@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f72e2682-2c6c-421d-9f94-d6b4d85e89d4/html"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0051829a-9825-4866-befb-b352caeb25ba/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "portal-html"
 ---
@@ -434,29 +434,20 @@ décrète
 
 <sup>1</sup> Sont exonérés de l'impôt :
 
-a. les dévolutions de fortune à la suite d'une succession, d'un legs, d'une donation ou de la liquidation du régime matrimonial;
-
-b. les versements provenant d'assurances de capitaux privées susceptibles de rachat, à l'exception des polices de libre passage et des contrats de prévoyance liée conclus avec les établissements d'assurances. L'article 23, alinéa 1, lettre a, est réservé ;
-
-c. ...
-
-d. les prestations en capital versées par l'employeur ou une institution de prévoyance professionnelle à la fin des rapports de travail, à condition que le bénéficiaire les affecte dans le délai d'un an au rachat d'années d'assurance dans une institution de prévoyance professionnelle (2e pilier) ;
-
-e. les subsides provenant de fonds publics ou privés ;
-
-f. les prestations versées en exécution d'une obligation fondée sur le droit de la famille, à l'exception des pensions alimentaires et des contributions d'entretien mentionnées à l'article 27, lettre f ;
-
-g. la solde du service militaire et l'indemnité de fonction pour service de protection civile, ainsi que l'argent de poche des personnes astreintes au service civil ;
-
-gbis. la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant annuel de 9'000 francs, pour les activités liées à l'accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels) les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées ;
-
-h. les versements à titre de réparation du tort moral ;
-
-i. les revenus perçus en vertu de la législation fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité[^34] ;
-
-j. les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)[^35], pour autant que ces gains ne soient pas issus d'une activité lucrative indépendante ;
-
-jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million de francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr ;jter. les gains provenant d'un jeu de petite envergure autorisé par la LJAr ;<br>k. les gains unitaires jusqu'à concurrence de 1'000 francs provenant d'un jeu d'adresse ou d'une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l'article 1, alinéa 2, lettres d et e de cette loi.
+- a. les dévolutions de fortune à la suite d'une succession, d'un legs, d'une donation ou de la liquidation du régime matrimonial;
+- b. les versements provenant d'assurances de capitaux privées susceptibles de rachat, à l'exception des polices de libre passage et des contrats de prévoyance liée conclus avec les établissements d'assurances. L'article 23, alinéa 1, lettre a, est réservé ;
+- c. ...
+- d. les prestations en capital versées par l'employeur ou une institution de prévoyance professionnelle à la fin des rapports de travail, à condition que le bénéficiaire les affecte dans le délai d'un an au rachat d'années d'assurance dans une institution de prévoyance professionnelle (2e pilier) ;
+- e. les subsides provenant de fonds publics ou privés ;
+- f. les prestations versées en exécution d'une obligation fondée sur le droit de la famille, à l'exception des pensions alimentaires et des contributions d'entretien mentionnées à l'article 27, lettre f ;
+- g. la solde du service militaire et l'indemnité de fonction pour service de protection civile, ainsi que l'argent de poche des personnes astreintes au service civil ;
+- gbis. la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant annuel de 9'000 francs, pour les activités liées à l'accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels) les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées ;
+- h. les versements à titre de réparation du tort moral ;
+- i. les revenus perçus en vertu de la législation fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité ;
+- j. les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr), pour autant que ces gains ne soient pas issus d'une activité lucrative indépendante ;
+- jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million de francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr ; jter. les gains provenant d'un jeu de petite envergure autorisé par la LJAr ;
+- k. les gains unitaires jusqu'à concurrence de 1'000 francs provenant d'un jeu d'adresse ou d'une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l'article 1, alinéa 2, lettres d et e de cette loi ;
+- l. les revenus perçus en vertu de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés (LPtra).
 
 ### Chapitre III Détermination du revenu net
 
@@ -468,7 +459,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 #### Section II Activité lucrative dépendante
 
-###### Art. 30 Activité lucrative dépendante[^36]
+###### Art. 30 Activité lucrative dépendante[^34]
 
 <sup>1</sup> Les frais professionnels qui peuvent être déduits sont :
 
@@ -481,7 +472,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 #### Section III Activité lucrative indépendante
 
-###### Art. 31 En général[^37]
+###### Art. 31 En général[^35]
 
 <sup>1</sup> Les contribuables exerçant une activité lucrative indépendante peuvent déduire les frais qui sont justifiés par l'usage commercial ou professionnel.
 
@@ -492,16 +483,27 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 - c. les versements à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue ;
 - d. les intérêts des dettes commerciales ainsi que les intérêts versés sur les participations visées à l'article 21, alinéa 2.
 - e. les frais de formation et de formation continue à des fins professionnelles du personnel de l'entreprise, frais de reconversion compris.
+- f. les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont pas de caractère pénal.
 
-<sup>3</sup> Ne sont pas déductibles les commissions occultes, au sens du droit pénal suisse, qui ont été versées à des agents publics suisses ou étrangers.
+<sup>3</sup> Ne sont notamment pas déductibles:
 
-###### Art. 31a Déduction des dépenses de recherche et de développement[^38]
+- a. les versements de commissions occultes au sens du droit pénal suisse;
+- b. les dépenses qui permettent la commission d'infractions ou qui constituent la contrepartie à la commission d'infractions;
+- c. les amendes et les peines pécuniaires;
+- d. les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+
+<sup>4</sup> Si des sanctions au sens de l'alinéa 3, lettres c et d, ont été prononcées par une autorité pénale ou administrative étrangère, elles sont déductibles si:
+
+- a. la sanction est contraire à l'ordre public suisse, ou si
+- b. le contribuable peut démontrer de manière crédible qu'il a entrepris tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
+
+###### Art. 31a Déduction des dépenses de recherche et de développement[^36]
 
 <sup>1</sup> L'article 95a s'applique par analogie à la déduction des dépenses de recherche et de développement.
 
-###### Art. 32 Amortissements[^39]
+###### Art. 32 Amortissements[^37]
 
-<sup>1</sup> Les amortissements des actifs, justifiés par l'usage commercial sont autorisés, à condition qu'ils soient comptabilisés ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 du code des obligations (CO)[^40], qu'ils apparaissent dans un plan spécial d'amortissements.
+<sup>1</sup> Les amortissements des actifs, justifiés par l'usage commercial sont autorisés, à condition qu'ils soient comptabilisés ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 du code des obligations (CO)[^38], qu'ils apparaissent dans un plan spécial d'amortissements.
 
 <sup>2</sup> En général, les amortissements sont calculés sur la base de la valeur effective des différents éléments de fortune ou doivent être répartis en fonction de la durée probable d'utilisation de chacun de ces éléments.
 
@@ -518,7 +520,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 <sup>2</sup> Les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable.
 
-###### Art. 34 Remploi[^41]
+###### Art. 34 Remploi[^39]
 
 <sup>1</sup> Lorsque des biens immobilisés nécessaires à l'exploitation sont remplacés, les réserves latentes de ces biens peuvent être reportées sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l'exploitation et se trouvent en Suisse. L'imposition en cas de remplacement d'immeubles par des biens mobiliers est réservée.
 
@@ -526,7 +528,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 <sup>3</sup> Seuls les biens immobilisés qui servent directement à l'exploitation sont considérés comme nécessaires à celle-ci; n'en font pas partie, notamment, les biens qui ne sont utiles à l'entreprise que par leur valeur de placement ou leur rendement.
 
-###### Art. 35 Déduction des pertes[^42]
+###### Art. 35 Déduction des pertes[^40]
 
 <sup>1</sup> Les pertes subies durant les sept exercices précédant la période fiscale (art. 76) peuvent être déduites, à condition qu'elles n'aient pas été prises en considération lors du calcul du revenu imposable de ces années.
 
@@ -538,7 +540,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 #### Section IV Déductions liées à la fortune
 
-###### Art. 36 Déductions liées à la fortune[^43]
+###### Art. 36 Déductions liées à la fortune[^41]
 
 <sup>1</sup> Le contribuable peut déduire de son revenu :
 
@@ -547,13 +549,13 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 <sup>1bis</sup> Les coûts d'investissement visés à l'alinéa 1, lettre b, 2e phrase, et les frais de démolition en vue d'une construction de remplacement, sont déductibles au cours des deux périodes fiscales suivantes, lorsqu'ils ne peuvent pas être entièrement pris en considération durant la période fiscale en cours, pendant laquelle les dépenses ont été effectuées.
 
-<sup>2</sup> Sont en outre déductibles les frais occasionnés par des travaux de restauration de monuments historiques que le contribuable entreprend en vertu de dispositions légales[^44] , en accord avec les autorités ou sur leur ordre, pour la part non subventionnée.
+<sup>2</sup> Sont en outre déductibles les frais occasionnés par des travaux de restauration de monuments historiques que le contribuable entreprend en vertu de dispositions légales[^42] , en accord avec les autorités ou sur leur ordre, pour la part non subventionnée.
 
 <sup>3</sup> Au lieu du montant effectif des frais et primes se rapportant aux immeubles privés, le contribuable peut faire valoir une déduction forfaitaire. Le Conseil d'Etat arrête cette déduction forfaitaire. Au-delà d'un état locatif supérieur à 150'000 francs, seule la déduction des frais effectifs est possible.
 
 #### Section V Déductions générales
 
-###### Art. 37 Déductions générales[^45]
+###### Art. 37 Déductions générales[^43]
 
 <sup>1</sup> Sont déduits du revenu :
 
@@ -562,7 +564,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 - c. la pension alimentaire versée au conjoint divorcé ou imposé séparément selon l'article 10, et les contributions versées pour l'entretien d'enfants mineurs, imposables selon l'article 27, alinéa 1, lettre f, mais à l'exclusion des autres prestations faites en vertu d'une obligation d'entretien fondée sur le droit de la famille ;
 - d. les primes, cotisations et montants légaux, statutaires ou réglementaires versés en vue de l'acquisition des droits aux prestations de l'assurance-vieillesse et survivants[^31] , de l'assurance-invalidité et dans le cadre d'institutions de la prévoyance professionnelle au sens de la législation fédérale sur la prévoyance professionnelle, vieillesse et survivants, dont les prestations sont imposables selon l'article 26, alinéa 1 ;
 - e. les primes, cotisations et montants versés en vue de l'acquisition de droits contractuels dans des formes reconnues de la prévoyance individuelle liée, dont les prestations sont imposables selon l'article 26, alinéa 1, dans les limites autorisées par la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) ;
-- f. les primes et cotisations versées en vertu de la réglementation sur les allocations pour perte de gain[^46] , des dispositions sur l'assurance-chômage[^47] et l'assurance-accidents[^48] obligatoire ;
+- f. les primes et cotisations versées en vertu de la réglementation sur les allocations pour perte de gain[^44] , des dispositions sur l'assurance-chômage[^45] et l'assurance-accidents[^46] obligatoire ;
 - g. les versements, cotisations et primes d'assurances-vie, d'assurances-maladie et d'assurances-accidents qui ne tombent pas sous le coup de la lettre f, ainsi que les intérêts sur capitaux d'épargne du contribuable et des personnes à l'entretien desquelles il pourvoit, jusqu'à concurrence d'un montant total maximal de :<br>- 4'800 francs par année pour le contribuable célibataire, veuf, divorcé ou imposé séparément selon l'article 10 ;<br>- 9'600 francs par année pour les époux vivant en ménage commun.<br>Les versements, cotisations et primes d'assurances-vie, d'assurances-maladie et ceux d'assurances-accidents, sous déduction des subsides aux primes de l'assurance-maladie obligatoire, ne sont déductibles à l'intérieur de la limite maximale que jusqu'à concurrence de :<br>- 3'200 francs par année pour le contribuable célibataire, veuf, divorcé ou imposé séparément selon l'article 10 ;<br>- 6'400 francs par année pour les époux vivant en ménage commun.<br>La déduction est augmentée de 1'300 francs pour chaque enfant ou personne nécessiteuse pour lesquels le contribuable a droit à une part de 0,5 (art.43, al.2, let. d) ou à une déduction pour personne à charge (art.40). L'article 45 est réservé.<br>Les intérêts de capitaux d'épargne ne sont déductibles à l'intérieur de la limite maximale que jusqu'à concurrence de :<br>- 1'600 francs par année pour le contribuable célibataire, veuf, divorcé ou imposé séparément selon l'article 10 ;<br>- 3'200 francs par année pour les époux vivant en ménage commun.<br>La déduction est augmentée de 300 francs pour chaque enfant à charge du contribuable dont il assure l'entretien complet.<br>Le Conseil d'Etat arrête les dispositions d'application du présent article ; les données des services sociaux peuvent être requises.
 - h. les frais provoqués par la maladie et les accidents du contribuable ou d'une personne à l'entretien de laquelle il subvient, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 5% du revenu net diminué des déductions prévues aux articles 37, alinéa 1, lettre k, 39, 40 et 42 ;
 - hbis. les frais liés au handicap du contribuable ou d'une personne à l'entretien de laquelle il subvient lorsque le contribuable ou cette personne est handicapée au sens de la Loi fédérale du 13 décembre 2002 sur l'égalité pour les handicapés et que le contribuable supporte lui-même les frais ;
@@ -571,7 +573,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
   - 1. être inscrit au registre des partis conformément à l'article 76a de la loi fédérale du 17 décembre 1976 sur les droits politiques,
   - 2. être représenté dans un parlement cantonal,
   - 3. avoir obtenu au moins 3% des voix lors des dernières élections au parlement d'un canton ;
-- k. un montant de 9'100 francs au maximum pour chaque enfant dont la garde est assurée par un tiers, si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
+- k. un montant de 10'100 francs au maximum pour chaque enfant dont la garde est assurée par un tiers, si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
 - l. les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu'à concurrence de 12 000 francs pour autant que le contribuable remplisse l'une des conditions suivantes :
   - 1. il est titulaire d'un diplôme du degré secondaire II ,
   - 2. il a atteint l'âge de 20 ans et suit une formation visant à l'obtention d'un diplôme autre qu'un premier diplôme du degré secondaire II.
@@ -582,7 +584,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 #### Section VI Frais et dépenses non déductibles
 
-###### Art. 38 Frais et dépenses non déductibles[^49]
+###### Art. 38 Frais et dépenses non déductibles[^47]
 
 <sup>1</sup> Ne peuvent être déduits les autres frais et dépenses, en particulier :
 
@@ -594,7 +596,7 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 ### Chapitre IV Détermination du revenu imposable; déductions sociales
 
-###### Art. 39 Déduction pour le logement[^50]
+###### Art. 39 Déduction pour le logement[^48]
 
 <sup>1</sup> La valeur locative ou le loyer net du logement affecté au domicile principal du contribuable, qui excède 20% de son revenu net, peut être déduit jusqu'à concurrence de 5'700 francs au maximum.
 
@@ -604,17 +606,17 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 
 <sup>1</sup> Une déduction de 2'900 francs est accordée au contribuable qui pourvoit à l'entretien d'une personne incapable de subvenir seule à ses besoins, pour autant que l'aide atteigne au moins ce montant et qu'aucun abattement ne soit accordé en application des articles 37, alinéa 1, lettre c et 43.
 
-###### Art. 41 …[^51]
+###### Art. 41 …[^49]
 
-###### Art. 42 Déduction pour contribuable modeste[^52]
+###### Art. 42 Déduction pour contribuable modeste[^50]
 
-<sup>1</sup> Une déduction supplémentaire de 15'800 francs est accordée au contribuable dont le revenu net, diminué des éventuelles déductions prévues aux articles 37, alinéa 1, lettre k, 39 et 40, n'excède pas 15'899 francs.
+<sup>1</sup> Une déduction supplémentaire de 16'000 francs est accordée au contribuable dont le revenu net, diminué des éventuelles déductions prévues aux articles 37, alinéa 1, lettre k, 39 et 40, n'excède pas 16'099 francs.
 
-<sup>2</sup> La déduction et la limite de revenu sont augmentées de 5'500 francs pour les époux vivant en ménage commun, de 3'200 francs pour le contribuable désigné à l'article 43, alinéa 2, lettre c, ainsi que de 3'300 francs pour chaque enfant à charge pour lequel le contribuable a droit à une part de 0,5 (art. 43, al. 2, let. d). L'article 45 est réservé.
+<sup>2</sup> La déduction et la limite de revenu sont augmentées de 5'300 francs pour les époux vivant en ménage commun, de 3'000 francs pour le contribuable désigné à l'article 43, alinéa 2, lettre c, ainsi que de 3'300 francs pour chaque enfant à charge pour lequel le contribuable a droit à une part de 0,5 (art. 43, al. 2, let. d). L'article 45 est réservé.
 
 <sup>3</sup> La déduction est réduite de 100 francs pour chaque tranche de revenu de 200 francs dépassant les limites de revenu fixées ci-dessus.
 
-###### Art. 42a Déduction supplémentaire pour couples mariés et familles monoparentales[^53]
+###### Art. 42a Déduction supplémentaire pour couples mariés et familles monoparentales[^51]
 
 <sup>1</sup> Une déduction supplémentaire est accordée aux époux vivant en ménage commun et aux contribuables visés à l'article 43, alinéa 2, lettre c.
 
@@ -632,7 +634,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> L'article 60 est applicable.
 
-###### Art. 43 Quotient familial[^54]
+###### Art. 43 Quotient familial[^52]
 
 <sup>1</sup> Le revenu déterminant pour le taux d'imposition correspond au revenu imposable du contribuable, divisé par le total des parts résultant de sa situation de famille. L'alinéa 3 est réservé.
 
@@ -645,7 +647,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> La réduction du revenu déterminant pour le taux, octroyée selon l'alinéa 2, lettre d est plafonnée. La réduction ne peut excéder celle obtenue pour un enfant au niveau de 180'000 francs de revenu imposable; ce montant est augmenté de 20'000 francs par enfant supplémentaire.
 
-###### Art. 44 Situation de famille déterminante[^55]
+###### Art. 44 Situation de famille déterminante[^53]
 
 <sup>1</sup> La situation de famille et les charges du contribuable sont celles qui existent à la fin de la période fiscale ou au jour où cesse l'assujettissement.
 
@@ -663,7 +665,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Pour le calcul du revenu imposable et du revenu déterminant pour le taux d'imposition, les fractions inférieures à 100 francs sont abandonnées.
 
-###### Art. 47 Taux d'imposition[^56]
+###### Art. 47 Taux d'imposition[^54]
 
 <sup>1</sup> L'impôt sur le revenu dû pour une année est déterminé par catégorie, sur les bases suivantes :
 
@@ -691,23 +693,23 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 #### Section II Cas particuliers
 
-###### Art. 48 Versements de capitaux remplaçant des prestations périodiques[^57]
+###### Art. 48 Versements de capitaux remplaçant des prestations périodiques[^55]
 
 <sup>1</sup> Lorsque le revenu comprend des versements de capitaux remplaçant des prestations périodiques, l'impôt se calcule compte tenu des autres revenus et des déductions autorisées, au taux qui serait applicable si une prestation annuelle était servie en lieu et place de la prestation unique.
 
 <sup>2</sup> ...
 
-###### Art. 48a Bénéfices de liquidation[^58]
+###### Art. 48a Bénéfices de liquidation[^56]
 
 <sup>1</sup> Le total des réserves latentes réalisées au cours des deux derniers exercices commerciaux est imposable séparément des autres revenus si le contribuable âgé de 55 ans révolus cesse définitivement d'exercer son activité lucrative indépendante ou s'il est incapable de poursuivre cette activité pour cause d'invalidité. Les rachats au sens de l'article 37, alinéa 1, lettre d, sont déductibles. Si un tel rachat n'est pas effectué, l'impôt est perçu de la même manière que pour les prestations en capital issues de la prévoyance (art. 49 LI), sur la part des réserves latentes réalisées correspondant au montant dont le contribuable prouve l'admissibilité comme rachat au sens de l'article 37, alinéa 1, lettre d. Le solde des réserves latentes réalisées est également imposé distinctement des autres revenus, au taux déterminé par un quinzième du bénéfice de liquidation total, mais d'au moins 3% ; l'article 49, alinéas 3 à 5 est applicable par analogie.
 
 <sup>2</sup> L'alinéa 1 s'applique également au conjoint survivant, aux autres héritiers et aux légataires, pour autant qu'ils ne poursuivent pas l'exploitation de l'entreprise qu'ils ont reprise ; le décompte fiscal a lieu au plus tard cinq années civiles après la fin de l'année civile dans laquelle le contribuable est décédé.
 
-###### Art. 49 Prestations en capital provenant de la prévoyance[^59]
+###### Art. 49 Prestations en capital provenant de la prévoyance[^57]
 
 <sup>1</sup> Les prestations en capital selon les articles 20, alinéa 2 et 26, ainsi que les sommes versées à la suite de décès, de dommages corporels permanents ou d'atteinte durable à la santé sont imposées séparément.
 
-<sup>2</sup> L'impôt est calculé sur la base de taux représentant le tiers des taux d'imposition inscrits à l'article 47.
+<sup>2</sup> L'impôt est calculé sur la base de taux représentant le cinquième des taux d'imposition inscrits à l'article 47.
 
 <sup>3</sup> Les déductions prévues aux articles 37, alinéa 1, lettre k, 39, 40 et 42 ne sont pas autorisées.
 
@@ -717,7 +719,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ## Titre III Impôt sur la fortune
 
-###### Art. 50 Objet[^60]
+###### Art. 50 Objet[^58]
 
 <sup>1</sup> L'impôt sur la fortune est perçu sur la fortune nette.
 
@@ -737,25 +739,27 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 53 Immeubles et installations techniques
 
-<sup>1</sup> Les immeubles, les constructions et installations techniques et industrielles qui comportent des réseaux de transmission, de distribution à des tiers, de circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.) sont estimés conformément à la loi du 18 novembre 1935 sur l'estimation fiscale des immeubles[^61] .
+<sup>1</sup> Les immeubles, les constructions et installations techniques et industrielles qui comportent des réseaux de transmission, de distribution à des tiers, de circulation ou de transport (réseaux d'eau, de gaz, d'électricité, de chemin de fer, etc.) sont estimés conformément à la loi du 18 novembre 1935 sur l'estimation fiscale des immeubles[^59] .
 
 <sup>2</sup> Les immeubles sis hors du canton, qui entrent en ligne de compte pour déterminer le taux applicable, sont évalués selon les règles valables pour l'estimation fiscale des immeubles vaudois.
 
-###### Art. 54 Objets mobiliers[^62]
+###### Art. 54 Objets mobiliers[^60]
 
 <sup>1</sup> Les objets mobiliers imposables sont estimés, en règle générale, au 50% de la valeur totale de l'assurance incendie.
 
 <sup>2</sup> De ce montant réduit, une déduction de 50'000 francs est accordée pour les contribuables imposés séparément, au titre de valeur de mobilier de ménage et des objets personnels d'usage courant; cette déduction est doublée pour les époux vivant en ménage commun.
 
-###### Art. 55 Fortune commerciale[^63]
+###### Art. 55 Fortune commerciale[^61]
 
 <sup>1</sup> Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l'impôt sur le revenu.
 
 <sup>2</sup> N'est imposable que le 50% du patrimoine afférent aux droits visés à l'article 21c.
 
-###### Art. 56 Titres, droits, créances[^64]
+###### Art. 56 Titres, droits, créances[^62]
 
 <sup>1</sup> …
+
+<sup>1bis</sup> La valeur vénale des titres qui ne sont pas cotés et des titres qui ne sont pas régulièrement cotés en bourse ou hors bourse fait l'objet d'une estimation ; le Conseil d'Etat arrête les dispositions d'application.
 
 <sup>2</sup> Les créances douteuses et les droits litigieux sont estimés en tenant compte de la probabilité de leur recouvrement.
 
@@ -767,7 +771,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Les prétentions envers les institutions de prévoyance professionnelle et les autres formes de prévoyance individuelle liée, au sens de la loi fédérale sur la prévoyance professionnelle[^31] , sont exonérées aussi longtemps qu'elles ne sont pas exigibles.
 
-###### Art. 57a Evaluation des participations de collaborateur[^65]
+###### Art. 57a Evaluation des participations de collaborateur[^63]
 
 <sup>1</sup> Les participations de collaborateur au sens de l'article 20b, alinéa 1, sont évaluées à leur valeur vénale. Il est tenu compte des délais de blocage par un escompte de 6% sur la valeur vénale des actions par année de blocage. L'escompte est limité à dix ans.
 
@@ -794,7 +798,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ## Titre IV Compensation des effets de la progression à froid
 
-###### Art. 60 Compensation des effets de la progression à froid[^66]
+###### Art. 60 Compensation des effets de la progression à froid[^64]
 
 <sup>1</sup> Les effets de la progression à froid sur l'impôt frappant le revenu et la fortune des personnes physiques sont compensés intégralement et à chaque période fiscale par l'adaptation égale des barèmes des articles 47 et 59, et des sommes en francs mentionnées aux articles 15, alinéa 3, lettre a, 37, alinéa 1, lettres g et k, 37, alinéa 2, 39, 40, 42, alinéas 1 et 2, 43, alinéa 3, 54, alinéa 2 et 58 ; les montants sont arrondis aux cent francs supérieurs ou inférieurs pour l'impôt sur le revenu et aux mille francs supérieurs ou inférieurs pour l'impôt sur la fortune.
 
@@ -802,7 +806,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ## Titre V Impôt sur les gains immobiliers
 
-###### Art. 61 Objet de l'impôt[^67]
+###### Art. 61 Objet de l'impôt[^65]
 
 <sup>1</sup> L'impôt sur les gains immobiliers a pour objet les gains réalisés lors de l'aliénation de tout ou partie d'un immeuble, situé dans le canton,
 
@@ -815,11 +819,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les gains qui ne sont pas frappés de l'impôt sur les gains immobiliers font partie du revenu ou du bénéfice imposable du contribuable. L'article 62 est réservé.
 
-###### Art. 62 Exemptions[^68]
+###### Art. 62 Exemptions[^66]
 
 <sup>1</sup> L'impôt sur les gains immobiliers n'est pas perçu :
 
-- a. lorsque l'aliénateur est le canton, une commune, une association de communes, une fédération de communes ou une agglomération vaudoises, un de leurs établissements sans personnalité juridique ou la Confédération, dans les limites de la législation fédérale[^69] ;
+- a. lorsque l'aliénateur est le canton, une commune, une association de communes, une fédération de communes ou une agglomération vaudoises, un de leurs établissements sans personnalité juridique ou la Confédération, dans les limites de la législation fédérale[^67] ;
 - b. lorsque le total des gains réalisés au cours d'une année fiscale est inférieur à 5'000 francs.
 
 ###### Art. 63 Contribuable
@@ -845,12 +849,12 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Sont considérées comme sociétés immobilières les personnes morales qui ont pour activité principale la construction, l'exploitation, l'achat ou la vente d'immeubles.
 
-###### Art. 65 Report d'imposition[^70]
+###### Art. 65 Report d'imposition[^68]
 
 <sup>1</sup> L'imposition est différée :
 
 - a. en cas de transfert de propriété par succession (dévolution d'hérédité, partage successoral, legs), avancement d'hoirie ou donation;
-- b. en cas de transfert de propriété entre époux en rapport avec le régime matrimonial ou en cas de dédommagement de contributions extraordinaires d'un époux à l'entretien de la famille (art. 165 du Code civil suisse, CCS)[^71] ou de prétentions découlant du droit du divorce, pour autant que les deux époux soient d'accord;
+- b. en cas de transfert de propriété entre époux en rapport avec le régime matrimonial ou en cas de dédommagement de contributions extraordinaires d'un époux à l'entretien de la famille (art. 165 du Code civil suisse, CCS)[^69] ou de prétentions découlant du droit du divorce, pour autant que les deux époux soient d'accord;
 - c. sur les gains résultant de la fusion ou de la division d'institutions de prévoyance;
 - d. en cas d'un remembrement opéré soit en vue d'un remaniement parcellaire, de l'établissement d'un plan de quartier, de rectification de limites ou d'arrondissement d'une aire agricole, soit dans le cadre d'une procédure d'expropriation ou en raison d'une expropriation imminente;
 - e. en cas d'aliénation totale ou partielle d'un immeuble agricole ou sylvicole, à condition que le produit de l'aliénation soit utilisé dans un délai raisonnable pour l'acquisition, en Suisse, d'un immeuble de remplacement exploité par le contribuable lui-même ou pour l'amélioration d'immeubles agricoles ou sylvicoles, sis en Suisse, appartenant au contribuable et exploités par lui-même;
@@ -860,7 +864,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Lors de l'aliénation d'un immeuble acquis en remplacement (al. 1, let. e et f) d'un immeuble sis ailleurs en Suisse, les gains réalisés sur ce dernier qui ont fait l'objet d'une imposition différée sont soumis à l'impôt dans le canton.
 
-###### Art. 66 Base de calcul, principe[^72]
+###### Art. 66 Base de calcul, principe[^70]
 
 <sup>1</sup> Le gain imposable est constitué par la différence entre le produit de l'aliénation et le prix d'acquisition augmenté des impenses.
 
@@ -868,7 +872,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Le gain immobilier, imposable en vertu de l'article 61, alinéa 1, lettre c, est déterminé selon les règles applicables aux biens faisant partie de la fortune commerciale.
 
-###### Art. 67 Prix d'acquisition et durée de possession[^73]
+###### Art. 67 Prix d'acquisition et durée de possession[^71]
 
 <sup>1</sup> Le prix d'acquisition est le prix qu'avait payé l'aliénateur.
 
@@ -880,7 +884,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> Est déterminante pour le calcul de la durée de possession la date de l'acte juridique en vertu duquel l'immeuble est transféré au Registre foncier ou celle de l'acte ou du fait qui donne lieu au transfert économique de l'immeuble selon l'article 64, alinéa 2.
 
-###### Art. 68 Calcul du gain en cas de report d'imposition[^74]
+###### Art. 68 Calcul du gain en cas de report d'imposition[^72]
 
 <sup>1</sup> En cas d'aliénation d'immeuble acquis lors d'une opération dont l'imposition a été différée selon l'article 65, alinéa 1, lettres a à c, le précédent transfert imposé est déterminant pour fixer le prix d'acquisition et la durée de possession. L'article 67, alinéa 3, s'applique aux gains dont l'imposition a été différée, selon l'article 65, alinéa 1, lettre c.
 
@@ -896,7 +900,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> En cas de report partiel d'imposition, le gain imposable est déterminé en fonction de l'importance de la part donnant lieu à imposition par rapport à la valeur globale de l'immeuble.
 
-###### Art. 70 Impenses[^75]
+###### Art. 70 Impenses[^73]
 
 <sup>1</sup> Seules les dépenses établies par le contribuable qui sont inséparablement liées à l'acquisition ou à l'aliénation, ou qui contribuent à l'augmentation de la valeur de l'immeuble peuvent être déduites. Elles comprennent :
 
@@ -961,7 +965,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Les années d'occupation prouvées par le contribuable comptent double.
 
-###### Art. 73 Acquisition successives[^76]
+###### Art. 73 Acquisition successives[^74]
 
 <sup>1</sup> …
 
@@ -981,7 +985,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre I Période fiscale, année fiscale
 
-###### Art. 76 Période fiscale[^77]
+###### Art. 76 Période fiscale[^75]
 
 <sup>1</sup> L'impôt sur le revenu et l'impôt sur la fortune sont fixés et perçus chaque période fiscale.
 
@@ -993,13 +997,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre II Taxation ordinaire
 
-###### Art. 77 Moment[^78]
+###### Art. 77 Moment[^76]
 
 <sup>1</sup> La taxation ordinaire est faite en principe au début de l'année qui suit la période fiscale.
 
 <sup>2</sup> Les gains immobiliers (art. 61ss), sont imposés immédiatement et séparément.
 
-###### Art. 78 Calcul du revenu, règle générale[^79]
+###### Art. 78 Calcul du revenu, règle générale[^77]
 
 <sup>1</sup> L'impôt sur le revenu se calcule sur la base des revenus acquis durant la période fiscale.
 
@@ -1007,7 +1011,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les contribuables qui exercent une activité lucrative indépendante doivent procéder à la clôture de leurs comptes à chaque période fiscale, lorsqu'ils cessent d'exercer une activité lucrative indépendante et à la fin de l'assujettissement.
 
-###### Art. 79 Assujettissement inférieur à un an[^80]
+###### Art. 79 Assujettissement inférieur à un an[^78]
 
 <sup>1</sup> Si les conditions d'assujettissement ne sont réalisées que durant une partie de la période fiscale, l'impôt est prélevé sur les revenus obtenus durant ce laps de temps. Les déductions sociales sont accordées proportionnellement.
 
@@ -1017,7 +1021,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Les revenus ordinaires résultant d'une activité indépendante sont calculés sur une base annuelle seulement si l'exercice commercial et l'assujettissement ont duré moins d'un an. La conversion prévue à l'alinéa 2 se fait sur la base de la durée de l'assujettissement ou de l'exercice commercial, si ce dernier est plus long.
 
-###### Art. 80 Epoux[^81]
+###### Art. 80 Epoux[^79]
 
 <sup>1</sup> Les époux sont imposés conjointement à partir de la période fiscale au cours de laquelle le mariage a lieu.
 
@@ -1025,7 +1029,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les époux sont imposés conjointement jusqu'au jour du décès de l'un d'entre eux. Le décès entraîne la fin de l'assujettissement des époux et le début de celui du conjoint survivant.
 
-###### Art. 81 Enfants[^82]
+###### Art. 81 Enfants[^80]
 
 <sup>1</sup> La première taxation personnelle du contribuable est effectuée pour la période fiscale au cours de laquelle il atteint sa majorité. Est toutefois réservé le revenu de l'activité lucrative sur lequel l'enfant mineur est imposé séparément (art. 9, al. 3).
 
@@ -1035,7 +1039,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> …
 
-###### Art. 82 Fortune[^83]
+###### Art. 82 Fortune[^81]
 
 <sup>1</sup> La fortune imposable se détermine d'après son état à la fin de la période fiscale ou de l'assujettissement.
 
@@ -1052,7 +1056,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre IV Taxation spéciale
 
-###### Art. 83 Pour les revenus imposés séparément[^84]
+###### Art. 83 Pour les revenus imposés séparément[^82]
 
 <sup>1</sup> Les impôts sur les prestations en capital provenant de la prévoyance et sur les autres sommes dont il est question à l'article 49 sont fixés pour l'année fiscale au cours de laquelle ces revenus ont été acquis.
 
@@ -1064,14 +1068,14 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre I Définition de la personne morale
 
-###### Art. 84 Définition de la personne morale[^85]
+###### Art. 84 Définition de la personne morale[^83]
 
 <sup>1</sup> Les personnes morales soumises à l'impôt sont :
 
 - a. les sociétés de capitaux (sociétés anonymes, sociétés en commandite par actions, sociétés à responsabilité limitée) et les sociétés coopératives;
 - b. les associations, fondations et autres personnes morales.
 
-<sup>2</sup> Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l'article 58 de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)[^86] sont assimilés aux autres personnes morales. Les sociétés d'investissement à capital fixe au sens de l'article 110 LPCC sont imposées comme des sociétés de capitaux.
+<sup>2</sup> Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l'article 58 de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)[^84] sont assimilés aux autres personnes morales. Les sociétés d'investissement à capital fixe au sens de l'article 110 LPCC sont imposées comme des sociétés de capitaux.
 
 <sup>3</sup> Les personnes morales étrangères ainsi que les sociétés commerciales et les communautés étrangères de personnes sans personnalité juridique sont assimilées aux personnes morales suisses dont elles se rapprochent le plus par leur forme juridique ou leur structure effective.
 
@@ -1081,7 +1085,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Les personnes morales sont assujetties à l'impôt en raison de leur rattachement personnel lorsqu'elles ont leur siège ou leur administration effective dans le canton.
 
-###### Art. 86 Rattachement économique[^87]
+###### Art. 86 Rattachement économique[^85]
 
 <sup>1</sup> Les personnes morales qui n'ont ni leur siège, ni leur administration effective dans le canton sont assujetties à l'impôt à raison de leur rattachement économique, lorsque :
 
@@ -1109,7 +1113,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre III Début et fin de l'assujettissement
 
-###### Art. 88 Début et fin de l'assujettissement[^88]
+###### Art. 88 Début et fin de l'assujettissement[^86]
 
 <sup>1</sup> L'assujettissement débute le jour de la fondation de la personne morale, de l'installation de son siège ou de son administration effective dans le canton ou encore le jour où elle y acquiert un élément imposable.
 
@@ -1123,7 +1127,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>6</sup> En cas de transfert des actifs et passifs d'une personne morale à une autre, les impôts dus par la personne morale reprise doivent être acquittés par la personne morale reprenante.
 
-<sup>7</sup> Le transfert temporaire de siège à l'étranger ainsi que toutes les autres mesures au sens de la législation fédérale sur l'approvisionnement économique du pays[^89] ne sont pas assimilés à la fin de l'assujettissement.
+<sup>7</sup> Le transfert temporaire de siège à l'étranger ainsi que toutes les autres mesures au sens de la législation fédérale sur l'approvisionnement économique du pays[^87] ne sont pas assimilés à la fin de l'assujettissement.
 
 ### Chapitre IV Responsabilité solidaire
 
@@ -1142,11 +1146,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre V Exonérations
 
-###### Art. 90 Personnes morales[^90]
+###### Art. 90 Personnes morales[^88]
 
 <sup>1</sup> Seuls sont exonérés de l'impôt :
 
-- a. la Confédération et ses établissements, dans les limites fixées par la législation fédérale[^69] ;
+- a. la Confédération et ses établissements, dans les limites fixées par la législation fédérale[^67] ;
 - b. l'Etat de Vaud, ses établissements et fonds sans personnalité juridique ;
 - c. les communes, les associations de communes, les fédérations de communes et les agglomérations vaudoises, leurs établissements et fonds sans personnalité juridique ;
 - d. les Eglises officielles et leurs paroisses sur le bénéfice et le capital exclusivement et irrévocablement affectés à leurs tâches ;
@@ -1188,7 +1192,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> L'impôt sur le bénéfice a pour objet le bénéfice net.
 
-###### Art. 94 En général[^91]
+###### Art. 94 En général[^89]
 
 <sup>1</sup> Le bénéfice net imposable comprend :
 
@@ -1205,24 +1209,24 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les prestations que des entreprises d'économie mixte remplissant une tâche d'intérêt public fournissent, de manière prépondérante, à des entreprises qui leur sont proches sont évaluées au prix actuel du marché, à leur coût actuel de production majoré d'une marge appropriée ou à leur prix de vente final actuel diminué d'une marge de bénéfice; le résultat de chaque entreprise est ajusté en conséquence.
 
-###### Art. 94a Brevets et droits comparables: définitions[^92]
+###### Art. 94a Brevets et droits comparables: définitions[^90]
 
 <sup>1</sup> Sont réputés brevets :
 
 - a. les brevets au sens de la Convention du 5 octobre 1973 sur le brevet européen 12 dans sa version révisée du 29 novembre 2000 désignant la Suisse ;
-- b. les brevets au sens de la loi du 25 juin 1954 sur les brevets[^93] ;
+- b. les brevets au sens de la loi du 25 juin 1954 sur les brevets[^91] ;
 - c. les brevets étrangers correspondant aux brevets visés aux lettres a ou b.
 
 <sup>2</sup> Sont réputés droits comparables :
 
 - a. les certificats complémentaires de protection au sens de la loi du 25 juin 1954 sur les brevets ainsi que la prolongation de leur durée ;
-- b. les topographies protégées en vertu de la loi du 9 octobre 1992 sur les topographies[^94] ;
-- c. les variétés végétales protégées en vertu de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^95] ;
+- b. les topographies protégées en vertu de la loi du 9 octobre 1992 sur les topographies[^92] ;
+- c. les variétés végétales protégées en vertu de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^93] ;
 - d. les données protégées en vertu de la loi du 15 décembre 2000 sur les produits thérapeutiques ;
-- e. les rapports protégés en vertu d'une disposition d'exécution de la loi du 29 avril 1998 sur l'agriculture[^96] ;
+- e. les rapports protégés en vertu d'une disposition d'exécution de la loi du 29 avril 1998 sur l'agriculture[^94] ;
 - f. les droits étrangers correspondant aux droits visés aux lettres a à e.
 
-###### Art. 94b Brevets et droits comparables: imposition[^97]
+###### Art. 94b Brevets et droits comparables: imposition[^95]
 
 <sup>1</sup> Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris en compte dans le calcul du bénéfice net imposable en proportion des dépenses de recherche et de développement éligibles par rapport aux dépenses totales de recherche et de développement par brevet ou droit comparable (quotient Nexus) avec une réduction de 60%.
 
@@ -1240,23 +1244,34 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 - d. le début et la fin de l'imposition réduite ;
 - e. le traitement des pertes provenant de brevets et de droits comparables.
 
-###### Art. 95 Charges justifiées par l'usage commercial[^98]
+###### Art. 95 Charges justifiées par l'usage commercial[^96]
 
 <sup>1</sup> Les charges justifiées par l'usage commercial comprennent également :
 
-- a. les impôts cantonaux, communaux et fédéraux, mais pas les amendes fiscales ;
+- a. les impôts cantonaux, communaux et fédéraux ;
 - b. les versements à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue ;
 - c. les dons en espèces et sous forme d'autres valeurs patrimoniales à des personnes morales qui ont leur siège en Suisse et sont exonérées de l'impôt en raison de leur but de service public ou de pure utilité publique (art. 90, al. 1, let. g), jusqu'à concurrence de 20% du bénéfice net. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements (art. 90, al. 1, let. a) à c) sont déductibles dans la même mesure;
 - d. les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations, ainsi que les parts de bénéfice des compagnies d'assurances destinées à être réparties entre les assurés.
 - e. les frais de formation et de formation continue à des fins professionnelles du personnel de l'entreprise, frais de reconversion compris.
+- f. les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont pas de caractère pénal.
 
-<sup>2</sup> Ne font pas partie des charges justifiées par l'usage commercial les commissions occultes, au sens du droit pénal suisse, qui ont été versées à des agents publics suisses ou étrangers.
+<sup>2</sup> Ne font notamment pas partie des charges justifiées par l'usage commercial:
 
-###### Art. 95a Déduction supplémentaire des dépenses de recherche et de développement[^99]
+- a. les versements de commissions occultes au sens du droit pénal suisse;
+- b. les dépenses qui permettent la commission d'infractions ou qui constituent la contrepartie à la commission d'infractions;
+- c. les amendes;
+- d. les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+
+<sup>3</sup> Si des sanctions au sens de l'alinéa 2, lettres c et d, ont été prononcées par une autorité pénale ou administrative étrangère, elles sont déductibles si:
+
+- a. la sanction est contraire à l'ordre public suisse, ou si
+- b. le contribuable peut démontrer de manière crédible qu'il a entrepris tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
+
+###### Art. 95a Déduction supplémentaire des dépenses de recherche et de développement[^97]
 
 <sup>1</sup> Peuvent être déduites sur demande les dépenses de recherche et de développement que le contribuable a engagées en Suisse, directement ou par l'intermédiaire de tiers, à raison d'un montant dépassant de 50% les dépenses de recherche et de développement justifiées par l'usage commercial.
 
-<sup>2</sup> Sont réputées recherche et développement la recherche scientifique et l'innovation fondée sur la science au sens de l'article 2 de la loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation[^100].
+<sup>2</sup> Sont réputées recherche et développement la recherche scientifique et l'innovation fondée sur la science au sens de l'article 2 de la loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation[^98].
 
 <sup>3</sup> Une déduction augmentée est admissible pour :
 
@@ -1265,7 +1280,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le mandataire n'a droit à aucune déduction à ce titre.
 
-###### Art. 95b Limitation de la réduction fiscale[^101]
+###### Art. 95b Limitation de la réduction fiscale[^99]
 
 <sup>1</sup> Les abattements totaux fondés sur les articles 94b, alinéas 1 et 2 et 95a ne doivent pas dépasser 50% du bénéfice imposable. Le calcul se fait avant ces abattements et la compensation des pertes, mais en excluant du bénéfice le rendement net des participations au sens des articles 106 et 107.
 
@@ -1279,7 +1294,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 - b. le transfert du siège, de l'administration, d'une entreprise ou d'un établissement stable à l'intérieur de la Suisse, à condition qu'il n'y ait ni aliénation ni réévaluation comptable;
 - c. les augmentations de fortune provenant d'une succession, d'un legs ou d'une donation.
 
-###### Art. 97 Transformations, concentrations, scissions[^102]
+###### Art. 97 Transformations, concentrations, scissions[^100]
 
 <sup>1</sup> Les réserves latentes d'une personne morale ne sont pas imposées lors de restructurations, notamment lors d'une fusion, d'une scission ou d'une transformation, pour autant que la personne morale reste assujettie à l'impôt en Suisse et que les éléments commerciaux soient repris à leur dernière valeur déterminante pour l'impôt sur le bénéfice :
 
@@ -1299,11 +1314,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> La société qui ensuite de la reprise des actifs et passifs d'une société de capitaux ou d'une société coopérative subit une perte comptable sur la participation qu'elle détient dans cette société, ne peut déduire cette perte sur le plan fiscal; la déduction d'une perte effective est réservée. Un éventuel bénéfice comptable sur la participation est imposable.
 
-###### Art. 98 ...[^103]
+###### Art. 98 ...[^101]
 
 <sup>1</sup> ...
 
-###### Art. 98a Déclaration de réserves latentes au début de l'assujettissement[^104]
+###### Art. 98a Déclaration de réserves latentes au début de l'assujettissement[^102]
 
 <sup>1</sup> Si le contribuable déclare des réserves latentes au début de l'assujettissement, y compris la plus-value qu'il a créée lui-même, ces réserves ne sont pas soumises à l'impôt sur le bénéfice. Ne peuvent pas être déclarées les réserves latentes d'une société de capitaux ou d'une société coopérative provenant de la possession de 10% au moins du capital-actions ou du capital social d'une autre société, ou d'une participation de 10% au moins au bénéfice et aux réserves d'une autre société.
 
@@ -1313,15 +1328,15 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de dix ans.
 
-###### Art. 98b Imposition de réserves latentes à la fin de l'assujettissement[^105]
+###### Art. 98b Imposition de réserves latentes à la fin de l'assujettissement[^103]
 
 <sup>1</sup> Lorsque l'assujettissement prend fin, les réserves latentes qui n'ont pas été imposées et qui existent alors, y compris la plus-value créée par le contribuable lui-même, sont imposées.
 
 <sup>2</sup> Sont considérés comme fin de l'assujettissement le transfert de valeurs patrimoniales, d'exploitations, de parties distinctes d'exploitation ou de fonctions de Suisse à une entreprise ou un établissement stable situé à l'étranger, le passage à une exonération prévue par l'article 90 ainsi que le transfert à l'étranger du siège ou du lieu de l'administration effective.
 
-###### Art. 99 Amortissements[^106]
+###### Art. 99 Amortissements[^104]
 
-<sup>1</sup> Les amortissements des actifs justifiés par l'usage commercial sont autorisés, à condition qu'ils soient comptabilisés ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 CO[^40], qu'ils apparaissent dans un plan spécial d'amortissements.
+<sup>1</sup> Les amortissements des actifs justifiés par l'usage commercial sont autorisés, à condition qu'ils soient comptabilisés ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 CO[^38], qu'ils apparaissent dans un plan spécial d'amortissements.
 
 <sup>2</sup> En général, les amortissements sont calculés sur la base de la valeur effective des différents éléments de fortune ou doivent être répartis en fonction de la durée probable d'utilisation de chacun de ces éléments.
 
@@ -1340,7 +1355,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
 
-###### Art. 101 Remploi[^107]
+###### Art. 101 Remploi[^105]
 
 <sup>1</sup> Lorsque des biens immobilisés nécessaires à l'exploitation sont remplacés, les réserves latentes de ces biens peuvent être reportées sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l'exploitation et se trouvent en Suisse. L'imposition en cas de remplacement d'immeubles par des biens mobiliers est réservée.
 
@@ -1352,7 +1367,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Les intérêts passifs imputables à la part de capital étranger économiquement assimilable au capital propre font partie du bénéfice imposable des sociétés de capitaux et des sociétés coopératives.
 
-###### Art. 103 Règles particulières pour les associations, fondations et placements collectifs de capitaux[^108]
+###### Art. 103 Règles particulières pour les associations, fondations et placements collectifs de capitaux[^106]
 
 <sup>1</sup> Les cotisations versées aux associations par leurs membres et les apports à la fortune des fondations ne font pas partie du bénéfice imposable.
 
@@ -1360,11 +1375,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les placements collectifs qui possèdent des immeubles en propriété directe sont soumis à l'impôt sur le bénéfice pour le rendement de ces immeubles.
 
-###### Art. 103a Personnes morales poursuivant des buts idéaux[^109]
+###### Art. 103a Personnes morales poursuivant des buts idéaux[^107]
 
 <sup>1</sup> Sont exonérés de l'impôt les bénéfices des personnes morales qui poursuivent des buts idéaux pour autant qu'ils n'excèdent pas 20'000 francs et qu'ils soient affectés exclusivement et irrévocablement à ces buts.
 
-###### Art. 104 Déduction des pertes[^110]
+###### Art. 104 Déduction des pertes[^108]
 
 <sup>1</sup> Les pertes des sept exercices précédant la période fiscale (art. 119) peuvent être déduites du bénéfice net de cette période, à condition qu'elles n'aient pas pu être prises en considération lors du calcul du bénéfice net imposable de ces périodes.
 
@@ -1376,13 +1391,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 #### Section I Sociétés de capitaux et coopératives
 
-###### Art. 105 Taux[^111]
+###### Art. 105 Taux[^109]
 
 <sup>1</sup> L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 3 1/3% du bénéfice net. L'article 277c demeure réservé.
 
 <sup>2</sup> Le taux de l'impôt peut être majoré dans des cas particuliers en lien avec les relations internationales.
 
-###### Art. 106 Réduction d'impôt en cas de participations[^112]
+###### Art. 106 Réduction d'impôt en cas de participations[^110]
 
 <sup>1</sup> Dans les cas suivants, l'impôt sur le bénéfice d'une société de capitaux ou d'une société coopérative est réduit proportionnellement au rapport entre le rendement net des droits de participation et le bénéfice net total :
 
@@ -1390,7 +1405,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 - b. elle participe pour 10% au moins au bénéfice et aux réserves d'une autre société ;
 - c. elle détient des droits de participation d'une valeur vénale de un million de francs au moins.
 
-###### Art. 107 Rendement net des participations[^113]
+###### Art. 107 Rendement net des participations[^111]
 
 <sup>1</sup> Le rendement net des participations au sens de l'article 106 correspond au revenu de ces participations diminué des frais de financement y relatifs et d'une contribution de 5% destinée à la couverture des frais d'administration, sous réserve de la preuve de frais d'administration effectifs inférieurs ou supérieurs à ce taux. Sont réputés frais de financement les intérêts passifs, ainsi que les autres frais qui sont économiquement assimilables à des intérêts passifs. Font également partie du revenu des participations les bénéfices en capital provenant de participations, ainsi que le produit de la vente de droits de souscription y relatifs. L'article 270 est réservé.
 
@@ -1408,18 +1423,18 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> Les transactions qui se traduisent au sein du groupe par une économie d'impôt injustifiée entraînent une rectification du bénéfice imposable ou une diminution de la réduction. L'économie d'impôt est injustifiée lorsque les bénéfices en capital et les pertes en capital ou les amortissements relatifs à des participations au sens des articles 99, 106 et 107 sont en relation de cause à effet.
 
-<sup>6</sup> En ce qui concerne les sociétés mères de banques d'importance systémique au sens de l'article 7, alinéa 1 de la loi du 8 novembre 1934 sur les banques (LB)[^114], ne sont pas pris en compte pour le calcul du rendement net au sens de l'alinéa 1 les frais de financement relatifs aux emprunts suivants et la créance inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant des emprunts suivants :
+<sup>6</sup> En ce qui concerne les sociétés mères de banques d'importance systémique au sens de l'article 7, alinéa 1 de la loi du 8 novembre 1934 sur les banques (LB)[^112], ne sont pas pris en compte pour le calcul du rendement net au sens de l'alinéa 1 les frais de financement relatifs aux emprunts suivants et la créance inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant des emprunts suivants :
 
 - a. emprunts à conversion obligatoire et emprunts assortis d'un abandon de créances visés à l'article 11, alinéa 4, LB ;
 - b. instruments de dette destinés à absorber les pertes en présence de mesures en cas d'insolvabilité au sens des articles 28 à 32 LB.
 
 #### Section II Régimes spéciaux
 
-###### Art. 108 ...[^115]
+###### Art. 108 ...[^113]
 
 <sup>1</sup> ...
 
-###### Art. 109 ...[^116]
+###### Art. 109 ...[^114]
 
 <sup>1</sup> ...
 
@@ -1430,13 +1445,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> ...
 
-###### Art. 110 ...[^117]
+###### Art. 110 ...[^115]
 
 <sup>1</sup> ...
 
-#### Section III Associations, fondations, autres personnes morales et placements collectifs pour leurs immeubles en propriété directe[^118]
+#### Section III Associations, fondations, autres personnes morales et placements collectifs pour leurs immeubles en propriété directe[^116]
 
-###### Art. 111 Associations, fondations, autres personnes morales et placements collectifs de capitaux[^119]
+###### Art. 111 Associations, fondations, autres personnes morales et placements collectifs de capitaux[^117]
 
 <sup>1</sup> L'impôt sur le bénéfice des associations, fondations et autres personnes morales est de 3 1/3% du bénéfice net.
 
@@ -1456,7 +1471,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 #### Section II Sociétés de capitaux et coopératives
 
-###### Art. 113 Définition du capital propre[^120]
+###### Art. 113 Définition du capital propre[^118]
 
 <sup>1</sup> Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le capital-actions ou le capital social libéré, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés. L'article 117 est réservé.
 
@@ -1474,19 +1489,19 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> La fortune nette est déterminée conformément aux dispositions applicables aux personnes physiques.
 
-#### Section IV Associations, fondations, autres personnes morales et placements collectifs pour leurs immeubles en propriété directe[^121]
+#### Section IV Associations, fondations, autres personnes morales et placements collectifs pour leurs immeubles en propriété directe[^119]
 
-###### Art. 116 Associations, fondations, autres personnes morales et placements collectifs de capitaux[^122]
+###### Art. 116 Associations, fondations, autres personnes morales et placements collectifs de capitaux[^120]
 
-<sup>1</sup> Le capital propre imposable des associations, fondations, autres personnes morales et placements collectifs pour leurs immeubles en propriété directe correspond à leur fortune nette, déterminée conformément aux dispositions applicables aux personnes physiques, y compris pour le maximum d'imposition prévu à l'article 8 de la loi du 5 décembre 1956 sur les impôts communaux (LICom)[^123] .
+<sup>1</sup> Le capital propre imposable des associations, fondations, autres personnes morales et placements collectifs pour leurs immeubles en propriété directe correspond à leur fortune nette, déterminée conformément aux dispositions applicables aux personnes physiques, y compris pour le maximum d'imposition prévu à l'article 8 de la loi du 5 décembre 1956 sur les impôts communaux (LICom)[^121] .
 
 ### Chapitre II Calcul de l'impôt
 
-###### Art. 117 ...[^124]
+###### Art. 117 ...[^122]
 
 <sup>1</sup> ...
 
-###### Art. 118 Taux[^125]
+###### Art. 118 Taux[^123]
 
 <sup>1</sup> L'impôt sur le capital est de 0,6‰ du capital propre imposable.
 
@@ -1498,13 +1513,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> N'est imposable que le 50% du capital propre afférent aux droits de participation visés à l'article 106, aux droits visés à l'article 94a ainsi qu'aux prêts consentis à des sociétés du groupe.
 
-###### Art. 118a Imputation de l'impôt[^126]
+###### Art. 118a Imputation de l'impôt[^124]
 
 <sup>1</sup> L'impôt sur le bénéfice dû par les sociétés de capitaux et les sociétés coopératives est imputé sur l'impôt sur le capital.
 
 ## Titre IV Imposition dans le temps
 
-###### Art. 119 Période fiscale[^127]
+###### Art. 119 Période fiscale[^125]
 
 <sup>1</sup> L'impôt sur le bénéfice net et sur le capital propre sont fixés et prélevés pour chaque période fiscale.
 
@@ -1512,13 +1527,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Chaque année civile, excepté l'année de fondation, les contribuables doivent procéder à la clôture de leurs comptes et établir un bilan et un compte de résultats. Les comptes doivent être également clos en cas de transfert du siège, de l'administration, d'une entreprise ou d'un établissement stable hors de Suisse, ainsi qu'à la fin de la liquidation.
 
-###### Art. 120 Calcul du bénéfice net[^128]
+###### Art. 120 Calcul du bénéfice net[^126]
 
 <sup>1</sup> L'impôt sur le bénéfice net est calculé sur la base du bénéfice net réalisé pendant la période fiscale.
 
 <sup>2</sup> Lors de la liquidation d'une personne morale ou du transfert à l'étranger de son siège, de son administration, d'une entreprise ou d'un établissement stable, les réserves latentes constituées au moyen de bénéfices non soumis à l'impôt sont imposées avec le bénéfice net du dernier exercice.
 
-###### Art. 121 Détermination du capital propre[^129]
+###### Art. 121 Détermination du capital propre[^127]
 
 <sup>1</sup> Le capital propre imposable est fixé sur la base de son état à la fin de la période fiscale.
 
@@ -1530,7 +1545,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ## Titre V Impôt minimum
 
-###### Art. 123 Objet de l'impôt[^130]
+###### Art. 123 Objet de l'impôt[^128]
 
 <sup>1</sup> Les personnes morales qui exploitent une entreprise doivent payer au minimum un impôt calculé sur leurs recettes brutes et leurs capitaux investis. Cet impôt est dû en lieu et place des impôts perçus en application de l'article 92 s'il est plus élevé que ces derniers.
 
@@ -1554,7 +1569,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Lorsque l'entreprise s'exploite dans des immeubles appartenant à autrui, les loyers, capitalisés au taux de 10%, sont ajoutés aux capitaux investis.
 
-###### Art. 126 Taux[^131]
+###### Art. 126 Taux[^129]
 
 <sup>1</sup> L'impôt minimum se calcule au taux de 0,05‰ sur les recettes brutes provenant du commerce de gros, de 0,14‰ sur celles des entreprises de fabrication et de 0,28‰ sur les autres recettes brutes. L'article 277d demeure réservé.
 
@@ -1562,7 +1577,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> L'impôt minimum se calcule au taux de 0,1‰ sur les capitaux investis, cet élément de l'impôt ne devant en aucun cas dépasser l'impôt sur les recettes brutes.
 
-###### Art. 127 Dispense de l'impôt[^132]
+###### Art. 127 Dispense de l'impôt[^130]
 
 <sup>1</sup> Les entreprises nouvellement créées sont dispensées de l'impôt minimum pendant les deux premiers exercices commerciaux de leur existence.
 
@@ -1578,17 +1593,17 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> L'impôt est dû par les personnes morales propriétaires de l'immeuble au début de l'année, pour l'année civile entière.
 
-<sup>3</sup> Il n'est pas tenu compte d'un changement de l'affectation de l'immeuble en cours d'année[^133] .
+<sup>3</sup> Il n'est pas tenu compte d'un changement de l'affectation de l'immeuble en cours d'année[^131] .
 
 ###### Art. 129 Remboursement de l'impôt
 
-<sup>1</sup> En cas d'aliénation d'un immeuble ou d'une partie d'immeuble entraînant le paiement d'un droit de mutation, l'impôt complémentaire est remboursé à l'aliénateur, mais au plus jusqu'à concurrence de quinze fois son montant annuel. En aucun cas la somme à rembourser ne pourra excéder le montant du droit de mutation payé[^133] .
+<sup>1</sup> En cas d'aliénation d'un immeuble ou d'une partie d'immeuble entraînant le paiement d'un droit de mutation, l'impôt complémentaire est remboursé à l'aliénateur, mais au plus jusqu'à concurrence de quinze fois son montant annuel. En aucun cas la somme à rembourser ne pourra excéder le montant du droit de mutation payé[^131] .
 
 # Partie IV Imposition à la source des personnes physiques et morales
 
 ## Titre I Personnes physiques domiciliées ou en séjour dans le canton au regard du droit fiscal
 
-###### Art. 130 Personnes soumises à l'impôt à la source[^134]
+###### Art. 130 Personnes soumises à l'impôt à la source[^132]
 
 <sup>1</sup> Les travailleurs étrangers qui, sans être au bénéfice d'un permis d'établissement, sont, au regard du droit fiscal, domiciliés ou en séjour dans le canton, sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus imposés dans le cadre de la procédure simplifiée selon l'article 137b.
 
@@ -1596,7 +1611,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> La situation personnelle prise en compte pour l'assujettissement à l'imposition à la source est celle qui existe au moment où la prestation est acquise au travailleur.
 
-###### Art. 131 Prestations imposables[^135]
+###### Art. 131 Prestations imposables[^133]
 
 <sup>1</sup> L'impôt est calculé sur le revenu brut.
 
@@ -1608,7 +1623,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les prestations en nature et les pourboires sont évalués, en règle générale, selon les normes de l'assurance-vieillesse et survivants fédérale.
 
-###### Art. 132 Principes régissant l'établissement des barèmes[^136]
+###### Art. 132 Principes régissant l'établissement des barèmes[^134]
 
 <sup>1</sup> Le Conseil d'Etat fixe le barème des retenues d'après les taux de l'impôt sur le revenu des personnes physiques (art. 47). Les taux prévus aux articles 48 et 49 sont applicables aux prestations en capital à l'exclusion de celles fondées selon l'article 131, alinéa 2, lettre c.
 
@@ -1616,7 +1631,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> L'impôt est réparti entre l'Etat et les communes intéressées en fonction des coefficients retenus pour l'établissement du barème.
 
-###### Art. 133 Structure du barème[^137]
+###### Art. 133 Structure du barème[^135]
 
 <sup>1</sup> Le barème tient compte de manière forfaitaire des frais professionnels (art. 30), des primes et cotisations d'assurance (art. 37, al. 1, let. d, f et g), ainsi que de la situation de famille (art. 42 à 43). L'Administration cantonale des impôts publie le montant des différents forfaits.
 
@@ -1624,11 +1639,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> L'Administration fédérale des contributions (AFC) fixe avec les cantons de manière uniforme, d'une part, comment notamment le 13<sup>e</sup> salaire, les gratifications, les horaires variables, le travail rémunéré à l'heure, le travail à temps partiel ou l'activité lucrative accessoire ainsi que les prestations au sens de l'article 18, alinéa 3, LAVS doivent être pris en compte et, d'autre part, quels sont les éléments déterminants pour le calcul du taux de l'impôt. Elle fixe aussi avec les cantons la procédure à suivre en cas de changement de tarif, d'adaptation ou de correction rétroactive des salaires ainsi que de prestations fournies avant ou après l'engagement.
 
-###### Art. 134 Impôts pris en considération[^138]
+###### Art. 134 Impôts pris en considération[^136]
 
 <sup>1</sup> A défaut d'une taxation ordinaire ultérieure, l'impôt à la source se substitue aux impôts fédéral, cantonal et communal sur le revenu de l'activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n'est accordée.
 
-###### Art. 135 Collaboration du débiteur de la prestation imposable[^139]
+###### Art. 135 Collaboration du débiteur de la prestation imposable[^137]
 
 <sup>1</sup> Le débiteur de la prestation imposable a l'obligation :
 
@@ -1646,7 +1661,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> L'Administration cantonale des impôts établit chaque année le décompte des parts respectives des cantons et des communes.
 
-###### Art. 137 Taxation ordinaire ultérieure obligatoire[^140]
+###### Art. 137 Taxation ordinaire ultérieure obligatoire[^138]
 
 <sup>1</sup> Les personnes imposées à la source en vertu de l'article 130, alinéa 1, sont soumises à une taxation ordinaire ultérieure :
 
@@ -1661,7 +1676,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> Le montant de l'impôt perçu à la source est imputé sans intérêts.
 
-###### Art. 137a Taxation ordinaire ultérieure sur demande[^141]
+###### Art. 137a Taxation ordinaire ultérieure sur demande[^139]
 
 <sup>1</sup> Les personnes imposées à la source en vertu de l'article 130, alinéa 1, qui ne remplissent aucune des conditions fixées à l'art. 137, alinéa 1, peuvent, si elles en font la demande, être soumises à une taxation ultérieure selon la procédure ordinaire.
 
@@ -1673,7 +1688,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> Le montant de l'impôt perçu à la source est imputé sans intérêts.
 
-###### Art. 137b Procédure simplifiée[^142]
+###### Art. 137b Procédure simplifiée[^140]
 
 <sup>1</sup> Pour les petites rémunérations provenant d'une activité lucrative dépendante, l'impôt est prélevé à la source au taux fixe de 4.5% sans tenir compte des autres revenus, ni d'éventuels frais professionnels ou déductions sociales, à la condition que l'employeur paie l'impôt dans le cadre de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale du 17 juin 2005 concernant des mesures en matière de lutte contre le travail au noir (loi fédérale sur le travail au noir LTN).
 
@@ -1688,7 +1703,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> ...
 
-###### Art. 137c Obligations en procédure simplifiée[^143]
+###### Art. 137c Obligations en procédure simplifiée[^141]
 
 <sup>1</sup> Dans la procédure simplifiée selon l'article 137b, l'employeur est tenu :
 
@@ -1703,13 +1718,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> Le droit à une commission de perception selon l'article 135, alinéa 4, est transféré à la caisse de compensation AVS compétente.
 
-## Titre II Personnes physiques qui ne sont ni domiciliés ni en séjour en Suisse au regard du droit fiscal et personnes morales qui n'ont ni leur siège ni leur administration effective en Suisse [^144]
+## Titre II Personnes physiques qui ne sont ni domiciliés ni en séjour en Suisse au regard du droit fiscal et personnes morales qui n'ont ni leur siège ni leur administration effective en Suisse [^142]
 
-###### Art. 138 Travailleurs[^145]
+###### Art. 138 Travailleurs[^143]
 
 <sup>1</sup> Les travailleurs qui, sans être domiciliés ni en séjour en Suisse au regard du droit fiscal, exercent une activité lucrative dépendante dans le canton pendant de courtes périodes, durant la semaine ou comme frontaliers, ou comme employés exerçant une activité dirigeante pour le compte d'une entreprise ayant son siège ou un établissement stable dans le canton, sont soumis à l'impôt à la source sur le revenu de leur activité conformément aux articles 130, 131, 132 et 133. En sont exclus les revenus soumis à l'imposition selon la procédure simplifiée de l'article 137b.
 
-###### Art. 139 Artistes, sportifs et conférenciers[^146]
+###### Art. 139 Artistes, sportifs et conférenciers[^144]
 
 <sup>1</sup> S'ils sont domiciliés à l'étranger, les artistes tels que les artistes de théâtre, de cinéma, de radio, de télévision, de spectacles de variétés et les musiciens, ainsi que les sportifs et conférenciers, doivent l'impôt sur le revenu de leur activité personnelle dans le canton, y compris les indemnités qui y sont liées. Il en va de même pour les revenus et indemnités qui ne sont pas versés à l'artiste, au sportif ou au conférencier lui-même, mais au tiers qui a organisé ces activités.
 
@@ -1722,7 +1737,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> L'organisateur du spectacle est solidairement responsable du paiement de l'impôt.
 
-###### Art. 140 Administrateurs[^147]
+###### Art. 140 Administrateurs[^145]
 
 <sup>1</sup> Les personnes domiciliées à l'étranger qui sont membres de l'administration ou de la direction de personnes morales ayant leur siège ou leur administration effective dans le canton doivent l'impôt sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés. Il en va de même si ces rémunérations sont versées à un tiers.
 
@@ -1748,29 +1763,29 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Le taux de l'impôt est prévu par la loi annuelle d'impôt . Pour les prestations en capital, il est calculé conformément à l'article 49.
 
-###### Art. 143a Bénéficiaires de remboursement de cotisations AVS[^148]
+###### Art. 143a Bénéficiaires de remboursement de cotisations AVS[^146]
 
 <sup>1</sup> Les bénéficiaires de prestations au sens de l'article 18, alinéa 3 de la loi fédérale sur l'assurance-vieillesse et survivants du 20 décembre 1946, sont soumis à l'impôt à la source sur ces prestations conformément aux articles 131 et 132.
 
-###### Art. 144 Travailleurs dans une entreprise de transports internationaux[^149]
+###### Art. 144 Travailleurs dans une entreprise de transports internationaux[^147]
 
 <sup>1</sup> Les personnes domiciliées à l'étranger, qui, travaillant dans le trafic international, à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou un établissement stable dans le canton doivent l'impôt sur ces prestations conformément aux articles 130, 131, 132 et 133 ; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
 
-###### Art. 144a Bénéficiaires de participations de collaborateur[^150]
+###### Art. 144a Bénéficiaires de participations de collaborateur[^148]
 
 <sup>1</sup> Les personnes domiciliées à l'étranger au moment où elles perçoivent des avantages appréciables en argent provenant de participations de collaborateur au sens de l'article 20b, alinéa 3 sont imposées proportionnellement sur ces avantages en vertu de l'article 20d.
 
 <sup>2</sup> Le taux de l'impôt est prévu par la loi annuelle d'impôt.
 
-###### Art. 145 Définition[^151]
+###### Art. 145 Définition[^149]
 
 <sup>1</sup> Sont considérés comme contribuables domiciliés à l'étranger, au sens des articles 139 à 144a, les personnes physiques qui ne sont ni domiciliées, ni en séjour en Suisse au regard du droit fiscal, ainsi que les personnes morales qui n'ont ni leur siège, ni leur administration effective en Suisse.
 
-###### Art. 146 Impôts pris en considération[^152]
+###### Art. 146 Impôts pris en considération[^150]
 
 <sup>1</sup> L'impôt à la source se substitue aux impôts fédéral, cantonal et communal perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n'est accordée.
 
-###### Art. 146a Taxation ordinaire ultérieure sur demande[^153]
+###### Art. 146a Taxation ordinaire ultérieure sur demande[^151]
 
 <sup>1</sup> Les personnes soumises à l'impôt à la source en vertu de l'article 138 et de l'article 144, peuvent demander, au plus tard le 31 mars de l'année suivant l'année fiscale concernée, une taxation ordinaire ultérieure pour chaque période fiscale dans un des cas suivants :
 
@@ -1782,19 +1797,19 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Le Département fédéral des finances précise, en collaboration avec les cantons, les conditions fixées à l'alinéa 1 et règle la procédure.
 
-###### Art. 146b Taxation ordinaire ultérieure d'office[^154]
+###### Art. 146b Taxation ordinaire ultérieure d'office[^152]
 
 <sup>1</sup> En cas de situation problématique manifeste, notamment en ce qui concerne les déductions forfaitaires calculées dans le taux d'imposition à la source, l'autorité fiscale peut demander d'office une taxation ordinaire ultérieure en faveur ou en défaveur du contribuable.
 
 <sup>2</sup> Le Département fédéral des finances définit les conditions en collaboration avec les cantons.
 
-###### Art. 147 Collaboration du débiteur de la prestation imposable[^155]
+###### Art. 147 Collaboration du débiteur de la prestation imposable[^153]
 
 <sup>1</sup> Les dispositions de l'article 135 sont applicables.
 
 <sup>2</sup> Au surplus le débiteur des prestations imposables a l'obligation de verser la part proportionnelle de l'impôt sur les options de collaborateur exercées à l'étranger ; l'employeur doit la part proportionnelle de l'impôt même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
 
-###### Art. 147a Représentation obligatoire[^156]
+###### Art. 147a Représentation obligatoire[^154]
 
 <sup>1</sup> Les autorités fiscales peuvent exiger que le contribuable qui a son domicile ou son siège à l'étranger désigne un représentant en Suisse.
 
@@ -1808,13 +1823,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 149 Dispositions d'application
 
-<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application relatives à l'imposition à la source des personnes physiques et morales[^157] .
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application relatives à l'imposition à la source des personnes physiques et morales[^155] .
 
 # Partie V Procédure
 
 ## Titre I Autorités
 
-###### Art. 150 Autorités de surveillance[^158]
+###### Art. 150 Autorités de surveillance[^156]
 
 <sup>1</sup> Le Conseil d'Etat arrête les dispositions d'exécution de la loi. Il procède aux engagements de sa compétence.
 
@@ -1824,7 +1839,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> L'Administration cantonale des impôts dirige et surveille les autorités chargées d'appliquer la loi. Elle donne les instructions nécessaires pour assurer une application juste et uniforme de la loi et de ses dispositions d'exécution.
 
-###### Art. 152 Autorités de taxation[^159]
+###### Art. 152 Autorités de taxation[^157]
 
 <sup>1</sup> Les autorités de taxation comprennent :
 
@@ -1836,7 +1851,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Chaque municipalité désigne un délégué, ou deux délégués chargés d'examiner les déclarations des contribuables de sa commune, de renseigner l'Office d'impôt de district et l'Office d'impôt des personnes morales, ainsi que d'assurer la liaison avec la municipalité.
 
-###### Art. 153 Offices d'impôt de district; Office d'impôt des personnes morales[^160]
+###### Art. 153 Offices d'impôt de district; Office d'impôt des personnes morales[^158]
 
 <sup>1</sup> Les Offices d'impôt de district et l'Office d'impôt des personnes morales sont dirigés par le préposé aux impôts.
 
@@ -1844,7 +1859,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Le Conseil d'Etat peut, selon les besoins, créer deux ou plusieurs Offices d'impôt dans le même district, ou étendre à deux ou plusieurs districts la compétence territoriale d'un Office d'impôt.
 
-###### Art. 155 Autorités de perception[^161]
+###### Art. 155 Autorités de perception[^159]
 
 <sup>1</sup> L'Administration cantonale des impôts, les Offices d'impôt de district et l'Office d'impôt des personnes morales sont chargés de percevoir les impôts. Ils ont qualité de mandataire légal du canton tant dans les procédures de recouvrement que dans les procédures associées, y compris lorsque l'Etat perçoit les impôts communaux.
 
@@ -1852,7 +1867,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre I Devoirs des autorités
 
-###### Art. 156 Récusation[^162]
+###### Art. 156 Récusation[^160]
 
 <sup>1</sup> La récusation des autorités fiscales est traitée conformément à la loi sur la procédure administrative[^14] .
 
@@ -1860,9 +1875,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les litiges en matière de récusation sont tranchés par le département en charge des finances. Ces décisions peuvent faire l'objet d'un recours, conformément à la loi sur la procédure administrative.
 
-###### Art. 157 Secret fiscal[^163]
+###### Art. 157 Secret fiscal[^161]
 
-<sup>1</sup> Les personnes chargées de l'application de la présente loi ou qui y collaborent doivent garder le secret sur les faits dont elles ont connaissance dans l'exercice de leurs fonctions ainsi que sur les délibérations des autorités et refuser aux tiers la consultation des dossiers fiscaux. Les dispositions de la loi sur le personnel de l'Etat de Vaud[^164] et de la loi sur l'information[^165] , ainsi que celles du Code pénal suisse[^166] sont applicables.
+<sup>1</sup> Les personnes chargées de l'application de la présente loi ou qui y collaborent doivent garder le secret sur les faits dont elles ont connaissance dans l'exercice de leurs fonctions ainsi que sur les délibérations des autorités et refuser aux tiers la consultation des dossiers fiscaux. Les dispositions de la loi sur le personnel de l'Etat de Vaud[^162] et de la loi sur l'information[^163] , ainsi que celles du Code pénal suisse[^164] sont applicables.
 
 <sup>2</sup> Des renseignements peuvent être communiqués dans la mesure où une base légale fédérale ou cantonale le prévoit expressément.
 
@@ -1882,7 +1897,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Les renseignements des autorités, organes et établissements de l'Etat et des communes sont donnés gratuitement aux autorités chargées de l'application de la présente loi.
 
-###### Art. 159a Traitement des données[^167]
+###### Art. 159a Traitement des données[^165]
 
 <sup>1</sup> L'Administration fédérale des contributions et les autorités citées à l'article 158 échangent les données qui peuvent être utiles à l'accomplissement de leurs tâches. Les autorités citées à l'article 159 communiquent aux autorités chargées de l'exécution de la présente loi les données qui peuvent être importantes pour son exécution.
 
@@ -1921,25 +1936,25 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Les offres de preuves du contribuable doivent être acceptées, à condition qu'elles soient propres à établir des faits pertinents pour la taxation.
 
-###### Art. 163 Notification[^168]
+###### Art. 163 Notification[^166]
 
 <sup>1</sup> Les décisions sont notifiées selon les dispositions de la loi sur la procédure administrative[^14] .
 
 <sup>2</sup> Lorsque le contribuable n'a ni domicile connu, ni représentant en Suisse, les décisions et prononcés peuvent lui être notifiés valablement par publication dans la « Feuille des avis officiels ».
 
-###### Art. 164 Représentation[^169]
+###### Art. 164 Représentation[^167]
 
 <sup>1</sup> La représentation devant les autorités chargées de l'application de la présente loi est régie par la loi sur la procédure administrative[^14] .
 
 <sup>2</sup> …
 
-###### Art. 165 ...[^170]
+###### Art. 165 ...[^168]
 
 <sup>1</sup> ...
 
 ### Chapitre IV Délais
 
-###### Art. 166 Principes[^171]
+###### Art. 166 Principes[^169]
 
 <sup>1</sup> Les principes relatifs aux délais, à leur computation et à leur prolongation sont régis par la loi sur la procédure administrative[^14] .
 
@@ -1947,9 +1962,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> …
 
-###### Art. 167 …[^172]
+###### Art. 167 …[^170]
 
-###### Art. 168 Restitution[^173]
+###### Art. 168 Restitution[^171]
 
 <sup>1</sup> La restitution de délai est régie par la loi sur la procédure administrative[^14] .
 
@@ -1959,9 +1974,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre V Prescription du droit de taxer
 
-###### Art. 169 …[^174]
+###### Art. 169 …[^172]
 
-###### Art. 170 Prescription du droit de taxer[^175]
+###### Art. 170 Prescription du droit de taxer[^173]
 
 <sup>1</sup> Le droit de procéder à la taxation se prescrit par cinq ans à compter de la fin de la période fiscale. Les articles 208 et 254 sont réservés.
 
@@ -2002,7 +2017,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 #### Section II Collaboration du contribuable
 
-###### Art. 173 Forme, contenu et envoi des formules de déclaration d'impôt[^176]
+###### Art. 173 Forme, contenu et envoi des formules de déclaration d'impôt[^174]
 
 <sup>1</sup> Toute personne physique et morale qui remplit les conditions d'assujettissement à l'un des impôts prévus par la loi doit déposer une déclaration complète et exacte sur la formule établie par le Département des finances.
 
@@ -2012,11 +2027,11 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Les formules de déclaration des personnes morales sont remises après la clôture de l'exercice commercial. Les personnes morales qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans un délai raisonnable.
 
-###### Art. 174 Dépôt des déclarations[^177]
+###### Art. 174 Dépôt des déclarations[^175]
 
 <sup>1</sup> La déclaration, signée personnellement par le contribuable, doit être renvoyée avec les annexes prescrites, dans le délai fixé par le Département des finances, à l'adresse indiquée.
 
-<sup>1bis</sup> Le contribuable peut également déposer sa déclaration d'impôt par voie électronique. L'autorité fiscale lui fait parvenir un résumé de cette déclaration par le même canal et, à sa demande, par courrier dans les 10 jours. Faute de réclamation ou de nouvelle déclaration dans un délai de 10 jours, la déclaration d'impôt est réputée valablement déposée.
+<sup>1bis</sup> Le contribuable peut également déposer sa déclaration d'impôt par voie électronique. L'autorité fiscale lui fait parvenir un résumé de cette déclaration par le même canal et, à sa demande, par courrier dans les 6 jours. Faute de réclamation ou de nouvelle déclaration dans un délai de 6 jours, la déclaration d'impôt est réputée valablement déposée.
 
 <sup>2</sup> La personne qui conteste être contribuable doit exposer les motifs pour lesquels elle estime ne pas être astreinte à l'impôt.
 
@@ -2024,34 +2039,34 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Si le contribuable ne dépose pas de déclaration dans les délais prescrits, l'autorité de taxation lui adresse une sommation l'invitant à déposer sa déclaration dans un délai de trente jours.
 
-###### Art. 175 Annexes[^178]
+###### Art. 175 Annexes[^176]
 
 <sup>1</sup> Les personnes physiques doivent joindre à leur déclaration d'impôt les pièces demandées par l'autorité fiscale.
 
 <sup>2</sup> Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration :
 
 - a. les comptes annuels signés (bilan, compte de résultats) concernant la période fiscale ou
-- b. en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 CO[^40] : un relevé des recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.
+- b. en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 CO[^38] : un relevé des recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale.
 
 <sup>3</sup> …
 
 <sup>4</sup> Les contribuables qui déposent leur déclaration par voie électronique (art. 174, al. 1bis) doivent envoyer les pièces prévues aux alinéas 1 et 2 par voie électronique ou par courrier à l'adresse indiquée.
 
-###### Art. 176 Collaboration ultérieure[^179]
+###### Art. 176 Collaboration ultérieure[^177]
 
 <sup>1</sup> Le contribuable doit faire tout ce qui est nécessaire pour assurer une taxation complète et exacte.
 
 <sup>2</sup> Sur demande de l'autorité de taxation, il doit notamment fournir des renseignements oraux ou écrits, présenter ses livres comptables, les pièces justificatives et autres attestations ainsi que les pièces concernant ses relations d'affaires.
 
-<sup>3</sup> Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant dix ans les livres ou les relevés prévus à l'article 175, alinéa 2, ainsi que les pièces justificatives en relation avec leur activité. Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f CO[^40].
+<sup>3</sup> Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant dix ans les livres ou les relevés prévus à l'article 175, alinéa 2, ainsi que les pièces justificatives en relation avec leur activité. Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f CO[^38].
 
-###### Art. 176a Obligation d'être représenté[^180]
+###### Art. 176a Obligation d'être représenté[^178]
 
 <sup>1</sup> Les autorités fiscales peuvent exiger que le contribuable qui a son domicile ou son siège à l'étranger désigne un représentant en Suisse.
 
 #### Section III Attestations de tiers
 
-###### Art. 177 Attestations de tiers[^181]
+###### Art. 177 Attestations de tiers[^179]
 
 <sup>1</sup> Doivent donner des attestations écrites au contribuable :
 
@@ -2071,7 +2086,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 #### Section V Informations de tiers
 
-###### Art. 179 Informations de tiers[^182]
+###### Art. 179 Informations de tiers[^180]
 
 <sup>1</sup> Doivent produire une attestation à l'autorité de taxation pour chaque période fiscale :
 
@@ -2080,13 +2095,14 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 - c. les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l'importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société ;
 - d. les employeurs, sur le montant des prestations faites à leur personnel, au moyen d'une copie des certificats de salaire ;
 - e. les employeurs, sur les avantages appréciables en argent dérivant de participations de collaborateur proprement dites ainsi que sur l'attribution et l'exercice d'options de collaborateur.
+- f. les caisses de chômage publiques et privées agrées, sur les prestations reçues en application de l'article 97a, alinéa 1, lettre cbis de la loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (loi sur l'assurance-chômage, LACI).
 
 <sup>1bis</sup> Les délais pour remettre les attestations sont les suivants :
 
 - alinéa 1, lettres a et c : 6 mois après la fin de la période fiscale ;
-- alinéa 1, lettre d : au 28 février de l'année qui suit la période fiscale.
+- alinéa 1, lettre d et f : au 28 février de l'année qui suit la période fiscale.
 
-<sup>2</sup> Un double des attestations mentionnées à l'alinéa 1, lettres a à c et e, respectivement l'original du certificat de salaire (al. 1, let. d) doit être adressé au contribuable.
+<sup>2</sup> Un double des attestations mentionnées à l'alinéa 1, lettres a à c, e et f, respectivement l'original du certificat de salaire (al. 1, let. d) doit être adressé au contribuable.
 
 <sup>3</sup> Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe (art. 84, al. 2) doivent remettre aux autorités fiscales, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l'imposition de ces immeubles et de leur rendement.
 
@@ -2098,13 +2114,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Elle effectue la taxation d'office sur la base d'une appréciation consciencieuse si, malgré sommation, le contribuable n'a pas satisfait à ses obligations de procédure ou que les éléments imposables ne peuvent être déterminés avec toute la précision voulue en l'absence de données suffisantes. Elle peut prendre en considération les coefficients expérimentaux, l'évolution de fortune et le train de vie du contribuable.
 
-###### Art. 181 Notification[^183]
+###### Art. 181 Notification[^181]
 
 <sup>1</sup> Les décisions de taxation sont notifiées par écrit au contribuable. Elles indiquent les éléments imposables (revenu et fortune imposables, bénéfice net et capital propre imposables), le taux et le montant de l'impôt.
 
 <sup>2</sup> Lorsque la taxation s'écarte de la déclaration, la décision en indique brièvement les motifs.
 
-###### Art. 182 Contrôle[^184]
+###### Art. 182 Contrôle[^182]
 
 <sup>1</sup> Chaque contribuable peut être entendu par l'autorité de taxation, afin de fournir la justification complète et détaillée de sa déclaration.
 
@@ -2112,23 +2128,23 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Si, lors du contrôle, l'autorité de taxation découvre des indices de soustraction d'impôt, les dispositions de la sixième partie sont applicables.
 
-### Chapitre IV Résultats de la taxation[^185]
+### Chapitre IV Résultats de la taxation[^183]
 
-###### Art. 183 Communication des résultats[^186]
+###### Art. 183 Communication des résultats[^184]
 
 <sup>1</sup> Les résultats de la taxation sont transmis à la commune intéressée.
 
 ###### Art. 184 Consultation
 
-<sup>1</sup> Toute personne peut consulter le résultat de la taxation des contribuables, dans les formes et aux conditions fixées par le Conseil d'Etat[^187] .
+<sup>1</sup> Toute personne peut consulter le résultat de la taxation des contribuables, dans les formes et aux conditions fixées par le Conseil d'Etat[^185] .
 
 ### Chapitre V Réclamation
 
-###### Art. 185 Principe[^188]
+###### Art. 185 Principe[^186]
 
 <sup>1</sup> Le contribuable peut former une réclamation contre la décision de l'autorité de taxation, à l'exclusion des décisions fixant le for fiscal et celles relatives à la récusation. Ce droit appartient également à toute personne qui conteste être contribuable.
 
-###### Art. 186 Forme et délai[^189]
+###### Art. 186 Forme et délai[^187]
 
 <sup>1</sup> La réclamation s'exerce par acte écrit, adressé à l'autorité de taxation dans les trente jours dès la notification de la décision attaquée.
 
@@ -2144,7 +2160,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Lorsque l'autorité de taxation ne peut pas liquider le cas, elle transmet le dossier, avec son rapport, à l'Administration cantonale des impôts.
 
-###### Art. 188 Examen par l'Administration cantonale des impôts[^190]
+###### Art. 188 Examen par l'Administration cantonale des impôts[^188]
 
 <sup>1</sup> L'Administration cantonale des impôts élucide les faits. Elle convoque le contribuable si elle le juge nécessaire ou s'il le demande. Elle arrête des propositions de règlement qu'elle soumet au contribuable. S'il les admet, la réclamation tombe.
 
@@ -2172,7 +2188,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Le contribuable et le débiteur des prestations imposables doivent donner, sur demande, tous renseignements oraux ou écrits sur les éléments déterminants pour la perception de l'impôt à la source. Les articles 172 à 179 s'appliquent par analogie.
 
-###### Art. 191 Décision[^191]
+###### Art. 191 Décision[^189]
 
 <sup>1</sup> Le contribuable peut, jusqu'au 31 mars de l'année fiscale qui suit l'échéance de la prestation, exiger que l'autorité de taxation rende une décision relative à l'existence et l'étendue de l'assujettissement :
 
@@ -2183,7 +2199,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Le débiteur de la prestation imposable est tenu d'opérer la retenue jusqu'à l'entrée en force de la décision.
 
-###### Art. 192 Paiement complémentaire et restitution d'impôt[^192]
+###### Art. 192 Paiement complémentaire et restitution d'impôt[^190]
 
 <sup>1</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n'en a effectué aucune, l'autorité de taxation l'oblige à s'acquitter de l'impôt qui n'a pas été retenu. Le droit du débiteur de se retourner contre le contribuable est réservé.
 
@@ -2191,13 +2207,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n'en a effectué aucune et que l'autorité de taxation n'est pas en mesure de recouvrer ultérieurement cet impôt auprès du débiteur, elle peut obliger le contribuable à acquitter l'impôt à la source dû.
 
-###### Art. 193 Relations intercantonales, assistance entre les cantons[^193]
+###### Art. 193 Relations intercantonales, assistance entre les cantons[^191]
 
 <sup>1</sup> Le canton prête gratuitement aux autres cantons l'assistance administrative et juridique pour le prélèvement de l'impôt à la source.
 
 <sup>2</sup> Le canton compétent pour la taxation en vertu de l'article 194, alinéa 4, a droit aux montants d'impôt à la source retenus par d'autres cantons au cours de l'année civile. Si l'impôt perçu est trop élevé, la différence est remboursée au travailleur ; s'il est insuffisant, la différence est réclamée a posteriori.
 
-###### Art. 194 Droit cantonal applicable[^194]
+###### Art. 194 Droit cantonal applicable[^192]
 
 <sup>1</sup> Le débiteur de la prestation imposable calcule et prélève l'impôt à la source comme suit :
 
@@ -2215,27 +2231,27 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 - b. pour les personnes au sens de l'alinéa 1, lettre b : le canton dans lequel le contribuable exerçait son activité à la fin de la période fiscale ou de l'assujettissement ;
 - c. pour les travailleurs au sens de l'alinéa 2 : le canton dans lequel le contribuable séjournait à la semaine à la fin de la période fiscale ou de l'assujettissement.
 
-###### Art. 195 Voies de droit[^195]
+###### Art. 195 Voies de droit[^193]
 
 <sup>1</sup> Les décisions concernant l'existence et l'étendue de l'assujettissement (art. 191) sont assimilées à des décisions de taxation.
 
 <sup>2</sup> Ces décisions et les décisions de perception peuvent faire l'objet d'une réclamation. Les articles 185 à 188 sont applicables.
 
-###### Art. 196 …[^196]
+###### Art. 196 …[^194]
 
 ###### Art. 197 Dispositions d'application
 
-<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application relatives au présent titre[^157] .
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application relatives au présent titre[^155] .
 
 ## Titre V Procédure de taxation des gains immobiliers et des prestations en capital provenant de la prévoyance
 
-###### Art. 198 Gains immobiliers[^197]
+###### Art. 198 Gains immobiliers[^195]
 
 <sup>1</sup> Pour chaque aliénation d'immeuble ou chaque opération imposable ou exemptée en vertu des articles 61 et 62, le contribuable doit remplir une déclaration sur le formulaire établi par l'Administration cantonale des impôts. La déclaration est adressée dans les trente jours à l'autorité fiscale désignée sur le formulaire avec les justificatifs requis.
 
 <sup>2</sup> Les dispositions relatives à la procédure de taxation ordinaire sont applicables par analogie.
 
-###### Art. 198a Prestations en capital de la prévoyance[^198]
+###### Art. 198a Prestations en capital de la prévoyance[^196]
 
 <sup>1</sup> Pour chaque prestation en capital provenant de la prévoyance au sens de l'article 49, le contribuable doit, dans les trente jours dès l'obtention de la prestation, adresser à l'Administration cantonale des impôts une déclaration sur la formule établie par le Département des finances et y joindre les justifications requises.
 
@@ -2243,15 +2259,15 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ## Titre VI Procédure de recours
 
-###### Art. 199 Principe[^199]
+###### Art. 199 Principe[^197]
 
 <sup>1</sup> Le recours au Tribunal cantonal s'exerce conformément à la loi sur la procédure administrative[^14] .
 
-###### Art. 200 …[^200]
+###### Art. 200 …[^198]
 
-###### Art. 201 …[^201]
+###### Art. 201 …[^199]
 
-###### Art. 202 …[^202]
+###### Art. 202 …[^200]
 
 ## Titre VII Modification des décisions et prononcés entrés en force
 
@@ -2293,7 +2309,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre III Rappel d'impôt
 
-###### Art. 207 Rappel d'impôt ordinaire[^203]
+###### Art. 207 Rappel d'impôt ordinaire[^201]
 
 <sup>1</sup> Lorsque des moyens de preuve ou des faits jusque là inconnus de l'autorité fiscale lui permettent d'établir qu'une taxation n'a pas été effectuée, alors qu'elle aurait dû l'être, ou qu'une taxation passée en force est incomplète ou qu'une taxation non effectuée ou incomplète est due à un crime ou à un délit commis contre l'autorité fiscale, cette dernière procède au rappel de l'impôt qui n'a pas été perçu, y compris les intérêts.
 
@@ -2307,7 +2323,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Le droit de procéder au rappel de l'impôt s'éteint quinze ans après la fin de la période fiscale à laquelle il se rapporte.
 
-###### Art. 209 Procédure[^204]
+###### Art. 209 Procédure[^202]
 
 <sup>1</sup> Le contribuable est avisé par écrit de l'ouverture d'une procédure en rappel d'impôt.
 
@@ -2317,7 +2333,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Au surplus, les dispositions concernant les principes généraux de procédure, les procédures de taxation et de recours s'appliquent par analogie.
 
-###### Art. 209a Rappel d'impôt simplifié pour les héritiers[^205]
+###### Art. 209a Rappel d'impôt simplifié pour les héritiers[^203]
 
 <sup>1</sup> Chacun des héritiers a droit, indépendamment des autres, au rappel d'impôt simplifié sur les éléments de la fortune et du revenu soustraits par le défunt, à condition :
 
@@ -2357,7 +2373,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Afin d'assurer l'exactitude de l'inventaire, l'autorité compétente peut ordonner l'apposition immédiate de scellés.
 
-###### Art. 213 Obligation de collaborer[^206]
+###### Art. 213 Obligation de collaborer[^204]
 
 <sup>1</sup> Les héritiers, les représentants légaux d'héritiers, l'administrateur de la succession et l'exécuteur testamentaire doivent :
 
@@ -2379,15 +2395,15 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre IV Autorités
 
-###### Art. 215 Autorités[^207]
+###### Art. 215 Autorités[^205]
 
 <sup>1</sup> L'inventaire est établi par l'Administration cantonale des impôts.
 
-<sup>2</sup> L'Administration cantonale des impôts commet un notaire avec mission de dresser l'inventaire des actifs et passifs du défunt et de son conjoint, comprenant les dettes mentionnées à l'article 28 de la loi du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations[^208] , et les biens inventoriés qui sont revendiqués par le conjoint survivant, les héritiers, les parents du défunt ou des tiers. Les règles de la loi sur le notariat[^209] concernant la récusation s'appliquent par analogie.
+<sup>2</sup> L'Administration cantonale des impôts commet un notaire avec mission de dresser l'inventaire des actifs et passifs du défunt et de son conjoint, comprenant les dettes mentionnées à l'article 28 de la loi du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations[^206] , et les biens inventoriés qui sont revendiqués par le conjoint survivant, les héritiers, les parents du défunt ou des tiers. Les règles de la loi sur le notariat[^207] concernant la récusation s'appliquent par analogie.
 
 <sup>3</sup> Lorsque l'inventaire est dressé par une autorité de protection de l'adulte ou par le juge, une copie doit être communiquée à l'autorité compétente. Celle-ci peut reprendre l'inventaire tel quel ou, s'il y a lieu, le compléter.
 
-<sup>4</sup> L'Administration cantonale des impôts peut requérir du juge de paix des mesures de sûreté notamment l'apposition de scellés, lorsque ces mesures se justifient pour l'application de la loi fiscale. Le juge de paix se conforme pour ce faire aux règles du code de droit privé judiciaire vaudois[^210] .
+<sup>4</sup> L'Administration cantonale des impôts peut requérir du juge de paix des mesures de sûreté notamment l'apposition de scellés, lorsque ces mesures se justifient pour l'application de la loi fiscale. Le juge de paix se conforme pour ce faire aux règles du code de droit privé judiciaire vaudois[^208] .
 
 <sup>5</sup> Les offices d'état civil signalent sans retard tout décès à l'autorité fiscale compétente du lieu où, au regard du droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour au moment de son décès (art. 3).
 
@@ -2395,13 +2411,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre I Perception des impôts des personnes physiques
 
-###### Art. 216 Bases de la perception[^211]
+###### Art. 216 Bases de la perception[^209]
 
 <sup>1</sup> L'impôt des personnes physiques est perçu sur la base de la décision de taxation ou, à ce défaut, d'un calcul provisoire. L'article 217 est réservé.
 
 <sup>2</sup> En cas de réclamation et de recours, l'impôt est dû sur les éléments déclarés ou admis par le contribuable.
 
-###### Art. 217 Perception échelonnée[^212] – a) Tranches
+###### Art. 217 Perception échelonnée[^210] – a) Tranches
 
 <sup>1</sup> Durant la période fiscale, douze tranches doivent être acquittées sur l'impôt sur le revenu et l'impôt sur la fortune des personnes physiques dus pour cette période.
 
@@ -2413,7 +2429,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> Si la diminution des tranches obtenue par le contribuable s'avère excessive ou infondée lors de la taxation, le contribuable doit des intérêts moratoires sur les montants injustifiés.
 
-###### Art. 217a b) Décompte final[^213]
+###### Art. 217a b) Décompte final[^211]
 
 <sup>1</sup> Lorsque la taxation est effectuée, un décompte final est notifié au contribuable.
 
@@ -2429,7 +2445,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>7</sup> Le taux d'intérêt fixé par le Conseil d'Etat est au moins égal au taux servi par la Banque cantonale sur un compte d'épargne ordinaire et n'excède pas le taux des emprunts obligataires de l'Etat.
 
-###### Art. 218 Echéances[^214]
+###### Art. 218 Echéances[^212]
 
 <sup>1</sup> L'impôt est perçu annuellement à l'un des termes spéciaux d'échéance prévus aux alinéas 2 à 5 ou, à défaut de terme spécial, au terme général d'échéance fixé par la loi annuelle d'impôt.
 
@@ -2450,13 +2466,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre II Perception des impôts des personnes morales
 
-###### Art. 219 Bases de la perception[^215]
+###### Art. 219 Bases de la perception[^213]
 
 <sup>1</sup> L'impôt des personnes morales est perçu sur la base de la décision de taxation ou, à ce défaut, d'un calcul provisoire. L'article 220 est réservé.
 
 <sup>2</sup> En cas de réclamation et de recours, l'impôt est dû sur les éléments déclarés ou admis par le contribuable.
 
-###### Art. 220 Perception échelonnée[^216]
+###### Art. 220 Perception échelonnée[^214]
 
 <sup>1</sup> Des acomptes doivent être acquittés sur l'impôt sur le bénéfice et sur le capital, ainsi que l'impôt minimum dus pour la période fiscale. Ces acomptes, sont arrêtés sur la base de la dernière taxation, des acomptes de la période fiscale précédente ou sur une estimation des impôts dus.
 
@@ -2468,7 +2484,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Les acomptes arrêtés par l'autorité fiscale doivent être acquittés dans les trente jours dès leur échéance (art. 222). Les dispositions de l'article 223 sont applicables.
 
-###### Art. 221 Echéances[^217]
+###### Art. 221 Echéances[^215]
 
 <sup>1</sup> L'impôt des personnes morales est perçu annuellement à l'un des termes spéciaux d'échéance prévus aux alinéas 2 à 4 ou, à défaut de terme spécial, au terme général d'échéance fixé par la loi annuelle d'impôt.
 
@@ -2497,13 +2513,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Le Conseil d'Etat fixe un intérêt rémunératoire pour les versements effectués par les contribuables avant les échéances des articles 218 et 221.
 
-###### Art. 224 Supplément[^218]
+###### Art. 224 Supplément[^216]
 
 <sup>1</sup> Lorsque l'impôt ou l'amende dû sur la base d'une décision définitive et exécutoire est supérieur au montant perçu conformément aux articles 216 à 221, le supplément est réclamé au contribuable et doit être payé dans un délai de trente jours.
 
 <sup>2</sup> Le montant supplémentaire porte intérêt au taux fixé par le Conseil d'Etat dès son échéance selon les articles 218 et 221. Les articles 217a, alinéa 3 et 221, alinéa 2 sont réservés.
 
-###### Art. 225 Restitution : montant dû inférieur au montant perçu[^219]
+###### Art. 225 Restitution : montant dû inférieur au montant perçu[^217]
 
 <sup>1</sup> Lorsque l'impôt, ou l'amende, dû sur la base d'une décision définitive et exécutoire est inférieur au montant perçu conformément aux articles 216 à 221, la différence est restituée au contribuable.
 
@@ -2522,7 +2538,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>3</sup> Le droit à la restitution du montant se prescrit cinq ans après la fin de l'assujettissement du contribuable dans le canton.
 
-###### Art. 227 Restitution de l'impôt à des époux[^220]
+###### Art. 227 Restitution de l'impôt à des époux[^218]
 
 <sup>1</sup> Lorsque des montants d'impôt perçus sur la base d'une taxation conjointe doivent être remboursés à des époux vivant en ménage commun, chaque époux est habilité à recevoir ces montants.
 
@@ -2538,15 +2554,15 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>2</sup> Si le débiteur n'a pas de domicile en Suisse ou qu'un séquestre a été ordonné, l'autorité fiscale n'est pas tenue de lui adresser une sommation.
 
-###### Art. 229 Exécution forcée[^221]
+###### Art. 229 Exécution forcée[^219]
 
 <sup>1</sup> Lorsque la dette n'est pas acquittée ensuite de la sommation, une poursuite est introduite.
 
-<sup>2</sup> Les décisions des autorités d'application de la présente loi, qui sont entrées en force, ainsi que les demandes de sûretés ont force exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^222] .
+<sup>2</sup> Les décisions des autorités d'application de la présente loi, qui sont entrées en force, ainsi que les demandes de sûretés ont force exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^220] .
 
 <sup>3</sup> Les autorités fiscales sont dispensées de produire leurs créances dans les inventaires officiels et les appels aux créanciers.
 
-###### Art. 230 Facilités de paiement[^223]
+###### Art. 230 Facilités de paiement[^221]
 
 <sup>1</sup> Lorsque le recouvrement de la dette fiscale dans les délais prévus doit entraîner de réelles difficultés pour le contribuable, l'autorité fiscale peut prolonger le délai de paiement ou autoriser un paiement échelonné.
 
@@ -2560,7 +2576,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre IV Remise de l'impôt
 
-###### Art. 231 Remise[^224]
+###### Art. 231 Remise[^222]
 
 <sup>1</sup> L'Administration cantonale des impôts peut accorder une remise totale ou partielle des impôts, intérêts compensatoires et intérêts de retard, rappels d'impôts et amendes, lorsque leur paiement intégral frapperait trop lourdement le contribuable en raison de pertes importantes ou de tous autres motifs graves.
 
@@ -2572,13 +2588,13 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>5</sup> La compétence d'octroyer une remise peut être déléguée aux Offices d'impôts de district ou à l'Office d'impôt des personnes morales.
 
-###### Art. 232 …[^225]
+###### Art. 232 …[^223]
 
 ### Chapitre V Garanties
 
-###### Art. 233 Sûretés[^226]
+###### Art. 233 Sûretés[^224]
 
-<sup>1</sup> Si le contribuable n'a pas de domicile en Suisse ou que les droits du fisc paraissent menacés, l'Administration cantonale des impôts peut exiger des sûretés en tout temps, et même avant que le montant d'impôt ne soit fixé par une décision entrée en force. La demande de sûretés indique le montant à garantir ; elle est immédiatement exécutoire. Dans la procédure de poursuite, elle est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^222] .
+<sup>1</sup> Si le contribuable n'a pas de domicile en Suisse ou que les droits du fisc paraissent menacés, l'Administration cantonale des impôts peut exiger des sûretés en tout temps, et même avant que le montant d'impôt ne soit fixé par une décision entrée en force. La demande de sûretés indique le montant à garantir ; elle est immédiatement exécutoire. Dans la procédure de poursuite, elle est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^220] .
 
 <sup>2</sup> La demande de sûretés doit être notifiée au contribuable par lettre recommandée.
 
@@ -2590,7 +2606,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 234 Séquestre
 
-<sup>1</sup> La demande de sûretés est assimilée à l'ordonnance de séquestre au sens de l'article 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^222] .Le séquestre est opéré par l'office des poursuites compétent.
+<sup>1</sup> La demande de sûretés est assimilée à l'ordonnance de séquestre au sens de l'article 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^220] .Le séquestre est opéré par l'office des poursuites compétent.
 
 <sup>2</sup> L'opposition à l'ordonnance de séquestre prévue à l'article 278 de la loi fédérale sur la poursuite pour dettes et la faillite n'est pas recevable.
 
@@ -2598,9 +2614,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>1</sup> Une personne morale ne peut être radiée du registre du commerce que lorsque l'Administration cantonale des impôts communique à l'office du registre du commerce que les impôts dus sont payés ou qu'ils ont fait l'objet de sûretés.
 
-###### Art. 236 Hypothèque légale privilégiée[^227]
+###### Art. 236 Hypothèque légale privilégiée[^225]
 
-<sup>1</sup> La part d'impôt sur le revenu et la fortune, sur le bénéfice et le capital, qui se rapporte à des immeubles, ainsi que l'impôt complémentaire sur les immeubles, sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^210] .
+<sup>1</sup> La part d'impôt sur le revenu et la fortune, sur le bénéfice et le capital, qui se rapporte à des immeubles, ainsi que l'impôt complémentaire sur les immeubles, sont garantis par une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^208] .
 
 <sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition de l'autorité fiscale indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La réquisition est accompagnée d'une copie de la décision de taxation ou du bordereau certifiée conforme à l'original, ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
@@ -2608,17 +2624,17 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> L'article 237 est réservé.
 
-###### Art. 237 Consignation et réalisation forcée[^228]
+###### Art. 237 Consignation et réalisation forcée[^226]
 
 <sup>1</sup> En cas d'aliénation d'un immeuble donnant lieu à perception d'un impôt sur le revenu ou sur le bénéfice ou d'un impôt sur les gains immobiliers, les parties doivent consigner le 5% du prix de vente auprès d'un officier public ou d'un établissement reconnu à cet effet.
 
 <sup>2</sup> En cas d'infraction à cette disposition, l'article 241 s'applique par analogie. En outre, la part impayée de l'impôt est garantie par une hypothèque légale privilégiée, conformément à l'article 236.
 
-<sup>3</sup> Les aliénations effectuées en application des dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^222] ne sont pas soumises à la consignation. Dans ces cas, l'impôt sur le revenu ou sur le bénéfice ou l'impôt sur les gains immobiliers est, le cas échéant, garanti par une hypothèque légale privilégiée, conformément aux dispositions de l'article 836 CC[^71] .
+<sup>3</sup> Les aliénations effectuées en application des dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^220] ne sont pas soumises à la consignation. Dans ces cas, l'impôt sur le revenu ou sur le bénéfice ou l'impôt sur les gains immobiliers est, le cas échéant, garanti par une hypothèque légale privilégiée, conformément aux dispositions de l'article 836 CC[^69] .
 
 ### Chapitre VI Prescription du droit de percevoir l'impôt
 
-###### Art. 238 Prescription du droit de percevoir l'impôt[^229]
+###### Art. 238 Prescription du droit de percevoir l'impôt[^227]
 
 <sup>1</sup> Les dettes fiscales se prescrivent par cinq ans à compter de l'entrée en force de la décision qui les fonde.
 
@@ -2628,9 +2644,9 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 <sup>4</sup> Lorsqu'une dette fiscale est menacée de prescription, l'Administration cantonale des impôts peut lui imputer des versements faits pour acquitter d'autres dettes. Elle en avise le contribuable.
 
-### Chapitre VII Réclamation[^230]
+### Chapitre VII Réclamation[^228]
 
-###### Art. 239 Réclamation[^231]
+###### Art. 239 Réclamation[^229]
 
 <sup>1</sup> A l'exception des décisions rendues en application de l'article 233, les décisions rendues par l'autorité fiscale en application du présent titre peuvent faire l'objet d'une réclamation. L' autorité statue dans un délai d'une année dès le dépôt de la réclamation. Les articles 185 à 188 sont applicables.
 
@@ -2642,7 +2658,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ###### Art. 240 Dispositions d'application
 
-<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application relatives à la perception des impôts[^232] .
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'application relatives à la perception des impôts[^230] .
 
 # Partie VI Dispositions pénales
 
@@ -2658,7 +2674,7 @@ Pour chaque tranche de revenu net de 2'000 francs dépassant 116'000 francs et j
 
 ### Chapitre II Soustraction d'impôt
 
-###### Art. 242 Soustraction consommée[^233]
+###### Art. 242 Soustraction consommée[^231]
 
 <sup>1</sup> Le contribuable qui, intentionnellement ou par négligence, fait en sorte qu'une taxation ne soit pas effectuée alors qu'elle devrait l'être, ou qu'une taxation entrée en force soit incomplète,
 
@@ -2684,7 +2700,7 @@ est puni d'une amende.
 
 <sup>2</sup> L'amende est fixée aux deux tiers de la peine qui serait infligée si la soustraction avait été commise intentionnellement et consommée.
 
-###### Art. 244 Instigation, complicité, participation[^234]
+###### Art. 244 Instigation, complicité, participation[^232]
 
 <sup>1</sup> Celui qui, intentionnellement, incite à une soustraction, y prête assistance, la commet en qualité de représentant du contribuable ou y participe, sera puni d'une amende fixée indépendamment de la peine encourue par le contribuable; en outre, il répond solidairement de l'impôt soustrait.
 
@@ -2694,7 +2710,7 @@ est puni d'une amende.
 
 <sup>4</sup> Lorsqu'une personne visée à l'alinéa 1 se dénonce spontanément et pour la première fois et que les conditions prévues à l'article 242, alinéa 3, lettres a et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilité solidaire est supprimée.
 
-###### Art. 245 Dissimulation ou distraction de biens successoraux dans la procédure d'inventaire[^235]
+###### Art. 245 Dissimulation ou distraction de biens successoraux dans la procédure d'inventaire[^233]
 
 <sup>1</sup> Celui qui dissimule ou distrait des biens successoraux dont il est tenu d'annoncer l'existence dans la procédure d'inventaire, dans le dessein de les soustraire à l'inventaire,
 
@@ -2711,9 +2727,9 @@ sera puni d'une amende.
 - a. qu'aucune autorité fiscale n'ait connaissance de l'infraction ;
 - b. que la personne concernée collabore sans réserve avec l'administration pour corriger l'inventaire.
 
-###### Art. 246 …[^236]
+###### Art. 246 …[^234]
 
-###### Art. 247 Responsabilité des époux en cas de soustraction[^237]
+###### Art. 247 Responsabilité des époux en cas de soustraction[^235]
 
 <sup>1</sup> Le contribuable marié qui vit en ménage commun avec son conjoint ne répond que de la soustraction des éléments imposables qui lui sont propres. L'article 244 est réservé. Le seul fait de contresigner la déclaration d'impôt commune n'est pas constitutif d'une infraction au sens de l'article 244.
 
@@ -2721,7 +2737,7 @@ sera puni d'une amende.
 
 ### Chapitre III Personnes morales
 
-###### Art. 248 En général[^238]
+###### Art. 248 En général[^236]
 
 <sup>1</sup> Lorsque des obligations de procédure ont été violées ou qu'une soustraction ou une tentative de soustraction d'impôt a été commise au profit d'une personne morale, celle-ci est punie d'une amende.
 
@@ -2731,7 +2747,7 @@ sera puni d'une amende.
 
 <sup>4</sup> Les alinéas 1 à 3 s'appliquent par analogie aux corporations et établissements de droit étranger et aux communautés de personnes étrangères sans personnalité juridique.
 
-###### Art. 248a Dénonciation spontanée[^239]
+###### Art. 248a Dénonciation spontanée[^237]
 
 <sup>1</sup> Lorsqu'une personne morale assujettie à l'impôt dénonce spontanément et pour la première fois une soustraction d'impôt commise dans son exploitation commerciale, il est renoncé à la poursuite pénale (dénonciation spontanée non punissable), à condition :
 
@@ -2742,7 +2758,7 @@ sera puni d'une amende.
 <sup>2</sup> La dénonciation spontanée non punissable peut également être déposée :
 
 - a. après une modification de la raison sociale ou un déplacement du siège à l'intérieur du territoire suisse ;
-- b. après une transformation au sens des articles 53 à 68 de la loi du 3 octobre 2003 sur la fusion (LFus)[^240], par la nouvelle personne morale, en ce qui concerne les soustractions d'impôt commises avant la transformation ;
+- b. après une transformation au sens des articles 53 à 68 de la loi du 3 octobre 2003 sur la fusion (LFus)[^238], par la nouvelle personne morale, en ce qui concerne les soustractions d'impôt commises avant la transformation ;
 - c. après une absorption (art. 3, al. 1, let. a, LFus) ou une scission (art. 29, let. b, LFus), par la personne morale qui subsiste, en ce qui concerne les soustractions d'impôt commises avant l'absorption ou la scission.
 
 <sup>3</sup> La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces représentants est supprimée et il est renoncé à la poursuite pénale.
@@ -2763,7 +2779,7 @@ sera puni d'une amende.
 
 <sup>3</sup> Les dispositions sur les principes généraux de procédure et les procédures de taxation et de recours s'appliquent par analogie.
 
-###### Art. 250 Ouverture de la procédure[^241]
+###### Art. 250 Ouverture de la procédure[^239]
 
 <sup>1</sup> L'ouverture d'une procédure pénale pour soustraction d'impôt est communiquée par écrit à la personne concernée. Celle-ci est invitée à s'exprimer sur les griefs retenus à son encontre et informée de son droit de refuser de déposer et de collaborer.
 
@@ -2789,7 +2805,7 @@ sera puni d'une amende.
 
 ### Chapitre V Prescription de la poursuite pénale
 
-###### Art. 254 Prescription de la poursuite pénale[^242]
+###### Art. 254 Prescription de la poursuite pénale[^240]
 
 <sup>1</sup> La poursuite pénale se prescrit :
 
@@ -2802,7 +2818,7 @@ sera puni d'une amende.
 
 ### Chapitre VI Perception et prescription des amendes et des frais
 
-###### Art. 255 Perception et prescription des amendes et des frais[^243]
+###### Art. 255 Perception et prescription des amendes et des frais[^241]
 
 <sup>1</sup> Les amendes et les frais résultant de la procédure pénale sont perçus selon les dispositions de la cinquième partie, titre neuvième.
 
@@ -2814,7 +2830,7 @@ sera puni d'une amende.
 
 ## Titre II Délits
 
-###### Art. 256 Usage de faux[^244]
+###### Art. 256 Usage de faux[^242]
 
 <sup>1</sup> Celui qui, dans le but de commettre une soustraction d'impôt au sens des art. 242 à 244, fait usage de titres faux, falsifiés ou inexacts quant à leur contenu, tels que des livres comptables, des bilans, des comptes de résultat ou des certificats de salaire et autres attestations de tiers dans le dessein de tromper l'autorité fiscale, est puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire. Une peine avec sursis peut être assortie d'une amende de 10 000 francs au plus.
 
@@ -2822,7 +2838,7 @@ sera puni d'une amende.
 
 <sup>3</sup> En cas de dénonciation spontanée d'une soustraction d'impôt au sens des articles 242, alinéa 3, ou 248a, alinéa 1, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de soustraire des impôts. Cette disposition s'applique également aux cas visés aux articles 244, alinéa 4, et 248a, alinéas 3 et 4.
 
-###### Art. 257 Détournement de l'impôt à la source[^245]
+###### Art. 257 Détournement de l'impôt à la source[^243]
 
 <sup>1</sup> Celui qui, tenu de percevoir l'impôt à la source, détourne les montants perçus à son profit ou à celui d'un tiers est puni d'une peine privative de liberté de trois ans au plus ou d'une peine pécuniaire. Une peine avec sursis peut être assortie d'une amende de 10 000 francs au plus.
 
@@ -2830,19 +2846,19 @@ sera puni d'une amende.
 
 ###### Art. 258 Dispositions générales du Code pénal, procédure et exécution
 
-<sup>1</sup> Sauf disposition contraire de la présente loi, les dispositions générales du Code pénal suisse[^166] et les dispositions cantonales d'exécution sont applicables.
+<sup>1</sup> Sauf disposition contraire de la présente loi, les dispositions générales du Code pénal suisse[^164] et les dispositions cantonales d'exécution sont applicables.
 
-<sup>2</sup> La procédure pénale et l'exécution de la peine sont régies par le Code de procédure pénale[^246] .
+<sup>2</sup> La procédure pénale et l'exécution de la peine sont régies par le Code de procédure pénale[^244] .
 
 ###### Art. 259 Autorités compétentes
 
 <sup>1</sup> Le Département des Finances est l'autorité compétente pour la dénonciation des délits fiscaux. Il peut déléguer sa compétence à l'Administration cantonale des impôts.
 
-###### Art. 260 Recours en matière pénale devant le Tribunal fédéral[^247]
+###### Art. 260 Recours en matière pénale devant le Tribunal fédéral[^245]
 
 <sup>1</sup> Les décisions de la dernière instance cantonale peuvent faire l'objet d'un recours en matière pénale devant le Tribunal fédéral.
 
-###### Art. 261 Prescription de la poursuite pénale[^248]
+###### Art. 261 Prescription de la poursuite pénale[^246]
 
 <sup>1</sup> La poursuite pénale des délits fiscaux se prescrit par quinze ans à compter du jour où l'auteur a commis sa dernière infraction.
 
@@ -2868,13 +2884,13 @@ sera puni d'une amende.
 
 <sup>1</sup> Lorsque l'acquisition d'un immeuble est intervenue plus de cinq ans avant l'aliénation, le contribuable peut invoquer, comme prix d'acquisition, l'estimation fiscale des révisions générales de 1993, 1995 et 1997. Dans ce cas, l'impôt est perçu aux taux de l'article 51, alinéa 3 de la loi du 26 novembre 1956 sur les impôts directs cantonaux .
 
-###### Art. 266 …[^249]
+###### Art. 266 …[^247]
 
 ###### Art. 267 Assurances de capitaux à prime unique
 
 <sup>1</sup> Les prestations provenant d'assurance de capitaux susceptibles de rachat acquittées au moyen d'une prime unique au sens de l'article 23, alinéa 1, lettre a et conclues avant le 1er janvier 1999 sont exonérées de l'impôt.
 
-###### Art. 268 …[^250]
+###### Art. 268 …[^248]
 
 ###### Art. 269 Sociétés immobilières
 
@@ -2888,7 +2904,7 @@ sera puni d'une amende.
 
 <sup>5</sup> En cas d'aliénation à titre onéreux de l'immeuble dans un délai de cinq ans dès son transfert à l'actionnaire, celui-ci doit payer le montant correspondant aux réductions d'impôts dont il a bénéficié en application des alinéas 2 à 4. Ce montant est réduit de 20% par année entière de possession de l'immeuble. L'article 236 s'applique par analogie.
 
-<sup>6</sup> Le Conseil d'Etat arrête les dispositions d'application du présent article[^251] .
+<sup>6</sup> Le Conseil d'Etat arrête les dispositions d'application du présent article[^249] .
 
 ###### Art. 270 Disposition transitoire relative à la modification de la notion de rendement net de participations
 
@@ -2900,21 +2916,21 @@ sera puni d'une amende.
 
 <sup>4</sup> Si l'exercice commercial se termine après l'entrée en vigueur de la présente loi, l'impôt sur le bénéfice est fixé pour cet exercice commercial selon le nouveau droit.
 
-###### Art. 271 Taxation annuelle[^252]
+###### Art. 271 Taxation annuelle[^250]
 
 <sup>1</sup> Les dispositions relatives à la taxation annuelle des personnes physiques sont applicables pour la première fois à la période fiscale 2003. Les créances fiscales relatives aux périodes fiscales antérieures et jusqu'à l'année 2002 y compris demeurent régies par l'ancien droit.
 
-###### Art. 272 Passage à la taxation annuelle[^253]
+###### Art. 272 Passage à la taxation annuelle[^251]
 
 <sup>1</sup> Les règles relatives au passage à la taxation annuelle des personnes physiques visent les contribuables qui sont assujettis à l'impôt dans le canton au début de l'année 2003 et qui l'étaient déjà lors de la période fiscale 2001/2002.
 
-###### Art. 273 Revenus extraordinaires[^254]
+###### Art. 273 Revenus extraordinaires[^252]
 
 <sup>1</sup> Les revenus extraordinaires réalisés durant les années 2001 et 2002 ou lors d'un exercice clos au cours de cette période sont soumis à un impôt annuel entier perçu à la moitié du taux applicable à ces seuls revenus, pour l'année fiscale où ils ont été acquis.
 
 <sup>2</sup> Sont en particulier considérés comme des revenus extraordinaires les revenus non périodiques de fortune tels les revenus provenant de l'aliénation ou du remboursement d'obligations à intérêt unique prédominant et les dividendes de substance, les prestations en capital, les gains de loterie (art. 27, lettre e) et les revenus extraordinaires provenant de l'activité lucrative indépendante tels que les bénéfices en capital réalisés, les réévaluations comptables d'éléments de la fortune commerciale, les dissolutions de provisions et de réserves, ainsi que les amortissements et provisions justifiés par l'usage commercial qui ont été omis. Il en va de même des revenus inhabituellement élevés par rapport aux années antérieures en raison d'une modification de la politique salariale de l'entreprise.
 
-###### Art. 274 Taxation des revenus extraordinaires[^255]
+###### Art. 274 Taxation des revenus extraordinaires[^253]
 
 <sup>1</sup> Les revenus extraordinaires acquis au cours d'une seule et même année (art. 273, al. 1) sont cumulés et soumis ensemble à un impôt annuel. Les prestations touchées par les époux vivant en ménage commun s'additionnent pour la détermination du taux d'imposition. Le quotient familial des époux sans enfant (art. 43) leur est applicable. Les revenus imposés en application de l'article 82 de la loi du 4 juillet 2000 sur les impôts directs cantonaux, dans sa teneur au 31 décembre 2002, sont intégrés dans le calcul de l'impôt, sous déduction de l'impôt déjà perçu.
 
@@ -2922,7 +2938,7 @@ sera puni d'une amende.
 
 <sup>3</sup> En cas de taxation intermédiaire ou de début d'assujettissement en 2001 et 2002, les revenus extraordinaires sont imposés conformément à l'article 273. Les charges extraordinaires sont en revanche déductibles conformément à l'article 275.
 
-###### Art. 275 Charges extraordinaires[^256]
+###### Art. 275 Charges extraordinaires[^254]
 
 <sup>1</sup> Les charges extraordinaires supportées pendant les années 2001 et 2002 sont déduites du revenu imposable afférent à la période fiscale 2001/2002 à condition que le contribuable soit assujetti à l'impôt dans le canton au 1er janvier 2003; les taxations déjà entrées en force sont révisées en faveur du contribuable conformément aux articles 203 et suivants. Le dépôt de la déclaration d'impôt vaut demande de révision.
 
@@ -2934,33 +2950,33 @@ sera puni d'une amende.
 
 <sup>3</sup> Les déductions sont accordées sur la base de la date du paiement.
 
-###### Art. 275a[^257]
+###### Art. 275a[^255]
 
 <sup>1</sup> Les cotisations de l'assuré versées à des institutions de prévoyance liée pour les années 2001 et 2002 sont déductibles lors du versement de la prestation.
 
-###### Art. 276 Transfert de domicile[^258]
+###### Art. 276 Transfert de domicile[^256]
 
 <sup>1</sup> Les articles 273, 274, 275 et 277, alinéa 1 s'appliquent dans le canton de départ aux personnes physiques qui transfèrent leur domicile au regard du droit fiscal à l'intérieur de la Suisse au cours de la première période fiscale (n) suivant l'adoption de la taxation annuelle postnumerando.
 
-###### Art. 277 Déclaration d'impôt[^259]
+###### Art. 277 Déclaration d'impôt[^257]
 
 <sup>1</sup> Le contribuable doit déposer en 2003 une formule de déclaration d'impôt remplie conformément à l'ancien système d'imposition bisannuel praenumerando. Elle a pour but en particulier de déterminer les revenus et les charges extraordinaires des articles 273 et 275, de demander le remboursement de l'impôt anticipé, de procéder aux communications AVS pour les indépendants et pour les personnes sans activité lucrative et de déceler les cas de taxation intermédiaire.
 
 <sup>2</sup> En règle générale, la formule de déclaration d'impôt pour la période fiscale de l'année de passage à la taxation annuelle (2003) doit être déposée en 2004.
 
-###### Art. 277a Principes régissant l'établissement des barèmes de l'impôt à la source[^260]
+###### Art. 277a Principes régissant l'établissement des barèmes de l'impôt à la source[^258]
 
-<sup>1</sup> Pour la période fiscale 2004, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont déterminés par le décret du 2 juillet 2003 réglant les détails suite à la suppression du compte de régulation et de l'aide scolaire aux communes dans le cadre du projet EtaCom (bascule)[^261] .
+<sup>1</sup> Pour la période fiscale 2004, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont déterminés par le décret du 2 juillet 2003 réglant les détails suite à la suppression du compte de régulation et de l'aide scolaire aux communes dans le cadre du projet EtaCom (bascule)[^259] .
 
-<sup>2</sup> Pour la période fiscale 2011, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont ceux fixés par l'article 9 du décret du 15 juin 2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales[^262] .
+<sup>2</sup> Pour la période fiscale 2011, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont ceux fixés par l'article 9 du décret du 15 juin 2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales[^260] .
 
 <sup>3</sup> Pour la période fiscale 2012, les coefficients cantonal et communal prévus à l'article 132, alinéa 2, dernière phrase, sont ceux déterminés par le décret du 6 avril 2011 sur le financement de la réforme policière ainsi que par la loi annuelle d'impôt 2012.
 
-###### Art. 277b Rappel d'impôt[^263]
+###### Art. 277b Rappel d'impôt[^261]
 
 <sup>1</sup> Les dispositions sur le rappel d'impôt de l'ancien droit s'appliquent aux successions ouvertes avant le 1er janvier 2010.
 
-###### Art. 277c Taux de l'impôt sur le bénéfice des sociétés de capitaux et coopératives[^264]
+###### Art. 277c Taux de l'impôt sur le bénéfice des sociétés de capitaux et coopératives[^262]
 
 <sup>1</sup> L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 9,5% du bénéfice net jusqu'à la fin de la période fiscale 2013.
 
@@ -2974,7 +2990,7 @@ sera puni d'une amende.
 
 <sup>6</sup> Pour la période fiscale 2019, l'alinéa 4, 2ème phrase continue cependant de s'appliquer aux bénéficiaires indiqués aux articles 108, 2e phrase, 109, alinéa 1, lettres b et c, et 109, alinéa 2.
 
-###### Art. 277d Taux de l'impôt minimum[^265]
+###### Art. 277d Taux de l'impôt minimum[^263]
 
 <sup>1</sup> L'impôt minimum se calcule :
 
@@ -2984,13 +3000,13 @@ sera puni d'une amende.
 - d. pour les périodes fiscales 2017 et 2018, au taux de 0,12‰ sur les recettes brutes provenant du commerce de gros, de 0,32‰ sur celles des entreprises de fabrication et de 0,68‰ sur les autres recettes brutes ;
 - e. dès la période fiscale 2019, au taux de 0,05‰ sur les recettes brutes provenant du commerce de gros, de 0,14‰ sur celles des entreprises de fabrication et de 0,28‰ sur les autres recettes brutes.
 
-###### Art. 277e Imposition d'après la dépense[^266]
+###### Art. 277e Imposition d'après la dépense[^264]
 
 <sup>1</sup> Pour les personnes déjà imposées d'après la dépense avant le 1erjanvier 2016, l'article 15, dans sa teneur au 31 décembre 2015, est applicable encore 5 ans.
 
 <sup>2</sup> Le Conseil d'Etat édicte les dispositions applicables.
 
-###### Art. 277f Déduction pour primes d'assurances de personnes et intérêts de capitaux d'épargne[^267]
+###### Art. 277f Déduction pour primes d'assurances de personnes et intérêts de capitaux d'épargne[^265]
 
 <sup>1</sup> Pour la période fiscale 2019, l'article 37, alinéa 1, lettre g a la teneur suivante.
 
@@ -3017,35 +3033,35 @@ La déduction est augmentée de 300 francs pour chaque enfant à charge du contr
 
 Le Conseil d'Etat arrête les dispositions d'application du présent article ; les données des services sociaux peuvent être requises.
 
-###### Art. 277g Déduction pour contribuable modeste[^268]
+###### Art. 277g Déduction pour contribuable modeste[^266]
 
 <sup>1</sup> Pour la période fiscale 2019, l'article 42, alinéas 1 et 2 a la teneur suivante.<br><br>Une déduction supplémentaire de 15'800 francs est accordée au contribuable dont le revenu net, diminué des éventuelles déductions prévues aux articles 37, alinéa 1, lettre k, 39 et 40, n'excède pas 15'899 francs.<br><br>La déduction et la limite de revenu sont augmentées de 3500 francs pour les époux vivant en ménage commun, de 2200 francs pour le contribuable désigné à l'article 43, alinéa 2, lettre c, ainsi que de 3300 francs pour chaque enfant à charge pour lequel le contribuable a droit à une part de 0,5 (art. 43, al. 2, let. d). L'article 45 est réservé.
 
-###### Art. 277h Infractions[^269]
+###### Art. 277h Infractions[^267]
 
 <sup>1</sup> Le droit en vigueur dès le 1er janvier 2017 s'applique au jugement des infractions commises au cours de périodes fiscales antérieures à 2017 s'il est plus favorable que le droit qui existait au cours de ces périodes fiscales.
 
-###### Art. 277i Taux de l'impôt sur le capital pour les sociétés à statut spécial[^270]
+###### Art. 277i Taux de l'impôt sur le capital pour les sociétés à statut spécial[^268]
 
 <sup>1</sup> Pour la période fiscale 2019, l'impôt sur le capital des personnes morales définies à l'article 108 est de 0.75‰ du capital propre imposable.
 
 <sup>2</sup> Pour la période fiscale 2019, l'impôt sur le capital des personnes morales définies à l'article 109 est de 0.1‰ du capital propre imposable. L'impôt ne peut cependant être inférieur à 150 francs.
 
-###### Art. 277k Imposition distincte[^271]
+###### Art. 277k Imposition distincte[^269]
 
 <sup>1</sup> Les réserves latentes existant à la fin de l'imposition selon les articles 108 et 109, y compris la plus-value créée par le contribuable lui-même, sont imposées séparément lors de leur réalisation, dans les 5 ans qui suivent, au taux de 2%.
 
 <sup>2</sup> Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu'il a créée lui-même, est fixé par une décision de l'Office d'impôt des personnes morales.
 
-###### Art. 278 Abrogation de loi[^272]
+###### Art. 278 Abrogation de loi[^270]
 
 <sup>1</sup> La loi du 26 novembre 1956 sur les impôts directs cantonaux est abrogée.
 
-###### Art. 279 Entrée en vigueur[^273]
+###### Art. 279 Entrée en vigueur[^271]
 
 <sup>1</sup> La présente loi entrera en vigueur le 1er janvier 2001.
 
-###### Art. 280[^274]
+###### Art. 280[^272]
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté, conformément à l'article 272 ci-dessus.
 
@@ -3081,255 +3097,255 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^30]: Historique: Modif. 45 du 11.12.2024 (Modification Al. 3; entrée en vigueur au 01.01.2025; Introduction Al. 3, a-c; entrée en vigueur au 01.01.2025)
 [^31]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
 [^32]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1 e; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Abrogation Al. 1, e; entrée en vigueur au 01.01.2019)
-[^33]: Historique: Modif. 9 du 19.12.2006 (Abrogation Al. 1 c; entrée en vigueur au 01.01.2007) / Modif. 27 du 18.12.2012 (Introduction Al. 1 gbis; entrée en vigueur au 01.01.2013) / Modif. 29 du 08.10.2013 (Introduction Al. 1 k; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 40 du 14.12.2021 (Introduction Al. 1, l; entrée en vigueur au 01.01.2022; Introduction Art. 179, Al. 1, f; entrée en vigueur au 01.01.2022)
-[^34]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
-[^35]: Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
-[^36]: Historique: Modif. 30 du 07.10.2014 (Modification Al. 1, c; entrée en vigueur au 01.01.2016; Abrogation Al. 1, d; entrée en vigueur au 01.01.2016)
-[^37]: Historique: Modif. 30 du 07.10.2014 (Introduction Al. 2, e; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 2, e; entrée en vigueur au 01.01.2017) / Modif. 41 du 14.12.2021 (Introduction Al. 2, f; entrée en vigueur au 01.01.2022; Modification Al. 3; entrée en vigueur au 01.01.2022; Introduction Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022)
-[^38]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1; entrée en vigueur au 01.01.2020; Introduction Art. 31a; entrée en vigueur au 01.01.2020)
-[^39]: Historique: Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
-[^40]: Code des obligations du 30 mars 1911, RS 220
-[^41]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^42]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003; Introduction Al. 3,4; entrée en vigueur au 01.01.2003)
-[^43]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1b; entrée en vigueur au 01.01.2010) / Modif. 36 du 12.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.01.2020; Introduction Al. 1bis; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019)
-[^44]: Voir loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11) et son règlement d’application du 22.03.1989 (BLV 450.11.1)
-[^45]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 1 h; entrée en vigueur au 01.01.2005; Introduction Al. 1 hbis; entrée en vigueur au 01.01.2005) / Modif. 8 du 14.12.2005 (Modification Al. 1, i; entrée en vigueur au 01.01.2006) / Modif. 15 du 09.09.2008 (Modification Al. 1 a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 1 h,i; entrée en vigueur au 01.01.2011; Introduction Al. 1 j,k; entrée en vigueur au 01.01.2011) / Modif. 29 du 08.10.2013 (Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 30 du 07.10.2014 (Introduction Al. 1, l; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, l; entrée en vigueur au 01.01.2017; Modification Al. 1, l, 1-2; entrée en vigueur au 01.01.2017) / Modif. 36 du 12.12.2018 (Modification Al. 1, k; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 37 du 05.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Modification Al. 1, g; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Modification Al. 1, k; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1, g; entrée en vigueur au 01.01.2023; Modification Al. 1, k; entrée en vigueur au 01.01.2024; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, b; entrée en vigueur au 01.01.2025)
-[^46]: Règlement du 24.11.2004 sur les allocations pour perte de gain (RS 834.11)
-[^47]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^48]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^49]: Historique: Modif. 30 du 07.10.2014 (Abrogation Al. 1, b; entrée en vigueur au 01.01.2016)
-[^50]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 2; entrée en vigueur au 30.12.2005)
-[^51]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Abrogation Art. 41; entrée en vigueur au 01.01.2011)
-[^52]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 2; entrée en vigueur au 30.12.2005) / Modif. 21 du 14.12.2010 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 38 du 11.12.2019 (Modification Al. 1-2; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Modification Al. 1-2; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022)
-[^53]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 42a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^54]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 2, c; entrée en vigueur au 30.12.2005)
-[^55]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
-[^56]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
-[^57]: Historique: Modif. 34 du 13.12.2017 (Abrogation Al. 2; entrée en vigueur au 01.01.2018)
-[^58]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 48a; entrée en vigueur au 01.01.2009)
-[^59]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 4; entrée en vigueur au 30.12.2005) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022) / Modif. 46 du 29.04.2025 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.05.2026; Modification Al. 5; entrée en vigueur au 01.01.2026; Introduction Art. 277m; entrée en vigueur au 01.01.2026)
-[^60]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
-[^61]: Loi du 18.11.1935 sur l'estimation fiscale des immeubles (BLV 642.21)
-[^62]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
-[^63]: Historique: Modif. 15 du 09.09.2008 (Modification Art. 55; entrée en vigueur au 01.01.2009) / Modif. 38 du 11.12.2019 (Introduction Al. 2; entrée en vigueur au 01.01.2020)
-[^64]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Abrogation Al. 1; entrée en vigueur au 01.01.2004) / Modif. 12 du 12.12.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Introduction Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 1, f; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 95, Al. 3; entrée en vigueur au 01.01.2022)
-[^65]: Historique: Modif. 26 du 02.10.2012 (Introduction Art. 57a; entrée en vigueur au 01.01.2013)
-[^66]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 27 du 18.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^67]: Historique: Modif. 1 du 04.12.2001 (Abrogation Al. 1 d; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004)
-[^68]: Historique: Modif. 6 du 03.05.2005 (Modification Al. 1 a; entrée en vigueur au 01.07.2005)
-[^69]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
-[^70]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 30 du 07.10.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019)
-[^71]: Code civil suisse du 10 décembre 1907, RS 210
-[^72]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003)
-[^73]: Historique: Modif. 12 du 12.12.2007 (Modification Al. t, 2, 3; entrée en vigueur au 01.01.2008; Introduction Al. 4, 5; entrée en vigueur au 01.01.2008)
-[^74]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1, 2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 30 du 07.10.2014 (Introduction Al. 1bis; entrée en vigueur au 01.01.2015; Modification Al. 2; entrée en vigueur au 01.01.2015)
-[^75]: Historique: Modif. 22 du 11.01.2011 (Introduction Al. 1 i; entrée en vigueur au 01.04.2011) / Modif. 35 du 24.04.2018 (Introduction Al. 1, j-k; entrée en vigueur au 01.09.2018)
-[^76]: Historique: Modif. 12 du 12.12.2007 (Abrogation Al. 1; entrée en vigueur au 01.01.2008; Modification Al. t, 2; entrée en vigueur au 01.01.2008)
-[^77]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003)
-[^78]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
-[^79]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 78; entrée en vigueur au 01.01.2003)
-[^80]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003; Introduction Al. 4; entrée en vigueur au 01.01.2003)
-[^81]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 80; entrée en vigueur au 01.01.2003)
-[^82]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003; Abrogation Al. 2-4; entrée en vigueur au 01.01.2003)
-[^83]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003; Abrogation Al. 4-5; entrée en vigueur au 01.01.2003)
-[^84]: Historique: Modif. 3 du 17.12.2003 (Modification Art. 83; entrée en vigueur au 01.01.2004)
-[^85]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025)
-[^86]: Loi fédérale du 23.06.2006 sur les placements collectifs de capitaux (RS 951.31)
-[^87]: Historique: Modif. 36 du 12.12.2018 (Introduction Al. 1, d; entrée en vigueur au 01.01.2019; Modification Al. 2, b; entrée en vigueur au 01.01.2019)
-[^88]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3-5; entrée en vigueur au 01.01.2003; Introduction Al. 6-7; entrée en vigueur au 01.01.2003)
-[^89]: Loi fédérale du 08.10.1982 sur l’approvisionnement économique du pays (RS 531)
-[^90]: Historique: Modif. 6 du 03.05.2005 (Modification Al. 1 c; entrée en vigueur au 01.07.2005) / Modif. 9 du 19.12.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007) / Modif. 12 du 12.12.2007 (Introduction Al. 1 j; entrée en vigueur au 01.01.2008; Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 21 du 14.12.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 25 du 13.12.2011 (Modification Al. 1 i; entrée en vigueur au 01.01.2012)
-[^91]: Historique: Modif. 38 du 11.12.2019 (Modification Al. 1, c; entrée en vigueur au 01.01.2020)
-[^92]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-2; entrée en vigueur au 01.01.2020; Introduction Art. 94a; entrée en vigueur au 01.01.2020)
-[^93]: Loi fédérale du 25.06.1054 sur les brevets d’invention (RS 232.14)
-[^94]: Loi fédérale du 09.10.1992 sur la protection des topographies (RS 231.2)
-[^95]: Loi fédérale du 20.03.1975 sur la protection des obtentions végétales (RS 232.16)
-[^96]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^97]: Historique: Modif. 38 du 11.12.2019 (Introduction Art. 94b; entrée en vigueur au 01.01.2020)
-[^98]: Historique: Modif. 8 du 14.12.2005 (Modification Al. 1, c; entrée en vigueur au 01.01.2006) / Modif. 30 du 07.10.2014 (Introduction Al. 1, e; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, e; entrée en vigueur au 01.01.2017) / Modif. 41 du 14.12.2021 (Introduction Art. 31, Al. 2, f; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Art. 31, Al. 4; entrée en vigueur au 01.01.2022; Introduction Art. 56, Al. 1bis; entrée en vigueur au 01.01.2022; Modification Al. 1, a; entrée en vigueur au 01.01.2022; Introduction Al. 1, f; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022)
-[^99]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 95a; entrée en vigueur au 01.01.2020)
-[^100]: Loi fédérale du 14.12.2012 sur l’encouragement de la recherche et de l’innovation (RS 420.1)
-[^101]: Historique: Modif. 38 du 11.12.2019 (Introduction Art. 95b; entrée en vigueur au 01.01.2020)
-[^102]: Historique: Modif. 4 du 21.12.2004 (Modification Art. 97; entrée en vigueur au 01.01.2005) / Modif. 38 du 11.12.2019 (Modification Al. 3; entrée en vigueur au 01.01.2020; Abrogation Al. 3, a-b; entrée en vigueur au 01.01.2020)
-[^103]: Historique: Modif. 38 du 11.12.2019 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
-[^104]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 98a; entrée en vigueur au 01.01.2020)
-[^105]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-2; entrée en vigueur au 01.01.2020; Introduction Art. 98b; entrée en vigueur au 01.01.2020)
-[^106]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^107]: Historique: Modif. 4 du 21.12.2004 (Introduction Al. 1bis; entrée en vigueur au 01.01.2005) / Modif. 15 du 09.09.2008 (Modification Al. 1-1bis; entrée en vigueur au 01.01.2009)
-[^108]: Historique: Modif. 12 du 12.12.2007 (Modification Al. t, 3; entrée en vigueur au 01.01.2008)
-[^109]: Historique: Modif. 32 du 08.12.2015 (Introduction Art. 103a; entrée en vigueur au 01.01.2018)
-[^110]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003)
-[^111]: Historique: Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 43 du 03.10.2023 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
-[^112]: Historique: Modif. 15 du 09.09.2008 (Modification Art. 106; entrée en vigueur au 01.01.2009)
-[^113]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 4 b; entrée en vigueur au 01.01.2009) / Modif. 38 du 11.12.2019 (Introduction Al. 6; entrée en vigueur au 01.01.2020) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 6; entrée en vigueur au 01.01.2026; Abrogation Al. 6, a-b; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
-[^114]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-[^115]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
-[^116]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
-[^117]: Historique: Modif. 38 du 11.12.2019 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
-[^118]: Historique: Modif. 12 du 12.12.2007 (Modification ; entrée en vigueur au 01.01.2008)
-[^119]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 32 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
-[^120]: Historique: Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
-[^121]: Historique: Modif. 12 du 12.12.2007 (Modification ; entrée en vigueur au 01.01.2008)
-[^122]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^123]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
-[^124]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
-[^125]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 3; entrée en vigueur au 01.01.2004) / Modif. 9 du 19.12.2006 (Modification Al. 2-3; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 12 du 12.12.2007 (Modification Al. 4; entrée en vigueur au 01.01.2008) / Modif. 20 du 28.09.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 23 du 11.10.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019; Abrogation Al. 2-3; entrée en vigueur au 01.01.2019) / Modif. 38 du 11.12.2019 (Modification Al. 4; entrée en vigueur au 01.01.2020; Introduction Al. 5; entrée en vigueur au 01.01.2020)
-[^126]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 118a; entrée en vigueur au 01.01.2009) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2020)
-[^127]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003)
-[^128]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
-[^129]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
-[^130]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 15 du 09.09.2008 (Introduction Al. 3; entrée en vigueur au 01.01.2009)
-[^131]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1 a; entrée en vigueur au 01.01.2004) / Modif. 12 du 12.12.2007 (Modification Al. 1 a; entrée en vigueur au 01.01.2008) / Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 2,3; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019)
-[^132]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^133]: Voir règlement du 02.12.2002 sur l’imposition complémentaire des immeubles appartenant aux sociétés et fondations (BLV 642.11.9.5)
-[^134]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
-[^135]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 2, a-c; entrée en vigueur au 01.01.2021)
-[^136]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
-[^137]: Historique: Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 34 du 13.12.2017 (Modification tArt; entrée en vigueur au 01.01.2018; Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1,3; entrée en vigueur au 01.01.2021)
-[^138]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^139]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 4; entrée en vigueur au 01.01.2014)
-[^140]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-b; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3-5; entrée en vigueur au 01.01.2021)
-[^141]: Historique: Modif. 12 du 12.12.2007 (Introduction Art. 137a; entrée en vigueur au 01.01.2008) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Al. 4-5; entrée en vigueur au 01.01.2021)
-[^142]: Historique: Modif. 12 du 12.12.2007 (Introduction Art. 137b; entrée en vigueur au 01.01.2008) / Modif. 21 du 14.12.2010 (Modification Al. 5; entrée en vigueur au 01.01.2011) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 1, a-b; entrée en vigueur au 01.01.2021; Modification Al. 2-3; entrée en vigueur au 01.01.2021; Abrogation Al. 4-5; entrée en vigueur au 01.01.2021)
-[^143]: Historique: Modif. 39 du 08.12.2020 (Introduction Art. 137c; entrée en vigueur au 01.01.2021)
-[^144]: Historique: Modif. 39 du 08.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^145]: Historique: Modif. 9 du 19.12.2006 (Modification Art. 138; entrée en vigueur au 01.01.2007) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
-[^146]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 3; entrée en vigueur au 01.01.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.01.2021)
-[^147]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^148]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 143a; entrée en vigueur au 01.01.2021)
-[^149]: Historique: Modif. 9 du 19.12.2006 (Modification Art. 144; entrée en vigueur au 01.01.2007) / Modif. 34 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
-[^150]: Historique: Modif. 26 du 02.10.2012 (Introduction Art. 144a; entrée en vigueur au 01.01.2013)
-[^151]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^152]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^153]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 146a; entrée en vigueur au 01.01.2021)
-[^154]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 146b; entrée en vigueur au 01.01.2021)
-[^155]: Historique: Modif. 26 du 02.10.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013)
-[^156]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 147a; entrée en vigueur au 01.01.2021)
-[^157]: Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
-[^158]: Historique: Modif. 5 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
-[^159]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1 b-c, 2,3; entrée en vigueur au 01.01.2003) / Modif. 5 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005)
-[^160]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 153; entrée en vigueur au 01.01.2003)
-[^161]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 155; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Abrogation Al. 1; entrée en vigueur au 01.01.2011)
-[^162]: Historique: Modif. 10 du 19.12.2006 (Modification Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 16 du 28.10.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^163]: Historique: Modif. 5 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
-[^164]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^165]: Loi du 24.09.2002 sur l'information (BLV 170.21)
-[^166]: Code pénal suisse du 21.12.1937, RS 311.0
-[^167]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 159a; entrée en vigueur au 01.01.2003)
-[^168]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024)
-[^169]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^170]: Historique: Modif. 39 du 08.12.2020 (Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021)
-[^171]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis; entrée en vigueur au 01.01.2024)
-[^172]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 167; entrée en vigueur au 01.01.2009)
-[^173]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
-[^174]: Historique: Modif. 1 du 04.12.2001 (Abrogation Art. 169; entrée en vigueur au 01.01.2003)
-[^175]: Historique: Modif. 1 du 04.12.2001 (Modification Al. t; entrée en vigueur au 01.01.2003)
-[^176]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^177]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 24 du 08.11.2011 (Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 34 du 13.12.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018) / Modif. 36 du 12.12.2018 (Modification Al. 1bis; entrée en vigueur au 01.01.2019) / Modif. 40 du 14.12.2021 (Introduction Art. 28, Al. 1, l; entrée en vigueur au 01.01.2022; Modification Al. 1bis; entrée en vigueur au 01.01.2022; Introduction Art. 179, Al. 1, f; entrée en vigueur au 01.01.2022)
-[^178]: Historique: Modif. 24 du 08.11.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012; Introduction Al. 4; entrée en vigueur au 01.01.2012) / Modif. 31 du 29.09.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2016) / Modif. 36 du 12.12.2018 (Modification Al. 4; entrée en vigueur au 01.01.2019)
-[^179]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 3; entrée en vigueur au 01.01.2014) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016)
-[^180]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 176a; entrée en vigueur au 01.01.2021)
-[^181]: Historique: Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, c; entrée en vigueur au 01.01.2025) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
-[^182]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 24 du 08.11.2011 (Modification Al. 1b; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 26 du 02.10.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013; Introduction Al. 1 e; entrée en vigueur au 01.01.2013) / Modif. 40 du 14.12.2021 (Introduction Art. 28, Al. 1, l; entrée en vigueur au 01.01.2022; Introduction Al. 1, f; entrée en vigueur au 01.01.2022; Modification Al. 1bis, Tiret 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Al. 1, g; entrée en vigueur au 01.01.2026; Modification Al. 1bis; entrée en vigueur au 01.01.2026; Modification Al. 1bis, Tiret 1-2; entrée en vigueur au 01.01.2026; Modification Al. 2; entrée en vigueur au 01.01.2026)
-[^183]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024)
-[^184]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004)
-[^185]: Historique: Modif. 26 du 02.10.2012 (Modification ; entrée en vigueur au 01.01.2013)
-[^186]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^187]: Voir arrêté du 16.12.2002 relatif à la consultation du résultat de la taxation des contribuables assujettis aux impôts directs cantonaux (BLV 642.11.9.4)
-[^188]: Historique: Modif. 16 du 28.10.2008 (Modification Art. 185; entrée en vigueur au 01.01.2009)
-[^189]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 14 du 06.05.2008 (Modification Art. 186; entrée en vigueur au 01.01.2009)
-[^190]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 28.10.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 6; entrée en vigueur au 01.01.2024)
-[^191]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021)
-[^192]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
-[^193]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
-[^194]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-c; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3-4; entrée en vigueur au 01.01.2021)
-[^195]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 2; entrée en vigueur au 01.01.2024)
-[^196]: Historique: Modif. 13 du 06.05.2008 (Abrogation Art. 196; entrée en vigueur au 01.01.2009)
-[^197]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
-[^198]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 198a; entrée en vigueur au 01.01.2004) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019)
-[^199]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^200]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 200; entrée en vigueur au 01.01.2009)
-[^201]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 201; entrée en vigueur au 01.01.2009)
-[^202]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 16 du 28.10.2008 (Abrogation Art. 202; entrée en vigueur au 01.01.2009)
-[^203]: Historique: Modif. 18 du 09.12.2009 (Modification Al. t; entrée en vigueur au 01.01.2010)
-[^204]: Historique: Modif. 18 du 09.12.2009 (Introduction Al. 1bis; entrée en vigueur au 01.01.2010)
-[^205]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 209a; entrée en vigueur au 01.01.2010)
-[^206]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 3; entrée en vigueur au 01.01.2005)
-[^207]: Historique: Modif. 2 du 05.12.2001 (Modification Al. 1-4; entrée en vigueur au 01.10.2004) / Modif. 4 du 21.12.2004 (Modification Al. 1-4; entrée en vigueur au 01.01.2005) / Modif. 19 du 16.12.2009 (Modification Al. 2-4; entrée en vigueur au 01.01.2011)
-[^208]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
-[^209]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
-[^210]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^211]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
-[^212]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 217; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 8 du 14.12.2005 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 17 du 17.12.2008 (Introduction Al. 5; entrée en vigueur au 01.01.2009)
-[^213]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 217a; entrée en vigueur au 01.01.2003)
-[^214]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 218; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 3; entrée en vigueur au 01.01.2004)
-[^215]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
-[^216]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 18 du 09.12.2009 (Modification Al. 1,2,3,4; entrée en vigueur au 01.01.2010; Introduction Al. 2bis; entrée en vigueur au 01.01.2010) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
-[^217]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 4 c, 5; entrée en vigueur au 01.01.2003) / Modif. 18 du 09.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^218]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 224; entrée en vigueur au 01.01.2003)
-[^219]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1,3; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003) / Modif. 4 du 21.12.2004 (Modification Art. 225; entrée en vigueur au 01.01.2005)
-[^220]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003)
-[^221]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003)
-[^222]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^223]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 13 du 06.05.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009)
-[^224]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 13 du 06.05.2008 (Modification Al. 1-3; entrée en vigueur au 01.01.2009; Introduction Al. 5; entrée en vigueur au 01.01.2009)
-[^225]: Historique: Modif. 1 du 04.12.2001 (Abrogation Art. 232; entrée en vigueur au 01.01.2003)
-[^226]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009; Introduction Al. 5; entrée en vigueur au 01.01.2009)
-[^227]: Historique: Modif. 19 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^228]: Historique: Modif. 19 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
-[^229]: Historique: Modif. 4 du 21.12.2004 (Introduction Al. 4; entrée en vigueur au 01.01.2005)
-[^230]: Historique: Modif. 13 du 06.05.2008 (Modification ; entrée en vigueur au 01.01.2009)
-[^231]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009)
-[^232]: Règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
-[^233]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2010; Introduction Al. 4; entrée en vigueur au 01.01.2010)
-[^234]: Historique: Modif. 9 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007; Introduction Al. 3; entrée en vigueur au 01.01.2007) / Modif. 18 du 09.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2010)
-[^235]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 4; entrée en vigueur au 01.01.2010)
-[^236]: Historique: Modif. 9 du 19.12.2006 (Abrogation Art. 246; entrée en vigueur au 01.01.2007)
-[^237]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Abrogation Al. 2; entrée en vigueur au 01.01.2010)
-[^238]: Historique: Modif. 18 du 09.12.2009 (Modification Al. t; entrée en vigueur au 01.01.2010)
-[^239]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 248a; entrée en vigueur au 01.01.2010)
-[^240]: Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (RS 221.301)
-[^241]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 1bis; entrée en vigueur au 01.01.2010)
-[^242]: Historique: Modif. 33 du 14.12.2016 (Modification Al. 1, a-b; entrée en vigueur au 01.01.2017; Introduction Al. 1, b, 1-2; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
-[^243]: Historique: Modif. 33 du 14.12.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Al. 3-4; entrée en vigueur au 01.01.2017)
-[^244]: Historique: Modif. 18 du 09.12.2009 (Introduction Al. 3; entrée en vigueur au 01.01.2010) / Modif. 33 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^245]: Historique: Modif. 18 du 09.12.2009 (Introduction Al. 2; entrée en vigueur au 01.01.2010) / Modif. 33 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^246]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^247]: Historique: Modif. 33 du 14.12.2016 (Modification tArt; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017)
-[^248]: Historique: Modif. 33 du 14.12.2016 (Modification Al. 1-2; entrée en vigueur au 01.01.2017)
-[^249]: Historique: Modif. 4 du 21.12.2004 (Abrogation Art. 266; entrée en vigueur au 01.01.2005)
-[^250]: Historique: Modif. 4 du 21.12.2004 (Abrogation Art. 268; entrée en vigueur au 01.01.2005)
-[^251]: Voir règlement du 08.01.2001 relatif à la liquidation des sociétés immobilières (BLV 642.11.9.6)
-[^252]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 271; entrée en vigueur au 01.01.2003)
-[^253]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 272; entrée en vigueur au 01.01.2003)
-[^254]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 273; entrée en vigueur au 01.01.2003)
-[^255]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 274; entrée en vigueur au 01.01.2003)
-[^256]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 275; entrée en vigueur au 01.01.2003)
-[^257]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 275a; entrée en vigueur au 01.01.2003)
-[^258]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 276; entrée en vigueur au 01.01.2003)
-[^259]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 277; entrée en vigueur au 01.01.2003)
-[^260]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 277a; entrée en vigueur au 01.01.2004) / Modif. 21 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 25 du 13.12.2011 (Introduction Al. 3; entrée en vigueur au 01.01.2012)
-[^261]: Décret du 02.07.2003 réglant les détails suite à la suppression du compte de régulation et de l'aide scolaire aux communes dans le cadre du projet EtaCom (RA 2003 491)
-[^262]: Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations inteercommunales (BLV 175.515)
-[^263]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 277b; entrée en vigueur au 01.01.2010)
-[^264]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277c; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Al. 6; entrée en vigueur au 01.01.2019)
-[^265]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277d; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1, c; entrée en vigueur au 01.01.2016; Introduction Al. 1, d; entrée en vigueur au 01.01.2017; Introduction Al. 1, e; entrée en vigueur au 01.01.2019)
-[^266]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2016; Introduction Al. 1-2; entrée en vigueur au 01.01.2016; Introduction Art. 277e; entrée en vigueur au 01.01.2016)
-[^267]: Historique: Modif. 31 du 29.09.2015 (Introduction Art. 277f; entrée en vigueur au 01.01.2019)
-[^268]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2019; Introduction Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 277g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019)
-[^269]: Historique: Modif. 33 du 14.12.2016 (Introduction Art. 277h; entrée en vigueur au 01.01.2017)
-[^270]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277i; entrée en vigueur au 01.01.2019)
-[^271]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1-2; entrée en vigueur au 01.07.2023; Introduction Al. 3-4; entrée en vigueur au 01.07.2023)
-[^272]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 278; entrée en vigueur au 01.01.2003)
-[^273]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 279; entrée en vigueur au 01.01.2003)
-[^274]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 280; entrée en vigueur au 01.01.2003)
-[^275]: Voir règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
-[^276]: Voir art. 56 de la loi fédérale du 14.12.1990 sur l’impôt fédéral direct (RS 642.11)
-[^277]: Voir RS 672 (Double imposition)
-[^278]: Voir RS 671.1
-[^279]: Voir règlement du 08.01.2001 sur la déduction des frais relatifs aux immeubles privés (BLV 642.11.2)
-[^280]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
-[^281]: Non publiée au RSV, mais figurant au Recueil annuel
+[^33]: Historique: Modif. 9 du 19.12.2006 (Abrogation Al. 1 c; entrée en vigueur au 01.01.2007) / Modif. 27 du 18.12.2012 (Introduction Al. 1 gbis; entrée en vigueur au 01.01.2013) / Modif. 29 du 08.10.2013 (Introduction Al. 1 k; entrée en vigueur au 01.01.2014) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019) / Modif. 40 du 14.12.2021 (Introduction Al. 1, l; entrée en vigueur au 01.01.2022)
+[^34]: Historique: Modif. 30 du 07.10.2014 (Modification Al. 1, c; entrée en vigueur au 01.01.2016; Abrogation Al. 1, d; entrée en vigueur au 01.01.2016)
+[^35]: Historique: Modif. 30 du 07.10.2014 (Introduction Al. 2, e; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 2, e; entrée en vigueur au 01.01.2017) / Modif. 41 du 14.12.2021 (Introduction Al. 2, f; entrée en vigueur au 01.01.2022; Modification Al. 3; entrée en vigueur au 01.01.2022; Introduction Al. 3, a-d; entrée en vigueur au 01.01.2022; Introduction Al. 4; entrée en vigueur au 01.01.2022)
+[^36]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1; entrée en vigueur au 01.01.2020; Introduction Art. 31a; entrée en vigueur au 01.01.2020)
+[^37]: Historique: Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
+[^38]: Code des obligations du 30 mars 1911, RS 220
+[^39]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^40]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003; Introduction Al. 3,4; entrée en vigueur au 01.01.2003)
+[^41]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1b; entrée en vigueur au 01.01.2010) / Modif. 36 du 12.12.2018 (Modification Al. 1, b; entrée en vigueur au 01.01.2020; Introduction Al. 1bis; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019)
+[^42]: Voir loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11) et son règlement d’application du 22.03.1989 (BLV 450.11.1)
+[^43]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 1 h; entrée en vigueur au 01.01.2005; Introduction Al. 1 hbis; entrée en vigueur au 01.01.2005) / Modif. 8 du 14.12.2005 (Modification Al. 1, i; entrée en vigueur au 01.01.2006) / Modif. 15 du 09.09.2008 (Modification Al. 1 a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 1 h,i; entrée en vigueur au 01.01.2011; Introduction Al. 1 j,k; entrée en vigueur au 01.01.2011) / Modif. 29 du 08.10.2013 (Introduction Al. 3; entrée en vigueur au 01.01.2014) / Modif. 30 du 07.10.2014 (Introduction Al. 1, l; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, l; entrée en vigueur au 01.01.2017; Modification Al. 1, l, 1-2; entrée en vigueur au 01.01.2017) / Modif. 36 du 12.12.2018 (Modification Al. 1, k; entrée en vigueur au 01.01.2020; Modification Al. 3; entrée en vigueur au 01.01.2019) / Modif. 37 du 05.03.2019 (Modification tArt; entrée en vigueur au 01.01.2020; Modification Al. 1; entrée en vigueur au 01.01.2020; Modification Al. 1, g; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Modification Al. 1, k; entrée en vigueur au 01.01.2022) / Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1, g; entrée en vigueur au 01.01.2023; Modification Al. 1, k; entrée en vigueur au 01.01.2024; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, b; entrée en vigueur au 01.01.2025)
+[^44]: Règlement du 24.11.2004 sur les allocations pour perte de gain (RS 834.11)
+[^45]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
+[^46]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^47]: Historique: Modif. 30 du 07.10.2014 (Abrogation Al. 1, b; entrée en vigueur au 01.01.2016)
+[^48]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 2; entrée en vigueur au 30.12.2005)
+[^49]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Abrogation Art. 41; entrée en vigueur au 01.01.2011)
+[^50]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 2; entrée en vigueur au 30.12.2005) / Modif. 21 du 14.12.2010 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 38 du 11.12.2019 (Modification Al. 1-2; entrée en vigueur au 01.01.2020) / Modif. 41 du 14.12.2021 (Modification Al. 1-2; entrée en vigueur au 01.01.2022)
+[^51]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 42a; entrée en vigueur au 01.01.2009) / Modif. 21 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011)
+[^52]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 2, c; entrée en vigueur au 30.12.2005)
+[^53]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
+[^54]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
+[^55]: Historique: Modif. 34 du 13.12.2017 (Abrogation Al. 2; entrée en vigueur au 01.01.2018)
+[^56]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 48a; entrée en vigueur au 01.01.2009)
+[^57]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 4; entrée en vigueur au 30.12.2005) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 41 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 46 du 29.04.2025 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.05.2026; Modification Al. 5; entrée en vigueur au 01.01.2026; Introduction Art. 277m; entrée en vigueur au 01.01.2026)
+[^58]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
+[^59]: Loi du 18.11.1935 sur l'estimation fiscale des immeubles (BLV 642.21)
+[^60]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
+[^61]: Historique: Modif. 15 du 09.09.2008 (Modification Art. 55; entrée en vigueur au 01.01.2009) / Modif. 38 du 11.12.2019 (Introduction Al. 2; entrée en vigueur au 01.01.2020)
+[^62]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Abrogation Al. 1; entrée en vigueur au 01.01.2004) / Modif. 12 du 12.12.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 41 du 14.12.2021 (Introduction Al. 1bis; entrée en vigueur au 01.01.2022)
+[^63]: Historique: Modif. 26 du 02.10.2012 (Introduction Art. 57a; entrée en vigueur au 01.01.2013)
+[^64]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 27 du 18.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^65]: Historique: Modif. 1 du 04.12.2001 (Abrogation Al. 1 d; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004)
+[^66]: Historique: Modif. 6 du 03.05.2005 (Modification Al. 1 a; entrée en vigueur au 01.07.2005)
+[^67]: Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
+[^68]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 30 du 07.10.2014 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 36 du 12.12.2018 (Modification Al. 3; entrée en vigueur au 01.01.2019)
+[^69]: Code civil suisse du 10 décembre 1907, RS 210
+[^70]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^71]: Historique: Modif. 12 du 12.12.2007 (Modification Al. t, 2, 3; entrée en vigueur au 01.01.2008; Introduction Al. 4, 5; entrée en vigueur au 01.01.2008)
+[^72]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1, 2; entrée en vigueur au 01.01.2008; Introduction Al. 3; entrée en vigueur au 01.01.2008) / Modif. 30 du 07.10.2014 (Introduction Al. 1bis; entrée en vigueur au 01.01.2015; Modification Al. 2; entrée en vigueur au 01.01.2015)
+[^73]: Historique: Modif. 22 du 11.01.2011 (Introduction Al. 1 i; entrée en vigueur au 01.04.2011) / Modif. 35 du 24.04.2018 (Introduction Al. 1, j-k; entrée en vigueur au 01.09.2018)
+[^74]: Historique: Modif. 12 du 12.12.2007 (Abrogation Al. 1; entrée en vigueur au 01.01.2008; Modification Al. t, 2; entrée en vigueur au 01.01.2008)
+[^75]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003)
+[^76]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
+[^77]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 78; entrée en vigueur au 01.01.2003)
+[^78]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003; Introduction Al. 4; entrée en vigueur au 01.01.2003)
+[^79]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 80; entrée en vigueur au 01.01.2003)
+[^80]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003; Abrogation Al. 2-4; entrée en vigueur au 01.01.2003)
+[^81]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1-3; entrée en vigueur au 01.01.2003; Abrogation Al. 4-5; entrée en vigueur au 01.01.2003)
+[^82]: Historique: Modif. 3 du 17.12.2003 (Modification Art. 83; entrée en vigueur au 01.01.2004)
+[^83]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 2; entrée en vigueur au 01.01.2008) / Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 2; entrée en vigueur au 01.01.2025)
+[^84]: Loi fédérale du 23.06.2006 sur les placements collectifs de capitaux (RS 951.31)
+[^85]: Historique: Modif. 36 du 12.12.2018 (Introduction Al. 1, d; entrée en vigueur au 01.01.2019; Modification Al. 2, b; entrée en vigueur au 01.01.2019)
+[^86]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3-5; entrée en vigueur au 01.01.2003; Introduction Al. 6-7; entrée en vigueur au 01.01.2003)
+[^87]: Loi fédérale du 08.10.1982 sur l’approvisionnement économique du pays (RS 531)
+[^88]: Historique: Modif. 6 du 03.05.2005 (Modification Al. 1 c; entrée en vigueur au 01.07.2005) / Modif. 9 du 19.12.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007) / Modif. 12 du 12.12.2007 (Introduction Al. 1 j; entrée en vigueur au 01.01.2008; Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 21 du 14.12.2010 (Modification Al. 2,3; entrée en vigueur au 01.01.2011) / Modif. 25 du 13.12.2011 (Modification Al. 1 i; entrée en vigueur au 01.01.2012)
+[^89]: Historique: Modif. 38 du 11.12.2019 (Modification Al. 1, c; entrée en vigueur au 01.01.2020)
+[^90]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-2; entrée en vigueur au 01.01.2020; Introduction Art. 94a; entrée en vigueur au 01.01.2020)
+[^91]: Loi fédérale du 25.06.1054 sur les brevets d’invention (RS 232.14)
+[^92]: Loi fédérale du 09.10.1992 sur la protection des topographies (RS 231.2)
+[^93]: Loi fédérale du 20.03.1975 sur la protection des obtentions végétales (RS 232.16)
+[^94]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[^95]: Historique: Modif. 38 du 11.12.2019 (Introduction Art. 94b; entrée en vigueur au 01.01.2020)
+[^96]: Historique: Modif. 8 du 14.12.2005 (Modification Al. 1, c; entrée en vigueur au 01.01.2006) / Modif. 30 du 07.10.2014 (Introduction Al. 1, e; entrée en vigueur au 01.01.2016) / Modif. 33 du 14.12.2016 (Modification Al. 1, e; entrée en vigueur au 01.01.2017) / Modif. 41 du 14.12.2021 (Modification Al. 1, a; entrée en vigueur au 01.01.2022; Introduction Al. 1, f; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 2, a-d; entrée en vigueur au 01.01.2022; Introduction Al. 3; entrée en vigueur au 01.01.2022)
+[^97]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 95a; entrée en vigueur au 01.01.2020)
+[^98]: Loi fédérale du 14.12.2012 sur l’encouragement de la recherche et de l’innovation (RS 420.1)
+[^99]: Historique: Modif. 38 du 11.12.2019 (Introduction Art. 95b; entrée en vigueur au 01.01.2020)
+[^100]: Historique: Modif. 4 du 21.12.2004 (Modification Art. 97; entrée en vigueur au 01.01.2005) / Modif. 38 du 11.12.2019 (Modification Al. 3; entrée en vigueur au 01.01.2020; Abrogation Al. 3, a-b; entrée en vigueur au 01.01.2020)
+[^101]: Historique: Modif. 38 du 11.12.2019 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
+[^102]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-4; entrée en vigueur au 01.01.2020; Introduction Art. 98a; entrée en vigueur au 01.01.2020)
+[^103]: Historique: Modif. 38 du 11.12.2019 (Introduction tArt; entrée en vigueur au 01.01.2020; Introduction Al. 1-2; entrée en vigueur au 01.01.2020; Introduction Art. 98b; entrée en vigueur au 01.01.2020)
+[^104]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^105]: Historique: Modif. 4 du 21.12.2004 (Introduction Al. 1bis; entrée en vigueur au 01.01.2005) / Modif. 15 du 09.09.2008 (Modification Al. 1-1bis; entrée en vigueur au 01.01.2009)
+[^106]: Historique: Modif. 12 du 12.12.2007 (Modification Al. t, 3; entrée en vigueur au 01.01.2008)
+[^107]: Historique: Modif. 32 du 08.12.2015 (Introduction Art. 103a; entrée en vigueur au 01.01.2018)
+[^108]: Historique: Modif. 1 du 04.12.2001 (Introduction Al. 3; entrée en vigueur au 01.01.2003)
+[^109]: Historique: Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019; Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 43 du 03.10.2023 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
+[^110]: Historique: Modif. 15 du 09.09.2008 (Modification Art. 106; entrée en vigueur au 01.01.2009)
+[^111]: Historique: Modif. 15 du 09.09.2008 (Modification Al. 4 b; entrée en vigueur au 01.01.2009) / Modif. 38 du 11.12.2019 (Introduction Al. 6; entrée en vigueur au 01.01.2020) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 6; entrée en vigueur au 01.01.2026; Abrogation Al. 6, a-b; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
+[^112]: Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[^113]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
+[^114]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1-2; entrée en vigueur au 01.01.2020)
+[^115]: Historique: Modif. 38 du 11.12.2019 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
+[^116]: Historique: Modif. 12 du 12.12.2007 (Modification ; entrée en vigueur au 01.01.2008)
+[^117]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 32 du 08.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
+[^118]: Historique: Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 277k, Al. 3-4; entrée en vigueur au 01.07.2023)
+[^119]: Historique: Modif. 12 du 12.12.2007 (Modification ; entrée en vigueur au 01.01.2008)
+[^120]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^121]: Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+[^122]: Historique: Modif. 31 du 29.09.2015 (Abrogation tArt; entrée en vigueur au 01.01.2020; Abrogation Al. 1; entrée en vigueur au 01.01.2020)
+[^123]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 3; entrée en vigueur au 01.01.2004) / Modif. 9 du 19.12.2006 (Modification Al. 2-3; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 12 du 12.12.2007 (Modification Al. 4; entrée en vigueur au 01.01.2008) / Modif. 20 du 28.09.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 23 du 11.10.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019; Abrogation Al. 2-3; entrée en vigueur au 01.01.2019) / Modif. 38 du 11.12.2019 (Modification Al. 4; entrée en vigueur au 01.01.2020; Introduction Al. 5; entrée en vigueur au 01.01.2020)
+[^124]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 118a; entrée en vigueur au 01.01.2009) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2020)
+[^125]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^126]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 121, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
+[^127]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 23, Al. 8; entrée en vigueur au 01.01.2023; Introduction Art. 120, Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Al. 1bis; entrée en vigueur au 01.01.2023; Introduction Art. 277l; entrée en vigueur au 01.01.2023)
+[^128]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 15 du 09.09.2008 (Introduction Al. 3; entrée en vigueur au 01.01.2009)
+[^129]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1 a; entrée en vigueur au 01.01.2004) / Modif. 12 du 12.12.2007 (Modification Al. 1 a; entrée en vigueur au 01.01.2008) / Modif. 28 du 30.04.2013 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 2,3; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2019)
+[^130]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^131]: Voir règlement du 02.12.2002 sur l’imposition complémentaire des immeubles appartenant aux sociétés et fondations (BLV 642.11.9.5)
+[^132]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
+[^133]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 2, a-c; entrée en vigueur au 01.01.2021)
+[^134]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
+[^135]: Historique: Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 34 du 13.12.2017 (Modification tArt; entrée en vigueur au 01.01.2018; Modification Al. 3; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1,3; entrée en vigueur au 01.01.2021)
+[^136]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^137]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 4; entrée en vigueur au 01.01.2014)
+[^138]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-b; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3-5; entrée en vigueur au 01.01.2021)
+[^139]: Historique: Modif. 12 du 12.12.2007 (Introduction Art. 137a; entrée en vigueur au 01.01.2008) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Al. 4-5; entrée en vigueur au 01.01.2021)
+[^140]: Historique: Modif. 12 du 12.12.2007 (Introduction Art. 137b; entrée en vigueur au 01.01.2008) / Modif. 21 du 14.12.2010 (Modification Al. 5; entrée en vigueur au 01.01.2011) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 1, a-b; entrée en vigueur au 01.01.2021; Modification Al. 2-3; entrée en vigueur au 01.01.2021; Abrogation Al. 4-5; entrée en vigueur au 01.01.2021)
+[^141]: Historique: Modif. 39 du 08.12.2020 (Introduction Art. 137c; entrée en vigueur au 01.01.2021)
+[^142]: Historique: Modif. 39 du 08.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^143]: Historique: Modif. 9 du 19.12.2006 (Modification Art. 138; entrée en vigueur au 01.01.2007) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
+[^144]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 3; entrée en vigueur au 01.01.2021; Introduction Al. 3, a-b; entrée en vigueur au 01.01.2021)
+[^145]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1,2; entrée en vigueur au 01.01.2013) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^146]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 143a; entrée en vigueur au 01.01.2021)
+[^147]: Historique: Modif. 9 du 19.12.2006 (Modification Art. 144; entrée en vigueur au 01.01.2007) / Modif. 34 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018) / Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
+[^148]: Historique: Modif. 26 du 02.10.2012 (Introduction Art. 144a; entrée en vigueur au 01.01.2013)
+[^149]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^150]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^151]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-3; entrée en vigueur au 01.01.2021; Introduction Art. 146a; entrée en vigueur au 01.01.2021)
+[^152]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 146b; entrée en vigueur au 01.01.2021)
+[^153]: Historique: Modif. 26 du 02.10.2012 (Introduction Al. 2; entrée en vigueur au 01.01.2013)
+[^154]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 147a; entrée en vigueur au 01.01.2021)
+[^155]: Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
+[^156]: Historique: Modif. 5 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
+[^157]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1 b-c, 2,3; entrée en vigueur au 01.01.2003) / Modif. 5 du 18.01.2005 (Modification Al. 2; entrée en vigueur au 01.05.2005)
+[^158]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 153; entrée en vigueur au 01.01.2003)
+[^159]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 155; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Abrogation Al. 1; entrée en vigueur au 01.01.2011)
+[^160]: Historique: Modif. 10 du 19.12.2006 (Modification Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 16 du 28.10.2008 (Modification Al. 1,3; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^161]: Historique: Modif. 5 du 18.01.2005 (Modification Al. 1; entrée en vigueur au 01.05.2005)
+[^162]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^163]: Loi du 24.09.2002 sur l'information (BLV 170.21)
+[^164]: Code pénal suisse du 21.12.1937, RS 311.0
+[^165]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 159a; entrée en vigueur au 01.01.2003)
+[^166]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024)
+[^167]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^168]: Historique: Modif. 39 du 08.12.2020 (Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021)
+[^169]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Introduction Al. 1bis; entrée en vigueur au 01.01.2024)
+[^170]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 167; entrée en vigueur au 01.01.2009)
+[^171]: Historique: Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009)
+[^172]: Historique: Modif. 1 du 04.12.2001 (Abrogation Art. 169; entrée en vigueur au 01.01.2003)
+[^173]: Historique: Modif. 1 du 04.12.2001 (Modification Al. t; entrée en vigueur au 01.01.2003)
+[^174]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^175]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 24 du 08.11.2011 (Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 34 du 13.12.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018) / Modif. 36 du 12.12.2018 (Modification Al. 1bis; entrée en vigueur au 01.01.2019) / Modif. 40 du 14.12.2021 (Modification Al. 1bis; entrée en vigueur au 01.01.2022)
+[^176]: Historique: Modif. 24 du 08.11.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 3; entrée en vigueur au 01.01.2012; Introduction Al. 4; entrée en vigueur au 01.01.2012) / Modif. 31 du 29.09.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2016) / Modif. 36 du 12.12.2018 (Modification Al. 4; entrée en vigueur au 01.01.2019)
+[^177]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 3; entrée en vigueur au 01.01.2014) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016)
+[^178]: Historique: Modif. 39 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 176a; entrée en vigueur au 01.01.2021)
+[^179]: Historique: Modif. 45 du 11.12.2024 (Introduction Art. 26, Al. 3, a-c; entrée en vigueur au 01.01.2025; Modification Al. 1, c; entrée en vigueur au 01.01.2025) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Al. 3; entrée en vigueur au 01.01.2026; Introduction Art. 179, Al. 1, g; entrée en vigueur au 01.01.2026)
+[^180]: Historique: Modif. 12 du 12.12.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 24 du 08.11.2011 (Modification Al. 1b; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 26 du 02.10.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013; Introduction Al. 1 e; entrée en vigueur au 01.01.2013) / Modif. 40 du 14.12.2021 (Introduction Al. 1, f; entrée en vigueur au 01.01.2022; Modification Al. 1bis, Tiret 2; entrée en vigueur au 01.01.2022; Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 47 du 17.12.2025 (Introduction Art. 5, Al. 1, abis; entrée en vigueur au 01.01.2026; Introduction Art. 138, Al. 2-3; entrée en vigueur au 01.01.2026; Introduction Art. 144, Al. 2; entrée en vigueur au 01.01.2026; Introduction Art. 177, Al. 3; entrée en vigueur au 01.01.2026; Introduction Al. 1, g; entrée en vigueur au 01.01.2026; Modification Al. 1bis; entrée en vigueur au 01.01.2026; Modification Al. 1bis, Tiret 1-2; entrée en vigueur au 01.01.2026; Modification Al. 2; entrée en vigueur au 01.01.2026)
+[^181]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024)
+[^182]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 2; entrée en vigueur au 01.01.2004)
+[^183]: Historique: Modif. 26 du 02.10.2012 (Modification ; entrée en vigueur au 01.01.2013)
+[^184]: Historique: Modif. 26 du 02.10.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^185]: Voir arrêté du 16.12.2002 relatif à la consultation du résultat de la taxation des contribuables assujettis aux impôts directs cantonaux (BLV 642.11.9.4)
+[^186]: Historique: Modif. 16 du 28.10.2008 (Modification Art. 185; entrée en vigueur au 01.01.2009)
+[^187]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 3; entrée en vigueur au 01.01.2008) / Modif. 14 du 06.05.2008 (Modification Art. 186; entrée en vigueur au 01.01.2009)
+[^188]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 28.10.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009; Introduction Al. 6; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 6; entrée en vigueur au 01.01.2024)
+[^189]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-b; entrée en vigueur au 01.01.2021; Introduction Al. 1bis; entrée en vigueur au 01.01.2021)
+[^190]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Introduction Al. 3; entrée en vigueur au 01.01.2021)
+[^191]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
+[^192]: Historique: Modif. 39 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 1, a-c; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Al. 3-4; entrée en vigueur au 01.01.2021)
+[^193]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 44 du 12.12.2023 (Introduction Art. 163, Al. 1bis,1ter; entrée en vigueur au 01.01.2024; Introduction Art. 166, Al. 1bis; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 2; entrée en vigueur au 01.01.2024)
+[^194]: Historique: Modif. 13 du 06.05.2008 (Abrogation Art. 196; entrée en vigueur au 01.01.2009)
+[^195]: Historique: Modif. 29 du 08.10.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014)
+[^196]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 198a; entrée en vigueur au 01.01.2004) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019)
+[^197]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 16 du 28.10.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^198]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 200; entrée en vigueur au 01.01.2009)
+[^199]: Historique: Modif. 16 du 28.10.2008 (Abrogation Art. 201; entrée en vigueur au 01.01.2009)
+[^200]: Historique: Modif. 11 du 12.06.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 16 du 28.10.2008 (Abrogation Art. 202; entrée en vigueur au 01.01.2009)
+[^201]: Historique: Modif. 18 du 09.12.2009 (Modification Al. t; entrée en vigueur au 01.01.2010)
+[^202]: Historique: Modif. 18 du 09.12.2009 (Introduction Al. 1bis; entrée en vigueur au 01.01.2010)
+[^203]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 209a; entrée en vigueur au 01.01.2010)
+[^204]: Historique: Modif. 4 du 21.12.2004 (Modification Al. 3; entrée en vigueur au 01.01.2005)
+[^205]: Historique: Modif. 2 du 05.12.2001 (Modification Al. 1-4; entrée en vigueur au 01.10.2004) / Modif. 4 du 21.12.2004 (Modification Al. 1-4; entrée en vigueur au 01.01.2005) / Modif. 19 du 16.12.2009 (Modification Al. 2-4; entrée en vigueur au 01.01.2011)
+[^206]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
+[^207]: Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[^208]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^209]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
+[^210]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 217; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004) / Modif. 8 du 14.12.2005 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 17 du 17.12.2008 (Introduction Al. 5; entrée en vigueur au 01.01.2009)
+[^211]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 217a; entrée en vigueur au 01.01.2003)
+[^212]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 218; entrée en vigueur au 01.01.2003) / Modif. 3 du 17.12.2003 (Modification Al. 3; entrée en vigueur au 01.01.2004)
+[^213]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
+[^214]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 3; entrée en vigueur au 01.01.2003) / Modif. 18 du 09.12.2009 (Modification Al. 1,2,3,4; entrée en vigueur au 01.01.2010; Introduction Al. 2bis; entrée en vigueur au 01.01.2010) / Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016)
+[^215]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 4 c, 5; entrée en vigueur au 01.01.2003) / Modif. 18 du 09.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2010) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^216]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 224; entrée en vigueur au 01.01.2003)
+[^217]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1,3; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003) / Modif. 4 du 21.12.2004 (Modification Art. 225; entrée en vigueur au 01.01.2005)
+[^218]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003)
+[^219]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003)
+[^220]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^221]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 13 du 06.05.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009)
+[^222]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 13 du 06.05.2008 (Modification Al. 1-3; entrée en vigueur au 01.01.2009; Introduction Al. 5; entrée en vigueur au 01.01.2009)
+[^223]: Historique: Modif. 1 du 04.12.2001 (Abrogation Art. 232; entrée en vigueur au 01.01.2003)
+[^224]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 4; entrée en vigueur au 01.01.2009; Introduction Al. 5; entrée en vigueur au 01.01.2009)
+[^225]: Historique: Modif. 19 du 16.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^226]: Historique: Modif. 19 du 16.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011)
+[^227]: Historique: Modif. 4 du 21.12.2004 (Introduction Al. 4; entrée en vigueur au 01.01.2005)
+[^228]: Historique: Modif. 13 du 06.05.2008 (Modification ; entrée en vigueur au 01.01.2009)
+[^229]: Historique: Modif. 13 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2-3; entrée en vigueur au 01.01.2009)
+[^230]: Règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
+[^231]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 3; entrée en vigueur au 01.01.2010; Introduction Al. 4; entrée en vigueur au 01.01.2010)
+[^232]: Historique: Modif. 9 du 19.12.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007; Introduction Al. 3; entrée en vigueur au 01.01.2007) / Modif. 18 du 09.12.2009 (Introduction Al. 4; entrée en vigueur au 01.01.2010)
+[^233]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 4; entrée en vigueur au 01.01.2010)
+[^234]: Historique: Modif. 9 du 19.12.2006 (Abrogation Art. 246; entrée en vigueur au 01.01.2007)
+[^235]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Abrogation Al. 2; entrée en vigueur au 01.01.2010)
+[^236]: Historique: Modif. 18 du 09.12.2009 (Modification Al. t; entrée en vigueur au 01.01.2010)
+[^237]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 248a; entrée en vigueur au 01.01.2010)
+[^238]: Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (RS 221.301)
+[^239]: Historique: Modif. 18 du 09.12.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010; Introduction Al. 1bis; entrée en vigueur au 01.01.2010)
+[^240]: Historique: Modif. 33 du 14.12.2016 (Modification Al. 1, a-b; entrée en vigueur au 01.01.2017; Introduction Al. 1, b, 1-2; entrée en vigueur au 01.01.2017; Modification Al. 2; entrée en vigueur au 01.01.2017)
+[^241]: Historique: Modif. 33 du 14.12.2016 (Modification Al. 2; entrée en vigueur au 01.01.2017; Introduction Al. 3-4; entrée en vigueur au 01.01.2017)
+[^242]: Historique: Modif. 18 du 09.12.2009 (Introduction Al. 3; entrée en vigueur au 01.01.2010) / Modif. 33 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^243]: Historique: Modif. 18 du 09.12.2009 (Introduction Al. 2; entrée en vigueur au 01.01.2010) / Modif. 33 du 14.12.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^244]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^245]: Historique: Modif. 33 du 14.12.2016 (Modification tArt; entrée en vigueur au 01.01.2017; Modification Al. 1; entrée en vigueur au 01.01.2017)
+[^246]: Historique: Modif. 33 du 14.12.2016 (Modification Al. 1-2; entrée en vigueur au 01.01.2017)
+[^247]: Historique: Modif. 4 du 21.12.2004 (Abrogation Art. 266; entrée en vigueur au 01.01.2005)
+[^248]: Historique: Modif. 4 du 21.12.2004 (Abrogation Art. 268; entrée en vigueur au 01.01.2005)
+[^249]: Voir règlement du 08.01.2001 relatif à la liquidation des sociétés immobilières (BLV 642.11.9.6)
+[^250]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 271; entrée en vigueur au 01.01.2003)
+[^251]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 272; entrée en vigueur au 01.01.2003)
+[^252]: Historique: Modif. 1 du 04.12.2001 (Modification Art. 273; entrée en vigueur au 01.01.2003)
+[^253]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 274; entrée en vigueur au 01.01.2003)
+[^254]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 275; entrée en vigueur au 01.01.2003)
+[^255]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 275a; entrée en vigueur au 01.01.2003)
+[^256]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 276; entrée en vigueur au 01.01.2003)
+[^257]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 277; entrée en vigueur au 01.01.2003)
+[^258]: Historique: Modif. 3 du 17.12.2003 (Introduction Art. 277a; entrée en vigueur au 01.01.2004) / Modif. 21 du 14.12.2010 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 25 du 13.12.2011 (Introduction Al. 3; entrée en vigueur au 01.01.2012)
+[^259]: Décret du 02.07.2003 réglant les détails suite à la suppression du compte de régulation et de l'aide scolaire aux communes dans le cadre du projet EtaCom (RA 2003 491)
+[^260]: Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi sur les péréquations inteercommunales (BLV 175.515)
+[^261]: Historique: Modif. 18 du 09.12.2009 (Introduction Art. 277b; entrée en vigueur au 01.01.2010)
+[^262]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277c; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 3; entrée en vigueur au 01.01.2016; Introduction Al. 4; entrée en vigueur au 01.01.2017; Introduction Al. 5; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Introduction Al. 6; entrée en vigueur au 01.01.2019)
+[^263]: Historique: Modif. 28 du 30.04.2013 (Introduction Art. 277d; entrée en vigueur au 01.01.2013) / Modif. 31 du 29.09.2015 (Modification Al. 1, c; entrée en vigueur au 01.01.2016; Introduction Al. 1, d; entrée en vigueur au 01.01.2017; Introduction Al. 1, e; entrée en vigueur au 01.01.2019)
+[^264]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2016; Introduction Al. 1-2; entrée en vigueur au 01.01.2016; Introduction Art. 277e; entrée en vigueur au 01.01.2016)
+[^265]: Historique: Modif. 31 du 29.09.2015 (Introduction Art. 277f; entrée en vigueur au 01.01.2019)
+[^266]: Historique: Modif. 31 du 29.09.2015 (Introduction tArt; entrée en vigueur au 01.01.2019; Introduction Al. 1; entrée en vigueur au 01.01.2019; Introduction Art. 277g; entrée en vigueur au 01.01.2019) / Modif. 36 du 12.12.2018 (Modification Al. 1; entrée en vigueur au 01.01.2019)
+[^267]: Historique: Modif. 33 du 14.12.2016 (Introduction Art. 277h; entrée en vigueur au 01.01.2017)
+[^268]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277i; entrée en vigueur au 01.01.2019)
+[^269]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 43 du 03.10.2023 (Introduction Art. 105, Al. 3; entrée en vigueur au 01.01.2025; Introduction Art. 111, Al. 3; entrée en vigueur au 01.01.2025; Modification Al. 1-2; entrée en vigueur au 01.07.2023; Introduction Al. 3-4; entrée en vigueur au 01.07.2023)
+[^270]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 278; entrée en vigueur au 01.01.2003)
+[^271]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 279; entrée en vigueur au 01.01.2003)
+[^272]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 280; entrée en vigueur au 01.01.2003)
+[^273]: Voir règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
+[^274]: Voir art. 56 de la loi fédérale du 14.12.1990 sur l’impôt fédéral direct (RS 642.11)
+[^275]: Voir RS 672 (Double imposition)
+[^276]: Voir RS 671.1
+[^277]: Voir règlement du 08.01.2001 sur la déduction des frais relatifs aux immeubles privés (BLV 642.11.2)
+[^278]: Loi fédérale du 18.12.1998 sur les jeux de hasard et les maisons de jeu (RS 935.52)
+[^279]: Non publiée au RSV, mais figurant au Recueil annuel
+[^280]: Loi fédérale du 19.03.1965 sur les prestations complémentaires à l’assurance vieillesse, survivants et invalidité (RS 831.30)
+[^281]: Loi fédérale du 29.09.2017 sur les jeux d’argent (RS 935.51)
 [^282]: Voir RS 671 (Interdiction des arrangements fiscaux) et RS 672 (Double imposition)
 [^283]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 [^284]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
