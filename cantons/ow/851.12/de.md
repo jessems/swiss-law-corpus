@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2021"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/221155/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/227949/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Kantonsratsbeschluss
 über den Selbstbehalt bei der Individuellen
 Prämienverbilligung in der Krankenversicherung
-für das Jahr 2021
-vom 18. März 2021 (Stand 1. Januar 2021)
+für das Jahr 2022
+vom 24. März 2022 (Stand 1. Januar 2022)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom 19.
 Mai 19681) sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19992),
@@ -22,7 +22,7 @@ nach Kenntnisnahme vom Bericht des Regierungsrats,
 beschliesst:
 Ziff. 1
 Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum
-Krankenversicherungsgesetz beträgt für 2021 bis Fr. 35 000.– anrechenbares Einkommen 11,0 Prozent, danach steigt der Selbstbehalt pro
+Krankenversicherungsgesetz beträgt für 2022 bis Fr. 35 000.– anrechenbares Einkommen 9,75 Prozent, danach steigt der Selbstbehalt pro
 Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
 1
 
@@ -37,13 +37,14 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 GDB 101.0
 GDB 851.1
 
-OGS 2021, 14
+OGS 2022, 7a
 
 851.12
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussda- Inkrafttreten
-tum
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
 
 Element
 
@@ -51,25 +52,26 @@ Element
 
 Fundstelle
 
-18.03.2021
+24.03.2022
+
+01.01.2022
 
 Erlass
 
 Erstfassung
 
-OGS 2021, 14
+OGS 2022, 7a
 
 2
-
-01.01.2021
 
 851.12
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussda- Inkrafttreten
-tum
+Beschluss
+
+Inkrafttreten
 
 Änderung
 
@@ -77,12 +79,12 @@ Fundstelle
 
 Erlass
 
-18.03.2021
+24.03.2022
+
+01.01.2022
 
 Erstfassung
 
-OGS 2021, 14
-
-01.01.2021
+OGS 2022, 7a
 
 3
