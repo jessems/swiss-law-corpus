@@ -4,18 +4,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Ordinanza del 26 maggio 2021 sui sistemi d’informazione gestiti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione (Ordinanza sui sistemi d’informazione AD, OSI-AC)"
 short: "OSI-AC"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-337-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-337-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
 837.063.1
 
-Ordinanza<br>sui sistemi d’informazione <br>gestiti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione
+Ordinanza<br>sui sistemi d’informazione gestiti dall’ufficio di compensazione dell’assicurazione contro la disoccupazione
 
 (Ordinanza sui sistemi d’informazione AD, OSI-AD)
 
-del 26 maggio 2021 (Stato 1° luglio 2021)
+del 26 maggio 2021 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -172,7 +172,7 @@ L’ufficio di compensazione dell’assicurazione contro la disoccupazione provv
 
 <sup>1</sup> I dati inseriti nella piattaforma di accesso sono trasferiti automaticamente nei pertinenti sistemi d’informazione dell’assicurazione contro la disoccupazione.
 
-<sup>2</sup> I dati messi a disposizione dei beneficiari di prestazioni dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento provengono dai sistemi d’informazione di cui all’articolo 83 capoverso 1<sup>bis</sup> lettere a e b LADI.
+<sup>2</sup> I dati messi a disposizione dei beneficiari di prestazioni dell’assicurazione contro la disoccupazione e del servizio pubblico di collocamento provengono dai sistemi d’informazione di cui all’articolo 83 capoverso 1<sup>bis</sup>lettere a e b LADI.
 
 ###### Art. 20 Funzioni e diritti di accesso
 
@@ -218,7 +218,7 @@ Sono abrogate:
 
 ###### Art. 27 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° luglio 2021
+La presente ordinanza entra in vigore il 1° luglio 2021.
 
 Allegato 1
 
@@ -228,43 +228,42 @@ Allegato 1
 
 ## 1. Abbreviazioni
 
-- AVS Assicurazione per la vecchiaia e per i superstiti
-- AD Assicurazione contro la disoccupazione
-- AI Assicurazione per l’invalidità
-- CI Conto individuale
-- Coll. Collaboratore
-- EESSI Electronic Exchange of Social Security Information
-- IBAN International Bank Account Number
-- ID Indennità di disoccupazione
-- IDI Numero d’identificazione delle imprese
-- IGM Indennità giornaliera in caso di malattia
-- II Indennità per insolvenza
-- ILR Indennità per lavoro ridotto
-- IPI Indennità per intemperie
-- LPP (Legge federale sulla) previdenza professionale per la vecchiaia, i superstiti e l’invalidità
-- NPA Numero postale di avviamento
-- PML Provvedimenti inerenti al mercato del lavoro
-- RINA Reference Implementation for a National Application
-- RIS Registro delle imprese e degli stabilimenti
-- UPI Unique Person Identification
+| AD Assicurazione contro la disoccupazione |
+|---|
+| AI Assicurazione per l’invalidità |
+| AVS Assicurazione per la vecchiaia e per i superstiti |
+| CI Conto individuale |
+| Coll. Collaboratore |
+| EESSI Electronic Exchange of Social Security Information |
+| IBAN International Bank Account Number |
+| ID Indennità di disoccupazione |
+| IDI Numero d’identificazione delle imprese |
+| IGM Indennità giornaliera in caso di malattia |
+| II Indennità per insolvenza |
+| ILR Indennità per lavoro ridotto |
+| IPI Indennità per intemperie |
+| LPP (Legge federale sulla) previdenza professionale per la vecchiaia, i superstiti e l’invalidità |
+| NPA Numero postale di avviamento |
+| PML Provvedimenti inerenti al mercato del lavoro |
+| RINA Reference Implementation for a National Application |
+| RIS Registro delle imprese e degli stabilimenti |
+| UPI Unique Person Identification |
 
 ## 2. Descrizione dei ruoli
 
-### 2.1 Casse di disoccupazione
-
-- Coll. ID Collaboratori incaricati del trattamento per il tipo di prestazione ID, incl. i responsabili di gruppo e i responsabili del controllo per l’ID nonché i collaboratori incaricati del trattamento per tutti i tipi di prestazioni
-- Coll. II Collaboratori incaricati del trattamento per il tipo di prestazione II, incl. i responsabili di gruppo e i responsabili del controllo per l’II nonché i collaboratori incaricati del trattamento per tutti i tipi di prestazioni
-- Coll. ILR/IPI Collaboratori incaricati del trattamento per il tipo di prestazione ILR/IPI, incl. i responsabili di gruppo e i responsabili del controllo per l’ILR e l’IPI nonché i collaboratori incaricati del trattamento per tutti i tipi di prestazioni
-- Coll. INT Collaboratori incaricati del trattamento dei dossier internazionali
-- Coll. FIN Collaboratori delle finanze
-
-### 2.2 Ufficio di compensazione AD
-
-- Coll. INT Collaboratori incaricati del trattamento dei dossier internazionali
-- Coll. REV Collaboratori incaricati della revisione per tutti i tipi di prestazioni, incl. i PML
-- Coll. SG Collaboratori del servizio giuridico per tutti i tipi di prestazioni, incl. i PML
-- Coll. SUP Collaboratori del supporto tecnico e per le applicazioni dell’ufficio di compensazione AD e partner esterni di tale ufficio
-- Coll. FIN Collaboratori delle finanze
+| 2.1 | Casse di disoccupazione |  |
+|---|---|---|
+|  | Coll. ID | Collaboratori incaricati del trattamento per il tipo di prestazione ID, incl. i responsabili di gruppo e i responsabili del controllo per l’ID nonché i collaboratori incaricati del trattamento per tutti i tipi di prestazioni |
+|  | Coll. II | Collaboratori incaricati del trattamento per il tipo di prestazione II, incl. i responsabili di gruppo e i responsabili del controllo per l’II nonché i collaboratori incaricati del trattamento per tutti i tipi di prestazioni |
+|  | Coll. ILR/IPI | Collaboratori incaricati del trattamento per il tipo di prestazione ILR/IPI, incl. i responsabili di gruppo e i responsabili del controllo per l’ILR e l’IPI nonché i collaboratori incaricati del trattamento per tutti i tipi di prestazioni |
+|  | Coll. INT | Collaboratori incaricati del trattamento dei dossier internazionali |
+|  | Coll. FIN | Collaboratori delle finanze |
+| 2.2 | Ufficio di compensazione AD |  |
+|  | Coll. INT | Collaboratori incaricati del trattamento dei dossier internazionali |
+|  | Coll. REV | Collaboratori incaricati della revisione per tutti i tipi di prestazioni, incl. i PML |
+|  | Coll. SG | Collaboratori del servizio giuridico per tutti i tipi di prestazioni, incl. i PML |
+|  | Coll. SUP | Collaboratori del supporto tecnico e per le applicazioni dell’ufficio di compensazione AD e partner esterni di tale ufficio |
+|  | Coll. FIN | Collaboratori delle finanze |
 
 ## 3. Dati e diritti di accesso
 
@@ -278,10 +277,10 @@ Legenda:
 |  | Casse di disoccupazione |  |  |  |  | Ufficio di compensazione AD |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
 |  | Coll. <br>ID | Coll. <br>II | Coll. <br>ILR/IPI | Coll. <br>INT | Coll. <br>FIN | Coll. <br>INT | Coll. <br>FIN | Coll. <br>REV | Coll. <br>SG | Coll. <br>SUP |
-| 3.1 Indennità di disoccupazione e dossier internazionali |  |  |  |  |  |  |  |  |  |  |
-| 3.1.1 Dati personali dell’assicurato<br>(n. di assicurato dell’AVS, numero personale AD, cognome, nome, sesso, data di nascita, lingua, stato civile, cittadinanza, statuto di soggiorno, luogo di attinenza, rappresentante) | T | C | C | T | T | T | – | T | T | T |
-| 3.1.2 Recapito dell’assicurato<br>(via, n., NPA, luogo, numeri di telefono, e-mail) | T | C | C | T | T | T | – | T | T | T |
-| 3.1.3 Dati concernenti i figli dell’assicurato <br>(numero di figli e numero di assicurato dell’AVS, cognome, nome, sesso, data di nascita dei figli) | T | C | C | T | T | T | . | T | T | T |
+| **3.1****Indennità di disoccupazione e dossier internazionali** |  |  |  |  |  |  |  |  |  |  |
+| 3.1.1 Dati personali dell’assicurato<br>(numero AVS, numero personale AD, cognome, nome, sesso, data di nascita, lingua, stato civile, cittadinanza, statuto di soggiorno, luogo di attinenza, rappresentante) | T | C | C | T | T | T | – | T | T | T |
+| 3.1.2 Recapito dell’assicurato<br>(via, n., NPA, luogo, numeri di telefono, e‑mail) | T | C | C | T | T | T | – | T | T | T |
+| 3.1.3 Dati concernenti i figli dell’assicurato <br>(numero di figli e numero AVS, cognome, nome, sesso, data di nascita dei figli) | T | C | C | T | T | T | . | T | T | T |
 | 3.1.4 Coordinate di pagamento/IBAN dell’assicurato | T | C | C | – | T | – | – | T | T | T |
 | 3.1.5 Dati concernenti l’attività e la capacità lucrativa dell’assicurato (tasso di occupazione, capacità lavorativa, ultimi rapporti di lavoro [incl. disdetta, pretese salariali e/o altre prestazioni], altri redditi, partecipazioni, attestati di attività, altre pretese) | T | C | C | T | T | T | – | T | T | T |
 | 3.1.6 Dati concernenti le prestazioni assicurative, le rendite e/o le indennità giornaliere dell’assicurato (AVS, AI, LPP, IGM, assicurazione sociale estera) | T | C | C | T | T | T | – | T | T | T |
@@ -294,7 +293,7 @@ Legenda:
 | 3.1.13 Dati dell’azienda per l’ID (n. RIS, IDI, cognome, forma giuridica, indirizzo e dati concernenti l’attività lucrativa, il rapporto di lavoro, i rapporti di partecipazione e i diritti dell’assicurato) | T | C | C | T | T | T | – | T | T | T |
 | 3.1.14 Dati dell’ente estero e/o dell’organo di collegamento estero | C | C | C | T | T | T | – | T | T | T |
 | 3.1.15 Conteggi dell’organo di collegamento estero | C | – | – | – | T | T | – | T | T | T |
-| 3.2 Indennità per insolvenza |  |  |  |  |  |  |  |  |  |  |
+| **3.2****Indennità per insolvenza** |  |  |  |  |  |  |  |  |  |  |
 | 3.2.1 Dati personali dell’assicurato (cfr. 3.1.1) | C | T | C | – | T | – | – | T | T | T |
 | 3.2.2 Recapito dell’assicurato (cfr. 3.1.2) | C | T | C | – | T | – | – | T | T | T |
 | 3.2.3 Coordinate di pagamento/IBAN dell’assicurato | C | T | C | – | T | – | – | T | T | T |
@@ -307,13 +306,13 @@ Legenda:
 | 3.2.10 Dati concernenti l’imposta alla fonte dell’assicurato | C | T | C | – | T | – | – | T | T | T |
 | 3.2.11 Decisioni per l’assicurato | C | T | C | – | T | – | – | T | T | T |
 | 3.2.12 Dati dell’azienda per l’II (n. RIS, IDI, cognome, forma giuridica, indirizzo e dati concernenti l’attività lucrativa, il rapporto di lavoro e i diritti dell’assicurato, dati concernenti il conteggio destinato alle assicurazioni sociali) | C | T | C | – | T | – | – | T | T | T |
-| 3.3 Indennità per lavoro ridotto e per intemperie |  |  |  |  |  |  |  |  |  |  |
+| **3.3****Indennità per lavoro ridotto e per intemperie** |  |  |  |  |  |  |  |  |  |  |
 | 3.3.1 Dati dell’azienda per l’ILR/IPI (n. RIS, IDI, cognome, forma giuridica, indirizzo, interlocutore; effettivo del personale, lavoratori interessati, durata del lavoro ridotto, cassa di compensazione, questionario [presentazione dell’azienda, ordinazioni e volume d’affari, motivi del lavoro ridotto e prospettive]) | C | C | T | – | T | – | – | T | T | T |
-| 3.3.2 Dati personali del dipendente (n. di assicurato dell’AVS, numero personale AD, cognome, nome, sesso, data di nascita) | C | C | T | – | T | – | – | T | T | T |
+| 3.3.2 Dati personali del dipendente (numero AVS, numero personale AD, cognome, nome, sesso, data di nascita) | C | C | T | – | T | – | – | T | T | T |
 | 3.3.3 Dati del diritto, incl. restituzioni di indennità da parte dell’azienda | C | C | T | – | T | – | – | T | T | T |
 | 3.3.4 Dati di pagamento, incl. domande di restituzione, solleciti ed esecuzioni, domande di condono e condoni dell’azienda | C | C | T | – | T | – | T | T | T | T |
 | 3.3.5 Decisioni per l’azienda | C | C | T | – | T | – | – | T | T | T |
-| 3.4 Costi di progetto per PML |  |  |  |  |  |  |  |  |  |  |
+| **3.4****Costi di progetto per PML** |  |  |  |  |  |  |  |  |  |  |
 | 3.4.1 Dati di pagamento | – | – | – | – | T | – | T | T | T | T |
 
 Allegato 2
@@ -322,23 +321,24 @@ Allegato 2
 
 # Sistema d’informazione per il collocamento pubblico (art. 83 cpv. 1<sup>bis</sup> lett. b LADI): dati e diritti d’accesso
 
-## 1. Abbreviazioni
+# 1. Abbreviazioni
 
-- AVS Assicurazione per la vecchiaia e per i superstiti
-- CAD Cassa di disoccupazione
-- PML Provvedimenti inerenti al mercato del lavoro
-- RIS Registro delle imprese e degli stabilimenti
-- CII Collaborazione interistituzionale
-- SI-PAD Sistema d’informazione per il pagamento delle prestazioni dell’assicurazione contro la disoccupazione
-- AI Assicurazione per l’invalidità
-- ILR Indennità per lavoro ridotto
-- SC Servizio cantonale
-- AC Autorità incaricate dai Cantoni di controllare l’adempimento dell’obbligo di annunciare i posti vacanti
-- DC Direzione consolare del Dipartimento federale degli affari esteri
-- Coll. Collaboratore
-- AS Assistenza sociale
-- RINA Reference Implementation for a National Application
-- IPI Indennità per intemperie
+| AC Autorità incaricate dai Cantoni di controllare l’adempimento dell’obbligo di annunciare i posti vacanti |
+|---|
+| AI Assicurazione per l’invalidità |
+| AS Assistenza sociale |
+| AVS Assicurazione per la vecchiaia e per i superstiti |
+| CAD Cassa di disoccupazione |
+| CII Collaborazione interistituzionale |
+| Coll. Collaboratore |
+| DC Direzione consolare del Dipartimento federale degli affari esteri |
+| ILR Indennità per lavoro ridotto |
+| IPI Indennità per intemperie |
+| PML Provvedimenti inerenti al mercato del lavoro |
+| RINA Reference Implementation for a National Application |
+| RIS Registro delle imprese e degli stabilimenti |
+| SC Servizio cantonale |
+| SI-PAD Sistema d’informazione per il pagamento delle prestazioni dell’assicurazione contro la disoccupazione |
 
 ## 2. Dati e diritti di accesso
 
@@ -352,36 +352,36 @@ Legenda:
 |  | SC | AS nel quadro della CII | AI nel quadro della CII | DC |
 |---|---|---|---|---|
 | Persone in cerca d’impiego |  |  |  |  |
-| Cognome, nome, indirizzo, numero di telefono, numero di fax, indirizzo e-mail, data di nascita, sesso, stato civile, cittadinanza, numero AVS/numero di assicurazione sociale, numero personale, statuto e permesso di soggiorno | T | C | C | T |
+| Cognome, nome, indirizzo, numero di telefono, numero di fax, indirizzo e‑mail, data di nascita, sesso, stato civile, cittadinanza, numero AVS/numero di assicurazione sociale, numero personale, statuto e permesso di soggiorno | T | C | C | T |
 | Data e luogo dell’annuncio, fine delle assegnazioni, status e situazione occupazionali, riscossione delle prestazioni/assistenza cantonale ai disoccupati, servizi e persone competenti | T | C | C | T |
 | Qualifiche professionali, capacità ed esperienze, curriculum vitae, conoscenze linguistiche | T | C | C | T |
 | Genere ed entità dell’attività desiderata (disponibilità), mobilità, licenza di condurre, regione di lavoro, ultimo datore di lavoro e settore economico | T | C | C | T |
 | Autorizzazione a trasmettere i dati | T | C | C | T |
-| Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), termine quadro, tassi di occupazione, disoccupazione di lunga durata, CAD/Ufficio di pagamento e collaboratore responsabile, periodo di controllo | C | - | - | C |
-| Date dei colloqui di controllo e di consulenza (data, ora e luogo), verbali dei colloqui di consulenza | C | - | C | C |
+| Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), termine quadro, tassi di occupazione, disoccupazione di lunga durata, CAD/Ufficio di pagamento e collaboratore responsabile, periodo di controllo | C | – | – | C |
+| Date dei colloqui di controllo e di consulenza (data, ora e luogo), verbali dei colloqui di consulenza | C | – | C | C |
 | Collocabilità, fabbisogno di qualificazione, dati SI-PAD necessari per il reinserimento, obiettivi di reinserimento, azioni di reinserimento | C | C | C | C |
 | Consulenze tecniche assegnate | C | C | C | C |
 | Assegnazioni a offerte d’impiego, persona di contatto, risultato dell’assegnazione | T | C | C | T |
-| Risultati del *matching* | T | - | C | T |
-| Genere, durata e ammontare di un guadagno intermedio, coordinate del datore di lavoro durante il guadagno intermedio | C | - | C | C |
-| Genere, durata, luogo di svolgimento e costi di un PML (denominazione del provvedimento, organizzatore, inizio e fine, obbligo di presenza, responsabile LPML, destinatari, presupposti minimi, luogo di svolgimento, persona responsabile), dati della persona in cerca d’impiego necessari per i PML, dati SI-PAD necessari per i PML), | C | C | C | C |
-| Esportazioni delle prestazioni | C | C | C | - |
-| Ricerche di lavoro (periodo di controllo, consulente), esenzione dall’obbligo di comprovare le ricerche di lavoro | C | C | C | - |
-| Motivo, inizio e durata delle sanzioni, idoneità al collocamento | C | - | C | - |
+| Risultati del *matching* | T | – | C | T |
+| Genere, durata e ammontare di un guadagno intermedio, coordinate del datore di lavoro durante il guadagno intermedio | C | – | C | C |
+| Genere, durata, luogo di svolgimento e costi di un PML (denominazione del provvedimento, organizzatore, inizio e fine, obbligo di presenza, responsabile LPML, destinatari, presupposti minimi, luogo di svolgimento, persona responsabile), dati della persona in cerca d’impiego necessari per i PML, dati SI‑PAD necessari per i PML), | C | C | C | C |
+| Esportazioni delle prestazioni | C | C | C | – |
+| Ricerche di lavoro (periodo di controllo, consulente), esenzione dall’obbligo di comprovare le ricerche di lavoro | C | C | C | – |
+| Motivo, inizio e durata delle sanzioni, idoneità al collocamento | C | – | C | – |
 | Data e motivo della disiscrizione, inizio del lavoro, nuovo datore di lavoro, nuovo Cantone di lavoro, settore e professione trovata | C | C | C | C |
 
 |  | SC | AS nel quadro della CII | AI nel quadro della CII | DC | AC |
 |---|---|---|---|---|---|
 | Imprese |  |  |  |  |  |
-| Nome, indirizzo, numero di telefono, numero di fax, indirizzo e-mail, sito Internet, settore, stato dell’impresa, numero di rimando | T | C | T | T | T |
-| Dati RIS (numero RIS, indirizzo, numero di telefono, forma giuridica, dimensione dell’impresa, situazione economica, lingua di lavoro), dati del registro di commercio | T | C | T | T | - |
+| Nome, indirizzo, numero di telefono, numero di fax, indirizzo e‑mail, sito Internet, settore, stato dell’impresa, numero di rimando | T | C | T | T | T |
+| Dati RIS (numero RIS, indirizzo, numero di telefono, forma giuridica, dimensione dell’impresa, situazione economica, lingua di lavoro), dati del registro di commercio | T | C | T | T | – |
 | Persone di contatto (funzione, posizione, lingua, indirizzo, numero di telefono, numero di fax, indirizzo e-mail) | T | C | T | T | T |
-| Accordo di collaborazione, attività, raggiungibilità | T | C | T | T | - |
+| Accordo di collaborazione, attività, raggiungibilità | T | C | T | T | – |
 | Categorie professionali impiegate | T | C | T | T | T |
-| Andamento degli affari (periodo, posti, posti occupati dall’URC, ILR, IPI, numero di persone in cerca d’impiego occupate, assegni) | T | C | T | T | - |
+| Andamento degli affari (periodo, posti, posti occupati dall’URC, ILR, IPI, numero di persone in cerca d’impiego occupate, assegni) | T | C | T | T | – |
 | Posti a concorso, assegnazioni, offerte d’impiego, ritiro delle offerte (motivo, data), descrizione dei posti, condizioni di lavoro (data di inizio, durata, tasso di occupazione, salario, luogo), attività, requisiti (qualifiche, esperienza, livello formativo, titolo di studio), conoscenze linguistiche richieste, persona di contatto, assegnazioni | T | C | T | T | T |
-| Risultati del *matching* | T | - | T | T | - |
-| Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), servizi e persone competenti, settore d’esercizio, numero di lavoratori interessati | T | - | - | - | - |
+| Risultati del *matching* | T | – | T | T | – |
+| Diritto alle prestazioni dell’assicurazione (inizio, durata e ammontare), servizi e persone competenti, settore d’esercizio, numero di lavoratori interessati | T | – | – | – | – |
 
 Allegato 3
 
@@ -418,23 +418,23 @@ Legenda:
 | Funzioni | Ruoli |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
 |  | Anonimo | PCI | Datore di lavoro | Collocatori privati | Admin sistema | SPC | Organizzatore PML |
-| Cercare candidati | x | x | x | x | x | x | x |
-| Consultare i dati personali e di contatto dei candidati | – | – | – | x | x | – | – |
-| Contattare i candidati | – | – | x | x | – | – | – |
-| Annunciare un posto vacante | x | – | x | x | – | – | – |
-| Gestire i posti vacanti | – | – | x | x | – | – | – |
-| Cercare un posto vacante | x | x | x | x | x | x | x |
-| Accedere ai servizi legati alla ricerca d’impiego | – | x | x | x | x | x | x |
-| Accedere all’area con vantaggio informativo | – | x | – | – | x | x | – |
-| Registrare e trasmettere le prove delle ricerche personali di lavoro | – | x | – | – | – | – | – |
-| Presentare il dossier di candidatura | – | x | – | – | – | – | – |
-| Presentare le indicazioni della persona assicurata | – | x | – | – | – | – | – |
-| Presentare il preannuncio di lavoro ridotto | x | – | x | x | x | – | – |
-| Presentare la domanda e il conteggio di indennità per lavoro ridotto | – | – | x | x | x | – | – |
-| Annuncio per il collocamento | x | – | – | – | – | – | – |
-| Consultare i dati delle decisioni (incl. determinati dati delle persone in cerca d’impiego) | – | x | – | – | – | x | x |
-| Scaricare e caricare documenti relativi ai PML | – | x | – | – | – | x | x |
-| Amministrare il sistema | – | – | – | – | – | x | – |
+| Cercare candidati | X | X | X | X | X | X | X |
+| Consultare i dati personali e di contatto dei candidati | – | – | – | X | X | – | – |
+| Contattare i candidati | – | – | X | X | – | – | – |
+| Annunciare un posto vacante | X | – | X | X | – | – | – |
+| Gestire i posti vacanti | – | – | X | X | – | – | – |
+| Cercare un posto vacante | X | X | X | X | X | X | X |
+| Accedere ai servizi legati alla ricerca d’impiego | – | X | X | X | X | X | X |
+| Accedere all’area con vantaggio informativo | – | X | – | – | X | X | – |
+| Registrare e trasmettere le prove delle ricerche personali di lavoro | – | X | – | – | – | – | – |
+| Presentare il dossier di candidatura | – | X | – | – | – | – | – |
+| Presentare le indicazioni della persona assicurata | – | X | – | – | – | – | – |
+| Presentare il preannuncio di lavoro ridotto | X | – | X | X | X | – | – |
+| Presentare la domanda e il conteggio di indennità per lavoro ridotto | – | – | X | X | X | – | – |
+| Annuncio per il collocamento | X | – | – | – | – | – | – |
+| Consultare i dati delle decisioni (incl. determinati dati delle persone in cerca d’impiego) | – | X | – | – | – | X | X |
+| Scaricare e caricare documenti relativi ai PML | – | X | – | – | – | X | X |
+| Amministrare il sistema | – | – | – | – | – | X | – |
 
 [^1]: RS 837.0
 [^2]: RS 823.11
