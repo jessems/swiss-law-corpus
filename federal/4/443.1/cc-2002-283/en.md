@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Federal Act of 14 December 2001 on Film Production and Film Culture (Film Act, FiA)"
 short: "FiA"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2002-283-20170101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2002-283-20220101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act<br>on Film Production and Film Culture
 
 (Film Act, FiA)
 
-of 14 December 2001 (Status as of 1 January 2017)
+of 14 December 2001 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on the Article 71 and 93 of the Federal Constitution[^1],<br>and having considered the Federal Council Dispatch dated 18 September 2000[^2],
+based on the Articles 71 and 93 of the Federal Constitution[^1],<br>and having considered the Federal Council Dispatch dated 18 September 2000[^2],
 
 decrees:
 
@@ -120,21 +120,21 @@ The Confederation may enter into service agreements with legal entities that reg
 
 ###### Art. 13[^6] Forms of financial assistance
 
-<sup>1</sup> Financial assistance shall be provided within the limits of the authorised credits in the form of non-repayable cash payments, deficit guarantees, interest subsidies, credit guarantees, payments in kind or conditionally repayable loans.
+<sup>1</sup> Financial assistance shall be provided within the limits of the authorised credits in the form of non-repayable cash payments, deficit guarantees, interest subsidies, payments in kind or conditionally repayable loans.[^7]
 
 <sup>2</sup> Support may also be provided in the form of advice or recommendations and by issuing letters of comfort or providing other services in kind.
 
 ###### Art. 14 Decisions on financial assistance and other forms of support
 
-<sup>1</sup> Financial assistance and other forms of support are awarded by the Federal Office[^7] responsible (Federal Office).
+<sup>1</sup> Financial assistance and other forms of support are awarded by the Federal Office[^8] responsible (Federal Office).
 
 <sup>2</sup> If the Federal Office does not have the required technical knowledge, it shall have the applications assessed by technical committees or specially instructed experts.
 
-<sup>3</sup> …[^8]
+<sup>3</sup> …[^9]
 
 ###### Art. 15 Provision and allocation of resources
 
-<sup>1</sup> The financing of film promotion is governed by Article 27 of the Culture Promotion Act of 11 December 2009<sup>[^9]</sup>.[^10]
+<sup>1</sup> The financing of film promotion is governed by Article 27 of the Culture Promotion Act of 11 December 2009<sup>[^10]</sup>.[^11]
 
 <sup>2</sup> Income from the tax on the promotion of the diversity of films on offer, contributions from broadcasting organisations as well as any payments and benefits from third parties are included in the financial budget and earmarked for use in film promotion.
 
@@ -186,9 +186,9 @@ The diversity of films on offer in a cinema region is guaranteed if the films on
 
 <sup>1</sup> Films subsidised by the Confederation must be made available in more than one national language.
 
-<sup>2</sup> A company may distribute a title for its first public showing in the cinema or for other uses of the work only if it holds the rights for the whole of Switzerland to all language versions that are available for exploitation in Switzerland.[^11]
+<sup>2</sup> A company may distribute a title for its first public showing in the cinema or for other uses of the work only if it holds the rights for the whole of Switzerland to all language versions that are available for exploitation in Switzerland.[^12]
 
-<sup>3</sup> The foregoing does not apply to exploitation by broadcasting organisations in programme services under Article 2 letter a of the Federal Act of 24 March 2006<sup>[^12]</sup> on Radio and Television.[^13]
+<sup>3</sup> The foregoing does not apply to exploitation by broadcasting organisations in programme services under Article 2 letter a of the Federal Act of 24 March 2006<sup>[^13]</sup> on Radio and Television.[^14]
 
 ###### Art. 20 Assessment and re-establishment of diversity
 
@@ -234,11 +234,11 @@ The diversity of films on offer in a cinema region is guaranteed if the films on
 
 <sup>3</sup> The projection companies in the key towns submit a report every week, and other projection companies every month, on the titles screened, the screens on which they are projected and the admissions achieved per title and per screen.
 
-<sup>3bis</sup> Companies that exploit films in order to use the works outside cinemas shall file a report every year on the results obtained from the exploitation of the firms according to language version.[^14]
+<sup>3bis</sup> Companies that exploit films in order to use the works outside cinemas shall file a report every year on the results obtained from the exploitation of the firms according to language version.[^15]
 
 <sup>4</sup> The reports are made to the Confederation or to an organisation recognised by the Confederation.
 
-<sup>5</sup> The data referred to in paragraphs 2, 3 and 3<sup>bis</sup> shall be published regularly.[^15]
+<sup>5</sup> The data referred to in paragraphs 2, 3 and 3<sup>bis</sup> shall be published regularly.[^16]
 
 # Chapter 4 Commissions
 
@@ -258,7 +258,7 @@ The Film Commission must in particular be consulted:
 
 <sup>4</sup> The FDHA regulates the organisation and procedure. It may establish committees from the Film Commission and delegate specific tasks to them.
 
-###### Art. 26[^16] Technical committees
+###### Art. 26[^17] Technical committees
 
 <sup>1</sup> Technical committees shall be appointed to assess applications for promotion assistance.
 
@@ -296,17 +296,17 @@ The Film Commission must in particular be consulted:
 
 ###### Art. 31 Responsibility for prosecution
 
-<sup>1</sup> The Federal Act of 22 March 1974[^17] on Administrative Criminal Law applies in relation to the prosecution and judgement of the offence.
+<sup>1</sup> The Federal Act of 22 March 1974[^18] on Administrative Criminal Law applies in relation to the prosecution and judgement of the offence.
 
 <sup>2</sup> The federal administrative authority responsible for prosecution and judgement is the FDHA.
 
 # Chapter 6 Procedure and International Cooperation
 
-###### Art. 32[^18] Procedure and legal remedies
+###### Art. 32[^19] Procedure and legal remedies
 
 <sup>1</sup> The procedure and the legal remedies are governed by the general provisions on the administration of federal justice.
 
-<sup>2</sup> …[^19]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> In appeal proceedings against decisions on financial assistance, the complaint of unreasonableness is not permitted.
 
@@ -330,13 +330,13 @@ In order to promote international relations in the cinematographic sector, the F
 
 ###### Art. 35 Repeal of current law
 
-The Federal Act of 28 September 1962[^20] on the Film Industry is repealed.
+The Federal Act of 28 September 1962[^21] on the Film Industry is repealed.
 
 ###### Art. 36 Amendment of current legislation
 
 The following enactments are amended as follows:
 
-…[^21]
+…[^22]
 
 ###### Art. 37 Referendum and commencement
 
@@ -344,27 +344,28 @@ The following enactments are amended as follows:
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 August 2002[^22]
+Commencement date: 1 August 2002[^23]
 
 [^1]: SR 101
 [^2]: BBl 2000 5429
 [^3]: Amended by Annex No 17 of the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^4]: Amended by No I of the Federal Act of 19 June 2015, in force since 1 July 2016 (AS 2015 5637; BBl 2015 497).
-[^5]: Name in accordance with No I of the Federal Act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497). This change has been made throughout the text.
+[^4]: Amended by No I of the FA of 19 June 2015, in force since 1 July 2016 (AS 2015 5637; BBl 2015 497).
+[^5]: Name in accordance with No I of the FA of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497). This change has been made throughout the text.
 [^6]: Amended by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^7]: Currently the Federal Office of Culture.
-[^8]: Repealed by Annex No 41 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^9]: SR 442.1
-[^10]: Amended by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^11]: Amended by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^12]: SR 784.40
-[^13]: Inserted by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^14]: Inserted by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^15]: Amended by No I of the Federal act of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
-[^16]: Amended by No I 2.3 of the Ordinance of 9 Nov. 2011 (Review of the Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
-[^17]: SR 313.0
-[^18]: Amended by Annex No 41 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^19]: Repealed by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, with effect from 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^20]: [AS 1962 1706, 1969 767 No II para. 1 No 6, 1970 509, 1974 1857 Annex No 4, 1975 1801, 1987 1579, 1991 857 Annex No 7, 1992 288 Annex No 18]
-[^21]: The amendments may be consulted under AS 2002 1904.
-[^22]: Federal Council Decree of 3 July 2002.
+[^7]: Amended by No I 2 of the Federal Act of 19 March 2021 on Administrative Facilitations and a Relief of the Federal Budget, in force since 1 Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^8]: Currently the Federal Office of Culture.
+[^9]: Repealed by Annex No 41 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^10]: SR 442.1
+[^11]: Amended by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^12]: Amended by No I of the FA of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^13]: SR 784.40
+[^14]: Inserted by No I of the FA of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^15]: Inserted by No I of the FA of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^16]: Amended by No I of the FA of 19 June 2015, in force since 1 Jan. 2016 (AS 2015 5637; BBl 2015 497).
+[^17]: Amended by No I 2.3 of the Ordinance of 9 Nov. 2011 (Review of the Extra-Parliamentary Commissions), in force since 1 Jan. 2012 (AS 2011 5227).
+[^18]: SR 313.0
+[^19]: Amended by Annex No 41 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^20]: Repealed by Annex No II 3 of the Culture Promotion Act of 11 Dec. 2009, with effect from 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^21]: [AS 1962 1706, 1969 767 No II para. 1 No 6, 1970 509, 1974 1857 Annex No 4, 1975 1801, 1987 1579, 1991 857 Annex No 7, 1992 288 Annex No 18]
+[^22]: The amendments may be consulted under AS 2002 1904.
+[^23]: FCD of 3 July 2002.
