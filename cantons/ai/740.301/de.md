@@ -1,47 +1,58 @@
 ---
 jurisdiction: "AI"
 number: "740.301"
-title: "Standeskommissionsbeschluss über die Beteiligung der Bezirke an den Appenzeller Bahnen"
+title: "Standeskommissionsbeschluss über die Bezirkskosten für den öffentlichen Verkehr"
 lang: "de"
-version: "2004-08-16"
-source: "https://www.lexfind.ch/tolv/187775/de"
+version: "2022-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/740.301/versions/1951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/965"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 54. Nachtrag – Dezember 2004
-1
+740.301
 
-778
+Standeskommissionsbeschluss über die Bezirkskosten für den öffentlichen Verkehr
 
-Standeskommissionsbeschluss
-über die Beteiligung der Bezirke
-an den Appenzeller Bahnen
-vom 27. November 19781
-Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 6 des Gesetzes betreffend Beiträge an öffentliche Verkehrsunternehmen vom 24. April 1977,2
+(StKB BKöV)
+
+vom 28.09.2021 (Stand 01.01.2022)
+
+Die Standeskommission des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 5 Abs. 4 des Gesetzes über den öffentlichen Verkehr vom 24. April 2016 (GöV),
+
 beschliesst:
-Art. 13
-Die auf die Bezirke entfallenden Anteile an den Beiträgen des Kantons für technische Erneuerungen und für Betriebskosten der Appenzeller Bahnen (AB) werden im
-Verhältnis
-– Streckenlänge
-Einfache Wertung
-– Stationen / Verkehrspunkte
-Doppelte Wertung
-– Wohnbevölkerung / Steuerpflichtiges
-Einfache Wertung
-Einkommen und Vermögen
-auf die einzelnen Bezirke aufgeteilt.
-Art. 2
-Auf den Bahnhof Appenzell entfallen 69 Verkehrspunkte. Dem Bezirk Appenzell
-werden 49, den Bezirken Schwende und Rüte je 11 Punkte belastet. Von den 9,83
-Verkehrspunkten der Station Weissbad hat der Bezirk Schwende 4,91 Punkte und
-der Bezirk Rüte 4,92 Punkte zu übernehmen.
-Art. 34
-Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft. Er ist
-erstmals auf das Jahr 1978 anwendbar.
 
-1 Mit Revision vom 16. August 2004.
-2 Titel abgeändert durch StKB vom 16. August 2004.
-3 Abgeändert durch StKB vom 16. August 2004.
-4 Aufgehoben (Abs. 2) durch StKB vom 16. August 2004.
+###### Art. 1 Kostenaufteilung unter den Bezirken des inneren Landesteils
+
+<sup>1</sup> Die Bezirke des inneren Landesteils beteiligen sich an den Kosten des öffentlichen Verkehrs mit folgendem Verteilschlüssel:
+
+- a) Bezirk Appenzell
+- b) Bezirk Schwende
+- c) Bezirk Rüte
+- d) Bezirk Schlatt-Haslen
+- e) Bezirk Gonten
+
+<sup>2</sup> Nach einer Fusion zum Bezirk Schwende-Rüte trägt dieser die Anteile der beiden Bezirke Schwende und Rüte, also 42%.
+
+###### Art. 2 Geltungsdauer
+
+<sup>1</sup> Diese Kostenaufteilung gilt für die Jahre 2022 bis 2026.
+
+###### Art. 3 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2022 in Kraft.
+
+cGS 2021-30
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 28.09.2021 | 01.01.2022 | Erlass | Erstfassung | 2021-30 |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 28.09.2021 | 01.01.2022 | Erstfassung | 2021-30 |
