@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/150"
 title: "Federal Act of 24 March 2006 on Radio and Television (RTVA)"
 short: "RTVA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2007-150-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/150/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2007-150-20220101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Radio and Television
 
 (RTVA)
 
-of 24 March 2006 (Status as of 1 January 2021)
+of 24 March 2006 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -939,7 +939,7 @@ The collection agency shall obtain the data on households and their members requ
 
 <sup>5</sup>
 
-The collection agency may systematically use the insurance number in terms of Article 50*c* of the Federal Act of 20 December 1946[^66] on Old-Age and Survivors’ Insurance (OASIA):
+The collection agency may systematically use the OASI number[^66] in terms of Article 50*c* of the Federal Act of 20 December 1946[^67] on Old-Age and Survivors’ Insurance (OASIA):
 
 - a. to fulfil its tasks in connection with collecting the fee;
 - b. in the case of queries to communes and cantons related to transmitted data.
@@ -950,9 +950,9 @@ The collection agency may systematically use the insurance number in terms of Ar
 
 ###### Art. 70 Undertaking’s obligation to pay
 
-<sup>1</sup> A corporate undertaking is required to pay the fee if it reached the minimum turnover fixed by the Federal Council in the tax period that ended in the previous calendar year in accordance with Article 34 of the Value Added Tax Act of 12 June 2009[^67] (VATA).
+<sup>1</sup> A corporate undertaking is required to pay the fee if it reached the minimum turnover fixed by the Federal Council in the tax period that ended in the previous calendar year in accordance with Article 34 of the Value Added Tax Act of 12 June 2009[^68] (VATA).
 
-<sup>2</sup> An undertaking is any entity entered in the FTA register of persons liable to pay VAT and which has its registered office, domicile or permanent establishment in Switzerland. A simple partnership under Article 530 of the Code of Obligations[^68] is not deemed to be an undertaking.[^69]
+<sup>2</sup> An undertaking is any entity entered in the FTA register of persons liable to pay VAT and which has its registered office, domicile or permanent establishment in Switzerland. A simple partnership under Article 530 of the Code of Obligations[^69] is not deemed to be an undertaking.[^70]
 
 <sup>3</sup> Turnover in terms of paragraph 1 is defined as the total turnover excluding VAT achieved by an undertaking that must be declared in accordance with the VATA, irrespective of whether it qualifies for VAT liability. Where group taxation applies, the total turnover of the VAT group is decisive.
 
@@ -974,15 +974,15 @@ The collection agency may systematically use the insurance number in terms of Ar
 
 <sup>1</sup> The fee becomes due for payment 60 days after it is invoiced and the debt prescribes five years after the due date. In the event of late payment, default interest of 5 per cent per annum becomes due without prior notice.
 
-<sup>2</sup> If a person liable to pay the fee files an objection in debt enforcement proceedings, the FTA shall issue a ruling on the amount of the fee due and at the same time dismiss the objection in accordance with Article 79 DEBA[^70].
+<sup>2</sup> If a person liable to pay the fee files an objection in debt enforcement proceedings, the FTA shall issue a ruling on the amount of the fee due and at the same time dismiss the objection in accordance with Article 79 DEBA[^71].
 
 <sup>3</sup> In the event of any dispute, the ranking of creditors is postponed until an enforceable ruling has been issued.
 
 <sup>4</sup> Any fees that are due or have been invoiced may be offset against refunds of VAT.
 
-<sup>5</sup> Security for the fee is governed by Articles 93–95 VATA[^71]. Joint liability and succession to liability are governed by Articles 15 and 16 VATA.
+<sup>5</sup> Security for the fee is governed by Articles 93–95 VATA[^72]. Joint liability and succession to liability are governed by Articles 15 and 16 VATA.
 
-<sup>6</sup> The procedure is governed by the APA[^72].
+<sup>6</sup> The procedure is governed by the APA[^73].
 
 ###### Art. 70c Reporting by the FTA
 
@@ -992,13 +992,13 @@ The collection agency may systematically use the insurance number in terms of Ar
 
 ###### Art. 70d Confidentiality and data processing
 
-<sup>1</sup> The FTA shall process data required to carry out its activities in accordance with this Act. The provisions of the VATA[^73] on data processing apply.
+<sup>1</sup> The FTA shall process data required to carry out its activities in accordance with this Act. The provisions of the VATA[^74] on data processing apply.
 
 <sup>2</sup> The duty of confidentiality and its exceptions under Article 74 VATA also apply to collecting and enforcing payment of the fee.
 
-## Chapter 3 Fees for Wireless Terrestrial Reception[^74]
+## Chapter 3 Fees for Wireless Terrestrial Reception[^75]
 
-###### Art. 71 ...[^75]
+###### Art. 71 ...[^76]
 
 The cantons may provide for fees for the reception of radio and television programme services which are transmitted using wireless terrestrial technology on the basis of a public supply contract.
 
@@ -1027,9 +1027,9 @@ They shall give interested broadcasters:
 
 <sup>2</sup> DETEC drafts a list of international and national events of major importance to society and updates it regularly.
 
-<sup>3</sup> For broadcasters of Swiss television programme services, the lists drafted by the member states of the European Convention on Transfrontier Television of 5 May 1989[^76] are binding in the state concerned with regard to free access.
+<sup>3</sup> For broadcasters of Swiss television programme services, the lists drafted by the member states of the European Convention on Transfrontier Television of 5 May 1989[^77] are binding in the state concerned with regard to free access.
 
-## Chapter 2 Measures to prevent Risks to the Diversity of Opinion and Programming[^77]
+## Chapter 2 Measures to prevent Risks to the Diversity of Opinion and Programming[^78]
 
 ###### Art. 74 Risks to diversity of opinion and programming
 
@@ -1040,7 +1040,7 @@ A risk to diversity of opinion and programming exists if:
 - a. a broadcaster abuses its dominant position in the relevant market;
 - b. a broadcaster or another undertaking active in the radio and television market abuses its dominant position in one or more media-related markets.
 
-<sup>2</sup> DETEC shall consult the Competition Commission to assess the dominant position as defined in Article 4 paragraph 2 of the Cartel Act of 6 October 1995[^78]. The Competition Commission shall apply the principles of competition law and may publish its comments.[^79]
+<sup>2</sup> DETEC shall consult the Competition Commission to assess the dominant position as defined in Article 4 paragraph 2 of the Cartel Act of 6 October 1995[^79]. The Competition Commission shall apply the principles of competition law and may publish its comments.[^80]
 
 ###### Art. 75 Measures
 
@@ -1054,7 +1054,7 @@ It may demand that the broadcaster or the undertaking concerned:
 - b. takes measures against corporate journalism, such as issuing editorial statutes to ensure editorial freedom;
 - c. should such measures prove to be clearly inadequate, adapts the business and organisational structure of the undertaking.
 
-## Chapter 3 Basic and Continuing Education and Training of Programme Services Producers[^80]
+## Chapter 3 Basic and Continuing Education and Training of Programme Services Producers[^81]
 
 ###### Art. 76
 
@@ -1086,7 +1086,7 @@ The Federal Council regulates the requirements and calculation criteria in accor
 
 <sup>1</sup> The Foundation regulates its organisation and its activities by means of regulations which must be approved by DETEC.
 
-<sup>2</sup> The board of the Foundation comprises the same number of representatives from the SRG SSR as from other Swiss broadcasters. In addition, other persons are appointed to the Foundation board. Account is taken of the need for language regions and sexes to be represented fairly.[^81]
+<sup>2</sup> The board of the Foundation comprises the same number of representatives from the SRG SSR as from other Swiss broadcasters. In addition, other persons are appointed to the Foundation board. Account is taken of the need for language regions and sexes to be represented fairly.[^82]
 
 <sup>3</sup> DETEC selects the foundation board. In doing so, it takes account of the proposals of those concerned.
 
@@ -1096,7 +1096,7 @@ The Federal Council regulates the requirements and calculation criteria in accor
 
 <sup>2</sup> The Federal Council determines the amount of the contribution when determining the amount of the radio and television fees.
 
-<sup>3</sup> The Subsidies Act of 5 October 1990[^82] applies. Activities in accordance with Articles 78 and 79 shall be separated from any other activities in the accounts of the foundation and of any subsidiary companies.
+<sup>3</sup> The Subsidies Act of 5 October 1990[^83] applies. Activities in accordance with Articles 78 and 79 shall be separated from any other activities in the accounts of the foundation and of any subsidiary companies.
 
 # Title 6 Independent Complaints Authority for Radio and Television
 
@@ -1122,7 +1122,7 @@ The following may not belong to the Complaints Authority:
 
 The Complaints Authority is competent for:
 
-- a.<sup>[^83]</sup> dealing with complaints about the content of editorial publications and the refusal of access to the programme service or other journalistic services from SRG SSR (Art. 94);
+- a.<sup>[^84]</sup> dealing with complaints about the content of editorial publications and the refusal of access to the programme service or other journalistic services from SRG SSR (Art. 94);
 - b. the selection and supervision of the ombudsman services (Art. 91).
 
 <sup>2</sup> It produces an activity report annually for the Federal Council.
@@ -1133,7 +1133,7 @@ The Complaints Authority is independent and is not bound by any directives from 
 
 ###### Art. 85 Organisation
 
-<sup>1</sup> Unless the Federal Council provides to the contrary, the Committees Ordinance of 3 June 1996[^84] applies.
+<sup>1</sup> Unless the Federal Council provides to the contrary, the Committees Ordinance of 3 June 1996[^85] applies.
 
 <sup>2</sup> The Complaints Authority organises itself. It shall draw up regulations on its organisation and management. The regulations are subject to the approval of the Federal Council.
 
@@ -1147,15 +1147,15 @@ The Complaints Authority is independent and is not bound by any directives from 
 
 ###### Art. 86 Principles
 
-<sup>1</sup> OFCOM shall ensure that this Act and its implementing provisions, the licence and relevant international agreements are complied with. The Complaints Authority is responsible for dealing with complaints about the content of editorial publications and refusal of access to the programme service or other journalistic services from SRG SSR (Art. 83 para. 1 let. a and Art. 94–98).[^85]
+<sup>1</sup> OFCOM shall ensure that this Act and its implementing provisions, the licence and relevant international agreements are complied with. The Complaints Authority is responsible for dealing with complaints about the content of editorial publications and refusal of access to the programme service or other journalistic services from SRG SSR (Art. 83 para. 1 let. a and Art. 94–98).[^86]
 
-<sup>2</sup> Supervisory measures relating to the production and preparation of programme services and the other journalistic services from SRG SSR and on the grounds of simple expediency are not permitted.[^86]
+<sup>2</sup> Supervisory measures relating to the production and preparation of programme services and the other journalistic services from SRG SSR and on the grounds of simple expediency are not permitted.[^87]
 
-<sup>3</sup> The provisions of the APA[^87] apply to the supervisory procedure unless this Act provides otherwise.
+<sup>3</sup> The provisions of the APA[^88] apply to the supervisory procedure unless this Act provides otherwise.
 
-<sup>4</sup> No provisional measures are permitted in the Complaints Authority’s supervision procedure (Art. 91–98).[^88]
+<sup>4</sup> No provisional measures are permitted in the Complaints Authority’s supervision procedure (Art. 91–98).[^89]
 
-<sup>5</sup> The Complaints Authority only evaluates complaints against published editorial publications and complaints about refusal of access to the programme service or to other journalistic services from SRG SSR. It does not act *ex officio*.[^89]
+<sup>5</sup> The Complaints Authority only evaluates complaints against published editorial publications and complaints about refusal of access to the programme service or to other journalistic services from SRG SSR. It does not act *ex officio*.[^90]
 
 ###### Art. 87 Information for the public
 
@@ -1167,7 +1167,7 @@ The Complaints Authority is independent and is not bound by any directives from 
 
 <sup>1</sup> The supervisory authorities may process sensitive personal data if this is necessary for the performance of the duties imposed by this Act.
 
-<sup>2</sup> Data processing by the supervisory authorities and supervision thereof are governed by the provisions of the Federal Act of 19 June 1992[^90] on Data Protection which apply to federal bodies.
+<sup>2</sup> Data processing by the supervisory authorities and supervision thereof are governed by the provisions of the Federal Act of 19 June 1992[^91] on Data Protection which apply to federal bodies.
 
 ### Section 2 Measures in the event of Infringements
 
@@ -1184,7 +1184,7 @@ If the supervisory authority establishes an infringement of the law, it may:
   - 3. to surrender to the Confederation the revenue achieved as a result of the infringement;
 - b. request DETEC to make the licence subject to conditions, or to restrict, suspend or withdraw the licence.
 
-<sup>2</sup> At the request of the Complaints Authority (Art. 97 para. 4), DETEC may ban the programme service or allow it only under certain conditions.[^91]
+<sup>2</sup> At the request of the Complaints Authority (Art. 97 para. 4), DETEC may ban the programme service or allow it only under certain conditions.[^92]
 
 ###### Art. 90 Administrative penalties
 
@@ -1199,7 +1199,7 @@ The supervisory authority may impose a penalty not exceeding 10 per cent of its 
 - e. fails to comply with the obligation to guarantee the right of short reporting of public events (Art. 72);
 - f. fails to guarantee free access to events of major importance to society (Art. 73);
 - g. violates measures as defined in Article 75 (media concentration);
-- h.[^92] ...
+- h.[^93] ...
 
 <sup>2</sup>
 
@@ -1222,7 +1222,7 @@ Any person who fails to comply with, or belated or incompletely complies with on
 
 <sup>3</sup> When assessing the penalty, the supervisory authority shall take particular account of the seriousness of the infringement and the financial circumstances of the penalised legal or natural person.
 
-## Chapter 2 Supervision by the Complaints Authority[^93]
+## Chapter 2 Supervision by the Complaints Authority[^94]
 
 ### Section 1 Report Procedure of the Ombudsman Service
 
@@ -1237,12 +1237,12 @@ Any person who fails to comply with, or belated or incompletely complies with on
 The ombudsman service deals with reports about:
 
 - a. editorial programmes that have been broadcast, where the report relates to violations of Articles 4 and 5 of this Act or of international law binding on Swiss broadcasters;
-- a<sup>bis</sup>.[^94] published contributions produced by the editorial staff as part of the other journalistic services from SRG SSR where the report relates to an infringement of Article 5*a*;
-- b.[^95] refusal to grant access to the programme services of Swiss broadcasters or to the part of the other journalistic services from SRG SSR produced by the editorial staff.
+- a<sup>bis</sup>.[^95] published contributions produced by the editorial staff as part of the other journalistic services from SRG SSR where the report relates to an infringement of Article 5*a*;
+- b.[^96] refusal to grant access to the programme services of Swiss broadcasters or to the part of the other journalistic services from SRG SSR produced by the editorial staff.
 
 <sup>4</sup> The regional-language ombudsman services are subject to the supervision of the Complaints Authority.
 
-###### Art. 92[^96] Reports
+###### Art. 92[^97] Reports
 
 <sup>1</sup>
 
@@ -1278,20 +1278,20 @@ The ombudsman service examines the case and mediates between the parties concern
 
 <sup>5</sup> The ombudsman service bills the broadcaster after the report has been dealt with. In the event of a vexatious report, at the request of the ombudsman service or the broadcaster the Complaints Authority may award procedural costs against the person submitting the report.
 
-### Section 2 Complaints Procedure of the Complaints Authority[^97]
+### Section 2 Complaints Procedure of the Complaints Authority[^98]
 
 ###### Art. 94 Right to submit a complaint
 
 <sup>1</sup>
 
-Complaints against an editorial publication that has appeared or against refusal to grant access may be submitted by any person who:[^98]
+Complaints against an editorial publication that has appeared or against refusal to grant access may be submitted by any person who:[^99]
 
 - a. was involved in the report procedure before the ombudsman service; and
-- b.[^99] demonstrates a close relationship with the subject of the disputed editorial publication or whose application for access (Art. 91 para. 3 let. b) has been rejected.
+- b.[^100] demonstrates a close relationship with the subject of the disputed editorial publication or whose application for access (Art. 91 para. 3 let. b) has been rejected.
 
-<sup>2</sup> Natural persons who do not have a close relationship with the subject of the disputed editorial publication may also submit a complaint if the complaint is signed by a minimum of 20 persons.[^100]
+<sup>2</sup> Natural persons who do not have a close relationship with the subject of the disputed editorial publication may also submit a complaint if the complaint is signed by a minimum of 20 persons.[^101]
 
-<sup>3</sup> Natural persons who submit a complaint in accordance with paragraph 2 must be at least 18 years old and hold Swiss citizenship or hold a permanent or temporary residence permit.[^101]
+<sup>3</sup> Natural persons who submit a complaint in accordance with paragraph 2 must be at least 18 years old and hold Swiss citizenship or hold a permanent or temporary residence permit.[^102]
 
 <sup>4</sup> Complaints may also be submitted by DETEC, in which case the provisions of paragraph 1 do not apply.
 
@@ -1306,7 +1306,7 @@ Complaints against an editorial publication that has appeared or against refusal
 In the complaint, a brief statement of grounds must be provided explaining:
 
 - a. how the editorial publication which is the subject of the complaint has violated provisions concerning content in Articles 4, 5 and 5*a* of this Act or of international law binding on Swiss broadcasters; or
-- b. why the refusal to grant access is unlawful.[^102]
+- b. why the refusal to grant access is unlawful.[^103]
 
 ###### Art. 96 Consideration of the complaint and correspondence
 
@@ -1325,21 +1325,21 @@ In the complaint, a brief statement of grounds must be provided explaining:
 The Complaints Authority determines whether:
 
 - a. the contested editorial publications have violated provisions concerning content laid down in Articles 4, 5 and 5*a* or relevant international law; or
-- b. an unlawful refusal to grant access (Art. 91 para. 3 let. b) has occurred.[^103]
+- b. an unlawful refusal to grant access (Art. 91 para. 3 let. b) has occurred.[^104]
 
 <sup>3</sup> If it establishes that a violation has occurred, it may take or apply for the measures provided for in Article 89.
 
-<sup>4</sup> In the event of repeated serious violations of the obligations in Article 4 paragraphs 1 and 3 and Article 5 in the programme service or of the obligations in relation to other journalistic services from SRG SSR (Art. 5*a*), the Complaints Authority may apply to DETEC for a programme ban (Art. 89 para. 2).[^104]
+<sup>4</sup> In the event of repeated serious violations of the obligations in Article 4 paragraphs 1 and 3 and Article 5 in the programme service or of the obligations in relation to other journalistic services from SRG SSR (Art. 5*a*), the Complaints Authority may apply to DETEC for a programme ban (Art. 89 para. 2).[^105]
 
 ###### Art. 98 Costs
 
 <sup>1</sup> Proceedings of the Complaints Authority are free of charge.
 
-<sup>2</sup> The complainant may be charged the procedural costs for vexatious complaints. APA[^105] applies.
+<sup>2</sup> The complainant may be charged the procedural costs for vexatious complaints. APA[^106] applies.
 
 ## Chapter 3 Legal Remedies
 
-###### Art. 99[^106]
+###### Art. 99[^107]
 
 <sup>1</sup> Legal remedies are based on the general provisions on the administration of federal justice.
 
@@ -1368,7 +1368,7 @@ The competent authority charges administrative fees, in particular for:
 
 ###### Art. 101 Offences
 
-<sup>1</sup> ...[^107]
+<sup>1</sup> ...[^108]
 
 <sup>2</sup> Any person who wilfully violates a legally enforceable decision of the competent supervisory authority or of the legal authorities is liable to a fine not exceeding CHF 100,000.
 
@@ -1378,9 +1378,9 @@ The competent authority charges administrative fees, in particular for:
 
 ###### Art. 102 Jurisdiction and procedures
 
-<sup>1</sup> OFCOM has jurisdiction to prosecute and adjudicate on offences. The Federal Act of 22 March 1974[^108] on Administrative Criminal Law applies.
+<sup>1</sup> OFCOM has jurisdiction to prosecute and adjudicate on offences. The Federal Act of 22 March 1974[^109] on Administrative Criminal Law applies.
 
-<sup>2</sup> ...[^109]
+<sup>2</sup> ...[^110]
 
 # Title 10 Final Provisions
 
@@ -1390,23 +1390,23 @@ The competent authority charges administrative fees, in particular for:
 
 The Federal Council shall implement this Act unless the duties hereunder are assigned to another authority. It shall enact the implementing provisions. It may delegate the task of issuing administrative and technical regulations to DETEC.
 
-###### Art. 104 International agreements[^110]
+###### Art. 104 International agreements[^111]
 
 <sup>1</sup> The Federal Council may conclude agreements of restricted scope under international law which fall within the scope of this Act.
 
-<sup>2</sup> In the case of international agreements with technical or administrative content, it may delegate this power to DETEC or OFCOM.[^111]
+<sup>2</sup> In the case of international agreements with technical or administrative content, it may delegate this power to DETEC or OFCOM.[^112]
 
 ###### Art. 105 Repeal and amendment of existing legislation
 
 The repeal and amendment of existing legislation is regulated in the Annex.
 
-###### Art. 106 Coordination with the Amendment of 24 March 2006[^112] of the Telecommunications Act of 30 April 1997 and with the Amendment of 24 March 2006 of the Federal Supreme Court Act of 17 June 2005
+###### Art. 106 Coordination with the Amendment of 24 March 2006[^113] of the Telecommunications Act of 30 April 1997 and with the Amendment of 24 March 2006 of the Federal Supreme Court Act of 17 June 2005
 
-<sup>1.</sup> Irrespective of whether this Act (RTVA) or the amendment of 24 March 2006 to the Telecommunications Act of 30 April 1997*[^113]* comes into force first, Article 56 paragraph 4 RTVA[^114] reads on the entry into force of the act which comes into force later or on simultaneous entry into force of both acts as follows:
+<sup>1.</sup> Irrespective of whether this Act (RTVA) or the amendment of 24 March 2006 to the Telecommunications Act of 30 April 1997*[^114]* comes into force first, Article 56 paragraph 4 RTVA[^115] reads on the entry into force of the act which comes into force later or on simultaneous entry into force of both acts as follows:
 
 ...
 
-<sup>2.</sup> and 3.*[^115]*
+<sup>2.</sup> and 3.*[^116]*
 
 ...
 
@@ -1414,7 +1414,7 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 107 Radio and television licences
 
-<sup>1</sup> Licences for radio and television programme services which have been awarded on the basis of the Federal Act of 21 June 1991[^116] on Radio and Television (RTVA 1991) continue to be valid subject to paragraph 2 until their expiry unless broadcasters expressly declare that they do not wish to make use of them.
+<sup>1</sup> Licences for radio and television programme services which have been awarded on the basis of the Federal Act of 21 June 1991[^117] on Radio and Television (RTVA 1991) continue to be valid subject to paragraph 2 until their expiry unless broadcasters expressly declare that they do not wish to make use of them.
 
 <sup>2</sup> Following the commencement this Act, the Federal Council may cancel the licences of SRG SSR, swissinfo/SRI, Teletext AG and of those broadcasters which broadcast their programme services in cooperation with the SRG SSR in accordance with Article 31 paragraph 3 RTVA 1991 at the end of any calendar year, subject to nine months’ notice.
 
@@ -1428,11 +1428,11 @@ The repeal and amendment of existing legislation is regulated in the Annex.
 
 ###### Art. 108 Transmitter network plan
 
-The Federal Council may extend the directives for transmitter network planning in terms of Article 8 paragraph 1 RTVA 1991[^117] by a maximum of five years from the commencement of this Act or amend them after consultation with the Communications Commission.
+The Federal Council may extend the directives for transmitter network planning in terms of Article 8 paragraph 1 RTVA 1991[^118] by a maximum of five years from the commencement of this Act or amend them after consultation with the Communications Commission.
 
 ###### Art. 109 Contributions from radio and television fees
 
-<sup>1</sup> Broadcasters of radio and television programme services which at the time of the commencement of this Act receive a proportion of radio and television fees in accordance with Article 17 paragraph 2 RTVA 1991[^118] may continue to claim a share of the fees until the expiry of their licence in accordance with Article 107. The entitlement to a proportion of the fees and the calculation of the proportion are based on Article 17 paragraph 2 of the RTVA 1991 and on Article 10 of the Ordinance of 6 October 1997[^119] on Radio and Television.
+<sup>1</sup> Broadcasters of radio and television programme services which at the time of the commencement of this Act receive a proportion of radio and television fees in accordance with Article 17 paragraph 2 RTVA 1991[^119] may continue to claim a share of the fees until the expiry of their licence in accordance with Article 107. The entitlement to a proportion of the fees and the calculation of the proportion are based on Article 17 paragraph 2 of the RTVA 1991 and on Article 10 of the Ordinance of 6 October 1997[^120] on Radio and Television.
 
 <sup>2</sup> Within the framework of the conditions in paragraph 1, OFCOM may arrange a share of fees for broadcasters which have a licence in accordance with RTVA 1991 and which have commenced transmission operations after the commencement of this Act.
 
@@ -1440,7 +1440,7 @@ The Federal Council may extend the directives for transmitter network planning i
 
 <sup>4</sup> The transitional arrangements in paragraph 1 end at the time when the fee-sharing licences in accordance with Articles 38–42 are awarded, but at the latest five years after the commencement of this Act.
 
-###### Art. 109a[^120] Surpluses from the share of fees
+###### Art. 109a[^121] Surpluses from the share of fees
 
 <sup>1</sup>
 
@@ -1455,11 +1455,11 @@ Surpluses from the share of fees for broadcasters of local or regional programme
 
 <sup>4</sup> OFCOM shall grant individual contributions in accordance with paragraph 1 on application. The Federal Council shall regulate the conditions and calculation criteria by which OFCOM pays the contributions.
 
-###### Art. 109b[^121] Introduction of the radio and television fee
+###### Art. 109b[^122] Introduction of the radio and television fee
 
 <sup>1</sup> The Federal Council shall determine the date from which the new radio and television fee will be charged.
 
-<sup>2</sup> Until that date, the reception fee for private and commercial reception will be charged in accordance with the previous law (Art. 68–70 and Art. 101 para. 1 of the Federal Act of 24 March 2006[^122] on Radio and Television).
+<sup>2</sup> Until that date, the reception fee for private and commercial reception will be charged in accordance with the previous law (Art. 68–70 and Art. 101 para. 1 of the Federal Act of 24 March 2006[^123] on Radio and Television).
 
 <sup>3</sup> The use of the revenue from the reception fee is governed by the provisions of the new law on the radio and television fee.
 
@@ -1467,7 +1467,7 @@ Surpluses from the share of fees for broadcasters of local or regional programme
 
 <sup>5</sup> It may decide on an assessment period for the first period of the corporate fee that differs from that in Article 70 paragraph 1.
 
-###### Art. 109c[^123] Private households with no means of reception
+###### Art. 109c[^124] Private households with no means of reception
 
 <sup>1</sup> Members of a private household in which no device suitable for receiving radio or television programme services is available or in operation shall be exempted from the paying the free for one fee period.
 
@@ -1485,7 +1485,7 @@ Surpluses from the share of fees for broadcasters of local or regional programme
 
 ###### Art. 110 Licences for retransmission by wire
 
-<sup>1</sup> Existing licences for the retransmission by wire of radio and television programme services in accordance with Article 39 RTVA 1991[^124] (wire licences) retain their validity until their owner obtains a telecommunications services licence in accordance with Articles 4 ff. TCA[^125], but at the latest up to two years after the commencement of this Act.
+<sup>1</sup> Existing licences for the retransmission by wire of radio and television programme services in accordance with Article 39 RTVA 1991[^125] (wire licences) retain their validity until their owner obtains a telecommunications services licence in accordance with Articles 4 ff. TCA[^126], but at the latest up to two years after the commencement of this Act.
 
 <sup>2</sup>
 
@@ -1498,7 +1498,7 @@ Wire licences continue to be subject to:
 
 ###### Art. 111 Relay licences
 
-Existing licences for the wireless retransmission of radio and television programme services in accordance with Article 43 RTVA 1991[^126] (relay licences) retain their validity until their owner obtains a radio and telecommunications services licence in accordance with Articles 4 ff. or Articles 22 ff. TCA[^127] respectively, but at the latest two years after the commencement of the act.
+Existing licences for the wireless retransmission of radio and television programme services in accordance with Article 43 RTVA 1991[^127] (relay licences) retain their validity until their owner obtains a radio and telecommunications services licence in accordance with Articles 4 ff. or Articles 22 ff. TCA[^128] respectively, but at the latest two years after the commencement of the act.
 
 ###### Art. 112 Organisational structure of the SRG SSR
 
@@ -1506,9 +1506,9 @@ The SRG SSR shall implement the organisational structure (Art. 31–33) at the t
 
 ###### Art. 113 Pending supervisory procedures
 
-<sup>1</sup> Procedures in accordance with Articles 56 ff. and 70 ff. of the RTVA 1991[^128] pending at the time of commencement of this Act shall be assessed by the competent authority in accordance with the new act. The new procedural law shall be applied.
+<sup>1</sup> Procedures in accordance with Articles 56 ff. and 70 ff. of the RTVA 1991[^129] pending at the time of commencement of this Act shall be assessed by the competent authority in accordance with the new act. The new procedural law shall be applied.
 
-<sup>2</sup> If a case relating to supervisory law has arisen before the commencement of this Act and if a procedure is pending, RTVA 1991 is applicable. If a case continues after the commencement of this Act and if a procedure is pending, the violations which occurred before the commencement of this Act shall be assessed on the basis of RTVA 1991. Application of Article 2 paragraph 2 of the Criminal Code[^129] is reserved.
+<sup>2</sup> If a case relating to supervisory law has arisen before the commencement of this Act and if a procedure is pending, RTVA 1991 is applicable. If a case continues after the commencement of this Act and if a procedure is pending, the violations which occurred before the commencement of this Act shall be assessed on the basis of RTVA 1991. Application of Article 2 paragraph 2 of the Criminal Code[^130] is reserved.
 
 ###### Art. 114 Referendum and commencement
 
@@ -1516,7 +1516,7 @@ The SRG SSR shall implement the organisational structure (Art. 31–33) at the t
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 April 2007[^130]
+Commencement date: 1 April 2007[^131]
 
 Annex
 
@@ -1526,13 +1526,13 @@ Annex
 
 I
 
-The Federal Act of 21 June 1991[^131] on Radio and Television (RTVA) is repealed.
+The Federal Act of 21 June 1991[^132] on Radio and Television (RTVA) is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-...[^132]
+...[^133]
 
 [^1]: SR 101
 [^2]: BBl 2003 1569
@@ -1599,36 +1599,36 @@ The following federal acts are amended as follows:
 [^63]: SR 281.1
 [^64]: SR 235.1
 [^65]: SR 431.02
-[^66]: SR 831.10
-[^67]: SR 641.20
-[^68]: SR 220
-[^69]: Amended by No I of the FA of 18 Dec. 2020 (Undertaking’s obligation to pay), in force since 1 Jan. 2021 (AS 2021 239; BBl 2020 4485).
-[^70]: SR 281.1
-[^71]: SR 641.20
-[^72]: SR 172.021
-[^73]: SR 641.20
-[^74]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^75]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^76]: SR 0.784.405
-[^77]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^78]: SR 251
-[^79]: Sentence amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^80]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 relates only to the Italian text (AS 2016 689; BBl 2013 3729).
-[^81]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^82]: SR 616.1
-[^83]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^84]: [AS 1996 1651, 2000 1157, 2008 5949 No II. AS 2009 6137 No II 1]. See now: Art. 8a ff. of the Government and Administration Organisation Ordinance of 25 November 1998 (SR 172.010.1).
-[^85]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^66]: Term in accordance with Annex No 16 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^67]: SR 831.10
+[^68]: SR 641.20
+[^69]: SR 220
+[^70]: Amended by No I of the FA of 18 Dec. 2020 (Undertaking’s obligation to pay), in force since 1 Jan. 2021 (AS 2021 239; BBl 2020 4485).
+[^71]: SR 281.1
+[^72]: SR 641.20
+[^73]: SR 172.021
+[^74]: SR 641.20
+[^75]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^76]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^77]: SR 0.784.405
+[^78]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^79]: SR 251
+[^80]: Sentence amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^81]: The amendment in accordance with the Federal Act of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 relates only to the Italian text (AS 2016 689; BBl 2013 3729).
+[^82]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^83]: SR 616.1
+[^84]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^85]: [AS 1996 1651, 2000 1157, 2008 5949 No II. AS 2009 6137 No II 1]. See now: Art. 8a ff. of the Government and Administration Organisation Ordinance of 25 November 1998 (SR 172.010.1).
 [^86]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^87]: SR 172.021
-[^88]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^87]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^88]: SR 172.021
 [^89]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^90]: SR 235.1
-[^91]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^92]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^93]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^94]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^95]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^90]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^91]: SR 235.1
+[^92]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^93]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^94]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^95]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^96]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^97]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^98]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
@@ -1638,31 +1638,32 @@ The following federal acts are amended as follows:
 [^102]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^103]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^104]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^105]: SR 172.021
-[^106]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^107]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^108]: SR 313.0
-[^109]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^110]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^105]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^106]: SR 172.021
+[^107]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^108]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^109]: SR 313.0
+[^110]: Repealed by No I of the Federal Act of 26 Sept. 2014, with effect from 1 July 2016 (AS 2016 2131; BBl 2013 4975).
 [^111]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^112]: AS 2007 921
-[^113]: SR 784.10
-[^114]: Text entered above.
-[^115]: The amendments may be consulted under AS 2007 737.
-[^116]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^112]: Amended by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^113]: AS 2007 921
+[^114]: SR 784.10
+[^115]: Text entered above.
+[^116]: The amendments may be consulted under AS 2007 737.
 [^117]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
 [^118]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
-[^119]: [AS 1997 2903, 2004 4531, 2006 4395]
-[^120]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^119]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^120]: [AS 1997 2903, 2004 4531, 2006 4395]
 [^121]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^122]: AS 2007 737
-[^123]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
-[^124]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
-[^125]: SR 784.10
-[^126]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
-[^127]: SR 784.10
-[^128]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
-[^129]: SR 311.0
-[^130]: BRB of 9 March 2007.
-[^131]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
-[^132]: The amendments may be consulted under AS 2007 737.
+[^122]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^123]: AS 2007 737
+[^124]: Inserted by No I of the Federal Act of 26 Sept. 2014, in force since 1 July 2016 (AS 2016 2131; BBl 2013 4975).
+[^125]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^126]: SR 784.10
+[^127]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^128]: SR 784.10
+[^129]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^130]: SR 311.0
+[^131]: BRB of 9 March 2007.
+[^132]: [AS 1992 601, 1993 3354, 1997 2187 Annex No 4, 2000 1891 No VIII 2, 2001 2790 Annex No 2,2002 1904 Art. 36 No 2, 2004 297 No I 3 1633 No I 9 4929 Art. 21 No 3, 2006 1039 Art. 2]
+[^133]: The amendments may be consulted under AS 2007 737.
