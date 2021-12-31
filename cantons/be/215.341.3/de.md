@@ -3,213 +3,116 @@ jurisdiction: "BE"
 number: "215.341.3"
 title: "Verordnung über die Nomenklaturkommission"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191768/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23643"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Nomenklaturkommission (NKV)
 
-215.341.3
-
-Verordnung
-über die Nomenklaturkommission (NKV)
-vom 15.09.2010 (Stand 01.11.2020)
+vom 15.09.2010 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 9 der Verordnung des Bundesrates vom 21. Mai 2008 über
-die geografischen Namen (GeoNV)1), Artikel 88 Absatz 2 der Verfassung des
-Kantons Bern vom 6. Juni 1993 (KV) 2) und Artikel 37 des Gesetzes vom 20.
-Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)3)
+
+gestützt auf Artikel 9 der Verordnung des Bundesrates vom 21. Mai 2008 über die geografischen Namen (GeoNV)[^1], Artikel 88 Absatz 2 der Verfassung des Kantons Bern vom 6. Juni 1993 (KV)[^2] und Artikel 37 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)[^3]
+
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
+
 beschliesst:
-Art. 1
-Aufgaben
-1
-Die Nomenklaturkommission ist die Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
-2
 
-Sie kann Richtlinien und Empfehlungen für das Erheben und die Schreibweise von geografischen Namen der amtlichen Vermessung erlassen.
-3
+###### Art. 1 Aufgaben
 
-Sie überprüft die geografischen Namen auf ihre sprachliche Richtigkeit, auf
-ihre Übereinstimmung mit den bundesrechtlichen Vorgaben und den kantonalen Richtlinien. Sie teilt dem Amt für Geoinformation ihren Befund und ihre
-Empfehlungen mit.
-4
+<sup>1</sup> Die Nomenklaturkommission ist die Fachstelle des Kantons für die geografischen Namen der amtlichen Vermessung.
 
-Sie kann durch Vermittlung des Amtes für Geoinformation die sprachliche
-Richtigkeit der Schreibweise von Lokalisations- und Ortschaftsnamen begutachten.
-5
+<sup>2</sup> Sie kann Richtlinien und Empfehlungen für das Erheben und die Schreibweise von geografischen Namen der amtlichen Vermessung erlassen.
 
-Bei der Mitwirkung des Kantons an der Erarbeitung der bundesrechtlichen
-Vollzugsregelungen zieht das Amt für Geoinformation die Nomenklaturkommission bei.
+<sup>3</sup> Sie überprüft die geografischen Namen auf ihre sprachliche Richtigkeit, auf ihre Übereinstimmung mit den bundesrechtlichen Vorgaben und den kantonalen Richtlinien. Sie teilt dem Amt für Geoinformation ihren Befund und ihre Empfehlungen mit.
 
-1)
+<sup>4</sup> Sie kann durch Vermittlung des Amtes für Geoinformation die sprachliche Richtigkeit der Schreibweise von Lokalisations- und Ortschaftsnamen begutachten.
 
-SR 510.625
-BSG 101.1
-3)
-BSG 152.01
-* Änderungstabellen am Schluss des Erlasses
-10-70
-2)
+<sup>5</sup> Bei der Mitwirkung des Kantons an der Erarbeitung der bundesrechtlichen Vollzugsregelungen zieht das Amt für Geoinformation die Nomenklaturkommission bei.
 
-215.341.3
+###### Art. 2 Zusammensetzung
 
-2
+<sup>1</sup> Die Nomenklaturkommission besteht aus höchstens acht Personen und setzt sich zusammen aus Vertretungen
 
-Art. 2
-Zusammensetzung
-1
-Die Nomenklaturkommission besteht aus höchstens acht Personen und setzt
-sich zusammen aus Vertretungen
-a
-b
-c
-d
-e
+- a der kantonalen Vermessungsaufsicht,
+- b eines Instituts für Germanistik und eines Instituts für Romanistik einer Schweizer Universität,
+- c des Staatsarchivs,
+- d der Gemeinden,
+- e der Ingenieur-Geometerinnen und Ingenieur-Geometer.
 
-der kantonalen Vermessungsaufsicht,
-eines Instituts für Germanistik und eines Instituts für Romanistik einer
-Schweizer Universität,
-des Staatsarchivs,
-der Gemeinden,
-der Ingenieur-Geometerinnen und Ingenieur-Geometer.
+###### Art. 3 Wahl
 
-Art. 3
-Wahl
-1
-Der Regierungsrat ernennt die Kommissionsmitglieder auf Antrag der Direktion für Inneres und Justiz für eine Amtsdauer von vier Jahren. *
-2
+<sup>1</sup> Die Direktion für Inneres und Justiz ernennt die Kommissionsmitglieder auf Antrag des Amtes für Geoinformation für eine Amtsdauer von vier Jahren. \*
 
-Die Wiederwahl ist zulässig.
+<sup>2</sup> Die Wiederwahl ist zulässig.
 
-Art. 4
-Organisation
-1
-Die Kantonsgeometerin oder der Kantonsgeometer präsidiert die Kommission.
-2
+###### Art. 4 Organisation
 
-Die Kommission wählt aus ihrer Mitte eine Vizepräsidentin oder einen Vizepräsidenten.
-3
+<sup>1</sup> Die Kantonsgeometerin oder der Kantonsgeometer präsidiert die Kommission.
 
-Im Übrigen konstituiert sich die Kommission selbst.
+<sup>2</sup> Die Kommission wählt aus ihrer Mitte eine Vizepräsidentin oder einen Vizepräsidenten.
 
-4
+<sup>3</sup> Im Übrigen konstituiert sich die Kommission selbst.
 
-Die Kommission zieht Fachleute zur Mitarbeit bei, namentlich diejenigen der
-Forschungsstelle für Namenkunde der Universität Bern oder des Centre de dialectologie et d’étude du français régional de l’Université de Neuchâtel.
-Art. 5
-Sekretariat
-1
-Das Amt für Geoinformation führt das Sekretariat der Kommission. Es erledigt
-die unbestrittenen Fälle selbstständig.
-Art. 6
-Sitzungen
-1
-Die Kantonsgeometerin oder der Kantonsgeometer beruft die Kommission zu
-Sitzungen ein, so oft es die Geschäfte erfordern, jedoch mindestens einmal pro
-Jahr.
-2
+<sup>4</sup> Die Kommission zieht Fachleute zur Mitarbeit bei, namentlich diejenigen der Forschungsstelle für Namenkunde der Universität Bern oder des Centre de dialectologie et d’étude du français régional de l’Université de Neuchâtel.
 
-Dringliche Geschäfte und Geschäfte von geringer Bedeutung können auf dem
-Zirkulationsweg erledigt werden.
+###### Art. 5 Sekretariat
 
-3
+<sup>1</sup> Das Amt für Geoinformation führt das Sekretariat der Kommission. Es erledigt die unbestrittenen Fälle selbstständig.
 
-215.341.3
+###### Art. 6 Sitzungen
 
-3
+<sup>1</sup> Die Kantonsgeometerin oder der Kantonsgeometer beruft die Kommission zu Sitzungen ein, so oft es die Geschäfte erfordern. \*
 
-In den Kommissionssitzungen hat jedes Mitglied eine Stimme; bei Stimmengleichheit fällt die Präsidentin oder der Präsident den Stichentscheid. Beigezogene Expertinnen und Experten nehmen an den Sitzungen mit beratender
-Stimme teil.
-4
+<sup>2</sup> Dringliche Geschäfte und Geschäfte von geringer Bedeutung können auf dem Zirkulationsweg erledigt werden.
 
-Die Kommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
-5
+<sup>3</sup> In den Kommissionssitzungen hat jedes Mitglied eine Stimme; bei Stimmengleichheit fällt die Präsidentin oder der Präsident den Stichentscheid. Beigezogene Expertinnen und Experten nehmen an den Sitzungen mit beratender Stimme teil.
 
-Bei Zirkulationsbeschlüssen ist für die Verabschiedung eines Geschäfts das
-absolute Mehr aller Mitglieder erforderlich.
-6
+<sup>4</sup> Die Kommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
-Über die Verhandlungen der Kommission wird ein Protokoll geführt.
+<sup>5</sup> Bei Zirkulationsbeschlüssen ist für die Verabschiedung eines Geschäfts das absolute Mehr aller Mitglieder erforderlich.
 
-Art. 7
-Entschädigung
-1
-Die Entschädigung der verwaltungsexternen Kommissionsmitglieder richtet
-sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen1).
-2
+<sup>6</sup> Über die Verhandlungen der Kommission wird ein Protokoll geführt.
 
-Das Amt für Geoinformation setzt die Entschädigung für beigezogene Fachleute von Fall zu Fall fest.
-Art. 8
-Änderung eines Erlasses
-1
-Die Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrsund Energiedirektion (Organisationsverordnung BVE; OrV BVE) 2) vom 18. Oktober 1995 wird wie folgt geändert:
-Art. 9
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+###### Art. 7 Entschädigung
 
-Bern, 15. September 2010
+<sup>1</sup> Die Entschädigung der verwaltungsexternen Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen[^4].
 
-1)
-2)
+<sup>2</sup> Das Amt für Geoinformation setzt die Entschädigung für beigezogene Fachleute von Fall zu Fall fest.
 
-BSG 152.256
-BSG 152.221.191
+###### Art. 8 Änderung eines Erlasses
 
-Im Namen des Regierungsrates
-Der Präsident: Perrenoud
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Die Verordnung über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion (Organisationsverordnung BVE; OrV BVE)[^5] vom 18. Oktober 1995 wird wie folgt geändert:
 
-215.341.3
+###### Art. 9 Inkrafttreten
 
-4
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+
+Bern, 15. September 2010 Im Namen des Regierungsrates Der Präsident: Perrenoud Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-15.09.2010
-02.09.2020
 
-Inkrafttreten
-01.01.2011
-01.11.2020
-
-Element
-Erlass
-Art. 3 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-10-70
-20-088
-
-5
-
-215.341.3
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 15.09.2010 | 01.01.2011 | Erlass | Erstfassung | 10-70 |
+| 02.09.2020 | 01.11.2020 | Art. 3 Abs. 1 | geändert | 20-088 |
+| 03.11.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | 21-099 |
+| 03.11.2021 | 01.01.2022 | Art. 6 Abs. 1 | geändert | 21-099 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 3 Abs. 1
 
-Beschluss
-15.09.2010
-02.09.2020
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.09.2010 | 01.01.2011 | Erstfassung | 10-70 |
+| Art. 3 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-088 |
+| Art. 3 Abs. 1 | 03.11.2021 | 01.01.2022 | geändert | 21-099 |
+| Art. 6 Abs. 1 | 03.11.2021 | 01.01.2022 | geändert | 21-099 |
 
-Inkrafttreten
-01.01.2011
-01.11.2020
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-10-70
-20-088
+[^1]: SR 510.625
+[^2]: BSG 101.1
+[^3]: BSG 152.01
+[^4]: BSG 152.256
+[^5]: BSG 152.221.191
