@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl)"
 short: "Oparl"
 lang: "it"
-version: "2019-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20191202/it/xml/fedlex-data-admin-ch-eli-cc-2003-512-20191202-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’Assemblea federale<br>relativa alla legge sul Parlamento<br>e a
 
 (Ordinanza sull’amministrazione parlamentare, Oparl)
 
-del 3 ottobre 2003 (Stato 2 dicembre 2019)
+del 3 ottobre 2003 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -143,7 +143,7 @@ Il deputato fornisce ai servizi del Parlamento i dati seguenti riguardo al colla
 - a. cognome e nome;
 - b. altri datori di lavoro e attività svolte per conto di questi ultimi;
 - c. indirizzo;
-- d. numero d’assicurato AVS.
+- d. numero d’assicurato AVS[^21].
 
 <sup>4</sup> I Servizi del Parlamento pubblicano in un registro i nomi dei deputati e i dati dei collaboratori personali di cui al capoverso 3 lettere a e b.
 
@@ -166,30 +166,30 @@ Terminati i dibattiti o a votazione finale avvenuta, se del caso scaduto il term
 
 <sup>6</sup> La consultazione può essere subordinata all’adempimento di condizioni ed oneri; in particolare può essere chiesto che i dati personali siano resi anonimi.
 
-###### Art. 8[^21] Altri documenti[^22]
+###### Art. 8[^22] Altri documenti[^23]
 
-<sup>1</sup> Ai documenti delle commissioni diversi dai verbali si applicano le disposizioni concernenti la distribuzione dei verbali delle commissioni, la loro disponibilità elettronica e il diritto di consultarli.[^23]
+<sup>1</sup> Ai documenti delle commissioni diversi dai verbali si applicano le disposizioni concernenti la distribuzione dei verbali delle commissioni, la loro disponibilità elettronica e il diritto di consultarli.[^24]
 
 <sup>2</sup> I documenti voluminosi sono resi disponibili sia in forma cartacea sia in forma elettronica.
 
-<sup>3</sup> La commissione può declassificare e pubblicare documenti importanti di cui al capoverso 1 sempre che non vi si oppongano interessi degni di protezione. Immediatamente dopo aver concluso le deliberazioni a destinazione della Camera, la commissione valuta in particolare se determinati documenti siano essenziali per comprendere le sue proposte.[^24]
+<sup>3</sup> La commissione può declassificare e pubblicare documenti importanti di cui al capoverso 1 sempre che non vi si oppongano interessi degni di protezione. Immediatamente dopo aver concluso le deliberazioni a destinazione della Camera, la commissione valuta in particolare se determinati documenti siano essenziali per comprendere le sue proposte.[^25]
 
-<sup>4</sup> Prima di una declassificazione conformemente al capoverso 3 l’autore del docu-mento è sentito.[^25]
+<sup>4</sup> Prima di una declassificazione conformemente al capoverso 3 l’autore del docu-mento è sentito.[^26]
 
 <sup>5</sup>
 
 La pubblicazione dei seguenti documenti richiede l’approvazione dell’autore:
 
 - a. documenti che la commissione ha ottenuto grazie ai propri diritti di informazione e di consultazione nell’ambito della politica estera (art. 152 LParl);
-- b. documenti che, conformemente all’articolo 150 capoverso 2 LParl, la commissione non ha il diritto di esigere.[^26]
+- b. documenti che, conformemente all’articolo 150 capoverso 2 LParl, la commissione non ha il diritto di esigere.[^27]
 
-<sup>6</sup> Se tra la commissione e il Consiglio federale vi è disaccordo sul fatto che un documento rientri fra quelli di cui al capoverso 5, è determinante il parere del Consiglio federale. Nel caso di una commissione di vigilanza, è tuttavia questa a decidere in via definitiva.[^27]
+<sup>6</sup> Se tra la commissione e il Consiglio federale vi è disaccordo sul fatto che un documento rientri fra quelli di cui al capoverso 5, è determinante il parere del Consiglio federale. Nel caso di una commissione di vigilanza, è tuttavia questa a decidere in via definitiva.[^28]
 
-###### Art. 8a[^28] Verbali e altri documenti delle commissioni e delegazioni di vigilanza
+###### Art. 8a[^29] Verbali e altri documenti delle commissioni e delegazioni di vigilanza
 
 Le commissioni e delegazioni di vigilanza disciplinano la distribuzione, la disponibilità elettronica e la classificazione dei verbali e degli altri documenti nel settore dell’alta vigilanza nonché l’accesso a tali documenti.
 
-###### Art. 9[^29] Verbali e altri documenti degli Uffici e delle delegazioni di cui agli articoli 38 e 60 LParl
+###### Art. 9[^30] Verbali e altri documenti degli Uffici e delle delegazioni di cui agli articoli 38 e 60 LParl
 
 Gli articoli 4–8 si applicano per analogia ai verbali e agli altri documenti degli Uffici e delle delegazioni di cui agli articoli 38 e 60 LParl.
 
@@ -204,7 +204,7 @@ L’Organo parlamentare di controllo dell’amministrazione (OPCA), su mandato d
 - a. effettua valutazioni nell’ambito dell’alta vigilanza parlamentare e segnala alle Commissioni della gestione tematiche meritevoli d’essere chiarite;
 - b. verifica le valutazioni attuate dall’amministrazione federale e del loro utilizzo nei processi decisionali.
 
-<sup>2</sup> Con il consenso delle Commissioni della gestione, l’OPCA può effettuare, su mandato di altre commissioni parlamentari, valutazioni nel settore di competenza di queste ultime nonché esaminare le valutazioni eseguite dall’Amministrazione federale e il loro utilizzo nei processi decisionali.[^30]
+<sup>2</sup> Con il consenso delle Commissioni della gestione, l’OPCA può effettuare, su mandato di altre commissioni parlamentari, valutazioni nel settore di competenza di queste ultime nonché esaminare le valutazioni eseguite dall’Amministrazione federale e il loro utilizzo nei processi decisionali.[^31]
 
 <sup>3</sup> L’OPCA dispone degli stessi diritti all’informazione della segreteria delle Commissioni della gestione. Può far capo a periti esterni e conferire loro pertinenti diritti.
 
@@ -222,11 +222,11 @@ L’Organo parlamentare di controllo dell’amministrazione (OPCA), su mandato d
 
 <sup>2</sup> I Servizi del Parlamento possono procedere a accreditamenti giornalieri.
 
-<sup>3</sup> L’ordinanza del 21 dicembre 1990[^31] sull’accreditamento dei giornalisti è applicabile per analogia.
+<sup>3</sup> L’ordinanza del 21 dicembre 1990[^32] sull’accreditamento dei giornalisti è applicabile per analogia.
 
 <sup>4</sup> Negli ambiti di competenza dell’Assemblea federale, la Delegazione amministrativa può privare delle agevolazioni connesse all’accreditamento gli operatori che abusano gravemente della libertà di movimento loro concessa. L’interessato dev’essere previamente sentito.
 
-## Sezione 5: Radiotelevisione e diffusione dei dibattiti parlamentari[^32]
+## Sezione 5: Radiotelevisione e diffusione dei dibattiti parlamentari[^33]
 
 ###### Art. 12 Registrazione audiovisiva dei dibattiti parlamentari
 
@@ -236,7 +236,7 @@ I Servizi del Parlamento provvedono alla produzione di una registrazione audiovi
 
 I Servizi del Parlamento mettono a disposizione delle emittenti radiotelevisive la registrazione audiovisiva.
 
-###### Art. 14[^33] Trasmissione in diretta
+###### Art. 14[^34] Trasmissione in diretta
 
 I dibattiti delle Camere e dell’Assemblea federale plenaria sono trasmessi in diretta pubblicamente. Le riprese sono messe a disposizione dei terzi e possono essere da questi ritrasmesse in diretta.
 
@@ -273,7 +273,7 @@ I dati seguenti possono essere pubblicati soltanto con il consenso scritto dell�
 
 <sup>3</sup> Le biografie sono pubblicate in un manuale; possono essere diffuse anche via Internet.
 
-## Sezione 7:[^34] Diritto di polizia
+## Sezione 7:[^35] Diritto di polizia
 
 ###### Art. 16a Tessere di accesso
 
@@ -325,11 +325,11 @@ I dati di cui ai capoversi 1 e 3 sono conservati dal servizio incaricato della s
 
 <sup>7</sup> Il segretario generale dell’Assemblea federale può permettere che la tessera di accesso del personale dei Servizi del Parlamento sia impiegata per altri scopi, in particolare per la registrazione delle ore lavorative.
 
-## Sezione 8:[^35] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
+## Sezione 8:[^36] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
 
 ###### Art. 16c Basi legali e competenze
 
-<sup>1</sup> L’ordinanza del 22 febbraio 2012[^36] sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
+<sup>1</sup> L’ordinanza del 22 febbraio 2012[^37] sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
 
 <sup>2</sup> Le competenze che l’ordinanza sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione attribuisce al servizio previsto dal piano di protezione dei dati di un organo federale sono assunte, per quanto concerne l’Assemblea federale e le segreterie dei gruppi parlamentari, dall’incaricato della sicurezza dell’Assemblea federale.
 
@@ -355,7 +355,7 @@ Se non vi è il consenso della persona interessata, l’analisi deve essere auto
 
 <sup>5</sup> I Servizi del Parlamento trasmettono il risultato dell’analisi all’incaricato della sicurezza dell’Assemblea federale. Quest’ultimo ne informa la persona interessata e la Delegazione amministrativa o il presidente del gruppo parlamentare interessato.
 
-## Sezione 9:[^37] Sistemi d’informazione e valutazioni
+## Sezione 9:[^38] Sistemi d’informazione e valutazioni
 
 ###### Art. 16e Sistemi d’informazione
 
@@ -370,7 +370,7 @@ Nei sistemi d’informazione di cui al capoverso 1, i seguenti dati provenienti 
 - a. dati dell’Amministrazione federale, sempre che ciò sia consentito conformemente alle disposizioni vigenti nell’Amministrazione federale in materia di protezione dei dati e delle informazioni e l’unità amministrativa competente accordi l’accesso a questi dati;
 - b. dati provenienti da informazioni pubbliche di organizzazioni statali e private.
 
-<sup>4</sup> Se sono trattate informazioni classificate quali verbali e altri documenti delle commissioni, i diritti d’accesso a tali informazioni sono limitati conformemente agli articoli 6*a*–6*c*.[^38]
+<sup>4</sup> Se sono trattate informazioni classificate quali verbali e altri documenti delle commissioni, i diritti d’accesso a tali informazioni sono limitati conformemente agli articoli 6*a*–6*c*.[^39]
 
 ###### Art. 16f Valutazioni, comunicazione dei dati e accesso da parte dell’Amministrazione federale
 
@@ -444,15 +444,15 @@ Il delegato:
 
 <sup>1</sup> Il segretario del Consiglio degli Stati ne dirige la segreteria. È nel contempo segretario generale aggiunto dell’Assemblea federale.
 
-<sup>2</sup> Assume la supplenza del segretario generale nell’Assemblea federale plenaria e nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.[^39]
+<sup>2</sup> Assume la supplenza del segretario generale nell’Assemblea federale plenaria e nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.[^40]
 
 ###### Art. 24 Direzione
 
-<sup>1</sup> La composizione della Direzione è definita nel regolamento interno dei Servizi del Parlamento.[^40]
+<sup>1</sup> La composizione della Direzione è definita nel regolamento interno dei Servizi del Parlamento.[^41]
 
 <sup>2</sup>
 
-La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adempimento dei compiti seguenti:[^41]
+La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adempimento dei compiti seguenti:[^42]
 
 - a. emanazione del regolamento relativo all’organizzazione e ai compiti dei Servizi del Parlamento;
 - b. attuazione della politica del personale e governo delle risorse;
@@ -465,7 +465,7 @@ La Direzione coadiuva il segretario generale dell’Assemblea federale nell’ad
 
 ###### Art. 25 Principio
 
-Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^42] sul personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono pure applicabili le disposizioni emanate in esecuzione di tale legge.
+Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^43] sul personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono pure applicabili le disposizioni emanate in esecuzione di tale legge.
 
 ###### Art. 26 Segretario generale dell’Assemblea federale
 
@@ -481,13 +481,13 @@ Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^4
 
 La Delegazione amministrativa è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro:
 
-- a.[^43] ...
+- a.[^44] ...
 - b. del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è previamente sentito;
-- b<sup>bis</sup>.[^44] dei capisettore;
+- b<sup>bis</sup>.[^45] dei capisettore;
 - c. del segretario delle Commissioni della gestione e della Delegazione della gestione;
-- d.[^45] del segretario delle Commissioni delle finanze e della Delegazione delle finanze.
+- d.[^46] del segretario delle Commissioni delle finanze e della Delegazione delle finanze.
 
-<sup>1bis</sup> La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei Servizi del Parlamento.[^46]
+<sup>1bis</sup> La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei Servizi del Parlamento.[^47]
 
 <sup>2</sup> Il segretario generale è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro del personale rimanente.
 
@@ -505,7 +505,7 @@ Sono competenti per le decisioni in materia di personale che non ricadono negli 
   - 2. il personale la cui assunzione spetta alla Delegazione amministrativa;
 - b. il segretario generale dell’Assemblea federale per tutti gli altri casi.
 
-<sup>2</sup> Nei casi in cui l’ordinanza del 3 luglio 2001[^47] sul personale federale (Opers) subordini una decisione in materia di personale all’accordo o all’informazione del Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
+<sup>2</sup> Nei casi in cui l’ordinanza del 3 luglio 2001[^48] sul personale federale (Opers) subordini una decisione in materia di personale all’accordo o all’informazione del Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
 
 ###### Art. 29 Commissione del personale
 
@@ -526,7 +526,7 @@ Sono competenti per le decisioni in materia di personale che non ricadono negli 
 Le seguenti funzioni sono riservate a persone di cittadinanza svizzera:
 
 - a. segretario generale dell’Assemblea federale;
-- b.<sup></sup>[^48] ...
+- b.<sup></sup>[^49] ...
 - c. segretario del Consiglio degli Stati;
 - d. segretario delle Commissioni della gestione e della Delegazione della gestione;
 - e. segretario delle Commissioni delle finanze e della Delegazione delle finanze.
@@ -537,7 +537,7 @@ Le seguenti funzioni sono riservate a persone di cittadinanza svizzera:
 
 <sup>2</sup> Il servizio competente in materia di personale elabora una raccomandazione in merito.
 
-<sup>3</sup> Sono applicabili per analogia i criteri di valutazione di cui all’Opers[^49] e le direttive del Dipartimento federale delle finanze. Possono essere consultati gli organi di valutazione competenti secondo l’articolo 53 lettere a e b Opers.
+<sup>3</sup> Sono applicabili per analogia i criteri di valutazione di cui all’Opers[^50] e le direttive del Dipartimento federale delle finanze. Possono essere consultati gli organi di valutazione competenti secondo l’articolo 53 lettere a e b Opers.
 
 <sup>4</sup> Prima di assegnare una funzione alle classi di stipendio 32–38, la Delegazione amministrativa consulta la Delegazione delle finanze.
 
@@ -547,11 +547,11 @@ Per le esigenze specifiche del funzionamento del Parlamento, il segretario gener
 
 ###### Art. 34 Altre prestazioni del datore di lavoro
 
-Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale dell’Assemblea federale può adeguare o completare le disposizioni esecutive del Dipartimento federale delle finanze <sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^50], concernenti le altre prestazioni del datore di lavoro.
+Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale dell’Assemblea federale può adeguare o completare le disposizioni esecutive del Dipartimento federale delle finanze <sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^51], concernenti le altre prestazioni del datore di lavoro.
 
 ###### Art. 35 Limitazione del diritto di sciopero
 
-<sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^51], adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
+<sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^52], adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
 
 <sup>2</sup> Il delegato della Delegazione amministrativa designa nel caso concreto le persone a cui è negato l’esercizio del diritto di sciopero.
 
@@ -563,13 +563,13 @@ Le regolamentazioni amministrative applicabili all’Amministrazione federale si
 
 ###### Art. 37 Diritto previgente: abrogazione
 
-L’ordinanza dell’Assemblea federale del 7 ottobre 1988[^52] sui Servizi del Parlamento è abrogata.
+L’ordinanza dell’Assemblea federale del 7 ottobre 1988[^53] sui Servizi del Parlamento è abrogata.
 
 ###### Art. 38 Entrata in vigore
 
 Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il 1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore dell’articolo 23 capoverso 2.
 
-# Disposizione transitoria della modifica del 22 giugno 2007[^53]
+# Disposizione transitoria della modifica del 22 giugno 2007[^54]
 
 Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del rapporto di lavoro.
 
@@ -593,36 +593,37 @@ Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluz
 [^18]: RS 171.13
 [^19]: RS 171.14
 [^20]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^21]: Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
-[^22]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^21]: Dal 1° gen. 2022: numero AVS.
+[^22]: Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
 [^23]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^24]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^24]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
 [^25]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
 [^26]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
 [^27]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
 [^28]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^29]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^30]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
-[^31]: [RU 1991 210. RU 2007 7011 art. 16]
-[^32]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^29]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^30]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^31]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^32]: [RU 1991 210. RU 2007 7011 art. 16]
 [^33]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
-[^34]: Introdotta dal n. I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 2993; FF 2004 1415 1421).
-[^35]: Introdotta dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
-[^36]: RS 172.010.442
-[^37]: Introdotta dal n. I O dell’AF del 16 mar. 2018, in vigore dal 26 ott. 2018 (RU 2018 3549; FF 2017 5885 5897).
-[^38]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^39]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^34]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^35]: Introdotta dal n. I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 2993; FF 2004 1415 1421).
+[^36]: Introdotta dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
+[^37]: RS 172.010.442
+[^38]: Introdotta dal n. I O dell’AF del 16 mar. 2018, in vigore dal 26 ott. 2018 (RU 2018 3549; FF 2017 5885 5897).
+[^39]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
 [^40]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
 [^41]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^42]: RS 172.220.1
-[^43]: Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^44]: Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^45]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
-[^46]: Introdotto dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
-[^47]: RS 172.220.111.3
-[^48]: Abrogata dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^49]: RS 172.220.111.3
+[^42]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^43]: RS 172.220.1
+[^44]: Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^45]: Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^46]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^47]: Introdotto dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
+[^48]: RS 172.220.111.3
+[^49]: Abrogata dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
 [^50]: RS 172.220.111.3
 [^51]: RS 172.220.111.3
-[^52]: [RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-[^53]: RU 2007 3475; FF 2007 3917
+[^52]: RS 172.220.111.3
+[^53]: [RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+[^54]: RU 2007 3475; FF 2007 3917
