@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Legge federale del 21 giugno 1991 sulla pesca (LFSP)"
 short: "LFSP"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20170501/it/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20170501-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla pesca
 
 (LFSP)**[^1]**
 
-del 21 giugno 1991 (Stato 1° maggio 2017)
+del 21 giugno 1991 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -257,9 +257,9 @@ Ai reati secondo la presente legge si applicano per analogia gli articoli 6 e 7 
 
 <sup>1</sup> Il perseguimento penale e il giudizio delle infrazioni incombono ai Cantoni.
 
-<sup>2</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria[^17] persegue e giudica le infrazioni commesse all’atto dell’importazione. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^18] sulle dogane o alla legge del 12 giugno 2009[^19] sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.[^20]
+<sup>2</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria persegue e giudica le infrazioni commesse all’atto dell’importazione. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^17] sulle dogane o alla legge del 12 giugno 2009[^18] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini.[^19]
 
-<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione alla legge federale del 16 marzo 2012[^21] sulla circolazione delle specie di fauna e di flora protette, alla legge federale del 16 dicembre 2005[^22] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^23] sulle derrate alimentari o alla legge del 1° luglio 1966[^24] sulle epizoozie, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^25]
+<sup>3</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2 e un’infrazione alla legge federale del 16 marzo 2012[^20] sulla circolazione delle specie di fauna e di flora protette, alla legge federale del 16 dicembre 2005[^21] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^22] sulle derrate alimentari o alla legge del 1° luglio 1966[^23] sulle epizoozie, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^24]
 
 # Sezione 8: Esecuzione
 
@@ -271,9 +271,9 @@ Ai reati secondo la presente legge si applicano per analogia gli articoli 6 e 7 
 
 <sup>3</sup> Nella misura in cui il servizio doganale lo consente, le guardie federali di confine devono assecondare nell’esercizio delle loro funzioni gli organi cantonali incaricati di sorvegliare la pesca nelle acque svizzere di confine.
 
-<sup>4</sup> L’autorità federale che esegue un’altra legge federale o un trattato internazionale è competente, nell’adempimento del suo compito, anche per l’esecuzione della presente legge. Prima di decidere consulta i Cantoni interessati. L’Ufficio federale dell’ambiente e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^26] sull’organizzazione del Governo e dell’Amministrazione.[^27]
+<sup>4</sup> L’autorità federale che esegue un’altra legge federale o un trattato internazionale è competente, nell’adempimento del suo compito, anche per l’esecuzione della presente legge. Prima di decidere consulta i Cantoni interessati. L’Ufficio federale dell’ambiente e gli altri servizi federali interessati partecipano all’esecuzione conformemente agli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^25] sull’organizzazione del Governo e dell’Amministrazione.[^26]
 
-<sup>5</sup> <sup></sup>Se per determinati compiti la procedura di cui al capoverso 4 è inadeguata, il Consiglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.[^28]
+<sup>5</sup> <sup></sup>Se per determinati compiti la procedura di cui al capoverso 4 è inadeguata, il Consiglio federale ne disciplina l’esecuzione da parte dei servizi federali interessati.[^27]
 
 ###### Art. 22 Cantoni
 
@@ -281,7 +281,7 @@ Ai reati secondo la presente legge si applicano per analogia gli articoli 6 e 7 
 
 <sup>2</sup> Essi emanano le prescrizioni necessarie.
 
-###### Art. 22a[^29] Informazione e consulenza
+###### Art. 22a[^28] Informazione e consulenza
 
 <sup>1</sup> La Confederazione e i Cantoni provvedono all’informazione e alla consulenza delle autorità e del pubblico sull’importanza e sullo stato delle acque ittiche.
 
@@ -289,7 +289,7 @@ Ai reati secondo la presente legge si applicano per analogia gli articoli 6 e 7 
 
 ###### Art. 23 Sorveglianza della pesca
 
-<sup>1</sup> I Cantoni provvedono a una sorveglianza efficace della pesca, nonché alla formazione e alla formazione continua degli organi di sorveglianza.[^30]
+<sup>1</sup> I Cantoni provvedono a una sorveglianza efficace della pesca, nonché alla formazione e alla formazione continua degli organi di sorveglianza.[^29]
 
 <sup>2</sup> Gli organi di sorveglianza e gli specialisti che essi assumono hanno accesso in ogni momento a tutti gli impianti tecnici e a tutti i fondi, nella misura in cui lo svolgimento del loro compito lo esiga.
 
@@ -317,19 +317,19 @@ L’approvazione della Confederazione è necessaria per le disposizioni cantonal
 
 <sup>2</sup> Le disposizioni la cui durata non supera tre mesi non sottostanno all’approvazione.
 
-###### Art. 26a[^31]
+###### Art. 26a[^30]
 
-###### Art. 26b[^32]
+###### Art. 26b[^31]
 
 # Sezione 9: Disposizioni finali
 
 ###### Art. 27 Abrogazione e modificazione di leggi federali
 
-<sup>1.</sup> La legge federale del 14 dicembre 1973[^33] sulla pesca è abrogata.
+<sup>1.</sup> La legge federale del 14 dicembre 1973[^32] sulla pesca è abrogata.
 
-<sup>2.</sup> e 3. ...[^34]
+<sup>2.</sup> e 3. ...[^33]
 
-###### Art. 28[^35]
+###### Art. 28[^34]
 
 ###### Art. 29 Referendum e entrata in vigore
 
@@ -344,7 +344,7 @@ Fatto salvo il capoverso 3, essa entra in vigore il 1° gennaio:
 
 <sup>3</sup> L’articolo 6 entra in vigore dopo la scadenza inutilizzata del termine di referendum o dopo l’accettazione della legge da parte del popolo.
 
-Data dell’entrata in vigore:[^36] 1° gennaio 1994 <br>Art. 6: 1° ottobre 1991
+Data dell’entrata in vigore:[^35] 1° gennaio 1994 <br>Art. 6: 1° ottobre 1991
 
 [^1]: RU 1991 2259 Introdotta dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^2]: RS 101
@@ -362,23 +362,22 @@ Data dell’entrata in vigore:[^36] 1° gennaio 1994 <br>Art. 6: 1° ottobre 199
 [^14]: Nuovo testo giusta il n. II 4 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^15]: Nuovo testo giusta il n. II 4 della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233; FF 2009 4721).
 [^16]: RS 313.0
-[^17]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014.
-[^18]: RS 631.0
-[^19]: RS 641.20
-[^20]: Nuovo testo giusta il n. 6 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219).
-[^21]: RS 453
-[^22]: RS 455
-[^23]: RS 817.0
-[^24]: RS 916.40
-[^25]: Nuovo testo giusta il n. II 9 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^26]: RS 172.010
+[^17]: RS 631.0
+[^18]: RS 641.20
+[^19]: Nuovo testo giusta il n. I 36 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^20]: RS 453
+[^21]: RS 455
+[^22]: RS 817.0
+[^23]: RS 916.40
+[^24]: Nuovo testo giusta il n. II 9 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^25]: RS 172.010
+[^26]: Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
 [^27]: Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^28]: Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^29]: Introdotto dal n. 3 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
-[^30]: Nuovo testo giusta il n. 44 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^31]: Introdotto dal n. 11 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^32]: Originario art. 26a. Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^33]: [RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1]
-[^34]: Le mod. possono essere consultate alla RU 1991 2259.
-[^35]: Abrogato dal n. II 51 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^36]: DCF del 1° ott. 1991
+[^28]: Introdotto dal n. 3 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
+[^29]: Nuovo testo giusta il n. 44 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^30]: Introdotto dal n. 11 dell’all. alla LF del 21 mar. 2003 sull’ingegneria genetica (RU 2003 4803; FF 2000 2145). Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^31]: Originario art. 26a. Introdotto dal n. I 18 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Abrogato dal n. 129 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^32]: [RU 1975 2345, 1985 660 n. I 81, 1992 1860 art. 75 n. 1]
+[^33]: Le mod. possono essere consultate alla RU 1991 2259.
+[^34]: Abrogato dal n. II 51 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^35]: DCF del 1° ott. 1991.
