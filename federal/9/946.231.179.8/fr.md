@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordonnance du 5 décembre 2014 instituant des mesures à l'encontre du Yémen"
 lang: "fr"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20200825/fr/xml/fedlex-data-admin-ch-eli-cc-2014-761-20200825-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-761-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Yémen
 
-du 5 décembre 2014 (Etat le 25 août 2020)
+du 5 décembre 2014 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -94,27 +94,27 @@ Le Secrétariat d’État aux migrations (SEM)[^11] peut accorder des dérogatio
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 3.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^14].
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
 ###### Art. 5 Déclaration obligatoire
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 1*a*, al. 1, doivent le déclarer sans délai au SECO.[^14]
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 1*a*, al. 1, doivent le déclarer sans délai au SECO.[^15]
 
 <sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.
 
 ###### Art. 6 Dispositions pénales
 
-<sup>1</sup> Quiconque viole les dispositions des art. 1, 1*a* ou 3 est puni conformément à l’art. 9 LEmb.[^15]
+<sup>1</sup> Quiconque viole les dispositions des art. 1, 1*a* ou 3 est puni conformément à l’art. 9 LEmb.[^16]
 
 <sup>2</sup> Quiconque viole les dispositions de l’art. 5 est puni conformément à l’art. 10 LEmb.
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
-# Section 3 Reprise automatique de listes et entrée en vigueur[^16]
+# Section 3 Reprise automatique de listes et entrée en vigueur[^17]
 
-###### Art. 7[^17] Reprise automatique des listes des personnes physiques ou morales, groupes et entités visés par les sanctions
+###### Art. 7[^18] Reprise automatique des listes des personnes physiques ou morales, groupes et entités visés par les sanctions
 
 Les listes relatives à des personnes physiques ou morales, groupes et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
@@ -130,12 +130,12 @@ Annexe
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques ou morales, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent*[^18]*.
+1. La présente annexe correspond aux listes des personnes physiques ou morales, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^19].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies*[^19]*.
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^20].
 
 [^1]: RS 946.231
-[^2]: Les textes des résolutions du Conseil de sécurité des Nations unies sont accessibles en ligne à l’adresse: www.un.org/fr > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
+[^2]: Les textes des résolutions du Conseil de sécurité des Nations unies sont accessibles en ligne à l’adresse: www.un.org > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
 [^3]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 15 juin 2020 (RO 2020 2071).
 [^4]: Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015 (RO 2015 2031).
 [^5]: RS 946.202
@@ -147,9 +147,10 @@ Annexe
 [^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 15 juin 2020 (RO 2020 2071).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 27 mai 2020, en vigueur depuis le 15 juin 2020 (RO 2020 2071).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015 (RO 2015 2031).
+[^14]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015 (RO 2015 2031).
-[^16]: Nouvelle teneur selon le ch. I 16 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015 (RO 2015 2031).
 [^17]: Nouvelle teneur selon le ch. I 16 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^18]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 2140 (Yemen) > Matériaux relatifs à la liste de sanctions.
-[^19]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^18]: Nouvelle teneur selon le ch. I 16 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^19]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 2140 (Yemen) > Matériaux relatifs à la liste de sanctions.
+[^20]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
