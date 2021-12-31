@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1375/show_as_json"
+version: "2022-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1376/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Organisation des Regierungsrates und 
 
 (Regierungsratsverordnung, RRV)
 
-vom 07.07.1998 (Stand 01.01.2021)
+vom 07.07.1998 (Stand 01.01.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -583,6 +583,7 @@ beschliesst:
   -  Jagd
   -  Fischerei
   -  Hundeverzeichnis, Hundesteuer
+  -  Vollzug von gerichtlich angeordneten elektronischen Überwachungen gemäss Art. 28c ZGB
 - d. Grundbuchamt und Notariat
   -  Grundbuch
   -  Notariat
@@ -846,6 +847,7 @@ A 1998, 1335, 1371
 | 02.06.2020 | 01.07.2020 | § A1-8 | totalrevidiert | A 2020, 1279 |
 | 25.08.2020 | 01.01.2021 | § A1-2 Abs. 1, a., 1a. | geändert | A 2020, 1808 |
 | 08.09.2020 | 01.01.2021 | § A1-5 Abs. 1, d., 5. | geändert | A 2020, 1837 |
+| 14.12.2021 | 01.01.2022 | § A1-4 Abs. 1, c., 16 | eingefügt | A 2021, 2297 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -871,6 +873,7 @@ A 1998, 1335, 1371
 | § A1-2 Abs. 1, a., 1a. | 25.08.2020 | 01.01.2021 | geändert | A 2020, 1808 |
 | § A1-3 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-4 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
+| § A1-4 Abs. 1, c., 16 | 14.12.2021 | 01.01.2022 | eingefügt | A 2021, 2297 |
 | § A1-5 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-5 Abs. 1, d., 5. | 08.09.2020 | 01.01.2021 | geändert | A 2020, 1837 |
 | § A1-6 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
