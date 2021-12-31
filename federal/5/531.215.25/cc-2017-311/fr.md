@@ -4,8 +4,8 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/311"
 title: "Ordonnance du 10 mai 2017 sur le stockage obligatoire d'engrais"
 lang: "fr"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20170601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-311-20170601-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-311-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le stockage obligatoire d’engrais
 
-du 10 mai 2017 (Etat le 1<sup>er</sup> juin 2017)
+du 10 mai 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -65,7 +65,7 @@ Après avoir consulté les milieux économiques concernés, le Département féd
 
 ###### Art. 5 Coopération entre autorités
 
-L’Administration fédérale des douanes et l’Office fédéral de l’agriculture informent l’OFAE, sous une forme adaptée, de la première mise sur le marché d’engrais mentionnés en annexe.
+L’Office fédéral de la douane et de la sécurité des frontières[^2] et l’Office fédéral de l’agriculture informent l’OFAE, sous une forme adaptée, de la première mise sur le marché d’engrais mentionnés en annexe.
 
 ###### Art. 6 Contrôle
 
@@ -89,7 +89,7 @@ Dans les cas litigieux, l’OFAE établit par voie de décision, en s’appuyant
 
 ###### Art. 9 Abrogation d’un autre acte
 
-L’ordonnance du 4 avril 2007 sur le stockage obligatoire d’engrais est abrogée[^2].
+L’ordonnance du 4 avril 2007 sur le stockage obligatoire d’engrais est abrogée[^3].
 
 ###### Art. 10 Entrée en vigueur
 
@@ -103,7 +103,7 @@ Annexe
 
 ## 1 Types d’engrais soumis au stockage obligatoire
 
-| Numéro du tarif douanier<sup>[^3]</sup> | Désignation de la marchandise |
+| Numéro du tarif douanier<sup>[^4]</sup> | Désignation de la marchandise |
 |---|---|
 | ex 2814.1000/2000 | ammoniac liquéfié ou en solution, utilisé comme engrais |
 | ex 2827.1000 | chlorure d’ammonium utilisé comme engrais |
@@ -119,5 +119,6 @@ Annexe
 | types d’engrais énumérés au ch. 1 qui contiennent la quantité suivante d’azote pur (N pur) | 30 tonnes |
 
 [^1]: RS 531
-[^2]: [RO 2007 2257]
-[^3]: RS 632.10, annexe
+[^2]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^3]: [RO 2007 2257]
+[^4]: RS 632.10, annexe

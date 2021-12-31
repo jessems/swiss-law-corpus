@@ -4,16 +4,16 @@ sr: "531.215.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/311"
 title: "Ordinanza del 10 maggio 2017 concernente la costituzione di scorte obbligatorie di concimi"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2017-311-20170601-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/311/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-311-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
 531.215.25
 
-Ordinanza<br>concernente la costituzione di scorte obbligatorie di concimi
+Ordinanza<br>concernente la costituzione di scorte<br>obbligatorie di concimi
 
-del 10 maggio 2017 (Stato 1° giugno 2017)
+del 10 maggio 2017 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -65,7 +65,7 @@ Dopo aver consultato le cerchie economiche interessate, il Dipartimento federale
 
 ###### Art. 5 Collaborazione tra le autorità
 
-L’Amministrazione federale delle dogane e l’Ufficio federale dell’agricoltura informano l’UFAE in maniera adeguata sulla prima immissione in commercio di concimi menzionati in allegato.
+L’Ufficio federale della dogana e della sicurezza dei confini[^2] e l’Ufficio federale dell’agricoltura informano l’UFAE in maniera adeguata sulla prima immissione in commercio di concimi menzionati in allegato.
 
 ###### Art. 6 Controlli
 
@@ -89,7 +89,7 @@ In caso di controversie l’UFAE stabilisce mediante decisione, fondandosi sulle
 
 ###### Art. 9 Abrogazione di un altro atto normativo
 
-L’ordinanza del 4 aprile 2007[^2] concernente la costituzione di scorte obbligatorie di concimi è abrogata.
+L’ordinanza del 4 aprile 2007[^3] concernente la costituzione di scorte obbligatorie di concimi è abrogata.
 
 ###### Art. 10 Entrata in vigore
 
@@ -103,7 +103,7 @@ Allegato
 
 ## 1 Tipi di concimi che sottostanno all’obbligo di costituire scorte
 
-| Voce di tariffa doganale<sup>[^3]</sup> | Designazione della merce |
+| Voce di tariffa doganale<sup>[^4]</sup> | Designazione della merce |
 |---|---|
 | ex 2814.1000/2000 | Ammoniaca liquefatta o in soluzione, per concimazione |
 | ex 2827.1000 | Cloruro di ammonio, per concimazione |
@@ -119,5 +119,6 @@ Allegato
 | Tipi di concimi secondo il numero 1 che contengono il seguente quantitativo di azoto puro (N puro) | 30 tonnellate |
 
 [^1]: RS 531
-[^2]: [RU 2007 2257]
-[^3]: RS 632.10, allegato
+[^2]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^3]: [RU 2007 2257]
+[^4]: RS 632.10, allegato
