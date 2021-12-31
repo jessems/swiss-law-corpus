@@ -4,8 +4,8 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/42"
 title: "Verordnung vom 19. Dezember 2008 über die eidgenössische Volkszählung (Volkszählungsverordnung)"
 lang: "de"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20090201/de/xml/fedlex-data-admin-ch-eli-cc-2009-42-20090201-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-42-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die eidgenössische Volkszählung
 
 (Volkszählungsverordnung)
 
-vom 19. Dezember 2008 (Stand am 1. Februar 2009)
+vom 19. Dezember 2008 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -148,11 +148,11 @@ Die Übersicht über die Grundgesamtheiten und Erhebungsmerkmale (Erhebungsprogr
 
 <sup>2</sup> Die harmonisierten Schlüsselmerkmale sind diejenigen Merkmale, die in allen Erhebungen erhoben werden. Sie dienen der einheitlichen Abgrenzung und Identifikation von Bevölkerungsgruppen.
 
-<sup>3</sup> Als Personenidentifikator wird die AHV-Versichertennummer verwendet. Er ermöglicht die eindeutige Identifikation einer Person in unterschiedlichen Datenbeständen.
+<sup>3</sup> Als Personenidentifikator wird die AHV-Nummer[^4] verwendet. Er ermöglicht die eindeutige Identifikation einer Person in unterschiedlichen Datenbeständen.
 
 <sup>4</sup>
 
-Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidentifikator nach Artikel 6 Buchstaben c und d RHG[^4] ermöglichen:
+Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidentifikator nach Artikel 6 Buchstaben c und d RHG[^5] ermöglichen:
 
 - a. die Identifikation der Gebäude, Wohnungen und Haushalte in der Schweiz;
 - b. die Zuordnung der Personen und der Haushalte zu den Gebäuden und Wohnungen.
@@ -165,13 +165,13 @@ Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidenti
 
 <sup>3</sup> Die Personen werden an ihrem Hauptwohnsitz befragt.
 
-<sup>4</sup> Gegenstand und Modalitäten der Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^5] geregelt.
+<sup>4</sup> Gegenstand und Modalitäten der Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^6] geregelt.
 
 ###### Art. 12 Thematische Erhebungen
 
 <sup>1</sup> Die thematischen Erhebungen werden mittels computergestützter Telefonbefragung durchgeführt. Diese kann ergänzt werden mit einer computergestützten persönlichen Befragung oder einer schriftlichen Befragung in Papierform oder elektronischer Form.
 
-<sup>2</sup> Gegenstand und Modalitäten jeder Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^6] geregelt.
+<sup>2</sup> Gegenstand und Modalitäten jeder Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^7] geregelt.
 
 ###### Art. 13 Omnibus-Erhebungen
 
@@ -181,7 +181,7 @@ Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidenti
 
 <sup>3</sup> Stellen aus Wissenschaft und Forschung können die Bearbeitung von Themen und Fragen in Zusammenarbeit mit dem BFS oder anderen Verwaltungseinheiten des Bundes beantragen, sofern sie die Kosten tragen.
 
-<sup>4</sup> Gegenstand und Modalitäten jeder Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^7] geregelt.
+<sup>4</sup> Gegenstand und Modalitäten jeder Erhebung werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^8] geregelt.
 
 ###### Art. 14 Kontrollerhebungen
 
@@ -191,9 +191,9 @@ Der eidgenössische Gebäudeidentifikator und der eidgenössische Wohnungsidenti
 
 ###### Art. 15 Auskunftspflicht
 
-<sup>1</sup> Die Auskunftspflicht bei den einzelnen Erhebungen wird im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^8] festgelegt.
+<sup>1</sup> Die Auskunftspflicht bei den einzelnen Erhebungen wird im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^9] festgelegt.
 
-<sup>2</sup> Von der Auskunftspflicht ausgenommen sind Personen, die im Sinne von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^9] mit Vorrechten, Immunitäten und Erleichterungen begünstigt sind und eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten besitzen.
+<sup>2</sup> Von der Auskunftspflicht ausgenommen sind Personen, die im Sinne von Artikel 2 Absatz 2 des Gaststaatgesetzes vom 22. Juni 2007[^10] mit Vorrechten, Immunitäten und Erleichterungen begünstigt sind und eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten besitzen.
 
 <sup>3</sup> Bei den Kontrollerhebungen besteht eine Auskunftspflicht. Werden die Kontrollerhebungen mit einer anderen statistischen Erhebung des BFS kombiniert, so gilt für die Auskunftspflicht das Recht dieser anderen Erhebung.
 
@@ -251,7 +251,7 @@ Das BFS veröffentlicht folgende Zahlen zur Wohnbevölkerung:
 
 ###### Art. 22 Aufstockung bei den thematischen Erhebungen
 
-<sup>1</sup> Die Aufstockung wird für jede thematische Erhebung im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^10] festgelegt.
+<sup>1</sup> Die Aufstockung wird für jede thematische Erhebung im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993[^11] festgelegt.
 
 <sup>2</sup> Die thematischen Erhebungen werden grundsätzlich im ganzen Kantonsgebiet gleichmässig aufgestockt. Ausnahmen werden im Anhang der Statistikerhebungsverordnung vom 30. Juni 1993 festgehalten.
 
@@ -273,7 +273,7 @@ Die Omnibus-Erhebung kann nicht aufgestockt werden.
 
 <sup>1</sup> Wer mit Aufgaben der statistischen Erhebungen betraut ist, untersteht dem Amtsgeheimnis und ist verpflichtet, alle während der Erhebung erworbenen Informationen und die in den Erhebungsdokumenten und Datenträgern enthaltenen Angaben über einzelne Personen gegenüber Dritten geheim zu halten.
 
-<sup>2</sup> Die Geheimhaltungspflicht nach Artikel 14 Absatz 2 des Bundesstatistikgesetzes vom 9. Oktober 1992[^11] gilt auch gegenüber anderen Behörden.
+<sup>2</sup> Die Geheimhaltungspflicht nach Artikel 14 Absatz 2 des Bundesstatistikgesetzes vom 9. Oktober 1992[^12] gilt auch gegenüber anderen Behörden.
 
 <sup>3</sup> Die Verletzung der Geheimhaltungspflicht ist auch nach Beendigung des Dienst- oder Auftragsverhältnisses strafbar.
 
@@ -293,7 +293,7 @@ Die Omnibus-Erhebung kann nicht aufgestockt werden.
 
 <sup>5</sup> Der Personenidentifikator wird pseudonymisiert.
 
-<sup>6</sup> Artikel 16 Absatz 3 RHG[^12] bleibt vorbehalten.
+<sup>6</sup> Artikel 16 Absatz 3 RHG[^13] bleibt vorbehalten.
 
 ###### Art. 27 Vernichtung der Erhebungsdokumente und Datenträger
 
@@ -303,7 +303,7 @@ Das Erhebungsorgan vernichtet die Erhebungsdokumente und Datenträger, sobald Er
 
 ###### Art. 28 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. Januar 1999[^13] über die eidgenössische Volkszählung 2000 wird aufgehoben.
+Die Verordnung vom 13. Januar 1999[^14] über die eidgenössische Volkszählung 2000 wird aufgehoben.
 
 ###### Art. 29 Änderung bisherigen Rechts
 
@@ -321,7 +321,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>1</sup> Sind die Einwohnerregister bis am 31. Dezember 2010 nicht in der Lage, allen Personen ihres Gebiets den eidgenössischen Wohnungsidentifikator zuzuweisen, so nehmen sie die Haushaltsbildung mittels Vergabe einer Haushaltsnummer vor.
 
-<sup>2</sup> Die Vergabe der Haushaltsnummer richtet sich nach dem amtlichen Katalog der Merkmale nach Artikel 4 Absatz 4 RHG[^14].
+<sup>2</sup> Die Vergabe der Haushaltsnummer richtet sich nach dem amtlichen Katalog der Merkmale nach Artikel 4 Absatz 4 RHG[^15].
 
 <sup>3</sup> Die Haushaltsnummer ist dem BFS ab dem 31. Dezember 2010 quartalsweise mit den übrigen Daten zu liefern, bis das Einwohnerregister den eidgenössischen Wohnungsidentifikator allen Personen seines Gebiets zugewiesen hat.
 
@@ -337,20 +337,21 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^15]
+…[^16]
 
 [^1]: SR 431.112
 [^2]: SR 431.02
 [^3]: SR 431.021
-[^4]: SR 431.02
-[^5]: SR 431.012.1
+[^4]: Ausdruck gemäss Anhang Ziff. II 15 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^5]: SR 431.02
 [^6]: SR 431.012.1
 [^7]: SR 431.012.1
 [^8]: SR 431.012.1
-[^9]: SR 192.12
-[^10]: SR 431.012.1
-[^11]: SR 431.01
-[^12]: SR 431.02
-[^13]: [AS 1999 921, 2003 3687 Anhang Ziff. II 3, 2006 1945 Anhang 3 Ziff. 9]
-[^14]: SR 431.02.Der amtliche Katalog der Merkmale ist publiziert unter www.bfs.admin.ch/bfs/portal/de/index/news/00/00/publikationen.html auf der Internetseite des Bundesamtes für Statistik oder kann beim BFS, Espace de l’Europe 10, 2010 Neuenburg bestellt werden.
-[^15]: Die Änderungen können unter AS 2009 241 konsultiert werden.
+[^9]: SR 431.012.1
+[^10]: SR 192.12
+[^11]: SR 431.012.1
+[^12]: SR 431.01
+[^13]: SR 431.02
+[^14]: [AS 1999 921; 2003 3687 Anhang Ziff. II 3; 2006 1945 Anhang 3 Ziff. 9]
+[^15]: SR 431.02.Der amtliche Katalog der Merkmale ist publiziert unter: www.bfs.admin.ch/bfs/portal/de/index/news/00/00/publikationen.html auf der Internetseite des Bundesamtes für Statistik oder kann beim BFS, Espace de l’Europe 10, 2010 Neuenburg bestellt werden.
+[^16]: Die Änderungen können unter AS 2009 241 konsultiert werden.

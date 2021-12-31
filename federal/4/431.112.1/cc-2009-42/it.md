@@ -4,8 +4,8 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/42"
 title: "Ordinanza del 19 dicembre 2008 sul censimento federale della popolazione (Ordinanza sul censimento)"
 lang: "it"
-version: "2009-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20090201/it/xml/fedlex-data-admin-ch-eli-cc-2009-42-20090201-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/42/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-42-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sul censimento federale della popolazione
 
 (Ordinanza sul censimento)
 
-del 19 dicembre 2008 (Stato 1° febbraio 2009)
+del 19 dicembre 2008 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -151,11 +151,11 @@ Il quadro degli universi di base e delle caratteristiche da rilevare (programma 
 
 <sup>2</sup> Le caratteristiche chiave armonizzate sono le caratteristiche rilevate in tutte le rilevazioni. Esse servono a delimitare e identificare gruppi di popolazione in modo unitario.
 
-<sup>3</sup> Quale identificatore personale è utilizzato il numero di assicurato AVS. Esso permette di identificare inequivocabilmente le persone in raccolte di dati differenti.
+<sup>3</sup> Quale identificatore personale è utilizzato il numero AVS[^4]. Esso permette di identificare inequivocabilmente le persone in raccolte di dati differenti.
 
 <sup>4</sup>
 
-L’identificatore federale dell’edificio e l’identificatore federale dell’abitazione di cui all’articolo 6 lettere c e d LArRa[^4] consentono di:
+L’identificatore federale dell’edificio e l’identificatore federale dell’abitazione di cui all’articolo 6 lettere c e d LArRa[^5] consentono di:
 
 - a. identificare gli edifici, le abitazioni e le economie domestiche in Svizzera;
 - b. attribuire le persone e le economie domestiche agli edifici e alle abitazioni che esse occupano.
@@ -168,13 +168,13 @@ L’identificatore federale dell’edificio e l’identificatore federale dell�
 
 <sup>3</sup> Le persone sono interrogate al loro domicilio principale.
 
-<sup>4</sup> L’oggetto e le modalità di esecuzione della rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^5] sulle rilevazioni statistiche.
+<sup>4</sup> L’oggetto e le modalità di esecuzione della rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche.
 
 ###### Art. 12 Rilevazioni tematiche
 
 <sup>1</sup> Le rilevazioni tematiche sono realizzate mediante intervista telefonica assistita da computer. Essa può essere completata con un’intervista personale assistita da computer oppure con un’indagine scritta in forma cartacea o elettronica.
 
-<sup>2</sup> L’oggetto e le modalità di esecuzione di ciascuna rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche.
+<sup>2</sup> L’oggetto e le modalità di esecuzione di ciascuna rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^7] sulle rilevazioni statistiche.
 
 ###### Art. 13 Rilevazioni omnibus
 
@@ -184,7 +184,7 @@ L’identificatore federale dell’edificio e l’identificatore federale dell�
 
 <sup>3</sup> Istituti scientifici e di ricerca possono definire temi o domande supplementari in collaborazione con l’UST o altre unità amministrative della Confederazione, a condizione di assumersi i relativi costi.
 
-<sup>4</sup> L’oggetto e le modalità di esecuzione di ogni rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^7] sulle rilevazioni statistiche.
+<sup>4</sup> L’oggetto e le modalità di esecuzione di ogni rilevazione sono disciplinati nell’allegato dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche.
 
 ###### Art. 14 Rilevazioni di controllo
 
@@ -194,9 +194,9 @@ L’identificatore federale dell’edificio e l’identificatore federale dell�
 
 ###### Art. 15 Obbligo d’informare
 
-<sup>1</sup> L’obbligo d’informare nelle singole rilevazioni è stabilito nell’allegato dell’ordinanza del 30 giugno 1993[^8] sulle rilevazioni statistiche.
+<sup>1</sup> L’obbligo d’informare nelle singole rilevazioni è stabilito nell’allegato dell’ordinanza del 30 giugno 1993[^9] sulle rilevazioni statistiche.
 
-<sup>2</sup> Sono esonerate dall’obbligo d’informare le persone in possesso di una carta di legittimazione del Dipartimento federale degli affari esteri a cui sono accordati privilegi, immunità e facilitazioni ai sensi dell’articolo 2 capoverso 2 della legge del 22 giugno 2007[^9] sullo Stato ospite.
+<sup>2</sup> Sono esonerate dall’obbligo d’informare le persone in possesso di una carta di legittimazione del Dipartimento federale degli affari esteri a cui sono accordati privilegi, immunità e facilitazioni ai sensi dell’articolo 2 capoverso 2 della legge del 22 giugno 2007[^10] sullo Stato ospite.
 
 <sup>3</sup> Nelle rilevazioni di controllo vige l’obbligo d’informare. Se le rilevazioni di controllo sono combinate con un’altra rilevazione statistica dell’UST, sono applicate le disposizioni relative all’obbligo d’informare di quest’altra rilevazione.
 
@@ -254,7 +254,7 @@ L’UST pubblica le seguenti cifre sulla popolazione residente:
 
 ###### Art. 22 Ampliamento delle rilevazioni tematiche
 
-<sup>1</sup> L’ampliamento è disciplinato nell’allegato dell’ordinanza del 30 giugno 1993[^10] sulle rilevazioni statistiche per ciascuna rilevazione tematica.
+<sup>1</sup> L’ampliamento è disciplinato nell’allegato dell’ordinanza del 30 giugno 1993[^11] sulle rilevazioni statistiche per ciascuna rilevazione tematica.
 
 <sup>2</sup> Per principio, le rilevazioni tematiche sono ampliate in modo uniforme sull’intero territorio cantonale. Le deroghe sono stabilite nell’allegato dell’ordinanza 30 giugno 1993 sulle rilevazioni statistiche.
 
@@ -276,7 +276,7 @@ La rilevazione omnibus non può essere ampliata.
 
 <sup>1</sup> Le persone incaricate di compiti nell’ambito delle rilevazioni statistiche sottostanno al segreto d’ufficio e devono mantenere il segreto nei confronti di terzi su tutte le informazioni ottenute durante la rilevazione e sui dati contenuti nei documenti di rilevazione e nei supporti di dati concernenti singole persone.
 
-<sup>2</sup> L’obbligo di mantenere il segreto ai sensi dell’articolo 14 capoverso 2 della legge del 9 ottobre 1992[^11] sulla statistica federale vale anche nei confronti di altre autorità.
+<sup>2</sup> L’obbligo di mantenere il segreto ai sensi dell’articolo 14 capoverso 2 della legge del 9 ottobre 1992[^12] sulla statistica federale vale anche nei confronti di altre autorità.
 
 <sup>3</sup> La violazione dell’obbligo di mantenere il segreto è punibile anche dopo la conclusione del rapporto di servizio o del rapporto di mandato.
 
@@ -296,7 +296,7 @@ La rilevazione omnibus non può essere ampliata.
 
 <sup>5</sup> L’identificatore personale è pseudonimizzato.
 
-<sup>6</sup> È fatto salvo l’articolo 16 capoverso 3 LArRa[^12].
+<sup>6</sup> È fatto salvo l’articolo 16 capoverso 3 LArRa[^13].
 
 ###### Art. 27 Distruzione dei documenti di rilevazione e dei supporti di dati
 
@@ -306,7 +306,7 @@ L’organo di rilevazione distrugge i documenti di rilevazione e i supporti di d
 
 ###### Art. 28 Diritto previgente: abrogazione
 
-L’ordinanza del 13 gennaio 1999[^13] sul censimento federale della popolazione del 2000 è abrogata.
+L’ordinanza del 13 gennaio 1999[^14] sul censimento federale della popolazione del 2000 è abrogata.
 
 ###### Art. 29 Modifica del diritto vigente
 
@@ -324,7 +324,7 @@ Il diritto vigente è modificato conformemente all’allegato.
 
 <sup>1</sup> Se i registri degli abitanti non sono in grado di attribuire l’identificatore federale dell’abitazione a tutte le persone del loro territorio entro il 31 dicembre 2010, procedono alla formazione delle economie domestiche mediante l’attribuzione di un numero dell’economia domestica.
 
-<sup>2</sup> L’attribuzione del numero dell’economia domestica è disciplinata dal Catalogo ufficiale delle caratteristiche di cui all’articolo 4 capoverso 4 LArRa[^14].
+<sup>2</sup> L’attribuzione del numero dell’economia domestica è disciplinata dal Catalogo ufficiale delle caratteristiche di cui all’articolo 4 capoverso 4 LArRa[^15].
 
 <sup>3</sup> Il numero dell’economia domestica va inviato all’UST trimestralmente assieme agli altri dati a partire dal 31 dicembre 2010, fino a quando il registro degli abitanti non ha attribuito l’identificatore federale dell’abitazione a tutte le persone del proprio territorio.
 
@@ -340,20 +340,21 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^15]
+…[^16]
 
 [^1]: RS 431.112
 [^2]: RS 431.02
 [^3]: RS 431.021
-[^4]: RS 431.02
-[^5]: RS 431.012.1
+[^4]: Nuova espr. giusta l’all. n. II 15 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^5]: RS 431.02
 [^6]: RS 431.012.1
 [^7]: RS 431.012.1
 [^8]: RS 431.012.1
-[^9]: RS 192.12
-[^10]: RS 431.012.1
-[^11]: RS 431.01
-[^12]: RS 431.02
-[^13]: [RU 1999 921, 2003 3687 all. n. II 3, 2006 1945 all. n. 3 n. 9]
-[^14]: RS 431.02.Il Catalogo ufficiale delle caratteristiche può essere consultato sul sito Internet dell’UST: http://www.bfs.admin.ch/bfs/portal/it/index/news/00/00/publikationen.html, oppure richiesto presso l’Ufficio federale di statistica, Espace de l’Europe 10, 2010 Neuchâtel.
-[^15]: Le mod. possono essere consultate alla RU 2009 241.
+[^9]: RS 431.012.1
+[^10]: RS 192.12
+[^11]: RS 431.012.1
+[^12]: RS 431.01
+[^13]: RS 431.02
+[^14]: [RU 1999 921, 2003 3687 all. n. II 3, 2006 1945 all. n. 3 n. 9]
+[^15]: RS 431.02.Il Catalogo ufficiale delle caratteristiche può essere consultato sul sito Internet dell’UST: www.bfs.admin.ch/bfs/portal/it/index/news/00/00/publikationen.html, oppure richiesto presso l’Ufficio federale di statistica, Espace de l’Europe 10, 2010 Neuchâtel.
+[^16]: Le mod. possono essere consultate alla RU 2009 241.
