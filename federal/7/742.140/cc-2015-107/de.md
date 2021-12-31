@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/107"
 title: "Bundesgesetz vom 21. Juni 2013 über den Fonds zur Finanzierung der Eisenbahninfrastruktur (Bahninfrastrukturfondsgesetz, BIFG)"
 short: "BIFG"
 lang: "de"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20200926/de/xml/fedlex-data-admin-ch-eli-cc-2015-107-20200926-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/107/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-107-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
 742.140
 
-Bundesgesetz<br>über den Fonds zur Finanzierung<br>der Eisenbahninfrastruktur**[^1]**
+Bundesgesetz<br>über den Fonds zur Finanzierung der Eisenbahninfrastruktur[^1]
 
 (Bahninfrastrukturfondsgesetz, BIFG)
 
-vom 21. Juni 2013 (Stand am 26. September 2020)
+vom 21. Juni 2013 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -59,7 +59,7 @@ Die Erfolgsrechnung weist mindestens aus:
 
 <sup>1</sup> Der Bundesrat legt fest, in welcher Höhe die verschiedenen vorgesehenen Finanzmittel dem Bahninfrastrukturfonds zugewiesen werden.
 
-<sup>2</sup> Die Beträge nach den Artikeln 87*a* Absatz 2 Buchstabe d und 196 Ziffer 3 Absatz 2 der Bundesverfassung basieren auf dem Preisstand von 2014. Sie werden an die Entwicklung des realen Brutto-Inlandproduktes angepasst und folgen dem Bahnbau-Teuerungsindex. Das Eidgenössische Finanzdepartement regelt im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation die Einzelheiten.
+<sup>2</sup> Die Beträge nach den Artikeln 87*a* Absatz 2 Buchstabe d und 196 Ziffer 3 Absatz 2 der Bundesverfassung basieren auf dem Preisstand von 2014. Sie werden jährlich an die Entwicklung des realen Bruttoinlandprodukts angepasst und folgen dem Landesindex der Konsumentenpreise.[^10] Das Eidgenössische Finanzdepartement regelt im Einvernehmen mit dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation die Einzelheiten.
 
 ###### Art. 4 Entnahmen
 
@@ -69,9 +69,9 @@ Die Bundesversammlung legt gleichzeitig mit dem Bundesbeschluss über den Vorans
 
 - a. Betrieb und Substanzerhalt;
 - b. Ausbau;
-- c.[^10] Forschung;
-- d.[^11] Abgeltungen für die Trassenvergabestelle;
-- e.[^12] Vergütung für die Systemaufgaben nach Artikel 37 EBG[^13].
+- c.[^11] Forschung;
+- d.[^12] Abgeltungen für die Trassenvergabestelle;
+- e.[^13] Vergütung für die Systemaufgaben nach Artikel 37 EBG[^14].
 
 <sup>2</sup> Die Mittel haben vorrangig den Bedarf für den Betrieb und den Substanzerhalt sicherzustellen.
 
@@ -83,15 +83,15 @@ Die Bundesversammlung legt gleichzeitig mit dem Bundesbeschluss über den Vorans
 
 <sup>2</sup> Der Bundesrat berichtet der Bundesversammlung zusammen mit der Botschaft zur Bewilligung des Zahlungsrahmens über den Anlagezustand sowie über die Auslastung der Infrastruktur.
 
-###### Art. 6[^14] Verpflichtungskredite
+###### Art. 6[^15] Verpflichtungskredite
 
-Die Verpflichtungskredite für Ausbauschritte richten sich nach Artikel 58 EBG[^15].
+Die Verpflichtungskredite für Ausbauschritte richten sich nach Artikel 58 EBG[^16].
 
 ###### Art. 7 Verschuldung, Reserve undVerzinsung
 
 <sup>1</sup> Der Bahninfrastrukturfonds darf sich nicht über die Bevorschussung hinaus verschulden.
 
-<sup>2</sup> Er bildet ab dem 1. Januar 2020 eine angemessene Reserve.[^16] Diese Bestimmung ist für die Jahre 2020 und 2021 nicht anwendbar.[^17]
+<sup>2</sup> Er bildet ab dem 1. Januar 2020 eine angemessene Reserve.[^17] …[^18]
 
 <sup>3</sup> Guthaben werden nicht verzinst.
 
@@ -103,27 +103,31 @@ Die Verpflichtungskredite für Ausbauschritte richten sich nach Artikel 58 EBG[^
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
-Die Verordnung der Bundesversammlung vom 9. Oktober 1998[^18] über das Reglement des Fonds für die Eisenbahngrossprojekte wird aufgehoben.
+Die Verordnung der Bundesversammlung vom 9. Oktober 1998[^19] über das Reglement des Fonds für die Eisenbahngrossprojekte wird aufgehoben.
 
-###### Art. 10 Auflösung des Fonds für die Eisenbahngrossprojekte
+###### Art. 10 Übernahme von Aktiven und Passiven des Fonds für die Eisenbahngrossprojekte sowie von Darlehen[^20]
 
-<sup>1</sup> Der Bahninfrastrukturfonds übernimmt mit dem Inkrafttreten des Bundesbeschlusses vom 20. Juni 2013[^19] über die Finanzierung und den Ausbau der Eisenbahninfrastruktur alle Aktiven und Passiven des Fonds für die Eisenbahngrossprojekte.
+<sup>1</sup> Der Bahninfrastrukturfonds übernimmt mit dem Inkrafttreten des Bundesbeschlusses vom 20. Juni 2013[^21] über die Finanzierung und den Ausbau der Eisenbahninfrastruktur alle Aktiven und Passiven des Fonds für die Eisenbahngrossprojekte.
 
 <sup>2</sup> Gleichzeitig übernimmt er die Darlehen, die zulasten des ordentlichen Bundeshaushalts für Investitionen in die Eisenbahninfrastruktur gewährt worden sind.
 
+<sup>3</sup> Er übernimmt die den abgeltungsberechtigten Unternehmen für Investitionen in die Eisenbahninfrastruktur gewährten Darlehen, wenn die entsprechende Projektabrechnung vorliegt.[^22]
+
+<sup>4</sup> Die im Bahninfrastrukturfonds geführten bedingt rückzahlbaren Darlehen können durch Beschluss des Bundesrates in die Bundesrechnung übernommen werden.[^23]
+
 ###### Art. 11 Tilgung der Bevorschussung
 
-<sup>1</sup> Spätestens ab dem 1. Januar 2019 werden im Budget und in der Finanzplanung des Bahninfrastrukturfonds bis zur vollständigen Tilgung der Bevorschussung für deren Verzinsung und Rückzahlung mindestens 50 Prozent der Einlagen nach Artikel 87*a* Absatz 2 Buchstabe a sowie die Einlagen nach Artikel 196 Ziffer 3 Absatz 2 der Bundesverfassung verwendet. Diese Bestimmung ist für das Jahr 2020 nicht anwendbar.[^20]
+<sup>1</sup> Spätestens ab dem 1. Januar 2019 werden im Budget und in der Finanzplanung des Bahninfrastrukturfonds bis zur vollständigen Tilgung der Bevorschussung für deren Verzinsung und Rückzahlung mindestens 50 Prozent der Einlagen nach Artikel 87*a* Absatz 2 Buchstabe a sowie die Einlagen nach Artikel 196 Ziffer 3 Absatz 2 der Bundesverfassung verwendet. …[^24]
 
 <sup>2</sup> Auf der Bevorschussung werden marktkonforme Zinsen erhoben. Die Eidgenössische Finanzverwaltung legt die Einzelheiten fest.
 
-###### Art. 12[^21] Übergangsbestimmung zur Änderung vom 17. März 2017
+###### Art. 12[^25] Übergangsbestimmung zur Änderung vom 17. März 2017
 
 <sup>1</sup> In Abweichung von Artikel 7 Absatz 1 können dem Bahninfrastrukturfonds bis Ende 2020 Vorschüsse zulasten der Bilanz des Bundes im Gesamtbetrag von höchstens 150 Millionen Franken gewährt werden.
 
 <sup>2</sup> Auf den gewährten Vorschüssen werden marktkonforme Zinsen erhoben. Die Eidgenössische Finanzverwaltung regelt die Einzelheiten.
 
-Datum des Inkrafttretens: 1. Januar 2016[^22]
+Datum des Inkrafttretens: 1. Januar 2016[^26]
 
 [^1]: Anhang zum BG vom 21. Juni 2013 über die Finanzierung und den Ausbau der Eisenbahninfrastruktur (AS 2015 651).
 [^2]: SR 101
@@ -134,16 +138,20 @@ Datum des Inkrafttretens: 1. Januar 2016[^22]
 [^7]: SR 742.101
 [^8]: Eingefügt durch Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
 [^9]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^10]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^11]: Eingefügt durch Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^10]: Fassung des zweiten Satzes gemäss Ziff. I 7 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^11]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
 [^12]: Eingefügt durch Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^13]: SR 742.101
-[^14]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^15]: SR 742.101
-[^16]: Fassung gemäss Ziff. I 7 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^17]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
-[^18]: [AS 1999 775, 2005 2517, 2009 1169, 2010 5017]
-[^19]: AS 2015 645
-[^20]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid-19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
-[^21]: Eingefügt durch Ziff. I 7 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^22]: BRB vom 2. Juni 2014 (BBl 2014 4113)
+[^13]: Eingefügt durch Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^14]: SR 742.101
+[^15]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^16]: SR 742.101
+[^17]: Fassung gemäss Ziff. I 7 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^18]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid‑19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
+[^19]: [AS 1999 775; 2005 2517; 2009 1169; 2010 5017]
+[^20]: Fassung gemäss Ziff. I 7 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^21]: AS 2015 645
+[^22]: Eingefügt durch Ziff. I 7 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^23]: Eingefügt durch Ziff. I 7 des BG vom 19. März 2021 über administrative Erleichterungen und eine Entlastung des Bundeshaushalts, in Kraft seit 1. Jan. 2022 (AS 2021 654; BBl 2020 6985).
+[^24]: Zweiter Satz eingefügt durch Ziff. I 2 des BG vom 25. Sept. 2020 über die Unterstützung des öffentlichen Verkehrs in der Covid‑19-Krise, in Kraft vom 26. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 3825; BBl 2020 6713).
+[^25]: Eingefügt durch Ziff. I 7 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
+[^26]: BRB vom 2. Juni 2014 (BBl 2014 4113).
