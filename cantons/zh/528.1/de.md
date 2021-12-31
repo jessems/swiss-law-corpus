@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185647/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211918/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Ereignis mit tatsächlicher oder vermeintlicher Freisetzung von
 radioaktiven Stoffen oder radioaktiver Strahlung, dessen Auswirkungen durch die direkt Betroffenen nicht bewältigt werden können;
 a.
 
-1. 4. 20 - 108
+1. 1. 22 - 115
 
 1
 
@@ -83,7 +83,7 @@ zum Schutz der
 Bevölkerung in
 den Gemeinden
 
-§ 3.20 Die Gemeinden treffen im Sinne von § 3 Abs. 2 des Polizeiorganisationsgesetzes vom 29. November 20042 Massnahmen zum Schutz
+§ 3.20 1 Die Gemeinden treffen im Sinne von § 3 Abs. 2 des Polizeiorganisationsgesetzes vom 29. November 20042 Massnahmen zum Schutz
 der Bevölkerung bei A-, B- und C-Ereignissen. Dazu gehört insbesondere die Planung der Aufnahme, des Schutzes und der Betreuung von
 Personen aus betroffenen oder gefährdeten Gebieten.
 
@@ -138,7 +138,7 @@ Schutzmaterial zur Verfügung.
 Abs. 3 beim AMZ beantragen. Das AMZ stellt die Materialverteilung
 sicher.
 
-1. 4. 20 - 108
+1. 1. 22 - 115
 
 3
 
@@ -238,7 +238,7 @@ ternehmen sowie öffentlichrechtlichen Körperschaften und Anstalten über die B
 Vereinbarungen über die künftige Beanspruchung von ABC-Schutz- spruchung
 ABC-Schutzleistungen abschliessen.
 leistungen
-1. 4. 20 - 108
+1. 1. 22 - 115
 
 5
 
@@ -339,7 +339,7 @@ sicher,
 e. entnehmen Proben und transportieren diese zum Labor.
 a.
 
-1. 4. 20 - 108
+1. 1. 22 - 115
 
 7
 
@@ -438,7 +438,7 @@ c. den Chemiefachberatenden und dem Gewässerschutzpikett des
 AWEL sowie den Gewässerschutzfachstellen in den Städten Zürich und Winterthur,
 d. weiteren nach Bedarf beigezogenen Stellen.
 
-1. 4. 20 - 108
+1. 1. 22 - 115
 
 9
 
@@ -486,8 +486,7 @@ Bei schwerwiegenden Schadenereignissen obliegt die Entscheidungsbefugnis für Sa
 
 Chemiefachberatende
 
-§ 37. 1 Der Wissenschaftliche Dienst der Stadtpolizei Zürich stellt
-einen Bereitschaftsdienst mit Chemiefachberatenden sicher (Primärpikett).
+§ 37. 1 Das Forensische Institut Zürich stellt einen Bereitschaftsdienst mit Chemiefachberatenden sicher (Primärpikett).23
 2 Die GVZ stellt einen ergänzenden Bereitschaftsdienst mit Chemiefachberatenden sicher (Sekundärpikett), der zum Einsatz kommt,
 wenn das Primärpikett nicht ausreicht.
 3 Die Chemiefachberatenden beraten die weiteren Einsatzkräfte
@@ -518,8 +517,8 @@ stoffen
 Landschaft und Natur stellen in den ihnen gemäss §§ 3 und 4 der Verordnung zum eidgenössischen Lebensmittelgesetz vom 28. Juni 19955
 zugewiesenen Bereichen die Messung und Beurteilung von schadstoffbelasteten Lebens- und Futtermitteln und von schadstoffbelastetem
 Trinkwasser sicher und ordnen die notwendigen Massnahmen an.
-3 Der Wissenschaftliche Dienst der Stadtpolizei Zürich stellt die
-Untersuchung anderer Schadstoffe sicher.
+3 Das Forensische Institut Zürich stellt die Untersuchung anderer
+Schadstoffe sicher.23
 § 40. 1 Die Gemeinden rüsten ihre Feuerwehr für Sofortmassnah- Aufgaben
 men bei C-Ereignissen bis zum Eintreffen der Stützpunktfeuerwehr der Gemeinden
 aus. Die GVZ und das AWEL bestimmen Art und Umfang der Ausrüstung.
@@ -535,7 +534,7 @@ Stützpunkt- und Ortsfeuerwehr) und sorgen für die dauernde Aktualität und Ric
 Einsatzkräfte bei der Einsatzvorbereitung und im Einsatz mit den
 personellen und materiellen Mitteln des Betriebes.
 
-1. 4. 20 - 108
+1. 1. 22 - 115
 
 11
 
@@ -574,6 +573,8 @@ seit 1. Januar 2018.
 Kraft seit 1. April 2020.
 22 Aufgehoben durch RRB vom 29. Januar 2020 (OS 75, 173; ABl 2020-02-07).
 In Kraft seit 1. April 2020.
+23 Fassung gemäss RRB vom 7. Juli 2021 (OS 76, 393; ABl 2021-07-16). In Kraft
+seit 1. Januar 2022.
 2
 
 12
