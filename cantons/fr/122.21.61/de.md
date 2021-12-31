@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.21.61"
 title: "Beschluss über die Stellung und die Aufgaben des Amtes für Drucksachen und Material"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.21.61/versions/5006/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.21.61/versions/7026/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5889"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Stellung und die Aufgaben des Amtes für Drucksachen und Material
 
-vom 18.11.1985 (Fassung in Kraft getreten am 01.01.2012)
+vom 18.11.1985 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Die staatlichen Anstalten und Dienste sowie die kantonalen Schulen sind gehalten, die Dienste des Amtes in Anspruch zu nehmen.
 
-<sup>2</sup> Die Universität, die Kantonale Gebäudeversicherung, die Anstalten von Bellechasse, das Landwirtschaftliche Institut des Kantons Freiburg, das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit und die Kantonale Sozialversicherungsanstalt sind frei in der Wahl des Materials, der Maschinen, der Geräte und der Arbeiten nach Artikel 2 Bst. a und b. Die Anforderungen der Verordnung über das Corporate Design des Staates Freiburg bleiben vorbehalten.
+<sup>2</sup> Die Universität, die Kantonale Gebäudeversicherung, die Anstalten von Bellechasse, Grangeneuve, das freiburger spital, das Freiburger Netz für die Pflege im Bereich psychische Gesundheit und die Kantonale Sozialversicherungsanstalt sind frei in der Wahl des Materials, der Maschinen, der Geräte und der Arbeiten nach Artikel 2 Bst. a und b. Die Anforderungen der Verordnung über das Corporate Design des Staates Freiburg bleiben vorbehalten.
 
 <sup>3</sup> Die Bestellungen erfolgen durch das Amt, das diese Kompetenz allenfalls an die Anstalten und Schulen delegieren kann.
 
@@ -86,6 +86,7 @@ BL/AGS 1985 f 411 / d 420
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
 | 03.12.2002 | Art. 3 | geändert | 01.01.2003 | 2002_132 |
 | 06.12.2011 | Art. 3 | geändert | 01.01.2012 | 2011_140 |
+| 14.12.2021 | Art. 3 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -99,4 +100,5 @@ BL/AGS 1985 f 411 / d 420
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | geändert | 06.12.2011 | 01.01.2012 | 2011_140 |
+| Art. 3 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
