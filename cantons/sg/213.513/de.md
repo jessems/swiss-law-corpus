@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2021"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192850/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Gesetzessammlung des Kantons St.Gallen
 213.513
 
 Regierungsbeschluss
-über die Lohnansätze für die Volksschul-Lehrpersonen
-im Jahr 2021
-vom 8. Dezember 2020 (Stand 1. Januar 2021)
+über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr
+2022
+vom 7. Dezember 2021 (Stand 1. Januar 2022)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,16 +26,16 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2021 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2022 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-In Vollzug ab 1. Januar 2021.
+In Vollzug ab 1. Januar 2022.
 
-nGS 2020-101
+nGS 2021-093
 
 213.513
 
@@ -47,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-101
+2021-093
 
 Erlassdatum Vollzugsbeginn
-08.12.2020
-01.01.2021
+07.12.2021
+01.01.2022
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-08.12.2020
-01.01.2021
+07.12.2021
+01.01.2022
 Erlass
 
 2
@@ -65,12 +65,12 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-101
+2021-093
 
 213.513
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2021
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2022
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -133,85 +133,91 @@ Kindergarten oder Regelklasse)
 (*mit Lehrdiplom für
 Kindergarten oder Regelklasse)
 
-72’499.001
-76’007.601
-79’516.00
-79’516.00
-82’788.95
-86’063.25
-89’337.75
-92’612.10
-95’886.45
-95’886.45
-95’886.45
-95’886.45
-98’926.70
-101’967.05
-105’007.45
-108’047.70
-111’087.95
-111’087.95
-111’087.95
-111’087.95
-111’087.95
-112’257.00
-113’543.05
-114’712.00
-115’882.45
-117’168.55
-118’337.60
+Fr.
 
-80’685.00
-83’608.30
-86’531.60
-86’531.60
-91’209.05
-95’886.45
-100’564.05
-105’241.55
-109’919.00
-109’919.00
-109’919.00
-109’919.00
-112’842.25
-115’765.45
-118’688.70
-121’612.10
-124’535.35
-124’535.35
-124’535.35
-124’535.35
-124’535.35
-125’704.25
-126’873.30
-128’043.75
-129’212.75
+Fr.
 
-92’028.35
-96’003.60
-99’978.85
-99’978.85
-104’071.00
-108’164.75
-112’257.00
-116’350.85
-116’350.85
-116’350.85
-116’350.85
-120’208.85
-124’066.95
-127’926.70
-131’784.85
-135’644.45
-135’644.45
-135’644.45
-135’644.45
-135’644.45
-135’644.45
-136’228.30
-136’813.50
-137’398.75
-137’982.55
+Fr.
+
+72'499.001
+76'007.601
+79'516.00
+79'516.00
+82'788.95
+86'063.25
+89'337.75
+92'612.10
+95'886.45
+95'886.45
+95'886.45
+95'886.45
+98'926.70
+101'967.05
+105'007.45
+108'047.70
+111'087.95
+111'087.95
+111'087.95
+111'087.95
+111'087.95
+112'257.00
+113'543.05
+114'712.00
+115'882.45
+117'168.55
+118'337.60
+
+80'685.00
+83'608.30
+86'531.60
+86'531.60
+91'209.05
+95'886.45
+100'564.05
+105'241.55
+109'919.00
+109'919.00
+109'919.00
+109'919.00
+112'842.25
+115'765.45
+118'688.70
+121'612.10
+124'535.35
+124'535.35
+124'535.35
+124'535.35
+124'535.35
+125'704.25
+126'873.30
+128'043.75
+129'212.75
+
+92'028.35
+96'003.60
+99'978.85
+99'978.85
+104'071.00
+108'164.75
+112'257.00
+116'350.85
+116'350.85
+116'350.85
+116'350.85
+120'208.85
+124'066.95
+127'926.70
+131'784.85
+135'644.45
+135'644.45
+135'644.45
+135'644.45
+135'644.45
+135'644.45
+136'228.30
+136'813.50
+137'398.75
+137'982.55
 
 1	Seit 1. August 2016 wird der Lohn für Junglehrpersonen (Kindergarten und Primarschule)
 
@@ -225,14 +231,14 @@ Klassenlehrerzulage Oberstufe / Kleinklassen
 
 Fr.
 
-1’962.10
-2’466.50
+1'962.10
+2'466.50
 Fr.
 
 Jährliche Kinder- und Ausbildungszulagen
 für in der Schweiz wohnhafte Kinder:
-– Kinderzulage2’760.00
-– Ausbildungszulage3’360.00
-Geburtszulage1’360.00
+– Kinderzulage2'760.00
+– Ausbildungszulage3'360.00
+Geburtszulage1'360.00
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2020.
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2021.
