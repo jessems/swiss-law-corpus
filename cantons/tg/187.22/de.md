@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.22"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/189348/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/237255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17559"
 format: "pdf"
 ---
@@ -15,22 +15,28 @@ Verordnung der Evangelischen Synode des Kantons
 Thurgau über die Besoldung der ordinierten Amtsträger
 und Amtsträgerinnen in den Kirchgemeinden und des
 Personals der Evangelischen Landeskirche
-vom 23. Juni 2003 (Stand 1. Januar 2018)
+vom 6. Dezember 2021 (Stand 1. Januar 2022)
 
-1. Allgemeine Bestimmungen
+I. Allgemeine Bestimmungen
 § 1
 Zweck, Geltungsbereich
-1 Diese Verordnung regelt die Besoldung für: *
-1. * von der Kirchgemeinde gewählte und in ein Pfarramt eingesetzte Pfarrer und
-Pfarrerinnen;
-2. * von der Kirchgemeinde gewählte und in ein Diakonat eingesetzte Diakone
-und Diakoninnen;
-3. * von der Aufsichtskommission für ein Pfarramt angestellte Pfarrer und Pfarrerinnen und Stellvertreter und Stellvertreterinnen;
-4. * von der Aufsichtskommission für ein Diakonat angestellte Diakone und Diakoninnen;
-5. * vom Kirchenrat ins Pfarramt einer Kirchgemeinde eingesetzte Verweser und
-Verweserinnen;
-6. * von der Synode oder vom Kirchenrat gewählte oder angestellte Amtspersonen
-und Mitarbeiter oder Mitarbeiterinnen.
+1 Diese Verordnung regelt die Besoldung für:
+1.
+von der Kirchgemeinde gewählte und in ein Pfarramt eingesetzte Pfarrer und
+Pfarrerinnen
+2.
+von der Kirchgemeinde gewählte und in ein Diakonat eingesetzte Diakone
+und Diakoninnen
+3.
+von der Aufsichtskommission für ein Pfarramt angestellte Pfarrer und Pfarrerinnen sowie Stellvertreter und Stellvertreterinnen
+4.
+von der Aufsichtskommission für ein Diakonat angestellte Diakone und Diakoninnen
+5.
+vom Kirchenrat ins Pfarramt einer Kirchgemeinde eingesetzte Verweser und
+Verweserinnen
+6.
+von der Synode oder vom Kirchenrat gewählte oder angestellte Amtspersonen
+und Mitarbeiter oder Mitarbeiterinnen
 § 2
 Vereinbarungen mit Dritten
 1 Die zuständigen Aufsichtskommissionen treffen Vereinbarungen über die Besoldung von Amtsträgern oder Amtsträgerinnen, die in zwei oder mehreren Kirchgemeinden tätig sind.
@@ -40,26 +46,22 @@ die Besoldung gemeinsamer Mitarbeiter oder Mitarbeiterinnen.
 Besoldung, Bestandteile
 1 Die Besoldung besteht aus:
 1.
-Grundbesoldung inklusive gewährtem Teuerungsausgleich;
+Grundbesoldung inklusive gewährtem Teuerungsausgleich
 2.
-Sozialzulagen (Familien-, Kinder- und Ausbildungszulage).
+Sozialzulagen (Familien-, Kinder- und Ausbildungszulage)
 2 Als Grundbesoldung gilt der Ansatz nach der Besoldungsklasse.
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 187.22
-§ 4
 
 V der Evang. Synode - Besoldung
 
+§ 4
 Besoldungsklassen
-
-Es bestehen 12 Besoldungsklassen.
-Die Besoldungsansätze für die einzelnen Klassen werden in der Lohntabelle festgelegt. Sie ist Bestandteil dieser Verordnung (Anhang 1).
-1
-2
-
+1 Es bestehen 12 Besoldungsklassen.
+2 Die Besoldungsansätze für die einzelnen Klassen werden in der Lohntabelle festgelegt. Sie ist Bestandteil dieser Verordnung (Anhang 1).
 § 5
 Einreihungsplan
 1 Der Einreihungsplan enthält nach Funktionsbereichen und Besoldungsklassen geordnete Richtpositionen. Er ist Bestandteil dieser Verordnung (Anhang 2).
@@ -67,72 +69,62 @@ Einreihungsplan
 für das Personal der Landeskirche, die Aufsichtskommission für den Kirchgemeindebereich.
 § 6
 Anstellung im Teilzeitamt
-1 Bei Teilzeitanstellungen richten sich die Ansätze für Besoldung, Sozialzulagen und
-Dienstaltersgeschenke nach dem Anstellungsgrad.
+1 Bei Teilzeitpensen richten sich die Ansätze für Besoldung, Sozialzulagen und
+Dienstaltersgeschenke nach dem Beschäftigungsgrad.
 § 7
-Anfangsbesoldung
-1 Die Aufsichtsinstanz legt die Anfangsbesoldung fest unter Berücksichtigung von
-Ausbildung, Berufserfahrung, Lebenserfahrung und besonderen Kenntnissen der Inhaber oder Inhaberinnen eines Amtes oder einer Stelle.
+Ersteinstufung
+1 Die Aufsichtsinstanz nimmt die Ersteinstufung vor.
+2 Absolventen oder Absolventinnen der für die entsprechende Funktion nötigen Ausbildung beginnen grundsätzlich bei Stufe 0. Haben sie vor dem Absolvieren der
+Ausbildung oder in der Zeit zwischen Ende der Ausbildung und dem Stellenantritt
+Tätigkeiten ausgeübt, die im Blick auf die auszuübende Tätigkeit relevant sind, werden die Jahre dieser Tätigkeit teilweise oder vollständig angerechnet.
 § 8
 Besoldungsanpassung
-1 Für jede Lohnklasse werden ein Minimum und ein Maximum festgelegt. Das Ma ximum von 136 % des Grundlohnes wird unabhängig von der Teuerung durch Stufenanstiege erreicht.
-2 Über den Stufenanstieg wird jährlich vom Kirchenrat für das Folgejahr entschieden. Er orientiert sich dabei an der allgemeinen Lohnentwicklung in den öffentlichen Verwaltungen und der Privatwirtschaft.
-§ 9
-Sozial- und Teuerungszulagen
-1 Die Ausrichtung und Höhe der Kinder-, Ausbildungs- und Familienzulagen richten
-sich nach der Regelung für die Besoldung des thurgauischen Staatspersonals.
-2 Die Höhe dieser Zulagen sowie jene des Teuerungsausgleichs wird jährlich vom
-Kirchenrat für das Folgejahr festgelegt.
-§ 10
-Ferien
-1 Die Ferienregelung entspricht grundsätzlich jener für das Staatspersonal. Vorbehalten bleiben die Bestimmungen von § 19.
+1 Für jede Lohnklasse werden ein Minimum und ein Maximum festgelegt. Das Maximum von 136% des Grundlohnes wird unabhängig von der Teuerung durch Stufenanstiege erreicht.
+2 Der jährliche Stufenanstieg erfolgt bis zum Erreichen von 120% in folgenden
+Schritten:
+1.
+bei einer Ausgangsstufe von unter 106%: 3%
+2.
+bei einer Ausgangsstufe von 106% bis 115,5%: 2,5%
+3.
+bei einer Ausgangsstufe von 116% bis 119,5%: 2%
+3 Über die weiteren Anstiege bis zum Erreichen des Maximums von 136% entscheidet der Kirchenrat jährlich jeweils bis 31. August für das Folgejahr.
 
 2
 
 V der Evang. Synode - Besoldung
 
-§ 11
-
 187.22
 
+§ 9
+Sozial- und Teuerungszulagen
+1 Die Ausrichtung und Höhe der Kinder-, Ausbildungs- und Familienzulagen richten
+sich nach der Regelung für die Besoldung des thurgauischen Staatspersonals.
+2 Der Teuerungsausgleich wird jährlich jeweils bis 31. August vom Kirchenrat für
+das Folgejahr festgelegt.
+§ 10
+Ferien
+1 Die Ferienregelung entspricht grundsätzlich jener für das Staatspersonal. Vorbehalten bleiben die Bestimmungen von § 19.
+§ 11
 Dienstaltersgeschenk
-
-Bei Erfüllung des 10. und danach aller weiteren fünf Dienstjahre im Dienst der
+1 Bei Erfüllung des zehnten und danach aller weiteren fünf Dienstjahre im Dienst der
 Thurgauer Kirche wird ein Dienstaltersgeschenk in der Höhe von 1/24, im
 25. Dienstjahr in der Höhe von 1/12 der Jahresgrundbesoldung ausgerichtet.
 2 Das Dienstaltersgeschenk kann ganz oder teilweise als bezahlter Urlaub bezogen
-werden.
-1
+werden. Der Zeitpunkt für den Bezug des bezahlten Urlaubs wird im Einvernehmen
+mit der Aufsichtsinstanz festgelegt.
+3 Bei einer vorzeitigen Pensionierung ab dem 60. Altersjahr wird das Dienstaltersgeschenk anteilmässig ausbezahlt.
 
-2. Besondere Besoldungsbestimmungen
-2.1. Besoldung von Gemeindepfarrern und Gemeindepfarrerinnen
+II. Besondere Besoldungsbestimmungen
+1. Besoldung von Gemeindepfarrern und Gemeindepfarrerinnen
 § 12
-Besoldungsklassen, Einreihung
-1 Für die Zuordnung der Pfarrstellen im Bereich der Besoldungsklassen 11 und 12
-sind insbesondere folgende Kriterien massgebend:
-1.
-Bevölkerungsstruktur und Seelenzahl einer Gemeinde;
-2.
-Geografische Struktur der Gemeinde, Doppelgemeinde, Heimbetreuung;
-3.
-Mitarbeiterkreis wie Diakonate, Mitarbeiter oder Mitarbeiterinnen im sozialen
-Bereich, Katecheten oder Katechetinnen, Sekretariat;
-4.
-In einem allfälligen Pflichtenheft festgelegter Arbeitsumfang.
-2 Die Höher- oder Tieferzuordnung einer Stelle erfordert eine andere Funktion oder
-eine wesentliche Änderung der Aufgaben und Anforderungen.
-§ 13
 Zuständigkeit
 1 Die Aufsichtskommission legt die Zuordnung der Stelle in die Besoldungsklasse
-und Dienstaltersstufe fest, in Finanzausgleichsgemeinden und bei Verwesern oder
-Verweserinnen im Einvernehmen mit dem Kirchenrat.
-§ 14
-Pfarramtsstellvertretungen
-1 Bei längeren Stellvertretungen im Pfarramt und bei Studienurlauben legt die Aufsichtskommission die Höhe der Grundbesoldung im Einvernehmen mit dem Kirchenrat fest.
-§ 15
-Pfarramt
-1 Pfarrämter können gemäss der Verfassung der Evangelischen Landeskirche im
-Teilamt geführt werden.
+fest, bei Verwesern oder Verweserinnen im Einvernehmen mit dem Kirchenrat.
+§ 13
+Besoldungsklassen, Einreihung
+1 Die Zuordnung der Pfarrstellen im Bereich der Besoldungsklassen 11 und 12 richtet sich nach einer vom Kirchenrat erarbeiteten Wegleitung und ist personenunabhängig.
+2 Bei Teilzeitstellen ist die Aufgabenzuteilung im Verhältnis zum Beschäftigungsgrad zu berücksichtigen.
 
 3
 
@@ -140,79 +132,77 @@ Teilamt geführt werden.
 
 V der Evang. Synode - Besoldung
 
-Über die Schaffung, Änderung des Umfangs oder Aufhebung von Pfarrämtern und
+§ 14
+Teilzeitämter
+1 Pfarrämter können gemäss der Verfassung der Evangelischen Landeskirche im
+Teilamt geführt werden.
+2 Über die Schaffung, Änderung des Umfangs oder Aufhebung von Pfarrämtern und
 Teilzeitpfarrämtern entscheidet der Kirchenrat nach Rücksprache mit den Beteiligten.
-2
-
+3 Pfarrer und Pfarrerinnen, die in einem Teilzeitamt tätig sind, haben pro 20% Stellenreduktion Anspruch auf einen zusätzlichen freien Tag im Vergleich zu einem
+100%-Amt.
+§ 15
+Pfarramtsstellvertretungen
+1 Bei längeren Stellvertretungen im Pfarramt und bei Studienurlauben legt die Aufsichtskommission die Höhe der Grundbesoldung im Einvernehmen mit dem Kirchenrat fest.
 § 16
-Amtswohnung
-1 Bei Benützung einer Amtswohnung ist für die Privaträume eine Miete zu entrichten. Die Höhe der Miete wird von der Aufsichtskommission im Rahmen von 50–
-75 % der von einer neutralen Stelle ermittelten ortsüblichen Miete festgelegt. Dabei
-sind die Nutzung von Amtsräumen, die mit dem Wohnsitz für den Mieter oder die
-Mieterin verbundenen Verpflichtungen sowie allfällige ausserordentliche Beeinträchtigungen der Wohnqualität angemessen zu berücksichtigen.
+Amtswohnung/Pfarrhaus
+1 Bei Benützung einer Amtswohnung ist für die Privaträume eine Miete zu entrichten. Die Höhe der Miete wird von der Aufsichtskommission im Rahmen von 6075% der von einer neutralen Stelle ermittelten ortsüblichen Miete festgelegt.
+2 Besteht ein Interesse von Seiten der Gemeinde, dass der Pfarrer oder die Pfarrerin
+die Amtswohnung bezieht, obwohl diese für den aktuellen Bedarf deutlich zu gross
+ist, kann bei der ersten Festlegung des Mietpreises durch den Pfarrer oder die Pfarrerin Unternutzung geltend gemacht werden.
 § 17
 Religions- und Konfirmationsunterricht
 1 Im Gemeindepfarramt ist grundsätzlich die Erteilung des gesamten Konfirmationsunterrichtes sowie von vier Wochenlektionen Religionsunterricht inbegriffen.
-2 Die Aufsichtskommission kann bei einem tieferen Pensum Lohnkürzungen vornehmen oder ohne Besoldungsfolgen durch die Festlegung anderer Arbeitsschwerpunkte von der Richtzahl abweichen.
+2 Eine Wochenlektion entspricht 3,75 Lohnprozenten. Die Aufsichtskommission
+kann bei einem tieferen Pensum entsprechende Lohnkürzungen vornehmen oder ohne Besoldungsfolgen durch die Festlegung anderer Arbeitsschwerpunkte von der
+Richtzahl abweichen.
 § 18
 Studienurlaub
-1 Gemeindepfarrer und Gemeindepfarrerinnen haben für ihre Dienstjahre im Kanton
-Anspruch auf zwei bezahlte Studienurlaube, einen von höchstens sechs und einen
-weiteren von höchstens vier Monaten Dauer. Der erste Studienurlaub kann nach 10
-Dienstjahren, der zweite nach mindestens weiteren 10 Dienstjahren bezogen werden,
-sofern die Tätigkeit in der gleichen Gemeinde oder im gleichen Amt mindestens drei
-Jahre umfasst hat.
-1bis Haben Gemeindepfarrer oder Gemeindepfarrerinnen vor ihrer Tätigkeit in der
-Thurgauer Landeskirche schon in einer andern Schweizer Landeskirche gewirkt, so
-wird diese Zeit, gegebenenfalls ab dem Zeitpunkt eines Studienurlaubs in jener
-Landeskirche, angerechnet. Die Mindestdauer der Tätigkeit in der aktuellen Thurgauer Gemeinde beträgt drei Jahre. *
-2 Ein Studienurlaub kann spätestens vor dem 58. Geburtstag angetreten werden.
-3 Die Landeskirche trägt 80 % der während eines Studienurlaubes notwendigen
-Stellvertretungskosten.
-4 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
+1 Gemeindepfarrer und Gemeindepfarrerinnen haben, wenn die entsprechenden
+Dienstjahre erfüllt sind, Anspruch auf zwei bezahlte Studienurlaube, einen von
+höchstens sechs und einen weiteren von höchstens vier Monaten Dauer. Der erste
+Studienurlaub kann nach mindestens 10 Dienstjahren, der zweite nach mindestens
+weiteren 10 Dienstjahren bezogen werden, sofern die Tätigkeit in der gleichen
+Gemeinde oder im gleichen Amt mindestens drei Jahre umfasst hat.
 
 4
 
 V der Evang. Synode - Besoldung
 
-§ 19
-
 187.22
 
+Haben Gemeindepfarrer oder Gemeindepfarrerinnen vor ihrer Tätigkeit in der
+Thurgauer Landeskirche schon in einer andern Schweizer Landeskirche gewirkt, so
+wird diese Zeit, gegebenenfalls ab dem Zeitpunkt eines Studienurlaubs in jener
+Landeskirche, angerechnet. Der Mindestabstand zum allfälligen Studienurlaub in der
+betreffenden Landeskirche beträgt 10 Jahre; die Mindestdauer der Tätigkeit in der
+aktuellen Thurgauer Gemeinde drei Jahre. Die Dauer des Zweit-Urlaubs beträgt
+höchstens vier Monate.
+3 Ein Studienurlaub kann spätestens sieben Jahre vor dem Erreichen des vorsorgerechtlichen Pensionsalters angetreten werden.
+4 Die Landeskirche trägt 80% der während eines Studienurlaubes notwendigen Stellvertretungskosten.
+5 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
+2
+
+§ 19
 Ferien
-
-Gemeindepfarrer und Gemeindepfarrerinnen haben Anspruch auf jährlich fünf Wochen Ferien bis zum vollendeten 49., auf sechs Wochen bis zum vollendeten 59. und
-auf sieben Wochen vom 60. Lebensjahr an. *
-1bis Pfarrer oder Pfarrerinnen, die sich im Care-Team Thurgau engagieren, haben bei
-einem Pensum von mindestens 80 % Anspruch auf drei zusätzliche Ferientage pro
-Jahr beziehungsweise bei einem Pensum von unter 80 % auf deren zwei. *
-2 Die Ferien sind nach Möglichkeit in die Zeit der Schulferien zu legen.
-1
-
+1 Gemeindepfarrer und Gemeindepfarrerinnen haben Anspruch auf jährlich fünf Wochen Ferien bis zum vollendeten 49., auf sechs Wochen bis zum vollendeten 59. und
+auf sieben Wochen vom 60. Lebensjahr an.
+2 Pfarrer oder Pfarrerinnen, die sich im Care-Team Thurgau engagieren, haben bei
+einem Pensum von mindestens 80% Anspruch auf drei zusätzliche Ferientage pro
+Jahr beziehungsweise bei einem Pensum von unter 80% auf deren zwei.
+3 Die Ferien sind nach Möglichkeit in die Zeit der Schulferien zu legen.
 § 20
 Freisonntage
-1 Gemeindepfarrer und Gemeindepfarrerinnen haben Anspruch auf zwölf Freisonntage pro Jahr. Darin sind die Feriensonntage eingeschlossen. *
+1 Gemeindepfarrer und Gemeindepfarrerinnen haben Anspruch auf zwölf Freisonntage im Jahr. Darin sind die Feriensonntage eingeschlossen.
 
-2.2. Besoldung von ordinierten und von der Gemeinde gewählten
-Diakonen und Diakoninnen
+2. Besoldung von ordinierten Diakonen und Diakoninnen gemäss § 1
+Ziff. 2 und Ziff. 4
 § 21
 Besoldungsklassen, Einreihung
-1 Für die Zuordnung der Stellen für Diakone oder Diakoninnen im Bereich der Besoldungsklassen 5 bis 7 sind die Voraussetzungen gemäss § 12 sinngemäss sowie
-insbesondere auch die Ausbildung und die weiteren Anforderungen der Stellen zu
-berücksichtigen.
+1 Für die Zuordnung der Stellen für Diakone oder Diakoninnen im Bereich der Besoldungsklassen 6 bis 8 sind die Aufgaben gemäss Pflichtenheft massgebend.
 2 Die Aufsichtskommission trifft die Zuordnung der Stellen.
 § 22
-Diakonat
+Stellen und Stellenumfang
 1 Über die Schaffung, Änderung des Umfangs oder Aufhebung von Diakonaten entscheidet der Kirchenrat nach Rücksprache mit den Beteiligten.
-§ 23
-Studienurlaub
-1 Diakone oder Diakoninnen haben für ihre Dienstjahre im Kanton Anspruch auf
-einen bezahlten Studienurlaub von höchstens sechs Monaten Dauer. Der Studienurlaub kann nach 10 Dienstjahren bezogen werden, sofern die Tätigkeit in der gleichen
-Gemeinde oder im gleichen Amt mindestens drei Jahre umfasst hat.
-2 Ein Studienurlaub kann spätestens vor dem 58. Geburtstag angetreten werden.
-3 Die Landeskirche trägt 80 % der während eines Studienurlaubes notwendigen
-Stellvertretungskosten.
-4 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
 
 5
 
@@ -220,8 +210,16 @@ Stellvertretungskosten.
 
 V der Evang. Synode - Besoldung
 
-2.3. Besoldung des Kirchenrates und des Personals der
-Landeskirche
+§ 23
+Studienurlaub
+1 Gewählte oder angestellte Diakone oder Diakoninnen haben, wenn die entsprechenden Dienstjahre erfüllt sind, Anspruch auf einen bezahlten Studienurlaub von
+höchstens sechs Monaten Dauer. Der Studienurlaub kann nach 10 Dienstjahren bezogen werden, sofern die Tätigkeit in der gleichen Ge-meinde oder im gleichen Amt
+mindestens drei Jahre umfasst hat.
+2 Ein Studienurlaub kann spätestens sieben Jahre vor dem Erreichen des vorsorgerechtlichen Pensionsalters angetreten werden.
+3 Die Landeskirche trägt 80% der während eines Studienurlaubes notwendigen Stellvertretungskosten.
+4 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
+
+3. Besoldung des Kirchenrates und des Personals der Landeskirche
 § 24
 Besoldungsklassen, Einreihung
 1 Der Kirchenrat trifft die Zuordnung der Stellen im Rahmen des Einreihungsplanes.
@@ -230,76 +228,52 @@ die Anforderungen der Stelle.
 § 25
 Teilzeitanstellungen
 1 Für den Kirchenrat und die Mitarbeiter oder Mitarbeiterinnen der Landeskirche legt
-die Synode den Anstellungsgrad fest.
-2 Sie kann für den Kirchenrat sowie für einzelne Dienste die Summen für Teilzeitanstellungen festlegen. Der Kirchenrat legt in diesem Rahmen die einzelnen Anstellungsgrade fest.
+die Synode die Pensen fest.
+2 Sie kann für den Kirchenrat sowie für einzelne Dienste die Summen der Teilpensen
+festlegen. Der Kirchenrat legt in diesem Rahmen die einzelnen Beschäftigungsgrade
+fest.
 § 26
 Studienurlaub
-1 Der Kirchenrat kann für leitende Angestellte der Landeskirche, die mindestens
-zehn Jahre im Dienst der Landeskirche stehen, einen einmaligen bezahlten Studienurlaub von höchstens sechs Monaten gewähren.
-2 Der Studienurlaub kann spätestens vor dem 58. Geburtstag angetreten werden.
-3 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
-
-3. Besoldung unter besonderen Umständen
-§ 27
-Krankheit oder Unfall
-1 Bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall werden während eines
-Jahres Leistungen in der Höhe der vollen, während eines weiteren Jahres in der
-Höhe von 80 % der bisherigen Besoldung ausgerichtet.
-2 Auf Amtsdauer gewählte Mitarbeiter und Mitarbeiterinnen, die sich infolge von
-Krankheit oder Unfall nicht mehr zur Wiederwahl stellen können, haben unabhängig
-vom Ablauf der Amtsdauer Anspruch auf diese Leistungen.
-3 Ausrichtung, Ausgestaltung, Kürzung und Schadenersatz richten sich nach den entsprechenden Bestimmungen der Besoldungsverordnung für das Staatspersonal 1) sowie der Verordnung des Regierungsrates zur Verordnung des Grossen Rates über die
-Besoldung des Staatspersonals2).
-1)
-2)
+1 Der Kirchenrat kann für leitende Angestellte der Landeskirche, die in der Landeskirche, ggf. zusammen mit einem Pensum bei einer Kirchgemeinde, ein Mindestpensum von 60% haben und mindestens zehn Jahre im Dienst der Landeskirche stehen,
+einen einmaligen bezahlten Studienurlaub von höchstens sechs Monaten gewähren.
+Massgebend dabei ist insbesondere die Notwendigkeit, für die Fachstelle während
+eines Studienurlaubs inhaltliche Impulse im Blick auf die Weiterarbeit bekommen
+zu können.
+2 Der Studienurlaub kann spätestens sieben Jahre vor dem Erreichen des vorsorgerechtlichen Pensionsalters angetreten werden.
+3 Keinen Anspruch auf Studienurlaub haben die Inhaber oder Inhaberinnen von Präsidium, Aktuariat und Quästorat.
 
 6
 
-177.22
-177.223
-
 V der Evang. Synode - Besoldung
 
-§ 28 *
+4
 
 187.22
 
-Schwangerschaft, Mutterschaft
+Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
 
-Mitarbeiterinnen, welche die Voraussetzungen für den Bezug der Mutterschaftsentschädigung gemäss dem Bundesgesetz über den Erwerbsersatz für Dienstleistende
-und bei Mutterschaft1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub.
-2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Nie derkunftstermin.
-3 Während des Urlaubes wird die Besoldung gemäss dem Beschäftigungsgrad vor
-der Niederkunft bis zu dem im Bundesgesetz über die Erwerbsersatzordnung festgehaltenen Höchstbetrag ausgerichtet.
-4 Im Übrigen gelten die Bestimmungen des staatlichen Rechts subsidiär.
-1
-
+III. Besoldung unter besonderen Umständen
+§ 27
+Krankheit oder Unfall
+1 Bei Arbeitsunfähigkeit infolge von Krankheit oder Unfall werden während eines
+Jahres Leistungen in der Höhe der vollen, während eines weiteren Jahres in der Höhe von 80% der bisherigen Besoldung ausgerichtet.
+2 Auf Amtsdauer gewählte Mitarbeiter und Mitarbeiterinnen, die sich infolge von
+Krankheit oder Unfall nicht mehr zur Wiederwahl stellen können, haben unabhängig
+vom Ablauf der Amtsdauer Anspruch auf diese Leistungen.
+3 Ausrichtung, Ausgestaltung, Kürzung und Schadenersatz richten sich nach den Regelungen für das Staatspersonal.
+§ 28
+Mutter- und Vaterschaftsurlaub
+1 Die Regelungen betreffend Mutterschafts- und Vaterschaftsurlaub entsprechen jenen des Staatspersonals.
 § 29
-Militärdienst
-1 Während des obligatorischen Militärdienstes besteht Anspruch auf die volle Besoldung. Die Kirchenvorsteherschaft oder der Kirchenrat kann Fälle besonders regeln,
-in denen die Dauer der Abwesenheit im Verhältnis zur Dauer des Dienstverhältnis ses unverhältnismässig wird.
-2 Der Zivilschutzdienst, der Zivildienst und der Militärische Frauendienst sind dem
-Militärdienst gleichgestellt.
-3 Bei gleichwertigen Einsätzen im Dienst der Allgemeinheit, insbesondere bei Rettungsdiensten, können die Bestimmungen sinngemäss angewendet werden.
-4 Allfällige Kürzungen richten sich nach den entsprechenden Bestimmungen der
-Verordnung des Regierungsrates zur Verordnung des Grossen Rates über die Besoldung des Staatspersonals2).
+Militär- und Zivildienst
+1 Die Regelungen betreffend Militär- und Zivildienst entsprechen jenen des Staatspersonals.
 § 30
 Nichtwiederwahl
 1 Bei Erneuerungswahlen nach Ablauf der Amtsdauer abgewählte ordinierte Amtsträger oder Amtsträgerinnen der Kirchgemeinden, Kirchenräte oder Kirchenrätinnen
-erhalten die bisherige Besoldung während drei Monaten nach Ablauf der ordentlichen Amtsdauer, sofern sie kein schweres Verschulden trifft oder das Rentenalter
-gemäss Bundesgesetz über die Alters- und Hinterlassenenversicherung 3) noch nicht
-erreicht ist.
+erhalten die bisherige Besoldung während drei Monaten nach Ablauf der ordentlichen Amtsdauer, sofern sie kein schweres Verschulden trifft oder das vorsorgerechtliche Pensionsalter noch nicht erreicht ist.
 2 Erfolgt die Abwahl während der Amtszeit, wird die Besoldung unter den gleichen
 Bedingungen noch während sechs Monaten nach der Abwahl ausgerichtet.
 3 Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an die Besoldung angerechnet.
-
-1)
-2)
-3)
-
-SR 834.1
-177.223
-SR 831.10
 
 7
 
@@ -307,32 +281,23 @@ SR 831.10
 
 V der Evang. Synode - Besoldung
 
-4. Besoldungsadministration
+IV. Besoldungsadministration
 § 31
 Auszahlung
 1 Grundsätzlich wird ein Dreizehntel der jährlichen Besoldung (ausgenommen Sozialzulagen) monatlich, ein Dreizehntel Ende November als 13. Monatslohn ausbezahlt.
-2 Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, wird der
-13. Monatslohn im Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
+2 Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, wird der 13.
+Monatslohn im Verhältnis zur Dienstdauer während des Kalenderjahres ausgerichtet.
 § 32
 Verrechnung
 1 Die Arbeitnehmerbeiträge an die gesetzlich vorgeschriebenen Vorsorgeeinrichtungen sowie weitere Sozialabgaben werden von der Besoldung abgezogen.
 2 Ansprüche der Landeskirche aus dem Dienstverhältnis können mit der Besoldung
 verrechnet werden.
 
-5. Schlussbestimmung
+V. Schlussbestimmungen
 § 33
-Aufhebung bisherigen Rechtes
-1 Diese Verordnung ersetzt die Verordnung der Evangelischen Synode des Kantons
-Thurgau über die Besoldung der Gemeindepfarrerinnen und Gemeindepfarrer vom
-26. Juni 2000, die Verordnung der Evangelischen Synode des Kantons Thurgau über
-die Besoldung des Personals der Evangelischen Landeskirche vom 27. November 2000 und die Verordnung des Evangelischen Kirchenrates des Kantons Thurgau
-betreffend die Ferienansprüche der Pfarrer vom 17. September 1986.
-2 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
-dem 1. Januar 2006 antreten, richtet sich der Anspruch während der ganzen Dauer
-des Urlaubs unter Wahrung der bundesrechtlichen Mindestvorschriften nach bisherigem Recht. *
-§ 34
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2004 in Kraft.
+Analogie zum Staatspersonal
+1 Wo diese Verordnung keine kircheneigene Regelung vorsieht, sind die Regelungen
+für das Staatspersonal analog anzuwenden.
 
 8
 
@@ -343,88 +308,18 @@ V der Evang. Synode - Besoldung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-§ 1 Abs. 1
-§ 1 Abs. 1, 1.
-§ 1 Abs. 1, 2.
-§ 1 Abs. 1, 3.
-§ 1 Abs. 1, 4.
-§ 1 Abs. 1, 5.
-§ 1 Abs. 1, 6.
-§ 18 Abs. 1bis
-§ 19 Abs. 1
-§ 19 Abs. 1bis
-§ 20 Abs. 1
-§ 28
-§ 33 Abs. 2
-Anhang 2
 
 Beschluss
-23.06.2003
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-26.06.2017
-28.11.2005
-28.11.2005
-24.11.2014
+06.12.2021
 
 Inkrafttreten
-01.01.2004
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2006
-01.01.2006
-01.01.2015
+01.01.2022
 
 Änderung
 Erstfassung
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Inhalt geändert
 
 Amtsblatt
-43/2003
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-33/2017
-49/2005
-49/2005
-50/2014
+51/2021
 
 9
 
@@ -432,7 +327,7 @@ Amtsblatt
 
 Anhang 1
 Lohntabelle
-(Index 107.2, Basis 1993)
+(Index August 2021: 101.3, Basis Dezember 2020 = 100)
 
 Lohnklasse
 12
@@ -449,79 +344,72 @@ Lohnklasse
 1
 
 Minimum 100 %
-103 000
-98 000
-93 000
-88 000
-83 000
-78 000
-73 000
-68 000
-63 000
-58 000
-53 000
-48 000
+Fr. 111'400
+Fr. 106'000
+Fr. 100'600
+Fr. 95'200
+Fr. 89'800
+Fr. 84'400
+Fr. 79'000
+Fr. 73'600
+Fr. 68'200
+Fr. 62'800
+Fr. 57'400
+Fr. 52'000
 
 Maximum 136 %
-140 080
-133 280
-126 480
-119 680
-112 880
-106 080
-99 280
-92 480
-85 680
-78 880
-72 080
-65 280
+Fr. 151'504
+Fr. 144'160
+Fr. 136'816
+Fr. 129'472
+Fr. 122'128
+Fr. 114'784
+Fr. 107'440
+Fr. 100'096
+Fr. 92'752
+Fr. 85'408
+Fr. 78'064
+Fr. 70'720
 
 1
 
 187.22
 
-Anhang 21)
+Anhang 2
 Einreihungsplan
 Kirchenrat
 
-Präsident oder Präsidentin2)
+Präsident oder Präsidentin 1)
 Mitglieder
 
 12
 12
 
-Administration
+Kirchenratskanzlei
 
-Aktuar oder Aktuarin
-Quästor oder Quästorin
+Aktuariat
+Quästorat
 Sekretäre und Sekretärinnen
 
-9–11
-7–9
-1–3
+10–11
+8–9
+3–5
 
-Spezialseelsorge,
-Fachstellen
-und Ämter
+Seelsorgestellen,
+Fachstellen,
+Beauftragte
 
-Klinik-, Heim- und Gefängnisseelsorger
-und -seelsorgerinnen
-
-10–12
-
-Inhaber und Inhaberinnen von Fachstellen, die eine akademische Ausbildung
-voraussetzen und/oder mit Personalführungsaufgaben verbunden sind
-
-10–12
-
+Klinik-, Heim- und Gefängnisseelsorger und
+-seelsorgerinnen mit abgeschlossener akademischer Berufsausbildung
+Inhaber und Inhaberinnen von Fachstellen,
+die eine akademische Ausbildung voraussetzen und/oder mit Personalführungsaufgaben
+verbunden sind
 Fachstelleninhaber und -inhaberinnen,
 Studienmitarbeiter und -mitarbeiterinnen
-
-6–9
-
+Sachbearbeiter und Sachbearbeiterinnen
 Sekretäre und Sekretärinnen
 
-1–3
+10–11
 
 Pfarramt
 
@@ -529,24 +417,44 @@ Gemeindepfarrer und Gemeindepfarrerinnen
 
 11–12
 
-Diakonat
+Diakonat gemäss Besoldungsverordnung (§ 1
+Ziff. 2 und Ziff. 4)
 
 Ordinierte Diakone und Diakoninnen
 
-5–8
+6–8
 
 Sozialdiakonischer
-Dienst
+Dienst gemäss Anstellungsrichtlinien (§ 1
+Abs. 2)
 
-Sozialdiakonisch Mitarbeitende, Jugendarbeiter und -arbeiterinnen
+Mitarbeitende im sozial-diakonischen
+Dienst, der einen spezifischen Berufsabschluss auf der Ebene Höhere Fachschule
+voraussetzt und/oder mit Personalführungsaufgaben verbunden ist.
+
+5–8
+
+Weitere Mitarbeitende
+im soz.-diak. Dienst
+
+Sozial-diakonisch Mitarbeitende, Jugendarbeiter und -arbeiterinnen
 
 4–6
 
-1)
+Hilfspersonal
 
-Fassung vom 24. November 2014, von der Synode genehmigt am 24. November 2014, in
-Kraft getreten am 1. Januar 2015.
-2) Dem Präsidium steht zusätzlich zur Besoldung eine Präsidialzulage von 5 % seines Gehalts
+Hilfskräfte, Reinigungspersonal
+
+1–2
+
+10–11
+
+6–9
+4–6
+2–4
+
+1) Dem Präsidium steht zusätzlich zur Besoldung eine Präsidialzulage von 5 % seines Gehalts
+
 zu.
 
 1
