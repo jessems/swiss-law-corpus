@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2857/show_as_json"
+version: "2022-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.400/versions/2981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les différentes structures en faveur de la jeunesse
 
 (OJe)
 
-du 09.05.2001 (état 01.01.2021)
+du 09.05.2001 (état 01.01.2022)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -489,23 +489,15 @@ ordonne:
 
 ###### Art. 43 Participation aux salaires
 
-<sup>1</sup> Le canton participe financièrement à 30 pour cent des salaires du personnel éducatif.
+<sup>1</sup> Le canton participe financièrement entre 30 et 35 pour cent des salaires du personnel éducatif ainsi que du salaire de la personne responsable de la structure, pour autant que cette dernière assume également des tâches éducatives. \*
 
-<sup>2</sup> Le canton participe à raison de 30 pour cent au salaire de la personne responsable de la structure, pour autant que celle-ci assume également des tâches éducatives.
+<sup>2</sup> Le Conseil d’Etat arrête par décision les taux exacts de subventionnement mentionnés à l'alinéa 1 du présent article. \*
 
-<sup>3</sup> Une décision du Conseil d'Etat publiée dans le Bulletin officiel précise les formations, la liste des écoles publiques, semi-publiques et privées reconnues ainsi que l'échelle salariale prise en compte pour le calcul de la participation du canton.
+<sup>2<sup>bis</sup></sup> Les employeurs qui n’appliquent pas la grille de subventionnement des directives pour l'accueil à la journée des enfants de la naissance jusqu'à la fin de la scolarité primaire bénéficient d’un subventionnement de 30 pour cent maximum, le taux excédant ces 30 pour cent est versé uniquement aux employeurs qui utilisent cette grille de subventionnement, pour l’ensemble du personnel éducatif. \*
 
-###### Art. 43a \* Valorisation cantonale en faveur du personnel éducatif subventionné par le canton
+<sup>3</sup> Une décision du Conseil d'Etat publiée dans le Bulletin officiel précise les formations, la liste des écoles publiques, semi-publiques et privées reconnues, l'échelle salariale ainsi que le taux excédant les 30 pour cent pris en compte pour le calcul de la participation du canton. \*
 
-<sup>1</sup> Le canton versera aux employeurs, dans le premier trimestre de l’année civile, un montant unique brut correspondant à la valorisation salariale cantonale pour l’ensemble du personnel éducatif, y compris la personne responsable de la structure, pour autant que celle-ci assume également des tâches éducatives.
-
-<sup>2</sup> Ce montant forfaitaire est calculé au prorata du taux d’activité de l’année précédente pour chaque collaborateur pour autant que celui-ci soit toujours en activité au premier janvier de l’année suivante dans une structure d’accueil subventionnée par le canton.
-
-<sup>3</sup> Ce montant sera reversé par l’employeur aux collaborateurs, dans les 30 jours dès sa réception, sous la forme d’un versement unique.
-
-<sup>4</sup> Le montant brut pour un taux d’activité de 100 pour cent est fixé annuellement, en fonction des disponibilités financières, par une décision du Conseil d’Etat publiée dans le Bulletin officiel.
-
-<sup>5</sup> Ce montant est exclu de la subvention cantonale qui s’élève à 30 pour cent des salaires reconnus.
+###### Art. 43a \* …
 
 ###### Art. 44 Participation au matériel éducatif
 
@@ -1421,6 +1413,11 @@ RCV BO/Abl. 20/2001
 | 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 3. | modifié | RO/AGS 2021-024 |
 | 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 4. | abrogé | RO/AGS 2021-024 |
 | 03.03.2021 | 01.01.2021 | Art. 85 al. 1, e), 5. | abrogé | RO/AGS 2021-024 |
+| 24.11.2021 | 01.01.2022 | Art. 43 al. 1 | modifié | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43 al. 2 | modifié | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43 al. 2<sup>bis</sup> | introduit | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43 al. 3 | modifié | RO/AGS 2021-152 |
+| 24.11.2021 | 01.01.2022 | Art. 43a | abrogé | RO/AGS 2021-152 |
 
 # Tableau des modifications par disposition
 
@@ -1455,7 +1452,12 @@ RCV BO/Abl. 20/2001
 | Art. 41 al. 2 | 14.01.2015 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 42 al. 1, e) | 04.06.2003 | 01.06.2003 | introduit | BO/Abl. 25/2003 |
 | Art. 42 al. 2 | 04.06.2003 | 01.06.2003 | introduit | BO/Abl. 25/2003 |
+| Art. 43 al. 1 | 24.11.2021 | 01.01.2022 | modifié | RO/AGS 2021-152 |
+| Art. 43 al. 2 | 24.11.2021 | 01.01.2022 | modifié | RO/AGS 2021-152 |
+| Art. 43 al. 2<sup>bis</sup> | 24.11.2021 | 01.01.2022 | introduit | RO/AGS 2021-152 |
+| Art. 43 al. 3 | 24.11.2021 | 01.01.2022 | modifié | RO/AGS 2021-152 |
 | Art. 43a | 03.03.2021 | 01.01.2021 | introduit | RO/AGS 2021-024 |
+| Art. 43a | 24.11.2021 | 01.01.2022 | abrogé | RO/AGS 2021-152 |
 | Art. 44 al. 1 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
 | Art. 44 al. 1 | 16.04.2014 | 01.01.2014 | modifié | BO/Abl. 17/2014 |
 | Art. 44 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
