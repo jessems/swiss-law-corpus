@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/208083/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Fr. 250 000.-- verursachen, sind vom Nachweis der energetischen Anforderungen be
 (Stand April 2009) angepasst.
 1
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 1
 
@@ -174,7 +174,7 @@ Die Anforderungen gemäss Absatz 1 gelten nicht für Kühlräume mit weniger als
 höchstens 0.15 W/m2K einhalten.
 1
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 3
 
@@ -282,7 +282,7 @@ Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den Anforderung
 zulassen.
 1
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 5
 
@@ -417,7 +417,7 @@ a) deren installierte Wärmeerzeugerleistung (inklusive Warmwasser) weniger als
 20 Watt pro m2 Energiebezugsfläche beträgt; oder
 b) die den Minergie-Standard einhalten.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 7
 
@@ -537,7 +537,7 @@ Aufhebung bisherigen Rechts
 Die Vollzugsverordnung zur Verordnung über das Energiesparen bei Bauten und
 Anlagen vom 1. April 2003 10 wird aufgehoben.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 9
 
@@ -602,7 +602,7 @@ opake Bauteile mit
 Flächenheizung
 Fenster, Fenstertüren
 und Türen
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 Grenzwerte Uli in
 W/(m2K) ohne Wärmebrückennachweis
@@ -850,7 +850,7 @@ Elektrizität wird mit dem Faktor 2 gewichtet.
 Bei Bauten mit mechanischen Lüftungsanlagen kann bei der Berechnung des
 Heizwärmebedarfs der effektive Energiebedarf für Lüftung inklusive Energiebedarf für Luftförderung eingesetzt werden. Der hygienisch notwendige Aussenluftvolumenstrom ist dabei zu gewährleisten.
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 13
 
@@ -949,7 +949,7 @@ DN
 10 – 15
 20 – 32
 40 – 50
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 Zoll
 3/8″ - 1/2″
@@ -1057,6 +1057,7 @@ M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter
 Fr. 5000.-- pauschal
 M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung
 Fr. 4000.-- + Fr. 200.-- pro kW Leistung
+
 16
 
 420.111
@@ -1080,32 +1081,34 @@ Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M07:
 Anhang 12 13
 
 Förderbeitrag Energieberatung gemäss § 33
-IM-12: Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
-Für Ein- und Doppeleinfamilienhäuser Fr. 800.-Für alle anderen Gebäudekategorien Fr. 1100.-IM-17: Impulsberatung «erneuerbar heizen» Fr. 500.--
+IM-07: Beratungsbericht GEAK-Plus und Begehung vor Ort
+Für Ein- und Doppeleinfamilienhäuser Fr. 1000.-Für alle anderen Gebäudekategorien Fr. 1500.-IM-17: Impulsberatung EFH oder kleines MFH bis 6 Wohneinheiten «erneuerbar
+heizen» Fr. 500.-IM-18: Impulsberatung grosses MFH ab 7 Wohneinheiten «erneuerbar heizen»
+Fr. 800.--
 
 1
 
 GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS
 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020
-(RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 267j) und vom 22. Dezember 2020 (GS 26-36).
+(RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 267j), vom 22. Dezember 2020 (GS 26-36) und vom 14. Dezember 2021 (GS 26-63).
 2
 SRSZ 420.100.
 3
 Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
+
+SRSZ 1.2.2022
+
+17
+
+420.111
 4
+
 Abs. 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der
 Fassung vom 22. Dezember 2020.
 5
 Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016,
 bisheriger Abs. 3 wird zu Abs. 4.
-
-SRSZ 1.2.2021
-
-17
-
-420.111
 6
-
 Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt
 am 22. Dezember 2020.
 7
@@ -1120,11 +1123,11 @@ SRSZ 420.111.
 Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720),
 vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1.
 Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3.
-Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 22. Dezember 2020 am 1. Januar 2021
-(Abl 2021 4) in Kraft getreten.
+Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 22. Dezember 2020 am 1. Januar 2021 (Abl
+2021 4) und vom 14. Dezember 2021 am 1. Januar 2022 (Abl 2021 3396) in Kraft getreten.
 12
 Fassung vom 22. Dezember 2020.
 13
-Fassung vom 22. Dezember 2020.
+Fassung vom 14. Dezember 2021.
 
 18
