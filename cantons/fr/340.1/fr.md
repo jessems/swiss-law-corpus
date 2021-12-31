@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.1"
 title: "Gesetz über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.1/versions/6250/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.1/versions/7139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6671"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'exécution des peines et des mesures
 
 (LEPM)
 
-du 07.10.2016 (version entrée en vigueur le 01.01.2018)
+du 07.10.2016 (version entrée en vigueur le 01.01.2022)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -105,7 +105,7 @@ Décrète:
 
 <sup>4</sup> Il assure le suivi des personnes faisant l'objet d'une mesure de substitution.
 
-<sup>5</sup> Il renseigne les autorités judiciaires ou administratives sur des faits qui, survenant au cours de l'exécution d'une peine ou d'une mesure, sont de nature à entraîner une décision de leur part.
+<sup>5</sup> Il renseigne les autorités judiciaires ou administratives sur des faits qui, survenant au cours de l'exécution d'une peine ou d'une mesure ou d'une surveillance électronique conformément à l'article 28c du code civil (CC), sont de nature à entraîner une décision ou une intervention de leur part.
 
 <sup>6</sup> Les collaborateurs et collaboratrices du Service prêtent serment ou font la promesse solennelle devant le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice en charge de l'application et de l'exécution des sanctions pénales.
 
@@ -568,9 +568,11 @@ Décrète:
 
 <sup>4</sup> Une exécution des sanctions pénales orientée vers les risques doit être garantie pour toutes les phases d'exécution, dans l'Etablissement et durant le mandat d'assistance de probation.
 
-###### Art. 60 Transmission des jugements et des dossiers pénaux
+###### Art. 60 Transmission des jugements et des dossiers
 
 <sup>1</sup> Les jugements et les décisions relatives à l'application des sanctions pénales sont transmis au Service conformément à l'article 160 LJ.
+
+<sup>2</sup> Les jugements et les décisions relatives à la mise en place d'une surveillance électronique, conformément à l'article 28c CC, sont transmis au Service.
 
 ###### Art. 61 Placement et mandats
 
@@ -751,15 +753,21 @@ Décrète:
 | 07.10.2016 | Acte | acte de base | 01.01.2018 | 2016_127 |
 | 15.09.2017 | Art. 44 | modifié | 01.01.2018 | 2016_127a |
 | 15.09.2017 | Section 5 | modifié | 01.01.2018 | 2016_127a |
+| 24.06.2020 | Art. 7 al. 5 | modifié | 01.01.2022 | 2020_085 |
+| 24.06.2020 | Art. 60 | titre modifié | 01.01.2022 | 2020_085 |
+| 24.06.2020 | Art. 60 al. 2 | introduit | 01.01.2022 | 2020_085 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 07.10.2016 | 01.01.2018 | 2016_127 |
+| Art. 7 al. 5 | modifié | 24.06.2020 | 01.01.2022 | 2020_085 |
 | Art. 44 | modifié | 15.09.2017 | 01.01.2018 | 2016_127a |
 | Section 5 | modifié | 15.09.2017 | 01.01.2018 | 2016_127a |
+| Art. 60 | titre modifié | 24.06.2020 | 01.01.2022 | 2020_085 |
+| Art. 60 al. 2 | introduit | 24.06.2020 | 01.01.2022 | 2020_085 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Actuellement: Service de l'exécution des sanctions pénales et de la probation.
 [^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2018 (ACE 22.11.2016).
