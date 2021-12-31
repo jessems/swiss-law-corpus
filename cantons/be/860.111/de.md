@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207863/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213818/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,15 +15,14 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.08.2021)
+vom 24.10.2001 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
-Artikel 75 Absatz 3, Artikel 76 Absatz 3, Artikel 77b Absatz 3, Artikel 77e Absatz
-4, Artikel 77f Absatz 4, Artikel 79 Absatz 2, Artikel 80 Absätze 2 und 3, Artikel
-83 und 84 sowie Artikel 87 Absätze 3 und 4 des Gesetzes vom 11. Juni 2001
-über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1) und Artikel 35 Absatz
-2 des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)2),
+Artikel 75 Absatz 3, Artikel 76 Absatz 3, Artikel 77b Absatz 3, Artikel 77e Absatz 4, Artikel 77f Absatz 4, Artikel 79 Absatz 2, Artikel 80 Absätze 2 und 3, Artikel 83 und 84 sowie Artikel 87 Absätze 3 und 4 des Gesetzes vom 11. Juni
+2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1) und Artikel 35
+Absatz 2 des Bundesgesetzes vom 24. Juni 1977 über die Zuständigkeit für die
+Unterstützung Bedürftiger (Zuständigkeitsgesetz, ZUG)2),
 auf Antrag der Gesundheits- und Fürsorgedirektion, *
 beschliesst:
 
@@ -63,15 +62,12 @@ SR 851.1
 2)
 
 860.111
-d*
-e*
 
 2
 
-eine sinnvolle Aufgabenteilung zwischen Fach- und Administrativpersonal
+d * eine sinnvolle Aufgabenteilung zwischen Fach- und Administrativpersonal
 erfolgt,
-…
-
+e* …
 Art. 3
 2 Mindestgrösse
 1
@@ -95,12 +91,8 @@ Fachpersonal des Sozialdienstes
 1 Allgemeines
 1
 Als Fachpersonal gelten *
-a*
-b*
-
-die Sozialarbeiterinnen und Sozialarbeiter des Sozialdienstes,
-Personen, welche die fachlichen Voraussetzungen gemäss Artikel 3b Absatz 2 oder 6 erfüllen.
-
+a * die Sozialarbeiterinnen und Sozialarbeiter des Sozialdienstes,
+b * Personen, welche die fachlichen Voraussetzungen gemäss Artikel 3b Absatz 2 oder 6 erfüllen.
 Art. 3b *
 2 Anforderungen *
 1
@@ -119,11 +111,8 @@ Bezug zu sozialer Arbeit abgeschlossen haben, erfüllen die erforderlichen fachl
 
 Als Beurteilungskriterien für den inhaltlichen Bezug gelten insbesondere *
 
-a*
-b*
-
-Kenntnisse in der Methodik sozialer Arbeit, im Sozialhilfe-, Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht,
-absolvierte Ausbildungspraktika.
+a * Kenntnisse in der Methodik sozialer Arbeit, im Sozialhilfe-, Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht,
+b * absolvierte Ausbildungspraktika.
 
 3
 5
@@ -161,8 +150,8 @@ g * die Verfügung von Leistungen,
 h * die Erfüllung von Aufgaben nach der besonderen Gesetzgebung, namentlich im Bereich des Erwachsenen- und Kindesschutzes und im Bereich
 der Pflegekinderaufsicht.
 2
-Konkret bezeichnete, sachbezogene Aufgaben der Fallführung können an das
-übrige Personal delegiert werden, soweit keine regelmässige fachliche Beratung und Betreuung erforderlich ist. *
+Konkret bezeichnete, sachbezogene Aufgaben der Fallführung können an
+das übrige Personal delegiert werden, soweit keine regelmässige fachliche Beratung und Betreuung erforderlich ist. *
 Art. 3d *
 
 Personal im Vollzug des Inkassos und der Bevorschussung von
@@ -197,21 +186,15 @@ Art. 5 *
 2 Aufgaben *
 1
 Die Kommission
-a*
-b*
-c*
-d*
-
-nimmt Stellung und gibt Empfehlungen ab zu grundlegenden Fragen und
+a * nimmt Stellung und gibt Empfehlungen ab zu grundlegenden Fragen und
 Rechtsetzungsprojekten mit Bezug zur Sozial-, Existenzsicherungs- und
 Familienpolitik,
-verfolgt die kantonale, gesamtschweizerische und internationale Entwicklung der Sozial-, Existenzsicherungs- und Familienpolitik,
-fördert den Informations- und Erfahrungsaustausch zwischen Kanton,
+b * verfolgt die kantonale, gesamtschweizerische und internationale Entwicklung der Sozial-, Existenzsicherungs- und Familienpolitik,
+c * fördert den Informations- und Erfahrungsaustausch zwischen Kanton,
 Gemeinden, Fachorganisationen und Sozialpartnern in Fragen der
 Sozial-, Existenzsicherungs- und Familienpolitik ,
-nimmt zu Fragen und Projekten Stellung, die ihr vom Regierungsrat, der
+d * nimmt zu Fragen und Projekten Stellung, die ihr vom Regierungsrat, der
 GSI oder von Gemeinden unterbreitet werden.
-
 Art. 6
 3 Zusammensetzung *
 1
@@ -305,9 +288,7 @@ CHF 2364
 
 Bei jungen Erwachsenen wird der Grundbedarf für den Lebensunterhalt nach
 Lebens- und Wohnform pro Monat wie folgt festgelegt: *
-a*
-
-entsprechender Anteil bei einer Hausgemeinschaft mit den Eltern oder in
+a * entsprechender Anteil bei einer Hausgemeinschaft mit den Eltern oder in
 einer familienähnlichen Gemeinschaft, wobei sich dieser nach dem
 Grundbedarf für den gesamten Haushalt, geteilt durch die Anzahl der im
 Haushalt lebenden Personen, bestimmt,
@@ -326,7 +307,7 @@ eigene Kinder betreuen,
 e
 Pauschale von 748 Franken bei eigenem Haushalt, ohne die Voraussetzungen nach den Buchstaben c und d zu erfüllen.
 4
-Der Grundbedarf für den Lebensunterhalt für Personen nach Artikel 46a Ab satz 1 Buchstabe c SHG (vorläufig Aufgenommene) wird unabhängig ihres Alters nach Haushaltsgrösse festgelegt. Er beträgt pro Monat für *
+Der Grundbedarf für den Lebensunterhalt für Personen nach Artikel 46a Absatz 1 Buchstabe c SHG (vorläufig Aufgenommene) wird unabhängig ihres Alters nach Haushaltsgrösse festgelegt. Er beträgt pro Monat für *
 a
 b
 c
@@ -350,7 +331,7 @@ CHF 1825
 für jede weitere Person
 + CHF 141
 5
-Der Grundbedarf für den Lebensunterhalt für Personen nach Artikel 46a Ab satz 1 Buchstabe a SHG (Flüchtlinge und anerkannte Staatenlose), die in einer
+Der Grundbedarf für den Lebensunterhalt für Personen nach Artikel 46a Absatz 1 Buchstabe a SHG (Flüchtlinge und anerkannte Staatenlose), die in einer
 Kollektivunterkunft leben, wird unabhängig ihres Alters nach Unterstützungseinheit festgelegt. Er beträgt pro Monat für *
 a
 b
@@ -476,19 +457,17 @@ Erwerbslose Personen, die wirtschaftliche Hilfe beanspruchen, sind verpflichtet,
 Berufs Erwerbsarbeit zu suchen und anzunehmen.
 2
 
-Die Teilnahme an von Gemeinden oder vom Kanton mitfinanzierten Qualifizierungs-, Beschäftigungs- und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus gesundheitlichen Gründen oder wegen
+Die Teilnahme an von Gemeinden oder vom Kanton mitfinanzierten Qualifizierungs-, Beschäftigungs- und Integrationsmassnahmen gilt grundsätzlich als
+zumutbar, sofern eine Person nicht aus gesundheitlichen Gründen oder wegen
 Betreuungsaufgaben daran verhindert ist.
 Art. 8h *
 Obligatorische Krankenpflegeversicherung *
 1
 Personen, die Leistungen der Sozialhilfe beziehen, werden zusätzlich zur ordentlichen Prämienverbilligung gemäss Artikel 11 der Kantonalen Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV) 1) folgende Leistungen
 gewährt: *
-a*
-
-1)
-
-bis zum Ende des Kalenderjahres, auf das hin die obligatorische Krankenpflegeversicherung frühestmöglich gewechselt werden kann, ein Betrag,
+a * bis zum Ende des Kalenderjahres, auf das hin die obligatorische Krankenpflegeversicherung frühestmöglich gewechselt werden kann, ein Betrag,
 der zusammen mit der ordentlichen Prämienverbilligung der ganzen Prämie der jeweiligen obligatorischen Krankenpflegeversicherung entspricht,
+1)
 
 BSG 842.111.1
 
@@ -496,16 +475,60 @@ BSG 842.111.1
 
 860.111
 
-b*
-
-nach Ablauf dieses Termins ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung der ganzen Prämie für die obligatorische Krankenpflegeversicherung innerhalb der fünf günstigsten Krankenkassen bei
+b * nach Ablauf dieses Termins ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung der ganzen Prämie für die obligatorische Krankenpflegeversicherung innerhalb der fünf günstigsten Krankenkassen bei
 tiefster Franchise nach Alterskategorie und Prämienregion entspricht.
 2
 Bei der Berechnung der wirtschaftlichen Hilfe sind Prämienanteile der obligatorischen Krankenpflegeversicherung, welche die ordentliche Prämienverbilligung und den Betrag gemäss Absatz 1 übersteigen, nicht als anrechenbarer
 Aufwand mit einzubeziehen. *
+2a
+
+Personen, die Leistungen der Sozialhilfe beziehen und wegen des Zuzugs
+aus einem andern Kanton bis Ende des Kalenderjahres vom früheren Wohnkanton keine oder eine Prämienverbilligung erhalten, die tiefer ist als die ordentliche Prämienverbilligung gemäss Artikel 11 KKVV, wird die Differenz zur
+ordentlichen Prämienverbilligung zusätzlich zum Prämienanteil gemäss Absatz
+1 gewährt. *
 3
 
 Der Sozialdienst richtet die Prämienanteile, welche die ordentliche Prämienverbilligung übersteigen, direkt dem Krankenversicherer aus. *
+Art. 8h1 *
+
+Medizinische Notfallbehandlungen
+1. Ausserordentlicher Fall
+1
+Ein ausserordentlicher Fall liegt vor, wenn ein medizinischer Notfall sofort
+eine Behandlung im Rahmen eines stationären Aufenthalts nach Artikel 3 der
+eidgenössischen Verordnung vom 3. Juli 2002 über die Kostenermittlung und
+die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der
+Krankenversicherung (VKL)1) bei einem Leistungserbringer nach Artikel 57l Absatz 1 SHG erfordert.
+2
+
+Eine Behandlung ist sofort erforderlich, wenn mit einer Erstversorgung ein
+akuter lebensbedrohlicher Zustand zu beseitigen ist, um die betroffene Person
+danach in den Wohn- oder Heimatstaat zu verlegen.
+Art. 8h2 * 2. Gesuch um Kostengutsprache
+1
+Der Leistungserbringer hat das Gesuch um Kostengutsprache mit den vom
+AIS zur Verfügung gestellten amtlichen Formularen beim zuständigen Sozialdienst einzureichen.
+
+1)
+
+SR 832.104
+
+860.111
+
+10
+
+2
+
+Einzureichen sind alle zur Beurteilung des Gesuchs erforderlichen Beilagen,
+insbesondere
+a
+b
+c
+
+ärztlicher Bericht, der die in Rechnung gestellte Behandlung als Notfallbehandlung qualifiziert,
+Belege über erfolgte Teilzahlungen,
+Belege über die Uneinbringlichkeit der Kosten, insbesondere über erfolglose Inkassobemühungen.
+
 Art. 8i *
 
 Situationsbedingte Leistungen
@@ -539,59 +562,62 @@ Bedürftige Personen haben nur dann Anspruch auf Beiträge an die Kosten für
 Betrieb und Unterhalt eines privaten Motorfahrzeugs, wenn sie das Fahrzeug
 aus gesundheitlichen Gründen, zu Erwerbszwecken oder nach Würdigung der
 Umstände aufgrund einer abgelegenen Wohnlage benötigen.
-
-860.111
-
-10
-
 2
 
 Führen Betrieb und Unterhalt eines nicht benötigten privaten Motorfahrzeuges
 zu finanziellen Nachteilen für im selben Haushalt lebende Familienangehörige
 oder dazu, dass sich die bedürftige Person verschuldet, so ist diese anzuweisen, die Nummernschilder zu hinterlegen.
+
+11
+
+860.111
+
 Art. 8k1 * 3 Berufliche Vorsorge
 1
 Für die Weiterführung der beruflichen Vorsorge (2. Säule) wird keine
 wirtschaftliche Hilfe gewährt.
 Art. 8l *
-Einschränkungen
+Einschränkungen der wirtschaftlichen Hilfe *
 1
-Für folgende Personen ist der Anspruch auf Sozialhilfe eingeschränkt:
+Für folgende Personen ist der Anspruch auf Sozialhilfe eingeschränkt: *
 a
-b
-c
-
 Personen mit Wohnsitz oder Aufenthalt im Ausland,
-Personen mit Kurzaufenthaltsbewilligung,
-Personen, die sich gemäss Artikel 2 Absatz 1 Anhang I zum Abkommen
+b * Personen mit Kurzaufenthaltsbewilligung, ausser sie stehen in einem befristeten unterjährigen Arbeitsverhältnis und sind Staatsangehörige der
+Mitgliedstaaten der EU oder der EFTA,
+c * Personen, die sich gemäss Artikel 2 Absatz 1 Anhang I zum Abkommen
 vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
 andererseits über die Freizügigkeit1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)2) zur Arbeitssuche in der
 Schweiz aufhalten.
+d * Personen ohne Aufenthaltsrecht,
+e * Personen nach Artikel 61a Absätze 1 und 2 des Bundesgesetzes vom 16.
+Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)3), ausser sie erfüllen
+die Voraussetzungen nach Artikel 61a Absatz 5 AIG.
 2
-Die Sozialhilfe umfasst in diesen Fällen einen angemessen reduzierten
-Grundbedarf, die Krankenkassenprämie, die medizinische Grundversorgung
-sowie die Wohnkosten.
+Die eingeschränkte wirtschaftliche Hilfe umfasst das Recht auf Hilfe in Notlagen nach Artikel 12 der Bundesverfassung (BV)4) und besteht *
+a * bis zur pflichtgemässen und selbstständigen Ausreise oder bis zur mit den
+Migrationsbehörden abgesprochenen zwangsweisen Ausreise aus einer
+angemessenen Unterbringung, aus der medizinischen Grundversorgung
+sowie aus einer Pauschale für Nahrung und Kleidung,
+b * für den Reisetag aus den Rückreisekosten und einem Essensgeld.
 3
-
-Nicht von der Einschränkung betroffen sind Personen mit einer Kurzaufenthaltsbewilligung für ein befristetes, unterjähriges Arbeitsverhältnis, die unter
-das Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder unter das Übereinkommen
-vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation
-(EFTA) fallen, für die Dauer ihrer Aufenthaltsbewilligung.
+Auf besondere Bedürfnisse ist Rücksicht zu nehmen. *
 4
-
-Für Personen gemäss Absatz 1, für die eine Rückreise in den Wohnsitz- bzw.
-Aufenthaltsstaat oder in den Heimatstaat möglich und zumutbar ist, beschränkt
-sich die Sozialhilfe auf einen angemessen reduzierten Grundbedarf, medizinische Notfallbehandlung sowie die Rückreisekosten.
 
 1)
 2)
+3)
+4)
+
+…*
 
 SR 0.142.112.681
 SR 0.632.31
-
-11
+SR 142.20
+SR 101
 
 860.111
+
+12
 
 Art. 8m * Angebote für Jugendliche und junge Erwachsene
 1
@@ -609,8 +635,8 @@ Jede bedürftige Person hat Anspruch auf Anrechnung eines Freibetrags auf
 ihrem Vermögen.
 2
 
-Die Vermögensfreibeträge richten sich unter Vorbehalt von Absatz 3 nach den
-SKOS-Richtlinien.
+Die Vermögensfreibeträge richten sich unter Vorbehalt von Absatz 3 nach
+den SKOS-Richtlinien.
 3
 
 Auf Leistungen aus Genugtuung und Integritätsentschädigung werden folgende Freibeträge gewährt:
@@ -628,6 +654,14 @@ CHF 15'000
 pro Unterstützungseinheit höchstens
 CHF 55'000
 
+Art. 8o *
+Referenzzinssatz bei Mietverhältnissen
+1
+Die Sozialdienste sind verpflichtet, regelmässig zu prüfen, dass den Mietverhältnissen der bedürftigen Personen kein zu hoher Referenzzinssatz zugrunde
+liegt.
+2
+
+Sie unterstützen und beraten die bedürftigen Personen bei der Geltendmachung des tieferen Referenzzinssatzes.
 Art. 9
 Einkommenspfändung
 1
@@ -639,31 +673,114 @@ Schuldentilgung
 1
 Für das Tilgen von Schulden wird in der Regel keine wirtschaftliche Hilfe
 gewährt.
-2
 
-Schulden können bei der Bemessung der wirtschaftlichen Hilfe ausnahmsweise berücksichtigt und getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden kann.
+13
 
 860.111
 
-12
+2
 
-Art. 10a * Gesetzliche Grundpfandrechte
+Schulden können bei der Bemessung der wirtschaftlichen Hilfe ausnahmsweise berücksichtigt und getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden kann.
+Art. 10a * Verzicht auf Errichtung eines Grundpfands *
 1
-Keine Verpflichtung gemäss Artikel 34 Absatz 4 SHG zur Eintragung eines gesetzlichen Grundpfandrechts besteht, wenn
+Auf den Abschluss eines Vertrags auf Errichtung eines Grundpfands kann
+verzichtet werden, wenn *
+a * zum Zeitpunkt des Eintritts der Bedürftigkeit bereits feststeht, dass sie in
+absehbarer Zeit wegfällt,
+b * der Verkauf des Grundstücks bereits feststeht,
+c * der amtliche Wert des Grundstücks weniger als 50'000 Franken beträgt.
+Art. 10b *
+
+Verwandtenunterstützung bei Vermögensverzicht
+1. Grundsatz
+1
+Hat eine bedürftige Person zugunsten von Verwandten, die nach Artikel 328
+des Schweizerischen Zivilgesetzbuches (ZGB)1) unterstützungspflichtig sind,
+auf Vermögen verzichtet, prüft der zuständige Sozialdienst, ob die begünstigten Verwandten zur Leistung von Unterstützung im Umfang des Vermögens
+herangezogen werden können, das sie von der bedürftigen Person erhalten
+haben.
+2
+
+Von einer Unterstützungspflicht ist auszugehen, wenn die begünstigten Verwandten über ein anrechenbares Einkommen verfügen, das mindestens jenem
+gemäss Artikel 10d entspricht.
+3
+
+Kann mit den begünstigten Verwandten keine Vereinbarung zur Leistung von
+Unterstützung getroffen werden, ist die Unterstützungspflicht klageweise geltend zu machen.
+Art. 10c * 2. Berechnung des anrechenbaren Einkommens
+1
+Das anrechenbare Einkommen setzt sich zusammen aus dem steuerbaren
+Einkommen nach dem Bundesgesetz vom 14. Dezember 1990 über die direkte
+Bundessteuer (DBG)2) und einem Vermögensverzehr.
+2
+
+Der Vermögensverzehr ergibt sich aus dem steuerbaren Vermögen minus eines Freibetrags nach Absatz 3; der verbleibende Betrag wird gemäss den Umwandlungsquoten nach Absatz 4 in den jährlichen Vermögensverzehr umgerechnet.
+1)
+2)
+
+SR 210
+SR 642.11
+
+860.111
+3
+
+14
+
+Vom steuerbaren Vermögen werden folgende Freibeträge abgezogen:
+
+a
+
+bei alleinstehenden Verwandten 125’000 Franken, zuzüglich 20'000 Franken pro minderjährigem oder in Ausbildung stehendem Kind,
+b
+bei verheirateten Verwandten oder Verwandten, die in einer eingetragenen Partnerschaft leben, 250'000 Franken, zuzüglich 20'000 Franken pro
+minderjährigem oder in Ausbildung stehendem Kind.
+4
+Der nach Abzug des Freibetrags verbleibende Vermögensbetrag wird gemäss
+den folgenden Quoten in den jährlichen Vermögensverzehr umgewandelt:
+Alter der verwandten Person
+
+Umwandlungsquoten
+
+18-30
+
+1/60
+
+31-40
+
+1/50
+
+41-50
+
+1/40
+
+51-60
+
+1/30
+
+Ab 60
+
+1/20
+
+Art. 10d * 3. Unterstützungspflicht
+1
+Das anrechenbare Einkommen, das zur Unterstützungspflicht von Verwandten führt, muss folgende Beträge übersteigen:
 a
 b
-c
 
-zum Zeitpunkt des Eintritts der Bedürftigkeit bereits feststeht, wann sie
-wegfällt, und sie weniger als sechs Monate dauert,
-der Verkauf des Grundstücks bereits feststeht oder
-der amtliche Wert des Grundstücks weniger als 50'000 Franken beträgt.
+bei alleinstehenden Verwandten 60’000 Franken, zuzüglich 10'000 Franken pro minderjährigem oder in Ausbildung stehendem Kind,
+bei verheirateten Verwandten oder Verwandten, die in einer eingetragener
+Partnerschaft leben, 90'000 Franken, zuzüglich 10'000 Franken pro minderjährigem oder in Ausbildung stehendem Kind.
 
 Art. 11 *
 Personen des Asylbereichs *
 1
 Falls die Trägerschaft eines Sozialdienstes den Vollzug der Sozialhilfe für vorläufig Aufgenommene, die sich länger als seit sieben Jahren in der Schweiz
 aufhalten, an eine andere öffentliche oder private Trägerschaft überträgt, kommen die Artikel 34 ff. über den Einbezug von Besoldungs- und Weiterbildungsaufwendungen zum Lastenausgleich zur Anwendung. *
+
+15
+
+860.111
+
 Art. 11a *
 
 Rückerstattung
@@ -694,13 +811,7 @@ effektive Wohnkosten,
 Kosten für die medizinische Versorgung,
 Erwerbs- und Ausbildungsunkosten sowie weitere begründete Auslagen
 nach effektivem Aufwand,
-
-13
-
-860.111
-
 e
-
 Kosten für
 1. Steuern,
 2. Versicherungen,
@@ -722,7 +833,7 @@ CHF 15'000
 
 860.111
 
-14
+16
 
 Art. 11c * 3 Härtefall
 1
@@ -739,21 +850,42 @@ die Integration gefährdet,
 aufgrund der gesamten Umstände unbillig erscheint oder
 unter Berücksichtigung der finanziellen und persönlichen Situation unverhältnismässig erscheint.
 
-2.2 Zuständigkeit
-Art. 11d * Wohnsitz
+2.1a Sicherheitsleistung bei Wohnungsmieten *
+Art. 11c1 *
 1
-Die Gemeinde, in der die bedürftige Person ihre Ausweisschriften hinterlegt
-hat, gilt als Wohnsitzgemeinde, wenn nicht nachgewiesen ist, dass der Wohnsitz sich nicht dort befindet.
+Der Sozialdienst kann der bedürftigen Person einen angemessenen Betrag
+vorschiessen, wenn diese eine Sicherheit für die Wohnungsmiete leisten muss.
+2
+
+Er vereinbart mit der bedürftigen Person Abzahlungsraten und verrechnet diese unter Wahrung des Bedarfsdeckungsprinzips mit der wirtschaftlichen Hilfe.
+3
+
+Besteht vor der vollständigen Abzahlung des Vorschusses keine wirtschaftliche Bedürftigkeit mehr, hat die ehemals bedürftige Person
+a
+b
+
+den Restbetrag zurückzuzahlen oder
+die noch nicht abbezahlten Raten vereinbarungsgemäss bis zur vollständigen Abzahlung des Vorschusses zu tilgen.
+
+2.2 Zuständigkeit
+Art. 11d * Unterstützungswohnsitz *
+1
+Als Unterstützungswohnsitz nach Artikel 46 Absatz 1 SHG gilt die Gemeinde,
+in der die bedürftige Person ihre Ausweisschriften hinterlegt hat, wenn nicht
+das Gegenteil nachgewiesen ist. *
 Art. 12
 Aufenthaltsgemeinde
 1
-Als Aufenthaltsgemeinde gemäss Artikel 46 Absatz 2 SHG 1) zuständig ist diejenige Gemeinde, in der die Bedürftigkeit aufgetreten ist.
+Als Aufenthaltsgemeinde nach Artikel 46 Absatz 2 SHG gilt die Gemeinde, in
+der die Bedürftigkeit aufgetreten ist. *
 2
 
-Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Wohnsitz
-oder neuer Aufenthalt begründet wird oder bis die Wohnsitzgemeinde Hilfe zu
-gewähren imstande ist. Die Unterbringung in einer Anstalt, in einem Heim oder
-in einem Spital begründet keinen neuen Aufenthalt.
+Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Unterstützungswohnsitz oder neuer Aufenthalt begründet wird oder bis der Unterstützungswohnsitz Hilfe zu gewähren imstande ist. Die Unterbringung in einer Anstalt, in einem Heim oder in einem Spital begründet keinen neuen Aufenthalt. *
+
+17
+
+860.111
+
 3
 
 Personen im Justizvollzug begründen in der Standortgemeinde der Vollzugseinrichtung keinen Aufenthalt im Sinne von Artikel 46 Absatz 2 SHG. *
@@ -762,31 +894,17 @@ Art. 13
 Vollzug ZUG
 1 Unterstützung
 1
-Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG 2) gilt als Unterstützung im
+Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG1) gilt als Unterstützung im
 Sinne des ZUG.
 Art. 14
-2 Unterstützungsanzeigen
+2. Unterstützungsanzeigen *
 1
-Unterstützungspflichtige Gemeinden haben dem AIS binnen 30 Tagen seit
-dem Unterstützungsbeschluss Unterstützungsanzeige zu erstatten. *
+Die Unterstützungsanzeigen gemäss ZUG sind dem AIS so rasch als möglich
+mit den vom AIS vorgeschriebenen Formularen einzureichen. *
+2–3
 
-1)
-2)
+…*
 
-BSG 860.1
-BSG 860.1
-
-15
-
-860.111
-
-2
-
-In Notfällen gemäss Artikel 13 ZUG 1) ist die Unterstützungsanzeige dem AIS
-so rasch als möglich zu erstatten. *
-3
-
-Für die Unterstützungsanzeigen sind die vom AIS vorgeschriebenen Formulare zu verwenden. *
 Art. 15
 3 Abrechnungen
 1
@@ -802,7 +920,7 @@ Art. 16
 Burgerliche Sozialhilfe
 1 Zuständigkeit
 1
-Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG2) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
+Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG 2) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
 Art. 17
 2 Kostenersatz
 1
@@ -811,6 +929,19 @@ Artikel 47 Absatz 2 SHG3) bei der zuständigen Burgergemeinde oder burgerlichen 
 2
 
 Die betroffenen Gemeinwesen sind gegenseitig zur Auskunft verpflichtet, soweit dies zur Geltendmachung und Festsetzung des Kostenersatzes erforderlich ist.
+
+1)
+2)
+3)
+
+BSG 860.1
+BSG 860.1
+BSG 860.1
+
+860.111
+
+18
+
 Art. 18
 3 Rücktritt
 1
@@ -822,18 +953,6 @@ Mit dem Rücktritt werden die Burgergemeinde und die burgerliche Korporation bur
 
 Die Wiederaufnahme der burgerlichen Sozialhilfe nach dem Rücktritt ist nicht
 zulässig.
-1)
-2)
-3)
-
-SR 851.1
-BSG 860.1
-BSG 860.1
-
-860.111
-
-16
-
 Art. 19
 4 Entzug
 1
@@ -872,6 +991,11 @@ Art. 22
 1
 Die Beiträge werden auf Grund der rechtskräftigen Steuerveranlagungen der
 Bemessungsperiode festgesetzt. *
+
+19
+
+860.111
+
 2
 
 Falls noch keine rechtskräftigen Daten vorliegen, erfolgt die Festsetzung auf
@@ -884,11 +1008,6 @@ Tagen ein. *
 2
 
 Bei verspäteter Zahlung ist ein Verzugszins geschuldet. Für zu viel in Rechnung gestellte und bezahlte Beiträge wird ein Vergütungszins gutgeschrieben. *
-
-17
-
-860.111
-
 3
 
 Die Berechnung und der Zinssatz für die Verzugs- und Vergütungszinse richten sich nach der Verordnung vom 18. Oktober 2000 über den Bezug und die
@@ -917,16 +1036,23 @@ Art. 23b * Sozialinspektionsauftrag
 Aufträge für Sozialinspektionen werden schriftlich erteilt.
 2
 
-Sie müssen namentlich folgende Angaben enthalten:
-
 a
 b
 c
-d
+1)
 
+Sie müssen namentlich folgende Angaben enthalten:
 die erforderlichen Personendaten der betroffenen Person,
 eine Beschreibung des Verdachts und die ihn begründenden Tatsachen,
 die Ergebnisse der bereits erfolgten Abklärungen,
+BSG 661.733
+
+860.111
+
+20
+
+d
+
 eine klare Umschreibung der erforderlichen Abklärungen und der Beweismittel, die eingesetzt werden dürfen,
 e
 bei Beweismitteln gemäss Artikel 50c Absatz 2 SHG eine zeitliche Begrenzung.
@@ -937,14 +1063,6 @@ ein neuer Auftrag erforderlich.
 4
 
 Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und Sozialinspektoren über die im betreffenden Fall erforderlichen Sprachkenntnisse verfügen.
-1)
-
-BSG 661.733
-
-860.111
-
-18
-
 Art. 23c * Ermächtigung zur Beweisaufnahme
 1
 Die Sozialinspektorinnen und Sozialinspektoren müssen zur Aufnahme von
@@ -955,8 +1073,7 @@ Sozialinspektorinnen und Sozialinspektoren, die mittels Einzelauftrag für eine
 Sozialinspektion beauftragt werden, sind zur Aufnahme von Beweismitteln berechtigt.
 Art. 23d * Berichterstattung
 1
-Die Sozialdienste erstatten dem AIS Ende jeden Kalenderjahres Bericht über
-die durchgeführten Sozialinspektionen. *
+Die Trägerschaften der Sozialdienste erstatten dem AIS Ende jeden Kalenderjahres Bericht über die durchgeführten Sozialinspektionen. *
 2
 
 Der Bericht enthält Angaben über die Anzahl der Sozialinspektionen, die Ergebnisse, die Sanktionen, die Dauer und Kosten der Abklärungen sowie gegebenenfalls die Namen der vom Sozialdienst beauftragten Dritten.
@@ -964,10 +1081,9 @@ Der Bericht enthält Angaben über die Anzahl der Sozialinspektionen, die Ergebn
 3 Leistungsangebote der institutionellen Sozialhilfe (Art. 58 bis 77
 SHG)
 3.1 Leistungserbringer
-Art. 24
-1
-Die Zulassung und Beaufsichtigung der Leistungserbringer gemäss Artikel
-65f. SHG1) richtet sich nach den Bestimmungen der Verordnung vom 18. September 1996 über die Betreuung und Pflege von Personen in Heimen und privaten Haushalten2) (Heimverordnung, HEV).
+Art. 24 *
+
+…
 
 3.2 Leistungsabgeltung
 Art. 25
@@ -975,117 +1091,19 @@ Gewährung von Beiträgen
 1
 Die von den Leistungserbringern im Rahmen eines Leistungsvertrages oder
 Leistungsauftrages erbrachten Leistungen der institutionellen Sozialhilfe werden vom Kanton oder von den Gemeinden mit Beiträgen abgegolten.
+
+21
+
+860.111
+
 2
 
 Die Gewährung der kantonalen und kommunalen Beiträge richtet sich nach
-den Bestimmungen des Staatsbeitragsgesetzes vom 16. September 1992 3)
-(StBG) und der Staatsbeitragsverordnung vom 23. März 19944) (StBV).
-1)
-2)
-3)
-4)
+den Bestimmungen des Staatsbeitragsgesetzes vom 16. September 1992 1)
+(StBG) und der Staatsbeitragsverordnung vom 23. März 19942) (StBV).
+Art. 25a–25d *
 
-BSG 860.1
-BSG 862.51
-BSG 641.1
-BSG 641.111
-
-19
-
-860.111
-
-Art. 25a *
-
-Pflegekosten im stationären Bereich
-1 Beitrag des Kantons
-1
-Das Gesundheitsamt (GA) vergütet den Erbringern von Leistungen der stationären Pflege die nicht von den Sozialversicherungen und den Leistungsempfängerinnen und Leistungsempfängern gedeckten Pflegekosten der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton Bern: *
-a
-bei Pflegestufe 1:
-CHF 0.00
-b
-bei Pflegestufe 2:
-CHF 0.00
-c * bei Pflegestufe 3:
-CHF 4.10
-d * bei Pflegestufe 4:
-CHF 16.85
-e * bei Pflegestufe 5:
-CHF 29.60
-f * bei Pflegestufe 6:
-CHF 42.40
-g * bei Pflegestufe 7:
-CHF 55.15
-h * bei Pflegestufe 8:
-CHF 67.90
-i * bei Pflegestufe 9:
-CHF 80.65
-k * bei Pflegestufe 10:
-CHF 93.45
-l * bei Pflegestufe 11:
-CHF 106.20
-m * bei Pflegestufe 12:
-CHF 118.95
-2
-Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat
-ausweisen:
-a
-b
-c
-d
-
-das Total der Pflegekosten der entsprechenden Pflegestufe,
-den Finanzierungsanteil der Krankenversicherer,
-den Finanzierungsanteil des Kantons,
-den Finanzierungsanteil der Leistungsempfängerin oder des Leistungsempfängers, unterteilt in Anteil Pflege und Anteil Hotellerie.
-3
-Werden ausserkantonale Leistungen der stationären Pflege in Anspruch genommen, vergütet das GA die Pflegekosten nach Artikel 25a Absatz 5 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG) 1). *
-Art. 25b *
-
-2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
-1
-Die Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
-an den Pflegekosten entspricht maximal der nach Artikel 25a Absatz 5 KVG zulässigen Beteiligung. *
-
-1)
-
-SR 832.10
-
-860.111
-
-20
-
-Art. 25c *
-
-Pflegekosten im ambulanten Bereich
-1 Beitrag des Kantons
-1
-Das GA vergütet den Erbringern von Leistungen der ambulanten Pflege die
-nicht von den Sozialversicherungen und den Leistungsempfängerinnen und
-Leistungsempfängern gedeckten Pflegekosten der Leistungsempfängerinnen
-und Leistungsempfänger mit Wohnsitz im Kanton Bern. *
-2
-
-Diese betragen für
-
-a * Abklärung und Beratung:
-CHF 18.95 pro Stunde
-b * Behandlungspflege:
-CHF 18.95 pro Stunde
-c * Grundpflege:
-CHF 18.95 pro Stunde
-3
-Werden ausserkantonale Leistungen der ambulanten Pflege in Anspruch genommen, vergütet das GA die Pflegekosten nach Artikel 25a Absatz 5 KVG. *
-Art. 25d *
-
-2 Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
-1
-Leistungsempfängerinnen und Leistungsempfänger, die das 65. Altersjahr
-vollendet haben, beteiligen sich in der nach Artikel 25a Absatz 5 KVG maximal
-zulässigen Höhe an den Pflegekosten. *
-2–6
-
-…*
+…
 
 Art. 26
 Ausgabenbefugnisse
@@ -1096,7 +1114,7 @@ bewilligt. *
 
 Die GSI bewilligt die Bau- und Investitionsbeiträge des Kantons im Rahmen
 der ihr gemäss Artikel 152 der Verordnung vom 3. Dezember 2003 über die
-Steuerung von Finanzen und Leistungen (FLV)1) übertragenen Ausgabenbefugnisse. *
+Steuerung von Finanzen und Leistungen (FLV) 3) übertragenen Ausgabenbefugnisse. *
 3
 
 Sie bewilligt die Betriebsbeiträge des Kantons. *
@@ -1108,15 +1126,6 @@ Art. 27
 Festsetzung der Beiträge
 1
 Die Beiträge an die Leistungserbringer werden grundsätzlich leistungsorientiert und soweit möglich prospektiv und auf Grund von Normkosten festgesetzt.
-
-1)
-
-BSG 621.1
-
-21
-
-860.111
-
 2
 
 Bei Fehlen von Normkosten können die Beiträge unter Berücksichtigung der
@@ -1132,17 +1141,28 @@ Betriebs- und Baukosten werden vom Kanton und den Gemeinden nur soweit
 übernommen, als sie nicht anderweitig gedeckt werden können.
 2
 
-Vorrang gegenüber den Beiträgen des Kantons und der Gemeinden haben
-
 a
+b
+c
+1)
+2)
+3)
 
+Vorrang gegenüber den Beiträgen des Kantons und der Gemeinden haben
 Beiträge und Leistungen Dritter, insbesondere des Bundes, anderer
 Kantone und der Sozialversicherer,
-b
 Beiträge und Gebühren der Benutzerinnen und Benutzer,
-c
 Eigenmittel der Leistungserbringer.
+BSG 641.1
+BSG 641.111
+BSG 621.1
+
+860.111
+
+22
+
 3
+
 Die GSI wird ermächtigt, im Einvernehmen mit der Finanzdirektion Vorschriften zur Anrechnung der Eigenmittel zu erlassen. *
 Art. 29
 Tarife
@@ -1168,149 +1188,10 @@ Die GSI, oder mit ihrer Ermächtigung die Gemeinden, können im Rahmen
 von Versuchen und Pilotprojekten besondere Formen der Leistungsabgeltung
 erproben. *
 
-3a Aus- und Weiterbildung *
-Art. 31a * Nicht universitäre Gesundheitsberufe
-1
-Die Wohn- und Pflegeheime sowie die Spitex-Organisationen beteiligen sich
-an der Aus- und Weiterbildung in den nicht universitären Gesundheitsberufen
-gemäss Anhang 2.
+3a … *
+Art. 31a–31i *
 
-860.111
-
-22
-
-Art. 31b * Ausbildungspotenzial
-1
-Das Ausbildungspotenzial wird für jede Aus- oder Weiterbildung einzeln als
-Standard gemäss Absatz 2 und 3 festgelegt.
-2
-
-Der Standard bei Wohn- und Pflegeheimen legt fest, wie viele Aus- oder Weiterbildungswochen das Wohn- und Pflegeheim pro Vollzeitstelle gemäss Richtstellenplan pro Jahr erbringen muss.
-3
-
-Der Standard bei Spitex-Organisationen legt fest, wie viele Aus- oder Weiterbildungswochen eine Spitex-Organisation pro 1000 Leistungsstunden nach Artikel 7 der Verordnung des EDI vom 29. September 1995 über Leistungen in
-der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)1) pro Jahr erbringen muss.
-4
-
-Anhang 3 enthält die Standards für die Berufsgruppe Pflege und Betreuung.
-
-Art. 31c * Gewichtung der Aus- und Weiterbildungen
-1
-Die Gewichtung der Aus- und Weiterbildungen beachtet insbesondere den in
-der Versorgungsplanung erhobenen Bedarf an Aus- und Weiterbildungen.
-2
-
-Anhang 4 enthält die Gewichtung der Aus- und Weiterbildungen.
-
-Art. 31d * Abgeltung der einzelnen Aus- und Weiterbildungen
-1
-Die Abgeltung an die Leistungserbringer für die einzelnen Aus- und Weiterbildungsplätze erfolgt in Form von Pauschalen.
-2
-
-Sie entspricht dem Aus- und Weiterbildungsaufwand, den die in Aus- oder
-Weiterbildung stehende Person verursacht.
-3
-
-Anhang 5 enthält die Abgeltungen für die einzelnen Aus- und Weiterbildungen.
-Art. 31e *
-
-Aus- und Weiterbildungsleistung
-1 Grundsatz
-1
-Das GA legt die vom Leistungserbringer geforderte Aus- und Weiterbildungsleistung in Form von Ausbildungspunkten und in Form des Frankenbetrags
-fest. *
-Art. 31f * 2 In Form von Aus- und Weiterbildungspunkten
-1
-Die Aus- und Weiterbildungsleistung in Form von Aus- und Weiterbildungspunkten ergibt sich aus der Summe der Aus- und Weiterbildungspunkte gemäss Absatz 2 und 3.
-1)
-
-SR 832.112.31
-
-23
-
-860.111
-
-2
-
-Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten
-Aus- oder Weiterbildungen aus der Multiplikation von
-a
-
-Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
-b
-Gewichtung gemäss Artikel 31c Absatz 2,
-c
-Standard gemäss Artikel 31b Absatz 2.
-3
-Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten
-Aus- oder Weiterbildungen aus der Multiplikation von
-a
-b
-c
-
-Anzahl Stunden, die die Spitex-Organisation für die Erbringung von Leistungen nach Artikel 7 KLV aufwendet, dividiert durch tausend,
-Gewichtung gemäss Artikel 31c Absatz 2,
-Standard gemäss Artikel 31b Absatz 3.
-
-Art. 31g * 3 In Form des Frankenbetrags
-1
-Die Aus- und Weiterbildungsleistung in Form des Frankenbetrags ergibt sich
-aus der Summe der Frankenbeträge gemäss Absatz 2 und 3.
-2
-
-Sie ergibt sich für die einzelnen von einem Wohn- und Pflegeheim erbrachten
-Aus- oder Weiterbildungen aus der Multiplikation von
-a
-
-Anzahl Vollzeitstellen gemäss Richtstellenplan des Wohn- und Pflegeheims,
-b
-Abgeltung gemäss Artikel 31d Absatz 3,
-c
-Standard gemäss Artikel 31b Absatz 2.
-3
-Sie ergibt sich für die einzelnen von einer Spitex-Organisation erbrachten
-Aus- oder Weiterbildungen aus der Multiplikation von
-a
-b
-c
-
-Anzahl Stunden, die die Spitex-Organisation für die Erbringung von Leistungen nach Artikel 7 KLV aufwendet, dividiert durch tausend,
-Abgeltung gemäss Artikel 31d Absatz 3,
-Standard gemäss Artikel 31b Absatz 3.
-
-Art. 31h * Abgeltung der Aus- und Weiterbildungsleistung
-1
-Das GA entrichtet für die durch den Leistungserbringer erbrachte Aus- und
-Weiterbildungsleistung die Abgeltung gemäss Anhang 3. *
-2
-
-Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
-Weiterbildungsleistung unter der Summe, die der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt der Leistungserbringer die Differenz an das GA. *
-
-860.111
-
-24
-
-3
-
-Liegt die Summe dieser Abgeltungen für die tatsächlich erbrachte Aus- und
-Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 31g Absatz 1 im betreffenden Rechnungsjahr erhalten hat, zahlt das GA die
-Differenz an den Leistungserbringer. *
-Art. 31i * Ausgleichszahlung
-1
-Der Leistungserbringer hat eine Ausgleichszahlung an die GSI zu leisten,
-wenn die erbrachte Aus- und Weiterbildungsleistung mehr als zehn Prozent unter der Aus- und Weiterbildungsleistung gemäss Artikel 31f Absatz 1 liegt. *
-2
-
-Die Höhe der Ausgleichszahlung entspricht der dreifachen Differenz nach Artikel 31h Absatz 2.
-3
-
-Liegt die Abgeltung für die tatsächlich erbrachte Aus- und Weiterbildungsleistung über der Summe, die der Leistungserbringer nach Artikel 31g Absatz 1 im
-betreffenden Rechnungsjahr erhalten hat, entspricht die Ausgleichszahlung
-dem dreifachen Betrag, der sich aus der Multiplikation der prozentualen Abweichung zwischen verfügter und effektiv erbrachter Aus- und Weiterbildungsleistung mit der verfügten Abgeltung ergibt.
-4
-
-Das GA legt die Ausgleichszahlung durch Verfügung fest. *
+…
 
 4 Lastenausgleich (Art. 78 bis 83 SHG )
 4.1 Aufwand des Kantons
@@ -1325,16 +1206,16 @@ Als lastenausgleichsberechtigte Aufwendungen für weitere Massnahmen gelten die 
 
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46b Absatz 3 SHG, abzüglich allfälliger Kostenvergütungen Dritter, sowie die Aufwendungen gemäss der Gesetzgebung über
 den Justizvollzug. *
-4
-
 1)
 
-…*
 BSG 860.1
 
-25
+23
+4
 
 860.111
+
+…*
 
 Art. 32a *
 
@@ -1381,7 +1262,7 @@ durchführen, sind lastenausgleichsberechtigt. *
 
 860.111
 
-26
+24
 
 4.2 Aufwand der Gemeinden
 4.2.1 Wirtschaftliche Hilfe *
@@ -1394,29 +1275,22 @@ und der SKOS-Richtlinien ausgerichtet werden.
 
 Von den Leistungen für die wirtschaftliche Hilfe werden folgende Einnahmen
 in Abzug gebracht:
-a*
-b*
-
-Kostenvergütungen gemäss ZUG,
-Zahlungen Dritter an den Sozialdienst auf Grund von Forderungen, die
+a * Kostenvergütungen gemäss ZUG,
+b * Zahlungen Dritter an den Sozialdienst auf Grund von Forderungen, die
 von der wirtschaftliche Hilfe beanspruchenden Person an den Sozialdienst abgetreten wurden, und
 c * Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, unter Vorbehalt von Absatz 3.
 3
 Von folgenden Einnahmen werden nur zwei Drittel in Abzug gebracht: *
-a*
-b*
-c*
-
-Kostenersatz gemäss Artikel 26 Absatz 2 und Artikel 47 Absatz 2 SHG,
-…
-Rückerstattungen gemäss Artikel 40 Absätze 1, 2, 4 und 5 sowie Artikel
+a * Kostenersatz gemäss Artikel 26 Absatz 2 und Artikel 47 Absatz 2 SHG,
+b* …
+c * Rückerstattungen gemäss Artikel 40 Absätze 1, 2, 4 und 5 sowie Artikel
 41 und 42 SHG, und
 d * Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, sofern der Sozialdienst für deren Inkasso den Rechtsweg beschreiten musste.
 4
-Kann eine Gemeinde wegen Unterlassung oder Verspätung einer Unterstützungsanzeige oder einer Abrechnung eine Kostenvergütung gemäss ZUG nicht
-realisieren oder unterlässt sie es, den Kostenersatz gemäss Artikel 47 Absatz 2
-SHG bei der zuständigen Burgergemeinde oder burgerlichen Korporation geltend zu machen, werden die entsprechenden Leistungen für die wirtschaftliche
-Hilfe vom Lastenausgleich ausgeschlossen.
+Kann eine Gemeinde wegen Unterlassung oder Verspätung einer Unterstützungsanzeige oder einer Abrechnung eine Kostenvergütung gemäss ZUG
+nicht realisieren oder unterlässt sie es, den Kostenersatz gemäss Artikel 47
+Absatz 2 SHG bei der zuständigen Burgergemeinde oder burgerlichen Korporation geltend zu machen, werden die entsprechenden Leistungen für die
+wirtschaftliche Hilfe vom Lastenausgleich ausgeschlossen.
 5
 
 Die GSI kann Richtlinien erlassen über die Zulassung von Leistungen der
@@ -1424,7 +1298,7 @@ wirtschaftlichen Hilfe zum Lastenausgleich, welche zur Vergütung von Kosten
 institutioneller Leistungsangebote gewährt werden (Art. 32 Abs. 1 Bst. d
 SHG). *
 
-27
+25
 
 860.111
 
@@ -1439,7 +1313,7 @@ Art. 33b * *
 Die Kosten für vertrauensärztliche Untersuchungen einer bedürftigen Person
 durch Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind lastenausgleichsberechtigt, soweit sie nicht von den Sozialversicherungen getragen werden.
 
-4.2.4 Besoldungs- und Weiterbildungsaufwendungen *
+4.2.4 Aufwendungen für die Besoldung und Weiterbildung *
 Art. 34–34b *
 
 …
@@ -1462,7 +1336,7 @@ erfüllt.
 
 Art. 34d * Pauschale für die wirtschaftliche Hilfe
 1
-Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2349 Franken. *
+Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2358 Franken. *
 2
 
 Als Fall wirtschaftlicher Hilfe gilt eine Unterstützungseinheit, der im Laufe des
@@ -1470,7 +1344,7 @@ Kalenderjahres wirtschaftliche Hilfe ausgerichtet wird.
 
 860.111
 
-28
+26
 
 3
 
@@ -1487,9 +1361,16 @@ verheiratete oder in eingetragener Partnerschaft lebende Paare,
 verheiratete oder in eingetragener Partnerschaft lebende Paare mit minderjährigen Kindern.
 4
 Stationär untergebrachte Personen bilden eine eigene Unterstützungseinheit.
+5
+
+Ein Fall nach Absatz 1 liegt auch dann vor, wenn an Personen stationäre oder
+ambulante Leistungen gemäss Artikel 2 Absatz 1 des Gesetzes vom 3. Dezember 2020 über die Leistungen für Kinder mit besonderem Förder- und Schutzbedarf (KFSG)1) vermittelt werden und noch keine Unterstützungseinheit nach
+Absatz 3 oder 4 besteht sowie die Leistung von der zuständigen Stelle der DIJ
+vorfinanziert wird und die Kosten nicht vollständig von den gemäss Artikel 34
+und 35 KFSG zur Kostenbeteiligung verpflichteten Personen getragen werden. *
 Art. 34e * Pauschale für die präventive Beratung
 1
-Die Pauschale pro Fall präventiver Beratung beträgt 1174 Franken. *
+Die Pauschale pro Fall präventiver Beratung beträgt 1179 Franken. *
 2
 
 Als Fall präventiver Beratung gilt die Unterstützung einer hilfesuchenden Person bzw. einer Unterstützungseinheit bei mindestens einer Problemlage, wenn
@@ -1510,26 +1391,27 @@ die präventive Beratung beträgt 25 Prozent der Anzahl Pauschalen für die
 wirtschaftliche Hilfe.
 Art. 34f * Pauschale für das Inkasso von Unterhaltsbeiträgen
 1
-Die Pauschale pro Inkassofall beträgt 380 Franken. *
+Die Pauschale pro Inkassofall beträgt 382 Franken. *
+
+1)
+
+BSG 213.319
+
+27
+
+860.111
+
 2
 
 Als Inkassofall gilt die Tätigkeit gestützt auf Artikel 1 oder 1a des Gesetzes
-vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen1) oder auf Artikel 37 SHG.
+vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen2) oder auf Artikel 37 SHG.
 3
 
 Auch als Inkassofall gelten Verlustscheinverwaltungsdossiers, wenn der
 Arbeitsaufwand im Laufe des Kalenderjahres mindestens drei Stunden beträgt.
 Art. 34g * Pauschale für die Bevorschussung von Unterhaltsbeiträgen
 1
-Die Pauschale pro Bevorschussungsfall beträgt 494 Franken. *
-1)
-
-BSG 213.22
-
-29
-
-860.111
-
+Die Pauschale pro Bevorschussungsfall beträgt 496 Franken. *
 2
 
 Als Bevorschussungsfall gilt die Bevorschussung von Unterhaltsbeiträgen gestützt auf Artikel 3 des Gesetzes über Inkassohilfe und Bevorschussung von
@@ -1562,26 +1444,18 @@ Art. 37–40a *
 …*
 
 4.2.5 Übrige Aufwendungen *
-Art. 41
-Mit Ermächtigung *
-1
-Die Beiträge der Gemeinden an die Leistungserbringer im Bereich der institutionellen Sozialhilfe sind lastenausgleichsberechtigt, soweit sie im Rahmen der
-vorstehenden Bestimmungen über die Leistungsabgeltung (Art. 25ff.) und der
-Ermächtigung der GSI gewährt werden. *
-2
+Art. 41 *
+2)
 
-Die Aufwendungen der Gemeinden für die Planung der institutionellen Leistungsangebote sind lastenausgleichsberechtigt, sofern die Planung im Auftrag
-oder mit Zustimmung der GSI erfolgt. *
+BSG 213.22
+
+…*
 
 860.111
 
-30
+28
 
-3
-
-Bei der Erteilung von Ermächtigungen für institutionelle Leistungsangebote
-sind die Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für die Erlangung einer Fachausbildung Praktika absolvieren, zu berücksichtigen. *
-Art. 41a * Ohne Ermächtigung *
+Art. 41a * *
 1
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Aufwendungen im Rahmen der Gesetzgebung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen. *
 
@@ -1611,17 +1485,17 @@ sofern die Aufgaben der beteiligten Organe klar geregelt sind. *
 4
 
 Ist die Trägerschaft des Sozialdienstes ein Verein, haften die Mitgliedsgemeinden gegenüber der GSI für Verbindlichkeiten des Vereins aus der Lastenausgleichsabrechnung. *
-
-31
-
-860.111
-
 Art. 43
 Rechnungsführung
 1
 Aufwand und Ertrag der Gemeinden im Bereich der Sozialhilfe werden nach
 den Weisungen des Amtes für Gemeinden und Raumordnung (AGR) über den
 Finanzhaushalt der Gemeinden einheitlich verbucht.
+
+29
+
+860.111
+
 2
 
 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der
@@ -1662,15 +1536,15 @@ Art. 45
 Einführungsfristen
 1
 Die Gemeinden haben ihre Behördenorganisation (Sozialbehörde und Sozialdienst) bis spätestens 31. Dezember 2004 an die Bestimmungen des SHG anzupassen.
-
-860.111
-
-32
-
 2
 
 Die Gemeinden haben im Bereich der individuellen Sozialhilfe bis spätestens
 31. Dezember 2004 ein Controllingsystem nach den Vorschriften der GEF einzuführen.
+
+860.111
+
+30
+
 3
 
 Die Bereitstellung der institutionellen Leistungsangebote nach den Bestimmungen des SHG hat bis spätestens 31. Dezember 2005 zu erfolgen. *
@@ -1701,20 +1575,22 @@ und Gesundheit
 Der Kanton gewährt Beiträge an den Verein Bildungsstätte für Soziale Arbeit
 Bern und an die Fondation Ecole d'études sociales et pédagogiques Lausanne
 gemäss Ziffer 4 der Leistungsvereinbarung mit dem Kanton Bern vom 8./12.
-November 1999 bzw. gemäss Convention pour l'exploitation de l'Ecole d'études
-sociales et pédagogiques Lausanne mit dem Kanton Bern vom 1. Juli 1972 mit
-Nachtrag vom 7./27. Januar 1997.
+November 1999 bzw. gemäss Convention pour l'exploitation de l'Ecole d'études sociales et pédagogiques Lausanne mit dem Kanton Bern vom 1. Juli 1972
+mit Nachtrag vom 7./27. Januar 1997.
 Art. 48
 Änderung eines Erlasses
 1
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die
 Kantonale Sprachheilschule Münchenbuchsee2) (Schulheimverordnung, SHV)
 wird wie folgt geändert:
+
 1)
+2)
 
 Aufgehoben durch Sozialhilfeverordnung vom 24.10.2001; BSG 860.111
+Aufgehoben durch V vom 8.2.2006 über die kantonalen Schulheime und die Kantonale Sprachheilschule Münchenbuchsee, BSG 862.61
 
-33
+31
 
 860.111
 
@@ -1744,7 +1620,7 @@ Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 2
 
 Artikel 47 gilt bis zum Inkrafttreten der Änderung von Artikel 59 des Gesetzes
-vom 6. November 1996 über die Fachhochschulen3) (FaG).
+vom 6. November 1996 über die Fachhochschulen1) (FaG).
 
 T1 Übergangsbestimmungen der Änderung vom 21.09.2005 *
 Art. T1-1 *
@@ -1762,16 +1638,13 @@ Im Jahr 2006 werden die Burgergutsbeiträge noch nach den gemäss Artikel
 22 der bisherigen Fassung festgesetzten Ansätzen für die Periode 2002-2005
 erhoben.
 
-2)
+1)
 
-3)
-
-Aufgehoben durch V vom 8.2.2006 über die kantonalen Schulheime und die Kantonale Sprachheilschule Münchenbuchsee, BSG 862.61
 Aufgehoben durch G vom 19.6.2003 über die Berner Fachhochschule, BSG 435.411
 
 860.111
 
-34
+32
 
 T2 Übergangsbestimmung der Änderung vom 04.06.2008 *
 Art. T2-1 *
@@ -1809,7 +1682,7 @@ Art. T5-1 *
 Die Sozialdienste setzen die Leistungen aufgrund der neuen Vorschriften bis
 spätestens 30. Juni 2016 neu fest.
 
-35
+33
 
 860.111
 
@@ -1842,7 +1715,7 @@ Der Staatsschreiber: Nuspliger
 
 860.111
 
-36
+34
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2065,7 +1938,7 @@ BAG-Fundstelle
 05-110
 05-110
 
-37
+35
 Beschluss
 21.09.2005
 21.09.2005
@@ -2350,7 +2223,7 @@ Beschluss
 02.11.2011
 02.11.2011
 
-38
+36
 Inkrafttreten
 01.01.2011
 01.01.2011
@@ -2464,8 +2337,8 @@ eingefügt
 Titel geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 Titel geändert
 geändert
 eingefügt
@@ -2539,7 +2412,7 @@ BAG-Fundstelle
 11-132
 11-132
 
-39
+37
 Beschluss
 02.11.2011
 02.11.2011
@@ -2824,7 +2697,7 @@ Beschluss
 23.10.2013
 23.10.2013
 
-40
+38
 Inkrafttreten
 01.01.2013
 01.01.2013
@@ -3013,7 +2886,7 @@ BAG-Fundstelle
 13-92
 13-92
 
-41
+39
 Beschluss
 23.10.2013
 30.10.2013
@@ -3298,7 +3171,7 @@ Beschluss
 25.01.2016
 25.01.2016
 
-42
+40
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -3487,7 +3360,7 @@ BAG-Fundstelle
 16-009
 16-009
 
-43
+41
 Beschluss
 25.01.2016
 27.04.2016
@@ -3772,7 +3645,7 @@ Beschluss
 19.10.2016
 19.10.2016
 
-44
+42
 Inkrafttreten
 01.01.2017
 01.01.2017
@@ -3961,7 +3834,7 @@ BAG-Fundstelle
 16-065
 16-065
 
-45
+43
 Beschluss
 19.10.2016
 19.10.2016
@@ -4246,7 +4119,7 @@ Beschluss
 20.05.2020
 20.05.2020
 
-46
+44
 Inkrafttreten
 01.01.2019
 01.01.2019
@@ -4435,7 +4308,7 @@ BAG-Fundstelle
 20-052
 20-052
 
-47
+45
 Beschluss
 20.05.2020
 20.05.2020
@@ -4720,7 +4593,7 @@ Beschluss
 24.03.2021
 24.03.2021
 
-48
+46
 Inkrafttreten
 01.03.2021
 01.03.2021
@@ -4909,7 +4782,7 @@ BAG-Fundstelle
 21-029
 21-029
 
-49
+47
 Beschluss
 24.03.2021
 24.03.2021
@@ -4927,6 +4800,35 @@ Beschluss
 30.06.2021
 30.06.2021
 30.06.2021
+30.06.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
 
 860.111
 Inkrafttreten
@@ -4946,6 +4848,35 @@ Inkrafttreten
 01.08.2021
 01.08.2021
 01.08.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 Art. 8n
@@ -4964,6 +4895,35 @@ Art. 31h Abs. 1
 Art. 31h Abs. 2
 Art. 31h Abs. 3
 Art. 31i Abs. 4
+Art. 34d Abs. 5
+Art. 8h Abs. 2a
+Art. 8h1
+Art. 8h2
+Art. 8l
+Art. 8l Abs. 1
+Art. 8l Abs. 1, b
+Art. 8l Abs. 1, c
+Art. 8l Abs. 1, d
+Art. 8l Abs. 1, e
+Art. 8l Abs. 2
+Art. 8l Abs. 2, a
+Art. 8l Abs. 2, b
+Art. 8l Abs. 3
+Art. 8l Abs. 4
+Art. 8o
+Art. 10a
+Art. 10a Abs. 1
+Art. 10a Abs. 1, a
+Art. 10a Abs. 1, b
+Art. 10a Abs. 1, c
+Art. 10b
+Art. 10c
+Art. 10d
+Titel 2.1a
+Art. 11c1
+Art. 11d
+Art. 11d Abs. 1
+Art. 12 Abs. 1
 
 Änderung
 eingefügt
@@ -4980,6 +4940,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 
@@ -5000,10 +4989,211 @@ BAG-Fundstelle
 21-057
 21-057
 21-057
+21-061
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
 
 860.111
+Beschluss
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
-50
+48
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+
+Element
+Art. 12 Abs. 2
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 23d Abs. 1
+Art. 24
+Art. 25a
+Art. 25b
+Art. 25c
+Art. 25d
+Titel 3a
+Art. 31a
+Art. 31b
+Art. 31c
+Art. 31d
+Art. 31e
+Art. 31f
+Art. 31g
+Art. 31h
+Art. 31i
+Titel 4.2.4
+Art. 41
+Art. 41a
+Anhang 2
+Anhang 3
+Anhang 4
+Anhang 5
+Art. 34d Abs. 1
+Art. 34e Abs. 1
+Art. 34f Abs. 1
+Art. 34g Abs. 1
+
+Änderung
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Titel geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+22-009
+22-009
+22-009
+22-009
+
+49
+
+860.111
 
 Änderungstabelle - nach Artikel
 Element
@@ -5226,7 +5416,7 @@ BAG-Fundstelle
 14-107
 11-132
 
-51
+860.111
 Element
 Art. 4 Abs. 1
 Art. 4 Abs. 2
@@ -5274,7 +5464,7 @@ Art. 8 Abs. 2, d
 Art. 8 Abs. 2, d
 Art. 8 Abs. 2, e
 
-860.111
+50
 Beschluss
 29.10.2014
 02.11.2011
@@ -5372,8 +5562,8 @@ Inkrafttreten
 Änderung
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -5463,7 +5653,7 @@ BAG-Fundstelle
 21-029
 16-036
 
-860.111
+51
 Element
 Art. 8 Abs. 2, e
 Art. 8 Abs. 2, f
@@ -5511,7 +5701,7 @@ Art. 8d Abs. 1
 Art. 8d Abs. 1
 Art. 8d Abs. 2
 
-52
+860.111
 Beschluss
 24.03.2021
 27.04.2016
@@ -5700,7 +5890,7 @@ BAG-Fundstelle
 21-029
 10-100
 
-53
+860.111
 Element
 Art. 8d Abs. 2
 Art. 8d Abs. 2
@@ -5741,14 +5931,14 @@ Art. 8h Abs. 1, b
 Art. 8h Abs. 1, b
 Art. 8h Abs. 1, b
 Art. 8h Abs. 2
+Art. 8h Abs. 2a
 Art. 8h Abs. 3
+Art. 8h1
+Art. 8h2
 Art. 8i
 Art. 8i Abs. 4
-Art. 8i1
-Art. 8k
-Art. 8k1
 
-860.111
+52
 Beschluss
 04.12.2013
 20.05.2020
@@ -5789,12 +5979,12 @@ Beschluss
 04.12.2013
 20.06.2018
 02.11.2011
+24.11.2021
 02.11.2011
+24.11.2021
+24.11.2021
 23.10.2013
 16.12.2020
-24.03.2021
-23.10.2013
-24.03.2021
 
 Inkrafttreten
 01.01.2014
@@ -5836,12 +6026,12 @@ Inkrafttreten
 01.01.2014
 01.08.2018
 01.01.2012
+01.01.2022
 01.01.2012
+01.01.2022
+01.01.2022
 01.01.2014
 01.03.2021
-01.05.2021
-01.01.2014
-01.05.2021
 
 Änderung
 geändert
@@ -5885,10 +6075,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 14-10
@@ -5930,19 +6120,42 @@ BAG-Fundstelle
 14-10
 18-050
 11-132
+21-122
 11-132
+21-122
+21-122
 13-92
 21-001
-21-029
-13-92
-21-029
 
-860.111
+53
 Element
+Art. 8i1
+Art. 8k
+Art. 8k1
 Art. 8l
+Art. 8l
+Art. 8l Abs. 1
+Art. 8l Abs. 1, b
+Art. 8l Abs. 1, c
+Art. 8l Abs. 1, d
+Art. 8l Abs. 1, e
+Art. 8l Abs. 2
+Art. 8l Abs. 2, a
+Art. 8l Abs. 2, b
+Art. 8l Abs. 3
+Art. 8l Abs. 4
 Art. 8m
 Art. 8n
+Art. 8o
 Art. 10a
+Art. 10a
+Art. 10a Abs. 1
+Art. 10a Abs. 1, a
+Art. 10a Abs. 1, b
+Art. 10a Abs. 1, c
+Art. 10b
+Art. 10c
+Art. 10d
 Art. 11
 Art. 11
 Art. 11
@@ -5958,10 +6171,212 @@ Art. 11b Abs. 1, b
 Art. 11b Abs. 2
 Art. 11b Abs. 3
 Art. 11c
+Titel 2.1a
+Art. 11c1
 Art. 11d
+
+860.111
+Beschluss
+24.03.2021
+23.10.2013
+24.03.2021
+23.10.2013
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+23.10.2013
+24.03.2021
+24.11.2021
+02.11.2011
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+17.09.2003
+20.10.2004
+20.10.2004
+04.06.2008
+14.10.2009
+24.03.2021
+20.10.2004
+02.11.2011
+02.11.2011
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+02.11.2011
+24.11.2021
+24.11.2021
+02.11.2011
+
+Inkrafttreten
+01.05.2021
+01.01.2014
+01.05.2021
+01.01.2014
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2014
+01.05.2021
+01.01.2022
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2004
+01.01.2005
+01.01.2005
+01.07.2008
+01.01.2010
+01.05.2021
+01.01.2005
+01.01.2012
+01.01.2012
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2012
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+21-029
+13-92
+21-029
+13-92
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+13-92
+21-029
+21-122
+11-132
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+21-122
+03-88
+04-82
+04-82
+08-68
+09-123
+21-029
+04-82
+11-132
+11-132
+21-029
+21-029
+21-029
+21-029
+21-029
+11-132
+21-122
+21-122
+11-132
+
+860.111
+Element
+Art. 11d
+Art. 11d Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 12 Abs. 3
+Art. 14
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 2
+Art. 14 Abs. 2
+Art. 14 Abs. 3
 Art. 14 Abs. 3
 Art. 15 Abs. 1
 Art. 15 Abs. 2
@@ -5984,198 +6399,6 @@ Art. 23 Abs. 1
 Art. 23 Abs. 1
 Art. 23 Abs. 2
 Art. 23 Abs. 3
-
-54
-Beschluss
-23.10.2013
-23.10.2013
-24.03.2021
-02.11.2011
-17.09.2003
-20.10.2004
-20.10.2004
-04.06.2008
-14.10.2009
-24.03.2021
-20.10.2004
-02.11.2011
-02.11.2011
-24.03.2021
-24.03.2021
-24.03.2021
-24.03.2021
-24.03.2021
-02.11.2011
-02.11.2011
-22.08.2018
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-21.09.2005
-16.12.2020
-21.09.2005
-21.09.2005
-
-Inkrafttreten
-01.01.2014
-01.01.2014
-01.05.2021
-01.01.2012
-01.01.2004
-01.01.2005
-01.01.2005
-01.07.2008
-01.01.2010
-01.05.2021
-01.01.2005
-01.01.2012
-01.01.2012
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.01.2012
-01.01.2012
-01.12.2018
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.03.2021
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.01.2006
-01.03.2021
-01.01.2006
-01.01.2006
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-13-92
-13-92
-21-029
-11-132
-03-88
-04-82
-04-82
-08-68
-09-123
-21-029
-04-82
-11-132
-11-132
-21-029
-21-029
-21-029
-21-029
-21-029
-11-132
-11-132
-18-060
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-21-001
-05-110
-05-110
-21-001
-05-110
-05-110
-05-110
-05-110
-05-110
-05-110
-05-110
-21-001
-05-110
-05-110
-21-001
-05-110
-05-110
-
-55
-Element
 Art. 23 Abs. 3
 Art. 23 Abs. 4
 Art. 23 Abs. 4
@@ -6186,6 +6409,201 @@ Art. 23c
 Art. 23d
 Art. 23d Abs. 1
 Art. 23d Abs. 1
+Art. 23d Abs. 1
+Art. 24
+
+54
+Beschluss
+24.11.2021
+24.11.2021
+24.11.2021
+24.11.2021
+22.08.2018
+24.11.2021
+16.12.2020
+24.11.2021
+16.12.2020
+24.11.2021
+16.12.2020
+24.11.2021
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+21.09.2005
+16.12.2020
+21.09.2005
+16.12.2020
+02.11.2011
+02.11.2011
+02.11.2011
+02.11.2011
+02.11.2011
+19.10.2016
+16.12.2020
+24.11.2021
+24.11.2021
+
+Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.12.2018
+01.01.2022
+01.03.2021
+01.01.2022
+01.03.2021
+01.01.2022
+01.03.2021
+01.01.2022
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.03.2021
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.01.2006
+01.03.2021
+01.01.2006
+01.03.2021
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2017
+01.03.2021
+01.01.2022
+01.01.2022
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+21-122
+21-122
+21-122
+21-122
+18-060
+21-122
+21-001
+21-122
+21-001
+21-122
+21-001
+21-122
+21-001
+21-001
+21-001
+21-001
+21-001
+05-110
+05-110
+21-001
+05-110
+05-110
+05-110
+05-110
+05-110
+05-110
+05-110
+21-001
+05-110
+05-110
+21-001
+05-110
+05-110
+21-001
+05-110
+21-001
+11-132
+11-132
+11-132
+11-132
+11-132
+16-063
+21-001
+21-122
+21-122
+
+55
+Element
+Art. 25a
 Art. 25a
 Art. 25a Abs. 1
 Art. 25a Abs. 1
@@ -6221,20 +6639,20 @@ Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
 Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, f
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
+Art. 25a Abs. 1, g
 
 860.111
 Beschluss
-16.12.2020
-21.09.2005
-16.12.2020
 02.11.2011
-02.11.2011
-02.11.2011
-02.11.2011
-02.11.2011
-19.10.2016
-16.12.2020
-02.11.2011
+24.11.2021
 16.12.2020
 30.06.2021
 29.05.2013
@@ -6269,19 +6687,19 @@ Beschluss
 17.09.2014
 16.09.2015
 19.10.2016
+13.12.2017
+14.11.2018
+30.10.2019
+09.12.2020
+29.05.2013
+04.12.2013
+17.09.2014
+16.09.2015
+19.10.2016
 
 Inkrafttreten
-01.03.2021
-01.01.2006
-01.03.2021
 01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2017
-01.03.2021
-01.01.2012
+01.01.2022
 01.03.2021
 01.08.2021
 01.01.2013
@@ -6316,19 +6734,28 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2013
+01.01.2014
+01.01.2015
+01.01.2016
+01.01.2017
 
 Änderung
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
-eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6365,19 +6792,19 @@ geändert
 geändert
 
 BAG-Fundstelle
-21-001
-05-110
-21-001
 11-132
-11-132
-11-132
-11-132
-11-132
-16-063
-21-001
-11-132
+21-122
 21-001
 21-057
+13-44
+14-10
+14-85
+15-79
+16-065
+17-068
+18-080
+19-064
+20-135
 13-44
 14-10
 14-85
@@ -6413,15 +6840,6 @@ BAG-Fundstelle
 
 860.111
 Element
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, f
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
-Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
 Art. 25a Abs. 1, g
@@ -6458,6 +6876,15 @@ Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
 Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, l
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
+Art. 25a Abs. 1, m
 
 56
 Beschluss
@@ -6650,15 +7077,6 @@ BAG-Fundstelle
 
 57
 Element
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, l
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
-Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
 Art. 25a Abs. 1, m
@@ -6666,7 +7084,9 @@ Art. 25a Abs. 1, m
 Art. 25a Abs. 3
 Art. 25a Abs. 3
 Art. 25b
+Art. 25b
 Art. 25b Abs. 1
+Art. 25c
 Art. 25c
 Art. 25c Abs. 1
 Art. 25c Abs. 2, a
@@ -6674,6 +7094,7 @@ Art. 25c Abs. 2, b
 Art. 25c Abs. 2, c
 Art. 25c Abs. 3
 Art. 25c Abs. 3
+Art. 25d
 Art. 25d
 Art. 25d Abs. 1
 Art. 25d Abs. 2
@@ -6693,8 +7114,14 @@ Art. 29 Abs. 2
 Art. 30 Abs. 2
 Art. 31 Abs. 1
 Titel 3a
+Titel 3a
+Art. 31a
 Art. 31a
 Art. 31b
+Art. 31b
+Art. 31c
+Art. 31c
+Art. 31d
 
 860.111
 Beschluss
@@ -6702,20 +7129,13 @@ Beschluss
 14.11.2018
 30.10.2019
 09.12.2020
-29.05.2013
-04.12.2013
-17.09.2014
-16.09.2015
-19.10.2016
-13.12.2017
-14.11.2018
-30.10.2019
-09.12.2020
 14.11.2018
 30.06.2021
 02.11.2011
+24.11.2021
 14.11.2018
 02.11.2011
+24.11.2021
 30.06.2021
 30.10.2019
 30.10.2019
@@ -6723,6 +7143,7 @@ Beschluss
 14.11.2018
 30.06.2021
 02.11.2011
+24.11.2021
 13.12.2017
 13.12.2017
 13.12.2017
@@ -6741,7 +7162,13 @@ Beschluss
 16.12.2020
 16.12.2020
 23.10.2013
+24.11.2021
 23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
+23.10.2013
+24.11.2021
 23.10.2013
 
 Inkrafttreten
@@ -6749,20 +7176,13 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
-01.01.2013
-01.01.2014
-01.01.2015
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
 01.01.2019
 01.08.2021
 01.01.2012
+01.01.2022
 01.01.2019
 01.04.2012
+01.01.2022
 01.08.2021
 01.01.2020
 01.01.2020
@@ -6770,6 +7190,7 @@ Inkrafttreten
 01.01.2019
 01.08.2021
 01.04.2012
+01.01.2022
 01.04.2018
 01.04.2018
 01.04.2018
@@ -6788,7 +7209,13 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.01.2014
+01.01.2022
 01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
+01.01.2014
+01.01.2022
 01.01.2014
 
 Änderung
@@ -6796,11 +7223,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
+eingefügt
+aufgehoben
 geändert
-geändert
-geändert
-geändert
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -6808,15 +7237,7 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
+aufgehoben
 geändert
 aufgehoben
 aufgehoben
@@ -6835,7 +7256,13 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 
 BAG-Fundstelle
@@ -6843,20 +7270,13 @@ BAG-Fundstelle
 18-080
 19-064
 20-135
-13-44
-14-10
-14-85
-15-79
-16-065
-17-068
-18-080
-19-064
-20-135
 18-080
 21-057
 11-132
+21-122
 18-080
 11-132 | 12-9
+21-122
 21-057
 19-064
 19-064
@@ -6864,6 +7284,7 @@ BAG-Fundstelle
 18-080
 21-057
 11-132 | 12-9
+21-122
 17-071
 17-071
 17-071
@@ -6882,22 +7303,32 @@ BAG-Fundstelle
 21-001
 21-001
 13-91
+21-122
 13-91
+21-122
+13-91
+21-122
+13-91
+21-122
 13-91
 
 860.111
 Element
-Art. 31c
 Art. 31d
+Art. 31e
 Art. 31e
 Art. 31e Abs. 1
 Art. 31e Abs. 1
 Art. 31f
+Art. 31f
 Art. 31g
+Art. 31g
+Art. 31h
 Art. 31h
 Art. 31h Abs. 1
 Art. 31h Abs. 2
 Art. 31h Abs. 3
+Art. 31i
 Art. 31i
 Art. 31i Abs. 1
 Art. 31i Abs. 4
@@ -6928,25 +7359,25 @@ Art. 33 Abs. 2, c
 Art. 33 Abs. 2, c
 Art. 33 Abs. 3
 Art. 33 Abs. 3, a
-Art. 33 Abs. 3, b
-Art. 33 Abs. 3, b
-Art. 33 Abs. 3, c
-Art. 33 Abs. 3, d
 
 58
 Beschluss
+24.11.2021
 23.10.2013
-23.10.2013
-23.10.2013
+24.11.2021
 29.10.2014
 30.06.2021
 23.10.2013
+24.11.2021
 23.10.2013
+24.11.2021
 23.10.2013
+24.11.2021
 30.06.2021
 30.06.2021
 30.06.2021
 23.10.2013
+24.11.2021
 16.12.2020
 29.10.2014
 30.06.2021
@@ -6976,24 +7407,24 @@ Beschluss
 02.11.2011
 20.10.2004
 20.10.2004
-20.10.2004
-04.12.2013
-20.10.2004
-20.10.2004
 
 Inkrafttreten
+01.01.2022
 01.01.2014
-01.01.2014
-01.01.2014
+01.01.2022
 01.01.2015
 01.08.2021
 01.01.2014
+01.01.2022
 01.01.2014
+01.01.2022
 01.01.2014
+01.01.2022
 01.08.2021
 01.08.2021
 01.08.2021
 01.01.2014
+01.01.2022
 01.03.2021
 01.01.2015
 01.08.2021
@@ -7023,24 +7454,24 @@ Inkrafttreten
 01.01.2012
 01.01.2005
 01.01.2005
-01.01.2005
-01.01.2015
-01.01.2005
-01.01.2005
 
 Änderung
+aufgehoben
 eingefügt
-eingefügt
-eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -7070,24 +7501,24 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+21-122
 13-91
-13-91
-13-91
+21-122
 14-107
 21-057
 13-91
+21-122
 13-91
+21-122
 13-91
+21-122
 21-057
 21-057
 21-057
 13-91
+21-122
 21-001
 14-107
 21-057
@@ -7117,13 +7548,13 @@ BAG-Fundstelle
 11-132
 04-82
 04-82
-04-82
-14-10
-04-82
-04-82
 
 59
 Element
+Art. 33 Abs. 3, b
+Art. 33 Abs. 3, b
+Art. 33 Abs. 3, c
+Art. 33 Abs. 3, d
 Art. 33 Abs. 3, d
 Art. 33 Abs. 5
 Titel 4.2.2
@@ -7132,6 +7563,7 @@ Art. 33a
 Titel 4.2.3
 Art. 33b
 Art. 33b
+Titel 4.2.4
 Titel 4.2.4
 Art. 34
 Art. 34 Abs. 1
@@ -7164,14 +7596,13 @@ Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 34 Abs. 4
 Art. 34 Abs. 4
-Art. 34 Abs. 5
-Art. 34a
-Art. 34a
-Art. 34a Abs. 1
-Art. 34a Abs. 1, a
 
 860.111
 Beschluss
+20.10.2004
+04.12.2013
+20.10.2004
+20.10.2004
 02.11.2011
 16.12.2020
 19.10.2016
@@ -7181,6 +7612,7 @@ Beschluss
 02.11.2011
 19.10.2016
 19.10.2016
+24.11.2021
 19.10.2016
 19.09.2012
 04.12.2013
@@ -7212,13 +7644,12 @@ Beschluss
 25.01.2016
 21.09.2005
 02.11.2011
-04.12.2013
-04.12.2013
-19.10.2016
-29.10.2014
-29.10.2014
 
 Inkrafttreten
+01.01.2005
+01.01.2015
+01.01.2005
+01.01.2005
 01.01.2012
 01.03.2021
 01.01.2017
@@ -7228,6 +7659,7 @@ Inkrafttreten
 01.01.2012
 01.01.2017
 01.01.2017
+01.01.2022
 01.01.2017
 01.01.2013
 01.01.2015
@@ -7259,13 +7691,12 @@ Inkrafttreten
 01.01.2016
 01.01.2006
 01.01.2013
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2015
-01.01.2015
 
 Änderung
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -7275,6 +7706,7 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -7306,13 +7738,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
 
 BAG-Fundstelle
+04-82
+14-10
+04-82
+04-82
 11-132
 21-001
 16-063
@@ -7322,6 +7753,7 @@ BAG-Fundstelle
 11-132
 16-063
 16-063
+21-122
 16-063
 12-78
 14-10
@@ -7353,14 +7785,14 @@ BAG-Fundstelle
 16-009
 05-110
 11-132
-14-10
-14-10
-16-063
-14-107
-14-107
 
 860.111
 Element
+Art. 34 Abs. 5
+Art. 34a
+Art. 34a
+Art. 34a Abs. 1
+Art. 34a Abs. 1, a
 Art. 34a Abs. 1, b
 Art. 34a Abs. 3
 Art. 34a Abs. 3
@@ -7374,7 +7806,10 @@ Art. 34d Abs. 1
 Art. 34d Abs. 1
 Art. 34d Abs. 1
 Art. 34d Abs. 1
+Art. 34d Abs. 1
+Art. 34d Abs. 5
 Art. 34e
+Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34e Abs. 1
@@ -7384,11 +7819,13 @@ Art. 34f Abs. 1
 Art. 34f Abs. 1
 Art. 34f Abs. 1
 Art. 34f Abs. 1
+Art. 34f Abs. 1
 Art. 34g
 Art. 34g Abs. 1
 Art. 34g Abs. 1
 Art. 34g Abs. 1
 Art. 34g Abs. 1
+Art. 34g Abs. 1
 Art. 36
 Art. 36
 Art. 36 Abs. 1
@@ -7396,19 +7833,14 @@ Art. 36 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 1
 Art. 36a
-Art. 36a
-Art. 36a Abs. 1
-Art. 36a Abs. 2
-Art. 36b
-Art. 36b Abs. 1
-Art. 37
-Art. 37
-Art. 37
-Art. 38
-Art. 38 Abs. 1
 
 60
 Beschluss
+04.12.2013
+04.12.2013
+19.10.2016
+29.10.2014
+29.10.2014
 29.10.2014
 04.05.2015
 25.01.2016
@@ -7422,21 +7854,26 @@ Beschluss
 08.02.2019
 03.02.2020
 29.01.2021
+01.02.2022
+30.06.2021
 19.10.2016
 09.02.2018
 08.02.2019
 03.02.2020
 29.01.2021
+01.02.2022
 19.10.2016
 09.02.2018
 08.02.2019
 03.02.2020
 29.01.2021
+01.02.2022
 19.10.2016
 09.02.2018
 08.02.2019
 03.02.2020
 29.01.2021
+01.02.2022
 27.10.2010
 02.11.2011
 02.11.2011
@@ -7444,18 +7881,13 @@ Beschluss
 19.10.2016
 16.12.2020
 02.11.2011
-19.10.2016
-23.10.2013
-23.10.2013
-19.10.2016
-16.12.2020
-02.11.2011
-02.11.2011
-19.10.2016
-19.10.2016
-20.10.2004
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2016
@@ -7469,21 +7901,26 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
+01.01.2022
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2011
 01.01.2013
 01.01.2013
@@ -7491,18 +7928,13 @@ Inkrafttreten
 01.01.2017
 01.03.2021
 01.01.2013
-01.01.2017
-01.01.2014
-01.01.2014
-01.01.2017
-01.03.2021
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2017
-01.01.2005
 
 Änderung
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -7516,17 +7948,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -7538,18 +7975,13 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
 
 BAG-Fundstelle
+14-10
+14-10
+16-063
+14-107
+14-107
 14-107
 15-40
 16-009
@@ -7563,21 +7995,26 @@ BAG-Fundstelle
 19-006
 20-016
 21-013
+22-009
+21-061
 16-063
 18-016
 19-006
 20-016
 21-013
+22-009
 16-063
 18-016
 19-006
 20-016
 21-013
+22-009
 16-063
 18-016
 19-006
 20-016
 21-013
+22-009
 10-100
 11-132
 11-132
@@ -7585,19 +8022,19 @@ BAG-Fundstelle
 16-063
 21-001
 11-132
-16-063
-13-92
-13-92
-16-063
-21-001
-11-132
-11-132
-16-063
-16-063
-04-82
 
 61
 Element
+Art. 36a
+Art. 36a Abs. 1
+Art. 36a Abs. 2
+Art. 36b
+Art. 36b Abs. 1
+Art. 37
+Art. 37
+Art. 37
+Art. 38
+Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1
@@ -7633,19 +8070,19 @@ Art. 40a
 Art. 40a Abs. 4
 Titel 4.2.5
 Art. 41
-Art. 41
-Art. 41 Abs. 1
-Art. 41 Abs. 2
-Art. 41 Abs. 3
-Art. 41a
-Art. 41a
-Art. 41a Abs. 1
-Art. 41a Abs. 1
-Art. 41a Abs. 1
-Titel 4.2.6
 
 860.111
 Beschluss
+19.10.2016
+23.10.2013
+23.10.2013
+19.10.2016
+16.12.2020
+02.11.2011
+02.11.2011
+19.10.2016
+19.10.2016
+20.10.2004
 02.11.2011
 19.09.2012
 04.12.2013
@@ -7681,18 +8118,18 @@ Beschluss
 19.09.2012
 19.10.2016
 20.10.2004
-19.10.2016
-16.12.2020
-16.12.2020
-20.10.2004
-20.10.2004
-19.10.2016
-19.09.2012
-23.10.2013
-22.08.2018
-19.10.2016
 
 Inkrafttreten
+01.01.2017
+01.01.2014
+01.01.2014
+01.01.2017
+01.03.2021
+01.01.2013
+01.01.2013
+01.01.2017
+01.01.2017
+01.01.2005
 01.01.2013
 01.01.2013
 01.01.2014
@@ -7728,18 +8165,18 @@ Inkrafttreten
 01.01.2013
 01.01.2017
 01.01.2005
-01.01.2017
-01.03.2021
-01.03.2021
-01.01.2005
-01.01.2005
-01.01.2017
-01.01.2013
-01.01.2014
-01.12.2018
-01.01.2017
 
 Änderung
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -7775,18 +8212,18 @@ aufgehoben
 geändert
 eingefügt
 Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+16-063
+13-92
+13-92
+16-063
+21-001
+11-132
+11-132
+16-063
+16-063
+04-82
 11-132
 12-78
 14-10
@@ -7822,19 +8259,21 @@ BAG-Fundstelle
 12-78
 16-063
 04-82
-16-063
-21-001
-21-001
-04-82
-04-82
-16-063
-12-78
-13-92
-18-060
-16-063
 
 860.111
 Element
+Art. 41
+Art. 41
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 41 Abs. 3
+Art. 41a
+Art. 41a
+Art. 41a
+Art. 41a Abs. 1
+Art. 41a Abs. 1
+Art. 41a Abs. 1
+Titel 4.2.6
 Titel 4.2.6
 Art. 41b
 Art. 41b
@@ -7868,21 +8307,21 @@ Art. 44 Abs. 5
 Art. 45 Abs. 3
 Art. 45 Abs. 4
 Titel T1
-Art. T1-1
-Titel T2
-Art. T2-1
-Titel T3
-Art. T3-1
-Titel T4
-Art. T4-1
-Titel T5
-Art. T5-1
-Titel T6
-Art. T6-1
-Titel T7
 
 62
 Beschluss
+19.10.2016
+24.11.2021
+16.12.2020
+16.12.2020
+20.10.2004
+20.10.2004
+19.10.2016
+24.11.2021
+19.09.2012
+23.10.2013
+22.08.2018
+19.10.2016
 20.06.2018
 02.11.2011
 30.10.2013
@@ -7916,20 +8355,20 @@ Beschluss
 20.10.2004
 20.10.2004
 21.09.2005
-21.09.2005
-04.06.2008
-04.06.2008
-02.11.2011
-02.11.2011
-23.10.2013
-23.10.2013
-27.04.2016
-27.04.2016
-19.10.2016
-19.10.2016
-20.05.2020
 
 Inkrafttreten
+01.01.2017
+01.01.2022
+01.03.2021
+01.03.2021
+01.01.2005
+01.01.2005
+01.01.2017
+01.01.2022
+01.01.2013
+01.01.2014
+01.12.2018
+01.01.2017
 01.08.2018
 01.01.2012
 01.01.2014
@@ -7963,20 +8402,20 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2006
-01.01.2006
-01.07.2008
-01.07.2008
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.05.2016
-01.05.2016
-01.01.2017
-01.01.2017
-01.07.2020
 
 Änderung
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 eingefügt
 Titel geändert
@@ -8008,22 +8447,22 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+16-063
+21-122
+21-001
+21-001
+04-82
+04-82
+16-063
+21-122
+12-78
+13-92
+18-060
+16-063
 18-050
 11-132
 13-92
@@ -8057,6 +8496,146 @@ BAG-Fundstelle
 04-82
 04-82
 05-110
+
+63
+Element
+Art. T1-1
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
+Titel T5
+Art. T5-1
+Titel T6
+Art. T6-1
+Titel T7
+Art. T7-1
+Art. T7-2
+Anhang 1
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 4
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 5
+Anhang 6
+Anhang 6
+
+860.111
+Beschluss
+21.09.2005
+04.06.2008
+04.06.2008
+02.11.2011
+02.11.2011
+23.10.2013
+23.10.2013
+27.04.2016
+27.04.2016
+19.10.2016
+19.10.2016
+20.05.2020
+20.05.2020
+20.05.2020
+02.11.2011
+13.12.2017
+02.11.2011
+23.10.2013
+16.09.2015
+09.11.2016
+24.11.2021
+23.10.2013
+09.11.2016
+24.11.2021
+23.10.2013
+09.11.2016
+24.11.2021
+23.10.2013
+09.11.2016
+24.11.2021
+23.10.2013
+20.06.2018
+
+Inkrafttreten
+01.01.2006
+01.07.2008
+01.07.2008
+01.01.2012
+01.01.2012
+01.01.2014
+01.01.2014
+01.05.2016
+01.05.2016
+01.01.2017
+01.01.2017
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2012
+01.04.2018
+01.01.2012
+01.01.2014
+01.12.2015
+01.01.2017
+01.01.2022
+01.01.2014
+01.01.2017
+01.01.2022
+01.01.2014
+01.01.2017
+01.01.2022
+01.01.2014
+01.01.2017
+01.01.2022
+01.01.2014
+01.08.2018
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+aufgehoben
+
+BAG-Fundstelle
 05-110
 08-68
 08-68
@@ -8069,82 +8648,6 @@ BAG-Fundstelle
 16-063
 16-063
 20-052
-
-63
-Element
-Art. T7-1
-Art. T7-2
-Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 3
-Anhang 3
-Anhang 4
-Anhang 4
-Anhang 5
-Anhang 5
-Anhang 6
-Anhang 6
-
-860.111
-Beschluss
-20.05.2020
-20.05.2020
-02.11.2011
-13.12.2017
-02.11.2011
-23.10.2013
-16.09.2015
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-09.11.2016
-23.10.2013
-20.06.2018
-
-Inkrafttreten
-01.07.2020
-01.07.2020
-01.01.2012
-01.04.2018
-01.01.2012
-01.01.2014
-01.12.2015
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.01.2017
-01.01.2014
-01.08.2018
-
-Änderung
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-eingefügt
-Inhalt geändert
-Inhalt geändert
-aufgehoben
-
-BAG-Fundstelle
 20-052
 20-052
 11-132
@@ -8153,182 +8656,15 @@ BAG-Fundstelle
 13-91
 15-69
 16-077
+21-122
 13-91
 16-077
+21-122
 13-92
 16-077
+21-122
 13-91
 16-077
+21-122
 13-92
 18-050
-
-1
-
-860.111-A2
-
-Anhang 2 zu Artikel 31a
-(Stand 01.01.2017)
-
-Nicht universitäre Gesundheitsberufe sind:
-a Berufliche Grundbildung (Sekundarstufe II):
-1. Assistentin Gesundheit und Soziales EBA und Assistent Gesundheit und
-Soziales EBA
-2. Fachfrau Gesundheit EFZ und Fachmann Gesundheit EFZ
-b Höhere Berufsbildung (Höhere Fachschule):
-1. Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF
-2. Diplomierte Aktivierungsfachfrau HF und diplomierter Aktivierungsfachmann HF
-3. Eidgenössischer Fachausweis für Fachfrau Langzeitpflege und
--betreuung und Eidgenössischer Fachausweis für Fachmann Langzeitpflege und -betreuung
-c Fachhochschulbildung (Fachhochschule):
-1. Bachelor of Science in Pflege
-2. Bachelor of Science in Physiotherapie
-3. Bachelor of Science in Ergotherapie
-d Weiterbildungen:
-1. Diplomierte Gesundheitsschwester und diplomierter Gesundheitspfleger
-(NDS HF Pflege, Gesundheitsförderung und Prävention)
-2. Diplomierte Pflegefachfrau Pflegeberatung und diplomierter Pflegefachmann Pflegeberatung (NDS HF Pflegeberatung)
-3. NDK Psychiatrische Pflege und Betreuung
-4. CAS Psychiatrische Pflege
-5. CAS Verbesserung der psychischen Gesundheit
-6. CAS Suizidprävention
-7. CAS HES-SO in Psychogeriatrie
-
-2
-
-860.111-A2
-8. DAS Psychische Gesundheit
-9. MAS Mental Health
-
-1
-
-860.111-A3
-
-Anhang 3 zu Artikel 31b Absatz 4
-(Stand 01.01.2017)
-
-Für die Gesundheitsberufe gemäss Anhang 2 geltenden folgende Standards:
-Berufsgruppe
-
-Standard in Anzahl Wochen
-
-Berufsgruppe Pflege und Betreuung, umfassend die Berufe:
-–
-–
-–
-–
-
-Assistentin und Assistent Gesundheit und Soziales EBA
-Fachfrau und Fachmann Gesundheit EFZ
-8.5 (Wohn- und Pflegeheime)
-Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF 5.9 (Spitex-Organisationen)
-Bachelor of Science in Pflege
-
-1
-
-860.111-A4
-
-Anhang 4 zu Artikel 31c Absatz 2
-(Stand 01.01.2017)
-
-Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 2
-werden folgendermassen gewichtet:
-Ausbildungsgewicht
-Berufswahlvorbereitung
-Einblickstag Gesundheitsberufe
-Berufswahlpraktika Gesundheitsberufe
-Berufliche Grundbildung
-Assistentin und Assistent Gesundheit und Soziales EBA
-Fachfrau und Fachmann Gesundheit EFZ
-Fachfrau und Fachmann Gesundheit EFZ mit Kurs Erweiterte Allgemeinbildung
-Fachfrau und Fachmann Gesundheit EFZ mit integrierter Berufsmaturität
-Fachfrau und Fachmann Gesundheit Erwachsene EFZ
-Berufspraktikum Fachmittelschule FMS
-Praktikum Fachmaturität Gesundheit
-Höhere Berufsbildung
-Eignungspraktikum Höhere Fachschule Pflege
-Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF
-Diplomierte Pflegefachfrau HF und diplomierter Pflegefachmann HF (verkürzte Ausbildung)
-Diplomierte Aktivierungsfachfrau HF und diplomierter Aktivierungsfachmann HF
-Fachhochschulbildung
-Diplomierte Pflegefachfrau FH und diplomierter Pflegefachmann FH Bachelor of Science in Pflege
-
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-1.0
-
-1.0
-
-1
-
-860.111-A5
-
-Anhang 5 zu Artikel 31d Absatz 3
-(Stand 01.01.2017)
-
-Die Aus- und Weiterbildungen in den Gesundheitsberufen gemäss Anhang 2
-werden folgendermassen abgegolten:
-Abgeltung pro Lehrstelle oder Ausbildungsgang
-Berufswahlvorbereitung
-Einblickstag Gesundheitsberufe
-Berufswahlpraktika Gesundheitsberufe
-Berufliche Grundbildung
-Assistentin und Assistent Gesundheit
-und Soziales EBA
-Fachfrau und Fachmann Gesundheit
-EFZ
-Fachfrau und Fachmann Gesundheit
-EFZ mit Kurs Erweiterte Allgemeinbildung
-Fachfrau und Fachmann Gesundheit
-EFZ mit integrierter Berufsmaturität
-Fachfrau und Fachmann Gesundheit
-Erwachsene EFZ
-Berufspraktikum Fachmittelschule
-FMS
-Praktikum Fachmaturität Gesundheit
-Höhere Berufsbildung
-Eignungspraktikum Höhere Fachschule Pflege
-Diplomierte Pflegefachfrau HF und
-diplomierter Pflegefachmann HF
-Diplomierte Pflegefachfrau HF und
-diplomierter Pflegefachmann HF
-(verkürzte Ausbildung)
-Diplomierte Aktivierungsfachfrau HF
-und diplomierter Aktivierungsfachmann HF
-Fachhochschulbildung
-Zusatzmodule A
-Bachelor of Science in Pflege
-
-Abgeltung pro Ausbildungswoche in CHF
-
-Abgeltung pro
-Ausbildungstag in
-CHF
-190.00
-95.00
-
-75.34
-57.89
-
-240.05
-273.22
-87.46
-235.00
-0.00
-
-150.00
-300.00
-300.00
-
-300.00
-
-0.00
-450.00
