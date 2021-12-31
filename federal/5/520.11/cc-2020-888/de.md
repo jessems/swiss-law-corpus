@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2021-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210602/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210602-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Zivilschutz
 
 (Zivilschutzverordnung, ZSV)
 
-vom 11. November 2020 (Stand am 2. Juni 2021)
+vom 11. November 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -95,7 +95,7 @@ Die Entscheide der UC lauten:
 
 - a. schutzdiensttauglich;
 - b. schutzdiensttauglich ohne Führen von Motorfahrzeugen des Zivilschutzes;
-- c. zurückgestellt bis ...;
+- c. zurückgestellt bis …;
 - d. schutzdienstuntauglich.
 
 <sup>2</sup> Personen, deren Schutzdiensttauglichkeit im Zeitpunkt der Beurteilung unklar ist oder nicht abschliessend beurteilt werden kann, werden zurückgestellt. Die Gesamtdauer der Zurückstellung darf nicht mehr als zwei Jahre betragen.
@@ -1265,7 +1265,7 @@ Anhang 3
 
 ## Personalien
 
-- 1. AHV-Versichertennummer, neu
+- 1. AHV-Nummer, neu
 - 2. AHV-Nummer, alt
 - 3. Name
 - 4. Vornamen
@@ -1372,7 +1372,7 @@ II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^13]
+…[^13]
 
 [^1]: SR 520.1
 [^2]: SR 511.12
@@ -1382,8 +1382,8 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^6]: SR 834.1
 [^7]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
 [^8]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
-[^9]: [AS 2003 5147, 2006 4705 Ziff. II 41, 2008 2887 Art. 15, 2009 6667 Anhang 36 Ziff. 7, 2011 5903, 2012 6493 Anhang 2 Ziff. 3, 2015 195, 2018 641 Ziff. III]
-[^10]: [AS 2003 5161, 2012 449, 2015 3933]
-[^11]: [AS 2008 2887, 2015 195 Anhang Ziff. 2]
-[^12]: [AS 2003 5179, 2005 2885 Anhang Ziff. 6, 2012 6493 Anhang 2 Ziff. 4]
+[^9]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
+[^10]: [AS 2003 5161; 2012 449; 2015 3933]
+[^11]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
+[^12]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
 [^13]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
