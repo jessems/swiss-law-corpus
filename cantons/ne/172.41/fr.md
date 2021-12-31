@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2020-12-31"
-source: "https://www.lexfind.ch/tolv/200550/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le fonds d'aide aux communes (LFAC)
 
 Etat au
-31 décembre 2020
+1er janvier 2022
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
@@ -263,9 +263,9 @@ diminuer la part due par les communes au titre de l'article 29, alinéa 1 de la 
 sur les transports publics (LTP), du 1er octobre 19968).
 
 Disposition transitoire à la modification du 27 mars 20199)
-Les fonds mis à contribution pour le financement en 2020 et en 2021 de
-l’allocation temporaire répartie entre les communes au prorata de la population
-et en fonction de l’altitude à laquelle cette dernière réside.
+Pour les années 2020 à 2023, le fonds est mis à contribution pour le financement
+de l’allocation temporaire répartie entre les communes au prorata de la
+population et en fonction de l’altitude à laquelle cette dernière réside.
 
 8)
 9)
@@ -273,4 +273,5 @@ et en fonction de l’altitude à laquelle cette dernière réside.
 4
 
 RSN 765.1
-FO 2019 N° 15
+FO 2019 N° 15 et modifié par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier
+2022
