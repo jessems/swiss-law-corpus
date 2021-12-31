@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Loi fédérale du 9 octobre 1992 sur la protection des topographies de produits semi-conducteurs (Loi sur les topographies, LTo)"
 short: "LTo"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20170101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des topographies <br>de produits semi-conduc
 
 (Loi sur les topographies, LTo)
 
-du 9 octobre 1992 (Etat le 1<sup>er</sup> janvier 2017)
+du 9 octobre 1992 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -44,7 +44,7 @@ La présente loi s’applique:
 - b. aux topographies qui ont été mises en circulation pour la première fois en Suisse;
 - c. aux topographies qui sont protégées en Suisse en vertu de traités internationaux.
 
-<sup>2</sup> Le Conseil fédéral peut étendre le champ d’application de tout ou partie de la présente loi à des topographies d’autres producteurs étrangers s’il est établi que la réciprocité est ou sera accordée par l’Etat où le producteur a sa résidence habituelle ou son établissement commercial, ou par l’Etat où la topographie a été mise en circulation pour la première fois.
+<sup>2</sup> Le Conseil fédéral peut étendre le champ d’application de tout ou partie de la présente loi à des topographies d’autres producteurs étrangers s’il est établi que la réciprocité est ou sera accordée par l’État où le producteur a sa résidence habituelle ou son établissement commercial, ou par l’État où la topographie a été mise en circulation pour la première fois.
 
 <sup>3</sup> Les accords internationaux sont réservés.
 
@@ -60,7 +60,7 @@ La présente loi s’applique:
 
 Les droits sur les topographies sont cessibles et transmissibles par succession.
 
-## Section 3 Etendue de la protection
+## Section 3 Étendue de la protection
 
 ###### Art. 5 Droits d’exploitation
 
@@ -69,7 +69,7 @@ Le producteur a le droit exclusif:
 - a. de copier la topographie par quelque moyen et sous quelque forme que ce soit;
 - b.[^4] de proposer au public, d’aliéner, de louer, de prêter ou de mettre de quelque autre manière en circulation, ou d’importer, d’exporter ou de faire transiter à ces fins la topographie ou des copies de celle-ci.
 
-###### Art. 6 Epuisement de droits
+###### Art. 6 Épuisement de droits
 
 Les exemplaires de la topographie qui ont été aliénés par le producteur ou avec son consentement peuvent l’être à nouveau ou, de quelque autre manière, être mis en circulation.
 
@@ -117,9 +117,9 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 
 <sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
 
-###### Art. 12[^7] Intervention de l’Administration des douanes
+###### Art. 12[^7] Intervention de l’Office fédéral de la douane et de la sécurité des frontières
 
-L’intervention de l’Administration des douanes est régie par les art. 75 à 77*h*de la loi du 9 octobre 1992 sur le droit d’auteur[^8].
+L’intervention de l’Office fédéral de la douane et de la sécurité des frontières est régie par les art. 75 à 77*h* de la loi du 9 octobre 1992 sur le droit d’auteur[^8].
 
 # Chapitre 2 Registre des topographies
 
@@ -204,16 +204,16 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 Date de l’entrée en vigueur:[^14] 1<sup>er</sup> juillet 1993 <br>Art. 17: 1<sup>er</sup> janvier 1994
 
 [^1]: RS 101
-[^2]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^2]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^3]: FF 1989 III 465
-[^4]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^5]: RS 231.1
-[^6]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^7]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^6]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^7]: Nouvelle teneur selon le ch. I 2 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^8]: RS 231.1
-[^9]: Nouvelle expression selon le ch. 3 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-[^10]: Nouvelle expression selon le ch. 4 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: Introduit par le ch. 3 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-[^12]: Abrogé par le ch. 20 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^9]: Nouvelle expression selon l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^10]: Nouvelle expression selon l’annexe ch. 4 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: Introduit par l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^12]: Abrogé par l’annexe ch. 20 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^13]: RS 231.1
 [^14]: ACF du 26 avr. 1993
