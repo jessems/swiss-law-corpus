@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 short: "GTG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2003-705-20180101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2003-705-20220101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über die Gentechnik im Ausserhumanbereich
 
 (Gentechnikgesetz, GTG)
 
-vom 21. März 2003 (Stand am 1. Januar 2018)
+vom 21. März 2003 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 74 Absatz 1, 104 Absätze 2 und 3 Buchstabe b, 118 Absatz 2 Buchstabe a und 120 Absatz 2 der Bundesverfassung[^1],[^2] <br>in Ausführung des Übereinkommens vom 5. Juni 1992[^3] über die Biologische Vielfalt <br>und des Protokolls von Cartagena vom 29. Januar 2000[^4] über die biologische <br>Sicherheit zum Übereinkommen über die biologische Vielfalt, <br>nach Einsicht in die Botschaft des Bundesrates vom 1. März 2000[^5] <br>und in den Bericht der Kommission für Wissenschaft, Bildung und Kultur <br>des Ständerates vom 30. April 2001[^6],[^7]
+gestützt auf die Artikel 74 Absatz 1, 104 Absätze 2 und 3 Buchstabe b, 118 Absatz 2 Buchstabe a und 120 Absatz 2 der Bundesverfassung[^1],[^2] <br>in Ausführung des Übereinkommens vom 5. Juni 1992[^3] über die Biologische Vielfalt <br>und des Protokolls von Cartagena vom 29. Januar 2000[^4] über die biologische Sicherheit zum Übereinkommen über die biologische Vielfalt, <br>nach Einsicht in die Botschaft des Bundesrates vom 1. März 2000[^5] <br>und in den Bericht der Kommission für Wissenschaft, Bildung und Kultur des Ständerates vom 30. April 2001[^6],[^7]
 
 beschliesst:
 
@@ -173,7 +173,7 @@ Der Bundesrat bestimmt die Anforderungen und das Verfahren. Er regelt insbesonde
 
 <sup>2</sup> Die Inhaberinnen und Inhaber von Bewilligungen müssen neue Erkenntnisse, welche zu einer neuen Beurteilung von Gefährdungen oder Beeinträchtigungen führen könnten, der bewilligenden Behörde von sich aus bekannt geben, sobald sie davon Kenntnis haben.
 
-###### Art. 14 Ausnahmen von der Melde- und der Bewilligungspflicht; <br>Selbstkontrolle
+###### Art. 14 Ausnahmen von der Melde- und der Bewilligungspflicht; Selbstkontrolle
 
 <sup>1</sup> Der Bundesrat kann für bestimmte gentechnisch veränderte Organismen Vereinfachungen der Melde- oder der Bewilligungspflicht oder Ausnahmen davon vorsehen, wenn nach dem Stand der Wissenschaft oder nach der Erfahrung eine Verletzung der Grundsätze von Artikel 6–9 ausgeschlossen ist.
 
@@ -263,7 +263,7 @@ Er kann insbesondere:
 
 <sup>4</sup> Sie führt den Dialog mit der Öffentlichkeit. Sie erstattet dem Bundesrat periodisch Bericht über ihre Tätigkeit.
 
-###### Art. 23 Eidgenössische Ethikkommission für die Biotechnologie <br>im Ausserhumanbereich
+###### Art. 23 Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
 
 <sup>1</sup> Der Bundesrat bestellt eine Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich. Sie setzt sich zusammen aus verwaltungsexternen Fachleuten der Ethik sowie weiteren Personen aus anderen Fachrichtungen, welche über wissenschaftliche oder praktische Kenntnisse der Ethik verfügen. In der Kommission müssen unterschiedliche ethische Ansätze vertreten sein.
 
@@ -300,7 +300,7 @@ Sie berät:
 
 Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fest und kann den Rahmen für die kantonalen Gebühren bestimmen. Er kann Ausnahmen von der Gebührenpflicht vorsehen.
 
-###### Art. 26 Förderung der Forschung, des öffentlichen Dialogs <br>und der Ausbildung
+###### Art. 26 Förderung der Forschung, des öffentlichen Dialogs und der Ausbildung
 
 <sup>1</sup> Der Bund kann Forschungsarbeiten und Technologiefolgenabschätzungen in Auftrag geben oder unterstützen.
 
@@ -445,7 +445,9 @@ Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika 
 
 ###### Art. 37a[^27] Übergangsfrist für das Inverkehrbringen gentechnisch veränderter Organismen
 
-Für das Inverkehrbringen von gentechnisch veränderten Pflanzen und Pflanzenteilen, gentechnisch verändertem Saatgut und anderem pflanzlichem Vermehrungsmaterial sowie gentechnisch veränderten Tieren zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken dürfen für den Zeitraum bis zum 31. Dezember 2021 keine Bewilligungen erteilt werden.
+<sup>1</sup> Für das Inverkehrbringen von gentechnisch veränderten Pflanzen und Pflanzenteilen, gentechnisch verändertem Saatgut und anderem pflanzlichem Vermehrungsmaterial sowie gentechnisch veränderten Tieren zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken dürfen für den Zeitraum bis zum 31. Dezember 2025 keine Bewilligungen erteilt werden.
+
+<sup>2</sup> Der Bundesrat unterbreitet der Bundesversammlung spätestens bis Mitte 2024 einen Erlassentwurf für eine risikobasierte Zulassungsregelung für Pflanzen, Pflanzenteile, Saatgut und anderes pflanzliches Vermehrungsmaterial zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken, die mit Methoden der neuen Züchtungstechnologien gezüchtet wurden, denen kein transgenes Erbmaterial eingefügt wurde und die gegenüber den herkömmlichen Züchtungsmethoden einen nachgewiesenen Mehrwert für die Landwirtschaft, die Umwelt oder die Konsumentinnen und Konsumenten haben.
 
 ###### Art. 38 Referendum und Inkrafttreten
 
@@ -489,8 +491,8 @@ Anhang
 [^24]: Aufgehoben durch Ziff. I des BG vom 19. März 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^25]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^26]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6667; BBl 2016 6521).
-[^27]: Eingefügt durch Ziff. I des BG vom 19. März 2010 (AS 2010 3233; BBl 2009 5435). Fassung gemäss Ziff. I des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6667; BBl 2016 6521).
+[^27]: Eingefügt durch Ziff. I des BG vom 19. März 2010 (AS 2010 3233; BBl 2009 5435). Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2022 (AS 2022 415; BBl 2021 1655).
 [^28]: BRB vom 19. Nov. 2003
-[^29]: AS 2005 2601 2293
+[^29]: AS 2005 2601, 2293
 [^30]: AS 2006 1425
 [^31]: Die Änderungen können unter AS 2003 4803 konsultiert werden.
