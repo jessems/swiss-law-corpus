@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/30156/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
 
 725.31
 Règlement sur la détention des chiens (RDCh)
-du 11.03.2008 (version entrée en vigueur le 01.04.2019)
+du 11.03.2008 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 novembre 2006 sur la détention des chiens (LDCh);
@@ -144,7 +144,6 @@ de la formule officielle.
 La formule officielle de demande doit être adressée au Service datée et signée. Suivant l'objet de la requête d'autorisation, elle doit être accompagnée
 des documents suivants:
 a) un certificat sur l'état de santé du chien établi par un ou une vétérinaire;
-
 3
 
 725.31
@@ -249,7 +248,6 @@ La personne au bénéfice d'une autorisation de détention au sens de l'article
 a) solliciter son renouvellement au plus tard dans les dix ans suivant sa délivrance;
 b) annoncer toute modification de l'effectif;
 c) annoncer toute modification des conditions de détention.
-
 5
 
 725.31
@@ -266,9 +264,14 @@ Art. 16
 Emoluments
 1
 Les émoluments suivants sont perçus:
-a) autorisation de détention de chiens des races ou des types de races énumérés à l'article 8 (art. 19 al. 1 LDCh): Fr. 300 à 500
-b) autorisation de détention de plusieurs chiens, indépendamment de leur
-race (art. 19 al. 2 LDCh): Fr. 80 à 250
+a) autorisation de détention de chiens des races ou des
+types de races énumérés à l'article 8 (art. 19 al. 1
+LDCh):
+b) autorisation de détention de plusieurs chiens, indépendamment de leur race (art. 19 al. 2 LDCh):
+
+Fr. 300 à 500
+Fr. 80 à 250
+
 2.3 Signalement et mesures de protection
 Art. 17
 Chiens trouvés et chiens errants (art. 21 à 23 LDCh)
@@ -549,72 +552,14 @@ francs par cas, avec une franchise de 500 francs à la charge de la personne lé
 2
 La prime d'assurance est répartie entre tous les détenteurs et toutes les détentrices de chiens soumis à l'impôt cantonal.
 3a Sanctions pénales (art. 44ss LDCh)
-Art. 51a Amendes d'ordre (art. 44a LDCh)
+Art. 51a
 1
-Les infractions aux articles 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 de la loi
-du 2 novembre 2006 sur la détention des chiens ainsi qu'à l'article 49 al. 1 du
-présent règlement sont passibles d'une amende d'ordre au sens de l'article 44a
-LDCh.
-Art. 51b Montant forfaitaire des amendes d'ordre
-1
-Le montant forfaitaire des amendes d'ordre est le suivant:
-No
-
-Infractions
-
-Montant forfaitaire
-
-FR 101 Introduction d'un chien interdit dans le canton pour
-Fr. 300
-une durée supérieure à la limite légale et détenu de manière non conforme à la législation (sans port de la
-laisse et/ou sans port de la muselière) (art. 19 al. 1 / 20
-al. 2 LDCh)
-FR 102 Introduction d'un chien interdit dans le canton pour
-Fr. 250
-une durée respectant la limite légale mais détenu de
-manière non conforme à la législation (sans port de la
-laisse et/ou sans port de la muselière) (art. 19 al. 1 / 20
-al. 2 LDCh)
-
-11
-
-725.31
-
-Détention des chiens – R
-No
-
-Infractions
-
-Montant forfaitaire
-
-FR 103 Introduction d'un chien interdit dans le canton pour
-une durée supérieure à la limite légale mais détenu de
-manière conforme à la législation (avec port de la
-laisse et de la muselière) (art. 19 al. 1 / 20 al. 2 LDCh)
-
-Fr. 200
-
-FR 104 Animal hors du contrôle de son détenteur ou de sa détentrice (art. 35 al. 2 LDCh)
-
-Fr. 100
-
-FR 105 Exercice de pratiques interdites (art. 36 al. 1 LDCh)
-
-Fr. 250
-
-FR 106 Chien portant préjudice aux exploitations agricoles, à
-la nature et aux autres animaux (art. 38 al. 1 LDCh)
-
-Fr. 150
-
-FR 107 Infraction aux prescriptions sur les accès autorisés
-sous conditions (art. 38 al. 2 LDCh / art. 49 al. 1
-RDCh)
-
-Fr. 150
-
+Les infractions au présent règlement passibles d'une amende d'ordre sont définies dans la législation cantonale sur les amendes d'ordre.
+Art. 51b
 4
 4.1
+
+…
 
 Redevances (art. 45ss LDCh)
 Impôt cantonal
@@ -632,9 +577,16 @@ Justificatif d'imposition (art. 48 LDCh)
 1
 Un justificatif d'imposition est adressé au détenteur ou à la détentrice de
 chien simultanément à l'envoi de la facture.
-2
+11
+
+725.31
+
+Détention des chiens – R
+
 Ce justificatif ne déploie ses effets qu'à partir du moment où la facture de
 l'impôt est entièrement acquittée.
+2
+
 Art. 54
 Emolument (art. 45 al. 2 LDCh)
 1
@@ -647,15 +599,8 @@ Exonération (art. 47 LDCh) – Cas d'exonération
 Sont considérés comme chiens d'aide les chiens d'aveugles et de handicapés
 qui, après une formation dans un centre reconnu d'utilité publique, ont pour
 but l'intégration sociale et professionnelle du détenteur ou de la détentrice.
-12
-
-725.31
-
-Détention des chiens – R
-
-Sont également exonérés les chiens de sauvetage actif, soit les chiens chargés de sauver des personnes dans des décombres, des avalanches ou en surface, ainsi que les chiens utilisés dans le cadre du projet de prévention d'accidents par morsure.
 2
-
+Sont également exonérés les chiens de sauvetage actif, soit les chiens chargés de sauver des personnes dans des décombres, des avalanches ou en surface, ainsi que les chiens utilisés dans le cadre du projet de prévention d'accidents par morsure.
 Art. 56
 
 Exonération (art. 47 LDCh) – Modalités, portée et preuve de
@@ -685,6 +630,12 @@ Art. 58
 Exonération
 1
 Les cas d'exonération prévus à l'article 55 sont également applicables à l'impôt communal.
+12
+
+725.31
+
+Détention des chiens – R
+
 4.3
 
 Impôt dû par les commerçants et commerçantes au bénéfice d'une
@@ -701,17 +652,9 @@ Art. 60
 Chiens nés ou acquis durant l'année
 1
 La détention de chiens nés ou acquis durant l'année donne lieu à la perception d'un impôt annuel complet.
-
-13
-
-725.31
-
-Détention des chiens – R
-
+2
 L'impôt est facturé dans le délai de six mois à dater de la naissance ou de
 l'acquisition du chien.
-2
-
 Art. 61
 Autorités de perception
 1
@@ -735,9 +678,16 @@ Art. 62a Frais
 1
 Le tarif des frais du Service fait l'objet d'une ordonnance spécifique.
 Art. 63
-6
 
 …
+
+13
+
+725.31
+
+Détention des chiens – R
+
+6
 
 Protection des données personnelles collectées pour le traitement des
 demandes d'autorisation ou de reconnaissance
@@ -754,13 +704,6 @@ Sécurité
 1
 Les personnes appelées à traiter ces données personnelles sont responsables
 de leur sécurité. Elles prennent à cet effet toutes les mesures utiles.
-
-14
-
-725.31
-
-Détention des chiens – R
-
 Art. 66
 Conservation et destruction
 1
@@ -792,6 +735,13 @@ a) l'arrêté du 21 décembre 1982 relatif à l'impôt sur les chiens (RSF
 635.5.11);
 b) l'ordonnance du 26 juin 2007 sur la détention des chiens (ODCh) (RSF
 725.31).
+
+14
+
+725.31
+
+Détention des chiens – R
+
 Art. 70
 Entrée en vigueur
 1
@@ -889,7 +839,6 @@ Art. 4
 Art. 59
 Art. 2
 Art. 3
-Art. 5
 Art. 6
 Art. 8
 Art. 9
@@ -907,6 +856,7 @@ Art. 27
 Art. 28
 Art. 29
 Art. 30
+Art. 42
 
 Type de
 modification
@@ -945,7 +895,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
 abrogé
 modifié
 modifié
@@ -954,6 +903,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1046,7 +996,7 @@ Source (ROF depuis 2002)
 2016_031
 2016_135
 2016_135
-2016_135 + 2016_163
+2016_135
 2016_135
 2016_135
 2016_135
@@ -1083,8 +1033,10 @@ Elément touché
 31.10.2016
 02.04.2019
 02.04.2019
+23.11.2021
+23.11.2021
+23.11.2021
 
-Art. 42
 Art. 44
 Art. 51b
 Art. 52
@@ -1093,8 +1045,12 @@ Art. 57
 Art. 59
 Art. 60
 Art. 63
+Art. 5
 Art. 48 al. 2
 Art. 56 al. 1, d)
+Art. 51a
+Art. 51a al. 1
+Art. 51b
 
 Type de
 modification
@@ -1102,13 +1058,16 @@ modifié
 modifié
 modifié
 modifié
-modifié
 abrogé
 abrogé
 modifié
 abrogé
 modifié
 modifié
+modifié
+titre modifié
+modifié
+abrogé
 
 Entrée en
 vigueur
@@ -1123,6 +1082,9 @@ vigueur
 01.01.2017
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -1157,9 +1119,6 @@ vigueur
 01.01.2013
 01.01.2017
 01.01.2013
-01.01.2017
-01.01.2013
-01.01.2017
 
 Source (ROF depuis 2002)
 
@@ -1171,9 +1130,12 @@ Source (ROF depuis 2002)
 2016_135
 2016_135
 2016_135
-2016_135
+2016_135 + 2016_163
 2019_023
 2019_023
+2021_148
+2021_148
+2021_148
 
 Tableau des modifications – Par article
 Elément touché
@@ -1206,9 +1168,6 @@ Art. 27
 Art. 28
 Art. 28
 Art. 29
-Art. 29
-Art. 30
-Art. 30
 
 Type de
 modification
@@ -1235,9 +1194,6 @@ abrogé
 abrogé
 abrogé
 abrogé
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1275,9 +1231,6 @@ Adoption
 11.12.2012
 31.10.2016
 11.12.2012
-31.10.2016
-11.12.2012
-31.10.2016
 
 17
 
@@ -1310,14 +1263,14 @@ Adoption
 2012_125
 2016_135
 2012_125
-2016_135
-2012_125
-2016_135
 
 725.31
 
 Détention des chiens – R
 Elément touché
+Art. 29
+Art. 30
+Art. 30
 Art. 31-41
 Art. 42
 Art. 42
@@ -1330,6 +1283,9 @@ Art. 48 al. 2
 Art. 49
 Section 3a
 Art. 51a
+Art. 51a
+Art. 51a al. 1
+Art. 51b
 Art. 51b
 Art. 51b
 Art. 52
@@ -1349,6 +1305,9 @@ Art. 63
 
 Type de
 modification
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1361,8 +1320,11 @@ modifié
 modifié
 introduit
 introduit
+titre modifié
+modifié
 introduit
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1379,6 +1341,9 @@ modifié
 abrogé
 
 Adoption
+31.10.2016
+11.12.2012
+31.10.2016
 11.12.2012
 11.12.2012
 31.10.2016
@@ -1391,8 +1356,11 @@ Adoption
 19.08.2008
 30.06.2015
 30.06.2015
+23.11.2021
+23.11.2021
 30.06.2015
 31.10.2016
+23.11.2021
 11.11.2013
 31.10.2016
 31.10.2016
@@ -1412,6 +1380,9 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2017
+01.01.2013
+01.01.2017
 01.01.2013
 01.01.2013
 01.01.2017
@@ -1424,8 +1395,11 @@ vigueur
 01.09.2008
 01.07.2015
 01.07.2015
+01.01.2022
+01.01.2022
 01.07.2015
 01.01.2017
+01.01.2022
 01.01.2014
 01.01.2017
 01.01.2017
@@ -1442,6 +1416,9 @@ vigueur
 01.01.2017
 
 Source (ROF depuis 2002)
+2016_135
+2012_125
+2016_135
 2012_125
 2012_125
 2016_135
@@ -1454,8 +1431,11 @@ Source (ROF depuis 2002)
 2008_087
 2015_068
 2015_068
+2021_148
+2021_148
 2015_068
 2016_135
+2021_148
 2013_114
 2016_135
 2016_135

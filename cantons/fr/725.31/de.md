@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/30156/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
 
 725.31
 Reglement über die Hundehaltung (HHR)
-vom 11.03.2008 (Fassung in Kraft getreten am 01.04.2019)
+vom 11.03.2008 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. November 2006 über die Hundehaltung
@@ -259,11 +259,14 @@ Art. 16
 Gebühren
 1
 Es werden die folgenden Gebühren erhoben:
-a) Haltungsbewilligung für Rassen oder Rassetypen nach Artikel 8 (Art.
-19 Abs. 1 HHG): Fr. 300 bis 500
-b) Haltungsbewilligung für mehrere Hunde unabhängig von ihrer Rasse
-(Art. 19 Abs. 2 HHG): Fr. 80 bis 250
+a) Haltungsbewilligung für Rassen oder Rassetypen
+nach Artikel 8 (Art. 19 Abs. 1 HHG):
+b) Haltungsbewilligung für mehrere Hunde unabhängig
+von ihrer Rasse (Art. 19 Abs. 2 HHG):
 2.3
+
+Fr. 300 bis 500
+Fr. 80 bis 250
 
 Meldung und Schutzmassnahmen
 
@@ -435,7 +438,6 @@ Art. 43
 Zulassung – Erteilung, Entzug oder Sistierung der Zulassung
 1
 Die Zulassung wird für eine Dauer von fünf Jahren erteilt.
-
 9
 
 725.31
@@ -528,54 +530,18 @@ Person.
 2
 Die Versicherungsprämie wird auf alle im Kanton steuerpflichtigen Hundehalterinnen und -halter verteilt.
 3a Sanktionen (Art. 44 ff. HHG)
-Art. 51a Ordnungsbussen (Art. 44a HHG)
+Art. 51a
 1
-Widerhandlungen gegen die Artikel 20 Abs. 2, 35 Abs. 2, 36 Abs. 1 und 38
-Abs. 1 und 2 des Gesetzes vom 2. November 2006 über die Hundehaltung sowie gegen Artikel 49 Abs. 1 dieses Reglements werden mit einer Ordnungsbusse im Sinne von Artikel 44a HHG bestraft.
+Die Widerhandlungen gegen dieses Reglement, die mit Ordnungsbusse bestraft werden, werden in der kantonalen Ordnungsbussengesetzgebung geregelt.
+Art. 51b
+
+…
 
 11
 
 725.31
 
 Hundehaltung – R
-
-Art. 51b Pauschalbetrag der Ordnungsbussen
-1
-Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
-Nr.
-
-Widerhandlungen
-
-Pauschalbetrag
-
-FR 101 Verbringen von verbotenen, gesetzeswidrig gehaltenen
-Fr. 300
-Hunden (ohne Leine und/oder Maulkorb) in das Kantonsgebiet für einen längeren als den gesetzlich erlaubten Zeitraum (Art. 19 Abs. 1 / Art. 20 Abs. 2 HHG)
-FR 102 Verbringen von verbotenen, gesetzeswidrig gehaltenen
-Hunden (ohne Leine und/oder Maulkorb) in das Kantonsgebiet bis zum Ablauf des gesetzlich erlaubten Zeitraums
-(Art. 19 Abs. 1 / Art. 20 Abs. 2 HHG)
-
-Fr. 250
-
-FR 103 Verbringen von verbotenen, gesetzeskonform gehaltenen Fr. 200
-Hunden (mit Leine und/oder Maulkorb) in das Kantonsgebiet für einen längeren als den gesetzlich erlaubten Zeitraum (Art. 19 Abs. 1 / Art. 20 Abs. 2 HHG)
-FR 104 Nicht unter der Kontrolle seiner Halterin oder seines Halters stehender Hund (Art. 35 Abs. 2 HHG)
-
-Fr. 100
-
-FR 105 Anwendung verbotener Praktiken (Art. 36 Abs. 1 HHG)
-
-Fr. 250
-
-FR 106 Hund, der landwirtschaftlichen Betrieben, der Natur oder
-anderen Tieren Schaden zufügt (Art. 38 Abs. 1 HHG)
-
-Fr. 150
-
-FR 107 Verstoss gegen die Vorschriften über den eingeschränkten
-Zutritt (Art. 38 Abs. 2 HHG / Art. 49 Abs. 1 HHR)
-
-Fr. 150
 
 4
 
@@ -596,30 +562,25 @@ Steuernachweis (Art. 48 HHG)
 1
 Gleichzeitig mit der Rechnung wird den Hundehalterinnen und -haltern ein
 Steuernachweis zugestellt.
-
-12
-
-725.31
-
-Hundehaltung – R
-
+2
 Der Steuernachweis wird erst rechtswirksam, wenn die Steuerrechnung
 vollumfänglich bezahlt ist.
-2
-
 Art. 54
 Gebühr (Art. 45 Abs. 2 HHG)
 1
 Für jeden ausgestellten Steuernachweis wird eine Verwaltungsgebühr von 5
 Franken erhoben. Dazu kommt eine Gebühr, mit der die Versicherungsprämie nach Artikel 51 abgedeckt wird.
 Art. 55
+
 Steuerbefreiung (Art. 47 HHG) – Fälle der Steuerbefreiung
-1
+
 Als Hilfshunde gelten Blindenhunde und Behindertenhunde, die in einem
 als gemeinnützig anerkannten Zentrum ausgebildet wurden und die zum Ziel
 die soziale und professionelle Integration der Hundehalterin oder des Hundehalters haben.
 2
 Ebenfalls von der Steuer befreit sind Hunde, die zur aktiven Rettung eingesetzt werden, wie Trümmersuchhunde, Lawinenhunde und Flächensuchhunde, sowie Hunde, die im Rahmen des Projekts zur Vorbeugung von Bissverletzungen eingesetzt werden.
+1
+
 Art. 56
 
 Steuerbefreiung (Art. 47 HHG) – Bedingungen, Geltungsbereich
@@ -628,7 +589,16 @@ und Nachweis der Steuerbefreiung
 Die Steuerbefreiung der Hunde erfolgt gegen die Vorweisung einer Bescheinigung. Diese wird von folgenden Stellen ausgestellt:
 a) für Hilfshunde und Hunde, die im Rahmen des Projekts zur Vorbeugung von Bissverletzungen (Prevent a bite) eingesetzt werden: vom
 Amt;
-b) für Hunde, die zur aktiven Rettung eingesetzt werden: von einer Institution, die vom Amt als gemeinnützig anerkannt wird;
+
+12
+
+725.31
+
+Hundehaltung – R
+
+b)
+
+für Hunde, die zur aktiven Rettung eingesetzt werden: von einer Institution, die vom Amt als gemeinnützig anerkannt wird;
 c) für Polizeihunde: von der Kantonspolizei;
 d) für Hunde von Wildhütern-Fischereiaufsehern, für Hunde für die Nachsuche von verletzten oder toten Tieren und für Herdenschutzhunde:
 vom Amt für Wald und Natur.
@@ -642,12 +612,6 @@ Hundesteuer der Gemeinden
 Art. 57
 
 …
-
-13
-
-725.31
-
-Hundehaltung – R
 
 Art. 58
 Befreiung
@@ -678,9 +642,16 @@ Art. 62
 Hinterziehung der Hundesteuer (Art. 49 HHG)
 1
 Jede Hinterziehung der Hundesteuer wird von der Kantons- oder Gemeindebehörde dem Oberamt angezeigt, das über den begangenen Verstoss entscheidet.
-2
+13
+
+725.31
+
+Hundehaltung – R
+
 Die ausgesprochene Busse fällt dem Staat zu. Sie beträgt mindestens 140
 Franken und darf den Höchstbetrag von 400 Franken nicht überschreiten.
+2
+
 5
 
 Kosten und Rechtsmittel
@@ -691,12 +662,6 @@ Der Tarif der Kosten des Amts wird in einer besonderen Verordnung geregelt.
 Art. 63
 
 …
-
-14
-
-725.31
-
-Hundehaltung – R
 
 6 Schutz der für die Bearbeitung von Bewilligungs- oder
 Anerkennungsgesuchen gesammelten Personendaten
@@ -725,6 +690,13 @@ Art. 67
 Für das Jahr 2008 können Gesuche um Hundehandelspatente gemäss Artikel 24 des vorliegenden Reglements bis am 30. Juni 2008 an das Amt gerichtet werden.
 2
 Für verspätete Gesuche gilt sinngemäss Artikel 26.
+
+14
+
+725.31
+
+Hundehaltung – R
+
 Art. 68
 Änderung bisherigen Rechts
 1
@@ -738,24 +710,14 @@ Aufhebung bisherigen Rechts
 Aufgehoben werden:
 a) der Beschluss vom 21. Dezember 1982 betreffend die Hundesteuer
 (SGF 635.5.11);
-
-15
-
-725.31
-
-Hundehaltung – R
-
-b)
-
-die Verordnung vom 26. Juni 2007 über die Hundehaltung (HHV)
+b) die Verordnung vom 26. Juni 2007 über die Hundehaltung (HHV)
 (SGF 725.31).
-
 Art. 70
 Inkrafttreten
 1
 Dieses Reglement wird rückwirkend auf den 1. Januar 2008 in Kraft gesetzt.
 
-16
+15
 
 725.31
 
@@ -845,7 +807,6 @@ Art. 4
 Art. 59
 Art. 2
 Art. 3
-Art. 5
 Art. 6
 Art. 8
 Art. 9
@@ -864,6 +825,7 @@ Art. 28
 Art. 29
 Art. 30
 Art. 42
+Art. 44
 
 Änderungstyp
 Grunderlass
@@ -901,7 +863,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 aufgehoben
 geändert
 geändert
@@ -910,6 +871,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -917,7 +879,7 @@ geändert
 geändert
 geändert
 
-17
+16
 
 Inkrafttreten
 01.01.2008
@@ -1003,7 +965,7 @@ Quelle (ASF seit 2002)
 2016_031
 2016_135
 2016_135
-2016_135 + 2016_163
+2016_135
 2016_135
 2016_135
 2016_135
@@ -1037,9 +999,11 @@ Beschluss
 31.10.2016
 02.04.2019
 02.04.2019
+23.11.2021
+23.11.2021
+23.11.2021
 
 Berührtes Element
-Art. 44
 Art. 51b
 Art. 52
 Art. 56
@@ -1047,20 +1011,27 @@ Art. 57
 Art. 59
 Art. 60
 Art. 63
+Art. 5
 Art. 48 Abs. 2
 Art. 56 Abs. 1, d)
+Art. 51a
+Art. 51a Abs. 1
+Art. 51b
 
 Änderungstyp
 geändert
 geändert
 geändert
-geändert
 aufgehoben
 aufgehoben
 geändert
 aufgehoben
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
 
 Inkrafttreten
 01.01.2017
@@ -1073,6 +1044,9 @@ Inkrafttreten
 01.01.2017
 01.04.2019
 01.04.2019
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2016_135
@@ -1082,9 +1056,12 @@ Quelle (ASF seit 2002)
 2016_135
 2016_135
 2016_135
-2016_135
+2016_135 + 2016_163
 2019_023
 2019_023
+2021_148
+2021_148
+2021_148
 
 Inkrafttreten
 01.01.2008
@@ -1119,9 +1096,6 @@ Inkrafttreten
 01.01.2017
 01.01.2013
 01.01.2017
-01.01.2013
-01.01.2013
-01.01.2017
 
 Quelle (ASF seit 2002)
 2008_030
@@ -1154,9 +1128,6 @@ Quelle (ASF seit 2002)
 2016_135
 2012_125
 2016_135
-2012_125
-2016_135
-2012_125
 2012_125
 2016_135
 
@@ -1194,9 +1165,6 @@ Art. 29
 Art. 29
 Art. 30
 Art. 30
-Art. 31-41
-Art. 42
-Art. 42
 
 Änderungstyp
 Grunderlass
@@ -1229,9 +1197,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 geändert
 
@@ -1268,16 +1233,16 @@ Beschluss
 31.10.2016
 11.12.2012
 31.10.2016
-11.12.2012
-11.12.2012
-31.10.2016
 
-18
+17
 
 725.31
 
 Hundehaltung – R
 Berührtes Element
+Art. 31-41
+Art. 42
+Art. 42
 Art. 43
 Art. 44
 Art. 44
@@ -1287,6 +1252,9 @@ Art. 48 Abs. 2
 Art. 49
 Abschnitt 3a
 Art. 51a
+Art. 51a
+Art. 51a Abs. 1
+Art. 51b
 Art. 51b
 Art. 51b
 Art. 52
@@ -1305,6 +1273,9 @@ Art. 63
 Art. 63
 
 Änderungstyp
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1314,8 +1285,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+Titel geändert
+geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1337,12 +1311,18 @@ Beschluss
 31.10.2016
 11.12.2012
 11.12.2012
+31.10.2016
+11.12.2012
+11.12.2012
 02.04.2019
 19.08.2008
 30.06.2015
 30.06.2015
+23.11.2021
+23.11.2021
 30.06.2015
 31.10.2016
+23.11.2021
 11.11.2013
 31.10.2016
 31.10.2016
@@ -1358,9 +1338,12 @@ Beschluss
 08.04.2014
 31.10.2016
 
-19
+18
 
 Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2017
 01.01.2013
 01.01.2013
 01.01.2017
@@ -1370,8 +1353,11 @@ Inkrafttreten
 01.09.2008
 01.07.2015
 01.07.2015
+01.01.2022
+01.01.2022
 01.07.2015
 01.01.2017
+01.01.2022
 01.01.2014
 01.01.2017
 01.01.2017
@@ -1393,12 +1379,18 @@ Quelle (ASF seit 2002)
 2016_135
 2012_125
 2012_125
+2016_135
+2012_125
+2012_125
 2019_023
 2008_087
 2015_068
 2015_068
+2021_148
+2021_148
 2015_068
 2016_135
+2021_148
 2013_114
 2016_135
 2016_135
