@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "866a"
 title: "Verordnung zum Gesetz über die Verbilligung von Prämien der Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192777/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11015"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Verbilligung von Prämien der
 Krankenversicherung
 (Prämienverbilligungsverordnung)
-vom 12. Dezember 1995 (Stand 1. Januar 2021)
+vom 12. Dezember 1995 (Stand 1. Januar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2, 6, 7 Absatz 3, 17 Absatz 3 und 20 Absätze 2 und 4 des Prämienverbilligungsgesetzes vom 24. Januar 19951,
@@ -44,9 +44,9 @@ Nr. 866a
 2 Anspruch auf Prämienverbilligung *
 § 2*
 
-Genereller Anspruch für das Jahr 2021 *
-Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2021, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2021 mindestens 10 Prozent. Für jeden Franken des massgebenden
-Einkommens steigt er um 0,00011 Prozentpunkte an. *
+Genereller Anspruch für das Jahr 2022 *
+Ein Anspruch auf Prämienverbilligung nach § 7 Absatz 1 des Gesetzes über die Verbilligung von Prämien der Krankenversicherung (Prämienverbilligungsgesetz) vom 24. Januar 1995 besteht für das Jahr 2022, soweit die anrechenbaren Prämien das massgebende Einkommen um einen bestimmten Prozentsatz übersteigen. Dieser Prozentsatz beträgt für das Jahr 2022 mindestens 10 Prozent. Für jeden Franken des massgebenden
+Einkommens steigt er um 0,00009 Prozentpunkte an. *
 a. * …
 b. * …
 2
@@ -59,25 +59,25 @@ b. * …
 
 § 2a *
 
-Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene
-für das Jahr 2021 *
+Anspruch auf Prämienverbilligung für Kinder und junge Erwachsene für
+das Jahr 2022 *
 1
 Eltern oder Elternteile, unter deren Obhut Kinder bis zum vollendeten 18. Lebensjahr
-leben, haben für das Jahr 2021 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des
+leben, haben für das Jahr 2022 Anspruch auf die Verbilligung der anrechenbaren Prämien für Kinder um 80 Prozent, sofern die persönlichen Voraussetzungen gemäss § 5 des
 Prämienverbilligungsgesetzes erfüllt sind und ihr massgebendes Einkommen im Sinn
-von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2021 *
+von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2022 *
 a. * bei Eltern
 Fr. 83434.–
 b. * bei einem Elternteil
 Fr. 66747.–
 2
 Die Prämien von jungen Erwachsenen bis zum vollendeten 25. Altersjahr werden für
-das Jahr 2021 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
-gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage
-gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006 2 begründet.
+das Jahr 2022 um die Hälfte verbilligt, sofern diese die persönlichen Voraussetzungen
+gemäss § 5 des Prämienverbilligungsgesetzes erfüllen und eine mindestens sechs Monate dauernde Ausbildung absolvieren, welche einen Anspruch auf eine Ausbildungszulage gemäss dem Bundesgesetz über die Familienzulagen vom 24. März 2006 2 begründet.
 Bei jungen Erwachsenen in Ausbildung, die bei ihren unterhaltspflichtigen Eltern oder
 einem unterhaltspflichtigen Elternteil wohnen, besteht der Anspruch auf eine hälftige
-Verbilligung der anrechenbaren Prämien für das Jahr 2021 zudem nur, wenn das gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2021 *
+Verbilligung der anrechenbaren Prämien für das Jahr 2022 zudem nur, wenn das
+gemeinsame massgebende Einkommen im Sinn von § 7 Absätze 2–6 des Prämienverbilligungsgesetzes eine bestimmte Einkommensgrenze nicht überschreitet. Diese Einkommensgrenze beträgt für das Jahr 2022 *
 a. * bei Eltern
 Fr. 83434.–
 b. * bei einem Elternteil
@@ -113,32 +113,32 @@ Prämienverbilligungen gemäss § 2a sind von den Leistungen, die gemäss § 2 f
 § 3*
 
 Anrechenbare Prämien
-Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2021 gelten in
+Zur Berechnung des Anspruchs auf Prämienverbilligung für das Jahr 2022 gelten in
 den einzelnen Prämienregionen die folgenden Richtprämien pro Jahr in Franken: *
 a.
 Prämienregion 1:
 1. * Erwachsene
-4560.–
+4632.–
 2. * junge Erwachsene
-3432.–
+3456.–
 3. * Kinder
-1068.–
+1092.–
 b.
 Prämienregion 2:
 1. * Erwachsene
-4224.–
+4272.–
 2. * junge Erwachsene
-3156.–
+3180.–
 3. * Kinder
-984.–
+996.–
 c.
 Prämienregion 3:
 1. * Erwachsene
-4056.–
+4104.–
 2. * junge Erwachsene
-3036.–
+3048.–
 3. * Kinder
-948.–
+960.–
 2
 Für Personen, die Ergänzungsleistungen zur AHV/IV beziehen, gelten die vom Bund
 für die Berechnung der Ergänzungsleistungen festgelegten Durchschnittsprämien für die
@@ -147,13 +147,13 @@ obligatorische Krankenpflegeversicherung.
 
 § 3a *
 
-Einkäufe in die berufliche Vorsorge und Arbeitnehmeranteile der Beiträge von Selbständigerwerbenden
+Einkäufe in die berufliche Vorsorge und Arbeitnehmeranteile der Beiträge
+von Selbständigerwerbenden
 1
 Zum Nettoeinkommen im Sinn von § 7 Absatz 2 des Prämienverbilligungsgesetzes
-hinzugerechnet werden Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile
-der Beiträge von Selbständigerwerbenden an die berufliche Vorsorge im Sinn von § 40
-Absatz 1d des Steuergesetzes vom 22. November 19993, soweit sie 20 000 Franken pro
-Steuerjahr übersteigen.
+hinzugerechnet werden Einkäufe in die berufliche Vorsorge und die Arbeitnehmeranteile der Beiträge von Selbständigerwerbenden an die berufliche Vorsorge im Sinn von §
+40 Absatz 1d des Steuergesetzes vom 22. November 19993, soweit sie 20 000 Franken
+pro Steuerjahr übersteigen.
 
 3
 
@@ -240,9 +240,7 @@ Der Gesamtanspruch wird unter Vorbehalt der folgenden Bestimmungen nach den allg
 Vorschriften, sind die Regeln der Prämienverbilligung nach Artikel 66a KVG als subsidiäres Recht anwendbar.
 3
 
-Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen
-werden aufgrund der Regeln der Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund des Kapitalertrags in sinngemässer
-Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 19477 festgelegt werden.
+Die vom Bund festgelegten Durchschnittsprämien der EG-Staaten gelten als Richtprämien für Personen, die in EG-Staaten wohnen. Ausländische Einkommen und Vermögen werden aufgrund der Regeln der Prämienverbilligung nach Artikel 66a KVG angerechnet. Vermögen, das nicht belegt wird, kann aufgrund des Kapitalertrags in sinngemässer Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 19477 festgelegt werden.
 4
 
 ... *
@@ -254,8 +252,8 @@ Anwendung von Artikel 28 Absatz 2 der Verordnung über die Alters- und Hinterlas
 § 6c *
 
 Angehörige von EFTA-Staaten
-Für Angehörige von EFTA-Staaten und ihre Familienangehörigen, die nach Artikel 65a
-KVG versichert sind, gelten die Bestimmungen von § 6a sinngemäss.
+Für Angehörige von EFTA-Staaten und ihre Familienangehörigen, die nach Artikel
+65a KVG versichert sind, gelten die Bestimmungen von § 6a sinngemäss.
 1
 
 4 Verfahren *
@@ -378,6 +376,7 @@ Titel geändert
 §2
 §2
 §2
+§2
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
@@ -386,6 +385,7 @@ Titel geändert
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
 15.12.2015
 07.02.2017
 12.09.2017
@@ -394,6 +394,7 @@ Titel geändert
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2017
@@ -402,10 +403,12 @@ Titel geändert
 Titel geändert
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 
+§ 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
@@ -421,6 +424,7 @@ geändert
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
 07.02.2017
 19.12.2017
 07.02.2017
@@ -432,6 +436,7 @@ geändert
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2017
 01.01.2018
 01.01.2017
@@ -439,6 +444,7 @@ geändert
 01.01.2017
 01.01.2017
 
+geändert
 geändert
 geändert
 geändert
@@ -486,6 +492,7 @@ Titel geändert
 § 2a
 § 2a
 § 2a
+§ 2a
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
@@ -494,6 +501,7 @@ Titel geändert
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
 15.12.2015
 07.02.2017
 12.09.2017
@@ -502,6 +510,7 @@ Titel geändert
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2017
@@ -510,10 +519,12 @@ Titel geändert
 Titel geändert
 Titel geändert
 Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
 
+§ 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
 § 2a Abs. 1
@@ -532,6 +543,7 @@ geändert
 05.02.2019
 19.11.2019
 17.11.2020
+09.11.2021
 19.11.2019
 17.11.2020
 19.11.2019
@@ -545,6 +557,7 @@ geändert
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2020
 01.01.2021
 01.01.2020
@@ -558,29 +571,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-
-§ 2a Abs. 2
-§ 2a Abs. 2
-§ 2a Abs. 2
-§ 2a Abs. 2
-
-19.12.2017
-20.11.2018
-05.02.2019
-19.11.2019
-
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2020
-
+eingefügt
 geändert
 geändert
 geändert
@@ -598,6 +592,7 @@ G 2017-118
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
@@ -605,6 +600,7 @@ G 2017-118
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
 K 2017 393 | G 2017-016
 G 2017-118
 K 2017 393 | G 2017-016
@@ -621,6 +617,7 @@ G 2017-118
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
@@ -629,6 +626,7 @@ G 2018-074
 G 2019-007
 G 2019-055
 G 2020-090
+G 2021-077
 G 2019-055
 G 2020-090
 G 2019-055
@@ -636,16 +634,17 @@ G 2020-090
 G 2015 373
 K 2017 393 | G 2017-016
 K 2017 2559 | G 2017093
-G 2017-118
-G 2018-074
-G 2019-007
-G 2019-055
 
 8
 
 Nr. 866a
 
 Element
+§ 2a Abs. 2
+§ 2a Abs. 2
+§ 2a Abs. 2
+§ 2a Abs. 2
+§ 2a Abs. 2
 § 2a Abs. 2
 § 2a Abs. 2, a.
 § 2a Abs. 2, a.
@@ -659,7 +658,12 @@ Element
 § 2a Abs. 3
 
 Beschlussdatum
+19.12.2017
+20.11.2018
+05.02.2019
+19.11.2019
 17.11.2020
+09.11.2021
 19.11.2019
 17.11.2020
 19.11.2019
@@ -672,7 +676,12 @@ Beschlussdatum
 12.09.2017
 
 Inkrafttreten
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2020
 01.01.2021
+01.01.2022
 01.01.2020
 01.01.2021
 01.01.2020
@@ -685,6 +694,11 @@ Inkrafttreten
 01.01.2017
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -719,12 +733,15 @@ geändert
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
+§ 3 Abs. 1
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
 § 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
 § 3 Abs. 1, a., 2.
@@ -736,6 +753,8 @@ geändert
 § 3 Abs. 1, a., 3.
 § 3 Abs. 1, a., 3.
 § 3 Abs. 1, a., 3.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
 § 3 Abs. 1, b., 1.
@@ -748,17 +767,7 @@ geändert
 § 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
 § 3 Abs. 1, b., 2.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, b., 3.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 1.
-§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, b., 2.
 
 19.12.2017
 28.11.2006
@@ -770,46 +779,41 @@ geändert
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
 17.11.2020
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-19.11.2019
-17.11.2020
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-19.11.2019
-17.11.2020
-15.12.2015
-15.11.2016
-07.11.2017
-20.11.2018
-17.11.2020
+09.11.2021
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+19.11.2019
+17.11.2020
+09.11.2021
 
 01.01.2018
 01.01.2007
@@ -821,46 +825,41 @@ geändert
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2021
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2016
-01.01.2017
-01.01.2018
-01.01.2019
-01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
 
 aufgehoben
 eingefügt
@@ -907,14 +906,14 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Fundstelle G
+G 2017-118
+G 2018-074
+G 2019-007
+G 2019-055
 G 2020-090
+G 2021-077
 G 2019-055
 G 2020-090
 G 2019-055
@@ -937,55 +936,65 @@ G 2017-099
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
 G 2020-090
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2019-055
-G 2020-090
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2019-055
-G 2020-090
-G 2015 373
-G 2016-52
-G 2017-099
-G 2018-074
-G 2020-090
+G 2021-077
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2019-055
+G 2020-090
+G 2021-077
 
 Nr. 866a
 Element
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
 § 3 Abs. 1, c., 3.
 § 3 Abs. 1, c., 3.
 § 3 Abs. 1, c., 3.
@@ -1028,13 +1037,28 @@ Beschlussdatum
 15.11.2016
 07.11.2017
 20.11.2018
+17.11.2020
+09.11.2021
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
 19.11.2019
 17.11.2020
+09.11.2021
+15.12.2015
+15.11.2016
+07.11.2017
+20.11.2018
+19.11.2019
+17.11.2020
+09.11.2021
 15.12.2015
 15.11.2016
 07.11.2017
 20.11.2018
 17.11.2020
+09.11.2021
 11.06.2013
 11.06.2013
 12.12.2000
@@ -1071,13 +1095,28 @@ Inkrafttreten
 01.01.2017
 01.01.2018
 01.01.2019
+01.01.2021
+01.01.2022
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
 01.01.2020
 01.01.2021
+01.01.2022
+01.01.2016
+01.01.2017
+01.01.2018
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
 01.01.2016
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2021
+01.01.2022
 01.07.2013
 01.07.2013
 01.01.2001
@@ -1121,6 +1160,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -1157,13 +1211,28 @@ G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
+G 2020-090
+G 2021-077
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
 G 2019-055
 G 2020-090
+G 2021-077
+G 2015 373
+G 2016-52
+G 2017-099
+G 2018-074
+G 2019-055
+G 2020-090
+G 2021-077
 G 2015 373
 G 2016-52
 G 2017-099
 G 2018-074
 G 2020-090
+G 2021-077
 G 2013 276
 G 2013 276
 G 2000 430
@@ -1887,6 +1956,21 @@ Beschlussdatum
 17.11.2020
 17.11.2020
 17.11.2020
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
+09.11.2021
 
 Nr. 866a
 Inkrafttreten
@@ -1930,6 +2014,21 @@ Inkrafttreten
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Element
 § 2a Abs. 2
@@ -1972,6 +2071,21 @@ Element
 § 3 Abs. 1, c., 1.
 § 3 Abs. 1, c., 2.
 § 3 Abs. 1, c., 3.
+§2
+§ 2 Abs. 1
+§ 2a
+§ 2a Abs. 1
+§ 2a Abs. 2
+§ 3 Abs. 1
+§ 3 Abs. 1, a., 1.
+§ 3 Abs. 1, a., 2.
+§ 3 Abs. 1, a., 3.
+§ 3 Abs. 1, b., 1.
+§ 3 Abs. 1, b., 2.
+§ 3 Abs. 1, b., 3.
+§ 3 Abs. 1, c., 1.
+§ 3 Abs. 1, c., 2.
+§ 3 Abs. 1, c., 3.
 
 Änderung
 geändert
@@ -2002,6 +2116,21 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2056,3 +2185,18 @@ G 2020-090
 G 2020-090
 G 2020-090
 G 2020-090
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
+G 2021-077
