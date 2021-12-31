@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/32597/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 340.11
 Verordnung über den Straf- und Massnahmenvollzug
 (SMVV)
-vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 7. Oktober 2016 über den Straf- und Massnahmenvollzug (SMVG);
@@ -27,10 +27,9 @@ Art. 1
 1
 In dieser Verordnung werden die Grundsätze und die Einzelheiten für die
 Umsetzung des Gesetzes über den Straf- und Massnahmenvollzug festgelegt.
-2
+2 Zuständige Behörden
 2.1
 
-Zuständige Behörden
 Amt für Justizvollzug und Bewährungshilfe
 
 Art. 2
@@ -38,13 +37,15 @@ Aufgaben (Art. 7 SMVG)
 1
 Das Amt für Justizvollzug und Bewährungshilfe (das JVBHA) hat insbesondere folgende Aufgaben:
 a) Es bestimmt den Beginn des Vollzugs der Strafen und Massnahmen
-und ordnet die Einweisung der verurteilten Personen in eine Strafoder Massnahmenvollzugseinrichtung an (Strafvollstreckungsbefehl).
+und ordnet die Einweisung der verurteilten Personen in eine Straf- oder
+Massnahmenvollzugseinrichtung an (Strafvollstreckungsbefehl).
 b) Es erstellt die Planung für den ordentlichen oder vorzeitigen Vollzug
 von Strafen und Massnahmen.
 c) Es genehmigt den Vollzugsplan für Strafen und Massnahmen (Art. 67
 SMVG).
 d) Es entscheidet über die Verlegung von Gefangenen.
 e) Es entscheidet über abweichende Vollzugsformen.
+
 1
 
 340.11
@@ -65,10 +66,12 @@ n)
 
 o)
 
+p)
+
 2.2
 
-Es entscheidet über die Unterbrechung des Straf- und Massnahmen vollzugs.
-Es bewilligt berufliche Aus- und Weiterbildungen, wenn die Übernah me der Kosten durch den Staat beantragt wird.
+Es entscheidet über die Unterbrechung des Straf- und Massnahmenvollzugs.
+Es bewilligt berufliche Aus- und Weiterbildungen, wenn die Übernahme der Kosten durch den Staat beantragt wird.
 Es legt den Gerichtsbehörden in den vom Bundesrecht vorgesehenen
 Fällen Gesuche und Berichte vor.
 Es entscheidet über die verschiedenen Vollzugsöffnungen der strafrechtlichen Sanktionen und ordnet alle Begleitmassnahmen an.
@@ -82,17 +85,18 @@ Daten im Strafregister.
 Es stellt die Umsetzung der Bewährungshilfe und der Weisungen
 (Art. 93 f. des Schweizerischen Strafgesetzbuchs vom 21. Dezember
 1937, StGB), die von den Behörden angeordnet wurden, sicher.
-Es gewährt oder widerruft, fördert, organisiert und überwacht den
-Strafvollzug in Form von gemeinnütziger Arbeit, Halbgefangenschaft
-und elektronischer Überwachung.
-Es entscheidet über Informationsgesuche eines Opfers, von Angehörigen eines Opfers und Drittpersonen mit einem schutzwürdigen Interesse gemäss Artikel 92a StGB.
+Es gewährt oder widerruft, fördert, organisiert und überwacht den Strafvollzug in Form von gemeinnütziger Arbeit, Halbgefangenschaft und
+elektronischer Überwachung.
+Es entscheidet über Informationsgesuche eines Opfers, von Angehörigen eines Opfers und Drittpersonen mit einem schutzwürdigen Interesse
+gemäss Artikel 92a StGB.
+Es vollzieht bei Gewalt, Drohungen und Nachstellungen die elektronische Überwachung gemäss Artikel 28c des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB).
 Amt für Bevölkerung und Migration
 
 Art. 3
 Gerichtliche Landesverweisung
 1
-Das Amt für Bevölkerung und Migration ist für den Vollzug einer gericht lichen Landesverweisung, die ihm vom JVBHA gemeldet wird, zuständig
-und erlässt die entsprechenden Entscheide.
+Das Amt für Bevölkerung und Migration ist für den Vollzug einer gerichtlichen Landesverweisung, die ihm vom JVBHA gemeldet wird, zuständig und
+erlässt die entsprechenden Entscheide.
 2
 Sobald das entsprechende Datum feststeht, teilt ihm das JVBHA mit, ab
 wann die Landesverweisung vollzogen werden kann.
@@ -112,16 +116,14 @@ Fahrverbot
 1
 Das Amt für Strassenverkehr und Schifffahrt ist für die Durchsetzung des
 Fahrverbots im Sinne von Artikel 67e StGB zuständig.
-2.4
-
-Beratende Kommission für die bedingte Strafentlassung und die
+2.4 Beratende Kommission für die bedingte Strafentlassung und die
 Abklärung der Gemeingefährlichkeit
-
 Art. 5
 Zusammensetzung (Art. 8 SMVG)
 1
-Die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit (die Kommission) kann gemäss Artikel 8
-Abs. 4 SMVG eine Subkommission zur Abklärung der Gemeingefährlichkeit der verurteilten Person bilden.
+Die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit (die Kommission) kann gemäss Artikel 8 Abs.
+4 SMVG eine Subkommission zur Abklärung der Gemeingefährlichkeit der
+verurteilten Person bilden.
 2
 Die Vorsteherin oder der Vorsteher des JVBHA nimmt an den Sitzungen
 der Kommission mit beratender Stimme teil.
@@ -130,14 +132,13 @@ Das JVBHA führt das Sekretariat.
 Art. 6
 Arbeitsweise
 1
-Die Kommission tagt so oft wie nötig, jedoch mindestens einmal pro
-Quartal.
+Die Kommission tagt so oft wie nötig, jedoch mindestens einmal pro Quartal.
 2
 Bei Bedarf hört die Kommission oder eine von ihr bezeichnete Delegation
 die verurteilte Person an.
 3
 Die Kommissionsmitglieder haben das Recht, die verurteilte Person, deren
-Fall geprüft wird, in der Einrichtung oder Anstalt zu besuchen und zu befra gen.
+Fall geprüft wird, in der Einrichtung oder Anstalt zu besuchen und zu befragen.
 4
 Die Kommission fällt ihre Entscheide in der Sitzung. In dringenden Fällen
 kann sie jedoch auf dem Zirkularweg entscheiden.
@@ -150,7 +151,7 @@ Allgemeine Bestimmungen
 Art. 7
 Verwaltungskommission (Art. 16 SMVG)
 1
-Die Verwaltungskommission tagt so oft wie nötig, jedoch mindestens drei mal pro Jahr. Sie tritt ausserdem zusammen, wenn ihre Präsidentin oder ihr
+Die Verwaltungskommission tagt so oft wie nötig, jedoch mindestens dreimal pro Jahr. Sie tritt ausserdem zusammen, wenn ihre Präsidentin oder ihr
 Präsident sie einberuft oder wenn drei Mitglieder darum ersuchen.
 2
 Sie bestimmt eines ihrer Mitglieder zur Vizepräsidentin oder zum Vizepräsidenten.
@@ -159,12 +160,12 @@ Sie bestimmt eines ihrer Mitglieder zur Vizepräsidentin oder zum Vizepräsident
 340.11
 
 Straf- und Massnahmenvollzug – V
-3
 
 Sie kann Subkommissionen bilden.
 Sie fällt ihre Entscheide in der Sitzung. In dringenden Fällen kann sie jedoch auf dem Zirkularweg entscheiden.
 5
 Im Übrigen konstituiert sich die Verwaltungskommission selbst.
+3
 4
 
 Art. 8
@@ -184,14 +185,11 @@ e) Vollzug von Freiheitsstrafen in Form der Halbgefangenschaft;
 f)
 Vollzug von Freiheitsstrafen in Form des Arbeitsexternats;
 g) Vollzug der Administrativhaft gemäss Ausländerrecht;
-h) Vollzug von fürsorgerischen Unterbringungen, die von der Kindesund Erwachsenenschutzbehörde angeordnet wurden, jedoch nur in
-Ausnahmefällen;
+h) Vollzug von fürsorgerischen Unterbringungen, die von der Kindes- und
+Erwachsenenschutzbehörde angeordnet wurden, jedoch nur in Ausnahmefällen;
 i)
 Vollzug von Militärarrest.
-3.2
-
-Status der gefangenen oder verwahrten Personen
-
+3.2 Status der gefangenen oder verwahrten Personen
 Art. 10
 Ein- und Austritt der gefangenen und verwahrten Personen
 1
@@ -202,78 +200,78 @@ Die Reglemente werden von der Sicherheits- und Justizdirektion (die Direktion) g
 3
 Den Gefangenen steht ein Exemplar des sie betreffenden Reglements zur
 Verfügung.
-
+Art. 11
+Persönliche Effekten
+1
+Die Liste der persönlichen Effekten, welche die Gefangenen bei sich oder in
+ihrer Zelle aufbewahren dürfen, wird in den internen Reglementen festgelegt.
 4
 
 340.11
 
 Straf- und Massnahmenvollzug – V
 
-Art. 11
-Persönliche Effekten
-1
-Die Liste der persönlichen Effekten, welche die Gefangenen bei sich oder
-in ihrer Zelle aufbewahren dürfen, wird in den internen Reglementen festgelegt.
-2
 Die Direktion der FRSA kann verbotene oder gefährliche Stoffe und Gegenstände und Geld, das den Ertrag einer strafbaren Handlung darstellt, beschlagnahmen.
 3
 Die Stoffe und Gegenstände werden verwertet oder zerstört. Der Ertrag aus
 der Verwertung fliesst in einen Fonds zur Unterstützung der Gefangenen.
 4
-Gegenstände, die einer entwichenen oder geflüchteten Person gehören,
-werden nach einem Jahr verwertet. Der Ertrag wird auf ein Konto, das auf
-den Namen dieser Person lautet, überwiesen.
+Gegenstände, die einer entwichenen oder geflüchteten Person gehören, werden nach einem Jahr verwertet. Der Ertrag wird auf ein Konto, das auf den
+Namen dieser Person lautet, überwiesen.
 5
 Zehn Jahre nach der Entweichung oder Flucht wird der Betrag an einen
 Fonds zur Unterstützung der Gefangenen überwiesen.
 6
 Die persönlichen Effekten, die Identitätsausweise und das Bargeld der entwichenen oder geflüchteten Person werden weder der betroffenen Person
 noch ihrer Rechtsvertretung noch einer Drittperson zugeschickt oder übergeben.
+2
+
 Art. 12
 Arbeitsentgelt und Vergütung (Art. 40 und 42 SMVG)
 1
-Personen im Freiheitsentzug erhalten für ihre Arbeit ein Arbeitsentgelt
-oder, wenn sie an einem anerkannten Ausbildungsprogramm teilnehmen,
-eine angemessene Vergütung.
+Personen im Freiheitsentzug erhalten für ihre Arbeit ein Arbeitsentgelt oder,
+wenn sie an einem anerkannten Ausbildungsprogramm teilnehmen, eine
+angemessene Vergütung.
 2
 Der Betrag sowie die Berechnung, Verwaltung und Verwendung des
 Arbeitsentgelts und die Führung des persönlichen Kontos der Gefangenen
 richten sich nach den Bestimmungen, welche die Lateinische Konferenz der
 in Vollzugsfragen zuständigen kantonalen Behörden erlässt.
 3
-Personen in Untersuchungs- oder Sicherheitshaft kann eine Aufgabe zugewiesen werden; in diesem Fall erhalten sie für ihre Tätigkeit ein Arbeitsent gelt, das sich nach den konkordatsrechtlichen Bestimmungen richtet.
+Personen in Untersuchungs- oder Sicherheitshaft kann eine Aufgabe zugewiesen werden; in diesem Fall erhalten sie für ihre Tätigkeit ein Arbeitsentgelt, das sich nach den konkordatsrechtlichen Bestimmungen richtet.
 Art. 13
 Verantwortung für die persönlichen Effekten und das Mobiliar
 1
-Die Gefangenen sind für ihre persönlichen Effekten und für das Mobiliar
-in ihrer Zelle verantwortlich.
+Die Gefangenen sind für ihre persönlichen Effekten und für das Mobiliar in
+ihrer Zelle verantwortlich.
 2
-Bei vorsätzlicher oder fahrlässiger Beschädigung oder Zerstörung gehen
-die Reparatur- oder Ersatzkosten zulasten der Person, die den Schaden verursacht hat.
+Bei vorsätzlicher oder fahrlässiger Beschädigung oder Zerstörung gehen die
+Reparatur- oder Ersatzkosten zulasten der Person, die den Schaden verursacht
+hat.
+3
+Innerhalb der geltenden konkordatsrechtlichen Grenzen kann der Schaden
+durch eine Kompensation mit dem Arbeitsentgelt oder dem Guthaben dieser
+Person auf den Konten der Anstalt gedeckt werden.
 
 5
 
 340.11
 
 Straf- und Massnahmenvollzug – V
-3
 
-Innerhalb der geltenden konkordatsrechtlichen Grenzen kann der Schaden
-durch eine Kompensation mit dem Arbeitsentgelt oder dem Guthaben dieser
-Person auf den Konten der Anstalt gedeckt werden.
 Art. 14
 Beziehungen zur Aussenwelt (Art. 41 SMVG)
 1
-Die Regeln für den Kontakt zur Aussenwelt, insbesondere für Briefwech sel, Benutzung des Telefons, Postpakete und Besuche, werden in internen
-Reglementen festgelegt.
+Die Regeln für den Kontakt zur Aussenwelt, insbesondere für Briefwechsel,
+Benutzung des Telefons, Postpakete und Besuche, werden in internen Reglementen festgelegt.
 2
 Die FRSA kann Drittpersonen aufbieten, damit sie Gefangene besuchen.
 3
 Die Besuche sollen den Gefangenen erlauben, aus ihrer Isolierung herauszukommen, eine moralische Stütze zu finden und ihre Entlassung mitvorzubereiten.
 4
-Die von der FRSA aufgebotenen Besucherinnen und Besucher erhalten
-eine obligatorische Grundausbildung und sind verpflichtet, regelmässig die
-von der FRSA bestimmten Kurse und Sitzungen zu besuchen.
+Die von der FRSA aufgebotenen Besucherinnen und Besucher erhalten eine
+obligatorische Grundausbildung und sind verpflichtet, regelmässig die von
+der FRSA bestimmten Kurse und Sitzungen zu besuchen.
 5
 Die FRSA kann die Ausbildungskosten ganz oder teilweise übernehmen.
 6
@@ -285,16 +283,12 @@ Gesundheitsdossier (Art. 44 und 54 SMVG)
 Die Daten über die Gesundheit jeder gefangenen Person müssen in einem
 elektronischen Dossier, das vom Pflegedienst in Zusammenarbeit mit allen
 betroffenen Gesundheitsfachpersonen geführt wird, enthalten sein.
-3.3
-
-Zwangsmassnahmen (Art. 33 SMVG)
-
+3.3 Zwangsmassnahmen (Art. 33 SMVG)
 Art. 16
 Allgemeine Bestimmungen
 1
 Die Mitarbeiterinnen und Mitarbeiter, die mit der Aufsicht und Betreuung
-der Gefangenen beauftragt sind, können bei der Ausübung ihrer Funktion
-folgende Zwangsmassnahmen gegen Gefangene und Drittpersonen ergreifen:
+der Gefangenen beauftragt sind, können bei der Ausübung ihrer Funktion folgende Zwangsmassnahmen gegen Gefangene und Drittpersonen ergreifen:
 a) Durchgang durch die Detektionsschleife oder andere Kontrollapparate;
 b) Identitätskontrollen und erkennungsdienstliche Massnahmen;
 c) Durchsuchung von Personen, Fahrzeugen und Gegenständen;
@@ -302,6 +296,11 @@ d) Beschlagnahme von Gegenständen;
 e) körperlicher Zwang und Gebrauch von Waffen;
 f)
 elektronische Überwachung (Electronic Monitoring).
+Art. 17
+Identitätskontrolle und erkennungsdienstliche Massnahmen
+1
+Die Mitarbeiterinnen und Mitarbeiter, die mit der Aufsicht und Betreuung
+der Gefangenen beauftragt sind, sind befugt, bei Gefangenen und Drittpersonen Identitätskontrollen vorzunehmen.
 
 6
 
@@ -309,33 +308,31 @@ elektronische Überwachung (Electronic Monitoring).
 
 Straf- und Massnahmenvollzug – V
 
-Art. 17
-Identitätskontrolle und erkennungsdienstliche Massnahmen
-1
-Die Mitarbeiterinnen und Mitarbeiter, die mit der Aufsicht und Betreuung
-der Gefangenen beauftragt sind, sind befugt, bei Gefangenen und Drittper sonen Identitätskontrollen vorzunehmen.
-2
 Weigert sich eine Drittperson, sich auszuweisen, so kann sie bis zum Eintreffen der Polizei zur Identifizierung und Rechtfertigung ihrer Anwesenheit
 auf dem Areal der FRSA zurückgehalten werden.
 3
-Zu Beginn ihrer Inhaftierung oder Verwahrung müssen sich die Gefangenen erkennungsdienstlichen Massnahmen wie fotografischen Aufnahmen
-und dem Anfertigen von Fingerabdrücken unterziehen.
+Zu Beginn ihrer Inhaftierung oder Verwahrung müssen sich die Gefangenen
+erkennungsdienstlichen Massnahmen wie fotografischen Aufnahmen und
+dem Anfertigen von Fingerabdrücken unterziehen.
+2
+
 Art. 18
 Durchsuchung und Kontrolle von Kleidern und Gepäck – Fälle
 1
 Die Mitarbeiterinnen und Mitarbeiter, die mit der Aufsicht und Betreuung
 der Gefangenen beauftragt sind, sind befugt, eine Drittperson sowie ihre
 Kleider und ihr Gepäck zu durchsuchen:
-a) wenn Anzeichen vermuten lassen, dass die Person Stoffe oder Gegen stände verheimlicht, die nicht in die FRSA hineingebracht werden dürfen, die den Gefangenen nicht ausgehändigt werden dürfen oder die
+a) wenn Anzeichen vermuten lassen, dass die Person Stoffe oder Gegenstände verheimlicht, die nicht in die FRSA hineingebracht werden dürfen, die den Gefangenen nicht ausgehändigt werden dürfen oder die
 dazu dienen könnten, eine strafbare Handlung zu begehen oder zu
 flüchten;
 b) um ihre eigene Sicherheit oder diejenige anderer Personen zu
 gewährleisten.
 2
-Die Gefangenen werden bei ihrem Eintritt in die FRSA durchsucht. Sie
-und ihre Zellen dürfen zudem jederzeit durchsucht werden.
+Die Gefangenen werden bei ihrem Eintritt in die FRSA durchsucht. Sie und
+ihre Zellen dürfen zudem jederzeit durchsucht werden.
 3
-Die Direktion der FRSA wird sofort über jede Urinprobe und jeden Atem lufttest bei Gefangenen informiert; innert 24 Stunden nach der Durchsuchung einer Drittperson wird der Direktion der FRSA ein ausführlicher Bericht vorgelegt.
+Die Direktion der FRSA wird sofort über jede Urinprobe und jeden Atemlufttest bei Gefangenen informiert; innert 24 Stunden nach der Durchsuchung
+einer Drittperson wird der Direktion der FRSA ein ausführlicher Bericht vorgelegt.
 4
 Verweigern sich Drittpersonen einer Durchsuchung, so gelten die Bestimmungen von Artikel 17 Abs. 2.
 Art. 19
@@ -346,9 +343,10 @@ Die Durchsuchung muss so schonend wie möglich durchgeführt werden.
 Ausser wenn es die unmittelbare Sicherheit erfordert, kann die Person nur
 von einer Person gleichen Geschlechts durchsucht werden.
 2
-Die Leibesvisitation der Gefangenen wird von einer Ärztin oder einem
-Arzt oder, in dringenden Fällen, von eigens dafür ausgebildetem Personal,
-das dem medizinischen Dienst angehört, vorgenommen. Sie wird im Krankenzimmer oder in einem anderen geeigneten Raum durchgeführt.
+Die Leibesvisitation der Gefangenen wird von einer Ärztin oder einem Arzt
+oder, in dringenden Fällen, von eigens dafür ausgebildetem Personal, das
+dem medizinischen Dienst angehört, vorgenommen. Sie wird im Krankenzimmer oder in einem anderen geeigneten Raum durchgeführt.
+
 7
 
 340.11
@@ -359,7 +357,8 @@ Art. 20
 
 Durchsuchung und Kontrolle von Kleidern und Gepäck – Erfolgreiche Durchsuchung
 1
-Die gefundenen Gegenstände und Stoffe werden gemäss den Bestimmungen von Artikel 22 beschlagnahmt, wenn ihr Besitz verboten ist.
+Die gefundenen Gegenstände und Stoffe werden gemäss den Bestimmungen
+von Artikel 22 beschlagnahmt, wenn ihr Besitz verboten ist.
 2
 Die Bestimmungen des Disziplinarrechts bleiben vorbehalten.
 Art. 21
@@ -367,9 +366,9 @@ Durchsuchung von Fahrzeugen
 1
 Die Mitarbeiterinnen und Mitarbeiter, die mit der Aufsicht und Betreuung
 der Gefangenen beauftragt sind, sind befugt, Fahrzeuge von Drittpersonen,
-die sich auf dem Areal der FRSA befinden, zu durchsuchen, wenn Anzei chen vermuten lassen, dass sie Gegenstände oder Stoffe enthalten, die nicht
-in die FRSA hineingebracht werden dürfen oder die dazu dienen können,
-eine strafbare Handlung zu begehen oder zu flüchten.
+die sich auf dem Areal der FRSA befinden, zu durchsuchen, wenn Anzeichen
+vermuten lassen, dass sie Gegenstände oder Stoffe enthalten, die nicht in die
+FRSA hineingebracht werden dürfen oder die dazu dienen können, eine strafbare Handlung zu begehen oder zu flüchten.
 2
 Ist das Fahrzeug verschlossen, so fordert das Personal die Hilfe der Polizei
 an; dringende Fälle bleiben vorbehalten.
@@ -383,11 +382,10 @@ Gegenstände und Stoffe, deren Besitz verboten ist, können beschlagnahmt
 werden. In diesem Fall wird ein Bericht erstellt.
 2
 Anstelle der Rückgabe an die berechtigte Person kann die Direktion der
-FRSA anordnen, dass die beschlagnahmten Gegenstände und Stoffe gebrauchsuntauglich gemacht, zerstört oder wieder eingesetzt werden.
-Lebensmittel, deren Besitz verboten ist, werden ohne Weiteres vernichtet.
+FRSA anordnen, dass die beschlagnahmten Gegenstände und Stoffe gebrauchsuntauglich gemacht, zerstört oder wieder eingesetzt werden. Lebensmittel, deren Besitz verboten ist, werden ohne Weiteres vernichtet.
 3
-Gegenstände und Stoffe, die möglicherweise einer strafrechtlichen Beschlagnahme unterliegen könnten, werden nach Erstellung eines Berichts
-der zuständigen Strafverfolgungsbehörde ausgehändigt.
+Gegenstände und Stoffe, die möglicherweise einer strafrechtlichen Beschlagnahme unterliegen könnten, werden nach Erstellung eines Berichts der
+zuständigen Strafverfolgungsbehörde ausgehändigt.
 Art. 23
 Körperlicher Zwang – Grundsätze
 1
@@ -415,7 +413,7 @@ e) Hunde;
 f)
 nichtletale Waffen.
 2
-Der Einsatz von Sprays, Hunden oder nichtletalen Waffen ist den Umstän den entsprechend nur in folgenden Fällen erlaubt:
+Der Einsatz von Sprays, Hunden oder nichtletalen Waffen ist den Umständen entsprechend nur in folgenden Fällen erlaubt:
 a) wenn eine Person angegriffen oder unmittelbar bedroht wird;
 b) wenn an wichtigen Einrichtungen grosse Materialschäden verursacht
 werden und die Ordnung nicht mit anderen Mitteln wiederhergestellt
@@ -438,17 +436,18 @@ Eine Person, gegen die eine Zwangsmassnahme oder eine sich darauf beziehende Han
 Die Aufsichtsbeschwerde muss begründet und innert zehn Tagen nach Anwendung der Zwangsmassnahme schriftlich bei der zuständigen Behörde
 (Art. 27) eingereicht werden.
 3
-Das Verfahren wird in deutscher oder in französischer Sprache durchgeführt, je nachdem, welche der beiden Sprachen die Beschwerdeführerin
-oder der Beschwerdeführer gewählt hat.
+Das Verfahren wird in deutscher oder in französischer Sprache durchgeführt, je nachdem, welche der beiden Sprachen die Beschwerdeführerin oder
+der Beschwerdeführer gewählt hat.
 
 9
 
 340.11
 
 Straf- und Massnahmenvollzug – V
+
+Gefangene, die in Zusammenhang mit einer Aufsichtsbeschwerde die Anstandsregeln verletzen oder missbräuchlich vorgehen, machen sich disziplinarisch strafbar.
 4
 
-Gefangene, die in Zusammenhang mit einer Aufsichtsbeschwerde die Anstandsregeln verletzen oder missbräuchlich vorgehen, machen sich diszipli narisch strafbar.
 Art. 27
 
 Körperlicher Zwang – Aufsichtsbeschwerde
@@ -469,17 +468,15 @@ Sie führt die Untersuchung selbst durch, hört die klagende und die beschuldigt
 Person werden in einem Protokoll festgehalten, das die angehörten Personen
 unterzeichnen; geringfügige Fälle bleiben vorbehalten.
 2
-Richtet sich die Aufsichtsbeschwerde gegen ein Mitglied des Direktions rats der FRSA, so wird das Verfahren grundsätzlich schriftlich geführt. Die
-Direktion legt die Beschwerde der beschuldigten Person zur Stellungnahme
-vor.
+Richtet sich die Aufsichtsbeschwerde gegen ein Mitglied des Direktionsrats
+der FRSA, so wird das Verfahren grundsätzlich schriftlich geführt. Die Direktion legt die Beschwerde der beschuldigten Person zur Stellungnahme vor.
 Art. 29
 
 Körperlicher Zwang – Aufsichtsbeschwerde
 d) Eröffnung
 1
-Der Entscheid über eine Aufsichtsbeschwerde gegen eine Mitarbeiterin
-oder einen Mitarbeiter der FRSA wird der Beschwerdeführerin oder dem
-Beschwerdeführer mündlich eröffnet; er wird schriftlich bestätigt, wenn die
+Der Entscheid über eine Aufsichtsbeschwerde gegen eine Mitarbeiterin oder
+einen Mitarbeiter der FRSA wird der Beschwerdeführerin oder dem Beschwerdeführer mündlich eröffnet; er wird schriftlich bestätigt, wenn die
 betroffene Person dies innert fünf Tagen verlangt.
 2
 Der Entscheid über eine Aufsichtsbeschwerde gegen ein Mitglied des Direktionsrats der FRSA wird der Beschwerdeführerin oder dem Beschwerdeführer schriftlich eröffnet. Wird der Aufsichtsbeschwerde Folge gegeben, so
@@ -497,24 +494,23 @@ FRSA über eine Aufsichtsbeschwerde betroffen sind, können bei der Direktion Be
 340.11
 
 Straf- und Massnahmenvollzug – V
-2
 
-Entscheide, welche die Direktion in erster Instanz oder auf Beschwerde
-hin getroffen hat, sind mit Beschwerde beim Kantonsgericht anfechtbar.
+Entscheide, welche die Direktion in erster Instanz oder auf Beschwerde hin
+getroffen hat, sind mit Beschwerde beim Kantonsgericht anfechtbar.
 3
 Die Beschwerde muss schriftlich abgefasst sein und Beschwerdegründe,
 Anträge und Beweismittel enthalten. Sie muss innert dreissig Tagen ab Eröffnung des Entscheids bei der zuständigen Behörde eingereicht werden.
 4
 Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege. Die Beschwerde hat jedoch keine aufschiebende Wirkung, und die Rüge der Unangemessenheit ist nicht zulässig.
-3.4
+2
 
-Besondere Sicherheitsmassnahmen (Art. 34 SMVG)
-
+3.4 Besondere Sicherheitsmassnahmen (Art. 34 SMVG)
 Art. 31
 Aufsichtsbeschwerde
 1
 Personen, die von einer besonderen Sicherheitsmassnahme betroffen sind,
-können eine Aufsichtsbeschwerde erheben, solange die fragliche Massnahme andauert.
+können eine Aufsichtsbeschwerde erheben, solange die fragliche Massnahme
+andauert.
 2
 Die Beschwerde muss begründet und schriftlich an die Direktion gerichtet
 werden.
@@ -539,8 +535,7 @@ Personal der FRSA
 Art. 33
 Besondere Bestimmungen
 1
-Für das Personal der FRSA können besondere Bestimmungen erlassen
-werden über:
+Für das Personal der FRSA können besondere Bestimmungen erlassen werden über:
 a) Arbeitszeit;
 
 11
@@ -592,40 +587,51 @@ Vollzugsplanung
 1
 Für die Planung des Straf- und Massnahmenvollzug ist das JVBHA zuständig, das insbesondere die Eckdaten der Vollzugsphasen und die denkbaren
 Vollzugsöffnungen bis zur endgültigen Entlassung festlegt.
-
+Art. 38
+Vollzugsplan
+1
+Je nach Aufenthaltsdauer enthält der Vollzugsplan folgende Elemente:
+a) die Eckdaten des Straf- oder Massnahmenvollzugs;
 12
 
 340.11
 
 Straf- und Massnahmenvollzug – V
 
-Art. 38
-Vollzugsplan
-1
-Je nach Aufenthaltsdauer enthält der Vollzugsplan folgende Elemente:
-a) die Eckdaten des Straf- oder Massnahmenvollzugs;
-b) die persönlichen Daten der verurteilten Person;
-c) die vom JVBHA erstellte Planung und die Vollzugsziele;
-d) die Teilnahme an spezifischen Betreuungs- oder pädagogischen Programmen oder an Programmen für Personen mit Suchtproblemen;
-e) die Einweisung in eine bestimmte Abteilung und die Bezeichnung der
-geeigneten Behandlung;
+b)
+c)
+d)
+e)
 f)
+
+g)
+h)
+i)
+j)
+k)
+l)
+m)
+
+die persönlichen Daten der verurteilten Person;
+die vom JVBHA erstellte Planung und die Vollzugsziele;
+die Teilnahme an spezifischen Betreuungs- oder pädagogischen Programmen oder an Programmen für Personen mit Suchtproblemen;
+die Einweisung in eine bestimmte Abteilung und die Bezeichnung der
+geeigneten Behandlung;
 die Teilnahme an Einzel- oder Gruppentherapien, die Beschäftigungsmöglichkeiten, die Arbeit, die der gefangenen Person zugewiesen wird
 (bzw. die einer verwahrten Person angeboten wird), und die Teilnahme
 an Aus- und Weiterbildungsprogrammen;
-g) den anstaltsinternen, stufenweisen Vollzug;
-h) die einzelnen Punkte, die der Erstellung der Berichte dienen, und de ren Validierung;
-i)
+den anstaltsinternen, stufenweisen Vollzug;
+die einzelnen Punkte, die der Erstellung der Berichte dienen, und deren
+Validierung;
 die Bedingungen, welche die verurteilte Person erfüllen muss, um in
 den Genuss einer bedingten Entlassung zu kommen;
-j)
 die Modalitäten für die Wiedergutmachung des Schadens, welcher der
 geschädigten Person zugefügt wurde (OHG usw.);
-k) die persönlichen Beziehungen (Partnerschaft und andere Beziehungen
+die persönlichen Beziehungen (Partnerschaft und andere Beziehungen
 zur Aussenwelt);
-l)
 die Verwaltung des Arbeitsentgelts und die finanzielle Situation;
-m) die angemessene Bezahlung der Gerichtskosten.
+die angemessene Bezahlung der Gerichtskosten.
+
 Art. 39
 Pflicht der gefangenen Person
 1
@@ -633,35 +639,36 @@ Eine gefangene Person muss dazu angehalten werden, an der Umsetzung
 des Straf- oder Massnahmenvollzugsplans für den ordentlichen oder vorzeitigen Vollzug aktiv mitzuwirken.
 2
 Wenn eine gefangene Person aufgrund ihrer psychischen oder intellektuellen Fähigkeiten oder aus anderen Gründen nicht fähig erscheint, die Bedeutung des Vollzugsplans zu erfassen, oder falls sie sich bei den Gesprächen
-zum Vollzugsplan nicht zu äussern vermag, kann die Anstalt bei der Erstellung des Vollzugsplans für den ordentlichen oder den vorzeitigen Vollzug
-die gesetzliche Vertreterin oder den gesetzlichen Vertreter oder eine andere
-Person beiziehen.
+zum Vollzugsplan nicht zu äussern vermag, kann die Anstalt bei der Erstellung des Vollzugsplans für den ordentlichen oder den vorzeitigen Vollzug die
+gesetzliche Vertreterin oder den gesetzlichen Vertreter oder eine andere Person beiziehen.
+3
+Weigert sich eine gefangene Person beharrlich, am Vollzugsplan mitzuwirken, so können ihr Hafterleichterungen oder Vollzugsstufen verweigert oder
+nicht gemäss der ursprünglichen Vollzugsplanung gewährt werden.
 
 13
 
 340.11
 
 Straf- und Massnahmenvollzug – V
-3
 
-Weigert sich eine gefangene Person beharrlich, am Vollzugsplan mitzuwirken, so können ihr Hafterleichterungen oder Vollzugsstufen verweigert oder
-nicht gemäss der ursprünglichen Vollzugsplanung gewährt werden.
 Art. 40
 Aktualisierung des Vollzugsplans
 1
 Der Vollzugsplan wird je nach Bedarf und Umständen angepasst.
 2
-Vor jeder neuen Vollzugsstufe sowie auf Gesuch des JVBHA, der gefangenen Person oder ihrer gesetzlichen Vertreterin oder ihres gesetzlichen Ver treters muss eine Abklärung durchgeführt werden.
+Vor jeder neuen Vollzugsstufe sowie auf Gesuch des JVBHA, der gefangenen Person oder ihrer gesetzlichen Vertreterin oder ihres gesetzlichen Vertreters muss eine Abklärung durchgeführt werden.
 3
 Die im Vollzugsplan festgelegten Ziele werden mindestens einmal jährlich
 mit der gefangenen Person geprüft und diskutiert. Die Einweisungsbehörde
 oder die vom Kanton bezeichnete Behörde ist bei diesem Gespräch vertreten.
 4
-Die Anstalt erwähnt insbesondere, ob der Vollzugsplan für den ordentli chen oder vorzeitigen Straf- oder Massnahmenvollzug befolgt wurde und ob
-die gefangene Person dabei mitgewirkt hat. Verweigert diese ihre Mitwirkung, so teilt die Anstalt dies dem JVBHA mit.
+Die Anstalt erwähnt insbesondere, ob der Vollzugsplan für den ordentlichen
+oder vorzeitigen Straf- oder Massnahmenvollzug befolgt wurde und ob die
+gefangene Person dabei mitgewirkt hat. Verweigert diese ihre Mitwirkung, so
+teilt die Anstalt dies dem JVBHA mit.
 5
-Weigert sich die gefangene Person, an der Erstellung oder Umsetzung ihres Vollzugsplans mitzuwirken, so kann das JVBHA diesen Umstand bei der
-Beurteilung des Falles berücksichtigen.
+Weigert sich die gefangene Person, an der Erstellung oder Umsetzung ihres
+Vollzugsplans mitzuwirken, so kann das JVBHA diesen Umstand bei der Beurteilung des Falles berücksichtigen.
 6
 Wechselt die gefangene Person das Haftregime innerhalb der Anstalt, so
 muss das JVBHA über die internen Änderungen des Vollzugsplans informiert werden. Für alle anderen Änderungen des Vollzugsplans unterbreitet
@@ -671,24 +678,25 @@ Ausgangsbewilligungen
 1
 Bewilligte Ausgänge sind:
 a) begleitete Ausgänge, die aus einem besonderen Grund gewährt werden;
-b) unbegleitete Ausgänge, die der gefangenen Person gewährt werden,
-damit sie sich persönlichen, beruflichen oder gerichtlichen Angelegenheiten, die nicht aufgeschoben werden können und die ihre Anwesenheit ausserhalb der Anstalt rechtfertigen, widmen kann;
-c) Urlaub, welcher der gefangenen Person die Pflege von Beziehungen
-zur Aussenwelt und die Vorbereitung ihrer Entlassung ermöglichen
-soll.
+b) unbegleitete Ausgänge, die der gefangenen Person gewährt werden, damit sie sich persönlichen, beruflichen oder gerichtlichen Angelegenheiten, die nicht aufgeschoben werden können und die ihre Anwesenheit
+ausserhalb der Anstalt rechtfertigen, widmen kann;
+c) Urlaub, welcher der gefangenen Person die Pflege von Beziehungen zur
+Aussenwelt und die Vorbereitung ihrer Entlassung ermöglichen soll.
 2
-Die Bedingungen für die bewilligten Ausgänge, deren Häufigkeit und deren Dauer werden in den Bestimmungen des Konkordatsrechts geregelt.
+Die Bedingungen für die bewilligten Ausgänge, deren Häufigkeit und deren
+Dauer werden in den Bestimmungen des Konkordatsrechts geregelt.
+Art. 42
+Andere Formen des Vollzugs von Freiheitsstrafen
+1
+Der Strafvollzug in Form von gemeinnütziger Arbeit, Halbgefangenschaft
+oder elektronischer Überwachung wird in den Bestimmungen des Konkordatsrechts geregelt.
+
 14
 
 340.11
 
 Straf- und Massnahmenvollzug – V
 
-Art. 42
-Andere Formen des Vollzugs von Freiheitsstrafen
-1
-Der Strafvollzug in Form von gemeinnütziger Arbeit, Halbgefangenschaft
-oder elektronischer Überwachung wird in den Bestimmungen des Konkordatsrechts geregelt.
 Art. 43
 Materielle Unterstützung
 1
@@ -696,7 +704,7 @@ Die materielle Unterstützung von Personen, für die eine Bewährungshilfe
 angeordnet wurde, wird in der Gesetzgebung über die Sozialhilfe geregelt
 (Art. 96 StGB).
 2
-Bei Bedarf erbringt das JVBHA jedoch für Personen, für die eine Bewäh rungshilfe angeordnet wurde, eine punktuelle materielle Unterstützung in
+Bei Bedarf erbringt das JVBHA jedoch für Personen, für die eine Bewährungshilfe angeordnet wurde, eine punktuelle materielle Unterstützung in
 Form von Geld- oder Naturalleistungen.
 3
 Das JVBHA regelt die finanziellen Angelegenheiten von Personen, deren
@@ -708,26 +716,16 @@ Mit dem Gesuch um den Vollzug ihrer Strafe in Form der elektronischen
 Überwachung stimmt die verurteilte Person der Verwendung und Aufbewahrung der sie betreffenden räumlichen und zeitlichen Daten gemäss diesem
 Artikel und den konkordatsrechtlichen Bestimmungen zu.
 2
-Das JVBHA kann die Daten der elektronischen Überwachung jederzeit
-einsehen. Werden die Bedingungen und Auflagen nicht erfüllt oder die Daten in einer laufenden Strafuntersuchung konsultiert, so ist das Amt befugt,
-die Daten an die Polizeibehörden und an die zuständigen Gerichtsbehörden
-weiterzugeben. Die Direktion kann diese Kompetenz der Stelle übertragen,
-die für den Empfang der Daten zuständig ist.
+Das JVBHA kann die Daten der elektronischen Überwachung jederzeit einsehen. Werden die Bedingungen und Auflagen nicht erfüllt oder die Daten in
+einer laufenden Strafuntersuchung konsultiert, so ist das Amt befugt, die Daten an die Polizeibehörden und an die zuständigen Gerichtsbehörden weiterzugeben. Die Direktion kann diese Kompetenz der Stelle übertragen, die für
+den Empfang der Daten zuständig ist.
 3
-Flieht die verurteilte Person, so können die Daten auch an die ausländi schen Behörden des Ortes, an dem sich die Person befindet, weitergegeben
-werden.
+Flieht die verurteilte Person, so können die Daten auch an die ausländischen
+Behörden des Ortes, an dem sich die Person befindet, weitergegeben werden.
 4
-Die gesammelten Daten werden nach Beendigung der elektronischen
-Überwachung zwölf Monate aufbewahrt. Bei Streitigkeiten in Zusammenhang mit dem Vollzug der strafrechtlichen Sanktion kann das JVBHA
-die Daten exportieren und auf einem separaten Datenträger abspeichern.
-Dies gilt auch, wenn eine Gerichtsbehörde dies im Rahmen eines Strafver fahrens verlangt.
-
-15
-
-340.11
-
-Straf- und Massnahmenvollzug – V
-
+Die gesammelten Daten werden nach Beendigung der elektronischen Überwachung zwölf Monate aufbewahrt. Bei Streitigkeiten in Zusammenhang mit
+dem Vollzug der strafrechtlichen Sanktion kann das JVBHA die Daten exportieren und auf einem separaten Datenträger abspeichern. Dies gilt auch,
+wenn eine Gerichtsbehörde dies im Rahmen eines Strafverfahrens verlangt.
 5
 5.1
 
@@ -739,14 +737,21 @@ Art. 45
 Pensionspreis für fürsorgerisch untergebrachte Personen
 (Art. 31 Abs. 3 SMVG)
 1
-Für Personen, die in Anwendung von Artikel 426 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 von einer Gerichtsbehörde fürsorgerisch untergebracht werden, wird der Pensionspreis auf 260 Franken pro
-Tag festgesetzt.
-2
+Für Personen, die in Anwendung von Artikel 426 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 von einer Gerichtsbehörde fürsorgerisch untergebracht werden, wird der Pensionspreis auf 260 Franken pro Tag
+festgesetzt.
+15
+
+340.11
+
+Straf- und Massnahmenvollzug – V
+
 Der Pensionspreis umfasst die Arzt- und Medikamentenkosten, die bei der
 Eintrittsvisite und bei dringenden Erste-Hilfe-Massnahmen anfallen, und die
 Prämie für die Unfallversicherung.
 3
 Er umfasst keine weiteren Arzt-, Zahnarzt-, Medikamenten- oder Spitalkosten in einer Anstalt, die nicht dem Konkordat angehört.
+2
+
 Art. 46
 
 Beteiligung von verurteilten Personen an den Haftkosten
@@ -758,10 +763,12 @@ Das JVBHA führt die Rechnungstellung und das Inkasso der vorgesehenen
 Beträge bei den Personen im erleichterten Strafvollzug durch.
 Art. 47
 
-Beteiligung von Personen in Untersuchungs- oder Sicherheitshaft an den Haftkosten (Art. 73 Abs. 2 SMVG)
+Beteiligung von Personen in Untersuchungs- oder Sicherheitshaft
+an den Haftkosten (Art. 73 Abs. 2 SMVG)
 1
 Personen in Untersuchungs- oder Sicherheitshaft, die über einen Lohn, ein
-Entgelt oder ein ausreichendes Vermögen verfügen, müssen eine Beteiligung an ihren Haftkosten zahlen.
+Entgelt oder ein ausreichendes Vermögen verfügen, müssen eine Beteiligung
+an ihren Haftkosten zahlen.
 2
 Diese Beteiligung wird auf 21 Franken pro Hafttag und auf 10 Franken pro
 Tag für Personen, die eine gesetzliche Unterstützungspflicht leisten, festgelegt.
@@ -772,14 +779,7 @@ Beteiligung an den Vollzugskosten senken. Die gefangene Person muss innerhalb vo
 Wenn die finanzielle Situation der gefangenen Person es erlaubt, kann die
 zuständige Behörde den Tagessatz bis zum doppelten Betrag erhöhen.
 5
-Bei einem Freispruch der Person wird die bereits geleistete Kostenbeteili gung zurückerstattet.
-
-16
-
-340.11
-
-Straf- und Massnahmenvollzug – V
-
+Bei einem Freispruch der Person wird die bereits geleistete Kostenbeteiligung zurückerstattet.
 Art. 48
 Arzt-, Zahnarzt- und Medikamentenkosten (Art. 54 SMVG)
 1
@@ -787,8 +787,16 @@ Die konkordatsrechtlichen Bestimmungen gelten für alle Gefangenen, unabhängig 
 Untersuchungs- oder Sicherheitshaft befinden.
 2
 In gewissen Situation, namentlich im Falle einer kurzen Haftdauer, kann
-darauf verzichtet werden, die betreffende Person bei der Krankenkasse gegen Krankheit und Unfall zu versichern. In diesem Fall tritt das JVBHA an
-die Stelle der Krankenkasse.
+darauf verzichtet werden, die betreffende Person bei der Krankenkasse gegen
+Krankheit und Unfall zu versichern. In diesem Fall tritt das JVBHA an die
+Stelle der Krankenkasse.
+
+16
+
+340.11
+
+Straf- und Massnahmenvollzug – V
+
 5.2
 
 Gebühren
@@ -803,18 +811,17 @@ Auslagen werden zusätzlich in Rechnung gestellt.
 Art. 50
 Gebühren
 1
-Das JVBHA und die FRSA erheben für ihre Entscheide und für alle übri gen Leistungen eine Gebühr von 20 bis 500 Franken. Die Gebühr kann bei
-Einreichung des Gesuchs erhoben werden.
+Das JVBHA und die FRSA erheben für ihre Entscheide und für alle übrigen
+Leistungen eine Gebühr von 20 bis 500 Franken. Die Gebühr kann bei Einreichung des Gesuchs erhoben werden.
 2
 Die Gebühr wird nach dem Aufwand und der Komplexität der geleisteten
-Arbeit festgesetzt. Sie ist innert dreissig Tagen nach der Eröffnung des Ent scheids fällig.
+Arbeit festgesetzt. Sie ist innert dreissig Tagen nach der Eröffnung des Entscheids fällig.
 3
 Verursacht ein Entscheid einen ausserordentlichen Arbeitsaufwand oder
 zeichnet er sich durch besondere Schwierigkeiten aus, so kann die Gebühr
 um höchstens 100 % erhöht werden.
 4
-Die Entscheidbehörde kann die Gebühr senken oder auf ihre Erhebung
-verzichten, wenn es aus besonderen Gründen gerechtfertigt ist.
+Die Entscheidbehörde kann die Gebühr senken oder auf ihre Erhebung verzichten, wenn es aus besonderen Gründen gerechtfertigt ist.
 5
 Im Fall einer Anfechtung gilt das Gesetz über die Verwaltungsrechtspflege.
 5.3
@@ -829,46 +836,62 @@ werden als Auslagen erhoben.
 Die Auslagen für Fotokopien, die namentlich bei der Akteneinsicht für die
 Rechtsvertretung einer verurteilten Person erstellt werden, betragen
 20 Rappen pro Kopie.
+6 Schlussbestimmungen
+Art. 52
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a) die Verordnung vom 12. Dezember 2006 über den Vollzug der strafrechtlichen Sanktionen (SGF 340.12);
+
 17
 
 340.11
 
 Straf- und Massnahmenvollzug – V
 
-6
+b)
+c)
+d)
 
-Schlussbestimmungen
-
-Art. 52
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a) die Verordnung vom 12. Dezember 2006 über den Vollzug der strafrechtlichen Sanktionen (SGF 340.12);
-b) die Verordnung vom 12. Dezember 2006 über den tageweisen Strafvollzug (SGF 340.21);
-c) die Verordnung vom 12. Dezember 2006 über die Vollstreckung der
-gemeinnützigen Arbeit (SGF 340.23);
-d) die Verordnung vom 12. Dezember 2006 über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemein gefährlichkeit (SGF 340.32);
-e) die Verordnung vom 6. Oktober 2008 über das Amt für Bewährungshilfe (SGF 340.42);
+e)
 f)
-der Beschluss vom 18. November 1986 über die rechtliche Stellung
-der Besucher von Gefangenen (SGF 340.43);
-g) das Reglement vom 9. Dezember 1998 über die Gefangenen der Anstalten von Bellechasse (SGF 341.1.12);
-h) das Hausreglement vom 2. Dezember 1999 für das Heim Tannenhof
-(SGF 341.1.121);
+g)
+h)
 i)
+
+j)
+
+k)
+l)
+
+die Verordnung vom 12. Dezember 2006 über den tageweisen Strafvollzug (SGF 340.21);
+die Verordnung vom 12. Dezember 2006 über die Vollstreckung der
+gemeinnützigen Arbeit (SGF 340.23);
+die Verordnung vom 12. Dezember 2006 über die beratende Kommission für die bedingte Strafentlassung und die Abklärung der Gemeingefährlichkeit (SGF 340.32);
+die Verordnung vom 6. Oktober 2008 über das Amt für Bewährungshilfe (SGF 340.42);
+der Beschluss vom 18. November 1986 über die rechtliche Stellung der
+Besucher von Gefangenen (SGF 340.43);
+das Reglement vom 9. Dezember 1998 über die Gefangenen der Anstalten von Bellechasse (SGF 341.1.12);
+das Hausreglement vom 2. Dezember 1999 für das Heim Tannenhof
+(SGF 341.1.121);
 die Verordnung vom 25. Februar 2014 über den Pensionspreis der Personen, für die eine fürsorgerische Unterbringung in den Anstalten von
 Bellechasse angeordnet wurde (SGF 341.1.16);
-j)
 der Beschluss vom 28. November 2000 über die Bekleidung, die Ausrüstung und die Bewaffnung des Personals der Anstalten von Bellechasse (SGF 341.1.19);
-k) das Gefängnisreglement vom 12. Dezember 2006 (SGF 341.2.11);
-l)
+das Gefängnisreglement vom 12. Dezember 2006 (SGF 341.2.11);
 die Verordnung vom 27. Januar 2009 zur Festsetzung des Preises pro
 Hafttag in den Gefängnissen (SGF 341.2.16).
+
 Art. 53
 Änderung bisherigen Rechts – Verwaltungseinheiten
 1
-Die Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei (SGF 122.0.13)
-wird wie folgt geändert:
+Die Verordnung vom 9. Juli 2002 zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei (SGF 122.0.13) wird
+wie folgt geändert:
+...
+Art. 54
+Änderung bisherigen Rechts – Staatspersonal
+1
+Das Reglement vom 17. Dezember 2002 über das Staatspersonal (SGF
+122.70.11) wird wie folgt geändert:
 ...
 
 18
@@ -877,19 +900,13 @@ wird wie folgt geändert:
 
 Straf- und Massnahmenvollzug – V
 
-Art. 54
-Änderung bisherigen Rechts – Staatspersonal
-1
-Das Reglement vom 17. Dezember 2002 über das Staatspersonal (SGF
-122.70.11) wird wie folgt geändert:
-...
 Art. 55
 
 Änderung bisherigen Rechts – Pensionierung der mit Polizeigewalt ausgestatteten Beamtinnen und Beamten
 1
 Die Verordnung vom 29. November 2011 über die Pensionierung der mit
-Polizeigewalt ausgestatteten Beamtinnen und Beamten (SGF 122.70.83)
-wird wie folgt geändert:
+Polizeigewalt ausgestatteten Beamtinnen und Beamten (SGF 122.70.83) wird
+wie folgt geändert:
 ...
 Art. 56
 
@@ -916,33 +933,42 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 340.11
 
 Straf- und Massnahmenvollzug – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 05.12.2017
+25.08.2020
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, p)
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2018
 2017_107
+01.01.2022
+2020_099
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, p)
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 05.12.2017
+25.08.2020
 
 20
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2018
 2017_107
+01.01.2022
+2020_099
