@@ -1,1310 +1,642 @@
 ---
 jurisdiction: "VD"
 number: "160.01.1"
-title: "RÈGLEMENT d'application de la loi du 16 mai 1989 sur l'exercice des droits politiques"
+title: "RÈGLEMENT d'application de la loi du 5 octobre 2021 sur l'exercice des droits politiques"
 lang: "fr"
-version: "2016-02-26"
-source: "https://www.lexfind.ch/tolv/209153/fr"
+version: "2022-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/160.01.1?id=943dbe15-ccf1-4f70-87a1-5a84ad857354"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22447"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 26.02.2016 (Actuelle)
-Document généré le : 05.10.2021
-
 RÈGLEMENT
-160.01.1
-d'application de la loi du 16 mai 1989 sur l'exercice des droits
-politiques
+
+d'application de la loi du 5 octobre 2021 sur l'exercice des droits politiques
+
 (RLEDP)
-du 25 mars 2002
+
+du 22 décembre 2021
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article premier, alinéa 3, de la loi du 16 mai 1989 sur l'exercice des droits politiques (ci
-après : la loi) [A]
-vu le préavis du Département des institutions et des relations extérieures [B]
+
+vu la loi du 5 octobre 2021 sur l'exercice des droits politiques[^1] (ci après : la loi)
+
+vu le préavis du Département des institutions et du territoire
+
 arrête
-[A] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[B] Voir l'organigramme de l'Etat de Vaud
 
-Chapitre I
-Art. 1
+# Chapitre I Domicile politique
 
-Bureaux électoraux
-Bureau cantonal 3
+###### Art. 1 Acquisition
 
-1 Le Service des communes et des relations institutionnelles assume la fonction de bureau électoral
+<sup>1</sup> L'acquisition d'un nouveau domicile politique est subordonnée au dépôt d'une attestation de radiation du registre du corps électoral de la commune de départ auprès de la commune d'arrivée.
 
-cantonal (ci-après : bureau cantonal).
-2 A ce titre :
+<sup>2</sup> En cas de départ définitif pour une autre commune vaudoise, la commune d'arrivée informe la commune de départ de l'arrivée du membre du corps électoral. La commune de départ radie ce dernier du registre du corps électoral et transmet l'attestation de radiation à la commune d'arrivée.
 
--
+<sup>3</sup> En cas de départ définitif pour un autre canton ou pour l'étranger, la commune de départ procède à la radiation du membre du corps électoral du registre au moment de la déclaration de départ. En cas de départ définitif pour un autre canton, la commune de départ transmet l'attestation de radiation au canton ou à la commune d'arrivée. Sur demande, une copie de l'attestation est également remise au membre du corps électoral.
 
-il récapitule les résultats des assemblées de commune et établit le résultat cantonal;
+<sup>4</sup> La radiation prend effet immédiatement, l'article 13 est réservé. Lorsqu'elle intervient après le transfert du registre du corps électoral mais avant la semaine qui précède le scrutin, la commune d'arrivée informe le membre du corps électoral qu'il doit voter dans sa nouvelle commune de domicile s'il n'a pas déjà exercé son droit de vote.
 
--
+<sup>5</sup> Le bureau électoral cantonal décide des données appelées à figurer dans l'attestation de radiation.
 
-il peut adresser des directives aux communes et des instructions aux électeurs.
+<sup>6</sup> En cas d'arrivée d'un membre du corps électoral en provenance d'un autre canton, la commune d'arrivée prend contact avec les autorités du canton ou de la commune de départ afin de s'assurer que la personne concernée a bien été radiée du registre du corps électoral de la commune du canton de départ. Cette dernière est dès lors inscrite au registre du corps électoral de la commune d'arrivée avec effet immédiat, l'article 13 étant réservé. Le concours du membre du corps électoral peut être requis.
 
-Art. 2
+###### Art. 2 Cas particuliers
 
-Bureau d'arrondissement ordinaire 3
+<sup>1</sup> Moyennant le dépôt de l'attestation de radiation prévue à l'article 1, peuvent se constituer un domicile politique qui ne correspond pas au domicile tel que le définit le droit civil :
 
-1 Lors d'élections au Grand Conseil, il est constitué dans chaque arrondissement ordinaire (non
+- a. Les personnes au bénéfice d'une mesure de curatelle de portée générale ;
+- b. les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants ;
+- c. les époux qui, avec l'accord de leur conjoint, parce que le juge le leur a ordonné ou que la loi les y autorise directement, résident, avec l'intention de s'y établir, ailleurs qu'au domicile du ménage commun.
 
-subdivisé) un bureau électoral d'arrondissement (ci-après : bureau d'arrondissement) qui recueille,
-contrôle et consolide les résultats communaux, puis procède à la répartition des sièges.
-2 Le bureau d'arrondissement est dirigé par le président du conseil communal de la commune chef-lieu
+# Chapitre II Bureaux électoraux
 
-d'arrondissement; ce dernier est assisté de deux vice-présidents, dont l'un en qualité de responsable
-technique.
+###### Art. 3 Bureau cantonal
 
-3
+<sup>1</sup> La Direction générale des affaires institutionnelles et des communes assume la fonction de bureau électoral cantonal (ci-après : bureau cantonal).
 
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+<sup>2</sup> A ce titre :
 
-1
+- a. il récapitule les résultats des bureaux électoraux communaux et d'arrondissement et établit le résultat cantonal;
+- b. il peut adresser des directives aux communes et des instructions aux membres du corps électoral.
 
-3 Pour composer le reste du bureau, le président fait appel - d'entente avec le responsable technique - à
+###### Art. 4 Bureau d'arrondissement ordinaire
 
-tout citoyen actif; une représentation équitable des partis politiques est préservée.
+<sup>1</sup> Lors d'élections au Grand Conseil, il est constitué dans chaque arrondissement ordinaire (non subdivisé) un bureau électoral d'arrondissement (ci-après : bureau d'arrondissement) qui recueille, contrôle et consolide les résultats communaux, puis procède à la répartition des sièges.
 
-Art. 3
+<sup>2</sup> Le bureau électoral communal du chef-lieu de l'arrondissement constitue le bureau d'arrondissement.
 
-Bureau d'arrondissement subdivisé - Bureau de sous-arrondissement 3
+<sup>3</sup> Pour composer le reste du bureau, le président peut se fonder sur l'article 13, alinéa 3, de la loi[^1].
 
-1 Lors d'élections au Grand Conseil dans les arrondissements subdivisés, il est constitué un bureau
+###### Art. 5 Bureau d'arrondissement subdivisé - Bureau de sous-arrondissement
 
-électoral d'arrondissement qui rassemble les résultats des deux sous-arrondissements, procède à la
-répartition centrale des sièges et en communique le résultat aux bureaux de sous-arrondissement.
-2 Le bureau d'arrondissement est dirigé par le président du conseil communal de la commune chef-lieu
+<sup>1</sup> Lors d'élections au Grand Conseil dans les arrondissements subdivisés, il est constitué un bureau électoral d'arrondissement qui rassemble les résultats des deux sous-arrondissements, procède à la répartition centrale des sièges et en communique le résultat aux bureaux de sous-arrondissement.
 
-d'arrondissement ; il comprend obligatoirement un représentant du bureau de chaque sousarrondissement.
+<sup>2</sup> Le bureau d'arrondissement est dirigé par le président du conseil communal de la commune chef-lieu d'arrondissement.
 
-3 Pour le surplus, l'article 2 du présent règlement est applicable par analogie aux bureaux de sous-
+<sup>3</sup> Pour le surplus, l'article 4 du présent règlement est applicable par analogie aux bureaux de sous-arrondissement.
 
-arrondissement.
+###### Art. 6 Bureau communal
 
-Art. 4
+<sup>1</sup> Il y a dans chaque commune un bureau électoral communal (ci-après : bureau communal) qui procède au dépouillement des scrutins et établit le résultat du vote au niveau communal.
 
-Bureau communal
+<sup>2</sup> Ce bureau se constitue au début de l'année avant le premier scrutin.
 
-1 Il y a dans chaque commune un bureau électoral communal (ci-après : bureau communal) qui procède
+# Chapitre III Registre du corps électoral
 
-au dépouillement des scrutins et établit le résultat de l'assemblée de commune.
+###### Art. 7 Établissement - mise à jour
 
-2 Ce bureau se constitue au début de l'année avant le premier scrutin; il est dirigé par le président du
+<sup>1</sup> Le registre du corps électoral est établi par ordre alphabétique et contient au minimum, pour chaque membre du corps électoral, les indications suivantes :
 
-conseil communal ou général, assisté des scrutateurs de ce conseil.
-3 L'article 2, alinéa 3, est applicable.
+- a. les nom(s), prénom(s), l'ordre d'impression étant celui des dispositions en matière d'état civil;
+- b. la date de naissance;
+- c. l'adresse;
+- d. la mention des matières (fédérale, cantonale, communale) pour lesquelles le membre du corps électoral a le droit de vote.
 
-Art. 5
+<sup>2</sup> Le registre est tenu constamment à jour et contrôlé avant chaque scrutin ou tour de scrutin (ci-après : scrutin).
 
-Bureau général
+###### Art. 8 Naturalisation
 
-1 Dans les communes où le bureau communal a été divisé en sections, il est formé un bureau général
+<sup>1</sup> Sur demande et moyennant présentation du décret ou de la décision de naturalisation, le citoyen est inscrit sans délai au registre en matière fédérale, cantonale et communale si les conditions de domicile sont remplies.
 
-composé du président et des deux scrutateurs du conseil communal ou général.
-2 Le bureau général :
+###### Art. 9 Fonctionnaires internationaux
 
-a.
+<sup>1</sup> Les fonctionnaires internationaux de nationalité étrangère qui souhaitent exercer le droit de vote au niveau communal et qui remplissent les conditions légales doivent s'annoncer auprès de leur commune de domicile à l'aide d'un formulaire d'annonce. Ils sont tenus de collaborer à l'établissement des faits justifiant l'octroi de la qualité de membre du corps électoral. Ils doivent s'assurer auprès de leur organisation de la compatibilité de ses règlements internes avec l'exercice du droit de vote et signer une déclaration sur l'honneur à joindre au formulaire d'annonce.
 
-nomme un ou deux secrétaires pris dans son sein;
+<sup>2</sup> Pour pouvoir être inscrits au sein du registre du corps électoral, les fonctionnaires internationaux ne doivent pas bénéficier du statut diplomatique.
 
-b.
+###### Art. 10 Exclusion
 
-désigne le président et les membres de chaque bureau de section;
+<sup>1</sup> Le juge de paix informe la commune de domicile des curatelles de portée générale prononcées en application de l'article 398 du Code civil[^2] qui découlent d'une incapacité durable de discernement incompatible avec l'exercice du droit de vote. La municipalité radie dès lors la personne concernée du registre du corps électoral.
 
-c.
+<sup>2</sup> La commune informe la personne concernée et son curateur de sa privation du droit de vote et lui indique l'existence de la procédure de réintégration au sens de l'article 4 alinéa 3 de la loi[^1].
 
-décide si le dépouillement du scrutin sera effectué par ses soins ou par les bureaux de section.
+<sup>3</sup> La commune fait suivre cette information en cas de changement de domicile.
 
-Art. 6
+###### Art. 11 Décès
 
-Bureau de section
+<sup>1</sup> Le membre du corps électoral décédé est radié du registre du corps électoral dès l'annonce officielle du décès.
 
-1 Le bureau de section se constitue en choisissant parmi ses membres un ou deux vice-présidents et
+<sup>2</sup> Les votes reçus par correspondance avant cette radiation sont pris en compte.
 
-un ou deux secrétaires.
+###### Art. 12 Transmission au canton
 
-3
+<sup>1</sup> Dans le délai fixé par l'arrêté de convocation, le greffe municipal ou l'entité désignée par la municipalité transmet avant chaque scrutin au bureau cantonal, selon ses directives et par voie informatique, la liste des membres du corps électoral inscrits dans la commune.
 
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+<sup>2</sup> Ce fichier comprend d'ores et déjà les citoyens qui rempliront les conditions requises jusqu'au jour du scrutin (le cas échéant, du premier tour d'élection).
 
-2
+###### Art. 13 Clôture
 
-Chapitre II
-Art. 7
+<sup>1</sup> Le registre est clos à 12 heures le dernier jour ouvrable précédant celui du scrutin.
 
-Rôle des électeurs
+###### Art. 14 Consultation
 
-Etablissement - mise à jour 2
+<sup>1</sup> Toute personne demandant à consulter le registre du corps électoral doit signer une déclaration rappelant que la consultation du registre ne doit viser qu'à la vérification de l'exactitude des données inscrites ainsi que la sanction encourue.
 
-1 Le rôle des électeurs est établi par ordre alphabétique et contient au minimum, pour chaque électeur,
+###### Art. 15 Transmission de données
 
-les indications suivantes :
-a.
+<sup>1</sup> Seuls les partis politiques constitués sous la forme d'une association au sens des articles 60 et suivants du Code civil suisse[^2] peuvent requérir auprès de la municipalité compétente la transmission complète ou partielle des données figurant dans le registre du corps électoral.
 
-les nom(s), prénom(s), l'ordre d'impression étant celui des dispositions en matière d'état civil;
+<sup>2</sup> Seuls les noms, les prénoms, le sexe, la date de naissance et l'adresse des personnes inscrites au registre peuvent être communiqués.
 
-b.
+<sup>3</sup> La demande s'effectue par le biais d'un courrier écrit et motivé adressé à la municipalité compétente et signé par au moins un responsable de l'association à l'origine de la demande. La demande doit préciser les données demandées et le but poursuivi.
 
-la date de naissance;
+<sup>4</sup> La municipalité peut refuser de transmettre des données si le but poursuivi par l'auteur de la demande n'entretient pas un lien suffisant avec l'exercice des droits politiques.
 
-c.
+<sup>5</sup> Aucune donnée ne peut être transmise tant que l'auteur de la demande n'a pas signé une déclaration par laquelle il s'engage :
 
-l'adresse;
+- a. à ne pas communiquer les données qui lui ont été transmises à des tiers, ni à les utiliser à une autre fin que celle annoncée ;
+- b. à accorder à toute personne faisant l'objet de la transmission, l'accès aux données la concernant et le droit d'en connaître la provenance ;
+- c. à procéder à toute modification ou suppression de données requise par la municipalité ;
+- d. à informer dans les meilleurs délais la municipalité des demandes d'accès qui lui ont été adressées ;
+- e. à ne pas constituer de base de données à l'aide des données qui lui ont été transmises ;
+- f. à supprimer les données transmises après utilisation.
 
-d.
+<sup>6</sup> Les données demandées sont en principe transmises sous la forme d'étiquettes. La municipalité peut percevoir un émolument tenant compte de l'ampleur et de la difficulté du travail fourni.
 
-la mention des matières (fédérale, cantonale, communale) pour lesquelles l'électeur a le droit de
-vote.
+# Chapitre IV Suisses de l'étranger
 
-2 Le rôle est tenu constamment à jour et contrôlé avant chaque scrutin ou tour de scrutin (ci-après :
+###### Art. 16 Registre central
 
-scrutin).
+<sup>1</sup> La Municipalité de Lausanne pourvoit à l'exécution des tâches qui découlent, pour les communes de vote, de la législation fédérale sur les Suisses de l'étranger.
 
-3 Il doit pouvoir être consulté par les électeurs.
+<sup>2</sup> Elle établit et tient à jour le registre central des Suisses de l'étranger qui remplissent, dans le canton, les conditions d'exercice des droits politiques en matière fédérale.
 
-Art. 8
+###### Art. 17 Carte de membre du corps électoral
 
-Electeurs en matière fédérale
+<sup>1</sup> 1 Le greffe municipal délivre une carte de membre du corps électoral spécifique à tout Suisse de l'étranger inscrit au registre central.
 
-1 Sont inscrits comme électeurs en matière fédérale :
+<sup>2</sup> La validité de cette carte est limitée au scrutin en vue duquel elle a été délivrée; elle est retirée lors du vote
 
-a.
+###### Art. 18 Vote en Suisse
 
-les Suisses âgés de dix-huit ans révolus qui ont leur domicile politique dans la commune;
+<sup>1</sup> Le greffe municipal arrête les conditions (lieux, heures) auxquelles les Suisses de l'étranger inscrits au registre central peuvent exercer leurs droits à Lausanne. Il en informe les intéressés.
 
-b.
+###### Art. 19 Frais
 
-les Suisses de l'étranger âgés de dix-huit ans révolus (voir chapitre III ci-après).
+<sup>1</sup> Pour l'accomplissement des tâches qui lui sont confiées, la Commune de Lausanne reçoit du canton une rétribution annuelle forfaitaire fixée par voie de convention entre le Département et la municipalité.
 
-Art. 9
+# Chapitre V Préparation des scrutins
 
-Transmission au canton
+###### Art. 20 Convocation du corps électoral
 
-1 Dans le délai fixé par l'ordre de convocation, les greffes municipaux transmettent avant chaque
+<sup>1</sup> L'arrêté de convocation mentionne notamment :
 
-scrutin au bureau cantonal, selon ses directives et par voie informatique, la liste des électeurs inscrits
-dans la commune.
-2 Ce fichier comprend d'ores et déjà les citoyens qui rempliront les conditions requises jusqu'au jour du
+- a. les dates et objets des scrutins;
+- b. pour les élections, le délai et le lieu de dépôt des listes;
+- c. la date-limite pour la transmission au canton du fichier prévu à l'article 12 ;
+- d. le jour de la clôture du registre du corps électoral ;
+- e. les conditions du vote par correspondance et du vote au local de vote ;
+- f. le dernier délai pour obtenir du matériel officiel manquant ou de remplacement.
 
-scrutin (le cas échéant, du premier tour d'élection).
+<sup>2</sup> La municipalité fait afficher l'arrêté de convocation au pilier public et fait en même temps connaître les lieux et heures d'ouverture des locaux de vote.
 
-Art. 10
+###### Art. 21 Informations complémentaires
 
-Clôture du rôle 2
+<sup>1</sup> Le bureau cantonal, le greffe municipal ou l'entité désignée par la municipalité peut requérir des personnes mandataires ou des personnes candidates des listes déposées lors des élections cantonales ou communales toute information utile à l'identification et à la communication avec les personnes candidates ou les personnes signataires.
 
-1 Le rôle est clos à 12 heures le dernier jour ouvrable précédant celui du scrutin.
-2…
+###### Art. 22 Bulletins électoraux de parti
 
-Art. 11
+<sup>1</sup> L'autorité compétente pour l'impression (bureau cantonal, greffe d'arrondissement ou greffe municipal selon le niveau du scrutin) détermine pour chaque élection la présentation, le format et le nombre des bulletins électoraux officiels de parti, qui doivent :
 
-Cas d'interdiction
+- a. mentionner l'arrondissement électoral, l'objet, la date de l'élection et, s'il y a lieu, le tour de scrutin;
+- b. être imprimés sur papier blanc;
+- c. ménager un espace suffisant pour que les membres du corps électoral puissent panacher et cumuler.
 
-1 Le juge de paix informe la commune de domicile des interdictions prononcées en application de
+<sup>2</sup> L'épreuve du bulletin officiel de parti doit être visée par la personne mandataire du parti (ou groupement) puis par l'autorité compétente avant son impression.
 
-l'article 369 du Code civil[C] .
+###### Art. 23 Nom des personnes candidates sur les bulletins
 
-2 La commune fait suivre cette information en cas de changement de domicile.
+<sup>1</sup> Le nom des personnes candidates inscrit sur les bulletins électoraux officiels de parti est celui figurant dans le registre de l'état civil.
 
-2
+<sup>2</sup> Une personne candidate peut figurer sur un bulletin électoral sous son nom usuel à condition qu'elle soit connue du public sous ce nom-là. La personne candidate doit en faire la demande auprès de l'autorité compétente pour l'impression des bulletins.
 
-Modifié par le règlement du 20.04.2005 entré en vigueur le 01.08.2005
+###### Art. 24 Mise sous pli et expédition du matériel de vote
 
-3
+<sup>1</sup> En cas de scrutin fédéral ou cantonal (sans scrutin communal), le bureau cantonal fait adresser d'office et personnellement aux membres du corps électoral concerné le matériel correspondant à leur droit de vote; ce matériel constitue le matériel « officiel » au sens du présent règlement.
 
-[C] Cette information n'est plus conforme au droit fédéral (art. 451/1 CCS). Désormais un registre
+<sup>2</sup> En cas de scrutin communal, le greffe municipal ou l'entité désignée par la municipalité livre le matériel communal au bureau cantonal. Ce dernier le met sous pli et en assure l'expédition.
 
-des mesures de protection a été institué qui peut être consulté par toute personne justifiant d'un
-intérêt (Règlement du 18 décembre 2012 sur le registre des mesures de protection (BLV 211.255.4)
+###### Art. 25 Scrutins communaux : émoluments
 
-Art. 12
+<sup>1</sup> Le bureau cantonal perçoit les émoluments suivants auprès des municipalités pour ses prestations lors de scrutins communaux :
 
-Attestation 2
+- a. pour les scrutins communaux couplés avec un scrutin fédéral ou cantonal : CHF 0.10 par membre du corps électoral suisse et CHF 1.- par membre du corps électoral de nationalité étrangère, mais au minimum CHF 50.- par commune et par scrutin;
+- b. pour les scrutins communaux isolés, lorsque le bureau cantonal assure la mise sous pli et l'expédition : CHF 1.- par membre du corps électoral, mais au minimum CHF 50.- par commune et par scrutin.
 
-1 En cas de départ pour une autre commune vaudoise, la commune de domicile transmet d'office une
+###### Art. 26 Matériel de réserve
 
-attestation de radiation à la commune de destination. L'article 27, alinéa 2, est réservé.
+<sup>1</sup> Avant chaque scrutin, l'administration communale passe commande au bureau cantonal du matériel de réserve utile au local de vote ainsi qu'aux membres du corps électoral inscrits dans le registre après le transfert prévu à l'article 12. Le coût de ce matériel est à la charge du canton.
 
-2 La radiation prend effet immédiatement, sauf dans les cas prévus aux articles 26 à 28.
-3 Le bureau cantonal décide des données appelées à figurer dans cette attestation et en informe les
+<sup>2</sup> Les cartes de vote à délivrer en cas de changement de domicile ou au titre de duplicata doivent être complétées par le greffe, respectivement l'entité désignée par la municipalité.
 
-communes.
+###### Art. 27 Défaut de matériel
 
-Chapitre III
-Art. 13
+<sup>1</sup> Les membres du corps électoral qui n'ont pas reçu tout ou partie de leur matériel ou qui l'ont égaré peuvent en obtenir auprès de l'administration communale au plus tard à 12 heures le dernier jour ouvrable précédant celui du scrutin (ou du tour de scrutin).
 
-Suisses de l'étranger
+<sup>2</sup> La nouvelle carte de vote porte un nouveau numéro d'électeur.
 
-Registre central
+###### Art. 28 Remise anticipée du matériel
 
-1 La Municipalité de Lausanne pourvoit à l'exécution des tâches qui découlent, pour les communes de
+<sup>1</sup> Les membres du corps électoral se trouvant à l'étranger peuvent requérir auprès de leur commune de domicile que le matériel de vote leur soit remis au plus tôt une semaine avant la date de l'envoi officiel dudit matériel.
 
-vote, de la législation fédérale sur les Suisses de l'étranger[D].
+###### Art. 29 Changement de nom
 
-2 Elle établit et tient à jour le registre central des Suisses de l'étranger qui remplissent, dans le canton,
+<sup>1</sup> Les membres du corps électoral qui changent de nom reçoivent sur demande une nouvelle carte de vote dotée d'un nouveau numéro de membre du corps électoral à la condition qu'ils restituent celle reçue sous l'ancien nom.
 
-les conditions d'exercice des droits politiques en matière fédérale.
+# Chapitre VI Gestion des votes par correspondance
 
-[D] Loi fédérale du 26.09.2014 sur les personnes et les institutions suisses à l'étranger (RS 195.1)
+###### Art. 30 Portée
 
-Art. 14
+<sup>1</sup> Le présent chapitre traite le mode de traitement par le greffe ou l'entité désignée par la municipalité :
 
-Carte d'électeur
+- a. des votes par correspondance qui lui parviennent par la poste;
+- b. des votes qui sont déposés auprès de l'administration communale ou dans sa boîte aux lettres.
 
-1 Le greffe municipal délivre une carte d'électeur spécifique à tout Suisse de l'étranger inscrit au
+###### Art. 31 Procédure
 
-registre central.
+<sup>1</sup> En se conformant aux instructions du bureau cantonal, le greffe municipal :
 
-2 La validité de cette carte est limitée au scrutin en vue duquel elle a été délivrée; elle est retirée lors du
+- a. s'assure que le votant remplit les conditions d'accès au scrutin et que le matériel reçu est conforme ;
+- b. sépare les votes conformes des votes susceptibles d'être annulés par le bureau et des votes n'ayant pas à être pris en compte ;
+- c. établit un procès-verbal dressant l'inventaire des votes reçus.
 
-vote.
+<sup>2</sup> Le greffe municipal n'est pas habilité à ouvrir les enveloppes de vote.
 
-Art. 15
+<sup>3</sup> Il prend toutes les mesures nécessaires à garantir la confidentialité et la sécurité du vote par correspondance, notamment en entreposant le matériel dans un endroit adéquat.
 
-Vote en Suisse
+###### Art. 32 Transmission au bureau communal
 
-1 Le greffe municipal arrête les conditions (lieux, heures) auxquelles les Suisses de l'étranger inscrits
+<sup>1</sup> Avant le début du dépouillement, le greffe municipal transmet au président du bureau communal :
 
-au registre central peuvent exercer leurs droits à Lausanne. Il en informe les intéressés.
+- a. le procès-verbal mentionné à l'article 31;
+- b. le registre du corps électoral, en indiquant les membres du corps électoral ayant déjà exercé leur droit de vote ;
+- c. la liste des numéros de membres du corps électoral biffés pour cause de radiation du registre ou de remise d'un duplicata de carte de vote ;
+- d. l'urne ou les urnes contenant d'une part les enveloppes de vote conformes et d'autre part le matériel susceptible d'être annulé par le bureau communal.
 
-Art. 16
+<sup>2</sup> Il conserve en lieu sûr le matériel à ne pas prendre en compte, jusqu'à l'échéance du délai de recours; le président du bureau communal a un droit d'accès à ce matériel pour contrôle éventuel.
 
-Frais
+# Chapitre VII Vote au local de vote
 
-1 Pour l'accomplissement des tâches qui lui sont confiées, la Commune de Lausanne reçoit du canton
+###### Art. 33 Manière de voter
 
-une rétribution annuelle forfaitaire; le Conseil d'Etat en fixe le montant par voie d'arrêté après avoir
-consulté la municipalité.
+<sup>1</sup> Le membre du corps électoral présente sa carte de vote et son enveloppe de vote au contrôle d'entrée. Il émet son vote immédiatement après ce contrôle, sans quitter le local.
 
-2
+<sup>2</sup> Il présente ensuite sa carte et son enveloppe de vote au contrôle à l'urne, puis introduit son enveloppe de vote dans l'urne.
 
-Modifié par le règlement du 20.04.2005 entré en vigueur le 01.08.2005
+###### Art. 34 Contrôle d'entrée
 
-4
+<sup>1</sup> A l'entrée du local de vote, le bureau communal :
 
-Chapitre IV
-Art. 17
+- a. contrôle la validité de la carte et la présence des indications personnelles à fournir par le membre du corps électoral (date de naissance, signature); le cas échéant, il les fait compléter;
+- b. s'assure que le numéro de membre du corps électoral imprimé sur la carte ne figure pas sur la liste des numéros biffés reçue de l'administration communale;
+- c. en cas de scrutins simultanés de niveaux différents, s'assure que les droits de vote inscrits sur la carte et l'enveloppe de vote concordent;
+- d. appose un visa officiel au recto de la carte et de l'enveloppe de vote, puis les restitue au membre du corps électoral.
 
-Préparation des scrutins
+###### Art. 35 Contrôle à l'urne
 
-Convocation des électeurs
+<sup>1</sup> Avant le dépôt du vote dans l'urne, le bureau communal :
 
-1 L'arrêté de convocation mentionne notamment :
+- a. s'assure que la carte et l'enveloppe de vote sont munies du visa du contrôle d'entrée; dans le cas contraire, il signale le cas au président du bureau et veille à ce qu'aucun matériel ne soit introduit dans l'urne;
+- b. retire la carte de vote;
+- c. s'assure que le membre du corps électoral n'introduit qu'une enveloppe dans l'urne.
 
--
+###### Art. 36 Remise de matériel supplémentaire
 
-les dates et objets des scrutins;
+<sup>1</sup> En cas d'oubli ou de perte de l'enveloppe ou du bulletin de vote, le bureau communal remet aux membres du corps électoral concernés le matériel manquant.
 
--
+<sup>2</sup> Le bureau communal n'est pas habilité à délivrer des cartes de vote.
 
-pour les élections, le délai et le lieu de dépôt des listes;
+###### Art. 37 Urnes
 
--
+<sup>1</sup> La municipalité fournit le nombre d'urnes nécessaires.
 
-la date-limite pour la transmission au canton du fichier prévu à l'article 9.
+<sup>2</sup> A l'ouverture du scrutin, le président du bureau communal vérifie que l'urne est vide ou, le cas échéant, qu'elle ne contient pas d'autre matériel que celui transmis par l'administration communale, et la scelle.
 
-Art. 18
+<sup>3</sup> Le président du bureau communal fait surveiller les urnes pendant les heures d'ouverture du scrutin et, en dehors de celles-ci, veille à ce qu'elles soient mises en sûreté de manière à empêcher toute modification de leur contenu; cas échéant, le transport des urnes s'effectue sous surveillance du bureau communal.
 
-Publication
+<sup>4</sup> Les urnes du local de vote ne sont ouvertes qu'après la clôture du scrutin pour les opérations de dépouillement.
 
-1 La municipalité fait afficher l'arrêté de convocation au pilier public et fait en même temps connaître,
+###### Art. 38 Locaux
 
-par publication et affiche :
--
+<sup>1</sup> Les locaux de vote doivent être propres à assurer l'indépendance et le secret du vote.
 
-le jour de la clôture du rôle;
+<sup>2</sup> Il sont nécessairement pourvus d'isoloirs en nombre suffisant.
 
--
+###### Art. 39 Police des locaux
 
-les conditions de vote anticipé (au sens de l'art. 17c de la loi)[A] en vigueur dans la commune;
+<sup>1</sup> Si, par suite de tumulte grave, la continuation des opérations du scrutin devient difficile ou dangereuse, le bureau communal suspend la séance, met les urnes et le matériel de vote en lieu sûr, dresse un procès-verbal détaillé des faits et le transmet immédiatement au Conseil d'Etat, par l'intermédiaire du préfet.
 
--
+# Chapitre VIII Dépouillement
 
-le dernier délai pour obtenir du matériel officiel manquant ou de remplacement;
+###### Art. 40 Opérations préliminaires
 
--
+<sup>1</sup> Avant le dépouillement, le président du bureau communal :
 
-les dates, lieux et heures d'ouverture des bureaux de vote.
-[A] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+- a. fait procéder, à l'heure de fermeture du local de vote, au dernier relevé de la boîte aux lettres communale ;
+- b. fait débarrasser le local de vote de tout le matériel mis à disposition des membres du corps électoral.
 
-Art. 19
+<sup>2</sup> Les votes apportés sous enveloppe au local de vote sont assimilés aux votes trouvés dans la boîte aux lettres communale.
 
-Bulletins électoraux de parti 3
+###### Art. 41 Tri du matériel
 
-1 L'autorité compétente pour l'impression (bureau cantonal, greffe d'arrondissement ou greffe
+<sup>1</sup> En se référant aux instructions du bureau cantonal, le bureau communal :
 
-municipal selon le niveau du scrutin) détermine pour chaque élection la présentation, le format et le
-nombre des bulletins électoraux officiels de parti, qui doivent :
-a.
+- a. traite séparément le matériel trouvé dans la boîte aux lettres, reçu de l'administration communale et issu du local de vote;
+- b. met définitivement de côté par provenance (boîte aux lettres, bureau) l'ensemble du matériel non conforme;
+- c. rassemble les votes conformes par scrutin;
+- d. détermine et relève le nombre de votes conformes.
 
-mentionner l'arrondissement électoral, l'objet, la date de l'élection et, s'il y a lieu, le tour de scrutin;
+###### Art. 42 Dépouillement du matériel à prendre en compte en cas de scrutin isolé ou de scrutins de même niveau
 
-b.
+<sup>1</sup> Le bureau communal établit le nombre total de cartes de vote conformes reçues dans la boîte aux lettres, à l'administration communale et au local de vote; il le reporte sur le procès-verbal, le cas échéant sur les procès-verbaux.
 
-être imprimés sur papier blanc;
+<sup>2</sup> Il regroupe le matériel conforme en provenance de la boîte aux lettres, du greffe et du bureau.
 
-c.
+<sup>3</sup> Il trie les bulletins en regroupant les bulletins valables, nuls et blancs, le cas échéant par scrutin; le total constitue le nombre de bulletins rentrés.
 
-ménager un espace suffisant pour que les électeurs puissent panacher et cumuler.
+<sup>4</sup> Il s'assure, le cas échéant pour chaque scrutin, que le nombre de bulletins rentrés n'excède pas celui des cartes de vote reçues.
 
-2 L'épreuve du bulletin officiel de parti doit être visée par le mandataire du parti (ou groupement) puis
+###### Art. 43 Dépouillement du matériel à prendre en compte en cas de scrutins de niveaux différents
 
-par l'autorité compétente avant son impression.
-3…
+<sup>1</sup> Le bureau communal établit le nombre total de cartes de vote conformes reçues dans la boîte aux lettres, à l'administration communale et au local de vote; ce nombre doit être établi pour chaque scrutin, en tenant compte des capacités de vote figurant sur les cartes; il en reporte le nombre sur les procès-verbaux.
 
-Art. 20
+<sup>2</sup> Il regroupe le matériel conforme en provenance de la boîte aux lettres, du greffe et du local de vote.
 
-Locaux
+<sup>3</sup> Il trie les bulletins par scrutin en regroupant les bulletins valables, nuls et blancs; le total constitue le nombre de bulletins rentrés.
 
-1 Les locaux de vote doivent être propres à assurer l'indépendance et le secret du vote.
-2 Il sont nécessairement pourvus d'isoloirs en nombre suffisant.
+<sup>4</sup> Il s'assure, pour chaque scrutin, que le nombre de bulletins rentrés n'excède pas celui des cartes de vote reçues.
 
-3
+###### Art. 44 Bulletins multiples
 
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+<sup>1</sup> Les bulletins multiples sont nuls, sauf si leur contenu est identique. Les bulletins multiples sont réputés avoir un contenu identique :
 
-5
+- a. en cas de votation, s'ils portent tous la même réponse ou sont tous blancs. En cas de votation sur plusieurs objets, le caractère identique des bulletins multiples est apprécié objet par objet;
+- b. en cas d'élection selon le système majoritaire, s'ils portent exactement les mêmes noms de personnes candidates et/ou de citoyens éligibles;
+- c. en cas d'élection selon le système proportionnel :
+  - 1. s'ils portent tous la même dénomination (ou le même numéro d'ordre), ou s'ils sont tous sans dénomination (ou sans numéro d'ordre) d'une part;
+  - 2. et d'autre part s'ils portent tous les mêmes personnes candidates (en noms et en nombre).
 
-Art. 21
+<sup>2</sup> Si les bulletins multiples ont un contenu réputé identique, le bureau tient compte d'un seul d'entre eux; dans le cas contraire, le bureau ne comptabilise comme nul qu'un seul d'entre eux.
 
-Cartes de vote
+###### Art. 45 Mise au point des bulletins en cas de votation
 
-1 Avant tout scrutin ou tour de scrutin, le bureau cantonal fait imprimer les cartes de vote destinées aux
+<sup>1</sup> Le bureau communal met au point les bulletins de vote : il sépare les bulletins blancs, les bulletins nuls et les bulletins valables, puis détermine le nombre de oui et de non.
 
-électeurs figurant dans les fichiers prévus à l'article 9.
+<sup>2</sup> Le bureau communal tranche les cas douteux.
 
-2 Il fournit également les enveloppes de transmission et les enveloppes de vote.
+###### Art. 46 Mise au point des bulletins en cas d'élection selon le système proportionnel ou du conseil communal élu selon le système majoritaire
 
-Art. 22
+<sup>1</sup> Le bureau communal met au point les bulletins électoraux.
 
-Scrutins fédéraux et cantonaux 1
+<sup>2</sup> Si le bulletin contient un nombre de noms supérieur à celui des personnes candidates à élire, le bureau communal biffe les noms jusqu'à concurrence du nombre fixé selon la procédure prévue aux alinéas suivants.
 
-1 En cas de scrutin fédéral ou cantonal (sans scrutin communal), le bureau cantonal fait adresser
+<sup>3</sup> La radiation s'opère de bas en haut. Lorsque les bulletins portent plusieurs colonnes parallèles, le bureau communal commence à biffer le dernier de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau communal procède de la même façon pour les colonnes suivantes, de droite à gauche. Les noms inscrits sur le côté des colonnes sont biffés en premier lieu, en commençant en bas à droite.
 
-d'office et personnellement aux électeurs mentionnés à l'article 21 le matériel correspondant à leur
-droit de vote; ce matériel constitue le matériel « officiel » au sens du présent règlement.
-2…
-3…
+<sup>4</sup> Les noms portés au verso d'une liste sont biffés, même s'ils ne sont pas en surnombre.
 
-Art. 22a
+<sup>5</sup> Le bureau communal prend les mesures nécessaires pour que les radiations qu'il opère aient un caractère officiel immédiatement reconnaissable.
 
-Scrutins communaux : organisation 1
+<sup>6</sup> Le bureau communal met de côté les éventuels bulletins blancs et nuls issus de la mise au point.
 
-1 En cas de scrutin communal couplé avec un scrutin fédéral ou cantonal, le greffe municipal livre le
+###### Art. 47 Tirage au sort
 
-matériel communal encarté au bureau cantonal. Ce dernier le met sous pli et assure l'expédition de
-l'ensemble du matériel.
-2 En cas de scrutin isolé, la municipalité peut :
+<sup>1</sup> Le président du bureau communal, en présence des scrutateurs et des candidats, place dans une urne les noms des personnes qui font l'objet du tirage au sort.
 
-a.
+<sup>2</sup> Le président tire au sort le ou les noms des personnes candidates à désigner.
 
-assurer elle-même la mise sous pli et l'expédition du matériel de vote;
+###### Art. 48 Procès-verbal en cas de votation
 
-b.
+<sup>1</sup> Au terme du dépouillement, le bureau communal constate :
 
-confier cette tâche au bureau cantonal.
+- a. l'objet et la date de la votation ;
+- b. le nombre de membres du corps électoral inscrits ;
+- c. le nombre de cartes de vote reçues ;
+- d. le nombre de bulletins rentrés ;
+- e. le nombre de bulletins blancs ;
+- f. le nombre de bulletins nuls ;
+- g. le nombre de bulletins valables (pour les votations fédérales : bulletins rentrés moins bulletins blancs et bulletins nuls ; pour les votations cantonales et communales : bulletins rentrés moins les bulletins nuls) ;
+- h. le nombre de oui et de non ;
+- i. en cas de votation communale, si le projet a été accepté ou rejeté.
 
-3 Lors du renouvellement général des autorités communales :
+<sup>2</sup> Le cas échéant, le procès-verbal mentionne également :
 
--
+- a. les décisions prises par le bureau en application de la loi[^1] ;
+- b. les réclamations adressées au bureau communal au sujet du déroulement des opérations électorales;
+- c. les remarques formulées par les observateurs.
 
-le bureau cantonal assure la mise sous pli et l'expédition du matériel de vote pour les communes de
-1'500 électeurs inscrits et plus;
+###### Art. 49 Procès-verbal en cas d'élection (système proportionnel)
 
--
+<sup>1</sup> Au terme du dépouillement, le bureau communal constate :
 
-les communes de moins de 1'500 électeurs assument elles-mêmes ces tâches.
+- a. l'objet et la date de l'élection ;
+- b. le nombre de membres du corps électoral inscrits ;
+- c. le nombre de cartes de vote reçues ;
+- d. l'énumération des bulletins modifiés et non modifiés de liste et sans dénomination;
+- e. le nombre de bulletins rentrés ;
+- f. le nombre de bulletins blancs ;
+- g. le nombre de bulletins nuls ;
+- h. le nombre de bulletins valables (bulletins rentrés moins bulletins blancs et bulletins nuls) ;
+- i. le nombre de suffrages obtenus par personne candidate (suffrages nominatifs) ;
+- j. le nombre de suffrages non nominatifs obtenus par liste (suffrages complémentaires);
+- k. le nombre de suffrages nominatifs et complémentaires obtenus par liste (suffrages de parti) ;
+- l. le nombre de suffrages blancs (suffrages non nominatifs obtenus sur des bulletins qui ne portent pas de dénomination ou de numéro de liste) ;
+- m. pour les listes apparentées, le nombre total de suffrages obtenus par groupe de listes ;
+- n. les noms et prénoms des personnes candidates élues et non élues de chaque liste, classées dans l'ordre des suffrages nominatifs obtenus.
 
-Art. 22b
+<sup>2</sup> L'article 48, alinéa 2, est applicable.
 
-Scrutins communaux : émoluments 1
+###### Art. 50 Procès-verbal en cas d'élection (système majoritaire)
 
-1 Le bureau cantonal perçoit les émoluments suivants auprès des municipalités pour ses prestations
+<sup>1</sup> Au terme du dépouillement, le bureau communal constate :
 
-lors de scrutins communaux :
+- a. l'objet et la date de l'élection ;
+- b. le nombre de membres du corps électoral inscrits ;
+- c. le nombre de cartes de vote reçues ;
+- d. le nombre de bulletins rentrés ;
+- e. le nombre de bulletins blancs ;
+- f. le nombre de bulletins nuls ;
+- g. le nombre de bulletins valables (bulletins rentrés moins bulletins nuls);
+- h. le nombre de suffrages obtenus par personne candidate ;
+- i. les noms et prénoms des personnes candidates élues et non élues classées dans l'ordre des suffrages obtenus.
 
-1
+<sup>2</sup> L'article 48, alinéa 2, est applicable.
 
-a.
+###### Art. 51 Transmission du procès-verbal
 
-pour les scrutins communaux couplés avec un scrutin fédéral ou cantonal : Fr. 0.30 par électeur
-suisse et Fr. 0.90 par électeur de nationalité étrangère, mais au minimum Fr. 50.- par commune et
-par scrutin;
+<sup>1</sup> Un extrait du procès-verbal attesté conforme à l'original par le président et le secrétaire du bureau communal est adressé immédiatement au préfet par les soins du président.
 
-b.
+###### Art. 52 Bureau d'arrondissement
 
-pour les scrutins communaux isolés, lorsque la commune assure elle-même la mise sous pli et
-l'expédition : Fr. 0.30 par électeur, mais au minimum Fr. 50.- par commune et par scrutin;
+<sup>1</sup> Le bureau d'arrondissement récapitule les résultats des procès-verbaux des bureaux communaux.
 
-c.
+<sup>2</sup> Si un de ces résultats lui paraît inexact, il vérifie le dépouillement ou charge de cette opération le bureau communal en lui fixant un délai pour ce faire.
 
-pour les scrutins communaux isolés, lorsque le bureau cantonal assure la mise sous pli et
-l'expédition : Fr. 0.90 par électeur, mais au minimum Fr. 50.- par commune et par scrutin;
+<sup>3</sup> Il prend les mesures nécessaires pour que les radiations qu'il opère aient un caractère officiel immédiatement reconnaissable.
 
-Modifié par le règlement du 09.12.2004 entré en vigueur le 01.01.2005
+###### Art. 53 Conservation
 
-6
+<sup>1</sup> Les procès-verbaux sont conservés dans les archives avec un exemplaire du bulletin de vote ou des bulletins électoraux.
 
-d.
+<sup>2</sup> Le procès-verbal des votations et élections communales est conservé dans les archives communales.
 
-lors du renouvellement général des autorités communales : Fr. 0.90 par électeur pour les communes
-de 1'500 électeurs et plus et Fr. 0.30 par électeur pour les communes de moins de 1'500 électeurs,
-mais au minimum Fr. 50.- par commune et par scrutin.
+<sup>3</sup> Le procès-verbal du bureau d'arrondissement est conservé dans les archives de la commune chef-lieu d'arrondissement.
 
-Art. 23
+###### Art. 54 Destruction
 
-Matériel de réserve 1
+<sup>1</sup> Les diverses pièces ayant servi aux scrutins fédéraux et cantonaux (bulletins, feuilles de contrôle, formules de récapitulation) sont mises sous scellés et conservées en lieu sûr par le greffe ou l'entité désignée par la municipalité et détruites, sur autorisation cantonale, au plus tôt dix jours après la publication des résultats :
 
-1 Avant chaque scrutin, le greffe municipal passe commande au bureau cantonal du matériel de réserve
+- a. dans la Feuille fédérale s'agissant des scrutins fédéraux ;
+- b. dans la Feuille des avis officiels s'agissant des scrutins cantonaux.
 
-utile aux mutations et au bureau de vote. Le coût de ce matériel est à la charge du canton.
+<sup>2</sup> Les diverses pièces mentionnées à l'alinéa 1 ayant servi aux scrutins communaux sont détruites par la municipalité au plus tôt dix jours après la publication ou l'affichage des résultats.
 
-2 Les cartes de vote à délivrer en cas de mutation ou au titre de duplicata doivent être complétées par
+###### Art. 55 Dépouillement anticipé
 
-le greffe.
+<sup>1</sup> Le bureau cantonal est compétent pour autoriser le dépouillement anticipé au sens de l'article 34 alinéa 2 de la loi[^1]. Le dépouillement anticipé est exclu lors des votations.
 
-Art. 24
+<sup>2</sup> Le bureau communal qui souhaite procéder au dépouillement anticipé doit adresser une demande d'autorisation au bureau électoral cantonal au plus tard 16 jours avant le scrutin. Elle doit préciser le scrutin concerné et présenter les mesures prévues pour assurer le secret du vote. La municipalité doit être informée de la demande.
 
-Défaut de matériel
+<sup>3</sup> Le bureau cantonal indique à la commune quelles sont les opérations autorisées lors du dépouillement anticipé et l'heure à laquelle elles peuvent démarrer. La saisie informatique des suffrages exprimés ne peut avoir lieu que le jour du scrutin.
 
-1 Les électeurs qui n'ont pas reçu tout ou partie de leur matériel ou qui l'ont égaré peuvent en obtenir au
+<sup>4</sup> Pour le surplus, il est procédé au dépouillement conformément aux articles 41 à 46.
 
-greffe municipal au plus tard à 12 heures le dernier jour ouvrable précédant celui du scrutin (ou du tour
-de scrutin).
-2 La nouvelle carte de vote porte la mention "DUPLICATA" et un nouveau numéro d'électeur.
+# Chapitre IX Statistiques et protection des données
 
-Chapitre V
-Art. 25
+###### Art. 56 Transmission des données de la carte de vote
 
-Gestion des mutations en période de scrutin 2
+<sup>1</sup> Les données figurant dans le code à barres des cartes de vote reçues sont transmises par l'administration communale au bureau cantonal dans la semaine suivant le jour du scrutin ou tour de scrutin.
 
-Responsabilité 2
+<sup>2</sup> Cette transmission est effectuée :
 
-1 Les greffes municipaux gèrent, conformément aux dispositions ci-après, les mutations qui
+- a. soit par l'envoi d'un fichier informatique contenant ces données ;
+- b. soit par l'envoi des cartes de vote elles-mêmes
 
-surviennent avant chaque scrutin entre le transfert du rôle des électeurs au bureau cantonal (ci-après :
-transfert du rôle) et la clôture du rôle.
+###### Art. 57 Protection des données
 
-Art. 26
+<sup>1</sup> Sont considérés comme responsables du traitement de données :
 
-Départ pour une commune vaudoise 2
+- a. le greffe municipal ou l'entité désignée par la municipalité en ce qui concerne le fichier communal des membres du corps électoral inscrits et les données des codes à barres des cartes des votants de la commune ou le fichier contenant ces données;
+- b. le bureau cantonal en ce qui concerne le fichier cantonal des membres du corps électoral inscrits et le fichier contenant les données des codes à barres des cartes des votants du canton.
 
-1 L'électeur qui quitte sa commune de domicile pour une autre commune vaudoise après le transfert du
+<sup>2</sup> Sont considérés comme bénéficiaires de la transmission des fichiers et des données :
 
-rôle reste inscrit dans sa commune de domicile jusqu'au jour du scrutin en cours.
-2 L'attestation prévue à l'article 12 prend effet le lendemain du jour du scrutin.
+- a. le bureau cantonal en ce qui concerne le fichier communal des membres du corps électoral inscrits et les données des codes à barres des cartes des votants de la commune ou le fichier contenant ces données ;
+- b. la Direction des achats et de la logistique (DAL) en ce qui concerne le fichier cantonal des membres du corps électoral inscrits ;
+- c. Statistique Vaud en ce qui concerne le fichier contenant les données des codes à barres des cartes des votants du canton.
 
-Art. 27
+<sup>3</sup> Le bureau cantonal est autorisé à exploiter les données qui lui sont transmises par les communes conformément aux articles 12 et 56.
 
-Départ pour un autre canton 2
+<sup>4</sup> La loi sur la protection des données personnelles[^3] est applicable pour le surplus.
 
-1 L'électeur qui quitte sa commune de domicile pour un autre canton après le transfert du rôle reste
+# Chapitre X Groupe d'observation
 
-inscrit dans sa commune de domicile jusqu'au jour du scrutin en cours.
+###### Art. 58 Droits et devoirs des membres du groupe d'observation
 
-2 L'électeur qui n'a pas fait usage de son droit de vote et qui veut l'exercer dans son nouveau canton de
+<sup>1</sup> Les membres du groupe d'observation peuvent accéder au local de vote et au local affecté au dépouillement et observer les opérations qui s'y déroulent.
 
-domicile est, sur demande, radié du rôle avec effet immédiat; dans un tel cas, l'attestation prévue à
-l'article 12 est remise directement à l'électeur.
+<sup>2</sup> Il leur est interdit de manipuler le matériel de vote et de s'adresser aux scrutateurs. Ils s'adressent au président du bureau électoral en cas de question. Pour le reste, les membres du groupe d'observation sont tenus de se plier aux instructions du bureau.
 
-Art. 28
+<sup>3</sup> Le président du bureau peut expulser du local de vote ou de dépouillement un membre du groupe d'observation qui ne respecte pas les obligations définies à l'alinéa 2 ou qui sème le trouble.
 
-Départ à l'étranger 2
+# Chapitre XI Transparence du financement de la vie politique
 
-1 L'électeur qui quitte sa commune de domicile pour l'étranger après le transfert du rôle reste inscrit et
+###### Art. 59 Dons
 
-peut exercer son droit dans sa commune de domicile jusqu'à la date de son départ.
+<sup>1</sup> Constitue un don toute libéralité financière ou en nature réalisée en vue d'accorder un avantage économique sans exigence de contrepartie équivalente à la valeur marchande du don.
 
-1
-2
+<sup>2</sup> Constituent notamment des dons en nature :
 
-Modifié par le règlement du 09.12.2004 entré en vigueur le 01.01.2005
-Modifié par le règlement du 20.04.2005 entré en vigueur le 01.08.2005
+- a. La remise de biens matériels ;
+- b. La réalisation de services ; tels que les envois de propagande adressés à un large public (courrier postal, tous ménages, courrier électronique, publications sponsorisées sur les réseaux sociaux etc.), les reportages à caractère publicitaire et annonces payantes dans un média. Les articles ou contenus rédactionnels des médias généralistes à caractère périodique ne sont pas des dons;
+- c. La mise à disposition de personnes salariées.
 
-7
+###### Art. 60 Dons anonymes ou pseudonymes en nature
 
-Art. 29
+<sup>1</sup> Les dons en nature dont l'auteur ne peut être identifié doivent être remis à une personne morale poursuivant un but d'utilité publique. Si la nature du don ne s'y prête pas, il doit être détruit.
 
-Décès
+###### Art. 61 Contrôle et publication des informations
 
-1 L'électeur décédé est radié du rôle dès l'annonce officielle du décès.
-2 Les votes reçus par correspondance avant cette radiation sont pris en compte.
+<sup>1</sup> Le bureau cantonal procède au contrôle de l'intégralité des documents qui doivent être transmis au département sur la base des articles 25 à 27 de la loi[^1].
 
-Art. 30
+<sup>2</sup> Le contrôle porte sur le respect des délais ainsi que sur la régularité, l'exhaustivité, et la plausibilité des documents transmis.
 
-Naturalisation 2
+<sup>3</sup> Le bureau cantonal publie les documents transmis au plus tard 15 jours après l'échéance du délai légal de remise.
 
-1 Sur demande et moyennant présentation du décret ou de la décision de naturalisation, le citoyen est
+<sup>4</sup> Les listes de donateurs au sens de l'article 26 alinéa 2 de la loi[^1] sont effacées 5 ans après leur publication.
 
-inscrit sans délai au rôle en matière fédérale, cantonale et communale si les conditions de domicile
-sont remplies.
+###### Art. 62 Procédure en cas de défaut
 
-Art. 31
+<sup>1</sup> Le bureau cantonal accorde un délai supplémentaire de 5 jours aux personnes astreintes aux obligations prévues aux articles 25 à 27 de la loi[^1] pour corriger les défauts constatés. Le délai de publication prévu à l'article 61 alinéa 3 est alors prolongé de 10 jours.
 
-Changement de nom
+<sup>2</sup> Les personnes astreintes aux obligations de transparence sont réputées avoir commis les actes visés à l'article 194 alinéa 1 lettre e ou f de la loi si elles ne corrigent pas les défauts constatés dans le délai supplémentaire accordé par le département.
 
-1 Les électeurs qui changent de nom reçoivent sur demande une nouvelle carte de vote dotée d'un
+# Chapitre XII Registre des partis politiques
 
-nouveau numéro d'électeur à la condition qu'ils restituent celle reçue sous l'ancien nom.
+###### Art. 63 Inscription au registre
 
-Art. 32
+<sup>1</sup> Le parti politique qui désire se faire inscrire dans le registre des partis et qui remplit les conditions prévues par l'article 29 de la loi communique au bureau cantonal les documents et informations suivants :
 
-…2
+- a. un exemplaire de ses statuts et tout changement ultérieur ;
+- b. son nom officiel et l'adresse de son siège ;
+- c. Le nom et l'adresse du président et du secrétaire du parti.
+- d. Le nom et l'adresse de deux personnes faisant office de personne mandataire principale et de personne suppléante pour le dépôt des listes électorales ; s'agissant des élections cantonales, le parti peut inscrire des personnes mandataires et suppléantes correspondant aux différents arrondissements électoraux.
 
-Chapitre VI
-Art. 33
+<sup>2</sup> L'inscription est possible en tout temps et déploie ses effets immédiatement.
 
-Gestion des votes par correspondance et anticipés
+<sup>3</sup> Le bureau du Grand Conseil ainsi que les bureaux des conseils communaux des communes de plus de 10'000 habitants sont tenus d'annoncer au bureau cantonal les motifs de radiation.
 
-Portée
+# Chapitre XIII Initiative et référendum
 
-1 Le présent chapitre traite le mode de traitement par le greffe :
+###### Art. 64 Refus d'attestation
 
--
+<sup>1</sup> Lorsque la municipalité refuse l'attestation d'une signature, elle doit en indiquer le motif sur la liste en recourant à l'une des formules suivantes :
 
-des votes par correspondance qui lui parviennent par la poste;
+- a. illisible ;
+- b. non identifiable ;
+- c. signature donnée plusieurs fois ;
+- d. signature de la même main ;
+- e. nom et/ou prénoms et/ou signature non à la main ;
+- f. n'est pas inscrit – préciser :
+  - 1. non citoyen suisse,
+  - 2. mineur,
+  - 3. non domicilié ou ne vivant plus dans la commune,
+  - 4. décédé,
+  - 5. protégé par une curatelle de portée générale en raison d'une incapacité de discernement,
+  - 6. La personne signataire n'a pas la qualité de membre du corps électoral dans la commune dans laquelle elle a déposé son acte d'origine (exemple : résidant à la semaine) ;
+- g. absence de signature manuscrite ;
+- h. date de naissance erronée ;
+- i. signature déjà biffée lorsque la commune a reçu la liste.
 
--
+###### Art. 65 Elimination des défauts de l'attestation
 
-des votes qui sont déposés auprès de l'administration communale ou dans sa boîte aux lettres.
+<sup>1</sup> Le bureau cantonal remédie aux défauts affectant l'attestation, notamment lorsque : a. l'attestation communale n'a pas été établie en bonne et due forme;
 
-Art. 34
+<sup>2</sup> le refus de l'attestation n'a pas été motivé;
 
-Procédure
+<sup>3</sup> la personne signataire peut être identifiée dans un délai raisonnable en dépit d'indications incomplètes.
 
-1 En se conformant aux instructions du bureau cantonal, le greffe municipal :
+###### Art. 66 Restitution et consultation des listes
 
--
+<sup>1</sup> Une fois déposées en main de l'administration communale, les listes de signatures ne peuvent être ni restituées, ni consultées.
 
-s'assure que le votant remplit les conditions d'accès au scrutin et que le matériel reçu est conforme;
+<sup>2</sup> Toutefois, le comité peut prendre connaissance du nombre de signatures annulées et des motifs du refus.
 
--
+# Chapitre XIV Dispositions finales
 
-sépare les votes conformes des votes susceptibles d'être annulés par le bureau et des votes n'ayant
-pas à être pris en compte;
+###### Art. 67 Disposition transitoire
 
--
+<sup>1</sup> L'article 1 entre en vigueur le 1er juillet 2022. Dans l'intervalle, les articles 12, 25, 27 et 28 du règlement d'application de la loi du 16 mai 1989 sur l'exercice des droits politiques du 25 mars 2002 restent applicables.
 
-établit un procès-verbal dressant l'inventaire des votes reçus.
+###### Art. 68 Exécution
 
-2 Le greffe municipal n'est pas habilité à ouvrir les enveloppes de vote.
+<sup>1</sup> Le Département des institutions et du territoire est chargé de l'exécution du présent règlement, qui entrera en vigueur à la même date que la loi du 5 octobre 2021 sur l'exercice des droits politiques (LEDP).
 
-Art. 35
+###### Art. 69 Abrogation
 
-Numéros biffés
+<sup>1</sup> Le règlement d'application de la loi du 16 mai 1989 sur l'exercice des droits politiques du 25 mars 2002 est abrogé[^4].
 
-1 Le greffe municipal joint à ce procès-verbal la liste des numéros d'électeurs biffés pour cause de
-
-mutation (radiation, etc.) ou de remise d'un duplicata de carte de vote.
-
-2 En cas de changement de nom, la mention « duplicata » n'est pas imprimée sur la nouvelle carte de
-
-vote.
-
-2
-
-Modifié par le règlement du 20.04.2005 entré en vigueur le 01.08.2005
-
-8
-
-Art. 36
-
-Transmission au bureau communal
-
-1 Avant le début du dépouillement, le greffe municipal transmet au président du bureau communal :
-
-a.
-
-le procès-verbal mentionné à l'article 34;
-
-b.
-
-la liste des numéros d'électeurs biffés mentionnée à l'article 35;
-
-c.
-
-l'urne ou les urnes contenant d'une part les enveloppes de vote conformes et d'autre part le matériel
-susceptible d'être annulé par le bureau communal.
-
-2 Il conserve en lieu sûr le matériel à ne pas prendre en compte, jusqu'à l'échéance du délai de recours;
-
-le président du bureau communal a un droit d'accès à ce matériel pour contrôle éventuel.
-
-Chapitre VII
-Art. 37
-
-Vote au bureau de vote
-
-Manière de voter
-
-1 L'électeur présente sa carte de vote et son enveloppe de vote au contrôle d'entrée. Il émet son vote
-
-immédiatement après ce contrôle, sans quitter le local.
-
-2 Il présente ensuite sa carte et son enveloppe de vote au contrôle à l'urne, puis introduit son enveloppe
-
-de vote dans l'urne.
-
-Art. 38
-
-Contrôle d'entrée
-
-1 A l'entrée du local de vote, le bureau communal :
-
-a.
-
-contrôle la validité de la carte et la présence des indications personnelles à fournir par l'électeur
-(date de naissance, signature); le cas échéant, il les fait compléter;
-
-b.
-
-s'assure que le numéro d'électeur imprimé sur la carte ne figure pas sur la liste des numéros biffés
-reçue du greffe;
-
-c.
-
-en cas de scrutins simultanés de niveaux différents, s'assure que les droits de vote inscrits sur la
-carte et l'enveloppe de vote concordent;
-
-d.
-
-appose un visa officiel au recto de la carte et de l'enveloppe de vote, puis les restitue à l'électeur.
-
-Art. 39
-
-Contrôle à l'urne
-
-1 Avant le dépôt du vote dans l'urne, le bureau communal :
-
-a.
-
-s'assure que la carte et l'enveloppe de vote sont munies du visa du contrôle d'entrée; dans le cas
-contraire, il signale le cas au président du bureau et veille à ce qu'aucun matériel ne soit introduit
-dans l'urne;
-
-b.
-
-retire la carte de vote;
-
-c.
-
-s'assure que l'électeur n'introduit qu'une enveloppe dans l'urne.
-
-9
-
-Art. 40
-
-Remise de matériel supplémentaire
-
-1 En cas d'oubli ou de perte de l'enveloppe ou du bulletin de vote, le bureau communal remet aux
-
-électeurs concernés le matériel manquant.
-
-2 Le bureau communal n'est pas habilité à délivrer des cartes de vote.
-
-Art. 41
-
-Urnes
-
-1 La municipalité fournit le nombre d'urnes nécessaires.
-2 A l'ouverture du scrutin, le président du bureau communal vérifie que l'urne est vide ou, le cas échéant,
-
-qu'elle ne contient pas d'autre matériel que celui transmis par le greffe, et la scelle.
-
-3 Le président du bureau communal fait surveiller les urnes pendant les heures d'ouverture du scrutin
-
-et, en dehors de celles-ci, veille à ce qu'elles soient mises en sûreté de manière à empêcher toute
-modification de leur contenu; cas échéant, le transport des urnes s'effectue sous surveillance du
-bureau communal.
-
-4 Sauf dépouillement anticipé, les urnes ne sont descellées qu'après la clôture du scrutin pour les
-
-opérations de dépouillement.
-
-Art. 42
-
-Police des locaux
-
-1 Si, par suite de tumulte grave, la continuation des opérations du scrutin devient difficile ou
-
-dangereuse, le bureau communal suspend la séance, met les urnes et le matériel de vote en lieu sûr,
-dresse un procès-verbal détaillé des faits et le transmet immédiatement au Conseil d'Etat, par
-l'intermédiaire du préfet.
-
-Chapitre VIII
-Art. 43
-
-Dépouillement
-
-Opérations préliminaires 3
-
-1 Avant le dépouillement, le président du bureau communal :
-
- fait procéder, à l'heure de fermeture du bureau de vote, au dernier relevé de la boîte aux lettres
-communale ;
- fait débarrasser le local de vote de tout le matériel mis à disposition des électeurs.
-2 Les votes apportés sous enveloppe au bureau de vote sont assimilés aux votes trouvés dans la boîte
-
-aux lettres communale.
-
-Art. 44
-
-Tri du matériel
-
-1 En se référant aux instructions du bureau cantonal, le bureau communal :
-
--
-
-3
-
-traite successivement le matériel trouvé dans la boîte aux lettres, reçu du greffe et issu du bureau de
-vote;
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-
-10
-
--
-
-met définitivement de côté par provenance (boîte aux lettres, bureau) l'ensemble du matériel à ne
-pas prendre en compte;
-
--
-
-rassemble les votes conformes par scrutin;
-
--
-
-détermine et relève le nombre de votes à prendre en compte.
-
-Art. 45
-
-Dépouillement du matériel à prendre en compte en cas de scrutin isolé ou de
-scrutins de même niveau
-
-1 Le bureau communal établit le nombre total de cartes de vote à prendre en compte reçues dans la
-
-boîte aux lettres, au greffe et au bureau de vote; il le reporte sur le procès-verbal, le cas échéant sur les
-procès-verbaux.
-2 Il regroupe le matériel à prendre en compte en provenance de la boîte aux lettres, du greffe et du
-
-bureau.
-
-3 Il trie les bulletins en regroupant les bulletins valables, nuls et blancs, le cas échéant par scrutin; le
-
-total constitue le nombre de bulletins rentrés.
-
-4 Il s'assure, le cas échéant pour chaque scrutin, que le nombre de bulletins rentrés n'excède pas celui
-
-des cartes de vote reçues.
-
-Art. 46
-
-Dépouillement du matériel à prendre en compte en cas de scrutins de niveaux
-différents
-
-1 Le bureau communal établit le nombre total de cartes de vote à prendre en compte reçues dans la
-
-boîte aux lettres, au greffe et au bureau de vote; ce nombre doit être établi pour chaque scrutin, en
-tenant compte des capacités de vote figurant sur les cartes; il en reporte le nombre sur les procèsverbaux.
-2 Il regroupe le matériel à prendre en compte en provenance de la boîte aux lettres, du greffe et du
-
-bureau.
-
-3 Il trie les bulletins par scrutin en regroupant les bulletins valables, nuls et blancs; le total constitue le
-
-nombre de bulletins rentrés.
-
-4 Il s'assure, pour chaque scrutin, que le nombre de bulletins rentrés n'excède pas celui des cartes de
-
-vote reçues.
-
-Art. 47
-
-Bulletins multiples
-
-1 Les bulletins multiples sont nuls, sauf si leur contenu est identique. Les bulletins multiples sont
-
-réputés avoir un contenu identique :
-a.
-
-en cas de votation, s'ils portent tous la même réponse ou sont tous blancs. En cas de votation sur
-plusieurs objets, le caractère identique des bulletins multiples est apprécié objet par objet;
-
-b.
-
-en cas d'élection selon le système majoritaire, s'ils portent exactement les mêmes noms de
-candidats et/ou de citoyens éligibles;
-
-c.
-
-en cas d'élection selon le système proportionnel :
-
-11
-
--
-
-s'ils portent tous la même dénomination (ou le même numéro d'ordre), ou s'ils sont tous sans
-dénomination (ou sans numéro d'ordre) d'une part;
-
--
-
-et d'autre part s'ils portent tous les mêmes candidats (en noms et en nombre).
-
-2 Si les bulletins multiples ont un contenu réputé identique, le bureau tient compte d'un seul d'entre eux;
-
-dans le cas contraire, le bureau ne comptabilise comme nul qu'un seul d'entre eux.
-
-Art. 48
-
-Mise au point des bulletins en cas de votation
-
-1 Le bureau communal met au point les bulletins de vote : il sépare les bulletins blancs, les bulletins
-
-nuls et les bulletins valables, puis détermine le nombre de oui et de non.
-2 Le bureau communal tranche les cas douteux.
-
-Art. 49
-
-Mise au point des bulletins en cas d'élection
-
-1 Le bureau communal met au point les bulletins électoraux.
-2 Si le bulletin contient un nombre de noms supérieur à celui des candidats à élire, le bureau communal
-
-biffe les noms jusqu'à concurrence du nombre fixé selon la procédure prévue aux alinéas suivants.
-
-3 Si tous les noms sont numérotés, le bureau communal opère la radiation en commençant par le nom
-
-qui a le numéro le plus élevé. Si les noms ne sont pas tous numérotés, la radiation s'opère de bas en
-haut. Lorsque les bulletins portent plusieurs colonnes parallèles, le bureau communal commence à
-biffer le dernier de la colonne de droite et continue en remontant cette colonne; s'il le faut, le bureau
-communal procède de la même façon pour les colonnes suivantes, de droite à gauche. Les noms
-inscrits sur le côté des colonnes sont biffés en premier lieu, en commençant en bas à droite.
-4 Les noms portés au verso d'une liste sont biffés, même s'ils ne sont pas en surnombre.
-5 Le bureau communal prend les mesures nécessaires pour que les radiations qu'il opère aient un
-
-caractère officiel immédiatement reconnaissable.
-
-6 Le bureau communal met de côté les éventuels bulletins blancs et nuls issus de la mise au point.
-
-Art. 50
-
-Tirage au sort
-
-1 Le président du bureau communal, en présence des scrutateurs et des candidats, place dans une urne
-
-les noms des personnes qui font l'objet du tirage au sort.
-
-2 Le président tire au sort le ou les noms des candidats à désigner.
-
-Art. 51
-
-Procès-verbal en cas de votation 3
-
-1 Au terme du dépouillement, le bureau communal constate :
-
-3
-
-a.
-
-l'objet et la date de la votation ;
-
-b.
-
-le nombre d'électeurs inscrits ;
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-
-12
-
-c.
-
-le nombre de cartes de vote reçues ;
-
-d.
-
-le nombre de bulletins rentrés ;
-
-e.
-
-le nombre de bulletins blancs ;
-
-f.
-
-le nombre de bulletins nuls ;
-
-g.
-
-le nombre de bulletins valables (bulletins rentrés moins bulletins blancs et bulletins nuls) ;
-
-h.
-
-le nombre de oui et de non ;
-
-i.
-
-en cas de votation communale, si le projet a été accepté ou rejeté.
-
-2 Le cas échéant, le procès-verbal mentionne également :
-
-a.
-
-les décisions prises par le bureau en application de la loi [A] ;
-
-b.
-
-les réclamations adressées au bureau communal au sujet du déroulement des opérations
-électorales;
-
-c.
-
-les remarques formulées par les observateurs.
-[A] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-
-Art. 52
-
-Procès-verbal en cas d'élection (système proportionnel) 3
-
-1 Au terme du dépouillement, le bureau communal constate :
-
-3
-
-a.
-
-l'objet et la date de l'élection ;
-
-b.
-
-le nombre d'électeurs inscrits ;
-
-c.
-
-le nombre de cartes de vote reçues ;
-
-d.
-
-l'énumération des listes en présence ;
-
-e.
-
-le nombre de bulletins rentrés ;
-
-f.
-
-le nombre de bulletins blancs ;
-
-g.
-
-le nombre de bulletins nuls ;
-
-h.
-
-le nombre de bulletins valables (bulletins rentrés moins bulletins blancs et bulletins nuls) ;
-
-i.
-
-le nombre de suffrages obtenus par candidat (suffrages nominatifs) ;
-
-j.
-
-le nombre de suffrages non nominatifs obtenus par liste (suffrages complémentaires) ;
-
-k.
-
-le nombre de suffrages nominatifs et complémentaires obtenus par liste (suffrages de parti) ;
-
-l.
-
-le nombre de suffrages blancs (suffrages non nominatifs obtenus sur des bulletins qui ne portent
-pas de dénomination ou de numéro de liste) ;
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-
-13
-
-m.
-
-pour les listes apparentées, le nombre total de suffrages obtenus par groupe de listes ;
-
-n.
-
-les noms et prénoms des candidats élus et non élus de chaque liste, classés dans l'ordre des
-suffrages nominatifs obtenus.
-
-2 L'article 51, alinéa 2, est applicable.
-
-Art. 53
-
-Procès-verbal en cas d'élection (système majoritaire) 3
-
-1 Au terme du dépouillement, le bureau communal constate :
-
-a.
-
-l'objet et la date de l'élection ;
-
-b.
-
-le nombre d'électeurs inscrits ;
-
-c.
-
-le nombre de cartes de vote reçues ;
-
-d.
-
-le nombre de bulletins rentrés ;
-
-e.
-
-le nombre de bulletins blancs ;
-
-f.
-
-le nombre de bulletins nuls ;
-
-g.
-
-le nombre de bulletins valables (bulletins rentrés moins bulletins nuls);
-
-h.
-
-le nombre de suffrages obtenus par candidat ;
-
-i.
-
-les noms et prénoms des candidats élus et non élus classés dans l'ordre des suffrages obtenus.
-
-2 L'article 51, alinéa 2, est applicable.
-
-Art. 54
-
-Transmission du procès-verbal
-
-1 Un extrait du procès-verbal attesté conforme à l'original par le président et le secrétaire du bureau
-
-communal est adressé immédiatement au préfet par les soins du président.
-
-Art. 55
-
-Bureau d'arrondissement
-
-1 Le bureau d'arrondissement se réunit le jour même du scrutin. Il récapitule les résultats des procès-
-
-verbaux des bureaux communaux.
-
-2 Si un de ces résultats lui paraît inexact, il vérifie le dépouillement ou charge de cette opération le
-
-bureau communal en lui fixant un délai pour ce faire.
-
-3 Il prend les mesures nécessaires pour que les radiations qu'il opère aient un caractère officiel
-
-immédiatement reconnaissable.
-
-Art. 56
-
-Conservation
-
-1 Les procès-verbaux sont conservés dans les archives avec un exemplaire du bulletin de vote ou des
-
-bulletins électoraux.
-
-3
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-
-14
-
-2 Le procès-verbal des votations et élections communales est conservé dans les archives communales.
-3 Le procès-verbal du bureau d'arrondissement est conservé dans les archives de la commune chef-lieu
-
-d'arrondissement.
-
-Art. 57
-
-Destruction 3
-
-1 Les diverses pièces ayant servi aux scrutins fédéraux et cantonaux (bulletins, feuilles de contrôle,
-
-formules de récapitulation) sont mises sous scellés et conservées en lieu sûr par le greffe et détruites,
-sur autorisation cantonale, au plus tôt dix jours après la publication des résultats :
-a.
-
-dans la Feuille fédérale s'agissant des scrutins fédéraux ;
-
-b.
-
-dans la Feuille des avis officiels s'agissant des scrutins cantonaux.
-
-2 Les diverses pièces mentionnées à l'alinéa 1 ayant servi aux scrutins communaux sont détruites par
-
-la municipalité au plus tôt dix jours après la publication ou l'affichage des résultats.
-
-Art. 58
-
-Dépouillement anticipé 3, 4
-
-1 Le bureau communal, moyennant autorisation préalable du bureau cantonal, est compétent pour
-
-décider de procéder au dépouillement anticipé d'un scrutin. Il en informe la municipalité en temps utile.
-2 En cas de scrutins simultanés, le dépouillement anticipé n'est autorisé que si chacun des scrutins
-
-peut donner lieu à un dépouillement anticipé au sens des articles 26 et 39 de la loi [A] .
-
-3 Le dépouillement anticipé ne concerne que les votes reçus par le greffe. Il doit se dérouler dans une
-
-salle séparée du local de vote.
-4…
-5…
-
-6 Pour le surplus, il est procédé au dépouillement conformément aux articles 44 à 49.
-
-[A] Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-
-Chapitre IX
-Art. 59
-
-Statistiques et protection des données
-
-Transmission des données de la carte de vote
-
-1 Les données figurant dans le code à barres des cartes de vote reçues sont transmises par le greffe
-
-municipal au bureau cantonal dans la semaine suivant le jour du scrutin ou tour de scrutin.
-2 Cette transmission est effectuée :
-
-3
-4
-
-a.
-
-soit par l'envoi d'un fichier informatique contenant ces données;
-
-b.
-
-soit par l'envoi des cartes de vote elles-mêmes.
-
-Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-Modifié par le règlement du 17.02.2016 entré en vigueur le 26.02.2016
-
-15
-
-Art. 60
-
-Protection des données
-
-1 Sont considérés comme exploitants des fichiers et des données :
-
-a.
-
-les greffes municipaux en ce qui concerne le fichier communal des électeurs inscrits et les données
-des codes à barres des cartes des votants de la commune ou le fichier contenant ces données;
-
-b.
-
-le bureau cantonal en ce qui concerne le fichier cantonal des électeurs inscrits et le fichier contenant
-les données des codes à barres des cartes des votants du canton.
-
-2 Sont considérés comme bénéficiaires de la transmission des fichiers et des données :
-
-a.
-
-le bureau cantonal en ce qui concerne le fichier communal des électeurs inscrits et les données des
-codes à barres des cartes des votants de la commune ou le fichier contenant ces données ;
-
-b.
-
-la Centrale d'achats de l'Etat de Vaud (CADEV) en ce qui concerne le fichier cantonal des électeurs
-inscrits ;
-
-c.
-
-le Service cantonal de recherche et d'information statistiques (SCRIS) en ce qui concerne le fichier
-contenant les données des codes à barres des cartes des votants du canton.
-
-3 Le bureau cantonal est autorisé à exploiter les données qui lui sont transmises par les greffes
-
-municipaux conformément aux articles 9 et 59.
-
-4 La loi sur les fichiers informatiques et la protection des données personnelles [E] est applicable.
-
-[E] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-
-Chapitre X
-Art. 61
-
-Initiative et référendum
-
-Refus d'attestation
-
-1 Lorsque la municipalité refuse l'attestation d'une signature, elle doit en indiquer le motif sur la liste en
-
-recourant à l'une des formules suivantes :
-a.
-
-illisible;
-
-b.
-
-non identifiable;
-
-c.
-
-signature donnée plus d'une fois;
-
-d.
-
-signatures de la même main;
-
-e.
-
-signature non manuscrite;
-
-f.
-
-auteur non inscrit au rôle.
-
-Art. 62
-
-Elimination des défauts de l'attestation
-
-1 Le bureau cantonal remédie aux défauts affectant l'attestation, notamment lorsque :
-
-a.
-
-l'attestation communale n'a pas été établie en bonne et due forme;
-
-b.
-
-le refus de l'attestation n'a pas été motivé;
-
-16
-
-c.
-
-le signataire peut être identifié dans un délai raisonnable en dépit d'indications incomplètes.
-
-Art. 63
-
-Restitution et consultation des listes
-
-1 Une fois déposées en main du greffe municipal, les listes de signatures ne peuvent être ni restituées,
-
-ni consultées.
-
-2 Toutefois, le comité peut prendre connaissance du nombre de signatures annulées et des motifs du
-
-refus.
-
-Art. 64
-
-Exécution
-
-1 Le Département des institutions et des relations extérieures est chargé de l'exécution du présent
-
-règlement, qui entrera en vigueur à la même date que la loi du 3 juillet 2001 modifiant celle du 16 mai
-1989 sur l'exercice des droits politiques (LEDP).
-
-17
+[^1]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^2]: Code civil suisse du 10 décembre 1907, RS 210
+[^3]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^4]: Règlement du 25.03.2002 d’application de la loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01.1)
