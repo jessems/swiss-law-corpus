@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191759/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Loi
 sur la protection de l’enfant et de l’adulte (LPEA)
-du 01.02.2012 (état au 01.11.2020)
+du 01.02.2012 (état au 01.01.2022)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 387, 404, 429, 437, 440 à 443, 450f et 454 du Code
-civil suisse du 10 décembre 1907 (CCS) 1), 52, alinéa 1 du titre final du CCS,
+civil suisse du 10 décembre 1907 (CCS)1), 52, alinéa 1 du titre final du CCS,
 ainsi que des articles 9 et 10 de la loi fédérale du 17 décembre 2004 sur les
 conditions et la procédure régissant la stérilisation de personnes (loi sur la stérilisation)2),
 sur proposition de la commission,
@@ -62,8 +62,7 @@ RSB 161.1
 
 2 Autorité de protection de l’enfant et de l’adulte
 2.1 Organisation
-Art. 2
-Fonction et composition
+Art. 2 Fonction et composition
 1
 L’autorité de protection de l’enfant et de l’adulte accomplit les tâches qui lui
 sont attribuées dans le domaine de la protection de l’enfant et de l’adulte par le
@@ -76,8 +75,7 @@ moins et est dotée de son propre secrétariat.
 
 Elle statue de manière indépendante.
 
-Art. 3
-Autorités cantonales de protection de l’enfant et de l’adulte
+Art. 3 Autorités cantonales de protection de l’enfant et de l’adulte
 1
 Il existe pour l’ensemble du territoire cantonal onze autorités cantonales de
 protection de l’enfant et de l’adulte.
@@ -85,12 +83,10 @@ protection de l’enfant et de l’adulte.
 
 Chaque arrondissement administratif dispose d’une autorité de protection de
 l’enfant et de l’adulte. Font exception à ce principe
-a*
-
-l’arrondissement administratif de Berne-Mittelland, dans lequel il existe
+a * l’arrondissement administratif de Berne-Mittelland, dans lequel il existe
 trois autorités de protection de l’enfant et de l’adulte dont les territoires de
 compétence correspondent aux cercles électoraux du Mittelland septentrional, de Berne et du Mittelland méridional au sens de l’article 63, alinéa
-1 de la loi du 5 juin 2012 sur les droits politiques (LDP) 1);
+1 de la loi du 5 juin 2012 sur les droits politiques (LDP)4);
 b
 les arrondissements administratifs du Haut-Simmental et de Gessenay
 ainsi que de Frutigen et du Bas-Simmental, qui sont dotés d’une autorité
@@ -103,10 +99,10 @@ administratif de Biel/Bienne.
 
 Le Conseil-exécutif détermine le siège des autorités cantonales de protection
 de l’enfant et de l’adulte. Le Conseil-exécutif peut conclure des accords intercantonaux afin d’assurer la formation et les prestations des autorités de protection de l’enfant et de l’adulte dans leur langue officielle, en particulier en langue
-française dans les arrondissements administratifs du Jura bernois et de
-Biel/Bienne.
+française dans les arrondissements administratifs du Jura bernois et de Biel/
+Bienne.
 
-1)
+4)
 
 RSB 141.1
 
@@ -114,26 +110,22 @@ RSB 141.1
 
 213.316
 
-Art. 4
-Autorité bourgeoisiale de protection de l’enfant et de l’adulte
+Art. 4 Autorité bourgeoisiale de protection de l’enfant et de l’adulte
 1
 Il existe pour l’ensemble du territoire cantonal une autorité bourgeoisiale de
 protection de l’enfant et de l’adulte. Elle est compétente dans le cas des ressortissants et ressortissantes des communes bourgeoises ainsi que des sociétés bourgeoises ou abbayes de Berne (communes bourgeoises) qui octroient
 l’aide sociale bourgeoise conformément aux dispositions de la loi du 11 juin
-2001 sur l’aide sociale (LASoc)1).
+2001 sur l’aide sociale (LASoc)5).
 2
 
 Le Conseil-exécutif détermine le siège de l’autorité bourgeoisiale de protection de l’enfant et de l’adulte sur proposition des communes bourgeoises.
-Art. 4a *
-Système commun de gestion électronique des affaires
+Art. 4a * Système commun de gestion électronique des affaires
 1
 Les autorités cantonales de protection de l’enfant et de l’adulte disposent d’un
 système commun de gestion électronique des affaires. Pour autant que l’accomplissement de leurs tâches l’exige, elles ont accès aux données personnelles collectées par une autre autorité de protection de l’enfant et de l’adulte.
 
 2.2 Membres des autorités de protection de l’enfant et de l’adulte
-Art. 5
-
-Nomination et statut des membres
+Art. 5 Nomination et statut des membres
 1. Autorités cantonales de protection de l’enfant et de l’adulte
 1
 Sur proposition de la Direction de l’intérieur et de la justice, le Conseil-exécutif
@@ -151,13 +143,13 @@ de l’autorité.
 3
 
 Les membres des autorités sont engagés en tant qu’employés au sens de
-l’article 3, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LPers) 2).
+l’article 3, alinéa 2 de la loi du 16 septembre 2004 sur le personnel (LPers)6).
 4
 
 Leurs droits et leurs devoirs sont régis par la législation sur le personnel, sauf
 dispositions contraires de la présente loi.
-1)
-2)
+5)
+6)
 
 RSB 860.1
 RSB 153.01
@@ -166,8 +158,7 @@ RSB 153.01
 
 4
 
-Art. 6
-2. Autorité bourgeoisiale de protection de l’enfant et de l’adulte
+Art. 6 2. Autorité bourgeoisiale de protection de l’enfant et de l’adulte
 1
 Sur proposition des communes bourgeoises, le Conseil-exécutif nomme le
 nombre de membres nécessaires à l’autorité bourgeoisiale de protection de
@@ -180,8 +171,7 @@ c* …
 2
 Les droits et les devoirs des membres de l’autorité sont régis par les prescriptions applicables aux communes bourgeoises, sauf dispositions contraires de
 la présente loi.
-Art. 7
-Présidence
+Art. 7 Présidence
 1
 Le président ou la présidente dirige l’autorité de protection de l’enfant et de
 l’adulte, veille à la marche régulière des affaires et représente l’autorité vis-àvis des tiers.
@@ -192,8 +182,7 @@ autres membres de l’autorité dans les questions relevant du droit du personne
 3
 
 En cas d’empêchement, sa suppléance est assurée par un ou une des viceprésidents ou vice-présidentes.
-Art. 8
-Conditions d’engagement
+Art. 8 Conditions d’engagement
 1
 Les présidents et présidentes ont obtenu un brevet d’avocat, le brevet de notaire bernois ou un master universitaire en droit.
 2
@@ -212,8 +201,7 @@ droit, en sciences économiques, en travail social, en pédagogie, en psychologi
 
 213.316
 
-Art. 9
-Activité à titre principal
+Art. 9 Activité à titre principal
 1
 Les membres des autorités cantonales de protection de l’enfant et de l’adulte
 exercent leur activité à titre principal (à temps complet ou à temps partiel). Les
@@ -223,23 +211,18 @@ exercent leur activité à titre principal ou à titre accessoire.
 
 Les membres des autorités à temps partiel ont un degré d’occupation de 50
 pour cent au moins.
-Art. 10
-Incompatibilités à raison de la personne
+Art. 10 Incompatibilités à raison de la personne
 1
 Les conjoints, les partenaires enregistrés, les personnes menant de fait une
 vie de couple, les parents en ligne directe et les frères et soeurs ne peuvent
 être simultanément membres de la même autorité de protection de l’enfant et
 de l’adulte.
-Art. 11
-Lieu de résidence
+Art. 11 Lieu de résidence
 1
 Les membres des autorités de protection de l’enfant et de l’adulte choisissent
 librement leur lieu de résidence. Le président ou la présidente doit toutefois
 pouvoir rejoindre rapidement son lieu de travail.
-Art. 12
-
-Possibilité de compléter une autorité cantonale de protection de
-l’enfant et de l’adulte
+Art. 12 Possibilité de compléter une autorité cantonale de protection de l’enfant et de l’adulte
 1
 Si une autorité cantonale de protection de l’enfant et de l’adulte n’est pas en
 mesure, du fait de l’absence ou pour cause de prévention de l’un ou de plusieurs de ses membres, de rendre une décision dans la composition prescrite
@@ -269,8 +252,7 @@ sont pas liés au canton par des rapports de travail.
 6
 
 2.3 Secrétariat de l’autorité de protection de l’enfant et de l’adulte
-Art. 13
-Fonction
+Art. 13 Fonction
 1
 Les autorités de protection de l’enfant et de l’adulte disposent chacune de
 leur propre secrétariat.
@@ -283,8 +265,7 @@ et des conseils, de la révision ainsi que de l’administration.
 
 Il est, autant que possible, situé dans les locaux de la préfecture.
 
-Art. 14
-Autorité d’engagement
+Art. 14 Autorité d’engagement
 1
 Le comité du directoire des autorités de protection de l’enfant et de l’adulte
 engage les collaborateurs et collaboratrices du secrétariat de chaque autorité
@@ -311,8 +292,7 @@ Le règlement interne est soumis à l’approbation de la Direction de l’inté
 et de la justice. *
 
 3 Directoire et comité
-Art. 16
-Directoire
+Art. 16 Directoire
 1
 Le directoire est l’organe commun des autorités de protection de l’enfant et de
 l’adulte.
@@ -332,8 +312,7 @@ l’adulte pour le traitement des questions spécifiques à leurs disciplines re
 4
 
 Il est compétent pour coordonner l’accomplissement des tâches et la jurisprudence, ainsi que pour mettre en oeuvre la convention de prestations.
-Art. 17
-Comité
+Art. 17 Comité
 1
 Le directoire désigne un comité de cinq membres pour préparer ses affaires
 et pour traiter d’autres affaires déterminées de manière autonome.
@@ -367,8 +346,7 @@ les affaires qui sont confiées au comité afin qu’il les traite de manière a
 les compétences du comité en matière de personnel.
 
 4 Pilotage et surveillance
-Art. 18
-Principes
+Art. 18 Principes
 1
 La Direction de l’intérieur et de la justice pilote et surveille la conduite des autorités de protection de l’enfant et de l’adulte dans les domaines administratif et
 organisationnel. La surveillance de l’autorité bourgeoisiale de protection de
@@ -392,14 +370,11 @@ contraignantes au directoire ainsi qu’aux différentes autorités de protectio
 exerce la fonction de supérieure hiérarchique des présidents et présidentes des autorités cantonales de protection de l’enfant et de l’adulte
 pour les questions relevant du droit du personnel.
 
-Art. 19
-Perfectionnement
+Art. 19 Perfectionnement
 1
 La Direction de l’intérieur et de la justice veille au perfectionnement approprié
 des membres des autorités de protection de l’enfant et de l’adulte. *
-Art. 20
-
-Collaboration avec le Tribunal de la protection de l’enfant et de
+Art. 20 Collaboration avec le Tribunal de la protection de l’enfant et de
 l’adulte
 1
 La Direction de l’intérieur et de la justice entretient des échanges réguliers,
@@ -409,8 +384,7 @@ et fait appel à lui lors de l’élaboration de la convention de prestations. *
 
 Elle entend le Tribunal de la protection de l’enfant et de l’adulte avant de soumettre au Conseil-exécutif une proposition pour la nomination de membres
 d’autorités de protection de l’enfant et de l’adulte.
-Art. 21
-Rapports
+Art. 21 Rapports
 1
 Les autorités de protection de l’enfant et de l’adulte établissent chaque année
 à l’intention du directoire un rapport sur les aspects essentiels de leur activité.
@@ -428,8 +402,7 @@ la justice. *
 5 Collaboration des autorités de protection de l’enfant et de
 l’adulte avec des services administratifs ainsi qu’avec des
 personnes ou organisations chargées de tâches publiques
-Art. 22
-Services communaux
+Art. 22 Services communaux
 1
 Les autorités de protection de l’enfant et de l’adulte collaborent avec les services sociaux et les services d’enquête ainsi qu’avec les curateurs et curatrices
 professionnels.
@@ -457,8 +430,7 @@ par les activités prévues à l’alinéa 2.
 4
 
 Le Conseil-exécutif règle les modalités de détail de la collaboration et de l’indemnité au sens de l’alinéa 3 par voie d’ordonnance.
-Art. 23
-Préfets et préfètes
+Art. 23 Préfets et préfètes
 1
 Lorsque l’emploi efficient et économe des ressources le requiert, les autorités
 de protection de l’enfant et de l’adulte collaborent avec les préfets et les préfètes.
@@ -471,8 +443,7 @@ domaine de la lutte contre la violence domestique.
 Le Conseil-exécutif peut, par voie d’ordonnance, charger les préfets et les
 préfètes d’accomplir des tâches déterminées, en particulier dans les domaines
 de l’administration du personnel ainsi que des finances et de la comptabilité.
-Art. 24
-Police
+Art. 24 Police
 1
 Les autorités de protection de l’enfant et de l’adulte peuvent recourir au soutien des organes de police du canton et des communes, en particulier pour
 amener des personnes ou les transférer dans une institution. L’article 33, alinéa 5 est réservé.
@@ -488,14 +459,11 @@ garder le secret sont réservées.
 
 10
 
-Art. 25
-Autres personnes et organisations
+Art. 25 Autres personnes et organisations
 1
 Les autorités de protection de l’enfant et de l’adulte collaborent, dans le cadre
 du droit fédéral, avec d’autres personnes ou organisations concernées, à savoir notamment
-a*
-
-les autorités scolaires, les membres du corps enseignant ainsi que les travailleurs et travailleuses sociaux en milieu scolaire,
+a * les autorités scolaires, les membres du corps enseignant ainsi que les travailleurs et travailleuses sociaux en milieu scolaire,
 b * les centres de consultation pour enfants et adolescents,
 c * les institutions d’accueil et de prise en charge médicale ainsi que les professionnels de la santé,
 d
@@ -510,8 +478,7 @@ données. En outre, les personnes et organisations au sens de l’alinéa 1 et l
 autorités de protection de l’enfant et de l’adulte peuvent de cas en cas échanger spontanément des données personnelles lorsque l’accomplissement d’une
 tâche légale le requiert impérativement. Les obligations particulières de garder
 le secret sont réservées.
-Art. 26
-Personnes privées
+Art. 26 Personnes privées
 1
 Les autorités de protection de l’enfant et de l’adulte peuvent collaborer avec
 des personnes privées dans le cadre de l’accomplissement de leurs tâches,
@@ -525,8 +492,7 @@ directoire. Il doit être porté à la connaissance de la Direction de l’inté
 la justice. *
 
 6 Placement à des fins d’assistance
-Art. 27
-Placement ordonné par un ou une médecin
+Art. 27 Placement ordonné par un ou une médecin
 1
 Un placement à des fins d’assistance peut être ordonné non seulement par
 une autorité de protection de l’enfant et de l’adulte, mais aussi par un ou une
@@ -543,18 +509,14 @@ connaissance de l’autorité de protection de l’enfant et de l’adulte.
 3
 
 Le placement ordonné par un ou une médecin ne peut dépasser six semaines.
-Art. 28
-
-Décision de placement au sens des articles 427, alinéa 2 et 449
-CCS
+Art. 28 Décision de placement au sens des articles 427, alinéa 2 et 449 CCS
 1
 La décision de placement au sens de l’article 427, alinéa 2 CCS ne peut être
 rendue par un ou une médecin qui a précédemment traité la personne concernée pendant son séjour en institution.
 2
 
-Le placement à des fins d’expertise au sens de l’article 449 CCS doit être li mité dans le temps.
-Art. 29
-Devoir d’information
+Le placement à des fins d’expertise au sens de l’article 449 CCS doit être limité dans le temps.
+Art. 29 Devoir d’information
 1
 Toute institution sollicitée par une autorité de protection de l’enfant et de
 l’adulte ou un ou une médecin en vue d’un placement à des fins d’assistance
@@ -568,27 +530,24 @@ le traitement de ces données.
 3
 
 Le cas échéant, l’alinéa 2 s’applique par analogie au service chargé de coordonner les placements.
-Art. 30
-Transfert
+Art. 30 Transfert
 1
 Le transfert dans une autre institution n’est possible que sur la base d’une décision de placement.
-Art. 31
-Obligation d’annoncer la libération
+Art. 31 Obligation d’annoncer la libération
 1
 L’institution compétente pour libérer la personne concernée (art. 428, al. 2 et
 429, al. 3 CCS) informe en temps utile l’autorité de protection de l’enfant et de
 l’adulte et, le cas échéant, le curateur ou la curatrice de la libération prévue, de
 façon à permettre l’organisation soigneuse du suivi post-institutionnel.
+Art. 32 Suivi post-institutionnel
+1
+En cas de besoin, notamment pour stabiliser l’état de santé d’une personne libérée d’une institution ou pour lui éviter une rechute, l’autorité de protection de
+l’enfant et de l’adulte ordonne un suivi post-institutionnel
 
 213.316
 
 12
 
-Art. 32
-Suivi post-institutionnel
-1
-En cas de besoin, notamment pour stabiliser l’état de santé d’une personne libérée d’une institution ou pour lui éviter une rechute, l’autorité de protection de
-l’enfant et de l’adulte ordonne un suivi post-institutionnel
 2
 
 Si la décision de libération incombe à l’autorité de protection de l’enfant et de
@@ -597,8 +556,7 @@ l’adulte, celle-ci consulte le médecin traitant ou la médecin traitante ou l
 
 Si la décision de libération incombe à l’institution (art. 428, al. 2 et 429, al. 3
 CCS), l’autorité de protection de l’enfant et de l’adulte rend les décisions nécessaires à un suivi post-institutionnel sur proposition de l’institution.
-Art. 33
-Mesures ambulatoires
+Art. 33 Mesures ambulatoires
 1
 L’autorité de protection de l’enfant et de l’adulte peut notamment ordonner les
 mesures ambulatoires suivantes:
@@ -626,21 +584,20 @@ Les mesures ambulatoires durent deux ans au plus. Elles peuvent être reconduite
 
 L’exécution de mesures ambulatoires contre la volonté de la personne
 concernée n’est pas admise.
-Art. 34
-Mineurs
+Art. 34 Mineurs
 1
 Les articles 27 à 33 sont applicables par analogie aux mineurs.
+
+7 Gestion des curatelles
+Art. 35 Nomination du curateur ou de la curatrice
+1
+L’autorité de protection de l’enfant et de l’adulte nomme de cas en cas une
+personne privée qualifiée en tant que curateur ou curatrice, ou confie le mandat à un curateur professionnel ou à une curatrice professionnelle.
 
 13
 
 213.316
 
-7 Gestion des curatelles
-Art. 35
-Nomination du curateur ou de la curatrice
-1
-L’autorité de protection de l’enfant et de l’adulte nomme de cas en cas une
-personne privée qualifiée en tant que curateur ou curatrice, ou confie le mandat à un curateur professionnel ou à une curatrice professionnelle.
 2
 
 Le service communal compétent propose une personne qualifiée à l’autorité
@@ -652,8 +609,7 @@ tant que curateur professionnel ou curatrice professionnelle.
 4
 
 Le Conseil-exécutif règle par voie d’ordonnance la collaboration entre l’autorité de protection de l’enfant et de l’adulte et les services communaux lors du recrutement et de la vérification des aptitudes de particuliers.
-Art. 36
-Rémunération et remboursement des frais
+Art. 36 Rémunération et remboursement des frais
 1
 En règle générale, l’autorité de protection de l’enfant et de l’adulte fixe la rémunération et le remboursement des frais du curateur ou de la curatrice lors de
 l’examen périodique du rapport d’activité et des comptes.
@@ -664,24 +620,14 @@ des frais ainsi que les autres détails par voie d’ordonnance.
 3
 
 La rémunération des avocats et avocates commis d’office en tant que curateurs ou curatrices dans la procédure est régie par les dispositions de la loi du
-28 mars 2006 sur les avocats et les avocates (LA)1).
-Art. 37
-Mineurs
+28 mars 2006 sur les avocats et les avocates (LA)7).
+Art. 37 Mineurs
 1
 Les articles 35 et 36 sont applicables par analogie aux mineurs.
 
-1)
-
-RSB 168.11
-
-213.316
-
-14
-
 8 Stérilisation de personnes sous curatelle de portée générale et
 de personnes durablement incapables de discernement
-Art. 38
-Compétence
+Art. 38 Compétence
 1
 L’autorité de protection de l’enfant et de l’adulte du lieu de domicile de la personne concernée est compétente pour accomplir les tâches prévues aux articles 6 à 8 de la loi sur la stérilisation. L’article 442, alinéa 1 CCS s’applique
 par analogie.
@@ -689,8 +635,16 @@ par analogie.
 
 L’autorité bourgeoisiale de protection de l’enfant et de l’adulte est compétente
 dans le cas des ressortissants et ressortissantes des communes bourgeoises.
-Art. 39
-Annonces
+
+7)
+
+RSB 168.11
+
+213.316
+
+14
+
+Art. 39 Annonces
 1
 Les annonces prévues à l’article 10, alinéa 1 de la loi sur la stérilisation
 doivent être faites à l’autorité cantonale de protection de l’enfant et de l’adulte
@@ -701,8 +655,7 @@ Les annonces prévues à l’article 10, alinéa 2 de la loi sur la stérilisati
 doivent être faites au service compétent de la Direction de la santé, des affaires sociales et de l’intégration. *
 
 9 Coûts de l’exécution des mesures
-Art. 40
-Objet
+Art. 40 Objet
 1
 Les coûts de l’exécution des mesures incluent en particulier
 a
@@ -717,19 +670,12 @@ les coûts du placement à des fins d’expertise,
 les coûts des mesures ambulatoires,
 les coûts des mesures de protection de l’enfant.
 
-Art. 41
-
-Prise en charge des coûts
+Art. 41 Prise en charge des coûts
 1. Principe
 1
 Pour autant que des tiers ne soient pas tenus de prendre à leur charge les
 coûts des mesures au sens de l’article 40, la personne concernée les supporte
 à moins que les circonstances particulières ne justifient de renoncer à leur perception.
-
-15
-
-213.316
-
 2
 
 Dans le cas de mesures de protection de l’enfant, les parents ou la personne
@@ -743,10 +689,19 @@ charge, au vu de son revenu et de sa fortune, ou s’il y a lieu de les préfina
 en application de l’article 42.
 4
 
-Elle statue sur la prise en charge des coûts par voie de décision.
+Elle statue sur la prise en charge des coûts des mesures de protection de
+l’adulte par voie de décision. *
 
-Art. 42
-2. Préfinancement
+15
+
+213.316
+
+5
+
+La participation aux coûts des mesures de protection de l’enfant est fixée
+avec les personnes concernées. Si aucun accord n’est trouvé, le canton peut
+exiger cette participation par voie d’action civile. *
+Art. 42 2. Préfinancement
 1
 Si la personne concernée n’est pas en mesure de prendre les coûts à sa
 charge, au vu de son revenu et de sa fortune, le canton ou la commune bourgeoise compétente en matière d’aide sociale en assure le préfinancement.
@@ -758,20 +713,15 @@ coûts.
 
 Le Conseil-exécutif fixe par voie d’ordonnance *
 
-a*
-b*
-c*
-
-les montants-limites concernant le revenu et la fortune;
-les documents que la personne concernée doit produire pour présenter sa
+a * les montants-limites concernant le revenu et la fortune;
+b * les documents que la personne concernée doit produire pour présenter sa
 situation financière;
-la procédure suivie par les services communaux pour faire valoir les droits
+c * la procédure suivie par les services communaux pour faire valoir les droits
 de la collectivité vis-à-vis de tiers débiteurs en vertu de l’alinéa 2.
-
-Art. 43
-3. Remboursement
+Art. 43 3. Remboursement
 1
-La personne concernée est tenue de s’acquitter ultérieurement des coûts
+La personne concernée est tenue de s’acquitter ultérieurement des coûts, à
+l’exception de ceux qui concernent les mesures de protection de l’enfant,
 lorsque ses conditions économiques s’améliorent notablement et que le remboursement peut être exigé d’elle. L’autorité de protection de l’enfant et de
 l’adulte examine régulièrement si les conditions d’un remboursement sont remplies. *
 2
@@ -781,16 +731,15 @@ l’enfant et de l’adulte fixe le montant versé à titre de préfinancement d
 décision susceptible d’être attaquée. L’Intendance des impôts examine ensuite,
 lors de la procédure de taxation, si les conditions d’un remboursement sont
 remplies et, le cas échéant, en informe l’autorité qui a statué. *
-
-213.316
-
-16
-
 3
 
 Le droit au remboursement se prescrit par un an à compter du jour où l’autorité qui a statué en a pris connaissance, mais dans tous les cas par dix ans à
 partir du jour de la naissance du droit (prononcé de la décision au sens de
 l’al. 2). *
+
+213.316
+
+16
 
 10 Procédure devant l’autorité de protection de l’enfant et de
 l’adulte
@@ -802,7 +751,7 @@ de l’adulte ainsi que les personnes mandatées comme curateurs ou curatrices
 ou d’une autre manière sont exemptés de l’obligation de dénoncer au Ministère
 public les crimes se poursuivant d’office au sens de l’article 48 de la loi du 11
 juin 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure pénale applicable aux mineurs
-(LiCPM)1) lorsque
+(LiCPM)8) lorsque
 a
 b
 
@@ -816,8 +765,7 @@ la victime est le conjoint ou la conjointe, le partenaire enregistré ou la part
 soeur ou encore un enfant de l'auteur présumé.
 
 10.2 Litispendance et direction de la procédure
-Art. 45
-Litispendance
+Art. 45 Litispendance
 1
 Dans les procédures devant l’autorité de protection de l’enfant et de l’adulte,
 la litispendance est créée par
@@ -826,12 +774,19 @@ b
 c
 d
 
-1)
-
 le dépôt d’une requête;
 la réception d’un avis qui n’est pas manifestement infondé;
 la saisine de l’autorité dans les cas prévus par le Code civil suisse;
 l’ouverture d’office de la procédure.
+2
+La procédure est réputée ouverte d’office lorsque l’autorité de protection de
+l’enfant et de l’adulte en informe la personne concernée ou prend d’autres dispositions ayant des effets externes.
+3
+
+La litispendance a pour effet que la compétence demeure acquise jusqu’à la
+fin de la procédure.
+
+8)
 
 RSB 271.1
 
@@ -839,16 +794,7 @@ RSB 271.1
 
 213.316
 
-2
-
-La procédure est réputée ouverte d’office lorsque l’autorité de protection de
-l’enfant et de l’adulte en informe la personne concernée ou prend d’autres dispositions ayant des effets externes.
-3
-
-La litispendance a pour effet que la compétence demeure acquise jusqu’à la
-fin de la procédure.
-Art. 46
-Langue
+Art. 46 Langue
 1
 Les écrits destinés à une autorité cantonale de protection de l’enfant et de
 l’adulte doivent être rédigés dans la langue officielle de l’arrondissement administratif concerné. Les écrits destinés à l’autorité bourgeoisiale de protection de
@@ -859,11 +805,10 @@ La procédure devant une autorité cantonale de protection de l’enfant et de
 l’adulte est menée dans la langue officielle de l’arrondissement administratif
 concerné. Dans l’arrondissement administratif bilingue de Biel/Bienne, la
 langue de la procédure est définie en application de l’article 40 de la loi du 20
-juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)1). L’autorité bourgeoisiale de protection de l’enfant et de
+juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (loi d’organisation, LOCA)9). L’autorité bourgeoisiale de protection de l’enfant et de
 l’adulte mène la procédure dans la langue officielle utilisée dans l’écrit de la
 personne qui l’a introduite.
-Art. 47
-Direction de la procédure et instruction
+Art. 47 Direction de la procédure et instruction
 1
 Le président ou la présidente dirige la procédure jusqu’au prononcé de la décision ou délègue cette tâche à un autre membre de l’autorité de protection de
 l’enfant et de l’adulte.
@@ -874,28 +819,24 @@ l’autorité ou à d’autres services qualifiés. L’audition personnelle est
 l’article 51.
 
 10.3 Représentation
-Art. 48
-Représentation
+Art. 48 Représentation
 1
 Dans les procédures devant l’autorité de protection de l’enfant et de l’adulte,
 les personnes concernées peuvent se faire assister par des personnes ou des
 organisations expérimentées dans le domaine de l’assistance et en matière juridique ou par des proches ou, à moins qu’elles ne doivent agir ou comparaître
 personnellement, se faire représenter.
-1)
+Art. 49 Rémunération du curateur ou de la curatrice d’office en cas de curatelle de procédure
+1
+Lorsqu’une curatelle de procédure est instituée en application des articles
+314abis et 449a CCS, la rémunération du curateur ou de la curatrice est régie
+par l’article 36.
+9)
 
 RSB 152.01
 
 213.316
 
 18
-
-Art. 49
-
-Rémunération du curateur ou de la curatrice d’office en cas de curatelle de procédure
-1
-Lorsqu’une curatelle de procédure est instituée en application des articles
-314abis et 449a CCS, la rémunération du curateur ou de la curatrice est régie
-par l’article 36.
 
 10.4 Obligation de collaborer
 Art. 50
@@ -907,8 +848,8 @@ c
 
 communiquer les informations nécessaires;
 remettre les documents demandés;
-se soumettre à des examens médicaux, à des perquisitions officielles ou à
-des inspections locales.
+se soumettre à des examens médicaux, à des perquisitions officielles ou
+à des inspections locales.
 2
 Si des personnes participant à la procédure ou des tiers refusent de collaborer, l’autorité de protection de l’enfant et de l’adulte peut, moyennant respect du
 principe de proportionnalité,
@@ -921,8 +862,7 @@ demander l’assistance de la police;
 infliger une amende d’ordre de 5000 francs au plus.
 
 10.5 Audition, procès-verbal et consultation du dossier
-Art. 51
-Audition
+Art. 51 Audition
 1
 En principe, la personne concernée est personnellement entendue (art. 447,
 al. 1 CCS) par le membre de l’autorité de protection de l’enfant et de l’adulte
@@ -938,27 +878,25 @@ b * l’audition par le collège n’est pas adaptée à son état de santé;
 c * d’autres motifs importants le justifient.
 3
 L’audition personnelle de l’enfant concerné est régie par l’article 314a CCS.
-
-19
-
-213.316
-
 4
 
 Si cela est opportun, l’autorité de protection de l’enfant et de l’adulte entend
 non seulement la personne concernée, mais aussi ses proches ainsi que les
 autorités, services et personnes qui se sont occupés d’elle.
-Art. 52
-Procès-verbal
+Art. 52 Procès-verbal
 1
 Dans le cas des adultes, l’essentiel du contenu de l’audition est consigné au
 procès-verbal.
+
+19
+
+213.316
+
 2
 
 Dans le cas des enfants, seuls les résultats de l’audition qui sont nécessaires
 à la décision sont consignés au procès-verbal (art. 314a, al. 2 CCS).
-Art. 53
-Tenue et consultation des dossiers
+Art. 53 Tenue et consultation des dossiers
 1
 Un dossier est établi pour chaque procédure. Tous les documents ayant une
 portée juridique y sont systématiquement classés.
@@ -975,8 +913,7 @@ l’enfant et de l’adulte. Sur demande, des copies peuvent être remises contr
 paiement d’un émolument.
 
 10.6 Collège décisionnel
-Art. 54
-Compétence du collège
+Art. 54 Compétence du collège
 1
 L’autorité de protection de l’enfant et de l’adulte rend ses décisions en tant
 que collège composé de trois membres. Les cas prévus aux articles 55 à 59
@@ -984,9 +921,7 @@ sont réservés.
 2
 
 Le président ou la présidente désigne les membres composant le collège décisionnel.
-Art. 55
-
-Compétence du président ou de la présidente
+Art. 55 Compétence du président ou de la présidente
 1. En général
 1
 La compétence du président ou de la présidente porte sur
@@ -994,26 +929,27 @@ a
 b
 c
 d
+e
+f
+
+10)
 
 les décisions ordonnant la radiation du rôle;
 les décisions d’irrecevabilité;
 les décisions ordonnant des mesures provisionnelles (art. 445 CCS);
 les décisions d’exécution;
-
-213.316
-e
-
-20
-
 les décisions au sens de la loi du 19 février 1986 sur la protection des
-données (LCPD)1) et
+données (LCPD)10) et
 toutes les décisions incidentes séparément susceptibles de recours, y
 compris en matière d’assistance judiciaire gratuite.
 
-f
+RSB 152.04
 
-Art. 56
-2. Dans le domaine de la protection de l’enfant
+213.316
+
+20
+
+Art. 56 2. Dans le domaine de la protection de l’enfant
 1
 Dans le domaine de la protection de l’enfant, la compétence du président ou
 de la présidente porte sur
@@ -1027,9 +963,9 @@ f*
 g*
 
 h*
+i*
 
-1)
-2)
+11)
 
 la demande de nouvelle réglementation des questions qui concernent
 l’enfant auprès du ou de la juge prononçant le divorce ou la séparation ou
@@ -1038,7 +974,7 @@ al. 1 CCS);
 la modification de l’attribution de l’autorité parentale et de la garde ainsi
 que l’approbation de conventions d’entretien en cas d’accord entre les
 père et mère (art.134, al. 3 CCS);
-la demande d’institution d’une représentation de l’enfant dans la procédure de divorce ou de séparation (art. 299, al. 2, lit. b du code de procé dure civile du 19 décembre 2008, CPC2));
+la demande d’institution d’une représentation de l’enfant dans la procédure de divorce ou de séparation (art. 299, al. 2, lit. b du code de procédure civile du 19 décembre 2008, CPC11));
 la réception de la déclaration de consentement des père et mère en vue
 de l’adoption (art. 265a, al. 2 CCS);
 la réception de la déclaration concernant l’autorité parentale conjointe (art.
@@ -1053,37 +989,34 @@ l’enfant (art. 301a, al. 2 CCS);
 l’institution d’une curatelle pour cause d’absence ou en cas de conflit
 entre les intérêts des père et mère d’une part et de l’enfant d’autre part
 (art. 306, al. 2 CCS);
+l’octroi de l’autorisation de placement d’un enfant chez des parents nourriciers et la surveillance du placement chez des parents nourriciers ainsi
+que sur les autres tâches attribuées à l’autorité de protection de l’enfant
+dans le domaine du placement chez des parents nourriciers et à la journée (art. 316, al. 2 CCS en relation avec l’ordonnance fédérale du 19 octobre 1977 sur le placement d’enfants [OPE] 12) et l’ordonnance du 4 juillet
+1979 réglant le placement d’enfants13));
 
-RSB 152.04
 RS 272
+RS 211.222.338
+13)
+RSB 213.223
+12)
 
 21
 
 213.316
 
-i*
+k
 
-l’octroi de l’autorisation de placement d’un enfant chez des parents nourriciers et la surveillance du placement chez des parents nourriciers ainsi
-que sur les autres tâches attribuées à l’autorité de protection de l’enfant
-dans le domaine du placement chez des parents nourriciers et à la journée (art. 316, al. 2 CCS en relation avec l’ordonnance fédérale du 19 octobre 1977 sur le placement d’enfants [OPE] 1) et l’ordonnance du 4 juillet
-1979 réglant le placement d’enfants2));
 la réception de l’inventaire des biens de l’enfant et la décision ordonnant
 la présentation périodique d’un rapport et des comptes concernant les
 biens de l’enfant (art. 318, al. 3 et 322, al. 2 CCS);
+l
 l’autorisation de prélèvements sur les biens de l’enfant (art. 320, al. 2
 CCS);
-la décision ordonnant une curatelle de représentation pour l’enfant conçu
+m la décision ordonnant une curatelle de représentation pour l’enfant conçu
 dans le but de sauvegarder ses droits successoraux (art. 544, al. 1bis
 CCS);
-…
-
-k
-l
-m
-n*
-
-Art. 57
-3. Dans le domaine de la protection de l’adulte
+n* …
+Art. 57 3. Dans le domaine de la protection de l’adulte
 1
 Dans le domaine de la protection de l’adulte, la compétence du président ou
 de la présidente porte sur
@@ -1094,10 +1027,11 @@ d*
 e*
 
 f*
+g*
+h*
+i*
 
-1)
-2)
-3)
+14)
 
 l’interprétation et le complètement d’un mandat pour cause d’inaptitude
 (art. 364 CCS);
@@ -1109,39 +1043,35 @@ l’établissement d’un inventaire et la décision ordonnant l’établissemen
 d’un inventaire public (art. 405, al. 2 et 3 CCS);
 l’approbation des actes du curateur ou de la curatrice qui nécessitent le
 consentement de l’autorité s’agissant du placement et de la préservation
-des biens gérés dans le cadre d’une curatelle (art. 408, al. 3 CCS en relation avec l’ordonnance fédérale du 4 juillet 2012 sur la gestion du patrimoine dans le cadre d’une curatelle ou d’une tutelle [OGPCT] 3));
+des biens gérés dans le cadre d’une curatelle (art. 408, al. 3 CCS en relation avec l’ordonnance fédérale du 4 juillet 2012 sur la gestion du patrimoine dans le cadre d’une curatelle ou d’une tutelle [OGPCT]14));
 l’approbation des rapports et des comptes (art. 415 CCS) ainsi que des
 rapports et des comptes finaux (art. 425 CCS);
+l’approbation des actes du curateur ou de la curatrice nécessitant le
+consentement de l’autorité (art. 416, al. 1 CCS);
+le traitement des dénonciations à l’autorité de surveillance contre le curateur ou la curatrice ou d’autres personnes ou services agissant sur mandat de l’autorité de protection de l’enfant et de l’adulte (art. 419 CCS);
+la décision en cas de changement de curateur ou de curatrice à la fin des
+rapports de travail (art. 421, ch. 3 CCS) ou sur requête du curateur ou de
+la curatrice (art. 422 CCS);
 
-RS 211.222.338
-RSB 213.223
 RS 211.223.11
 
 213.316
 
 22
 
-g*
+k*
 
-l’approbation des actes du curateur ou de la curatrice nécessitant le
-consentement de l’autorité (art. 416, al. 1 CCS);
-h * le traitement des dénonciations à l’autorité de surveillance contre le curateur ou la curatrice ou d’autres personnes ou services agissant sur mandat de l’autorité de protection de l’enfant et de l’adulte (art. 419 CCS);
-i * la décision en cas de changement de curateur ou de curatrice à la fin des
-rapports de travail (art. 421, ch. 3 CCS) ou sur requête du curateur ou de
-la curatrice (art. 422 CCS);
-k * le transfert ou la reprise de la compétence en cas de changement de domicile de la personne faisant l’objet d’une mesure de protection (art. 442,
+le transfert ou la reprise de la compétence en cas de changement de domicile de la personne faisant l’objet d’une mesure de protection (art. 442,
 al. 5 CCS);
 l * la décision ordonnant l’établissement d’un inventaire successoral (art.
 553, al. 1 CCS).
 2
 Les compétences du président ou de la présidente s’étendent par analogie
 aux affaires de même nature dans le domaine de la protection de l’enfant. *
-Art. 58
-4. Renvoi au collège
+Art. 58 4. Renvoi au collège
 1
 Le président ou la présidente peut renvoyer les affaires au sens des articles 53, alinéa 2 et 55 à 57 au collège pour qu’il statue lorsque les circonstances de droit ou de fait le justifient. *
-Art. 59
-Compétence des membres instructeurs de l’autorité
+Art. 59 Compétence des membres instructeurs de l’autorité
 1
 La compétence de chaque membre de l’autorité de protection de l’enfant et
 de l’adulte instruisant une procédure porte sur les décisions incidentes qui ne
@@ -1151,25 +1081,24 @@ de conduite de procédure.
 
 Le président ou la présidente peut déléguer, de manière générale ou au cas
 par cas, des affaires au sens des articles 55 à 57 à un autre membre de l’autorité afin qu’il les traite de manière autonome lorsque des connaissances spécialisées sont requises. L’article 58 s’applique par analogie. *
-Art. 60
-Etablissement d’un inventaire
+Art. 60 Etablissement d’un inventaire
 1
 L’établissement d’un inventaire en collaboration avec le curateur ou la curatrice peut être délégué au secrétariat de l’autorité de protection de l’enfant et
 de l’adulte.
+
+10.7 Procédure décisionnelle et publicité
+Art. 61 Procédure décisionnelle
+1
+Une fois que les faits sont établis et que les preuves nécessaires ont été administrées, et si l’affaire ne relève pas de sa seule compétence, le membre instructeur de l’autorité de protection de l’enfant et de l’adulte formule une proposition en vue de la décision à l’intention des autres membres composant le collège décisionnel.
+2
+
+Si le président ou la présidente ne fait pas partie du collège décisionnel, la
+procédure décisionnelle est dirigée par le membre instructeur de l’autorité.
 
 23
 
 213.316
 
-10.7 Procédure décisionnelle et publicité
-Art. 61
-Procédure décisionnelle
-1
-Une fois que les faits sont établis et que les preuves nécessaires ont été administrées, et si l’affaire ne relève pas de sa seule compétence, le membre instructeur de l’autorité de protection de l’enfant et de l’adulte formule une propo sition en vue de la décision à l’intention des autres membres composant le collège décisionnel.
-2
-
-Si le président ou la présidente ne fait pas partie du collège décisionnel, la
-procédure décisionnelle est dirigée par le membre instructeur de l’autorité.
 3
 
 L’autorité de protection de l’enfant et de l’adulte peut rendre ses décisions par
@@ -1178,15 +1107,13 @@ voie de circulation en cas d’unanimité.
 
 Dans les autres cas, elle délibère en audience.
 
-Art. 62
-Huis clos
+Art. 62 Huis clos
 1
 Les procédures devant l’autorité de protection de l’enfant et de l’adulte ne
 sont pas publiques.
 
 10.8 Frais
-Art. 63
-Frais de procédure
+Art. 63 Frais de procédure
 1
 Les frais de procédure sont mis à la charge de la personne concernée, à
 moins que des circonstances particulières ne justifient de les répartir autrement
@@ -1207,16 +1134,8 @@ légère.
 3
 Il n’est pas perçu de frais de procédure, sous réserve de l’alinéa 4, dans les
 procédures concernant
-a*
-
-le placement à des fins d’assistance et les mesures ambulatoires;
-
-213.316
-
-24
-
+a * le placement à des fins d’assistance et les mesures ambulatoires;
 b
-
 la stérilisation de personnes sous curatelle de portée générale ou de personnes durablement incapables de discernement;
 c
 l’institution d’une curatelle de portée générale en raison d’une déficience
@@ -1225,7 +1144,13 @@ d * les mesures de protection de l’enfant (art. 307 à 311 CCS);
 e
 l’article 419 CCS, à moins que la procédure n’ait été provoquée de mauvaise foi ou à la légère, ou que son déroulement n’ait été entravé d’une
 manière répréhensible au regard du droit.
+
+213.316
+
+24
+
 4
+
 Si la personne concernée vit dans l’aisance, les coûts des enquêtes particulières et des expertises peuvent être mis à sa charge, y compris dans les cas
 prévus à l’alinéa 3, lettres a à c. Le Conseil-exécutif fixe les montants limites
 concernant le revenu et la fortune par voie d’ordonnance. Il précise en outre les
@@ -1234,8 +1159,7 @@ documents que la personne concernée doit produire pour présenter sa situation 
 
 Si la personne concernée décède, les frais de procédure sont à la charge des
 héritiers et héritières. *
-Art. 64
-Dépens et indemnité de partie
+Art. 64 Dépens et indemnité de partie
 1
 Il n’est en principe alloué ni dépens, ni indemnité de partie.
 2
@@ -1253,18 +1177,11 @@ ou une avocate.
 
 11 Procédure devant le Tribunal de la protection de l’enfant et de
 l’adulte
-Art. 65
-Instance judiciaire de recours
+Art. 65 Instance judiciaire de recours
 1
 Le Tribunal de la protection de l’enfant et de l’adulte intégré à la Section civile
 de la Cour suprême est l’instance judiciaire de recours compétente.
-
-25
-
-213.316
-
-Art. 66
-Objet du recours
+Art. 66 Objet du recours
 1
 Le Tribunal de la protection de l’enfant et de l’adulte connaît des recours
 contre les décisions et les décisions sur recours
@@ -1274,25 +1191,28 @@ b
 des autorités de protection de l’enfant et de l’adulte,
 des médecins et des institutions.
 
-Art. 67
-Instruction
+Art. 67 Instruction
 1
 L’instruction de la procédure de recours est régie par l’article 450d CCS ainsi
 que par l’article 47, alinéa 2 applicable par analogie.
-Art. 68
-Publicité
+
+25
+
+213.316
+
+Art. 68 Publicité
 1
 Les procédures devant le Tribunal de la protection de l’enfant et de l’adulte ne
 sont pas publiques.
 2
 
-A la demande d’une personne participant à la procédure, le Tribunal de la protection de l’enfant et de l’adulte ordonne la publicité des débats, pour autant
+A la demande d’une personne participant à la procédure, le Tribunal de la
+protection de l’enfant et de l’adulte ordonne la publicité des débats, pour autant
 qu’aucun intérêt prépondérant ne s’y oppose.
 3
 
 Les délibérations ont lieu en l’absence des personnes participant à la procédure et à huis clos.
-Art. 69
-Motifs de recours et décisions sur recours
+Art. 69 Motifs de recours et décisions sur recours
 1
 Le pouvoir d’examen du Tribunal de la protection de l’enfant et de l’adulte est
 régi par l’article 450a CCS.
@@ -1302,26 +1222,17 @@ Le Tribunal de la protection de l’enfant et de l’adulte n’est pas lié par
 conclusions des parties. Lorsqu’il annule la décision ou la décision sur recours
 attaquée, il se prononce sur le fond ou renvoie exceptionnellement l’affaire à
 l’autorité de protection de l’enfant et de l’adulte pour nouvelle décision.
-Art. 70
-Répartition des frais
+Art. 70 Répartition des frais
 1
 La répartition des frais est régie en principe par les dispositions de la loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA)1).
+mai 1989 sur la procédure et la juridiction administratives (LPJA)15).
 2
 
 Dans le cas d’une procédure de recours onéreuse, le Tribunal de la protection
 de l’enfant et de l’adulte peut adjuger une indemnité de partie équitable et le
 remboursement des débours si la personne concernée défend elle-même ses
 droits ou se fait représenter par quelqu’un d’autre qu’un avocat ou une avocate.
-
-1)
-
-RSB 155.21
-
-213.316
 3
-
-26
 
 Il n’est pas perçu de frais de procédure dans les procédures concernant
 
@@ -1334,15 +1245,26 @@ c
 l’institution d’une curatelle de portée générale en raison d’une déficience
 mentale,
 d * les mesures de protection de l’enfant (art. 307 à 311 CCS).
+
+15)
+
+RSB 155.21
+
+213.316
+
+26
+
 4
-L’article 63, alinéas 4 et 5, réglant respectivement les coûts des enquêtes particulières et des expertises ainsi que la mise des frais de procédure à la charge
-des héritiers et héritières en cas de décès de la personne concernée, est applicable par analogie. *
+
+L’article 63, alinéas 4 et 5, réglant respectivement les coûts des enquêtes
+particulières et des expertises ainsi que la mise des frais de procédure à la
+charge des héritiers et héritières en cas de décès de la personne concernée,
+est applicable par analogie. *
 5
 
 Le Grand Conseil règle les frais de procédure par voie de décret.
 
-Art. 71
-Autres dispositions de procédure
+Art. 71 Autres dispositions de procédure
 1
 Les dispositions ci-après régissant la procédure devant l’autorité de protection
 de l’enfant et de l’adulte sont applicables par analogie à la procédure devant le
@@ -1364,25 +1286,25 @@ Art. 72
 1
 Sauf dispositions contraires de la présente loi, la procédure devant l’autorité
 de protection de l’enfant et de l’adulte et devant le Tribunal de la protection de
-l’enfant et de l’adulte est régie par la loi sur la procédure et la juridiction admi nistratives.
+l’enfant et de l’adulte est régie par la loi sur la procédure et la juridiction administratives.
 
 13 Responsabilité du canton
 Art. 73
 1
 Les prétentions élevées contre le canton en application de l’article 454 CCS
-font l’objet d’une action devant le tribunal régional, qui constate les faits d’of fice. Au surplus, la compétence à raison du lieu et la procédure est régie par le
+font l’objet d’une action devant le tribunal régional, qui constate les faits d’office. Au surplus, la compétence à raison du lieu et la procédure est régie par le
 CPC.
-
-27
-
-213.316
-
 2
 
 Si le dommage résulte d’un acte ou d’une omission illicites d’un collaborateur
 ou d’une collaboratrice du canton ou d’une personne externe à l’administration
 cantonale, le canton dispose d’une prétention récursoire contre la personne
 concernée. L’article 102 LPers s’applique par analogie.
+
+27
+
+213.316
+
 3
 
 Si le dommage résulte d’un acte ou d’une omission illicites d’une personne
@@ -1407,8 +1329,9 @@ sociales et de l’intégration et la Direction de l’intérieur et de la justi
 au directoire des autorités de protection de l’enfant et de l’adulte pour inventorier les besoins. *
 2
 
-L’octroi de contributions d’investissement et d’exploitation à des institutions et
-à des foyers au sens des législations sur les soins hospitaliers et sur l’aide sociale peut être subordonné à l’obligation d’admettre des personnes pour lesquelles un placement à des fins d’assistance a été ordonné.
+L’octroi de contributions d’investissement ou d’exploitation à des institutions
+et à des foyers au sens des législations sur les soins hospitaliers et sur les programmes d’action sociale peut être subordonné à l’obligation d’admettre des
+personnes pour lesquelles un placement à des fins d’assistance a été ordonné. *
 
 15 Dispositions d’exécution
 Art. 75
@@ -1421,8 +1344,7 @@ Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de 
 
 16 Dispositions transitoires et dispositions finales
 16.1 Dispositions transitoires
-Art. 76
-Engagement anticipé des présidents et présidentes
+Art. 76 Engagement anticipé des présidents et présidentes
 1
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques peut convenir avec les présidents et présidentes nommés par le
 Conseil-exécutif que leurs rapports de travail commenceront, entièrement ou
@@ -1436,9 +1358,7 @@ communales et des affaires ecclésiastiques.
 
 Ils sont administrativement subordonnés à l’Office cantonal des mineurs.
 
-Art. 77
-
-Premier engagement
+Art. 77 Premier engagement
 1. Membres des autorités de protection de l’enfant et de l’adulte
 1
 Lors du premier engagement, des personnes ne bénéficiant pas de la formation requise peuvent, en dérogation à l’article 8, alinéa 2, être nommées en
@@ -1450,8 +1370,7 @@ d’au moins cinq ans dans le domaine de la protection de l’enfant et de l’a
 En dérogation à l’article 20, alinéa 2, la Direction de la justice, des affaires
 communales et des affaires ecclésiastiques entend la Commission de recours
 en matière de privation de liberté à des fins d’assistance avant le premier engagement des membres des autorités.
-Art. 78
-2. Collaborateurs et collaboratrices des secrétariats des autorités
+Art. 78 2. Collaborateurs et collaboratrices des secrétariats des autorités
 1
 Le premier engagement des collaborateurs et collaboratrices des secrétariats
 des autorités de protection de l’enfant et de l’adulte ressortit à la Direction de la
@@ -1469,13 +1388,11 @@ dont l’engagement a été résilié du fait de la réorganisation.
 
 213.316
 
-Art. 79
-Coûts des mesures
+Art. 79 Coûts des mesures
 1
 Le financement des mesures ordonnées avant la date d’entrée en vigueur de
-la présente loi et subsistant après cette date est régi, pour la période allant jus qu’au changement de régime juridique, par l’ancien droit.
-Art. 80
-Consultation des dossiers établis sous le régime de l’ancien droit
+la présente loi et subsistant après cette date est régi, pour la période allant jusqu’au changement de régime juridique, par l’ancien droit.
+Art. 80 Consultation des dossiers établis sous le régime de l’ancien droit
 1
 L’autorité qui était compétente jusqu’à l’entrée en vigueur de la présente loi
 statue sur les demandes de consultation de dossiers établis sous le régime de
@@ -1485,17 +1402,14 @@ l’ancien droit.
 Le conseil communal ou une autre autorité désignée par celui-ci statue sur
 les demandes de consultation de dossiers établis par une autorité communale
 qui n’existe plus.
-Art. 81
-
-Délégation de compétences en matière d’autorisation de dépenses
+Art. 81 Délégation de compétences en matière d’autorisation de dépenses
 1
 Si la dotation initiale des autorités de protection de l’enfant et de l’adulte en
 locaux et en infrastructures techniques entraîne des coûts relevant de la compétence constitutionnelle en matière d’autorisation de dépenses du peuple ou
 du Grand Conseil, cette compétence est déléguée au Conseil-exécutif.
-Art. 82
-Compensation des transferts de charges
+Art. 82 Compensation des transferts de charges
 1
-La compensation des transferts de charges induits par la présente loi s’effectue conformément à l’article 29b de la loi du 27 novembre 2009 sur la péréqua tion financière et la compensation des charges (LPFC) 1).
+La compensation des transferts de charges induits par la présente loi s’effectue conformément à l’article 29b de la loi du 27 novembre 2009 sur la péréquation financière et la compensation des charges (LPFC)16).
 2
 
 Sont déterminants les transferts de charges prévus au budget de l’année de
@@ -1509,7 +1423,7 @@ peut, en qualité de dernière instance cantonale, dans un délai de trois ans s
 entre le budget et les comptes annuels de l’exercice durant lequel la présente
 loi est entrée en vigueur.
 
-1)
+16)
 
 RSB 631.1
 
@@ -1517,107 +1431,102 @@ RSB 631.1
 
 30
 
-Art. 83
-Evaluation
+Art. 83 Evaluation
 1
 La Direction de la justice, des affaires communales et des affaires ecclésiastiques procède à une première évaluation de la présente loi dans un délai de
 quatre ans à compter de son entrée en vigueur et propose, le cas échéant, les
 mesures nécessaires.
 
 16.2 Dispositions finales
-Art. 84
-Modification d’actes législatifs
+Art. 84 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 
 Loi du 9 septembre 1996 sur le droit de cité cantonal et le droit de cité
-communal (Loi sur le droit de cité, LDC)1):
+communal (Loi sur le droit de cité, LDC)17):
 2. Loi du 12 septembre 1985 sur l’établissement et le séjour des Suisses
-(LES)2):
-3. Loi du 5 mai 1980 sur les droits politiques (LDP) 3):
-4. Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi d’organisation, LOCA)4):
+(LES)18):
+3. Loi du 5 mai 1980 sur les droits politiques (LDP)19):
+4. Loi du 20 juin 1995 sur l’organisation du Conseil-exécutif et de l’administration (Loi d’organisation, LOCA)20):
 5. Loi du 28 novembre 2006 sur l’harmonisation des registres officiels
-(LReg)5):
-6. Loi du 16 septembre 2004 sur le personnel (LPers)6):
-7. Loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA)7):
-8. Loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)8):
-9. Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS) 9):
-10. Loi du 6 février 1980 sur l’aide au recouvrement et les avances de contributions d’entretien10):
+(LReg)21):
+6. Loi du 16 septembre 2004 sur le personnel (LPers)22):
+7. Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)23):
+8. Loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)24):
+9. Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)25):
+10. Loi du 6 février 1980 sur l’aide au recouvrement et les avances de contributions d’entretien26):
 11. Loi du 11 juin 2009 portant introduction du code de procédure civile, du
 code de procédure pénale et de la loi sur la procédure pénale applicable
-aux mineurs (LiCPM)11):
-1)
+aux mineurs (LiCPM)27):
+17)
 
 RSB 121.1
 RSB 122.11
-3)
+19)
 Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
-4)
+20)
 RSB 152.01
-5)
+21)
 RSB 152.05
-6)
+22)
 RSB 153.01
-7)
+23)
 RSB 155.21
-8)
+24)
 RSB 161.1
-9)
+25)
 RSB 211.1
-10)
+26)
 RSB 213.22
-11)
+27)
 RSB 271.1
-2)
+18)
 
 31
 
 213.316
 
-12. Loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM) 1):
+12. Loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM)28):
 13. Loi du 16 juin 2011 sur les mesures restreignant la liberté des mineurs
-dans le cadre de l’exécution des peines et mesures et de l’aide à la jeunesse (LMMin)2)
-14. Loi du 19 mars 1992 sur l’école obligatoire (LEO)3):
-15. Loi du 27 mars 2007 sur les écoles moyennes (LEM)4):
-16. Loi du 18 novembre 2004 sur l’octroi de subsides de formation (LSF) 5):
-17. Loi du 8 juin 1997 sur la police (LPol)6):
-18. Loi du 21 mai 2000 sur les impôts (LI)7):
-19. Loi du 2 décembre 1984 sur la santé publique (LSP)8):
-20. Loi du 11 juin 2001 sur l’aide sociale (LASoc) 9), y compris les modifications du 24 janvier 2011 et du 1er février 2011:
-Art. 85
-Abrogation d’un acte législatif
+dans le cadre de l’exécution des peines et mesures et de l’aide à la jeunesse (LMMin)29)
+14. Loi du 19 mars 1992 sur l’école obligatoire (LEO)30):
+15. Loi du 27 mars 2007 sur les écoles moyennes (LEM)31):
+16. Loi du 18 novembre 2004 sur l’octroi de subsides de formation (LSF)32):
+17. Loi du 8 juin 1997 sur la police (LPol)33):
+18. Loi du 21 mai 2000 sur les impôts (LI)34):
+19. Loi du 2 décembre 1984 sur la santé publique (LSP)35):
+20. Loi du 11 juin 2001 sur l’aide sociale (LASoc)36), y compris les modifications du 24 janvier 2011 et du 1er février 2011:
+Art. 85 Abrogation d’un acte législatif
 1
 La loi du 22 novembre 1989 sur la privation de liberté à des fins d’assistance
 et sur d’autres mesures de l’assistance personnelle (LPLA) (RSB 213.316) est
 abrogée.
-Art. 86
-Entrée en vigueur
+Art. 86 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
 Berne, le 1er février 2012
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
+28)
 
 RSB 341.1
 RSB 341.13
+30)
 RSB 432.210
+31)
 RSB 433.12
+32)
 RSB 438.31
+33)
 RSB 551.1
+34)
 RSB 661.11
+35)
 RSB 811.01
+36)
 RSB 860.1
+29)
 
 Au nom du Grand Conseil,
 le président: Giauque
@@ -1883,6 +1792,10 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+03.12.2020
+03.12.2020
+03.12.2020
+09.03.2021
 
 34
 Entrée en vigueur
@@ -1909,6 +1822,10 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Elément
 
@@ -1939,6 +1856,10 @@ Art. 26 al. 2
 Art. 39 al. 2
 Art. 73 al. 4
 Art. 74 al. 1
+Art. 41 al. 4
+Art. 41 al. 5
+Art. 43 al. 1
+Art. 74 al. 2
 
 introduit
 introduit
@@ -1963,6 +1884,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+modifié
 
 16-035
 16-035
@@ -1987,6 +1912,10 @@ modifié
 20-088
 20-088
 20-088
+21-066
+21-066
+21-066
+21-121
 
 35
 
@@ -2024,10 +1953,13 @@ Art. 25 al. 1, g
 Art. 26 al. 2
 Art. 27 al. 1
 Art. 39 al. 2
+Art. 41 al. 4
+Art. 41 al. 5
 Art. 42 al. 3
 Art. 42 al. 3, a
 Art. 42 al. 3, b
 Art. 42 al. 3, c
+Art. 43 al. 1
 Art. 43 al. 1
 Art. 43 al. 2
 Art. 43 al. 3
@@ -2035,9 +1967,6 @@ Art. 51 al. 2
 Art. 51 al. 2, a
 Art. 51 al. 2, b
 Art. 51 al. 2, c
-Art. 56 al. 1, b
-Art. 56 al. 1, e
-Art. 56 al. 1, f
 
 01.02.2012
 05.06.2012
@@ -2066,14 +1995,14 @@ Art. 56 al. 1, f
 02.09.2020
 25.11.2015
 02.09.2020
+03.12.2020
+03.12.2020
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
+03.12.2020
 25.11.2015
 25.11.2015
 25.11.2015
@@ -2109,14 +2038,14 @@ Entrée en vigueur
 01.11.2020
 01.06.2016
 01.11.2020
+01.01.2022
+01.01.2022
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+01.01.2022
 01.06.2016
 01.06.2016
 01.06.2016
@@ -2157,11 +2086,6 @@ modifié
 modifié
 modifié
 introduit
-introduit
-introduit
-modifié
-modifié
-modifié
 modifié
 introduit
 introduit
@@ -2169,6 +2093,11 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 
 12-47
 13-68
@@ -2197,14 +2126,14 @@ modifié
 20-088
 16-035
 20-088
+21-066
+21-066
 16-035
 16-035
 16-035
 16-035
 16-035
-16-035
-16-035
-16-035
+21-066
 16-035
 16-035
 16-035
@@ -2220,6 +2149,9 @@ Elément
 
 Décision
 
+Art. 56 al. 1, b
+Art. 56 al. 1, e
+Art. 56 al. 1, f
 Art. 56 al. 1, g
 Art. 56 al. 1, h
 Art. 56 al. 1, i
@@ -2243,6 +2175,7 @@ Art. 70 al. 3, d
 Art. 70 al. 4
 Art. 73 al. 4
 Art. 74 al. 1
+Art. 74 al. 2
 
 25.11.2015
 25.11.2015
@@ -2265,8 +2198,12 @@ Art. 74 al. 1
 25.11.2015
 25.11.2015
 25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
 02.09.2020
 02.09.2020
+09.03.2021
 
 Entrée en vigueur
 01.06.2016
@@ -2290,13 +2227,20 @@ Entrée en vigueur
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.11.2020
 01.11.2020
+01.01.2022
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2320,6 +2264,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 16-035
 16-035
@@ -2342,5 +2287,9 @@ modifié
 16-035
 16-035
 16-035
+16-035
+16-035
+16-035
 20-088
 20-088
+21-121
