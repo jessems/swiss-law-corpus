@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/195158/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 1
 
@@ -146,7 +146,7 @@ die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und m
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 3
 
@@ -239,7 +239,7 @@ nachteilige Folgen hätte,
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 5
 
@@ -320,7 +320,7 @@ gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 7
 
@@ -386,9 +386,11 @@ c. referendumsfähigen Kantonsratsbeschluss oder einem Entscheid
 der Stimmberechtigten.
 § 36.12 Die Ausgabenbewilligung erfolgt
 Ausgabena. bei neuen einmaligen Ausgaben für einen bestimmten Zweck über bewilligung
-3 Millionen Franken und für neue wiederkehrende Ausgaben über
-300 000 Franken durch Verpflichtungskredit des Kantonsrates,
+4 Millionen Franken und für neue wiederkehrende Ausgaben über
+400 000 Franken durch Verpflichtungskredit des Kantonsrates,
 b. in den übrigen Bereichen durch Beschluss des Regierungsrates.
+28
+
 § 37.12 1 Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, Neue und
 des Zeitpunktes ihrer Vornahme oder anderer wesentlicher Umstände gebundene
 Ausgaben
@@ -398,8 +400,8 @@ a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwinge
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen
 Bausubstanz nötig ist,
 c.15 sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
-d.25 sie die Planungs- und Projektierungskosten zur Vorbereitung eines
-Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 3 Millionen Franken betrifft.
+d.28 sie die Planungs- und Projektierungskosten zur Vorbereitung eines
+Vorhabens sowie bei Hochbauvorhaben Kosten für die vorgezogene Ausführungsplanung bis 4 Millionen Franken betrifft.
 § 38.12 1 Der Verpflichtungskredit ist die Ermächtigung, für ein Verpflichtungsbestimmtes Vorhaben und bis zu einer bestimmten Summe finanzielle kredit
 a. Zweck
 Verpflichtungen einzugehen.
@@ -409,7 +411,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 9
 
@@ -505,7 +507,7 @@ veräussert werden können. Das Verwaltungsvermögen umfasst jene
 Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
 dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 11
 
@@ -585,7 +587,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 13
 
@@ -666,7 +668,7 @@ entfernt.
 (OS 64, 111)
 Bis zur Verselbstständigung der Versicherungskasse für das Staatspersonal (BVK) ist die für die Finanzen zuständige Direktion verantwortlich für die Verwaltung der BVK-Grundstücke des Finanzvermögens.
 
-1. 1. 21 - 111
+1. 1. 22 - 115
 
 15
 
@@ -734,6 +736,8 @@ seit 1. März 2018.
 2019-02-15). In Kraft seit 1. Januar 2021.
 27 Aufgehoben durch Lotteriefondsgesetz vom 2. November 2020 (OS 75, 663;
 ABl 2019-02-15). In Kraft seit 1. Januar 2021.
-1. 1. 21 - 111
+28 Fassung gemäss G vom 17. August 2020 (OS 76, 373; ABl 2019-05-03). In Kraft
+seit 1. Januar 2022.
+1. 1. 22 - 115
 
 17
