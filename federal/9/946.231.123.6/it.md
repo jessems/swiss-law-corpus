@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Ordinanza del 14 marzo 2014 che istituisce provvedimenti nei confronti della Repubblica Centrafricana"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2014-150-20200825-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-150-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti<br>della Repubblica Centrafricana
 
-del 14 marzo 2014 (Stato 25 agosto 2020)
+del 14 marzo 2014 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -104,7 +104,7 @@ Ai sensi della presente ordinanza si intende per:
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^11].
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -122,9 +122,9 @@ Ai sensi della presente ordinanza si intende per:
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
-# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^11]
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^12]
 
-###### Art. 8[^12] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 8[^13] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
@@ -140,9 +140,9 @@ Allegato
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite*[^13]*.
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^14].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite*[^14]*.
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^15].
 
 [^1]: RS 946.231
 [^2]: I testi delle risoluzioni del Consiglio di sicurezza dell’ONU possono essere consultati sul sito www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions concernant la République centrafricaine > Résolutions.
@@ -154,7 +154,8 @@ Allegato
 [^8]: RS 514.51
 [^9]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I 8 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^12]: Nuovo testo giusta il n. I 8 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^13]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions List Materials.
-[^14]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^13]: Nuovo testo giusta il n. I 8 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^14]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions List Materials.
+[^15]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
