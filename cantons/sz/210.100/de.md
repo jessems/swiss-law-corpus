@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206675/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/230377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -192,7 +192,7 @@ Die Urkundsperson ist von der Ausübung ihres Amtes ausgeschlossen, wenn an der 
 
 - a) die Urkundsperson selber;
 - b) eine Person, als deren Vertreter die Urkundsperson im Rahmen der Beurkundung handelt;
-- c) eine Person, mit der die Urkundsperson verheiratet ist oder war, in eingetragener Partnerschaft lebt oder gelebt hat, verlobt ist oder in faktischer Lebensgemeinschaft lebt;
+- d) eine Person, mit der die Urkundsperson verheiratet ist oder war, in eingetragener Partnerschaft lebt oder gelebt hat, verlobt ist oder in faktischer Lebensgemeinschaft lebt;
 - d) eine Person, welche mit der Urkundsperson in gerader Linie oder bis zum 3. Grad der Seitenlinie durch Abstammung oder Adoption verwandt oder verschwägert ist, die Stiefeltern und -kinder sowie die Pflegeeltern und -kinder der Urkundsperson;
 - e) der Arbeitgeber der Urkundsperson gemäss § 10 Bst. b dieses Gesetzes;
 - f) eine juristische Person, deren leitendem Organ eine der in diesem Absatz genannten Personen angehört;
@@ -267,17 +267,13 @@ Der Regierungsrat ordnet die Stiftungsaufsicht.
 
 ###### § 22a[^34]
 
-###### § 22b[^35] II. Inkassohilfe
-
-<sup>1</sup> Die Fürsorgebehörde am Wohnsitz der berechtigten Person leistet auf Gesuch hin der berechtigten Person bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich Inkassohilfe (Art. 131 ZGB).
-
-<sup>2</sup> Die Gemeinden können diese Aufgabe gemeinsam durchführen oder geeigneten privaten Stellen übertragen.
+###### § 22b[^35]
 
 ###### § 23[^36] III. Ehe- und Familienberatungsstellen
 
 Die Ehe- und Familienberatung wird den besonderen Spezialdiensten gemäss § 13 des Gesetzes über die Sozialhilfe übertragen.
 
-### b) Kindes- und Erwachsenenschutz 37
+### b) Kindes- und Erwachsenenschutz[^37]
 
 ###### § 24[^38] I. Organisation – 1. Ämter
 
@@ -287,7 +283,7 @@ Die Ehe- und Familienberatung wird den besonderen Spezialdiensten gemäss § 13 
 
 ###### § 25[^39] 2. Anstellung
 
-Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter der Behördensekretariate und der Amtsbeistandschaften werden nach Massgabe der Personal- und Besoldungsverordnung40 angestellt.
+Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter der Behördensekretariate und der Amtsbeistandschaften werden nach Massgabe der Personal- und Besoldungsverordnung[^40] angestellt.
 
 ###### § 26[^41] 3. Zuständigkeit
 
@@ -295,7 +291,8 @@ Die Mitglieder der Kindes- und Erwachsenenschutzbehörden sowie die Mitarbeiter 
 
 <sup>2</sup> Sie ist sachlich zuständig, wo ihr das Zivilgesetzbuch oder ein anderes Gesetz eine Aufgabe zuweist. Insbesondere ist dies:
 
-- a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern (Art. 273 – 275a ZGB) sowie die Anordnung von Massnahmen zum Schutze des Kindes und des Kindesvermögens (Art. 307 – 325 ZGB);
+- a) die Regelung des persönlichen Verkehrs zwischen Eltern und Kindern (Art. 273
+  - – 275a ZGB) sowie die Anordnung von Massnahmen zum Schutze des Kindes und des Kindesvermögens (Art. 307 – 325 ZGB);
 - b) die Förderung der eigenen Vorsorge (Art. 360 – 373 ZGB);
 - c) die Abklärung und Anordnung von Massnahmen von Gesetzes wegen für urteilsunfähige Personen (Art. 374 – 387 ZGB);
 - d) die Errichtung und Aufhebung von Beistandschaften (Art. 390 – 399 ZGB);
@@ -688,7 +685,7 @@ Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, di
 
 Üblicher Zinstag ist der 11. November (St. Martinstag).
 
-###### §§ 74 – 76[^73]
+###### §§ 74–76[^73]
 
 ###### § 77[^74] II. Versicherung
 
@@ -914,7 +911,7 @@ Der Bezirksrat übt die Dienstaufsicht über die Notare aus.
 
 ###### § 94[^106] VII. Eidgenössisches Grundbuch
 
-Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91 – 93 enthaltenen Übergangsbestimmungen ausser Kraft.
+Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
 
 ###### § 95[^107] VIII. Güterrechtsregister
 
@@ -964,7 +961,7 @@ Mit Inkrafttreten der vollständigen Änderung vom 14. September 2011 wird § 36
 
 Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete Urkunde oder vorgenommene Beglaubigung ist gültig, wenn sie die Voraussetzungen des bisherigen oder des neuen Rechts erfüllt.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23. November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9f), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Gemeinden und Bezirke, GS 25-25d), vom 18. September 2019 (KRB betr. Organisation des Grundbuch- sowie des Betreibungs- und Konkursinspektorats, GS 25-61a) und vom 27. Mai 2020 (PolG, GS 26-14b).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14), vom 23. November 2011 (GS 23-18a), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80i), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 25. Oktober 2017 (KRB Nachführung der Justizgesetzgebung und Optimierung der Organisation der Strafverfolgungsbehörden, GS 25-9f), vom 14. März 2018 (KRB betr. die Zusammenarbeit der Gemeinden und Bezirke, GS 25-25d), vom 18. September 2019 (KRB betr. Organisation des Grundbuch- sowie des Betreibungs- und Konkursinspektorats, GS 25-61a), vom 27. Mai 2020 (PolG, GS 26-14b) und vom 23. Juni 2021 (Gesetz über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen, GS 26-50a).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
 [^3]: Fassung vom 18. November 2009.
 [^4]: Fassung vom 18. November 2009; Abs. 1 Bst. b in der Fassung vom, Bst. c, Ziff. 2 und 3 neu eingefügt (bisherige Ziff. 2 bis 8 werden zu Ziff. 4 bis 10) am, Abs. 2 in der Fassung vom 14. September 2011; Abs. 1 Bst. d Ziff. 2, 6 und 7 in der Fassung vom sowie Ziff. 9 und 10 neu eingefügt am 23. November 2011; Abs. 1 Bst. a in der Fassung vom 27. Mai 2020.
@@ -998,7 +995,7 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^32]: Überschrift in der Fassung vom 14. September 2011.
 [^33]: Fassung vom 27. Oktober 1999.
 [^34]: Aufgehoben am 14. September 2011.
-[^35]: Neu eingefügt am 27. Oktober 1999.
+[^35]: Aufgehoben am 23. Juni 2021.
 [^36]: Fassung vom 14. Mai 1987 und Überschrift Fassung vom 27. Oktober 1999.
 [^37]: Überschrift in der Fassung vom 14. September 2011.
 [^38]: Fassung vom 14. September 2011.
@@ -1074,4 +1071,4 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^108]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
 [^109]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Überschrift, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
 [^110]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^111]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83), vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836), vom 18. September 2019 am 1. Juni 2020 (Abl 2020 1252) und vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2835) in Kraft getreten.
+[^111]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236), vom 14. November 2011 (mit Ausnahme von § 36a Abs. 3) am 1. Januar 2013 (Abl 2012 2962), vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 25. Oktober 2017 am 1. Februar 2018 (Abl 2018 83), vom 14. März 2018 am 1. Januar 2019 (Abl 2018 2836), vom 18. September 2019 am 1. Juni 2020 (Abl 2020 1252), vom 27. Mai 2020 am 1. Januar 2021 (Abl 2020 2835) und vom 23. Juni 2021 am 1. Januar 2022 (Abl 2021 2579) in Kraft getreten.
