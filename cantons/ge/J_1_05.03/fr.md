@@ -1,55 +1,50 @@
 ---
 jurisdiction: "GE"
 number: "J 1 05.03"
-title: "Arrêté relatif au salaire minimum légal pour 2020 et 2021"
+title: "Arrêté relatif au salaire minimum cantonal pour l’année 2022"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/201569/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213043/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33024"
 format: "pdf"
 ---
 
-rsGE J 1 05.03: Arrêté relatif au salaire minimum légal pour 2020 et 2021 (ArSML)
+rsGE J 1 05.03: Arrêté relatif au salaire minimum cantonal pour l’année 2022 (ArSMC-2022)
 
-Texte en vigueur
-Nouvel arrêté
+Source SILGENEVE PUBLIC
+
+Refonte
 
 Arrêté relatif au salaire minimum
-légal pour 2020 et 2021
-(ArSML)
+cantonal pour l’année 2022
+(ArSMC-2022)
 
 J 1 05.03
 
-du 28 octobre 2020
-(Entrée en vigueur : 1er novembre 2020)
+du 3 novembre 2021
+(Entrée en vigueur : 1er janvier 2022)
 
 Le CONSEIL D’ÉTAT,
-vu la votation du 27 septembre 2020;
-vu l'acceptation de l'initiative 173 « 23 francs, c’est un minimum »;
 vu l'article 39K de la loi sur l'inspection et les relations du travail, du 12 mars 2004;
 vu les règles d'indexation et de dérogation stipulées dans ledit article;
-vu les propositions respectives des partenaires sociaux lors de la séance extraordinaire du Conseil de
-surveillance du marché de l'emploi (CSME), du 12 octobre 2020,
+vu l’article 56F, alinéa 4, du règlement d’application de la loi sur l’inspection et les relations du travail, du 23
+février 2005;
+vu les propositions du Conseil de surveillance du marché de l'emploi (CSME), du 19 octobre 2021,
 arrête :
 Art. 1
-Salaire minimum légal
-1 Le salaire minimum brut visé à l'article 39K de la loi sur l'inspection et les relations du travail, du 12 mars 2004,
-est de 23 francs au 1er novembre 2020 et de 23,14 francs par heure au 1er janvier 2021, sous réserve des
-alinéas 2 et 3.
-2 Dans le secteur de l'agriculture, le salaire minimum brut est de 16,90 francs au 1er novembre 2020 et de
-17 francs par heure au 1er janvier 2021.
-3 Dans le secteur de la floriculture, le salaire minimum brut est de 15,50 francs au 1er novembre 2020 et de
-15,60 francs par heure au 1er janvier 2021.
+Salaire minimum cantonal
+1 Le salaire minimum brut est de 23,27 francs par heure, sous réserve de l’alinéa 2.
+2 Il est de 17,10 francs par heure dans les secteurs de l'agriculture et de la floriculture.
 Art. 2
 Entrée en vigueur
-Le présent arrêté entre en vigueur le 1er novembre 2020.
+Le présent arrêté entre en vigueur le 1er janvier 2022.
 
 RSG
 
 Intitulé
 
 J 1 05.03 ACE relatif au salaire minimum
-légal pour 2020 et 2021
+cantonal pour l’année 2022
 Modification : néant
 
 Date
@@ -58,8 +53,8 @@ d'adoption
 Entrée en
 vigueur
 
-28.10.2020
+03.11.2021
 
-01.11.2020
+01.01.2022
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
