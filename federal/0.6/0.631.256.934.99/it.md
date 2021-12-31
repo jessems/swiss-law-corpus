@@ -4,24 +4,26 @@ sr: "0.631.256.934.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/54/207_207_204"
 title: "Convenzione del 31 gennaio 1938 tra la Svizzera e la Francia sui rapporti di vicinato e la vigilanza delle foreste limitrofe (con Protocollo di firma e Scambio di note)"
 lang: "it"
-version: "1963-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/19631017/it/xml/fedlex-data-admin-ch-eli-cc-54-207_207_204-19631017-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/207_207_204/20220101/it/xml/fedlex-data-admin-ch-eli-cc-54-207_207_204-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
-(Stato 5 novembre 1999) (Stato 5 novembre 1999)0.631.256.934.99Nicht löschen bitte "[^1] " !!
-
 0.631.256.934.99
 
-Traduzione*[^2]*
+CS **12** 655; FF **1938** 1 164 ediz. ted. 162 ediz. franc.
+
+*Traduzione*
 
 Convenzione<br>tra la Svizzera e la Francia<br>sui rapporti di vicinato e la vigilanza delle foreste limitrofe
 
-Conchiusa il 31 gennaio 1938<br>Approvata dall’Assemblea federale il 1° aprile 1938[^3]<br>Istrumenti di ratificazione scambiati il 1° maggio 1938<br>Entrata in vigore il 1° giugno 1938
+Conchiusa il 31 gennaio 1938<br>Approvata dall’Assemblea federale il 1° aprile 1938[^1]<br>Istrumenti di ratificazione scambiati il 1° maggio 1938<br>Entrata in vigore il 1° giugno 1938
+
+(Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero<br>e<br>il Presidente della Repubblica Francese,
 
-desiderando apportare alle disposizioni della Convenzione del 23 febbraio 1882[^4] le modificazioni riconosciute opportune per meglio assicurare e regolare tra la Svizzera e la Francia i rapporti di vicinato e la vigilanza delle foreste limitrofe, senza ledere tuttavia il regime speciale delle zone franche dell’Alta Savoia e del Paese di Gex, hanno risolto di concludere una nuova Convenzione e hanno designato come loro plenipotenziari:
+desiderando apportare alle disposizioni della Convenzione del 23 febbraio 1882[^2] le modificazioni riconosciute opportune per meglio assicurare e regolare tra la Svizzera e la Francia i rapporti di vicinato e la vigilanza delle foreste limitrofe, senza ledere tuttavia il regime speciale delle zone franche dell’Alta Savoia e del Paese di Gex, hanno risolto di concludere una nuova Convenzione e hanno designato come loro plenipotenziari:
 
 (Seguono i nomi dei plenipotenziari)
 
@@ -35,25 +37,25 @@ L’elenco dei Comuni svizzeri e francesi posti al beneficio delle disposizioni 
 
 Per traffico di frontiera, ai sensi della presente Convenzione, si intendono le importazioni provenienti da e le esportazioni destinate a queste zone, traffico che deve effettuarsi, per ciascuna zona, con la regione limitrofa dell’altra zona.
 
-Le disposizioni che seguono non sono tuttavia applicabili alla zona di frontiera dell’Ain e alla zona di frontiera dell’Alta Savoia, dal Rodano fino alla Dent du Velan detta Dent du Lan, a Sud di Saint‑Gingolph, per le quali interverrà un accordo speciale.[^5]
+Le disposizioni che seguono non sono tuttavia applicabili alla zona di frontiera dell’Ain e alla zona di frontiera dell’Alta Savoia, dal Rodano fino alla Dent du Velan detta Dent du Lan, a Sud di Saint‑Gingolph, per le quali interverrà un accordo speciale.[^3]
 
-###### Art. 2[^6] Traffico d’esercizio agricolo
+###### Art. 2[^4] Traffico d’esercizio agricolo
 
-Per facilitare l’esercizio delle proprietà fondiarie situate in una delle zone di frontiera e coltivate da proprietari, usufruttuari o affittuari che abitano l’altra zona, sono esenti da qualsiasi dazio, tassa o altro onere[^7] imposto all’importazione o all’esportazione:
+Per facilitare l’esercizio delle proprietà fondiarie situate in una delle zone di frontiera e coltivate da proprietari, usufruttuari o affittuari che abitano l’altra zona, sono esenti da qualsiasi dazio, tassa o altro onere[^5] imposto all’importazione o all’esportazione:
 
 - 1. i concimi di qualsiasi genere, le materie per il trattamento delle piante, i semi e le sementi, le piante (escluse quelle fruttifere od ornamentali, ma comprese quelle resinose), i pali pel sostegno delle piante, destinati alla coltivazione di detti fondi;
 - 2. gli animali, le macchine agricole, le trattrici, i veicoli, gli attrezzi ed altri oggetti importati per coltivare questi fondi, con riserva della loro riesportazione; i carburanti e i lubrificanti, nella quantità giornaliera strettamente necessaria per l’uso di detto materiale;
 - 3. i prodotti greggi provenienti da questi fondi, ad eccezione dei prodotti della vigna, importati dal coltivatore o per conto di lui e che non hanno subìto altre manipolazioni che quelle richieste dalla raccolta o dal trasporto; i prodotti che sono stati riposti sotto tetto o che hanno subìto una lavorazione qualsiasi non possono essere importati in franchigia;
 - 4. i prodotti dell’economia agricola, compresi quelli dell’arboricoltura, della viticoltura e dell’allevamento del bestiame, provenienti dalla parte situata oltre la frontiera di un fondo tagliato dal confine, che sono introdotti negli edifici d’abitazione o d’esercizio agricolo situato nell’altra zona;
-- 5. gli animali condotti d’una zona di frontiera all’altra allo scopo di foraggiarli, di accoppiarli, di castrarli o di farli curare, con riserva di riesportazione immediata e a condizione che le circostanze locali[^8] esigano l’applicazione di tali facilitazioni. Al momento della riesportazione nella loro zona di provenienza di animali condotti nell’altra zona per esservi ferrati, non si dovrà pagar alcun dazio o tassa per i ferri. Per quanto concerne il bestiame condotto da una zona di frontiera all’altra per il pascolo e ricondotto lo stesso giorno nella sua zona di provenienza, sono applicabili le disposizioni dell’Accordo del 23 ottobre 1912[^9] sulla pastura ed i pascoli situati nelle due zone di frontiera;
+- 5. gli animali condotti d’una zona di frontiera all’altra allo scopo di foraggiarli, di accoppiarli, di castrarli o di farli curare, con riserva di riesportazione immediata e a condizione che le circostanze locali[^6] esigano l’applicazione di tali facilitazioni. Al momento della riesportazione nella loro zona di provenienza di animali condotti nell’altra zona per esservi ferrati, non si dovrà pagar alcun dazio o tassa per i ferri. Per quanto concerne il bestiame condotto da una zona di frontiera all’altra per il pascolo e ricondotto lo stesso giorno nella sua zona di provenienza, sono applicabili le disposizioni dell’Accordo del 23 ottobre 1912[^7] sulla pastura ed i pascoli situati nelle due zone di frontiera;
 - 6. i latticini provenienti dal bestiame originario dall’una delle due zone di frontiera che passano l’inverno o l’estate nell’altra zona e importati dal pastore o dal proprietario del bestiame. L’esenzione da dazio è limitata ai seguenti quantitativi giornalieri:
 
-|  | Formaggio: | per ogni vacca | kg 0,3 |
-|---|---|---|---|
-|  |  | per ogni capra | kg 0,06 |
-|  |  | per ogni pecora | kg 0,03 |
-|  | Burro: | per ogni vacca | kg 0,2 |
-|  |  | per ogni capra | kg 0,04 |
+| Formaggio: | per ogni vacca | kg 0,3 |
+|---|---|---|
+|  | per ogni capra | kg 0,06 |
+|  | per ogni pecora | kg 0,03 |
+| Burro: | per ogni vacca | kg 0,2 |
+|  | per ogni capra | kg 0,04 |
 
 - Questi quantitativi possono essere importati anche dopo il ritorno del bestiame, ma al più tardi entro 4 settimane dalla discesa dall’alpe.
 
@@ -61,7 +63,7 @@ Le facilitazioni previste al presente articolo sono pure accordate ai Comuni del
 
 ###### Art. 3 Sfruttamento delle foreste
 
-<sup>1.</sup> Per facilitare lo sfruttamento delle foreste situate nelle zone di frontiera, sono reciprocamente esenti da dazi, tasse ed altri oneri[^10] imposti al momento dell’importazione o dell’esportazione, tutti i prodotti greggi provenienti da queste foreste (legname greggio[^11], cortecce, rami, ramoscelli, frascame, strame, muschio fresco, bacche e fiori di bosco, funghi freschi, carbone di legna, cenere di legna), come pure i materiali estratti dalle cave di pietra, di ghiaia o di sabbia che fanno parte d’uno sfruttamento forestale dell’una delle zone di frontiera e destinati esclusivamente alla manutenzione di strade dell’altra zona.
+<sup>1.</sup> Per facilitare lo sfruttamento delle foreste situate nelle zone di frontiera, sono reciprocamente esenti da dazi, tasse ed altri oneri[^8] imposti al momento dell’importazione o dell’esportazione, tutti i prodotti greggi provenienti da queste foreste (legname greggio[^9], cortecce, rami, ramoscelli, frascame, strame, muschio fresco, bacche e fiori di bosco, funghi freschi, carbone di legna, cenere di legna), come pure i materiali estratti dalle cave di pietra, di ghiaia o di sabbia che fanno parte d’uno sfruttamento forestale dell’una delle zone di frontiera e destinati esclusivamente alla manutenzione di strade dell’altra zona.
 
 Il legname greggio proveniente dalle proprietà agricole (giardini, siepi, frutteti, ecc.) delle zone di frontiera segue lo stesso regime.
 
@@ -77,7 +79,7 @@ Quando il luogo d’origine è separato dal punto di penetrazione nell’altro t
 
 <sup>4.</sup> I proprietari francesi nella Svizzera e quelli svizzeri nella Francia godranno, per quanto concerne lo sfruttamento delle loro foreste, le stesse facilitazioni dei nazionali che abitano la medesima località, a condizione che si sottopongano alla legislazione e ai regolamenti applicabili agli abitanti del paese.
 
-5.[^12] Gli animali, il materiale, gli attrezzi, le macchine, le trattrici ed i veicoli importati per lo sfruttamento delle foreste delle due zone di frontiera sono esenti da qualsiasi dazio, tassa od altro onere[^13], su riserva della loro riesportazione. L’esenzione è pure concessa ai carburanti e lubrificanti per la quantità giornaliera strettamente necessaria al funzionamento delle macchine, delle trattrici e dei veicoli.
+5.[^10] Gli animali, il materiale, gli attrezzi, le macchine, le trattrici ed i veicoli importati per lo sfruttamento delle foreste delle due zone di frontiera sono esenti da qualsiasi dazio, tassa od altro onere[^11], su riserva della loro riesportazione. L’esenzione è pure concessa ai carburanti e lubrificanti per la quantità giornaliera strettamente necessaria al funzionamento delle macchine, delle trattrici e dei veicoli.
 
 <sup>6.</sup> Quando una foresta appartenente allo Stato, ad un comune, ad un’istituzione pubblica o ad un privato francese è situata nella zona di frontiera svizzera, o viceversa, i proprietari potranno designare dei guardaboschi incaricati della sua vigilanza.
 
@@ -89,7 +91,7 @@ Le spese inerenti alla loro nomina ed all’esercizio delle loro funzioni sarann
 
 <sup>7.</sup> Per meglio assicurare la repressione di eventuali contravvenzioni che potessero essere consumate nelle foreste delle zone di frontiera, ciascuna delle alte Parti contraenti si impegna a perseguire le persone che se ne rendessero colpevoli sul territorio dell’altra Parte, nello stesso modo ed in applicazione delle stesse leggi che entrerebbero in considerazione se dette persone avessero commesso i delitti nelle foreste situate nel loro territorio.
 
-Il procedimento avrà luogo a condizione che non sia già stata pronunciata una sentenza nel Paese in cui è stata commessa l’infrazione, e dopo trasmissione ufficiale e diretta del processo verbale da parte dell’autorità competente di questo Paese a quella dell’altro.[^14]
+Il procedimento avrà luogo a condizione che non sia già stata pronunciata una sentenza nel Paese in cui è stata commessa l’infrazione, e dopo trasmissione ufficiale e diretta del processo verbale da parte dell’autorità competente di questo Paese a quella dell’altro.[^12]
 
 L’ammontare delle multe e delle spese resterà allo Stato in cui è stata pronunciata la condanna; le indennità saranno versate alle casse dello Stato in cui è stata commessa l’infrazione.
 
@@ -97,29 +99,29 @@ I processi verbali regolarmente stesi dalle guardie giurate in ciascuno dei due 
 
 <sup>8.</sup> Il personale forestale che accerta un delitto o una contravvenzione nella circoscrizione della zona di frontiera affidata alla sua sorveglianza potrà, quando gli oggetti sottratti siano stati trasportati oltre frontiera, chiedere l’assistenza delle autorità competenti dello Stato vicino, per non perdere di vista questi oggetti e far procedere al sequestro.
 
-Le autorità competenti, incaricate dalla polizia locale, sono tenute ad assistere questo personale nelle loro ricerche, senza che sia per ciò necessario chiedere il permesso ad un funzionario superiore.[^15]
+Le autorità competenti, incaricate dalla polizia locale, sono tenute ad assistere questo personale nelle loro ricerche, senza che sia per ciò necessario chiedere il permesso ad un funzionario superiore.[^13]
 
 Le perquisizioni nelle case, negli edifici, corti adiacenti e recinti potranno aver luogo solo in conformità delle leggi del Paese in cui sono effettuate le perquisizioni.
 
 Le amministrazioni competenti di ciascuno dei due Stati si comunicheranno l’elenco dei nomi del personale forestale incaricato della sorveglianza delle foreste delle zone di frontiera.
 
-<sup>9.</sup> Il legname greggio proveniente dalle foreste dell’una delle zone di frontiera e introdotto nell’altra zona per esservi segato, è ammesso in franchigia di qualsiasi dazio, tassa o altro onere[^16]; lo stesso dicasi di questo legname segato e reimportato nella zona di provenienza dalla o per conto della persona che l’ha introdotto nella zona in cui è stato segato.
+<sup>9.</sup> Il legname greggio proveniente dalle foreste dell’una delle zone di frontiera e introdotto nell’altra zona per esservi segato, è ammesso in franchigia di qualsiasi dazio, tassa o altro onere[^14]; lo stesso dicasi di questo legname segato e reimportato nella zona di provenienza dalla o per conto della persona che l’ha introdotto nella zona in cui è stato segato.
 
-10.[^17] Il legname originario di uno degli Stati contraenti e segato nelle segherie situate nella zona di frontiera potrà essere importato nell’altro Stato verso pagamento di un dazio eguale alla metà del dazio più ridotto, secondo la specie, fino a concorrenza di 12 500 tonnellate annue.
+10.[^15] Il legname originario di uno degli Stati contraenti e segato nelle segherie situate nella zona di frontiera potrà essere importato nell’altro Stato verso pagamento di un dazio eguale alla metà del dazio più ridotto, secondo la specie, fino a concorrenza di 12 500 tonnellate annue.
 
 Il legname segato nella foresta da segantini, godrà delle stese facilitazioni, nei limiti del contingente qui sopra specificato.
 
 Perchè il legname segato possa essere messo al beneficio del dazio ridotto della metà, questo non dovrà aver lasciato la zona di frontiera dove sarà stato segato, tra il momento della segatura e quello dell’importazione, salvo che nel caso previsto al N. 2, capoverso terzo, del presente articolo.
 
-###### Art. 4[^18] Traffico di mercato
+###### Art. 4[^16] Traffico di mercato
 
-<sup>1.</sup> La verdura e gli ortaggi freschi, comprese le patate e i meloni (voci 0701.10, 0701.22/30, 0701.42, 0701.50/90 e 0809.10 della tariffa d’uso svizzera[^19]), originari della zona di frontiera francese ed importati dai produttori tanto direttamente, quanto pel tramite dei membri della loro famiglia o dei loro dipendenti, potranno essere consegnati o venduti sul mercato tutti i giorni feriali agli abitanti della zona di frontiera svizzera per il loro proprio consumo.[^20]
+<sup>1.</sup> La verdura e gli ortaggi freschi, comprese le patate e i meloni (voci 0701.10, 0701.22/30, 0701.42, 0701.50/90 e 0809.10 della tariffa d’uso svizzera[^17]), originari della zona di frontiera francese ed importati dai produttori tanto direttamente, quanto pel tramite dei membri della loro famiglia o dei loro dipendenti, potranno essere consegnati o venduti sul mercato tutti i giorni feriali agli abitanti della zona di frontiera svizzera per il loro proprio consumo.[^18]
 
 La consegna a domicilio, nei giorni di mercato, agli abitanti della località in cui si tiene il mercato, è considerata come vendita sul mercato.
 
 Queste facilitazioni sono riservate alle importazioni fatte attraverso gli uffici doganali dei Cantoni di Basilea Città, Basilea Campagna e Soletta.
 
-<sup>2.</sup> Nei limiti annui fissati qui sotto, i prodotti di cui al N. 1 del presente articolo saranno esenti da dazio, tassa o altro onere[^21] imposto al momento dell’importazione o dell’esportazione; essi saranno pure esenti da qualsiasi formalità relativa all’applicazione del regime dei contingenti:
+<sup>2.</sup> Nei limiti annui fissati qui sotto, i prodotti di cui al N. 1 del presente articolo saranno esenti da dazio, tassa o altro onere[^19] imposto al momento dell’importazione o dell’esportazione; essi saranno pure esenti da qualsiasi formalità relativa all’applicazione del regime dei contingenti:
 
 Verdura e frutti dell’orto: 40 000 quintali peso lordo
 
@@ -142,57 +144,56 @@ I quantitativi ammessi in franchigia che non saranno stati venduti alla fine del
 
 <sup>4.</sup> La vendita sui mercati e la consegna a domicilio dei prodotti sopra citati sono disciplinate dalle prescrizioni della legislazione cantonale sul lavoro e sul commercio.
 
-Le disposizioni dell’art. 1 del Trattato di domicilio del 23 febbraio 1882[^22] saranno applicabili, per la vendita dei loro prodotti, alle persone che sono al beneficio delle facilitazioni previste dal presente articolo.[^23]
+Le disposizioni dell’art. 1 del Trattato di domicilio del 23 febbraio 1882[^20] saranno applicabili, per la vendita dei loro prodotti, alle persone che sono al beneficio delle facilitazioni previste dal presente articolo.[^21]
 
-###### Art. 5[^24] Facilitazioni doganali all’importazione in Francia
+###### Art. 5[^22] Facilitazioni doganali all’importazione in Francia
 
-<sup>1.</sup> Gli abitanti della zona francese di frontiera che si recano nella zona svizzera di frontiera corrispondente potranno, al loro ritorno in Francia, importare, in franchigia di dazio, tasse o altri oneri[^25], il pane destinato al loro consumo personale, in una quantità giornaliera non superiore a 500 grammi.
+<sup>1.</sup> Gli abitanti della zona francese di frontiera che si recano nella zona svizzera di frontiera corrispondente potranno, al loro ritorno in Francia, importare, in franchigia di dazio, tasse o altri oneri[^23], il pane destinato al loro consumo personale, in una quantità giornaliera non superiore a 500 grammi.
 
 <sup>2.</sup> Gli abitanti della zona francese di frontiera che lavorano di solito nella zona svizzera di frontiera corrispondente, come pure i produttori della zona francese di frontiera di cui all’art. 4 della presente Convenzione, possono ottenere, su domanda, una carta di franchigia doganale.
 
 A presentazione di questo documento, ed esclusivamente per il consumo della loro famiglia, essi potranno, al momento del ritorno in Francia, importare in franchigia, provenienti dalla zona svizzera di frontiera, i prodotti qui sotto elencati, nel limite dei quantitativi indicati (questi quantitativi massimi essendo fissati per persona devono quindi essere moltiplicati per il numero dei membri della famiglia e del personale di servizio che vive sotto lo stesso tetto dell’importatore):
 
-|  | a. | per giorno: | Frutta fresca indigena | 1 kg |
-|---|---|---|---|---|
-|  |  |  | Sidro | ½ litre |
-|  |  |  | Carne e salumi | 200 grammes |
-|  | b. | per settimana: | Farina | 500 grammes |
-|  |  |  | Prodotti della panetteria (ad eccezione<br>del pane) | 500 grammes |
-|  |  |  | produits de boulangerie |  |
-|  |  |  | (à l’exception du pain) | 1 kg |
-|  |  |  | Zucchero | 200 grammes |
-|  |  |  | Cioccolata | 150 grammes |
-|  |  |  | Caffè | 50 grammes |
-|  |  |  | Formaggio | 250 grammes. |
+| a. per giorno: | Frutta fresca indigena | 1 kg |
+|---|---|---|
+|  | Sidro | ½ litro |
+|  | Carne e salumi | 200 grammi |
+| b. per settimana: | Farina | 500 grammi |
+|  | Pasta alimentare e semolino | 500 grammi |
+|  | Prodotti della panetteria (ad eccezione el pane) | 1 kg |
+|  | Zucchero | 200 grammi |
+|  | Cioccolata | 150 grammi |
+|  | Caffè | 50 grammi |
+|  | Formaggio | 250 grammi. |
 
 Tuttavia l’ammontare totale delle esenzioni doganali concesse dalla Francia in virtù del presente articolo non può superare la somma di 4 milioni di franchi francesi all’anno.
 
-<sup>3.</sup> I produttori della zona di frontiera francese che esportano verdura nella zona svizzera di frontiera, possono importare, tornando dal mercato, in franchigia di dazio, tasse od altri oneri[^26], le sementi di fiori e di verdure, come pure le sementi di legumi destinati ai loro propri bisogni fino a 3 kg per volta.
+<sup>3.</sup> I produttori della zona di frontiera francese che esportano verdura nella zona svizzera di frontiera, possono importare, tornando dal mercato, in franchigia di dazio, tasse od altri oneri[^24], le sementi di fiori e di verdure, come pure le sementi di legumi destinati ai loro propri bisogni fino a 3 kg per volta.
 
 ###### Art. 6 Piccolo traffico di frontiera
 
-<sup>1.</sup> I medici, le levatrici ed i veterinari domiciliati in una delle zone di frontiera che, nell’esercizio della loro professione, così come è regolato dalla Convenzione del 29 maggio 1889[^27], varcano la frontiera con un veicolo, sono esonerati dal fornire la cauzione per quest’ultimo, come pure per gli istrumenti necessari all’esercizio della loro arte. Saranno ammessi in franchigia di dazio, tassa od altro onere[^28], i preparati farmaceutici e le bende che i sanitari portano con sè per loro uso immediato, restando riservata l’osservanza dei regolamenti sanitari dei due paesi.
+<sup>1.</sup> I medici, le levatrici ed i veterinari domiciliati in una delle zone di frontiera che, nell’esercizio della loro professione, così come è regolato dalla Convenzione del 29 maggio 1889[^25], varcano la frontiera con un veicolo, sono esonerati dal fornire la cauzione per quest’ultimo, come pure per gli istrumenti necessari all’esercizio della loro arte. Saranno ammessi in franchigia di dazio, tassa od altro onere[^26], i preparati farmaceutici e le bende che i sanitari portano con sè per loro uso immediato, restando riservata l’osservanza dei regolamenti sanitari dei due paesi.
 
-2.[^29] Saranno pure ammessi in franchigia di dazio, tassa od altro onere[^30] i medicinali preparati secondo una ricetta di medici, levatrici o veterinari debitamente autorizzati a praticare, come pure le bende, nella quantità strettamente necessaria, quando le condizioni locali[^31] costringano a ricorrere a farmacie dell’altra zona di frontiera. La ricetta dovrà essere presentata, al momento di varcare la frontiera al posto doganale che vi apporrà il visto. Essa non potrà essere ulteriormente usata per importare medicinali in franchigia, a meno che non sia stata rinnovata.
+2.[^27] Saranno pure ammessi in franchigia di dazio, tassa od altro onere[^28] i medicinali preparati secondo una ricetta di medici, levatrici o veterinari debitamente autorizzati a praticare, come pure le bende, nella quantità strettamente necessaria, quando le condizioni locali[^29] costringano a ricorrere a farmacie dell’altra zona di frontiera. La ricetta dovrà essere presentata, al momento di varcare la frontiera al posto doganale che vi apporrà il visto. Essa non potrà essere ulteriormente usata per importare medicinali in franchigia, a meno che non sia stata rinnovata.
 
 <sup>3.</sup>
 
-Saranno inoltre ammessi in franchigia di dazio, tassa o qualsiasi altro onere[^32], nel piccolo traffico di frontiera:
+Saranno inoltre ammessi in franchigia di dazio, tassa o qualsiasi altro onere[^30], nel piccolo traffico di frontiera:
 
-- a. le derrate alimentari, il vino comune, il sidro, la birra e le bevande non alcooliche destinati al consumo degli abitanti di una delle zone di frontiera che eseguiscono temporaneamente[^33] dei lavori nell’altra zona, a condizione che i quantitativi non eccedano i bisogni giornalieri;
+- a. le derrate alimentari, il vino comune, il sidro, la birra e le bevande non alcooliche destinati al consumo degli abitanti di una delle zone di frontiera che eseguiscono temporaneamente[^31] dei lavori nell’altra zona, a condizione che i quantitativi non eccedano i bisogni giornalieri;
 - b. i prodotti necessari all’alimentazione giornaliera degli animali impiegati nell’esecuzione dei lavori suddetti;
 - c. con riserva della loro riesportazione, gli attrezzi, istrumenti e utensili usati che gli operai abitanti una delle zone di frontiera e lavoranti nell’altra, trasportano con sè per l’esercizio della loro professione;
 - d. i fiori recisi, anche in mazzi, i fiori in vaso, portati dagli abitanti di una delle zone di frontiera che si recano nell’altra zona per assistere a feste familiari o a cerimonie religiose, a condizione che questi fiori non siano destinati alla vendita;
 - e. le corone mortuarie, i mazzi di fiori freschi e i fiori in vaso mandati in una delle zone di frontiera da persone abitanti l’altra zona per una cerimonia funebre o per la decorazione di tombe, a condizione che non siano destinati alla vendita;
 - f. le bare contenenti spoglie mortali e le urne contenenti le ceneri di persone incenerite;
 - g. con riserva di riesportazione, gli oggetti del culto e i libri sacri usati nelle cerimonie religiose;
-- h.[^34] i tabacchi manufatti che gli uomini di più di 16 anni, domiciliati in una delle due zone di frontiera importano nell’altra zona per il loro uso personale, purchè si tratti esclusivamente di quantitativi non superiori al consumo giornaliero di un fumatore, al massimo.
+- h.[^32] i tabacchi manufatti che gli uomini di più di 16 anni, domiciliati in una delle due zone di frontiera importano nell’altra zona per il loro uso personale, purchè si tratti esclusivamente di quantitativi non superiori al consumo giornaliero di un fumatore, al massimo.
 
-<sup>4.</sup> In caso di infortunio, il personale del corpo di pompieri o di qualsiasi altro corpo di soccorso dell’una o dell’altra zona, potrà in ogni tempo e attraverso qualsiasi punto, varcare la frontiera senza passaporto nè tessera di confine. Il materiale, i veicoli, il foraggio dei cavalli, i lubrificanti e i carburanti degli autoveicoli saranno ammessi senz’alcuna formalità doganale, in franchigia di dazio, tassa o altro onere[^35]; essi dovranno essere riesportati, ad eccezione dei foraggi, dei carburanti e dei lubrificanti consumati sul posto.
+<sup>4.</sup> In caso di infortunio, il personale del corpo di pompieri o di qualsiasi altro corpo di soccorso dell’una o dell’altra zona, potrà in ogni tempo e attraverso qualsiasi punto, varcare la frontiera senza passaporto nè tessera di confine. Il materiale, i veicoli, il foraggio dei cavalli, i lubrificanti e i carburanti degli autoveicoli saranno ammessi senz’alcuna formalità doganale, in franchigia di dazio, tassa o altro onere[^33]; essi dovranno essere riesportati, ad eccezione dei foraggi, dei carburanti e dei lubrificanti consumati sul posto.
 
 ###### Art. 7 Piccolo traffico di perfezionamento
 
-Sono ammessi in franchigia di dazio, tassa o altro onere[^36] imposto al momento dell’importazione o dell’esportazione i seguenti prodotti, originali di una delle zone di frontiera, a condizione di riesportazione nella zona d’origine, quando questo traffico sia reso necessario dalle condizioni locali[^37]:
+Sono ammessi in franchigia di dazio, tassa o altro onere[^34] imposto al momento dell’importazione o dell’esportazione i seguenti prodotti, originali di una delle zone di frontiera, a condizione di riesportazione nella zona d’origine, quando questo traffico sia reso necessario dalle condizioni locali[^35]:
 
 - a. i filati e le tele gregge mandate alla sbiancatura e che sono stati fabbricati con prodotti della terra coltivati nelle zone di frontiera;
 - b. le cortecce da concia destinate ad essere tagliate o macinate;
@@ -208,15 +209,15 @@ Il termine massimo per la reimportazione in franchigia nella zona d’origine sa
 
 ###### Art. 8 Vendite incerte
 
-I prodotti, ad eccezione delle derrate alimentari e delle bevande, fabbricati da artigiani che abitano in una delle zone di frontiera, e che detti artigiani portano essi stessi per essere venduti ai mercati ed alle fiere dell’altra zona, non saranno soggetti a dazio, tassa od altro onere[^38] imposto al momento dell’importazione o dell’esportazione che per le quantità rimaste definitivamente in quest’ultima zona.
+I prodotti, ad eccezione delle derrate alimentari e delle bevande, fabbricati da artigiani che abitano in una delle zone di frontiera, e che detti artigiani portano essi stessi per essere venduti ai mercati ed alle fiere dell’altra zona, non saranno soggetti a dazio, tassa od altro onere[^36] imposto al momento dell’importazione o dell’esportazione che per le quantità rimaste definitivamente in quest’ultima zona.
 
 L’applicazione di questo regime è subordinata a certe formalità doganali, compreso il deposito dei dazi, come pure l’osservanza dei divieti e delle limitazioni in vigore in ciascuna delle alte Parti contraenti.
 
-I prodotti rimasti invenduti devono essere riesportati e i dazi, tasse od altri oneri[^39] che si riferiscono agli oggetti venduti, devono essere liquidati entro 24 ore dalla chiusura del mercato o della fiera.
+I prodotti rimasti invenduti devono essere riesportati e i dazi, tasse od altri oneri[^37] che si riferiscono agli oggetti venduti, devono essere liquidati entro 24 ore dalla chiusura del mercato o della fiera.
 
 ###### Art. 9 Ammissione temporanea
 
-Saranno ammessi in franchigia di qualsiasi dazio, tassa o altro onere[^40] imposto al momento dell’importazione o dell’esportazione, con riserva delle misure di controllo[^41] e a condizione di riesportazione nella zona d’origine entro un termine massimo di 6 mesi:
+Saranno ammessi in franchigia di qualsiasi dazio, tassa o altro onere[^38] imposto al momento dell’importazione o dell’esportazione, con riserva delle misure di controllo[^39] e a condizione di riesportazione nella zona d’origine entro un termine massimo di 6 mesi:
 
 - 1. i pianoforti mandati a nolo dall’una all’altra zona di frontiera;
 - 2. gli utensili, gli strumenti di lavoro e il materiale usato che gli artigiani domiciliati in una delle zone di frontiera trasportano nell’altra zona per esercitarvi la loro professione o il loro mestiere, come pure gli istrumenti destinati a ricerche scientifiche o a lavori artistici;
@@ -233,7 +234,7 @@ In caso di sospetta frode, le amministrazioni di ciascuno dei due Paesi si prest
 
 <sup>3.</sup> Per tener conto delle condizioni locali, le autorità doganali delle alte Parti contraenti potranno autorizzare, nei casi previsti all’art. 2, N. 1, 2 e 3, all’art. 3, N. 5, e all’art. 6, N. 1 e 3, lett. a, b e c, il valico della frontiera attraverso altri passaggi che non siano le strade doganali e all’infuori delle ore d’apertura degli uffici, senza che queste autorizzazioni debbano necessariamente richiedere il pagamento di tasse o indennità speciali.
 
-Per i territori contigui del Dipartimento dell’alto Reno e dei Cantoni svizzeri limitrofi, restano applicabili le facilitazioni e le condizioni speciali stabilite dalle Convenzioni addizionali ai Processi verbali di delimitazione della frontiera tra la Francia e i Cantoni di Soletta e di Basilea del 20 e del 24 dicembre 1818, firmate 1’8 gennaio 1825 e il 5 febbraio 1825[^42], per quanto concerne i trasporti di merci d’un punto all’altro dello stesso territorio lungo una strada che attraversi il paese vicino.
+Per i territori contigui del Dipartimento dell’alto Reno e dei Cantoni svizzeri limitrofi, restano applicabili le facilitazioni e le condizioni speciali stabilite dalle Convenzioni addizionali ai Processi verbali di delimitazione della frontiera tra la Francia e i Cantoni di Soletta e di Basilea del 20 e del 24 dicembre 1818, firmate 1’8 gennaio 1825 e il 5 febbraio 1825[^40], per quanto concerne i trasporti di merci d’un punto all’altro dello stesso territorio lungo una strada che attraversi il paese vicino.
 
 <sup>4.</sup> Le limitazioni all’importazione o all’esportazione decretate per ragioni d’ordine economico non sono applicabili alle merci menzionate agli art. 2, 3, 5, 6, 7 e 9 che precedono.
 
@@ -245,7 +246,7 @@ Lo stesso dicasi delle disposizioni concernenti i prodotti che costituiscono un 
 
 Lo stesso dicasi delle disposizioni che precedono regolanti il traffico di frontiera e che non pregiudicano le prescrizioni vigenti nei territori di ciascuna delle alte Parti contraenti sulla vigilanza doganale e sulle misure di polizia per quanto concerne il valico della frontiera.
 
-###### Art. 11[^43] Commissione permanente
+###### Art. 11[^41] Commissione permanente
 
 <sup>1.</sup> Non appena entrata in vigore la presente Convenzione, sarà costituita una commissione permanente.
 
@@ -257,7 +258,7 @@ Essa stabilirà il proprio regolamento.
 
 <sup>3.</sup> Qualsiasi controversia che dovesse sorgere circa l’interpretazione o l’applicazione della presente Convenzione, compresi il Protocollo di firma e le lettere allegate, sarà sottoposta alla commissione permanente, che proporrà alle amministrazioni competenti le misure atte a risolverla.
 
-<sup>4.</sup> Se una controversia non potesse venir regolata nè con la procedura qui sopra prevista nè per via diplomatica, saranno applicabili le disposizioni del Trattato di conciliazione e d’arbitrato del 6 aprile 1925[^44].
+<sup>4.</sup> Se una controversia non potesse venir regolata nè con la procedura qui sopra prevista nè per via diplomatica, saranno applicabili le disposizioni del Trattato di conciliazione e d’arbitrato del 6 aprile 1925[^42].
 
 ###### Art. 12 Disposizioni finali
 
@@ -265,17 +266,16 @@ La presente Convenzione sarà ratificata e gli strumenti di ratificazione sarann
 
 Se la Convenzione non è denunciata sei mesi avanti lo spirare di questo periodo, sarà prorogata, di tacita intesa, per una durata indeterminata. In tal caso, potrà essere denunciata, su preavviso di sei mesi, per il 1° gennaio o per il 1° luglio di ogni anno.
 
-Dal momento della sua entrata in vigore, la Convenzione sostituirà quella del 23 febbraio 1882[^45] sui rapporti di vicinato e sulla vigilanza delle foreste limitrofe, come pure l’articolo addizionale a detta Convenzione, del 25 giugno 1895[^46].
+Dal momento della sua entrata in vigore, la Convenzione sostituirà quella del 23 febbraio 1882[^43] sui rapporti di vicinato e sulla vigilanza delle foreste limitrofe, come pure l’articolo addizionale a detta Convenzione, del 25 giugno 1895[^44].
 
-La Convenzione del 31 ottobre 1884[^47] su la repressione dei delitti di caccia resterà in vigore per tutta la durata della presente Convenzione e non potrà essere denunciata che insieme ed allo stesso modo di questa.
+La Convenzione del 31 ottobre 1884[^45] su la repressione dei delitti di caccia resterà in vigore per tutta la durata della presente Convenzione e non potrà essere denunciata che insieme ed allo stesso modo di questa.
 
 *In fede di che,* i rispettivi plenipotenziari hanno firmato la presente Convenzione e vi hanno apposto i loro sigilli.
 
 Fatto in doppio esemplare a Berna, il 31 gennaio 1938.
 
-| Motta | Alphand |
+| Motta <br>Gassmann | Alphand <br>René Thierry |
 |---|---|
-| Gassmann | René Thierry |
 
 Protocollo di firma
 
@@ -303,7 +303,7 @@ Tuttavia, la commissione permanente di cui all’art. II della Convenzione, esam
 
 ad Art. 2
 
-Restano riservate le disposizioni della Legge federale del 7 luglio 1932[^48] su l’approvvigionamento del paese con cereali, come pure le sue Ordinanze d’esecuzione[^49] attualmente in vigore.
+Restano riservate le disposizioni della Legge federale del 7 luglio 1932[^46] su l’approvvigionamento del paese con cereali, come pure le sue Ordinanze d’esecuzione[^47] attualmente in vigore.
 
 Lo stesso dicasi delle disposizioni della Legge francese del 15 agosto 1936 e dei suoi Regolamenti d’applicazione.
 
@@ -346,9 +346,9 @@ ad Art. 3, N. 10
 
 Il legname segato a cui si riferiscono le disposizioni dell’articolo 3, N. 10, comprende:
 
-all’importazione in Svizzera, la legna segata di cui alle voci 4405.10/22, 4406.01, 4407.10/12, 4408.10/20, 4409.20 e 4428.30/32 della tariffa d’uso svizzera[^50];
+all’importazione in Svizzera, la legna segata di cui alle voci 4405.10/22, 4406.01, 4407.10/12, 4408.10/20, 4409.20 e 4428.30/32 della tariffa d’uso svizzera[^48];
 
-all’importazione in Francia, la legna segata di cui alle voci 4405, 4406, 4407, 4408, 4409.A, 4409.B, 4428.B.II. della tariffa doganale francese.[^51]
+all’importazione in Francia, la legna segata di cui alle voci 4405, 4406, 4407, 4408, 4409.A, 4409.B, 4428.B.II. della tariffa doganale francese.[^49]
 
 Il legname piallato, le assi e le assicelle marcate a fuoco o con minio non sono ammesse al dazio ridotto.
 
@@ -423,9 +423,8 @@ I delegati della commissione permanente potranno farsi assistere da esperti e se
 
 Fatto in doppio esemplare, a Berna, il 31 gennaio 1938.
 
-| Motta | Alphand |
+| Motta <br>Gassmann | Alphand <br>René Thierry |
 |---|---|
-| Gassmann | René Thierry |
 
 # Scambio di note
 
@@ -443,7 +442,7 @@ Le autorità doganali di ciascuna delle alte Parti contraenti potranno esigere, 
 
 Traffico di mercato
 
-Ai fini del controllo delle importazioni nella Svizzera di verdura e di frutti dell’orto freschi e di patate provenienti dalla zona di frontiera francese dell’Alto Reno, ciascun produttore francese riceverà un libretto speciale che gli sarà rilasciato dall’Amministrazione doganale svizzera secondo le indicazioni ad essa fornite dalle autorità francesi competenti.
+Ai fini del controllo delle importazioni nella Svizzera di verdura e di frutti dell’orto freschi e di patate provenienti dalla zona di frontiera francese dell’Alto Reno, ciascun produttore francese riceverà un libretto speciale che gli sarà rilasciato dall’Amministrazione doganale svizzera[^50] secondo le indicazioni ad essa fornite dalle autorità francesi competenti.
 
 Questo libretto conterrà, per ciascuno dei prodotti suddetti, la menzione dei contingenti globali trimestrali ai quali il titolare avrà diritto (contingenti in franchigia e contingenti verso pagamento del dazio).
 
@@ -466,17 +465,15 @@ Prodotti importati in franchigia in virtù dell’art. 5
 Le importazioni in franchigia, previste dall’art. 5 della Convenzione avverranno conformemente alle modalità generali qui sotto specificate:
 
 - a. i beneficiari riceveranno, a mezzo dell’autorità prefettizia, una carta d’esenzione doganale;
-- b. questa carta, che sarà nominativa, porterà particolarmente l’indicazione:
-
-|  | – | della natura e della quantità delle merci che potranno essere importate in franchigia; |
-|---|---|---|
-|  | – | dell’ufficio di importazione; |
-|  | – | del giorno dell’importazione; |
-
+- b.
+  questa carta, che sarà nominativa, porterà particolarmente l’indicazione:
+  - – della natura e della quantità delle merci che potranno essere importate in franchigia,
+  - – dell’ufficio di importazione,
+  - – del giorno dell’importazione;
 - c. l’avente diritto, nel presentarsi all’ufficio di importazione, esibirà questa carta al servizio doganale e gli rimetterà una dichiarazione firmata, d’un modello speciale, in cui sia menzionata la natura, la specie e il peso delle merci che desidera introdurre;
 - d. per facilitare queste operazioni, l’amministrazione prefettizia francese, deporrà nelle municipalità come pure negli uffici doganali francesi interessati, dei moduli di dichiarazione che i portatori di carte di esenzione doganale, potranno in tal modo procurarsi in ogni tempo.
 
-## 2. Prodotti od oggetti esportati temporaneamente<br>o importati temporaneamente
+## 2. Prodotti od oggetti esportati temporaneamente o importati temporaneamente
 
 Le autorità doganali di ciascuna delle alte Parti contraenti potranno rilasciare per questi prodotti od oggetti dei passavanti o delle quietanze di transito, ecc. che garantiscano il pagamento degli eventuali dazi esigibili e, dato il caso, potranno far apporre su questi prodotti od oggetti delle marche di identità, come piombi, bolli, immagini, ecc., che esse giudicassero indispensabili.
 
@@ -523,7 +520,7 @@ Riferendomi all’art. 1 della Convenzione di vicinato, firmata in data d’oggi
 Io le dò quindo le assicurazioni seguenti:
 
 - 1. Il regime previsto dagli art. 2 (traffico d’esercizio agricolo), 3 (sfruttamento delle foreste), 6 (piccolo traffico di confine), 7 (piccolo traffico di perfezionamento), 8 (vendite incerte), 9 (ammissione temporanea), 10 (misure di controllo e disposizioni diverse), Il (commissione permanente) della Convenzione, quale è precisata e interpretata dal Protocollo di firma che si trova allegato alla stessa, sarà parimente applicato alle zone di frontiera definite sopra, per tutta la durata della detta Convenzione.
-- 2. Per le importazioni di verdura e legumi freschi a destinazione dei mercati di Ginevra, importazioni che non erano regolate dalla Convenzione del 1882[^52]), e che non sono presentemente ammesse che a beneplacito, le franchigie doganali accordate attualmente saranno mantenute; per le patate l’ammissione verso pagamento del dazio sarà parimente mantenuta nelle stesse condizioni come avviene oggi, specialmente per ciò che riguarda le misure relative all’applicazione delle disposizioni di contingentamento.
+- 2. Per le importazioni di verdura e legumi freschi a destinazione dei mercati di Ginevra, importazioni che non erano regolate dalla Convenzione del 1882[^51]), e che non sono presentemente ammesse che a beneplacito, le franchigie doganali accordate attualmente saranno mantenute; per le patate l’ammissione verso pagamento del dazio sarà parimente mantenuta nelle stesse condizioni come avviene oggi, specialmente per ciò che riguarda le misure relative all’applicazione delle disposizioni di contingentamento.
 - Inoltre, l’ammissione in franchigia nei limiti del contingente quotidiano di 100 chilogrammi peso lordo, di una quantità massima di 25 chilogrammi peso lordo di patate, sarà permessa 3 volte per settimana.
 - Per questo traffico di mercato, sarà dunque mantenuto lo stato quo, salvo per quanto concerne i fiori recisi, che saranno tuttavia ammessi all’importazione con esenzione dalle formalità di contingentamento, ma verso pagamento dei dazi, fino alla concorrenza di 5 chilogrammi per importatore e per giorno.
 
@@ -541,66 +538,65 @@ Allegato N.
 
 # Nota svizzera
 
-Ho l’onore di comunicarle che il Governo federale manterrà per tutta la durata della Convenzione firmata in data d’oggi, ai produttori ed ai commercianti della zona di frontiera francese, le facilitazioni che ad essi sono state consentite fino ad oggi per l’importazione in Svizzera, mediante pagamento dei dazi e a condizione della vendita nei mercati coperti, sui mercati all’ingrosso ed ai rivenditori, di legumi e frutta fresche, non pigiate, di cui alle voci 0701.10, 0701.22/30, 0701.50/90, 0806.10/22, 0807.10/40, 0808.10/30 e 0809.10/20 della tariffa d’uso svizzera[^53].[^54]
+Ho l’onore di comunicarle che il Governo federale manterrà per tutta la durata della Convenzione firmata in data d’oggi, ai produttori ed ai commercianti della zona di frontiera francese, le facilitazioni che ad essi sono state consentite fino ad oggi per l’importazione in Svizzera, mediante pagamento dei dazi e a condizione della vendita nei mercati coperti, sui mercati all’ingrosso ed ai rivenditori, di legumi e frutta fresche, non pigiate, di cui alle voci 0701.10, 0701.22/30, 0701.50/90, 0806.10/22, 0807.10/40, 0808.10/30 e 0809.10/20 della tariffa d’uso svizzera[^52] [^53]
 
 Le disposizioni dell’ultimo capoverso dell’art. 4 della Convenzione saranno applicabili ai beneficiari delle facilitazioni previste al capoverso che precede.
 
 I permessi di importazione saranno rilasciati dagli uffici doganali svizzeri, ai produttori e commercianti della zona di frontiera francese nelle stesse condizioni praticate fino ad oggi.
 
-Le quantità così importate saranno dedotte dai contingenti globali assegnati alla Francia dall’Accordo commerciale del 31 marzo 1937[^55].
+Le quantità così importate saranno dedotte dai contingenti globali assegnati alla Francia dall’Accordo commerciale del 31 marzo 1937[^54].
 
-[^1]: CS 12 655; FF 1938 1 164 ediz. ted. 162 ediz. franc.
-[^2]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^3]: Art. 1 del DF del 1° apr. 1938 (RU 54 203)
-[^4]: [RU 6 468, 15 224. RS 0.631.256.934.99 art. 12 cpv. 3]
-[^5]: Vedi l’All. 3, qui di seguito.
-[^6]: Vedi anche il Prot. di firma, qui di seguito.
-[^7]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 1).
-[^8]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 2).
-[^9]: RS 0.916.443.934.91
-[^10]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^11]: Per l’accezione vedi il Prot. di firma, qui di seguito.
+[^1]: Art. 1 del DF del 1° apr. 1938 (RU 54 203).
+[^2]: [RU 6 468, 15 224. CS 12 655art. 12 cpv. 3]
+[^3]: Vedi l’All. 3, qui di seguito.
+[^4]: Vedi anche il Prot. di firma, qui di seguito.
+[^5]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 1).
+[^6]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 2).
+[^7]: [CS 14 181. RU 1997 802]
+[^8]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^9]: Per l’accezione vedi il Prot. di firma, qui di seguito.
+[^10]: Vedi anche il Prot. di firma, qui di seguito.
+[^11]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 1).
 [^12]: Vedi anche il Prot. di firma, qui di seguito.
-[^13]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 1).
-[^14]: Vedi anche il Prot. di firma, qui di seguito.
+[^13]: Vedi anche il Prot. di firma, qui di seguito.
+[^14]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 1).
 [^15]: Vedi anche il Prot. di firma, qui di seguito.
-[^16]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali n. 1).
-[^17]: Vedi anche il Prot. di firma, qui di seguito.
-[^18]: Vedi anche il Prot. di firma, qui di seguito.
-[^19]: RS 632.10 allegato
-[^20]: Nuovo testo giusta il n. 1 dello Scambio di note del 28 mag./28 ago. 1963 tra la Svizzera e la Francia (RU 1963 1115).
-[^21]: Vedi anche il Prot. di firma, qui di seguito.
-[^22]: RS 0.142.113.491
-[^23]: Vedi anche gli All. 3 e 4, qui di seguito.
-[^24]: Vedi l’All. 1 n. 1, qui di seguito.
-[^25]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^16]: Vedi anche il Prot. di firma, qui di seguito.
+[^17]: RS 632.10 allegato
+[^18]: Nuovo testo giusta il n. 1 dello Scambio di note del 28 mag./28 ago. 1963 tra la Svizzera e la Francia (RU 1963 1115).
+[^19]: Vedi anche il Prot. di firma, qui di seguito.
+[^20]: RS 0.142.113.491
+[^21]: Vedi anche gli All. 3 e 4, qui di seguito.
+[^22]: Vedi l’All. 1 n. 1, qui di seguito.
+[^23]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^24]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^25]: RS 0.811.119.349
 [^26]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^27]: RS 0.811.119.349
+[^27]: Vedi anche il Prot. di firma, qui di seguito.
 [^28]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^29]: Vedi anche il Prot. di firma, qui di seguito.
+[^29]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 2).
 [^30]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^31]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 2).
-[^32]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^33]: Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
-[^34]: Vedi anche il Prot. di firma, qui di seguito.
-[^35]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^31]: Rettificazione, secondo il testo originale, della traduzione italiana pubblicata nella RU.
+[^32]: Vedi anche il Prot. di firma, qui di seguito.
+[^33]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^34]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
+[^35]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 2).
 [^36]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^37]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 2).
+[^37]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
 [^38]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^39]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^40]: Per l’accezione vedi il Prot. di firma, qui di seguito (Definizioni generali, n. 1).
-[^41]: Vedi l’All. 1 n. 2, qui di seguito.
-[^42]: Vedi la Conv. addizionale dell’8 gen. 1825 fra il Cantone di Soletta e la Francia nel Tomo II, pag. 494 edizione tedesca e pag. 654 edizione francese, della Raccolta Ufficiale degli atti concernenti il diritto pubblico della Svizzera, e la Conv. addizionale del 5 feb. 1825 fra il Cantone di Basilea e la Francia nello stesso Tomo, pag. 538 edizione tedesca e pag. 704 edizione francese.
-[^43]: Vedi anche il Prot. di firma, qui di seguito.
-[^44]: RS 0.193.413.49
-[^45]: [RU 6 468, 15 224]
-[^46]: [RU 15 224]
-[^47]: RS 0.922.934.9
-[^48]: [CS 9 443; RU 1953 1315 art. 45, 1958 409. RS 916.111.0 art. 68 cpv. 3]. Ora le disp. della L sui cereali del 20 mar. 1959 (RS 916.111.0).
-[^49]: [CS 9 457; RU 1953 1327 art. 19, 1954 550, 1956 1282, 1957 720,1958 411 487 699; RS 172.011.1 art. 6. RU 1959 1046 art. 74 cpv. 2 lett. a]. Ora: l’O generale del 16 giu. 1986 concernente la legge sui cereali (RS 916.111.01) e l’O del 10 nov. 1959 conc. la scorta supplementare di cereali panificabili (RS 916.111.121).
-[^50]: RS 632.10 allegato
-[^51]: Nuovo testo giusta il n. 2 dello Scambio di note del 28 mag./28 ago. 1963 tra la Svizzera e la Francia (RU 1963 1115).
-[^52]: [RU 6 468, 15 224. RS 0.631.256.934.99 art. 12, cpv. 3]
-[^53]: RS 632.10 allegato
-[^54]: Nuovo testo giusta il n. 3 dello Scambio di note del 28 mag./28 ago. 1963 tra la Svizzera e la Francia (RU 1963 1115).
-[^55]: RS 0.946.293.491
+[^39]: Vedi l’All. 1 n. 2, qui di seguito.
+[^40]: Vedi la Conv. addizionale dell’8 gen. 1825 fra il Cantone di Soletta e la Francia nel Tomo II, pag. 494 edizione tedesca e pag. 654 edizione francese, della Raccolta Ufficiale degli atti concernenti il diritto pubblico della Svizzera, e la Conv. addizionale del 5 feb. 1825 fra il Cantone di Basilea e la Francia nello stesso Tomo, pag. 538 edizione tedesca e pag. 704 edizione francese.
+[^41]: Vedi anche il Prot. di firma, qui di seguito.
+[^42]: RS 0.193.413.49
+[^43]: [CS 6 468, 15 224]
+[^44]: [CS 15 224]
+[^45]: RS 0.922.934.9
+[^46]: [CS 9 443; RU 1953 1315 art. 45, 1958 409. RU 1959 1021 art. 68 cpv. 3]
+[^47]: [CS 9 457; RU 1951 996 art. 6; 1953 1327 art. 19; 1954 550; 1956 1282; 1957 720;1958 411, 487, 699. RU 1959 1046 art. 74 cpv. 2 lett. a]
+[^48]: RS 632.10, allegato
+[^49]: Nuovo testo giusta il n. 2 dello Scambio di note del 28 mag./28 ago. 1963 tra la Svizzera e la Francia (RU 1963 1115).
+[^50]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
+[^51]: [RU 6 468, 15 224. CS 12 655art. 12 cpv. 3]
+[^52]: RS 632.10, allegato
+[^53]: Nuovo testo giusta il n. 3 dello Scambio di note del 28 mag./28 ago. 1963 tra la Svizzera e la Francia (RU 1963 1115).
+[^54]: RS 0.946.293.491
