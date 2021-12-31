@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/755"
 title: "Ordonnance du 28 novembre 2014 concernant l'importation, le transit et l'exportation d'animaux de compagnie (OITE-AC)"
 short: "OITE-AC"
 lang: "fr"
-version: "2021-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20210218/fr/xml/fedlex-data-admin-ch-eli-cc-2014-755-20210218-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/755/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-755-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -259,7 +259,7 @@ Les dispositions sur l’importation sont applicables au transit dans les cas su
 
 ###### Art. 19 Obligation de présenter le passeport pour animal de compagnie, <br>le certificat vétérinaire ou l’autorisation
 
-Lors de l’importation ou du transit d’animaux de compagnie pour lesquels un passeport pour animal de compagnie, un certificat vétérinaire ou une autorisation est nécessaire, le détenteur ou la personne autorisée doit présenter à l’administration des douanes le passeport pour animal de compagnie, le certificat vétérinaire ou l’autorisation.
+Lors de l’importation ou du transit d’animaux de compagnie pour lesquels un passeport pour animal de compagnie, un certificat vétérinaire ou une autorisation est nécessaire, le détenteur ou la personne autorisée doit présenter à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^16] le passeport pour animal de compagnie, le certificat vétérinaire ou l’autorisation.
 
 ###### Art. 20 Traduction des documents
 
@@ -271,17 +271,17 @@ Le passeport pour animal de compagnie ou le certificat vétérinaire doit avoir 
 
 ###### Art. 21 Contrôle du nombre d’animaux lors de l’importation et lors du transit
 
-Lorsque les animaux de compagnie sont importés ou transitent, l’administration des douanes contrôle que le nombre d’animaux pris avec soi n’excède pas le nombre maximal autorisé.
+Lorsque les animaux de compagnie sont importés ou transitent, l’OFDF contrôle que le nombre d’animaux pris avec soi n’excède pas le nombre maximal autorisé.
 
 ###### Art. 22 Enclaves douanières suisses
 
-Lorsque des animaux de compagnie sont importés dans des enclaves douanières suisses ou transitent par celles-ci, l’administration des douanes n’effectue pas de contrôles.
+Lorsque des animaux de compagnie sont importés dans des enclaves douanières suisses ou transitent par celles-ci, l’OFDF n’effectue pas de contrôles.
 
 ###### Art. 23 Recours au Service vétérinaire de frontière
 
-L’administration des douanes peut associer le Service vétérinaire de frontière aux contrôles des animaux de compagnie importés par voie aérienne directe en provenance de pays tiers.
+L’OFDF peut associer le Service vétérinaire de frontière aux contrôles des animaux de compagnie importés par voie aérienne directe en provenance de pays tiers.
 
-###### Art. 23a[^16] Communication des données
+###### Art. 23a[^17] Communication des données
 
 En cas de soupçon d’infractions aux législations sur les épizooties et sur la protection des animaux, les entreprises de transport sont tenues de fournir aux autorités d’exécution, sur demande, les données concernant le détenteur ou la personne autorisée.
 
@@ -289,40 +289,40 @@ En cas de soupçon d’infractions aux législations sur les épizooties et sur 
 
 ###### Art. 24 Contrôle du respect des dispositions sur l’importation et le transit
 
-L’administration des douanes contrôle le respect des dispositions sur l’importation, lorsque les chiens, les chats et les furets sont importés, et le respect des dispositions sur le transit, lorsqu’ils transitent.
+L’OFDF contrôle le respect des dispositions sur l’importation, lorsque les chiens, les chats et les furets sont importés, et le respect des dispositions sur le transit, lorsqu’ils transitent.
 
 ###### Art. 25 Inscription du contrôle
 
-L’administration des douanes inscrit le contrôle dans le passeport pour animal de compagnie ou le certificat vétérinaire, lorsque les chiens, les chats et les furets sont importés ou transitent en provenance d’États et territoires selon l’art. 6, al. 1, let. b et c.
+L’OFDF inscrit le contrôle dans le passeport pour animal de compagnie ou le certificat vétérinaire, lorsque les chiens, les chats et les furets sont importés ou transitent en provenance d’États et territoires selon l’art. 6, al. 1, let. b et c.
 
 ###### Art. 26 Annonces
 
 <sup>1</sup>
 
-Lorsque les chiens, les chats et les furets sont importés par voie aérienne directe en provenance de pays tiers, l’administration des douanes établit régulièrement un relevé:
+Lorsque les chiens, les chats et les furets sont importés par voie aérienne directe en provenance de pays tiers, l’OFDF établit régulièrement un relevé:
 
 - a. du nombre de contrôles effectués;
 - b. du nombre d’animaux contestés.
 
-<sup>2</sup> Elle transmet ces chiffres à l’OSAV.
+<sup>2</sup> Il transmet ces chiffres à l’OSAV.
 
 ## Section 3 Dispositions supplémentaires relatives aux contrôles lors de l’importation et contrôles lors du transit d’oiseaux
 
-###### Art. 27[^17]
+###### Art. 27[^18]
 
-Pour les oiseaux en provenance de pays tiers, le Service vétérinaire de frontière doit effectuer un contrôle vétérinaire de frontière complet selon l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^18].
+Pour les oiseaux en provenance de pays tiers, le Service vétérinaire de frontière doit effectuer un contrôle vétérinaire de frontière complet selon l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^19].
 
 ## Section 4 Mesures
 
-###### Art. 28 Mesures à prendre par l’administration des douanes
+###### Art. 28 Mesures à prendre par l’OFDF
 
-Si l’administration des douanes constate que les conditions d’importation ou de transit applicables aux animaux de compagnie ne sont pas respectées, elle le notifie à l’autorité vétérinaire du canton sur le territoire duquel le contrôle a été effectué. Si les animaux proviennent de pays tiers et sont importés ou transitent par un aéroport national, elle le notifie au Service vétérinaire de frontière.
+Si l’OFDF constate que les conditions d’importation ou de transit applicables aux animaux de compagnie ne sont pas respectées, il le notifie à l’autorité vétérinaire du canton sur le territoire duquel le contrôle a été effectué. Si les animaux proviennent de pays tiers et sont importés ou transitent par un aéroport national, il le notifie au Service vétérinaire de frontière.
 
 ###### Art. 29 Mesures à prendre par l’autorité vétérinaire cantonale
 
 <sup>1</sup> Si les conditions d’importation ou de transit applicables aux animaux de compagnie ne sont pas remplies, l’autorité vétérinaire cantonale compétente prend les mesures nécessaires pour protéger la santé de l’être humain et des animaux. Font exception les animaux de compagnie en provenance de pays tiers qui sont importés ou qui transitent par un aéroport national; pour ces animaux, l’art. 30 s’applique.
 
-<sup>2</sup> Si les animaux importés illégalement sont découverts et signalés à l’intérieur du pays par des particuliers ou d’autres services que les douanes, l’autorité vétérinaire cantonale compétente prend les mesures nécessaires pour protéger la santé de l’être humain et des animaux et en informe l’administration des douanes.
+<sup>2</sup> Si les animaux importés illégalement sont découverts et signalés à l’intérieur du pays par des particuliers ou d’autres services que les douanes, l’autorité vétérinaire cantonale compétente prend les mesures nécessaires pour protéger la santé de l’être humain et des animaux et en informe l’OFDF.
 
 <sup>3</sup> L’autorité peut notamment ordonner le refoulement, le séquestre ou la mise à mort des animaux.
 
@@ -345,15 +345,15 @@ Le vétérinaire officiel du canton ou du Service vétérinaire de frontière an
 - a. l’identité et la provenance des animaux;
 - b. la protection de la santé de l’être humain et des animaux.
 
-<sup>2</sup> En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale cantonale compétente ou l’OSAV ouvre une poursuite pénale. S’il y a de plus infraction à la législation douanière, l’administration des douanes ouvre une poursuite pénale.
+<sup>2</sup> En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale cantonale compétente ou l’OSAV ouvre une poursuite pénale. S’il y a de plus infraction à la législation douanière, l’OFDF ouvre une poursuite pénale.
 
-<sup>3</sup> L’administration des douanes notifie et exécute, à la demande de l’OSAV ou des autorités cantonales compétentes, les mandats de répression et les prononcés pénaux pour les infractions ayant fait l’objet d’une enquête par l’administration des douanes.
+<sup>3</sup> L’OFDF notifie et exécute, à la demande de l’OSAV ou des autorités cantonales compétentes, les mandats de répression et les prononcés pénaux pour les infractions ayant fait l’objet d’une enquête par l’OFDF.
 
 # Chapitre 7 Émoluments et prise en charge des coûts
 
 ###### Art. 32
 
-<sup>1</sup> Les émoluments pour les autorisations et les contrôles de l’OSAV sont régis par l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^19]. Ils sont à la charge du détenteur ou de la personne autorisée.
+<sup>1</sup> Les émoluments pour les autorisations et les contrôles de l’OSAV sont régis par l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^20]. Ils sont à la charge du détenteur ou de la personne autorisée.
 
 <sup>2</sup> Le détenteur ou la personne autorisée doit en outre couvrir l’ensemble des coûts liés aux contrôles effectués par les autorités vétérinaires cantonales et aux mesures ordonnées par ces autorités ou par le Service vétérinaire de frontière.
 
@@ -365,11 +365,11 @@ Le vétérinaire officiel du canton ou du Service vétérinaire de frontière an
 
 <sup>2</sup> Le passeport pour animal de compagnie doit être fabriqué selon des exigences harmonisées au niveau international. Il ne doit être fourni qu’aux vétérinaires exerçant en Suisse et disposant de l’autorisation cantonale d’exercer la profession de vétérinaire.
 
-<sup>3</sup> Les émoluments perçus pour la fabrication et la distribution du passeport pour animal de compagnie sont régis par l’ordonnance du 23 novembre 2005 sur les émoluments des publications[^20]. Ils sont à la charge des vétérinaires.
+<sup>3</sup> Les émoluments perçus pour la fabrication et la distribution du passeport pour animal de compagnie sont régis par l’ordonnance du 23 novembre 2005 sur les émoluments des publications[^21]. Ils sont à la charge des vétérinaires.
 
 ###### Art. 34 Délivrance
 
-<sup>1</sup> Le passeport suisse pour animal de compagnie ne peut être délivré que par les vétérinaires titulaires de l’autorisation cantonale d’exercer la profession de vétérinaire et dont le cabinet est situé en Suisse ou par les vétérinaires employés auprès d’une telle personne. Seuls ces vétérinaires sont autorisés à enregistrer des données relatives à l’animal et à son détenteur dans le passeport.[^21]
+<sup>1</sup> Le passeport suisse pour animal de compagnie ne peut être délivré que par les vétérinaires titulaires de l’autorisation cantonale d’exercer la profession de vétérinaire et dont le cabinet est situé en Suisse ou par les vétérinaires employés auprès d’une telle personne. Seuls ces vétérinaires sont autorisés à enregistrer des données relatives à l’animal et à son détenteur dans le passeport.[^22]
 
 <sup>2</sup>
 
@@ -379,7 +379,7 @@ En délivrant un passeport pour animal de compagnie, le vétérinaire doit enreg
 - b. le nom et les coordonnées du détenteur;
 - c. le numéro du passeport pour animal de compagnie délivré.
 
-<sup>2bis</sup> S’il s’agit de chiens, les vétérinaires doivent enregistrer le numéro du passeport de l’animal dans la banque de données centrale visée à l’art. 30, al. 2, LFE.[^22]
+<sup>2bis</sup> S’il s’agit de chiens, les vétérinaires doivent enregistrer le numéro du passeport de l’animal dans la banque de données centrale visée à l’art. 30, al. 2, LFE.[^23]
 
 <sup>3</sup> Les données doivent être conservées trois ans.
 
@@ -518,18 +518,18 @@ Annexe 4
 
 - 1.1 Exigences générales
   - 1.1.1 puce RFID passive;
-  - 1.1.2 transmission HDX ou transmission FDX-B selon la norme ISO 11784:1996/Amd 2:2010[^23];
-  - 1.1.3 puce pouvant être lue avec un lecteur répondant à la norme ISO 11785:1996/Cor 1:2008[^24].
+  - 1.1.2 transmission HDX ou transmission FDX-B selon la norme ISO 11784:1996/Amd 2:2010[^24];
+  - 1.1.3 puce pouvant être lue avec un lecteur répondant à la norme ISO 11785:1996/Cor 1:2008[^25].
 - 1.2 Si l’animal est muni d’une puce électronique différente, le détenteur ou la personne autorisée doit fournir un appareil permettant la lecture de la puce électronique lors de chaque contrôle.
 
 ## 2. Passeport pour animaux provenant d’États visés à l’art. 6, al. 1, let. a
 
-- 2.1 Le passeport pour animal de compagnie destiné aux chiens, aux chats et aux furets en provenance d’États visés à l’art. 6, al. 1, let. a, doit être conforme aux exigences fixées à l’annexe III du règlement d’exécution (UE) n<sup>o</sup> 577/2013[^25].
+- 2.1 Le passeport pour animal de compagnie destiné aux chiens, aux chats et aux furets en provenance d’États visés à l’art. 6, al. 1, let. a, doit être conforme aux exigences fixées à l’annexe III du règlement d’exécution (UE) n<sup>o</sup> 577/2013[^26].
 - 2.2 Dans les passeports établis par les États qui ne sont pas membres de l’UE, l’emblème de l’UE et les indications concernant l’UE doivent être remplacés par ceux de l’État en question.
 
 ## 3. Certificat vétérinaire pour animaux provenant d’États et territoires visés à l’art. 6, al. 1, let. b et c
 
-Le certificat vétérinaire destiné aux animaux en provenance d’États et territoires visés à l’art. 6, al. 1, let. b et c, doit être conforme aux exigences fixées à l’annexe IV du règlement d’exécution (UE) n<sup>o</sup> 577/2013[^26].
+Le certificat vétérinaire destiné aux animaux en provenance d’États et territoires visés à l’art. 6, al. 1, let. b et c, doit être conforme aux exigences fixées à l’annexe IV du règlement d’exécution (UE) n<sup>o</sup> 577/2013[^27].
 
 ## 4. Vaccination antirabique
 
@@ -539,13 +539,13 @@ Le certificat vétérinaire destiné aux animaux en provenance d’États et ter
   - 4.1.2 vaccin recombinant qui exprime la glycoprotéine immunisante du virus de la rage dans un virus vivant utilisé comme vecteur.
 - 4.2
   Exigences auxquelles doit satisfaire le vaccin au moment de l’administration:
-  - 4.2.1 en Suisse: être autorisé conformément à la loi du 15 décembre 2000 sur les produits thérapeutiques[^27];
+  - 4.2.1 en Suisse: être autorisé conformément à la loi du 15 décembre 2000 sur les produits thérapeutiques[^28];
   - 4.2.2 dans un État membre de l’UE: avoir obtenu une autorisation de mise sur le marché conforme à la législation européenne;
-  - 4.2.3 dans un pays tiers: respecter les conditions mentionnées dans les chap. 1.1.8 et 2.1.13 du Manuel des tests de diagnostic et des vaccins pour les animaux terrestres[^28] de l’Organisation mondiale de la santé animale.
+  - 4.2.3 dans un pays tiers: respecter les conditions mentionnées dans les chap. 1.1.8 et 2.1.13 du Manuel des tests de diagnostic et des vaccins pour les animaux terrestres[^29] de l’Organisation mondiale de la santé animale.
 
 ## 5. Déclarations
 
-Les déclarations visées aux art. 12, al. 3, let. a, 13, al. 4, let. a, et 15, al. 4, let. a, doivent être conformes aux exigences fixées à l’annexe I du règlement d’exécution (UE) n<sup>o</sup> 577/2013[^29].
+Les déclarations visées aux art. 12, al. 3, let. a, 13, al. 4, let. a, et 15, al. 4, let. a, doivent être conformes aux exigences fixées à l’annexe I du règlement d’exécution (UE) n<sup>o</sup> 577/2013[^30].
 
 Annexe 5
 
@@ -553,7 +553,7 @@ Annexe 5
 
 # Mesures à prendre en relation avec le certificat vétérinaire <br>avant l’importation d’oiseaux
 
-Sont applicables les conditions fixées dans les annexes II et III de la décision <br>2007/25/CE[^30].
+Sont applicables les conditions fixées dans les annexes II et III de la décision <br>2007/25/CE[^31].
 
 Annexe 6
 
@@ -563,13 +563,13 @@ Annexe 6
 
 I
 
-L’ordonnance du 18 avril 2007 concernant l’importation d’animaux de compagnie[^31] est abrogée.
+L’ordonnance du 18 avril 2007 concernant l’importation d’animaux de compagnie[^32] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^32]
+...[^33]
 
 [^1]: RS 916.40
 [^2]: RS 0.916.026.81
@@ -586,20 +586,21 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^13]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
 [^14]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
 [^15]: www.osav.admin.ch > Animaux > Voyager avec des animaux de compagnie > Chiens, chats et furets
-[^16]: Introduit par l’annexe ch. II 4 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^17]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
-[^18]: RS 916.443.10
-[^19]: RS 916.472
-[^20]: [RO 2005 5433. RO 2014 4329 Art. 8]. V. actuellement l’O du 19 nov. 2014 sur les émoluments relatifs aux publications (RS 172.041.11).
-[^21]: Nouvelle teneur selon le ch. II 1 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
-[^22]: Introduit par le ch. II 1 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
-[^23]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^17]: Introduit par l’annexe ch. II 4 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+[^18]: Nouvelle teneur selon l’annexe ch. II 4 de l’O du 18 nov. 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5201).
+[^19]: RS 916.443.10
+[^20]: RS 916.472
+[^21]: [RO 2005 5433. RO 2014 4329 Art. 8]. V. actuellement l’O du 19 nov. 2014 sur les émoluments relatifs aux publications (RS 172.041.11).
+[^22]: Nouvelle teneur selon le ch. II 1 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
+[^23]: Introduit par le ch. II 1 de l’O du 10 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 721).
 [^24]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^25]: Voir note de bas de page concernant l’annexe 3.
+[^25]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^26]: Voir note de bas de page concernant l’annexe 3.
-[^27]: RS 812.21
-[^28]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
-[^29]: Voir note de bas de page concernant l’annexe 3.
-[^30]: Décision 2007/25/CE de la Commission du 22 décembre 2006 relative à certaines mesures de protection en relation avec l’influenza aviaire hautement pathogène et l’introduction dans la Communauté d’oiseaux de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007, p. 29; modifiée en dernier lieu par la décision d’exécution (UE) 2020/2107, JO L 425 du 16.12.2020, p. 103
-[^31]: [RO 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 annexe ch. II 3, 2014 2243 annexe ch. 4 4055]
-[^32]: Les mod. peuvent être consultées au RO 2014 4521.
+[^27]: Voir note de bas de page concernant l’annexe 3.
+[^28]: RS 812.21
+[^29]: Manuel des tests de diagnostic et des vaccins pour les animaux terrestres, Version 2011; www.oie.int > Français > Normes internationales > Manuel terrestre > Accès en ligne.
+[^30]: Voir note de bas de page concernant l’annexe 3.
+[^31]: Décision 2007/25/CE de la Commission du 22 décembre 2006 relative à certaines mesures de protection en relation avec l’influenza aviaire hautement pathogène et l’introduction dans la Communauté d’oiseaux de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007, p. 29; modifiée en dernier lieu par la décision d’exécution (UE) 2020/2107, JO L 425 du 16.12.2020, p. 103
+[^32]: [RO 2007 2769, 2008 4191, 2012 2865, 2013 2141 3111 annexe ch. II 3, 2014 2243 annexe ch. 4 4055]
+[^33]: Les mod. peuvent être consultées au RO 2014 4521.
