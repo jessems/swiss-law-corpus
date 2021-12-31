@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 111.100"
 title: "Gemeindeordnung der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2010-07-19"
-source: "https://www.lexfind.ch/tolv/186646/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4907"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gemeindeordnung der Einwohnergemeinde Riehen
 
 1)
 
-Vom 27. Februar 2002 (Stand 19. Juli 2010)
+Vom 27. Februar 2002 (Stand 1. Januar 2022)
 Der Einwohnerrat der Einwohnergemeinde Riehen
 beschliesst, gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2) und im Bestreben,
 – zu sinnerfüllter Existenz, hoher Lebensqualität und kultureller Vielfalt beizutragen,
@@ -66,7 +66,7 @@ versehen.
 1)
 2)
 
-Vom RR genehmigt am 26. 3. 2002.
+Vom Regierungsrat genehmigt am 26. 3. 2002.
 SG 170.100.
 
 1
@@ -197,7 +197,8 @@ Wahlen und obligatorische Volksabstimmungen
 Die Stimmberechtigten wählen:
 a)
 den Einwohnerrat,
-b) die Gemeindepräsidentin oder den Gemeindepräsidenten,
+b)
+die Gemeindepräsidentin oder den Gemeindepräsidenten,
 c)
 die weiteren Mitglieder des Gemeinderats.
 
@@ -213,8 +214,10 @@ Referendum
 
 Beschlüsse des Einwohnerrats werden unter Vorbehalt von Abs. 2 der Gesamtheit der Stimmberechtigten unterbreitet, wenn 6)
 a)
-dies von wenigstens 500 Stimmberechtigten innert 30 Tagen seit Veröffentlichung des Beschlusses schriftlich beim Gemeinderat verlangt wird,
-b) der Einwohnerrat dies so beschliesst oder
+dies von wenigstens 500 Stimmberechtigten innert 30 Tagen seit Veröffentlichung des
+Beschlusses schriftlich beim Gemeinderat verlangt wird,
+b)
+der Einwohnerrat dies so beschliesst oder
 c)
 wenn das kantonale Recht ein obligatorisches Referendum vorsieht.
 1
@@ -225,10 +228,12 @@ Vom Referendum ausgeschlossen sind:
 a)
 Beschlüsse formeller Natur wie Kenntnisnahme und Eintreten, Verfahrensbeschlüsse oder
 Validierungsbeschlüsse,
-b) Wahlen,
+b)
+Wahlen,
 c)
 Genehmigung von Budget, Rechnung, Produktrahmen, Geschäftsbericht und Leistungsberichten,
-d) sich aus der Oberaufsicht über die Verwaltung ergebende Geschäfte.
+d)
+sich aus der Oberaufsicht über die Verwaltung ergebende Geschäfte.
 
 § 13
 
@@ -287,7 +292,7 @@ Amtsdauer
 Die Gemeindebehörden werden, sofern nichts anderes bestimmt ist, jeweils auf eine Amtsdauer von
 vier Jahren gewählt.
 2
-Die Amtsdauer beginnt am 1. Mai und endet am 30. April des vierten darauf folgenden Jahres.
+Die Amtsdauer beginnt am 1. Februar und endet am 31. Januar des vierten darauf folgenden Jahres. 9)
 1
 
 § 17
@@ -312,7 +317,7 @@ Mitglieds des Regierungsrats.
 Leitende Angestellte der Gemeindeverwaltung können nicht Mitglied des Gemeinderats oder des
 Einwohnerrats sein. Der Gemeinderat legt die entsprechenden Leitungspositionen fest.
 4
-Vorbehalten bleibt die Festlegung weiterer Unvereinbarkeiten in einer Ordnung oder einem vom Einwohnerrat zu genehmigenden Vertrag. 9)
+Vorbehalten bleibt die Festlegung weiterer Unvereinbarkeiten in einer Ordnung oder einem vom Einwohnerrat zu genehmigenden Vertrag. 10)
 1
 2
 
@@ -328,10 +333,12 @@ Unter Vorbehalt abweichender Bestimmungen konstituieren sich die Gemeindebehörd
 
 § 14 Abs. 3 eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010); dadurch wurde der bisherige Abs. 3 zu Abs. 4.
 § 14 Abs. 4: Durch Einfügen von Abs. 3 durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010) wurde der bisherige Abs. 3 zu Abs. 4.
+Fassung vom 28. April 2021, in Kraft seit 1. Januar 2022 (KB 05.05.2021)
 § 18 Abs. 4 eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
 
 8)
 9)
+10)
 
 4
 
@@ -366,38 +373,41 @@ Die Oberaufsicht erstreckt sich auch auf Dritte, denen die Erfüllung von Gemein
 In die Zuständigkeit des Einwohnerrats fallen folgende Geschäfte:
 a)
 Erlass der Gemeindeordnung,
-b) 10) Erlass weiterer Ordnungen, insbesondere der eigenen Geschäftsordnung, der Personal- und
-der Lohnordnung sowie der Ordnungen über die Erhebung Steuern und anderen Abgaben,
+b) 11)
+Erlass weiterer Ordnungen, insbesondere der eigenen Geschäftsordnung, der Personalund der Lohnordnung sowie der Ordnungen über die Erhebung Steuern und anderen Abgaben,
 c)
 Wahlen gemäss den erlassenen Ordnungen,
-d) Erlass in der Regel eines Leistungsauftrags pro Politikbereich (Produktgruppe) und Bewilligung der zugehörigen Globalkredite,
+d)
+Erlass in der Regel eines Leistungsauftrags pro Politikbereich (Produktgruppe) und Be willigung der zugehörigen Globalkredite,
 e)
 Bewilligung weiterer Kredite nach Massgabe dieser Ordnung,
 f)
 Festsetzung des Steuerfusses, vorbehältlich der ausserordentlichen Zuständigkeit des
 Gemeinderats gemäss § 38 Abs. 3,
-g) Genehmigung des Produktrahmens im Sinne eines Verzeichnisses der Politikbereiche,
-h) Genehmigung des Jahresbudgets, der Rechnung und des Geschäftsberichts des Gemeinderats
-sowie der periodischen Leistungsberichte in den einzelnen Politikbereichen,
+g)
+Genehmigung des Produktrahmens im Sinne eines Verzeichnisses der Politikbereiche,
+h)
+Genehmigung des Jahresbudgets, der Rechnung und des Geschäftsberichts des Gemeinderats sowie der periodischen Leistungsberichte in den einzelnen Politikbereichen,
 i)
-Genehmigung der vom Gemeinderat abgeschlossenen wichtigen Verträge oder Ermächtigung
-zu solchem Vertragsschluss,
+Genehmigung der vom Gemeinderat abgeschlossenen wichtigen Verträge oder Ermächtigung zu solchem Vertragsschluss,
 j)
 Genehmigung von Rechtsgeschäften über Grundstücke im Finanzvermögen, deren Wert 1
 Million Franken übersteigt,
-k) Wahl der Revisionsstelle,
+k)
+Wahl der Revisionsstelle,
 l)
-Beschlussfassung in allen übrigen Angelegenheiten, die nach übergeordnetem Recht in seine
-Zuständigkeit fallen, namentlich im Bereich der Raumordnung,
-11)
-m) Beschlussfassung über die Einreichung eines Begehrens auf Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen im Kanton gemäss § 66 Abs. 1 der
+Beschlussfassung in allen übrigen Angelegenheiten, die nach übergeordnetem Recht in
+seine Zuständigkeit fallen, namentlich im Bereich der Raumordnung,
+m) 12)
+Beschlussfassung über die Einreichung eines Begehrens auf Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen im Kanton gemäss § 66 Abs. 1 der
 Kantonsverfassung,
-n) 12) Beschlussfassung über die Aufteilung und Neueinteilung der Gemeinde oder den Zusammenschluss mit einer anderen Einwohnergemeinde gemäss § 58 Abs. 2 der Kantonsverfassung,
-o) 13) Beschlussfassung über die massgebliche Beteiligung der Gemeinde an öffentlichen, gemischtwirtschaftlichen oder privaten Unternehmen,
-p) 14) Genehmigung der Gründungsvereinbarungen und -statuten von Zweckverbänden und Anstalten sowie deren wesentlichen Änderungen.
+13)
+n)
+Beschlussfassung über die Aufteilung und Neueinteilung der Gemeinde oder den Zusammenschluss mit einer anderen Einwohnergemeinde gemäss § 58 Abs. 2 der Kantonsverfassung,
+o) 14)
+Beschlussfassung über die massgebliche Beteiligung der Gemeinde an öffentlichen, gemischtwirtschaftlichen oder privaten Unternehmen,
 1
 
-10)
 11)
 12)
 13)
@@ -407,16 +417,18 @@ p) 14) Genehmigung der Gründungsvereinbarungen und -statuten von Zweckverbände
 § 21 Abs. 3 Bst. m eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
 § 21 Abs. 3 Bst. n eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
 § 21 Abs. 3 Bst. o eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
-§ 21 Abs. 3 Bst. p eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
 
 5
 
 Gemeindeordnung
 
+p) 15)
+
 § 22
 
 RiE 111.100
 
+Genehmigung der Gründungsvereinbarungen und -statuten von Zweckverbänden und Anstalten sowie deren wesentlichen Änderungen.
 Organisation
 
 Die Einberufung der Sitzungen erfolgt auf Anordnung der Präsidentin oder des Präsidenten, ferner
@@ -455,26 +467,45 @@ oder anderen Behörden übertragen sind.
 3
 Insbesondere
 a)
-bereitet er die Geschäfte des Einwohnerrats vor und ist verantwortlich für den Vollzug der
-Beschlüsse,
-b) erarbeitet er periodisch Leitlinien für die langfristige Entwicklung der Gemeinde und sorgt
-für eine vorausschauende Planung,
+bereitet er die Geschäfte des Einwohnerrats vor und ist verantwortlich für den Vollzug
+der Beschlüsse,
+b)
+erarbeitet er periodisch Leitlinien für die langfristige Entwicklung der Gemeinde und
+sorgt für eine vorausschauende Planung,
 c)
 definiert er die von der Gemeinde erbrachten oder vermittelten Leistungen (Produkte) und
 fasst diese im Verzeichnis der Politikbereiche (Produktrahmen) zusammen,
-d) erstellt er den Politikplan und legt diesen dem Einwohnerrat zur Kenntnisnahme vor,
+d)
+erstellt er den Politikplan und legt diesen dem Einwohnerrat zur Kenntnisnahme vor,
 e)
 erlässt er die erforderlichen Reglemente,
 f)
 gewährleistet er bevölkerungsnahe, ziel- und wirkungsorientierte Dienstleistungen der
 Gemeinde,
-g) ist er zuständig für die Verwaltungsorganisation und schliesst mit der Gemeindeverwaltung
-oder mit Dritten Leistungsvereinbarungen zur Umsetzung der Leistungsaufträge ab,
-h) vertritt er die Gemeinde nach aussen und sorgt für die Information der Bevölkerung,
-i) 15) kann er für Übertretungen seiner Reglemente Bussen bis zum Betrag von CHF 500 vorsehen,
-j) 16) beschliesst er über die Aufnahme von Darlehen und Gemeindeanleihen.
+g)
+ist er zuständig für die Verwaltungsorganisation und schliesst mit der Gemeindeverwaltung oder mit Dritten Leistungsvereinbarungen zur Umsetzung der Leistungsaufträge ab,
+h)
+vertritt er die Gemeinde nach aussen und sorgt für die Information der Bevölkerung,
+i) 16)
+kann er für Übertretungen seiner Reglemente Bussen bis zum Betrag von CHF 500 vorsehen,
+j) 17)
+beschliesst er über die Aufnahme von Darlehen und Gemeindeanleihen.
 1
 2
+
+15)
+16)
+17)
+
+§ 21 Abs. 3 Bst. p eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
+§ 24 Abs. 3 Bst. i in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
+§ 24 Abs. 3 Bst. j beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
+
+6
+
+Gemeindeordnung
+
+RiE 111.100
 
 D. Kommissionen
 § 25
@@ -485,28 +516,15 @@ Kommissionen des Einwohnerrats
 Der Einwohnerrat gibt sich folgende ständige Kommissionen:
 a)
 Ratsbüro,
-b) Geschäftsprüfungskommission,
-
-15)
-16)
-
-§ 24 Abs. 3 Bst. i in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
-§ 24 Abs. 3 Bst. j beigefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
-
-6
-
-Gemeindeordnung
-
+b)
+Geschäftsprüfungskommission,
 c)
-d)
-e)
-f) 17)
-
-RiE 111.100
-
 Sachkommissionen für die verschiedenen Politikbereiche,
+d)
 Wahlprüfungskommission,
+e)
 Kommission für Volksanregungen und Petitionen,
+f) 18)
 Finanzkoordinationskommission.
 
 Der Einwohnerrat kann gemäss den Bestimmungen seiner Geschäftsordnung weitere ständige Kommissionen bilden oder themenbezogen Spezialkommissionen mit befristetem Auftrag einsetzen.
@@ -567,18 +585,9 @@ Politikbereich (Produktgruppe) die Ziele und erwarteten Entwicklungen sowie die 
 dar.
 2
 Der Politikplan wird für mindestens vier Jahre erstellt.
-3
-Er wird im Sinne einer fortlaufenden Planung jährlich den veränderten Verhältnissen und neuen Erkenntnissen angepasst.
 1
 
-§ 31
-
-Leistungsaufträge und Leistungsvereinbarungen
-
-Der Einwohnerrat beschliesst für die einzelnen Politikbereiche (Produktgruppen) ein- oder mehrjähri ge Leistungsaufträge mit zugehörigen Globalkrediten.
-1
-
-17)
+18)
 
 § 25 Abs. 1 Bst. f eingefügt durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
 
@@ -588,6 +597,15 @@ Gemeindeordnung
 
 RiE 111.100
 
+Er wird im Sinne einer fortlaufenden Planung jährlich den veränderten Verhältnissen und neuen Erkenntnissen angepasst.
+3
+
+§ 31
+
+Leistungsaufträge und Leistungsvereinbarungen
+
+Der Einwohnerrat beschliesst für die einzelnen Politikbereiche (Produktgruppen) ein- oder mehrjähri ge Leistungsaufträge mit zugehörigen Globalkrediten.
+2
 Die Leistungsaufträge definieren für jeden Politikbereich in den Grundzügen die Menge und Qualität
 der zu erbringenden Leistungen sowie die beabsichtigte Wirkung in Kenntnis der damit verbundenen
 Kosten.
@@ -596,7 +614,7 @@ Rechtserlasse, welche den entsprechenden Politikbereich betreffen, werden nach M
 4
 Die Leistungsaufträge werden in Leistungsvereinbarungen zwischen Gemeinderat und Verwaltung
 oder mit Dritten entsprechend den beschlossenen Vorgaben konkretisiert und umgesetzt.
-2
+1
 
 § 32
 
@@ -636,8 +654,8 @@ Ausgaben
 Ausgaben werden beschlossen als
 a)
 Globalkredite zu Leistungsaufträgen,
-18)
-b) Verpflichtungskredite,
+b) 19)
+Verpflichtungskredite,
 c)
 Nachkredite.
 
@@ -645,7 +663,7 @@ Globalkredite enthalten alle Aufwendungen, die zur Erfüllung eines Leistungsauf
 nicht übersteigen. Weitergehende Investitionen werden als Verpflichtungskredit beschlossen und fliessen mit den Abschreibungs- und Zinskosten in den Globalkredit ein.
 3
 Verpflichtungskredite sind insbesondere Ausgabenbeschlüsse zur Schaffung von Vermögenswerten
-mit mehrjähriger Nutzungsdauer. 19)
+mit mehrjähriger Nutzungsdauer. 20)
 4
 Reicht der beschlossene Kredit zur Erfüllung der Aufgabe nicht aus, bedarf es eines Nachkredits, be vor weitere Verpflichtungen eingegangen werden.
 2
@@ -658,12 +676,9 @@ Zuständigkeit des Einwohnerrats
 Der Einwohnerrat beschliesst
 a)
 Globalkredite zu den Leistungsaufträgen,
-b) Verpflichtungskredite, wenn die Ausgabe im Einzelfall 200'000 Franken übersteigt,
-c)
-Nachkredite, wenn der Gemeinderat nicht zuständig ist.
 
-18)
 19)
+20)
 
 § 35 Abs. 1 Bst. b geändert durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
 § 35 Abs. 3 in der Fassung des ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
@@ -672,10 +687,14 @@ Nachkredite, wenn der Gemeinderat nicht zuständig ist.
 
 Gemeindeordnung
 
+b)
+c)
 § 37
 
 RiE 111.100
 
+Verpflichtungskredite, wenn die Ausgabe im Einzelfall 200'000 Franken übersteigt,
+Nachkredite, wenn der Gemeinderat nicht zuständig ist.
 Zuständigkeit des Gemeinderats
 
 1
@@ -683,13 +702,15 @@ Zuständigkeit des Gemeinderats
 Der Gemeinderat beschliesst
 a)
 Verpflichtungskredite, wenn die Ausgabe im Einzelfall 200'000 Franken nicht übersteigt,
-b) Nachkredite zu Verpflichtungskrediten, wenn der ursprüngliche Kredit und der Nachkredit
-zusammen 200 000 Franken nicht übersteigen,
+b)
+Nachkredite zu Verpflichtungskrediten, wenn der ursprüngliche Kredit und der Nachkredit zusammen 200 000 Franken nicht übersteigen,
 c)
-Nachkredite zu Global- oder Verpflichtungskrediten bis zu 10 Prozent des vom Einwohnerrat
-beschlossenen Kredits, höchstens jedoch 200'000 Franken,
-d) gebundene Ausgaben,
-e) 20) Rechtsgeschäfte über Grundstücke im Finanzvermögen, deren Wert 2 Millionen Franken
+Nachkredite zu Global- oder Verpflichtungskrediten bis zu 10 Prozent des vom Einwohnerrat beschlossenen Kredits, höchstens jedoch 200'000 Franken,
+d)
+gebundene Ausgaben,
+21)
+e)
+Rechtsgeschäfte über Grundstücke im Finanzvermögen, deren Wert 2 Millionen Franken
 nicht übersteigt.
 
 2
@@ -714,7 +735,7 @@ Jahr den Steuerfuss so fest, dass der Bilanzfehlbetrag abgeschrieben werden kann
 Rechnungslegung
 
 Die Gemeinde führt eine Finanzbuchhaltung und eine Kostenrechnung.
-Der Gemeinderat erstellt die Jahresrechnung nach den Grundsätzen des Harmonisierten Rechnungsmodells und in Anlehnung an die internationalen Standards der Rechnungslegung. Eine externe Revisionsstelle prüft die Rechnung. 21)
+Der Gemeinderat erstellt die Jahresrechnung nach den Grundsätzen des Harmonisierten Rechnungsmodells und in Anlehnung an die internationalen Standards der Rechnungslegung. Eine externe Revisionsstelle prüft die Rechnung. 22)
 3
 Der Gemeinderat unterbreitet dem Einwohnerrat die Bilanz und die Rechnung des vorangegangenen
 Jahres zur Genehmigung. Art der Rechnungslegung und Detaillierungsgrad richten sich nach dem
@@ -744,18 +765,37 @@ Wirksamkeit und Übergangsrecht
 
 Diese Ordnung wird publiziert. Sie bedarf der Genehmigung durch den Regierungsrat und unterliegt
 dem Referendum. Sie wird am 1. Januar 2003 wirksam.
-2
-Der Gemeinderat wird ermächtigt, im Hinblick auf die Neuregelung der Führungsinstrumente und
-des Gemeindehaushalts sowie der Organisation von Gemeinderat und Verwaltung einzelne Bestimmungen der Abschnitte III. bis V. dieser Ordnung bereits zu einem früheren Zeitpunkt für anwendbar
-zu erklären. 22)
 1
 
-20)
 21)
 22)
 
 § 37 Abs. 1 Bst. e geändert durch ERB 28. 4. 2010 (wirksam seit 19. 7. 2010).
 § 39 Abs. 2 geändert durch ERB vom 28. 4. 2010 (wirksam seit 19. 7. 2010).
-§§ 23, 24 sowie 27–29 wirksam seit 7. 5. 2002
 
 9
+
+Gemeindeordnung
+
+RiE 111.100
+
+Der Gemeinderat wird ermächtigt, im Hinblick auf die Neuregelung der Führungsinstrumente und
+des Gemeindehaushalts sowie der Organisation von Gemeinderat und Verwaltung einzelne Bestimmungen der Abschnitte III. bis V. dieser Ordnung bereits zu einem früheren Zeitpunkt für anwendbar
+zu erklären. 23)
+2
+
+§ 43 24)
+
+Übergangsbestimmungen zur Änderung vom 28. April 2021
+
+Der neue Beginn der Amtsperiode wird erstmals für die Amtsperiode vom 1. Februar 2026 bis 31. Januar 2030 angewandt. Die Amtsperiode, welche am 1. Mai 2022 beginnt, verkürzt sich damit um
+3 Monate und endet am 31. Januar 2026.
+1
+
+23)
+24)
+
+§§ 23, 24 sowie 27–29 wirksam seit 7. 5. 2002
+Eingefügt am 28. April 2021, in Kraft seit 1. Januar 2022 (KB 05.05.2021)
+
+10
