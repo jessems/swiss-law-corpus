@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "781.1"
 title: "Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/6448/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/781.1/versions/7207/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz zur Ausführung der Bundesgesetzgebung über den Strassenverkehr
 
 (AGSVG)
 
-vom 12.11.1981 (Fassung in Kraft getreten am 01.07.2020)
+vom 12.11.1981 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 1 Anwendungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die Anwendung des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG) und des Bundesgesetzes vom 24. Juni 1970 über Ordnungsbussen im Strassenverkehr (OBG) sowie deren Ausführungsvorschriften.
+<sup>1</sup> Dieses Gesetz regelt die Anwendung des Bundesgesetzes vom 19. Dezember 1958 über den Strassenverkehr (SVG) und seine Ausführungsvorschriften.
 
 <sup>2</sup> Das Gesetz über die Reklamen, das Gesetz über die Besteuerung der Motorfahrzeuge und Anhänger sowie das Strassengesetz bleiben vorbehalten.
 
@@ -153,7 +153,7 @@ beschliesst:
 
 ###### Art. 17 Kompetenz im Allgemeinen
 
-<sup>1</sup> Zuwiderhandlungen werden unter Vorbehalt der nachfolgenden Bestimmungen nach dem Justizgesetz verfolgt und beurteilt.
+<sup>1</sup> Zuwiderhandlungen werden unter Vorbehalt der nachfolgenden Bestimmungen nach dem Justizgesetz verfolgt und beurteilt. Die Ordnungsbussengesetzgebung von Kanton und Bund bleibt vorbehalten.
 
 ###### Art. 18 Kompetenz des Oberamtmannes
 
@@ -179,33 +179,15 @@ beschliesst:
 
 <sup>2</sup> Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 
-# 6 Ordnungsbussen
+# 6 …
 
-###### Art. 23 Kantonspolizei
+###### Art. 23 …
 
-<sup>1</sup> Die Kantonspolizei ist für die Verhängung von Ordnungsbussen im Strassenverkehr gemäss OBG und OBV zuständig.
+###### Art. 24 …
 
-<sup>2</sup> Wird die Busse nicht sofort oder innert 30 Tagen bezahlt, so wird die Zuwiderhandlung dem Oberamtmann angezeigt; dieser entscheidet nach dem Justizgesetz.
+###### Art. 25 …
 
-###### Art. 24 Gemeinden – Anweisung der Kompetenz
-
-<sup>1</sup> Die Zuständigkeit zur Verhängung von Ordnungsbussen an die Strassenbenützer für Zuwiderhandlungen gegen Vorschriften über das Parkieren mit beschränkter Parkzeit (blaue Zonen, Parkometer) wird vom Staatsrat den Gemeinden übertragen, die ein entsprechendes Gesuch einreichen und diese Parkzonen auf eigene Kosten erstellen und unterhalten.
-
-<sup>2</sup> Der Staatsrat kann zeitweise und unter gewissen Bedingungen den Gemeinden die Zuständigkeit zur Verhängung anderer Ordnungsbussen übertragen, sofern sie es verlangen. Er erstellt in jedem Falle die Liste der Bussen, die verhängt werden können.
-
-###### Art. 25 Gemeinden – Verfahren
-
-<sup>1</sup> Die Ordnungsbusse wird vom Gemeindebeamten eingezogen, der von der Gemeinde hierfür ermächtigt ist.
-
-<sup>2</sup> Wird die Busse nicht sofort oder innert 30 Tagen gezahlt, so wird die Zuwiderhandlung dem Gemeinderat angezeigt.
-
-<sup>3</sup> …
-
-<sup>4</sup> Im Übrigen gilt Artikel 86 des Gesetzes vom 25. September 1980 über die Gemeinden.
-
-###### Art. 26 Gemeinden – Ertrag der Ordnungsbussen
-
-<sup>1</sup> Der Ertrag der von den Gemeinden eingezogenen Ordnungsbussen verbleibt den Gemeinden.
+###### Art. 26 …
 
 # 7 Schluss- und Übergangsbestimmungen
 
@@ -281,6 +263,13 @@ BL/AGS 1981 f 279 / d 279
 | 31.05.2010 | Art. 23 | geändert | 01.01.2011 | 2010_066 |
 | 11.09.2013 | Art. 18 | geändert | 01.01.2014 | 2013_070 |
 | 16.10.2019 | Art. 18 Abs. 1 | geändert | 01.07.2020 | 2019_082 |
+| 06.10.2021 | Art. 1 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 17 Abs. 1 | geändert | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Abschnitt 6 | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 23 | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 24 | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 25 | aufgehoben | 01.01.2022 | 2021_120 |
+| 06.10.2021 | Art. 26 | aufgehoben | 01.01.2022 | 2021_120 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -291,6 +280,7 @@ BL/AGS 1981 f 279 / d 279
 | Ingress | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 1 | geändert | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 1 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
+| Art. 1 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 2 | geändert | 06.11.1986 | 01.04.1987 | BL/AGS 1986 f 325 / d 334 |
 | Art. 2 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 2 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
@@ -324,6 +314,7 @@ BL/AGS 1981 f 279 / d 279
 | Art. 16 | aufgehoben | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 17 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 17 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 17 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 18 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2005 | 2002_120 |
 | Art. 18 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
@@ -338,11 +329,16 @@ BL/AGS 1981 f 279 / d 279
 | Art. 22 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 22 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 22 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Abschnitt 6 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 23 | geändert | 17.02.1998 | 01.01.1999 | BL/AGS 1998 f 103 / d 105 |
 | Art. 23 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 23 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 24 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 25 | geändert | 18.09.1997 | 01.12.1998 | BL/AGS 1997 f 376 / d 383 |
+| Art. 25 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 | Art. 26 | geändert | 07.02.1996 | 01.01.1997 | BL/AGS 1996 f 65 / d 66 |
+| Art. 26 | aufgehoben | 06.10.2021 | 01.01.2022 | 2021_120 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
-[^2]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
+[^2]: Heute: Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt.
 [^3]: Datum des Inkrafttretens: 1. September 1982 (StRB 16.03.1982).
