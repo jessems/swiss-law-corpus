@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la taxe d’incitation sur les composés organiques volatils
 
 (OCOV)
 
-du 12 novembre 1997 (Etat le 1<sup>er</sup> janvier 2018)
+du 12 novembre 1997 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -55,7 +55,7 @@ L’OFEV:
 - b. soutient la DGD dans l’exécution des dispositions relatives à l’exonération de la taxe liée à des mesures prises pour réduire les émissions (art. 9 à 9*h*);
 - c. examine les effets sur la qualité de l’air de la taxe et de l’exonération de la taxe liée à des mesures prises pour réduire les émissions et publie régulièrement les résultats obtenus.
 
-<sup>3</sup> La DGD met à la disposition de l’OFEV les documents nécessaires.
+<sup>3</sup> L’Office fédéral de la douane et de la sécurité des frontières[^3] met à la disposition de l’OFEV les documents nécessaires.
 
 <sup>4</sup>
 
@@ -64,17 +64,17 @@ Les cantons soutiennent les autorités d’exécution, pour autant que ce ne soi
 - a. les plans de mesures au sens de l’art. 9*d* et leur adaptation (art. 9*f* et 9*g*);
 - b. la preuve au sens de l’art. 9*h*;
 - c. les bilans de COV au sens de l’art. 10;
-- d.[^3] la demande de prolongation du délai visée à l’art. 9*i.*
+- d.[^4] la demande de prolongation du délai visée à l’art. 9*i.*
 
 <sup>5</sup> Les autorités d’exécution reçoivent ensemble 1,5 % des recettes totales (produit brut) à titre de dédommagement pour leur travail.
 
 <sup>6</sup> En accord avec le Département fédéral des finances, le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) édicte des prescriptions concernant l’indemnisation des cantons pour leur contribution à l’exécution de l’ordonnance.
 
-###### Art. 5[^4] Commission d’experts pour la taxe d’incitation sur les COV
+###### Art. 5[^5] Commission d’experts pour la taxe d’incitation sur les COV
 
-<sup>1</sup> Le Conseil fédéral désigne une commission d’experts composée de représentants de la Confédération, des cantons et des milieux intéressés, et nomme à la présidence un représentant de l’OFEV[^5]. La commission d’experts comporte douze membres au plus.
+<sup>1</sup> Le Conseil fédéral désigne une commission d’experts composée de représentants de la Confédération, des cantons et des milieux intéressés, et nomme à la présidence un représentant de l’OFEV[^6]. La commission d’experts comporte douze membres au plus.
 
-<sup>2</sup> La commission d’experts conseille la Confédération et les cantons pour toutes les questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui concerne les modifications à apporter aux annexes et l’exécution de l’exonération de la taxe liée à des mesures prises pour réduire les émissions.[^6]
+<sup>2</sup> La commission d’experts conseille la Confédération et les cantons pour toutes les questions ayant trait à la taxe d’incitation sur les COV, notamment en ce qui concerne les modifications à apporter aux annexes et l’exécution de l’exonération de la taxe liée à des mesures prises pour réduire les émissions.[^7]
 
 ###### Art. 6 Contrôles
 
@@ -82,9 +82,9 @@ Les cantons soutiennent les autorités d’exécution, pour autant que ce ne soi
 
 <sup>2</sup> Tous les renseignements et documents nécessaires à l’exécution de la présente ordonnance doivent être fournis aux autorités d’exécution lorsqu’elles en font la demande.
 
-# Section 3[^7] Taux de la taxe
+# Section 3[^8] Taux de la taxe
 
-###### Art. 7[^8]
+###### Art. 7[^9]
 
 Le taux de la taxe est fixé à 3 francs par kilogramme de COV.
 
@@ -103,22 +103,22 @@ Sont exonérés de la taxe les COV contenus dans les mélanges et les objets sui
 
 <sup>3</sup> Si les mélanges et les objets visés à l’al. 1, let. a et b, sont produits en Suisse, les COV qu’ils contiennent sont exonérés de la taxe sur demande du producteur.
 
-###### Art. 9[^9] Exonération de la taxe liée à des mesures prises pour réduire les émissions
+###### Art. 9[^10] Exonération de la taxe liée à des mesures prises pour réduire les émissions
 
-Les COV utilisés dans une installation stationnaire au sens de l’art. 2, al. 1, et de l’annexe 1, ch. 32, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^10] sont exonérés de la taxe si:
+Les COV utilisés dans une installation stationnaire au sens de l’art. 2, al. 1, et de l’annexe 1, ch. 32, de l’ordonnance du 16 décembre 1985 sur la protection de l’air (OPair)[^11] sont exonérés de la taxe si:
 
 - a. grâce aux mesures prises, la quantité annuelle des émissions de COV provenant de cette installation est inférieure d’au moins 50 % à la quantité maximale d’émissions admise pour un même volume de production en vertu de la limitation préventive des émissions prévue aux art. 3 et 4 OPair;
-- b. l’installation d’épuration des effluents gazeux (installation d’épuration) utilisée à cet effet est en bon état du point de vue technique et que sa disponibilité est de 95 % pendant la durée d’exploitation; et que
+- b. l’installation d’épuration des effluents gazeux (installation d’épuration) utilisée à cet effet est en bon état du point de vue technique et que sa disponibilité est de 95 % pendant la durée d’exploitation, et que
 - c. les émissions de COV de l’installation stationnaire qui ne sont pas dirigées vers l’installation d’épuration (émissions diffuses de COV), sont réduites selon l’annexe 3.
 
-###### Art. 9a[^11] Groupes d’installations
+###### Art. 9a[^12] Groupes d’installations
 
 <sup>1</sup>
 
 Plusieurs installations stationnaires peuvent, sur demande, être réunies en un groupe d’installations:
 
 - a. si elles sont exploitées par la même personne, et
-- b. si chacune d’elles remplit les exigences de l’OPair.[^12]
+- b. si chacune d’elles remplit les exigences de l’OPair.[^13]
 
 <sup>2</sup> S’agissant du respect des conditions d’exonération selon l’art. 9, un groupe d’installations est considéré comme une seule installation stationnaire.
 
@@ -128,18 +128,18 @@ La composition d’un groupe d’installations ne peut être modifiée durant la
 
 - a. l’exclusion d’installations stationnaires mises à l’arrêt;
 - b. l’intégration ultérieure d’installations stationnaires nouvellement mises en service;
-- c. l’intégration ultérieure d’installations stationnaires remplissant déjà les exigences de l’annexe 3.[^13]
+- c. l’intégration ultérieure d’installations stationnaires remplissant déjà les exigences de l’annexe 3.[^14]
 
-<sup>4</sup> Si des laboratoires dont les émissions de COV ne sont pas dirigées vers une installation d’épuration sont intégrés à un groupe d’installations, ils doivent déjà remplir les exigences de l’annexe 3 au moment de leur intégration.[^14]
+<sup>4</sup> Si des laboratoires dont les émissions de COV ne sont pas dirigées vers une installation d’épuration sont intégrés à un groupe d’installations, ils doivent déjà remplir les exigences de l’annexe 3 au moment de leur intégration.[^15]
 
-###### Art. 9b[^15] Evénements extraordinaires et remplacement de l’installation d’épuration
+###### Art. 9b[^16] Événements extraordinaires et remplacement de l’installation d’épuration
 
 <sup>1</sup>
 
 Si la disponibilité de l’installation d’épuration exigée à l’art. 9, al. 1, let. b, n’a pas été atteinte au cours d’un exercice en raison d’un événement extraordinaire, les COV émis en dehors de la période d’arrêt dû à cet événement sont exonérés de la taxe si:
 
 - a. les conditions d’exonération selon l’art. 9 sont remplies en dehors de cette période;
-- b. l’autorité cantonale a été immédiatement informée de l’événement extraordinaire; et que
+- b. l’autorité cantonale a été immédiatement informée de l’événement extraordinaire, et que
 - c. l’événement extraordinaire n’est pas dû à un entretien insuffisant ou à une exploitation inappropriée de l’installation d’épuration.
 
 <sup>2</sup>
@@ -147,21 +147,21 @@ Si la disponibilité de l’installation d’épuration exigée à l’art. 9, a
 Si la disponibilité de l’installation d’épuration exigée à l’art. 9, al. 1, let. b, n’a pas été atteinte au cours d’un exercice en raison du remplacement de l’installation, les COV émis en dehors de la période d’arrêt dû au remplacement de l’installation sont exonérés de la taxe si:
 
 - a. les conditions d’exonération au sens de l’art. 9 sont remplies en dehors de cette période;
-- b. l’autorité cantonale a été informée au préalable de l’arrêt prévu de l’installation d’épuration; et que
+- b. l’autorité cantonale a été informée au préalable de l’arrêt prévu de l’installation d’épuration, et que
 - c. les travaux de remplacement ont été effectués pendant les vacances d’entreprise ou pendant des périodes de faible production.
 
-###### Art. 9c[^16] Réduction des émissions diffuses de COV
+###### Art. 9c[^17] Réduction des émissions diffuses de COV
 
 <sup>1</sup>
 
 La condition stipulée à l’art. 9, al. 1, let. c, est remplie si:
 
-- a. l’installation stationnaire remplit déjà les exigences de l’annexe 3; ou si
-- b.[^17] les émissions diffuses de COV de l’installation stationnaire sont réduites conformément à un plan de mesures approuvé par la DGD de manière à ce que l’installation stationnaire soit conforme aux exigences de l’annexe 3, au plus tard le 31 décembre 2022 (période de validité).
+- a. l’installation stationnaire remplit déjà les exigences de l’annexe 3, ou si
+- b.[^18] les émissions diffuses de COV de l’installation stationnaire sont réduites conformément à un plan de mesures approuvé par la DGD de manière à ce que l’installation stationnaire soit conforme aux exigences de l’annexe 3, au plus tard le 31 décembre 2022 (période de validité).
 
 <sup>2</sup> Le DETEC adapte l’annexe 3 et la période de validité fixée à l’al. 1, let. b, tous les cinq ans, après avoir consulté les secteurs économiques concernés et les cantons. Il tient compte de l’évolution de la technique.
 
-###### Art. 9d[^18] Plan de mesures
+###### Art. 9d[^19] Plan de mesures
 
 <sup>1</sup>
 
@@ -174,7 +174,7 @@ Le plan de mesures exigé à l’art. 9*c*, al. 1, let. b, contient:
 
 <sup>2</sup> Il doit garantir qu’au moins la moitié de la réduction des émissions prévue sera réalisée au cours des trois premières années de sa durée de validité.
 
-###### Art. 9e[^19] Demande d’approbation du plan de mesures
+###### Art. 9e[^20] Demande d’approbation du plan de mesures
 
 <sup>1</sup> La demande d’approbation du plan de mesures d’une installation stationnaire existante doit être remise à l’autorité cantonale au plus tard le 30 avril de l’année précédant l’exonération.
 
@@ -184,32 +184,32 @@ Le plan de mesures exigé à l’art. 9*c*, al. 1, let. b, contient:
 
 <sup>4</sup> Les exploitants d’installations stationnaires existantes qui sont tenus de remettre un bilan de COV selon l’art. 10 doivent le joindre au plan de mesures.
 
-###### Art. 9f[^20] Adaptation du plan de mesures en cas de mesures ayant le même effet
+###### Art. 9f[^21] Adaptation du plan de mesures en cas de mesures ayant le même effet
 
 <sup>1</sup> Le plan de mesures approuvé peut être adapté sur demande si une ou plusieurs mesures peuvent être remplacées par d’autres mesures ayant au moins le même effet.
 
 <sup>2</sup> La demande d’adaptation doit être remise à l’autorité cantonale au plus tard six mois avant le début de l’exercice durant lequel le plan de mesures modifié doit être mis en œuvre.
 
-###### Art. 9g[^21] Adaptation du plan de mesures en cas de modifications apportées à l’installation stationnaire
+###### Art. 9g[^22] Adaptation du plan de mesures en cas de modifications apportées à l’installation stationnaire
 
 <sup>1</sup> Toute modification apportée à l’installation stationnaire qui a des répercussions sur les émissions diffuses de COV doit être immédiatement signalée à l’autorité cantonale.
 
 <sup>2</sup> Le plan de mesures est adapté si nécessaire.
 
-###### Art. 9h[^22] Preuve à fournir pour l’exonération de la taxe liée à des mesures prises pour réduire les émissions
+###### Art. 9h[^23] Preuve à fournir pour l’exonération de la taxe liée à des mesures prises pour réduire les émissions
 
 <sup>1</sup>
 
 Quiconque désire bénéficier d’une exonération de la taxe au sens de l’art. 35*a*, al. 4, LPE doit prouver chaque année que les conditions d’exonération au sens de l’art. 9 sont remplies. Il faut en particulier prouver que:
 
-- a. l’installation stationnaire remplit les exigences de l’annexe 3; ou que
-- b.[^23] les mesures prévues dans le plan de mesures approuvé pour l’exercice concerné ont été mises en œuvre dans les délais et que l’installation stationnaire remplit les autres exigences de l’annexe 3.
+- a. l’installation stationnaire remplit les exigences de l’annexe 3, ou que
+- b.[^24] les mesures prévues dans le plan de mesures approuvé pour l’exercice concerné ont été mises en œuvre dans les délais et que l’installation stationnaire remplit les autres exigences de l’annexe 3.
 
 <sup>2</sup> La preuve doit être remise en même temps que le bilan de COV.
 
 <sup>3</sup> Si la preuve ne peut être fournie, les COV utilisés dans l’installation stationnaire ne sont pas exonérés pour l’exercice concerné.
 
-###### Art. 9i[^24] Prolongation du délai pour les cas de rigueur
+###### Art. 9i[^25] Prolongation du délai pour les cas de rigueur
 
 <sup>1</sup> La DGD peut, sur demande, prolonger au plus tard jusqu’à la fin de la période de validité les délais prévus pour mettre en œuvre les mesures contenues dans le plan de mesures visé à l’art. 9*d* si la mise en œuvre de ces mesures dans les délais impartis compromet l’existence de l’entreprise qui exploite l’installation sans qu’il y ait faute de sa part.
 
@@ -227,7 +227,7 @@ La demande de prolongation du délai doit contenir notamment les informations su
 
 <sup>4</sup> La demande doit être remise à l’autorité cantonale au plus tard quatre mois avant la fin de l’exercice concerné.
 
-###### Art. 9j[^25] Moment de l’exonération pour les nouvelles installations stationnaires
+###### Art. 9j[^26] Moment de l’exonération pour les nouvelles installations stationnaires
 
 Les nouvelles installations stationnaires qui remplissent les conditions fixées à l’art. 9 sont exonérées de la taxe:
 
@@ -236,7 +236,7 @@ Les nouvelles installations stationnaires qui remplissent les conditions fixées
 
 ###### Art. 10 Bilan de COV
 
-<sup>1</sup> Quiconque désire bénéficier d’une exonération de la taxe en vertu de l’art. 35*a*, al. 3, let. c, ou al. 4 LPE, ou d’une autorisation d’acquérir des COV temporairement non soumis à la taxe (art. 21) doit tenir une comptabilité des COV et établir un bilan de COV.[^26]
+<sup>1</sup> Quiconque désire bénéficier d’une exonération de la taxe en vertu de l’art. 35*a*, al. 3, let. c, ou al. 4 LPE, ou d’une autorisation d’acquérir des COV temporairement non soumis à la taxe (art. 21) doit tenir une comptabilité des COV et établir un bilan de COV.[^27]
 
 <sup>2</sup>
 
@@ -269,7 +269,7 @@ La créance fiscale naît:
 
 ###### Art. 13 Déclaration de taxe
 
-<sup>1</sup> Les producteurs qui mettent sur le marché ou utilisent eux-mêmes des COV, ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2) doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au 25 du mois suivant le jour où naît la créance fiscale.[^27]
+<sup>1</sup> Les producteurs qui mettent sur le marché ou utilisent eux-mêmes des COV, ainsi que les personnes qui pratiquent le commerce de gros de COV et qui sont autorisées à acquérir des COV temporairement non soumis à la taxe (art. 21, al. 2) doivent remettre une déclaration de taxe à la Direction générale des douanes jusqu’au 25 du mois suivant le jour où naît la créance fiscale.[^28]
 
 <sup>2</sup> Les personnes qui sont astreintes à s’acquitter ultérieurement de la taxe selon l’art. 22, al. 2, doivent remettre une déclaration de taxe à l’autorité cantonale compétente dans les six mois qui suivent la clôture de l’exercice.
 
@@ -277,7 +277,7 @@ La créance fiscale naît:
 
 <sup>4</sup> La déclaration de taxe sert de base à la détermination de la taxe. La vérification par les autorités compétentes est réservée.
 
-<sup>5</sup> Quiconque remet une déclaration de taxe incomplète ou dépasse le délai imparti doit acquitter la taxe due majorée d’un intérêt moratoire.[^28]
+<sup>5</sup> Quiconque remet une déclaration de taxe incomplète ou dépasse le délai imparti doit acquitter la taxe due majorée d’un intérêt moratoire.[^29]
 
 ###### Art. 14 Détermination de la taxe
 
@@ -314,15 +314,15 @@ La prescription est interrompue:
 
 ###### Art. 18 Conditions de remboursement
 
-<sup>1</sup> La taxe n’est remboursée que si le bénéficiaire prouve que les COV ont été utilisés d’une manière qui les exonère de la taxe.[^29]
+<sup>1</sup> La taxe n’est remboursée que si le bénéficiaire prouve que les COV ont été utilisés d’une manière qui les exonère de la taxe.[^30]
 
 <sup>2</sup> Les bénéficiaires doivent conserver tous les documents déterminants pour le remboursement de la taxe durant les cinq ans qui suivent le dépôt de la demande de remboursement.
 
 <sup>3</sup> Si le montant est inférieur à 3000 francs, il n’est pas remboursé. Font exception à cette règle les remboursements d’au moins 300 francs pour les COV exportés.
 
-<sup>3bis</sup> Plusieurs bénéficiaires peuvent se regrouper pour formuler une demande de remboursement commune. Le montant du remboursement est versé au représentant désigné par le groupe.[^30]
+<sup>3bis</sup> Plusieurs bénéficiaires peuvent se regrouper pour formuler une demande de remboursement commune. Le montant du remboursement est versé au représentant désigné par le groupe.[^31]
 
-<sup>4</sup> Le bénéficiaire doit prouver l’acquittement de la taxe.[^31]
+<sup>4</sup> Le bénéficiaire doit prouver l’acquittement de la taxe.[^32]
 
 <sup>5</sup> Dans la mesure où elles ne concernent pas des COV exportés, les demandes de remboursement ne peuvent être déposées qu’après la clôture de l’exercice.
 
@@ -349,32 +349,32 @@ En ce qui concerne les COV exportés, la demande de remboursement doit comporter
 - b. les rapports de fabrication et des échantillons dans leur emballage original ou tout document permettant de calculer la quantité de COV exportés;
 - c. les autres renseignements demandés par la DGD pour le calcul du montant du remboursement.
 
-# Section 7 Acquisition de COV temporairement non soumis à la taxe (procédure d’engagement formel)[^32]
+# Section 7 Acquisition de COV temporairement non soumis à la taxe (procédure d’engagement formel)[^33]
 
-###### Art. 21[^33] Autorisation
+###### Art. 21[^34] Autorisation
 
 <sup>1</sup>
 
 La DGD peut autoriser des personnes à acquérir des COV temporairement non soumis à la taxe si celles-ci s’engagent, pour au moins 50 t de COV par an au total:
 
 - a. à les utiliser ou à les traiter d’une façon telle qu’ils ne puissent pénétrer dans l’environnement, ou
-- b. à les exporter.[^34]
+- b. à les exporter.[^35]
 
-<sup>1</sup> *<sup>a</sup>* …[^35]
+<sup>1</sup> *<sup>a</sup>* …[^36]
 
 <sup>1bis</sup>
 
 Elle peut aussi accorder cette autorisation à des personnes utilisant une substance figurant à l’annexe 1 de la présente ordonnance lorsqu’elles attestent:
 
 - a. que la part de cette substance représente au moins 55 % de leur consommation totale de COV;
-- b. qu’elles utilisent au moins une tonne de cette substance par an; et
-- c. que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus en moyenne.[^36]
+- b. qu’elles utilisent au moins une tonne de cette substance par an, et
+- c. que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus en moyenne.[^37]
 
-<sup>2</sup> L’autorisation peut aussi être accordée à des personnes qui pratiquent le commerce de gros de COV et qui prouvent qu’elles possèdent un stock moyen d’au moins 25 t de COV ou qu’elles vendent au moins 50 t de COV par an.[^37]
+<sup>2</sup> L’autorisation peut aussi être accordée à des personnes qui pratiquent le commerce de gros de COV et qui prouvent qu’elles possèdent un stock moyen d’au moins 25 t de COV ou qu’elles vendent au moins 50 t de COV par an.[^38]
 
 <sup>3</sup> La déclaration d’engagement ou l’attestation doit être déposée auprès de la DGD.
 
-<sup>4</sup> La DGD tient un registre public des personnes autorisées à acquérir des COV temporairement non soumis à la taxe.[^38]
+<sup>4</sup> La DGD tient un registre public des personnes autorisées à acquérir des COV temporairement non soumis à la taxe.[^39]
 
 ###### Art. 22 Décompte
 
@@ -382,15 +382,15 @@ Elle peut aussi accorder cette autorisation à des personnes utilisant une subst
 
 <sup>2</sup> Pour les COV utilisés de telle façon qu’ils ne sont pas exonérés de la taxe, la taxe doit être acquittée ultérieurement.
 
-<sup>3</sup> …[^39]
+<sup>3</sup> …[^40]
 
-<sup>4</sup> Les documents relatifs à la procédure d’acquisition de COV temporairement non soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du bilan de COV.[^40]
+<sup>4</sup> Les documents relatifs à la procédure d’acquisition de COV temporairement non soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du bilan de COV.[^41]
 
-###### Art. 22a[^41] Rectification de la déclaration en douane
+###### Art. 22a[^42] Rectification de la déclaration en douane
 
-La personne assujettie à l’obligation de déclarer qui demande une nouvelle taxation au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes[^42] doit prouver qu’une autorisation de se procurer des COV temporairement non soumis à la taxe existait au moment de la déclaration en douane initiale.
+La personne assujettie à l’obligation de déclarer qui demande une nouvelle taxation au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes[^43] doit prouver qu’une autorisation de se procurer des COV temporairement non soumis à la taxe existait au moment de la déclaration en douane initiale.
 
-###### Art. 22b[^43] Bilans de COV incomplets ou remise tardive
+###### Art. 22b[^44] Bilans de COV incomplets ou remise tardive
 
 <sup>1</sup> Si le détenteur remet un bilan de COV incomplet ou ne tient pas le délai imparti, l’autorisation délivrée au sens de l’art. 21 est suspendue pendant trois ans à partir du début de l’exercice suivant.
 
@@ -402,7 +402,7 @@ La personne assujettie à l’obligation de déclarer qui demande une nouvelle t
 
 # Section 8 Répartition du produit de la taxe
 
-###### Art. 23[^44] Principe
+###### Art. 23[^45] Principe
 
 <sup>1</sup> Les assureurs redistribuent le produit de la taxe à la population sur mandat et sous surveillance de l’OFEV.
 
@@ -414,21 +414,21 @@ La personne assujettie à l’obligation de déclarer qui demande une nouvelle t
 
 On entend par assureurs:
 
-- a. ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^45];
-- b. l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^46].
+- a. ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^46];
+- b. l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^47].
 
 <sup>5</sup>
 
 Les assureurs redistribuent le produit annuel en montants égaux à toutes les personnes qui, au cours de l’année de redistribution:
 
-- a. sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2, LAM; et
+- a. sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2, LAM, et
 - b. sont domiciliées ou résident habituellement en Suisse.
 
-<sup>6</sup> Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur pendant l’année de redistribution, les montants sont redistribués au prorata de la durée d’affiliation.[^47]
+<sup>6</sup> Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur pendant l’année de redistribution, les montants sont redistribués au prorata de la durée d’affiliation.[^48]
 
-<sup>7</sup> Les assureurs déduisent les montants des primes exigibles durant l’année de redistribution.[^48]
+<sup>7</sup> Les assureurs déduisent les montants des primes exigibles durant l’année de redistribution.[^49]
 
-###### Art. 23a[^49] Versements aux assureurs
+###### Art. 23a[^50] Versements aux assureurs
 
 <sup>1</sup> Le produit annuel est versé proportionnellement aux assureurs au plus tard le 30 juin de l’année de redistribution.
 
@@ -436,7 +436,7 @@ Les assureurs redistribuent le produit annuel en montants égaux à toutes les p
 
 <sup>3</sup> La différence entre la part versée et la somme des montants effectivement redistribués est compensée l’année suivante.
 
-###### Art. 23b[^50] Organisation
+###### Art. 23b[^51] Organisation
 
 <sup>1</sup>
 
@@ -447,9 +447,9 @@ Chaque assureur informe l’Office fédéral de la santé publique jusqu’au 20
 
 <sup>2</sup> Les assureurs informent leurs assurés du montant qui sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution.
 
-###### Art. 23c[^51] Indemnisation des assureurs
+###### Art. 23c[^52] Indemnisation des assureurs
 
-L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^52].
+L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^53].
 
 # Section 9 Dispositions finales
 
@@ -461,9 +461,9 @@ Les personnes qui produisent des COV doivent se faire enregistrer à la DGD dans
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> janvier 2000.[^53]
+<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> janvier 2000.[^54]
 
-# Disposition transitoire de la modification du 27 juin 2012[^54]
+# Disposition transitoire de la modification du 27 juin 2012[^55]
 
 La demande d’approbation du plan de mesures en vue d’une exonération de la taxe en 2013 doit être déposée au plus tard le 30 avril 2013.
 
@@ -475,10 +475,10 @@ Annexe 1
 
 ## 1 Substances
 
-| N<sup>o</sup> de tarif<sup>[^55]</sup> | Substance(s) | N<sup>o</sup>CAS |
+| N<sup>o</sup> de tarif<sup>[^56]</sup> | Substance(s) | N<sup>o</sup>CAS |
 |---|---|---|
 | 2915.2100 | **acide acétique** | 64-19-7 |
-| ex[^56] 2915.3980 | acétate de benzyle | 140-11-4 |
+| ex[^57] 2915.3980 | **acétate de benzyle** | 140-11-4 |
 | ex 2915.3980 | **acétate de 2-n-butoxyéthyle** | 112-07-2 |
 | 2915.3100 | **acétate d’éthyle** | 141-78-6 |
 | ex 2915.3980 | **acétate d’isobutyle** | 110-19-0 |
@@ -529,7 +529,7 @@ Annexe 1
 | ex 2901.1099 | **heptane** | 142-82-5 |
 | ex 2901.1099 | **hexane** | 110-54-3 |
 | ex 2905.1980 | **hexane-1-ol** | 111-27-3 |
-| ex 2914.4090 | **4-****hydroxy-4-méthylpentane-2-one**(diacétonealcool) | 123-42-2 |
+| ex 2914.4090 | **4-hydroxy-4-méthylpentane-2-one**(diacétonealcool) | 123-42-2 |
 | ex 2902.1999 | **D-limonène** ([R]-p-mentha-1,8-diene) | 5989-27-5 |
 | ex 2902.1999 + ex 3805.9000 | **DL-limonène**([RS]-p-mentha-1,8-diene) | 138-86-3 |
 | ex 2902.1999 | **L-limonène**([S]-p-mentha-1,8-diene, di‑penthène) D-, DL- et L-limonène d’essences terpéniques (p. ex. terpènes d’orange, dipentène) | 5989-54-8 |
@@ -539,7 +539,7 @@ Annexe 1
 | ex 2901.1099 | **2-méthylbutane** (isopentane) | 78-78-4 |
 | ex 2902.1999 | **méthylcyclohexane** | 108-87-2 |
 | ex 2901.1099 | **2-méthylpentane** (isohexane) | 107-83-5 |
-| 2914.1300 | **4-****méthylpentane-2-one** (méthyl isobutylcétone) | 108-10-1 |
+| 2914.1300 | **4-méthylpentane-2-one** (méthyl isobutylcétone) | 108-10-1 |
 | ex 2905.1490 | **2-méthylpropane-1-ol** (isobutanol) | 78-83-1 |
 | ex 2711.1390 + ex 2901.1019 | **2-méthylpropane** (isobutane) | 75-28-5 |
 | ex 2933.7900 | **N-méthyl-2-pyrrolidone** (1‑méthyl‑2‑pyrrolidone) | 872-50-4 |
@@ -557,11 +557,11 @@ Annexe 1
 | ex 2902.9099 | **triméthylbenzènes** (1,2,3‑, 1,2,4‑ et 1,3,5‑ triméthylbenzène) | 526-73-8 95-63-6 108-67-8 |
 | 2902.4190 | **o-xylène** | 95-47-6 |
 | 2902.4290 | **m-xylène** | 108-38-3 |
-| 2902.4390 | p-xylène | 106-42-3 |
+| 2902.4390 | **p-xylène** | 106-42-3 |
 
 ## 2 Groupes de substances
 
-| N<sup>o</sup> de tarif[^57] | Groupe(s) de substances | N<sup>o</sup> CAS |
+| N<sup>o</sup> de tarif[^58] | Groupe(s) de substances | N<sup>o</sup> CAS |
 |---|---|---|
 | ex 2909.4999 | **butoxypropanols**(mélanges d’isomères) | divers |
 | 2710.1291 | **éther de pétrole ainsi que essence et ses fractions**(mélanges d’hydrocarbures essentiellement non aromatiques) | divers |
@@ -580,7 +580,7 @@ Annexe 2
 
 # Liste positive des produits (mélanges et objets importés contenant des COV soumis à la taxe)
 
-| N<sup>o</sup> de tarif[^58] | Produit(s)/groupe(s) de produits |
+| N<sup>o</sup> de tarif[^59] | Produit(s)/groupe(s) de produits |
 |---|---|
 | ex 2207. | Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou plus; alcool éthylique et eaux-de-vie dénaturés de tous titres; |
 |  | non destinés à la consommation |
@@ -628,6 +628,7 @@ Annexe 2
 | 1500 | [tab]– – colorants de cuve (y compris ceux utilisables en l’état comme colorants pigmentaires) et préparations à base de ces colorants |
 | 1600 | [tab]– – colorants réactifs et préparations à base de ces colorants |
 | 1700 | [tab]– – colorants pigmentaires et préparations à base de ces colorants |
+| 1800 | [tab]– matières colorantes caroténoïdes et préparations à base de ces matières |
 |  | [tab]– – autres, y compris les mélanges de matières colorantes d’au moins deux des n<sup>os</sup> 3204.11 à 3204.19: |
 | 1910 | [tab]– – – produits selon listes dans la partie 1b |
 | 1990 | [tab]– – – autres |
@@ -726,19 +727,19 @@ Annexe 2
 | 1100 | [tab]– – de toilette (y compris ceux à usages médicaux)[tab]– – autres: |
 | 1990 | [tab]– autres (que savons ordinaires) |
 | 3000 | [tab]– produits et préparations organiques tensio-actifs destinés au lavage de la peau, sous forme de liquide ou de crème, conditionnés pour la vente au détail, même contenant du savon |
-| ex 3402. | Agents de surface organiques (autres que les savons); préparations tensio-actives, préparations pour lessives (y compris les préparations auxiliaires de lavage) et préparations de nettoyage, même contenant du savon, autres que celles du n<sup>o</sup> 3401; à l’exception des lessives prêtes à l’emploi portant les numéros de tarif 3402.2000/9000. |
-|  | [tab]– agents de surface organiques, même conditionnés pour la vente au détail: |
-|  | [tab]– – anioniques: |
-| 1110 | [tab]– – – sulfoléates |
-| 1190 | [tab]– – – autres |
+| ex 3402. | Agents de surface organiques (autres que les savons); préparations tensio-actives, préparations pour lessives (y compris les préparations auxiliaires de lavage) et préparations de nettoyage, même contenant du savon, autres que celles du n<sup>o</sup> 3401; à l’exception des lessives prêtes à l’emploi portant les numéros de tarif 3402.5000/9000 |
+|  | [tab]– agents de surface organiques anioniques, même conditionnés pour la vente au détail: |
+| 3100 | [tab]– – acides sulfoniques d’alkylbenzènes linéaires et leurs sels |
+| 3900 | [tab]– – autres |
+|  | [tab]– autres agents de surface organiques, même conditionnés pour la vente au détail: |
 |  | [tab]– – cationiques: |
-| 1210 | [tab]– – – produits selon listes dans la partie 1b |
-| 1290 | [tab]– – – autres |
+| 4110 | [tab]– – – produits selon listes dans la Partie 1 b |
+| 4190 | [tab]– – – autres |
 |  | [tab]– – non-ioniques: |
-| 1310 | [tab]– – – produits selon listes dans la partie 1b |
-| 1390 | [tab]– – – autres |
-| 1900 | [tab]– – autres |
-| 2000 | [tab]– préparations conditionnées pour la vente au détail |
+| 4210 | [tab]– – – produits selon listes dans la Partie 1 b |
+| 4290 | [tab]– – – autres |
+| 4900 | [tab]– – autres |
+| 5000 | [tab]– préparations conditionnées pour la vente au détail |
 | 9000 | [tab]– autres |
 | 3403. | Préparations lubrifiantes (y compris les huiles de coupe, les préparations pour le dégrippage des écrous, les préparations antirouille ou anticorrosion et les préparations pour le démoulage, à base de lubrifiants) et préparations des types utilisés pour l’ensimage des matières textiles, l’huilage ou le graissage du cuir, des pelleteries ou d’autres matières, à l’exclusion de celles contenant comme constituants de base 70 % ou davantage en poids d’huiles de pétrole ou de minéraux bitumineux: |
 |  | [tab]– contenant des huiles de pétrole ou de minéraux bitumineux: |
@@ -819,16 +820,6 @@ Annexe 2
 | 4000 | [tab]– additifs préparés pour ciments, mortiers ou bétons |
 | 5000 | [tab]– mortiers et bétons, non réfractaires |
 | 6000 | [tab]– sorbitol autre que celui du n<sup>o</sup> 2905.44 |
-|  | [tab]– mélanges contenant des dérivés halogénés du méthane, de l’éthane ou du propane: |
-| 7100 | [tab]– – contenant des chlorofluorocarbures (CFC), même contenant des hydrochlorofluorocarbures (HCFC), des perfluorocarbures (PFC) ou des hydrofluorocarbures (HFC) |
-| 7200 | [tab]– – contenant du bromochlorodifluorométhane, du bromotrifluorométhane ou des dibromotétrafluoroéthanes |
-| 7300 | [tab]– – contenant des hydrobromofluorocarbures (HBFC) |
-| 7400 | [tab]– – contenant des hydrochlorofluorocarbures (HCFC), même contenant des perfluorocarbures (PFC) ou des hydrofluorocarbures (HFC), mais ne contenant pas de chlorofluorocarbures (CFC) |
-| 7500 | [tab]– – contenant du tétrachlorure de carbone |
-| 7600 | [tab]– – contenant du trichloroéthane-1,1,1 (méthylchloroforme) |
-| 7700 | [tab]– – contenant du bromométhane (bromure de méthyle) ou du bromochlorométhane |
-| 7800 | [tab]– – contenant des perfluorocarbures (PFC) ou des hydrofluorocarbures (HFC), mais ne contenant pas de chlorofluorocarbures (CFC) ou d’hydrochlorofluorocarbures (HCFC) |
-| 7900 | – – autres |
 |  | [tab]– marchandises mentionnées dans la note 3 de sous-positions du présent chapitre: |
 | 8100 | [tab]– – contenant de l’oxiranne (oxyde d’éthylène) |
 | 8200 | [tab]– – contenant des polybromobiphényles (PBB), des polychloroterphényles (PCT) ou des polychlorobiphényles (PCB) |
@@ -838,8 +829,10 @@ Annexe 2
 | 8600 | [tab]– – contenant du pentachlorobenzène (ISO) ou du hexachlorobenzène (ISO) |
 | 8700 | [tab]– – contenant de l’acide perfluorooctane sulfonique, ses sels, des perfluorooctane sulfonamides, ou du fluorure de perfluorooctane sulfonyle |
 | 8800 | [tab]– – contenant des éthers tétra-, penta-, hexa-, hepta- ou octabromodiphényliques |
+| 8900 | [tab]– – contenant des paraffines chlorées à chaîne courte |
 |  | [tab]– autres: |
 | 9100 | [tab]– – mélanges et préparations constitués essentiellement de méthylphosphonate de (5-éthyl-2-méthyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)méthyle et de méthyle et de méthylphosphonate de bis[(5-éthyl-2-méthyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)méthyle] |
+| 9200 | [tab]– – esters de polyglycol d’acide méthylphosphonique |
 |  | [tab]– – autres: |
 |  | [tab]– – – préparations à usages pharmaceutiques, préparations pour les industries alimentaires: |
 | 9911 | [tab]– – – – produits selon listes dans la Partie 1 b |
@@ -863,6 +856,30 @@ Annexe 2
 | 9090 | [tab]– – autres |
 | 3826. | Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de minéraux bitumineux ou en contenant moins de 70 % en poids: |
 | 0090 | [tab]– autres |
+| 3827. | Mélanges contenant des dérivés halogénés du méthane, de l’éthane <br>ou du propane, non dénommés ni compris ailleurs: |
+|  | [tab]– contenant des chlorofluorocarbures (CFC), même contenant des hydrochlorofluorocarbures (HCFC), des perfluorocarbures (PFC) ou des hydrofluorocarbures (HFC); contenant des hydrobromofluorocarbures (HBFC); contenant du tétrachlorure de carbone; contenant du 1,1,1-trichloroéthane (méthylchloroforme): |
+| 1100 | [tab]– – contenant des chlorofluorocarbures (CFC), même contenant <br>des hydrochlorofluorocarbures (HCFC), des perfluorocarbures (PFC) <br>ou des hydrofluorocarbures (HFC) |
+| 1200 | [tab]– – contenant des hydrobromofluorocarbures (HBFC) |
+| 1300 | [tab]– – contenant du tétrachlorure de carbone |
+| 1400 | [tab]– – contenant du 1,1,1-trichloroéthane (méthylchloroforme) |
+| 2000 | [tab]– contenant du bromochlorodifluorométhane (halon-1211), du bromotrifluorométhane (halon-1301) ou des dibromotétrafluoroéthanes (halon-2402) |
+|  | [tab]– contenant des hydrochlorofluorocarbures (HCFC), même contenant <br>des perfluorocarbures (PFC) ou des hydrofluorocarbures (HFC), mais ne contenant pas de chlorofluorocarbures (CFC): |
+| 3100 | [tab]– – contenant des substances des n°s 2903.41 à 2903.48 |
+| 3200 | [tab]– – autres, contenant des substances des n°s 2903.71 à 2903.75 |
+| 3900 | [tab]– – autres |
+| 4000 | [tab]– contenant du bromure de méthyle (bromométhane) ou du bromochlorométhane |
+|  | [tab]– contenant du trifluorométhane (HFC-23) ou des perfluorocarbures (PFC) mais ne contenant pas de chlorofluorocarbures (CFC) ou d’hydrochlorofluorocarbures (HCFC): |
+| 5100 | [tab]– – contenant du trifluorométhane (HFC-23) |
+| 5900 | [tab]– – autres |
+|  | [tab]– contenant d’autres hydrofluorocarbures (HFC) mais ne contenant pas <br>de chlorofluorocarbures (CFC) ou d’hydrochlorofluorocarbures (HCFC): |
+| 6100 | [tab]– – contenant en masse 15 % ou plus de 1,1,1-trifluoroéthane (HFC-143a) |
+| 6200 | [tab]– – autres, non mentionnés dans la sous-position ci-dessus, contenant en masse 55 % ou plus de pentafluoroéthane (HFC-125) mais ne contenant pas de dérivés fluorés non saturés des hydrocarbures acycliques (HFO) |
+| 6300 | [tab]– – autres, non mentionnés dans les sous-positions ci-dessus, contenant en masse 40 % ou plus de pentafluoroéthane (HFC-125) |
+| 6400 | [tab]– – autres, non mentionnés dans les sous-positions ci-dessus, contenant <br>en masse 30 % ou plus de 1,1,1,2-tétrafluoroéthane (HFC-134a) mais <br>ne contenant pas de dérivés fluorés non saturés des hydrocarbures acycliques (HFO) |
+| 6500 | [tab]– – autres, non mentionnés dans les sous-positions ci-dessus, contenant <br>en masse 20 % ou plus de difluorométhane (HFC-32) et 20 % ou plus <br>de pentafluoroéthane (HFC-125) |
+| 6800 | [tab]– – autres, non mentionnés dans les sous-positions ci-dessus, contenant <br>des substances des n°s 2903.41 à 2903.48 |
+| 6900 | [tab]– – autres |
+| 9000 | [tab]– autres |
 | 3901. | Polymères de l’éthylène, sous formes primaires: |
 | 1000 | [tab]– polyéthylène d’une densité inférieure à 0,94 |
 | 2000 | [tab]– polyéthylène d’une densité égale ou supérieure à 0,94 |
@@ -918,10 +935,12 @@ Annexe 2
 | 3907. | Polyacétals, autres polyéthers et résines époxydes, sous formes primaires; polycarbonates, résines alkydes, polyesters allyliques et autres polyesters, sous formes primaires: |
 |  | [tab]– polyacétals: |
 | 1010 | [tab]– – produits selon listes dans la partie 1b |
-| 1090 | [tab]– – autres: |
-|  | [tab]– autres polyéthers |
-| 2010 | [tab]– – produits selon listes dans la partie 1b |
-| 2090 | [tab]– – autres |
+| 1090 | [tab]– – autres |
+|  | [tab]– autres polyéthers: |
+| 2100 | [tab]– – méthylphosphonate de bis(polyoxyéthylène) |
+|  | [tab]– – autres: |
+| 2910 | [tab]– – – produits selon listes dans la Partie 1 b |
+| 2990 | [tab]– – – autres |
 |  | [tab]– résines époxydes: |
 | 3010 | [tab]– – produits selon listes dans la partie 1b |
 | 3090 | [tab]– – autres |
@@ -955,6 +974,7 @@ Annexe 2
 |  | [tab]– résines de pétrole, résines de coumarone, résines d’indène, résines de coumarone-indène et polyterpènes: |
 | 1010 | [tab]– – dispersés ou dissous dans un milieu non aqueux |
 | 1090 | [tab]– – autres |
+| 2000 | [tab]– poly(1,3-phénylène méthylphosphonate) |
 |  | [tab]– autres: |
 | 9010 | [tab]– – produits selon listes dans la partie 1b |
 | 9090 | [tab]– – autres |
@@ -978,7 +998,7 @@ Annexe 2
 |  | [tab]– autres: |
 | 9010 | [tab]– – produits selon listes dans la partie 1b |
 | 9090 | [tab]– – autres |
-| 3914. | Echangeurs d’ions à base de polymères des n<sup>os</sup> 3901 à 3913, sous formes primaires: |
+| 3914. | Échangeurs d’ions à base de polymères des n<sup>os</sup> 3901 à 3913, sous formes primaires: |
 | 0010 | [tab]– produits selon listes dans la partie 1b |
 | 0090 | [tab]– autres |
 
@@ -1012,7 +1032,7 @@ Tous les processus impliquant des COV doivent être optimisés afin de réduire 
 
 <sup>7</sup> Le système d’évacuation des effluents gazeux doit faire l’objet d’un plan de maintenance tenu à jour, qui définit en particulier comment garantir:
 
-- a. l’étanchéité du système d’évacuation des effluents gazeux; et
+- a. l’étanchéité du système d’évacuation des effluents gazeux, et
 - b. le remplacement rapide des composants critiques pour le système.
 
 <sup>8</sup> Dans la mesure où l’état de la technique et les conditions d’exploitation le permettent et pour autant que cela soit économiquement supportable, la ventilation des locaux d’exploitation avec un apport d’air mécanique doit fonctionner de telle sorte qu’il y ait une dépression lorsqu’un bâtiment de production:
@@ -1051,7 +1071,7 @@ Les récipients contenant des COV doivent être équipés d’un dispositif de f
 | – Séchage et cuisson lors de travaux d’impression, de contrecollage et de revêtement | – En système fermé |
 | – Nettoyage de récipients, de produits et de pièces<sup>a</sup> et nettoyage en général | – Nettoyage à l’eau ou avec des détergents sans COV dans la mesure où l’état de la technique le permet. Les exigences suivantes s’appliquent en cas d’utilisation de COV:– Lorsque le nettoyage a lieu plusieurs fois par semaine: uniquement en systèmes fermés avec traitement (externe) des déchets de solvants– L’ouverture de l’installation de nettoyage pour retirer les récipients, produits et pièces nettoyés doit être synchronisée avec le démarrage de l’aspiration vers l’installation d’épuration pour qu’aucune émission de COV ne s’échappe dans la pièce et dans l’environnement– Nettoyage et séchage manuels hors système fermé uniquement dans des locaux fermés avec évacuation des effluents gazeux vers l’installation d’épuration; asservissement du système de fermeture du bac de nettoyage immédiatement après le nettoyage– Entreposage des ustensiles de nettoyage contaminés avec des solvants dans des récipients fermés |
 | – Entreposage | – Dans des récipients fermés ou en système fermé; équilibrage de la pression en dirigeant les effluents gazeux vers l’installation d’épuration ou au moyen d’une soupape de contrepression |
-| – Elimination | – Par une conduite menant au centre d’élimination ou dans des récipients fermés |
+| – Élimination | – Par une conduite menant au centre d’élimination ou dans des récipients fermés |
 | <sup>a</sup> Lorsque des COV halogénés sont utilisés, l’annexe 2, ch. 87, OPair s’applique. |  |
 
 ### 13 Exigences équivalentes
@@ -1068,59 +1088,60 @@ Sur demande, les exigences de la présente annexe peuvent être remplacées par 
 
 [^1]: RS 814.01
 [^2]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^3]: Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012, (RO 2011 1951).
-[^5]: Nouvelle expression selon le ch. I a de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^10]: RS 814.318.142.1
-[^11]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 573).
+[^3]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
+[^4]: Introduite par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012, (RO 2011 1951).
+[^6]: Nouvelle expression selon le ch. I a de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785). Il a été tenu compte de cette mod. dans tout le texte.
+[^7]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^11]: RS 814.318.142.1
+[^12]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 573).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 573).
-[^15]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 573).
 [^16]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 28 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4923).
-[^18]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^19]: Introduit par le ch. I de l’O du 27 juin 2012 (RO 2012 3785). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
-[^20]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^17]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DETEC du 28 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4923).
+[^19]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^20]: Introduit par le ch. I de l’O du 27 juin 2012 (RO 2012 3785). Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
 [^21]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
 [^22]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
-[^24]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
+[^23]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
 [^25]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^28]: Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
-[^30]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^26]: Introduit par le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^29]: Introduit par le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
+[^31]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3117).
-[^35]: Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049). Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 1er janv. 2013 (RO 2012 3785).
-[^36]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
-[^38]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^39]: Abrogé par le ch. I de l’O du 2 avr. 2008, avec effet au 1er juin 2008 (RO 2008 1765).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^41]: Introduit par le ch. 43 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^42]: RS 631.0
-[^43]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er juin 2008 (RO 2008 1765).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012, sauf la 1re phrase de l’al. 7, en vigueur depuis le 1er janv. 2011 (RO 2011 1951).
-[^45]: RS 832.10
-[^46]: RS 833.1
-[^47]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3117).
+[^36]: Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049). Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 1er janv. 2013 (RO 2012 3785).
+[^37]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5953).
+[^39]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^40]: Abrogé par le ch. I de l’O du 2 avr. 2008, avec effet au 1er juin 2008 (RO 2008 1765).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^42]: Introduit par l’annexe 4 ch. 43 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^43]: RS 631.0
+[^44]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er juin 2008 (RO 2008 1765).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012, sauf la 1re phrase de l’al. 7, en vigueur depuis le 1er janv. 2011 (RO 2011 1951).
+[^46]: RS 832.10
+[^47]: RS 833.1
 [^48]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^49]: Introduit par l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^50]: Anciennement art. 23a. Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 1951).
-[^51]: Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951). Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^52]: RS 641.711
-[^53]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^54]: RO 2012 3785
-[^55]: RS 632.10, annexe
-[^56]: «ex» signifie «dont»; en d’autres termes, seules les substances expressément mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
-[^57]: RS 632.10, annexe
-[^58]: RS 632.10 annexe
+[^49]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^50]: Introduit par l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^51]: Anciennement art. 23a. Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 1951).
+[^52]: Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951). Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^53]: RS 641.711
+[^54]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^55]: RO 2012 3785
+[^56]: RS 632.10, annexe
+[^57]: «ex» signifie «dont»; en d’autres termes, seules les substances expressément mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
+[^58]: RS 632.10, annexe
+[^59]: RS 632.10 annexe

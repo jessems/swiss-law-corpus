@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinance of 12 November 1997 on the Incentive Tax on Volatile Organic Compounds (OVOC)"
 short: "OVOC"
 lang: "en"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20180101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20180101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20220101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Incentive Tax on Volatile Organic Compounds
 
 (OVOC)
 
-of 12 November 1997 (Status as of 1 January 2018)
+of 12 November 1997 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -65,7 +65,7 @@ The cantons shall support the implementing authorities, unless the Confederation
 
 - a. the measures plans in accordance with Article 9*d* and revisions made to the same (Art. 9*f* and 9*g*);
 - b. the proof in accordance with Article 9*h*;
-- c. the VOC balance sheets in accordance with Article 10.
+- c. the VOC balance sheets in accordance with Article 10;
 - d.[^4] the request for an extension of the deadline in accordance with Article 9*i.*
 
 <sup>5</sup> The implementing authorities shall together receive 1.5 per cent of the total revenues (gross proceeds) in compensation for the costs they incur.
@@ -107,12 +107,10 @@ VOCs in the following mixtures and products are exempt from tax:
 
 ###### Art. 9[^9] Exemption from tax in cases of measures taken to reduce emissions
 
-<sup>1</sup>
-
 VOCs that are used in stationary installations in terms of Article 2 paragraph 1 and Annex 1 Number 32 of the Ordinance on Air Pollution Control of 16 December 1985[^10] (OAPC) are exempt from the tax if:
 
-- a. the measures taken have resulted in the annual quantity of VOC emissions from these installations being reduced by at least 50 per cent of the VOC emissions quantity allowed for the same rate of production while complying with the preventive emission limits set by Articles 3 and 4 of the OAPC; and
-- b. the air purification plant (APP) used therefor is in a good technical condition and is operational for 95 per cent of the operating time;
+- a. the measures taken have resulted in the annual quantity of VOC emissions from these installations being reduced by at least 50 per cent of the VOC emissions quantity allowed for the same rate of production while complying with the preventive emission limits set by Articles 3 and 4 of the OAPC;
+- b. the air purification plant (APP) used therefor is in a good technical condition and is operational for 95 per cent of the operating time; and
 - c. the VOC emissions of the stationary installation that are not processed by the APP (diffuse VOC emissions) are reduced in accordance with Annex 3.
 
 ###### Art. 9a[^11] Installation groups
@@ -406,7 +404,7 @@ Any person required to make a customs declaration who applies for a new customs 
 
 # Section 8 Distribution of Revenue from the Tax
 
-###### Art. 23[^44]
+###### Art. 23[^44] Principle
 
 <sup>1</sup> The insurers shall distribute the revenue from the tax to the population as instructed by and under the supervision of the Federal Office.
 
@@ -622,6 +620,7 @@ Annex 2
 | 1500 | [tab]– – vat dyes (including those usable in that state as pigments) and preparations based thereon. |
 | 1600 | [tab]– – reactive dyes and preparations based thereon. |
 | 1700 | [tab]– – pigments and preparations based thereon. |
+| 1800 | [tab]– carotenoid dyes and preparations based on these dyes |
 |  | [tab]– – other, including mixtures of dyes of at least two subheadings Nos. 3204.11 to 3204.19: |
 | 1910 | [tab]– – – products listed in Part 1b |
 | 1990 | [tab]– – – other |
@@ -632,8 +631,8 @@ Annex 2
 | 3205.0000 | Colour lakes; preparations as specified in Note 3 to this Chapter based on colour lakes |
 | 3206. | other dyes; preparations as specified in Note 3 to this Chapter, other than those of heading Nos. 3203, 3204 or 3205; inorganic products of a kind used in luminophores, whether or not chemically defined: |
 |  | [tab]– pigments and preparations based on titanium dioxide: |
-| 1100 | [tab]– – containing 80 % or more by weight of titanium dioxide calculated on the dry weight. |
 | 1900 | [tab]– – other |
+| 1100 | [tab]– – containing 80 % or more by weight of titanium dioxide calculated on the dry weight. |
 | 2000 | [tab]– pigments and preparations based on chromium compounds |
 |  | [tab]– other dyes and other preparations: |
 | 4100 | [tab]– – ultramarine and preparations based thereon |
@@ -719,19 +718,19 @@ Annex 2
 | 1100 | [tab]– – for toilet use, incl. medicated products)[tab]– – other: |
 | 1990 | [tab]– – – other (as normal soap) |
 | 3000 | [tab]– organic surface-active products and preparations to wash the skin, as a liquid or cream, and for retail sale, whether or not containing soap |
-| ex 3402. | Organic surface-active agents (other than soap); organic surface-active agents surface-active agents and washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No 3401; *with the exception of conditioned textile dete**r**gents with the tariff numbers 3402.2000/9000.* |
-|  | [tab]– organic surface-active agents, whether or not put up for retail sale: |
-|  | [tab]– – anionic: |
-| 1110 | [tab]– – – sulfo-oleates |
-| 1190 | [tab]– – – other |
+| ex 3402. | Organic surface-active agents (other than soap); organic surface-active agents and washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading No 3401; *with the exception of conditioned textile dete**r**gents with the tariff numbers 3402.5000/9000.* |
+|  | [tab]– anionic organic surface-active agents, whether or not put up for retail sale: |
+| 3100 | [tab]– – linear alkylbenzene sulfonic acids and their salts |
+| 3900 | [tab]– – other |
+|  | [tab]– other surface-active substances, whether or not put up for retail sale: |
 |  | [tab]– – cationic: |
-| 1210 | [tab]– – – products listed in Part 1b |
-| 1290 | [tab]– – – other |
+| 4110 | [tab]– – – products listed in Part 1b |
+| 4190 | [tab]– – – other |
 |  | [tab]– – non-ionic: |
-| 1310 | [tab]– – – products listed in Part 1b |
-| 1390 | [tab]– – – other |
-| 1900 | [tab]– – other |
-| 2000 | [tab]– preparations put up for retail sale |
+| 4210 | [tab]– – – products listed in Part 1b |
+| 4290 | [tab]– – – other |
+| 4900 | [tab]– – other |
+| 5000 | [tab]– preparations put up for retail sale |
 | 9000 | [tab]– other |
 | 3403. | Lubricating preparations (including cutting-oil preparations, bolt or nut release preparations, anti-rust or anti-corrosion preparations and mould release preparations, based on lubricants) and preparations of a kind used for the oil or grease treatment of textile materials, leather, fur skins or other materials, but excluding preparations containing, as basic constituents, 70% or more by weight of petroleum oils or oils obtained from bituminous materials: |
 |  | [tab]– containing petroleum oils or oils obtained from bituminous materials: |
@@ -811,16 +810,7 @@ Annex 2
 | 4000 | [tab]– prepared additives for cement, mortars or concretes |
 | 5000 | [tab]– non-refractory mortars and concretes |
 | 6000 | [tab]– sorbitol other than that of subheading No 2905.44 |
-|  | [tab]– mixtures containing halogenated derivatives of methane, ethane or propane: |
-| 7100 | [tab]– – containing chlorinated fluorocarbons (CFC), including partially halogented fluorochlorocarbons (HCFC), perfluorinated hydrocarbons or partially fluorinated hydrocarbons (PFH) |
-| 7200 | [tab]– – containing bromochlorodifluoromethane, bromotrifluoromethane or dibromotetrafluorethane |
-| 7300 | [tab]– – containing partially halogenated bromo-fluorocarbons |
-| 7400 | [tab]– – containing partially halogenated chlorofluorocarbons (HCFC), including perfluorinated hydrocarbons (PFH) or partially fluorinated hydrocarbons, but not containing fluor chlorocarbons (CFC) |
-| 7500 | [tab]– – containing carbon tetrachloride |
-| 7600 | [tab]– – containing 1,1,1-trichlorethane (methyl chloroform) |
-| 7700 | [tab]– – containing bromomethane (methyl bromide) or bromo chloromethane |
-| 7800 | [tab]– – containing perfluorinated hydrocarbons (PFH) or partially fluorinated hydrocarbons (HFC), but not containing fluorochlorocarbons (CFC) or partially halogented fluorcarbons (HCFC) |
-| 7900 | [tab]– – other |
+|  | [tab]– goods mentioned in sub-number Note 3 to this Chapter |
 | 8100 | [tab]– – containing oxirane (ethylene oxide) |
 | 8200 | [tab]– – containing polychlorinated biphenyls (PCB), polychlorinated terphenyls (PCT) or polybrominated biphenyls (PBB) |
 | 8300 | [tab]– – containing tris(2,3-dibrompropyl) phosphate |
@@ -829,8 +819,10 @@ Annex 2
 | 8600 | [tab]– – containing pentachlorobenzene (ISO) or hexachlorobenzene (ISO) |
 | 8700 | [tab]– – containing perfluorooctansulfonic acid, ist salts, perfluorooctansulfonamide or perfluorooctansulfonyl fluoride |
 | 8800 | [tab]– – containing tetra-, penta-,hexa-, hepta-or octabromodiphenyl ether |
+| 8900 | [tab]– – containing short-chain chlorinated paraffins |
 |  | [tab]– other: |
 | 9100 | [tab]– – mixtures and preparations consisting primarily of (5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl-methyl methylphosphonate and bis [(5-ethyl-2-methyl-2-oxido-1,3,2-dioxaphosphinan-5-yl)methyl] methylphosphonate |
+| 9200 | [tab]– – polyglycolester of methylphosphonic acid |
 |  | – – other: |
 |  | [tab]– – preparations for pharmaceutical use, preparations for food stuffs: |
 | 9911 | [tab]– – – products listed in Part 1b |
@@ -854,6 +846,30 @@ Annex 2
 | 9090 | – – other |
 | 3826. | Biodiesel and its mixtures, not containing or containing less than 70 % by weight of petroleum oils or oils obtained from bituminous minerals: |
 | 0090 | [tab]– other |
+| 3827. | Mixtures containing halogenated derivatives of methane, ethane or propane, not mentioned or included elsewhere: |
+|  | [tab]– containing chlorinated fluorocarbons (CFC), including partially halogenated fluorochlorocarbons (HCFC), perfluorinated hydrocarbons or partially fluorinated hydrocarbons (PFH); containing partially halogenated bromo-fluorocarbons (HBFC); containing carbon tetrachloride; containing 1,1,1-trichlorethane (methyl chloroform): |
+| 1100 | [tab]– – containing fluorochlorocarbons (CFC), including partially halogented fluorochlorocarbons (HCFC), perfluorinated carbons or partially fluorinated hydrocarbons (PFH) |
+| 1200 | [tab]– – containing partially halogenated bromo-fluorocarbons (HBFC) |
+| 1300 | [tab]– – containing carbon tetrachloride |
+| 1400 | [tab]– – containing 1,1,1-trichlorethane (methyl chloroform) |
+| 2000 | [tab]– containing bromochlorodifluoromethane (Halon 1211), bromotrifluoromethane (Halon 1301) or 1,2- dibromotetrafluorethane (Halon 2402) |
+|  | [tab]– containing partially halogenated chlorofluorocarbons (HCFC), including perfluorocarbons (PFC) or partially fluorinated hydrocarbons, but not containing chlorofluorocarbons (CFC) |
+| 3100 | [tab]– – containing substances under numbers 2903.41 to 2903.48 |
+| 3200 | [tab]– – other, containing substances under numbers 2903.71 to 2903.75 |
+| 3900 | [tab]– – other |
+| 4000 | [tab]– containing bromomethane (methyl bromide) or bromochloromethane |
+|  | [tab]– containing fluoroform (HFC-23) or perfluorocarbons (PFC) but not containing chlorofluorocarbons (CFC) or partially halogenated hydro-chlorofluorocarbons (HCFC): |
+| 5100 | [tab]– – containing fluoroform (HFC-23) |
+| 5900 | [tab]– – other |
+|  | [tab]– partially fluorinated hydrocarbons (HFC) but not containing chlorofluorocarbons (FCC) or partially halogenated hydrochlorofluorocarbons (HCFC): |
+| 6100 | [tab]– – containing 15 per cent or more by weight of 1,1,1 trifluoroethane (HFC-143a) |
+| 6200 | [tab]– – other, not mentioned in the above sub-number, 55 per cent or more by weight of pentafluoroethane (HFC-125) but not containing fluoroderivatives of unsaturated acyclic hydrocarbons (HFO) |
+| 6300 | [tab]– – other, not mentioned in the above sub-numbers, containing 40 per cent or more by weight of pentafluoroethane (HFC-125) |
+| 6400 | [tab]– – other, not mentioned in the above sub-numbers, 30 per cent or more by weight of 1,1,1,2 tetrafluoroethane (HFC-134a) but not containing fluoroderivatives of unsaturated acyclic hydrocarbons (HFO) |
+| 6500 | [tab]– – other, not mentioned in the above sub-numbers, containing 20 per cent or more by weight of difluoromethane (HFC-32) and 20 per cent or more by weight of pentafluoroethane (HFC-125) |
+| 6800 | [tab]– – other, not mentioned in the above sub-numbers, containing substances under numbers 2903.41 to 2903.48 |
+| 6900 | [tab]– – other |
+| 9000 | [tab]– other |
 | 3901. | Polymers of ethylene, in primary forms: |
 | 1000 | [tab]– polyethylene having a specific gravity of less than 0.94 |
 | 2000 | [tab]– polyethylene having a specific gravity of 0.94 or more |
@@ -911,8 +927,10 @@ Annex 2
 | 1010 | [tab]– – products listed in Part 1b |
 | 1090 | [tab]– – other |
 |  | [tab]– other polyethers: |
-| 2010 | [tab]– – products listed in Part 1b |
-| 2090 | [tab]– – other |
+| 2100 | – – bis(polyoxyethylene) methylphosphonate |
+|  | – – other |
+| 2910 | [tab]– – products listed in Part 1b |
+| 2990 | [tab]– – other |
 |  | [tab]– epoxide resins: |
 | 3010 | [tab]– – products listed in Part 1b |
 | 3090 | [tab]– – other |
@@ -947,6 +965,7 @@ Annex 2
 |  | [tab]– petroleum resins, coumarone, indene or coumaro-indene resins and polyterpenes: |
 | 1010 | [tab]– – dispersed or dissolved in non-aqueous medium |
 | 1090 | [tab]– – other |
+| 2000 | [tab]– poly(1,3-phenylene methyl phosphonate) |
 |  | [tab]– other: |
 | 9010 | [tab]– – products listed in Part 1b |
 | 9090 | – – other |
@@ -1060,7 +1079,7 @@ The requirements in terms of this Annex may on request be replaced by other requ
 
 [^1]: SR 814.01
 [^2]: Amended by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^3]: The name of this administrative unit was modified on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (AS 2015 3989).
+[^3]: The name of this administrative unit was changed on 1 Jan. 2022 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (AS 2015 3989).
 [^4]: Inserted by No I of the O of 25 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 5953).
 [^5]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
 [^6]: Expression in accordance with No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785). This amendment has been made throughout the text.
@@ -1076,7 +1095,7 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^16]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^17]: Amended by No I of the DETEC Ordinance of 28 Nov. 2016, in force since 1 Jan. 2017 (AS 2016 4923).
 [^18]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^19]:
+[^19]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^20]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^21]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^22]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
@@ -1089,8 +1108,8 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^29]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^30]: Inserted by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^31]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
-[^32]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 ( AS 1999 604)
-[^33]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 ( AS 1999 604)
+[^32]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^33]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
 [^34]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117)
 [^35]: Inserted by No I of the O of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of the O of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
 [^36]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
@@ -1098,7 +1117,7 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^38]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
 [^39]: Repealed by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
 [^40]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^41]: Inserted by Annex 4 No. 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^41]: Inserted by Annex 4 No 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
 [^42]: SR 631.0
 [^43]: Inserted by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
 [^44]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012, with the exception of para. 7 first sentence, in force since 1 Jan. 2011 (AS 2011 1951).
@@ -1110,9 +1129,9 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^50]: Originally Art. 23a. Inserted by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
 [^51]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
 [^52]: SR 641.711
-[^53]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^53]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
 [^54]: AS 2012 3785
 [^55]: SR 632.10 Annex
 [^56]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
 [^57]: SR 632.10 Annex
-[^58]: SR 632.10 Annex
+[^58]: SR 632.10, Annex
