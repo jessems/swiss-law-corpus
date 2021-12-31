@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung des Regierungsrates über die berufliche Grundbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189639/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/214091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates über die berufliche
 Grundbildung (BbG)
-vom 25. November 2014 (Stand 1. August 2020)
+vom 25. November 2014 (Stand 1. Januar 2022)
 
 1. Unterricht an den Berufsfachschulen
 § 1
@@ -27,7 +27,7 @@ wird;
 3.
 sich auf die Wiederholung eines Abschlusses vorbereitet;
 4.
-sich mit Bewilligung des Amtes auf einen Abschluss nach Artikel 32 der Verordnung des Bundesrates über die Berufsbildung1) vorbereitet.
+sich mit Bewilligung des Amtes auf einen Abschluss nach Art. 32 der Verordnung des Bundesrates über die Berufsbildung1) vorbereitet.
 2 Frei- und Stützkurse können an der Stammschule oder an einer anderen kantonalen
 Berufsfachschule besucht werden.
 § 2
@@ -112,7 +112,7 @@ Krankheit und Unfall, welche den Schulbesuch ausschliessen;
 Notfallarbeiten im Ausbildungsbetrieb, wenn das übrige Personal ebenfalls
 dafür eingesetzt wird;
 Betriebsferien bis maximal zwei Wochen;
-ausserschulische Jugendarbeit im Rahmen von Artikel 329e OR 1).
+ausserschulische Jugendarbeit im Rahmen von Art. 329e OR1).
 
 § 10
 Disziplinarmassnahmen
@@ -122,16 +122,16 @@ unentschuldigt dem Unterricht fern bleiben, disziplinarisch bestrafen und insbes
 2. * zusätzliche Aufgaben;
 3. * Wegnahme von den Unterricht störenden Gegenständen für die Dauer des Unterrichts;
 4. * Ausschluss vom laufenden Unterricht;
-5. * Geldbussen bis 50 Franken.
-1bis Nach Anordnung einer Geldbusse gemäss Absatz 1 Ziffer 5 erlässt der Rektor
-oder die Rektorin auf Verlangen einen anfechtbaren Entscheid. *
+5. * Geldbussen bis Fr. 50.
+1bis Nach Anordnung einer Geldbusse gemäss Abs. 1 Ziff. 5 erlässt der Rektor oder
+die Rektorin auf Verlangen einen anfechtbaren Entscheid. *
 2 Der Rektor oder die Rektorin kann folgende Disziplinarmassnahmen unter gleichzeitiger Mitteilung an die Lehrvertragsparteien verhängen: *
 1. * schriftlicher Verweis;
 2. * vorübergehende Wegweisung aus Unterricht, Freifächern, Exkursionen oder
 Schulanlässen;
 3. * …
 4.
-Geldbussen bis 200 Franken;
+Geldbussen bis Fr. 200;
 5.
 letzte Warnung (Ultimatum);
 6.
@@ -386,7 +386,9 @@ Grundsatz
 ist der Ausbildungsort massgebend (Lernortsprinzip).
 § 36
 Kurse für Berufsbildner und -bildnerinnen
-1 Das Amt legt den kantonalen Beitrag für obligatorische Kurse von Berufsbildnern und -bildnerinnen fest.
+1 Das Amt bewilligt die obligatorischen Kurse für Berufsbildnerinnen und Berufsbildner. *
+2 Für berufsübergreifende und obligatorische Kurse für Berufsbildnerinnen und
+Berufsbildner wird ein vom Amt festgelegter Beitrag ausgerichtet. *
 § 37
 Schulkosten kantonaler Schulen
 1 Der Kanton trägt die Kosten der eigenen Berufsfachschulen.
@@ -476,6 +478,8 @@ Erlass
 § 28 Abs. 1
 § 29 Abs. 1
 § 33 Abs. 1
+§ 36 Abs. 1
+§ 36 Abs. 2
 
 Beschluss
 25.11.2014
@@ -515,6 +519,8 @@ Beschluss
 30.06.2020
 30.06.2020
 30.06.2020
+21.12.2021
+21.12.2021
 
 Inkrafttreten
 01.01.2015
@@ -554,6 +560,8 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.01.2022
+01.01.2022
 
 Änderung
 Erstfassung
@@ -593,6 +601,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Amtsblatt
 48/2014
@@ -632,5 +642,7 @@ Amtsblatt
 27/2020
 27/2020
 27/2020
+51/2021
+51/2021
 
 11
