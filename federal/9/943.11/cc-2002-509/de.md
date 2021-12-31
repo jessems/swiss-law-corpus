@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Verordnung vom 4. September 2002 über das Gewerbe der Reisenden (RGV)"
 lang: "de"
-version: "2021-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20210511/de/xml/fedlex-data-admin-ch-eli-cc-2002-509-20210511-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-509-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung<br>über das Gewerbe der Reisenden
 
-(RGV)**<sup>[^1]</sup>**
+(RGV)<sup>[^1]</sup>
 
-vom 4. September 2002 (Stand am 11. Mai 2021)
+vom 4. September 2002 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -138,7 +138,7 @@ Die kantonale Stelle entzieht der oder dem Reisenden die Bewilligung und fordert
 
 ###### Art. 12[^12] Pflichten der Reisenden
 
-<sup>1</sup> Die Reisenden müssen die auf ihren Namen ausgestellte Ausweiskarte während der Ausübung der Geschäftstätigkeit auf sich tragen. Auf Verlangen müssen sie sie der Kundschaft und den mit der Kontrolle beauftragten Organen vorweisen; dies gilt auch im Rahmen von Kontrollen durch die Eidgenössische Zollverwaltung gestützt auf Artikel 100 des Zollgesetzes vom 18. März 2005[^13].[^14]
+<sup>1</sup> Die Reisenden müssen die auf ihren Namen ausgestellte Ausweiskarte während der Ausübung der Geschäftstätigkeit auf sich tragen. Auf Verlangen müssen sie sie der Kundschaft und den mit der Kontrolle beauftragten Organen vorweisen; dies gilt auch im Rahmen von Kontrollen durch das Bundesamt für Zoll und Grenzsicherheit[^13] gestützt auf Artikel 100 des Zollgesetzes vom 18. März 2005[^14].[^15]
 
 <sup>2</sup> Sie dürfen die Ausweiskarte im Rahmen ihrer geschäftlichen Aktivitäten nur gegenüber Konsumentinnen und Konsumenten verwenden.
 
@@ -235,7 +235,7 @@ Die in Artikel 5 Absatz 2 des Gesetzes verlangten Dokumente müssen folgende Anf
 
 <sup>2</sup> Der Sicherheitsnachweis ist nach den in Anhang 2 festgelegten Periodizitäten zu erneuern. Ebenfalls erforderlich ist eine Erneuerung dann, wenn wesentliche Änderungen an der Anlage vorgenommen worden sind.
 
-<sup>2bis</sup> Die Gültigkeitsdauer der Sicherheitsnachweise, die vor dem Inkrafttreten dieser Bestimmung erstellt wurden, wird automatisch um sechs Monate verlängert.[^15]
+<sup>2bis</sup> Die Gültigkeitsdauer der Sicherheitsnachweise, die vor dem Inkrafttreten dieser Bestimmung erstellt wurden, wird automatisch um sechs Monate verlängert.[^16]
 
 <sup>3</sup>
 
@@ -247,7 +247,7 @@ Vom Sicherheitsnachweis befreit sind:
 - d. Bühnen mit weniger als 100 m<sup>2</sup> Grundfläche;
 - e. Fussböden von weniger als einem Meter Höhe;
 - f. Überdachungen von weniger als fünf Metern Höhe;
-- g.[^16]
+- g.[^17]
   aufblasbare Anlagen, es sei denn:
   - 1. deren betretbarer Bereich überschreitet die Höhe von fünf Metern,
   - 2. die Anlage verfügt über einen überdachten Bereich, der mehr als drei Meter oder, falls dessen Absinken konstruktiv verhindert wird, zehn Meter vom Ausgang entfernt ist.
@@ -258,8 +258,8 @@ Vom Sicherheitsnachweis befreit sind:
 
 Die Inspektionsstelle muss:
 
-- a. bei der Schweizerischen Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^17] akkreditiert sein;
-- [tab] a<sup>bis</sup>.[^18] für eine Anlagenart nach Anhang 2 bei einer ausländischen Akkreditierungsstelle akkreditiert sein, die der SAS gleichwertig ist, insbesondere bei der Akkreditierungsstelle Deutschlands (DAkkS[^19]), Frankreichs (Cofrac[^20]), Österreichs (AA[^21]) oder Italiens (Accredia[^22]);
+- a. bei der Schweizerischen Akkreditierungsstelle (SAS) nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^18] akkreditiert sein;
+- [tab] a<sup>bis</sup>.[^19] für eine Anlagenart nach Anhang 2 bei einer ausländischen Akkreditierungsstelle akkreditiert sein, die der SAS gleichwertig ist, insbesondere bei der Akkreditierungsstelle Deutschlands (DAkkS[^20]), Frankreichs (Cofrac[^21]), Österreichs (AA[^22]) oder Italiens (Accredia[^23]);
 - b. von der Schweiz im Rahmen eines internationalen Abkommens anerkannt sein; oder
 - c. durch das Bundesrecht anderweitig ermächtigt oder anerkannt sein.
 
@@ -288,9 +288,9 @@ Die Inspektionsstelle trägt im Prüf- oder im Revisionsbuch folgende Angaben ei
 - f. Zeitpunkt, an dem der Sicherheitsnachweis erneuert werden muss;
 - g. Nebenbestimmungen wie Auflagen oder Ausnahmen.
 
-<sup>4</sup> Stellt sie bei der Prüfung fest, dass eine Anlage die Voraussetzungen für die Sicherheit nicht oder nicht mehr erfüllt, so meldet sie dies dem SECO.[^23]
+<sup>4</sup> Stellt sie bei der Prüfung fest, dass eine Anlage die Voraussetzungen für die Sicherheit nicht oder nicht mehr erfüllt, so meldet sie dies dem SECO.[^24]
 
-<sup>5</sup> Das SECO ist ermächtigt, Weisungen über die Ausstellung des Sicherheitsnachweises zu erlassen.[^24]
+<sup>5</sup> Das SECO ist ermächtigt, Weisungen über die Ausstellung des Sicherheitsnachweises zu erlassen.[^25]
 
 ###### Art. 24 Nachweis einer ausreichenden Haftpflichtversicherung
 
@@ -362,13 +362,13 @@ Für die Erteilung, die Verweigerung oder den Entzug der Ermächtigung für Unte
 
 <sup>1</sup> Das SECO, die zuständigen kantonalen Stellen sowie die ermächtigten Unternehmen und Branchenverbände sind für die Sicherheit der von ihnen bearbeiteten Personendaten verantwortlich. Sie treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
 
-<sup>2</sup> Die Personendaten müssen spätestens 10 Jahre nach ihrer Erhebung vernichtet werden. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^25] oder der kantonalen Archivgesetze bleiben vorbehalten.
+<sup>2</sup> Die Personendaten müssen spätestens 10 Jahre nach ihrer Erhebung vernichtet werden. Die Bestimmungen des Archivierungsgesetzes vom 26. Juni 1998[^26] oder der kantonalen Archivgesetze bleiben vorbehalten.
 
 # 7. Abschnitt: Schlussbestimmungen
 
 ###### Art. 30 Internationale Gewerbelegitimationskarte für Grossreisende
 
-<sup>1</sup> Im schweizerischen Handelsregister eingetragene Unternehmen, die für ihre Grossreisenden eine internationale Gewerbelegitimationskarte im Sinne des Internationalen Abkommens vom 3. November 1923[^26] zur Vereinfachung der Zollförmlichkeiten wünschen, können die Ausstellung der Karte mit schriftlichem Gesuch beim SECO beantragen.
+<sup>1</sup> Im schweizerischen Handelsregister eingetragene Unternehmen, die für ihre Grossreisenden eine internationale Gewerbelegitimationskarte im Sinne des Internationalen Abkommens vom 3. November 1923[^27] zur Vereinfachung der Zollförmlichkeiten wünschen, können die Ausstellung der Karte mit schriftlichem Gesuch beim SECO beantragen.
 
 <sup>2</sup> Als Grossreisende gelten Personen, die bei Geschäftsleuten, privaten oder öffentlichen Unternehmen oder Verwaltungen Bestellungen von Waren für den Wiederverkauf oder zur Verwendung im Betrieb entgegennehmen.
 
@@ -385,9 +385,9 @@ Für die Erteilung, die Verweigerung oder den Entzug der Ermächtigung für Unte
 Der erstmalige Nachweis der Sicherheit nach Artikel 21 ist innerhalb der folgenden Fristen zu erbringen:
 
 - a. für Anlagen des Schaustellgewerbes: bis zum 31. Dezember 2004;
-- b. für Anlagen des Zirkusgewerbes: bis zum 31. Dezember 2005.[^27]
+- b. für Anlagen des Zirkusgewerbes: bis zum 31. Dezember 2005.[^28]
 
-<sup>2bis</sup> Bis zur erstmaligen Erbringung des Nachweises nach Artikel 21 erfolgt der Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.[^28]
+<sup>2bis</sup> Bis zur erstmaligen Erbringung des Nachweises nach Artikel 21 erfolgt der Sicherheitsnachweis nach den geltenden kantonalen Vorschriften.[^29]
 
 <sup>3</sup>
 
@@ -395,15 +395,15 @@ Für Anlagen, die nicht über ein Prüf- oder Revisionsbuch, das die Voraussetzu
 
 - a. für Anlagen der in Anhang 2 aufgeführten Kategorien 1 und 2: bis zum 31. Dezember 2005;
 - b. für Anlagen der in Anhang 2 aufgeführten Kategorie 3: bis zum 31. Dezember 2007;
-- c. für Anlagen der in Anhang 2 aufgeführten Kategorie 4: bis zum 31. Dezember 2010.[^29]
+- c. für Anlagen der in Anhang 2 aufgeführten Kategorie 4: bis zum 31. Dezember 2010.[^30]
 
 <sup>4</sup> Bis zur Erstellung des Revisionsbuches nach Absatz 3 wird die Sicherheit von Anlagen jährlich von einer Inspektionsstelle allein auf Grund einer Sichtkontrolle geprüft. Der Nachweis der Sicherheit muss in einem Dokument ausgestellt werden, das die in Artikel 23 Absatz 3 aufgeführten Angaben enthält.
 
-<sup>5</sup> Schaustellanlagen und Zirkuszelte, die neu in der Schweiz in Verkehr gesetzt werden, müssen ab 1. Januar 2005 über ein Prüfbuch verfügen.[^30]
+<sup>5</sup> Schaustellanlagen und Zirkuszelte, die neu in der Schweiz in Verkehr gesetzt werden, müssen ab 1. Januar 2005 über ein Prüfbuch verfügen.[^31]
 
 ###### Art. 32 Aufhebung bisherigen Rechts
 
-Die Vollziehungsverordnung vom 5. Juni 1931[^31] zum Bundesgesetz über die Handelsreisenden wird aufgehoben.
+Die Vollziehungsverordnung vom 5. Juni 1931[^32] zum Bundesgesetz über die Handelsreisenden wird aufgehoben.
 
 ###### Art. 33 Inkrafttreten
 
@@ -420,7 +420,7 @@ Anhang 1
 Folgende Waren dürfen Reisende nicht vertreiben:
 
 - a. medizinische Apparate, deren Verwendung mit Risiken für die Gesundheit verbunden ist;
-- b. Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 2001[^32];
+- b. Medizinprodukte für die In-vitro-Diagnostik nach der Medizinprodukteverordnung vom 17. Oktober 2001[^33];
 - c. Waffen, wesentliche Waffenbestandteile, Munition und Munitionsbestandteile sowie Gegenstände, die auf Grund ihres Aussehens mit echten Waffen verwechselt werden können, wie Druckluft‑, CO<sub>2</sub>‑, Imitations- und Schreckschusswaffen sowie Soft Air Guns;
 - d. alkoholhaltige Getränke; erlaubt sind jedoch die Bestellungsaufnahme für vergorene Getränke sowie die Bestellungsaufnahme und der Verkauf vergorener Getränke auf dem Markt.
 
@@ -428,13 +428,13 @@ Folgende Waren dürfen Reisende nicht vertreiben:
 
 Folgende Waren dürfen Reisende aufgrund sonstiger Bestimmungen des Bundesrechts nur eingeschränkt oder gar nicht vertreiben:
 
-- a. Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren nach Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 1933[^33];
-- b. Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 1923[^34] betreffend die Lotterien und gewerbsmässigen Wetten;
-- c. Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 1977[^35];
-- d. *...*
-- e. Arzneimittel der Abgabekategorien A, B, C und D nach Artikel 23 des Heilmittelgesetzes vom 15. Dezember 2000[^36];
-- f. Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 1998[^37], Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen Deklarationsverordnung vom 3. November 1999[^38] sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 1998[^39] der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
-- g. Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 1966[^40].
+- a. Edelmetallwaren, Mehrmetallwaren, Plaquéwaren und Ersatzwaren nach Artikel 23 des Edelmetallkontrollgesetzes vom 20. Juni 1933[^34];
+- b. Lose nach den Artikeln 9 und 40 des Bundesgesetzes vom 8. Juni 1923[^35] betreffend die Lotterien und gewerbsmässigen Wetten;
+- c. Sprengmittel und pyrotechnische Gegenstände nach Artikel 15 des Sprengstoffgesetzes vom 25. März 1977[^36];
+- d. *…*
+- e. Arzneimittel der Abgabekategorien A, B, C und D nach Artikel 23 des Heilmittelgesetzes vom 15. Dezember 2000[^37];
+- f. Konsumeier nach Artikel 5 der Eierverordnung vom 7. Dezember 1998[^38], Fleisch und Konsumeier nach Artikel 2 der landwirtschaftlichen Deklarationsverordnung vom 3. November 1999[^39] sowie allenfalls andere nach Artikel 18 des Landwirtschaftsgesetzes vom 29. April 1998[^40] der Deklarationspflicht unterstellte landwirtschaftliche Erzeugnisse;
+- g. Tiere nach Artikel 21 des Tierseuchengesetzes vom 1. Juli 1966[^41].
 
 Anhang 2
 
@@ -485,31 +485,32 @@ Anhang 3
 [^10]: Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 [^11]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 [^12]: Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
-[^13]: SR 631.0
-[^14]: Fassung gemäss Anhang 3 Ziff. 3 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^15]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft seit 11. Mai 2020 (AS 2020 1509; 2021 249).
-[^16]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
-[^17]: SR 946.512
-[^18]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft seit 11. Mai 2020 (AS 2020 1509; 2021 249).
-[^19]: Steht für: Deutsche Akkreditierungsstelle
-[^20]: Steht für: Comité français d’accréditation
-[^21]: Steht für: Akkreditierung Austria
-[^22]: Steht für: Ente Italiano di Accreditamento
-[^23]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+[^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^14]: SR 631.0
+[^15]: Fassung gemäss Anhang 3 Ziff. 3 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^16]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft seit 11. Mai 2020 (AS 2020 1509; 2021 249).
+[^17]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+[^18]: SR 946.512
+[^19]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft seit 11. Mai 2020 (AS 2020 1509; 2021 249).
+[^20]: Steht für: Deutsche Akkreditierungsstelle
+[^21]: Steht für: Comité français d’accréditation
+[^22]: Steht für: Akkreditierung Austria
+[^23]: Steht für: Ente Italiano di Accreditamento
 [^24]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
-[^25]: SR 152.1
-[^26]: SR 0.631.121.1
-[^27]: Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
-[^28]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
-[^29]: Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
-[^30]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
-[^31]: [BS 10 224; AS 1956 1149 Art. 2, 1982 701 Ziff. II, 1997 1311, 2000 187 Art. 22 Abs. 1 Ziff. 26]
-[^32]: SR 812.213
-[^33]: SR 941.31
-[^34]: [BS 10 255; AS 2006 2197 Anhang Ziff. 132, 2008 3437 Ziff. II 54, 2010 1881 Anhang 1 Ziff. II 31. AS 2018 5103 Anhang Ziff. I 1]. Siehe heute: das Geldspielgesetz vom 29. Sept. 2017 (SR 935.51).
-[^35]: SR 941.41
-[^36]: SR 812.21
-[^37]: [AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V vom 26. Nov. 2003 (SR 916.371).
-[^38]: [AS 1999 2854. AS 2003 4957 Art. 15]. Heute: der V vom 26. Nov. 2003 (SR 916.51).
-[^39]: SR 910.1
-[^40]: SR 916.40
+[^25]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
+[^26]: SR 152.1
+[^27]: SR 0.631.121.1
+[^28]: Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+[^29]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+[^30]: Fassung gemäss Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+[^31]: Eingefügt durch Ziff. I der V vom 21. Jan. 2004, in Kraft seit 1. Jan. 2004 (AS 2004 753).
+[^32]: [BS 10 224; AS 1956 1149 Art. 2, 1982 701 Ziff. II, 1997 1311, 2000 187 Art. 22 Abs. 1 Ziff. 26]
+[^33]: SR 812.213
+[^34]: SR 941.31
+[^35]: [BS 10 255; AS 2006 2197 Anhang Ziff. 132, 2008 3437 Ziff. II 54, 2010 1881 Anhang 1 Ziff. II 31. AS 2018 5103 Anhang Ziff. I 1]. Siehe heute: das Geldspielgesetz vom 29. Sept. 2017 (SR 935.51).
+[^36]: SR 941.41
+[^37]: SR 812.21
+[^38]: [AS 1999 126, 2001 2513, 2002 2841. AS 2003 4947 Art. 11]. Siehe heute: Art. 4 der V vom 26. Nov. 2003 (SR 916.371).
+[^39]: [AS 1999 2854. AS 2003 4957 Art. 15]. Heute: der V vom 26. Nov. 2003 (SR 916.51).
+[^40]: SR 910.1
+[^41]: SR 916.40
