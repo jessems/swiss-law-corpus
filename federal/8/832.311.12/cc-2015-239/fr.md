@@ -4,16 +4,16 @@ sr: "832.311.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/239"
 title: "Ordonnance du 15 avril 2015 sur la sécurité des travailleurs lors de travaux en milieu hyperbare"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-239-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/239/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-239-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 832.311.12
 
-Ordonnance <br>sur la sécurité des travailleurs lors de travaux <br>en milieu hyperbare
+Ordonnance <br>sur la sécurité des travailleurs lors de travaux en milieu hyperbare
 
-du 15 avril 2015 (Etat le 1<sup>er</sup> janvier 2018)
+du 15 avril 2015 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -34,7 +34,7 @@ Sont considérés comme des travaux en milieu hyperbare:
 - a. les travaux de construction effectués dans l’air comprimé qui sont réalisés dans un espace fermé et ne nécessitent pas de plongée;
 - b. les travaux de scaphandriers, lorsque ces derniers portent un équipement de plongée et se trouvent sous la surface de l’eau.
 
-<sup>3</sup> Outre la présente ordonnance, sont également applicables: l’ordonnance du 19 décembre 1983 sur la prévention des accidents (OPA)[^2] et l’ordonnance du 29 juin 2005 sur les travaux de construction[^3].
+<sup>3</sup> Outre la présente ordonnance, sont également applicables: l’ordonnance du 19 décembre 1983 sur la prévention des accidents (OPA)[^2] et l’ordonnance du 18 juin 2021 sur les travaux de construction[^3].[^4]
 
 ###### Art. 2 Définitions
 
@@ -54,7 +54,7 @@ Au sens de la présente ordonnance, on entend par:
 
 <sup>1</sup> Les règles reconnues correspondant à l’état de la technique doivent être observées pendant toute la durée du travail en milieu hyperbare.
 
-<sup>2</sup> Sont notamment considérées comme des règles reconnues correspondant à l’état de la technique pour la sécurité du travail en milieu hyperbare: les directives publiées par la Caisse nationale suisse d’assurance en cas d’accidents (CNA) en vertu de l’art. 50, al. 3, OPA[^4] sur les valeurs admissibles pour les agents physiques au poste de travail, notamment les tables de décompression. Si d’autres tables de décompression que celles de la CNA sont appliquées, la CNA doit être consultée avant le début des travaux.
+<sup>2</sup> Sont notamment considérées comme des règles reconnues correspondant à l’état de la technique pour la sécurité du travail en milieu hyperbare: les directives publiées par la Caisse nationale suisse d’assurance en cas d’accidents (CNA) en vertu de l’art. 50, al. 3, OPA[^5] sur les valeurs admissibles pour les agents physiques au poste de travail, notamment les tables de décompression. Si d’autres tables de décompression que celles de la CNA sont appliquées, la CNA doit être consultée avant le début des travaux.
 
 # Chapitre 2 Dispositions valables pour tous les travaux en milieu hyperbare
 
@@ -85,7 +85,7 @@ Outre la déclaration d’accident ordinaire au sens de l’art. 45, al. 1, LAA,
 
 <sup>1</sup> Les travaux en milieu hyperbare sont planifiés et préparés de façon à ce que le risque d’accidents ou d’atteintes à la santé soit le plus faible possible et que les mesures de sécurité nécessaires puissent être respectées, notamment lors de l’utilisation de substances, de produits et d’équipements de travail et lors de l’application de procédés de travail.
 
-<sup>2</sup> A cet effet, l’employeur veille à ce qu’un concept de sécurité et de protection de la santé, précisant les mesures fixées dans la présente ordonnance, soit établi par écrit avant le début des travaux en milieu hyperbare.
+<sup>2</sup> À cet effet, l’employeur veille à ce qu’un concept de sécurité et de protection de la santé, précisant les mesures fixées dans la présente ordonnance, soit établi par écrit avant le début des travaux en milieu hyperbare.
 
 <sup>3</sup>
 
@@ -160,9 +160,9 @@ Le conducteur de travaux fixe:
 
 <sup>4</sup> Les spécialistes doivent avoir suivi avec succès une formation externe ou interne adaptée à leur tâche. Cette formation doit être consignée.
 
-<sup>5</sup> Les tâches des spécialistes peuvent aussi être prises en charge par le conducteur de travaux.[^5]
+<sup>5</sup> Les tâches des spécialistes peuvent aussi être prises en charge par le conducteur de travaux.[^6]
 
-###### Art. 13 Position du conducteur de travaux et des spécialistes par rapport<br>à l’entreprise
+###### Art. 13 Position du conducteur de travaux et des spécialistes par rapport à l’entreprise
 
 <sup>1</sup> L’employeur crée les conditions permettant au conducteur de travaux et aux spécialistes d’accomplir leur tâche.
 
@@ -172,7 +172,7 @@ Le conducteur de travaux fixe:
 
 ###### Art. 14 Position du conducteur de travaux par rapport à la CNA
 
-<sup>1</sup> A la demande de la CNA, le conducteur de travaux informe celle-ci de ses activités et lui donne accès aux documents. La CNA informe l’employeur.
+<sup>1</sup> À la demande de la CNA, le conducteur de travaux informe celle-ci de ses activités et lui donne accès aux documents. La CNA informe l’employeur.
 
 <sup>2</sup> La CNA conseille et soutient le conducteur de travaux.
 
@@ -185,7 +185,7 @@ Les conditions suivantes doivent être remplies aussi longtemps que des travaill
 - a. le conducteur de travaux et les spécialistes sont présents sur le chantier ou à l’emplacement de plongée et ne doivent pas être affectés à d’autres activités qui pourraient les empêcher d’accomplir leur tâche;
 - b. les médecins du travail sont atteignables en tout temps par le réseau de communication verbale.
 
-###### Art. 15a[^6] Dispositions spéciales pour les interventions des scaphandriers de police ou de sauvetage
+###### Art. 15a[^7] Dispositions spéciales pour les interventions des scaphandriers de police ou de sauvetage
 
 Un chef d’intervention, présent sur le terrain, assume la responsabilité des travaux médico-légaux, des travaux de sauvetage, de recherche et de renflouage, notamment des plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, ainsi que de la formation de plongée de base correspondante, de la formation continue et des entraînements de plongée des scaphandriers de police ou de sauvetage. Sauf disposition contraire, le chef d’intervention est réputé conducteur de travaux et spécialiste lors de la préparation et de la réalisation de ces interventions de plongée. Il peut aussi faire partie de l’équipe de plongée.
 
@@ -202,7 +202,7 @@ Les travaux en milieu hyperbare ne sont effectués que par des personnes qui:
 - c. sont en mesure de communiquer au poste de travail et savent utiliser les moyens de communication qui sont mis à leur disposition;
 - d. sont formées pour les travaux en milieu hyperbare.
 
-<sup>2</sup> L’examen d’embauche visé à l’art. 72 OPA[^7] et les examens de contrôle visés à l’art. 73 OPA attestent que l’exigence formulée à l’al. 1, let. b, est remplie.
+<sup>2</sup> L’examen d’embauche visé à l’art. 72 OPA[^8] et les examens de contrôle visés à l’art. 73 OPA attestent que l’exigence formulée à l’al. 1, let. b, est remplie.
 
 <sup>3</sup> Lorsqu’il a des réserves sur l’état de santé d’une personne, le médecin du travail qui procède à l’examen fixe à quelles conditions cette personne peut exécuter certains travaux en milieu hyperbare. En vertu de l’art. 78 OPA, l’évaluation finale de l’aptitude ou de l’aptitude conditionnelle appartient à la CNA.
 
@@ -233,7 +233,7 @@ La formation est axée sur les travaux en milieu hyperbare et comprend au moins 
 Il veille en particulier:
 
 - a. à ce qu’un essai de mise en sas ou un essai de plongée soit effectué avant le début des travaux en milieu hyperbare, sous la surveillance du conducteur de travaux ou du médecin du travail compétent;
-- b. à ce que les cinq premières interventions en milieu hyperbare soient accompagnées par une personne expérimentée; et
+- b. à ce que les cinq premières interventions en milieu hyperbare soient accompagnées par une personne expérimentée, et
 - c. à ce que le séjour en milieu hyperbare pendant les trois premières interventions ne dure que 50 % du temps de séjour généralement admissible et que le travailleur n’effectue que des travaux légers.
 
 ###### Art. 19 Formation continue
@@ -277,7 +277,7 @@ Une chambre de traitement en état de fonctionnement est à disposition sur plac
 
 <sup>4</sup> Le médecin du travail doit être atteignable dans un délai raisonnable.
 
-###### Art. 22a[^8] Garantie des premiers secours médicaux lors des interventions effectuées par des scaphandriers de police ou de sauvetage
+###### Art. 22a[^9] Garantie des premiers secours médicaux lors des interventions effectuées par des scaphandriers de police ou de sauvetage
 
 Lors des interventions effectuées par des scaphandriers de police ou de sauvetage, les premiers secours médicaux doivent être garantis par une chambre de traitement à disposition sur place au sens de l’art. 21, ou par un plan de sauvetage de qualité équivalente, notamment de l’oxygénothérapie normobare à disposition sur place et le transport vers un centre médical spécialisé dans les maladies de décompression.
 
@@ -306,7 +306,7 @@ Ont accès à la documentation:
 
 - a. les travailleurs, pour toutes les indications qui les concernent personnellement;
 - b. le médecin du travail;
-- c. les organes d’exécution de la loi du 13 mars 1964 sur le travail[^9];
+- c. les organes d’exécution de la loi du 13 mars 1964 sur le travail[^10];
 - d. la CNA.
 
 <sup>3</sup> L’employeur conserve la documentation pendant dix ans au moins.
@@ -319,7 +319,7 @@ Ont accès à la documentation:
 
 Le dossier médical contient au moins les données suivantes:
 
-- a. les résultats des examens médicaux visés aux art. 72 à 74 OPA[^10];
+- a. les résultats des examens médicaux visés aux art. 72 à 74 OPA[^11];
 - b. les résultats des examens médicaux en cas d’accidents, d’incidents ou de soupçon fondé d’une maladie professionnelle contractée dans le cadre de l’activité professionnelle;
 - c. les évènements médicaux annoncés en vertu de l’art. 16, al. 4.
 
@@ -339,7 +339,7 @@ Le dossier médical contient au moins les données suivantes:
 
 <sup>2</sup> Le document doit attester que le travailleur a exécuté des travaux en milieu hyperbare et indiquer comment, en cas d’urgence, les services de sauvetage et le médecin du travail peuvent être contactés.
 
-# Chapitre 3 Dispositions spéciales pour les travaux de construction <br>dans l’air comprimé
+# Chapitre 3 Dispositions spéciales pour les travaux de construction dans l’air comprimé
 
 ## Section 1 Généralités
 
@@ -498,7 +498,7 @@ La pression de travail n’excède pas 3,6 bars.
 
 <sup>3</sup> Deux personnes doivent être spécialisées dans les premiers secours et dans la lutte contre l’incendie; les deux domaines peuvent être assumés par la même personne.
 
-## Section 6 Travaux de construction dans l’air comprimé comportant <br>des dangers particuliers
+## Section 6 Travaux de construction dans l’air comprimé comportant des dangers particuliers
 
 ###### Art. 42 Travaux avec des explosifs
 
@@ -506,7 +506,7 @@ La pression de travail n’excède pas 3,6 bars.
 
 <sup>2</sup> Les explosions pyrotechniques sont interdites.
 
-<sup>3</sup> Les charges explosives sont préparées et mises à feu uniquement par des personnes titulaires du permis d’emploi au sens de l’art. 14, al. 1, de la loi du 25 mars 1977 sur les explosifs[^11], ou sous leur surveillance.
+<sup>3</sup> Les charges explosives sont préparées et mises à feu uniquement par des personnes titulaires du permis d’emploi au sens de l’art. 14, al. 1, de la loi du 25 mars 1977 sur les explosifs[^12], ou sous leur surveillance.
 
 <sup>4</sup> Avant chaque explosion, les personnes qui se trouvent dans la chambre de travail se rendent au moins dans le sas pour les personnes et ferment la porte du côté de la chambre de travail.
 
@@ -539,7 +539,7 @@ Après une explosion, l’accès à la chambre de travail est à nouveau autoris
 
 <sup>1</sup>
 
-Avant le début des travaux de scaphandriers ou des interventions de plongée, l’employeur ou le chef d’intervention des scaphandriers de police ou de sauvetage se renseigne sur les points suivants relatifs aux conditions de travail locales qui sont susceptibles d’impliquer des risques accrus:[^12]
+Avant le début des travaux de scaphandriers ou des interventions de plongée, l’employeur ou le chef d’intervention des scaphandriers de police ou de sauvetage se renseigne sur les points suivants relatifs aux conditions de travail locales qui sont susceptibles d’impliquer des risques accrus:[^13]
 
 - a. la qualité de l’eau, notamment la pollution et la radioactivité de l’eau;
 - b. la température de l’eau;
@@ -549,21 +549,21 @@ Avant le début des travaux de scaphandriers ou des interventions de plongée, l
 - f. des conditions géologiquement instables, comme des affouillements ou des berges escarpées avec des dépôts susceptibles de glissement;
 - g. la présence de navigation et de voies fluviales.
 
-<sup>2</sup> L’employeur ou le chef d’intervention des scaphandriers de police ou de sauvetage détermine quels spécialistes interviennent pour effectuer les travaux. Il prend les mesures de sécurité nécessaires.[^13]
+<sup>2</sup> L’employeur ou le chef d’intervention des scaphandriers de police ou de sauvetage détermine quels spécialistes interviennent pour effectuer les travaux. Il prend les mesures de sécurité nécessaires.[^14]
 
 <sup>3</sup> Les scaphandriers sont informés de manière adéquate des conditions locales de travail qui comportent des risques accrus et des mesures de sécurité qui sont prises.
 
 ###### Art. 45 Travaux en bordure de l’eau ou sur l’eau
 
-<sup>1</sup> Si les travaux effectués en bordure de l’eau ou sur l’eau comportent un risque de noyade, des équipements de protection et de sauvetage appropriés doivent être à disposition, tels que des gilets de sauvetage, des colliers de sauvetage, des bouées de sauvetage, des cordages, des drisses de rappel et des crochets. Ces équipements doivent pouvoir être utilisés en tout temps à bon escient.[^14]
+<sup>1</sup> Si les travaux effectués en bordure de l’eau ou sur l’eau comportent un risque de noyade, des équipements de protection et de sauvetage appropriés doivent être à disposition, tels que des gilets de sauvetage, des colliers de sauvetage, des bouées de sauvetage, des cordages, des drisses de rappel et des crochets. Ces équipements doivent pouvoir être utilisés en tout temps à bon escient.[^15]
 
-<sup>2</sup> De plus, un ou plusieurs bateaux de sauvetage à moteur doivent être à disposition. Ils doivent pouvoir être utilisés indépendamment des travaux de scaphandriers en cours. Aucun bateau de sauvetage à moteur n’est nécessaire si le sauvetage peut être effectué à partir d’un emplacement situé à la surface, notamment depuis la rive, un ponton, un radeau, une plate-forme, une passerelle, depuis les airs au moyen d’un hélicoptère ou par une équipe de scaphandriers, voire un scaphandrier, dans l’eau.[^15]
+<sup>2</sup> De plus, un ou plusieurs bateaux de sauvetage à moteur doivent être à disposition. Ils doivent pouvoir être utilisés indépendamment des travaux de scaphandriers en cours. Aucun bateau de sauvetage à moteur n’est nécessaire si le sauvetage peut être effectué à partir d’un emplacement situé à la surface, notamment depuis la rive, un ponton, un radeau, une plate-forme, une passerelle, depuis les airs au moyen d’un hélicoptère ou par une équipe de scaphandriers, voire un scaphandrier, dans l’eau.[^16]
 
 <sup>3</sup> Des mesures adéquates sont prises pour protéger les scaphandriers contre les blessures occasionnées par le système de propulsion des bateaux de sauvetage, par exemple, les hélices.
 
 <sup>4</sup> Des mesures sont prises pour empêcher la chute dans l’eau.
 
-<sup>5</sup> En vertu de l’art. 32 de l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^16], tout emplacement de plongée doit être signalisé. Sur les eaux navigables, l’employeur s’accorde avec les autorités compétentes et les entreprises de navigation concernées pour la signalisation.
+<sup>5</sup> En vertu de l’art. 32 de l’ordonnance du 8 novembre 1978 sur la navigation intérieure[^17], tout emplacement de plongée doit être signalisé. Sur les eaux navigables, l’employeur s’accorde avec les autorités compétentes et les entreprises de navigation concernées pour la signalisation.
 
 ###### Art. 46 Accès à l’eau
 
@@ -574,7 +574,7 @@ L’accès à l’eau doit être conçu de façon à ce que:
 
 ###### Art. 47 Alimentation en air, en gaz à respirer ou en oxygène
 
-<sup>1</sup> Les scaphandriers doivent être alimentés de manière fiable en air, en gaz à respirer ou en oxygène tant qu’ils se trouvent dans l’eau.[^17]
+<sup>1</sup> Les scaphandriers doivent être alimentés de manière fiable en air, en gaz à respirer ou en oxygène tant qu’ils se trouvent dans l’eau.[^18]
 
 <sup>2</sup> Le système d’alimentation primaire doit aussi pouvoir garantir la respiration du scaphandrier en cas de perte de conscience de celui-ci.
 
@@ -584,9 +584,9 @@ L’accès à l’eau doit être conçu de façon à ce que:
 
 <sup>5</sup> Si une décompression avec de l’oxygène est nécessaire, les équipements de plongée doivent être adaptés à la décompression avec de l’oxygène, et une réserve suffisante d’oxygène doit être disponible à l’emplacement de la plongée.
 
-<sup>6</sup> La plongée sans masque facial intégral peut être pratiquée pour les travaux médico-légaux, les travaux de sauvetage, de recherche et de renflouage, notamment les plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, pour la formation de plongée de base correspondante, pour la formation continue et pour les entraînements de plongée des scaphandriers de police ou de sauvetage, notamment si cela s’avère nécessaire en raison des courants, de la topographie subaquatique, d’obstacles dans l’eau ou pour pénétrer dans des objets à renflouer. Dans ces cas, les standards internationaux des organisations de formation de plongée reconnues doivent être respectés.[^18]
+<sup>6</sup> La plongée sans masque facial intégral peut être pratiquée pour les travaux médico-légaux, les travaux de sauvetage, de recherche et de renflouage, notamment les plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, pour la formation de plongée de base correspondante, pour la formation continue et pour les entraînements de plongée des scaphandriers de police ou de sauvetage, notamment si cela s’avère nécessaire en raison des courants, de la topographie subaquatique, d’obstacles dans l’eau ou pour pénétrer dans des objets à renflouer. Dans ces cas, les standards internationaux des organisations de formation de plongée reconnues doivent être respectés.[^19]
 
-<sup>7</sup> Les instructeurs de plongée peuvent plonger sans masque facial intégral dans le cadre de leurs activités professionnelles de formation. Les standards internationaux des organisations de formation de plongée reconnues doivent être respectés.[^19]
+<sup>7</sup> Les instructeurs de plongée peuvent plonger sans masque facial intégral dans le cadre de leurs activités professionnelles de formation. Les standards internationaux des organisations de formation de plongée reconnues doivent être respectés.[^20]
 
 ###### Art. 48 Préparation des scaphandriers
 
@@ -613,13 +613,13 @@ Un réseau de communication permettant une communication verbale adéquate entre
 
 <sup>2</sup> Entre le scaphandrier et le signaleur, une communication verbale correspondant à l’état de la technique doit être établie.
 
-<sup>3</sup> A partir d’une profondeur de plongée de dix mètres, les paramètres essentiels de plongée, tels que la profondeur de plongée, la durée de la plongée et les temps de décompression doivent pouvoir être surveillés.
+<sup>3</sup> À partir d’une profondeur de plongée de dix mètres, les paramètres essentiels de plongée, tels que la profondeur de plongée, la durée de la plongée et les temps de décompression doivent pouvoir être surveillés.
 
-<sup>4</sup> Il est possible de renoncer à la communication verbale visée à l’al. 2 pour les travaux médico-légaux, les travaux de sauvetage, de recherche, et de renflouage, notamment les plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, ainsi que pour la formation de plongée de base correspondante, pour la formation continue et pour les entraînements de plongée des scaphandriers de police ou de sauvetage, notamment si cela s’avère nécessaire en raison des courants, de la topographie subaquatique, d’obstacles dans l’eau ou pour pénétrer dans des objets à renflouer.[^20]
+<sup>4</sup> Il est possible de renoncer à la communication verbale visée à l’al. 2 pour les travaux médico-légaux, les travaux de sauvetage, de recherche, et de renflouage, notamment les plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, ainsi que pour la formation de plongée de base correspondante, pour la formation continue et pour les entraînements de plongée des scaphandriers de police ou de sauvetage, notamment si cela s’avère nécessaire en raison des courants, de la topographie subaquatique, d’obstacles dans l’eau ou pour pénétrer dans des objets à renflouer.[^21]
 
-<sup>5</sup> Les instructeurs de plongée peuvent plonger sans la communication verbale visée à l’al. 2 dans le cadre de leurs activités professionnelles de formation.[^21]
+<sup>5</sup> Les instructeurs de plongée peuvent plonger sans la communication verbale visée à l’al. 2 dans le cadre de leurs activités professionnelles de formation.[^22]
 
-###### Art. 51[^22] Fil-guide et tuyau d’alimentation
+###### Art. 51[^23] Fil-guide et tuyau d’alimentation
 
 <sup>1</sup> Le scaphandrier est relié à la surface au moyen d’un fil-guide ou d’un tuyau d’alimentation.
 
@@ -648,12 +648,12 @@ Lorsque du gaz est utilisé, la profondeur maximale de plongée admissible est d
 
 <sup>3</sup>
 
-La profondeur maximale de plongée de chaque scaphandrier est aussi <br>déterminée par:
+La profondeur maximale de plongée de chaque scaphandrier est aussi déterminée par:
 
 - a. la profondeur de plongée fixée dans ses documents de formation, ou
 - b. la profondeur de plongée fixée par le médecin du travail après une évaluation médicale des capacités du scaphandrier.
 
-<sup>4</sup> Pour les instructeurs de plongée et les scaphandriers de police ou de sauvetage formés en conséquence et qui effectuent régulièrement des interventions de plongée, la profondeur maximale de plongée admissible est de 50 m lorsqu’ils utilisent de l’air à respirer provenant de l’atmosphère et, lorsqu’ils utilisent du gaz, la pression partielle d’azote maximale admissible s’élève à 5,0 bars.[^23]
+<sup>4</sup> Pour les instructeurs de plongée et les scaphandriers de police ou de sauvetage formés en conséquence et qui effectuent régulièrement des interventions de plongée, la profondeur maximale de plongée admissible est de 50 m lorsqu’ils utilisent de l’air à respirer provenant de l’atmosphère et, lorsqu’ils utilisent du gaz, la pression partielle d’azote maximale admissible s’élève à 5,0 bars.[^24]
 
 ###### Art. 53 Durée de plongée et temps sans exposition
 
@@ -701,7 +701,7 @@ Lorsque des travaux de scaphandriers sont effectués avec une alimentation en ai
 - a. un scaphandrier dans l’eau;
 - b. une personne à la surface, qui surveille en permanence le scaphandrier et assure son sauvetage.
 
-<sup>5</sup> Pour les travaux médico-légaux, les travaux de sauvetage, de recherche, de renflouage, notamment les plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, pour la formation de plongée de base correspondante, pour la formation continue et pour les entraînements de plongée des scaphandriers de police ou de sauvetage, ainsi que pour les activités professionnelles de formation des instructeurs de plongée, l’équipe de plongée est constituée de deux scaphandriers au moins.[^24]
+<sup>5</sup> Pour les travaux médico-légaux, les travaux de sauvetage, de recherche, de renflouage, notamment les plongées dynamiques, effectués par des scaphandriers de police ou de sauvetage, pour la formation de plongée de base correspondante, pour la formation continue et pour les entraînements de plongée des scaphandriers de police ou de sauvetage, ainsi que pour les activités professionnelles de formation des instructeurs de plongée, l’équipe de plongée est constituée de deux scaphandriers au moins.[^25]
 
 ## Section 4 Travaux subaquatiques comportant des dangers particuliers
 
@@ -711,7 +711,7 @@ Les travaux avec des machines, comme les travaux de levage, de forage, de grappi
 
 ###### Art. 57 Travaux avec des explosifs
 
-<sup>1</sup> Les charges explosives sont préparées et mises à feu uniquement par des personnes titulaires du permis d’emploi au sens de l’art. 14, al. 1, de la loi du 25 mars 1977 sur les explosifs[^25], ou sous leur surveillance.
+<sup>1</sup> Les charges explosives sont préparées et mises à feu uniquement par des personnes titulaires du permis d’emploi au sens de l’art. 14, al. 1, de la loi du 25 mars 1977 sur les explosifs[^26], ou sous leur surveillance.
 
 <sup>2</sup> Le scaphandrier doit sortir complètement de l’eau avant chaque tir de mine. La personne habilitée pour le tir de mines contrôle si le scaphandrier n’a pas entraîné involontairement des détonateurs ou des charges explosives avec lui.
 
@@ -733,17 +733,17 @@ Les travaux avec des machines, comme les travaux de levage, de forage, de grappi
 
 ###### Art. 59 Exécution
 
-L’exécution de la présente ordonnance est réglée par les dispositions d’exécution de la LAA et en particulier de l’OPA[^26].
+L’exécution de la présente ordonnance est réglée par les dispositions d’exécution de la LAA et en particulier de l’OPA[^27].
 
 ###### Art. 60 Abrogation d’un autre acte
 
-L’ordonnance du 20 janvier 1961 concernant les mesures techniques de prévention des accidents et des maladies professionnelles lors de travaux dans l’air comprimé[^27] est abrogée.
+L’ordonnance du 20 janvier 1961 concernant les mesures techniques de prévention des accidents et des maladies professionnelles lors de travaux dans l’air comprimé[^28] est abrogée.
 
 ###### Art. 61 Modification d’un autre acte
 
-…[^28]
+…[^29]
 
-###### Art. 61a[^29]
+###### Art. 61a[^30]
 
 ###### Art. 62 Entrée en vigueur
 
@@ -754,29 +754,30 @@ L’ordonnance du 20 janvier 1961 concernant les mesures techniques de préventi
 [^1]: RS 832.20
 [^2]: RS 832.30
 [^3]: RS 832.311.141
-[^4]: SR 832.30
-[^5]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^4]: Nouvelle teneur selon l’art. 122, al. 2, de l’O du 18 juin 2021 sur les travaux de construction, en vigueur depuis le 1er janv. 2022 (RO 2021 384).
+[^5]: SR 832.30
 [^6]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^7]: RS 832.30
-[^8]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^9]: RS 822.11
-[^10]: RS 832.30
-[^11]: RS 941.41
-[^12]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^7]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^8]: RS 832.30
+[^9]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^10]: RS 822.11
+[^11]: RS 832.30
+[^12]: RS 941.41
 [^13]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^16]: RS 747.201.1
-[^17]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^18]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^17]: RS 747.201.1
+[^18]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
 [^19]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^20]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 3239).
+[^20]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
 [^21]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 3239).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^23]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^22]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 3239).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
 [^24]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
-[^25]: RS 941.41
-[^26]: RS 832.30
-[^27]: [RO 1961 69,2002 3925]
-[^28]: La mod. peut être consultée au RO 2015 1187.
-[^29]: Introduit par le ch. I de l’O du 13 avr. 2016 (RO 2016 1151). Abrogé par le ch. I de l’O du 16 sept. 2016, avec effet au 15 oct. 2016 (RO 2016 3239).
+[^25]: Introduit par le ch. I de l’O du 16 sept. 2016, en vigueur depuis le 15 oct. 2016 (RO 2016 3239).
+[^26]: RS 941.41
+[^27]: RS 832.30
+[^28]: [RO 1961 69,2002 3925]
+[^29]: La mod. peut être consultée au RO 2015 1187.
+[^30]: Introduit par le ch. I de l’O du 13 avr. 2016 (RO 2016 1151). Abrogé par le ch. I de l’O du 16 sept. 2016, avec effet au 15 oct. 2016 (RO 2016 3239).
