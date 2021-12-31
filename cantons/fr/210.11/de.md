@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/6593/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/6905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch
 
 (AVZGB)
 
-vom 11.12.2012 (Fassung in Kraft getreten am 01.09.2020)
+vom 11.12.2012 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -51,23 +51,23 @@ beschliesst:
 
 <sup>3</sup> Die Anerkennung verleiht nicht von Amtes wegen Anrecht auf einen Beitrag.
 
-###### Art. 3 Finanzielle Beteiligung an Therapien auf Antrag der Staatsanwaltschaft
-
-<sup>1</sup> Urheberinnen und Urheber von Gewalt, Drohungen oder Nachstellungen, die nicht in der Lage sind, die Kosten einer von der Staatsanwaltschaft angeordneten Therapie zu tragen, ohne die Mittel anzugreifen, die sie zur Deckung des Grundbedarfs für sich und ihre Familie brauchen, können vom Staat, im Rahmen des Staatsvoranschlags, eine Beteiligung an der Finanzierung ihrer Therapie erhalten.
-
-<sup>2</sup> Für die Behandlung der Gesuche um finanzielle Beteiligung ist die Staatsanwaltschaft zuständig.
-
-<sup>3</sup> Wer eine solche Unterstützung beanspruchen möchte, muss alle Angaben und Belege vorlegen, die zur Prüfung der finanziellen Situation erforderlich sind. Sie oder er ist verpflichtet, jegliche Änderung der persönlichen oder finanziellen Lage unmittelbar zu melden.
-
-<sup>4</sup> Gelangt die oder der Berechtigte später zu hinreichenden Mitteln oder wird nachgewiesen, dass ihre oder seine Bedürftigkeit nicht bestand, so kann der Staat die Rückerstattung der Leistungen verlangen. Der Anspruch muss innert zehn Jahren nach Gewährung der finanziellen Beteiligung geltend gemacht werden.
-
-<sup>5</sup> Das für die Beziehungen zur richterlichen Gewalt zuständige Amt entscheidet über die Rückerstattung der gewährten Leistungen.
+###### Art. 3 …
 
 ###### Art. 3a Verfahren bei der sofortigen Wegweisung aus der gemeinsamen Wohnung (Art. 6 Abs. 6 EGZGB)
 
 <sup>1</sup> Die Kantonspolizei teilt der weggewiesenen Urheberin von Gewalt oder dem weggewiesenen Urheber von Gewalt mit, dass sie oder er verpflichtet ist, an drei Gesprächen bei einer anerkannten Organisation zur Betreuung von Urheberinnen und Urhebern von häuslicher Gewalt teilzunehmen, und gibt ihr oder ihm die Kontaktdaten der im Kanton Freiburg tätigen Organisation. Die Kantonspolizei leitet die sachdienlichen Personendaten an die Organisation weiter.
 
 <sup>2</sup> Wenn innert eines Jahres gegen dieselbe Person mehrere Wegweisungen verfügt werden, muss sie die drei obligatorischen Gespräche einmal absolvieren.
+
+###### Art. 3b Verfahren für den Vollzug der elektronischen Überwachung
+
+<sup>1</sup> Das Amt für Justizvollzug und Bewährungshilfe (JVBHA) kann jederzeit die Daten der elektronischen Überwachung von betroffenen Personen einsehen. Diese werden nur für den Vollzug des verfügten Verbots verwendet.
+
+<sup>2</sup> Wird festgestellt, dass das Verbot nicht eingehalten wird oder dass das Opfer oder die Gerichtspräsidentin bzw. der Gerichtspräsident aufgesucht wird, ist das JVBHA befugt, die Daten den zuständigen Gerichtsbehörden und der Polizei zu übermitteln.
+
+<sup>3</sup> Die gespeicherten Daten werden spätestens zwölf Monate nach dem Ende der Massnahme gelöscht.
+
+<sup>4</sup> Das JVBHA zieht die Kosten für den Vollzug der elektronischen Überwachung ein. Bei Bedarf delegiert es diese Kompetenz an einen anderen Kanton.
 
 ## 1.2 Fundsachen (Art. 69 EGZGB)
 
@@ -322,13 +322,17 @@ beschliesst:
 | 11.12.2012 | Erlass | Grunderlass | 01.01.2013 | 2012_122 |
 | 30.11.2015 | Art. 8 | geändert | 30.11.2015 | 2015_121 |
 | 30.11.2015 | Art. 8a | eingefügt | 30.11.2015 | 2015_121 |
+| 25.08.2020 | Art. 3 | aufgehoben | 01.01.2022 | 2020_099 |
 | 25.08.2020 | Art. 3a | eingefügt | 01.09.2020 | 2020_099 |
+| 25.08.2020 | Art. 3b | eingefügt | 01.01.2022 | 2020_099 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.12.2012 | 01.01.2013 | 2012_122 |
+| Art. 3 | aufgehoben | 25.08.2020 | 01.01.2022 | 2020_099 |
 | Art. 3a | eingefügt | 25.08.2020 | 01.09.2020 | 2020_099 |
+| Art. 3b | eingefügt | 25.08.2020 | 01.01.2022 | 2020_099 |
 | Art. 8 | geändert | 30.11.2015 | 30.11.2015 | 2015_121 |
 | Art. 8a | eingefügt | 30.11.2015 | 30.11.2015 | 2015_121 |
