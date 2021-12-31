@@ -4,8 +4,8 @@ sr: "0.631.112.514.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3829_3829_3829"
 title: "Vereinbarung vom 2. November 1994 zwischen der Schweiz und Liechtenstein zum Vertrag vom 29. März 1923 über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Anhängen)"
 lang: "de"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3829_3829_3829/20070927/de/xml/fedlex-data-admin-ch-eli-cc-1995-3829_3829_3829-20070927-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3829_3829_3829/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-3829_3829_3829-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vereinbarung<br>zwischen der Schweiz und Liechtenstein zum Vertrag <br>vom 29. M
 
 Abgeschlossen am 2. November 1994 <br>Von der Bundesversammlung genehmigt am 12. Dezember 1994[^1] <br>Ratifikationsurkunden ausgetauscht am 25. April 1995 <br>In Kraft getreten am 1. Mai 1995
 
-(Stand am 27. September 2007)
+(Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
@@ -136,9 +136,8 @@ Sie kann von jedem Vertragsstaat jederzeit auf ein Jahr gekündigt werden.
 
 Geschehen in Bern, in doppelter Ausfertigung in deutscher Sprache, am 2. November 1994.
 
-| Für die <br>Schweizerische Eidgenossenschaft: | Für das <br>Fürstentum Liechtenstein: |
+| Für die <br>Schweizerische Eidgenossenschaft: Flavio Cotti | Für das <br>Fürstentum Liechtenstein: Mario Frick |
 |---|---|
-| Flavio Cotti | Mario Frick |
 
 Anhang I
 
@@ -163,7 +162,7 @@ Der Anwendungsbereich des MKS ist periodisch an die diesbezügliche Rechtsentwic
 ## 3 Massnahmen
 
 - 31 Importmeldungen
-- Alle Einfuhren nach Liechtenstein werden dem liechtensteinischen Amt für Handel und Transport (AHT) von der Eidgenössischen Zollverwaltung (EZV) gemeldet (Importmeldungen).
+- Alle Einfuhren nach Liechtenstein werden dem liechtensteinischen Amt für Handel und Transport (AHT) von der Eidgenössischen Zollverwaltung (EZV)[^3] gemeldet (Importmeldungen).
 - 32 Waren mit Gefährdungspotential
 - Für Waren mit einem gewissen Gefährdungspotential gelten für EWR-Waren hinsichtlich der Gewährleistung der öffentlichen Sicherheit und des Verbraucherschutzes vergleichbare Voraussetzungen wie für entsprechende Waren nach Schweizer Recht.
 - 33 Sanktionen
@@ -229,7 +228,7 @@ Alle ZA prüfen, stempeln und visieren liechtensteinische Warenverkehrsbescheini
 
 ### 33 Nachprüfungen, nachträgliche Ausstellung von <br>WVB EUR.1, Ausstellung von Duplikaten, Untersuchungshandlungen
 
-Diese Aufgaben führt die Eidgenössische Zollverwaltung (EZV) zuhanden des liechtensteinischen Amtes für Zollwesen (AZW) durch.
+Diese Aufgaben führt die Eidgenössische Zollverwaltung (EZV)[^4] zuhanden des liechtensteinischen Amtes für Zollwesen (AZW) durch.
 
 ## 4 Bewilligungsverfahren
 
@@ -237,7 +236,7 @@ Die zuständigen schweizerischen Behörden erteilen liechtensteinischen Operateu
 
 ## 5 Amtshilfe in Zollsachen (Protokoll 11 EWRA)
 
-Die EZV leistet dem AZW in folgenden Bereichen Unterstützung:
+Die EZV[^5] leistet dem AZW in folgenden Bereichen Unterstützung:
 
 - – Amtshilfe auf Ersuchen eines EWR‑Mitgliedstaates
 - – Amtshilfe ohne Ersuchen eines EWR‑Mitgliedstaates
@@ -245,11 +244,11 @@ Die EZV leistet dem AZW in folgenden Bereichen Unterstützung:
 
 ## 6 Meldewesen
 
-Die EZV meldet dem AZW alle von liechtensteinischen Empfängern eingeführten und der Meldepflicht unterstehenden Sendungen.
+Die EZV[^6] meldet dem AZW alle von liechtensteinischen Empfängern eingeführten und der Meldepflicht unterstehenden Sendungen.
 
 ## 7 Güter‑ und Personentransporte
 
-Die EZV ist besorgt für eine EWR‑konforme Abfertigung des
+Die EZV[^7] ist besorgt für eine EWR‑konforme Abfertigung des
 
 - – *Güterverkehrs* (betrifft die Kabotage gemäss EWR‑Recht sowie die besonderen Regelungen im Bereich bilateraler Verkehrsabkommen der Schweiz mit EWR‑ und anderen Drittstaaten) und des
 - – *Personenverkehrs* (betrifft die Kabotage gemäss EWR‑Recht sowie die anzuwendende EWR‑konforme Bewilligungspraxis).
@@ -266,3 +265,8 @@ Die OZD und das AZW werden ermächtigt, die Einzelheiten, die sich aus diesem An
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 12. Dez. 1994 (AS 1995 3813)
 [^2]: SR 0.631.112.514
+[^3]: Heute: Bundesamt für Zoll und Grenzsicherheit (BAZG) (siehe AS 2021 589).
+[^4]: Heute: Bundesamt für Zoll und Grenzsicherheit (BAZG) (siehe AS 2021 589).
+[^5]: Heute: BAZG (siehe AS 2021 589).
+[^6]: Heute: BAZG (siehe AS 2021 589).
+[^7]: Heute: BAZG (siehe AS 2021 589).
