@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "581.111"
 title: "Verordnung zum Feuerwehrgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/2046/show_as_json"
+version: "2022-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/581.111/versions/3753/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1020"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Feuerwehrgesetz
 
 (Feuerwehrverordnung, FwV)
 
-Vom 04.12.1996 (Stand 01.01.2015)
+Vom 04.12.1996 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -61,19 +61,19 @@ beschliesst:
 
 <sup>3</sup> Über die Verhandlungen der Feuerwehrkommission ist ein Protokoll zu führen.
 
-###### § 6 Betriebsfeuerwehren und Löschgruppen (§ 20 FwG)
+###### § 6 Betriebsfeuerwehren und Betriebslöschgruppen (§ 20 FwG) \*
 
-<sup>1</sup> Die Betriebsfeuerwehren und Löschgruppen werden gemäss Personenbelegung, Brandbelastung, Aktivierungsgefahr und Versicherungswert der Betriebe nach den Richtlinien der Aargauischen Gebäudeversicherung in Grössenklassen eingeteilt, nach denen sich Organisation und Ausrüstung richten. \*
+<sup>1</sup> Die Betriebsfeuerwehren und Betriebslöschgruppen werden gemäss Personenbelegung, Brandbelastung, Aktivierungsgefahr und Versicherungswert der Betriebe gemäss den Richtlinien der Aargauischen Gebäudeversicherung in Grössenklassen eingeteilt, nach denen sich Organisation und Ausrüstung richten. \*
 
 <sup>2</sup> Die in einer aargauischen Betriebsfeuerwehr eingeteilten Feuerwehrpflichtigen sind vom Pflichtersatz in der Wohngemeinde befreit.
 
-<sup>3</sup> Die Betriebsfeuerwehr wird aus den zum Feuerwehrdienst geeigneten Betriebsangehörigen rekrutiert. In erster Linie sind diejenigen einzuteilen, die in der näheren Umgebung des Betriebes Wohnsitz haben. In Ausnahmefällen können auch Betriebsangehörige aus umliegenden Gemeinden eingeteilt werden. Deren Einteilung erfolgt im Einvernehmen mit den zuständigen Feuerwehrkommissionen ihrer Wohngemeinden.
+<sup>3</sup> Die Betriebsfeuerwehr wird aus den zum Feuerwehrdienst geeigneten Betriebsangehörigen rekrutiert. In erster Linie sind diejenigen einzuteilen, die in der näheren Umgebung des Betriebes Wohnsitz haben. \*
 
 <sup>4</sup> Betriebsfeuerwehrleute können zusätzlich in der Feuerwehr ihrer Wohngemeinde Dienst leisten. Der Einsatz soll nach Möglichkeit entsprechend ihrer Ausbildung erfolgen. Von gewissen Schulübungen können sie dispensiert werden.
 
-<sup>5</sup> Für Anschaffung und Einsatzbereitschaft der erforderlichen Geräte und Ausrüstungsgegenstände ist der Betrieb auf seine Kosten verantwortlich. Desgleichen ist die Entschädigung der Betriebsfeuerwehren und Löschgruppen bei Übungen und Ernstfalleinsätzen inner- und ausserhalb des Betriebes seine Sache.
+<sup>5</sup> Für Anschaffung und Einsatzbereitschaft der erforderlichen Geräte und Ausrüstungsgegenstände ist der Betrieb auf seine Kosten verantwortlich. Desgleichen ist die Entschädigung der Betriebsfeuerwehren und Betriebslöschgruppen bei Übungen und Ernstfalleinsätzen inner- und ausserhalb des Betriebes seine Sache. \*
 
-<sup>6</sup> Die Löschgruppen sind der Ortsfeuerwehr unterstellt.
+<sup>6</sup> Die Betriebslöschgruppen sind der Ortsfeuerwehr unterstellt. \*
 
 <sup>7</sup> Liegt ein Betrieb auf verschiedenen Gemeindegebieten, entscheidet die Aargauische Gebäudeversicherung, welche Gemeinde für das Feuerwehrwesen des gesamten Betriebes zuständig ist. \*
 
@@ -115,11 +115,11 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden haben dafür zu sorgen, dass ständig genügend Wasser für Feuerlöschzwecke zur Verfügung steht. Sie bestätigen dies der Aargauischen Gebäudeversicherung in einer schriftlichen Löschreserveverpflichtung. \*
 
-<sup>3</sup> Die Grösse der Löschreserve wird durch die Aargauische Gebäudeversicherung festgelegt. Sie richtet sich grundsätzlich nach Gebäudezahl, vorherrschender Bauweise und besonderen Risiken, muss jedoch mindestens 100 m³ betragen. Ausreichend ist ein dynamischer Druck (Fliessdruck) am Hydranten von 3,5 bar bei der massgebenden Löschwasserbezugsmenge. Sofern die Feuerwehr über Druckverstärkungseinrichtungen wie Tanklöschfahrzeuge oder Motorspritzen verfügt, genügt ein dynamischer Druck von 2 bar. Für die Löschwasserbezugsmenge und die Löschwasserbezugsdauer wird auf die Richtlinie «Leitfaden für die Versorgung mit Löschwasser», Ausgabe 2003, des Schweizerischen Feuerwehrverbandes verwiesen. \*
+<sup>3</sup> Die Grösse der Löschreserve wird durch die Aargauische Gebäudeversicherung festgelegt. Sie richtet sich grundsätzlich nach Gebäudezahl, vorherrschender Bauweise und besonderen Risiken, muss jedoch mindestens 100 m³ betragen. Ausreichend ist ein dynamischer Druck (Fliessdruck) am Hydranten von 3,5 bar bei der massgebenden Löschwasserbezugsmenge. Sofern die Feuerwehr über Druckverstärkungseinrichtungen wie Tanklöschfahrzeuge oder Motorspritzen verfügt, genügt ein dynamischer Druck von 2 bar. Für die Löschwasserbezugsmenge und die Löschwasserbezugsdauer ist die Richtlinie «Versorgung mit Löschwasser», Ausgabe 2019, der Feuerwehr Koordination Schweiz FKS[^3] beizuziehen. \*
 
 <sup>4</sup> Entsprechend der im Einzelfall benötigten Wassermenge müssen in genügender Zahl Wasserbezugsorte (Überflurhydranten) vorhanden sein. \*
 
-<sup>5</sup> Jede Gemeinde hat nach den Richtlinien der Aargauischen Gebäudeversicherung einen Hydrantenplan anzulegen und nachzuführen, der der Feuerwehr in genügender Anzahl zur Verfügung zu stellen ist. \*
+<sup>5</sup> Jede Gemeinde hat gemäss den Richtlinien der Aargauischen Gebäudeversicherung einen Hydrantenplan anzulegen und nachzuführen, welcher der Feuerwehr in genügender Anzahl zur Verfügung zu stellen ist. \*
 
 <sup>6</sup> Die Aargauische Gebäudeversicherung kann die Normierung oder Typenprüfung von Lösch- oder Rettungseinrichtungen und Geräten verlangen. Sie ist auch berechtigt, alle Neuanschaffungen einer fachmännischen Kontrolle zu unterziehen. \*
 
@@ -137,7 +137,7 @@ beschliesst:
 
 <sup>1</sup> Die Brandschutzgesetzgebung legt fest, welche Betriebe als feuergefährlich gelten sowie welche Bauten und Räume zur Aufnahme einer grösseren Zahl von Personen dienen.
 
-<sup>2</sup> Die Kontrolle der Funktionsbereitschaft der besonderen Löscheinrichtungen, wie insbesondere von Löschposten und Handfeuerlöschern, hat nach der Brandschutzrichtlinie «Löscheinrichtungen»[^3], 01.01.2015/18-15de, der Vereinigung Kantonaler Feuerversicherungen (VKF) zu erfolgen. \*
+<sup>2</sup> Die Kontrolle der Funktionsbereitschaft der besonderen Löscheinrichtungen, wie insbesondere von Löschposten und Handfeuerlöschern, hat gemäss den geltenden Vorschriften des Brandschutzes zu erfolgen. \*
 
 <sup>3</sup> Landwirtschaftliche Siedlungsbetriebe sind gewerblichen Betrieben gleichgestellt.
 
@@ -147,28 +147,28 @@ beschliesst:
 
 <sup>1</sup> Die Aargauische Gebäudeversicherung legt die einheitlichen Anforderungen an die Ausbildung fest. \*
 
-<sup>2</sup> Zur Ausbildung von Neueingeteilten, ferner zur Ausbildung und Weiterbildung von Chargierten und Spezialisten bzw. Spezialistinnen finden periodisch Kurse statt, die durch die Aargauische Gebäudeversicherung oder Fachstellen (Schweizerischer oder Aargauischer Feuerwehrverband, Bezirksfeuerwehrverbände usw.) bzw. unter deren Beizug durchgeführt werden. \*
+<sup>2</sup> Zur Aus- und Weiterbildung von Angehörigen der Feuerwehr finden periodisch Kurse statt, die durch die Aargauische Gebäudeversicherung durchgeführt werden. Sie kann hierfür Fachverbände beiziehen. \*
 
 <sup>3</sup> Der Besuch kantonaler Ausbildungskurse setzt eine genügende feuerwehrtechnische Vorbildung voraus.
 
-<sup>4</sup> Gemeinden und Betriebe mit Betriebsfeuerwehren oder Löschgruppen haben für den Besuch der Ausbildungs- und Weiterbildungskurse zu sorgen.
+<sup>4</sup> Gemeinden und Betriebe mit Betriebsfeuerwehren oder Betriebslöschgruppen haben für den Besuch der Aus- und Weiterbildungskurse zu sorgen. \*
 
-###### § 15 Ernennung von Chargierten (§ 6 Ziff. 5 lit. e FwG)
+###### § 15 Ernennung von Funktionsträgern (§ 22 Abs. 1 FwG) \*
 
-<sup>1</sup> Die Ernennung von Chargierten darf nur erfolgen, wenn die vorgeschriebenen Kurse mit Erfolg bestanden wurden. In Ausnahmefällen können Chargen oder Kommandos vorübergehend ohne Verleihung des Grades übertragen werden. In diesen Fällen bestimmt die Aargauische Gebäudeversicherung, innert welcher Frist fehlende Kurse nachzuholen sind. \*
+<sup>1</sup> Die Ernennung von Funktionsträgern darf nur erfolgen, wenn die vorgeschriebenen Kurse mit Erfolg bestanden wurden. In Ausnahmefällen können Funktionen vorübergehend ohne Verleihung des Grades übertragen werden. In diesen Fällen bestimmt die Aargauische Gebäudeversicherung, innert welcher Frist fehlende Kurse nachzuholen sind. \*
 
 <sup>2</sup> Es haben zu bestehen:
 
 - a) Gruppenführer und Gruppenführerinnen (Unteroffiziere und Unteroffizierinnen) mindestens einen Gruppenführerkurs,
 - b) Kommandanten und Kommandantinnen, Stellvertreter und Stellvertreterinnen, Offiziere und Offizierinnen mindestens den Offizierskurs nach bestandenem Gruppenführerkurs,
-- c) Chargierte, soweit möglich, den Atemschutztruppführerkurs und den Maschinistenkurs,
+- c) \* Funktionsträger die für die Ausübung ihrer Funktion notwendigen Kurse,
 - d) Spezialisten und Spezialistinnen die entsprechenden Kurse.
 
-###### § 16 Dienstgrade (§ 6 Ziff. 5 lit. e FwG)
+###### § 16 Dienstgrade (§ 6 Abs. 1 Ziff. 5 lit. e FwG) \*
 
 <sup>1</sup> Es gelten folgende Dienstgrade:
 
-| Dienstgrad | Chef/Chefin | Stellvertretung |
+| Funktion | Dienstgrad \* | Stellvertretung |
 |---|---|---|
 | Chef / Chefin in der Abteilung Feuerwehrwesen der Aargauischen Gebäudeversicherung \* | Oberst / Oberstleutnant | Oberstleutnant / Major |
 | Kommandant / Kommandantin Stützpunktfeuerwehr A \* | Major | Hauptmann (Hptm) |
@@ -183,13 +183,13 @@ beschliesst:
 | Ausbildungs- / Dienstchef bzw. -chefin | Lt/Oblt | Wachtmeister (Wm)/Lt |
 | Chef / Chefin einer Gruppe | Kpl/Wm | Korporal (Kpl) |
 
-###### § 17 \* Beförderung (§ 6 Ziff. 5 lit. e FwG)
+###### § 17 \* Beförderung (§ 6 Abs. 1 Ziff. 5 lit. e FwG) \*
 
 <sup>1</sup> Die Beförderung setzt Bewährung im Feuerwehrdienst sowie ausreichende Ausbildung und Erfahrung voraus. Die Aargauische Gebäudeversicherung erlässt Richtlinien.
 
-###### § 18 Altersgrenze für Chargierte
+###### § 18 Altersgrenze für Angehörige der Feuerwehr \*
 
-<sup>1</sup> Chargierte sind nach Vollendung des 60. Altersjahres aus dem aktiven Feuerwehrdienst zu entlassen.
+<sup>1</sup> Angehörige der Feuerwehr sind spätestens nach Vollendung des 60. Altersjahres aus dem aktiven Feuerwehrdienst zu entlassen. \*
 
 <sup>2</sup> Ausnahmen sind möglich, wenn die berufliche Stellung direkt mit der Funktion in der Feuerwehr verbunden ist.
 
@@ -227,7 +227,7 @@ beschliesst:
 
 ###### § 23 Versicherung (§ 12 FwG)
 
-<sup>1</sup> Die Versicherung der Instruktoren und Instruktorinnen beim Schweizerischen Feuerwehrverband ist grundsätzlich Sache der Wohngemeinde.
+<sup>1</sup> Die Versicherung der Instruktoren und Instruktorinnen ist grundsätzlich Sache der Wohngemeinde. \*
 
 ###### § 24 Inspektionen (§ 23 FwG)
 
@@ -255,7 +255,7 @@ beschliesst:
 
 <sup>4</sup> Der Grad in der Feuerwehr erfährt durch die Ernennung keine Änderung.
 
-# 7. Brand- und Wehrdienste
+# 7. Einsatzdienst \*
 
 ###### § 26 \* …
 
@@ -267,7 +267,7 @@ beschliesst:
 
 ###### § 28 Kommandoverhältnisse auf dem Schadenplatz (§ 28 FwG)
 
-<sup>1</sup> Der Feuerwehrkommandant bzw. die Feuerwehrkommandantin des Schadenortes leitet den Einsatz der Feuerwehr, bei seiner bzw. ihrer Abwesenheit der bzw. die höchste anwesende Chargierte.
+<sup>1</sup> Der Feuerwehrkommandant beziehungsweise die Feuerwehrkommandantin des Schadenortes leitet den Einsatz der Feuerwehr, bei seiner beziehungsweise ihrer Abwesenheit der höchste anwesende Funktionsträger beziehungsweise die höchste anwesende Funktionsträgerin. \*
 
 <sup>2</sup> Ereignet sich in einem Betrieb mit eigener Feuerwehr ein Schaden, führt der Kommandant bzw. die Kommandantin der Betriebsfeuerwehr den Befehl. Hilfeleistende haben sich zu unterstellen.
 
@@ -275,7 +275,7 @@ beschliesst:
 
 <sup>4</sup> Ist mehr als eine Stützpunktfeuerwehr A am Einsatz beteiligt, obliegt die Einsatzleitung dem zuerst eintreffenden Stützpunkt. \*
 
-<sup>5</sup> Löschgruppen unterstellen sich dem Kommando der zuständigen Ortsfeuerwehr.
+<sup>5</sup> Betriebslöschgruppen unterstellen sich dem Kommando der zuständigen Ortsfeuerwehr. \*
 
 <sup>6</sup> Ist das Schadenereignis zur Hauptsache bewältigt, ordnet die Einsatzleitung die sukzessive Entlassung der Feuerwehrleute an.
 
@@ -285,7 +285,7 @@ beschliesst:
 
 <sup>1</sup> Betriebsfeuerwehren sind in der Gemeinde zur Hilfeleistung verpflichtet. Soweit es die Verhältnisse im Betrieb erlauben, gilt dies auch für nachbarliche Hilfeleistung.
 
-<sup>2</sup> Bei Brand- und Wehrdiensten kann von der Einsatzleitung grundsätzlich innerhalb eines Umkreises von 6 km Hilfeleistung verlangt werden.
+<sup>2</sup> Bei Einsatzdiensten kann von der Einsatzleitung grundsätzlich innerhalb eines Umkreises von 6 km Hilfeleistung verlangt werden. \*
 
 <sup>3</sup> Gemeinden können mit Zustimmung der Aargauischen Gebäudeversicherung auch Vereinbarungen über ausserkantonale Hilfeleistung treffen. \*
 
@@ -301,7 +301,7 @@ beschliesst:
 
 ###### § 30 \* Aufgebot der Stützpunktfeuerwehr A (§ 35 FwG)
 
-<sup>1</sup> Bei Brand- und Wehrdiensten kann die Einsatzleitung den Stützpunkt A der Region alarmieren. Sonderregelungen mit Nachbarstützpunkten sind möglich.
+<sup>1</sup> Bei Einsatzdiensten kann die Einsatzleitung den Stützpunkt A der Region alarmieren. Sonderregelungen mit Nachbarstützpunkten sind möglich. \*
 
 <sup>2</sup> Das Aufgebot von Stützpunktfeuerwehren A ausserhalb der eigenen Region kann durch die Einsatzleitung des zuständigen Stützpunktes A, die Aargauische Gebäudeversicherung oder den kantonalen Führungsstab erfolgen.
 
@@ -378,6 +378,30 @@ Pfirter
 | 03.11.2010 | 01.01.2012 | § 22 Abs. 5 | geändert | 2011/6-02 |
 | 27.06.2012 | 01.01.2013 | § 11 Abs. 4 | geändert | 2012/6-10 |
 | 05.11.2014 | 01.01.2015 | § 13 Abs. 2 | geändert | 2014/6-17 |
+| 22.09.2021 | 01.01.2022 | § 6 | Titel geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 6 Abs. 1 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 6 Abs. 3 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 6 Abs. 5 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 6 Abs. 6 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 11 Abs. 3 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 11 Abs. 5 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 13 Abs. 2 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 14 Abs. 2 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 14 Abs. 4 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 15 | Titel geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 15 Abs. 1 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 15 Abs. 2, lit. c) | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 16 | Titel geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 16 Abs. 1, Tabelle, "Dienstgrad" | umbenannt | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 17 | Titel geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 18 | Titel geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 18 Abs. 1 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 23 Abs. 1 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | Titel 7. | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 28 Abs. 1 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 28 Abs. 5 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 29 Abs. 2 | geändert | 2021/12-28 |
+| 22.09.2021 | 01.01.2022 | § 30 Abs. 1 | geändert | 2021/12-28 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -388,24 +412,42 @@ Pfirter
 | § 3 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 5 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 5 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 6 | 22.09.2021 | 01.01.2022 | Titel geändert | 2021/12-28 |
 | § 6 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 6 Abs. 1 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 6 Abs. 3 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 6 Abs. 5 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 6 Abs. 6 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 6 Abs. 7 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 8 Abs. 3 | 13.09.2006 | 01.01.2007 | geändert | 2006 S. 180 |
 | § 11 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 11 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 11 Abs. 3 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 11 Abs. 4 | 27.06.2012 | 01.01.2013 | geändert | 2012/6-10 |
 | § 11 Abs. 5 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 11 Abs. 5 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 11 Abs. 6 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 13 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 13 Abs. 2 | 05.11.2014 | 01.01.2015 | geändert | 2014/6-17 |
+| § 13 Abs. 2 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 14 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 14 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 14 Abs. 2 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 14 Abs. 4 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 15 | 22.09.2021 | 01.01.2022 | Titel geändert | 2021/12-28 |
 | § 15 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 15 Abs. 1 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 15 Abs. 2, lit. c) | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 16 | 22.09.2021 | 01.01.2022 | Titel geändert | 2021/12-28 |
 | § 16 Abs. 1, Tabelle, "Chef / Chefin in der Abteilung Feuerwehrwesen der Aargauischen Gebäudeversicherung" | 02.05.2007 | 01.01.2008 | umbenannt | 2007 S. 193 |
+| § 16 Abs. 1, Tabelle, "Dienstgrad" | 22.09.2021 | 01.01.2022 | umbenannt | 2021/12-28 |
 | § 16 Abs. 1, Tabelle, "Kommandant / Kommandantin Stützpunktfeuerwehr A" | 02.05.2007 | 01.01.2008 | umbenannt | 2007 S. 193 |
 | § 16 Abs. 1, Tabelle, "Kommandant / Kommandantin Stützpunktfeuerwehr B und Gemeindefeuerwehr" | 02.05.2007 | 01.01.2008 | umbenannt | 2007 S. 193 |
 | § 16 Abs. 1, Tabelle, "Detachementschef / -chefin von Stützpunktfeuerwehren A" | 02.05.2007 | 01.01.2008 | umbenannt | 2007 S. 193 |
 | § 17 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 193 |
+| § 17 | 22.09.2021 | 01.01.2022 | Titel geändert | 2021/12-28 |
+| § 18 | 22.09.2021 | 01.01.2022 | Titel geändert | 2021/12-28 |
+| § 18 Abs. 1 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 19 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 19 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 21 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 193 |
@@ -413,19 +455,25 @@ Pfirter
 | § 22 Abs. 4 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 22 Abs. 5 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 22 Abs. 5 | 03.11.2010 | 01.01.2012 | geändert | 2011/6-02 |
+| § 23 Abs. 1 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 24 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 25 Abs. 1 | 02.05.2007 | 01.01.2008 | eingefügt | 2007 S. 193 |
 | § 25 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| Titel 7. | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 26 | 02.05.2007 | 01.01.2008 | aufgehoben | 2007 S. 193 |
 | § 27 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 28 Abs. 1 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 28 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 28 Abs. 4 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
+| § 28 Abs. 5 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
+| § 29 Abs. 2 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 | § 29 Abs. 3 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 193 |
 | § 29a | 02.05.2007 | 01.01.2008 | eingefügt | 2007 S. 193 |
 | § 30 | 02.05.2007 | 01.01.2008 | totalrevidiert | 2007 S. 193 |
+| § 30 Abs. 1 | 22.09.2021 | 01.01.2022 | geändert | 2021/12-28 |
 
 [^1]: SAR 581.100
 [^2]: Heute: Gemeindegesetz (SAR 171.100)
-[^3]: Anhang 10 zur Brandschutzverordnung (BSV) vom 23. März 2005 (SAR 585.113)
+[^3]: www.feukos.ch
 [^4]: AGS Bd. 8 S. 396; Bd. 9 S. 455; Bd. 13 S. 261
 [^5]: Nicht in der AGS publiziert.
