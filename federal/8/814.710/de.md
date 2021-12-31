@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/38"
 title: "Verordnung vom 23. Dezember 1999 über den Schutz vor nichtionisierender Strahlung (NISV)"
 short: "NISV"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20190601/de/xml/fedlex-data-admin-ch-eli-cc-2000-38-20190601-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/38/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2000-38-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Schutz vor nichtionisierender Strahlung
 
 (NISV)
 
-vom 23. Dezember 1999 (Stand am 1. Juni 2019)
+vom 23. Dezember 1999 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -465,7 +465,7 @@ Der Anlagegrenzwert für den über 24 Stunden gemittelten Effektivwert der magne
   - 1. für Antennengruppen, die ausschliesslich im Frequenzbereich um 900 MHz oder in niedrigeren Frequenzbereichen senden: 2,63,
   - 2. für Antennengruppen, die ausschliesslich im Frequenzbereich um 1800 MHz oder in höheren Frequenzbereichen senden: 1,76,
   - 3. für alle anderen Antennengruppen: 2,10;
-- b. ERP<sub>90</sub> die kumulierte ERP in W, die durch die Sendeantennen einer Antennengruppe in einen Azimutsektor von 90° emittiert wird. Massgebend ist der Azimutsektor mit der höchsten kumulierten ERP.
+- b. ERP<sub>90</sub> die kumulierte ERP in W im massgebenden Betriebszustand, die durch die Sendeantennen einer Antennengruppe in einen Azimutsektor von 90° emittiert wird; massgebend ist der Azimutsektor mit der höchsten kumulierten ERP.
 
 <sup>5</sup> Als Änderung einer Anlage gilt:
 
@@ -475,11 +475,26 @@ Der Anlagegrenzwert für den über 24 Stunden gemittelten Effektivwert der magne
 - d. die Erhöhung der ERP über den bewilligten Höchstwert hinaus; oder
 - e. die Änderung von Senderichtungen über den bewilligten Winkelbereich hinaus.
 
-<sup>6</sup> Sendeantennen gelten als adaptiv, wenn ihre Senderichtung oder ihr Antennendiagramm automatisch in kurzen zeitlichen Abständen angepasst wird.
+<sup>5bis</sup> Die Anwendung eines Korrekturfaktors nach Ziffer 63 Absatz 2 bei bestehenden adaptiven Sendeantennen gilt nicht als Änderung einer Anlage.
+
+<sup>6</sup> Sendeantennen gelten als adaptiv, wenn sie so betrieben werden, dass ihre Senderichtung oder ihr Antennendiagramm automatisch in kurzen zeitlichen Abständen angepasst wird.
 
 ### 63 Massgebender Betriebszustand
 
-Als massgebender Betriebszustand gilt der maximale Gesprächs- und Datenverkehr bei maximaler Sendeleistung; bei adaptiven Antennen wird die Variabilität der Senderichtungen und der Antennendiagramme berücksichtigt.
+<sup>1</sup> Als massgebender Betriebszustand gilt der maximale Gesprächs- und Datenverkehr bei maximaler Sendeleistung.
+
+<sup>2</sup> Bei adaptiven Sendeantennen mit 8 oder mehr separat ansteuerbaren Antenneneinheiten (Sub-Arrays) kann auf die maximale ERP ein Korrekturfaktor K<sub>AA</sub> angewendet werden, wenn die Sendeantennen mit einer automatischen Leistungsbegrenzung ausgestattet werden. Diese muss sicherstellen, dass im Betrieb die über 6 Minuten gemittelte ERP die korrigierte ERP nicht überschreitet.
+
+<sup>3</sup> Es gelten folgende Korrekturfaktoren K<sub>AA</sub>:
+
+| **Anzahl Sub-Arrays** | **Korrekturfaktor K**<sub>AA</sub> |
+|---|---|
+| 64 und mehr | ≥ 0.10 |
+| 32 bis 63 | ≥ 0.13 |
+| 16 bis 31 | ≥ 0.20 |
+| 8 bis 15 | ≥ 0.40 |
+
+<sup>4</sup> Wird bei bestehenden adaptiven Sendeantennen ein Korrekturfaktor K<sub>AA</sub> angewendet, so reicht der Inhaber der Anlage der zuständigen Behörde ein aktualisiertes Standortdatenblatt ein.
 
 ### 64 Anlagegrenzwert
 
