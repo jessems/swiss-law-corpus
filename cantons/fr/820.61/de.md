@@ -3,15 +3,16 @@ jurisdiction: "FR"
 number: "820.61"
 title: "Verordnung über die Neuordnung der Pflegefinanzierung"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/31267/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/219256/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6454"
 format: "pdf"
 ---
 
 820.61
 Verordnung über die Neuordnung der Pflegefinanzierung
-vom 25.01.2011 (Fassung in Kraft getreten am 01.09.2016)
+(NPFV)
+vom 25.01.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Ausführungsgesetz vom 9. Dezember 2010 zum Bundesgesetz über die Neuordnung der Pflegefinanzierung (das Gesetz);
@@ -21,21 +22,34 @@ beschliesst:
 Art. 1
 Berechnung der Pflegekosten
 1
-Die Kosten für Pflegeleistungen, die in einem Pflegeheim erbracht werden, das zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversiche rung zugelassen ist, werden durch die Spezialgesetzgebung festgelegt.
+Die Kosten für Pflegeleistungen, die in einem Pflegeheim erbracht werden,
+das zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
+zugelassen ist, werden durch die Spezialgesetzgebung festgelegt.
 2
 Für die Organisationen für Pflege und Hilfe zu Hause mit Leistungsauftrag
-nach dem Gesetz über die Hilfe und Pflege zu Hause entsprechen die Pflegekosten den Beträgen nach Artikel 7a Abs. 1 der Verordnung des Eidgenössischen Departements des Innern vom 29. September 1995 über Leistungen
-in der obligatorischen Krankenpflegeversicherung.
+nach dem Gesetz über die Hilfe und Pflege zu Hause entsprechen die Pflegekosten den Beträgen nach Artikel 7a Abs. 1 der Verordnung des Eidgenössischen Departements des Innern vom 29. September 1995 über Leistungen in
+der obligatorischen Krankenpflegeversicherung.
 3
-Für die übrigen Organisationen für Pflege und Hilfe zu Hause und für die
-Pflegefachpersonen werden die Pflegekosten wie folgt festgesetzt (pro Stunde):
-a) Abklärung, Beratung und Koordination: Fr. 89.15
-b) Untersuchungen und Behandlungen: Fr. 73.10
-c) Grundpflege: Fr. 61.00
+Für die Organisationen für Pflege und Hilfe zu Hause ohne Leistungsauftrag werden die Pflegekosten wie folgt festgesetzt (pro Stunde):
+a) Abklärung, Beratung und Koordination:
+Fr. 89.15
+b) Untersuchung und Behandlung:
+Fr. 73.10
+c) Grundpflege:
+Fr. 61.00
+3a
+Für die Pflegefachpersonen werden die Pflegekosten wie folgt festgesetzt
+(pro Stunde):
+a) Abklärung, Beratung und Koordination:
+Fr. 95.50
+b) Untersuchung und Behandlung:
+Fr. 78.50
+c) Grundpflege:
+Fr. 65.00
 4
-Die Direktion für Gesundheit und Soziales bestimmt für Pflegefachpersonen die Bedingungen und Fakturierungsmodalitäten von Pflegekosten, die
-von der obligatorischen Krankenversicherung nicht übernommen werden.
-
+Die Direktion für Gesundheit und Soziales bestimmt die Bedingungen und
+Modalitäten der Fakturierung von Pflegekosten, die von der obligatorischen
+Krankenversicherung nicht übernommen werden.
 1
 
 820.61
@@ -45,13 +59,12 @@ Finanzierung der Pflegekosten für Personen, die nicht Bewohnerin oder Bewohner 
 1
 Für Pflegeleistungen, die in einem Pflegeheim Personen erteilt werden, die
 nicht Bewohnerin oder Bewohner sind (Kurzaufenthalt und Tagesstätte),
-wird der Pflegekostenanteil, der nicht von der obligatorischen Krankenpfle geversicherung übernommen wird, nach Artikel 2 Abs. 2 des Gesetzes finanziert, der sinngemäss anwendbar ist.
+wird der Pflegekostenanteil, der nicht von der obligatorischen Krankenpflegeversicherung übernommen wird, nach Artikel 2 Abs. 2 des Gesetzes finanziert, der sinngemäss anwendbar ist.
 Art. 3
 Kostenübernahmegarantie
 1
-Für die Kosten für Pflegeleistungen, die in einem Pflegeheim einer nicht
-im Kanton wohnhaften Person erteilt werden, muss das Pflegeheim bei der
-zuständigen Behörde des betroffenen Kantons ein Gesuch um eine Kostenübernahmegarantie einreichen.
+Für die Kosten für Pflegeleistungen, die in einem Pflegeheim einer nicht im
+Kanton wohnhaften Person erteilt werden, muss das Pflegeheim bei der zuständigen Behörde des betroffenen Kantons ein Gesuch um eine Kostenübernahmegarantie einreichen.
 Art. 4
 Änderung bisherigen Rechts – Hilfe und Pflege zu Hause
 1
@@ -67,8 +80,9 @@ Das Reglement vom 4. Dezember 2001 über die Pflegeheime für Betagte
 Art. 6
 Übergangsbestimmung
 1
-Während eines Jahres nach Inkrafttreten dieser Verordnung kann für Pflegeleistungen, die von Pflegefachpersonen nachts oder an Sonn- und Feiertagen erbracht werden, eine Entschädigung ausgerichtet werden. Die Direkti on für Gesundheit und Soziales bestimmt deren Höhe, Bedingungen und
-Zahlungsmodalitäten.
+Während eines Jahres nach Inkrafttreten dieser Verordnung kann für Pflegeleistungen, die von Pflegefachpersonen nachts oder an Sonn- und Feiertagen
+erbracht werden, eine Entschädigung ausgerichtet werden. Die Direktion für
+Gesundheit und Soziales bestimmt deren Höhe, Bedingungen und Zahlungsmodalitäten.
 Art. 7
 Inkrafttreten
 1
@@ -82,51 +96,121 @@ Beschluss
 25.01.2011
 01.04.2014
 23.08.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Berührtes Element
 Erlass
 Art. 1
 Art. 1
+Erlasstitel
+Art. 1 Abs. 3
+Art. 1 Abs. 3, a)
+Art. 1 Abs. 3, b)
+Art. 1 Abs. 3, c)
+Art. 1 Abs. 3a
+Art. 1 Abs. 4
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Inkrafttreten
 01.01.2011
 01.01.2014
 01.09.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2011_004
 2014_037
 2016_103
+2022_067
+2022_067
+2022_067
+2022_067
+2022_067
+2022_067
+2022_067
 
 Inkrafttreten
 01.01.2011
+01.01.2022
 01.01.2014
 01.09.2016
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2011_004
+2022_067
 2014_037
 2016_103
+2022_067
+2022_067
+2022_067
+2022_067
+2022_067
+2022_067
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Erlasstitel
 Art. 1
 Art. 1
+Art. 1 Abs. 3
+Art. 1 Abs. 3, a)
+Art. 1 Abs. 3, b)
+Art. 1 Abs. 3, c)
+Art. 1 Abs. 3a
+Art. 1 Abs. 4
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Beschluss
 25.01.2011
+14.06.2022
 01.04.2014
 23.08.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 3
