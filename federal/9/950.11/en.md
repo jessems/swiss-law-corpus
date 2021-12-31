@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/759"
 title: "Ordinance of 6 November 2019 on Financial Services (Financial Services Ordinance, FINSO)"
 short: "FINSO"
 lang: "en"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20210801/en/xml/fedlex-data-admin-ch-eli-cc-2019-759-20210801-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/759/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2019-759-20220101-en-xml-9.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Financial Services
 
 (Financial Services Ordinance, FinSO)
 
-of 6 November 2019 (Status as of 1 August 2021)
+of 6 November 2019 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
@@ -1271,16 +1271,16 @@ Until such time, insofar as no prospectus in accordance with FinSA is produced, 
 
 ###### Art. 110 Key information document for real estate funds, securities funds and other funds for traditional investments (Art. 95 FinSA)
 
-For two years after the entry into force of the FinSA:
+Until 31 December 2022:[^33]
 
-- a. for real estate funds offered to retail clients after entry into force of the FinSA, in place of a key information document according to Annex 9 a simplified prospectus according to Annex 2 of the Collective Investment Schemes Act of 22 November 2006[^33] (CISO) in the version of 1 March 2013[^34] may be produced and published;
-- b. for securities funds and other funds for traditional investments offered to retail clients after entry into force of the FinSA, in place of a key information document according to Annex 9 the simplified prospectus (key investor information) according to Annex 3 CISO in the version of 15 July 2011[^35] may be produced and published.
+- a. a simplified prospectus according to Annex 2 of the Collective Investment Schemes Act of 22 November 2006[^34] (CISO) in the version of 1 March 2013[^35] may be produced and published in place of a key information document according to Annex 9 for real estate funds offered to retail clients after the entry into force of the FinSA;
+- b. the simplified prospectus (key investor information) according to Annex 3 CISO in the version of 15 July 2011[^36] may be produced and published in place of a key information document according to Annex 9 for securities funds and other funds for traditional investments offered to retail clients after the entry into force of the FinSA.
 
-###### Art. 111 Key information document for structured products and other financial instruments (Art. 95 FinSA)
+###### Art. 111[^37] Key information document for structured products and other financial instruments (Art. 95 FinSA)
 
-<sup>1</sup> For structured products offered to retail clients after entry into force of the FinSA, during a period of two years after entry into force of the FinSA, in place of a key information document according to Annex 9 a simplified prospectus according to Article 5 paragraph 2 CISA[^36] in the version of 1<sup></sup>March 2013[^37] may be produced and published.
+<sup>1</sup> Until 31 December 2022, a simplified prospectus according to Article 5 paragraph 2 CISA[^38] in the version of 1<sup></sup>March 2013[^39] may be produced and published in place of a key information document according to Annex 9 for structured products offered to retail clients after the entry into force of the FinSA.
 
-<sup>2</sup> For the other financial instruments offered after entry into force of the FinSA, the duty to produce a key information document shall take effect two years after entry into force of the present Ordinance.
+<sup>2</sup> For the other financial instruments offered after the entry into force of the FinSA, the duty to produce a key information document applies from 1 January 2023.
 
 ## Chapter 3 Commencement
 
@@ -1296,7 +1296,8 @@ Annex 1
 
 ## 0 Relaxations of requirements and information on the first page
 
-- **0.1** **Relaxations of requirements**
+### 0.1 Relaxations of requirements
+
 -
   Relaxations of requirements in accordance with Article 57 are designated as follows:
   - a. Relaxations of requirements for issuers in accordance with Article 47 paragraph 1 FinSA: [*];
@@ -1304,7 +1305,9 @@ Annex 1
   - c. Relaxation of requirements for public offer without admission to trading: [×];
   - d. Relaxation of requirements for admission to trading without public offer: [∞];
   - e. Relaxation of requirements for rights issue: [◊].
-- **0.2** **Information on the first page**
+
+### 0.2 Information on the first page
+
 - Prospectus of [date] approved by [name of reviewing body] on [date].
 
 ## 1 Summary (Art. 54)
@@ -1323,9 +1326,12 @@ Annex 1
 
 ## 2 Information on the issuer (registration form)
 
-- **2.1** **Risks**
+### 2.1 Risks
+
 - Description of the main risks with regard to the issuer and its industry.
-- **2.2** **General information on the issuer**
+
+### 2.2 General information on the issuer
+
 - 2.2.1 Company name;
 - 2.2.2 Registered office;
 - 2.2.3 Location of the head office provided this is not identical with the registered office [#];
@@ -1336,7 +1342,9 @@ Annex 1
 - 2.2.8 Date of the articles of association [#];
 - 2.2.9 If available: Designation of the register, date of entry in this register and, if applicable, company or registration number [◊][#];
 - 2.2.10 If the issuer is part of a group: description of the group's operational structure [◊][#].
-- **2.3** **Information on the board of directors, management, auditors and other bodies of the issue****r**
+
+### 2.3 Information on the board of directors, management, auditors and other bodies of the issuer
+
 - 2.3.1 Composition of bodies [#]
 -
   Names and business addresses of the following persons:
@@ -1363,13 +1371,15 @@ Annex 1
   - b. information on sales restrictions placed on persons in accordance with item 2.3.1;
   - c. if applicable, information that the reference date for this information is not the date of the prospectus;
   - d. any material changes in the information in question that may have arisen since the reference date.
-- 2.3.5 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^38]
+- 2.3.5 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^40]
   - a. company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^39] (AOA) and Annex 2 of the Auditor Oversight Ordinance of 22 August 2007[^40] (AOO) [×];
+  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^41] (AOA) and Annex 2 of the Auditor Oversight Ordinance of 22 August 2007[^42] (AOO) [×];
   - d. if other auditors have been elected during the current financial year, this fact must be stated;
   - e. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the reasons for this change.
-- **2.4** **Business activities and prospects insofar as they are of material importance in assessing the business activities and earning power of the issuer**
+
+### 2.4 Business activities and prospects insofar as they are of material importance in assessing the business activities and earning power of the issuer
+
 - 2.4.1 Principal activities [◊][#]
   - a. description of principal activities at the present time, stating the main products sold and services performed;
   - b. details of any new products or activities.
@@ -1391,14 +1401,18 @@ Annex 1
 - Indication if the information in accordance with item 2.4 has been influenced by extraordinary events.
 - 2.4.9 Business prospects
 - Details of business prospects, with an indication that these are uncertain.
-- **2.5** **Investments**
+
+### 2.5 Investments
+
 - 2.5.1 Investments made [◊][#]
 - Figures on the principal investments made during the period covered by the historical financial information.
 - 2.5.2 Current investments [#]
 - Principal current investments broken down into domestic and international.
 - 2.5.3 Investments already approved [#]
 - Principal future investments that have already been firmly approved and for which undertakings have been entered into.
-- **2.6** **Capital and voting rights**
+
+### 2.6 Capital and voting rights
+
 - 2.6.1 Capital structure
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date for the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
@@ -1427,7 +1441,7 @@ Annex 1
 - 2.6.9 Own equity securities [◊][#]
 - Number of own equity securities held by the issuer itself or on its behalf, including own equity securities held by another company in which the issuer holds a majority interest.
 - 2.6.10 Significant shareholders
-- Information in accordance with Articles 120 and 121 FinMIA[^41] and the corresponding implementation provisions of the FINMA Financial Market Infrastructure Ordinance of 3 December 2015[^42] (FinMIO-FINMA), insofar as they are known to the issuer.
+- Information in accordance with Articles 120 and 121 FinMIA[^43] and the corresponding implementation provisions of the FINMA Financial Market Infrastructure Ordinance of 3 December 2015[^44] (FinMIO-FINMA), insofar as they are known to the issuer.
 - 2.6.11 Cross-shareholdings
 - Cross-shareholdings that exceed 5 percent of the holdings of capital or voting rights on both sides.
 - 2.6.12 Public purchase offers
@@ -1436,9 +1450,13 @@ Annex 1
 - Date on which entitlement to dividends begins. Details of any withholding taxes levied on the dividends, as well as information on whether or not these withholding taxes will be defrayed by the issuer.
 - 2.6.14 Employee participation [◊][#]
 - Means by which employees at all levels may participate in the issuer, where material.
-- **2.7** **Information policy**
+
+### 2.7 Information policy
+
 - Frequency and form of information from the issuer to its shareholders. Indication of permanent sources of information and contact addresses for the issuer that are publicly accessible or may be used in particular by shareholders, such as links to websites, information centres, printed documents.
-- **2.8** **Annual and interim financial statements**
+
+### 2.8 Annual and interim financial statements
+
 - 2.8.1 Annual financial statements
   - a. the last two published financial reports containing the annual financial statements for the last three full financial years, drawn up in accordance with a recognised financial reporting standard and audited by the auditors. Companies that have existed commercially for a shorter length of time: corresponding reduction in the period which the annual financial statement presentation must cover;
   - b. financial statements for the last financial year as provided for in the articles of association, insofar as they are relevant for the distribution of profits or for other rights of holders of equity securities.
@@ -1447,11 +1465,10 @@ Annex 1
   - b. The opening balance sheet or one prepared following a contribution in kind need not be presented if the prospectus contains one or more annual financial statements in accordance with items 2.8.3–2.8.6.
 - 2.8.3 Audit of annual financial statements
 - Presentation of the auditors' report for the audited annual financial statements disclosed in the prospectus.
-- [tab]
 - 2.8.4 Balance sheet date
 - The balance sheet date of the last audited annual financial statements may be no more than 18 months in the past on the date the prospectus is published.
 - 2.8.5 Interim financial statement for public offer without admission to trading [*]
-  - [tab] Additional interim financial statement drawn up in accordance with the same financial reporting standard as for the annual financial statement and covering at least the first six months of the financial year, if the balance sheet date of the last audited annual financial statements is more than nine months in the past on the date the prospectus is published.
+- Additional interim financial statement drawn up in accordance with the same financial reporting standard as for the annual financial statement and covering at least the first six months of the financial year, if the balance sheet date of the last audited annual financial statements is more than nine months in the past on the date the prospectus is published.
 - 2.8.6 Material changes since the most recent annual or interim financial statement
   - a. material changes in the issuer's assets and liabilities, financial position and profits and losses since the close of the last financial year or the balance sheet date of the interim financial statements;
   - b.
@@ -1460,32 +1477,49 @@ Annex 1
     - – the material structural change arises from a specific intended transaction;
   - c. the disclosure is in accordance with the guideline issued by the competent reviewing body on pro-forma financial information;
   - d. if no material changes have occurred with regard to the issuer: a declaration to that effect.
-- **2.9** **Dividends and financial results**
+
+### 2.9 Dividends and financial results
+
 - 2.9.1 Description of the issuer's policy on dividend distributions, as well as any restrictions in this regard.
 - 2.9.2 Per-share dividends paid during the three most recent financial years.
 - 2.9.3 Per-equity security information adjusted to ensure comparability, if the number of the issuer's equity securities has changed in the past three financial years, in particular as a result of a capital increase or reduction or following a combination or split of participation rights.
 
 ## 3 Information on the securities (securities note)
 
-- **3.1** **Issue price and issue volume**
+### 3.1 Issue price and issue volume
+
 - If the final issue price and the issue volume cannot be stated: indication of the maximum issue price and the criteria and conditions that can be used to determine the issue volume.
-- **3.2** **Risks**
+
+### 3.2 Risks
+
 - Description of the main risks regarding the securities.
-- **3.3** **Legal foundation**
+
+### 3.3 Legal foundation
+
 - Resolutions, authorisations and approvals by virtue of which the securities have been or will be issued.
-- **3.4** **Rights**
+
+### 3.4 Rights
+
 - Brief description of the rights attached to the securities, specifically the extent of voting rights, entitlement to a share of profits and, in the event of liquidation, to any proceeds, as well as any other preferential rights.
-- **3.5** **Restrictions**
+
+### 3.5 Restrictions
+
 - 3.5.1 Restrictions on transferability
 - Restrictions on transferability for each category of securities, along with an indication of group clauses, if any, provided for in the articles of association, and of rules on granting exemptions, as well as grounds for the granting of exemptions during the year under review.
 - 3.5.2 Transfer restrictions
 - Any transfer restrictions.
-- **3.6** **Publication**
+
+### 3.6 Publication
+
 - Information on where notices about the securities and about the issuer will be published.
-- **3.7** **Securities number, ISIN and trading currency**
-  - a. If available: securities identification number such as securities number or ISIN;
-  - b. currency/currencies the equity securities are traded in.
-- **3.8** **Information on the off****er [∞]**
+
+### 3.7 Securities number, ISIN and trading currency
+
+- a. If available: securities identification number such as securities number or ISIN;
+- b. currency/currencies the equity securities are traded in.
+
+### 3.8 Information on the offer [∞]
+
 - 3.8.1 Nature of the issue
 - Nature of the securities issue; specifically, in the case of firm underwritings, the lead underwriter must be stated. If the firm underwriting applies to only a portion of the issue, the level of the underwriting commitment must be given.
 - 3.8.2 Number, type and par value of securities
@@ -1517,12 +1551,10 @@ Annex 1
 
 ## 4 Responsibility for the prospectus
 
-4.1 information about the companies or persons which take responsibility for the content of the prospectus or, if applicable, for certain designated sections of it:
-
-- a. Company name and registered office of the companies or name and position of the persons;
-- b. declarations by these companies or persons that the information is correct to the best of their knowledge and that no material facts or circumstances have been omitted.
-
-- [tab]
+- 4.1
+  Information about the companies or persons which take responsibility for the content of the prospectus or, if applicable, for certain designated sections of it:
+  - a. Company name and registered office of the companies or name and position of the persons;
+  - b. declarations by these companies or persons that the information is correct to the best of their knowledge and that no material facts or circumstances have been omitted.
 
 Annex 2
 
@@ -1532,7 +1564,7 @@ Annex 2
 
 ## 0 Relaxations of requirements and information on the first page
 
-- **0.1** **Relaxations of requirements**
+### 0.1 Relaxations of requirements
 
 Relaxations of requirements in accordance with Article 57 are designated as follows:
 
@@ -1542,9 +1574,10 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - d. Relaxation of requirements for admission to trading without public offer: [∞];
 - e. Relaxation of requirements for low capitalisation via a trading venue or DLT trading facility: [±].
 
-- **0.2** **Information on the first page**
-  - a. Prospectus of [date] approved by [name of reviewing body] on [date].
-  - b. When requesting an exception in accordance with Article 51 paragraph 2 FinSA: Mention must be made that such an exception is being requested, that the prospectus has not yet been reviewed and that it is current only as of the date of the prospectus and that it does not have to be updated until a review decision has been made.
+### 0.2 Information on the first page
+
+- a. Prospectus of [date] approved by [name of reviewing body] on [date].
+- b. When requesting an exception in accordance with Article 51 paragraph 2 FinSA: Mention must be made that such an exception is being requested, that the prospectus has not yet been reviewed and that it is current only as of the date of the prospectus and that it does not have to be updated until a review decision has been made.
 
 ## 1 Summary (Art. 54)
 
@@ -1556,7 +1589,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 1.1.4 Company name of the issuer and any guarantors or security providers
 - 1.1.5 Registered office of the issuer and any guarantors or security providers;
 - 1.1.6 Legal form of the issuer and any guarantors or security providers;
-- 1.1.7 Highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^43] (AOA) and Article 2 of the Disclosure Ordinance FAOA of 23 August 2017[^44] (DO-FAOA) [×];
+- 1.1.7 Highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 of the Audit Oversight Act of 16 December 2005[^45] (AOA) and Article 2 of the Disclosure Ordinance FAOA of 23 August 2017[^46] (DO-FAOA) [×];
 - 1.1.8 Nature of the debt instruments;
 - 1.1.9 If available, securities identification number such as securities number or ISIN;
 - 1.1.10 For a public offer: key information on the offer;
@@ -1570,14 +1603,17 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 1.2.3 Note that the key information on the securities for a specific public offer or a specific admission to trading of securities is supplemented in the final terms;
 - 1.2.4 Note that the key information on any specific public offer is supplemented in the final terms;
 - 1.2.5 Note that the key information on any admission to trading is supplemented in the final terms;
-  - 1.2.6 a. Base prospectus of [date] approved by [name of reviewing body] on [date],
-- b. Note that the final terms are to be published and filed with the reviewing body as soon as possible after the final information is available; in the case of an admission to trading, this shall be by no later than the time that the securities in question are admitted to trading, published and filed with the reviewing body.
+- 1.2.6 a. Base prospectus of [date] approved by [name of reviewing body] on [date],
+  - b. Note that the final terms are to be published and filed with the reviewing body as soon as possible after the final information is available; in the case of an admission to trading, this shall be by no later than the time that the securities in question are admitted to trading, published and filed with the reviewing body.
 
 ## 2 Information on the issuer and any guarantors and security providers (registration document)
 
-- **2.1** **Risks**
+### 2.1 Risks
+
 - Description of the main risks regarding the issuer and any guarantors or security providers.
-- **2.2** **General information on the issuer and any guarantors or security providers**
+
+### 2.2 General information on the issuer and any guarantors or security providers
+
 - 2.2.1 Company name;
 - 2.2.2 Registered office;
 - 2.2.3 Location of the head office provided this is not identical with the registered office [#];
@@ -1589,7 +1625,9 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 2.2.9 If available, designation of the register, date of entry in this register and, if applicable, company or registration number [#];
 - 2.2.10 If applicable, description of the group's operational structure [#];
 - 2.2.11 If possible or envisaged: requirements for a change of issuer or guarantor or security provider.
-- **2.3** **Information on the board of directors, management, auditors and other bodies of the issuer and any guarantors or security providers**
+
+### 2.3 Information on the board of directors, management, auditors and other bodies of the issuer and any guarantors or security providers
+
 - 2.3.1 Composition of bodies [#]
 -
   Names and business addresses of the following persons:
@@ -1598,14 +1636,16 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
   - c. any other bodies, including the composition of personnel thereof;
   - d. any partners with personal liability in the case of partnerships with limited shares;
   - e. founders, if the company has existed for less than five years.
-- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^45]
+- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^47]
   - a. company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA and Annex 2 AOO[^46];
+  - c. highlighted statement if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA and Annex 2 AOO[^48];
   - d. if other auditors have been elected for the current financial year, this fact must be stated;
   - e. if the auditors were voted out from office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the attendant reasons must be disclosed.
 - 2.3.3 If the issuer or any guarantor or security provider is a state, a municipality or another public entity, analogous information is to be provided.
-- **2.4** **Business activities and prospects of the issuer and any guarantors or** **security providers**
+
+### 2.4 Business activities and prospects of the issuer and any guarantors or security providers
+
 - 2.4.1 Principal activities [#]
   - a. Description of principal activities at the present time, stating the main products sold and services performed;
   - b. details of any new products or activities.
@@ -1619,7 +1659,9 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
   - a. the information required in accordance with items 2.4.1.–2.4.3., insofar as it is of importance in assessing the business activities and earning power;
   - b. note to that effect if this information has been influenced by extraordinary events;
   - c. details of the main business prospects, with an indication that these are uncertain.
-- **2.5** **Capital and voting rights of the issuer and any guarantors or** **security providers**
+
+### 2.5 Capital and voting rights of the issuer and any guarantors or security providers
+
 - 2.5.1 Capital structure [#]
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date for the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as voting rights, dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
@@ -1629,7 +1671,9 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 2.5.3 Own equity securities [#]
 - Number of own equity securities held by the issuer or by any guarantors or security providers themselves or on their behalf, including own equity securities held by another company in which they hold a majority interest.
 - 2.5.4 In the case of a special purpose vehicle it is sufficient to provide information on the guarantor or security provider.
-- **2.6** **Annual and interim financial statements of the issuer and any guarantors or security providers**
+
+### 2.6 Annual and interim financial statements of the issuer and any guarantors or security providers
+
 - 2.6.1 Annual financial statements
   - a. the latest published financial reports containing the annual financial statements for the last two full financial years, drawn up in accordance with a recognised financial reporting standard and audited by the auditors, companies that have existed commercially for a shorter length of time: corresponding reduction in the period which the annual financial statement presentation must cover;
   - b. financial statements for the last financial year as provided for in the articles of association, insofar as they are relevant for the distribution of profits or for other rights of holders of debt securities.
@@ -1649,13 +1693,20 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 
 ## 3 Information on the securities (securities note)
 
-- **3.1** **Issue price and issue volume**
+### 3.1 Issue price and issue volume
+
 - If the final issue price and issue volume cannot be stated in the prospectus: indication of the maximum issue price and the criteria and conditions that can be used to determine the issue volume.
-- **3.2** **Risks**
+
+### 3.2 Risks
+
 - Description of the main risks regarding the securities.
-- **3.3** **Legal foundation**
+
+### 3.3 Legal foundation
+
 - Resolutions, authorisations and approvals by virtue of which the securities have been or will be issued.
-- **3.4** **Rights**
+
+### 3.4 Rights
+
 - 3.4.1 Issuing conditions
   - a. for a prospectus: statement of the complete issuing conditions;
   - b. for a base prospectus: complete general issuing conditions and a sample of the final terms.
@@ -1678,17 +1729,20 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - 3.4.10 Prescription
 - Prescripted period for claims to interest and redemption.
 - 3.4.11 Security
-  - 3.4.11.1 description of the nature and scope of any security provided;
-  - 3.4.11.2 law applicable to the securities, and place of jurisdiction;
-  - 3.4.11.3 in the case of guarantees, sureties or similar commitments by third parties:
+- 3.4.11.1 description of the nature and scope of any security provided;
+- 3.4.11.2 law applicable to the securities, and place of jurisdiction;
+- 3.4.11.3
+  in the case of guarantees, sureties or similar commitments by third parties:
   - a. full wording, if it is not of such a substantial volume that the reviewing body consents to a substitute presentation in the summary;
   - b. supplementary description, if the full wording does not sufficiently cover the legal nature, scope and enforceability of the guarantee commitment;
   - c. note to investors informing them that they may obtain the full wording free of charge.
-  - 3.4.11.4 For government guarantees:
+- 3.4.11.4
+  For government guarantees:
   - a. full wording or, if deemed equivalent for the investor, reference to the applicable legal provisions
   - b. information about the content of the government guarantee, namely whether it also secures the specific securities
   - c. information on how any claims against the government that may arise from the guarantee commitment can be asserted and enforced;
-  - 3.4.11.5 For a keep-well agreement:
+- 3.4.11.5
+  For a keep-well agreement:
   - a.
     full wording or, of it is not sufficient for the investor, information on the nature and binding character of the agreement*;*in particular, the following must be set out:
     - – the issuer's legal right to enforce it;
@@ -1715,7 +1769,9 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
   - b. in the case of certificated securities: Indication of whether in bearer or registered form;
   - c. in the case of uncertificated securities: information on how they may be transferred, as well as on proof of legal ownership, or, in the case of uncertificated securities, information on the applicable legal provisions and the person who maintains the ledger of uncertificated securities and, if applicable, the main register of the issue in question;
   - d. for securities certificated in the form of one or more permanent global certificates or issued as uncertificated securities: the prospectus must state clearly that investors not be able to demand the delivery of individual certificates.
-- **3.5** **Convertible bonds and exchangeable claims**
+
+### 3.5 Convertible bonds and exchangeable claims
+
 - 3.5.1 Conversion and exchange conditions
 - Convertible bonds and exchangeable claims: Statement of the detailed conversion or exchange conditions, with specific reference made to the circumstances under which the conditions and the related procedures may be altered.
 - 3.5.2 Underlying instruments
@@ -1729,9 +1785,13 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
   - e. details of where the current annual reports relating to the issuers of the underlying instrument may be obtained free of charge for the entire term of the securities.
 - *Underlying instruments not admitted to trading:*
 - For participation rights to which a convertible bond or exchangeable claim relates, which are not admitted to trading on a Swiss trading venue or Swiss DLT trading facility or a recognised foreign trading venue or recognised foreign DLT trading facility and whose admission to trading is not being applied for at the same time: Information which enables the investor to make an assessment of the participation rights.
-- **3.6** **Warrant bonds**
+
+### 3.6 Warrant bonds
+
 - Complete details about the securities and the warrant terms, as well as all stipulated information on the underlying instrument in accordance with the «Derivatives» scheme.
-- **3.7** **Asset-backed securities**
+
+### 3.7 Asset-backed securities
+
 - 3.7.1 Transaction summary
 - 3.7.1.1
   Description:
@@ -1746,20 +1806,32 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
   - d- structure of the risks associated with the transaction, including third-party risk;
   - e. legal risks;
   - f. information on other significant risks associated with the structure and with the assets serving as collateral.
-- **3.8** **Publication**
-  - a. Information on where notices about the securities and about the issuer or guarantors or security providers will be published;
-  - b. if notices are to be published on a website, the prospectus must provide the website address.
-- **3.9** **Restrictions on transferability, tradability**
+
+### 3.8 Publication
+
+- a. Information on where notices about the securities and about the issuer or guarantors or security providers will be published;
+- b. if notices are to be published on a website, the prospectus must provide the website address.
+
+### 3.9 Restrictions on transferability, tradability
+
 - Transferability of the securities and any transfer restrictions.
-- **3.10** **Securities identification number**
+
+### 3.10 Securities identification number
+
 - If available, securities identification number such as securities number or ISIN.
-- **3.11** **Settlement date**
+
+### 3.11 Settlement date
+
 - Information on the payment or delivery deadline where conversion or other rights are exercised or the securities expire.
-- **3.12** **Information on admission to trading [×]**
+
+### 3.12 Information on admission to trading [×]
+
 - 3.12 The planned duration for which the securities will be traded, stating the last trading day.
 - 3.12.2 Trading volume
 - Information on the minimum trading volume of the securities, if only multiple denominations can be traded.
-- **3.13** **Information on the offer [∞]**
+
+### 3.13 Information on the offer [∞]
+
 - 3.13.1 Nature of the issue
 - Nature of the securities issue; specifically, in the case of firm underwritings, the lead underwriter must be stated. If the firm underwriting applies to only a portion of the issue, the level of the underwriting commitment must be given.
 - 3.13.2 Issue price
@@ -1788,14 +1860,17 @@ Annex 3
 
 ## 0 Relaxations of requirements and information on the first page
 
-- **0.1** **Relaxations of requirements**
+### 0.1 Relaxations of requirements
+
 -
   Relaxations of requirements in accordance with Article 57 are designated as follows:
   - a. Relaxations of requirements for issuers in accordance with Article 47 paragraph 1 FinSA: [*];
   - b. Relaxations of requirements for issuers in accordance with Article 47 paragraph 2 letter c FinSA: [#];
   - c. Relaxation of requirements for public offer without admission to trading: [×];
   - d. Relaxation of requirements for admission to trading without public offer: [∞].
-- **0.2** **Information on the first page**
+
+### 0.2 Information on the first page
+
 - 0.2.1 Prospectus of [date] approved by [name of reviewing body] on [date];
 - 0.2.2 When requesting an exception in accordance with Article 51 paragraph 2 FinSA: Mention must be made that such an exception is being requested, that the prospectus has not yet been reviewed and that it is current only as of the date of the prospectus and that it does not have to be updated until a review decision has been made;
 - 0.2.3
@@ -1814,7 +1889,7 @@ Annex 3
 - 1.1.4 Company name of the issuer and any guarantors or security providers;
 - 1.1.5 Registered office of the issuer and any guarantors or security providers;
 - 1.1.6 Legal form of the issuer and any guarantors or security providers;
-- 1.1.7 If the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^47] and Annex 2 AOO[^48], a highlighted statement to that effect[×];
+- 1.1.7 If the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^49] and Annex 2 AOO[^50], a highlighted statement to that effect[×];
 - 1.1.8 Nature of the securities;
 - 1.1.9 If available, securities identification number such as securities number or ISIN;
 - 1.1.10 For a public offer: key information on the offer;
@@ -1829,14 +1904,17 @@ Annex 3
 - 1.2.3 Note that the key information on the securities for a specific public offer or a specific admission to trading of securities is supplemented in the final terms;
 - 1.2.4 Note that the key information on any specific public offer is supplemented in the final terms;
 - 1.2.5 Note that the key information on any admission to trading is supplemented in the final terms;
-  - 1.2.6 a. base prospectus of [date] approved by [name of reviewing body] on [date],
+- 1.2.6 a. base prospectus of [date] approved by [name of reviewing body] on [date],
   - b. note that the final terms are to be published and filed with the reviewing body as soon as possible after the final information is available. In the case of an admission to trading, this shall be by no later than the time that the securities in question are admitted to trading.
 
 ## 2 Information on the issuer and any guarantors or security providers (registration document)
 
-- **2.1** **Risks**
+### 2.1 Risks
+
 - Description of the main risks with regard to the issuer and any guarantors or security providers.
-- **2.2** **General information on the issuer and any guarantors or security providers**
+
+### 2.2 General information on the issuer and any guarantors or security providers
+
 - 2.2.1 Company name;
 - 2.2.2 Registered office;
 - 2.2.3 Location of the head office provided that this is not identical with the registered office [#];
@@ -1847,7 +1925,9 @@ Annex 3
 - 2.2.8 Date of the articles of association or the partnership agreement of the issuer and any guarantors or security providers [#];
 - 2.2.9 If available, designation of the register, date of entry in this register and, if applicable, company or registration number [#];
 - 2.2.10 If applicable, description of the group's operational structure.
-- **2.3** **Information on the board of directors, management, auditors and other bodies of the issuer and any guarantors or security providers**
+
+### 2.3 Information on the board of directors, management, auditors and other bodies of the issuer and any guarantors or security providers
+
 - 2.3.1 Composition of bodies [#]
 -
   Names and business addresses of the following persons:
@@ -1856,11 +1936,14 @@ Annex 3
   - c. any other bodies, including the composition of personnel thereof;
   - d. any partners with personal liability in the case of limited partnerships;
   - e. founders, if the company has existed for less than five years.
-- 2.3.2 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^49]
+- 2.3.2
+  Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^51]:
   - a. name or company name and address of the licensed statutory auditors;
   - b. if other auditors have been elected for the current financial year, this fact must be indicated;
-  - [tab] c. If the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus, the attendant reasons must be disclosed.
-- **2.4** **Business activities of the issuer and any guarantors or security providers**
+  - c. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus, the attendant reasons must be disclosed.
+
+### 2.4 Business activities of the issuer and any guarantors or security providers
+
 - 2.4.0 General information
 - If the issuer or guarantor or security provider is the parent company of a group of companies, the following information with respect to business activities must be provided on a group-wide, consolidated basis.
   - a. The information required in accordance with items 2.4.1–2.4.2 insofar as it is of material importance in assessing the business activities and earning power;
@@ -1872,7 +1955,9 @@ Annex 3
   Court, arbitration and administrative proceedings:
   - a. information on pending or threatened court, arbitration or administrative proceedings, where these are of material importance in respect of assets and liabilities or profits and losses;
   - b. negative declaration to that effect if no proceedings are pending or impending.
-- **2.5** **Capital and voting rights of the issuer and any guarantors or security providers**
+
+### 2.5 Capital and voting rights of the issuer and any guarantors or security providers
+
 - 2.5.0 General information
 - If the guarantor or security provider is an institution in accordance with Article 70 paragraph 1 FinSA, it is sufficient to furnish information on the guarantor or security provider only.
 - 2.5.1 Capital structure [#]
@@ -1883,7 +1968,9 @@ Annex 3
 - Where material, information on outstanding bonds, with a distinction made between bonds secured with physical collateral or in another manner by the issuer or third parties and unsecured bonds, stating the interest rate, maturity and currency.
 - 2.5.3 Own equity securities [#]
 - Number of own equity securities held by the issuer or by guarantors or security providers themselves or on their behalf, including own equity securities held by another company in which they hold a majority interest.
-- **2.6** **Annual and interim financial statements of the issuer and any guarantors or security providers**
+
+### 2.6 Annual and interim financial statements of the issuer and any guarantors or security providers
+
 - 2.6.1 Annual financial statements
   - a. the latest published financial report containing the annual financial statements for the last two full financial years, drawn up in accordance with a recognised financial reporting standard and audited by the auditors. Companies that have existed commercially for a shorter length of time: corresponding reduction in the period which the annual financial statement presentation must cover;
   - b. financial statements for the last financial year as provided for in the articles of association, insofar as they are relevant for the distribution of profits or for other rights of holders of derivatives.
@@ -1897,17 +1984,22 @@ Annex 3
 - 2.6.5 Interim financial statement for public offer without admission to trading [x] [*]
 - Additional interim financial statement drawn up in accordance with the same financial reporting standard as for the annual financial statement and covering at least the first six months of the financial year, if the balance sheet date of the last audited annual financial statements is more than nine months in the past on the date the prospectus is published.
 - 2.6.6 Material changes since the most recent annual financial statements (in the case of a base prospectus, the final terms are also to be included)
-  - c. material changes in the assets and liabilities, financial position and profits and losses since the close of the last financial year or the balance sheet date of the interim financial statements.
-  - d. a declaration to that effect if no material changes have occurred with regard to the issuer.
+  - a. material changes in the assets and liabilities, financial position and profits and losses since the close of the last financial year or the balance sheet date of the interim financial statements.
+  - b. a declaration to that effect if no material changes have occurred with regard to the issuer.
 - 2.6.7 If the guarantor or security provider is an institution in accordance with Article 70 paragraph 1 FinSA, it is sufficient to furnish information on the guarantor or security provider only.
 
 ## 3 Information on the securities (securities note)
 
-- **3.0** **Information in the base prospectus**
+### 3.0 Information in the base prospectus
+
 - General description of the categories of securities or products to be issued under the base prospectus, for example, based on the description of the main product categories contained in the SSPA Swiss Derivative Map of the Swiss Structured Products Association.
-- **3.1** **Risks**
+
+### 3.1 Risks
+
 - Description of the main risks with regard to the securities, in the form of an outline description of the loss potential of the securities in words or a graph showing the performance of the derivatives as a function of the underlying instrument.
-- **3.2** **Conditions**
+
+### 3.2 Conditions
+
 - 3.2.0 General information
   - a. for a prospectus: statement of the complete issuing conditions.
   - b. for a base prospectus: publication of the general issuing conditions and a sample of the final terms.
@@ -1926,7 +2018,6 @@ Annex 3
 - Term of the securities.
 - 3.2.7 Prescription
 - Prescriptive period for claims to interest and redemption.
-- [tab]
 - 3.2.8 Subordination
 - If applicable, information concerning subordination of the securities with respect to other of the issuer's existing or future liabilities.
 - 3.2.9 Applicable law and place of jurisdiction
@@ -1954,7 +2045,9 @@ Annex 3
 - Declaration under the section entitled «Issuer cover» that the corresponding number of underlying instruments has been pledged to or deposited with the issuer or the holder of the warrants, so that the issuer is able at all times to fulfil its obligation to deliver the instruments.
 - 3.2.18 Change of issuer or guarantor or security provider
 - If applicable, requirements for a change.
-- **3.3** **Underlying instruments**
+
+### 3.3 Underlying instruments
+
 - 3.3.1 General information
   - a. general designation of the underlying instruments and, if no description of the underlying instruments is publicly accessible, a brief description of the underlying instruments;
   - b. where available, the ISIN of the underlying instruments; otherwise an alternative unique identifier;
@@ -1981,16 +2074,26 @@ Annex 3
   - c. details of all compensation paid, such as, in particular, management fees for the manager of the investment strategy for the product;
   - d. note on where the information on the investment strategy can be obtained free of charge;
   - e. note on where the monthly updated percentage-weighted composition of the underlying instrument is accessible.
-- **3.4** **Publication**
+
+### 3.4 Publication
+
 - 3.4.1 Information on where notices about the securities and about the issuer or any guarantors or security providers are published.
 - 3.4.2 If notices are to be published on a website, the prospectus must provide the website address.
-- **3.5** **Restrictions on transferability, tradability**
+
+### 3.5 Restrictions on transferability, tradability
+
 - Transferability of the securities and any transfer restrictions.
-- **3.6** **Securities identification number**
+
+### 3.6 Securities identification number
+
 - If available, securities identification number such as securities number or ISIN.
-- **3.7** **Fees**
+
+### 3.7 Fees
+
 - Fees levied on the investor after issue during the term.
-- **3.8** **Provision of security**
+
+### 3.8 Provision of security
+
 - 3.8.1 Description of the nature and scope of any security provided;
 - 3.8.2 Law applicable to the securities, and place of jurisdiction;
 - 3.8.3
@@ -2013,19 +2116,25 @@ Annex 3
     - – change to its terms as a case of early redemption,
     - – the inclusion of the issuer in the scope of consolidation of the company that concluded the agreement;
   - b. statement that it constitutes neither a guarantee nor a joint and several surety.
-- **3.9** **Information on admission to trading [×]**
+
+### 3.9 Information on admission to trading [×]
+
 - 3.9.1 Duration of trading
 - The planned duration for which the securities will be traded, stating the last trading day and time if trading does not continue until the close of trading.
 - 3.9.2 Trading volume
 - Information on the minimum trading volume of the securities, if only multiple denominations can be traded.
 - 3.9.3 Type of quoting
 - For securities with an interest component, such as reverse convertibles: information on whether the securities will be traded or quoted including accrued interest or whether the accrued interest will be shown separately (flat/dirty trading or clean trading).
-- **3.10** **Information on the offer [∞]**
+
+### 3.10 Information on the offer [∞]
+
 - 3.10.1 Issue price
 - Issue price of the securities.
 - 3.10.2 Selling restrictions
 - Highlighted information on any selling restrictions according to foreign law.
-- **3.11** **Taxes**
+
+### 3.11 Taxes
+
 - Any Swiss withholding taxes levied on income from the securities.
 
 ## 4 Responsibility for the prospectus
@@ -2042,7 +2151,7 @@ Annex 4
 
 ## 0 Relaxations of requirements and information on the first page
 
-- **0.1** **Relaxations of requirements**
+### 0.1 Relaxations of requirements
 
 Relaxations of requirements in accordance with Article 57 are designated as follows:
 
@@ -2052,7 +2161,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - d. Relaxation of requirements for admission to trading without public offer: [∞];
 - e. Relaxation of requirements for rights issue: [◊].
 
-- **0.2** **Information on the first page**
+### 0.2 Information on the first page
 
 Prospectus of [date] approved by [name of reviewing body] on [date].
 
@@ -2071,9 +2180,12 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 
 ## 2 Information on the issuer (registration form)
 
-- **2.1** **Risks**
+### 2.1 Risks
+
 - Description of the main risks with regard to the issuer and its industry.
-- **2.2** **General information on the issuer**
+
+### 2.2 General information on the issuer
+
 - 2.2.1 Company name;
 - 2.2.2 Registered office;
 - 2.2.3 Location of the head office provided this is not identical with the registered office [#];
@@ -2084,7 +2196,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.2.8 Date of the articles of association [◊][#];
 - 2.2.9 If available: Designation of the register, date of entry in this register and, if applicable, company or registration number [◊][#];
 - 2.2.10 If applicable, description of the group's operational structure.
-- **2.3** **Information on the board of directors, management,****auditors and other bodies of the issuer**
+
+### 2.3 Information on the board of directors, management, auditors and other bodies of the issuer
+
 - 2.3.1 Composition of bodies
 -
   Names and business addresses of the following persons:
@@ -2121,13 +2235,15 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. information on sales restrictions placed on persons in accordance with item 2.3.1;
   - c. if applicable, information to the effect that the reference date for this information is not the date of the prospectus;
   - d. any material changes in the information in question that may have arisen since the reference date.
-- 2.3.7 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^50]
+- 2.3.7 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^52]
   - a. company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^51] and Annex 2 AOO[^52] [×];
+  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^53] and Annex 2 AOO[^54] [×];
   - d. if other auditors have been elected for the current financial year, this fact must be stated;
   - e. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the attendant reasons must be disclosed.
-- **2.4** **Business activities and prospects**
+
+### 2.4 Business activities and prospects
+
 - 2.4.0 General information
   - a. the information required in items 2.4.1–2.4.7 insofar as it is of material importance in assessing the issuer's business activities and earning power;
   - b. note to that effect if this information has been influenced by extraordinary events;
@@ -2158,12 +2274,11 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
     - – the five most important tenants, stating their name or company name and the percentage of total rental income generated by these parties,
     - – for leases concluded with two or more companies that are associated with each other to form a group of companies by a majority of voting rights or capital ownership, or by control in any other way: disclosure of all leases with this group of companies if, from a consolidated point of view, those entities rank among the issuer's five most important tenants;
   - d. properties in development:
-- [tab]
-  For properties in development or projects, in addition to the information listed in letter a:
-- – description of the project,
-- – status of project (permits, buildings, sales/rentals),
-- – estimated completion date;
-
+  -
+    For properties in development or projects, in addition to the information listed in letter a:
+    - – description of the project,
+    - – status of project (permits, buildings, sales/rentals),
+    - – estimated completion date;
   - e. issuer's equity holdings in real estate companies
     - – equity holdings in real estate companies that constitute at least 10 percent of the issuer's consolidated total assets (material equity holdings), stating the name of the real estate company and the amount of the equity holding,
     - – the same information for material equity holdings in non-exchange-listed real estate companies, insofar as this data is available to the issuer (shareholder) via the financial statements of the real estate companies involved, or it has been notified to the issuer for publication.
@@ -2176,7 +2291,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. corresponding declaration if no such proceedings are pending or impending.
 - 2.4.6 Number of employees [◊][#]
 - Number of employees on the balance sheet date for the financial statements contained in the prospectus.
-- **2.5** **Investment policy**
+
+### 2.5 Investment policy
+
 - 2.5.1 Principles of investment policy
   - a. description of the investment objectives and the commercial orientation of the issuer, such as real estate in the existing portfolio, projects, real estate services, including the financial goals and investment policy, such as specialisation in commercial or residential properties, geographical areas, companies of a speculative and/or unusual nature, as well as the means of financing, in particular the principles applied to mortgaging and debt financing;
   - b. permissible and non-permissible investment properties;
@@ -2193,7 +2310,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - Principal current investments, indicating how these investments are distributed geographically (domestic and international).
 - 2.5.4 Investments already approved
 - Principal future investments that have already been decided by the investor and for which commitments have been entered into.
-- **2.6** **Capital and voting rights**
+
+### 2.6 Capital and voting rights
+
 - 2.6.1 Capital structure
   - a. amount of ordinary, authorised and conditional capital as at the balance sheet date for the annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case, such as dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
@@ -2222,7 +2341,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.6.9 Own participation rights [◊][#]
 - Number of own participation rights held by the issuer or on its behalf, including participation rights issued by the issuer and held by another company in which the issuer has a majority interest.
 - 2.6.10 Significant shareholders
-- Information in accordance with Articles 120 and 121 FinMIA[^53] and the corresponding implementation provisions of the FinMIO-FINMA[^54], insofar as they are known to the issuer.
+- Information in accordance with Articles 120 and 121 FinMIA[^55] and the corresponding implementation provisions of the FinMIO-FINMA[^56], insofar as they are known to the issuer.
 - 2.6.11 Cross-shareholdings
 - Cross-shareholdings that exceed 5 percent of the holdings of capital or voting rights on both sides.
 - 2.6.12 Public purchase offers [×]
@@ -2231,9 +2350,13 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - Date on which entitlement to dividends begins. Details of any withholding taxes levied on the dividends, as well as information on whether or not these withholding taxes will be defrayed by the issuer.
 - 2.6.14 Employee participation
 - Means by which employees at all levels may participate in the issuer, where material.
-- **2.7** **Information policy**
+
+### 2.7 Information policy
+
 - Frequency and form of information from the issuer to its shareholders as well as indication of permanent sources of information and contact addresses for the issuer that are publicly accessible or may be used in particular by shareholders, such as links to websites, information centres and printed documents.
-- **2.8** **Annual and interim financial statements**
+
+### 2.8 Annual and interim financial statements
+
 - 2.8.1 Annual financial statements
   - a. the last two published financial reports containing the annual financial statements for the last three full financial years, drawn up in accordance with a recognised financial reporting standard and audited by the auditors, insofar as the issuer has existed for three years. Companies that have existed commercially for a shorter length of time: corresponding reduction in the period which the annual financial statement presentation must cover;
   - b. financial statements for the last financial year as provided for in the articles of association, insofar as they are relevant for the distribution of profits or for other rights of holders of equity securities.
@@ -2245,7 +2368,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.8.4 Balance sheet date
 - The balance sheet date of the last audited annual financial statements may be no more than 18 months in the past on the date the prospectus is published.
 - 2.8.5 Interim financial statement for public offer without admission to trading [*]
-  - [tab] Additional interim financial statement drawn up in accordance with the same financial reporting standard as for the annual financial statement and covering at least the first six months of the financial year, if the balance sheet date of the last audited annual financial statements is more than nine months in the past on the date the prospectus is published.
+- Additional interim financial statement drawn up in accordance with the same financial reporting standard as for the annual financial statement and covering at least the first six months of the financial year, if the balance sheet date of the last audited annual financial statements is more than nine months in the past on the date the prospectus is published.
 - 2.8.6 Material changes since the most recent annual or interim financial statement
   - a. material changes in the issuer's assets and liabilities, financial position and profits and losses since the close of the last financial year or the balance sheet date of the interim financial statements;
   - b.
@@ -2264,30 +2387,45 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - g. disclosure of the valuation methods used to estimate real estate value, including details of the basis of calculation and fundamental assumptions employed;
   - h. overview of the maturities of long-term leases excluding residential real estate;
   - i details of financing, such as maturities, amortisation and interest rates.
-- **2.9** **Dividends and financial results**
+
+### 2.9 Dividends and financial results
+
 - 2.9.1 Description of the issuer's policy on dividend distributions, as well as any restrictions in this regard.
 - 2.9.2 Per-share dividends paid during the three most recent financial years.
 - 2.9.3 Adjusted per-equity security information, if the number of the issuer's equity securities has changed in the past three financial years, in particular as a result of a capital increase or reduction, or following a combination or split of participation rights.
 
 ## 3 Information on the securities (securities note)
 
-- **3.1** **Risks**
+### 3.1 Risks
+
 - Description of the main risks with regard to the securities.
-- **3.2** **Legal basis**
+
+### 3.2 Legal basis
+
 - Resolutions, authorisations and approvals by virtue of which the securities have been or will be issued.
-- **3.3** **Rights**
+
+### 3.3 Rights
+
 - Brief description of the rights attached to the securities, specifically the extent of voting rights, entitlement to a share of profits and, in the event of liquidation, to any proceeds, as well as any other preferential rights.
-- **3.4** **Restrictions**
+
+### 3.4 Restrictions
+
 - 3.4.1 Restrictions on transferability
 - Restrictions on transferability for each category of securities, along with an indication of group clauses, if any, provided for in the articles of association, and of rules on granting exemptions, as well as grounds for the granting of exemptions during the year under review.
 - 3.4.2. Transfer restrictions
 - Any transfer restrictions.
-- **3.5** **Publication**
+
+### 3.5 Publication
+
 - Information on where notices about the securities and about the issuer will be published.
-- **3.6** **Securities number, ISIN and trading currency**
-  - a. if available, securities identification number such as securities number or ISIN;
-  - b. currency the equity securities are traded in.
-- **3.7** **Information on the offer [∞]**
+
+### 3.6 Securities number, ISIN and trading currency
+
+- a. if available, securities identification number such as securities number or ISIN;
+- b. currency the equity securities are traded in.
+
+### 3.7 Information on the offer [∞]
+
 - 3.7.1 Nature of the issue
 - Nature of the securities issue; specifically, in the case of firm underwritings, the lead underwriter must be stated. If the firm underwriting applies to only a portion of the issue, the level of the underwriting commitment must be given.
 - 3.7.2 Number, type and par value of securities
@@ -2316,7 +2454,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. in the case of certificated securities: indication of whether in bearer or registered form;
   - c. in the case of uncertificated securities: information on the rules on how they may be transferred, as well as on proof of legal ownership, or, in the case of uncertificated securities, information on the applicable legal provisions and the person who maintains the ledger of uncertificated securities and, if applicable, the main register of the issue in question;
   - d. in the case of securities in the form of one or more permanent global certificates: the prospectus must state clearly that investors might not be able to demand the delivery of individual certificates.
-- **3.8** **Price performance of the securities [×]**
+
+### 3.8 Price performance of the securities [×]
+
 - Where available, price performance data for the securities from the last three years, indicating the year-end price as well as the highest and lowest prices during the year.
 
 ## 4 Responsibility for the prospectus
@@ -2334,7 +2474,7 @@ Annex 5
 
 ## 0 Relaxations of requirements and information on the first page
 
-- **0.1** **Relaxations of requirements**
+### 0.1 Relaxations of requirements
 
 Relaxations of requirements in accordance with Article 57 are designated as follows:
 
@@ -2344,7 +2484,7 @@ Relaxations of requirements in accordance with Article 57 are designated as foll
 - d. Relaxation of requirements for admission to trading without public offer: [∞];
 - e. Relaxation of requirements for rights issue: [◊].
 
-- **0.2** **Information on the first page**
+### 0.2 Information on the first page
 
 Prospectus of [date] approved by [name of reviewing body] on [date].
 
@@ -2363,11 +2503,16 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 
 ## 2 Information on the issuer (registration form)
 
-- **2.0** **General information**
+### 2.0 General information
+
 - The prospectus must contain the following information on the issuer. Where there are legitimate grounds for so doing, the reviewing body may depart from the provisions of the prospectus schemes or request the disclosure of additional information.
-- **2.1** **Risks**
+
+### 2.1 Risks
+
 - Description of the main risks with regard to the issuer and its industry.
-- **2.2** **General information on the issuer**
+
+### 2.2 General information on the issuer
+
 - 2.2.2 Company name;
 - 2.2.3 Registered office;
 - 2.2.4 Location of the head office provided this is not identical with the registered office [#];
@@ -2379,7 +2524,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.2.10 If available, designation of the register, date of entry in this register and, if applicable, company or registration number [◊][#];
 - 2.2.11 If applicable, description of the group's operational structure [#];
 - 2.2.12 Profile of the typical investor for which the issuer is conceived.
-- **2.3** **Information on the board of directors, management, auditors and other bodies of the issuer**
+
+### 2.3 Information on the board of directors, management, auditors and other bodies of the issuer
+
 - 2.3.1 Composition of bodies [#]
 -
   Names and business addresses of the following persons:
@@ -2408,10 +2555,10 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. information on sales restrictions placed on persons in accordance with item 2.3.1;
   - c. if applicable, information to the effect that the reference date for this information is not the date of the prospectus;
   - d. any material changes in the information in question that may have arisen since the reference date.
-- 2.3.6 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^55]
+- 2.3.6 Auditors or information to the effect that the limited audit will be dispensed with in accordance with Article 727*a* paragraph 2 CO[^57]
   - a. name or company name and address of the licensed statutory auditors;
   - b. name of the audit oversight authority responsible for the auditors;
-  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^56] and Annex 2 AOO[^57] [×];
+  - c. highlighted statement to that effect if the audit company of the issuer or any guarantor or security provider is not supervised by a foreign audit oversight authority recognised by the Federal Council in accordance with Article 8 AOA[^58] and Annex 2 AOO[^59] [×];
   - d. if other auditors have been elected for the current financial year, this fact must be stated;
   - e. if the auditors were voted out of office, dismissed, not re-elected or themselves resigned during the period covered by the financial statements published in the prospectus: the attendant reasons must be disclosed.
 - 2.3.7 Management of the issuer
@@ -2427,7 +2574,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - Legal form, registered office and head office of the custodian bank, as well as its principal activities.
 - 2.3.9 Third parties
 - Information on third parties whose fees are charged to the issuer.
-- **2.4** **Business activities and prospects**
+
+### 2.4 Business activities and prospects
+
 - 2.4.0 General information
   - a. the information required in items 2.4.1–2.4.5, insofar as it is of material importance in assessing the issuer's business activities and earning power;
   - b. note to that effect if this information has been influenced by extraordinary events;
@@ -2443,7 +2592,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - b. negative declaration to that effect if no proceedings are pending or impending.
 - 2.4.5 Number of employees [◊][#]
 - Number of employees on the balance sheet date for the annual financial statements for the period covered by the historical financial statements contained in the prospectus.
-- **2.5** **Investment assets**
+
+### 2.5 Investment assets
+
 - 2.5.1 Realisability
 - Details of the realisability of investment assets.
 - 2.5.2 Tax treatment
@@ -2456,14 +2607,18 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - c. if no third-party valuation has taken place: highlighted statement that the valuation of these assets is the sole responsibility of the board of directors and the net assets value is of limited reliability.
 - 2.5.4 Valuation methods
 - Detailed description of the intended valuation methods.
-- **2.6** **Investments**
+
+### 2.6 Investments
+
 - 2.6.1 Investments made
 - Figures on the principal investments made for the period covered by the historical financial information.
 - 2.6.2 Current investments
 - Principal current investments, indicating how these investments are distributed geographically, broken down into domestic and international.
 - 2.6.3 Investments already approved
 - The principal future investments that have already been firmly approved by the investor and for which undertakings have been entered into.
-- **2.7** **Capital and voting rights**
+
+### 2.7 Capital and voting rights
+
 - 2.7.1 Capital structure
   - a. indication of the amount of ordinary, authorised and conditional capital as at the balance sheet date for the last annual financial statements;
   - b. number, type and par value of the securities, stating the principal characteristics in each case such as dividend entitlement, preferential subscription rights and similar entitlements, and stating the portion of the ordinary capital that is not paid in;
@@ -2492,7 +2647,7 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - 2.7.9 Own participation rights [◊][#]
 - Number of own participation rights held by the issuer or on its behalf, including participation rights issued by the issuer and held by another company in which the issuer has a majority interest.
 - 2.7.10 Significant shareholders
-- Information in accordance with Articles 120 and 121 FinMIA[^58] and the corresponding implementation provisions of the FinMIO-FINMA[^59], insofar as they are known to the issuer.
+- Information in accordance with Articles 120 and 121 FinMIA[^60] and the corresponding implementation provisions of the FinMIO-FINMA[^61], insofar as they are known to the issuer.
 - 2.7.11 Cross-shareholdings
 - Cross-shareholdings that exceed 5 percent of the holdings of capital or voting rights on both sides.
 - 2.7.12 Public purchase offers [×]
@@ -2501,9 +2656,13 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - Date on which entitlement to dividends begins. Details of any withholding taxes levied on the dividends, as well as information on whether or not these withholding taxes will be defrayed by the issuer.
 - 2.7.14 Employee participation
 - Means by which employees at all levels may participate in the issuer, where material.
-- **2.8** **Information policy**
+
+### 2.8 Information policy
+
 - Frequency and form of information from the issuer to its shareholders as well as indication of permanent sources of information and contact addresses for the issuer that are publicly accessible or may be used in particular by shareholders, such as links to websites, information centres and printed documents.
-- **2.9** **Investment policy**
+
+### 2.9 Investment policy
+
 - Detailed description of the investment policy guidelines, in particular:
 - 2.9.1 Investment objectives
 - Description of the issuer's investment objectives, including its financial goals, such as increasing capital or profitability, and its investment policy, for instance, specialisation in specific geographical areas or economic sectors.
@@ -2521,7 +2680,9 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
 - If applicable, disclosure of the criteria or recognised standards applied, and reference to the limited reliability of such information.
 - 2.9.8 Changes to investment policy
 - Detailed description of decision-making authority in respect of changes to investment policy.
-- **2.10** **Annual and interim financial statements**
+
+### 2.10 Annual and interim financial statements
+
 - 2.10.1 Annual financial statements
   - a. the last two published financial reports containing the annual financial statements for the last two full financial years, drawn up in accordance with a recognised financial reporting standard and audited by the auditors, insofar as the issuer has existed for three years. Companies that have been operational for a shorter length of time: corresponding reduction in the period which the annual financial statement presentation must cover;
   - b. financial statements for the last financial year as provided for in the articles of association, insofar as they are relevant for the distribution of profits or for other rights of holders of participation rights.
@@ -2548,30 +2709,45 @@ Prospectus of [date] approved by [name of reviewing body] on [date].
   - c. details of individual new investments and disposals that amount to more than 5 percent of the value of the total portfolio;
   - d. disclosure of and motivation for any deviation from the investment policy during the reporting period;
   - e. parent companies must also provide the disclosures required in letters a–d for investments that are held by its investment company subsidiary.
-- **2.11** **Dividends and financial results**
+
+### 2.11 Dividends and financial results
+
 - 2.11.1 Description of the issuer's policy on dividend distributions, as well as any restrictions in this regard.
 - 2.11.2 Per-share dividends paid during the three most recent financial years.
 - 2.11.3 Adjusted per-equity security information, if the number of the issuer's equity securities has changed in the past three financial years, in particular as a result of a capital increase or reduction, or following a combination or split of equity securities.
 
 ## 3 Information on the securities (securities note)
 
-- **3.1** **Risks**
+### 3.1 Risks
+
 - Description of the main risks with regard to the securities.
-- **3.2** **Legal basis**
+
+### 3.2 Legal basis
+
 - Resolutions, authorisations and approvals by virtue of which the securities have been or will be issued.
-- **3.3** **Rights**
+
+### 3.3 Rights
+
 - Brief description of the rights attached to the securities, specifically the extent of voting rights, entitlement to a share of profits and, in the event of liquidation, to any proceeds, as well as any other preferential rights.
-- **3.4** **Restrictions**
+
+### 3.4 Restrictions
+
 - 3.4.1 Restrictions on transferability
 - Restrictions on transferability for each category of securities, along with an indication of group clauses, if any, provided for in the articles of association, and of rules on granting exemptions, as well as grounds for the granting of exemptions during the year under review.
 - 3.4.2 Transfer restrictions
 - Any restrictions on tradability that apply from the first trading day onwards. In particular, any selling restrictions in accordance with foreign law must be clearly stated.
-- **3.5** **Publication**
+
+### 3.5 Publication
+
 - Information on where notifications about the securities and about the issuer will be published.
-- **3.6** **Securities number, ISIN and trading currency**
-  - a. if available, securities identification numbers such as securities number or ISIN;
-  - b. currency the equity securities are traded in.
-- **3.7** **Information on the offer**
+
+### 3.6 Securities number, ISIN and trading currency
+
+- a. if available, securities identification numbers such as securities number or ISIN;
+- b. currency the equity securities are traded in.
+
+### 3.7 Information on the offer
+
 - 3.7.1 Nature of the issue
 - Nature of the securities issue; in the case of firm underwritings, the lead underwriter must be stated. If the firm underwriting applies to only a portion of the issue: the level of the underwriting commitment.
 - 3.7.2 Number, type and par value of securities
@@ -2619,7 +2795,7 @@ Annex 6
 ## 1 Information on the collective investment scheme
 
 - 1.1 date of establishment and indication of the country in which the collective investment scheme was established;
-- 1.2 in the case of collective investment schemes with a defined term: the duration (Art. 43 of the Collective Investment Schemes Act of 23 June 2006[^60] [CISA]);
+- 1.2 in the case of collective investment schemes with a defined term: the duration (Art. 43 of the Collective Investment Schemes Act of 23 June 2006[^62] [CISA]);
 - 1.3 information on the relevant tax provisions, including the deductions of withholding tax for the collective investment scheme;
 - 1.4 accounting year;
 - 1.5 name of the audit company;
@@ -2630,7 +2806,7 @@ Annex 6
 - 1.10 description of the investment objectives, investment policy, permitted investments, investment techniques applied, investment restrictions and other rules applicable to risk management;
 - 1.11 information about the rules applicable to calculation of the net asset value;
 - 1.12 information about compensation, costs and fees
-  - a. information about the calculation and amount of the compensation payable at the expense of the collective investment scheme to the fund management company, custodian bank, asset manager of collective investment schemes and financial service providers pursuant to Article 37 of the Collective Investment Schemes Ordinance of 22 November 2006[^61] (CISO),
+  - a. information about the calculation and amount of the compensation payable at the expense of the collective investment scheme to the fund management company, custodian bank, asset manager of collective investment schemes and financial service providers pursuant to Article 37 of the Collective Investment Schemes Ordinance of 22 November 2006[^63] (CISO),
   - b. information about incidental costs and the coefficient of the total expense ratio (TER),
   - c. if applicable, information about retrocessions and other financial benefits,
   - d. information on the calculation and amount of compensation charged to the investors pursuant to Article 38 CISO,
@@ -2695,7 +2871,7 @@ Annex 8
 
 # Scale of fees for rulings and services provided by the reviewing body
 
-# 1 Rates
+## 1 Rates
 
 |  | in Swiss francs |
 |---|---|
@@ -2713,7 +2889,14 @@ Annex 8
 | 1.12 Costs of filing a supplement | 10–50 |
 | 1.13 Costs of filing the final terms | 2-5 |
 | 1.14 Additional costs for physical filing | 1,000–2,000 |
-| 2 Filing fee The filing fees relate only to transactions that have not been previously reviewed. 3 Surcharge For physical submissions of applications a surcharge of up to 50 percent can be levied on the aforementioned amounts to cover additional expenses. |  |
+
+## 2 Filing fee
+
+The filing fees relate only to transactions that have not been previously reviewed.
+
+## 3 Surcharge
+
+For physical submissions of applications a surcharge of up to 50 percent can be levied on the aforementioned amounts to cover additional expenses.
 
 Annex 9
 
@@ -2732,7 +2915,7 @@ Annex 9
 
 | Key information document |
 |---|
-| Purpose The present key information document provides you<sup>[^62]</sup> with essential information on this financial instrument (the «product»). It does not constitute advertising material. This information is required by law in order to help you to understand the nature of this product and the risk, costs and possible gains and losses associated with it, and to compare it with other products. |
+| Purpose The present key information document provides you<sup>[^64]</sup> with essential information on this financial instrument (the «product»). It does not constitute advertising material. This information is required by law in order to help you to understand the nature of this product and the risk, costs and possible gains and losses associated with it, and to compare it with other products. |
 | Product **Name of the product**: *[Name given to the product by the producer, and, if applicable, the International Securities Identification Number or the unique product identifier for the financial instrument.]* **Name of the producer**: *[Company name and registered office the producer.]* **Name of the issuer**: *[**Where the issuer and the producer are not identical**: company name and registered office of the issuer.]* **Name of the guarantor**: *[Where the guarantor and the producer are not identical: company name and registered office of the guarantor.]* **Supervisory authority:***[Indication of whether the producer, the issuer and the guarantor are subject to prudential supervision or not and, if so, details of the supervisory authority**.]* **Product approval/authorisation:** *[Information on any statutory duty to obtain approval or authorisation.]* **Website and telephone number of the issuer.** **Production date of the key information document**: *[Date of production or, where the key information document has been subsequently revised, date of the most recent revision of the key information document.]* |
 | ***Warning:*** *«You are about to acquire a product that is not simple and can be difficult to understand.»* |
 | What kind of product is it? *[Information in accordance with item 3.]* |
@@ -2741,17 +2924,20 @@ Annex 9
 | What costs will be incurred? *[Information in accordance with item 5.]* |
 | How long do I have to hold the investment for and can I withdraw money prematurely? *[Information in accordance with item 6.]* |
 | How can I make a complaint? *[Information on how and where the retail client can make a complaint about the product or about the conduct of the producer or the person advising on or selling the product, including (i) a link to the relevant website for such complaints and (ii) a current address and an e-mail address to which such complaints may be submitted.]* |
-| Other relevant information *[Further relevant information (optional). In particular:*[tab]*– a reference to additional documents containing information;*[tab]*– information on taxation of the product;*[tab]*– clearly visible note if the audit company of the issuer is not supervised by a foreign audit oversight authority recognised by the Federal Council.]* |
+| Other relevant information *[Further relevant information (optional). In particular:**–* *a reference to additional documents containing information;**–* *information on taxation of the product;**–* *clearly visible note if the audit company of the issuer is not supervised by a foreign audit oversight authority recognised by the Federal Council.]* |
 
 ## 3 Details of the nature of the product
 
-- **3.0** **General information**
+### 3.0 General information
+
 -
   The section «What kind of product is it?» of the key information document contains:
   - a. information on the legal form and applicable law (item 3.1);
   - b. objectives and means used to achieve them (item 3.2);
   - c. information on the target group and target market (item 3.3).
-- **3.1** **Legal form and applicable law**
+
+### 3.1 Legal form and applicable law
+
 - [tab]
   The key information document contains:
   - a. a description of the legal form of the product;
@@ -2848,10 +3034,8 @@ The information according to item 3 may be presented in tabular form as in the f
 - [tab]
   The section «What costs will be incurred» of the key information document contains information on:
   - a. the total costs (item 5.1);
-
-b. the composition of costs (item 5.2);
-
-c. the distribution fees (item 5.3).
+  - b. the composition of costs (item 5.2);
+  - c. the distribution fees (item 5.3).
 
 ### 5.1 Total costs
 
@@ -2924,20 +3108,16 @@ c. the distribution fees (item 5.3).
 
 ### 6.2 Disinvestment procedure
 
-- The following information must be included on the disinvestment procedure:
-
-a. information on the possibility of terminating the investment early;
-
-b. information on the conditions for early termination;
-
-c. any fees and contractual penalties;
-
-d. an explanation of the consequences of terminating the investment early, including the impact of early termination on the risk/return profile or on the applicability of capital guarantees.
+-
+  The following information must be included on the disinvestment procedure:
+  - a. information on the possibility of terminating the investment early;
+  - b. information on the conditions for early termination;
+  - c. any fees and contractual penalties;
+  - d. an explanation of the consequences of terminating the investment early, including the impact of early termination on the risk/return profile or on the applicability of capital guarantees.
 
 ### 6.3 Tradability
 
 - Information on tradability contains in particular information on the listing on a trading venue or DLT trading facility or any market making for the product.
-- [tab]
 
 Annex 10
 
@@ -2945,11 +3125,10 @@ Annex 10
 
 # Documents pursuant to foreign legislation which are equivalent to the key information document
 
-- 1. Key information documents pursuant to Regulation (EU) No 1286/2014[^63] and Delegated Regulation (EU) No. 2017/653[^64]
-- 2. ....
-- 3. ....
-- 4. ....
-- [tab]
+- 1. Key information documents pursuant to Regulation (EU) No 1286/2014[^65] and Delegated Regulation (EU) No. 2017/653[^66]
+- 2. …
+- 3. …
+- 4. …
 
 Annex 11
 
@@ -2957,7 +3136,7 @@ Annex 11
 
 # Amendment of Other Legislative Instruments
 
-...[^65]
+…[^67]
 
 [^1]: SR 950.1
 [^2]: SR 952.0
@@ -2991,36 +3170,38 @@ Annex 11
 [^30]: SR 220
 [^31]: AS 2007 4791
 [^32]: AS 27 317
-[^33]: SR 951.311
-[^34]: AS 2013 607
-[^35]: AS 2011 3177
-[^36]: SR 951.31
-[^37]: AS 2013 585
-[^38]: SR 220
-[^39]: SR 221.302
-[^40]: SR 221.302.3
-[^41]: SR 958.1
-[^42]: SR 958.111
-[^43]: SR 221.302
-[^44]: SR 221.302.34
-[^45]: SR 220
-[^46]: SR 221.302.3
-[^47]: SR 221.302
+[^33]: Amended by No I of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^34]: SR 951.311
+[^35]: AS 2013 607
+[^36]: AS 2011 3177
+[^37]: Amended by No I of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^38]: SR 951.31
+[^39]: AS 2013 585
+[^40]: SR 220
+[^41]: SR 221.302
+[^42]: SR 221.302.3
+[^43]: SR 958.1
+[^44]: SR 958.111
+[^45]: SR 221.302
+[^46]: SR 221.302.34
+[^47]: SR 220
 [^48]: SR 221.302.3
-[^49]: SR 220
-[^50]: SR 220
-[^51]: SR 221.302
-[^52]: SR 221.302.3
-[^53]: SR 958.1
-[^54]: SR 958.111
-[^55]: SR 220
-[^56]: SR 221.302
-[^57]: SR 221.302.3
-[^58]: SR 958.1
-[^59]: SR 958.111
-[^60]: SR 951.31
-[^61]: SR 951.311
-[^62]: Alternatively, the terms «investor» or «retail client» may be used in the entire key information document.
-[^63]: Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs), OJ L 352/1 of 9.12.2014.
-[^64]: Commission Delegated Regulation (EU) No. 2017/653 supplementing Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs) by laying down regulatory technical standards with regard to the presentation, content, review and revision of key information documents and the conditions for fulfilling the requirement to provide such documents, OJ L 100/1 of 12.04.2017
-[^65]: The amendments may be consulted under AS 2019 4459.
+[^49]: SR 221.302
+[^50]: SR 221.302.3
+[^51]: SR 220
+[^52]: SR 220
+[^53]: SR 221.302
+[^54]: SR 221.302.3
+[^55]: SR 958.1
+[^56]: SR 958.111
+[^57]: SR 220
+[^58]: SR 221.302
+[^59]: SR 221.302.3
+[^60]: SR 958.1
+[^61]: SR 958.111
+[^62]: SR 951.31
+[^63]: SR 951.311
+[^64]: Alternatively, the terms «investor» or «retail client» may be used in the entire key information document.
+[^65]: Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs), OJ L 352/1 of 9.12.2014.
+[^66]: Commission Delegated Regulation (EU) No. 2017/653 supplementing Regulation (EU) No 1286/2014 of the European Parliament and of the Council on key information documents for packaged retail and insurance-based investment products (PRIIPs) by laying down regulatory technical standards with regard to the presentation, content, review and revision of key information documents and the conditions for fulfilling the requirement to provide such documents, OJ L 100/1 of 12.04.2017
+[^67]: The amendments may be consulted under AS 2019 4459.
