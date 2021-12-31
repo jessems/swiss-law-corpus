@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordinanza del DFI del 20 novembre 2012 sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2012-867-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-867-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori
 
-del 20 novembre 2012 (Stato 1° gennaio 2020)
+del 20 novembre 2012 (Stato 1° gennaio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -74,13 +74,13 @@ ICD-10 Classificazione statistica internazionale delle malattie e dei problemi s
 | Data di nascita | 1.1.V02 | Indicazione della data |
 | Età all’ammissione | 1.1.V03 | Età esatta |
 | Data e ora di ammissione | 1.2.V01 |  |
-| Luogo di soggiorno prima dell’ammissione | 1.2.V02 | 1 = domicilio2 = domicilio con assistenza Spitex3 = casa di cura4 = casa per anziani, altro stabilimento sanitario non ospedaliero5 = clinica psichiatrica6 = altro stabilimento ospedaliero (ospedale acuto) <br>o casa per partorienti8 = altro9 = sconosciuto |
+| Luogo di soggiorno prima <br>dell’ammissione | 1.2.V02 | 1 = domicilio2 = domicilio con assistenza Spitex3 = casa di cura4 = casa per anziani, altro stabilimento sanitario non ospedaliero5 = clinica psichiatrica, altro istituto55 = reparto psichiatrico / clinica psichiatrica, stesso istituto6 = altro stabilimento ospedaliero (ospedale acuto) o casa per partorienti66 = reparto acuto / ospedale acuto, stesso istituto7 = penitenziario8 = altro83 = clinica di riabilitazione, altro istituto84 = reparto di riabilitazione / clinica di riabilitazione, stesso istituto9 = sconosciuto |
 | Genere di ricovero | 1.2.V03 | 1 = urgenza (necessità di trattamento entro 12 ore)2 = annunciato, pianificato3 = parto (bambino nato nello stabilimento)4 = trasferimento interno5 = trasferimento entro 24 ore8 = altro9 = sconosciuto |
 | Congedo amministrativo e vacanze | 1.3.V04 | Ore complete |
 | Centro di costo principale | 1.4.V01 | M000 = specializzazioni mediche (in generale)M050 = medicina intensivaM100 = medicina internaM200 = chirurgiaM300 = ginecologia e ostetriciaM400 = pediatriaM500 = psichiatria e psicoterapiaM600 = oftalmologiaM700 = otorinolaringoiatriaM800 = dermatologia e venereologiaM850 = radiologia medicaM900 = geriatriaM950 = medicina fisica e riabilitazioneM960 = centro di pronto soccorsoM970 = ambulatorio medico d’urgenzaM990 = altri ambiti di attività |
 | Data e ora di uscita | 1.5.V01 |  |
 | Decisione dell’uscita | 1.5.V02 | 1 = su iniziativa del responsabile del trattamento2 = su iniziativa del paziente (contro il parere del responsabile del trattamento)3 = su iniziativa di terzi4 = trasferimento interno5 = defunto8 = altro9 = sconosciuto |
-| Destinazione dopo l’uscita | 1.5.V03 | 1 = domicilio2 = casa di cura3 = casa per anziani, altro stabilimento sanitario non ospedaliero4 = clinica psichiatrica5 = clinica di riabilitazione6 = altro stabilimento ospedaliero (ospedale acuto) o casa per partorienti8 = altro9 = sconosciuto0 = decesso |
+| Destinazione dopo l’uscita | 1.5.V03 | 1 = domicilio2 = casa di cura3 = casa per anziani, altro stabilimento sanitario non ospedaliero4 = clinica psichiatrica, altro istituto44 = reparto psichiatrico / clinica psichiatrica, stesso istituto5 = clinica di riabilitazione, altro istituto55 = reparto di riabilitazione / clinica di riabilitazione, stesso istituto6 = altro stabilimento ospedaliero (ospedale acuto) o casa per partorienti66 = reparto acuto / ospedale acuto, stesso istituto7 = penitenziario8 = altro9 = sconosciuto0 = decesso |
 | 1<sup>a</sup> uscita intermedia | 4.7.V01 | Data (senza l’ora) |
 | 1<sup>a</sup> riammissione | 4.7.V02 | Data (senza l’ora) |
 | 2<sup>a</sup>–4<sup>a</sup> uscita intermedia | 4.7.V11, 4.7.V21 risp. 4.7.V31 | Data (senza l’ora) |
