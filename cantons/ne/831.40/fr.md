@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.40"
 title: "Règlement d'exécution de la loi sur l'harmonisation et la coordination des prestations sociales"
 lang: "fr"
-version: "2019-02-13"
-source: "https://www.lexfind.ch/tolv/192209/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213458/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12123"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi sur l'harmonisation et la coordination
 des prestations sociales (RELHaCoPS)
 
 Etat au
-13 février 2019
+1er janvier 2022
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'harmonisation et la coordination des prestations sociales
@@ -65,12 +65,14 @@ invalidité (AVS/AI) et à l'aide sociale.
 Section 2: Autorités
 Département
 
-Art. 2 1Le département de l'économie et de l'action sociale (ci-après: le
+Art. 22) 1Le Département de l’emploi et de la cohésion sociale (ci-après: le
 département) est chargé de l’application des tâches dévolues à l’Etat par la
 LHaCoPS.
 
 FO 2013 No 51
 1) RSN 831.4
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
 
 1
 
@@ -79,7 +81,7 @@ FO 2013 No 51
 
 Il peut conclure des contrats de prestations avec les regroupements de
 communes opérés en application de la loi sur l’action sociale (ci-après: LASoc),
-du 25 juin 19962).
+du 25 juin 19963).
 3
 
 Il reconnaît les guichets sociaux régionaux (ci-après GSR) qui remplissent les
@@ -116,7 +118,7 @@ social, en particulier pour les prestations ressortant des alinéas 2 et 3.
 
 Ils réunissent notamment le service social au sens des articles 14 et 15 LASoc,
 l'agence régionale AVS au sens de l'article 4 du règlement de la caisse
-cantonale de compensation, du 11 juin 19713), et le guichet ACCORD.
+cantonale de compensation, du 11 juin 19714), et le guichet ACCORD.
 3
 
 Le guichet ACCORD est le point d'accès aux prestations sociales versées sous
@@ -149,20 +151,24 @@ des experts.
 
 Elle est consultée sur les questions opérationnelles portant sur l'organisation
 des GSR et l'application de la LHaCoPS.
+
+3)
+4)
+
+2
+
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+RSN 831.0
+RSN 822.30
+
+831.40
 4
 
 Elle est nommée par le département, sur proposition des GSR pour leurs
 représentants.
 
-2)
-3)
-
-2
-
-RSN 831.0
-RSN 822.30
-
-831.40
 Section 3: Missions et tâches
 Tâches du service
 
@@ -217,7 +223,6 @@ b) vers l'agence régionale AVS si elle relève de celle-ci;
 c) vers le guichet ACCORD si elle requiert des prestations sociales versées
 sous condition de ressources au sens de la LHaCoPS ou si sa situation relève
 du dispositif social général.
-
 3
 
 831.40
@@ -286,13 +291,14 @@ La dotation globale initiale reconnue fait l'objet d'un arrêté d'un Conseil d'
 
 Une évaluation de la charge de travail est effectuée par la commission de
 coordination. La commission fait ensuite rapport au département.
+
+4
+
+831.40
 4
 
 Fait l'objet de la répartition entre l'Etat et les GSR la somme totale des forfaits
 pour les postes pris en compte dans le calcul de la dotation.
-4
-
-831.40
 5
 
 Le service adresse aux GSR en décembre le décompte global comprenant,
@@ -306,22 +312,22 @@ CHAPITRE II
 Prestations
 Prestations
 
-Art. 164)
+Art. 165)
 
 1
 
 Les prestations soumises à la LHaCoPS sont les suivantes:
 
 a) avances sur contributions d'entretien, selon la loi sur le recouvrement et
-l'avance des contributions d'entretien (LRACE), du 19 juin 19785);
+l'avance des contributions d'entretien (LRACE), du 19 juin 19786);
 b) abrogée;
 c) subsides en matière d'assurance-maladie obligatoire, selon la loi
 d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal), du 4
-octobre 19956);
+octobre 19957);
 d) bourses et prêts d'études, selon la loi sur les aides à la formation (LAF), du
-19 février 20137);
+19 février 20138);
 e) aide sociale matérielle, selon la loi sur l'action sociale (LASoc), du 25 juin
-19968).
+19969).
 2
 
 Les prestations complémentaires AVS/AI (PC) sont prises en considération
@@ -337,7 +343,7 @@ sollicitant des
 prestations
 sociales
 
-Art. 179) 1La personne qui sollicite des prestations sociales versées sous
+Art. 1710) 1La personne qui sollicite des prestations sociales versées sous
 condition de ressources au sens de la LHaCoPS:
 a) s’adresse au guichet ACCORD de la région dans laquelle elle a son domicile;
 b) fournit toutes les informations requises sur sa situation personnelle et
@@ -347,29 +353,25 @@ ACCORD, met à jour ou corrige les données qui y figurent déjà, date et signe
 le formulaire;
 d) joint au formulaire toutes les pièces justificatives demandées;
 e) peut solliciter l'aide du guichet ACCORD pour compléter le formulaire.
+
+5)
+
+Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
+RSN 213.221
+7) RSN 821.10
+8) RSN 418.10
+9) RSN 831.10
+10) Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+6)
+
+5
+
+831.40
 1bis
 
 La demande de prestations est clôturée si la personne ne retourne pas le
 formulaire complété, daté et signé dans le délai imparti. Il en va de même si la
 personne ne remet pas les pièces justificatives dans le délai imparti.
-
-4)
-5)
-6)
-7)
-8)
-9)
-
-Teneur selon A du 21 septembre 2016 (FO 2016 N° 38) avec effet immédiat
-RSN 213.221
-RSN 821.10
-RSN 418.10
-RSN 831.10
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-
-5
-
-831.40
 2
 
 La personne qui sollicite des prestations s'engage à communiquer
@@ -415,38 +417,37 @@ particulier, notamment lorsque l'équité l'exige.
 Vie commune
 exclue
 
-Art. 1910) Lorsque l’enfant mineur ou majeur en formation ne partage le
+Art. 1911) Lorsque l’enfant mineur ou majeur en formation ne partage le
 domicile d’aucun de ses parents et que la vie commune avec le ou les parent-s
 est explicitement exclue, il ne fait pas partie de leur UER.
 
 Divorce et
 séparation
 
-Art. 2011) 1En cas de divorce ou de séparation, l'enfant mineur ou majeur en
+Art. 2012) 1En cas de divorce ou de séparation, l'enfant mineur ou majeur en
 formation fait partie de l'UER du parent dont il partage le domicile.
 S'il ne partage le domicile d'aucun de ses parents, il fait partie de l'UER de l’un
 de ses parents, selon les modalités fixées par directive.
 2
 
+11)
+12)
+
+6
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+831.40
 2. Enfant mineur
 ou majeur en
 formation
 titulaire du droit
 
-Art. 2112) 1Si l'enfant mineur ou majeur en formation est le titulaire du droit, son
+Art. 2113) 1Si l'enfant mineur ou majeur en formation est le titulaire du droit, son
 UER est composée:
 a) de lui-même;
 b) des personnes qui composent l'UER de ses parents.
-10)
-
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-12) Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-11)
-
-6
-
-831.40
 2
 
 En cas de divorce ou de séparation de ses parents, l'article 20 s'applique par
@@ -481,7 +482,7 @@ qui assume l'entretien de l'enfant.
 Enfant majeur en
 formation
 
-Art. 2413) 1Est considéré comme étant en formation l'enfant majeur qui,
+Art. 2414) 1Est considéré comme étant en formation l'enfant majeur qui,
 cumulativement:
 a) suit une première formation;
 b) n'est ni marié, ni lié par un partenariat enregistré, ni séparé, ni divorcé, ni
@@ -505,6 +506,15 @@ de la prestation
 Art. 26 Le titulaire du droit à la prestation sociale, le calcul et le montant de
 celle-ci sont définis dans la loi applicable à la prestation.
 
+13)
+14)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+7
+
+831.40
 CHAPITRE V
 Revenu déterminant unifié (RDU)
 Revenu
@@ -513,13 +523,6 @@ déterminant unifié
 Art. 27 Le calcul du RDU se fonde sur les éléments de revenus, de charges et
 de fortune de toutes les personnes composant l'UER.
 
-13)
-
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-
-7
-
-831.40
 Base de calcul
 
 Art. 28 1Le RDU est établi selon les éléments résultant de la dernière décision
@@ -541,12 +544,8 @@ au sens de la loi sur les contributions directes (LCDir), les revenus, charges e
 fortune le concernant sont établis notamment sur la base des éléments résultant
 de la dernière décision de taxation, selon les modalités définies par directive.
 Référence à la
-Art. 3014)
-déclaration d'impôt
-
-Les chiffres mentionnés dans le présent chapitre se réfèrent aux
-rubriques de la déclaration d’impôt 2016 et à celles de la décision de taxation.
-
+Art. 3015) Les chiffres mentionnés dans le présent chapitre se réfèrent aux
+déclaration d'impôt rubriques de la déclaration d’impôt 2016 et à celles de la décision de taxation.
 Revenu de
 l'activité
 
@@ -575,6 +574,14 @@ c) divers (brevets, licences, droits d'auteur, etc.), chiffre 1.33.
 5. Les indemnités pour perte de gain:
 a) assurance-chômage (AC), service militaire, protection civile et allocation
 de maternité (APG), chiffre 1.41;
+
+15)
+
+8
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+831.40
 b) maladie et accidents, assurance-invalidité (indemnités journalières),
 chiffre 1.42;
 c) indemnités journalières provenant d'assurances non obligatoires.
@@ -582,24 +589,18 @@ c) indemnités journalières provenant d'assurances non obligatoires.
 
 Sont également prises en compte les allocations familiales et les indemnités
 pour perte de gain auxquelles les personnes ont délibérément renoncé.
-
-14)
-
-8
-
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-
-831.40
 Rentes et
 pensions
 
-Art. 3215)
+Art. 3216)
 
 1
 
 Sont retenues les rentes et pensions suivantes:
 
-a) 1er pilier, AVS/AI, chiffre 2.1;
+er
+
+a) 1 pilier, AVS/AI, chiffre 2.1;
 b) 2e pilier, prévoyance professionnelle, chiffre 2.2;
 c) 3e pilier A, prévoyance individuelle liée, chiffre 2.3;
 d) 3e pilier B, autres rentes et pensions, chiffre 2.4;
@@ -639,7 +640,7 @@ b) les revenus, diminués des frais d'entretien, des immeubles hors canton et à
 l'étranger, chiffre 4.2.
 Autres revenus
 
-Art. 3516) Sont retenus:
+Art. 3517) Sont retenus:
 a) les autres revenus tels que droit d'habitation gratuit, sous-location, etc.,
 chiffre 5.1;
 b) tout autre revenu que les personnes perçoivent;
@@ -655,24 +656,21 @@ cantonales
 
 Art. 36 Ne sont pas retenus les revenus provenant de prestations soumises au
 processus d'examen du droit aux prestations sociales.
-
-Déductions sur le
-revenu
-
-Art. 3717) Sont déduits:
-a) les intérêts passifs des immeubles non destinés à l'habitation principale de la
-personne propriétaire;
-
-15)
-
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-17) Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
 16)
+17)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
 
 9
 
 831.40
+Déductions sur le
+revenu
+
+Art. 3718) Sont déduits:
+a) les intérêts passifs des immeubles non destinés à l'habitation principale de la
+personne propriétaire;
 b) les dépenses professionnelles liées au revenu d'une activité dépendante
 principale, chiffre 6.4, selon les modalités fixées par directive;
 c) les frais pour activité dépendante accessoire, chiffre 6.5, selon les modalités
@@ -681,9 +679,10 @@ d) les cotisations AVS/AI/APG/AC versées par des personnes sans activité
 lucrative, chiffre 6.7;
 e) les pensions alimentaires versées;
 f) les allocations familiales et rentes pour enfants reversées.
+
 Fortune
 
-Art. 3818) 1Est retenu en principe le montant de la fortune nette, chiffre 6.16
+Art. 3819) 1Est retenu en principe le montant de la fortune nette, chiffre 6.16
 ainsi que le montant des prestations de prévoyance professionnelle, de
 prévoyance individuelle liée et individuelle libre, versées sous forme de capital
 et les bénéfices de liquidation.
@@ -727,23 +726,26 @@ Est réservé l'octroi de prestations de l'aide sociale dans les cas d'urgence.
 
 L'octroi rétroactif de prestations est compensé, cas échéant, avec les montants
 avancés dans le cadre de l'aide sociale.
+
+18)
+19)
+
+10
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+
+831.40
 Modification
 1. de l'UER
 
 Art. 43 Toute modification de l'UER entraîne un réexamen du droit aux
 prestations.
 
-18)
-
-10
-
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-
-831.40
 Modification
 2. du RDU
 
-Art. 4419) 1Toute modification du RDU entraîne un réexamen du droit aux
+Art. 4420) 1Toute modification du RDU entraîne un réexamen du droit aux
 prestations.
 Les prestations énoncées aux lettres c) et d) de l’article 16 ne sont réexaminées
 que lorsque le RDU est modifié d'au moins 20%.
@@ -763,7 +765,7 @@ l'exception de l'aide sociale matérielle.
 Information au
 guichet
 
-Art. 4620) Les services et offices prestataires informent le guichet ACCORD
+Art. 4621) Les services et offices prestataires informent le guichet ACCORD
 lorsqu’ils:
 a) apprennent que des revenus ou des prestations entrant dans le RDU sont
 octroyés avec effet rétroactif;
@@ -774,7 +776,7 @@ de situation.
 
 Restitution
 
-Art. 4721)
+Art. 4722)
 
 CHAPITRE VII
 BACEDOS et protection des données
@@ -796,19 +798,19 @@ k) date d'arrivée en Suisse;
 l) revenus;
 m) prestations complémentaires AVS/AI perçues;
 n) charges reconnues;
-o) fortune;
-p) loyer ou intérêts et charges liés au logement;
-q) situation au regard de la formation;
-19)
+20)
 
 Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
 Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-21) Abrogé par A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-20)
+22) Abrogé par A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+21)
 
 11
 
 831.40
+o) fortune;
+p) loyer ou intérêts et charges liés au logement;
+q) situation au regard de la formation;
 r) situation au regard de l'emploi;
 s) situation au regard du chômage;
 t) situation au regard de l'assurance-invalidité;
@@ -831,7 +833,7 @@ Limitations du
 traitement et
 confidentialité
 
-Art. 5022) 1Les utilisateurs appartenant aux guichets ACCORD ainsi qu’aux
+Art. 5023) 1Les utilisateurs appartenant aux guichets ACCORD ainsi qu’aux
 services et offices prestataires et autres autorités octroyant des prestations
 sociales ou chargées des contrôles et ayant accès aux données de la
 BACEDOS, limitent le traitement des données à ce qui est strictement
@@ -877,17 +879,16 @@ e) autorise la communication de données de la BACEDOS à des fins
 statistiques.
 Droits d'accès
 
-Art. 53 1Le service est l'autorité d'exécution du département pour octroyer,
-modifier ou supprimer les droits d'accès individuels des collaborateurs, en
-modification ou en consultation, de la BACEDOS.
-
-22)
+23)
 
 12
 
 Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
 
 831.40
+Art. 53 1Le service est l'autorité d'exécution du département pour octroyer,
+modifier ou supprimer les droits d'accès individuels des collaborateurs, en
+modification ou en consultation, de la BACEDOS.
 2
 
 Le SIEN est l'organe d'exploitation de la BACEDOS; il assume notamment la
@@ -895,7 +896,7 @@ gestion technique des droits d'accès.
 Obligations des
 utilisateurs
 
-Art. 5423) 1Le guichet ACCORD de même que tout service et office prestataire
+Art. 5424) 1Le guichet ACCORD de même que tout service et office prestataire
 et autre autorité octroyant des prestations sociales ou chargée des contrôles et
 ayant accès aux données de la BACEDOS, est soumis aux obligations
 suivantes:
@@ -915,7 +916,7 @@ données de la BACEDOS.
 Demeurent réservées les autres obligations et la responsabilité des utilisateurs
 découlant de la Convention intercantonale relative à la protection des données
 et à la transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE),
-du 9 mai 201224).
+du 9 mai 201225).
 Conservation,
 destruction et
 archivage
@@ -934,7 +935,7 @@ recherche
 communales et à des tiers.
 2
 
-Pour le surplus, la loi sur la statistique cantonale, du 25 janvier 201125),
+Pour le surplus, la loi sur la statistique cantonale, du 25 janvier 201126),
 s’applique.
 
 CHAPITRE VIII
@@ -945,6 +946,16 @@ sociale
 Art 57 Le service émet les directives d'application nécessaires en collaboration
 avec les services et offices concernés.
 
+24)
+
+Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+RSN 150.30
+26) RSN 150.6
+25)
+
+13
+
+831.40
 CHAPITRE IX
 Dispositions finales
 Dispositions
@@ -952,22 +963,12 @@ abrogées
 
 Art. 58 Sont abrogés:
 
-23)
-
-Teneur selon A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-RSN 150.30
-25) RSN 150.6
-24)
-
-13
-
-831.40
-a) le règlement relatif à l'unité économique de référence, du 2 avril 200826);
-b) le règlement relatif au revenu déterminant unifié, du 2 avril 200827).
 Entrée en vigueur
 
 Art. 59
 
+a) le règlement relatif à l'unité économique de référence, du 2 avril 200827);
+b) le règlement relatif au revenu déterminant unifié, du 2 avril 200828).
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2014.
@@ -977,8 +978,8 @@ Le présent règlement entre en vigueur le 1er janvier 2014.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-26)
 27)
+28)
 
 14
 
@@ -987,11 +988,18 @@ FO 2008 N° 20
 
 831.40
 
-Annexe 1
+Annexe 129)
 Accès aux données de la BACEDOS (art. 49 RELHaCoPS) pour les services compétents, les guichets ACCORD, les services et offices
-prestataires, ainsi que d’autres autorités octroyant des prestations sociales ou chargées du contrôle (art. 8, al. 3 LHaCoPS)28)
+prestataires, ainsi que d’autres autorités octroyant des prestations sociales ou chargées du contrôle (art. 8, al. 3 LHaCoPS)
+Sigles et abréviations :
+SASO - Service cantonal de l'action sociale SIEN - Service informatique de l'entité neuchâteloise
+ORACE – Office de recouvrement et d’avance des contributions d’entretien OCAB - Office cantonal de l'assurance-maladie et des bourses d’études
+
 O = Oui
 N = Non
+
+ORCT – Office des relations et des conditions de travail CCNC – Caisse cantonale neuchâteloise de compensation
+ODAS – Office cantonal de l’aide sociale
 
 SASO
 (Direction)
@@ -1006,39 +1014,20 @@ guichet
 
 Guichet
 ACCORD,
-pour
-les
+pour les
 données
 des autres
 guichets
 
 ORACE
 
-OMAT29)
+OCAB
 
-OCAM
+Services sociaux
+intercommunaux
 
-OCBE
-
-Services
-sociaux
-intercommu
--naux
-
-Services
-sociaux
-privés (CSP,
-Caritas), pour
-les réfugiés
-statutaires
-
-ORCT
-
-CCNC
-
-ODAS
-
-Accès en
+Accès
+en
 consultation
 
 O
@@ -1049,23 +1038,10 @@ O
 
 O
 
--
-
 O
 
-O
-
-O
-
-O
-
-O
-
-O
-
-O
-
-Accès en
+Accès
+en
 modification
 
 O
@@ -1076,27 +1052,43 @@ N
 
 N
 
--
-
 N
 
-N
-
-N
-
-N
-
-N
-
-N
-
-N
-
-28)
 29)
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
-Abrogé par A du 13 février 2019 (FO 2019 N° 7) avec effet immédiat
+Services sociaux
+privés (CSP,
+Caritas) pour les
+réfugiés
+statutaires
+
+ORCT
+
+CCNC
+
+ODAS
+
+O
+
+O
+
+O
+
+O
+
+O
+
+N
+
+N
+
+N
+
+N
+
+N
+
+Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022
 
 15
 
