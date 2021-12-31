@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "de"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/6840/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.11/versions/7113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Mittelschulunterricht
 
 (MSR)
 
-vom 26.05.2021 (Fassung in Kraft getreten am 01.08.2021)
+vom 26.05.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -634,7 +634,7 @@ beschliesst:
 
 <sup>2</sup> Weitere personenbezogene Schülerdaten dürfen, mit Zustimmung der EKSD, für statistische Zwecke und wissenschaftliche Studien bearbeitet werden. Diese Daten werden anonymisiert.
 
-<sup>3</sup> Der Datenkatalog wird der kantonalen Behörde für Öffentlichkeit und Datenschutz zur Genehmigung vorgelegt.
+<sup>3</sup> Der Datenkatalog wird der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation zur Genehmigung vorgelegt.
 
 ###### Art. 69 Verantwortliche der Datensammlung
 
@@ -1167,9 +1167,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 26.05.2021 | Erlass | Grunderlass | 01.08.2021 | 2021_056 |
+| 31.01.2022 | Art. 68 Abs. 3 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.05.2021 | 01.08.2021 | 2021_056 |
+| Art. 68 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
