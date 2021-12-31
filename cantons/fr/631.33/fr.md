@@ -3,41 +3,38 @@ jurisdiction: "FR"
 number: "631.33"
 title: "Beschluss über die Besteuerung der nichtlandwirtschaftlichen Liegenschaften"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/21123/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4818"
 format: "pdf"
 ---
 
 631.33
 Arrêté concernant l'imposition des immeubles non agricoles
-du 09.04.1992 (version entrée en vigueur le 01.01.2014)
+du 09.04.1992 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu les articles 22 al. 2 et 53 al. 3 de la loi du 6 juin 2000 sur les impôts cantonaux directs (LICD);
+Vu les articles 22 al. 2 et 53 al. 3 de la loi du 6 juin 2000 sur les impôts can tonaux directs (LICD);
 Considérant:
 ...
 Sur la proposition de la Direction des finances,
 
 Arrête:
-1
-
-Estimation de la valeur locative
-
+1 Estimation de la valeur locative
 Art. 1
 1
-La valeur locative d'un immeuble non agricole ou d'un appartement occu pé par le propriétaire ou l'usufruitier est fixée sur la base de normes.
+La valeur locative d'un immeuble non agricole ou d'un appartement occupé
+par le propriétaire ou l'usufruitier est fixée sur la base de normes.
 2
-Les normes sont établies sur la base du nombre d'unités de chambre, des
-locaux supplémentaires et garages.
+Les normes sont établies sur la base du nombre d'unités de chambre, des locaux supplémentaires et garages.
 Art. 2
 1
 Le nombre d'unités de chambre est calculé sur la base de la surface habitable.
 2
 Pour le calcul du nombre d'unités, les chambres, cuisines, jardins d'hiver
-chauffés et piscines intérieures sont pris en considération. En sous-sol,
-seules les chambres disposant d'une fenêtre normale sont retenues. La surface des mansardes est calculée à partir d'une hauteur de 1 m 50 (normes
-SIA).
+chauffés et piscines intérieures sont pris en considération. En sous-sol, seules
+les chambres disposant d'une fenêtre normale sont retenues. La surface des
+mansardes est calculée à partir d'une hauteur de 1 m 50 (normes SIA).
 3
 Les surfaces habitables se convertissent en unités de chambre selon la tabelle suivante:
 Surface habitable
@@ -52,6 +49,9 @@ jusqu'à 2 m²
 
 0,2 unité
 
+4,1 à 6 m²
+
+0,3 unité
 1
 
 631.33
@@ -60,10 +60,6 @@ Imposition des immeubles non agricoles – A
 Surface habitable
 
 Unités de chambre
-
-4,1 à 6 m²
-
-0,3 unité
 
 6,1 à 8 m²
 
@@ -161,13 +157,12 @@ chaque tranche de 0,1 à 5 m² additionnels
 
 0,1 unité
 
-4
-
 Les autres locaux sont estimés forfaitairement aux valeurs suivantes:
 a) 0,3 unité pour un hall ou une galerie habitable;
 b) 0,2 unité pour une salle d'eau supplémentaire;
 c) 0,1 unité pour des W.-C. supplémentaires séparés;
 d) 0,3 unité pour un sauna et une douche.
+4
 
 2
 
@@ -178,11 +173,11 @@ Imposition des immeubles non agricoles – A
 Art. 3
 1
 La valeur attribuée à l'unité de chambre est fixée en fonction de l'année de
-construction, de transformation ou de rénovation de l'immeuble, compte
-tenu de son aménagement et de sa situation.
+construction, de transformation ou de rénovation de l'immeuble, compte tenu
+de son aménagement et de sa situation.
 2
-L'aménagement et la situation de l'immeuble sont déterminés sur la base
-de points.
+L'aménagement et la situation de l'immeuble sont déterminés sur la base de
+points.
 Art. 4
 1
 Pour l'aménagement intérieur, les points suivants sont attribués:
@@ -193,36 +188,49 @@ d) 8 points: luxueux.
 2
 Des points intermédiaires peuvent être utilisés.
 3
-Les aménagements extérieurs ne sont pas pris en compte dans la détermi nation de la valeur locative.
+Les aménagements extérieurs ne sont pas pris en compte dans la détermination de la valeur locative.
 Art. 5
 1
 Pour la situation individuelle de l'immeuble, considérée à l'intérieur du périmètre de la commune, les points suivants sont attribués:
-a) 1 point: mal situé = situation A;
-b) 2 points: situation normale = situation B;
-c) 3 points: bonne situation = situation C.
+a) 1 point:
+mal situé = situation A
+b) 2 points:
+situation normale = situation B
+c) 3 points:
+bonne situation = situation C
 2
-Les critères d'appréciation pour la détermination de la situation indivi duelle de l'immeuble sont fixés comme suit:
-a) éloignement jusqu'au magasin (épicerie) le plus proche: 0 – 10 points;
-b) éloignement jusqu'à l'arrêt d'un transport public le plus proche (bus ou
-train): 0 – 8 points;
-c) voies d'accès à la propriété: 1 – 4 points;
-d) aménagement de l'accès à la propriété: 0 – 4 points;
-e) grandeur de la parcelle, y compris constructions: 4 – 12 points;
+Les critères d'appréciation pour la détermination de la situation individuelle
+de l'immeuble sont fixés comme suit:
+a) éloignement jusqu'au magasin (épicerie) le plus
+proche:
+0 – 10 points
+b) éloignement jusqu'à l'arrêt d'un transport public le
+plus proche (bus ou train):
+0 – 8 points
+c) voies d'accès à la propriété:
+1 – 4 points
+d) aménagement de l'accès à la propriété:
+0 – 4 points
+e) grandeur de la parcelle, y compris constructions:
+4 – 12 points
 f)
-désignation de la zone: 2 – 8 points;
-g) ensoleillement (exposition): 0 – 6 points;
-h) nuisances: le bruit: 0 – 12 points;
-i)
-nuisances: les odeurs: 0 – 8 points.
+désignation de la zone:
+2 – 8 points
+g) ensoleillement (exposition):
+0 – 6 points
+h) nuisances: le bruit:
+0 – 12 points
 3
 
 631.33
 
 Imposition des immeubles non agricoles – A
-3
 
-Pour les résidences secondaires, le total du pointage est majoré de 7
-points.
+i)
+nuisances: les odeurs:
+0 – 8 points
+3
+Pour les résidences secondaires, le total du pointage est majoré de 7 points.
 Art. 6
 1
 La valeur mensuelle de l'unité de base est fixée aux montants suivants, en
@@ -374,39 +382,36 @@ Fr. 338
 
 Art. 7
 1
-La valeur locative mensuelle des locaux et installations supplémentaires
-est fixée aux valeurs suivantes:
-a) 1 franc le mètre carré pour les pavillons d'agrément, loggias, terrasses
-et balcons couverts;
+La valeur locative mensuelle des locaux et installations supplémentaires est
+fixée aux valeurs suivantes:
+a) 1 franc le mètre carré pour les pavillons d'agrément, loggias, terrasses et
+balcons couverts;
 b) 1 fr. 50 le mètre carré pour les salles de jeux et locaux de bricolage;
-c) 3 francs le mètre carré pour les carnotzets, les jardins d'hiver non
-chauffés et les piscines extérieures sans abri;
+c) 3 francs le mètre carré pour les carnotzets, les jardins d'hiver non chauffés et les piscines extérieures sans abri;
 d) 4 francs le mètre carré pour les pièces meublées en sous-sol, sans fenêtres normales;
 e) 5 francs le mètre carré pour les piscines extérieures avec abri.
 Art. 8
 1
-Pour tenir compte du type de construction et du genre d'excavation de
-l'immeuble, des facteurs de réduction sont calculés sur le total des valeurs
-déterminées en application des articles 2 à 7.
+Pour tenir compte du type de construction et du genre d'excavation de l'immeuble, des facteurs de réduction sont calculés sur le total des valeurs déterminées en application des articles 2 à 7.
 
 4
 
 631.33
 
 Imposition des immeubles non agricoles – A
-2
 
 En fonction du type de construction, un des facteurs de réduction suivants
 est applicable:
 a) 4 % pour une villa jumelée ou comprenant plus d'un logement;
 b) 6 % pour une villa groupée ou en terrasse;
-c) 14 % pour une propriété par étage ou par appartement (immeuble
-comprenant plus de trois logements).
+c) 14 % pour une propriété par étage ou par appartement (immeuble comprenant plus de trois logements).
 3
-En fonction du genre d'excavation, un des facteurs de réduction suivants
-est applicable:
+En fonction du genre d'excavation, un des facteurs de réduction suivants est
+applicable:
 a) 3 % si l'immeuble est semi-excavé;
 b) 5 % si l'immeuble est sur terre-plein.
+2
+
 Art. 9
 1
 La valeur locative mensuelle des garages est fixée aux valeurs suivantes:
@@ -419,18 +424,18 @@ Art. 10
 Pour tenir compte des différences régionales, un quotient est attribué à
 chaque commune.
 2
-Le tableau de l'annexe 1, qui fait partie intégrante du présent arrêté, indique le quotient attribué à chaque commune.
+Le tableau de l'annexe 1, qui fait partie intégrante du présent arrêté, indique
+le quotient attribué à chaque commune.
 Art. 11
 1
-La valeur locative mensuelle d'un immeuble non agricole ou d'un apparte ment occupé par le propriétaire ou l'usufruitier correspond au total des valeurs déterminées en application des articles 2 à 9, multiplié par le quotient
+La valeur locative mensuelle d'un immeuble non agricole ou d'un appartement occupé par le propriétaire ou l'usufruitier correspond au total des valeurs déterminées en application des articles 2 à 9, multiplié par le quotient
 communal mentionné à l'article 10.
 2
 La valeur mensuelle déterminée en application de l'alinéa 1 est majorée de
 10 %.
 Art. 12
 1
-La valeur locative des locaux professionnels et commerciaux doit être esti mée au montant que le contribuable aurait dû payer comme loyer pour les
-locaux de même nature dans une situation semblable.
+La valeur locative des locaux professionnels et commerciaux doit être estimée au montant que le contribuable aurait dû payer comme loyer pour les locaux de même nature dans une situation semblable.
 
 5
 
@@ -438,31 +443,28 @@ locaux de même nature dans une situation semblable.
 
 Imposition des immeubles non agricoles – A
 
-2
-
-Estimation de la valeur fiscale
-
+2 Estimation de la valeur fiscale
 Art. 13
 1
 En règle générale, la valeur fiscale des immeubles non agricoles est déterminée par la moyenne arithmétique entre la valeur vénale (marchande) et le
 double de la valeur de rendement.
 2
-La valeur fiscale des immeubles faisant partie de la fortune commerciale
-se détermine en application de l'alinéa 1. Pour les biens immobiliers sans
-rendement, la valeur fiscale est déterminée par la moyenne arithmétique
-entre le double de la valeur vénale et la valeur de rendement.
+La valeur fiscale des immeubles faisant partie de la fortune commerciale se
+détermine en application de l'alinéa 1. Pour les biens immobiliers sans rendement, la valeur fiscale est déterminée par la moyenne arithmétique entre le
+double de la valeur vénale et la valeur de rendement.
 3
-En cas d'expertise d'immeubles industriels ou d'immeubles spéciaux tels
-que monuments historiques, couvents, remontées mécaniques, etc., et à défaut de valeurs comparables, la valeur de rendement et la valeur vénale sont
-évaluées selon les principes contenus dans le Manuel d'estimateur de
-l'Union suisse des experts cantonaux en matière d'évaluation des im meubles.
+En cas d'expertise d'immeubles industriels ou d'immeubles spéciaux tels que
+monuments historiques, couvents, remontées mécaniques, etc., et à défaut de
+valeurs comparables, la valeur de rendement et la valeur vénale sont évaluées
+selon les principes contenus dans le Manuel d'estimateur de l'Union suisse
+des experts cantonaux en matière d'évaluation des immeubles.
 Art. 14
 1
 La valeur de rendement d'un immeuble non agricole est déterminée par la
 capitalisation, aux taux fixés à l'alinéa 3, du rendement brut de l'immeuble.
 2
 Le rendement brut correspond au total de la valeur locative de l'immeuble
-ou du logement du propriétaire et de la valeur locative de locaux professionnels et commerciaux et des loyers correspondant à l'état locatif des apparte ments, locaux ou autres parts d'immeubles mis en location.
+ou du logement du propriétaire et de la valeur locative de locaux professionnels et commerciaux et des loyers correspondant à l'état locatif des appartements, locaux ou autres parts d'immeubles mis en location.
 3
 Les taux de capitalisation sont les suivants:
 a) 8 1/2 % pour les immeubles locatifs;
@@ -473,26 +475,27 @@ e) 8 % pour les autres propriétés construites après 1960.
 Art. 15
 1
 La valeur vénale d'un bien-fonds ou d'un bâtiment non agricole est évaluée
-selon le prix moyen atteint, lors de transactions faites dans la région pendant un temps relativement long, pour des immeubles accusant une situation
-et des conditions pareilles ou analogues et qui pourraient probablement être
-réalisées. Les prix d'aliénation obtenus sous l'influence de conditions spéciales ou personnelles ne doivent pas être pris en considération.
-
+selon le prix moyen atteint, lors de transactions faites dans la région pendant
+un temps relativement long, pour des immeubles accusant une situation et des
+conditions pareilles ou analogues et qui pourraient probablement être réalisées. Les prix d'aliénation obtenus sous l'influence de conditions spéciales ou
+personnelles ne doivent pas être pris en considération.
+2
+La valeur vénale d'un immeuble non agricole ne peut être, en règle générale,
+inférieure à sa valeur de rendement.
 6
 
 631.33
 
 Imposition des immeubles non agricoles – A
-2
 
-La valeur vénale d'un immeuble non agricole ne peut être, en règle géné rale, inférieure à sa valeur de rendement.
 3
 
 Dispositions finales
 
 Art. 16
 1
-L'estimation des valeurs locatives et fiscales des immeubles agricoles et
-des forêts fait l'objet d'un arrêté séparé.
+L'estimation des valeurs locatives et fiscales des immeubles agricoles et des
+forêts fait l'objet d'un arrêté séparé.
 Art. 17
 1
 La Direction des finances fixe par ordonnance les déductions pour les frais
@@ -500,7 +503,8 @@ d'entretien et de gérance d'immeubles et pour les dépenses effectuées en vue
 d'économiser l'énergie.
 Art. 18
 1
-Cet arrêté entre en vigueur le 1 er janvier 1993 et est applicable dès la période de taxation 1993-1994.
+Cet arrêté entre en vigueur le 1er janvier 1993 et est applicable dès la période
+de taxation 1993-1994.
 2
 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
@@ -528,6 +532,7 @@ Elément touché
 28.03.2006
 28.03.2006
 11.11.2013
+14.12.2021
 
 Acte
 Annexe 1
@@ -538,6 +543,7 @@ Annexe 1
 Art. 2
 Art. 13
 Art. 11
+Annexe 1
 
 Type de
 modification
@@ -550,6 +556,7 @@ contenu modifié
 modifié
 modifié
 modifié
+contenu modifié
 
 Entrée en
 vigueur
@@ -562,6 +569,7 @@ vigueur
 01.01.2005
 01.01.2005
 01.01.2014
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -576,6 +584,7 @@ vigueur
 01.01.2005
 01.01.1993
 01.01.2001
+01.01.2022
 
 Source (ROF depuis 2002)
 
@@ -588,6 +597,7 @@ BL/AGS 2001 f 96 / d 97
 2006_027
 2006_027
 2013_114
+2021_179
 
 Tableau des modifications – Par article
 Elément touché
@@ -600,6 +610,7 @@ Art. 11
 Art. 13
 Annexe 1
 Annexe 1
+Annexe 1
 
 Type de
 modification
@@ -610,6 +621,7 @@ modifié
 modifié
 modifié
 modifié
+contenu modifié
 contenu modifié
 contenu modifié
 
@@ -623,6 +635,7 @@ Adoption
 28.03.2006
 02.03.1993
 20.03.2001
+14.12.2021
 
 8
 
@@ -635,10 +648,11 @@ BL/AGS 2001 f 96 / d 97
 2006_027
 BL/AGS 1993 f 181 / d 179
 BL/AGS 2001 f 96 / d 97
-
-Imposition des immeubles non agricoles – A
+2021_179
 
 631.33
+
+Imposition des immeubles non agricoles – A
 
 ANNEXE 1
 Quotients attribués aux communes (art. 10)
@@ -710,11 +724,12 @@ La Faye
 95
 1
 
+631.33
+
 Imposition des immeubles non agricoles – A
 Districts
 Communes
 
-631.33
 Quotients
 déterminants
 
@@ -800,11 +815,12 @@ St. Silvester
 75
 2
 
+631.33
+
 Imposition des immeubles non agricoles – A
 Districts
 Communes
 
-631.33
 Quotients
 déterminants
 
@@ -890,11 +906,12 @@ Riaz
 95
 3
 
+631.33
+
 Imposition des immeubles non agricoles – A
 Districts
 Communes
 
-631.33
 Quotients
 déterminants
 
@@ -979,11 +996,12 @@ Lurtigen
 70
 4
 
+631.33
+
 Imposition des immeubles non agricoles – A
 Districts
 Communes
 
-631.33
 Quotients
 déterminants
 
@@ -996,6 +1014,7 @@ Misery
 Muntelier
 Morat
 Altavilla
+Clavaleyres
 Morat
 Ried bei Kerzers
 Salvenach
@@ -1013,6 +1032,7 @@ Wallenried
 85
 95
 75
+70
 100
 80
 80
@@ -1043,7 +1063,6 @@ Lieffrens
 Lussy
 La Magne
 Massonnens
-Mézières
 
 75
 80
@@ -1063,17 +1082,18 @@ Mézières
 85
 75
 80
-90
 5
+
+631.33
 
 Imposition des immeubles non agricoles – A
 Districts
 Communes
 
-631.33
 Quotients
 déterminants
 
+Mézières
 Middes
 Montet
 La Neirigue
@@ -1108,6 +1128,7 @@ Morlens
 Vuarmarens
 Vuisternens-devant-Romont
 
+90
 80
 75
 70
@@ -1143,23 +1164,23 @@ Aumont
 Autavaux
 Bollion
 Bussy
-Châbles
 
 75
 70
 75
 70
-85
 6
+
+631.33
 
 Imposition des immeubles non agricoles – A
 Districts
 Communes
 
-631.33
 Quotients
 déterminants
 
+Châbles
 Chapelle
 Châtillon
 Cheiry
@@ -1200,8 +1221,8 @@ Russy
 Saint-Aubin
 Les Friques
 Saint-Aubin
-Seiry
 
+85
 70
 85
 70
@@ -1238,19 +1259,18 @@ Seiry
 75
 80
 90
-75
 7
-
-Imposition des immeubles non agricoles – A
 
 631.33
 
+Imposition des immeubles non agricoles – A
 Districts
 Communes
 
 Quotients
 déterminants
 
+Seiry
 Sévaz
 Surpierre
 Vallon
@@ -1258,6 +1278,7 @@ Vesin
 Villeneuve
 Vuissens
 
+75
 80
 80
 80
