@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "170.3"
 title: "Gesetz über die Verantwortlichkeit"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.3/versions/901/show_as_json"
+version: "2022-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/170.3/versions/2442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verantwortlichkeit \*
 
 (Verantwortlichkeitsgesetz)
 
-vom 14.02.1979 (Stand 01.06.2004)
+vom 14.02.1979 (Stand 01.01.2022)
 
 # 1. Allgemeines
 
@@ -27,7 +27,7 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 ###### § 2 Begriffsbestimmungen
 
-<sup>1</sup> In den nachfolgenden Bestimmungen werden unter Staat alle in § 1 Absatz 1 erwähnten Gemeinwesen und unter mit öffentlichen Aufgaben betraute Personen alle dort genannten Personen verstanden. \*
+<sup>1</sup> In den nachfolgenden Bestimmungen werden unter Staat alle in § 1 Abs. 1 erwähnten Gemeinwesen und unter mit öffentlichen Aufgaben betraute Personen alle dort genannten Personen verstanden. \*
 
 ###### § 3 Vorbehalt anderer Bestimmungen
 
@@ -55,7 +55,7 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 ###### § 6 Schadenersatz und Genugtuung bei Verletzung in den persönlichen Verhältnissen
 
-<sup>1</sup> Wer im Sinne von § 4 Absatz 1 in seinen persönlichen Verhältnissen verletzt wird, hat bei Verschulden der fehlbaren Person dem Staat gegenüber Anspruch auf Schadenersatz und, wo die besondere Schwere der Verletzung und des Verschuldens es rechtfertigt, auf Genugtuung. \*
+<sup>1</sup> Wer im Sinne von § 4 Abs. 1 in seinen persönlichen Verhältnissen verletzt wird, hat bei Verschulden der fehlbaren Person dem Staat gegenüber Anspruch auf Schadenersatz und, wo die besondere Schwere der Verletzung und des Verschuldens es rechtfertigt, auf Genugtuung. \*
 
 ###### § 7 Haftung mehrerer Gemeinwesen
 
@@ -93,15 +93,24 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 ###### § 12 Zuständigkeit und Verfahren
 
-<sup>1</sup> Über Ansprüche Dritter aus diesem Gesetz sowie über Ansprüche des Staates gegen mit öffentlichen Aufgaben betraute Personen oder mit öffentlichen Aufgaben betrauter Personen gegen den Staat entscheidet das Verwaltungsgericht im Verfahren der verwaltungsrechtlichen Klage. \*
+<sup>1</sup> Das Verwaltungsgericht beurteilt \*
 
-<sup>2</sup> Das Bundesgericht beurteilt Ansprüche Dritter gegen den Staat, die mit Verrichtungen des Regierungsrates, des Obergerichtes, des Kriminalgerichtes[^2] oder des Kassationsgerichtes[^3] begründet werden, sowie Ansprüche des Staates gegen Mitglieder des Regierungsrates oder gegen Mitglieder und Angestellte der kantonalen Gerichte. \*
+- 1. \* Ansprüche Dritter aus diesem Gesetz
+- 2. \* Ansprüche des Staates gegen mit öffentlichen Aufgaben betraute Personen
+- 3. \* Ansprüche von mit öffentlichen Aufgaben betrauten Personen gegen den Staat.
 
-<sup>3</sup> Die Gerichte dürfen rechtsmittelfähige rechtskräftige Verfügungen, Entscheide und Urteile nicht auf Rechtsverletzung überprüfen.
+<sup>2</sup> Das Obergericht beurteilt \*
+
+- 1. \* Ansprüche Dritter gegen den Staat, die mit Verrichtungen des Verwaltungsgerichtes begründet werden
+- 2. \* Ansprüche des Staates gegen Mitglieder und Angestellte des Verwaltungsgerichtes.
+
+<sup>3</sup> Für das Verfahren gelten die Bestimmungen über die verwaltungsrechtliche Klage. \*
+
+<sup>4</sup> Die Dispositive rechtskräftiger Verfügungen, Entscheide und Urteile sind für das Verwaltungs- und Obergericht bei der Beurteilung bindend. \*
 
 ###### § 13 Ergänzendes Recht
 
-<sup>1</sup> Soweit dieser Abschnitt keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechtes[^4] anwendbar.
+<sup>1</sup> Soweit dieser Abschnitt keine eigene Regelung trifft, sind die Bestimmungen des Schweizerischen Obligationenrechtes (OR)[^2] anwendbar.
 
 # 3. Die strafrechtliche Verantwortlichkeit
 
@@ -111,7 +120,7 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 ###### § 15 Ausnahmen
 
-<sup>1</sup> Die Strafverfolgung von Mitgliedern des Grossen Rates, des Regierungsrates und der kantonalen Gerichte gemäss § 12 Absatz 2 wegen strafbarer Handlungen, die sich auf ihre amtliche Tätigkeit bezieht, bedarf der Ermächtigung durch den Grossen Rat.
+<sup>1</sup> Die Strafverfolgung von Mitgliedern des Grossen Rates, des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes wegen strafbarer Handlungen, die sich auf ihre amtliche Tätigkeit beziehen, bedarf der Ermächtigung durch den Grossen Rat. \*
 
 <sup>2</sup> Ohne Bewilligung des Grossen Rates darf aus den Ratssitzungen kein Mitglied verhaftet werden.
 
@@ -129,7 +138,11 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 <sup>1</sup> Disziplinarbehörde ist diejenige Behörde, der die Aufsicht über die betroffene Person zusteht. \*
 
-<sup>2</sup> Anstände über die Zuständigkeit entscheidet der Regierungsrat im Bereich der Verwaltung, das Obergericht im Bereich der Rechtspflege.
+<sup>2</sup> Ist strittig, welche Behörde zuständig ist, entscheidet \*
+
+- 1. \* der Regierungsrat für die Verwaltung
+- 2. \* das Obergericht für die Gerichte und Schlichtungsbehörden in der Zivil- und Strafrechtspflege sowie die Kindes- und Erwachsenenschutzbehörden
+- 3. \* das Verwaltungsgericht für die Rekurskommissionen und die Enteignungskommission.
 
 ###### § 18 Disziplinarmassnahmen
 
@@ -165,15 +178,15 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 <sup>1</sup> Disziplinarvergehen verjähren fünf Jahre nach ihrer Begehung. Sieht das Strafrecht eine längere Verjährungsfrist vor, gilt diese.
 
-<sup>2</sup> Für Beginn, Ruhen und Unterbrechung der Verjährung sind die Bestimmungen des Schweizerischen Strafgesetzbuches[^5] sinngemäss anwendbar.
+<sup>2</sup> Für Beginn, Ruhen und Unterbrechung der Verjährung sind die Bestimmungen des Schweizerischen Strafgesetzbuches (StGB)[^3] sinngemäss anwendbar.
 
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### § 22 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Alle Bestimmungen, die mit diesem Gesetz in Widerspruch stehen, werden aufgehoben insbesondere:[^6]
+<sup>1</sup> Alle Bestimmungen, die mit diesem Gesetz in Widerspruch stehen, werden aufgehoben insbesondere:[^4]
 
-###### § 23 ...[^7]
+###### § 23 ...[^5]
 
 ###### § 24 Rückwirkung
 
@@ -181,7 +194,7 @@ vom 14.02.1979 (Stand 01.06.2004)
 
 ###### § 25 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von § 12 Absatz 2 durch die Eidgenössischen Räte[^8] auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^9]
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk und nach Genehmigung von § 12 Abs. 2 durch die Eidgenössischen Räte[^6] auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^7]
 
 keine Angabe
 
@@ -207,19 +220,31 @@ keine Angabe
 | § 11 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 | § 12 Abs. 1 | 18.08.1993 | 01.01.1994 | geändert | 34/1993 |
 | § 12 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
+| § 12 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
+| § 12 Abs. 1, 1. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
+| § 12 Abs. 1, 2. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
+| § 12 Abs. 1, 3. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
 | § 12 Abs. 2 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
+| § 12 Abs. 2 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
+| § 12 Abs. 2, 1. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
+| § 12 Abs. 2, 2. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
+| § 12 Abs. 3 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
+| § 12 Abs. 4 | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
 | § 14 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
+| § 15 Abs. 1 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
 | § 16 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 | § 17 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
+| § 17 Abs. 2 | 24.03.2021 | 01.01.2022 | geändert | 13/2021 |
+| § 17 Abs. 2, 1. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
+| § 17 Abs. 2, 2. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
+| § 17 Abs. 2, 3. | 24.03.2021 | 01.01.2022 | eingefügt | 13/2021 |
 | § 18 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 | § 20 Abs. 1 | 20.12.2000 | 01.06.2004 | geändert | 1/2001 |
 
-[^1]: 951.1; 954.1
-[^2]: Abgeschafft durch G vom 5. November 1991; gewährleistet durch BB am 22. Dezember 1992, in Kraft gesetzt auf den 1. September 1994.
-[^3]: Abgeschafft durch G vom 5. November 1991; gewährleistet durch BB am 22. Dezember 1992, in Kraft gesetzt auf den 1. September 1994.
-[^4]: SR 220
-[^5]: SR 311.0
-[^6]: Aufhebung bisherigen Rechts, ABl. 1979, Seite 577.
-[^7]: Änderung bisherigen Rechts, ABl. 1979, Seiten 577 und 578.
-[^8]: Genehmigt durch BB vom 9. Oktober 1980.
-[^9]: In Kraft gesetzt auf den 1. Januar 1981.
+[^1]: RB 951.1; RB 954.1
+[^2]: SR 220
+[^3]: SR 311.0
+[^4]: Aufhebung bisherigen Rechts, ABl. 1979, Seite 577.
+[^5]: Änderung bisherigen Rechts, ABl. 1979, Seiten 577 und 578.
+[^6]: Genehmigt durch BB vom 9. Oktober 1980.
+[^7]: In Kraft gesetzt auf den 1. Januar 1981.
