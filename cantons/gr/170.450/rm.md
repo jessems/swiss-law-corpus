@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.450"
 title: "Gesetz über die Pensionskasse Graubünden"
 lang: "rm"
-version: "2021-12-31"
-source: "https://www.lexfind.ch/tolv/211245/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211714/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9395"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.450
 
 Lescha davart la cassa da pensiun dal Grischun (LCPG)
-dals 23-04-2013 (versiun dals 31-12-2021)
+dals 23-04-2013 (versiun dals 01-01-2022)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -83,22 +83,22 @@ Princips
 Per la cassa da pensiun vala il princip da la chapitalisaziun cumpletta.
 2
 Las prestaziuns da vegliadetgna vegnan calculadas tenor il primat da contribuziun.
-Las prestaziuns temporaras d'invaliditad e las prestaziuns temporaras per surviventas
-e survivents vegnan fixadas en pertschients dal salari assicurà.
+Las prestaziuns temporaras d'invaliditad e las prestaziuns per surviventas e
+survivents vegnan fixadas en pertschients dal salari assicurà. *
 Art. 6
 Patrunas e patruns associads
 1
 Il chantun Grischun e ses instituts autonoms da dretg public assicureschan
 obligatoricamain lur collavuraturas e collavuraturs tar la cassa da pensiun.
 2
-La banca chantunala grischuna, las vischnancas, las corporaziuns da vischnancas
-ed autras corporaziuns da dretg public valan sco associadas facultativas.
+La Banca chantunala grischuna, las vischnancas, las corporaziuns da vischnancas
+ed autras instituziuns che adempleschan oravant tut incumbensas publicas pon
+vegnir associadas sin basa da contracts. *
 3
-Instituziuns da dretg privat, che adempleschan oravant tut incumbensas publicas,
-po la cumissiun administrativa recepir sco associadas facultativas.
+…*
 4
-La cumissiun administrativa decida tge lavurantas e lavurants che na ston betg
-vegnir assicurads.
+La cumissiun administrativa decida tge lavurantas e lavurants che vegnan
+assicurads. *
 
 2
 
@@ -106,57 +106,61 @@ vegnir assicurads.
 Art. 7
 Salari assicurà
 1
-Assicurà vegn il salari annual minus ina deducziun da coordinaziun da 25
-pertschient da quest salari annual. La deducziun da coordinaziun importa dentant
-almain 125 pertschient da la renta da vegliadetgna minimala simpla annuala da la
-AVS.
+Assicurà vegn il salari annual suttamess a la AVS minus ina deducziun da
+coordinaziun. La deducziun da coordinaziun importa 25 pertschient dal salari annual
+suttamess a la AVS, dentant maximalmain set otgavels da la renta da vegliadetgna
+annuala maximala da la AVS. La deducziun maximala vegn reducida tut tenor il
+grad d'occupaziun. La sava d'entrada correspunda al salari minimal tenor la LPP. *
 2
-Il salari annual correspunda al salari fundamental annual probabel inclusiv il 13.
-salari mensil. Cumponentas dal salari che resultan occasiunalmain, supplements
-socials, supplements variabels u temporars na vegnan betg assicurads.
+Il salari annual ch'è decisiv per determinar il salari assicurà correspunda al salari
+fundamental annual probabel inclusiv il 13. salari mensil. Cumponentas dal salari
+che resultan occasiunalmain, supplements socials, supplements variabels u
+temporars na vegnan betg assicurads. *
 3
-Il salari maximal assicurabel correspunda a 75 pertschient dal salari annual
-maximal tenor la scala chantunala da salarisaziun.
+Il salari maximal assicurabel correspunda al salari annual maximal tenor la scala
+chantunala da salarisaziun minus la deducziun da coordinaziun. Per persunas
+assicuradas che lavuran a temp parzial vegn reducì il maximum dal salari assicurà
+tut tenor il grad d'occupaziun. *
 Art. 8
 Contribuziuns
 1
-Las contribuziuns da spargn èn graduadas tenor la vegliadetgna ed importan en
-pertschients dal salari assicurà: *
-vegliadetgna tenor la LPP1)
+Las contribuziuns da spargn èn graduadas tenor la vegliadetgna ed importan en il
+plan da contribuziuns da standard, en pertschients dal salari assicurà: *
+vegliadetgna
 
 contribuziuns da spargn
 
 20–24
 
-7,0
+14,0 *
 
 25–29
 
-9,0
+15,0 *
 
 30–34
 
-11,0
+17,0 *
 
 35–39
 
-13,0
+19,0 *
 
 40–44
 
-15,0
+22,0 *
 
 45–49
 
-18,0
+25,0 *
 
-50–54
+50 e dapli *
 
-20,0
+27,5 *
 
-55 e pli vegl
+... *
 
-22,0
+…
 
 2
 
@@ -168,15 +172,9 @@ Art. 9
 Prestaziuns
 1
 Las prestaziuns d'assicuranza vegnan fixadas da la cumissiun administrativa.
-Art. 10
-Possess actual
-1
-Cun las bunificaziuns supplementaras, introducidas il 1. da schaner 2001 a
-chaschun da la revisiun totala da l'ordinaziun davart la cassa da pensiun per
-mantegnair il possess actual, vegni cuntinuà.
-1)
+Art. 10 *
 
-CS 831.40
+…
 
 3
 
@@ -261,25 +259,162 @@ Conclus
 23-04-2013
 12-06-2014
 26-08-2021
-
-6
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
 
 Entrada en vigur
 01-01-2014
 01-01-2015
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+
+01-01-2022
+
+26-08-2021
+26-08-2021
+26-08-2021
+
+01-01-2022
+01-01-2022
 31-12-2021
+
+6
 
 Element
 relasch
 Art. 8 al. 1
+Art. 5 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6 al. 4
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 8 al. 1
+Art. 8 al. 1, tabella, "20–
+24" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "25–
+29" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "30–
+34" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "35–
+39" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "40–
+44" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "45–
+49" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "50 e
+dapli"
+Art. 8 al. 1, tabella, "50 e
+dapli" / "contribuziuns
+da spargn"
+Art. 8 al. 1, tabella, "..."
+Art. 10
 Art. 12a
 
 Modificaziun
 emprima versiun
 midada
-integraziun
+midada
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+midada
+
+2021-045
+
+midada
+
+2021-045
+
+midada
+
+2021-045
+
+midada
+
+2021-045
+
+midada
+
+2021-045
+
+nova denominaziun
+
+2021-045
+
+midada
+
+2021-045
+
+aboliziun
+aboliziun
+integraziun
+
+2021-045
+2021-045
 2021-045
 
 170.450
@@ -287,25 +422,162 @@ Publicaziun en la CUL
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 5 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6 al. 4
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
 Art. 8 al. 1
+Art. 8 al. 1
+Art. 8 al. 1, tabella, "20–
+24" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "25–
+29" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "30–
+34" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "35–
+39" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "40–
+44" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "45–
+49" / "contribuziuns da
+spargn"
+Art. 8 al. 1, tabella, "50 e
+dapli"
+Art. 8 al. 1, tabella, "50 e
+dapli" / "contribuziuns
+da spargn"
+Art. 8 al. 1, tabella, "..."
+Art. 10
 Art. 12a
 
 Conclus
 23-04-2013
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
+26-08-2021
 12-06-2014
+26-08-2021
 26-08-2021
 
 Entrada en vigur
 01-01-2014
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 01-01-2015
-31-12-2021
+01-01-2022
+01-01-2022
 
 Modificaziun
 emprima versiun
 midada
-integraziun
+midada
+aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+midada
+
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+midada
+
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+midada
+
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+midada
+
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+midada
+
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+nova denominaziun
+
+2021-045
+
+26-08-2021
+
+01-01-2022
+
+midada
+
+2021-045
+
+26-08-2021
+26-08-2021
+26-08-2021
+
+01-01-2022
+01-01-2022
+31-12-2021
+
+aboliziun
+aboliziun
+integraziun
+
+2021-045
+2021-045
 2021-045
 
 7
