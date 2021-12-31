@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 132.100"
 title: "Ordnung der politischen Rechte in der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2017-11-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.100/versions/4447/show_as_json"
+version: "2022-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.100/versions/5375/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4837"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 132.100
 
 Ordnung der politischen Rechte in der Einwohnergemeinde Riehen
 
-Vom 24. April 1996 (Stand 16. November 2017)
+Vom 24. April 1996 (Stand 1. Januar 2022)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -408,7 +408,7 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 ###### § 51 Zeitpunkt der Wahlen
 
-<sup>1</sup> Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass Einwohnerrat und Gemeinderat ihre Tätigkeit je im Mai beginnen können.
+<sup>1</sup> Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass Einwohnerrat und Gemeinderat ihre Tätigkeit je im Februar beginnen können. \*
 
 <sup>2</sup> Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen oder kantonalen Wahl- oder Abstimmungstag hinausgeschoben werden, sofern die Vakanz deswegen nicht länger als drei Monate andauert.
 
@@ -702,6 +702,7 @@ KB 06.07.1996
 | 29.04.2015 | 08.06.2015 | § 78 Abs. 2 | geändert | KB 09.05.2015 |
 | 27.09.2017 | 16.11.2017 | § 55 Abs. 7 | eingefügt | KB 07.10.2017 |
 | 27.09.2017 | 16.11.2017 | § 64 Abs. 5 | eingefügt | KB 07.10.2017 |
+| 28.04.2021 | 01.01.2022 | § 51 Abs. 1 | geändert | KB 05.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -726,6 +727,7 @@ KB 06.07.1996
 | § 32 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
 | § 37 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
 | § 38 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
+| § 51 Abs. 1 | 28.04.2021 | 01.01.2022 | geändert | KB 05.05.2021 |
 | § 55 Abs. 7 | 27.09.2017 | 16.11.2017 | eingefügt | KB 07.10.2017 |
 | § 64 Abs. 5 | 27.09.2017 | 16.11.2017 | eingefügt | KB 07.10.2017 |
 | § 65 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
