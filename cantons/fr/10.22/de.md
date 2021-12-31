@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.22"
 title: "Verordnung über die Unterstützung von Initiativen zur Förderung der Zweisprachigkeit"
 lang: "de"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.22/versions/5505/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.22/versions/7725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6687"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Unterstützung von Initiativen zur Förderung der Zweisprachigkeit
 
-vom 05.06.2018 (Fassung in Kraft getreten am 01.07.2018)
+vom 05.06.2018 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -60,15 +60,15 @@ beschliesst:
 
 ###### Art. 4 Finanzierung
 
-<sup>1</sup> Der jährliche Betrag der Finanzhilfen wird in den Voranschlag der Staatskanzlei aufgenommen.
+<sup>1</sup> Der jährliche Betrag der Finanzhilfen wird in den Voranschlag des Amts für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (das Amt) aufgenommen.
 
 ###### Art. 5 Verfahren
 
-<sup>1</sup> Die Staatskanzlei sorgt für die Information der Öffentlichkeit über die in dieser Verordnung vorgesehenen Finanzhilfen zur Förderung der Zweisprachigkeit.
+<sup>1</sup> Das Amt sorgt für die Information der Öffentlichkeit über die in dieser Verordnung vorgesehenen Finanzhilfen zur Förderung der Zweisprachigkeit.
 
-<sup>2</sup> Gesuche sind an die Staatskanzlei zu richten. Diese holt die Stellungnahme der von der Tätigkeit, die subventioniert werden soll, direkt betroffenen Verwaltungseinheiten ein.
+<sup>2</sup> Gesuche sind an das Amt zu richten. Dieses holt die Stellungnahme der von der Tätigkeit, die subventioniert werden soll, direkt betroffenen Verwaltungseinheiten ein.
 
-<sup>3</sup> Die Staatskanzlei entscheidet regelmässig über die eingegangen Gesuche. Wenn der für eine Tätigkeit geplante Betrag ihre Finanzkompetenzen übersteigt, ist der Staatsrat für den Entscheid zuständig.
+<sup>3</sup> Die Verteilung der Finanzhilfen wird von der Direktion der Institutionen und der Land- und Forstwirtschaft auf Antrag des Amts festgelegt. Wenn der für eine Tätigkeit geplante Betrag ihre Finanzkompetenzen übersteigt, ist der Staatsrat für den Entscheid zuständig.
 
 <sup>4</sup> Diese Verordnung gibt keinen Anspruch auf einen staatlichen Beitrag und dessen Erneuerung.
 
@@ -89,9 +89,17 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 05.06.2018 | Erlass | Grunderlass | 01.07.2018 | 2018_039 |
+| 31.01.2023 | Art. 4 Abs. 1 | geändert | 01.01.2022 | 2023_008 |
+| 31.01.2023 | Art. 5 Abs. 1 | geändert | 01.01.2022 | 2023_008 |
+| 31.01.2023 | Art. 5 Abs. 2 | geändert | 01.01.2022 | 2023_008 |
+| 31.01.2023 | Art. 5 Abs. 3 | geändert | 01.01.2022 | 2023_008 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.06.2018 | 01.07.2018 | 2018_039 |
+| Art. 4 Abs. 1 | geändert | 31.01.2023 | 01.01.2022 | 2023_008 |
+| Art. 5 Abs. 1 | geändert | 31.01.2023 | 01.01.2022 | 2023_008 |
+| Art. 5 Abs. 2 | geändert | 31.01.2023 | 01.01.2022 | 2023_008 |
+| Art. 5 Abs. 3 | geändert | 31.01.2023 | 01.01.2022 | 2023_008 |

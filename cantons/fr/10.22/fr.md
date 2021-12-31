@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.22"
 title: "Verordnung über die Unterstützung von Initiativen zur Förderung der Zweisprachigkeit"
 lang: "fr"
-version: "2018-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.22/versions/5505/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.22/versions/7725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6687"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur le soutien aux initiatives en faveur du bilinguisme
 
-du 05.06.2018 (version entrée en vigueur le 01.07.2018)
+du 05.06.2018 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -60,15 +60,15 @@ Arrête:
 
 ###### Art. 4 Financement
 
-<sup>1</sup> Le montant annuel des aides financières est prévu au budget de la Chancellerie d'Etat.
+<sup>1</sup> Le montant annuel des aides financières est prévu au budget du Service des affaires institutionnelles, des naturalisations et de l'état civil (ci-après: le Service).
 
 ###### Art. 5 Procédure
 
-<sup>1</sup> La Chancellerie d'Etat pourvoit à l'information du public sur les aides financières en faveur du bilinguisme prévues par la présente ordonnance.
+<sup>1</sup> Le Service pourvoit à l'information du public sur les aides financières en faveur du bilinguisme prévues par la présente ordonnance.
 
-<sup>2</sup> Les demandes sont adressées à la Chancellerie d'Etat. Celle-ci prend le préavis des unités administratives directement concernées par l'activité à subventionner.
+<sup>2</sup> Les demandes sont adressées au Service. Celui-ci prend le préavis des unités administratives directement concernées par l'activité à subventionner.
 
-<sup>3</sup> La Chancellerie d'Etat statue, périodiquement, sur les demandes reçues. Si le montant envisagé pour une activité dépasse ses compétences financières, la décision relève du Conseil d'Etat.
+<sup>3</sup> La répartition des aides est fixée par la Direction des institutions, de l'agriculture et des forêts, sur proposition du Service. Si le montant envisagé pour une activité dépasse ses compétences financières, la décision relève du Conseil d'Etat.
 
 <sup>4</sup> La présente ordonnance ne confère pas de droit à l'obtention d'une subvention.
 
@@ -89,9 +89,17 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 05.06.2018 | Acte | acte de base | 01.07.2018 | 2018_039 |
+| 31.01.2023 | Art. 4 al. 1 | modifié | 01.01.2022 | 2023_008 |
+| 31.01.2023 | Art. 5 al. 1 | modifié | 01.01.2022 | 2023_008 |
+| 31.01.2023 | Art. 5 al. 2 | modifié | 01.01.2022 | 2023_008 |
+| 31.01.2023 | Art. 5 al. 3 | modifié | 01.01.2022 | 2023_008 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.06.2018 | 01.07.2018 | 2018_039 |
+| Art. 4 al. 1 | modifié | 31.01.2023 | 01.01.2022 | 2023_008 |
+| Art. 5 al. 1 | modifié | 31.01.2023 | 01.01.2022 | 2023_008 |
+| Art. 5 al. 2 | modifié | 31.01.2023 | 01.01.2022 | 2023_008 |
+| Art. 5 al. 3 | modifié | 31.01.2023 | 01.01.2022 | 2023_008 |
