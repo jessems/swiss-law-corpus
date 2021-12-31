@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20210101-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 2015[^1]
 
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2021)
+(Stand am 1. Januar 2022)
 
 In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen beziehungsweise des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll zur Änderung des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem ersten Austausch von Informationen über Finanzkonten für sie in Kraft und wirksam sein muss;
 
@@ -596,41 +596,44 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 | Jersey[^40] | 1. Januar 2017 |
 | Kaimaninseln[^41] | 1. Januar 2018* |
 | Kanada[^42] | 1. Januar 2017 |
-| Katar[^43] | 1. Januar 2019 |
-| Kolumbien[^44] | 1. Januar 2018 |
-| Korea[^45] | 1. Januar 2017 |
-| Kuwait[^46] | 1. Januar 2019* |
-| Libanon[^47] | 1. Januar 2020 |
-| Liechtenstein[^48] | 1. Januar 2018 |
-| Macao[^49] | 1. Januar 2020 |
-| Malaysia[^50] | 1. Januar 2018 |
-| Marshallinseln[^51] | 1. Januar 2019* |
-| Mauritius[^52] | 1. Januar 2018 |
-| Mexiko[^53] | 1. Januar 2018 |
-| Monaco[^54] | 1. Januar 2018 |
-| Montserrat[^55] | 1. Januar 2018 |
-| Nauru[^56] | 1. Januar 2019* |
-| Neuseeland[^57] | 1. Januar 2018 |
-| Niederländische Überseegemeinden Bonaire, Saint Eustatius und Saba[^58] | 1. Januar 2019 |
-| Nigeria[^59] | 1. Januar 2021 |
-| Norwegen[^60] | 1. Januar 2017 |
-| Pakistan[^61] | 1. Januar 2020 |
-| Panama[^62] | 1. Januar 2019 |
-| Peru[^63] | 1. Januar 2021 |
-| Russland[^64] | 1. Januar 2018 |
-| Saint Kitts und Nevis[^65] | 1. Januar 2018 |
-| Saint Lucia[^66] | 1. Januar 2018 |
-| Saint Vincent und die Grenadinen[^67] | 1. Januar 2018 |
-| Samoa[^68] | 1. Januar 2020 |
-| San Marino[^69] | 1. Januar 2018 |
-| Saudi-Arabien[^70] | 1. Januar 2018 |
-| Seychellen[^71] | 1. Januar 2018 |
-| Südafrika[^72] | 1. Januar 2018 |
-| Türkei[^73] | 1. Januar 2021 |
-| Turks- und Caicos-Inseln[^74] | 1. Januar 2018* |
-| Uruguay[^75] | 1. Januar 2018 |
-| Vanuatu[^76] | 1. Januar 2020* |
-| Vereinigte Arabische Emirate[^77] | 1. Januar 2019* |
+| Kasachstan[^43] | 1. Januar 2022 |
+| Katar[^44] | 1. Januar 2019 |
+| Kolumbien[^45] | 1. Januar 2018 |
+| Korea[^46] | 1. Januar 2017 |
+| Kuwait[^47] | 1. Januar 2019* |
+| Libanon[^48] | 1. Januar 2020 |
+| Liechtenstein[^49] | 1. Januar 2018 |
+| Macao[^50] | 1. Januar 2020 |
+| Malaysia[^51] | 1. Januar 2018 |
+| Malediven[^52] | 1. Januar 2022 |
+| Marshallinseln[^53] | 1. Januar 2019* |
+| Mauritius[^54] | 1. Januar 2018 |
+| Mexiko[^55] | 1. Januar 2018 |
+| Monaco[^56] | 1. Januar 2018 |
+| Montserrat[^57] | 1. Januar 2018 |
+| Nauru[^58] | 1. Januar 2019* |
+| Neuseeland[^59] | 1. Januar 2018 |
+| Niederländische Überseegemeinden Bonaire, Saint Eustatius und Saba[^60] | 1. Januar 2019 |
+| Nigeria[^61] | 1. Januar 2021 |
+| Norwegen[^62] | 1. Januar 2017 |
+| Oman[^63] | 1. Januar 2022 |
+| Pakistan[^64] | 1. Januar 2020 |
+| Panama[^65] | 1. Januar 2019 |
+| Peru[^66] | 1. Januar 2021 |
+| Russland[^67] | 1. Januar 2018 |
+| Saint Kitts und Nevis[^68] | 1. Januar 2018 |
+| Saint Lucia[^69] | 1. Januar 2018 |
+| Saint Vincent und die Grenadinen[^70] | 1. Januar 2018 |
+| Samoa[^71] | 1. Januar 2020 |
+| San Marino[^72] | 1. Januar 2018 |
+| Saudi-Arabien[^73] | 1. Januar 2018 |
+| Seychellen[^74] | 1. Januar 2018 |
+| Südafrika[^75] | 1. Januar 2018 |
+| Türkei[^76] | 1. Januar 2021 |
+| Turks- und Caicos-Inseln[^77] | 1. Januar 2018* |
+| Uruguay[^78] | 1. Januar 2018 |
+| Vanuatu[^79] | 1. Januar 2020* |
+| Vereinigte Arabische Emirate[^80] | 1. Januar 2019* |
 | * Diese Staaten und Territorien wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 7 (1)(b) der Multilateralen Vereinbarung ständig in nichtreziproker Weise an. Dies bedeutet, dass sie keine Daten über Finanzkonten von der Schweiz erhalten, der Schweiz aber solche Informationen übermitteln werden. |  |
 
 [^1]: AS 2016 4717
@@ -675,38 +678,41 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 [^40]: BB vom 12. Dez. 2016 (AS 2016 5319)
 [^41]: BB vom 5. Dez. 2017 (AS 2017 7693)
 [^42]: BB vom 12. Dez. 2016 (AS 2016 5307)
-[^43]: BB vom 13. Dez. 2018 (AS 2019 95)
-[^44]: BB vom 5. Dez. 2017 (AS 2017 7715)
-[^45]: BB vom 12. Dez. 2016 (AS 2016 5309)
-[^46]: BB vom 13. Dez. 2018 (AS 2019 97)
-[^47]: BB vom 10. Dez 2019 (AS 2020 237)
-[^48]: BB vom 5. Dez. 2017 (AS 2017 7719)
-[^49]: BB vom 10. Dez 2019 (AS 2020 239)
-[^50]: BB vom 5. Dez. 2017 (AS 2017 7721)
-[^51]: BB vom 5. Dez. 2017 (AS 2017 7723)
-[^52]: BB vom 5. Dez. 2017 (AS 2017 7725)
-[^53]: BB vom 5. Dez. 2017 (AS 2017 7727)
-[^54]: BB vom 5. Dez. 2017 (AS 2017 7729)
-[^55]: BB vom 5. Dez. 2017 (AS 2017 7731)
-[^56]: BB vom 13. Dez. 2018 (AS 2019 99)
-[^57]: BB vom 12. Dez. 2017 (AS 2017 7733)
-[^58]: BB vom 13. Dez. 2018 (AS 2019 101)
-[^59]: BB vom 10. Dez. 2019 (AS 2021 766)
-[^60]: BB vom 12. Dez. 2016 (AS 2016 5321)
-[^61]: BB vom 10. Dez 2019 (AS 2020 241)
-[^62]: BB vom 13. Dez. 2018 (AS 2019 103)
-[^63]: BB vom 10. Dez. 2019 (AS 2021 767)
-[^64]: BB vom 5. Dez. 2017 (AS 2017 7735)
-[^65]: BB vom 5. Dez. 2017 (AS 2017 7737)
-[^66]: BB vom 5. Dez. 2017 (AS 2017 7739)
-[^67]: BB vom 5. Dez. 2017 (AS 2017 7741)
-[^68]: BB vom 10. Dez 2019 (AS 2020 243)
-[^69]: BB vom 5. Dez. 2017 (AS 2017 7743)
-[^70]: BB vom 6. Dez. 2017 (AS 2017 7745)
-[^71]: BB vom 5. Dez. 2017 (AS 2017 7747)
-[^72]: BB vom 5. Dez. 2017 (AS 2017 7749)
-[^73]: BB vom 3. März 2020 (AS 2021 768)
-[^74]: BB vom 5. Dez. 2017 (AS 2017 7751)
-[^75]: BB vom 5. Dez. 2017 (AS 2017 7753)
-[^76]: BB vom 10. Dez 2019 (AS 2020 245)
-[^77]: BB vom 5. Dez. 2017 (AS 2017 7755)
+[^43]: BB vom 10. Dez. 2019 (AS 2022 33)
+[^44]: BB vom 13. Dez. 2018 (AS 2019 95)
+[^45]: BB vom 5. Dez. 2017 (AS 2017 7715)
+[^46]: BB vom 12. Dez. 2016 (AS 2016 5309)
+[^47]: BB vom 13. Dez. 2018 (AS 2019 97)
+[^48]: BB vom 10. Dez 2019 (AS 2020 237)
+[^49]: BB vom 5. Dez. 2017 (AS 2017 7719)
+[^50]: BB vom 10. Dez 2019 (AS 2020 239)
+[^51]: BB vom 5. Dez. 2017 (AS 2017 7721)
+[^52]: BB vom 10. Dez. 2019 (AS 2022 34)
+[^53]: BB vom 5. Dez. 2017 (AS 2017 7723)
+[^54]: BB vom 5. Dez. 2017 (AS 2017 7725)
+[^55]: BB vom 5. Dez. 2017 (AS 2017 7727)
+[^56]: BB vom 5. Dez. 2017 (AS 2017 7729)
+[^57]: BB vom 5. Dez. 2017 (AS 2017 7731)
+[^58]: BB vom 13. Dez. 2018 (AS 2019 99)
+[^59]: BB vom 12. Dez. 2017 (AS 2017 7733)
+[^60]: BB vom 13. Dez. 2018 (AS 2019 101)
+[^61]: BB vom 10. Dez. 2019 (AS 2021 766)
+[^62]: BB vom 12. Dez. 2016 (AS 2016 5321)
+[^63]: BB vom 10. Dez. 2019 (AS 2022 35)
+[^64]: BB vom 10. Dez 2019 (AS 2020 241)
+[^65]: BB vom 13. Dez. 2018 (AS 2019 103)
+[^66]: BB vom 10. Dez. 2019 (AS 2021 767)
+[^67]: BB vom 5. Dez. 2017 (AS 2017 7735)
+[^68]: BB vom 5. Dez. 2017 (AS 2017 7737)
+[^69]: BB vom 5. Dez. 2017 (AS 2017 7739)
+[^70]: BB vom 5. Dez. 2017 (AS 2017 7741)
+[^71]: BB vom 10. Dez 2019 (AS 2020 243)
+[^72]: BB vom 5. Dez. 2017 (AS 2017 7743)
+[^73]: BB vom 6. Dez. 2017 (AS 2017 7745)
+[^74]: BB vom 5. Dez. 2017 (AS 2017 7747)
+[^75]: BB vom 5. Dez. 2017 (AS 2017 7749)
+[^76]: BB vom 3. März 2020 (AS 2021 768)
+[^77]: BB vom 5. Dez. 2017 (AS 2017 7751)
+[^78]: BB vom 5. Dez. 2017 (AS 2017 7753)
+[^79]: BB vom 10. Dez 2019 (AS 2020 245)
+[^80]: BB vom 5. Dez. 2017 (AS 2017 7755)
