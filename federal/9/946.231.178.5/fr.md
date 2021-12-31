@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordonnance du 28 mars 2018 instituant des mesures à l'encontre du Venezuela"
 lang: "fr"
-version: "2021-11-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20211124/fr/xml/fedlex-data-admin-ch-eli-cc-2018-191-20211124-fr-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-191-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Venezuela
 
-du 28 mars 2018 (Etat le 24 novembre 2021)
+du 28 mars 2018 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -111,7 +111,7 @@ Il est interdit d’honorer les créances qui se fondent sur un contrat ou une a
 
 <sup>2</sup> Le SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à l’art. 3.
 
-<sup>3</sup> Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+<sup>3</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^4].
 
 <sup>4</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires au gel des ressources économiques, telles que la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé de biens de luxe.
 
@@ -147,7 +147,7 @@ Annexe 1
 
 (art. 2, al. 1, let. a, 3, al. 1, 6, let. a, et 10)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^4]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^5]
 
 Annexe 2
 
@@ -155,7 +155,7 @@ Annexe 2
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles visées à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^5] et à l’annexe 3 OCB[^6].
+- 1 Bombes et grenades autres que celles visées à l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^6] et à l’annexe 3 OCB[^7].
 - 2 Viseurs d’armement de toute sorte, autres que ceux visés à l’annexe 1 OMG et aux annexes 3 et 5 OCB.
 - 3
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
@@ -240,6 +240,7 @@ Les ch. 1 à 3 ne s’appliquent pas:
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
 [^3]: RS 946.202.1
-[^4]: La présente annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
-[^5]: RS 514.511
-[^6]: RS 946.202.1
+[^4]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^5]: La présente annexe n’est pas publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^6]: RS 514.511
+[^7]: RS 946.202.1
