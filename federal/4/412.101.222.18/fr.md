@@ -4,16 +4,16 @@ sr: "412.101.222.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/84"
 title: "Ordonnance du SEFRI du 19 décembre 2014 sur la formation professionnelle initiale d'horlogère/horloger avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-84-20180101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/84/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-84-20220101-fr-xml-3.xml"
 format: "akn"
 ---
 
 412.101.222.18
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’horlogère/horloger <br>avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’horlogère/horloger <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 19 décembre 2014 (Etat le 1<sup>er</sup> janvier 2018)
+du 19 décembre 2014 (État le 1<sup>er</sup> janvier 2022)
 
 | 49005 | Horlogère CFC/Horloger CFC Uhrmacherin EFZ/Uhrmacher EFZ Orologiaia AFC/Orologiaio AFC |
 |---|---|
@@ -22,7 +22,7 @@ Le Secrétariat d’État à la formation, à la recherche et à l’innovation 
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:*[^5]*
+arrête:[^5]
 
 # Section 1 Objet, domaines spécifiques et durée
 
@@ -92,12 +92,12 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 - c.
   Réalisation d’opérations d’achevage et de réglage:
   - 1. effectuer des opérations d’achevage,
-  - 2. effectuer des réglages;
+  - 2.[^6] effectuer des opérations de réglage;
 - d.
-  Application des directives de sécurité au travail, de protection de la santé et de l’environnement:
+  Application des directives de sécurité au travail, de protection de la santé et de protection de l’environnement:[^7]
   - 1. veiller à la protection de la santé,
   - 2. veiller à la sécurité au travail,
-  - 3. veiller au respect de l’environnement;
+  - 3.[^8] veiller à la protection de l’environnement;
 - e. Réalisation d’opérations au sein d’un SAV
   - 1. réaliser du SAV mouvement,
   - 2. réaliser du SAV habillage,
@@ -108,18 +108,18 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 1. réaliser des tests et mesures en laboratoire,
   - 2. appliquer des méthodes industrielles.
 
-<sup>2</sup> Les personnes en formation doivent obligatoirement acquérir les compétences opérationnelles dans les domaines de compétences opérationnelles selon l’al. 1, lettres a–d, e chiffres 1–3, et f chiffre 1.
+<sup>2</sup> Les personnes en formation doivent obligatoirement acquérir les compétences opérationnelles dans les domaines de compétences opérationnelles visées à l’al. 1, let. a à d, e, ch. 1 à 3, et f, ch. 1.[^9]
 
 <sup>3</sup>
 
 Selon le domaine spécifique choisi, les compétences opérationnelles suivantes doivent également être acquises:
 
-- a. domaine spécifique rhabillage: compétence opérationnelle selon l’al. 1, lettre e, chiffre 4;
-- b. domaine spécifique méthodes industrielles: compétence opérationnelle selon l’al. 1, lettre f, chiffre 2.
+- a. domaine spécifique rhabillage: compétence opérationnelle visée à l’al. 1, let. d, ch. 4;
+- b. domaine spécifique méthodes industrielles: compétence opérationnelle visée à l’al. 1, let. f, ch. 2.[^10]
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 5[^6]
+###### Art. 5[^11]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -129,32 +129,32 @@ Selon le domaine spécifique choisi, les compétences opérationnelles suivantes
 
 <sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4, al. 4, OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés dans l’annexe du plan de formation.
 
-# Section 4 Etendue de la formation dans les différents lieux de formation et langue d’enseignement
+# Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
 ###### Art. 6 Formation à la pratique professionnelle dans l’entreprise et dans d’autres lieux de formation comparables
 
 La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 à 4 jours par semaine.
 
-###### Art. 7 Ecole professionnelle
+###### Art. 7 École professionnelle
 
 <sup>1</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2080 périodes d’enseignement. Celles-ci sont réparties selon le tableau suivant:
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
 | a. Connaissances professionnelles |  |  |  |  |  |
-| – Réalisation d’outils et d’outillage horloger, Application des directives de sécurité au travail, de protection de la santé et de l’environnement | 100 | 100 | 80 | – | 280<br>(20) |
-| – Assemblage de composants | 220 | 150 |  | 45 | 415 |
-| – Réalisation d’opérations d’achevage et de réglage | – | 60 | 30 | – | 90 |
-| – Réalisation d’opérations au sein d’un SAV | 40 | – | 140 | 165 | 345 |
-| – Réalisation d’analyses | – | 50 | 110 | 150 | 310 |
+| – Réalisation d’outils et d’outillage horloger<br>*(dont: Application des directives de sécurité au travail, de protection de la santé et de protection de l’environnement)* | 100 | 100 | 80 | – | 280<br><br>*(20)* |
+| – Assemblage de composants | 200 | 160 | 40 | 40 | 440 |
+| – Réalisation d’opérations d’achevage et de réglage | – | 40 | 40 | – | 80 |
+| – Réalisation d’opérations au sein d’un SAV | 60 | 60 | 120 | 160 | 400 |
+| – Réalisation d’analyses | – |  | 80 | 160 | 240 |
 | Total | 360 | 360 | 360 | 360 | 1440 |
 | b. Culture générale | 120 | 120 | 120 | 120 | 480 |
-| c. Sport | [tab]40 | [tab]40 | [tab]40 | [tab]40 | [tab]160 |
-| Total des périodes d’enseignement | 520 | 520 | 520 | 520 | 2080 |
+| c. Sport | 40 | 40 | 40 | 40 | 160 |
+| Total des périodes d’enseignement | 520 | 520 | 520 | 520 | **2080**.[^12] |
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -194,17 +194,18 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^8]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^14]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10 Exigences minimales posées aux formateurs
+###### Art. 10 Exigences posées aux formateurs[^15]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 - a. les horlogers CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - b. les horlogers qualifiés dans le domaine professionnel du rhabillage et les horlogers qualifiés dans le domaine professionnel de l’industrie justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
-- c. les personnes titulaires d’un CFC dans une profession apparentée et justifiant des connaissances professionnelles requises propres aux horlogers CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
+- c.[^17] les titulaires d’un titre jugé équivalent à un CFC d’horloger justifiant des connaissances professionnelles requises propres aux horlogers CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- d.[^18] les titulaires d’un titre correspondant de la formation professionnelle supérieure.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
@@ -228,11 +229,11 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 13 Rapport de formation
 
-<sup>1</sup> A la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. A cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
+<sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
 <sup>2</sup> Le formateur et la personne en formation conviennent si nécessaire de mesures permettant d’atteindre les objectifs de la formation et fixent des délais en conséquence. Ils consignent les décisions et les mesures prises par écrit.
 
-<sup>3</sup> A l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
+<sup>3</sup> À l’issue du délai fixé, le formateur vérifie l’efficacité des mesures prises et fait mention de ses conclusions dans le prochain rapport de formation.
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
@@ -264,32 +265,28 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 
 Les procédures de qualification visent à démontrer que les compétences opérationnelles décrites à l’art. 4 ont été acquises.
 
-###### Art. 18 Etendue et organisation de la procédure de qualification avec examen final
+###### Art. 18 Étendue et organisation de la procédure de qualification avec examen final
 
 <sup>1</sup>
 
 La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides. Ce domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+- a.[^19]
+  travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures; les règles suivantes s’appliquent:
+  - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale;
+  - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation;
+  - 3. le dossier de formation et les documents relatifs au cours interentreprises peuvent être utilisés comme aides;
+  - 4. le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Pondération |
+| Point d’appréciation | Domaine de compétences opérationnelles | Pondération |
 |---|---|---|
 | 1. | Assemblage de composants | 20 % |
 | 2. | Réalisation d’opérations d’achevage et de réglage | 20 % |
 | 3. | Réalisation d’opérations au sein d’un SAV | 40 % |
-| 4. | Compétences propres au domaine spécifique (selon art. 4, al. 3, lettre a ou b) | 20 % |
+| 4. | Compétences propres au domaine spécifique (conformément à l’art. 4, al. 3, let. a ou b) | 20 % |
 
-- b. connaissances professionnelles d’une durée de 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. Il porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes selon les formes d’examen ci-dessous:
-
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Durée et forme d’examen | Pondération |  |
-|---|---|---|---|---|
-|  |  | durée | forme |  |
-| 1. | Réalisation d’outils et d’outillage horlogers | 240 min | écrit | 40 % |
-| 2. | Assemblage de composants, Réalisation d’opérations d’achevage et de réglage | 180 min | écrit | 40 % |
-| 3. | Réalisation d’opérations au sein d’un SAV | 30 min | oral | 10 % |
-| 4. | Réalisation d’analyses, Application des directives de sécurité au travail, de protection de la santé et de l’environnement | 30 min | écrit | 10 % |
-
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b.[^20] connaissances professionnelles d’une durée de 4 heures; ce domaine de qualification est évalué par écrit vers la fin de la formation professionnelle initiale et porte sur l’ensemble des domaines de compétences opérationnelles;
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^21].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -407,8 +404,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’horloger dans le domaine professionnel du rhabillage et d’horloger dans le domaine professionnel de l’industrie[^10];
-- b. le programme d’enseignement professionnel du 23 février 2001 pour les horlogers dans le domaine professionnel du rhabillage et les horlogers dans le domaine professionnel de l’industrie[^11].
+- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage d’horloger dans le domaine professionnel du rhabillage et d’horloger dans le domaine professionnel de l’industrie[^22];
+- b. le programme d’enseignement professionnel du 23 février 2001 pour les horlogers dans le domaine professionnel du rhabillage et les horlogers dans le domaine professionnel de l’industrie[^23].
 
 <sup>2</sup> L’approbation du règlement du 6 avril 2001 concernant les cours d’introduction pour les horlogers dans le domaine professionnel du rhabillage et les horlogers dans le domaine professionnel de l’industrie est révoquée.
 
@@ -419,6 +416,12 @@ Sont abrogés:
 <sup>2</sup> Les personnes qui ont achevé avec succès leur formation d’horloger praticien sont admises à suivre l’année d’approfondissement d’horloger dans le domaine professionnel du rhabillage ou d’horloger dans le domaine professionnel de l’industrie jusqu’au 1<sup>er</sup> janvier 2018.
 
 <sup>3</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2020 la procédure de qualification avec examen final d’horloger dans le domaine professionnel du rhabillage ou d’horloger dans le domaine professionnel de l’industrie verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 26a[^24] Dispositions transitoires relatives à la modification du 22 décembre 2020
+
+<sup>1</sup> Les personnes qui ont commencé leur formation d’horloger CFC avant l’entrée en vigueur de la modification du 22 décembre 2020 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2027.
+
+<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final d’horloger CFC jusqu’au 31 décembre 2027 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -431,9 +434,22 @@ Sont abrogés:
 [^3]: RS 412.101
 [^4]: RS 822.115
 [^5]: Nouvelle teneur selon le ch. I 162 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. II 162 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^7]: RS 412.101.241
-[^8]: Nouvelle teneur selon le ch. III 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^9]: RS 412.101.241
-[^10]: FF 2001 1428
-[^11]: FF 2001 1428
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^11]: Nouvelle teneur selon le ch. II 162 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^13]: RS 412.101.241
+[^14]: Nouvelle teneur selon le ch. III 33 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^18]: Introduite par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
+[^21]: RS 412.101.241
+[^22]: FF 2001 1428
+[^23]: FF 2001 1428
+[^24]: Introduit par le ch. I de l’O du SEFRI du 22 déc. 2020, en vigueur depuis le 1er janv. 2022 (RO 2021 36).
