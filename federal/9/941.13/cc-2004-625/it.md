@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/625"
 title: "Legge federale del 19 marzo 2004 sull'aiuto monetario internazionale (Legge sull'aiuto monetario, LAMO)"
 short: "LAMO"
 lang: "it"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/625/20171101/it/xml/fedlex-data-admin-ch-eli-cc-2004-625-20171101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/625/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-625-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale*<br>*sull’aiuto monetario internazionale
 
 (Legge sull’aiuto monetario, LAMO)
 
-del 19 marzo 2004 (Stato 1° novembre 2017)
+del 19 marzo 2004 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -77,13 +77,13 @@ Il Consiglio federale coordina, in stretto accordo con la BNS, la preparazione e
 
 ###### Art. 8 Finanziamento
 
-<sup>1</sup> L’Assemblea federale stanzia mediante decreto federale semplice il credito quadro per gli aiuti ai sensi degli articoli 2 e 4. I mutui rimborsati e le garanzie scadute senza perdite possono essere nuovamente computati.
+<sup>1</sup> L’Assemblea federale stanzia mediante decreto federale semplice il credito d’impegno[^6] per gli aiuti ai sensi degli articoli 2 e 4. I mutui rimborsati e le garanzie scadute senza perdite possono essere nuovamente computati.
 
-<sup>2</sup> Per le partecipazioni ai sensi dell’articolo 3 dev’essere richiesto un credito d’impegno conformemente all’articolo 21 della legge del 7 ottobre 2005[^6] sulle finanze della Confederazione.[^7]
+<sup>2</sup> Per le partecipazioni ai sensi dell’articolo 3 dev’essere richiesto un credito d’impegno conformemente all’articolo 21 della legge del 7 ottobre 2005[^7] sulle finanze della Confederazione.[^8]
 
 ###### Art. 9 Diritto previgente: abrogazione
 
-Il decreto federale del 20 marzo 1975[^8] concernente la collaborazione della Svizzera a provvedimenti monetari internazionali è abrogato.
+Il decreto federale del 20 marzo 1975[^9] concernente la collaborazione della Svizzera a provvedimenti monetari internazionali è abrogato.
 
 ###### Art. 10 Referendum ed entrata in vigore
 
@@ -91,14 +91,15 @@ Il decreto federale del 20 marzo 1975[^8] concernente la collaborazione della Sv
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 2004[^9]
+Data dell’entrata in vigore: 1° ottobre 2004[^10]
 
 [^1]: RS 101
 [^2]: FF 2003 4144
 [^3]: Abrogato dal n. I della LF del 16 giu. 2017, con effetto dal 1° nov. 2017 (RU 2017 5567; FF 2016 7219).
 [^4]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° nov. 2017 (RU 2017 5567; FF 2016 7219).
 [^5]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° nov. 2017 (RU 2017 5567; FF 2016 7219).
-[^6]: RS 611.0
-[^7]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° nov. 2017 (RU 2017 5567; FF 2016 7219).
-[^8]: [RU 1975 1293, 1980 325, 1985 1036, 1995 3658, 1999 2889]
-[^9]: DCF del 9 set. 2004.
+[^6]: Nuova espr. giusta l’all. n. 10 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^7]: RS 611.0
+[^8]: Nuovo testo giusta il n. I della LF del 16 giu. 2017, in vigore dal 1° nov. 2017 (RU 2017 5567; FF 2016 7219).
+[^9]: [RU 1975 1293, 1980 325, 1985 1036, 1995 3658, 1999 2889]
+[^10]: DCF del 9 set. 2004.
