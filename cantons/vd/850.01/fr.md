@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206289/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 27.04.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 16.02.2022
 
 LOI
 850.01
@@ -449,7 +449,7 @@ l'application des lois énumérées à l'article 2.
 
 Art. 15
 
-Types de dépenses 4, 6, 7
+Types de dépenses 4, 6, 7, 13
 
 1 Font partie de la répartition financière entre l'Etat et les communes les types de dépenses suivants :
 
@@ -483,12 +483,11 @@ d'Etat ;
 
 g.
 
-les subventions aux associations régionales et aux autres organes appliquant la LASV [A] ;
+...
 
 h.
 
-les frais de formation du personnel appliquant l'action sociale cantonale, en vertu de l'article 18 de la
-LASV ;
+...
 
 i.
 
@@ -500,9 +499,7 @@ j.
 
 k.
 
-les traitements et charges sociales du personnel des services de l'Etat qui effectuent des tâches
-similaires à celles assumées par les institutions, lieux et associations cités aux lettres d et g du
-présent article ;
+...
 
 l.
 
@@ -510,20 +507,18 @@ la participation financière cantonale prévue par la LACI [N] .
 
 2 Un règlement précise la nature des dépenses afférentes aux différentes lois énumérées à l'article 2.
 
-4
-6
-7
-
-Modifié par la loi du 21.02.2006 entrée en vigueur le 01.09.2006
-Modifié par la loi du 02.06.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
-
-7
-
-[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [N] Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 
 d’insolvabilité (RS 837.0)
+Modifié par la loi du 21.02.2006 entrée en vigueur le 01.09.2006
+Modifié par la loi du 02.06.2009 entrée en vigueur le 01.01.2010
+7
+Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+13 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+4
+6
+
+7
 
 Art. 16
 
@@ -583,6 +578,16 @@ Rééquilibrage financier en faveur des communes 13
 
 communes.
 
+2 Sont inclus dans ce rééquilibrage financier :
+
+a.
+
+la reprise par l'Etat
+1.
+
+de la totalité des charges des régions d'action sociale nécessaires à la délivrance des
+prestations sociales cantonales (centres sociaux régionaux) ;
+
 Modifié par la loi du 02.06.2009 entrée en vigueur le 01.01.2010
 Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
 13 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
@@ -591,6 +596,22 @@ Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
 7
 
 8
+
+b.
+
+2.
+
+des diverses dépenses visées à l'article 15, alinéa 1, lettres g et h, dans sa teneur en vigueur
+jusqu'au 31 décembre 2020 ;
+
+3.
+
+en dérogation à l'article 15, alinéa 1, lettre e, de la totalité de la subvention à l'association
+Appartenances.
+
+le financement complet par l'Etat des charges de fonctionnement des agences d'assurances
+sociales, dans la mesure où ces charges se rapportent à l'exécution des missions sociales
+cantonales (hors activités spécifiquement communales) ;
 
 3 Compte tenu de ces diverses mesures, la participation des communes à la cohésion sociale au sens
 
@@ -663,6 +684,17 @@ millions.
 à l'engagement pris dans le Protocole d'accord entre l'Etat de Vaud et l'Union des communes vaudoises
 du 25 août 2020, à accélérer la progression du rééquilibrage financier, de manière à atteindre le
 montant-cible prévu à l'article 17b dès 2026.
+
+Modifié par la loi du 28.06.2005 entrée en vigueur le 01.01.2006
+Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
+1
+Modifié par la loi du 24.05.2005 entrée en vigueur le 01.01.2006
+13 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+2
+7
+
+9
+
 4 Dans tous les cas, si les comptes de l'Etat présentent un déficit qui contraint celui-ci à prendre des
 
 mesures d'assainissement au sens de l'article 165 de la Constitution cantonale, le Conseil d'Etat pourra
@@ -677,12 +709,4 @@ Entrée en vigueur
 l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-Modifié par la loi du 28.06.2005 entrée en vigueur le 01.01.2006
-Modifié par la loi du 15.06.2010 entrée en vigueur le 01.01.2011
-1
-Modifié par la loi du 24.05.2005 entrée en vigueur le 01.01.2006
-13 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-2
-7
-
-9
+10
