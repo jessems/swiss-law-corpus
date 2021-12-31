@@ -4,18 +4,18 @@ sr: "741.438"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/576"
 title: "Ordonnance du DETEC du 27 septembre 2019 concernant les feux bleus et les avertisseurs à deux sons alternés"
 lang: "fr"
-version: "2019-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/576/20191101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-576-20191101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/576/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-576-20220101-fr-xml-5.xml"
 format: "akn"
 ---
 
 741.438
 
-Ordonnance du DETEC<br>concernant les feux bleus et les avertisseurs<br>à deux sons alternés
+Ordonnance du DETEC <br>concernant les feux bleus et les avertisseurs à deux sons alternés
 
-du 27 septembre 2019 (Etat le 1<sup>er</sup> novembre 2019)
+du 27 septembre 2019 (État le 1<sup>er</sup> janvier 2022)
 
-Le Département fédéral de l’environnement, des transports, de l’énergie <br>et de la communication (DETEC),
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
 
 vu l’art. 220, al. 1, de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers (OETV)[^1],
 
@@ -85,7 +85,7 @@ Sont réputés véhicules de la police et de la douane:
 - d. les véhicules de la douane qui sont utilisés pour des tâches de police;
 - e. les véhicules d’intervention de la police des transports au sens de la loi fédérale du 18 juin 2010 sur les organes de sécurité des entreprises de transports publics[^6].
 
-<sup>2</sup> L’Administration fédérale des douanes désigne les véhicules visés à l’al. 1, let. d.
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières[^7] désigne les véhicules visés à l’al. 1, let. d.
 
 ###### Art. 6 Véhicules assimilés à ceux du service du feu et du service d’ambulances
 
@@ -152,3 +152,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2019.
 [^4]: Ces directives peuvent être obtenues gratuitement auprès de l’interassociation de sauvetage, Maison des cantons, Speichergasse 6, 3001 Berne.
 [^5]: SN EN 13976, 2011, Systèmes de sauvetage – Transport d’incubateurs – Parties 1 et 2. Cette norme peut être consultée gratuitement et obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^6]: RS 745.2
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
