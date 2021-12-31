@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (Loi sur l'harmonisation de registres, LHR)"
 short: "LHR"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-619-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-619-20220101-fr-xml-8.xml"
 format: "akn"
 ---
 
 431.02
 
-Loi fédérale <br>sur l’harmonisation des registres des habitants<br>et d’autres registres officiels de personnes**<sup>[^1]∗</sup>**
+Loi fédérale <br>sur l’harmonisation des registres des habitants<br>et d’autres registres officiels de personnes[^1]*
 
 (Loi sur l’harmonisation de registres, LHR)
 
-du 23 juin 2006 (Etat le 1<sup>er</sup> janvier 2021)
+du 23 juin 2006 (État le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 38, al. 1, 39, al. 1, 40, al. 2, 65, al. 2, 121, al. 1 et 122, al. 1,<br>de la Constitution[^2],<br>vu le message du Conseil fédéral du 23 novembre 2005[^3],
+vu les art. 38, al. 1, 39, al. 1, 40, al. 2, 65, al. 2, 121, al. 1 et 122, al. 1, <br>de la Constitution[^2], <br>vu le message du Conseil fédéral du 23 novembre 2005[^3],
 
 arrête:
 
@@ -98,7 +98,7 @@ Les registres doivent contenir des données actuelles, exactes et complètes par
 
 Les registres des habitants contiennent au minimum, pour chaque personne établie ou en séjour, les données relatives aux identificateurs et aux caractères suivants:
 
-- a. numéro d’assuré au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^12];
+- a. numéro AVS[^12] au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^13];
 - b. numéro attribué par l’office à la commune et nom officiel de la commune;
 - c. identificateur de bâtiment selon le Registre fédéral des bâtiments et des logements (RegBL) de l’office;
 - d. identificateur de logement selon le RegBL, ménage dont la personne est membre et catégorie de ménage;
@@ -142,7 +142,7 @@ Les cantons désignent un service chargé de coordonner et d’appliquer les mes
 
 <sup>1</sup> Les cantons édictent les dispositions nécessaires afin que, lors du départ ou de l’arrivée d’habitants, les données énumérées à l’art. 6 soient échangées entre les services du contrôle des habitants.
 
-<sup>2</sup> L’échange se fait sous forme cryptée par voie électronique. Le cryptage est effectué conformément à la loi du 19 décembre 2003 sur la signature électronique[^13]. Le Conseil fédéral détermine les modalités de l’échange des données et les interfaces.
+<sup>2</sup> L’échange se fait sous forme cryptée par voie électronique. Le cryptage est effectué conformément à la loi du 19 décembre 2003 sur la signature électronique[^14]. Le Conseil fédéral détermine les modalités de l’échange des données et les interfaces.
 
 <sup>3</sup> Pour l’échange des données, la Confédération met une plateforme informatique et de communication à la disposition des services et des autorités concernés.
 
@@ -169,7 +169,7 @@ Les cantons édictent les dispositions nécessaires afin que les personnes suiva
 
 ###### Art. 13
 
-<sup>1</sup> Les services qui tiennent les registres visés à l’art. 2, al 1, let. a à d, gèrent le numéro d’assuré au sens de l’art. 50*c* de la LAVS[^14].
+<sup>1</sup> Les services qui tiennent les registres visés à l’art. 2, al 1, let. a à d, gèrent le numéro AVS au sens de l’art. 50*c* de la LAVS[^15].
 
 <sup>2</sup> Les autres caractères sont gérés selon les dispositions fédérales déterminantes et les exigences du catalogue visé à l’art. 4, al. 4, pour autant que ces caractères figurent dans ce catalogue.
 
@@ -183,7 +183,7 @@ Les cantons édictent les dispositions nécessaires afin que les personnes suiva
 
 <sup>2</sup> Sur requête, les cantons et les communes mettent gratuitement à la disposition de l’office les données visées à l’art. 7, afin d’alléger la charge des personnes interrogées lors d’enquêtes, à condition que la législation cantonale n’en interdise pas expressément l’utilisation à des fins statistiques. Le Conseil fédéral détermine les données nécessaires.
 
-<sup>3</sup> Les données sont fournies sur support électronique ou par voie électronique. Dans ce dernier cas, les données sont cryptées conformément à la loi du 19 décembre 2003 sur la signature électronique[^15].
+<sup>3</sup> Les données sont fournies sur support électronique ou par voie électronique. Dans ce dernier cas, les données sont cryptées conformément à la loi du 19 décembre 2003 sur la signature électronique[^16].
 
 <sup>4</sup> L’office règle, en collaboration avec les cantons, les conditions techniques de la fourniture des données ainsi que la mise en place des interfaces.
 
@@ -195,7 +195,7 @@ Les cantons édictent les dispositions nécessaires afin que les personnes suiva
 
 <sup>2</sup> Le Conseil fédéral détermine les données nécessaires.
 
-###### Art. 16 Utilisation des données par l’office à des fins statistiques,<br>de recherche et de planification
+###### Art. 16 Utilisation des données par l’office à des fins statistiques, <br>de recherche et de planification
 
 <sup>1</sup> L’office peut utiliser les données pour effectuer des relevés ou des exploitations statistiques.
 
@@ -205,19 +205,19 @@ Les cantons édictent les dispositions nécessaires afin que les personnes suiva
 
 <sup>4</sup> Il peut, pour remplir ses tâches en matière de statistiques, apparier les données dépourvues de désignation de personne avec celles du RegBL et du Registre des entreprises et des établissements (REE) et les conserver durablement.
 
-###### Art. 17 Communication des données par l’office à des fins statistiques,<br>de recherche et de planification
+###### Art. 17 Communication des données par l’office à des fins statistiques, <br>de recherche et de planification
 
-<sup>1</sup> Afin de permettre aux services statistiques et aux centres de recherche de la Confédération ainsi qu’aux services cantonaux et communaux de statistique de réaliser des exploitations statistiques, l’office communique gratuitement les données dépourvues de désignation de personne et de numéro d’assuré ou les rend accessibles en ligue.
+<sup>1</sup> Afin de permettre aux services statistiques et aux centres de recherche de la Confédération ainsi qu’aux services cantonaux et communaux de statistique de réaliser des exploitations statistiques, l’office communique gratuitement les données dépourvues de désignation de personne et de numéro AVS ou les rend accessibles en ligne.
 
 <sup>2</sup> L’office met gratuitement à la disposition des services cantonaux et communaux de statistique les données mentionnées à l’art. 6, let. a à h, j, k, et m, relatives à leur propre territoire, pour leur permettre de réaliser des relevés statistiques.
 
-<sup>3</sup> Il peut communiquer les données dépourvues de désignation de personne et de numéro d’assuré à d’autres services fédéraux, cantonaux et communaux ainsi qu’à des particuliers à des fins statistiques, de recherche et de planification.
+<sup>3</sup> Il peut communiquer les données dépourvues de désignation de personne et de numéro AVS à d’autres services fédéraux, cantonaux et communaux ainsi qu’à des particuliers à des fins statistiques, de recherche et de planification.
 
 <sup>4</sup> Au terme de leurs travaux, les utilisateurs des données visés à l’al. 3 sont tenus de restituer à l’office les données mises à leur disposition ou de lui en confirmer la destruction par écrit. Ils ne sont autorisés à communiquer ces données à des tiers que sur autorisation écrite de l’office.
 
 <sup>5</sup> L’office ne communique les données que si la protection des données est garantie et que les accords contractuels nécessaires ont été conclus.
 
-###### Art. 18 Publication des données à des fins statistiques, de recherche et<br>de planification
+###### Art. 18 Publication des données à des fins statistiques, de recherche et <br>de planification
 
 Les résultats de l’exploitation des données ne peuvent être publiés que sous une forme rendant impossible toute déduction sur une personne en particulier.
 
@@ -249,7 +249,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: <br>art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1<sup>er</sup> novembre 2006[^16]<br>art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1<sup>er</sup> janvier 2008[^17]
+Date de l’entrée en vigueur: <br>art. 1 à 5, 6, let. b à u, 7 à 12, 13, al. 2 et 3, art. 14 à 23 et annexe ch. 4: 1<sup>er</sup> novembre 2006[^17]<br>art. 6, let. a, 13, al. 1 et annexe ch. 1 à 3: 1<sup>er</sup> janvier 2008[^18]
 
 Annexe
 
@@ -259,9 +259,9 @@ Annexe
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^18]
+...[^19]
 
-[^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
 [^3]: FF 2006 439
 [^4]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
@@ -272,10 +272,11 @@ Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 [^9]: RS 831.10
 [^10]: Introduite par l’annexe ch. 1 de la LF du 17 juin 2011 (Amélioration de la mise en oeuvre) (RO 2011 4745; FF 2011 519). Nouvelle teneur selon le ch. II 1 de la LF du 22 mars 2019 (Réforme des PC), en vigueur depuis le 1er janv. 2021 (RO 2020 585; FF 2016 7249).
 [^11]: RS 210
-[^12]: RS 831.10
-[^13]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
-[^14]: RS 831.10
-[^15]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
-[^16]: ACF du 18 oct. 2006
-[^17]: O du 21 nov. 2007 (RO 2007 6717)
-[^18]: Les mod. peuvent être consultées au RO 2006 4165.
+[^12]: Nouvelle expression selon l’annexe ch. 11 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^13]: RS 831.10
+[^14]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
+[^15]: RS 831.10
+[^16]: [RO 2004 5085, 2008 3437 ch. II 55. RO 2016 4651 annexe ch. I]. Voir actuellement la LF du 18 mars 2016 (RS 943.03).
+[^17]: ACF du 18 oct. 2006
+[^18]: O du 21 nov. 2007 (RO 2007 6717)
+[^19]: Les mod. peuvent être consultées au RO 2006 4165.

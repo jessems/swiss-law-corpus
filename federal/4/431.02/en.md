@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/619"
 title: "Federal Act of 23 June 2006 on the Harmonisation of the Register of Residents and of other Official Registers of Persons (Register Harmonisation Act, RHA)"
 short: "RHA"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2006-619-20210101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/619/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2006-619-20220101-en-xml-8.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Harmonisation of the Register of Residents<br>and of other
 
 (Register Harmonisation Act, RHA)
 
-of 23 June 2006 (Status as of 1 January 2021)
+of 23 June 2006 (Status as of 1 January 2022)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -100,10 +100,10 @@ The registers must be up-to-date, accurate and complete in relation to the group
 
 As a minimum, the registers of residents contain the data on the following identifiers and attributes of each permanently settled or resident person:
 
-- a. social insurance number under Article 50*c* of the Federal Act of 20 December 1946[^10] on the Old Age and Survivors’ Insurance (OASIA);
-- b. commune number allocated by the Federal Office and the official commune name;
-- c. building identifier according to the Federal Register of Buildings and Dwellings (RBD) of the Federal Office;
-- d. administrative dwelling identifier according to the RBD, household affiliation and form of household;
+- a. the OASI number[^10] under Article 50*c* OASIA[^11];
+- b. the commune number allocated by the Federal Office and the official commune name;
+- c. the building identifier according to the Federal Register of Buildings and Dwellings (RBD) of the Federal Office;
+- d. the administrative dwelling identifier according to the RBD, household affiliation and form of household;
 - e. the official name and the other names of a person documented in the civil status registers;
 - f. all forenames in the correct order;
 - g. home address and postal address including postcode and locality;
@@ -144,7 +144,7 @@ The cantons shall designate an official agency that is responsible for the coord
 
 <sup>1</sup> The cantons shall issue the regulations required in order that the data defined in Article 6 is exchanged between the registers of residents in the event of the arrival or departure of residents.
 
-<sup>2</sup> The exchange is carried out electronically and in encrypted form. The encryption is governed by the Federal Act of 19 December 2003[^11] on the Electronic Signature. The Federal Council stipulates the modalities for the exchange of data and the interfaces.
+<sup>2</sup> The exchange is carried out electronically and in encrypted form. The encryption is governed by the Federal Act of 19 December 2003[^12] on the Electronic Signature. The Federal Council stipulates the modalities for the exchange of data and the interfaces.
 
 <sup>3</sup> The Confederation provides the responsible public offices and authorities with an information technology and communication platform for the exchange.
 
@@ -171,7 +171,7 @@ The cantons shall issue the regulations required in order that the following per
 
 ###### Art. 13
 
-<sup>1</sup> The agencies responsible for maintaining the registers in terms of Article 2 paragraph 1 letters a–d maintain a record of the social insurance number within the meaning of Article 50*c* OASIA[^12].
+<sup>1</sup> The agencies responsible for maintaining the registers in terms of Article 2 paragraph 1 letters a–d maintain a record of the social insurance number within the meaning of Article 50*c* OASIA[^13].
 
 <sup>2</sup> The recording of other attributes is governed by the relevant federal provisions and the requirements of the catalogue in terms of Article 4 paragraph 4, provided the attribute is listed in the catalogue.
 
@@ -185,7 +185,7 @@ The cantons shall issue the regulations required in order that the following per
 
 <sup>2</sup> On request, the cantons and communes shall provide the Federal Office free of charge with the data under Article 7 in order to relieve the burden on survey interviewees, provided cantonal law does not expressly exclude its use for statistical purposes. The Federal Council determines the data required.
 
-<sup>3</sup> The data is supplied by means of electronic data carriers or in electronic form. In the latter case, the data must be encrypted in accordance with the Federal Act of 19 December 2003[^13] on the Electronic Signature.
+<sup>3</sup> The data is supplied by means of electronic data carriers or in electronic form. In the latter case, the data must be encrypted in accordance with the Federal Act of 19 December 2003[^14] on the Electronic Signature.
 
 <sup>4</sup> The Federal Office, in cooperation with the cantons, regulates the general technical conditions for the supply of data as well as the design of the interfaces.
 
@@ -205,7 +205,7 @@ The cantons shall issue the regulations required in order that the following per
 
 <sup>3</sup> It may use data listed in Article 6 letters a–h, j, k and m as a directory of addresses for the conduct of statistical surveys.
 
-<sup>4</sup> In order to fulfil its statistical tasks, it may permanently match and preserve the data with those of the RBD and of the Business and Enterprise Register (BER), subject to the removal of the names of persons
+<sup>4</sup> In order to fulfil its statistical tasks, it may permanently match and preserve the data with those of the RBD and of the Business and Enterprise Register (BER), subject to the removal of the names of persons.
 
 ###### Art. 17 Divulging of data by the Federal Office for statistical, research and planning purposes
 
@@ -251,7 +251,7 @@ The amendment of current legislation is regulated in the Annex.
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement Date:<br>Art. 1–5, 6 let. b–u, 7–12, 13 para. 2 and 3, Art. 14–23 as well as No 4 of the Annex: <br>1 Nov. 2006[^14] <br>Art. 6 let. a, 13 para. 1 and No 1–3 of the Annex: 1 January 2008[^15]
+Commencement Date:<br>Art. 1–5, 6 let. b–u, 7–12, 13 para. 2 and 3, Art. 14–23 as well as No 4 of the Annex: <br>1 Nov. 2006[^15] <br>Art. 6 let. a, 13 para. 1 and No 1–3 of the Annex: 1 January 2008[^16]
 
 Annex
 
@@ -261,21 +261,22 @@ Annex
 
 The following federal acts are amended as follows:
 
-...[^16]
+...[^17]
 
 [^1]: SR 101
 [^2]: BBl 2006 427
-[^3]: The name of this administrative unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 204 4937) as of 1 Jan. 2015.
+[^3]: The name of this administrative unit was amended by Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) as of 1 Jan. 2015.
 [^4]: Amended by Annex No III 3 of the Swiss Abroad Act of 26 Sept. 2014, in force since 1 Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
 [^5]: This name was modified on 1 Sept 2016 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
 [^6]: Amended by No II 1 of the FA of 22 March 2019 (EL-Reform), in force since 1 Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^7]: SR 831.10
 [^8]: Inserted by Annex No 1 of the Federal Act of 17 June 2011 (Improvement in Implementation) (AS 2011 4745; BBl 2011 543). Amended by No II 1 of the FA of 22 March 2019 (EL-Reform), in force since 1 Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^9]: SR 210
-[^10]: SR 831.10
-[^11]: [AS 2004 5085, 2008 3437 No II 55. AS 2016 4651 Annex No I]. See today: the FA of 18 March 2016 (SR 943.03).
+[^10]: Term in accordance with Annex No 11 of the FA of 18 Dec. 2020 (Systematic Use of the OASI Number by Authorities), in force since 1 Jan. 2022 (AS 2021 758; BBl 2019 7359). This change has been made in the provisions specified in the AS.
+[^11]: SR 831.10
 [^12]: [AS 2004 5085, 2008 3437 No II 55. AS 2016 4651 Annex No I]. See today: the FA of 18 March 2016 (SR 943.03).
-[^13]: SR 943.03
-[^14]: FCD of 18 Oct. 2006.
-[^15]: O of 21 Nov. 2007 (AS 2007 6717).
-[^16]: The amendments may be consulted under AS 2006 4165.
+[^13]: SR 831.10
+[^14]: [AS 2004 5085, 2008 3437 No II 55. AS 2016 4651 Annex No I]. See today: the FA of 18 March 2016 (SR 943.03).
+[^15]: FCD of 18 Oct. 2006.
+[^16]: O of 21 Nov. 2007 (AS 2007 6717).
+[^17]: The amendments may be consulted under AS 2006 4165.
