@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20211220/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20211220-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 20 décembre 2021)
+du 16 janvier 2019 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -686,9 +686,9 @@ Annexe 2
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
 | **XV.****...** |  |
 | XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière**[^39]** | [tab] |
-| 16001. … | [tab]200 |
+| 16001. … | [tab] |
 | 16002. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public des installations et des établissements ou lors de manifestations (art. 28, let. e, en relation avec l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16003. ... | [tab] |
+| 16003. … | [tab] |
 | 16004. … | [tab] |
 | 16005. Accès non autorisé sans le certificat requis à un lieu ou à une manifestation pour lesquels les personnes de 16 ans et plus doivent disposer d’un certificat particulier (art. 28, let. h, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16006. Infractions à l’obligation de s’asseoir en tant que client d’un établissement de restauration ou d’un bar (art. 28, let. g, en relation avec l’art. 12, al. 1, let. a, de l’ordonnance COVID-19 situation particulière) | [tab]100 |

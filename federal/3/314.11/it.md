@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20211220/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20211220-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 20 dicembre 2021)
+del 16 gennaio 2019 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -695,7 +695,7 @@ Allegato 2
 | 16004. ... | [tab] |
 | 16005. Accesso illecito senza il certificato obbligatorio a un luogo o una manifestazione per i quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un determinato certificato (art. 28 lett. h dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
 | 16006. Violazione, in qualità di ospite, dell’obbligo di stare seduti in strutture della ristorazione e bar (art. 28 lett. g in combinato disposto con l’art. 12 cpv. 1 lett. a dell’ordinanza COVID-19 situazione particolare) | 100 |
-| 16007. Accesso illecito senza il certificato obbligatorio a un luogo o una manifestazione per i quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un determinato certificato (art. 28 lett. h dell’ordinanza COVID-19 situazione particolare) | 200 |
+| 16007. Svolgimento di una manifestazione privata con più persone di quanto ammesso (art. 28 lett. c in combinato disposto con l’art. 14 cpv. 3 e 15 cpv. 3 dell’ordinanza COVID-19 situazione particolare) | [tab]200 |
 | **XVII.****Legge del 28 settembre 2012**[^40]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 traffico internazionale viaggiatori del 23 giugno 2021**[^41] | [tab] |
 | 17001. Mancata attestazione di un’analisi di biologia molecolare per il SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale con risultato negativo all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp in combinato disposto con l’art. 8 cpv. 1 e 4 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 200 |
 | 17002. Dati di contatto errati o mancanti all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp e art. 3 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 100 |

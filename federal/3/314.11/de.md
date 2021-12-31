@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20211220/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20211220-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 20. Dezember 2021)
+vom 16. Januar 2019 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -698,7 +698,7 @@ Anhang 2
 | 16001. … | [tab] |
 | 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 15 Abs. 2 Bst. b Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16003. … | [tab] |
-| 16004. … | [tab]100 |
+| 16004. … | [tab] |
 | 16005. Unberechtigter Zutritt ohne das erforderliche Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein bestimmtes Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | 100 |
 | 16006. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 28 Bst. g i.V.m. Art. 12 Abs. 1 Bst. a Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16007. Durchführung einer privaten Veranstaltung mit mehr Personen, als zulässig sind (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 und 15 Abs. 3 Covid-19-Verordnung besondere Lage) | 200 |
