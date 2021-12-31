@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.5.112"
 title: "Verordnung ILFD über die Bekämpfung des Feuerbrands"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/5988/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/912.5.112/versions/7000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6270"
 format: "lexwork"
 ---
@@ -13,17 +13,17 @@ format: "lexwork"
 
 Ordonnance DIAF instituant des mesures de lutte contre le feu bactérien
 
-du 23.04.2007 (version entrée en vigueur le 01.04.2019)
+du 23.04.2007 (version entrée en vigueur le 01.01.2022)
 
 La Direction des institutions, de l'agriculture et des forêts
 
 Vu l'article 150 de la loi fédérale du 29 avril 1998 sur l'agriculture;
 
-Vu les articles 29 al. 3 et 34 de l'ordonnance fédérale du 28 février 2001 sur la protection des végétaux;
+Vu l'ordonnance fédérale du 31 octobre 2018 sur la protection des végétaux contre les organismes nuisibles particulièrement dangereux (OSaVé);
 
-Vu la loi du 23 juin 2006 sur l'Institut agricole de l'Etat de Fribourg;
+Vu la loi du 23 juin 2006 sur Grangeneuve;
 
-Vu les articles 6 et 8 de la loi du 3 octobre 2006 sur l'agriculture et les articles 34 et 37 de son règlement;
+Vu l'article 6 de la loi du 3 octobre 2006 sur l'agriculture et les articles 34 et 37 de son règlement;
 
 Sur la proposition du Service phytosanitaire cantonal,
 
@@ -51,7 +51,7 @@ Adopte ce qui suit:
 
 ###### Art. 4
 
-<sup>1</sup> Les décisions rendues en application de la présente ordonnance sont sujettes à recours, conformément à la loi du 23 juin 2006 sur l'Institut agricole de l'Etat de Fribourg.
+<sup>1</sup> Les décisions rendues en application de la présente ordonnance sont sujettes à recours, conformément à la loi du 23 juin 2006 sur Grangeneuve.
 
 ###### Art. 5
 
@@ -65,10 +65,14 @@ Adopte ce qui suit:
 |---|---|---|---|---|
 | 23.04.2007 | Acte | acte de base | 01.04.2007 | 2007_048 |
 | 02.04.2019 | Art. 1 al. 3 | modifié | 01.04.2019 | 2019_023 |
+| 26.11.2021 | Préambule | modifié | 01.01.2022 | 2021_161 |
+| 26.11.2021 | Art. 4 al. 1 | modifié | 01.01.2022 | 2021_161 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.04.2007 | 01.04.2007 | 2007_048 |
+| Préambule | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
 | Art. 1 al. 3 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 4 al. 1 | modifié | 26.11.2021 | 01.01.2022 | 2021_161 |
