@@ -1,25 +1,26 @@
 ---
 jurisdiction: "FR"
 number: "923.15"
-title: "Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2016-2021"
+title: "Verordnung über die Versteigerung und die Verpachtung der Fischereilose für die Jahre 2022–2027"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/20784/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/220752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4756"
 format: "pdf"
 ---
 
 923.15
 Ordonnance fixant les conditions de mise aux enchères et
-d'affermage des lots de pêche pour la période 2016–2021
+d'affermage des lots de pêche pour la période 2022-2027
 (OAff)
-du 12.10.2015 (version entrée en vigueur le 01.04.2019)
+du 23.11.2021 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi fédérale du 21 juin 1991 sur la pêche;
+Vu la loi fédérale du 21 juin 1991 sur la pêche (LFSP);
 Vu l'ordonnance fédérale du 24 novembre 1993 relative à la loi fédérale sur
-la pêche;
-Vu l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux;
+la pêche (OLFP);
+Vu l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux
+(OPAn);
 Vu les articles 3 al. 3, 5 let. b et 9 let. a de la loi du 15 mai 1979 sur la pêche
 (LPêche);
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
@@ -35,17 +36,15 @@ La mise aux enchères des cours d'eau est organisée par le Service des forêts
 et de la nature (ci-après: le Service). Les dates et les lieux en sont annoncés
 dans la Feuille officielle.
 2
-Les cours d'eau soumis au régime d'affermage sont énumérés dans l'annexe
-1 de la présente ordonnance.
+Les cours d'eau soumis au régime d'affermage sont énumérés dans l'annexe 1 de la présente ordonnance.
 3
-Les enchérisseurs sont réputés avoir une parfaite connaissance de l'état des
-cours d'eau au moment de l'enchère.
-Art. 2
-1
-La Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction) est compétente pour conclure les contrats d'affermage.
-2
+Les enchérisseurs 1) sont réputés avoir une parfaite connaissance de l'état des
+cours d'eau et, le cas échéant, des conditions d'alevinage au moment de l'enchère.
 
-La période de l'affermage s'étend du 6 mars 2016 au 3 octobre 2021.
+1)
+
+Note d'auteur: Dans la présente ordonnance, le masculin générique est utilisé pour des raisons
+de lisibilité et désigne donc aussi les personnes de sexe féminin.
 
 1
 
@@ -53,11 +52,15 @@ Mise aux enchères et affermage des lots de pêche – O
 
 923.15
 
+Art. 2
+1
+La Direction des institutions, de l'agriculture et des forêts (ci-après: la Direction) est compétente pour conclure les contrats d'affermage.
+2
+La période de l'affermage s'étend du 6 mars 2022 au 3 octobre 2027.
+3
 La Direction peut néanmoins mettre aux enchères, procéder à une mise en
 soumission ou attribuer de gré à gré en cours de période d'affermage les lots
 nouvellement créés et ceux qui, à la suite de résiliation ou d'abandon, sont devenus disponibles.
-3
-
 Art. 3
 1
 Le montant de l'adjudication constitue le montant annuel du fermage; l'article 6 applicable aux fermiers et pêcheurs domiciliés hors canton est réservé.
@@ -65,7 +68,7 @@ Le montant de l'adjudication constitue le montant annuel du fermage; l'article 6
 Le Service fixe les prix de départ des mises aux enchères. Les surenchères
 sont de 50 francs au minimum.
 3
-Au montant du fermage s'ajoutent, pour chaque lot, les frais du repeuplement piscicole. Le montant de ces frais est communiqué oralement aux enchères.
+Au montant du fermage s'ajoutent, pour chaque lot, les frais du repeuplement piscicole.
 4
 Le montant total doit être acquitté chaque année avant le 31 mars auprès de
 l'Administration des finances. La facturation est effectuée par le Service.
@@ -108,19 +111,14 @@ cofermier ou de pêcheurs amateurs, moyennant annonce qui doit parvenir au
 Service le 31 décembre précédent au plus tard.
 Art. 8
 1
-Tout fermier, cofermier et pêcheur amateur doit disposer des connaissances
-suffisantes sur les poissons et les écrevisses ainsi que sur le respect de la protection des animaux lors de l'exercice de la pêche, conformément aux dispositions de l'article 5a de l'ordonnance fédérale du 24 novembre 1993 relative à
-la loi fédérale sur la pêche (OLFP).
+Tout fermier, cofermier et pêcheur amateur doit être au bénéfice d'une attestation de compétence (SaNa).
 2
-La preuve de ces connaissances sera apportée au moyen d'une attestation de
-compétence (SaNa «Sachkundenachweis») délivrée au terme d'un cours de
-formation.
-3
 Toute personne qui a pêché de 2004 à 2008 dans un lot de pêche affermé ou
 qui était, durant cette période, titulaire d'un permis de pêche d'une durée de
 validité de plus d'un mois est, en vertu d'une solution transitoire, reconnue
-comme pêcheur ayant acquis les connaissances suffisantes en vertu de l'article 5a OLFP.
-4
+comme ayant acquis les connaissances suffisantes en vertu de l'article
+5a OLFP. La fin de cette solution transitoire est fixée au 31 décembre 2027.
+3
 Toute personne qui souhaite louer un lot de pêche ou devenir cofermier ou
 pêcheur amateur dans un lot de pêche et qui, pour des motifs pertinents, n'a
 pas pu suivre la formation nécessaire au jour de l'adjudication d'un lot de
@@ -128,10 +126,12 @@ pêche ou de l'émission de la carte de pêche doit s'engager, par écrit, à ob
 cette attestation de compétence dans le courant de l'année en cours. A défaut
 de cet engagement, elle ne pourra pas obtenir de carte de pêche les années
 suivantes.
-5
+4
 Les pêcheurs invités ainsi que les membres de la famille du fermier et du
-cofermier pêchant dans un lot de pêche (mode de pêche selon art. 7 al. 1 let.
-a) sont exemptés de cette attestation de compétence.
+cofermier pêchant dans un lot de pêche (mode de pêche selon art. 7 al. 1
+let. a) sont exemptés de cette attestation de compétence. Le fermier ou le cofermier est tenu responsable du respect du bien-être animal par les pêcheurs
+qu'il invite.
+
 3
 
 Mise aux enchères et affermage des lots de pêche – O
@@ -163,8 +163,7 @@ un successeur solvable. Le Service n'est en aucun cas lié par cette proposition
 Art. 11
 1
 La Direction conserve le droit d'autoriser des interventions techniques dans
-les cours d'eau affermés, conformément aux articles 8 à 10 de la loi fédérale
-du 21 juin 1991 sur la pêche.
+les cours d'eau affermés, conformément aux articles 8 à 10 LFSP.
 2
 Le cas échéant, aucune indemnité n'est due au fermier.
 3
@@ -182,30 +181,30 @@ Repeuplement
 
 Art. 13
 1
-Le Service procède au repeuplement des lots affermés, conformément aux
-clauses contractuelles.
+Dans les cours d'eau où la présence de l'écrevisse à pattes blanches est attestée, aucun alevinage ne sera pratiqué.
+
 4
 
 Mise aux enchères et affermage des lots de pêche – O
 
 923.15
 
-Les alevins et les estivaux sont fournis au prix du jour, transport compris.
-Tout repeuplement ou toute immersion de poissons effectués par le fermier
-sont soumis à l'autorisation du Service. En règle générale, des espèces étrangères au cours d'eau, notamment la truite arc-en-ciel, ne peuvent être introduites.
-4
-Dans le but de respecter, voire de favoriser la reproduction naturelle, le fermier peut, pour toute la durée du bail, renoncer à tout repeuplement. Dans ce
-cas, il bénéficie d'une réduction du fermage annuel de 10 %. Font exception
-les repeuplements de compensation ensuite d'une pollution avec dégât piscicole avéré. Dans ce cas, le Service définit le repeuplement au sens de l'article
-14 de la présente ordonnance.
-2
+Dans les lots affermés soumis à alevinage, le Service procède au repeuplement, conformément aux clauses contractuelles.
 3
+Les alevins et les estivaux sont fournis au prix du jour, transport compris.
+4
+Tout repeuplement ou toute immersion de poissons effectués par le fermier
+sont soumis à l'autorisation du Service. Aucune espèce étrangère au cours
+d'eau ne peut être introduite.
+5
+Dans le but de favoriser la reproduction naturelle, le fermier peut, pour les
+lots où un alevinage est prévu, renoncer à tout repeuplement pour toute la durée du bail. Dans ce cas, il bénéficie d'une réduction du fermage annuel de
+10 %. Font exception les repeuplements de compensation ensuite d'une pollution avec dégât piscicole avéré. Dans ce cas, le Service définit le repeuplement au sens de l'article 14 de la présente ordonnance.
+2
 
 Art. 14
 1
-En cas de pollution, l'Etat ne pourvoit qu'au repeuplement du ruisseau.
-2
-Les articles 35a et 36 de la loi du 15 mai 1979 sur la pêche (LPêche) s'appliquent de manière similaire.
+En cas d'atteinte nuisible, les articles 35a et 36 de la LPêche s'appliquent.
 3
 
 Périodes de pêche, modes de pêche et appâts
@@ -213,42 +212,13 @@ Périodes de pêche, modes de pêche et appâts
 Art. 15
 1
 Les périodes de pêche sont les suivantes:
-a) du 1er juin au premier dimanche du mois d'octobre de chaque année
-pour l'ombre, à savoir:
-1.
-du 1er juin 2016 au 2 octobre 2016,
-2.
-du 1er juin 2017 au 1er octobre 2017,
-3.
-du 1er juin 2018 au 7 octobre 2018,
-4.
-du 1er juin 2019 au 6 octobre 2019,
-5.
-du 1er juin 2020 au 4 octobre 2020,
-6.
-du 1er juin 2021 au 3 octobre 2021;
-b) pour les autres espèces de poissons, du premier dimanche du mois de
-mars au premier dimanche du mois d'octobre, à savoir:
-1.
-du 6 mars 2016 au 2 octobre 2016,
-2.
-du 5 mars 2017 au 1er octobre 2017,
-3.
-du 4 mars 2018 au 7 octobre 2018,
-4.
-du 3 mars 2019 au 6 octobre 2019,
-5.
-du 1er mars 2020 au 4 octobre 2020,
-
-5
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-6.
-du 7 mars 2021 au 3 octobre 2021.
-La capture d'écrevisses est interdite.
+a) du 6 mars 2022 au 2 octobre 2022;
+b) du 5 mars 2023 au 1er octobre 2023;
+c) du 3 mars 2024 au 6 octobre 2024;
+d) du 2 mars 2025 au 5 octobre 2025;
+e) du 1er mars 2026 au 4 octobre 2026;
+f)
+du 7 mars 2027 au 3 octobre 2027.
 2
 Les heures de pêche sont fixées comme il suit:
 a) en mars: de 07 h 00 à 19 h 00 (heure d'hiver) / de 08 h 00 à 20 h 00
@@ -259,134 +229,1065 @@ d) en juin: de 05 h 00 à 22 h 00;
 e) en juillet: de 05 h 00 à 22 h 00;
 f)
 en août: de 06 h 00 à 21 h 30;
-g) en septembre: de 07 h 00 à 21 h 00.
+g) en septembre: de 07 h 00 à 21 h 00;
+h) en octobre: de 08 h 00 à 19 h 30.
+5
+
+Mise aux enchères et affermage des lots de pêche – O
+
+923.15
+
 Art. 16
 1
-Les dimensions minimales des captures sont:
-a) pour les truites, 22 centimètres;
-b) pour les ombres, 38 centimètres.
+La capture d'ombres et d'écrevisses est interdite.
 Art. 17
+1
+La dimension minimale de capture pour la truite est de 24 centimètres.
+Art. 18
 1
 Pour l'exercice de la pêche dans les lots affermés, seuls sont autorisés, par
 pêcheur, pour la pêche à la ligne, les engins suivants: deux lignes flottantes,
 plongeantes, dormantes ou au lancer, tenues à la main ou posées à proximité
-du pêcheur, munies d'un seul hameçon simple, double ou triple, sans ardillon,
-ainsi qu'une épuisette ou filoche.
-Art. 18
+du pêcheur, munies d'un seul hameçon simple, sans ardillon, ainsi qu'une
+épuisette ou filoche.
+Art. 19
 1
 L'utilisation de poissons d'appât vivants est interdite.
 2
-Le poisson utilisé comme appât mort doit être du fretin d'espèces indigènes
-(petits poissons blancs, vairons), à l'exception des espèces protégées en vertu
-de l'article 31 du règlement du 12 octobre 2015 concernant l'exercice de la
-pêche concédé par permis en 2016, 2017 et 2018.
+L'utilisation d'œufs naturels ou artificiels de poissons ou d'amphibiens est
+interdite.
 3
-Il est interdit d'utiliser comme appât mort les diverses espèces de salmonidés, les poissons d'espèces étrangères, soit notamment le carassin, le poisson
-rouge et la perche soleil, ainsi que des œufs naturels ou artificiels de poissons
-ou d'amphibiens.
-Art. 19
+Seules les espèces suivantes peuvent être utilisées en tant qu'appât mort:
+Ablette, Brème, Chevaine, Gardon, Goujon, Perche, Rotengle, Tanche, Vairon ou Vandoise.
+Art. 20
 1
 La capture des poissons doit être effectuée avec ménagement.
+2
+Les poissons destinés à la consommation doivent être mis à mort sans tarder. Toutefois, les pêcheurs titulaires d'une attestation de compétence (SaNa),
+peuvent stocker des poissons vivants jusqu'à la fin de la journée de pêche; ces
+poissons ne doivent pas souffrir du fait du stockage.
+3
+Il est interdit de remettre à l'eau un poisson qui a été stocké.
+4
+La mise à mort des poissons doit être effectuée conformément aux exigences de l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux (art. 177 ss OPAn). La méthode habituelle consiste à étourdir le poisson le plus rapidement possible en lui assénant un coup sur la tête ou en lui
+brisant la nuque, puis à le mettre à mort en le saignant (par incision des bran chies) ou en l'éviscérant au plus vite.
+5
+Il est interdit de remettre à l'eau des poissons non indigènes au sens de l'annexe 5. En cas de capture, ces poissons doivent immédiatement être mis à
+mort et signalés au garde-faune.
+
 6
 
 Mise aux enchères et affermage des lots de pêche – O
 
 923.15
 
-Les poissons destinés à la consommation doivent être mis à mort sans tarder. Toutefois, les pêcheurs titulaires d'une attestation de compétence, au sens
-de l'article 5a OLFP, peuvent stocker pour une courte durée des poissons vivants; ces poissons ne doivent pas souffrir du fait du stockage.
-3
-Par courte durée, on entend, en principe, jusqu'à la fin de la journée de
-pêche. Des exceptions sont possibles pour les poissons (carpes, gardons et
-tanches) qui doivent être stockés dans de l'eau pure avant d'être consommés.
-4
-Il est interdit de remettre à l'eau un poisson qui a été stocké.
-5
-La mise à mort des poissons doit être effectuée conformément aux exigences de l'ordonnance fédérale du 23 avril 2008 sur la protection des animaux (OPAn) (art. 177ss).
-2
-
-Art. 20
-1
-Les poissons qui ne remplissent pas les dispositions de protection et qui sont
-jugés non viables par les pêcheurs doivent être immédiatement mis à mort et
-remis à l'eau. S'ils sont jugés viables, ils ne doivent pas être mis à mort et
-doivent être remis immédiatement à l'eau.
-2
-Les poissons blessés ne doivent pas être détenus vivants.
-3
-Si l'enlèvement de l'hameçon n'est pas aisé, le pêcheur a le devoir de couper
-le bas de la ligne à proximité de la bouche du poisson.
-4 Statistique de la pêche
 Art. 21
 1
-Une formule de relevé des captures de poissons est délivrée à chaque fermier d'un lot de pêche.
+Les poissons et écrevisses capturés accidentellement pendant leur période
+de protection, qui n'ont pas atteint leur longueur minimale ou dont la capture
+est interdite doivent être immédiatement remis à l'eau:
+a) si le poisson capturé est jugé viable, il doit être soigneusement remis à
+l'eau vivant, sinon il doit être achevé avant d'être remis à l'eau;
+b) si l'enlèvement de l'hameçon n'est pas aisé, le pêcheur ne doit pas le retirer, mais doit couper le fil à proximité de la bouche du poisson avant
+de le remettre soigneusement à l'eau.
 2
-Cette formule doit être renvoyée au Service jusqu'au 31 octobre de chaque
-année.
+Les poissons blessés ne doivent pas être détenus vivants.
+4 Statistique de la pêche
+Art. 22
+1
+Une série de feuilles de statistique est délivrée à chaque fermier d'un lot de
+pêche avec le contrat d'affermage.
+2
+Ces feuilles de statistique doivent être renvoyées au Service jusqu'au 31 octobre de chaque année.
 5
 
 Ruisseaux d'élevage
 
-Art. 22
-1
+Art. 23
 La Direction peut conclure des contrats d'affermage pour des cours d'eau affectés exclusivement à la pisciculture et fixer des conditions particulières
 pour chacun d'eux (annexe 2).
 2
 Ces cours d'eau ne sont pas mis aux enchères publiques.
-La période de l'affermage des ruisseaux d'élevage s'étend du 1er mars 2016
-au 31 décembre 2021.
 3
-
-7
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-En cas de pollution, le fermier d'un ruisseau d'élevage dispose d'une action
-civile contre le responsable de la pollution pour le dommage qu'il subit.
-5
-Le fermier dispose de l'action en cessation de trouble prévue par l'article 36
-LPêche.
-6
-Au surplus, les articles 2 al. 1 et 3, 4, 11, 12, 13 et 15 al. 2 de la présente ordonnance sont applicables à l'affermage des ruisseaux d'élevage.
+La période de l'affermage des ruisseaux d'élevage s'étend du 6 mars 2022 au
+31 décembre 2027.
 4
+Au surplus, les articles 2 al. 1 et 3, 4, 11, 12, 13 et 14 de la présente ordon nance sont applicables à l'affermage des ruisseaux d'élevage.
+1
 
 6
 
 Amendes d'ordre
 
-Art. 23
-Amendes d'ordre (art. 45b LPêche)
-1
-Les infractions aux dispositions des articles 9 et 15 à 21 du présent règlement et aux dispositions des articles 15 al. 2, 24 et 27 al. 2 LPêche sont pas sibles d'une amende d'ordre au sens de l'article 45b LPêche.
 Art. 24
-Montant forfaitaire des amendes d'ordre
+Amendes d'ordre
 1
-Le montant forfaitaire des amendes d'ordre figure dans l'annexe 3.
+Les infractions que la législation cantonale sur les amendes d'ordre sanctionne d'une amende d'ordre sont réservées.
+
 7
 
-Disposition finale
+923.15
 
-Art. 25
+Mise aux enchères et affermage des lots de pêche – O
+
+A1
+
+ANNEXE 1 - Liste des cours d'eau affermés pour la période 20222027 (art. 1 al. 2)
+
+Art. A1-1 District de la Sarine
 1
-Cette ordonnance entre en vigueur le 1er janvier 2016.
+Les cours d'eau affermés dans le district de la Sarine sont les suivants:
+Numéro Cours d'eau
 
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
-Annexe 2:
-Annexe 3:
+Délimitation
 
-Liste des cours d’eau affermés pour la période 2016–2021 (art.
-1 al. 2)
-Liste des cours d’eau affectés exclusivement à la pisciculture
-pour la période 2016–2021 (art. 22 al. 1)
-Amendes d’ordre (art. 23 et 24)
+151
 
-Approbation
-Les articles 8, 13 à 20 de cette ordonnance ont été approuvés par le Département fédéral de l'environnement, des transports, de l'énergie et de la communication le 05.02.2016.
+La Longivue
+
+de ses sources jus- aucun alevinage
+qu'à la Glâne, avec (écrevisses à pattes
+le ruisseau du Mou- blanches)
+lin
+
+152
+
+Le ruisseau du Glèbe
+
+de ses sources jusqu'à la Glâne, avec
+ses affluents
+
+153
+
+L'Arbogne III
+
+du pont de la route 600 estivaux de
+Corserey–Grandsi- truite de rivière
+vaz jusqu'au pont
+du Moulin-de-Prez
+(2567453/1182814)
+, avec ses affluents,
+sans l'Arbogne de
+Corserey-Lentigny
+(ruisseau des Vaux)
+ni le ruisseau du
+Focho
+
+154
+
+L'Arbogne IV de CorsereyLentigny (ruisseau des Vaux)
+
+de sa source jusqu'à 800 estivaux de
+la confluence des
+truite de rivière
+deux Arbognes
+
+155
+
+La Nesslera I
+
+de l'embouchure du 500 estivaux de
+Rüdigraben jusqu'à truite de rivière
+la Gérine
+
+156
+
+La Nesslera II
+
+de sa confluence
+avec le ruisseau de
+Zénauva jusqu'à
+l'embouchure du
+Rüdigraben, avec
+ses affluents
 
 8
+
+Alevinage
+
+aucun alevinage
+(écrevisses à pattes
+blanches)
+
+700 estivaux de
+truite de rivière
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+157
+
+ruisseau du Pontet: 600 estivaux de
+de la route cantotruite de rivière
+nale au lieu-dit Le
+Pratzey
+(2578483/1173993)
+jusqu'à sa
+confluence avec le
+ruisseau de Zénauva, sans ses affluents; ruisseau de
+Zénauva: du pont
+du Moulinet jusqu'à
+sa confluence avec
+le ruisseau du
+Pontet
+
+La Nesslera III: ruisseaux du
+Pontet et de Zénauva
+
+Alevinage
+
+Art. A1-2 District de la Singine
+1
+Les cours d'eau affermés dans le district de la Singine sont les suivants:
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+251
+
+Taverna I
+
+von der Einmündung des Steinhusbaches bis zur Querung der Kantonsstrasse oberhalb des Friedhofs
+in Flamatt, mit ihren Zuflüssen
+(inklusive Steinhusbach), mit Ausnahme des Würibaches
+
+800 Bachforellensömmerlinge
+
+252
+
+Taverna II
+
+von der Brücke der Strasse Wünne- 400 Bachforelwil–Ueberstorf bis zur Einmündung lensömmerlinge
+des Steinhusbaches, der Steinhusbach ausgenommen
+
+253
+
+Taverna III
+
+von der Brücke von Bunziwil bis
+kein Besatz (Dohzur Brücke der Strasse Wünnewil– lenkrebse)
+Bluemisberg, der Muhrenbach ausgenommen
+
+254
+
+Taverna IV
+
+Von der Brücke des Weges Menzi- kein Besatz (Dohshus–Untertützenberg bis zur
+lenkrebse)
+Brücke von Bunziwil
+
+9
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+255
+
+Taverna V
+
+Von der Rohrbrücke bis zur Brücke kein Besatz (Dohdes Weges Menzishus–Untertütlenkrebse)
+zenberg, mit dem Seeligraben samt
+seinen Zuflüssen
+
+256
+
+Muhrenbach I
+
+Von der Brücke der Strasse Nieder- 400 Bachforelmuhren–Schürgraben bis zur Talensömmerlinge
+verna, ohne seine Zuflüsse
+
+257
+
+Muhrenbach II
+
+Von der Quelle bis zur Brücke der
+Strasse Niedermuhren–Schürgraben, mit dem Lettiswilbach
+
+258
+
+Galtera II
+
+Von der Brücke in Poffetsmühle bis kein Besatz (Dohzur Ameismühle-Brücke, ohne den lenkrebse)
+Tasbergbach
+
+259
+
+Galtera III
+
+Von der Brücke in Zbindenmühle
+kein Besatz (Dohbis zur Brücke in Poffetsmühle, mit lenkrebse)
+ihren Zuflüssen, ohne Fulbächli
+
+260
+
+Galtera IV
+
+Von der Kantonsstrasse Rechthal- kein Besatz (Dohten–Brünisried sowie von der Kan- lenkrebse)
+tonsstrasse Wengliswil–Zumholz
+bis zur Brücke in Zbindenmühle,
+mit ihren Zuflüssen, ausgenommen
+das Fulbächli
+
+261
+
+Tasbergbach I
+
+Von der Frohmattbrücke bis zur
+Einmündung in die Galtera, mit
+dem Schwandbach
+
+300 Bachforellensömmerlinge
+
+262
+
+Tasbergbach II
+
+Von seiner Quelle bis zur Frohmattbrücke, ohne Zuflüsse
+
+kein Besatz (Dohlenkrebse)
+
+263
+
+Euschelsbach
+
+Vom der Alp Schönbödeli
+(2588426/1166269) bis zum
+Schwarzsee
+
+300 Bachforellensömmerlinge
+
+264
+
+Rotenbach
+
+Von seinen Quellen bis zur Sense,
+mit dem Schwendlibach
+
+300 Bachforellensömmerlinge
+
+265
+
+Muscherenbach Von seinen Quellen bis zur Kan500 Bachforeltonsgrenze bei der Birchera, ausge- lensömmerlinge
+nommen der St.-Ursenvorsatz-Bach
+
+266
+
+Ärgera
+
+300 Bachforellensömmerlinge
+
+Von seiner Quelle bis zur Roggeli- 1300 Bachforelbrücke, mit ihren Zuflüssen, ausge- lensömmerlinge
+nommen der Höllbach
+
+10
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+267
+
+Von seiner Quelle bis zur Ärgera,
+mit seinen Zuflüssen
+
+500 Bachforellensömmerlinge
+
+Höllbach
+
+Art. A1-3 District de la Gruyère
+1
+Les cours d'eau affermés dans le district de la Gruyère sont les suivants:
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+351
+
+Les ruisseaux du Bry et de
+Granges-de-Paille
+
+de leurs sources
+jusqu'au lac de la
+Gruyère (à sa cote
+maximale)
+
+300 estivaux de
+truite de rivière
+
+352
+
+Le ruisseau de Gumefens et le de leurs sources
+Rio-de-la-Scie (Malessert et Jo- jusqu'à la route
+rette)
+cantonale, avec
+leurs affluents
+
+500 estivaux de
+truite de rivière
+
+353
+
+Le Gérignoz
+
+du pont du PetitPrary jusqu'à la
+route cantonale,
+avec ses affluents
+
+aucun alevinage
+(écrevisses à pattes
+blanches)
+
+354
+
+La Serbache
+
+de sa source jusqu'à 700 estivaux de
+Le Bas-du-Riau
+truite de rivière
+(2575849/1171246)
+, avec ses affluents
+
+355
+
+Le Rio-du-Motélon I
+
+du pont des Fossa- 300 estivaux de
+lets
+truite de rivière
+(2578606/1160364)
+jusqu'à 50 mètres
+en amont du lac de
+Montsalvens à sa
+cote maximale
+(2577494/1161856)
+, sans ses affluents,
+à l'exception du
+ruisseau des Groins
+jusqu'à la hauteur
+du chalet des
+Groins-d'En-Bas
+(2577892/1160058)
+
+11
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+356
+
+Le Rio-du-Motélon II
+
+de la confluence
+300 estivaux de
+des ruisseaux de
+truite de rivière
+Varlavanne et de la
+Curarda
+(2577651/1156213)
+jusqu'au pont des
+Fossalets
+(2578606/1160364)
+
+357
+
+Le Javro
+
+des coordonnées
+500 estivaux de
+(2583553/1166876) truite de rivière
+aux coordonnées
+(2580723/1165927)
+, avec les affluents
+suivants: Ruisseau
+des Féguelenets: du
+pont de la route La
+Valsainte–Les
+Echelettes jusqu'au
+Javro. Ruisseau de
+la Cuetze: de la
+hauteur du chalet
+des Petits-Creux
+(2580602/1167575)
+jusqu'au Javro
+
+358
+
+Le Liderrey et le Rio-de-l'Essert
+
+ruisseau du Lider- 700 estivaux de
+rey: de sa source
+truite de rivière
+jusqu'à sa
+confluence avec le
+Javro, sans les affluents; le Rio-del'Essert: de PlanPaccot
+(2583416/1164981)
+jusqu'à sa
+confluence avec le
+Javro, sans les affluents
+
+12
+
+Alevinage
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+359
+
+Le ruisseau de Coppet
+
+du chalet de la Lo- 400 estivaux de
+chetta
+truite de rivière
+(2581295/1163881)
+jusqu'au pont de la
+route qui mène à la
+STEP, ainsi que
+son affluent, le
+ruisseau du GrosGanet
+
+360
+
+Le Rio-du-Gros-Mont I
+
+du pont des Rou300 estivaux de
+vènes-Devant
+truite de rivière
+(2581359/1159087)
+jusqu'à la Jogne,
+sans ses affluents
+
+361
+
+Le Rio-du-Gros-Mont II
+
+du pied de la chute 400 estivaux de
+en aval de Fessutruite de rivière
+Devant
+(2582165/1155120)
+jusqu'au pont des
+Rouvènes-Devant
+(2581359/1159087)
+, avec le ruisseau
+du Pra-Michy depuis ses sources et
+le ruisseau de la Féguelena depuis le
+pied du rocher
+(2582451/1156348)
+
+362
+
+Le Rio-du-Petit-Mont
+
+de ses sources jusqu'à la Jogne, avec
+ses affluents
+
+363
+
+Le Diron (ruisseau de Maupas)
+
+de la passerelle de 300 estivaux de
+la forêt des Troncs truite de rivière
+(2565480/1162596)
+jusqu'à la Sionge,
+sans ses affluents
+
+13
+
+Alevinage
+
+500 estivaux de
+truite de rivière
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+364
+
+La Neirigue IV
+
+du pont des Moule- aucun alevinage
+nets jusqu'au
+(écrevisses à pattes
+confluent du ruisblanches)
+seau des GrandsMarais, sans ses affluents
+
+365
+
+La Neirigue V
+
+de ses sources jus- aucun alevinage
+qu'au pont des
+(écrevisses à pattes
+Moulenets, avec le blanches)
+ruisseau des Roubattes et le ruisseau
+de Sâles, de ses
+sources jusqu'à sa
+confluence avec le
+ruisseau des Roubattes
+
+366
+
+Le ruisseau du Pâquier
+
+du passage à gué
+aucun alevinage
+qui mène au chalet (écrevisses à pattes
+des Pas jusqu'à son blanches)
+embouchure dans
+l'Albeuve et son affluent, le Rio-deSencery
+
+367
+
+La Marivue I
+
+du pont près de la
+chapelle de l'Evi
+jusqu'à la Sarine,
+sans ses affluents
+
+368
+
+La Marivue II
+
+de ses sources jus- 900 estivaux de
+qu'au pont près de truite de rivière
+la chapelle de l'Evi,
+avec ses affluents
+
+369
+
+L'Hongrin I
+
+des coordonnées
+600 estivaux de
+(2566921/1145084) truite de rivière
+jusqu'au pont en
+aval d'Allières
+(2567717/1147611)
+, sans ses affluents
+
+14
+
+Alevinage
+
+600 estivaux de
+truite de rivière
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+370
+
+L'Hongrin II
+
+de la limite canto- 300 estivaux de
+nale jusqu'aux co- truite de rivière
+ordonnées
+(2566921/1145084)
+, sans ses affluents
+
+371
+
+La Tâna I
+
+de la première pas- 300 estivaux de
+serelle en aval de la truite de rivière
+cascade jusqu'à la
+première chute en
+amont de l'embouchure de la Sarine
+
+372
+
+La Tâna II
+
+le ruisseau des Ma- 700 estivaux de
+rais ainsi que le
+truite de rivière
+ruisseau de PlanRion, depuis l'intersection de la route
+de Bounavaux
+(2575261/1151534)
+jusqu'en amont de
+la cascade
+
+Art. A1-4 District du Lac
+1
+Les cours d'eau affermés dans le district du Lac sont les suivants:
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+452
+
+Bibera II
+
+Von der Autobahnbrücke bis zur
+Murten-Erlen (2578513/1202222)
+
+600 Bachforellensömmerlinge
+
+453
+
+Bibera III
+
+Von der Brücke der Mühle
+300 BachforelSchönbühl bis zur Kantonsgrenze in lensömmerlinge
+Gempenach, auf Freiburger Boden,
+ohne Zuflüsse
+
+454
+
+Bibera IV
+
+Von der Brücke Obere Mühle bis
+zur Brücke der Mühle Schönbühl,
+ohne Zuflüsse
+
+455
+
+Bibera V
+
+Von der Brücke der Strasse Gur300 Bachforelmels–Cressier bis zur Brücke Obere lensömmerlinge
+Mühle, ohne Zuflüsse
+
+15
+
+300 Bachforellensömmerlinge
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+456
+
+Le Chandon I
+
+Du pont de la route Chandossel–
+500 estivaux de
+Villarepos jusqu'au pont de la route truite de rivière
+Faoug–Chandossel, avec le ruisseau
+des Baumes depuis le premier pont
+près des Baumes
+(2573744/1192366)
+
+457
+
+Le Chandon II
+
+De la limite cantonale jusqu'au pont 300 estivaux de
+de la route Chandossel–Villarepos truite de rivière
+(2571920/1191290)
+
+458
+
+Le Chandon III De ses sources jusqu'à la limite can- aucun alevinage
+tonale près de Malforin, ainsi que
+(écrevisses à pâttes
+son affluent de Malforin, jusqu'à la blanches)
+grande chute en dessous de la STEP
+de Grolley
+
+Art. A1-5 District de la Glâne
+1
+Les cours d'eau affermés dans le district de la Glâne sont les suivants:
+Numéro Cours d'eau
+
+Délimitation
+
+551
+
+Les ruisseaux du Charroton, de
+la Roseire et du Passiau
+
+de leurs sources
+aucun alevinage
+jusqu'à la Broye,
+(écrevisses à pattes
+avec leurs affluents blanches)
+
+552
+
+Le ruisseau de Chavannes-lesForts et le Fochaux
+
+de leurs sources
+600 estivaux de
+jusqu'à la Glâne,
+truite de rivière
+avec leurs affluents
+
+553
+
+La Neirigue II
+
+du confluent du
+ruisseau des Brets
+jusqu'au pont du
+Moulin-Affamaz,
+sans ses affluents
+
+554
+
+La Neirigue III
+
+du confluent du
+aucun alevinage
+ruisseau des
+(écrevisses à pattes
+Grands-Marais jus- blanches)
+qu'au confluent du
+ruisseau des Brets,
+avec son affluent,
+le ruisseau des
+Bioles
+
+16
+
+Alevinage
+
+aucun alevinage
+(écrevisses à pattes
+blanches)
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+555
+
+Le ruisseau des Nillettes
+
+de sa source jusqu'à aucun alevinage
+la Neirigue, avec
+(écrevisses à pattes
+ses affluents
+blanches)
+
+556
+
+Le ruisseau des Grands-Marais
+
+de ses sources jusqu'à la Neirigue
+
+500 estivaux de
+truite de rivière
+
+557
+
+Le Mausson
+
+de ses sources jusqu'à la Neirigue,
+avec ses affluents
+
+900 estivaux de
+truite de rivière
+
+Art. A1-6 District de la Broye
+1
+Les cours d'eau affermés dans le district de la Broye sont les suivants:
+Numéro Cours d'eau
+
+Délimitation
+
+Alevinage
+
+651
+
+Le Bainoz I
+
+de la prise d'eau du ruisseau des Mou- 300 estivaux de
+lins jusqu'à la route en amont de la Pe- truite de rivière
+tite-Glâne (2555637/1185078)
+
+652
+
+Le Bainoz II de la limite cantonale jusqu'à la prise
+d'eau du ruisseau des Moulins, avec
+son affluent, le ruisseau de Murist
+
+aucun alevinage
+(écrevisses à pattes
+blanches)
+
+653
+
+La Lembe I
+
+500 estivaux de
+truite de rivière
+
+654
+
+La Lembe II de la limite cantonale en amont de la
+700 estivaux de
+scierie de Prévondavaux jusqu'au pont truite de rivière
+à l'entrée nord-est du village de Cheiry
+(2554152/1177980), avec ses affluents
+
+655
+
+L'Arbogne II du pont du Moulin-de-Prez jusqu'à la
+confluence avec le ruisseau des Pelons, sans ses affluents
+
+300 estivaux de
+truite de rivière
+
+656
+
+L'Arignon
+
+500 estivaux de
+truite de rivière
+
+du pont à l'entrée nord-est du village
+de Cheiry (2554152/1177980) jusqu'à
+la limite cantonale vers Coumin-Dessous
+
+des coordonnées (2555622/1186350)
+jusqu'au pont de l'autoroute, à Bussy
+
+Art. A1-7 District de la Veveyse
+1
+Les cours d'eau affermés dans le district de la Veveyse sont les suivants:
+
+17
+
+923.15
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau Délimitation
+
+Alevinage
+
+751
+
+La Biorde
+
+752
+
+La Mionne de ses sources jusqu'à la limite cantonale, avec ses affluents, sur territoire
+fribourgeois
+
+753
+
+Le Flon
+
+A2
+
+de sa source jusqu'à la limite cantonale, aucun alevinage
+avec ses affluents, sur territoire fribour- (écrevisses à pattes
+geois
+blanches)
+aucun alevinage
+(écrevisses à pattes
+blanches)
+
+de ses sources jusqu'à la limite cantoaucun alevinage
+nale à Pont (Veveyse), sans l'étang de la (écrevisses à pattes
+tourbière des Ecasseys
+blanches)
+
+ANNEXE 2 - Liste des cours d'eau affectés exclusivement à la
+pisciculture pour la période 2022-2027 (art. 23 al. 1)
+
+Art. A2-1 District de la Sarine
+1
+Les cours d'eau affectés exclusivement à la pisciculture dans le district de la
+Sarine sont les suivants:
+Numéro Cours d'eau
+
+159
+
+Délimitation
+
+La Sonnaz supérieure à partir de 100 m en aval du lac de Seedorf jusqu'au
+pont de la route Belfaux–Lossy. Le Tiguelet, depuis la ligne de chemin de fer jusqu'à son embouchure dans la Sonnaz ainsi que le ruisseau du Moulin depuis Le Rafoué jusqu'à son embouchure dans
+la Sonnaz
+
+Art. A2-2 District de la Singine
+1
+Les cours d'eau affectés exclusivement à la pisciculture dans le district de la
+Singine sont les suivants:
+Numéro Cours d'eau Délimitation
+
+268
+
+Galtera I
+
+Von der Brücke in Ameismühle bis zum ersten Absturz oberhalb der Stadtmauer in Freiburg, ohne den Tasbergbach
+
+Art. A2-3 District de la Glâne
+1
+Les cours d'eau affectés exclusivement à la pisciculture dans le district de la
+Glâne sont les suivants:
+
+18
+
+Mise aux enchères et affermage des lots de pêche – O
+Numéro Cours d'eau
+
+558
+
+923.15
+
+Délimitation
+
+L'Arbogne V De ses sources jusqu'au pont de la route Corserey–Grandsivaz, avec ses affluents, sur territoire fribourgeois
+
+Approbation fédérale
+—
+Les articles 8, 13 et 15 à 21 de la présente ordonnance ont été approuvés
+par le Département fédéral de l'environnement, des transports, de l'énergie et
+de la communication (DETEC) le 20.12.2021 (ROF INFO 2021-52)
+
+19
 
 923.15
 
@@ -396,625 +1297,39 @@ Adoption
 
 Elément touché
 
-12.10.2015
-25.11.2015
-02.04.2019
+23.11.2021
 
 Acte
-Annexe 3
-Art. 1 al. 1
 
 Type de
 modification
 acte de base
-contenu modifié
-modifié
 
 Entrée en
 vigueur
-01.01.2016
-01.01.2016
-01.04.2019
+01.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2016
-01.04.2019
-01.01.2016
+01.01.2022
 
 Source (ROF depuis 2002)
 
-2015_102
-2015_102a
-2019_023
+2021_151
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1 al. 1
-Annexe 3
 
 Type de
 modification
 acte de base
-modifié
-contenu modifié
 
 Adoption
-12.10.2015
-02.04.2019
-25.11.2015
+23.11.2021
 
-9
+20
 
-2015_102
-2019_023
-2015_102a
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-ANNEXE 1
-Liste des cours d’eau affermés pour la période 2016–2021 (art. 1 al. 2)
-
-1. District de la Sarine
-La Longivue
-151.
-De la Glâne jusqu’à ses sources, avec le ruisseau du Moulin
-(500 estivaux de truite de rivière)
-Le ruisseau du Glèbe
-152.
-De la Glâne jusqu’à ses sources, avec ses affluents
-(1000 estivaux de truite de rivière)
-L’Arbogne III
-153.
-Du pont du Moulin-de-Prez jusqu’au pont de la route Corserey–
-Grandsivaz, avec ses affluents, sans l’Arbogne de CorsereyLentigny (ruisseau des Vaux)
-(600 estivaux de truite de rivière)
-L’Arbogne IV de Corserey-Lentigny (ruisseau des Vaux)
-154.
-Du confluent des deux Arbognes jusqu’à sa source
-(800 estivaux de truite de rivière)
-La Nesslera I
-155.
-De la Gérine jusqu’à l’embouchure du Rüdigraben
-(500 estivaux de truite de rivière)
-La Nesslera II
-156.
-De l’embouchure du Rüdigraben jusqu’au confluent du ruisseau
-de Zénauva (pont du Moulin-à-Benz), avec ses affluents
-(700 estivaux de truite de rivière)
-La Nesslera III : ruisseaux du Pontet et de Zénauva
-157.
-Ruisseau du Pontet : du pont du Moulin-à-Benz jusqu’à la route
-cantonale au lieu dit Le Pratzey, sans ses affluents
-Ruisseau de Zénauva : depuis sa confluence jusqu’au pont du
-Moulinet
-(600 estivaux de truite de rivière)
-
-1
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-2. District de la Singine
-Taverna I
-251.
-Von der Querung der Kantonsstrasse oberhalb des Friedhofs in
-Flamatt bis zur Einmündung des Steinhusbaches mit ihren
-Zuflüssen (inklusive Steinhusbach), mit Ausnahme des
-Würibaches
-(800 Bachforellensömmerlinge)
-Taverna II
-252.
-Von der Einmündung des Steinhusbaches bis zur Brücke der
-Strasse Wünnewil–Ueberstorf, der Steinhusbach ausgenommen
-(400 Bachforellensömmerlinge)
-Taverna III
-253.
-Von der Brücke der Strasse Wünnewil–Ueberstorf bis zur Brücke
-von Bunziwil, der Muhrenbach ausgenommen
-(600 Bachforellensömmerlinge)
-Taverna IV
-254.
-Von der Bunziwilbrücke bis zur Brücke des Weges Menzishus–
-Untertützenberg
-(300 Bachforellensömmerlinge)
-Taverna V
-255.
-Von der Brücke des Weges Menzishus–Untertützenberg bis zur
-Rohrbrücke, mit dem Seeligraben samt seinen Zuflüssen
-(900 Bachforellensömmerlinge)
-Muhrenbach I
-256.
-Von der Taverna bis zur Brücke der Strasse Niedermuhren–
-Schürgraben, ohne seine Zuflüsse
-(400 Bachforellensömmerlinge)
-Muhrenbach II
-257.
-Von der Brücke der Strasse Niedermuhren–Schürgraben, mit dem
-Lettiswilbach
-(300 Bachforellensömmerlinge)
-Galtera II
-258.
-Von der Ameismühle-Brücke bis zur Brücke in Poffetsmühle,
-ohne den Tasbergbach
-(500 Bachforellensömmerlinge)
-Galtera III
-259.
-Von der Brücke in Poffetsmühle bis zur Brücke in Zbindenmühle,
-mit ihren Zuflüssen, ohne Fulbächli
-(600 Bachforellensömmerlinge)
-
-2
-
-Mise aux enchères et affermage des lots de pêche – O
-
-260.
-
-261.
-
-262.
-263.
-264.
-265.
-
-266.
-
-267.
-
-923.15
-
-Galtera IV
-Von der Brücke in Zbindenmühle bis zur Kantonsstrasse
-Rechthalten–Brünisried sowie zur Kantonsstrasse Wengliswil–
-Zumholz, mit ihren Zuflüssen, ausgenommen das Fulbächli
-(300 Bachforellensömmerlinge)
-Tasbergbach I
-Von der Einmündung in die Galtera bis zur Frohmattbrücke, mit
-dem Schwandbach
-(300 Bachforellensömmerlinge)
-Tasbergbach II
-Von der Frohmattbrücke bis zu seiner Quelle, ohne Zuflüsse
-(300 Bachforellensömmerlinge)
-Euschelsbach
-Vom Schwarzsee bis auf die Höhe der Alp Schönbödeli
-(300 Bachforellensömmerlinge)
-Rotenbach
-Von der Sense bis zu seinen Quellen, mit dem Schwendlibach
-(300 Bachforellensömmerlinge)
-Muscherenbach
-Von der Kantonsgrenze bei der Birchera bis zu seinen Quellen,
-ausgenommen der St.-Ursenvorsatz-Bach
-(500 Bachforellensömmerlinge)
-Ärgera
-Von der Roggelibrücke bis zu ihrer Quelle, mit ihren Zuflüssen,
-ausgenommen der Höllbach
-(1300 Bachforellensömmerlinge)
-Höllbach
-Von der Ärgera bis zu seiner Quelle, mit seinen Zuflüssen
-(500 Bachforellensömmerlinge)
-
-3. District de la Gruyère
-Les ruisseaux du Bry et de Granges-de-Paille
-351.
-Du lac de la Gruyère (à sa cote maximale) jusqu’à leurs sources
-(300 estivaux de truite de rivière)
-Le ruisseau de Gumefens et le Rio-de-la-Scie (Malessert et
-352.
-Jorette)
-De la route cantonale jusqu’à leurs sources, avec leurs affluents
-(500 estivaux de truite de rivière)
-
-3
-
-Mise aux enchères et affermage des lots de pêche – O
-
-353.
-
-354.
-
-355.
-
-356.
-
-357.
-
-358.
-
-359.
-
-923.15
-
-Le Gérignoz
-De la route cantonale jusqu’au pont du Petit-Prary, avec ses
-affluents
-(500 estivaux de truite de rivière)
-La Serbache
-Depuis le bloc erratique au Bas-de-Riau jusqu’à sa source, avec
-ses affluents
-(700 estivaux de truite de rivière)
-Le Rio-du-Motélon I
-De 50 mètres en amont du lac de Montsalvens (à sa cote
-maximale) jusqu’au pont des Fossalets, sans ses affluents, à
-l’exception du ruisseau des Groins jusqu’à la hauteur du chalet des
-Groins-d’En-Bas
-(300 estivaux de truite de rivière)
-Le Rio-du-Motélon II
-Du pont des Fossalets jusqu’au point 1203 (confluence des
-ruisseaux de Varlavanne et de la Curarda)
-(300 estivaux de truite de rivière)
-Le Javroz
-De l’ancienne passerelle reliant la ferme des Rocs à la Chartreuse
-de la Valsainte, en passant par la ferme de Grosse-Grange,
-jusqu’au passage du chemin forestier à la hauteur de la place de
-parc Les Echelettes, avec les affluents suivants :
-Ruisseau des Féguelenets : du Javroz jusqu’au pont de la route La
-Valsainte–Les Echelettes
-La Tioleyre : du Javroz jusqu’à la hauteur du chalet des PetitsCreux
-(500 estivaux de truite de rivière)
-Le Liderrey et le Rio-de-l’Essert
-Ruisseau du Liderrey : depuis la confluence avec le Javroz jusqu’à
-sa source, sans les affluents
-Le Rio-de-l’Essert : depuis la confluence avec le Javroz jusqu’à la
-hauteur du départ du téléski de Plan-Paccot, sans les affluents
-(700 estivaux de truite de rivière)
-Le ruisseau de Coppet
-Depuis le pont de la route qui mène à la STEP jusqu’au chalet de
-la Lochetta, ainsi que son affluent, le ruisseau du Gros-Ganet
-(400 estivaux de truite de rivière)
-
-4
-
-Mise aux enchères et affermage des lots de pêche – O
-
-360.
-
-361.
-
-362.
-363.
-
-364.
-
-365.
-
-366.
-
-367.
-
-368.
-
-923.15
-
-Le Rio-du-Gros-Mont I
-De la Jogne jusqu’au pont des Rouvènes-Devant (pt 955), sans ses
-affluents
-(300 estivaux de truite de rivière)
-Le Rio-du-Gros-Mont II
-Du pont des Rouvènes-Devant (pt 955) jusqu’au pied de la chute
-en aval de Fessu-Devant, avec le ruisseau du Pra-Michy jusqu’à sa
-source et le ruisseau de la Féguelena jusqu’au pied du rocher
-(400 estivaux de truite de rivière)
-Le Rio-du-Petit-Mont
-De la Jogne jusqu’à ses sources, avec ses affluents
-(500 estivaux de truite de rivière)
-Le Diron (ruisseau de Maupas)
-De la Sionge jusqu’à la passerelle de la forêt des Troncs, sans ses
-affluents
-(300 estivaux de truite de rivière)
-La Neirigue V
-Du confluent du ruisseau des Grands-Marais jusqu’au pont des
-Moulenets, sans ses affluents
-(500 estivaux de truite de rivière)
-La Neirigue VI
-Du pont des Moulenets jusqu’à ses sources, avec le ruisseau des
-Roubattes et le ruisseau de Sâles, de sa confluence avec le
-ruisseau des Roubattes jusqu’à ses sources
-(1200 estivaux de truite de rivière)
-Le ruisseau du Pâquier
-De son embouchure dans l’Albeuve jusqu’au passage à gué qui
-mène au chalet des Pas et son affluent, le Rio-de-Sencery
-(600 estivaux de truite de rivière)
-La Marivue I
-De la Sarine jusqu’au pont près de la chapelle de l’Evi, sans ses
-affluents
-(600 estivaux de truite de rivière)
-La Marivue II
-Du pont près de la chapelle de l’Evi jusqu’à ses sources, avec ses
-affluents
-(900 estivaux de truite de rivière)
-
-5
-
-Mise aux enchères et affermage des lots de pêche – O
-
-369.
-
-370.
-
-371.
-
-372.
-
-923.15
-
-L’Hongrin I
-Du pont en aval d’Allières jusqu’au pont des Eaux-de-Lausanne,
-sans ses affluents
-(600 estivaux de truite de rivière)
-L’Hongrin II
-Du pont des Eaux-de-Lausanne jusqu’à la limite cantonale, sans
-ses affluents
-(300 estivaux de truite de rivière)
-La Tâna I
-De la première chute en amont de l’embouchure de la Sarine
-jusqu’à la première passerelle en aval de la cascade
-(300 estivaux de truite de rivière)
-La Tâna II
-Les ruisseaux des Marais et des Buillets, depuis l’amont de la
-cascade jusqu’à leurs sources, ainsi que le ruisseau de Plan-Rion,
-depuis l’amont de la cascade jusqu’au pont de la route de LiéryOdet face au Vanil-de-l’Aille
-(700 estivaux de truite de rivière)
-
-4. District du Lac
-Bibera II
-451.
-Vom Zusammenfluss mit dem Grossen Kanal bis zur
-Eisenbahnbrücke in Kerzers, mit ihren Zuflüssen; der Kanal von
-Galmiz und der Grosse Kanal bis zur Kantonsstrasse Kerzers–
-Münschemier, mit seinen Zuflüssen
-(500 Bachforellensömmerlinge)
-Bibera III
-452.
-Von der Eisenbahnbrücke in Kerzers bis zur Autobahnbrücke, mit
-dem Mühlekanal
-(300 Bachforellensömmerlinge)
-Bibera V
-453.
-Von der Brücke der Mühle Gempenach bis zur Brücke der Mühle
-Schönbühl, auf Freiburger Boden, ohne Zuflüsse
-(300 Bachforellensömmerlinge)
-Bibera VI
-454.
-Von der Brücke der Mühle Schönbühl bis zur Brücke Obere
-Mühle, ohne Zuflüsse
-(300 Bachforellensömmerlinge)
-
-6
-
-Mise aux enchères et affermage des lots de pêche – O
-
-455.
-
-456.
-
-457.
-
-458.
-
-923.15
-
-Bibera VII
-Von der Brücke Obere Mühle bis zur Brücke der Strasse
-Gurmels–Cressier, ohne Zuflüsse
-(300 Bachforellensömmerlinge)
-Le Chandon I
-Du pont de la route Faoug–Chandossel jusqu’au pont de la route
-Chandossel–Villarepos, avec le ruisseau des Echelles jusqu’au
-premier pont près des Baumes
-(500 estivaux de truite de rivière)
-Le Chandon II
-Du pont de la route Chandossel–Villarepos jusqu’à la limite
-cantonale (Bois-de-Lavaux)
-(300 estivaux de truite de rivière)
-Le Chandon III
-De la limite cantonale près de Malforin jusqu’à ses sources, ainsi
-que son affluent de Malforin, jusqu’à la grande chute en dessous
-de la STEP de Grolley
-(500 estivaux de truite de rivière)
-
-5. District de la Glâne
-Les ruisseaux de Blessens et de Rue
-551.
-De la Broye jusqu’à leurs sources, avec leurs affluents
-(700 estivaux de truite de rivière)
-Le ruisseau de Chavannes-les-Forts et le Fochaux
-552.
-De la Glâne jusqu’à leurs sources, avec leurs affluents
-(600 estivaux de truite de rivière)
-La Neirigue III
-553.
-Du pont du Moulin-Affamaz jusqu’au confluent du ruisseau des
-Brets, sans ses affluents
-(900 estivaux de truite de rivière)
-La Neirigue IV
-554.
-Du confluent du ruisseau des Brets jusqu’au confluent du ruisseau
-des Grands-Marais, avec son affluent, le ruisseau des Bioles
-(400 estivaux de truite de rivière)
-Le ruisseau des Nillettes
-555.
-De la Neirigue jusqu’à sa source, avec ses affluents
-(600 estivaux de truite de rivière)
-
-7
-
-Mise aux enchères et affermage des lots de pêche – O
-
-556.
-557.
-
-923.15
-
-Le ruisseau des Grands-Marais
-De la Neirigue jusqu’à ses sources
-(500 estivaux de truite de rivière)
-Le Mausson
-De la Neirigue jusqu’à ses sources, avec ses affluents
-(900 estivaux de truite de rivière)
-
-6. District de la Broye
-Le Bainoz I
-651.
-70 mètres en amont de son embouchure dans la Petite-Glâne
-(route qui mène à l’usine Bouverat) jusqu’à la prise d’eau du
-ruisseau des Moulins
-(300 estivaux de truite de rivière)
-Le Bainoz II
-652.
-De la prise d’eau du ruisseau des Moulins jusqu’à la limite
-cantonale, avec son affluent, le ruisseau de Murist
-(800 estivaux de truite de rivière)
-La Lembe I
-653.
-De la limite cantonale vers Coumin-Dessous jusqu’au pont à
-l’entrée nord-est du village de Cheiry
-(500 estivaux de truite de rivière)
-La Lembe II
-654.
-Du pont à l’entrée nord-est du village de Cheiry jusqu’à la limite
-cantonale en amont de la scierie de Prévondavaux, avec ses
-affluents
-(700 estivaux de truite de rivière)
-L’Arbogne II
-655.
-De la grande chute en aval du pont des Pelons jusqu’au pont du
-Moulin-de-Prez, sans ses affluents
-(300 estivaux de truite de rivière)
-L’Arignon
-656.
-Du pont de l’autoroute, à Bussy, jusqu’à l’embouchure du canal
-de Panama, à Frasses
-(500 estivaux de truite de rivière)
-
-8
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-7. District de la Veveyse
-La Biorde
-751.
-De la limite cantonale jusqu’à sa source, avec ses affluents, sur
-territoire fribourgeois
-(400 estivaux de truite de rivière)
-La Mionne
-752.
-De la limite cantonale jusqu’à ses sources, avec ses affluents, sur
-territoire fribourgeois
-(1000 estivaux de truite de rivière)
-Le Flon
-753.
-De la limite cantonale à Pont (Veveyse) jusqu’à ses sources, sans
-l’étang de la tourbière des Ecasseys
-(700 estivaux de truite de rivière)
-
-9
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-ANNEXE 2
-Liste des cours d’eau affectés exclusivement à la pisciculture pour la
-période 2016–2021 (art. 22 al. 1)
-
-District de la Sarine
-La Sonnaz supérieure
-159.
-Du pont de la route Belfaux–Lossy jusqu’à l’embouchure du
-ruisseau des Ruz, le Tiguelet, depuis son embouchure jusqu’à la
-ligne de chemin de fer au lieu-dit En La et le ruisseau du Moulin
-depuis son embouchure jusqu’en aval de Rafouet
-District de la Singine
-Galtera I
-268.
-Vom ersten Absturz oberhalb der Stadtmauer in Freiburg bis zur
-Brücke in Ameismühle, ohne den Tasbergbach
-Sodbach
-269.
-Von der Einmündung in die Sense bis zu seinen Quellen
-District du Lac
-Bibera IV
-459.
-Von der Kantonsgrenze bei Gempenach bis zur Brücke bei der
-Mühle Gempenach, einschliesslich des Lurtigenbaches
-District de la Glâne
-L’Arbogne V
-558.
-Du pont de la route Corserey–Grandsivaz jusqu’à ses sources,
-avec ses affluents, sur territoire fribourgeois
-
-1
-
-Mise aux enchères et affermage des lots de pêche – O
-
-923.15
-
-ANNEXE 3
-Amendes d’ordre (art. 23 et 24)
-Montant
-forfaitaire
-Fr.
-
-No
-
-Infractions
-
-FR 314
-
-Pêche en période de protection
-(art. 15 OAff)
-
-150.–
-
-FR 315
-
-Pêche en dehors des heures admises
-(art. 15 OAff)
-
-150.–
-
-FR 316
-
-Longueurs minimales
-(art. 16 OAff)
-
-150.–
-
-FR 317
-
-Interdiction de capture
-(art. 15 OAff)
-
-150.–
-
-FR 318
-
-Engins, modes de pêche et appâts interdits
-(art. 24 LPêche / art. 17 et 18 OAff)
-
-100.–
-
-FR 319
-
-Manipulation du poisson
-(art. 19 et 20 OAff)
-
-100.–
-
-FR 320
-
-Carte de pêche et formule de statistique
-(art. 15 al. 2 et 27 al. 2 LPêche /
-art. 9 et 21 OAff)
-
-100.–
-
-1
+2021_151
