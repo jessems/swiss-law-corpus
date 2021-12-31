@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2004-233-20210101-de-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2004-233-20220101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die <br>Schweizerische Nationalbank
 
 (Nationalbankverordnung, NBV)
 
-vom 18. März 2004 (Stand am 1. Januar 2021)
+vom 18. März 2004 (Stand am 1. Januar 2022)
 
 Die Schweizerische Nationalbank (SNB),
 
@@ -49,7 +49,7 @@ In dieser Verordnung gelten als:
 - g. *Anlage- und Holdinggesellschaft*: jede juristische Person, Gesellschaft und öffentlich-rechtliche Körperschaft, deren Zweck zur Hauptsache in der dauernden Verwaltung von Beteiligungen besteht und welche die im Anhang zu dieser Verordnung festgelegten Voraussetzungen erfüllt;
 - h*.*[^13] *systemisch bedeutsame Finanzmarktinfrastruktur:* ein Zahlungssystem, ein Zentralverwahrer oder eine zentrale Gegenpartei im Sinne von Artikel 22 Absatz 1 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 2015[^14] (FinfraG);
 - i.[^15] *Zahlungssystem:* eine Einrichtung im Sinne von Artikel 81 FinfraG;
-- j.[^16] ...
+- j.[^16] …
 - k.[^17] *Zentralverwahrer:* ein Betreiber im Sinne von Artikel 61 Absatz 1 FinfraG;
 - l.[^18] *zentrale* *Gegenpartei:* eine Einrichtung im Sinne von Artikel 48 FinfraG;
 - m.[^19] *Betreiber:* ein Zentralverwahrer sowie jede Person und Gesellschaft, die ein Zahlungssystem oder eine zentrale Gegenpartei betreibt;
@@ -105,7 +105,7 @@ Der Anhang zu dieser Verordnung legt für jede Erhebung fest:
 
 <sup>2</sup> Ist die Nationalbank zur Erfüllung einer gesetzlichen Aufgabe dringend auf die Daten einer bestimmten Erhebung angewiesen, so legt sie für diese während eines begrenzten Zeitraums die Einreichefrist und die Periodizität abweichend vom Anhang fest.
 
-<sup>3</sup> ...[^30]
+<sup>3</sup> …[^30]
 
 ###### Art. 6 Zusatzerhebungen
 
@@ -149,7 +149,7 @@ Zieht die Nationalbank Dritte zur Durchführung von Erhebungen bei, so werden di
 
 <sup>2</sup> Für eine Ausnahme von diesen Pflichten bedarf es der schriftlichen Zustimmung der Nationalbank.
 
-<sup>3</sup> Die Dritten haben nachzuweisen, dass sie die erforderlichen technischen und organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Verordnung vom 14. Juni 1993[^31] zum Bundesgesetz über den Datenschutz getroffen haben.
+<sup>3</sup> Die Dritten haben nachzuweisen, dass sie die erforderlichen technischen und organisatorischen Massnahmen zur Bearbeitung dieser Daten gemäss der Datenschutzverordnung vom 31. August 2022[^31] getroffen haben.
 
 ###### Art. 10 Form der Meldungen
 
@@ -191,11 +191,11 @@ Für die Berechnung der Mindestreserven sind folgende auf Schweizerfranken laute
 - c. 20 Prozent der Verpflichtungen aus kündbaren Kundeneinlagen (ohne gebundene Vorsorgegelder);
 - d. Verpflichtungen aus Kundeneinlagen, die auf Sicht lauten oder innerhalb von drei Monaten fällig werden (inklusive *Callgelder*);
 - e. Verpflichtungen aus Kassenobligationen, die innerhalb von drei Monaten fällig werden;
-- f.[^34] ...
+- f.[^34] …
 
 <sup>1bis</sup> Für die Berechnung nicht massgeblich sind Verpflichtungen gegenüber Banken, die selber aufgrund der Artikel 17 und 18 NBG mindestreservepflichtig sind.
 
-<sup>2</sup> ...[^35]
+<sup>2</sup> …[^35]
 
 <sup>3</sup> Die in Absatz 1 Buchstaben a–e verwendeten Begriffe beziehen sich auf die Rechnungslegungsvorschriften der FINMA[^36].[^37]
 
@@ -280,7 +280,7 @@ Der Betreiber verfügt über angemessene Regeln und Verfahren zur Unternehmensf�
 
 <sup>2</sup> Der Betreiber verfügt über Mechanismen, die es erlauben, die Bedürfnisse der Teilnehmer in Bezug auf die Dienstleistungen der Finanzmarktinfrastruktur zu erheben.
 
-<sup>3</sup> und <sup>4</sup> ...[^48]
+<sup>3</sup> und <sup>4</sup> …[^48]
 
 ###### Art. 22a Verwaltungsrat, Geschäftsführung und interne Revision
 
@@ -292,13 +292,13 @@ Der Betreiber verfügt über angemessene Regeln und Verfahren zur Unternehmensf�
 
 <sup>4</sup> Die interne Revision ist von der Geschäftsführung unabhängig und erstattet dem Verwaltungsrat oder einem seiner Ausschüsse Bericht. Sie verfügt über ausreichend Ressourcen und hat ein unbeschränktes Prüfrecht sowie ein uneingeschränktes Recht, auf sämtliche Unterlagen sowie Datenträger und Informationsverarbeitungssysteme zuzugreifen.
 
-<sup>5</sup> ...[^49]
+<sup>5</sup> …[^49]
 
 ###### Art. 22b Dokumentation und Aufbewahrung
 
 <sup>1</sup> Der Betreiber zeichnet die wesentlichen erbrachten Dienstleistungen und ausgeübten Tätigkeiten auf und bewahrt sämtliche Aufzeichnungen für einen Zeitraum von zehn Jahren auf.
 
-<sup>2</sup> und <sup>3</sup> ...[^50]
+<sup>2</sup> und <sup>3</sup> …[^50]
 
 ###### Art. 23 Vertragliche Grundlagen
 
@@ -326,9 +326,9 @@ Der Betreiber veröffentlicht regelmässig in Grundzügen alle wesentlichen die 
 - c. die Rechte und Pflichten der Teilnehmer;
 - d. die Voraussetzungen für die Teilnahme und die Kriterien zur Suspendierung und zum Ausschluss eines Teilnehmers;
 - e. die Regeln und Verfahren beim Ausfall eines Teilnehmers;
-- f.[^51] ...
+- f.[^51] …
 - g. die aggregierten Transaktionsvolumina und -beträge;
-- h.[^52] ...
+- h.[^52] …
 - i. die Preise und Gebühren für die von der Finanzmarktinfrastruktur erbrachten Dienstleistungen, einschliesslich der Bedingungen für die Gewährung von Rabatten.
 
 <sup>2</sup> Er veröffentlicht Informationen gemäss den Vorgaben der relevanten internationalen Gremien.
@@ -888,7 +888,7 @@ Anhang
 
 | Bezeichnung der Erhebung: | Erhebungen der Leistungsbilanz |
 |---|---|
-| Erhebungsgegenstand: | Grenzüberschreitender Handel mit Waren (ohne Aussenhandel gemäss Erhebung der Eidgenössischen Zollverwaltung) und Dienstleistungen, Transithandel, Handel im Zusammenhang mit Lohnveredelung und Produktion im Ausland, grenzüberschreitende <br>Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^87] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Gliederung nach Ländern, Art der Transaktionen sowie nach Wirtschaftssektoren |
+| Erhebungsgegenstand: | Grenzüberschreitender Handel mit Waren (ohne Aussenhandel gemäss Erhebung des Bundesamts für Zoll und Grenzsicherheit[^87]) und Dienstleistungen, Transithandel, Handel im Zusammenhang mit Lohnveredelung und Produktion im Ausland, grenzüberschreitende Arbeits- und Vermögenseinkommen sowie Übertragungen gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^88] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Gliederung nach Ländern, Art der Transaktionen sowie nach Wirtschaftssektoren |
 | Art der Erhebung: | Teilerhebungen |
 | Auskunftspflichtige Institute: | Juristische Personen und Gesellschaften, wenn der Transaktionswert 100 000 Franken je Erhebungsgegenstand überschreitet |
 | Erhebungsstufe: | – |
@@ -898,7 +898,7 @@ Anhang
 
 | Bezeichnung der Erhebung: | Erhebungen der Kapitalverflechtungen <br>mit dem Ausland |
 |---|---|
-| Erhebungsgegenstand: | Grenzüberschreitende Kapitalflüsse (Transaktionen), Kapitalbestände (Auslandaktiven und -passiven) und Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^88] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Die Erhebung umfasst sowohl konzerninterne Beziehungen (Direktinvestitionen) als auch die Beziehungen zu Dritten Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern, Kapitalarten, Währungen sowie nach Wirtschaftssektoren |
+| Erhebungsgegenstand: | Grenzüberschreitende Kapitalflüsse (Transaktionen), Kapitalbestände (Auslandaktiven und -passiven) und Kapitalerträge gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der Europäischen Union (EU) gemäss dem Abkommen vom 26. Oktober 2004[^89] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik. Die Erhebung umfasst sowohl konzerninterne Beziehungen (Direktinvestitionen) als auch die Beziehungen zu Dritten Die Direktinvestoren melden auch operative Angaben über Mehrheitsbeteiligungen im Ausland (Personalbestand, Umsatz, Anzahl Unternehmen), die Direktinvestitionsunternehmen zusätzlich den Personalbestand im Inland. Gliederung nach Ländern, Kapitalarten, Währungen sowie nach Wirtschaftssektoren |
 | Art der Erhebung: | Teilerhebungen |
 | Auskunftspflichtige Institute: | Juristische Personen und Gesellschaften, wenn der Transaktionswert 1 Million Franken je Erhebungsgegenstand überschreitet bzw. wenn die Auslandaktiven oder -passiven zum Erhebungszeitpunkt 10 Millionen Franken je Erhebungsgegenstand übersteigen |
 | Erhebungsstufe: | – |
@@ -976,7 +976,7 @@ Anhang
 [^28]: Fassung gemäss Ziff. I der V der SNB vom 2. Juli 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4627).
 [^29]: Fassung gemäss Ziff. I der V der SNB vom 26. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5307).
 [^30]: Aufgehoben durch Ziff. I der V der SNB vom 10. Juni 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1987).
-[^31]: SR 235.11
+[^31]: SR 235.11. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Sept. 2023 angepasst.
 [^32]: SR 152.1
 [^33]: Fassung gemäss Ziff. I der V der SNB vom 7. Mai 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3023).
 [^34]: Aufgehoben durch Ziff. I der V der SNB vom 31. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3909).
@@ -1032,5 +1032,6 @@ Anhang
 [^84]: 4. Kapitel, Art. 25–42 der Bankenverordnung vom 30. April 2014 (SR 952.02)
 [^85]: Rechnungslegungsverordnung-FINMA vom 31. Oktober 2019 (SR 952.024.1) sowie FINMA-Rundschreiben 2020/1 vom 31. Oktober 2019 betreffend Rechnungslegung ‒ Banken.
 [^86]: SR 951.31
-[^87]: SR 0.431.026.81
+[^87]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^88]: SR 0.431.026.81
+[^89]: SR 0.431.026.81
