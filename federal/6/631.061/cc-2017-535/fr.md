@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/535"
 title: "Ordonnance du 23 août 2017 sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (Ordonnance sur le traitement des données dans l’OFDF, OTDD)"
 short: "OTDD"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/535/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-535-20220101-fr-xml-1.xml"
 format: "akn"
 ---
 
 631.061
 
-Ordonnance<br>sur le traitement des données personnelles dans l’Administration fédérale des douanes
+Ordonnance<br>sur le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières
 
-(Ordonnance sur le traitement des données dans l’AFD, OTDD)
+(Ordonnance sur le traitement des données dans l’OFDF, OTD-OFDF)**[^1]**
 
-du 23 août 2017 (Etat le 1<sup>er</sup> janvier 2021)
+du 23 août 2017 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 2, al. 2, 110, al. 3, et 112, al. 5, de la loi du 18 mars 2005 sur les douanes (LD)[^1],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^2],<br>vu l’art. 27, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération[^3],<br>vu l’art. 19 de la loi du 20 juin 1933 sur le contrôle des métaux précieux[^4],<br>en exécution de la Convention du 20 mai 1987 relative à un régime de transit commun[^5],
+vu les art. 2, al. 2, 110, al. 3, et 112, al. 5, de la loi du 18 mars 2005 sur les douanes (LD)[^2],<br>vu l’art. 57*h*, al. 3, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],<br>vu l’art. 27, al. 2, de la loi du 24 mars 2000 sur le personnel de la Confédération[^4],<br>vu l’art. 19 de la loi du 20 juin 1933 sur le contrôle des métaux précieux[^5],<br>en exécution de la Convention du 20 mai 1987 relative à un régime de transit commun[^6],
 
 arrête:
 
@@ -28,17 +28,17 @@ arrête:
 
 ###### Art. 1 Objet et droit applicable
 
-<sup>1</sup> La présente ordonnance règle le traitement des données personnelles dans l’Administration fédérale des douanes (AFD).
+<sup>1</sup> La présente ordonnance règle le traitement des données personnelles dans l’Office fédéral de la douane et de la sécurité des frontières (OFDF).
 
-<sup>2</sup> Le système d’information en matière pénale (art. 110*a* LD) est régi par l’ordonnance du 20 septembre 2013 relative au système d’information en matière pénale de l’Administration fédérale des douanes[^6].
+<sup>2</sup> Le système d’information en matière pénale (art. 110*a* LD) est régi par l’ordonnance du 20 septembre 2013 relative au système d’information en matière pénale de l’Office fédéral de la douane et de la sécurité des frontières[^7].
 
-<sup>3</sup> Le système d’information pour appareils de prises de vue, de relevé et autres appareils de surveillance (art. 110*f* LD) est régi par l’ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Administration fédérale des douanes[^7].
+<sup>3</sup> Le système d’information pour appareils de prises de vue, de relevé et autres appareils de surveillance (art. 110*f* LD) est régi par l’ordonnance du 4 avril 2007 régissant l’utilisation d’appareils de prises de vue, de relevé et d’autres appareils de surveillance par l’Office fédéral de la douane et de la sécurité des frontières[^8].
 
 ###### Art. 2 Annexes
 
 <sup>1</sup>
 
-S’agissant des systèmes d’information de l’AFD, les annexes règlent:
+S’agissant des systèmes d’information de l’OFDF, les annexes règlent:
 
 - a. le but;
 - b. le contenu;
@@ -54,15 +54,15 @@ Dans les annexes, sont réputés identité en tant que de besoin:
 
 ###### Art. 3 Compétence et responsabilité
 
-<sup>1</sup> L’AFD est responsable des systèmes d’information faisant l’objet de la présente ordonnance.
+<sup>1</sup> L’OFDF est responsable des systèmes d’information faisant l’objet de la présente ordonnance.
 
-<sup>2</sup> Elle est responsable des données qu’elle traite ainsi que de leur contenu.
+<sup>2</sup> Il est responsable des données qu’il traite ainsi que de leur contenu.
 
 ###### Art. 4 Organisation
 
-<sup>1</sup> Les systèmes d’information fondés sur un traitement électronique des données sont exploités sous la forme d’applications propres ou sur la plate-forme bureautique par l’Office fédéral de l’informatique et de la télécommunication (OFIT) sur mandat de l’AFD. L’OFIT est responsable de l’exploitation des systèmes d’information.
+<sup>1</sup> Les systèmes d’information fondés sur un traitement électronique des données sont exploités sous la forme d’applications propres ou sur la plate-forme bureautique par l’Office fédéral de l’informatique et de la télécommunication (OFIT) sur mandat de l’OFDF. L’OFIT est responsable de l’exploitation des systèmes d’information.
 
-<sup>2</sup> Si les mêmes données sont traitées par divers offices de l’AFD, les systèmes d’information correspondants peuvent être mis en réseau pour autant que cela soit nécessaire à un traitement efficace des données.
+<sup>2</sup> Si les mêmes données sont traitées par divers offices de l’OFDF, les systèmes d’information correspondants peuvent être mis en réseau pour autant que cela soit nécessaire à un traitement efficace des données.
 
 # Section 2 Traitement des données
 
@@ -72,25 +72,25 @@ Dans les annexes, sont réputés identité en tant que de besoin:
 
 <sup>2</sup> La collecte de données personnelles doit être reconnaissable par les personnes concernées.
 
-<sup>3</sup> Les collaborateurs de l’AFD disposent des autorisations de traitement des données dont ils ont besoin pour exécuter leurs tâches, sauf disposition contraire dans l’annexe concernée.
+<sup>3</sup> Les collaborateurs de l’OFDF disposent des autorisations de traitement des données dont ils ont besoin pour exécuter leurs tâches, sauf disposition contraire dans l’annexe concernée.
 
 ###### Art. 6 Plate-forme centrale d’exploitation des données
 
-<sup>1</sup> L’AFD peut créer et gérer des plates-formes pour l’exploitation des données tirées des systèmes d’information visés par la présente ordonnance.
+<sup>1</sup> L’OFDF peut créer et gérer des plates-formes pour l’exploitation des données tirées des systèmes d’information visés par la présente ordonnance.
 
-<sup>2</sup> Les données ne peuvent être exploitées qu’à des fins statistiques, pour l’établissement d’analyses des risques et pour servir de base de soutien à la direction et au pilotage de l’AFD.
+<sup>2</sup> Les données ne peuvent être exploitées qu’à des fins statistiques, pour l’établissement d’analyses des risques et pour servir de base de soutien à la direction et au pilotage de l’OFDF.
 
 ###### Art. 7 Communication des données
 
-<sup>1</sup> L’AFD communique les données tirées des systèmes d’information à d’autres autorités en Suisse ainsi qu’à des tiers lorsqu’une telle obligation d’informer est prévue par la loi.
+<sup>1</sup> L’OFDF communique les données tirées des systèmes d’information à d’autres autorités en Suisse ainsi qu’à des tiers lorsqu’une telle obligation d’informer est prévue par la loi.
 
 <sup>2</sup> La communication des données par procédure d’appel n’est possible que si l’annexe concernée le prévoit expressément.
 
 ###### Art. 8 Droits des personnes concernées
 
-Les droits des personnes concernées, en particulier le droit d’accès aux données, à leur rectification et à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^8] et ses dispositions d’exécution.
+Les droits des personnes concernées, en particulier le droit d’accès aux données, à leur rectification et à leur destruction, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^9] et ses dispositions d’exécution.
 
-###### Art. 9 Obligations de l’AFD
+###### Art. 9 Obligations de l’OFDF
 
 Les données inexactes et celles qui ne sont pas conformes à la présente ordonnance doivent être corrigées ou détruites d’office.
 
@@ -104,17 +104,17 @@ Les données inexactes et celles qui ne sont pas conformes à la présente ordon
 
 ###### Art. 11 Archivage des données
 
-Les données dont on n’a plus besoin et les données dont le délai de conservation a expiré sont proposées aux Archives fédérales. La proposition, l’évaluation et la livraison des données sont régies par la loi fédérale du 26 juin 1998 sur l’archivage[^9].
+Les données dont on n’a plus besoin et les données dont le délai de conservation a expiré sont proposées aux Archives fédérales. La proposition, l’évaluation et la livraison des données sont régies par la loi fédérale du 26 juin 1998 sur l’archivage[^10].
 
 ###### Art. 12 Sécurité des données
 
-<sup>1</sup> La garantie de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^10] et par l’ordonnance du 27 mai 2020 sur les cyberrisques[^11].[^12]
+<sup>1</sup> La garantie de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^11] et par l’ordonnance du 27 mai 2020 sur les cyberrisques[^12].[^13]
 
 <sup>2</sup> Les données, les programmes et les documentations qui y sont rattachés doivent être protégés contre tout traitement non autorisé, la destruction et le vol. Ils doivent pouvoir être restaurés.
 
-<sup>3</sup> L’office compétent de l’AFD configure l’accès aux divers systèmes d’information pour chaque utilisateur avec des profils d’utilisateur, des mots de passe et des logins individuels en concertation avec l’OFIT, de telle sorte que les systèmes d’information soient utilisés dans les seules limites des compétences de chaque utilisateur. Les mots de passe communs et les logins collectifs ne sont admis qu’exceptionnellement.
+<sup>3</sup> L’office compétent de l’OFDF configure l’accès aux divers systèmes d’information pour chaque utilisateur avec des profils d’utilisateur, des mots de passe et des logins individuels en concertation avec l’OFIT, de telle sorte que les systèmes d’information soient utilisés dans les seules limites des compétences de chaque utilisateur. Les mots de passe communs et les logins collectifs ne sont admis qu’exceptionnellement.
 
-<sup>4</sup> L’AFD édicte en concertation avec l’OFIT des prescriptions relatives aux mesures organisationnelles et techniques assurant la sécurité des données et veille à ce que le traitement de données soit automatiquement enregistré.
+<sup>4</sup> L’OFDF édicte en concertation avec l’OFIT des prescriptions relatives aux mesures organisationnelles et techniques assurant la sécurité des données et veille à ce que le traitement de données soit automatiquement enregistré.
 
 ###### Art. 13 Statistiques
 
@@ -126,9 +126,9 @@ Les données dont on n’a plus besoin et les données dont le délai de conserv
 
 <sup>4</sup> Le délai en matière de conservation et de destruction des résultats du traitement est régi par l’art. 10.
 
-###### Art. 14 Exploitation des sites Intranet et Internet de l’AFD
+###### Art. 14 Exploitation des sites Intranet et Internet de l’OFDF
 
-<sup>1</sup> L’exploitation des sites Intranet et Internet de l’AFD peut requérir le traitement par l’AFD de données relatives à des personnes qui utilisent ces sites (log-files).
+<sup>1</sup> L’exploitation des sites Intranet et Internet de l’OFDF peut requérir le traitement par l’OFDF de données relatives à des personnes qui utilisent ces sites (log-files).
 
 <sup>2</sup> Les données personnelles ne peuvent être traitées que pour cette exploitation et pas plus longtemps que nécessaire. Elles doivent être détruites ou rendues anonymes au terme de l’exploitation.
 
@@ -136,22 +136,22 @@ Les données dont on n’a plus besoin et les données dont le délai de conserv
 
 ###### Art. 15 Abrogation d’un autre acte
 
-L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^13] est abrogée.
+L’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^14] est abrogée.
 
 ###### Art. 16 Modification d’un autre acte
 
-...*[^14]*
+...*[^15]*
 
 ###### Art. 17 Dispositions transitoires
 
-Les données ci-après des systèmes d’information visés par l’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^15] qui ne sont plus exploités au moment de l’entrée en vigueur de la présente ordonnance, sont détruites dès lors qu’elles ne sont plus nécessaires et au plus tard cinq ans après leur saisie, à moins qu’elles ne soient archivées:
+Les données ci-après des systèmes d’information visés par l’ordonnance du 4 avril 2007 sur le traitement des données dans l’AFD[^16] qui ne sont plus exploités au moment de l’entrée en vigueur de la présente ordonnance, sont détruites dès lors qu’elles ne sont plus nécessaires et au plus tard cinq ans après leur saisie, à moins qu’elles ne soient archivées:
 
 - a. les preuves du placement sous régime douanier pour l’admission d’aéronefs; formulaire 15.15 (annexe A 14);
 - b. les données relatives au contrôle du placement sous régime douanier des aéronefs suisses et étrangers (annexe A 15);
 - c. les entreprises exploitant des autocars en trafic de ligne dans le cadre d’une concession (annexe A 17);
 - d. les personnes sollicitant le remboursement de la redevance forfaitaire sur le trafic des poids lourds (RPLP) pour les courses à l’étranger, les courses en TCNA et les transports de bois (annexe A 18);
 - e. les preuves du placement sous régime douanier pour l’admission ordinaire de bateaux; formulaire 15.10 (annexe A 19);
-- f. les données relatives aux enquêtes préliminaires et à l’analyse spéciale de l’AFD (annexe A 35);
+- f. les données relatives aux enquêtes préliminaires et à l’analyse spéciale de l’OFDF (annexe A 35);
 - g. les déclarations de garantie concernant l’impôt sur les huiles minérales (annexe A 40);
 - h. les données relatives au contrôle de la teneur en soufre de l’huile de chauffage extra-légère, de l’essence et de l’huile diesel (annexe A 43);
 - i. la liste des enquêtes pénales menées par les sections Enquêtes des directions d’arrondissement (annexe B 7);
@@ -175,10 +175,10 @@ Annexe 1
 
 - 1.1
   Le système d’information «Argos» est utilisé pour:
-  - a. l’enregistrement des résultats des contrôles réalisés par l’AFD dans le trafic transfrontalier des marchandises;
-  - b. l’analyse des contrôles réalisés par l’AFD;
+  - a. l’enregistrement des résultats des contrôles réalisés par l’OFDF dans le trafic transfrontalier des marchandises;
+  - b. l’analyse des contrôles réalisés par l’OFDF;
   - c. le contrôle subséquent des taxations et des processus douaniers;
-  - d. la collecte de données nécessaires à l’établissement des rapports concernant l’exécution des tâches de l’AFD.
+  - d. la collecte de données nécessaires à l’établissement des rapports concernant l’exécution des tâches de l’OFDF.
 - 1.2 Les données personnelles peuvent être utilisées à des fins statistiques.
 
 ## 2. Contenu
@@ -190,7 +190,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.3 s’agissant des contrôles douaniers: la date, l’heure, le lieu, la quantité et la valeur des marchandises, le motif du contrôle, le résultat du contrôle, les mesures pénales et administratives et les autres conséquences du contrôle;
 - 2.4 le nom du bureau de douane ayant procédé au contrôle.
 
-## 3. Importation de données d’autres systèmes d’information de l’AFD
+## 3. Importation de données d’autres systèmes d’information de l’OFDF
 
 L’importation de données des systèmes d’information pour le placement sous régime douanier (annexes 23, 24 et 25) est autorisée.
 
@@ -198,9 +198,9 @@ L’importation de données des systèmes d’information pour le placement sous
 
 Sont autorisés à traiter les données:
 
-- 4.1 les collaborateurs des services d’exploitation de l’AFD qui effectuent des contrôles;
-- 4.2 les collaborateurs des services administratifs de l’AFD qui contrôlent les services d’exploitation de l’AFD;
-- 4.3 les collaborateurs de l’AFD qui traitent des affaires pénales.
+- 4.1 les collaborateurs des services d’exploitation de l’OFDF qui effectuent des contrôles;
+- 4.2 les collaborateurs des services administratifs de l’OFDF qui contrôlent les services d’exploitation de l’OFDF;
+- 4.3 les collaborateurs de l’OFDF qui traitent des affaires pénales.
 
 ## 5. Délai de conservation
 
@@ -227,19 +227,19 @@ Le système d’information peut contenir les données suivantes:
 - 2.1 l’identité, y compris la branche d’activité et le numéro TVA, des entreprises concernées par le trafic de personnes et de marchandises;
 - 2.2 l’identité, y compris la branche d’activité et le numéro TVA, des personnes assujetties à l’obligation de déclarer, des transitaires, des expéditeurs et des destinataires des marchandises;
 - 2.3 pour chaque entreprise: des indications concernant les placements sous régime douanier, les vérifications, les rectifications, les perceptions subséquentes, les procédures pénales, y compris la nature de l’infraction et le montant de l’amende, et les avertissements dont l’entreprise a fait l’objet;
-- 2.4 des indications concernant les importations, les exportations et les transits de marchandises considérés à risque par l’AFD;
+- 2.4 des indications concernant les importations, les exportations et les transits de marchandises considérés à risque par l’OFDF;
 - 2.5 des indications concernant les analyses de risques effectuées et les éventuelles mesures prises.
 
 ## 3. Autorisations et publication
 
 - 3.1
   Sont autorisés à traiter les données:
-  - a. les collaborateurs qui réalisent des analyses de risques pour l’AFD;
-  - b. les collaborateurs des services d’exploitation de l’AFD qui ont besoin d’informations provenant du système d’information pour exécuter leurs tâches;
-  - c. les collaborateurs des services administratifs de l’AFD qui contrôlent les services d’exploitation de l’AFD;
+  - a. les collaborateurs qui réalisent des analyses de risques pour l’OFDF;
+  - b. les collaborateurs des services d’exploitation de l’OFDF qui ont besoin d’informations provenant du système d’information pour exécuter leurs tâches;
+  - c. les collaborateurs des services administratifs de l’OFDF qui contrôlent les services d’exploitation de l’OFDF;
   - d. les collaborateurs qui traitent des affaires pénales.
 - 3.2
-  Peuvent être publiées sur l’intranet de l’AFD les données ci-après issues des analyses de risques:
+  Peuvent être publiées sur l’intranet de l’OFDF les données ci-après issues des analyses de risques:
   - a. le nom de la personne;
   - b. les marchandises;
   - c. les risques;
@@ -253,8 +253,8 @@ Annexe 3
 
 Le système d’information «SAE et localisation» est utilisé pour:
 
-- 1.1 la collecte et le traitement de toutes les informations nécessaires au pilotage opérationnel et stratégique ainsi qu’à la direction des engagements de l’AFD;
-- 1.2 l’utilisation efficace et opportune des ressources lors des contrôles douaniers planifiés et des événements inattendus dans le cadre de l’exécution des tâches de l’AFD;
+- 1.1 la collecte et le traitement de toutes les informations nécessaires au pilotage opérationnel et stratégique ainsi qu’à la direction des engagements de l’OFDF;
+- 1.2 l’utilisation efficace et opportune des ressources lors des contrôles douaniers planifiés et des événements inattendus dans le cadre de l’exécution des tâches de l’OFDF;
 - 1.3 la représentation de tels événements.
 
 ## 2. Contenu
@@ -270,9 +270,9 @@ Le système d’information peut contenir les données suivantes:
 
 Sont autorisés à traiter les données:
 
-- 3.1 les collaborateurs qui planifient, pilotent et dirigent les engagements de l’AFD;
-- 3.2 les collaborateurs des services d’exploitation de l’AFD qui ont besoin d’informations provenant du système d’information pour exécuter leurs tâches;
-- 3.3 les collaborateurs des services administratifs de l’AFD qui contrôlent les services d’exploitation de l’AFD;
+- 3.1 les collaborateurs qui planifient, pilotent et dirigent les engagements de l’OFDF;
+- 3.2 les collaborateurs des services d’exploitation de l’OFDF qui ont besoin d’informations provenant du système d’information pour exécuter leurs tâches;
+- 3.3 les collaborateurs des services administratifs de l’OFDF qui contrôlent les services d’exploitation de l’OFDF;
 - 3.4 les collaborateurs qui traitent des affaires pénales.
 
 Annexe 4
@@ -295,7 +295,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.1 s’agissant des constats et événements à la frontière: l’identité des personnes impliquées, les photographies d’identité, la description des personnes, les enregistrements audio et vidéo des personnes interrogées, les indications concernant le véhicule et les marchandises ainsi que la date, l’heure et le lieu du contrôle, le genre de trafic contrôlé, l’office, le genre d’engagement et le domaine juridique concerné;
 - 2.2 s’agissant des communications sur les interceptions à la frontière: l’identité des personnes impliquées, les photographies d’identité, la description des personnes, les indications concernant le véhicule et les marchandises ainsi que la date, l’heure et le lieu du contrôle, le genre de trafic contrôlé, l’office, le genre d’engagement et le domaine juridique concerné;
 - 2.3
-  les données suivantes, transmises en vertu de l’art. 6 de l’ordonnance du 11 février 2009 sur le contrôle du trafic transfrontière de l’argent liquide[^16]:
+  les données suivantes, transmises en vertu de l’art. 6 de l’ordonnance du 11 février 2009 sur le contrôle du trafic transfrontière de l’argent liquide[^17]:
   - a. l’identité des personnes assujetties à l’obligation de renseigner,
   - b. le montant de l’argent liquide,
   - c. des indications sur l’origine et l’utilisation prévue de l’argent liquide,
@@ -309,14 +309,14 @@ Le système d’information peut contenir les données suivantes:
 - 3.1
   Les données visées aux ch. 2.1 et 2.2 sont soumises aux autorisations suivantes:
   - a. Les collaborateurs compétents du Cgfr et des bureaux de douane sont autorisés à traiter les données;
-  - b. Les collaborateurs compétents de l’AFD qui s’occupent des affaires pénales ou de l’établissement des analyses de risques sont autorisés à traiter les données;
-  - c. Les spécialistes des stupéfiants de l’AFD sont autorisés à traiter les données relevant du domaine des stupéfiants;
+  - b. Les collaborateurs compétents de l’OFDF qui s’occupent des affaires pénales ou de l’établissement des analyses de risques sont autorisés à traiter les données;
+  - c. Les spécialistes des stupéfiants de l’OFDF sont autorisés à traiter les données relevant du domaine des stupéfiants;
   - d. Les collaborateurs compétents de l’Office fédéral de la police (fedpol) et du Secrétariat d’État aux migrations ont accès aux données par la procédure d’appel;
   - e. Les collaborateurs compétents des autorités de police cantonales ont accès aux données par la procédure d’appel dans les limites des accords prévus à l’art. 97 LD.
 - 3.2
   Les données visées au ch. 2.3 sont soumises aux autorisations suivantes:
   - a. Les collaborateurs compétents du Cgfr et les spécialistes des bureaux de douane responsables des communications sont autorisés à traiter les données;
-  - b. Les collaborateurs de l’AFD qui sont responsables du traitement des affaires pénales ou des analyses de risques, ainsi que les personnes compétentes en matière d’analyses au sens de l’art. 9 de l’ordonnance sur le contrôle du trafic transfrontière de l’argent liquide, sont autorisés à traiter les données;
+  - b. Les collaborateurs de l’OFDF qui sont responsables du traitement des affaires pénales ou des analyses de risques, ainsi que les personnes compétentes en matière d’analyses au sens de l’art. 9 de l’ordonnance sur le contrôle du trafic transfrontière de l’argent liquide, sont autorisés à traiter les données;
   - c. Les collaborateurs de fedpol compétents en matière de lutte contre le blanchiment d’argent et le financement du terrorisme ont accès aux données par la procédure d’appel.
 
 Annexe 5
@@ -330,15 +330,15 @@ Annexe 5
   - a. la perception des redevances;
   - b. la gestion des débiteurs et des créanciers;
   - c. la gestion des sûretés fournies;
-  - d. la gestion des mesures d’encaissement fondées sur la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^17].
+  - d. la gestion des mesures d’encaissement fondées sur la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^18].
 - 1.2 Les données personnelles peuvent être utilisées pour l’établissement de rapports et de statistiques ainsi que pour la planification des contrôles portant sur les finances et la comptabilité.
 
 ## 2. Contenu
 
 Les systèmes d’information peuvent contenir les données suivantes:
 
-- 2.1 l’identité des personnes physiques ou morales et des associations de personnes qui recourent à la procédure centralisée de décompte de l’administration des douanes;
-- 2.2 l’identité des débiteurs et des créanciers de l’AFD ainsi que des personnes assujetties aux redevances qui font l’objet d’un régime de transit commun;
+- 2.1 l’identité des personnes physiques ou morales et des associations de personnes qui recourent à la procédure centralisée de décompte de l’OFDF;
+- 2.2 l’identité des débiteurs et des créanciers de l’OFDF ainsi que des personnes assujetties aux redevances qui font l’objet d’un régime de transit commun;
 - 2.3 des indications relatives aux mouvements financiers liés à la perception et à la gestion des recettes, des dépenses et des sûretés fournies.
 
 ## 3. Délai de conservation
@@ -347,7 +347,7 @@ Les données sont détruites dix ans après leur saisie.
 
 Annexe 6
 
-# Système d’information pour la gestion des immeubles de l’AFD
+# Système d’information pour la gestion des immeubles de l’OFDF
 
 ## 1. But
 
@@ -368,14 +368,14 @@ Annexe 7
 
 Le système d’information «Perizoll» est utilisé pour:
 
-- 1.1 la saisie des allocations, indemnités et primes spécifiques à l’AFD qui ne peuvent pas être comptabilisées à l’aide du programme «SAP PT»;
+- 1.1 la saisie des allocations, indemnités et primes spécifiques à l’OFDF qui ne peuvent pas être comptabilisées à l’aide du programme «SAP PT»;
 - 1.2 la communication à l’Office fédéral du personnel (OFPER) et au Centre de services en matière de personnel du Département fédéral des finances (DFF) des données relatives aux décomptes pour le traitement et le versement, avec le salaire mensuel, des allocations, indemnités et primes.
 
 ## 2. Contenu
 
 Le système d’information peut contenir les données suivantes:
 
-- 2.1 l’identité des collaborateurs de l’AFD;
+- 2.1 l’identité des collaborateurs de l’OFDF;
 - 2.2 la durée et le nombre de tours de service continus;
 - 2.3 le nombre d’engagements effectués dans le cadre de plans de service fixes;
 - 2.4 la durée du travail de nuit;
@@ -386,7 +386,7 @@ Le système d’information peut contenir les données suivantes:
 ## 3. Importation de données d’autres systèmes d’information et communication des données
 
 - 3.1 L’importation de données provenant du système d’information pour la gestion des données du personnel (IGDP) qui concernent la gestion de l’organisation, l’administration du personnel, le décompte du salaire, la gestion du temps de travail et la gestion des rémunérations est autorisée.
-- 3.2 Les données relatives au décompte des allocations, indemnités et primes des collaborateurs de l’AFD peuvent être communiquées à l’OFPER et au Centre de services en matière de personnel du DFF pour leur versement mensuel.
+- 3.2 Les données relatives au décompte des allocations, indemnités et primes des collaborateurs de l’OFDF peuvent être communiquées à l’OFPER et au Centre de services en matière de personnel du DFF pour leur versement mensuel.
 
 Annexe 8
 
@@ -398,35 +398,35 @@ Le système d’information «Rumaca Pep» est utilisé pour:
 
 - 1.1 la planification des engagements du personnel du Cgfr;
 - 1.2 le contrôle de la durée de travail et de repos, des vacances et autres absences du personnel du Cgfr;
-- 1.3 le décompte des allocations, des indemnités et des primes spécifiques à l’AFD avec le formulaire 66.34.
+- 1.3 le décompte des allocations, des indemnités et des primes spécifiques à l’OFDF avec le formulaire 66.34.
 
 ## 2. Contenu
 
 Le système d’information peut contenir les données suivantes:
 
-- 2.1 l’identité des collaborateurs de l’AFD;
+- 2.1 l’identité des collaborateurs de l’OFDF;
 - 2.2 le temps de travail planifié et accompli;
 - 2.3 les absences telles que les vacances, les congés payés, les congés pour cause de maladie ou d’accident, les cours de perfectionnement et le temps libre;
 - 2.4 les indications relatives aux allocations, indemnités et primes.
 
 Annexe 9
 
-# Système d’information «Fewo/Fewolight» pour la location des appartements de vacances de la caisse de prévoyance de l’AFD
+# Système d’information «Fewo/Fewolight» pour la location des appartements de vacances de la caisse de prévoyance de l’OFDF
 
 ## 1. But
 
-Le système d’information «Fewo/Fewolight» est utilisé pour la location d’appartements de vacances au personnel actif et retraité de l’AFD.
+Le système d’information «Fewo/Fewolight» est utilisé pour la location d’appartements de vacances au personnel actif et retraité de l’OFDF.
 
 ## 2. Contenu
 
 Le système d’information peut contenir les données suivantes:
 
-- 2.1 l’identité des collaborateurs actifs et retraités de l’AFD;
+- 2.1 l’identité des collaborateurs actifs et retraités de l’OFDF;
 - 2.2 des indications sur les appartements loués;
 - 2.3 les demandes et l’attribution des appartements de location;
 - 2.4 les décomptes portant sur la location.
 
-## 3. Importation de données d’autres systèmes d’information de l’AFD
+## 3. Importation de données d’autres systèmes d’information de l’OFDF
 
 L’importation de données provenant du système «Perizoll» (annexe 7) est autorisée.
 
@@ -436,7 +436,7 @@ Annexe 10
 
 ## 1. But
 
-Le système d’information «Kleiderwebshop» sert à équiper les collaborateurs de l’AFD de tenues de service obligatoires.
+Le système d’information «Kleiderwebshop» sert à équiper les collaborateurs de l’OFDF de tenues de service obligatoires.
 
 ## 2. Contenu
 
@@ -445,7 +445,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.1 l’identité des collaborateurs du Cgfr, leur grade, leurs mesures, l’unité d’organisation qui leur est attribuée et leur adresse de livraison privée;
 - 2.2 des indications sur l’article, la quantité, la commande et la livraison.
 
-## 3. Importation de données d’autres systèmes d’information de l’AFD
+## 3. Importation de données d’autres systèmes d’information de l’OFDF
 
 L’importation de données provenant du système «Perizoll» (annexe 7) est autorisée.
 
@@ -468,7 +468,7 @@ Le système d’information peut contenir les données suivantes:
 
 Sont autorisés à traiter les données:
 
-- 3.1 les collaborateurs de l’AFD qui s’occupent de la gestion des contingents;
+- 3.1 les collaborateurs de l’OFDF qui s’occupent de la gestion des contingents;
 - 3.2 les collaborateurs de l’Office fédéral de l’agriculture qui s’occupent de la gestion des contingents.
 
 Annexe 12
@@ -477,7 +477,7 @@ Annexe 12
 
 ## 1. But
 
-Le système d’information «TADOC II» sert à l’enregistrement et au traitement d’affaires relatives à la documentation tarifaire au sein de l’AFD.
+Le système d’information «TADOC II» sert à l’enregistrement et au traitement d’affaires relatives à la documentation tarifaire au sein de l’OFDF.
 
 ## 2. Contenu
 
@@ -530,7 +530,7 @@ Annexe 14
 
 ## 1. But
 
-Le système d’information permet de répondre au devoir de surveillance visé dans l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine[^18].
+Le système d’information permet de répondre au devoir de surveillance visé dans l’ordonnance du 23 mai 2012 sur la délivrance des preuves d’origine[^19].
 
 ## 2. Contenu
 
@@ -588,7 +588,7 @@ Annexe 17
 
 ## 1. But
 
-Le système d’information sur les opérateurs économiques agréés (*Authorised**Eco**nomic Operator*, AEO) sert à contrôler si une personne bénéficie du statut d’opérateur économique agréé ou non.
+Le système d’information sur les opérateurs économiques agréés (*Authorised Economic Operator*, AEO) sert à contrôler si une personne bénéficie du statut d’opérateur économique agréé ou non.
 
 ## 2. Contenu
 
@@ -603,8 +603,8 @@ Le système d’information peut contenir les données suivantes:
 - 2.7 la date à laquelle les droits et obligations liés au statut d’AEO prennent naissance;
 - 2.8 l’autorité qui a rendu la décision;
 - 2.9 les données énoncées aux ch. 2.1 à 2.5 et 2.7 pour les AEO agréés dans des États avec lesquels la Suisse a conclu un accord sur la reconnaissance mutuelle du statut d’AEO;
-- 2.10 les données que l’AFD a reçues du requérant pour l’examen de sa demande;
-- 2.11 les données dont l’AFD a besoin pour l’analyse des risques et la gestion du statut d’AEO.
+- 2.10 les données que l’OFDF a reçues du requérant pour l’examen de sa demande;
+- 2.11 les données dont l’OFDF a besoin pour l’analyse des risques et la gestion du statut d’AEO.
 
 ## 3. Publication
 
@@ -672,7 +672,7 @@ Le système d’information peut contenir les données suivantes:
 
 - 2.1 l’identité des personnes qui ont présenté une demande d’admission en franchise de douane;
 - 2.2 la date de la demande;
-- 2.3 des données indiquant dans quelle mesure les conditions pour l’admission en franchise visées aux art. 19, 20 et 21 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^19] sont remplies;
+- 2.3 des données indiquant dans quelle mesure les conditions pour l’admission en franchise visées aux art. 19, 20 et 21 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^20] sont remplies;
 - 2.4 le numéro de dossier.
 
 Annexe 21
@@ -736,7 +736,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.5 les éventuelles contestations;
 - 2.6 des remarques et des indications relatives au mode d’exécution.
 
-## 3. Échange de données avec d’autres systèmes d’information de l’AFD
+## 3. Échange de données avec d’autres systèmes d’information de l’OFDF
 
 - 3.1 L’échange de données avec les systèmes d’information pour les finances et la comptabilité (annexe 5) relatifs à l’encaissement de la redevance est autorisé.
 - 3.2 L’importation de données provenant du système d’information concernant la gestion des clients de la douane pour les applications marchandises (annexe 26) est autorisée.
@@ -771,7 +771,7 @@ Les systèmes d’information peuvent contenir les données ci-après concernant
 - 2.5 les éventuelles contestations;
 - 2.6 des remarques et des indications relatives au mode d’exécution.
 
-## 3. Échange de données avec d’autres systèmes d’information de l’AFD
+## 3. Échange de données avec d’autres systèmes d’information de l’OFDF
 
 - 3.1 L’importation de données provenant du système d’information pour la gestion des clients de la douane (annexe 26) est autorisée.
 - 3.2 L’exportation de données vers les systèmes d’information pour l’établissement de la statistique du commerce extérieur (annexes 46 et 47) est autorisée.
@@ -805,7 +805,7 @@ Les systèmes d’information peuvent contenir les données ci-après concernant
 - 2.5 les éventuelles contestations;
 - 2.6 des remarques et des indications relatives au mode d’exécution.
 
-## 3. Importation de données d’autres systèmes d’information de l’AFD
+## 3. Importation de données d’autres systèmes d’information de l’OFDF
 
 L’importation de données provenant du système d’information pour la gestion des clients de la douane (annexe 26) est autorisée.
 
@@ -839,9 +839,9 @@ Le système d’information peut contenir les données suivantes:
 
 - 3.1
   Le système d’information est soumis aux autorisations suivantes:
-  - a. les collaborateurs compétents de l’AFD sont autorisés à traiter les données dans le cadre de leurs compétences;
+  - a. les collaborateurs compétents de l’OFDF sont autorisés à traiter les données dans le cadre de leurs compétences;
   - b. les utilisateurs externes du système de gestion des clients de la douane sont autorisés à traiter les données de base relatives à leur propre IDE.
-- 3.2 L’AFD communique périodiquement les modifications des adresses des titulaires d’une IDE à l’Office fédéral de la statistique.
+- 3.2 L’OFDF communique périodiquement les modifications des adresses des titulaires d’une IDE à l’Office fédéral de la statistique.
 
 ## 4. Délai de conservation
 
@@ -898,7 +898,7 @@ Le système d’information peut contenir les données suivantes:
 
 Annexe 29
 
-# Système d’information concernant les interventions de l’AFD dans le domaine de la propriété intellectuelle
+# Système d’information concernant les interventions de l’OFDF dans le domaine de la propriété intellectuelle
 
 ## 1. But
 
@@ -915,7 +915,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.5 des indices de contrefaçon et d’imitation;
 - 2.6 les caractéristiques de dépistage des marques et des designs enregistrés ainsi que des œuvres protégées par un droit d’auteur;
 - 2.7 des remarques;
-- 2.8 la durée de validité de la demande d’intervention de l’AFD.
+- 2.8 la durée de validité de la demande d’intervention de l’OFDF.
 
 Annexe 30
 
@@ -1212,7 +1212,7 @@ Le système d’information peut contenir les données suivantes:
 - 3.1
   Sont autorisés à traiter les données:
   - a. les collaborateurs du Bureau central du contrôle des métaux précieux et des bureaux de contrôle;
-  - b. les collaborateurs de l’AFD qui s’occupent des affaires pénales et qui ont besoin d’informations provenant du système d’information pour exécuter leurs tâches.
+  - b. les collaborateurs de l’OFDF qui s’occupent des affaires pénales et qui ont besoin d’informations provenant du système d’information pour exécuter leurs tâches.
 - 3.2
   Les données ci-après relatives aux poinçons de maître sont publiées sur Internet:
   - a. le nom et le prénom ou l’entreprise ainsi que le domicile ou le siège du titulaire du poinçon;
@@ -1273,7 +1273,7 @@ Annexe 46
 
 ## 1. But
 
-Le système d’information sert à la vérification, au traitement et à la préparation des données importées pour utilisation dans le système d’information «Banque de données des résultats pour l’établissement de la statistique du commerce extérieur» à partir des systèmes d’information pour le placement sous régime douanier de l’AFD (annexes 23 et 24).
+Le système d’information sert à la vérification, au traitement et à la préparation des données importées pour utilisation dans le système d’information «Banque de données des résultats pour l’établissement de la statistique du commerce extérieur» à partir des systèmes d’information pour le placement sous régime douanier de l’OFDF (annexes 23 et 24).
 
 ## 2. Contenu
 
@@ -1313,7 +1313,7 @@ Annexe 48
 
 ## 1. But
 
-Le système d’information est utilisé pour contrôler si l’importateur assujetti à l’impôt sur le territoire suisse a obtenu, auprès de l’Administration fédérale des contributions, une autorisation pour le report du paiement de l’impôt à l’importation au sens de l’art. 63 de la loi du 12 juin 2009 sur la TVA[^20].
+Le système d’information est utilisé pour contrôler si l’importateur assujetti à l’impôt sur le territoire suisse a obtenu, auprès de l’Administration fédérale des contributions, une autorisation pour le report du paiement de l’impôt à l’importation au sens de l’art. 63 de la loi du 12 juin 2009 sur la TVA[^21].
 
 ## 2. Contenu
 
@@ -1420,7 +1420,7 @@ Annexe 54
 
 ## 1. But
 
-Le système d’information sert à contrôler si des importateurs assujettis à l’impôt sur le territoire suisse ont conclu une convention avec l’AFD sur les valeurs moyennes des importations de logiciels.
+Le système d’information sert à contrôler si des importateurs assujettis à l’impôt sur le territoire suisse ont conclu une convention avec l’OFDF sur les valeurs moyennes des importations de logiciels.
 
 ## 2. Contenu
 
@@ -1459,7 +1459,7 @@ Annexe 56
 Le système d’information est utilisé pour:
 
 - 1.1 identifier les entreprises étrangères dont le chiffre d’affaires sur le territoire suisse dépasse 100 000 francs suisses;
-- 1.2 fournir une assistance administrative au sens de l’art. 75*a* de la loi du 12 juin 2009 sur la TVA[^21].
+- 1.2 fournir une assistance administrative au sens de l’art. 75*a* de la loi du 12 juin 2009 sur la TVA[^22].
 
 ## 2. Contenu
 
@@ -1489,7 +1489,7 @@ Le système d’information peut contenir les données suivantes:
 
 - 2.1 l’identité des personnes assujetties à l’impôt sur les huiles minérales;
 - 2.2 des indications relatives aux entrepôts agréés et aux marchandises soumises à l’impôt sur les huiles minérales;
-- 2.3 des indications relatives à l’entreposage, au commerce et à l’imposition des marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales[^22] ainsi qu’à la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^23];
+- 2.3 des indications relatives à l’entreposage, au commerce et à l’imposition des marchandises soumises à la loi du 21 juin 1996 sur l’imposition des huiles minérales[^23] ainsi qu’à la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^24];
 - 2.4 des indications relatives aux rappels et aux intérêts sur les créances fiscales non acquittées dans le délai imparti.
 
 ## 3. Publication
@@ -1651,14 +1651,14 @@ Le système d’information peut contenir les données suivantes:
 - 2.2 le numéro de preuve;
 - 2.3 la désignation des marchandises, le numéro de tarif et la clé statistique;
 - 2.4 des indications concernant la provenance des matières premières et la fabrication des marchandises ainsi que les fabricants ou les fournisseurs des marchandises;
-- 2.5 la date de la communication du numéro de preuve au sens de l’art. 19*g*, al. 4, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^24];
+- 2.5 la date de la communication du numéro de preuve au sens de l’art. 19*g*, al. 4, de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^25];
 - 2.6 la durée de l’allégement fiscal octroyé;
 - 2.7 le numéro et la date du dernier contrôle;
 - 2.8 le résultat du contrôle et la mention d’un contrôle subséquent.
 
 ## 3. Communication de données
 
-L’AFD communique régulièrement les données à l’Office fédéral de l’environnement.
+L’OFDF communique régulièrement les données à l’Office fédéral de l’environnement.
 
 ## 4. Délai de conservation
 
@@ -1681,7 +1681,7 @@ Le système d’information peut contenir les données suivantes:
 - 2.3 des indications concernant la provenance des matières premières et la fabrication des marchandises ainsi que les fabricants ou les fournisseurs des marchandises;
 - 2.4 des informations sur le procédé de fabrication et l’entreprise;
 - 2.5
-  si un allégement fiscal est accordé en vertu de l’art. 19*b* de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^25]:
+  si un allégement fiscal est accordé en vertu de l’art. 19*b* de l’ordonnance du 20 novembre 1996 sur l’imposition des huiles minérales[^26]:
   - a. le numéro de preuve,
   - b. la date de la communication du numéro de preuve au sens de l’art. 19*g*, al. 4, de l’ordonnance sur l’imposition des huiles minérales,
   - c. la durée de l’allégement fiscal octroyé;
@@ -1690,7 +1690,7 @@ Le système d’information peut contenir les données suivantes:
 
 ## 3. Communication de données
 
-L’AFD communique régulièrement les données à l’Office fédéral de l’énergie.
+L’OFDF communique régulièrement les données à l’Office fédéral de l’énergie.
 
 ## 4. Délai de conservation
 
@@ -1723,7 +1723,7 @@ Annexe 66
 
 Les systèmes d’information sont utilisés pour:
 
-- 1.1 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 1<sup>bis</sup>, de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils (OCOV)[^26];
+- 1.1 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 1<sup>bis</sup>, de l’ordonnance du 12 novembre 1997 sur la taxe d’incitation sur les composés organiques volatils (OCOV)[^27];
 - 1.2 l’enregistrement et le contrôle des autorisations visées à l’art. 21, al. 2, OCOV;
 - 1.3 l’enregistrement des personnes qui produisent des COV en Suisse.
 
@@ -1748,7 +1748,7 @@ Le système d’information est utilisé pour:
 - 1.3 le remboursement de la RPLP pour les transports de bois et les transports effectués dans le cadre du trafic combiné non accompagné;
 - 1.4 l’agrément et le contrôle des entreprises qui assurent l’installation et la maintenance des appareils de saisie de la RPLP (stations de montage RPLP);
 - 1.5 la gestion des appareils de saisie RPLP installés;
-- 1.6 lors de la communication d’un renseignement au sens de l’art. 36*a* de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds (ORPL)[^27]: l’enregistrement, la gestion et le contrôle de l’identité des personnes solidairement responsables;
+- 1.6 lors de la communication d’un renseignement au sens de l’art. 36*a* de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds (ORPL)[^28]: l’enregistrement, la gestion et le contrôle de l’identité des personnes solidairement responsables;
 - 1.7 l’enregistrement, la gestion et le contrôle des mesures prises en lien avec les personnes visées au ch. 1.6.
 
 ## 2. Contenu
@@ -1875,7 +1875,7 @@ Annexe 73
 
 ## 1. But
 
-Les unités d’organisation de l’AFD sont autorisées à tenir des recueils auxiliaires de données nécessaires à la planification et au contrôle de leurs tâches ainsi qu’à l’établissement de rapports concernant ces tâches.
+Les unités d’organisation de l’OFDF sont autorisées à tenir des recueils auxiliaires de données nécessaires à la planification et au contrôle de leurs tâches ainsi qu’à l’établissement de rapports concernant ces tâches.
 
 ## 2. Contenu
 
@@ -1884,36 +1884,37 @@ Les recueils auxiliaires de données doivent traiter exclusivement les données 
 ## 3. Autorisations et communication
 
 - 3.1 Les autorisations se fondent sur l’art. 5, al. 3, ainsi que sur les dispositions des annexes concernées.
-- 3.2 La communication aux autorités et personnes externes à l’AFD de données tirées des recueils auxiliaires de données n’est pas autorisée.
+- 3.2 La communication aux autorités et personnes externes à l’OFDF de données tirées des recueils auxiliaires de données n’est pas autorisée.
 
 ## 4. Conservation des données
 
 Les données figurant dans les recueils auxiliaires de données ne doivent pas être conservées plus longtemps que ne le prescrivent les dispositions des annexes 1 à 72 relatives aux données en question.
 
-[^1]: RS 631.0
-[^2]: RS 172.010
-[^3]: RS 172.220.1
-[^4]: RS 941.31
-[^5]: RS 0.631.242.04
-[^6]: RS 313.041
-[^7]: RS 631.053
-[^8]: RS 235.1
-[^9]: RS 152.1
-[^10]: RS 235.11
-[^11]: RS 120.73
-[^12]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^13]: [RO 2007 1715, 2008 583 ch. III 2, 2009 709 art. 10 5577 art. 44 ch. 1 6233 ch. III, 2012 3477 annexe ch. 3, 2013 3111 annexe ch. II 2 3835, 2015 4917 annexe ch. 1,2016 2667 annexe ch. 2 4525 ch. I 4]
-[^14]: Les mod. peuvent être consultées au RO 2017 4891.
-[^15]: [RO 2007 1715, 2008 583 ch. III 2, 2009 709 art. 10 5577 art. 44 ch. 1 6233 ch. III, 2012 3477 annexe ch. 3, 2013 3111 annexe ch. II 2 3835, 2015 4917 annexe ch. 1,2016 2667 annexe ch. 2 4525 ch. I 4]
-[^16]: RS 631.052
-[^17]: RS 281.1
-[^18]: RS 946.32
-[^19]: RS 631.01
-[^20]: RS 641.20
+[^1]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^2]: RS 631.0
+[^3]: RS 172.010
+[^4]: RS 172.220.1
+[^5]: RS 941.31
+[^6]: RS 0.631.242.04
+[^7]: RS 313.041
+[^8]: RS 631.053
+[^9]: RS 235.1
+[^10]: RS 152.1
+[^11]: RS 235.11
+[^12]: RS 120.73
+[^13]: Nouvelle teneur selon l’annexe ch. 17 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^14]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]
+[^15]: Les mod. peuvent être consultées au RO 2017 4891.
+[^16]: [RO 2007 1715; 2008 583 ch. III 2; 2009 709 art. 10, 5577 art. 44 ch. 1, 6233 ch. III; 2012 3477 annexe ch. 3; 2013 3111 annexe ch. II 2, 3835; 2015 4917 annexe ch. 1;2016 2667 annexe ch. 2, 4525 ch. I 4]
+[^17]: RS 631.052
+[^18]: RS 281.1
+[^19]: RS 946.32
+[^20]: RS 631.01
 [^21]: RS 641.20
-[^22]: RS 641.61
-[^23]: RS 641.71
-[^24]: RS 641.611
+[^22]: RS 641.20
+[^23]: RS 641.61
+[^24]: RS 641.71
 [^25]: RS 641.611
-[^26]: RS 814.018
-[^27]: RS 641.811
+[^26]: RS 641.611
+[^27]: RS 814.018
+[^28]: RS 641.811
