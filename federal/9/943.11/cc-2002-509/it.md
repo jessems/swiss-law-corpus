@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb)"
 lang: "it"
-version: "2021-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20210511/it/xml/fedlex-data-admin-ch-eli-cc-2002-509-20210511-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-509-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordinanza<br>sul commercio ambulante
 
-(OCAmb)**[^1]**
+(OCAmb)[^1]
 
-del 4 settembre 2002 (Stato 11 maggio 2021) (Stato 11 maggio 2021)
+del 4 settembre 2002 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -138,7 +138,7 @@ L’autorità cantonale revoca l’autorizzazione al commerciante ambulante esig
 
 ###### Art. 12[^13] Obblighi dei commercianti ambulanti
 
-<sup>1</sup> Durante l’esercizio dell’attività il commerciante ambulante deve avere con sé la tessera di legittimazione rilasciata a suo nome. Su richiesta, deve presentarla alla clientela e agli organi preposti al controllo; ciò vale anche per i controlli effettuati dall’Amministrazione federale delle dogane in virtù dell’articolo 100 della legge del 18 marzo 2005[^14] sulle dogane.[^15]
+<sup>1</sup> Durante l’esercizio dell’attività il commerciante ambulante deve avere con sé la tessera di legittimazione rilasciata a suo nome. Su richiesta, deve presentarla alla clientela e agli organi preposti al controllo; ciò vale anche per i controlli effettuati dall’Ufficio federale della dogana e della sicurezza dei confini[^14] in virtù dell’articolo 100 della legge del 18 marzo 2005[^15] sulle dogane.[^16]
 
 <sup>2</sup> Nell’ambito delle sue attività commerciali il commerciante ambulante può utilizzare la tessera di legittimazione solo nei confronti dei consumatori.
 
@@ -235,7 +235,7 @@ I documenti previsti nell’articolo 5 capoverso 2 della legge federale devono s
 
 <sup>2</sup> L’attestato di sicurezza deve essere rinnovato con la periodicità specificata nell’allegato 2. Esso è parimenti rinnovato qualora siano effettuate modifiche essenziali all’impianto.
 
-<sup>2bis</sup> La durata di validità degli attestati di sicurezza rilasciati prima dell’entrata in vigore della presente disposizione è prolungata automaticamente di sei mesi.[^16]
+<sup>2bis</sup> La durata di validità degli attestati di sicurezza rilasciati prima dell’entrata in vigore della presente disposizione è prolungata automaticamente di sei mesi.[^17]
 
 <sup>3</sup>
 
@@ -247,7 +247,7 @@ Non occorre presentare un attestato di sicurezza per:
 - d. palcoscenici con una superficie al suolo inferiore a 100 m<sup>2</sup>;
 - e. palchi di altezza inferiore a un metro;
 - f. tettoie di altezza inferiore a cinque metri;
-- g.[^17]
+- g.[^18]
   impianti gonfiabili, tranne nei casi in cui:
   - 1. la parte accessibile dell’impianto ha un’altezza superiore ai cinque metri,
   - 2. l’impianto dispone di un settore coperto che dista dall’uscita più di tre metri, o più di dieci metri qualora l’abbassamento del settore coperto sia impedito da un’apposita costruzione.
@@ -258,8 +258,8 @@ Non occorre presentare un attestato di sicurezza per:
 
 L’organismo d’ispezione deve:
 
-- a. essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 1996[^18] sull’accreditamento e sulla designazione;
-- [tab] a<sup>bis</sup>.[^19] essere accreditato, per i tipi di impianti di cui all’allegato 2, da un servizio d’accreditamento estero equivalente al SAS, in particolare dal servizio d’accreditamento tedesco (DAkkS[^20]), francese (Cofrac[^21]), austriaco (AA[^22]) o italiano (Accredia[^23]);
+- a. essere accreditato dal Servizio d’accreditamento svizzero (SAS) conformemente all’ordinanza del 17 giugno 1996[^19] sull’accreditamento e sulla designazione;
+- [tab] a<sup>bis</sup>.[^20] essere accreditato, per i tipi di impianti di cui all’allegato 2, da un servizio d’accreditamento estero equivalente al SAS, in particolare dal servizio d’accreditamento tedesco (DAkkS[^21]), francese (Cofrac[^22]), austriaco (AA[^23]) o italiano (Accredia[^24]);
 - b. essere riconosciuto dalla Svizzera nell’ambito di un accordo internazionale; o
 - c. essere abilitato o riconosciuto ad altro titolo dal diritto federale.
 
@@ -288,9 +288,9 @@ L’organismo d’ispezione iscrive nel registro di controllo o nel registro d�
 - f. data in cui deve essere rinnovato l’attestato di sicurezza;
 - g. disposizioni accessorie quali oneri o eccezioni.
 
-<sup>4</sup> L’organismo d’ispezione comunica alla SECO i casi in cui in sede di controllo è risultato che un impianto non adempie o non adempie più i requisiti di sicurezza.[^24]
+<sup>4</sup> L’organismo d’ispezione comunica alla SECO i casi in cui in sede di controllo è risultato che un impianto non adempie o non adempie più i requisiti di sicurezza.[^25]
 
-<sup>5</sup> La SECO è autorizzata a emanare istruzioni sul rilascio dell’attestato di sicurezza.[^25]
+<sup>5</sup> La SECO è autorizzata a emanare istruzioni sul rilascio dell’attestato di sicurezza.[^26]
 
 ###### Art. 24 Attestato di assicurazione responsabilità civile sufficiente
 
@@ -362,13 +362,13 @@ Per il rilascio, il rifiuto o la revoca dell’abilitazione a imprese e associaz
 
 <sup>1</sup> La SECO, le autorità cantonali competenti e le imprese e associazioni di categoria abilitate sono responsabili della sicurezza dei dati personali da essi trattati. Essi adottano, nel proprio ambito, le misure organizzative e tecniche atte a garantire la sicurezza dei dati personali.
 
-<sup>2</sup> I dati personali devono essere distrutti al più tardi dieci anni dopo il loro rilevamento. Sono salve le disposizioni della legge federale del 26 giugno 1998[^26] sull’archiviazione o delle leggi cantonali in materia di archiviazione.
+<sup>2</sup> I dati personali devono essere distrutti al più tardi dieci anni dopo il loro rilevamento. Sono salve le disposizioni della legge federale del 26 giugno 1998[^27] sull’archiviazione o delle leggi cantonali in materia di archiviazione.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 30 Tessera internazionale di legittimazione industriale per viaggiatori grossisti
 
-<sup>1</sup> Le imprese iscritte nel registro di commercio svizzero che desiderano, per i propri viaggiatori grossisti, una tessera internazionale di legittimazione industriale ai sensi della Convenzione internazionale del 3 novembre 1923[^27] per la semplificazione delle formalità doganali possono ottenerla presentando una domanda scritta alla SECO.
+<sup>1</sup> Le imprese iscritte nel registro di commercio svizzero che desiderano, per i propri viaggiatori grossisti, una tessera internazionale di legittimazione industriale ai sensi della Convenzione internazionale del 3 novembre 1923[^28] per la semplificazione delle formalità doganali possono ottenerla presentando una domanda scritta alla SECO.
 
 <sup>2</sup> Sono considerati viaggiatori grossisti le persone che si procurano ordinazioni di merci da commercianti, imprese o amministrazioni pubbliche o private che rivenderanno le merci o le utilizzeranno nell’esercizio della propria attività.
 
@@ -385,9 +385,9 @@ Per il rilascio, il rifiuto o la revoca dell’abilitazione a imprese e associaz
 L’attestato di sicurezza ai sensi dell’articolo 21 deve essere presentato per la prima volta entro i seguenti termini:
 
 - a. per gli impianti di baracconisti: entro il 31 dicembre 2004;
-- b. per gli impianti degli impresari circensi: entro il 31 dicembre 2005.[^28]
+- b. per gli impianti degli impresari circensi: entro il 31 dicembre 2005.[^29]
 
-<sup>2bis</sup> Fino al momento della prima presentazione dell’attestato di cui all’articolo 21, la prova della sicurezza è retta dalle disposizioni cantonali vigenti.[^29]
+<sup>2bis</sup> Fino al momento della prima presentazione dell’attestato di cui all’articolo 21, la prova della sicurezza è retta dalle disposizioni cantonali vigenti.[^30]
 
 <sup>3</sup>
 
@@ -395,15 +395,15 @@ Per gli impianti che non dispongono di un registro di controllo o di un registro
 
 - a. per gli impianti delle categorie 1 e 2 di cui all’allegato 2: entro il 31 dicembre 2005;
 - b. per gli impianti della categoria 3 di cui all’allegato 2: entro il 31 dicembre 2007;
-- c. per gli impianti della categoria 4 di cui all’allegato 2: entro il 31 dicembre 2010.[^30]
+- c. per gli impianti della categoria 4 di cui all’allegato 2: entro il 31 dicembre 2010.[^31]
 
 <sup>4</sup> Fino all’allestimento del registro d’ispezione di cui al capoverso 3, la sicurezza degli impianti è esaminata annualmente da un organismo d’ispezione unicamente sulla base di un controllo a vista. L’attestato di sicurezza è rilasciato in un documento contenente i dati menzionati nell’articolo 23 capoverso 3.
 
-<sup>5</sup> Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.[^31]
+<sup>5</sup> Gli impianti dei baracconisti e i tendoni da circo messi per la prima volta in circolazione in Svizzera devono disporre dal 1° gennaio 2005 di un registro di controllo.[^32]
 
 ###### Art. 32 Abrogazione del diritto previgente
 
-Il regolamento d’esecuzione del 5 giugno 1931[^32] della legge federale sui viaggiatori di commercio è abrogato.
+Il regolamento d’esecuzione del 5 giugno 1931[^33] della legge federale sui viaggiatori di commercio è abrogato.
 
 ###### Art. 33 Entrata in vigore
 
@@ -420,7 +420,7 @@ Allegato 1
 Le merci seguenti non possono essere vendute da commercianti <br>ambulanti:
 
 - a. apparecchiature mediche la cui utilizzazione comporta rischi per la salute;
-- b. dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre 2001[^33] relativa ai dispositivi medici;
+- b. dispositivi medico-diagnostici in vitro ai sensi dell’ordinanza del 17 ottobre 2001[^34] relativa ai dispositivi medici;
 - c. armi, parti essenziali di armi, munizioni e elementi di munizioni nonché <br> oggetti che, a causa del loro aspetto, possono essere scambiati per armi vere, come armi ad aria compressa, armi a base di CO<sub>2</sub>, imitazioni di armi, scacciacani e Soft Air Gun;
 - d. bevande contenenti alcol; sono tuttavia autorizzate la raccolta di ordinazioni per bevande fermentate e la raccolta di ordinazioni e la vendita di bevande fermentate sul mercato.
 
@@ -428,13 +428,13 @@ Le merci seguenti non possono essere vendute da commercianti <br>ambulanti:
 
 La vendita delle merci seguenti da parte di commercianti ambulanti è limitata o esclusa in virtù di altre disposizioni del diritto federale:
 
-- a. lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù dell’articolo 23 della legge del 20 giugno 1933[^34] sul controllo dei metalli preziosi;
-- b. biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale dell’8 giugno 1923[^35] concernente le lotterie e le scommesse professionalmente organizzate;
-- c. esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 1977[^36] sugli esplosivi;
+- a. lavori di metalli preziosi, plurimetalli, lavori placcati e imitazioni in virtù dell’articolo 23 della legge del 20 giugno 1933[^35] sul controllo dei metalli preziosi;
+- b. biglietti di lotterie in virtù degli articoli 9 e 40 della legge federale dell’8 giugno 1923[^36] concernente le lotterie e le scommesse professionalmente organizzate;
+- c. esplosivi e pezzi pirotecnici in virtù della legge del 25 marzo 1977[^37] sugli esplosivi;
 - d. ...
-- e. medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23 della legge del 15 dicembre 2000[^37] sugli agenti terapeutici;
-- f. uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre 1998[^38] sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 1999[^39] sulle dichiarazioni agricole e all’occorrenza <br> altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù dell’articolo 11 della legge del 29 aprile 1998[^40] sull’agricoltura;
-- g. animali in virtù dellʼarticolo 21 della legge del 1° luglio 1966[^41] sulle epizoozie.
+- e. medicamenti delle categorie di consegna A, B, C e D in virtù dell’articolo 23 della legge del 15 dicembre 2000[^38] sugli agenti terapeutici;
+- f. uova da consumo in virtù dell’articolo 5 dell’ordinanza del 7 dicembre 1998[^39] sulle uova; carne e uova da consumo in virtù dell’articolo 2 dell’ordinanza del 3 novembre 1999[^40] sulle dichiarazioni agricole e all’occorrenza <br> altri prodotti agricoli soggetti all’obbligo di dichiarazione in virtù dell’articolo 11 della legge del 29 aprile 1998[^41] sull’agricoltura;
+- g. animali in virtù dellʼarticolo 21 della legge del 1° luglio 1966[^42] sulle epizoozie.
 
 Allegato 2
 
@@ -487,31 +487,32 @@ Allegato 3
 [^11]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 [^12]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 [^13]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^14]: RS 631.0
-[^15]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^16]: Introdotto dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
-[^17]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^18]: RS 946.512
-[^19]: Introdotta dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
-[^20]: Deutsche Akkreditierungsstelle
-[^21]: Comité français d’accréditation
-[^22]: Akkreditierung Austria
-[^23]: Ente Italiano di Accreditamento
-[^24]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^14]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^15]: RS 631.0
+[^16]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^17]: Introdotto dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
+[^18]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^19]: RS 946.512
+[^20]: Introdotta dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
+[^21]: Deutsche Akkreditierungsstelle
+[^22]: Comité français d’accréditation
+[^23]: Akkreditierung Austria
+[^24]: Ente Italiano di Accreditamento
 [^25]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
-[^26]: RS 152.1
-[^27]: RS 0.631.121.1
-[^28]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^29]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^30]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^31]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
-[^32]: [CS 10 221; RU 1956 1240 art. 2, 1982 701 n. II, 1997 1311, 2000 187 art. 22 cpv. 1 n. 26].
-[^33]: RS 812.213
-[^34]: RS 941.31
-[^35]: [CS 10 247; RU 2006 2197 all. n. 132, 2008 3437 n. II 54, 2010 1881 all. 1 n. II 31. RU 2018 5103 all. n. I 1]. Vedi ora la LF del 29 set. 2017 sui giochi in denaro (LGD) (RS 935.51).
-[^36]: RS 941.41
-[^37]: RS 812.21
-[^38]: [RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O del 26 nov. 2003 (RS 916.371).
-[^39]: [RU 1999 2854. RU 2003 4957 art. 15]. Vedi ora: l’O del 26 nov. 2003 (RS 916.51).
-[^40]: RS 910.1
-[^41]: RS 916.40
+[^26]: Introdotto dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
+[^27]: RS 152.1
+[^28]: RS 0.631.121.1
+[^29]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^30]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^31]: Nuovo testo giusta il n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^32]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° gen. 2004 (RU 2004 753).
+[^33]: [CS 10 221; RU 1956 1240 art. 2, 1982 701 n. II, 1997 1311, 2000 187 art. 22 cpv. 1 n. 26].
+[^34]: RS 812.213
+[^35]: RS 941.31
+[^36]: [CS 10 247; RU 2006 2197 all. n. 132, 2008 3437 n. II 54, 2010 1881 all. 1 n. II 31. RU 2018 5103 all. n. I 1]. Vedi ora la LF del 29 set. 2017 sui giochi in denaro (LGD) (RS 935.51).
+[^37]: RS 941.41
+[^38]: RS 812.21
+[^39]: [RU 1999 126, 2001 2513, 2002 2841. RU 2003 4947 art. 11]. Vedi ora: l’art. 4 dell’O del 26 nov. 2003 (RS 916.371).
+[^40]: [RU 1999 2854. RU 2003 4957 art. 15]. Vedi ora: l’O del 26 nov. 2003 (RS 916.51).
+[^41]: RS 910.1
+[^42]: RS 916.40
