@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/414"
 title: "Bundesgesetz vom 25. September 2020 über die Eidgenössische Hochschule für Berufsbildung (EHB-Gesetz)"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2021-414-20210801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/414/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-414-20220101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Bundesgesetz<br>über die Eidgenössische Hochschule <br>für Berufsbildung
 
 (EHB-Gesetz)
 
-vom 25. September 2020 (Stand am 1. August 2021)
+vom 25. September 2020 (Stand am 1. Januar 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -211,11 +211,29 @@ Hochschulangehörige sind:
 
 # 5. Abschnitt: Personal und Rechte an Immaterialgütern
 
-###### Art. 14 und 15[^9]
+###### Art. 14 Arbeitsverhältnisse nach BPG
+
+<sup>1</sup> Die Hochschulleitung und das übrige Personal unterstehen dem BPG[^9], soweit das vorliegende Gesetz nichts Abweichendes bestimmt.
+
+<sup>2</sup> Die EHB ist Arbeitgeberin im Sinne von Artikel 3 Absatz 2 BPG.
+
+<sup>3</sup> Für Angestellte in Lehr- und Forschungsprojekten sowie für Personen in Projekten, die mit Drittmitteln finanziert werden, kann das Arbeitsverhältnis während längstens neun Jahren wiederholt befristet abgeschlossen und ordentlich gekündigt werden.
+
+###### Art. 15 Arbeitsverhältnisse nach OR
+
+<sup>1</sup>
+
+Die EHB kann die Arbeitsverhältnisse des folgenden Personals dem OR[^10] unterstellen:
+
+- a. Doktorandinnen und Doktoranden;
+- b. Angestellte in Projekten, die mit Drittmitteln finanziert werden;
+- c. externe Lehrbeauftragte.
+
+<sup>2</sup> Der Arbeitsvertrag für die Personalkategorien nach Absatz 1 kann, sofern er nach dem OR abgeschlossen wurde, über die Gesamtdauer von längstens neun Jahren wiederholt befristet abgeschlossen und ordentlich gekündigt werden. Wird diese Gesamtdauer überschritten, so gilt der Arbeitsvertrag als unbefristet.
 
 ###### Art. 16 Pensionskasse
 
-<sup>1</sup> Die Hochschulleitung und das übrige Personal sind bei der PUBLICA nach den Bestimmungen der Artikel 32*a*–32*m* BPG[^10] versichert.
+<sup>1</sup> Die Hochschulleitung und das übrige Personal sind bei der PUBLICA nach den Bestimmungen der Artikel 32*a*–32*m* BPG[^11] versichert.
 
 <sup>2</sup> Die EHB ist Arbeitgeberin nach Artikel 32*b* Absatz 2 BPG. Sie ist dem Vorsorgewerk Bund angeschlossen. Artikel 32*d* Absatz 3 BPG ist anwendbar.
 
@@ -254,7 +272,7 @@ Die EHB erhebt Gebühren für:
 
 <sup>2</sup> Die Gebühren für Ausbildungen und Hochschulstudiengänge sind so zu bemessen, dass sie zur Kostendeckung beitragen und zugleich den Zugang zum Studium nicht beeinträchtigen.
 
-<sup>3</sup> Die Gebühren für Weiterbildungen sind nach den Grundsätzen von Artikel 9 des Bundesgesetzes vom 20. Juni 2014[^11] über die Weiterbildung zu bemessen.
+<sup>3</sup> Die Gebühren für Weiterbildungen sind nach den Grundsätzen von Artikel 9 des Bundesgesetzes vom 20. Juni 2014[^12] über die Weiterbildung zu bemessen.
 
 <sup>4</sup> Die Gebühren für weitere Dienstleistungen müssen kostendeckend sein. Von diesem Grundsatz kann abgewichen werden bei den Gebühren für Dienstleistungen im überwiegenden öffentlichen Interesse.
 
@@ -414,7 +432,7 @@ Mit Busse wird bestraft, wer:
 
 <sup>3</sup> Sie kann die in den Informationssystemen enthaltenen Daten zur Erfüllung gesetzlicher Aufgaben bekannt geben oder durch ein Abrufverfahren zugänglich machen. Die Bekanntgabe von besonders schützenswerten Daten und von Persönlichkeitsprofilen oder deren Zugänglichmachung durch ein Abrufverfahren ist nur gegenüber den für die Studienadministration zuständigen Stellen innerhalb der EHB gestattet.
 
-<sup>4</sup> Die EHB ist berechtigt, für die Erfüllung ihrer gesetzlichen Aufgaben die AHV-Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^12] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
+<sup>4</sup> Die EHB ist berechtigt, für die Erfüllung ihrer gesetzlichen Aufgaben die AHV-Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung systematisch zu verwenden.
 
 <sup>5</sup> Für die Bearbeitung der Personendaten des Personals der EHB gelten die Bestimmungen des Bundespersonalrechts.
 
@@ -436,11 +454,11 @@ Der Bundesrat erlässt die Ausführungsbestimmungen, soweit dieses Gesetz diese 
 
 ###### Art. 36 Änderung eines anderen Erlasses
 
-...[^13]
+...[^14]
 
 ###### Art. 37 Koordination mit dem Datenschutzgesetz
 
-Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020*[^14]* lauten die nachfolgenden Bestimmungen des vorliegenden Gesetzes wie folgt:
+Mit Inkrafttreten des Datenschutzgesetzes vom 25. September 2020*[^15]* lauten die nachfolgenden Bestimmungen des vorliegenden Gesetzes wie folgt:
 
 Art. 33 Abs. 1 zweiter Satz und 3 zweiter Satz
 
@@ -458,7 +476,7 @@ Art. 34 Abs. 1
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Daten des Inkrafttretens:[^15] <br>Artikel 1–13 und 16–38 am 1. August 2021; <br>Artikel 14 und 15 am 1. Januar 2022
+Daten des Inkrafttretens:[^16] <br>Artikel 1–13 und 16–38 am 1. August 2021; <br>Artikel 14 und 15 am 1. Januar 2022
 
 [^1]: SR 101
 [^2]: BBl 2020 661
@@ -468,10 +486,11 @@ Daten des Inkrafttretens:[^15] <br>Artikel 1–13 und 16–38 am 1. August 2021;
 [^6]: SR 414.20
 [^7]: SR 220
 [^8]: SR 172.220.1
-[^9]: Treten am 1. Jan. 2022 in Kraft.
-[^10]: SR 172.220.1
-[^11]: SR 419.1
-[^12]: SR 831.10
-[^13]: Die Änderung kann unter AS 2021 414 konsultiert werden.
-[^14]: SR 235.1; BBl 2020 7639
-[^15]: BRB vom 18. Juni 2021
+[^9]: SR 172.220.1
+[^10]: SR 220
+[^11]: SR 172.220.1
+[^12]: SR 419.1
+[^13]: SR 831.10
+[^14]: Die Änderung kann unter AS 2021 414 konsultiert werden.
+[^15]: SR 235.1; BBl 2020 7639
+[^16]: BRB vom 18. Juni 2021
