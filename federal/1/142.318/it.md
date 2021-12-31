@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Ordinanza del 1° aprile 2020 sui provvedimenti nel settore dell'asilo in relazione al coronavirus (Ordinanza COVID-19 asilo)"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2020-205-20210701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-205-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti nel settore dell’asilo in relazione <br>al coro
 
 (Ordinanza COVID-19 asilo)
 
-del 1° aprile 2020 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 1° aprile 2020 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -120,6 +120,8 @@ Nella procedura celere, il ricorso contro una decisione secondo l’articolo 31*
 
 <sup>7</sup> La durata di validità della presente ordinanza è prorogata fino al 31 dicembre 2021.[^14]
 
+<sup>8</sup> La durata di validità della presente ordinanza è prorogata fino al 31 dicembre 2022.[^15]
+
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I 1 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19 alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
 [^3]: RS 142.31
@@ -134,3 +136,4 @@ Nella procedura celere, il ricorso contro una decisione secondo l’articolo 31*
 [^12]: Introdotto dal n. I dell’O del 12 giu. 2020, in vigore dal 7 lug. 2020 (RU 2020 2575).
 [^13]: Introdotto dal n. I dell’O del 26 ago. 2020, in vigore dal 2 ott. 2020 (RU 2020 3715).
 [^14]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 381).
+[^15]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 897).

@@ -4,8 +4,8 @@ sr: "142.318"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/205"
 title: "Verordnung vom 1. April 2020 über Massnahmen im Asylbereich im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Asyl)"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2020-205-20210701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/205/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-205-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Asylbereich im Zusammenhang <br>mit dem Coronavirus
 
-(Covid-19-Verordnung Asyl)**[^1]**
+(Covid-19-Verordnung Asyl)[^1]
 
-vom 1. April 2020 (Stand am 1. Juli 2021)
+vom 1. April 2020 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -120,6 +120,8 @@ Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artike
 
 <sup>7</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlängert.[^15]
 
+<sup>8</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2022 verlängert.[^16]
+
 [^1]: Ausdruck gemäss Ziff. I 1 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
 [^3]: Fassung gemäss Ziff. I 1 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
@@ -135,3 +137,4 @@ Im beschleunigten Verfahren ist die Beschwerde gegen einen Entscheid nach Artike
 [^13]: Eingefügt durch Ziff. I der V vom 12. Juni 2020, in Kraft seit 7. Juli 2020 (AS 2020 2575).
 [^14]: Eingefügt durch Ziff. I der V vom 26. Aug. 2020, in Kraft seit 2. Okt. 2020 (AS 2020 3715).
 [^15]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 381).
+[^16]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 897).
