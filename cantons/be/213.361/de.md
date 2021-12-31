@@ -3,445 +3,221 @@ jurisdiction: "BE"
 number: "213.361"
 title: "Verordnung über die Entschädigung und den Spesenersatz für die Führung einer Beistandschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/121534/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253436/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21961"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Entschädigung und den Spesenersatz für die Führung einer Beistandschaft (ESBV)
 
-213.361
-
-Verordnung
-über die Entschädigung und den Spesenersatz für die Führung einer
-Beistandschaft (ESBV)
-vom 19.09.2012 (Stand 01.01.2018)
+vom 19.09.2012 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 404 Absatz 3 des Schweizerischen Zivilgesetzbuchs (ZGB) 1)
-sowie Artikel 36 Absatz 2 des Gesetzes vom 1. Februar 2012 über den Kindesund Erwachsenenschutz (KESG)2),
+
+gestützt auf Artikel 404 Absatz 3 des Schweizerischen Zivilgesetzbuchs (ZGB)[^1] sowie Artikel 36 Absatz 2 des Gesetzes vom 1. Februar 2012 über den Kindes- und Erwachsenenschutz (KESG)[^2],
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
 
-1 Gegenstand
-Art. 1
-1
-Diese Verordnung regelt die Entschädigung und den Spesenersatz für die
-Führung einer Beistandschaft sowie die weiteren von der Kindes- und Erwachsenenschutzbehörde (KESB) festzulegenden Entschädigungen.
-2
+# 1 Gegenstand
 
-Die Bestimmungen über die Beistandschaft sind sinngemäss anwendbar auf
-Vormundschaften über Minderjährige.
+###### Art. 1
 
-2 Entschädigung und Spesenersatz
-Art. 2
-Anspruch
-1
-Private Beiständinnen und Beistände haben Anspruch auf eine angemessene
-Entschädigung und auf Ersatz der notwendigen Spesen.
-2
+<sup>1</sup> Diese Verordnung regelt die Entschädigung und den Spesenersatz für die Führung einer Beistandschaft sowie die weiteren von der Kindes- und Erwachsenenschutzbehörde (KESB) festzulegenden Entschädigungen.
 
-Berufsbeiständinnen und Berufsbeistände sind für die Führung einer Beistandschaft durch ihr Gehalt abgegolten. Ein weitergehender Anspruch steht
-ihnen nicht zu.
-Art. 2a *
-Verzicht
-1
-Die Beiständin oder der Beistand kann auf die Ausrichtung der Entschädigung
-und den Spesenersatz verzichten.
-1)
+<sup>2</sup> Die Bestimmungen über die Beistandschaft sind sinngemäss anwendbar auf Vormundschaften über Minderjährige.
 
-SR 210
-BSG 213.316
-* Änderungstabellen am Schluss des Erlasses
-12-79
-2)
+# 2 Entschädigung und Spesenersatz
 
-213.361
+###### Art. 2 Anspruch
 
-2
+<sup>1</sup> Private Beiständinnen und Beistände haben Anspruch auf eine angemessene Entschädigung und auf Ersatz der notwendigen Spesen.
 
-Art. 3
-Arten von Entschädigungen
-1
-Die Entschädigung erfolgt in der Regel in Form einer Jahrespauschale oder
-ausnahmsweise durch Abgeltung des gebotenen Aufwands zum Stundenansatz (Aufwandentschädigung). *
-2
+<sup>2</sup> Berufsbeiständinnen und Berufsbeistände sind für die Führung einer Beistandschaft durch ihr Gehalt abgegolten. Ein weitergehender Anspruch steht ihnen nicht zu.
 
-Bei der Aufwandentschädigung legt die KESB den Stundenansatz und ein
-Kostendach vor der Einsetzung der Beiständin oder des Beistands fest. *
-Art. 4
-Bemessung der Aufwandentschädigung
-1
-Bei der Abgeltung des gebotenen Aufwands trägt die KESB namentlich dem
-Umfang und der Komplexität der von der Beiständin oder dem Beistand zu erfüllenden Aufgaben Rechnung.
-2
+###### Art. 2a \* Verzicht
 
-Der Stundenansatz beträgt höchstens 120 Franken. Bei seiner Festlegung
-berücksichtigt die KESB die konkreten Umstände des Einzelfalls, namentlich
-a
-b
-c
+<sup>1</sup> Die Beiständin oder der Beistand kann auf die Ausrichtung der Entschädigung und den Spesenersatz verzichten.
 
-die wirtschaftliche Situation der verbeiständeten Person,
-die Höhe des zu verwaltenden Vermögens,
-die berufliche und persönliche Situation der Beiständin oder des Beistands,
-d
-die mit der Führung der Beistandschaft übernommene Verantwortung,
-e
-allfällige branchenübliche Tarifansätze.
-3
-Setzt die Erfüllung der Aufgaben besondere Fachkenntnisse voraus, kann der
-Zeitaufwand für die fachspezifische Tätigkeit mittels einer detaillierten Honorarnote nach den unteren Tarifansätzen des entsprechenden Berufsverbands in
-Rechnung gestellt werden.
-4
+###### Art. 3 Arten von Entschädigungen
 
-In begründeten Fällen kann die KESB von den Regeln nach den Absätzen 1
-bis 3 abweichen.
-Art. 5
-Bemessung der Jahrespauschale
-1
-Die Jahrespauschale beträgt
-a
+<sup>1</sup> Die Entschädigung erfolgt in der Regel in Form einer Jahrespauschale oder ausnahmsweise durch Abgeltung des gebotenen Aufwands zum Stundenansatz (Aufwandentschädigung). \*
 
-1000 bis 4000 Franken für eine persönliche Betreuung mit oder ohne
-Rechnungsführung bei insgesamt grossem Aufwand,
-b
-500 bis 2000 Franken für eine persönliche Betreuung mit Rechnungsführung,
-c
-bis 1000 Franken für eine persönliche Betreuung ohne Rechnungsführung
-bei geringem Aufwand.
-2
-Bei der Festlegung der Jahrespauschale innerhalb der Tarifrahmen berücksichtigt die KESB die Kriterien nach Artikel 4 Absatz 2 Buchstaben a bis d.
+<sup>2</sup> Bei der Aufwandentschädigung legt die KESB den Stundenansatz und ein Kostendach vor der Einsetzung der Beiständin oder des Beistands fest. \*
 
-3
+###### Art. 4 Bemessung der Aufwandentschädigung
 
-213.361
+<sup>1</sup> Bei der Abgeltung des gebotenen Aufwands trägt die KESB namentlich dem Umfang und der Komplexität der von der Beiständin oder dem Beistand zu erfüllenden Aufgaben Rechnung.
 
-3
+<sup>2</sup> Der Stundenansatz beträgt höchstens 120 Franken. Bei seiner Festlegung berücksichtigt die KESB die konkreten Umstände des Einzelfalls, namentlich
 
-In begründeten Fällen kann sie von den Regeln nach den Absätzen 1 und 2
-abweichen.
-Art. 6
-Bemessung des Spesenersatzes
-1
-Der Spesenersatz richtet sich
-a
+- a die wirtschaftliche Situation der verbeiständeten Person,
+- b die Höhe des zu verwaltenden Vermögens,
+- c die berufliche und persönliche Situation der Beiständin oder des Beistands,
+- d die mit der Führung der Beistandschaft übernommene Verantwortung,
+- e allfällige branchenübliche Tarifansätze.
 
-bei privaten Beiständinnen und Beiständen, die von einer kantonalen
-KESB eingesetzt worden sind, nach der kantonalen Personalgesetzgebung, wobei für die Benützung öffentlicher Verkehrsmittel Billette zweiter
-Klasse zu verrechnen sind,
-b
-bei privaten Beiständinnen und Beiständen, die von der burgerlichen
-KESB eingesetzt worden sind, nach dem Personalrecht der Burgergemeinde Bern,
-c
-bei Berufsbeiständinnen und Berufsbeiständen nach dem für sie geltenden Personalrecht.
-2
-In begründeten Fällen kann die KESB von den Regeln nach Absatz 1 abweichen.
-3
+<sup>3</sup> Setzt die Erfüllung der Aufgaben besondere Fachkenntnisse voraus, kann der Zeitaufwand für die fachspezifische Tätigkeit mittels einer detaillierten Honorarnote nach den unteren Tarifansätzen des entsprechenden Berufsverbands in Rechnung gestellt werden.
 
-Soweit Infrastrukturspesen von privaten Beiständinnen und Beiständen (Telefon-, Porto-, Papier-, Kopierkosten und dergleichen) nicht bereits in der Entschädigung enthalten sind, werden sie durch eine Infrastrukturpauschale von
-jährlich 100 bis 200 Franken abgegolten.
-Art. 7
-Festlegung von Entschädigung und Spesenersatz
-1
-Die KESB legt die Art der Entschädigung (Aufwandentschädigung oder Jahrespauschale) wenn möglich bereits bei der Bestellung der Beiständin oder des
-Beistands fest.
-2
+<sup>4</sup> In begründeten Fällen kann die KESB von den Regeln nach den Absätzen 1 bis 3 abweichen.
 
-Über die Höhe der Entschädigung und des Spesenersatzes entscheidet sie in
-der Regel gleichzeitig mit der periodischen Berichts- und Rechnungsprüfung
-(Art. 36 Abs. 1 KESG) durch Verfügung. Die Beiständin oder der Beistand
-macht der KESB die dazu nötigen Angaben und reicht die erforderlichen Unterlagen ein.
-3
+###### Art. 5 Bemessung der Jahrespauschale
 
-…*
+<sup>1</sup> Die Jahrespauschale beträgt
 
-Art. 8
-Akontozahlung
-1
-Bei besonders aufwendigen Beistandschaften oder Einzelgeschäften kann die
-KESB einer privaten Beiständin oder einem privaten Beistand eine angemessene Akontozahlung zusprechen.
+- a 1000 bis 4000 Franken für eine persönliche Betreuung mit oder ohne Rechnungsführung bei insgesamt grossem Aufwand,
+- b 500 bis 2000 Franken für eine persönliche Betreuung mit Rechnungsführung,
+- c bis 1000 Franken für eine persönliche Betreuung ohne Rechnungsführung bei geringem Aufwand.
 
-213.361
+<sup>2</sup> Bei der Festlegung der Jahrespauschale innerhalb der Tarifrahmen berücksichtigt die KESB die Kriterien nach Artikel 4 Absatz 2 Buchstaben a bis d.
 
-4
+<sup>3</sup> In begründeten Fällen kann sie von den Regeln nach den Absätzen 1 und 2 abweichen.
 
-3 Kostentragung
-Art. 9
-Grundsätze *
-1
-Die Entschädigung und der Spesenersatz werden bis zu einem Freibetrag
-von 8000 Franken aus dem Vermögen der betroffenen Person bezahlt. *
-2
+###### Art. 6 Bemessung des Spesenersatzes
 
-Können die Mittel für die Entschädigung und den Spesenersatz nicht vollumfänglich dem Vermögen der betroffenen Person entnommen werden, so werden die Kosten vom Kanton oder von der für die Sozialhilfe zuständigen Burgergemeinde vorfinanziert. *
-3
+<sup>1</sup> Es werden die tatsächlich verursachten Spesen ausgerichtet. Der Spesenersatz richtet sich im Übrigen \*
 
-Den Eltern von Minderjährigen können die Kosten für die Führung einer Beistandschaft oder Vormundschaft nur und in der Regel je zur Hälfte auferlegt
-werden, wenn sie die Kosten durch einen Konflikt untereinander verursacht haben. *
-4
+- a bei privaten Beiständinnen und Beiständen, die von einer kantonalen KESB eingesetzt worden sind, nach der kantonalen Personalgesetzgebung, wobei für die Benützung öffentlicher Verkehrsmittel Billette zweiter Klasse zu verrechnen sind,
+- b bei privaten Beiständinnen und Beiständen, die von der burgerlichen KESB eingesetzt worden sind, nach dem Personalrecht der Burgergemeinde Bern,
+- c bei Berufsbeiständinnen und Berufsbeiständen nach dem für sie geltenden Personalrecht.
 
-…*
+<sup>2</sup> In begründeten Fällen kann die KESB von den Regeln nach Absatz 1 abweichen.
 
-Art. 10
-Besondere Ansprüche bei der Berufsbeistandschaft *
-1
-Soweit die Entschädigung für Berufsbeiständinnen und Berufsbeistände, die
-von einer kantonalen KESB eingesetzt wurden, aus dem Vermögen der betroffenen Person bezahlt wird, tritt der Kanton in den entsprechenden Anspruch
-des Arbeitgebers ein (Art. 404 Abs. 1 Satz 2 ZGB).
-2
+<sup>3</sup> Soweit Infrastrukturspesen von privaten Beiständinnen und Beiständen (Telefon-, Porto-, Papier-, Kopierkosten und dergleichen) nicht bereits in der Entschädigung enthalten sind, werden sie durch eine Infrastrukturpauschale von jährlich 100 bis 200 Franken abgegolten.
 
-Der aus dem Vermögen der betroffenen Person bezahlte Spesenersatz steht
-dem Arbeitgeber der Berufsbeiständin oder des Berufsbeistandes zu.
-Art. 11
-Nachzahlung
-1
-Werden die Kosten für die Entschädigung und den Spesenersatz vorfinanziert, so ist die betroffene Person zur Nachzahlung verpflichtet, wenn sich ihre
-wirtschaftlichen Verhältnisse so weit verbessert haben, dass ihr Vermögen mindestens dem Wert von 30'000 Franken entspricht und ihr eine Nachzahlung bis
-zum Wert von Artikel 9 Absatz 1 zugemutet werden kann. *
-2
+###### Art. 7 Festlegung von Entschädigung und Spesenersatz
 
-Eine Nachzahlungspflicht besteht auch dann, wenn die betroffene Person von
-einer Berufsbeiständin oder einem Berufsbeistand betreut wird. Der Nachzahlungsanspruch steht in diesem Fall zu:
-a
-b
+<sup>1</sup> Die KESB legt die Art der Entschädigung (Aufwandentschädigung oder Jahrespauschale) wenn möglich bereits bei der Bestellung der Beiständin oder des Beistands fest.
 
-dem Kanton für die Entschädigung,
-der Burgergemeinde für die Entschädigung und den Spesenersatz.
-3
-Beim Tod der betroffenen Person sind die Erbinnen und Erben bis zur Höhe
-der nach dem Schuldenabzug verbleibenden Erbschaft zur Nachzahlung der
-Kosten verpflichtet.
+<sup>2</sup> Über die Höhe der Entschädigung und des Spesenersatzes entscheidet sie in der Regel gleichzeitig mit der periodischen Berichts- und Rechnungsprüfung (Art. 36 Abs. 1 KESG) durch Verfügung. Die Beiständin oder der Beistand macht der KESB die dazu nötigen Angaben und reicht die erforderlichen Unterlagen ein.
 
-5
+<sup>3</sup> … \*
 
-213.361
+###### Art. 8 Akontozahlung
 
-Art. 12
-Verfahren und Verjährung
-1
-Die KESB, welche die Beiständin oder den Beistand eingesetzt hat, ordnet
-die Nachzahlung durch Verfügung an.
-2
+<sup>1</sup> Bei besonders aufwendigen Beistandschaften oder Einzelgeschäften kann die KESB einer privaten Beiständin oder einem privaten Beistand eine angemessene Akontozahlung zusprechen.
 
-Der Nachzahlungsanspruch verjährt mit Ablauf eines Jahres, seit dem die Behörde nach Absatz 1 von seiner Entstehung Kenntnis erhalten hat, in jedem
-Fall aber zehn Jahre nach seiner Entstehung.
+# 3 Kostentragung
 
-4 Besondere Bestimmungen
-Art. 13
+###### Art. 9 Grundsätze \*
 
-Entschädigung bei entgeltlichem Vorsorgeauftrag (Art. 366 Abs. 1
-ZGB)
-1
-Die Festlegung der Entschädigung für die mit einem Vorsorgeauftrag betraute
-Person richtet sich sinngemäss nach den Bestimmungen über die Entschädigung der Beiständinnen und Beistände.
-2
+<sup>1</sup> Die Entschädigung und der Spesenersatz werden bis zu einem Freibetrag von 8000 Franken aus dem Vermögen der betroffenen Person bezahlt. \*
 
-Der Kanton und die Burgergemeinde sind nicht zur Vorfinanzierung verpflichtet.
-Art. 14
-Entschädigung von nach Artikel 392 ZGB beauftragten Personen
-1
-Soweit eine Entschädigung von nach Artikel 392 ZGB beauftragten Personen
-zwar nicht verabredet, aber üblich ist, wird sie von der KESB in sinngemässer
-Anwendung der Bestimmungen über die Entschädigung für Beiständinnen und
-Beistände festgelegt.
-2
+<sup>2</sup> Können die Mittel für die Entschädigung und den Spesenersatz nicht vollumfänglich dem Vermögen der betroffenen Person entnommen werden, so werden die Kosten vom Kanton oder von der für die Sozialhilfe zuständigen Burgergemeinde vorfinanziert. \*
 
-Die Bestimmungen über die Kostentragung finden sinngemäss Anwendung,
-wenn die Mittel nicht dem Vermögen der betroffenen Person entnommen werden können.
+<sup>3</sup> Den Eltern von Minderjährigen werden für die Führung einer Beistandschaft oder Vormundschaft keine Kosten auferlegt. \*
 
-213.361
+<sup>4</sup> … \*
 
-6
+###### Art. 9a \* Sozialversicherungsbeiträge
 
-5 Rechtspflege
-Art. 15
-1
-Gegen Verfügungen in Anwendung dieser Verordnung kann beim Kindes- und
-Erwachsenenschutzgericht Beschwerde geführt werden.
-2
+<sup>1</sup> Die vom Kanton für die Entschädigung der privaten Beiständinnen und Beistände ausgerichteten Sozialversicherungsbeiträge werden den betroffenen Personen nicht in Rechnung gestellt.
 
-Das Verfahren richtet sich nach KESG und dem Gesetz vom 23. Mai 1989
-über die Verwaltungsrechtspflege (VRPG)1).
+###### Art. 10 Besondere Ansprüche bei der Berufsbeistandschaft \*
 
-6 Übergangs- und Schlussbestimmungen
-Art. 16
-Übergangsrechtliche Wirkung
-1
-Diese Verordnung findet auf sämtliche zum Zeitpunkt ihres Inkrafttretens hängigen Verfahren Anwendung.
-2
+<sup>1</sup> Soweit die Entschädigung für Berufsbeiständinnen und Berufsbeistände, die von einer kantonalen KESB eingesetzt wurden, aus dem Vermögen der betroffenen Person bezahlt wird, tritt der Kanton in den entsprechenden Anspruch des Arbeitgebers ein (Art. 404 Abs. 1 Satz 2 ZGB).
 
-Die dem Vermögen der betroffenen Person entnommenen Mittel für die Entschädigung von Berufsbeiständinnen und Berufsbeiständen, die vor dem Inkrafttreten dieser Verordnung eingesetzt wurden, stehen dem Arbeitgeber zu,
-soweit sie die Zeit bis zum Inkrafttreten dieser Verordnung betreffen. Dasselbe
-gilt für Nachzahlungsansprüche aufgrund von Vorfinanzierungen, welche die
-Zeit bis zum Inkrafttreten dieser Verordnung betreffen.
-Art. 17
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 17. Januar 1996 über Gebühren und Entschädigungen
-im Vormundschaftswesen (GEVV) wird aufgehoben (BSG 213.361).
-Art. 18
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+<sup>2</sup> Der aus dem Vermögen der betroffenen Person bezahlte Spesenersatz steht dem Arbeitgeber der Berufsbeiständin oder des Berufsbeistandes zu.
 
-Bern, 19. September 2012
+###### Art. 11 Nachzahlung
 
-1)
+<sup>1</sup> Werden die Kosten für die Entschädigung und den Spesenersatz vorfinanziert, so ist die betroffene Person zur Nachzahlung verpflichtet, wenn sich ihre wirtschaftlichen Verhältnisse so weit verbessert haben, dass ihr Vermögen mindestens dem Wert von 30'000 Franken entspricht und ihr eine Nachzahlung bis zum Wert von Artikel 9 Absatz 1 zugemutet werden kann. \*
 
-BSG 155.21
+<sup>2</sup> Eine Nachzahlungspflicht besteht auch dann, wenn die betroffene Person von einer Berufsbeiständin oder einem Berufsbeistand betreut wird. Der Nachzahlungsanspruch steht in diesem Fall zu:
 
-Im Namen des Grossen Rates
-Der Präsident: Rickenbacher
-Der Staatsschreiber: Nuspliger
+- a dem Kanton für die Entschädigung,
+- b der Burgergemeinde für die Entschädigung und den Spesenersatz.
 
-7
+<sup>3</sup> Beim Tod der betroffenen Person sind die Erbinnen und Erben bis zur Höhe der nach dem Schuldenabzug verbleibenden Erbschaft zur Nachzahlung der Kosten verpflichtet.
 
-213.361
+###### Art. 12 Verfahren und Verjährung
+
+<sup>1</sup> Die KESB, welche die Beiständin oder den Beistand eingesetzt hat, ordnet die Nachzahlung durch Verfügung an.
+
+<sup>2</sup> Der Nachzahlungsanspruch verjährt mit Ablauf eines Jahres, seit dem die Behörde nach Absatz 1 von seiner Entstehung Kenntnis erhalten hat, in jedem Fall aber zehn Jahre nach seiner Entstehung.
+
+# 4 Besondere Bestimmungen
+
+###### Art. 13 Entschädigung bei entgeltlichem Vorsorgeauftrag (Art. 366 Abs. 1 ZGB)
+
+<sup>1</sup> Die Festlegung der Entschädigung für die mit einem Vorsorgeauftrag betraute Person richtet sich sinngemäss nach den Bestimmungen über die Entschädigung der Beiständinnen und Beistände.
+
+<sup>2</sup> Der Kanton und die Burgergemeinde sind nicht zur Vorfinanzierung verpflichtet.
+
+###### Art. 14 Entschädigung von nach Artikel 392 ZGB beauftragten Personen
+
+<sup>1</sup> Soweit eine Entschädigung von nach Artikel 392 ZGB beauftragten Personen zwar nicht verabredet, aber üblich ist, wird sie von der KESB in sinngemässer Anwendung der Bestimmungen über die Entschädigung für Beiständinnen und Beistände festgelegt.
+
+<sup>2</sup> Die Bestimmungen über die Kostentragung finden sinngemäss Anwendung, wenn die Mittel nicht dem Vermögen der betroffenen Person entnommen werden können.
+
+# 5 Rechtspflege
+
+###### Art. 15
+
+<sup>1</sup> Gegen Verfügungen in Anwendung dieser Verordnung kann beim Kindes- und Erwachsenenschutzgericht Beschwerde geführt werden.
+
+<sup>2</sup> Das Verfahren richtet sich nach KESG und dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^3].
+
+# 6 Übergangs- und Schlussbestimmungen
+
+###### Art. 16 Übergangsrechtliche Wirkung
+
+<sup>1</sup> Diese Verordnung findet auf sämtliche zum Zeitpunkt ihres Inkrafttretens hängigen Verfahren Anwendung.
+
+<sup>2</sup> Die dem Vermögen der betroffenen Person entnommenen Mittel für die Entschädigung von Berufsbeiständinnen und Berufsbeiständen, die vor dem Inkrafttreten dieser Verordnung eingesetzt wurden, stehen dem Arbeitgeber zu, soweit sie die Zeit bis zum Inkrafttreten dieser Verordnung betreffen. Dasselbe gilt für Nachzahlungsansprüche aufgrund von Vorfinanzierungen, welche die Zeit bis zum Inkrafttreten dieser Verordnung betreffen.
+
+###### Art. 17 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 17. Januar 1996 über Gebühren und Entschädigungen im Vormundschaftswesen (GEVV) wird aufgehoben (BSG 213.361).
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2013 in Kraft.
+
+Bern, 19. September 2012 Im Namen des Grossen Rates Der Präsident: Rickenbacher Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-19.09.2012
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
 
-Inkrafttreten
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Element
-Erlass
-Art. 2a
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 7 Abs. 3
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 10
-Art. 11 Abs. 1
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-
-BAG-Fundstelle
-12-79
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-
-213.361
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 19.09.2012 | 01.01.2013 | Erlass | Erstfassung | 12-79 |
+| 13.12.2017 | 01.01.2018 | Art. 2a | eingefügt | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 3 Abs. 1 | geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 3 Abs. 2 | geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 7 Abs. 3 | aufgehoben | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 9 | Titel geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 9 Abs. 1 | geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 9 Abs. 2 | geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 9 Abs. 3 | geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 9 Abs. 4 | aufgehoben | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 10 | Titel geändert | 17-070 |
+| 13.12.2017 | 01.01.2018 | Art. 11 Abs. 1 | geändert | 17-070 |
+| 30.06.2021 | 01.01.2022 | Art. 6 Abs. 1 | geändert | 21-061 |
+| 30.06.2021 | 01.01.2022 | Art. 9 Abs. 3 | geändert | 21-061 |
+| 30.06.2021 | 01.01.2022 | Art. 9a | eingefügt | 21-061 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2a
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 7 Abs. 3
-Art. 9
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 9 Abs. 3
-Art. 9 Abs. 4
-Art. 10
-Art. 11 Abs. 1
 
-Beschluss
-19.09.2012
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
-13.12.2017
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.09.2012 | 01.01.2013 | Erstfassung | 12-79 |
+| Art. 2a | 13.12.2017 | 01.01.2018 | eingefügt | 17-070 |
+| Art. 3 Abs. 1 | 13.12.2017 | 01.01.2018 | geändert | 17-070 |
+| Art. 3 Abs. 2 | 13.12.2017 | 01.01.2018 | geändert | 17-070 |
+| Art. 6 Abs. 1 | 30.06.2021 | 01.01.2022 | geändert | 21-061 |
+| Art. 7 Abs. 3 | 13.12.2017 | 01.01.2018 | aufgehoben | 17-070 |
+| Art. 9 | 13.12.2017 | 01.01.2018 | Titel geändert | 17-070 |
+| Art. 9 Abs. 1 | 13.12.2017 | 01.01.2018 | geändert | 17-070 |
+| Art. 9 Abs. 2 | 13.12.2017 | 01.01.2018 | geändert | 17-070 |
+| Art. 9 Abs. 3 | 13.12.2017 | 01.01.2018 | geändert | 17-070 |
+| Art. 9 Abs. 3 | 30.06.2021 | 01.01.2022 | geändert | 21-061 |
+| Art. 9 Abs. 4 | 13.12.2017 | 01.01.2018 | aufgehoben | 17-070 |
+| Art. 9a | 30.06.2021 | 01.01.2022 | eingefügt | 21-061 |
+| Art. 10 | 13.12.2017 | 01.01.2018 | Titel geändert | 17-070 |
+| Art. 11 Abs. 1 | 13.12.2017 | 01.01.2018 | geändert | 17-070 |
 
-Inkrafttreten
-01.01.2013
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-
-BAG-Fundstelle
-12-79
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
-17-070
+[^1]: SR 210
+[^2]: BSG 213.316
+[^3]: BSG 155.21
