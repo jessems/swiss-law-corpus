@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200881/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 123.22
 
 Einführungsverordnung zum eidgenössischen Ausweisgesetz (EV AwG)
-vom 23.12.2009 (Stand 01.04.2021)
+vom 23.12.2009 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 Absatz 1, Artikel 5 Absatz 1 und Artikel 12 Absatz 3 des
@@ -136,8 +136,9 @@ in digitaler Form werden nicht akzeptiert. *
 Art. 9
 Bezug von Personendaten
 1
-Als Grundlage für die Ausstellung von Ausweisen für Schweizer Staatsangehörige dienen gemäss Artikel 10 Absatz 1 VAwG die Daten aus dem elektronischen Personenstandsregister (Infostar). Ergänzend kann das Amt für Bevölkerungsdienste Daten der Einwohnerkontrollregister gemäss der Verordnung vom
-20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V) 1) beziehen. *
+Als Grundlage für die Ausstellung von Ausweisen für Schweizer Staatsangehörige dienen gemäss Artikel 10 Absatz 1 VAwG die Daten aus dem elektronischen Personenstandsregister (Infostar). Ergänzend kann das Amt für Bevölkerungsdienste Daten der Einwohnerkontrollregister gemäss der Verordnung
+vom 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES
+V)1) beziehen. *
 Art. 10
 Beizubringende Dokumente
 1
@@ -196,7 +197,7 @@ Art. 14
 2. Bei Verlustmeldungen
 1
 Für die Aufnahme von Ausweisverlustmeldungen gilt der Gebührentarif der
-Kantonspolizei Bern gemäss Anhang VC Ziffer 5.1.2 der Verordnung vom 22.
+Kantonspolizei Bern gemäss Anhang 5C Ziffer 5.1.2 der Verordnung vom 22.
 Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)1). *
 2
 
@@ -205,8 +206,8 @@ Kantonspolizei Bern zu je 50 Prozent geteilt. *
 Art. 15 *
 3. In weiteren Fällen
 1
-Für das Anbringen einer Richtigkeitsbescheinigung auf der Kopie eines Ausweises und das Erstellen einer Kopie werden die Gebühren gemäss Anhang
-VA der Gebührenverordnung erhoben.
+Für das Anbringen einer Richtigkeitsbescheinigung auf einer Ausweiskopie
+und das Erstellen von Kopien werden die Gebühren gemäss Artikel 23 und Anhang 5A Ziffer 3.2.1 GebV erhoben. *
 1)
 
 BSG 154.21
@@ -342,6 +343,8 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+01.12.2021
+01.12.2021
 
 Inkrafttreten
 01.03.2010
@@ -361,6 +364,8 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
+01.01.2022
 
 Element
 Erlass
@@ -380,9 +385,13 @@ Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 16 Abs. 2
 Art. 18 Abs. 1
+Art. 14 Abs. 1
+Art. 15 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -418,6 +427,8 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+21-127
+21-127
 
 123.22
 
@@ -438,8 +449,10 @@ Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 12 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 15
+Art. 15 Abs. 1
 Art. 16 Abs. 2
 Art. 18 Abs. 1
 
@@ -457,8 +470,10 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+01.12.2021
 24.02.2021
 23.05.2012
+01.12.2021
 24.02.2021
 24.02.2021
 
@@ -476,13 +491,17 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2022
 01.04.2021
 01.08.2012
+01.01.2022
 01.04.2021
 01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -514,7 +533,9 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+21-127
 21-020
 12-45
+21-127
 21-020
 21-020
