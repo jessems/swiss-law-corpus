@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2006-859-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2006-859-20220101-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza <br>sugli investimenti collettivi di capitale
 
 (Ordinanza sugli investimenti collettivi, OICol)
 
-del 22 novembre 2006 (Stato 1° gennaio 2020)
+del 22 novembre 2006 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-vista la legge del 23 giugno 2006[^1] sugli investimenti collettivi di capitale <br>(LICol; detta in seguito legge),
+vista la legge del 23 giugno 2006[^1] sugli investimenti collettivi di capitale (LICol; detta in seguito legge),
 
 ordina:
 
@@ -865,7 +865,7 @@ Nel caso di operazioni con derivati OTC (operazioni OTC) devono inoltre essere a
 
 <sup>4</sup> I *warrant* devono essere trattati come strumenti finanziari derivati.
 
-###### Art. 73 Investimenti in altri investimenti collettivi di capitale <br>(fondi strategici) (art. 54 e 57 cpv. 1 LICol)
+###### Art. 73 Investimenti in altri investimenti collettivi di capitale (fondi strategici) (art. 54 e 57 cpv. 1 LICol)
 
 <sup>1</sup>
 
@@ -1743,21 +1743,21 @@ La FINMA può stabilire la forma per l’invio segnatamente:
 
 ###### Art. 144[^219] Disposizione transitoria della modifica del 6 novembre 2019 (art. 95 cpv. 4 lett. b LSerFi)
 
-<sup>1</sup> Per gli investimenti collettivi di capitale offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati e le informazioni chiave per gli investitori si possono continuare a utilizzare per due anni secondo le prescrizioni dell’allegato 2 OICol nella versione del 1° marzo 2013[^220] e dell’allegato 3 nella versione del 15 luglio 2011[^221].
+<sup>1</sup> Per gli investimenti collettivi di capitale offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati e le informazioni chiave per gli investitori si possono continuare a utilizzare fino al 31 dicembre 2022 secondo le prescrizioni dell’allegato 2 OICol nella versione del 1° marzo 2013[^220] e dell’allegato 3 nella versione del 15 luglio 2011[^221].[^222]
 
 <sup>2</sup> Se sono utilizzate secondo l’allegato 3 nella versione del 15 luglio 2011, le informazioni chiave per gli investitori, inclusa una presentazione adeguatamente elaborata dell’evoluzione dei valori dell’investimento collettivo di capitale fino al 31 dicembre, devono essere pubblicate dalla direzione del fondo e dalla SICAV entro i primi 35 giorni lavorativi dell’anno successivo.
 
-<sup>3</sup> Entro due anni dall’entrata in vigore della modifica del 6 novembre 2019 le direzioni dei fondi, le SICAV e le SAcCol sottopongono per approvazione alla FINMA i testi adattati dei contratti del fondo, dei regolamenti di investimento e dei contratti di società. In casi particolari la FINMA può prorogare questo termine.
+<sup>3</sup> Entro due anni dall’entrata in vigore della modifica del 6 novembre 2019 le direzioni dei fondi e le SICAV sottopongono per approvazione alla FINMA i testi adattati dei contratti del fondo e dei regolamenti di investimento. In casi particolari la FINMA può prorogare questo termine.[^223]
 
 <sup>4</sup> Rimangono in vigore in modo immutato le eccezioni accordate di volta in volta dalla FINMA alle direzioni dei fondi per investitori istituzionali con tesoreria gestita a titolo professionale ai sensi dell’articolo 2 capoverso 2 dell’ordinanza sui fondi di investimento (art. 10 cpv. 5 LICol).
 
-<sup>5</sup> Per i prodotti strutturati offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati si possono continuare a utilizzare per due anni secondo le prescrizioni dell’articolo 4 nella versione del 1° marzo 2013[^222].
+<sup>5</sup> Per i prodotti strutturati offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati si possono continuare a utilizzare fino al 31 dicembre 2022 secondo le prescrizioni dell’articolo 4 nella versione del 1° marzo 2013[^224].[^225]
 
 <sup>6</sup> L’obbligo di informare gli investitori secondo l’articolo 6*a* deve essere adempiuto al primo contatto con il cliente, ma in ogni caso entro due anni dall’entrata in vigore della presente ordinanza.
 
-###### Art. 144a e 144b[^223]
+###### Art. 144a e 144b[^226]
 
-###### Art. 144c[^224]
+###### Art. 144c[^227]
 
 ###### Art. 145 Entrata in vigore
 
@@ -1902,7 +1902,7 @@ Allegato 3
 [^131]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^132]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^133]: RS 210
-[^134]: Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con ragione sociale "Posta Svizzera SA" e della Postfinance in una società anonima di diritto privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai conti postali è divenuto privo d’oggetto.
+[^134]: Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con ragione sociale «Posta Svizzera SA» e della Postfinance in una società anonima di diritto privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai conti postali è divenuto privo d’oggetto.
 [^135]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^136]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^137]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
@@ -1990,6 +1990,9 @@ Allegato 3
 [^219]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^220]: RU 2013 607
 [^221]: RU 2011 3177
-[^222]: RU 2013 607
-[^223]: Introdotti dal n. I dell’O del 29 giu. 2011 (RU 2011 3177). Abrogati dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^224]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^222]: Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^223]: Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^224]: RU 2013 607
+[^225]: Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^226]: Introdotti dal n. I dell’O del 29 giu. 2011 (RU 2011 3177). Abrogati dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^227]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
