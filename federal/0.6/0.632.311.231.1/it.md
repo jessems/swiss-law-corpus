@@ -4,8 +4,8 @@ sr: "0.632.311.231.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/686"
 title: "Accordo agricolo del 17 dicembre 2009 tra la Confederazione Svizzera e la Repubblica di Albania (con all.)"
 lang: "it"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/686/20170601/it/xml/fedlex-data-admin-ch-eli-cc-2010-686-20170601-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/686/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-686-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo agricolo <br>tra la Confederazione Svizzera e la Repubblica di Albania
 
-Concluso il 17 dicembre 2009
+Concluso il 17 dicembre 2009<br>Approvato dall’Assemblea federale il 15 marzo 2010[^1]<br>Entrato in vigore il 1° novembre 2010
 
-Approvato dall’Assemblea federale il 15 marzo 2010[^1]
-
-Entrato in vigore il 1° novembre 2010
-
-(Stato 1° giugno 2017)
+(Stato 1° gennaio 2022)
 
 ###### Art. 1 Campo d’applicazione
 
@@ -35,11 +31,11 @@ Entrato in vigore il 1° novembre 2010
 
 L’Albania accorda concessioni tariffarie per i prodotti agricoli originari della Svizzera specificati nell’Allegato 1. La Svizzera accorda concessioni tariffarie per i prodotti agricoli originari dell’Albania specificati nell’Allegato 2.
 
-###### Art. 3 Regole d’origine e procedure doganali
+###### Art. 3[^4] Regole di origine e cooperazione amministrativa
 
-<sup>1.</sup> Le regole d’origine e le disposizioni sulla cooperazione in ambito doganale specificate nel Protocollo B dell’Accordo di libero scambio si applicano al presente Accordo, fatto salvo quanto disposto nel paragrafo 2. In tale Protocollo, ogni riferimento agli «Stati dell’AELS» va inteso come riferito alla Svizzera.
+<sup>1.</sup> I diritti e gli obblighi delle Parti in relazione alle regole d’origine e alla cooperazione amministrativa tra le autorità doganali delle Parti sono disciplinati dal Protocollo B dell’Accordo di libero scambio.
 
-<sup>2.</sup> Ai fini del presente Accordo, gli articoli 3 e 4 del Protocollo B dell’Accordo di libero scambio non si applicano ai prodotti coperti dal presente Accordo che sono esportati da uno Stato dell’AELS all’altro.
+<sup>2.</sup> Nel Protocollo B ogni riferimento agli «Stati dell’AELS» va inteso come riferito alla Svizzera.
 
 ###### Art. 4 Dialogo
 
@@ -51,11 +47,11 @@ Le Parti si adoperano per promuovere una progressiva liberalizzazione del commer
 
 ###### Art. 6 Accordo dell’OMC sull’agricoltura
 
-Le Parti riaffermano i loro diritti e i loro obblighi derivanti dall’Accordo dell’OMC sull’agricoltura[^4]*.*
+Le Parti riaffermano i loro diritti e i loro obblighi derivanti dall’Accordo dell’OMC sull’agricoltura[^5]*.*
 
 ###### Art. 7 Disposizioni dell’Accordo di libero scambio
 
-Le disposizioni sull’applicazione territoriale (art. 3), sul governo centrale, regionale e locale (art. 4), sulle restrizioni all’importazione e all’esportazione (art. 9), sulle misure sanitarie e fitosanitarie (art. 11), sui regolamenti tecnici (art. 12), sulle misure di salvaguardia bilaterali (art. 20), nonché il capitolo 8[^5] sulla composizione delle controversie derivanti dall’Accordo di libero scambio si applicano, *mutatis muta**n**dis*, tra le Parti al presente Accordo.
+Le disposizioni sull’applicazione territoriale (art. 3), sul governo centrale, regionale e locale (art. 4), sulle restrizioni all’importazione e all’esportazione (art. 9), sulle misure sanitarie e fitosanitarie (art. 11), sui regolamenti tecnici (art. 12), sulle misure di salvaguardia bilaterali (art. 20), nonché il capitolo 8[^6] sulla composizione delle controversie derivanti dall’Accordo di libero scambio si applicano, *mutatis muta**n**dis*, tra le Parti al presente Accordo.
 
 ###### Art. 8 Entrata in vigore e relazione tra il presente Accordo e l’Accordo di libero scambio
 
@@ -2565,5 +2561,6 @@ Allegato 2
 [^1]: Art. 1 cpv. 1 lett. b del DF del 15 mar. 2010 (RU 2010 4803).
 [^2]: RS 0.632.311.231
 [^3]: RS 0.631.112.514
-[^4]: RS 0.632.20, All. 1A.3
-[^5]: Nuovo riferimento giusta il n. 5 del Prot. del 18 set. 2015, approvato dall’AF il 17 mar. 2016, entrato in vigore per la Svizzera il 1° giu. 2017 (RU 2018 1163, 2017 453; FF 2016 673 803).
+[^4]: Nuovo testo giusta la mod. del 24 giu. 2021, in vigore per la Svizzera dal 1° gen. 2022 (RU 2021 872).
+[^5]: RS 0.632.20, All. 1A.3
+[^6]: Nuovo riferimento giusta il n. 5 del Prot. del 18 set. 2015, approvato dall’AF il 17 mar. 2016, entrato in vigore per la Svizzera il 1° giu. 2017 (RU 2018 1163, 2017 453; FF 2016 673 803).
