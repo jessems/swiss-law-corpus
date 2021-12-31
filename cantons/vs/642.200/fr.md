@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "642.200"
-title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die pauschale Steueranrechnung"
+title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "fr"
-version: "2012-07-20"
-source: "https://www.lexfind.ch/tolv/96648/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/244410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19043"
 format: "pdf"
 ---
@@ -14,8 +14,10 @@ format: "pdf"
 Ordonnance
 d'application de la loi fédérale sur l'impôt
 anticipé et de l'ordonnance fédérale relative à
-l'imputation forfaitaire d'impôt
-du 26.11.2003 (état 20.07.2012)
+l'imputation d'impôts étrangers prélevés à la
+source *
+(OALIA)
+du 26.11.2003 (état 01.01.2022)
 
 Le Conseil d'Etat du Canton du Valais
 vu les articles 35 et 73 alinéa 1 de la loi fédérale sur l'impôt anticipé du 13
@@ -23,9 +25,9 @@ octobre 1965 (LIA);
 vu l'ordonnance d'exécution de la loi fédérale sur l'impôt anticipé du 19 décembre 1966 (OIA);
 vu l'ordonnance fédérale du 15 juin 1998 concernant la convention de
 double imposition américano-suisse du 2 octobre 1996;
-vu l'ordonnance fédérale relative à l'imputation forfaitaire d'impôt du 22 août
-1967 (OIF);
-sur la proposition du Département des finances, de l'agriculture et des affaires extérieures,
+vu l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à
+la source du 22 août 1967;
+sur la proposition du département en charge des finances, *
 ordonne:
 Art. 1
 
@@ -37,25 +39,26 @@ présente ordonnance.
 
 Le Service cantonal des contributions veille à l'application uniforme des
 prescriptions fédérales dans le canton et exerce la surveillance de l'office
-auquel incombe le remboursement de l'impôt anticipé (art. 67 al. 1 OIA). Il
-a également les attributions suivantes:
+auquel incombe le remboursement de l'impôt anticipé (art. 67 al. 1 OIA). Il a
+également les attributions suivantes:
 2
 
 a)
 b)
-c)
 
 élaboration des formules et les instructions nécessaires;
 amendes jusqu'à 500 francs en cas d'inobservation des prescriptions
 d'ordre (art. 67 al. 3 LIA);
-dénonciation à l'administration fédérale des contributions des infractions prévues aux articles 61 et suivants LIA sur préavis de l'office
-cantonal de l'impôt anticipé.
 
 * Tableaux des modifications à la fin du document
 
 1
 
 642.200
+c)
+
+dénonciation à l'administration fédérale des contributions des infractions prévues aux articles 61 et suivants LIA sur préavis de l'office cantonal de l'impôt anticipé.
+
 Une section du service est désignée comme Office cantonal de l'impôt anticipé conformément à l'article 35 alinéa 3 LIA. Cet organe est chargé de
 l'exécution de la loi sur l'impôt anticipé dans la mesure où la compétence
 n'est pas réservée à une autre autorité. Ses attributions comprennent notamment:
@@ -82,9 +85,8 @@ Art. 2
 
 Autorités de recours
 
-La Commission cantonale de recours en matière d'impôts, instituée par
-les articles 150 à 153 de la loi fiscale, est désignée comme juridiction au
-sens de l'article 35 alinéa 2 LIA.
+La Cour de droit fiscal du Tribunal cantonal est désignée comme juridiction
+au sens de l'article 35 alinéa 2 LIA.
 1
 
 Elle fonctionne également comme autorité de recours en matière
@@ -95,36 +97,32 @@ Art. 3
 
 Demande ordinaire
 
-La demande de remboursement peut être présentée au plus tôt après
-l'expiration de l'année civile au cours de laquelle la prestation imposable est
+La demande de remboursement peut être présentée au plus tôt après l'expiration de l'année civile au cours de laquelle la prestation imposable est
 échue (art. 29 al. 2 LIA).
 1
 
 La demande doit être présentée par écrit à l'autorité compétente sur formule officielle (art. 29 al. 2 LIA et 68 al. 1 OIA).
 2
 
-La demande doit être déposée dans le délai fixé pour le dépôt de la déclaration d'impôts; dans cette situation, l'état des titres tient lieu de demande
-de remboursement.
+La demande doit être déposée dans le délai fixé pour le dépôt de la décla ration d'impôts; dans cette situation, l'état des titres tient lieu de demande de
+remboursement.
 3
-
-Le droit au remboursement s'éteint si la demande n'est pas présentée
-dans les trois ans après l'expiration de l'année civile au cours de laquelle la
-prestation est échue; le délai de péremption prévu par l'article 32 de la loi
-fédérale ne peut en aucun cas être prorogé, cela même lorsqu'une prolongation du délai pour la remise de la déclaration d'impôts dépasse ce délai
-péremptoire.
-4
 
 2
 
 642.200
+Le droit au remboursement s'éteint si la demande n'est pas présentée dans
+les trois ans après l'expiration de l'année civile au cours de laquelle la prestation est échue; le délai de péremption prévu par l'article 32 de la loi fédérale ne peut en aucun cas être prorogé, cela même lorsqu'une prolongation
+du délai pour la remise de la déclaration d'impôts dépasse ce délai péremptoire.
+4
+
 Art. 4
 
 Demande extraordinaire
 
 La demande peut être présentée exceptionnellement avant l'expiration de
-l'année civile au cours de laquelle la prestation imposable est échue,
-lorsque de justes motifs ou des conséquences particulièrement rigoureuses
-le justifient (art. 29 al. 3 LIA).
+l'année civile au cours de laquelle la prestation imposable est échue, lorsque
+de justes motifs ou des conséquences particulièrement rigoureuses le justifient (art. 29 al. 3 LIA).
 1
 
 La demande doit être déposée auprès de l'Office cantonal de l'impôt anticipé avec indication des motifs.
@@ -135,19 +133,16 @@ Art. 5
 Imputation
 
 Le remboursement aux personnes physiques est effectué sous la forme
-d’imputation sur l’impôt cantonal dû sur le revenu et la fortune ou sur la dépense. Pour les gains de loterie, l’imputation est effectuée sur l’impôt cantonal et l’impôt communal sur ces gains. *
+d’imputation sur l’impôt cantonal dû sur le revenu et la fortune ou sur la dé pense. Pour les gains de loterie, l’imputation est effectuée sur l’impôt cantonal et l’impôt communal sur ces gains. *
 1
 
-Pour les acomptes, les règles concernant la prise en compte de l'impôt
-anticipé sont celles fixées par l'article 9 de l'ordonnance sur la perception
-par acomptes des impôts cantonaux et communaux et du remboursement
-de l'impôt anticipé.
+Pour les acomptes, les règles concernant la prise en compte de l'impôt anticipé sont celles fixées par l'article 9 de l'ordonnance sur la perception par
+acomptes des impôts cantonaux et communaux et du remboursement de
+l'impôt anticipé.
 2
 
 La mise en compte définitive de l'impôt anticipé s'opère dans le décompte
-final des impôts cantonaux sur le revenu et la fortune, notifiés au contribuable. Le surplus peut être imputé sur des éventuels arriérés d'impôts
-cantonaux et des actes de défaut de biens relatifs à d'anciennes créances
-fiscales ou est remboursé en espèces aux intéressés.
+final des impôts cantonaux sur le revenu et la fortune, notifiés au contribuable. Le surplus peut être imputé sur des éventuels arriérés d'impôts cantonaux et des actes de défaut de biens relatifs à d'anciennes créances fiscales ou est remboursé en espèces aux intéressés.
 3
 
 Art. 6
@@ -155,35 +150,38 @@ Art. 6
 Gains de loterie
 
 L’impôt anticipé sur les gains de loterie peut, après déduction de l’impôt
-cantonal et de l’impôt communal dus, être imputé sur des éventuels arriérés d’impôts cantonaux et des actes de défaut de biens relatifs à d’anciennes créances fiscales ou est remboursé aux intéressés. *
+cantonal et de l’impôt communal dus, être imputé sur des éventuels arriérés
+d’impôts cantonaux et des actes de défaut de biens relatifs à d’anciennes
+créances fiscales ou est remboursé aux intéressés. *
 1
 
-Des gains bruts, les mises seront déduites jusqu'à concurrence de 5 pour
-cent. *
+3
+
+642.200
+Sont déduits des gains unitaires provenant des jeux d'argent non exonérés
+de l'impôt selon l'article 24 lettre i bis de la loi sur l'impôt fédéral direct (LIFD),
+5 pour cent à titre de mise, mais au plus 5'000 francs. Sont déduits des
+gains unitaires provenant de la participation en ligne à des jeux de casinos
+visés à l'article 24 lettre i bis LIFD les mises prélevées du compte en ligne du
+joueur au cours de l'année fiscale, mais au plus 25'000 francs. *
 2
 
-L'impôt anticipé est imputé au plus tôt après l'expiration de l'année civile
-au cours de laquelle la prestation imposable est échue (art. 29 al. 2 LIA). *
+L'impôt anticipé est imputé au plus tôt après l'expiration de l'année civile au
+cours de laquelle la prestation imposable est échue (art. 29 al. 2 LIA). *
 3
 
 La demande en remboursement de l'impôt anticipé doit être présentée sur
 formule officielle, simultanément avec la déclaration d'impôt ordinaire. L'article 3 est applicable par analogie. *
 4
 
-3
-
-642.200
 Art. 7
 
-Remboursement de la retenue supplémentaire US
+Remboursement de la retenue supplémentaire d'impôt USA *
 
-Le remboursement de la retenue supplémentaire d'impôt sur les dividendes et les intérêts américains est confié à l'Office cantonal de l'impôt
-anticipé.
+Le remboursement de la retenue supplémentaire d'impôt USA sur les dividendes et les intérêts américains est confié à l'Office cantonal de l'impôt anticipé. *
 1
 
-La demande de remboursement doit être établie sur un formulaire spécial
-(feuille complémentaire US) délivré par l'Office cantonal de l'impôt anticipé
-et est déposée avec la déclaration d'impôt.
+La demande de remboursement doit être établie sur un formulaire spécial. *
 2
 
 Elle peut être présentée au plus tôt après l'expiration de l'année civile au
@@ -198,48 +196,55 @@ remboursé en espèces aux intéressés.
 
 Art. 8
 
-Imputation forfaitaire d'impôt
+Imputation d'impôts étrangers prélevés à la source *
 
-L'imputation forfaitaire d'impôt est confiée à l'Office cantonal de l'impôt anticipé.
+L'imputation d'impôts étrangers prélevés à la source est confiée à l'Office
+cantonal de l'impôt anticipé. *
 1
 
-La demande d'imputation forfaitaire d'impôt doit être établie sur un formulaire spécial délivré par l'Office cantonal de l'impôt anticipé et est déposée
-au Service cantonal des contributions avec la déclaration d'impôts, munie
-des pièces justificatives.
+La demande d'imputation d'impôts prélevés à la source doit être établie sur
+un formulaire spécial et être déposée au Service cantonal des contributions
+avec la déclaration d'impôts, munie des pièces justificatives. *
 2
 
 Elle peut être présentée au plus tôt après l'expiration de l'année civile au
 cours de laquelle les revenus sont échus.
 3
 
+4
+
+642.200
 Art. 9
 
 Mode d'imputation et répartition
 
-Pour les personnes physiques, le montant de l'imputation forfaitaire est
-imputé sur l'impôt cantonal dû sur le revenu et la fortune. Le surplus peut
-être imputé sur des éventuels arriérés d'impôts cantonaux et des actes de
-défaut de biens relatifs à d'anciennes créances fiscales ou est versé en espèces aux intéressés.
+Sous réserve des cas prévus dans l'ordonnance fédérale relative à l’imputation d’impôts étrangers prélevés à la source, le montant des impôts étrangers prélevés à la source et imputables est réparti entre la Confédération,
+d'une part, et le canton et les communes, d'autre part: *
 1
 
+a) * en fonction des taux définis à l'article 9 alinéa 1 de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source pour
+les personnes physiques, et
+b) * proportionnellement au montant de l'impôt sur le bénéfice visé à l'article 10 alinéa 1 de l'ordonnance fédérale relative à l’imputation d’impôts étrangers prélevés à la source pour les personnes morales.
+Le montant de l'imputation d'impôts étrangers prélevés à la source qui n'est
+pas à la charge de la Confédération est réparti, entre le canton et les communes, à la fin de la période fiscale de l'année de l'échéance des revenus: *
 2
 
-Pour les personnes morales, le remboursement a lieu en espèces.
-
-La part de l'imputation forfaitaire qui n'est pas à la charge de la Confédé ration est répartie entre le canton et la commune de domicile ou du siège
-du requérant à raison de 50 pour cent.
+a) * proportionnellement au taux de l'impôt sur le revenu perçu par le canton et les communes pour les personnes physiques, et
+b) * proportionnellement au montant de l'impôt sur le bénéfice perçu par le
+canton et les communes pour les personnes morales.
+Pour les personnes physiques, le montant de l'imputation d’impôts étrangers prélevés à la source est imputé sur l'impôt cantonal dû sur le revenu et
+la fortune. Le surplus peut être imputé sur des éventuels arriérés d'impôts
+cantonaux et des actes de défaut de biens relatifs à d'anciennes créances
+fiscales ou est versé en espèces aux intéressés. *
 3
 
 4
 
-642.200
-Si le montant à la charge de la commune dépasse 1'000 francs, l'Office
-cantonal de l'impôt anticipé peut le répartir entre toutes les communes intéressées.
-4
+Pour les personnes morales, le remboursement a lieu en espèces. *
 
-Les fractions inférieures à 100 francs restent à la charge de la commune
-de domicile ou du siège.
 5
+
+…*
 
 Art. 10
 
@@ -249,14 +254,17 @@ La décision de remboursement peut faire l'objet d'une réclamation écrite
 auprès de l'Office cantonal de l'impôt anticipé (art. 53 et 55 LIA).
 1
 
-La décision sur réclamation est sujette à recours auprès de la Commission cantonale de recours en matière d'impôts (art. 54 LIA).
+La décision sur réclamation est sujette à recours auprès de la Cour de droit
+fiscal du Tribunal cantonal (art. 54 LIA).
 2
 
-La procédure est régie par la législation fédérale ou, lorsque la décision
-de remboursement a été liée à une décision de taxation (art. 55 LIA), par
-application analogique des dispositions de la loi fiscale.
+La procédure est régie par la législation fédérale ou, lorsque la décision de
+remboursement a été liée à une décision de taxation (art. 55 LIA), par application analogique des dispositions de la loi fiscale.
 3
 
+5
+
+642.200
 Art. 11
 
 Révision
@@ -277,124 +285,282 @@ sont abrogées.
 La présente ordonnance est publiée au Bulletin officiel pour entrer en vigueur le 1er janvier 2003.
 2
 
-5
+6
 
 642.200
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 
-Elément
+Entrée en vigueur Elément
+
+26.11.2003 01.01.2003
+13.02.2008
+13.02.2008
+13.02.2008
+13.02.2008
+16.05.2012
+16.05.2012
+26.10.2022
+
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+20.07.2012
+20.07.2012
+01.01.2022
+
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
+26.10.2022 01.01.2022
 
 Modification
 
-Source publication
-
-26.11.2003
-
-Entrée en
-vigueur
-01.01.2003
-
+Source
+publication
 Acte législatif
-
-13.02.2008
-13.02.2008
-13.02.2008
-13.02.2008
-16.05.2012
-16.05.2012
-
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-20.07.2012
-20.07.2012
-
+première version BO/AGS 2004 f
+181 | d 189
 Art. 6 al. 1
+modifié
+BO/Abl. 24/2008
 Art. 6 al. 2
+modifié
+BO/Abl. 24/2008
 Art. 6 al. 3
+introduit
+BO/Abl. 24/2008
 Art. 6 al. 4
+introduit
+BO/Abl. 24/2008
 Art. 5 al. 1
+modifié
+BO/Abl. 29/2012
 Art. 6 al. 1
-
-première
-version
 modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-
-BO/AGS 2004 f 181 | d
-189
-BO/Abl. 24/2008
-BO/Abl. 24/2008
-BO/Abl. 24/2008
-BO/Abl. 24/2008
 BO/Abl. 29/2012
-BO/Abl. 29/2012
+Titre de l'acte législatif modifié
+RO/AGS 2022079
+Préambule
+modifié
+RO/AGS 2022079
+Art. 6 al. 2
+modifié
+RO/AGS 2022079
+Art. 7
+titre modifié
+RO/AGS 2022079
+Art. 7 al. 1
+modifié
+RO/AGS 2022079
+Art. 7 al. 2
+modifié
+RO/AGS 2022079
+Art. 8
+titre modifié
+RO/AGS 2022079
+Art. 8 al. 1
+modifié
+RO/AGS 2022079
+Art. 8 al. 2
+modifié
+RO/AGS 2022079
+Art. 9 al. 1
+modifié
+RO/AGS 2022079
+Art. 9 al. 1, a)
+introduit
+RO/AGS 2022079
+Art. 9 al. 1, b)
+introduit
+RO/AGS 2022079
+Art. 9 al. 2
+modifié
+RO/AGS 2022079
+Art. 9 al. 2, a)
+introduit
+RO/AGS 2022079
+Art. 9 al. 2, b)
+introduit
+RO/AGS 2022079
+Art. 9 al. 3
+modifié
+RO/AGS 2022079
+Art. 9 al. 4
+modifié
+RO/AGS 2022079
+Art. 9 al. 5
+abrogé
+RO/AGS 2022079
 
-6
+7
 
 642.200
 
 Tableau des modifications par disposition
 Elément
 
-Décision
+Adoption
+
+Entrée en vigueur Modification
 
 Acte législatif
 
-26.11.2003
+26.11.2003 01.01.2003
 
-Entrée en
-vigueur
-01.01.2003
+Titre de l'acte législatif 26.10.2022 01.01.2022
+Préambule
+
+26.10.2022 01.01.2022
 
 Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
+Art. 6 al. 2
+
+16.05.2012
+13.02.2008
+16.05.2012
+13.02.2008
+26.10.2022
+
 Art. 6 al. 3
 Art. 6 al. 4
+Art. 7
 
-16.05.2012
-13.02.2008
-16.05.2012
-13.02.2008
-13.02.2008
-13.02.2008
+13.02.2008 01.01.2007
+13.02.2008 01.01.2007
+26.10.2022 01.01.2022
+
+Art. 7 al. 1
+
+26.10.2022 01.01.2022
+
+Art. 7 al. 2
+
+26.10.2022 01.01.2022
+
+Art. 8
+
+26.10.2022 01.01.2022
+
+Art. 8 al. 1
+
+26.10.2022 01.01.2022
+
+Art. 8 al. 2
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 1
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 1, a)
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 1, b)
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 2
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 2, a)
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 2, b)
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 3
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 4
+
+26.10.2022 01.01.2022
+
+Art. 9 al. 5
+
+26.10.2022 01.01.2022
+
+8
 
 20.07.2012
 01.01.2007
 20.07.2012
 01.01.2007
-01.01.2007
-01.01.2007
+01.01.2022
 
-Modification
-
-Source publication
-
-première
-version
+Source
+publication
+première version BO/AGS 2004 f
+181 | d 189
 modifié
+RO/AGS 2022079
 modifié
+RO/AGS 2022079
 modifié
-modifié
-introduit
-introduit
-
-BO/AGS 2004 f 181 | d
-189
 BO/Abl. 29/2012
+modifié
 BO/Abl. 24/2008
+modifié
 BO/Abl. 29/2012
+modifié
 BO/Abl. 24/2008
+modifié
+RO/AGS 2022079
+introduit
 BO/Abl. 24/2008
+introduit
 BO/Abl. 24/2008
-
-7
+titre modifié
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+titre modifié
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+introduit
+RO/AGS 2022079
+introduit
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+introduit
+RO/AGS 2022079
+introduit
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+modifié
+RO/AGS 2022079
+abrogé
+RO/AGS 2022079
