@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/208163/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "pdf"
 ---
@@ -17,8 +17,7 @@ Gesetz
 über die Organisation des Regierungsrats und der
 Verwaltung des Kantons Basel-Landschaft (Regierungsund Verwaltungsorganisationsgesetz Basel-Landschaft,
 RVOG BL)
-Vom 28. September 2017 (Stand 1. Januar 2018)
-
+Vom 28. September 2017 (Stand 1. Januar 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 81 Abs. 1 Bst. a der Verfassung des Kantons Basel-Landschaft
 vom 17. Mai 19841),
@@ -115,10 +114,10 @@ GS 2017.083
 
 140
 
-3
-
 Ist die Regierungspräsidentin oder der Regierungspräsident an der Amtsführung verhindert, übernimmt die Vizepräsidentin oder der Vizepräsident die
 Stellvertretung. Ist auch sie oder er verhindert, nimmt das amtsälteste verfügbare Regierungsmitglied die präsidialen Aufgaben wahr.
+3
+
 1.3 Geschäftsführung
 § 6
 Regierungssitzungen
@@ -168,8 +167,6 @@ GS 2017.083
 
 140
 
-3
-
 Ist das Zirkulationsverfahren aus zeitlichen Gründen nicht durchführbar und
 erträgt ein Geschäft keinen Aufschub, kann die Regierungspräsidentin oder der
 Regierungspräsident an Stelle der Gesamtbehörde einen Präsidialbeschluss
@@ -177,6 +174,8 @@ fassen.
 4
 Präsidialbeschlüsse sind dem Regierungsrat nachträglich ohne Verzug zur
 Genehmigung vorzulegen.
+3
+
 § 10
 Veröffentlichung der Beschlüsse
 1
@@ -200,19 +199,19 @@ so wird er vom Regierungsrat bestimmt.
 Stellung, Aufsicht, Leitung
 1
 Die Landeskanzlei ist die allgemeine Stabsstelle des Regierungsrats und des
-Landrats (§ 79 Abs. 3 Kantonsverfassung1)).
+Landrats (§ 79 Abs. 3 Kantonsverfassung3)).
 2
 Die Aufsicht über die Landeskanzlei übt ein durch die Geschäftsleitung des
 Landrats auf Antrag des Regierungsrats für die Dauer einer Legislaturperiode
 bezeichnetes Regierungsmitglied aus.
 3
-Die Landeskanzlei wird von der Landschreiberin oder vom Landschreiber geleitet (§ 79 Abs. 3 Kantonsverfassung2)).
+Die Landeskanzlei wird von der Landschreiberin oder vom Landschreiber geleitet (§ 79 Abs. 3 Kantonsverfassung4)).
 4
 Die Stellvertretung nimmt die 2. Landschreiberin oder der 2. Landschreiber
 wahr; sie oder er wird vom Regierungsrat angestellt.
 
-1) SGS 100
-2) SGS 100
+3) SGS 100
+4) SGS 100
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -294,8 +293,8 @@ verfolgt laufend wichtige Entwicklungen, prüft frühzeitig den Handlungsbedarf,
 § 19
 Führung von Informations- und Dokumentationssystemen
 1
-Zur Registrierung, Verwaltung, Indexierung und Überwachung ihres Geschäftsverkehrs und ihrer Geschäfte sowie zu deren Kommunikation darf jede
-Behörde der kantonalen Verwaltung nach Massgabe der kantonalen Gesetzgebung ein Informations- und Dokumentationssystem führen.
+Zur Registrierung, Verwaltung, Indexierung und Überwachung ihres Geschäftsverkehrs und ihrer Geschäfte sowie zu deren Kommunikation führt jede
+Behörde der kantonalen Verwaltung nach Massgabe der kantonalen Gesetzgebung ein Informations- und Dokumentationssystem. *
 2
 Dieses System darf besonders schützenswerte Daten und Persönlichkeitsprofile enthalten, soweit sich diese aus dem Geschäftsverkehr oder aus
 der Art des Geschäfts ergeben.
@@ -312,7 +311,7 @@ d.
 den Zugang zur Dokumentation zu erleichtern.
 4
 Zugang zu den Personendaten haben alle Stellen der kantonalen Verwaltung,
-soweit die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes1) erfüllt sind.
+soweit die Voraussetzungen von § 9 des Informations- und Datenschutzgesetzes5) erfüllt sind.
 3.2 Die Direktionen
 § 20
 Bezeichnung, Zuweisung der Aufgabenbereiche
@@ -326,7 +325,7 @@ b.
 effiziente Aufgabenerfüllung und ausgewogene Verteilung der Arbeitslast;
 c.
 sachliche und politische Ausgewogenheit unter den Direktionen.
-1) SGS 162
+5) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -336,8 +335,6 @@ GS 2017.083
 
 140
 
-3
-
 Der Regierungsrat entscheidet endgültig über Kompetenzkonflikte zwischen
 den Direktionen.
 4
@@ -346,6 +343,8 @@ Der Regierungsrat kann Befugnisse der Direktionen an ihre Dienststellen
 5
 Vorbehalten bleibt die gesetzliche Zuweisung von Verwaltungsaufgaben an
 kantonale Anstalten und Betriebe oder an Private.
+3
+
 § 21
 Organisatorische Gliederung, Zuständigkeiten
 1
@@ -414,8 +413,8 @@ GS 2017.083
 
 9
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -434,6 +433,26 @@ Erlass
 Erstfassung
 
 GS 2017.083
+
+10.09.2020
+
+01.01.2022
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2021.115
+
+10.09.2020
+
+01.01.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.115
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -446,7 +465,7 @@ GS 2017.083
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -464,15 +483,35 @@ Erstfassung
 
 GS 2017.083
 
+§ 19 Abs. 1
+
+10.09.2020
+
+01.01.2022
+
+geändert
+
+GS 2021.115
+
+Anhang 1
+
+10.09.2020
+
+01.01.2022
+
+Inhalt geändert
+
+GS 2021.115
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.083
 
+Vademecum SGS 140
+
 Erlasstitel
 
-Gesetz über die Organisation des Regierungsrats und der
-Verwaltung des Kantons Basel-Landschaft (Regierungsund Verwaltungsorganisationsgesetz Basel-Landschaft,
-RVOG BL)
+Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL)
 
 SGS-Nr.
 
@@ -482,131 +521,127 @@ GS-Nr.
 
 2017.083
 
-Erlassdatum 28.09.2017, LRV 2017-007
+Erlassdatum
+
+28.09.2017 (2017/007, Gesetz über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Totalrevision
+Verwaltungsorganisationsgesetz)
+
 In Kraft seit
 
-1. Januar 2018
+01.01.2018
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
+> Übersicht Gesetzessammlung des Kantons BL
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit
+10.09.2020 2021.115
 
-Bemerkungen
+In Kraft seit Bemerkungen
+01.01.2022 2020/178, Erlass E-GovG
 
-28.09.2017
+Mit diesem Gesetz aufgehoben wurde:
+Erlasstitel:
 
-2017.083
+Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
 
-01.01.2018
+GS-Nr.
 
-Totalrevision, LRV 2017-007
+28.436
 
-15.06.2017
+Erlassdatum
 
-2017.077
+06.06.1983 (1981/083, Neuordnung der Verwaltungsorganisation)
 
-01.01.2018
+Dauer
 
-LRV 2016-212
+01.01.1984–01.01.2018
 
-10.04.2014
+Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
+15.06.2017 2017.077 01.01.2018 1 2016/212, Gesetz über die Beteiligungen
+10.04.2014 2014.099
 
-2014.099
+01.07.2015 2012/018, Teilrevision
+schäftsordnung Landrat
 
-01.07.2015
+13.02.2014 2014.067
 
-LRV 2012/018
-
-13.02.2014
-
-2014.067
-
-01.01.2015
-
-LRV 2013-198
+01.01.2015 2013/198, Einführung Gewerbeparkkarte
 
 22.03.2012
 
-37.1080
+01.01.2014 2011/296, Entlastungspaket 12/15
 
-01.01.2014
+1
 
-wg. Entlastungspaket 12/15
+37.1082
+
+Landratsgesetz/Ge-
+
+Kein Inkraftreten möglich wegen IKT RVOG BL, siehe oben.
+1/2
+
+Vademecum SGS 140
 
 10.02.2011
 
-37.1165
+37.1180
 
-01.01.2013
-
-wg. G Informations- und Datenschutz
+01.01.2013 2010/199, Informations- und Datenschutzgesetz
 
 12.03.2009
 
 37.85
 
-01.01.2011
-
-mit EG StPO
+01.01.2011 2008/148, EG StPO
 
 25.09.2008
 
 36.874
 
-01.01.2009
+01.01.2009 2008/058, Hierarchieebene Bereiche
 
 22.02.2001
 
 34.183
 
-01.04.2002
-
-LRV 2000/090
+01.04.2002 2000/090, Weiterführung Gerichtsreform
 
 26.06.1997
 
 32.929
 
-01.01.1998
-
-LRV 1997/090
+01.01.1998 1997/090, Gesetz über die Aufhebung der
+Volkswahl der Bezirksschreiberinnen und Bezirksschreiber
 
 12.06.1995
 
 32.285
 
-01.01.1996
-
-Trakt. 3; wg. Konkordat Strafsachen
+01.01.1996 1995/090, Beitritt Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in
+Strafsachen
 
 21.11.1994
 
 32.75
 
-01.07.1995
-
-Trakt. 2; wg. Landratsgesetz
+01.07.1995 1991/294, Erlass Landratsgesetz mit Dekret
 
 19.10.1989
 
 31.485
 
-01.01.1994
-
-LRV 1989/139
+01.01.1994 1989/139, Aufnahme Bezirk Laufen
 
 06.06.1983
 
 28.436
 
-01.01.1984
+01.01.1984 1981/083, Gesetz über die Organisation des
+Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
 
-LRV 1981/083 (Gesetz über die Organisation des Regierungsrates und
-der kantonalen Verwaltung (Verwaltungsorganisationsgesetz))
+2/2
