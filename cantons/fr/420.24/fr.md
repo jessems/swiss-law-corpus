@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189226/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 420.24
 Règlement relatif au personnel enseignant dépendant de la
 Direction de l'économie et de l'emploi (RPEns DEE)
-du 11.10.2011 (version entrée en vigueur le 01.07.2020)
+du 11.10.2011 (version entrée en vigueur le 01.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle
@@ -218,13 +218,13 @@ La durée de la période probatoire est de:
 a) un mois pour un engagement inférieur à quatre mois;
 b) deux mois pour un engagement inférieur à six mois;
 c) quatre mois pour un engagement inférieur à douze mois;
-d) six mois pour un engagement d'un an;
-e) un an pour un engagement de plus d'un an ou de durée indéterminée.
+d) …
+e) six mois pour un engagement d'un an ou plus ainsi que pour un engagement de durée indéterminée.
 2
 Durant la période probatoire, les rapports de service peuvent être résiliés librement de part et d'autre, par lettre recommandée.
 3
-Durant les trois premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin
-d'une semaine. Dès le quatrième mois, le délai de résiliation est d'un mois
+Durant les deux premiers mois de la période probatoire, les rapports de service peuvent être résiliés de part et d'autre une semaine d'avance pour la fin
+d'une semaine. Dès le troisième mois, le délai de résiliation est d'un mois
 d'avance pour la fin d'un mois.
 4
 L'autorité d'engagement peut renoncer, dès l'engagement, à tout ou partie de
@@ -234,20 +234,21 @@ Art. 15
 Garantie de poste
 1
 Le contrat d'engagement de durée indéterminée mentionne si le poste est garanti ou non.
-2
-En cas de garantie partielle, celle-ci est exprimée en nombre d'unités d'enseignement garanties.
+
 5
 
 Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 420.24
 
+En cas de garantie partielle, celle-ci est exprimée en nombre d'unités d'enseignement garanties.
+2bis
 Lorsque la décharge pour raison d'âge est due, la garantie est adaptée en
 fonction du nouveau dénominateur.
 3
 En cas de diminution temporaire du taux d'activité demandée par l'enseignant ou l'enseignante pour une durée ne dépassant pas deux ans, un congé
 partiel non payé peut être octroyé, et la garantie du poste est conservée.
-2bis
+2
 
 3
 
@@ -285,19 +286,19 @@ b) le suivi pédagogique et éducatif des personnes en formation, qui comprend n
 1.
 l'accueil, le soutien, l'encadrement, l'accompagnement, le conseil
 et la surveillance des personnes en formation,
-2.
-les partenariats avec l'encadrement familial des personnes en formation, les services auxiliaires et les formateurs et formatrices;
 
 6
 
 Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
+420.24
+
+2.
 c)
 
 d)
 
-420.24
-
+les partenariats avec l'encadrement familial des personnes en formation, les services auxiliaires et les formateurs et formatrices;
 le fonctionnement de l'Ecole, qui comprend:
 1.
 la gestion administrative des personnes en formation,
@@ -339,15 +340,16 @@ Cahier des charges
 1
 Un cahier des charges se référant aux missions et activités du personnel enseignant dans les quatre champs d'activité prévus à l'article 17 du présent règlement est établi selon les directives relatives aux cahiers des charges du
 personnel de l'Etat.
-2
-Pour des mandats et projets spécifiques, un descriptif des tâches est établi.
-Les fiches de charges ou horaires spécifient les enseignements et les décharges accordées.
 
 7
 
 Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 420.24
+
+Pour des mandats et projets spécifiques, un descriptif des tâches est établi.
+Les fiches de charges ou horaires spécifient les enseignements et les décharges accordées.
+2
 
 Art. 20
 Unités d'enseignement hebdomadaire du corps enseignant
@@ -386,6 +388,13 @@ des tâches, tel que le prévoit l'article 19 du présent règlement, confié à
 5
 Sur la proposition des Ecoles, le Service valide les descriptifs des tâches et
 les décharges correspondantes.
+
+8
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
 Art. 23
 Temps de présence sur le lieu de travail
 1
@@ -394,12 +403,7 @@ La direction de l'Ecole est compétente pour définir la présence des enseignan
 1bis
 En plus de l'horaire des personnes en formation, les enseignants et enseignantes sont présents sur leur lieu de travail quelques minutes avant et après
 les cours.
-8
-
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
-420.24
-
+2
 Afin de permettre la bonne exécution des tâches décrites à l'article 17 let. c
 du présent règlement, les enseignants et enseignantes sont présents sur leur
 lieu de travail selon une planification propre à chaque Ecole.
@@ -407,8 +411,6 @@ lieu de travail selon une planification propre à chaque Ecole.
 Les enseignants et enseignantes engagés à temps partiel ainsi que les remplaçants et remplaçantes participent à ces tâches au prorata de leur taux d'activité.
 4
 Le reste du temps de travail est librement géré par l'enseignant ou l'enseignante.
-2
-
 4 Evaluation des prestations (art. 22 al. 2 et 3 et art. 72 LPers)
 Art. 24
 Procédure
@@ -436,7 +438,6 @@ l'Ecole).
 2
 L'évaluation est réalisée conformément aux articles 22 al. 2 et 3 et 72 LPers
 et à la procédure du Service.
-
 9
 
 Personnel enseignant de la Direction de l'économie et de l'emploi – R
@@ -873,6 +874,9 @@ Elément touché
 29.06.2020
 29.06.2020
 29.06.2020
+30.11.2021
+30.11.2021
+30.11.2021
 
 Acte
 Art. 2
@@ -913,6 +917,9 @@ Art. 16 al. 2
 Art. 16 al. 3
 Art. 28 al. 4
 Art. 54a
+Art. 14 al. 1, d)
+Art. 14 al. 1, e)
+Art. 14 al. 3
 
 Type de
 modification
@@ -955,121 +962,108 @@ abrogé
 abrogé
 modifié
 introduit
-
-Entrée en
-vigueur
-01.09.2011
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.08.2016
-01.05.2016
-01.08.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.08.2016
-01.05.2016
-01.08.2016
-01.05.2018
-01.05.2018
-01.05.2018
-01.05.2018
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-01.07.2020
-
-Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.09.2011
-01.05.2016
-
-Source (ROF depuis 2002)
-
-2011_098
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2016_077
-2018_024
-2018_024
-2018_024
-2018_024
-2020_083
-2020_083
-2020_083
-2020_083
-2020_083
-2020_083
-2020_083
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 2
-
-Type de
-modification
-acte de base
+abrogé
 modifié
-
-Adoption
-11.10.2011
-24.05.2016
+modifié
 
 18
 
+Entrée en
+vigueur
+01.09.2011
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.08.2016
+01.05.2016
+01.08.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.08.2016
+01.05.2016
+01.08.2016
+01.05.2018
+01.05.2018
+01.05.2018
+01.05.2018
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
+
+Source (ROF depuis 2002)
 2011_098
 2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2016_077
+2018_024
+2018_024
+2018_024
+2018_024
+2020_083
+2020_083
+2020_083
+2020_083
+2020_083
+2020_083
+2020_083
+2021_159
+2021_159
+2021_159
 
 420.24
 
 Personnel enseignant de la Direction de l'économie et de l'emploi – R
+Tableau des modifications – Par article
 Elément touché
+Acte
+Art. 2
 Art. 3
 Art. 3 al. 1
 Art. 5
@@ -1080,6 +1074,9 @@ Art. 8
 Art. 9
 Art. 11
 Art. 14
+Art. 14 al. 1, d)
+Art. 14 al. 1, e)
+Art. 14 al. 3
 Art. 15
 Art. 16
 Art. 16 al. 2
@@ -1110,6 +1107,8 @@ Art. 54a
 
 Type de
 modification
+acte de base
+modifié
 modifié
 modifié
 modifié
@@ -1118,6 +1117,9 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1149,6 +1151,8 @@ modifié
 introduit
 
 Adoption
+11.10.2011
+24.05.2016
 24.05.2016
 29.06.2020
 24.05.2016
@@ -1159,6 +1163,9 @@ Adoption
 24.05.2016
 24.05.2016
 24.05.2016
+30.11.2021
+30.11.2021
+30.11.2021
 24.05.2016
 24.05.2016
 29.06.2020
@@ -1191,6 +1198,8 @@ Adoption
 
 Entrée en
 vigueur
+01.09.2011
+01.05.2016
 01.05.2016
 01.07.2020
 01.05.2016
@@ -1201,6 +1210,9 @@ vigueur
 01.05.2016
 01.05.2016
 01.05.2016
+01.01.2022
+01.01.2022
+01.01.2022
 01.05.2016
 01.05.2016
 01.07.2020
@@ -1230,6 +1242,8 @@ vigueur
 01.07.2020
 
 Source (ROF depuis 2002)
+2011_098
+2016_077
 2016_077
 2020_083
 2016_077
@@ -1240,6 +1254,9 @@ Source (ROF depuis 2002)
 2016_077
 2016_077
 2016_077
+2021_159
+2021_159
+2021_159
 2016_077
 2016_077
 2020_083

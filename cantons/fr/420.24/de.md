@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.24"
 title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189226/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/211658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 420.24
 Reglement für das Lehrpersonal, das der
 Volkswirtschaftsdirektion untersteht (LPR VWD)
-vom 11.10.2011 (Fassung in Kraft getreten am 01.07.2020)
+vom 11.10.2011 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (BBG) und seine Verordnung vom 19. November 2003 (BBV);
@@ -205,15 +205,13 @@ Die Dauer der Probezeit beträgt:
 a) einen Monat bei einer Anstellung für weniger als vier Monate;
 b) zwei Monate bei einer Anstellung für weniger als sechs Monate;
 c) vier Monate bei einer Anstellung für weniger als zwölf Monate;
-d) sechs Monate bei einer Anstellung für ein Jahr;
-e) ein Jahr bei einer Anstellung für mehr als ein Jahr oder für eine unbestimmte Dauer.
+d) …
+e) sechs Monate bei einer Anstellung für ein Jahr oder mehr und bei unbefristeter Anstellung.
 2
 Während der Probezeit kann das Dienstverhältnis jederzeit von beiden Parteien mit eingeschriebenem Brief gekündigt werden.
 3
-In den ersten drei Monaten kann das Dienstverhältnis von beiden Seiten mit
-einer Kündigungsfrist von einer Woche auf das Ende einer Woche gekündigt
-werden. Ab dem vierten Monat kann das Dienstverhältnis einen Monat im
-Voraus auf Ende Monat aufgelöst werden.
+In den ersten zwei Monaten kann das Dienstverhältnis von beiden Seiten
+mit einer Kündigungsfrist von einer Woche auf das Ende einer Woche gekündigt werden. Ab dem dritten Monat kann das Dienstverhältnis einen Monat im Voraus auf Ende Monat aufgelöst werden.
 4
 Die Anstellungsbehörde kann bei der Anstellung teilweise oder ganz auf die
 Probezeit verzichten, falls die Lehrperson die entsprechende Funktion schon
@@ -832,6 +830,9 @@ Beschluss
 29.06.2020
 29.06.2020
 29.06.2020
+30.11.2021
+30.11.2021
+30.11.2021
 
 Berührtes Element
 Erlass
@@ -873,6 +874,9 @@ Art. 16 Abs. 2
 Art. 16 Abs. 3
 Art. 28 Abs. 4
 Art. 54a
+Art. 14 Abs. 1, d)
+Art. 14 Abs. 1, e)
+Art. 14 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -914,6 +918,9 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+aufgehoben
+geändert
+geändert
 
 Inkrafttreten
 01.09.2011
@@ -955,6 +962,9 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2022
+01.01.2022
+01.01.2022
 
 Quelle (ASF seit 2002)
 2011_098
@@ -996,44 +1006,33 @@ Quelle (ASF seit 2002)
 2020_083
 2020_083
 2020_083
-
-Inkrafttreten
-01.09.2011
-01.05.2016
-01.05.2016
-01.07.2020
-
-Quelle (ASF seit 2002)
-2011_098
-2016_077
-2016_077
-2020_083
+2021_159
+2021_159
+2021_159
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 2
-Art. 3
-Art. 3 Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
 
 Beschluss
 11.10.2011
-24.05.2016
-24.05.2016
-29.06.2020
 
 18
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.09.2011
+2011_098
 
 420.24
 
 Lehrpersonal der Volkswirtschaftsdirektion – R
 Berührtes Element
+Art. 2
+Art. 3
+Art. 3 Abs. 1
 Art. 5
 Art. 5
 Art. 5a
@@ -1042,6 +1041,9 @@ Art. 8
 Art. 9
 Art. 11
 Art. 14
+Art. 14 Abs. 1, d)
+Art. 14 Abs. 1, e)
+Art. 14 Abs. 3
 Art. 15
 Art. 16
 Art. 16 Abs. 2
@@ -1072,11 +1074,17 @@ Art. 54a
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1109,6 +1117,9 @@ eingefügt
 
 Beschluss
 24.05.2016
+24.05.2016
+29.06.2020
+24.05.2016
 29.06.2020
 29.06.2020
 24.05.2016
@@ -1116,6 +1127,9 @@ Beschluss
 24.05.2016
 24.05.2016
 24.05.2016
+30.11.2021
+30.11.2021
+30.11.2021
 24.05.2016
 24.05.2016
 29.06.2020
@@ -1148,6 +1162,9 @@ Beschluss
 
 Inkrafttreten
 01.05.2016
+01.05.2016
+01.07.2020
+01.05.2016
 01.07.2020
 01.07.2020
 01.05.2016
@@ -1155,6 +1172,9 @@ Inkrafttreten
 01.05.2016
 01.05.2016
 01.05.2016
+01.01.2022
+01.01.2022
+01.01.2022
 01.05.2016
 01.05.2016
 01.07.2020
@@ -1185,6 +1205,9 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2016_077
+2016_077
+2020_083
+2016_077
 2020_083
 2020_083
 2016_077
@@ -1192,6 +1215,9 @@ Quelle (ASF seit 2002)
 2016_077
 2016_077
 2016_077
+2021_159
+2021_159
+2021_159
 2016_077
 2016_077
 2020_083
