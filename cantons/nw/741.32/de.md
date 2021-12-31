@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "741.32"
-title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2021"
+title: "Verordnung zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für das Jahr 2022"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210919/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13504"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 741.32
 Verordnung
 zur Begrenzung der anrechenbaren Pflegeheimkosten
-im Bereich der Ergänzungsleistungen für das Jahr 2021
-vom 1. Dezember 2020 (Stand 1. Januar 2021)
+im Bereich der Ergänzungsleistungen für das Jahr 2022
+vom 30. November 2021 (Stand 1. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Anwendung von Art. 4
@@ -31,8 +31,8 @@ lit. a des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassene
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 3. Dezember 2019 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für
-das Jahr 20203) wird aufgehoben.
+Die Verordnung vom 1. Dezember 2020 zur Begrenzung der anrechenbaren Pflegeheimkosten im Bereich der Ergänzungsleistungen für
+das Jahr 20213) wird aufgehoben.
 1
 
 § 3
@@ -40,13 +40,15 @@ das Jahr 20203) wird aufgehoben.
 Inkrafttreten
 
 Diese Verordnung tritt unter dem Vorbehalt der Genehmigung durch
-den Bund am 1. Januar 2021 in Kraft.
+den Bund4) am 1. Januar 2022 in Kraft.
 1
 
 NG 741.3
 SR 831.30
 3)
-A 2019, 2123
+A 2020, 2402
+4)
+vom Bund genehmigt am 31. Januar 2022
 1)
 2)
 
@@ -67,15 +69,15 @@ Element
 
 Fundstelle
 
-01.12.2020
+30.11.2021
 
-01.01.2021
+01.01.2022
 
 Erlass
 
 Erstfassung
 
-A 2020, 2402
+2022-006
 
 2
 
@@ -94,12 +96,12 @@ Fundstelle
 
 Erlass
 
-01.12.2020
+30.11.2021
 
-01.01.2021
+01.01.2022
 
 Erstfassung
 
-A 2020, 2402
+2022-006
 
 3
