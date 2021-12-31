@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/211155/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/223511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 31.12.2021 (Actuelle)
-Document généré le : 17.12.2021
+Entrée en vigueur dès le 01.01.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 13.12.2022
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -40,15 +40,12 @@ L'article 2 est réservé.
 
 Art. 2
 
-3, 5, 7, 8, 11, 12, 15, 16
+3, 5, 7, 8, 11, 12, 15, 16, 18
 
 1 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du
 
 Conseil d'Etat relatifs à la perception échelonnée des impôts des personnes physiques et des
 personnes morales (art. 223, al. 2 LI[A] ) est calculé au taux de :
--
-
-1,5 % l'an dès le 1er janvier 2001 ;
 
 Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
 Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
@@ -60,10 +57,15 @@ Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
 12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
 15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 16 Modifié par le règlement du 08.04.2020 entré en vigueur le 08.04.2020
+18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 3
 5
 
 1
+
+-
+
+1,5 % l'an dès le 1er janvier 2001 ;
 
 -
 
@@ -134,7 +136,11 @@ al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
 
 -
 
-3,5 % l'an dès le 1er janvier 2017.
+3,5 % l'an dès le 1er janvier 2017 ;
+
+-
+
+4 % l'an dès le 1er janvier 2022.
 
 2bis En dérogation à l'article 2, alinéa 2, du 1er mars 2020 au 31 décembre 2020, l'intérêt moratoire sur
 
@@ -363,7 +369,7 @@ rémunératoire versé sur les avances remboursées. Il est au minimum de 20 fra
 
 Art. 10
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18
 
 1 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8
 
@@ -410,7 +416,6 @@ l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l
 12 Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour
 
 l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
-
 Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
 Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
 3
@@ -434,6 +439,7 @@ Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
 14 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
 15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 17 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
+18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
 1
 2
 
@@ -466,6 +472,11 @@ sur la fortune des personnes physiques.
 19 Pour le calcul des tranches 2021, l'indexation se rapportant à la période fiscale 2021 est de 1% pour
 
 l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
+
+20 Pour le calcul des tranches 2022, il n'y a pas d'indexation pour l'impôt sur le revenu et pour l'impôt
+
+sur la fortune des personnes physiques.
+
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 11
