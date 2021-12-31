@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/190953/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté d'exécution
 de la loi du 10 novembre 1920 concernant les émoluments
 
 Etat au
-1er juillet 2020
+1er janvier 2022
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -411,7 +411,7 @@ Teneur selon R du 17 décembre 1997 (RSN 910.10), A du 13 décembre 2006 (FO 200
 15) RSN 913.10
 16) Teneur selon R du 17 décembre 1997 (RSN 910.10) et A du 13 décembre 2006 (FO 2006 N°
 96)
-17) Teneur selon A du 12 décembre 1994 (FO 1994 No 97), A du 13 décembre 2006 (FO 2006 N°
+17) Teneur selon A du 12 décembre 1994 (FO 1994 N o 97), A du 13 décembre 2006 (FO 2006 N°
 96) et A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1er juillet 2018
 
 4
@@ -497,9 +497,9 @@ de créances est inférieur à Fr. 5.000.- ...................................
 19)
 
 Introduit par A du 2 mai 2018 (FO 2018 N° 18) avec effet au 1er juillet 2018
-Teneur selon A du 20 décembre 2017 (FO 2017 N° 51) avec effet au 1er janvier 2018, A du 2
-mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication dans la FO, soit le 5 mai
-2018 et A du 1er juillet 2020 (FO 2020 N° 27) avec effet immédiat
+Teneur selon A du 2 mai 2018 (FO 2018 N° 18) avec effet au lendemain de sa publication
+dans la FO, soit le 5 mai 2018, A du 1er juillet 2020 (FO 2020 N° 27) avec effet immédiat et A
+du 1er décembre 2021 (RSN 831.30; FO 2021 N° 48) avec effet au 1er janvier 2022
 
 5
 
@@ -510,10 +510,12 @@ de créances est supérieur ou égal à Fr. 5.000.- ....................
 105.–
 
 j. Dans le cadre du traitement de la convention de désendettement,
-une avance de frais forfaitaire de Fr. 630.- sera demandée pour
-les créances dont le montant cumulé ne dépasse pas Fr.
-500.000.-; un complément de Fr. 100.- est prélevé pour toute
-tranche supplémentaire de créance de Fr. 100.000.-.
+une avance de frais forfaitaire de 630 francs sera demandée pour
+les créances dont le montant cumulé se situe entre 30'000 francs
+et 500'000 francs; un complément de 100 francs est prélevé pour
+toute tranche supplémentaire de créance de 100'000 francs.
+L’avance de frais est de 315 francs pour les créances dont le
+montant cumulé est inférieur à 30’000 francs.
 k. Pour la délivrance d’une attestation ......................................
 
 50.–
@@ -549,7 +551,6 @@ fixé dans chaque cas selon les instructions émises par le département
 compétent.
 Art. 3b à 3g24)
 Art. 425)
-Art. 4a26)
 
 20)
 
@@ -562,12 +563,12 @@ soit le 5 mai 2018
 23) Introduit par A du 30 décembre 1977 (RLN VI 824)
 24) Abrogés par A du 18 décembre 2013 (RSN 561.11; FO 2013 N° 51), avec effet au 1er janvier
 2014
-25) Abrogé par A du 13 décembre 1993 (FO 1993 No 98)
-26) Abrogé par A du 4 mars 1985 (RLN XI 15)
+25) Abrogé par A du 13 décembre 1993 (FO 1993 N o 98)
 
 6
 
 152.150.10
+Art. 4a26)
 Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
 notamment:
 1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
@@ -598,8 +599,10 @@ Le présent arrêté entre en vigueur:
 – dans les cas des articles 1 et 3, le 1er janvier 1984;
 – dans le cas de l'article 2, le 1er mai 1984.
 
+26)
 27)
 
+Abrogé par A du 4 mars 1985 (RLN XI 15)
 RLN X 158
 
 7
