@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.16"
 title: "Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.16/versions/6453/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.16/versions/6757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6477"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Kantonsanteil an der Abgeltung von stationären Leistungen
 
-vom 03.02.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 26.01.2021 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,18 +29,18 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2021 beträgt 55 %.
+<sup>1</sup> Der Kantonsanteil an der Abgeltung von stationären Leistungen für das Jahr 2022 beträgt 55 %.
 
-2020_013
+2021_011
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 03.02.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_013 |
+| 26.01.2021 | Erlass | Grunderlass | 01.01.2022 | 2021_011 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 03.02.2020 | 01.01.2021 | 2020_013 |
+| Erlass | Grunderlass | 26.01.2021 | 01.01.2022 | 2021_011 |
