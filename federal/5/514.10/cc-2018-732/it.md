@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordinanza del 21 novembre 2018 sull'equipaggiamento personale dei militari (OEPM)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20210101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’equipaggiamento personale dei militari
 
 (OEPM)
 
-del 21 novembre 2018 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 21 novembre 2018 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -362,7 +362,7 @@ Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, sen
 In caso di cessione in proprietà del fucile d’assalto o della pistola, la BLEs rileva i seguenti dati:
 
 - a. cognome e nome dell’avente diritto;
-- b. numero d’assicurato AVS;
+- b. numero AVS[^12];
 - c. indirizzo;
 - d. numero dell’arma; e
 - e. anno della cessione.
@@ -406,8 +406,8 @@ Le persone tenute a prestare servizio di protezione civile possono ottenere, nel
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^12] sull’equipaggiamento personale dei militari,
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^13] sull’equipaggiamento personale dei militari.
+- 1. l’ordinanza del 5 dicembre 2003[^13] sull’equipaggiamento personale dei militari,
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^14] sull’equipaggiamento personale dei militari.
 
 ###### Art. 38 Disposizione transitoria
 
@@ -428,5 +428,6 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^9]: RS 824.0
 [^10]: RS 514.54
 [^11]: RS 514.54
-[^12]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493, 2017 7405 all. 7 n. II 5]
-[^13]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
+[^12]: Nuova espr. giusta l’all. n. II 20 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^13]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493, 2017 7405 all. 7 n. II 5]
+[^14]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]

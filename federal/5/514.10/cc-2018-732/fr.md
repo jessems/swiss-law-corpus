@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordonnance du 21 novembre 2018 concernant l'équipement personnel des militaires (OEPM)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-732-20210101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-732-20220101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l’équipement personnel des militaires
 
 (OEPM)
 
-du 21 novembre 2018 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 novembre 2018 (Etat le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -153,7 +153,7 @@ L’inspection des armes est assurée par la troupe:
 
 <sup>4</sup> Les frais de voyage et de transport sont à la charge du militaire.
 
-###### Art. 13 Mie en consignation de l’arme personnelle
+###### Art. 13 Mise en consignation de l’arme personnelle
 
 <sup>1</sup> L’arme personnelle peut être mise en consignation gratuitement et sans indication de motifs auprès d’un magasin de rétablissement.
 
@@ -362,7 +362,7 @@ Les militaires qui quittent l’armée reçoivent le pistolet en toute propriét
 Lors de la cession en toute propriété du fusil d’assaut ou du pistolet, la BLA enregistre:
 
 - a. le nom et le prénom de l’ayant droit;
-- b. son numéro d’assuré AVS;
+- b. son numéro AVS[^12];
 - c. son adresse;
 - d. le numéro de l’arme, et
 - e. l’année de la cession.
@@ -406,8 +406,8 @@ Les personnes astreintes au service de protection civile peuvent recevoir de l�
 
 Sont abrogées:
 
-- 1. l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires[^12];
-- 2. l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^13].
+- 1. l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires[^13];
+- 2. l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^14].
 
 ###### Art. 38 Disposition transitoire
 
@@ -418,7 +418,7 @@ Les militaires qui, selon le droit militaire en vigueur depuis le 1<sup>er</sup>
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 510.10
-[^2]: RS 520.1
+[^2]: [RO 2003 4187, 4327; 2005 2881 ch. I al. 1 let. c; 2006 2197 annexe ch. 47; 2009 6617 annexe ch. 3; 2010 6015 annexe ch. 4; 2011 5891; 2012 335; 2014 3545 art. 23; 2015 187; 2016 4277 annexe ch. 7; 2018 5343 annexe ch. 7. RO 2020 4995 annexe ch. I]. Voir actuellement la LF du 20 déc. 2019 (RS 520.1).
 [^3]: RS 512.30
 [^4]: RS 512.38
 [^5]: RS 321.0
@@ -428,5 +428,6 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^9]: RS 824.0
 [^10]: RS 514.54
 [^11]: RS 514.54
-[^12]: [RO 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 ch. I 12, 2014 4493, 2017 7405 annexe 7 ch. II 5]
-[^13]: [RO 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
+[^12]: Nouvelle expression selon l’annexe ch. II 20 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^13]: [RO 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 ch. I 12; 2014 4493; 2017 7405 annexe 7 ch. II 5]
+[^14]: [RO 2004 69; 2005 1479; 2006 4795; 2007 6801 art. 36; 2008 69; 2009 6735; 2014 4495]
