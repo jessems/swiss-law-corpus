@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.15"
 title: "Reglement über die Sicherheit der Personendaten"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.15/versions/6061/show_as_json"
+version: "2022-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.15/versions/7109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5380"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Sicherheit der Personendaten
 
 (DSR)
 
-vom 29.06.1999 (Fassung in Kraft getreten am 01.07.2019)
+vom 29.06.1999 (Fassung in Kraft getreten am 01.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>2</sup> Bei allen Fragen im Zusammenhang mit der Umsetzung der Sicherheitspolitik für die Informationssysteme können auch die Gemeinden das Amt zur Beratung und Mithilfe beiziehen. Diese kann die daraus entstehenden Kosten in Rechnung stellen.
 
-<sup>3</sup> Das Amt, die Universität und die zur Fachhochschule Westschweiz gehörenden Hochschulen arbeiten in diesem Bereich mit der Kantonalen Behörde für Öffentlichkeit und Datenschutz zusammen.
+<sup>3</sup> Das Amt, die Universität und die zur Fachhochschule Westschweiz gehörenden Hochschulen arbeiten in diesem Bereich mit der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation zusammen.
 
 ###### Art. 16 Anwendungen und Datensammlungen – Konzept
 
@@ -187,7 +187,7 @@ beschliesst:
 
 <sup>1</sup> Die Bestimmungen dieses Abschnitts gelten auch für die Bearbeitung von Daten über ein Netz wie Internet oder Intranet.
 
-<sup>2</sup> Im Einvernehmen mit der Kantonalen Behörde für Öffentlichkeit und Datenschutz sorgen das Amt und der Informatikdienst der Universität dafür, dass den Benutzerinnen und Benutzern eines solchen Netzes eine allgemeine Information über die damit verbundenen Risiken abgegeben wird, insbesondere was die E-Mail betrifft; diese Information wird auch den Gemeinden zugestellt.
+<sup>2</sup> Im Einvernehmen mit der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation sorgen das Amt und der Informatikdienst der Universität dafür, dass den Benutzerinnen und Benutzern eines solchen Netzes eine allgemeine Information über die damit verbundenen Risiken abgegeben wird, insbesondere was die E-Mail betrifft; diese Information wird auch den Gemeinden zugestellt.
 
 ###### Art. 23 Periphere Geräte und Wartung
 
@@ -258,6 +258,8 @@ BL/AGS 1999 f 216 / d 219
 | 03.11.2015 | Art. 15 | geändert | 03.11.2015 | 2015_111 |
 | 04.06.2019 | Art. 13 | Titel geändert | 01.07.2019 | 2019_043 |
 | 04.06.2019 | Art. 13 Abs. 1 | geändert | 01.07.2019 | 2019_043 |
+| 31.01.2022 | Art. 15 Abs. 3 | geändert | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Art. 22 Abs. 2 | geändert | 01.01.2022 | 2022_010 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -272,7 +274,9 @@ BL/AGS 1999 f 216 / d 219
 | Art. 15 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 15 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 15 | geändert | 03.11.2015 | 03.11.2015 | 2015_111 |
+| Art. 15 Abs. 3 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 22 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 22 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 22 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 22 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 27 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
