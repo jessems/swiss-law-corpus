@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-08-31"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/3085/show_as_json"
+version: "2022-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/3086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 31.08.2021)
+Vom 04.01.2000 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -125,6 +125,8 @@ beschliesst:
 <sup>2</sup> Der Zeitsaldo ist in der Regel stundenweise innerhalb der Gleitzeit zu kompensieren.
 
 <sup>3</sup> … \*
+
+<sup>3<sup>bis</sup></sup> Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant ist, darf pro Woche zudem maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit kompensiert werden. In derselben Woche darf keine Überzeit kompensiert werden. \*
 
 ###### § 8 Arbeitstage
 
@@ -537,6 +539,7 @@ GS 33.1033
 | 20.04.2021 | 01.05.2021 | § 6 Abs. 5 | geändert | GS 2021.040 |
 | 20.04.2021 | 01.05.2021 | § 6 Abs. 5<sup>bis</sup> | eingefügt | GS 2021.040 |
 | 31.08.2021 | 31.08.2021 | § 7 Abs. 4<sup>bis</sup> | geändert | GS 2021.073 |
+| 31.08.2021 | 01.01.2022 | § 7c Abs. 3<sup>bis</sup> | eingefügt | GS 2021.073 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -573,6 +576,7 @@ GS 33.1033
 | § 7b | 25.10.2011 | 01.01.2012 | eingefügt | GS 37.664 |
 | § 7c | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 7c Abs. 3 | 08.12.2020 | 01.12.2020 | aufgehoben | GS 2020.108 |
+| § 7c Abs. 3<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021.073 |
 | § 8 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 8 Abs. 3 | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
 | § 9 Abs. 1 | 10.07.2001 | 01.01.2002 | geändert | GS 34.228 |
