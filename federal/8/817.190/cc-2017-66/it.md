@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Ordinanza del 16 dicembre 2016 concernente la macellazione e il controllo delle carni (OMCC)"
 short: "OMCC"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-66-20200701-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la macellazione e il controllo delle carni
 
 (OMCC)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -200,11 +200,13 @@ Al di fuori dei macelli autorizzati sono ammessi:[^23]
 
 ## Sezione 2a:[^26] Uccisione in azienda e uccisione al pascolo per la produzione di carne
 
-**Art. 9**a
+###### Art. 9a
 
 <sup>1</sup> Lʼuccisione in azienda per la produzione di carne è ammessa per il bestiame da macello, l’uccisione al pascolo per la produzione di carne è ammessa per gli animali della specie bovina a partire da quattro mesi di vita e per la selvaggina d’allevamento.
 
-<sup>2</sup> I detentori di animali che effettuano l’uccisione in azienda o al pascolo per la produzione di carne necessitano di un’autorizzazione dell’autorità cantonale competente. Questa autorizzazione è rilasciata alle seguenti condizioni:
+<sup>2</sup>
+
+I detentori di animali che effettuano l’uccisione in azienda o al pascolo per la produzione di carne necessitano di un’autorizzazione dell’autorità cantonale competente. Questa autorizzazione è rilasciata alle seguenti condizioni:
 
 - a.
   il detentore di animali garantisce che siano rispettati i requisiti della legislazione sulla protezione degli animali per lo stordimento e il dissanguamento degli animali; in particolare deve provvedere affinché:
@@ -404,17 +406,17 @@ Chi consegna animali destinati alla macellazione deve confermare per scritto al 
 La dichiarazione sanitaria per i volatili da cortile deve essere effettuata da 72 a 12 ore prima della macellazione e contenere le seguenti indicazioni aggiuntive:
 
 - a. le informazioni sulla catena alimentare secondo l’articolo 22 capoverso 1;
-- b. il nome e l’indirizzo del detentore di animali, incluso un numero di identificazione (numero RIS) dell’azienda, ai sensi dell’articolo 3 capoverso 2 lettera c dell’ordinanza del 30 giugno 1993[^37] sul Registro delle imprese e degli stabilimenti, oppure il numero BDTA assegnato dal gestore della banca dati (ordinanza BDTA del 26 ottobre 2011[^38]);
+- b.[^37] il nome e l’indirizzo del detentore di animali nonché il numero RIS dell’azienda detentrice di animali, ai sensi dell’articolo 3 capoverso 2 lettera c dell’ordinanza del 30 giugno 1993[^38] sul Registro delle imprese e degli stabilimenti, oppure il numero BDTA dell’azienda detentrice di animali ai sensi dell’articolo 15 capoverso 1 dell’ordinanza del 3 novembre 2021[^39] concernente Identitas AG e la banca dati sul traffico di animali (OIBDTA);
 - c. il nome e l’indirizzo del macello e la data di macellazione prevista;
 - d. il numero e l’età degli animali destinati alla macellazione;
 - e. la data di stabulazione e il numero degli animali stabulati;
 - f. la data di uscita dal pollaio e il numero degli animali trasferiti;
 - g. il tasso di mortalità degli animali durante l’ingrasso;
-- h. il risultato dell’analisi dei campioni prelevati dall’avicoltore per la ricerca di infezioni da *Salmonella* secondo l’articolo 257 capoverso 2 lettera c OFE[^39].
+- h. il risultato dell’analisi dei campioni prelevati dall’avicoltore per la ricerca di infezioni da *Salmonella* secondo l’articolo 257 capoverso 2 lettera c OFE[^40].
 
 <sup>4</sup> La comparsa di eventi particolari nel periodo compreso tra l’invio della dichiarazione sanitaria e l’arrivo degli animali al macello deve essere comunicata oralmente al veterinario ufficiale.
 
-<sup>5</sup> Se è prescritto un certificato d’accompagnamento secondo l’articolo 12 OFE, la dichiarazione sanitaria effettuata dal detentore di animali deve figurare su tale documento; per gli equidi deve figurare sul passaporto per equide. Per gli equidi macellati prima del 31 dicembre del rispettivo anno di nascita, queste indicazioni vanno riportate nell’attestato di registrazione di cui all’articolo 22 capoverso 2 dell’ordinanza BDTA del 26 ottobre 2011.
+<sup>5</sup> Se è prescritto un certificato d’accompagnamento secondo l’articolo 12 OFE, la dichiarazione sanitaria effettuata dal detentore di animali deve figurare su tale documento. Per gli equidi deve figurare sul passaporto per equide. Per gli equidi macellati prima del 31 dicembre del rispettivo anno di nascita, queste indicazioni vanno riportate nell’attestato di registrazione di cui all’articolo 27 capoverso 2 OIBDTA.[^41]
 
 ###### Art. 25 Controllo delle entrate
 
@@ -479,11 +481,11 @@ Il DFI fissa:
 
 ###### Art. 28 Controllo degli animali da macello nell’effettivo di provenienza
 
-<sup>1</sup> Per il bestiame da macello, i volatili da cortile, i conigli domestici, i ratiti e la selvaggina d’allevamento, il controllo degli animali da macello può essere eseguito nell’effettivo di provenienza.[^40]
+<sup>1</sup> Per il bestiame da macello, i volatili da cortile, i conigli domestici, i ratiti e la selvaggina d’allevamento, il controllo degli animali da macello può essere eseguito nell’effettivo di provenienza.[^42]
 
 <sup>2</sup> Il controllo degli animali da macello nell’effettivo di provenienza deve essere eseguito da un veterinario ufficiale, il quale conferma tale controllo con un certificato di sanità.
 
-<sup>2bis</sup> Il controllo di bestiame da macello infortunato o malato nell’azienda di pro-venienza può essere eseguito dal veterinario dell’effettivo. L’idoneità alla macel-lazione e l’idoneità al trasporto devono essere valutate e attestate nel certificato sanitario.[^41]
+<sup>2bis</sup> Il controllo di bestiame da macello infortunato o malato nell’azienda di pro-venienza può essere eseguito dal veterinario dell’effettivo. L’idoneità alla macel-lazione e l’idoneità al trasporto devono essere valutate e attestate nel certificato sanitario.[^43]
 
 <sup>3</sup> Dopo il controllo gli animali vanno portati al macello seguendo l’itinerario più diretto, senza entrare in contatto con altri animali non controllati né durante il trasporto né al macello. La macellazione deve avvenire entro tre giorni. Nel macello, prima della macellazione, il veterinario ufficiale procede unicamente alla verifica dell’identità degli animali e a un controllo globale.
 
@@ -528,7 +530,7 @@ I campioni per le analisi di laboratorio sono prelevati:
 - b. qualora si sospetti la presenza di sostanze vietate o di sostanze che superano i valori massimi prescritti;
 - c. per accertare la presenza di epizoozie e zoonosi;
 - d. nell’ambito di controlli generali per campionatura;
-- e.[^42] per la sorveglianza degli effettivi svizzeri secondo l’articolo 76*a*dell’ordinanza del 27 giugno 1995[^43] sulle epizoozie.
+- e.[^44] per la sorveglianza degli effettivi svizzeri secondo l’articolo 76*a*dell’ordinanza del 27 giugno 1995[^45] sulle epizoozie.
 
 <sup>2</sup>
 
@@ -622,7 +624,7 @@ In caso di necessità, l’autorità cantonale competente può ordinare che:
 
 <sup>3</sup> Se sussiste il sospetto che le notifiche e le informazioni riguardanti la catena alimentare non corrispondano alla situazione effettiva, occorre ordinare controlli supplementari.
 
-<sup>4</sup> Qualora le prescrizioni in materia di registrazione, identificazione e traffico di animali a unghia fessa siano disattese, si applica l’articolo 15 OFE[^44].
+<sup>4</sup> Qualora le prescrizioni in materia di registrazione, identificazione e traffico di animali a unghia fessa siano disattese, si applica l’articolo 15 OFE[^46].
 
 ###### Art. 38 Obblighi dei macelli e degli stabilimenti per la lavorazione della selvaggina
 
@@ -639,7 +641,7 @@ In particolare devono:
 - e. assicurarsi che le carcasse e le parti di un animale non entrino in contatto con parti di altri animali prima che sia terminato il controllo delle carni;
 - f. segnalare al veterinario ufficiale le eventuali alterazioni della carcassa e delle parti constatate personalmente;
 - g. lasciare nel locale di macellazione la carcassa e le parti per cui è prescritto il controllo delle carni fino al termine di tale controllo;
-- h.[^45] mettere a disposizione l’infrastruttura tecnica necessaria per il prelievo ufficiale di campioni e collaborare al controllo delle carcasse e delle loro parti con il controllo delle carni;
+- h.[^47] mettere a disposizione l’infrastruttura tecnica necessaria per il prelievo ufficiale di campioni e collaborare al controllo delle carcasse e delle loro parti con il controllo delle carni;
 - i. occuparsi dell’immediata eliminazione e della conservazione adeguata delle carcasse e delle parti contestate.
 
 <sup>3</sup> Il DFI stabilisce in che forma le carcasse e le parti annesse devono essere presentate per il controllo delle carni.
@@ -670,7 +672,7 @@ Il Cantone disciplina le competenze del veterinario ufficiale e dell’assistent
 
 ###### Art. 43 Ricusa dell’ufficio
 
-Gli organi di controllo devono essere indipendenti dalle aziende da essi controllate. Essi devono ricusarsi nei casi previsti dall’articolo 10 della legge federale del 20 dicembre 1968[^46] sulla procedura amministrativa.
+Gli organi di controllo devono essere indipendenti dalle aziende da essi controllate. Essi devono ricusarsi nei casi previsti dall’articolo 10 della legge federale del 20 dicembre 1968[^48] sulla procedura amministrativa.
 
 ###### Art. 44 Controlli da parte del personale dell’azienda
 
@@ -684,7 +686,7 @@ Nei macelli per volatili e conigli l’autorità cantonale competente può autor
 - d. l’azienda sia titolare di una certificazione riconosciuta internazionalmente; e
 - e. l’azienda garantisca il rispetto delle prescrizioni della legislazione sulle derrate alimentari.
 
-<sup>2</sup> È consentito svolgere attività ausiliarie nell’ambito del controllo ufficiale delle carni senza la formazione di cui al capoverso 1 lettera b. Tuttavia, per i compiti specifici che svolge, il personale dell’azienda interessato deve essere formato e aggiornato regolarmente dal veterinario ufficiale competente.[^47]
+<sup>2</sup> È consentito svolgere attività ausiliarie nell’ambito del controllo ufficiale delle carni senza la formazione di cui al capoverso 1 lettera b. Tuttavia, per i compiti specifici che svolge, il personale dell’azienda interessato deve essere formato e aggiornato regolarmente dal veterinario ufficiale competente.[^49]
 
 ###### Art. 45 Prelievi di campioni e analisi da parte del personale dell’azienda
 
@@ -698,11 +700,11 @@ Gli organi di controllo sono rimunerati dal Cantone o dal Comune.
 
 ###### Art. 47 Laboratori
 
-<sup>1</sup> Il Cantone designa i laboratori abilitati a eseguire le analisi; se nell’ambito del programma nazionale di sorveglianza di cui all’articolo 76*a*dell’ordinanza del 27 giugno 1995[^48] sulle epizoozie sono analizzati campioni provenienti da più Cantoni, l’USAV designa i laboratori.[^49]
+<sup>1</sup> Il Cantone designa i laboratori abilitati a eseguire le analisi; se nell’ambito del programma nazionale di sorveglianza di cui all’articolo 76*a*dell’ordinanza del 27 giugno 1995[^50] sulle epizoozie sono analizzati campioni provenienti da più Cantoni, l’USAV designa i laboratori.[^51]
 
-<sup>2</sup> I laboratori ufficiali e i laboratori privati incaricati di procedere ad analisi ufficiali devono essere gestiti, valutati e accreditati secondo la norma europea «EN ISO/IEC 17025, Criteri generali per la competenza dei laboratori ad eseguire prove e/o tarature»[^50].
+<sup>2</sup> I laboratori ufficiali e i laboratori privati incaricati di procedere ad analisi ufficiali devono essere gestiti, valutati e accreditati secondo la norma europea «EN ISO/IEC 17025, Criteri generali per la competenza dei laboratori ad eseguire prove e/o tarature»[^52].
 
-<sup>3</sup> L’accreditamento e la valutazione dei laboratori di prova sono retti dall’ordinanza del 17 giugno 1996[^51] sull’accreditamento e sulla designazione.
+<sup>3</sup> L’accreditamento e la valutazione dei laboratori di prova sono retti dall’ordinanza del 17 giugno 1996[^53] sull’accreditamento e sulla designazione.
 
 ## Sezione 2: Compiti dell’USAV
 
@@ -755,7 +757,7 @@ La natura e l’intensità dei controlli nei singoli macelli e stabilimenti per 
 
 - a. dei rischi per la salute dell’uomo e degli animali che possono derivare dal macello o dallo stabilimento per la lavorazione della selvaggina;
 - b. del tipo e del volume delle macellazioni;
-- c.[^52] dei precedenti dell’azienda in materia di rispetto della legislazione sulle derrate alimentari, sulle epizoozie e sulla protezione degli animali.
+- c.[^54] dei precedenti dell’azienda in materia di rispetto della legislazione sulle derrate alimentari, sulle epizoozie e sulla protezione degli animali.
 
 ## Sezione 4: Compiti dei veterinari ufficiali e degli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni
 
@@ -777,7 +779,7 @@ Per la determinazione del numero di controllori nei macelli e negli stabilimenti
 Il Cantone può inoltre:
 
 - a. impiegare assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni che lavorano secondo le indicazioni dei veterinari ufficiali;
-- b.[^53]
+- b.[^55]
   impiegare veterinari non ufficiali per i seguenti compiti, qualora siano sufficientemente qualificati per svolgerli:
   - 1. controllare gli animali da macello e le carni in aziende con un’esigua capacità produttiva,
   - 2. controllare gli animali da macello in caso di uccisione in azienda e al pascolo per la produzione di carne e presenziare durante l’abbattimento e il dissanguamento degli animali.
@@ -789,7 +791,7 @@ Il Cantone può inoltre:
 I veterinari ufficiali:
 
 - a. dirigono e svolgono il controllo degli animali da macello e delle carni;
-- b.[^54] prelevano e analizzano campioni oppure li trasmettono a un laboratorio di cui all’articolo 47 capoverso 1;
+- b.[^56] prelevano e analizzano campioni oppure li trasmettono a un laboratorio di cui all’articolo 47 capoverso 1;
 - c. controllano l’igiene della macellazione e ordinano che vengano colmate le lacune;
 - d. dispongono il rallentamento o l’interruzione del processo di macellazione se il regolare svolgimento del controllo delle carni non è più possibile o sono emerse consistenti carenze igieniche che non possono essere adeguatamente eliminate mediante misure di altro tipo;
 - e. sorvegliano l’eliminazione dei sottoprodotti di origine animale e, in particolare, del materiale a rischio specificato;
@@ -804,11 +806,11 @@ I veterinari ufficiali:
   - 1. per la protezione degli animali,
   - 2. per l’igiene della macellazione,
   - 3. per l’eliminazione dei sottoprodotti di origine animale;
-- i.[^55] sorvegliano a campione in caso di uccisione in azienda per la produzione di carne di bestiame da macello e sempre in caso di uccisione al pascolo per la produzione di carne di bovini l’abbattimento e il dissanguamento degli animali.
+- i.[^57] sorvegliano a campione in caso di uccisione in azienda per la produzione di carne di bestiame da macello e sempre in caso di uccisione al pascolo per la produzione di carne di bovini l’abbattimento e il dissanguamento degli animali.
 
 <sup>2</sup> Sono presenti per tutta la durata del controllo degli animali da macello e del controllo delle carni.
 
-<sup>2bis</sup> Nelle grandi aziende sono presenti per tutta la durata della macellazione.[^56]
+<sup>2bis</sup> Nelle grandi aziende sono presenti per tutta la durata della macellazione.[^58]
 
 <sup>3</sup> In caso di sospetto possono procedere a controlli e a esami supplementari.
 
@@ -888,7 +890,7 @@ Nel singolo caso, il veterinario cantonale può incaricare il veterinario uffici
 
 <sup>1</sup> Il veterinario ufficiale registra quotidianamente i risultati del controllo degli animali da macello e delle carni nonché degli ulteriori controlli, riassume i relativi dati in una statistica e allestisce ogni anno un rapporto generale d’attività, all’indirizzo del veterinario cantonale.
 
-<sup>2</sup> L’autorità cantonale di esecuzione registra i risultati del controllo degli animali da macello e del controllo delle carni nell’apposito sistema d’informazione Fleko di cui all’ordinanza del 6 giugno 2014[^57] concernente i sistemi d’informazione per il servizio veterinario pubblico (O-SISVet) oppure li fa trasmettere a Fleko dai sistemi informatici dei macelli. Devono essere registrati o comunicati i numeri BDTA dei macelli e i dati di cui all’allegato 2*a* numero 2 O-SISVet.[^58]
+<sup>2</sup> L’autorità cantonale di esecuzione registra i risultati del controllo degli animali da macello e del controllo delle carni nell’apposito sistema d’informazione Fleko di cui all’ordinanza del 6 giugno 2014[^59] concernente i sistemi d’informazione per il servizio veterinario pubblico (O-SISVet) oppure li fa trasmettere a Fleko dai sistemi informatici dei macelli. Devono essere registrati o comunicati i numeri BDTA dei macelli e i dati di cui all’allegato 2*a* numero 2 O-SISVet.[^60]
 
 <sup>3</sup> La documentazione di cui al capoverso 1 deve essere conservata per tre anni civili.
 
@@ -928,11 +930,11 @@ Il veterinario cantonale mette a disposizione dell’USAV, su richiesta:
 - d. le autorizzazioni di cui all’articolo 6;
 - e. le dichiarazioni sanitarie.
 
-<sup>4</sup> ...[^59]
+<sup>4</sup> ...[^61]
 
 # Capitolo 7: Emolumenti
 
-###### Art. 60[^60] Emolumenti per il controllo degli animali da macello e delle carni
+###### Art. 60[^62] Emolumenti per il controllo degli animali da macello e delle carni
 
 <sup>1</sup> Gli emolumenti per il controllo degli animali da macello e delle carni sono calcolati in funzione del lavoro necessario per il controllo. Possono essere riscossi emolumenti soltanto per i controlli funzionali allo scopo della LDerr.
 
@@ -977,7 +979,7 @@ Indipendentemente dalla specie animale, l’emolumento in funzione del tempo imp
 - a. per le attività dei veterinari ufficiali, da 100 a 160 franchi all’ora;
 - b. per le attività degli assistenti specializzati ufficiali addetti al controllo degli animali da macello e al controllo delle carni, da 60 a 100 franchi all’ora.
 
-###### Art. 61[^61] Altri emolumenti
+###### Art. 61[^63] Altri emolumenti
 
 <sup>1</sup> Per la sorveglianza di un’uccisione in azienda o al pascolo per la produzione di carne da parte dei veterinari ufficiali i Cantoni possono fissare un emolumento da 100 a 160 franchi all’ora.
 
@@ -993,13 +995,13 @@ Indipendentemente dalla specie animale, l’emolumento in funzione del tempo imp
 
 ###### Art. 62 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 23 novembre 2005[^62] concernente la macellazione e il controllo delle carni è abrogata.
+<sup>1</sup> L’ordinanza del 23 novembre 2005[^64] concernente la macellazione e il controllo delle carni è abrogata.
 
 <sup>2</sup> Il seguente atto normativo è modificato come segue:
 
-...[^63]
+...[^65]
 
-###### Art. 63[^64] Disposizione transitoria
+###### Art. 63[^66] Disposizione transitoria
 
 Le persone che all’entrata in vigore della presente ordinanza hanno terminato la formazione per cacciatori o la terminano entro il 30 aprile 2018 sono considerate persone esperte ai sensi dell’articolo 21..
 
@@ -1043,31 +1045,33 @@ La presente ordinanza entra in vigore il 1° maggio 2017.
 [^34]: Il testo di questa norma può essere consultato e richiesto presso il Centro svizzero d’informazione sulle regole tecniche (SNV), Sulzerallee 70, Casella postale, CH-8404 Winterthur; www.snv.ch.
 [^35]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
 [^36]: RS 812.212.27
-[^37]: RS 431.903
-[^38]: RS 916.404.1
-[^39]: RS 916.401
-[^40]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^41]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^42]: Introdotto dal n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^43]: RS 916.401
-[^44]: RS 916.401
-[^45]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^46]: RS 172.021
+[^37]: Nuovo testo giusta l’all. 3 n. II 6 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^38]: RS 431.903
+[^39]: RS 916.404.1
+[^40]: RS 916.401
+[^41]: Nuovo testo giusta l’all. 3 n. II 6 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^42]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^43]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^44]: Introdotto dal n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^45]: RS 916.401
+[^46]: RS 916.401
 [^47]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^48]: RS 916.401
-[^49]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^50]: Il testo di questa norma può essere consultato gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^51]: RS 946.512
-[^52]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^53]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^54]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
-[^55]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^56]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^57]: RS 916.408
-[^58]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^59]: Abrogato dall’all. n. 1 dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
-[^60]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^61]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^62]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201 all. n. II 3]
-[^63]: La mod. può essere consultata alla RU 2017 411.
-[^64]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 719).
+[^48]: RS 172.021
+[^49]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^50]: RS 916.401
+[^51]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^52]: Il testo di questa norma può essere consultato gratuitamente od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^53]: RS 946.512
+[^54]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^55]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^56]: Nuovo testo giusta il n. II 1 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).
+[^57]: Introdotta dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^58]: Introdotto dal n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^59]: RS 916.408
+[^60]: Nuovo testo giusta l’all. n. 1 dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^61]: Abrogato dall’all. n. 1 dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4543).
+[^62]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^63]: Nuovo testo giusta il n. I dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^64]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 n. II 1, 2008 5169, 2011 2699 all. 8 n. II 2 5453 all. 2 n. II 2, 2013 3041 n. I 8, 2014 1691 all. 3 n. II 6, 2015 3629 5201 all. n. II 3]
+[^65]: La mod. può essere consultata alla RU 2017 411.
+[^66]: Nuovo testo giusta il n. I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 719).

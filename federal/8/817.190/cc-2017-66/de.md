@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/66"
 title: "Verordnung vom 16. Dezember 2016 über das Schlachten und die Fleischkontrolle (VSFK)"
 short: "VSFK"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-66-20200701-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/66/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-66-20220101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Schlachten und die Fleischkontrolle
 
 (VSFK)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 1. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -404,17 +404,17 @@ Wer Tiere zur Schlachtung liefert, muss zuhanden der Fleischkontrolle eine schri
 Die Gesundheitsmeldung für Hausgeflügel muss 72 bis 12 Stunden vor der Schlachtung erfolgen und zusätzlich folgende Angaben enthalten:
 
 - a. die Informationen zur Lebensmittelkette nach Artikel 22 Absatz 1;
-- b. den Namen und die Adresse der Tierhalterin oder des Tierhalters (inklusive Identifikationsnummer [BUR-Nummer], des Betriebs nach Art. 3 Abs. 2 Bst. c der V vom 30. Juni 1993[^36] über das Betriebs- und Unternehmensregister oder die ihm von der Betreiberin der Tierverkehrsdatenbank [TVD-Verordnung vom 26. Okt. 2011[^37]] zugeteilte TVD-Nummer);
+- b.[^36] den Namen und die Adresse der Tierhalterin oder des Tierhalters sowie die BUR-Nummer der Tierhaltung nach Artikel 3 Absatz 2 Buchstabe c der Verordnung vom 30. Juni 1993[^37] über das Betriebs- und Unternehmensregister oder die TVD-Nummer der Tierhaltung nach Artikel 15 Absatz 1 der Verordnung vom 3. November 2021[^38] über die Identitas AG und die Tierverkehrsdatenbank (IdTVD-V);
 - c. den Namen und die Adresse des Schlachtbetriebs sowie das vorgesehene Datum der Schlachtung;
 - d. die Anzahl und das Alter der Tiere, die zur Schlachtung geliefert werden;
 - e. das Datum der Einstallung und die Anzahl der eingestallten Tiere;
 - f. das Datum der Ausstallung und die Anzahl der ausgestallten Tiere;
 - g. die Sterblichkeitsrate der Tiere während der Mast;
-- h. den Befund der Untersuchung der von der Geflügelhalterin oder dem Geflügelhalter nach Artikel 257 Absatz 2 Buchstabe c TSV[^38] entnommenen Proben auf *Salmonella*-Infektionen.
+- h. den Befund der Untersuchung der von der Geflügelhalterin oder dem Geflügelhalter nach Artikel 257 Absatz 2 Buchstabe c TSV[^39] entnommenen Proben auf *Salmonella*-Infektionen.
 
 <sup>4</sup> Das Auftreten von besonderen Ereignisse in der Zeit zwischen dem Versand der Gesundheitsmeldung und der Ankunft der Tiere im Schlachthof ist der Fleischkontrolle mündlich zu melden.
 
-<sup>5</sup> Ist ein Begleitdokument nach Artikel 12 TSV vorgeschrieben, so ist die Gesundheitsmeldung durch die Tierhalterin oder den Tierhalter auf diesem Dokument und für Equiden im Equidenpass zu machen. Bei Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden, sind diese Angaben in der Aufnahmebestätigung nach Artikel 22 Absatz 2 der TDV-Verordnung vom 26. Oktober 2011 zu machen.
+<sup>5</sup> Ist ein Begleitdokument nach Artikel 12 TSV vorgeschrieben, so ist die Gesundheitsmeldung durch die Tierhalterin oder den Tierhalter auf diesem Dokument zu machen. Für Equiden ist sie im Equidenpass zu machen. Bei Equiden, die vor dem 31. Dezember ihres Geburtsjahres geschlachtet werden, sind diese Angaben in der Aufnahmebestätigung nach Artikel 27 Absatz 2 IdTVD-V zu machen.[^40]
 
 ###### Art. 25 Eingangskontrolle
 
@@ -479,9 +479,9 @@ Das EDI regelt:
 
 ###### Art. 28 Schlachttieruntersuchung im Herkunftsbestand
 
-<sup>1</sup> Bei Schlachtvieh, Hausgeflügel, Hauskaninchen, Laufvögeln und Gehegewild kann die Schlachttieruntersuchung im Herkunftsbestand durchgeführt werden.[^39]
+<sup>1</sup> Bei Schlachtvieh, Hausgeflügel, Hauskaninchen, Laufvögeln und Gehegewild kann die Schlachttieruntersuchung im Herkunftsbestand durchgeführt werden.[^41]
 
-<sup>2</sup> <sup>bis</sup> Die Untersuchung von verunfalltem oder krankem Schlachtvieh im Herkunftsbestand kann durch die Bestandestierärztin oder den Bestandestierarzt erfolgen. Die Schlachttauglichkeit und die Transportfähigkeit müssen beurteilt und auf der Gesundheitsbescheinigung bestätigt werden.[^40]
+<sup>2</sup> <sup>bis</sup> Die Untersuchung von verunfalltem oder krankem Schlachtvieh im Herkunftsbestand kann durch die Bestandestierärztin oder den Bestandestierarzt erfolgen. Die Schlachttauglichkeit und die Transportfähigkeit müssen beurteilt und auf der Gesundheitsbescheinigung bestätigt werden.[^42]
 
 <sup>2</sup> Die Schlachttieruntersuchung im Herkunftsbestand muss durch eine amtliche Tierärztin oder einen amtlichen Tierarzt durchgeführt und mit einer Gesundheitsbescheinigung bestätigt werden.
 
@@ -528,7 +528,7 @@ Proben für Laboruntersuchungen werden erhoben:
 - b. bei Verdacht auf verbotene Stoffe und Stoffe in Konzentrationen über den vorgeschriebenen Höchstwerten;
 - c. zum Feststellen von Tierseuchen und Zoonosen;
 - d. im Rahmen von allgemeinen Stichprobenkontrollen;
-- e.[^41] für die Überwachung des schweizerischen Tierbestandes nach Artikel 76*a*der Tierseuchenverordnung vom 27. Juni 1995[^42].
+- e.[^43] für die Überwachung des schweizerischen Tierbestandes nach Artikel 76*a*der Tierseuchenverordnung vom 27. Juni 1995[^44].
 
 <sup>2</sup>
 
@@ -603,7 +603,7 @@ Bei Beanstandungen entscheidet die amtliche Tierärztin oder der amtliche Tierar
 
 <sup>1</sup> Nimmt die Eigentümerin oder der Eigentümer den Entscheid sofort an, so werden die genussuntauglichen Schlachttierkörper und Schlachterzeugnisse unverzüglich als tierische Nebenprodukte entsorgt.
 
-<sup>2</sup> In allen anderen Fällen entscheidet die amtliche Tierärztin oder der amtliche Tierarzt, wie lange der Schlachttierkörper und die Schlachterzeugnisse aufbewahrt werden müssen
+<sup>2</sup> In allen anderen Fällen entscheidet die amtliche Tierärztin oder der amtliche Tierarzt, wie lange der Schlachttierkörper und die Schlachterzeugnisse aufbewahrt werden müssen.
 
 <sup>3</sup> Die Eigentümerin oder der Eigentümer kann verlangen, dass alle Teile bis zum Ablauf der Einsprachefrist oder, wenn Einsprache erhoben werden sollte, bis zum Abschluss des Verfahrens unter sichernden Bedingungen aufbewahrt werden.
 
@@ -622,7 +622,7 @@ Die zuständige kantonale Behörde kann nötigenfalls anordnen, dass:
 
 <sup>3</sup> Zusätzliche Kontrollen sind anzuordnen, wenn der Verdacht besteht, dass Meldungen und Informationen über die Lebensmittelkette nicht den Tatsachen entsprechen.
 
-<sup>4</sup> Werden die Vorschriften über Registrierung, Kennzeichnung und Verkehr mit Klauentieren missachtet, gilt Artikel 15 TSV[^43].
+<sup>4</sup> Werden die Vorschriften über Registrierung, Kennzeichnung und Verkehr mit Klauentieren missachtet, gilt Artikel 15 TSV[^45].
 
 ###### Art. 38 Verpflichtungen von Schlacht- und Wildbearbeitungsbetrieben
 
@@ -639,7 +639,7 @@ Sie müssen insbesondere:
 - e. dafür sorgen, dass die Schlachttierkörper und Teile eines Tieres vor Abschluss der Fleischuntersuchung keinen Kontakt mit Teilen anderer Tiere haben;
 - f. selbst festgestellte allfällige Veränderungen an Schlachttierkörpern und Teilen der amtlichen Tierärztin oder dem amtlichen Tierarzt melden;
 - g. den Schlachttierkörper und die für die Fleischuntersuchung vorgeschriebenen Teile bis zum Abschluss der Fleischuntersuchung im Schlachtraum belassen;
-- h.[^44] die für die amtlichen Probenahmen notwendige technische Infrastruktur zur Verfügung stellen und bei der Untersuchung von Schlachttierkörpern und Teilen davon mit der Fleischkontrolle zusammenarbeiten;
+- h.[^46] die für die amtlichen Probenahmen notwendige technische Infrastruktur zur Verfügung stellen und bei der Untersuchung von Schlachttierkörpern und Teilen davon mit der Fleischkontrolle zusammenarbeiten;
 - i. für die unverzügliche Entfernung und sachgemässe Aufbewahrung von beanstandeten Schlachttierkörpern und Teilen sorgen.
 
 <sup>3</sup> Das EDI legt fest, in welcher Form die Schlachttierkörper und die dazugehörenden Teile zur Fleischuntersuchung präsentiert werden müssen.
@@ -670,7 +670,7 @@ Der Kanton regelt die Zuständigkeit der amtlichen Tierärztin oder des amtliche
 
 ###### Art. 43 Ausstand von der Amtstätigkeit
 
-Die Kontrollorgane müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^45] über das Verwaltungsverfahren müssen sie in den Ausstand treten.
+Die Kontrollorgane müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^47] über das Verwaltungsverfahren müssen sie in den Ausstand treten.
 
 ###### Art. 44 Kontrollen durch Betriebspersonal
 
@@ -684,7 +684,7 @@ In Geflügel- und Kaninchenschlachtbetrieben kann die zuständige kantonale Beh�
 - d. der Betrieb über eine international anerkannte Zertifizierung verfügt; und
 - e. der Betrieb Gewähr für die Einhaltung der lebensmittelrechtlichen Vorschriften bietet.
 
-<sup>2</sup> Hilfstätigkeiten bei der amtlichen Fleischkontrolle dürfen ohne die Ausbildung nach Absatz 1 Buchstabe b verrichtet werden. Das betreffende Betriebspersonal muss jedoch für die spezifischen Aufgaben, die es ausführt, von der verantwortlichen amtlichen Tierärztin oder dem verantwortlichen amtlichen Tierarzt geschult und regelmässig weitergebildet werden.[^46]
+<sup>2</sup> Hilfstätigkeiten bei der amtlichen Fleischkontrolle dürfen ohne die Ausbildung nach Absatz 1 Buchstabe b verrichtet werden. Das betreffende Betriebspersonal muss jedoch für die spezifischen Aufgaben, die es ausführt, von der verantwortlichen amtlichen Tierärztin oder dem verantwortlichen amtlichen Tierarzt geschult und regelmässig weitergebildet werden.[^48]
 
 ###### Art. 45 Tests und Probenahmen durch Betriebspersonal
 
@@ -698,11 +698,11 @@ Die Kontrollorgane werden durch den Kanton oder die Gemeinde entlöhnt.
 
 ###### Art. 47 Laboratorien
 
-<sup>1</sup> Der Kanton bestimmt die Laboratorien für die Laboruntersuchungen; wenn im Rahmen des nationalen Überwachungsprogramms nach Artikel 76*a*der Tierseuchenverordnung vom 27. Juni 1995[^47] Proben aus mehreren Kantonen untersucht werden, bestimmt das BLV die Laboratorien.[^48]
+<sup>1</sup> Der Kanton bestimmt die Laboratorien für die Laboruntersuchungen; wenn im Rahmen des nationalen Überwachungsprogramms nach Artikel 76*a*der Tierseuchenverordnung vom 27. Juni 1995[^49] Proben aus mehreren Kantonen untersucht werden, bestimmt das BLV die Laboratorien.[^50]
 
-<sup>2</sup> Die amtlichen Laboratorien sowie die mit amtlichen Untersuchungen beauftragten privaten Laboratorien müssen nach der europäischen Norm «EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^49] betrieben, bewertet und akkreditiert sein.
+<sup>2</sup> Die amtlichen Laboratorien sowie die mit amtlichen Untersuchungen beauftragten privaten Laboratorien müssen nach der europäischen Norm «EN ISO/IEC 17025, Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien»[^51] betrieben, bewertet und akkreditiert sein.
 
-<sup>3</sup> Die Akkreditierung und Bewertung von Prüflaboratorien richtet sich nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^50].
+<sup>3</sup> Die Akkreditierung und Bewertung von Prüflaboratorien richtet sich nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^52].
 
 ## 2. Abschnitt: Aufgaben des BLV
 
@@ -755,7 +755,7 @@ Art und Umfang der Überprüfung der einzelnen Schlacht- und Wildbearbeitungsbet
 
 - a. die Risiken aus dem Schlacht- oder Wildbearbeitungsbetrieb für die Gesundheit von Mensch und Tier;
 - b. Art und Umfang der Schlachtungen;
-- c.[^51] die bisherige Einhaltung des Lebensmittel-, Tierseuchen- und Tierschutzrechts durch den Betrieb.
+- c.[^53] die bisherige Einhaltung des Lebensmittel-, Tierseuchen- und Tierschutzrechts durch den Betrieb.
 
 ## 4. Abschnitt: Aufgaben der amtlichen Tierärztinnen und Tierärzte sowie der amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung
 
@@ -777,7 +777,7 @@ Bei der Festlegung der Anzahl Kontrollorgane in den Schlacht- und Wildbearbeitun
 Der Kanton kann zusätzlich:
 
 - a. amtliche Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung einsetzen, die nach den Anweisungen der amtlichen Tierärztinnen und Tierärzte arbeiten;
-- b.[^52]
+- b.[^54]
   nichtamtliche Tierärztinnen und Tierärzte einsetzen für die folgenden Aufgaben, sofern sie für die Erfüllung der Aufgabe ausreichend qualifiziert sind:
   - 1. für die Schlachttier- und Fleischuntersuchung in Betrieben mit geringer Kapazität,
   - 2. für die Schlachttieruntersuchung bei Hof- und bei Weidetötungen zur Fleischgewinnung und für die Anwesenheit während des Abschusses und des Entblutens der Tiere.
@@ -789,7 +789,7 @@ Der Kanton kann zusätzlich:
 Die amtlichen Tierärztinnen und Tierärzte:
 
 - a. leiten die Schlachttier- und Fleischuntersuchung und führen sie durch;
-- b.[^53] erheben Proben, untersuchen sie selbst oder übergeben sie einem Laboratorium nach Artikel 47 Absatz 1;
+- b.[^55] erheben Proben, untersuchen sie selbst oder übergeben sie einem Laboratorium nach Artikel 47 Absatz 1;
 - c. kontrollieren die Schlachthygiene und ordnen die Behebung von Mängeln an;
 - d. veranlassen die Verlangsamung oder den Unterbruch des Schlachtvorgangs, wenn eine ordnungsgemässe Durchführung der Fleischuntersuchung nicht mehr möglich ist oder erhebliche Hygienemängel festgestellt werden und andere Massnahmen zur Behebung der Mängel nicht ausreichen;
 - e. überwachen die Entsorgung der tierischen Nebenprodukte, insbesondere des spezifizierten Risikomaterials;
@@ -804,11 +804,11 @@ Die amtlichen Tierärztinnen und Tierärzte:
   - 1. für den Tierschutz,
   - 2. für die Hygiene der Schlachtung,
   - 3. zur Entsorgung der tierischen Nebenprodukte;
-- i.[^54] überwachen bei der Hoftötung zur Fleischgewinnung von Schlachtvieh stichprobenweise sowie immer bei der Weidetötung zur Fleischgewinnung von Rindern den Abschuss und das Entbluten der Tiere.
+- i.[^56] überwachen bei der Hoftötung zur Fleischgewinnung von Schlachtvieh stichprobenweise sowie immer bei der Weidetötung zur Fleischgewinnung von Rindern den Abschuss und das Entbluten der Tiere.
 
 <sup>2</sup> Sie müssen während der gesamten Dauer der Schlachttier- und Fleischuntersuchung anwesend sein.
 
-<sup>2bis</sup> In Grossbetrieben müssen sie während der gesamten Dauer der Schlachtung anwesend sein.[^55]
+<sup>2bis</sup> In Grossbetrieben müssen sie während der gesamten Dauer der Schlachtung anwesend sein.[^57]
 
 <sup>3</sup> Sie können im Verdachtsfall zusätzliche Kontrollen und Untersuchungen durchführen.
 
@@ -888,7 +888,7 @@ Die Kantonstierärztin oder der Kantonstierarzt kann die amtliche Tierärztin od
 
 <sup>1</sup> Die amtliche Tierärztin oder der amtliche Tierarzt muss die Ergebnisse der Schlachttier- und Fleischuntersuchung sowie der weiteren Kontrollen täglich aufzeichnen, diese in einer Statistik zusammenfassen und jährlich einen allgemeinen Bericht über die Tätigkeit zuhanden der Kantonstierärztin oder des Kantonstierarztes erstellen.
 
-<sup>2</sup> Die kantonale Vollzugsbehörde erfasst die Ergebnisse der Schlachttier- und Fleischuntersuchung im Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 6. Juni 2014[^56] über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V) oder lässt sie aus den Systemen der Schlachtbetriebe an Fleko übermitteln. Zu erfassen oder zu übermitteln sind die TVD-Nummern der Schlachtbetriebe sowie die Daten nach Anhang 2*a* Ziffer 2 ISVet-V.[^57]
+<sup>2</sup> Die kantonale Vollzugsbehörde erfasst die Ergebnisse der Schlachttier- und Fleischuntersuchung im Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen (Fleko) nach der Verordnung vom 6. Juni 2014[^58] über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V) oder lässt sie aus den Systemen der Schlachtbetriebe an Fleko übermitteln. Zu erfassen oder zu übermitteln sind die TVD-Nummern der Schlachtbetriebe sowie die Daten nach Anhang 2*a* Ziffer 2 ISVet-V.[^59]
 
 <sup>3</sup> Die Unterlagen nach Absatz 1 sind während drei Kalenderjahren aufzubewahren.
 
@@ -928,11 +928,11 @@ Sie oder er stellt dem BLV auf Verlangen zur Verfügung:
 - d. die Bewilligungen nach Artikel 6;
 - e. die Gesundheitsmeldungen.
 
-<sup>4</sup> ...[^58]
+<sup>4</sup> …[^60]
 
 # 7. Kapitel: Gebühren
 
-###### Art. 60[^59] Gebühren für die Schlachttier- und Fleischuntersuchung
+###### Art. 60[^61] Gebühren für die Schlachttier- und Fleischuntersuchung
 
 <sup>1</sup> Die Gebühren für die Schlachttier- und Fleischuntersuchung richten sich nach dem Aufwand für die Untersuchung. Es dürfen nur insoweit Gebühren erhoben werden, als sie dem Zweck des LMG dienen.
 
@@ -964,6 +964,7 @@ Sie setzen die Gebühren für die Untersuchung wie folgt fest:
 | g. anderes Schlachtvieh | 4.50 | 8.- |
 | h. Hausgeflügel, Hauskaninchen | 0.01 | 0.20 |
 | i. Gehegewild | 0.75 | 8.- |
+| [tab] |  |  |
 | j. Federwild, Hase | 0.01 | 0.20 |
 | k. anderes Wild | 0.50 | 8.- |
 
@@ -976,7 +977,7 @@ Nach Zeitaufwand beträgt die Gebühr für die Untersuchung unabhängig von der 
 - a. zwischen 100 und 160 Franken pro Stunde für die Tätigkeiten der amtlichen Tierärztinnen und Tierärzte;
 - b. zwischen 60 und 100 Franken pro Stunden für die Tätigkeiten der amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung.
 
-###### Art. 61[^60] Übrige Gebühren
+###### Art. 61[^62] Übrige Gebühren
 
 <sup>1</sup> Die Kantone können für die Überwachung einer Hof- oder einer Weidetötung zur Fleischgewinnung durch die amtlichen Tierärztinnen und Tierärzte eine Gebühr zwischen 100 und 160 Franken pro Stunde festsetzen.
 
@@ -992,13 +993,13 @@ Nach Zeitaufwand beträgt die Gebühr für die Untersuchung unabhängig von der 
 
 ###### Art. 62 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Verordnung vom 23. November 2005[^61] über das Schlachten und die Fleischkontrolle wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 23. November 2005[^63] über das Schlachten und die Fleischkontrolle wird aufgehoben.
 
 <sup>2</sup> Der nachstehende Erlass wird wie folgt geändert:
 
-...[^62]
+…[^64]
 
-###### Art. 63[^63] Übergangsbestimmung
+###### Art. 63[^65] Übergangsbestimmung
 
 Personen, die bei Inkrafttreten dieser Verordnung die Ausbildung zur Jägerin oder zum Jäger beendet haben oder diese bis zum 30. April 2018 beenden, gelten als fachkundige Personen nach Artikel 21.
 
@@ -1041,31 +1042,33 @@ Diese Verordnung tritt am 1. Mai 2017 in Kraft.
 [^33]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, Postfach, CH-8404 Winterthur; www.snv.ch.
 [^34]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
 [^35]: SR 812.212.27
-[^36]: SR 431.903
-[^37]: SR 916.404.1
-[^38]: SR 916.401
-[^39]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^40]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^41]: Eingefügt durch Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^42]: SR 916.401
-[^43]: SR 916.401
-[^44]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^45]: SR 172.021
+[^36]: Fassung gemäss Anhang 3 Ziff. II 6 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^37]: SR 431.903
+[^38]: SR 916.404.1
+[^39]: SR 916.401
+[^40]: Fassung gemäss Anhang 3 Ziff. II 6 der V vom 3. Nov. 2021 über die Identitas AG und die Tierverkehrsdatenbank, in Kraft seit 1. Jan. 2022 (AS 2021 751).
+[^41]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^42]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^43]: Eingefügt durch Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^44]: SR 916.401
+[^45]: SR 916.401
 [^46]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^47]: SR 916.401
-[^48]: Fassung gemäss Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^49]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^50]: SR 946.512
-[^51]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^52]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^53]: Fassung gemäss Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
-[^54]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^55]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^56]: SR 916.408
-[^57]: Fassung gemäss Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^58]: Aufgehoben durch Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^59]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^60]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^61]: [AS 2005 5493, 2006 4807 4809, 2007 561 Anhang 2 Ziff. 2 2711 Ziff. II 1, 2008 5169, 2011 2699 Anhang 8 Ziff. II 2 5453 Anhang 2 Ziff. II 2, 2013 3041 Ziff. I 8, 2014 1691 Anhang 3 Ziff. II 6, 2015 3629 5201 Anhang Ziff. II 3]
-[^62]: Die Änd. kann unter AS 2017 411 konsultiert werden.
-[^63]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 719).
+[^47]: SR 172.021
+[^48]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^49]: SR 916.401
+[^50]: Fassung gemäss Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^51]: Der Text dieser Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^52]: SR 946.512
+[^53]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^54]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^55]: Fassung gemäss Ziff. II 1 der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2069).
+[^56]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^57]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^58]: SR 916.408
+[^59]: Fassung gemäss Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^60]: Aufgehoben durch Anhang Ziff. 1 der V vom 31. Okt. 2018 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^61]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^62]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^63]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3]
+[^64]: Die Änd. kann unter AS 2017 411 konsultiert werden.
+[^65]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 719).
