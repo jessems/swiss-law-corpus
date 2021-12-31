@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Ordinanza del 4 settembre 2013 sulla circolazione delle specie di fauna e di flora protette (O-CITES)"
 short: "O-CITES"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2013-601-20200101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla circolazione delle specie di fauna e di flora protette
 
 (O-CITES)
 
-del 4 settembre 2013 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 4 settembre 2013 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -65,9 +65,9 @@ Chi importa, fa transitare o esporta esemplari secondo l’articolo 1 capoverso 
 
 <sup>1</sup> Il Dipartimento federale dell’interno (DFI) stabilisce in un’ordinanza quali esemplari secondo lʼarticolo 1 capoverso 1 lettere a e b devono essere dichiarati al momento dellʼimportazione, del transito e dellʼesportazione. Gli animali di specie cacciabili ai sensi della LCP, destinati alla messa in libertà, devono essere dichiarati soltanto al momento dell’importazione.
 
-<sup>2</sup> Gli esemplari devono essere dichiarati allʼAmministrazione federale delle dogane (AFD) conformemente alla dichiarazione descritta nella legislazione sulle dogane. In caso di importazione degli esemplari in un’enclave doganale svizzera, di transito degli esemplari per un’enclave doganale svizzera o di esportazione degli esemplari da un’enclave doganale svizzera, la dichiarazione deve avvenire presso un ufficio designato dall’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^6].
+<sup>2</sup> Gli esemplari devono essere dichiarati all’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^6] conformemente alla dichiarazione descritta nella legislazione sulle dogane. In caso di importazione degli esemplari in un’enclave doganale svizzera, di transito degli esemplari per un’enclave doganale svizzera o di esportazione degli esemplari da un’enclave doganale svizzera, la dichiarazione deve avvenire presso un ufficio designato dall’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^7].
 
-<sup>3</sup> Con la dichiarazione occorre presentare all’AFD o all’ufficio designato dall’USAV le autorizzazioni necessarie secondo la LF-CITES e la LCP, nonché le autorizzazioni e i certificati necessari secondo l’articolo 3.
+<sup>3</sup> Con la dichiarazione occorre presentare all’UDSC o all’ufficio designato dall’USAV le autorizzazioni necessarie secondo la LF-CITES e la LCP, nonché le autorizzazioni e i certificati necessari secondo l’articolo 3.
 
 ###### Art. 6 Persone soggette all’obbligo di dichiarazione
 
@@ -75,7 +75,7 @@ Chi importa, fa transitare o esporta esemplari secondo l’articolo 1 capoverso 
 
 Sono soggette all’obbligo di dichiarazione:
 
-- a. le persone di cui all’articolo 26 della legge del 18 marzo 2005[^7] sulle dogane (LD);
+- a. le persone di cui all’articolo 26 della legge del 18 marzo 2005[^8] sulle dogane (LD);
 - b.
   le persone che:
   - 1. importano esemplari in un’enclave doganale svizzera;
@@ -86,7 +86,7 @@ Sono soggette all’obbligo di dichiarazione:
 
 La persona soggetta all’obbligo di dichiarazione è tenuta a:
 
-- a. provvedere affinché gli esemplari da dichiarare siano dichiarati presso l’AFD o l’ufficio designato dall’USAV;
+- a. provvedere affinché gli esemplari da dichiarare siano dichiarati presso l’UDSC o l’ufficio designato dall’USAV;
 - b. presentare la documentazione necessaria e, su richiesta, fornire informazioni sull’identità e la provenienza degli esemplari;
 - c. esibire le partite al competente organo di controllo;
 - d. all’atto del controllo fisico, provvedere al disimballaggio, alla preparazione e alla presentazione delle partire da controllare, come pure al reimballaggio e al carico delle partite controllate; e
@@ -94,7 +94,7 @@ La persona soggetta all’obbligo di dichiarazione è tenuta a:
 
 ###### Art. 7 Registrazione di dati relativi all’importazione nel sistema d’informazione
 
-Chi importa a titolo professionale esemplari delle specie di cui agli allegati I–III CITES[^8] che vengono riesportati è tenuto a registrare e gestire i dati relativi all’importazione nel sistema d’informazione di cui all’articolo 21 LF-CITES.
+Chi importa a titolo professionale esemplari delle specie di cui agli allegati I–III CITES[^9] che vengono riesportati è tenuto a registrare e gestire i dati relativi all’importazione nel sistema d’informazione di cui all’articolo 21 LF-CITES.
 
 # Capitolo 3: Autorizzazioni
 
@@ -102,7 +102,7 @@ Chi importa a titolo professionale esemplari delle specie di cui agli allegati I
 
 ###### Art. 8 Condizioni generali per il rilascio delle autorizzazioni
 
-<sup>1</sup> Un’autorizzazione all’importazione, al transito o all’esportazione di esemplari delle specie di cui agli allegati I–III CITES[^9] è rilasciata soltanto se le condizioni di cui agli articoli III–VI CITES sono adempiute. Le autorità competenti sono designate negli articoli 40 capoverso 1 e 42.
+<sup>1</sup> Un’autorizzazione all’importazione, al transito o all’esportazione di esemplari delle specie di cui agli allegati I–III CITES[^10] è rilasciata soltanto se le condizioni di cui agli articoli III–VI CITES sono adempiute. Le autorità competenti sono designate negli articoli 40 capoverso 1 e 42.
 
 <sup>2</sup> Per gli esemplari di una specie animale di cui all’allegato I CITES allevati in cattività per scopi commerciali e per gli esemplari di una specie vegetale secondo l’allegato I CITES riprodotti artificialmente per scopi commerciali valgono le condizioni di cui all’articolo IV CITES in virtù dellʼarticolo VII paragrafo 4 CITES.
 
@@ -112,9 +112,9 @@ Chi importa a titolo professionale esemplari delle specie di cui agli allegati I
 
 ###### Art. 9 Condizioni supplementari per le autorizzazioni all’importazione
 
-Un’autorizzazione all’importazione di esemplari delle specie di cui agli allegati I–III CITES[^10] è rilasciata se, oltre all’articolo 8, sono adempiute anche le condizioni seguenti:
+Un’autorizzazione all’importazione di esemplari delle specie di cui agli allegati I–III CITES[^11] è rilasciata se, oltre all’articolo 8, sono adempiute anche le condizioni seguenti:
 
-- a. per l’importazione di animali vivi, la cui detenzione è consentita soltanto con un’autorizzazione secondo l’articolo 7 capoverso 3 della legge del 16 dicembre 2005[^11] sulla protezione degli animali (LPAn) oppure secondo l’articolo 10 LCP, è richiesta una siffatta autorizzazione alla detenzione;
+- a. per l’importazione di animali vivi, la cui detenzione è consentita soltanto con un’autorizzazione secondo l’articolo 7 capoverso 3 della legge del 16 dicembre 2005[^12] sulla protezione degli animali (LPAn) oppure secondo l’articolo 10 LCP, è richiesta una siffatta autorizzazione alla detenzione;
 - b. per l’importazione di animali vivi delle specie di cui all’allegato I CITES prelevati dall’ambiente naturale, le installazioni per la custodia presso il destinatario devono essere conformi alle raccomandazioni della commissione tecnica (art. 42);
 - c. per l’importazione di caviale occorre dimostrare che l’esportazione dal Paese d’origine è avvenuta entro i 18 mesi precedenti.
 
@@ -122,7 +122,7 @@ Un’autorizzazione all’importazione di esemplari delle specie di cui agli all
 
 <sup>1</sup>
 
-Un’autorizzazione all’esportazione di esemplari delle specie di cui agli allegati I–III CITES[^12] è rilasciata se, oltre ad adempiere l’articolo 8. è dimostrato che:
+Un’autorizzazione all’esportazione di esemplari delle specie di cui agli allegati I–III CITES[^13] è rilasciata se, oltre ad adempiere l’articolo 8. è dimostrato che:
 
 - a. gli esemplari sono stati acquistati legalmente;
 - b. gli esemplari sono discendenti di esemplari che sono o erano messi legalmente in circolazione.
@@ -133,7 +133,7 @@ Un’autorizzazione all’esportazione di esemplari delle specie di cui agli all
 
 ###### Art. 11 Acquisto di esemplari preconvezione
 
-<sup>1</sup> Per gli esemplari di cui agli allegati I–III CITES[^13] acquistati prima che la CITES fosse applicabile (acquisto dei cosiddetti esemplari preconvenzione), è rilasciata un’autorizzazione all’importazione previa presentazione di un certificato preconvenzione emesso dall’organo di gestione della CITES del Paese di provenienza.
+<sup>1</sup> Per gli esemplari di cui agli allegati I–III CITES[^14] acquistati prima che la CITES fosse applicabile (acquisto dei cosiddetti esemplari preconvenzione), è rilasciata un’autorizzazione all’importazione previa presentazione di un certificato preconvenzione emesso dall’organo di gestione della CITES del Paese di provenienza.
 
 <sup>2</sup> Per la riesportazione dei suddetti esemplari è rilasciato un certificato se il richiedente attesta che all’importazione è stato presentato un certificato preconvenzione emesso dall’autorità di gestione della CITES del Paese di provenienza.
 
@@ -156,7 +156,7 @@ L’USAV rilascia l’autorizzazione permanente se:
 
 L’USAV rilascia certificati per ripetuti transiti nei casi seguenti:
 
-- a. possesso personale di animali vivi di cui agli allegati I–III CITES[^14] (certificate of ownership), se gli animali sono tenuti nell’abitazione del richiedente e sono marcati individualmente;
+- a. possesso personale di animali vivi di cui agli allegati I–III CITES[^15] (certificate of ownership), se gli animali sono tenuti nell’abitazione del richiedente e sono marcati individualmente;
 - b.
   animali vivi di cui agli allegati I–III CITES, appartenenti a un circo, se marcati individualmente e:
   - 1. sono stati acquistati prima che la CITES fosse applicabile, oppure
@@ -180,11 +180,11 @@ L’USAV rilascia certificati per ripetuti transiti nei casi seguenti:
 
 ###### Art. 14 Certificati per ripetuti transiti al confine rilasciati da organi di gestione della CITES stranieri
 
-I certificati per ripetuti transiti al confine rilasciati da un organo di gestione della CITES straniero valgono come autorizzazioni all’importazione, al transito e all’esportazione di esemplari delle specie di cui agli allegati I–III CITES[^15].
+I certificati per ripetuti transiti al confine rilasciati da un organo di gestione della CITES straniero valgono come autorizzazioni all’importazione, al transito e all’esportazione di esemplari delle specie di cui agli allegati I–III CITES[^16].
 
 ###### Art. 15 Procedura d’autorizzazione semplificata per l’esportazione e la riesportazione
 
-Per esemplari delle specie di cui agli allegati I–III CITES[^16] l’USAV può prevedere una procedura d’autorizzazione semplificata per l’esportazione e la riesportazione se:
+Per esemplari delle specie di cui agli allegati I–III CITES[^17] l’USAV può prevedere una procedura d’autorizzazione semplificata per l’esportazione e la riesportazione se:
 
 - a. la circolazione degli esemplari in questione non ha effetti negativi sulla conservazione della specie interessata o se questi sono trascurabili; e
 - b. il richiedente è registrato presso l’USAV.
@@ -193,7 +193,7 @@ Per esemplari delle specie di cui agli allegati I–III CITES[^16] l’USAV può
 
 ###### Art. 16
 
-Per l’importazione di esemplari vivi di specie non domestiche di mammiferi, uccelli, rettili e anfibi, la cui detenzione è consentita soltanto con un’autorizzazione secondo l’articolo 7 capoverso 3 LPAn[^17] oppure secondo l’articolo 10 LCP, sono rilasciate autorizzazioni secondo lʼarticolo 7 capoverso 1 lettera b LF-CITES se è disponibile una siffatta autorizzazione alla detenzione.
+Per l’importazione di esemplari vivi di specie non domestiche di mammiferi, uccelli, rettili e anfibi, la cui detenzione è consentita soltanto con un’autorizzazione secondo l’articolo 7 capoverso 3 LPAn[^18] oppure secondo l’articolo 10 LCP, sono rilasciate autorizzazioni secondo lʼarticolo 7 capoverso 1 lettera b LF-CITES se è disponibile una siffatta autorizzazione alla detenzione.
 
 ## Sezione 3: Autorizzazioni all’importazione, al transito e all’esportazione ai sensi della LCP e della LFSP
 
@@ -205,9 +205,9 @@ Le domande di autorizzazione secondo l’articolo 9 capoverso 1 lettere a e c LC
 
 <sup>1</sup> Autorizzazioni all’importazione, al transito e all’esportazione di animali indigeni di specie protette ai sensi della LCP, nonché di parti o prodotti dei medesimi (art. 9 cpv. 1 lett. a LCP) sono rilasciate dietro presentazione di un certificato dell’autorità del Paese d’origine preposta alla caccia e alla protezione della natura attestante l’acquisto legale.
 
-<sup>2</sup> Per l’importazione di animali vivi destinati alla detenzione e la cui detenzione è ammessa soltanto previa autorizzazione secondo l’articolo 7 capoverso 3 LPAn[^18] o l’articolo 10 LCP, oltre ad adempiere il capoverso 1 è richiesta una siffatta autorizzazione alla detenzione.
+<sup>2</sup> Per l’importazione di animali vivi destinati alla detenzione e la cui detenzione è ammessa soltanto previa autorizzazione secondo l’articolo 7 capoverso 3 LPAn[^19] o l’articolo 10 LCP, oltre ad adempiere il capoverso 1 è richiesta una siffatta autorizzazione alla detenzione.
 
-<sup>3</sup> Per l’importazione di animali vivi destinati alla messa in libertà, oltre ad adempiere il capoverso 1 è richiesta la conferma da parte dell’Ufficio federale dell’ambiente (UFAM) dell’adempimento delle condizioni per la messa in libertà secondo l’articolo 8 capoverso 1 dell’ordinanza del 29 febbraio 1988[^19] sulla caccia.
+<sup>3</sup> Per l’importazione di animali vivi destinati alla messa in libertà, oltre ad adempiere il capoverso 1 è richiesta la conferma da parte dell’Ufficio federale dell’ambiente (UFAM) dell’adempimento delle condizioni per la messa in libertà secondo l’articolo 8 capoverso 1 dell’ordinanza del 29 febbraio 1988[^20] sulla caccia.
 
 ###### Art. 19 Autorizzazioni all’importazione di esemplari cacciabili e soggetti alla LCP
 
@@ -221,7 +221,7 @@ L’importazione di animali indigeni cacciabili ai sensi della LPC destinati all
 
 ###### Art. 20 Autorizzazioni all’importazione di pesci e crostacei allogeni incluse le loro uova
 
-L’importazione di pesci e crostacei, incluse le loro uova, considerati d’altri Paesi secondo l’articolo 6 capoverso 1 dell’ordinanza del 24 novembre 1993[^20] concernente la legge federale sulla pesca (OLFP) e che non sono esentati dall’autorizzazione secondo l’articolo 8 capoverso 1 OLFP èautorizzata se l’UFAM conferma che sono adempiute le condizioni di cui all’articolo 6 capoverso 2 LCP.
+L’importazione di pesci e crostacei, incluse le loro uova, considerati d’altri Paesi secondo l’articolo 6 capoverso 1 dell’ordinanza del 24 novembre 1993[^21] concernente la legge federale sulla pesca (OLFP) e che non sono esentati dall’autorizzazione secondo l’articolo 8 capoverso 1 OLFP èautorizzata se l’UFAM conferma che sono adempiute le condizioni di cui all’articolo 6 capoverso 2 LCP.
 
 ## Sezione 4: Revoca di autorizzazioni e certificati
 
@@ -247,7 +247,7 @@ L’USAV può revocare un’autorizzazione, un’autorizzazione permanente o un 
 
 La deroga di cui al capoverso 1 non si applica:
 
-- a. agli esemplari delle specie di cui all’allegato I CITES[^21], se il proprietario li ha acquistati fuori dallo Stato in cui risiede abitualmente e gli esemplari sono importati in tale Stato;
+- a. agli esemplari delle specie di cui all’allegato I CITES[^22], se il proprietario li ha acquistati fuori dallo Stato in cui risiede abitualmente e gli esemplari sono importati in tale Stato;
 - b.
   agli esemplari delle specie di cui all’allegato II CITES se:
   - 1. il proprietario li ha acquistati fuori dallo Stato in cui risiede abitualmente,
@@ -263,7 +263,7 @@ La deroga di cui al capoverso 1 non si applica:
 
 <sup>1</sup>
 
-I prestiti, le donazioni o gli scambi a fini non commerciali tra istituzioni scientifiche di esemplari conservati di animali e piante, nonché di piante vive di cui agli allegati I–III CITES[^22], secondo lʼarticolo VII paragrafo 6 CITES, non necessitano di autorizzazioni secondo l’articolo 7 capoverso 1 lettera a LF-CITES, di autorizzazioni e certificati secondo l’articolo 3 e di dichiarazioni secondo l’articolo 5 se:
+I prestiti, le donazioni o gli scambi a fini non commerciali tra istituzioni scientifiche di esemplari conservati di animali e piante, nonché di piante vive di cui agli allegati I–III CITES[^23], secondo lʼarticolo VII paragrafo 6 CITES, non necessitano di autorizzazioni secondo l’articolo 7 capoverso 1 lettera a LF-CITES, di autorizzazioni e certificati secondo l’articolo 3 e di dichiarazioni secondo l’articolo 5 se:
 
 - a. le istituzioni scientifiche interessate sono riconosciute dall’USAV; e
 - b. gli esemplari sono muniti di un’etichetta rilasciata dal competente organo di gestione della CITES.
@@ -284,7 +284,7 @@ L’USAV riconosce come istituzioni scientifiche:
 
 Per il riconoscimento devono essere soddisfatte le seguenti condizioni:
 
-- a. l’istituzione deve disporre di una collezione permanente di esemplari di fauna o di flora di cui agli allegati I–III CITES[^23];
+- a. l’istituzione deve disporre di una collezione permanente di esemplari di fauna o di flora di cui agli allegati I–III CITES[^24];
 - b. la collezione deve servire anzitutto per scopi di ricerca o didattici e, a tal fine, essere accessibile a tutti;
 - c. la legalità della circolazione di esemplari delle specie figuranti negli allegati I–III CITES deve essere attestata su etichette, in cataloghi o altri registri. Se tali esemplari sono ceduti a tempo determinato o indeterminato, è necessario tenerne un controllo.
 
@@ -300,11 +300,11 @@ Per il riconoscimento devono essere soddisfatte le seguenti condizioni:
 
 <sup>1</sup> Le istituzioni estere registrate presso il competente organo di gestione della CITES sono considerate riconosciute.
 
-<sup>2</sup> Le istituzioni situate negli Stati che non sono parte contraente della CITES[^24] possono essere riconosciute dall’USAV d’intesa con il Segretariato della CITES.
+<sup>2</sup> Le istituzioni situate negli Stati che non sono parte contraente della CITES[^25] possono essere riconosciute dall’USAV d’intesa con il Segretariato della CITES.
 
 ###### Art. 27 Deroghe all’obbligo di autorizzazione per le specie di cui agli allegati II e III CITES
 
-Se le condizioni di cui allʼarticolo 8 capoverso 2 LF-CITES sono adempiute, il DFI può prevedere deroghe all’obbligo di autorizzazione all’importazione e al transito di esemplari di specie di cui agli allegati II e III CITES[^25].
+Se le condizioni di cui allʼarticolo 8 capoverso 2 LF-CITES sono adempiute, il DFI può prevedere deroghe all’obbligo di autorizzazione all’importazione e al transito di esemplari di specie di cui agli allegati II e III CITES[^26].
 
 # Capitolo 5: Esecuzione
 
@@ -320,11 +320,11 @@ Se le condizioni di cui allʼarticolo 8 capoverso 2 LF-CITES sono adempiute, il 
 
 ## Sezione 2: Controlli e misure all’atto dell’importazione, del transito e dell’esportazione
 
-###### Art. 29 Compiti dellʼAFD e dell’ufficio designato dall’USAV
+###### Art. 29 Compiti dellʼUDSC e dell’ufficio designato dall’USAV
 
 <sup>1</sup>
 
-L’AFD:
+L’UDSC:
 
 - a. dichiara le partite in importazione al competente organo di controllo, sempreché sia previsto un controllo secondo l’articolo 30 capoverso 1; e
 - b. riscuote le tasse per le partite in importazione dichiarate, esclusi quelli per il controllo di piante vive provenienti dallʼUnione europea (art. 40 cpv. 2 lett. c).
@@ -343,9 +343,9 @@ All’atto dell’importazione in un’enclave doganale svizzera, del transito a
 
 <sup>2</sup> Le partite che non sono controllate presso gli uffici devono essere presentate all’organo di controllo competente entro due giorni lavorativi dalla dichiarazione, se ciò viene disposto dall’USAV. Le partite possono essere modificate prima del controllo soltanto se necessario per il benessere degli animali vivi e delle piante vive.
 
-<sup>3</sup> L’USAV può concordare con i destinatari autorizzati di cui all’articolo 101 dell’ordinanza del 1° novembre 2006[^26] sulle dogane e con i depositari di cui all’articolo 52 capoverso 1 LD[^27] i controlli da effettuare e il luogo del controllo. Nell’accordo è stabilito come depositare o custodire gli esemplari fino al momento del controllo e quali informazioni devono essere registrate.
+<sup>3</sup> L’USAV può concordare con i destinatari autorizzati di cui all’articolo 101 dell’ordinanza del 1° novembre 2006[^27] sulle dogane e con i depositari di cui all’articolo 52 capoverso 1 LD[^28] i controlli da effettuare e il luogo del controllo. Nell’accordo è stabilito come depositare o custodire gli esemplari fino al momento del controllo e quali informazioni devono essere registrate.
 
-<sup>4</sup> D’intesa con l’AFD, l’USAV può affidare agli organi delle dogane il controllo della documentazione e delle partite.
+<sup>4</sup> D’intesa con l’UDSC, l’USAV può affidare agli organi delle dogane il controllo della documentazione e delle partite.
 
 ###### Art. 31 Controllo delle partite in transito
 
@@ -353,7 +353,7 @@ Gli organi di controllo ispezionano le partite in transito a campione o in caso 
 
 ###### Art. 32 Controllo delle partite in esportazione
 
-<sup>1</sup> L’AFD controlla la documentazione relativa alle partite in esportazione. Certifica lʼesportazione se ritenuta regolare.
+<sup>1</sup> L’UDSC controlla la documentazione relativa alle partite in esportazione. Certifica lʼesportazione se ritenuta regolare.
 
 <sup>2</sup> All’atto dell’esportazione da un’enclave doganale svizzera il controllo documentale è effettuato dall’ufficio designato dall’USAV.
 
@@ -363,11 +363,11 @@ Gli organi di controllo ispezionano le partite in transito a campione o in caso 
 
 <sup>1</sup> Le partite provenienti dall’estero e depositate in depositi franchi doganali o in depositi doganali aperti sono controllate secondo le disposizioni relative all’importazione.
 
-<sup>2</sup> La persona soggetta all’obbligo di dichiarazione deve dichiarare le partite all’AFD al momento del loro immagazzinamento e presentare le autorizzazioni e i certificati richiesti.
+<sup>2</sup> La persona soggetta all’obbligo di dichiarazione deve dichiarare le partite all’UDSC al momento del loro immagazzinamento e presentare le autorizzazioni e i certificati richiesti.
 
 <sup>3</sup> Gli organi di controllo ispezionano le partite depositate o in uscita dal deposito a campione o in caso di sospetto. I controlli possono comprendere un controllo documentale, un controllo d’identità e un controllo fisico.
 
-<sup>4</sup> Alle partite trasferite all’estero da un deposito franco doganale o da un deposito doganale aperto si applica l’articolo 32 capoversi 1 e 3. La persona soggetta a dichiarazione deve presentare le autorizzazioni e i certificati richiesti all’AFD all’atto della dichiarazione in vista della procedura di transito.
+<sup>4</sup> Alle partite trasferite all’estero da un deposito franco doganale o da un deposito doganale aperto si applica l’articolo 32 capoversi 1 e 3. La persona soggetta a dichiarazione deve presentare le autorizzazioni e i certificati richiesti all’UDSC all’atto della dichiarazione in vista della procedura di transito.
 
 ###### Art. 34 Contestazioni
 
@@ -390,7 +390,7 @@ Gli organi di controllo sequestrano esemplari:
 - a. nei casi di cui all’articolo 15 capoverso 1 lettere a–e LF-CITES;
 - b. se manca l’autorizzazione richiesta secondo la LCP e un respingimento per motivi di protezione degli animali non è ragionevolmente sostenibile o se gli esemplari non sono stati dichiarati o esibiti agli organi di controllo.
 
-<sup>2</sup> In caso di transito per aeroporti nazionali sequestrano esemplari di cui all’allegato I CITES[^28] o animali vivi se sono riscontrate irregolarità.
+<sup>2</sup> In caso di transito per aeroporti nazionali sequestrano esemplari di cui all’allegato I CITES[^29] o animali vivi se sono riscontrate irregolarità.
 
 <sup>3</sup> Possono fissare alla persona responsabile un congruo termine per permetterle di rimediare alle irregolarità che hanno comportato la contestazione.
 
@@ -418,19 +418,19 @@ L’USAV confisca esemplari sequestrati:
 L’USAV:
 
 - a. previa consultazione e alle spese dello Stato esportatore rinvia a quest’ultimo gli esemplari confiscati;
-- b. trasferisce gli esemplari confiscati in una struttura designata dall’USAV o in un altro luogo adeguato e conforme agli scopi della CITES[^29];
+- b. trasferisce gli esemplari confiscati in una struttura designata dall’USAV o in un altro luogo adeguato e conforme agli scopi della CITES[^30];
 - c. aliena gli esemplari confiscati, se ciò è consentito dalla CITES; oppure
 - d. elimina gli esemplari confiscati, se il loro respingimento allo Stato di esportazione o la loro alienazione sono impossibili e se il loro immagazzinamento e la loro custodia sono inopportuni o impraticabili.
 
 <sup>4</sup> Quando esemplari confiscati sono alienati, il ricavato deve essere utilizzato per finanziare progetti di ricerca e interventi intesi a raggiungere gli scopi della CITES, se possibile nei Paesi di origine degli esemplari in questione.
 
-<sup>5</sup> L’eliminazione degli esemplari sequestrati o confiscati è disciplinata dall’ordinanza del 25 maggio 2011[^30] concernente l’eliminazione dei sottoprodotti di origine animale.
+<sup>5</sup> L’eliminazione degli esemplari sequestrati o confiscati è disciplinata dall’ordinanza del 25 maggio 2011[^31] concernente l’eliminazione dei sottoprodotti di origine animale.
 
 ## Sezione 4: Organizzazione esecutiva
 
 ###### Art. 40 USAV
 
-<sup>1</sup> L’organo di gestione secondo l’articolo IX paragrafo 1 lettera a CITES[^31] è l’USAV.
+<sup>1</sup> L’organo di gestione secondo l’articolo IX paragrafo 1 lettera a CITES[^32] è l’USAV.
 
 <sup>2</sup>
 
@@ -450,7 +450,7 @@ L’USAV:
 - f. informa il pubblico circa l’attuazione della CITES e, mediante tali informazioni, promuove una consapevolezza del pubblico per le questioni della conservazione delle specie negli scambi internazionali; e
 - g. può designare esperti che gli organi di controllo possono consultare in singoli casi.
 
-<sup>3</sup> D’intesa con l’Ufficio federale dell’agricoltura, l’USAV emana istruzioni all’attenzione del Servizio fitosanitario federale, conformemente all’articolo 102 dell’ordinanza del 31 ottobre 2018[^32] sulla salute dei vegetali.[^33]
+<sup>3</sup> D’intesa con l’Ufficio federale dell’agricoltura, l’USAV emana istruzioni all’attenzione del Servizio fitosanitario federale, conformemente all’articolo 102 dell’ordinanza del 31 ottobre 2018[^33] sulla salute dei vegetali.[^34]
 
 ###### Art. 41 Organi di controllo
 
@@ -460,10 +460,10 @@ Gli organi di controllo sono:
 
 - a. l’USAV;
 - b. il Servizio fitosanitario federale;
-- c. l’AFD;
+- c. l’UDSC;
 - d. i servizi veterinari cantonali, i veterinari cantonali, nonché altre organizzazioni o persone di diritto privato o pubblico a cui vengono assegnati compiti esecutivi dal DFI.
 
-<sup>2</sup> A fini esecutivi, l’AFD può avvalersi della collaborazione degli altri organi di controllo di cui al capoverso 1.
+<sup>2</sup> A fini esecutivi, l’UDSC può avvalersi della collaborazione degli altri organi di controllo di cui al capoverso 1.
 
 ###### Art. 42 Commissione tecnica
 
@@ -475,7 +475,7 @@ Gli organi di controllo sono:
 
 ###### Art. 43 Tasse
 
-Le tasse sono stabilite secondo l’ordinanza del 30 ottobre 1985[^34] sulle tasse dell’USAV.
+Le tasse sono stabilite secondo l’ordinanza del 30 ottobre 1985[^35] sulle tasse dell’USAV.
 
 ###### Art. 44 Costi delle misure adottate in presenza di irregolarità
 
@@ -523,7 +523,7 @@ La registrazione di dati nel sistema d’informazione compete:
 - a. all’USAV;
 - b. al Servizio fitosanitario federale;
 - c. alle organizzazioni e alle persone di diritto privato o pubblico incaricati di compiti esecutivi;
-- d. alle persone e alle imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^35] che vengono riesportati;
+- d. alle persone e alle imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^36] che vengono riesportati;
 - e. alle persone e alle imprese che presentano domande di autorizzazione alla riesportazione mediante il sistema d’informazione.
 
 ###### Art. 49 Dati concernenti l’importazione e il transito
@@ -548,7 +548,7 @@ Il sistema d’informazione contiene i seguenti dati concernenti l’importazion
 
 <sup>3</sup> I collaboratori del Servizio fitosanitario federale incaricati dell’esecuzione della LF-CITES e le organizzazioni e persone di diritto privato o pubblico a cui sono affidati compiti esecutivi possono consultare mediante procedura di richiamo i dati di cui al capoverso 1 lettera b di cui necessitano per lo svolgimento dei loro compiti. Possono registrare nel sistema d’informazione le decisioni emesse nel quadro del controllo delle partite destinate all'importazione o al transito e consultarle mediante procedura di richiamo.
 
-<sup>4</sup> Le persone e le imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^36] che sono riesportati possono consultare mediante procedura di richiamo i dati di cui al capoverso 1 lettera e da esse registrati.
+<sup>4</sup> Le persone e le imprese che importano a titolo professionale esemplari di cui agli allegati I–III CITES[^37] che sono riesportati possono consultare mediante procedura di richiamo i dati di cui al capoverso 1 lettera e da esse registrati.
 
 ###### Art. 50 Dati concernenti l’esportazione e la riesportazione
 
@@ -607,7 +607,7 @@ L’USAV provvede affinché siano rispettate le disposizioni in materia di prote
 
 ###### Art. 54 Diritti delle persone interessate
 
-<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione, in particolare i diritti d’accesso, di rettifica e di cancellazione dei dati, sono retti dalla legge federale del 19 giugno 1992[^37] sulla protezione dei dati.
+<sup>1</sup> I diritti delle persone i cui dati sono trattati nel sistema d’informazione, in particolare i diritti d’accesso, di rettifica e di cancellazione dei dati, sono retti dalla legge federale del 19 giugno 1992[^38] sulla protezione dei dati.
 
 <sup>2</sup> Se le persone interessate vogliono far valere i loro diritti, devono comprovare la loro identità e presentare una domanda scritta all’USAV.
 
@@ -617,11 +617,11 @@ La rettifica dei dati inesatti spetta a chi ha inserito i dati nel sistema d’i
 
 ###### Art. 56 Sicurezza informatica
 
-Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 9 dicembre 2011[^38] sull’informatica nell’Amministrazione federale.
+Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 9 dicembre 2011[^39] sull’informatica nell’Amministrazione federale.
 
 ###### Art. 57 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati avviene secondo le disposizioni della legge del 26 giugno 1998[^39] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati avviene secondo le disposizioni della legge del 26 giugno 1998[^40] sull’archiviazione.
 
 <sup>2</sup> I dati relativi alle autorizzazioni rilasciate e agli esemplari confiscati non sono cancellati. I dati concernenti domande respinte e decisioni relative a misure amministrative sono cancellati dopo 30 anni
 
@@ -649,52 +649,53 @@ Allegato
 
 I
 
-L’ordinanza del 18 aprile 2007[^40] sulla conservazione delle specie è abrogata.
+L’ordinanza del 18 aprile 2007[^41] sulla conservazione delle specie è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^41]
+…[^42]
 
 [^1]: RS 453
 [^2]: RS 922.0
 [^3]: RS 923.0
 [^4]: RS 0.453
 [^5]: RS 0.453
-[^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: RS 631.0
-[^8]: RS 0.453
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: RS 631.0
 [^9]: RS 0.453
 [^10]: RS 0.453
-[^11]: RS 455
-[^12]: RS 0.453
+[^11]: RS 0.453
+[^12]: RS 455
 [^13]: RS 0.453
 [^14]: RS 0.453
 [^15]: RS 0.453
 [^16]: RS 0.453
-[^17]: RS 455
+[^17]: RS 0.453
 [^18]: RS 455
-[^19]: RS 922.01
-[^20]: RS 923.01
-[^21]: RS 0.453
+[^19]: RS 455
+[^20]: RS 922.01
+[^21]: RS 923.01
 [^22]: RS 0.453
 [^23]: RS 0.453
 [^24]: RS 0.453
 [^25]: RS 0.453
-[^26]: RS 631.01
-[^27]: RS 631.0
-[^28]: RS 0.453
+[^26]: RS 0.453
+[^27]: RS 631.01
+[^28]: RS 631.0
 [^29]: RS 0.453
-[^30]: RS 916.441.22
-[^31]: RS 0.453
-[^32]: RS 916.20
-[^33]: Nuovo testo giusta il n. 1 dell’all. 8 all’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^34]: RS 916.472
-[^35]: RS 0.453
+[^30]: RS 0.453
+[^31]: RS 916.441.22
+[^32]: RS 0.453
+[^33]: RS 916.20
+[^34]: Nuovo testo giusta l’all. 8 n. 1 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^35]: RS 916.472
 [^36]: RS 0.453
-[^37]: RS 235.1
-[^38]: RS 172.010.58
-[^39]: RS 152.1
-[^40]: [RU 2007 2661, 2008 4619, 2011 553]
-[^41]: Le mod. possono essere consultate alla RU 2013 3111.
+[^37]: RS 0.453
+[^38]: RS 235.1
+[^39]: RS 172.010.58
+[^40]: RS 152.1
+[^41]: [RU 2007 2661, 2008 4619, 2011 553]
+[^42]: Le mod. possono essere consultate alla RU 2013 3111.
