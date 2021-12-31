@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20210701-it-xml-2.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20220101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle indennità di perdita di guadagno
 
 (Legge sulle indennità di perdita di guadagno, LIPG)[^1]
 
-del 25 settembre 1952 (Stato 1° luglio 2021)
+del 25 settembre 1952 (Stato 1° gennaio 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -511,73 +511,73 @@ I Cantoni rispondono dei danni subiti dall’ordinamento delle indennità per pe
 
 <sup>1</sup> La presente legge è applicata dagli organi dell’assicurazione vecchiaia e superstiti con la collaborazione dei contabili degli stati maggiori e delle unità militari. Per la protezione civile l’applicazione avviene con la collaborazione dei contabili degli organi di protezione; per il servizio civile con la collaborazione dell’Ufficio federale del servizio civile[^94] e degli istituti d’impiego.[^95]
 
-<sup>2</sup> Per quanto la presente legge non disponga altrimenti, si applicano per analogia le disposizioni della LAVS[^96] concernenti i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle casse e il controllo dei datori di lavoro, l’Ufficio centrale di compensazione e il numero d’assicurato. La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della LAVS è retta dagli articoli 78 LPGA[^97] e, per analogia, 52, 70 e 71*a* della LAVS.[^98]
+<sup>2</sup> Per quanto la presente legge non disponga altrimenti, si applicano per analogia le disposizioni della LAVS[^96] concernenti i datori di lavoro, le casse di compensazione, il regolamento dei conti e dei pagamenti, la contabilità, la revisione delle casse e il controllo dei datori di lavoro, l’Ufficio centrale di compensazione e il numero AVS[^97]. La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della LAVS è retta dagli articoli 78 LPGA[^98] e, per analogia, 52, 70 e 71*a* della LAVS.[^99]
 
-<sup>3</sup> In deroga all’articolo 78 LPGA, la responsabilità dei contabili degli stati maggiori e delle unità militari è sottoposta alla legge militare del 3 febbraio 1995[^99], quella dei contabili dell’organizzazione di protezione sottostà alla legge del 17 giugno 1994[^100] sulla protezione civile.[^101]
+<sup>3</sup> In deroga all’articolo 78 LPGA, la responsabilità dei contabili degli stati maggiori e delle unità militari è sottoposta alla legge militare del 3 febbraio 1995[^100], quella dei contabili dell’organizzazione di protezione sottostà alla legge del 17 giugno 1994[^101] sulla protezione civile.[^102]
 
-###### Art. 22[^102] Copertura delle spese di amministrazione
+###### Art. 22[^103] Copertura delle spese di amministrazione
 
-A copertura delle loro spese di amministrazione, le casse di compensazione prelevano speciali contributi dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente e dalle persone che non esercitano un’attività lucrativa ad esse affiliate. Per le loro spese di amministrazione, alle casse potranno, inoltre, essere concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno[^103]. È applicabile l’articolo 69 della LAVS[^104].
+A copertura delle loro spese di amministrazione, le casse di compensazione prelevano speciali contributi dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente e dalle persone che non esercitano un’attività lucrativa ad esse affiliate. Per le loro spese di amministrazione, alle casse potranno, inoltre, essere concessi sussidi prelevati dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno[^104]. È applicabile l’articolo 69 della LAVS[^105].
 
-###### Art. 23 Vigilanza della Confederazione (art. 76 LPGA[^105])[^106]
+###### Art. 23 Vigilanza della Confederazione (art. 76 LPGA[^106])[^107]
 
-<sup>1</sup> L’articolo 72 della LAVS[^107] si applica per analogia.[^108]
+<sup>1</sup> L’articolo 72 della LAVS[^108] si applica per analogia.[^109]
 
-<sup>2</sup> La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^109] ...[^110] istituisce nel suo seno una sottocommissione incaricata di dare parere al Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
+<sup>2</sup> La Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^110] ...[^111] istituisce nel suo seno una sottocommissione incaricata di dare parere al Consiglio federale sulle questioni concernenti l’esecuzione e lo sviluppo ulteriore dell’ordinamento delle indennità per perdita di guadagno. La sottocommissione ha diritto di presentare, di propria iniziativa, proposte al Consiglio federale.
 
 # Capo terzo: Contenzioso e disposizioni penali
 
-###### Art. 24[^111] Particolarità concernenti il contenzioso
+###### Art. 24[^112] Particolarità concernenti il contenzioso
 
-<sup>1</sup> In deroga all’articolo 58 capoverso 1 LPGA[^112], i ricorsi contro decisioni delle casse cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo della cassa di compensazione.
+<sup>1</sup> In deroga all’articolo 58 capoverso 1 LPGA[^113], i ricorsi contro decisioni delle casse cantonali di compensazione sono giudicati dal tribunale delle assicurazioni del luogo della cassa di compensazione.
 
-<sup>2</sup> In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85<sup>bis</sup> capoversi 2 e 3 LAVS[^113] è applicabile per analogia.[^114]
+<sup>2</sup> In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85<sup>bis</sup> capoversi 2 e 3 LAVS[^114] è applicabile per analogia.[^115]
 
 ###### Art. 25 Disposizioni penali
 
-Gli articoli 87 e 91 della LAVS[^115] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
+Gli articoli 87 e 91 della LAVS[^116] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
 # Capo quarto: Finanziamento
 
-###### Art. 26[^116] Regola
+###### Art. 26[^117] Regola
 
 I mezzi finanziari occorrenti per le prestazioni a norma della presente legge sono forniti:
 
-- a. dai supplementi ai contributi dovuti conformemente alla LAVS[^117];
+- a. dai supplementi ai contributi dovuti conformemente alla LAVS[^118];
 - b. dal Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno.
 
-###### Art. 27[^118] Supplementi ai contributi dell’assicurazione per la vecchiaia e per i superstiti
+###### Art. 27[^119] Supplementi ai contributi dell’assicurazione per la vecchiaia e per i superstiti
 
-<sup>1</sup> Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro di cui agli articoli 3 e 12 della LAVS[^119], eccettuate le persone assicurate secondo l’articolo 2 della LAVS.[^120]
+<sup>1</sup> Sono tenuti a pagare i contributi gli assicurati e i datori di lavoro di cui agli articoli 3 e 12 della LAVS[^120], eccettuate le persone assicurate secondo l’articolo 2 della LAVS.[^121]
 
-<sup>2</sup> Per il calcolo dei contributi sono applicabili per analogia le disposizioni della LAVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo non può eccedere 24 franchi[^121] all’anno. Il contributo massimo corrisponde a 50 volte il contributo minimo. I contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono graduati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e per i superstiti. In tale ambito è mantenuto il rapporto tra la percentuale summenzionata e il tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della LAVS. L’articolo 9<sup>bis</sup> della LAVS è applicabile per analogia.[^122]
+<sup>2</sup> Per il calcolo dei contributi sono applicabili per analogia le disposizioni della LAVS. Il Consiglio federale stabilisce l’ammontare dei contributi tenendo conto dell’articolo 28. Il contributo sul reddito di un’attività lucrativa non può tuttavia eccedere lo 0,5 per cento. Gli assicurati che non esercitano un’attività lucrativa pagano un contributo secondo le loro condizioni sociali. Il contributo minimo non può eccedere 24 franchi[^122] all’anno. Il contributo massimo corrisponde a 50 volte il contributo minimo. I contributi di questi assicurati e i contributi calcolati secondo la tavola scalare sono graduati nello stesso modo dei contributi dell’assicurazione per la vecchiaia e per i superstiti. In tale ambito è mantenuto il rapporto tra la percentuale summenzionata e il tasso non ridotto di contribuzione giusta l’articolo 8 capoverso 1 della LAVS. L’articolo 9<sup>bis</sup> della LAVS è applicabile per analogia.[^123]
 
-<sup>3</sup> I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della LAVS sono applicabili per analogia, comprese le deroghe alla LPGA[^123] che vi figurano.[^124]
+<sup>3</sup> I contributi sono prelevati quali supplementi a quelli dell’assicurazione per la vecchiaia e per i superstiti. Gli articoli 11 e 14–16 della LAVS sono applicabili per analogia, comprese le deroghe alla LPGA[^124] che vi figurano.[^125]
 
-###### Art. 28[^125] Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
+###### Art. 28[^126] Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno
 
 <sup>1</sup> Sotto la designazione «Fondo di compensazione dell’ordinamento delle indennità per perdita di guadagno» (Fondo di compensazione IPG), è costituito un fondo al quale sono accreditate o addebitate tutte le entrate e prestazioni a norma della presente legge.
 
 <sup>2</sup> Le liquidità e gli investimenti del Fondo di compensazione IPG non devono, di regola, scendere sotto un importo pari al 50 per cento delle uscite di un anno.
 
-<sup>3</sup> L’amministrazione del Fondo di compensazione IPG è retta dalla legge del 16 giugno 2017[^126] sui fondi di compensazione.
+<sup>3</sup> L’amministrazione del Fondo di compensazione IPG è retta dalla legge del 16 giugno 2017[^127] sui fondi di compensazione.
 
-# Capo quinto:[^127] Rapporto con il diritto europeo
+# Capo quinto:[^128] Rapporto con il diritto europeo
 
-###### Art. 28a[^128]
+###### Art. 28a[^129]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^129] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^130] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^130];
-- b. regolamento (CE) n. 987/2009[^131];
-- c. regolamento (CEE) n. 1408/71[^132];
-- d. regolamento (CEE) n. 574/72[^133].
+- a. regolamento (CE) n. 883/2004[^131];
+- b. regolamento (CE) n. 987/2009[^132];
+- c. regolamento (CEE) n. 1408/71[^133];
+- d. regolamento (CEE) n. 574/72[^134].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^134] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^135] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -588,23 +588,23 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-# Capo sesto: Disposizioni finali e transitorie[^135]
+# Capo sesto: Disposizioni finali e transitorie[^136]
 
-###### Art. 29[^136] Disposizioni applicabili
+###### Art. 29[^137] Disposizioni applicabili
 
-Le disposizioni della LAVS[^137] concernenti il trattamento di dati personali, l’assunzione delle spese e le tasse postali sono applicabili per analogia.
+Le disposizioni della LAVS[^138] concernenti il trattamento di dati personali, l’assunzione delle spese e le tasse postali sono applicabili per analogia.
 
-###### Art. 29a[^138] Comunicazione di dati
+###### Art. 29a[^139] Comunicazione di dati
 
-<sup>1</sup> Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33 LPGA[^139], alle autorità incaricate di applicare la legge federale del 12 giugno 1959[^140] sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale legge.
+<sup>1</sup> Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33 LPGA[^140], alle autorità incaricate di applicare la legge federale del 12 giugno 1959[^141] sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale legge.
 
-<sup>2</sup> Per il resto è applicabile per analogia l’articolo 50*a* della LAVS[^141], incluse le deroghe alla LPGA.
+<sup>2</sup> Per il resto è applicabile per analogia l’articolo 50*a* della LAVS[^142], incluse le deroghe alla LPGA.
 
-###### Art. 30[^142]
+###### Art. 30[^143]
 
-###### Art. 31[^143]
+###### Art. 31[^144]
 
-###### Art. 32[^144]
+###### Art. 32[^145]
 
 ###### Art. 33 Adattamento dei decreti cantonali e dei regolamenti delle casse
 
@@ -614,13 +614,13 @@ I decreti cantonali concernenti l’istituzione delle casse cantonali di compens
 
 <sup>1</sup> La presente legge entra in vigore il 1° gennaio 1953.
 
-<sup>2</sup> ...[^145]
+<sup>2</sup> ...[^146]
 
 <sup>3</sup> Il Consiglio federale è incaricato di eseguire la presente legge ed emana le disposizioni necessarie.
 
-# Disposizione finale della modifica del 20 marzo 1981[^146]
+# Disposizione finale della modifica del 20 marzo 1981[^147]
 
-# Disposizioni finali della modifica del 3 ottobre 2003[^147]
+# Disposizioni finali della modifica del 3 ottobre 2003[^148]
 
 ## 1. Indennità per chi presta servizio
 
@@ -734,54 +734,55 @@ Le nuove disposizioni si applicano anche nei casi in cui il parto avviene durant
 [^94]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2019.
 [^95]: Per. introdotto dall’art. 93 della LF del 23 mar. 1962 sulla protezione civile (RU 1962 1131; FF 1961 1417). Nuovo testo giusta il n. II 2 della LF del 3 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 1093; FF 2008 2255).
 [^96]: RS 831.10
-[^97]: RS 830.1
-[^98]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^99]: RS 510.10
-[^100]: [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1]. Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
-[^101]: Introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^102]: Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
-[^103]: Nuova denominazione giusta il n. II lett. a della LF del 18 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109). Di detta mod. è tenuto conto in tutto il presente testo.
-[^104]: RS 831.10
-[^105]: RS 830.1
-[^106]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^107]: RS 831.10
-[^108]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^109]: Nuova denominazione giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393; FF 1985 I 653).
-[^110]: Parte di per. abrogata dal n. I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999 (RU 1999 1571; FF 1998 2695).
-[^111]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^112]: RS 830.1
-[^113]: RS 831.10
-[^114]: Nuovo testo giusta dall’all. n. 113 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^115]: RS 831.10
-[^116]: Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
-[^117]: RS 831.10
-[^118]: Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
-[^119]: RS 831.10
-[^120]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^121]: Contributo giusta l’art. 9 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, nel testo della mod. del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4683).
-[^122]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
-[^123]: RS 830.1
-[^124]: Introdotto dal n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120; FF 1968 I 671). Nuovo testo del per. giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
-[^125]: Nuovo testo giusta l’all. n. II 6 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
-[^126]: RS 830.2
-[^127]: Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
-[^128]: Nuovo testo giusta l’all. n. 8 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^129]: RS 0.142.112.681
-[^130]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^131]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^132]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^133]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^134]: RS 0.632.31
-[^135]: Originario Capo quinto.
-[^136]: Nuovo testo giusta l’all. n. 8 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^137]: RS 831.10
-[^138]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
-[^139]: RS 830.1
-[^140]: RS 661
-[^141]: RS 831.10
-[^142]: Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109).
-[^143]: Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^144]: Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1967 II 249).
-[^145]: Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 177).
-[^146]: RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^147]: RU 2005 1429; FF 2002 6998, 2003 1032 2595
+[^97]: Nuova espr. giusta l’all. n. 34 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^98]: RS 830.1
+[^99]: Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^100]: RS 510.10
+[^101]: [RU 1994 2626, 1995 1227 all. n. 9, 1996 1445 all. n. 14. RU 2003 4187 art. 76 n. 1]. Vedi ora la LF del 4 ott. 2002 sulla protezione della popolazione e sulla protezione civile (RS 520.1).
+[^102]: Introdotto dall’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^103]: Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
+[^104]: Nuova denominazione giusta il n. II lett. a della LF del 18 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109). Di detta mod. è tenuto conto in tutto il presente testo.
+[^105]: RS 831.10
+[^106]: RS 830.1
+[^107]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^108]: RS 831.10
+[^109]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^110]: Nuova denominazione giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° gen. 1988 (RU 1987 1393; FF 1985 I 653).
+[^111]: Parte di per. abrogata dal n. I della LF del 18 dic. 1998, con effetto dal 1° lug. 1999 (RU 1999 1571; FF 1998 2695).
+[^112]: Nuovo testo giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^113]: RS 830.1
+[^114]: RS 831.10
+[^115]: Nuovo testo giusta dall’all. n. 113 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^116]: RS 831.10
+[^117]: Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
+[^118]: RS 831.10
+[^119]: Nuovo testo giusta il n. I della LF del 6 mar. 1959, in vigore dal 1° gen. 1960 (RU 1959 565; FF 1958 975).
+[^120]: RS 831.10
+[^121]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+[^122]: Contributo giusta l’art. 9 dell’O 21 del 14 ott. 2020 sugli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI/IPG, nel testo della mod. del 21 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4683).
+[^123]: Nuovo testo giusta l’all. n. 6 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione), in vigore dal 1° gen. 2012 (RU 2011 4745; FF 2011 497).
+[^124]: RS 830.1
+[^125]: Introdotto dal n. VII della LF del 4 ott. 1968 che modifica quella sull’AVS (RU 1969 120; FF 1968 I 671). Nuovo testo del per. giusta l’all. n. 14 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 178 766, 1994 V 897, 1999 3896).
+[^126]: Nuovo testo giusta l’all. n. II 6 della LF del 16 giu. 2017 sui fondi di compensazione, in vigore dal 1° gen. 2019 (RU 2017 7563; FF 2016 255).
+[^127]: RS 830.2
+[^128]: Introdotto dal n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005 (RU 2005 1429; FF 2002 6713, 2003 1014 2529).
+[^129]: Nuovo testo giusta l’all. n. 8 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^130]: RS 0.142.112.681
+[^131]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^132]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^133]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^134]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^135]: RS 0.632.31
+[^136]: Originario Capo quinto.
+[^137]: Nuovo testo giusta l’all. n. 8 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^138]: RS 831.10
+[^139]: Introdotto dal n. I della LF del 23 giu. 2000 (RU 2000 2770; FF 2000 205). Nuovo testo giusta il n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453; FF 2002 715).
+[^140]: RS 830.1
+[^141]: RS 661
+[^142]: RS 831.10
+[^143]: Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 109).
+[^144]: Abrogato dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^145]: Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del CO (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1967 II 249).
+[^146]: Abrogato dal n. I della LF del 18 dic. 1968, con effetto dal 1° gen. 1969 (RU 1969 319; FF 1968 II 177).
+[^147]: RU 1982 1676 all. n. 3; FF 1976 III 155. Abrogate dal n. II 45 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^148]: RU 2005 1429; FF 2002 6998, 2003 1032 2595
