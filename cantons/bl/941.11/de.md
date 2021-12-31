@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/17913/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/221688/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "pdf"
 ---
@@ -14,13 +14,11 @@ format: "pdf"
 941.11
 
 Altersbetreuungs- und Pflegeverordnung (APV)
-Vom 20. März 2018 (Stand 1. Januar 2020)
-
+Vom 20. März 2018 (Stand 1. Januar 2022)
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 19841) und §§ 6, 11, 13, 14, 17, 31, 34, 36, 42 und 47 des Altersbetreuungsund Pflegegesetzes vom 16. November 20172),
 beschliesst:
-
 1 Bewilligung, Aufsicht und Qualität
 § 1
 Bewilligungsgesuch für stationäre Einrichtungen
@@ -73,7 +71,7 @@ Bewilligungsgesuch für ambulante Einrichtungen
 1
 Das Gesuch um Erteilung einer Betriebsbewilligung für eine Organisation der
 spitalexternen Krankenpflege (Spitex) oder einer intermediären Einrichtung
-nach dem Altersbetreuungs-und Pflegegesetz 2) muss folgende Angaben und
+nach dem Altersbetreuungs-und Pflegegesetz 4) muss folgende Angaben und
 Unterlagen enthalten:
 a.
 Angaben über die Rechtsform der Organisation sowie gegebenenfalls
@@ -113,7 +111,7 @@ Fachexpertinnen und -experten beizuziehen.
 3
 Der Betrieb darf erst aufgenommen werden, wenn die Bewilligung vorliegt.
 
-2) GS 2018.005, SGS 941
+4) GS 2018.005, SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -165,7 +163,7 @@ GS 2018.020
 Qualitätssicherung
 1
 Solange die Qualitätskommissionen nach § 11 des Altersbetreuungs- und
-Pflegegesetzes1) keine Anträge bezüglich der Grundanforderungen an die
+Pflegegesetzes5) keine Anträge bezüglich der Grundanforderungen an die
 Qualität gestellt haben, müssen die Leistungserbringer ein Qualitätssicherungssystem auf folgenden Grundlagen nachweisen und die entsprechenden
 Qualitätskontrollen durchführen lassen:
 a.
@@ -205,7 +203,7 @@ Die ambulanten Leistungserbringer (Spitex-Organisationen und Pflegefachpersonen 
 Mai die Kosten- und Leistungsdaten in vorgegebener Form an die Direktion
 einzureichen.
 
-1) GS 2018.005, SGS 941
+5) GS 2018.005, SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -226,14 +224,14 @@ die
 Leistungsstatistik
 gemäss
 der
-Erfassungsmethodik der Fachgruppe Monitoring APH vom Dezember 20191). *
+Erfassungsmethodik der Fachgruppe Monitoring APH vom November 20216). *
 2
 Sie lassen sich die Einhaltung der Erfassungsmethodik durch eine akkreditierte Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, bis Ende Mai des Folgejahres ein. *
 § 11
 Verspätete oder unvollständige Einreichung
 1
 Die Direktion kann für ihren Aufwand aufgrund verspätet oder unvollständig
-eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung vom 15. Dezember 20152) über die
+eingereichter Dokumente und Daten eine Gebühr nach dem Ansatz für Kontrollen und Inspektionen gemäss Verordnung vom 15. Dezember 20157) über die
 Gebühren der Volkswirtschafts- und Gesundheitsdirektion im Gesundheitsbereich erheben.
 
 3 Beiträge an Projekte für betreutes Wohnen und integrierte Versorgung
@@ -256,9 +254,9 @@ Es besteht kein Rechtsanspruch auf Beiträge.
 Gesuch
 1
 Beitragsgesuche sind der Direktion einzureichen.
-1) https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-gesundheit/
-alter/pflegefinanzierung/pflegefinanzierung-dateien/2020_VO-Erfassungsmethodik-APH_B3-EM.pdf
-2) GS 2015.088, SGS 143.51
+6) Linkadresse:
+https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amtfur-gesundheit/alter/pflegefinanzierung/stationaer-alters-und-pflegeheime/dateien-stationaere-pflegefinanzierung/erfassungsmethodik-aktuell.pdf
+7) GS 2015.088, SGS 143.51
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -268,8 +266,6 @@ GS 2018.020
 
 941.11
 
-2
-
 Das Gesuch muss alle zur Beurteilung notwendigen Unterlagen enthalten,
 insbesondere:
 a.
@@ -278,6 +274,8 @@ b.
 Projektorganisation und Trägerschaft;
 c.
 Finanzierung.
+2
+
 § 14
 Fachkommission
 1
@@ -317,44 +315,36 @@ die fehlenden finanziellen Mittel anderweitig nachgewiesen sind.
 
 GS 2018.020
 
+7
+
 941.11
 
-7
 5 Schlussbestimmungen
-
 § 18
 Übergangsbestimmung betreffend Betriebsbewilligungen
 1
-Betriebsbewilligungen, welche vor dem Inkrafttreten des Altersbetreuungsund Pflegegesetzes1) erteilt wurden, bleiben bis zum Ablauf ihrer Befristung
+Betriebsbewilligungen, welche vor dem Inkrafttreten des Altersbetreuungsund Pflegegesetzes8) erteilt wurden, bleiben bis zum Ablauf ihrer Befristung
 gültig.
 2
-Institutionen, welche ihren Betrieb vor dem Inkrafttreten des Altersbetreuungs- und Pflegegesetzes2) aufgenommen haben und neu einer Betriebsbewilligung bedürfen, sind verpflichtet, innerhalb 1 Jahres ab diesem Zeitpunkt eine
+Institutionen, welche ihren Betrieb vor dem Inkrafttreten des Altersbetreuungs- und Pflegegesetzes9) aufgenommen haben und neu einer Betriebsbewilligung bedürfen, sind verpflichtet, innerhalb 1 Jahres ab diesem Zeitpunkt eine
 Betriebsbewilligung einzuholen.
 § 19
 Übergangsbestimmung betreffend Investitionsbeiträge
 1
-Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes 3)
-gelten die §§ 3-9 der Verordnung vom 5. Dezember 2006 4) zum Gesetz über
+Für Gesuche um Investitionsbeiträge sowie für die Verzinsung der Investitionsbeiträge nach §§ 47 und 49 des Altersbetreuungs- und Pflegegesetzes 10)
+gelten die §§ 3-9 der Verordnung vom 5. Dezember 2006 11) zum Gesetz über
 die Betreuung und Pflege im Alter in der Fassung vom 1. Januar 2017.
 2
 Bauliche Veränderungen an Objekten, die mit Investitionsbeiträgen nach
-§§ 17-21 des Gesetzes vom 20. Oktober 20055) über die Betreuung und Pflege
-im Alter oder § 47 des Altersbetreuungs- und Pflegegesetzes 6) mitfinanziert
+§§ 17-21 des Gesetzes vom 20. Oktober 200512) über die Betreuung und Pflege im Alter oder § 47 des Altersbetreuungs- und Pflegegesetzes 13) mitfinanziert
 worden sind, müssen der Direktion vor Baubeginn gemeldet werden.
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-GS 2018.005, SGS 941
-GS 2018.005, SGS 941
-GS 2018.005, SGS 941
-GS 35.1064, SGS 941.11
-GS 35.0828
-GS 2018.005, SGS 941
+8) GS 2018.005, SGS 941
+9) GS 2018.005, SGS 941
+10) GS 2018.005, SGS 941
+11) GS 35.1064, SGS 941.11
+12) GS 35.0828
+13) GS 2018.005, SGS 941
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -364,8 +354,8 @@ GS 2018.020
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -425,6 +415,16 @@ geändert
 
 GS 2019.072
 
+18.01.2022
+
+01.01.2022
+
+§ 10a Abs. 1
+
+geändert
+
+GS 2022.013
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -436,7 +436,7 @@ GS 2018.020
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -483,6 +483,16 @@ GS 2019.007
 geändert
 
 GS 2019.072
+
+§ 10a Abs. 1
+
+18.01.2022
+
+01.01.2022
+
+geändert
+
+GS 2022.013
 
 § 10a Abs. 2
 
