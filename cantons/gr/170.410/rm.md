@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192721/rm"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212397/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 170.410
 
 Ordinaziun dal persunal (OP)
-dals 12-12-2006 (versiun dals 01-01-2021)
+dals 12-12-2006 (versiun dals 01-01-2022)
 
-sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin la lescha davart la
-relaziun da lavur da las collavuraturas e dals collavuraturs dal chantun Grischun
-(lescha dal persunal, LP)2)
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala1) e sin la Lescha dal
+persunal2) *
 relaschada da la regenza ils 12 da december 2006
 
 1. Disposiziuns generalas
@@ -47,6 +46,7 @@ Il chantun promova l'egualitad da las schlattainas. El porscha cundiziuns genera
 che promovan l'egualitad dals salaris e la cumpatibilitad da la lavur cun la vita
 privata, sco uras da lavur flexiblas u pussaivladads da lavur a temp parzial, da
 homeoffice e da lavur mobila. *
+
 1)
 2)
 
@@ -90,8 +90,8 @@ Temp d'emprova
 Il temp d'emprova importa per regla:
 a)
 dudesch mais per las manadras e per ils manaders dals posts da servetsch, per
-lur substitutas e per lur substituts sco er per las secretarias e per ils secretaris
-dals departaments;
+lur substitutas e per lur substituts sco er per las secretarias generalas e per ils
+secretaris generals;
 b)
 sis mais per las ulteriuras collavuraturas e per ils ulteriurs collavuraturs a
 partir da la classa da salari 16;
@@ -292,27 +292,30 @@ objectiva da las plazzas en las classas da funcziun.
 3
 Per classifitgar las funcziuns en classas da funcziun è cumpetenta l'instanza
 d'engaschament en enclegientscha cun l'uffizi da persunal.
+Art. 13
+Classificaziuns pli autas e pli bassas, import actual dal salari
+1
+Dumondas per examinar, sche plazzas duain vegnir classifitgadas en autras classas
+da salari, ston per regla vegnir inoltradas fin la fin d'avrigl sin la via uffiziala al UP,
+e quai cun inditgar ils motivs e la nova classificaziun da las plazzas.
+2
+Davart classificaziuns pli autas e pli bassas decida l'instanza d'engaschament tenor
+l'artitgel 63 LP2) suenter avair tadlà il UP.
+3
+La nova classificaziun vala per regla a partir dal cumenzament da l'onn chalendar
+suandant.
 
 1)
+2)
 
+DG 170.400
 DG 170.400
 
 5
 
 170.410
-Art. 13
-Classificaziuns pli autas e pli bassas, import actual dal salari
-1
-Dumondas per examinar, sche plazzas duain vegnir classifitgadas en autras classas
-da salari, ston per regla vegnir inoltradas fin la fin d'avrigl sin la via uffiziala al UP, e
-quai cun inditgar ils motivs e la nova classificaziun da las plazzas.
-2
-Davart classificaziuns pli autas e pli bassas decida l'instanza d'engaschament tenor
-l'artitgel 63 LP1) suenter avair tadlà il UP.
-3
-La nova classificaziun vala per regla a partir dal cumenzament da l'onn chalendar
-suandant.
 4
+
 Sch'ina plazza vegn classifitgada per duas classas da salari u dapli pli bass, e quai
 senza influenza da la collavuratura u dal collavuratur, vegn per regla garantì l'import
 actual dal salari durant maximalmain tschintg onns. Sche la classificaziun pli bassa
@@ -345,14 +348,6 @@ resguardadas per la cumpensaziun.
 3
 Davart ina gulivaziun dals custs tranter posts da servetsch decida il departament
 suenter avair tadlà il UP.
-
-1)
-
-6
-
-DG 170.400
-
-170.410
 Art. 15
 Salari minimal
 1
@@ -369,7 +364,12 @@ resguardadas la scolaziun, l'experientscha professiunala, l'experientscha da la 
 sco er enconuschientschas ed abilitads spezialas en l'educaziun, en l'assistenza ed en
 l'organisaziun. Ulteriurs criteris èn la cumparegliaziun traversala interna, l'usit en la
 branscha e las cundiziuns sin il martgà da lavur.
+
+6
+
+170.410
 2
+
 La durada d'activitads precedentas suenter la scolaziun ch'è necessaria per la plazza
 vegn per regla messa a quint: *
 a)
@@ -399,16 +399,12 @@ proporziunalmain. En cas da mort vegn quintà il 13avel salari mensil fin e cun 
 mais da la mort.
 2
 Ils posts da servetsch pon reducir, stritgar u sistir il 13avel salari mensil suenter
-avair tadlà il UP. Las incaricas per preparar las decisiuns ston vegnir inoltradas al UP
-fin la fin da settember. *
+avair tadlà il UP. Las incaricas per preparar las decisiuns ston vegnir inoltradas al
+UP fin la fin da settember. *
 3
 A las emprendistas ed als emprendists sco er a las praticantas ed als praticants vegn
 pajà il 13avel salari mensil sut las medemas cundiziuns sco a las ulteriuras
 collavuraturas ed als ulteriurs collavuraturs.
-
-7
-
-170.410
 Art. 19
 Supplement da funcziun
 1
@@ -426,12 +422,23 @@ a)
 a la conjugala u al conjugal;
 b)
 a la partenaria registrada u al partenari registrà;
+
+1)
+2)
+
+DG 170.400
+DG 170.400
+
+7
+
+170.410
 c)
+d)
+e)
+
 a las parentas ed als parents en lingia directa u a fragliuns ch'èn vegnids
 sustegnids regularmain;
-d)
 als uffants tgirads u als geniturs da tgira ch'èn vegnids sustegnids regularmain;
-e)
 ad autras persunas ch'èn – quai ch'è cumprovà – vegnidas sustegnidas
 regularmain da la collavuratura defuncta u dal collavuratur defunct sin basa da
 disposiziuns legalas u da decisiuns giudizialas.
@@ -462,18 +469,7 @@ quels cas, en ils quals i vegn retratg in supplement per uffants.
 4
 Sch'il grad d'occupaziun importa main che 89 pertschient u en cas da congedis betg
 pajads da passa duas emnas per onn, vegn reducì il supplement correspundentamain.
-
-1)
-2)
-
-8
-
-DG 170.400
-DG 170.400
-
-170.410
 5
-
 Sche duas collavuraturas u sche dus collavuraturs en plazza parziala retiran il
 medem supplement social spezial, na dastga la summa totala betg surpassar il
 supplement entir.
@@ -491,6 +487,10 @@ Ils supplements per uffants ed ils supplements da chasada vegnan pajads a las
 collavuraturas agriculas ed als collavuraturs agriculs cun resalva dal dretg federal
 tenor ils medems criteris che valan er per las ulteriuras collavuraturas e per ils
 ulteriurs collavuraturs tenor ils artitgels 21 e 22.
+
+8
+
+170.410
 Art. 24
 Fond d'assistenza per il persunal
 1
@@ -527,10 +527,6 @@ per viadis da servetsch.
 2
 Per viadis da servetsch ston vegnir utilisads ils meds da transport publics, sche quai
 è pussaivel, cunvegnent ed economicamain giustifitgabel.
-
-9
-
-170.410
 Art. 26
 2. spesas d'alimentaziun e da pernottaziun
 1
@@ -557,6 +553,9 @@ Per marendas vegnan indemnisads fin 12 francs.
 Marendas pon vegnir messas a quint, sche l'absenza dura passa:
 a)
 11 uras e mo in past principal vegn mangià;
+9
+
+170.410
 b)
 7 uras ed i na vegnan mangiads nagins pasts principals.
 3
@@ -589,11 +588,7 @@ Art. 30
 1
 L'indemnisaziun per kilometer per viadis da servetsch cun l'auto importa 70 raps,
 per viadis da servetsch cun la moto u cun il velo a motor 30 raps.
-10
-
-170.410
 2
-
 Sin dumonda dal post da servetsch e suenter avair tadlà il UP po il departament
 permetter en cas excepziunals tariffas pli autas, sch'ils viadis da servetsch isan
 extraordinariamain fitg il vehichel tras circumstanzas spezialas.
@@ -614,6 +609,10 @@ Ils custs per autos a tschains e per sgols ston vegnir cumprovads.
 3
 Spesas da taxi vegnan indemnisadas, sche circumstanzas spezialas pretendan
 d'utilisar quest med da transport.
+
+10
+
+170.410
 Art. 32
 8. regulaziuns spezialas
 1
@@ -651,9 +650,6 @@ d'abunament e las taxas per discurs uffizials.
 5
 La regenza fixescha indemnisaziuns pauschalas per l'utilisaziun uffiziala da meds
 da telecommunicaziun privats e designescha l'instanza da permissiun.
-11
-
-170.410
 Art. 34
 
 Indemnisaziun dals custs da midada da chasa tar translocaziuns da
@@ -670,6 +666,10 @@ En cas gravants po il departament conceder indemnisaziuns pli autas suenter avai
 tadlà il UP.
 4
 Ils custs che vegnan mess a quint al chantun ston vegnir cumprovads.
+
+11
+
+170.410
 Art. 35
 Indemnisaziun da localitads da lavur privatas
 1
@@ -709,12 +709,7 @@ dretgira 80 pertschient,
 b)
 ad ulteriuras collavuraturas ed ad ulteriurs collavuraturs 60 pertschient
 dal salari cumplain inclusiv tut ils supplements.
-
-12
-
-170.410
 2
-
 Suenter avair tadlà il UP po il post da servetsch permetter servetschs militars
 voluntars, sch'i na dat nagins motivs da manaschi cunter quai.
 3
@@ -730,6 +725,10 @@ La part da la restituziun tenor l'alinea 3 sa drizza tenor la finiziun da l'ulti
 servetsch da promoziun e cumpiglia il salari da basa, ils supplements da funcziun ed
 ils supplements socials spezials, il 13avel salari mensil e contribuziuns ad
 instituziuns socialas senza l'indemnisaziun da la perdita da gudogn.
+
+12
+
+170.410
 Art. 37
 Indemnisaziun da la perdita da gudogn
 1
@@ -769,12 +768,7 @@ Pajament dal salari durant la malsogna
 Durant l'incapacitad da lavurar pervia da malsogna vegn pajà tut il salari cun tut ils
 supplements fin che la relaziun da lavur è finida, maximalmain dentant durant 24
 mais.
-
-13
-
-170.410
 2
-
 Sch'ina relaziun da lavur vegn schliada pervia d'in cumportament culpaivel d'ina
 collavuratura u d'in collavuratur, vegn reducì il dretg sin il pajament tenor l'alinea 1
 a 12 mais.
@@ -791,7 +785,12 @@ Congedi da recreaziun
 1
 Sin recumandaziun da la media u dal medi e suenter avair tadlà il UP po il
 departament conceder congedis da recreaziun pajads da normalmain fin duas emnas.
+
+13
+
+170.410
 2
+
 Per congedis da recreaziun ordinads tras la media u tras il medi valan las medemas
 disposiziuns sco per il pajament dal salari durant la malsogna.
 Art. 41
@@ -826,16 +825,9 @@ Pajament dal salari durant la gravidanza *
 1
 En cas d'ina incapacitad da lavurar pervia d'ina gravidanza valan l'artitgel 38 e
 l'artitgel 39 alinea 3 frasa 2 confurm al senn. *
-1)
-
-14
-
-CS 832.20
-
-170.410
 2
-
 …*
+3
 …*
 4
 …*
@@ -843,20 +835,24 @@ CS 832.20
 …*
 6
 …*
-3
-
 Art. 44
 Cassa da pensiun, repartiziun da las contribuziuns
 1
 Las contribuziuns a la cassa da pensiun vegnan repartidas tut tenor la vegliadetgna
 sco suonda tranter las collavuraturas ed ils collavuraturs e tranter l'administraziun
 chantunala: *
-vegliadetgna
-tenor la LPP1)
-(um/dunna)
 
+1)
+
+14
+
+CS 832.20
+
+170.410
+vegliadetgna
 contribuziun
-totala
+tenor la LPP (um/ totala
+dunna)
 pertschient *
 
 collavuraturas
@@ -868,29 +864,21 @@ pertschient *
 
 18–19 *
 
-2,50 *
+0,00 *
 
-1,25
+0,00 *
 
-1,25
+0,00 *
 
 20–24 *
 
-9,50 *
+14,00 *
 
-4,75 *
+7,00 *
 
-4,75 *
+7,00 *
 
 25–29 *
-
-13,00 *
-
-6,50 *
-
-6,50 *
-
-30–34 *
 
 15,00 *
 
@@ -898,7 +886,7 @@ pertschient *
 
 7,50 *
 
-35–39 *
+30–34 *
 
 17,00 *
 
@@ -906,57 +894,57 @@ pertschient *
 
 8,50 *
 
-40–44 *
+35–39 *
 
 19,00 *
 
-9,00 *
+9,50 *
 
-10,00 *
+9,50 *
 
-45–49 *
+40–44 *
 
 22,00 *
 
-10,00 *
+10,75 *
 
-12,00 *
+11,25 *
 
-50–54 *
+45–49 *
 
-24,00 *
+25,00 *
 
-10,25 *
+11,50 *
 
-13,75 *
+13,50 *
+
+50 e dapli *
+
+27,50 *
+
+11,50 *
+
+16,00 *
 
 55 e dapli *
 
-26,00
+…
 
-10,50
+…
 
-15,50
+…
 
 Art. 44a *
-Extensiun dal plan da prevenziun
+Possess actual da l'extensiun dal plan da prevenziun *
 1
-Per las manadras e per ils manaders dals posts da servetsch, per lur substitutas e per
-lur substituts, per las secretarias e per ils secretaris dals departaments sco er per
-persunas cun in salari assicurà che importa passa 124 609 francs tenor las
-disposiziuns da l'artitgel 5 da la lescha davart la cassa da pensiun, paja il chantun ina
-contribuziun da spargn supplementara da 4 pertschient dal salari assicurà. Il salari
-assicurà vegn augmentà mintgamai per il 1. da schaner per la cumpensaziun da la
-chareschia ch'è vegnida concludida da la regenza sco er per eventualas
-meglieraziuns dal salari real.
-
-1)
-
-CS 831.40
-
-15
-
-170.410
+Per las collavuraturas ed ils collavuraturs ch'eran favurisads fin ils 31 da december
+2021 tenor l'artitgel 44a (versiun dal 1. da schaner 2021) paja il chantun ina
+contribuziun da spargn supplementara da 4 pertschient dal salari ch'è assicurà l'onn
+2021 tenor las disposiziuns da la Lescha davart la Cassa da pensiun (versiun dal 1.
+da schaner 2015). En cas d'ina reducziun dal grad d'occupaziun per almain 20
+pertschient sa reducescha il salari decisiv correspundentamain, ed el vegn augmentà
+mintgamai per il 1. da schaner per la cumpensaziun da la chareschia ch'è vegnida
+concludida da la Regenza sco er per eventualas meglieraziuns dal salari real. *
 Art. 44b *
 Chapital en cas da mort
 1
@@ -973,7 +961,15 @@ a)
 ha surpassà il 50avel onn da vegliadetgna tar l'extrada; e
 b)
 ha lavurà durant almain 20 onns tar il chantun; e
+1)
+
+DG 170.400
+
+15
+
+170.410
 c)
+
 n'ha betg in'assicuranza da pensiun u ha in'assicuranza da pensiun
 insuffizienta tenor l'alinea 4.
 2
@@ -1370,13 +1366,6 @@ OL
 
 8,0
 
-1)
-
-16
-
-DG 170.400
-
-170.410
 A partir da 33 onns da lavur u a partir dal mument ch'il 63avel onn da vegliadetgna è
 cumplenì importa l'indemnisaziun da partenza otg salaris mensils.
 3
@@ -1392,6 +1381,9 @@ Sch'ina relaziun da lavur vegn schliada pervia d'in cumportament culpaivel d'ina
 collavuratura u d'in collavuratur, vegn reducì il dretg sin l'indemnisaziun tenor
 l'alinea 2 a la mesadad.
 
+16
+
+170.410
 3.5. ULTERIURS DRETGS
 Art. 46
 Dretg da vacanzas tar in salari per ura
@@ -1430,14 +1422,6 @@ Exceptada da quai è la retratga da singuls dis da vacanzas. *
 4
 Questas disposiziuns na valan betg per persunas d'instrucziun da scolas
 chantunalas.
-
-1)
-
-DG 170.400
-
-17
-
-170.410
 Art. 48
 Reducziun da vacanzas pervia d'absenza da la lavur
 1
@@ -1456,6 +1440,13 @@ Davart excepziuns decida il post da servetsch suenter avair tadlà il UP.
 4
 Questas disposiziuns na valan betg per persunas d'instrucziun da scolas
 chantunalas.
+1)
+
+DG 170.400
+
+17
+
+170.410
 Art. 49
 Transferiment da las vacanzas
 1
@@ -1495,11 +1486,7 @@ temp da scolaziun – sco emprendissadi, scolas dal sectur da la sanadad e prati
 na vegn betg mess a quint.
 2
 Il congedi po vegnir repartì sin maximalmain tschintg onns.
-18
-
-170.410
 3
-
 A persunas d'instrucziun po il congedi pajà vegnir concedì er en furma d'ina
 reducziun dal dumber da lecziuns obligatoricas.
 Art. 52
@@ -1511,6 +1498,14 @@ salari dal mais da pajament.
 Il supplement a collavuraturas ed a collavuraturs cun in grad d'occupaziun variabel
 sa drizza per regla tenor la media dal salari ch'è vegnì retratg per mais durant ils dus
 onns avant il mais da pajament.
+
+1)
+
+18
+
+DG 170.400
+
+170.410
 Art. 53
 Onuraziun da collavuraturas e da collavuraturs da blers onns
 1
@@ -1552,15 +1547,7 @@ retratg en media durant ils dudesch mais avant la naschientscha.
 Sch'i na dat nagins motivs da manaschi gravants cunter quai, conceda il post da
 servetsch – sin dumonda – in congedi betg pajà gist suenter il congedi da maternitad
 pajà.
-1)
-
-DG 170.400
-
-19
-
-170.410
 6
-
 La collavuratura po desdir la relaziun da lavur fin il pli tard diesch dis suenter la
 naschientscha per la fin dal congedi da maternitad.
 Art. 55
@@ -1571,7 +1558,12 @@ diesch dis da congedi betg pajads per mintga onn chalendar. Il dumber dals dis
 permess sto vegnir annunzià ina giada per onn al UP per la deducziun dal salari.
 Congedis betg pajads pli lungs ston vegnir communitgads a temp ed avant la retratga
 al UP.
+
+19
+
+170.410
 2
+
 Tar congedis betg pajads fin diesch dis da lavur surpiglian las collavuraturas ed ils
 collavuraturs sco er il chantun las contribuziuns a la cassa da pensiun. Tar in congedi
 da passa diesch dis da lavur surpiglia la persuna che prenda il congedi las
@@ -1611,15 +1603,8 @@ da nevs da la conjugala u dal conjugal vegn concedì il medem congedi;
 c)
 maximalmain trais dis per midadas da domicil ch'èn vegnidas ordinadas
 uffizialmain;
-
-1)
-
-20
-
-DG 170.400
-
-170.410
-maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP1) e
+d)
+maximalmain dus dis en chaussas publicas cun resalva da l'artitgel 57 LP2) e
 da l'artitgel 61. Il dretg dal congedi pajà per visitas e per citaziuns davant
 autoritads exista mo, sche questas visitas e sche questas citaziuns èn en
 l'interess public;
@@ -1630,7 +1615,18 @@ scolaziun tar autras organisaziuns da giuvenils. Per sa participar sco manadra
 u sco manader dal curs en questas organisaziuns vegn concedì in congedi pajà
 per la mesadad dal temp da lavur che croda, per mintga curs dentant
 maximalmain dus dis e mez;
+
+1)
+2)
+
+20
+
+DG 170.400
+DG 170.400
+
+170.410
 f)
+
 maximalmain trais dis per delegaziuns inuffizialas a dis da federaziuns
 professiunalas, uschenavant che l'occurrenza è en l'interess public e ch'ella
 promova la furmaziun supplementara professiunala da la collavuratura e dal
@@ -1646,7 +1642,7 @@ j) * totalmain in mez di per tschertgar ina plazza suenter la desditga da la pla
 da lavur;
 k) * il temp ch'i dovra per tezzar u per pumpar giu il latg durant l'emprim onn da
 vita dals agens uffants, maximalmain dentant il temp tenor l'artitgel 60 alinea
-2 da l'ordinaziun federala 1 tar la lescha da lavur 2).
+2 da l'ordinaziun federala 1 tar la lescha da lavur 1).
 3
 Las disposiziuns tenor ils alineas 1 e 2 valan confurm al senn er per collavuraturas
 e per collavuraturs en partenadi registrà sco er per collavuraturas e per collavuraturs
@@ -1660,8 +1656,6 @@ maximalmain trais dis.
 6
 En cas spezials po il departament conceder congedis pajads pli lungs suenter avair
 tadlà il UP, sch'igl exista in motiv da congedi tenor ils alineas 1 e 2.
-d)
-
 Art. 57
 Protecziun da la sanadad
 1
@@ -1669,25 +1663,14 @@ Il chantun prenda mesiras adattadas per la prevenziun da la sanadad e per la
 protecziun da las collavuraturas e dals collavuraturs cunter mulestas psichicas e
 fisicas a la plazza da lavur, cunzunt cunter mulestas sexualas, cunter il mobing e
 cunter la discriminaziun.
-
-1)
-2)
-
-DG 170.400
-CS 822.111
-
-21
-
-170.410
 1bis
-
 Durant las emprimas otg emnas suenter la naschientscha vala in scumond
 d'occupaziun absolut. Durant las segundas otg emnas suenter la naschientscha po la
 collavuratura vegnir occupada – cun ses consentiment – cun lavurs ch'èn
 temporalmain, corporalmain u autramain pauc grevas, premess ch'igl existia in
 basegn urgent. Il salari che resulta qua tras pro rata temporis na dastga betg
 surpassar l'import tenor l'artitgel 34d alinea 1 da l'ordinaziun davart l'assicuranza per
-vegls e survivents1). La collavuratura po revocar da tut temp ses consentiment. *
+vegls e survivents2). La collavuratura po revocar da tut temp ses consentiment. *
 2
 Cun in manaschament da reabilitaziun vegn prendì en mira da mantegnair la
 capacitad da lavurar da las persunas malsaunas u da las persunas che han gì in
@@ -1695,6 +1678,15 @@ accident sco er da reintegrar questas persunas cun success.
 3
 Per incumbensa da l'instanza cumpetenta po il UP ordinar mesiras per mantegnair
 la sanadad sco er controllas tras ina media u tras in medi da confidenza.
+1)
+2)
+
+CS 822.111
+CS 831.101
+
+21
+
+170.410
 Art. 57a *
 Surpigliada dals custs per in'assistenza giuridica
 1
@@ -1726,18 +1718,7 @@ proceduras giudizialas
 L'obligaziun dal secret professiunal na vala betg per actas u per chaussas, per las
 qualas i n'existan nagins interess publics u interess degns da vegnir protegids
 areguard il secret professiunal da vart da terzas persunas.
-
-1)
-2)
-
-22
-
-CS 831.101
-DG 170.400
-
-170.410
 2
-
 L'ediziun d'actas en proceduras giudizialas ed administrativas sa drizza tenor las
 disposiziuns da procedura respectivas da la confederaziun e dal chantun. En
 proceduras da la dretgira civila ed administrativa decida il departament ed en cas da
@@ -1748,6 +1729,13 @@ u sco expert basegni l'autorisaziun dal departament, sch'ina liberaziun dal secr
 d'uffizi è necessaria. L'obligaziun d'autorisaziun vala er suenter la finiziun da la
 relaziun da lavur.
 
+2)
+
+22
+
+DG 170.400
+
+170.410
 5. Differentas disposiziuns
 Art. 60a *
 
@@ -1799,12 +1787,7 @@ en il rom da la furmaziun da la voluntad en vista a decisiuns che ston vegnir
 prendidas actualmain u previsiblamain concernent il dretg da persunal, sco propostas
 e notizias internas, sbozs interns sco er cunrapports, correspundenzas e documents
 da retschertgas internas u externas.
-
-23
-
-170.410
 5
-
 Per lur collavuraturas e collavuraturs dastgan ils posts da servetsch tegnair en salv
 copias d'actas e da documents tenor ils alineas 2 e 3 sco er da documents tenor
 l'alinea 4.
@@ -1817,7 +1800,12 @@ Art. 60b *
 1
 Las datas d'anteriuras collavuraturas e d'anteriurs collavuraturs vegnan tegnidas en
 salv durant maximalmain diesch onns suenter l'extrada e lura destruidas.
+
+23
+
+170.410
 2
+
 Resalvads restan:
 a)
 obligaziuns da conservaziun legalas, en spezial sin basa da la lescha davart la
@@ -1855,10 +1843,6 @@ Tgi ch'elavura datas da collavuraturas e collavuraturs, sto resguardar las
 prescripziuns generalas dal dretg davart la protecziun da datas, en spezial la lescha
 chantunala davart la protecziun da datas e l'ordinaziun davart l'applicaziun da
 l'informatica en l'administraziun chantunala dal Grischun.
-
-24
-
-170.410
 Art. 61
 
 Uffizis accessorics publics ed occupaziuns accessoricas
@@ -1875,6 +1859,9 @@ dals collavuraturs. Sco talas vegnan en dumonda particularmain occupaziuns
 accessoricas en uniuns da temp liber. En cas da dubi ston occupaziuns accessoricas
 vegnir annunziadas. *
 a) * …
+24
+
+170.410
 b) * …
 c) * …
 d) * …
@@ -1917,11 +1904,7 @@ Sch'ina permissiun è necessaria, consultescha il post da servetsch la collavura
 il collavuratur e trametta lura vinavant al departament sias annunzias tenor
 l'artitgel 61 sco dumonda da survegnir ina permissiun. La collavuratura u il
 collavuratur ed il post da servetsch pon far propostas motivadas.
-25
-
-170.410
 5
-
 Ina permissiun po vegnir concedida per ina durada limitada u sut tschertas
 cundiziuns.
 Art. 61b *
@@ -1937,9 +1920,13 @@ fin a tschintg dis:
 1.
 per in presidi en in cussegl communal, en in cussegl da burgais, en in
 cussegl da scola u en in cussegl parochial,
+25
+
+170.410
 2.
-per l'activitad en la suprastanza d'ina organisaziun naziunala dals secturs
-professiun, cultura u sport;
+
+per l'activitad en la suprastanza d'ina organisaziun naziunala dals
+secturs professiun, cultura u sport;
 b)
 fin a trais dis:
 1.
@@ -1977,13 +1964,6 @@ na valan betg per persunas d'instrucziun da scolas chantunalas.
 4
 Il UP elavura mintga onn in program da curs per la scolaziun e per la furmaziun
 supplementara interna e relascha las directivas necessarias.
-1)
-
-26
-
-DG 170.400
-
-170.410
 Art. 63
 2. decisiun
 1
@@ -1996,6 +1976,14 @@ l'artitgel 65 alinea 1 importan passa 8000 francs, decida il post da servetsch s
 avair tadlà il UP. En quests cas sto la regulaziun davart la scolaziun e davart la
 furmaziun supplementara vegnir fixada en scrit cun la collavuratura u cun il
 collavuratur.
+
+1)
+
+26
+
+DG 170.400
+
+170.410
 Art. 64
 3. surpigliada dals custs
 1
@@ -2055,12 +2043,7 @@ las contribuziuns ad instituziuns socialas) surpassan 8000 francs per mintga
 scolaziun u per mintga furmaziun supplementara coerenta, è la collavuratura u il
 collavuratur obligà da rembursar la part che surpassa questa summa, e quai sut las
 suandantas premissas.
-
-27
-
-170.410
 2
-
 L'obligaziun da rembursament resulta, sche l'extrada da la collavuratura u dal
 collavuratur ha lieu entaifer dus onns suenter la finiziun da la scolaziun u da la
 furmaziun supplementara. Cun mintga mais entir ch'i vegn lavurà durant quest
@@ -2069,7 +2052,12 @@ termin da dus onns sa reducescha l'import che sto vegnir rembursà per 1/24.
 Il termin da dus onns tenor l'alinea 2 po vegnir prolungà en cas che la scolaziun u
 che la furmaziun supplementara ha chaschunà gronds custs ubain vegnir scursanì en
 il cas excepziunal.
+
+27
+
+170.410
 4
+
 Il chantun po pretender enavos ils custs ch'èn gia vegnids pajads e che resultan anc,
 sche la collavuratura u sch'il collavuratur na cumenza betg cun la scolaziun u cun la
 furmaziun supplementara, sch'ella u sch'el interrumpa definitivamain tala ubain
@@ -2104,9 +2092,6 @@ Propostas davart il manaschi
 Propostas da las collavuraturas e dals collavuraturs per meglierar la rentabilitad,
 l'organisaziun, la segirezza u la collavuraziun pon vegnir remuneradas.
 
-28
-
-170.410
 6. Disposiziuns finalas
 Art. 69
 Disposiziuns transitoricas
@@ -2114,6 +2099,10 @@ Disposiziuns transitoricas
 Per fixar la salarisaziun individuala per l'onn 2007 valan las disposiziuns da las
 disposiziuns executivas tar l'ordinaziun dal persunal ch'èn vegnidas abolidas tras
 questa ordinaziun, cunzunt ils artitgels 12 e 17.
+
+28
+
+170.410
 Art. 70
 Aboliziun dal dretg vertent, entrada en vigur
 1
@@ -2250,11 +2239,11 @@ Art. 44 al. 1
 Art. 44 al. 1, tabella,
 "18–19"
 Art. 44 al. 1, tabella,
-"18–19" / "contribuziun
-totala pertschient"
-Art. 44 al. 1, tabella,
 "contribuziun totala
 pertschient"
+Art. 44 al. 1, tabella,
+"18–19" / "contribuziun
+totala pertschient"
 Art. 44 al. 1, tabella,
 "collavuraturas
 e collavuraturs
@@ -2319,11 +2308,11 @@ Publicaziun en la CUL
 2014-027
 2014-027
 
-midada
+nova denominaziun
 
 2014-027
 
-nova denominaziun
+midada
 
 2014-027
 
@@ -2467,11 +2456,13 @@ Entrada en vigur
 20-12-2016
 20-12-2016
 20-12-2016
+20-12-2016
 
 01-01-2015
 01-01-2015
 01-01-2015
 01-01-2015
+01-01-2017
 01-01-2017
 01-01-2017
 01-01-2017
@@ -2525,18 +2516,17 @@ pertschient"
 Art. 44 al. 1, tabella,
 "45–49" / "chantun
 pertschient"
-Art. 44 al. 1, tabella,
-"50–54"
-Art. 44 al. 1, tabella,
-"50–54" / "contribuziun
+Art. 44 al. 1, tabella, "50
+e dapli"
+Art. 44 al. 1, tabella, "50
+e dapli" / "contribuziun
 totala pertschient"
-Art. 44 al. 1, tabella,
-"50–54" /
-"collavuraturas
+Art. 44 al. 1, tabella, "50
+e dapli" / "collavuraturas
 e collavuraturs
 pertschient"
-Art. 44 al. 1, tabella,
-"50–54" / "chantun
+Art. 44 al. 1, tabella, "50
+e dapli" / "chantun
 pertschient"
 Art. 44 al. 1, tabella, "55
 e dapli"
@@ -2553,6 +2543,7 @@ Art. 43 al. 5
 Art. 43 al. 6
 Art. 47
 Art. 47 al. 1
+Art. 47 al. 3
 
 Modificaziun
 midada
@@ -2641,11 +2632,13 @@ aboliziun
 aboliziun
 midada dal titel
 midada
+midada
 
 2014-027
 2014-027
 2014-027
 2014-027
+2016-032
 2016-032
 2016-032
 2016-032
@@ -2682,7 +2675,6 @@ Conclus
 20-12-2016
 20-12-2016
 20-12-2016
-20-12-2016
 22-09-2020
 22-09-2020
 22-09-2020
@@ -2690,8 +2682,9 @@ Conclus
 22-09-2020
 24-11-2020
 24-11-2020
-
-32
+26-10-2021
+26-10-2021
+26-10-2021
 
 Entrada en vigur
 01-01-2017
@@ -2716,7 +2709,6 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
-01-01-2017
 01-10-2020
 01-10-2020
 01-10-2020
@@ -2724,9 +2716,49 @@ Entrada en vigur
 01-10-2020
 01-01-2021
 01-01-2021
+01-01-2022
+01-01-2022
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+32
 
 Element
-Art. 47 al. 3
 Art. 48 al. 1
 Art. 54a
 Art. 56 al. 1, c)
@@ -2756,9 +2788,46 @@ Art. 33 al. 4
 Art. 35a
 Art. 56 al. 1, c)
 Art. 56 al. 1, c)bis
+ingress
+Art. 44 al. 1
+Art. 44 al. 1, tabella,
+"18–19" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"18–19" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"18–19" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
+"20–24" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"20–24" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"20–24" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
+"25–29" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"25–29" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"25–29" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
+"30–34" / "contribuziun
+totala pertschient"
 
 Modificaziun
-midada
 midada
 integraziun
 midada
@@ -2788,6 +2857,9 @@ aboliziun
 integraziun
 midada
 integraziun
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2016-032
@@ -2812,7 +2884,6 @@ Publicaziun en la CUL
 2016-032
 2016-032
 2016-032
-2016-032
 2020-040
 2020-040
 2020-040
@@ -2820,12 +2891,258 @@ Publicaziun en la CUL
 2020-040
 2020-055
 2020-055
+2021-046
+2021-046
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+170.410
+Conclus
+26-10-2021
+
+Entrada en vigur
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+
+01-01-2022
+
+26-10-2021
+26-10-2021
+
+01-01-2022
+01-01-2022
+
+Element
+Art. 44 al. 1, tabella,
+"30–34" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"30–34" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
+"35–39" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"35–39" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"35–39" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
+"40–44" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"40–44" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"40–44" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
+"45–49" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"45–49" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"45–49" / "chantun
+pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli"
+Art. 44 al. 1, tabella, "50
+e dapli" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli" / "collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli" / "chantun
+pertschient"
+Art. 44 al. 1, tabella, "55
+e dapli"
+Art. 44a
+Art. 44a al. 1
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+nova denominaziun
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+midada
+
+2021-046
+
+aboliziun
+
+2021-046
+
+midada dal titel
+midada
+
+2021-046
+2021-046
+
+33
 
 170.410
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+ingress
 Art. 1 al. 6
 Art. 7 al. 3
 Art. 7 al. 4
@@ -2848,6 +3165,7 @@ Art. 43 al. 4
 Art. 43 al. 5
 Art. 43 al. 6
 Art. 44 al. 1
+Art. 44 al. 1
 Art. 44 al. 1, tabella,
 "18–19"
 Art. 44 al. 1, tabella,
@@ -2857,13 +3175,27 @@ Art. 44 al. 1, tabella,
 "contribuziun totala
 pertschient"
 Art. 44 al. 1, tabella,
+"18–19" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"18–19" /
 "collavuraturas
 e collavuraturs
 pertschient"
 Art. 44 al. 1, tabella,
 "chantun pertschient"
 Art. 44 al. 1, tabella,
+"18–19" / "chantun
+pertschient"
+Art. 44 al. 1, tabella,
 "20–24"
+Art. 44 al. 1, tabella,
+"20–24" / "contribuziun
+totala pertschient"
 Art. 44 al. 1, tabella,
 "20–24" / "contribuziun
 totala pertschient"
@@ -2871,6 +3203,209 @@ Art. 44 al. 1, tabella,
 "20–24" /
 "collavuraturas
 e collavuraturs
+pertschient"
+
+34
+
+Conclus
+12-12-2006
+26-10-2021
+22-09-2020
+28-10-2008
+28-10-2008
+28-10-2008
+28-10-2008
+22-06-2010
+22-06-2010
+12-12-2006
+28-10-2008
+22-09-2020
+22-09-2020
+22-09-2020
+22-09-2020
+12-12-2006
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+20-12-2016
+11-11-2014
+26-10-2021
+11-11-2014
+
+Entrada en vigur
+01-01-2007
+01-01-2022
+01-10-2020
+01-01-2009
+01-01-2009
+01-01-2009
+01-01-2009
+01-07-2010
+01-07-2010
+01-01-2008
+01-01-2009
+01-10-2020
+01-10-2020
+01-10-2020
+01-10-2020
+01-01-2008
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2015
+01-01-2022
+01-01-2015
+
+Modificaziun
+emprima versiun
+midada
+integraziun
+midada
+integraziun
+integraziun
+midada
+midada dal titel
+integraziun
+midada
+midada
+midada
+aboliziun
+aboliziun
+integraziun
+midada
+midada dal titel
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada
+midada
+nova denominaziun
+
+Publicaziun en la CUL
+2021-046
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2014-027
+2021-046
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+170.410
+Element
+Art. 44 al. 1, tabella,
+"20–24" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"20–24" / "chantun
 pertschient"
 Art. 44 al. 1, tabella,
 "20–24" / "chantun
@@ -2881,6 +3416,14 @@ Art. 44 al. 1, tabella,
 "25–29" / "contribuziun
 totala pertschient"
 Art. 44 al. 1, tabella,
+"25–29" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"25–29" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
 "25–29" /
 "collavuraturas
 e collavuraturs
@@ -2888,203 +3431,14 @@ pertschient"
 Art. 44 al. 1, tabella,
 "25–29" / "chantun
 pertschient"
-
-Conclus
-12-12-2006
-22-09-2020
-28-10-2008
-28-10-2008
-28-10-2008
-28-10-2008
-22-06-2010
-22-06-2010
-12-12-2006
-28-10-2008
-22-09-2020
-22-09-2020
-22-09-2020
-22-09-2020
-12-12-2006
-20-12-2016
-20-12-2016
-20-12-2016
-20-12-2016
-20-12-2016
-20-12-2016
-20-12-2016
-11-11-2014
-11-11-2014
-
-Entrada en vigur
-01-01-2007
-01-10-2020
-01-01-2009
-01-01-2009
-01-01-2009
-01-01-2009
-01-07-2010
-01-07-2010
-01-01-2008
-01-01-2009
-01-10-2020
-01-10-2020
-01-10-2020
-01-10-2020
-01-01-2008
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2015
-01-01-2015
-
-Modificaziun
-emprima versiun
-integraziun
-midada
-integraziun
-integraziun
-midada
-midada dal titel
-integraziun
-midada
-midada
-midada
-aboliziun
-aboliziun
-integraziun
-midada
-midada dal titel
-midada
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-aboliziun
-midada
-nova denominaziun
-
-Publicaziun en la CUL
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2014-027
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-nova denominaziun
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-nova denominaziun
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-nova denominaziun
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-nova denominaziun
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-nova denominaziun
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-33
-
-170.410
-Element
+Art. 44 al. 1, tabella,
+"25–29" / "chantun
+pertschient"
 Art. 44 al. 1, tabella,
 "30–34"
+Art. 44 al. 1, tabella,
+"30–34" / "contribuziun
+totala pertschient"
 Art. 44 al. 1, tabella,
 "30–34" / "contribuziun
 totala pertschient"
@@ -3092,6 +3446,14 @@ Art. 44 al. 1, tabella,
 "30–34" /
 "collavuraturas
 e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"30–34" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"30–34" / "chantun
 pertschient"
 Art. 44 al. 1, tabella,
 "30–34" / "chantun
@@ -3102,9 +3464,189 @@ Art. 44 al. 1, tabella,
 "35–39" / "contribuziun
 totala pertschient"
 Art. 44 al. 1, tabella,
+"35–39" / "contribuziun
+totala pertschient"
+
+Conclus
+26-10-2021
+
+Entrada en vigur
+01-01-2022
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+nova denominaziun
+
+2014-027
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+35
+
+170.410
+Element
+Art. 44 al. 1, tabella,
 "35–39" /
 "collavuraturas
 e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"35–39" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"35–39" / "chantun
 pertschient"
 Art. 44 al. 1, tabella,
 "35–39" / "chantun
@@ -3115,9 +3657,20 @@ Art. 44 al. 1, tabella,
 "40–44" / "contribuziun
 totala pertschient"
 Art. 44 al. 1, tabella,
+"40–44" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
 "40–44" /
 "collavuraturas
 e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"40–44" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
+"40–44" / "chantun
 pertschient"
 Art. 44 al. 1, tabella,
 "40–44" / "chantun
@@ -3128,6 +3681,14 @@ Art. 44 al. 1, tabella,
 "45–49" / "contribuziun
 totala pertschient"
 Art. 44 al. 1, tabella,
+"45–49" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella,
+"45–49" /
+"collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella,
 "45–49" /
 "collavuraturas
 e collavuraturs
@@ -3136,25 +3697,17 @@ Art. 44 al. 1, tabella,
 "45–49" / "chantun
 pertschient"
 Art. 44 al. 1, tabella,
-"50–54"
-Art. 44 al. 1, tabella,
-"50–54" / "contribuziun
-totala pertschient"
-Art. 44 al. 1, tabella,
-"50–54" /
-"collavuraturas
-e collavuraturs
+"45–49" / "chantun
 pertschient"
-Art. 44 al. 1, tabella,
-"50–54" / "chantun
-pertschient"
-Art. 44 al. 1, tabella, "55
+Art. 44 al. 1, tabella, "50
 e dapli"
-Art. 44a
-Art. 44b
-Art. 47
+Art. 44 al. 1, tabella, "50
+e dapli"
+Art. 44 al. 1, tabella, "50
+e dapli" / "contribuziun
+totala pertschient"
 
-34
+36
 
 Conclus
 11-11-2014
@@ -3163,11 +3716,19 @@ Entrada en vigur
 01-01-2015
 
 Modificaziun
-nova denominaziun
+midada
 
 Publicaziun en la CUL
 2014-027
 
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
 11-11-2014
 
 01-01-2015
@@ -3176,21 +3737,13 @@ midada
 
 2014-027
 
-11-11-2014
+26-10-2021
 
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
+01-01-2022
 
 midada
 
-2014-027
+2021-046
 
 11-11-2014
 
@@ -3208,6 +3761,14 @@ midada
 
 2014-027
 
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
 11-11-2014
 
 01-01-2015
@@ -3216,6 +3777,14 @@ midada
 
 2014-027
 
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
 11-11-2014
 
 01-01-2015
@@ -3223,6 +3792,14 @@ midada
 midada
 
 2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
 
 11-11-2014
 
@@ -3240,6 +3817,14 @@ midada
 
 2014-027
 
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
 11-11-2014
 
 01-01-2015
@@ -3248,6 +3833,14 @@ midada
 
 2014-027
 
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
 11-11-2014
 
 01-01-2015
@@ -3255,6 +3848,14 @@ midada
 midada
 
 2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
 
 11-11-2014
 
@@ -3264,37 +3865,13 @@ nova denominaziun
 
 2014-027
 
-11-11-2014
+26-10-2021
 
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
+01-01-2022
 
 nova denominaziun
 
-2014-027
+2021-046
 
 11-11-2014
 
@@ -3303,47 +3880,35 @@ nova denominaziun
 midada
 
 2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-midada
-
-2014-027
-
-11-11-2014
-
-01-01-2015
-
-integraziun
-
-2014-027
-
-08-03-2011
-11-08-2009
-20-12-2016
-
-01-01-2011
-01-09-2009
-01-01-2017
-
-revisiun totala
-integraziun
-midada dal titel
-
-2016-032
 
 170.410
 Element
+Art. 44 al. 1, tabella, "50
+e dapli" / "contribuziun
+totala pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli" / "collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli" / "collavuraturas
+e collavuraturs
+pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli" / "chantun
+pertschient"
+Art. 44 al. 1, tabella, "50
+e dapli" / "chantun
+pertschient"
+Art. 44 al. 1, tabella, "55
+e dapli"
+Art. 44 al. 1, tabella, "55
+e dapli"
+Art. 44a
+Art. 44a
+Art. 44a al. 1
+Art. 44b
+Art. 47
 Art. 47 al. 1
 Art. 47 al. 3
 Art. 48 al. 1
@@ -3377,6 +3942,70 @@ Art. 61a
 Art. 61b
 
 Conclus
+26-10-2021
+
+Entrada en vigur
+01-01-2022
+
+Modificaziun
+midada
+
+Publicaziun en la CUL
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+midada
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+midada
+
+2021-046
+
+11-11-2014
+
+01-01-2015
+
+integraziun
+
+2014-027
+
+26-10-2021
+
+01-01-2022
+
+aboliziun
+
+2021-046
+
+08-03-2011
+26-10-2021
+26-10-2021
+11-08-2009
+20-12-2016
 20-12-2016
 20-12-2016
 20-12-2016
@@ -3409,7 +4038,11 @@ Conclus
 20-12-2016
 20-12-2016
 
-Entrada en vigur
+01-01-2011
+01-01-2022
+01-01-2022
+01-09-2009
+01-01-2017
 01-01-2017
 01-01-2017
 01-01-2017
@@ -3442,7 +4075,11 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 
-Modificaziun
+revisiun totala
+midada dal titel
+midada
+integraziun
+midada dal titel
 midada
 midada
 midada
@@ -3475,7 +4112,9 @@ aboliziun
 integraziun
 integraziun
 
-Publicaziun en la CUL
+2021-046
+2021-046
+2016-032
 2016-032
 2016-032
 2016-032
@@ -3507,4 +4146,4 @@ Publicaziun en la CUL
 2016-032
 2016-032
 
-35
+37

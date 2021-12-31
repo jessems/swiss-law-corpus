@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.410"
 title: "Personalverordnung"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192721/it"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/212397/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9422"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 170.410
 
 Ordinanza sul personale (OCPers)
-del 12 dicembre 2006 (stato 1 gennaio 2021)
+del 12 dicembre 2006 (stato 1 gennaio 2022)
 
 emanata dal Governo il 12 dicembre 2006
-visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e la legge sul rapporto di lavoro
-dei collaboratori del Cantone dei Grigioni (Legge sul personale, LCPers) 2)
+visti l'art. 45 cpv. 1 della Costituzione cantonale1) e la legge sul personale2) *
 
 1. Disposizioni generali
 Art. 1
@@ -39,6 +38,11 @@ Il Cantone promuove la parità dei sessi. Esso offre condizioni favorevoli alla 
 salariale e alla conciliabilità tra lavoro e vita privata, come orari di lavoro flessibili o
 la possibilità di lavoro a tempo parziale, di lavoro da casa e di lavoro mobile. *
 
+2. Costituzione e cessazione dei rapporti di lavoro
+Art. 2
+Messa a pubblico concorso dei posti
+1
+I posti vacanti vengono messi a pubblico concorso in base alle direttive del Gover no.
 1)
 2)
 
@@ -50,13 +54,9 @@ CSC 170.400
 1
 
 170.410
-2. Costituzione e cessazione dei rapporti di lavoro
-Art. 2
-Messa a pubblico concorso dei posti
-1
-I posti vacanti vengono messi a pubblico concorso in base alle direttive del Gover no.
 2
-Dopo aver sentito l'Ufficio del personale (UP), l'autorità di assunzione può rinunciare ad una messa a pubblico concorso dei posti nei seguenti casi eccezionali:
+
+Dopo aver sentito l'Ufficio del personale (UP), l'autorità di assunzione può rinun ciare ad una messa a pubblico concorso dei posti nei seguenti casi eccezionali:
 a)
 per promozioni interne o candidature interne idonee;
 b)
@@ -78,7 +78,7 @@ Periodo di prova
 1
 Il periodo di prova dura di regola:
 a)
-dodici mesi per i capi servizio, i loro supplenti e i segretari di concetto;
+dodici mesi per i capi servizio, i loro supplenti e i segretari generali;
 b)
 sei mesi per gli altri collaboratori a partire dalla classe di stipendio 16;
 c)
@@ -111,6 +111,7 @@ e)
 le prestazioni e il comportamento della persona licenziata;
 f)
 un'eventuale colpa concorrente della persona licenziata.
+
 2
 
 170.410
@@ -262,7 +263,8 @@ stipendio
 Le domande di verifica dell'attribuzione di posti ad altre classi di stipendio devono
 di regola essere presentate per via gerarchica all'UP entro la fine di aprile, indicandone i motivi e allegando il nuovo mansionario.
 2
-Dopo aver sentito l'UP, l'autorità di assunzione ai sensi dell'articolo 63 LCPers2) decide in merito ad attribuzioni a classi di stipendio superiori e inferiori.
+Dopo aver sentito l'UP, l'autorità di assunzione ai sensi dell'articolo 63 LCPers2)
+decide in merito ad attribuzioni a classi di stipendio superiori e inferiori.
 3
 La nuova attribuzione vale di regola a partire dall'inizio dell'anno civile successivo.
 4
@@ -275,7 +277,9 @@ Nei casi menzionati al capoverso 4 le indennità di rincaro e gli aumenti dello 
 l'importo garantito in base alla nuova attribuzione.
 6
 Se la garanzia dei compiti aziendali richiede una supplenza regolare e prolungata
-del superiore diretto con pieno potere decisionale, dopo aver sentito l'Ufficio del personale, l'autorità di assunzione può per questa ragione concedere una classe di stipendio. *
+del superiore diretto con pieno potere decisionale, dopo aver sentito l'Ufficio del
+personale, l'autorità di assunzione può per questa ragione concedere una classe di
+stipendio. *
 
 1)
 2)
@@ -340,7 +344,7 @@ Tredicesima mensilità
 Se il rapporto di lavoro non dura tutto l'anno, la tredicesima mensilità viene versata
 pro rata. In caso di decesso la tredicesima mensilità viene calcolata fino al mese incluso in cui è avvenuto il decesso.
 2
-Dopo aver sentito l'UP i servizi possono decurtare, revocare o sospendere il pagamento della 13a mensilità. Le domande per la preparazione delle decisioni devono
+Dopo aver sentito l'UP i servizi possono decurtare, revocare o sospendere il paga mento della 13a mensilità. Le domande per la preparazione delle decisioni devono
 essere presentate all'UP entro fine settembre. *
 3
 Agli apprendisti e ai praticanti la tredicesima viene versata alle stesse condizioni
@@ -420,7 +424,8 @@ Art. 24
 Fondo di previdenza per il personale
 1
 La decisione su mutui con e senza interessi dal fondo di previdenza per il personale
-fino a 5 000 franchi spetta all'UP, la decisione su quelli superiori a 5000 franchi spetta al Dipartimento delle finanze e dei comuni.
+fino a 5 000 franchi spetta all'UP, la decisione su quelli superiori a 5000 franchi
+spetta al Dipartimento delle finanze e dei comuni.
 2
 Il Dipartimento delle finanze e dei comuni stabilisce le condizioni relative agli in teressi.
 3
@@ -443,11 +448,11 @@ b)
 vitto durante ore supplementari ordinate o riconosciute;
 c)
 durante corsi di formazione e di perfezionamento professionali autorizzati;
+d)
+per pasti comuni durante convegni e sedute;
 8
 
 170.410
-d)
-per pasti comuni durante convegni e sedute;
 e)
 per trasferte di servizio.
 2
@@ -593,7 +598,8 @@ Lavoro da casa e lavoro mobile
 In linea di principio le spese per l'infrastruttura o per il materiale di lavoro privati
 per il lavoro da casa e per il lavoro mobile non vengono rimborsate.
 2
-In casi eccezionali motivati, d'intesa con il Dipartimento e l'UP possono essere concordati rimborsi spese forfettari per l'infrastruttura o il materiale di lavoro privati.
+In casi eccezionali motivati, d'intesa con il Dipartimento e l'UP possono essere
+concordati rimborsi spese forfettari per l'infrastruttura o il materiale di lavoro privati.
 
 3.4. RETRIBUZIONE IN CASO DI INABILITÀ AL LAVORO,
 PREVIDENZA PROFESSIONALE
@@ -611,6 +617,7 @@ dello stipendio intero compresi tutti gli assegni e le indennità.
 2
 Dopo aver sentito l'UP il servizio può autorizzare servizi militari volontari se non
 vi si oppongono motivi aziendali.
+
 11
 
 170.410
@@ -720,8 +727,8 @@ l'Amministrazione cantonale, a seconda dell'età: *
 13
 
 170.410
-Età LPP
-(uomo/donna)
+Età LPP (uomo/
+donna)
 
 Contributo totale
 per cento *
@@ -731,29 +738,21 @@ to *
 
 18–19 *
 
-2,50 *
+0,00 *
 
-1,25
+0,00 *
 
-1,25
+0,00 *
 
 20–24 *
 
-9,50 *
+14,00 *
 
-4,75 *
+7,00 *
 
-4,75 *
+7,00 *
 
 25–29 *
-
-13,00 *
-
-6,50 *
-
-6,50 *
-
-30–34 *
 
 15,00 *
 
@@ -761,7 +760,7 @@ to *
 
 7,50 *
 
-35–39 *
+30–34 *
 
 17,00 *
 
@@ -769,44 +768,55 @@ to *
 
 8,50 *
 
-40–44 *
+35–39 *
 
 19,00 *
 
-9,00 *
+9,50 *
 
-10,00 *
+9,50 *
 
-45–49 *
+40–44 *
 
 22,00 *
 
-10,00 *
+10,75 *
 
-12,00 *
+11,25 *
 
-50–54 *
+45–49 *
 
-24,00 *
+25,00 *
 
-10,25 *
+11,50 *
 
-13,75 *
+13,50 *
+
+da 50 *
+
+27,50 *
+
+11,50 *
+
+16,00 *
 
 da 55 *
 
-26,00
+…
 
-10,50
+…
 
-15,50
+…
 
 Art. 44a *
-Ampliamento del piano di risparmio
+Diritti acquisiti in seguito all'ampliamento del piano di risparmio *
 1
-Per i capi servizio, i loro supplenti, i segretari di concetto e le persone il cui stipen dio assicurato secondo le disposizioni dell'articolo 5 della legge sulla Cassa pensioni
-supera i 124 609 franchi, il Cantone versa un contributo di risparmio supplementare
-pari al quattro per cento dello stipendio assicurato. Il 1° gennaio di ogni anno lo sti pendio assicurato viene aumentato della compensazione del rincaro decisa dal Go verno e di eventuali miglioramenti dello stipendio reale.
+Il Cantone versa un contributo di risparmio supplementare del quattro per cento
+dello stipendio assicurato nel 2021 secondo le disposizioni della legge sulla Cassa
+pensioni dei Grigioni (stato 1° gennaio 2015) ai collaboratori che secondo l'artico lo 44a (stato 1° gennaio 2021) ne beneficiavano fino al 31 dicembre 2021. In caso di
+riduzione del volume di impiego di almeno il 20 per cento lo stipendio determinante
+si riduce di conseguenza e il 1° gennaio di ogni anno esso viene aumentato della
+compensazione del rincaro decisa dal Governo e di eventuali miglioramenti dello stipendio reale. *
 Art. 44b *
 Capitale in caso di decesso
 1
@@ -823,7 +833,6 @@ b)
 ha lavorato almeno 20 anni presso il Cantone e
 c)
 non dispone di un'assicurazione pensioni o non è assicurato in modo sufficiente secondo il capoverso 4.
-
 1)
 
 14
@@ -1438,7 +1447,8 @@ responsabile dei corsi offerti da queste organizzazioni, per la metà del tempo
 di lavoro perso viene concesso un congedo pagato, ma per corso al massimo
 due giorni e mezzo;
 f)
-tre giorni al massimo per la partecipazione quali delegati non ufficiali a con vegni organizzati da associazioni professionali, se la manifestazione è nel pubblico interesse e promuove il perfezionamento professionale del collaboratore;
+tre giorni al massimo per la partecipazione quali delegati non ufficiali a convegni organizzati da associazioni professionali, se la manifestazione è nel
+pubblico interesse e promuove il perfezionamento professionale del collaboratore;
 g)
 per la durata del servizio pompieri obbligatorio;
 h)
@@ -1537,7 +1547,7 @@ Art. 60a *
 Elaborazione dei dati
 1. Gestione e contenuti dei dossier e degli atti del personale
 1
-L'UP gestisce in modo centralizzato per ogni rapporto di lavoro un dossier elettronico del personale e un dossier del personale in forma cartacea.
+L'UP gestisce in modo centralizzato per ogni rapporto di lavoro un dossier elettro nico del personale e un dossier del personale in forma cartacea.
 2
 Nei dossier elettronici del personale vengono depositati in particolare documenti
 allestiti in relazione a:
@@ -1670,15 +1680,14 @@ attività che richiedono un congedo per poter essere svolte, segnatamente per
 collaboratori con un volume d'impiego a tempo pieno;
 e)
 attività nel quadro delle quali non sono esclusi conflitti con interessi importanti del Cantone.
-
+2
+In vista di una candidatura o di una nomina, è possibile chiedere al Dipartimento
+una decisione provvisoria relativa all'obbligo di autorizzazione e il rilascio dell'autorizzazione.
 23
 
 170.410
-2
-
-In vista di una candidatura o di una nomina, è possibile chiedere al Dipartimento
-una decisione provvisoria relativa all'obbligo di autorizzazione e il rilascio dell'autorizzazione.
 3
+
 Se vengono ricoperte diverse cariche pubbliche accessorie o svolte diverse attività
 accessorie le quali singolarmente non sono soggette all'obbligo di autorizzazione oppure se sussistono dubbi su tale obbligo, l'UP deve esaminare tali cariche o attività.
 4
@@ -1831,7 +1840,7 @@ Art. 66
 In linea di principio è considerato orario di lavoro soltanto la formazione o il perfezionamento professionale che coincide con l'orario di lavoro ordinario.
 2
 Se la formazione o il perfezionamento professionale viene svolta risp. svolto nel
-tempo libero o essa è volontaria risp. esso è volontario e se sussistono motivi plausibili, dopo aver sentito l'UP il servizio può eccezionalmente computarla risp. compu tarlo in parte o per intero quale orario di lavoro.
+tempo libero o essa è volontaria risp. esso è volontario e se sussistono motivi plausibili, dopo aver sentito l'UP il servizio può eccezionalmente computarla risp. computarlo in parte o per intero quale orario di lavoro.
 Art. 67
 Valutazione del collaboratore
 1
@@ -1991,11 +2000,11 @@ Art. 44 cpv. 1
 Art. 44 cpv. 1, tabella,
 "18–19"
 Art. 44 cpv. 1, tabella,
-"18–19" / "Contributo
-totale per cento"
-Art. 44 cpv. 1, tabella,
 "Contributo totale per
 cento"
+Art. 44 cpv. 1, tabella,
+"18–19" / "Contributo
+totale per cento"
 Art. 44 cpv. 1, tabella,
 "Collaboratore per cento"
 Art. 44 cpv. 1, tabella,
@@ -2057,11 +2066,11 @@ Rimando AGS
 2014-027
 2014-027
 
-modifica
+rinominato
 
 2014-027
 
-rinominato
+modifica
 
 2014-027
 
@@ -2277,15 +2286,14 @@ Art. 44 cpv. 1, tabella,
 "45–49" / "Cantone per
 cento"
 Art. 44 cpv. 1, tabella,
-"50–54"
+"da 50"
 Art. 44 cpv. 1, tabella,
-"50–54" / "Contributo
-totale per cento"
+"da 50" / "Contributo totale per cento"
 Art. 44 cpv. 1, tabella,
-"50–54" / "Collaboratore
+"da 50" / "Collaboratore
 per cento"
 Art. 44 cpv. 1, tabella,
-"50–54" / "Cantone per
+"da 50" / "Cantone per
 cento"
 Art. 44 cpv. 1, tabella,
 "da 55"
@@ -2455,8 +2463,9 @@ Decisione
 22.09.2020
 24.11.2020
 24.11.2020
-
-30
+26.10.2021
+26.10.2021
+26.10.2021
 
 Entrata in vigore
 01.01.2017
@@ -2477,6 +2486,71 @@ Entrata in vigore
 01.10.2020
 01.01.2021
 01.01.2021
+01.01.2022
+01.01.2022
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+30
 
 Elemento
 Art. 61 cpv. 2, b)
@@ -2497,6 +2571,56 @@ Art. 33 cpv. 4
 Art. 35a
 Art. 56 cpv. 1, c)
 Art. 56 cpv. 1, c)bis
+ingresso
+Art. 44 cpv. 1
+Art. 44 cpv. 1, tabella,
+"18–19" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"18–19" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"18–19" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Contributo
+totale per cento"
 
 Cambiamento
 abrogazione
@@ -2517,6 +2641,9 @@ abrogazione
 introduzione
 modifica
 introduzione
+modifica
+modifica
+modifica
 
 Rimando AGS
 2016-032
@@ -2537,12 +2664,206 @@ Rimando AGS
 2020-040
 2020-055
 2020-055
+2021-046
+2021-046
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+170.410
+Decisione
+26.10.2021
+
+Entrata in vigore
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+
+01.01.2022
+
+26.10.2021
+26.10.2021
+
+01.01.2022
+01.01.2022
+
+Elemento
+Art. 44 cpv. 1, tabella,
+"40–44" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"da 50"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Contributo totale per cento"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"da 55"
+Art. 44a
+Art. 44a cpv. 1
+
+Cambiamento
+modifica
+
+Rimando AGS
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+rinominato
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+modifica
+
+2021-046
+
+abrogazione
+
+2021-046
+
+modifica titolo
+modifica
+
+2021-046
+2021-046
+
+31
 
 170.410
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+ingresso
 Art. 1 cpv. 6
 Art. 7 cpv. 3
 Art. 7 cpv. 4
@@ -2565,6 +2886,7 @@ Art. 43 cpv. 4
 Art. 43 cpv. 5
 Art. 43 cpv. 6
 Art. 44 cpv. 1
+Art. 44 cpv. 1
 Art. 44 cpv. 1, tabella,
 "18–19"
 Art. 44 cpv. 1, tabella,
@@ -2574,17 +2896,238 @@ Art. 44 cpv. 1, tabella,
 "Contributo totale per
 cento"
 Art. 44 cpv. 1, tabella,
+"18–19" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
 "Collaboratore per cento"
 Art. 44 cpv. 1, tabella,
+"18–19" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
 "Cantone per cento"
+Art. 44 cpv. 1, tabella,
+"18–19" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
 "20–24"
 Art. 44 cpv. 1, tabella,
 "20–24" / "Contributo
 totale per cento"
 Art. 44 cpv. 1, tabella,
+"20–24" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
 "20–24" / "Collaboratore
 per cento"
+Art. 44 cpv. 1, tabella,
+"20–24" / "Collaboratore
+per cento"
+
+32
+
+Decisione
+12.12.2006
+26.10.2021
+22.09.2020
+28.10.2008
+28.10.2008
+28.10.2008
+28.10.2008
+22.06.2010
+22.06.2010
+12.12.2006
+28.10.2008
+22.09.2020
+22.09.2020
+22.09.2020
+22.09.2020
+12.12.2006
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+11.11.2014
+26.10.2021
+11.11.2014
+
+Entrata in vigore
+01.01.2007
+01.01.2022
+01.10.2020
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.07.2010
+01.07.2010
+01.01.2008
+01.01.2009
+01.10.2020
+01.10.2020
+01.10.2020
+01.10.2020
+01.01.2008
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2015
+01.01.2022
+01.01.2015
+
+Cambiamento
+prima versione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+modifica titolo
+introduzione
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+introduzione
+modifica
+modifica titolo
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+rinominato
+
+Rimando AGS
+2021-046
+2020-040
+2020-040
+2020-040
+2020-040
+2020-040
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2014-027
+2021-046
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+170.410
+Elemento
+Art. 44 cpv. 1, tabella,
+"20–24" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
 "20–24" / "Cantone per
 cento"
@@ -2594,8 +3137,17 @@ Art. 44 cpv. 1, tabella,
 "25–29" / "Contributo
 totale per cento"
 Art. 44 cpv. 1, tabella,
+"25–29" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
 "25–29" / "Collaboratore
 per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"25–29" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
 "25–29" / "Cantone per
 cento"
@@ -2604,220 +3156,18 @@ Art. 44 cpv. 1, tabella,
 Art. 44 cpv. 1, tabella,
 "30–34" / "Contributo
 totale per cento"
-
-Decisione
-12.12.2006
-22.09.2020
-28.10.2008
-28.10.2008
-28.10.2008
-28.10.2008
-22.06.2010
-22.06.2010
-12.12.2006
-28.10.2008
-22.09.2020
-22.09.2020
-22.09.2020
-22.09.2020
-12.12.2006
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-11.11.2014
-11.11.2014
-
-Entrata in vigore
-01.01.2007
-01.10.2020
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.07.2010
-01.07.2010
-01.01.2008
-01.01.2009
-01.10.2020
-01.10.2020
-01.10.2020
-01.10.2020
-01.01.2008
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
-
-Cambiamento
-prima versione
-introduzione
-modifica
-introduzione
-introduzione
-modifica
-modifica titolo
-introduzione
-modifica
-modifica
-modifica
-abrogazione
-abrogazione
-introduzione
-modifica
-modifica titolo
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-rinominato
-
-Rimando AGS
-2020-040
-2020-040
-2020-040
-2020-040
-2020-040
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2014-027
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-31
-
-170.410
-Elemento
+Art. 44 cpv. 1, tabella,
+"30–34" / "Contributo
+totale per cento"
 Art. 44 cpv. 1, tabella,
 "30–34" / "Collaboratore
 per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"30–34" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
 "30–34" / "Cantone per
 cento"
@@ -2827,19 +3177,238 @@ Art. 44 cpv. 1, tabella,
 "35–39" / "Contributo
 totale per cento"
 Art. 44 cpv. 1, tabella,
+"35–39" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"35–39" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
 "35–39" / "Collaboratore
 per cento"
 Art. 44 cpv. 1, tabella,
 "35–39" / "Cantone per
 cento"
 Art. 44 cpv. 1, tabella,
+"35–39" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
 "40–44"
+
+Decisione
+11.11.2014
+
+Entrata in vigore
+01.01.2015
+
+Cambiamento
+modifica
+
+Rimando AGS
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+33
+
+170.410
+Elemento
+Art. 44 cpv. 1, tabella,
+"40–44" / "Contributo
+totale per cento"
 Art. 44 cpv. 1, tabella,
 "40–44" / "Contributo
 totale per cento"
 Art. 44 cpv. 1, tabella,
 "40–44" / "Collaboratore
 per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"40–44" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
 "40–44" / "Cantone per
 cento"
@@ -2849,28 +3418,269 @@ Art. 44 cpv. 1, tabella,
 "45–49" / "Contributo
 totale per cento"
 Art. 44 cpv. 1, tabella,
+"45–49" / "Contributo
+totale per cento"
+Art. 44 cpv. 1, tabella,
+"45–49" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
 "45–49" / "Collaboratore
 per cento"
 Art. 44 cpv. 1, tabella,
 "45–49" / "Cantone per
 cento"
 Art. 44 cpv. 1, tabella,
-"50–54"
+"45–49" / "Cantone per
+cento"
 Art. 44 cpv. 1, tabella,
-"50–54" / "Contributo
-totale per cento"
+"da 50"
 Art. 44 cpv. 1, tabella,
-"50–54" / "Collaboratore
+"da 50"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Contributo totale per cento"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Contributo totale per cento"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Collaboratore
 per cento"
 Art. 44 cpv. 1, tabella,
-"50–54" / "Cantone per
+"da 50" / "Collaboratore
+per cento"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Cantone per
+cento"
+Art. 44 cpv. 1, tabella,
+"da 50" / "Cantone per
 cento"
 Art. 44 cpv. 1, tabella,
 "da 55"
+Art. 44 cpv. 1, tabella,
+"da 55"
 Art. 44a
+Art. 44a
+Art. 44a cpv. 1
 Art. 44b
 Art. 47
 Art. 47 cpv. 1
+
+34
+
+Decisione
+11.11.2014
+
+Entrata in vigore
+01.01.2015
+
+Cambiamento
+modifica
+
+Rimando AGS
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+rinominato
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+rinominato
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+modifica
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+modifica
+
+2021-046
+
+11.11.2014
+
+01.01.2015
+
+introduzione
+
+2014-027
+
+26.10.2021
+
+01.01.2022
+
+abrogazione
+
+2021-046
+
+08.03.2011
+26.10.2021
+26.10.2021
+11.08.2009
+20.12.2016
+20.12.2016
+
+01.01.2011
+01.01.2022
+01.01.2022
+01.09.2009
+01.01.2017
+01.01.2017
+
+revisione totale
+modifica titolo
+modifica
+introduzione
+modifica titolo
+modifica
+
+2021-046
+2021-046
+2016-032
+2016-032
+
+170.410
+Elemento
 Art. 47 cpv. 3
 Art. 48 cpv. 1
 Art. 54a
@@ -2884,236 +3694,6 @@ Art. 56 cpv. 4
 Art. 57 cpv. 1bis
 Art. 57a
 Art. 60a
-
-32
-
-Decisione
-11.11.2014
-
-Entrata in vigore
-01.01.2015
-
-Cambiamento
-modifica
-
-Rimando AGS
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-rinominato
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-modifica
-
-2014-027
-
-11.11.2014
-
-01.01.2015
-
-introduzione
-
-2014-027
-
-08.03.2011
-11.08.2009
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-20.12.2016
-24.11.2020
-24.11.2020
-11.11.2014
-11.11.2014
-11.11.2014
-11.11.2014
-20.12.2016
-28.10.2008
-20.12.2016
-
-01.01.2011
-01.09.2009
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2021
-01.01.2021
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2009
-01.01.2017
-
-revisione totale
-introduzione
-modifica titolo
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-introduzione
-modifica
-modifica
-introduzione
-abrogazione
-introduzione
-introduzione
-introduzione
-
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2016-032
-2020-055
-2020-055
-2014-027
-2014-027
-2014-027
-2014-027
-2016-032
-2016-032
-
-170.410
-Elemento
 Art. 60b
 Art. 60c
 Art. 61
@@ -3137,6 +3717,19 @@ Decisione
 20.12.2016
 20.12.2016
 20.12.2016
+24.11.2020
+24.11.2020
+11.11.2014
+11.11.2014
+11.11.2014
+11.11.2014
+20.12.2016
+28.10.2008
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
+20.12.2016
 20.12.2016
 20.12.2016
 20.12.2016
@@ -3156,6 +3749,19 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2021
+01.01.2021
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2017
+01.01.2009
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -3171,6 +3777,19 @@ Entrata in vigore
 01.01.2017
 
 Cambiamento
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+introduzione
+introduzione
 introduzione
 introduzione
 modifica titolo
@@ -3194,6 +3813,18 @@ Rimando AGS
 2016-032
 2016-032
 2016-032
+2020-055
+2020-055
+2014-027
+2014-027
+2014-027
+2014-027
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
+2016-032
 2016-032
 2016-032
 2016-032
@@ -3208,4 +3839,4 @@ Rimando AGS
 2016-032
 2016-032
 
-33
+35
