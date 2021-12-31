@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "212.121"
-title: "Verordnung über das Zivilstandswesen"
+title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2013-12-23"
-source: "https://www.lexfind.ch/tolv/122043/de"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/253426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22030"
 format: "pdf"
 ---
@@ -13,75 +13,140 @@ format: "pdf"
 
 212.121
 
-Verordnung
-über das Zivilstandswesen (ZV)
-vom 03.06.2009 (Stand 23.12.2013)
+Kantonale Zivilstandsverordnung (KZStV)
+vom 03.11.2021 (Stand 01.01.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 19 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Zivilgesetzbuchs (EG ZGB) 1) und die eidgenössische Zivilstandsverordnung vom 28. April 2004 (ZStV)2),
-auf Antrag der Polizei- und Militärdirektion,
+gestützt auf Artikel 19 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Zivilgesetzbuches (EG ZGB)1) und die eidgenössische Zivilstandsverordnung vom 28. April 2004 (ZStV)2),
+auf Antrag der Sicherheitsdirektion,
 beschliesst:
 
-1 Allgemeine Bestimmungen
+1 Zivilstandskreise
 Art. 1
-Zivilstandskreise
 1
-Im Kanton Bern bestehen die im Anhang umschriebenen Zivilstandskreise mit
-den dort festgelegten Namen und Amtssitzen.
-Art. 2
-Zivilstandsämter
-1
-Der Kanton führt für jeden Zivilstandskreis ein Zivilstandsamt. Die Zivilstandsämter sind an die gemäss Artikel 45a des Schweizerischen Zivilgesetzbuchs
-vom 10. Dezember 1907 (ZGB 3)) vom Bund betriebene zentrale Datenbank
-(elektronisches Personenstandsregister Infostar) angeschlossen und verfügen
-über die notwendige Infrastruktur.
-2
+Im Kanton bestehen die in Anhang 1 umschriebenen Zivilstandskreise mit den
+dort festgelegten Namen und Amtssitzen.
 
-Für die Beurkundung folgender Zivilstandsereignisse kann ein Sonderzivilstandsamt eingerichtet werden:
+2 Zuständigkeiten
+Art. 2 Sicherheitsdirektion
+1
+Die Sicherheitsdirektion beurteilt Beschwerden nach Artikel 60 ff. des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 3) gegen Verfügungen der kantonalen Aufsichtsbehörde im Zivilstandswesen und der Zivilstandsämter.
+Art. 3 Amt für Bevölkerungsdienste
+1
+Das Amt für Bevölkerungsdienste
 a
+
+ergreift Disziplinarmassnahmen nach Artikel 47 des schweizerischen Zivilgesetzbuches (ZGB)4),
 b
-c
-d
-
+beurteilt aufsichtsrechtliche Anzeigen nach Artikel 101 VRPG gegen
+Amtshandlungen der kantonalen Aufsichtsbehörde im Zivilstandswesen
+und der Zivilstandsämter.
+2
+Es führt den Zivilstands- und Bürgerrechtsdienst.
 1)
-
-Urteile der bernischen Gerichte,
-Kindesanerkennungen vor einem Gericht oder durch letztwillige Verfügung, wenn sie im Kanton Bern eröffnet werden,
-Verwaltungsverfügungen des Kantons Bern,
-Verwaltungsverfügungen des Bundes betreffend Kantonsbürgerinnen und
-Kantonsbürger,
 
 BSG 211.1
 SR 211.112.2
 3)
+BSG 155.21
+4)
 SR 210
 * Änderungstabellen am Schluss des Erlasses
-09-68
+21-101
 2)
 
 212.121
 
 2
 
+Art. 4 Zivilstands- und Bürgerrechtsdienst
+1
+Der Zivilstands- und Bürgerrechtsdienst ist zuständig für
+a
+
+die Bewilligung von Ausnahmen vom minimalen Beschäftigungsgrad nach
+Artikel 1 Absatz 2 ZStV,
+b
+die Bewilligung und Organisation von Lokalen nach Artikel 1a ZStV und
+Artikel 21 bis 24,
+c
+die Bildung eines Sonderzivilstandsamts nach Artikel 2 ZStV,
+d
+die Zuordnung der nötigen Anzahl Zivilstandsbeamtinnen und Zivilstandsbeamten zu den Zivilstandsämtern und die Bestimmung der Leiterinnen
+und Leitern sowie die Regelung der Stellvertretung nach Artikel 4 Absatz
+1 ZStV,
 e
-
-Bundesgerichtsurteile, wenn erstinstanzlich ein Gericht des eigenen
-Kantons entschieden hat,
+die Fristansetzung und den Entscheid nach Artikel 4 Absatz 4 und 5 ZStV,
 f
-ausländische Entscheidungen und Urkunden über den Zivilstand aufgrund
-von Verfügungen der eigenen Aufsichtsbehörde betreffend Kantonsbürgerinnen und Kantonsbürger,
+die Bewilligung zur Vernichtung von Belegen nach Artikel 32 ZStV,
 g
-Einbürgerungen.
+das Einschreiten von Amtes wegen nach Artikel 86 Absatz 1 ZStV,
+h
+die Aufbewahrung, Archivierung und Sicherung von Zivilstandsregistern
+nach Artikel 92a bis 92c ZStV sowie die Aufbewahrung, Archivierung und
+Vernichtung von Belegen nach Artikel 31 bis 33 ZStV,
+i
+die Festlegung der Öffnungszeiten der kantonalen Aufsichtsbehörde im
+Zivilstandswesen und der Zivilstandsämter sowie der Zeremoniezeiten.
+2
+Er führt die kantonale Aufsichtsbehörde im Zivilstandswesen und die Zivilstandsämter.
+Art. 5 Kantonale Aufsichtsbehörde im Zivilstandswesen
+1
+Die kantonale Aufsichtsbehörde im Zivilstandswesen ist zuständig für
+a
+b
+c
+
+die Erfüllung von Aufgaben nach Artikel 41, 42 und 45 ZGB sowie die ihr
+durch die ZStV zugewiesenen Aufgaben, die nicht einer anderen Behörde
+nach Artikel 2 bis 4 zugeordnet sind,
+die Beurteilung der Verstösse gegen Artikel 91 ZStV,
+die Bewilligung der systematischen Mitteilungen an die Burgergemeinden
+nach Artikel 20.
+
+Art. 6 Zivilstandsämter
+1
+Die Zivilstandsämter sind zuständig für
+a
+b
+
+die Erfüllung der Aufgaben nach Artikel 44 Absatz 1 ZGB,
+alle ihnen durch die ZStV zugewiesenen Aufgaben.
+
 3
-Der Zivilstandskreis des Sonderzivilstandsamtes umfasst das ganze Kantonsgebiet. Die Polizei- und Militärdirektion befindet über dessen Errichtung und bezeichnet den Amtssitz.
-4
 
-Das Sonderzivilstandsamt kann administrativ einem ordentlichen Zivilstandsamt angegliedert werden.
-5
+212.121
 
-Der Kanton stellt für Trauungen und Beurkundungen von eingetragenen Partnerschaften würdige Trauungs- und Zeremonielokale sowie die nötigen Räumlichkeiten für die übrigen zivilstandsamtlichen Verrichtungen zur Verfügung.
-Art. 3
-Amtssprachen
+Art. 7 Zivilstandsamt am Sitz des Gerichts
+1
+Das Zivilstandsamt am Sitz des erstinstanzlichen Gerichts ist zuständig für
+a
+b
+
+die Beurkundung von Urteilen der bernischen Gerichte betreffend den
+Personenstand sowie Kindesanerkennungen vor einem bernischen Gericht,
+die Beurkundung von Urteilen des Obergerichts sowie des Bundesgerichts in Beschwerdefällen von Verfahren nach Buchstabe a.
+
+Art. 8 Zivilstandsamt am Ort der Testamentseröffnung
+1
+Das Zivilstandsamt am Ort der Testamentseröffnung ist zuständig für die Beurkundung von testamentarischen Kindesanerkennungen aufgrund einer Eintragungsverfügung der kantonalen Aufsichtsbehörde im Zivilstandswesen.
+Art. 9 Zivilstandsamt des Kreises Bern-Mittelland
+1
+Das Zivilstandsamt des Kreises Bern-Mittelland ist zuständig für die Beurkundung von Adoptionsverfügungen und Namensänderungsverfügungen.
+Art. 10 Zivilstandsamt am Heimatort
+1
+Das Zivilstandsamt am Heimatort der betroffenen Person ist zuständig für die
+Eintragung von
+a
+b
+
+Verfügungen der bernischen Kindes- und Erwachsenenschutzbehörden
+betreffend umfassende Beistandschaften (Art. 398 und 449c ZGB),
+Verfügungen des Bundes und des Kantons betreffend das Bürgerrecht
+sowie Eintragungsbewilligungen und Eintragungsverfügungen der Aufsichtsbehörde im Zivilstandswesen betreffend ausländische Entscheidungen oder Urkunden über den Personenstand.
+
+3 Verfahren der Beurkundung
+Art. 11 Amtssprachen
 1
 Die Amtssprachen sind
 a
@@ -92,320 +157,317 @@ im Zivilstandskreis Berner Jura das Französische,
 im Zivilstandskreis Seeland das Deutsche und das Französische,
 in den übrigen Zivilstandskreisen das Deutsche.
 
-Art. 4
-Zivilstandsbeamtinnen und Zivilstandsbeamte
-1
-Das Amt für Migration und Personenstand entscheidet über Anstellung und
-Einstufung im Funktionsbereich einer Zivilstandsbeamtin oder eines Zivilstandsbeamten.
-Art. 5
-Leiterinnen und Leiter eines Zivilstandsamtes
-1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) bestimmt die Leiterin oder den Leiter eines Zivilstandsamtes. Einer
-Leiterin oder einem Leiter kann die Leitung mehrerer Zivilstandsämter oder des
-Sonderzivilstandsamtes übertragen werden.
-Art. 6
-Ausbildung
-1
-Die Zivilstandsbeamtinnen und Zivilstandsbeamten sowie die Leiterinnen und
-Leiter der Zivilstandsämter sind verpflichtet, die vom Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) als obligatorisch bezeichneten Kurse, Arbeitstagungen und Seminare zu besuchen.
-
-3
-
 212.121
 
-Art. 7
-Amtsführung
+4
+
+Art. 12 Überprüfung ausländischer Entscheidungen und Urkunden über den
+Personenstand
 1
-Für die Amtsführung der Zivilstandsämter gelten die einschlägigen Vorschriften der ZStV sowie die verbindlichen Kreisschreiben und Weisungen des Eidgenössischen Amtes für das Zivilstandswesen und des Amtes für Migration und
-Personenstand (Zivilstands- und Bürgerrechtsdienst).
+Die Zivilstandsbeamtin oder der Zivilstandsbeamte sowie Mitarbeiterinnen
+und Mitarbeiter der Aufsichtsbehörde im Zivilstandswesen können die Überprüfung der Echtheit oder die Beibringung einer Beglaubigung ausländischer Entscheidungen und Urkunden über den Personenstand anordnen.
 2
-
-Die Zivilstandsämter unterstehen dem Amt für Migration und Personenstand
-(Zivilstands- und Bürgerrechtsdienst). Die Anordnungen und Weisungen des
-Amtes für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst)
-sind für die Zivilstandsämter verbindlich.
-
-2 Verfahren der Beurkundung
-Art. 8
-
-Übersetzung und Echtheitsüberprüfung ausländischer Entscheidungen oder Urkunden
-1
-In einer Fremdsprache abgefasste ausländische Entscheidungen oder Urkunden, die im Hinblick auf eine Amtshandlung vorgelegt werden, sind grundsätzlich in eine schweizerische Amtssprache zu übersetzen.
-2
-
-Sofern die Massnahme als gerechtfertigt erscheint, kann die Überprüfung der
-Echtheit oder die Beglaubigung ausländischer Entscheidungen oder Urkunden
-angeordnet werden.
-3
 
 Die Kosten für die Übersetzung, die Überprüfung und die Beglaubigung der
-Entscheidungen oder Urkunden gehen zulasten der Person, welche die Dokumente eingereicht hat oder für welche die Dokumente von Amtes wegen beschafft worden sind.
-Art. 9
-Aktenprüfung
+ausländischen Entscheidungen und Urkunden über den Personenstand gehen
+zu Lasten der Person, welche die Dokumente eingereicht hat oder für welche
+die Dokumente von Amtes wegen beschafft worden sind.
+Art. 13 Aktenprüfung
 1
-Besteht bei der Beurkundung des Personenstandes, in einem Eheschliessungsverfahren oder in einem Verfahren zur Eintragung einer Partnerschaft ein
-Bezug zum Ausland, so können ausländische Entscheidungen oder Urkunden
-der Aufsichtsbehörde zur Prüfung unterbreitet werden.
+Besteht bei der Beurkundung des Personenstands ein Bezug zum Ausland,
+können der kantonalen Aufsichtsbehörde im Zivilstandswesen ausländische
+Entscheidungen und Urkunden über den Personenstand zur Prüfung unterbreitet werden.
+Art. 14 Bestätigung der Anmeldung eines Todesfalls
+1
+Das Zivilstandsamt, das den Tod beurkundet, stellt im Hinblick auf die Bestattung in der Schweiz oder die Ausstellung des Leichenpasses für den Transport
+der Leiche ins Ausland unverzüglich und kostenfrei die Bestätigung der Anmeldung eines Todesfalls aus.
+Art. 15 Ärztliche Todesbescheinigung
+1
+Die Erbinnen und Erben der verstorbenen Person tragen die Kosten für die
+Ausstellung der ärztlichen Todesbescheinigung, sofern diese nicht aus der Erbmasse gedeckt werden können.
 2
 
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) erlässt die erforderlichen Weisungen.
-Art. 10
-Zuständigkeit, Beurkundung
+Der Kanton trägt die Kosten für die Ausstellung der ärztlichen Todesbescheinigung, sofern keine Erbinnen oder Erben vorhanden sind oder sämtliche Erbinnen und Erben das Erbe ausschlagen und die Kosten nicht aus der Erbmasse heraus gedeckt werden können.
+
+4 Meldepflichten
+Art. 16 Gerichte und Verwaltungsbehörden
 1
-Urteile der bernischen Gerichte sowie Kindesanerkennungen vor einem bernischen Gericht werden vom Zivilstandsamt des Sitzes des Gerichtes beurkundet. Urteile des Obergerichts sowie des Bundesgerichts werden vom Zivilstandsamt des Sitzes der ersten Instanz beurkundet.
-
-212.121
-
-4
-
-2
-
-Kindesanerkennungen durch letztwillige Verfügungen werden vom Zivilstandsamt des Ortes der Testamentseröffnung beurkundet.
-3
-
-Den Personenstand betreffende Anordnungen in Verfügungen, Beschwerdeentscheiden oder Urteilen von Behörden des Kantons werden vom Zivilstandsamt des Kreises Bern beurkundet. Ausgenommen sind Verfügungen der Kindes- und Erwachsenenschutzbehörden, welche an das Zivilstandsamt am Sitz
-der Kindes- und Erwachsenenschutzbehörde zur Beurkundung mitzuteilen
-sind. *
-4
-
-Verwaltungsverfügungen des Bundes, ausländische Entscheidungen und Urkunden über den Personenstand aufgrund von Verfügungen der eigenen Aufsichtsbehörde sowie Einbürgerungen betreffend Kantonsbürgerinnen und
-Kantonsbürger werden vom Zivilstandsamt des Heimatortes der betroffenen
-Person beurkundet.
-5
-
-Die Beurkundung sämtlicher oder einzelner der in Absatz 1 bis 4 erwähnten
-Entscheidungen kann einem Sonderzivilstandsamt übertragen werden.
-
-3 Aufbewahrung der Register und Belege
-Art. 11
-Register
-1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) kann anordnen, dass bestimmte auf Papier geführte Register zentral
-aufbewahrt werden.
-Art. 12
-Belege
-1
-Die zweckmässige Ablage der Belege zur Beurkundung der Personenstandsdaten richtet sich nach den Weisungen des Amtes für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst).
-
-4 Meldepflichten bei Findelkindern
-Art. 13
-1
-Wer ein Kind unbekannter Abstammung findet, hat die Gemeinde, in der es
-ausgesetzt wurde, unverzüglich zu benachrichtigen.
-2
-
-Die zuständige Kindes- und Erwachsenenschutzbehörde gibt dem Kind den
-Familiennamen und einen oder mehrere Vornamen und erstattet innert drei Tagen die vorgeschriebene Anmeldung beim zuständigen Zivilstandsamt. *
+Die Gerichte und die Verwaltungsbehörden teilen ihre Entscheidungen unter
+Vorbehalt von Absatz 2 und 3 nach Eintritt der Rechtskraft an das nach Artikel
+7 bis 10 für die Beurkundung zuständige Zivilstandsamt mit.
 
 5
 
 212.121
 
-5 Amtliche Mitteilungspflichten
-Art. 14
-1
-Die Gerichte und die Verwaltungsbehörden teilen ihre Entscheidungen direkt
-an das gemäss Artikel 10 für die Beurkundung zuständige Zivilstandsamt mit.
-
-6 Bekanntgabe der Daten
-Art. 15
-Bestattung
-1
-Das Zivilstandsamt, das den Tod beurkundet, stellt im Hinblick auf die Bestattung in der Schweiz oder den Transport der Leiche ins Ausland unverzüglich
-und kostenlos die Bestätigung der Anmeldung eines Todesfalls aus.
 2
 
-Wird ausnahmsweise die Leiche bestattet oder ein Leichenpass ausgestellt,
-ohne dass die Anmeldebestätigung des Zivilstandsamts des Todesorts vorliegt,
-sorgt die Behörde, welche die Bestattung angeordnet oder den Leichenpass
-ausgestellt hat, für die Anmeldung des Todes beim zuständigen Zivilstandsamt.
-Art. 16
-Bürgerrechts- und Familienverhältnisse
-1
-Das Zivilstandsamt erteilt den Behörden der Heimatgemeinde und des
-Kantons im Hinblick auf die Erfüllung gesetzlicher Aufgaben auf Gesuch hin im
-Einzelfall kostenlos Auskunft über Bürgerrechts- und Familienverhältnisse.
-2
-
-Zu diesem Zweck sind Hinweise im Familienregister über den Besitz des Bürgerrechts anlässlich der Übertragung der Person in das informatisierte Personenstandsregister zu berücksichtigen.
+Die Gerichte teilen ihre Urteile nach Artikel 42 ZGB nach Eintritt der
+Rechtskraft der kantonalen Aufsichtsbehörde im Zivilstandswesen mit.
 3
 
-Für die Feststellung des Bürgerrechts, des Personenstandes und der
-Schreibweise des Familiennamens sind die Beurkundungen im Familienregister bzw. im informatisierten Personenstandsregister massgebend.
-Art. 17
-Alte Register der Heimatgemeinde
+Die kantonale Adoptionsbehörde teilt ihre Adoptionsverfügungen nach Eintritt
+der Rechtskraft der kantonalen Aufsichtsbehörde im Zivilstandswesen mit.
+Art. 17 Findelkind
 1
-Zivilstandsereignisse betreffend Personen, die vor dem 1. Januar 1929 geboren worden sind und nicht im Familienregister eingetragen sind, werden der
-Heimatgemeinde im Hinblick auf die Nachführung des Bürgerregisters bzw. des
-Burgerrodels von Amtes wegen mitgeteilt.
+Wer ein Kind unbekannter Abstammung auffindet, hat unverzüglich die Polizei
+zu benachrichtigen. Die Polizei benachrichtigt die für den Auffindungsort zuständige Kindesschutzbehörde.
 2
 
-Überlässt die Gemeinde das Bürgerregister bzw. den Burgerrodel dem Zivilstandsamt, so wird dieses Sammelregister für die Zeit bis zum 31. Dezember
-1928 kostenlos nachgeführt; es bildet definitiv einen integrierenden Teil des seit
-dem 1. Januar 1929 geführten Familienregisters.
+Die Einrichtungen des Gesundheitswesens mit einem Babyfenster benachrichtigen unverzüglich die örtlich zuständige Kindesschutzbehörde, wenn sie
+ein Kind unbekannter Abstammung auffinden.
+3
+
+a
+b
+
+Die Kindesschutzbehörde
+gibt dem Kind einen Familiennamen und einen oder mehrere Vornamen,
+meldet das Kind innert drei Tagen beim Zivilstandsamt am Auffindungsort
+an.
+
+Art. 18 Tod
+1
+Die Meldung des Todes nimmt ausschliesslich das zuständige Zivilstandsamt
+nach Artikel 20a ZStV entgegen.
+2
+
+Todesfälle können mit Zustimmung des Zivilstandsamts in elektronischer
+Form vorangemeldet werden. Die schriftliche Meldung der meldepflichtigen
+Stelle, meldepflichtigen Person oder bevollmächtigten Person nach Artikel 34a
+ZStV muss innert zwei Tagen nach dem Todesfall nachgereicht werden.
+Art. 19 Ausländische Entscheidungen und Urkunden über den Personenstand
+1
+Die Einwohnergemeinden und gemischten Gemeinden sind verpflichtet, ausländische Entscheidungen und Urkunden über den Personenstand von
+Schweizerinnen und Schweizern, die ihnen bekannt gegeben werden, der
+kantonalen Aufsichtsbehörde im Zivilstandswesen vor dem Eintrag im
+Einwohnerkontrollregister zur Prüfung der Eintragung im Personenstandsregister zu übermitteln.
 
 212.121
 
 6
 
-3
-
-Stehen Bürgerregister und Burgerrodel dem Zivilstandsamt nicht zur Verfügung, sind Auszüge daraus unmittelbar durch die zuständige Burger,
-Einwohner- oder gemischte Gemeinde auszustellen. Das Zivilstandsamt kann
-Auszüge für die Zeit bis zum 31. Dezember 1928 kostenlos anfordern.
-
-7 Organisatorische Vorschriften
-Art. 18
-Öffnungs-, Trau- und Beurkundungszeiten
+5 Mitteilungen an Burgergemeinden
+Art. 20
 1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) bestimmt die Öffnungszeiten sowie die Trau- und Beurkundungszeiten
-der Zivilstandsämter.
+Das Zivilstandsamt des Heimatortes teilt den Burgergemeinden des Kantons
+Änderungen der Personenstandsdaten ihrer Burgerinnen und Burger auf Antrag und mit Bewilligung der kantonalen Aufsichtsbehörde im Zivilstandswesen
+systematisch mit.
 2
 
-Trauungen sowie Beurkundungen von eingetragenen Partnerschaften können
-von Montag bis Samstag während den Trau- und Beurkundungszeiten durchgeführt werden.
+Die Bewilligung wird erteilt, wenn die Mitteilungen für die Erfüllung einer gesetzlichen Aufgabe zwingend erforderlich sind.
 3
 
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) erlässt die erforderlichen Weisungen.
-Art. 19
+Die systematischen Mitteilungen sind kostenpflichtig.
 
-Besondere Trau- und Zeremonielokale
-1. Grundsätze
+4
+
+Für die Burgergemeinden, welche die Mitteilungen erhalten, gelten die Grundsätze der Geheimhaltung nach Artikel 44 und Artikel 56 Absatz 3 ZStV.
+
+6 Amtsräume (Lokale)
+Art. 21 Ordentliche Lokale
 1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) bewilligt auf Gesuch hin besondere Trau- und Zeremonielokale.
+Jeder Zivilstandskreis verfügt über mindestens ein ordentliches Lokal nach
+Artikel 1a Absatz 3 ZStV am Amtssitz.
+Art. 22 Besondere Lokale
+1
+Besondere Lokale ausserhalb der Zivilstandsämter nach Artikel 1a Absatz 4
+ZStV können auf Gesuch einer Anbieterin oder eines Anbieters durch Vertrag
+bewilligt werden.
 2
 
-Pro Zivilstandskreis sind höchstens zwei besondere Trau- und Zeremonielokale zu bewilligen. In begründeten Ausnahmefällen kann das Amt für Migration
-und Personenstand (Zivilstands- und Bürgerrechtsdienst) drei oder mehr besondere Trau- und Zeremonielokale bewilligen.
+Bei der Bewilligung ist auf eine ausgewogene Verteilung zwischen den Zivilstandskreisen und Regionen sowie auf das Zeremonieangebot im ordentlichen
+Lokal zu achten.
 3
 
-Die besonderen Trau- und Zeremonielokale weisen insbesondere folgende
-Kriterien auf:
 a
 b
-
-schlossähnliches Gebäude mit parkähnlicher Umgebung,
-der Amtshandlung entsprechend würdiger Raum mit attraktiver Raumausstattung und genügendem Platz- und Sitzangebot,
 c
-öffentlicher Zugang zum Lokal während Trau- und Zeremoniezeiten,
 d
-besonders attraktiver Standort des Lokals,
 e
-Erreichbarkeit mit öffentlichen oder privaten Verkehrsmitteln.
-4
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) erlässt die erforderlichen Weisungen.
-5
+f
+g
 
-Es besteht kein Rechtsanspruch auf Bewilligung. Bei Streitigkeiten entscheidet das Amt für Migration und Personenstand.
+Die besonderen Lokale weisen insbesondere folgende Kriterien auf:
+Schloss oder schlossähnliches oder historisches Gebäude,
+besonders attraktiver Standort,
+der Amtshandlung entsprechend würdiger Raum mit attraktiver Raumausstattung und angemessenem Platz- und Sitzangebot,
+öffentlicher Zugang zum Lokal während der Zeremoniezeiten,
+Erreichbarkeit mit öffentlichen oder privaten Verkehrsmitteln,
+ausreichende Kapazität, mehrere Zeremonien in Folge durchzuführen,
+hohe Kundennachfrage und gute Auslastung.
 
 7
 
 212.121
 
-Art. 20
-2. Kosten, Durchführung
+Art. 23 Organisation
 1
-Sämtliche Kosten, die für die Einrichtung und den Betrieb anfallen, gehen zu lasten der Organisation, die das besondere Trau- und Zeremonielokal zur Verfügung stellt. Die Benutzung eines besonderen Trau- und Zeremonielokals darf
-nicht mit der Verpflichtung zum Bezug weiterer kostenpflichtiger Dienstleistungen verknüpft werden. *
+Sämtliche Kosten, die für die Einrichtung und den Betrieb anfallen, gehen zulasten der Anbieterin oder des Anbieters.
 2
 
-Trauungen und Beurkundungen von eingetragenen Partnerschaften in besonderen Trau- und Zeremonielokalen werden auf Vereinbarung zwischen dem Zivilstandsamt und den Brautleuten bzw. den Partnerinnen oder den Partnern
-durchgeführt, wenn die Umstände dies erlauben.
+Die Benutzung eines besonderen Lokals darf nicht mit der Verpflichtung zum
+Bezug weiterer kostenpflichtiger Dienstleistungen verknüpft werden.
 3
 
-Das Zivilstandsamt, in dessen territorialen Zuständigkeitsbereich das besondere Trau- oder Zeremonielokal liegt, legt die Einzelheiten mit den einzelnen
-Anbietenden fest.
-4
-
-Es besteht kein Rechtsanspruch auf Trauungen und Beurkundungen von eingetragenen Partnerschaften in besonderen Trau- und Zeremonielokalen. Bei
-Streitigkeiten entscheidet das Amt für Migration und Personenstand endgültig.
-
-8 Datensicherheit
-Art. 21
+Für jedes bewilligte besondere Lokal werden die Zeremonietage und die Anzahl Zeremonien pro Tag sowie die weiteren Einzelheiten durch Vertrag festgelegt.
+Art. 24 Fehlender Rechtsanspruch
 1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) sorgt dafür, dass die Register, sämtliche Belege und die elektronischen
-Datenträger sicher aufbewahrt und vor unberechtigtem Zugriff geschützt werden.
+Es besteht kein Rechtsanspruch auf
+a
+b
+
+Abschluss eines Vertrags nach Artikel 22 Absatz 1,
+bestimmte Zeremonietage und -zeiten sowie bestimmte Anzahl Zeremonien pro Tag in Lokalen nach Artikel 21 und 22.
+
+7 Bürgerregister und Burgerrodel
+Art. 25 Grundsätze
+1
+Die Bürgerregister und Burgerrodel, die sich im Besitz des Zivilstandsamts
+befinden, bilden unter Vorbehalt von Absatz 2 einen integrierenden Bestandteil
+der Zivilstandsregister, erbringen für darin enthaltende Personenstandsdaten
+volle Beweiskraft und sind Eigentum des Kantons.
 2
 
-Es sorgt für die definitive Sicherstellung aller Zivilstandsregister als Kulturgut
-im Rahmen der Vorschriften des Bundes seit ihrer Einführung.
+Die parallel zu anderen Registern geführten Burgerrodel, die sich im Besitz
+des Zivilstandsamts befinden, bilden keinen Bestandteil des Zivilstandsregisters und gelten nach Ablauf der Schutzfrist als kantonales Archivgut.
+3
 
-9 Aufsicht
-Art. 22
-Aufsichtsbehörde
+Die Zivilstandsämter gewähren den Organen der Burgergemeinden kostenfrei
+Einsicht in die dem Zivilstandsamt abgelieferten Burgerrodel.
+Art. 26 Auszüge aus den dem Zivilstandsamt nicht abgelieferten Burgerrodeln vor 1929
 1
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) teilt der Polizei- und Militärdirektion Verstösse gegen die Meldepflicht
-mit. Diese erlässt Bussenverfügungen gemäss Artikel 91 ZStV (Art. 40 Abs. 2
-ZGB).
+Die Behörde, die im Besitz von vor dem 1. Januar 1929 eröffneten und dem
+Zivilstandsamt nicht abgelieferten Burgerrodeln ist, erstellt auf Anfrage Auszüge daraus, wenn durch die Gemeinde keine Bürgerregister geführt wurden
+oder die Personenstandsdaten nicht im Familienregister geführt sind.
 2
 
-Die Polizei- und Militärdirektion ist bei Amtspflichtverletzungen für die Anordnung von Disziplinarmassnahmen gemäss Artikel 47 ZGB zuständig.
+Auszüge an die Zivilstandsämter erfolgen kostenfrei.
 
 212.121
 
 8
 
-Art. 23
-Inspektionen
+Art. 27 Kennzeichnung des Burgerrechts im Personenstandsregister
 1
-Die Zivilstandsämter werden durch die kantonale Aufsichtsbehörde entsprechend den Vorschriften des Bundesrechts regelmässig inspiziert.
+Ein bernisches Burgerrecht wird gestützt auf einen entsprechenden Eintrag in
+den Registern der Burgergemeinden im Personenstandsregister gekennzeichnet.
+
+8 Datenschutz
+Art. 28
+1
+Die kantonale Aufsichtsbehörde im Zivilstandswesen, die Zivilstandsämter
+und die Namensänderungsbehörde können zur Datenbearbeitung in ihrem Aufgabenbereich elektronische Datenbearbeitungssysteme betreiben.
 2
 
-Die Inspektion betrifft insbesondere die organisatorische Führung des Zivilstandsamtes sowie die Einhaltung der rechtlichen und registertechnischen Bestimmungen im Zivilstandswesen.
+Die Zugriffsrechte der Mitarbeiterinnen und Mitarbeiter der kantonalen Aufsichtsbehörde im Zivilstandswesen, der Zivilstandsämter und der Namensänderungsbehörde auf die kantonalen elektronischen Datenbearbeitungssysteme
+beschränken sich auf ihren Aufgabenbereich.
+3
 
-10 Verfahren
-Art. 24
-Verfahrensgrundsätze
+Die Datenbearbeitung, -aufbewahrung und -vernichtung in den elektronischen
+Datenbearbeitungssystemen richten sich nach dem Datenschutzgesetz vom
+19. Februar 1986 (KDSG)5).
+
+9 Schlussbestimmungen
+Art. 29 Änderung von Erlassen
 1
-Das Verfahren vor den Zivilstandsämtern und der Aufsichtsbehörde richtet
-sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG1)), soweit Bundesrecht oder kantonales Recht nichts anderes vorschreiben.
-Art. 25
-Rechtsmittel
+Folgende Erlasse werden geändert:
+1.
+2.
+
+Verordnung vom 20. September 2017 über das Kantons- und Gemeindebürgerrecht (Kantonale Bürgerrechtsverordnung, KBüV)6),
+Einführungsverordnung vom 9. Dezember 2015 zur eidgenössischen Epidemiengesetzgebung (EV EpG)7).
+
+Art. 30 Aufhebung eines Erlasses
 1
-Beschwerden gegen Verfügungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie der Aufsichtsbehörde werden durch die Polizei- und Militärdirektion beurteilt.
-2
-
-Das Amt für Migration und Personenstand (Zivilstands- und Bürgerrechtsdienst) wird im Beschwerdefall bei Verfügungen der Zivilstandsbeamtinnen und
-Zivilstandsbeamten angehört.
-
-11 Schlussbestimmungen
-Art. 26
-Aufhebung eines Erlasses
+Die Verordnung vom 3. Juni 2009 über das Zivilstandswesen (ZV) 8) wird aufgehoben.
+Art. 31 Inkrafttreten
 1
-Die Verordnung vom 27. Oktober 2004 über das Zivilstandswesen (Zivilstandsverordnung, ZV) (BSG 212.121) wird aufgehoben.
-Art. 27
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+Diese Verordnung tritt am 1. Januar 2022 in Kraft.
+5)
+6)
+7)
+8)
 
-A1 Anhang 1: Umschreibung der Zivilstandskreise und
-Bezeichnung der Amtssitze (Art. 1)
-Art. A1-1
-1
-
-1)
-
-BSG 155.21
+BSG 152.04
+BSG 121.111
+BSG 815.122
+BSG 212.121
 
 9
+Bern, 3. November 2021
+
+212.121
+Im Namen des Regierungsrates
+Die Präsidentin: Simon
+Der Staatsschreiber: Auer
+
+Vom Eidgenössischen Justiz- und Polizeidepartement am 2. Dezember 2021
+genehmigt.
 
 212.121
 
-Nr.
+10
 
-Name des Kreises
+Änderungstabelle - nach Beschluss
+Beschluss
+03.11.2021
+
+Inkrafttreten
+01.01.2022
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+21-101
+
+11
+
+212.121
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+03.11.2021
+
+Inkrafttreten
+01.01.2022
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+21-101
+
+1
+
+212.121-A1
+
+Anhang 1 zu Artikel 1
+(Stand 01.01.2022)
+
+Umschreibung der Zivilstandskreise und Bezeichnung der Amtssitze
+Nr. Name des Kreises
 
 Gebietsumschreibung des Kreises
 
-Amtssitz des Zivilstandsamtes
+Amtssitz des
+Zivilstandsamts
 
 1.
 
 Berner Jura
 
-alle politischen
-Gemeinden des Verwaltungskreises Berner Jura
+alle politischen Gemeinden des
+Verwaltungskreises
+Berner
+Jura
 
 Courtelary
 
@@ -413,153 +475,58 @@ Courtelary
 
 Seeland
 
-alle politischen
+alle politischen Gemeinden der
+Verwaltungskreise Biel/Bienne
+und Seeland
+
 Biel
-Gemeinden der Verwaltungskreise Biel/Bienne und Seeland
 
 3.
 
 Emmental
 
-alle politischen
-Gemeinden des Verwaltungskreises Emmental
+alle politischen Gemeinden des
+Verwaltungskreises Emmental
 
-Langnau im Emmental
+Langnau im
+Emmental
 
 4.
 
 Oberaargau
 
-alle politischen
-Gemeinden des Verwaltungskreises
-Oberaargau
+alle politischen Gemeinden des
+Verwaltungskreises Oberaargau
 
 Langenthal
 
 5.
 
-Bern-Mittelland *
+Bern-Mittelland
 
-alle politischen
-Gemeinden des Verwaltungskreises BernMittelland
+alle politischen Gemeinden des
+Verwaltungskreises Bern-Mittelland
 
 Bern
 
 6.
 
-Oberland West
+Oberland
+West
 
-alle politischen
-Gemeinden der Verwaltungskreise Thun,
+alle politischen Gemeinden der
+Verwaltungskreise
+Thun,
 Obersimmental-Saanen, Frutigen-Niedersimmental
 
 Thun
 
 7.
 
-Oberland Ost
+Oberland
+Ost
 
-alle politischen
-Gemeinden des Verwaltungskreises Interlaken-Oberhasli
+alle politischen Gemeinden des
+Verwaltungskreises InterlakenOberhasli
 
 Interlaken
-
-Bern, 3. Juni 2009
-
-Im Namen des Regierungsrates
-Der Präsident: Käser
-Der Staatsschreiber: Nuspliger
-
-212.121
-Vom Eidgenössischen Justiz- und Polizeidepartement am 19. Oktober 2009
-genehmigt
-
-10
-
-11
-
-212.121
-
-Änderungstabelle - nach Beschluss
-Beschluss
-03.06.2009
-14.10.2009
-
-Inkrafttreten
-01.01.2010
-01.01.2010
-
-24.10.2012
-24.10.2012
-13.11.2013
-
-01.01.2013
-01.01.2013
-23.12.2013
-
-Element
-Erlass
-Art. A1-1 Abs. 1,
-Tabelle, "5." /
-"Name des Kreises"
-Art. 10 Abs. 3
-Art. 13 Abs. 2
-Art. 20 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-09-68
-09-119
-
-geändert
-geändert
-geändert
-
-12-97
-12-97
-13-102
-
-212.121
-
-12
-
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 10 Abs. 3
-Art. 13 Abs. 2
-Art. 20 Abs. 1
-Art. A1-1 Abs. 1,
-Tabelle, "5." /
-"Name des Kreises"
-
-Beschluss
-03.06.2009
-24.10.2012
-24.10.2012
-13.11.2013
-14.10.2009
-
-Inkrafttreten
-01.01.2010
-01.01.2013
-01.01.2013
-23.12.2013
-01.01.2010
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-09-68
-12-97
-12-97
-13-102
-09-119
