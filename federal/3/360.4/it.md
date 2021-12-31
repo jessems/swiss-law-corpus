@@ -4,8 +4,8 @@ sr: "360.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/333"
 title: "Accordo del 2 aprile 2014 sulla gestione nazionale dei centri comuni di cooperazione di polizia e doganale (CCPD) di Ginevra e Chiasso"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/333/20140801/it/xml/fedlex-data-admin-ch-eli-cc-2014-333-20140801-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/333/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2014-333-20220101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,17 +17,17 @@ Approvato dall’assemblea plenaria della Conferenza delle direttrici e dei dire
 
 Approvato dal Consiglio federale il 2 aprile 2014
 
-(Stato 1° agosto 2014)
+(Stato 1° gennaio 2022)
 
-Il Consiglio federale svizzero<br>e<br>la Conferenza delle direttrici e dei direttori dei dipartimenti cantonali di giustizia <br>e polizia (CDDGP),
+Il Consiglio federale svizzero <br>e <br>la Conferenza delle direttrici e dei direttori dei dipartimenti cantonali di giustizia <br>e polizia (CDDGP),
 
 di seguito denominati «le Parti»,
 
 visti
 
-- – l’Accordo del 9 ottobre 2007[^1] tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale;
-- – il Protocollo addizionale del 28 gennaio 2002[^2] all’Accordo dell’11 maggio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese relativo alla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale;
-- – l’Accordo del 10 settembre 1998[^3] tra la Confederazione Svizzera e la Repubblica Italiana relativo alla cooperazione tra le autorità di polizia e doganali; e
+- – l’Accordo del 9 ottobre 2007[^1] tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale,
+- – il Protocollo addizionale del 28 gennaio 2002[^2] all’Accordo dell’11 maggio 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese relativo alla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale,
+- – l’Accordo del 10 settembre 1998[^3] tra la Confederazione Svizzera e la Repubblica Italiana relativo alla cooperazione tra le autorità di polizia e doganali, e
 - – il Protocollo del 17 settembre 2002[^4] tra la Confederazione Svizzera e la Repubblica Italiana relativo all’istituzione di centri di cooperazione di polizia e doganale,
 
 miranti ad agevolare e snellire la cooperazione transfrontaliera in materia di polizia e doganale con la Francia e con l’Italia attraverso l’istituzione di centri di cooperazione bilaterale (CCPD);
@@ -46,12 +46,12 @@ Il presente accordo disciplina l’organizzazione della parte nazionale dei CCPD
 
 <sup>1</sup>
 
-Le seguenti autorità federali e cantonali partecipano ai servizi svizzeri di Ginevra e Chiasso e vi distaccano propri collaboratori (unità distaccante):
+Le seguenti autorità federali e cantonali partecipano ai servizi svizzeri di Ginevra e Chiasso e vi distaccano propri collaboratori (unità distaccante):[^6]
 
 - a. l’Ufficio federale di polizia (fedpol);
-- b. la Segreteria di Stato della migrazione[^6],
-- c. l’Amministrazione federale delle dogane, rappresentata dal Corpo delle guardie di confine (Cgcf);
-- d. le polizie cantonali[^7].
+- b. la Segreteria di Stato della migrazione[^7],
+- c. l’Ufficio federale della dogana e della sicurezza dei confini[^8], rappresentata dal Corpo delle guardie di confine (Cgcf);
+- d. le polizie cantonali.
 
 <sup>2</sup> I servizi svizzeri non sono dotati di personalità giuridica.
 
@@ -87,12 +87,12 @@ Ciascun comitato direttivo è composto delle seguenti persone:
 
 Nel quadro della conduzione strategica dei servizi svizzeri, il comitato direttivo assume segnatamente i seguenti compiti:
 
-- a. rappresentare la Svizzera in seno al rispettivo organo bilaterale (Svizzera-Francia o Svizzera-Italia) conformemente ai protocolli addizionali[^8] e garantirne una posizione unitaria;
+- a. rappresentare la Svizzera in seno al rispettivo organo bilaterale (Svizzera-Francia o Svizzera-Italia) conformemente ai protocolli addizionali[^9] e garantirne una posizione unitaria;
 - b. informare tempestivamente e in modo dettagliato l’autorità competente o interessata in merito a eventi o decisioni sensibili sotto il profilo politico concernenti il CCPD o i servizi svizzeri;
 - c. definire gli obiettivi, i compiti e l’organizzazione dei servizi svizzeri;
 - d. scegliere il coordinatore svizzero d’intesa con la rispettiva unità distaccante;
 - e. approvare l’elenco degli obblighi del coordinatore svizzero nonché gli ordini di servizio da questi pronunciati;
-- f. approvare i regolamenti interni del CCPD[^9] e autorizzare il coordinatore svizzero a firmarli;
+- f. approvare i regolamenti interni del CCPD[^10] e autorizzare il coordinatore svizzero a firmarli;
 - g. approvare il rapporto annuale stilato dal coordinatore svizzero sulla gestione del servizio svizzero e destinato alle autorità che vi partecipano;
 - h. fungere da centro di contatto per le questioni strategiche tra il servizio svizzero e le autorità interessate;
 - i. sottoporre alla direzione di fedpol la proposta di bilancio del CCPD per approvazione;
@@ -230,7 +230,7 @@ Il rapporto di lavoro tra l’unità distaccante e il collaboratore continua anc
 
 ###### Art. 21 Acquisti
 
-<sup>1</sup> In considerazione dell’articolo 2*c* dell’ordinanza dell’11 dicembre 1995[^10] sugli acquisti pubblici nonché dell’assunzione delle spese ai sensi dell’articolo 10 capoverso 1, agli acquisti si applica la legislazione federale in materia di acquisti pubblici.
+<sup>1</sup> In considerazione dell’articolo 2*c* dell’ordinanza dell’11 dicembre 1995[^11] sugli acquisti pubblici nonché dell’assunzione delle spese ai sensi dell’articolo 10 capoverso 1, agli acquisti si applica la legislazione federale in materia di acquisti pubblici.
 
 <sup>2</sup> Gli acquisti sono effettuati conformemente ai processi e alle procedure di fedpol. Il commissariato CCPD coordina le richieste di acquisto pervenute.
 
@@ -252,7 +252,7 @@ Le Parti risolvono di comune accordo, mediante negoziati, eventuali divergenze r
 
 ###### Art. 25 Entrata in vigore
 
-Il presente accordo è concluso tra il Consiglio federale e il CDDGP. Entra in vigore il primo giorno del secondo mese successivo alla data dell’ultima firma, ma al più presto con l’entrata in vigore dell’articolo 6*a* della legge federale del 7 ottobre 1994[^11] sugli Uffici centrali di polizia giudiziaria della Confederazione.
+Il presente accordo è concluso tra il Consiglio federale e il CDDGP. Entra in vigore il primo giorno del secondo mese successivo alla data dell’ultima firma, ma al più presto con l’entrata in vigore dell’articolo 6*a* della legge federale del 7 ottobre 1994[^12] sugli Uffici centrali di polizia giudiziaria della Confederazione.
 
 ###### Art. 26 Durata e denuncia
 
@@ -267,12 +267,13 @@ Il presente accordo è concluso tra il Consiglio federale e il CDDGP. Entra in v
 
 [^1]: RS 0.360.349.1
 [^2]: RS 0.360.349.11
-[^3]: RS 0.360.454.1
+[^3]: [RU 2001 1525. RU 2016 3603 art. 43 n. 3]. Vedi ora: Acc. del 14 ott. 2013 (RS 0.360.454.1).
 [^4]: RS 0.360.454.11
 [^5]: RS 360
-[^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Cfr. art. 1 dell’Acc. del 9 ott. 2007 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale (RS 0.360.349.1) nonché art. 3 lett. b dell’Acc. del 10 set. 1998 tra la Confederazione Svizzera e la Repubblica Italiana relativo alla cooperazione tra le autorità di polizia e doganali (RS 0.360.454.1).
-[^8]: Cfr. art. 8 par. 2 del Prot. addizionale del 28 gen. 2002 all’Acc. dell’11 mag. 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese relativo alla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale (RS 0.360.349.11; di seguito: Protocollo addizionale Francia) e art. 7 par. 1 del Prot. del 17 set. 2002 tra la Confederazione Svizzera e la Repubblica Italiana relativo all’istituzione di centri di cooperazione di polizia e doganale (RS 0.360.454.11; di seguito: Protocollo Italia).
-[^9]: Cfr. art. 2 par. 5 del Protocollo addizionale Francia e art. 3 par. 3 del Protocollo Italia.
-[^10]: RS 172.056.11
-[^11]: RS 360
+[^6]: Cfr. art. 1 dell’Acc. del 9 ott. 2007 tra il Consiglio federale svizzero e il Governo della Repubblica francese sulla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale (RS 0.360.349.1), nonché art. 2 primo lemma dell’Acc. del 14 ott. 2013 tra la Confederazione Svizzera e la Repubblica Italiana relativo alla cooperazione tra le autorità di polizia e doganali (RS 0.360.454.1).
+[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^9]: Cfr. art. 8 par. 2 del Prot. addizionale del 28 gen. 2002 all’Acc. dell’11 mag. 1998 tra il Consiglio federale svizzero e il Governo della Repubblica francese relativo alla cooperazione transfrontaliera in materia giudiziaria, di polizia e doganale (RS 0.360.349.11; di seguito: Protocollo addizionale Francia) e art. 7 par. 1 del Prot. del 17 set. 2002 tra la Confederazione Svizzera e la Repubblica Italiana relativo all’istituzione di centri di cooperazione di polizia e doganale (RS 0.360.454.11; di seguito: Protocollo Italia).
+[^10]: Cfr. art. 2 par. 5 del Protocollo addizionale Francia e art. 3 par. 3 del Protocollo Italia.
+[^11]: Ora l’O del 12 feb. 2020 sugli appalti pubblici (OAPub) (RS 172.056.11).
+[^12]: RS 360

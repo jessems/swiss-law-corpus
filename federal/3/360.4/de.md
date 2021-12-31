@@ -4,8 +4,8 @@ sr: "360.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/333"
 title: "Vereinbarung vom 2. April 2014 über den nationalen Betrieb gemeinsamer Polizei- und Zollkooperationszentren (CCPD) in Genf und Chiasso"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/333/20140801/de/xml/fedlex-data-admin-ch-eli-cc-2014-333-20140801-de-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/333/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-333-20220101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,13 @@ Durch die Plenarversammlung der Konferenz der kantonalen Justiz- und Polizeidire
 
 Vom Bundesrat am 2. April 2014 gutgeheissen.
 
-(Stand am 1. August 2014)
+(Stand am 1. Januar 2022)
 
-Der Schweizerische Bundesrat<br>und<br>die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD)
+Der Schweizerische Bundesrat <br>und <br>die Konferenz der kantonalen Justiz- und Polizeidirektorinnen und -direktoren (KKJPD)
 
 nachfolgend die Vertragsparteien genannt, haben
 
-gestützt auf
+gestützt auf:
 
 - – das Abkommen vom 9. Oktober 2007[^1] zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen,
 - – das Zusatzprotokoll vom 28. Januar 2002[^2] zum Abkommen vom 11. Mai 1998 zwischen dem Schweizerischen Bundesrat und der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen,
@@ -46,12 +46,12 @@ Die vorliegende Vereinbarung regelt die Organisation des nationalen Teils der CC
 
 <sup>1</sup>
 
-An den Schweizer Dienststellen in Genf und Chiasso sind folgende Behörden des Bundes und der Kantone beteiligt, die Mitarbeitende entsenden (Entsendeeinheit):
+An den Schweizer Dienststellen in Genf und Chiasso sind folgende Behörden des Bundes und der Kantone beteiligt, die Mitarbeitende entsenden (Entsendeeinheit):[^6]
 
 - a. das Bundesamt für Polizei (fedpol);
-- b. das Staatssekretariat für Migration[^6];
-- c. die Eidgenössische Zollverwaltung, vertreten durch das Grenzwachtkorps (GWK);
-- d. die Kantonspolizeien[^7].
+- b. das Staatssekretariat für Migration[^7];
+- c. das Bundesamt für Zoll und Grenzsicherheit[^8], vertreten durch das Grenzwachtkorps (GWK);
+- d. die Kantonspolizeien.
 
 <sup>2</sup> Die Schweizer Dienststellen besitzen keine Rechtspersönlichkeit.
 
@@ -87,12 +87,12 @@ In jedem Leitungsausschuss haben folgende Personen Einsitz:
 
 Für die strategische Leitung der Schweizer Dienststellen nimmt der Leitungsausschuss namentlich folgende Aufgaben wahr:
 
-- a. Vertretung der Schweiz im binationalen Gremium (Schweiz-Frankreich bzw. Schweiz-Italien) gemäss Zusatzprotokollen[^8] sowie Sicherstellung einer einheitlichen Schweizer Position;
+- a. Vertretung der Schweiz im binationalen Gremium (Schweiz-Frankreich bzw. Schweiz-Italien) gemäss Zusatzprotokollen[^9] sowie Sicherstellung einer einheitlichen Schweizer Position;
 - b. Umgehende und umfassende Information der zuständigen bzw. betroffenen Behörde über politisch sensible Ereignisse oder Entscheide im Zusammenhang mit den CCPD oder den Schweizer Dienststellen;
 - c. Konkretisierung der Ziele, Aufgaben und Organisation der Schweizer Dienststellen;
 - d. Wahl der Schweizer Koordinatorin oder des Schweizer Koordinators in Absprache mit deren oder dessen Entsendeeinheit;
 - e. Genehmigung des Pflichtenhefts der Schweizer Koordinatorin oder des Schweizer Koordinators sowie deren oder dessen Dienstanweisungen;
-- f. Genehmigung der internen Reglemente der CCPD[^9] und Ermächtigung der Schweizer Koordinatorin oder des Schweizer Koordinators zu deren Unterzeichnung;
+- f. Genehmigung der internen Reglemente der CCPD[^10] und Ermächtigung der Schweizer Koordinatorin oder des Schweizer Koordinators zu deren Unterzeichnung;
 - g. Genehmigung des jährlichen Berichts der Schweizer Koordinatorin oder des Schweizer Koordinators betreffend den Betrieb der Schweizer Dienststelle zuhanden der daran beteiligten Behörden;
 - h. Wahrnehmung seiner Funktion als Kontaktstelle zwischen der Schweizer Dienststelle und den daran beteiligten Behörden für strategische Angelegenheiten;
 - i. Verabschiedung des CCPD-Budgetantrags zuhanden der Direktion fedpol;
@@ -230,7 +230,7 @@ Das Arbeitsverhältnis zwischen der Entsendeeinheit und der oder dem Mitarbeiten
 
 ###### Art. 21 Beschaffungen
 
-<sup>1</sup> Unter Berücksichtigung von Artikel 2*c* der Verordnung vom 11. Dezember 1995[^10] über das öffentliche Beschaffungswesen und der Kostentragung zwischen Bund und Kantonen gemäss Artikel 10 Absatz 1 ist auf Beschaffungen das Beschaffungsrecht des Bundes anwendbar.
+<sup>1</sup> Unter Berücksichtigung von Artikel 2*c* der Verordnung vom 11. Dezember 1995[^11] über das öffentliche Beschaffungswesen und der Kostentragung zwischen Bund und Kantonen gemäss Artikel 10 Absatz 1 ist auf Beschaffungen das Beschaffungsrecht des Bundes anwendbar.
 
 <sup>2</sup> Die Beschaffungen erfolgen nach Massgabe der Prozesse und Verfahren von fedpol. Das Kommissariat CCPD koordiniert die eingehenden Beschaffungsanträge.
 
@@ -252,7 +252,7 @@ Allfällige Differenzen, die sich beim Vollzug der vorliegenden Vereinbarung erg
 
 ###### Art. 25 Inkrafttreten
 
-Die vorliegende Vereinbarung wird zwischen dem Bundesrat und der KKJPD abgeschlossen. Sie tritt am ersten Tag des zweiten Monats nach Erhalt der letzten Unterschrift in Kraft, frühestens aber mit Inkrafttreten von Artikel 6*a* des Bundesgesetzes vom 7. Oktober 1994[^11] über kriminalpolizeiliche Zentralstellen des Bundes.
+Die vorliegende Vereinbarung wird zwischen dem Bundesrat und der KKJPD abgeschlossen. Sie tritt am ersten Tag des zweiten Monats nach Erhalt der letzten Unterschrift in Kraft, frühestens aber mit Inkrafttreten von Artikel 6*a* des Bundesgesetzes vom 7. Oktober 1994[^12] über kriminalpolizeiliche Zentralstellen des Bundes.
 
 ###### Art. 26 Laufzeit und Kündigung
 
@@ -262,17 +262,17 @@ Die vorliegende Vereinbarung wird zwischen dem Bundesrat und der KKJPD abgeschlo
 
 | Bern, den 10. April 2014 | Bern, den 10. April 2014 |
 |---|---|
-| Im Namen <br>des Schweizerischen Bundesrats: | Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren: |
-| Bundesrätin Simonetta Sommaruga,<br>Vorsteherin Eidgenössisches Justiz- und Polizeidepartement | Hans-Jürg Käser,<br>Präsident |
+| Im Namen <br>des Schweizerischen Bundesrats: Bundesrätin Simonetta Sommaruga,<br>Vorsteherin Eidgenössisches Justiz- und Polizeidepartement | Konferenz der Kantonalen Justiz- und Polizeidirektorinnen und -direktoren: Hans-Jürg Käser,<br>Präsident |
 
 [^1]: SR 0.360.349.1
 [^2]: SR 0.360.349.11
-[^3]: SR 0.360.454.1
+[^3]: [AS 2001 1525. AS 2016 3603 Art. 43 Ziff. 3]. Siehe heute: das Abk. vom 14. Okt. 2013 (SR 0.360.454.1).
 [^4]: SR 0.360.454.11
 [^5]: SR 360
-[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^7]: Vgl. Art. 1 des Abk. vom 9. Okt. 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen (SR 0.360.349.1) und Art. 3 Bst. b des Abk. vom 10. Sept. 1998 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Zusammenarbeit der Polizei- und Zollbehörden (SR 0.360.454.1).
-[^8]: Vgl. Art. 8 Abs. 2 des Zusatzprotokolls vom 28. Januar 2002 zum Abk. vom 11. Mai 1998 zwischen dem Schweizerischen Bundesrat und der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen (SR 0.360.349.11; nachfolgend: ZP Frankreich) und Art. 7 Abs. 1 des Prot. vom 17. Sept. 2002 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Errichtung gemeinsamer Zentren für Polizei- und Zollzusammenarbeit (SR 0.360.454.11; nachfolgend: Protokoll Italien).
-[^9]: Vgl. Art. 2 Abs. 5 ZP Frankreich und Art. 3 Abs. 3 Protokoll Italien.
-[^10]: SR 172.056.11
-[^11]: SR 360
+[^6]: Vgl. Art. 1 des Abk. vom 9. Okt. 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen (SR 0.360.349.1) und Art. 2 1. Lemma des Abk. vom 14. Okt. 2013 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Zusammenarbeit der Polizei- und Zollbehörden (SR 0.360.454.1).
+[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^9]: Vgl. Art. 8 Abs. 2 des Zusatzprotokolls vom 28. Januar 2002 zum Abk. vom 11. Mai 1998 zwischen dem Schweizerischen Bundesrat und der Französischen Republik über die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen (SR 0.360.349.11; nachfolgend: ZP Frankreich) und Art. 7 Abs. 1 des Prot. vom 17. Sept. 2002 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Errichtung gemeinsamer Zentren für Polizei- und Zollzusammenarbeit (SR 0.360.454.11; nachfolgend: Protokoll Italien).
+[^10]: Vgl. Art. 2 Abs. 5 ZP Frankreich und Art. 3 Abs. 3 Protokoll Italien.
+[^11]: SR 172.056.11
+[^12]: SR 360
