@@ -4,20 +4,20 @@ sr: "944.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/379"
 title: "Ordinanza del 4 giugno 2010 sulla dichiarazione concernente il legno e i prodotti del legno"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2010-379-20130101-it-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2010-379-20220101-it-xml-7.xml"
 format: "akn"
 ---
 
 944.021
 
-Ordinanza<br>sulla dichiarazione concernente il legno e<br>i prodotti del legno
+Ordinanza<br>sulla dichiarazione concernente il legno <br>e i prodotti del legno
 
-del 4 giugno 2010 (Stato 1° gennaio 2013)
+del 4 giugno 2010 (Stato 1° gennaio 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 4 e 11 della legge federale del 5 ottobre 1990[^1] sull’informazione<br>dei consumatori (LIC);<br>visto l’articolo 46*a* della legge del 21 marzo 1997[^2] sull’organizzazione<br>del Governo e dell’Amministrazione (LOGA),
+visti gli articoli 4 e 11 della legge federale del 5 ottobre 1990[^1] <br>sull’informazione dei consumatori (LIC);<br>visto l’articolo 35*g* capoverso 2 della legge del 7 ottobre 1983[^2] <br>sulla protezione dell’ambiente (LPAmb);<br>visto l’articolo 46*a* della legge del 21 marzo 1997[^3] sull’organizzazione del Governo e dell’Amministrazione (LOGA),[^4]
 
 ordina:
 
@@ -27,7 +27,7 @@ ordina:
 
 <sup>1</sup> La presente ordinanza disciplina l’obbligo di dichiarazione per il legno e i prodotti del legno che sono forniti ai consumatori, nonché il controllo di tale dichiarazione.
 
-<sup>2</sup> Previa consultazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^3] definisce il legno e i prodotti del legno ai quali si applica la presente ordinanza.
+<sup>2</sup> Previa consultazione del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC), il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^5] definisce il legno e i prodotti del legno ai quali si applica la presente ordinanza.
 
 <sup>3</sup>
 
@@ -94,7 +94,7 @@ Chi fornisce legno o prodotti del legno ai consumatori ha l’obbligo di:
 
 <sup>2</sup> A tale fine può avvalersi di servizi pubblici e privati.
 
-<sup>3</sup> Può esigere che l’Amministrazione federale delle dogane gli trasmetta per un periodo determinato i dati relativi alle importazioni doganali di legno e prodotti del legno precisamente designati.[^4]
+<sup>3</sup> Può esigere che l’Ufficio federale della dogana e della sicurezza dei confini[^6] gli trasmetta per un periodo determinato i dati relativi alle importazioni doganali di legno e prodotti del legno precisamente designati.[^7]
 
 ###### Art. 7 Svolgimento del controllo
 
@@ -102,7 +102,7 @@ Chi fornisce legno o prodotti del legno ai consumatori ha l’obbligo di:
 
 I controlli dell’UFDC avvengono sotto forma di:
 
-- a. controlli a campione presso i luoghi di vendita; oppure
+- a.[^8] controlli a campione presso i luoghi di fornitura; oppure
 - b. verifica precisa in base a indicazioni fondate relative alla mancata conformità di una dichiarazione alle disposizioni.
 
 <sup>2</sup> L’UFDC può consultare bollettini di consegna, contratti, fatture nonché altri documenti utili e, se necessario, può prelevare campioni per l’identificazione e disporre esami. A tale fine l’UFDC può, durante il normale orario di lavoro, accedere ai locali commerciali delle persone che forniscono legno o prodotti del legno ai consumatori.
@@ -119,7 +119,7 @@ I controlli dell’UFDC avvengono sotto forma di:
 
 <sup>3</sup> La tariffa oraria ammonta a 200 franchi.
 
-<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^5] sugli emolumenti.
+<sup>4</sup> Per il resto sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre 2004[^9] sugli emolumenti.
 
 # Sezione 4: Sanzioni penali
 
@@ -131,7 +131,7 @@ Chi viola le disposizioni sulla dichiarazione di cui agli articoli 2–4 è puni
 
 ###### Art. 10 Modifica del diritto vigente
 
-... [^6]
+…[^10]
 
 ###### Art. 11 Disposizione transitoria
 
@@ -142,8 +142,12 @@ Il legno e i prodotti del legno che non soddisfanno le disposizioni della presen
 La presente ordinanza entra in vigore il 1° ottobre 2010.
 
 [^1]: RS 944.0
-[^2]: RS 172.010
-[^3]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^4]: RU 2012 5617
-[^5]: RS 172.041.1
-[^6]: La modifica può essere consultata alla RU 2010 2873.
+[^2]: RS 814.01
+[^3]: RS 172.010
+[^4]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 mag. 2021 sul commercio di legno, in vigore dal 1° gen. 2022 (RU 2021 306).
+[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022.
+[^7]: RU 2012 5617
+[^8]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 mag. 2021 sul commercio di legno, in vigore dal 1° gen. 2022 (RU 2021 306).
+[^9]: RS 172.041.1
+[^10]: La modifica può essere consultata alla RU 2010 2873.

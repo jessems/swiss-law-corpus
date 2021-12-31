@@ -4,8 +4,8 @@ sr: "944.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/379"
 title: "Ordinance of 4 June 2010 on the Declaration for Timber and Timber Products"
 lang: "en"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20130101/en/xml/fedlex-data-admin-ch-eli-cc-2010-379-20130101-en-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2010-379-20220101-en-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,21 +15,21 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on the Declaration for Timber and Timber Products
 
-of 4 June 2010 (Status as of 1 January 2013)
+of 4 June 2010 (Status as of 1 January 2022)
 
 The Swiss Federal Council,
 
-based on Articles 4 and 11 of the Consumer Information Act of 5 October 1990[^1] (ConsumIA) and Article 46*a* of the Government and Administration Organisation Act of 21 March 1997[^2] (GAOA),
+based on Articles 4 and 11 of the Consumer Information Act of 5 October 1990[^1] (ConsumIA); <br>based on Article 35*g* paragraph 2 of the Environmental Protection Act <br>of 7 October 1983[^2] (EPA);<br>based on Article 46*a* of the Government and Administration Organisation Act <br>of 21 March 1997[^3] (GAOA),[^4]
 
 ordains:
 
-# Section 1: Subject Matter
+# Section 1 Subject Matter
 
 ###### Art. 1
 
 <sup>1</sup> This Ordinance regulates duties to declare in respect of timber and timber products supplied to consumers and the verification of that declaration.
 
-<sup>2</sup> The Federal Department of Economic Affairs, Education and Research (EAER)[^3], after consulting the Federal Department of the Environment, Transport, Energy and Communications (DETEC), shall determine the timber and timber products to which this Ordinance applies.
+<sup>2</sup> The Federal Department of Economic Affairs, Education and Research (EAER)[^5], after consulting the Federal Department of the Environment, Transport, Energy and Communications (DETEC), shall determine the timber and timber products to which this Ordinance applies.
 
 <sup>3</sup>
 
@@ -39,7 +39,7 @@ This Ordinance does not apply to the following timber products:
 - b. waste;
 - c. recycling products.
 
-# Section 2: Duties to Declare
+# Section 2 Duties to Declare
 
 ###### Art. 2 Duty to declare the timber species
 
@@ -54,7 +54,7 @@ Any person who supplies timber or timber products to consumers must:
 
 <sup>3</sup> If the timber cannot be allocated to a specific species or if the species cannot be determined with certainty, several timber species or the genus may be given.
 
-<sup>4</sup> In the case of derived wood products based on wood chips or wood fibres, the indication "mixed timber" is permitted.
+<sup>4</sup> In the case of derived wood products based on wood chips or wood fibres, the indication «mixed timber» is permitted.
 
 <sup>5</sup> In the case of products that are composed of more than three components made of different timber species, at least the three species that make up the largest proportion by mass of the product must be indicated. The timber species of a veneer must be indicated if it covers the surface of a product subject to declaration.
 
@@ -68,7 +68,7 @@ Any person who supplies timber or timber products to consumers must:
 
 <sup>4</sup> If more than five countries of origin come into consideration, the smallest possible geographical area from which the timber originated may be given.
 
-<sup>5</sup> If it is not possible to allocate the timber to several possible countries of origin or to a geographical area in accordance with paragraph 4, the indication "origin unknown" may be used.
+<sup>5</sup> If it is not possible to allocate the timber to several possible countries of origin or to a geographical area in accordance with paragraph 4, the indication «origin unknown» may be used.
 
 <sup>6</sup> In the case of products that are composed of more than three components made of different timber species, at least the place of origin of the three species that make up the largest proportion by mass of the product must be indicated. The place of origin of a veneer must be indicated if it covers the surface of a product subject to declaration.
 
@@ -82,7 +82,7 @@ Any person who supplies timber or timber products to consumers must:
 
 <sup>4</sup> The species and place of origin of the timber must be indicated in an official Swiss language.
 
-# Section 3: Verification of the Declaration
+# Section 3 Verification of the Declaration
 
 ###### Art. 5 Self-verification
 
@@ -96,7 +96,7 @@ Any person who supplies timber or timber products to consumers must:
 
 <sup>2</sup> It may call on the assistance of private and public agencies when carrying out verification procedures.
 
-<sup>3</sup> It may request the Federal Customs Administration to report import declaration data on specific indications of timber and timber products for a fixed period of time.
+<sup>3</sup> It may request the Federal Office for Customs and Border Security[^6] to report import declaration data on specific indications of timber and timber products for a fixed period of time.
 
 ###### Art. 7 Conduct of verification procedure
 
@@ -104,7 +104,7 @@ Any person who supplies timber or timber products to consumers must:
 
 The verification procedure by the FCAB shall be carried out:
 
-- a. in the form of random tests at sales points; or
+- a.[^7] in the form of random tests at the points of supply; or
 - b. in the form of specific tests based on substantiated evidence that a declaration does not comply with the provisions of this Ordinance.
 
 <sup>2</sup> The FCAB may inspect delivery notes, contracts, bills and other required documents and if necessary take samples for identification purposes and arrange for these to be tested. It may for this purpose during normal working hours enter the business premises of the person supplying the timber or the timber product to consumers.
@@ -121,19 +121,19 @@ The verification procedure by the FCAB shall be carried out:
 
 <sup>3</sup> The hourly rate amounts to 200 Swiss francs.
 
-<sup>4</sup> The provisions of the General Fees Ordinance of 8 September 2004[^4] also apply.
+<sup>4</sup> The provisions of the General Fees Ordinance of 8 September 2004[^8] also apply.
 
-# Section 4: Penalties
+# Section 4 Penalties
 
 ###### Art. 9
 
 Any person who infringes the provisions on declaration in accordance with Articles 2–4 shall be liable to the penalties contained in Article 11 ConsumIA.
 
-# Section 5: Final Provisions
+# Section 5 Final Provisions
 
 ###### Art. 10 Amendment of Current Legislation
 
-…[^5]
+…[^9]
 
 ###### Art. 11 Transitional provision
 
@@ -144,7 +144,11 @@ Timber and timber products which do not respect the provisions of this Ordinance
 This Ordinance comes into force on 1 October 2010.
 
 [^1]: SR 944.0
-[^2]: SR 172.010
-[^3]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (SR 170.512.1) on 1 Jan. 2013. The amendment has been made throughout the text.
-[^4]: SR 172.041.1
-[^5]: The amendments may be consulted under AS 2010 2873.
+[^2]: SR 814.01
+[^3]: SR 172.010
+[^4]: Amended by Annex 3 No 2 of the Timber Trade Ordinance of 12 May 2021, in force since 1 Jan. 2022 (AS 2021 306).
+[^5]: The name of this administrative unit was amended in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. The amendment has been made throughout the text.
+[^6]: The name of this administrative unit was changed on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
+[^7]: Amended by Annex 3 No 2 of the Timber Trade Ordinance of 12 May 2021, in force since 1 Jan. 2022 (AS 2021 306).
+[^8]: SR 172.041.1
+[^9]: The amendments may be consulted under AS 2010 2873.

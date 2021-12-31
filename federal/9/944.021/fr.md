@@ -4,8 +4,8 @@ sr: "944.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/379"
 title: "Ordonnance du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-379-20130101-fr-xml-1.xml"
+version: "2022-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/379/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-379-20220101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance<br>sur la déclaration concernant le bois et les produits en bois
 
-du 4 juin 2010 (Etat le 1<sup>er</sup> janvier 2013)
+du 4 juin 2010 (État le 1<sup>er</sup> janvier 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 4 et 11 de la loi fédérale du 5 octobre 1990 sur l’information des consommatrices et des consommateurs (LIC)[^1],<br>vu l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^2],
+vu les art. 4 et 11 de la loi fédérale du 5 octobre 1990 sur l’information <br>des consommatrices et des consommateurs (LIC)[^1], l’art. 35*g*, al. 2, <br>de la loi du 7 octobre 1983 sur la protection de l’environnement[^2] <br>et l’art. 46*a* de la loi du 21 mars 1997 sur l’organisation du gouvernement <br>et de l’administration[^3],[^4]
 
 arrête:
 
@@ -27,7 +27,7 @@ arrête:
 
 <sup>1</sup> La présente ordonnance règle, pour le bois et les produits en bois qui sont remis aux consommateurs, l’obligation de déclarer et le contrôle de la déclaration.
 
-<sup>2</sup> Après avoir consulté le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^3] détermine le bois et les produits en bois auxquels s’applique la présente ordonnance.
+<sup>2</sup> Après avoir consulté le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC), le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^5] détermine le bois et les produits en bois auxquels s’applique la présente ordonnance.
 
 <sup>3</sup>
 
@@ -45,7 +45,7 @@ La présente ordonnance n’est pas applicable aux produits en bois suivants:
 
 Toute personne qui remet du bois ou des produits en bois aux consommateurs doit:
 
-- a. indiquer le nom commercial du bois; et
+- a. indiquer le nom commercial du bois, et
 - b. fournir les indications permettant aux consommateurs de retrouver le nom scientifique du bois.
 
 <sup>2</sup> Après avoir consulté le DETEC, le DEFR fixe la nomenclature de référence des noms commerciaux et des noms scientifiques à utiliser.
@@ -54,7 +54,7 @@ Toute personne qui remet du bois ou des produits en bois aux consommateurs doit:
 
 <sup>4</sup> Pour les dérivés du bois à base de particules ou de fibres de bois, l’indication «bois mélangé» est admise.
 
-<sup>5</sup> Pour les produits constitués de plus de trois composants d’espèces de bois différentes, il faut au moins indiquer les trois espèces de bois ayant la plus grande part en masse dans le produit. L’espèce du bois d’un placage doit être indiquée lorsque celui-ci recouvre la surface d'un produit soumis à déclaration.
+<sup>5</sup> Pour les produits constitués de plus de trois composants d’espèces de bois différentes, il faut au moins indiquer les trois espèces de bois ayant la plus grande part en masse dans le produit. L’espèce du bois d’un placage doit être indiquée lorsque celui-ci recouvre la surface d’un produit soumis à déclaration.
 
 ###### Art. 3 Obligation de déclarer la provenance du bois
 
@@ -68,7 +68,7 @@ Toute personne qui remet du bois ou des produits en bois aux consommateurs doit:
 
 <sup>5</sup> Si le bois ne peut pas non plus être rattaché à plusieurs pays de provenance possibles ni à une zone géographique au sens de l’al. 4, l’indication «provenance inconnue» peut être utilisée.
 
-<sup>6</sup> Pour les produits constitués de composants de plus de trois espèces de bois différentes, il faut au moins indiquer la provenance des trois espèces de bois ayant la plus grande part en masse dans le produit. La provenance du bois d’un placage doit être indiquée lorsque celui-ci recouvre la surface d'un produit soumis à déclaration.
+<sup>6</sup> Pour les produits constitués de composants de plus de trois espèces de bois différentes, il faut au moins indiquer la provenance des trois espèces de bois ayant la plus grande part en masse dans le produit. La provenance du bois d’un placage doit être indiquée lorsque celui-ci recouvre la surface d’un produit soumis à déclaration.
 
 ###### Art. 4 Emplacement et langue de la déclaration
 
@@ -94,7 +94,7 @@ Toute personne qui remet du bois ou des produits en bois aux consommateurs doit:
 
 <sup>2</sup> Il peut s’assurer le concours d’organismes privés ou publics pour l’exécution des contrôles.
 
-<sup>3</sup> Il peut exiger de l’Administration fédérale des douanes, pendant une période déterminée, des informations sur le contenu des déclarations d’importation de bois et de produits en bois désignés avec précision.
+<sup>3</sup> Il peut exiger de l’Office fédéral de la douane et de la sécurité des frontières[^6], pendant une période déterminée, des informations sur le contenu des déclarations d’importation de bois et de produits en bois désignés avec précision.
 
 ###### Art. 7 Exécution du contrôle
 
@@ -102,7 +102,7 @@ Toute personne qui remet du bois ou des produits en bois aux consommateurs doit:
 
 Le BFC effectue les contrôles:
 
-- a. par des sondages aux points de vente; ou
+- a.[^7] par des sondages aux points de remise, ou
 - b. par des vérifications ciblées sur la base d’indications fondées selon lesquelles une déclaration ne répond pas aux prescriptions.
 
 <sup>2</sup> Il peut consulter les bulletins de livraison, les contrats, les factures et les autres documents nécessaires; au besoin, il peut prélever des échantillons pour procéder à des identifications et à des vérifications. A cette fin, il peut pénétrer, pendant les heures de travail habituelles, dans les locaux commerciaux de la personne qui remet le bois ou les produits en bois aux consommateurs.
@@ -111,7 +111,7 @@ Le BFC effectue les contrôles:
 
 <sup>4</sup> Le BFC peut ordonner la rectification de la déclaration.
 
-###### Art. 8 Emolument
+###### Art. 8 Émolument
 
 <sup>1</sup> Si le contrôle révèle une violation de l’obligation de déclarer, la personne qui a violé cette obligation doit s’acquitter d’un émolument destiné à couvrir les coûts du contrôle.
 
@@ -119,7 +119,7 @@ Le BFC effectue les contrôles:
 
 <sup>3</sup> Le tarif horaire est de 200 francs.
 
-<sup>4</sup> Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^4] sont applicables.
+<sup>4</sup> Au surplus, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^8] sont applicables.
 
 # Section 4 Sanctions pénales
 
@@ -131,7 +131,7 @@ Quiconque contrevient aux prescriptions relatives à la déclaration énoncées 
 
 ###### Art. 10 Modification du droit en vigueur
 
-…[^5]
+…[^9]
 
 ###### Art. 11 Disposition transitoire
 
@@ -142,7 +142,11 @@ Le bois et les produits en bois qui ne répondent pas aux dispositions de la pr�
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2010.
 
 [^1]: RS 944.0
-[^2]: RS 172.010
-[^3]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^4]: RS 172.041.1
-[^5]: La mod. peut être consultée au RO 2010 2873.
+[^2]: RS 814.01
+[^3]: RS 172.010
+[^4]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 12 mai 2021 sur le commerce de bois, en vigueur depuis le 1er janv. 2022 (RO 2021 306).
+[^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022.
+[^7]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 12 mai 2021 sur le commerce de bois, en vigueur depuis le 1er janv. 2022 (RO 2021 306).
+[^8]: RS 172.041.1
+[^9]: La mod. peut être consultée au RO 2010 2873.
