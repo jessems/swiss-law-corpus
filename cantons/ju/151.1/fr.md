@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "151.1"
 title: "Loi portant introduction à la loi fédérale sur l'égalité entre femmes et hommes"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47576/fr"
+version: "2022-01-01"
+source: "https://www.lexfind.ch/tolv/213112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8944"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ femmes et hommes
 du 17 mai 2000
 
 Le Parlement de la République et Canton du Jura,
-vu la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes 1),
+vu la loi fédérale du 24 mars 1995 sur l’égalité entre femmes et hommes1),
 vu l’article 44 de la Constitution cantonale2),
 arrête :
 
@@ -87,7 +87,48 @@ Art. 58) 1 Le rattachement de la personne déléguée à l’égalité est régl
 le décret d'organisation du Gouvernement et de l’administration cantonale3).
 2 Une collaboration intercantonale est réservée.
 
+SECTION 2BIS : Quotas dans les commissions et groupes de travail9)
+Principe
+
+Art. 5a9) 1 Les membres des commissions et des groupes de travail de
+l'administration cantonale sont choisis de manière à ce que l'égalité entre
+les sexes soit respectée.
+2 La part de femmes et d'hommes dans chacun de ces organes doit, en
+
+principe, être de 40 % au moins et de 60 % au plus.
+
+2
+
+151.1
+
+Exceptions
+
+3 Sont réservés les cas dans lesquels il n'est pas possible de respecter les
+
+quotas prévus par l'alinéa 2 pour l'une des raisons suivantes :
+a) une disposition légale ou l'arrêté instituant la commission ou le groupe
+de travail attribue la qualité de membre d'un de ces organes à une
+personne occupant une fonction déterminée au sein de l'administration
+cantonale, d'une commune, d'un groupement de communes ou d'une
+institution paraétatique;
+b) la qualité de membre d'une commission ou d'un groupe de travail doit
+être attribuée à des personnes qui disposent de compétences
+techniques et/ou professionnelles spécifiques nécessaires à
+l'accomplissement du mandat de l'organe concerné.
+Délais
+
+4 La mise en œuvre des règles contenues dans le présent article ne doit pas
+
+empêcher ni retarder la nomination des commissions et des groupes de
+travail de l'administration cantonale.
+Rapport
+
+Art. 5b9) Une fois par législature, le Gouvernement adresse un rapport au
+Parlement précisant pour chaque commission et groupe de travail la part de
+femmes et d'hommes ainsi que, le cas échéant, les raisons pour lesquelles
+les quotas prévus à l'article 5a, alinéa 2, n'ont pas pu être respectés.
 SECTION 3 : Commission de l'égalité entre femmes et hommes
+
 Constitution,
 composition
 
@@ -95,17 +136,10 @@ composition
 Art. 6
 (dénommée ci-après : "commission").
 2 Elle compte douze membres au maximum.
-3 La composition de la commission respecte le principe d’une représentation
-
-équilibrée entre femmes et hommes.
+3 …10)
 4 La présidence est assumée par la personne déléguée à l'égalité, qui en
 
 est membre d'office.8)
-
-2
-
-151.1
-
 Nomination,
 durée du mandat
 
@@ -118,6 +152,10 @@ Rôle
 
 Art. 8 1 La commission conseille et soutient la personne déléguée à
 l’égalité dans ses activités.8)
+
+3
+
+151.1
 2 Elle peut donner son avis sur la définition des objectifs à atteindre par la
 
 personne déléguée à l'égalité; elle participe à la réalisation des objectifs par
@@ -153,7 +191,7 @@ Référendum
 
 Art. 11 La présente loi est soumise au référendum facultatif.
 
-3
+4
 
 151.1
 
@@ -169,25 +207,25 @@ La présidente : Elisabeth Baume-Schneider
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-8)
 
 RS 151.1
 RSJU 101
-RSJU 172.111
-RSJU 175.1
-Texte inséré dans ledit Code
-1er septembre 2000
-Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010 modifiant les actes
+3) RSJU 172.111
+4) RSJU 175.1
+5) Texte inséré dans ledit Code
+6) 1er septembre 2000
+7) Nouvelle teneur selon le ch. I de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-Nouvelle teneur selon le ch. III de la loi du 17 décembre 2014 portant modification des
+8) Nouvelle teneur selon le ch. III de la loi du 17 décembre 2014 portant modification des
 actes législatifs liés à la création de postes de délégués dans l'administration cantonale,
 en vigueur depuis le 1er janvier 2016
+9) Introduit(e) par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1er janvier
+2022
+10) Abrogé par le ch. I de la loi du 29 septembre 2021, en vigueur depuis le 1 er janvier 2022
+2)
 
-4
+5
+
+151.1
+
+6
