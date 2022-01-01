@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211415/de"
+version: "2022-01-02"
+source: "https://www.lexfind.ch/tolv/220828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Pflegefinanzierung *
 (StKB Pflegefinanzierung)
-vom 30. November 2010 (Stand 1. Januar 2022)
+vom 30. November 2010 (Stand 2. Januar 2022)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
 sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
@@ -62,8 +62,9 @@ Art. 25a Abs. 1 des Bundesgesetzes über die Krankenversicherung vom
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 800.011
 Art. 3
@@ -154,8 +155,8 @@ Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
 
 Kanton Appenzell Innerrhoden
 
-Änderungstabelle – Nach Beschluss
-Beschluss
+Änderungstabelle – Nach Beschlussdatum
+Beschlussdatum
 
 Inkrafttreten
 
@@ -274,6 +275,16 @@ Anhang 1
 Inhalt geändert
 
 2021-16
+
+29.12.2021
+
+02.01.2022
+
+Anhang 1
+
+Inhalt geändert
+
+2021-50
 
 4
 
@@ -284,7 +295,7 @@ Kanton Appenzell Innerrhoden
 Änderungstabelle – Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkrafttreten
 
@@ -402,6 +413,16 @@ Inhalt geändert
 
 2021-16
 
+Anhang 1
+
+29.12.2021
+
+02.01.2022
+
+Inhalt geändert
+
+2021-50
+
 5
 
 800.011-A1
@@ -409,7 +430,7 @@ Inhalt geändert
 Kanton Appenzell Innerrhoden
 
 Anhang: Kantonale Pflegetarife gemäss Art. 2
-(Stand 1. Juli 2021)
+(Stand 1. Januar 2022)
 
 Art. A-1
 
@@ -538,30 +559,27 @@ in Fr.:
 Pflegestufe
 (BESA)
 
-Anrechenbare Pflegekosten pro
+Anrechenbare
+Pflegekosten pro
 Tag
 
-Kosten für
-Anteil KranMittel und Ge- kenversichegenstände
-rer pro Tag
-pro Tag
-(Art. 7a KLV)
+Anteil Krankenversicherer pro
+Tag (Art. 7a KLV)
 
-Maximaler An- Maximaler
-teil Patient pro Anteil Kanton
-Tag (Art. 25a
-pro Tag
-KVG)
+Maximaler Anteil
+Patient pro Tag
+(Art. 25a KVG)
+
+Maximaler Anteil
+Kanton pro Tag
 
 1
 
 12.40
 
-1.00
-
 9.60
 
-3.80
+2.80
 
 --
 
@@ -569,11 +587,9 @@ KVG)
 
 37.20
 
-1.00
-
 19.20
 
-19.00
+18.00
 
 --
 
@@ -581,121 +597,101 @@ KVG)
 
 62.00
 
-1.00
-
 28.80
 
 23.00
 
-11.20
+10.20
 
 4
 
 86.80
 
-1.50
-
 38.40
 
 23.00
 
-26.90
+25.40
 
 5
 
 111.60
 
-2.00
-
 48.00
 
 23.00
 
-42.60
+40.60
 
 6
 
 136.40
 
-2.00
-
 57.60
 
 23.00
 
-57.80
+55.80
 
 7
 
 161.20
 
-2.50
-
 67.20
 
 23.00
 
-73.50
+71.00
 
 8
 
 186.00
 
-2.50
-
 76.80
 
 23.00
 
-88.70
+86.20
 
 9
 
 210.80
 
-3.00
-
 86.40
 
 23.00
 
-104.40
+101.40
 
 10
 
 235.60
 
-3.00
-
 96.00
 
 23.00
 
-119.60
+116.60
 
 11
 
 260.40
 
-3.00
-
 105.60
 
 23.00
 
-134.80
+131.80
 
 12
 
 285.20
 
-3.00
-
 115.20
 
 23.00
 
-150.00
+147.00
 
 Art. A-4
 
