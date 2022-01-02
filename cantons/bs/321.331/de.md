@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-22"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5397/show_as_json"
+version: "2022-01-03"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 22. November 2021 (Stand 22. Dezember 2021)
+Vom 22. November 2021 (Stand 3. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -29,20 +29,27 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
-###### § 2 Maskenpflicht in Schulen und Tagesstrukturen
+###### § 2 Schulen, Kindertagesstätten und Spielgruppen \*
 
-<sup>1</sup> In den Innenräumen von Schulen der Primar- und Sekundarstufe sowie von Tagesstrukturangeboten gilt für alle Personen eine Maskenpflicht.
+<sup>1</sup> In den Innenräumen von Schulen der Primar- und Sekundarstufe sowie von Tagesstrukturangeboten, Kindertagesstätten und Spielgruppen gilt für alle Personen eine Maskenpflicht. \*
 
 <sup>2</sup> Keine Maskenpflicht gilt:
 
-- a) für Schülerinnen und Schüler der Primarstufe bis und mit 4. Primarschulklasse, ausser sie besuchen eine Mehrjahrgangsklasse mit Schülerinnen und Schülern der 5. bzw. 6. Primarschulklasse;
+- a) \* für Kinder bis und mit Kindergartenstufe;
 - b) \* …
 - c) für Personen, die nachweisen, dass sie aus besonderen Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind;
 - d) in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, wenn
   -  der Mindestabstand gegenüber den Schülerinnen und Schülern oder anderen Erwachsenen eingehalten wird oder
-  -  der Schutz durch andere Schutzmassnahmen gewährleistet wird.
+  -  der Schutz durch andere Schutzmassnahmen gewährleistet wird;
+- e) \* für Betreuungspersonen in Kindertagesstätten und Spielgruppen in der direkten Betreuung von Säuglingen bis 18 Monaten oder in begründeten Einzelfällen.
 
 <sup>3</sup> Der Nachweis nach Abs. 2 lit. c wird gegenüber der Schulleitung oder einer von dieser bezeichneten Stelle erbracht. \*
+
+<sup>4</sup> Alle Schülerinnen und Schüler sowie die Lehr- und Fachpersonen der Primarstufe und der Sekundarstufe I müssen am wöchentlichen repetitiven Testen (Pooltests) und im Falle eines positiven Poolergebnisses an den individuellen Nachtests (Depooling) teilnehmen. \*
+
+<sup>5</sup> Ausgenommen von den Tests gemäss Abs. 4 sind Personen, die in den letzten 6 Monaten positiv auf eine Sars-Cov-2 Infektion getestet worden sind oder aus medizinischen Gründen an einer Teilnahme verhindert sind. \*
+
+<sup>6</sup> Bei Verweigerung der Teilnahme am individuellen Nachtest (Depooling) wird durch das zuständige Departement eine Quarantäne angeordnet. \*
 
 ###### § 2a \* Veranstaltungen sowie Fach- und Publikumsmessen
 
@@ -83,7 +90,7 @@ beschliesst:
 
 *Schlussbestimmung*
 
-Diese Verordnung ist zu publizieren; sie tritt am 24. November 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 3. November 2020 aufgehoben. §§ 2 - 4 gelten befristet bis zum 31. Januar 2022.
+Diese Verordnung ist zu publizieren; sie tritt am 24. November 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 3. November 2020 aufgehoben. §§ 2 - 4 gelten befristet bis zum 31. Januar 2022[^5].
 
 KB 24.11.2021
 
@@ -98,6 +105,14 @@ KB 24.11.2021
 | 30.11.2021 | 01.12.2021 | § 2d | eingefügt | KB 01.12.2021 |
 | 02.12.2021 | 06.12.2021 | § 2 Abs. 2, lit. b) | aufgehoben | KB 04.12.2021 |
 | 02.12.2021 | 06.12.2021 | § 2 Abs. 3 | geändert | KB 04.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 | Titel geändert | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 1 | geändert | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 2, lit. a) | geändert | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 2, lit. d), 2. | geändert | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 2, lit. e) | eingefügt | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 4 | eingefügt | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 5 | eingefügt | KB 22.12.2021 |
+| 21.12.2021 | 03.01.2022 | § 2 Abs. 6 | eingefügt | KB 22.12.2021 |
 | 21.12.2021 | 22.12.2021 | § 2a Abs. 1 | aufgehoben | KB 22.12.2021 |
 | 21.12.2021 | 22.12.2021 | § 2a Abs. 2 | aufgehoben | KB 22.12.2021 |
 | 21.12.2021 | 22.12.2021 | § 2b | aufgehoben | KB 22.12.2021 |
@@ -109,8 +124,16 @@ KB 24.11.2021
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.11.2021 | 24.11.2021 | Erstfassung | KB 24.11.2021 |
+| § 2 | 21.12.2021 | 03.01.2022 | Titel geändert | KB 22.12.2021 |
+| § 2 Abs. 1 | 21.12.2021 | 03.01.2022 | geändert | KB 22.12.2021 |
+| § 2 Abs. 2, lit. a) | 21.12.2021 | 03.01.2022 | geändert | KB 22.12.2021 |
 | § 2 Abs. 2, lit. b) | 02.12.2021 | 06.12.2021 | aufgehoben | KB 04.12.2021 |
+| § 2 Abs. 2, lit. d), 2. | 21.12.2021 | 03.01.2022 | geändert | KB 22.12.2021 |
+| § 2 Abs. 2, lit. e) | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
 | § 2 Abs. 3 | 02.12.2021 | 06.12.2021 | geändert | KB 04.12.2021 |
+| § 2 Abs. 4 | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
+| § 2 Abs. 5 | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
+| § 2 Abs. 6 | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
 | § 2a | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
 | § 2a Abs. 1 | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
 | § 2a Abs. 2 | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
@@ -125,3 +148,4 @@ KB 24.11.2021
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
+[^5]: Die Befristung der §§ 2 - 4 wird neu bis 26. Februar 2022 festgelegt. (RRB vom 25.01.2022, KB 26.01.2022)
