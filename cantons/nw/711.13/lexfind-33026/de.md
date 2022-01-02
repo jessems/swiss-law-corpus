@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-11-22"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/908/show_as_json"
+version: "2022-01-03"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Bekämpfung der Verbreitung des Coronavirus
 
 (Kantonale Covid-19-Verordnung)
 
-vom 03.11.2020 (Stand 22.11.2021)
+vom 03.11.2020 (Stand 03.01.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -55,6 +55,50 @@ beschliesst:
 
 <sup>2</sup> Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
 
+###### § 4b \* Kontaktquarantäne 1. Grundsatz
+
+<sup>1</sup> Für die Kontaktquarantäne ersetzen die nachfolgenden Bestimmungen die Vorgaben gemäss Art. 7 Abs. 1 bis 5 und Art. 8 der Covid-19-Verordung besondere Lage[^5].
+
+###### § 4c \* 2. Anordnung
+
+<sup>1</sup> Die Kantonsärztin oder der Kantonsarzt stellt Personen unter Kontaktquarantäne, die:
+
+- 1. mit einer Person im selben Haushalt leben, deren Ansteckung mit Sars-CoV-2 bestätigt ist;
+- 2. mit einer Person, deren Ansteckung mit Sars-CoV-2 bestätigt ist, in einem der folgenden Zeiträume intimen Kontakt hatten:
+  -  symptomatisch: in den letzten 48 Stunden vor dem Auftreten der Symptome und bis 10 Tage danach;
+  -  asymptomatisch: in den letzten 48 Stunden vor der Probenentnahme und bis zur Absonderung der Person.
+
+<sup>2</sup> Von der Kontaktquarantäne ausgenommen sind Personen, die:
+
+- 1. ihre letzte Impfdosis (Grundimmunisierung oder Booster) spätestens vor vier Monaten erhalten haben;
+- 2. nachweisen, dass sie sich mit Sars-CoV-2 angesteckt haben und längstens seit vier Monaten als genesen gelten; oder
+- 3. eine Tätigkeit ausüben, die für die Gesellschaft von grosser Bedeutung ist und bei der ein akuter Personalmangel herrscht: während der Ausübung der beruflichen Tätigkeit und auf dem Arbeitsweg.
+
+<sup>3</sup> Welche Personen im Sinne von Abs. 2 lit. a als geimpft gelten, richtet sich nach Anhang 2 der Covid-19-Verordnung besondere Lage[^6].
+
+<sup>4</sup> Von der Kontaktquarantäne während der Ausübung der beruflichen Tätigkeit und auf dem Arbeitsweg ausgenommen sind Personen, die in Betrieben tätig sind, die über ein Testkonzept verfügen, das die folgenden Anforderungen erfüllt:
+
+- 1. Das Konzept gewährleistet den Mitarbeitenden einen einfachen Zugang zu Tests und sieht vor, dass sie regelmässig über die Vorteile der Tests informiert werden.
+- 2. Die Mitarbeitenden können sich mindestens einmal je Woche testen lassen.
+- 3. Die Voraussetzungen für die Übernahme der Kosten der Tests durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19-Verordnung 3 vom 19. Juni 2020[^7] sind erfüllt.
+
+<sup>5</sup> Die Personen nach Abs. 4 müssen sich ausserhalb der beruflichen Tätigkeit und des Arbeitswegs an die Kontaktquarantäne halten.
+
+###### § 4d \* 3. Dauer und vorzeitige Beendigung
+
+<sup>1</sup> Die Kontaktquarantäne dauert sieben Tage ab dem Zeitpunkt des letzten engen Kontakts mit der Person nach § 4c Abs. 1.
+
+<sup>2</sup> Personen in Kontaktquarantäne können die Quarantäne beenden, wenn am siebten Tag keine Symptome vorliegen. Ein negatives Resultat einer Analyse im Sinne von Art. 8 Abs. 2 lit. a der Covid-19-Verordnung besondere Lage[^8] ist nicht erforderlich.
+
+###### § 4e \* Empfehlung für weitere Personen mit Kontakten zu einer positiv auf SARS-CoV-2 getesteten Person
+
+<sup>1</sup> Personen, die mit einer Person gemäss § 4c Abs. 1 Ziff. 1 oder 2 engen Kontakt hatten, aber weder im selben Haushalt leben noch intimen Kontakt hatten, wird empfohlen:
+
+- 1. sich vier bis sieben Tage nach dem letzten Kontakt mit der positiv getesteten Person testen zu lassen;
+- 2. während sieben Tagen nach dem letzten Kontakt mit der positiv getesteten Person eine Gesichtsmaske zu tragen;
+- 3. Kontakte so weit wie möglich einzuschränken und einen Abstand von mehr als 1.5 m zum Umfeld einzuhalten; und
+- 4. öffentliche Orte zu meiden.
+
 ###### § 5 Evaluation
 
 <sup>1</sup> Der Regierungsrat überprüft die Erforderlichkeit der Massnahmen gemäss dieser Verordnung regelmässig, mindestens alle zwei Wochen.
@@ -63,7 +107,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt am 4. November 2020 in Kraft.
 
-<sup>2</sup> Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)[^5] ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
+<sup>2</sup> Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)[^9] ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
 
 <sup>3</sup> Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
@@ -83,6 +127,10 @@ A 2020, 2224
 | 25.06.2021 | 28.06.2021 | § 2a | aufgehoben | A 2021, 1268 |
 | 20.08.2021 | 23.08.2021 | § 2 | totalrevidiert | A 2021, 1572 |
 | 18.11.2021 | 22.11.2021 | § 2b | eingefügt | A 2021, 2109 |
+| 02.01.2022 | 03.01.2022 | § 4b | eingefügt | A 2022, 8 |
+| 02.01.2022 | 03.01.2022 | § 4c | eingefügt | A 2022, 8 |
+| 02.01.2022 | 03.01.2022 | § 4d | eingefügt | A 2022, 8 |
+| 02.01.2022 | 03.01.2022 | § 4e | eingefügt | A 2022, 8 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -98,9 +146,17 @@ A 2020, 2224
 | § 3 Abs. 2 | 07.12.2020 | 10.12.2020 | geändert | A 2020, 2404 |
 | § 4 | 27.04.2021 | 29.04.2021 | aufgehoben | A 2021, 825 |
 | § 4a | 23.02.2021 | 01.03.2021 | eingefügt | A 2021, 394 |
+| § 4b | 02.01.2022 | 03.01.2022 | eingefügt | A 2022, 8 |
+| § 4c | 02.01.2022 | 03.01.2022 | eingefügt | A 2022, 8 |
+| § 4d | 02.01.2022 | 03.01.2022 | eingefügt | A 2022, 8 |
+| § 4e | 02.01.2022 | 03.01.2022 | eingefügt | A 2022, 8 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: NG 711.1
 [^4]: SR 818.101.1
-[^5]: NG 141.1
+[^5]: SR 818.101.26
+[^6]: SR 818.101.26
+[^7]: SR 818.101.24
+[^8]: SR 818.101.26
+[^9]: NG 141.1
