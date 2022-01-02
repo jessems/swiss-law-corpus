@@ -1,20 +1,21 @@
 ---
 jurisdiction: "AR"
 number: "113.5"
-title: "Covid-19-Verordnung über Kontrollbefugnisse und Ordnungsbussen des Arbeitsinspektorats"
+title: "Covid-19-Verordnung über Kontroll- und Ordnungsbussenbefugnisse des Arbeitsinspektorats und der Lebensmittelkontrolle"
 lang: "de"
-version: "2021-10-04"
-source: "https://www.lexfind.ch/tolv/209104/de"
+version: "2022-01-03"
+source: "https://www.lexfind.ch/tolv/212775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33616"
 format: "pdf"
 ---
 
 113.5
 
-Covid-19-Verordnung über
-Kontrollbefugnisse und Ordnungsbussen des
-Arbeitsinspektorats
-vom 28. September 2021 (Stand 4. Oktober 2021)
+Covid-19-Verordnung über Kontroll- und
+Ordnungsbussenbefugnisse des
+Arbeitsinspektorats und der
+Lebensmittelkontrolle *
+vom 28. September 2021 (Stand 3. Januar 2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 2 Abs. 1 des Ordnungsbussengesetzes vom 18. März
@@ -28,12 +29,27 @@ Kontrollbefugnisse Arbeitsinspektorat
 
 1
 
-Das Arbeitsinspektorat ist im Rahmen der Kontrollen von Betrieben und
-des Vollzugs der Massnahmen zur Bekämpfung der Covid-19-Epidemie5)
-nebst der Kantonspolizei befugt, die Einhaltung der Masken- und Zertifikatspflicht nach der Covid-19-Verordnung besondere Lage zu kontrollieren.
+Das Arbeitsinspektorat überprüft im Rahmen der Kontrollen von Betrieben
+und Veranstaltungen die Einhaltung der bundesrechtlichen und kantonalen
+Massnahmen zur Bekämpfung der Covid-19-Epidemie. Es ist befugt, dabei
+auch die Einhaltung der bundesrechtlichen und kantonalen Massnahmen
+gegenüber Personen zu kontrollieren. *
 2
 
-Es koordiniert seine Kontrolltätigkeit mit der Kantonspolizei.
+…*
+
+Art. 2
+
+Ordnungsbussen
+
+1
+
+Das Arbeitsinspektorat ist befugt, Ordnungsbussen nach dem XVI. Titel
+des Anhangs 2 der Ordnungsbussenverordnung5) zu erheben, wenn es bei
+seinen Kontrolltätigkeiten entsprechende Widerhandlungen feststellt. *
+2
+
+Die Voraussetzungen und das Verfahren richten sich nach Art. 3 ff. OBG.
 
 1)
 
@@ -44,7 +60,7 @@ SR 818.101.26
 4)
 bGS 811.1
 5)
-Art. 26 Covid-19-Verordnung besondere Lage (SR 818.101.26)
+OBV (SR 314.11)
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 1440 / 01.10.2021
 2)
@@ -52,35 +68,139 @@ Lf. Nr. / Abl. 1440 / 01.10.2021
 1
 
 113.5
-Art. 2
 
 Ausserrhodische Gesetzessammlung
 
-Ordnungsbussen
+Art. 3 *
+
+Vollzugsunterstützung durch die Lebensmittelkontrolle
 
 1
 
-Das Arbeitsinspektorat ist nebst der Kantonspolizei 6) befugt, folgende Ordnungsbussen nach Anhang 2 der Ordnungsbussenverordnung 7) zu erheben,
-wenn es bei seinen Kontrolltätigkeiten entsprechende Widerhandlungen
-feststellt:
-a)
+Das Arbeitsinspektorat kann die Organe der Lebensmittelkontrolle in deren
+Zuständigkeitsbereich mit der Kontrolle der bundesrechtlichen und kantonalen Massnahmen zur Bekämpfung der Covid-19-Epidemie beauftragen.
+2
 
-b)
+Den Organen der Lebensmittelkontrolle kommen dabei dieselben Befugnisse zu wie dem Arbeitsinspektorat.
+Art. 4 *
+1
 
-16002: Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben
-oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1
-oder 14a Abs. 1 Bst. d Covid-19-Verordnung besondere Lage).
-16005: Unberechtigter Zutritt ohne gültiges Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein solches Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage).
+Zusammenarbeit mit der Kantonspolizei
+
+Das Arbeitsinspektorat und die Organe der Lebensmittelkontrolle koordinieren ihre Kontrolltätigkeit mit der Kantonspolizei.
 
 2
 
-Die Voraussetzungen und das Verfahren richten sich nach Art. 3 ff. OBG.
+Ausserrhodische Gesetzessammlung
 
-6)
+113.5
 
-Vgl. Art. 82 Justizgesetz (bGS 145.31)
-OBV (SR 314.11)
+Änderungstabelle - Nach Beschluss
+Beschluss
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
 
-7)
+Inkrafttreten
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
 
-2
+Element
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 3
+Art. 4
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+
+3
+
+113.5
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Erlasstitel
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, b)
+Art. 3
+Art. 4
+
+4
+
+Beschluss
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+21.12.2021
+
+Inkrafttreten
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+03.01.2022
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
+1448 / 24.12.2021
