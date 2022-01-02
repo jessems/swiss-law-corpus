@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2021-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20210228/de/xml/fedlex-data-admin-ch-eli-cc-2016-325-20210228-de-xml-1.xml"
+version: "2022-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220103/de/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220103-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Sperrung von Vermögenswerten<br>im Zusammenhang mit der
 
 (Ukraine-Verordnung)
 
-vom 25. Mai 2016 (Stand am 28. Februar 2021)
+vom 25. Mai 2016 (Stand am 3. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -78,8 +78,6 @@ Anhang
 *Serhiy Vitaliyovych KURCHENKO,* geboren am 21. September 1985, Geschäftsmann
 
 *Viktor Ivanovych RATUSHNIAK,* geboren am 16. Oktober 1959, ehemaliger stellvertretender Innenminister
-
-*Dmytro Volodymyrovych TABACHNYK*, geboren am 28. November 1963, ehemaliger Minister für Bildung und Wissenschaft
 
 [^1]: SR 196.1
 [^2]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 28. Febr. 2017 (AS 2016 4823).
