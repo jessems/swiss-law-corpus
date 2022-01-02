@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordonnance du 25 mai 2016 de blocage de valeurs patrimoniales dans le contexte de l'Ukraine (O-Ukraine)"
 lang: "fr"
-version: "2021-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20210228/fr/xml/fedlex-data-admin-ch-eli-cc-2016-325-20210228-fr-xml-1.xml"
+version: "2022-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220103/fr/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220103-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>de blocage de valeurs patrimoniales dans le contexte de l’Ukrain
 
 (O-Ukraine)
 
-du 25 mai 2016 (Etat le 28 février 2021)
+du 25 mai 2016 (Etat le 3 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -78,8 +78,6 @@ Annexe
 *Serhiy Vitaliyovych KURCHENKO*, né le 21 septembre 1985, homme d’affaires
 
 *Viktor Ivanovych RATUSHINIAK*, né le 16 octobre 1959, ancien vice-ministre de l’intérieur
-
-*Dmytro Volodymyrovych TABACHNYK*, né le 28 novembre 1963, ancien ministre de l’éducation et des sciences
 
 [^1]: RS 196.1
 [^2]: Introduit par le ch. I de l’O du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4823).
