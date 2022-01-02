@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-11-22"
-source: "https://www.lexfind.ch/tolv/210891/de"
+version: "2022-01-03"
+source: "https://www.lexfind.ch/tolv/213022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zur Bekämpfung der Verbreitung des Coronavirus
 (Kantonale Covid-19-Verordnung)
-vom 3. November 2020 (Stand 22. November 2021)
+vom 3. November 2020 (Stand 3. Januar 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 40
@@ -102,6 +102,114 @@ des Menschen (Epidemienverordnung, EpV)4) zuständig.
 Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
 2
 
+§ 4b *
+
+Kontaktquarantäne
+1. Grundsatz
+
+Für die Kontaktquarantäne ersetzen die nachfolgenden Bestimmungen
+die Vorgaben gemäss Art. 7 Abs. 1 bis 5 und Art. 8 der Covid-19-Verordung besondere Lage5).
+1
+
+§ 4c *
+
+2. Anordnung
+
+Die Kantonsärztin oder der Kantonsarzt stellt Personen unter Kontaktquarantäne, die:
+1.
+mit einer Person im selben Haushalt leben, deren Ansteckung mit
+Sars-CoV-2 bestätigt ist;
+1
+
+4)
+5)
+
+2
+
+SR 818.101.1
+SR 818.101.26
+
+711.13
+2.
+
+mit einer Person, deren Ansteckung mit Sars-CoV-2 bestätigt ist,
+in einem der folgenden Zeiträume intimen Kontakt hatten:
+a.
+symptomatisch: in den letzten 48 Stunden vor dem Auftreten der Symptome und bis 10 Tage danach;
+b.
+asymptomatisch: in den letzten 48 Stunden vor der Probenentnahme und bis zur Absonderung der Person.
+
+Von der Kontaktquarantäne ausgenommen sind Personen, die:
+1.
+ihre letzte Impfdosis (Grundimmunisierung oder Booster) spätestens vor vier Monaten erhalten haben;
+2.
+nachweisen, dass sie sich mit Sars-CoV-2 angesteckt haben und
+längstens seit vier Monaten als genesen gelten; oder
+3.
+eine Tätigkeit ausüben, die für die Gesellschaft von grosser Bedeutung ist und bei der ein akuter Personalmangel herrscht: während der Ausübung der beruflichen Tätigkeit und auf dem Arbeitsweg.
+2
+
+Welche Personen im Sinne von Abs. 2 lit. a als geimpft gelten, richtet
+sich nach Anhang 2 der Covid-19-Verordnung besondere Lage6).
+3
+
+Von der Kontaktquarantäne während der Ausübung der beruflichen
+Tätigkeit und auf dem Arbeitsweg ausgenommen sind Personen, die in
+Betrieben tätig sind, die über ein Testkonzept verfügen, das die folgenden Anforderungen erfüllt:
+1.
+Das Konzept gewährleistet den Mitarbeitenden einen einfachen
+Zugang zu Tests und sieht vor, dass sie regelmässig über die
+Vorteile der Tests informiert werden.
+2.
+Die Mitarbeitenden können sich mindestens einmal je Woche testen lassen.
+3.
+Die Voraussetzungen für die Übernahme der Kosten der Tests
+durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19Verordnung 3 vom 19. Juni 20207) sind erfüllt.
+4
+
+Die Personen nach Abs. 4 müssen sich ausserhalb der beruflichen Tätigkeit und des Arbeitswegs an die Kontaktquarantäne halten.
+5
+
+§ 4d *
+
+3. Dauer und vorzeitige Beendigung
+
+Die Kontaktquarantäne dauert sieben Tage ab dem Zeitpunkt des letzten engen Kontakts mit der Person nach § 4c Abs. 1.
+1
+
+6)
+7)
+
+SR 818.101.26
+SR 818.101.24
+
+3
+
+711.13
+Personen in Kontaktquarantäne können die Quarantäne beenden,
+wenn am siebten Tag keine Symptome vorliegen. Ein negatives Resultat einer Analyse im Sinne von Art. 8 Abs. 2 lit. a der Covid-19-Verordnung besondere Lage8) ist nicht erforderlich.
+2
+
+§ 4e *
+
+Empfehlung für weitere Personen mit Kontakten
+zu einer positiv auf SARS-CoV-2 getesteten Person
+
+Personen, die mit einer Person gemäss § 4c Abs. 1 Ziff. 1 oder 2 engen Kontakt hatten, aber weder im selben Haushalt leben noch intimen
+Kontakt hatten, wird empfohlen:
+1.
+sich vier bis sieben Tage nach dem letzten Kontakt mit der positiv
+getesteten Person testen zu lassen;
+2.
+während sieben Tagen nach dem letzten Kontakt mit der positiv
+getesteten Person eine Gesichtsmaske zu tragen;
+3.
+Kontakte so weit wie möglich einzuschränken und einen Abstand
+von mehr als 1.5 m zum Umfeld einzuhalten; und
+4.
+öffentliche Orte zu meiden.
+1
+
 § 5
 
 Evaluation
@@ -116,21 +224,21 @@ Inkrafttreten, Publikation
 
 Diese Verordnung tritt am 4. November 2020 in Kraft.
 
-Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)5) ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
+Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)9) ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
 2
 
 3
 
 Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
-4)
+8)
 
-SR 818.101.1
+SR 818.101.26
 NG 141.1
 
-5)
+9)
 
-2
+4
 
 711.13
 
@@ -245,7 +353,47 @@ eingefügt
 
 A 2021, 2109
 
-3
+02.01.2022
+
+03.01.2022
+
+§ 4b
+
+eingefügt
+
+A 2022, 8
+
+02.01.2022
+
+03.01.2022
+
+§ 4c
+
+eingefügt
+
+A 2022, 8
+
+02.01.2022
+
+03.01.2022
+
+§ 4d
+
+eingefügt
+
+A 2022, 8
+
+02.01.2022
+
+03.01.2022
+
+§ 4e
+
+eingefügt
+
+A 2022, 8
+
+5
 
 711.13
 
@@ -360,4 +508,44 @@ eingefügt
 
 A 2021, 394
 
-4
+§ 4b
+
+02.01.2022
+
+03.01.2022
+
+eingefügt
+
+A 2022, 8
+
+§ 4c
+
+02.01.2022
+
+03.01.2022
+
+eingefügt
+
+A 2022, 8
+
+§ 4d
+
+02.01.2022
+
+03.01.2022
+
+eingefügt
+
+A 2022, 8
+
+§ 4e
+
+02.01.2022
+
+03.01.2022
+
+eingefügt
+
+A 2022, 8
+
+6
