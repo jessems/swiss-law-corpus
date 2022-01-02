@@ -1,19 +1,19 @@
 ---
 jurisdiction: "AR"
 number: "113.5"
-title: "Covid-19-Verordnung über Kontrollbefugnisse und Ordnungsbussen des Arbeitsinspektorats"
+title: "Covid-19-Verordnung über Kontroll- und Ordnungsbussenbefugnisse des Arbeitsinspektorats und der Lebensmittelkontrolle"
 lang: "de"
-version: "2021-10-04"
-source: "https://ar.clex.ch/api/de/texts_of_law/113.5/versions/1373/show_as_json"
+version: "2022-01-03"
+source: "https://ar.clex.ch/api/de/texts_of_law/113.5/versions/1390/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33616"
 format: "lexwork"
 ---
 
 113.5
 
-Covid-19-Verordnung über Kontrollbefugnisse und Ordnungsbussen des Arbeitsinspektorats
+Covid-19-Verordnung über Kontroll- und Ordnungsbussenbefugnisse des Arbeitsinspektorats und der Lebensmittelkontrolle \*
 
-vom 28.09.2021 (Stand 04.10.2021)
+vom 28.09.2021 (Stand 03.01.2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -23,18 +23,25 @@ verordnet:
 
 ###### Art. 1 Kontrollbefugnisse Arbeitsinspektorat
 
-<sup>1</sup> Das Arbeitsinspektorat ist im Rahmen der Kontrollen von Betrieben und des Vollzugs der Massnahmen zur Bekämpfung der Covid-19-Epidemie[^5] nebst der Kantonspolizei befugt, die Einhaltung der Masken- und Zertifikatspflicht nach der Covid-19-Verordnung besondere Lage zu kontrollieren.
+<sup>1</sup> Das Arbeitsinspektorat überprüft im Rahmen der Kontrollen von Betrieben und Veranstaltungen die Einhaltung der bundesrechtlichen und kantonalen Massnahmen zur Bekämpfung der Covid-19-Epidemie. Es ist befugt, dabei auch die Einhaltung der bundesrechtlichen und kantonalen Massnahmen gegenüber Personen zu kontrollieren. \*
 
-<sup>2</sup> Es koordiniert seine Kontrolltätigkeit mit der Kantonspolizei.
+<sup>2</sup> … \*
 
 ###### Art. 2 Ordnungsbussen
 
-<sup>1</sup> Das Arbeitsinspektorat ist nebst der Kantonspolizei[^6] befugt, folgende Ordnungsbussen nach Anhang 2 der Ordnungsbussenverordnung[^7] zu erheben, wenn es bei seinen Kontrolltätigkeiten entsprechende Widerhandlungen feststellt:
-
-- a) 16002: Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 14a Abs. 1 Bst. d Covid-19-Verordnung besondere Lage).
-- b) 16005: Unberechtigter Zutritt ohne gültiges Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein solches Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage).
+<sup>1</sup> Das Arbeitsinspektorat ist befugt, Ordnungsbussen nach dem XVI. Titel des Anhangs 2 der Ordnungsbussenverordnung[^5] zu erheben, wenn es bei seinen Kontrolltätigkeiten entsprechende Widerhandlungen feststellt. \*
 
 <sup>2</sup> Die Voraussetzungen und das Verfahren richten sich nach Art. 3 ff. OBG.
+
+###### Art. 3 \* Vollzugsunterstützung durch die Lebensmittelkontrolle
+
+<sup>1</sup> Das Arbeitsinspektorat kann die Organe der Lebensmittelkontrolle in deren Zuständigkeitsbereich mit der Kontrolle der bundesrechtlichen und kantonalen Massnahmen zur Bekämpfung der Covid-19-Epidemie beauftragen.
+
+<sup>2</sup> Den Organen der Lebensmittelkontrolle kommen dabei dieselben Befugnisse zu wie dem Arbeitsinspektorat.
+
+###### Art. 4 \* Zusammenarbeit mit der Kantonspolizei
+
+<sup>1</sup> Das Arbeitsinspektorat und die Organe der Lebensmittelkontrolle koordinieren ihre Kontrolltätigkeit mit der Kantonspolizei.
 
 Lf. Nr. / Abl. 1440 / 01.10.2021
 
@@ -43,17 +50,31 @@ Lf. Nr. / Abl. 1440 / 01.10.2021
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 28.09.2021 | 04.10.2021 | Erlass | Erstfassung | 1440 / 01.10.2021 |
+| 21.12.2021 | 03.01.2022 | Erlasstitel | geändert | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 1 Abs. 1 | geändert | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 1 Abs. 2 | aufgehoben | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 2 Abs. 1 | geändert | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 2 Abs. 1, a) | aufgehoben | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 2 Abs. 1, b) | aufgehoben | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 3 | eingefügt | 1448 / 24.12.2021 |
+| 21.12.2021 | 03.01.2022 | Art. 4 | eingefügt | 1448 / 24.12.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 28.09.2021 | 04.10.2021 | Erstfassung | 1440 / 01.10.2021 |
+| Erlasstitel | 21.12.2021 | 03.01.2022 | geändert | 1448 / 24.12.2021 |
+| Art. 1 Abs. 1 | 21.12.2021 | 03.01.2022 | geändert | 1448 / 24.12.2021 |
+| Art. 1 Abs. 2 | 21.12.2021 | 03.01.2022 | aufgehoben | 1448 / 24.12.2021 |
+| Art. 2 Abs. 1 | 21.12.2021 | 03.01.2022 | geändert | 1448 / 24.12.2021 |
+| Art. 2 Abs. 1, a) | 21.12.2021 | 03.01.2022 | aufgehoben | 1448 / 24.12.2021 |
+| Art. 2 Abs. 1, b) | 21.12.2021 | 03.01.2022 | aufgehoben | 1448 / 24.12.2021 |
+| Art. 3 | 21.12.2021 | 03.01.2022 | eingefügt | 1448 / 24.12.2021 |
+| Art. 4 | 21.12.2021 | 03.01.2022 | eingefügt | 1448 / 24.12.2021 |
 
 [^1]: OBG (SR 314.1)
 [^2]: EpG (SR 818.101)
 [^3]: SR 818.101.26
 [^4]: bGS 811.1
-[^5]: Art. 26 Covid-19-Verordnung besondere Lage (SR 818.101.26)
-[^6]: Vgl. Art. 82 Justizgesetz (bGS 145.31)
-[^7]: OBV (SR 314.11)
+[^5]: OBV (SR 314.11)
