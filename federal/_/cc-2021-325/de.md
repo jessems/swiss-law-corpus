@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-de-xml-1.xml"
+version: "2022-01-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220106/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220106-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 22. Dezember 2021)
+vom 4. Juni 2021 (Stand am 6. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -574,7 +574,8 @@ Anhang 2
   - c. AZD1222 / Vaxzevria / Covid-19 Vaccine AstraZeneca;
   - d. Sars-CoV-2 Vaccine von Sinopharm Beijing Institute of Biological Products (BIBP) Co., Ltd.;
   - e. Coronavac (Impfung von Sinovac Life Sciences Co., Ltd);
-  - f. Bharat Biotech Covid-19 Vaccine / Covaxin.
+  - f. Bharat Biotech Covid-19 Vaccine / Covaxin;
+  - g. Nuvaxovid / NXV-CoV2373 / Novavax.
 - 3.3
   Als vollständige Impfung gilt der Erhalt einer Dosis eines Impfstoffes nach Ziffer 3.2, sofern die Person sich zuvor mit Sars-CoV-2 angesteckt hat. Für den Befund, dass die Person sich mit Sars-CoV-2 angesteckt hat, gelten folgende Voraussetzungen:
   - a.
@@ -595,6 +596,10 @@ Anhang 2
     - – Covishield / ChAdOx1_nCoV-19
     - – Covid-19 vaccine recombinant (Impfung des Fundação Instituto Oswaldo Cruz [FIOCRUZ])
     - – R-Covi (Impfung von R-Pharma)
+  - b.
+    Lizenzprodukte von Nuvaxovid / NXV-CoV2373 / Novavax:
+    - – NXV-CoV2373 / Covovax
+    - [tab]
 
 Anhang 3
 
@@ -685,12 +690,15 @@ Anhang 5
   - – Marokko
   - – Moldova
   - – Monaco
+  - – Montenegro
   - – Nordmazedonien
   - – Panama
   - – San Marino
   - – Serbien
+  - – Thailand
   - – Türkei
   - – Ukraine
+  - – Uruguay
   - – Vereinigtes Königreich
 - 2.2
   Anerkannt sind die Impf- und Testzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von einem der folgenden Länder ausgestellt wurden:
@@ -701,6 +709,7 @@ Anhang 5
 - 2.3
   Anerkannt sind die Impfzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von einem der folgenden Länder ausgestellt wurden:
   - – Libanon
+  - – Tunesien
 - 2.4 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
 
 [^1]: SR 818.102
