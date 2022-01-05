@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-11-29"
-source: "https://www.lexfind.ch/tolv/210598/de"
+version: "2022-01-06"
+source: "https://www.lexfind.ch/tolv/213155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 9. August 20211; Stand am 29. November 2021)
+(vom 9. August 20211; Stand am 6. Januar 2022)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -138,6 +138,13 @@ und durchzuführen.15
 
 sorgen. In Notfällen und in Krisen- und Palliativsituationen können sie davon
 absehen.16
+Artikel 4a17
+
+Maskentragpflicht in Schulen und Tagesstrukturangeboten
+
+1 In Innenräumen von Schulen sowie von Tagesstrukturangeboten gilt für
+
+alle Personen eine Maskentragpflicht.
 
 Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
 14
@@ -146,28 +153,67 @@ Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. Novembe
 Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
 16
 Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
+17
+Fassung gemäss RRB vom 5. Januar 2022, in Kraft gesetzt auf den 6. Januar 2022 (AB
+vom 14. Januar 2022).
 13
 
 3
 
 30.2217
-Artikel 4a17
+2 Keine Maskentragpflicht gilt:
 
-Maskentragpflicht für Erwachsene in den obligatorischen
-Schulen
+a) für Kinder bis und mit sechster Primarstufe;
+b) für Personen, die nachweisen können, dass sie aus besonderen
+Gründen, insbesondere aus medizinischen, keine Gesichtsmaske tragen
+können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind;
+c) in Unterrichts- und Betreuungssituationen, in denen das Tragen einer
+Gesichtsmaske den Unterricht oder die Betreuung wesentlich erschwert,
+wenn
+1. der Mindestabstand gegenüber den Schülerinnen und Schülern oder
+anderen Erwachsenen eingehalten wird oder
+2. der Schutz durch andere Schutzmassnahmen gewährleistet wird.
+Artikel 4b18
 
-1 In Innenräumen von Schulen der obligatorischen Schule sowie von zuge-
+Erleichterungen und Ausnahmen von der Kontaktquarantäne
 
-hörigen Einrichtungen der Tagesstrukturen gilt für alle erwachsenen
-Personen eine Maskentragpflicht.
-2 Von der Maskentragpflicht ausgenommen sind: 18
+1 Die Kontaktquarantäne dauert 7 Tage ab dem Zeitpunkt des letzten engen
 
-a) Lehrpersonen und weitere in diesen Schulen tätige Personen, die mittels
-Zertifikat nachweisen können, dass sie geimpft oder genesen sind, oder
-die an den repetitiven Tests teilnehmen.
-b) Personen, die nachweisen können, dass sie aus besonderen Gründen,
-insbesondere aus medizinischen, keine Gesichtsmaske tragen können.
-Als Ersatz sind andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen.
+Kontakts mit einer positiv auf SARS-CoV-2 getesteten Person; sie betrifft
+Personen, die mit der positiv getesteten Person im selben Haushalt leben
+oder mit ihr in den letzten 48 Stunden vor der Probenentnahme in engem
+Kontakt (Intimpartner) gestanden haben.
+2 Von der Kontaktquarantäne ausgenommen sind Personen, die:
+
+a) ihre letzte Impfdosis (Grundimmunisierung oder Booster) vor weniger als
+vier Monaten erhalten haben;
+b) seit weniger als vier Monaten genesen sind;
+c) in Betrieben oder Schulen arbeiten, die an wiederholten Tests teilnehmen. Finden die Tests einmal pro Woche statt, müssen sie ausserhalb der Arbeitszeit in soziale Quarantäne. Finden die Tests zweimal
+wöchentlich statt, müssen sie auch ausserhalb der Arbeitszeit nicht in
+Quarantäne;
+d) Tätigkeiten ausüben, die für die Gesellschaft von grosser Bedeutung
+sind und bei der ein akuter Personalmangel herrscht. Sie müssen einen
+Antrag an den Kantonsarzt stellen, der abschliessend entscheidet. Die
+soziale Quarantäne ist weiterhin einzuhalten;
+e) schulpflichtig sind und ein weniger als 7 Tage altes, negatives Testergebnis vorliegt.
+
+Eingefügt durch RRB vom 5. Januar 2022, in Kraft gesetzt auf den 6. Januar 2022 (AB
+vom 14. Januar 2022).
+18
+
+4
+
+30.2217
+3 Den nach Absatz 2 von der Kontaktquarantäne befreiten Personen wird
+
+empfohlen:
+a) sich 4–7 Tage nach dem letzten Kontakt mit dem Covid-19-Fall testen zu
+lassen;
+b) während 7 Tagen nach dem letzten Kontakt mit der positiv getesteten
+Person bei jedem Kontakt mit anderen eine Gesichtsmaske zu tragen;
+c) Kontakte so weit wie möglich einzuschränken (am Arbeitsplatz ungeschützten Kontakt mit anderen Mitarbeitenden vermeiden, insbesondere
+während der Pausen) und einen Abstand von ≥1,5 m zum Umfeld einzuhalten;
+d) öffentliche Orte zu meiden.
 Artikel 5
 
 Strafbestimmung
@@ -178,25 +224,20 @@ Artikel 6
 
 Inkrafttreten
 
-1 Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis zum 31.
+1 Dieses Reglement tritt am 16. August 2021 in Kraft. Es gilt bis am 6. März
 
-Januar 2022.19
-
-2 Artikel 3 Absatz 1bis sowie Artikel 4 Absatz 5 und Absatz 6 gelten bis zum
-
-9. Januar 2022.20
+2022.19
+2 …20
 
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
 
-Eingefügt durch RRB vom 3. September 2021, in Kraft gesetzt auf den 6. September 2021 (AB vom 5. September 2021).
-18
-Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
-19
-Fassung gemäss RRB vom 9. November 2021, in Kraft gesetzt auf den 15. November 2021 (AB vom 12. November 2021).
+Fassung gemäss RRB vom 5. Januar 2022, in Kraft gesetzt auf den 6. Januar 2022 (AB
+vom 14. Januar 2022).
 20
-Eingefügt durch RRB vom 26. November 2021, in Kraft gesetzt auf den 29. November 2021 (AB vom 3. Dezember 2021).
-17
+Aufgehoben durch RRB vom 5. Januar 2022, in Kraft gesetzt auf den 6. Januar 2022
+(AB vom 14. Januar 2022).
+19
 
-4
+5
