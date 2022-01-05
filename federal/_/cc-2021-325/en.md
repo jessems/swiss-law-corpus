@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2021-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-en-xml-1.xml"
+version: "2022-01-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220106/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220106-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only, has no legal force and may not be relied on in legal proceedings.
 
-Ordinance <br>on Certificates to Prove <br>COVID-19 Vaccination, COVID-19 Recovery <br>or a COVID-19 Test Result
+Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recovery or a COVID-19 Test Result
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 22 December 2021)
+of 4 June 2021 (Status as of 6 January 2022)
 
 The Swiss Federal Council,
 
@@ -578,6 +578,7 @@ Annex 2
   - d. Sars-CoV-2 vaccine from the Sinopharm Beijing Institute of Biological Products (BIBP) Co., Ltd.;
   - e. Coronavac (vaccine from Sinovac Life Sciences Co., Ltd);
   - f. Bharat Biotech COVID-19 vaccine / Covaxin.
+  - g. Nuvaxovid / NXV-CoV2373 / Novavax.
 - 3.3
   A person is regarded as fully vaccinated after receiving one dose of a vaccine specified in number 3.2, provided the person has already been infected with Sars-CoV-2. The following requirements apply when establishing that the person has been infected with Sars-CoV-2:
   - a.
@@ -599,6 +600,9 @@ Annex 2
     - – Covishield / ChAdOx1_nCoV-19
     - – COVID-19 vaccine recombinant (vaccine from the Fundação Instituto Oswaldo Cruz [FIOCRUZ])
     - – R-Covi (vaccine from R-Pharma)
+  - b.
+    Licensed products of Nuvaxovid / NXV-CoV2373 / Novavax:
+    - – NXV-CoV2373 / Covovax
 
 Annex 3
 
@@ -688,13 +692,16 @@ Annex 5
 - – Morocco
 - – Moldova
 - – Monaco
+- – Montenegro
 - – North Macedonia
 - – Panama
 - – San Marino
 - – Serbia
+- – Thailand
 - – Turkey
 - – Ukraine
 - – United Kingdom
+- – Uruguay
 
 - 2.2
   Vaccination and test certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following countries are recognised:
@@ -705,6 +712,7 @@ Annex 5
 - 2.3
   Vaccination certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following countries are recognised:
   - – Lebanon
+  - – Tunisia
 - 2.4 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
 
 [^1]: SR 818.102

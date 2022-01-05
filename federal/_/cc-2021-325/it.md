@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-it-xml-1.xml"
+version: "2022-01-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220106/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220106-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 22 dicembre 2021) (Stato 22 dicembre 2021)
+del 4 giugno 2021 (Stato 6 gennaio 2022) (Stato 6 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -574,7 +574,8 @@ Allegato 2
   - c. AZD1222/Vaxzevria / Covid-19 Vaccine AstraZeneca;
   - d. SARS-CoV-2 Vaccine della Sinopharm Beijing Institute of Biological Products (BIBP) Co., Ltd.;
   - e. Coronavac (vaccino della Sinovac Life Sciences Co., Ltd);
-  - f. Bharat Biotech Covid-19 Vaccine / Covaxin.
+  - f. Bharat Biotech Covid-19 Vaccine / Covaxin;
+  - g. Nuvaxovid / NXV-CoV2373 / Novavax.
 - 3.3
   Per vaccinazione completa s’intende la somministrazione di almeno una dose di uno dei vaccini di cui al numero 3.2, a condizione che la persona sia stata precedentemente contagiata dal SARS-CoV-2. Allʼattestazione del precedente contagio da SARS-CoV-2 si applicano le seguenti condizioni:
   - a.
@@ -595,7 +596,10 @@ Allegato 2
     prodotti su licenza di AZD1222 / Vaxzevria / Covid-19 Vaccine AstraZeneca:
     - – Covishield / ChAdOx1_nCoV-19
     - – Covid-19 vaccine recombinant (vaccinazione della Fundação Instituto Oswaldo Cruz [FIOCRUZ])
-    - – R-Covi (vaccinazione di R-Pharma).
+    - – R-Covi (vaccinazione di R-Pharma);
+  - b.
+    prodotti su licenza di Nuvaxovid / NXV-CoV2373 / Novavax:
+    - – NXV-CoV2373 / Covovax
 
 Allegato 3
 
@@ -685,13 +689,16 @@ Allegato 5
   - – Marocco
   - – Moldova
   - – Monaco
+  - – Montenegro
   - – Panama
   - – Regno Unito
   - – San Marino
   - – Santa Sede (Città del Vaticano)
   - – Serbia
+  - – Thailandia
   - – Turchia
   - – Ucraina
+  - – Uruguay
 - 2.2
   Sono riconosciuti i certificati di vaccinazione e di test che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
   - – Emirati Arabi Uniti
@@ -701,6 +708,7 @@ Allegato 5
 - 2.3
   Sono riconosciuti i certificati di vaccinazione che sono interoperabili conformemente al regolamento (UE) 2021/953 e che sono stati emessi in uno dei seguenti Paesi:
   - – Libano
+  - – Tunisia
 - 2.4 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 
 [^1]: RS 818.102

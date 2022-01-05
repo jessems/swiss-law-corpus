@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-12-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20211222/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20211222-fr-xml-1.xml"
+version: "2022-01-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220106/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220106-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 22 décembre 2021)
+du 4 juin 2021 (Etat le 6 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -537,7 +537,7 @@ Avant de voyager, veuillez vérifier les mesures de santé publique et les restr
 
 Annexe 2
 
-(art. 14, 15, et 33)
+(art. 13, 14, 15, et 33)
 
 # Dispositions particulières applicables aux certificats de vaccination COVID-19
 
@@ -574,7 +574,8 @@ Annexe 2
   - c. AZD1222/Vaxzevria / Covid-19 Vaccine AstraZeneca;
   - d. Sars-CoV-2 Vaccine de Sinopharm Beijing Institute of Biological Products (BIBP) Co., Ltd.;
   - e. Coronavac (vaccination de Sinovac Life Sciences Co., Ltd);
-  - f. Bharat Biotech COVID-19 Vaccine / Covaxin.
+  - f. Bharat Biotech COVID-19 Vaccine / Covaxin;
+  - g. Nuvaxovid / NXV-CoV2373 / Novavax.
 - 3.3
   La vaccination est réputée complète après l’administration d’une dose d’un vaccin visé au ch. 3.2, pour autant que la personne ait contracté le SARS-CoV-2 auparavant. Pour attester qu’une personne a contracté le SARS-CoV-2, les conditions suivantes s’appliquent:
   - a.
@@ -596,6 +597,9 @@ Annexe 2
     - – Covishield / ChAdOx1_nCoV-19
     - – Covid-19 vaccine recombinant (vaccin de la Fundação Instituto Oswaldo Cruz [FIOCRUZ])
     - – R-Covi (vaccin de R-Pharma)
+  - b.
+    produits sous licence de Nuvaxovid / NXV-CoV2373 / Novavax:
+    - – NXV-CoV2373 / Covovax
 
 Annexe 3
 
@@ -686,13 +690,16 @@ Annexe 5
   - – Maroc
   - – Moldova
   - – Monaco
+  - – Monténégro
   - – Panama
   - – Royaume-Uni
   - – Saint-Marin
   - – Saint-Siège
   - – Serbie
+  - – Thaïlande
   - – Turquie
   - – Ukraine
+  - – Uruguay
 - 2.2
   Sont reconnus les certificats de vaccination ou de test qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des pays suivants:
   - – Émirats arabes unis
@@ -702,6 +709,7 @@ Annexe 5
 - 2.3
   Sont reconnus les certificats de vaccination qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par l’un des pays suivants:
   - – Liban
+  - – Tunisie
 - 2.4 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
 
 [^1]: RS 818.102
