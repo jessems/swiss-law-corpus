@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183105/fr"
+version: "2022-01-07"
+source: "https://www.lexfind.ch/tolv/213485/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur la profession d'avocat pratiquant la
 représentation en justice
 (Loi sur la profession d'avocat, LPAv)
-du 06.02.2001 (état 01.03.2020)
+du 06.02.2001 (état 07.01.2022)
 
 Le Grand Conseil du canton du Valais
 vu les articles 95, 122 alinéa 2 et 123 alinéa 3 de la Constitution fédérale;
@@ -62,8 +62,8 @@ parties devant les tribunaux civils et pénaux.
 1
 
 Le juge saisi vérifie d'office l'inscription au registre cantonal ou au tableau
-public de l'avocat qui agit par-devant lui. A défaut d'inscription, le juge impartit à la partie un délai convenable pour signer l'acte ou l'écriture, ou encore pour se faire représenter par un avocat inscrit; il la rend attentive qu'à
-défaut, l'acte ou l'écriture ne sera pas pris en considération.
+public de l'avocat qui agit par-devant lui. A défaut d'inscription, le juge impartit à la partie un délai convenable pour signer l'acte ou l'écriture, ou encore
+pour se faire représenter par un avocat inscrit; il la rend attentive qu'à défaut, l'acte ou l'écriture ne sera pas pris en considération.
 2
 
 1a Autorité de surveillance administrative *
@@ -71,8 +71,8 @@ Art. 3
 
 *
 
-L’autorité de surveillance administrative des avocats est le département
-en charge de la sécurité. *
+L’autorité de surveillance administrative des avocats est le département en
+charge de la sécurité. *
 1
 
 a) *
@@ -89,10 +89,9 @@ f) *
 …
 …
 
-L’autorité de surveillance administrative tient le registre cantonal des
-avocats ainsi que le tableau public des avocats des Etats membres de
-l'Union européenne (UE) ou de l'Association européenne de libre échange
-(AELE) autorisés à pratiquer la représentation en justice en Suisse de ma nière permanente sous leur titre d'origine. A cet effet, elle: *
+L’autorité de surveillance administrative tient le registre cantonal des avocats ainsi que le tableau public des avocats des Etats membres de l'Union
+européenne (UE) ou de l'Association européenne de libre échange (AELE)
+autorisés à pratiquer la représentation en justice en Suisse de manière permanente sous leur titre d'origine. A cet effet, elle: *
 1bis
 
 a)
@@ -114,16 +113,17 @@ prend les autres mesures prévues par le droit fédéral se rapportant à
 la surveillance administrative;
 
 177.1
-f)
-
-2
+f) *
 
 publie dans le Bulletin officiel toute inscription dans le registre et, au
-début de chaque année, la liste des avocats inscrits au registre cantonal ou au tableau public.
+début de chaque année, la liste des avocats inscrits au registre cantonal ou au tableau public;
+g) * désigne un ou plusieurs avocats suppléants.
+2
+
 …*
 
-L’autorité de surveillance administrative est compétente pour autoriser
-un avocat à révéler un secret qui lui a été confié en vertu de sa profession. *
+L’autorité de surveillance administrative est compétente pour autoriser un
+avocat à révéler un secret qui lui a été confié en vertu de sa profession. *
 2bis
 
 Les décisions de l’autorité de surveillance administrative sont susceptibles
@@ -131,18 +131,67 @@ d'un recours de droit administratif au Tribunal cantonal. Le droit de recours
 de l'Ordre des avocats contre l'inscription dans le registre court dès la publication au Bulletin officiel (art. 6 al. 4 LLCA). *
 3
 
+1b Suppléance de l’avocat *
+Art. 3a *
+
+Désignation de l’avocat suppléant
+
+A défaut de dispositions expresses prises par l’avocat suppléé et lorsque la
+sauvegarde des intérêts des clients l’exige, l’autorité de surveillance administrative désigne un ou plusieurs suppléants, inscrits au registre, à l’avocat:
+1
+
+a)
+b)
+
+qui fait l’objet d’une interdiction temporaire ou définitive de pratiquer;
+qui est décédé, radié ou durablement empêché de pratiquer.
+
+Art. 3b *
+
+Missions de l’avocat suppléant désigné par l’autorité de surveillance administrative
+
+Sous réserve des mesures conservatoires urgentes, l’avocat suppléant doit
+obtenir l’accord des clients.
+1
+
+Il effectue toutes les opérations nécessaires à la sauvegarde des intérêts
+des clients.
+2
+
+3
+
+Il veille à la conservation des dossiers de l’avocat suppléé.
+
+L’autorité de surveillance administrative peut confier d’autres missions à
+l’avocat suppléant.
+4
+
+3
+
+177.1
+Art. 3c *
+
+Rémunération de l’avocat suppléant désigné par l’autorité de
+surveillance administrative
+
+L’avocat suppléé ou ses ayants droit indemnisent l’avocat suppléant et
+supportent les autres frais de la suppléance.
+1
+
+En cas de litige, l’autorité de surveillance administrative fixe le montant de
+l’indemnité due à l’avocat suppléant.
+2
+
 2 Stage et examen
 Art. 4
 
 Brevet
 
-Pour obtenir le brevet d'avocat, il faut accomplir un stage et réussir un
-examen final.
+Pour obtenir le brevet d'avocat, il faut accomplir un stage et réussir un examen final.
 1
 
-Sous réserve des dispositions de la présente section, le Conseil d'Etat
-précise, par voie de règlement, les modalités et le déroulement du stage et
-de l'examen, ainsi que les matières d'examen.
+Sous réserve des dispositions de la présente section, le Conseil d'Etat précise, par voie de règlement, les modalités et le déroulement du stage et de
+l'examen, ainsi que les matières d'examen.
 2
 
 Art. 5
@@ -150,23 +199,36 @@ Art. 5
 Stage
 a) Admission et durée
 
-Peut entrer en stage celui qui a accompli des études de droit, sanctionnées soit: *
+Peut entrer en stage celui qui a accompli des études de droit, sanctionnées
+soit: *
 1
 
-a) * par une licence, un bachelor ou un master, en droit, délivré par une
-université suisse;
+a) * par une licence ou un bachelor en droit délivré par une université
+suisse ou titre jugé équivalent;
 b) * par un diplôme équivalent délivré par une université de l'un des Etats
-qui a conclu avec la Suisse un accord de reconnaissance mutuelle
-des diplômes.
+qui a conclu avec la Suisse un accord de reconnaissance mutuelle des
+diplômes.
 En outre, l'avocat stagiaire doit satisfaire aux conditions personnelles de
 l'article 8 alinéa 1 lettres a à c LLCA.
 2
 
 3
 
-La durée du stage est de 18 mois. Elle ne peut excéder cinq ans. *
+La durée minimale du stage est de 18 mois. *
 
-3
+Art. 5a *
+
+Délai pour réussir l’examen final
+
+Seuls les stages effectués intégralement dans les 5 ans qui précèdent
+l'examen sont pris en considération pour l'admission à ce dernier.
+1
+
+2
+
+4
+
+Un stage auprès de l'étude d'avocat ne peut pas dépasser 5 ans.
 
 177.1
 Art. 6
@@ -183,12 +245,13 @@ mentionné à l'alinéa 1, peut se dérouler: *
 a) * en Valais, auprès d'un greffe d'une autorité judiciaire ou du Ministère
 public, d'un service juridique de l'Administration cantonale ou communale ou d'un service juridique d'un autre organisme valaisan;
 b) * dans un autre canton, auprès d'un avocat inscrit au registre cantonal,
-d'un greffe d'une autorité judiciaire ou du Ministère public, d'un service juridique de l'Administration cantonale ou communale ou d'un
-service juridique d'un autre organisme, ou
+d'un greffe d'une autorité judiciaire ou du Ministère public, d'un service
+juridique de l'Administration cantonale ou communale ou d'un service
+juridique d'un autre organisme, ou
 c) * dans un service juridique de l'Administration fédérale ou auprès d'une
 autorité judiciaire fédérale.
-Lors de son inscription à l'examen, l'avocat-stagiaire veille à démontrer,
-par pièces, qu'il a effectué la durée de stage requise par la loi. *
+Lors de son inscription à l'examen, l'avocat-stagiaire veille à démontrer, par
+pièces, qu'il a effectué la durée de stage requise par la loi. *
 3
 
 Art. 7
@@ -217,10 +280,11 @@ que sur la déontologie. Il comprend des épreuves écrites et orales qui ont
 lieu devant la commission cantonale des examens d'avocat.
 2
 
-L'échec au troisième examen est définitif. Entre le deuxième et le troisième examen, il doit s'écouler au moins une année.
 3
 
-4
+Le troisième échec à l'examen est définitif. *
+
+5
 
 177.1
 Art. 8a *
@@ -235,7 +299,8 @@ Art. 9
 c) Emolument *
 
 Il est perçu un émolument d'examen conformément à un tarif arrêté par le
-Conseil d'Etat. Cet émolument ne sera toutefois pas supérieur à l'émolument de justice que peut percevoir un département dans les affaires administratives non pécuniaires.
+Conseil d'Etat. Cet émolument ne sera toutefois pas supérieur à l'émolument
+de justice que peut percevoir un département dans les affaires administratives non pécuniaires.
 1
 
 Art. 10
@@ -243,21 +308,23 @@ Art. 10
 Commission cantonale des examens d'avocat
 a) Principes
 
-Il est institué une commission cantonale des examens d'avocat qui est
-l'autorité compétente de première instance pour:
+Il est institué une commission cantonale des examens d'avocat qui est l'autorité compétente de première instance pour:
 1
 
 a)
+b)
+
+c) *
 
 se prononcer sur le résultat des examens écrits et oraux subis par
 l'avocat stagiaire;
-b)
-fixer le contenu de l'épreuve d'aptitude (art. 31 al. 3 LLCA) ou le
-cadre de l'entretien de vérification des compétences professionnelles
-(art. 32 LLCA);
-c) * faire passer l'épreuve d'aptitude à un avocat ressortissant d'un Etat
+fixer le contenu de l'épreuve d'aptitude (art. 31 al. 3 LLCA) ou le cadre
+de l'entretien de vérification des compétences professionnelles (art. 32
+LLCA);
+faire passer l'épreuve d'aptitude à un avocat ressortissant d'un Etat
 membre de l'UE ou de l'AELE qui requiert son inscription au registre
 cantonal (art. 30 al. 1 let. a LLCA) ou évaluer ses compétences professionnelles lors d'un entretien (art. 30 al. 1 let. b ch. 2 LLCA).
+
 La décision de la commission peut faire l'objet d'un recours de droit administratif au Tribunal cantonal. *
 2
 
@@ -270,18 +337,20 @@ Art. 11
 
 b) Composition
 
-La commission des examens se compose de 15 membres et de 4 suppléants, nommés par le Conseil d'Etat pour une période de 4 ans, représentant équitablement le barreau valaisan et les autorités judiciaires. *
+La commission des examens se compose d’au moins 15 membres et 4
+suppléants, nommés par le Conseil d’Etat pour une période de 4 ans, représentant équitablement, d’une part, le barreau valaisan et, d’autre part, les
+autorités judiciaires et le Ministère public. *
 1
 
-5
+6
 
 177.1
 Les membres sont désignés sur proposition du Tribunal cantonal, du bureau du Ministère public ou de l'Ordre des avocats valaisans. Une fois nommés, les membres de la commission sont tenus de siéger pendant la période pour laquelle ils ont été nommés, sous réserve de démission pour
 justes motifs. *
 2
 
-Les deux langues nationales doivent être représentées. Les membres de
-la commission qui font passer et qui corrigent les examens doivent parler la
+Les deux langues nationales doivent être représentées. Les membres de la
+commission qui font passer et qui corrigent les examens doivent parler la
 même langue officielle que le candidat. *
 3
 
@@ -324,7 +393,7 @@ a)
 la Chambre de surveillance des avocats en première instance;
 b) * le Tribunal cantonal en instance de recours.
 
-6
+7
 
 177.1
 La Chambre de surveillance se compose de six membres et de trois suppléants, nommés par le Conseil d'Etat pour une période de quatre ans. Une
@@ -333,20 +402,19 @@ période pour laquelle ils ont été nommés, sous réserve de démission pour
 justes motifs. *
 2
 
-a) * Un membre et un suppléant sont désignés parmi les juges de première instance, sur proposition du Tribunal cantonal.
+a) * Un membre et un suppléant sont désignés parmi les juges de première
+instance, sur proposition du Tribunal cantonal.
 b) * Un membre et un suppléant sont désignés parmi les procureurs, sur
 proposition du bureau du Ministère public.
-c) * Quatre membres et un suppléant sont désignés parmi les avocats
-inscrits au registre cantonal, sur proposition de l'Ordre des avocats
-valaisans.
+c) * Quatre membres et un suppléant sont désignés parmi les avocats inscrits au registre cantonal, sur proposition de l'Ordre des avocats valaisans.
 d) * La Chambre de surveillance est présidée par un avocat.
 3
 
 …*
 
-La Chambre de surveillance siège valablement à trois membres. Dans
-tous les cas, la majorité des membres siégeant au sein de la Chambre sont
-des avocats.
+La Chambre de surveillance siège valablement à trois membres. Dans tous
+les cas, la majorité des membres siégeant au sein de la Chambre sont des
+avocats.
 4
 
 Si la Chambre de surveillance ne peut siéger valablement par suite d'empêchement ou de récusation de ses membres et suppléants, le Conseil
@@ -372,8 +440,6 @@ b)
 c)
 2
 
-Compétence et procédure
-
 contrôle l'activité professionnelle des avocats pratiquant la représentation en justice dans le canton;
 engage les procédures disciplinaires et prononce les mesures disciplinaires;
 procède aux informations et communications utiles.
@@ -382,8 +448,11 @@ Le Tribunal cantonal: *
 
 a)
 
+8
+
+Compétence et procédure
+
 statue définitivement sur recours de droit administratif contre les décisions de la Chambre de surveillance;
-7
 
 177.1
 b) * …
@@ -402,8 +471,8 @@ administratives non pécuniaires. *
 1
 
 Art. 15a * Dénonciation abusive
-Si la procédure se termine par une décision de classement du président
-de la Chambre de surveillance et que cette procédure a été ouverte par un
+Si la procédure se termine par une décision de classement du président de
+la Chambre de surveillance et que cette procédure a été ouverte par un
 comportement irréfléchi, répréhensible ou querelleur du dénonciateur, celuici peut être sanctionné d'une amende de 5'000 francs au plus.
 1
 
@@ -423,10 +492,11 @@ pour les besoins de la procédure disciplinaire. *
 Art. 15d * Accès aux dossiers
 Si aucun intérêt public ou privé prépondérant ne s'y oppose, la Chambre
 de surveillance et le Tribunal cantonal en instance de recours peuvent
-consulter les dossiers de procédure civile, pénale ou administrative lorsqu'ils en ont besoin pour traiter une procédure disciplinaire. *
+consulter les dossiers de procédure civile, pénale ou administrative lorsqu'ils
+en ont besoin pour traiter une procédure disciplinaire. *
 1
 
-8
+9
 
 177.1
 4 Dispositions finales et transitoires
@@ -435,8 +505,7 @@ Art. 16
 Assurance responsabilité civile professionnelle
 
 Est au bénéfice d'une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l'étendue des risques liés à
-son activité l'avocat preneur d'une police d'assurance dont le montant de
-garantie est de un million de francs au moins par sinistre.
+son activité l'avocat preneur d'une police d'assurance dont le montant de garantie est de un million de francs au moins par sinistre.
 1
 
 Art. 17 *
@@ -480,7 +549,7 @@ L'article 9 alinéa 4 de l'ordonnance d'application de la législation sur la
 poursuite pour dettes et la faillite du 18 septembre 1996 est modifié.
 3
 
-9
+10
 
 177.1
 Art. 20
@@ -501,8 +570,8 @@ Art. 21
 
 Assistance judiciaire et administrative
 
-Les dispositions non abrogées de la loi sur la profession d'avocat et l'assistance judiciaire et administrative du 29 janvier 1988 subsistent en la
-forme suivante: (cf. RS/VS 177.7).
+Les dispositions non abrogées de la loi sur la profession d'avocat et l'assistance judiciaire et administrative du 29 janvier 1988 subsistent en la forme
+suivante: (cf. RS/VS 177.7).
 1
 
 Art. 22
@@ -510,9 +579,8 @@ Art. 22
 Droit transitoire
 
 Sur requête du président de l'autorité cantonale de surveillance, l'avocat
-établi dans un autre canton et titulaire d'une autorisation générale de pratiquer en Valais doit, dans un délai de 30 jours, solliciter son inscription au
-registre cantonal. A défaut de requête dans le délai utile, il est présumé
-avoir renoncé à cette inscription; la preuve du contraire est recevable.
+établi dans un autre canton et titulaire d'une autorisation générale de pratiquer en Valais doit, dans un délai de 30 jours, solliciter son inscription au registre cantonal. A défaut de requête dans le délai utile, il est présumé avoir
+renoncé à cette inscription; la preuve du contraire est recevable.
 1
 
 Les procédures introduites lors de l'entrée en vigueur de la présente loi
@@ -526,8 +594,8 @@ Entrée en vigueur
 
 La présente loi est soumise au référendum facultatif.
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la
-date de son entrée en vigueur.
+Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la date
+de son entrée en vigueur.
 2
 
 T1 Disposition transitoire de la modification du 16.02.2017 *
@@ -535,7 +603,20 @@ Art. T1-1 *
 Toutes les dispositions contraires de la loi sur la profession d'avocat pratiquant la représentation en justice sont suspendues.
 1
 
-10
+11
+
+177.1
+T2 Dispositions transitoires de la modification du 9 septembre
+2021 *
+Art. T2-1 * Admissions au stage antérieures à la modification du 9 septembre 2021
+Les admissions au stage décidées avant l’entrée en vigueur de cette modification demeurent soumises à l’ancien droit.
+1
+
+Art. T2-2 * Délai pour réussir l’examen
+Les personnes admises au stage avant l'entrée en vigueur de la modification de la loi peuvent bénéficier de l'ancien régime pendant une période transitoire de 5 ans pour réussir l'examen.
+1
+
+12
 
 177.1
 
@@ -801,7 +882,7 @@ BO/Abl. 48/2013,
 BO/Abl. 48/2013,
 9/2014
 
-11
+13
 
 177.1
 Décision
@@ -1085,7 +1166,7 @@ RO/AGS 2019-077,
 RO/AGS 2019-077,
 2019-078
 
-12
+14
 
 177.1
 Décision
@@ -1142,7 +1223,7 @@ abrogé
 
 01.03.2020
 
-Art. 3 al. 1
+Art. 3 al. 1bis
 
 introduit
 
@@ -1151,6 +1232,8 @@ introduit
 01.03.2020
 
 Art. 3 al. 2
+
+abrogé
 
 09.05.2019
 
@@ -1262,6 +1345,54 @@ Art. 17
 
 abrogé
 
+09.09.2021
+
+07.01.2022
+
+Art. 3 al. 1 , f)
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 3 al. 1 , g)
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Titre 1b
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. 3a
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. 3b
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. 3c
+
+introduit
+
 RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
@@ -1304,15 +1435,122 @@ RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
 2019-078
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 
 bis
 
-abrogé
+bis
+
 bis
 
 introduit
 
-13
+15
+
+177.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+09.09.2021
+
+Entrée en
+vigueur
+07.01.2022
+
+Art. 5 al. 1, a)
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 5 al. 3
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 5a
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. 8 al. 3
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 11 al. 1
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Titre T2
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. T2-1
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. T2-2
+
+introduit
+
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+
+16
 
 177.1
 
@@ -1339,9 +1577,13 @@ première
 version
 modifié
 
+15.11.2013
+
 01.03.2014
 
 abrogé
+
+Titre 1a
 
 09.05.2019
 
@@ -1431,92 +1673,6 @@ abrogé
 
 Art. 3 al. 1
 
-09.05.2019
-
-01.03.2020
-
-introduit
-
-Art. 3 al. 2
-
-09.05.2019
-
-01.03.2020
-
-abrogé
-
-Art. 3 al. 2
-
-09.05.2019
-
-01.03.2020
-
-introduit
-
-Art. 3 al. 3
-
-09.05.2019
-
-01.03.2020
-
-modifié
-
-Art. 5 al. 1
-
-15.11.2013
-
-01.03.2014
-
-modifié
-
-Art. 5 al. 1, a)
-
-15.11.2013
-
-01.03.2014
-
-introduit
-
-Art. 5 al. 1, b)
-
-15.11.2013
-
-01.03.2014
-
-introduit
-
-Art. 5 al. 3
-
-15.11.2013
-
-01.03.2014
-
-modifié
-
-Art. 6 al. 2
-
-15.11.2013
-
-01.03.2014
-
-modifié
-
-Art. 6 al. 2, a)
-
-15.11.2013
-
-01.03.2014
-
-introduit
-
-Art. 6 al. 2, b)
-
-15.11.2013
-
-01.03.2014
-
-introduit
-
 BO/Abl. 11/2001,
 19/2002
 BO/Abl. 48/2013,
@@ -1547,24 +1703,24 @@ RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
 2019-078
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
 2019-078
 RO/AGS 2019-077,
 2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 BO/Abl. 48/2013,
 9/2014
 
@@ -1574,15 +1730,95 @@ Art. 1 al. 1
 
 Art. 1 al. 2
 
+09.05.2019
+
+01.03.2020
+
+introduit
+
+Art. 3 al. 1bis, f)
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 3 al. 1bis, g)
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. 3 al. 2
+
+09.05.2019
+
+01.03.2020
+
+abrogé
+
+Art. 3 al. 2bis
+
+09.05.2019
+
+01.03.2020
+
+introduit
+
+Art. 3 al. 3
+
+09.05.2019
+
+01.03.2020
+
+modifié
+
+Titre 1b
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. 3a
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. 3b
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. 3c
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. 5 al. 1
+
 15.11.2013
 
-Titre 1a
+01.03.2014
+
+modifié
 
 bis
 
-bis
-
-14
+17
 
 177.1
 Elément
@@ -1599,10 +1835,83 @@ Entrée en
 vigueur
 01.03.2014
 
-Art. 6 al. 2, c)
-Art. 6 al. 3
+Art. 5 al. 1, a)
 
 introduit
+
+Art. 5 al. 1, a)
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 5 al. 1, b)
+
+15.11.2013
+
+01.03.2014
+
+introduit
+
+Art. 5 al. 3
+
+15.11.2013
+
+01.03.2014
+
+modifié
+
+Art. 5 al. 3
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 5a
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. 6 al. 2
+
+15.11.2013
+
+01.03.2014
+
+modifié
+
+Art. 6 al. 2, a)
+
+15.11.2013
+
+01.03.2014
+
+introduit
+
+Art. 6 al. 2, b)
+
+15.11.2013
+
+01.03.2014
+
+introduit
+
+Art. 6 al. 2, c)
+
+15.11.2013
+
+01.03.2014
+
+introduit
+
+Art. 6 al. 3
 
 15.11.2013
 
@@ -1620,6 +1929,14 @@ Art. 7 al. 1
 01.03.2020
 
 modifié
+modifié
+
+Art. 8 al. 3
+
+09.09.2021
+
+07.01.2022
+
 modifié
 
 Art. 8a
@@ -1706,6 +2023,14 @@ Art. 11 al. 1
 modifié
 modifié
 
+Art. 11 al. 1
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
 Art. 11 al. 2
 
 15.11.2013
@@ -1722,11 +2047,79 @@ Art. 11 al. 3
 
 modifié
 
-Art. 11 al. 3, a)
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2022-005,
+2022-006
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 9/2017
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2022-005,
+2022-006
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2019-077,
+2019-078
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2006,
+22/2007
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 9/2017
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2022-005,
+2022-006
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+
+18
+
+177.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 15.11.2013
 
+Entrée en
+vigueur
 01.03.2014
+
+Art. 11 al. 3, a)
 
 abrogé
 
@@ -1810,82 +2203,15 @@ Art. 13 al. 2, b)
 
 introduit
 
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 9/2017
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 9/2017
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-
-15
-
-177.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
+Art. 13 al. 2, c)
 
 15.11.2013
 
-Entrée en
-vigueur
 01.03.2014
 
-Art. 13 al. 2, c)
-Art. 13 al. 2, d)
-
 introduit
+
+Art. 13 al. 2, d)
 
 15.11.2013
 
@@ -2005,11 +2331,79 @@ Art. 18 al. 1
 
 modifié
 
-Art. 18 al. 1, a)
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2019-077,
+2019-078
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2019-077,
+2019-078
+BO/Abl. 48/2013,
+9/2014
+RO/AGS 2019-077,
+2019-078
+RO/AGS 2019-077,
+2019-078
+BO/Abl. 48/2013,
+9/2014
+BO/Abl. 48/2013,
+9/2014
+
+19
+
+177.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 15.11.2013
 
+Entrée en
+vigueur
 01.03.2014
+
+Art. 18 al. 1, a)
 
 introduit
 
@@ -2039,48 +2433,36 @@ introduit
 
 Titre T1
 Art. T1-1
+Titre T2
 
 16.02.2017
 16.02.2017
+09.09.2021
 
 01.03.2017
 01.03.2017
+07.01.2022
 
 introduit
 introduit
+introduit
 
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-RO/AGS 2019-077,
-2019-078
-RO/AGS 2019-077,
-2019-078
-BO/Abl. 48/2013,
-9/2014
-BO/Abl. 48/2013,
-9/2014
+Art. T2-1
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. T2-2
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
 BO/Abl. 48/2013,
 9/2014
 BO/Abl. 48/2013,
@@ -2091,5 +2473,11 @@ BO/Abl. 48/2013,
 9/2014
 BO/Abl. 9/2017
 BO/Abl. 9/2017
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 
-16
+20
