@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.1"
 title: "Gesetz über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden"
 lang: "de"
-version: "2020-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/2563/show_as_json"
+version: "2022-01-07"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.1/versions/3009/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19188"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbeh
 
 (Gesetz über den Anwaltsberuf, AnwG)
 
-vom 06.02.2001 (Stand 01.03.2020)
+vom 06.02.2001 (Stand 07.01.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -68,13 +68,39 @@ verordnet:
 - c) nimmt sie die notwendigen Eintragungen, Publikationen und Löschungen vor;
 - d) bewilligt sie die Einsichtnahme ins Register und bearbeitet Auskunftsgesuche;
 - e) ordnet sie die anderen vom Bundesrecht vorgesehenen Massnahmen betreffend die administrative Aufsicht an;
-- f) publiziert sie im Amtsblatt jede Eintragung im Register und zu Beginn des Jahres die Liste der im Anwaltsregister oder in der öffentlichen Liste eingetragenen Anwälte.
+- f) \* publiziert sie im Amtsblatt jede Eintragung im Register und zu Beginn des Jahres die Liste der im Anwaltsregister oder in der öffentlichen Liste eingetragenen Anwälte;
+- g) \* bezeichnet einen oder mehrere stellvertretende Anwälte.
 
 <sup>2</sup> … \*
 
 <sup>2<sup>bis</sup></sup> Die administrative Aufsichtsbehörde ist befugt, einen Anwalt zu ermächtigen, ein Geheimnis zu offenbaren, das ihm im Rahmen seiner beruflichen Tätigkeit anvertraut wurde. \*
 
 <sup>3</sup> Die Entscheide der administrativen Aufsichtsbehörde sind mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht anfechtbar. Das Beschwerderecht des Anwaltsverbandes gegen eine Eintragung im Register beginnt mit deren Publikation im Amtsblatt (Art. 6 Abs. 4 BGFA). \*
+
+# 1b Stellvertretung des Anwalts \*
+
+###### Art. 3a \* Bezeichnung eines stellvertretenden Anwalts
+
+<sup>1</sup> Falls der Anwalt keine ausdrücklichen Vorkehrungen getroffen hat und wenn es die Interessen der Mandanten erfordern, bezeichnet die administrative Aufsichtsbehörde einen oder mehrere im Anwaltsregister eingetragene Stellvertreter für den Anwalt, der
+
+- a) einem befristeten oder dauernden Berufsverbot unterworfen ist;
+- b) verstorben ist, aus dem Anwaltsregister gelöscht wurde oder der dauerhaft an der Ausübung seines Berufs verhindert ist.
+
+###### Art. 3b \* Aufgaben des stellvertretenden Anwalts, der durch die administrative Aufsichtsbehörde bezeichnet wurde
+
+<sup>1</sup> Unter Vorbehalt dringender Sicherungsmassnahmen hat der stellvertretende Anwalt die Zustimmung der Klienten einzuholen.
+
+<sup>2</sup> Er führt alle Handlungen aus, die zur Wahrung der Interessen der Klienten erforderlich sind.
+
+<sup>3</sup> Er hat dafür zu sorgen, dass die Akten des vertretenen Anwalts aufbewahrt werden.
+
+<sup>4</sup> Die administrative Aufsichtsbehörde kann den stellvertretenden Anwalt mit weiteren Aufgaben betrauen.
+
+###### Art. 3c \* Vergütung des stellvertretenden Anwalts, der durch die administrative Aufsichtsbehörde bezeichnet wurde
+
+<sup>1</sup> Der vertretene Anwalt oder seine Rechtsnachfolger entschädigen den stellvertretenden Anwalt und tragen die anderen Kosten der Stellvertretung.
+
+<sup>2</sup> Im Streitfall setzt die administrative Aufsichtsbehörde die Höhe der dem stellvertretenden Anwalt zustehenden Entschädigung fest.
 
 # 2 Praktikum und Prüfung
 
@@ -88,12 +114,18 @@ verordnet:
 
 <sup>1</sup> Das Praktikum kann antreten, wer ein juristisches Studium absolviert und abgeschlossen hat mit: \*
 
-- a) \* einem Lizentiat, einem Bachelor oder einem Master in Recht einer schweizerischen Hochschule;
+- a) \* einem Lizenziat oder einem Bachelor in Recht einer Schweizerischen Universität oder einem als gleichwertig anerkannten Titel;
 - b) \* einem gleichwertigen Hochschuldiplom eines Staates, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat.
 
 <sup>2</sup> Im Übrigen muss der Anwaltspraktikant die persönlichen Voraussetzungen von Artikel 8 Absatz 1 Buchstaben a bis c BGFA erfüllen.
 
-<sup>3</sup> Die Dauer des Praktikums beträgt 18 Monate. Sie darf fünf Jahre nicht überschreiten. \*
+<sup>3</sup> Die Dauer des Praktikums beträgt mindestens 18 Monate. \*
+
+###### Art. 5a \* Frist für das Bestehen der Abschlussprüfung
+
+<sup>1</sup> Nur vollständig innerhalb der 5 Jahre vor der Prüfung absolvierte Praktika werden für die Zulassung zur Prüfung berücksichtigt.
+
+<sup>2</sup> Ein Praktikum bei einer Anwaltskanzlei darf nicht länger als 5 Jahre dauern.
 
 ###### Art. 6 b) Praktikumsmeister
 
@@ -119,7 +151,7 @@ verordnet:
 
 <sup>2</sup> Die Prüfung erstreckt sich auf die theoretischen und praktischen Rechtskenntnisse, namentlich der Hauptgebiete des materiellen Rechts und des Verfahrens sowie auf die Standespflichten. Sie besteht aus schriftlichen und mündlichen Examen vor einer kantonalen Anwaltsprüfungskommission.
 
-<sup>3</sup> Das nicht Bestehen der dritten Prüfung ist endgültig. Zwischen der zweiten und dritten Prüfung muss mindestens ein Jahr verflossen sein.
+<sup>3</sup> Das dritte Nichtbestehen der Prüfung ist endgültig. \*
 
 ###### Art. 8a \* b) Öffentlichkeit der mündlichen Examen
 
@@ -146,7 +178,7 @@ verordnet:
 
 ###### Art. 11 b) Zusammensetzung
 
-<sup>1</sup> Die Prüfungskommission besteht aus 15 Mitgliedern und 4 Ersatzmitgliedern, die vom Staatsrat für 4 Jahre ernannt werden und die Walliser Anwälte und Gerichtsbehörden angemessen vertreten. \*
+<sup>1</sup> Die Prüfungskommission besteht aus mindestens 15 Mitgliedern und 4 Ersatzmitgliedern, die vom Staatsrat für 4 Jahre ernannt werden. Sie vertreten einerseits die Walliser Anwälte und andererseits die Gerichtsbehörden und die Staatsanwaltschaft angemessen. \*
 
 <sup>2</sup> Die Mitglieder werden auf Vorschlag des Kantonsgerichts, des Büros der Staatsanwaltschaft oder des Walliser Anwaltsverbandes ernannt. Die ernannten Kommissionsmitglieder müssen während des Zeitraums, für den sie ernannt wurden, ihr Mandat ausführen; Rücktritte aus berechtigten Gründen bleiben vorbehalten. \*
 
@@ -291,6 +323,16 @@ verordnet:
 
 <sup>1</sup> Alle gegenteiligen oder anders lautenden Bestimmungen des Gesetzes über den Anwaltsberuf zur Vertretung von Parteien vor den Gerichtsbehörden sind sistiert.
 
+# T2 Übergangsbestimmungen der Änderungen vom 9. September 2021 \*
+
+###### Art. T2-1 \* Zulassungen zum Praktikum vor der Änderung vom 9. September 2021
+
+<sup>1</sup> Zulassungen zum Praktikum, die vor Inkrafttreten dieser Änderung erteilt wurden, unterliegen dem bisherigen Recht.
+
+###### Art. T2-2 \* Frist für das Bestehen der Prüfung
+
+<sup>1</sup> Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
+
 CSW BO/Abl. 11/2001, 19/2002
 
 # Änderungstabelle - Nach Beschluss
@@ -372,6 +414,20 @@ CSW BO/Abl. 11/2001, 19/2002
 | 09.05.2019 | 01.03.2020 | Art. 15c Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
 | 09.05.2019 | 01.03.2020 | Art. 15d Abs. 1 | geändert | RO/AGS 2019-077, 2019-078 |
 | 09.05.2019 | 01.03.2020 | Art. 17 | aufgehoben | RO/AGS 2019-077, 2019-078 |
+| 09.09.2021 | 07.01.2022 | Art. 3 Abs. 1<sup>bis</sup>, f) | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3 Abs. 1<sup>bis</sup>, g) | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titel 1b | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3a | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3b | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 3c | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 5 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 5a | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 8 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 11 Abs. 1 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titel T2 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T2-1 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T2-2 | eingefügt | RO/AGS 2022-005, 2022-006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -392,13 +448,22 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 3 Abs. 1, e) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
 | Art. 3 Abs. 1, f) | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
 | Art. 3 Abs. 1<sup>bis</sup> | 09.05.2019 | 01.03.2020 | eingefügt | RO/AGS 2019-077, 2019-078 |
+| Art. 3 Abs. 1<sup>bis</sup>, f) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 3 Abs. 1<sup>bis</sup>, g) | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. 3 Abs. 2 | 09.05.2019 | 01.03.2020 | aufgehoben | RO/AGS 2019-077, 2019-078 |
 | Art. 3 Abs. 2<sup>bis</sup> | 09.05.2019 | 01.03.2020 | eingefügt | RO/AGS 2019-077, 2019-078 |
 | Art. 3 Abs. 3 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Titel 1b | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3a | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3b | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. 3c | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. 5 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 5 Abs. 1, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
+| Art. 5 Abs. 1, a) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
 | Art. 5 Abs. 1, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
 | Art. 5 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
+| Art. 5 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 5a | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
 | Art. 6 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 6 Abs. 2, a) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
 | Art. 6 Abs. 2, b) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
@@ -406,6 +471,7 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 6 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 7 Abs. 1 | 16.02.2017 | 01.03.2017 | geändert | BO/Abl. 9/2017 |
 | Art. 7 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 8 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
 | Art. 8a | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
 | Art. 9 | 15.11.2013 | 01.03.2014 | Titel geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 10 Abs. 1, c) | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
@@ -417,6 +483,7 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 11 Abs. 1 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 Abs. 1 | 16.02.2017 | 01.03.2017 | geändert | BO/Abl. 9/2017 |
 | Art. 11 Abs. 1 | 09.05.2019 | 01.03.2020 | geändert | RO/AGS 2019-077, 2019-078 |
+| Art. 11 Abs. 1 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
 | Art. 11 Abs. 2 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 Abs. 3 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 11 Abs. 3, a) | 15.11.2013 | 01.03.2014 | aufgehoben | BO/Abl. 48/2013, 9/2014 |
@@ -452,3 +519,6 @@ CSW BO/Abl. 11/2001, 19/2002
 | Art. 18 Abs. 1, d) | 15.11.2013 | 01.03.2014 | eingefügt | BO/Abl. 48/2013, 9/2014 |
 | Titel T1 | 16.02.2017 | 01.03.2017 | eingefügt | BO/Abl. 9/2017 |
 | Art. T1-1 | 16.02.2017 | 01.03.2017 | eingefügt | BO/Abl. 9/2017 |
+| Titel T2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T2-1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T2-2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
