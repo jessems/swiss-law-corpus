@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.1"
 title: "Notariatsgesetz"
 lang: "de"
-version: "2014-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.1/versions/1673/show_as_json"
+version: "2022-01-07"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.1/versions/3010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Notariatsgesetz
 
 (NG)
 
-vom 15.12.2004 (Stand 01.03.2014)
+vom 15.12.2004 (Stand 07.01.2022)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -121,7 +121,7 @@ verordnet:
 <sup>1</sup> Niemand kann ein Notariatspraktikum ohne Bewilligung des Departements absolvieren; diese wird jenem Kandidaten erteilt, der:
 
 - a) über die volle Handlungsfähigkeit verfügt;
-- b) ein Rechtsstudium an einer schweizerischen Universität mit einem Lizentiat oder einem Doktorat abgeschlossen hat, oder über einen gleichwertigen akademischen Titel verfügt;
+- b) \* ein Rechtsstudium an einer schweizerischen Universität mit einem Lizentiat oder einem Bachelor und einem Master oder einem Doktorat abgeschlossen hat oder über einen gleichwertigen akademischen Titel verfügt;
 - c) die in Artikel 17 Buchstaben b und c vorgesehenen Bedingungen erfüllt;
 - d) die Bestätigung eines im Kanton praktizierenden Notars vorweist, womit dieser seinen Willen bekräftigt, den Kandidaten auszubilden.
 
@@ -131,11 +131,11 @@ verordnet:
 
 ###### Art. 12 Modalitäten des Praktikums
 
-<sup>1</sup> Das Notariatspraktikum dauert grundsätzlich zwölf Monate ohne Unterbruch.
+<sup>1</sup> Das Notariatspraktikum dauert mindestens 12 Monate, grundsätzlich ohne Unterbruch. \*
 
 <sup>2</sup> Ein zusammenhängender Unterbruch von mehr als acht Wochen wird an die Praktikumsdauer nicht angerechnet.
 
-<sup>3</sup> Das Praktikum darf die Dauer von fünf Jahren nicht überschreiten.
+<sup>3</sup> Nur vollständig innerhalb der 5 Jahre vor der Prüfung absolvierte Praktika werden für die Zulassung zur Prüfung berücksichtigt. \*
 
 <sup>4</sup> Das Praktikum wird in der Kanzlei eines oder nacheinander mehrerer Notare des Kantons absolviert.
 
@@ -151,7 +151,7 @@ verordnet:
 
 <sup>2</sup> Es umfasst ein schriftliches und mündliches Examen.
 
-<sup>3</sup> Das Nichtbestehen der dritten Prüfung ist endgültig. Zwischen der zweiten und dritten Prüfung muss mindestens ein Jahr verflossen sein.
+<sup>3</sup> Das dritte Nichtbestehen der Prüfung ist endgültig. \*
 
 <sup>4</sup> Die Prüfungen werden von einer kantonalen Examenskommission abgenommen, welche vom Staatsrat ernannt wird. Die Kommission entscheidet in erster Instanz. Die Entscheide können mit Beschwerde an das Kantonsgericht weiter gezogen werden. Das Reglement bestimmt die Zusammensetzung und die Organisation der Examenskommission wie auch die Kognition der Beschwerdeinstanz. \*
 
@@ -1133,6 +1133,16 @@ Der Beizug eines Dolmetschers ist erforderlich, wenn der Notar oder ein diese Sp
 
 <sup>2</sup> Der Staatsrat ist mit der Ausführung des vorliegenden Gesetzes beauftragt und bestimmt dessen Inkrafttreten. Das Inkrafttreten der Alterslimite wird für drei Jahre aufgeschoben.
 
+# T1 Übergangsbestimmungen der Änderungen vom 9. September 2021 \*
+
+###### Art. T1-1 \* Zulassungen zum Praktikum vor der Änderung vom 9. September 2021
+
+<sup>1</sup> Zulassungen zum Praktikum, die vor Inkrafttreten dieser Änderung erteilt wurden, unterliegen dem bisherigen Recht.
+
+###### Art. T1-2 \* Frist für das Bestehen der Prüfung
+
+<sup>1</sup> Personen, die vor Inkrafttreten der Gesetzesänderung zum Praktikum zugelassen wurden, können während einer Übergangsfrist von 5 Jahren das alte Recht in Anspruch nehmen, um die Prüfung zu bestehen.
+
 CSW BO/Abl. 2/2005, 46/2005
 
 # Änderungstabelle - Nach Beschluss
@@ -1150,6 +1160,13 @@ CSW BO/Abl. 2/2005, 46/2005
 | 11.02.2009 | 01.01.2011 | Art. 58 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | 11.02.2009 | 01.01.2011 | Art. 85 Abs. 4 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | 15.11.2013 | 01.03.2014 | Art. 13 Abs. 4 | geändert | BO/Abl. 48/2013, 9/2014 |
+| 09.09.2021 | 07.01.2022 | Art. 11 Abs. 1, b) | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 12 Abs. 1 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 12 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 13 Abs. 3 | geändert | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titel T1 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T1-1 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T1-2 | eingefügt | RO/AGS 2022-005, 2022-006 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1157,6 +1174,10 @@ CSW BO/Abl. 2/2005, 46/2005
 |---|---|---|---|---|
 | Erlass | 15.12.2004 | 01.01.2006 | Erstfassung | BO/Abl. 2/2005, 46/2005 |
 | Art. 6 Abs. 2 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
+| Art. 11 Abs. 1, b) | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 12 Abs. 1 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 12 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
+| Art. 13 Abs. 3 | 09.09.2021 | 07.01.2022 | geändert | RO/AGS 2022-005, 2022-006 |
 | Art. 13 Abs. 4 | 15.11.2013 | 01.03.2014 | geändert | BO/Abl. 48/2013, 9/2014 |
 | Art. 40 Abs. 3, b) | 09.11.2006 | 01.07.2007 | geändert | BO/Abl. 48/2006, 22/2007 |
 | Art. 56 Abs. 1 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
@@ -1166,3 +1187,6 @@ CSW BO/Abl. 2/2005, 46/2005
 | Art. 57 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 58 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 85 Abs. 4 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
+| Titel T1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T1-1 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
+| Art. T1-2 | 09.09.2021 | 07.01.2022 | eingefügt | RO/AGS 2022-005, 2022-006 |
