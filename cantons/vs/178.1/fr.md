@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.1"
 title: "Notariatsgesetz"
 lang: "fr"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/94858/fr"
+version: "2022-01-07"
+source: "https://www.lexfind.ch/tolv/213484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18790"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Loi
 sur le notariat
 (LN)
-du 15.12.2004 (état 01.03.2014)
+du 15.12.2004 (état 07.01.2022)
 
 Le Grand Conseil du canton du Valais
 vu l'article 55 du Titre final du code civil suisse;
-vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution canto nale;
+vu les articles 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
 vu l'article 196 alinéa 1 de la loi d'application du code civil suisse;
 sur la proposition du Conseil d'Etat,
 ordonne:
@@ -43,7 +43,8 @@ aux titulaires d'une licence, d'un doctorat en droit ou d'un titre universitaire
 Elle ne réglemente pas l'instrumentation simplifiée prévue par la loi d'application du code civil suisse.
 2
 
-Les dispositions du droit fédéral relatives à la forme authentique demeurent réservées.
+Les dispositions du droit fédéral relatives à la forme authentique demeurent
+réservées.
 3
 
 * Tableaux des modifications à la fin du document
@@ -94,9 +95,9 @@ Art. 5
 
 Responsabilité civile - Principes
 
-Le notaire est civilement responsable de tout dommage qu'il cause, soit
-de manière illicite, intentionnellement ou par négligence, soit en violation de
-ses obligations contractuelles:
+Le notaire est civilement responsable de tout dommage qu'il cause, soit de
+manière illicite, intentionnellement ou par négligence, soit en violation de ses
+obligations contractuelles:
 1
 
 a)
@@ -110,11 +111,12 @@ ministérielle.
 Il répond du fait de ses auxiliaires.
 
 En cas de légalisation de signatures ou d'authentification de copies, il ne
-répond pas du contenu des actes, sauf s'il s'agit d'un acte qu'il a instrumenté ou qu'il a contribué à rédiger.
+répond pas du contenu des actes, sauf s'il s'agit d'un acte qu'il a instrumenté
+ou qu'il a contribué à rédiger.
 3
 
-L'Etat ne répond pas des conséquences civiles des fautes commises par
-le notaire.
+L'Etat ne répond pas des conséquences civiles des fautes commises par le
+notaire.
 4
 
 2
@@ -127,12 +129,10 @@ Art. 6
 
 Responsabilité civile - Dispositions applicables et procédure
 
-Les actions civiles découlant de la responsabilité ministérielle ou professionnelle connexe du notaire sont soumises, à titre de droit cantonal supplétif, aux dispositions du code des obligations sur la responsabilité
-contractuelle du mandataire (art. 97 ss, 127 ss, 394 ss CO).
+Les actions civiles découlant de la responsabilité ministérielle ou professionnelle connexe du notaire sont soumises, à titre de droit cantonal supplétif, aux dispositions du code des obligations sur la responsabilité contractuelle du mandataire (art. 97 ss, 127 ss, 394 ss CO).
 1
 
-Le juge civil connaît de l'action en responsabilité. Le code de procédure
-civile suisse est applicable. *
+Le juge civil connaît de l'action en responsabilité. Le code de procédure civile suisse est applicable. *
 2
 
 Art. 7
@@ -143,19 +143,18 @@ L'Association des notaires valaisans est formée de tous les notaires pratiquant
 d'Etat.
 1
 
-Elle veille à la sauvegarde des intérêts généraux et de la dignité de la profession; elle donne son avis sur toutes les questions concernant le statut
-des notaires et l'exercice du notariat qui lui sont soumises par le Conseil
-d'Etat.
+Elle veille à la sauvegarde des intérêts généraux et de la dignité de la profession; elle donne son avis sur toutes les questions concernant le statut des
+notaires et l'exercice du notariat qui lui sont soumises par le Conseil d'Etat.
 2
 
-Elle perçoit une cotisation annuelle auprès de ses membres, dont une
-part sert au financement de la formation conformément aux articles 7 alinéa 5 et 12 alinéa 6.
+Elle perçoit une cotisation annuelle auprès de ses membres, dont une part
+sert au financement de la formation conformément aux articles 7 alinéa 5 et
+12 alinéa 6.
 3
 
-Elle désigne une Chambre de surveillance composée de cinq à sept de
-ses membres tenus d'accepter leur désignation pendant une période de
-quatre ans. Pour le surplus, l'organisation de la Chambre de surveillance
-est arrêtée par le règlement du Conseil d'Etat et les statuts.
+Elle désigne une Chambre de surveillance composée de cinq à sept de ses
+membres tenus d'accepter leur désignation pendant une période de quatre
+ans. Pour le surplus, l'organisation de la Chambre de surveillance est arrêtée par le règlement du Conseil d'Etat et les statuts.
 4
 
 5
@@ -180,16 +179,16 @@ Art. 9
 
 Publications au Bulletin officiel
 
-L'autorisation d'exercer le notariat, la renonciation à la pratique du notariat, le retrait de l'autorisation de pratiquer, la suspension et la destitution
-sont publiés au Bulletin officiel.
+L'autorisation d'exercer le notariat, la renonciation à la pratique du notariat,
+le retrait de l'autorisation de pratiquer, la suspension et la destitution sont
+publiés au Bulletin officiel.
 1
 
 Art. 10
 
 Egalité entre hommes et femmes
 
-Toute désignation de personne, de statut, de fonction ou de profession
-utilisée dans la présente loi s'applique indifféremment aux hommes et aux
+Toute désignation de personne, de statut, de fonction ou de profession utilisée dans la présente loi s'applique indifféremment aux hommes et aux
 femmes.
 1
 
@@ -203,19 +202,15 @@ Nul ne peut accomplir un stage de notaire sans l'autorisation du département; c
 1
 
 a)
-b)
-
-c)
-d)
-
 a l'exercice complet des droits civils;
-a accompli des études de droit sanctionnées par une licence ou un
-doctorat délivré par une université suisse, ou encore par un titre universitaire équivalent;
+b) * a accompli des études de droit sanctionnées par une licence ou un bachelor et un master ou un doctorat délivré par une université suisse,
+ou encore par un titre universitaire équivalent;
+c)
 remplit les conditions prévues à l'article 17 lettres b et c;
-présente l'attestation d'un notaire pratiquant dans le canton, confirmant sa volonté de vouloir former le candidat.
-
-Le stage est principalement consacré à la formation professionnelle du
-notaire.
+d)
+présente l'attestation d'un notaire pratiquant dans le canton, confirmant
+sa volonté de vouloir former le candidat.
+Le stage est principalement consacré à la formation professionnelle du notaire.
 2
 
 3
@@ -227,26 +222,26 @@ Art. 12
 
 Modalités du stage
 
-Le stage de notaire dure douze mois, en principe sans interruption.
+Le stage de notaire dure au moins 12 mois, en principe sans interruption. *
 
-Une interruption continue de plus de huit semaines n'est pas comptée
-dans la durée du stage.
+Une interruption continue de plus de huit semaines n'est pas comptée dans
+la durée du stage.
 2
 
+Seuls les stages effectués intégralement dans les 5 ans qui précèdent
+l'examen sont pris en considération pour l'admission à ce dernier. *
 3
 
 4
-
-La durée maximale du stage ne peut excéder cinq ans.
 
 178.1
 Le stage se fait en l'étude d'un ou, successivement, de plusieurs notaires
 du canton.
 4
 
-Une partie de ce stage doit être effectuée dans un office du registre fon cier et du registre du commerce. Une partie du stage peut, en outre, se
-faire auprès d'un service de l'administration cantonale ayant des activités
-en rapport direct avec l'activité ministérielle du notaire.
+Une partie de ce stage doit être effectuée dans un office du registre foncier
+et du registre du commerce. Une partie du stage peut, en outre, se faire auprès d'un service de l'administration cantonale ayant des activités en rapport
+direct avec l'activité ministérielle du notaire.
 5
 
 Pour être admis à l'examen, le stagiaire doit suivre les cours de formation
@@ -262,16 +257,17 @@ Art. 13
 
 Examens - Principes
 
-L'examen de notaire porte sur les connaissances juridiques nécessaires
-et sur les règles professionnelles.
+L'examen de notaire porte sur les connaissances juridiques nécessaires et
+sur les règles professionnelles.
 1
 
 2
 
 Il comprend un examen écrit et un examen oral.
 
-L'échec au troisième examen est définitif. Entre le deuxième et le troisième examens, il doit s'écouler au moins une année.
 3
+
+Le troisième échec à l'examen est définitif. *
 
 Les épreuves se déroulent devant une commission cantonale d'examens
 nommée par le Conseil d'Etat. La commission statue en première instance
@@ -280,7 +276,8 @@ règlement arrête la composition et l'organisation de la commission d'examens a
 4
 
 Il est perçu un émolument d'examen conformément à un tarif arrêté par le
-Conseil d'Etat. Cet émolument ne sera toutefois pas supérieur à l'émolument de justice que peut percevoir un département dans les affaires administratives non pécuniaires.
+Conseil d'Etat. Cet émolument ne sera toutefois pas supérieur à l'émolument
+de justice que peut percevoir un département dans les affaires administratives non pécuniaires.
 5
 
 Art. 14
@@ -297,19 +294,19 @@ L'examen oral porte sur les domaines suivants:
 a)
 b)
 c)
+d)
 
 le droit notarial, la déontologie et la gestion d'une étude;
 le droit public fédéral et cantonal;
 le droit privé fédéral et cantonal;
+la poursuite pour dettes et la faillite;
 5
 
 178.1
-d)
 e)
 f)
 g)
 
-la poursuite pour dettes et la faillite;
 le droit international privé;
 la procédure administrative et civile;
 les notions générales de comptabilité commerciale.
@@ -335,10 +332,13 @@ Art. 16
 Principe
 
 L'exercice de la profession de notaire est soumis à autorisation délivrée
-par le Conseil d'Etat sur rapport du département constatant que le requérant remplit les exigences posées pour la pratique du notariat.
+par le Conseil d'Etat sur rapport du département constatant que le requérant
+remplit les exigences posées pour la pratique du notariat.
 1
 
-L'autorisation de pratiquer, qui emporte qualité d'officier public, est délivrée en séance du Conseil d'Etat au cours de laquelle le notaire prête serment; le règlement arrête la procédure d'assermentation.
+L'autorisation de pratiquer, qui emporte qualité d'officier public, est délivrée
+en séance du Conseil d'Etat au cours de laquelle le notaire prête serment; le
+règlement arrête la procédure d'assermentation.
 2
 
 Le notaire autorisé à pratiquer reçoit un sceau officiel dont l'emploi est arrêté par le règlement.
@@ -358,19 +358,20 @@ conditions suivantes:
 a)
 b)
 
+c)
+
 6
 
 être citoyen suisse et avoir l'exercice complet des droits civils;
 ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice ou la dignité de la profession dont l'inscription n'est pas radiée du casier judiciaire;
+ne pas être en faillite, ni être l'objet d'un acte de défaut de biens provisoire ou définitif;
 
 178.1
-c)
 d)
 e)
 f)
 g)
 
-ne pas être en faillite, ni être l'objet d'un acte de défaut de biens pro visoire ou définitif;
 être domicilié en Valais et avoir une étude dans le canton;
 être titulaire du brevet valaisan de notaire;
 être au bénéfice d'une assurance responsabilité civile suffisante et
@@ -381,9 +382,8 @@ Art. 18
 
 Etude
 
-Le notaire doit avoir une étude ouverte au public, se prêtant à l'exercice
-de la profession et séparée de tout autre bureau, à l'exception de celui
-d'avocat.
+Le notaire doit avoir une étude ouverte au public, se prêtant à l'exercice de
+la profession et séparée de tout autre bureau, à l'exception de celui d'avocat.
 1
 
 2
@@ -404,8 +404,8 @@ b)
 2
 
 de conclure une assurance responsabilité civile suffisante;
-de fournir des garanties complémentaires suffisantes sous la forme
-de sûretés.
+de fournir des garanties complémentaires suffisantes sous la forme de
+sûretés.
 
 Le Conseil d'Etat fixe:
 
@@ -443,7 +443,6 @@ Sont incompatibles avec la pratique du notariat:
 a)
 
 b)
-
 c)
 d)
 e)
@@ -453,16 +452,15 @@ f)
 les fonctions et emplois exercés au service des collectivités publiques
 d'une part, des corporations et établissements de droit public d'autre
 part;
-les fonctions de préposé à l'office des poursuites et faillites, du registre foncier et du registre du commerce ou des employés de ces offices;
+les fonctions de préposé à l'office des poursuites et faillites, du registre
+foncier et du registre du commerce ou des employés de ces offices;
 la promotion immobilière, le commerce et le courtage professionnel
 des immeubles;
-les opérations bancaires et la gestion de fortune effectuées à titre
-professionnel;
+les opérations bancaires et la gestion de fortune effectuées à titre professionnel;
 la jouissance d'une prestation complète de retraite du 2 e pilier servie
-par une caisse publique ou par une caisse privée financée par une
-collectivité publique;
-la jouissance, dès 65 ans révolus, d'une prestation de retraite du 2 e
-pilier servie par une caisse publique ou par une caisse privée financée par une collectivité publique.
+par une caisse publique ou par une caisse privée financée par une collectivité publique;
+la jouissance, dès 65 ans révolus, d'une prestation de retraite du 2 e pilier servie par une caisse publique ou par une caisse privée financée
+par une collectivité publique.
 
 Art. 22
 
@@ -480,8 +478,7 @@ d)
 d'une charge accessoire d'enseignement;
 d'un mandat politique à temps partiel;
 de la fonction de juge de commune, de suppléant d'un magistrat de
-l'ordre judiciaire, ou de membre d'une commission administrative
-communale, cantonale ou fédérale;
+l'ordre judiciaire, ou de membre d'une commission administrative communale, cantonale ou fédérale;
 de la fonction de greffier-juriste d'une instance communale, intercommunale ou encore de la chambre de tutelle.
 
 Le notaire est en outre autorisé, pour autant qu'il agisse en son nom
@@ -493,8 +490,9 @@ Art. 23
 
 Association
 
-Il est interdit au notaire de s'associer pour l'exercice de sa profession,
-sous quelque forme que ce soit, avec une personne exerçant une autre activité professionnelle que celle de notaire ou d'avocat.
+Il est interdit au notaire de s'associer pour l'exercice de sa profession, sous
+quelque forme que ce soit, avec une personne exerçant une autre activité
+professionnelle que celle de notaire ou d'avocat.
 1
 
 8
@@ -592,12 +590,11 @@ restituer au département le sceau officiel et l'autorisation d'exercer le
 notariat;
 collaborer avec l'inspecteur et le notaire liquidateur.
 
-Il doit remettre à l'inspecteur, dans le délai fixé par le département, les répertoires, minutes, testaments olographes ou autres documents confiés,
-copies d'actes en brevet, ainsi que toutes les pièces justificatives mention nées dans ces actes; les actes doivent être rangés dans des boîtes d'archives selon l'ordre de numérotation des répertoires.
+Il doit remettre à l'inspecteur, dans le délai fixé par le département, les répertoires, minutes, testaments olographes ou autres documents confiés, copies d'actes en brevet, ainsi que toutes les pièces justificatives mentionnées
+dans ces actes; les actes doivent être rangés dans des boîtes d'archives selon l'ordre de numérotation des répertoires.
 2
 
-En cas de décès du notaire, ses ayants droit doivent tolérer toutes les
-opérations en vue de la liquidation de l'étude.
+En cas de décès du notaire, ses ayants droit doivent tolérer toutes les opérations en vue de la liquidation de l'étude.
 3
 
 Art. 27
@@ -611,8 +608,8 @@ a)
 b)
 
 si le notaire manque à ses obligations en cas de cessation des fonctions;
-si la fin des fonctions survient consécutivement au décès, au retrait
-de l'autorisation d'exercer ou à la destitution.
+si la fin des fonctions survient consécutivement au décès, au retrait de
+l'autorisation d'exercer ou à la destitution.
 
 Tout notaire autorisé à pratiquer est tenu d'accepter le mandat de notaire
 liquidateur, à moins qu'il ne puisse invoquer de justes motifs.
@@ -620,8 +617,8 @@ liquidateur, à moins qu'il ne puisse invoquer de justes motifs.
 
 Le notaire liquidateur accomplit sa mission au nom et pour le compte du
 notaire suppléé ou de ses ayants cause, et sans que ces derniers puissent
-s'y opposer ou accomplir valablement eux-mêmes les actes de liquidation.
-Il a, notamment, le pouvoir de donner quittance et de solder des comptes.
+s'y opposer ou accomplir valablement eux-mêmes les actes de liquidation. Il
+a, notamment, le pouvoir de donner quittance et de solder des comptes.
 3
 
 Il est civilement responsable de tout dommage qu'il cause par sa faute
@@ -658,8 +655,7 @@ délivrer aux ayants droit les expéditions et établir les authentifications
 de copies;
 mettre à jour les répertoires;
 encaisser les émoluments tarifés pour les actes en suspens;
-prélever sur le compte de l'étude le montant provisionné en vue de
-régulariser un acte déterminé;
+prélever sur le compte de l'étude le montant provisionné en vue de régulariser un acte déterminé;
 tenir la comptabilité à raison des opérations en suspens.
 
 Au terme de sa gestion, le notaire liquidateur fait rapport au département;
@@ -679,9 +675,7 @@ fixée d'après la difficulté et l'ampleur de sa mission ainsi que selon le tem
 utilement consacré.
 2
 
-Sur la base d'un décompte du notaire liquidateur présentant ses frais et
-honoraires et après avoir entendu les intéressés, le département fixe la
-prétention du notaire liquidateur au sens de l'alinéa 2.
+Sur la base d'un décompte du notaire liquidateur présentant ses frais et honoraires et après avoir entendu les intéressés, le département fixe la prétention du notaire liquidateur au sens de l'alinéa 2.
 3
 
 Le notaire liquidateur réclame le paiement au notaire suppléé ou à ses
@@ -692,8 +686,9 @@ a)
 b)
 
 paie au notaire liquidateur ses frais et honoraires;
-peut exiger du notaire suppléé ou de ses ayants droit le remboursement de ses prestations; l'action en restitution se prescrit par dix ans
-à compter de la décision du département relevant le notaire liquidateur de sa mission.
+peut exiger du notaire suppléé ou de ses ayants droit le remboursement de ses prestations; l'action en restitution se prescrit par dix ans à
+compter de la décision du département relevant le notaire liquidateur
+de sa mission.
 
 11
 
@@ -709,8 +704,9 @@ Art. 31
 
 Suspension
 
-Le notaire suspendu conserve le sceau officiel, la possession des répertoires, minutes, testaments olographes ou autres documents confiés, copies d'actes en brevet, ainsi que des pièces justificatives mentionnées dans
-ces actes; il peut délivrer des expéditions.
+Le notaire suspendu conserve le sceau officiel, la possession des répertoires, minutes, testaments olographes ou autres documents confiés, copies
+d'actes en brevet, ainsi que des pièces justificatives mentionnées dans ces
+actes; il peut délivrer des expéditions.
 1
 
 Les dispositions sur la fin des fonctions s'appliquent par analogie à la liquidation des affaires pendantes.
@@ -721,8 +717,10 @@ Art. 32
 
 Principes
 
-Le devoir de diligence exige du notaire une qualité d'attention à l'égard
-des parties à l'acte et une qualité d'application propre à éviter toute négligence, erreur ou omission dans l'accomplissement de ses fonctions ministérielles et dans le respect de l'ordre juridique.
+Le devoir de diligence exige du notaire une qualité d'attention à l'égard des
+parties à l'acte et une qualité d'application propre à éviter toute négligence,
+erreur ou omission dans l'accomplissement de ses fonctions ministérielles et
+dans le respect de l'ordre juridique.
 1
 
 2
@@ -733,7 +731,8 @@ Art. 33
 
 Respect du libre choix du notaire
 
-Le notaire s'abstient de toute sollicitation de clientèle et de toute démarche publicitaire, quelle qu'en soit la forme. Sont exceptées:
+Le notaire s'abstient de toute sollicitation de clientèle et de toute démarche
+publicitaire, quelle qu'en soit la forme. Sont exceptées:
 1
 
 a)
@@ -797,21 +796,22 @@ d)
 
 e)
 
-dans lequel il est partie intéressée, mandataire, substituant ou autorisant, ou si l'acte contient une disposition en sa faveur, à l'exception
-du mandat qui lui est confié pour des opérations consécutives à celuici ou de sa désignation comme exécuteur testamentaire;
+dans lequel il est partie intéressée, mandataire, substituant ou autorisant, ou si l'acte contient une disposition en sa faveur, à l'exception du
+mandat qui lui est confié pour des opérations consécutives à celui-ci
+ou de sa désignation comme exécuteur testamentaire;
 dans lequel les parents ou alliés du notaire en ligne directe à tous les
 degrés et en ligne collatérale jusqu'au troisième degré inclusivement
 sont intéressés; les tuteurs, les curateurs et les mandataires ne sont
 pas considérés comme intéressés;
-concernant une société en nom collectif ou une société en comman dite dont il est membre ou dont un des associés est son parent ou
-son allié jusqu'au troisième degré inclusivement;
-concernant une personne juridique dont le notaire est seul ou conjointement avec d'autres personnes l'administrateur ou le représentant
-envers les tiers;
+concernant une société en nom collectif ou une société en commandite dont il est membre ou dont un des associés est son parent ou son
+allié jusqu'au troisième degré inclusivement;
+concernant une personne juridique dont le notaire est seul ou conjointement avec d'autres personnes l'administrateur ou le représentant envers les tiers;
 s'il est concerné par l'acte comme membre de l'organe exécutif d'une
 collectivité publique.
 
 Le notaire ne peut dresser acte des décisions d'assemblée lorsqu'il veut
-lui-même prendre part au vote ou lorsqu'il agit en faveur de tiers comme représentant légal ou sur la base d'une procuration; demeure en outre réservé le motif d'interdiction retenu à l'alinéa 1 lettre d.
+lui-même prendre part au vote ou lorsqu'il agit en faveur de tiers comme représentant légal ou sur la base d'une procuration; demeure en outre réservé
+le motif d'interdiction retenu à l'alinéa 1 lettre d.
 2
 
 13
@@ -851,7 +851,7 @@ d)
 s'assurer de l'identité des parties et de leur capacité civile;
 vérifier l'identité, la capacité et les pouvoirs des représentants ou des
 concourants éventuels;
-veiller à établir la réelle volonté des parties et à la consigner exacte ment;
+veiller à établir la réelle volonté des parties et à la consigner exactement;
 s'abstenir de toute constatation dont il sait qu'elle est inexacte.
 
 L'acte est conforme à la vérité et rédigé de manière claire.
@@ -863,9 +863,9 @@ Devoir d'information et de conseil
 Le notaire informe les parties sur la forme, la nature, la signification, le
 contenu et la portée juridique de l'acte; il attire leur attention sur les aspects
 fiscaux des actes à passer, ainsi que sur les émoluments du notaire et les
-frais d'enregistrement dus à raison des actes signés par elles. En cas
-d'acte impliquant un transfert de propriété, il rend les parties attentives à la
-portée et aux conséquences des hypothèques légales relatives à l'acte instrumenté.
+frais d'enregistrement dus à raison des actes signés par elles. En cas d'acte
+impliquant un transfert de propriété, il rend les parties attentives à la portée
+et aux conséquences des hypothèques légales relatives à l'acte instrumenté.
 1
 
 Il les renseigne sur son obligation d'annoncer à la centrale valaisanne des
@@ -899,9 +899,9 @@ Art. 40
 
 Secret professionnel
 
-Le notaire garde secrets les faits et déclarations qui lui sont confiés par
-les parties ou dont il a eu connaissance en instrumentant pour elles. Il ne
-peut permettre à des tiers non autorisés de prendre connaissance des documents contenant de tels faits ou déclarations.
+Le notaire garde secrets les faits et déclarations qui lui sont confiés par les
+parties ou dont il a eu connaissance en instrumentant pour elles. Il ne peut
+permettre à des tiers non autorisés de prendre connaissance des documents contenant de tels faits ou déclarations.
 1
 
 Sont également tenus au secret professionnel les collaborateurs du notaire, les traducteurs et les interprètes; le notaire y veille.
@@ -913,8 +913,8 @@ Le notaire n'est pas tenu au secret professionnel:
 
 a)
 si toutes les parties intéressées l'en délient;
-b) * si, à sa requête, il a obtenu du département l'autorisation de révéler
-un secret. Cette autorisation n'est délivrée que si la révélation est indispensable à la protection d'intérêts prépondérants, publics ou privés;
+b) * si, à sa requête, il a obtenu du département l'autorisation de révéler un
+secret. Cette autorisation n'est délivrée que si la révélation est indispensable à la protection d'intérêts prépondérants, publics ou privés;
 c)
 si, pour qu'il accomplisse correctement son devoir professionnel, des
 tiers doivent être informés de certains faits.
@@ -926,9 +926,9 @@ Le notaire est tenu de requérir d'office les opérations, inscriptions, approba
 par lui pour acquérir leur pleine efficacité juridique.
 1
 
-La durée du mandat légal de réquisition est de trois ans (art. 963 al. 3
-CC). Passé ce délai, les réquisitions doivent être confirmées par les parties
-à l'acte.
+La durée du mandat légal de réquisition est de trois ans (art. 963 al. 3 CC).
+Passé ce délai, les réquisitions doivent être confirmées par les parties à
+l'acte.
 2
 
 Une fois l'acte parfait, les réquisitions utiles doivent être opérées dans un
@@ -953,9 +953,9 @@ Le notaire veille à ce que le compte de l'étude bénéficie de la clause de
 non-compensation par rapport à la banque.
 3
 
-Les pièces comptables sont conservées pendant dix ans. Le Conseil
-d'Etat peut arrêter d'autres prescriptions sur la tenue de la comptabilité et
-la garde des valeurs confiées au notaire dans l'exercice de son ministère.
+Les pièces comptables sont conservées pendant dix ans. Le Conseil d'Etat
+peut arrêter d'autres prescriptions sur la tenue de la comptabilité et la garde
+des valeurs confiées au notaire dans l'exercice de son ministère.
 4
 
 Art. 43
@@ -969,12 +969,11 @@ sur un compte spécial ouvert par l'Association des notaires.
 1
 
 Si des fonds appartenant à des clients sont déposés en banque ou en
-compte de chèques postaux, ils doivent l'être sur un compte non soumis à
-la compensation, portant expressément la désignation "fonds de clients".
+compte de chèques postaux, ils doivent l'être sur un compte non soumis à la
+compensation, portant expressément la désignation "fonds de clients".
 2
 
-La restitution des fonds doit intervenir d'office, sitôt l'affaire terminée, à
-défaut d'instructions précises des intéressés.
+La restitution des fonds doit intervenir d'office, sitôt l'affaire terminée, à défaut d'instructions précises des intéressés.
 3
 
 Art. 44
@@ -984,16 +983,15 @@ Notaire - Auxiliaire de justice
 Le notaire agit en qualité d'auxiliaire de justice lorsqu'il intervient sur requête du juge ou de l'autorité tutélaire pour l'assister dans une procédure.
 1
 
-La responsabilité du notaire, agissant comme auxiliaire de justice, est régie par la loi sur la responsabilité des collectivités publiques et de leurs
-agents.
+La responsabilité du notaire, agissant comme auxiliaire de justice, est régie
+par la loi sur la responsabilité des collectivités publiques et de leurs agents.
 2
 
 Art. 45
 
 Information du public
 
-L'Association des notaires ou le département publie périodiquement des
-informations à l'attention du public relatives aux devoirs généraux du notaire.
+L'Association des notaires ou le département publie périodiquement des informations à l'attention du public relatives aux devoirs généraux du notaire.
 1
 
 16
@@ -1025,23 +1023,24 @@ mandat pour des activités ne relevant pas de son ministère. Ils doivent faire
 l'objet d'une facturation séparée.
 2
 
-Le Conseil d'Etat arrête le tarif des émoluments et débours dans les limites fixées par la présente loi.
+Le Conseil d'Etat arrête le tarif des émoluments et débours dans les limites
+fixées par la présente loi.
 3
 
 Art. 47
 
 Emolument de base - Principes
 
-L'émolument de base prévu par le tarif du Conseil d'Etat comprend les démarches préalables, la rédaction de l'acte, son instrumentation et sa
-conservation, ainsi que les réquisitions et la délivrance de la première expédition aux parties.
+L'émolument de base prévu par le tarif du Conseil d'Etat comprend les démarches préalables, la rédaction de l'acte, son instrumentation et sa conservation, ainsi que les réquisitions et la délivrance de la première expédition
+aux parties.
 1
 
 2
 
 L'émolument proportionnel est au minimum de 200 francs.
 
-L'émolument proportionnel se calcule en pour mille d'une valeur de référence selon une échelle dégressive de 5 à 1 pour mille; le Conseil d'Etat
-détermine les valeurs de référence des actes nécessitant la forme authen tique, ainsi que les circonstances commandant une réduction de l'émolument proportionnel.
+L'émolument proportionnel se calcule en pour mille d'une valeur de référence selon une échelle dégressive de 5 à 1 pour mille; le Conseil d'Etat détermine les valeurs de référence des actes nécessitant la forme authentique,
+ainsi que les circonstances commandant une réduction de l'émolument proportionnel.
 3
 
 4
@@ -1056,8 +1055,7 @@ Dérogation au tarif
 Il est interdit au notaire de déroger aux normes du tarif.
 
 Aux conditions arrêtées par le règlement, le département peut autoriser
-une remise de l'émolument dans une décision motivée, communiquée à
-l'Association des notaires pour information.
+une remise de l'émolument dans une décision motivée, communiquée à l'Association des notaires pour information.
 2
 
 17
@@ -1071,8 +1069,8 @@ Le notaire peut, dans les limites de l'article 46 alinéa 1 lettre b, percevoir
 un émolument horaire calculé selon l'usage.
 1
 
-L'émolument horaire est dû alors même que l'acte auquel il se rapporte
-n'a pas été passé.
+L'émolument horaire est dû alors même que l'acte auquel il se rapporte n'a
+pas été passé.
 2
 
 Art. 50
@@ -1087,8 +1085,8 @@ Art. 51
 Emolument conventionnel
 
 Pour les actes ne nécessitant pas la forme authentique, mais auxquels les
-parties veulent donner cette forme, l'émolument est fixé selon la difficulté
-de l'affaire, par convention avant l'instrumentation.
+parties veulent donner cette forme, l'émolument est fixé selon la difficulté de
+l'affaire, par convention avant l'instrumentation.
 1
 
 Art. 52
@@ -1105,10 +1103,8 @@ Débours
 
 Le notaire a droit au remboursement de ses débours tarifés.
 
-Les débours du notaire s'entendent de ses frais propres, en particulier
-des frais de copies, de port et de déplacements. Ils se distinguent des
-contributions publiques perçues par une autorité dans le cadre de la procédure engagée, notamment des droits de mutations, des droits de timbre et
-des émoluments encaissés lors de la délivrance d'une autorisation.
+Les débours du notaire s'entendent de ses frais propres, en particulier des
+frais de copies, de port et de déplacements. Ils se distinguent des contributions publiques perçues par une autorité dans le cadre de la procédure engagée, notamment des droits de mutations, des droits de timbre et des émoluments encaissés lors de la délivrance d'une autorisation.
 2
 
 Art. 54
@@ -1116,7 +1112,8 @@ Art. 54
 Note de frais
 
 Les opérations terminées, le notaire présente sa note d'émoluments,
-d'émoluments horaires et de débours au client. Le cas échéant, il demande, dans sa note, le remboursement d'avances faites auprès d'une autorité.
+d'émoluments horaires et de débours au client. Le cas échéant, il demande,
+dans sa note, le remboursement d'avances faites auprès d'une autorité.
 1
 
 2
@@ -1124,22 +1121,23 @@ d'émoluments horaires et de débours au client. Le cas échéant, il demande, d
 La note précisera:
 
 a)
+b)
 18
 
 la nature de l'acte, les montants contractuels déterminants et l'émolument de base appliqué;
+les émoluments horaires calculés en fonction du temps employé;
 
 178.1
-b)
 c)
 
-les émoluments horaires calculés en fonction du temps employé;
 les débours.
 
 Art. 55
 
 Paiement des émoluments, émoluments horaires et débours
 
-Les parties sont solidairement responsables envers le notaire du paiement de ses émoluments, émoluments horaires et débours.
+Les parties sont solidairement responsables envers le notaire du paiement
+de ses émoluments, émoluments horaires et débours.
 1
 
 Art. 56
@@ -1186,9 +1184,8 @@ d)
 Etendue
 
 les conditions d'admission à la profession;
-la tenue des répertoires, la délivrance des expéditions et la conservation des minutes, testaments olographes ou autres documents
-confiés, copies d'actes en brevet, ainsi que des pièces justificatives
-mentionnées dans ces actes;
+la tenue des répertoires, la délivrance des expéditions et la conservation des minutes, testaments olographes ou autres documents confiés,
+copies d'actes en brevet, ainsi que des pièces justificatives mentionnées dans ces actes;
 le contrôle des actes dont l'inscription n'a pas été requise;
 le contrôle de la tenue de la comptabilité et de la garde des valeurs
 confiées au notaire dans l'exercice de son ministère.
@@ -1197,16 +1194,14 @@ Demeurent réservés:
 
 a)
 b)
+c)
 
 la surveillance disciplinaire;
 la surveillance professionnelle;
+le contrôle du conservateur sur la validité du titre (art. 965 al. 3 CC).
 19
 
 178.1
-c)
-
-le contrôle du conservateur sur la validité du titre (art. 965 al. 3 CC).
-
 Art. 60
 1
 
@@ -1222,7 +1217,9 @@ lorsqu'une information parvient à sa connaissance;
 sur plainte;
 à réception du rapport de l'inspecteur.
 
-Le service du registre foncier procède aux inspections; il dispose à cet effet d'inspecteurs titulaires du brevet de notaire, dont le nombre est en rapport avec les missions que la loi leur assigne.
+Le service du registre foncier procède aux inspections; il dispose à cet effet
+d'inspecteurs titulaires du brevet de notaire, dont le nombre est en rapport
+avec les missions que la loi leur assigne.
 2
 
 3
@@ -1271,15 +1268,15 @@ annoncée 30 jours à l'avance. Elle a lieu à l'étude du notaire.
 Le notaire doit assister personnellement à l'inspection et fournir tous renseignements et documents requis.
 2
 
+Il doit présenter ses répertoires, minutes, testaments olographes ou autres
+documents confiés, copies d'actes en brevet, ainsi que toutes les pièces justificatives mentionnées dans ces actes et permettre tout contrôle destiné à
+constater la tenue de l'étude. A cette occasion, il remet à l'inspecteur un
+double des répertoires signé.
+3
+
 20
 
 178.1
-Il doit présenter ses répertoires, minutes, testaments olographes ou
-autres documents confiés, copies d'actes en brevet, ainsi que toutes les
-pièces justificatives mentionnées dans ces actes et permettre tout contrôle
-destiné à constater la tenue de l'étude. A cette occasion, il remet à l'inspecteur un double des répertoires signé.
-3
-
 4
 
 Le règlement du Conseil d'Etat arrête les autres modalités de l'inspection.
@@ -1304,8 +1301,8 @@ Au terme de l'examen du rapport, le département le classe ou:
 a)
 b)
 
-il ouvre une procédure administrative en vue d'assurer le respect de
-la loi (art. 65);
+il ouvre une procédure administrative en vue d'assurer le respect de la
+loi (art. 65);
 il ouvre une procédure disciplinaire (art. 67 ss).
 
 Art. 64
@@ -1334,28 +1331,26 @@ l'autre de ces mesures:
 
 a)
 b)
-
-l'avertissement;
-la sommation de faire ou de s'abstenir;
-21
-
-178.1
 c)
 d)
 e)
 
+l'avertissement;
+la sommation de faire ou de s'abstenir;
 la sommation de faire ou de s'abstenir assortie d'une sanction pénale
 pour insoumission au sens de l'article 292 du code pénal suisse;
 le retrait de l'autorisation d'exercer;
 l'exécution forcée au sens des articles 37 et suivants de la loi sur la
 procédure et la juridiction administratives.
+21
 
+178.1
 Art. 66
 
 Mesure provisoire
 
-Le département peut, exceptionnellement, retirer provisoirement l'autorisation d'exercer d'un notaire qui se trouve dans une situation manifestement incompatible avec la charge officielle dont il est revêtu, notamment en
-raison:
+Le département peut, exceptionnellement, retirer provisoirement l'autorisation d'exercer d'un notaire qui se trouve dans une situation manifestement
+incompatible avec la charge officielle dont il est revêtu, notamment en raison:
 1
 
 a)
@@ -1385,24 +1380,21 @@ Le fait de renoncer à la pratique du notariat ne met pas fin à la responsabili
 Art. 68
 1
 
+Sanctions disciplinaires
+
 L'autorité disciplinaire peut prononcer les sanctions suivantes:
 
 a)
 b)
 c)
 
-22
-
-Sanctions disciplinaires
-
-un blâme;
-une amende jusqu'à 10'000 francs;
-une pénalité financière jusqu'à cinq fois le montant non perçu ou perçu en trop en cas d'acte de concurrence déloyale commis dans l'application du tarif des émoluments;
-
-178.1
 d)
 e)
 
+un blâme;
+une amende jusqu'à 10'000 francs;
+une pénalité financière jusqu'à cinq fois le montant non perçu ou perçu
+en trop en cas d'acte de concurrence déloyale commis dans l'application du tarif des émoluments;
 la suspension de six mois à deux ans;
 la destitution, à titre définitif.
 
@@ -1412,8 +1404,11 @@ notaire, de ses antécédents et des intérêts menacés ou lésés.
 
 3
 
+22
+
 Plusieurs sanctions disciplinaires peuvent être cumulées.
 
+178.1
 Dans la règle, la destitution ne peut sanctionner qu'une faute grave commise par un notaire récidiviste.
 4
 
@@ -1442,8 +1437,7 @@ pour recourir.
 4
 
 Lorsqu'un intérêt public n'est pas compromis ou lorsque le dénonciateur
-dispose d'une voie de droit pour la défense de ses intérêts, la procédure
-disciplinaire peut être suspendue.
+dispose d'une voie de droit pour la défense de ses intérêts, la procédure disciplinaire peut être suspendue.
 5
 
 Art. 70
@@ -1453,33 +1447,35 @@ Prescription de la poursuite disciplinaire
 La poursuite disciplinaire se prescrit par un an dès la connaissance de l'infraction, mais au plus tard par cinq ans dès la commission de l'infraction.
 1
 
-La prescription est interrompue par tout acte d'instruction ou de procédure.
 2
 
+La prescription est interrompue par tout acte d'instruction ou de procédure.
+
 Si les faits à l'origine de la poursuite disciplinaire donnent lieu à l'ouverture
-d'une procédure civile ou pénale, une sanction disciplinaire peut encore
-être décidée, passés les délais de prescription de l'alinéa 1, dans les deux
-ans à compter de l'aboutissement de la procédure judiciaire.
+d'une procédure civile ou pénale, une sanction disciplinaire peut encore être
+décidée, passés les délais de prescription de l'alinéa 1, dans les deux ans à
+compter de l'aboutissement de la procédure judiciaire.
 3
 
-23
-
-178.1
 Art. 71
 
 Contrôle professionnel
 
 La Chambre de surveillance des notaires prend, d'office ou sur plainte,
-toutes mesures utiles en vue de prévenir ou de réprimer les atteintes à la
-dignité professionnelle. A cet effet, elle peut prononcer, en cas de manquement fautif:
+toutes mesures utiles en vue de prévenir ou de réprimer les atteintes à la dignité professionnelle. A cet effet, elle peut prononcer, en cas de manquement fautif:
 1
 
 a)
+
+un blâme;
+
+23
+
+178.1
 b)
 c)
 d)
 
-un blâme;
 une amende jusqu'à 10'000 francs à verser sur le compte de l'Etat;
 la suspension de six mois à deux ans;
 l'exclusion de l'Association des notaires.
@@ -1489,7 +1485,8 @@ Les dispositions de la présente loi sur la procédure disciplinaire et son exti
 
 Le notaire qui, en raison d'un même agissement fautif, contrevient à la loi
 et se rend coupable d'une atteinte à la dignité professionnelle fait l'objet
-d'une seule poursuite disciplinaire conduite par le département, qui entendra la Chambre de surveillance.
+d'une seule poursuite disciplinaire conduite par le département, qui entendra
+la Chambre de surveillance.
 3
 
 2 De la procédure notariale
@@ -1517,9 +1514,6 @@ La minute s'entend de l'acte authentique dont l'original reste déposé chez
 le notaire, avec les pièces qui s'y rapportent.
 1
 
-24
-
-178.1
 Art. 75
 
 Acte en brevet
@@ -1535,6 +1529,13 @@ Ne peuvent être délivrés en brevet que:
 a)
 b)
 c)
+24
+
+les protêts;
+les radiations;
+les quittances;
+
+178.1
 d)
 e)
 f)
@@ -1543,9 +1544,6 @@ h)
 i)
 j)
 
-les protêts;
-les radiations;
-les quittances;
 les actes de dépôt;
 les légalisations de signatures;
 les authentifications de copies;
@@ -1582,8 +1580,7 @@ a)
 b)
 
 les actes contenant des dispositions pour cause de mort;
-les actes requérant urgence pour cause de maladie; en ce cas, un
-certificat médical attestant l'urgence doit être annexé à l'acte.
+les actes requérant urgence pour cause de maladie; en ce cas, un certificat médical attestant l'urgence doit être annexé à l'acte.
 
 Art. 78
 
@@ -1593,11 +1590,8 @@ L'acte reçu en minute doit être rédigé en français ou en allemand (langue
 officielle).
 1
 
-25
-
-178.1
-L'acte délivré en brevet peut être dressé dans une autre langue connue
-du notaire et de la partie qui requiert son concours.
+L'acte délivré en brevet peut être dressé dans une autre langue connue du
+notaire et de la partie qui requiert son concours.
 2
 
 Art. 79
@@ -1609,15 +1603,23 @@ une autre langue que la langue officielle (art. 55 al. 2 du Titre final du CC).
 Dans ce cas, l'instrumentation doit également avoir lieu dans une langue officielle.
 1
 
-L'acte rédigé en langue étrangère est signé par l'interprète qui atteste par
-sa signature sa conformité au texte en langue officielle; le notaire authentifie cette formalité et la double lecture en langue étrangère et en langue officielle qui l'a précédée. Si la traduction est assurée par le notaire ou un témoin, ce fait est authentifié dans l'acte.
-Lorsqu'une partie le requiert ou lorsqu'une partie ne paraît pas comprendre une langue officielle, l'instrumentation doit également avoir lieu
-dans une autre langue connue de cette partie.
+25
+
+178.1
+L'acte rédigé en langue étrangère est signé par l'interprète qui atteste par sa
+signature sa conformité au texte en langue officielle; le notaire authentifie
+cette formalité et la double lecture en langue étrangère et en langue officielle
+qui l'a précédée. Si la traduction est assurée par le notaire ou un témoin, ce
+fait est authentifié dans l'acte.
+Lorsqu'une partie le requiert ou lorsqu'une partie ne paraît pas comprendre
+une langue officielle, l'instrumentation doit également avoir lieu dans une
+autre langue connue de cette partie.
 2
 
 Le recours à un interprète est nécessaire si le notaire ou un témoin maîtrisant cette langue ne peut assurer la traduction exacte de l'acte. La lecture
 de l'acte en langue officielle précède la traduction de l'acte dans l'autre
-langue. Cette formalité ainsi que le concours d'un interprète sont authentifiés dans l'acte.
+langue. Cette formalité ainsi que le concours d'un interprète sont authentifiés
+dans l'acte.
 Les actes en langue officielle et ceux passés dans une autre langue ont la
 même force probante.
 3
@@ -1633,7 +1635,10 @@ c)
 d)
 e)
 
-26
+f)
+g)
+h)
+i)
 
 Contenu
 
@@ -1641,28 +1646,22 @@ le prénom et le nom du notaire, ainsi que le lieu de son étude;
 le lieu et la date (jour, mois, année) de l'instrumentation;
 le prénom, le nom, la date de naissance, la filiation, l'état civil, le lieu
 d'origine ou la nationalité, le domicile et l'adresse des parties à l'acte;
-la raison sociale, le siège et la forme juridique des personnes morales, selon l'extrait annexé du registre du commerce ou des statuts;
+la raison sociale, le siège et la forme juridique des personnes morales,
+selon l'extrait annexé du registre du commerce ou des statuts;
 le prénom, le nom, la date de naissance et le domicile des représentants avec indication du rapport de représentation, ainsi que le prénom, le nom, la date de naissance et le domicile des témoins et des
 assistants du notaire;
-
-178.1
-f)
-g)
-h)
-i)
-
-la mention des procurations ainsi que des autorisations, extraits de
-registres et autres pièces nécessaires;
-la consignation des déclarations de volonté des parties ou des
-constatations faites;
+la mention des procurations ainsi que des autorisations, extraits de registres et autres pièces nécessaires;
+la consignation des déclarations de volonté des parties ou des constatations faites;
 l'attestation de l'accomplissement des formalités prévues pour l'authentification de déclarations de volonté;
-la signature de toutes les personnes qui ont concouru à l'acte, sauf
-exception prévue par la loi.
+la signature de toutes les personnes qui ont concouru à l'acte, sauf exception prévue par la loi.
 
 Lorsque l'acte a pour objet un immeuble, celui-ci doit être désigné avec
 précision.
 2
 
+26
+
+178.1
 Art. 81
 
 Forme
@@ -1693,7 +1692,9 @@ Chaque partie appelée à signer appose son paraphe en marge de chaque
 feuillet de l'acte.
 6
 
-Demeurent réservés le règlement du Conseil d'Etat ainsi que les directives du département, du registre foncier et du registre du commerce à pro pos des documents nécessaires à l'établissement de l'acte.
+Demeurent réservés le règlement du Conseil d'Etat ainsi que les directives
+du département, du registre foncier et du registre du commerce à propos
+des documents nécessaires à l'établissement de l'acte.
 7
 
 Art. 82
@@ -1703,13 +1704,10 @@ Modifications
 
 Les mots à supprimer sont biffés. Les mots biffés doivent rester lisibles.
 
-Les mots à ajouter le sont au moyen d'apostilles en marge ou de renvois
-à la fin de l'acte, immédiatement avant la formule de clôture.
+Les mots à ajouter le sont au moyen d'apostilles en marge ou de renvois à
+la fin de l'acte, immédiatement avant la formule de clôture.
 2
 
-27
-
-178.1
 Les ajouts, les suppressions, renvois ou apostilles qui ne sont pas
 conformes aux règles du présent article sont considérés comme ne faisant
 pas partie de l'acte authentique.
@@ -1727,8 +1725,12 @@ inexactitudes qui résultent d'une inadvertance manifeste, de même que les
 erreurs d'écriture ou de calcul, qui n'emportent aucune altération de la volonté des parties.
 1
 
+27
+
+178.1
 Ces rectifications sont mentionnées, avec leur justification éventuelle,
-après la formule de clôture et les signatures. Elles ne sont jamais introduites dans le corps de l'acte.
+après la formule de clôture et les signatures. Elles ne sont jamais introduites
+dans le corps de l'acte.
 2
 
 3
@@ -1751,25 +1753,21 @@ et former un tout.
 Art. 85
 1
 
+Inobservation de la forme authentique - En général
+
 L'acte notarié ne revêt pas la forme authentique:
 
 a)
 b)
 c)
 
-28
-
-Inobservation de la forme authentique - En général
-
 s'il est reçu par un notaire non autorisé à pratiquer ou suspendu;
 s'il est reçu par un notaire qui n'est pas compétent au sens de l'article
 4;
 si les dispositions des articles 78, 79 alinéas 1 et 2 2 e paragraphe, 80,
-81 alinéa 1, 87 alinéa 2, 90, 92, 93, 96 alinéas 1 et 2, 97 alinéas 1, 2
-et 6 ainsi que 98 n'ont pas été respectées, ou encore si l'article 195
-alinéa 4 de la loi d'application du code civil suisse n'a pas été respecté.
+81 alinéa 1, 87 alinéa 2, 90, 92, 93, 96 alinéas 1 et 2, 97 alinéas 1, 2 et
+6 ainsi que 98 n'ont pas été respectées, ou encore si l'article 195 alinéa 4 de la loi d'application du code civil suisse n'a pas été respecté.
 
-178.1
 L'acte notarié reçu par un notaire inhabile au sens de l'article 36 alinéas 1,
 2 et 4 ou en violation des articles 79 alinéa 2 1 er paragraphe, 88 alinéa 2 et
 89 alinéa 2 peut être annulé judiciairement dans les deux ans qui suivent
@@ -1788,22 +1786,26 @@ engage la responsabilité disciplinaire du notaire.
 Art. 86
 1
 
-Inobservation de la forme authentique - Cas particuliers
-
 La forme authentique est néanmoins considérée comme observée:
 
 a)
 
-b)
+28
 
-c)
+Inobservation de la forme authentique - Cas particuliers
 
 si le lieu de passation de l'acte et la date de l'instrumentation ne sont
 pas désignés conformément à la loi mais que l'acte peut être situé
 dans le temps ou dans l'espace d'une manière qui exclut toute équivoque;
-si la désignation de l'objet de l'acte ou des personnes qui y
-concourent n'est pas conforme à la loi mais qu'elle est suffisante pour
-éliminer tout doute à leur sujet;
+
+178.1
+b)
+
+c)
+
+si la désignation de l'objet de l'acte ou des personnes qui y concourent
+n'est pas conforme à la loi mais qu'elle est suffisante pour éliminer tout
+doute à leur sujet;
 si la prescription de l'article 80 alinéa 1 lettre f n'a pas été respectée.
 
 2.2 Des personnes qui concourent à l'acte
@@ -1811,12 +1813,11 @@ Art. 87
 
 Parties et représentants
 
-La partie à l'acte est celle qui, par ses déclarations, entend s'obliger ou
-acquérir un droit.
+La partie à l'acte est celle qui, par ses déclarations, entend s'obliger ou acquérir un droit.
 1
 
-Les parties doivent assister personnellement à l'instrumentation ou s'y
-faire représenter.
+Les parties doivent assister personnellement à l'instrumentation ou s'y faire
+représenter.
 2
 
 Le représentant agit selon une procuration produite ou à produire. Cette
@@ -1834,16 +1835,14 @@ forme de copie authentifiée.
 6
 
 Demeurent réservés les cas de représentation légale.
-29
 
-178.1
 Art. 88
 
 Témoins
 
-Le concours de témoins n'est nécessaire que dans les cas où l'exige la
-loi.
 1
+
+Le concours de témoins n'est nécessaire que dans les cas où l'exige la loi.
 
 2
 
@@ -1870,6 +1869,9 @@ ses fonctions.
 
 Ils doivent satisfaire aux mêmes exigences de capacité que les témoins.
 
+29
+
+178.1
 Le notaire doit s'assurer, de façon appropriée, de la compétence de ces
 assistants et les rendre attentifs aux obligations qui leur incombent.
 3
@@ -1879,18 +1881,17 @@ Art. 90
 
 Lecture et approbation de l'acte
 
-Le notaire fait lecture de l'acte aux comparants ou le leur donne à lire en
-sa présence et s'assure de la lecture.
+Le notaire fait lecture de l'acte aux comparants ou le leur donne à lire en sa
+présence et s'assure de la lecture.
 1
 
 Lecture faite, les comparants attestent que l'acte contient l'expression de
 leur volonté et le signent avec le notaire.
 2
 
-Si un comparant déclare ne pouvoir signer, le notaire fait mention de ce
-fait dans l'acte et en indique la cause; en ce cas, le notaire instrumente
-l'acte en présence de deux témoins qui le signent avec les comparants et le
-notaire.
+Si un comparant déclare ne pouvoir signer, le notaire fait mention de ce fait
+dans l'acte et en indique la cause; en ce cas, le notaire instrumente l'acte en
+présence de deux témoins qui le signent avec les comparants et le notaire.
 3
 
 Si les dispositions essentielles de l'acte authentique en sont formellement
@@ -1899,9 +1900,6 @@ ne sont valablement instrumentées que si les formalités des alinéas 1 à 3
 sont observées. Le notaire doit attester de ce fait dans l'acte.
 4
 
-30
-
-178.1
 Art. 91
 
 Déclaration sous serment
@@ -1926,8 +1924,8 @@ Si un comparant ne peut ni entendre la lecture de l'acte ni le lire lui-même,
 un traducteur lui en donne connaissance en présence du notaire.
 1
 
-Le comparant déclare ensuite au notaire qu'il a pris connaissance de
-l'acte et que ce dernier contient l'expression de sa volonté.
+Le comparant déclare ensuite au notaire qu'il a pris connaissance de l'acte
+et que ce dernier contient l'expression de sa volonté.
 2
 
 Si un comparant ne peut pas parler, le traducteur certifie par sa signature
@@ -1936,8 +1934,11 @@ que le comparant a pris connaissance de l'acte et qu'il l'approuve.
 
 4
 
+30
+
 Pour le surplus, il est procédé conformément à l'article 90.
 
+178.1
 Art. 93
 
 Unité de l'acte
@@ -1967,9 +1968,6 @@ L'authentification d'une copie consiste pour le notaire à certifier que la copi
 qu'un extrait du document, ce fait sera mentionné.
 1
 
-31
-
-178.1
 L'attestation mentionne le caractère de la pièce (original, expédition, copie
 déjà authentifiée ou non) si cela ne ressort pas de la copie.
 2
@@ -1979,8 +1977,8 @@ Art. 96
 Constat d'une date ou d'un fait
 
 Toute constatation de la date d'un acte sous seing privé est apposée sur
-cet acte et mentionne le lieu et la date de la constatation ainsi que le nom
-de la personne qui l'a requise.
+cet acte et mentionne le lieu et la date de la constatation ainsi que le nom de
+la personne qui l'a requise.
 1
 
 La constatation d'un fait contient une description précise du fait et indique
@@ -1998,6 +1996,9 @@ Procès-verbal - Instrumentation ordinaire
 Le notaire chargé d'attester les décisions d'une assemblée assiste personnellement à l'assemblée.
 1
 
+31
+
+178.1
 2
 
 L'acte authentique relatif à une assemblée mentionne:
@@ -2017,8 +2018,8 @@ mentionnées dans l'acte qu'à la demande de leur auteur ou sur décision de l'a
 Le notaire signe le procès-verbal avec le président et le secrétaire de l'assemblée.
 3
 
-L'acte authentique relatif à l'assemblée peut être dressé postérieurement
-à la tenue de celle-ci; le notaire constate ce fait dans l'acte.
+L'acte authentique relatif à l'assemblée peut être dressé postérieurement à
+la tenue de celle-ci; le notaire constate ce fait dans l'acte.
 4
 
 S'il n'est tenu qu'un procès-verbal de l'assemblée en la forme authentique,
@@ -2028,9 +2029,6 @@ le notaire le mentionne dans l'acte.
 Les dispositions du présent article s'appliquent par analogie lorsque le notaire est chargé d'attester les décisions du conseil d'administration.
 6
 
-32
-
-178.1
 Art. 98
 
 Procès-verbal - Instrumentation à distance
@@ -2051,24 +2049,28 @@ Les répertoires que le notaire doit tenir des authentifications qu'il a exécut
 Art. 100
 1
 
-Répertoires - Espèces
-
 Le notaire tient les répertoires suivants:
 
 a)
+
+32
+
+Répertoires - Espèces
+
+le répertoire des minutes, dans lequel il inscrit tous les actes dont l'original demeure sous sa garde;
+
+178.1
 b)
 c)
 
-le répertoire des minutes, dans lequel il inscrit tous les actes dont
-l'original demeure sous sa garde;
 le répertoire des actes en brevet, dans lequel il inscrit tous les actes
 dont l'original a été délivré aux ayants droit;
 le répertoire des actes pour cause de mort, dans lequel il inscrit les
 testaments publics, les pactes successoraux et les testaments olographes dont la garde lui a été confiée.
 
 N'est pas inscrite au répertoire des actes en brevet la copie certifiée
-conforme délivrée à l'administration ou celle dont l'original reste en mains
-du notaire.
+conforme délivrée à l'administration ou celle dont l'original reste en mains du
+notaire.
 2
 
 Art. 101
@@ -2091,21 +2093,18 @@ b)
 c)
 d)
 e)
+f)
+
+4
 
 le numéro d'ordre de l'acte suivant l'ordre chronologique;
 la date de l'instrumentation de l'acte;
 l'identité des parties;
 une brève description de l'objet de l'acte;
 la valeur de l'objet de l'acte;
-33
-
-178.1
-f)
-
-4
-
 les émoluments perçus pour la stipulation de l'acte; s'il y a répartition
 de ces émoluments, le notaire devra en indiquer le motif et le destinataire.
+
 En outre, le notaire mentionne dans le répertoire prescrit:
 
 a)
@@ -2130,6 +2129,9 @@ Sitôt l'instrumentation terminée, le notaire numérote l'acte par ordre chrono
 signe l'inscription.
 1
 
+33
+
+178.1
 Les légalisations de signatures, les authentifications de copies et les
 constats apposés sur plusieurs exemplaires du même document font l'objet
 d'une seule inscription, avec l'indication du nombre d'exemplaires visés.
@@ -2147,8 +2149,7 @@ Art. 103
 
 Conservation - Principes
 
-Le notaire conserve la minute des actes délivrés en expédition; il garde
-copie authentifiée des actes délivrés en brevet.
+Le notaire conserve la minute des actes délivrés en expédition; il garde copie authentifiée des actes délivrés en brevet.
 1
 
 Il conserve en annexe à la minute et à la copie de l'acte en brevet toutes
@@ -2160,15 +2161,13 @@ acte de dépôt contenant une description sommaire du document; copie de
 cet acte est annexée au document déposé.
 3
 
-34
-
-178.1
 Art. 104
 
 Mode de conservation
 
 Les répertoires, minutes, copies d'actes en brevet, ainsi que toutes les
-pièces justificatives mentionnées dans ces actes sont une propriété publique confiée aux soins du notaire.
+pièces justificatives mentionnées dans ces actes sont une propriété publique
+confiée aux soins du notaire.
 1
 
 Ils sont conservés de manière appropriée. L'archivage électronique des
@@ -2188,18 +2187,21 @@ annexés si ce n'est en vue de sa production au registre foncier ou à l'office
 d'enregistrement.
 1
 
-Par ailleurs, il s'en dessaisit sur décision de l'autorité de surveillance ou
-du juge.
+Par ailleurs, il s'en dessaisit sur décision de l'autorité de surveillance ou du
+juge.
 2
 
 Avant de se dessaisir de la minute, le notaire établit une expédition qu'il
 substitue à la minute jusqu'à réintégration de celle-ci; cette expédition mentionne la date et la personne à laquelle la minute est remise.
 3
 
-L'auteur d'un testament peut toujours en retirer la minute; la déclaration
-de retrait fait l'objet d'un constat authentique qui remplace le testament.
+L'auteur d'un testament peut toujours en retirer la minute; la déclaration de
+retrait fait l'objet d'un constat authentique qui remplace le testament.
 4
 
+34
+
+178.1
 Art. 106
 
 Expéditions - Nature et forme
@@ -2225,9 +2227,6 @@ l'expédition sous forme de copies authentifiées, dans la mesure où cela est
 requis en vue de l'utilisation de l'expédition ou prescrit par d'autres dispositions.
 5
 
-35
-
-178.1
 Art. 107
 
 Auteur de l'expédition
@@ -2261,13 +2260,15 @@ Il note sur la minute la délivrance de chaque expédition avec le nom du
 destinataire et la date de la remise.
 5
 
+35
+
+178.1
 Art. 109
 
 Autres expéditions
 
-Le notaire peut délivrer d'autres expéditions à condition qu'un intérêt
-digne de protection soit rendu vraisemblable et qu'aucun abus ne soit à
-craindre.
+Le notaire peut délivrer d'autres expéditions à condition qu'un intérêt digne
+de protection soit rendu vraisemblable et qu'aucun abus ne soit à craindre.
 1
 
 Si l'expédition constitue un titre de créance, une autre expédition ne peut
@@ -2288,9 +2289,6 @@ Toute personne faisant état du titre de notaire sans y être légitimée est
 passible d'une amende.
 1
 
-36
-
-178.1
 2
 
 La compétence en première instance relève du département.
@@ -2322,6 +2320,9 @@ Le notaire stagiaire dont le stage a débuté avant l'entrée en vigueur de la
 présente loi est soumis à l'ancien droit.
 1
 
+36
+
+178.1
 Art. 113
 
 Dispositions transitoires - Assurance responsabilité civile et sûretés
@@ -2346,9 +2347,6 @@ renoncer, dans les limites de l'article 21 lettres e et f, à une rente de
 retraite du 2e pilier servie par une caisse publique ou par une caisse
 privée financée par une collectivité publique.
 
-37
-
-178.1
 Art. 115
 
 Dispositions transitoires - Surveillance disciplinaire
@@ -2373,9 +2371,23 @@ Entrée en vigueur
 
 La présente loi est soumise au référendum facultatif.
 
-Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la
-date de son entrée en vigueur. L'entrée en vigueur de la limite d'âge est différée de trois ans.
+Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la date
+de son entrée en vigueur. L'entrée en vigueur de la limite d'âge est différée
+de trois ans.
 2
+
+37
+
+178.1
+T1 Dispositions transitoires de la modification du 9 septembre
+2021 *
+Art. T1-1 * Admissions au stage antérieures à la modification du 9 septembre 2021
+Les admissions au stage décidées avant l’entrée en vigueur de cette modification demeurent soumises à l’ancien droit.
+1
+
+Art. T1-2 * Délai pour réussir l’examen
+Les personnes admises au stage avant l'entrée en vigueur de la modification de la loi peuvent bénéficier de l'ancien régime pendant une période transitoire de 5 ans pour réussir l'examen.
+1
 
 38
 
@@ -2480,6 +2492,62 @@ Art. 13 al. 4
 
 modifié
 
+09.09.2021
+
+07.01.2022
+
+Art. 11 al. 1, b)
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 12 al. 1
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 12 al. 3
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Art. 13 al. 3
+
+modifié
+
+09.09.2021
+
+07.01.2022
+
+Titre T1
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. T1-1
+
+introduit
+
+09.09.2021
+
+07.01.2022
+
+Art. T1-2
+
+introduit
+
 BO/Abl. 2/2005,
 46/2005
 BO/Abl. 48/2006,
@@ -2502,6 +2570,20 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 48/2013,
 9/2014
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 
 39
 
@@ -2530,9 +2612,45 @@ première
 version
 modifié
 
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 12 al. 1
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 12 al. 3
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 13 al. 3
+
+09.09.2021
+
+07.01.2022
+
+modifié
+
+Art. 13 al. 4
+
+15.11.2013
+
 01.03.2014
 
 modifié
+
+Art. 40 al. 3, b)
 
 09.11.2006
 
@@ -2596,10 +2714,42 @@ Art. 85 al. 4
 
 abrogé
 
+Titre T1
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. T1-1
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
+Art. T1-2
+
+09.09.2021
+
+07.01.2022
+
+introduit
+
 BO/Abl. 2/2005,
 46/2005
 BO/Abl. 13/2009,
 26/2010
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 BO/Abl. 48/2013,
 9/2014
 BO/Abl. 48/2006,
@@ -2618,15 +2768,17 @@ BO/Abl. 13/2009,
 26/2010
 BO/Abl. 13/2009,
 26/2010
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
+RO/AGS 2022-005,
+2022-006
 
 Art. 6 al. 2
 
 11.02.2009
 
-Art. 13 al. 4
-
-15.11.2013
-
-Art. 40 al. 3, b)
+Art. 11 al. 1, b)
 
 40
