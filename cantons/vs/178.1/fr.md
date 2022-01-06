@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.1"
 title: "Notariatsgesetz"
 lang: "fr"
-version: "2014-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.1/versions/1673/show_as_json"
+version: "2022-01-07"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.1/versions/3010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le notariat
 
 (LN)
 
-du 15.12.2004 (état 01.03.2014)
+du 15.12.2004 (état 07.01.2022)
 
 Le Grand Conseil du canton du Valais
 
@@ -121,7 +121,7 @@ ordonne:
 <sup>1</sup> Nul ne peut accomplir un stage de notaire sans l'autorisation du département; celle-ci est délivrée au candidat qui:
 
 - a) a l'exercice complet des droits civils;
-- b) a accompli des études de droit sanctionnées par une licence ou un doctorat délivré par une université suisse, ou encore par un titre universitaire équivalent;
+- b) \* a accompli des études de droit sanctionnées par une licence ou un bachelor et un master ou un doctorat délivré par une université suisse, ou encore par un titre universitaire équivalent;
 - c) remplit les conditions prévues à l'article 17 lettres b et c;
 - d) présente l'attestation d'un notaire pratiquant dans le canton, confirmant sa volonté de vouloir former le candidat.
 
@@ -131,11 +131,11 @@ ordonne:
 
 ###### Art. 12 Modalités du stage
 
-<sup>1</sup> Le stage de notaire dure douze mois, en principe sans interruption.
+<sup>1</sup> Le stage de notaire dure au moins 12 mois, en principe sans interruption. \*
 
 <sup>2</sup> Une interruption continue de plus de huit semaines n'est pas comptée dans la durée du stage.
 
-<sup>3</sup> La durée maximale du stage ne peut excéder cinq ans.
+<sup>3</sup> Seuls les stages effectués intégralement dans les 5 ans qui précèdent l'examen sont pris en considération pour l'admission à ce dernier. \*
 
 <sup>4</sup> Le stage se fait en l'étude d'un ou, successivement, de plusieurs notaires du canton.
 
@@ -151,7 +151,7 @@ ordonne:
 
 <sup>2</sup> Il comprend un examen écrit et un examen oral.
 
-<sup>3</sup> L'échec au troisième examen est définitif. Entre le deuxième et le troisième examens, il doit s'écouler au moins une année.
+<sup>3</sup> Le troisième échec à l'examen est définitif. \*
 
 <sup>4</sup> Les épreuves se déroulent devant une commission cantonale d'examens nommée par le Conseil d'Etat. La commission statue en première instance et ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal. Le règlement arrête la composition et l'organisation de la commission d'examens ainsi que le pouvoir de cognition de l'instance de recours. \*
 
@@ -1133,6 +1133,16 @@ Le recours à un interprète est nécessaire si le notaire ou un témoin maîtri
 
 <sup>2</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi et fixe la date de son entrée en vigueur. L'entrée en vigueur de la limite d'âge est différée de trois ans.
 
+# T1 Dispositions transitoires de la modification du 9 septembre 2021 \*
+
+###### Art. T1-1 \* Admissions au stage antérieures à la modification du 9 septembre 2021
+
+<sup>1</sup> Les admissions au stage décidées avant l’entrée en vigueur de cette modification demeurent soumises à l’ancien droit.
+
+###### Art. T1-2 \* Délai pour réussir l’examen
+
+<sup>1</sup> Les personnes admises au stage avant l'entrée en vigueur de la modification de la loi peuvent bénéficier de l'ancien régime pendant une période transitoire de 5 ans pour réussir l'examen.
+
 RCV BO/Abl. 2/2005, 46/2005
 
 # Tableau des modifications par date de décision
@@ -1150,6 +1160,13 @@ RCV BO/Abl. 2/2005, 46/2005
 | 11.02.2009 | 01.01.2011 | Art. 58 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | 11.02.2009 | 01.01.2011 | Art. 85 al. 4 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | 15.11.2013 | 01.03.2014 | Art. 13 al. 4 | modifié | BO/Abl. 48/2013, 9/2014 |
+| 09.09.2021 | 07.01.2022 | Art. 11 al. 1, b) | modifié | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 12 al. 1 | modifié | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 12 al. 3 | modifié | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. 13 al. 3 | modifié | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Titre T1 | introduit | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T1-1 | introduit | RO/AGS 2022-005, 2022-006 |
+| 09.09.2021 | 07.01.2022 | Art. T1-2 | introduit | RO/AGS 2022-005, 2022-006 |
 
 # Tableau des modifications par disposition
 
@@ -1157,6 +1174,10 @@ RCV BO/Abl. 2/2005, 46/2005
 |---|---|---|---|---|
 | Acte législatif | 15.12.2004 | 01.01.2006 | première version | BO/Abl. 2/2005, 46/2005 |
 | Art. 6 al. 2 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
+| Art. 11 al. 1, b) | 09.09.2021 | 07.01.2022 | modifié | RO/AGS 2022-005, 2022-006 |
+| Art. 12 al. 1 | 09.09.2021 | 07.01.2022 | modifié | RO/AGS 2022-005, 2022-006 |
+| Art. 12 al. 3 | 09.09.2021 | 07.01.2022 | modifié | RO/AGS 2022-005, 2022-006 |
+| Art. 13 al. 3 | 09.09.2021 | 07.01.2022 | modifié | RO/AGS 2022-005, 2022-006 |
 | Art. 13 al. 4 | 15.11.2013 | 01.03.2014 | modifié | BO/Abl. 48/2013, 9/2014 |
 | Art. 40 al. 3, b) | 09.11.2006 | 01.07.2007 | modifié | BO/Abl. 48/2006, 22/2007 |
 | Art. 56 al. 1 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
@@ -1166,3 +1187,6 @@ RCV BO/Abl. 2/2005, 46/2005
 | Art. 57 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 58 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 85 al. 4 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
+| Titre T1 | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
+| Art. T1-1 | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
+| Art. T1-2 | 09.09.2021 | 07.01.2022 | introduit | RO/AGS 2022-005, 2022-006 |
