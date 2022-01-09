@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-12-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20211220/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20211220-fr-xml-1.xml"
+version: "2022-01-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220110/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220110-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 20 décembre 2021)
+du 23 juin 2021 (Etat le 10 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -43,25 +43,25 @@ Dans la présente ordonnance, on entend par:
 - a. *certificat de vaccination*: un certificat de vaccination COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^4] ou un certificat de vaccination étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats;
 - b. *certificat de guérison:* un certificat de guérison COVID-19 au sens de l’art. 1, let. a, ch. 2, de l’ordonnance COVID-19 certificats ou un certificat de guérison étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats;
 - c. *certificat de test:* un certificat de test COVID-19 au sens de l’art. 1, let. a, ch. 3, de l’ordonnance COVID-19 certificats ou un certificat de test étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats;
-- d.[^5] *…*
+- d. *certificat de dérogation:* un certificat de dérogation COVID-19 au sens de l’art. 1, let. a, ch. 4, de l’ordonnance COVID-19 certificats.
 
-###### Art. 3a[^6] Restrictions d’accès
+###### Art. 3a[^5] Restrictions d’accès
 
 <sup>1</sup> L’obligation de présenter un certificat pour accéder aux installations, aux établissements ou aux manifestations ne s’applique qu’aux personnes de 16 ans ou plus.
 
-<sup>2</sup> Si l’accès est limité aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test, le certificat de test n’est pas nécessaire lorsque le certificat de vaccination ou de guérison ne date pas de plus de 120 jours. Cette exemption ne s’applique pas aux personnes disposant d’un certificat de guérison établi pour un test positif aux anticorps au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^7].
+<sup>2</sup> Si l’accès est limité aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test, le certificat de test n’est pas nécessaire lorsque le certificat de vaccination ou de guérison ne date pas de plus de 120 jours. Cette exemption ne s’applique pas aux personnes disposant d’un certificat de guérison établi pour un test positif aux anticorps au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^6].
 
-<sup>3</sup> …[^8]
+<sup>3</sup> Les personnes disposant d’un certificat de dérogation ont les mêmes droits d’accès aux installations, aux établissements et aux manifestations que les personnes qui disposent à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test. L’exemption de l’obligation du port du masque prévue à l’art. 6, al. 2, let. i, ne s’applique pas à ces personnes.
 
 <sup>4</sup> En ce qui concerne l’accès aux installations, aux établissements et aux manifestations, les personnes qui disposent d’une attestation certifiant qu’elles ne peuvent pas se faire vacciner pour une des raisons médicales indiquées à l’annexe 4 sont assimilées à des personnes disposant d’un certificat de vaccination ou de guérison, pour autant qu’elles disposent d’un certificat de test. L’exemption de l’obligation du port du masque prévue à l’art. 6, al. 2, let. i, ne s’applique pas à ces personnes.
 
-<sup>5</sup> L’attestation doit être établie par un médecin installé en Suisse habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^9] et au bénéfice d’un titre postgrade fédéral dans le domaine correspondant à la raison médicale invoquée.
+<sup>5</sup> L’attestation doit être établie par un médecin installé en Suisse habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^7] et au bénéfice d’un titre postgrade fédéral dans le domaine correspondant à la raison médicale invoquée.
 
 # Section 2 Mesures visant des personnes
 
 ###### Art. 4 Principe
 
-Chaque personne respecte les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et de conduite pendant l’épidémie de <br>COVID-19[^10].
+Chaque personne respecte les recommandations de l’Office fédéral de la santé publique (OFSP) en matière d’hygiène et de conduite pendant l’épidémie de <br>COVID-19[^8].
 
 ###### Art. 5 Voyageurs dans les transports publics
 
@@ -70,14 +70,14 @@ Chaque personne respecte les recommandations de l’Office fédéral de la sant�
 Les voyageurs dans les véhicules de transports publics comme les trains, les trams, les bus, les bateaux, les aéronefs et les remontées mécaniques doivent porter un masque facial dans les espaces fermés des véhicules. Sont exemptés:
 
 - a. les enfants de moins de 12 ans;
-- b. les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales; pour justifier de raisons médicales, la personne exemptée de l’obligation de porter un masque doit présenter une attestation délivrée par un spécialiste habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^11] ou de la loi du 18 mars 2011 sur les professions de la psychologie[^12].
+- b. les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales; pour justifier de raisons médicales, la personne exemptée de l’obligation de porter un masque doit présenter une attestation délivrée par un spécialiste habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^9] ou de la loi du 18 mars 2011 sur les professions de la psychologie[^10].
 
 <sup>2</sup>
 
 Sont réputés véhicules de transports publics:
 
-- a. les véhicules des entreprises titulaires d’une concession au sens de l’art. 6 ou d’une autorisation au sens de l’art. 7 ou 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^13];
-- b. les aéronefs d’entreprises titulaires d’une autorisation d’exploitation conformément à l’art. 27 ou 29 de la loi fédérale du 21 décembre 1948 sur l’aviation[^14], utilisés pour le trafic de lignes ou charter.
+- a. les véhicules des entreprises titulaires d’une concession au sens de l’art. 6 ou d’une autorisation au sens de l’art. 7 ou 8 de la loi du 20 mars 2009 sur le transport de voyageurs[^11];
+- b. les aéronefs d’entreprises titulaires d’une autorisation d’exploitation conformément à l’art. 27 ou 29 de la loi fédérale du 21 décembre 1948 sur l’aviation[^12], utilisés pour le trafic de lignes ou charter.
 
 ###### Art. 6 Personnes dans les espaces accessibles au public des installations et des établissements
 
@@ -92,12 +92,12 @@ Les personnes suivantes sont exemptées de l’obligation prévue à l’al. 1:
 - c. les personnes dans les structures d’accueil extrafamilial ou les établissements de formation, dans la mesure où le port d’un masque facial complique considérablement la prise en charge ou l’enseignement;
 - d. les personnes faisant l’objet d’une prestation médicale ou cosmétique au visage;
 - e. les personnes qui se produisent devant un public, notamment les orateurs;
-- f.[^15] les personnes qui, sur la base d’une prescription de la présente ordonnance, sont exemptées de l’obligation de porter un masque facial dans les domaines du sport et de la culture;
-- g.[^16] les personnes dans les établissements de restauration, les bars et les boîtes de nuit lorsqu’elles sont attablées;
-- h.[^17] les personnes dans la zone réservée au public des manifestations lorsqu’elles consomment assises à leur place;
-- i.[^18] les personnes dans les installations et les établissements accessibles au public ou les manifestations auxquels l’accès est limité aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
+- f.[^13] les personnes qui, sur la base d’une prescription de la présente ordonnance, sont exemptées de l’obligation de porter un masque facial dans les domaines du sport et de la culture;
+- g.[^14] les personnes dans les établissements de restauration, les bars et les boîtes de nuit lorsqu’elles sont attablées;
+- h.[^15] les personnes dans la zone réservée au public des manifestations lorsqu’elles consomment assises à leur place;
+- i.[^16] les personnes dans les installations et les établissements accessibles au public ou les manifestations auxquels l’accès est limité aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
 
-<sup>3</sup> et <sup>4</sup> ...[^19]
+<sup>3</sup> et <sup>4</sup> ...[^17]
 
 <sup>5</sup>
 
@@ -135,7 +135,7 @@ Sont exemptées de la quarantaine-contact pour se rendre au travail et exercer l
 
 - a. le plan permet au personnel de se faire tester facilement et prévoit de l’informer régulièrement des avantages que le test procure;
 - b. le personnel peut se faire tester au minimum une fois par semaine;
-- c. les conditions pour la prise en charge des tests par la Confédération au sens de l’annexe 6, ch. 3.1 et 3.2, de l’ordonnance 3 COVID-19 du 19 juin 2020[^20] sont remplies.
+- c. les conditions pour la prise en charge des tests par la Confédération au sens de l’annexe 6, ch. 3.1 et 3.2, de l’ordonnance 3 COVID-19 du 19 juin 2020[^18] sont remplies.
 
 <sup>5</sup> Les personnes visées à l’al. 4 doivent respecter la quarantaine-contact en dehors de leur activité professionnelle et du trajet pour se rendre au travail.
 
@@ -159,8 +159,8 @@ Les personnes en quarantaine-contact peuvent mettre fin à leur quarantaine de m
 - a.
   elles présentent à l’autorité cantonale compétente le résultat négatif d’une des analyses suivantes, l’analyse pouvant avoir lieu au plus tôt le 7<sup>e</sup> jour de la quarantaine:
   - 1. analyse de biologie moléculaire pour le SARS-CoV-2,
-  - 2.[^21] test rapide SARS-CoV-2 avec application par un professionnel,
-  - 3.[^22] analyse immunologique en laboratoire des antigènes du SARS-CoV-2;
+  - 2.[^19] test rapide SARS-CoV-2 avec application par un professionnel,
+  - 3.[^20] analyse immunologique en laboratoire des antigènes du SARS-CoV-2;
 - b. l’autorité cantonale compétente donne son accord à la fin anticipée de la quarantaine.
 
 <sup>3</sup> Les personnes dès l’âge de 12 ans qui mettent fin à leur quarantaine de manière anticipée en vertu de l’al. 2 doivent, jusqu’à la date à laquelle la quarantaine était fixée, porter un masque facial à l’extérieur de leur logement ou de leur lieu d’hébergement et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.
@@ -199,15 +199,15 @@ Le plan de protection doit prévoir:
 - b. des mesures concernant le respect de l’obligation de porter un masque facial conformément à l’art. 6;
 - c. la collecte des coordonnées des personnes présentes au sens de l’art. 11, là où la présente ordonnance le prescrit;
 - d. des mesures concernant les personnes qui ne sont pas tenues de porter un masque facial en vertu de l’art. 6, al. 2;
-- e.[^23] des mesures concernant le respect de la distance, sauf si l’accès est limité aux seules personnes disposant d’un certificat de vaccination, de guérison ou de test ou si des restrictions d’accès plus strictes sont imposées.[^24]
+- e.[^21] des mesures concernant le respect de la distance, sauf si l’accès est limité aux seules personnes disposant d’un certificat de vaccination, de guérison ou de test ou si des restrictions d’accès plus strictes sont imposées.[^22]
 
 <sup>3</sup>
 
-Lorsque l’accès est limité aux seules personnes disposant d’un certificat de vaccination, de guérison ou de test ou que des restrictions d’accès plus strictes sont imposées, le plan de protection doit prévoir en outre:[^25]
+Lorsque l’accès est limité aux seules personnes disposant d’un certificat de vaccination, de guérison ou de test ou que des restrictions d’accès plus strictes sont imposées, le plan de protection doit prévoir en outre:[^23]
 
 - a. des mesures visant à mettre en œuvre la limitation de l’accès;
-- b.[^26] …
-- c.[^27] des mesures concernant les personnes disposant d’une attestation visée à l’art. 3*a*, al. 4, certifiant qu’elles ne peuvent pas se faire vacciner pour une raison médicale.[^28]
+- b.[^24] des mesures concernant les personnes disposant d’un certificat de dérogation COVID-19 au sens de l’art. 21*a* de l’ordonnance COVID-19 du 4 juin 2021 certificats[^25];
+- c.[^26] des mesures concernant les personnes disposant d’une attestation visée à l’art. 3*a*, al. 4, certifiant qu’elles ne peuvent pas se faire vacciner pour une raison médicale.[^27]
 
 <sup>4</sup> Les prescriptions visées aux al. 2 et 3 sont détaillées à l’annexe 1.
 
@@ -229,23 +229,23 @@ Les établissements de restauration, les bars et les boîtes de nuit dans lesque
 
 - a. les exploitants doivent limiter l’accès à l’intérieur aux personnes disposant d’un certificat de vaccination ou de guérison; ils doivent veiller à garantir une aération efficace des locaux; les clients ont l’obligation de s’asseoir, sauf si l’accès est limité aux seules personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test;
 - b. les exploitants peuvent limiter l’accès à l’extérieur aux personnes disposant d’un certificat de vaccination, de guérison ou de test ou imposer des restrictions d’accès plus strictes; si un exploitant ne prévoit pas de limiter l’accès à l’extérieur, la distance requise entre les groupes doit être respectée ou des séparations efficaces doivent être installées;
-- c. si l’espace extérieur d’un établissement de restauration, d’un bar ou d’une boîte de nuit se trouve sur le site d’une manifestation à laquelle l’accès est limité, cette restriction d’accès s’applique aussi à l’espace extérieur de l’établissement de restauration, du bar ou de la boîte de nuit.[^29]
+- c. si l’espace extérieur d’un établissement de restauration, d’un bar ou d’une boîte de nuit se trouve sur le site d’une manifestation à laquelle l’accès est limité, cette restriction d’accès s’applique aussi à l’espace extérieur de l’établissement de restauration, du bar ou de la boîte de nuit.[^28]
 
-<sup>2</sup> ...[^30]
+<sup>2</sup> ...[^29]
 
-<sup>3</sup> Les restaurants d’entreprise, les établissements de restauration dans les zones de transit des aéroports et dans les institutions sociales, notamment les centres d’accueil, peuvent déroger à l’obligation de restreindre l’accès, pour autant qu’ils prévoient des mesures de protection adéquates, notamment le respect de la distance requise entre les clients ou les groupes de clients et l’obligation de consommer assis.[^31]
+<sup>3</sup> Les restaurants d’entreprise, les établissements de restauration dans les zones de transit des aéroports et dans les institutions sociales, notamment les centres d’accueil, peuvent déroger à l’obligation de restreindre l’accès, pour autant qu’ils prévoient des mesures de protection adéquates, notamment le respect de la distance requise entre les clients ou les groupes de clients et l’obligation de consommer assis.[^30]
 
-<sup>4</sup> …[^32]
+<sup>4</sup> …[^31]
 
-###### Art. 13[^33] Dispositions particulières pour les discothèques et les salles de danse et pour les installations et les établissements des domaines de la culture, du divertissement, des loisirs et du sport
+###### Art. 13[^32] Dispositions particulières pour les discothèques et les salles de danse et pour les installations et les établissements des domaines de la culture, du divertissement, des loisirs et du sport
 
 <sup>1</sup> Les discothèques et les salles de danse doivent limiter l’accès aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test. Elles doivent en outre collecter les coordonnées des clients.
 
 <sup>2</sup> Les installations et les établissements accessibles au public des domaines de la culture, du divertissement, des loisirs et du sport dans lesquels les espaces extérieurs ne sont pas les seuls à être ouverts aux visiteurs doivent limiter l’accès aux personnes disposant d’un certificat de vaccination ou de guérison. Ils peuvent aussi limiter l’accès aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.
 
-###### Art. 14[^34] Manifestations à l’extérieur
+###### Art. 14[^33] Manifestations à l’extérieur
 
-<sup>1</sup> L’accès aux manifestations en plein air doit être limité aux personnes disposant d’un certificat de vaccination, de guérison ou de test. Les organisateurs peuvent aussi limiter l’accès aux personnes disposant d’un certificat de vaccination ou de guérison ou imposer des restrictions d’accès plus strictes.[^35]
+<sup>1</sup> L’accès aux manifestations en plein air doit être limité aux personnes disposant d’un certificat de vaccination, de guérison ou de test. Les organisateurs peuvent aussi limiter l’accès aux personnes disposant d’un certificat de vaccination ou de guérison ou imposer des restrictions d’accès plus strictes.[^34]
 
 <sup>2</sup>
 
@@ -256,11 +256,11 @@ Il est possible de déroger à une obligation de limiter l’accès si les condi
 
 <sup>3</sup> Pour les manifestations organisées dans le cercle familial ou amical (manifestations privées) de 50 personnes au plus qui ont lieu à l’extérieur mais non dans des installations ou des établissements accessibles au public, il est possible de déroger à une obligation de limiter l’accès et à l’obligation d’élaborer et de mettre en œuvre un plan de protection; seul l’art. 4 s’applique.
 
-###### Art. 14a[^36]
+###### Art. 14a[^35]
 
-###### Art. 15[^37] Manifestations à l’intérieur
+###### Art. 15[^36] Manifestations à l’intérieur
 
-<sup>1</sup> L’accès aux manifestations à l’intérieur doit être limité aux personnes disposant d’un certificat de vaccination ou de guérison. Les organisateurs peuvent aussi limiter l’accès aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.[^38]
+<sup>1</sup> L’accès aux manifestations à l’intérieur doit être limité aux personnes disposant d’un certificat de vaccination ou de guérison. Les organisateurs peuvent aussi limiter l’accès aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test.[^37]
 
 <sup>2</sup>
 
@@ -272,9 +272,9 @@ Pour les manifestations religieuses, les funérailles, les manifestations organi
 - d. l’organisateur élabore et met en œuvre un plan de protection au sens de l’art. 10;
 - e. l’organisateur collecte les coordonnées des personnes présentes.
 
-<sup>3</sup> Pour les manifestations privées limitées à 30 personnes qui se déroulent à l’intérieur d’installations ou d’établissements non accessibles au public, il est possible de renoncer à l’élaboration et à la mise en œuvre d’un plan de protection. Si les personnes présentes ne sont pas plus de 10, il est possible de renoncer à l’obligation de limiter l’accès; seul s’applique alors l’art. 4.[^39]
+<sup>3</sup> Pour les manifestations privées limitées à 30 personnes qui se déroulent à l’intérieur d’installations ou d’établissements non accessibles au public, il est possible de renoncer à l’élaboration et à la mise en œuvre d’un plan de protection. Si les personnes présentes ne sont pas plus de 10, il est possible de renoncer à l’obligation de limiter l’accès; seul s’applique alors l’art. 4.[^38]
 
-###### Art. 16 Dispositions particulières pour les grandes manifestations[^40]
+###### Art. 16 Dispositions particulières pour les grandes manifestations[^39]
 
 <sup>1</sup> Quiconque entend organiser une manifestation réunissant plus de 1000 personnes, qu’il s’agisse de visiteurs ou de participants (grandes manifestations), doit obtenir l’autorisation de l’autorité cantonale compétente.
 
@@ -287,13 +287,13 @@ L’autorisation est délivrée si:
   on peut considérer qu’à la date de la manifestation, le canton disposera des capacités nécessaires dans les domaines suivants:
   - 1. pour identifier et informer les personnes présumées infectées, conformément à l’art. 33 LEp,
   - 2. pour pouvoir soigner sans réserve aussi bien des patients atteints du COVID-19 que d’autres patients; ce qui implique notamment que des interventions médicales non urgentes puissent aussi être effectuées;
-- c.[^41] l’organisateur présente un plan de protection au sens de l’art. 10.
+- c.[^40] l’organisateur présente un plan de protection au sens de l’art. 10.
 
 <sup>3</sup> Si une grande manifestation se déroule dans deux cantons ou plus, l’autorisation de chaque canton concerné est requise. Les cantons se concertent pour coordonner la procédure.
 
 <sup>4</sup> Une autorisation unique peut être demandée pour l’organisation répétée de plusieurs manifestations de même nature dans une même installation.
 
-<sup>4bis</sup> Pour les manifestations sportives en plein air qui se déroulent sur de longs parcours ou sur des parcours en terrain ouvert, l’autorité cantonale compétente peut prévoir des dérogations à l’obligation de limiter l’accès, lorsqu’en raison des particularités du lieu de la manifestation, il n’est pas possible d’en contrôler ni d’en bloquer l’accès.[^42]
+<sup>4bis</sup> Pour les manifestations sportives en plein air qui se déroulent sur de longs parcours ou sur des parcours en terrain ouvert, l’autorité cantonale compétente peut prévoir des dérogations à l’obligation de limiter l’accès, lorsqu’en raison des particularités du lieu de la manifestation, il n’est pas possible d’en contrôler ni d’en bloquer l’accès.[^41]
 
 <sup>5</sup>
 
@@ -302,13 +302,13 @@ Le canton révoque une autorisation ou émet des restrictions supplémentaires:
 - a. si la situation épidémiologique se détériore au point que la manifestation ne peut plus avoir lieu, notamment parce qu’il n’est plus possible de garantir les capacités exigées à l’al. 2, let. b, ou
 - b. si l’organisateur n’a pas respecté les mesures prévues dans le plan de protection lors d’une manifestation précédente et qu’il ne peut pas garantir que les mesures seront respectées à l’avenir.
 
-###### Art. 17[^43]
+###### Art. 17[^42]
 
-###### Art. 18[^44] Dispositions particulières pour les foires spécialisées et les foires tout public
+###### Art. 18[^43] Dispositions particulières pour les foires spécialisées et les foires tout public
 
 Pour les foires spécialisées et les foires tout public, les dispositions suivantes s’appliquent:
 
-- a.[^45] si la foire ne se déroule pas uniquement en plein air, l’accès doit être limité aux personnes disposant d’un certificat de vaccination ou de guérison; les organisateurs peuvent aussi limiter l’accès aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test;
+- a.[^44] si la foire ne se déroule pas uniquement en plein air, l’accès doit être limité aux personnes disposant d’un certificat de vaccination ou de guérison; les organisateurs peuvent aussi limiter l’accès aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test;
 - b. l’organisateur doit élaborer et mettre en œuvre un plan de protection au sens de l’art. 10;
 - c. les foires qui réunissent plus de 1000 personnes par jour, qu’il s’agisse de visiteurs ou de participants, doivent obtenir une autorisation de l’autorité cantonale compétente; les conditions d’octroi et de révocation des autorisations visées à l’art. 16, al. 2, 4 et 5, s’appliquent.
 
@@ -320,27 +320,27 @@ Le nombre de personnes n’est pas limité pour les manifestations suivantes:
 
 - a. les assemblées législatives aux niveaux fédéral, cantonal et communal;
 - b. les assemblées de corporation de droit public ne pouvant être reportées;
-- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^46];
-- d.[^47] les procédures des autorités judiciaires et des organes de médiation.
+- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^45];
+- d.[^46] les procédures des autorités judiciaires et des organes de médiation.
 
 <sup>2</sup> Les art. 10 et 11 ne s’appliquent ni aux manifestations politiques ou de la société civile ni aux récoltes de signatures.
 
 <sup>3</sup> Les art. 14 à 17 ne s’appliquent pas aux manifestations visées aux al. 1 et 2.
 
-###### Art. 19a[^48] Dispositions spéciales pour le domaine des hautes écoles, la formation professionnelle supérieure et la formation continue
+###### Art. 19a[^47] Dispositions spéciales pour le domaine des hautes écoles, la formation professionnelle supérieure et la formation continue
 
 L’accès doit être limité aux personnes disposant d’un certificat de vaccination, de guérison ou de test pour les offres et activités de formation et de formation continue suivantes:
 
 - a. activités d’enseignement et de recherche du bachelor, du master et du doctorat et examens dans les institutions du domaine des hautes écoles;
 - b. activités d’enseignement des filières de formation reconnues par la Confédération, études postdiplômes des écoles supérieures et examens des écoles supérieures;
 - c. examens professionnels fédéraux et examens professionnels fédéraux supérieurs;
-- d. examens organisés dans le cadre d’offres de formation continue au sens de l’art. 3, let. a, de la loi fédérale du 20 juin 2014 sur la formation continue (LFCo)[^49];
+- d. examens organisés dans le cadre d’offres de formation continue au sens de l’art. 3, let. a, de la loi fédérale du 20 juin 2014 sur la formation continue (LFCo)[^48];
 - e. formations continues ordonnées par les autorités;
 - f. cours préparatoires aux examens fédéraux;
 - g. offres dans le domaine de l’acquisition des compétences de base au sens de l’art. 13 LFCo;
-- h. offres visant à remplir les critères d’intégration au sens de l’art. 58*a* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^50].
+- h. offres visant à remplir les critères d’intégration au sens de l’art. 58*a* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^49].
 
-###### Art. 20[^51] Dispositions particulières pour les activités culturelles ou sportives
+###### Art. 20[^50] Dispositions particulières pour les activités culturelles ou sportives
 
 <sup>1</sup>
 
@@ -377,13 +377,13 @@ Les personnes suivantes disposant d’un certificat de vaccination, de guérison
 
 <sup>6</sup> Pour les activités sportives et culturelles, il ne faut élaborer ou mettre en œuvre un plan de protection que si les activités se déroulent en groupes de plus de 5 personnes; l’art. 25 s’applique aux personnes qui exercent ces activités dans le cadre d’un rapport de travail.
 
-###### Art. 21[^52] Dispositions particulières pour l’animation socioculturelle de l’enfance et de la jeunesse
+###### Art. 21[^51] Dispositions particulières pour l’animation socioculturelle de l’enfance et de la jeunesse
 
 Pour les activités des organisations et des institutions de l’animation socioculturelle enfance et jeunesse destinées à des enfants et à des adolescents de moins de 16 ans, seule s’applique l’obligation d’élaborer et de mettre en œuvre un plan de protection au sens de l’art. 10. Le plan de protection mentionne les activités autorisées.
 
 ###### Art. 22 Allègements accordés par les cantons
 
-L’autorité cantonale compétente peut autoriser des allègements par rapport aux règles visées à l’art. 10, al. 2 à 4, si:[^53]
+L’autorité cantonale compétente peut autoriser des allègements par rapport aux règles visées à l’art. 10, al. 2 à 4, si:[^52]
 
 - a. des intérêts publics prépondérants l’exigent;
 - b. la situation épidémiologique dans le canton ou la région concernée le permet, et que
@@ -415,7 +415,7 @@ Les exploitants et les organisateurs doivent:
 
 # Section 5 Mesures de protection des employés
 
-###### Art. 25[^54] Mesures de prévention
+###### Art. 25[^53] Mesures de prévention
 
 <sup>1</sup> L’employeur garantit que les employés puissent respecter les recommandations de l’OFSP en matière d’hygiène et de distance. À cette fin, les mesures correspondantes doivent être prévues et mises en œuvre.
 
@@ -439,11 +439,11 @@ Il est habilité à vérifier que son personnel dispose d’un certificat de vac
 
 <sup>5</sup> Lorsque la nature de l’activité le rend possible et réalisable sans efforts disproportionnés, l’employeur est tenu de garantir que les employés remplissent leurs obligations professionnelles depuis leur domicile. Il prend les mesures organisationnelles et techniques appropriées.
 
-<sup>6</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^55] s’applique en sus à la protection des employés vulnérables.
+<sup>6</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^54] s’applique en sus à la protection des employés vulnérables.
 
 ###### Art. 26 Exécution, contrôles et obligations de collaborer
 
-<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^56], l’exécution de l’art. 25 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^57].
+<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^55], l’exécution de l’art. 25 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^56].
 
 <sup>2</sup> Les autorités d’exécution compétentes peuvent en tout temps effectuer des contrôles sans préavis dans les établissements et dans des lieux.
 
@@ -470,20 +470,20 @@ Les cantons ont l’obligation de communiquer régulièrement au Service sanitai
 
 Est puni de l’amende quiconque:
 
-- a.[^58] en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence les obligations qui lui incombent en vertu des art. 10, al. 1 à 3, 12, 13, 14, al. 1 et 2, 15, 18, let. a et b, 19*a* et 20, al. 2, 3 et 5;
+- a.[^57] en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence les obligations qui lui incombent en vertu des art. 10, al. 1 à 3, 12, 13, 14, al. 1 et 2, 15, 18, let. a et b, 19*a* et 20, al. 2, 3 et 5;
 - b. en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence l’art. 11, al. 3, en traitant les coordonnées collectées en vertu de l’art. 11 à d’autres fins ou en les conservant pendant plus de 14 jours suivant la manifestation ou la visite de l’installation ou de l’établissement;
-- c.[^59] organise intentionnellement une manifestation rassemblant plus de personnes que le nombre autorisé avec les restrictions d’accès prévues en vertu des art. 14, al. 2 et 3, et 15, al. 2 et 3;
-- d.[^60] organise intentionnellement une grande manifestation au sens de l’art. 16, al. 1, ou une foire spécialisée ou tout public au sens de l’art. 18, let. c, sans disposer de l’autorisation requise ou en dérogeant au plan de protection approuvé;
-- e.[^61] enfreint intentionnellement ou par négligence l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, en ne portant pas de masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public d’installations ou d’établissements, ou lors de manifestations, à moins qu’une exemption ne soit applicable en vertu de l’art. 5, al. 1, ou 6, al. 2;
-- f.[^62] ...
-- g.[^63] en tant que client d’un établissement de restauration enfreint intentionnellement l’obligation de rester assis applicable en vertu de l’art. 12, al. 1, let. a;
-- h.[^64] pénètre intentionnellement dans une installation, un établissement ou une manifestation qui exige la présentation d’un certificat, sans le certificat requis.
+- c.[^58] organise intentionnellement une manifestation rassemblant plus de personnes que le nombre autorisé avec les restrictions d’accès prévues en vertu des art. 14, al. 2 et 3, et 15, al. 2 et 3;
+- d.[^59] organise intentionnellement une grande manifestation au sens de l’art. 16, al. 1, ou une foire spécialisée ou tout public au sens de l’art. 18, let. c, sans disposer de l’autorisation requise ou en dérogeant au plan de protection approuvé;
+- e.[^60] enfreint intentionnellement ou par négligence l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, en ne portant pas de masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public d’installations ou d’établissements, ou lors de manifestations, à moins qu’une exemption ne soit applicable en vertu de l’art. 5, al. 1, ou 6, al. 2;
+- f.[^61] ...
+- g.[^62] en tant que client d’un établissement de restauration enfreint intentionnellement l’obligation de rester assis applicable en vertu de l’art. 12, al. 1, let. a;
+- h.[^63] pénètre intentionnellement dans une installation, un établissement ou une manifestation qui exige la présentation d’un certificat, sans le certificat requis.
 
 # Section 8 Actualisation des annexes
 
 ###### Art. 29
 
-<sup>1</sup> Le Département fédéral de l’intérieur actualise les annexes 1, 2 et 4 en fonction de l’état actuel des connaissances scientifiques.[^65]
+<sup>1</sup> Le Département fédéral de l’intérieur actualise les annexes 1, 2 et 4 en fonction de l’état actuel des connaissances scientifiques.[^64]
 
 <sup>2</sup> Il actualise l’annexe 1 après avoir consulté le Département fédéral de l’économie, de la formation et de la recherche, et l’annexe 2 après avoir consulté la Commission fédérale pour les vaccinations.
 
@@ -491,7 +491,7 @@ Est puni de l’amende quiconque:
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance COVID-19 du 19 juin 2020 situation particulière[^66] est abrogée.
+L’ordonnance COVID-19 du 19 juin 2020 situation particulière[^65] est abrogée.
 
 ###### Art. 31 Modification d’autres actes
 
@@ -499,13 +499,13 @@ La modification d’autres actes est réglée dans l’annexe 3.
 
 ###### Art. 32 Disposition transitoire
 
-Les autorisations octroyées pour des projets pilotes en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^67] ont effet jusqu’au 30 juin 2021.
+Les autorisations octroyées pour des projets pilotes en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^66] ont effet jusqu’au 30 juin 2021.
 
-###### Art. 32a[^68] Disposition transitoire relative à la modification du 17 décembre 2021
+###### Art. 32a[^67] Disposition transitoire relative à la modification du 17 décembre 2021
 
 <sup>1</sup> Jusqu’au 24 janvier 2022, les personnes disposant d’une attestation certifiant que, pour des raisons médicales, elles ne peuvent ni se faire vacciner ni se faire tester bénéficient du même accès aux installations, établissements et manifestations que les personnes qui disposent d’un certificat de vaccination, de guérison ou de test. L’exemption de l’obligation du port du masque prévue à l’art. 6, al. 2, let. i, ne s’applique pas à ces personnes.
 
-<sup>2</sup> L’attestation doit être établie par un médecin établi en Suisse habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^69].
+<sup>2</sup> L’attestation doit être établie par un médecin établi en Suisse habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^68].
 
 ###### Art. 33 Entrée en vigueur et durée de validité
 
@@ -566,7 +566,7 @@ Annexe 1
 
 Le plan de protection comprend des mesures concernant les points suivants:
 
-- a. l’organisation ordonnée et complète du contrôle d’accès, formation du personnel comprise, et la vérification électronique des certificats au moyen de l’application de vérification visée à l’art. 29 de l’ordonnance COVID-19 du 4 juin 2021 certificats[^70] ou d’une autre application apte à valider les certificats ne contenant que les données strictement nécessaires visés à l’art. 28 de l’ordonnance COVID-19 certificats et correspondant aux principes énoncés à l’art. 29, al. 2, let. a et b, de l’ordonnance COVID-19 certificats;
+- a. l’organisation ordonnée et complète du contrôle d’accès, formation du personnel comprise, et la vérification électronique des certificats au moyen de l’application de vérification visée à l’art. 29 de l’ordonnance COVID-19 du 4 juin 2021 certificats[^69] ou d’une autre application apte à valider les certificats ne contenant que les données strictement nécessaires visés à l’art. 28 de l’ordonnance COVID-19 certificats et correspondant aux principes énoncés à l’art. 29, al. 2, let. a et b, de l’ordonnance COVID-19 certificats;
 - a<sup>bis</sup>. la vérification de l’identité des personnes lors du contrôle d’accès visé à la let. a; la vérification se fait à l’aide d’un document d’identité adapté avec photo;
 - a<sup>ter</sup>.
   le traitement des données personnelles lors du contrôle d’accès visé à la let. a; les règles suivantes s’appliquent:
@@ -599,7 +599,7 @@ Annexe 2
 Les résidents guéris des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. b) et les personnes guéries sont exemptées de la quarantaine-contact (art. 7, al. 2, let. b) pendant la durée suivantes:
 
 - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2, d’un test rapide SARS-CoV-2 avec application par un professionnel ou d’une analyse immunologique en laboratoire des antigènes du SARS-CoV-2: du 11<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de leur infection;
-- b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^71]: pendant la durée de validité du certificat.
+- b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^70]: pendant la durée de validité du certificat.
 
 Annexe 3
 
@@ -609,7 +609,7 @@ Annexe 3
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^72]
+...[^71]
 
 Annexe 4
 
@@ -633,73 +633,72 @@ Sont réputées raisons médicales pour lesquelles une personne ne peut pas se f
 
 [^1]: RS 818.101
 [^2]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021, let. d du 10 janv. 2022, au 24 janv. 2022 (RO 2021 882).
 [^4]: RS 818.102.2
-[^5]: Entre en vigueur le 10 janv. 2022 (RO 2021 882).
-[^6]: Introduit par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat) (RO 2021 813). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^7]: RS 818.102.2
-[^8]: Entre en vigueur le 10 janv. 2022 (RO 2021 882).
+[^5]: Introduit par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat) (RO 2021 813). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021, al. 3 du 10 janv. 2022, au 24 janv. 2022 (RO 2021 882).
+[^6]: RS 818.102.2
+[^7]: RS 811.11
+[^8]: En ligne à l’adresse: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Voici comment nous protéger
 [^9]: RS 811.11
-[^10]: En ligne à l’adresse: www.bag.admin.ch > Maladies > Maladies infectieuses: flambées, épidémies, pandémies > Flambées et épidémies actuelles > Coronavirus > Voici comment nous protéger
-[^11]: RS 811.11
-[^12]: RS 935.81
-[^13]: RS 745.1
-[^14]: RS 748.0
-[^15]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^16]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^17]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^18]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat) (RO 2021 813). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^19]: Abrogés par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^20]: RS 818.101.24
-[^21]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
-[^22]: Introduit par l’annexe ch. 1 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^10]: RS 935.81
+[^11]: RS 745.1
+[^12]: RS 748.0
+[^13]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^14]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^15]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^16]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat) (RO 2021 813). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^17]: Abrogés par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^18]: RS 818.101.24
+[^19]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^20]: Introduit par l’annexe ch. 1 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^26]: Entre en vigueur le 10 janv. 2022 (RO 2021 813).
-[^27]: Introduite par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^30]: Abrogé par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^32]: Abrogé par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), avec effet du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^36]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Abrogé par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), avec effet du 6 déc. 2021 (RO 2021 813).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^24]: En vigueur depuis le 10 janv. 2022 (RO 2021 813 ch. VI al. 2).
+[^25]: RS 818.102.2
+[^26]: Introduite par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^29]: Abrogé par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^31]: Abrogé par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), avec effet du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^35]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Abrogé par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), avec effet du 6 déc. 2021 (RO 2021 813).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^42]: Introduit par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^43]: Abrogé par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), avec effet du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^46]: RS 192.12
-[^47]: Introduite par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^48]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^49]: RS 419.1
-[^50]: RS 142.20
-[^51]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^41]: Introduit par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^42]: Abrogé par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), avec effet du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^45]: RS 192.12
+[^46]: Introduite par le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^47]: Introduit par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^48]: RS 419.1
+[^49]: RS 142.20
+[^50]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
 [^53]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^55]: RS 818.101.24
-[^56]: RS 822.11
-[^57]: RS 832.20
+[^54]: RS 818.101.24
+[^55]: RS 822.11
+[^56]: RS 832.20
+[^57]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^62]: Abrogée par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
-[^63]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
-[^64]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^66]: [RO 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^67]: RO 2021 297
-[^68]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021 (RO 2021 653). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
-[^69]: RS 811.11
-[^70]: RS 808.102.2
-[^71]: RS 818.102.2
-[^72]: Les mod. peuvent être consultées au RO 2021 379.
+[^59]: Nouvelle teneur selon le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), en vigueur du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^61]: Abrogée par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 24 janv. 2022 (RO 2021 542).
+[^62]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat), en vigueur du 6 déc. 2021 au 24 janv. 2022 (RO 2021 813).
+[^63]: Introduite par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19) (RO 2021 542). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^65]: [RO 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^66]: RO 2021 297
+[^67]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021 (RO 2021 653). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021 (Port du masque obligatoire au degré secondaire II, accès limités aux seules personnes disposant d’un certificat de vaccination ou de guérison, restrictions concernant les manifestations privées, obligation de travailler à domicile, dispositions dans le domaine de l’enseignement tertiaire et de la formation continue), en vigueur du 20 déc. 2021 au 24 janv. 2022 (RO 2021 882).
+[^68]: RS 811.11
+[^69]: RS 808.102.2
+[^70]: RS 818.102.2
+[^71]: Les mod. peuvent être consultées au RO 2021 379.
