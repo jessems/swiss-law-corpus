@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-24"
-source: "https://www.lexfind.ch/tolv/211216/de"
+version: "2022-01-10"
+source: "https://www.lexfind.ch/tolv/213328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über zusätzliche Massnahmen des Kantons Aargau zur
 Bekämpfung der Covid-19-Epidemie (Covid-19-V AG)
-Vom 1. Dezember 2021 (Stand 24. Dezember 2021)
+Vom 1. Dezember 2021 (Stand 10. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1),
@@ -26,14 +26,14 @@ eidgenössischen Epidemiengesetzgebung (VV EpG) vom 28. Oktober 2015 4),
 beschliesst:
 § 1
 Gegenstand und Zweck
-1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale
-Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale Massnahmen zur Bekämpfung der Covid-19-Epidemie.
 2 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 § 2
 
 Schulen und Angebote der familien- und schulergänzenden Kinderbetreuung sowie Lager
-1 Jede Person muss in den Innenräumen von Schulen der Primar- und Sekundarstufe I
-sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht: *
+1 Jede Person muss in den Innenräumen von Schulen der Primar- und Sekundarstufe
+I sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung eine
+Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht: *
 a)
 für noch nicht schulpflichtige Kinder;
 b) * für Schülerinnen und Schüler des Kindergartens;
@@ -81,8 +81,8 @@ für Schülerinnen und Schüler, die ein ärztliches Attest vorweisen können,
 dass sie keine Gesichtsmaske tragen können;
 7.
 in Sonderschulen, wenn die Schulleitung eine Schülerin oder einen Schüler von der Maskentragpflicht befreit.
-2 Sämtliche Teilnehmende von Lagern haben unmittelbar vor der Abreise ein gültiges
-Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCR-Test oder Antigen-Schnelltest) vorzuweisen. *
+2 Es wird dringend empfohlen, bis auf Weiteres auf Lager zu verzichten. Werden
+trotzdem Lager angeboten, müssen sämtliche Teilnehmende unmittelbar vor der Abreise ein gültiges Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCRTest oder Antigen-Schnelltest) vorweisen. *
 3 An Schulen der Primar- und Sekundarstufe I und II und in Angeboten der familienoder schulergänzenden Kinderbetreuung tätige Personen mit einem ärztlich bescheinigten Maskentragdispens sind verpflichtet, am wöchentlichen repetitiven Testen in
 der Schule teilzunehmen, wenn sie keinen Nachweis erbringen, dass sie über ein gültiges Covid-19-Impfzertifikat oder ein gültiges Covid-19-Genesungszertifikat verfügen. Bietet die Schule oder das Betreuungsangebot kein repetitives Testen an, sind sie
 verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu lassen
@@ -137,12 +137,15 @@ SR 935.81 Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, Psy
 § 4
 
 Spitäler und Kliniken, stationäre Pflegeeinrichtungen, Leistungserbringer
-der Hilfe und Pflege zu Hause, Betreuungseinrichtungen: Mitarbeitende
+der Hilfe und Pflege zu Hause, Betreuungseinrichtungen: Mitarbeitende;
+Patientinnen und Patienten; Bewohnerinnen und Bewohner *
 1 Mitarbeitende von Spitälern und Kliniken, stationären Pflegeeinrichtungen, Leistungserbringern der Hilfe und Pflege zu Hause sowie Betreuungseinrichtungen mit
 direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern
-müssen ein Covid-19-Zertifikat gemäss Art. 3 Covid-19-Verordnung besondere Lage
-vorweisen oder sich ein Mal pro Woche im Rahmen des repetitiven Testens auf eine
-Covid-19-Infektion testen lassen. Die genannten Betriebe und Einrichtungen ermöglichen den Mitarbeitenden die kostenlose Teilnahme am repetitiven Testen.
+müssen sich zwei Mal pro Woche im Rahmen des repetitiven Testens auf eine Covid19-Infektion testen lassen. Befreit sind sie dann, wenn sie ihre letzte Impfdosis vor
+weniger als vier Monaten erhalten haben oder seit weniger als vier Monaten genesen
+sind. Die genannten Betriebe und Einrichtungen sind verpflichtet, den Mitarbeitenden
+die kostenlose Teilnahme am repetitiven Testen zu ermöglichen. *
+1bis Stationären Einrichtungen wird empfohlen, Patientinnen und Patienten sowie Bewohnerinnen und Bewohner ebenfalls regelmässig auf eine Covid-19-Infektion zu testen, sofern die letzte Impfung oder die Genesung länger als vier Monate zurückliegt. *
 2…*
 § 5
 Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
@@ -159,8 +162,7 @@ Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und S
 
 von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und
 Sport nur sitzend konsumiert werden. *
-3
-…*
+3…*
 § 7
 Veranstaltungen sowie Fach- und Publikumsmessen
 1 Jede Person muss eine Gesichtsmaske tragen:
@@ -169,25 +171,27 @@ b) * an Grossveranstaltungen im Sinn von Art. 16 Abs. 1 Covid-19-Verordnung beso
 c) * auf Fach- und Publikumsmessen im Aussenbereich beziehungsweise im Freien,
 wenn pro Tag mehr als 1000 Personen (seien es Besucherinnen und Besucher
 oder Teilnehmende) anwesend sind.
+
+4
+
+320.114
 2 Die Maskentragpflicht gilt nicht:
+
 a)
-für Kinder vor ihrem 12. Geburtstag;
 b)
+
+für Kinder vor ihrem 12. Geburtstag;
 für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis
 medizinischer Gründe gilt § 3 Abs. 3 lit. b;
 c)
 für Personen, die eine medizinische oder kosmetische Dienstleistung im Gesicht in Anspruch nehmen;
 d)
 für Personen, die im Rahmen von Veranstaltungen sowie Fach- und Publikumsmessen sportliche oder kulturelle Aktivitäten ausüben;
-4
-
-320.114
 e)
-f)
-g)
-
 für auftretende Personen, namentlich Rednerinnen und Redner;
+f)
 während der Konsumation von Speisen und Getränken;
+g)
 für Veranstaltungen im Familien- und Freundeskreis mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und
 Betrieben stattfinden.
 3 Speisen und Getränke dürfen an Veranstaltungen und Grossveranstaltungen sowie
@@ -203,14 +207,27 @@ muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
 
 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
+§ 8a * Kontaktquarantäne
+1 Die Dauer der Kontaktquarantäne beträgt in Abweichung von Art. 7 Abs. 1 lit. a der
+Covid-19-Verordnung besondere Lage 7 Tage.
+2 Die Kontaktquarantäne wird ohne Testnachweis beendet.
+3 Zuständige Behörde zum Erlass von weiteren Massnahmen betreffend die Kontaktquarantäne gemäss Art. 7 Abs. 6 der Covid-19-Verordnung besondere Lage ist die
+Abteilung Gesundheit des Departements Gesundheit und Soziales.
+§ 8b * Repetitives Testen
+1 Bei Kapazitätsengpässen priorisiert die Abteilung Gesundheit die Teilnahme am repetitiven Testen wie folgt: Erstens die Gesundheits- und Betreuungseinrichtungen,
+zweitens die Bildungsinstitutionen und drittens die weiteren Betriebe.
+
+5
+
+320.114
 § 9
 Zwangsweise Durchsetzung
 1 Die Vollzugsorgane können zur Durchsetzung vorliegender Massnahmen nötigenfalls die Hilfe der Polizei beiziehen sowie Mahnungen aussprechen, Einrichtungen
 oder Betriebe schliessen oder Veranstaltungen verbieten oder auflösen.
 § 10
 Strafbestimmung
-1 Widerhandlungen gegen die §§ 2–7 dieser Verordnung werden gemäss Art. 83
-Abs. 1 lit. j und Abs. 2 EpG mit Busse bestraft.
+1 Widerhandlungen gegen die §§ 2–7 dieser Verordnung werden gemäss Art. 83 Abs.
+1 lit. j und Abs. 2 EpG mit Busse bestraft.
 § 11
 Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 4. Dezember 2021, 06.00 Uhr, in Kraft.
@@ -221,13 +238,7 @@ in Kraft. *
 1quinquies § 2a tritt am 14. Dezember 2021, 06.00 Uhr, in Kraft. *
 1sexies Die Änderungen der §§ 2, 3a, 5, 6, 7 und 8 treten am 24. Dezember 2021,
 06.00 Uhr in Kraft. *
-
-5
-
-320.114
-2 Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Mass-
-
-nahmen nicht mehr notwendig sind.
+2 Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
 
 Aarau, 1. Dezember 2021
 
@@ -273,6 +284,12 @@ Beschluss
 22.12.2021
 22.12.2021
 22.12.2021
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
+04.01.2022
 
 Inkrafttreten
 04.12.2021
@@ -306,6 +323,12 @@ Inkrafttreten
 24.12.2021
 24.12.2021
 24.12.2021
+10.01.2022
+10.01.2022
+10.01.2022
+10.01.2022
+10.01.2022
+10.01.2022
 
 Element
 § 5 Abs. 3
@@ -339,6 +362,12 @@ Element
 § 7 Abs. 3bis
 § 8 Abs. 1
 § 11 Abs. 1sexies
+§ 2 Abs. 2
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1bis
+§ 8a
+§ 8b
 
 Änderung
 eingefügt
@@ -371,6 +400,12 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -405,6 +440,12 @@ AGS Fundstelle
 2021/19-01
 2021/19-01
 2021/19-01
+2022/02-02
+2022/02-02
+2022/02-02
+2022/02-02
+2022/02-02
+2022/02-02
 
 7
 
@@ -415,10 +456,14 @@ Element
 § 2 Abs. 1, lit. b)
 § 2 Abs. 1, lit. b)
 § 2 Abs. 2
+§ 2 Abs. 2
 § 2 Abs. 3
 § 2 Abs. 4
 § 2a
 § 3a
+§4
+§ 4 Abs. 1
+§ 4 Abs. 1bis
 § 4 Abs. 2
 § 5 Abs. 1
 § 5 Abs. 2
@@ -437,6 +482,8 @@ Element
 § 7 Abs. 3bis
 § 8 Abs. 1
 § 8 Abs. 1
+§ 8a
+§ 8b
 § 11 Abs. 1bis
 § 11 Abs. 1ter
 § 11 Abs. 1quater
@@ -450,10 +497,14 @@ Beschluss
 08.12.2021
 10.12.2021
 22.12.2021
+04.01.2022
 22.12.2021
 22.12.2021
 10.12.2021
 22.12.2021
+04.01.2022
+04.01.2022
+04.01.2022
 08.12.2021
 08.12.2021
 22.12.2021
@@ -472,6 +523,8 @@ Beschluss
 22.12.2021
 08.12.2021
 22.12.2021
+04.01.2022
+04.01.2022
 03.12.2021
 08.12.2021
 10.12.2021
@@ -483,10 +536,14 @@ Inkrafttreten
 11.12.2021
 14.12.2021
 24.12.2021
+10.01.2022
 24.12.2021
 24.12.2021
 14.12.2021
 24.12.2021
+10.01.2022
+10.01.2022
+10.01.2022
 11.12.2021
 11.12.2021
 24.12.2021
@@ -505,6 +562,8 @@ Inkrafttreten
 24.12.2021
 11.12.2021
 24.12.2021
+10.01.2022
+10.01.2022
 04.12.2021
 11.12.2021
 14.12.2021
@@ -516,28 +575,34 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
 geändert
 eingefügt
-geändert
-aufgehoben
-aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
 geändert
 eingefügt
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 geändert
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -549,10 +614,14 @@ AGS Fundstelle
 2021/16-01
 2021/17-01
 2021/19-01
+2022/02-02
 2021/19-01
 2021/19-01
 2021/17-01
 2021/19-01
+2022/02-02
+2022/02-02
+2022/02-02
 2021/16-01
 2021/16-01
 2021/19-01
@@ -571,6 +640,8 @@ AGS Fundstelle
 2021/19-01
 2021/16-01
 2021/19-01
+2022/02-02
+2022/02-02
 2021/15-01
 2021/16-01
 2021/17-01
