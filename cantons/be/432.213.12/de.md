@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.213.12"
 title: "Direktionsverordnung über Absenzen und Dispensationen in der Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/130762/de"
+version: "2022-01-10"
+source: "https://www.lexfind.ch/tolv/213732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23237"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über Absenzen und Dispensationen in der Volksschule (DVAD)
-vom 16.03.2007 (Stand 01.08.2008)
+vom 16.03.2007 (Stand 10.01.2022)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 27 des Volksschulgesetzes vom 19. März 1992 (VSG 1)) und
@@ -28,6 +28,9 @@ Absenzen sind Abwesenheiten vom Unterricht.
 2
 
 Dispensationen sind im Voraus zu planende und mittels Gesuch zu beantragende Freistellungen für regelmässige oder für länger dauernde Abwesenheiten vom Unterricht.
+3
+
+Pandemiebedingte Dispensationen mit kurzfristigem Privatunterricht sind Freistellungen für Abwesenheiten vom Unterricht gemäss Artikel 4a. *
 Art. 2
 Nicht vorhersehbare, entschuldigte Absenzen
 1
@@ -52,14 +55,12 @@ entschuldigt anerkannt werden:
 a
 b
 c
-d
 
 1)
 
 Arzt- und Zahnarztbesuche,
 Prüfungsaufgebote,
 berufswahlorientierte Veranstaltungen und Beratungen ab dem 7. Schuljahr,
-Abklärungen, Beratungen und Behandlungen durch die Erziehungsberatung, den kinder- und jugendpsychiatrischen Dienst oder den schulärztlichen Dienst,
 
 BSG 432.210
 Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
@@ -68,11 +69,13 @@ Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1
 2)
 
 432.213.12
+d
 e
 f
 
 2
 
+Abklärungen, Beratungen und Behandlungen durch die Erziehungsberatung, den kinder- und jugendpsychiatrischen Dienst oder den schulärztlichen Dienst,
 bis zu zwei Tage für den Wohnungswechsel der Familie,
 ärztlich verordnete Therapien.
 
@@ -104,6 +107,38 @@ bis höchstens drei Wochen pro Schuljahr für die Alpzeit.
 2
 Bei Vorliegen besonderer Gründe kann in Fällen von Absatz 1 Buchstabe f
 ausnahmsweise bis höchstens 8 Wochen pro Schuljahr vom Unterricht dispensiert werden.
+Art. 4a *
+
+Pandemiebedingte Dispensationen mit kurzfristigem Privatunterricht
+1
+Im Zusammenhang mit den Massnahmen im Unterricht zur Bekämpfung der
+Covid-19-Epidemie können Eltern ihre Kinder kurzfristig selbst unterrichten
+oder privat unterrichten lassen. Die Kinder gelten während dieser Zeit als vom
+ordentlichen Schulunterricht dispensiert.
+2
+
+Die Dispensationsmöglichkeit gilt für den Unterricht im Kindergarten und im
+ersten bis vierten Schuljahr der Primarstufe (3H bis 6H).
+
+3
+
+432.213.12
+
+3
+
+Die Eltern geben die pandemiebedingte Dispensation mit kurzfristigem Privatunterricht vorgängig dem regionalen Schulinspektorat auf dem amtlichen, vollständig ausgefüllten Formular bekannt; das Verfahren für Dispensationen gemäss Artikel 8 gilt diesfalls nicht.
+4
+
+Während der Zeit der Dispensation sind die Eltern für den Unterricht verantwortlich. Die Anforderungen an den Privatunterricht gemäss Artikel 71a Absatz
+1 Buchstaben a, c, d und e VSG gelten sinngemäss.
+5
+
+Der Leistungsstand und der Lernprozess während der Zeit der Dispensation
+werden durch die Schule nicht beurteilt.
+6
+
+Die Dispensation ist nur während der Gültigkeit dieser Norm zulässig. Danach
+besuchen die Kinder wieder ihre bisherige Klasse.
 Art. 5
 Befristung
 1
@@ -118,11 +153,6 @@ Regel kein Nachholunterricht erteilt.
 
 Bei länger dauernden Abwesenheiten wegen Krankheit oder Unfall kann
 Nachholunterricht erteilt werden.
-
-3
-
-432.213.12
-
 Art. 7
 Verfahren für Absenzen
 1
@@ -143,7 +173,11 @@ Schnupperlehren kann eine kürzere Frist gewährt werden.
 2
 
 Die Schulleitung kann Beweise oder Bestätigungen für die Begründung einfordern.
+
+432.213.12
 3
+
+4
 
 …*
 
@@ -173,16 +207,12 @@ Beurteilungsbericht
 Alle Absenzen und Dispensationen werden in den Beurteilungsbericht eingetragen, ausser
 a
 
-Dispensationen für Schnupperlehren, für Kurse in heimatlicher Sprache
-und Kultur, für Prüfungen, für Berufs-, Studien- und Laufbahnberatungen,
-für Berufsinformationsanlässe, für Begabtenförderung oder für andere Anlässe mit unterrichtsnahen Inhalten,
-
-432.213.12
 b
 c
 
-4
-
+Dispensationen für Schnupperlehren, für Kurse in heimatlicher Sprache
+und Kultur, für Prüfungen, für Berufs-, Studien- und Laufbahnberatungen,
+für Berufsinformationsanlässe, für Begabtenförderung oder für andere Anlässe mit unterrichtsnahen Inhalten,
 Absenzen wegen freier Halbtage gemäss Artikel 27 Absatz 3 VSG,
 Absenzen wegen Unterrichtsausschluss gemäss Artikel 28 Absatz 5 VSG.
 
@@ -197,16 +227,7 @@ Aufhebung eines Erlasses
 1
 Die Weisungen vom 1. Juli 1993 über Absenzen und Dispensationen an der
 Volksschule werden aufgehoben.
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. August 2007 in Kraft.
-
-Bern, 16. März 2007
-
 1)
-
-Der Erziehungsdirektor: Pulver
 
 Aufgehoben durch DirektionsV vom 14. 5. 2013 über die Beurteilung und Schullaufbahnentscheide in der Volksschule, BSG 432.213.11
 
@@ -214,58 +235,114 @@ Aufgehoben durch DirektionsV vom 14. 5. 2013 über die Beurteilung und Schullauf
 
 432.213.12
 
-Änderungstabelle - nach Beschluss
-Beschluss
-16.03.2007
-17.12.2007
-23.06.2008
+Art. 14
+Inkrafttreten und Befristung *
+1
+Diese Verordnung tritt auf den 1. August 2007 in Kraft.
+2
 
-Inkrafttreten
-01.08.2007
-01.02.2008
-01.08.2008
+Artikel 1 Absatz 3 und Artikel 4a gelten bis am 14. Februar 2022. *
 
-Element
-Erlass
-Art. 4
-Art. 8 Abs. 3
+Bern, 16. März 2007
 
-Änderung
-Erstfassung
-geändert
-aufgehoben
-
-BAG-Fundstelle
-07-56
-08-12
-08-71
+Der Erziehungsdirektor: Pulver
 
 432.213.12
 
 6
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 4
-Art. 8 Abs. 3
-
+Änderungstabelle - nach Beschluss
 Beschluss
 16.03.2007
 17.12.2007
 23.06.2008
+19.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
 
 Inkrafttreten
 01.08.2007
 01.02.2008
 01.08.2008
+10.01.2022
+10.01.2022
+10.01.2022
+10.01.2022
+
+Element
+Erlass
+Art. 4
+Art. 8 Abs. 3
+Art. 1 Abs. 3
+Art. 4a
+Art. 14
+Art. 14 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
 
 BAG-Fundstelle
 07-56
 08-12
 08-71
+22-005
+22-005
+22-005
+22-005
+
+7
+
+432.213.12
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 3
+Art. 4
+Art. 4a
+Art. 8 Abs. 3
+Art. 14
+Art. 14 Abs. 2
+
+Beschluss
+16.03.2007
+19.01.2022
+17.12.2007
+19.01.2022
+23.06.2008
+19.01.2022
+19.01.2022
+
+Inkrafttreten
+01.08.2007
+10.01.2022
+01.02.2008
+10.01.2022
+01.08.2008
+10.01.2022
+10.01.2022
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+eingefügt
+aufgehoben
+Titel geändert
+eingefügt
+
+BAG-Fundstelle
+07-56
+22-005
+08-12
+22-005
+08-71
+22-005
+22-005
