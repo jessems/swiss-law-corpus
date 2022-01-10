@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.12"
-title: "Verordnung über Zulassungsbeschränkungen 2021/22 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II"
+title: "Verordnung über Zulassungsbeschränkungen 2022/23 für die Lehrerinnen- und Lehrerbildung an der französischsprachigen Abteilung der Sekundarstufe II"
 lang: "fr"
-version: "2021-02-08"
-source: "https://www.lexfind.ch/tolv/199372/fr"
+version: "2022-01-11"
+source: "https://www.lexfind.ch/tolv/213462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6614"
 format: "pdf"
 ---
@@ -12,20 +12,19 @@ format: "pdf"
 431.1.12
 Ordonnance limitant le nombre d'admissions à la formation
 francophone à l'enseignement au secondaire II pour l'année
-académique 2021/22
-du 08.02.2021 (version entrée en vigueur le 08.02.2021)
+académique 2022/23
+du 11.01.2022 (version entrée en vigueur le 11.01.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 24 de la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-En automne 2021, un nombre élevé d'inscriptions à la formation francophone
+En automne 2022, un nombre élevé d'inscriptions à la formation francophone
 à l'enseignement au secondaire II est une nouvelle fois attendu. Les collèges
 et le Centre d'enseignement et de recherche pour la formation à l'enseignement au secondaire (CERF) ne pourront assurer une formation de qualité que
 dans les limites de leur capacité d'accueil.
-C'est la raison pour laquelle le Rectorat de l'Université de Fribourg, par décision du 25 janvier 2021 et suivant la proposition du Conseil de la formation à
-l'enseignement au secondaire, a préavisé favorablement le recours à une limitation du nombre d'admissions à la formation à l'enseignement au secondaire
-II pour l'année académique 2021/22.
-Les critères de sélection demeurent inchangés, si ce n'est la date de l'attestation de l'achèvement complet des études qui a été fixée au 22 juin 2021 en
+C'est la raison pour laquelle le Rectorat de l'Université de Fribourg, par décision du 6 décembre 2021 et suivant la proposition du Conseil de la formation
+à l'enseignement au secondaire, a préavisé favorablement le recours à une limitation du nombre d'admissions à la formation à l'enseignement au secondaire II pour l'année académique 2022/23.
+Les critères de sélection demeurent inchangés, si ce n'est la date de l'attestation de l'achèvement complet des études qui a été fixée au 24 juin 2022 en
 raison de l'organisation des stages.
 Sur la proposition de la Direction de l'instruction publique, de la culture et du
 sport,
@@ -34,7 +33,7 @@ Arrête:
 Art. 1
 Champ d'application et but
 1
-La présente ordonnance s'applique à la formation francophone à l'enseignement au secondaire II pour l'année académique 2021/22.
+La présente ordonnance s'applique à la formation francophone à l'enseignement au secondaire II pour l'année académique 2022/23.
 2
 Elle règle la limitation de l'accès aux études, fondée sur une procédure d'admission sélective.
 
@@ -63,26 +62,38 @@ Si le nombre total de demandes d'admission dépasse la capacité d'accueil,
 selon l'article 2, ou si le nombre de demandes d'admission dans une discipline
 dépasse le nombre d'admissions possibles, une sélection des candidatures doit
 être opérée. Pour la décision d'admission sont alors déterminants:
-a) l'attestation de l'achèvement complet, au 22 juin 2021, de la formation
+a) l'attestation de l'achèvement complet, au 24 juin 2022, de la formation
 disciplinaire, y compris la soutenance du mémoire et les éventuels compléments;
 b) le résultat obtenu à l'évaluation mise sur pied conjointement par les départements de l'Université de Fribourg dont dépendent les disciplines
 enseignables et par les responsables de la didactique de celles-ci.
 Art. 5
 Dates de la procédure d'admission
 1
-Pour l'année académique 2021/22, le dépôt des demandes d'admission est
-possible jusqu'au 15 février 2021; l'évaluation aura lieu entre le 22 février et
-le 13 mars 2021.
+Pour l'année académique 2022/23, le dépôt des demandes d'admission est
+possible jusqu'au 15 février 2022; l'évaluation aura lieu entre le 23 février et
+le 14 mars 2022.
 2
-D'ici au 19 mars 2021, la Commission d'évaluation communique aux personnes candidates la décision d'admission provisoire, sous condition de présentation de l'attestation mentionnée à l'article 4 al. 1 let. a.
+Les candidats et candidates s'étant inscrits à la formation avec deux disciplines enseignables informent au moment du dépôt du dossier si la formation
+mono-disciplinaire est également une option. Cette dernière reste sous réserve de la décision de la Commission d'évaluation, en fonction notamment
+du nombre de places de stage.
 3
-Les candidats et candidates retenus confirment leur inscription en versant,
-avant le 29 mars 2021, une finance de réservation de stage de 1000 francs.
-Cette finance leur est rétrocédée dès le 1 er décembre 2021, sur présentation de
-l'inscription définitive à la formation pour la rentrée académique 2021/22.
-Une absence de confirmation et de paiement sans justes motifs entraîne automatiquement la fin du droit à l'admission pour l'année académique 2021/22.
+D'ici au 18 mars 2022, la Commission d'évaluation communique aux personnes candidates la décision d'admission provisoire, sous condition de présentation de l'attestation mentionnée à l'article 4 al. 1 let. a.
 
 2
+
+Formation à l'enseignement au secondaire II, nombre d'admissions – O
+
+431.1.12
+
+Les candidats et candidates qui déposent une demande d'admission jusqu'au
+15 février 2022 versent également, à cette échéance au plus tard une taxe de
+réservation de stage de 1000 francs. Pour les personnes non retenues par la
+Commission d'évaluation, cette finance leur est rétrocédée dès la fin de la
+procédure de pré-inscription; pour celles qui sont retenues, cette finance leur
+est rétrocédée dès le 1er décembre 2022, sur présentation de l'inscription définitive à la formation pour la rentrée académique 2022/23.
+4
+
+3
 
 431.1.12
 
@@ -92,7 +103,7 @@ Adoption
 
 Elément touché
 
-08.02.2021
+11.01.2022
 
 Acte
 
@@ -102,17 +113,17 @@ acte de base
 
 Entrée en
 vigueur
-08.02.2021
+11.01.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-08.02.2021
+11.01.2022
 
 Source (ROF depuis 2002)
 
-2021_013
+2022_003
 
 Tableau des modifications – Par article
 Elément touché
@@ -123,8 +134,8 @@ modification
 acte de base
 
 Adoption
-08.02.2021
+11.01.2022
 
-3
+4
 
-2021_013
+2022_003

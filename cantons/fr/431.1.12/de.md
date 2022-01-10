@@ -1,39 +1,41 @@
 ---
 jurisdiction: "FR"
 number: "431.1.12"
-title: "Verordnung über Zulassungsbeschränkungen 2021/22 für die Lehrerinnen- und Lehrerbildung für die französischsprachige Abteilung der Sekundarstufe II"
+title: "Verordnung über Zulassungsbeschränkungen 2022/23 für die Lehrerinnen- und Lehrerbildung an der französischsprachigen Abteilung der Sekundarstufe II"
 lang: "de"
-version: "2021-02-08"
-source: "https://www.lexfind.ch/tolv/199372/de"
+version: "2022-01-11"
+source: "https://www.lexfind.ch/tolv/213462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6614"
 format: "pdf"
 ---
 
 431.1.12
-Verordnung über Zulassungsbeschränkungen 2021/22
-für die Lehrerinnen- und Lehrerbildung für die
-französischsprachige Abteilung der Sekundarstufe II
-vom 08.02.2021 (Fassung in Kraft getreten am 08.02.2021)
+Verordnung über Zulassungsbeschränkungen 2022/23 für
+die Lehrerinnen- und Lehrerbildung an der
+französischsprachigen Abteilung der Sekundarstufe II
+vom 11.01.2022 (Fassung in Kraft getreten am 11.01.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 24 des Gesetzes vom 19. November 1997 über die Universität (UniG);
 in Erwägung:
-Für den Herbst 2021 wird in der französischsprachigen Lehrerinnen- und
+Für den Herbst 2022 wird in der französischsprachigen Lehrerinnen- und
 Lehrerbildung für die Sekundarstufe II wiederum eine hohe Zahl von Anmeldungen erwartet. Die Kollegien und das französischsprachige Lehr- und Forschungszentrum der Lehrerinnen- und Lehrerbildung für die Sekundarstufen I
 und II können nur im Rahmen ihrer Aufnahmekapazität eine hochwertige
 Ausbildung gewährleisten.
-Deshalb hat das Rektorat der Universität Freiburg mit Beschluss vom 25. Januar 2021 gemäss dem Vorschlag des Beirats für die Lehrerinnen- und Lehrerbildung für die Sekundarstufe beschlossen, die Zahl der Ausbildungsplätze
-für die Lehrerinnen- und Lehrerbildung für die Sekundarstufe II im Studienjahr 2021/22 zu beschränken.
-Die Auswahlkriterien bleiben unverändert. Aus Gründen der Praktikumsorganisation wurde das Datum für den Nachweis des fachlichen Ausbildungsabschlusses auf den 22. Juni 2021 festgelegt.
+Deshalb hat das Rektorat der Universität Freiburg mit Beschluss vom 6. Dezember 2021 gemäss dem Vorschlag des Beirats für die Lehrerinnen- und
+Lehrerbildung für die Sekundarstufe beschlossen, die Zahl der Ausbildungsplätze für die Lehrerinnen- und Lehrerbildung für die Sekundarstufe II im
+Studienjahr 2022/23 zu beschränken.
+Die Auswahlkriterien bleiben unverändert. Aus Gründen der Praktikumsorganisation wurde das Datum für den Nachweis des fachlichen Ausbildungsabschlusses auf den 24. Juni 2022 festgelegt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
 Geltungsbereich und Zweck
 1
-Diese Verordnung gilt für die französischsprachige Lehrerinnen- und Lehrerbildung der Sekundarstufe II im akademischen Jahr 2021/22.
+Diese Verordnung gilt für die französischsprachige Lehrerinnen- und Lehrerbildung der Sekundarstufe II im akademischen Jahr 2022/23.
 2
 In ihr wird die Zulassungsbeschränkung zum Studium mit Hilfe eines Auswahlverfahrens geregelt.
+
 1
 
 Lehrerbildung für die Sekundarstufe II, Zulassungsbeschränkungen – V
@@ -56,34 +58,36 @@ Auswahlkriterien
 1
 Übersteigt die Gesamtzahl der Zulassungsgesuche oder die der Bewerberinnen und Bewerber für ein gewisses Fach die Aufnahmekapazität gemäss Artikel 2, so muss ein Auswahlverfahren durchgeführt werden. Für den Zulassungsentscheid sind dann massgebend:
 a) der Nachweis, dass die fachliche Ausbildung, einschliesslich der Verteidigung der Masterarbeit und allfälliger Ergänzungen, bis zum
-22. Juni 2021 vollständig abgeschlossen ist;
+24. Juni 2022 vollständig abgeschlossen ist;
 b) das Ergebnis der Beurteilung, die vom Departement der Universität
 Freiburg, das für das betreffende Unterrichtsfach zuständig ist, zusammen mit den entsprechenden Fachdidaktikverantwortlichen erstellt
 wird.
 Art. 5
 Daten des Aufnahmeverfahrens
 1
-Die Zulassungsgesuche für das akademische Jahr 2021/22 müssen bis zum
-15. Februar 2021 eingereicht werden; die Beurteilung findet zwischen dem
-22. Februar und dem 13. März 2021 statt.
+Die Zulassungsgesuche für das akademische Jahr 2022/23 müssen bis zum
+15. Februar 2022 eingereicht werden; die Beurteilung findet zwischen dem
+23. Februar und dem 14. März 2022 statt.
 2
+Die Kandidatinnen und Kandidaten, die sich für zwei Unterrichtsfächer anmelden, geben in ihrem Zulassungsgesuch an, ob sie auch eine Teilzulassung
+für ein einziges Unterrichtsfach annehmen würden. Die Teilzulassung für ein
+einziges Unterrichtsfach bleibt jedoch der Beurteilungskommission vorbehalten, die insbesondere anhand der Anzahl Praktikumsstellen entscheidet.
+3
 Die Beurteilungskommission teilt den Kandidatinnen und Kandidaten bis
-zum 19. März 2021 den Entscheid über die provisorische Aufnahme unter der
+zum 18. März 2021 den Entscheid über die provisorische Aufnahme unter der
 Voraussetzung des Nachweises nach Artikel 4 Abs. 1 Bst. a mit.
-
 2
 
 Lehrerbildung für die Sekundarstufe II, Zulassungsbeschränkungen – V
 
 431.1.12
 
-Die ausgewählten Kandidatinnen und Kandidaten bestätigen ihre Anmeldung, indem sie bis zum 29. März 2021 eine Praktikumsreservationsgebühr
-von 1000 Franken überweisen. Die Praktikumsreservationsgebühr wird den
-Kandidatinnen und Kandidaten ab dem 1. Dezember 2021 zurückerstattet,
-wenn sie die definitive Einschreibung für die Ausbildung im Studienjahr
-2021/22 vorweisen. Wird die Anmeldung ohne triftigen Grund nicht fristgerecht bestätigt, so erlischt der Anspruch auf Zulassung für das Studienjahr
-2021/22 automatisch.
-3
+Die Kandidatinnen und Kandidaten, die bis 15. Februar 2022 ein Zulassungsgesuch einreichen, überweisen innerhalb der gleichen Frist zusätzlich
+eine Praktikumsreservationsgebühr von 1000 Franken. Bei einer Ablehnung
+des Zulassungsgesuchs durch die Beurteilungskommission wird die Praktikumsreservationsgebühr am Ende der Voranmeldungsperiode zurückerstattet.
+Bei einer Annahme des Zulassungsgesuchs wird die Praktikumsreservationsgebühr den Kandidatinnen und Kandidaten ab dem 1. Dezember 2022 zurückerstattet, unter der Bedingung, dass die Kandidatinnen und Kandidaten
+die endgültige Einschreibung für die Ausbildung im Studienjahr 2022/23 vorweisen.
+4
 
 3
 
@@ -93,7 +97,7 @@ Lehrerbildung für die Sekundarstufe II, Zulassungsbeschränkungen – V
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-08.02.2021
+11.01.2022
 
 Berührtes Element
 Erlass
@@ -102,8 +106,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-08.02.2021
-2021_013
+11.01.2022
+2022_003
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -113,10 +117,10 @@ Erlass
 Grunderlass
 
 Beschluss
-08.02.2021
+11.01.2022
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-08.02.2021
-2021_013
+11.01.2022
+2022_003
