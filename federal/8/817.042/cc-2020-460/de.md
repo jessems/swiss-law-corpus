@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Verordnung vom 27. Mai 2020 über den Vollzug der Lebensmittelgesetzgebung (LMVV)"
 short: "LMVV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20220101-de-xml-1.xml"
+version: "2022-01-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20220112/de/xml/fedlex-data-admin-ch-eli-cc-2020-460-20220112-de-xml-1.xml"
 format: "akn"
 ---
 
 817.042
 
-Verordnungüber den Vollzug der Lebensmittelgesetzgebung
+Verordnung <br>über den Vollzug der Lebensmittelgesetzgebung
 
 (LMVV)
 
-vom 27. Mai 2020 (Stand am 1. Januar 2022)
+vom 27. Mai 2020 (Stand am 12. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -1409,6 +1409,14 @@ In Ausnahmefällen darf die Tätigkeit als Lebensmittelinspektorin oder Lebensmi
 - a. Die Person erreicht das ordentliche Pensionsalter spätestens am 30. Juni 2030.
 - b. Die Person ist mindestens seit dem 1. Juli 2010 beruflich im Vollzug der Lebensmittelgesetzgebung tätig.
 
+###### Art. 118a[^48] Übergangsbestimmung zur Änderung vom 10. Januar 2022
+
+Sendungen mit den nachfolgenden Lebensmitteln, die zum Zeitpunkt des Inkrafttretens der Änderung vom 10. Januar 2022 bereits versendet wurden, dürfen bis zum 26. Januar 2022 ohne amtliche Bescheinigung sowie ohne Ergebnisse von Probenahmen und Analysen eingeführt werden:
+
+- a. schwarzer Pfeffer (*Piper nigrum*) aus Brasilien;
+- b. Auberginen (*Solanum melongena*), Gemüsepaprika (*Capsicum annuum*), Paprika der Gattung *Capsicum* (ausgenommen Gemüsepaprika) und Spargelbohnen (*Vigna unguiculata ssp. sesquipedalis*, V*igna unguiculata ssp. unguiculata*) aus der Dominikanischen Republik; und
+- c. Orangen, Mandarinen (einschließlich Tangerinen und Satsumas), Clementinen, Wilkings und ähnlichen Kreuzungen von Zitrusfrüchten aus der Türkei.
+
 ###### Art. 119 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2020 in Kraft.
@@ -1428,7 +1436,7 @@ Anhang 2
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, die vorübergehend verstärkten amtlichen Kontrollen nach den Artikeln 37−43 unterliegen
 
-- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU) 2019/1793[^48] aufgeführt sind.
+- 1. Sämtliche Lebensmittel, die in Anhang I der Durchführungsverordnung (EU 2019/1793[^49] aufgeführt sind.
 - 2. Probenahme und Analytik richtet sich nach Anhang III der Durchführungsverordnung, falls in Anhang I der Durchführungsverordnung darauf verwiesen wird.
 
 Anhang 3
@@ -1437,7 +1445,7 @@ Anhang 3
 
 # Lebensmittel nicht tierischer Herkunft aus bestimmten Ländern, deren Einfuhr wegen des Risikos einer Kontamination durch Mykotoxine, Pestizidrückstände oder einer mikrobiellen Kontamination den verstärkten Kontrollen mit zusätzlichen Bedingungen nach den Artikeln 37−43 unterliegt
 
-- 1. Sämtliche Lebensmittel, die in Anhang II, Tabelle 1 der Durchführungsverordnung (EU) 2019/1793[^49] aufgeführt sind mit Ausnahme von Guarkernmehl aus Indien.
+- 1. Sämtliche Lebensmittel, die in Anhang II, Tabelle 1 der Durchführungsverordnung (EU) 2019/1793[^50] aufgeführt sind mit Ausnahme von Guarkernmehl aus Indien.
 - 2. Zusammengesetzte Lebensmittel nach Anhang II, Tabelle 2 der Durchführungsverordnung, die wegen des Risikos einer Kontamination durch Mykotoxine in Anhang II, Tabelle 1 gelistet sind und mehr als 20 % des betroffenen Lebensmittels in Tabelle 1 enthalten.
 - 3. Probenahme und Analytik richten sich nach Anhang III der Durchführungsverordnung, falls in Anhang II der Durchführungsverordnung darauf verwiesen wird.
 
@@ -1461,7 +1469,7 @@ Anhang 4
 
 |  | Franken |  |  |
 |---|---|---|---|
-| 2.1 | Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50 LGV[^50] |  | 200–50 000 |
+| 2.1 | Bewilligungen nach den Artikeln 17, 29, 31, 35, 38 und 50 LGV[^51] |  | 200–50 000 |
 | 2.2 | Bewilligungen nach den Bestimmungen des EDI über neuartige Lebensmittel |  | 200–50 000 |
 
 ## 3. Prüfungen
@@ -1497,16 +1505,16 @@ Anhang 5
 
 | Analyt (e) | Produkt | Methode |
 |---|---|---|
-| Nitrat | Alle Lebensmittel | Gemäss Anhang Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006[^51] |
-| Mykotoxine | Alle Lebensmittel | Gemäss Anhänge I und II der Verordnung (EG) 401/2006 der Kommission vom 23. Februar 2006[^52] |
-| Arsen (anorganisch), Blei, Cadmium, Quecksilber und Zinn (anorganisch) | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007[^53] |
+| Nitrat | Alle Lebensmittel | Gemäss Anhang Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006[^52] |
+| Mykotoxine | Alle Lebensmittel | Gemäss Anhänge I und II der Verordnung (EG) 401/2006 der Kommission vom 23. Februar 2006[^53] |
+| Arsen (anorganisch), Blei, Cadmium, Quecksilber und Zinn (anorganisch) | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007[^54] |
 | 3-Monochlorpropan-1,2-diol und Glycidylfettsäureester | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 |
-| Dioxine und PCB | Alle Lebensmittel | Gemäss Anhänge I−IV der Verordnung (EU) 2017/644 der Kommission vom 5. April 2017[^54] |
+| Dioxine und PCB | Alle Lebensmittel | Gemäss Anhänge I−IV der Verordnung (EU) 2017/644 der Kommission vom 5. April 2017[^55] |
 | Polyzyklische aromatische Kohlenwasserstoffe | Alle Lebensmittel | Gemäss Anhang der Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 |
-| Erucasäure | Alle Lebensmittel | Gemäss Anhang der Verordnung (EU) 2015/705 der Kommission vom 30. April 2015[^55] |
+| Erucasäure | Alle Lebensmittel | Gemäss Anhang der Verordnung (EU) 2015/705 der Kommission vom 30. April 2015[^56] |
 | Atropin und Scopolamin | Alle Lebensmittel | Gemäss Anhang I Teil J der Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 |
-| Mikrobielle Toxine gemäss Anhang 9 der VHK | Alle Lebensmittel | Gemäss Anhang III der Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005[^56] |
-| Verschiedene Kontaminanten | Gelatine und Kollagen | Gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea*, 10. Ausgabe (Ph. Eur. 10), vom November 2018[^57] |
+| Mikrobielle Toxine gemäss Anhang 9 der VHK | Alle Lebensmittel | Gemäss Anhang III der Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005[^57] |
+| Verschiedene Kontaminanten | Gelatine und Kollagen | Gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea*, 10. Ausgabe (Ph. Eur. 10), vom November 2018[^58] |
 
 Anhang 6
 
@@ -1529,7 +1537,7 @@ Anhang 6
   - k. Linearität;
   - l. Messunsicherheit;
   - m. sonstige nach Bedarf ausgewählte Kriterien.
-- 2. Die Präzisionswerte nach Ziffer 1 Buchstabe e werden entweder aus einem Ringversuch bestimmt, der nach einem international anerkannten Protokoll für Ringversuche durchgeführt wurde (z. B. «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»)[^58] oder − soweit Leistungskriterien für Analyseverfahren festgelegt wurden − durch Tests zur Feststellung der Einhaltung dieser Kriterien.
+- 2. Die Präzisionswerte nach Ziffer 1 Buchstabe e werden entweder aus einem Ringversuch bestimmt, der nach einem international anerkannten Protokoll für Ringversuche durchgeführt wurde (z. B. «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»)[^59] oder − soweit Leistungskriterien für Analyseverfahren festgelegt wurden − durch Tests zur Feststellung der Einhaltung dieser Kriterien.
 - 3. Die Wiederholbarkeits- und Reproduzierbarkeitswerte nach Ziffer 1 Buchstaben f und g sind in international anerkannter Form anzugeben (z. B. 95 % Konfidenzbereiche nach der Norm «ISO 5725, Anwendung der Statistik, Genauigkeit (Richtigkeit und Präzision) der Messverfahren und Ergebnisse»).
 - 4. Die Ergebnisse aus dem Ringversuch werden veröffentlicht oder frei zur Verfügung gestellt.
 - 5. Analysemethoden, die sich einheitlich auf verschiedene Produktgruppen anwenden lassen, sind gegenüber Methoden zu bevorzugen, die nur bei einzelnen Produkten anwendbar sind.
@@ -1574,7 +1582,7 @@ Anhang 8
 - 2. Koordination der Tätigkeiten der amtlichen Laboratorien mit dem Ziel, die Methoden für Laboranalysen, -tests oder -diagnosen und ihre Verwendung zu harmonisieren und zu verbessern;
 - 3. gegebenenfalls Organisation von Laborvergleichstests oder Eignungsprüfungen zwischen amtlichen Laboratorien, Ergreifen angemessener Folgemassnahmen nach solchen Tests sowie Information des BLV über die Ergebnisse solcher Tests und Folgemassnahmen;
 - 4. Gewährleistung der Weiterleitung der vom Referenzlaboratorium der Europäischen Union bereitgestellten Information an das BLV und die amtlichen Laboratorien;
-- 5. wissenschaftliche und technische Unterstützung des BLV innerhalb des Aufgabenbereichs bei der Umsetzung des nationalen Kontrollplans und der nach Artikel 18 MNKPV[^59] angenommenen koordinierten Kontrollprogramme;
+- 5. wissenschaftliche und technische Unterstützung des BLV innerhalb des Aufgabenbereichs bei der Umsetzung des nationalen Kontrollplans und der nach Artikel 18 MNKPV[^60] angenommenen koordinierten Kontrollprogramme;
 - 6. gegebenenfalls Validierung der Reagenzien und der Reagenzienchargen sowie Führung und Aktualisierung der Listen der verfügbaren Referenzsubstanzen und Reagenzien sowie der Herstellerinnen und Lieferantinnen solcher Substanzen und Reagenzien;
 - 7. Durchführung von Erfahrungsaustauschsitzungen sowie erforderlichenfalls Schulungen für das Personal der amtlichen Laboratorien;
 - 8. gegebenenfalls Unterstützung des BLV bei der Diagnostizierung der Ausbrüche von durch Lebensmittel übertragenen Krankheiten und Zoonosen sowie im Falle nicht vorschriftsmässiger Sendungen durch Untersuchung von Erregerisolaten zur Diagnosebestätigung, zur Charakterisierung und taxonomischen Einordnung.
@@ -1641,15 +1649,16 @@ Anhang 9
 [^45]: SR 817.02
 [^46]: [AS 2017 359, 2018 1251]
 [^47]: Die Änderungen können unter AS 2020 2465 konsultiert werden.
-[^48]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, ABl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2021/1900, ABl. L 387 vom 3.11.2021, S. 78.
-[^49]: Siehe Fussnote zu Anhang 2.
-[^50]: SR 817.02
-[^51]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, ABl. L 364 vom 20.12.2006, S. 25.
-[^52]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, L 70 vom 9.3.2006, S. 12, zuletzt geändert durch die Verordnung (EU) Nr. 519/2014 ABl. L 147 vom 17.5.2014, S. 29.
-[^53]: Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 zur Festlegung der Probenahme- und Analysemethoden für die amtliche Kontrolle des Gehalts an Blei, Cadmium, Quecksilber, anorganischem Zinn, 3-MCPD und Benzo(a)pyren in Lebensmitteln, ABl. L 88 vom 29.3.2007, S. 29, zuletzt geändert durch die Verordnung (EU) 2016/582, ABl. L 101 vom 16.4.2016, S. 3.
-[^54]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014, ABl. L 92 vom 6.4.2017, S. 9.
-[^55]: Verordnung (EU) 2015/705 der Kommission vom 30. April 2015 zur Festlegung von Probenahmeverfahren und Leistungskriterien für die Analysemethoden, die für die amtliche Kontrolle des Erucasäuregehalts in Lebensmitteln verwendet werden, und zur Aufhebung der Richtlinie 80/891/EWG der Kommission, ABl. L 113 vom 1.5.2015, S. 29.
-[^56]: Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
-[^57]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-[^58]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch».
-[^59]: SR 817.032
+[^48]: Eingefügt durch Ziff. I der V des BLV vom 10. Jan. 2022, in Kraft seit 12. Jan. 2022 (AS 2022 4).
+[^49]: Durchführungsverordnung (EU) 2019/1793 vom 22. Oktober 2019 über die vorübergehende Verstärkung der amtlichen Kontrollen und über Sofortmassnahmen beim Eingang bestimmter Waren aus bestimmten Drittländern in die Union zur Durchführung der Verordnungen (EU) 2017/625 und (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EG) Nr. 669/2009, (EU) Nr. 884/2014, (EU) 2015/175, (EU) 2017/186 und (EU) 2018/1660 der Kommission, Abl. L 277 vom 29.10.2019, S. 89; zuletzt geändert durch die Durchführungsverordnung (EU) 2021/2246, ABl. L 453 vom 17.12.2021, S. 5.
+[^50]: Siehe Fussnote zu Anhang 2.
+[^51]: SR 817.02
+[^52]: Verordnung (EG) Nr. 1882/2006 der Kommission vom 19. Dezember 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Nitratgehalts von bestimmten Lebensmitteln, ABl. L 364 vom 20.12.2006, S. 25.
+[^53]: Verordnung (EG) Nr. 401/2006 der Kommission vom 23. Februar 2006 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle des Mykotoxingehalts von Lebensmitteln, L 70 vom 9.3.2006, S. 12, zuletzt geändert durch die Verordnung (EU) Nr. 519/2014 ABl. L 147 vom 17.5.2014, S. 29.
+[^54]: Verordnung (EG) Nr. 333/2007 der Kommission vom 28. März 2007 zur Festlegung der Probenahme- und Analysemethoden für die amtliche Kontrolle des Gehalts an Blei, Cadmium, Quecksilber, anorganischem Zinn, 3-MCPD und Benzo(a)pyren in Lebensmitteln, ABl. L 88 vom 29.3.2007, S. 29, zuletzt geändert durch die Verordnung (EU) 2016/582, ABl. L 101 vom 16.4.2016, S. 3.
+[^55]: Verordnung (EU) 2017/644 der Kommission vom 5. April 2017 zur Festlegung der Probenahmeverfahren und Analysemethoden für die Kontrolle der Gehalte an Dioxinen, dioxinähnlichen PCB und nicht dioxinähnlichen PCB in bestimmten Lebensmitteln sowie zur Aufhebung der Verordnung (EU) Nr. 589/2014, ABl. L 92 vom 6.4.2017, S. 9.
+[^56]: Verordnung (EU) 2015/705 der Kommission vom 30. April 2015 zur Festlegung von Probenahmeverfahren und Leistungskriterien für die Analysemethoden, die für die amtliche Kontrolle des Erucasäuregehalts in Lebensmitteln verwendet werden, und zur Aufhebung der Richtlinie 80/891/EWG der Kommission, ABl. L 113 vom 1.5.2015, S. 29.
+[^57]: Verordnung (EG) Nr. 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
+[^58]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^59]: Die Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch».
+[^60]: SR 817.032
