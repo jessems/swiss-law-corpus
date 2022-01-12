@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2022-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220110/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220110-en-xml-1.xml"
+version: "2022-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220113/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220113-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 10 January 2022)
+of 23 June 2021 (Status as of 13 January 2022)
 
 The Swiss Federal Council,
 
@@ -115,63 +115,52 @@ Socio-medical institutions may in consultation with the responsible cantonal aut
 
 # Section 3 Measures relating to Contact Quarantine and Isolation
 
-###### Art. 7 Ordering contact quarantine
+###### Art. 7[^18] Ordering contact quarantine
 
 <sup>1</sup>
 
-The responsible cantonal authority shall place into quarantine persons who within the periods specified below have had close contact with the following infected persons:
+The responsible cantonal authority shall place into quarantine persons who within the periods specified below have lived in the same household as or in a similar manner have had regular and close contact with the following persons:
 
-- a. a person whose infection with Sars-CoV-2 has been confirmed or is probable and who is displaying symptoms, where contact takes place in the period from 48 hours before the symptoms began until 10 days thereafter;
+- a. a person whose infection with Sars-CoV-2 has been confirmed or is probable and who is displaying symptoms, where contact takes place in the period from 48 hours before the symptoms began until 5 days thereafter;
 - b. a person whose infection with Sars-CoV-2 has been confirmed but who is asymptomatic, where contact takes place in the period from 48 hours before the person was tested until the person goes into isolation.
 
 <sup>2</sup>
 
 The following persons are exempt from contact quarantine:
 
-- a. persons who prove that they have been vaccinated against COVID-19: for the period specified in Annex 2;
+- a. persons who prove that they have been vaccinated against COVID-19: for the vaccines and period specified in Annex 2;
 - b. persons who prove that they were infected with Sars-CoV-2 and have recovered: for the period specified in Annex 2;
 - c. persons who carry out an activity that is of high importance to society and for which there is an acute shortage of staff; while working and when travelling to work.
 
-<sup>3</sup> The persons who are regarded as vaccinated in terms of paragraph 3 letter a are defined in Annex 2.
+<sup>3</sup>
 
-<sup>4</sup>
+The responsible cantonal authority may exempt specific persons or categories of persons from contact quarantine while working and when travelling to work provided they work for businesses that have a testing plan that guarantees that:
 
-Persons working for businesses that have a testing plan that meets the following requirements are exempted from contact quarantine while working and when travelling to work:
+- a. the employees have simple access to tests and are regularly informed of the advantages of the tests;
+- b. the employees are able to take a test at least once a week;
+- c. the requirements are met for the Confederation to pay the cost of the tests in accordance with Annex 6 Sections 3.1 and 3.2 the COVID-19 Ordinance 3 of 19 June 2020[^19].
 
-- a. The plan allows employees simple access to tests and provides that employees are regularly informed of the advantages of the tests.
-- b. Employees are able to take a test at least once a week.
-- c. The requirements are met for the Confederation to pay the cost of the tests in accordance with Annex 6 Sections 3.1 and 3.2 the COVID-19 Ordinance 3 of 19 June 2020[^18].
+<sup>4</sup> The persons mentioned in paragraphs 2 letter c and 3 must wear a face mask outside their homes or accommodation and maintain the required distance from other persons. They must remain in contact quarantine when not at work or travelling to work.
 
-<sup>5</sup> The persons specified in paragraph 4 must remain in contact quarantine when not at work or travelling to work.
+<sup>5</sup>
 
-<sup>6</sup>
+In respect of specific persons or categories of persons, the responsible cantonal authority may in justified cases:
 
-In respect of specific persons or categories of persons, the responsible cantonal authority may:
+- a. authorise additional exemptions from or relaxations of the regulations on contact quarantine or terminate contact quarantine early;
+- b. order contact quarantine for a longer duration;
+- c. provide for contact quarantine even though the requirements under paragraph 1 are not met or the requirements under paragraphs 2 letter c or 3 are met.
 
-- a. in justified cases authorise additional exemptions from or relaxations of the regulations on contact quarantine for specific persons;
-- b. in cases other than those under paragraph 1 or even if the requirements under paragraphs 2 and 3 are met, place a person in contact quarantine if this is necessary in order to prevent the spread of COVID-19.
-- [tab] <sup>7</sup> It shall notify the FOPH of measures taken in respect of specific categories of persons under paragraph 6.
+<sup>6</sup> It shall notify the FOPH of measures taken in respect of specific categories of persons under paragraph 5.
 
-###### Art. 8 Duration and early termination of contact quarantine
+###### Art. 8[^20] Duration of contact quarantine
 
-<sup>1</sup> Contact quarantine shall last for 10 days from the time of last close contact with the person under Article 7 paragraph 1.
+<sup>1</sup> Contact quarantine shall last for 5 days from the time of last close contact with the person under Article 7 paragraph 1.
 
-<sup>2</sup>
+<sup>2</sup> Orders issued by the responsible cantonal authority in accordance with Article 7 paragraph 5 that provide otherwise remain reserved.
 
-Persons in contact quarantine may leave quarantine early if the following requirements are met:
+###### Art. 9[^21] Isolation
 
-- a.
-  the person provides the responsible cantonal authority with proof of a negative result for one of the following tests on or after the seventh day of quarantine:
-  - 1. a molecular-biological test for Sars-CoV-2,
-  - [tab] 2.[^19] a Sars-CoV-2-rapid test for specialist use,
-  - 3.[^20] a laboratory immunological analysis for Sars-CoV-2 antigens;
-- b. the responsible cantonal authority agrees to the early termination of quarantine.
-
-<sup>3</sup> Persons over the age of 12 who leave quarantine early pursuant to paragraph 4 must wear a face mask and maintain a distance of at least 1.5 metres from other persons when outside their home or accommodation until the point in time at which quarantine would have ended.
-
-###### Art. 9 Isolation
-
-<sup>1</sup> The responsible cantonal authority shall order persons who are suffering from COVID-19 or who have been infected with Sars-CoV-2 to isolate for 10 days.
+<sup>1</sup> The responsible cantonal authority shall order persons who are suffering from COVID-19 or who have been infected with Sars-CoV-2 to isolate for 5 days.
 
 <sup>2</sup> If a person displays particularly serious symptoms or if he or she suffers from severe immunosuppression, the responsible cantonal authority may order a longer period in isolation.
 
@@ -184,10 +173,19 @@ The period in isolation begins:
 
 <sup>4</sup>
 
-The responsible cantonal authority shall terminate isolation after 10 days at the earliest, provided the person in isolation:
+The responsible cantonal authority shall terminate isolation after 5 days at the earliest, provided the person in isolation:
 
 - a. has been symptom-free for at least 48 hours; or
 - b. continues to display symptoms but these are such that the continuation of isolation is no longer justified.
+
+<sup>5</sup>
+
+The responsible cantonal authority may exempt specific persons or categories of persons from isolation while working and when travelling to work provided the following requirements are met:
+
+- a. The persons concerned carry out an activity that is of high importance to society and for which there is an acute shortage of staff.
+- b. Precautionary measures are taken while carrying out the activity in order to prevent the transmission of Sars-CoV-2 from the persons concerned to other persons.
+
+<sup>6</sup> The persons exempted from isolation in accordance with paragraph 5 must wear a face mask outside their homes or accommodation and maintain the required distance from other persons. They must remain in isolation when not at work or travelling to work.
 
 # Section 4 Measures relating to Publicly Accessible Establishments, Businesses and Events
 
@@ -203,15 +201,15 @@ The precautionary measures plan must provide for the following:
 - b. measures relating to compliance with the requirement to wear a mask under Article 6;
 - c. the recording of the contact data of persons present in accordance with Article 11 where required by this Ordinance.
 - d. measures relating to persons who are not required to wear a mask in accordance with Article 6 paragraph 2;
-- [tab] e.[^21] measures relating to maintaining the required distance, unless access is restricted to persons with a vaccination, recovery or test certificate or is more strictly restricted.[^22]
+- [tab] e.[^22] measures relating to maintaining the required distance, unless access is restricted to persons with a vaccination, recovery or test certificate or is more strictly restricted.[^23]
 
 <sup>3</sup>
 
-If entry is restricted to persons with a vaccination, recovery or test certificate, the precautionary measures plan must also include the following measures:[^23]
+If entry is restricted to persons with a vaccination, recovery or test certificate, the precautionary measures plan must also include the following measures:[^24]
 
 - a. measures on implementing the entry restrictions;
-- b.[^24] measures relating to persons with a COVID-19 exemption certificate under Article 21*a* of the COVID-19 Certificates Ordinance of 4 June 2021[^25];
-- c.[^26] measures concerning persons with a certificate under Article 3*a* paragraph 4 confirming that they cannot be vaccinated for medical reasons.[^27]
+- b.[^25] measures relating to persons with a COVID-19 exemption certificate under Article 21*a* of the COVID-19 Certificates Ordinance of 4 June 2021[^26];
+- c.[^27] measures concerning persons with a certificate under Article 3*a* paragraph 4 confirming that they cannot be vaccinated for medical reasons.[^28]
 
 <sup>4</sup> The requirements of paragraphs 2 and 3 are specified in more detail in Annex 1.
 
@@ -233,23 +231,23 @@ In restaurants, bars and clubs in which food and drinks are consumed on the prem
 
 - a. Proprietors must restrict access to indoor areas to persons with a vaccination or recovery certificate. Proprietors must ensure that the premises are effectively ventilated. Guests must be seated, unless access for persons is restricted to persons with either a vaccination or recovery certificate and a test certificate.
 - b. Proprietors may restrict access to outdoor areas to persons with a vaccination, recovery or test certificate. If access to outdoor areas is not restricted, either the required distance must be maintained between each group of guests or effective partitioning must be in place.
-- c. If the outdoor area of a restaurant, bar or club is at an event venue with access restriction, this access restriction also applies to the outdoor area of the restaurant, bar or club.[^28]
+- c. If the outdoor area of a restaurant, bar or club is at an event venue with access restriction, this access restriction also applies to the outdoor area of the restaurant, bar or club.[^29]
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> ...[^30]
 
-<sup>3</sup> Workplace canteens, restaurants and food outlets in airport transit zones and social institutions, in particular those open to the public, may choose not to restrict entry provided appropriate precautionary measures are in place, such as requiring guests or groups of guests to maintain the required distance from each other and to remain seated while consuming food and drinks.[^30]
+<sup>3</sup> Workplace canteens, restaurants and food outlets in airport transit zones and social institutions, in particular those open to the public, may choose not to restrict entry provided appropriate precautionary measures are in place, such as requiring guests or groups of guests to maintain the required distance from each other and to remain seated while consuming food and drinks.[^31]
 
-<sup>4</sup> …[^31]
+<sup>4</sup> …[^32]
 
-###### Art. 13[^32] Special provisions for discotheques and dance venues and other businesses and establishments in the culture, entertainment, leisure and sport sectors
+###### Art. 13[^33] Special provisions for discotheques and dance venues and other businesses and establishments in the culture, entertainment, leisure and sport sectors
 
 <sup>1</sup> Discotheques and dance venues must restrict entry to persons with a test or recovery certificate and a test certificate. They must also record guests’ contact details.
 
 <sup>2</sup> Publicly accessible businesses and establishments in the culture, entertainment, leisure and sport sectors in which visitors do not only have access to outdoor areas must restrict entry for persons aged 16 and over to those with a certificate.
 
-###### Art. 14[^33] Outdoor events
+###### Art. 14[^34] Outdoor events
 
-<sup>1</sup> Access to outdoor events for persons aged 16 or over must be restricted to persons with a vaccination, recovery or test certificate. The organisers may restrict access to persons with a vaccination or recovery certificate or by other means.[^34]
+<sup>1</sup> Access to outdoor events for persons aged 16 or over must be restricted to persons with a vaccination, recovery or test certificate. The organisers may restrict access to persons with a vaccination or recovery certificate or by other means.[^35]
 
 <sup>2</sup>
 
@@ -260,11 +258,11 @@ A restriction on access is not required if the following requirements are met:
 
 <sup>3</sup> In the case of events involving family and friends (private events) with a maximum of 50 persons that take place outdoors but not in publicly accessible businesses and establishments, a restriction on access is not required and there is no requirement to draw up and implement a precautionary measures plan; only Article 4 applies.
 
-###### Art. 14a[^35]
+###### Art. 14a[^36]
 
-###### Art. 15[^36] Indoor events
+###### Art. 15[^37] Indoor events
 
-<sup>1</sup> Access to indoor events must be restricted to persons with a vaccination or recovery certificate. The organisers may restrict access to persons with both a vaccination or recovery certificate and a test certificate.[^37]
+<sup>1</sup> Access to indoor events must be restricted to persons with a vaccination or recovery certificate. The organisers may restrict access to persons with both a vaccination or recovery certificate and a test certificate.[^38]
 
 <sup>2</sup>
 
@@ -276,9 +274,9 @@ In the case of religious events, funerals, events relating to the usual activiti
 - d. The organiser must draw up a precautionary measures plan in accordance with Article 10 and implement the same.
 - e. The organiser must record the contact data of the persons present.
 
-<sup>3</sup> In the case of private events with a maximum of 30 persons that are not held in indoor areas of publicly accessible establishments or businesses, it is not necessary to draw up and implement a precautionary measures plan. If no more than 10 persons are present, nor is it necessary to restrict access; in this case, Article 4 only applies.[^38]
+<sup>3</sup> In the case of private events with a maximum of 30 persons that are not held in indoor areas of publicly accessible establishments or businesses, it is not necessary to draw up and implement a precautionary measures plan. If no more than 10 persons are present, nor is it necessary to restrict access; in this case, Article 4 only applies.[^39]
 
-###### Art. 16 Special Provisions for large-scale events[^39]
+###### Art. 16 Special Provisions for large-scale events[^40]
 
 <sup>1</sup> Any person planning to hold an event involving more than 1000 persons, whether visitors or participants, (large-scale events), shall require authorisation from the competent cantonal authority.
 
@@ -291,13 +289,13 @@ Authorisation shall be granted provided:
   it can be assumed that at the time the event is held the canton has the required capacities in the following areas:
   - 1. capacities to identify and notify persons who may have been infected as required under Article 33 EpidA,
   - 2. capacities in the healthcare sector to treat both COVID-19-patients and other patients without restriction; this includes in particular the capacity to carry out non-urgent medical procedures;
-- c.[^40] the organiser submits a precautionary measures plan under Article 10.
+- c.[^41] the organiser submits a precautionary measures plan under Article 10.
 
 <sup>3</sup> If a large-scale event is being held in two or more cantons, authorisation is required from each canton. The cantons shall coordinate the procedure together.
 
 <sup>4</sup> Any person who wishes to hold similar events regularly in the same establishment may request authorisation to do so in a single application.
 
-<sup>4bis</sup> The competent cantonal authority may grant exemptions from the obligation to restrict access in the case of outdoor sporting events that take place over long distances or over areas in open terrain and where neither access controls nor barriers are possible due to local conditions.[^41]
+<sup>4bis</sup> The competent cantonal authority may grant exemptions from the obligation to restrict access in the case of outdoor sporting events that take place over long distances or over areas in open terrain and where neither access controls nor barriers are possible due to local conditions.[^42]
 
 <sup>5</sup>
 
@@ -306,13 +304,13 @@ The canton shall revoke authorisation or shall issue additional restrictions if:
 - a. the epidemiological situation has deteriorated to the extent that holding the event is no longer possible, in particular because the required capacities under paragraph 2 letter b can no longer be guaranteed; or
 - b. an organiser did not comply with the measures set out in the precautionary measures plan at an event that has already been held and cannot guarantee that the measures will be complied with in future.
 
-###### Art. 17[^42]
+###### Art. 17[^43]
 
-###### Art. 18[^43] Special Provisions for trade and consumer fairs
+###### Art. 18[^44] Special Provisions for trade and consumer fairs
 
 The following applies to trade and consumer fairs:
 
-- a.[^44] If the fair does not take place exclusively outdoors, access must be restricted to persons with a vaccination or recovery certificate; the organisers may also restrict access to persons who have either a vaccination or recovery certificate and a test certificate.
+- a.[^45] If the fair does not take place exclusively outdoors, access must be restricted to persons with a vaccination or recovery certificate; the organisers may also restrict access to persons who have either a vaccination or recovery certificate and a test certificate.
 - b. The organiser must draw up and implement a precautionary measures plan in accordance with Article 10.
 - c. If more than 1000 persons are present on any day, whether they are visitors or participants, the fair must be authorised by the competent cantonal authority; the authorisation requirements and the requirements for revoking authorisation in Article 16 paragraphs 2, 4 and 5 apply.
 
@@ -324,27 +322,27 @@ Restrictions on numbers do not apply to the following events:
 
 - a. meetings of the legislatures at federal, cantonal and communal level;
 - b. meetings of public-sector bodies that cannot be postponed;
-- c. meetings required to ensure the proper functioning of institutional beneficiaries under Article 2 paragraph 1 of the Host State Act of 22 June 2007[^45];
-- d.[^46] hearings before arbitration or judicial authorities.
+- c. meetings required to ensure the proper functioning of institutional beneficiaries under Article 2 paragraph 1 of the Host State Act of 22 June 2007[^46];
+- d.[^47] hearings before arbitration or judicial authorities.
 
 <sup>2</sup> Articles 10 and 11 do not apply to political and civil society demonstrations and to collecting signatures.
 
 <sup>3</sup> Articles 14–17 do not apply to events in accordance with paragraphs 1 and 2.
 
-###### Art. 19a[^47] Special provisions for tertiary-level education, professional education and training and continued education and training
+###### Art. 19a[^48] Special provisions for tertiary-level education, professional education and training and continued education and training
 
 In the case of the following education and training and continued education and training programmes and activities, access must be restricted to persons with a vaccination, recovery or test certificate:
 
 - a. teaching and research activities in a Bachelor or Master degree course or a PhD programme and examinations at tertiary education institutions;
 - b. teaching activities for federally recognised courses and post-graduate studies at professional education institutions and examinations at professional education institutions;
 - c. federal professional examinations and advanced federal professional examinations;
-- d. examinations as part of continuing education and training programmes in accordance with Article 3 letter a of the Federal Act of 20 June 2014[^48] on Continuing Education and Training (CETA);
+- d. examinations as part of continuing education and training programmes in accordance with Article 3 letter a of the Federal Act of 20 June 2014[^49] on Continuing Education and Training (CETA);
 - e. officially ordered continuing education and training;
 - f. preparatory courses for federal examinations;
 - g. programmes for acquiring basic skills in accordance with Article 13 CETA;
-- h. programmes for fulfilling integration criteria in accordance with Article 58*a* of the Foreign Nationals and Integration Act of 16 December 2005[^49].
+- h. programmes for fulfilling integration criteria in accordance with Article 58*a* of the Foreign Nationals and Integration Act of 16 December 2005[^50].
 
-###### Art. 20[^50] Special provisions for sports or cultural activities
+###### Art. 20[^51] Special provisions for sports or cultural activities
 
 <sup>1</sup>
 
@@ -381,13 +379,13 @@ The following persons shall have access with a vaccination, recovery or test cer
 
 <sup>6</sup> For sports and cultural activities, a precautionary measures plan must be drawn up and implemented only if the activities are carried out in groups of more than five persons; in the case of persons who carry out activities in terms of their employment, the requirements in Article 25 apply.
 
-###### Art. 21[^51] Special provisions for child and youth work
+###### Art. 21[^52] Special provisions for child and youth work
 
 In the case of the activities of organisations and institutions involved in public child and youth work involving persons under the age of 16, only the requirement to draw up and implement a precautionary measures plan in accordance with Article 10 applies. The precautionary measures plan shall indicate the permitted activities.
 
 ###### Art. 22 Relaxation of requirements by the cantons
 
-The responsible cantonal authority may authorise a relaxation of the requirements under Article 10 paragraphs 2–4 provided:[^52]
+The responsible cantonal authority may authorise a relaxation of the requirements under Article 10 paragraphs 2–4 provided:[^53]
 
 - a. overriding public interests so require;
 - b. the epidemiological situation in the canton or the region concerned permits this; and
@@ -419,7 +417,7 @@ The operator and organisers must:
 
 # Section 5 Measures to Protect Workers
 
-###### Art. 25[^53] Preventive measures
+###### Art. 25[^54] Preventive measures
 
 <sup>1</sup> Employers must guarantee that their employees are able to comply with the FOPH recommendations on hygiene and social distancing. To do so, they must plan and implement the related measures.
 
@@ -436,17 +434,17 @@ In indoor areas, including vehicles, in which two or more persons are present, e
 
 They are entitled under the following conditions to verify that their employees hold a vaccination, recovery or test certificate:
 
-- a. Verification is to ensure appropriate precautionary measures or implementation of a testing plan pursuant to Article 7 paragraph 4.
+- a.[^55] Verification is to ensure appropriate precautionary measures or implementation of a testing plan pursuant to Article 7 paragraph 3.
 - b. The result of such a verification may not be used for any other purpose.
 - c. Verification and any resulting measures are recorded in writing.
 - d. The employees or their representatives are consulted in advance.
 - [tab] <sup>5</sup> Employers are required to ensure that their employees are able to work from home where the nature of the activity permits and provided this can be reasonably expected. They shall implement the required organisational and technical measures.
 
-<sup>6</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^54] also applies.
+<sup>6</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^56] also applies.
 
 ###### Art. 26 Implementation, inspections and obligations to cooperate
 
-<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^55], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^56]</sup> on Accident Insurance are responsible for implementing Article 25.
+<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^57], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^58]</sup> on Accident Insurance are responsible for implementing Article 25.
 
 <sup>2</sup> The competent implementing authorities may conduct inspections of businesses and locations at any time without prior notice.
 
@@ -473,20 +471,20 @@ The cantons are required to report the following to the Coordinated Medical Serv
 
 Any person who commits any of the following acts shall be liable to a fine:
 
-- a.[^57] as an operator or organiser, wilfully or negligently failing to comply with any of the following provisions: Article 10 paragraphs 1–3, Articles 12, 13, 14 paragraphs 1 and 2, 15, 18 letters a and b, 19*a* and 20 paragraphs 2, 3 and 5;
+- a.[^59] as an operator or organiser, wilfully or negligently failing to comply with any of the following provisions: Article 10 paragraphs 1–3, Articles 12, 13, 14 paragraphs 1 and 2, 15, 18 letters a and b, 19*a* and 20 paragraphs 2, 3 and 5;
 - b. as an operator or organiser, wilfully or negligently processing contact data recorded pursuant to Article 11 for other purposes in contravention of Article 11 paragraph 3 or retaining such details for longer than 14 days after the person or persons concerned participated in the event or visited the establishment or business;
-- c.[^58] wilfully holding an event involving more persons than are permitted under Articles 14 paragraphs 2 and 3; and 15 paragraphs 2 and 3 with the applicable access restrictions;
-- d.[^59] wilfully holding a large-scale event under Article 16 paragraph 1 or a trade or consumer fair under Article 18 letter c without the required authorisation or in derogation from the approved precautionary measures plan;
-- [tab] e.[^60] wilfully or negligently failing to wear a face mask in contravention of Articles 5 paragraph 1, 6 paragraph 1 or 15 paragraph 2 letter b in enclosed areas of public transport vehicles or in publicly accessible indoor and outdoor areas of businesses and establishments, unless an exception pursuant to Article 5 paragraph 1 or 6 paragraph 2 applies;
-- f. [^61] ...
-- g.[^62] as a guest in a restaurant, wilfully contravening the requirement to be seated in Article 12 paragraph 1 letter a;
-- h.[^63] wilfully obtaining access without the required certificate to an establishment, business or event for which such a certificate is required.
+- c.[^60] wilfully holding an event involving more persons than are permitted under Articles 14 paragraphs 2 and 3; and 15 paragraphs 2 and 3 with the applicable access restrictions;
+- d.[^61] wilfully holding a large-scale event under Article 16 paragraph 1 or a trade or consumer fair under Article 18 letter c without the required authorisation or in derogation from the approved precautionary measures plan;
+- [tab] e.[^62] wilfully or negligently failing to wear a face mask in contravention of Articles 5 paragraph 1, 6 paragraph 1 or 15 paragraph 2 letter b in enclosed areas of public transport vehicles or in publicly accessible indoor and outdoor areas of businesses and establishments, unless an exception pursuant to Article 5 paragraph 1 or 6 paragraph 2 applies;
+- f. [^63] ...
+- g.[^64] as a guest in a restaurant, wilfully contravening the requirement to be seated in Article 12 paragraph 1 letter a;
+- h.[^65] wilfully obtaining access without the required certificate to an establishment, business or event for which such a certificate is required.
 
 # Section 8 Updating the Annexes
 
 ###### Art. 29
 
-<sup>1</sup> The Federal Department of Home Affairs shall update Annexes 1, 2 and 4 in accordance with the latest scientific knowledge.[^64]
+<sup>1</sup> The Federal Department of Home Affairs shall update Annexes 1, 2 and 4 in accordance with the latest scientific knowledge.[^66]
 
 <sup>2</sup> It shall update Annex 1 in consultation with the Federal Department of Economic Affairs, Education and Research and Annex 2 in consultation with the Federal Commission for Vaccination.
 
@@ -494,7 +492,7 @@ Any person who commits any of the following acts shall be liable to a fine:
 
 ###### Art. 30 Repeal of another ordinance
 
-The COVID-19 Special Situation Ordinance of 19 June 2020[^65] is repealed.
+The COVID-19 Special Situation Ordinance of 19 June 2020[^67] is repealed.
 
 ###### Art. 31 Amendment of other legislation
 
@@ -502,13 +500,13 @@ The amendment of other legislation is regulated in Annex 3.
 
 ###### Art. 32 Transitional provision
 
-Authorisations for pilot projects that have been granted on the basis of Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020[^66] remain valid until 30 June 2021.
+Authorisations for pilot projects that have been granted on the basis of Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020[^68] remain valid until 30 June 2021.
 
-###### Art. 32a[^67] Transitional provision to the Amendment of 17 December 202
+###### Art. 32a[^69] Transitional provision to the Amendment of 17 December 202
 
 <sup>1</sup> Until 24 January 2022, persons who can provide a certificate confirming that they can neither be vaccinated nor tested on medical grounds may have the same access to businesses, establishments and events as persons who have a vaccination, recovery or test certificate. The exception to the requirement to wear a mask under Article 6 paragraph 2 letter i does not apply to them.
 
-<sup>2</sup> The certificate must be issued by a doctor registered in Switzerland who is authorised to practise their profession under their own professional responsibility in accordance with the Medical Professions Act of 23 June 2006[^68].
+<sup>2</sup> The certificate must be issued by a doctor registered in Switzerland who is authorised to practise their profession under their own professional responsibility in accordance with the Medical Professions Act of 23 June 2006[^70].
 
 ###### Art. 33 Commencement and duration
 
@@ -570,7 +568,7 @@ Annex 1
 
 The precautionary measures plan shall include measures related to:
 
-- a. the orderly and uninterrupted conduct of entry checks, including the training of staff and the electronic verification of certificates with the verification app pursuant to Article 29 of the COVID-19 Ordinance on Certificates of 4 June 2021[^69] or a different app that can verify certificates with data minimisation pursuant to Article 28 of the COVID-19 Ordinance on Certificates and that complies with the principles set out in Article 29 paragraph 2 letters a and b of the COVID-19 Ordinance on Certificates;
+- a. the orderly and uninterrupted conduct of entry checks, including the training of staff and the electronic verification of certificates with the verification app pursuant to Article 29 of the COVID-19 Ordinance on Certificates of 4 June 2021[^71] or a different app that can verify certificates with data minimisation pursuant to Article 28 of the COVID-19 Ordinance on Certificates and that complies with the principles set out in Article 29 paragraph 2 letters a and b of the COVID-19 Ordinance on Certificates;
 - a<sup>bis</sup>. checking the identity of persons during entry checks pursuant to letter a; suitable photo ID must be shown;
 - a<sup>ter</sup>.
   recording personal data during entry checks pursuant to letter a; the following shall apply:
@@ -584,7 +582,7 @@ The precautionary measures plan shall include measures related to:
 
 Annex 2
 
-(Art. 6 para. 5 and 6, 7 para. 2 and 3 and 29)
+(Art. 6 para. 5 and 6, 7 para. 2 and 29)
 
 # Requirements for an exemption from the requirement to wear a mask and from contact quarantine for persons who have been vaccinated or who have recovered
 
@@ -596,14 +594,15 @@ Annex 2
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - d. has been shown to have the same composition as a vaccine licensed under letters a, b or c, but marketed by the licence holder under another name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
-- 1.2 The period during which vaccinated residents of socio-medical institutions are exempt from the requirement to wear a mask (Art. 6 para. 5) and persons who have been vaccinated are exempt from contact quarantine (Art. 7 para. 2 let. a) shall amount to 365 days from the date of vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 365 days from the 22nd day after it was administered in full.
+- 1.2 The period during which vaccinated residents of socio-medical institutions are exempt from the requirement to wear a mask (Art. 6 para. 5 let. a) shall amount to 365 days from the date of vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 365 days from the 22nd day after it was administered in full.
+- 1.3 The period during which persons who have been vaccinated are exempt from contact quarantine (Art. 7 para. 2 let. a) shall amount to 120 days from the date of vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 120 days from the 22nd day after it was administered in full.
 
 ## 2 Persons who have recovered
 
-Residents of socio-medical institutions who have recovered are exempt from the requirement to wear a mask (Art. 6 para. 5 let. b) and persons who have recovered are exempt from contact quarantine (Art. 7 para. 2 let. b) for the following periods:
-
-- a. when based on a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test for specialist use or a laboratory immunological analysis for Sars-CoV-2 antigens: from the 11th to the 365th day after confirmation of infection;
-- b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^70]: for the term of validity of the certificate concerned.
+- 2.1 Residents of socio-medical institutions who have recovered are exempt from the requirement to wear a mask (Art. 6 para. 5 let. b) for the following periods:
+- a. when based on a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use or a laboratory immunological analysis for Sars-CoV-2 antigens: from the 11th to the 365th day after confirmation of infection;
+- b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^72]: for the term of validity of the certificate concerned.
+- 2.2 Persons who have recovered are exempt from contact quarantine (Art. 7 para. 2 let. a) for the following period: from the 6th to the 120th day following confirmation of infection based on a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use or a laboratory immunological analysis for Sars-CoV-2 antigens.
 
 Annex 3
 
@@ -613,7 +612,7 @@ Annex 3
 
 The legislation below is amended as follows:
 
-...[^71]
+...[^73]
 
 Annex 4
 
@@ -652,57 +651,59 @@ Medical reasons why a person may not be able to receive a vaccine are as follows
 [^15]: Inserted by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
 [^16]: Inserted by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate) (AS 2021 813). Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
 [^17]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^18]: SR 818.101.24
-[^19]: Amended by Annex No 1 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^20]: Inserted by Annex No 1 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^21]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^22]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^23]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^24]: In force since 10 Jan. 2022 (AS 2021 813 No VI para. 2).
-[^25]: SR 818.102.2
-[^26]: Inserted by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^27]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^28]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^29]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^30]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^31]: Repealed by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), with effect from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^32]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^33]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^34]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^35]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), (AS 2021 542). Repealed by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), with effect from 6 Dec. 2021 (AS 2021 813).
-[^36]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^37]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^18]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
+[^19]: SR 818.101.24
+[^20]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
+[^21]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
+[^22]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^23]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^24]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^25]: In force since 10 Jan. 2022 (AS 2021 813 No VI para. 2).
+[^26]: SR 818.102.2
+[^27]: Inserted by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^28]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^29]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^30]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^31]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^32]: Repealed by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), with effect from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^33]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^34]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^35]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^36]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), (AS 2021 542). Repealed by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), with effect from 6 Dec. 2021 (AS 2021 813).
+[^37]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
 [^38]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
 [^39]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^40]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^41]: Inserted by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^42]: Repealed by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^43]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), (AS 2021 542).
-[^44]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^45]: SR 192.12
-[^46]: Inserted by No 1 of the O of 17 Dec. 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^47]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), (AS 2021 542). Amended by No I of the O of 17 Dec. 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^48]: SR 419.1
-[^49]: SR 142.20
-[^50]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^51]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^52]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^40]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^41]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^42]: Inserted by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^43]: Repealed by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^44]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), (AS 2021 542).
+[^45]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^46]: SR 192.12
+[^47]: Inserted by No 1 of the O of 17 Dec. 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^48]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), (AS 2021 542). Amended by No I of the O of 17 Dec. 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^49]: SR 419.1
+[^50]: SR 142.20
+[^51]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^52]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
 [^53]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^54]: SR 818.101.24
-[^55]: SR 822.11
-[^56]: SR 832.20
-[^57]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^58]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^59]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^60]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^61]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
-[^62]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate) (AS 2021 542). Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
-[^63]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate) (AS 2021 542). Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^64]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^65]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^66]: AS 2021 297
-[^67]: Inserted by Annex No 2 of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
-[^68]: SR 811.11
-[^69]: SR 818.102.2
-[^70]: SR 818.102.2
-[^71]: The amendments may be consulted under AS 2021 379.
+[^54]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^55]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
+[^56]: SR 818.101.24
+[^57]: SR 822.11
+[^58]: SR 832.20
+[^59]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^60]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^61]: Amended by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), in force from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^62]: Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^63]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 24 Jan. 2022 (AS 2021 542).
+[^64]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate) (AS 2021 542). Amended by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate), in force from 6 Dec. 2021 until 24 Jan. 2022 (AS 2021 813).
+[^65]: Inserted by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate) (AS 2021 542). Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^66]: Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^67]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^68]: AS 2021 297
+[^69]: Inserted by Annex No 2 of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 17 Dec 2021 (Mask Requirement at Upper-Secondary Level, Restrictions on Access to Persons with a Vaccination or Recovery Certificate, Restrictions on Private Events. Requirement to Work from Home, Requirements at Tertiary Level and in CET), in force from 20 Dec. 2021 to 24 Jan. 2022 (AS 2021 882).
+[^70]: SR 811.11
+[^71]: SR 818.102.2
+[^72]: SR 818.102.2
+[^73]: The amendments may be consulted under AS 2021 379.
