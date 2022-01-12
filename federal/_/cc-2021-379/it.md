@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2022-01-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220110/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220110-it-xml-1.xml"
+version: "2022-01-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220113/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220113-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 10 gennaio 2022) (Stato 10 gennaio 2022)
+del 23 giugno 2021 (Stato 13 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -110,80 +110,77 @@ Sentita l’autorità cantonale competente, gli istituti medico-sociali possono 
 
 # Sezione 3: Provvedimenti concernenti la quarantena dei contatti e l’isolamento
 
-###### Art. 7 Ordine della quarantena dei contatti
+###### Art. 7[^18] Ordine della quarantena dei contatti
 
 <sup>1</sup>
 
-L’autorità cantonale competente sottopone alla quarantena dei contatti le persone che in una delle circostanze temporali seguenti hanno avuto un contatto stretto con:
+L’autorità cantonale competente sottopone alla quarantena dei contatti le persone che in una delle circostanze temporali seguenti vivevano nella stessa economia domestica o hanno similmente avuto un contatto regolare e stretto con:
 
-- a. una persona il cui contagio con il SARS-CoV-2 è confermato o probabile e sintomatico: nelle 48 ore prima della comparsa dei sintomi e fino a dieci giorni dopo;
-- b. una persona il cui contagio con il SARS-CoV-2 è confermato e asintomatico: nelle 48 ore prima del prelievo del campione e fino all’isolamento della persona.
+- a. una persona il cui contagio con il SARS-CoV-2 è confermato o probabile e che è sintomatica: nelle 48 ore prima della comparsa dei sintomi e fino a cinque giorni dopo;
+- b. una persona il cui contagio con il SARS-CoV-2 è confermato e che è asintomatica: nelle 48 ore prima del prelievo del campione e fino all’isolamento della persona.
 
 <sup>2</sup>
 
 Sono esentate dalla quarantena dei contatti le persone che:
 
-- a. possono provare di essere vaccinate contro il COVID-19: per il lasso tempo stabilito nell’allegato 2;
+- a. possono provare di essere state vaccinate contro il COVID-19: per i vaccini e il lasso di tempo stabiliti nell’allegato 2;
 - b. possono provare di essere state contagiate dal SARS-CoV-2 e sono considerate guarite: per il lasso di tempo stabilito nell’allegato 2;
 - c. svolgono un’attività che è di grande importanza per la società e per la quale vi è una grave mancanza di personale: durante l’esercizio dell’attività professionale e lungo il tragitto per andare al lavoro.
 
-<sup>3</sup> L’allegato 2 disciplina quali persone sono considerate vaccinate ai sensi del capoverso 2 lettera a.
+<sup>3</sup>
 
-<sup>4</sup>
+L’autorità cantonale competente può esentare dalla quarantena dei contatti durante l’esercizio dell’attività professionale e lungo il tragitto per andare al lavoro determinate persone o categorie di persone, purché lavorino in aziende che dispongono di un piano di test che garantisce che:
 
-Sono esentate dalla quarantena dei contatti durante l’esercizio dell’attività professionale e lungo il tragitto per andare al lavoro le persone che lavorano in aziende che dispongono di un piano di test che soddisfa i seguenti requisiti:
+- a. i collaboratori abbiano un accesso semplice ai test e siano informati regolarmente sui vantaggi dei test;
+- b. i collaboratori possano sottoporsi a un test almeno una volta alla settimana;
+- c. siano soddisfatte le condizioni per l’assunzione delle spese dei test da parte della Confederazione secondo l’allegato 6 numeri 3.1 e 3.2 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^19].
 
-- a. il piano garantisce ai dipendenti un accesso semplice ai test e prevede d’informarli regolarmente sui vantaggi dei test;
-- b. i dipendenti possono sottoporsi a un test almeno una volta alla settimana;
-- c. sono soddisfatte le condizioni per l’assunzione delle spese dei test da parte della Confederazione secondo l’allegato 6 numeri 3.1 e 3.2 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^18].
+<sup>4</sup> Al di fuori della loro abitazione o del loro alloggio, le persone di cui ai capoversi 2 lettera c e 3 devono portare una mascherina facciale e rispettare la distanza obbligatoria dalle altre persone. Al di fuori dell’attività professionale e del tragitto per andare al lavoro, devono attenersi alla quarantena dei contatti.
 
-<sup>5</sup> Al di fuori dell’attività professionale e lungo il tragitto per andare al lavoro, le persone di cui al capoverso 4 devono attenersi alla quarantena dei contatti.
-
-<sup>6</sup>
+<sup>5</sup>
 
 In casi motivati, per determinate persone o categorie di persone l’autorità cantonale competente può:
 
-- a. autorizzare altre deroghe alla quarantena dei contatti oppure concedere agevolazioni;
-- b. prevedere una quarantena dei contatti in casi diversi da quelli di cui al capoverso 1 o anche se sono soddisfatte le condizioni di cui ai capoversi 2 e 4, se necessario per impedire la diffusione del COVID-19.
+- a. autorizzare altre deroghe alla quarantena dei contatti, concedere agevolazioni o revocare anticipatamente la quarantena dei contatti;
+- b. ordinare una quarantena dei contatti più lunga;
+- c. prevedere una quarantena dei contatti nonostante le condizioni di cui al capoverso 1 non siano soddisfatte o le condizioni di cui ai capoversi 2 lettera c o 3 siano soddisfatte.
 
-<sup>7</sup> Informa l’UFSP in merito ai provvedimenti adottati nei confronti di categorie di persone secondo il capoverso 6.
+<sup>6</sup> Informa l’UFSP in merito ai provvedimenti adottati nei confronti di categorie di persone secondo il capoverso 5.
 
-###### Art. 8 Durata e conclusione anticipata della quarantena dei contatti
+###### Art. 8[^20] Durata della quarantena dei contatti
 
-<sup>1</sup> La quarantena dei contatti dura dieci giorni a decorrere dall’ultimo contatto stretto avuto con una persona di cui all’articolo 7 capoverso 1.
+<sup>1</sup> La quarantena dei contatti dura cinque giorni a decorrere dall’ultimo contatto stretto avuto con una persona di cui all’articolo 7 capoverso 1.
 
-<sup>2</sup>
+<sup>2</sup> Sono fatti salvi ordini diversi dell’autorità cantonale competente secondo l’articolo 7 capoverso 5.
 
-Le persone sottoposte alla quarantena dei contatti possono concluderla anticipatamente se sono adempiute le seguenti condizioni:
+###### Art. 9[^21] Isolamento
 
-- a.
-  la persona presenta all’autorità cantonale competente il risultato negativo di una delle seguenti analisi, purché l’analisi sia stata eseguita al più presto il settimo giorno di quarantena:
-  - 1. analisi di biologia molecolare per il SARS-CoV-2,
-  - 2.[^19] test rapido SARS-CoV-2 per uso professionale,
-  - 3.[^20] analisi immunologica di laboratorio degli antigeni SARS-CoV-2;
-- b. l’autorità cantonale competente acconsente alla conclusione anticipata della quarantena.
+<sup>1</sup> L’autorità cantonale competente ordina un isolamento di cinque giorni alle persone malate di COVID-19 o contagiate dal SARS-CoV-2.
 
-<sup>3</sup> Le persone a partire dai 12 anni che concludono anticipatamente la quarantena dei contatti secondo il capoverso 2 devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone al di fuori del proprio domicilio o del proprio alloggio sino al giorno in cui sarebbe dovuta durare la quarantena.
-
-###### Art. 9 Isolamento
-
-<sup>1</sup> L’autorità cantonale competente ordina un isolamento di dieci giorni alle persone malate di COVID-19 o contagiate dal SARS-CoV-2.
-
-<sup>2</sup> Se la persona mostra sintomi particolarmente gravi o soffre di una grave immunosoppressione, l’autorità cantonale competente può ordinare un isolamento più lungo.
+<sup>2</sup> Se la persona mostra sintomi particolarmente gravi o è fortemente immunosoppressa, l’autorità cantonale competente può ordinare un isolamento più lungo.
 
 <sup>3</sup>
 
-L’isolamento inizia a decorrere:
+La durata dell’isolamento inizia a decorrere:
 
 - a. dal giorno in cui si manifestano i sintomi;
-- b. se la persona ammalata di COVID-19 o contagiata dal SARS-CoV-2 è asintomatica: dal giorno in cui si è sottoposta al test.
+- b. se la persona che si è ammalata di COVID-19 o si è contagiata con il SARS-CoV-2 è asintomatica: dal giorno di esecuzione del test.
 
 <sup>4</sup>
 
-L’autorità cantonale competente revoca l’isolamento al più presto dopo dieci giorni se la persona in isolamento:
+L’autorità cantonale competente revoca l’isolamento al più presto dopo cinque giorni se la persona in isolamento:
 
 - a. è priva di sintomi da almeno 48 ore; o
 - b. continua a presentare sintomi, ma di entità tale da non giustificare più la prosecuzione dell’isolamento.
+
+<sup>5</sup>
+
+L’autorità cantonale competente può esentare dall’isolamento durante l’esercizio dell’attività professionale e lungo il tragitto per andare al lavoro determinate persone o categorie di persone se sono soddisfatte le seguenti condizioni:
+
+- a. le persone svolgono un’attività che è di grande importanza per la società e per la quale vi è una grave mancanza di personale;
+- b. per l’attività vige un piano di protezione che impedisce con provvedimenti opportuni una trasmissione del SARS-CoV-2 da queste persone ad altre.
+
+<sup>6</sup> Al di fuori della loro abitazione o del loro alloggio, le persone esentate dall’isolamento di cui al capoverso 5 devono portare una mascherina facciale e rispettare la distanza obbligatoria dalle altre persone. Al di fuori dell’attività professionale e del tragitto per andare al lavoro, devono attenersi all’isolamento.
 
 # Sezione 4: Provvedimenti concernenti le strutture accessibili al pubblico e le manifestazioni
 
@@ -199,15 +196,15 @@ Il piano di protezione deve prevedere i seguenti provvedimenti:
 - b. provvedimenti concernenti il rispetto dell’obbligo di portare una mascherina facciale secondo l’articolo 6;
 - c. il rilevamento dei dati di contatto delle persone presenti secondo l’articolo 11, ove la presente ordinanza lo prescriva;
 - d. rovvedimenti concernenti le persone che secondo l’articolo 6 capoverso 2 non devono portare una mascherina facciale;
-- e.[^21] provvedimenti concernenti il rispetto della distanza, a meno che l’accesso sia limitato alle persone provviste di un certificato di vaccinazione, guarigione o test o limitato ulteriormente.[^22]
+- e.[^22] provvedimenti concernenti il rispetto della distanza, a meno che l’accesso sia limitato alle persone provviste di un certificato di vaccinazione, guarigione o test o limitato ulteriormente.[^23]
 
 <sup>3</sup>
 
-Se l’accesso è limitato alle persone con un certificato di vaccinazione, guarigione o test o limitato ulteriormente, il piano di protezione deve contenere anche i seguenti provvedimenti:[^23]
+Se l’accesso è limitato alle persone con un certificato di vaccinazione, guarigione o test o limitato ulteriormente, il piano di protezione deve contenere anche i seguenti provvedimenti:[^24]
 
 - a. provvedimenti per l’attuazione della limitazione dell’accesso;
-- b. provvedimenti concernenti le persone con un certificato di deroga COVID-19 secondo l’articolo 21*a* dell’ordinanza sui certificati COVID-19 del 4 giugno 2021[^24].
-- c.[^25] provvedimenti concernenti le persone provviste di un certificato di cui all’articolo 3*a* capoverso 4 attestante che non possono farsi vaccinare per un motivo medico.[^26]
+- b. provvedimenti concernenti le persone con un certificato di deroga COVID-19 secondo l’articolo 21*a* dell’ordinanza sui certificati COVID-19 del 4 giugno 2021[^25].
+- c.[^26] provvedimenti concernenti le persone provviste di un certificato di cui all’articolo 3*a* capoverso 4 attestante che non possono farsi vaccinare per un motivo medico.[^27]
 
 <sup>4</sup> Le prescrizioni secondo i capoversi 2 e 3 sono precisate nell’allegato 1.
 
@@ -229,23 +226,23 @@ Per strutture della ristorazione, bar e club nei quali la consumazione avviene s
 
 - a. i gestori devono limitare l’accesso ai luoghi chiusi a persone con un certificato di vaccinazione o guarigione. I gestori devono provvedere a un’aerazione efficace dei locali. Per gli ospiti vige l’obbligo di stare seduti, salvo che l’accesso sia limitato a persone provviste sia di un certificato di vaccinazione o guarigione sia di un certificato di test;
 - b. i gestori possono limitare l’accesso alle aree esterne a persone con un certificato di vaccinazione, guarigione o test o limitarlo ulteriormente. Se un gestore non prevede una limitazione dell’accesso alle aree esterne, tra i gruppi di ospiti deve essere rispettata la distanza necessaria o devono essere installate barriere efficaci;
-- c. se l’area esterna di una struttura della ristorazione, un bar o un club si trova sull’area di una manifestazione con limitazione dell’accesso, tale limitazione si applica anche all’area esterna della struttura della ristorazione, del bar o del club.[^27]
+- c. se l’area esterna di una struttura della ristorazione, un bar o un club si trova sull’area di una manifestazione con limitazione dell’accesso, tale limitazione si applica anche all’area esterna della struttura della ristorazione, del bar o del club.[^28]
 
-<sup>2</sup> *...*[^28]
+<sup>2</sup> *...*[^29]
 
-<sup>3</sup> Le mense aziendali, le strutture della ristorazione nella zona di transito degli aeroporti nonché in strutture sociali, in particolare nei centri di consulenza, possono rinunciare a limitare l’accesso, a condizione che prevedano misure di protezione adeguate, segnatamente il rispetto della distanza obbligatoria tra gli ospiti o i gruppi di ospiti e l’obbligo di stare seduti durante la consumazione.[^29]
+<sup>3</sup> Le mense aziendali, le strutture della ristorazione nella zona di transito degli aeroporti nonché in strutture sociali, in particolare nei centri di consulenza, possono rinunciare a limitare l’accesso, a condizione che prevedano misure di protezione adeguate, segnatamente il rispetto della distanza obbligatoria tra gli ospiti o i gruppi di ospiti e l’obbligo di stare seduti durante la consumazione.[^30]
 
-<sup>4</sup> ...[^30]
+<sup>4</sup> ...[^31]
 
-###### Art. 13[^31] Disposizioni particolari per le discoteche e le sale da ballo e per le strutture culturali, ricreative, per il tempo libero e sportive
+###### Art. 13[^32] Disposizioni particolari per le discoteche e le sale da ballo e per le strutture culturali, ricreative, per il tempo libero e sportive
 
 <sup>1</sup> Le discoteche e le sale da ballo devono limitare l’accesso alle persone provviste sia di un certificato di vaccinazione o guarigione sia di un certificato di test. Devono inoltre registrare i dati di contatto degli ospiti.
 
 <sup>2</sup> Nelle strutture culturali, ricreative, per il tempo libero e sportive accessibili al pubblico nelle quali non sono rese accessibili ai visitatori esclusivamente le aree esterne, l’accesso deve essere limitato a persone con un certificato di vaccinazione o guarigione. Tali strutture possono limitare l’accesso a chi è provvisto sia di un certificato di vaccinazione o guarigione sia di un certificato di test.
 
-###### Art. 14[^32] Manifestazioni all’aperto
+###### Art. 14[^33] Manifestazioni all’aperto
 
-<sup>1</sup> Alle manifestazioni all’aperto l’accesso deve essere limitato alle persone con un certificato di vaccinazione, di guarigione o di test. Gli organizzatori possono anche limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione o limitarlo ulteriormente.[^33]
+<sup>1</sup> Alle manifestazioni all’aperto l’accesso deve essere limitato alle persone con un certificato di vaccinazione, di guarigione o di test. Gli organizzatori possono anche limitare l’accesso a chi è provvisto di un certificato di vaccinazione o guarigione o limitarlo ulteriormente.[^34]
 
 <sup>2</sup>
 
@@ -256,11 +253,11 @@ Per strutture della ristorazione, bar e club nei quali la consumazione avviene s
 
 <sup>3</sup> Alle manifestazioni nella cerchia familiare e degli amici (manifestazioni private) a cui partecipano fino a 50 persone e che si svolgono all’aperto ma non in strutture accessibili al pubblico è possibile rinunciare alla limitazione dell’accesso e all’elaborazione e attuazione di un piano di protezione; si applica solamente l’articolo 4.
 
-###### Art. 14a[^34]
+###### Art. 14a[^35]
 
-###### Art. 15[^35] Manifestazioni in luoghi chiusi
+###### Art. 15[^36] Manifestazioni in luoghi chiusi
 
-<sup>1</sup> Alle manifestazioni in luoghi chiusi l’accesso deve essere limitato a persone con un certificato di vaccinazione o guarigione. Gli organizzatori possono anche limitare l’accesso a chi è provvisto sia di un certificato di vaccinazione o guarigione sia di un certificato di test.[^36]
+<sup>1</sup> Alle manifestazioni in luoghi chiusi l’accesso deve essere limitato a persone con un certificato di vaccinazione o guarigione. Gli organizzatori possono anche limitare l’accesso a chi è provvisto sia di un certificato di vaccinazione o guarigione sia di un certificato di test.[^37]
 
 <sup>2</sup>
 
@@ -272,28 +269,28 @@ A manifestazioni religiose, funerali, manifestazioni svolte nel quadro delle ord
 - d. l’organizzatore elabora un piano di protezione secondo l’articolo 10 e lo attua;
 - e. l’organizzatore rileva i dati di contatto delle persone presenti;
 
-<sup>3</sup> Alle manifestazioni private con 30 persone al massimo che si svolgono in luoghi chiusi di strutture non accessibili al pubblico è possibile rinunciare all’elaborazione e attuazione di un piano di protezione. Se non sono presenti più di 10 persone è possibile rinunciare anche alla limitazione dell’accesso; in tal caso si applica solamente l’articolo 4.[^37]
+<sup>3</sup> Alle manifestazioni private con 30 persone al massimo che si svolgono in luoghi chiusi di strutture non accessibili al pubblico è possibile rinunciare all’elaborazione e attuazione di un piano di protezione. Se non sono presenti più di 10 persone è possibile rinunciare anche alla limitazione dell’accesso; in tal caso si applica solamente l’articolo 4.[^38]
 
-###### Art. 16 Disposizioni particolari per grandi manifestazioni[^38]
+###### Art. 16 Disposizioni particolari per grandi manifestazioni[^39]
 
 <sup>1</sup> Chi vuole svolgere una manifestazione con più di 1000 persone, siano esse visitatori o partecipanti (grandi manifestazioni), necessita di un’autorizzazione dell’autorità cantonale competente.
 
 <sup>2</sup>
 
-L’autorizzazione è concessa se:[^39]
+L’autorizzazione è concessa se:[^40]
 
 - a. si può presumere che la situazione epidemiologica nel Cantone o nella regione interessata permetterà lo svolgimento;
 - b.
   si può presumere che al momento dello svolgimento della manifestazione il Cantone disporrà delle capacità necessarie per:
   - 1. identificare e informare le persone sospette contagiate secondo l’articolo 33 LEp,
   - 2. garantire un’assistenza sanitaria senza restrizioni sia ai pazienti COVID-19 sia agli altri pazienti; questo significa che possono essere eseguiti anche interventi non urgenti dal punto di vista medico;
-- c.[^40] l’organizzatore presenta un piano di protezione secondo l’articolo 10.
+- c.[^41] l’organizzatore presenta un piano di protezione secondo l’articolo 10.
 
 <sup>3</sup> Se una grande manifestazione si svolge in due o più Cantoni, è richiesta l’autorizzazione di ciascun Cantone. I Cantoni coordinano tra di loro le procedure.
 
 <sup>4</sup> Chi intende svolgere più manifestazioni dello stesso tipo nella stessa struttura può farne richiesta in un’unica domanda.
 
-<sup>4bis</sup> L’autorità cantonale competente può accordare deroghe alla limitazione dell’accesso per manifestazioni sportive all’aperto che si svolgono su percorsi più lunghi o su percorsi in terreno aperto e per le quali, a causa delle peculiarità locali, non sono possibili né controlli all’ingresso né sbarramenti. [^41]
+<sup>4bis</sup> L’autorità cantonale competente può accordare deroghe alla limitazione dell’accesso per manifestazioni sportive all’aperto che si svolgono su percorsi più lunghi o su percorsi in terreno aperto e per le quali, a causa delle peculiarità locali, non sono possibili né controlli all’ingresso né sbarramenti. [^42]
 
 <sup>5</sup>
 
@@ -302,13 +299,13 @@ Il Cantone revoca un’autorizzazione o emana ulteriori restrizioni se:
 - a. la situazione epidemiologica peggiora a tal punto che lo svolgimento della manifestazione non è più possibile, segnatamente perché le capacità necessarie secondo il capoverso 2 lettera b non possono più essere garantite; o
 - b. l’organizzatore non ha rispettato le misure previste nel piano di protezione in una manifestazione già svolta e non può garantirne il rispetto in futuro.
 
-###### Art. 17[^42]
+###### Art. 17[^43]
 
-###### Art. 18[^43] Disposizioni particolari per le fiere specialistiche e le fiere aperte al pubblico
+###### Art. 18[^44] Disposizioni particolari per le fiere specialistiche e le fiere aperte al pubblico
 
 Alle fiere specialistiche e alle fiere aperte al pubblico si applica quanto segue:
 
-- a.[^44] se la fiera non si svolge esclusivamente all’aperto, si deve limitare l’accesso alle persone con un certificato di vaccinazione o guarigione; gli organizzatori possono limitare l’accesso alle persone provviste sia di un certificato di vaccinazione o guarigione sia di un certificato di test;
+- a.[^45] se la fiera non si svolge esclusivamente all’aperto, si deve limitare l’accesso alle persone con un certificato di vaccinazione o guarigione; gli organizzatori possono limitare l’accesso alle persone provviste sia di un certificato di vaccinazione o guarigione sia di un certificato di test;
 - b. l’organizzatore deve elaborare e attuare un piano di protezione secondo l’articolo 10;
 - c. se al giorno sono presenti più di 1000 persone, siano esse visitatori o partecipanti, le fiere necessitano di un’autorizzazione dell’autorità cantonale competente; si applicano le condizioni di autorizzazione e di revoca di cui all’articolo 16 capoversi 2, 4 e 5.
 
@@ -320,27 +317,27 @@ Le seguenti manifestazioni non sono soggette ad alcuna limitazione del numero di
 
 - a. le assemblee degli organi legislativi federali, cantonali e comunali;
 - b. le assemblee inderogabili di enti di diritto pubblico;
-- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^45] sullo Stato ospite;
-- d.[^46] dibattimenti davanti ad autorità di conciliazione e ad autorità giudiziarie.
+- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^46] sullo Stato ospite;
+- d.[^47] dibattimenti davanti ad autorità di conciliazione e ad autorità giudiziarie.
 
 <sup>2</sup> Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono applicabili gli articoli 10 e 11.
 
 <sup>3</sup> Alle manifestazioni di cui ai capoversi 1 e 2 non si applicano gli articoli 14–17.
 
-###### Art. 19a[^47] Disposizioni particolari per il settore universitario, la formazione professionale superiore e la formazione continua
+###### Art. 19a[^48] Disposizioni particolari per il settore universitario, la formazione professionale superiore e la formazione continua
 
 Per le seguenti offerte e attività di formazione di base e continua, l’accesso deve essere limitato alle persone provviste di un certificato di vaccinazione, guarigione o test:
 
 - a. le attività di insegnamento e ricerca degli studi di bachelor e master nonché di dottorato come pure gli esami presso le istituzioni del settore universitario;
 - b. le attività di insegnamento di cicli di formazione e degli studi postdiploma riconosciuti a livello federale delle scuole specializzate superiori come pure gli esami presso le scuole specializzate superiori;
 - c. gli esami federali di professione e gli esami professionali federali superiori;
-- d. gli esami nell’ambito di offerte di formazione continua secondo l’articolo 3 lettera a della legge federale del 20 giugno 2014[^48] sulla formazione continua (LFCo);
+- d. gli esami nell’ambito di offerte di formazione continua secondo l’articolo 3 lettera a della legge federale del 20 giugno 2014[^49] sulla formazione continua (LFCo);
 - e. i corsi di formazione continua ordinati dalle autorità;
 - f. i corsi di preparazione agli esami federali;
 - g. le offerte nell’ambito dell’acquisizione di competenze di base secondo l’articolo 13 LFCo;
-- h. le offerte volte ad adempiere i criteri d’integrazione di cui all’articolo 58*a* della legge federale del 16 dicembre 2005[^49] sugli stranieri e la loro integrazione.
+- h. le offerte volte ad adempiere i criteri d’integrazione di cui all’articolo 58*a* della legge federale del 16 dicembre 2005[^50] sugli stranieri e la loro integrazione.
 
-###### Art. 20[^50] Disposizioni particolari per le attività sportive o culturali
+###### Art. 20[^51] Disposizioni particolari per le attività sportive o culturali
 
 <sup>1</sup>
 
@@ -377,13 +374,13 @@ Le seguenti persone provviste di un certificato di vaccinazione, guarigione o te
 
 <sup>6</sup> Per le attività sportive e culturali deve essere elaborato o attuato un piano di protezione soltanto se le attività sono svolte in gruppi di più di cinque persone. Alle persone che svolgono le attività in un rapporto d’impiego si applicano le prescrizioni di cui all’articolo 25.
 
-###### Art. 21[^51] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
+###### Art. 21[^52] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
 
 Per le attività di organizzazioni o istituzioni di animazione socioculturale dell’infanzia e della gioventù svolte con bambini e giovani al di sotto di 16 anni vige unicamente l’obbligo di elaborare e attuare un piano di protezione secondo l’articolo 10. Nel piano di protezione sono definite le attività consentite.
 
 ###### Art. 22 Agevolazioni da parte dei Cantoni
 
-L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 10 capoversi 2–4 se:[^52]
+L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 10 capoversi 2–4 se:[^53]
 
 - a. lo impongono interessi pubblici preponderanti;
 - b. nel Cantone o nella regione interessata la situazione epidemiologica lo consente; e
@@ -415,7 +412,7 @@ I gestori e gli organizzatori devono:
 
 # Sezione 5: Provvedimenti di protezione dei lavoratori
 
-###### Art. 25[^53] Provvedimenti di prevenzione
+###### Art. 25[^54] Provvedimenti di prevenzione
 
 <sup>1</sup> I datori di lavoro devono prevedere e attuare i provvedimenti necessari per garantire che i lavoratori possano rispettare le raccomandazioni dell’UFSP concernenti l’igiene e il distanziamento.
 
@@ -432,18 +429,18 @@ Nei luoghi chiusi, compresi i veicoli, in cui si trova più di una persona, ogni
 
 Sono autorizzati a verificare se i loro lavoratori possiedono un certificato di vaccinazione, guarigione o test alle seguenti condizioni:
 
-- a. la verifica serve soltanto a stabilire misure di protezione opportune o all’attuazione del piano di test di cui all’articolo 7 capoverso 4;
+- a.[^55] la verifica serve soltanto a stabilire misure di protezione opportune o all’attuazione del piano di test di cui all’articolo 7 capoverso 3;
 - b. il risultato della verifica non è utilizzato per altri scopi;
 - c. la verifica e i provvedimenti risultanti sono documentati per scritto;
 - d. sono sentiti preventivamente i lavoratori o i loro rappresentanti.
 
 <sup>5</sup> I datori di lavoro sono tenuti a garantire che i lavoratori adempiano da casa i loro obblighi lavorativi, qualora per la natura dell’attività ciò sia possibile e attuabile senza un onere sproporzionato. Adottano provvedimenti organizzativi e tecnici idonei a tal fine.
 
-<sup>6</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^54].
+<sup>6</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^56].
 
 ###### Art. 26 Esecuzione, controlli e obblighi di collaborazione
 
-<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^55] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^56] sull’assicurazione contro gli infortuni.
+<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^57] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^58] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Le autorità esecutive competenti possono effettuare in ogni momento e senza preavviso controlli nelle strutture e nei luoghi.
 
@@ -470,20 +467,20 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 È punito con la multa chi:
 
-- a.[^57] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta una delle seguenti disposizioni: articolo 10 capoversi 1–3, 12, 13, 14 capoversi 1 e 2, 15, 18 lettere a e b, 19*a* nonché 20 capoversi 2, 3 e 5;
+- a.[^59] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta una delle seguenti disposizioni: articolo 10 capoversi 1–3, 12, 13, 14 capoversi 1 e 2, 15, 18 lettere a e b, 19*a* nonché 20 capoversi 2, 3 e 5;
 - b. in qualità di gestore o organizzatore intenzionalmente o per negligenza tratta i dati di contatto rilevati secondo l’articolo 11 per altri scopi o li conserva per più di 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura in violazione dell’articolo 11 capoverso 3;
-- c.[^58] intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso con le limitazioni dell’accesso previste secondo gli articoli 14 capoversi 2 e 3 nonché 15 capoversi 2 e 3;
-- d.[^59] intenzionalmente svolge una grande manifestazione di cui all’articolo 16 capoverso 1 oppure svolge una grande fiera specialistica o una grande fiera aperta al pubblico di cui all’articolo 18 lettera c senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
-- e.[^60] in violazione degli articoli 5 capoverso 1, 6 capoverso 1 o 15 capoverso 2 lettera b, in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile una deroga secondo l’articolo 5 capoverso 1 o 6 capoverso 2;
-- f.[^61] *...*
-- g.[^62] intenzionalmente viola, in qualità di ospite di una struttura della ristorazione, l’obbligo di stare seduti secondo l’articolo 12 capoverso 1 lettera a;
-- h.[^63] intenzionalmente accede senza il certificato obbligatorio a una struttura o a una manifestazione.
+- c.[^60] intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso con le limitazioni dell’accesso previste secondo gli articoli 14 capoversi 2 e 3 nonché 15 capoversi 2 e 3;
+- d.[^61] intenzionalmente svolge una grande manifestazione di cui all’articolo 16 capoverso 1 oppure svolge una grande fiera specialistica o una grande fiera aperta al pubblico di cui all’articolo 18 lettera c senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
+- e.[^62] in violazione degli articoli 5 capoverso 1, 6 capoverso 1 o 15 capoverso 2 lettera b, in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile una deroga secondo l’articolo 5 capoverso 1 o 6 capoverso 2;
+- f.[^63] *...*
+- g.[^64] intenzionalmente viola, in qualità di ospite di una struttura della ristorazione, l’obbligo di stare seduti secondo l’articolo 12 capoverso 1 lettera a;
+- h.[^65] intenzionalmente accede senza il certificato obbligatorio a una struttura o a una manifestazione.
 
 # Sezione 8: Aggiornamento degli allegati
 
 ###### Art. 29
 
-<sup>1</sup> Il Dipartimento federale dell’interno aggiorna gli allegati 1, 2 e 4 secondo le conoscenze scientifiche più recenti.[^64]
+<sup>1</sup> Il Dipartimento federale dell’interno aggiorna gli allegati 1, 2 e 4 secondo le conoscenze scientifiche più recenti.[^66]
 
 <sup>2</sup> Aggiorna l’allegato 1 d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca e l’allegato 2 dopo aver sentito la Commissione federale per le vaccinazioni.
 
@@ -491,7 +488,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 ###### Art. 30 Modifica di un altro atto normativo
 
-L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^65] è abrogata.
+L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^67] è abrogata.
 
 ###### Art. 31 Modifica di altri atti normativi
 
@@ -499,13 +496,13 @@ La modifica di altri atti normativi è disciplinata nell’allegato 3.
 
 ###### Art. 32 Disposizione transitoria
 
-Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^66]</sup> restano valide sino al 30 giugno 2021.
+Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^68]</sup> restano valide sino al 30 giugno 2021.
 
-###### Art. 32a[^67] Disposizione transitoria della modifica del 17 dicembre 2021
+###### Art. 32a[^69] Disposizione transitoria della modifica del 17 dicembre 2021
 
 <sup>1</sup> Fino al 24 gennaio 2022, le persone con un certificato attestante che, per motivi medici, non possono farsi vaccinare né testare possono accedere alle strutture o alle manifestazioni come le persone provviste sia di un certificato di vaccinazione o guarigione sia di un certificato di test. A queste persone non si applica la deroga all’obbligo della mascherina di cui all’articolo 6 capoverso 2 lettera i.
 
-<sup>2</sup> Il certificato deve essere rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^68] sulle professioni mediche.
+<sup>2</sup> Il certificato deve essere rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^70] sulle professioni mediche.
 
 ###### Art. 33 Entrata in vigore
 
@@ -567,7 +564,7 @@ Allegato 1
 
 Il piano di protezione prevede misure per quanto riguarda:
 
-- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^69] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
+- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^71] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
 - a<sup>bis</sup>. la verifica dell’identità di persone nel quadro dei controlli all’ingresso secondo la lettera a; questa deve avvenire mediante un documento d’identità appropriato con foto;
 - a<sup>ter</sup>.
   il trattamento di dati personali nel quadro dei controlli all’ingresso secondo la lettera a; in questo caso si applica quanto segue:
@@ -581,7 +578,7 @@ Il piano di protezione prevede misure per quanto riguarda:
 
 Allegato 2
 
-(art. 6 cpv. 5 e 6, 7 cpv. 2 e 3 nonché 29)
+(art. 6 cpv. 5 e 6, 7 cpv. 2 nonché 29)
 
 # Prescrizioni relative all’esenzione delle persone vaccinate o guarite dall’obbligo della mascherina e della quarantena dei contatti
 
@@ -594,14 +591,16 @@ Allegato 2
   - c. omologato secondo la Lista per l’uso di emergenza dell’OMS e che è stato interamente somministrato conformemente alle prescrizioni o alle raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. che presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata;
   - e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2<sup>bis</sup>, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
-- 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) e le persone vaccinate sono esentate dall’obbligo della quarantena dei contatti dopo la vaccinazione (art. 7 cpv. 2 lett. a) è di 365 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 365 giorni a partire dal 22° giorno dopo la vaccinazione.
+- 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) è di 365 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 365 giorni a partire dal 22° giorno dopo la vaccinazione.
+- 1.3 Il lasso di tempo durante il quale le persone vaccinate sono esentate dall’obbligo della quarantena dei contatti dopo la vaccinazione (art. 7 cpv. 2 lett. a) è di 120 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 120 giorni a partire dal 22° giorno dopo la vaccinazione.
 
 ## 2 Persone guarite
 
-Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) e le persone guarite sono esentate dall’obbligo della quarantena dei contatti (art. 7 cpv. 2 lett. b):
-
-- a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2, di test rapido SARS-CoV-2 per uso professionale o di analisi immunologica di laboratorio degli antigeni SARS-CoV-2: dall’11° al 365° giorno dalla conferma del contagio;
-- b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^70] sui certificati COVID-19: per la durata di validità del relativo certificato.
+- 2.1
+  Gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) durante il seguente lasso di tempo:
+  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2, di test rapido per il SARS-CoV-2 per uso professionale o di analisi immunologica di laboratorio degli antigeni SARS-CoV-2: dal 6° al 365° giorno dalla conferma del contagio;
+  - b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^72] sui certificati COVID-19: per la durata di validità del relativo certificato.
+- 2.2 Le persone guarite sono esentate dalla quarantena dei contatti (art. 7 cpv. 2 lett. b) dal 6° al 120° giorno dalla conferma del contagio mediante analisi di biologia molecolare per il rilevamento del SARS-CoV-2, test rapido per il SARS-CoV-2 per uso professionale o analisi immunologica di laboratorio degli antigeni SARS-CoV-2.
 
 Allegato 3
 
@@ -611,7 +610,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^71]
+...[^73]
 
 Allegato 4
 
@@ -651,57 +650,59 @@ e. gravi menomazioni psichiche che rendono generalmente impossibili una vaccinaz
 [^15]: Introdotta dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^16]: Introdotta dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato (RU 2021 813). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
 [^17]: Abrogati dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^18]: RS 818.101.24
-[^19]: Nuovo testo giusta l’all. n. 1 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
-[^20]: Introdotto dall’all. n. 1 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
-[^21]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^22]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^23]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^24]: RS 818.102.2
-[^25]: Introdotta dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^26]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021, il cpv. 3 lett. b dal 10 gen. 2022,al 24 gen. 2022 (RU 2021 813).
-[^27]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^28]: Abrogato dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^29]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^30]: Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^31]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^32]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^33]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^34]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 (RU 2021 813).
-[^35]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^36]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^18]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
+[^19]: RS 818.101.24
+[^20]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
+[^21]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
+[^22]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^23]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^24]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^25]: RS 818.102.2
+[^26]: Introdotta dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^27]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021, il cpv. 3 lett. b dal 10 gen. 2022,al 24 gen. 2022 (RU 2021 813).
+[^28]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^29]: Abrogato dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^30]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^31]: Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^32]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^33]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^34]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^35]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Abrogato dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), con effetto dal 6 dic. 2021 (RU 2021 813).
+[^36]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
 [^37]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
 [^38]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^39]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^39]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
 [^40]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^41]: Introdotto dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^42]: Abrogato dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), con effetto dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^43]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^44]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^45]: RS 192.12
-[^46]: Introdotta dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^47]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^48]: RS 419.1
-[^49]: RS 142.20
-[^50]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^51]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^52]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^41]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^42]: Introdotto dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^43]: Abrogato dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), con effetto dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^44]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^45]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^46]: RS 192.12
+[^47]: Introdotta dal n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^48]: Introdotto dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^49]: RS 419.1
+[^50]: RS 142.20
+[^51]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^52]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
 [^53]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^54]: RS 818.101.24
-[^55]: RS 822.11
-[^56]: RS 832.20
-[^57]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^58]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^59]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^60]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^61]: Abrogata dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
-[^62]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
-[^63]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^64]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^65]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^66]: RU 2021 297
-[^67]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
-[^68]: RS 811.11
-[^69]: RS 818.102.2
-[^70]: RS 818.102.2
-[^71]: Le mod. possono essere consultate alla RU 2021 379.
+[^54]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^55]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
+[^56]: RS 818.101.24
+[^57]: RS 822.11
+[^58]: RS 832.20
+[^59]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^60]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^61]: Nuovo testo giusta il n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), in vigore dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^62]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^63]: Abrogata dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 24 gen. 2022 (RU 2021 542).
+[^64]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) RU 2021 542). Nuovo testo giusta il n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato), in vigore dal 6 dic. 2021 al 24 gen. 2022 (RU 2021 813).
+[^65]: Introdotta dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19) (RU 2021 542). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^66]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^67]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^68]: RU 2021 297
+[^69]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 17 dic. 2021 (Obbligo della mascherina nelle scuole di livello secondario II, limitazioni dell’accesso alle persone con un certificato di vaccinazione o di guarigione, limitazioni per le manifestazioni private, obbligo di telelavoro, prescrizioni per il livello terziario e la formazione continua), in vigore dal 20 dic. 2021 al 24 gen. 2022 (RU 2021 882).
+[^70]: RS 811.11
+[^71]: RS 818.102.2
+[^72]: RS 818.102.2
+[^73]: Le mod. possono essere consultate alla RU 2021 379.
