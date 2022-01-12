@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "BaB 162.110"
 title: "Reglement zur Anstellungsordnung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207966/de"
+version: "2022-01-13"
+source: "https://www.lexfind.ch/tolv/223222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5129"
 format: "pdf"
 ---
 
-Anstellungsordnung: Reglement
+Gemeindepersonal
 
 BaB 162.110
 
 Reglement zur Anstellungsordnung
-Vom 12. Januar 1999 (Stand 1. Juli 2021)
+Vom 12. Januar 1999 (Stand 13. Januar 2022)
 Der Bürgerrat der Stadt Basel erlässt in Ausführung von § 28 der Ordnung betreffend die Anstellungsverhältnisse bei der Bürgergemeinde der Stadt Basel (Anstellungsordnung, AO) vom 28. April
 1998 1) folgendes Reglement:
 
@@ -92,7 +92,7 @@ Haupttitel vor § 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 20
 
 1
 
-Anstellungsordnung: Reglement
+Gemeindepersonal
 
 § 4
 
@@ -173,7 +173,7 @@ und Mitarbeiter vorzusehen. 17)
 
 2
 
-Anstellungsordnung: Reglement
+Gemeindepersonal
 
 § 9 18)
 1
@@ -253,7 +253,7 @@ Aufgehoben am 20. August 2019, in Kraft seit 29. August 2019 (KB 24.08.2019)
 
 3
 
-Anstellungsordnung: Reglement
+Gemeindepersonal
 
 BaB 162.110
 
@@ -283,41 +283,31 @@ Form der Kündigung
 Die Kündigung hat in jedem Fall schriftlich zu erfolgen.
 Die Kündigung von öffentlich-rechtlichen Anstellungsverhältnissen seitens des Arbeitgebers erfolgt
 mittels einer Verfügung.
-1
-2
-
-7. 1. Verfahren bei ordentlicher Kündigung
-§ 13a 27)
-
-Verwarnung
-
-Sind die Leistungen ungenügend oder das Verhalten pflichtwidrig, jedoch nicht derart schwerwiegend, dass es beim ersten Vorfall zu einer sofortigen Kündigung des Arbeitsverhältnisses führt, müs sen die Mitarbeiterinnen und Mitarbeiter schriftlich verwarnt werden. Es muss ihnen eine ausreichende Frist zur Verbesserung eingeräumt werden.
-1
-
-§ 13b 28)
-
-Anhörung
-
-Vor der Verfügung einer Kündigung sind die Mitarbeiterinnen und Mitarbeiter schriftlich zu einer
-Anhörung einzuladen. Die Kündigung darf erst nach Durchführung der Anhörung erfolgen.
-2
-Bei Kündigung während der Probezeit muss keine Anhörung durchgeführt werden.
 3
-Bei der Einladung zur Anhörung ist darauf hinzuweisen, dass ein Beistand beigezogen werden kann.
-4
-Den Mitarbeiterinnen und Mitarbeitern steht es frei, auf die Anhörung zu verzichten.
+Die Verfügungsform gilt für die Kündigung in und nach der Probezeit und für die fristlose Kündigung. 27)
+1
+2
+
+7. 1. Verfahren bei Kündigung durch die Arbeitgeberin 28)
+§ 13a 29)
+
+Massnahme vor Aussprechen einer Kündigung 30)
+
+Wird nach Ablauf der Probezeit festgestellt, dass die Leistungen ungenügend sind oder das Verhalten
+pflichtwidrig ist, jedoch nicht derart schwerwiegend, dass es beim ersten Vorfall zu einer sofortigen
+Kündigung des Arbeitsverhältnisses führt, müssen die Mitarbeiterinnen und Mitarbeiter schriftlich
+verwarnt werden. Es muss ihnen eine ausreichende Frist zur Verbesserung eingeräumt werden. 31)
 1
 
-§ 14 29)
+§ 13b 32)
 
-Verfahren
+Rechtliches Gehör und Anhörung 33)
 
-8. Dahinfallen des Arbeitsverhältnisses (§ 13 AO)
-§ 15
-
-Erreichen der ordentlichen Altersgrenze
-
-Die ordentliche Altersgrenze wird grundsätzlich mit dem in der Bundesgesetzgebung über die Altersund Hinterlassenenversicherung festgelegten ordentlichen AHV-Alter erreicht. 30)
+Vor der Verfügung einer Kündigung ist den Mitarbeiterinnen und Mitarbeitern immer das rechtliche
+Gehör zu gewähren. 34)
+2
+Vor der Verfügung einer Kündigung sind die Mitarbeiterinnen oder die Mitarbeiter schriftlich zu einer Anhörung einzuladen mit dem Hinweis, dass sie eine Person nach freier Wahl als Beiständin oder
+als Beistand beiziehen können. Die Anhörung ist schriftlich festzuhalten. 35)
 1
 
 23)
@@ -328,37 +318,65 @@ Die ordentliche Altersgrenze wird grundsätzlich mit dem in der Bundesgesetzgebu
 28)
 29)
 30)
+31)
+32)
+33)
+34)
+35)
 
 § 11 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 12 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Haupttitel vor § 13 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 13 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Eingefügt am 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
 § 13a eingefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
 § 13b eingefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 14 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 15 Abs. 1 in der Fassung des BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
 
 4
 
-Anstellungsordnung: Reglement
+Gemeindepersonal
 
 BaB 162.110
 
-Sie verschiebt sich entsprechend, wenn die im betreffenden Fall anwendbare Pensionskassenregelung
-ein anderes ordentliches Rücktrittsalter vorsieht. 31)
+Bei einer Kündigung in der Probezeit und bei einer fristlosen Kündigung muss die Einladung zur
+Wahrung des rechtlichen Gehörs nicht schriftlich erfolgen. Die Wahrnehmung des rechtlichen Gehörs
+erfolgt ohne Beizug einer Person als Beiständin oder als Beistand. Die Wahrung des rechtlichen Gehörs ist schriftlich zu dokumentieren. 36)
+4
+Den Mitarbeiterinnen und Mitarbeitern steht es frei, auf die Anhörung zu verzichten.
+3
+
+§ 14 37)
+
+Verfahren
+
+8. Dahinfallen des Arbeitsverhältnisses (§ 13 AO)
+§ 15
+
+Erreichen der ordentlichen Altersgrenze
+
+Die ordentliche Altersgrenze wird grundsätzlich mit dem in der Bundesgesetzgebung über die Altersund Hinterlassenenversicherung festgelegten ordentlichen AHV-Alter erreicht. 38)
 2
+Sie verschiebt sich entsprechend, wenn die im betreffenden Fall anwendbare Pensionskassenregelung
+ein anderes ordentliches Rücktrittsalter vorsieht. 39)
+1
 
 § 16
 
 Fortsetzung des Arbeitsverhältnisses über die ordentliche Altersgrenze hinaus
 
-Liegt die ordentliche Altersgrenze aufgrund der im betreffenden Fall anwendbaren Pensionskassenregelung unterhalb des ordentlichen AHV-Alters, wird auf Gesuch hin das Arbeitsverhältnis über die ordentliche Altersgrenze hinaus bis längstens zum Erreichen des ordentlichen AHV-Alters fortgesetzt. 32)
+Liegt die ordentliche Altersgrenze aufgrund der im betreffenden Fall anwendbaren Pensionskassenregelung unterhalb des ordentlichen AHV-Alters, wird auf Gesuch hin das Arbeitsverhältnis über die ordentliche Altersgrenze hinaus bis längstens zum Erreichen des ordentlichen AHV-Alters fortgesetzt. 40)
 2
 Dieses Gesuch ist spätestens sechs Monate vor Erreichen der ordentlichen Altersgrenze an die für
 Abschluss und Auflösung des betreffenden Arbeitsvertrages zuständige Instanz zu richten, welche innert drei Monaten Beschluss fasst und diesen in Form einer rekursfähigen Verfügung eröffnet.
 1
 
-§ 17 33)
+§ 17 41)
 
 Fortsetzung des Arbeitsverhältnisses über das AHV-Alter hinaus
 
@@ -376,7 +394,7 @@ Bei Teilinvalidität wird das Arbeitsverhältnis der festgestellten Invalidität
 Falls bei einer Teilinvalidität aus betrieblichen Gründen das Arbeitsverhältnis weder fortgesetzt wer den kann noch eine Versetzung innerhalb der Bürgergemeinde möglich ist, muss eine allfällige Kündigung gemäss § 9 lit. b AO erfolgen.
 1
 
-§ 19 34)
+§ 19 42)
 1
 
 Befristung
@@ -389,10 +407,35 @@ Ein befristetes Arbeitsverhältnis endet ohne Kündigung.
 Durchschnittliche, wöchentliche Arbeitszeit
 
 Die durchschnittliche wöchentliche Arbeitszeit beträgt 42 Stunden. Einzelheiten regeln die Institutionsleitungen in Zusammenarbeit mit dem jeweiligen Leitungsausschuss. Die Bestimmungen sind an
-den Zentralen Personaldienst einzureichen, welche den Bürgerrat davon in Kenntnis setzt. 35)
-2
-Die tägliche Normalarbeitszeit beträgt ein Fünftel der durchschnittlichen wöchentlichen Arbeitszeit.
+den Zentralen Personaldienst einzureichen, welche den Bürgerrat davon in Kenntnis setzt. 43)
 1
+
+36)
+37)
+38)
+39)
+40)
+41)
+42)
+43)
+
+Fassung vom 14. Dezember 2021, in Kraft seit 13. Januar 2022 (KB 08.01.2022)
+§ 14 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 15 Abs. 1 in der Fassung des BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
+§ 15 Abs. 2 geändert durch BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
+§ 16 Abs. 1 in der Fassung des BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
+§ 17 geändert durch BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
+§ 19 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 20 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+
+5
+
+Gemeindepersonal
+2
+
+BaB 162.110
+
+Die tägliche Normalarbeitszeit beträgt ein Fünftel der durchschnittlichen wöchentlichen Arbeitszeit.
 
 § 21
 
@@ -413,41 +456,20 @@ gelten als verschobene Arbeitszeit.
 Anordnung und Leistung von Überzeitarbeit
 
 Die Vorgesetzten und die Mitarbeiterinnen und Mitarbeiter haben alles vorzukehren, damit möglichst
-wenig Überzeitarbeit geleistet werden muss. 36)
-1
-
-31)
-32)
-33)
-34)
-35)
-36)
-
-§ 15 Abs. 2 geändert durch BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
-§ 16 Abs. 1 in der Fassung des BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
-§ 17 geändert durch BB vom 14. 8. 2001 (wirksam seit 1. 1. 2002).
-§ 19 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 20 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 22 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-
-5
-
-Anstellungsordnung: Reglement
-
-BaB 162.110
-
+wenig Überzeitarbeit geleistet werden muss. 44)
+2
 Überzeitarbeit kann nur durch die dafür bezeichnete vorgesetzte Stelle angeordnet werden. Ist dies im
 Ausnahmefall nicht möglich, so ist die Genehmigung am folgenden Arbeitstag einzuholen.
-2
+1
 
 § 23
 
-Kompensation oder Auszahlung der Mehrarbeit 37)
+Kompensation oder Auszahlung der Mehrarbeit 45)
 
 Die Differenz zwischen der vertraglich vereinbarten und der geleisteten Arbeitszeit ist zu kompensieren. Die Kompensation hat möglichst innerhalb eines Kalenderjahres, bis spätestens jedoch bis am
-31. März des Folgejahres zu erfolgen. Vorbehalten bleiben besondere schriftliche Vereinbarungen. 38)
+31. März des Folgejahres zu erfolgen. Vorbehalten bleiben besondere schriftliche Vereinbarungen. 46)
 2
-Bei Teilzeitbeschäftigten ist in Ausnahmefällen eine Auszahlung zulässig. 39)
+Bei Teilzeitbeschäftigten ist in Ausnahmefällen eine Auszahlung zulässig. 47)
 3
 Wird gemäss § 16 Abs. 2 AO eine zusätzliche Ferienwoche gewährt, so kann weder eine Kompensa tion noch eine Auszahlung geltend gemacht werden.
 1
@@ -459,7 +481,7 @@ Zuschläge für Überzeitarbeit
 Für Überzeitarbeit wird ein Zeitzuschlag von 25%, an Sonn-, Feier- oder geplanten Ruhetagen ein
 Zeitzuschlag von 50% gewährt.
 2
-Die Mitarbeiterinnen und Mitarbeiter in den Lohnbereichen 4 bis 7 haben keinen Anspruch auf Überzeitzuschläge. 40)
+Die Mitarbeiterinnen und Mitarbeiter in den Lohnbereichen 4 bis 7 haben keinen Anspruch auf Überzeitzuschläge. 48)
 3
 Der Überzeitzuschlag kann nicht mit Ansprüchen auf Nacht-, Sonn- oder Feiertagsdienstzulagen kumuliert werden.
 1
@@ -469,18 +491,40 @@ Der Überzeitzuschlag kann nicht mit Ansprüchen auf Nacht-, Sonn- oder Feiertag
 
 Anspruch und Bezug
 
-Bei Änderung der Anspruchsberechtigung aufgrund des Lebensalters wird der jeweils höhere Ferienanspruch für das ganze Kalenderjahr gewährt. 41)
+Bei Änderung der Anspruchsberechtigung aufgrund des Lebensalters wird der jeweils höhere Ferienanspruch für das ganze Kalenderjahr gewährt. 49)
 2
 Der Ferienanspruch von Teilzeitbeschäftigten richtet sich nach dem jeweiligen Beschäftigungsgrad.
 3
 Für den Bezug sind die Regelungen in den einzelnen organisatorischen Einheiten und die betriebli chen Verhältnisse zu beachten.
 4
-Vom jährlichen Ferienanspruch kann jeweils höchstens eine Woche als Ferienguthaben zurückge stellt und bis zu einem zusätzlichen Anspruch von höchstens vier Wochen angesammelt werden. 42)
+Vom jährlichen Ferienanspruch kann jeweils höchstens eine Woche als Ferienguthaben zurückge stellt und bis zu einem zusätzlichen Anspruch von höchstens vier Wochen angesammelt werden. 50)
 1
 
-§ 26 43)
+44)
+45)
+46)
+47)
+48)
+49)
+50)
 
-Kürzung bei langer Abwesenheit 44)
+§ 22 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 23 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 23 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 24 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 25 Abs. 1 aufgehoben durch BB vom 18. 12. 2001 (wirksam seit 1. 1. 2002, publiziert am 26. 1. 2002); dadurch wurden die bisherigen Abs. 2 4 zu Abs. 1 - 3.
+§ 25 Abs. 4 beigefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+
+6
+
+Gemeindepersonal
+
+§ 26 51)
+
+BaB 162.110
+
+Kürzung bei langer Abwesenheit 52)
 
 Bei einer Abwesenheit bis zu einem Monat innerhalb eines Kalenderjahres wird der Ferienanspruch
 nicht gekürzt.
@@ -490,52 +534,24 @@ Feriendauer für jeden vollen Monat um ein Zwölftel.
 3
 Es bleibt jedoch ein jährlicher Ferienanspruch von mindestens einer Woche erhalten.
 4
-Die Ferien werden nicht gekürzt: 45)
-a) 46)
+Die Ferien werden nicht gekürzt: 53)
+a) 54)
 wenn eine Mitarbeiterin wegen Schwangerschaft bis zu drei Monaten an der Arbeitsleistung verhindert ist und für die Zeit, in welcher sie die Mutterschaftsentschädigung im
 Sinn des Bundesgesetzes über den Erwerbsersatz für Dienstleistende, bei Mutterschaft
 und bei Vaterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 bezogen hat;
-1
-
-37)
-38)
-39)
-40)
-41)
-42)
-43)
-44)
-45)
-46)
-
-§ 23 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 23 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 23 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 24 Abs. 2 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 25 Abs. 1 aufgehoben durch BB vom 18. 12. 2001 (wirksam seit 1. 1. 2002, publiziert am 26. 1. 2002); dadurch wurden die bisherigen Abs. 2 4 zu Abs. 1 - 3.
-§ 25 Abs. 4 beigefügt durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 26 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-
-6
-
-Anstellungsordnung: Reglement
-
-b) 47)
-c) 48)
-
-BaB 162.110
-
+55)
+b)
 für die Zeit, in welcher ein Vater eine Vaterschaftsentschädigung im Sinn des Erwerbsersatzgesetzes bezogen hat;
+56)
+c)
 für die Zeit, in welcher eine Mitarbeiterin oder ein Mitarbeiter eine Betreuungsentschädigung im Sinn des Erwerbsersatzgesetzes bezogen hat.
+1
 
 Bei teilweiser Arbeitsunfähigkeit können die Ferien nur im Umfang des vertraglich festgelegten Pensums bezogen werden.
 5
 
 11. Schwangerschafts- und Mutterschaftsurlaub, Betreuungsurlaub (§§ 17 und § 17a
-AO) 49)
+AO) 57)
 § 27
 
 Grundsatz
@@ -551,12 +567,12 @@ Bezahlter Urlaub
 
 Der Mitarbeiterin wird auf die Niederkunft hin Schwangerschafts- und Mutterschaftsurlaub von 16
 Wochen gewährt. Der Mutterschaftsurlaub dauert mindestens vierzehn, der Schwangerschaftsurlaub
-höchstens 2 Wochen. 50)
+höchstens 2 Wochen. 58)
 2
 Krankheit nach Antritt des Urlaubes – auch ärztlich bescheinigte – verlängert den Urlaub nicht.
 3
 Krankheitsbedingte Absenzen in den letzten beiden Wochen vor der Niederkunft werden an den
-Schwangerschafts- und Mutterschaftsurlaub angerechnet. 51)
+Schwangerschafts- und Mutterschaftsurlaub angerechnet. 59)
 4
 Die Gewährung von bezahltem Urlaub hat keine Kürzung des Ferienanspruchs zur Folge.
 1
@@ -566,13 +582,41 @@ Die Gewährung von bezahltem Urlaub hat keine Kürzung des Ferienanspruchs zur F
 Lohnanspruch
 
 Der Lohn entspricht dem Durchschnitt der vorangegangenen zwölf Monate zuzüglich Sozialzulagen
-mit Inkonvenienzzulagen. 52)
+mit Inkonvenienzzulagen. 60)
 2
 Wird der Anspruch auf bezahlten Urlaub nicht ausgeschöpft, entsteht kein Anspruch auf anderweitige
 Entschädigung.
 1
 
+51)
+52)
+53)
+54)
+55)
+56)
+57)
+58)
+59)
+60)
+
+§ 26 samt Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
+§ 28 Abs. 1 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
+§ 28 Abs. 3 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
+§ 29 Abs. 1 in der Fassung des BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+
+7
+
+Gemeindepersonal
+
 § 30
+
+BaB 162.110
 
 Unbezahlter Urlaub und Unterbruch des Arbeitsverhältnisses
 
@@ -589,35 +633,11 @@ Bei Wiederaufnahme der Arbeit nach Schwangerschafts- und Mutterschaftsurlaub sow
 betrieblichen Möglichkeiten garantiert. Andernfalls ist der Mitarbeiterin eine ihrer Ausbildung entsprechende Stelle anzubieten.
 1
 
-§ 30a 53)
-1
+§ 30a 61)
 
 Betreuungsurlaub
 
 Pro Krankheitsfall oder Unfall entsteht nur ein Anspruch.
-
-47)
-48)
-49)
-50)
-51)
-52)
-53)
-
-Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-Fassung vom 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-§ 28 Abs. 1 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
-§ 28 Abs. 3 in der Fassung des BB vom 28. 6. 2005 (wirksam seit 1. 7. 2005, publiziert am 23. 7. 2005).
-§ 29 Abs. 1 in der Fassung des BB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
-Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
-
-7
-
-Anstellungsordnung: Reglement
-
-BaB 162.110
-
 Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist
 beginnt mit dem ersten Tag, für welchen die Betreuungsentschädigung ausgerichtet worden ist.
 3
@@ -629,29 +649,29 @@ höchstens sieben Wochen. Sie können eine abweichende Aufteilung des Urlaubs w�
 Der Anspruch endet nach Ablauf der Rahmenfrist oder nach Ausschöpfung der Betreuungsentschädigung. Er endet vorzeitig, wenn die Voraussetzungen nicht mehr gegeben sind.
 6
 Die Mitarbeiterin oder der Mitarbeiter hat den Personaldienst über die Modalitäten des Urlaubsbezugs sowie über Änderungen unverzüglich zu informieren.
+1
 2
 
-12. Bezahlte Absenzen (§ 18 AO) 54)
+12. Bezahlte Absenzen (§ 18 AO) 62)
 § 31
 
-Gründe und Dauer 55)
+Gründe und Dauer 63)
 
 Die Mitarbeiterinnen und Mitarbeiter haben in folgenden Fällen – soweit erforderlich – Anspruch auf
-bezahlte Absenzen: 56)
+bezahlte Absenzen: 64)
 a)
 Eigene Heirat
 3 Tage
 b)
 Heirat von Töchtern, Söhnen, Geschwistern oder Grosskindern
 bis 2 Tage
-c) 57)
+c) 65)
 Niederkunft der Lebenspartnerin (Vaterschaftsurlaub)
 10 Tage
 d)
 Adoptionsurlaub
 5 Tage
-58)
-e)
+e) 66)
 unvorhergesehene Betreuungsengpässe von nahen Angehörigen oder eines
 Familienmitglieds mit gesundheitlicher Beeinträchtigung, sofern es an der
 notwendigen Betreuung fehlt
@@ -673,51 +693,53 @@ bis 1 Tag
 j)
 Wohnungswechsel
 1 Tag
-k)
-(Zahn)ärztliche Behandlungen und Therapien grundsätzlich nicht bezahlt, ausser notfallmässiger Arztbesuch im erforderlichen Umfang oder nachweislich nicht anders einrichtbar
-l)
-Vorladung vor eine Behörde oder ein Gericht im erforderlichen Umfang
-m)
-Tätigkeit als gewählte Personalvertretung
-max.8 Tage pro Jahr
-n)
-Tätigkeit in einem Berufsverband
-max.4 Tage pro Jahr
-o)
-Zunftanlässe für Mitglieder oder Gäste der E. Zünfte und E. Gesellschaften max.1 Tag pro
-Jahr
-p)
-Aktive Teilnahme an Wettkämpfen von überregionaler Bedeutung
-max.1 Tag pro Jahr
 1
 
-Fällt der Urlaubsgrund in die Ferien oder auf einen dienstfreien Tag, so wird der Urlaub nicht voroder nachgewährt. Über Ausnahmen entscheiden die von den Institutionen bezeichneten Stellen.
-3
-Für Abwesenheiten gemäss Abs. 1 lit. e kann ein Arztzeugnis verlangt werden. 59)
-2
+61)
+62)
+63)
+64)
+65)
+66)
 
-54)
-55)
-56)
-57)
-58)
-59)
-
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Juli 2021 (KB 31.07.2021)
 Hauptitel vor § 31 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 31 Titel in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 § 31 Abs. 1 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Fassung vom 13. Oktober 2018, in Kraft seit 1. Januar 2019 (KB 17.11.2018)
 Fassung vom 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
-Eingefügt am 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
 
 8
 
-Anstellungsordnung: Reglement
+Gemeindepersonal
+
+k)
+l)
+m)
+n)
+o)
+p)
 
 BaB 162.110
 
+(Zahn)ärztliche Behandlungen und Therapien grundsätzlich nicht bezahlt, ausser notfallmässiger Arztbesuch im erforderlichen Umfang oder nachweislich nicht anders einrichtbar
+Vorladung vor eine Behörde oder ein Gericht im erforderlichen Umfang
+Tätigkeit als gewählte Personalvertretung
+max.8 Tage pro Jahr
+Tätigkeit in einem Berufsverband
+max.4 Tage pro Jahr
+Zunftanlässe für Mitglieder oder Gäste der E. Zünfte und E. Gesellschaften max.1 Tag pro
+Jahr
+Aktive Teilnahme an Wettkämpfen von überregionaler Bedeutung
+max.1 Tag pro Jahr
+
+Fällt der Urlaubsgrund in die Ferien oder auf einen dienstfreien Tag, so wird der Urlaub nicht voroder nachgewährt. Über Ausnahmen entscheiden die von den Institutionen bezeichneten Stellen.
+3
+Für Abwesenheiten gemäss Abs. 1 lit. e kann ein Arztzeugnis verlangt werden. 67)
+2
+
 13. Unbezahlter Urlaub (§ 19 AO)
-§ 32 60)
+§ 32 68)
 
 Grundsatz
 
@@ -745,7 +767,7 @@ Für die gesamte Dauer des unbezahlten Urlaubs tragen die Mitarbeiterinnen und M
 Soweit die Nichtberufsunfallversicherung ruht, kann sie durch Abredeversicherung weitergeführt
 werden.
 3
-Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 61)
+Für den Vorsorgeschutz bestehen folgende drei Möglichkeiten: 69)
 a)
 Beibehaltung der vollen Versicherungsdeckung durch Übernahme der Arbeitnehmer- und
 Arbeitgeberbeiträge.
@@ -764,51 +786,43 @@ Nicht obligatorische Beförderungsdienste
 Bei nicht obligatorischen Beförderungsdiensten sind die Bedingungen für eine Lohnfortzahlung mit
 den betreffenden Mitarbeiterinnen und Mitarbeitern im gegenseitigen Einvernehmen schriftlich festzulegen.
 2
-… 62)
+… 70)
 1
+
+67)
+68)
+69)
+70)
+
+Eingefügt am 4. Mai 2021, in Kraft seit 1. Januar 2021 (KB 08.05.2021)
+§ 32 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 34 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 35 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+
+9
+
+Gemeindepersonal
+
+BaB 162.110
 
 15. Alters- und Hinterlassenenvorsorge sowie andere Versicherungen (§ 22 AO)
 § 36
 
-Leistung und Prämie bei den Personalversicherungen 63)
+Leistung und Prämie bei den Personalversicherungen 71)
 
 Das Leistungsniveau der beruflichen Vorsorge innerhalb der Bürgergemeinde ist einheitlich. Über
-Veränderungen entscheidet der Bürgerrat. 64)
+Veränderungen entscheidet der Bürgerrat. 72)
 2
-… 65)
+… 73)
 2bis
-Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 66)
+Bei der beruflichen Vorsorge gelten die Prämiensätze der Reglemente der jeweiligen Vorsorgeeinrichtung. 74)
 3
 Bei der Krankentaggeldversicherung und der Nichtberufsunfallversicherung legt der Bürgerrat die
-Prämiensätze des Personals jährlich einheitlich fest. 67)
+Prämiensätze des Personals jährlich einheitlich fest. 75)
 1
 
-60)
-61)
-62)
-63)
-64)
-65)
-66)
-67)
-
-§ 32 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 34 Abs. 3 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 35 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
-
-9
-
-Anstellungsordnung: Reglement
-
-BaB 162.110
-
 16. Öffentliche Ämter (§ 24 AO)
-§ 37 68)
+§ 37 76)
 
 Urlaubsgewährung
 
@@ -845,7 +859,7 @@ keinesfalls von Geschenken oder Trinkgeldern abhängig sind.
 1
 
 18. Haftbarkeit des Personals (§ 26 AO)
-§ 40 69)
+§ 40 77)
 
 Haftbarkeit des Personals
 
@@ -853,20 +867,38 @@ Für die Haftbarkeit des Personals gelten sinngemäss die Bestimmungen des kanto
 die Haftung des Staates und seines Personals (Haftungsgesetz, HG) vom 17. November 1999.
 1
 
+71)
+72)
+73)
+74)
+75)
+76)
+77)
+
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+§ 36 Abs. 2 aufgehoben durch BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+Eingefügt am 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+Fassung vom 6. Juni 2017, in Kraft seit 1. September 2017 (KB 15.07.2017)
+§ 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+§ 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
+
+10
+
+Gemeindepersonal
+
+BaB 162.110
+
 19. Schlussbestimmungen
 § 41
 1
 
 Wirksamkeit
 
-Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 70)
+Dieses Reglement ist zu publizieren; es wird rückwirkend per 1. Januar 1999 wirksam. 78)
 
-68)
-69)
-70)
+78)
 
-§ 37 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
-§ 40 in der Fassung des BB vom 4. 11. 2008 (wirksam seit 1. 1. 2009).
 Publiziert am 17. 2. 1999.
 
-10
+11
