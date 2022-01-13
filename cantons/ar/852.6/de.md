@@ -1,315 +1,279 @@
 ---
 jurisdiction: "AR"
 number: "852.6"
-title: "Gesetz über die Kantonsbeiträge an Institutionen zur Förderung der Eingliederung von invaliden Personen"
+title: "Gesetz zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/9204/de"
+version: "2022-01-14"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.6/versions/1402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2545"
-format: "pdf"
+format: "lexwork"
 ---
 
 852.6
 
-Gesetz
-über die Kantonsbeiträge an Institutionen zur
-Förderung der Eingliederung von invaliden
-Personen
-(KFEG)
-vom 24. September 2007 (Stand 1. Januar 2016)
+Gesetz<br>zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung
+
+(Behindertenfinanzierungsgesetz; BeFiG)
+
+vom 01.11.2021 (Stand 14.01.2022)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf die Verfassung des Kantons Appenzell A.Rh. vom 30. April
-19951),
-beschliesst:
 
-1)
+gestützt auf das Bundesgesetz über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006[^1] und Art. 42 der Verfassung des Kantons Appenzell A.Rh.[^2],
 
-KV (bGS 111.1)
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. / Abl. 1005
+erlässt:
 
-1
+# (1.) 1. Allgemeine Bestimmungen
 
-852.6
+###### Art. 1 Zweck
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Dieses Gesetz bezweckt die Förderung der sozialen und beruflichen Integration von Menschen mit Behinderung.
 
-I. Allgemeines
-Art. 1
+<sup>2</sup> Es gewährleistet ein Leistungsangebot, das den Bedürfnissen von Menschen mit Behinderung in angemessener Weise entspricht.
 
-(1.)
+###### Art. 2 Grundsätze der Förderung
 
-Zweck
+<sup>1</sup> Der Kanton fördert die soziale und berufliche Integration von Menschen mit Behinderung durch finanzielle Beiträge.
 
-1
+<sup>2</sup> Die Beiträge werden ausgerichtet für Leistungen zugunsten von Personen, die im Sinne des Bundessozialversicherungsrechts als invalid gelten und ihren Wohnsitz im Kanton haben.
 
-Dieses Gesetz regelt die Ausrichtung von Kantonsbeiträgen an Institutionen zur Förderung der Eingliederung von invaliden Personen (Art. 8 Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts1))
-bis
-zum Erlass der kantonalen Einführungsgesetzgebung zum Bundesgesetz
-über die Institutionen zur Förderung der Eingliederung von invaliden Personen2).
-Art. 2
-1
+<sup>3</sup> Grundlage der Förderung bildet die kantonale Angebotsplanung. Sie berücksichtigt den Bedarf an Leistungsangeboten, die Qualität der Leistungen und die Wirtschaftlichkeit der Leistungserbringung.
 
-Institutionen
+<sup>4</sup> Die Förderung mit Beiträgen ist subsidiär zu zweckbestimmten Leistungen von Dritten. Sie gewährleistet in jedem Fall, dass Menschen mit Behinderung zur Deckung ihres individuellen Betreuungsbedarfs keine Sozialhilfe benötigen.
 
-Als Institutionen gelten:
+<sup>5</sup> Menschen mit Behinderung bestimmen im Rahmen der Förderung frei darüber, welche Leistungsangebote sie in Anspruch nehmen wollen.
 
-a)
+# (2.) 2. Beiträge an Wohnheime, Werkstätten und Tagesstätten
 
-b)
-c)
+###### Art. 3 Beitragsberechtigung
 
-Werkstätten, die dauernd intern oder an dezentral ausgelagerten
-Arbeitsplätzen invalide Personen beschäftigen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können;
-Wohnheime und andere betreute kollektive Wohnformen für invalide
-Personen;
-Tagesstätten, in denen invalide Personen Gemeinschaft pflegen und
-an Freizeit- und Beschäftigungsprogrammen teilnehmen können.
+<sup>1</sup> Der Kanton beteiligt sich mit Beiträgen an den Kosten der Betreuung von Menschen mit Behinderung in Wohnheimen, Werkstätten und Tagesstätten für Erwachsene. Die Beiträge werden auch gewährt, wenn Minderjährige solche Angebote nutzen.
 
-2
+<sup>2</sup> Beitragsberechtigt sind Institutionen im Sinne von Art. 3 IFEG, die über eine kantonale Anerkennung als Leistungserbringer verfügen.
 
-Einheiten einer Einrichtung, welche die in Abs. 1 erwähnten Leistungen erbringen, sind den Institutionen gleichgestellt.
-3
+###### Art. 4 Anerkennung als Leistungserbringer
 
-Institutionen, die der Durchführung von medizinischen Massnahmen dienen, fallen nicht unter dieses Gesetz.
+<sup>1</sup> Institutionen im Sinne von Art. 3 IFEG werden als Leistungserbringer anerkannt, wenn sie:
 
-II. Beiträge an Institutionen
-Art. 3
+- a) über eine Betriebsbewilligung nach Art. 49 des Gesundheitsgesetzes[^3] verfügen;
+- b) die Voraussetzungen nach Art. 5 IFEG erfüllen;
+- c) Leistungen erbringen, die der kantonalen Angebotsplanung entsprechen;
+- d) einen gemeinnützigen Zweck verfolgen;
+- e) im Rahmen ihrer Möglichkeiten angemessen zur beruflichen Aus- und Weiterbildung beitragen.
 
-(2.)
+<sup>2</sup> Die Anerkennung kann mit Bedingungen und Auflagen verknüpft werden.
 
-Allgemeines
+<sup>3</sup> Gewährung und Entzug der Anerkennung werden veröffentlicht. Die Einhaltung der Anerkennungsvoraussetzungen wird regelmässig kontrolliert.
 
-1
+###### Art. 5 Leistungsvereinbarung
 
-Der Kanton leistet Beiträge, wenn ein finanzieller Bedarf besteht und eine
-kantonale oder interkantonale Planung den spezifischen Bedarf nach Leistungserbringung nachweist.
-2
+<sup>1</sup> Anerkannte Leistungserbringer haben Anspruch auf Abschluss einer Leistungsvereinbarung, welche als Grundlage für die Ausrichtung von Beiträgen dient.
 
-Die Beitragsleistung kann mit Auflagen und Bedingungen verbunden werden.
-1)
-2)
+<sup>2</sup> Die Leistungsvereinbarung wird für eine Dauer von maximal vier Jahren abgeschlossen. Sie regelt mindestens die Quantität und die Qualität der Leistungen, die Höhe und die Modalitäten der Leistungsabgeltung und das Controlling.
 
-2
+<sup>3</sup> Lehnt die zuständige Behörde den Abschluss einer bestimmten Leistungsvereinbarung ab, eröffnet sie ihre Gründe gegenüber dem Leistungserbringer mit einer Verfügung.
 
-ATSG (SR 830.1)
-IFEG (SR 831.26)
+###### Art. 6 Beitragsbemessung
 
-Ausserrhodische Gesetzessammlung
+<sup>1</sup> Die Beiträge werden als Pauschale je betreute Person ausgerichtet. Sie bemessen sich nach dem individuellen Betreuungsbedarf und den anrechenbaren Kosten.
 
-3
+<sup>2</sup> Der individuelle Betreuungsbedarf wird in einem standardisierten Verfahren erhoben.
 
-852.6
+###### Art. 7 Höchstansätze für anrechenbare Kosten
 
-Zu Unrecht ausbezahlte Beiträge können zurückgefordert werden.
+<sup>1</sup> Der Regierungsrat bestimmt Höchstansätze für die anrechenbaren Kosten. Er berücksichtigt dabei die Qualität der Leistungen und die Wirtschaftlichkeit der Leistungserbringung.
 
-Art. 4
+<sup>2</sup> Der Kreis der Leistungserbringer wird vorgängig angehört.
 
-Baubeiträge
+###### Art. 8 Betriebs- und Rechnungsführung
 
-1
+<sup>1</sup> Die als Leistungserbringer anerkannten Institutionen sind zu einer wirtschaftlichen und zweckmässigen Leistungserbringung verpflichtet.
 
-Der Kanton leistet Beiträge von einem Drittel der anrechenbaren Kosten an
-den Neu-, Um- oder Ausbau sowie an die Ausstattung.
-2
+<sup>2</sup> Sie haben eine transparente Kostenrechnung und eine lückenlose Klientendokumentation zu führen.
 
-Für Pilotprojekte können die Beiträge bis auf 80 % der anrechenbaren
-Kosten angehoben werden.
-Art. 5
+<sup>3</sup> Überschüsse aus Beitragspauschalen sind einer zweckgebundenen Schwankungsreserve zuzuweisen, mit künftigen Ansprüchen auf Beiträge zu verrechnen und bei Aufgabe der Geschäftstätigkeit vollständig zurückzuzahlen.
 
-Betriebsbeiträge
+<sup>4</sup> Der Regierungsrat kann weitere Vorschriften über die Betriebs- und Rechnungsführung erlassen.
 
-1
+###### Art. 9 Ausserkantonale Leistungserbringer
 
-Der Kanton leistet Beiträge an die Betriebskosten anerkannter Institutionen, die durch die Unterbringung oder Beschäftigung von invaliden Personen entstehen, sofern die invaliden Personen vor Eintritt in die Institutionen
-den zivilrechtlichen Wohnsitz1) in Appenzell Ausserrhoden hatten.
-2
+<sup>1</sup> Ausserkantonale Leistungserbringer gelten im Sinne von Art. 3 als beitragsberechtigt, wenn sie über eine Anerkennung nach Art. 4 IFEG des Standortkantons verfügen.
 
-Die Beiträge werden weiterhin ausgerichtet, wenn die in den Institutionen
-untergebrachten invaliden Personen das Rentenalter der AHV erreicht haben.
-Art. 6
+<sup>2</sup> Die Abgeltung von Leistungen richtet sich nach dem anwendbaren interkantonalen Recht. Subsidiär sind die Bestimmungen dieses Gesetzes und seiner Ausführungsbestimmungen anwendbar.
 
-Anerkennung von Institutionen
+###### Art. 10 Nicht anerkannte Leistungserbringer
 
-1
+<sup>1</sup> Der Kanton kann sich an den Kosten für die Betreuung durch nicht anerkannte Leistungserbringer beteiligen, sofern die individuellen Betreuungsbedürfnisse dies rechtfertigen und kein vergleichbares Angebot eines anerkannten Leistungserbringers zur Verfügung steht.
 
-Bau- und Betriebsbeiträge werden nur an anerkannte Institutionen geleistet. Institutionen werden anerkannt, wenn insbesondere
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>2</sup> Die Kostenbeteiligung des Kantons setzt eine Leistungsvereinbarung im Sinne von Art. 5 Abs. 2 voraus.
 
-ein Infrastruktur- und Leistungsangebot vorhanden ist, welches den
-Bedürfnissen der betroffenen Personen entspricht,
-eine fach- und führungskompetente Leitung sichergestellt sowie das
-nötige Fachpersonal vorhanden ist,
-geordnete wirtschaftliche Verhältnisse ausgewiesen sind,
-die Aufnahmebedingungen offengelegt sind,
-eine genügende Aufsicht durch die Trägerschaft besteht,
-die Qualitätssicherung gewährleistet ist,
-die Persönlichkeitsrechte der invaliden Personen gewahrt sind.
+###### Art. 11 Kostenanteil der Leistungsnutzenden
 
-2
+<sup>1</sup> Wer vom Kanton geförderte Angebote für betreutes Wohnen nutzt, hat die Pensionstaxe zu übernehmen.
 
-Der Regierungsrat regelt das Nähere.
+<sup>2</sup> Bei Minderjährigen übernimmt die Wohnsitzgemeinde die Pensionstaxe.
 
-1)
+# (3.) 3. Investitionsdarlehen
 
-Art. 23 ff. ZGB (SR 210)
+###### Art. 12 Grundsatz
 
-3
+<sup>1</sup> Der Kanton kann zinsfreie Darlehen an Leistungserbringer gewähren, die über eine Anerkennung nach Art. 4 verfügen.
 
-852.6
-Art. 7
+<sup>2</sup> Die Darlehen werden zweckgebunden für bauliche Vorhaben gewährt, die der kantonalen Angebotsplanung entsprechen.
 
-Ausserrhodische Gesetzessammlung
+<sup>3</sup> Es besteht kein Rechtsanspruch auf die Gewährung von Darlehen.
 
-Weitere Beiträge
+###### Art. 13 Darlehenshöhe
 
-1
+<sup>1</sup> Die vom Kanton gewährten Darlehen decken höchstens 50 Prozent der Investitionskosten eines Vorhabens. Die Finanzierung der restlichen Kosten muss sichergestellt sein.
 
-Der Kanton kann Beiträge an Organisationen der privaten Invalidenhilfe
-ausrichten für Beratungs- und Betreuungsleistungen, die nicht anderweitig
-angeboten werden.
-2
+<sup>2</sup> Die Zuständigkeit für die Bewilligung von Darlehen richtet sich nach den Finanzkompetenzen für neue einmalige Ausgaben.
 
-Er kann in besonderen Fällen Beiträge ausrichten für Leistungen von Institutionen, die nicht diesem Gesetz oder der Heimvereinbarung 1) bzw. der Interkantonalen Vereinbarung für soziale Einrichtungen2) unterstehen.
-Art. 8
+###### Art. 14 Rückzahlung
 
-Bestimmung der Beitragsleistungen
+<sup>1</sup> Die Darlehen sind nach Vollendung des Vorhabens in jährlichen Teilbeträgen zurückzuzahlen. Die maximale Rückzahlungsfrist beträgt dreissig Jahre ab Auszahlung des Darlehens.
 
-1
+<sup>2</sup> Ein Darlehen wird unverzüglich zur Rückzahlung fällig, wenn das Vorhaben aufgegeben wird oder wesentliche Bedingungen für die Gewährung des Darlehens entfallen.
 
-Der Regierungsrat regelt die Einzelheiten für die Bestimmung der Bau- und
-Betriebsbeiträge sowie der weiteren Beitragsleistungen.
+# (4.) 4. Integration in Betriebe des ersten Arbeitsmarktes
 
-III. Schlussbestimmungen
-Art. 9
+###### Art. 15 Kantonale Leistungen
 
-(3.)
+<sup>1</sup> Der Kanton fördert die Integration von Menschen mit Behinderung in Betriebe des ersten Arbeitsmarktes mit Beratung und Beiträgen.
 
-Vollzug
+<sup>2</sup> Der Regierungsrat kann den Vollzug dieser Aufgabe ganz oder teilweise auf geeignete Dritte übertragen.
 
-1
+###### Art. 16 Beitragsberechtigung
 
-Der Regierungsrat regelt den Vollzug dieses Gesetzes und kann Vereinbarungen abschliessen. Die Institutionen und Behindertenorganisationen werden angehört.
-2
+<sup>1</sup> Beitragsberechtigt sind Betriebe des ersten Arbeitsmarktes, welche über anerkannte Ausbildungs- und Arbeitsplätze für Menschen mit Behinderung verfügen.
 
-Das Departement Gesundheit und Soziales vollzieht dieses Gesetz. *
+<sup>2</sup> Ausbildungs- und Arbeitsplätze werden anerkannt, wenn das Angebot geeignet ist, die berufliche Integration von Menschen mit Behinderung zu fördern, und die Kosten nicht höher sind als für vergleichbare Angebote eines anerkannten Leistungserbringers nach Art. 3 ff.
 
-Art. 10
+<sup>3</sup> Der Kanton übernimmt höchstens die behinderungsbedingten Mehrkosten, soweit diese nicht durch Leistungen von Dritten gedeckt sind.
 
-Erstellung eines Konzepts
+# (5.) 5. Weitere Fördermassnahmen
 
-1
+###### Art. 17 Förderbereiche
 
-Der Regierungsrat erstellt ein Konzept zur Förderung der Eingliederung
-von invaliden Personen.
-2
+<sup>1</sup> Der Kanton unterstützt weitere Massnahmen, welche die soziale und berufliche Integration von Menschen mit Behinderung fördern und einem anerkannten Bedürfnis entsprechen.
 
-Das Konzept enthält folgende Elemente:
+<sup>2</sup> Er kann insbesondere finanzielle Beiträge leisten für:
 
-a)
-b)
-c)
-d)
-e)
+- a) die Beratung und Begleitung von Menschen mit Behinderung;
+- b) ausserschulische Bildungsangebote;
+- c) Unterstützungsleistungen zur Förderung des selbständigen Wohnens;
+- d) Fahrdienstleistungen, welche den öffentlichen Verkehr zweckdienlich ergänzen.
 
-1)
-2)
+<sup>3</sup> Es besteht kein Rechtsanspruch auf Beiträge nach Abs. 2.
 
-4
+###### Art. 18 Beitragsberechtigte Organisationen
 
-Eine Bedarfsplanung in quantitativer und qualitativer Hinsicht;
-das Verfahren für periodische Bedarfsanalysen;
-die Art der Zusammenarbeit mit den Institutionen;
-die Grundsätze der Finanzierung;
-die Grundsätze der beruflichen Aus- und Weiterbildung des Fachpersonals;
+<sup>1</sup> Beiträge nach Art. 17 können an Organisationen ausgerichtet werden, wenn sie:
 
-bGS 852.3
-IVSE (bGS 852.5)
+- a) Leistungen für Personen mit Wohnsitz im Kanton erbringen;
+- b) Massnahmen zur Qualitätssicherung vorsehen;
+- c) einen gemeinnützigen Zweck verfolgen;
+- d) geordnete wirtschaftliche Verhältnisse aufweisen;
+- e) über eine zugelassene Revisionsstelle verfügen.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 19 Individuelle Unterstützungshilfe
 
-f)
-g)
-h)
-3
+<sup>1</sup> Der Kanton kann individuelle Unterstützungshilfe an Menschen mit Behinderung leisten, wenn dies im Einzelfall für deren soziale und berufliche Integration von Vorteil ist und die Kosten nicht höher sind als bei angemessener Betreuung durch einen anerkannten Leistungserbringer nach Art. 3 ff.
 
-ein Schlichtungsverfahren bei Streitigkeiten zwischen invaliden Personen und Institutionen;
-die Art der Zusammenarbeit mit anderen Kantonen, insbesondere in
-der Bedarfsplanung und Finanzierung;
-die Planung für die Umsetzung des Konzepts.
+<sup>2</sup> Der Kanton übernimmt höchstens die behinderungsbedingten Mehrkosten, soweit diese nicht durch Leistungen Dritter und einen zumutbaren Selbstbehalt gedeckt sind.
 
-Die Institutionen und Behindertenorganisationen werden angehört.
+<sup>3</sup> Der Regierungsrat kann Pauschalen und Höchstansätze für die anrechenbaren Kosten und Leistungen festlegen.
 
-Art. 11
+<sup>4</sup> Es besteht kein Rechtsanspruch auf Beiträge.
 
-Referendum und Inkrafttreten
+###### Art. 20 Pilotprojekte
 
-1
+<sup>1</sup> Der Kanton kann Pilotprojekte in Auftrag geben oder unterstützen, um neue Modelle zur Förderung der sozialen und beruflichen Integration von Menschen mit Behinderung zu prüfen.
 
-Das Gesetz untersteht dem fakultativen Referendum1).
+<sup>2</sup> Die Projekte sind befristet und bedürfen der Genehmigung des Regierungsrates. Nach Abschluss des Projekts ist ein Evaluationsbericht zu veröffentlichen.
 
-2
+# (6.) 6. Vollzug
 
-Der Regierungsrat bestimmt das Inkrafttreten2).
+###### Art. 21 Planung und Steuerung
 
-1)
+<sup>1</sup> Der Regierungsrat ermittelt periodisch den kantonalen Bedarf an Leistungsangeboten für Menschen mit Behinderung und erlässt gestützt darauf eine Angebotsplanung zur Koordination der kantonalen Fördermassnahmen. Er berücksichtigt dabei gesellschaftliche und ausserkantonale Entwicklungen.
 
-Die Referendumsfrist ist am 27. November 2007 unbenutzt abgelaufen.
-1. Januar 2008
+<sup>2</sup> Die kantonale Angebotsplanung dient als Grundlage für die Anerkennung von Leistungserbringern und die Ausrichtung von Beiträgen und Investitionsdarlehen. Sie ist so zu gestalten, dass der Bedarf an Leistungsangeboten für einen mehrjährigen Planungshorizont gedeckt wird.
 
-2)
+<sup>3</sup> Der Kanton koordiniert seine Angebotsplanung mit anderen Kantonen. Betroffene und andere interessierte Kreise sind bei der Ermittlung des kantonalen Bedarfs und bei der Erstellung der kantonalen Angebotsplanung miteinzubeziehen. Anerkannte Leistungserbringer sind zur Mitwirkung verpflichtet.
 
-852.6
+<sup>4</sup> Der Regierungsrat kann eine kantonale Stelle bezeichnen, welche die Zusammenarbeit zwischen Institutionen, Organisationen und Verbänden sowie den zuständigen Stellen anderer Gemeinwesen unterstützt und koordiniert.
 
-5
+###### Art. 22 Aufsicht
 
-852.6
+<sup>1</sup> Wer Beiträge und Darlehen nach diesem Gesetz bezieht, hat der zuständigen Behörde unentgeltlich alle nötigen Unterlagen und Auskünfte zur Überprüfung der Bezugsberechtigung zur Verfügung zu stellen.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Anerkannte Leistungserbringer sind verpflichtet, der zuständigen Behörde jeweils unaufgefordert die Jahresrechnung, den Geschäftsbericht und die Kostenrechnung einzureichen.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.05.2015
+<sup>3</sup> Die zuständige Behörde kann jederzeit weitere Geschäftsunterlagen einfordern, den Betrieb vor Ort kontrollieren und Klientendokumentationen einsehen.
 
-6
+###### Art. 23 Rückerstattungspflicht
 
-Inkrafttreten
-01.01.2016
+<sup>1</sup> Zu Unrecht bezogene oder zweckwidrig verwendete Beiträge sind vollständig zurückzuerstatten. Der Rückforderungsanspruch verjährt zehn Jahre nach Ausrichtung der Beiträge.
 
-Element
-Art. 9 Abs. 2
+###### Art. 24 Mitwirkungspflicht von Leistungsnutzenden
 
-Änderung
-geändert
+<sup>1</sup> Wer Leistungen nutzt, die nach diesem Gesetz finanziert werden, hat der zuständigen kantonalen Behörde die nötigen Auskünfte über den behinderungsbedingten Betreuungsbedarf und die finanziellen Verhältnisse zu geben und allfällige Dritte zur sachdienlichen Auskunft zu ermächtigen.
 
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
+<sup>2</sup> Die Leistungsnutzenden sind verpflichtet, ihnen zustehende Ansprüche auf zweckbestimmte Leistungen von Sozialversicherungen, Privatversicherungen und anderen Pflichtigen geltend zu machen.
 
-Ausserrhodische Gesetzessammlung
+###### Art. 25 Datenbearbeitung
 
-852.6
+<sup>1</sup> Die zuständigen kantonalen Behörden erheben die Personen- und Betriebsdaten, die für die Planung und Steuerung der kantonalen Leistungen erforderlich sind.
 
-Änderungstabelle - Nach Artikel
-Element
-Art. 9 Abs. 2
+<sup>2</sup> Sie bearbeiten besonders schützenswerte Daten, soweit sie zur Erfassung des behinderungsbedingten Betreuungsbedarfs und zur Überprüfung von Leistungsansprüchen notwendig sind. Dazu gehören namentlich Daten über die Gesundheit und die Intimsphäre sowie über Massnahmen im Bereich des Kindes- und Erwachsenschutzrechts und der Sozialhilfe.
 
-Beschluss
-11.05.2015
+<sup>3</sup> Die Datenbearbeitung kann nach Massgabe des Datenschutzgesetzes[^4] auf Dritte übertragen werden.
 
-Inkrafttreten
-01.01.2016
+<sup>4</sup> Betriebsdaten anerkannter Leistungserbringer können zu statistischen Zwecken ausgewertet und veröffentlicht werden. Die Daten sind für die Veröffentlichung so zu anonymisieren, dass keine Rückschlüsse auf Betroffene möglich sind.
 
-Änderung
-geändert
+###### Art. 26 Schlichtungsstelle
 
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
+<sup>1</sup> Der Regierungsrat bezeichnet eine unabhängige Schlichtungsstelle, welche bei Streitigkeiten zwischen Menschen mit Behinderung und Leistungserbringern vermittelt.
 
-7
+<sup>2</sup> Das Schlichtungsverfahren ist freiwillig und kostenlos. Es hemmt keine gesetzlichen Fristen.
+
+###### Art. 27 Strafbestimmungen
+
+<sup>1</sup> Mit Busse bis zu 10‘000 Franken wird bestraft:
+
+- a) wer zur Erlangung von Leistungen nach diesem Gesetz über erhebliche Tatsachen unrichtige oder unvollständige Angaben macht;
+- b) wer eine Amtsstelle über erhebliche Tatsachen im Zusammenhang mit der Leistung eines Beitrags in Unkenntnis lässt;
+- c) wer Leistungen zweckwidrig verwendet.
+
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>3</sup> Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung[^5].
+
+###### Art. 28 Verordnungsrecht
+
+<sup>1</sup> Der Regierungsrat erlässt die notwendigen Ausführungsbestimmungen.
+
+###### Art. 29 Übergangsbestimmung
+
+<sup>1</sup> Institutionen im Sinne des IFEG, die über eine altrechtliche Anerkennung verfügen, sind ab Inkrafttreten dieses Gesetzes für eine Dauer von drei Jahren weiterhin beitragsberechtigt. Nach Ablauf dieser Frist bedürfen sie einer Anerkennung nach neuem Recht.
+
+Lf. Nr. / Abl. 1442 / 05.11.2021
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 01.11.2021 | 14.01.2022 | Erlass | Erstfassung | 1442 / 05.11.2021 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 01.11.2021 | 14.01.2022 | Erstfassung | 1442 / 05.11.2021 |
+
+[^1]: IFEG (SR 831.26)
+[^2]: bGS 111.1
+[^3]: bGS 811.1
+[^4]: bGS 146.1
+[^5]: StPO (SR 312.0)
