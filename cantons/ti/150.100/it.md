@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "150.100"
 title: "Legge sull’esercizio dei diritti politici"
 lang: "it"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/117789/it"
+version: "2022-01-14"
+source: "https://www.lexfind.ch/tolv/213246/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21400"
 format: "pdf"
 ---
@@ -17,10 +17,6 @@ sull’esercizio dei diritti politici
 (del 19 novembre 2018)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-–
-
 visto il messaggio 20 aprile 2016 n. 7185 del Consiglio di Stato;
 visto il rapporto 20 settembre 2018 n. 7185R della Commissione speciale Costituzione e diritti
 politici;
@@ -28,7 +24,6 @@ visto il rapporto aggiuntivo 13 novembre 2018 n. 7185RA della Commissione di red
 decreta:
 TITOLO I
 Campo di applicazione
-
 Campo di applicazione; definizione
 1La presente legge si applica alle votazioni e alle elezioni popolari cantonali e comunali,
 Art. 1
@@ -258,11 +253,10 @@ presente legge laddove necessario per tenere conto delle particolarità del voto
 disposizioni federali.
 Capitolo settimo
 Espressione del voto
-
+Votazioni
 4
 
 150.100
-Votazioni
 Art. 25
 Il voto si esprime con la formula «sì» o «no» nelle lingue nazionali; nel caso di votazioni
 con domanda sussidiaria o varianti, il regolamento ne disciplina le modalità.
@@ -323,6 +317,7 @@ Comune, assicura la regolarità di tali attività, custodisce il materiale di vo
 sulle questioni che gli vengono sottoposte dai delegati e si pronuncia sulla validità delle schede; le
 decisioni sono prese a maggioranza.
 2L’ufficio elettorale può delegare i lavori preparatori a funzionari del Comune.
+
 5
 
 150.100
@@ -388,11 +383,10 @@ effettua lo spoglio delle schede;
 –
 redige il verbale delle operazioni di spoglio.
 4Il Consiglio di Stato ne stabilisce ogni altra modalità di funzionamento.
-
+Consiglio di Stato
 6
 
 150.100
-Consiglio di Stato
 Art. 36
 Ad eccezione dei casi di competenza dell’ufficio elettorale (art. 33 cpv. 2) e dell’Ufficio
 cantonale di accertamento (art. 37 cpv. 1), il Consiglio di Stato:
@@ -473,10 +467,10 @@ Art. 41
 a) portano segni di riconoscimento o recano espressioni estranee alla votazione o all’elezione;
 b) non sono ufficiali;
 c) sono illeggibili;
+d) sono compilate o modificate non a mano;
 7
 
 150.100
-d) sono compilate o modificate non a mano;
 e) nel voto per corrispondenza sono contenute in buste di trasmissione non ufficiali.
 2Nelle elezioni con il sistema maggioritario sono inoltre nulle le schede che:
 a) portano il nome di persona che non è tra i candidati;
@@ -543,11 +537,10 @@ Consiglio di Stato.
 3Il materiale di voto, che comprende i dati elaborati in forma elettronica, è distrutto dopo la crescita
 in giudicato dei risultati; i verbali sono conservati.
 4Il Consiglio di Stato può emanare disposizioni sulla conservazione e sulla distruzione.
-
+TITOLO VI
 8
 
 150.100
-TITOLO VI
 Elezioni
 Capitolo primo
 Presentazione delle proposte di lista e di candidatura
@@ -612,12 +605,12 @@ del deposito.
 2’000 franchi per le proposte che richiedono cinquanta firmatari.
 4Nelle elezioni con il sistema proporzionale la cauzione è restituita se la lista ottiene almeno il due
 per cento dei voti validi o se un suo candidato è eletto o se l’elezione avviene in forma tacita o è
-
+prorogata; nelle elezioni con il sistema maggioritario la cauzione è restituita se il candidato è stato
+eletto o se è ammesso al turno di ballottaggio o se l’elezione avviene in forma tacita.
 9
 
 150.100
-prorogata; nelle elezioni con il sistema maggioritario la cauzione è restituita se il candidato è stato
-eletto o se è ammesso al turno di ballottaggio o se l’elezione avviene in forma tacita.
+
 Esame della proposta
 1Il Consiglio di Stato o, nelle elezioni comunali, il Sindaco esamina le proposte e assegna
 Art. 49
@@ -673,17 +666,18 @@ Il Consiglio di Stato disciplina le modalità della presentazione delle proposte
 il luogo e il termine per il deposito.
 Capitolo secondo
 Disposizioni generali
-
-10
-
-150.100
 Elezione tacita
 1Se il numero dei candidati è pari a quello dei seggi da assegnare, tutti i candidati sono
 Art. 54
 proclamati eletti.
+10
+
+150.100
 2Nelle elezioni con il sistema maggioritario, i candidati sono proclamati eletti anche se il loro numero
+
 è inferiore a quello dei seggi da assegnare; in questo caso, è indetta un’elezione complementare.
 3Le proposte di liste e di candidati, la proclamazione dell’elezione e la revoca dell’assemblea sono
+
 pubblicate all’albo comunale nel caso di elezioni comunali e nel Foglio ufficiale negli altri casi.
 Elezione prorogata
 1Se non sono depositate candidature o se, nelle elezioni con il sistema proporzionale, il
@@ -738,17 +732,21 @@ a) con il sistema proporzionale
 1Ha luogo con il sistema proporzionale l’elezione complementare di due o più membri
 Art. 61
 delle autorità elette con il sistema proporzionale.
+2Le elezioni complementari si tengono secondo le norme delle elezioni generali, con le seguenti
+variazioni:
 
 11
 
 150.100
-2Le elezioni complementari si tengono secondo le norme delle elezioni generali, con le seguenti
-variazioni:
-a) in tutte le elezioni, il quoziente elettorale è il numero intero immediatamente superiore al
+a)
+b)
+c)
+
+in tutte le elezioni, il quoziente elettorale è il numero intero immediatamente superiore al
 risultato della divisione della somma dei voti di tutte le liste per il numero dei seggi da
 assegnare, aumentato di uno;
-b) per la ripartizione dei seggi si applica l’articolo 71;
-c) non sono istituiti circondari elettorali.
+per la ripartizione dei seggi si applica l’articolo 71;
+non sono istituiti circondari elettorali.
 
 b) con il sistema maggioritario
 1Ha luogo con il sistema maggioritario l’elezione complementare:
@@ -804,12 +802,11 @@ Entrata in carica delle persone elette
 1Gli eletti assumono la carica al momento del rilascio della dichiarazione di fedeltà alla
 Art. 67
 Costituzione e alle leggi.
+2Al momento dell’entrata in carica dei membri di un’autorità di nuova elezione, quelli uscenti cessano
+la funzione.
 12
 
 150.100
-2Al momento dell’entrata in carica dei membri di un’autorità di nuova elezione, quelli uscenti cessano
-
-la funzione.
 3Sono riservate le disposizioni speciali.
 
 Capitolo terzo
@@ -865,17 +862,19 @@ Art. 70
 rilasciate dall’Ufficio presidenziale del Gran Consiglio.
 Capitolo quarto
 Elezione del Consiglio di Stato
-
-13
-
-150.100
 Ripartizione
 1La somma dei voti di tutte le liste è divisa per sei. Il numero intero immediatamente
 Art. 71
 superiore al risultato della divisione costituisce il quoziente elettorale.
+
+13
+
+150.100
 2Nella prima ripartizione, a ciascuna lista sono assegnati tanti seggi quante volte il quoziente
+
 elettorale è contenuto nel totale dei suoi voti.
 3Nelle ripartizioni successive, i seggi non ancora assegnati vengono attribuiti alle liste secondo la
+
 procedura seguente finché tutti i seggi sono stati attribuiti:
 a) il numero dei voti della lista è diviso per il numero dei seggi già assegnatile, aumentato di uno;
 b) la lista che ottiene il maggiore quoziente ottiene il seggio.
@@ -927,17 +926,18 @@ seggi già assegnati moltiplicato per il quoziente elettorale.
 voti; se le liste a parità di frazione hanno pari voti, il seggio è attribuito per sorteggio.
 6I seggi non assegnati nella prima e nella seconda ripartizione sono attribuiti alle liste con il numero
 maggiore di voti.
+b) circondari
 
 14
 
 150.100
-b) circondari
 1Al fine di garantire una rappresentanza locale, se il regolamento comunale lo prevede,
 Art. 77
 nell’elezione del Consiglio comunale le liste possono suddividere le candidature tra i circondari
 elettorali.
 2I circondari devono essere stabiliti nel regolamento comunale.
 3La ripartizione dei seggi tra i circondari avviene secondo la procedura dell’articolo 69 capoversi 37.
+
 Elezione del Municipio: ripartizione
 1La somma dei voti di tutte le liste è divisa per il numero dei seggi da assegnare,
 Art. 78
@@ -989,12 +989,12 @@ Sindaco e i membri supplenti del Municipio, cessano la funzione.
 3Le credenziali dei membri del Municipio sono rilasciate dall’Ufficio cantonale di accertamento; in
 caso di subingresso o di elezione complementare con il sistema maggioritario, esse sono rilasciate
 dal giudice di pace.
+Capitolo ottavo
+Elezione del Sindaco
 
 15
 
 150.100
-Capitolo ottavo
-Elezione del Sindaco
 Data e sistema di elezione
 1Il Sindaco viene eletto fra i membri del Municipio con il sistema maggioritario, la quarta
 Art. 82
@@ -1052,18 +1052,18 @@ Art. 87
 incompatibile o l’eletto nel caso in cui l’incompatibilità sopraggiunga successivamente decade dalla
 carica sei mesi dopo l’accertamento dell’incompatibilità, a meno che questa nel frattempo sia
 caduta.
+2Sono riservati i casi di incompatibilità per funzione previsti nelle leggi speciali.
+Incompatibilità per carica e diritto di opzione
 16
 
 150.100
-2Sono riservati i casi di incompatibilità per funzione previsti nelle leggi speciali.
-
-Incompatibilità per carica e diritto di opzione
 1L’autorità che rilascia le credenziali fissa all’eletto che occupa una carica incompatibile
 Art. 88
 un termine di cinque giorni per depositare alla Cancelleria dello Stato o alla cancelleria comunale la
 dichiarazione di esercizio del diritto di opzione.
 2Se l’eletto non opta, si ritiene abbia rinunciato alla carica o alle cariche di più recente elezione.
 3Il rilascio della dichiarazione di fedeltà alla Costituzione e alle leggi equivale ad opzione.
+
 Dichiarazione di fedeltà alla Costituzione e alle leggi
 Art. 89
 L’eletto a una carica secondo la presente legge rilascia la dichiarazione di fedeltà alla
@@ -1116,12 +1116,12 @@ finanziamento della campagna di una votazione.
 2Il Municipio e gli enti comunali di diritto pubblico informano entro tre giorni mediante pubblicazione
 all’albo comunale sulla decisione di versamento di qualsiasi contributo per il finanziamento della
 campagna di una votazione.
+TITOLO VII
+Iniziativa popolare
 
 17
 
 150.100
-TITOLO VII
-Iniziativa popolare
 Promotori
 1La domanda di iniziativa popolare deve essere presentata alla Cancelleria dello Stato
 Art. 93
@@ -1181,15 +1181,14 @@ Attestazione di validità delle firme
 Art. 98
 a) attesta la validità delle firme depositate entro il termine, apposte dai cittadini iscritti nel Comune
 con diritto di voto in materia cantonale;
+b) annulla gli spazi non riempiti da firme;
+c) attesta il numero di firme valide;
+
 18
 
 150.100
-b)
-c)
 d)
 
-annulla gli spazi non riempiti da firme;
-attesta il numero di firme valide;
 segnala alla Cancelleria dello Stato le irregolarità constatate in occasione dell’attestazione del
 diritto di voto;
 e) registra le firme già vidimate.
@@ -1245,11 +1244,11 @@ Stato dovrà sottoporre preliminarmente e contemporaneamente al popolo il quesit
 rivedere la Costituzione e, in caso affermativo, se il progetto debba essere elaborato dal Gran
 Consiglio o da una Costituente, la quale in tale caso sarà eletta con le norme stabilite per l’elezione
 del Gran Consiglio.
+2Il Gran Consiglio o la Costituente allestisce il progetto di riforma totale entro il termine di cinque
+anni dalla pubblicazione dei risultati della votazione preliminare nel Foglio ufficiale.
 19
 
 150.100
-2Il Gran Consiglio o la Costituente allestisce il progetto di riforma totale entro il termine di cinque
-anni dalla pubblicazione dei risultati della votazione preliminare nel Foglio ufficiale.
 
 b) riforma parziale
 Art. 105 1La domanda di iniziativa può essere presentata in forma di proposta generica o di
@@ -1304,11 +1303,13 @@ avvenire entro sessanta giorni dalla pubblicazione dei risultati della raccolta 
 2Nella votazione sono posti i quesiti seguenti:
 «Volete la riforma totale della Costituzione?».
 e in caso affermativo:
+«Volete che il progetto sia elaborato dal Gran Consiglio o dalla Costituente?».
+
 20
 
 150.100
-«Volete che il progetto sia elaborato dal Gran Consiglio o dalla Costituente?».
 3Se la maggioranza si pronuncia in favore della Costituente, il Consiglio di Stato convoca le
+
 assemblee per l’elezione della Costituente secondo le modalità per l’elezione del Gran Consiglio.
 Domanda di riforma parziale della Costituzione e di iniziativa legislativa: votazione
 Art. 111 1La votazione sulla domanda di riforma parziale della Costituzione e sulla domanda di
@@ -1358,12 +1359,14 @@ preliminare, alla pubblicazione nel Foglio ufficiale.
 autorizzati a presentare la dichiarazione di ritiro.
 b) esame della domanda
 Art. 117 Per l’esame della domanda valgono le disposizioni dell’articolo 94.
-
+Deposito delle adesioni
 21
 
 150.100
-Deposito delle adesioni
-Art. 118 Le adesioni dei Comuni devono essere depositate alla Cancelleria dello Stato.
+Art. 118
+
+Le adesioni dei Comuni devono essere depositate alla Cancelleria dello Stato.
+
 Altre disposizioni
 Art. 119 1Valgono per analogia le norme sulle iniziative e sui referendum popolari.
 2Il regolamento stabilisce le ulteriori modalità.
@@ -1414,12 +1417,12 @@ dei nuovi membri.
 2I nuovi eletti restano in carica fino allo scadere del periodo in corso.
 Diritto suppletorio
 Art. 127 Sono applicabili per analogia le norme in materia di referendum.
-
+TITOLO XI
+Pubblicazioni
 22
 
 150.100
-TITOLO XI
-Pubblicazioni
+
 Pubblicazioni
 a) in generale
 Art. 128 1Le pubblicazioni del Consiglio di Stato e dell’Ufficio cantonale di accertamento sono
@@ -1470,13 +1473,12 @@ reclamo al Consiglio di Stato; la decisione su reclamo è definitiva, riservato 
 cantonale amministrativo.
 5Il termine è di tre giorni a decorrere da quello in cui è stato compiuto l’atto che si intende impugnare
 o dalla scoperta del motivo di impugnazione.
+6Il Tribunale cantonale amministrativo o il Consiglio di Stato, previa sommaria indagine, decreta i
+provvedimenti d’urgenza, riservato il ricorso secondo l’articolo 134.
 
 23
 
 150.100
-6Il Tribunale cantonale amministrativo o il Consiglio di Stato, previa sommaria indagine, decreta i
-provvedimenti d’urgenza, riservato il ricorso secondo l’articolo 134.
-
 Ricorso contro i risultati delle votazioni e delle elezioni
 Art. 134 1Le decisioni del Consiglio di Stato e dell’Ufficio cantonale di accertamento sono
 definitive, riservato il diritto federale.
@@ -1513,6 +1515,11 @@ Strumenti tecnici e informatici
 Impiego di strumenti per le operazioni di spoglio
 Art. 139 Per le operazioni di spoglio, il Consiglio di Stato può prevedere l’impiego di strumenti
 tecnici e informatici; sono riservate le disposizioni federali.
+Raccolta di informazioni
+Art. 139a1 1La Cancelleria dello Stato raccoglie dai Comuni le informazioni in merito alla riuscita,
+alla ricevibilità, all’eventuale ritiro e al risultato della votazione di iniziative popolari, di referendum e
+delle domande di revoca del Municipio.
+2Le informazioni sono pubblicate gratuitamente sulla pagina internet del Cantone.
 TITOLO XV
 Disposizioni finali
 Disposizioni esecutive
@@ -1520,27 +1527,22 @@ Art. 140 Il Consiglio di Stato emana le disposizioni di esecuzione della legge.
 Abrogazione del diritto previgente
 Art. 141 La legge sull’esercizio dei diritti politici del 7 ottobre 1998 è abrogata.
 Entrata in vigore
-Art. 142 1Trascorsi i termini per l’esercizio del diritto di referendum e ricevuta l’approvazione della
-Confederazione,1 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino ufficiale
-delle leggi.
 1
+
+Art. introdotto dalla L 8.11.2021; in vigore dal 14.1.2022 - BU 2022, 18.
 
 24
 
-Approvata dalla Cancelleria federale: il 30 aprile 2019 - BU 2019, 265.
-
 150.100
-2Il Consiglio di Stato ne fissa l’entrata in vigore.2
-
-DISPOSIZIONE TRANSITORIA (BU 2019, 265)
-Il cittadino ticinese all’estero rimane iscritto nel catalogo elettorale comunale e cantonale
-conformemente al diritto previgente fino al 31 dicembre dell’anno successivo all’approvazione da
-parte del Popolo della modifica dell’articolo 30 della Costituzione della Repubblica e Cantone Ticino
-del 14 dicembre 1997.
-
+Art. 142 1Trascorsi i termini per l’esercizio del diritto di referendum e ricevuta l’approvazione della
+Confederazione,2 la presente legge, unitamente al suo allegato, è pubblicata nel Bollettino ufficiale
+delle leggi.
+2Il Consiglio di Stato ne fissa l’entrata in vigore.3
 Pubblicata nel BU 2019, 265.
 
 2
+3
 
+Approvata dalla Cancelleria federale: il 30 aprile 2019 - BU 2019, 265.
 Entrata in vigore: 1° settembre 2019 - BU 2019, 265.
 25
