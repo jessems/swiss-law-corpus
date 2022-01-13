@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220101-it-xml-3.xml"
+version: "2022-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220114/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220114-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 1° gennaio 2022)
+dell’8 giugno 2012 (Stato 14 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -379,7 +379,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^32]<sup></sup>sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^33] sul controllo dei beni a duplice impiego (OBDI)[^34].
+- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^32] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^33] sul controllo dei beni a duplice impiego (OBDI)[^34].
 - 2.
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -862,8 +862,6 @@ Allegato 10
 | 8 | 3811 21 00 3811 29 00 3811 90 90 | Additivi miglioratori della stabilità termica Miglioratori della stabilità termica per oli lubrificanti:– contenenti oli di petrolio;– altri; Miglioratori della stabilità termica per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
 | 9 | 3811 21 00 3811 29 00 3811 90 90 | Inibitori di corrosione Inibitori di corrosione per oli lubrificanti:– contenenti oli di petrolio;– altri; Inibitori di corrosione per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
 | 10 | <br><br> 3811 21 00 3811 29 00 3811 90 90 | Prodotti antigelo per sistemi di alimentazione del carburante (additivi antighiaccio) Prodotti antigelo per sistemi di alimentazione del carburante per oli lubrificanti:– contenenti oli di petrolio;– altri; Prodotti antigelo per sistemi di alimentazione del carburante per altri liquidi utilizzati per gli stessi scopi degli oli minerali. |
-
-- [tab]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
