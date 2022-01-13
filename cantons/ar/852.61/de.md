@@ -1,480 +1,277 @@
 ---
 jurisdiction: "AR"
 number: "852.61"
-title: "Verordnung zum Gesetz über die Kantonsbeiträge an Institutionen zur Förderung der Eingliederung von invaliden Personen"
+title: "Verordnung zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung"
 lang: "de"
-version: "2016-09-30"
-source: "https://www.lexfind.ch/tolv/9214/de"
+version: "2022-01-14"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.61/versions/1404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2547"
-format: "pdf"
+format: "lexwork"
 ---
 
 852.61
 
-Verordnung
-zum Gesetz über die Kantonsbeiträge an
-Institutionen zur Förderung der Eingliederung
-von invaliden Personen
-vom 18. Dezember 2007 (Stand 30. September 2016)
+Verordnung<br>zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung
+
+(Behindertenfinanzierungsverordnung; BeFiV)
+
+vom 11.01.2022 (Stand 14.01.2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
-gestützt auf das Gesetz über die Kantonsbeiträge an Institutionen zur Förderungder Eingliederung von invaliden Personen1),
+
+gestützt auf Art. 28 des Gesetzes zur Finanzierung von Leistungsangeboten für Menschen mit Behinderung vom 1. November 2021[^1],
+
 verordnet:
 
-I. Anerkennung und Aufsicht
-Art. 1
-1
+# (1.) 1. Abschnitt: Beiträge an Wohnheime, Werkstätten und Tagesstätten
 
-(1.)
+## (I.) I. Anerkennung als Leistungserbringer
 
-Gesuche
+###### Art. 1 Definition als Leistungserbringer
 
-Anerkennungsgesuche sind beim Amt für Soziales einzureichen. *
+<sup>1</sup> Als Wohnheime gelten Einrichtungen für kollektives Wohnen, die wenigstens 12 Wohnplätze für Personen im Sinne von Art. 2 Abs. 2 BeFiG anbieten.
 
-2
+<sup>2</sup> Als Werkstätten gelten Tagesstrukturen mit Lohnbeschäftigung, die sich vorwiegend an Personen im Sinne von Art. 2 Abs. 2 BeFiG richten und wenigstens sechs Plätze für deren Beschäftigung anbieten.
 
-Das Gesuch hat alle notwendigen Unterlagen und Angaben zu enthalten.
-Massgebend sind die einschlägigen Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für Sozialversicherungen (vgl. Anhang).
-3
+<sup>3</sup> Als Tagesstätten gelten Tagesstrukturen ohne Lohnbeschäftigung, die sich vorwiegend an Personen im Sinne von Art. 2 Abs. 2 BeFiG richten und wenigstens sechs Plätze für deren Betreuung anbieten.
 
-Das Amt für Soziales ist, soweit es für die Beurteilung notwendig ist, befugt, weitere Unterlagen oder Angaben zu verlangen. *
-Art. 2
+###### Art. 2 Anerkennungsverfahren
 
-Entscheid über Anerkennung und Entzug der Anerkennung
+<sup>1</sup> Gesuche um Anerkennung sind mit den erforderlichen Unterlagen zum Nachweis der Voraussetzungen nach Art. 4 BeFiG beim Amt für Soziales einzureichen. Das Amt für Soziales kann zusätzliche Unterlagen einverlangen.
 
-1
+<sup>2</sup> Verfügungen über die Anerkennung werden im Amtsblatt veröffentlicht. Die Veröffentlichung wird den beschwerdeberechtigten Organisationen[^2] angezeigt.
 
-Über Anerkennungsgesuche entscheidet das Departement Gesundheit und
-Soziales. Die Anerkennung wird erteilt, wenn *
-a)
-b)
+###### Art. 3 Verzeichnis
 
-eine Betriebsbewilligung vorliegt,
-die Voraussetzungen nach Art. 6 des Gesetzes und die einschlägigen
-Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für
-Sozialversicherungen (vgl. Anhang) erfüllt sind,
+<sup>1</sup> Das Amt für Soziales veröffentlicht im Internet ein Verzeichnis der anerkannten Leistungserbringer.
 
-1)
+<sup>2</sup> Das Verzeichnis umfasst folgende Angaben:
 
-KFEG (bGS 852.61)
-* vgl. Änderungstabelle am Schluss des Erlasses
-Lf. Nr. / Abl. 1069
+- a) die Namen und die Adressen der Institution und der Trägerschaft;
+- b) die Namen der Vorsitzenden des obersten Leitungsorgans und der Geschäftsleitung;
+- c) die Art des Leistungsangebots und die Zahl der angebotenen Plätze.
 
-1
+###### Art. 4 Interkantonale Wirkung
 
-852.61
-c)
-d)
+<sup>1</sup> Die Anerkennung nach Art. 4 BeFiG gilt gleichzeitig als Anerkennung nach der Interkantonalen Vereinbarung für soziale Einrichtungen[^3].
 
-Ausserrhodische Gesetzessammlung
+###### Art. 5 Änderung der Verhältnisse
 
-Angebot und Konzept der Einrichtung einem ausgewiesenen quantitativen und qualitativen Bedarf des Kantons entsprechen,
-eine Leistungsvereinbarung (Art. 5) besteht.
+<sup>1</sup> Anerkannte Leistungserbringer sind verpflichtet, das Amt für Soziales frühzeitig über alle wesentlichen Änderungen der Verhältnisse zu orientieren.
 
-2
+## (II.) II. Beitragsbemessung
 
-Die Anerkennung ist auf die Dauer der Leistungsvereinbarung befristet. Für
-die Erneuerung der Anerkennung gelten die Bestimmungen über die Erteilung.
-3
+###### Art. 6 Bemessungsgrundlagen
 
-Die Anerkennung kann mit Auflagen und Bedingungen verbunden werden.
-Sie kann auch nur für Teilbereiche einer Einrichtung erteilt werden.
-4
+<sup>1</sup> Die Beitragspauschalen werden nach der Einstufung des individuellen Betreuungsbedarfs und dem anrechenbaren Nettoaufwand je Verrechnungseinheit festgelegt.
 
-Die Anerkennung wird vom Departement entzogen, wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind. Sie kann ebenfalls entzogen
-werden, wenn Auflagen und Bedingungen nicht eingehalten oder gesetzliche
-Bestimmungen verletzt wurden. Vor einem Entzug ergeht eine Verwarnung
-unter Ansetzung einer angemessenen Frist zur Behebung der festgestellten
-Mängel.
-Art. 3
+<sup>2</sup> Die Verrechnungseinheiten werden in der Leistungsvereinbarung definiert.
 
-Änderung der Verhältnisse und besondere Vorkommnisse
+###### Art. 7 Individueller Betreuungsbedarf
 
-1
+<sup>1</sup> Der individuelle Betreuungsbedarf ist nach dem IBB-Einstufungssystem der SODK Ost+ZH zu erheben. Das Departement Gesundheit und Soziales kann Richtlinien erlassen.
 
-Die Institutionen teilen dem Amt für Soziales wesentliche Änderungen der
-Organisation oder der Tätigkeit, insbesondere die Erweiterung, Verlegung
-oder Einstellung des Betriebs, umgehend und möglichst im Voraus, mit. *
-2
+<sup>2</sup> Die Leistungserbringer erheben den individuellen Betreuungsbedarf in der Regel jährlich und für jedes Leistungsangebot separat.
 
-Besondere Vorkommnisse, wie schwere Unfälle oder strafbare Handlungen
-beziehungsweise der Verdacht darauf, sind dem Amt für Soziales unverzüglich zu melden. *
-Art. 4
+<sup>3</sup> Die Einstufung kann jederzeit überprüft werden.
 
-Aufsicht
+###### Art. 8 Anrechenbarer Nettoaufwand
 
-1
+<sup>1</sup> Der anrechenbare Nettoaufwand wird nach den Bestimmungen der IVSE[^4] ermittelt.
 
-Das Departement Gesundheit und Soziales hat die Aufsicht über die Einrichtungen. Es überprüft regelmässig die Einhaltung der Anerkennungsvoraussetzungen. Bei Bedarf können externe Fachpersonen beigezogen werden. *
-2
+## (III.) III. Höchstansätze
 
-Dem Departement sind auf Verlangen jederzeit Zutritt zu den Räumlichkeiten der Institutionen zu gewähren, die erforderlichen Auskünfte zu erteilen
-und Unterlagen zur Verfügung zu stellen.
+###### Art. 9 Wohnheime
 
-2
+<sup>1</sup> In Wohnheimen können für den Betreuungsaufwand pro Person höchstens angerechnet werden:
 
-Ausserrhodische Gesetzessammlung
+| IBB-Einstufung | Fr./Tag | Fr./Monat |
+|---|---|---|
+| 0 | 54.– | 1'620.– |
+| 1 | 108.– | 3'240.– |
+| 2 | 180.– | 5'400.– |
+| 3 | 252.– | 7'560.– |
+| 4 | 306.– | 9'180.– |
 
-852.61
+<sup>2</sup> Als Objektaufwand können höchstens Fr. 130.– pro Person und Tag angerechnet werden.
 
-II. Betriebsbeiträge
-Art. 5
+###### Art. 10 Werkstätten
 
-(2.)
+<sup>1</sup> In Werkstätten können als Nettoaufwand pro Person höchstens angerechnet werden:
 
-Leistungsvereinbarungen
+- a) pro Tag Fr. 114.–;
+- b) pro Monat Fr. 2'470.–.
 
-1
+###### Art. 11 Tagesstätten
 
-Das Departement Gesundheit und Soziales und die anerkannten Einrichtungen regeln die gegenseitigen Leistungen in Vereinbarungen; diese sind
-zu befristen. *
-2
+<sup>1</sup> In Tagesstätten können als Betreuungsaufwand pro Person höchstens angerechnet werden:
 
-Inhalt und Modalitäten richten sich nach den einschlägigen Kreisschreiben
-und zugehörigen Erläuterungen des Bundesamtes für Sozialversicherungen
-(vgl. Anhang).
-3
+| IBB-Einstufung | Fr./Tag | Fr./Monat |
+|---|---|---|
+| 0 | 21.– | 455.– |
+| 1 | 63.– | 1'365.– |
+| 2 | 105.– | 2'275.– |
+| 3 | 147.– | 3'185.– |
+| 4 | 189.– | 4'095.– |
 
-Können sich das Departement Gesundheit und Soziales und die Einrichtung über Inhalt und Modalitäten der Vereinbarung nicht einigen, erlässt das
-Departement Gesundheit und Soziales eine Verfügung. *
-4
+<sup>2</sup> Als Objektaufwand können höchstens Fr. 81.– pro Person und Tag angerechnet werden.
 
-Mehrjährige Leistungsvereinbarungen sind jährlich zu überprüfen und allenfalls anzupassen.
-Art. 6
+###### Art. 12 Überschreitung der Höchstansätze
 
-Auszahlung
+<sup>1</sup> Das Amt für Soziales kann eine Überschreitung der Höchstansätze bewilligen, wenn wegen chronischer Selbst- oder Fremdgefährdung eine Intensivbetreuung erforderlich ist und eine anderweitige Unterbringung ausser Betracht fällt.
 
-1
+<sup>2</sup> Die Höhe der Leistungsabgeltung ist vorgängig zu vereinbaren.
 
-Während eines Betriebsjahres werden an die jährlichen Betriebsbeiträge
-monatlich oder quartalsweise Zahlungen à conto geleistet. Die Restzahlung
-erfolgt nach Genehmigung der Schlussabrechnung im Jahr, das auf das
-Betriebsjahr folgt. *
+## (IV.) IV. Betriebs- und Rechnungsführung
 
-III. Baubeiträge
-Art. 7
+###### Art. 13 Rechnungslegung und Kostenrechnung
 
-(3.)
+<sup>1</sup> Die anerkannten Leistungserbringer sind zur Rechnungslegung gemäss branchenüblichen Standards verpflichtet.
 
-Genehmigungspflicht
+<sup>2</sup> Sie führen eine Kostenrechnung nach den Richtlinien des Vorstands der Vereinbarungskonferenz IVSE[^5].
 
-1
+<sup>3</sup> Werkstätten haben mit einer Deckungsbeitragsrechnung nachzuweisen, dass der auf die Produktion entfallende Personal- und Materialaufwand durch die selbst erwirtschafteten Erträge gedeckt wird.
 
-Bauvorhaben von anerkannten Institutionen, für welche um Baubeiträge ersucht wird, bedürfen grundsätzlich der Genehmigung durch das Departement Gesundheit und Soziales. Die Genehmigung kann mit Auflagen und
-Bedingungen verbunden werden. *
-2
+<sup>4</sup> Die Leistungsvereinbarung bestimmt das Nähere. Das Amt für Soziales kann darin bestimmte Regelwerke oder Teile davon für verbindlich erklären.
 
-Mit den Bauarbeiten darf vor der Genehmigung nicht begonnen werden.
+###### Art. 14 Verpflegung, Betreuung über Mittag
 
-Art. 8
-1
+<sup>1</sup> In Werkstätten und in Tagesstätten sind den Leistungsnutzenden die Kostenanteile für die Verpflegung und die Betreuung über Mittag in Rechnung zu stellen. Bei Leistungsnutzenden aus Wohnheimen gehen die Kostenanteile zu Lasten des Wohnheims.
 
-Gesuch
+<sup>2</sup> Der Kostenanteil für die Verpflegung entspricht den Ansätzen für Naturalbezüge gemäss Art. 11 der Verordnung über die Alters- und Hinterlassenenverordnung[^6].
 
-Gesuche um Baubeiträge sind beim Amt für Soziales einzureichen. *
+<sup>3</sup> Der Kostenanteil für die Betreuung über Mittag richtet sich nach dem individuellen Betreuungsbedarf und Art. 16 der Verordnung über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung[^7].
 
-3
+###### Art. 15 Äufnung von Schwankungsreserven
 
-852.61
+<sup>1</sup> Überschüsse aus Beitragspauschalen sind einer nach Leistungsbereich differenzierten Schwankungsreserve zuzuweisen.
 
-Ausserrhodische Gesetzessammlung
+<sup>2</sup> Die maximal zulässige Äufnung der Schwankungsreserven beträgt:
 
-2
+- a) für Wohnheime: 10 Prozent des anrechenbaren Nettoaufwands;
+- b) für Werkstätten: im Umfang des Deckungsbeitrags nach Art. 13 Abs. 3, mindestens aber 30 Prozent des anrechenbaren Nettoaufwands;
+- c) für Tagesstätten: 10 Prozent des anrechenbaren Nettoaufwands.
 
-Das Gesuch hat alle notwendigen Unterlagen und Angaben zu enthalten.
-Massgebend sind die einschlägigen Kreisschreiben und zugehörige Erläuterungen des Bundesamtes für Sozialversicherungen (vgl. Anhang).
-3
+<sup>3</sup> Überschüsse, welche die maximal zulässige Äufnung übersteigen, sind dem Kanton zurückzuerstatten. Sie werden mit künftigen Beiträgen verrechnet.
 
-Das Amt für Soziales ist, soweit es für die Beurteilung notwendig ist, befugt, weitere Unterlagen oder Angaben zu verlangen. *
-Art. 9
+###### Art. 16 Verwendung der Schwankungsreserven
 
-Prüfung und Entscheid
+<sup>1</sup> Die Schwankungsreserven sind zweckgebunden zur Deckung von Defiziten im jeweiligen Leistungsbereich zu verwenden.
 
-1
+<sup>2</sup> Das Amt für Soziales kann die ganze oder teilweise Übertragung einer Schwankungsreserve auf einen anderen Leistungsbereich bewilligen.
 
-Das Departement Gesundheit und Soziales überprüft in Zusammenarbeit
-mit dem Amt für Immobilien die eingereichten Angaben und Unterlagen und
-entscheidet gestützt auf das bauliche Gutachten des Amtes für Immobilien
-über die Genehmigung. *
-2
+###### Art. 17 Richtlinien
 
-Für die Beurteilung massgebend sind die einschlägigen Kreisschreiben
-und zugehörige Erläuterungen des Bundesamtes für Sozialversicherungen
-(vgl.Anhang).
+<sup>1</sup> Das Departement Gesundheit und Soziales kann Richtlinien zur Betriebs- und Rechnungsführung erlassen.
 
-IV. Weitere Beiträge
+# (2.) 2. Abschnitt: Integration in Betriebe des ersten Arbeitsmarktes
 
-(4.)
+###### Art. 18 Anerkennung von Integrationsarbeitsplätzen
 
-Art. 10
-1
+<sup>1</sup> Ausbildungs- und Arbeitsplätze in Betrieben des ersten Arbeitsmarktes werden als Integrationsarbeitsplätze anerkannt, wenn sie geeignet sind, die berufliche Integration von Menschen mit Behinderung zu fördern, und wenn die Kosten nicht höher sind als für vergleichbare Arbeitsplätze in Werkstätten.
 
-Die Ausrichtungen von Beiträgen nach Art. 7 des Gesetzes setzt in der Regel den Abschluss einer Leistungsvereinbarung mit dem Departement Gesundheit und Soziales voraus. *
+<sup>2</sup> Die Anerkennung erfolgt durch den Abschluss einer befristeten Leistungsvereinbarung. Die maximale Dauer der Leistungsvereinbarung beträgt vier Jahre.
 
-V. Schluss- und Übergangsbestimmung
-Art. 11
+###### Art. 19 Beiträge an Integrationsarbeitsplätze
 
-(5.)
+<sup>1</sup> Die Beiträge an Integrationsarbeitsplätze werden dem Betrieb quartalsweise in Form einer Leistungspauschale je betreute Person ausgerichtet.
 
-Übergangsbestimmung
+<sup>2</sup> Die Höhe der Leistungspauschale bemisst sich nach dem im Einzelfall ermittelten Unterstützungsbedarf.
 
-1
+<sup>3</sup> Der beitragsberechtigte Betrieb reicht den Ausweis über die erbrachten Leistungen quartalsweise der zuständigen Stelle ein. Die Leistungsvereinbarung bestimmt das Nähere.
 
-Einrichtungen, die bereits vor Inkrafttreten des Gesetzes vom Bundesamt
-für Sozialversicherung anerkannt waren, haben innert sechs Monaten nach
-dessen Inkrafttreten ein Gesuch um Anerkennung einzureichen.
-2
+###### Art. 20 Vollzug und Aufsicht
 
-Bei den vom Bund als beitragsberechtigt anerkannten Einrichtungen erfolgen Finanzierung und Kostenbeteiligung mit Inkrafttreten des Gesetzes nach
-dessen Bestimmungen, soweit nicht vom Bundesgesetzgeber im Rahmen
-der Übergangsfrist zufolge Zuständigkeitswechsel vom Bund auf die Kantone etwas anderes vorgesehen ist.
+<sup>1</sup> Das Departement Gesundheit und Soziales kann eine geeignete öffentliche oder private Stelle mit dem Vollzug der Aufgaben nach Art. 18 und 19 beauftragen.
 
-4
+<sup>2</sup> Der beauftragten Stelle stehen im Rahmen ihrer Vollzugszuständigkeit die aufsichtsrechtlichen Befugnisse nach Art. 22 BeFiG zu.
 
-Ausserrhodische Gesetzessammlung
+# (3.) 3. Abschnitt: Weitere Fördermassnahmen
 
-Art. 12
-1
-
-852.61
+###### Art. 21 Beiträge an Organisationen
 
-Inkrafttreten
+<sup>1</sup> Das Departement Gesundheit und Soziales entscheidet im Rahmen seiner Finanzkompetenzen über Gesuche um Beiträge nach Art. 17 BeFiG.
 
-Die Verordnung tritt am 1. Januar 2008 in Kraft.
+<sup>2</sup> Die Beiträge werden auf der Grundlage einer befristeten Leistungsvereinbarung ausgerichtet. Die maximale Dauer der Leistungsvereinbarung beträgt vier Jahre.
 
-5
+###### Art. 22 Individuelle Unterstützungshilfe
 
-852.61
+<sup>1</sup> Menschen mit Behinderung können individuelle Unterstützungshilfe für die selbständige Alltagsbewältigung beantragen, wenn sie:
 
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-23.06.2009
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-27.09.2016
-27.09.2016
-27.09.2016
-27.09.2016
-27.09.2016
-27.09.2016
-27.09.2016
-
-6
-
-Inkrafttreten
-01.07.2009
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-30.09.2016
-30.09.2016
-30.09.2016
-30.09.2016
-30.09.2016
-30.09.2016
-30.09.2016
-
-Element
-Art. 6 Abs. 1
-Art. 2 Abs. 1
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 3
-Art. 7 Abs. 1
-Art. 9 Abs. 1
-Art. 10 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 8 Abs. 1
-Art. 8 Abs. 3
-Art. 9 Abs. 1
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1116 / 2009, S. 858
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-
-Ausserrhodische Gesetzessammlung
-
-852.61
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 1 Abs. 1
-Art. 1 Abs. 3
-Art. 2 Abs. 1
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 5 Abs. 3
-Art. 6 Abs. 1
-Art. 7 Abs. 1
-Art. 8 Abs. 1
-Art. 8 Abs. 3
-Art. 9 Abs. 1
-Art. 9 Abs. 1
-Art. 10 Abs. 1
-
-Beschluss
-27.09.2016
-27.09.2016
-11.05.2015
-27.09.2016
-27.09.2016
-11.05.2015
-11.05.2015
-11.05.2015
-23.06.2009
-11.05.2015
-27.09.2016
-27.09.2016
-11.05.2015
-27.09.2016
-11.05.2015
-
-Inkrafttreten
-30.09.2016
-30.09.2016
-01.01.2016
-30.09.2016
-30.09.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.07.2009
-01.01.2016
-30.09.2016
-30.09.2016
-01.01.2016
-30.09.2016
-01.01.2016
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1116 / 2009, S. 858
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-
-7
-
-Anhang
-
-852.61
-
-Anhang: Kreisschreiben des Bundesamts für
-Sozialversicherung
-
-KSWSLV
-Kreisschreiben über die Gewährung von Betriebsbeiträgen an Werkstätten
-im Leistungsvertrag für die Dauerbeschäftigung Behinderter (Stand
-1.1.2003); Dokumentnummer 318.507.25
-
-KSOB (2007–2009)
-Kreisschreiben über die Beiträge an Organisationen der privaten Behindertenhilfe. Gültig für Beiträge für die Betriebsjahre 2007-2009; Dokumentnummer 318.507.10
-
-KSBAU
-Kreisschreiben über die Ausrichtung von Bau- und Einrichtungsbeiträgen
-(Stand 1.10.2006); Dokumentnummer 318.107.13
-
-KSES
-Kreisschreiben über die Betriebsbeiträge an Eingliederungsstätten (Stand
-1.1.2007); Dokumentnummer 318.507.18
-
-KSWH
-Kreisschreiben über die Gewährung von Betriebsbeiträgen an Wohnheime,
-kollektive Wohnformen und Tagesstätten für Behinderte (gültig ab 1.1.2007);
-Dokumentnummer 318.507.20
-
-1
-
-852.61
-
-Anhang
-
-KSWS
-Kreisschreiben über die Gewährung von Betriebsbeiträgen an Werkstätten
-für die Dauerbeschäftigung Behinderter (gültig ab 1.1.2007); Dokumentnummer 318.507.19
-
-KSBOB (2004–2006)
-Kreisschreiben über die Beiträge an Organisationen der privaten Behindertenhilfe. Gültig für Beiträge an die Betriebsjahre 2004 bis 2006; Dokumentnummer 318.507.10d
-
-KSBP
-Kreisschreiben zur Bedarfsplanung und Zuteilung von Platz- und Betreuungszuschlägen für Werkstätten und Wohnheime/Tagesstätten gemäss
-Art. 73 Abs. 2 Bst. b und c IVG (gültig ab 1.11.2006); Dokumentnummer
-318.507.23
-
-KSBOB/BW
-Kreisschreiben über die Beiträge an Organisationen der privaten Behindertenhilfe für Leistungen im Bereich des Begleiteten Wohnens. Gültig für Beiträge an die Betriebsjahre ab 2007; keine Dokumentnummer
-
-2
+- a) volljährig und noch nicht im AHV-Alter sind;
+- b) eine ganze IV-Rente oder eine Hilflosenentschädigung der Invaliden-, Unfall- oder Militärversicherung erhalten;
+- c) ihren zivilrechtlichen Wohnsitz seit mindestens einem Jahr in Appenzell Ausserrhoden haben.
+
+<sup>2</sup> Die individuelle Unterstützungshilfe wird nach Massgabe des anerkannten Assistenzbudgets als monatliche Pauschale ausgerichtet.
+
+###### Art. 23 Assistenzbudget
+
+<sup>1</sup> Das Assistenzbudget bemisst sich nach dem behinderungsbedingten Unterstützungsbedarf in folgenden Bereichen:
+
+- a) alltägliche Lebensverrichtungen;
+- b) Haushaltsführung;
+- c) gesellschaftliche Teilhabe und Freizeitgestaltung;
+- d) Erziehung und Kinderbetreuung;
+- e) Ausübung einer gemeinnützigen oder ehrenamtlichen Tätigkeit;
+- f) berufliche Aus- und Weiterbildung;
+- g) Ausübung einer Erwerbstätigkeit auf dem regulären Arbeitsmarkt;
+- h) Überwachung während des Tages;
+- i) Nachtdienst.
+
+<sup>2</sup> Der Unterstützungsbedarf wird in einem standardisierten Verfahren erhoben. Das Amt für Soziales kann eine externe Fachstelle für die Erhebung beiziehen.
+
+<sup>3</sup> Den zuständigen Stellen ist der Zutritt für die notwendigen Abklärungen zu gewähren.
+
+<sup>4</sup> Wesentliche Änderungen in den Verhältnissen sind unverzüglich dem Amt für Soziales zu melden.
+
+# (4.) 4. Abschnitt: Schlussbestimmungen
+
+###### Art. 24 Vollzugszuständigkeit
+
+<sup>1</sup> Der Vollzug steht unter der Aufsicht des Departements Gesundheit und Soziales.
+
+<sup>2</sup> Soweit keine besondere Regelung besteht, ist das Amt für Soziales zuständige Vollzugsbehörde.
+
+###### Art. 25 Kantonale Angebotsplanung
+
+<sup>1</sup> Das Departement Gesundheit und Soziales unterbreitet dem Regierungsrat alle vier Jahre eine kantonale Angebotsplanung mit Planungsbericht.
+
+<sup>2</sup> Die kantonale Angebotsplanung zeigt den Bedarf an Wohnheimen, Werkstätten und Tagesstätten für die Planungsperiode sowie den aktuellen Stand des Leistungsangebots.
+
+<sup>3</sup> Der Planungsbericht gibt Auskunft über die Ziele und die langfristige Entwicklung der kantonalen Angebotsplanung.
+
+###### Art. 26 Schlichtungsstelle
+
+<sup>1</sup> Das Verfahren vor der Schlichtungsstelle dient der einvernehmlichen Lösung von Streitigkeiten aller Art zwischen Menschen mit Behinderung und Leistungserbringern im Kanton.
+
+<sup>2</sup> Die Schlichtungsstelle klärt auf Ersuchen hin den Sachverhalt ab, versucht zwischen den Beteiligten zu vermitteln und gibt ihnen Empfehlungen. Sie hält das Ergebnis ihrer Bemühungen schriftlich fest.
+
+<sup>3</sup> Das Verfahren vor der Schlichtungsstelle ist vertraulich und kostenlos. Es werden keine Parteientschädigungen ausgerichtet.
+
+<sup>4</sup> Das Departement Gesundheit und Soziales bezeichnet nach Anhörung der betroffenen Interessenkreise eine geeignete Organisation als Schlichtungsstelle. Der Leistungsauftrag der Schlichtungsstelle wird jeweils für eine Dauer von maximal vier Jahren vergeben.
+
+###### Art. 27 Übergangsbestimmung
+
+<sup>1</sup> Gesuche um Anerkennung als Leistungserbringer mit Wirkung ab dem 1. Januar 2025 sind bis spätestens 31. Dezember 2023 mit den notwendigen Unterlagen beim Amt für Soziales einzureichen.
+
+Lf. Nr. / Abl. 1451 / 14.01.2022
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 11.01.2022 | 14.01.2022 | Erlass | Erstfassung | 1451 / 14.01.2022 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 11.01.2022 | 14.01.2022 | Erstfassung | 1451 / 14.01.2022 |
+
+[^1]: Behindertenfinanzierungsgesetz, BeFiG (bGS 852.6)
+[^2]: Vgl. Verordnung über die beschwerdeberechtigten Organisationen im Bereich der Institutionen zur Förderung der Eingliederung von invaliden Personen (SR 831.261)
+[^3]: IVSE (bGS 852.5)
+[^4]: Vgl. Art. 20 f. IVSE (bGS 852.5)
+[^5]: Vgl. Art. 21 Abs. 3 IVSE (bGS 852.5)
+[^6]: AHVV (SR 831.101)
+[^7]: bGS 832.311
