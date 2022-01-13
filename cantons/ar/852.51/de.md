@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "852.51"
 title: "Verordnung zur Interkantonalen Vereinbarung für Soziale Einrichtungen"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/1137/show_as_json"
+version: "2022-01-14"
+source: "https://ar.clex.ch/api/de/texts_of_law/852.51/versions/1406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2543"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Interkantonalen Vereinbarung für Soziale Einrichtungen
 
-vom 11.12.2007 (Stand 30.09.2016)
+vom 11.12.2007 (Stand 14.01.2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -27,7 +27,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung regelt den Vollzug der Interkantonalen Vereinbarung für Soziale Einrichtungen (IVSE).
 
-<sup>2</sup> Die Bestimmungen der IVSE zur Aufnahme von Personen (mit Wohnsitz im Kanton Appenzell Ausserrhoden) mit besonderen Betreuungs- und Förderungsbedürfnissen in geeigneten Einrichtungen ausserhalb ihres Wohnkantones[^3] finden sinngemäss auch Anwendung für die Aufnahme dieser Personen in Einrichtungen im Kanton Appenzell Ausserrhoden.
+<sup>2</sup> Soweit keine besondere Regelung besteht, finden die Bestimmungen der IVSE sinngemäss auch Anwendung für die Aufnahme von Personen mit besonderen Betreuungs- und Förderungsbedürfnissen in geeigneten Einrichtungen im innerkantonalen Verhältnis. \*
 
 ###### Art. 2 Verbindungsstelle
 
@@ -42,9 +42,11 @@ verordnet:
 <sup>1</sup> Als Appenzell Ausserrhoder Einrichtungen nach IVSE können anerkannt werden:
 
 - a) Kinder- und Jugendheime, Justizheime, heilpädagogische Gross- und Pflegefamilien sowie Sonderschulen mit Internat;
-- b) Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen;
+- b) \* …
 - c) Stationäre Therapie- und Rehabilitationsangebote im Suchtbereich;
 - d) Einrichtungen der externen Sonderschulung.
+
+<sup>2</sup> Die Anerkennung von Einrichtungen für erwachsene, invalide Personen oder Einheiten solcher Einrichtungen richtet sich nach dem Behindertenfinanzierungsgesetz[^3] und seinen Ausführungsbestimmungen. \*
 
 ###### Art. 4 b) Zuständigkeit
 
@@ -196,14 +198,20 @@ Lf. Nr. / Abl. 1056
 | 11.05.2015 | 01.01.2016 | Art. 15 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 27.09.2016 | 30.09.2016 | Art. 2 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 9 Abs. 1, b) | geändert | 1321 / 2016, S. 1332 |
+| 11.01.2022 | 14.01.2022 | Art. 1 Abs. 2 | geändert | 1451 / 14.01.2022 |
+| 11.01.2022 | 14.01.2022 | Art. 3 Abs. 1, b) | aufgehoben | 1451 / 14.01.2022 |
+| 11.01.2022 | 14.01.2022 | Art. 3 Abs. 2 | eingefügt | 1451 / 14.01.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | 1056 |
+| Art. 1 Abs. 2 | 11.01.2022 | 14.01.2022 | geändert | 1451 / 14.01.2022 |
 | Art. 2 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 2 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 3 Abs. 1, b) | 11.01.2022 | 14.01.2022 | aufgehoben | 1451 / 14.01.2022 |
+| Art. 3 Abs. 2 | 11.01.2022 | 14.01.2022 | eingefügt | 1451 / 14.01.2022 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 Abs. 1, a) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 7 Abs. 1, b) | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -215,6 +223,6 @@ Lf. Nr. / Abl. 1056
 
 [^1]: IVSE (bGS 852.5)
 [^2]: KV (bGS 111.1)
-[^3]: Siehe Art. 1 Abs. 1 IVSE
+[^3]: BeFiG (bGS 852.61)
 [^4]: Insbesondere PAVO (SR 221.222.338), Gesundheitsgesetz (bGS 811.1), Heimverordnung (bGS 811.113), Schulgesetz (bGS 411.0), Schulverordnung (bGS 411.1)
 [^5]: ZUG (SR 851.1)
