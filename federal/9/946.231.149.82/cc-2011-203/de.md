@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220101-de-xml-2.xml"
+version: "2022-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220114/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220114-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Libyen
 
-vom 30. März 2011 (Stand am 1. Januar 2022)
+vom 30. März 2011 (Stand am 14. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
