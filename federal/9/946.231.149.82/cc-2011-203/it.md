@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220101-it-xml-2.xml"
+version: "2022-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220114/it/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220114-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Libia
 
-del 30 marzo 2011 (Stato 1° gennaio 2022)
+del 30 marzo 2011 (Stato 14 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -263,7 +263,7 @@ Allegato 5
 [^18]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 [^19]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 [^20]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^21]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+[^21]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Hol-zikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
 [^22]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
 [^23]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^24]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+[^24]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Hol-zikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.

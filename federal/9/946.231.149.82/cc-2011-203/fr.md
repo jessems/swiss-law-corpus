@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220101-fr-xml-2.xml"
+version: "2022-01-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20220114/fr/xml/fedlex-data-admin-ch-eli-cc-2011-203-20220114-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Libye
 
-du 30 mars 2011 (État le 1<sup>er</sup> janvier 2022)
+du 30 mars 2011 (État le 14 janvier 2022)
 
 Le Conseil fédéral suisse,
 
