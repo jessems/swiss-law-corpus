@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2019-11-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1612/show_as_json"
+version: "2022-01-14"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.1/versions/1614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2536"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-vom 25.11.2007 (Stand 01.11.2019)
+vom 25.11.2007 (Stand 14.01.2022)
 
 Die Stimmberechtigten von Appenzell Ausserrhoden,
 
@@ -350,7 +350,7 @@ beschliessen:
 
 <sup>2</sup> Bei urteilsunfähigen oder minderjährigen Personen ist vor der Entnahme die Zustimmung des Ethikrats einzuholen[^12]. \*
 
-###### Art. 33 Forschung
+###### Art. 33 ...
 
 # (7.) VII. Gesundheitsfachpersonen
 
@@ -498,7 +498,8 @@ beschliessen:
 - c) Einrichtungen der spitalexternen Gesundheits- und Krankenpflege;
 - d) medizinische Laboratorien;
 - e) Einrichtungen zur Bekämpfung der Suchtmittelabhängigkeit;
-- f) Einrichtungen für Gesundheitsförderung, Prävention und Rehabilitation.
+- f) \* Einrichtungen für Gesundheitsförderung, Prävention und Rehabilitation;
+- g) \* Einrichtungen für Menschen mit Behinderung, namentlich Wohnheime, Werkstätten und Tagesstätten.
 
 ###### Art. 49 Bewilligung
 
@@ -955,6 +956,8 @@ Lf. Nr. / Abl. 1037
 | 19.02.2018 | 01.01.2019 | Art. 66b Abs. 4 | eingefügt | 1356 / 2018, S. 267 |
 | 29.10.2018 | 01.11.2019 | Titel 15b | eingefügt | 1369 / 2018, S. 1503 |
 | 29.10.2018 | 01.11.2019 | Art. 66c | eingefügt | 1369 / 2018, S. 1503 |
+| 01.11.2021 | 14.01.2022 | Art. 48 Abs. 2, f) | geändert | 1442 / 05.11.2021 |
+| 01.11.2021 | 14.01.2022 | Art. 48 Abs. 2, g) | eingefügt | 1442 / 05.11.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1049,6 +1052,8 @@ Lf. Nr. / Abl. 1037
 | Art. 42 Abs. 1<sup>bis</sup> | 19.02.2018 | 01.01.2019 | eingefügt | 1356 / 2018, S. 267 |
 | Art. 42 Abs. 2 | 19.02.2018 | 01.01.2019 | geändert | 1356 / 2018, S. 267 |
 | Art. 42a | 19.02.2018 | 01.01.2019 | eingefügt | 1356 / 2018, S. 267 |
+| Art. 48 Abs. 2, f) | 01.11.2021 | 14.01.2022 | geändert | 1442 / 05.11.2021 |
+| Art. 48 Abs. 2, g) | 01.11.2021 | 14.01.2022 | eingefügt | 1442 / 05.11.2021 |
 | Art. 51 | 19.09.2011 | 01.01.2012 | Titel geändert | 1198 / 2011, S. 1091 |
 | Art. 51 Abs. 2 | 19.09.2011 | 01.01.2012 | eingefügt | 1198 / 2011, S. 1091 |
 | Titel 10. | 19.09.2011 | 01.01.2012 | geändert | 1198 / 2011, S. 1091 |
