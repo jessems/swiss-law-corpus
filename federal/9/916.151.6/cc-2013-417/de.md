@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Verordnung des BLW vom 12. Juni 2013 über Sortenkataloge und Sortenlisten landwirtschaftlich genutzter Pflanzenarten (Sortenverordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20210101-de-xml-1.xml"
+version: "2022-01-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20220115/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20220115-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW <br>über Sortenkataloge und Sortenlisten landwirtschaftlich 
 
 (Sortenverordnung)
 
-vom 12. Juni 2013 (Stand am 1. Januar 2021)
+vom 12. Juni 2013 (Stand am 15. Januar 2022)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -50,7 +50,7 @@ Die Sortenkatalog-Verordnung vom 7. Dezember 1998[^2] wird aufgehoben.
 
 ###### Art. 3 Änderung bisherigen Rechts
 
-...[^3]
+…[^3]
 
 ###### Art. 4 Inkrafttreten
 
@@ -73,16 +73,21 @@ Anhang 1
 | 3. Roggen/*Secale cereale* L. |  |  |  |
 | – |  |  |  |
 | 4. Weichweizen (Weizen)/*Triticum aestivum* L. |  |  |  |
+| Alievi | 2021 | Winterform | 41 |
+| Alpettes | 2021 | Winterform | 41 |
 | Alpval | 2020 | Winterform | 41 |
 | Altare | 2010 | Sommerform | 41 |
 | Arina | 1981 | Winterform | 41 |
+| Arpille | 2021 | Sommerform | 41 |
 | Ataro | 2004 | Winterform | 56 |
 | Axen | 2020 | Winterform | 41 |
 | Bardan | 2014 | Winterform | 41 |
 | Baretta | 2016 | Winterform | 41 |
+| Bimis | 2021 | Winterform | 41 |
+| Bishorn | 2021 | Winterform | 41 |
+| Bodeli | 2021 | Winterform | 41 |
 | Bonavau | 2020 | Winterform | 41 |
 | Cadlimo | 2018 | Winterform | 41 |
-| Camadra | 2012 | Sommerform | 41 |
 | Cambrena | 2009 | Winterform | 41 |
 | Campanile | 2019 | Winterform | 41 |
 | Campello | 2016 | Winterform | 41 |
@@ -96,12 +101,11 @@ Anhang 1
 | CH Combin | 2007 | Winterform | 41 |
 | CH Nara | 2007 | Winterform | 41 |
 | CH Rubli | 2007 | Sommerform | 41 |
-| Chasseral | 2012 | Sommerform | 41 |
 | Chaumont | 2012 | Winterform | 41 |
 | Chilly | 2018 | Winterform | 131 |
 | Ciavena | 2013 | Sommerform | 41 |
+| Colinta | 2021 | Winterform | 41 |
 | Colmetta | 2015 | Winterform | 41 |
-| Corbetta | 2012 | Sommerform | 41 |
 | Diavel | 2018 | Sommer- und Winterform | 41 |
 | Digana | 2011 | Sommerform | 41 |
 | Dilago | 2017 | Winterform | 41 |
@@ -111,6 +115,7 @@ Anhang 1
 | Forteresse | 2020 | Winterform | 41 |
 | Gagnone | 2019 | Sommerform | 41 |
 | Galaxie | 1991 | Winterform | 116 |
+| Gibloux | 2021 | Sommerform | 41 |
 | Glaruna | 2017 | Sommerform | 41 |
 | Hanswin | 2013 | Winterform | 41 |
 | Harry | 2014 | Winterform | 61 |
@@ -147,6 +152,7 @@ Anhang 1
 | Russi | 2019 | Winterform | 41 |
 | Scaletta | 2005 | Winterform | 41 |
 | Scaro | 2006 | Winterform | 56 |
+| Schilthorn | 2021 | Winterform | 41 |
 | Segor | 2003 | Winterform | 41 |
 | Sella | 2007 | Sommerform | 41 |
 | Sertori | 2009 | Winterform | 41 |
@@ -156,7 +162,6 @@ Anhang 1
 | Spluga | 2017 | Winterform | 41 |
 | Stanga | 2011 | Sommerform | 41 |
 | Suretta | 2009 | Winterform | 41 |
-| Tamaro | 1992 | Winterform | 41 |
 | Tamborello | 2020 | Winterform | 41 |
 | Tenca | 2017 | Sommerform | 41 |
 | Tengri | 2007 | Winterform | 56 |
@@ -166,7 +171,6 @@ Anhang 1
 | Toronit | 1996 | Sommerform | 41 |
 | Vanilnoir | 2014 | Winterform | 41 |
 | Varappe | 2018 | Winterform | 41 |
-| Vully | 2012 | Sommerform | 41 |
 | Wital | 2018 | Winterform | 56 |
 | Wiwa | 2005 | Winterform | 56 |
 | Zinal | 2003 | Winterform | 41 |
@@ -177,7 +181,6 @@ Anhang 1
 | Edelweisser | 2018 |  | 56 |
 | Flauder | 2019 | Sommer- und Winterform | 56 |
 | Gletscher | 2018 |  | 56 |
-| Hubel | 1992 |  | 41 |
 | Lueg | 1990 |  | 41 |
 | Oberkulmer Rotkorn | 1948 |  | 41 |
 | Ostro | 1978 |  | 41 |
@@ -192,10 +195,11 @@ Anhang 1
 | Balino | 2018 | Winterform | 41 |
 | Bedretto | 2003 | Winterform | 41 |
 | Larossa | 2014 | Winterform | 41 |
+| Lerma | 2021 | Winterform | 41 |
 | Prader | 1997 | Winterform | 41 |
-| Sandro | 1992 | Sommerform | 41 |
 | Trado | 1998 | Wechselform | 41 |
 | Trialdo | 2011 | Winterform | 41 |
+| Triangoli | 2021 | Winterform | 41 |
 | Villars | 2013 | Sommerform | 41 |
 
 | Sortenbezeichnung | Aufnahme | Anwendungstyp* | Prüfungsregion** | Frühreife | Verantwortliche für die Erhaltungszüchtung |
@@ -216,7 +220,7 @@ Anhang 1
 
 | Sortenbezeichnung | Registrierung | Bemerkung | Verantwortliche für die Erhaltungszüchtung |
 |---|---|---|---|
-| 1. ... |  |  |  |
+| 1. … |  |  |  |
 | 2. Triticale/*X Triticosecale* Wittm. |  |  |  |
 | – |  |  |  |
 
@@ -276,11 +280,13 @@ Anhang 3
 | Felovia | 2009 |  | 162 |
 | Italienisches Raigras, Westerwoldisches Raigras/*Lolium multiflorum* Lam. |  |  |  |
 | Italienisches Raigras: |  |  |  |
+| Bipes | 2021 |  | 162 |
 | Caribu | 2005 |  | 162 |
 | Elvis | 2012 |  | 263 |
 | Midas | 2011 |  | 162 |
 | Morunga | 2010 |  | 162 |
 | Numida | 2016 |  | 162 |
+| Oryttus | 2021 |  | 162 |
 | Oryx | 2000 |  | 162 |
 | Rabiosa | 2015 |  | 162 |
 | Xanthia | 2016 |  | 162 |
@@ -305,7 +311,6 @@ Anhang 3
 | Calibra | 2001 | spät | 192 |
 | Koala | 2018 | spät, diploid | 162 |
 | Lacerta | 1996 | früh | 162 |
-| Lipresso | 2001 | früh | 182 |
 | Premium | 2001 | spät | 21 |
 | Salamandra | 2001 | früh | 162 |
 | Salmo | 2013 | früh | 162 |
@@ -332,8 +337,8 @@ Anhang 3
 | Comer | 1998 |  | 202 |
 | Moverdi | 2004 |  | 192 |
 | Wiesenrispengras/*Poa pratensis* L. |  |  |  |
+| Hitobia | 2021 |  | 162 |
 | Selista | 2014 |  | 162 |
-| Sepia | 2014 |  | 162 |
 | Goldhafer/*Trisetum flavescens* L. |  |  |  |
 | – |  |  |  |
 | 2. Leguminosen/*Leguminosae* |  |  |  |
@@ -343,16 +348,13 @@ Anhang 3
 | – |  |  |  |
 | Luzerne/*Medicago sativa* L. |  |  |  |
 | Cannelle | 2001 |  | 116 |
-| Filla | 2001 |  | 209 |
-| Fraver | 2001 |  | 209 |
 | Esparsette/*Onobrychis viciifolia* Scop. |  |  |  |
 | Perdix | 2011 |  | 162 |
 | Perly | 1992 |  | 162 |
 | Futtererbse/*Pisum sativum* L. |  |  |  |
 | – |  |  |  |
 | Alexandrinerklee/*Trifolium alexandrinum* L. |  |  |  |
-| Elite II | 2001 |  | 219 |
-| Tabor | 1980 | einschnittig | 222 |
+| Elite II | 2001 |  | 193 |
 | Winner | 2001 |  | 224 |
 | Rotklee/*Trifolium pratense* L. |  |  |  |
 | Astur | 1999 | tetraploider Mattenklee | 162 |
@@ -379,12 +381,12 @@ Anhang 3
 | Semperina | 2016 | diploider Mattenklee | 162 |
 | Weissklee/*Trifolium repens* L. |  |  |  |
 | Apis | 2000 | grossblättrig | 162 |
-| Beaumont | 2015 | grossblättrig | 165 |
+| Beaumont | 2015 | grossblättrig | 193 |
 | Bombus | 2000 | grossblättrig | 162 |
 | Fiona | 2008 | grossblättrig | 162 |
 | Munida | 2014 | grossblättrig | 162 |
 | Perserklee/*Trifolium resupinatum* L. |  |  |  |
-| Lightning | 2001 |  | 219 |
+| Lightning | 2001 |  | 193 |
 | Ackerbohne/*Vicia faba* L. |  |  |  |
 | – |  |  |  |
 | 3. Andere Arten von Futterpflanzen |  |  |  |
@@ -396,7 +398,7 @@ Anhang 4
 
 # Sortenkatalog für Öl- und Faserpflanzenarten
 
-1. ...
+1. …
 
 | Sortenbezeichnung | Registrierung | Verantwortliche für die Erhaltungszüchtung |
 |---|---|---|
@@ -439,6 +441,9 @@ Anhang 5
 | Agueda KWS | 2020 | 78 |
 | BTS 2725 | 2020 | 992 |
 | Caroll | 2020 | 990 |
+| Chevrolet | 2021 | 990 |
+| Dunant | 2021 | 990 |
+| Escadia KWS | 2021 | 78 |
 | Novalina KWS | 2020 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
 | Smart Manja KWS | 2020 | 78 |
@@ -502,385 +507,231 @@ Anhang 7
 | Prunus St. Julien Typ Wädenswil |  |  |
 | Prunus WaVit |  |  |
 | 2. Edelreiser |  |  |
-| 2.1 Apfel (*Malus* *Mill*) |  |  |
+| 2.1 Apfel (*Malus*Mill.) |  |  |
 | Admiral |  |  |
 | Alant |  | Grosser Prinzessinapfel, Edler Prinzessinapfel, Princesse Noble, Zimtapfel |
-| Dalili |  |  |
-| Ananas Reinette |  |  |
+| Ananas Reinette |  | Ananasrenette, Goldapfel |
 | Ariwa |  |  |
-| Arlet |  |  |
-| Bellefleur | gelb |  |
-| Berlepsch | Rot |  |
-| Berner Rosen |  |  |
-| Blauacher | Wädenswil |  |
-| Bittenfelder Sämling |  |  |
-| Bohnapfel |  |  |
-| Boskoop | Ordinaire |  |
-| Boskoop | Rot |  |
-| Boskoop | Schmitz-Hübsch |  |
-| Boskoop | Bielaar |  |
-| Braeburn | Hillwell |  |
-| Braeburn | MaririRed |  |
-| Bramley’s Seedling |  |  |
-| Brettacher |  |  |
-| Champagner Reinette |  |  |
-| Cox Orange | Korallo = T21 |  |
-| Cox Orange | Kummer |  |
-| Delgollune – Delbard Jubilé |  |  |
-| Discovery |  |  |
-| Dülmener Herbstrosenapfel |  |  |
-| Elstar |  |  |
-| Elstar | Elshof |  |
-| Elstar | Red Elstar |  |
-| Empire |  |  |
-| Engelberger Reinette |  |  |
-| Enterprise |  |  |
-| Fiesta |  |  |
-| Florina |  |  |
-| Frureru |  |  |
-| Gala | Galaxy |  |
-| Gala | Royal Gala |  |
-| Gala | Schniga |  |
-| Gala | Mondial |  |
-| Galmac |  |  |
+| Arlet |  | Swiss Gourmet |
+| Bellefleur |  |  |
+| Berlepsch |  | Freiherr von Berlepsch, <br>Berlepschs Goldreinette |
+| Berner Rosen |  | Neuer Berner Rosenapfel |
+| Bohnapfel |  | Rheinischer Bohnapfel |
+| Boskoop |  | Reinette de Montfort |
+| Braeburn |  |  |
+| Bramley's Seedling |  |  |
+| Breitacher |  | Schweizer Breitacher, Breitiker, <br>Pomeranzenapfel |
 | CH 101 |  |  |
-| Gehrers Rambur |  |  |
-| Gewürzluikenapfel |  |  |
-| Glockenapfel |  |  |
+| Champagner Reinette |  | Jahrapfel, Loskrieger |
+| Cox Orange |  | Cox's Orangen Reinette |
+| Dalili |  |  |
+| Discovery |  | Thurston August |
+| Elstar |  |  |
+| Empire |  |  |
+| Florina |  | Querina |
+| Gala |  | Gala Delicious |
+| Galmac |  |  |
+| Glockenapfel |  | Weisser Winterglockenapfel |
 | Gloster |  |  |
-| Golden Delicious | GD 85 |  |
-| Golden Delicious | Reinders |  |
-| Golden Delicious | Smoothee |  |
-| Golden Delicious | Klon B |  |
+| Golden Delicious |  | Gelber Köstlicher |
 | Golden Orange |  |  |
 | Goldlane |  |  |
-| Goldparmäne |  |  |
-| Goldparmäne | Rot |  |
-| Goldreinette von <br>Blenheim |  |  |
-| Goldstar |  |  |
+| Goldparmäne |  | Reine des Reinettes |
+| Goldreinette <br>von Blenheim |  | Blenheim, Woodstock Pippin |
 | Goro |  |  |
-| Grahams Jubiläumsapfel |  |  |
 | Granny Smith |  |  |
 | Grauer Hordapfel |  |  |
-| Gravensteiner | Friedli |  |
-| Gravensteiner | Oeschberg |  |
-| Gravensteiner | Rellstab |  |
+| Gravensteiner |  |  |
 | Hauxapfel |  |  |
 | Heimenhofer |  |  |
-| Heisei Fuji |  |  |
 | Idared |  |  |
 | Iduna |  |  |
-| Ingrid Marie |  |  |
-| Jakob Fischer |  |  |
-| Jakon Lebel |  |  |
-| James Grieve | Rot |  |
+| Ingrid Marie |  | Hoed Orange |
+| Jakob Fischer |  | Schöner vom Oberland |
+| Jakob Lebel |  | Jaques Lebel |
+| James Grieve |  |  |
 | Jerseyred |  |  |
 | Jonagold |  |  |
-| Jonagold | Wilmuta |  |
-| Jonagold | Novajo |  |
-| Jonagored | (10313) |  |
-| Jonathan | Watson |  |
+| Jonathan |  | Ulster Seedling |
 | Julyred |  |  |
-| Kanadareinette, Weisse |  |  |
-| Kardinal Bea |  |  |
+| Kanada Reinette |  | Reinette blanche du Canada |
 | Karneval |  |  |
-| Kaiser Willhelm |  |  |
 | Kidd’s Orange |  |  |
-| Klarapfel |  |  |
+| Klarapfel |  | Transparente blanche |
 | La Flamboyante |  |  |
 | Ladina |  |  |
 | Landsberger Reinette |  |  |
-| Leipferdinger Langstiel |  |  |
 | Liberty |  |  |
-| Linsenhofer Sämling |  |  |
-| Luna |  |  |
-| Macintosh Spur |  |  |
-| Maigold |  |  |
+| Maigold |  | Winegoldt |
 | Marina |  |  |
-| Maunzenapfel |  |  |
+| McIntosh |  |  |
 | Milwa |  |  |
 | Mira |  |  |
 | Moonlight |  |  |
-| Nela |  |  |
-| Niederhelfenschwiler Beeriapfel |  | Beeriapfel |
+| Niederhelfenschwiler <br>Beeriapfel |  | Beeriapfel |
 | Ontario Reinette |  |  |
 | Opal |  |  |
-| Orion |  |  |
-| Otava |  |  |
-| Pilot |  |  |
 | Pinova |  |  |
-| Pinova | Evelina (RoHo 3615) |  |
-| Piros |  |  |
-| Primerouge |  |  |
-| Prinz Albrecht von Preussen |  |  |
-| Rajka |  |  |
 | Reanda |  |  |
 | Red Delicious |  |  |
 | Redspring |  |  |
-| Reka |  |  |
-| Renora |  |  |
 | Remo |  |  |
-| René |  |  |
 | Resi |  |  |
 | Retina |  |  |
 | Rewena |  |  |
-| Rheinischer Krummstiel |  |  |
+| Rheinischer <br>Winterrambour |  | Menznauer Jäger, Teuringer |
+| Rheinlands Ruhm |  | Thurgauer Borsdorfer |
 | Rondo |  |  |
-| Rubinette Rafzubin |  |  |
-| Rubinette Rosso – <br>Rafzubex |  |  |
 | Rubinola |  |  |
-| Saturn |  |  |
-| Sauergrauech | Rot |  |
-| Schneiderapfel |  |  |
-| Schweizer Orangenapfel |  |  |
-| Shalimar |  |  |
+| Sauergrauech |  | Grauech, Rienggel |
+| Schneiderapfel |  | Albisser |
+| Schweizer Orangenapfel |  | Orange Suisse |
 | Sirius |  |  |
-| Solaris |  |  |
 | Spartan |  |  |
-| Stark Earliest |  |  |
-| Sternenreinette, rote |  |  |
-| Stina Lohmann |  |  |
-| Summerred |  |  |
-| Thurgauer Weinapfel |  |  |
+| Summerred |  | Erdbeerapfel |
+| Thurgauer Weinapfel |  | Vineuse de Thurgovie |
 | Topaz |  |  |
-| Topaz | Red |  |
-| Usterapfel |  |  |
+| Usterapfel |  | Blatterapfel, Zitronenapfel |
 | Vista Bella |  |  |
 | Waldhöfler |  | Waldhöfler Holzapfel |
-| Zuccalmaglioreinette |  |  |
-| Cripps Pink |  |  |
 | 2.2 Birne (*Pyrus* L.) |  |  |
-| Abbé Fétel |  |  |
-| Alexander Lukas |  |  |
-| Anjou |  |  |
-| Benita |  |  |
-| Bayerische Weinbirne |  |  |
+| Abbé Fétel |  | Abate Fetel |
+| Alexander Lucas |  | Beurré Alexandre Lucas |
+| Anjou |  | Beurré d'Anjou |
 | Bunte Julibirne |  |  |
-| Büschelbirne |  |  |
-| Cascade |  |  |
-| Champagner Bratbirne |  |  |
+| Büschelbirne |  | Poire à Botzi |
+| CH 201 |  |  |
+| Champagner Bratbirne |  | Champagner Weinbirne |
 | Champirac |  |  |
 | Clairgeaus Butterbirne |  |  |
-| Clapp’s Liebling |  |  |
-| Comice |  |  |
-| Concorde |  |  |
+| Clapps Liebling |  | Clapp’s Favorite |
+| Comice |  | Doyenné du Comice |
 | Conférence |  |  |
-| Conférence | M 202 |  |
+| Crassane |  | Passe Crassane |
 | Doppelte Philippsbirne |  |  |
-| Dr. Jules Guyot |  |  |
-| Echte Knausbirne |  |  |
-| Edel Crassane |  |  |
-| Frühe Morettini |  |  |
+| Frühe Morettini |  | Précoce Morettini |
 | Frühe von Trévoux |  |  |
 | Général Leclerc |  |  |
-| Giffards Butterbirne |  |  |
+| Giffards Butterbirne |  | Beurré Giffard, Heubirne |
 | Gräfin von Paris |  |  |
-| Gute Graue |  |  |
-| Gute Luise |  |  |
-| Hardenponts |  |  |
-| Hardy |  | Gellert’s Butterbirne |
-| Harrow Delight |  |  |
-| Harrow Sweet cov |  |  |
-| Herzogin Elsa |  |  |
-| Kaiser Alexander |  | Bosc Flaschenbirne |
-| Karcherbirne |  |  |
-| Kirchensaller Mostbirne |  |  |
-| Knollbirne |  |  |
-| Köstliche von Charneu |  |  |
-| Luzerner Weinbirne |  |  |
+| Gute Graue |  | Gris bonne, Graue Sommerbutterbirne |
+| Gute Luise <br>von Avranches |  | Bonne de Longueval |
+| Hardenponts <br>Winterbutterbirne |  | Hardenpont |
+| Hardy |  | Gellerts Butterbirne |
+| Herzogin Elsa |  | Duchesse Elsa |
+| Kaiser Alexander |  | Bosc Flaschenbirne, Beurré Bosc |
+| Kirchensaller Mostbirne |  | Kirschensaller |
+| Knollbirne |  | Chollersbirne |
+| Köstliche von Charneu |  | Légipont |
+| Luzerner Weissbirne |  |  |
 | Madame Verté |  |  |
-| Metzer Bratbirne |  |  |
-| Nägelische Birne |  |  |
-| Novembra (Nojabrskaja) |  |  |
-| Oberösterreichische Weinbirne |  |  |
-| Packhams Triumph |  |  |
+| Metzer Bratbirne |  | Carizi |
+| Packhams Triumph |  | Packhams |
 | Palmischbirne |  |  |
-| Paradiesbirne |  |  |
-| Paulsbirne |  |  |
-| Pastoren |  | Curé |
+| Pastorenbirne |  | Curé |
 | Pierre Corneille |  |  |
-| President Heron |  |  |
-| Schöne Helene |  |  |
-| Schweizer Hose |  |  |
-| Stuttgarter Geisshirtle |  |  |
-| Sülibirne |  |  |
-| Theilersbirne |  |  |
-| Triumph v. Vienne |  |  |
+| Président Héron |  |  |
+| Schweizer Wasserbirne |  | Poire Maud |
+| Schweizerhose |  | Culotte Suisse |
+| Stuttgarter Gaisshirtle |  | Rousselet de Stouttgart |
+| Sülibirne |  | Poire rèche |
+| Theilersbirne |  | Streuler, Zuger Mostbirne |
+| Triumph von Vienne |  | Triomphe de Vienne |
 | Uta |  |  |
 | Valérac |  |  |
-| Verdi |  |  |
-| Wahlsche Schnapsbirne |  |  |
-| Wasserbirne, Schweizer |  |  |
-| Wilde Eierbirne |  |  |
-| Williams | Rote Williams Christ |  |
-| Williams | Swiss Williams |  |
-| Winter Nelis |  |  |
-| 2.3 Quitte (*Cydonia oblonga*) |  |  |
-| Bereczki Birnenquitte |  |  |
+| Williams |  | Bartlett, Bon Chrétien |
+| Winter Nelis |  | Nélis d'hiver, Bonne de Malines |
+| 2.3 Quitte (*Cydonia oblonga* Mill.) |  |  |
+| Bereczki |  | Berecki, Bereczky |
 | Cydora Robusta |  |  |
-| Isfahan |  |  |
-| Konstantinopler Apfelquitte |  |  |
-| Lescovas |  |  |
-| Portugiesische Birnenquitte |  |  |
-| Reas Mammouth |  |  |
+| Reas Mammouth |  | Reas Seedling |
 | Ronda |  |  |
-| Vranja |  |  |
-| 2.4 Aprikose (*Prunus armeniaca*) |  |  |
-| Bergeron |  |  |
+| Vranja |  | Riesenquitte von Vranja |
+| 2.4 Aprikose (*Prunus armeniaca* L.) |  |  |
+| Bergeron |  | Gabrielle Bergeron |
+| Elsa |  |  |
 | Goldrich |  |  |
-| Hargrand |  |  |
-| Harlayne |  |  |
-| Heido |  |  |
-| Königsaprikose Royal |  |  |
-| Kuresia |  |  |
-| Luizet |  |  |
-| Orangered |  |  |
-| Tardif de Tain |  |  |
-| Ungarische Beste |  |  |
-| 2.5 Kirsche (*Prunus avium*) |  |  |
-| Adelise – Masdel |  |  |
-| Adriana |  |  |
-| Badacsony |  |  |
+| Königsaprikose |  | Royale, Blenheim |
+| Luizet |  | Suchet, Abricot du Clos |
+| Mia |  |  |
+| Tardif de Tain |  | Gabrielle Bergeron |
+| 2.5 Kirsche (*Prunus avium* (L.) L.) |  |  |
 | Baschimeiri |  |  |
-| Basler Adler |  |  |
-| Basler Langstieler |  |  |
-| Bedel |  |  |
-| Benjaminler |  |  |
-| Bigarraux Souvenir de Charmes |  |  |
-| Burlat |  |  |
-| Büttners Rote Knorpelkirsche |  |  |
+| Basler Adlerkirsche |  | Schwarze Herz, Bockmättler |
+| Basler Langstieler |  | Süsshäner, Herzkirsche |
+| Bigarreau Burlat |  |  |
+| Bigarreau Moreau |  | Souvenir des Charmes |
 | Carmen |  |  |
 | Christiana |  |  |
-| Dönissens Gelbe Bernsteinkirsche |  |  |
-| Dollenseppler DE |  |  |
-| Earlise |  |  |
-| Englische Morelle |  |  |
-| Gerema |  |  |
-| Giorgia |  |  |
-| Grace Star |  |  |
-| Grosse Prinzessinkirsche (Napoleon) |  |  |
-| Grosse Schwarze Knorpelkirsche (Diemitz) |  |  |
+| Dollenseppler |  |  |
+| Dönissens <br>Gelbe Knorpelkirsche |  | Butterkirsche, Weisse Kirsche |
+| Erstfrühe |  | Frühe Basler, Erstzeitige, <br>Dreifaltigkeitskirsche |
 | Hallauer Aemli |  |  |
-| Hedelfinger Abels Späte |  |  |
-| Heidegger |  |  |
+| Hedelfinger |  | Hedelfinger Riesenkirsche, Edelfinger, Kneller, Chlepfler |
+| Heidegger |  | Grosse von Heidegg |
 | Hemmiker |  |  |
 | Hudson |  |  |
-| Karina |  |  |
-| Karneol |  |  |
-| Königin Hortense |  |  |
-| Kordia |  |  |
+| Kordia |  | Techlo II |
 | Lampnästler |  |  |
 | Lapins |  |  |
+| Lauerzer |  | Rigikirsche |
 | Ludwigs Frühe |  |  |
-| Magda |  |  |
-| Mandy |  |  |
-| Merchant |  |  |
-| Montmorency |  |  |
-| Morellenfeuer |  |  |
-| Morina |  |  |
-| Noire de Meched |  |  |
+| Magda |  | Sämling Dorn |
+| Merchant |  | Grosse Lauerzer, Grosse Rigi, <br>Schwyzer Kirsche, Zuger |
 | Oktavia |  |  |
 | Regina |  |  |
-| Rigikirsche (Lauerzer) |  |  |
 | Roter Lauber |  |  |
-| Safir |  |  |
-| Sam |  |  |
-| Samba |  |  |
-| Schattenmorelle |  |  |
-| Schauenburger |  |  |
-| Schneiders Späte Knorpel |  |  |
-| Schneiders Späte Knorpelkirsche | Nordwunder |  |
-| Skeena |  |  |
-| Somerset |  |  |
+| Schattenmorelle |  | Griotte du Nord |
+| Schauenburger |  | Flurianer |
+| Schneiders <br>Späte Knorpelkirsche |  |  |
 | Star |  |  |
-| Starking Hardy Giant |  |  |
-| Stella |  |  |
-| Sumbigo | (1440 CS) |  |
-| Sumele | (1437 CS) Satin |  |
 | Summit |  |  |
-| Sumpaca Celeste |  |  |
-| Sumste / Samba |  |  |
-| Sunburst |  |  |
-| Sylvia |  |  |
 | Tamara |  |  |
 | Techlovan |  |  |
 | Valery Chkalov |  |  |
 | Vanda |  |  |
 | Webers Sämling |  |  |
-| Weisse Herzkirsche |  |  |
-| Wölflinsteiner |  |  |
-| 2.6 Pfirsich (*Prunus persica*) |  |  |
-| Amsden |  |  |
-| Benedicte |  |  |
-| Crimsongold |  |  |
-| Fairhaven |  |  |
-| Kernechter vom Vorgebirge |  |  |
-| Nectared 4 |  |  |
+| Weisse Herzkirsche |  | Lyoner, Ochsenherzkirsche |
+| Wölflisteiner |  |  |
+| 2.6 Pfirsich (*Prunus persica* (L.) Batsch) |  |  |
 | Pêche de Vignie |  |  |
-| Red Haven |  |  |
-| Revita |  |  |
-| Roter Weinbergpfirsich |  |  |
-| South Haven |  |  |
-| Suncrest |  |  |
-| 2.7 Zwetschge (*Prunus domestica*) |  |  |
+| 2.7 Zwetschge (*Prunus domestica* L.) |  |  |
 | Anna Späth |  |  |
-| Aprimira |  |  |
-| Auerbacher |  |  |
+| Auerbacher |  | Rafzer Zwetschge, Johannisberg I |
 | Bellamira |  |  |
-| Belle de Paris |  |  |
-| Bühler Frühzwetschge |  |  |
-| Cacaks Fruchtbare |  |  |
-| Cacaks Frühe |  |  |
-| Cacaks Schöne |  |  |
-| Cacaks Späte |  |  |
-| Dabrowice |  |  |
+| Belle de Paris |  | Bonne de Bry |
+| Bühler Frühzwetschge |  | Bühler |
+| Cacaks Fruchtbare |  | Cacanska rodna |
+| Cacaks Frühe |  | Cacanska rana |
+| Cacaks Schöne |  | Cacanska najbolja |
 | Elena |  |  |
-| Ersinger Frühzwetschge |  |  |
-| Ersinger Frühzwetschge | Typ Kiefer |  |
-| Fellenberg | FAW 2 |  |
-| Fellenberg | Grässli |  |
-| Fellenberg | Richards Early |  |
+| Ersinger Frühzwetschge |  | Goldquelle, Ahlbachs Frühzwetschge, Gerbers Frühzwetschge |
+| Fellenberg |  | Welsche Zwetschge, Italienische Zwetschge |
 | Felsina |  |  |
-| Graf Althans Reineclaude |  |  |
 | Hanita |  |  |
-| Hauszwetschgen Rinklin |  |  |
+| Hauszwetschge |  | Gemeine Zwetschge, Basler Zwetschge, Deutsche Zwetschge |
 | Herman |  |  |
 | Jojo |  |  |
-| Kirkes |  |  |
-| Löhrpflaume |  |  |
-| Mirabelle von Nancy |  |  |
-| Presenta |  |  |
-| Reineclaude d’Oullins |  |  |
-| Reineclaude Grosse Grüne |  |  |
-| Tegera |  |  |
 | Katinka |  |  |
-| Kirkes |  |  |
-| Königin Viktoria |  |  |
-| Löhrpflaume |  |  |
-| Mirabelle von Nancy |  |  |
+| Kirkes Pflaume |  | Kirkes Blue |
+| Königin Viktoria |  | Hulliger Pflaume, Viktoria-Pflaume |
+| Löhrpflaume |  | Zuckerpflaume von der Löhr |
+| Mirabelle von Nancy |  | Grosse Mirabelle, Drap d'Or |
 | Miragrande |  |  |
-| Ontariopflaume |  |  |
-| Ortenauer |  |  |
-| Pitestan |  |  |
-| Pogauner |  |  |
-| Presenta |  |  |
-| President |  |  |
-| Reineclaude d’Oullins |  |  |
-| Reineclaude, Grosse Grüne |  |  |
+| President |  | Prugna del macchinista |
+| Reineclaude Althans |  | Graf Althans Reineclaude |
+| Reineclaude d’Oullins |  | Eierpflaume, Massot |
+| Reineclaude Verte |  | Grosse Grüne Reineclaude, Green Gage |
 | Rheingold |  |  |
 | Ruth Gerstetter |  |  |
 | Schönenberger Zwetschge |  |  |
 | Schwabs Frühzwetschge |  |  |
 | Tegera |  |  |
-| The Czar |  |  |
-| Tophitplus |  |  |
-| Topking |  |  |
-| Toptaste |  |  |
+| The Czar |  | Zar-Pflaume |
+| Tophit |  |  |
 | Valjevka |  |  |
-| Wangenheim |  |  |
-| Ziebartle | blau |  |
-| Ziebartle | gelb |  |
 | Zimmers |  | Zimmers Frühzwetschge, Dietrich-Zwetschge |
+| Ziparte |  | Zibarte, Zyberli, Ziberl, Seiberl |
 
 Anhang 8
 
@@ -975,6 +826,8 @@ Anhang 8
 |  | RAC 67 |  |
 | Cornalin N |  | Landroter/Rouge du Pays |
 |  | RAC 41 |  |
+|  | RAC 82 |  |
+|  | RAC 83 |  |
 | Cornarello |  |  |
 |  | RAC 53 |  |
 | Diolinoir N |  |  |
@@ -1010,6 +863,8 @@ Anhang 8
 |  | RAC 38 |  |
 | Johanniter B |  |  |
 |  | FR 340 |  |
+| Malbec N |  |  |
+|  | RAC 86 |  |
 | Mara N |  |  |
 |  | RAC 31 |  |
 | Marsanne B |  | Ermitage/Hermitage/Marsanne blanche |
@@ -1061,6 +916,9 @@ Anhang 8
 | Rheinriesling B |  | Weisser Riesling |
 |  | FR 52 |  |
 |  | Gm 239-25 |  |
+| Roussanne B |  |  |
+|  | RAC 84 |  |
+|  | RAC 85 |  |
 | Savagnin blanc B |  | Heida/Païen/Weisser Traminer |
 |  | RAC 34 |  |
 | Solaris B |  |  |
@@ -1077,92 +935,113 @@ Nebst dem Vermehrungsmaterial der folgenden Sorten darf auch das Vermehrungsmate
 
 | Sorte | Synonym |
 |---|---|
+| Agostenga rossa N | Seidentraube |
 | Aligoté B |  |
 | Altesse B |  |
+| Amburgo bianco B | Uva Bianca d'Amburgo |
 | Ancelotta N |  |
+| Argant N | Schwarzer Erlenbacher, Blauer Gänsefüsser |
+| Arinarnoa N |  |
+| Arkadia N |  |
 | Arneis B |  |
+| Arvine grande B | Grosse Arvine |
 | Aurora B |  |
 | Auxerrois B |  |
 | Bacchus B |  |
+| Baron N |  |
+| Beaunoir N | Beau noir |
 | Bianca B |  |
-| Birstaler Muskat B |  |
-| Blauer St-Laurent N |  |
-| Bondola N |  |
+| Blanc des Hombes B | Stciucaera bianca |
+| Bonarda Piemontese N |  |
+| Bondola N | Briegler |
+| Bourgeois B | Elbling |
+| Bourgeois bleu N | Elbling blau |
 | Brachetto N |  |
 | Bronner B |  |
-| Buffalo N |  |
-| Cabernet blanc B | VB 91-26-01 |
+| Cabernet blanc B |  |
 | Cabernet dorsa N |  |
-| Cabernet franc N |  |
-| Cabernet Jura N |  |
+| Cabernet Franc N |  |
 | Cabernet-Sauvignon N |  |
-| Cabertin N | VB 91-26-17 |
-| Cardinal RG |  |
-| Cascade N |  |
+| Cabertin N |  |
+| Campbell Early N | Campbell, Fuchsrebe, Island Belle |
+| Cardinal N |  |
 | Catawba N |  |
+| César N |  |
 | Chambourcin N |  |
-| Chasselas rose RS | Gutedel Rot |
+| Chasselas rose RS | Gutedel Königsmuskat |
 | Chenin blanc B |  |
-| Completer B |  |
 | Dakapo N |  |
-| Dirju Campbell early N |  |
 | Dornfelder N |  |
+| Douce noire N | Corbeau |
 | Dunkelfelder N |  |
-| Durize N |  |
-| Early Campbell N |  |
-| Elbling B |  |
-| Excelsior B |  |
+| Durize N | Rouge de Fully |
+| Exalta B |  |
+| Fanny B |  |
 | Ferdinand de Lesseps B |  |
+| Ferradou N |  |
+| Findling von Muhen N |  |
 | Freisa N |  |
 | Freisamer B | Freiburger |
-| Gamay de Bouze N | Färbertraube/Gamay teinturier |
-| Gamay Fréaux N | Färbertraube/Gamay teinturier |
-| Gf Ga 48-12 N |  |
-| Gouais B | Gwäss |
+| Gamay de Bouze N |  |
+| Gamay Fréaux N |  |
+| Goron de Bovernier N |  |
+| Gouais B | Gwäss, Weisser Heunisch |
+| Gouais N | Blauer Heunisch |
+| Gros Bourgogne B |  |
 | Gros Framboisé blanc B | Isabella bianca, Porza |
+| Heunisch rouge N | Roter Heunisch, Grauer Heunisch |
+| Hibou rouge N | Eyholzer Roter |
 | Himbertscha B |  |
-| Isabella N |  |
+| Humagne gris G |  |
+| Isabelle N | Isabella |
 | Kerner B |  |
-| Königliche Magdalenen B |  |
 | Lafnetscha B |  |
-| Limberger N | Blauer Lemberger/Blaufränkisch/Lemberger |
+| Lambrusca di Alessandria N | Croetto, Porcino |
 | Léon Millot N |  |
-| Magliasina N |  |
-| Malbec N |  |
+| Madeleine royale B | Königliche Magdalenen |
 | Maréchal Foch N |  |
-| Mariafeld N |  |
-| Mondeuse N |  |
-| Muscat à petits grains blancs B | Muscat blanc/Muscat en Valais |
+| Mariafeld N | Pinot noir Mariafeld cl Th III 4856 |
+| Marselan N |  |
+| Mondeuse N | Mondeuse noire |
+| Muscat à petits grains blancs B | Muscat blanc, Muscat en Valais, Seidentraube |
 | Muscat bleu N |  |
-| Muscat dit du Pays B | Moscato giallo/Muscat en Valais |
-| Muscat Olivier B |  |
+| Muscat rouge à petits grains N | Muscat rouge |
+| Muscat vert B | Moscato giallo, Muscat du Pays, Muscat Italien, <br>Goldmuskateller |
+| Negrara Trentina N | Cabonera |
 | Nero N |  |
-| New York B |  |
-| Ontario N |  |
+| New York Muscat N |  |
 | Orion B |  |
-| Petit Verdot N |  |
+| Palatina B |  |
+| Pecorino B | Dolcipappola |
+| Peloursin noir N | Blaue Thuner, Chatille |
+| Perdea B | Blanc de Saillon |
 | Perle von Csaba B |  |
-| Pinotin N | VB 91-26-19 |
-| Pirovano 15 N |  |
-| Porza B |  |
+| Persolette N | Blattreben, Blatttraube |
+| Petit Meslier B |  |
+| Petit Verdot N |  |
+| Pinotin N |  |
+| Prié B | Agostenga bianca, Madeleine verte |
+| Prior N |  |
+| Purcsin N | Schwarzer Römer |
 | Regent N |  |
 | Rèze B |  |
-| Riesling B | Petit Rhin |
-| Robin Noir N | Diolle |
-| Romulus B |  |
-| Roussanne B |  |
+| Riesling B | Riesling de Rhin, Petit Rhin |
+| Robin noir N |  |
+| Rondo N |  |
+| Rossara Trentina N | Schiava Lombarda |
+| Rouge des Hombes N |  |
+| Saumoirau N | Hängling blau |
 | Sauvignon blanc B |  |
 | Sauvignon gris G |  |
 | Savagnin rose RS | Klevner de Heiligenstein |
 | Scheurebe B |  |
-| Seibel 5455 N | Plantet |
-| Seidentraube N |  |
 | Sémillon B |  |
 | Seyval blanc B |  |
-| Triumph vom Elsass N |  |
-| Trollinger N | Blauer Trollinger/Schiava/Vernatsch |
-| Verdelet 91-10 B |  |
-| Viognier B | Petit Viognier/Vionnier |
+| Trollinger N | Blauer Trollinger, Schiava, Schiava gentile, <br>Schiava grossa, Vernatsch |
+| Uccelina nera N | Uva Uccelina, Uselina, Ucelina, Ocellino, Levantina, Uva Marina |
+| Uva Tosca N | Agrifone, Strozzaprete |
+| Valais noir N | Taquet et Troussais, Valet |
+| Viognier B | Petit Viognier, Vionnier |
 | Zalagyöngye B |  |
 | Zweigelt N | Zweigeltrebe |
 
@@ -1174,35 +1053,21 @@ Anhang 9
 
 | Sortenbezeichnung | Darf in Verkehr gebracht werden bis |
 |---|---|
+| Alexandrinerklee*/Trifolium alexandrinum* L. |  |
+| Tabor | 30. Juni 2023 |
 | Bastard-Raigras/*Lolium x hybridum* Hausskn. |  |
 | Delicial | 30. Juni 2022 |
-| Dinkel/*Triticum spelta*L*.* |  |
-| Sirino | 30. Juni 2021 |
-| Gerste/*Hordeum vulgare*L*.* |  |
-| Eunova | 30. Juni 2021 |
-| Plaisant | 30. Juni 2021 |
-| Hafer/*Avena sativa*L*.* |  |
-| Ebène | 30. Juni 2021 |
+| Englisches Raigras/*Lolium perenne* L. |  |
+| Lipresso | 30. Juni 2023 |
 | Italiensiches Raigras, Westerwoldisches Raigras/*Lolium multiflorum*Lam*.* |  |
-| Alces | 30. Juni 2021 |
 | Gemini | 30. Juni 2022 |
 | Lipurus | 30. Juni 2022 |
-| Meribel | 30. Juni 2021 |
-| Knaulgras/*Dactylis glomerata*L*.* |  |
-| Foly | 30. Juni 2021 |
-| Greenly | 30. Juni 2021 |
-| Roggen/*Secale cereale*L*.* |  |
-| Picasso | 30. Juni 2021 |
-| Rohrschwingel/*Festuca arundinacea*Schreber |  |
-| Dulcia | 30. Juni 2021 |
+| Luzerne*/Medicago sativa* L. |  |
+| Filla | 30. Juni 2023 |
+| Fraver | 30. Juni 2023 |
 | Weissklee/*Trifolium repens*L*.* |  |
 | Hebe | 30. Juni 2022 |
-| Pepsi | 30. Juni 2021 |
-| Regal | 30. Juni 2021 |
-| Seminole | 30. Juni 2021 |
 | Vysocan | 30. Juni 2022 |
-| Weizen/*Triticum aestivum* L. |  |
-| Laurin | 30. Juni 2021 |
 
 Anhang 10
 
@@ -1220,18 +1085,12 @@ Anhang 10
 | 93 | Nordsaat Saatzuchtgesellschaft mbH, Böhnshausen, DE |
 | 116 | RAGT 2n, Rodez Cedex 09, FR |
 | 131 | Secobra Recherches SA, Maule, FR |
-| 139 | Lantmännen Seed, Malmö, SE |
 | 150 | Karl Schmidt, Landau, DE |
 | 162 | Agroscope, Zürich, CH |
-| 165 | Cal/West Seeds, Woodland, US |
-| 182 | Euro Grass Breeding GmbH&Co.KG, Lippstadt, DE |
 | 192 | DLF Seeds A/S, Store Heddinge, DK |
+| 193 | Barenbrug Holland B.V., BH Nijmegen, NL |
 | 205 | Carneau Frères S.A., Orchies Cédex, FR |
-| 209 | Earl Fraluz, Miremont, FR |
-| 219 | Seedmark, Adelaide, AUS |
-| 222 | Hazera Quality Seeds Ltd, Shikmim, IL |
 | 224 | Feldsaaten Freudenberger GmbH & Co KG, Krefeld, DE |
-| 234 | Agrogen, Troubsko, CZ |
 | 254 | St. Gallische Saatzuchtgenossenschaft, Flawil, CH |
 | 255 | Freiherr von Moreau Saatzucht GmbH, Alburg, DE |
 | 262 | Barenbrug Research, Wolfheze, NL |
@@ -1241,5 +1100,5 @@ Anhang 10
 | 992 | Betaseed GmbH, Frankfurt/Main, DE |
 
 [^1]: SR 916.151
-[^2]: [AS 1999 429, 2000 626, 2004 2711, 2012 2835]
+[^2]: [AS 1999 429; 2000 626; 2004 2711; 2012 2835]
 [^3]: Die Änderungen können unter AS 2013 1947 konsultiert werden.
