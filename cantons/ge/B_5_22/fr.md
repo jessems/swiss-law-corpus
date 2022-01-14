@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 lang: "fr"
-version: "2021-09-25"
-source: "https://www.lexfind.ch/tolv/209095/fr"
+version: "2022-01-15"
+source: "https://www.lexfind.ch/tolv/220743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31923"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 septembre 2021
+Dernières modifications au 15 janvier 2022
 
 Loi instituant la Caisse de
 prévoyance de l'Etat de Genève
@@ -208,7 +208,6 @@ Art. 22
 Règlement de prestations
 La Caisse fixe les dispositions générales, communes et particulières s'appliquant aux prestations, dans le cadre
 du financement fixé par l'Etat.
-
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
@@ -545,7 +544,6 @@ Représentants des employeurs
 Le Conseil d'Etat désigne les représentants des employeurs.
 Art. 44A(4) Représentant des pensionnés
 Les représentants du groupe D à l’assemblée des délégués élisent les représentants des pensionnés au comité.
-
 Source SILGENEVE PUBLIC, 8
 
 rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
@@ -591,6 +589,16 @@ v) trancher dans l’esprit de la loi et des règlements les cas non expliciteme
 d’exécuter ses décisions et de surveiller certaines affaires dans les domaines qui lui sont réservés. Il veille à ce
 que ses membres soient informés de manière appropriée.
 4 Le comité est consulté par le Conseil d’Etat sur les projets de révision de la présente loi.
+Art. 46A(6) Décharge en temps et rémunération
+1 Les employeurs affiliés en vertu des articles 7 et 8 sont tenus d’accorder aux membres du comité faisant partie
+de leur personnel une décharge en temps, sans retenue de traitement, dans la mesure nécessaire à préparer
+et à participer aux séances du comité et des commissions.
+2 Le temps de décharge tient compte des responsabilités confiées au membre dans la planification et
+l’organisation des séances du comité et des commissions.
+3 Lorsque l’activité du membre du comité a lieu durant les heures de travail dues à son employeur, le membre
+est tenu de rétrocéder à ce dernier l’indemnité qu’il perçoit de la caisse pour cette activité.
+4 Lorsque l’activité du membre du comité a lieu en dehors des heures de travail dues à son employeur, le
+membre conserve l’indemnité qu’il perçoit de la Caisse.
 Art. 47
 Représentation
 1 La Caisse est valablement représentée par la signature collective à deux du président ou du vice-président
@@ -601,23 +609,21 @@ gestion.
 Section 4
 
 Assemblée des délégués
+Source SILGENEVE PUBLIC, 9
 
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 Art. 48
 Composition
 1 L'assemblée des délégués est élue périodiquement, au même rythme que le comité.
-2 Elle compte 100 membres, dont au maximum 20 représentants des pensionnés.(4)
+2 Elle compte 100 membres, dont au maximum 20 représentants des pensionnés. (4)
 3 Les sièges sont répartis entre les groupes selon le système de la représentation proportionnelle.
 4 Les effectifs pris en compte pour la répartition des sièges de l'assemblée des délégués sont ceux arrêtés au
 31 décembre précédant la date des élections.
 5 Les membres salariés et les pensionnés ont le droit de vote et sont éligibles.
-6 L’assemblée des délégués est dirigée par le membre du comité, le président ou le vice-président représentant
-les membres salariés.
-7 Les autres membres du comité assistent à l'assemblée.
-Source SILGENEVE PUBLIC, 9
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+6 Au début de la législature et pour la durée de celle-ci, l’assemblée des délégués élit en son sein son président
+ou sa présidente.(6)
+7 Les membres du comité assistent à l’assemblée des délégués. (6)
 8 Les procédures électorales sont fixées par le comité.
-
 Art. 49
 Compétence
 1 L'assemblée des délégués a les compétences suivantes :
@@ -676,7 +682,11 @@ Incompatibilité
 1 Les membres du comité qui siègent dans un organe d'une entreprise à but lucratif traitant directement ou
 indirectement avec la Caisse sont tenus d'en informer le comité.
 2 Le comité décide si ce mandat ou cet engagement est compatible avec la fonction de membre du comité.
+Source SILGENEVE PUBLIC, 10
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 3 En cas d'incompatibilité, le comité avise l'autorité ou l'organe compétent pour la désignation d'une personne
+
 remplaçante.
 Art. 54
 Intégrité, loyauté et récusation
@@ -685,12 +695,7 @@ et offrir toutes les garanties d'une activité irréprochable. Elles sont tenues
 fiduciaire et de servir les intérêts des membres salariés de la Caisse dans l'accomplissement de leurs tâches.
 A cette fin, elles veillent à ce que leurs situations personnelle et professionnelle n'entraînent aucun conflit
 d'intérêts.
-
-Source SILGENEVE PUBLIC, 10
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 2 Les règles de récusation selon la loi sur la procédure administrative, du 12 septembre 1985, sont applicables
-
 par analogie aux membres du comité et de l'administration.
 3 Si la Caisse passe des actes juridiques avec des personnes proches, ceux-ci doivent se conformer aux
 conditions usuelles du marché, garantir les intérêts de la Caisse et doivent être annoncés à l'organe de révision
@@ -750,8 +755,14 @@ personnel enseignant de l'instruction publique et des fonctionnaires de l'admini
 2 Les comités peuvent déléguer certains de leurs membres avec pouvoir de décision à la préparation des
 modalités de la fusion et à l'organisation des premières élections internes de la Caisse.
 Art. 60
+
 Fusion
-1 Avec effet au 1er janvier de l'année 2014, il est opéré une fusion par combinaison entre la Caisse de
+Source SILGENEVE PUBLIC, 11
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+1 Avec
+
+effet au 1er janvier de l'année 2014, il est opéré une fusion par combinaison entre la Caisse de
 prévoyance de l'Etat de Genève, la Caisse de prévoyance du personnel enseignant de l'instruction publique et
 des fonctionnaires de l'administration du canton de Genève (ci-après : CIA) et la Caisse de prévoyance du
 personnel des établissements publics médicaux du canton de Genève (ci-après : CEH).
@@ -760,9 +771,6 @@ droits et obligations, en particulier les rapports de prévoyance en faveur des 
 rapports d'affiliation avec les employeurs, découlant de la loi ou des conventions d'affiliation, sont transférés à
 la Caisse, par succession universelle.
 3 La fusion entraîne la dissolution de la CIA et de la CEH.
-Source SILGENEVE PUBLIC, 11
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 Art. 61
 Institutions externes et résiliation extraordinaire d'affiliation
 1 La CIA et la CEH procèdent à l'annonce préalable en vertu de l'article 53f de la loi fédérale, au plus tard le 30
@@ -817,8 +825,14 @@ a) la loi approuvant les nouveaux statuts de la Caisse de prévoyance du personn
 publique et des fonctionnaires de l’administration du canton de Genève (CIA), du 28 octobre 1999;
 b) la loi approuvant les statuts de la Caisse de prévoyance du personnel des établissements publics médicaux
 du canton de Genève (CEH), du 17 novembre 2000.
-Art. 66A Versements extraordinaires
+Art. 66A
+
+Versements extraordinaires
+Source SILGENEVE PUBLIC, 12
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 1 Un apport d’actifs à hauteur de 800 millions de francs est effectué en faveur de la CIA par les employeurs
+
 affiliés à la CIA. Les institutions externes affiliées à la CIA effectueront leur apport, au plus tard le 31 décembre
 2013, à hauteur des montants figurant dans le tableau annexé à la présente loi, le solde étant à la charge de
 l’Etat de Genève.
@@ -828,9 +842,6 @@ Art. 67
 Augmentation progressive des cotisations
 1 La cotisation prélevée sur le traitement cotisant du cercle collectif des personnes assurées antérieurement
 par la CIA est augmentée progressivement selon le calendrier suivant :
-Source SILGENEVE PUBLIC, 12
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 a) dès le 1er janvier 2014 : 23,4%;
 b) dès le 1er janvier 2015 : 24,8%;
 c) dès le 1er janvier 2016 : 26%;
@@ -882,6 +893,9 @@ de Genève, du 14 décembre 2018, rembourse à l’Etat de Genève le montant do
 son compte en vertu de l’article 70, alinéas 1 et 2.
 2 Le montant à rembourser par l’employeur diminue d’un vingtième par année dès l’entrée en vigueur de la loi
 modifiant la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 14 décembre 2018.
+Source SILGENEVE PUBLIC, 13
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 Art. 72(3) Prêt de la Caisse à l’Etat de Genève
 1 La Caisse octroie à l’Etat de Genève un prêt à long terme. A cet effet, le Conseil d’Etat conclut une convention
 avec le comité de la Caisse.
@@ -891,11 +905,7 @@ du comité de la Caisse sont réservées. Si la part de l’immobilier dans la f
 45% ou si le taux de vacance des logements, dans toutes les catégories de logements jusqu’à 7 pièces dans
 le canton est supérieur à 2%, le remboursement s’effectue par d’autres apports en nature ou des apports en
 espèces.
-Source SILGENEVE PUBLIC, 13
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 3 Le taux d’intérêt du prêt est fixé conformément aux exigences du droit fédéral mais au minimum au taux
-
 d’intérêt technique de la Caisse à la date d’entrée en vigueur de la loi modifiant la loi instituant la Caisse de
 prévoyance de l’Etat de Genève, du 14 décembre 2018.
 4 Les intérêts sont dus dès la date d’entrée en vigueur de la loi modifiant la loi instituant la Caisse de prévoyance
@@ -918,17 +928,40 @@ dans le cadre des apports d’actifs en nature. Cette réserve budgétaire est a
 sur une durée maximale de 40 ans.
 4 Il est procédé de la même manière pour tout engagement ultérieur résultant de l’article 25A, alinéa 2.
 
-Section 3(3)
+Section 3(6)
+
+Dispositions finales et transitoires du 12 novembre 2021
+
+Art. 74(6)
+
+Disposition transitoire
+Modification du 12 novembre 2021
+L’élection à la présidence d’un membre de l’assemblée des délégués en application de l’article 48, alinéa 6,
+intervient dans la mesure du possible lors de l’assemblée ordinaire des délégués qui suit l’entrée en vigueur de
+la loi modifiant la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 12 novembre 2021. Dans
+l’intervalle, l’assemblée des délégués est dirigée par le président ou le vice-président du comité représentant
+les membres salariés.
+
+Section 4(6)
 
 Entrée en vigueur
 
-Art. 74(3) Entrée en vigueur
+Art. 75(6) Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Annexe I (voir article 66A) : tableau de l'apport des institutions externes affiliées à la CIA
 Statut
 
+1) Institutions de
+droit public
+subventionnées
+
 Institutions externes affiliées à la CIA
+
+Apport à
+charge de
+l'institution
+externe
 
 Université de Genève
 
@@ -940,14 +973,6 @@ Hospice général
 
 Groupement intercommunal pour l’animation
 parascolaire
-1) Institutions de
-droit public
-subventionnées
-
-Apport à
-charge de
-l'institution
-externe
 
 5 149 097
 
@@ -961,14 +986,31 @@ Fondation officielle de la jeunesse
 
 Maison de Vessy
 Fondation des parkings
-EPI – Etablissements publics pour l'intégration
-(96 assurés CIA sur 660 collaborateurs)
-Fondation des services d’aide et soins à domicile
-(87 assurés CIA sur 1 918 collaborateurs) 1
 
 0
 1 500 622
+
+Source SILGENEVE PUBLIC, 14
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
+
+Statut
+
+Institutions externes affiliées à la CIA
+
+Apport à
+charge de
+l'institution
+externe
+
+EPI – Etablissements publics pour l'intégration
+(96 assurés CIA sur 660 collaborateurs)
+
 0
+
+Fondation des services d’aide et soins à domicile
+(87 assurés CIA sur 1 918 collaborateurs) 1
+
 0
 
 TOTAL 1 : institutions de droit public subventionnées
@@ -1020,31 +1062,23 @@ TOTAL 1 + 2 = institutions de droit public
 
 32 188 532
 
-3) Associations,
-entreprises
-et autres
-
 Fondation pour l’étude des relations internationales
 et du développement
-Fondation de la cité universitaire
 
 0
+
+Fondation de la cité universitaire
+
 400 476
-
-Source SILGENEVE PUBLIC, 14
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
-
-Statut
-
-institutions de
-droit privé
-subventionnées
-
-Institutions externes affiliées à la CIA
 
 Centre général de consultation pour les victimes
 d’infractions
+3) Associations,
+entreprises
+et autres
+institutions de
+droit privé
+subventionnées
 
 0
 
@@ -1086,11 +1120,6 @@ et autres
 institutions de
 droit privé non
 subventionnées
-
-Apport à
-charge de
-l'institution
-externe
 
 0
 1 137 720
@@ -1154,6 +1183,9 @@ Conférence universitaire des associations d’étudiantEs
 Fondation de la crèche La Cigogne
 Fondation des immeubles pour les organisations internationales
 Fondation des parkings
+Source SILGENEVE PUBLIC, 15
+
+rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 Fondation Health on the Net
 Fondation pour la promotion du logement bon marché et de l’habitat
 coopératif
@@ -1167,10 +1199,6 @@ Syndicat des services publics
 TIMELAB – Fondation du laboratoire d’horlogerie et de microtechnique
 de Genève
 Union du corps enseignant secondaire genevois
-
-Source SILGENEVE PUBLIC, 15
-
-rsGE B 5 22: Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG)
 
 RSG
 B 5 22
@@ -1191,6 +1219,10 @@ chap. XIII, annexe II
 n.t. : 39/1, 42, 48/2, 49/1h;
 a. : 39/3 (d. : 39/4 >> 39/3)
 5. n.t. : 11/3
+6. n. : 46A, (d. : section 3 du chap. XIII >>
+section 4 du chap. XIII) section 3 du
+chap. XIII, (d. : 74 >> 75) 74;
+n.t. : 48/6, 48/7
 
 Date
 d'adoption
@@ -1217,7 +1249,9 @@ vigueur
 25.09.2021
 
 02.07.2021
+12.11.2021
 
 25.09.2021
+15.01.2022
 
 Source SILGENEVE PUBLIC, 16
