@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 37.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/201686/fr"
+version: "2022-01-15"
+source: "https://www.lexfind.ch/tolv/220730/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31779"
 format: "pdf"
 ---
 
-rsGE K 1 37.0: Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale ...
+rsGE K 1 37.0: Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative ...
 
-Texte en vigueur
-Dernières modifications au 21 mars 2015
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 15 janvier 2022
 
 Loi autorisant le Conseil d'Etat à
 adhérer à la convention
@@ -37,7 +38,10 @@ septembre 2007 et portée à la connaissance de la Confédération, de la Confé
 directeurs cantonaux de la santé (CDS), de la Conférence des directrices et directeurs des départements
 cantonaux de justice et police (CCDJP), de la Conférence suisse des directeurs cantonaux de l’instruction
 publique (CDIP) et de la Conférence des gouvernements cantonaux (CdC).
-2 Le texte de la convention modifiée, entrée en vigueur le 1 er janvier 2008, est annexé à la présente loi.
+2 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, à la révision partielle
+de la convention intercantonale relative aux institutions sociales (CIIS), du 13 décembre 2002, approuvée par
+la Conférence de la CIIS le 23 novembre 2018.(3)
+3 Le texte de la convention modifiée au sens de l’alinéa 2 est annexé à la présente loi. (3)
 Art. 2
 Exécution de la convention
 1 Le Conseil d'Etat est chargé de l'exécution de la convention.
@@ -57,14 +61,12 @@ RSG
 
 Intitulé
 
-L autorisant le Conseil d’Etat à
+K 1 37.0 L autorisant le Conseil d’Etat à
 adhérer à la convention
 intercantonale relative aux
 institutions sociales
 Modifications :
 1. n.t. : 1
-2. n.t. : cons.
-K 1 37.0
 
 Date
 d'adoption
@@ -77,9 +79,18 @@ vigueur
 20.11.2007
 
 29.01.2010
-23.01.2015
 
 15.05.2010
-21.03.2015
+Source SILGENEVE PUBLIC, 1
 
-silgeneve, 1
+rsGE K 1 37.0: Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative ...
+2. n.t. : cons.
+3. n. : 1/3; n.t. : 1/2
+
+23.01.2015
+12.11.2021
+
+21.03.2015
+15.01.2022
+
+Source SILGENEVE PUBLIC, 2
