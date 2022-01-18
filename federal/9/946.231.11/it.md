@@ -4,18 +4,18 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordinanza del 29 novembre 2002 sul commercio internazionale di diamanti grezzi (Ordinanza sui diamanti)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220101-it-xml-1.xml"
+version: "2022-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220119/it/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220119-it-xml-5.xml"
 format: "akn"
 ---
 
 946.231.11
 
-Ordinanza<br>sul commercio internazionale di diamanti grezzi
+Ordinanza <br>sul commercio internazionale di diamanti grezzi
 
 (Ordinanza sui diamanti)
 
-del 29 novembre 2002 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 29 novembre 2002 (Stato 19 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -31,9 +31,9 @@ La presente ordinanza disciplina l’importazione, l’esportazione e il transit
 
 Ai sensi della presente ordinanza si intende per:
 
-- a. *sistema di certificazione PK*: il sistema di certificazione del processo <br> Kimberley;
+- a. *sistema di certificazione PK*: il sistema di certificazione del processo Kimberley;
 - b. *partecipanti*: gli Stati e le organizzazioni internazionali che partecipano al sistema di certificazione del processo Kimberley, menzionati nell’allegato;
-- c. *certificato*: un documento non falsificabile che è rilasciato da un partecipante e che attesta che una determinata spedizione di diamanti grezzi è <br> conforme al sistema di certificazione PK;
+- c. *certificato*: un documento non falsificabile che è rilasciato da un partecipante e che attesta che una determinata spedizione di diamanti grezzi è conforme al sistema di certificazione PK;
 - d. *diamanti grezzi*: diamanti delle voci di tariffa[^4] 7102.10, 7102.21 e 7102.31.
 
 ###### Art. 3 Importazione
@@ -132,42 +132,44 @@ Allegato
 |---|---|
 | Armenia | Mauritius |
 | Australia | Messico |
-| Bangladesh | Namibia |
-| Belarus | Norvegia |
-| Botswana | Nuova Zelanda |
-| Brasile | Panama |
-| Cambogia | Regno Unito |
-| Camerun | Repubblica Centrafricana |
-| Canada | Repubblica del Congo |
-| Cina | Repubblica democratica del Congo |
-| Costa d’Avorio | Repubblica di Corea |
-| Emirati arabi uniti | Russia |
-| Eswatini | Sierra Leone |
-| Gabon | Singapore |
-| Ghana | Sri Lanka |
-| Giappone | Stati Uniti d’America |
-| Guinea | Sudafrica |
-| Guyana | Svizzera |
-| India | Tailandia |
-| Indonesia | Tanzania |
-| Israele | Togo |
-| Kazakistan | Turchia |
-| Laos | Ucraina |
-| Lesotho | Unione europea |
-| Libano | Venezuela |
-| Liberia | Vietnam |
-| Malaysia | Zimbabwe |
+| Bangladesh | Mozambico |
+| Belarus | Namibia |
+| Botswana | Norvegia |
+| Brasile | Nuova Zelanda |
+| Cambogia | Panama |
+| Camerun | Qatar |
+| Canada | Regno Unito |
+| Cina | Repubblica Centrafricana |
+| Costa d’Avorio | Repubblica del Congo |
+| Emirati arabi uniti | Repubblica democratica del Congo |
+| Eswatini | Repubblica di Corea |
+| Gabon | Russia |
+| Ghana | Sierra Leone |
+| Giappone | Singapore |
+| Guinea | Sri Lanka |
+| Guyana | Stati Uniti d’America |
+| India | Sudafrica |
+| Indonesia | Svizzera |
+| Israele | Tailandia |
+| Kazakistan | Tanzania |
+| Kirghizistan | Togo |
+| Laos | Turchia |
+| Lesotho | Ucraina |
+| Libano | Unione europea |
+| Liberia | Venezuela |
+| Malaysia | Vietnam |
+|  | Zimbabwe |
 
-Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
+## Il commercio di diamanti grezzi è anche permesso con il Taipei cinese.
 
 [^1]: RS 946.231
 [^2]: FF 2003 3214
-[^3]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^3]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
 [^4]: RS 632.10, all.
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^7]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^8]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^9]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 novembre 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^6]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
+[^7]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
+[^8]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
+[^9]: Nuovo testo giusta l’all. 4 n. 66 dell’O del 1° novembre 2006 sulle dogane, in vigore dal 1° maggio 2007 (RU 2007 1469).
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ottobre 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gennaio 2022 (RU 2021 589).
 [^11]: Le mod. possono essere consultate alla RU 2002 4357.
