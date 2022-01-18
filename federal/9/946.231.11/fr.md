@@ -4,18 +4,18 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220101-fr-xml-1.xml"
+version: "2022-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20220119/fr/xml/fedlex-data-admin-ch-eli-cc-2002-710-20220119-fr-xml-5.xml"
 format: "akn"
 ---
 
 946.231.11
 
-Ordonnance<br>sur le commerce international des diamants bruts
+Ordonnance <br>sur le commerce international des diamants bruts
 
 (Ordonnance sur les diamants)
 
-du 29 novembre 2002 (Etat le 1<sup>er</sup> janvier 2022)
+du 29 novembre 2002 (État le 19 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -128,45 +128,47 @@ Annexe
 
 # Liste des participants
 
-| Afrique du Sud | Lesotho |
+| Afrique du Sud | Liban |
 |---|---|
-| Angola | Liban |
-| Arménie | Libéria |
-| Australie | Malaisie |
-| Bangladesh | Mali |
-| Bélarus | Maurice |
-| Botswana | Mexique |
+| Angola | Libéria |
+| Arménie | Malaisie |
+| Australie | Mali |
+| Bangladesh | Maurice |
+| Bélarus | Mexique |
+| Botswana | Mozambique |
 | Brésil | Namibie |
 | Canada | Norvège |
 | Cambodge | Nouvelle-Zélande |
 | Cameroun | Panama |
-| Chine | République centrafricaine |
-| Congo | République démocratique du Congo |
-| Corée du Sud | Royaume-Uni |
-| Côte d<br>’Yvoire | Russie |
-| Émirats arabes unis | Sierra Leone |
-| Eswatini | Singapour |
-| États-Unis d’Amérique | Sri Lanka |
-| Gabon | Suisse |
-| Ghana | Tanzanie |
-| Guinée | Thaïlande |
-| Guyana | Togo |
-| Inde | Turquie |
-| Indonésie | Ukraine |
-| Israël | Union européenne |
-| Japon | Venezuela |
-| Kazakhstan | Vietnam |
+| Chine | Qatar |
+| Congo | République centrafricaine |
+| Corée du Sud | République démocratique du Congo |
+| Côte d’Yvoire | Royaume-Uni |
+| Émirats arabes unis | Russie |
+| Eswatini | Sierra Leone |
+| États-Unis d’Amérique | Singapour |
+| Gabon | Sri Lanka |
+| Ghana | Suisse |
+| Guinée | Tanzanie |
+| Guyana | Thaïlande |
+| Inde | Togo |
+| Indonésie | Turquie |
+| Israël | Ukraine |
+| Japon | Union européenne |
+| Kazakhstan | Venezuela |
+| Kirghizistan | Vietnam |
 | Laos | Zimbabwe |
+| Lesotho |  |
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
 [^1]: RS 946.231
 [^2]: FF 2003 3333
-[^3]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^3]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er novembre 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 [^4]: RS 632.10 annexe
-[^5]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^6]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^7]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^8]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^5]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er novembre 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^6]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er novembre 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^7]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er novembre 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^8]: Nouvelle teneur selon l’annexe 4 ch. 66 de l’O du 1er novembre 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 octobre 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janvier 2022 (RO 2021 589).
 [^10]: Les mod. peuvent être consultées au RO 2002 4357.
