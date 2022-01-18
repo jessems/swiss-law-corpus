@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/201815/fr"
+version: "2022-01-19"
+source: "https://www.lexfind.ch/tolv/218902/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
 
-Texte en vigueur
-Dernières modifications au 1er juillet 2016
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 19 janvier 2022
 
 Règlement d’application de la loi
 sur le ramonage et les contrôles
@@ -48,7 +49,7 @@ Art. 2
 Commission consultative
 1 Sont membres de la commission consultative :
 a) le directeur général de l'office cantonal de la protection de la population et des affaires militaires; (21)
-b) le directeur du service de l’air, du bruit et des rayonnements non ionisants(20);
+b) le directeur du service de l’air, du bruit et des rayonnements non ionisants (20);
 c) le chef du service de l’énergie de la Ville de Genève;
 d) le président de l’Association des maîtres ramoneurs du canton de Genève;
 e) le président de la commission technique de l’Association des maîtres ramoneurs du canton de Genève;
@@ -57,7 +58,7 @@ g) un membre de la commission technique de l’Association professionnelle des g
 immeubles;
 h) le président du rassemblement en faveur d’une politique sociale du logement;
 i) un représentant d’associations de techniciens en chauffage et en climatisation; (12)
-j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation. (13)
+j) un représentant de l’Association genevoise des entreprises de chauffage et de ventilation.(13)
 2 La présidence de la commission est assurée de droit par le directeur général de l'office cantonal de la
 protection de la population et des affaires militaires.(21)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois
@@ -65,19 +66,17 @@ par année.
 4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d’égalité
 des voix.
 5 Elle peut demander des avis extérieurs.
-6 Le secrétariat est tenu par l'office cantonal de la protection de la population et des affaires militaires.(21)
+6 Le secrétariat est tenu par l'office cantonal de la protection de la population et des affaires militaires. (21)
 
 Chapitre II
-Art. 3(19)
 
 Concession et arrondissements
-
-Requête
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
-1 Le candidat doit, pour obtenir une concession, adresser au département chargé de la sécurité civile une
 
+Art. 3(19) Requête
+1 Le candidat doit, pour obtenir une concession, adresser au département chargé de la sécurité civile une
 requête écrite à laquelle il joint un certificat attestant qu’il est au bénéfice de la maîtrise fédérale de maître
 ramoneur ou d’un diplôme jugé équivalent.
 2 Le département chargé de la sécurité civile peut exiger, en outre, la production d’autres documents attestant
@@ -135,11 +134,11 @@ c) vérifier les cheminées et les chaufferies avant leur mise en service;
 d) tenir l'inventaire informatisé des installations de chauffage de l'arrondissement quant à leur nombre et à
 leurs caractéristiques principales;(23)
 e) transmettre et synchroniser de manière informatisée les informations requises par l'Etat; (23)
-f) donner suite à toute requête d’un intéressé ou d’un service public; (23)
-g) annoncer son passage aux intéressés 48 heures à l’avance au moins; (23)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+f) donner suite à toute requête d’un intéressé ou d’un service public;(23)
+g) annoncer son passage aux intéressés 48 heures à l’avance au moins; (23)
 h) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur
 date et le prix détaillé et remettre le bulletin détachable aux intéressés;(23)
 i) donner les renseignements nécessaires relatifs à leur profession et tenir à la disposition des intéressés la
@@ -200,11 +199,11 @@ Installations à ramoner
 Art. 16
 Champ d’application
 Doivent être ramonées les installations suivantes :
-a) les cheminées et autres conduits de fumée en maçonnerie ainsi que les tuyaux métalliques surmontant les
-souches;
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+a) les cheminées et autres conduits de fumée en maçonnerie ainsi que les tuyaux métalliques surmontant les
+souches;
 b) les appareils producteurs de chaleur, alimentés en combustible solide, liquide ou gazeux et leurs tuyaux
 de fumée;
 c) les fourneaux potagers, calorifères à mazout, foyers utilisés quotidiennement ou presque, y compris les
@@ -232,28 +231,28 @@ a) Installations à combustible solide uniquement
 2
 des gaz de combustion
 b) Installations à combustible liquide uniquement
-1° Installations avec brûleur à air pulsé dont
-la puissance calorifique est inférieure ou
-1
-égale à 70 kW
-2° Installations avec brûleur à air pulsé dont
-la puissance calorifique est supérieure à
-2
-70 kW
+1° Installations avec brûleur à air pulsé et
+ventilé dont la puissance calorifique est
+inférieure ou égale à 70 kW
+1(25)
+2° Installations avec brûleur à air pulsé et
+ventilé dont la puissance calorifique est
+supérieure à 70 kW
+2(25)
 3° Installations avec brûleur à évaporation
-d’huile (calorifères à mazout)
 2
+d’huile (calorifères à mazout)
 Le ramonage des calorifères à mazout comprend le nettoyage
 du pot de combustion et du filtre de la cuve à niveau constant.
 c) Installations à combustible gazeux uniquement
-1° Installations avec brûleur à air pulsé dont
-la puissance calorifique est inférieure ou
+1° Installations avec brûleur à air pulsé et
+ventilé dont la puissance calorifique est
 tous les 2 ans
-égale à 70 kW
-2° Installations avec brûleur à air pulsé dont
-la puissance calorifique est supérieure à
-70 kW
-1
+inférieure ou égale à 70 kW
+2° Installations avec brûleur à air pulsé et
+ventilé dont la puissance calorifique est
+1(25)
+supérieure à 70 kW
 d) Installations à combustibles solides, liquides et gazeux
 Le ramonage d’une chaudière mixte est effectué à la fréquence
 correspondant au genre de combustible employé.
@@ -268,13 +267,11 @@ artisanale, cette chaleur pouvant être utilisée directement ou transportée à
 chaude – eau surchauffée – vapeur d’eau – fluide organique – air, notamment).
 Art. 22(12) Fréquence
 1 La fréquence minimale pour ces installations est la suivante :
-
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
 Fréquences annuelles
-minimales de
-ramonage
+minimales de ramonage
 
 a) Fumoir de charcuterie
 2
@@ -311,8 +308,9 @@ caloporteurs (eau chaude – eau surchauffée – vapeur d’eau – fluide orga
 chaudière.(12)
 Art. 24
 Fréquence
-1 Quels que soient les combustibles utilisés, la fréquence, les limites de ramonage et les tarifs sont fixés d'un
-commun accord entre l'exploitant, le département chargé de la sécurité civile et le maître ramoneur officiel. (19)
+1 Quels que soient les combustibles utilisés, la fréquence, les limites de ramonage et les tarifs sont fixés d’un
+commun accord entre la personne qui exploite, le département chargé de la sécurité civile et la ou le maître
+ramoneur officiel. Sans accord spécifique sur la fréquence de ramonage, l'article 18 s'applique.(25)
 2 A défaut d'entente entre les intéressés, le département chargé de la sécurité civile statue. (19)
 3 La commission consultative en matière de ramonage peut être consultée.
 
@@ -340,7 +338,7 @@ Art. 27
 Définition
 Les conduits d’évacuation sont les cheminées, les traînasses et les tuyaux de fumée.
 Art. 28(12) Fréquence
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
 1 Pour les catégories d’installations figurant aux § 1, 3, 4, 5, les conduits d’évacuation doivent être ramonés aux
@@ -377,12 +375,11 @@ sécurité civile.(19)
 Autorisation
 2 L'autorisation doit être demandée au département chargé de la sécurité civile au moins 48 heures avant
 l'exécution des travaux.(19)
-3 Elle est délivrée contre un émolument administratif de 15 francs.
-4 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu,
-1 auprès d’un poste de la police cantonale chargé du secteur, au plus tard 24 heures avant le brûlage. (24)
+3 Elle est établie en 3 exemplaires, à charge par le requérant d’en transmettre 1 exemplaire au service du feu,
+1 auprès d’un poste de la police cantonale chargé du secteur, au plus tard 24 heures avant le brûlage.(25)
 Mesures de précaution
-5 Avant de procéder à un brûlage, l’entreprise chargée du travail doit placer un fanion rouge, bien visible, audessus de la porte d’entrée de l’immeuble.
-6 Pendant et après le brûlage, elle doit exercer la surveillance nécessaire pour prévenir tout risque d’incendie.
+4 Avant de procéder à un brûlage, l’entreprise chargée du travail doit placer un fanion rouge, bien visible, audessus de la porte d’entrée de l’immeuble.(25)
+5 Pendant et après le brûlage, elle doit exercer la surveillance nécessaire pour prévenir tout risque d’incendie.(25)
 
 Chapitre V
 
@@ -392,34 +389,20 @@ Section 1(3)
 
 Généralités
 
-Art. 30(19) Définition
-Les contrôles spécifiques consistent à contrôler les émissions polluantes des installations de combustion
-définies à l'article 14 du règlement sur la protection de l'air, du 22 février 2012.
-Art. 30A(19) Compétence
-Les contrôles spécifiques sont effectués par tout maître ramoneur officiel ou tout ouvrier ramoneur qui a suivi
+Art. 30(25) Principe
+1 Les contrôles spécifiques consistent à contrôler les émissions polluantes des installations de combustion
+définies à l’article 14 du règlement sur la protection de l'air, du 22 février 2012.
+2 La fréquence des contrôles est définie par l'article 12, alinéa 3, du règlement sur la protection de l'air, du 22
+février 2012.
+Art. 30A(19) Qualification et compétence(25)
+1 Les contrôles spécifiques sont effectués par tout maître ramoneur officiel ou tout ouvrier ramoneur qui a suivi
 avec succès le cours de formation organisé par le département chargé de l'environnement à cet effet ou par un
 organisme reconnu par lui.
-Art. 30B(19) Fréquence
-Les contrôles spécifiques sont effectués une fois tous les 2 ans. En cas de modification notable des émissions
-d'une installation, le délai peut être modifié en ce qui la concerne par le département chargé de l'environnement.
-Art. 30C(19) Types d’installations
-1 Les installations existantes ou nouvelles d'une puissance calorifique inférieure ou égale à 1 MW sont
-systématiquement contrôlées par les entreprises de ramonage. (22)
-2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la
-protection de l'air, du 22 février 2012.
+2 Le partage des compétences entre les maîtres ramoneurs officielles ou officiels et le département chargé de
+l’environnement est défini à l'article 14, alinéas 3 et 4, du règlement sur la protection de l'air, du 22 février
+2012.(25)
 
-Section 2(3)
-
-Valeurs limites d’émissions – Exigences
-
-Art. 30D(12) Valeurs limites d’émissions pour l’huile « extra-légère » et le gaz
-Les valeurs limites d’émissions admises pour les installations fonctionnant à l’huile « extra-légère » et au gaz
-sont fixées dans l’annexe 3 de l’ordonnance fédérale sur la protection de l’air, du 16 décembre 1985.
-silgeneve, 6
-
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
-
-Section 3(3)
+Section 2(25)
 
 Méthodes de mesures
 
@@ -427,14 +410,18 @@ Art. 31(12) Méthodes de mesures
 Les contrôles spécifiques sont effectués selon les recommandations fédérales applicables en la matière.
 [Art. 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54] (6)
 
-Section 4
+Section 3(25)
 
 Dispositions communes
 
 Art. 55(19) Remise en état de l’installation
 1 En cas de non-conformité aux exigences de l'ordonnance fédérale sur la protection de l'air, du 16 décembre
 1985, le maître ramoneur officiel en informe les intéressés et le département chargé de l'environnement.
+Source SILGENEVE PUBLIC, 6
+
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
 2 Les intéressés disposent d'un délai de 30 jours pour faire procéder au réglage de leur installation par une
+
 entreprise spécialisée, reconnue par le département chargé de l'environnement et dont les employés ont suivi
 avec succès un cours de formation agréé par celui-ci.
 3 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l'entreprise
@@ -454,217 +441,222 @@ Chapitre VI
 
 Tarifs
 
-Art. 58(16) Tarifs
-Le maître ramoneur officiel exécute les travaux prévus par le présent règlement aux tarifs fixés ci-après. Les
-tarifs sont énoncés taxe à la valeur ajoutée (TVA) non incluse.
-1° Cheminée pour installations ménagères de
-production de chaleur d’une puissance
-calorifique jusqu’à 70 kW par chaudière et
-la
-installations professionnelles
-pièce 15,90 fr.
-cheminée seule
-la
-pièce 28,30 fr.
-1.1° conduit d’évacuation des gaz de
-combustion pour brûleur
-atmosphérique à combustible
+Art. 58(25) Tarifs
+La ou le maître ramoneur officiel exécute les travaux prévus par le présent règlement aux tarifs fixés ci-après.
+Les tarifs sont énoncés taxe à la valeur ajoutée (TVA) non incluse.
+a) Cheminée pour installations ménagères de production
+de chaleur d’une puissance calorifique jusqu’à 70 kW
+1° Par chaudière et installations professionnelles
+la pièce
+15,90 fr.
+2° Cheminée seule
+la pièce
+28,30 fr.
+– conduit d’évacuation des gaz de combustion
+pour brûleur atmosphérique à combustible
 gazeux, installation d’une puissance
-calorifique jusqu’à 70 kW
-contrôles visuel et du tirage
-un seul conduit
+calorifique jusqu’à 70 kW, contrôles visuel et
+du tirage
+– un seul conduit
 30,20 fr.
-par conduit supplémentaire
+– par conduit supplémentaire
 16,20 fr.
-2° Cheminée pour installations ménagères de
-production de chaleur d’une puissance
-la
-calorifique supérieure à 70 kW par
-chaudière
-pièce 18,20 fr.
-supplément par étage
+b) Cheminée pour installations ménagères de production
+de chaleur d’une puissance calorifique supérieure à
+70 kW
+1° Par chaudière
+la pièce
+18,20 fr.
+2° Supplément par étage
 2,30 fr.
-2.1° conduit d’évacuation des gaz de
-combustion pour brûleur
-atmosphérique à combustible
+– conduit d’évacuation des gaz de combustion
+pour brûleur atmosphérique à combustible
 gazeux, installation d’une puissance
-calorifique supérieure à 70 kW
-contrôles visuel et du tirage
-silgeneve, 7
+calorifique supérieure à 70 kW, contrôles
+visuel et du tirage
+– un seul conduit
+45,30 fr.
+– par conduit supplémentaire
+30,20 fr.
+c) Cheminée collective
+31,70 fr.
+1° Supplément par étage
+Les sous-sols et les combles comptent pour un
+étage à partir de 3 m de longueur de cheminée
+2,30 fr.
+d) Cheminée de salon
+1° Cheminée de salon sans récupérateur de
+chaleur, ramonage effectué avec celui de
+35 fr.
+l’installation de chauffage
+2° Ramonage effectué seul
+52 fr.
+3° Cheminée de salon avec récupérateur de
+tarif à l’heure
+chaleur
+e) Cheminée pour centrales thermiques industrielles
+de gré à gré
+Source SILGENEVE PUBLIC, 7
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
-un seul conduit
-par conduit supplémentaire
-3° Cheminée collective
-supplément par étage
-Les sous-sols et les combles comptent pour
-un étage à partir de 3 m de longueur de
-cheminée
-4° Cheminée de salon
-4.1° cheminée de salon sans
-récupérateur de chaleur, ramonage
-effectué avec celui de l’installation de
-chauffage
-ramonage effectué seul
-4.2° cheminée de salon avec
-récupérateur de chaleur
-5° Cheminée pour centrales thermiques
-industrielles
+(art. 24)
 
-45,30 fr.
-30,20 fr.
-31,70 fr.
-2,30 fr.
-
-35 fr.
-52 fr.
-tarif à l’heure
-de gré à gré
-art. 24 du règlement
-
-6° Cheminée pour installations spéciales
+f) Cheminée pour installations spéciales
 
 de gré à gré
-art. 26 du règlement
+(art. 26)
 
-7° Traînasse
-
-le
-mètre
+g) Traînasse (les fractions de mètre de traînasse ou
+de tuyaux ainsi que 2 coudes comptent pour
+le mètre
 3,40 fr.
-supplément pour travail effectué en
-le
+1 mètre – lettres g à i)
+1° Supplément pour travail effectué en
+le mètre
 6,80 fr.
 pénétrant dans la traînasse par mètre
-mètre
-8° Tuyau démontable de tous appareils de
-le
-chauffage
-mètre
+h) Tuyau démontable de tous appareils de chauffage
+le mètre
 3,40 fr.
-9° Tuyau fixe avec porte de ramonage
-le
-mètre
+i) Tuyau fixe avec porte de ramonage
+le mètre
 3,40 fr.
-Les fractions de mètre de traînasse ou de tuyaux ainsi que
-2 coudes comptent pour 1 mètre (chiffres 7 à 9)
-10° Récupérateur de suie, suivant la grandeur
+j) Récupérateur de suie, suivant la grandeur
 tarif à l’heure
 Installations professionnelles de production de
 chaleur
-11° Fumoir de charcuterie
-12° Four de boulangerie
-13° Four de pizzeria
-14° Fourneau potager d’hôtel
-15° Potager de cuisine
-16° Calorifère à mazout
-17° Calorifère à combustible solide
-
+k) Fumoir de charcuterie
 tarif à l’heure
+l) Four de boulangerie
 tarif à l’heure
+m) Four de pizzeria
 tarif à l’heure
+n) Fourneau potager d'hôtel
 tarif à l’heure
+o) Potager de cuisine
 tarif à l’heure
+p) Calorifère à mazout
 tarif à l’heure
+q) Calorifère à combustible solide
 tarif à l’heure
-
 Chauffages centraux et services d’eaux chaudes
-18° Appareil de chauffage à foyer non
-surpressé
-L’unité de tarif est un nombre obtenu en multipliant la surface de
-chauffe par un facteur correctif variable en fonction de la durée
-et de la difficulté du travail. Pour chaque type de chaudière, cette
-unité est déterminée et le tableau en est publié par la Société
-suisse des maîtres ramoneurs, dans un fascicule périodique.
+r) Appareil de chauffage à foyer non surpressé
+L’unité de tarif est un nombre obtenu en multipliant la
+surface de chauffe par un facteur correctif variable en
+fonction de la durée et de la difficulté du travail. Pour
+chaque type de chaudière, cette unité est déterminée et
+le tableau en est publié par la Société suisse des
+maîtres ramoneurs, dans un fascicule périodique.
 Lorsqu’un appareil ne peut être tarifé selon le présent
-règlement, ni selon les publications de la Société suisse des
-maîtres ramoneurs, on calcule :
-18.1° si la surface de chauffe est connue, 1 unité de tarif par
-m2;
-18.2° si la surface de chauffe est inconnue, 1 unité de tarif
-pour 12 kW, quel que soit le combustible utilisé;
-silgeneve, 8
+règlement, ni selon les publications de la Société suisse
+des maîtres ramoneurs, on calcule :
+1° Si la surface de chauffe est connue, 1 unité de
+tarif par m2;
+2° Si la surface de chauffe est inconnue, 1 unité
+de tarif pour 12 kW, quel que soit le
+combustible utilisé;
+3° Si la puissance de l’installation est également
+inconnue, un devis préalable doit être établi;
+4° Les fractions d’unité sont comptées comme
+unité complète.
+s) Appareils de chauffage à foyer surpressé
+1° Jusqu’à 250 kW
+1 unité = 12 kW
+2° De 251 kW à 600 kW
+1 unité = 21 kW
+3° Plus de 600 kW
+1 unité = 27 kW
+4° Les fractions d’unité sont comptées comme
+unité complète.
+t) Tarif unitaire
+1° Pour les chaudières surpressées : jusqu’à
+3 unités, prix global unique
+41,90 fr.
+2° Pour les chaudières non surpressées : les
+13,60 fr.
+3 premières unités, par unité
+3° De 4 à 20 unités, supplément par unité
+5,70 fr.
+4° De 21 à 70 unités, supplément par unité
+4,60 fr.
+5° Plus de 70 unités, supplément par unité
+3,40 fr.
+6° Le tarif ci-avant est majoré de 40% en cas de
+pénétration dans la chaudière
+Source SILGENEVE PUBLIC, 8
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
-si la puissance de l’installation est également
-inconnue, un devis préalable doit être établi.
-Les fractions d’unité sont comptées comme unité complète.
-Appareils de chauffage à foyer surpressé
-jusqu’à 250 kW
-1 unité = 12 kW
-de 251 kW à 600 kW
-1 unité = 21 kW
-plus de 600 kW
-1 unité = 27 kW
-Les fractions d’unité sont comptées comme unité complète.
-a) chaudières surpressées, jusqu’à 3 unités, prix
-41,90 fr.
-global unique
-b) chaudières non surpressées, les 3 premières
-unités, par unité
-13,60 fr.
-c) de 4 à 20 unités, supplément par unité
-5,70 fr.
-d) de 21 à 70 unités, supplément par unité
-4,60 fr.
-e) plus de 70 unités, supplément par unité
-3,40 fr.
-Le tarif ci-avant est majoré de 40% en cas de
-pénétration dans la chaudière.
-Les turbulateurs de la chaudière, par mètre ou
-fraction de mètre
-1,20 fr.
-22.1° chicane de carneau par mètre ou
-1,20 fr.
-fraction de mètre jusqu’à 70 kW
-22.2° chicane de carneau par mètre ou
-fraction de mètre au-dessus de
-3,40 fr.
-70 kW
-22.3° foyer sec jusqu’à 70 kW
+u) Turbulateurs de la chaudière, par mètre ou fraction de
+mètre
+1° Chicane de carneau par mètre ou fraction de
+mètre jusqu’à 70 kW
+2° Chicane de carneau par mètre ou fraction de
+mètre au-dessus de 70 kW
+3° Foyer sec jusqu’à 70 kW
 la pièce
-3,40 fr.
-22.4° foyer sec au-dessus de 70 kW
-la pièce 14,80 fr.
-Les briques réfractaires
+4° Foyer sec au-dessus de 70 kW
 la pièce
-1,20 fr.
-18.3°
-
-19°
-
-20°
-
-21°
-22°
-
-23°
-
-24° Contrôle spécifique des émanations de fumée
-des installations jusqu’à 70 kW
-24.1° 1re installation
+v) Briques réfractaires
+la pièce
+w) Contrôle spécifique des émanations de fumée des
+installations alimentées au gaz et à l'huile extra-légère
+jusqu’à 70 kW
+1° 1re installation
 tarif de base
-24.2° par installation suivante (dans le même
-local et pour le même utilisateur)
-24.3° par allure supplémentaire à mesurer,
+2° Par installation suivante (dans le même local et
+pour le même utilisateur)
+3° Par allure supplémentaire à mesurer,
 majoration
-24.4° pour une installation fonctionnant à deux
+4° Pour une installation fonctionnant à deux
 combustibles mesurables, majoration
-Contrôle spécifique des émanations de fumée
-des installations de plus de 70 kW
-24.5° 1re installation
-24.6° par installation suivante (dans le même
-local et pour le même utilisateur)
-24.7° par allure supplémentaire à mesurer,
+x) Contrôle spécifique des émanations de fumée des
+installations alimentées au gaz et à l'huile extra-légère
+de plus de 70 kW
+1° 1re installation
+2° Par installation suivante (dans le même local et
+pour le même utilisateur)
+3° Par allure supplémentaire à mesurer,
 majoration
-24.8° pour une installation fonctionnant à deux
+4° Pour une installation fonctionnant à deux
 combustibles mesurables, majoration
-Autres contrôles
-24.9° contrôle de l’indice de suie d’un brûleur à
-évaporation atmosphérique sans
-ventilateur
-24.10° contrôle spécifique des émanations de
-fumée des installations de plus de 1 MW
+y) Autres contrôles
+1° Contrôle de l’indice de suie d’un brûleur à
+évaporation atmosphérique sans ventilateur
+2° Contrôle spécifique des émanations de fumée
+des installations alimentées au gaz et à l'huile
+extra-légère de plus de 1 MW
+3° Contrôle spécifique des émanations de
+fumée des installations alimentées au bois
+jusqu'à 70 kW
+tarif de base
+4° Supplément pour le contrôle défini à la lettre y,
+chiffre 3 :
+– absence de la personne qui détient la
+chaudière selon le rendez-vous planifié avec
+la ou le maître ramoneur officiel (les
+contrôles annoncés uniquement par un avis
+de passage ne donnent pas à la ou au
+maître ramoneur le droit de percevoir ce
+supplément).
+– par tranche de 15 minutes supplémentaires
+(aucun supplément ne peut être perçu pour
+une durée d’intervention de moins de
+90 minutes).
+Les suppléments définis à la lettre y, chiffre 4,
+ne peuvent pas dépasser 100 fr.
+5° Contrôle spécifique des émanations de fumée
+des installations alimentées au bois de plus de
+70 kW
+z) Divers
+1° Inspection des installations neuves
+l'heure
+
+1,20 fr.
+1,20 fr.
+3,40 fr.
+3,40 fr.
+14,80 fr.
+1,20 fr.
 
 55 fr.
 33 fr.
@@ -677,37 +669,54 @@ fumée des installations de plus de 1 MW
 27 fr.
 
 28,30 fr.
+
 en régie
 
-Divers
-silgeneve, 9
+300 fr.
+
+88 fr.
+
+10 fr.
+
+en régie
+90 fr.
+Source SILGENEVE PUBLIC, 9
 
 rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
-25° Inspection des installations neuves
-90 fr. / heure
-26° Contrôle de la nécessité de ramoner une chaudière
-ou une cheminée
-14,80 fr.
-27° Travail à l’heure pour travaux non tarifés, l’heure
-75,50 fr.
-Travail du dimanche
-supplément
-100%
-Travail du samedi
-supplément
-50%
-Travail de nuit (de 20 h à 5 h)
-supplément
-100%
-28° Indemnités de déplacement
-En dehors des jours de ramonage réglementaires, il est perçu,
-en sus du tarif, une indemnité de déplacement de :
-a) dans les communes de Genève, Carouge, ChêneBougeries, Chêne-Bourg, Lancy, Meyrin, Onex, Plan-lesOuates, Thônex et Vernier : 22,70 francs par intervention;
-b) dans les autres communes :
-22,70 francs par intervention et 1,80 franc par kilomètre.
-Les kilomètres sont comptés à partir de la limite territoriale
-extérieure des communes mentionnées sous lettre a. Le
+2° Contrôle de la nécessité de ramoner une
+chaudière ou une cheminée
+3° Travaux non tarifés
+l'heure
+– travail le samedi
+majoré de
+– travail dominical
+majoré de
+– travail nocturne (de 20 h à 5 h)
+majoré de
+4° Indemnités de déplacement
+En dehors des jours de ramonage
+réglementaires, il est perçu, en sus du tarif, une
+indemnité de déplacement de :
+– dans les communes de Genève, Carouge,
+Chêne-Bougeries, Chêne-Bourg, Lancy,
+Meyrin, Onex, Plan-les-Ouates, Thônex et
+Vernier : 22,70 francs par intervention;
+– dans les autres communes :
+22,70 francs par intervention et 1,80 franc
+par kilomètre. Les kilomètres sont comptés
+à partir de la limite territoriale extérieure des
+communes mentionnées sous le 1er tiret. Le
 retour n’intervient pas dans le calcul.
+5° Frais de rappel
+
+14,80 fr.
+75,50 fr.
+50%
+100%
+100%
+
+10 fr.
+
 Art. 58A(16) Indexation
 Le Conseil d'Etat peut adapter les tarifs en fonction de l'indice genevois des prix à la consommation, dès que
 celui-ci a subi une variation de 5 points.
@@ -734,26 +743,19 @@ fumée
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
 2. n. : 58A; n.t. : 58/4°, 58/d 20°
-3. Restructuration en sous-sections et sections
-du chap. V;
-n. : 2°-3°cons., 2/1j, 22/1f, 30A-30E, 33/4, (d. :
-51/5 >> 51/6) 51/5;
-n.t. : 1°cons., 2/1b, 17/2, 18/a-c, 19/2, 20/a-c,
-22/1a-e, 23/2, 28/2a-d, 30, 31-32, 48, 50,
-51/3-4, 54-56;
+3. Restructuration en sous-sections et
+sections du chap. V;
+n. : 2°-3°cons., 2/1j, 22/1f, 30A-30E,
+33/4, (d. : 51/5 >> 51/6) 51/5;
+n.t. : 1°cons., 2/1b, 17/2, 18/a-c, 19/2,
+20/a-c, 22/1a-e, 23/2, 28/2a-d, 30, 31-32,
+48, 50, 51/3-4, 54-56;
 a. : 42
 4. n.t. : dénomination du département (1/1)
 5. n.t. : 6/1, 18/b 1°, 56, 58/1°-2°, 58/4°,
-58/15°-17°, 58/22°, 58/24°, 58/27°-28°, 58A;
+58/15°-17°, 58/22°, 58/24°, 58/27°-28°,
+58A;
 a. : 57
-6. n.t. : 2°cons., 2/1d, 3, 30B, 30D, 31, 55/1,
-55/4, 56/2, 58/24°, 58/27°, 58A/1;
-a. : 30E, 32-54
-7. n.t. : 58, 58A
-8. n.t. : 1/1, 6/1, 10g, 30A, 55/1-2,
-58/27° phr. 2
-9. n.t. : 58 paragraphe 1
-10. n.t. : 30B, 31
 
 Date
 d'adoption
@@ -779,6 +781,56 @@ vigueur
 30.12.1989
 05.01.1991
 
+Source SILGENEVE PUBLIC, 10
+
+rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
+6. n.t. : 2°cons., 2/1d, 3, 30B, 30D, 31,
+55/1, 55/4, 56/2, 58/24°, 58/27°, 58A/1;
+a. : 30E, 32-54
+7. n.t. : 58, 58A
+8. n.t. : 1/1, 6/1, 10g, 30A, 55/1-2,
+58/27° phr. 2
+9. n.t. : 58 paragraphe 1
+10. n.t. : 30B, 31
+11. n.t. : 1, 2/1a-b, 2/2, 2/6, 28/2d, 55/3,
+56/2, 58
+12. n.t. : 1°-3°cons., 2/1, 8, 17, 18,
+paragraphe 3 de la section 2 du chap. IV,
+21, 22, 23/2, 28, 30C, 30D, 31, 55/1,
+56/1, 58,
+a. : paragraphe 2 de la section 2 du
+chap. IV, 19, 20
+13. n. : 2/1j
+14. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+2/1a, 2/1b, 2/2, 2/6, 55/3, 56/2)
+15. n.t. : rectification selon 7C/1, B 2 05 (1/2,
+2/1a, 2/2, 2/6, 55/3, 56/2)
+16. n.t. : 58, 58A
+17. n.t. : 1/1
+18. n.t. : rectification selon 7C/1, B 2 05
+(30C/2)
+19. n.t. : 1, 3, 4, 5/1, 6/1, 7/2, 7/3, 8/2, 9/1,
+10/i, 10/k, 11/1, 11/3, 12/2, 13/3, 14, 15,
+24/1, 24/2, 26/1, 26/2, 29/1, 29/2, 30,
+30A, 30B, 30C, 55, 56/2;
+a. : 10/e (d. : 10/f-m >> 10/e-l)
+20. n.t. : Remplacement de « service de
+protection de l’air » par « service de l’air,
+du bruit et des rayonnements non
+ionisants » : 1/3, 2/1b
+21. n.t. : 1/2, 2/1a, 2/2, 2/6
+22. n.t. : 30C/1
+23. n. : (d. : 10/e-l >> 10/f-m) 10/e;
+n.t. : 8/2, 9, 10/d
+24. n.t. : 29/4
+25. n. : 30A/2;
+n.t. : 18/b 1°, 18/b 2°, 18/c, 24/1, 30,
+30A (note), 58;
+a. : 29/3 (d. : 29/4-6 >> 29/3-5), 30B,
+30C, section 2 du chap. V (d. : sections
+3-4 du chap. V >> sections 2-3 du chap.
+V), 30D
+
 13.12.1993
 
 23.12.1993
@@ -791,46 +843,14 @@ vigueur
 
 09.06.1997
 08.12.1997
+20.02.2002
 
 19.06.1997
 18.12.1997
+01.03.2002
 
-silgeneve, 10
-
-rsGE L 5 25.01: Règlement d’application de la loi sur le ramonage et les contrôles ...
-11. n.t. : 1, 2/1a-b, 2/2, 2/6, 28/2d, 55/3, 56/2, 58
-12. n.t. : 1°-3°cons., 2/1, 8, 17, 18, paragraphe 3
-de la section 2 du chap. IV, 21, 22, 23/2, 28,
-30C, 30D, 31, 55/1, 56/1, 58,
-a. : paragraphe 2 de la section 2 du chap. IV,
-19, 20
-13. n. : 2/1j
-14. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-2/1a, 2/1b, 2/2, 2/6, 55/3, 56/2)
-15. n.t. : rectification selon 7C/1, B 2 05 (1/2,
-2/1a, 2/2, 2/6, 55/3, 56/2)
-16. n.t. : 58, 58A
-17. n.t. : 1/1
-18. n.t. : rectification selon 7C/1, B 2 05 (30C/2)
-19. n.t. : 1, 3, 4, 5/1, 6/1, 7/2, 7/3, 8/2, 9/1, 10/i,
-10/k, 11/1, 11/3, 12/2, 13/3, 14, 15, 24/1, 24/2,
-26/1, 26/2, 29/1, 29/2, 30, 30A, 30B, 30C, 55,
-56/2;
-a. : 10/e (d. : 10/f-m >> 10/e-l)
-20. n.t. : Remplacement de « service de
-protection de l’air » par « service de l’air, du
-bruit et des rayonnements non ionisants » :
-1/3, 2/1b
-21. n.t. : 1/2, 2/1a, 2/2, 2/6
-22. n.t. : 30C/1
-23. n. : (d. : 10/e-l >> 10/f-m) 10/e;
-n.t. : 8/2, 9, 10/d
-24. n.t. : 29/4
-
-20.02.2002
 28.06.2006
 
-01.03.2002
 06.07.2006
 
 02.06.2008
@@ -846,11 +866,13 @@ n.t. : 8/2, 9, 10/d
 15.06.2011
 29.06.2011
 15.05.2012
-06.06.2012
 
 23.06.2011
 07.07.2011
 15.05.2012
+
+06.06.2012
+
 13.06.2012
 
 07.11.2012
@@ -866,7 +888,9 @@ n.t. : 8/2, 9, 10/d
 29.07.2015
 
 15.06.2016
+12.01.2022
 
 01.07.2016
+19.01.2022
 
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
