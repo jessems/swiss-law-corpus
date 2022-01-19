@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocollo del 24 giugno 1998 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo agli inquinanti organici persistenti (con Allegati)"
 lang: "it"
-version: "2015-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20150225/it/xml/fedlex-data-admin-ch-eli-cc-2003-664-20150225-it-xml-1.xml"
+version: "2022-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20220120/it/xml/fedlex-data-admin-ch-eli-cc-2003-664-20220120-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RU **2003** 4425; FF **2000** 2789
 
-Traduzione*[^1]*
+Traduzione
 
 Protocollo<br>alla Convenzione del 1979 sull’inquinamento atmosferico <br>attraverso le frontiere a lunga distanza, <br>relativo agli inquinanti organici persistenti
 
-Concluso a Aarhus il 24 giugno 1998<br>Approvato dall’Assemblea federale il 19 settembre 2000[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 14 novembre 2000<br>Entrato in vigore per la Svizzera il 23 ottobre 2003
+Concluso a Aarhus il 24 giugno 1998<br>Approvato dall’Assemblea federale il 19 settembre 2000[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 14 novembre 2000<br>Entrato in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 25 febbraio 2015)
+(Stato 20 gennaio 2022)
 
 Le Parti,
 
-determinate ad applicare la Convenzione del 13 novembre 1979[^3] sull’inquinamento atmosferico attraverso le frontiere a lunga distanza;
+determinate ad applicare la Convenzione del 13 novembre 1979[^2] sull’inquinamento atmosferico attraverso le frontiere a lunga distanza;
 
 riconoscendo che le emissioni di numerosi inquinanti organici persistenti sono trasportati al di là dalle frontiere internazionali e si depositano in Europa, in America del Nord e nell’Artico, lontano dal loro luogo d’origine, e che l’atmosfera è il principale mezzo di trasporto;
 
@@ -37,11 +37,11 @@ consapevoli che le misure adottate per lottare contro le emissioni di inquinanti
 
 determinate a prendere provvedimenti per anticipare, prevenire o ridurre al minimo le emissioni di inquinanti organici persistenti, in considerazione dell’applicazione dell’azione basata sul principio 15 della Dichiarazione di Rio sull’ambiente e lo sviluppo;
 
-ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite del 26 giugno 1945[^4] ed ai princìpi del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse in conformità alle loro politiche in materia di ambiente e di sviluppo, ed il dovere di fare in modo che le attività esercitate nei limiti della loro giurisdizione o sotto il loro controllo non causino danni all’ambiente in altri Stati o in regioni che non dipendono dalla giurisprudenza nazionale;
+ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite del 26 giugno 1945[^3] ed ai princìpi del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse in conformità alle loro politiche in materia di ambiente e di sviluppo, ed il dovere di fare in modo che le attività esercitate nei limiti della loro giurisdizione o sotto il loro controllo non causino danni all’ambiente in altri Stati o in regioni che non dipendono dalla giurisprudenza nazionale;
 
 notando la necessità di un’azione mondiale contro gli inquinanti organici persistenti, e ricordando che il programma Azione 21 considera al capitolo 19 la conclusione di accordi regionali per ridurre l’inquinamento atmosferico attraverso le frontiere a livello mondiale e ritiene che la Commissione economica delle Nazioni Unite per l’Europa dovrebbe far beneficiare le altre regioni del mondo della sua esperienza;
 
-riconoscendo che esistono legislazioni e regolamentazioni sub-regionali, regionali e mondiali, ivi compresi strumenti internazionali, che regolano la gestione dei rifiuti pericolosi, i loro movimenti attraverso le frontiere e la loro eliminazione, in modo particolare la Convenzione di Basilea del 22 marzo 1989[^5] sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e loro eliminazione;
+riconoscendo che esistono legislazioni e regolamentazioni sub-regionali, regionali e mondiali, ivi compresi strumenti internazionali, che regolano la gestione dei rifiuti pericolosi, i loro movimenti attraverso le frontiere e la loro eliminazione, in modo particolare la Convenzione di Basilea del 22 marzo 1989[^4] sul controllo dei movimenti transfrontalieri di rifiuti pericolosi e loro eliminazione;
 
 considerando che le principali fonti di inquinamento atmosferico che contribuiscono all’accumulazione di inquinanti organici persistenti sono: l’uso di alcuni pesticidi, la lavorazione e l’uso di alcuni prodotti chimici e la formazione non intenzionale di alcune materie durante le operazioni d’incenerimento dei rifiuti, di combustione e di fabbricazione dei metalli nonché in provenienza da fonti mobili;
 
@@ -68,7 +68,7 @@ Ai fini del presente Protocollo:
 - 3. Per «Organo esecutivo» s’intende l’organo esecutivo della Convenzione, istituito in attuazione del paragrafo uno dell’articolo 10 della Convenzione.
 - 4. Per «Commissione» s’intende la Commissione economica delle Nazioni Unite per l’Europa.
 - 5. Per «Parti» salvo che il contesto si opponga a tale interpretazione, s’intendono le «Parti al presente Protocollo».
-- 6. Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 1984[^6].
+- 6. Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 1984[^5].
 - 7.
   Per «inquinanti organici persistenti» (POP) s’intendono le sostanze organiche che:
   - i) possiedono caratteristiche tossiche;
@@ -84,9 +84,10 @@ Ai fini del presente Protocollo:
 - 10. Per «fonte fissa» s’intende ogni fabbricato, struttura, dispositivo, impianto o attrezzatura che emette o può emettere direttamente o indirettamente nell’atmosfera un inquinante organico persistente.
 - 11. Per «categoria di grandi fonti fisse» s’intende ogni categoria di fonti fisse di cui all’annesso VIII.
 - 12.
-  Per «fonte fissa nuova», s’intende ogni fonte fissa che s’inizia a costruire o che s’intraprende di modificare sostanzialmente, allo scadere di un termine di due anni, decorrente dalla data d’entrata in vigore:
-  - i) del presente Protocollo, oppure
-  - ii) di un emendamento dell’annesso III o VII, se la fonte fissa rientra nell’ambito delle disposizioni del presente Protocollo in forza unicamente di detto emendamento. Spetta alle autorità nazionali competenti determinare se una modifica è sostanziale o meno, in considerazione di fattori come i vantaggi che questa modifica presenta per l’ambiente.
+  per ‹fonte fissa nuova› s’intende qualsiasi fonte fissa la cui costruzione o modifica sostanziale sia iniziata trascorsi due anni dall’entrata in vigore per una Parte:
+  - a) del presente protocollo; oppure
+  - b) di un emendamento del presente protocollo che, per quanto riguarda una fonte fissa, introduce nuovi valori limite nella parte II dell’allegato IV, oppure introduce nell’allegato VIII la categoria nella quale tale fonte rientra.
+  - [tab] Spetta alle autorità nazionali competenti stabilire se una modifica sia sostanziale o meno, tenendo conto di fattori quali i benefici ambientali derivanti da tale modifica.[^6]
 
 ###### Art. 2 Oggetto
 
@@ -115,13 +116,12 @@ Salvo deroga espressa ai sensi dell’articolo 4, ciascuna Parte prende misure e
 Ciascuna Parte:
 
 - a) riduce le proprie emissioni annue totali di ciascuna delle materie enumerate all’annesso III rispetto al livello di emissioni nell’anno di riferimento stabilito in conformità al presente annesso, prendendo provvedimenti efficaci adattati alla sua particolare situazione;
-- b)
+- b)[^7]
   applica, non oltre i termini specificati all’annesso VI:
-  - i) le migliori tecnologie disponibili in considerazione dell’annesso V, per ciascuna fonte fissa nuova che entra a far parte di una categoria di grandi fonti fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso V;
+  - i) per i quali le linee guida adottate dalle Parti in occasione di una sessione dell’organo esecutivo individuano le migliori tecniche disponibili, per ciascuna fonte fissa nuova che entra a far parte di una categoria di grandi fonti fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso V;
   - ii) valori limite almeno altrettanto rigorosi di quelli specificati all’annesso IV riguardo ad ogni fonte fissa che entra a far parte di una categoria menzionata nel presente annesso, in considerazione dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni che danno luogo complessivamente a livelli d’emissione equivalenti;
-  - iii) le migliori tecnologie disponibili, in considerazione dell’annesso V, per ogni fonte fissa esistente che entra a far parte di una categoria di grandi fonti fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso V, nella misura in cui ciò è tecnicamente ed economicamente possibile. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono nell’insieme decurtazioni equivalenti delle emissioni;
-  - iv) valori limite almeno altrettanto rigorosi di quelli specificati nell’annesso IV riguardo a ciascuna fonte fissa esistente che entra a far parte di una categoria citata nel presente annesso, nella misura in cui ciò è tecnicamente ed economicamente possibile, in considerazione dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono, nell’insieme, equivalenti decurtazioni delle emissioni;
-  - v) misure efficaci per lottare contro le emissioni provenienti da fonti mobili in considerazione dell’annesso VII.
+  - iii) per i quali le linee guida adottate dalle Parti in occasione di una sessione dell’organo esecutivo individuano le migliori tecniche disponibili, per ogni fonte fissa esistente che entra a far parte di una categoria di grandi fonti fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso V, nella misura in cui ciò è tecnicamente ed economicamente possibile. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono nell’insieme decurtazioni equivalenti delle emissioni;
+  - iv) valori limite almeno altrettanto rigorosi di quelli specificati nell’annesso IV riguardo a ciascuna fonte fissa esistente che entra a far parte di una categoria citata nel presente annesso, nella misura in cui ciò è tecnicamente ed economicamente possibile, in considerazione dell’annesso V. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono, nell’insieme, equivalenti decurtazioni delle emissioni.
 
 <sup>6.</sup> Nel caso di impianti di combustione domestici, gli obblighi enunciati ai sotto-capoversi i) e iii) del capoverso b) del paragrafo 5 qui sopra concernono tutte le fonti fisse di detta categoria considerate globalmente.
 
@@ -268,7 +268,7 @@ Una Parte che è organizzazione d’integrazione economica regionale può formul
 
 ###### Art. 13 Annessi
 
-Gli annessi del presente Protocollo sono parte integrante del Protocollo. Gli annessi V e VI hanno valore di raccomandazione.
+Gli annessi del presente Protocollo sono parte integrante del Protocollo. L’allegato V ha valore di raccomandazione.[^8]
 
 ###### Art. 14 Emendamenti al Protocollo
 
@@ -276,11 +276,20 @@ Gli annessi del presente Protocollo sono parte integrante del Protocollo. Gli an
 
 <sup>2.</sup> Le proposte di emendamenti sono sottoposte per iscritto al Segretario Esecutivo della Commissione che le comunica a tutte le Parti. Le Parti riunite in seno all’Organo esecutivo esaminano le proposte di emendamenti nella successiva sessione, purché il Segretario esecutivo le abbia trasmesse alle Parti con un anticipo di almeno 90 giorni.
 
-<sup>3.</sup> Gli emendamenti al presente Protocollo ed agli annessi I a IV, VI e VII sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo ed entrano in vigore, nei confronti delle Parti che li hanno accettati, il novantesimo giorno successivo alla data in cui due terzi delle Parti hanno depositato il loro strumento di accettazione di tali emendamenti presso il Depositario. Gli emendamenti entrano in vigore per ogni altra Parte il novantesimo giorno successivo alla data in cui tale Parte ha depositato il proprio strumento di accettazione degli emendamenti.
+<sup>3.</sup> Gli emendamenti al presente protocollo e agli allegati da I a IV, VI e VIII vengono adottati per consenso delle Parti rappresentate in una sessione dell’organo esecutivo ed entrano in vigore per le Parti che li hanno accettati il novantesimo giorno successivo alla data in cui i due terzi delle Parti presenti al momento della loro adozione hanno depositato i loro strumenti di accettazione di tali emendamenti presso il depositario. Per tutte le altre Parti, gli emendamenti entrano in vigore il novantesimo giorno successivo alla data in cui esse hanno depositato i loro strumenti di accettazione. Al presente paragrafo si applicano i paragrafi 5<sup>bis</sup> e 5<sup>ter</sup>.[^9]
 
-<sup>4.</sup> Gli emendamenti agli annessi V e VII, sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo. Allo scadere di un termine di 90 giorni a decorrere dalla data in cui il Segretario esecutivo della Commissione ne ha informato tutte le Parti, ogni emendamento all’uno o all’altro di tali annessi entra in vigore per le Parti che non hanno presentato notifiche al Depositario in conformità con le norme del paragrafo 5 di seguito, a condizione che almeno sedici Parti non abbiano sottoposto tale notifica.
+<sup>4.</sup> Gli emendamenti all’allegato V, sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo. Allo scadere di un termine di 90 giorni a decorrere dalla data in cui il Segretario esecutivo della Commissione ne ha informato tutte le Parti, ogni emendamento all’allegato V entra in vigore per le Parti che non hanno presentato notifiche al Depositario in conformità con le norme del paragrafo 5 di seguito, a condizione che almeno sedici Parti non abbiano sottoposto tale notifica.[^10]
 
-<sup>5.</sup> Ogni Parte che non è in grado di approvare un emendamento agli annessi V o VII, ne notifica il Depositario per iscritto entro un termine di 90 giorni a decorrere dalla data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario informa senza indugio tutte le Parti di aver ricevuto questa notifica. Una Parte può, in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica; dopo il deposito di uno strumento di accettazione presso il Depositario, l’emendamento a questo annesso avrà effetto nei confronti della Parte.
+<sup>5.</sup> Ogni Parte che non è in grado di approvare un emendamento, ne notifica il Depositario per iscritto entro un termine di 90 giorni a decorrere dalla data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario informa senza indugio tutte le Parti di aver ricevuto questa notifica. Una Parte può, in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica; dopo il deposito di uno strumento di accettazione presso il Depositario, l’emendamento a questo annesso avrà effetto nei confronti della Parte.[^11]
+
+5<sup>bis</sup> Per le Parti che l’hanno accettata, la procedura di cui al paragrafo 5<sup>ter</sup> sostituisce quella di cui al paragrafo 3 per quanto riguarda gli emendamenti degli allegati da I a IV, VI e VIII.[^12]
+
+- 5<sup>ter</sup>. a) Gli emendamenti agli allegati da I a IV, VI e VIII vengono adottati per consenso delle Parti presenti a una seduta dell’organo esecutivo. Allo scadere di un anno dalla data in cui esso viene comunicato dal segretario esecutivo della Commissione a tutte le Parti, l’emendamento ai suddetti allegati entra in vigore per le Parti che non hanno fatto pervenire al depositario una notifica secondo le disposizioni di cui alla sottostante lettera b).
+- b) Le Parti che non sono in grado di approvare un emendamento agli allegati da I a IV, VI e VIII lo notificano per iscritto al depositario entro un anno a decorrere dalla data di comunicazione della sua adozione. Il depositario comunica immediatamente a tutte le Parti di aver ricevuto tale notifica. Una Parte può sostituire in qualsiasi momento una sua precedente notifica con un’accettazione e, dopo aver depositato lo strumento di accettazione presso il depositario, l’emendamento ai suddetti allegati avrà effetto per tale Parte.
+- c)
+  Qualsiasi emendamento degli allegati da I a IV, VI e VIII non entra in vigore se un numero complessivo di sedici o più Parti:
+  - i) ha fatto pervenire una notifica secondo le disposizioni di cui alla lettera b); oppure
+  - ii) ha respinto la procedura di cui al presente paragrafo e non ha ancora depositato uno strumento di accettazione in conformità delle disposizioni del paragrafo 3.[^13]
 
 <sup>6.</sup>
 
@@ -302,6 +311,8 @@ Se la proposta è volta a modificare l’annesso I, II o III nel senso di aggiun
 <sup>1.</sup> Il presente Protocollo è sottoposto alla ratifica, accettazione o approvazione dei firmatari.
 
 <sup>2.</sup> Il presente Protocollo è aperto all’adesione degli Stati e delle organizzazioni che soddisfano i requisiti enunciati al paragrafo 1 dell’articolo 15, a decorrere dal 21 dicembre 1998.
+
+<sup>3.</sup> Uno Stato o un’organizzazione regionale d’integrazione economica dichiara, nel rispettivo strumento di ratifica, di accettazione, di approvazione o di adesione, se non intende essere vincolato dalle procedure di cui all’articolo 14, paragrafo 5<sup>ter</sup>, per quanto riguarda gli emendamenti degli allegati da I a IV, VI e VIII.[^14]
 
 ###### Art. 17 Depositario
 
@@ -341,21 +352,25 @@ Salvo diversa indicazione nel presente Protocollo, il presente annesso non si ap
 |---|---|---|
 |  | Porre fine alla | Condizioni |
 | Aldrine<br>CAS: 309-00-2 | produzione utilizzazione | Nessuna<br>Nessuna |
+| Bifenili policlorurati (PCB) <sup>d</sup> | Produzione Uso | Nessuna Nessuna. Per quanto riguarda i PCB in uso entro la data di attuazione, ciascuna Parte deve:1. impegnarsi con più forza per:a) l’eliminazione dell’uso dei PCB individuabili nelle apparecchiature (ad es. trasformatori, condensatori o altri recipienti contenenti liquidi residui) che contengono volumi di PCB superiori a 5 dm³ e in concentrazione uguale o superiore allo 0,05 %, quanto prima ma non oltre il 31 dicembre 2010 (o il 31 dicembre 2015 per i Paesi con economie in transizione);b) la distruzione o la decontaminazione attraverso metodi che non comportano rischi per l’ambiente di tutti i PCB liquidi di cui alla lettera a) e degli altri PCB liquidi non contenenti più dello 0,005 % in peso di PCB e non in apparecchiature, quanto prima ma non oltre il 31 dicembre 2015 (o il 31 dicembre 2020 per i Paesi con economie in transizione);– tutti i PCB liquidi di cui al punto 2, lettera a), entro il 31 dicembre 2029;c) la decontaminazione o lo smaltimento delle apparecchiature di cui ai punti 1, lettera a) e 2, lettera a), attraverso metodi che non comportano rischi per l’ambiente.2. adoperarsi per,a) individuare e rimuovere dalla circolazione apparecchiature (ad es. trasformatori, condensatori o altri recipienti contenenti liquidi) contenenti più dello 0,005 % di PCB e volumi superiori a 0,05 dm³, nel più breve tempo possibile e comunque non oltre il 31 dicembre 2025;b) individuare altri articoli contenenti più dello 0,005 % di PCB (ad es. guaine per cavi, materiali di calafataggio e oggetti verniciati) e gestirli conformemente al paragrafo 3 dell’articolo 3.3. assicurare che le apparecchiature di cui ai punti 1, lettera a), e 2, lettera a), non siano esportate o importate per fini diversi da quello di una gestione dei rifiuti senza rischi per l’ambiente.4. Promuovere le seguenti iniziative per controllare l’uso dei PCB e ridurre le esposizioni e i rischi:a) limitare l’uso dei PCB alle apparecchiature intatte ed ermetiche e alle zone in cui è possibile ridurre al minimo il rischio di emissione nell’ambiente e porvi rapidamente rimedio;b) evitare l’uso di PCB in apparecchiature situate in zone destinate alla produzione o alla trasformazione di alimenti e mangimi. In caso di uso di PCB in zone popolate, compresi gli ospedali e le scuole, adottare tutte le misure ragionevoli per prevenire i guasti elettrici che possano provocare incendi, e compiere regolarmente ispezioni delle apparecchiature per individuare eventuali perdite. |
 | Clordane<br>CAS: 57-74-9 | produzione utilizzazione | Nessuna<br>Nessuna |
 | Clordecone<br>CAS: 143-50-0 | produzione utilizzazione | Nessuna<br>Nessuna |
-| DDT<br>CAS: 50-29-3 | produzione | 1. Porre fine alla produzione di DDT nel termine di un anno dopo che un consenso generale si sia creato fra le Parti, per riconoscere che esistono mezzi di sostituzione soddisfacenti per assicurare la protezione della salute pubblica contro malattie come la malaria e l’encefalite.2. Al fine di porre fine alla produzione di DDT il più presto possibile, le Parti determinano, non oltre un anno dopo la data di entrata in vigore del presente Protocollo e periodicamente in seguito, come necessario, ed in consultazione con l’Organizzazione mondiale della Sanità, l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura ed il Programma delle Nazioni Unite per l’ambiente, se esistono mezzi di sostituzione e se è possibile applicarli, e se del caso favoriscono la commercializzazione dei prodotti di sostituzione più sicuri ed economicamente fattibili. |
-|  | utilizzazione | Nessuna, salvo quelle specificate all’annesso II. |
+| DDT<br>CAS: 50-29-3 | produzione utilizzazione | Nessuna<br>Nessuna |
 | Dieldrine<br>CAS: 60-57-1 | produzione utilizzazione | Nessuna<br>Nessuna |
 | Endrine<br>CAS: 72-20-8 | produzione utilizzazione | Nessuna<br>Nessuna |
-| Heptaclore<br>CAS: 76-44-8 | produzione utilizzazione | Nessuna<br>Nessuna, salvo ai fini dell’utilizzazione da parte di personale abilitato per la lotta contro le formiche Solenopsis in bombole di derivazione industriale. Tale utilizzazione sarà oggetto di una rivalutazione nel quadro del presente Protocollo non oltre due anni dopo la data di entrata in vigore di questo strumento. |
 | Esabromobifenile<br>CAS: 36355-01-8 | produzione utilizzazione | Nessuna<br>Nessuna |
-| Esaclorobenzene <br>CAS: 118-74-1 | produzione | Nessuna, salvo per la produzione ai fini di un uso limitato specificato in una dichiarazione depositata da un Paese in transizione a livello economico all’atto della firma o dell’adesione. |
-|  | utilizzazione | Nessuna, salvo per un uso limitato specificato in una dichiarazione depositata da un Paese in transizione a livello economico all’atto della firma o dell’adesione. |
+| Esabromodifeniletere <sup>a</sup>e Eptabromodifeniletere <sup>b</sup> | Produzione Uso | Nessuna 1. Una Parte può consentire il riciclaggio di articoli che contengono o possono contenere una di tali sostanze, e l’utilizzo e lo smaltimento finale degli articoli fabbricati a partire da materiali riciclati che contengono o possono contenere una di tali sostanze, a condizione che il riciclaggio e lo smaltimento finale sia effettuato senza rischi per l’ambiente e non comporti il recupero di una di tali sostanze ai fini del loro riutilizzo.2. Ogni quattro anni a decorrere dal 2013 e successivamente fino a quando la condizione di cui sopra viene rimossa o espiri, l’organo esecutivo valuta i progressi che le Parti hanno compiuto per conseguire il loro obiettivo ultimo di eliminare tali sostanze contenute in articoli e riesamina la necessità di mantenere la condizione, che, in ogni caso, scade al più tardi nel 2030. |
+| Esaclorobenzene <br>CAS: 118-74-1 | produzione utilizzazione | Nessuna<br>Nessuna |
+| Esaclorobutadiene CAS: 87-68-3 | Produzione Uso | Nessuna Nessuna |
+| Esaclorocicloesani (HCH) CAS: 608-73-1, tra cui lindano CAS: 58-89-9 | Produzione Uso | Nessuna Nessuna condizione, eccetto per l’isomero gamma dell’HCH (lindano), utilizzato come insetticida topico a fini di sanità pubblica. Questi usi sono oggetto di una nuova valutazione a norma del presente protocollo nel 2012, oppure un anno dopo l’entrata in vigore dell’emendamento se quest’ultima data è posteriore. |
+| Heptaclore<br>CAS: 76-44-8 | produzione utilizzazione | Nessuna<br>Nessuna |
 | Mirex<br>CAS: 2385-85-5 | produzione utilizzazione | Nessuna<br>Nessuna |
-| PCB<sup>a</sup> | produzione | Nessuna, salvo per i Paesi in transizione a livello economico che debbono porre fine alla produzione il più presto possibile e non oltre il 31 dicembre 2005, e che avranno fatto sapere il loro intento di agire in questo senso in una dichiarazione depositata con il loro strumento di ratifica, di accettazione, di approvazione o di adesione. |
-|  | utilizzazione | Nessuna, salvo quelle specificate all’annesso II. |
+| Pentaclorobenzene CAS: 608-93-5 | Produzione Uso | Nessuna Nessuna |
+| Perfluorottano sulfonato (PFOS) <sup>C</sup> | Produzione | Nessuna, salvo per la produzione per gli impieghi da a) a c) sottoindicati, e da a) a e) nell’allegato II. |
+|  | Uso | Nessuna, tranne per i seguenti usi e gli usi da a) a e) nell’allegato II:a) elettroplaccatura al cromo, anodizzazione al cromo e attacco anodico, fino al 2014;b) nichelatura chimica con nichel-politetrafluoretilene, fino al 2014;c) incisione di substrati di plastica prima della loro metallizzazione, fino al 2014;d) schiume antincendio, ma solo se fabbricate o in uso prima del 18 dicembre 2009.[tab]Per quanto riguarda le schiume antincendio:i) le Parti si adoperano per eliminare entro il 2014 le schiume antincendio contenenti PFOS fabbricate o in uso prima del 18 dicembre 2009 e riferiscono sui loro progressi in merito all’organo esecutivo nel 2014;ii) sulla base di quanto riferito dalle Parti e del punto i), nel 2015 l’organo esecutivo valuta se l’uso di schiume antincendio contenenti PFOS fabbricate o in uso prima del 18 dicembre 2009 dovrà essere assoggettato a restrizioni supplementari. |
+| Tetrabromodifeniletere<sup>b</sup> e Pentabromodifenilet-ere <sup>b</sup> | Produzione Uso | Nessuna 1. Una Parte può consentire il riciclaggio di articoli che contengono o possono contenere una di tali sostanze, e l’utilizzo e lo smaltimento finale degli articoli fabbricati a partire da materiali riciclati che contengono o possono contenere una di tali sostanze, a condizione che il riciclaggio e lo smaltimento finale sia effettuato senza rischi per l’ambiente e non comporti il recupero di una di tali sostanze ai fini del loro riutilizzo.2. Ogni quattro anni a decorrere dal 2013 e successivamente fino a quando la condizione di cui sopra viene rimossa o espiri, l’organo esecutivo valuta i progressi che le Parti hanno compiuto per conseguire il loro obiettivo ultimo di eliminare tali sostanze contenute in articoli e riesamina la necessità di mantenere la condizione, che, in ogni caso, scade al più tardi nel 2030. |
 | Toxaphene <br>CAS: 8001-35-2 | produzione utilizzazione | Nessuna<br>Nessuna |
-| <sup>a</sup>Le Parti convengono di rivalutare nel quadro del Protocollo, prima del 31 dic. 2004, la produzione e l’uso di policloroterfenili e di «ugilec». |  |  |
+| <sup>a</sup> Per «esabromodifeniletere e eptabromodifeniletere» si intende 2,2’,4,4’,5,5’- esabromodifeniletere (BDE-153, n. CAS: 68631-49-2), 2,2’,4,4’,5,6’- esabromodifeniletere (BDE-154, n. CAS: 207122-15-4), 2,2’,3,3’,4,5’,6 eptabromodifeniletere (BDE-175, n. CAS: 446255-22-7), 2,2’,3,4,4’,5’,6- eptabromodifeniletere (BDE-183, n. CAS: 207122-16-5) ed altri esa- ed eptabromodifenileteri presenti nelle forme commerciali di ottabromodifeniletere.<sup>b</sup> Per «tetrabromodifeniletere e pentabromodifeniletere» si intende 2,2’,4,4’-tetrabromodifeniletere (BDE-47, n. CAS: 40088-47-9) e 2,2’,4,4’,5-pentabromodifeniletere (BDE-99, n. CAS: 32534-81-9) ed altri tetra- e pentabromodifenileteri presenti nelle forme commerciali di pentabromodifeniletere.<sup>с</sup> Per «perfluorottano sulfonato (PFOS)» si intendono le sostanze definite dalla formula molecolare C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, dove X = OH, sale metallico, alogenuro, ammide o altri derivati compresi i polimeri.<sup>d</sup> Per «bifenili policlorurati» si intendono i composti aromatici strutturati in modo tale che gli atomi di idrogeno della molecola di bifenile (due anelli benzenici legati da un unico legame carbonio-carbonio) possono essere sostituiti da un numero di atomi di cloro da uno a dieci. |  |  |
 
 Annesso II
 
@@ -367,23 +382,11 @@ Salvo indicazione contraria nel presente Protocollo, il presente annesso non si 
 - ii) quando sono presenti negli articoli fabbricati o utilizzati, alla data di applicazione; oppure
 - iii) quando sono utilizzate localmente come prodotti chimici intermedi per la lavorazione di una o più materie diverse e sono quindi chimicamente trasformate. Salvo diversa indicazione, ciascuno degli obblighi di seguito ha effetto alla data di entrata in vigore del Protocollo.
 
-| Materia | Regime di applicazione |  |
+| Sostanza | Dispositivi di attuazione |  |
 |---|---|---|
-|  | Utilizzazioni consentite | Condizioni |
-| DDT<br>CAS: 50–29–3 | 1. Per la protezione della sanità pubblica contro malattie come la malaria e l’encefalite. | 1. Utilizzazione autorizzata soltanto nell’ambito di una strategia di lotta integrata contro gli insetti nocivi e soltanto nella quantità necessaria e durante un periodo di 12 mesi a contare dalla data della fine di produzione conformemente all’annesso I. |
-|  | 2. Come prodotto chimico intermedio per la produzione di Dicofol. | 2. Tale utilizzazione sarà oggetto di una rivalutazione entro il termine di due anni dalla data di entrata in vigore del presente Protocollo. |
-| HCH<br>CAS: 608–73–1 | Lo HCH tecnico (ossia lo HCH composto di una miscela di isomeri) non può essere utilizzato come prodotto intermedio nell’industria chimica. |  |
-|  | I prodotti nei quali l’isomero gamma dello HCH rappresenta almeno il 99 % (ossia il lindano, CAS: 58-89-9) possono essere utilizzati soltanto per i seguenti scopi: | Tutte le utilizzazioni regolamentari del lindano saranno oggetto di una rivalutazione al più tardi entro il termine di due anni dalla data di entrata in vigore del presente Protocollo. |
-|  | 1. Trattamento delle sementi. |  |
-|  | 2. Applicazioni sul suolo seguite immediatamente da un’incorporazione nello strato arabile. |  |
-|  | 3. Trattamento di cura da parte di professionisti e trattamento industriale di legname segato, da opera e tondo. |  |
-|  | 4. Insetticida topico utilizzato a scopi di sanità pubblica e veterinari. |  |
-|  | 5. Applicazione su plantule di semenzaio per il tramite di mezzi diversi da quelli aerei, utilizzazione in piccola scala su aree a prato rasato, nonché per il materiale di riproduzione nei vivai e per la piante ornamentali all’interno e all’esterno degli edifici. |  |
-|  | 6. Applicazioni interne nell’industria e nelle abitazioni. |  |
-| PCB <sup>a</sup> | PCB utilizzati alla data di entrata in vigore o prodotti sino al 31 dicembre 2005 conformemente alle disposizioni dell’annesso I. | Le Parti intraprenderanno sforzi risoluti per:a) Porre fine al più presto, ma al più tardi il 31 dicembre 2010 oppure il 31 dicembre 2015 per i Paesi in transizione dal profilo economico, all’utilizzazione dei PCB identificabili negli apparecchi (trasformatori, condensatori o recipienti analoghi contenenti stock di liquidi residui) che contengono un volume superiore a 5 dm<sup>3</sup> di liquido il cui tenore in PCB è uguale o superiore allo 0,05 %; |
-| [tab] | [tab] | b) Per distruggere o decontaminare in modo ecologicamente razionale al più presto, ma al più tardi il 31 dicembre 2010 oppure il 31 dicembre 2015 per i Paesi in transizione dal profilo economico, tutti i PCB liquidi di cui al paragrafo a) e gli altri PCB liquidi, non contenuti negli apparecchi, il cui tenore è superiore allo 0,005 %; e |
-| [tab] | [tab] | c) Per decontaminare o eliminare in modo ecologicamente razionale gli apparecchi di cui al paragrafo a). |
-| <sup>a</sup>Le Parti convengono di rivalutare nell’ambito del Protocollo e prima del 31 dic. 2004 la produzione e l’utilizzazione di policloroterfenili e di «ugilec». |  |  |
+|  | Usi limitati | Condizioni |
+| Perfluorottano sulfonato (PFOS) <sup>a</sup> | a) Rivestimenti fotoresistenti o antiriflesso utilizzati per processi fotolitografici;b) rivestimenti fotografici applicati su pellicole, carta o lastre di stampa;c) trattamenti antiappannanti per cromatura dura (VI) a carattere non decorativo ed agenti imbibenti utilizzati in sistemi controllati di elettroplaccatura;d) fluidi idraulici per l’aviazione;e) determinati dispositivi medici (ad esempio produzione di copolimero di etilene-tetrafluoretilene (ETFE) a strati e radio-opaco, dispositivi medico-diagnostici in vitro, filtri colorati CCD). | Le Parti si adoperano per eliminare questi usi non appena siano disponibili alternative adeguate. Entro il 2015, e in seguito almeno ogni quattro anni, le Parti che fanno uso di queste sostanze forniscono una relazione sui progressi compiuti per eliminarle e informazioni sui progressi stessi all’organo esecutivo. Sulla base di queste relazioni, gli usi limitati di cui sopra vengono nuovamente sottoposti a valutazione. |
+| <sup>a</sup> Per perfluorottano sulfonato (PFOS) si intendono le sostanze definite dalla formula molecolare C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, dove X = OH, sale metallico, alogenuro, ammide o altri derivati compresi i polimeri. |  |  |
 
 Annesso III
 
@@ -391,11 +394,13 @@ Annesso III
 
 | Materia | Anno di riferimento |
 |---|---|
-| HAP <sup>a</sup> | 1990, o ogni altro anno fra il 1985 ed il 1995 (compreso) specificato da una Parte al momento della ratifica, accettazione, approvazione o adesione |
-| Diossine/furanni <sup>b</sup> | 1990, o ogni altro anno fra il 1985 ed il 1995 (compreso) specificato da una Parte al momento della ratifica, accettazione, approvazione o adesione |
-| Esaclorobenzene | 1990, o ogni altro anno fra il 1985 ed il 1995 (compreso) specificato da una Parte al momento della ratifica, accettazione, approvazione o adesione |
+| HAP <sup>a</sup> | 1990; oppure un altro anno a scelta, dal 1985 al 1995 compreso; oppure, per i Paesi con economie in transizione, un altro anno, tra il 1985 e l’anno dell’entrata in vigore del protocollo per una Parte, e come specificato da tale Parte all’atto della ratifica, accettazione, approvazione o adesione |
+| Diossine/furanni <sup>b</sup> | 1990; oppure un altro anno a scelta, dal 1985 al 1995 compreso; oppure, per i Paesi con economie in transizione, un altro anno, tra il 1985 e l’anno dell’entrata in vigore del protocollo per una Parte, e come specificato da tale Parte all’atto della ratifica, accettazione, approvazione o adesione |
+| Esaclorobenzene CAS:118-74-1 | 1990; oppure un altro anno a scelta, dal 1985 al 1995 compreso; oppure, per i Paesi con economie in transizione, un altro anno, tra il 1985 e l’anno dell’entrata in vigore del protocollo per una Parte, e come specificato da tale Parte all’atto della ratifica, accettazione, approvazione o adesione |
+| PCB <sup>c</sup> | 2005; oppure un altro anno a scelta, dal 1995 al 2010 compreso; oppure, per i Paesi con economie in transizione, un altro anno a scelta, tra il 1995 e l’anno dell’entrata in vigore del protocollo per una Parte, e come specificato da tale Parte all’atto della ratifica, accettazione, approvazione o adesione. |
 | <sup>a</sup>Idrocarburi aromatici policlici (HAP): ai fini degli inventari delle emissioni, si utilizzeranno i seguenti quattro prodotti indicatori: benzo(a)pirene, benzo(b)fluorantene, benzo(k)fluorantene e indeno(1,2,3-cd)pirene. |  |
 | <sup>b</sup>Diossine e furanni (PCDD/PCDF): le policlorodibenzo-p-diossine (PCDD) ed i policlorodibenzo-p-furanni (PCDF) sono composti aromatici triciclici composti da due anelli benzenici collegati da due atomi di ossigeno per i PCDD, e da un atomo di ossigeno per i PCDF, i cui atomi di ossigeno possono essere sostituiti da un numero di atomi di cloro da uno ad otto. |  |
+| <sup>c</sup> Bifenili policlorurati (PCB), quali definiti nell’allegato I, se prodotti ed emessi non intenzionalmente da fonti antropiche. |  |
 
 Annesso IV
 
@@ -405,31 +410,41 @@ Annesso IV
 
 1. Una definizione delle diossine e dei furanni (PCDD/PCDF) è fornita all’annesso III del presente Protocollo.
 
-2. I valori espressi in ng/m<sup>3</sup> o mg/m<sup>3</sup> di riferiscono alle condizioni normali (273,15 K, 101,3 kPa e gas secchi).
+2. I valori espressi in ng/m<sup>3</sup> o mg/m<sup>3</sup> di riferiscono alle condizioni normali (273,15 K, 101,3 kPa gas secchi, e per un determinato tenore di ossigeno).
 
-3. I valori limite corrispondono al funzionamento in servizio normale, ciò che include le operazioni di avviamento e di arresto, salvo se particolari valori limite sono stati definiti per queste situazioni.
+3. I valori limite si riferiscono alle normali condizioni di funzionamento. Per le operazioni a processo discontinuo, i valori limite si riferiscono a livelli medi registrati nel corso dell’intero processo discontinuo – tra cui, ad esempio, il preriscaldamento, riscaldamento e raffreddamento.
 
-4. Il prelievo e l’analisi di campioni di tutti gli inquinanti devono essere effettuati secondo le norme fissate dal Comitato europeo di normalizzazione (CEN) o dall’Organizzazione internazionale di normalizzazione (ISO), o in conformità ai metodi di riferimento corrispondenti del Canada o degli Stati Uniti. Nell’attesa che siano messe a punto le norme CEN o ISO, occorre applicare le norme nazionali.
+4. Il prelievo e l’analisi di campioni di tutti gli inquinanti devono essere effettuati secondo le norme applicabili fissate, ad esempio, dal Comitato europeo di normalizzazione (CEN) o dall’Organizzazione internazionale di normalizzazione (ISO), o in conformità ai metodi di riferimento corrispondenti del Canada o degli Stati Uniti. Nell’attesa che siano messe a punto le norme CEN o ISO, occorre applicare le norme nazionali.
 
 5. Ai fini della verifica, l’interpretazione dei risultati delle misure rispetto al valore limite deve tenere conto anche dell’imprecisione del metodo di misurazione. Si considera che un valore limite è rispettato se il risultato della misurazione, dopo aver rettificato l’imprecisione del metodo applicato, non supera questo valore.
 
-6. Le emissioni dei vari congeneri di PCDD/PCDF sono indicate in equivalente di tossicità (ET) mediante paragone con la tetracloro-2,3,7,8 dibenzoparadiossina (2,3,7,8-TCDD), secondo il sistema proposto dal Comitato della NATO sulle sfide della società moderna (CDSM) nel 1988.
+6. Le emissioni di PCDD/F sono indicate in equivalenti tossici totali (TEQ)[^15]. I valori del fattore di equivalenza tossica da utilizzare ai fini del presente protocollo sono conformi alle norme internazionali applicabili, a cominciare dai fattori tossici equivalenti per PCDD/F per i mammiferi, adottati nel 2005 dall’Organizzazione mondiale della sanità.
 
 ## II. Valori limite per le grandi fonti fisse
 
-7. I seguenti valori limite che corrispondono ad una concentrazione di O<sub>2</sub> dell’11 per cento nei gas di combustione si applicano ai seguenti impianti di incenerimento:
+7. I valori limite seguenti, che si riferiscono a una concentrazione dell’11 % di O<sub>2</sub> nei gas di scarico, si applicano ai seguenti tipi di inceneritore:
 
-Rifiuti urbani solidi (incenerimento di oltre 3 t/h)
+- rifiuti solidi urbani (fonte fissa esistente nella quale viene effettuata la combustione di più di 3 t/ora, nonché ogni fonte fissa nuova)
+  - [tab] 0,1 ngTEQ/m<sup>3</sup>
+- rifiuti solidi sanitari (fonte fissa esistente nella quale viene effettuata la combustione di più di 1 t/ora, nonché ogni fonte fissa nuova)
+  - fonte fissa nuova: 0,1 ngTEQ/m<sup>3</sup>
+  - fonte fissa esistente: 0,5 ng TEQ/m<sup>3</sup>
+- rifiuti pericolosi (fonte fissa esistente nella quale viene effettuata la combustione di più di 1 t/ora, nonché ogni fonte fissa nuova)
+  - fonte fissa nuova: 0,1 ng TEQ/m<sup>3</sup>
+  - fonte fissa esistente: 0,2 ng TEQ/m<sup>3</sup>
+- rifiuti industriali non pericolosi[^16]<sup>,</sup>[^17]
+  - fonte fissa nuova: 0,1 ngTEQ/m<sup>3</sup>
+  - fonte fissa esistente: 0,5 ng TEQ/m<sup>3</sup>
 
-0,1 ng ET/m<sup>3</sup>
+8. Il valore limite seguente, che si riferisce a una concentrazione del 16 % di O<sub>2</sub> nei gas di scarico, si applica ai seguenti tipi di impianti di agglomerazione:
 
-Rifiuti d’ospedale solidi (incenerimento di oltre 1 t/h)
+- 0,5 ng TEQ/m<sup>3</sup>
 
-0,5 ng ET/m<sup>3</sup>
+9. Il valore limite seguente, che si riferisce alla concentrazione effettiva di O<sub>2</sub> nei gas di scarico, si applica ai seguenti tipi di fonti:
 
-Rifiuti pericolosi (incenerimento di oltre 1 t/h)
-
-0,2 ng ET/m<sup>3</sup>
+-
+  produzione secondaria di acciaio – forno ad arco elettrico con una capacità di produzione superiore a 2,5 t/ora di acciaio fuso per ulteriori lavorazioni:
+  - [tab] 0,5 ng TEQ/m<sup>3</sup>
 
 Annesso V
 
@@ -502,10 +517,21 @@ Annesso VI
 
 # Termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili per le nuove fonti fisse e le fonti fisse esistenti
 
-I termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili sono i seguenti:
+1. I termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili sono i seguenti:
 
-- a) per le nuove fonti fisse: due anni dopo la data di entrata in vigore del presente Protocollo;
-- b) per le fonti fisse esistenti: otto anni dopo la data di entrata in vigore del presente Protocollo. Se del caso, questo termine potrà essere prorogato per particolari fonti fisse esistenti, in conformità al termine di ammortamento previsto al riguardo dalla legislazione nazionale.
+- a) per le nuove fonti fisse: due anni dopo la data di entrata in vigore del presente Protocollo per una Parte;
+- b)
+  per le fonti fisse esistenti:
+  - i) otto anni a decorrere dalla data di entrata in vigore degli emendamenti rilevanti per una Parte; se necessario tale periodo può essere esteso per fonti fisse esistenti specifiche conformemente al periodo di ammortamento previsto dalla normativa nazionale, oppure
+  - ii) fino a quindici anni a decorrere dalla data di entrata in vigore del presente protocollo per una Parte, se questa è un Paese con un’economia in transizione.
+
+2. Le scadenze per l’applicazione dei valori limite e delle migliori tecniche disponibili che sono stati aggiornati o introdotti a seguito dell’emendamento del presente protocollo sono le seguenti:
+
+- a) per fonti fisse nuove, due anni a decorrere dalla data di entrata in vigore degli emendamenti rilevanti per la Parte interessata;
+- b)
+  per le fonti fisse esistenti:
+  - i) otto anni a decorrere dalla data di entrata in vigore degli emendamenti rilevanti per una Parte, oppure
+  - ii) fino a quindici anni a decorrere dalla data di entrata in vigore dell’emendamento rilevante per una Parte, se questa è un Paese con un’economia in transizione.
 
 Annesso VII
 
@@ -515,13 +541,13 @@ Annesso VIII
 
 ## I. Introduzione
 
-La presente lista non comprende gli impianti o parti d’impianti utilizzati per attività di ricerca-sviluppo o per il collaudo di nuovi prodotti. Una descrizione più particolareggiata delle categorie è fornita all’Annesso V.
+La presente lista non comprende gli impianti o parti d’impianti utilizzati per attività di ricerca-sviluppo o per il collaudo di nuovi prodotti. Una descrizione più particolareggiata delle categorie è fornita ai documenti di orientamento di cui all’Annesso V.
 
 ## II. Lista delle categorie
 
 | Categoria | Descrizione della categoria |
 |---|---|
-| 1 | Incenerimento ivi compreso il co-incenerimento, dei rifiuti urbani, pericolosi o d’ospedale o dei fanghi di depurazione. |
+| 1 | Incenerimento di rifiuti (compreso il coincenerimento): rifiuti urbani, pericolosi, non pericolosi e sanitari, e fanghi di depurazione. |
 | 2 | Officine di agglomeramento. |
 | 3 | Produzione di rame di prima e seconda fusione. |
 | 4 | Produzione d’acciaio. |
@@ -533,8 +559,10 @@ La presente lista non comprende gli impianti o parti d’impianti utilizzati per
 | 10 | Produzione di anodi. |
 | 11 | Produzione di alluminio secondo il procedimento Soederberg. |
 | 12 | Impianti di preservazione del legno, salvo per le Parti in cui la suddetta categoria di fonti non contribuisce in modo sostanziale al volume totale delle emissioni di HAP (come definiti all’annesso III). |
+| 13 | Processi specifici di produzione di sostanze chimiche con formazione ed emissione non intenzionale di inquinanti organici persistenti, e in particolare la produzione di clorofenoli e cloranile. |
+| 14 | Processi termici nell’industria metallurgica, metodi a base di cloro. |
 
-Campo d’applicazione il 25 febbraio 2015
+Campo d’applicazione il 20 gennaio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -556,7 +584,7 @@ Campo d’applicazione il 25 febbraio 2015
 | Liechtenstein<sup>*</sup> | 23 dicembre | 2003 | 22 marzo | 2004 |
 | Lituania | 16 giugno | 2006 | 14 settembre | 2006 |
 | Lussemburgo<sup>*</sup> | 1° maggio | 2000 | 23 ottobre | 2003 |
-| Macedonia | 1° novembre | 2010 A | 30 gennaio | 2011 |
+| Macedonia del Nord | 1° novembre | 2010 A | 30 gennaio | 2011 |
 | Moldova | 1° ottobre | 2002 | 23 ottobre | 2003 |
 | Montenegro | 9 febbraio | 2012 A | 9 maggio | 2012 |
 | Norvegia<sup>*</sup> | 16 dicembre | 1999 | 23 ottobre | 2003 |
@@ -567,16 +595,34 @@ Campo d’applicazione il 25 febbraio 2015
 | Slovacchia<sup>*</sup> | 30 dicembre | 2002 | 23 ottobre | 2003 |
 | Slovenia | 15 novembre | 2005 | 13 febbraio | 2006 |
 | Spagna<sup>*</sup> | 15 febbraio | 2011 | 16 maggio | 2011 |
-| Svezia | 19 gennaio | 2000 | 23 ottobre | 2003 |
+| Svezia* | 19 gennaio | 2000 | 23 ottobre | 2003 |
 | Svizzera | 14 novembre | 2000 | 23 ottobre | 2003 |
 | Ungheria | 7 gennaio | 2004 | 6 aprile | 2004 |
 | Unione europea | 30 aprile | 2004 | 29 luglio | 2004 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Per il regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2003 4423
-[^3]: RS 0.814.32
-[^4]: RS 0.120
-[^5]: RS 0.814.05
-[^6]: RS 0.814.322
+Dichiarazione
+
+Svizzera
+
+Nel depositare il suo strumento di accettazione, la Svizzera ha fatto la seguente dichiarazione:
+
+In virtù dell’articolo 16 paragrafo 3, la Svizzera approverà gli emendamenti futuri del Protocollo applicando come finora la procedura ordinaria di ratifica.
+
+[^1]: RU 2003 4423
+[^2]: RS 0.814.32
+[^3]: RS 0.120
+[^4]: RS 0.814.05
+[^5]: RS 0.814.322
+[^6]: Nuovo testo giusta l’art. 1 A della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^7]: Aggiornato dall’art. 1 B 1. della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^8]: Aggiornato dall’art. 1 C della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^9]: Nuovo testo giusta l’art. 1 D 1. della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^10]: Aggiornato dall’art. 1 D 2. della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^11]: Aggiornato dall’art. 1 D 3. della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^12]: Introdotto dall’art. 1 D 4. della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^13]: Introdotto dall’art. 1 D 4. della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^14]: Introdotto dall’art. 1 E della Dec. 2009/1 del 18 dic. 2009, approvata dall’AF il 15 giu. 2018, in vigore per la Svizzera il 20 gen. 2022 (RU 2022 38, 37; FF 2017 6449).
+[^15]: L’equivalente di tossicità (EQT) è definito sotto il profilo operativo dalla somma dei prodotti della concentrazione di ogni composto moltiplicata per il valore del suo fattore di tossicità equivalente ed è una stima dell’attività totale della miscela assimilabile a quella della 2,3,7,8-TCDD. L’equivalente di tossicità era in precedenza designato dall’abbreviazione ET.
+[^16]: Incluso gli inceneritori per il trattamento dei rifiuti da biomassa (che possono contenere composti organici alogenati o metalli pesanti a seguito di un trattamento protettivo o di rivestimento del legno e che comprendono in particolare i rifiuti di biomassa derivanti dall’attività di costruzione e demolizione), ma esclusi gli inceneritori che trattano solo altri rifiuti di biomassa.
+[^17]: I paesi con economie in transizione possono escludere la co-combustione di rifiuti industriali non pericolosi nei processi industriali in cui tali rifiuti sono utilizzati come combustibile aggiuntivo che contribuisce fino al 10 % dell’energia.
