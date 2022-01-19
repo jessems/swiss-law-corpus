@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "311.3"
-title: "Gebührentarif für die Gesundheitspolizei"
+title: "Gebührentarif für die Gesundheitspolizei und die Zulassung zur obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/72060/de"
+version: "2022-01-20"
+source: "https://www.lexfind.ch/tolv/213398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14263"
 format: "pdf"
 ---
@@ -14,8 +14,9 @@ format: "pdf"
 Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
-für die Gesundheitspolizei
-vom 25. Mai 1993 (Stand 1. September 2011)
+für die Gesundheitspolizei und die Zulassung
+zur obligatorischen Krankenpflegeversicherung
+vom 25. Mai 1993 (Stand 20. Januar 2022)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlässt
@@ -57,7 +58,8 @@ sGS 821.1.
 40–70 (sGS 312.1); Art. 42 der Heilmittelverordnung vom 21. Juni 2011, nGS 46–93 (sGS
 314.3); Art. 28 der V über die Ausübung der medizinischen Berufe vom 21. Juni 2011, nGS
 46–90 (sGS 312.0); Art. 62 der V über die Ausübung von Berufen der Gesundheitspflege
-vom 21. Juni 2011, nGS 46–91 (sGS 312.1); Art. 33 der V über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011, nGS 46–95 (sGS 325.11).
+vom 21. Juni 2011, nGS 46–91 (sGS 312.1); Art. 33 der V über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011, nGS 46–95 (sGS 325.11); III. Nachtrag vom
+18. Januar 2022, nGS 2022-006.
 4
 sGS 311.1.
 5	Geändert durch VMB.
@@ -109,13 +111,13 @@ Bewilligung für Assistenten . . . . . . . . . . . . . . . . . . . .
 Meldung für 90-Tage-Dienstleister  . . . . . . . . . . . . . 			200.–
 
 219
-3
+2bis 20
 
-Vollzugsverordnung zum eidgenössischen
-Epidemiengesetz vom 13. Mai 198620
+Verordnung zum Einführungsgesetz zur
+Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 199521
 
-31		Verfügung des Kantonsarztes oder des Bezirksarztes (Art. 2 und 3)  . . . . . . . . . . . . . . . . . . . . . . . . .
-4 21
+21bis 22	Zulassung als Leistungserbringer zulasten der obligatorischen Krankenpflegeversicherung (Art. 36
+des Bundesgesetzes über die Krankenversicherung)
 
 9	Geändert durch VBG.
 10	Geändert durch VBG.
@@ -128,53 +130,63 @@ Epidemiengesetz vom 13. Mai 198620
 17	Geändert durch VMB.
 18	Geändert durch VMB.
 19	Aufgehoben durch VBG.
-20 sGS 313.1.
-21 Aufgehoben durch V über die Lebensmittelkontrolle.
+20	Eingefügt durch III. Nachtrag.
+21 sGS 331.111.
+22	Eingefügt durch III. Nachtrag.
 
 2
+
+100.– bis 2000.–
+
+311.3
+Ziff.
+
+3
+
+Fr.
+
+Vollzugsverordnung zum eidgenössischen
+Epidemiengesetz vom 13. Mai 198623
+
+31		Verfügung des Kantonsarztes oder des Bezirksarztes (Art. 2 und 3)  . . . . . . . . . . . . . . . . . . . . . . . . .
 
 100.– bis
 
 500.–
 
-311.3
-Ziff.
+200.– bis
 
-5 22
+500.–
 
-Fr.
+200.– bis
 
-Heilmittelverordnung vom 21. Juni 201123
+500.–
 
-5124 	
+4 24
+5 25
+
+Heilmittelverordnung vom 21. Juni 201126
+
+5127 	
 Bewilligung zur Herstellung von Arzneimitteln
 (Art. 3)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-200.– bis
-
-500.–
-
-200.– bis
-
-500.–
-
-52 25 	Bewilligung zur Lagerung von Blut und Blutprodukten (Art. 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-53 26 	Bewilligung zum Betrieb einer öffentlichen Apotheke einschliesslich Inspektion (Art. 16)  . . . . . . . .
+52 28 	Bewilligung zur Lagerung von Blut und Blutprodukten (Art. 4) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+53 29 	Bewilligung zum Betrieb einer öffentlichen Apotheke einschliesslich Inspektion (Art. 16)  . . . . . . . .
 
 650.– bis 1500.–
 
-54 27 	
+54 30 	
 Bewilligung zum Betrieb einer Privatapotheke
 einschliesslich Inspektion (Art. 22)  . . . . . . . . . . . . .
 
 300.– bis 1000.–
 
-55 28 	Bewilligung zum Betrieb einer Spital- oder Heimapotheke einschliesslich Inspektion (Art. 25)  . . . . .
+55 31 	Bewilligung zum Betrieb einer Spital- oder Heimapotheke einschliesslich Inspektion (Art. 25)  . . . . .
 
 550.– bis 2500.–
 
-56 29	Bewilligung zum Betrieb einer Drogerie einschliesslich Inspektion (Art. 28)  . . . . . . . . . . . . . . . . . . . . . .
-57 30	Bewilligung zur Abgabe von Tierarzneimitteln in
+56 32	Bewilligung zum Betrieb einer Drogerie einschliesslich Inspektion (Art. 28)  . . . . . . . . . . . . . . . . . . . . . .
+57 33	Bewilligung zur Abgabe von Tierarzneimitteln in
 Zoo- und Imkerfachgeschäften (Art. 31) . . . . . . . . .
 
 550.– bis 1500.–
@@ -182,27 +194,16 @@ Zoo- und Imkerfachgeschäften (Art. 31) . . . . . . . . .
 
 500.–
 
-58 31	Bewilligung zum Versandhandel mit Arzneimitteln
-(Art. 27 des Bundesgesetzes über Arzneimittel
-und Medizinprodukte [Heilmittelgesetz] vom
-15. Dezember 200032) . . . . . . . . . . . . . . . . . . . . . . . . .
-
-500.– bis 2500.–
-
-59 33	übrige Inspektionen einschliesslich Protokoll und
-Korrespondenz, je Inspektor und Stunde  . . . . . . . . 			150.–
-
-22	Geändert durch Heilmittelverordnung.
-23 sGS 314.3.
-24	Geändert durch Heilmittelverordnung.
+23 sGS 313.1.
+24 Aufgehoben durch V über die Lebensmittelkontrolle.
 25	Geändert durch Heilmittelverordnung.
-26	Geändert durch Heilmittelverordnung.
+26 sGS 314.3.
 27	Geändert durch Heilmittelverordnung.
 28	Geändert durch Heilmittelverordnung.
 29	Geändert durch Heilmittelverordnung.
 30	Geändert durch Heilmittelverordnung.
 31	Geändert durch Heilmittelverordnung.
-32 SR 812.21.
+32	Geändert durch Heilmittelverordnung.
 33	Geändert durch Heilmittelverordnung.
 
 3
@@ -210,12 +211,18 @@ Korrespondenz, je Inspektor und Stunde  . . . . . . . . 			150.–
 311.3
 Ziff.
 
-6
-
 Fr.
 
+58 34	Bewilligung zum Versandhandel mit Arzneimitteln
+(Art. 27 des Bundesgesetzes über Arzneimittel
+und Medizinprodukte [Heilmittelgesetz] vom
+15. Dezember 200035) . . . . . . . . . . . . . . . . . . . . . . . . . 500.– bis 2500.–
+59 36	übrige Inspektionen einschliesslich Protokoll und
+Korrespondenz, je Inspektor und Stunde  . . . . . . . . 			150.–
+6
+
 Vollzugsverordnung zur Bundesgesetzgebung
-über die Betäubungsmittel vom 2. Juli 198534
+über die Betäubungsmittel vom 2. Juli 198537
 
 61 	Erteilung und Entzug von Bewilligungen (Art. 2
 Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -224,33 +231,23 @@ Abs. 2) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 62
 
-Besondere Verfügungen und Kontrollen  . . . . . . . . .
-
 75.– bis
 
-7 35
-
-Gastwirtschaftsgesetz vom 1. Dezember 1983
-
-7136
-
-Prüfung und Begutachtung von Wirtschaftsräumlichkeiten
+Besondere Verfügungen und Kontrollen  . . . . . . . . .
 
 650.–
 
+7 38
 Schlussbestimmungen
-Der Gebührentarif für die Gesundheitspolizei vom 25. Januar 198337 wird aufge­
+Der Gebührentarif für die Gesundheitspolizei vom 25. Januar 198339 wird aufge­
 hoben.
 Dieser Tarif wird ab 1. Juli 1993 angewendet.
 
-34
-35
-36
-37
+34	Geändert durch Heilmittelverordnung.
+35 SR 812.21.
+36	Geändert durch Heilmittelverordnung.
+37 sGS 314.5.
+38 Aufgehoben durch III. Nachtrag.
+39 nGS 18–14 (sGS 311.3).
 
 4
-
-sGS 314.5.
-nGS 19–106; gegenstandslos geworden durch Art. 31 GWG, sGS 553.1.
-nGS 19–106; gegenstandslos geworden durch Art. 31 GWG, sGS 553.1.
-nGS 18–14 (sGS 311.3).
