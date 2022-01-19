@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Internationales Tropenholz-Übereinkommen von 2006 vom 27. Januar 2006 (mit Anlagen)"
 lang: "de"
-version: "2021-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20211207/de/xml/fedlex-data-admin-ch-eli-cc-2012-85-20211207-de-xml-1.xml"
+version: "2022-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20220120/de/xml/fedlex-data-admin-ch-eli-cc-2012-85-20220120-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 
 Für die Schweiz in Kraft getreten am 7. Dezember 2011
 
-(Stand am 7. Dezember 2021)
+(Stand am 20. Januar 2022)
 
 *Präambel*
 
@@ -746,9 +746,9 @@ Vereinigte Staaten von Amerika*
 
 - * Mitglieder des Internationalen Tropenholz-Übereinkommens von 1994
 
-Geltungsbereich am 25. Januar 2018
+Geltungsbereich am 20. Januar 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 26. Oktober | 2011 U | 7. Dezember | 2011 |
 | Australien | 24. September | 2008 | 7. Dezember | 2011 |
@@ -817,16 +817,13 @@ Geltungsbereich am 25. Januar 2018
 | Trinidad und Tobago | 5. November | 2012 B | 5. Januar | 2012 |
 | Tschechische Republik | 17. Dezember | 2009 | 7. Dezember | 2011 |
 | Ungarn | 28. März | 2012 | 28. März | 2012 |
+| Venezuela | 10. Oktober | 2018 B | 10. Oktober | 2018 |
 | Vereinigte Staaten | 27. April | 2007 U | 7. Dezember | 2011 |
 | Vereinigtes Königreich | 5. März | 2009 | 7. Dezember | 2011 |
 | Vietnam | 10. April | 2014 B | 10. April | 2014 |
 | Zentralafrikanische Republik | 4. November | 2014 | 4. November | 2014 |
 | Zypern | 9. Juli | 2010 | 7. Dezember | 2011 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong. |  |  |  |  |
-| <sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
-| <sup>c</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
-| <sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong.<sup>b</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>c</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>d</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2012 549
 [^2]: [AS 1991 1827]

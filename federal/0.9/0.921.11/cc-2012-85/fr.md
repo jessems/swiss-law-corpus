@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accord international de 2006 sur les bois tropicaux, du 27 janvier 2006 (avec annexes)"
 lang: "fr"
-version: "2021-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20211207/fr/xml/fedlex-data-admin-ch-eli-cc-2012-85-20211207-fr-xml-1.xml"
+version: "2022-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20220120/fr/xml/fedlex-data-admin-ch-eli-cc-2012-85-20220120-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 27 avril 2007
 
 Entré en vigueur pour la Suisse le 7 décembre 2011
 
-(Etat le 7 décembre 2021)
+(État le 20 janvier 2022)
 
 *Préambule*
 
@@ -744,9 +744,9 @@ Suisse*
 
 - * Membre de l’Accord international de 1994 sur les bois tropicaux
 
-Champ d’application le 25 janvier 2018
+Champ d’application le 20 janvier 2022
 
-| États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 26 octobre | 2011 Si | 7 décembre | 2011 |
 | Allemagne | 17 décembre | 2009 | 7 décembre | 2011 |
@@ -819,12 +819,9 @@ Champ d’application le 25 janvier 2018
 | Thaïlande | 1<sup>er</sup> septembre | 2015 A | 1<sup>er</sup> septembre | 2015 |
 | Trinité-et-Tobago | 5 novembre | 2012 A | 5 janvier | 2012 |
 | Union européenne* | 28 mars | 2012 | 28 mars | 2012 |
+| Venezuela | 10 octobre | 2018 A | 10 octobre | 2018 |
 | Vietnam | 10 avril | 2014 A | 10 avril | 2014 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> L’accord ne s’applique pas à Hong Kong. |  |  |  |  |
-| <sup>b</sup> L’accord ne s’applique pas aux îles Féroé et à Groënland. |  |  |  |  |
-| <sup>c</sup> L’accord ne s’applique pas aux Tokélaou. |  |  |  |  |
-| <sup>d</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’accord ne s’applique pas à Hong Kong.<sup>b</sup> L’accord ne s’applique pas aux îles Féroé et à Groënland.<sup>c</sup> L’accord ne s’applique pas aux Tokélaou.<sup>d</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2012 549
 [^2]: [RO 1991 1827]
