@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2022-01-13"
-source: "https://www.lexfind.ch/tolv/213224/fr"
+version: "2022-01-20"
+source: "https://www.lexfind.ch/tolv/213383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 13.01.2022)
+du 04.11.2020 (état au 20.01.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -223,7 +223,8 @@ que d’autres mesures de protection appropriées soient prises;
 b * toutes les personnes se trouvant dans une situation dans laquelle le port
 d'un masque facial entrave considérablement l’enseignement, pour autant
 que d’autres mesures de protection appropriées soient prises;
-c * les élèves de l’école enfantine.
+c * les élèves de l’école enfantine et les élèves des quatre premières années
+du degré primaire.
 4
 L'article 5, alinéa 1, lettre b de l'ordonnance COVID-19 situation particulière
 s'applique à l'attestation médicale au sens de l'alinéa 3, lettre a. *
@@ -665,16 +666,17 @@ L'article 6a est valable jusqu'au 31 mai 2021. *
 
 2c
 
-Les articles 3 à 5, 8f, 12a et 12b, 16b1 à 16h, ainsi que 16k sont valables jusqu'au 24 janvier 2022. *
+Les articles 3 à 5 sont valables jusqu'au 24 janvier 2022. *
+
+2c1
+
+L'article 16e est valable jusqu'au 14 février 2022. *
+
+2c2
+
+Les articles 8f, 12a, 16b1 à 16d et 16e1 à 16h, ainsi que 16k sont valables
+jusqu'au 28 février 2022. *
 2d
-
-…*
-
-2e
-
-L'article 20c2 est valable jusqu'au 30 juin 2021. *
-
-2f
 
 …*
 
@@ -686,11 +688,24 @@ RSB 815.124
 2)
 
 815.123
-2g
 
 14
 
+2e
+
+L'article 20c2 est valable jusqu'au 30 juin 2021. *
+
+2f
+
+…*
+
+2g
+
 L'article 12a1 est valable jusqu'au 30 avril 2022. *
+
+2h
+
+L'article 12b est valable jusqu'au 31 mars 2022. *
 
 3–3a
 
@@ -700,7 +715,7 @@ Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 1) (publication extraordinaire).
 
 T1 Disposition transitoire de la modification du 28.04.2021 *
 Art. T1-1 * Base de données centrale
@@ -713,9 +728,15 @@ Art. T2-1 * Obligation de porter un masque
 1
 La modification de l'article 12a est applicable à partir du 20 septembre 2021.
 
+T3 Disposition transitoire de la modification du 19.01.2022 *
+Art. T3-1 * Obligation de porter un masque
+1
+La modification de l'article 12a, alinéa 3, lettre c est applicable à partir du
+14 février 2022.
+
 Berne, le 4 novembre 2020
 
-2)
+1)
 
 RSB 103.1
 
@@ -1890,11 +1911,25 @@ introduit
 Décision
 12.01.2022
 12.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
 
 20
 Entrée en vigueur
 13.01.2022
 13.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
 
 Elément
 
@@ -1904,12 +1939,33 @@ Référence ROB
 
 Art. 16e al. 1a
 Art. 28 al. 2g
+Art. 12a al. 3, c
+Art. 28 al. 2c
+Art. 28 al. 2c1
+Art. 28 al. 2c2
+Art. 28 al. 2h
+Titre T3
+Art. T3-1
 
 modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 introduit
 
 22-003
 22-003
+22-004
+22-004
+22-004
+22-004
+22-004
+22-004
+22-004
 
 21
 
@@ -2174,6 +2230,7 @@ Art. 12a al. 2
 Art. 12a al. 3, b
 Art. 12a al. 3, c
 Art. 12a al. 3, c
+Art. 12a al. 3, c
 Art. 12a al. 4
 Art. 12a1
 Art. 12b
@@ -2186,7 +2243,6 @@ Art. 15
 Titre 2.5
 Art. 16
 Art. 16 al. 1
-Art. 16 al. 1, a
 
 18.12.2020
 20.01.2021
@@ -2219,6 +2275,7 @@ Art. 16 al. 1, a
 26.11.2021
 26.11.2021
 22.12.2021
+19.01.2022
 22.12.2021
 12.01.2022
 15.09.2021
@@ -2230,7 +2287,6 @@ Art. 16 al. 1, a
 11.12.2020
 20.01.2021
 20.01.2021
-11.12.2020
 11.12.2020
 
 Entrée en vigueur
@@ -2265,6 +2321,7 @@ Entrée en vigueur
 29.11.2021
 29.11.2021
 23.12.2021
+20.01.2022
 23.12.2021
 13.01.2022
 13.09.2021
@@ -2276,7 +2333,6 @@ Entrée en vigueur
 12.12.2020
 21.01.2021
 21.01.2021
-12.12.2020
 12.12.2020
 
 Modification
@@ -2314,6 +2370,7 @@ modifié
 modifié
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -2326,7 +2383,6 @@ abrogé
 abrogé
 abrogé
 modifié
-abrogé
 
 20-138
 21-004
@@ -2359,6 +2415,7 @@ abrogé
 21-115
 21-115
 22-002
+22-004
 22-002
 22-003
 21-071
@@ -2371,7 +2428,6 @@ abrogé
 21-004
 21-004
 20-136
-20-136
 
 23
 
@@ -2381,6 +2437,7 @@ Elément
 
 Décision
 
+Art. 16 al. 1, a
 Art. 16 al. 1, b
 Art. 16 al. 1, c
 Art. 16 al. 1, d
@@ -2424,8 +2481,8 @@ Art. 16e al. 1
 Art. 16e al. 1a
 Art. 16e al. 1a
 Art. 16e1
-Art. 16e1 al. 1
 
+11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -2469,9 +2526,9 @@ Art. 16e1 al. 1
 28.04.2021
 12.01.2022
 28.04.2021
-24.06.2021
 
 Entrée en vigueur
+12.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
@@ -2515,12 +2572,12 @@ Entrée en vigueur
 01.05.2021
 13.01.2022
 01.05.2021
-26.06.2021
 
 Modification
 
 Référence ROB
 
+abrogé
 abrogé
 abrogé
 abrogé
@@ -2564,8 +2621,8 @@ abrogé
 introduit
 modifié
 introduit
-modifié
 
+20-136
 20-136
 20-136
 20-136
@@ -2609,7 +2666,6 @@ modifié
 21-035
 22-003
 21-035
-21-054
 
 815.123
 
@@ -2619,6 +2675,7 @@ Elément
 
 Décision
 
+Art. 16e1 al. 1
 Art. 16e1 al. 1
 Art. 16e1 al. 2
 Art. 16e1 al. 3
@@ -2662,8 +2719,8 @@ Art. 20c1
 Art. 20c1 al. 1
 Art. 20c1 al. 1
 Art. 20c1 al. 2
-Art. 20c2
 
+24.06.2021
 08.12.2021
 24.06.2021
 24.06.2021
@@ -2707,9 +2764,9 @@ Art. 20c2
 24.06.2021
 22.12.2021
 24.06.2021
-27.05.2021
 
 Entrée en vigueur
+26.06.2021
 09.12.2021
 26.06.2021
 26.06.2021
@@ -2753,7 +2810,6 @@ Entrée en vigueur
 26.06.2021
 23.12.2021
 26.06.2021
-28.05.2021
 
 Modification
 
@@ -2761,26 +2817,15 @@ Référence ROB
 
 modifié
 modifié
-abrogé
-introduit
-modifié
-introduit
-abrogé
-introduit
-abrogé
-introduit
-introduit
-abrogé
-introduit
-modifié
-modifié
-modifié
-introduit
 modifié
 abrogé
 introduit
 modifié
-modifié
+introduit
+abrogé
+introduit
+abrogé
+introduit
 introduit
 abrogé
 introduit
@@ -2788,6 +2833,18 @@ modifié
 modifié
 modifié
 introduit
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
 abrogé
 modifié
 modifié
@@ -2802,8 +2859,8 @@ introduit
 modifié
 modifié
 modifié
-introduit
 
+21-054
 21-128
 21-054
 21-054
@@ -2847,7 +2904,6 @@ introduit
 21-054
 22-002
 21-054
-21-047
 
 25
 
@@ -2857,6 +2913,7 @@ Elément
 
 Décision
 
+Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d al. 2
@@ -2884,24 +2941,24 @@ Art. 28 al. 2c
 Art. 28 al. 2c
 Art. 28 al. 2c
 Art. 28 al. 2c
+Art. 28 al. 2c
+Art. 28 al. 2c1
+Art. 28 al. 2c2
 Art. 28 al. 2d
 Art. 28 al. 2d
 Art. 28 al. 2e
 Art. 28 al. 2f
 Art. 28 al. 2f
 Art. 28 al. 2g
+Art. 28 al. 2h
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3a
 Art. 28 al. 3a
-Art. 28 al. 3a
-Art. 28 al. 3a
-Art. 28 al. 3a
-Titre T1
-Art. T1-1
 
+27.05.2021
 03.02.2021
 16.04.2021
 16.04.2021
@@ -2929,25 +2986,25 @@ Art. T1-1
 15.09.2021
 08.12.2021
 15.12.2021
+19.01.2022
+19.01.2022
+19.01.2022
 27.05.2021
 24.06.2021
 24.06.2021
 26.11.2021
 08.12.2021
 12.01.2022
+19.01.2022
 25.11.2020
 11.12.2020
 18.12.2020
 20.01.2021
 18.12.2020
 20.01.2021
-25.02.2021
-19.03.2021
-16.04.2021
-28.04.2021
-28.04.2021
 
 Entrée en vigueur
+28.05.2021
 10.02.2021
 19.04.2021
 19.04.2021
@@ -2975,28 +3032,28 @@ Entrée en vigueur
 13.09.2021
 09.12.2021
 16.12.2021
+20.01.2022
+20.01.2022
+20.01.2022
 28.05.2021
 26.06.2021
 26.06.2021
 29.11.2021
 09.12.2021
 13.01.2022
+20.01.2022
 25.11.2020
 12.12.2020
 19.12.2020
 21.01.2021
 19.12.2020
 21.01.2021
-01.03.2021
-22.03.2021
-19.04.2021
-01.05.2021
-01.05.2021
 
 Modification
 
 Référence ROB
 
+introduit
 introduit
 titre modifié
 introduit
@@ -3024,24 +3081,24 @@ modifié
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
 introduit
 abrogé
 introduit
 introduit
 abrogé
 introduit
-modifié
-modifié
-modifié
-abrogé
 introduit
 modifié
 modifié
 modifié
 abrogé
 introduit
-introduit
+modifié
 
+21-047
 21-010
 21-034
 21-034
@@ -3069,23 +3126,22 @@ introduit
 21-071
 21-128
 21-130
+22-004
+22-004
+22-004
 21-047
 21-054
 21-054
 21-115
 21-128
 22-003
+22-004
 20-123
 20-136
 20-138
 21-004
 20-138
 21-004
-21-015
-21-025
-21-034
-21-035
-21-035
 
 815.123
 
@@ -3095,22 +3151,57 @@ Elément
 
 Décision
 
+Art. 28 al. 3a
+Art. 28 al. 3a
+Art. 28 al. 3a
+Titre T1
+Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1
 
+25.02.2021
+19.03.2021
+16.04.2021
+28.04.2021
+28.04.2021
 15.09.2021
 15.09.2021
+19.01.2022
+19.01.2022
 
 Entrée en vigueur
+01.03.2021
+22.03.2021
+19.04.2021
+01.05.2021
+01.05.2021
 13.09.2021
 13.09.2021
+20.01.2022
+20.01.2022
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 
+21-015
+21-025
+21-034
+21-035
+21-035
 21-071
 21-071
+22-004
+22-004

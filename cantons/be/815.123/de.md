@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-13"
-source: "https://www.lexfind.ch/tolv/213224/de"
+version: "2022-01-20"
+source: "https://www.lexfind.ch/tolv/213383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 13.01.2022)
+vom 04.11.2020 (Stand 20.01.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1, Artikel 33, Artikel 40 Absatz 1 und 2, Artikel 58
@@ -203,7 +203,8 @@ Diese Pflicht gilt nicht
 für Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
 b * für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
-c * für Schülerinnen und Schüler im Kindergarten.
+c * für Schülerinnen und Schüler im Kindergarten und im ersten bis vierten
+Schuljahr der Primarstufe.
 
 5
 
@@ -645,8 +646,25 @@ Artikel 6a gilt bis zum 31. Mai 2021. *
 
 2c
 
-Die Artikel 3 bis 5, 8f, 12a und 12b, 16b1 bis 16h sowie 16k gelten bis zum
-24. Januar 2022. *
+Die Artikel 3 bis 5 gelten bis zum 24. Januar 2022. *
+
+2c1
+
+Artikel 16e gilt bis zum 14. Februar 2022. *
+
+2c2
+
+Die Artikel 8f, 12a und 12b, 16b1 bis 16h sowie 16k gelten bis zum 28. Februar 2022. *
+1)
+2)
+
+BSG 815.123
+BSG 815.124
+
+815.123
+
+14
+
 2d
 
 …*
@@ -654,17 +672,6 @@ Die Artikel 3 bis 5, 8f, 12a und 12b, 16b1 bis 16h sowie 16k gelten bis zum
 2e
 
 Artikel 20c2 gilt bis zum 30. Juni 2021. *
-
-1)
-
-BSG 815.123
-BSG 815.124
-
-2)
-
-815.123
-
-14
 
 2f
 
@@ -674,6 +681,10 @@ BSG 815.124
 
 Artikel 12a1 gilt bis zum 30. April 2022. *
 
+2h
+
+Artikel 12b gilt bis zum 31. März 2022. *
+
 3–3a
 
 …*
@@ -681,7 +692,7 @@ Artikel 12a1 gilt bis zum 30. April 2022. *
 Art. 29
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG)3) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
 
 T1 Übergangsbestimmung der Änderung vom 28.04.2021 *
 Art. T1-1 * Zentrale Datenbank
@@ -694,9 +705,15 @@ Art. T2-1 * Maskentragpflicht
 1
 Die Änderung von Artikel 12a ist ab 20. September 2021 anwendbar.
 
+T3 Übergangsbestimmung der Änderung vom 19.01.2022 *
+Art. T3-1 * Maskentragpflicht
+1
+Die Änderung von Artikel 12a Absatz 3 Buchstabe c ist ab 14. Februar 2022
+anwendbar.
+
 Bern, 4. November 2020
 
-3)
+1)
 
 BSG 103.1
 
@@ -1684,6 +1701,9 @@ Beschluss
 12.01.2022
 12.01.2022
 12.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
 
 815.123
 Inkrafttreten
@@ -1729,6 +1749,9 @@ Inkrafttreten
 13.01.2022
 13.01.2022
 13.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
 
 Element
 Art. 16d Abs. 1
@@ -1773,6 +1796,9 @@ Art. 20c1 Abs. 1
 Art. 12a1
 Art. 16e Abs. 1a
 Art. 28 Abs. 2g
+Art. 12a Abs. 3, c
+Art. 28 Abs. 2c
+Art. 28 Abs. 2c1
 
 Änderung
 geändert
@@ -1815,6 +1841,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
 geändert
 eingefügt
 
@@ -1861,10 +1890,45 @@ BAG-Fundstelle
 22-003
 22-003
 22-003
+22-004
+22-004
+22-004
 
 815.123
+Beschluss
+19.01.2022
+19.01.2022
+19.01.2022
+19.01.2022
 
 20
+Inkrafttreten
+20.01.2022
+20.01.2022
+20.01.2022
+20.01.2022
+
+Element
+Art. 28 Abs. 2c2
+Art. 28 Abs. 2h
+Titel T3
+Art. T3-1
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+22-004
+22-004
+22-004
+22-004
+
+21
+
+815.123
 
 Änderungstabelle - nach Artikel
 Element
@@ -2087,7 +2151,7 @@ BAG-Fundstelle
 20-116
 20-138
 
-21
+815.123
 Element
 Art. 6a Abs. 1
 Art. 6a Abs. 1
@@ -2119,6 +2183,7 @@ Art. 12a Abs. 2
 Art. 12a Abs. 3, b
 Art. 12a Abs. 3, c
 Art. 12a Abs. 3, c
+Art. 12a Abs. 3, c
 Art. 12a Abs. 4
 Art. 12a1
 Art. 12b
@@ -2133,9 +2198,8 @@ Art. 16
 Art. 16 Abs. 1
 Art. 16 Abs. 1, a
 Art. 16 Abs. 1, b
-Art. 16 Abs. 1, c
 
-815.123
+22
 Beschluss
 20.01.2021
 25.02.2021
@@ -2167,6 +2231,7 @@ Beschluss
 26.11.2021
 26.11.2021
 22.12.2021
+19.01.2022
 22.12.2021
 12.01.2022
 15.09.2021
@@ -2178,7 +2243,6 @@ Beschluss
 11.12.2020
 20.01.2021
 20.01.2021
-11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -2214,6 +2278,7 @@ Inkrafttreten
 29.11.2021
 29.11.2021
 23.12.2021
+20.01.2022
 23.12.2021
 13.01.2022
 13.09.2021
@@ -2225,7 +2290,6 @@ Inkrafttreten
 12.12.2020
 21.01.2021
 21.01.2021
-12.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
@@ -2261,6 +2325,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2273,7 +2338,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -2308,6 +2372,7 @@ BAG-Fundstelle
 21-115
 21-115
 22-002
+22-004
 22-002
 22-003
 21-071
@@ -2322,10 +2387,10 @@ BAG-Fundstelle
 20-136
 20-136
 20-136
-20-136
 
-815.123
+23
 Element
+Art. 16 Abs. 1, c
 Art. 16 Abs. 1, d
 Art. 16 Abs. 1, e
 Art. 16 Abs. 1, f
@@ -2370,10 +2435,10 @@ Art. 16e1
 Art. 16e1 Abs. 1
 Art. 16e1 Abs. 1
 Art. 16e1 Abs. 2
-Art. 16e1 Abs. 3
 
-22
+815.123
 Beschluss
+11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -2418,9 +2483,9 @@ Beschluss
 24.06.2021
 08.12.2021
 24.06.2021
-24.06.2021
 
 Inkrafttreten
+12.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
@@ -2465,9 +2530,9 @@ Inkrafttreten
 26.06.2021
 09.12.2021
 26.06.2021
-26.06.2021
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2512,9 +2577,9 @@ eingefügt
 geändert
 geändert
 geändert
-aufgehoben
 
 BAG-Fundstelle
+20-136
 20-136
 20-136
 20-136
@@ -2559,10 +2624,10 @@ BAG-Fundstelle
 21-054
 21-128
 21-054
-21-054
 
-23
+815.123
 Element
+Art. 16e1 Abs. 3
 Art. 16f
 Art. 16f Abs. 1
 Art. 16g
@@ -2607,10 +2672,10 @@ Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d Abs. 2
-Art. 20d Abs. 2
 
-815.123
+24
 Beschluss
+24.06.2021
 20.01.2021
 28.04.2021
 20.01.2021
@@ -2655,9 +2720,9 @@ Beschluss
 03.02.2021
 16.04.2021
 16.04.2021
-27.10.2021
 
 Inkrafttreten
+26.06.2021
 21.01.2021
 01.05.2021
 21.01.2021
@@ -2702,9 +2767,9 @@ Inkrafttreten
 10.02.2021
 19.04.2021
 19.04.2021
-28.10.2021
 
 Änderung
+aufgehoben
 eingefügt
 geändert
 eingefügt
@@ -2749,9 +2814,9 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-geändert
 
 BAG-Fundstelle
+21-054
 21-004
 21-035
 21-004
@@ -2796,10 +2861,10 @@ BAG-Fundstelle
 21-010
 21-034
 21-034
-21-090
 
-815.123
+25
 Element
+Art. 20d Abs. 2
 Art. 20d1
 Art. 20d1 Abs. 1
 Art. 22 Abs. 1
@@ -2823,12 +2888,16 @@ Art. 28 Abs. 2c
 Art. 28 Abs. 2c
 Art. 28 Abs. 2c
 Art. 28 Abs. 2c
+Art. 28 Abs. 2c
+Art. 28 Abs. 2c1
+Art. 28 Abs. 2c2
 Art. 28 Abs. 2d
 Art. 28 Abs. 2d
 Art. 28 Abs. 2e
 Art. 28 Abs. 2f
 Art. 28 Abs. 2f
 Art. 28 Abs. 2g
+Art. 28 Abs. 2h
 Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 28 Abs. 3
@@ -2840,11 +2909,10 @@ Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Titel T1
 Art. T1-1
-Titel T2
-Art. T2-1
 
-24
+815.123
 Beschluss
+27.10.2021
 24.06.2021
 08.12.2021
 10.12.2020
@@ -2868,12 +2936,16 @@ Beschluss
 15.09.2021
 08.12.2021
 15.12.2021
+19.01.2022
+19.01.2022
+19.01.2022
 27.05.2021
 24.06.2021
 24.06.2021
 26.11.2021
 08.12.2021
 12.01.2022
+19.01.2022
 25.11.2020
 11.12.2020
 18.12.2020
@@ -2885,10 +2957,9 @@ Beschluss
 16.04.2021
 28.04.2021
 28.04.2021
-15.09.2021
-15.09.2021
 
 Inkrafttreten
+28.10.2021
 26.06.2021
 09.12.2021
 11.12.2020
@@ -2912,12 +2983,16 @@ Inkrafttreten
 13.09.2021
 09.12.2021
 16.12.2021
+20.01.2022
+20.01.2022
+20.01.2022
 28.05.2021
 26.06.2021
 26.06.2021
 29.11.2021
 09.12.2021
 13.01.2022
+20.01.2022
 25.11.2020
 12.12.2020
 19.12.2020
@@ -2929,54 +3004,56 @@ Inkrafttreten
 19.04.2021
 01.05.2021
 01.05.2021
-13.09.2021
-13.09.2021
 
 Änderung
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
 geändert
 geändert
 aufgehoben
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+21-090
 21-054
 21-128
 20-134
@@ -3000,12 +3077,16 @@ BAG-Fundstelle
 21-071
 21-128
 21-130
+22-004
+22-004
+22-004
 21-047
 21-054
 21-054
 21-115
 21-128
 22-003
+22-004
 20-123
 20-136
 20-138
@@ -3017,5 +3098,35 @@ BAG-Fundstelle
 21-034
 21-035
 21-035
+
+815.123
+Element
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+
+26
+Beschluss
+15.09.2021
+15.09.2021
+19.01.2022
+19.01.2022
+
+Inkrafttreten
+13.09.2021
+13.09.2021
+20.01.2022
+20.01.2022
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 21-071
 21-071
+22-004
+22-004
