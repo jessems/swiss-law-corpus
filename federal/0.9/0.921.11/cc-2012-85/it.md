@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.)"
 lang: "it"
-version: "2021-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20211207/it/xml/fedlex-data-admin-ch-eli-cc-2012-85-20211207-it-xml-1.xml"
+version: "2022-01-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20220120/it/xml/fedlex-data-admin-ch-eli-cc-2012-85-20220120-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo internazionale del 2006<br>sui legni tropicali
 
 Concluso a Ginevra il 27 gennaio 2006<br>Approvato dall’Assemblea federale il 12 marzo 2007[^1]<br>Ratificato dalla Svizzera con strumento depositato il 27 aprile 2007<br>Entrato in vigore per la Svizzera il 7 dicembre 2011
 
-(Stato 7 dicembre 2021)
+(Stato 20 gennaio 2022)
 
 *Preambolo*
 
@@ -738,9 +738,9 @@ Stati Uniti d’America*
 
 - * Membro dell’accordo internazionale del 1994 sui legni tropicali
 
-Campo d’applicazione il 25 gennaio 2018
+Campo d’applicazione il 20 gennaio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 26 ottobre | 2011 F | 7 dicembre | 2011 |
 | Australia | 24 settembre | 2008 | 7 dicembre | 2011 |
@@ -813,12 +813,9 @@ Campo d’applicazione il 25 gennaio 2018
 | Trinidad e Tobago | 5 novembre | 2012 A | 5 gennaio | 2012 |
 | Ungheria | 28 marzo | 2012 | 28 marzo | 2012 |
 | Unione europea* | 28 marzo | 2012 | 28 marzo | 2012 |
+| Venezuela | 10 ottobre | 2018 A | 10 ottobre | 2018 |
 | Vietnam | 10 aprile | 2014 A | 10 aprile | 2014 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU.Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> L’Acc. non vale per Hong Kong. |  |  |  |  |
-| <sup>b</sup> L’Acc. non vale per le isole Faeroe e per la Groenlandia. |  |  |  |  |
-| <sup>c</sup> L’Acc. non vale per Tokelau. |  |  |  |  |
-| <sup>d</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU.Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> L’Acc. non vale per Hong Kong.<sup>b</sup> L’Acc. non vale per le isole Faeroe e per la Groenlandia.<sup>c</sup> L’Acc. non vale per Tokelau.<sup>d</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2012 549
 [^2]: [RU 1991 1827]
