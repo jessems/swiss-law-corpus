@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220101-de-xml-1.xml"
+version: "2022-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220121/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220121-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 1. Januar 2022)
+vom 19. Juni 2020 (Stand am 21. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -662,7 +662,7 @@ Anhang 4
 - 43. Impfstoff gegen bakterielle Pneumonie (Prevenar 13)
 - 44. Medizinalgase
 - 45. Casirivimab/Imdevimab
-- 46. Bamlanivimab/Etesevimab
+- 46. Nirmatrelvir/Ritonavir
 - 47. Medizinischer Sauerstoff
 - 48. Infusionslösungen
 - 49. Sotrovimab
@@ -704,9 +704,8 @@ Anhang 5
 
 # Liste der Wirkstoffe für die Behandlung von Covid-19
 
-- 1. Casirivimab/Imdevimab
-- 2. Bamlanivimab/Etesevimab
-- 3. Sotrovimab
+- 1. Nirmatrelvir/Ritonavir
+- [tab]
 
 Anhang 5a
 

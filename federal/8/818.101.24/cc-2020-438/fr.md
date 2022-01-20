@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220101-fr-xml-1.xml"
+version: "2022-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220121-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 juin 2020 (Etat le 21 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -706,7 +706,7 @@ Annexe 4
 - 44. Gaz médicaux
 - [tab] 45. Casirivimab/imdévimab
 
-46. Bamlanivimab/étésevimab
+46. Nirmatrelvir/ritonavir
 
 - 47. Oxygène médical
 
@@ -759,9 +759,7 @@ Annexe 5
 
 # Liste des substances actives pour le traitement du COVID-19
 
-- 1. Casirivimab/imdévimab
-- 2. Bamlanivimab/étésevimab
-- 3. Sotrovimab
+- 1. Nirmatrelvir/ritonavir
 
 Annexe 5a
 
