@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Verordnung vom 24. Juni 2020 über Massnahmen gegenüber Nicaragua"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-470-20220101-de-xml-2.xml"
+version: "2022-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20220121/de/xml/fedlex-data-admin-ch-eli-cc-2020-470-20220121-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Nicaragua
 
-vom 24. Juni 2020 (Stand am 1. Januar 2022)
+vom 24. Juni 2020 (Stand am 21. Januar 2022)
 
 Der Schweizerische Bundesrat,
 

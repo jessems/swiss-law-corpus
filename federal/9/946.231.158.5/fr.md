@@ -4,8 +4,8 @@ sr: "946.231.158.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/470"
 title: "Ordonnance du 24 juin 2020 instituant des mesures à l'encontre du Nicaragua"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-470-20220101-fr-xml-2.xml"
+version: "2022-01-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/470/20220121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-470-20220121-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Nicaragua
 
-du 24 juin 2020 (État le 1<sup>er</sup> janvier 2022)
+du 24 juin 2020 (État le 21 janvier 2022)
 
 Le Conseil fédéral suisse,
 
