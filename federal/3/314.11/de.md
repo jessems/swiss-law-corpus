@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220101-de-xml-1.xml"
+version: "2022-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220122/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220122-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. Januar 2022)
+vom 16. Januar 2019 (Stand am 22. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -622,9 +622,6 @@ Anhang 2
 | 7303. Nichtanbringen des vorgeschriebenen Zeichens (Bst. «A» der Internationalen Flaggenordnung) beim Tauchen oder unwirksames Anleuchten des Zeichens bei Nacht (Art. 40 Abs. 1 BSG, Art. 32 BSV, Art. 3.13 BSO) | 50 |
 | 4. Regeln für die Fahrt |  |
 | 7401. Nichteinhalten des Sicherheitsabstandes gegenüber Vorrangschiffen und Schiffen von Berufsfischern, welche die vorgeschriebenen Zeichen führen (Art. 40 Abs. 1 BSG, Art. 48 BSV, Art. 6.06 BSO) | 50 |
-| [tab] |  |
-| [tab] |  |
-| [tab] |  |
 | 7402. Fahren in der Uferzone |  |
 | 1. Verbotene Längsfahrt mit Motorschiff innerhalb der inneren Uferzone oder innerhalb eines Uferabstandes von 150 m (Art. 40 Abs. 1 BSG, Art. 53 Abs. 1 Bst. a BSV, Art. 6.11 Abs. 1 BSO) | 100 |
 | 2. Verbotene Längsfahrt mit einem Schiff mit Maschinenantrieb innerhalb Uferzone, aber ausserhalb eines Uferabstandes von 150 m (Art. 40 Abs. 1 BSG, Art. 6.11 Abs. 1 BSO) | 50 |
@@ -705,8 +702,6 @@ Anhang 2
 | **XVII.****Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^41] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 und 4 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
 | 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
-| 17003. Nichtdurchführung eines Tests zwischen dem vierten und siebten Tag nach der Einreise (Art. 83 Abs. 1 Bst. k EpG und Art. 8 Abs. 3 Covid-19-Verordnung internationaler Personenverkehr) | 200 |
-| 17004. Fehlende Meldung eines Testergebnisses des zwischen dem vierten und siebten Tag nach der Einreise durchgeführten Tests (Art. 83 <br>Abs. 1 Bst. k EpG und Art. 10 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 
 Anhang 3
 
@@ -720,7 +715,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 
 [^1]: SR 314.1
 [^2]: SR 741.01
-[^3]: [AS 1996 1078, 1997 2404 Ziff. II 1, 1998 1440 Ziff. III 1796 Art. 1 Ziff. 2, 2000 2880, 2001 1372, 2002 1928 3210 4212 Art. 29 Abs. 2 Ziff. 1, 2004 3517, 2005 4481, 2006 1669, 2009 5699, 2011 4931, 2012 1819, 2013 4681, 2015 1311 2449, 2017 2647]
+[^3]: [AS 1996 1078; 1997 2404 Ziff. II 1; 1998 1440 Ziff. III, 1796 Art. 1 Ziff. 2; 2000 2880; 2001 1372; 2002 1928, 3210, 4212 Art. 29 Abs. 2 Ziff. 1; 2004 3517; 2005 4481; 2006 1669; 2009 5699; 2011 4931; 2012 1819; 2013 4681; 2015 1311, 2449; 2017 2647]
 [^4]: SR 741.01
 [^5]: Verkehrsregelnverordnung vom 13. Nov. 1962 (SR 741.11)
 [^6]: Signalisationsverordnung vom 5. Sept. 1979 (SR 741.21)
