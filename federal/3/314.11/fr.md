@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220101-fr-xml-1.xml"
+version: "2022-01-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220122/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220122-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 janvier 2019 (Etat le 22 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -696,8 +696,6 @@ Annexe 2
 | **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin 2021 transport international de voyageurs** | [tab] |
 | 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 ou à un test rapide SARS-CoV-2 avec application par un professionnel lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 8, al. 1 et 4, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
 | 17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 100 |
-| 17003. Ne pas se soumettre à un test entre le 4e et le 7<sup>e</sup> jour qui suit l’arrivée (art. 83, al. 1, let. k, LEp, et 8, al. 3, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
-| 17004. Ne pas déclarer un résultat de test effectué entre le 4<sup>e</sup> et le 7<sup>e</sup> jour qui suit l’arrivée (art. 83, al. 1, let. k, LEp, et 10, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 100 |
 
 Annexe 3
 
