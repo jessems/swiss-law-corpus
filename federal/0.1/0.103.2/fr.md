@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20190528/fr/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20190528-fr-xml-1.xml"
+version: "2022-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220124/fr/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220124-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 28 mai 2019)
+(Etat le 24 janvier 2022)
 
 Les États parties au présent Pacte,
 
@@ -699,6 +699,10 @@ Champ d’application le 28 mai 2019
 Renouvellement de la déclaration de la Suisse reconnaissant la compétence du Comité des droits de l’homme en vertu de l’art. 41
 
 Le 27 mars 2017, la Suisse a notifié au Secrétaire général des Nations Unies sa décision, conformément au par. 1 de l’art. 41 du Pacte de reconnaître pour une période de cinq ans (à partir du 27 mars 2017) la compétence du Comité des droits de l’homme pour recevoir et examiner des communications dans lesquelles un État partie prétend qu’un autre État partie ne s’acquitte pas de ses obligations découlant du Pacte.
+
+Renouvellement de la déclaration de la Suisse reconnaissant la compétence du Comité des droits de l’homme en vertu de l’art. 41
+
+Le 24 janvier 2022, la Suisse a notifié au Secrétaire général des Nations Unies sa décision, conformément au par. 1 de l’art. 41 du Pacte de reconnaître pour une période de cinq ans la compétence du Comité des droits de l’homme pour recevoir et examiner des communications dans lesquelles un État partie prétend qu’un autre État partie ne s’acquitte pas de ses obligations découlant du Pacte.
 
 Autres réserves et déclarations
 
