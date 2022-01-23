@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "156.11"
 title: "Verordnung über Schulvergütungen an den Schulen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/206521/de"
+version: "2022-01-24"
+source: "https://www.lexfind.ch/tolv/213464/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3029"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Schulvergütungen an den Schulen des Kantons
 Basel-Landschaft
-Vom 15. März 2005 (Stand 1. Januar 2020)
+Vom 15. März 2005 (Stand 24. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -33,18 +33,20 @@ den Pool für Schulorganisation und Schulentwicklung, darin:
 1.
 die Vergütung Dritter für die Ausübung bestimmter Tätigkeiten an
 den Schulen (Zusatztätigkeiten);
+*
 2.
-die Vergütung ausserhalb des Berufsauftrags übernommener Tätigkeiten der Lehrperson (Spezialfunktionen) mit Ausnahme der Stundenplanlegung Sekundarstufe I und II sowie der Informatikbetreuung Sekundarstufe I;
+die Vergütung ausserhalb des Berufsauftrags übernommener Tätigkeiten der Lehrperson (Spezialfunktionen) mit Ausnahme der Spezialfunktionen gemäss Bst. c–f;
 b.
 die Leistung von Mehrlektionen;
 c.
 die Stundenplanlegung der Sekundarstufen I und II;
-*
-d.
-die Informatikbetreuung der Sekundarstufe I;
+d. * den technischen ICT-Support (TICTS) der Sekundarstufe I;
 e. * die Betreuung in ihrer schulischen bzw. beruflichen Laufbahn gefährdeter
 Schülerinnen und Schüler gemäss Schulprogramm der Sekundarschule
-bzw. der berufsbildenden Schule mit dualem Beschulungsauftrag.
+bzw. der berufsbildenden Schule mit dualem Beschulungsauftrag;
+*
+f.
+den pädagogischen ICT-Support (PICTS).
 § 2
 Leistungsabgeltung
 1
@@ -55,7 +57,6 @@ Die Schulleitung kann im Rahmen der verfügbaren Poolmittel gemäss § 9
 auch andere, nicht in dieser Verordnung aufgeführte Tätigkeiten vergüten.
 3
 Die Schulleitung vereinbart mit der Lehrerin oder dem Lehrer die Art der Leistungsabgeltung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -194,6 +195,27 @@ bis zu 9 Klassen einen Sockelbetrag von CHF 1'000.–, ab 10 Klassen
 einen Sockelbetrag von CHF 2'000.–;
 b.
 pro Klasse den Betrag von CHF 300.–.
+§ 9a *
+Pädagogischer ICT-Support (PICTS)
+1
+An den Primarschulen und den Schulen der Sekundarstufen I und II wird den
+Schulleitungen für den pädagogischen ICT-Support (PICTS) in Anlehnung an
+den Bestand der bezüglich den PICTS-Rollen ausgebildeten Lehrpersonen die
+folgende maximale Vergütung ausgerichtet. Die Vergütungen sind bis und mit
+Schuljahr 2027/2028 befristet.
+a.
+1/12 einer Lektion pro Klasse für PICTS-Initialisierung;
+b.
+1/4 einer Lektion pro Klasse für PICTS-Beratung;
+c.
+1/4 einer Lektion pro PICTS-Multiplikatorin bzw. PICTS-Multiplikator. Pro
+10 an der jeweiligen Schule angestellten Lehrpersonen wird eine PICTSMultiplikatorin bzw. ein PICTS-Multiplikator eingesetzt.
+2
+Für die Berufsfachschulen werden zur Berechnung der Vergütung gemäss
+Abs. 1 die Klassen mit dem Faktor 0,4 multipliziert.
+3
+Innerhalb der Schulart koordiniert die zuständige Dienststelle die Verteilung
+der pro Jahr budgetierten finanziellen Mittel auf die einzelnen Schulen.
 § 10
 Schulpool, Verteilung und Rechenschaft
 1
@@ -202,13 +224,22 @@ Die Schulleitung nimmt die Verteilung der Mittel vor. Der Konvent ist vorgängig
 Die Schulleitung legt gegenüber dem Schulrat jährlich Rechenschaft über die
 Verwendung der Mittel ab.
 § 11
-Informatikbetreuung
+Technischer ICT-Support (TICTS) *
 1
-An den Schulen der Sekundarstufe I wird den Schulleitungen für die Informatikbetreuung folgende Vergütung ausgerichtet:
+An den Schulen der Sekundarstufe I wird den Schulleitungen für den technischen ICT-Support (TICTS) folgende Vergütung ausgerichtet: *
 a.
 CHF 4'500.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge bis 9 Klassen und mindestens 13 Computern (exklusive Peripheriegeräte);
 b.
 CHF 9'000.– pro Schulanlage mit einer oder einem Informatikverantwortlichen für die 2.–4. Klassenzüge ab 10 Klassen und mehr als 20 Computern (exklusive Peripheriegeräte).
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+5
+
+156.11
+
 § 12
 Gesamtstundenplan
 1
@@ -240,17 +271,7 @@ der beiden Semester zusammengezählt.
 4
 Die der Schule zustehenden Mittel für die Aufstellung des Gesamtstundenplans können nach den Ansätzen in § 9 Abs. 4 und den Entlastungslektionen
 gemäss § 12 Abs. 2 dem Schulpool zugeführt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0478
-
 5
-
-156.11
-
-5
-
 Für die Aufstellung des Gesamtstundenplans an den Primarschulen und den
 Kindergärten wird keine besondere Entlastung gewährt. Die Tätigkeit wird mit
 dem Schulpool gemäss § 9 Abs. 2 abgegolten.
@@ -275,7 +296,18 @@ höchstens 2 Lehrpersonen pro Klasse Auslagenersatz gemäss der Verordnung
 2
 Für Schullager wird den Leitern und Leiterinnen (maximal 2 pro Klasse) pro
 Woche und Person CHF 200.– für Unterkunft und Verpflegung vergütet.
+1) SGS 153.15
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+6
+
+156.11
+
 3
+
 Die Schulleitungskonferenzen der Sekundarstufe II legen Kostenobergrenzen
 fest. Für Bildungsreisen wird den höchstens 2 Lehrpersonen pro Klasse Auslagenersatz bis zu maximal CHF 700.– entschädigt.
 § 14a * Auslagenersatz für die Nutzung privater Informatikmittel
@@ -293,19 +325,7 @@ CHF 100.–;
 c.
 bei einem Pensum von weniger als 15 %
 CHF 50.–.
-
-1) SGS 153.15
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0478
-
-6
-
-156.11
-
 2bis
-
 Mitglieder der Schulleitungen der Sekundarstufen I und II erhalten für die
 Nutzung privater Mobilfunkgeräte einen Pauschalbeitrag von CHF 200.– pro
 Schuljahr, erstmals für das Schuljahr 2016/17. Davon ausgenommen sind Mitarbeiter und Mitarbeiterinnen, denen der Kanton ein entsprechendes Gerät zur
@@ -334,7 +354,16 @@ a.
 ein Sockelbeitrag von 1 Lektion je Sekundarschulstandort bzw. Schulanlage;
 b.
 zusätzliche Lektionen in Abhängigkeit der Anzahl Klassen des Vorjahres.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+156.11
+
+7
 4
+
 Die berufsbildenden Schulen erhalten für die Betreuung der in der beruflichen
 Laufbahn gefährdeten Lernenden: *
 a.
@@ -354,14 +383,6 @@ ab 2'000 Lernenden 4 Lektionen.
 5
 Die Budgetierung und das Controlling obliegen dem Amt für Volksschulen
 bzw. dem Amt für Berufsbildung und Berufsberatung. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0478
-
-156.11
-
-7
 § 17
 
 Expertinnen und Experten, Ressortleitende und Fachschaftsdelegierte *
@@ -369,6 +390,7 @@ Expertinnen und Experten, Ressortleitende und Fachschaftsdelegierte *
 1
 
 ... *
+2
 ... *
 3
 ... *
@@ -380,13 +402,10 @@ in halben Stunden abzurechnen.
 6
 Die Tätigkeit der Fachexpertinnen und Fachexperten im Bereich der weiterführenden Schulen sowie der Fachschaftsdelegierten an den Gymnasien, die
 im Schuldienst tätig sind, wird entsprechend der Besoldungseinreihung vergütet. Diese Vergütung kann in Entlastung umgewandelt werden. Für die Umwandlung in Unterrichtslektionen ist § 8 massgebend. *
-2
-
 § 18
 Referate
 1
-*
-...
+... *
 2
 ... *
 3
@@ -398,6 +417,14 @@ kann eine solche ausgerichtet werden.
 5
 Im Bereich der Volksschule ist der Betrag durch das Amt für Volksschulen, im
 Bereich der weiterführenden Schulen durch die Schulen zu budgetieren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 35.0478
+
+8
+
+156.11
 
 4 Weitere Bestimmungen
 § 19
@@ -416,27 +443,16 @@ Aufgehoben werden:
 a.
 die Verordnung vom 14. Januar 19922) über Schulvergütungen an den
 Volksschulen;
-1) SGS 150.1
-2) GS 31.15
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 35.0478
-
-8
-
-156.11
-
 b.
-
 die Verordnung vom 7. November 19953) über Schulvergütungen an den
 weiterführenden Schulen und den Berufsschulen.
-
 § 21
 Inkraftreten
 1
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
+1) SGS 150.1
+2) GS 31.15
 3) GS 32.322
 
 * Änderungstabellen am Schluss des Erlasses
@@ -698,6 +714,96 @@ eingefügt
 
 GS 2019.033
 
+07.12.2021
+
+24.01.2022
+
+§ 1 Abs. 2, lit. a., 2.
+
+geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 1 Abs. 2, lit. d.
+
+geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 1 Abs. 2, lit. e.
+
+geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 1 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 9a
+
+eingefügt
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 11
+
+Titel geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 11 Abs. 1
+
+geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+Anhang 6
+
+eingefügt
+
+GS 2021.109
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -727,6 +833,16 @@ Erstfassung
 
 GS 35.0478
 
+§ 1 Abs. 2, lit. a., 2.
+
+07.12.2021
+
+24.01.2022
+
+geändert
+
+GS 2021.109
+
 § 1 Abs. 2, lit. d.
 
 18.06.2019
@@ -737,6 +853,16 @@ geändert
 
 GS 2019.033
 
+§ 1 Abs. 2, lit. d.
+
+07.12.2021
+
+24.01.2022
+
+geändert
+
+GS 2021.109
+
 § 1 Abs. 2, lit. e.
 
 18.06.2019
@@ -746,6 +872,26 @@ GS 2019.033
 eingefügt
 
 GS 2019.033
+
+§ 1 Abs. 2, lit. e.
+
+07.12.2021
+
+24.01.2022
+
+geändert
+
+GS 2021.109
+
+§ 1 Abs. 2, lit. f.
+
+07.12.2021
+
+24.01.2022
+
+eingefügt
+
+GS 2021.109
 
 § 7 Abs. 1, lit. b.
 
@@ -806,6 +952,36 @@ GS 2017.009
 eingefügt
 
 GS 2017.009
+
+§ 9a
+
+07.12.2021
+
+24.01.2022
+
+eingefügt
+
+GS 2021.109
+
+§ 11
+
+07.12.2021
+
+24.01.2022
+
+Titel geändert
+
+GS 2021.109
+
+§ 11 Abs. 1
+
+07.12.2021
+
+24.01.2022
+
+geändert
+
+GS 2021.109
 
 § 14a
 
@@ -957,6 +1133,26 @@ aufgehoben
 
 wg. GS 38.81
 
+Anhang 2
+
+07.12.2021
+
+24.01.2022
+
+Name und Inhalt geändert
+
+GS 2021.109
+
+Anhang 6
+
+07.12.2021
+
+24.01.2022
+
+eingefügt
+
+GS 2021.109
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0478
@@ -981,41 +1177,45 @@ Marketing-Massnahmen
 Besondere Anforderungen
 Obligatorische Ausbildung zur Schulbibliothekarin / Schulbibliothekar
 
+SGS 156.11 – Anhang 2
+
 Berufsauftrag für Lehrpersonen Basel-Landschaft
 Spezialfunktionen
 
-Informatikbeauftragte / Informatikbeauftragter
-
+Technischer ICT-Support (TICTS)
 Vorgesetzte Stelle: Schulleitung
--
-
--
-
--
-
--
-
+Zweck der Funktion
+Der technische ICT-Support unterstützt die Schule im technischen Bereich der ICT und ist
+erste Ansprechperson für den technischen First Level Support.
 Aufgaben
-Verantwortung für den Informatikbereich der Schule
-Installation von Standardsoftware
-Pflege der Hardware, Aufsicht über die Pflege und die sorgfältige Behandlung der
-Hardware
-Planung und Durchführung von Informationsveranstaltungen zu ICT
-Vertretung der Schule in ICT-spezifischen Gremien und Arbeitsgruppen
-Führen von Protokollen der Sitzungen im ICT-Bereich der Schule
-Interpretieren und Dokumentieren von Systemfehlermeldungen und Treffen der
-richtigen Massnahmen
-Benutzerunterstützung / First Level Support
-ICT-Beratung von Lehrpersonen
-Empfehlungen und Ratschläge an die Schulleitung im ICT-Bereich
-Kontakte mit den Informatikverantwortlichen der Bildungs-, Kultur- und
-Sportdirektion
-Führen des Inventars (Computer Hardware, Software, Peripherie)
-Ausführung einfacher Reparaturen
+Pflege der Hardware (Aufsicht über die Pflege und die sorgfältige Behandlung der Hardware, Reparaturen veranlassen)
+First Level Support: Bearbeitung von Störungen und Defekten der IT-Infrastruktur, der
+Ausrüstungsmodelle von Informatik Schulen Baselland IT.SBL (iPads, Standardgeräte für
+Mitarbeitende der Schule, Poolgeräte) und der SBL-Dienste (M365, Drucken, File-Ablage,
+WLAN, etc.):
+Identifikation und Dokumentation der Störung, resp. des Defekts
+Direkte Behebung oder vorgeprüfte Meldung an SBL-Servicedesk
+Mitarbeit bei der Behebung der Störung
+Weiterleitung von entsprechenden Informationen innerhalb der Schule (gemäss schulinterner Kommunikation)
+Mitarbeit bei der Führung des zentralen SBL-Geräte-Inventars
+Benutzerunterstützung im Rahmen des technischen First Level Support
+Mitarbeit in schulinternen Arbeitsgruppen zu ICT-Themen
+Beratung der Schulleitung und des Kollegiums bei technischen Fragestellungen rund um
+die SBL- und die schulinterne Infrastruktur (Hardware, Software, Peripherie)
+Kontakte zu Informatik Schulen Baselland IT.SBL
+Mitarbeit in kantonalen Gremien
+-
 
 Besondere Anforderungen
-Obligatorische Ausbildungen / Fortbildungen im ICT Bereich
-Überdurchschnittliche gute Kenntnis der Entwicklungen im ICT Bereich.
+Überdurchschnittlich gute Kenntnis der Entwicklungen im ICT-Bereich
+Aufbau und Erweiterung der eigenen Fachkompetenz (Workshops und Treffen IT.SBL,
+Networking u.a.)
+Obligatorische Ausbildungen / Fortbildungen im ICT-Bereich
+Abgrenzung zur Spezialfunktion «Pädagogischer ICT-Support» (PICTS)
+- Diese Funktion berät die Schulleitung und das Kollegium bei Fragestellungen, in welchen pädagogisch/didaktische Ansätze für den Umgang mit der ICT gefragt sind (z.B.
+Unterrichtsideen für den Einsatz digitaler Medien entwickeln, digitale Lernmedien evaluieren, Lernplattformen betreuen).
+
+1/1
 
 Berufsauftrag für Lehrpersonen Basel-Landschaft
 Spezialfunktionen
@@ -1085,3 +1285,55 @@ Beratung von Lehrpersonen bei der Kursbildung
 
 Besondere Anforderungen
 - Eigene Berufserfahrung als Lehrperson
+
+SGS 156.11 – Anhang 6
+
+Berufsauftrag für Lehrpersonen Basel-Landschaft
+Spezialfunktionen
+
+Pädagogischer ICT-Support (PICTS)
+Vorgesetzte Stelle: Schulleitung
+Zweck der Funktion
+Unterstützung des schulinternen Kompetenzaufbaus im Bereich der Informations-/Kommunikationstechnologien und bezüglich des Einsatzes von digitalen Medien im Schulunterricht
+Aufbau der Funktion
+Die Funktion PICTS setzt sich aus 3 Rollen (Initialisierung, Beratung, Multiplikatorinnen/Multiplikatoren) mit unterschiedlichen Schwerpunkten zusammen. Diese Rollen können – müssen aber nicht – von unterschiedlichen Personen wahrgenommen werden.
+Konzeptionelle Aufgaben
+Mitverantwortung bei der Erarbeitung von pädagogischen Konzepten
+Mitverantwortung bei der Erstellung eines schulinternen Weiterbildungskonzepts für die
+Lehrpersonen und bezüglich der Organisation von schulinternen Weiterbildungen
+(SCHIWE)
+Erarbeitung von Anträgen für die Beschaffung von Hard- und Software zuhanden der zuständigen Gremien
+-
+
+Pädagogische Aufgaben und Betreuung
+Lehrpersonen auf der Grundlage des pädagogischen Konzepts beim Einsatz digitaler Medien beraten und unterstützen; dabei sind jeweils die Aspekte des Datenschutzes und der
+Informationssicherheit zu berücksichtigen
+Unterrichtsideen für den Einsatz digitaler Medien entwickeln und deren Umsetzung begleiten
+Digitale Lernmedien, Lehrmittel, Arbeits- und Webplattform evaluieren, beantragen, einführen und betreuen
+Schulische Projekte im Bereich Medien und Informatik bzw. informatische Bildung initiieren und koordinieren
+Relevante Informationen den unterschiedlichen Akteuren (Schulleitung, Behörden, Kollegium, Eltern u.a.) zugänglich machen (Entwicklungen, Anschaffungen, Internet, Fachliteratur, Weiterbildungskurse, digitales Lernmaterial usw.)
+Aufbauen und erweitern der eigenen Fachkompetenz (Besuch von Tagungen, Studium
+von Fachliteratur und Fachpublikationen, Networking u.a.)
+Organisation und Durchführung von schulhausinternen Angeboten (Beratungen, Teamteaching, Unterrichtsbesuche, Mini-Workshops, SCHIWE)
+Administrativ-organisatorische Aufgaben und Betreuung
+Führen eines Arbeitsjournals
+Mitverantwortung für Sitzungen und die Koordination mit Verantwortlichen des Fachbereichs Medien und Informatik
+Mitarbeit in kommunalen oder kantonalen Gremien insbesondere Beteiligung an einem
+regelmässigen Austausch mit dem Fachbereich «Pädagogische Services» von Informatik
+Schulen Baselland IT.SBL
+
+1/2
+
+SGS 156.11 – Anhang 6
+
+Besondere Anforderungen
+Weiterbildung im pädagogischen ICT-Support (individuell pro Rolle). Von der Weiterbildung kann befreit werden, wer die notwendigen Kompetenzen nachweisen kann.
+Überdurchschnittlich gute Kenntnis im Schnittstellenbereich IT / Pädagogik.
+Abgrenzung zur Spezialfunktion «Technischer ICT-Support» (TICTS) (Sek I)
+Diese Funktion berät die Schulleitung und das Kollegium bei technischen Fragestellungen
+rund um die Infrastruktur (Hardware, Software, Peripherie). Sie ist im Bereich der technischen ICT tätig und in der Schule die erste Ansprechperson für den technischen Support.
+Zu dieser Spezialfunktion besteht eine separate Beschreibung.
+
+-
+
+2/2
