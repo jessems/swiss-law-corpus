@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/1729/show_as_json"
+version: "2022-01-24"
+source: "https://bl.clex.ch/api/de/texts_of_law/646.40/versions/3155/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Berufsauftrag und die Arbeitszeit von Lehrpersonen
 
-Vom 15.03.2005 (Stand 01.08.2017)
+Vom 15.03.2005 (Stand 24.01.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 
@@ -50,10 +50,11 @@ Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 <sup>2</sup> An den Schulen können folgende Spezialfunktionen eingerichtet werden:
 
 - a. Stundenplanordnerin / Stundenplanordner;
-- b. Informatikbeauftragte / Informatikbeauftragter;
+- b. \* technischer ICT-Support (TICTS);
 - c. Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- / Mediotheksbetreuer;
 - d. Materialverantwortliche / Materialverantwortlicher;
-- e. Konventsleitung.
+- e. \* Konventsleitung;
+- f. \* pädagogischer ICT-Support (PICTS).
 
 <sup>3</sup> Die Bildungs-, Kultur- und Sportdirektion kann weitere Spezialfunktionen definieren, sofern die Aufgaben folgende Kriterien erfüllen:
 
@@ -163,6 +164,9 @@ GS 35.0491
 | 16.08.2016 | 01.08.2016 | § 12a Abs. 3 | eingefügt | GS 2016.033 |
 | 15.11.2016 | 01.08.2017 | § 12a Abs. 4 | eingefügt | GS 2016.064 |
 | 17.01.2017 | 01.08.2017 | § 2 Abs. 6 | aufgehoben | GS 2017.008 |
+| 07.12.2021 | 24.01.2022 | § 3 Abs. 2, Bst. b. | geändert | GS 2021.109 |
+| 07.12.2021 | 24.01.2022 | § 3 Abs. 2, Bst. e. | geändert | GS 2021.109 |
+| 07.12.2021 | 24.01.2022 | § 3 Abs. 2, Bst. f. | eingefügt | GS 2021.109 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -172,6 +176,9 @@ GS 35.0491
 | § 2 Abs. 3 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 2 Abs. 6 | 17.01.2017 | 01.08.2017 | aufgehoben | GS 2017.008 |
 | § 2 Abs. 7 | 16.06.2009 | 01.08.2009 | eingefügt | GS 36.1137 |
+| § 3 Abs. 2, Bst. b. | 07.12.2021 | 24.01.2022 | geändert | GS 2021.109 |
+| § 3 Abs. 2, Bst. e. | 07.12.2021 | 24.01.2022 | geändert | GS 2021.109 |
+| § 3 Abs. 2, Bst. f. | 07.12.2021 | 24.01.2022 | eingefügt | GS 2021.109 |
 | § 3 Abs. 5 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 4 Abs. 3 | 16.06.2009 | 01.08.2009 | geändert | GS 36.1137 |
 | § 6 | 18.06.2013 | 01.08.2013 | totalrevidiert | GS 38.196 |
