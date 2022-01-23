@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2022-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220121/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220121-de-xml-1.xml"
+version: "2022-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220124/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220124-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 21. Januar 2022)
+vom 19. Juni 2020 (Stand am 24. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -542,8 +542,6 @@ Anhang 1
 Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 
 - – Andorra
-- – Argentinien
-- – Australien
 - – Bahrain
 - – Bulgarien
 - – Chile
@@ -551,7 +549,6 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Hongkong
 - – Indonesien
 - – Irland
-- – Kanada
 - – Katar
 - – Kolumbien
 - – Korea (Süd-)
@@ -572,13 +569,9 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 
 ## 2. Risikoländer und -regionen mit einer Variante des <br>Virus Sars-CoV-2, von der im Vergleich zu der im Schengen-Raum verbreiteten Virusvariante eine höhere Gefahr der Ansteckung oder eines schweren Krankheitsverlaufs ausgeht (Art. 3 Abs. 2 Bst. b)
 
-- – Botsuana
-- – Eswatini
-- – Lesotho
-- – Mosambik
-- – Namibia
-- – Simbabwe
-- – Südafrika
+*Dieser Anhang enthält zurzeit keine Einträge.*
+
+- [tab]
 
 Anhang 1a
 

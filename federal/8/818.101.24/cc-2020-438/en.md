@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2022-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220121/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220121-en-xml-1.xml"
+version: "2022-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220124/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220124-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 21 January 2022)
+of 19 June 2020 (Status as of 24 January 2022)
 
 The Swiss Federal Council,
 
@@ -544,11 +544,8 @@ Annex 1
 All countries and regions outside the Schengen area, with the exception of:
 
 - – Andorra
-- – Argentina
-- – Australia
 - – Bahrain
 - – Bulgaria
-- – Canada
 - – Chile
 - – Colombia
 - – Croatia
@@ -574,13 +571,7 @@ All countries and regions outside the Schengen area, with the exception of:
 
 ## 2. High-risk countries and regions with a variant of the Sars-CoV-2 virus that carries a higher risk of infection or causes a more severe form of the disease in comparison with the variant of the virus prevalent in the Schengen area (Art. 3 para. 2 let. b)
 
-- – Botswana
-- – Eswatini
-- – Lesotho
-- – Mozambique
-- – Namibia
-- – South Africa
-- – Zimbabwe
+*There are no entries currently on this list*
 
 Annex 1a
 
@@ -939,7 +930,7 @@ Annex 6
 ### 1.4 Immunological analyses for Sars-CoV-2 antigens and Sars-CoV-2 rapid tests for specialist use
 
 - 1.4.1.
-  The Confederation shall pay the costs of immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard in the following cases only:
+  The Confederation shall pay the costs of immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use in the following cases only:
   - a. persons who have symptoms;
   - b. persons who have been in close contact with an infected person as defined in Article 7 paragraph 1 of the COVID-19 Special Situation Ordinance;
   - c. persons who wish to leave contact quarantine early in accordance with Article 8 of the COVID-19 Special Situation Ordinance;

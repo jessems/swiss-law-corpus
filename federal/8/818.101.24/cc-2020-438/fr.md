@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2022-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220121-fr-xml-1.xml"
+version: "2022-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220124/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220124-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 21 janvier 2022)
+du 19 juin 2020 (Etat le 24 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -543,11 +543,8 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 
 - – Andorre
 - – Arabie saoudite
-- – Argentine
-- – Australie
 - – Bahreïn
 - – Bulgarie
-- – Canada
 - – Chili
 - – Chypre
 - – Colombie
@@ -572,13 +569,7 @@ Tous les États et régions en dehors de l’espace Schengen, sauf les suivants:
 
 ## 2. Pays et régions à risque avec un variant du virus SARS-CoV-2 dont le risque d’infection ou d’évolution grave de la maladie est plus élevé que pour le variant du virus qui prévaut dans l’espace Schengen (art. 3, al. 2, let. b)
 
-- – Afrique du Sud
-- – Botswana
-- – Eswatini
-- – Lesotho
-- – Mozambique
-- – Namibie
-- – Zimbabwe
+- [tab] *L’annexe ne contient actuellement aucune entrée.*
 
 Annexe 1a
 
