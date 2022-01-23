@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "646.40"
 title: "Verordnung über den Berufsauftrag und die Arbeitszeit von Lehrpersonen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/213018/de"
+version: "2022-01-24"
+source: "https://www.lexfind.ch/tolv/213465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1972"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Berufsauftrag und die Arbeitszeit von
 Lehrpersonen
-Vom 15. März 2005 (Stand 1. August 2017)
+Vom 15. März 2005 (Stand 24. Januar 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
 § 1
@@ -78,14 +78,15 @@ Spezialfunktionen sind von Lehrpersonen ausserhalb des Berufsauftrags
 An den Schulen können folgende Spezialfunktionen eingerichtet werden:
 a.
 Stundenplanordnerin / Stundenplanordner;
+*
 b.
-Informatikbeauftragte / Informatikbeauftragter;
+technischer ICT-Support (TICTS);
 c.
 Bibliotheks- / Mediotheksbetreuerin / Bibliotheks- / Mediotheksbetreuer;
 d.
 Materialverantwortliche / Materialverantwortlicher;
-e.
-Konventsleitung.
+e. * Konventsleitung;
+f. * pädagogischer ICT-Support (PICTS).
 3
 Die Bildungs-, Kultur- und Sportdirektion kann weitere Spezialfunktionen definieren, sofern die Aufgaben folgende Kriterien erfüllen:
 a.
@@ -136,7 +137,7 @@ GS 35.0491
 § 6*
 Ferien und unterrichtsfreie Zeit
 1
-Die Lehrperson hat Anspruch auf Ferien gemäss Dekret vom 8. Juni 2000 1)
+Die Lehrperson hat Anspruch auf Ferien gemäss Dekret vom 8. Juni 2000 2)
 zum Personalgesetz (Personaldekret).
 2
 Die Ferien müssen während der unterrichtsfreien Zeit (Schulferien) bezogen
@@ -176,7 +177,7 @@ Unterrichtsausfall
 Fällt wegen abwesenden Klassen Unterricht aus, so können die betroffenen
 Lehrpersonen im Rahmen ihrer Unterrichtsverpflichtung gemäss Stundenplan
 eingesetzt werden.
-1) GS 33.1248, SGS 150.1
+2) GS 33.1248, SGS 150.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -404,6 +405,36 @@ aufgehoben
 
 GS 2017.008
 
+07.12.2021
+
+24.01.2022
+
+§ 3 Abs. 2, lit. b.
+
+geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 3 Abs. 2, lit. e.
+
+geändert
+
+GS 2021.109
+
+07.12.2021
+
+24.01.2022
+
+§ 3 Abs. 2, lit. f.
+
+eingefügt
+
+GS 2021.109
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0491
@@ -462,6 +493,36 @@ GS 2017.008
 eingefügt
 
 GS 36.1137
+
+§ 3 Abs. 2, lit. b.
+
+07.12.2021
+
+24.01.2022
+
+geändert
+
+GS 2021.109
+
+§ 3 Abs. 2, lit. e.
+
+07.12.2021
+
+24.01.2022
+
+geändert
+
+GS 2021.109
+
+§ 3 Abs. 2, lit. f.
+
+07.12.2021
+
+24.01.2022
+
+eingefügt
+
+GS 2021.109
 
 § 3 Abs. 5
 
