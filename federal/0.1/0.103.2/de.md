@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20190528/de/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20190528-de-xml-1.xml"
+version: "2022-01-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20220124/de/xml/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20220124-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationaler Pakt <br>über bürgerliche und politische Rechte
 
 Abgeschlossen in New York am 16. Dezember 1966 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1991<sup>[^1]</sup> <br>Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992 <br>In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 28. Mai 2019)
+(Stand am 24. Januar 2022)
 
 Die Vertragsstaaten dieses Paktes,
 
@@ -681,7 +681,7 @@ Geltungsbereich am 28. Mai 2019
 | Vietnam* | 24. September | 1982 B | 24. Dezember | 1982 |
 | Zentralafrikanische Republik | 8. Mai | 1981 B | 8. August | 1981 |
 | Zypern** | 2. April | 1969 | 23. März | 1976 |
-| <sup>*</sup> Vorbehalte und Erklärungen.<sup>**</sup> Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärung der Schweiz betreffend Anerkennung der Zuständigkeit
 
@@ -691,13 +691,19 @@ Am 27. März 2017 hat die Schweiz dem Generalsekretär der Vereinten Nationen ih
 
 Die Verlängerung ist am 27. März 2017 wirksam geworden.
 
+Erneuerung der Erklärung der Schweiz betreffend Anerkennung der Zuständigkeit des Ausschusses für Menschenrechte auf Grund des Artikels 41
+
+Am 24. Januar 2022 hat die Schweiz dem Generalsekretär der Vereinten Nationen ihren Entscheid notifiziert, gemäss Artikel 41 Absatz 1 des Paktes die Anerkennung der Zuständigkeit des Ausschusses für Menschenrechte zur Entgegennahme und Prüfung von Mitteilungen, mit denen ein Vertragsstaat geltend macht, ein anderer Vertragsstaat komme seinen Verpflichtungen nicht nach, für eine Zeitdauer von fünf Jahren zu verlängern.
+
+Die Verlängerung ist am 24. Januar 2022 wirksam geworden.
+
 Andere Vorbehalte und Erklärungen
 
 Schweiz**[^5]**
 
 Artikel 10 Absatz 2 Buchstabe b:
 
-...[^6]
+…[^6]
 
 Artikel 12 Absatz 1:
 
@@ -705,15 +711,15 @@ Das Recht, sich frei zu bewegen und seinen Wohnsitz frei zu wählen, steht unter
 
 Artikel 14 Absatz 1:
 
-...[^7]
+…[^7]
 
 Artikel 14 Absatz 3 Buchstaben d und f:
 
-...[^8]
+…[^8]
 
 Artikel 14 Absatz 5:
 
-...[^9]
+…[^9]
 
 Artikel 20:
 
