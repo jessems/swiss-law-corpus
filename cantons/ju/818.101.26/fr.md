@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-12-20"
-source: "https://www.lexfind.ch/tolv/211212/fr"
+version: "2022-01-24"
+source: "https://www.lexfind.ch/tolv/213540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ de ces écoles ou établissements de formation sont tenus de porter un masque
 facial lors d’activités présentielles.
 2 Les personnes suivantes sont exemptées de l’obligation prévue à l’alinéa 1 :
 
-a) les élèves des degrés 1H à 8H;
+a) les élèves des degrés 1H à 4H;30)
 b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
 facial pour des raisons particulières, principalement médicales; l’article 5,
 alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
@@ -137,9 +137,28 @@ particulière2), s’applique à l’attestation médicale;
 c) les personnes exemptées de l’obligation de porter un masque facial en
 application de l’article 6, alinéa 2, lettre c, de l’ordonnance COVID-19
 situation particulière2).
-c) …
+Dans les espaces clos des structures d’accueil extrafamilial, les enfants
+scolarisés à partir du degré 5H sont tenus de porter un masque facial, à
+l’exception du moment de la prise des repas et des collations. Les exemptions
+prévues à l’alinéa 2, lettres b et c, s’appliquent.31)
 
-Art. 817)21)26)
+bbis) Structures
+d’accueil
+extrafamilial
+
+3
+
+c) Dépassement
+de l’horaire légal
+durant la période
+de Carnaval
+
+Art. 831) Du mercredi 23 février 2022 au jeudi 3 mars 2022, en dérogation à
+l’article 66, alinéas 1 et 2, de la loi sur les auberges 32), les établissements
+soumis à patente au sens de l’article 9 de la loi sur les auberges 32) ne peuvent
+pas déplacer l’heure de fermeture jusqu’à 3 heures et les établissements de
+divertissement au sens de l’article 9, lettre d, de la loi sur les auberges 32), ne
+peuvent pas bénéficier de nuits libres.
 
 d) Grandes
 manifestations,
@@ -152,6 +171,10 @@ que pour les grandes foires spécialisées et tout public doivent être adressé
 à la cellule de coordination et de suivi dans un délai d’au moins 30 jours avant
 leur tenue.
 
+3
+
+818.101.26
+
 e) Mesures de
 Art. 109)18) 1 Sont soumis à des mesures particulières les établissements
 protection à
@@ -161,7 +184,8 @@ personnes prises liés au maintien à domicile, les centres de jour, les apparte
 en charge dans
 établissements médico-sociaux, les unités de vie de psychogériatrie, ainsi que
 des institutions
-1. Institutions et les institutions sociales prenant en charge des personnes vulnérables.
+les institutions sociales prenant en charge des personnes vulnérables.
+1. Institutions et
 personnes
 2 Sont soumis à des mesures particulières le personnel et les personnes
 concernées
@@ -171,10 +195,6 @@ externes intervenant dans les institutions visées à l’alinéa 1, qui sont en
 Est considérée comme un contact étroit l’activité qui ne permet pas de
 conserver une distance de 1,50 m avec la personne prise en charge.
 3
-
-3
-
-818.101.26
 
 2. Mesures
 particulières
@@ -206,6 +226,11 @@ l’institution au médecin cantonal.
 7 Le département auquel est rattaché le Service de la santé publique précise,
 
 par voie de directive, les modalités d’exécution nécessaires.
+
+4
+
+818.101.26
+
 3. Certificat
 COVID-19 pour
 les personnes
@@ -222,16 +247,20 @@ l’article 29 de l’ordonnance COVID-19 certificats19).
 4. Visiteurs
 
 Art. 137)18)22) 1 Les visiteurs dès 12 ans des institutions visées par l’article 10,
-alinéa 1, doivent présenter un certificat COVID-19 valide au sens de
-l’ordonnance COVID-19 certificats19), ainsi qu’une pièce d’identité.
+alinéa 1, doivent disposer d’un certificat de vaccination ou de guérison et
+présenter une pièce d’identité. Dans les cas de rigueur (p. ex. situations de fin
+de vie), la direction de l’institution peut, sous sa propre responsabilité, autoriser
+l’accès à des visiteurs présentant uniquement un certificat COVID-19 valide au
+sens de l’ordonnance COVID-19 certificats19).28)
+Les institutions visées par l’article 10, alinéa 1, peuvent exiger que les
+visiteurs dès 12 ans disposent à la fois d’un certificat de vaccination ou de
+guérison ainsi que d’un certificat de test.29)
+1bis
+
 2 L’institution est responsable du contrôle de l’identité de la personne ainsi que
 
 de la validité de son certificat au moyen des outils mis à disposition au sens de
 l’article 29 de l’ordonnance COVID-19 certificats19).
-
-4
-
-818.101.26
 3 Le port du masque facial est obligatoire pour les visiteurs à partir de 6 ans.
 
 Les personnes pouvant attester qu’elles ne peuvent pas porter de masque
@@ -256,6 +285,10 @@ L’ordonnance du 25 novembre 2020 portant introduction de
 l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière est abrogée.
 
+5
+
+818.101.26
+
 Entrée en
 vigueur et durée
 de validité
@@ -265,9 +298,12 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
 3 …25)
-4 Les articles 10 à 13 déploient leurs effets jusqu’au 31 mars 2022. 18)
-5 Les articles 6, 7 et 13 déploient leurs effets jusqu’au 24 janvier 2022. 21)
-6 …26)
+4 Les articles 10 à 12 déploient leurs effets jusqu’au 31 mars 2022. 18)33)
+5 L’article 7 déploie ses effets jusqu’au 6 février 2022.21)33)
+
+L’article 13, en vigueur depuis le 29 novembre 2021, déploie ses effets
+jusqu’au 31 mars 2022.31)
+6
 
 Delémont, le 21 décembre 2020
 
@@ -275,10 +311,6 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
-
-5
-
-818.101.26
 
 1)
 
@@ -301,14 +333,22 @@ immédiatement.
 vigueur immédiatement.
 14) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai
 2021
+2)
+
+6
+
+818.101.26
 15) Introduit par le ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai 2021
 16) Nouvelle teneur selon ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin
+
 2021
 17) Abrogé par le ch. I de l’ordonnance du 25 juin 2021, en vigueur depuis le 26 juin 2021
-18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1 er septembre
+18) Introduit par le ch. I de l’ordonnance du 17 août 2021, en vigueur depuis le 1er septembre
+
 2021
 19) RS 818.102.2
-20) Abrogé par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
+
+par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
 13 septembre 2021
 21) Introduit par le ch. I de l’ordonnance du 26 novembre 2021, en vigueur depuis le
 29 novembre 2021
@@ -324,6 +364,21 @@ vigueur immédiatement.
 20 décembre 2021
 27) Nouvelle teneur selon ch. I de l’ordonnance du 18 décembre 2021, en vigueur depuis le
 20 décembre 2021
-2)
+28) Nouvelle teneur selon ch. I de l’ordonnance du 23 décembre 2021, en vigueur depuis le
+24 décembre 2021
+29) Introduit par le ch. I de l’ordonnance du 23 décembre 2021, en vigueur depuis le
+24 décembre 2021
+30) Nouvelle teneur selon ch. I de l’ordonnance du 6 janvier 2022, en vigueur depuis le
+10 janvier 2022
+31) Introduit par le ch. I de l’ordonnance du 20 janvier 2022, en vigueur depuis le
+24 janvier 2022
+32) RSJU 935.11
+33) Nouvelle teneur selon ch. I de l’ordonnance du 20 janvier 2022, en vigueur depuis le
+24 janvier 2022
+20) Abrogé
 
-6
+7
+
+818.101.26
+
+8
