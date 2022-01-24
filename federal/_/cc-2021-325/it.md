@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220124/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220124-it-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 24 gennaio 2022)
+del 4 giugno 2021 (Stato 25 gennaio 2022) (Stato 25 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -685,7 +685,7 @@ Allegato 4
 -
   La durata è calcolata a partire dal prelievo del campione ed è di:
   - a. 72 ore per il test PCR;
-  - b. 24 ore per il test rapido SARS-CoV-2 per uso professionale;
+  - b. 48 ore per il test rapido SARS-CoV-2 per uso professionale;
   - c. 24 ore per l’analisi immunologica di laboratorio degli antigeni SARS-CoV-2.
 
 ## 3 Informazioni sul test eseguito

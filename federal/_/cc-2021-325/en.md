@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220124/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220124-en-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 24 January 2022)
+of 4 June 2021 (Status as of 25 January 2022)
 
 The Swiss Federal Council,
 
@@ -688,7 +688,7 @@ Annex 4
 - [tab]
   The duration is calculated from the time the sample is taken and is as follows:
   - a. for PCR tests: 72 hours;
-  - b. for Sars-CoV-2 rapid tests for specialist use: 24 hours.
+  - b. for Sars-CoV-2 rapid tests for specialist use: 48 hours;
   - c. for laboratory immunological analyses for Sars-CoV-2 antigens: 24 hours.
 
 ## 3 Details of the test carried out
