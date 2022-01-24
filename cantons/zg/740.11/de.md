@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2021-10-23"
-source: "https://www.lexfind.ch/tolv/209837/de"
+version: "2022-01-25"
+source: "https://www.lexfind.ch/tolv/213492/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Energiegesetz
-Vom 12. Juli 2005 (Stand 23. Oktober 2021)
+Vom 12. Juli 2005 (Stand 25. Januar 2022)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 2 des Energiegesetzes vom 1. Juni 20041),
@@ -79,7 +79,7 @@ Heizungen im Freien
 Die Beheizung von Anlagen im Freien ist nur dann gestattet, wenn wenigstens zwei Drittel der benötigten Energie aus erneuerbaren Quellen stammen und die Energieverwendung bedarfsabhängig gesteuert ist.
 1a
 Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche
-sind befristet bis 24. Januar 2022 von den Vorgaben gemäss Abs. 1 befreit. *
+sind befristet bis 31. März 2022 von den Vorgaben gemäss Abs. 1 befreit. *
 2
 Vorbehalten bleiben Erleichterungen aus Sicherheitsgründen.
 § 3
@@ -89,6 +89,7 @@ Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen
 und industriellen Prozessen, ist zu nutzen, soweit dies technisch und
 betrieblich möglich und unter Berücksichtigung eines kalkulatorischen
 Energiepreiszuschlages von mindestens 5 Rp./kWh (Erdöl, Erdgas, Elektrizität) wirtschaftlich tragbar ist.
+
 2
 
 740.11
@@ -239,6 +240,7 @@ Beschluss
 01.12.2020
 22.04.2021
 19.10.2021
+25.01.2022
 
 6
 
@@ -254,6 +256,7 @@ Inkrafttreten
 05.12.2020
 01.05.2021
 23.10.2021
+25.01.2022
 
 Element
 Erlass
@@ -264,6 +267,7 @@ Erlass
 § 12
 §1
 § 1a
+§ 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
@@ -280,6 +284,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 28, 383
@@ -293,6 +298,7 @@ GS 29, 539
 GS 2020/085
 GS 2021/020
 GS 2021/051
+GS 2022/003
 
 740.11
 
@@ -302,6 +308,7 @@ Erlass
 §1
 §1
 § 1a
+§ 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
 § 2 Abs. 1a
@@ -318,6 +325,7 @@ Beschluss
 01.12.2020
 22.04.2021
 19.10.2021
+25.01.2022
 11.11.2008
 11.11.2008
 11.11.2008
@@ -331,6 +339,7 @@ Inkrafttreten
 05.12.2020
 01.05.2021
 23.10.2021
+25.01.2022
 01.01.2009
 01.01.2009
 01.01.2009
@@ -342,6 +351,7 @@ totalrevidiert
 Titel geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 Titel geändert
@@ -357,6 +367,7 @@ GS 29, 539
 GS 2020/085
 GS 2021/020
 GS 2021/051
+GS 2022/003
 GS 29, 967
 GS 29, 967
 GS 29, 967
