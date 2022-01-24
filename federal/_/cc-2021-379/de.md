@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2022-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220113/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220113-de-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220125-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 13. Januar 2022)
+vom 23. Juni 2021 (Stand am 25. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -41,9 +41,9 @@ verordnet:
 In dieser Verordnung bedeutet:
 
 - a. *Impfzertifikat*: ein Covid-19-Impfzertifikat nach Artikel 1 Buchstabe a Ziffer 1 Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^4] oder ein anerkanntes ausländisches Zertifikat zur Bescheinigung von Impfungen nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate;
-- b. *Genesungszertifikat*: ein Covid-19-Genesungszertifikat nach Artikel 1 Buchstabe a Ziffer 2 Covid-19-Verordnung Zertifikate oder ein anerkanntes ausländisches Zertifikat zur Bescheinigung der Genesung nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate;
-- c. *Testzertifikat*: ein Testzertifikat nach Artikel 1 Buchstabe a Ziffer 3 der Covid-19-Verordnung Zertifikate oder ein anerkanntes ausländisches Zertifikat zur Bescheinigung von Tests nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate;
-- d. *Ausnahmezertifikat*: ein Covid-19-Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 der Covid-Verordnung Zertifikate.
+- b. *Genesungszertifikat:* ein Covid-19-Genesungszertifikat nach Artikel 1 Buchstabe a Ziffer 2 Covid-19-Verordnung Zertifikate oder ein anerkanntes ausländisches Zertifikat zur Bescheinigung der Genesung nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate;
+- c. *Testzertifikat:* ein Testzertifikat nach Artikel 1 Buchstabe a Ziffer 3 der Covid-19-Verordnung Zertifikate oder ein anerkanntes ausländisches Zertifikat zur Bescheinigung von Tests nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate;
+- d. *Ausnahmezertifikat:* ein Covid-19-Ausnahmezertifikat nach Artikel 1 Buchstabe a Ziffer 4 der Covid-Verordnung Zertifikate.
 
 ###### Art. 3a[^5] Zugangsbeschränkungen
 
@@ -194,31 +194,25 @@ Das Schutzkonzept muss Folgendes vorsehen:
 
 - a. Massnahmen betreffend Hygiene und Lüftung;
 - b. Massnahmen betreffend die Einhaltung der Maskentragpflicht nach Artikel 6;
-- c. die Erhebung der Kontaktdaten der anwesenden Personen nach Artikel 11, wo diese Verordnung dies vorschreibt.
+- c. *Aufgehoben*
 - d. Massnahmen betreffend Personen, die gemäss Artikel 6 Absatz 2 keine Maske tragen müssen;
-- e.[^22] Massnahmen betreffend die Einhaltung des Abstands, es sei denn, der Zugang wird auf Personen mit einem Impf-, Genesungs- oder Testzertifikat oder weitergehend eingeschränkt.[^23]
+- e. Massnahmen betreffend die Einhaltung des Abstands, es sei denn, der Zugang wird auf Personen mit einem Impf-, Genesungs- oder Testzertifikat <br> oder weitergehend eingeschränkt.[^22]
 
 <sup>3</sup>
 
-Wird der Zugang auf Personen mit einem Impf-, Genesungs- oder Testzertifikat oder weitergehend eingeschränkt, so muss das Schutzkonzept zudem folgende Massnahmen enthalten:[^24]
+Wird der Zugang auf Personen mit einem Impf-, Genesungs- oder Testzertifikat oder weitergehend eingeschränkt, so muss das Schutzkonzept zudem folgende Massnahmen enthalten:
 
 - a. Massnahmen zur Umsetzung der Zugangsbeschränkung;
-- b.[^25] Massnahmen betreffend Personen mit einem Covid-19-Ausnahmezertifikat nach Artikel 21*a* Covid-Verordnung Zertifikate vom 4. Juni 2021[^26];
-- c.[^27] Massnahmen betreffend Personen mit einem Attest nach Artikel 3*a* Absatz 4, das bestätigt, dass sie sich aus einem medizinischen Grund nicht impfen lassen können.[^28]
+- b. Massnahmen betreffend Personen mit einem Covid-19-Ausnahmezertifikat nach Artikel 21*a* Covid-Verordnung Zertifikate vom 4. Juni 2021[^23];
+- c. Massnahmen betreffend Personen mit einem Attest nach Artikel 3*a* Absatz 4, das bestätigt, dass sie sich aus einem medizinischen Grund nicht impfen lassen können.[^24]
 
 <sup>4</sup> Die Vorgaben nach den Absätzen 2 und 3 werden in Anhang 1 näher ausgeführt.
 
 <sup>5</sup> Im Schutzkonzept muss eine für die Umsetzung des Konzepts und für den Kontakt mit den zuständigen Behörden verantwortliche Person bezeichnet werden.
 
-###### Art. 11 Erhebung von Kontaktdaten
+###### Art. 11[^25]
 
-<sup>1</sup> Werden Kontaktdaten gemäss Anhang 1 Ziffer 1.4 erhoben, so müssen die betroffenen Personen über die Erhebung und über deren Verwendungszweck informiert werden. Liegen die Kontaktdaten bereits vor, so muss darüber informiert werden, dass die Daten verwendet werden, sowie über den Verwendungszweck.
-
-<sup>2</sup> Die Kontaktdaten müssen zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG der zuständigen kantonalen Stelle auf deren Anfrage hin unverzüglich in elektronischer Form weitergeleitet werden.
-
-<sup>3</sup> Sie dürfen zu keinen anderen Zwecken als denjenigen nach dieser Verordnung bearbeitet werden, müssen bis 14 Tage nach dem Besuch der Einrichtung oder des Betriebs oder nach der Teilnahme an der Veranstaltung aufbewahrt und anschliessend sofort vernichtet werden.
-
-###### Art. 12 Besondere Bestimmungen für Restaurations-, Bar- und Clubbetriebe
+###### Art. 12[^26] Besondere Bestimmungen für Restaurations-, Bar- und Clubbetriebe
 
 <sup>1</sup>
 
@@ -226,23 +220,26 @@ Für Restaurations-, Bar- und Clubbetriebe, in denen die Konsumation vor Ort erf
 
 - a. Den Zugang zu Innenbereichen müssen die Betreiber auf Personen mit einem Impf- oder Genesungszertifikat beschränken. Die Betreiber müssen für eine wirksame Lüftung der Räumlichkeiten sorgen. Für die Gäste gilt eine Sitzpflicht, ausser wenn der Zugang auf Personen beschränkt wird, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 - b. Den Zugang zu Aussenbereichen können die Betreiber auf Personen mit einem Impf-, Genesungs- oder Testzertifikat oder weitergehend beschränken. Sieht ein Betreiber im Aussenbereich keine Beschränkung des Zugangs vor, so muss zwischen den Gästegruppen entweder der erforderliche Abstand eingehalten oder es müssen wirksame Abschrankungen angebracht werden.
-- c. Befindet sich der Aussenbereich eines Restaurations-, Bar- oder Clubbetriebs auf dem Gelände einer Veranstaltung mit Zugangsbeschränkung, so gilt diese Zugangsbeschränkung auch für den Aussenbereich des Restaurations-, Bar- oder Clubbetriebs.[^29]
+- c. Befindet sich der Aussenbereich eines Restaurations-, Bar- oder Clubbetriebs auf dem Gelände einer Veranstaltung mit Zugangsbeschränkung, so gilt diese Zugangsbeschränkung auch für den Aussenbereich des Restaurations-, Bar- oder Clubbetriebs.
 
-<sup>2</sup> …[^30]
+<sup>2</sup>
 
-<sup>3</sup> Betriebskantinen, Restaurationsbetriebe im Transitbereich von Flughäfen sowie in sozialen Einrichtungen, namentlich Anlaufstellen, können auf eine Beschränkung des Zugangs verzichten, sofern sie geeignete Schutzmassnahmen vorsehen, namentlich die Einhaltung des erforderlichen Abstands zwischen den Gästen oder Gästegruppen und eine Sitzpflicht während der Konsumation.[^31]
+Die zuständige kantonale Behörde kann im Einzelfall unter Vorgabe spezifischer Schutzmassnahmen vorsehen, dass die Betreiber von Restaurationsbetrieben auch Personen ohne das erforderliche Zertifikat Zugang gewähren dürfen, wenn:
 
-<sup>4</sup> …[^32]
+- a. ein entsprechender Antrag des Eidgenössischen Departements für auswärtige Angelegenheiten vorliegt;
+- b. dies für die Aufrechterhaltung der guten internationalen Beziehungen der Schweiz erforderlich ist.
 
-###### Art. 13[^33] Besondere Bestimmungen für Diskotheken und Tanzlokale und andere Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
+<sup>3</sup> Betriebskantinen, Restaurationsbetriebe im Transitbereich von Flughäfen sowie in sozialen Einrichtungen, namentlich Anlaufstellen, können auf eine Beschränkung des Zugangs verzichten, sofern sie geeignete Schutzmassnahmen vorsehen, namentlich die Einhaltung des erforderlichen Abstands zwischen den Gästen oder Gästegruppen und eine Sitzpflicht während der Konsumation.
 
-<sup>1</sup> Diskotheken und Tanzlokale müssen den Zugang auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen. Sie müssen ausserdem die Kontaktdaten der Gäste erheben.
+###### Art. 13[^27] Besondere Bestimmungen für Diskotheken und Tanzlokale und andere Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
+
+<sup>1</sup> Diskotheken und Tanzlokale müssen den Zugang auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 
 <sup>2</sup> Öffentlich zugängliche Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport, in denen den Besucherinnen und Besuchern nicht ausschliesslich Aussenbereiche offenstehen, müssen den Zugang auf Personen mit einem Impf- oder Genesungszertifikat beschränken. Sie können den Zugang auch auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 
-###### Art. 14[^34] Veranstaltungen im Freien
+###### Art. 14[^28] Veranstaltungen im Freien
 
-<sup>1</sup> Bei Veranstaltungen im Freien muss der Zugang auf Personen mit einem Impf-, Genesungs- oder Testzertifikat beschränkt werden. Die Organisatoren können den Zugang auch auf Personen mit einem Impf- oder Genesungszertifikat oder weitergehend beschränken.[^35]
+<sup>1</sup> Bei Veranstaltungen im Freien muss der Zugang auf Personen mit einem Impf-, Genesungs- oder Testzertifikat beschränkt werden. Die Organisatoren können den Zugang auch auf Personen mit einem Impf- oder Genesungszertifikat oder weitergehend beschränken.
 
 <sup>2</sup>
 
@@ -253,11 +250,11 @@ Auf eine Zugangsbeschränkung kann verzichtet werden, wenn folgende Voraussetzun
 
 <sup>3</sup> Bei Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen) mit höchstens 50 Personen, die im Freien, aber nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, kann auf eine Zugangsbeschränkung und auf die Erarbeitung und Umsetzung eines Schutzkonzepts verzichtet werden; es gilt einzig Artikel 4.
 
-###### Art. 14a[^36]
+###### Art. 14a[^29]
 
-###### Art. 15[^37] Veranstaltungen in Innenräumen
+###### Art. 15[^30] Veranstaltungen in Innenräumen
 
-<sup>1</sup> Bei Veranstaltungen in Innenräumen muss der Zugang auf Personen mit einem Impf- oder Genesungszertifikat beschränkt werden. Die Organisatoren können den Zugang auch auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.[^38]
+<sup>1</sup> Bei Veranstaltungen in Innenräumen muss der Zugang auf Personen mit einem Impf- oder Genesungszertifikat beschränkt werden. Die Organisatoren können den Zugang auch auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 
 <sup>2</sup>
 
@@ -267,11 +264,10 @@ Bei in Innenräumen durchgeführten religiösen Veranstaltungen, Bestattungsfeie
 - b. Die Pflicht zum Tragen einer Gesichtsmaske nach Artikel 6 wird befolgt; zudem wird der erforderliche Abstand nach Möglichkeit eingehalten.
 - c. Es dürfen keine Speisen und Getränke konsumiert werden.
 - d. Der Organisator erarbeitet ein Schutzkonzept nach Artikel 10 und setzt dieses um.
-- e. Der Organisator erhebt die Kontaktdaten der anwesenden Personen.
 
-<sup>3</sup> Bei privaten Veranstaltungen mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, kann auf die Erarbeitung und Umsetzung eines Schutzkonzepts verzichtet werden. Wenn nicht mehr als 10 Personen anwesend sind, kann auch auf eine Zugangsbeschränkung verzichtet werden; es gilt dann einzig Artikel 4.[^39]
+<sup>3</sup> Bei privaten Veranstaltungen mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, kann auf die Erarbeitung und Umsetzung eines Schutzkonzepts verzichtet werden. Wenn nicht mehr als 10 Personen anwesend sind, kann auch auf eine Zugangsbeschränkung verzichtet werden; es gilt dann einzig Artikel 4.
 
-###### Art. 16 Besondere Bestimmungen für Grossveranstaltungen[^40]
+###### Art. 16[^31] Besondere Bestimmungen für Grossveranstaltungen
 
 <sup>1</sup> Wer eine Veranstaltung mit mehr als 1000 Personen, seien es Besucherinnen und Besucher oder Teilnehmende (Grossveranstaltungen), durchführen will, bedarf einer Bewilligung der zuständigen kantonalen Behörde.
 
@@ -280,17 +276,14 @@ Bei in Innenräumen durchgeführten religiösen Veranstaltungen, Bestattungsfeie
 Die Bewilligung wird erteilt, wenn:
 
 - a. davon auszugehen ist, dass die epidemiologische Lage im Kanton oder in der betroffenen Region die Durchführung erlauben wird;
-- b.
-  davon auszugehen ist, dass der Kanton zur Zeit der Durchführung der Veranstaltung über die notwendigen Kapazitäten in den folgenden Bereichen verfügen wird:
-  - 1. Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG,
-  - 2. Kapazitäten in der Gesundheitsversorgung, um sowohl Covid-19-Patientinnen und -Patienten als auch andere Patientinnen und Patienten uneingeschränkt versorgen zu können; dies schliesst namentlich ein, dass auch medizinisch nicht dringende Eingriffe durchgeführt werden können;
-- c.[^41] der Organisator ein Schutzkonzept nach Artikel 10 vorlegt.
+- b. davon auszugehen ist, dass der Kanton zur Zeit der Durchführung der Veranstaltung über die notwendigen Kapazitäten in der Gesundheitsversorgung verfügen, um sowohl Covid-19-Patientinnen und -Patienten als auch andere Patientinnen und Patienten uneingeschränkt versorgen zu können; dies schliesst namentlich ein, dass auch medizinisch nicht dringende Eingriffe durchgeführt werden können;
+- c. der Organisator ein Schutzkonzept nach Artikel 10 vorlegt.
 
 <sup>3</sup> Findet eine Grossveranstaltung in zwei oder mehr Kantonen statt, so ist von jedem Kanton eine Bewilligung erforderlich. Die Kantone koordinieren die Verfahren untereinander.
 
 <sup>4</sup> Wer in derselben Einrichtung wiederholt gleichartige Veranstaltungen durchführen will, kann dies in einem einzigen Gesuch beantragen.
 
-<sup>4bis</sup> Die zuständige kantonale Behörde kann bei Freiluftveranstaltungen im Sportbereich, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden und bei denen aufgrund örtlicher Gegebenheiten weder Zugangskontrollen noch Absperrungen möglich sind, Ausnahmen von der Pflicht zur Zugangsbeschränkung bewilligen.[^42]
+<sup>4bis</sup> Die zuständige kantonale Behörde kann bei Freiluftveranstaltungen im Sport- und Kulturbereich, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden und bei denen aufgrund örtlicher Gegebenheiten weder Zugangskontrollen noch Absperrungen möglich sind, Ausnahmen von der Pflicht zur Zugangsbeschränkung bewilligen.
 
 <sup>5</sup>
 
@@ -299,13 +292,13 @@ Der Kanton widerruft eine Bewilligung oder erlässt zusätzliche Einschränkunge
 - a. sich die epidemiologische Lage so verschlechtert, dass die Durchführung der Veranstaltung nicht mehr möglich ist, namentlich weil die notwendigen Kapazitäten nach Absatz 2 Buchstabe b nicht mehr sichergestellt werden können; oder
 - b. der Organisator die im Schutzkonzept vorgesehenen Massnahmen an einer bereits durchgeführten Veranstaltung nicht eingehalten hat und nicht gewährleisten kann, dass die Massnahmen zukünftig eingehalten werden.
 
-###### Art. 17[^43]
+###### Art. 17[^32]
 
-###### Art. 18[^44] Besondere Bestimmungen für Fach- und Publikumsmessen
+###### Art. 18[^33] Besondere Bestimmungen für Fach- und Publikumsmessen
 
 Für Fach- und Publikumsmessen gilt Folgendes:
 
-- a.[^45] Findet die Messe nicht ausschliesslich im Freien statt, so muss der Zugang auf Personen mit einem Impf- oder Genesungszertifikat beschränkt werden; die Organisatoren können den Zugang auch auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
+- a. Findet die Messe nicht ausschliesslich im Freien statt, so muss der Zugang auf Personen mit einem Impf- oder Genesungszertifikat beschränkt werden; die Organisatoren können den Zugang auch auf Personen beschränken, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen.
 - b. Der Organisator muss ein Schutzkonzept nach Artikel 10 erarbeiten und umsetzen.
 - c. Sind pro Tag mehr als 1000 Personen anwesend, seien es Besucherinnen und Besuchern oder Teilnehmende, so bedürfen die Messen einer Bewilligung durch die zuständige kantonale Behörde; die Bewilligungs- und die Widerrufsvoraussetzungen nach Artikel 16 Absätze 2, 4 und 5 sind anwendbar.
 
@@ -317,27 +310,30 @@ Folgende Veranstaltungen unterliegen keinen Beschränkungen der Personenzahl:
 
 - a. Versammlungen der Legislativen auf eidgenössischer, kantonaler und kommunaler Ebene;
 - b. unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
-- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^46] notwendig sind;
-- d.[^47] Verhandlungen vor Schlichtungs- und Gerichtsbehörden.
+- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^34] notwendig sind;
+- d.[^35] Verhandlungen vor Schlichtungs- und Gerichtsbehörden.
 
-<sup>2</sup> Für politische und zivilgesellschaftliche Kundgebungen und für Unterschriftensammlungen sind die Artikel 10 und 11 nicht anwendbar.
+<sup>2</sup> Für politische und zivilgesellschaftliche Kundgebungen und für Unterschriftensammlungen ist Artikel 10[^36] nicht anwendbar.
 
 <sup>3</sup> Für Veranstaltungen nach den Absätzen 1 und 2 sind die Artikel 14–17 nicht anwendbar.
 
-###### Art. 19a[^48] Besondere Bestimmungen für den Hochschulbereich, die höhere Berufsbildung und die Weiterbildung
+###### Art. 19a[^37] Besondere Bestimmungen für den Bildungsbereich
 
 Bei folgenden Bildungs- und Weiterbildungsangeboten und -aktivitäten muss der Zugang auf Personen mit einem Impf-, Genesungs- oder Testzertifikat beschränkt werden:
 
 - a. Lehr- und Forschungsaktivitäten des Bachelor- und des Masterstudiums sowie des Doktorats sowie Prüfungen an Institutionen des Hochschulbereichs;
 - b. Lehraktivitäten eidgenössisch anerkannter Bildungsgänge und Nachdiplomstudien der Höheren Fachschulen sowie Prüfungen an Höheren Fachschulen;
 - c. eidgenössische Berufsprüfungen und eidgenössische höhere Fachprüfungen;
-- d. Prüfungen im Rahmen von Weiterbildungsangeboten gemäss Artikel 3 Buchstabe a des Bundesgesetzes vom 20. Juni 2014[^49] über die Weiterbildung (WeBiG);
+- d. Prüfungen im Rahmen von Weiterbildungsangeboten gemäss Artikel 3 Buchstabe a des Bundesgesetzes vom 20. Juni 2014[^38] über die Weiterbildung (WeBiG);
 - e. behördlich angeordnete Weiterbildungen;
 - f. vorbereitende Kurse für eidgenössische Prüfungen;
-- g. Angebote im Bereich des Grundkompetenzenerwerbs gemäss Artikel 13 WeBiG;
-- h. Angebote zur Erfüllung von Integrationskriterien nach Artikel 58*a* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^50].
+- g. Angebote im Bereich des Grundkompetenzenerwerbs nach Artikel 13 WeBiG;
+- h. Angebote zur Erfüllung von Integrationskriterien nach Artikel 58*a* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^39];
+- i. schweizerische Maturitätsprüfungen nach der Verordnung vom 7. Dezember 1998[^40] über die schweizerische Maturitätsprüfung;
+- j. eidgenössische Berufsmaturitätsprüfungen nach der Verordnung des SBFI vom 16. November 2016[^41] über die eidgenössische Berufsmaturitätsprüfung;
+- k. Ergänzungsprüfungen nach der Verordnung vom 2. Februar 2011[^42] über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen.
 
-###### Art. 20[^51] Besondere Bestimmungen für sportliche oder kulturelle Aktivitäten
+###### Art. 20[^43] Besondere Bestimmungen für sportliche oder kulturelle Aktivitäten
 
 <sup>1</sup>
 
@@ -360,11 +356,11 @@ Bei sportlichen oder kulturellen Aktivitäten von mehreren Personen in öffentli
 Die folgenden Personen haben mit einem Impf-, Genesungs- oder Testzertifikat Zugang zu sportlichen oder kulturellen Aktivitäten in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben und müssen dort keine Maske tragen:
 
 - a.
-  bei sportlichen Aktivitäten, auch im Rahmen von Veranstaltungen:
+  bei sportlichen Aktivitäten:
   - 1. Leistungssportlerinnen und -sportler, die einen nationalen oder regionalen Leistungssportausweis von Swiss Olympic (*Swiss Olympic Card*) besitzen oder Angehörige eines nationalen Kaders eines nationalen Sportverbands sind,
   - 2. Sportlerinnen und -sportler in Teams, die einer Liga mit professionellem oder semiprofessionellem Spielbetrieb oder einer nationalen Nachwuchsliga angehören; ist der Spielbetrieb nur in der Liga eines der beiden Geschlechter professionell oder semiprofessionell, so gilt die Befreiung von der Maskenpflicht auch für die Liga des anderen Geschlechts;
 - b.
-  bei kulturellen Aktivitäten, auch im Rahmen von Veranstaltungen:
+  bei kulturellen Aktivitäten:
   - 1. professionelle Künstlerinnen und Künstler,
   - 2. professionelle Künstlerinnen und Künstler in Ausbildung.
 
@@ -374,13 +370,13 @@ Die folgenden Personen haben mit einem Impf-, Genesungs- oder Testzertifikat Zug
 
 <sup>6</sup> Bei sportlichen und kulturellen Aktivitäten muss nur ein Schutzkonzept erarbeitet oder umgesetzt werden, wenn die Aktivitäten in Gruppen von mehr als 5 Personen ausgeübt werden. Für Personen, die die Aktivitäten in einem Anstellungsverhältnis ausüben, gelten die Vorgaben nach Artikel 25.
 
-###### Art. 21[^52] Besondere Bestimmungen für die Kinder- und Jugendarbeit
+###### Art. 21[^44] Besondere Bestimmungen für die Kinder- und Jugendarbeit
 
 Für Aktivitäten von Organisationen und Institutionen der offenen Kinder- und Jugendarbeit mit Kindern und Jugendlichen unter 16 Jahren gilt einzig die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts nach Artikel 10. Das Schutzkonzept bezeichnet die zulässigen Aktivitäten.
 
 ###### Art. 22 Erleichterungen durch die Kantone
 
-Die zuständige kantonale Behörde kann Erleichterungen gegenüber den Vorgaben nach Artikel 10 Absätze 2–4 bewilligen, wenn:[^53]
+Die zuständige kantonale Behörde kann Erleichterungen gegenüber den Vorgaben nach Artikel 10 Absätze 2–4 bewilligen, wenn:[^45]
 
 - a. überwiegende öffentliche Interessen dies gebieten;
 - b. die epidemiologische Lage im Kanton oder in der betreffenden Region dies zulässt; und
@@ -412,7 +408,7 @@ Die Betreiber und Organisatoren müssen:
 
 # 5. Abschnitt: Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
-###### Art. 25[^54] Präventionsmassnahmen
+###### Art. 25[^46] Präventionsmassnahmen
 
 <sup>1</sup> Die Arbeitgeber müssen gewährleisten, dass die Arbeitnehmerinnen und Arbeitnehmer die Empfehlungen des BAG betreffend Hygiene und Abstand einhalten können. Hierzu sind die entsprechenden Massnahmen vorzusehen und umzusetzen.
 
@@ -429,18 +425,18 @@ In Innenräumen, einschliesslich Fahrzeugen, in denen sich mehr als eine Person 
 
 Sie sind unter den folgenden Voraussetzungen berechtigt, zu überprüfen, ob ihre Arbeitnehmerinnen und Arbeitnehmer über ein Impf-, Genesungs- oder Testzertifikat verfügen:
 
-- a.[^55] Die Überprüfung dient einzig der Festlegung von angemessenen Schutzmassnahmen oder der Umsetzung eines Testkonzepts nach Artikel 7 Absatz 3.
+- a. Die Überprüfung dient einzig der Festlegung von angemessenen Schutzmassnahmen oder der Umsetzung des Testkonzepts nach Artikel 7 Absatz 3.
 - b. Das Ergebnis der Überprüfung wird nicht für andere Zwecke verwendet.
 - c. Die Überprüfung und die daraus abgeleiteten Massnahmen werden schriftlich festgehalten.
 - d. Die Arbeitnehmerinnen und Arbeitnehmer oder deren Vertretung werden vorgängig angehört.
 
 <sup>5</sup> Die Arbeitgeber sind verpflichtet sicherzustellen, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen von zu Hause aus erfüllen, wo dies aufgrund der Art der Aktivität möglich und mit verhältnismässigem Aufwand umsetzbar ist. Sie treffen die geeigneten organisatorischen und technischen Massnahmen.
 
-<sup>6</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^56].
+<sup>6</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^47].
 
 ###### Art. 26 Vollzug, Kontrollen und Mitwirkungspflichten
 
-<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^57] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^58] über die Unfallversicherung.
+<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^48] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^49] über die Unfallversicherung.
 
 <sup>2</sup> Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten jederzeit unangemeldet Kontrollen durchführen.
 
@@ -463,24 +459,24 @@ Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Fo
 
 # 7. Abschnitt: Strafbestimmungen
 
-###### Art. 28
+###### Art. 28[^50]
 
 Mit Busse wird bestraft, wer:
 
-- a.[^59] als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach einer der folgenden Bestimmungen nicht einhält: Artikel 10 Absätze 1–3, 12, 13, 14 Absätze 1 und 2, 15, 18 Buchstaben a und b, 19*a* sowie 20 Absätze 2, 3 und 5;
-- b. als Betreiber oder Organisator vorsätzlich oder fahrlässig die nach Artikel 11 erhobenen Kontaktdaten entgegen Artikel 11 Absatz 3 zu anderen Zwecken bearbeitet oder länger als 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch der Einrichtung oder des Betriebs aufbewahrt;
-- c.[^60] vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach den Artikeln 14 Absätze 2 und 3 sowie 15 Absätze 2 und 3 mit den vorgesehenen Zugangsbeschränkungen zulässig sind;
-- d.[^61] vorsätzlich eine Grossveranstaltung nach Artikel 16 Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 18 Buchstabe c ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
-- e.[^62] entgegen den Artikeln 5 Absatz 1, 6 Absatz 1 oder 15 Absatz 2 Buchstabe b in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 5 Absatz 1 oder 6 Absatz 2 gegeben ist;
-- f.[^63] …
-- g.[^64] als Gast in einem Restaurationsbetrieb vorsätzlich gegen die Sitzpflicht nach Artikel 12 Absatz 1 Buchstabe a verstösst;
-- h.[^65] sich vorsätzlich ohne das erforderliche Zertifikat zu einer Einrichtung, einem Betrieb oder einer Veranstaltung Zutritt verschafft.
+- a. als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach einer der folgenden Bestimmungen nicht einhält: Artikel 10 Absätze 1–3, 12, 13, 14 Absätze 1 und 2, 15, 18 Buchstaben a und b, 19*a* sowie 20 Absätze 2, 3 und 5;
+- b. *Aufgehoben*
+- c. vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach den Artikeln 14 Absätze 2 und 3 sowie 15 Absätze 2 und 3 zulässig sind;
+- d. vorsätzlich eine Grossveranstaltung nach Artikel 16 Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 18 Buchstabe c ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
+- e. entgegen den Artikeln 5 Absatz 1, 6 Absatz 1 oder 15 Absatz 2 Buchstabe b in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 5 Absatz 1 oder 6 Absatz 2 gegeben ist;
+- f. *Aufgehoben*
+- g. als Gast in einem Restaurationsbetrieb vorsätzlich gegen die Sitzpflicht nach Artikel 12 Absatz 1 Buchstabe a verstösst;
+- h. sich vorsätzlich ohne das erforderliche Zertifikat zu einer Einrichtung, einem Betrieb oder einer Veranstaltung Zutritt verschafft.
 
 # 8. Abschnitt: Nachführung der Anhänge
 
 ###### Art. 29
 
-<sup>1</sup> Das Eidgenössische Departement des Innern führt die Anhänge 1, 2 und 4 gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.[^66]
+<sup>1</sup> Das Eidgenössische Departement des Innern führt die Anhänge 1, 2 und 4 gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.[^51]
 
 <sup>2</sup> Es führt Anhang 1 im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung nach, Anhang 2 nach Anhörung der Eidgenössischen Kommission für Impffragen.
 
@@ -488,7 +484,7 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^67] wird aufgehoben.
+Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^52] wird aufgehoben.
 
 ###### Art. 31 Änderung anderer Erlasse
 
@@ -496,13 +492,13 @@ Die Änderung anderer Erlasse ist in Anhang 3 geregelt.
 
 ###### Art. 32 Übergangsbestimmung
 
-Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^68] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
+Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^53] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
 
-###### Art. 32a[^69] Übergangsbestimmung zur Änderung vom 17. Dezember 2021
+###### Art. 32a[^54] Übergangsbestimmung zur Änderung vom 19. Januar 2022
 
-<sup>1</sup> Bis zum 24. Januar 2022 haben Personen mit einem Attest, das belegt, dass sie aus medizinischen Gründen weder geimpft noch getestet werden können, den gleichen Zugang zu Einrichtungen, Betrieben oder Veranstaltungen wie Personen, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen. Die Ausnahme von der Maskenpflicht nach Artikel 6 Absatz 2 Buchstabe i gilt für sie nicht.
+<sup>1</sup> Bis zum 13. Februar 2022 haben Personen mit einem Attest, das belegt, dass sie aus medizinischen Gründen weder geimpft noch getestet werden können, den gleichen Zugang zu Einrichtungen, Betrieben oder Veranstaltungen wie Personen, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen. Die Ausnahme von der Maskenpflicht nach Artikel 6 Absatz 2 Buchstabe i gilt für sie nicht.
 
-<sup>2</sup> Das Attest muss von einer in der Schweiz niedergelassenen Ärztin oder einem in der Schweiz niedergelassenen Arzt ausgestellt sein, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^70] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
+<sup>2</sup> Das Attest muss von einer in der Schweiz niedergelassenen Ärztin oder einem in der Schweiz niedergelassenen Arzt ausgestellt sein, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^55] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
 
 ###### Art. 33 Inkrafttreten und Geltungsdauer
 
@@ -510,7 +506,7 @@ Diese Verordnung tritt am 26. Juni 2021 um 00.00 Uhr in Kraft.
 
 Anhang 1
 
-(Art. 10 Abs. 4, 11 Abs. 1 sowie 29)
+(Art. 10 Abs. 4 sowie 29)
 
 # Vorgaben für Schutzkonzepte
 
@@ -524,10 +520,8 @@ Anhang 1
 - <sup>1</sup> Der Betreiber oder Organisator achtet bei der Wahl der Massnahmen nach Artikel 10 Absatz 2 darauf, für Gäste, Besucherinnen und Besucher sowie Teilnehmerinnen und Teilnehmer einen wirkungsvollen Schutz vor einer Ansteckung mit Covid-19 zu erreichen.
 - <sup>2</sup> Sind in öffentlich zugänglichen Einrichtungen und Betrieben und an Veranstaltungen Arbeitnehmerinnen und Arbeitnehmer tätig, so sind im Schutzkonzept die Massnahmen für Gäste, Besucherinnen und Besucher sowie Teilnehmerinnen und Teilnehmer auf die Massnahmen zum Schutz der Arbeitnehmerinnen und Arbeitnehmer nach Artikel 25 abzustimmen.
 - <sup>3</sup> Um einen wirkungsvollen Schutz nach den Absätzen 1 und 2 zu erreichen, trifft der Betreiber oder Organisator gegebenenfalls differenzierte Massnahmen für einzelne Bereiche der Einrichtung, des Betriebs oder der Veranstaltung, beispielsweise für Sitzplatz- oder Pausenbereiche, oder für einzelne Personengruppen, etwa durch die Bildung beständiger Teams.
-- 1.1.3 Begründung der Erhebung von Kontaktdaten
-- Muss im Schutzkonzept gemäss Artikel 10 Absatz 2 Buchstabe c die Erhebung von Kontaktdaten vorgesehen werden, so sind die entsprechenden Gründe im Konzept anzugeben.
-- 1.1.4 Information der anwesenden Personen
-- Der Betreiber oder Organisator informiert die anwesenden Personen (Gäste, Teilnehmerinnen und Teilnehmer, Besucherinnen und Besucher) über die für die Einrichtung, den Betrieb oder die Veranstaltung geltenden Massnahmen, beispielsweise über eine allfällige Pflicht zum Tragen einer Gesichtsmaske oder die Erhebung von Kontaktdaten.
+- 1.1.3 Information der anwesenden Personen
+- Der Betreiber oder Organisator informiert die anwesenden Personen (Gäste, Teilnehmerinnen und Teilnehmer, Besucherinnen und Besucher) über die für die Einrichtung, den Betrieb oder die Veranstaltung geltenden Massnahmen, beispielsweise über eine allfällige Pflicht zum Tragen einer Gesichtsmaske.
 
 ### 1.2 Hygiene
 
@@ -539,42 +533,24 @@ Anhang 1
 
 - 1.3.1 Der Abstand, der zwischen den Personen mindestens einzuhalten ist, beträgt 1,5 Meter (erforderlicher Abstand).
 - 1.3.2 Im Sitzplatzbereich sind in Abweichung von Ziffer 1.3.1 die Plätze so anzuordnen oder zu belegen, dass nach Möglichkeit ein Platz freigehalten oder zwischen den Sitzplätzen ein gleichwertiger Abstand eingehalten wird.
-- 1.3.3 …
-- 1.3.4 Der Personenfluss ist so zu lenken, dass der erforderliche Abstand zwischen allen Personen eingehalten werden kann.
-- 1.3.5 Von den Vorgaben zum Abstand ausgenommen sind Gruppen von Personen, bei denen die Einhaltung des Abstands unzweckmässig ist, namentlich bei Schulkindern, Familien oder Personen, die im selben Haushalt leben.
-
-### 1.4 Erhebung von Kontaktdaten
-
-- 1.4.1 …
-- 1.4.2
-  Werden die Kontaktdaten erhoben, so muss der Betreiber oder Organisator die anwesenden Personen über folgende Punkte informieren:
-  - a. die voraussichtliche Unterschreitung des erforderlichen Abstands und das damit einhergehende erhöhte Infektionsrisiko;
-  - b. die Möglichkeit einer Kontaktaufnahme durch die zuständige kantonale Stelle und deren Kompetenz, eine Quarantäne anzuordnen, wenn es Kontakte mit an Covid-19 erkrankten Personen gab.
-- 1.4.3 Kontaktdaten können insbesondere über Reservations- oder Mitgliedersysteme oder mittels Kontaktformular erhoben werden.
-- 1.4.4
-  Es sind folgende Daten zu erheben:
-  - a. Name und Vorname;
-  - b. Wohnort;
-  - c. Telefonnummer.
-- 1.4.5 Der Betreiber oder Organisator hat durch geeignete Vorkehren sicherzustellen, dass die Korrektheit der erhobenen Kontaktdaten gewährleistet ist.
-- 1.4.6 Bei Familien oder anderen Gruppen mit untereinander bekannten Personen genügt die Erfassung der Kontaktdaten nur einer Person der betreffenden Familie oder Gruppe.
-- 1.4.7 Der Betreiber oder Organisator muss die Vertraulichkeit der Kontaktdaten bei der Erhebung und die Datensicherheit namentlich bei der Aufbewahrung der Daten gewährleisten.
+- 1.3.3 Der Personenfluss ist so zu lenken, dass der erforderliche Abstand zwischen allen Personen eingehalten werden kann.
+- 1.3.4 Von den Vorgaben zum Abstand ausgenommen sind Gruppen von Personen, bei denen die Einhaltung des Abstands unzweckmässig ist, namentlich bei Schulkindern, Familien oder Personen, die im selben Haushalt leben.
 
 ## 2 Schutzkonzepte für öffentlich zugängliche Einrichtungen und Betriebe sowie Veranstaltungen, die den Zugang auf Personen mit einem Impf-, Genesungs- oder Testzertifikat oder weitergehend beschränken
 
 Das Schutzkonzept enthält Massnahmen in Bezug auf:
 
-- a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals sowie der elektronischen Überprüfung von Zertifikaten mit der Überprüfungs-App nach Artikel 29 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^71] oder einer anderen App, die datenminimierte Zertifikate nach Artikel 28 der Covid-19-Verordnung Zertifikate validieren kann und den in Artikel 29 Absatz 2 Buchstabe a und b der Covid-19-Verordnung Zertifikate genannten Grundsätzen entspricht;
-- a<sup>bis</sup>. die Überprüfung der Identität der Personen im Rahmen der Zugangskontrolle nach Buchstabe a; diese muss anhand eines geeigneten Identitätsnachweises mit Foto erfolgen;
-- a<sup>ter</sup>.
+- a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals sowie der elektronischen Überprüfung von Zertifikaten mit der Überprüfungs-App nach Artikel 29 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^56] oder einer anderen App, die datenminimierte Zertifikate nach Artikel 28 der Covid-19-Verordnung Zertifikate validieren kann und den in Artikel 29 Absatz 2 Buchstabe a und b der Covid-19-Verordnung Zertifikate genannten Grundsätzen entspricht;
+- b. die Überprüfung der Identität der Personen im Rahmen der Zugangskontrolle nach Buchstabe a; diese muss anhand eines geeigneten Identitätsnachweises mit Foto erfolgen;
+- c.
   die Bearbeitung von Personendaten im Rahmen der Zugangskontrolle nach Buchstabe a; dabei gilt Folgendes:
-  - 1. Der Betreiber beziehungsweise der Organisator muss die betroffenen Personen frühzeitig über die Datenbearbeitung informieren.
-  - 2. Die Daten dürfen zu keinen anderen Zwecken bearbeitet werden.
-  - 3. Die Daten dürfen nur dann aufbewahrt werden, wenn dies zur Sicherstellung der Zugangskontrolle erforderlich ist; diesfalls müssen sie spätestens zwölf Stunden nach Abschluss der Veranstaltungen vernichtet werden.
-- b. die Information der Besucherinnen und Besucher sowie der Teilnehmenden über das Erfordernis eines Zertifikats sowie über geltende Hygiene- und Verhaltensmassnahmen;
-- c. die Hygiene, insbesondere die Bereitstellung von Desinfektionsmitteln, periodische Reinigungen, Lüftung;
-- d. eine allfällige Pflicht zum Tragen einer Gesichtsmaske für Arbeitnehmerinnen und Arbeitnehmer und weitere an der Veranstaltung tätige Personen, die vor Ort Kontakt haben zu Besucherinnen und Besuchern;
-- e. die Anwesenheit von Personen mit einem Attest nach Artikel 3*a* Absatz 4 oder 32*a* Absatz 1, etwa die Pflicht dieser Personen zum Tragen einer Gesichtsmaske oder, bei gleichzeitigem Vorliegen eines Attests zur Befreiung von Maskenpflicht nach Artikel 5 Absatz 1 Buchstabe b, Vorgaben zur Einhaltung des erforderlichen Abstands.
+  - 1. der Betreiber beziehungsweise der Organisator muss die betroffenen Personen frühzeitig über die Datenbearbeitung informieren,
+  - 2. die Daten dürfen zu keinen anderen Zwecken bearbeitet werden,
+  - 3. die Daten dürfen nur dann aufbewahrt werden, wenn dies zur Sicherstellung der Zugangskontrolle erforderlich ist; diesfalls müssen sie spätestens zwölf Stunden nach Abschluss der Veranstaltungen vernichtet werden;
+- d. die Information der Besucherinnen und Besucher sowie der Teilnehmenden über das Erfordernis eines Zertifikats sowie über geltende Hygiene- und Verhaltensmassnahmen;
+- e. die Hygiene, insbesondere die Bereitstellung von Desinfektionsmitteln, periodische Reinigungen, Lüftung;
+- f. eine allfällige Pflicht zum Tragen einer Gesichtsmaske für Arbeitnehmerinnen und Arbeitnehmer und weitere an der Veranstaltung tätige Personen, die vor Ort Kontakt haben zu Besucherinnen und Besuchern;
+- g. die Anwesenheit von Personen mit einem Attest nach Artikel 3*a* Absatz 4 <br> oder 32*a* Absatz 1, etwa die Pflicht dieser Personen zum Tragen einer Gesichtsmaske oder, bei gleichzeitigem Vorliegen eines Attests zur Befreiung von Maskenpflicht nach Artikel 5 Absatz 1 Buchstabe b, Vorgaben zur Einhaltung des erforderlichen Abstands.
 - [tab]
 
 Anhang 2
@@ -599,7 +575,7 @@ Anhang 2
 - 2.1
   Genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen sind während folgender Zeitdauern von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) ausgenommen:
   - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2, eines Sars-CoV-2-Schnelltests zur Fachanwendung oder einer laborbasierten immunologischen Analyse auf Sars-CoV-2-Antigene: vom 6. bis zum 365. Tag ab Bestätigung der Ansteckung;
-  - b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^72]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
+  - b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^57]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
 - 2.2 Genesene Personen sind während folgender Zeitdauer von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen: vom 6. bis zum 120. Tag ab Bestätigung der Ansteckung durch eine molekularbiologische Analyse auf Sars-CoV-2, einen Sars-CoV-2-Schnelltest zur Fachanwendung oder eine laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene.
 - [tab]
 
@@ -611,7 +587,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^73]
+…[^58]
 
 Anhang 4
 
@@ -634,10 +610,10 @@ Als medizinische Gründe dafür, dass sich eine Person nicht impfen lassen kann,
 - e. schwere psychische Beeinträchtigungen, die eine Impfung trotz psychologischer oder medizinischer Unterstützung und individueller Betreuung generell verunmöglichen.
 
 [^1]: SR 818.101
-[^2]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^3]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021, Bst. d vom 10. Jan. 2022, bis zum 24. Jan. 2022 (AS 2021 882).
+[^2]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^3]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
 [^4]: SR 818.102.2
-[^5]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021, Abs. 3 vom 10. Jan. 2022, bis zum 24. Jan. 2022 (AS 2021 882).
+[^5]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
 [^6]: SR 818.102.2
 [^7]: SR 811.11
 [^8]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Coronavirus > So schützen wir uns.
@@ -645,64 +621,49 @@ Als medizinische Gründe dafür, dass sich eine Person nicht impfen lassen kann,
 [^10]: SR 935.81
 [^11]: SR 745.1
 [^12]: SR 748.0
-[^13]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^14]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^15]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^16]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^17]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
+[^13]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^14]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^15]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^16]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^17]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 31. März 2022 (AS 2021 542; 2022 21).
 [^18]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
 [^19]: SR 818.101.24
 [^20]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
 [^21]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
-[^22]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^23]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^24]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^25]: In Kraft seit 10. Jan. 2022 (AS 2021 813 Ziff. VI Abs. 2).
-[^26]: SR 818.102.2
-[^27]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^28]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^29]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^30]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^31]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^32]: Aufgehoben durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), mit Wirkung vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^33]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^34]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^35]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^36]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Aufgehoben durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), mit Wirkung vom 6. Dez. 2021 (AS 2021 813).
-[^37]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^38]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^39]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^40]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^41]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^42]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^43]: Aufgehoben durch Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), mit Wirkung vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^44]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^45]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^46]: SR 192.12
-[^47]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^48]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^49]: SR 419.1
-[^50]: SR 142.20
-[^51]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^52]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^53]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^54]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^55]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
-[^56]: SR 818.101.24
-[^57]: SR 822.11
-[^58]: SR 832.20
-[^59]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^60]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^61]: Fassung gemäss Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), in Kraft vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^62]: Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^63]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 24. Jan. 2022 (AS 2021 542).
-[^64]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Fassung gemäss Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), in Kraft vom 6. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 813).
-[^65]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^66]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^67]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^68]: AS 2021 297
-[^69]: Eingefügt durch Anhang Ziff. 2 der V vom 3. Nov. 2021 (AS 2021 653). Fassung gemäss Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), in Kraft vom 20. Dez. 2021 bis zum 24. Jan. 2022 (AS 2021 882).
-[^70]: SR 811.11
-[^71]: SR 818.102.2
-[^72]: SR 818.102.2
-[^73]: Die Änderungen können unter AS 2021 379 konsultiert werden.
+[^22]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21, 29).
+[^23]: SR 818.102.2
+[^24]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21, 29).
+[^25]: Aufgehoben durch Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), mit Wirkung vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^26]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^27]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^28]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^29]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Aufgehoben durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat), mit Wirkung vom 6. Dez. 2021 (AS 2021 813).
+[^30]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^31]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^32]: Aufgehoben durch Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich), mit Wirkung vom 20. Dez. 2021 bis zum 31. März 2022 (AS 2021 882; 2022 21).
+[^33]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^34]: SR 192.12
+[^35]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021 (Maskenpflicht auf Sekundarstufe II, Zugangsbeschränkungen auf Personen mit Impf- oder Genesungszertifikat, Einschränkung privater Veranstaltungen, Homeoffice-Pflicht, Vorgaben auf Tertiärstufe und im Weiterbildungsbereich) (AS 2021 882). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^36]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 25. Jan. 2022 angepasst.
+[^37]: Eingefügt durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats) (AS 2021 542). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^38]: SR 419.1
+[^39]: SR 142.20
+[^40]: SR 413.12
+[^41]: SR 412.103.11
+[^42]: SR 413.14
+[^43]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^44]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^45]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^46]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022, Abs. 5 in Kraft bis zum 28. Febr. 2022 (AS 2022 21).
+[^47]: SR 818.101.24
+[^48]: SR 822.11
+[^49]: SR 832.20
+[^50]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^51]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^52]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^53]: AS 2021 297
+[^54]: Eingefügt durch Anhang Ziff. 2 der V vom 3. Nov. 2021 (AS 2021 653). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^55]: SR 811.11
+[^56]: SR 818.102.2
+[^57]: SR 818.102.2
+[^58]: Die Änderungen können unter AS 2021 379 konsultiert werden.
