@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.13"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Gesundheitsbereich"
 lang: "de"
-version: "2021-10-11"
-source: "https://www.lexfind.ch/tolv/209579/de"
+version: "2022-01-25"
+source: "https://www.lexfind.ch/tolv/213487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33618"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ sich die Gültigkeitsdauer eines negativen Testresultats wenn möglich
 über die gesamte Arbeitszeit erstreckt. Die Gültigkeitsdauer beträgt
 beim PCR-Test 72 Stunden und beim Antigen-Schnelltest 48 Stunden
 ab Probeentnahme.
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 1
 
@@ -69,7 +69,8 @@ der sozialen Einrichtungen konkretisieren oder sie anpassen.
 1
 
 OS 76, 341; Begründung siehe ABl 2021-09-29.
-Inkrafttreten: 4. Oktober 2021. Die Verordnung gilt bis zum 24. Januar 2022.
+Inkrafttreten: 4. Oktober 2021. Die Verordnung gilt bis zum 31. März 2022 (ABl
+2022-01-14).
 3 SR 818.101.
 4 Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 349; ABl 2021-10-08). In
 Kraft seit 11. Oktober 2021.
