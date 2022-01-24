@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2018-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20180208/it/xml/fedlex-data-admin-ch-eli-cc-2009-664-20180208-it-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2009-664-20220125-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Protocollo facoltativo <br>alla Convenzione contro la tortura ed altre pene <br>o trattamenti crudeli, inumani o degradanti
 
-Concluso a New York il 18 dicembre 2002
+Concluso a New York il 18 dicembre 2002 <br>Approvato dall'Assemblea federale il 20 marzo 2009[^1] <br>Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009 <br>Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-Approvato dall'Assemblea federale il 20 marzo 2009[^1] <br>Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009 <br>Entrato in vigore per la Svizzera il 24 ottobre 2009
-
-(Stato 8 febbraio 2018)
+(Stato 25 gennaio 2022)
 
 *Preambolo*
 
@@ -341,10 +339,11 @@ Quando si recano in uno Stato Parte, i membri del Sottocomitato per la prevenzio
 
 *(Seguono le firme)*
 
-Campo d’applicazione l’8 febbraio 2018
+Campo d’applicazione il 25 gennaio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Afghanistan | 17 aprile | 2018 A | 17 maggio | 2018 |
 | Albania | 1° ottobre | 2003 A | 22 giugno | 2006 |
 | Argentina | 15 novembre | 2004 | 22 giugno | 2006 |
 | Armenia | 14 settembre | 2006 A | 14 ottobre | 2006 |
@@ -381,15 +380,17 @@ Campo d’applicazione l’8 febbraio 2018
 | Grecia | 11 febbraio | 2014 | 13 marzo | 2014 |
 | Guatemala | 9 giugno | 2008 | 9 luglio | 2008 |
 | Honduras | 23 maggio | 2006 | 22 giugno | 2006 |
+| Islanda | 20 febbraio | 2019 | 22 marzo | 2019 |
 | Italia | 3 aprile | 2013 | 3 maggio | 2013 |
 | Kazakistan* | 22 ottobre | 2008 | 21 novembre | 2008 |
 | Kirghizistan | 29 dicembre | 2008 A | 28 gennaio | 2009 |
+| Lettonia | 10 dicembre | 2021 A | 9 gennaio | 2022 |
 | Libano | 22 dicembre | 2008 A | 21 gennaio | 2009 |
 | Liberia | 22 settembre | 2004 A | 22 giugno | 2006 |
 | Liechtenstein | 3 novembre | 2006 | 3 dicembre | 2006 |
 | Lituania | 20 gennaio | 2014 A | 19 febbraio | 2014 |
 | Lussemburgo | 19 maggio | 2010 | 18 giugno | 2010 |
-| Macedonia | 13 febbraio | 2009 | 15 marzo | 2009 |
+| Macedonia del Nord | 13 febbraio | 2009 | 15 marzo | 2009 |
 | Madagascar | 21 settembre | 2017 | 21 ottobre | 2017 |
 | Maldive | 15 febbraio | 2006 | 22 giugno | 2006 |
 | Mali | 12 maggio | 2005 | 22 giugno | 2006 |
@@ -425,6 +426,7 @@ Campo d’applicazione l’8 febbraio 2018
 | Slovenia | 23 gennaio | 2007 A | 22 febbraio | 2007 |
 | Spagna | 4 aprile | 2006 | 22 giugno | 2006 |
 | Sri Lanka | 5 dicembre | 2017 A | 4 gennaio | 2018 |
+| Sudafrica | 20 giugno | 2019 | 20 luglio | 2019 |
 | Sudan del Sud | 30 aprile | 2015 A | 30 maggio | 2015 |
 | Svezia | 14 settembre | 2005 | 22 giugno | 2006 |
 | Svizzera | 24 settembre | 2009 | 24 ottobre | 2009 |
@@ -434,9 +436,9 @@ Campo d’applicazione l’8 febbraio 2018
 | Ucraina | 19 settembre | 2006 | 19 ottobre | 2006 |
 | Ungheria* | 12 gennaio | 2012 A | 11 febbraio | 2012 |
 | Uruguay | 8 dicembre | 2005 | 22 giugno | 2006 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il Prot. non vale per Tokelau. |  |  |  |  |
-| <sup>b</sup>Il Prot. si applica al Regno in Europa. |  |  |  |  |
+| <sup>b</sup> Il Prot. si applica al Regno in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 20 mar. 2009 (RU 2009 5443).
 [^2]: RS 0.105
