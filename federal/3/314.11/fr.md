@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2022-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220122/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220122-fr-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220125-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 22 janvier 2022)
+du 16 janvier 2019 (Etat le 25 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -687,7 +687,7 @@ Annexe 2
 | **XV.****...** |  |
 | XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière**[^39]** | [tab] |
 | 16001. … | [tab] |
-| 16002. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos accessibles au public des installations et des établissements ou lors de manifestations (art. 28, let. e, en relation avec l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16002. Infractions à l’obligation de porter un masque facial dans les espaces clos des véhicules des transports publics, dans les espaces clos accessibles au public des installations et des établissements ou lors de manifestations (art. 28, let. e, en relation avec l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16003. … | [tab] |
 | 16004. … | [tab] |
 | 16005. Accès non autorisé sans le certificat requis à un lieu ou à une manifestation pour lesquels les personnes de 16 ans et plus doivent disposer d’un certificat particulier (art. 28, let. h, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
