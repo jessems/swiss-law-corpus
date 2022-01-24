@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.14"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bildungsbereich"
 lang: "de"
-version: "2021-12-13"
-source: "https://www.lexfind.ch/tolv/211110/de"
+version: "2022-01-25"
+source: "https://www.lexfind.ch/tolv/213486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33619"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ Untergymnasien.
 a. Massnahmen betreffend Hygiene, Mindestabstand, Raumluftqualität und Infrastruktur,
 b. Umgang mit angeordneten Isolations- und Quarantänemassnahmen,
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 1
 
@@ -71,9 +71,9 @@ Maskentragpflicht
 a. obligatorische
 Volksschule
 
-§ 2.5 1 An allen öffentlichen Schulen der obligatorischen Volksschule, Sonderschulen sowie Schulen, an denen die obligatorische Schulpflicht erfüllt werden kann, gilt für das Lehr-, Betreuungs- und Schulpersonal und für die Schülerinnen und Schüler ab der 4. Klasse der
+§ 2. 1 An allen öffentlichen Schulen der obligatorischen Volksschule, Sonderschulen sowie Schulen, an denen die obligatorische Schulpflicht erfüllt werden kann, gilt für das Lehr-, Betreuungs- und Schulpersonal und für die Schülerinnen und Schüler ab der 1. Klasse der
 Primarstufe bei sämtlichen schulischen Aktivitäten, einschliesslich des
-Präsenzunterrichts, in Innenräumen eine Maskentragpflicht.
+Präsenzunterrichts, in Innenräumen eine Maskentragpflicht.9
 2 Keine Maskentragpflicht gilt:
 a. in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das
 Tragen einer Maske den Unterricht, die Betreuung oder die Therapie
@@ -121,7 +121,7 @@ das Testdatum erfassen.
 6 Das MBA entscheidet über die Übernahme der Kosten gemäss
 Abs. 3 unabhängig von deren Höhe.
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 3
 
@@ -142,16 +142,18 @@ bezeichneten Stelle erbracht. Diese kann die Gültigkeitsdauer des Zertifikats e
 1
 
 OS 76, 343; Begründung siehe ABl 2021-09-29.
-Inkrafttreten: 4. Oktober 2021. §§ 2–4 gelten bis zum 24. Januar 2022.
+Inkrafttreten: 4. Oktober 2021. Die Verordnung gilt bis zum 27. Februar 2022
+(ABl 2022-01-21).
 3 SR 818.101.
 4 SR 818.101.26.
-5 Fassung gemäss RRB vom 24. November 2021 (OS 76, 509; ABl 2021-11-26).
-In Kraft seit 1. Dezember 2021.
+5 Obsolet.
 6 Aufgehoben durch RRB vom 24. November 2021 (OS 76, 509; ABl 2021-1126). In Kraft seit 1. Dezember 2021.
 7 Fassung gemäss RRB vom 8. Dezember 2021 (OS 76, 537; ABl 2021-12-10). In
 Kraft seit 13. Dezember 2021.
 8 Aufgehoben durch RRB vom 8. Dezember 2021 (OS 76, 537; ABl 2021-12-10).
 In Kraft seit 13. Dezember 2021.
+9 Fassung gemäss RRB vom 8. Dezember 2021 (OS 76, 537; ABl 2021-12-10). In
+Kraft seit 3. Januar 2022.
 2
 
 4
