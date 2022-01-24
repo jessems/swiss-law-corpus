@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2022-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220122/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220122-de-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220125-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 22. Januar 2022)
+vom 16. Januar 2019 (Stand am 25. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
