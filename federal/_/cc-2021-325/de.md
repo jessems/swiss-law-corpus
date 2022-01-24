@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220124/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220124-de-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 24. Januar 2022)
+vom 4. Juni 2021 (Stand am 25. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -685,7 +685,7 @@ Anhang 4
 - [tab]
   Die Dauer wird ab der Probeentnahme berechnet und beträgt:
   - a. für PCR-Tests: 72 Stunden;
-  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 24 Stunden;
+  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung: 48 Stunden;
   - c. für laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene: 24 Stunden.
 
 ## 3 Angaben zum durchgeführten Test
