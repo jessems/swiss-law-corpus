@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.2"
 title: "Vorläufige Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-07-06"
-source: "https://www.lexfind.ch/tolv/207605/de"
+version: "2022-01-25"
+source: "https://www.lexfind.ch/tolv/213519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33312"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Vorläufige Verordnung
 über Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit der Covid-19Epidemie
 (kantonale Covid-19-Härtefallverordnung)
-vom 19. Januar 2021 (Stand 6. Juli 2021)
+vom 19. Januar 2021 (Stand 25. Januar 2022)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 87 Abs. 4 und Art. 43 Abs. 3 der Verfassung des Kantons
@@ -206,8 +206,7 @@ Gesuchsverfahren
 1
 
 Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können
-ab 1. Februar 2021 bis zum 31. Oktober 2021 ausschliesslich elektronisch
-mittels des bereitgestellten Formulars beim Kanton eingereicht werden. *
+ab 1. Februar 2021 bis zum 31. März 2022 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden. *
 2
 
 Das Unternehmen hat in geeigneter Form zu bestätigen, dass alle Angaben im eingereichten Formular vollständig und wahr sind.
@@ -334,6 +333,13 @@ Die Änderungen werden rückwirkend auf den 1. Februar 2021 angewendet. *
 
 Gesuchsverfahren, die vor dem Inkrafttreten der Teilrevision rechtskräftig
 erledigt wurden, werden auf Gesuch hin wiederaufgenommen.
+Art. 17 *
+1
+
+Zeitlicher Rahmen
+
+Härtefallmassnahmen nach dieser Verordnung berücksichtigen längstens
+bis zum 31. Dezember 2021 eingetretene Umsatzrückgänge.
 
 6
 
@@ -359,6 +365,8 @@ Beschluss
 06.07.2021
 06.07.2021
 06.07.2021
+25.01.2022
+25.01.2022
 
 Inkrafttreten
 16.03.2021
@@ -377,6 +385,8 @@ Inkrafttreten
 06.07.2021
 06.07.2021
 06.07.2021
+25.01.2022
+25.01.2022
 
 Element
 Art. 6 Abs. 2
@@ -395,6 +405,8 @@ Art. 6
 Art. 10 Abs. 1
 Art. 16
 Art. 16 Abs. 1
+Art. 10 Abs. 1
+Art. 17
 
 Änderung
 geändert
@@ -413,6 +425,8 @@ aufgehoben
 geändert
 Titel geändert
 geändert
+geändert
+eingefügt
 
 Lf. Nr. / Abl.
 1426 / 19.03.2021
@@ -431,6 +445,8 @@ Lf. Nr. / Abl.
 1434 / 09.07.2021
 1434 / 09.07.2021
 1434 / 09.07.2021
+1452 / 28.01.2022
+1452 / 28.01.2022
 
 7
 
@@ -453,9 +469,11 @@ Art. 6 Abs. 2
 Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
 Art. 16
 Art. 16
 Art. 16 Abs. 1
+Art. 17
 
 8
 
@@ -473,9 +491,11 @@ Beschluss
 16.03.2021
 16.03.2021
 06.07.2021
+25.01.2022
 16.03.2021
 06.07.2021
 06.07.2021
+25.01.2022
 
 Inkrafttreten
 06.07.2021
@@ -491,9 +511,11 @@ Inkrafttreten
 16.03.2021
 16.03.2021
 06.07.2021
+25.01.2022
 16.03.2021
 06.07.2021
 06.07.2021
+25.01.2022
 
 Änderung
 geändert
@@ -509,9 +531,11 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
+eingefügt
 
 Lf. Nr. / Abl.
 1434 / 09.07.2021
@@ -527,6 +551,8 @@ Lf. Nr. / Abl.
 1426 / 19.03.2021
 1426 / 19.03.2021
 1434 / 09.07.2021
+1452 / 28.01.2022
 1426 / 19.03.2021
 1434 / 09.07.2021
 1434 / 09.07.2021
+1452 / 28.01.2022
