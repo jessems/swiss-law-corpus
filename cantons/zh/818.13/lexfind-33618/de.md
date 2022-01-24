@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.13"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Gesundheitsbereich"
 lang: "de"
-version: "2021-10-11"
-source: "https://zh.odat.ch/cc/818.13-115.html"
+version: "2022-01-25"
+source: "https://zh.odat.ch/cc/818.13-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33618"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,11 +20,11 @@ gestützt auf Art. 40 des Bundesgesetzes vom 28. September 2012 über die Bekäm
 
 beschliesst:
 
-###### § 1 Besucherinnen und Besucher sowie Begleitpersonen in Spitälern und Heimen
+###### § 1[^4] Besucherinnen und Besucher sowie Begleitpersonen in Spitälern und Heimen
 
-<sup>1</sup> Besucherinnen und Besucher in Spitälern und Alters- und Pflegeheimen, die das 16. Altersjahr vollendet haben, sowie Begleitpersonen von Patientinnen und Patienten oder Heimbewohnerinnen und -bewohnern müssen über ein gültiges Zertifikat verfügen.
+<sup>1</sup> Besucherinnen und Besucher in Spitälern und Alters- und Pflegeheimen, die das 16. Altersjahr vollendet haben, sowie Begleitpersonen von Patientinnen und Patienten oder Heimbewohnerinnen und -bewohnern müssen über ein gültiges Zertifikat oder über die Bescheinigung eines negativen Testergebnisses verfügen.
 
-<sup>2</sup> Die Institutionen kontrollieren bei allen Besucherinnen und Besuchern sowie Begleitpersonen das Vorliegen eines gültigen Zertifikats. Bei Notfällen und in Krisen- und Palliativsituationen führen sie bei nicht immunen Begleitpersonen einen Antigen-Schnelltest durch.
+<sup>2</sup> Die Institutionen kontrollieren bei allen Besucherinnen und Besuchern sowie Begleitpersonen das Vorliegen eines gültigen Zertifikats oder eines negativen Testergebnisses. Bei Notfällen und in Krisen- und Palliativsituationen führen sie bei nicht immunen Begleitpersonen einen Antigen-Schnelltest durch.
 
 ###### § 2 Angestellte von Institutionen des Gesundheitswesens
 
@@ -45,3 +45,4 @@ beschliesst:
 [^1]: OS 76, 341; Begründung siehe ABl 2021-09-29.
 [^2]: Inkrafttreten: 4. Oktober 2021. Die Verordnung gilt bis zum 24. Januar 2022.
 [^3]: SR 818.101.
+[^4]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 349; ABl 2021-10-08). In Kraft seit 11. Oktober 2021.
