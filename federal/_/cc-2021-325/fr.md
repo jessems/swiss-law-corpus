@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220124/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220124-fr-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 24 janvier 2022)
+du 4 juin 2021 (Etat le 25 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -685,7 +685,7 @@ Annexe 4
 La durée de validité, calculée à partir du prélèvement de l’échantillon, est de:
 
 - a. 72 heures pour le test PCR;
-- b. 24 heures pour le test rapide SARS-CoV-2 avec application par un professionnel;
+- b. 48 heures pour le test rapide SARS-CoV-2 avec application par un professionnel;
 - c. 24 heures pour les analyses immunologiques en laboratoires des antigènes au SARS-CoV-2.
 
 ## 3 Indications concernant le test effectué
