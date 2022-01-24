@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordinanza del 20 marzo 2020 sui provvedimenti in caso di perdita di guadagno in relazione con il coronavirus (COVID-19) (Ordinanza COVID-19 perdita di guadagno)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220101-it-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220125-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti in caso di perdita di guadagno in relazione con i
 
 (Ordinanza COVID-19 perdita di guadagno)
 
-del 20 marzo 2020 (Stato 1° gennaio 2022)
+del 20 marzo 2020 (Stato 25 gennaio 2022) (Stato 25 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -98,7 +98,7 @@ I lavoratori indipendenti ai sensi dell’articolo 12 LPGA e le persone di cui a
 
 <sup>1</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 1, il diritto nasce il quarto giorno successivo alla chiusura ordinata all’istituto o alla quarantena ordinata alla persona prevista per la custodia dei figli.
 
-<sup>2</sup> 2 Per gli aventi diritto di cui all’articolo 2 capoverso 1bis lettera a numero 2, il diritto nasce con l’inizio della quarantena dei contatti ordinata alla persona esercitante l’attività lucrativa o a suo figlio. Sono versate al massimo sette indennità giornaliere per caso di quarantena.[^25]
+<sup>2</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 1<sup>bis</sup> lettera a numero 2, il diritto nasce con l’inizio della quarantena dei contatti ordinata alla persona esercitante l’attività lucrativa o a suo figlio. Il diritto si estingue al termine della quarantena dei contatti ordinata.[^25]
 
 <sup>3</sup> Per gli aventi diritto di cui all’articolo 2 capoverso 3 o 3<sup>bis</sup>, il diritto nasce con l’inizio del provvedimento ordinato dalle autorità.[^26]
 
@@ -252,7 +252,7 @@ In deroga all’articolo 58 capoverso 1 LPGA[^49], i ricorsi contro decisioni de
 [^22]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^23]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
 [^24]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
-[^25]: Nuovo testo giusta il n. II dell’O del 27 gen. 2021 (Quarantena dei contatti e isolamento), in vigore dell’8 feb. 2021 (RU 2021 60).
+[^25]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022, in vigore dal 25 gen. 2022 (RU 2022 22).
 [^26]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^27]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^28]: RS 818.101.24

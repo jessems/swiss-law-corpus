@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220101-fr-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220125-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures en cas de pertes de gain <br>en lien avec le coro
 
 (Ordonnance sur les pertes de gain COVID-19)
 
-du 20 mars 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 mars 2020 (Etat le 25 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -98,7 +98,7 @@ Les personnes qui exercent une activité lucrative indépendante au sens de l’
 
 <sup>1</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1, le droit à l’allocation prend effet le quatrième jour suivant la fermeture ordonnée de l’institution ou la mesure de quarantaine ordonnée au tiers prévu pour assurer la garde de l’enfant.
 
-<sup>2</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 2, le droit à l’allocation prend effet dès le début de la mesure de quarantaine-contact ordonnée à la personne exerçant une activité lucrative ou à l’enfant. Sept indemnités journalières au plus sont versées par mesure de quarantaine.[^25]
+<sup>2</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 2, le droit à l’allocation prend effet dès le début de la mesure de quarantaine-contact ordonnée à la personne exerçant une activité lucrative ou à l’enfant. Le droit prend fin à la fin de la quarantaine-contact ordonnée.[^25]
 
 <sup>3</sup> Pour un ayant droit au sens de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend effet dès le début des mesures ordonnées par l’autorité.[^26]
 
@@ -252,7 +252,7 @@ En dérogation à l'art. 58, al. 1, LPGA[^49], les décisions et les décisions 
 [^22]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^23]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
-[^25]: Nouvelle teneur selon le ch. II de l’O du 27 janv. 2021 (Quarantaine-contact et isolement), en vigueur depuis le 8 fév. 2021 (RO 2021 60).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 25 janv. 2022 (RO 2022 22).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^28]: RS 818.101.24
