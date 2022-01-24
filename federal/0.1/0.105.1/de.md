@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2018-02-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20180208/de/xml/fedlex-data-admin-ch-eli-cc-2009-664-20180208-de-xml-1.xml"
+version: "2022-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2009-664-20220125-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Fakultativprotokoll <br>zum Übereinkommen gegen Folter und andere grausame, unm
 
 Abgeschlossen in New York am 18. Dezember 2002 <br>Von der Bundesversammlung genehmigt am 20. März 2009[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009 <br>In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 8. Februar 2018)
+(Stand am 25. Januar 2022)
 
 *Präambel*
 
@@ -339,10 +339,11 @@ Besuchen die Mitglieder des Unterausschusses für Prävention einen Vertragsstaa
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. Februar 2018
+Geltungsbereich am 25. Januar 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Afghanistan | 17. April | 2018 B | 17. Mai | 2018 |
 | Albanien | 1. Oktober | 2003 B | 22. Juni | 2006 |
 | Argentinien | 15. November | 2004 | 22. Juni | 2006 |
 | Armenien | 14. September | 2006 B | 14. Oktober | 2006 |
@@ -370,6 +371,7 @@ Geltungsbereich am 8. Februar 2018
 | Griechenland | 11. Februar | 2014 | 13. März | 2014 |
 | Guatemala | 9. Juni | 2008 | 9. Juli | 2008 |
 | Honduras | 23. Mai | 2006 | 22. Juni | 2006 |
+| Island | 20. Februar | 2019 | 22. März | 2019 |
 | Italien | 3. April | 2013 | 3. Mai | 2013 |
 | Kambodscha | 30. März | 2007 | 29. April | 2007 |
 | Kap Verde | 1. April | 2016 | 1. Mai | 2016 |
@@ -377,6 +379,7 @@ Geltungsbereich am 8. Februar 2018
 | Kirgisistan | 29. Dezember | 2008 B | 28. Januar | 2009 |
 | Kongo (Kinshasa) | 23. September | 2010 B | 23. Oktober | 2010 |
 | Kroatien | 25. April | 2005 | 22. Juni | 2006 |
+| Lettland | 10. Dezember | 2021 B | 9. Januar | 2022 |
 | Libanon | 22. Dezember | 2008 B | 21. Januar | 2009 |
 | Liberia | 22. September | 2004 B | 22. Juni | 2006 |
 | Liechtenstein | 3. November | 2006 | 3. Dezember | 2006 |
@@ -389,7 +392,6 @@ Geltungsbereich am 8. Februar 2018
 | Marokko | 24. November | 2014 B | 24. Dezember | 2014 |
 | Mauretanien | 3. Oktober | 2012 | 2. November | 2012 |
 | Mauritius | 21. Juni | 2005 B | 22. Juni | 2006 |
-| Mazedonien | 13. Februar | 2009 | 15. März | 2009 |
 | Mexiko | 11. April | 2005 | 22. Juni | 2006 |
 | Moldau | 24. Juli | 2006 | 23. August | 2006 |
 | Mongolei | 12. Februar | 2015 | 14. März | 2015 |
@@ -401,6 +403,7 @@ Geltungsbereich am 8. Februar 2018
 | Niederlande <sup>b</sup> | 28. September | 2010 | 28. Oktober | 2010 |
 | Niger | 7. November | 2014 B | 7. Dezember | 2014 |
 | Nigeria | 27. Juli | 2009 B | 26. August | 2009 |
+| Nordmazedonien | 13. Februar | 2009 | 15. März | 2009 |
 | Norwegen | 27. Juni | 2013 | 27. Juli | 2013 |
 | Österreich | 4. Dezember | 2012 | 3. Januar | 2013 |
 | Pakistan | 5. Juli | 2011 | 4. August | 2011 |
@@ -420,6 +423,7 @@ Geltungsbereich am 8. Februar 2018
 | Slowenien | 23. Januar | 2007 B | 22. Februar | 2007 |
 | Spanien | 4. April | 2006 | 22. Juni | 2006 |
 | Sri Lanka | 5. Dezember | 2017 B | 4. Januar | 2018 |
+| Südafrika | 20. Juni | 2019 | 20. Juli | 2019 |
 | Südsudan | 30. April | 2015 B | 30. Mai | 2015 |
 | Togo | 20. Juli | 2010 | 19. August | 2010 |
 | Tschechische Republik | 10. Juli | 2006 | 9. August | 2006 |
@@ -433,7 +437,7 @@ Geltungsbereich am 8. Februar 2018
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 10. November | 2016 |
 | Zypern | 29. April | 2009 | 29. Mai | 2009 |
 
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |
 |---|
 
 [^1]: Art. 1 Abs. 1 des BB vom 20. März 2009 (AS 2009 5443).
