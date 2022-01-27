@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV)"
 short: "AMZV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2001-517-20200701-de-xml-1.xml"
+version: "2022-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220128/de/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220128-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>des Schweizerischen Heilmittelinstituts <br>über die Anforderung
 
 (Arzneimittel-Zulassungsverordnung, AMZV)
 
-vom 9. November 2001 (Stand am 1. Juli 2020)
+vom 9. November 2001 (Stand am 28. Januar 2022)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -321,17 +321,17 @@ Die Swissmedic gibt eine Charge frei, wenn sie die zugelassenen Qualitätsspezif
 
 <sup>2</sup> Sie muss der Swissmedic auch den Rückruf einer von einer ausländischen Behörde freigegebenen Charge melden.
 
-<sup>3</sup> ...[^25]
+<sup>3</sup> …[^25]
 
-# 5a. Abschnitt:[^26] Änderungen nach den Artikeln 21–24 VAM
+# 5a. Abschnitt:[^26] Änderungen der Zulassung von Arzneimitteln<br>nach den Artikeln 21–24, 25a und 25b VAM[^27]
 
-###### Art. 22a Einstufung der Änderungen
+###### Art. 22a[^28] Einstufung der Änderungen
 
-Welche Änderungen in die einzelnen Kategorien nach den Artikeln 21–24 VAM[^27] fallen, welche Bedingungen gegebenenfalls erfüllt und welche Unterlagen jeweils eingereicht werden müssen, richtet sich nach Anhang 7.
+Welche Änderungen in die einzelnen Kategorien nach den Artikeln 21–24, 25*a* und 25*b* VAM[^29] fallen, welche Bedingungen gegebenenfalls erfüllt und welche Unterlagen jeweils eingereicht werden müssen, richtet sich nach den Anhängen 7 und 7*a*.
 
 ###### Art. 22b Sammelgesuche
 
-<sup>1</sup> Änderungen nach Artikel 21, 22 oder 23 VAM[^28] können als Sammelgesuch zusammen eingereicht werden, sofern es sich um die gleiche Änderung für mehrere Arzneimittel handelt und für alle die identische Dokumentation vorgelegt wird.
+<sup>1</sup> Änderungen nach den Artikeln 21–23, 25*a* und 25*b* VAM[^30] können als Sammelgesuch zusammen eingereicht werden, sofern es sich um die gleiche Änderung für mehrere Arzneimittel handelt und für alle die identische Dokumentation vorgelegt wird.[^31]
 
 <sup>2</sup> Sammelgesuche, die Änderungen der Fachinformation nach Anhang 4 Ziffer 3 Rubriken 4–16 oder, bei Tierarzneimitteln, nach Anhang 6 Rubriken 4–6 nach sich ziehen, sind nur zulässig, wenn es sich um Sammeltexte gemäss Absatz 4 handelt.
 
@@ -347,19 +347,19 @@ Welche Änderungen in die einzelnen Kategorien nach den Artikeln 21–24 VAM[^27
 
 <sup>3</sup> Sind für die Beurteilung der verschiedenen Änderungen unterschiedliche Fristen vorgesehen, so gilt für die Beurteilung des Mehrfachgesuchs die längste davon.
 
-# 6. Abschnitt: Übergangs- und Schlussbestimmungen[^29]
+# 6. Abschnitt: Übergangs- und Schlussbestimmungen[^32]
 
 ###### Art. 23 Inspektionen
 
 <sup>1</sup> Die Swissmedic kann jederzeit produktespezifische Inspektionen durchführen, wenn es dies für erforderlich erachtet.
 
-<sup>2</sup> Die Durchführung von Inspektionen im Ausland und die Befugnisse der Inspektorinnen und Inspektoren richten sich nach den Artikeln 60 Absätze 2 und 3 und 62 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^30].
+<sup>2</sup> Die Durchführung von Inspektionen im Ausland und die Befugnisse der Inspektorinnen und Inspektoren richten sich nach den Artikeln 60 Absätze 2 und 3 und 62 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^33].
 
-###### Art. 23a[^31]
+###### Art. 23a[^34]
 
-###### Art. 23b[^32]
+###### Art. 23b[^35]
 
-###### Art. 23c[^33] Übergangsbestimmung zur Änderung vom 7. September 2018
+###### Art. 23c[^36] Übergangsbestimmung zur Änderung vom 7. September 2018
 
 <sup>1</sup> Die Anpassungen der Texte auf Behältern und Packungsmaterialien sowie in der Fachinformation und in der Packungsbeilage an die neuen Anforderungen vom 1. Januar 2019 müssen spätestens mit der nächsten Erneuerung der Zulassung bei der Swissmedic beantragt werden. Die angepassten Packungselemente und Texte der Arzneimittelinformation sind der Swissmedic vor oder mit dem Gesuch um Erneuerung der Zulassung als separates Gesuch einzureichen.
 
@@ -465,7 +465,7 @@ Anhang 1a
   die Bezeichnung, die folgenden Kriterien zu entsprechen hat:
   - 1. Bei Einzelmitteln sind ausschliesslich der im betreffenden Fachgebiet gebräuchliche Name des Wirkstoffs (Nomenklatur gemäss anerkannter homöopathischer oder anthroposophischer oder gemmotherapeutischer Fachliteratur; in Klammern kann, falls diese nicht identisch ist, die Angabe der Bezeichnung gemäss HAB, Ph. F oder Pharmakopöe folgen) sowie die jeweilige Potenz anzugeben.
   - 2. Bei Komplexmitteln ist ausschliesslich der im betreffenden Fachgebiet gebräuchliche Name mindestens eines Hauptbestandteils, ergänzt um einen entsprechenden Zusatz wie «comp» oder «Komplex» zu verwenden; eine Namensgleichheit mit anderen Komplexmitteln derselben Therapierichtung (Homöopathie, anthroposophische Medizin bzw. Gemmotherapie) und derselben Zulassungsinhaberin mit nicht identischer Zusammensetzung ist nicht zulässig.
-  - 3. Bei Schüsslersalzen sind ausschliesslich die lateinische Bezeichnung des Ausgangsstoffs inkl. der entsprechenden Salz-Nummer nach Anhang 7 KPAV[^34] (Liste SC) zu verwenden sowie die jeweilige Potenz anzugeben;
+  - 3. Bei Schüsslersalzen sind ausschliesslich die lateinische Bezeichnung des Ausgangsstoffs inkl. der entsprechenden Salz-Nummer nach Anhang 7 KPAV[^37] (Liste SC) zu verwenden sowie die jeweilige Potenz anzugeben;
 - b. der dem Arzneimittel entsprechende Zusatz «homöopathisches» oder «homöopathisch-spagyrisches oder spagyrisches Arzneimittel» bzw. «anthroposophisches Arzneimittel» oder «Arzneimittel auf Grundlage anthroposophischer Erkenntnis» bzw. «biochemisches Arzneimittel nach Dr. Schüssler» oder «Biochemie» oder «Funktionsmittel nach Dr. Schüssler» oder «Biochemische Mineralstoffe Dr. Schüssler» oder «Arzneimittel der Gemmotherapie»;
 - c. die Darreichungsform und die Mengenangabe des Inhalts der Einzelpackung;
 - d. bei Tierarzneimitteln: die Zieltierart oder die Angabe «ad us. vet.» sowie gegebenenfalls die Absetzfristen;
@@ -534,7 +534,7 @@ Anhang 1b
   - f. die Zulassungsinhaberin mit Firma und Sitz gemäss Handelsregistereintrag;
   - g. das Kennzeichen für jede Herstellungsserie (Chargennummer);
   - h. die medizinisch unerlässlichen Angaben für die korrekte Anwendung (z. B. «nur zum äusserlichen Gebrauch»);
-  - i. die in Anhang 9 KPAV[^35] (Liste TAS) für den jeweiligen Stoff aufgeführten und allfällige weitere bekannte Anwendungsbeschränkungen, Maximaldosierungen und Warnhinweise;
+  - i. die in Anhang 9 KPAV[^38] (Liste TAS) für den jeweiligen Stoff aufgeführten und allfällige weitere bekannte Anwendungsbeschränkungen, Maximaldosierungen und Warnhinweise;
   - j. der Fixtext: «Zur Individualtherapie, Anwendung und Dosierung gemäss Vorgabe der beratenden Fachperson»;
   - k. das offene Verfalldatum, der Lagerungshinweis und, soweit nötig, die Aufbrauchfrist nach Anbruch der Packung;
   - l. die Zulassungsnummer.
@@ -596,7 +596,7 @@ Anhang 3a
 
 (Art. 14*b*)
 
-# Pharmazeutische Hilfsstoffe von besonderem Interesse[^36]
+# Pharmazeutische Hilfsstoffe von besonderem Interesse[^39]
 
 Anhang 4
 
@@ -620,7 +620,7 @@ Anhang 4
 
 <sup>7</sup> Die zur Kennzeichnung von Arzneimitteln unter zusätzlicher Überwachung vorgeschriebenen Angaben nach Artikel 14*a* müssen vor Ziffer 3 Rubrik 1 aufgenommen werden. Die Grösse des auf der Spitze stehenden gleichseitigen schwarzen Dreiecks muss proportional zur Schriftgrösse des darauf folgenden Vermerks und erläuternden Kurztexts sein, wobei die Seiten des Dreiecks mindestens 5 mm lang sein müssen.
 
-<sup>8</sup> Der gestützt auf Artikel 17*b* Absatz 5 der Verordnung vom 22. Juni 2006[^37] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
+<sup>8</sup> Der gestützt auf Artikel 17*b* Absatz 5 der Verordnung vom 22. Juni 2006[^40] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
 
 ## 2 Veröffentlichung
 
@@ -675,7 +675,7 @@ Anhang 5.1
 
 <sup>8</sup> Die zur Kennzeichnung von Arzneimitteln unter zusätzlicher Überwachung vorgeschriebenen Angaben nach Artikel 14*a* müssen vor Ziffer 3 Rubrik 1 aufgenommen werden. Die Grösse des auf der Spitze stehenden gleichseitigen schwarzen Dreiecks muss proportional zur Schriftgrösse des darauf folgenden Vermerks und erläuternden Kurztexts sein, wobei die Seiten des Dreiecks mindestens 5 mm lang sein müssen.
 
-<sup>9</sup> Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 der Verordnung vom 22. Juni 2006[^38] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
+<sup>9</sup> Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 der Verordnung vom 22. Juni 2006[^41] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
 
 <sup>10</sup> Bei Arzneimitteln nach Artikel 14 Absatz 1 Buchstaben a<sup>ter</sup> und a<sup>quater</sup> HMG wird auf den Hinweis nach Ziffer 3 Rubrik 16 verzichtet.
 
@@ -688,21 +688,21 @@ Die Texte sind in der von der Swissmedic vorgesehenen Form zu veröffentlichen.
 | Reihenfolge | Titel/Fixtext |
 |---|---|
 | 1. | **«Information für Patientinnen und Patienten»** Für verschreibungspflichtige Arzneimittel: «Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie das Arzneimittel einnehmen bzw. anwenden. Dieses Arzneimittel ist Ihnen persönlich verschrieben worden, und Sie dürfen es nicht an andere Personen weitergeben. Auch wenn diese die gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden. Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später nochmals lesen.» Für nicht verschreibungspflichtige Arzneimittel: «Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige Informationen. Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Verschreibung in der Apotheke oder Drogerie bezogen. Wenden Sie das Arzneimittel gemäss Packungsbeilage beziehungsweise nach Anweisung des Arztes, Apothekers (oder Drogisten*) bzw. der Ärztin, Apothekerin (oder Drogistin*) an, um den grössten Nutzen zu haben. Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später nochmals lesen.» * nur bei Präparaten der Abgabekategorie D |
-| 2. | ... (Name des Präparates) |
-| 3. | **«Was ist ... und wann wird es angewendet?»** Bei verschreibungspflichtigen Arzneimitteln: «Auf Verschreibung des Arztes oder der Ärztin» |
-| 4. | **«Was sollte dazu beachtet werden?»** Hinweis für Diabetiker: «Dieses Arzneimittel enthält **...** g verwertbare Kohlenhydrate pro Einzeldosis» |
-| 5. | **«Wann darf ... nicht eingenommen/ angewendet werden?»** Falls keine Kontraindikationen bekannt sind, ist folgende Formulierung zu wählen: «Bis heute sind keine Anwendungseinschränkungen bekannt.» |
-| 6. | «Wann ist bei der Einnahme / Anwendung von ... Vorsicht geboten?» Bei Arzneimitteln, die einen Hilfsstoff von besonderem Interesse enthalten: Hinweise gemäss Anhang 3a. Falls zutreffend: «Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!» Falls keine Vorsichtsmassnahmen erforderlich sind, ist folgende Formulierung zu wählen: «Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen zu befolgen.» «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin oder Apothekerin (Drogistin*), wenn Sie – an andern Krankheiten leiden,– Allergien haben oder– andere Arzneimittel (auch selbst gekaufte!) einnehmen (oder äusserlich anwenden<sup>1</sup>)»* nur bei Präparaten der Abgabekategorie D<sup>1</sup> *bei Externa und in spezifischen Fällen* |
-| 7. | **«Darf ... während einer Schwangerschaft oder in der Stillzeit <br>eingenommen/angewendet werden?»** Falls zutreffend: «Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*) bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.» * nur bei Präparaten der Abgabekategorie D |
-| 8. | **«Wie verwenden Sie ...?»** Bei verschreibungspflichtigen Arzneimitteln: «Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder<br>Apothekerin.» Bei nicht verschreibungspflichtigen Arzneimitteln: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt oder von der Ärztin verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker (oder Drogisten*) bzw. mit Ihrer Ärztin,<br>Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
-| 9. | «Welche Nebenwirkungen kann ... haben?» «Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind. » Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu wählen: «Für **...** sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.» «Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
-| 10. | «Was ist ferner zu beachten?» «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP› bezeichneten Datum verwendet werden.»<sup>1</sup> Lagerungshinweis. Kinderwarnung. «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).<sup>2</sup> Diese Personen verfügen über die ausführliche Fachinformation.» * nur bei Präparaten der Abgabekategorie D<sup>1</sup> *Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «ve**r**wendbar bis ...» aufgedruckt ist.*<sup>2</sup> *Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine Patie**n**teninformation haben.* |
-| 11. | «Was ist in *...* enthalten?» Wirkstoffe *(Kurzbezeichnung in den drei Amtssprachen. Darreichungsform und Wirkstoff mit Mengenangabe pro Einheit.)* Hilfsstoffe *(**Kurzbezeichnung in den drei Amtssprachen inkl. E**‑Nummer.)* |
+| 2. | … (Name des Präparates) |
+| 3. | **«Was ist … und wann wird es angewendet?»** Bei verschreibungspflichtigen Arzneimitteln: «Auf Verschreibung des Arztes oder der Ärztin» |
+| 4. | **«Was sollte dazu beachtet werden?»** Hinweis für Diabetiker: «Dieses Arzneimittel enthält **…** g verwertbare Kohlenhydrate pro Einzeldosis» |
+| 5. | **«Wann darf … nicht eingenommen/ angewendet werden?»** Falls keine Kontraindikationen bekannt sind, ist folgende Formulierung zu wählen: «Bis heute sind keine Anwendungseinschränkungen bekannt.» |
+| 6. | «Wann ist bei der Einnahme / Anwendung von … Vorsicht geboten?» Bei Arzneimitteln, die einen Hilfsstoff von besonderem Interesse enthalten: Hinweise gemäss Anhang 3a. Falls zutreffend: «Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!» Falls keine Vorsichtsmassnahmen erforderlich sind, ist folgende Formulierung zu wählen: «Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen zu befolgen.» «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin oder Apothekerin (Drogistin*), wenn Sie – an andern Krankheiten leiden,– Allergien haben oder– andere Arzneimittel (auch selbst gekaufte!) einnehmen (oder äusserlich anwenden<sup>1</sup>)»* nur bei Präparaten der Abgabekategorie D<sup>1</sup> *bei Externa und in spezifischen Fällen* |
+| 7. | **«Darf … während einer Schwangerschaft oder in der Stillzeit <br>eingenommen/angewendet werden?»** Falls zutreffend: «Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*) bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.» * nur bei Präparaten der Abgabekategorie D |
+| 8. | **«Wie verwenden Sie …?»** Bei verschreibungspflichtigen Arzneimitteln: «Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder<br>Apothekerin.» Bei nicht verschreibungspflichtigen Arzneimitteln: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt oder von der Ärztin verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker (oder Drogisten*) bzw. mit Ihrer Ärztin,<br>Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
+| 9. | «Welche Nebenwirkungen kann … haben?» «Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind. » Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu wählen: «Für **…** sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.» «Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
+| 10. | «Was ist ferner zu beachten?» «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP› bezeichneten Datum verwendet werden.»<sup>1</sup> Lagerungshinweis. Kinderwarnung. «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).<sup>2</sup> Diese Personen verfügen über die ausführliche Fachinformation.» * nur bei Präparaten der Abgabekategorie D<sup>1</sup> *Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «ve**r**wendbar bis …» aufgedruckt ist.*<sup>2</sup> *Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine Patie**n**teninformation haben.* |
+| 11. | «Was ist in *…* enthalten?» Wirkstoffe *(Kurzbezeichnung in den drei Amtssprachen. Darreichungsform und Wirkstoff mit Mengenangabe pro Einheit.)* Hilfsstoffe *(**Kurzbezeichnung in den drei Amtssprachen inkl. E**‑Nummer.)* |
 | 12. | **«Zulassungsnummer»** Zulassungsnummer (Swissmedic) |
-| 13. | **«Wo erhalten Sie ...? Welche Packungen sind erhältlich?»** – «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»– «In Apotheken nur gegen ärztliche Verschreibung.»– «In Apotheken ohne ärztliche Verschreibung.»– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.» |
+| 13. | **«Wo erhalten Sie …? Welche Packungen sind erhältlich?»** – «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»– «In Apotheken nur gegen ärztliche Verschreibung.»– «In Apotheken ohne ärztliche Verschreibung.»– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.» |
 | 14. | **«Zulassungsinhaberin»** (Firma und Sitz gemäss Handelsregisterauszug) Kann auch im Anschluss an die drei Sprachversionen der PI aufgeführt werden |
 | 15. | **«Herstellerin»***(fakultativ)* |
-| 16. | **«Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.»** |
+| 16. | **«Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.»** |
 
 Anhang 5.2
 
@@ -724,7 +724,7 @@ Anhang 5.2
 
 <sup>6</sup> Erläuternde Angaben zu den unter Ziffer 3 genannten Rubriken sind nur zulässig, soweit sie mit der Anwendung des Arzneimittels in direktem Zusammenhang stehen, für die gesundheitliche Aufklärung wichtig sind und den anderen Angaben nicht widersprechen.
 
-<sup>7</sup> Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 VAZV[^39] von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
+<sup>7</sup> Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 VAZV[^42] von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
 
 ## 2 Veröffentlichung
 
@@ -736,24 +736,24 @@ Die Texte sind in der von der Swissmedic vorgesehenen Form zu veröffentlichen.
 |---|---|
 | 1. | **«Information für Patientinnen und Patienten»** Für verschreibungspflichtige Arzneimittel: «Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie das Arzneimittel einnehmen bzw. anwenden. Dieses Arzneimittel ist Ihnen persönlich verschrieben worden, und Sie dürfen es nicht an andere Personen weitergeben. Auch wenn diese die gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden. Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später nochmals lesen.» |
 |  | Für nicht verschreibungspflichtige Arzneimittel: «Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige Informationen. Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Verschreibung in der Apotheke (oder Drogerie*) bezogen. Wenden Sie das Arzneimittel gemäss Packungsbeilage beziehungsweise nach<br>Anweisung des Arztes, des Apothekers (oder Drogisten*) bzw. der Ärztin, der Apothekerin (oder Drogistin*) an, um den grössten Nutzen zu haben. Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später nochmals lesen.» * nur bei Präparaten der Abgabekategorie D |
-| 2a. | ... (Name des Präparates), galenische Form |
+| 2a. | … (Name des Präparates), galenische Form |
 | 2b. | **«Homöopathisches Arzneimittel (Homöopathisch-spagyrisches Arzneimittel, Spagyrisches Arzneimittel)»***oder* **«Anthroposophisches Arzneimittel»** ***oder*****«Arzneimittel auf Grundlage anthroposophischer Erkenntnis»***oder* **«Biochemisches Arzneimittel nach Dr. Schüssler»** Erwähnung von 2b fakultativ, wenn gleichzeitig Bestandteil von 2a |
-| 3. | «Wann wird ... angewendet?» Für verschreibungspflichtige Arzneimittel: «Gemäss homöopathischem Arzneimittelbild kann ... auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für ... angewendet werden.» «Gemäss dem Therapieprinzip der Spagyrik kann ... auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für ... angewendet werden.» «Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann ... auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für ... angewendet werden.» «Gemäss dem biochemischen Therapieprinzip nach Dr. Schüssler kann ... auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für ... angewendet werden.» Für nicht verschreibungspflichtige Arzneimittel: «Gemäss homöopathischem Arzneimittelbild kann ... bei/zur/für ... angewendet werden.» «Gemäss dem Therapieprinzip der Spagyrik kann ... bei/zur/für ... angewendet werden.» «Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann ... bei/zur/für ... angewendet werden.» «Gemäss dem biochemischen Therapieprinzip nach Dr. Schüssler kann ... bei/zur/für ... angewendet werden.» Für nach Art. 25 Abs. 2 KPAV zugelassene Arzneimittel: «Gemäss homöopathischem Arzneimittelbild (gemäss dem Therapieprinzip der Spagyrik, gemäss der anthroposophischen Menschen- und Naturerkenntnis, gemäss dem biochemischen Therapieprinzip nach Dr. Schüssler) wird ... individuell, d.h., auf die Bedürfnisse des jeweiligen Patienten bzw. der jeweiligen Patientin abgestimmt, angewendet. Eine Angabe, bei welchen Krankheiten und Beschwerden das vorliegende Arzneimittel angewendet werden kann, ist daher nicht möglich.» |
+| 3. | «Wann wird … angewendet?» Für verschreibungspflichtige Arzneimittel: «Gemäss homöopathischem Arzneimittelbild kann … auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für … angewendet werden.» «Gemäss dem Therapieprinzip der Spagyrik kann … auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für … angewendet werden.» «Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann … auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für … angewendet werden.» «Gemäss dem biochemischen Therapieprinzip nach Dr. Schüssler kann … auf Verschreibung Ihres Arztes oder Ihrer Ärztin bei/zur/für … angewendet werden.» Für nicht verschreibungspflichtige Arzneimittel: «Gemäss homöopathischem Arzneimittelbild kann … bei/zur/für … angewendet werden.» «Gemäss dem Therapieprinzip der Spagyrik kann … bei/zur/für … angewendet werden.» «Gemäss der anthroposophischen Menschen- und Naturerkenntnis kann … bei/zur/für … angewendet werden.» «Gemäss dem biochemischen Therapieprinzip nach Dr. Schüssler kann … bei/zur/für … angewendet werden.» Für nach Art. 25 Abs. 2 KPAV zugelassene Arzneimittel: «Gemäss homöopathischem Arzneimittelbild (gemäss dem Therapieprinzip der Spagyrik, gemäss der anthroposophischen Menschen- und Naturerkenntnis, gemäss dem biochemischen Therapieprinzip nach Dr. Schüssler) wird … individuell, d.h., auf die Bedürfnisse des jeweiligen Patienten bzw. der jeweiligen Patientin abgestimmt, angewendet. Eine Angabe, bei welchen Krankheiten und Beschwerden das vorliegende Arzneimittel angewendet werden kann, ist daher nicht möglich.» |
 | 4. | **«Was sollte dazu beachtet werden?»** |
-|  | «Wenn Ihnen Ihr Arzt oder Ihre Ärztin andere Arzneimittel verschrieben hat, fragen Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder Apothekerin, ob ... gleichzeitig eingenommen/angewendet werden darf.» |
-|  | Hinweis für Diabetiker: «Dieses Arzneimittel enthält ... g verwertbare Kohlenhydrate pro Einzeldosis» |
-| 5./6. | «Wann darf ... nicht oder nur mit Vorsicht eingenommen / angewendet werden?» Bei homöopathischen und anthroposophischen Arzneimitteln, die einen Hilfsstoff von besonderem Interesse enthalten: Hinweise gemäss Anhang 3a Falls zutreffend: «Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!» Bei verschreibungspflichtigen Arzneimitteln, für die keine Daten zu Kindern und Jugendlichen vorliegen: «Bei Kindern und Jugendlichen unter 18 Jahren soll ... nicht angewendet werden.» Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden sind: «Bis heute sind keine Anwendungseinschränkungen bekannt. Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.» «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*), wenn Sie – an andern Krankheiten leiden,– Allergien haben oder– andere Arzneimittel (auch selbst gekaufte!) einnehmen (oder äusserlich anwenden<sup>1</sup>)»* nur bei Präparaten der Abgabekategorie D<sup>1</sup> *bei Externa und in spezifischen Fällen* |
-| 7. | **«Darf ... während einer Schwangerschaft oder in der Stillzeit <br>eingenommen/angewendet werden?»** |
+|  | «Wenn Ihnen Ihr Arzt oder Ihre Ärztin andere Arzneimittel verschrieben hat, fragen Sie Ihren Arzt oder Apotheker bzw. Ihre Ärztin oder Apothekerin, ob … gleichzeitig eingenommen/angewendet werden darf.» |
+|  | Hinweis für Diabetiker: «Dieses Arzneimittel enthält … g verwertbare Kohlenhydrate pro Einzeldosis» |
+| 5./6. | «Wann darf … nicht oder nur mit Vorsicht eingenommen / angewendet werden?» Bei homöopathischen und anthroposophischen Arzneimitteln, die einen Hilfsstoff von besonderem Interesse enthalten: Hinweise gemäss Anhang 3a Falls zutreffend: «Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!» Bei verschreibungspflichtigen Arzneimitteln, für die keine Daten zu Kindern und Jugendlichen vorliegen: «Bei Kindern und Jugendlichen unter 18 Jahren soll … nicht angewendet werden.» Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden sind: «Bis heute sind keine Anwendungseinschränkungen bekannt. Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.» «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*), wenn Sie – an andern Krankheiten leiden,– Allergien haben oder– andere Arzneimittel (auch selbst gekaufte!) einnehmen (oder äusserlich anwenden<sup>1</sup>)»* nur bei Präparaten der Abgabekategorie D<sup>1</sup> *bei Externa und in spezifischen Fällen* |
+| 7. | **«Darf … während einer Schwangerschaft oder in der Stillzeit <br>eingenommen/angewendet werden?»** |
 |  | Falls zutreffend: «Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*) bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.» [tab]* nur bei Präparaten der Abgabekategorie D Vorbehalten bleiben in Einzelfällen, z.B. alkoholhaltige Arzneimittel, strengere Hinweise |
-| 8. | «Wie verwenden Sie ...?» Bei verschreibungspflichtigen Arzneimitteln: «Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt oder Apotheker oder mit Ihrer Ärztin oder Apothekerin.» Bei verschreibungspflichtigen Injektionspräparaten, die vom Arzt oder der Ärztin direkt angewendet werden: «Dosierung / Anwendung: ...» Bei verschreibungspflichtigen Arzneimitteln, für die keine Daten zu Kindern und Jugendlichen vorliegen: «Dosierung für Erwachsene / Anwendung bei Erwachsenen: ...» «Für Kinder und Jugendliche wurden die Anwendung und die Sicherheit von ... bisher nicht geprüft.» Bei nicht verschreibungspflichtigen Arzneimitteln: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt oder von der Ärztin verschriebene Dosierung. Wenn bei der Behandlung eines Kleinkindes / Kindes die gewünschte Besserung nicht eintritt, ist mit ihm ein Arzt oder eine Ärztin aufzusuchen. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker (oder Drogisten*) oder mit Ihrer Ärztin, Apothekerin (oder Drogistin*).» Bei nicht verschreibungspflichtigen Arzneimitteln, sofern aufgrund eines bestimmten Anwendungsgebiets oder Stoffs Angaben zur Altersgruppe der Kinder und Jugendlichen gemacht oder diese ausgeschlossen werden: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt oder von der Ärztin verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker oder Drogisten oder mit Ihrer Ärztin, Apothekerin oder Drogistin.» |
-| 9. | «Welche Nebenwirkungen kann ... haben?» «Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind.» Für homöopathische Arzneimittel: «Bei Einnahme von homöopathischen Arzneimitteln können sich die Beschwerden vorübergehend verschlimmern (Erstverschlimmerung). Bei andauernder Verschlechterung setzen Sie ... ab und informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).» Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu wählen: «Für ... sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.» «Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin<br>(oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
-| 10. | «Was ist ferner zu beachten?» «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP› bezeichneten Datum verwendet werden.»<sup>1</sup> Lagerungshinweis. Kinderwarnung. «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Diese Personen verfügen über die ausführliche Fachinformation<sup>2</sup>.» * nur bei Präparaten der Abgabekategorie D<sup>1</sup> *Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «verwendbar bis ...» aufgedruckt ist.*<sup>2</sup> *Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine Patie**n**teninformation haben.* |
-| 11. | «Was ist in ... enthalten?» *Wirkstoffe:*Bezeichnung der wirksamen Bestandteile in den drei Amtssprachen. In begründeten Fällen kann die neulateinische Deklaration verwendet werden. Darreichungsform und Wirkstoff mit Mengenangabe pro Einheit. Falls zutreffend: Hilfsstoffe *(**Kurzbezeichnung in den drei Amtssprachen**inkl. E**‑Nummern)* |
+| 8. | «Wie verwenden Sie …?» Bei verschreibungspflichtigen Arzneimitteln: «Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt oder Apotheker oder mit Ihrer Ärztin oder Apothekerin.» Bei verschreibungspflichtigen Injektionspräparaten, die vom Arzt oder der Ärztin direkt angewendet werden: «Dosierung / Anwendung: …» Bei verschreibungspflichtigen Arzneimitteln, für die keine Daten zu Kindern und Jugendlichen vorliegen: «Dosierung für Erwachsene / Anwendung bei Erwachsenen: …» «Für Kinder und Jugendliche wurden die Anwendung und die Sicherheit von … bisher nicht geprüft.» Bei nicht verschreibungspflichtigen Arzneimitteln: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt oder von der Ärztin verschriebene Dosierung. Wenn bei der Behandlung eines Kleinkindes / Kindes die gewünschte Besserung nicht eintritt, ist mit ihm ein Arzt oder eine Ärztin aufzusuchen. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker (oder Drogisten*) oder mit Ihrer Ärztin, Apothekerin (oder Drogistin*).» Bei nicht verschreibungspflichtigen Arzneimitteln, sofern aufgrund eines bestimmten Anwendungsgebiets oder Stoffs Angaben zur Altersgruppe der Kinder und Jugendlichen gemacht oder diese ausgeschlossen werden: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt oder von der Ärztin verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker oder Drogisten oder mit Ihrer Ärztin, Apothekerin oder Drogistin.» |
+| 9. | «Welche Nebenwirkungen kann … haben?» «Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind.» Für homöopathische Arzneimittel: «Bei Einnahme von homöopathischen Arzneimitteln können sich die Beschwerden vorübergehend verschlimmern (Erstverschlimmerung). Bei andauernder Verschlechterung setzen Sie … ab und informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).» Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu wählen: «Für … sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.» «Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) bzw. Ihre Ärztin, Apothekerin<br>(oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
+| 10. | «Was ist ferner zu beachten?» «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP› bezeichneten Datum verwendet werden.»<sup>1</sup> Lagerungshinweis. Kinderwarnung. «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Diese Personen verfügen über die ausführliche Fachinformation<sup>2</sup>.» * nur bei Präparaten der Abgabekategorie D<sup>1</sup> *Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «verwendbar bis …» aufgedruckt ist.*<sup>2</sup> *Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine Patie**n**teninformation haben.* |
+| 11. | «Was ist in … enthalten?» *Wirkstoffe:*Bezeichnung der wirksamen Bestandteile in den drei Amtssprachen. In begründeten Fällen kann die neulateinische Deklaration verwendet werden. Darreichungsform und Wirkstoff mit Mengenangabe pro Einheit. Falls zutreffend: Hilfsstoffe *(**Kurzbezeichnung in den drei Amtssprachen**inkl. E**‑Nummern)* |
 | 12. | **«Zulassungsnummer»** Zulassungsnummer (Swissmedic) |
-| 13. | **«Wo erhalten Sie ...? Welche Packungen sind erhältlich?»** – «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»– «In Apotheken nur gegen ärztliche Verschreibung.»– «In Apotheken ohne ärztliche Verschreibung.»– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.» |
+| 13. | **«Wo erhalten Sie …? Welche Packungen sind erhältlich?»** – «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»– «In Apotheken nur gegen ärztliche Verschreibung.»– «In Apotheken ohne ärztliche Verschreibung.»– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.» |
 | 14. | **«Zulassungsinhaberin»** (Firma und Sitz gemäss Handelsregisterauszug) Kann auch im Anschluss an die drei Sprachversionen der PI aufgeführt werden. |
 | 15. | **«Herstellerin»***(fakultativ)* |
-| 16. | **«Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.»** |
+| 16. | **«Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.»** |
 
 Anhang 5.3
 
@@ -775,7 +775,7 @@ Anhang 5.3
 
 <sup>6</sup> Erläuternde Angaben zu den unter Ziffer 4 genannten Rubriken sind nur zulässig, soweit sie mit der Anwendung des Arzneimittels in direktem Zusammenhang stehen, für die gesundheitliche Aufklärung wichtig sind und den anderen Angaben nicht widersprechen.
 
-<sup>7</sup> Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 VAZV[^40] von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
+<sup>7</sup> Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 VAZV[^43] von der Swissmedic vorgegebene Pflichthinweis muss vor Ziffer 3 Rubrik 1 aufgenommen werden.
 
 ## 2 Ausnahmen
 
@@ -792,30 +792,30 @@ Die Texte sind in der von der Swissmedic vorgesehenen Form zu veröffentlichen.
 | 1. | «Information für Patientinnen und Patienten» Für verschreibungspflichtige Arzneimittel: «Lesen Sie diese Packungsbeilage sorgfältig, bevor Sie das Arzneimittel einnehmen bzw. anwenden. Dieses Arzneimittel ist Ihnen persönlich verschrieben worden, und Sie dürfen es nicht an andere Personen weitergeben. Auch wenn diese die gleichen Krankheitssymptome haben wie Sie, könnte ihnen das Arzneimittel schaden. Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später nochmals lesen.» |
 |  | Für nicht verschreibungspflichtige Arzneimittel: «Lesen Sie diese Packungsbeilage sorgfältig, denn sie enthält wichtige Informationen. Dieses Arzneimittel haben Sie entweder persönlich von Ihrem Arzt oder Ihrer Ärztin verschrieben erhalten, oder Sie haben es ohne ärztliche Verschreibung in der Apotheke oder Drogerie bezogen. Wenden Sie das Arzneimittel gemäss Packungsbeilage beziehungsweise nach Anweisung des Arztes, Apothekers (oder Drogisten*) bzw. der Ärztin, Apothekerin (oder Drogistin*) an, um den grössten Nutzen zu haben. |
 |  | Bewahren Sie die Packungsbeilage auf, Sie wollen sie vielleicht später nochmals lesen.» * nur bei Präparaten der Abgabekategorie D |
-| 2a. | ... (Name des Präparates), galenische Form |
+| 2a. | … (Name des Präparates), galenische Form |
 | 2*b*. | «Pflanzliches Arzneimittel» Erwähnung von 2b fakultativ, wenn gleichzeitig Bestandteil von 2a |
-| 3. | «Was ist ... und wann wird es angewendet?» |
-|  | Wenn pharmakologische Eigenschaften aufgezählt werden sollen und kein klinisch kontrollierter Wirksamkeitsnachweis besteht:– «*(den enthaltenen Pflanzen)*werden traditionsgemäss ...*(z.B. har**n**treibende)* Eigenschaften zugeschrieben.»– «*(Name des Präparates)*... wird verwendet bei ...» |
-|  | Wenn ein klinisch kontrollierter Wirksamkeitsnachweis besteht, können die Eigenschaften der Pflanzen resp. des Präparates in folgender Weise erwähnt werden:– «*(die enthaltenen Pflanzen)* wirken bei ...»[tab]«*(Präparat XY)* wirkt bei ...» |
+| 3. | «Was ist … und wann wird es angewendet?» |
+|  | Wenn pharmakologische Eigenschaften aufgezählt werden sollen und kein klinisch kontrollierter Wirksamkeitsnachweis besteht:– «*(den enthaltenen Pflanzen)*werden traditionsgemäss …*(z.B. har**n**treibende)* Eigenschaften zugeschrieben.»– «*(Name des Präparates)*… wird verwendet bei …» |
+|  | Wenn ein klinisch kontrollierter Wirksamkeitsnachweis besteht, können die Eigenschaften der Pflanzen resp. des Präparates in folgender Weise erwähnt werden:– «*(die enthaltenen Pflanzen)* wirken bei …»[tab]«*(Präparat XY)* wirkt bei …» |
 |  | Bei verschreibungspflichtigen Arzneimitteln: «Auf Verschreibung des Arztes oder der Ärztin.» |
-| 4. | «Was sollte dazu beachtet werden?» Hinweis für Diabetiker: «Dieses Arzneimittel enthält ... g verwertbare Kohlenhydrate pro Einzeldosis» |
-| 5./6. | «Wann darf ... nicht oder nur mit Vorsicht eingenommen / angewendet werden?» Bei pflanzlichen Arzneimitteln, die einen Hilfsstoff von besonderem Interesse enthalten: Hinweise gemäss Anhang 3a. Falls zutreffend: «Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!» Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden sind: «Bis heute sind keine Anwendungseinschränkungen bekannt. Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.» «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*), wenn Sie – an andern Krankheiten leiden,– Allergien haben oder– andere Arzneimittel (auch selbst gekaufte!) einnehmen (oder äusserlich anwenden<sup>1</sup>).»* nur bei Präparaten der Abgabekategorie D<sup>1</sup> *bei Externa und in spezifischen Fällen* |
-| 7. | «Darf ... während einer Schwangerschaft oder in der Stillzeit <br>eingenommen/angewendet werden?» |
+| 4. | «Was sollte dazu beachtet werden?» Hinweis für Diabetiker: «Dieses Arzneimittel enthält … g verwertbare Kohlenhydrate pro Einzeldosis» |
+| 5./6. | «Wann darf … nicht oder nur mit Vorsicht eingenommen / angewendet werden?» Bei pflanzlichen Arzneimitteln, die einen Hilfsstoff von besonderem Interesse enthalten: Hinweise gemäss Anhang 3a. Falls zutreffend: «Dieses Arzneimittel kann die Reaktionsfähigkeit, die Fahrtüchtigkeit und die Fähigkeit, Werkzeuge oder Maschinen zu bedienen, beeinträchtigen!» Falls weder Kontraindikationen noch Vorsichtsmassnahmen vorhanden sind: «Bis heute sind keine Anwendungseinschränkungen bekannt. Bei bestimmungsgemässem Gebrauch sind keine besonderen Vorsichtsmassnahmen notwendig.» «Informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*), wenn Sie – an andern Krankheiten leiden,– Allergien haben oder– andere Arzneimittel (auch selbst gekaufte!) einnehmen (oder äusserlich anwenden<sup>1</sup>).»* nur bei Präparaten der Abgabekategorie D<sup>1</sup> *bei Externa und in spezifischen Fällen* |
+| 7. | «Darf … während einer Schwangerschaft oder in der Stillzeit <br>eingenommen/angewendet werden?» |
 |  | Falls zutreffend: «Aufgrund der bisherigen Erfahrungen ist bei bestimmungsgemässer Anwendung kein Risiko für das Kind bekannt. Systematische wissenschaftliche Untersuchungen wurden aber nie durchgeführt. Vorsichtshalber sollten Sie während der Schwangerschaft und Stillzeit möglichst auf Arzneimittel verzichten oder den Arzt, Apotheker (oder Drogisten*) bzw. die Ärztin, Apothekerin (oder Drogistin*) um Rat fragen.» * nur bei Präparaten der Abgabekategorie D |
 |  | Vorbehalten bleiben in Einzelfällen, z.B. alkoholhaltige Arzneimittel, strengere Hinweise |
-| 8. | «Wie verwenden Sie ...?» |
+| 8. | «Wie verwenden Sie …?» |
 |  | Bei verschreibungspflichtigen Arzneimitteln: «Ändern Sie nicht von sich aus die verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt oder Apotheker bzw. mit Ihrer Ärztin oder<br>Apothekerin.» |
 |  | Bei nicht verschreibungspflichtigen Arzneimitteln: «Halten Sie sich an die in der Packungsbeilage angegebene oder vom Arzt bzw. von der Ärztin verschriebene Dosierung. Wenn Sie glauben, das Arzneimittel wirke zu schwach oder zu stark, so sprechen Sie mit Ihrem Arzt, Apotheker (oder Drogisten*) bzw. mit Ihrer Ärztin,<br>Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
-| 9. | «Welche Nebenwirkungen kann ... haben?» «Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind.» Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu wählen: «Für ... sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.» «Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
-| 10. | «Was ist ferner zu beachten?» «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP› bezeichneten Datum verwendet werden.»<sup>1</sup> Lagerungshinweis. Kinderwarnung. «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).<sup>2</sup> Diese Personen verfügen über die ausführliche Fachinformation.» * nur bei Präparaten der Abgabekategorie D<sup>1</sup> *Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «ve**r**wendbar bis ...» aufgedruckt ist.*<sup>2</sup> *Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine Patie**n**teninformation haben.* |
-| 11. | «Was ist in ... enthalten?» Bezeichnung der pflanzlichen wirksamen Bestandteile in den drei Amtssprachen. Darreichungsform und Wirkstoff mit Mengenangabe pro Einheit. Die neulateinische Deklaration kann auf Antrag in begründeten Fällen verwendet werden. Falls zutreffend: Hilfsstoffe *(**Kurzbezeichnung in den drei Amtssprachen**inkl. E**‑Nummern)* |
+| 9. | «Welche Nebenwirkungen kann … haben?» «Wenn Sie Nebenwirkungen bemerken, wenden Sie sich an Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*). Dies gilt insbesondere auch für Nebenwirkungen, die nicht in dieser Packungsbeilage angegeben sind.» Falls keine Nebenwirkungen bekannt sind, ist folgende Formulierung zu wählen: «Für … sind bisher bei bestimmungsgemässem Gebrauch keine Nebenwirkungen beobachtet worden.» «Wenn Sie dennoch Nebenwirkungen beobachten, informieren Sie Ihren Arzt, Apotheker (oder Drogisten*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).» * nur bei Präparaten der Abgabekategorie D |
+| 10. | «Was ist ferner zu beachten?» «Das Arzneimittel darf nur bis zu dem auf dem Behälter mit ‹EXP› bezeichneten Datum verwendet werden.»<sup>1</sup> Lagerungshinweis. Kinderwarnung. «Weitere Auskünfte erteilt Ihnen Ihr Arzt, Apotheker (oder Drogist*) oder Ihre Ärztin, Apothekerin (oder Drogistin*).<sup>2</sup> Diese Personen verfügen über die ausführliche Fachinformation.» * nur bei Präparaten der Abgabekategorie D<sup>1</sup> *Dieser Hinweis entfällt, wenn auf dem Behälter der Vermerk «ve**r**wendbar bis …» aufgedruckt ist.*<sup>2</sup> *Der Satz betreffend Fachinformation entfällt bei Präparaten, die nur eine Patie**n**teninformation haben.* |
+| 11. | «Was ist in … enthalten?» Bezeichnung der pflanzlichen wirksamen Bestandteile in den drei Amtssprachen. Darreichungsform und Wirkstoff mit Mengenangabe pro Einheit. Die neulateinische Deklaration kann auf Antrag in begründeten Fällen verwendet werden. Falls zutreffend: Hilfsstoffe *(**Kurzbezeichnung in den drei Amtssprachen**inkl. E**‑Nummern)* |
 | 12. | «Zulassungsnummer» Zulassungsnummer (Swissmedic) |
-| 13. | «Wo erhalten Sie ...? Welche Packungen sind erhältlich?» |
+| 13. | «Wo erhalten Sie …? Welche Packungen sind erhältlich?» |
 |  | – «In Apotheken gegen ärztliche Verschreibung, die nur zum einmaligen Bezug berechtigt.»– «In Apotheken nur gegen ärztliche Verschreibung.»– «In Apotheken ohne ärztliche Verschreibung.»– «In Apotheken und Drogerien, ohne ärztliche Verschreibung.» |
 | 14. | «Zulassungsinhaberin» |
 |  | (Firma und Sitz gemäss Handelsregisterauszug) Kann auch im Anschluss an die drei Sprachversionen der PI aufgeführt werden |
 | 15. | «Herstellerin» *(fakultativ)* |
-| 16. | «Diese Packungsbeilage wurde im ... (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.» |
+| 16. | «Diese Packungsbeilage wurde im … (Monat/Jahr) letztmals durch die Arzneimittelbehörde (Swissmedic) geprüft.» |
 
 Anhang 5.4
 
@@ -825,7 +825,7 @@ Anhang 5.4
 
 ## 1 Allgemeine Hinweise
 
-- 1.1 Als Patienteninformation für asiatische Arzneimittel ohne Indikation, die gestützt auf Artikel 31 KPAV[^41] gemeldet werden, muss der unter Ziffer 2 aufgeführte Fixtext erstellt werden und in den drei Amtssprachen verfügbar sein.
+- 1.1 Als Patienteninformation für asiatische Arzneimittel ohne Indikation, die gestützt auf Artikel 31 KPAV[^44] gemeldet werden, muss der unter Ziffer 2 aufgeführte Fixtext erstellt werden und in den drei Amtssprachen verfügbar sein.
 - 1.2 Sofern die Angaben nach Anhang 1*b* Ziffer 1.1 Buchstaben h–j weder auf dem zur Abgabe bestimmten Behälter noch auf einer äusseren Packung angebracht werden können, muss der Fixtext um diese Angaben ergänzt oder mit diesen Angaben präzisiert werden. Die Patienteninformation muss der Packung dreisprachig beiliegen.
 - 1.3 In den anderen Fällen kann der Fixtext entweder der Packung dreisprachig beiliegen oder dem Patienten oder der Patientin von der abgabeberechtigten Person in der jeweils benötigten Sprache ausgehändigt werden.
 - 1.4 Die Schriftgrösse der Patienteninformation darf nicht kleiner sein als 8‑Punkt.
@@ -893,7 +893,7 @@ Anhang 6
 - 1.1 Die Textentwürfe müssen der Swissmedic in einer der drei Amtssprachen eingereicht werden. Änderungsanträge müssen entsprechend gekennzeichnet und referenziert sein. Für mehrere Darreichungsformen können Sammeltexte erstellt werden, sofern die eindeutige Zuordnung der Information gewährleistet ist.
 - 1.2 Die definitive Fassung der Arzneimittelinformation muss der Swissmedic in einer der drei Amtssprachen vorgelegt werden. Die Schriftgrösse darf nicht kleiner sein als 7-Punkt.
 - 1.3 Die Swissmedic kann gestatten, dass einzelne Rubriken weggelassen werden, wenn dazu keine Angaben notwendig sind.
-- 1.4 Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 der Verordnung vom 22. Juni 2006[^42] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) von der Swissmedic vorgegebene Pflichthinweis muss jeweils vor Rubrik 1 der Fachinformation und der Packungsbeilage aufgenommen werden.
+- 1.4 Der gestützt auf die Artikel 17*b* Absatz 5, 17*c* Absatz 3 und 17*d* Absatz 3 der Verordnung vom 22. Juni 2006[^45] über die vereinfachte Zulassung von Arzneimitteln und die Zulassung von Arzneimitteln im Meldeverfahren (VAZV) von der Swissmedic vorgegebene Pflichthinweis muss jeweils vor Rubrik 1 der Fachinformation und der Packungsbeilage aufgenommen werden.
 
 ## 2 Deklaration von Wirkstoffen und pharmazeutischen Hilfsstoffen
 
@@ -983,7 +983,13 @@ Anhang 7
 
 (Art. 22*a*)
 
-# Liste der Änderungen nach den Artikeln 21−24 VAM[^43]
+# Liste der Änderungen bei Humanarzneimitteln nach den Artikeln 21−24 VAM[^46]
+
+Anhang 7a
+
+(Art. 22*a*)
+
+# Liste der Änderungen bei Tierarzneimitteln nach den Artikeln 25a und 25b VAM[^47]
 
 Anhang 8 und 9
 
@@ -1013,20 +1019,24 @@ Anhang 8 und 9
 [^24]: Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3621).
 [^25]: Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3621).
 [^26]: Eingefügt durch Ziff. I der V des Institutsrats vom 12. Sept. 2002 (AS 2002 3660). Fassung gemäss Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3621).
-[^27]: SR 812.212.21
-[^28]: SR 812.212.21
-[^29]: Fassung gemäss Ziff. I der V des Institutsrats vom 3. Juni 2002, in Kraft seit 1. Juli 2002 (AS 2002 2502).
-[^30]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^31]: Eingefügt durch Ziff. I der V des Institutsrats vom 3. Juni 2002 (AS 2002 2502). Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 5651).
-[^32]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012 (AS 2012 5651). Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3621).
-[^33]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3621).
-[^34]: SR 812.212.24
-[^35]: SR 812.212.24
-[^36]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^37]: SR 812.212.23
-[^38]: SR 812.212.23
-[^39]: SR 812.212.23
+[^27]: Fassung gemäss Ziff. I der V des Institutsrats vom 12. Jan. 2022, in Kraft seit 28. Jan. 2022 (AS 2022 17).
+[^28]: Fassung gemäss Ziff. I der V des Institutsrats vom 12. Jan. 2022, in Kraft seit 28. Jan. 2022 (AS 2022 17).
+[^29]: SR 812.212.21
+[^30]: SR 812.212.21
+[^31]: Fassung gemäss Ziff. I der V des Institutsrats vom 12. Jan. 2022, in Kraft seit 28. Jan. 2022 (AS 2022 17).
+[^32]: Fassung gemäss Ziff. I der V des Institutsrats vom 3. Juni 2002, in Kraft seit 1. Juli 2002 (AS 2002 2502).
+[^33]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^34]: Eingefügt durch Ziff. I der V des Institutsrats vom 3. Juni 2002 (AS 2002 2502). Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 5651).
+[^35]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2012 (AS 2012 5651). Aufgehoben durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 3621).
+[^36]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3621).
+[^37]: SR 812.212.24
+[^38]: SR 812.212.24
+[^39]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
 [^40]: SR 812.212.23
-[^41]: SR 812.212.24
+[^41]: SR 812.212.23
 [^42]: SR 812.212.23
-[^43]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^43]: SR 812.212.23
+[^44]: SR 812.212.24
+[^45]: SR 812.212.23
+[^46]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^47]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
