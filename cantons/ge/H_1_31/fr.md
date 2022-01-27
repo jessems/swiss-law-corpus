@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 lang: "fr"
-version: "2021-03-04"
-source: "https://www.lexfind.ch/tolv/201475/fr"
+version: "2022-01-28"
+source: "https://www.lexfind.ch/tolv/220679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32030"
 format: "pdf"
 ---
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 
-Texte en vigueur
-Dernières modifications au 4 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 28 janvier 2022
 
 Loi sur les taxis et les voitures de
 transport avec chauffeur
@@ -70,11 +71,11 @@ entreprise, quelle que soit sa forme juridique, est liée avec un ou plusieurs c
 travail au sens de l'article 319 du code des obligations ou de l'article 10 de la loi fédérale sur la partie
 générale du droit des assurances sociales, du 6 octobre 2000, ou met une ou plusieurs voitures à la
 disposition d'un ou plusieurs chauffeurs employés ou indépendants;
-d) « diffuseur de courses » : toute personne physique ou toute entreprise, quelle que soit sa forme juridique,
-qui sert d’intermédiaire entre le client et le transporteur par le biais de moyens de transmission
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
+d) « diffuseur de courses » : toute personne physique ou toute entreprise, quelle que soit sa forme juridique,
+qui sert d’intermédiaire entre le client et le transporteur par le biais de moyens de transmission
 téléphoniques, informatiques ou autres pour offrir au client l’accès au transporteur et pour transmettre au
 transporteur un ordre de course.
 
@@ -144,13 +145,14 @@ Art. 9
 Obligation générale de s'annoncer
 1 Les diffuseurs de courses ont l'obligation de s'annoncer auprès de l'autorité cantonale compétente.
 2 Les diffuseurs de courses doivent avoir leur domicile, respectivement leur siège, en Suisse.
+Source SILGENEVE PUBLIC, 2
+
+rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 
 Section 4
 
 Limitation du nombre de taxis
-silgeneve, 2
 
-rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 Art. 10
 Principe
 1 Les voitures de taxis sont au bénéfice d'une autorisation d'usage accru du domaine public. Chaque
@@ -212,12 +214,12 @@ du domaine public.
 reconnaissance de leur permis ou de leur autorisation. Seules les conditions d'octroi de la carte professionnelle
 qui n'ont pas été contrôlées par l'autorité du lieu de provenance peuvent être examinées. Le Conseil d'Etat
 définit une procédure simple, rapide et gratuite pour la reconnaissance.
-3 L'exercice régulier de la profession de chauffeur de taxi dans le canton de Genève nécessite l'obtention d'une
-autorisation d'usage accru du domaine public, selon les modalités prévues aux articles 10 et suivants.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
+3 L'exercice régulier de la profession de chauffeur de taxi dans le canton de Genève nécessite l'obtention d'une
 
+autorisation d'usage accru du domaine public, selon les modalités prévues aux articles 10 et suivants.
 Art. 14
 Offreurs étrangers
 Les offreurs de services de taxis et de voitures de transport avec chauffeur établis à l’étranger sont soumis aux
@@ -284,8 +286,7 @@ Art. 19
 Droits et obligations spécifiques aux taxis
 
 Utilisation du domaine public
-
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 1 Tout taxi bénéficiant d’une autorisation conformément à la présente loi et en service dispose d’un droit d’usage
@@ -352,7 +353,7 @@ nouvelles immatriculations de voitures de transport avec chauffeur.
 Art. 24
 
 Moyens de paiement
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 1 Les chauffeurs de voitures de transport avec chauffeur et les entreprises exploitant un tel service doivent
@@ -422,7 +423,7 @@ Art. 30
 Tenue d'un registre
 1 Tout diffuseur de courses doit tenir à jour un registre contenant les informations utiles relatives :
 a) aux chauffeurs et aux entreprises de transport avec lesquels il collabore;
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 b) aux voitures dont les chauffeurs et les entreprises de transport font usage.
@@ -496,7 +497,7 @@ Art. 34
 
 Obligation de collaborer
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 1 Les personnes et entreprises régies par la présente loi sont tenues de prêter leur concours lors des contrôles
@@ -560,7 +561,7 @@ manque d'organisation de l'entreprise. Dans ce cas, l'amende sera d'au moins 1 0
 4 Lorsque la violation de la loi ou de ses dispositions d'exécution a permis au contrevenant de réaliser indûment
 une part de chiffre d'affaires, le montant de l'amende prononcée à l'encontre du bénéficiaire correspond au
 moins à cette part. En dérogation à l'alinéa 3, la personne morale est sanctionnée lorsqu'elle est le bénéficiaire
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 final de ces montants, sans préjudice de l'amende qui peut être prononcée contre la personne physique à
@@ -569,8 +570,8 @@ applicables.
 5 Pour fixer la quotité de l'amende, outre les seuils prévus par le présent article, l'autorité tient compte
 notamment de la gravité de la faute, des antécédents et de leur gravité, ainsi que des gains ou des économies
 réalisés grâce au comportement incriminé.
-6 L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal sur le point de départ de
-la prescription sont applicables à titre de droit cantonal supplétif.
+6 L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal suisse, du 21 décembre
+1937, sur le point de départ de la prescription sont applicables à titre de droit cantonal supplétif.
 
 Chapitre VII
 
@@ -630,7 +631,7 @@ Permis de service public
 voient délivrer un nombre correspondant d'autorisations d'usage accru du domaine public au sens de la
 présente loi, et conservent la titularité de leurs numéros d’immatriculation, pour autant qu'ils poursuivent leur
 activité de chauffeur de taxi, respectivement d'entreprise proposant un service de taxis. La taxe annuelle prévue
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE H 1 31: Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC)
 par l'article 11A est due pro rata temporis de l'année en cours, à compter de la date d'entrée en vigueur de la
@@ -665,14 +666,16 @@ les démarches administratives de mise en conformité des documents officiels in
 parties à la cession.
 4 La cession de l'autorisation éteint définitivement toute prétention, du cédant ou du cessionnaire, au paiement
 du montant compensatoire de la taxe unique au sens de la loi sur les taxis et limousines, du 21 janvier 2005.
-Art. 48(3) Dérogation temporaire à l'article 11A, alinéa 1
+Art. 48(3) Dérogations temporaires à l'article 11A, alinéa 1(5)
 1 En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et
 de distance sociale en vue de contenir et d'atténuer l'épidémie du coronavirus, à laquelle la Suisse est
 confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée en contrepartie du droit d'usage accru
 du domaine public est supprimée.
 2 Les montants versés à ce titre sont restitués aux ayants droit concernés.
 3 Vu la persistance de l'épidémie du coronavirus en 2021, la taxe annuelle 2021 prélevée en contrepartie du
-droit d'usage accru du domaine public est supprimée. L'alinéa 2 est applicable pour le surplus. (4)
+droit d'usage accru du domaine public est supprimée. L'alinéa 2 est applicable pour le surplus.(4)
+Modification du 28 janvier 2022
+4 Au vu de la situation sanitaire, la taxe annuelle pour l'année 2022 est supprimée. (5)
 
 RSG
 H 1 31
@@ -686,6 +689,7 @@ Modifications :
 2. n.t. : 19/1 phr. 1, 19/1b, 19/1c
 3. n. : 48
 4. n. : 48/3
+5. n. : 48/4; n.t. : 48 (note)
 
 Date
 d'adoption
@@ -701,10 +705,12 @@ vigueur
 23.03.2018
 05.06.2020
 04.03.2021
+28.01.2022
 
 01.07.2017
 19.05.2018
 05.06.2020
 04.03.2021
+28.01.2022
 
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
