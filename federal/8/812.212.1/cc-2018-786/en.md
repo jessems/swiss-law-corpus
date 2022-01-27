@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/786"
 title: "Ordinance of 14 November 2018 on Licensing in the Medicinal Products Sector (Medicinal Products Licensing Ordinance, MPLO)"
 short: "MPLO"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2018-786-20200101-en-xml-1.xml"
+version: "2022-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/786/20220128/en/xml/fedlex-data-admin-ch-eli-cc-2018-786-20220128-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Licensing in the Medicinal Products Sector
 
 (Medicinal Products Licensing Ordinance, MPLO)
 
-of 14 November 2018 (Status as of 1 January 2020)
+of 14 November 2018 (Status as of 28 January 2022)
 
 The Swiss Federal Council,
 
@@ -64,7 +64,7 @@ In this Ordinance:
 - l. *wholesale trade* means all activities relating to the paid or unpaid transferring or provision of medicinal products – from acquisition, stockage, storage, offering and advertising to the supply of medicinal products – to persons authorised to trade in them, process them, dispense them or use them in a professional capacity;
 - m. *import* means all the activities listed under letter l relating to the transport of medicinal products into Switzerland;
 - n. *export* means all the activities listed under letter l relating to the transport of medicinal products out of Switzerland;
-- o. *technical release* means the decision taken on completion of manufacture or of a step in the manufacturing process confirming that the batch in question conforms to the requirements of internal or external clients in terms of composition, manufacturing procedure, specifications and quality and was manufactured in compliance with the rules of Good Manufacturing Practice (GMP) as shown in Annex 1 or 2.
+- o. *technical release* means the decision taken on completion of manufacture or of a step in the manufacturing process confirming that the batch in question conforms to the requirements of internal or external clients in terms of composition, manufacturing procedure, specifications and quality and was manufactured in compliance with the rules of Good Manufacturing Practice (GMP[^3]) as shown in Annex 1 or 2.
 
 # Chapter 2 Establishment Licences
 
@@ -188,7 +188,7 @@ Any person who applies for a licence to trade wholesale in medicinal products or
 - a. an analysis sample sufficient for two complete release analyses is kept of each batch of a medicinal product released onto the market;
 - b. an inspection sample is available for each batch of a medicinal product;
 - c. general and batch-specific documentation of the manufacture of a medicinal product, including documentation of its technical release and testing, is available;
-- d. a person is appointed for pharmacovigilance who has the appropriate specialist knowledge and is in charge of reporting adverse drug reactions in accordance with Articles 61 and 65 of the Therapeutic Products Ordinance of 21 September 2018[^3] (TPO);
+- d. a person is appointed for pharmacovigilance who has the appropriate specialist knowledge and is in charge of reporting adverse drug reactions in accordance with Articles 61 and 65 of the Therapeutic Products Ordinance of 21 September 2018[^4] (TPO);
 - e. the requirements described in Article 13 have been fulfilled.
 
 <sup>2</sup> The person described in paragraph 1 letter d need not be on the staff of the company; however, their responsibilities must in all cases be described in writing.
@@ -214,7 +214,7 @@ They check whether:
 - a. a valid batch certificate issued by the manufacturer is available and whether the batch was manufactured in conformity with the GMP rules described in Annex 1;
 - b. the batch in question fulfils the requirements of the authorisation;
 - c. the conditions described in Articles 11 and 12 have been fulfilled; and
-- d. the entire supply chain is in conformity with the authorisation and the GDP rules described in Annex 4.
+- d. the entire supply chain is in conformity with the authorisation and the GDP[^5] rules described in Annex 4.
 
 <sup>3</sup> Swissmedic may specify additional checks.
 
@@ -228,7 +228,7 @@ If ready-to-use medicinal products are manufactured in a State with which Switze
 
 <sup>1</sup> Holders of a licence under Article 11 bear responsibility for the activities they carry out.
 
-<sup>2</sup> The import, export and wholesale trading of ready-to-use medicinal products must conform to the GDP rules described in Annex 4. These rules also apply by analogy to veterinary medicinal products and non-ready-to-use medicinal products.
+<sup>2</sup> The import, export and wholesale trading of medicinal products must conform to the GDP rules described in Annex 4.[^6]
 
 ###### Art. 16 Mandatory documentation
 
@@ -263,7 +263,7 @@ Licence holders must keep the following documents in particular in order to ensu
 
 <sup>2</sup>
 
-To obtain a licence in accordance with Article 12 paragraphs 1 and 3, the Responsible Person must also fulfil the following requirements and tasks:[^4]
+To obtain a licence in accordance with Article 12 paragraphs 1 and 3, the Responsible Person must also fulfil the following requirements and tasks:[^7]
 
 - a. The Responsible Person must possess a degree in pharmacology and the necessary experience in the manufacture of ready-to-use medicinal products. If the person can prove sufficient knowledge and experience in the medicinal products sector, Swissmedic may also recognise other professional qualifications for this job.
 - b. In granting market release, the Responsible Person ensures that each batch is not placed on the Swiss market until all the applicable conditions of Articles 11–13 have been fulfilled and the entire supply chain is in conformity with the authorisation and the GDP rules.
@@ -405,7 +405,7 @@ Any person applying for a licence to collect blood for transfusion or the manufa
 
 <sup>2</sup> The Responsible Person must be a doctor and have the appropriate technical knowledge.
 
-<sup>3</sup> This person has an obligation to report adverse drug reactions in accordance with Articles 61 and 65 TPO[^5].
+<sup>3</sup> This person has an obligation to report adverse drug reactions in accordance with Articles 61 and 65 TPO[^8].
 
 <sup>4</sup> Swissmedic may also recognise persons with other professional qualifications as Responsible Persons, provided they possess sufficient knowledge and experience.
 
@@ -446,7 +446,7 @@ Persons in the following categories are not permitted to donate blood:
 
 <sup>2</sup> Swissmedic may specify technical requirements and particulars in relation to the tests and test procedures.
 
-<sup>3</sup> When tests are being carried out on blood or labile blood products intended for transfusion or to manufacture medicinal products, the rules of good practice must be adhered to in accordance with Annex 1 of the Ordinance of 29 April 2015[^6] on Microbiological Laboratories.
+<sup>3</sup> When tests are being carried out on blood or labile blood products intended for transfusion or to manufacture medicinal products, the rules of good practice must be adhered to in accordance with Annex 1 of the Ordinance of 29 April 2015[^9] on Microbiological Laboratories.
 
 ###### Art. 32 Procedure in the event of a positive test result
 
@@ -464,7 +464,7 @@ Persons in the following categories are not permitted to donate blood:
 
 ###### Art. 34 Labelling
 
-<sup>1</sup> Blood and labile blood products and the corresponding blood samples must be labelled in accordance with the rules of GMP and good practice in accordance with Annex 1 of the Ordinance of 29 April 2015[^7] on Microbiological Laboratories.
+<sup>1</sup> Blood and labile blood products and the corresponding blood samples must be labelled in accordance with the rules of GMP and good practice in accordance with Annex 1 of the Ordinance of 29 April 2015[^10] on Microbiological Laboratories.
 
 <sup>2</sup> In the case of autologous transfusion, the label must also bear the name of the donor and the label must be signed by the autologous donor immediately before blood collection.
 
@@ -538,7 +538,7 @@ The licence is granted if:
 
 <sup>2</sup> Swissmedic shall suspend the substantive assessment of the application if criminal proceedings are pending against a Responsible Person in accordance with Articles 5, 6, 17, 18, 23 or 26, as a result of which Swissmedic concludes that the conditions for adequate technical supervision are no longer fulfilled.
 
-<sup>3</sup> If a Responsible Person is under investigation for infringing the TPA or the Narcotics Act of 3 October 1951[^8] in criminal proceedings, Swissmedic may suspend the corresponding licence.
+<sup>3</sup> If a Responsible Person is under investigation for infringing the TPA or the Narcotics Act of 3 October 1951[^11] in criminal proceedings, Swissmedic may suspend the corresponding licence.
 
 <sup>4</sup> It may demand an extract from the criminal records relating to the Responsible Person's.
 
@@ -633,7 +633,7 @@ Individuals may import ready-to-use medicinal products that are not authorised i
 - a. medicinal products which contain genetically modified organisms,
 - b. immunological medicinal products for use in livestock;
 - c. vaccines, toxins and sera for veterinary usage;
-- d. transplant products within the meaning of the Transplantation Ordinance of 16 March 2007[^9] which have been genetically modified.
+- d. transplant products within the meaning of the Transplantation Ordinance of 16 March 2007[^12] which have been genetically modified.
 
 ###### Art. 49 Import of non-authorised ready-to-use medicinal products by professionals
 
@@ -667,7 +667,7 @@ Treating physicians with a cantonal professional licence may import small quanti
 
 <sup>6</sup> They must keep a record of the check described in paragraph 5 and of the time when the check was carried out and the import took place, and the nature, number and intended use of the imported human medicinal products.
 
-<sup>7</sup> The import of medicinal products for animals by medical professionals is subject to Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 2004[^10].
+<sup>7</sup> The import of medicinal products for animals by medical professionals is subject to Article 7 of the Veterinary Medicinal Products Ordinance of 18 August 2004[^13].
 
 ###### Art. 50 Medicinal products that can be used for capital punishment
 
@@ -682,7 +682,7 @@ A licence as described in paragraphs 1 and 2 may be granted provided the applica
 - a. confirms to Swissmedic that, following investigations, there is no evidence that the medicinal products in question will be used for capital punishment; and
 - b. submits a declaration by the customer stating that the medicinal products will not be used by the customer or by third parties for capital punishment.
 
-<sup>4</sup> Swissmedic publishes a list of medicinal products that can be used for capital punishment It takes into account valid EU law, in particular the delegated acts and implementing acts adopted by the European Commission on the basis of Council Regulation (EC) No. 1236/2005[^11].
+<sup>4</sup> Swissmedic publishes a list of medicinal products that can be used for capital punishment It takes into account valid EU law, in particular the delegated acts and implementing acts adopted by the European Commission on the basis of Council Regulation (EC) No. 1236/2005[^14].
 
 ###### Art. 51 Transit
 
@@ -720,7 +720,7 @@ A temporary licence to use medicinal products in accordance with Article 9*b* pa
 
 ###### Art. 54 Preconditions
 
-<sup>1</sup> The sponsor notifies Swissmedic of all major changes affecting the medicinal product or its usage by analogy with Article 34 paragraph 3 of the Ordinance of 20 September 2013[^12] on Clinical Trials.
+<sup>1</sup> The sponsor notifies Swissmedic of all major changes affecting the medicinal product or its usage by analogy with Article 34 paragraph 3 of the Ordinance of 20 September 2013[^15] on Clinical Trials.
 
 <sup>2</sup> The sponsor notifies Swissmedic of all adverse reactions and events in accordance with Article 59 TPA.
 
@@ -875,12 +875,12 @@ Annex 1
 
 - 1.
   The following guidelines apply as rules of Good Manufacturing Practice (GMP):
-  - a. Commission Directive 2003/94/EC of 8 October 2003[^13] laying down the principles and guidelines of Good Manufacturing Practice in respect of medicinal products for human use and investigational medicinal products for human use;
-  - b. Commission Directive 91/412/EEC of 23 July 1991[^14] laying down the principles and guidelines of Good Manufacturing Practice for veterinary medicinal products;
-  - c. Guide to Good Manufacturing Practice for medicinal products for human use and medicinal products for veterinary use of the European Commission (EudraLex, Volume 4)[^15];
-  - d. Principles and Guidelines for Good Manufacturing Practice in accordance with the Convention for the mutual recognition of inspections in respect of the manufacture of pharmaceutical products of 8 October 1970[^16].
-- 2. *Special provisions for medicated feedingstuffs:* Council Directive 90/167/EEC of 26 March 1990[^17] laying down the conditions governing the preparation, placing on the market and use of medicated feedingstuffs in the Community.
-- 3. *Special provisions for blood and blood products:* The Guidelines for Good Practice described in the annex to Recommendation R (95) 15 of the Council of Europe of 12 October 1995[^18] on the preparation, use and quality assurance of blood components.
+  - a. Commission Directive 2003/94/EC of 8 October 2003[^16] laying down the principles and guidelines of Good Manufacturing Practice in respect of medicinal products for human use and investigational medicinal products for human use;
+  - b. Commission Directive 91/412/EEC of 23 July 1991[^17] laying down the principles and guidelines of Good Manufacturing Practice for veterinary medicinal products;
+  - c. Guide to Good Manufacturing Practice for medicinal products for human use and medicinal products for veterinary use of the European Commission (EudraLex, Volume 4)[^18];
+  - d. Principles and Guidelines for Good Manufacturing Practice in accordance with the Convention for the mutual recognition of inspections in respect of the manufacture of pharmaceutical products of 8 October 1970[^19].
+- 2. *Special provisions for medicated feedingstuffs:* Council Directive 90/167/EEC of 26 March 1990[^20] laying down the conditions governing the preparation, placing on the market and use of medicated feedingstuffs in the Community.
+- 3. *Special provisions for blood and blood products:* The Guidelines for Good Practice described in the annex to Recommendation R (95) 15 of the Council of Europe of 12 October 1995[^21] on the preparation, use and quality assurance of blood components.
 
 Annex 2
 
@@ -888,7 +888,7 @@ Annex 2
 
 # Rules of Good Manufacturing Practice for medicinal products in small quantities
 
-The provisions of Chapters 20.1 and 20.2 of the Pharmacopoea Helvetica[^19] (Ph. Helv.) apply as rules of Good Manufacturing Practice for small quantities of medicinal products.
+The provisions of Chapters 20.1 and 20.2 of the Pharmacopoea Helvetica[^22] (Ph. Helv.) apply as rules of Good Manufacturing Practice for small quantities of medicinal products.
 
 Annex 3
 
@@ -963,15 +963,19 @@ The risk factor should always be calculated for a particular medicinal product. 
 
 Annex 4
 
-(Art. 13 para. 2 let. d, 15 para. 2, 17 para. 2, 45 let. d)
+(Art. 13 para. 2 let. d, 15 para. 2, 17 para. 2, 20 para. 3, 45 let. d, 49 para. 5)
 
 # International rules of Good Distribution Practice
 
 The following guidelines apply as rules of Good Distribution Practice (GDP):
 
-- a. European Commission Guidelines of 5 November 2013[^20] on Good Distribution Practice of medicinal products for human use;
-- b. *Special provisions for active pharmaceutical ingredients:* Guide to Good Manufacturing Practice for medicinal products for human use and medicinal products for veterinary use of the European Commission (EudraLex, Volume 4) Part II[^21];
-- c. *Special provisions for medicated feedingstuffs:* Council Directive 90/167/ EEC[^22] laying down the conditions governing the preparation, placing on the market and use of medicated feedingstuffs in the Community.
+- a. European Commission Guidelines of 5 November 2013[^23] on Good Distribution Practice of medicinal products for human use;
+- b. Implementing Regulation (EU) 2021/1248<sup>[^24]</sup>;
+- c.
+  Special provisions for active pharmaceutical ingredients:
+  - 1. European Commission Guidelines of 19 March 2015[^25] on principles of Good Distribution Practice of active substances for medicinal products for human use,
+  - 2. Implementing Regulation (EU) 2021/1280[^26];
+- c. *Special provisions for medicated feedingstuffs:* by analogy with Regulation (EU) 2019/4[^27].
 
 Annex 5
 
@@ -981,7 +985,7 @@ Annex 5
 
 ## 1 Evaluation of donor suitability
 
-Recommendation R (95) of the Council of Europe of 12 October 1995[^23] (incl. Appendices) on the Preparation, Use and Quality Assurance of Blood Components.
+Recommendation R (95) of the Council of Europe of 12 October 1995[^28] (incl. Appendices) on the Preparation, Use and Quality Assurance of Blood Components.
 
 ## 2 Test procedure requirements
 
@@ -1060,36 +1064,41 @@ Annex 8
 
 I
 
-The Medicinal Products Licensing Ordinance of 17 October 2001[^24] is repealed.
+The Medicinal Products Licensing Ordinance of 17 October 2001[^29] is repealed.
 
 II
 
 The ordinances listed below are amended as follows:
 
-... [^25]
+... [^30]
 
 [^1]: SR 812.21
 [^2]: SR 810.211
-[^3]: SR 812.212.21
-[^4]: Correction of 28 May 2019 (AS 2019 1605).
-[^5]: SR 812.212.21
-[^6]: SR 818.101.32
-[^7]: SR 818.101.32
-[^8]: SR 812.121
-[^9]: SR 810.211
-[^10]: SR 812.212.27
-[^11]: Council Regulation (EC) No 1236/2005 of 27 June 2005 concerning trade in certain goods which could be used for capital punishment, torture or other cruel, inhuman or degrading treatment or punishment; OJ L 200 of 30.07.2005 p. 1.
-[^12]: SR 810.305
-[^13]: OJ L 262 of 14.10.2003, p. 22.
-[^14]: OJ L 228 of 17.8.1991, p. 70.
-[^15]: The text of the guidelines can be obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch or downloaded from: https://ec.europa.eu/health/documents/eudralex/vol-4_en.
-[^16]: SR 0.812.101 The text of these principles and guidelines can be obtained from the PIC/S-Secretariat, case postale 5695, CH-1211 Geneva 11, or downloaded from www.picscheme.org.
-[^17]: OJ L 92 of 7.4.1990, p. 42.
-[^18]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusion-guide.
-[^19]: The Pharmacopoea Helvetica is published by Swissmedic and can be obtained from FOBL, Distribution of Federal Publications, 3003 Bern, www.bundespublikationen.admin.ch, at the conditions shown in FeeO-FedPubs (SR 172.041.11).
-[^20]: Communication of the European Commission, OJ C 343 of 23.11.2013, p. 1.
-[^21]: This text is only available in English. It can be found at: https://ec.europa.eu/health/documents/eudralex/vol-4_en
-[^22]: OJ L 92 of 7.4.1990, p. 42.
-[^23]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusion-guide.
-[^24]: [AS 2001 3399, 2004 4037 No I 2, 2006 2945, 2007 1469 Annex 4 No 40 1847 Annex 3 No 2 1961 Annex 7 No 1 5651 No II 2, 2010 4031, 2015 1497 Art. 27 No 2 1901 No II, 2016 1171 No I 3, 2017 2785 5935 Annex No 2, 2018 3577 Annex 6 No II 3]
-[^25]: The amendments can be consulted under AS 2018 5029.
+[^3]: Footnote not relevant to the English text.
+[^4]: SR 812.212.21
+[^5]: Stands for: Good Distribution Practice
+[^6]: Amended by No I 1 of the O of 12 Jan. 2022 on Amendments related to the new EU Veterinary Medicinal Products Law, in force since 28 Jan. 2022 (AS 2022 16).
+[^7]: Correction of 28 May 2019 (AS 2019 1605).
+[^8]: SR 812.212.21
+[^9]: SR 818.101.32
+[^10]: SR 818.101.32
+[^11]: SR 812.121
+[^12]: SR 810.211
+[^13]: SR 812.212.27
+[^14]: Council Regulation (EC) No 1236/2005 of 27 June 2005 concerning trade in certain goods which could be used for capital punishment, torture or other cruel, inhuman or degrading treatment or punishment; OJ L 200 of 30.07.2005 p. 1.
+[^15]: SR 810.305
+[^16]: OJ L 262 of 14.10.2003, p. 22.
+[^17]: OJ L 228 of 17.8.1991, p. 70.
+[^18]: The text of the guidelines can be obtained from the Swiss Association for Standardisation, Sulzerallee 70, 8404 Winterthur; www.snv.ch or downloaded from: https://ec.europa.eu/health/documents/eudralex/vol-4_en.
+[^19]: SR 0.812.101 The text of these principles and guidelines can be obtained from the PIC/S-Secretariat, case postale 5695, CH-1211 Geneva 11, or downloaded from www.picscheme.org.
+[^20]: OJ L 92 of 7.4.1990, p. 42.
+[^21]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusion-guide.
+[^22]: The Pharmacopoea Helvetica is published by Swissmedic and can be obtained from FOBL, Distribution of Federal Publications, 3003 Bern, www.bundespublikationen.admin.ch, at the conditions shown in FeeO-FedPubs (SR 172.041.11).
+[^23]: Communication of the European Commission, OJ C 343 of 23.11.2013, p. 1.
+[^24]: Commission Implementing Regulation (EU) 2021/1248 of 29 July 2021 as regards measures on good distribution practice for veterinary medicinal products in accordance with Regulation (EU) 2019/6 of the European Parliament and of the Council; Amended by OJ L 272 of 30.7.2021, p. 46.
+[^25]: Communication of the European Commission, OJ C 95 of 21.3.2015, p. 1.
+[^26]: Commission Implementing Regulation (EU) 2021/1280 of 2 August 2021 as regards measures on good distribution practice for active substances used as starting materials in veterinary medicinal products in accordance with Regulation (EU) 2019/6 of the European Parliament and of the Council; last amended by OJ L 279 of 3.8.2021, p. 1.
+[^27]: Regulation (EU) 2019/4 of the European Parliament and of the Council of 11 December 2018 on the manufacture, placing on the market and use of medicated feed, amending Regulation (EC) No 183/2005 of the European Parliament and of the Council and repealing Council Directive 90/167/EEC; last amended by OJ L 4 of 7.1.2019, p. 1.
+[^28]: The text of this recommendation can be obtained from the Council of Europe, F-67075 Strasbourg (www.coe.int) or downloaded from www.edqm.eu/en/blood-transfusion-guide.
+[^29]: [AS 2001 3399; 2004 4037 No I 2; 2006 2945; 2007 1469 Annex 4 No 40, 1847 Annex 3 No 2, 1961 Annex 7 No 1, 5651 No II 2; 2010 4031; 2015 1497 Art. 27 No 2, 1901 No II; 2016 1171 No I 3; 2017 2785, 5935 Annex No 2; 2018 3577 Annex 6 No II 3]
+[^30]: The amendments can be consulted under AS 2018 5029.
