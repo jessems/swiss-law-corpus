@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20200701-fr-xml-1.xml"
+version: "2022-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220128/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220128-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>de l’Institut suisse des produits thérapeutiques <br>sur les e
 
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
 
-du 9 novembre 2001 (Etat le 1<sup>er</sup> juillet 2020)
+du 9 novembre 2001 (Etat le 28 janvier 2022)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -323,15 +323,15 @@ Swissmedic libère les lots dans la mesure où ils satisfont aux spécifications
 
 <sup>3</sup> ...[^25]
 
-# Section 5a[^26] Modifications au sens des art. 21 à 24 OMéd
+# Section 5a[^26] Modifications de l’autorisation de mise sur le marché des médicaments au sens des art. 21 à 24, 25a et 25b OMéd[^27]
 
-###### Art. 22a Classification des modifications
+###### Art. 22a[^28] Classification des modifications
 
-Les modifications entrant dans les différentes catégories au sens des art. 21 à 24 OMéd[^27], les conditions devant le cas échéant être remplies et les documents devant à chaque fois être soumis sont régis par l’annexe 7.
+Les modifications entrant dans les différentes catégories au sens des art. 21 à 24, 25*a* et 25*b* OMéd[^29], les conditions devant le cas échéant être remplies et les documents devant à chaque fois être soumis sont régis par les annexes 7 et 7*a*.
 
 ###### Art. 22b Demandes groupées
 
-<sup>1</sup> Les modifications au sens de l’art. 21, 22 ou 23 OMéd[^28] peuvent être soumises collectivement dans le cadre d’une demande groupée dans la mesure où la même modification concerne simultanément plusieurs médicaments et qu’une documentation identique est présentée pour tous les médicaments concernés.
+<sup>1</sup> Les modifications au sens des art. 21 à 23, 25*a* et 25*b* OMéd[^30] peuvent être soumises collectivement dans le cadre d’une demande groupée dans la mesure où la même modification concerne simultanément plusieurs médicaments et qu’une documentation identique est présentée pour tous les médicaments concernés.[^31]
 
 <sup>2</sup> Les demandes groupées portant sur des modifications de l’information destinée aux professionnels dans les rubriques 4 à 16 mentionnées au ch. 3 de l’annexe 4 ou, pour les médicaments vétérinaires, dans les rubriques 4 à 6 mentionnées au ch. 4 de l’annexe 6 ne sont admises que s’il s’agit de textes communs au sens de l’al. 4.
 
@@ -347,19 +347,19 @@ Les modifications entrant dans les différentes catégories au sens des art. 21 
 
 <sup>3</sup> Si différents délais sont prévus pour l’examen des modifications, le délai le plus long s’applique à l’examen de la demande multiple.
 
-# Section 6 Disposition transitoire et dispositions finales[^29]
+# Section 6 Disposition transitoire et dispositions finales[^32]
 
 ###### Art. 23 Inspections
 
 <sup>1</sup> Swissmedic peut en tout temps effectuer des inspections axées sur le produit, s’il le juge nécessaire.
 
-<sup>2</sup> Les inspections à l’étranger et les attributions des inspecteurs sont définies aux art. 60, al. 2 et 3, et 62 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^30].
+<sup>2</sup> Les inspections à l’étranger et les attributions des inspecteurs sont définies aux art. 60, al. 2 et 3, et 62 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^33].
 
-###### Art. 23a[^31]
+###### Art. 23a[^34]
 
-###### Art. 23b[^32]
+###### Art. 23b[^35]
 
-###### Art. 23c[^33] Dispositions transitoires relatives à la modification du 7 septembre 2018
+###### Art. 23c[^36] Dispositions transitoires relatives à la modification du 7 septembre 2018
 
 <sup>1</sup> Les adaptations des textes sur les récipients et le matériel d’emballage ainsi que de l’information destinée aux professionnels et de la notice d’emballage aux nouvelles exigences du 1<sup>er</sup> janvier 2019 doivent être soumises à Swissmedic au plus tard lors du prochain renouvellement de l’autorisation de mise sur le marché. Les éléments d’emballage et les textes de l’information sur le médicament adaptés doivent faire l’objet d’une demande distincte à adresser à Swissmedic avant le dépôt de la demande de renouvellement de l’autorisation ou en même temps que celle-ci.
 
@@ -446,7 +446,7 @@ Annexe 1
 
 c. si cela s’impose pour des motifs de lisibilité.
 
-## 3 Etiquetage de la catégorie de remise
+## 3 Étiquetage de la catégorie de remise
 
 <sup>1</sup> La catégorie de remise attribuée par Swissmedic doit dûment figurer sur l’emballage ou, à défaut, sur le récipient.
 
@@ -466,7 +466,7 @@ Annexe 1a
   la dénomination, pour laquelle on respectera les critères suivants:
   - 1. pour les unitaires, on utilise exclusivement le nom usuel du principe actif dans le secteur concerné (nomenclature selon les publications homéopathiques, anthroposophiques ou gemmothérapeutiques spécialisées reconnues avec, en cas de divergence, mention entre parenthèses de la désignation selon le HAB, la Ph. F. ou la Pharmacopée) et la dilution correspondante,
   - 2. pour les complexes, on utilise exclusivement le nom usuel dans le secteur concerné d’au moins un composant principal, suivi d’un complément tel que «comp.» ou «complexe»; il est interdit d’utiliser une désignation identique à celle d’un autre complexe de même thérapeutique (homéopathie, médecine anthroposophique ou gemmothérapie) et du même titulaire d’autorisation, mais de composition différente,
-  - 3. pour les sels de Schüssler (sels biochimiques), on utilise exclusivement le nom latin de la matière première, y compris le numéro du sel concerné selon l’annexe 7 OAMédcophy[^34] (liste SC) et la dilution correspondante;
+  - 3. pour les sels de Schüssler (sels biochimiques), on utilise exclusivement le nom latin de la matière première, y compris le numéro du sel concerné selon l’annexe 7 OAMédcophy[^37] (liste SC) et la dilution correspondante;
 - b. la mention «médicament homéopathique» ou «médicament homéopathique-spagyrique/spagyrique», «médicament anthroposophique» ou «médicament basé sur les connaissances anthroposophiques», «médicament biochimique selon le D<sup>r</sup> Schüssler», «sel biochimique», «sel biochimique selon le D<sup>r</sup> Schüssler» ou «sel minéral biochimique du D<sup>r</sup> Schüssler» ou «médicament de gemmothérapie»;
 - c. la forme pharmaceutique et la quantité contenue dans l’emballage unitaire;
 - d. l’espèce animale cible ou la mention «ad us. vet.» pour les médicaments vétérinaires, ainsi que, le cas échéant, le délai d’attente;
@@ -511,7 +511,7 @@ Annexe 1a
 
 <sup>8</sup> Si plusieurs médicaments homéopathiques ou anthroposophiques destinés à une thérapie individuelle sans indication sont autorisés et emballés ensemble en vue de leur remise (p. ex. comme pharmacie homéopathique de voyage), l’emballage secondaire ne doit comporter aucune mention pouvant fournir une indication ou un champ d’application. La mention doit alors contenir les données fixées au ch. 1, let. b, et l’étiquetage de tous les médicaments doit répondre aux exigences prévues aux ch. 1, let. a, d à g et i à l et 2, al. 1 à 3 et 6. Si l’indication mentionnée au ch. 1, let. h, ne peut pas être apposée sur tous les médicaments contenus dans l’emballage, elle doit alors figurer de manière permanente sur l’emballage secondaire (p. ex. sur l’étui).
 
-## 3 Etiquetage de la catégorie de remise
+## 3 Étiquetage de la catégorie de remise
 
 <sup>1</sup> La catégorie de remise attribuée par Swissmedic doit dûment figurer sur l’emballage extérieur ou, à défaut, sur le récipient.
 
@@ -535,7 +535,7 @@ Annexe 1b
   - f. le titulaire de l’autorisation avec la raison sociale et le siège selon l’inscription au registre du commerce;
   - g. le signe distinctif de chaque lot de fabrication (numéro du lot);
   - h. les informations médicales indispensables à l’utilisation correcte (p. ex. «destiné à l’usage externe»);
-  - i. les restrictions d’emploi, les posologies maximales et les mises en garde indiquées pour la substance concernée à l’annexe 9 OAMédcophy[^35] (liste SAT) ainsi que les éventuelles autres restrictions d’emploi, posologies maximales et mises en garde connues;
+  - i. les restrictions d’emploi, les posologies maximales et les mises en garde indiquées pour la substance concernée à l’annexe 9 OAMédcophy[^38] (liste SAT) ainsi que les éventuelles autres restrictions d’emploi, posologies maximales et mises en garde connues;
   - j. le texte obligatoire «destiné à la thérapie individuelle, application et posologie selon instructions du spécialiste conseil»;
   - k. la date de péremption en clair, les instructions de stockage et, si nécessaire, le délai d’utilisation après la première ouverture du récipient;
   - l. le numéro d’autorisation.
@@ -598,7 +598,7 @@ Annexe 3a
 
 (art. 14*b*)
 
-# Liste des excipients pharmaceutiques revêtant un intérêt particulier[^36]
+# Liste des excipients pharmaceutiques revêtant un intérêt particulier[^39]
 
 Annexe 4
 
@@ -622,7 +622,7 @@ Annexe 4
 
 <sup>7</sup> Les données requises pour l’étiquetage des médicaments faisant l’objet d’une surveillance supplémentaire selon l’art. 14*a* doivent apparaître avant la rubrique 1 mentionnée au ch. 3. La taille du triangle équilatéral noir renversé doit être proportionnelle à la taille des caractères de la mention obligatoire et de la phrase explicative standard qu’il précède, en respectant une longueur minimale de 5 mm pour chaque côté du triangle.
 
-<sup>8</sup> L’avertissement obligatoire prévu par Swissmedic en vertu de l’art. 17*b*, al. 5, de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd<sup>)</sup>[^37] doit être inséré avant la rubrique 1 mentionnée au ch. 3.
+<sup>8</sup> L’avertissement obligatoire prévu par Swissmedic en vertu de l’art. 17*b*, al. 5, de l’ordonnance de l’Institut suisse des produits thérapeutiques du 22 juin 2006 sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments fondée sur une déclaration (OASMéd<sup>)</sup>[^40] doit être inséré avant la rubrique 1 mentionnée au ch. 3.
 
 ## 2 Publication
 
@@ -677,7 +677,7 @@ Annexe 5.1
 
 <sup>8</sup>Les données requises pour l’étiquetage des médicaments faisant l’objet d’une surveillance supplémentaire selon l’art. 14*a* doivent apparaître avant le ch. 3, rubrique 1. La taille du triangle équilatéral noir renversé doit être proportionnelle à la taille des caractères de la mention obligatoire et de la phrase explicative standard qu’il précède, en respectant une longueur minimale de 5 mm pour chaque côté du triangle.
 
-<sup>9</sup>L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^38] doit être inséré avant le ch. 3, rubrique 1.
+<sup>9</sup>L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^41] doit être inséré avant le ch. 3, rubrique 1.
 
 <sup>10</sup>Pour les médicaments au sens de l’art. 14, al. 1, let. a<sup>ter</sup> et a<sup>quater</sup>, LPTh, on renonce à la mention selon le ch. 3 rubrique 16.
 
@@ -729,7 +729,7 @@ Annexe 5.2
 
 <sup>6</sup> Les données explicatives des rubriques mentionnées au ch. 3 ne sont autorisées qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être essentielles pour la santé du patient et de ne pas être en contradiction avec les autres informations.
 
-<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^39] doit être inséré avant ch. 3, rubrique 1.
+<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^42] doit être inséré avant ch. 3, rubrique 1.
 
 ## 2 Publication
 
@@ -782,7 +782,7 @@ Annexe 5.3
 
 <sup>6</sup> Les données explicatives des rubriques mentionnées au ch. 4 ne sont autorisées qu’à condition d’être en relation directe avec l’utilisation du médicament, d’être essentielles pour la santé du patient et de ne pas être en contradiction avec les autres informations.
 
-<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3 et 17*d*, al. 3, OASMéd[^40] doit être inséré avant le ch. 3, rubrique 1.
+<sup>7</sup> L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3 et 17*d*, al. 3, OASMéd[^43] doit être inséré avant le ch. 3, rubrique 1.
 
 ## 2 Dérogations
 
@@ -833,7 +833,7 @@ Annexe 5.4
 
 ## 1 Remarques générales
 
-- 1.1 L’information destinée aux patients des médicaments asiatiques sans indication qui sont déclarés conformément à l’art. 31 OAMédcophy[^41] doit être rédigée selon le texte obligatoire mentionné au ch. 2 et être disponible dans les trois langues officielles.
+- 1.1 L’information destinée aux patients des médicaments asiatiques sans indication qui sont déclarés conformément à l’art. 31 OAMédcophy[^44] doit être rédigée selon le texte obligatoire mentionné au ch. 2 et être disponible dans les trois langues officielles.
 - 1.2 S’il est impossible de faire figurer les données mentionnées à l’annexe 1*b*, ch. 1.1, let. h à j, sur le récipient destiné à être remis au patient ou sur l’emballage extérieur, le texte obligatoire doit être complété ou précisé en ajoutant ces informations et l’information destinée aux patients doit être jointe à l’emballage dans les trois langues.
 - 1.3 Dans les autres cas, le texte obligatoire doit être soit joint à l’emballage dans les trois langues, soit remis au patient dans la langue requise par la personne habilitée à le faire.
 - 1.4 La police de caractères de l’information destinée aux patients ne doit pas être inférieure à 8 points.
@@ -876,9 +876,9 @@ Conformez-vous aux indications fournies par votre médecin ou votre thérapeute 
 
 Quels sont les effets secondaires possibles de ce médicament?
 
-L’utilisation de médicaments, même issus de la médecine chinoise *[ou tibétaine ou ayurvédique]*, peut entraîner des effets secondaires. A ce jour, en cas d’usage conforme à celui auquel ils sont destinés, on a pu constater que certains médicaments avaient les effets secondaires suivants: nausée, perte d’appétit, lourdeurs d’estomac, renvois, constipation ou diarrhée, allergies, éruptions cutanées et maux de tête. L’utilisation correcte du médicament et le respect des mesures de précaution requises permettent cependant généralement d’éviter tout effet secondaire grave. Veillez à signaler tout effet secondaire que vous pourriez constater au spécialiste qui vous suit ou qui vous a remis le médicament.
+L’utilisation de médicaments, même issus de la médecine chinoise *[ou tibétaine ou ayurvédique]*, peut entraîner des effets secondaires. À ce jour, en cas d’usage conforme à celui auquel ils sont destinés, on a pu constater que certains médicaments avaient les effets secondaires suivants: nausée, perte d’appétit, lourdeurs d’estomac, renvois, constipation ou diarrhée, allergies, éruptions cutanées et maux de tête. L’utilisation correcte du médicament et le respect des mesures de précaution requises permettent cependant généralement d’éviter tout effet secondaire grave. Veillez à signaler tout effet secondaire que vous pourriez constater au spécialiste qui vous suit ou qui vous a remis le médicament.
 
-A quoi faut-il encore faire attention?
+À quoi faut-il encore faire attention?
 
 Pour autant que votre médecin ou votre thérapeute n’en ait pas décidé autrement, ce médicament est destiné à une utilisation immédiate et ne doit donc pas être conservé en vue d’un traitement ultérieur. Tous les médicaments, y compris les granulés et les plantes, doivent être entreposés dans un endroit sec et à l’abri de la lumière, à température ambiante (15 à 25 °C) et hors de portée des enfants.
 
@@ -901,7 +901,7 @@ Annexe 6
 - 1.1 Les projets de textes seront soumis à Swissmedic dans l’une des trois langues officielles. Les demandes de modification doivent être mises en évidence et référencées. Lorsqu’un médicament présente plusieurs formes pharmaceutiques, il est possible de rédiger un texte commun pour autant que la clarté de l’information soit garantie.
 - 1.2 La version définitive de l’information sur le médicament doit être soumise à Swissmedic dans l’une des trois langues officielles. La police de caractère ne doit pas être inférieure à 7 points.
 - 1.3 Sur autorisation de Swissmedic, on peut renoncer à certaines rubriques lorsque celles-ci s’avèrent superflues.
-- 1.4 L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^42] doit être inséré avant la rubrique 1 de l’information destinée aux professionnels et de la notice d’emballage.
+- 1.4 L’avertissement obligatoire prévu par Swissmedic en vertu des art. 17*b*, al. 5, 17*c*, al. 3, et 17*d*, al. 3, OASMéd[^45] doit être inséré avant la rubrique 1 de l’information destinée aux professionnels et de la notice d’emballage.
 
 ## 2 Déclaration des principes actifs et des excipients pharmaceutiques
 
@@ -959,7 +959,7 @@ Annexe 6
 | 2. | Composition quantitative en principes actifs et en excipients revêtant un intérêt particulier |
 | 3. | Forme pharmaceutique |
 | 4. | Données cliniques Subdivisions en:4.1 Espèces animales cibles4.2 Champs d’application avec mention des espèces animales cibles (indications)4.3 Contre-indications4.4 Mises en garde particulières pour chaque espèce animale cible4.5 Précautions d’emploi particulières4.6 Effets secondaires avec indication de la fréquence et de la sévérité (effets indésirables)4.7 Utilisation en cas de gravidité, de lactation ou de période de ponte4.8 Interactions médicamenteuses et autres4.9 Posologie et mode d’administration4.10 Surdosage (symptômes, conduite d’urgence, antidotes), si nécessaire4.11 Délais d’attente |
-| 5. | Propriétés pharmacologiques (y compris le code ATCvet) Subdivisions en:5.1 Propriétés pharmacodynamiques5.2 Eléments de pharmacocinétique (le cas échéant, données sur l’impact sur l’environnement) |
+| 5. | Propriétés pharmacologiques (y compris le code ATCvet) Subdivisions en:5.1 Propriétés pharmacodynamiques5.2 Éléments de pharmacocinétique (le cas échéant, données sur l’impact sur l’environnement) |
 | 6. | Informations pharmaceutiques Subdivisions en:6.1 Liste des autres composants (liste complète des excipients)6.2 Incompatibilités fondamentales6.3 Durée de conservation6.4 Consignes particulières de conservation6.5 Nature et composition du récipient6.6 Précautions particulières d’élimination des médicaments à usage vétérinaire non utilisés ou des déchets dérivés de médicaments à usage vétérinaire |
 | 7. | Titulaire de l’autorisation |
 | 8. | Numéro d’autorisation |
@@ -991,7 +991,13 @@ Annexe 7
 
 (art. 22*a*)
 
-# Liste des modifications au sens des art. 21 à 24 OMéd[^43][^44]
+# Liste des modifications pour les médicaments à usage humain au sens des art. 21 à 24 OMéd[^46]
+
+Annexe 7a
+
+(art. 22*a*)
+
+# Liste des modifications pour les médicaments vétérinaires au sens des art. 25a et 25b OMéd[^47]
 
 Annexes 8 et 9
 
@@ -1021,21 +1027,24 @@ Annexes 8 et 9
 [^24]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
 [^25]: Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3621).
 [^26]: Introduite par le ch. I de l’O du Conseil de l’Institut du 12 sept. 2002 (RO 2002 3660), nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
-[^27]: RS 812.212.21
-[^28]: RS 812.212.21
-[^29]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 3 juin 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 2502).
-[^30]: RS 812.212.1. Le renvoi a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^31]: Introduit par le ch. I de l’O du Conseil de l’Institut du 3 juin 2002 (RO 2002 2502). Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, avec effet au 1er janv. 2013 (RO 2012 5651).
-[^32]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012 (RO 2012 5651). Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3621).
-[^33]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
-[^34]: RS 812.212.24
-[^35]: RS 812.212.24
-[^36]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
-[^37]: RS 812.212.23
-[^38]: RS 812.212.23
-[^39]: RS 812.212.23
+[^27]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 12 janv. 2022, en vigueur depuis le 28 janv. 2022 (RO 2022 17).
+[^28]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 12 janv. 2022, en vigueur depuis le 28 janv. 2022 (RO 2022 17).
+[^29]: RS 812.212.21
+[^30]: RS 812.212.21
+[^31]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 12 janv. 2022, en vigueur depuis le 28 janv. 2022 (RO 2022 17).
+[^32]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 3 juin 2002, en vigueur depuis le 1er juil. 2002 (RO 2002 2502).
+[^33]: RS 812.212.1. Le renvoi a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^34]: Introduit par le ch. I de l’O du Conseil de l’Institut du 3 juin 2002 (RO 2002 2502). Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012, avec effet au 1er janv. 2013 (RO 2012 5651).
+[^35]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2012 (RO 2012 5651). Abrogé par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, avec effet au 1er janv. 2019 (RO 2018 3621).
+[^36]: Introduit par le ch. I de l’O du Conseil de l’Institut du 7 sept. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3621).
+[^37]: RS 812.212.24
+[^38]: RS 812.212.24
+[^39]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
 [^40]: RS 812.212.23
-[^41]: RS 812.212.24
+[^41]: RS 812.212.23
 [^42]: RS 812.212.23
-[^43]: RS 812.212.21
-[^44]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^43]: RS 812.212.23
+[^44]: RS 812.212.24
+[^45]: RS 812.212.23
+[^46]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^47]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
