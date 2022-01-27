@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "945.200"
 title: "Legge sull’apertura dei negozi"
 lang: "it"
-version: "2021-07-09"
-source: "https://www.lexfind.ch/tolv/207627/it"
+version: "2022-01-28"
+source: "https://www.lexfind.ch/tolv/213560/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23518"
 format: "pdf"
 ---
@@ -16,16 +16,12 @@ sull’apertura dei negozi
 (del 23 marzo 2015)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-
 visto il messaggio 23 marzo 2011 n. 6480 del Consiglio di Stato;
 visti il rapporto 20 maggio 2014/24 febbraio 2015 n. 6480 R1 e il rapporto aggiuntivo 24 febbraio
 2015 n. 6480 R1A della maggioranza della Commissione della gestione e delle finanze,
 decreta:
 Capitolo primo
 Disposizioni generali
-
 Campo di applicazione e scopo
 1La legge si applica a tutti i negozi ed esercizi di vendita (in seguito: negozi).
 Art. 1
@@ -46,11 +42,8 @@ Commissione consultiva
 1Per l’applicazione della legge il Dipartimento si avvale, quale organo consultivo, di una
 Art. 4
 commissione del ramo della vendita.
-2In particolare, la Commissione consultiva preavvisa le deroghe di competenza del Dipartimento e
-suggerisce all’organismo competente (Ufficio dell’ispettorato del lavoro) gli indirizzi per i controlli
-periodici.
-3La Commissione è composta da rappresentanti dei datori di lavoro e da rappresentanti dei sindacati
-del settore della vendita.
+2…1
+3…2
 4I membri sono designati dalle rispettive associazioni.
 5Per l’espletamento delle sue attività la Commissione consultiva si dota di un proprio segretariato.
 Regime applicabile
@@ -68,11 +61,16 @@ Controllo
 1Su segnalazione della Commissione consultiva o d’ufficio, il Dipartimento può procedere
 Art. 7
 ai controlli dei negozi sull’osservanza delle disposizioni della legge.
-2L’organismo di controllo trasmette i risultati delle verifiche alla Commissione tripartita in materia di
-libera circolazione delle persone.
+Cpv. annullato da due sentenze del 22 dicembre 2021 del Tribunale federale; in vigore dal 28.1.2022 BU 2022, 27.
+2 Cpv. annullato da due sentenze del 22 dicembre 2021 del Tribunale federale; in vigore dal 28.1.2022 BU 2022, 27.
+1
+
 1
 
 945.200
+2L’organismo di controllo trasmette i risultati delle verifiche alla Commissione tripartita in materia di
+libera circolazione delle persone.
+
 Capitolo secondo
 Orari di apertura dei negozi nei giorni feriali
 Orario di apertura
@@ -82,7 +80,7 @@ tra le ore 06.00 e le ore 19.00, il sabato tra le ore 06.00 e le ore 18.30.
 2Previa autorizzazione del Dipartimento, i centri commerciali la cui offerta di prodotti è destinata al
 turismo internazionale e la cui cifra d’affari, comprensiva della cifra d’affari della maggior parte dei
 negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare
-aperti il sabato fino alle ore 19:00.1
+aperti il sabato fino alle ore 19:00.3
 Apertura serale
 Art. 9
 I negozi possono restare aperti tra le ore 06.00 e le ore 21.00 di ogni giovedì o di un altro
@@ -112,39 +110,38 @@ inaugurazioni, ricorrenze e anniversari.
 degli orari di apertura.
 3Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
 dopo l’orario di chiusura di cui all’art. 8, rispettivamente dopo le ore 21.00 il giorno di apertura
-serale.2
+serale.4
 Deroghe dipartimentali
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe agli
 Art. 11
 art. 8 e 9 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
 2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
-all’art. 10 cpv. 3, a negozi specializzati delle località turistiche.3
+all’art. 10 cpv. 3, a negozi specializzati delle località turistiche.5
 Capitolo terzo
 Domeniche e giorni festivi
 Principio
 Art. 12
 I negozi rimangono chiusi la domenica e nei giorni festivi ufficiali definiti dalla legislazione
 cantonale.
-Deroghe di legge
-a) In generale
 
 Cpv. introdotto dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206.
 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-3 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-1
-2
+5 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+3
+4
 
 2
 
 945.200
+Deroghe di legge
+a) In generale
 1L’apertura tra le ore 10.00 e le ore 18.00 è ammessa in tutto il Cantone e per i negozi di
 Art. 13
 ogni genere nelle feste infrasettimanali non parificate alla domenica (escluso il Primo maggio) e nelle
 domeniche che precedono il Natale, dopo l’Immacolata.
 2L’apertura generalizzata dei negozi può essere concessa per un massimo di tre domeniche all’anno,
 definite annualmente dal Dipartimento.
-
 b) Altre deroghe
 1In deroga all’art. 12, durante le domeniche e nei giorni festivi ufficiali i negozi indicati di
 Art. 14
@@ -174,7 +171,7 @@ c) gallerie d’arte e atelier che vendono opere d’arte.
 3Quando garantiscono il servizio delle urgenze, le farmacie non soggiacciono ad alcuna limitazione
 degli orari di apertura.
 4Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
-dopo le ore 18.00.4
+dopo le ore 18.00.6
 Deroghe dipartimentali
 a) In generale
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe
@@ -182,7 +179,7 @@ Art. 15
 all’art. 12 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
 2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
-all’art. 14 cpv. 4, a negozi specializzati delle località turistiche.5
+all’art. 14 cpv. 4, a negozi specializzati delle località turistiche.7
 b) Per ragioni economiche
 1Previa autorizzazione del Dipartimento, i negozi delle categorie elencate al cpv. 2, situati
 Art. 16
@@ -196,16 +193,17 @@ ottici, culturali e ricreativi nonché apparecchiature di informazione e comunic
 turismo internazionale e la cui cifra d’affari, comprensiva della cifra d’affari della maggior parte dei
 negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare aperti
 la domenica e i giorni festivi tra le ore 11.00 e le ore 19.00.
-Capitolo quarto
-Sanzioni e rimedi giuridici
-4
-5
+
+6
+7
 
 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
 3
 
 945.200
+Capitolo quarto
+Sanzioni e rimedi giuridici
 Sanzioni penali
 1Chi contravviene alle disposizioni della presente legge è punibile con una multa fino a
 Art. 17
@@ -244,14 +242,15 @@ Entrata in vigore
 Art. 23
 assoggettato alla legge stessa sarà entrato in vigore un contratto collettivo di lavoro (CCL) decretato
 di obbligatorietà generale da parte del Consiglio di Stato. L’Ufficio cantonale di conciliazione è
-incaricato di attivarsi per favorire la stipulazione del CCL.
+incaricato di attivarsi per favorire la stipulazione del CCL.8
 2Trascorsi i termini per l’esercizio del diritto di referendum, e realizzati i presupposti di cui al cpv. 1, il
 Consiglio di Stato ordinerà la pubblicazione della presente legge nel Bollettino ufficiale delle leggi e
-degli atti esecutivi, fissandone la data d’entrata in vigore.6
+degli atti esecutivi, fissandone la data d’entrata in vigore.9
 Pubblicata nel BU 2019, 401.
 
-6
+Cpv. dichiarato incostituzionale da due sentenze del 22 dicembre 2021 del Tribunale federale; in vigore
+dal 28.1.2022 - BU 2022, 27.
+9 Entrata in vigore: 1° gennaio 2020 - BU 2019, 401.
+8
 
 4
-
-Entrata in vigore: 1° gennaio 2020 - BU 2019, 401.
