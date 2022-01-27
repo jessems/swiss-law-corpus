@@ -4,8 +4,8 @@ sr: "0.923.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/539_539_539"
 title: "Abkommen vom 19. März 1986 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Fischerei in den schweizerisch-italienischen Gewässern"
 lang: "de"
-version: "1989-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/539_539_539/19890401/de/xml/fedlex-data-admin-ch-eli-cc-1989-539_539_539-19890401-de-xml-1.xml"
+version: "2022-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/539_539_539/20220128/de/xml/fedlex-data-admin-ch-eli-cc-1989-539_539_539-20220128-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **1989** 539
 
-Übersetzung*[^1]*
+Übersetzung
 
 Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft <br>und der Italienischen Republik über die Fischerei <br>in den schweizerisch‑italienischen Gewässern
 
@@ -21,23 +21,25 @@ Abgeschlossen am 19. März 1986
 
 In Kraft getreten durch Notenaustausch am 1. April 1989
 
-(Stand am 1. April 1989)
+(Stand am 28. Januar 2022)
 
-Der Schweizerische Bundesrat<br>und<br>die Italienische Regierung,
+Der Schweizerische Bundesrat <br>und <br>die Italienische Regierung,
 
-mit dem Ziel, eine möglichst gute Bewirtschaftung des Fischbestandes in den schweizerisch‑italienischen Gewässern sicherzustellen, um
+mit dem Ziel, den Schutz und eine möglichst gute Bewirtschaftung des Fischbestandes in den schweizerisch-italienischen Gewässern sicherzustellen, um:
 
+- – zum Schutz und zur Verbesserung der Gewässer beizutragen;
 - – die Berufsgruppen, die direkt oder indirekt in der Berufsfischerei tätig sind, in ihrer Entwicklung zu unterstützen;
-- – zu ermöglichen, dass sich die Sportfischerei als Freizeitbeschäftigung ausgewogen entwickelt;
-- – zum Schutz und zur Verbesserung der Gewässer beizutragen,
+- – zu ermöglichen, dass sich die Sportfischerei als Freizeitbeschäftigung ausgewogen entwickelt,
 
-schliessen das folgende Abkommen:
+schliessen das folgende Abkommen:*[^1]*
 
 # 1. Abschnitt Allgemeine Bestimmungen
 
 ###### Art. 1 Geltungsbereich
 
-Gegenstand dieses Abkommens sind die Gewässer des Langensees (Verbano) und des Luganersees (Ceresio) sowie des Flusses Tresa, auch wenn dieser einem besonderen Privatfischereirecht unterstellt ist.
+<sup>1</sup> Gegenstand dieses Abkommens sind die Gewässer des Langensees (Verbano) und des Luganersees (Ceresio) sowie des Flusses Tresa, auch wenn dieser einem besonderen Privatfischereirecht unterstellt ist.
+
+<sup>2</sup> Im Sinne dieses Abkommens endet der Langensee bei der Eisenbahnbrücke in der Gemeinde Sesto Calende und der Luganersee bei der Zollbrücke zwischen den Gemeinden Lavena Ponte Tresa in Italien und Ponte Tresa in der Schweiz.[^2]
 
 ###### Art. 2 Kommission
 
@@ -62,46 +64,35 @@ Die Fischereikommission hat folgende Aufgaben:
 
 - a. sie erarbeitet und unterbreitet Vorschläge für allfällige Änderungen dieses Abkommens;
 - b. sie entscheidet bei Streitigkeiten über die Auslegung und die Anwendung dieses Abkommens;
-- c. sie gibt sich ein Geschäftsreglement;
-- d. sie bereitet den Kostenvoranschlag für die gemeinsamen Auslagen vor und erstellt die Schlussabrechnung.
+- c.[^3] sie gibt sich die in diesem Abkommen vorgesehenen Reglemente und Verordnungen sowie ein Geschäftsreglement für die Kommission;
+- d.[^4] sie erhebt und bearbeitet die Fischfang- und Fischereidaten;
+- e.[^5] sie bereitet den Kostenvoranschlag für die gemeinsamen Auslagen vor und erstellt die Schlussabrechnung.
 
 # 2. Abschnitt Ausübung der Fischerei
 
 ###### Art. 3 Fischereipatent
 
-In den diesem Abkommen unterstehenden Gewässern darf fischen, wer eine ordnungsgemässe Bewilligung des Staates besitzt, auf dessen Gebiet er die Fischerei ausübt.
+<sup>1</sup> In den diesem Abkommen unterstehenden Gewässern darf fischen, wer eine ordnungsgemässe Bewilligung des Staates besitzt, auf dessen Gebiet er die Fischerei ausübt.
 
-###### Art. 4 Zulässige Fanggeräte
+<sup>2</sup> Sollte die Entwicklung der Fischerei und eine künftige Harmonisierung der verschiedenen Patentsysteme dies als sinnvoll erscheinen lassen, kann die Kommission innerhalb ihrer spezifischen Kompetenzen die nötigen Schritte unternehmen, um die Fischerei auf dem Gebiet beider Staaten mit einem einzigen Patent zuzulassen. Dazu ist in jedem Fall die Zustimmung der zuständigen Verwaltungsbehörden und der Kommissäre einzuholen.[^6]
 
-<sup>1</sup> Die zuständigen Behörden der beiden Staaten veröffentlichen im gegenseitigen Einvernehmen ein Verzeichnis mit der Beschreibung der Fanggeräte, welche für die diesem Abkommen unterstellten Gewässer erlaubt sind.
+###### Art. 4[^7] Fanggeräte
 
-<sup>2</sup> In den Gewässern im Sinne dieses Abkommens und an ihren Ufern ist es untersagt, unerlaubte Fanggeräte und Fangmittel mitzuführen oder auf sich zu tragen, ausser es werde nachgewiesen, dass sie nicht für den Fischfang bestimmt sind.
+<sup>1</sup> Die zuständigen Behörden der beiden Staaten veröffentlichen im gegenseitigen Einvernehmen eine Ausführungsverordnung zu diesem Abkommen, welche die Vorschriften für die Ausübung der Fischerei, ein Verzeichnis der zulässigen Geräte sowie die Schon- und Schutzgebiete umfasst.
 
-# 3. Abschnitt Verbotene Fangmethoden
+<sup>2</sup> Auf den Gewässern im Sinne dieses Abkommens und an ihren Ufern ist es untersagt, Fanggeräte und -mittel mitzuführen oder auf sich zu tragen, die nach der Ausführungsverordnung nicht erlaubt sind, ausser es werde nachgewiesen, dass sie nicht für den Fischfang bestimmt sind.
 
-###### Art. 5 Verbotene Methoden
+# 3. Abschnitt Fangbestimmungen[^8]
 
-<sup>1</sup> Es ist untersagt, für den Fischfang in den Gewässern im Sinne dieses Abkommens feste oder bewegliche Vorrichtungen zu verwenden, die den Durchzug der Fische auf mehr als der halben Breite des Wasserlaufes, im rechten Winkel vom Ufer aus gemessen, verhindern.
+###### Art. 5[^9] Methoden und Modalitäten
 
-<sup>2</sup> Die Entfernung zwischen zwei dieser festen oder beweglichen Vorrichtungen, welche gleichzeitig am gleichen oder an den beiden gegenüberliegenden Ufern verwendet werden, darf nicht geringer sein als die doppelte Länge der grösseren der beiden Vorrichtungen.
-
-<sup>3</sup> Es ist untersagt, andere feste, mit dem Fischfang im Zusammenhang stehende Vorrichtungen als Netze im Uferstreifen zwischen Ufer und oberer Haldengrenze anzubringen. Die obere Haldengrenze zeichnet sich durch eine deutliche und klar ersichtliche Zunahme der Neigung des Grundes aus.
-
-<sup>4</sup> Es ist untersagt, für den Fischfang giftige, betäubende und explodierende Stoffe sowie elektrischen Strom und Ortungsgeräte zu verwenden.
-
-<sup>5</sup> Auf den Gewässern im Sinne dieses Abkommens und an ihren Ufern ist es untersagt, solche Stoffe und Geräte mitzuführen oder auf sich zu tragen, ausser es werde nachgewiesen, dass sie nicht für den Fischfang bestimmt sind.
-
-<sup>6</sup> Es ist untersagt, mit der Hand zu fischen.
-
-<sup>7</sup> Es ist untersagt, mit Fleischmaden anzufüttern.
-
-<sup>8</sup> Es ist untersagt, Wasserableitungs‑ und Trockenlegungsarbeiten zum Zwecke des Fischfangs vorzunehmen.
+Die Methoden und Modalitäten für die Fischerei sind in der Ausführungsverordnung geregelt.
 
 ###### Art. 6 Fischereiverbotszone
 
-<sup>1</sup> In den beiden Seen ist der Fischfang bei der Mündung und beim Abfluss der gemeinsamen und nicht gemeinsamen Fliessgewässer in einem Umkreis verboten, dessen Radius die Hälfte der bei mittlerem Wasserstand des Sees gemessenen Breite des Fliessgewässers beträgt; dieser Radius kann je nach Grösse des Fliessgewässers um 50–100 m erhöht werden.
+<sup>1</sup> Die Ausführungsverordnung bezeichnet und regelt für die Seen im Sinne dieses Abkommens die besonders schutzwürdigen Mündungsgebiete der Zuflüsse, in denen die Fischbestände besonders geschützt werden sollen.[^10]
 
-<sup>2</sup> Es ist untersagt, Netze und andere Vorrichtungen auszulegen oder anzubringen, welche weniger als 30 m entfernt sind von Fischpässen, Rechen hydraulischer Maschinen, Kanaleinmündungen oder ‑abflüssen, Schwellen, Schleusen und Überfällen sowie von den Bögen der Brücke von Melide und von der See-Enge ober‑ und unterhalb von Lavena.
+<sup>2</sup> …[^11]
 
 <sup>3</sup> Wird die Ausscheidung weiterer Schutzzonen als notwendig erachtet, so werden diese von den zuständigen Behörden der beiden Staaten auf Antrag der Kommissäre festgelegt.
 
@@ -109,67 +100,25 @@ In den diesem Abkommen unterstehenden Gewässern darf fischen, wer eine ordnungs
 
 # 4. Abschnitt Schonbestimmungen
 
-###### Art. 7 Fangmindestmasse
+###### Art. 7[^12] Fangmindestmasse
 
-<sup>1</sup> Die Fische dürfen nur gefangen werden oder von Fischern verkauft werden, wenn sie, von der Kopfspitze bis zum Ende der Schwanzflosse gemessen, folgende Mindestmasse aufweisen:
+Die Ausführungsverordnung regelt, zum Zweck des bestmöglichen Schutzes der natürlichen Fortpflanzung, die Mindestmasse der Fische, gemessen von der Kopfspitze bis zum Ende der Schwanzflosse, die für den Fang und den Verkauf der Fische gelten.
 
-| Seeforelle | 30 cm |
-|---|---|
-| Bachforelle | 22 cm |
-| Saiblinge (Salvelinus alpinus, Salvelinus fontinalis) | 25 cm |
-| Felchen/Lavarello | 30 cm |
-| Felchen/Bondella | 25 cm |
-| Aesche | 30 cm |
-| Hecht: im Langensee | 40 cm |
-| im Luganersee | 45 cm |
-| Barsch: im Langensee | 16 cm |
-| im Luganersee | 18 cm |
-| Forellenbarsch | 20 cm |
-| Zander | 40 cm |
-| Karpfen | 30 cm |
-| Schleie e | 25 cm |
-| Aal | 40 cm |
-| Alse | 20 cm |
+###### Art. 8[^13] Schonzeiten
 
-<sup>2</sup> Bei nachweisbaren technischen Gründen können die Kommissäre dafür sorgen, dass nach dem Verfahren der betreffenden Staaten die notwendigen Massnahmen ergriffen werden, um die Fangmindestmasse zu erhöhen, und für den Fang von anderen Fischarten, welche in diesem Artikel nicht aufgeführt sind, solche festgelegt werden.
+Die Dauer der Schonzeiten ist in der Ausführungsverordnung unter Berücksichtigung der Fortpflanzungsperioden der als schutzwürdig erachteten Arten festgelegt.
 
-###### Art. 8 Schonzeiten
+###### Art. 9[^14] Verletzung von Schonbestimmungen
 
-<sup>1</sup> Die Kommissäre legen, in gegenseitigem Einverständnis und in Übereinstimmung mit den für die Gewässer ihres Zuständigkeitsbereiches geltenden Erlassen ihres Staates, Beginn und Ende der Schonzeiten fest, die jeweils die Fortpflanzungsperiode einschliessen. Sie können die Schonzeiten auch für einzelne Gebiete und Zonen verlängern und für weitere Fischarten vorschreiben.
+<sup>1</sup> Fische, die versehentlich während der Schonzeit gefangen werden oder das für die jeweilige Art vorgeschriebene Fangmindestmass nicht erreichen, sind am Fangort sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen.
 
-<sup>2</sup> Die Schonzeiten betragen mindestens:
+<sup>2</sup> Tote Fische, die während der Schonzeit der jeweiligen Art mit einem bewilligten Netz gefangen werden oder die das vorgeschriebene Fangmindestmass nicht erreichen, sind in einen eigens dafür vorgesehenen Behälter zu legen, der auf dem Boot gut sichtbar aufgestellt ist und sich von den Behältern unterscheidet, die normalerweise für den Fang verwendet werden. Diese Fische dürfen von den Berufsfischern nur für den Eigenverbrauch verwendet werden.
 
-Seeforelle 12 Wochen
+###### Art. 10[^15] Krebsfang
 
-Saiblinge 10 Wochen
+<sup>1</sup> In den Gewässern im Sinne dieses Abkommens ist der Fang von einheimischen Krebsen untersagt.
 
-Aesche 10 Wochen
-
-Felchen/Lavarello 8 Wochen
-
-Felchen/Bondella 10 Wochen
-
-Hecht 4 Wochen
-
-Barsch 8 Wochen
-
-Forellenbarsch 8 Wochen
-
-Zander 8 Wochen
-
-Karpfen 4 Wochen
-
-Alse 4 Wochen
-
-Schleie 4 Wochen
-
-###### Art. 9 Zurückversetzung geschonter Fische ins Wasser
-
-Fische, die während ihrer in Artikel 8 festgelegten Schonzeit gefangen werden, oder das in Artikel 7 vorgeschriebene Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen.
-
-###### Art. 10 Verbot des Krebsfanges
-
-In den Gewässern im Sinne dieses Abkommens ist der Fang von Krebsen untersagt.
+<sup>2</sup> Das Fangen und der Transport von nicht einheimischen Krebsen sind in der Ausführungsverordnung geregelt.
 
 # 5. Abschnitt Abweichungen
 
@@ -181,35 +130,31 @@ Jeder Kommissär kann in seinem Zuständigkeitsgebiet und in Übereinstimmung mi
 
 Wenn nachweisbare technische oder wissenschaftliche Gründe vorliegen, können die Bestimmungen der Abschnitte 2, 3 und 4 dieses Abkommens in gegenseitigem Einvernehmen der beiden Kommissäre für beschränkte Zeit in erleichterndem Sinne abgeändert werden, jedoch unter der Voraussetzung, dass die vorgesehenen Massnahmen den Zielsetzungen des vorliegenden Abkommens nicht widersprechen.
 
-###### Art. 13 Bewilligung des Fischfangs für wissenschaftliche Zwecke
+###### Art. 13[^16] Bewilligung des Fischfangs für wissenschaftliche Zwecke
 
-Zum Zwecke wissenschaftlicher Forschung kann die zuständige Behörde jedes Staates an namentlich genannte Personen Bewilligungen zum Fischfang erteilen, welche von den Bestimmungen dieses Abkommens abweichen.
+Zu wissenschaftlichen und didaktischen Zwecken kann die zuständige Behörde jedes Staates an namentlich genannte Personen Bewilligungen zum Fischfang erteilen, welche von den Bestimmungen dieses Abkommens und der Ausführungsverordnung abweichen.
 
 # 6. Abschnitt Schutz der Lebensräume
 
-###### Art. 14 Verbotene oder bewilligungspflichtige Eingriffe
+###### Art. 14[^17] Verbotene und bewilligungspflichtige Eingriffe
 
-<sup>1</sup> Es ist untersagt, den Gewässergrund aufzuwühlen und mit irgendwelchen Geräten die Wasserpflanzen auszureissen; ausgenommen sind die in Artikel 4 zugelassenen Fanggeräte und die Vorkehrungen, welche ausschliesslich der Erhaltung der Schiffahrt dienen.
+<sup>1</sup> Es ist untersagt, den Gewässergrund aufzuwühlen und mit irgendwelchen Mitteln die Wasserpflanzen auszureissen oder zu entfernen; ausgenommen sind die in der Ausführungsverordnung zugelassenen Fanggeräte und die Vorkehrungen, welche ausschliesslich der Erhaltung der öffentlichen Schifffahrt und des Badens dienen. Im Weiteren sind alle Arbeiten, welche die Beseitigung von Pflanzengemeinschaften betreffen, die üblicherweise als «Schilfgürtel» bezeichnet werden, verboten.
 
-<sup>2</sup> Arbeiten zur Reinigung und Ausbesserung der Ufer, welche die Beseitigung von Wasser‑ und Sumpfpflanzen sowie Erdbewegungen vorsehen, unterstehen, zusätzlich zu den durch geltende Gesetzesbestimmungen vorgeschriebenen Bewilligungen, der obligatorischen und verbindlichen Stellungnahme des Kommissärs.
+<sup>2</sup> Vorkehrungen, welche ausschliesslich der Erhaltung der öffentlichen Schifffahrt und des Badens dienen, Arbeiten zur Ableitung, Verlegung, Wasserentnahme und Trockenlegung sowie Arbeiten zur Reinigung und Ausbesserung der Ufer, welche die Beseitigung von Wasser- und Sumpfpflanzen sowie Erdbewegungen vorsehen, sind zusätzlich zu den durch geltende Gesetzesbestimmungen vorgeschriebenen Bewilligungen dem Kommissär oder der von ihm ermächtigten Behörde zur obligatorischen und verbindlichen Stellungnahme zu unterbreiten.
 
-<sup>3</sup> Alle Arbeiten, welche die Beseitigung von Pflanzengemeinschaften betreffen, die üblicherweise als «Schilfgürtel» bezeichnet werden, sind verboten.
+<sup>3</sup> Einbauten, welche den natürlichen Abfluss der in diesem Abkommen erwähnten Gewässer unterbrechen oder verändern, müssen mit Einrichtungen versehen sein, welche den Fischzug gewährleisten. Die entsprechenden Pläne sind dem Kommissär oder der von ihm ermächtigten Behörde zur verbindlichen und obligatorischen Stellungnahme zu unterbreiten.
 
-<sup>4</sup> Arbeiten zur Ableitung und Trockenlegung, welche für Zwecke bestimmt sind, die in diesem Abkommen nicht vorgesehen sind, müssen der zuständigen Behörde und den Inhabern von besonderen Privatfischereirechten innert nützlicher Frist mitgeteilt werden.
+###### Art. 15[^18] Fischereiliche Auflagen und Wiederherstellung der Lebensräume
 
-<sup>5</sup> Einbauten, welche den natürlichen Abfluss der in diesem Abkommen erwähnten Gewässer unterbrechen oder verändern, müssen mit Einrichtungen versehen sein, welche den Fischzug gewährleisten. Die entsprechenden Pläne müssen dem Kommissär zur verbindlichen und obligatorischen Stellungnahme unterbreitet werden.
+<sup>1</sup> Die in Artikel 14 vorgesehenen Eingriffe können mit Auflagen zum Schutz des Fischbestandes oder mit kompensierenden Umweltmassnahmen verbunden werden.
 
-###### Art. 15 Fischereiliche Auflagen und Wiederherstellung der Lebensräume
+<sup>2</sup> Werden Übertretungen der in Artikel 14 enthaltenen Bestimmungen oder Beeinträchtigungen, Schädigungen oder Verschmutzungen der Gewässer festgestellt, kann der Kommissär im Sinne einer Wiedergutmachung und unter Wahrung der in seinem Staat geltenden Verfahren fischereiliche Auflagen und kompensierende Umweltmassnahmen festlegen, die dem verursachten Schaden angemessen sind, sowie die Wiederherstellung des ursprünglichen Zustandes verlangen, sofern dies möglich ist; er kann zudem bei Umweltstraftaten als Zivilpartei in einem Strafverfahren auftreten.
 
-<sup>1</sup> Die in Artikel 14 vorgesehenen Bewilligungen können mit Auflagen zum Schutz des Fischbestandes ergänzt werden.
+###### Art. 16[^19] Fischbesatz
 
-<sup>2</sup> Werden Übertretungen der in Artikel 14 enthaltenen Bestimmungen festgestellt, kann der Kommissär im Sinne einer Wiedergutmachung und unter Wahrung der in seinem Staat geltenden Verfahren fischereiliche Auflagen festlegen, die dem verursachten Schaden angemessen sind, sowie die Wiederherstellung des ursprünglichen Zustandes verlangen, sofern dies möglich ist.
+<sup>1</sup> Alle Massnahmen für den Fischbesatz in den diesem Abkommen unterstellten Gewässern, die von öffentlichen Körperschaften, Vereinen oder Privaten vorgenommen werden, sind vorgängig zur Bewilligung dem Kommissär oder der von ihm ermächtigten Behörde zu unterbreiten. In jeden Fall untersagt ist das Einsetzen von Fischarten, die nicht bereits in den schweizerisch-italienischen Gewässern vorhanden sind.
 
-###### Art. 16 Fischbesatz
-
-<sup>1</sup> Alle Massnahmen für den Fischbesatz in den diesem Abkommen unterstellten Gewässern, die von öffentlichen Körperschaften, Vereinen oder Privaten vorgenommen werden, unterstehen der vorgängigen Bewilligung durch den Kommissär.
-
-<sup>2</sup> Das Einsetzen von standortfremden Fischarten, die nicht vorgängig zugelassen wurden, ist ausnahmslos untersagt.
+<sup>2</sup> Die Fischarten, bei denen ein Besatz durchgeführt werden kann, und die anderen Massnahmen zur Förderung des Fischbestandes sind in einem gesonderten, von der Kommission genehmigten Besatzreglement festgelegt. Mit diesem soll zudem der Fischbesatz durch öffentliche Körperschaften im Luganersee, im Langensee und im Fluss Tresa koordiniert werden, indem eine gemeinsame Planung für die institutionellen Akteure der beiden Staaten erstellt wird, welche die Kriterien für die Aufteilung des Fischbesatzes festhält, wobei auf das in den Fischzuchten der Schweiz respektive Italiens verfügbare Besatzmaterial Rücksicht genommen wird.
 
 # 7. Abschnitt Förderungsmassnahmen
 
@@ -223,9 +168,9 @@ Zum Zwecke wissenschaftlicher Forschung kann die zuständige Behörde jedes Staa
 
 Die beiden Staaten fördern die wissenschaftliche Untersuchung des aquatischen Lebensraumes, soweit er Gegenstand dieses Abkommens ist.
 
-###### Art. 19 Fischzuchtanstalten
+###### Art. 19[^20] Fischzuchtanstalten
 
-Beide Staaten verpflichten sich, jeder für die Gewässer seines Hoheitsgebietes, die Kosten für Massnahmen zur Förderung des Fischbestandes zu tragen.
+Beide Staaten verpflichten sich, jeder für die Gewässer seines Hoheitsgebietes, die Kosten für den Fischbesatz und andere Massnahmen zur Förderung des Fischbestandes zu tragen.
 
 # 8. Abschnitt Aufsicht und Strafbestimmungen
 
@@ -267,7 +212,7 @@ Beide Staaten verpflichten sich, jeder für die Gewässer seines Hoheitsgebietes
 
 <sup>1</sup> Jeder Staat trägt die Kosten der eigenen Delegation in der Kommission und der eigenen in die Unterkommission berufenen Fachleute.
 
-<sup>2</sup> Die Kosten für die Forschungsarbeiten gemäss Artikel 18 werden nach den Kriterien aufgeteilt, welche die beiden Regierungen gemeinsam auf Vorschlag der Kommission aufstellen.
+<sup>2</sup> Die Kosten für die Forschungsarbeiten gemäss Artikel 18 sowie für den Fischbesatz und die Massnahmen zur Förderung des Fischbestandes gemäss Artikel 19 werden von den beiden Regierungen auf Vorschlag der Kommission übernommen.[^21]
 
 <sup>3</sup> Für allfällige weitere Kosten, die nicht nach Absatz 2 aufgeteilt werden können, bestimmt die Kommission jeweils die Art der Aufteilung von Fall zu Fall.
 
@@ -275,17 +220,19 @@ Beide Staaten verpflichten sich, jeder für die Gewässer seines Hoheitsgebietes
 
 ###### Art. 25 Vollzugsbestimmungen
 
-Jeder der beiden Staaten trifft die Massnahmen, die erforderlich sind, um die Bestimmungen dieses Abkommens auf seinem Gebiet zu vollziehen. Er erlässt spätestens ein Jahr nach dem Austausch der Ratifikationen die entsprechenden Vollzugsbestimmungen.
+<sup>1</sup> Jeder der beiden Staaten trifft die Massnahmen, die erforderlich sind, um die Bestimmungen dieses Abkommens auf seinem Gebiet zu vollziehen. Er erlässt spätestens ein Jahr nach dem Austausch der Ratifikationen die entsprechenden Vollzugsbestimmungen.
+
+<sup>2</sup> Dieses Abkommen wird unter Respektierung der von den beiden Ländern untereinander eingegangenen internationalen Verpflichtungen und denjenigen Italiens gegenüber der Europäischen Union angewendet.[^22]
 
 ###### Art. 26 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Abkommens werden alle Bestimmungen über die Fischerei in den schweizerisch-italienischen Gewässern aufgehoben, insbesondere:
 
-- – die Zusatzübereinkunft vom 8. Juli 1898[^2] zur Übereinkunft zwischen der Schweiz und Italien vom 8. November 1882 betreffend gleichartige Bestimmungen über die Fischerei in den beiden Staaten gemeinsam angehörenden Gewässern;
-- – die Übereinkunft vom 13. Juni 1906[^3] zwischen der Schweiz und Italien betreffend gleichartige Bestimmungen über die Fischerei in den beiden Staaten angehörenden Gewässern,
-- – die Zusatzerklärung vom 15. Januar 1907[^4] zu dieser Übereinkunft;
-- – der Zusatz vom 8. Februar 1911[^5] zur Übereinkunft vom 13. Juni 1906;
-- – der Notenaustausch vom 13. Oktober und 19. Dezember 1947[^6], vom 1. und 16. März 1948[^7] und vom 13. und 27. November 1950[^8] zwischen der Schweiz und Italien über die Anwendung einheitlicher Bestimmungen über die Fischerei in den gemeinsamen Gewässern.
+- – die Zusatzübereinkunft vom 8. Juli 1898[^23] zur Übereinkunft zwischen der Schweiz und Italien vom 8. November 1882 betreffend gleichartige Bestimmungen über die Fischerei in den beiden Staaten gemeinsam angehörenden Gewässern;
+- – die Übereinkunft vom 13. Juni 1906[^24] zwischen der Schweiz und Italien betreffend gleichartige Bestimmungen über die Fischerei in den beiden Staaten angehörenden Gewässern,
+- – die Zusatzerklärung vom 15. Januar 1907[^25] zu dieser Übereinkunft;
+- – der Zusatz vom 8. Februar 1911[^26] zur Übereinkunft vom 13. Juni 1906;
+- – der Notenaustausch vom 13. Oktober und 19. Dezember 1947[^27], vom 1. und 16. März 1948[^28] und vom 13. und 27. November 1950[^29] zwischen der Schweiz und Italien über die Anwendung einheitlicher Bestimmungen über die Fischerei in den gemeinsamen Gewässern.
 
 ###### Art. 27 Abkommensänderungen
 
@@ -304,11 +251,32 @@ Geschehen in Rom, am 19. März 1986, ausgefertigt in zwei Originalen in italieni
 | Für den<br>Schweizerischen Bundesrat: Gaspard Bodmer | Für die italienische Regierung: Mario Fioret |
 |---|---|
 
-[^1]: Übersetzung des italienisches Originaltextes.
-[^2]: [BS 14 273]
-[^3]: [BS 14 263]
-[^4]: [AS 23 49]
-[^5]: [AS 27 172]
-[^6]: [AS 63 1414]
-[^7]: [AS 1949 291]
-[^8]: [AS 1951 390]
+[^1]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^2]: Eingefügt durch Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^3]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^4]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^5]: Eingefügt durch Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^6]: Eingefügt durch Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^7]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^8]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^9]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^10]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^11]: Aufgehoben durch Notenaustausch vom 10./24. April 2017, mit Wirkung seit 28. Jan. 2022 (AS 2022 178).
+[^12]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^13]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^14]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^15]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^16]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^17]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^18]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^19]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^20]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^21]: Fassung gemäss Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^22]: Eingefügt durch Notenaustausch vom 10./24. April 2017, in Kraft seit 28. Jan. 2022 (AS 2022 178).
+[^23]: [BS 14 273]
+[^24]: [BS 14 263]
+[^25]: [AS 23 49]
+[^26]: [AS 27 172]
+[^27]: [AS 63 1414]
+[^28]: [AS 1949 291]
+[^29]: [AS 1951 390]
