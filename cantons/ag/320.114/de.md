@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-10"
-source: "https://www.lexfind.ch/tolv/213328/de"
+version: "2022-01-28"
+source: "https://www.lexfind.ch/tolv/213570/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über zusätzliche Massnahmen des Kantons Aargau zur
 Bekämpfung der Covid-19-Epidemie (Covid-19-V AG)
-Vom 1. Dezember 2021 (Stand 10. Januar 2022)
+Vom 1. Dezember 2021 (Stand 28. Januar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1),
@@ -26,7 +26,8 @@ eidgenössischen Epidemiengesetzgebung (VV EpG) vom 28. Oktober 2015 4),
 beschliesst:
 § 1
 Gegenstand und Zweck
-1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+1 Diese Verordnung regelt in Ergänzung zum Bundesrecht zusätzliche kantonale
+Massnahmen zur Bekämpfung der Covid-19-Epidemie.
 2 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 § 2
 
@@ -94,11 +95,11 @@ des Betreuungsangebots. *
 2
 
 320.114
-§ 2a * Entfallen des Schulunterrichts in der Volksschule
-1 Für Schülerinnen und Schüler der Volksschule entfällt der Schulunterricht vom
-20. bis zum 23. Dezember 2021. Die Schulen stellen in dieser Zeit in den Schulen ein
-bedarfsgerechtes Betreuungsangebot sicher. Dieses umfasst für das einzelne Kind die
-Zeiten seines Stundenplans.
+§ 2a *
+1…*
+
+Entfallen des Schulunterrichts in der Volksschule
+
 § 3
 
 Spitäler und Kliniken, Pflegeheime, Betreuungseinrichtungen: Besucherinnen und Besucher
@@ -139,66 +140,37 @@ SR 935.81 Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, Psy
 Spitäler und Kliniken, stationäre Pflegeeinrichtungen, Leistungserbringer
 der Hilfe und Pflege zu Hause, Betreuungseinrichtungen: Mitarbeitende;
 Patientinnen und Patienten; Bewohnerinnen und Bewohner *
-1 Mitarbeitende von Spitälern und Kliniken, stationären Pflegeeinrichtungen, Leistungserbringern der Hilfe und Pflege zu Hause sowie Betreuungseinrichtungen mit
+1 Mitarbeitenden von Spitälern und Kliniken, stationären Pflegeeinrichtungen, Leistungserbringern der Hilfe und Pflege zu Hause sowie Betreuungseinrichtungen mit
 direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern
-müssen sich zwei Mal pro Woche im Rahmen des repetitiven Testens auf eine Covid19-Infektion testen lassen. Befreit sind sie dann, wenn sie ihre letzte Impfdosis vor
-weniger als vier Monaten erhalten haben oder seit weniger als vier Monaten genesen
-sind. Die genannten Betriebe und Einrichtungen sind verpflichtet, den Mitarbeitenden
-die kostenlose Teilnahme am repetitiven Testen zu ermöglichen. *
+wird empfohlen, sich zwei Mal pro Woche im Rahmen des repetitiven Testens auf
+eine Covid-19-Infektion testen zu lassen, sofern sie ihre letzte Impfdosis nicht vor
+weniger als vier Monaten erhalten haben oder nicht seit weniger als vier Monaten
+genesen sind. Die genannten Betriebe und Einrichtungen sind verpflichtet, den Mitarbeitenden die kostenlose Teilnahme am repetitiven Testen zu ermöglichen. *
 1bis Stationären Einrichtungen wird empfohlen, Patientinnen und Patienten sowie Bewohnerinnen und Bewohner ebenfalls regelmässig auf eine Covid-19-Infektion zu testen, sofern die letzte Impfung oder die Genesung länger als vier Monate zurückliegt. *
 2…*
 § 5
-Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
 1…*
-2 Speisen und Getränke dürfen in Aussenbereichen von Restaurations-, Bar- und
-Clubbetrieben sowie Diskotheken und Tanzlokalen nur sitzend konsumiert werden. *
+2…*
 3…*
+
+Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
+
 § 6
 
 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
-1…*
-2 Speisen und Getränke dürfen sowohl in Innenräumen als auch in Aussenbereichen
+1
 
-von Einrichtungen und Betrieben in den Bereichen Kultur, Unterhaltung, Freizeit und
-Sport nur sitzend konsumiert werden. *
+…*
+
+2…*
 3…*
+
 § 7
 Veranstaltungen sowie Fach- und Publikumsmessen
-1 Jede Person muss eine Gesichtsmaske tragen:
-a) * …
-b) * an Grossveranstaltungen im Sinn von Art. 16 Abs. 1 Covid-19-Verordnung besondere Lage im Aussenbereich beziehungsweise im Freien;
-c) * auf Fach- und Publikumsmessen im Aussenbereich beziehungsweise im Freien,
-wenn pro Tag mehr als 1000 Personen (seien es Besucherinnen und Besucher
-oder Teilnehmende) anwesend sind.
-
-4
-
-320.114
-2 Die Maskentragpflicht gilt nicht:
-
-a)
-b)
-
-für Kinder vor ihrem 12. Geburtstag;
-für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis
-medizinischer Gründe gilt § 3 Abs. 3 lit. b;
-c)
-für Personen, die eine medizinische oder kosmetische Dienstleistung im Gesicht in Anspruch nehmen;
-d)
-für Personen, die im Rahmen von Veranstaltungen sowie Fach- und Publikumsmessen sportliche oder kulturelle Aktivitäten ausüben;
-e)
-für auftretende Personen, namentlich Rednerinnen und Redner;
-f)
-während der Konsumation von Speisen und Getränken;
-g)
-für Veranstaltungen im Familien- und Freundeskreis mit höchstens 30 Personen, die in Innenräumen von nicht öffentlich zugänglichen Einrichtungen und
-Betrieben stattfinden.
-3 Speisen und Getränke dürfen an Veranstaltungen und Grossveranstaltungen sowie
-auf Fach- und Publikumsmessen sowohl in Innenräumen als auch im Aussenbereich
-beziehungsweise im Freien nur sitzend konsumiert werden. Dies gilt auch für Speisen
-und Getränke, die an Veranstaltungen und Grossveranstaltungen sowie auf Fach- und
-Publikumsmessen zur Konsumation in restaurantähnlichen Konstellationen wie namentlich an Apéros angeboten werden. *
+1…*
+2…*
+3…*
 3bis … *
 4 Wer eine Veranstaltung, eine Fach- oder Publikumsmesse mit mehr als 300 Personen, seien es Besucherinnen und Besucher oder Teilnehmende, durchführen will,
 muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
@@ -207,27 +179,29 @@ muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
 
 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
-§ 8a * Kontaktquarantäne
-1 Die Dauer der Kontaktquarantäne beträgt in Abweichung von Art. 7 Abs. 1 lit. a der
-Covid-19-Verordnung besondere Lage 7 Tage.
-2 Die Kontaktquarantäne wird ohne Testnachweis beendet.
-3 Zuständige Behörde zum Erlass von weiteren Massnahmen betreffend die Kontaktquarantäne gemäss Art. 7 Abs. 6 der Covid-19-Verordnung besondere Lage ist die
-Abteilung Gesundheit des Departements Gesundheit und Soziales.
-§ 8b * Repetitives Testen
-1 Bei Kapazitätsengpässen priorisiert die Abteilung Gesundheit die Teilnahme am repetitiven Testen wie folgt: Erstens die Gesundheits- und Betreuungseinrichtungen,
-zweitens die Bildungsinstitutionen und drittens die weiteren Betriebe.
+§ 8a *
+1…*
 
-5
+Kontaktquarantäne
+
+4
 
 320.114
+2…*
+3 Zuständige Behörde zum Erlass von weiteren Massnahmen betreffend die Kontakt-
+
+quarantäne gemäss Art. 7 Abs. 5 der Covid-19-Verordnung besondere Lage ist die
+Abteilung Gesundheit des Departements Gesundheit und Soziales. *
+§ 8b * Repetitives Testen
+1…*
 § 9
 Zwangsweise Durchsetzung
 1 Die Vollzugsorgane können zur Durchsetzung vorliegender Massnahmen nötigenfalls die Hilfe der Polizei beiziehen sowie Mahnungen aussprechen, Einrichtungen
 oder Betriebe schliessen oder Veranstaltungen verbieten oder auflösen.
 § 10
 Strafbestimmung
-1 Widerhandlungen gegen die §§ 2–7 dieser Verordnung werden gemäss Art. 83 Abs.
-1 lit. j und Abs. 2 EpG mit Busse bestraft.
+1 Widerhandlungen gegen die §§ 2–7 dieser Verordnung werden gemäss Art. 83
+Abs. 1 lit. j und Abs. 2 EpG mit Busse bestraft.
 § 11
 Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 4. Dezember 2021, 06.00 Uhr, in Kraft.
@@ -248,7 +222,7 @@ ATTIGER
 Staatsschreiberin
 FILIPPI
 
-6
+5
 
 320.114
 Änderungstabelle - Nach Beschluss
@@ -290,6 +264,19 @@ Beschluss
 04.01.2022
 04.01.2022
 04.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
+
+6
 
 Inkrafttreten
 04.12.2021
@@ -329,6 +316,17 @@ Inkrafttreten
 10.01.2022
 10.01.2022
 10.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
 
 Element
 § 5 Abs. 3
@@ -368,6 +366,17 @@ Element
 § 4 Abs. 1bis
 § 8a
 § 8b
+§ 2a Abs. 1
+§ 4 Abs. 1
+§ 5 Abs. 2
+§ 6 Abs. 2
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 8a Abs. 1
+§ 8a Abs. 2
+§ 8a Abs. 3
+§ 8b Abs. 1
 
 Änderung
 eingefügt
@@ -407,6 +416,17 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 
 AGS Fundstelle
 2021/15-01
@@ -446,8 +466,17 @@ AGS Fundstelle
 2022/02-02
 2022/02-02
 2022/02-02
-
-7
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
+2022/03-01
 
 320.114
 Änderungstabelle - Nach Paragraph
@@ -460,37 +489,46 @@ Element
 § 2 Abs. 3
 § 2 Abs. 4
 § 2a
+§ 2a Abs. 1
 § 3a
 §4
+§ 4 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 1bis
 § 4 Abs. 2
 § 5 Abs. 1
+§ 5 Abs. 2
 § 5 Abs. 2
 § 5 Abs. 3
 § 5 Abs. 3
 § 5 Abs. 3
 § 6 Abs. 1
 § 6 Abs. 2
+§ 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 3
+§ 7 Abs. 1
 § 7 Abs. 1, lit. a)
 § 7 Abs. 1, lit. b)
 § 7 Abs. 1, lit. c)
+§ 7 Abs. 2
+§ 7 Abs. 3
 § 7 Abs. 3
 § 7 Abs. 3bis
 § 7 Abs. 3bis
 § 8 Abs. 1
 § 8 Abs. 1
 § 8a
+§ 8a Abs. 1
+§ 8a Abs. 2
+§ 8a Abs. 3
 § 8b
+§ 8b Abs. 1
 § 11 Abs. 1bis
 § 11 Abs. 1ter
 § 11 Abs. 1quater
 § 11 Abs. 1quinquies
 § 11 Abs. 1sexies
-
-8
 
 Beschluss
 22.12.2021
@@ -501,30 +539,41 @@ Beschluss
 22.12.2021
 22.12.2021
 10.12.2021
+26.01.2022
 22.12.2021
 04.01.2022
 04.01.2022
+26.01.2022
 04.01.2022
 08.12.2021
 08.12.2021
 22.12.2021
+26.01.2022
 03.12.2021
 08.12.2021
 22.12.2021
 08.12.2021
 08.12.2021
+26.01.2022
 08.12.2021
 22.12.2021
+26.01.2022
 08.12.2021
 08.12.2021
 08.12.2021
+26.01.2022
 08.12.2021
+26.01.2022
 08.12.2021
 22.12.2021
 08.12.2021
 22.12.2021
 04.01.2022
+26.01.2022
+26.01.2022
+26.01.2022
 04.01.2022
+26.01.2022
 03.12.2021
 08.12.2021
 10.12.2021
@@ -540,30 +589,41 @@ Inkrafttreten
 24.12.2021
 24.12.2021
 14.12.2021
+28.01.2022
 24.12.2021
 10.01.2022
 10.01.2022
+28.01.2022
 10.01.2022
 11.12.2021
 11.12.2021
 24.12.2021
+28.01.2022
 04.12.2021
 11.12.2021
 24.12.2021
 11.12.2021
 11.12.2021
+28.01.2022
 11.12.2021
 24.12.2021
+28.01.2022
 11.12.2021
 11.12.2021
 11.12.2021
+28.01.2022
 11.12.2021
+28.01.2022
 11.12.2021
 24.12.2021
 11.12.2021
 24.12.2021
 10.01.2022
+28.01.2022
+28.01.2022
+28.01.2022
 10.01.2022
+28.01.2022
 04.12.2021
 11.12.2021
 14.12.2021
@@ -579,30 +639,41 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
 Titel geändert
 geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 aufgehoben
 geändert
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
+geändert
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -618,32 +689,45 @@ AGS Fundstelle
 2021/19-01
 2021/19-01
 2021/17-01
+2022/03-01
 2021/19-01
 2022/02-02
 2022/02-02
+2022/03-01
 2022/02-02
 2021/16-01
 2021/16-01
 2021/19-01
+2022/03-01
 2021/15-01
 2021/16-01
 2021/19-01
 2021/16-01
 2021/16-01
+2022/03-01
 2021/16-01
 2021/19-01
+2022/03-01
 2021/16-01
 2021/16-01
 2021/16-01
+2022/03-01
 2021/16-01
+2022/03-01
 2021/16-01
 2021/19-01
 2021/16-01
 2021/19-01
 2022/02-02
+2022/03-01
+2022/03-01
+2022/03-01
 2022/02-02
+2022/03-01
 2021/15-01
 2021/16-01
 2021/17-01
 2021/17-01
 2021/19-01
+
+7
