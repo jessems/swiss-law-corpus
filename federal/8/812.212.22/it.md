@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20200701-it-xml-1.xml"
+version: "2022-01-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20220128/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20220128-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente 
 
 (Ordinanza per l’omologazione di medicamenti, OOMed)
 
-del 9 novembre 2001 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 9 novembre 2001 (Stato 28 gennaio 2022)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -319,15 +319,15 @@ Swissmedic libera una partita se essa soddisfa le specifiche di qualità omologa
 
 <sup>3</sup> ...[^26]
 
-# Sezione 5a:[^27] Modifiche secondo gli articoli 21–24 OM
+# Sezione 5a:[^27] Modifiche dell’omologazione di medicamenti secondo gli articoli 21–24, 25a e 25b OM[^28]
 
-###### Art. 22a Classificazione delle modifiche
+**Art. 22**a*[^29]* Classificazione delle modifiche
 
-Le modifiche relative nelle singole categorie secondo gli articoli 21–24 OM[^28], le condizioni da soddisfare all’occorrenza e i documenti da presentare in ciascun caso sono riportati all’allegato 7.
+Le modifiche relative alle singole categorie secondo gli articoli 21–24, 25*a* e 25*b* OM[^30], le condizioni da soddisfare all’occorrenza e i documenti da presentare in ciascun caso sono riportati agli allegati 7 e 7*a*.
 
 ###### Art. 22b Domande collettive
 
-<sup>1</sup> Le modifiche secondo gli articoli 21, 22 o 23 OM[^29] possono essere raggruppate e inoltrate come domanda collettiva, a condizione che si tratti della stessa modifica per più medicamenti e che venga presentata per tutti la stessa identica documentazione.
+<sup>1</sup> Le modifiche secondo gli articoli 21–23, 25*a* e 25*b* OM[^31] possono essere raggruppate e inoltrate come domanda collettiva, a condizione che si tratti della stessa modifica per più medicamenti e che venga presentata per tutti la stessa identica documentazione.[^32]
 
 <sup>2</sup> Le domande collettive che comportano le modifiche dell’informazione professionale secondo l’allegato 4 numero 3 rubriche 4–16 o, per i medicamenti veterinari, l’allegato 6 numero 4 rubriche 4–6, sono ammesse soltanto se si tratta di testi collettivi di cui al capoverso 4.
 
@@ -343,19 +343,19 @@ Le modifiche relative nelle singole categorie secondo gli articoli 21–24 OM[^2
 
 <sup>3</sup> Se per valutare le diverse modifiche sono previste scadenze diverse, per la valutazione della domanda multipla si applica quella più lunga.
 
-# Sezione 6: Disposizioni transitorie e finali[^30]
+# Sezione 6: Disposizioni transitorie e finali[^33]
 
 ###### Art. 23 Ispezioni
 
 <sup>1</sup> Swissmedic può in ogni momento eseguire ispezioni specifiche a un prodotto se lo ritiene necessario.
 
-<sup>2</sup> L’esecuzione di ispezioni all’estero e le competenze degli ispettori sono rette dagli articoli 60 capoversi 2 e 3 e 62 dell’ordinanza del 14 novembre 2018[^31] sull’autorizzazione dei medicamenti.
+<sup>2</sup> L’esecuzione di ispezioni all’estero e le competenze degli ispettori sono rette dagli articoli 60 capoversi 2 e 3 e 62 dell’ordinanza del 14 novembre 2018[^34] sull’autorizzazione dei medicamenti.
 
-###### Art. 23a[^32]
+###### Art. 23a[^35]
 
-###### Art. 23b[^33]
+###### Art. 23b[^36]
 
-###### Art. 23c[^34] Disposizione transitoria della modifica del 7 settembre 2018
+###### Art. 23c[^37] Disposizione transitoria della modifica del 7 settembre 2018
 
 <sup>1</sup> Gli adeguamenti dei testi sui contenitori e sulle confezioni, nonché dell’informazione professionale e del foglietto illustrativo in conformità con i nuovi requisiti del 1° gennaio 2019, devono essere sottoposti a Swissmedic al più tardi in occasione del prossimo rinnovo dell’omologazione. Le domande di modifica degli elementi della confezione e dei testi dell’informazione sul medicamento devono essere presentate a Swissmedic separatamente prima o insieme alla domanda di rinnovo dell’omologazione.
 
@@ -461,7 +461,7 @@ Allegato 1a
   la designazione, che deve soddisfare i seguenti criteri:
   - 1. per i rimedi unitari si deve utilizzare esclusivamente il nome del principio attivo in uso nel relativo settore (nomenclatura secondo la letteratura scientifica riconosciuta sull’omeopatia o sulla medicina antroposofica o sulla gemmoterapia con, se non è identica, tra parentesi la denominazione secondo la HAB, la Ph.F. o la Farmacopea) e indicarne la potenza,
   - 2. per i rimedi complessi si deve utilizzare esclusivamente il nome di almeno un componente principale in uso nel relativo settore, completato da un’aggiunta corrispondente come «comp.» o «complesso»; non è ammesso impiegare un nome uguale a quello di altri rimedi complessi aventi lo stesso indirizzo terapeutico (omeopatia, medicina antroposofica o gemmoterapia) e lo stesso titolare dell’omologazione, ma con una composizione diversa,
-  - 3. per i sali di Schüssler si deve utilizzare esclusivamente la denominazione latina delle materie prime incluso il numero corrispondente del sale ai sensi dell’allegato 7 OMCF[^35] (lista SC) e indicarne la potenza;
+  - 3. per i sali di Schüssler si deve utilizzare esclusivamente la denominazione latina delle materie prime incluso il numero corrispondente del sale ai sensi dell’allegato 7 OMCF[^38] (lista SC) e indicarne la potenza;
 - b. l’aggiunta corrispondente al medicamento «medicamento omeopatico» o «medicamento omeopatico-spagirico/spagirico» oppure «medicamento antroposofico» o «medicamento basato sulla conoscenza antroposofica» oppure «medicamento biochimico secondo il Dr. Schüssler» o «biochimico» o «rimedio funzionale secondo il Dr. Schüssler» o «sostanze minerali biochimiche del Dr. Schüssler» o «medicamento della gemmoterapia»;
 - c. la forma farmaceutica e la quantità del contenuto della confezione singola;
 - d. per i medicamenti veterinari: la specie animale cui sono destinati o l’indicazione «ad. us. vet.» nonché all’occorrenza i termini d'attesa;
@@ -530,7 +530,7 @@ Allegato 1b
   - f. il titolare dell’omologazione con ragione sociale e sede legale conformemente all’iscrizione nel registro di commercio;
   - g. il contrassegno per ogni serie di fabbricazione (numero del lotto);
   - h. i dati medici indispensabili per l’uso corretto (p.es. «solo per uso esterno»);
-  - i. le limitazioni d’uso, le dosi massime e le avvertenze per la sostanza in questione che figurano nell’allegato 9 OMCF[^36] (lista STA) ed eventuali altre limitazioni d’uso, dosi massime e avvertenze note;
+  - i. le limitazioni d’uso, le dosi massime e le avvertenze per la sostanza in questione che figurano nell’allegato 9 OMCF[^39] (lista STA) ed eventuali altre limitazioni d’uso, dosi massime e avvertenze note;
   - j. il testo fisso: «per la terapia individuale, utilizzazione e posologia secondo la direttiva dello specialista consulente»;
   - k. la data di scadenza aperta, l’indicazione concernente il deposito e, se necessario, il termine di consumo una volta aperta la confezione;
   - l. il numero dell’omologazione.
@@ -592,7 +592,7 @@ Allegato 3a
 
 (art. 14*b*)
 
-# Lista delle sostanze ausiliarie farmaceutiche di particolare interesse[^37]
+# Lista delle sostanze ausiliarie farmaceutiche di particolare interesse[^40]
 
 Allegato 4
 
@@ -616,7 +616,7 @@ Allegato 4
 
 <sup>7</sup> I dati prescritti per la caratterizzazione dei medicamenti soggetti a monitoraggio addizionale ai sensi dell’articolo 14*a* devono essere inseriti prima del numero 3 rubrica 1. La dimensione del triangolo equilatero nero capovolto deve essere proporzionale alla dimensione del carattere della dicitura e del breve testo esplicativo che seguono; i lati del triangolo devono avere una lunghezza di almeno 5 mm.
 
-<sup>8</sup> L’avvertenza obbligatoria prescritta da Swissmedic in virtù dell’articolo 17*b* capoverso 5 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^38] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM) deve essere inserita prima del numero 3 rubrica 1.
+<sup>8</sup> L’avvertenza obbligatoria prescritta da Swissmedic in virtù dell’articolo 17*b* capoverso 5 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^41] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM) deve essere inserita prima del numero 3 rubrica 1.
 
 ## 2 Pubblicazione
 
@@ -671,7 +671,7 @@ Allegato 5.1
 
 <sup>8</sup> I dati prescritti per la caratterizzazione dei medicamenti soggetti a monitoraggio addizionale ai sensi dell’articolo 14*a* devono essere inseriti prima del numero 3 rubrica 1. La dimensione del triangolo equilatero nero capovolto deve essere proporzionale alla dimensione del carattere della dicitura e del breve testo esplicativo che seguono; i lati del triangolo devono avere una lunghezza di almeno 5 mm.
 
-<sup>9</sup> L’avvertenza obbligatoria prescritta da Swissmedic secondo gli articoli 17*b* capoverso 5, 17*c* capoverso 3 e 17*d* capoverso 3 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^39] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM) deve essere inserita prima del numero 3 rubrica 1.
+<sup>9</sup> L’avvertenza obbligatoria prescritta da Swissmedic secondo gli articoli 17*b* capoverso 5, 17*c* capoverso 3 e 17*d* capoverso 3 dell’ordinanza dell’Istituto svizzero per gli agenti terapeutici del 22 giugno 2006[^42] concernente l’omologazione semplificata di medicamenti e l’omologazione di medicamenti con procedura di notifica (OOSM) deve essere inserita prima del numero 3 rubrica 1.
 
 <sup>10</sup> Per i medicamenti ai sensi dell’articolo 14 capoverso 1 lettere a<sup>ter</sup> e a<sup>quater</sup> LATer non è richiesta l’indicazione di cui al numero 3 rubrica 16.
 
@@ -720,7 +720,7 @@ Allegato 5.2
 
 <sup>6</sup> Sono ammessi dati esplicativi alle rubriche citate al numero 3 soltanto se sono in rapporto diretto con l’uso dei medicamenti, sono importanti per l’informazione sulla salute e non sono in conflitto con gli altri dati.
 
-<sup>7</sup> L’avvertenza obbligatoria prescritta da Swissmedic secondo l’articolo 17*b* capoverso 5, 17*c* capoverso 3 e 17d capoverso 3 OOSM[^40] deve essere inserita prima del numero 3 rubrica 1.
+<sup>7</sup> L’avvertenza obbligatoria prescritta da Swissmedic secondo l’articolo 17*b* capoverso 5, 17*c* capoverso 3 e 17d capoverso 3 OOSM[^43] deve essere inserita prima del numero 3 rubrica 1.
 
 ## 2 Pubblicazione
 
@@ -767,7 +767,7 @@ Allegato 5.3
 
 <sup>6</sup> Sono ammessi dati esplicativi alle rubriche citate al numero 4 soltanto se sono in rapporto diretto con l’uso dei medicamenti, sono importanti per l’informazione sulla salute e non sono in conflitto con gli altri dati.
 
-<sup>7</sup> L’avvertenza obbligatoria prescritta da Swissmedic secondo l’articolo 17*b* capoverso 5, 17*c* capoverso 3 e 17d capoverso 3 OOSM[^41] deve essere inserita prima del numero 4 rubrica 1.
+<sup>7</sup> L’avvertenza obbligatoria prescritta da Swissmedic secondo l’articolo 17*b* capoverso 5, 17*c* capoverso 3 e 17d capoverso 3 OOSM[^44] deve essere inserita prima del numero 4 rubrica 1.
 
 ## 2 Eccezioni
 
@@ -806,7 +806,7 @@ Allegato 5.4
 
 ## 1 Raccomandazioni generali
 
-- 1.1 L’informazione destinata ai pazienti per i medicamenti asiatici senza indicazione notificati secondo l’articolo 31 OMCF[^42], deve contenere il testo fisso menzionato al numero 2 ed essere disponibile nelle tre lingue ufficiali.
+- 1.1 L’informazione destinata ai pazienti per i medicamenti asiatici senza indicazione notificati secondo l’articolo 31 OMCF[^45], deve contenere il testo fisso menzionato al numero 2 ed essere disponibile nelle tre lingue ufficiali.
 - 1.2 Nel caso in cui per motivi di spazio non sia possibile indicare i dati ai secondo l’allegato 1*b* numero 1.1 lettere h–j né sui contenitori destinati alla dispensazione né su una confezione esterna, il testo fisso deve essere integrato e precisato con tali dati. L’informazione destinata ai pazienti deve essere allegata alla confezione in tre lingue.
 - 1.3 Negli altri casi, il testo fisso può essere allegato alla confezione in tre lingue o consegnato al paziente nella lingua corrispondente dalla persona autorizzata alla dispensazione.
 - 1.4 La grandezza dei caratteri dell’informazione destinata ai pazienti non deve essere inferiore a 8 punti.
@@ -874,7 +874,7 @@ Allegato 6
 - 1.1 I progetti dei testi devono essere presentati a Swissmedic in una delle tre lingue ufficiali. Le richieste di cambiamento devono essere pertinentemente caratterizzate e provviste di referenze. Per i medicamenti con diverse forme farmaceutiche si possono redigere testi collettivi, purché sia garantita la chiarezza dell’informazione.
 - 1.2 La versione definitiva dell’informazione sul medicamento deve essere presentata a Swissmedic in una delle tre lingue ufficiali. La grandezza dei caratteri non deve essere inferiore a 7 punti.
 - 1.3 Swissmedic può consentire che singole rubriche siano omesse se non è necessario fornire dati in merito.
-- 1.4 L’avvertenza obbligatoria prescritta da Swissmedic secondo gli articoli 17*b* capoverso 5, 17*c* capoverso 3 e 17d capoverso 3 OOSM[^43] deve essere inserita sempre prima della rubrica 1 dell’informazione professionale e del foglietto illustrativo.
+- 1.4 L’avvertenza obbligatoria prescritta da Swissmedic secondo gli articoli 17*b* capoverso 5, 17*c* capoverso 3 e 17d capoverso 3 OOSM[^46] deve essere inserita sempre prima della rubrica 1 dell’informazione professionale e del foglietto illustrativo.
 
 ## 2 Dichiarazione dei principi attivi e delle sostanze ausiliarie farmaceutiche
 
@@ -964,7 +964,13 @@ Allegato 7
 
 (art. 22*a*)
 
-# Lista delle modifiche secondo gli articoli 21−24 OM[^44] [^45]
+# Lista delle modifiche per i medicamenti per uso umano secondo gli articoli 21−24 OM[^47]
+
+Allegato 7a
+
+(art. 22*a*)
+
+# Lista delle modifiche per i medicamenti veterinari secondo gli articoli 25a e 25b OM[^48]
 
 Allegati 8 e 9
 
@@ -995,21 +1001,24 @@ Allegati 8 e 9
 [^25]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^26]: Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
 [^27]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 12 set. 2002 (RU 2002 3660). Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^28]: RS 812.212.21
-[^29]: RS 812.212.21
-[^30]: Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002, in vigore il 1° lug. 2002 (RU 2002 2502).
-[^31]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2019.
-[^32]: Introdotto dal n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502). Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013 (RU 2012 5651).
-[^33]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012 (RU 2012 5651). Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
-[^34]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^35]: RS 812.212.24
-[^36]: RS 812.212.24
-[^37]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
-[^38]: RS 812.212.23
-[^39]: RS 812.212.23
-[^40]: RS 812.212.23
+[^28]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
+[^29]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
+[^30]: RS 812.212.21
+[^31]: RS 812.212.21
+[^32]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
+[^33]: Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002, in vigore il 1° lug. 2002 (RU 2002 2502).
+[^34]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2019.
+[^35]: Introdotto dal n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502). Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013 (RU 2012 5651).
+[^36]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012 (RU 2012 5651). Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
+[^37]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^38]: RS 812.212.24
+[^39]: RS 812.212.24
+[^40]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
 [^41]: RS 812.212.23
-[^42]: RS 812.212.24
+[^42]: RS 812.212.23
 [^43]: RS 812.212.23
-[^44]: RS 812.212.21
-[^45]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+[^44]: RS 812.212.23
+[^45]: RS 812.212.24
+[^46]: RS 812.212.23
+[^47]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch.
+[^48]: Il testo del presente allegato non è pubblicato nella RU e nella RS (art. 5 LPubb, RS 170.512). È consultabile online all’indirizzo: www.swissmedic.ch.
