@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Ordonnance de l’OSAV du 3 décembre 2021 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2021-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211227/fr/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211227-fr-xml-1.xml"
+version: "2022-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220129/fr/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220129-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir <br>la propagation de l’influenza aviaire
 
-du 3 décembre 2021 (Etat le 27 décembre 2021)
+du 3 décembre 2021 (Etat le 29 janvier 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -113,6 +113,8 @@ L’ordonnance de l’OSAV du 26 novembre 2021 instituant des mesures destinées
 
 <sup>2</sup> Elle a effet jusqu’au 31 janvier 2022.
 
+<sup>3</sup> La durée de validité de la présente ordonnance et prolongée jusqu’au 15 mars 2022.[^7]
+
 Annexe 1
 
 (art. 2)
@@ -183,3 +185,4 @@ Canton de Genève: outre les régions mentionnées au ch. 1, le reste du territo
 [^4]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles-ci, JO L 174 du 3.6.2020, p. 64; modifié par le règlement délégué (UE) 2021/1140, JO L 247 du 13.7.2021, p. 50
 [^5]: Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le règlement (UE) 2020/1720, JO L 386 du 18.11.2020, p. 6
 [^6]: [RO 2021 777]
+[^7]: Introduit par le ch. I de l’O de l’OSAV du 27 janv. 2022, en vigueur depuis le 29 janv. 2022 (RO 2022 47).
