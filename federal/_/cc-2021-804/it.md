@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Ordinanza dell’USAV del 3 dicembre 2021 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2021-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211227/it/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211227-it-xml-1.xml"
+version: "2022-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220129/it/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220129-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria
 
-del 3 dicembre 2021 (Stato 27 dicembre 2021)
+del 3 dicembre 2021 (Stato 29 gennaio 2022) (Stato 29 gennaio 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -113,6 +113,8 @@ L’ordinanza dell’USAV del 26 novembre 2021[^6] che istituisce misure destina
 
 <sup>2</sup> Ha effetto sino al 31 gennaio 2022.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 15 marzo 2022.[^7]
+
 Allegato 1
 
 (art. 2)
@@ -135,7 +137,7 @@ Lago artificiale di Klingnau
 
 Lago artificiale di Niederried
 
-Lago di Baldegger
+Lago di Baldegg
 
 Lago dei Quattro Cantoni
 
@@ -183,3 +185,4 @@ Cantone di Ginevra: oltre alle zone di cui al numero 1, il restante territorio c
 [^4]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate, GU L 174 del 3.6.2020, pag. 64; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50.
 [^5]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2020/1720, GU L 386 del 18.11.20, pag. 6.
 [^6]: [RU 2021 777]
+[^7]: Introdotto dal n. I dell’O dell’USAV del 27 gen. 2022, in vigore dal 29 gen. 2022 (RU 2022 47).

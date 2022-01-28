@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Verordnung des BLV vom 3. Dezember 2021 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2021-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20211227/de/xml/fedlex-data-admin-ch-eli-cc-2021-804-20211227-de-xml-1.xml"
+version: "2022-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220129/de/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220129-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 3. Dezember 2021 (Stand am 27. Dezember 2021)
+vom 3. Dezember 2021 (Stand am 29. Januar 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -113,6 +113,8 @@ Die Verordnung des BLV vom 26. November 2021[^6] über Massnahmen zur Verhinderu
 
 <sup>2</sup> Sie gilt bis zum 31. Januar 2022.
 
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 15. März 2022 verlängert.[^7]
+
 Anhang 1
 
 (Art. 2)
@@ -183,3 +185,4 @@ Kanton Genf: zusätzlich zu den Gebieten nach Ziffer 1 das restliche Kantonsgebi
 [^4]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^5]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6.
 [^6]: [AS 2021 777]
+[^7]: Eingefügt durch Ziff. I der V des BLV vom 27. Jan. 2022, in Kraft seit 29. Jan. 2022 (AS 2022 47).
