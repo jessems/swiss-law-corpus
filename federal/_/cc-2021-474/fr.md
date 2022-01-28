@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Ordonnance de l’OSAV du 6 août 2021 instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège"
 lang: "fr"
-version: "2022-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220115/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220115-fr-xml-1.xml"
+version: "2022-01-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220129/fr/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220129-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV<br>instituant des mesures contre la propagation de la peste porcine africaine par les échanges d’importation, de transit et d’exportation avec les États membres de l’Union européenne, l’Islande et la Norvège
 
-du 6 août 2021 (Etat le 15 janvier 2022)
+du 6 août 2021 (Etat le 29 janvier 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -99,7 +99,7 @@ Les États membres de l’UE et les zones réglementées visées à l’art. 2, 
 
 | Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
 |---|---|
-| Règlement d’exécution (UE) 2021/605 | Règlement d’exécution (UE) 2021/605 de la Commission du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/2308, JO L 461 du 27.12.2021, p. 40 |
+| Règlement d’exécution (UE) 2021/605 | Règlement d’exécution (UE) 2021/605 de la Commission du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2022/65, JO L 11 <br>du 18.1.2022, p. 13 |
 
 L’annexe I du règlement d’exécution précité classe certaines zones des États membres concernés dans les trois parties ci-après en fonction du risque d’introduction du virus de la peste porcine africaine:
 
@@ -167,7 +167,7 @@ Les États membres de l’UE et les zones infectées selon le règlement délég
 
 | Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2022/28 | Décision d’exécution (UE) 2022/28 de la Commission du 10 janvier 2022 concernant certaines mesures d’urgence provisoires contre la peste porcine africaine en Italie, version du JO L 6 du 11.1.2022, p. 11 |
+| Décision d’exécution (UE) 2022/62 | Décision d’exécution (UE) 2022/62 de la Commission du 14 janvier 2022 concernant certaines mesures d’urgence contre la peste porcine africaine en Italie, version du JO L 10 du 17.1.2022, p. 84 |
 
 Des zones réglementées ont été délimitées dans l’État membre de l’UE suivant:
 
@@ -175,21 +175,13 @@ Italie
 
 ## 3 Autres zones réglementées
 
-Les États membres de l’UE et les zones réglementées selon le règlement délégué (UE) 2020/687<sup>[^15]</sup> qui ont été établies en plus des zones mentionnées au ch. 1 sont inscrits dans la décision d’exécution suivante:
-
-| Acte de l’UE | Titre et date de publication de l’acte et dates de publication des actes modificateurs |
-|---|---|
-| Décision d’exécution (UE) 2021/2021 | Décision d’exécution (UE) 2021/2021 de la Commission <br>du 18 novembre 2021 concernant certaines mesures d’urgence contre la peste porcine africaine en Allemagne, version du JO L 413 du 19.11.2021, p. 34 |
-
-Des zones réglementées ont été délimitées dans l’État membre de l’UE suivant:
-
-Allemagne
+Aucune zone réglementée selon le règlement délégué (UE) 2020/687[^15] n’a été délimitée dans les États membres de l’UE, hors des zones mentionnées au ch. 1.
 
 [^1]: RS 916.40
 [^2]: RS 916.443.11
 [^3]: RS 817.190
-[^4]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 14 janv. 2022, en vigueur depuis le 15 janv. 2022 (RO 2022 9).
-[^5]: Règlement d’exécution (UE) 2021/605 de la Commission du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2021/2308, JO L 461 du 27.12.2021, p. 40.
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 27 janv. 2022, en vigueur depuis le 29 janv. 2022 (RO 2022 46).
+[^5]: Règlement d’exécution (UE) 2021/605 de la Commission du 7 avril 2021 établissant des mesures spéciales de lutte contre la peste porcine africaine, JO L 129 du 15.4.2021, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2022/65, JO L 11 du 18.1.2022, p. 13.
 [^6]: Règlement délégué (UE) 2020/687 de la Commission du 17 décembre 2019 complétant le règlement (UE) 2016/429 du Parlement européen et du Conseil en ce qui concerne les règles relatives à la prévention de certaines maladies répertoriées et à la lutte contre celles-ci, JO L 174 du 3.6.2020, p. 64; modifié par le règlement délégué (UE) 2021/1140, JO L 247 du 13.7.2021, p. 50
 [^7]: Voir note de bas de page relative à l’art. 2, al. 1, let. a.
 [^8]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 14 janv. 2022, en vigueur depuis le 15 janv. 2022 (RO 2022 9).
