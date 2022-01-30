@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 15 octobre 2016"
 lang: "fr"
-version: "2021-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210909/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210909-fr-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220131-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2018
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 2019
 
-(Etat le 9 septembre 2021)
+(Etat le 31 janvier 2022)
 
 Texte original
 
@@ -319,7 +319,7 @@ Toute Partie peut, à tout moment avant l’entrée en vigueur du présent Amend
 
 (Suivent les signatures)
 
-Champ d’application le 9 septembre 2021
+Champ d’application le 31 janvier 2022
 
 | états parties | Ratification <br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -359,6 +359,7 @@ Champ d’application le 9 septembre 2021
 | Croatie | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Cuba | 20 juin | 2019 | 18 septembre | 2019 |
 | Danemark <sup>a</sup> | 6 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
+| El Salvador | 13 septembre | 2021 | 12 décembre | 2021 |
 | équateur | 22 janvier | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Estonie | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Eswatini | 24 novembre | 2020 | 22 février | 2021 |
@@ -376,6 +377,7 @@ Champ d’application le 9 septembre 2021
 | Honduras | 28 janvier | 2019 | 28 avril | 2019 |
 | Îles Cook | 22 août | 2019 | 20 novembre | 2019 |
 | Îles Marshall | 15 mai | 2017 | 1<sup>er</sup> janvier | 2019 |
+| Inde | 27 septembre | 2021 | 26 décembre | 2021 |
 | Irlande | 12 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Islande | 25 janvier | 2021 | 25 avril | 2021 |
 | Japon | 18 décembre | 2018 | 1<sup>er</sup> janvier | 2019 |
@@ -426,8 +428,10 @@ Champ d’application le 9 septembre 2021
 | Samoa | 23 mars | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Saint-Marin | 20 octobre | 2020 | 18 janvier | 2021 |
 | Saint-Siège* | 17 juin | 2020 A | 15 septembre | 2020 |
+| Sainte-Lucie | 2 novembre | 2021 | 31 janvier | 2022 |
 | Sao Tomé-et-Principe | 4 octobre | 2019 | 2 janvier | 2020 |
 | Sénégal | 31 août | 2018 | 1<sup>er</sup> janvier | 2019 |
+| Serbie | 8 octobre | 2021 | 6 janvier | 2022 |
 | Seychelles | 20 août | 2019 | 18 novembre | 2019 |
 | Sierra Leone | 15 juin | 2020 | 13 septembre | 2020 |
 | Slovaquie | 16 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
@@ -442,6 +446,7 @@ Champ d’application le 9 septembre 2021
 | Trinité-et-Tobago | 17 novembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Tunisie | 27 août | 2021 | 25 novembre | 2021 |
 | Turkménistan | 31 août | 2020 | 29 novembre | 2020 |
+| Turquie* | 10 novembre | 2021 | 8 février | 2022 |
 | Tuvalu | 21 septembre | 2017 | 1<sup>er</sup> janvier | 2019 |
 | Union européenne* | 27 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Uruguay | 12 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
