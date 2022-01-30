@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2021-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210909/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210909-it-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220131-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,9 @@ RU **2018** 5421
 
 Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo strato di ozono
 
-Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016
+Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018
-
-Entrato in vigore per la Svizzera il 1° gennaio 2019
-
-(Stato 9 settembre 2021)
+(Stato 31 gennaio 2022)
 
 Traduzione
 
@@ -321,7 +317,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 settembre 2021
+Campo d’applicazione il 31 gennaio 2022
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -363,6 +359,7 @@ Campo d’applicazione il 9 settembre 2021
 | Cuba | 20 giugno | 2019 | 18 settembre | 2019 |
 | Danimarca <sup>a</sup> | 6 dicembre | 2018 | 1° gennaio | 2019 |
 | Ecuador | 22 gennaio | 2018 | 1° gennaio | 2019 |
+| El Salvador | 13 settembre | 2021 | 12 dicembre | 2021 |
 | Estonia | 27 settembre | 2018 | 1° gennaio | 2019 |
 | Eswatini | 24 novembre | 2020 | 22 febbraio | 2021 |
 | Etiopia | 5 luglio | 2019 | 3 ottobre | 2019 |
@@ -379,6 +376,7 @@ Campo d’applicazione il 9 settembre 2021
 | Grenada | 29 maggio | 2018 | 1° gennaio | 2019 |
 | Guinea-Bissau | 22 ottobre | 2018 | 1° gennaio | 2019 |
 | Honduras | 28 gennaio | 2019 | 28 aprile | 2019 |
+| India | 27 settembre | 2021 | 26 dicembre | 2021 |
 | Irlanda | 12 marzo | 2018 | 1° gennaio | 2019 |
 | Islanda | 25 gennaio | 2021 | 25 aprile | 2021 |
 | Isole Marshall | 15 maggio | 2017 | 1° gennaio | 2019 |
@@ -425,10 +423,12 @@ Campo d’applicazione il 9 settembre 2021
 | Russia | 3 ottobre | 2020 | 1o gennaio | 2021 |
 | Samoa | 23 marzo | 2018 | 1° gennaio | 2019 |
 | San Marino | 20 ottobre | 2020 | 18 gennaio | 2021 |
+| Santa Lucia | 2 novembre | 2021 | 31 gennaio | 2022 |
 | Santa Sede* | 17 giugno | 2020 A | 15 settembre | 2020 |
 | São Tomé e Príncipe | 4 ottobre | 2019 | 2 gennaio | 2020 |
 | Seicelle | 20 agosto | 2019 | 18 novembre | 2019 |
 | Senegal | 31 agosto | 2018 | 1° gennaio | 2019 |
+| Serbia | 8 ottobre | 2021 | 6 gennaio | 2022 |
 | Sierra Leone | 15 giugno | 2020 | 13 settembre | 2020 |
 | Siria | 5 aprile | 2021 | 4 luglio | 2021 |
 | Slovacchia | 16 novembre | 2017 | 1° gennaio | 2019 |
@@ -441,6 +441,7 @@ Campo d’applicazione il 9 settembre 2021
 | Tonga | 17 settembre | 2018 | 1° gennaio | 2019 |
 | Trinidad e Tobago | 17 novembre | 2017 | 1° gennaio | 2019 |
 | Tunisia | 27 agosto | 2021 | 25 novembre | 2021 |
+| Turchia* | 10 novembre | 2021 | 8 febbraio | 2022 |
 | Turkmenistan | 31 agosto | 2020 | 29 novembre | 2020 |
 | Tuvalu | 21 settembre | 2017 | 1° gennaio | 2019 |
 | Uganda | 21 giugno | 2018 | 1° gennaio | 2019 |

@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2021-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20210909/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20210909-de-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20220131/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20220131-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 9. September 2021)
+(Stand am 31. Januar 2022)
 
 Übersetzung
 
@@ -210,7 +210,7 @@ Die Tabelle für Gruppe I der Anlage A des Protokolls wird durch folgende Tabell
 |  | C<sub>2</sub>F<sub>3</sub>Cl<sub>3</sub> | (FCKW-113) | 0,8 | 6130 |
 |  | C<sub>2</sub>F<sub>4</sub>Cl<sub>2</sub> | (FCKW-114) | 1,0 | 10000 |
 |  | C<sub>2</sub>F<sub>5</sub>Cl | (FCKW-115) | 0,6 | 7370 |
-| ... |  |  |  |  |
+| … |  |  |  |  |
 
 Anlage C und Anlage F
 
@@ -318,9 +318,9 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. September 2021
+Geltungsbereich am 31. Januar 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
 | Albanien | 18. Januar | 2019 | 18. April | 2019 |
 | Andorra | 23. Januar | 2019 | 23. April | 2019 |
@@ -350,6 +350,7 @@ Geltungsbereich am 9. September 2021
 | Deutschland | 14. November | 2017 | 1. Januar | 2019 |
 | Dominikanische Republik | 14. April | 2021 | 13. Juli | 2021 |
 | Ecuador | 22. Januar | 2018 | 1. Januar | 2019 |
+| El Salvador | 13. September | 2021 | 12. Dezember | 2021 |
 | Estland | 27. September | 2018 | 1. Januar | 2019 |
 | Eswatini | 24. November | 2020 | 22. Februar | 2021 |
 | Europäische Union* | 27. September | 2018 | 1. Januar | 2019 |
@@ -364,6 +365,7 @@ Geltungsbereich am 9. September 2021
 | Guinea-Bissau | 22. Oktober | 2018 | 1. Januar | 2019 |
 | Heiliger Stuhl* | 17. Juni | 2020 B | 15. September | 2020 |
 | Honduras | 28. Januar | 2019 | 28. April | 2019 |
+| Indien | 27. September | 2021 | 26. Dezember | 2021 |
 | Irland | 12. März | 2018 | 1. Januar | 2019 |
 | Island | 25. Januar | 2021 | 25. April | 2021 |
 | Japan | 18. Dezember | 2018 | 1. Januar | 2019 |
@@ -423,11 +425,13 @@ Geltungsbereich am 9. September 2021
 | Schweden | 17. November | 2017 | 1. Januar | 2019 |
 | Schweiz | 7. November | 2018 | 1. Januar | 2019 |
 | Senegal | 31. August | 2018 | 1. Januar | 2019 |
+| Serbien | 8. Oktober | 2021 | 6. Januar | 2022 |
 | Seychellen | 20. August | 2019 | 18. November | 2019 |
 | Sierra Leone | 15. Juni | 2020 | 13. September | 2020 |
 | Slowakei | 16. November | 2017 | 1. Januar | 2019 |
 | Slowenien | 7. Dezember | 2018 | 1. Januar | 2019 |
 | Sri Lanka | 28. September | 2018 | 1. Januar | 2019 |
+| St. Lucia | 2. November | 2021 | 31. Januar | 2022 |
 | Südafrika | 1. August | 2019 | 30. Oktober | 2019 |
 | Syrien | 5. April | 2021 | 4. Juli | 2021 |
 | Togo | 8. März | 2018 | 1. Januar | 2019 |
@@ -436,6 +440,7 @@ Geltungsbereich am 9. September 2021
 | Tschad | 26. März | 2019 | 24. Juni | 2019 |
 | Tschechische Republik | 27. September | 2018 | 1. Januar | 2019 |
 | Tunesien | 27. August | 2021 | 25. November | 2021 |
+| Türkei* | 10. November | 2021 | 8. Februar | 2022 |
 | Turkmenistan | 31. August | 2020 | 29. November | 2020 |
 | Tuvalu | 21. September | 2017 | 1. Januar | 2019 |
 | Uganda | 21. Juni | 2018 | 1. Januar | 2019 |
@@ -447,7 +452,7 @@ Geltungsbereich am 9. September 2021
 | Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Vietnam | 27. September | 2019 | 26. Dezember | 2019 |
 | Zypern | 22. Juli | 2019 | 20. Oktober | 2019 |
-| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Vereinten <br>Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: SR 0.814.021
 [^2]: SR 0.814.021.4
