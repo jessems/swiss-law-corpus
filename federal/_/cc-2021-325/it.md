@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-it-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220131-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 25 gennaio 2022) (Stato 25 gennaio 2022)
+del 4 giugno 2021 (Stato 31 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -590,9 +590,9 @@ Allegato 2
   - d. in caso di somministrazione di dosi supplementari: il giorno della somministrazione della dose supplementare.
 - 1.2
   Durata di validità:
-  - a. per una vaccinazione di cui al numero 1.1 lettera a: 365 giorni dalla somministrazione dell’ultima dose;
-  - b. per una vaccinazione di cui al numero 1.1 lettera b: 365 giorni a partire dal 22° giorno dopo la somministrazione dellʼultima dose;
-  - c. per una vaccinazione di cui al numero 1.1 lettera d: 365 giorni.
+  - a. per una vaccinazione di cui al numero 1.1 lettera a: 270 giorni dalla somministrazione dell’ultima dose;
+  - b. per una vaccinazione di cui al numero 1.1 lettera b: 270 giorni a partire dal 22° giorno dopo la somministrazione dellʼultima dose;
+  - c. per una vaccinazione di cui al numero 1.1 lettera d: 270 giorni.
 
 ## 2 Informazioni sul vaccino somministrato
 
@@ -654,8 +654,8 @@ Allegato 3
   - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: il giorno del prelievo del campione per l’analisi per gli anticorpi contro il SARS-CoV-2.
 - 1.2
   Durata di validità:
-  - a. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1: 365 giorni calcolati dal giorno del risultato del test di cui al numero 1.1 lettera a;
-  - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: 90 giorni calcolati dal giorno del prelievo del campione di cui al numero 1.1 lettera b.
+  - a. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1: 270 giorni calcolati dal giorno del risultato positivo del test di cui al numero 1.1 lettera a;
+  - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: 90 giorni calcolati dal giorno del prelievo del campione per l’analisi di cui al numero 1.1 lettera b.
 
 ## 2 Informazioni sulla malattia contratta e sul momento della guarigione
 

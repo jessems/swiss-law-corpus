@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-fr-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220131-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 25 janvier 2022)
+du 4 juin 2021 (Etat le 31 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -590,9 +590,9 @@ Annexe 2
   - d. en cas de doses supplémentaires: le jour de l’administration de la dose supplémentaire.
 - 1.2
   Durée de validité:
-  - a. pour la vaccination selon le ch. 1.1, let. a: 365 jours à partir de l’administration de la seconde dose;
-  - b. pour la vaccination selon le ch. 1.1, let. b: 365 jours à partir du 22e jour suivant l’administration de la dose;
-  - c. pour la vaccination selon le ch. 1.1, let. d: 365 jours.
+  - a. pour la vaccination selon le ch. 1.1, let. a: 270 jours à partir de l’administration de la dernière dose;
+  - b. pour la vaccination selon le ch. 1.1, let. b: 270 jours à partir du 22<sup>e</sup> jour suivant l’administration de la dernière dose;
+  - c. pour la vaccination selon le ch. 1.1, let. d: 270 jours.
 
 ## 2 Indications concernant le vaccin administré
 
@@ -654,8 +654,8 @@ Annexe 3
   - b. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 3: le jour du prélèvement de l’échantillon pour l’analyse des anticorps contre le SARS-CoV-2.
 - 1.2
   Durée de validité:
-  - a. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 1: 365 jours à compter de la date du résultat du test visé au ch. 1.1, let. a;
-  - b. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 3: 90 jours à compter de la date du prélèvement de l’échantillon visé au ch. 1.1, let. b.
+  - a. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 1: 270 jours à compter de la date du résultat positif visé au ch. 1.1, let. a;
+  - b. pour les certificats de guérison COVID-19 visés à l’art. 16, al. 3: 90 jours à compter de la date de l’analyse visée au ch. 1.1, let. b.
 
 ## 2 Indications concernant la maladie dont la personne a guéri <br>et la date de la guérison
 

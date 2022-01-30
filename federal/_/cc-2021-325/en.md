@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-en-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220131/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220131-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 25 January 2022)
+of 4 June 2021 (Status as of 31 January 2022)
 
 The Swiss Federal Council,
 
@@ -593,9 +593,9 @@ Annex 2
   - d. in the case of additional doses: on the day the additional dose is administered.
 - 1.2
   Duration of validity:
-  - a. for a vaccination in accordance with number 1.1 letter a: 365 days from the date of administration of the final dose;
-  - b. for a vaccination in accordance with number 1.1 letter b: 365 days from the 22nd day after the first dose was administered;
-  - c. for a vaccination in accordance with number 1.1 letter d: 365 days..
+  - a. for a vaccination in accordance with number 1.1 letter a: 270 days from the date of administration of the final dose;
+  - b. for a vaccination in accordance with number 1.1 letter b: 270 days from the 22nd day after the first dose was administered;
+  - c. for a vaccination in accordance with number 1.1 letter d: 270 days..
 
 ## 2 Details of the vaccine administered
 
@@ -657,8 +657,8 @@ Annex 3
   - b. for COVID-19 recovery certificates pursuant to Article 16 paragraph 3: on the day on which the sample was taken for analysis for Sars-CoV-2 antibodies.
 - 1.2
   Period of validity:
-  - a. for COVID-19 recovery certificates pursuant to Article 16 paragraph 1: 365 days from the date of the test result referred to in number 1.1 letter a;
-  - b. for COVID-19 recovery certificates pursuant to Article 16 paragraph 3: 90 days from the date on which the sample was taken in accordance with number 1.1 letter b.
+  - a. for COVID-19 recovery certificates pursuant to Article 16 paragraph 1: 270 days from the date of the positive result referred to in number 1.1 letter a;
+  - b. for COVID-19 recovery certificates pursuant to Article 16 paragraph 3: 90 days from the date of the analysis in accordance with number 1.1 letter b.
 
 ## 2 Details of the disease contracted and the date of recovery
 
