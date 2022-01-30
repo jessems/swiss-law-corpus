@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220125-fr-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220131-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 25 janvier 2022)
+du 23 juin 2021 (Etat le 31 janvier 2022)
 
 Le Conseil fédéral suisse,
 
@@ -570,15 +570,15 @@ Annexe 2
   - b. autorisé par l’Agence européenne des médicaments pour l’Union européenne et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée;
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée;
   - d. dont il peut être prouvé qu’il a la même composition qu’un vaccin autorisé au sens des let. a, b ou c, mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
-- 1.2 La durée pendant laquelle les résidents vaccinés des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. a) est de 365 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 365 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
+- 1.2 La durée pendant laquelle les résidents vaccinés des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. a) est de 270 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 270 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
 - 1.3 La durée pendant laquelle les personnes vaccinées sont exemptées de la quarantaine-contact après la vaccination (art. 7, al. 2, let. a) est de 120 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 120 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
 
 ## 2 Personnes guéries
 
 - 2.1
   Les résidents guéris des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. b) pendant les durées suivantes:
-  - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2, d’un test rapide SARS-CoV-2 avec application par un professionnel ou d’une analyse immunologique en laboratoire des antigènes du SARS-CoV-2: du 6<sup>e</sup> au 365<sup>e</sup> jour à compter de la confirmation de leur infection;
-  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^57]: pendant la durée de validité du certificat.
+  - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2, d’un test rapide SARS-CoV-2 avec application par un professionnel ou d’une analyse immunologique en laboratoire des antigènes du SARS-CoV-2: de la fin de l’isolement jusqu’au 270<sup>e</sup> jour à compter de la confirmation de leur infection;
+  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^57]: pendant la durée de validité du certificat correspondant.
 - 2.2 Les personnes guéries sont exemptées de la quarantaine-contact (art. 7, al. 2, let. b) pendant la durée suivante: du 6<sup>e</sup> au 120<sup>e</sup> jour à compter de la confirmation de leur infection par une analyse de biologie moléculaire pour le SARS-CoV-2, un test rapide SARS-CoV-2 avec application par un professionnel ou une analyse immunologique en laboratoire des antigènes du SARS-CoV-2.
 
 Annexe 3
