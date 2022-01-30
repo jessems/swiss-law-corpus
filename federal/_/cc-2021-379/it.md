@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220125-it-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220131-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 25 gennaio 2022)
+del 23 giugno 2021 (Stato 31 gennaio 2022) (Stato 31 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -568,14 +568,14 @@ Allegato 2
   - c. omologato secondo la Lista per l’uso di emergenza dell’OMS e che è stato interamente somministrato conformemente alle prescrizioni o alle raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. che presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata;
   - e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2<sup>bis</sup>, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
-- 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) è di 365 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 365 giorni a partire dal 22° giorno dopo la vaccinazione.
+- 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) è di 270 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione.
 - 1.3 Il lasso di tempo durante il quale le persone vaccinate sono esentate dall’obbligo della quarantena dei contatti dopo la vaccinazione (art. 7 cpv. 2 lett. a) è di 120 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 120 giorni a partire dal 22° giorno dopo la vaccinazione.
 
 ## 2 Persone guarite
 
 - 2.1
-  Gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b) durante il seguente lasso di tempo:
-  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2, di test rapido per il SARS-CoV-2 per uso professionale o di analisi immunologica di laboratorio degli antigeni SARS-CoV-2: dal 6° al 365° giorno dalla conferma del contagio;
+  Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b):
+  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2, di test rapido per il SARS-CoV-2 per uso professionale o di analisi immunologica di laboratorio degli antigeni SARS-CoV-2: dalla fine dell’isolamento al 270° giorno dalla conferma del contagio;
   - b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^57] sui certificati COVID-19: per la durata di validità del relativo certificato.
 - 2.2 Le persone guarite sono esentate dalla quarantena dei contatti (art. 7 cpv. 2 lett. b) dal 6° al 120° giorno dalla conferma del contagio mediante analisi di biologia molecolare per il rilevamento del SARS-CoV-2, test rapido per il SARS-CoV-2 per uso professionale o analisi immunologica di laboratorio degli antigeni SARS-CoV-2.
 
