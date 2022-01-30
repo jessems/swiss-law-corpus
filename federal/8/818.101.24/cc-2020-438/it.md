@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220125-it-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220131-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 25 gennaio 2022)
+del 19 giugno 2020 (Stato 31 gennaio 2022) (Stato 31 gennaio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -481,29 +481,29 @@ Sono considerate particolarmente a rischio:
 
 Non sono considerate particolarmente a rischio:
 
-- a. le donne incinte vaccinate contro il COVID-19, durante 365 giorni a partire dalla vaccinazione completa;
+- a. le donne incinte vaccinate contro il COVID-19, durante 270 giorni a partire dalla vaccinazione completa;
 - b.
   le persone di cui al capoverso 10 che sono state contagiate dal SARS-CoV-2 e sono considerate guarite:
-  - 1. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: per 365 giorni a partire dall’11° giorno dopo la conferma del contagio,
-  - 2. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021<sup>[^92]</sup> sui certificati COVID-19: per la durata di validità del relativo certificato.
+  - 1. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: per 270 giorni a partire dall’11° giorno dopo la conferma del contagio,
+  - 2. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^92] sui certificati COVID-19: per la durata di validità del relativo certificato.[^93]
 
 <sup>12</sup> Le patologie e anomalie genetiche di cui al capoverso 10 lettera b sono precisate nell’allegato 7 in base a criteri medici. L’elenco di questi criteri non è esaustivo. È fatta salva una valutazione clinica del rischio nel singolo caso, che può portare a classificare anche persone di cui al capoverso 11 tra quelle particolarmente a rischio.
 
 <sup>13</sup> Il DFI aggiorna costantemente l’allegato 7 in base allo stato delle conoscenze scientifiche.
 
-<sup>14</sup> Alla protezione generale dei lavoratori si applica l’articolo 25 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021<sup>[^93]</sup>.
+<sup>14</sup> Alla protezione generale dei lavoratori si applica l’articolo 25 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021<sup>[^94]</sup>.
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 2020[^94] è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 2020[^95] è abrogata.
 
-###### Art. 28a[^95] Disposizione transitoria della modifica dell’11 settembre 2020
+###### Art. 28a[^96] Disposizione transitoria della modifica dell’11 settembre 2020
 
 I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24 del diritto anteriore possono continuare a essere immessi in commercio fino al 30 giugno 2021.
 
-###### Art. 28b[^96] Disposizioni transitorie della modifica del 23 giugno 2021
+###### Art. 28b[^97] Disposizioni transitorie della modifica del 23 giugno 2021
 
 <sup>1</sup> Le autorizzazioni per l’immissione in commercio di test autodiagnostici SARS-CoV-2 rilasciate da Swissmedic in virtù dell’articolo 23*a* del diritto anteriore restano valide sino alla scadenza della loro durata.
 
@@ -511,7 +511,7 @@ I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24
 
 <sup>3</sup> Le domande pendenti al momento dell’entrata in vigore della modifica del 23 giugno 2021 sono trattate in virtù dell’articolo 23*a* del diritto anteriore.
 
-###### Art. 28c[^97] Disposizione transitoria della modifica del 25 agosto 2021
+###### Art. 28c[^98] Disposizione transitoria della modifica del 25 agosto 2021
 
 I test rapidi SARS-CoV-2 per uso professionale utilizzati sulla base dell’articolo 24*a* del diritto anteriore possono continuare a essere utilizzati fino al 25 ottobre 2021 a condizione che siano adempiuti i requisiti di cui all’articolo 24.
 
@@ -519,17 +519,17 @@ I test rapidi SARS-CoV-2 per uso professionale utilizzati sulla base dell’arti
 
 <sup>1</sup> La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
 
-<sup>2</sup> Si applica fino al 13 settembre 2020.[^98]
+<sup>2</sup> Si applica fino al 13 settembre 2020.[^99]
 
-<sup>3</sup> ...[^99]
+<sup>3</sup> ...[^100]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021, fatto salvo il capoverso 5. [^100]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021, fatto salvo il capoverso 5. [^101]
 
-<sup>5</sup> L’articolo 27 ha effetto sino all’entrata in vigore delle disposizioni sullo svolgimento dell’assemblea generale di cui alla modifica del 19 giugno 2020[^101] del Codice delle obbligazioni[^102] (Diritto della società anonima), ma al massimo sino al 31 dicembre 2023. [^103]
+<sup>5</sup> L’articolo 27 ha effetto sino all’entrata in vigore delle disposizioni sullo svolgimento dell’assemblea generale di cui alla modifica del 19 giugno 2020[^102] del Codice delle obbligazioni[^103] (Diritto della società anonima), ma al massimo sino al 31 dicembre 2023. [^104]
 
-<sup>6</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2022, fatti salvi i capoversi 5 e 7.[^104]
+<sup>6</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2022, fatti salvi i capoversi 5 e 7.[^105]
 
-<sup>7</sup> L’articolo 27*a* e l’allegato 7 hanno effetto sino al 31 marzo 2022.[^105]
+<sup>7</sup> L’articolo 27*a* e l’allegato 7 hanno effetto sino al 31 marzo 2022.[^106]
 
 Allegato 1
 
@@ -583,8 +583,8 @@ Allegato 1a
   - b. è stato approvato dall’Agenzia europea per i medicinali per l’Unione europea ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - c. è stato approvato secondo la Lista per l’uso di emergenza dell’OMS ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata.
-- 2 Il periodo durante il quale le persone vaccinate sono escluse dal divieto d’entrata di cui all’articolo 4 capoverso 1 è di 365 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 365 giorni a partire dal 22° giorno dalla vaccinazione completa.
-- 3 La vaccinazione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 1 dell’ordinanza del 4 giugno 2021[^106] sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
+- 2 Il periodo durante il quale le persone vaccinate sono escluse dal divieto d’entrata di cui all’articolo 4 capoverso 1 è di 270 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione completa.
+- 3 La vaccinazione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 1 dell’ordinanza del 4 giugno 2021[^107] sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
 - 4
   Sono ammesse anche attestazioni diverse da quelle di cui al numero 3, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere le seguenti informazioni:
   - a. la data della vaccinazione;
@@ -658,7 +658,7 @@ Allegato 4
 - 48. Soluzioni per infusioni
 - 49. Sotrovimab
 
-## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^107]relativa ai dispositivi medici
+## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^108]relativa ai dispositivi medici
 
 - 1. Respiratori
 - 2. Apparecchi di monitoraggio per la medicina intensiva
@@ -673,7 +673,7 @@ Allegato 4
 
 ## 3. Dispositivi di protezione individuale e altri dispositivi
 
-### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanzadel 25 ottobre 2017[^108] sui DPI
+### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanzadel 25 ottobre 2017[^109] sui DPI
 
 - 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 - 2. Camici protettivi
@@ -711,7 +711,7 @@ Allegato 6
 - 1.1.1
   La Confederazione assume le spese per le analisi di biologia molecolare per il SARS-CoV-2 soltanto nei seguenti casi:
   - a. per le persone sintomatiche;
-  - b. per le persone che hanno avuto un contatto stretto ai sensi dell’articolo 7 capoverso 1 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021[^109];
+  - b. per le persone che hanno avuto un contatto stretto ai sensi dell’articolo 7 capoverso 1 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021[^110];
   - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 8 dell’ordinanza COVID-19 situazione particolare;
   - d. ...
   - e. per le persone informate dall’app SwissCovid di essere potenzialmente entrate in contatto stretto con una persona infettata dal SARS-CoV-2; la Confederazione assume le spese per un singolo test;
@@ -731,16 +731,16 @@ Allegato 6
   - a.
     per il prelievo del campione:
     - 1.
-      dai seguenti fornitori di prestazioni secondo la LAMal[^110]:
+      dai seguenti fornitori di prestazioni secondo la LAMal[^111]:
       - – medici
       - – farmacisti
       - – ospedali
-      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^111] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
+      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^112] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
       - – case di cura
       - – organizzazioni di cure e d’aiuto a domicilio,
     - 2. da centri di test gestiti dal Cantone o su suo incarico,
     - 3. da istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale,
-    - 4. da assistenti secondo la LAI[^112];
+    - 4. da assistenti secondo la LAI[^113];
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 1.1.3
   Per le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo 153.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
@@ -878,9 +878,9 @@ Allegato 6
     - 1. secondo il numero 1.2,
     - 2. secondo i numeri 1.7, 2.2 e 3.2;
   - i. nell’ambito dello studio e del controllo di un focolaio su ordine di un medico;
-  - j.[^113] ...
+  - j.[^114] ...
   - k. bambini al di sotto dei 16 anni;
-  - l. persone che possono attestare di non potersi far vaccinare per motivi medici; quale attestato è ammesso il certificato di un medico autorizzato a esercitare la professione sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006<sup>[^114]</sup> sulle professioni mediche;
+  - l. persone che possono attestare di non potersi far vaccinare per motivi medici; quale attestato è ammesso il certificato di un medico autorizzato a esercitare la professione sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006<sup>[^115]</sup> sulle professioni mediche;
   - m. visitatori di ospedali, case di cura e per anziani nonché altri istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale;
   - n. per le persone che non rientrano nelle lettere a–m, se è già stata somministrata loro una dose di vaccino, ma non sono ancora vaccinate secondo l’allegato 1*a* numero 1, per sei settimane dalla somministrazione della dose di vaccino; nel caso del vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen per 22 giorni;
   - o. per tutte le persone che non rientrano nelle lettere a–n.
@@ -1152,7 +1152,7 @@ Allegato 6
 | – per l’esecuzione di un’aggregazione centralizzata nei casi di cui al numero 3.2.1, per ogni campione aggregato | 18.50 fr. |
 | Per l’emissione del certificato di test COVID-19 | 2.50 fr. |
 
-### 3.3[^115] ...
+### 3.3[^116] ...
 
 ## 4 Limitazioni
 
@@ -1361,26 +1361,27 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^90]: Nuovo testo giusta l’all. n. 2 dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
 [^91]: RS 830.31
 [^92]: RS 818.102.2
-[^93]: RS 818.101.26
-[^94]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
-[^95]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
-[^96]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
-[^97]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^98]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
-[^99]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^100]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test) (RU 2020 3695). Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
-[^101]: RU 2020 4005
-[^102]: RS 220
-[^103]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
-[^104]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
+[^93]: Nuovo testo giusta l’all. n. 2 dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 31 gen. 2022 al 31 mar. 2022 (RU 2022 21).
+[^94]: RS 818.101.26
+[^95]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+[^96]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
+[^97]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
+[^98]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^99]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
+[^100]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^101]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test) (RU 2020 3695). Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
+[^102]: RU 2020 4005
+[^103]: RS 220
+[^104]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
 [^105]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
-[^106]: RS 818.102.2
-[^107]: RS 812.213
-[^108]: RS 930.115
-[^109]: RS 818.101.26
-[^110]: RS 832.10
-[^111]: RS 832.102
-[^112]: RS 831.20
-[^113]: In vigore fino al 10 ott. 2021 (RU 2021 145, 507, 582).
-[^114]: RS 811.11
-[^115]: In vigore fino al 30 set. 2021 (RU 2021 507).
+[^106]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
+[^107]: RS 818.102.2
+[^108]: RS 812.213
+[^109]: RS 930.115
+[^110]: RS 818.101.26
+[^111]: RS 832.10
+[^112]: RS 832.102
+[^113]: RS 831.20
+[^114]: In vigore fino al 10 ott. 2021 (RU 2021 145, 507, 582).
+[^115]: RS 811.11
+[^116]: In vigore fino al 30 set. 2021 (RU 2021 507).
