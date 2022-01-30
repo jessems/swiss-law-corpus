@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinance of 23 June 2021 on Measures to Combat the COVID-19 epidemic in International Travel (COVID-19 Ordinance on International Travel)"
 lang: "en"
-version: "2022-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220122/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220122-en-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220131/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220131-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Measures to Combat <br>the COVID-19 epidemic in <br>Internation
 
 (COVID-19 Ordinance on International Travel)**[^1]**
 
-of 23 June 2021 (Status as of 22 January 2022)
+of 23 June 2021 (Status as of 31 January 2022)
 
 The Swiss Federal Council,
 
@@ -327,7 +327,7 @@ Annex 2
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - c. is authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - d. has been shown to have the same composition as a vaccine licensed under letter a or b but marketed by a licence holder under a different name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
-- 1.2 The vaccination is regarded as being effective for 365 days from the date on which it was administered in full; the Janssen Ad26.COV2.S / Covid-19 vaccine is regarded as being effective for 365 days from the 22nd day after it was administered in full.
+- 1.2 The vaccination is regarded as being effective for 270 days from the date on which it was administered in full; the Janssen Ad26.COV2.S / Covid-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
 - 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Certificates Ordinance of 4 June 2021[^65] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
 - 1.4
   Proof may also be provided in a different form from that in number 1.3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
@@ -338,7 +338,7 @@ Annex 2
 
 - 2.1
   Recovery is valid for the following duration:
-  - a. when based on a molecular-biological analysis for Sars-CoV-2: from the eleventh to the 365th day after confirmation of infection;
+  - a. when based on a molecular-biological analysis for Sars-CoV-2: from the eleventh to the 270th day after confirmation of infection;
   - b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^66]: for the term of validity of the certificate concerned.
 - 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 2 of the COVID-19 Certificates Ordinance of 4 June 2021 or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
 - 2.3
