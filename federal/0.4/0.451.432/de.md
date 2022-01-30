@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protokoll von Nagoya vom 29. Oktober 2010 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt (mit Anhang)"
 lang: "de"
-version: "2020-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20200904/de/xml/fedlex-data-admin-ch-eli-cc-2014-532-20200904-de-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220131/de/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220131-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Juli 2014
 
 In Kraft getreten für die Schweiz am 12. Oktober 2014
 
-(Stand am 4. September 2020)
+(Stand am 31. Januar 2022)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -509,7 +509,7 @@ Anlage
 - p) soziale Anerkennung;
 - q) gemeinschaftliche Inhaberschaft an einschlägigen Rechten des geistigen Eigentums.
 
-Geltungsbereich am 4. September 2020
+Geltungsbereich am 31. Januar 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -520,12 +520,14 @@ Geltungsbereich am 4. September 2020
 | Antigua und Barbuda | 12. Dezember | 2016 | 12. März | 2017 |
 | Argentinien* | 9. Dezember | 2016 | 9. März | 2017 |
 | Äthiopien | 16. November | 2012 B | 12. Oktober | 2014 |
+| Bahamas | 30. Dezember | 2021 B | 30. März | 2022 |
 | Belarus | 26. Juni | 2014 B | 12. Oktober | 2014 |
 | Belgien* | 9. August | 2016 | 7. November | 2016 |
 | Benin | 22. Januar | 2014 | 12. Oktober | 2014 |
 | Bhutan | 30. September | 2013 | 12. Oktober | 2014 |
 | Bolivien | 6. Oktober | 2016 B | 4. Januar | 2017 |
 | Botsuana | 21. Februar | 2013 B | 12. Oktober | 2014 |
+| Brasilien* | 4. März | 2021 | 2. Juni | 2021 |
 | Bulgarien | 11. August | 2016 | 9. November | 2016 |
 | Burkina Faso | 10. Januar | 2014 | 12. Oktober | 2014 |
 | Burundi | 3. Juli | 2014 B | 12. Oktober | 2014 |
@@ -562,6 +564,7 @@ Geltungsbereich am 4. September 2020
 | Katar | 25. Januar | 2017 B | 25. April | 2017 |
 | Kenia | 7. April | 2014 | 12. Oktober | 2014 |
 | Kirgisistan | 15. Juni | 2015 B | 13. September | 2015 |
+| Kiribati | 4. Juni | 2021 B | 2. September | 2021 |
 | Komoren | 28. Mai | 2013 B | 12. Oktober | 2014 |
 | Kongo (Brazzaville) | 14. Mai | 2015 | 12. August | 2015 |
 | Kongo (Kinshasa) | 4. Februar | 2015 | 5. Mai | 2015 |
@@ -631,6 +634,8 @@ Geltungsbereich am 4. September 2020
 | Tonga | 3. Oktober | 2019 B | 1. Januar | 2020 |
 | Tschad | 11. Oktober | 2017 | 9. Januar | 2018 |
 | Tschechische Republik | 6. Mai | 2016 | 4. August | 2016 |
+| Tunesien | 27. August | 2021 | 25. November | 2021 |
+| Turkmenistan | 4. November | 2020 B | 2. Februar | 2021 |
 | Tuvalu | 28. August | 2018 B | 26. November | 2018 |
 | Uganda | 25. Juni | 2014 B | 12. Oktober | 2014 |
 | Ungarn | 29. April | 2014 | 12. Oktober | 2014 |

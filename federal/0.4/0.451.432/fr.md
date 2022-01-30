@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocole de Nagoya du 29 octobre 2010 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (avec annexe)"
 lang: "fr"
-version: "2020-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20200904/fr/xml/fedlex-data-admin-ch-eli-cc-2014-532-20200904-fr-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220131-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 juillet 2014
 
 Entré en vigueur pour la Suisse le 12 octobre 2014
 
-(Etat le 4 septembre 2020)
+(Etat le 31 janvier 2022)
 
 Les Parties au présent Protocole,
 
@@ -509,7 +509,7 @@ Annexe
 - p) reconnaissance sociale;
 - q) copropriété et droits de propriété intellectuelle pertinents.
 
-Champ d’application le 4 septembre 2020
+Champ d’application le 31 janvier 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -522,12 +522,14 @@ Champ d’application le 4 septembre 2020
 | Arabie Saoudite | 10 juillet | 2020 A | 8 octobre | 2020 |
 | Argentine* | 9 décembre | 2016 | 9 mars | 2017 |
 | Autriche | 20 juillet | 2018 | 18 octobre | 2018 |
+| Bahamas | 30 décembre | 2021 A | 30 mars | 2022 |
 | Bélarus | 26 juin | 2014 A | 12 octobre | 2014 |
 | Belgique* | 9 août | 2016 | 7 novembre | 2016 |
 | Bénin | 22 janvier | 2014 | 12 octobre | 2014 |
 | Bhoutan | 30 septembre | 2013 | 12 octobre | 2014 |
 | Bolivie | 6 octobre | 2016 A | 4 janvier |  |
 | Botswana | 21 février | 2013 A | 12 octobre | 2014 |
+| Brésil* | 4 mars | 2021 | 2 juin | 2021 |
 | Bulgarie | 11 août | 2016 | 9 novembre | 2016 |
 | Burkina Faso | 10 janvier | 2014 | 12 octobre | 2014 |
 | Burundi | 3 juillet | 2014 A | 12 octobre | 2014 |
@@ -574,6 +576,7 @@ Champ d’application le 4 septembre 2020
 | Kazakhstan | 17 juin | 2015 A | 15 septembre | 2015 |
 | Kenya | 7 avril | 2014 | 12 octobre | 2014 |
 | Kirghizistan | 15 juin | 2015 A | 13 septembre | 2015 |
+| Kiribati | 4 juin | 2021 A | 2 septembre | 2021 |
 | Koweït | 1<sup>er</sup> juin | 2017 A | 30 août | 2017 |
 | Laos | 26 septembre | 2012 A | 12 octobre | 2014 |
 | Lesotho | 12 novembre | 2014 A | 10 février | 2015 |
@@ -633,6 +636,8 @@ Champ d’application le 4 septembre 2020
 | Tchad | 11 octobre | 2017 | 9 janvier | 2018 |
 | Togo | 10 février | 2016 | 10 mai | 2016 |
 | Tonga | 3 octobre | 2019 A | 1<sup>er</sup> janvier | 2020 |
+| Tunisie | 27 août | 2021 | 25 novembre | 2021 |
+| Turkménistan | 4 novembre | 2020 A | 2 février | 2021 |
 | Tuvalu | 28 août | 2018 A | 26 novembre | 2018 |
 | Union européenne* | 16 mai | 2014 | 12 octobre | 2014 |
 | Uruguay | 14 juillet | 2014 | 12 octobre | 2014 |

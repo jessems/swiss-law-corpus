@@ -4,8 +4,8 @@ sr: "0.451.432"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/532"
 title: "Protocollo di Nagoya del 29 ottobre 2010 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2020-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20200904/it/xml/fedlex-data-admin-ch-eli-cc-2014-532-20200904-it-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/532/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2014-532-20220131-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo di Nagoya<br>sull’accesso alle risorse genetiche e la giusta ed equa<br>condivisione dei benefici derivanti dalla loro utilizzazione<br>relativo alla Convenzione sulla diversità biologica
 
-Concluso a Nagoya il 29 ottobre 2010
+Concluso a Nagoya il 29 ottobre 2010<br>Approvato dall’Assemblea federale il 21 marzo 2014[^1]<br>Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014<br>Entrato in vigore per la Svizzera il 12 ottobre 2014
 
-Approvato dall’Assemblea federale il 21 marzo 2014[^1]
-
-Ratificato con strumenti depositati dalla Svizzera l’11 luglio 2014
-
-Entrato in vigore per la Svizzera il 12 ottobre 2014
-
-(Stato 4 settembre 2020)
+(Stato 31 gennaio 2022)
 
 Le Parti del presente Protocollo,
 
@@ -509,7 +503,7 @@ Allegato
 - p) il riconoscimento sociale;
 - q) la proprietà congiunta dei relativi diritti di proprietà intellettuale.
 
-Campo d’applicazione il 4 settembre 2020
+Campo d’applicazione il 31 gennaio 2022
 
 | Stati partecipanti | Ratificazione Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -520,12 +514,14 @@ Campo d’applicazione il 4 settembre 2020
 | Arabia Saudita | 10 luglio | 2020 A | 8 ottobre | 2020 |
 | Argentina* | 9 dicembre | 2016 | 9 marzo | 2017 |
 | Austria | 20 luglio | 2018 | 18 ottobre | 2018 |
+| Bahamas | 30 dicembre | 2021 A | 30 marzo | 2022 |
 | Belarus | 26 giugno | 2014 A | 12 ottobre | 2014 |
 | Belgio<sup>*</sup> | 9 agosto | 2016 | 7 novembre | 2016 |
 | Benin | 22 gennaio | 2014 | 12 ottobre | 2014 |
 | Bhutan | 30 settembre | 2013 | 12 ottobre | 2014 |
 | Bolivia | 6 ottobre | 2016 A | 4 gennaio | 2017 |
 | Botswana | 21 febbraio | 2013 A | 12 ottobre | 2014 |
+| Brasile<sup>*</sup> | 4 marzo | 2021 | 2 giugno | 2021 |
 | Bulgaria | 11 agosto | 2016 | 9 novembre | 2016 |
 | Burkina Faso | 10 gennaio | 2014 | 12 ottobre | 2014 |
 | Burundi | 3 luglio | 2014 A | 12 ottobre | 2014 |
@@ -574,6 +570,7 @@ Campo d’applicazione il 4 settembre 2020
 | Kazakistan | 17 giugno | 2015 A | 15 settembre | 2015 |
 | Kenya | 7 aprile | 2014 | 12 ottobre | 2014 |
 | Kirghizistan | 15 giugno | 2015 A | 13 settembre | 2015 |
+| Kiribati | 4 giugno | 2021 A | 2 settembre | 2021 |
 | Kuwait | 1° giugno | 2017 A | 30 agosto | 2017 |
 | Laos | 26 settembre | 2012 A | 12 ottobre | 2014 |
 | Lesotho | 12 novembre | 2014 A | 10 febbraio | 2015 |
@@ -631,6 +628,8 @@ Campo d’applicazione il 4 settembre 2020
 | Tanzania | 19 gennaio | 2018 A | 19 aprile | 2018 |
 | Togo | 10 febbraio | 2016 | 10 maggio | 2016 |
 | Tonga | 3 ottobre | 2019 A | 1° gennaio | 2020 |
+| Tunisia | 27 agosto | 2021 | 25 novembre | 2021 |
+| Turkmenistan | 4 novembre | 2020 A | 2 febbraio | 2021 |
 | Tuvalu | 28 agosto | 2018 A | 26 novembre | 2018 |
 | Uganda | 25 giugno | 2014 A | 12 ottobre | 2014 |
 | Ungheria | 29 aprile | 2014 | 12 ottobre | 2014 |
@@ -641,7 +640,7 @@ Campo d’applicazione il 4 settembre 2020
 | Vietnam | 23 aprile | 2014 A | 12 ottobre | 2014 |
 | Zambia | 20 maggio | 2016 A | 18 agosto | 2016 |
 | Zimbabwe | 1° settembre | 2017 A | 30 novembre | 2017 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica a Hong Kong e Macao.<sup>b</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna<sup>a</sup> Il Prot. non si applica a Hong Kong e Macao.<sup>b</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
 
 [^1]: RU 2014 2629
 [^2]: RS 0.451.43
