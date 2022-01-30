@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220125-de-xml-1.xml"
+version: "2022-01-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220131/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220131-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 25. Januar 2022)
+vom 4. Juni 2021 (Stand am 31. Januar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -590,9 +590,9 @@ Anhang 2
   - d. im Falle von zusätzlichen Dosen: am Tag der Verabreichung der zusätzlichen Dosis.
 - 1.2
   Gültigkeitsdauer:
-  - a. für eine Impfung nach Ziffer 1.1 Buchstabe a: 365 Tage ab Verabreichung der letzten Dosis;
-  - b. für eine Impfung nach Ziffer 1.1 Buchstabe b: 365 Tage ab dem 22. Tag ab Verabreichung der letzten Dosis;
-  - c. für eine Impfung nach Ziffer 1.1 Buchstabe d: 365 Tage.
+  - a. für eine Impfung nach Ziffer 1.1 Buchstabe a: 270 Tage ab Verabreichung der letzten Dosis;
+  - b. für eine Impfung nach Ziffer 1.1 Buchstabe b: 270 Tage ab dem 22. Tag ab Verabreichung der letzten Dosis;
+  - c. für eine Impfung nach Ziffer 1.1 Buchstabe d: 270 Tage.
 
 ## 2 Angaben zum verabreichten Impfstoff
 
@@ -653,8 +653,8 @@ Anhang 3
   - b. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3: am Tag der Probenentnahme für die Analyse auf Sars-CoV-2-Antikörper.
 - 1.2
   Gültigkeitsdauer:
-  - a. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 1: 365 Tage, berechnet ab dem Tag des Testergebnisses nach Ziffer 1.1 Buchstabe a;
-  - b. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3: 90 Tage, berechnet ab dem Tag der Probeentnahme nach Ziffer 1.1 Buchstabe b.
+  - a. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 1: 270 Tage, berechnet ab dem Tag des positiven Ergebnisses nach Ziffer 1.1 Buchstabe a;
+  - b. für Covid-19-Genesungszertifikate nach Artikel 16 Absatz 3: 90 Tage, berechnet ab dem Tag der Analyse nach Ziffer 1.1 Buchstabe b.
 
 ## 2 Angaben zur durchgemachten Krankheit und zum Zeitpunkt der Genesung
 
