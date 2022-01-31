@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.811"
 title: "Studienordnung für die Bachelorstudiengänge Angewandtes Recht, Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/210034/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "pdf"
 ---
@@ -38,12 +38,13 @@ Wirtschaftsrecht an.16
 2 Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:
 a. Accounting, Controlling, Auditing,
 b. Banking and Finance,
-c. Economics and Politics,
-d. General Management,
-e. Marketing,
-f. Risk and Insurance.
-
-1. 1. 22 - 115
+c.17 Behavioral Design,
+d. Economics and Politics,
+e. General Management,
+f.
+Marketing,
+g. Risk and Insurance.
+1. 4. 22 - 116
 
 1
 
@@ -138,7 +139,7 @@ können nur nach Nichtbestehen des gesamten Hauptstudiums wiederholt werden.
 § 16. Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums Wechsel der
 richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Ba- Vertiefung
 chelor- und Masterstudiengänge an der ZHAW vom 29. Januar 20083.
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 3
 
@@ -225,7 +226,7 @@ H. Übergangsbestimmungen
 § 26. 1 Studierende im Vollzeitstudium, die im Herbstsemester Studierende im
 2009/2010 das Assessment einmal nicht bestanden haben, wiederholen Assessment
 das Assessment nach dieser Studienordnung.
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 5
 
@@ -312,7 +313,7 @@ LS 413.326.
 3 LS 414.252.3.
 2
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 7
 
@@ -348,6 +349,8 @@ Kraft seit 1. Januar 2021.
 seit 1. November 2021.
 16 Fassung gemäss B vom 20. August 2020 (OS 76, 384; ABl 2021-07-23). In Kraft
 seit 1. November 2021.
+17 Eingefügt durch B vom 8. Juli 2021 (OS 77, 14; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
 
 8
 
@@ -371,6 +374,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 9
