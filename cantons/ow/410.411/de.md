@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Reglement über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2018-05-25"
-source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/1295/show_as_json"
+version: "2022-02-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/410.411/versions/1539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Anerkennung von Ausbildungsabschlüssen \*
 
-vom 11.12.2007 (Stand 25.05.2018)
+vom 11.12.2007 (Stand 01.02.2022)
 
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 
@@ -37,7 +37,7 @@ beschliesst:
 - d. \* Verordnung der GDK über die Anerkennung und Nachprüfung von ausländischen Berufsqualifikationen in Osteopathie vom 22. November 2012;
 - e. \* Gebührenverordnung der GDK vom 6. Juli 2006, mit Änderung vom 7. März 2013 und Änderung vom 2. Juni 2016[^3];
 - f. \* Reglements der GDK über die Gebühren für die interkantonale Prüfung der Osteopathinnen und Osteopathen vom 14. Februar 2008, mit Änderung vom 10. April 2014;
-- g. \* Verordnung zum Register über die Gesundheitsfachpersonen NAREG (NAREG-VO) vom 22. Oktober 2015[^4].
+- g. \* Verordnung zum Register über die Gesundheitsfachpersonen NAREG (NAREG-VO) vom 22. Oktober 2015[^4], mit Nachtrag vom 21. Oktober 2021[^5].
 
 ###### Art. 3 Verordnungen und Reglemente SRK
 
@@ -49,11 +49,11 @@ beschliesst:
 
 ###### Art. 4 Einsichtnahme und Bezug
 
-<sup>1</sup> Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^5] bzw. bei der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheits-direktorenkonferenz, GDK)[^6] eingesehen und bezogen werden.
+<sup>1</sup> Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK)[^6] bzw. bei der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheits-direktorenkonferenz, GDK)[^7] eingesehen und bezogen werden.
 
 ###### Art. 5 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom 26. August 2003[^7]. Das Inkrafttreten der einzelnen Verordnungen und Reglemente richtet sich nach den in den Erlassen angegebenen Zeitpunkten.
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom 26. August 2003[^8]. Das Inkrafttreten der einzelnen Verordnungen und Reglemente richtet sich nach den in den Erlassen angegebenen Zeitpunkten.
 
 **Informationen zum Erlass**
 
@@ -74,7 +74,8 @@ geändert durch
 - Nachtrag vom 19. März 2013, in Kraft seit 19. März 2013 (OGS 2013, 10),
 - Nachtrag vom 11. April 2014, in Kraft seit 11. April 2014 (OGS 2014, 15),
 - Nachtrag vom 29. Mai 2017, in Kraft seit 29. Mai 2017 (OGS 2017, 31),
-- Nachtrag vom 25. Mai 2018, in Kraft seit 25. Mai 2018 (OGS 2018, 19)
+- Nachtrag vom 25. Mai 2018, in Kraft seit 25. Mai 2018 (OGS 2018, 19),
+- Nachtrag vom 18. November 2021, in Kraft seit 1. Februar 2022 (OGS 2021, 39)
 
 OGS 2007, 92
 
@@ -102,6 +103,7 @@ OGS 2007, 92
 | 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, f. | geändert | OGS 2017, 31 |
 | 29.05.2017 | 29.05.2017 | Art. 2 Abs. 1, g. | eingefügt | OGS 2017, 31 |
 | 25.05.2018 | 25.05.2018 | Art. 2 Abs. 1, c. | geändert | OGS 2018, 19 |
+| 28.11.2021 | 01.02.2022 | Art. 2 Abs. 1, g. | geändert | OGS 2021, 39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -127,11 +129,13 @@ OGS 2007, 92
 | Art. 2 Abs. 1, f. | 11.04.2014 | 11.04.2014 | eingefügt | OGS 2014, 15 |
 | Art. 2 Abs. 1, f. | 29.05.2017 | 29.05.2017 | geändert | OGS 2017, 31 |
 | Art. 2 Abs. 1, g. | 29.05.2017 | 29.05.2017 | eingefügt | OGS 2017, 31 |
+| Art. 2 Abs. 1, g. | 28.11.2021 | 01.02.2022 | geändert | OGS 2021, 39 |
 
 [^1]: GDB 410.4
 [^2]: GDB 131.1
 [^3]: In Kaft getreten am 2. Juni 2016
 [^4]: In Kraft getreten am 1. Januar 2017
-[^5]: www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
-[^6]: www.gdk-cds.ch
-[^7]: OGS 2003, 29
+[^5]: In Kraft getreten am 1. Februar 2022
+[^6]: www.edk.ch > Dokumentation > Rechtssammlung, Ziff. 4 Diplomanerkennungen
+[^7]: www.gdk-cds.ch
+[^8]: OGS 2003, 29
