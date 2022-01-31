@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.22"
 title: "Verordnung über die Durchführung eines Pilotversuchs für die elektronische Umzugsmeldung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.22/versions/7102/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.21.22/versions/7231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33397"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la mise en place d'un essai pilote d'annonce électronique des déménagements
 
-du 23.02.2021 (version entrée en vigueur le 01.01.2022)
+du 23.02.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -105,7 +105,7 @@ Arrête:
 
 ###### Art. 9 Interfaçage FriPers
 
-<sup>1</sup> La Direction de la sécurité et de la justice (ci-après: la DSJ) autorise les interfaçages nécessaires entre la plate-forme FriPers et la plate-forme eDéménagement. La procédure d'autorisation prévue par l'ordonnance relative à la plate-forme informatique contenant les données des registres des habitants est applicable.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport (ci-après: la DSJS) autorise les interfaçages nécessaires entre la plate-forme FriPers et la plate-forme eDéménagement. La procédure d'autorisation prévue par l'ordonnance relative à la plate-forme informatique contenant les données des registres des habitants est applicable.
 
 <sup>2</sup> Les données échangées dans ce cadre ne peuvent être traitées qu'aux fins d'identification et d'annonce du changement de domicile aux communes de départ et d'arrivée des personnes concernées par le déménagement.
 
@@ -127,11 +127,11 @@ Arrête:
 
 <sup>1</sup> La sécurité des données est assurée au moyen d'un contrat entre l'Etat de Fribourg et la société eOperations Suisse SA, conformément à l'article 18 de la loi du 25 novembre 1994 sur la protection des données (LPrD).
 
-<sup>2</sup> La société eOperations Suisse SA informe immédiatement le Service de l'informatique et des télécommunications (SITel) en cas de fuite de données ou de dysfonctionnement. Le SITel en informe à son tour et sans délai la DSJ ainsi que l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
+<sup>2</sup> La société eOperations Suisse SA informe immédiatement le Service de l'informatique et des télécommunications (SITel) en cas de fuite de données ou de dysfonctionnement. Le SITel en informe à son tour et sans délai la DSJS ainsi que l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 ###### Art. 13 Organes responsables
 
-<sup>1</sup> La DSJ est responsable des traitements de données relatifs à la procédure d'annonce de déménagement en ligne.
+<sup>1</sup> La DSJS est responsable des traitements de données relatifs à la procédure d'annonce de déménagement en ligne.
 
 <sup>2</sup> La Chancellerie d'Etat assure le pilotage du projet.
 
@@ -139,7 +139,7 @@ Arrête:
 
 <sup>1</sup> Durant toute la durée de l'essai pilote, la Chancellerie d'Etat et les préposé‑e‑s aux registres des habitants qui y participent s'informent mutuellement de leurs constatations et de leurs expériences concernant la plate-forme eDéménagement.
 
-<sup>2</sup> Après une période suffisante mais au plus tard deux ans après le début de la phase pilote, la DSJ, en collaboration avec la Chancellerie d'Etat, remet au Conseil d'Etat un rapport d'évaluation dans lequel elle propose l'extension du projet à l'ensemble du canton ou sa cessation. Ce rapport est transmis à l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
+<sup>2</sup> Après une période suffisante mais au plus tard deux ans après le début de la phase pilote, la DSJS, en collaboration avec la Chancellerie d'Etat, remet au Conseil d'Etat un rapport d'évaluation dans lequel elle propose l'extension du projet à l'ensemble du canton ou sa cessation. Ce rapport est transmis à l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 
 ###### Art. 15 Durée de validité
 
@@ -154,11 +154,19 @@ Arrête:
 | 23.02.2021 | Acte | acte de base | 23.02.2021 | 2021_024 |
 | 31.01.2022 | Art. 12 al. 2 | modifié | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. 14 al. 2 | modifié | 01.01.2022 | 2022_010 |
+| 18.02.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 12 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 13 al. 1 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 14 al. 2 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.02.2021 | 23.02.2021 | 2021_024 |
+| Art. 9 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 12 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 12 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 13 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 14 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 14 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
