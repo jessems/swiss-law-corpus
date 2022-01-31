@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.42"
 title: "Reglement über die Beförderung im gemeinsamen 1. Ausbildungsjahr der Hauspflegerinnen und Hauspfleger, der Fachangestellten Gesundheit und der Hauswirtschafterinnen und Hauswirtschafter"
 lang: "fr"
-version: "2003-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/823.42/versions/5549/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/823.42/versions/7421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement de promotion de la première année tronc commun des formations d'aide familiale, d'assistance en soins et santé communautaire et de gestion en économie familiale
 
-du 03.06.2003 (version entrée en vigueur le 03.06.2003)
+du 03.06.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -123,7 +123,7 @@ Arrête:
 
 <sup>1</sup> Toute décision prise à l'égard d'un ou d'une apprenti-e peut, dans les dix jours qui suivent la notification de la décision contestée, faire l'objet d'une réclamation auprès de la direction du site dont dépend administrativement l'apprenti-e.
 
-<sup>2</sup> Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours soit à la Direction de l'instruction publique, de la culture et du sport, soit à la Direction des institutions, de l'agriculture et des forêts.
+<sup>2</sup> Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours soit à la Direction de la formation et des affaires culturelles, soit à la Direction des institutions, de l'agriculture et des forêts.
 
 # 7 Entrée en vigueur
 
@@ -138,9 +138,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 03.06.2003 | Acte | acte de base | 03.06.2003 | 2003_101 |
+| 01.04.2022 | Art. 8 al. 2 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.06.2003 | 03.06.2003 | 2003_101 |
+| Art. 8 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
