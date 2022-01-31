@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.44.22"
 title: "Verordnung über die kantonale Kommission für Suchtfragen"
 lang: "fr"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.22/versions/5523/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.22/versions/7419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6556"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la Commission cantonale des addictions
 
-du 23.06.2014 (version entrée en vigueur le 01.07.2014)
+du 23.06.2014 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 - a) une personne en assumant la présidence;
 - b) le ou la délégué-e cantonal-e aux questions liées aux addictions, représentant la Direction de la santé et des affaires sociales;
-- c) une personne représentant la Direction de la sécurité et de la justice (DSJ);
+- c) une personne représentant la Direction de la sécurité, de la justice et du sport (DSJS);
 - d) une personne représentant le Réseau fribourgeois de soins en santé mentale (RFSM);
 - e) une personne représentant l'hôpital fribourgeois (HFR);
 - f) une personne représentant la Société de médecine du canton de Fribourg (SMCF);
@@ -101,9 +101,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.06.2014 | Acte | acte de base | 01.07.2014 | 2014_057 |
+| 01.04.2022 | Art. 2 al. 1, c) | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.06.2014 | 01.07.2014 | 2014_057 |
+| Art. 2 al. 1, c) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |

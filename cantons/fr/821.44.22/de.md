@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.44.22"
 title: "Verordnung über die kantonale Kommission für Suchtfragen"
 lang: "de"
-version: "2014-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.22/versions/5523/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.22/versions/7419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6556"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die kantonale Kommission für Suchtfragen
 
-vom 23.06.2014 (Fassung in Kraft getreten am 01.07.2014)
+vom 23.06.2014 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 - a) eine Präsidentin oder ein Präsident;
 - b) die oder der kantonale Beauftragte für Suchtfragen, für die Direktion für Gesundheit und Soziales;
-- c) eine Person für die Sicherheits- und Justizdirektion;
+- c) eine Person für die Sicherheits-, Justiz- und Sportdirektion;
 - d) eine Person für das Freiburger Netzwerk für psychische Gesundheit;
 - e) eine Person für das freiburger spital (HFR);
 - f) eine Person für die Ärztegesellschaft des Kantons Freiburg;
@@ -101,9 +101,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.06.2014 | Erlass | Grunderlass | 01.07.2014 | 2014_057 |
+| 01.04.2022 | Art. 2 Abs. 1, c) | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.06.2014 | 01.07.2014 | 2014_057 |
+| Art. 2 Abs. 1, c) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
