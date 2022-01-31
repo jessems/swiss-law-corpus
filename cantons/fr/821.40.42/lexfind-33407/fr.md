@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.42"
 title: "Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19)"
 lang: "fr"
-version: "2021-03-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.42/versions/6787/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.42/versions/7411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33407"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19)
 
-du 09.03.2021 (version entrée en vigueur le 09.03.2021)
+du 09.03.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -40,7 +40,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> Les communes visées par la présente ordonnance se conforment aux dispositions fédérales et cantonales en la matière ainsi qu'aux directives de la Direction de la sécurité et de la justice.
+<sup>1</sup> Les communes visées par la présente ordonnance se conforment aux dispositions fédérales et cantonales en la matière ainsi qu'aux directives de la Direction de la sécurité, de la justice et du sport.
 
 ###### Art. 3
 
@@ -55,9 +55,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 09.03.2021 | Acte | acte de base | 09.03.2021 | 2021_031 |
+| 01.04.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.03.2021 | 09.03.2021 | 2021_031 |
+| Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |

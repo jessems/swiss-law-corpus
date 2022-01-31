@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.42"
 title: "Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19)"
 lang: "de"
-version: "2021-03-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.42/versions/6787/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.42/versions/7411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33407"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19)
 
-vom 09.03.2021 (Fassung in Kraft getreten am 09.03.2021)
+vom 09.03.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die von dieser Verordnung betroffenen Gemeinden müssen die einschlägigen eidgenössischen und kantonalen Bestimmungen sowie die Richtlinien der Sicherheits- und Justizdirektion beachten.
+<sup>1</sup> Die von dieser Verordnung betroffenen Gemeinden müssen die einschlägigen eidgenössischen und kantonalen Bestimmungen sowie die Richtlinien der Sicherheits-, Justiz- und Sportdirektion beachten.
 
 ###### Art. 3
 
@@ -55,9 +55,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.03.2021 | Erlass | Grunderlass | 09.03.2021 | 2021_031 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.03.2021 | 09.03.2021 | 2021_031 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
