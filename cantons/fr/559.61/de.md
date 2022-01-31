@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/5274/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/7453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen
 
-vom 15.12.1998 (Fassung in Kraft getreten am 01.01.2016)
+vom 15.12.1998 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 2 Vollzugsorgane – Direktion
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion ist die mit dem Vollzug des Konkordats und dieses Beschlusses beauftragte Behörde.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion ist die mit dem Vollzug des Konkordats und dieses Beschlusses beauftragte Behörde.
 
 <sup>2</sup> Sie ernennt die Mitglieder der Prüfungskommission für die Sicherheitsunternehmen.
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Art. 4 Vollzugsorgane – Prüfungskommission
 
-<sup>1</sup> Die Prüfungskommission für die Sicherheitsunternehmen (die Prüfungskommission) setzt sich aus drei Mitgliedern zusammen: dem Präsidenten, der die Sicherheits- und Justizdirektion vertritt, und zwei Vertretern der Kantonspolizei.
+<sup>1</sup> Die Prüfungskommission für die Sicherheitsunternehmen (die Prüfungskommission) setzt sich aus drei Mitgliedern zusammen: dem Präsidenten, der die Sicherheits-, Justiz- und Sportdirektion vertritt, und zwei Vertretern der Kantonspolizei.
 
 <sup>2</sup> Die Mitglieder werden für eine Amtsperiode gemäss der Gesetzgebung über die Dauer der öffentlichen Nebenämter ernannt. Das Sekretariat der Prüfungskommission wird von der Kantonspolizei geführt.
 
@@ -58,7 +58,7 @@ beschliesst:
 
 ###### Art. 5 Vollzugsorgane – Kantonspolizei
 
-<sup>1</sup> Die Kantonspolizei ist das Ausführungsorgan der Sicherheits- und Justizdirektion.
+<sup>1</sup> Die Kantonspolizei ist das Ausführungsorgan der Sicherheits-, Justiz- und Sportdirektion.
 
 <sup>2</sup> Sie hat folgende Befugnisse:
 
@@ -119,21 +119,21 @@ beschliesst:
 
 <sup>1</sup> Folgende Gebühren werden erhoben:
 
-- a) Erteilung, Erneuerung, Verweigerung oder Entzug der Betriebsbewilligung oder der Bewilligung zur Anstellung eines Zweigstellenleiters: Fr. 500
-- b) Erteilung, Erneuerung, Verweigerung oder Entzug der Bewilligung für die Anstellung von Sicherheitspersonal oder Aufsichtspersonal in öffentlichen Gaststätten und Geschäften oder für die Berufsausübung: Fr. 300
-- c) Anerkennung von Bewilligungen oder Fähigkeitsausweisen von Nichtkonkordatskantonen (unter Vorbehalt des Bundesgesetzes über den Binnenmarkt): Fr. 200 bis 300
-- d) Erteilung, Verweigerung oder Entzug zeitweiliger Bewilligungen (pro Person): Fr. 100
+- a) Erteilung, Erneuerung, Verweigerung oder Entzug der Betriebsbewilligung oder der Bewilligung zur Anstellung eines Zweigstellenleiters:
+- b) Erteilung, Erneuerung, Verweigerung oder Entzug der Bewilligung für die Anstellung von Sicherheitspersonal oder Aufsichtspersonal in öffentlichen Gaststätten und Geschäften oder für die Berufsausübung:
+- c) Anerkennung von Bewilligungen oder Fähigkeitsausweisen von Nichtkonkordatskantonen (unter Vorbehalt des Bundesgesetzes über den Binnenmarkt):
+- d) Erteilung, Verweigerung oder Entzug zeitweiliger Bewilligungen (pro Person):
 - e) Prüfungen:
-  -  1 Teil: Fr. 200
-  -  2 Teile: Fr. 400
-  -  3 Teile: Fr. 500
+  -  1 Teil:
+  -  2 Teile:
+  -  3 Teile:
 - f) Verwarnungen oder Suspendierungen von Bewilligungen:
-  -  gegenüber Unternehmens- oder Betriebsleitern: Fr. 200 bis 500
-  -  gegenüber Sicherheits- oder Aufsichtspersonal: Fr. 200 bis 300
-- g) Erteilung, Erneuerung, Verweigerung oder Entzug der Bewilligung für den Einsatz von Hunden: Fr. 50 bis 100
-- h) Eignungstest für Hunde und Hundeführer: Fr. 300
-- i) Genehmigung oder Ablehnung des benutzten Materials: Fr. 100
-- j) Duplikat eines Legitimationsausweises: Fr. 20
+  -  gegenüber Unternehmens- oder Betriebsleitern:
+  -  gegenüber Sicherheits- oder Aufsichtspersonal:
+- g) Erteilung, Erneuerung, Verweigerung oder Entzug der Bewilligung für den Einsatz von Hunden:
+- h) Eignungstest für Hunde und Hundeführer:
+- i) Genehmigung oder Ablehnung des benutzten Materials:
+- j) Duplikat eines Legitimationsausweises:
 
 <sup>2</sup> Bei der Festsetzung der Gebühr werden der Arbeitsaufwand und die Auslagen berücksichtigt.
 
@@ -193,6 +193,9 @@ BL/AGS 1998 f 647 / d 657
 | 01.04.2014 | Art. 13 | geändert | 01.04.2014 | 2014_035 |
 | 01.04.2014 | Art. 14 | geändert | 01.04.2014 | 2014_035 |
 | 07.12.2015 | Art. 4 | geändert | 01.01.2016 | 2015_133 |
+| 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -201,16 +204,19 @@ BL/AGS 1998 f 647 / d 657
 | Erlass | Grunderlass | 15.12.1998 | 01.01.1999 | BL/AGS 1998 f 647 / d 657 |
 | Art. 1 | geändert | 01.04.2014 | 01.04.2014 | 2014_035 |
 | Art. 2 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 3 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 3 | geändert | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 3 | aufgehoben | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 4 | geändert | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 4 | geändert | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 4 | geändert | 07.12.2015 | 01.01.2016 | 2015_133 |
+| Art. 4 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 5 | geändert | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 5 | geändert | 16.12.2008 | 01.01.2009 | 2008_158 |
 | Art. 5 | geändert | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 5 | geändert | 01.04.2014 | 01.04.2014 | 2014_035 |
+| Art. 5 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Abschnitt 2 | geändert | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 6 | geändert | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 6 | aufgehoben | 01.04.2014 | 01.04.2014 | 2014_035 |
