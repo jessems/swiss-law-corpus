@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "134.11"
 title: "Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/134.11/versions/5079/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/134.11/versions/7247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6410"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen
 
 (MedV)
 
-vom 06.12.2010 (Fassung in Kraft getreten am 01.01.2016)
+vom 06.12.2010 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,14 +43,14 @@ beschliesst:
 
 <sup>1</sup> Es wird eine Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen (die Kommission) durch den Staatsrat eingesetzt. Ihr gehören an:
 
-- a) die Vorsteherin oder der Vorsteher der Sicherheits- und Justizdirektion als Präsidentin oder Präsident;
+- a) die Vorsteherin oder der Vorsteher der Sicherheits-, Justiz- und Sportdirektion als Präsidentin oder Präsident;
 - b) zwei Magistratinnen oder Magistraten der richterlichen Gewalt und zwei Ersatzrichterinnen oder Ersatzrichter;
 - c) zwei Mediatorinnen oder Mediatoren und zwei Stellvertretungen;
 - d) eine Vertreterin oder ein Vertreter des Freiburger Anwaltsverbandes und eine Stellvertretung.
 
 <sup>2</sup> Die Kommission wird für eine Amtsperiode gemäss der Gesetzgebung über die Dauer der öffentlichen Nebenämter ernannt.
 
-<sup>3</sup> Sie ist der Sicherheits- und Justizdirektion administrativ zugewiesen. Das Amt für Justiz führt ihr Sekretariat.
+<sup>3</sup> Sie ist der Sicherheits-, Justiz- und Sportdirektion administrativ zugewiesen. Das Amt für Justiz führt ihr Sekretariat.
 
 <sup>4</sup> Im Übrigen richten sich Organisation und Arbeitsweise nach dem Reglement vom 31. Oktober 2005 über die Organisation und die Arbeitsweise der Kommissionen des Staates.
 
@@ -337,6 +337,8 @@ beschliesst:
 |---|---|---|---|---|
 | 06.12.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_154 |
 | 07.12.2015 | Art. 3 | geändert | 01.01.2016 | 2015_133 |
+| 18.02.2022 | Art. 3 Abs. 1, a) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 3 Abs. 3 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -344,3 +346,5 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.12.2010 | 01.01.2011 | 2010_154 |
 | Art. 3 | geändert | 07.12.2015 | 01.01.2016 | 2015_133 |
+| Art. 3 Abs. 1, a) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 Abs. 3 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
