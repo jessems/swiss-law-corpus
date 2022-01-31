@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/6093/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/7330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst
 
-vom 20.08.2019 (Fassung in Kraft getreten am 01.01.2020)
+vom 20.08.2019 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion (die Direktion) ist zuständig für die Ausführung der Bundesgesetzgebung über die Massnahmen zur Wahrung der inneren Sicherheit und der Bundesgesetzgebung über den Nachrichtendienst.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist zuständig für die Ausführung der Bundesgesetzgebung über die Massnahmen zur Wahrung der inneren Sicherheit und der Bundesgesetzgebung über den Nachrichtendienst.
 
 ###### Art. 2 Innere Sicherheit
 
@@ -76,9 +76,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 20.08.2019 | Erlass | Grunderlass | 01.01.2020 | 2019_065 |
+| 11.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20.08.2019 | 01.01.2020 | 2019_065 |
+| Art. 1 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/6093/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/550.12/versions/7330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les mesures visant au maintien de la sûreté intérieure et sur le renseignement
 
-du 20.08.2019 (version entrée en vigueur le 01.01.2020)
+du 20.08.2019 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,7 +35,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> L'application de la législation fédérale sur les mesures visant au maintien de la sûreté intérieure et de la législation fédérale sur le renseignement incombe à la Direction de la sécurité et de la justice (ci-après: la Direction).
+<sup>1</sup> L'application de la législation fédérale sur les mesures visant au maintien de la sûreté intérieure et de la législation fédérale sur le renseignement incombe à la Direction de la sécurité, de la justice et du sport (ci-après: la Direction).
 
 ###### Art. 2 Sûreté intérieure
 
@@ -76,9 +76,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 20.08.2019 | Acte | acte de base | 01.01.2020 | 2019_065 |
+| 11.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 20.08.2019 | 01.01.2020 | 2019_065 |
+| Art. 1 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
