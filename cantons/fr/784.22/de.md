@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "784.22"
 title: "Beschluss betreffend das Verfahren über die Erteilung von Bewilligungen für den Bau und den Betrieb der Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und der Skilifte"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/28611/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6071"
 format: "pdf"
 ---
@@ -14,19 +14,19 @@ Beschluss betreffend das Verfahren über die Erteilung von
 Bewilligungen für den Bau und den Betrieb der
 Luftseilbahnen mit Personenbeförderung ohne
 Bundeskonzession und der Skilifte
-vom 09.12.1980 (Fassung in Kraft getreten am 01.01.2012)
+vom 09.12.1980 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Dekret vom 10. Februar 1967 betreffend den Beitritt des
 Kantons Freiburg zum interkantonalen Konkordat über die nicht eidgenössisch konzessionierten Luftseilbahnen und Skilifte;
 gestützt auf das Konkordat vom 15. Oktober 1951 über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte;
 in Erwägung:
-Am 22. März 1972 hat der Bundesrat eine Verordnung über die Luftseilbah nen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte
+Am 22. März 1972 hat der Bundesrat eine Verordnung über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte
 erlassen. Gemäss dieser Verordnung müssen die mechanische Liftanlagen in
-Zukunft einem Bedürfnis entsprechen, damit eine Baubewilligung erteilt
-werden kann.
-In Nachachtung der erwähnten Verordnung war das Konkordat über die
-nicht eidgenössisch konzessionierten Seilbahnen und Skilifte am 27. November 1972 abgeändert worden.
+Zukunft einem Bedürfnis entsprechen, damit eine Baubewilligung erteilt werden kann.
+In Nachachtung der erwähnten Verordnung war das Konkordat über die nicht
+eidgenössisch konzessionierten Seilbahnen und Skilifte am 27. November
+1972 abgeändert worden.
 Es geht nun darum, die Verfahrensregeln festzulegen, gemäss welchen die
 Bauvorhaben hinsichtlich der Voraussetzung des Bedürfnisnachweises zu
 prüfen sind; ebenso sind die Kompetenzen der Instanzen zu umschreiben,
@@ -46,12 +46,12 @@ Luftseilbahnen ohne Bundeskonzession und Skilifte – B
 Art. 1
 1
 Das Amt für Mobilität (das Amt) ist die zuständige Behörde für die Erteilung oder den Entzug von Bau- und Betriebsbewilligungen für mechanische
-Liftanlagen, welche dem interkantonalen Konkordat über die nicht eidge nössisch konzessionierten Seilbahnen und Skilifte unterstellt sind.
+Liftanlagen, welche dem interkantonalen Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte unterstellt sind.
 2
 Vorbehalten bleibt die Zuständigkeit anderer Behörden gemäss besonderer
-Gesetzgebung, namentlich des Oberamtmannes hinsichtlich der Erteilung
-der Baubewilligung für Gebäude und Werke, welche einer solchen Bewilligungspflicht unterstehen, sowie der Raumplanungs-, Umwelt- und Baudirektion hinsichtlich der Erteilung der Sonderbewilligung, welche durch die
-Gesetzgebung über die Raumplanung vorgesehen ist.
+Gesetzgebung, namentlich des Oberamtmannes hinsichtlich der Erteilung der
+Baubewilligung für Gebäude und Werke, welche einer solchen Bewilligungspflicht unterstehen, sowie der Direktion für Raumentwicklung, Infrastruktur,
+Mobilität und Umwelt hinsichtlich der Erteilung der Sonderbewilligung, welche durch die Gesetzgebung über die Raumplanung vorgesehen ist.
 Art. 2
 1
 Dem Baubewilligungsgesuch im Sinne von Artikel 1 Abs. 1 muss grundsätzlich ein an das Amt eingereichtes Standortbewilligungsgesuch vorangehen.
@@ -63,20 +63,20 @@ Beim Vorliegen eines Standortbewilligungsgesuches beschränkt das Amt
 das Vernehmlassungsverfahren auf die Anhörung der Gemeindebehörde und
 der interessierten kantonalen Amtsstellen.
 2
-Die Prüfung des Dossiers betrifft die baulichen und wirtschaftlichen
-Aspekte des Projektes; der Gesuchsteller hat nachzuweisen, dass die Anlage
-einem Bedürfnis entspricht.
+Die Prüfung des Dossiers betrifft die baulichen und wirtschaftlichen Aspekte des Projektes; der Gesuchsteller hat nachzuweisen, dass die Anlage einem
+Bedürfnis entspricht.
 3
 Nach Abschluss der Vernehmlassung erstattet das Amt in der Standortfrage
-ein Gutachten, das nicht anfechtbar ist. Dieses Gutachten präjudiziert jedoch den Entscheid betreffend das Baubewilligungsgesuch nicht.
+ein Gutachten, das nicht anfechtbar ist. Dieses Gutachten präjudiziert jedoch
+den Entscheid betreffend das Baubewilligungsgesuch nicht.
 Art. 4
 1
 In Anwendung der Bundesgesetzgebung bringt das Amt das Bauprojekt
-dem Eidgenössischen Amt für Verkehr zur Kenntnis. Es fügt die Stellung nahme der Eidgenossenschaft dem in der Standortfrage erstatteten kantona len Gutachten hinzu.
+dem Eidgenössischen Amt für Verkehr zur Kenntnis. Es fügt die Stellungnahme der Eidgenossenschaft dem in der Standortfrage erstatteten kantonalen
+Gutachten hinzu.
 2
-Im Zusammenhang mit dem eigentlichen Baubewilligungsgesuch wird
-keine Stellungnahme der Eidgenossenschaft einverlangt, ausgenommen es
-sei kein Standortbewilligungsverfahren durchgeführt worden.
+Im Zusammenhang mit dem eigentlichen Baubewilligungsgesuch wird keine Stellungnahme der Eidgenossenschaft einverlangt, ausgenommen es sei
+kein Standortbewilligungsverfahren durchgeführt worden.
 
 2
 
@@ -86,17 +86,19 @@ Luftseilbahnen ohne Bundeskonzession und Skilifte – B
 
 Art. 5
 1
-Im Rahmen des Baubewilligungsgesuches im Sinne von Artikel 1 Abs. 1
-ist jedes Projekt betreffend eine mechanische Liftanlage während vierzehn
-Tagen in denjenigen Gemeinden, auf deren Gebiet die Anlage errichtet werden soll, zur öffentlichen Einsicht aufzulegen.
+Im Rahmen des Baubewilligungsgesuches im Sinne von Artikel 1 Abs. 1 ist
+jedes Projekt betreffend eine mechanische Liftanlage während vierzehn Tagen in denjenigen Gemeinden, auf deren Gebiet die Anlage errichtet werden
+soll, zur öffentlichen Einsicht aufzulegen.
 2
-Einsprachen gegen das Projekt sind zu begründen und innert dreissig Tagen seit Beginn der öffentlichen Auflage beim Amt einzureichen.
+Einsprachen gegen das Projekt sind zu begründen und innert dreissig Tagen
+seit Beginn der öffentlichen Auflage beim Amt einzureichen.
 Art. 6
 1
 Das Amt holt die Stellungnahme des Oberamtmannes, der betroffenen
 Gemeinden und der interessierten kantonalen Amtsstellen ein.
 2
-Es unterbreitet das Projekt der im interkantonalen Konkordat vorgesehenen technischen Kontrollstelle.
+Es unterbreitet das Projekt der im interkantonalen Konkordat vorgesehenen
+technischen Kontrollstelle.
 3
 Es entscheidet über das Bewilligungsgesuch sowie über die Einsprachen.
 4
@@ -110,7 +112,7 @@ Art. 8
 Die Anlage darf erst in Betrieb genommen werden, nachdem das Amt die
 Betriebsbewilligung erteilt hat.
 2
-Diese Bewilligung wird, gestützt auf einen Bericht der durch das interkan tonale Konkordat bezeichneten technischen Kontrollstelle, erteilt.
+Diese Bewilligung wird, gestützt auf einen Bericht der durch das interkantonale Konkordat bezeichneten technischen Kontrollstelle, erteilt.
 Art. 9
 1
 Die Betriebsbewilligung wird für höchstens zehn Jahre erteilt.
@@ -120,23 +122,24 @@ ihrem Ablauf nachgesucht werden.
 Art. 9a
 1
 Die in Anwendung dieses Beschlusses getroffenen Entscheide sind mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege anfechtbar.
-Art. 10
-1
-Die Raumplanungs-, Umwelt- und Baudirektion kann das gemäss vorliegendem Beschluss geregelte Verfahren durch Vorschriften ergänzen.
+
 3
 
 Luftseilbahnen ohne Bundeskonzession und Skilifte – B
 
 784.22
 
+Art. 10
+1
+Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
+kann das gemäss vorliegendem Beschluss geregelte Verfahren durch Vorschriften ergänzen.
 Art. 11
 1
 Mit der Erteilung der Bau- oder Betriebsbewilligung wird eine Gebühr gemäss dem Tarif der Verwaltungsgebühren vom 9. Januar 1968 erhoben.
 Art. 12
 1
-Die Betriebsbewilligungen, die vor dem Inkrafttreten dieses Beschlusses
-erteilt wurden und welche die Anforderungen des Konkordates und des vorliegenden Beschlusses nicht erfüllen, müssen innert einer Frist von zwei
-Jahren diesen Anforderungen angepasst werden.
+Die Betriebsbewilligungen, die vor dem Inkrafttreten dieses Beschlusses erteilt wurden und welche die Anforderungen des Konkordates und des vorliegenden Beschlusses nicht erfüllen, müssen innert einer Frist von zwei Jahren
+diesen Anforderungen angepasst werden.
 Art. 13
 1
 Dieser Beschluss tritt am 1. Januar 1981 in Kraft.
@@ -149,7 +152,6 @@ aufzunehmen und im Sonderdruck herauszugeben.
 784.22
 
 Luftseilbahnen ohne Bundeskonzession und Skilifte – B
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.12.1980
@@ -166,6 +168,8 @@ Beschluss
 08.04.2003
 06.12.2011
 06.12.2011
+18.03.2022
+18.03.2022
 
 Berührtes Element
 Erlass
@@ -182,6 +186,8 @@ Art. 8
 Art. 10
 Art. 1
 Art. 10
+Art. 1 Abs. 2
+Art. 10 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -198,6 +204,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.1981
@@ -214,6 +222,8 @@ Inkrafttreten
 01.01.2003
 01.01.2012
 01.01.2012
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1980 f 311 / d 317
@@ -230,11 +240,14 @@ BL/AGS 1991 f 753 / d 767
 2003_054
 2011_135
 2011_135
+2022_032
+2022_032
 
 Inkrafttreten
 01.01.1981
 01.01.2003
 01.01.2012
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2003
@@ -246,11 +259,13 @@ Inkrafttreten
 01.01.1992
 01.01.2003
 01.01.2012
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1980 f 311 / d 317
 2003_054
 2011_135
+2022_032
 2003_054
 2003_054
 2003_054
@@ -262,12 +277,14 @@ BL/AGS 1991 f 753 / d 767
 BL/AGS 1991 f 753 / d 767
 2003_054
 2011_135
+2022_032
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
 Art. 1
+Art. 1 Abs. 2
 Art. 2
 Art. 3
 Art. 4
@@ -279,6 +296,7 @@ Art. 8
 Art. 9a
 Art. 10
 Art. 10
+Art. 10 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -292,7 +310,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 
@@ -300,6 +320,7 @@ Beschluss
 09.12.1980
 08.04.2003
 06.12.2011
+18.03.2022
 08.04.2003
 08.04.2003
 08.04.2003
@@ -311,5 +332,6 @@ Beschluss
 03.12.1991
 08.04.2003
 06.12.2011
+18.03.2022
 
 5
