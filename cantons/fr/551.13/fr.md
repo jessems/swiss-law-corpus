@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.13"
 title: "Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei"
 lang: "fr"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/5263/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/7495/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant l'avancement et la promotion des agents et agentes de la Police cantonale
 
-du 02.05.2017 (version entrée en vigueur le 01.01.2017)
+du 02.05.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 2 Rattachement des postes et des grades
 
-<sup>1</sup> La Direction de la sécurité et de la justice détermine par voie de directives, en accord avec le Service du personnel et d'organisation, le rattachement des postes et des grades de la Police cantonale à la classification des fonctions du personnel de l'Etat.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport détermine par voie de directives, en accord avec le Service du personnel et d'organisation, le rattachement des postes et des grades de la Police cantonale à la classification des fonctions du personnel de l'Etat.
 
 ###### Art. 3 Définitions
 
@@ -60,7 +60,7 @@ Arrête:
 
 <sup>2</sup> L'agent ou l'agente dont l'avancement a été retardé en raison de prestations ou d'un comportement insatisfaisants peut, s'il ou si elle a par la suite donné particulièrement satisfaction, bénéficier d'un avancement après un nombre d'années de service inférieur à celui qui est prévu par la présente ordonnance et ainsi recouvrer la classe ou le palier correspondant à ses années de service.
 
-<sup>3</sup> Les avancements sont décidés par la Direction de la sécurité et de la justice, sur la proposition du commandant ou de la commandante de la Police cantonale.
+<sup>3</sup> Les avancements sont décidés par la Direction de la sécurité, de la justice et du sport, sur la proposition du commandant ou de la commandante de la Police cantonale.
 
 ## 2.2 Gendarmerie
 
@@ -152,7 +152,7 @@ Arrête:
 
 <sup>1</sup> Les promotions aux fonctions rangées en classe 25 et plus (officiers et officières) de l'échelle des traitements du personnel de l'Etat sont décidées par le Conseil d'Etat.
 
-<sup>2</sup> Les promotions aux fonctions rangées en dessous de la classe 25 sont décidées par la Direction de la sécurité et de la justice, sur la proposition du commandant ou de la commandante de la Police cantonale.
+<sup>2</sup> Les promotions aux fonctions rangées en dessous de la classe 25 sont décidées par la Direction de la sécurité, de la justice et du sport, sur la proposition du commandant ou de la commandante de la Police cantonale.
 
 # 4 Dispositions finales
 
@@ -171,9 +171,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.05.2017 | Acte | acte de base | 01.01.2017 | 2017_035 |
+| 11.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 4 al. 3 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 22 al. 2 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.05.2017 | 01.01.2017 | 2017_035 |
+| Art. 2 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 4 al. 3 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 22 al. 2 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |

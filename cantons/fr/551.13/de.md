@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.13"
 title: "Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/5263/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.13/versions/7495/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4828"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei
 
-vom 02.05.2017 (Fassung in Kraft getreten am 01.01.2017)
+vom 02.05.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 2 Zuordnung der Stellen und der Grade
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion bestimmt durch Weisungen im Einvernehmen mit dem Amt für Personal und Organisation die Zuordnung der Stellen und der Grade der Kantonspolizei zur Einreihung der Funktionen beim Staat.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion bestimmt durch Weisungen im Einvernehmen mit dem Amt für Personal und Organisation die Zuordnung der Stellen und der Grade der Kantonspolizei zur Einreihung der Funktionen beim Staat.
 
 ###### Art. 3 Definitionen
 
@@ -60,7 +60,7 @@ beschliesst:
 
 <sup>2</sup> Wird das Vorrücken einer Beamtin oder eines Beamten wegen unbefriedigender Leistung oder unbefriedigenden Verhaltens hinausgeschoben, so kann die Person, wenn sie anschliessend zu besonderer Zufriedenheit Anlass gibt, bereits nach einer geringeren als der in diesem Reglement vorgesehenen Anzahl Jahre vorrücken und dadurch die den Dienstjahren entsprechende Klasse und Gehaltsstufe erlangen.
 
-<sup>3</sup> Die Sicherheits- und Justizdirektion entscheidet über das Vorrücken auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei.
+<sup>3</sup> Die Sicherheits-, Justiz- und Sportdirektion entscheidet über das Vorrücken auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei.
 
 ## 2.2 Gendarmerie
 
@@ -152,7 +152,7 @@ beschliesst:
 
 <sup>1</sup> Die Beförderungen in Funktionen, die in der Klasse 25 und höher der Gehaltsskala des Staatspersonals eingereiht sind (Offizierinnen und Offiziere), werden vom Staatsrat beschlossen.
 
-<sup>2</sup> Die Beförderungen in Funktionen, die in tieferen Klassen als 25 eingereiht sind, werden von der Sicherheits- und Justizdirektion auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei beschlossen.
+<sup>2</sup> Die Beförderungen in Funktionen, die in tieferen Klassen als 25 eingereiht sind, werden von der Sicherheits-, Justiz- und Sportdirektion auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei beschlossen.
 
 # 4 Schlussbestimmungen
 
@@ -171,9 +171,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.05.2017 | Erlass | Grunderlass | 01.01.2017 | 2017_035 |
+| 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 4 Abs. 3 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 22 Abs. 2 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.05.2017 | 01.01.2017 | 2017_035 |
+| Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 4 Abs. 3 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 22 Abs. 2 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
