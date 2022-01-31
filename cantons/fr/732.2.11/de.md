@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.2.11"
 title: "Ausführungsreglement zum Gesetz vom 3. Februar 1966 über die obligatorische Versicherung der Fahrhabe gegen Feuerschäden"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.2.11/versions/5375/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.2.11/versions/7349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5055"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum Gesetz vom 3. Februar 1966 über die obligatorische Versicherung der Fahrhabe gegen Feuerschäden
 
-vom 09.10.1990 (Fassung in Kraft getreten am 01.01.2003)
+vom 09.10.1990 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### Art. 5 Aufsicht
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion übt die Aufsicht im Bereich der obligatorischen Versicherung gegen Feuerschäden aus.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion übt die Aufsicht im Bereich der obligatorischen Versicherung gegen Feuerschäden aus.
 
 ###### Art. 6 Aufhebung
 
@@ -65,6 +65,7 @@ BL/AGS 1990 f 453 / d 461
 |---|---|---|---|---|
 | 09.10.1990 | Erlass | Grunderlass | 01.01.1991 | BL/AGS 1990 f 453 / d 461 |
 | 08.04.2003 | Art. 5 | geändert | 01.01.2003 | 2003_054 |
+| 18.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -72,3 +73,4 @@ BL/AGS 1990 f 453 / d 461
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.10.1990 | 01.01.1991 | BL/AGS 1990 f 453 / d 461 |
 | Art. 5 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 5 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
