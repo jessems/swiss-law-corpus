@@ -1,123 +1,185 @@
 ---
 jurisdiction: "FR"
 number: "721.0.16"
-title: "Verordnung über die Gebühren im Bereich des Natur- und Landschaftsschutzes"
+title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/32388/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214546/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "pdf"
 ---
 
 721.0.16
-Verordnung über die Gebühren im Bereich des Natur- und
-Landschaftsschutzes
-vom 14.12.2015 (Fassung in Kraft getreten am 01.01.2016)
+Verordnung über die Gebühren des Amts für Wald und
+Natur
+vom 31.01.2022 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 9. Februar 1924 betreffend den Tarif der Kanzleigebühren;
 gestützt auf den Tarif vom 9. Januar 1968 der Verwaltungsgebühren;
-auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
+gestützt auf das Gesetz 23. Mai 1991 über die Verwaltungsrechtspflege des
+Kantons Freiburg (VRG);
+gestützt auf die Verordnung vom 2. März 2010 über die Gebühren und Abgaben für die Benützung der öffentlichen Sachen;
+auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
 beschliesst:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung regelt die Gebühren der Verwaltungsbehörden für folgende Verrichtungen:
+In dieser Verordnung werden die Gebühren, die vom Amt für Wald und Natur (nachfolgend: WNA) im Rahmen eines Verwaltungsverfahrens erhoben
+werden, geregelt. Sie betrifft insbesondere folgende Tätigkeiten:
 a) die Stellungnahmen nach Artikel 5 des Reglements vom 27. Mai 2014
 über den Natur- und Landschaftsschutz (NatR) zu Vorhaben, die erhebliche Auswirkungen auf Natur und Landschaft haben;
-b) die Bewilligungen und Ausnahmen bei der Anwendung der eidgenössischen und kantonalen Schutzbestimmungen;
-c) die Arbeiten im Rahmen einer Wiederherstellung des rechtmässigen
-Zustands.
+b) die in der Waldgesetzgebung präzisierten Stellungnahmen und weiteren
+Verwaltungshandlungen;
+c) die in der Gesetzgebung über die Jagd und den Schutz wildlebender
+Säugetiere und Vögel präzisierten Verwaltungshandlungen;
+d) die in der Fischereigesetzgebung präzisierten Verwaltungshandlungen;
+e) die Entscheide im Sinne von Artikel 21-23 des Reglements vom 11.
+Dezember 2001 über den Wald und den Schutz vor Naturereignissen
+(WSR);
+f)
+die Bewilligungen und Ausnahmen bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich des Natur- und Landschaftsschutzes;
+1
+
+721.0.16
+
+Amt für Wald und Natur, Gebühren – V
+
+g)
+
+die Bewilligungen und Entscheide bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich der Fischerei;
+h) die Bewilligungen und Entscheide bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich der terrestrischen Fauna und der Jagd;
+i)
+die Arbeiten im Rahmen einer Wiederherstellung des rechtmässigen
+Zustands im Sinne des Gesetzes über den Natur- und Landschaftsschutz.
 2
-Für Leistungen, die infolge eines Auskunftsbegehrens, eines Vorprüfungsgesuchs oder eines Vorinventars erbracht werden, wird keine Gebühr erhoben.
+Für Leistungen infolge eines Auskunftsbegehrens wird keine Gebühr erhoben. Bei Dossiers mit einem Vorgesuch oder einer Vorprüfung wird die
+Grundgebühr lediglich einmal, bei der Schlussprüfung, erhoben. Personalkosten und andere Kosten werden zusammengerechnet.
 Art. 2
 Zusammensetzung der Gebühren
 1
-Die Gebühren setzen sich zusammen aus:
+Die Verwaltungsgebühren setzen sich zusammen aus:
 a) einer Grundgebühr;
-b) den Personalkosten gemäss durchschnittlichen Stundenkosten;
-c) den Kosten für einen Augenschein;
+b) den Personalkosten gemäss einem durchschnittlichen Stundentarif;
+c) den Kosten für Ortsbesichtigungen;
 d) den Kosten für die Ausarbeitung besonderer Dokumente.
-
+Art. 3
+Grundgebühr – Zusammensetzung
 1
+Die Grundgebühr umfasst die Kosten für die Dossiereröffnung, für die allgemeine Verwaltung der Angelegenheit sowie für die Ausführung der erforderlichen Arbeiten zur Bearbeitung des Dossiers während nicht mehr als einer Arbeitsstunde.
+Art. 4
+Grundgebühr – Gutachten
+1
+Die Grundgebühr für Gutachten wird wie folgt festgelegt:
+a) in einem Baubewilligungsverfahren, Abbruchbewilligungsverfahren, Standortbewilligungsverfahren, Meliorationsverfahren, Abbaubewilligungsverfahren,
+Planungsverfahren oder für eine Ausnahmebewilligung bei Abständen
+b) für eine Veranstaltung
+
+2
+
+Fr. 150
+Fr. 80
 
 721.0.16
 
-Natur- und Landschaftsschutz, Gebühren – V
+Amt für Wald und Natur, Gebühren – V
 
-Art. 3
-Grundgebühr
+Art. 5
+Grundgebühr – Entscheide und Bewilligungen
 1
-Die Grundgebühr umfasst die Kosten für die Dossiereröffnung, für die all gemeine Verwaltung der Angelegenheit und für die Ausführung der erforderlichen Arbeiten zur Bearbeitung des Dossiers während nicht mehr als einer Arbeitsstunde.
+Die Grundgebühr für Entscheide und Bewilligungen im Bereich des Walds
+wird wie folgt festgelegt:
+a) Rodungsentscheid
+Fr. 100-500
+b) Waldfeststellungsentscheid
+Fr. 250
+c) Bewilligung für eine nachteilige Nutzung
+Fr. 100
+d) Baubewilligung gemäss BVG
+Fr. 100
+e) Genehmigung von Gestaltungsplänen für öffentliche
+und private Wälder
+Fr. 100-200
 2
-Die Grundgebühr (pro Fall) beträgt für:
-a) Gutachten in einem Planungsverfahren (namentlich im Rahmen von
-Raum-, Strassen- und Eisenbahnplanungen): Fr. 300
-b) Gutachten in einem Meliorationsverfahren: Fr. 300
-c) Gutachten in einem Bau-, Abbruch- oder Standortbewilligungsverfahren: Fr. 150
-d) Gutachten in einem Abbaubewilligungsverfahren: Fr. 500
-e) Bewilligungen und Ausnahmen bei der Anwendung der eidgenössischen und kantonalen Schutzbestimmungen: Fr. 100
-f)
-weitere Verfahren: Fr. 100
-Art. 4
+Die Grundgebühr für Entscheide und Bewilligungen im Bereich der aquatischen Fauna und der Fischerei wird wie folgt festgelegt:
+a) Bewilligung für technische Eingriffe im Bereich der
+Fischerei
+Fr. 100
+3
+Die Grundgebühr für Entscheide und Bewilligungen im Bereich der terrestrischen Fauna und der Jagd wird wie folgt festgelegt:
+a) Bewilligung für das Halten und Züchten von Tieren
+Fr. 100
+b) Bewilligung zur Verwendung von Fotofallen
+Fr. 50
+c) Entschädigungsentscheid nach Schäden
+Fr. 100
+d) Bewilligung für eine Veranstaltung im Wald
+Fr. 100
+4
+Die Grundgebühr für Entscheide und Bewilligungen im Bereich der Natur
+wird wie folgt festgelegt:
+a) Wiederherstellungsverfügung
+Fr. 100-500
+b) Bewilligung und Ausnahme bei der Anwendung der
+eidgenössischen und kantonalen Schutzbestimmungen
+Fr. 100
+Art. 6
+Grundgebühr – Verschiedenes
+1
+Für Verfahren, die nicht in Artikel 4 und 5 dieser Verordnung erwähnt sind,
+wird die Grundgebühr wie folgt festgelegt:
+a) Genehmigung von Statuten
+Fr. 50
+b) Verlängerung einer erteilten Bewilligung
+Fr. 50
+c) andere Verfahren
+Fr. 100
+Art. 7
 Personalkosten
 1
-Für sämtliche Leistungen, die in der Grundgebühr nicht enthalten sind,
-werden die Personalkosten auf der Grundlage der tatsächlich aufgewendeten
-Zeit berechnet.
+Die Personalkosten werden nach dem tatsächlichen Zeitaufwand für sämtliche Leistungen berechnet, die nicht in der Grundgebühr enthalten sind.
 2
-Je Stunde werden 75 Franken berechnet.
+Der Stundentarif beträgt 80 Franken.
 3
-Die Kosten eines Augenscheins betragen pro Mitarbeiterin oder Mitarbei ter und Ortsbesichtigung 100 Franken.
-Art. 5
+
+721.0.16
+
+Amt für Wald und Natur, Gebühren – V
+
+Die Kosten einer Ortsbesichtigung betragen 100 Franken pro Mitarbeiter/in
+und Ortsbesichtigung.
+3
+
+Art. 8
 Auslagen
 1
-Die Auslagen für die Behandlung der Dossiers werden der Empfängerin
-oder dem Empfänger der Leistung in Rechnung gestellt.
-Art. 6
+Die Auslagen für die Dossierbearbeitung werden der Leistungsempfängerin
+oder dem Leistungsempfänger in Rechnung gestellt.
+Art. 9
 Ermässigung und Erlass
 1
-Die Gebühren können von Amts wegen oder auf Antrag ermässigt oder erlassen werden, wenn:
-a) das Gesuch von einer kantonalen Verwaltungsbehörde gestellt wurde;
-b) das Gesuch von einer gemeinnützigen privaten Institution gestellt wurde;
-c) das Gesuch zu wissenschaftlichen oder didaktischen Zwecken gestellt
-wurde; oder
+Die Gebühren können von Amtes wegen oder auf Antrag ermässigt oder erlassen werden, namentlich wenn:
+a) das Gesuch von einer kantonalen Verwaltungsbehörde eingereicht wurde;
+b) das Gesuch von einer gemeinnützigen privaten Institution eingereicht
+wurde;
+c) das Gesuch zu wissenschaftlichen oder didaktischen Zwecken eingereicht wurde;
+d) andere besondere Gründe dies rechtfertigen, insbesondere wenn das Gesuch hauptsächlich der Verfolgung eines öffentlichen Interesses dient.
+Art. 10
+Anpassung und Teuerung
+1
+Die Gebühren werden jeweils auf den nächstfolgenden Jahresanfang an den
+Landesindex der Konsumentenpreise angepasst, sofern im September der Anstieg des Index seit dem Inkrafttreten dieser Verordnung oder der letzten Anpassung 5 % oder mehr beträgt (Referenzindex: September 2015 = 97,7 Pkt.;
+Basis Dezember 2010 = 100 Pkt.).
 
-2
+4
 
 721.0.16
 
-Natur- und Landschaftsschutz, Gebühren – V
-
-d)
-
-andere besondere Gründe dies rechtfertigen, insbesondere wenn das
-Gesuch hauptsächlich der Verfolgung eines öffentlichen Interesses
-dient.
-
-Art. 7
-Teuerungsanpassung
-1
-Die Gebühren werden jeweils auf den nächstfolgenden Jahresanfang an
-den Landesindex der Konsumentenpreise angepasst, sofern im September
-der Anstieg des Index seit dem Inkrafttreten dieser Verordnung oder der
-letzten Anpassung 5 % oder mehr beträgt (Referenzindex: September
-2015 = 97,7 Pkt.; Basis Dezember 2010 = 100 Pkt.).
-Art. 8
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2016 in Kraft.
-
-3
-
-721.0.16
-
-Natur- und Landschaftsschutz, Gebühren – V
-
+Amt für Wald und Natur, Gebühren – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-14.12.2015
+31.01.2022
 
 Berührtes Element
 Erlass
@@ -126,8 +188,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2016
-2015_142
+01.02.2022
+2022_007
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -137,10 +199,10 @@ Erlass
 Grunderlass
 
 Beschluss
-14.12.2015
+31.01.2022
 
-4
+5
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2016
-2015_142
+01.02.2022
+2022_007
