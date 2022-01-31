@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.815"
-title: "Studienordnung für den Masterstudiengang Business Administration (Marketing, Public and Nonprofit Management, Health Economics and Healthcare Management und Innovation and Entrepreneurship) an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für den Masterstudiengang Business Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185638/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Masterstudiengang Business Administration an der ZHAW
 
 Studienordnung
 für den Masterstudiengang Business Administration
-(Marketing, Public and Nonprofit Management,
-Health Economics and Healthcare Management
-und Innovation and Entrepreneurship)
-an der Zürcher Hochschule für Angewandte
-Wissenschaften12
+(Health Economics and Healthcare Management,
+Innovation and Entrepreneurship, Marketing,
+Public and Nonprofit Management sowie
+Unternehmungsentwicklung) an der Zürcher
+Hochschule für Angewandte Wissenschaften16
 (vom 4. Juni 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
@@ -36,65 +36,77 @@ genden Modulen, werden in einem Anhang geregelt.
 2 Der Studiengang umfasst Studienleistungen von 90 ECTS-Cre- und Umfang
 dits12.
 § 4. Der Masterstudiengang kann in den folgenden Vertiefungen Vertiefungen
-durchgeführt werden:
-a. Marketing,
-b. Public and Nonprofit Management,
-c.5 Health Economics and Healthcare Management,
-d.11 Innovation and Entrepreneurship.
-§ 5. An der ZHAW oder andernorts erworbene ECTS-Credits12 Anrechnung
-werden während sechs Jahren ab dem Semester ihres Erwerbs angerech- von ECTSCredits12
-net. Die Studienleitung entscheidet über Ausnahmen.
-1. 4. 20 - 108
+durchgeführt werden:16
+a.5 Health Economics and Healthcare Management,
+b.11 Innovation and Entrepreneurship,
+c. Marketing,
+d. Public and Nonprofit Management,
+e. Unternehmungsentwicklung.
+
+1. 4. 22 - 116
 
 1
 
 414.253.815
-Wechsel der
-Vertiefung
 
 Masterstudiengang Business Administration an der ZHAW
 
+Anrechnung
+von ECTSCredits12
+
+§ 5. An der ZHAW oder andernorts erworbene ECTS-Credits12
+werden während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. Die Studienleitung entscheidet über Ausnahmen.
+
+Wechsel der
+Vertiefung
+
 § 6. Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18
 RPO.
+
 B. Zulassung zum Studium
-
 Voraussetzungen
+a. Anforderungen an den
+Bachelorabschluss
 
-§ 7.12 1 Bewerberinnen und Bewerber mit folgendem Abschluss
+§ 7.15 1 Bewerberinnen und Bewerber mit folgendem Abschluss
 werden zum Aufnahmeverfahren zugelassen:10
 a. Bachelorabschluss einer staatlich anerkannten Universität oder Fachhochschule in Business Administration von 180 ECTS-Credits mit
 mindestens guten Leistungen,
 b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 ECTS-Credits mit mindestens guten Leistungen.
 2 Die Studienleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.8
-3 Falls Studierende mit Vertiefung «Marketing» bei Studienbeginn
-noch keine vertieften Kenntnisse im Themenbereich «Marketing» besitzen, können Nachqualifikationen von bis zu 12 ECTS-Credits verlangt
-werden. Für allgemeine betriebswirtschaftliche Grundlagenfächer kann
-eine Nachqualifikation von bis zu 30 ECTS-Credits verlangt werden.
-Falls Studierende mit Vertiefungen «Public and Nonprofit Management», «Health Economics and Healthcare Management» oder «Innovation and Entrepreneurship» bei Studienbeginn noch keine vertieften
-Kenntnisse in den betreffenden Themenbereichen besitzen, können
-Nachqualifikationen von bis zu 30 ECTS-Credits verlangt werden.
-4 Bewerberinnen und Bewerber müssen ausserdem
+3 Bewerberinnen und Bewerber mit Abschlüssen gemäss Abs. 1, die
+nicht mindestens gute Leistungen aufweisen, müssen einen Zusatznachweis bestehen.
+4 Einzelheiten zum Zusatznachweis sind im Anhang geregelt.
+5 Falls Studierende mit Vertiefung «Marketing» bei Studienbeginn
+noch keine vertieften Kenntnisse im Themenbereich «Marketing» besitzen, können Nachqualifikationen von bis zu 12 ECTS-Credits verlangt werden. Für allgemeine betriebswirtschaftliche Grundlagenfächer
+kann eine Nachqualifikation von bis zu 30 ECTS-Credits verlangt werden.
+Falls Studierende mit Vertiefungen «Health Economics and Healthcare
+Management», «Innovation and Entrepreneurship», «Public and Nonprofit Management» oder «Unternehmungsentwicklung» bei Studienbeginn noch keine vertieften Kenntnisse in den betreffenden Themenbereichen besitzen, können Nachqualifikationen von bis zu 30 ECTSCredits verlangt werden.16
+
+b. Zusätzliche
+Zulassungsvoraussetzungen
+
+§ 8.13, 14 1 Bewerberinnen und Bewerber müssen ausserdem
 a. nachweislich in der Lage sein, dem Unterricht in deutscher und
 englischer Sprache zu folgen,
 b. die Eignungsabklärung erfolgreich absolvieren.
-5 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
-6 Die Studienleitung teilt den Zulassungsentscheid schriftlich mit.
-Der Zulassungsentscheid kann Auflagen zur Nachqualifikation mit Erfüllungsfristen enthalten.
-§ 8.13
-
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
-
-§ 9.7 Personen, die an einer anderen Hochschule in einem inhaltlich entsprechenden Masterstudiengang endgültig abgewiesen wurden,
-wird die Zulassung zum Studium in der entsprechenden Vertiefung verweigert. Die Entscheidung liegt bei der Studienleitung.
+2 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
 2
 
 Masterstudiengang Business Administration an der ZHAW
 
 414.253.815
+
+3 Die Studienleitung teilt den Zulassungsentscheid schriftlich mit.
+Der Zulassungsentscheid kann Auflagen zur Nachqualifikation mit Erfüllungsfristen enthalten.
+
+§ 9.7 Personen, die an einer anderen Hochschule in einem inhalt- Endgültige
+lich entsprechenden Masterstudiengang endgültig abgewiesen wurden, Abweisung an
+anderen
+wird die Zulassung zum Studium in der entsprechenden Vertiefung ver- einer
+Hochschule
+weigert. Die Entscheidung liegt bei der Studienleitung.
 
 C. Module
 a.
@@ -126,19 +138,24 @@ oder Module, die mit Noten zwischen 3,5 und 3,99 bewertet wurden,
 eine Nachbesserung anbieten.
 2 Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.10
 3 Die Studienleitung entscheidet über Art, Umfang, Form und Zeitpunkt der Nachbesserung.
-§ 15. Von nicht bestandenen Modulen sind die nicht bestandenen Wiederholung
-von Modulen
-Leistungsnachweise zu wiederholen.
-§ 16. Mit der Masterarbeit kann begonnen werden, wenn 50 ECTS- Masterarbeit
-Credits12 erreicht sind.
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 3
 
 414.253.815
 
 Masterstudiengang Business Administration an der ZHAW
+
+Wiederholung
+von Modulen
+
+§ 15.15 Wer ein Modul nicht besteht, muss die Leistungsnachweise
+des Moduls nach Massgabe des Anhangs wiederholen.
+
+Masterarbeit
+
+§ 16. Mit der Masterarbeit kann begonnen werden, wenn 50 ECTSCredits12 erreicht sind.
 
 E. Studienabschluss und Masterdiplom
 Titel
@@ -178,9 +195,13 @@ Inkrafttreten
 § 20. Diese Studienordnung tritt nach der Genehmigung durch den
 Fachhochschulrat am 1. August 2009 in Kraft.
 
-Aufhebung bisherigen Rechts
+4
 
-§ 21. Die Studienordnung für den Masterstudiengang Business Administration (Marketing) an der Zürcher Hochschule für Angewandte
+Masterstudiengang Business Administration an der ZHAW
+
+414.253.815
+
+§ 21. Die Studienordnung für den Masterstudiengang Business Ad- Aufhebung bisministration (Marketing) an der Zürcher Hochschule für Angewandte herigen Rechts
 Wissenschaften vom 18. September 2008 wird aufgehoben.
 
 1
@@ -191,17 +212,7 @@ LS 414.252.3.
 Kraft seit 1. Januar 2012.
 4 Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In
 Kraft seit 1. Januar 2012.
-2
-
-4
-
-Masterstudiengang Business Administration an der ZHAW
-
-414.253.815
-
-5
-
-Eingefügt durch B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft
+5 Eingefügt durch B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft
 seit 1. November 2015.
 6 Fassung gemäss B vom 30. April 2015 (OS 70, 426; ABl 2015-10-09). In Kraft
 seit 1. November 2015.
@@ -219,7 +230,15 @@ seit 1. April 2020.
 seit 1. April 2020.
 13 Aufgehoben durch B vom 22. August 2019 (OS 75, 39; ABl 2019-11-01). In Kraft
 seit 1. April 2020.
-1. 4. 20 - 108
+14 Eingefügt durch B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
+15 Fassung gemäss B vom 8. Juli 2021 (OS 77, 15; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
+16 Fassung gemäss B vom 23. September 2021 (OS 77, 17; ABl 2021-11-12. In
+Kraft seit 1. Februar 2022.
+2
+
+1. 4. 22 - 116
 
 5
 
@@ -227,14 +246,16 @@ seit 1. April 2020.
 
 Masterstudiengang Business Administration an der ZHAW
 
-Anhang12
+Anhang16
 zur Studienordnung für den Masterstudiengang Business
-Administration (Marketing, Public and Nonprofit Management, Health Economics and Healthcare Management
-und Innovation and Entrepreneurship) an der Zürcher
-Hochschule für Angewandte Wissenschaften
+Administration (Health Economics and Healthcare
+Management, Innovation and Entrepreneurship,
+Marketing, Public and Nonprofit Management sowie
+Unternehmungsentwicklung) an der Zürcher Hochschule
+für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Business
-Administration (Marketing, Public and Nonprofit Management, Health
-Economics and Healthcare Management und Innovation and Entrepreneurship) an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Administration (Health Economics and Healthcare Management, Innovation and Entrepreneurship, Marketing, Public and Nonprofit Management sowie Unternehmungsentwicklung) an der Zürcher Hochschule
+für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Lehre
 Gertrudstrasse 15
