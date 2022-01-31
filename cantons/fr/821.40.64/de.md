@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "de"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6586/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/7414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMV-Unternehmen-COVID-19)
 
-vom 21.04.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -62,7 +62,7 @@ beschliesst:
 <sup>2</sup> Die gestützt auf Absatz 1 gestellten Gesuche werden wie folgt bearbeitet:
 
 - a) Die Gesuche müssen zusammen mit den erforderlichen Belegen und Unterlagen über die Website covid19.easygov.swiss eingereicht werden;
-- b) Der Verein FriUp, die vom Kanton dafür bezeichnete Stelle, prüft das Gesuch und leitet seine Beurteilung an die Volkswirtschaftsdirektion (VWD) zur Stellungnahme weiter. FriUp leitet ihre Beurteilung und die Stellungnahme der VWD zum Entscheid an die zuständige Bürgschaftsorganisation (Bürgschaftsgenossenschaft Westschweiz) weiter. Auf der Grundlage dieses Entscheids kann das Unternehmen bei einer beliebigen Bank einen verbürgten Kredit beantragen;
+- b) Der Verein FriUp, die vom Kanton dafür bezeichnete Stelle, prüft das Gesuch und leitet seine Beurteilung an die Volkswirtschafts- und Berufsbildungsdirektion (VWBD) zur Stellungnahme weiter. FriUp leitet ihre Beurteilung und die Stellungnahme der VWBD zum Entscheid an die zuständige Bürgschaftsorganisation (Bürgschaftsgenossenschaft Westschweiz) weiter. Auf der Grundlage dieses Entscheids kann das Unternehmen bei einer beliebigen Bank einen verbürgten Kredit beantragen;
 - c) Der Beitrag wird nicht zurückgefordert, falls die Firma ihre Tätigkeit aufgibt.
 
 <sup>3</sup> Der Staat stellt für die gewährten Bürgschaften keine Kosten für die Prüfung des Dossiers in Rechnung und erhebt auch keine jährliche Risikoprämie auf dem verbleibenden verbürgten Kredit.
@@ -130,6 +130,7 @@ beschliesst:
 | 05.05.2020 | Art. 3 Abs. 2, a) | geändert | 08.05.2020 | 2020_050 |
 | 05.05.2020 | Art. 3 Abs. 2, b) | geändert | 08.05.2020 | 2020_050 |
 | 01.09.2020 | Art. 7 | eingefügt | 11.09.2020 | 2020_106 |
+| 01.04.2022 | Art. 3 Abs. 2, b) | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -145,4 +146,5 @@ beschliesst:
 | Art. 3 Abs. 1, f) | eingefügt | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 Abs. 2, a) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 Abs. 2, b) | geändert | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 Abs. 2, b) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
