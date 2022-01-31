@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.221"
 title: "Verordnung über die Organisation der Gesamtkirchlichen Dienste"
 lang: "de"
-version: "2021-10-01"
-source: "https://zh.odat.ch/cc/181.221-114.html"
+version: "2022-02-01"
+source: "https://zh.odat.ch/cc/181.221-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33610"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -579,7 +579,7 @@ Die Kommunikation mit der Kirchensynode und ihren Fraktionen sowie mit Interesse
 
 <sup>1</sup> Der Kirchenrat legt das Logo, die Bezeichnung der Stabsdienste, der Abteilungen und ihrer Bereiche, den Briefkopf, das Schriftbild sowie die Gestaltung des Auftritts der Gesamtkirchlichen Dienste im Internet und in den sozialen Medien fest.
 
-<sup>2</sup> Die Mitarbeitenden der Gesamtkirchlichen Dienste pflegen in Wort und Schrift eine angemessene und geschlechtergerechte Sprache. Sie befolgen in der schriftlichen Kommunikation den Leitfaden zur deutschen Rechtschreibung der Bundeskanzlei.
+<sup>2</sup> Die Mitarbeitenden der Gesamtkirchlichen Dienste pflegen in Wort und Schrift eine angemessene und geschlechtergerechte Sprache. Sie befolgen in der schriftlichen Kommunikation den Leitfaden zur deutschen Rechtschreibung der Bundeskanzlei, soweit der Kirchenrat nichts anderes bestimmt.[^9]
 
 <sup>3</sup> Präsentationen werden auf der Grundlage von Vorlagen der Abteilung Kommunikation erstellt.
 
@@ -606,7 +606,7 @@ Die Kommunikation mit der Kirchensynode und ihren Fraktionen sowie mit Interesse
 
 ###### § 69 Richtlinien
 
-Die formale Gestaltung von Erlassen richten sich nach den vom Regierungsrat gemäss § 4 der Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung vom 29. November 2000[^9] erlassenen Richtlinien für die Rechtsetzung.
+Die formale Gestaltung von Erlassen richten sich nach den vom Regierungsrat gemäss § 4 der Verordnung über das Rechtsetzungsverfahren in der kantonalen Verwaltung vom 29. November 2000[^10] erlassenen Richtlinien für die Rechtsetzung.
 
 ###### § 70 Vernehmlassung – a. Zweck
 
@@ -696,4 +696,5 @@ Dieser Verordnung widersprechende Richtlinien, Weisungen und Anordnungen werden 
 [^6]: LS 181.404.
 [^7]: LS 175.2.
 [^8]: LS 170.4.
-[^9]: LS 172.16.
+[^9]: Fassung gemäss B vom 27. Oktober 2021 (OS 77, 11; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
+[^10]: LS 172.16.
