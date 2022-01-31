@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.98.11"
 title: "Beschluss über die Zuteilung und die Verwaltung von Parkplätzen für Personenwagen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.98.11/versions/5055/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.98.11/versions/8393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5002"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant l'attribution et la gestion des places de stationnement pour voitures
 
-du 12.07.1991 (version entrée en vigueur le 01.01.2014)
+du 12.07.1991 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,13 +35,13 @@ Arrête:
 
 <sup>3</sup> Les établissements de l'Etat règlent l'attribution et la gestion de places de stationnement par analogie avec le présent arrêté, après consultation des Directions dont ils dépendent. Les dispositions qu'ils arrêtent sont soumises à l'approbation de leur Direction.
 
-<sup>4</sup> Les établissements de l'Etat sont énumérés à l'article 2 du règlement du 17 décembre 2002 du personnel de l'Etat. S'y ajoutent les autres établissements d'instruction relevant de l'Etat.
+<sup>4</sup> Les établissements de l'Etat sont énumérés à l'article 2 du règlement du 17 décembre 2002 du personnel de l'Etat[^1]. S'y ajoutent les autres établissements d'instruction relevant de l'Etat.
 
 <sup>5</sup> L'arrêté s'applique également au secteur judiciaire.
 
 ###### Art. 2 Création et location de places
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de construire ou de louer des places de stationnement pour les mettre à la disposition de l'administration cantonale et des établissements.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est chargée de construire ou de louer des places de stationnement pour les mettre à la disposition de l'administration cantonale et des établissements.
 
 ###### Art. 3 Demandes de places
 
@@ -147,6 +147,7 @@ BL/AGS 1991 f 355 / d 361
 | 28.01.2003 | Art. 8 | modifié | 01.01.2003 | 2003_027 |
 | 18.05.2005 | Art. 1 | modifié | 01.06.2005 | 2005_049 |
 | 11.11.2013 | Art. 6 | modifié | 01.01.2014 | 2013_114 |
+| 18.02.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -157,6 +158,7 @@ BL/AGS 1991 f 355 / d 361
 | Art. 1 | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 1 | modifié | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 14.12.1993 | 01.01.1994 | BL/AGS 1993 f 605 / d 595 |
 | Art. 6 | modifié | 13.06.1995 | 01.03.1995 | BL/AGS 1995 f 250 / d 253 |
@@ -169,3 +171,5 @@ BL/AGS 1991 f 355 / d 361
 | Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 10 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 10 | modifié | 09.12.1998 | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
+
+[^1]: RSF 122.70.11
