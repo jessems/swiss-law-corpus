@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.12"
 title: "Reglement über den Wirtschaftsförderungs-Fonds"
 lang: "de"
-version: "2008-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.12/versions/5658/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.12/versions/7455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6315"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über den Wirtschaftsförderungs-Fonds
 
-vom 10.06.2008 (Fassung in Kraft getreten am 01.07.2008)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>2</sup> Die Wirtschaftsförderung kontrolliert laufend die eingegangenen Verpflichtungen.
 
-<sup>3</sup> Sie informiert die Volkswirtschaftsdirektion und die Finanzverwaltung jeweils Ende Jahr über den Stand der finanziellen Verpflichtungen.
+<sup>3</sup> Sie informiert die Volkswirtschafts- und Berufsbildungsdirektion und die Finanzverwaltung jeweils Ende Jahr über den Stand der finanziellen Verpflichtungen.
 
 ###### Art. 6 Verwaltung
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### Art. 7 Aufsicht
 
-<sup>1</sup> Die Aufsicht über die Verwaltung des Fonds wird der Volkswirtschaftsdirektion übertragen.
+<sup>1</sup> Die Aufsicht über die Verwaltung des Fonds wird der Volkswirtschafts- und Berufsbildungsdirektion übertragen.
 
 <sup>2</sup> Das Finanzinspektorat kontrolliert den Fonds einmal im Jahr.
 
@@ -82,9 +82,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 10.06.2008 | Erlass | Grunderlass | 01.07.2008 | 2008_061 |
+| 08.04.2022 | Art. 5 Abs. 3 | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 7 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.06.2008 | 01.07.2008 | 2008_061 |
+| Art. 5 Abs. 3 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 7 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
