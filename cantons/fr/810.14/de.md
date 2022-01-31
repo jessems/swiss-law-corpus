@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.14/versions/5439/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.14/versions/7394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbeschluss zur Störfallverordnung des Bundes
 
-vom 23.06.1992 (Fassung in Kraft getreten am 01.01.2013)
+vom 23.06.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Vollziehende Behörden im Sinne der Bundesgesetzgebung über den Schutz gegen Störfälle sind:
 
-- a) die Raumplanungs-, Umwelt- und Baudirektion (RUBD),
+- a) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU),
 - b) das Amt für Umwelt (das Amt),
 - c) die Koordinationsgruppe für Störfälle (KOST),
 - d) die Kantonale Gebäudeversicherung (KGV),
@@ -131,6 +131,7 @@ BL/AGS 1992 f 265 / d 265
 | 22.02.2011 | Art. 5 | geändert | 01.04.2011 | 2011_017 |
 | 20.12.2011 | Art. 6a | geändert | 01.01.2012 | 2011_155 |
 | 03.12.2012 | Art. 4 | geändert | 01.01.2013 | 2012_115 |
+| 01.04.2022 | Art. 1 Abs. 1, a) | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -140,6 +141,7 @@ BL/AGS 1992 f 265 / d 265
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 17.02.2004 | 01.03.2004 | 2004_033 |
 | Art. 1 | geändert | 22.02.2011 | 01.04.2011 | 2011_017 |
+| Art. 1 Abs. 1, a) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
