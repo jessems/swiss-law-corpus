@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "712.11"
 title: "Ausführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen"
 lang: "de"
-version: "2017-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/712.11/versions/5343/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/712.11/versions/7346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6666"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen
 
 (AVZW)
 
-vom 27.06.2017 (Fassung in Kraft getreten am 01.09.2017)
+vom 27.06.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 3 Organisation – Zentralbehörde (Art. 5 Abs. 4 ZWG)
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion ist dafür zuständig, den Kanton gegenüber dem Bund zu vertreten.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist dafür zuständig, den Kanton gegenüber dem Bund zu vertreten.
 
 <sup>2</sup> Sie sorgt für eine gute Koordination und für den Informationsaustausch zwischen den Behörden und Organen, die mit dem Vollzug der Bundesgesetzgebung betraut sind (Ausführungsbehörden und -organe).
 
@@ -106,9 +106,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 27.06.2017 | Erlass | Grunderlass | 01.09.2017 | 2017_060 |
+| 18.03.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 27.06.2017 | 01.09.2017 | 2017_060 |
+| Art. 3 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |

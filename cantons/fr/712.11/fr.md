@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "712.11"
 title: "Ausführungsverordnung zur Bundesgesetzgebung über Zweitwohnungen"
 lang: "fr"
-version: "2017-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/712.11/versions/5343/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/712.11/versions/7346/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6666"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance d'application de la législation fédérale sur les résidences secon
 
 (OARSec)
 
-du 27.06.2017 (version entrée en vigueur le 01.09.2017)
+du 27.06.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 3 Organisation – Autorité centrale (art. 5 al. 4 LRS)
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction) représente le canton dans les échanges avec l'autorité fédérale.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (ci-après: la Direction) représente le canton dans les échanges avec l'autorité fédérale.
 
 <sup>2</sup> Elle veille à une bonne coordination et à un échange d'informations entre les autorités et organes chargés de l'application de la législation fédérale (ci-après: autorités et organes d'application).
 
@@ -106,9 +106,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 27.06.2017 | Acte | acte de base | 01.09.2017 | 2017_060 |
+| 18.03.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 27.06.2017 | 01.09.2017 | 2017_060 |
+| Art. 3 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
