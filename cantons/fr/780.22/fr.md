@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.22"
 title: "Reglement über die kantonalen Bewilligungen für die Personenbeförderung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.22/versions/5404/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.22/versions/7360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5852"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant l'octroi d'autorisations cantonales pour le transport des voyageurs
 
-du 03.11.1999 (version entrée en vigueur le 01.01.2012)
+du 03.11.1999 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -106,7 +106,7 @@ Arrête:
 
 ###### Art. 13 Recours
 
-<sup>1</sup> Les décisions du Service peuvent faire l'objet d'un recours à la Direction de l'aménagement, de l'environnement et des constructions, dans les trente jours dès leur communication.
+<sup>1</sup> Les décisions du Service peuvent faire l'objet d'un recours à la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement, dans les trente jours dès leur communication.
 
 # 3 Dispositions transitoires et finales
 
@@ -142,6 +142,7 @@ BL/AGS 1999 f 407 / d 417
 | 08.04.2003 | Art. 13 | modifié | 01.01.2003 | 2003_054 |
 | 06.12.2011 | Art. 2 | modifié | 01.01.2012 | 2011_135 |
 | 06.12.2011 | Art. 13 | modifié | 01.01.2012 | 2011_135 |
+| 18.03.2022 | Art. 13 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -157,3 +158,4 @@ BL/AGS 1999 f 407 / d 417
 | Art. 13 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 13 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 13 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 13 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |

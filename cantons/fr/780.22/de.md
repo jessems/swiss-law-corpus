@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.22"
 title: "Reglement über die kantonalen Bewilligungen für die Personenbeförderung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.22/versions/5404/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.22/versions/7360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5852"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die kantonalen Bewilligungen für die Personenbeförderung
 
-vom 03.11.1999 (Fassung in Kraft getreten am 01.01.2012)
+vom 03.11.1999 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -106,7 +106,7 @@ beschliesst:
 
 ###### Art. 13 Beschwerden
 
-<sup>1</sup> Die Entscheide des Amts können innerhalb von dreissig Tagen nach Eröffnung mit Beschwerde an die Raumplanungs-, Umwelt- und Baudirektion angefochten werden.
+<sup>1</sup> Die Entscheide des Amts können innerhalb von dreissig Tagen nach Eröffnung mit Beschwerde an die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt angefochten werden.
 
 # 3 Übergangs- und Schlussbestimmungen
 
@@ -142,6 +142,7 @@ BL/AGS 1999 f 407 / d 417
 | 08.04.2003 | Art. 13 | geändert | 01.01.2003 | 2003_054 |
 | 06.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_135 |
 | 06.12.2011 | Art. 13 | geändert | 01.01.2012 | 2011_135 |
+| 18.03.2022 | Art. 13 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -157,3 +158,4 @@ BL/AGS 1999 f 407 / d 417
 | Art. 13 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 13 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 13 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 13 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
