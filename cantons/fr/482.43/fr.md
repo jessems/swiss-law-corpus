@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/5832/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/8585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté relatif à la conservation du patrimoine architectural alpestre
 
-du 10.04.1990 (version entrée en vigueur le 01.01.2019)
+du 10.04.1990 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -81,7 +81,7 @@ D = Sans qualification particulière – Construction sans caractère significat
 
 ###### Art. 6 Devoirs du propriétaire
 
-<sup>1</sup> Tout propriétaire d'un chalet d'alpage est tenu de veiller à l'entretien et à la conservation de son bâtiment, conformément à l'article 169 LATeC.
+<sup>1</sup> Tout propriétaire d'un chalet d'alpage est tenu de veiller à l'entretien et à la conservation de son bâtiment, conformément à l'article 169 LATeC[^1].
 
 ###### Art. 7 Demande préalable
 
@@ -144,11 +144,11 @@ Pour les immeubles en faveur desquels une subvention fédérale est allouée, le
 
 ###### Art. 15 Permis de construire
 
-<sup>1</sup> Tout projet de construction, d'agrandissement, de transformation, de démolition ou de changement de destination de chalets d'alpage est soumis à une autorisation spéciale de la Direction de l'aménagement, de l'environnement et des constructions, délivrée dans le cadre de la procédure de demande de permis de construire.
+<sup>1</sup> Tout projet de construction, d'agrandissement, de transformation, de démolition ou de changement de destination de chalets d'alpage est soumis à une autorisation spéciale de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement, délivrée dans le cadre de la procédure de demande de permis de construire.
 
 ###### Art. 16 Mesures de police
 
-<sup>1</sup> Si des raisons de sécurité, de salubrité ou d'esthétique l'exigent, le conseil communal peut ordonner à un propriétaire de chalet d'alpage les mesures de police prévues par l'article 170 LATeC.
+<sup>1</sup> Si des raisons de sécurité, de salubrité ou d'esthétique l'exigent, le conseil communal peut ordonner à un propriétaire de chalet d'alpage les mesures de police prévues par l'article 170 LATeC[^2].
 
 ###### Art. 17 Entrée en vigueur
 
@@ -181,6 +181,7 @@ BL/AGS 1990 f 117 / d 118
 | 28.08.2012 | Art. 11 | modifié | 01.09.2012 | 2012_069 |
 | 19.12.2017 | Art. 8 | modifié | 01.01.2018 | 2017_120 |
 | 20.11.2018 | Art. 8 al. 3<sup>bis</sup> | modifié | 01.01.2019 | 2018_107 |
+| 04.03.2022 | Art. 15 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -204,4 +205,8 @@ BL/AGS 1990 f 117 / d 118
 | Art. 10 | modifié | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 11 | modifié | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 15 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 15 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 16 | modifié | 01.12.2009 | 01.01.2010 | 2009_133 |
+
+[^1]: RSF 710.1
+[^2]: RSF 710.1

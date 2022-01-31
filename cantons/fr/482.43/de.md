@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.43"
 title: "Beschluss über die Erhaltung des Baukulturgutes der Alpen"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/5832/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.43/versions/8585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5838"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Erhaltung des Baukulturgutes der Alpen
 
-vom 10.04.1990 (Fassung in Kraft getreten am 01.01.2019)
+vom 10.04.1990 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -81,7 +81,7 @@ D = Ohne besondere Bewertung – Bauwerk, das keinen bezeichnenden Charakter hat
 
 ###### Art. 6 Pflichten des Eigentümers
 
-<sup>1</sup> Jeder Eigentümer einer Alphütte ist gemäss Artikel 169 RPBG verpflichtet, für den Unterhalt und den Erhalt seines Gebäudes zu sorgen.
+<sup>1</sup> Jeder Eigentümer einer Alphütte ist gemäss Artikel 169 RPBG[^1] verpflichtet, für den Unterhalt und den Erhalt seines Gebäudes zu sorgen.
 
 ###### Art. 7 Vorprüfungsgesuch
 
@@ -144,11 +144,11 @@ Bei Gebäuden, für die ein Bundesbeitrag gewährt wird, wird der Beitragsansatz
 
 ###### Art. 15 Baubewilligung
 
-<sup>1</sup> Jedes Projekt für den Bau, die Erweiterung, den Umbau, den Abbruch oder die Änderung der Zweckbestimmung von Alphütten bedarf einer Sonderbewilligung der Raumplanungs-, Umwelt- und Baudirektion, die im Rahmen des Baubewilligungsverfahrens erteilt wird.
+<sup>1</sup> Jedes Projekt für den Bau, die Erweiterung, den Umbau, den Abbruch oder die Änderung der Zweckbestimmung von Alphütten bedarf einer Sonderbewilligung der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt, die im Rahmen des Baubewilligungsverfahrens erteilt wird.
 
 ###### Art. 16 Polizeimassnahmen
 
-<sup>1</sup> Wenn Gründe der Sicherheit, der Hygiene oder der Ästhetik es erfordern, kann der Gemeinderat dem Eigentümer einer Alphütte die im Artikel 170 RPBG vorgesehenen Polizeimassnahmen vorschreiben.
+<sup>1</sup> Wenn Gründe der Sicherheit, der Hygiene oder der Ästhetik es erfordern, kann der Gemeinderat dem Eigentümer einer Alphütte die im Artikel 170 RPBG[^2] vorgesehenen Polizeimassnahmen vorschreiben.
 
 ###### Art. 17 Inkrafttreten
 
@@ -181,6 +181,7 @@ BL/AGS 1990 f 117 / d 118
 | 28.08.2012 | Art. 11 | geändert | 01.09.2012 | 2012_069 |
 | 19.12.2017 | Art. 8 | geändert | 01.01.2018 | 2017_120 |
 | 20.11.2018 | Art. 8 Abs. 3<sup>bis</sup> | geändert | 01.01.2019 | 2018_107 |
+| 04.03.2022 | Art. 15 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -204,4 +205,8 @@ BL/AGS 1990 f 117 / d 118
 | Art. 10 | geändert | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 11 | geändert | 28.08.2012 | 01.09.2012 | 2012_069 |
 | Art. 15 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 15 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 16 | geändert | 01.12.2009 | 01.01.2010 | 2009_133 |
+
+[^1]: SGF 710.1
+[^2]: SGF 710.1
