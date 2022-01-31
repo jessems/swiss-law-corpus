@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "45.11"
 title: "Ausführungsreglement zum Gesetz über die Erwachsenenbildung"
 lang: "de"
-version: "2020-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/6455/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/7312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über die Erwachsenenbildung
 
 (ErBR)
 
-vom 08.02.1999 (Fassung in Kraft getreten am 01.02.2020)
+vom 08.02.1999 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### Art. 4 Beitragsgesuche
 
-<sup>1</sup> Die Beitragsgesuche müssen bis spätestens zwei Monate vor Beginn der geplanten Tätigkeit der Direktion für Erziehung, Kultur und Sport (die Direktion) eingereicht werden. Die Direktion kann es ablehnen, auf verspätet eingereichte Gesuche einzutreten.
+<sup>1</sup> Die Beitragsgesuche müssen bis spätestens zwei Monate vor Beginn der geplanten Tätigkeit der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) eingereicht werden. Die Direktion kann es ablehnen, auf verspätet eingereichte Gesuche einzutreten.
 
 <sup>2</sup> Dem Gesuch muss eine Darstellung der vorgesehenen Bildungstätigkeit und ein ausreichend detaillierter Voranschlag beigelegt werden. Die Gesuchstellerin ist verpflichtet, auf Verlangen alle erforderlichen weiteren Auskünfte und Beweisstücke vorzulegen.
 
@@ -210,6 +210,7 @@ BL/AGS 1999 f 36 / d 37
 | 11.02.2020 | Art. 5 Abs. 1 | geändert | 01.02.2020 | 2020_019 |
 | 11.02.2020 | Art. 5 Abs. 2 | geändert | 01.02.2020 | 2020_019 |
 | 11.02.2020 | Art. 5 Abs. 3 | eingefügt | 01.02.2020 | 2020_019 |
+| 04.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -217,6 +218,7 @@ BL/AGS 1999 f 36 / d 37
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.02.1999 | 01.04.1999 | BL/AGS 1999 f 36 / d 37 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 5 Abs. 1 | geändert | 11.02.2020 | 01.02.2020 | 2020_019 |
 | Art. 5 Abs. 2 | geändert | 11.02.2020 | 01.02.2020 | 2020_019 |
 | Art. 5 Abs. 3 | eingefügt | 11.02.2020 | 01.02.2020 | 2020_019 |
