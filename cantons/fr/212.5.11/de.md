@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.11"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2020-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/6594/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/8454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Kindes- und Erwachsenenschutz
 
 (KESV)
 
-vom 18.12.2012 (Fassung in Kraft getreten am 01.09.2020)
+vom 18.12.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,53 +25,53 @@ auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
 
-###### Art. 1 Recht auf Meldung (Art. 1 Abs. 3 KESG)
+###### Art. 1 Recht auf Meldung (Art. 1 Abs. 3 KESG[^1])
 
 <sup>1</sup> Jede Person kann der Schutzbehörde Meldung erstatten, wenn eine Person hilfsbedürftig erscheint.
 
 <sup>2</sup> Gesundheitsfachpersonen können Fälle von Personen, die hilfsbedürftig erscheinen, der Schutzbehörde melden, ohne dass sie sich dafür vom Berufsgeheimnis befreien lassen müssen.
 
-###### Art. 2 Meldepflicht (Art. 1 Abs. 3 KESG)
+###### Art. 2 Meldepflicht (Art. 1 Abs. 3 KESG[^2])
 
-<sup>1</sup> Gemäss den Artikeln 314d und 443 Abs. 2 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) sind Personen, die in amtlicher Tätigkeit von einer Person erfahren, die hilfsbedürftig erscheint, dazu verpflichtet, der Schutzbehörde darüber Meldung zu erstatten.
+<sup>1</sup> Gemäss den Artikeln 314d und 443 Abs. 2 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB[^3]) sind Personen, die in amtlicher Tätigkeit von einer Person erfahren, die hilfsbedürftig erscheint, dazu verpflichtet, der Schutzbehörde darüber Meldung zu erstatten.
 
-###### Art. 3 Nachgewiesene Kompetenzen der Beisitzerinnen und Beisitzer (Art. 2 Abs. 2 KESG)
+###### Art. 3 Nachgewiesene Kompetenzen der Beisitzerinnen und Beisitzer (Art. 2 Abs. 2 KESG[^4])
 
 <sup>1</sup> Die Kompetenzen der Beisitzerinnen und Beisitzer müssen durch ein anerkanntes Diplom, durch vertiefte Berufserfahrung oder besondere Kenntnisse im betreffenden Fachbereich nachgewiesen werden.
 
 <sup>2</sup> Die Beisitzerinnen und Beisitzer müssen sich ausserdem über genügende praktische Kenntnisse zur Ausübung ihres Auftrags ausweisen können.
 
-###### Art. 4 Weiterbildung der Mitglieder der Schutzbehörde (Art. 2 Abs. 3 KESG)
+###### Art. 4 Weiterbildung der Mitglieder der Schutzbehörde (Art. 2 Abs. 3 KESG[^5])
 
 <sup>1</sup> Der Staat organisiert für die Mitglieder der Schutzbehörden Weiterbildungen oder gewährt ihnen die Möglichkeit, von anderen Einheiten organisierte Weiterbildungen zu besuchen.
 
 <sup>2</sup> Die Mitglieder der Schutzbehörde sind dafür verantwortlich, dass sie ihre beruflichen Kompetenzen regelmässig auf dem aktuellen Stand halten und weiterentwickeln, sofern dies für die Ausübung ihrer Aufgaben erforderlich ist.
 
-<sup>3</sup> Die Sicherheits- und Justizdirektion nimmt Stellung zur Wahl einer Weiterbildung, die von der Präsidentin oder vom Präsidenten der Schutzbehörde vorgeschlagen wird. Die Präsidentin oder der Präsident der Schutzbehörde nimmt Stellung zur Auswahl, die von einer Beisitzerin oder einem Beisitzer oder einer Gerichtsschreiberin oder einem Gerichtsschreiber vorgeschlagen wird.
+<sup>3</sup> Die Sicherheits-, Justiz- und Sportdirektion nimmt Stellung zur Wahl einer Weiterbildung, die von der Präsidentin oder vom Präsidenten der Schutzbehörde vorgeschlagen wird. Die Präsidentin oder der Präsident der Schutzbehörde nimmt Stellung zur Auswahl, die von einer Beisitzerin oder einem Beisitzer oder einer Gerichtsschreiberin oder einem Gerichtsschreiber vorgeschlagen wird.
 
 <sup>4</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Weiterbildungen der Staatsangestellten.
 
-###### Art. 5 Verfahrenskosten (Art. 6 Abs. 2 KESG)
+###### Art. 5 Verfahrenskosten (Art. 6 Abs. 2 KESG[^6])
 
 <sup>1</sup> Die von der Schutzbehörde erhobenen Gebühren werden im Justizreglement geregelt.
 
-###### Art. 6 Eignung der privaten Beiständinnen und Beistände (Art. 9 Abs. 1 Bst. a und 10 KESG)
+###### Art. 6 Eignung der privaten Beiständinnen und Beistände (Art. 9 Abs. 1 Bst. a und 10 KESG[^7])
 
 <sup>1</sup> Die Schutzbehörde ermutigt die privaten Beiständinnen und Beistände, die zur Ausübung ihres Auftrags erforderlichen Kenntnisse zu erwerben.
 
-###### Art. 7 Anerkannte soziale Institutionen (Art. 9 Abs. 1 Bst. d KESG)
+###### Art. 7 Anerkannte soziale Institutionen (Art. 9 Abs. 1 Bst. d KESG[^8])
 
-<sup>1</sup> Der Staatsrat führt durch die Sicherheits- und Justizdirektion eine Liste der Institutionen, die regelmässig auf dem neuesten Stand gehalten und den Schutzbehörden mitgeteilt wird.
+<sup>1</sup> Der Staatsrat führt durch die Sicherheits-, Justiz- und Sportdirektion eine Liste der Institutionen, die regelmässig auf dem neuesten Stand gehalten und den Schutzbehörden mitgeteilt wird.
 
-###### Art. 8 Entschädigung der Beiständin oder des Beistandes (Art. 11 Abs. 3 KESG) – Spesen
+###### Art. 8 Entschädigung der Beiständin oder des Beistandes (Art. 11 Abs. 3 KESG[^9]) – Spesen
 
-<sup>1</sup> Als Spesen gelten die tatsächlichen Ausgaben, die zur Erfüllung der Beistandschaft notwendig sind, wie Porto-, Telefon- und unerlässliche Reisespesen. Entschädigungen für Reise- und Verpflegungskosten werden sinngemäss nach dem im Reglement über das Staatspersonal vorgesehenen Tarif ausgerichtet.
+<sup>1</sup> Als Spesen gelten die tatsächlichen Ausgaben, die zur Erfüllung der Beistandschaft notwendig sind, wie Porto-, Telefon- und unerlässliche Reisespesen. Entschädigungen für Reise- und Verpflegungskosten werden sinngemäss nach dem im Reglement über das Staatspersonal[^10] vorgesehenen Tarif ausgerichtet.
 
 <sup>2</sup> Die Beiständin oder der Beistand legt der Schutzbehörde zusammen mit dem Jahresbericht eine detaillierte Aufstellung der Spesen vor. Liegen die Spesen unter 100 Franken pro Jahr, so genügt eine kurze Begründung.
 
-###### Art. 9 Entschädigung der Beiständin oder des Beistandes (Art. 11 Abs. 3 KESG) – Angemessene Entschädigung
+###### Art. 9 Entschädigung der Beiständin oder des Beistandes (Art. 11 Abs. 3 KESG[^11]) – Angemessene Entschädigung
 
-<sup>1</sup> Die Entschädigung, auf welche die Beiständin oder der Beistand Anrecht hat, wird von der Schutzbehörde jedes Jahr zeitgleich mit dem Einreichen des Jahresberichts und der Jahresrechnung für die abgelaufene Rechnungsperiode festgesetzt. Die Behörde legt im selben Entscheid ebenfalls fest, ob die Entschädigung der Beiständin oder des Beistands angesichts der finanziellen Situation der geschützten Person aus dem Vermögen der betroffenen Person entnommen werden kann oder ob sie in Anwendung von Artikel 11 Abs. 2 KESG ihrer Wohngemeinde auferlegt werden muss.
+<sup>1</sup> Die Entschädigung, auf welche die Beiständin oder der Beistand Anrecht hat, wird von der Schutzbehörde jedes Jahr zeitgleich mit dem Einreichen des Jahresberichts und der Jahresrechnung für die abgelaufene Rechnungsperiode festgesetzt. Die Behörde legt im selben Entscheid ebenfalls fest, ob die Entschädigung der Beiständin oder des Beistands angesichts der finanziellen Situation der geschützten Person aus dem Vermögen der betroffenen Person entnommen werden kann oder ob sie in Anwendung von Artikel 11 Abs. 2 KESG[^12] ihrer Wohngemeinde auferlegt werden muss.
 
 <sup>2</sup> Die Entschädigung beträgt:
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>5</sup> Bei Paaren wird bei der Berechnung der Entschädigung für die zweite Person ein um 30 bis 50 % reduzierter Betrag festgesetzt.
 
-###### Art. 10 Entschädigung der Beiständin oder des Beistandes (Art. 11 Abs. 3 KESG) – Entschädigungen für besondere Handlungen
+###### Art. 10 Entschädigung der Beiständin oder des Beistandes (Art. 11 Abs. 3 KESG[^13]) – Entschädigungen für besondere Handlungen
 
 <sup>1</sup> Die Beiständin oder der Beistand hat, zusätzlich zu den Entschädigungen nach Artikel 9, Anrecht auf eine Entschädigung für bestimmte besondere Handlungen. Diese beträgt:
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>2</sup> Hat die Beiständin oder der Beistand berufsspezifische Dienste zu leisten, so hat sie oder er Anspruch auf eine Entschädigung entsprechend dem berufsüblichen Tarif. Hat sie oder er auch Dienste zu leisten, die nicht mit ihrem oder seinem Beruf in Zusammenhang stehen, so werden diese gemäss Artikel 9 und Absatz 1 dieses Artikels entschädigt.
 
-###### Art. 11 Anforderungen an die Beiständinnen und Beistände bei einer öffentlichen Berufsbeistandschaft (Art. 12 Abs. 3 KESG)
+###### Art. 11 Anforderungen an die Beiständinnen und Beistände bei einer öffentlichen Berufsbeistandschaft (Art. 12 Abs. 3 KESG[^14])
 
 <sup>1</sup> Die Beiständinnen und Beistände bei einer öffentlichen Berufsbeistandschaft müssen Kompetenzen in den Bereichen Erwachsenen- oder Kindesschutz nachweisen können, namentlich im juristischen Bereich, in den Bereichen Sozialarbeit, Psychologie/Pädagogik, Gesundheit oder in der Buchhaltung oder Vermögensverwaltung.
 
@@ -114,7 +114,7 @@ beschliesst:
 
 <sup>3</sup> Die Beiständinnen und Beistände bei einer öffentlichen Berufsbeistandschaft müssen sich ausserdem über genügende praktische Kenntnisse zur Ausübung der vorgesehenen Funktion ausweisen können.
 
-###### Art. 12 Inventar (Art. 13 und 15 KESG)
+###### Art. 12 Inventar (Art. 13 und 15 KESG[^15])
 
 <sup>1</sup> Im Inventar werden das Vermögen und die Schulden der geschützten Person am Tag der Übernahme des Auftrags aufgeführt.
 
@@ -122,7 +122,7 @@ beschliesst:
 
 <sup>1</sup> Die Anlage und Aufbewahrung von Vermögenswerten, die im Rahmen einer Beistandschaft oder einer Vormundschaft verwaltet werden, werden in der Verordnung des Bundes über die Vermögensverwaltung im Rahmen einer Beistandschaft oder Vormundschaft geregelt.
 
-###### Art. 14 Rechnung (Art. 14 und 15 KESG)
+###### Art. 14 Rechnung (Art. 14 und 15 KESG[^16])
 
 <sup>1</sup> Im Rechnungsbericht werden alle Einnahmen und Ausgaben genau aufgeführt, die während der Rechnungsperiode getätigt worden sind; die Belege müssen beigelegt werden.
 
@@ -130,27 +130,27 @@ beschliesst:
 
 <sup>3</sup> Der Rechnungsbericht enthält ausserdem den aktuellen Vermögensstand der betroffenen Person; die Richtigkeit des Berichts wird durch Unterschrift der Beiständin oder des Beistandes bescheinigt.
 
-###### Art. 15 Periodische Berichte (Art. 14 und 15 KESG)
+###### Art. 15 Periodische Berichte (Art. 14 und 15 KESG[^17])
 
 <sup>1</sup> Zusätzlich zum Rechnungsbericht oder getrennt davon, wenn der Auftrag keine finanziellen Fragen betrifft, liefert die Beiständin oder der Beistand der Schutzbehörde einen schriftlichen Bericht über ihre oder seine Tätigkeit ab. Der Bericht umfasst eine Einschätzung des abgelaufenen Berichtsjahrs und setzt die Ziele für die folgende Periode fest; er weist insbesondere alle wichtigen Sachverhalte, welche die geschützte Person betreffen, aus.
 
-###### Art. 16 Formulare für die fürsorgerische Unterbringung (Art. 18 KESG)
+###### Art. 16 Formulare für die fürsorgerische Unterbringung (Art. 18 KESG[^18])
 
 <sup>1</sup> Beschliesst eine Ärztin oder ein Arzt eine fürsorgerische Unterbringung, so benutzt sie oder er das dazu vorgesehene amtliche Formular.
 
-<sup>2</sup> Das Formular entspricht den Anforderungen nach Artikel 430 Abs. 2 ZGB und erwähnt die Möglichkeit, gemäss Artikel 439 ZGB das Gericht anzurufen.
+<sup>2</sup> Das Formular entspricht den Anforderungen nach Artikel 430 Abs. 2 ZGB[^19] und erwähnt die Möglichkeit, gemäss Artikel 439 ZGB[^20] das Gericht anzurufen.
 
 ###### Art. 17 Zurückbehaltung freiwillig Eingetretener
 
-<sup>1</sup> Die Massnahme nach Artikel 427 ZGB kann von der ärztlichen Leitung angeordnet werden oder, im Falle der Delegation durch die ärztliche Leitung, von einem verantwortlichen Arzt, der die notwendigen Fachkenntnisse zur Anordnung der Massnahme besitzt.
+<sup>1</sup> Die Massnahme nach Artikel 427 ZGB[^21] kann von der ärztlichen Leitung angeordnet werden oder, im Falle der Delegation durch die ärztliche Leitung, von einem verantwortlichen Arzt, der die notwendigen Fachkenntnisse zur Anordnung der Massnahme besitzt.
 
-###### Art. 18 Nachbetreuung und ambulante Massnahmen (Art. 26 KESG)
+###### Art. 18 Nachbetreuung und ambulante Massnahmen (Art. 26 KESG[^22])
 
 <sup>1</sup> Die ambulante Behandlung stützt sich auf eine medizinische Beurteilung und kann darin bestehen, dass eine bestimmte Lebensweise oder die Einnahme bestimmter Medikamente verordnet wird, mit der Verpflichtung, regelmässig bei einer bestimmten Gesundheitsbehörde vorzusprechen oder eine Therapie zu befolgen.
 
 <sup>2</sup> Die Gesetzgebung über die Suchtbekämpfung bleibt vorbehalten.
 
-###### Art. 19 Geeignete Einrichtungen (Art. 28 KESG)
+###### Art. 19 Geeignete Einrichtungen (Art. 28 KESG[^23])
 
 <sup>1</sup> Geeignet sind Gesundheitseinrichtungen und soziotherapeutische Einrichtungen oder ausnahmsweise Strafanstalten, die die Anwesenheit von Pflegepersonal mit Ausbildung in den Bereichen der Psychiatrie und der Psychologie gewährleisten können und die eine enge Zusammenarbeit mit einer externen psychiatrischen Klinik sicherstellen.
 
@@ -158,11 +158,11 @@ beschliesst:
 
 <sup>3</sup> Das Bewilligungsverfahren wird in der Spezialgesetzgebung geregelt.
 
-###### Art. 20 Übergangsbestimmung über die öffentliche Berufsbeistandschaft (Art. 12 KESG)
+###### Art. 20 Übergangsbestimmung über die öffentliche Berufsbeistandschaft (Art. 12 KESG[^24])
 
 <sup>1</sup> Die Gemeinden müssen ihre öffentliche Berufsbeistandschaft bis am 31. Dezember 2013 einrichten.
 
-<sup>2</sup> In Sonderfällen und auf begründetes Gesuch hin kann die Frist von der Sicherheits- und Justizdirektion bis spätestens am 31. Dezember 2014 verlängert werden.
+<sup>2</sup> In Sonderfällen und auf begründetes Gesuch hin kann die Frist von der Sicherheits-, Justiz- und Sportdirektion bis spätestens am 31. Dezember 2014 verlängert werden.
 
 ###### Art. 21 Aufhebung bisherigen Rechts
 
@@ -328,6 +328,9 @@ beschliesst:
 | 22.06.2015 | Art. 9 | geändert | 01.07.2015 | 2015_057 |
 | 22.06.2015 | Art. 10 | geändert | 01.07.2015 | 2015_057 |
 | 25.08.2020 | Art. 2 Abs. 1 | geändert | 01.09.2020 | 2020_099 |
+| 25.02.2022 | Art. 4 Abs. 3 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 7 Abs. 1 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 20 Abs. 2 | geändert | 01.02.2022 | 2022_024 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -335,7 +338,35 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 2 Abs. 1 | geändert | 25.08.2020 | 01.09.2020 | 2020_099 |
+| Art. 4 Abs. 3 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 7 Abs. 1 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 9 | geändert | 26.03.2013 | 01.01.2013 | 2013_019 |
 | Art. 9 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 10 | geändert | 26.03.2013 | 01.01.2013 | 2013_019 |
 | Art. 10 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |
+| Art. 20 Abs. 2 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+
+[^1]: SGF 212.5.1
+[^2]: SGF 212.5.1
+[^3]: SR 210
+[^4]: SGF 212.5.1
+[^5]: SGF 212.5.1
+[^6]: SGF 212.5.1
+[^7]: SGF 212.5.1
+[^8]: SGF 212.5.1
+[^9]: SGF 212.5.1
+[^10]: SGF 122.70.11
+[^11]: SGF 212.5.1
+[^12]: SGF 212.5.1
+[^13]: SGF 212.5.1
+[^14]: SGF 212.5.1
+[^15]: SGF 212.5.1
+[^16]: SGF 212.5.1
+[^17]: SGF 212.5.1
+[^18]: SGF 212.5.1
+[^19]: SR 210
+[^20]: SR 210
+[^21]: SR 210
+[^22]: SGF 212.5.1
+[^23]: SGF 212.5.1
+[^24]: SGF 212.5.1
