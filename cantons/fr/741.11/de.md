@@ -3,40 +3,43 @@ jurisdiction: "FR"
 number: "741.11"
 title: "Ausführungsreglement zum Strassengesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/26004/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220472/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5707"
 format: "pdf"
 ---
 
 741.11
 Ausführungsreglement zum Strassengesetz (ARStrG)
-vom 07.12.1992 (Fassung in Kraft getreten am 01.07.2012)
+vom 07.12.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Strassengesetz vom 15. Dezember 1967 (StrG);
 auf Antrag der Baudirektion,
 
 beschliesst:
-1
+1 Einteilung der Strassen
 1.1
 
-Einteilung der Strassen
 Kantonsstrassen
 
 Art. 1
 Einteilungskriterien (Art. 10 StrG)
 1
-Die Kantonsstrassen werden nach den folgenden Kriterien in die Klasse
-der Hauptstrassen (H) eingeteilt:
+Die Kantonsstrassen werden nach den folgenden Kriterien in die Klasse der
+Hauptstrassen (H) eingeteilt:
 a) Funktionelle Kriterien:
 1.
+
+b)
+
 Gewährleistung des allgemeinen Durchgangsverkehrs (Kriterium 1);
 2.
 Ergänzung des Nationalstrassennetzes (Kriterium 2);
 3.
 Gewährleistung von wichtigen Verbindungen (Kriterium 3);
-b) Kriterium der Verkehrsdichte (Kriterium 4).
+Kriterium der Verkehrsdichte (Kriterium 4).
+
 Art. 2
 Allgemeiner Durchgangsverkehr (Kriterium 1)
 1
@@ -44,8 +47,7 @@ Das Kriterium 1 wird auf Kantonsstrassen angewendet, deren Funktion im
 wesentlichen darin besteht, den allgemeinen Durchgangsverkehr zu
 gewährleisten.
 2
-Eine Kantonsstrasse erfüllt diese Funktion, wenn mehr als die Hälfte des
-gezählten oder nach der Strassenplanung berechneten Verkehrs seinen Ursprung und Bestimmungsort ausserhalb des Kantons hat.
+Eine Kantonsstrasse erfüllt diese Funktion, wenn mehr als die Hälfte des gezählten oder nach der Strassenplanung berechneten Verkehrs seinen Ursprung und Bestimmungsort ausserhalb des Kantons hat.
 
 1
 
@@ -72,8 +74,7 @@ wesentlichen darin besteht, wichtige Verbindungen zu gewährleisten.
 2
 Eine Kantonsstrasse erfüllt diese Funktion, wenn sie:
 a) einen Bezirkshauptort mit der Hauptstadt verbindet, oder
-b) die Hauptstadt mit der Hauptstadt eines Nachbarkantons verbindet,
-oder
+b) die Hauptstadt mit der Hauptstadt eines Nachbarkantons verbindet, oder
 c) die Hauptstädte benachbarter Kantone miteinander verbindet, oder
 d) einen Bezirkshauptort mit dem nächstgelegenen Autobahnanschluss
 verbindet.
@@ -94,8 +95,8 @@ Die massgebliche Belastung ist die höchste Verkehrsbelastung, die in einer
 dynamischen, sich über 20 Jahre erstreckenden Strassenplanung vorgesehen
 ist.
 2
-Sie wird ausserorts aufgrund der letzten Zählungen bestimmt und als
-durchschnittlicher täglicher Verkehr während 24 Stunden (DTV 24) ausgedrückt; nur der motorisierte Verkehr wird berücksichtigt.
+Sie wird ausserorts aufgrund der letzten Zählungen bestimmt und als durchschnittlicher täglicher Verkehr während 24 Stunden (DTV 24) ausgedrückt;
+nur der motorisierte Verkehr wird berücksichtigt.
 3
 Damit die massgebliche Belastung den nachteiligen Auswirkungen des
 Schwerverkehrs Rechnung trägt, wird dessen Anzahl mit zwei multipliziert.
@@ -109,7 +110,8 @@ Art. 8
 Hauptstrassen (Art. 10 Abs. 2 StrG)
 1
 Eine Kantonsstrasse ist eine Hauptstrasse (H), wenn:
-a) sie mindestens ein funktionelles Kriterium erfüllt und die massgebli che Belastung grösser als 3500 Fahrzeuge ist, oder
+a) sie mindestens ein funktionelles Kriterium erfüllt und die massgebliche
+Belastung grösser als 3500 Fahrzeuge ist, oder
 b) die massgebliche Belastung grösser als 6000 Fahrzeuge ist.
 Art. 9
 Nebenstrassen (Art. 11 StrG)
@@ -119,7 +121,7 @@ wenn sie weder ein funktionelles Kriterium noch das Kriterium der Verkehrsdichte
 Art. 10
 Bedeutender touristischer Ort (Art. 11 Abs. 3 StrG)
 1
-Die Anzahl der Übernachtungen und die Verkehrsdichte in einem bedeu tenden touristischen Ort (Art. 11 Abs. 3 StrG) werden wie folgt festgelegt:
+Die Anzahl der Übernachtungen und die Verkehrsdichte in einem bedeutenden touristischen Ort (Art. 11 Abs. 3 StrG) werden wie folgt festgelegt:
 a) In den letzten 5 Jahren wurden durchschnittlich mindestens 30'000
 Übernachtungen pro Jahr gezählt (Camping nicht inbegriffen).
 b) Die Verkehrsdichte übersteigt die massgebliche Belastung von
@@ -139,17 +141,13 @@ Das Verzeichnis umfasst eine Karte im Massstab von mindestens 1:10'000,
 auf der die Strasse und die verschiedenen Kategorien ersichtlich sind.
 3
 Das Tiefbauamt gibt den Gemeinden ein Muster mit Erläuterungen ab.
-1.3
-
-Strassenkategorien (Art. 14 StrG)
-
+1.3 Strassenkategorien (Art. 14 StrG)
 Art. 12
 Grundsatz
 1
 Die Kantons- und Gemeindestrassen werden nach ihrer Zweckbestimmung
 und nach der Verkehrsdichte in die Kategorie 1-4 eingeteilt. Aufgrund dieser
 Kategorien werden die Bedingungen für eine Zu- oder Ausfahrt festgelegt.
-
 3
 
 741.11
@@ -163,7 +161,7 @@ In die Kategorie 1 wird eine Strasse eingeteilt, die dem schnellen
 Motorfahrzeugverkehr vorbehalten ist.
 2
 Eine solche Strasse ist in der Regel nur an den Stellen zugänglich, die im
-Teilrichtplan des Strassennetzes vorgesehen sind. Sie weist keine höhenglei che Kreuzung auf.
+Teilrichtplan des Strassennetzes vorgesehen sind. Sie weist keine höhengleiche Kreuzung auf.
 Art. 14
 Kategorie 2
 1
@@ -171,24 +169,26 @@ In die Kategorie 2 wird eine Strasse eingeteilt, die allen Benützern offensteht
 2
 Eine neue Zu- oder Ausfahrt wird nur gestattet für die Verbindung zu einer
 Ortschaft, einem Weiler, einem Quartier, einer Industrie- und Gewerbezone
-oder einer Sportzone sowie zu einem wichtigen öffentlichen Gebäude, einem Einkaufszentrum oder einem öffentlichen Parkplatz.
+oder einer Sportzone sowie zu einem wichtigen öffentlichen Gebäude, einem
+Einkaufszentrum oder einem öffentlichen Parkplatz.
 3
 Bei der Projektierung einer neuen Zu- oder Ausfahrt oder bei erheblicher
 Änderung der Nutzungsbedingungen einer bestehenden Zu- oder Ausfahrt
 sind die bestehenden Zu- oder Ausfahrten, die weniger als 200 m voneinander entfernt sind, soweit möglich in einer einzigen zusammenzufassen.
 4
-Die neuen oder geänderten Zu- oder Ausfahrten müssen den Normen für
-die Sichtweite und Sicherheit entsprechen. Das Linksabbiegen bei Kreuzungen und zu neuen Zu- oder Ausfahrten wird nur über Vorsortierstreifen oder
+Die neuen oder geänderten Zu- oder Ausfahrten müssen den Normen für die
+Sichtweite und Sicherheit entsprechen. Das Linksabbiegen bei Kreuzungen
+und zu neuen Zu- oder Ausfahrten wird nur über Vorsortierstreifen oder
 Kreisel gestattet.
 Art. 15
 Kategorie 3
 1
 In die Kategorie 3 wird eine Strasse eingeteilt, die allen Benützern offensteht und deren massgebliche Belastung 4700-6000 Fahrzeuge beträgt.
 2
-Die neuen oder geänderten Zu- oder Ausfahrten müssen den Normen für
-die Sichtweite und Sicherheit entsprechen. Bei dieser Strasse müssen die
-Zu- und Ausfahrten in der Regel einander gegenüberliegen oder mindestens
-200 m voneinander entfernt sein.
+Die neuen oder geänderten Zu- oder Ausfahrten müssen den Normen für die
+Sichtweite und Sicherheit entsprechen. Bei dieser Strasse müssen die Zu- und
+Ausfahrten in der Regel einander gegenüberliegen oder mindestens 200 m
+voneinander entfernt sein.
 Art. 16
 Kategorie 4
 1
@@ -203,10 +203,7 @@ für die Sichtweite und Sicherheit entsprechen.
 
 Strassen – R
 
-1.4
-
-Besondere Bestimmungen für Kantonsstrassen
-
+1.4 Besondere Bestimmungen für Kantonsstrassen
 Art. 17
 Änderung der Klasse oder Kategorie
 1
@@ -215,7 +212,9 @@ projektierten Kreuzung oder Abzweigung an in eine andere Klasse oder Kategorie e
 Art. 18
 Innerortsstrecken
 1
-Eine Kantonsstrasse, die in eine Ortschaft führt, behält innerorts ihre Klasse und Kategorie. Die Einteilung der Strasse wird nicht vom Innerortsver kehr beeinflusst.
+Eine Kantonsstrasse, die in eine Ortschaft führt, behält innerorts ihre Klasse
+und Kategorie. Die Einteilung der Strasse wird nicht vom Innerortsverkehr
+beeinflusst.
 2
 Innerorts müssen die Anzahl und der Ausbau der Zu- und Ausfahrten und
 der Kreuzungen durch eine Studie gerechtfertigt werden, die die Sicherheit,
@@ -223,9 +222,8 @@ die Leistungsfähigkeit und die örtlichen Verhältnisse berücksichtigt.
 Art. 19
 Vorgeschriebene Änderungen an Zu- und Ausfahrten
 1
-Zeigt eine Verkehrsstudie auf, dass eine Zu- oder Ausfahrt den Anforderungen an die Sicherheit, Belastung und Flüssigkeit des Verkehrs nicht genügt, so können die notwendigen Änderungen an dieser Zu- oder Ausfahrt,
-gegebenenfalls zusätzliche Ausbauarbeiten an der Strasse, dem Eigentümer
-der Zu- oder Ausfahrt auf dessen Kosten vorgeschrieben werden.
+Zeigt eine Verkehrsstudie auf, dass eine Zu- oder Ausfahrt den Anforderungen an die Sicherheit, Belastung und Flüssigkeit des Verkehrs nicht genügt,
+so können die notwendigen Änderungen an dieser Zu- oder Ausfahrt, gegebenenfalls zusätzliche Ausbauarbeiten an der Strasse, dem Eigentümer der Zuoder Ausfahrt auf dessen Kosten vorgeschrieben werden.
 Art. 20
 Aufgeschobener Ausbau von Ein- und Ausfahrten
 1
@@ -241,8 +239,7 @@ Diese Vereinbarung wird im Grundbuch angemerkt.
 Art. 21
 Zuständige Behörde
 1
-Die Einteilung der Kantonsstrassen in die Klassen der Haupt- und Nebenstrassen und in Kategorien sowie deren periodische Nachführung sind der
-Raumplanungs-, Umwelt- und Baudirektion zur Genehmigung zu unterbreiten.
+Die Einteilung der Kantonsstrassen in die Klassen der Haupt- und Nebenstrassen und in Kategorien sowie deren periodische Nachführung sind der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt zur Genehmigung zu unterbreiten.
 
 5
 
@@ -250,12 +247,10 @@ Raumplanungs-, Umwelt- und Baudirektion zur Genehmigung zu unterbreiten.
 
 Strassen – R
 
-2
-
+2 Bau und Ausbau der Strassen (Art. 20 Abs. 2, 21, 24 Abs. 3, 36 Abs. 2
+und 54a StrG)
 2.1
 
-Bau und Ausbau der Strassen (Art. 20 Abs. 2, 21, 24 Abs. 3, 36 Abs. 2
-und 54a StrG)
 Allgemeine Bestimmungen
 
 Art. 22
@@ -263,7 +258,8 @@ Anwendbare Normen
 1
 Die technischen Merkmale der Strassen und der Nebenanlagen, die in den
 Normen der Vereinigung Schweizerischer Strassenfachleute festgelegt sind
-(VSS-Normen), sind grundsätzlich anwendbar. Die abweichenden Bestimmungen dieses Reglements bleiben vorbehalten. Die Normen gelten ebenfalls für die Darstellung und den Inhalt der Ausführungspläne.
+(VSS-Normen), sind grundsätzlich anwendbar. Die abweichenden Bestimmungen dieses Reglements bleiben vorbehalten. Die Normen gelten ebenfalls
+für die Darstellung und den Inhalt der Ausführungspläne.
 2
 Die für die Berechnung des Tragwerks massgebliche Belastung richtet sich
 nach den Normen des Schweizerischen Ingenieur- und Architekten-Vereins
@@ -273,50 +269,50 @@ Auf den Strecken für Sondertransporte muss das Tragwerk für die entsprechenden
 werden.
 4
 Die Grundlagen können geändert werden, und es können andere als in den
-Normen vorgesehene technische Merkmale festgelegt werden, wenn dies
-bei Schutzzonen aus topographischen, geotechnischen, historischen oder ästhetischen Gründen oder bei Bergstrassen und Innerortsstrecken aufgrund
-besonderer Bedingungen erforderlich ist. Jede ausserordentliche Abweichung ist im technischen Bericht zum Projekt zu erläutern.
+Normen vorgesehene technische Merkmale festgelegt werden, wenn dies bei
+Schutzzonen aus topographischen, geotechnischen, historischen oder ästhetischen Gründen oder bei Bergstrassen und Innerortsstrecken aufgrund besonderer Bedingungen erforderlich ist. Jede ausserordentliche Abweichung ist
+im technischen Bericht zum Projekt zu erläutern.
 Art. 23
 Bauliche Hindernisse
 1
 Die Trottoirs und die übrigen Anlagen sind so zu bauen, dass sie von den
-behinderten Personen benützt werden können; die einschlägigen Empfehlungen, namentlich des Leitfadens von Procap (Schweizerischer InvalidenVerband), sind bei einem Ausbau zu beachten.
-2.2
-
-Besondere technische Merkmale
-
+behinderten Personen benützt werden können; die einschlägigen Empfehlungen, namentlich des Leitfadens von Procap (Schweizerischer Invaliden-Verband), sind bei einem Ausbau zu beachten.
+2.2 Besondere technische Merkmale
 Art. 24
 Mindestbreite der Kantonsstrassen
 1
 Die Einteilung des kantonalen Strassennetzes bestimmt die Grundlagen für
 die Wahl der genormten technischen Merkmale. Bei Kantonsstrassen beträgt
 die Mindestbreite eines Fahrstreifens 3,50 m für die Hauptstrassen und 3,00
-m für die Nebenstrassen; die Hauptstrassen werden mit Banketten von 1,50
-m Breite und die Nebenstrassen mit Banketten von 1,00 m Breite ausgestattet.
+m für die Nebenstrassen; die Hauptstrassen werden mit Banketten von 1,50 m
+Breite und die Nebenstrassen mit Banketten von 1,00 m Breite ausgestattet.
 2
 In der Mindestbreite der Fahrstreifen sind die Randlinien nicht inbegriffen.
+
 6
 
 741.11
 
 Strassen – R
-3
 
 Sind am Fahrbahnrand Radstreifen vorgesehen, so können die Fahrstreifen
 auf je 3,00 m herabgesetzt werden.
 4
 Der bestehende Ausbau von aneinandergrenzenden Strassenabschnitten ist
 zu berücksichtigen, damit die Einheitlichkeit der Strecke gewahrt bleibt.
+3
+
 Art. 25
 
 Breite der Trottoirs, erhöhten Schutzstreifen und Schutzinseln
 (Art. 24 Abs. 3 StrG)
 1
-Die normale Breite der Trottoirs beträgt mit dem Randabschluss 1,65 m;
-die Breite der Schutzinseln für Fussgänger beträgt 2,00 m.
+Die normale Breite der Trottoirs beträgt mit dem Randabschluss 1,65 m; die
+Breite der Schutzinseln für Fussgänger beträgt 2,00 m.
 2
-Je nach Verkehrsdichte der Fussgänger oder aufgrund des örtlichen Ausbaus sind grössere Breiten zulässig. In der Regel wird dann ein Mehrfaches
-von 75 cm gewählt.
+Je nach Verkehrsdichte der Fussgänger oder aufgrund des örtlichen Ausbaus
+sind grössere Breiten zulässig. In der Regel wird dann ein Mehrfaches von 75
+cm gewählt.
 3
 Die Mindestbreite der erhöhten Schutzstreifen beträgt mit dem Randabschluss 75 cm.
 4
@@ -326,17 +322,17 @@ Bankette auf und unter Brücken (Art. 24 Abs. 3 StrG)
 1
 Die Strassenbrücken müssen beim Bau oder bei einer Erneuerung mit Banketten ausgestattet werden, auch wenn die Zufahrtsstrassen keine haben.
 2
-Auf Brücken der Gemeindehauptstrassen und der Kantonsstrassen muss
-das Bankett auf jeder Seite, zwischen dem Fahrbahnrand und dem Brücken geländer gemessen, mindestens 1,65 m breit sein.
+Auf Brücken der Gemeindehauptstrassen und der Kantonsstrassen muss das
+Bankett auf jeder Seite, zwischen dem Fahrbahnrand und dem Brückengeländer gemessen, mindestens 1,65 m breit sein.
 3
-Wird eine Strasse, die ausschliesslich dem Motorfahrzeugverkehr dient,
-mit Pannenstreifen ausgestattet, so müssen die Bankette auf den Brücken
-gleich breit sein wie diese Streifen.
+Wird eine Strasse, die ausschliesslich dem Motorfahrzeugverkehr dient, mit
+Pannenstreifen ausgestattet, so müssen die Bankette auf den Brücken gleich
+breit sein wie diese Streifen.
 4
-Die Bankette können zu Trottoirs oder zu Radstreifen ausgebaut werden.
-Ist ein solcher Ausbau im Ausführungsprojekt der Brücke vorgesehen, so
-kann die Breite entsprechend den vorgesehenen oder bestehenden Banketten
-vor und nach der Brücke erhöht werden.
+Die Bankette können zu Trottoirs oder zu Radstreifen ausgebaut werden. Ist
+ein solcher Ausbau im Ausführungsprojekt der Brücke vorgesehen, so kann
+die Breite entsprechend den vorgesehenen oder bestehenden Banketten vor
+und nach der Brücke erhöht werden.
 5
 Brücken der Gemeindestrassen von geringer Bedeutung sind mit erhöhten
 Schutzstreifen von mindestens 75 cm Breite auszustatten.
@@ -359,13 +355,12 @@ mindestens auf einer Fahrbahnseite mit einem Trottoir und auf der andern
 Seite mit einem erhöhten Schutzstreifen ausgerüstet werden. Die Breiten
 müssen dem Artikel 25 entsprechen.
 2
-Entlang der Anlagen, die nur dem Motorfahrzeugverkehr dienen, sind
-beidseits der Fahrbahn erhöhte Schutzstreifen mit einer genügenden Breite
-für das Unterhaltspersonal anzubringen.
+Entlang der Anlagen, die nur dem Motorfahrzeugverkehr dienen, sind beidseits der Fahrbahn erhöhte Schutzstreifen mit einer genügenden Breite für das
+Unterhaltspersonal anzubringen.
 Art. 28
 Signalisation auf Trottoirs
 1
-Auf Trottoirs mit einer Breite von 1,65 m und erhöhten Schutzstreifen dür fen keine Strassensignale aufgestellt werden, damit die Nutzbreite nicht ein geschränkt wird.
+Auf Trottoirs mit einer Breite von 1,65 m und erhöhten Schutzstreifen dürfen keine Strassensignale aufgestellt werden, damit die Nutzbreite nicht eingeschränkt wird.
 2
 Die im rechten Winkel zur Gehrichtung angebrachten Signale sind auf der
 Aussenseite der Trottoirs aufzustellen. Gegebenenfalls sind sie auf Ständern
@@ -375,8 +370,7 @@ Art. 29
 Merkmale der Radwege und Radstreifen (Art. 54a Abs. 3 StrG)
 1
 Radwege sind die den leichten Zweirädern vorbehaltenen Fahrstreifen.
-Grenzen sie an eine Strasse, so sind sie von der Fahrbahn durch einen Grün streifen (mindestens 80 cm) oder durch einen Randstein zu trennen. Ausnahmsweise können sie mit einem Trottoir verbunden werden; in diesem
-Falle werden sie vom Fussgängerverkehr mit einer Markierung getrennt. Sie
+Grenzen sie an eine Strasse, so sind sie von der Fahrbahn durch einen Grünstreifen (mindestens 80 cm) oder durch einen Randstein zu trennen. Ausnahmsweise können sie mit einem Trottoir verbunden werden; in diesem Falle werden sie vom Fussgängerverkehr mit einer Markierung getrennt. Sie
 können für Verkehr in einer oder in zwei Richtungen eingerichtet werden.
 Die Mindestbreite eines Radweges beträgt mit der Markierung:
 a) 1,50 m für Radwege mit Verkehr in einer Richtung;
@@ -384,12 +378,11 @@ b) 2,50 m für Radwege mit Verkehr in beiden Richtungen.
 2
 Die Radstreifen sind die vorrangig den leichten Zweirädern vorbehaltenen
 Fahrstreifen auf einer Strasse. Sie werden auf der Fahrbahn signalisiert und
-vom allgemeinen Verkehr durch eine Längsmarkierung abgegrenzt. Die
-Mindestbreite eines Radstreifens beträgt mit der Markierung 1,20 m.
+vom allgemeinen Verkehr durch eine Längsmarkierung abgegrenzt. Die Mindestbreite eines Radstreifens beträgt mit der Markierung 1,20 m.
 3
 Wann und unter welchen Bedingungen Radwege und Radstreifen gebaut
-werden, wird in der kantonalen Planung der Radwege und Radstreifen fest gelegt. Diese bestimmt ferner die Strassenabschnitte und die Prioritäten für
-die Verwirklichung.
+werden, wird in der kantonalen Planung der Radwege und Radstreifen festgelegt. Diese bestimmt ferner die Strassenabschnitte und die Prioritäten für die
+Verwirklichung.
 
 8
 
@@ -400,7 +393,7 @@ Strassen – R
 Art. 30
 Bushaltebuchten (Art. 88 StrG)
 1
-Auf Kantonsstrassen der Kategorien H 2, H 3, N 2 und N 3 müssen ausser orts für den öffentlichen Verkehr Bushaltebuchten erstellt werden. Auf
+Auf Kantonsstrassen der Kategorien H 2, H 3, N 2 und N 3 müssen ausserorts für den öffentlichen Verkehr Bushaltebuchten erstellt werden. Auf
 Gemeindestrassen ist die Ausführung obligatorisch, wenn die massgebliche
 Belastung grösser als 4700 Fahrzeuge ist.
 2
@@ -424,9 +417,9 @@ sein (Art. 43 Abs. 2 Bst. b und 44 des Raumplanungs- und Baugesetzes vom
 Die Ausführung von Massnahmen zur Beruhigung des Verkehrs untersteht
 dem Baubewilligungsverfahren, wenn diese Massnahmen einen öffentlichen
 Flurweg oder eine Privatstrasse betreffen oder wenn sie dem summarischen
-Ausbau einer Gemeindestrasse gleichgestellt werden können. In allen
-andern Fällen unterstehen diese Massnahmen dem Bewilligungsverfahren
-nach den Artikeln 37 und 39 des Gesetzes.
+Ausbau einer Gemeindestrasse gleichgestellt werden können. In allen andern
+Fällen unterstehen diese Massnahmen dem Bewilligungsverfahren nach den
+Artikeln 37 und 39 des Gesetzes.
 4
 Die Signalisation für bauliche Massnahmen zur Beruhigung des Verkehrs
 untersteht dem Verfahren nach der Gesetzgebung über den Strassenverkehr.
@@ -457,7 +450,8 @@ wirtschaftlicher Sicht sowie im Hinblick auf ihre Umweltverträglichkeit.
 Art. 33
 Strassenpläne (Art. 32 StrG)
 1
-Die Einzelheiten der Strassenpläne werden in den Richtlinien der Raumplanungs-, Umwelt- und Baudirektion festgelegt.
+Die Einzelheiten der Strassenpläne werden in den Richtlinien der Direktion
+für Raumentwicklung, Infrastruktur, Mobilität und Umwelt festgelegt.
 2.5
 
 Öffentliche Sachen
@@ -470,76 +464,75 @@ StrG)
 Die Trottoirs, die Radwege und die Radstreifen sowie die weitern Nebenanlagen einer Strasse gehören zur selben öffentlichen Sache wie die Strasse.
 2
 Werden solche Anlagen nach dem Ausbau der Fahrbahn erstellt, so werden
-nach Weisung der Raumplanungs-, Umwelt- und Baudirektion die Vermarkung nachgeführt und ein definitiver Kataster-Situationsplan erstellt.
+nach Weisung der Direktion für Raumentwicklung, Infrastruktur, Mobilität
+und Umwelt die Vermarkung nachgeführt und ein definitiver Kataster-Situationsplan erstellt.
 3
 Längs der Kantonsstrassen kann das zu den öffentlichen Sachen des
-Kantons gehörende Land den Gemeinden für Trottoirs, Radwege und Radstreifen sowie für weitere Nebenanlagen vorübergehend zur Verfügung gestellt werden. Es wird in einem Plan dargestellt und ist Gegenstand einer
-Vereinbarung; es bleibt Eigentum des Staates.
+Kantons gehörende Land den Gemeinden für Trottoirs, Radwege und Radstreifen sowie für weitere Nebenanlagen vorübergehend zur Verfügung gestellt werden. Es wird in einem Plan dargestellt und ist Gegenstand einer Vereinbarung; es bleibt Eigentum des Staates.
 4
 Der erforderliche Landerwerb für die Strasse, die Trottoirs, die Radwege
-und Radstreifen sowie für die weitern Nebenanlagen wird vom Geometer,
-der mit der Erstellung des Mutationsverbals beauftragt ist, getrennt bestimmt, damit die Kosten den betreffenden öffentlichen Körperschaften
-übertragen werden können.
-2.6
-
-Bau- und Ausbaukosten der Kantonsstrassen und Nebenanlagen
+und Radstreifen sowie für die weitern Nebenanlagen wird vom Geometer, der
+mit der Erstellung des Mutationsverbals beauftragt ist, getrennt bestimmt, damit die Kosten den betreffenden öffentlichen Körperschaften übertragen werden können.
+2.6 Bau- und Ausbaukosten der Kantonsstrassen und Nebenanlagen
 (Art. 46 Abs. 2, 50 Abs. 1, 51 Abs. 3, 54, 54a Abs. 4 und 55 Abs. 2
 StrG)
-
 Art. 35
 Kostenverteilung (Art. 46 Abs. 2 StrG)
 1
-Die Beteiligung sämtlicher Gemeinden an den Kosten wird nach Abzug
-der Bundesbeiträge für die Hauptstrassen und für die Sanierung von Niveau übergängen berechnet.
+Die Beteiligung sämtlicher Gemeinden an den Kosten wird nach Abzug der
+Bundesbeiträge für die Hauptstrassen und für die Sanierung von Niveauübergängen berechnet.
 2
 Die zusätzliche Beteiligung der Gemeinden mit Kantonsstrassen wird nach
 Abzug der Bundesbeiträge für die Sanierung von Niveauübergängen berechnet.
-
 10
 
 741.11
 
 Strassen – R
-3
 
 Die Beiträge der Gemeinden werden aufgrund der finanziellen Ergebnisse
-der Staatsrechnung festgelegt. Sie werden aufgrund der Strassenausgaben
-des Rechnungsjahres ermittelt, das dem Jahr der Fakturierung vorausgeht.
+der Staatsrechnung festgelegt. Sie werden aufgrund der Strassenausgaben des
+Rechnungsjahres ermittelt, das dem Jahr der Fakturierung vorausgeht.
 4
 Die Beiträge werden dem Kontokorrent Staat-Gemeinde jeweils auf den
 30. Juni eines Jahres belastet. Die Rechnungen müssen spätestens bis zum
 15. Mai zugestellt werden.
+3
+
 Art. 36
 Rückerstattung des Kostenvorschusses (Art. 51 Abs. 3 StrG)
 1
-Hat der Staat für städtebauliche Arbeiten einer Gemeinde im Sinne von Artikel 50a StrG, die gleichzeitig mit dem Ausbau einer Kantonsstrasse ausge führt wurden, einen Kostenvorschuss geleistet, so zahlt die Gemeinde den
+Hat der Staat für städtebauliche Arbeiten einer Gemeinde im Sinne von Artikel 50a StrG, die gleichzeitig mit dem Ausbau einer Kantonsstrasse ausgeführt wurden, einen Kostenvorschuss geleistet, so zahlt die Gemeinde den
 Vorschuss innert 2 Monaten nach Erhalt einer Zwischen- oder Schlussabrechnung zurück.
 2
-Nach dieser Frist wird der für die Beziehungen zwischen dem Staat und
-den Gemeinden geltende Zinssatz berechnet.
+Nach dieser Frist wird der für die Beziehungen zwischen dem Staat und den
+Gemeinden geltende Zinssatz berechnet.
 3
-Übersteigt der Vorschuss 100'000 Franken, so verlangt der Staat periodisch, dass die betroffene Gemeinde Anzahlungen leistet.
+Übersteigt der Vorschuss 100'000 Franken, so verlangt der Staat periodisch,
+dass die betroffene Gemeinde Anzahlungen leistet.
 Art. 37
 Allgemeine Beitragsbedingungen
 1
 Sind die Masse einer Anlage grösser als die in diesem Reglement festgelegten Masse, so trägt der Gesuchsteller die zusätzlichen Kosten.
 2
-Beiträge werden nur für die ortsfesten und endgültigen Anlagen, Ausbauten und Bauwerke geleistet.
+Beiträge werden nur für die ortsfesten und endgültigen Anlagen, Ausbauten
+und Bauwerke geleistet.
 Art. 38
 Strassenbelag mit Pflastersteinen
 1
 Wird aus Gründen des Ortsbildschutzes der Belag einer Kantonsstrasse mit
-Pflastersteinen ausgeführt, so fallen die entsprechenden Kosten zu Lasten
-der Strasse, sofern sie bereits mit einer sichtbaren Pflästerung ausgestattet
-war und diese Belagsart nur im Ortskern verwendet wird.
+Pflastersteinen ausgeführt, so fallen die entsprechenden Kosten zu Lasten der
+Strasse, sofern sie bereits mit einer sichtbaren Pflästerung ausgestattet war
+und diese Belagsart nur im Ortskern verwendet wird.
 Art. 39
 
 Beiträge an Trottoirs, Über- und Unterführungen für Fussgänger
 und Schutzanlagen (Art. 54 StrG)
 1
-Damit für ein Trottoir längs einer Kantonsstrasse ein Beitrag geleistet
-wird, muss es folgende Merkmale aufweisen:
-a) Die Breite entspricht den Bestimmungen von Artikel 25, beträgt jedoch höchstens 3 Meter.
+Damit für ein Trottoir längs einer Kantonsstrasse ein Beitrag geleistet wird,
+muss es folgende Merkmale aufweisen:
+a) Die Breite entspricht den Bestimmungen von Artikel 25, beträgt jedoch
+höchstens 3 Meter.
 b) Die Überhöhung beträgt grundsätzlich 13-15 Zentimeter über der fertigen Fahrbahn.
 
 11
@@ -551,20 +544,22 @@ Strassen – R
 c)
 
 Es hat einen Aufbau mit 40 Zentimeter Kies und mit einem Belag aus
-einer Tragschicht von 40 bis 50 Millimeter und einer Verschleissschicht von höchstens 25 Millimeter.
+einer Tragschicht von 40 bis 50 Millimeter und einer Verschleissschicht
+von höchstens 25 Millimeter.
 d) Die Randabschlüsse sind in der Regel aus Beton, 15 Zentimeter breit;
 ausnahmsweise sind sie aus Naturstein, wenn dies aufgrund eines alten
 Ortsbildes empfehlenswert ist.
 2
 Damit für eine Über- oder Unterführung ein Beitrag geleistet wird, beträgt
-deren Breite mindestens 2,25 m und höchstens 3 Meter; die lichte Höhe beträgt mindestens 2,50 m. Eine Über- oder Unterführung muss mindestens
-300 Meter von der nächsten entfernt sein; andernfalls wird nur für ein Bauwerk ein Beitrag gewährt.
+deren Breite mindestens 2,25 m und höchstens 3 Meter; die lichte Höhe beträgt mindestens 2,50 m. Eine Über- oder Unterführung muss mindestens 300
+Meter von der nächsten entfernt sein; andernfalls wird nur für ein Bauwerk
+ein Beitrag gewährt.
 3
 Die Kosten, die durch grössere Dimensionen verursacht werden, werden
 nicht subventioniert.
 4
-Der Mindestbeitragssatz von 30 % wird entsprechend der Klassifikation
-der Gemeinde um 2 % pro Klasse ab der zweiten Klasse erhöht.
+Der Mindestbeitragssatz von 30 % wird entsprechend der Klassifikation der
+Gemeinde um 2 % pro Klasse ab der zweiten Klasse erhöht.
 5
 Für Bauten, die einem Verkehrsberuhigungs- oder Siedlungskonzept entsprechen, kann ebenfalls ein Beitrag gewährt werden. Es gelangt der für die
 Trottoirs geltende Satz zur Anwendung.
@@ -573,8 +568,8 @@ Beiträge an Radwege und Radstreifen (Art. 54a Abs. 4 StrG)
 1
 An den Bau von Radwegen oder Radstreifen wird nur dann ein Beitrag geleistet, wenn der Bau nach Artikel 29 begründet ist.
 2
-Der Mindestbeitragssatz von 17 % wird entsprechend der Klassifikation
-der Gemeinde um 2 % pro Klasse ab der zweiten Klasse erhöht.
+Der Mindestbeitragssatz von 17 % wird entsprechend der Klassifikation der
+Gemeinde um 2 % pro Klasse ab der zweiten Klasse erhöht.
 3
 Folgender zusätzlicher Betrag wird dem Basisbeitrag hinzugefügt:
 a) wenn der Radweg in einer Kreuzung gebaut wird, 13 %
@@ -603,12 +598,11 @@ Strassen – R
 
 c)
 
-6 % für einen Radweg mit Verkehr in einer Richtung, der nicht in einer Kreuzung gebaut wird;
+6 % für einen Radweg mit Verkehr in einer Richtung, der nicht in einer
+Kreuzung gebaut wird;
 d) 4 % für einen einzigen Radstreifen.
 4
-Werden das Trottoir und der Radweg gleichzeitig gebaut, so wird der
-durchschnittliche Satz aus dem Satz für ein Trottoir und dem Satz für einen
-Radweg angewendet.
+Werden das Trottoir und der Radweg gleichzeitig gebaut, so wird der durchschnittliche Satz aus dem Satz für ein Trottoir und dem Satz für einen Radweg angewendet.
 Art. 41
 Verfahren für ein Beitragsgesuch
 1
@@ -619,77 +613,75 @@ Art. 42
 Beteiligung an den Kosten für Bushaltebuchten (Art. 55 Abs. 2
 StrG)
 1
-Der nach Artikel 55 StrG vorgesehene Beitrag der öffentlichen Verkehrsunternehmen beträgt 20 % der Gesamtkosten, die nach Artikel 49 StrG,
-ohne Abzug eines allfälligen Anteils Dritter, zu berücksichtigen sind.
+Der nach Artikel 55 StrG vorgesehene Beitrag der öffentlichen Verkehrsunternehmen beträgt 20 % der Gesamtkosten, die nach Artikel 49 StrG, ohne
+Abzug eines allfälligen Anteils Dritter, zu berücksichtigen sind.
 2
 Die Eigentümer von Postbüros, vor denen die Fahrzeuge der öffentlichen
 Verkehrsunternehmen anhalten, gelten als beteiligte Dritte. Sie haben einen
-Beitrag zu leisten, der dem Wert des Geländes entspricht, das für die Halte stelle auf ihrer Strassenseite notwendig ist.
+Beitrag zu leisten, der dem Wert des Geländes entspricht, das für die Haltestelle auf ihrer Strassenseite notwendig ist.
 3
-Die Verschiebung einer bestehenden Bushaltebucht in das Innere einer
-Ortschaft hat grundsätzlich der Gesuchsteller zu bezahlen.
+Die Verschiebung einer bestehenden Bushaltebucht in das Innere einer Ortschaft hat grundsätzlich der Gesuchsteller zu bezahlen.
 4
 Die vor dem Inkrafttreten dieses Reglements getroffenen Vereinbarungen
 bleiben gültig.
 5
 Verlangt ein Privatunternehmen eine Haltestelle für seine Angestellten, so
 trägt es die Kosten.
-2.7
-
-Bau- und Ausbaukosten der Gemeindestrassen und Nebenanlagen
+2.7 Bau- und Ausbaukosten der Gemeindestrassen und Nebenanlagen
 (Art. 58, 59, 60, 61, 62, 64, 65, 65a Abs. 2, 65c und 68 StrG)
-
 Art. 43
 Städtische Siedlungen (Art. 58 StrG)
 1
-Als städtische Siedlungen gelten die Stadt Freiburg und die Bezirkshaup torte sowie die Ortschaften mit über 3000 Einwohnern.
+Als städtische Siedlungen gelten die Stadt Freiburg und die Bezirkshauptorte sowie die Ortschaften mit über 3000 Einwohnern.
 2
-Einer städtischen Siedlung werden die benachbarten Ortschaften und
-Quartiere mit weniger als 3000 Einwohnern zugeteilt, wenn ihre Innerortsstrecken im Sinne von Artikel 50 StrG aneinandergrenzen; sie müssen nicht
-zur gleichen Gemeinde gehören.
+Einer städtischen Siedlung werden die benachbarten Ortschaften und Quartiere mit weniger als 3000 Einwohnern zugeteilt, wenn ihre Innerortsstrecken
+im Sinne von Artikel 50 StrG aneinandergrenzen; sie müssen nicht zur gleichen Gemeinde gehören.
 
 13
 
 741.11
 
 Strassen – R
-3
 
 Mehrere Ortschaften mit weniger als 3000 Einwohnern können zusammen
-eine städtische Siedlung bilden, sofern ihre Innerortsstrecken aneinander grenzen und diese Ortschaften zusammen mehr als 3000 Einwohner zählen.
+eine städtische Siedlung bilden, sofern ihre Innerortsstrecken aneinandergrenzen und diese Ortschaften zusammen mehr als 3000 Einwohner zählen.
 4
-Die Kunstbauwerke, namentlich die Brücken und Tunnels, werden nicht
-der städtischen Siedlung zugeteilt.
+Die Kunstbauwerke, namentlich die Brücken und Tunnels, werden nicht der
+städtischen Siedlung zugeteilt.
+3
+
 Art. 44
 Innerortsstrecken von städtischen Siedlungen (Art. 50 StrG)
 1
 Die Innerortsstrecken von städtischen Siedlungen nach Artikel 43 werden
-vom Staatsrat aufgrund des Gutachtens der Kommission nach Artikel 50
-StrG festgelegt.
+vom Staatsrat aufgrund des Gutachtens der Kommission nach Artikel 50 StrG
+festgelegt.
 2
 Die Kommission schlägt dem Staatsrat ebenfalls die Innerortsstrecken von
 Gemeindestrassen vor, für deren Ausbau ausserhalb der Ortschaft Kantonsbeiträge geleistet werden können. Diese Gemeindestrassen werden ihr vom
 Tiefbauamt für jede städtische Siedlung angegeben.
 3
-Es werden jene Kriterien angewendet, nach denen die Innerortsstrecken
-von Kantonsstrassen festgelegt werden.
+Es werden jene Kriterien angewendet, nach denen die Innerortsstrecken von
+Kantonsstrassen festgelegt werden.
 Art. 45
 
-Erforderliche technische Merkmale für Beiträge (Art. 59, 60
-und 64 StrG)
+Erforderliche technische Merkmale für Beiträge (Art. 59, 60 und
+64 StrG)
 1
 Damit für ein Projekt zum Ausbau einer Gemeindestrasse ein ordentlicher
 Beitrag geleistet werden kann, muss es folgende Merkmale aufweisen:
 a) Bei Strassen mit einem Fahrstreifen: Die Fahrbahn muss mindestens 3
 Meter breit sein und zwei stabilisierte Bankette von je 50 Zentimeter
-Breite aufweisen; sie muss mit zweckmässig verteilten Ausweichstel len versehen werden, wobei die Gesamtbreite der Fahrbahn mindestens 5 Meter beträgt.
+Breite aufweisen; sie muss mit zweckmässig verteilten Ausweichstellen
+versehen werden, wobei die Gesamtbreite der Fahrbahn mindestens 5
+Meter beträgt.
 b) Bei Strassen mit zwei Fahrstreifen: Die Fahrbahn ist mindestens 5 Meter und höchstens 7 Meter breit und hat zwei stabilisierte Bankette von
 je höchstens 1 Meter Breite.
 c) Das Gefälle darf grundsätzlich 12 % nicht übersteigen.
-d) Die Fahrbahn muss mit einer Kanalisation zur Entwässerung des Untergrundes und zur Ableitung des Oberflächenwassers ausgestattet
-sein.
-e) Der Oberbau muss eine neue Fundationsschicht sowie eine Tragschicht und eine Deckschicht umfassen, deren Stärken nach den Geologie, Klima- und Verkehrserfordernissen gerechtfertigt und angepasst
-werden müssen.
+d) Die Fahrbahn muss mit einer Kanalisation zur Entwässerung des Untergrundes und zur Ableitung des Oberflächenwassers ausgestattet sein.
+e) Der Oberbau muss eine neue Fundationsschicht sowie eine Tragschicht
+und eine Deckschicht umfassen, deren Stärken nach den Geologie,
+Klima- und Verkehrserfordernissen gerechtfertigt und angepasst werden müssen.
 f)
 Für einen Pflastersteinbelag wird ein Betrag bis zur Höhe des Preises
 für einen bituminösen Mischgutbelag ausgerichtet.
@@ -699,19 +691,18 @@ für einen bituminösen Mischgutbelag ausgerichtet.
 741.11
 
 Strassen – R
-2
 
 Ist es für eine Gemeinde aus finanziellen Gründen nicht möglich, eine
-Kiesstrasse zu unterhalten, die einem ständig wachsenden motorisierten
-Verkehr und ungünstigen Witterungseinflüssen ausgesetzt ist, so kann für
-einen summarischen Ausbau ein Beitrag geleistet werden. Dieser Ausbau
-beschränkt sich auf den Einbau einer Tragschicht und eines bituminösen
-Mischgutbelages auf einer bestehenden Strasse mit leichtem und schwachem Verkehr, ohne dass die Geometrie geändert wird oder Land von Drit ten erforderlich ist. Aufgrund von Sondierungen des bestehenden strukturellen Aufbaus sind folgende Ergänzungen zulässig:
+Kiesstrasse zu unterhalten, die einem ständig wachsenden motorisierten Verkehr und ungünstigen Witterungseinflüssen ausgesetzt ist, so kann für einen
+summarischen Ausbau ein Beitrag geleistet werden. Dieser Ausbau beschränkt sich auf den Einbau einer Tragschicht und eines bituminösen Mischgutbelages auf einer bestehenden Strasse mit leichtem und schwachem Verkehr, ohne dass die Geometrie geändert wird oder Land von Dritten erforderlich ist. Aufgrund von Sondierungen des bestehenden strukturellen Aufbaus
+sind folgende Ergänzungen zulässig:
 a) eine mittlere Schotterung von höchstens 150 Millimeter oder eine Stabilisierung mit Kalk oder Zement;
 b) ein örtlich begrenzter Aushub des Unterbaus auf höchstens 20 % der
 Oberfläche;
 c) die erforderlichen Entwässerungen des Fundaments mit Sickerleitungen;
 d) eine Tragschicht aus bituminösem Mischgut von mindestens 50 Millimeter und höchstens 70 Millimeter.
+2
+
 Art. 46
 
 Tabelle des veränderlichen Beitrages (Art. 61 StrG)
@@ -724,34 +715,48 @@ b)
 
 Klasse der Gemeinde:
 1.
-Klasse 1: 5 Punkte
+Klasse 1:
 2.
-Klasse 2: 10 Punkte
+Klasse 2:
 3.
-Klasse 3: 15 Punkte
+Klasse 3:
 4.
-Klasse 4: 20 Punkte
+Klasse 4:
 5.
-Klasse 5: 25 Punkte
+Klasse 5:
 6.
-Klasse 6: 30 Punkte
+Klasse 6:
 Bevölkerung:
 1.
-Einwohnerzahl bis 100: 24 Punkte
+Einwohnerzahl bis 100:
 2.
-Einwohnerzahl 101 – 200: 20 Punkte
+Einwohnerzahl 101 – 200:
 3.
-Einwohnerzahl 201 – 300: 16 Punkte
+Einwohnerzahl 201 – 300:
 4.
-Einwohnerzahl 301 – 500: 12 Punkte
+Einwohnerzahl 301 – 500:
 5.
-Einwohnerzahl 501 – 1500: 8 Punkte
+Einwohnerzahl 501 – 1500:
 6.
-Einwohnerzahl 1501 – 3000: 4 Punkte
+Einwohnerzahl 1501 – 3000:
 7.
-Einwohnerzahl über 3000: 0 Punkte
+Einwohnerzahl über 3000:
 
 15
+
+5 Punkte
+10 Punkte
+15 Punkte
+20 Punkte
+25 Punkte
+30 Punkte
+24 Punkte
+20 Punkte
+16 Punkte
+12 Punkte
+8 Punkte
+4 Punkte
+0 Punkte
 
 741.11
 
@@ -761,60 +766,74 @@ c)
 
 Geografische Lage:
 1.
-Stufe 1 – Gemeinde, deren Ortschaft an mehreren Kantonsstrassen liegt oder Gemeinde, deren Ortschaft an einer einzigen Kantonsstrasse liegt, durch deren Gebiet jedoch eine oder mehrere
-andere Kantonsstrassen führen: 4 Punkte
+Stufe 1 – Gemeinde, deren Ortschaft an mehreren Kantonsstrassen liegt oder Gemeinde, deren
+Ortschaft an einer einzigen Kantonsstrasse liegt,
+durch deren Gebiet jedoch eine oder mehrere
+andere Kantonsstrassen führen:
+4 Punkte
 2.
-Stufe 2 – Gemeinde, deren Ortschaft an einer einzigen Kantonsstrasse liegt und durch deren Gebiet keine andere Kantonsstrasse
-führt: 8 Punkte
+Stufe 2 – Gemeinde, deren Ortschaft an einer
+einzigen Kantonsstrasse liegt und durch deren
+Gebiet keine andere Kantonsstrasse führt:
+8 Punkte
 3.
-Stufe 3 – Gemeinde, deren Ortschaft in der Nähe einer Kantonsstrasse liegt und leicht zugänglich ist: 12 Punkte
+Stufe 3 – Gemeinde, deren Ortschaft in der
+Nähe einer Kantonsstrasse liegt und leicht zugänglich ist:
+12 Punkte
 4.
-Stufe 4 – Gemeinde mit einer Kantonsstrasse auf ihrem Gebiet,
-jedoch mit einer langen, schwierigen oder indirekten Verbindung
-zur Ortschaft: 16 Punkte
+Stufe 4 – Gemeinde mit einer Kantonsstrasse
+auf ihrem Gebiet, jedoch mit einer langen,
+schwierigen oder indirekten Verbindung zur
+Ortschaft:
+16 Punkte
 5.
-Stufe 5 – Gemeinde mit einer Kantonsstrasse auf ihrem Gebiet,
-jedoch ohne Verbindung auf ihrem Gebiet zur Ortschaft: 20
-Punkte
+Stufe 5 – Gemeinde mit einer Kantonsstrasse
+auf ihrem Gebiet, jedoch ohne Verbindung auf
+ihrem Gebiet zur Ortschaft:
+20 Punkte
 6.
-Stufe 6 – Gemeinde ohne Kantonsstrasse: 24 Punkte
+Stufe 6 – Gemeinde ohne Kantonsstrasse:
+24 Punkte
 d) Ausbauinteresse:
 1.
-Stufe 1 – Ausbau in der Ortschaft: 2 Punkte
+Stufe 1 – Ausbau in der Ortschaft:
+2 Punkte
 2.
-Stufe 2 – Ausbau der Verbindung zur Kantonsstrasse: 4 Punkte
+Stufe 2 – Ausbau der Verbindung zur Kantonsstrasse:
+4 Punkte
 3.
-Stufe 3 – Interkommunale Verbindung von bedeutendem Interesse für die Gemeinde: 6 Punkte
+Stufe 3 – Interkommunale Verbindung von bedeutendem Interesse für die Gemeinde:
+6 Punkte
 4.
-Stufe 4 – Interkommunale Verbindung von untergeordnetem Interesse für die Gemeinde, jedoch von grösstem Interesse für eine
-Nachbargemeinde: 8 Punkte
+Stufe 4 – Interkommunale Verbindung von untergeordnetem Interesse für die Gemeinde, jedoch von grösstem Interesse für eine Nachbargemeinde:
+8 Punkte
 2
 Bei der Anwendung der Kriterien nach Absatz 1 Buchstaben c und d kann
-die Punktezahl für ein Projekt durch eine Interpolation zwischen zwei Stufen aufgrund einer genaueren Bewertung des Falles ermittelt werden.
+die Punktezahl für ein Projekt durch eine Interpolation zwischen zwei Stufen
+aufgrund einer genaueren Bewertung des Falles ermittelt werden.
 3
 Der veränderliche Beitragssatz entspricht der mit 0,2674 multiplizierten
 Punktezahl. Dezimalzahlen von über 0,50 % werden auf das nächst höhere
 Prozent aufgerundet.
 4
 Die Erhöhung für eine Strasse von wichtiger regionaler Bedeutung beträgt
-3–10 %. Sie wird nur gewährt, wenn der Ausbau in mindestens drei
-Gemeinden gleichzeitig erfolgt.
-5
-Der Beitragssatz kann bei interkommunaler Zusammenarbeit, die Einsparungen von Kosten für Projektierung und Ausführung ermöglicht, um 1 oder
-2 % erhöht werden.
-
+3–10 %. Sie wird nur gewährt, wenn der Ausbau in mindestens drei Gemeinden gleichzeitig erfolgt.
 16
 
 741.11
 
 Strassen – R
 
+Der Beitragssatz kann bei interkommunaler Zusammenarbeit, die Einsparungen von Kosten für Projektierung und Ausführung ermöglicht, um 1 oder
+2 % erhöht werden.
+5
+
 Art. 47
 Gewichteter mittlerer Prozentsatz (Art. 62 StrG)
 1
 Den gewichteten mittleren Prozentsatz erhält man, indem man die Summe
 der Beiträge, auf welche die Anlagen theoretisch Anspruch geben, durch die
-für sämtliche gleichzeitig subventionierten Anlagen veranschlagten Gesamt kosten dividiert. Prozentzahlen von über 0,50 werden auf das nächst höhere
+für sämtliche gleichzeitig subventionierten Anlagen veranschlagten Gesamtkosten dividiert. Prozentzahlen von über 0,50 werden auf das nächst höhere
 Prozent aufgerundet.
 Art. 48
 Beiträge an Trottoirs (Art. 65 StrG)
@@ -826,20 +845,18 @@ die beitragsberechtigte Breite wird jedoch auf höchstens 2,25 m beschränkt.
 Übersteigen die Masse eines Trottoirs die genannten Masse, so werden für
 die daraus entstehenden Kosten keine Beiträge bezahlt.
 3
-Der Mindestbeitragssatz von 20 % wird entsprechend der Klassifikation
-der Gemeinde um 2 % pro Klasse ab der zweiten Klasse erhöht.
+Der Mindestbeitragssatz von 20 % wird entsprechend der Klassifikation der
+Gemeinde um 2 % pro Klasse ab der zweiten Klasse erhöht.
 Art. 49
 Teilausführung eines Trottoirs
 1
-Für die Teilausführung eines Trottoirs (vorheriger Einbau von Randsteinen, allgemeine Erdarbeiten usw.) wird kein Beitrag gewährt.
+Für die Teilausführung eines Trottoirs (vorheriger Einbau von Randsteinen,
+allgemeine Erdarbeiten usw.) wird kein Beitrag gewährt.
 2
-Das Tiefbauamt kann jedoch die Bewilligung erteilen, dass die entsprechenden Kosten in ein späteres Beitragsgesuch aufgenommen werden,
-wenn:
+Das Tiefbauamt kann jedoch die Bewilligung erteilen, dass die entsprechenden Kosten in ein späteres Beitragsgesuch aufgenommen werden, wenn:
 a) die Gemeinde vor Arbeitsbeginn ein entsprechendes Gesuch mit einem
 Kostenvoranschlag und einem Situationsplan einreicht;
-b) es darum geht, sich die Ausbauarbeiten an einer Kantonsstrasse oder
-einer beitragsberechtigten Gemeindestrasse, deren Pläne genehmigt
-worden sind, zunutze zu machen.
+b) es darum geht, sich die Ausbauarbeiten an einer Kantonsstrasse oder einer beitragsberechtigten Gemeindestrasse, deren Pläne genehmigt worden sind, zunutze zu machen.
 3
 Die Gemeinde, der eine solche Bewilligung erteilt worden ist, muss dem
 Tiefbauamt innert zweier Monate ab Zahlung ein Doppel der quittierten
@@ -848,15 +865,16 @@ so werden die Kosten nicht berücksichtigt.
 Art. 50
 Beiträge an Radwege und Radstreifen (Art. 65a Abs. 2 StrG)
 1
-Für den Bau eines Radweges oder Radstreifens entlang einer beitragsbe rechtigten Gemeindestrasse wird ein Beitrag geleistet, wenn die Anforderungen nach Artikel 29 erfüllt sind.
-2
-Für Radwege und Radstreifen werden nach demselben Satz Beiträge geleistet wie für die Strasse, entlang der sie projektiert sind.
+Für den Bau eines Radweges oder Radstreifens entlang einer beitragsberechtigten Gemeindestrasse wird ein Beitrag geleistet, wenn die Anforderungen nach Artikel 29 erfüllt sind.
 
 17
 
 741.11
 
 Strassen – R
+
+Für Radwege und Radstreifen werden nach demselben Satz Beiträge geleistet wie für die Strasse, entlang der sie projektiert sind.
+2
 
 Art. 51
 
@@ -868,7 +886,8 @@ ab der zweiten Klasse erhöht wird.
 Art. 52
 Beitragsgesuch, Verfahren (Art. 68 StrG)
 1
-Jedes Beitragsgesuch ist Gegenstand eines Dossiers, das in drei Exempla ren an den Staatsrat zu richten ist.
+Jedes Beitragsgesuch ist Gegenstand eines Dossiers, das in drei Exemplaren
+an den Staatsrat zu richten ist.
 2
 Das Dossier umfasst ausser dem Beitragsgesuch:
 a) einen Auszug aus dem Protokoll der Gemeindeversammlung oder des
@@ -876,13 +895,16 @@ Generalrates über die Genehmigung des betreffenden Vorhabens, der
 betreffenden Ausgaben und ihrer Finanzierung;
 b) einen Ausschnitt aus der Karte 1:25'000 mit dem Standort des Objektes;
 c) die für die Beschreibung und Realisierung notwendigen Ausführungspläne;
-d) einen technischen Bericht über das Projekt und die gewählten Lösungen und ihre Begründung;
+d) einen technischen Bericht über das Projekt und die gewählten Lösungen
+und ihre Begründung;
 e) den nach Positionen detaillierten Kostenvoranschlag.
 3
-Ist für ein Beitragsgesuch der Grosse Rat zuständig, so muss es in der Regel mindestens zwölf Wochen vor Beginn einer Session vorgelegt werden.
+Ist für ein Beitragsgesuch der Grosse Rat zuständig, so muss es in der Regel
+mindestens zwölf Wochen vor Beginn einer Session vorgelegt werden.
 4
-Die Richtlinien der Raumplanungs-, Umwelt- und Baudirektion legen je
-nach der Art der Anlage den Inhalt der im Absatz 2 Buchstabe c vorgesehe nen Pläne fest.
+Die Richtlinien der Direktion für Raumentwicklung, Infrastruktur, Mobilität
+und Umwelt legen je nach der Art der Anlage den Inhalt der im Absatz 2
+Buchstabe c vorgesehenen Pläne fest.
 Art. 53
 Anrechenbare Ausgaben (Art. 67 StrG)
 1
@@ -891,24 +913,23 @@ notwendig sind, namentlich die Kosten für Basispläne, für die eigentliche
 Projektierung, für Sondierungen, für geotechnische Studien, für allfällige
 Versuche, für die Umweltverträglichkeitsprüfung, soweit sie gesetzlich vorgeschrieben ist.
 2
-Die Kosten für den Grundstückerwerb umfassen die Kosten für die Schät zung, die Kosten für Gebäude und Rechte, die Zinsen, die Kosten für den
-Notar, den Geometer, für die Vermarkung und das Verbal sowie die allfälli gen Kosten für Flurbereinigungen oder Enteignungen.
-
+Die Kosten für den Grundstückerwerb umfassen die Kosten für die Schätzung, die Kosten für Gebäude und Rechte, die Zinsen, die Kosten für den Notar, den Geometer, für die Vermarkung und das Verbal sowie die allfälligen
+Kosten für Flurbereinigungen oder Enteignungen.
 18
 
 741.11
 
 Strassen – R
-3
 
 Die Bau- und Ausbaukosten umfassen ferner die erforderlichen Anpassungen, den allfälligen Ersatz von Pflanzen, die Entschädigungen für Kulturschäden sowie die Ingenieurhonorare für Aufsicht und Kontrolle.
+3
+
 Art. 54
 Nicht anrechenbare Ausgaben (Art. 67 StrG)
 1
 Es werden nicht berücksichtigt:
 a) die öffentliche Beleuchtung, ausgenommen in den Fussgängerunterführungen bei Kantonsstrassen;
-b) das Verlegen von Leitungen, die nicht zur Strasse oder zu ihren
-Nebenanlagen gehören und auf öffentlichem Grund liegen;
+b) das Verlegen von Leitungen, die nicht zur Strasse oder zu ihren Nebenanlagen gehören und auf öffentlichem Grund liegen;
 c) die Zinsen für das Kapital, das zur Gewährleistung der Arbeitsausführung nötig ist;
 d) die internen Kosten der Gemeinden für ihre Tätigkeit als Bauherrin;
 e) die Gebühren für die Genehmigung der Pläne und verschiedene Bewilligungen;
@@ -918,17 +939,19 @@ Art. 55
 Bundeshilfe für Trottoirs und Gemeindeanlagen
 1
 Erhält der Kanton für den Ausbau von Trottoirs oder Gemeindeanlagen im
-Rahmen des Ausbaus von Hauptstrassen, der Sanierung von Niveauübergän gen oder aus andern Gründen einen Bundesbeitrag, so wird dieser der
-betreffenden Gemeinde überwiesen.
+Rahmen des Ausbaus von Hauptstrassen, der Sanierung von Niveauübergängen oder aus andern Gründen einen Bundesbeitrag, so wird dieser der betreffenden Gemeinde überwiesen.
 2
 Diese Hilfe gilt als Beitrag Dritter im Sinne von Artikel 67 Abs. 3 des Ge setzes.
 Art. 56
 Ausführung der Arbeiten (Art. 69 StrG)
 1
-Die Ausschreibung und die Vergabe der Arbeiten werden in der Spezial gesetzgebung geregelt.
+Die Ausschreibung und die Vergabe der Arbeiten werden in der Spezialgesetzgebung geregelt.
 2
 Bei Arbeiten, die Gegenstand eines Dekretes des Grossen Rates waren, ist
-die Vergabe der Raumplanungs-, Umwelt- und Baudirektion zur Genehmigung zu unterbreiten; bei Arbeiten, die durch einen Staatsratsbeschluss subventioniert wurden, ist die Vergabe dem Tiefbauamt zu unterbreiten.
+die Vergabe der Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt zur Genehmigung zu unterbreiten; bei Arbeiten, die durch einen
+Staatsratsbeschluss subventioniert wurden, ist die Vergabe dem Tiefbauamt
+zu unterbreiten.
 
 19
 
@@ -939,27 +962,25 @@ Strassen – R
 Art. 57
 Auszahlung des Beitrages (Art. 69 StrG)
 1
-Der Beitrag wird in der Regel in Jahresraten ausbezahlt, die bei der Bei tragsgewährung festgelegt werden. Die letzte Rate wird nur dann überwiesen, wenn folgende Bedingungen erfüllt sind:
-a) Die Abrechnung der Arbeit ist mit den Belegen (Rechnungen und
-Quittungen) innert fünf Jahren ab Beitragsgewährung einzureichen;
-wird sie nicht eingereicht, so fällt der Anspruch auf den Beitrag dahin.
+Der Beitrag wird in der Regel in Jahresraten ausbezahlt, die bei der Beitragsgewährung festgelegt werden. Die letzte Rate wird nur dann überwiesen,
+wenn folgende Bedingungen erfüllt sind:
+a) Die Abrechnung der Arbeit ist mit den Belegen (Rechnungen und Quittungen) innert fünf Jahren ab Beitragsgewährung einzureichen; wird sie
+nicht eingereicht, so fällt der Anspruch auf den Beitrag dahin.
 b) Die Ausführungspläne müssen abgeliefert werden.
 c) Das Mutationsverbal muss dem Grundbuchamt abgegeben werden.
-d) Dem Tiefbauamt ist die neue Katastersituation (Pause oder elektroni scher Datenträger) vorzulegen.
+d) Dem Tiefbauamt ist die neue Katastersituation (Pause oder elektronischer Datenträger) vorzulegen.
 2
-Die ordentlichen Jahresraten des Beitrages werden mit Ausnahme der restlichen Raten, in den Grenzen der gewährten Voranschlagskredite, den Kontokorrenten Staat-Gemeinde am 30. Juni eines jeden Jahres entsprechend
-den Beitragsdekreten oder Beitragsbeschlüssen gutgeschrieben.
+Die ordentlichen Jahresraten des Beitrages werden mit Ausnahme der restlichen Raten, in den Grenzen der gewährten Voranschlagskredite, den Kontokorrenten Staat-Gemeinde am 30. Juni eines jeden Jahres entsprechend den
+Beitragsdekreten oder Beitragsbeschlüssen gutgeschrieben.
 3
 Die restliche Rate wird den Kontokorrenten Staat-Gemeinde je nach den
 verfügbaren Geldern des Staatsvoranschlages gutgeschrieben.
-2.8
-
-Sanierung von Strassenkreuzungen und Kostenverteilung (Art. 25
+2.8 Sanierung von Strassenkreuzungen und Kostenverteilung (Art. 25
 Abs. 1 und 3, Art. 49 Abs. 3 und Art. 50a StrG)
-
 Art. 58
+
 Strassenkreuzungen, Begriffe 1)
-1
+
 Die Strassenkreuzungen umfassen:
 a) die einseitigen Abzweigungen;
 b) die höhengleichen Kreuzungen: Kreuzen von zwei oder mehr Strassen
@@ -971,6 +992,8 @@ Die Abzweigungen und Kreuzungen können:
 a) einfach ausgestaltet sein: minimaler geometrischer Ausbau (z.B. Gabelung);
 b) mit Vorsortier-, Verzögerungs- und Beschleunigungsstreifen ausgestattet sein;
 c) mit Lichtsignalen ausgerüstet sein;
+1
+
 1)
 
 Grafische Darstellung: siehe Anhang 1.
@@ -991,17 +1014,15 @@ eine Kombination dieser Fälle und deren Elemente sein.
 Art. 59
 Kriterien für die Sanierung von Kreuzungen
 1
-Eine Kreuzung wird saniert, indem die Geometrie oder die Signalisation
-geändert wird. Eine Sanierung kann nötig sein, wenn die Leistungsfähigkeit,
-die Sicherheit oder die Verkehrsflüssigkeit ungenügend ist.
+Eine Kreuzung wird saniert, indem die Geometrie oder die Signalisation geändert wird. Eine Sanierung kann nötig sein, wenn die Leistungsfähigkeit, die
+Sicherheit oder die Verkehrsflüssigkeit ungenügend ist.
 2
-Die Sanierungsmassnahmen werden durch eine Verkehrsstudie ermittelt,
-die die Mängel der Kreuzung und die Erfordernisse des Verkehrs unter Berücksichtigung einer dynamischen Verkehrsplanung darlegt.
+Die Sanierungsmassnahmen werden durch eine Verkehrsstudie ermittelt, die
+die Mängel der Kreuzung und die Erfordernisse des Verkehrs unter Berücksichtigung einer dynamischen Verkehrsplanung darlegt.
 Art. 60
 Verteilung der Aufgaben
 1
-Kreuzen sich Strassen unterschiedlicher Kategorien, so wird die Verkehrsstudie vom Eigentümer der ranghöheren öffentlichen Strasse nach der in Artikel 7 StrG festgelegten Rangordnung durchgeführt, sofern nicht etwas
-anderes vereinbart worden ist.
+Kreuzen sich Strassen unterschiedlicher Kategorien, so wird die Verkehrsstudie vom Eigentümer der ranghöheren öffentlichen Strasse nach der in Artikel 7 StrG festgelegten Rangordnung durchgeführt, sofern nicht etwas anderes vereinbart worden ist.
 2
 Der für die Studie verantwortliche Eigentümer hört die Eigentümer der
 andern Strassen der Kreuzung an und informiert sie. Er schlägt ein Arbeitsprogramm vor und berechnet die Kostenverteilung.
@@ -1012,13 +1033,13 @@ Art. 61
 Verteilung der Sanierungskosten
 1
 Die Kosten für die Sanierung einer Kreuzung umfassen die Kosten für die
-Projektierung, die Ausführung, die Aufsicht, den Landerwerb, die Vermar kung, den Betrieb, den Unterhalt und die Erneuerung.
+Projektierung, die Ausführung, die Aufsicht, den Landerwerb, die Vermarkung, den Betrieb, den Unterhalt und die Erneuerung.
 2
 Für die Kreuzungen ohne Kreisel und ohne Lichtsignale werden die Sanierungskosten wie folgt aufgeteilt:
-a) Die Kosten für die Arbeiten innerhalb der Mindestbreite gehen zu Las ten der betreffenden Strasse.
-b) Die übrigen Sanierungskosten der Kreuzung, ausgenommen die
-Kosten für die rein städtebaulichen Arbeiten im Sinne von Artikel 50a
-StrG, werden wie folgt verteilt: 2)
+a) Die Kosten für die Arbeiten innerhalb der Mindestbreite gehen zu Lasten der betreffenden Strasse.
+b) Die übrigen Sanierungskosten der Kreuzung, ausgenommen die Kosten
+für die rein städtebaulichen Arbeiten im Sinne von Artikel 50a StrG,
+werden wie folgt verteilt: 2)
 1.
 50 % zu gleichen Teilen auf die Arme der Kreuzung;
 2.
@@ -1032,7 +1053,6 @@ Grafische Darstellung: siehe Anhang 2.
 741.11
 
 Strassen – R
-3
 
 Bei Kreiseln werden die Sanierungskosten wie folgt aufgeteilt:
 a) Die Kosten für Arbeiten innerhalb der Mindestbreite gehen zu Lasten
@@ -1043,26 +1063,28 @@ die rein städtebaulichen Arbeiten im Sinne von Artikel 50a StrG. 3)
 4
 Die 4 Kosten für die Lichtsignale werden nach Artikel 83b StrG aufgeteilt.
 5
-Die Kosten für die Sanierung einer höhenungleichen Kreuzung werden
-nach Absatz 2 aufgeteilt, wobei die Kunstbauten sowie die Aufschüttungen
-und die Aushubarbeiten für die Ein- und Ausfahrten einbezogen werden.
+Die Kosten für die Sanierung einer höhenungleichen Kreuzung werden nach
+Absatz 2 aufgeteilt, wobei die Kunstbauten sowie die Aufschüttungen und
+die Aushubarbeiten für die Ein- und Ausfahrten einbezogen werden.
 6
 Die Kosten für dringliche oder provisorische Massnahmen hat der Gesuchsteller zu tragen.
+3
+
 Art. 62
 Besondere Fälle
 1
 Liegt die wichtigste Ortschaft einer Gemeinde nicht an einer Kantonsstrasse, so gehen die Kosten für die Sanierung der Einmündung zu Lasten der
-kantonalen Strassenrechnung, auch wenn die Einmündung auf dem Gebiet
-einer andern Gemeinde liegt. Es wird jedoch nur eine einzige Einmündung
-pro Kantonsstrasse berücksichtigt.
+kantonalen Strassenrechnung, auch wenn die Einmündung auf dem Gebiet einer andern Gemeinde liegt. Es wird jedoch nur eine einzige Einmündung pro
+Kantonsstrasse berücksichtigt.
 2
 Verlangt ein Eigentümer einer Strasse dieser Kreuzung einen zusätzlichen
 Ausbau, so hat er die entsprechenden Kosten zu tragen.
 Art. 63
 Ablösung einer Unterhalts- und Erneuerungspflicht
 1
-Ist einer der Partner einverstanden, den Unterhalt und die Erneuerung einer sanierten Kreuzung zu gewährleisten, so können ihm die andern die
-Pflicht gegen Zahlung eines einmaligen Kapitals übertragen.
+Ist einer der Partner einverstanden, den Unterhalt und die Erneuerung einer
+sanierten Kreuzung zu gewährleisten, so können ihm die andern die Pflicht
+gegen Zahlung eines einmaligen Kapitals übertragen.
 2
 Das Kapital wird so berechnet, dass während 30 Jahren der Unterhalt und
 die Erneuerung des fraglichen Objektes gewährleistet und die mittleren
@@ -1086,9 +1108,11 @@ Radwege und Radstreifen (Art. 54a und 72b Abs. 2 und 3 StrG)
 Art. 64
 Planung und Zusammenarbeit
 1
-Der Staatsrat setzt eine Koordinationskommission ein, die von der Raum planungs-, Umwelt- und Baudirektion geleitet wird. Diese Kommission besteht aus Vertretern des Tiefbauamtes, der Fachstellen des Staates, der inter essierten Organisationen und Kreise sowie des Gemeindeverbandes. Diese
-Kommission befasst sich mit der kantonalen Planung der Radwege und
-Radstreifen.
+Der Staatsrat setzt eine Koordinationskommission ein, die von der Direktion
+für Raumentwicklung, Infrastruktur, Mobilität und Umwelt geleitet wird.
+Diese Kommission besteht aus Vertretern des Tiefbauamtes, der Fachstellen
+des Staates, der interessierten Organisationen und Kreise sowie des Gemeindeverbandes. Diese Kommission befasst sich mit der kantonalen Planung der
+Radwege und Radstreifen.
 Art. 65
 Finanzielle Beteiligung des Staates
 1
@@ -1099,31 +1123,26 @@ und Radstreifen.
 Unterhalt der Strassen
 
 Art. 66
-
-Durch die Gemeinde ausgeführte Arbeiten (Art. 76 und 78
-StrG)
+Durch die Gemeinde ausgeführte Arbeiten (Art. 76 und 78 StrG)
 1
 Der Unterhalt der Trottoirs und der Radwege entlang einer Kantonsstrasse
 geht zu Lasten der Gemeinde. Dazu gehört ebenfalls die Reinigung innerund ausserorts.
 2
 Die Reinigung innerorts nach Artikel 78 Abs. 1 StrG bezieht sich auf die
-Fläche der Kantonsstrasse, einschliesslich der Radstreifen. Sie umfasst namentlich das Freimachen der Gitter und Einlaufschächte der Kantonsstrassen in jeder Jahreszeit.
+Fläche der Kantonsstrasse, einschliesslich der Radstreifen. Sie umfasst namentlich das Freimachen der Gitter und Einlaufschächte der Kantonsstrassen
+in jeder Jahreszeit.
 3
-Unter Vorbehalt besonderer Vereinbarungen ist der Unterhalt der städte baulichen Anlagen nach Artikel 50a StrG, namentlich die Verschönerungselemente, die Anpflanzungen, die Dekorationen und die Beleuchtung, von
-der Gemeinde zu tragen.
-4
-
-Touristische Signalisation
-
+Unter Vorbehalt besonderer Vereinbarungen ist der Unterhalt der städtebaulichen Anlagen nach Artikel 50a StrG, namentlich die Verschönerungselemente, die Anpflanzungen, die Dekorationen und die Beleuchtung, von der
+Gemeinde zu tragen.
+4 Touristische Signalisation
 Art. 67
 Touristische Signalisation (Art. 83c Abs. 2 StrG)
 1
 Die Kosten für Symboltafeln (nach den VSS-Normen) gehen zu Lasten der
 betroffenen Gemeinde.
 2
-Die Tafeln mit Hinweisen auf kulturelle Einrichtungen und Anlässe und
-die Wegweiser für touristische Regionen im Sinne der eidgenössischen
-Richtlinien werden der Rechnung der betreffenden Strasse belastet.
+Die Tafeln mit Hinweisen auf kulturelle Einrichtungen und Anlässe und die
+Wegweiser für touristische Regionen im Sinne der eidgenössischen Richtlinien werden der Rechnung der betreffenden Strasse belastet.
 
 23
 
@@ -1138,13 +1157,13 @@ An öffentliche Strassen grenzende Grundstücke
 Art. 68
 Ausnahmen (Art. 93-114 StrG)
 1
-Für Bauten, Anlagen, Lager oder Pflanzungen innerorts können Ausnahmen gemacht werden, wenn sie einem Siedlungs- oder Verkehrsberuhigungskonzept entsprechen; die Sicherheit der Benützer ist dabei zu berücksichtigen.
+Für Bauten, Anlagen, Lager oder Pflanzungen innerorts können Ausnahmen
+gemacht werden, wenn sie einem Siedlungs- oder Verkehrsberuhigungskonzept entsprechen; die Sicherheit der Benützer ist dabei zu berücksichtigen.
 Art. 69
 Einfriedungen (Art. 93a Abs. 5 StrG)
 1
-Als leichte Einfriedungen gelten die Einfriedungen, die leicht und mit wenig Kosten verlegt werden können, wie elektrische Zäune für das Vieh und
-Zäune mit Pfosten, die durch Drähte oder Holzlatten miteinander verbunden
-sind.
+Als leichte Einfriedungen gelten die Einfriedungen, die leicht und mit wenig
+Kosten verlegt werden können, wie elektrische Zäune für das Vieh und Zäune mit Pfosten, die durch Drähte oder Holzlatten miteinander verbunden sind.
 Art. 70
 Tankstellen (Art. 102 Abs. 1 StrG)
 1
@@ -1164,26 +1183,22 @@ Strassenkanalisation und ihr Ableitungskanal ein genügendes Abflussvermögen au
 werden.
 3
 Für den Anschluss von verschmutztem Wasser kann nur eine provisorische
-Bewilligung erteilt werden und nur wenn folgende Bedingungen erfüllt
-sind:
+Bewilligung erteilt werden und nur wenn folgende Bedingungen erfüllt sind:
 a) Die betreffende Gemeinde verfügt über ein generelles Entwässerungsprojekt, das vom Staatsrat genehmigt worden ist oder in Ausarbeitung
 steht.
 b) Der verlangte Anschluss wird in das vom Entwässerungsprojekt vorgesehene Abwassernetz der Gemeinde aufgenommen oder kann später
 aufgenommen werden.
 c) Der Gesuchsteller legt mit einer hydraulischen Berechnung dar, dass
 die Strassenkanalisation und ihr Ableitungskanal ein genügendes Abflussvermögen aufweisen.
-
+d) Das zugeleitete Abwasser wird weder die Kanalisation der Strasse beschädigen noch die Nachbarschaft belasten.
+4
+Das Tiefbauamt erteilt die Bewilligungen.
 24
 
 741.11
 
 Strassen – R
 
-d)
-
-Das zugeleitete Abwasser wird weder die Kanalisation der Strasse beschädigen noch die Nachbarschaft belasten.
-4
-Das Tiefbauamt erteilt die Bewilligungen.
 Art. 72
 Benutzungsgebühren (Art. 110 StrG)
 1
@@ -1193,12 +1208,9 @@ Dauer der Bewilligung
 1
 Die Bewilligung wird auf Zusehen hin erteilt. Sie verliert ihre Gültigkeit,
 sobald der Inhaber die Möglichkeit hat, sich an eine Abwasserkanalisation
-anzuschliessen, die der Gewässerschutzgesetzgebung entspricht. Ausnahmen können für den Anschluss von unverschmutztem Wasser nach Artikel
-71 Absatz 2 gestattet werden.
-6
-
-Schlussbestimmungen
-
+anzuschliessen, die der Gewässerschutzgesetzgebung entspricht. Ausnahmen
+können für den Anschluss von unverschmutztem Wasser nach Artikel 71 Absatz 2 gestattet werden.
+6 Schlussbestimmungen
 Art. 74
 Aufhebung bisherigen Rechts
 1
@@ -1206,7 +1218,7 @@ Es werden aufgehoben:
 a) der Beschluss vom 1. Februar 1963 über die Tabelle für Beiträge an
 Gemeindestrassen;
 b) der Beschluss vom 23. Februar 1965 betreffend Beiträge für summarische Instandstellung von Gemeindestrassen;
-c) der Beschluss vom 1. Mai 1970 über die Anwendung der Bestimmungen des Strassengesetzes zum Bau der Trottoirs und deren Subventio nierung;
+c) der Beschluss vom 1. Mai 1970 über die Anwendung der Bestimmungen des Strassengesetzes zum Bau der Trottoirs und deren Subventionierung;
 d) der Beschluss vom 17. Mai 1971 über die Abrechnung und Bezahlung
 der Gemeindebeiträge an die Strassenausgaben des Kantons;
 e) der Beschluss vom 17. Dezember 1971 über die Pflästerung der Kantonsstrassen innerorts;
@@ -1215,26 +1227,23 @@ der Beschluss vom 25. April 1972 über die Finanzierung des Ausbaues
 von Bushaltestellen auf den Kantonsstrassen;
 g) der Beschluss vom 30. Dezember 1977 über die Einteilung der Kantonsstrassen;
 h) der Beschluss vom 31. Januar 1983 betreffend die Benützung der Kanalisationen der Kantonsstrassen für die Abwässerableitung;
-
+i)
+der Beschluss vom 11. Dezember 1990 über den Einkauf eines Rechts
+zur Einleitung von Abwasser in eine Kanalisation des Kantons durch
+eine Gemeinde oder eine andere öffentlich-rechtliche Körperschaft.
+Art. 75
+Inkrafttreten
+1
+Dieses Reglement tritt am 1. Januar 1993 in Kraft.
 25
 
 741.11
 
 Strassen – R
 
-i)
-
-der Beschluss vom 11. Dezember 1990 über den Einkauf eines Rechts
-zur Einleitung von Abwasser in eine Kanalisation des Kantons durch
-eine Gemeinde oder eine andere öffentlich-rechtliche Körperschaft.
-
-Art. 75
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. Januar 1993 in Kraft.
-2
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
+2
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
@@ -1269,6 +1278,12 @@ Beschluss
 08.04.2003
 15.05.2012
 15.05.2012
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
 
 Berührtes Element
 Erlass
@@ -1286,6 +1301,12 @@ Art. 34
 Art. 52
 Art. 61
 Anhang 2
+Art. 21 Abs. 1
+Art. 33 Abs. 1
+Art. 34 Abs. 2
+Art. 52 Abs. 4
+Art. 56 Abs. 2
+Art. 64 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1303,6 +1324,12 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.1993
@@ -1320,6 +1347,12 @@ Inkrafttreten
 01.01.2003
 01.07.2012
 01.07.2012
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 515 / d 515
@@ -1337,21 +1370,33 @@ BL/AGS 1992 f 515 / d 515
 2003_054
 2012_044
 2012_044
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
 
 Inkrafttreten
 01.01.1993
 01.01.2003
 01.01.2003
+01.02.2022
+01.01.2003
+01.02.2022
+01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
-01.01.2003
-01.01.2003
+01.02.2022
 01.01.2003
 01.07.2012
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
 01.07.2012
 
@@ -1359,16 +1404,22 @@ Quelle (ASF seit 2002)
 BL/AGS 1992 f 515 / d 515
 2002_120
 2002_120
+2022_032
 2003_054
+2022_032
 2003_054
+2022_032
 2002_120
 2002_120
 2003_054
+2022_032
 2002_120
+2022_032
 2002_120
 2012_044
 2002_120
 2002_120
+2022_032
 2002_120
 2012_044
 
@@ -1377,21 +1428,33 @@ Berührtes Element
 Erlass
 Art. 11
 Art. 21
+Art. 21 Abs. 1
 Art. 33
+Art. 33 Abs. 1
 Art. 34
+Art. 34 Abs. 2
 Art. 44
 Art. 49
 Art. 52
+Art. 52 Abs. 4
 Art. 56
+Art. 56 Abs. 2
 Art. 57
 Art. 61
 Art. 63
 Art. 64
+Art. 64 Abs. 1
 Art. 71
 Anhang 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1411,20 +1474,32 @@ Beschluss
 07.12.1992
 14.11.2002
 14.11.2002
+18.03.2022
 08.04.2003
+18.03.2022
 08.04.2003
+18.03.2022
 14.11.2002
 14.11.2002
 08.04.2003
+18.03.2022
 14.11.2002
+18.03.2022
 14.11.2002
 15.05.2012
 14.11.2002
 14.11.2002
+18.03.2022
 14.11.2002
 15.05.2012
 
 27
+
+741.11
+
+Strassen – R
+
+28
 
 741.11
 
