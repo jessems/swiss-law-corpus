@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "559.61"
 title: "Ausführungsbeschluss zum Konkordat über die Sicherheitsunternehmen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/5274/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/559.61/versions/7453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4776"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté d'exécution du concordat sur les entreprises de sécurité
 
-du 15.12.1998 (version entrée en vigueur le 01.01.2016)
+du 15.12.1998 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 2 Organes d'application – Direction
 
-<sup>1</sup> La Direction de la sécurité et de la justice est l'autorité chargée de l'application du concordat et du présent arrêté.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport est l'autorité chargée de l'application du concordat et du présent arrêté.
 
 <sup>2</sup> Elle nomme les membres de la Commission d'examen pour les entreprises de sécurité.
 
@@ -47,7 +47,7 @@ Arrête:
 
 ###### Art. 4 Organes d'application – Commission d'examen pour les entreprises de sécurité
 
-<sup>1</sup> La Commission d'examen pour les entreprises de sécurité (ci-après: la Commission d'examen) est composée de trois membres, soit un président, représentant la Direction de la sécurité et de la justice, et deux personnes représentant la Police cantonale.
+<sup>1</sup> La Commission d'examen pour les entreprises de sécurité (ci-après: la Commission d'examen) est composée de trois membres, soit un président, représentant la Direction de la sécurité, de la justice et du sport, et deux personnes représentant la Police cantonale.
 
 <sup>2</sup> Les membres sont nommés pour une période administrative conformément à la législation sur la durée des fonctions publiques accessoires. Le secrétariat de la Commission d'examen est assumé par la Police cantonale.
 
@@ -58,7 +58,7 @@ Arrête:
 
 ###### Art. 5 Organes d'application – Police cantonale
 
-<sup>1</sup> La Police cantonale est l'organe d'exécution de la Direction de la sécurité et de la justice.
+<sup>1</sup> La Police cantonale est l'organe d'exécution de la Direction de la sécurité, de la justice et du sport.
 
 <sup>2</sup> Elle est compétente pour:
 
@@ -119,21 +119,21 @@ Arrête:
 
 <sup>1</sup> Les émoluments suivants sont perçus:
 
-- a) octroi, renouvellement, refus ou retrait d'autorisations d'exploiter ou d'engager un chef de succursale: Fr. 500
-- b) octroi, renouvellement, refus ou retrait de l'autorisation d'engager un agent de sécurité, un surveillant d'établissement public ou de commerce, ou de l'autorisation d'exercer: Fr. 300
-- c) reconnaissance d'autorisations ou de certificats de capacité émanant d'autres cantons non concordataires (sous réserve de l'application de la loi fédérale sur le marché intérieur): Fr. 200 à 300
-- d) octroi, refus ou retrait d'autorisations temporaires (par personne): Fr. 100
+- a) octroi, renouvellement, refus ou retrait d'autorisations d'exploiter ou d'engager un chef de succursale:
+- b) octroi, renouvellement, refus ou retrait de l'autorisation d'engager un agent de sécurité, un surveillant d'établissement public ou de commerce, ou de l'autorisation d'exercer:
+- c) reconnaissance d'autorisations ou de certificats de capacité émanant d'autres cantons non concordataires (sous réserve de l'application de la loi fédérale sur le marché intérieur):
+- d) octroi, refus ou retrait d'autorisations temporaires (par personne):
 - e) examens:
-  -  1 partie: Fr. 200
-  -  2 parties: Fr. 400
-  -  3 parties: Fr. 500
+  -  1 partie:
+  -  2 parties:
+  -  3 parties:
 - f) avertissements ou suspensions d'autorisations:
-  -  chef d'entreprise ou chef d'établissement en cause: Fr. 200 à 500
-  -  agent ou surveillant en cause: Fr. 200 à 300
-- g) octroi, renouvellement, refus ou retrait de l'autorisation d'utiliser un chien: Fr. 50 à 100
-- h) test d'aptitude pour les chiens et maîtres chiens: Fr. 300
-- i) approbation ou refus des matériels utilisés: Fr. 100
-- j) duplicata d'une carte de légitimation: Fr. 20
+  -  chef d'entreprise ou chef d'établissement en cause:
+  -  agent ou surveillant en cause:
+- g) octroi, renouvellement, refus ou retrait de l'autorisation d'utiliser un chien:
+- h) test d'aptitude pour les chiens et maîtres chiens:
+- i) approbation ou refus des matériels utilisés:
+- j) duplicata d'une carte de légitimation:
 
 <sup>2</sup> Le montant de l'émolument est fixé en tenant compte de l'importance du travail et des frais.
 
@@ -193,6 +193,9 @@ BL/AGS 1998 f 647 / d 657
 | 01.04.2014 | Art. 13 | modifié | 01.04.2014 | 2014_035 |
 | 01.04.2014 | Art. 14 | modifié | 01.04.2014 | 2014_035 |
 | 07.12.2015 | Art. 4 | modifié | 01.01.2016 | 2015_133 |
+| 11.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
@@ -201,16 +204,19 @@ BL/AGS 1998 f 647 / d 657
 | Acte | acte de base | 15.12.1998 | 01.01.1999 | BL/AGS 1998 f 647 / d 657 |
 | Art. 1 | modifié | 01.04.2014 | 01.04.2014 | 2014_035 |
 | Art. 2 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 2 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 3 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 3 | modifié | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 3 | abrogé | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 4 | modifié | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 4 | modifié | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 4 | modifié | 07.12.2015 | 01.01.2016 | 2015_133 |
+| Art. 4 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 5 | modifié | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 5 | modifié | 16.12.2008 | 01.01.2009 | 2008_158 |
 | Art. 5 | modifié | 29.06.2010 | 01.08.2010 | 2010_076 |
 | Art. 5 | modifié | 01.04.2014 | 01.04.2014 | 2014_035 |
+| Art. 5 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Section 2 | modifié | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 6 | modifié | 23.06.2004 | 01.07.2004 | 2004_077 |
 | Art. 6 | abrogé | 01.04.2014 | 01.04.2014 | 2014_035 |
