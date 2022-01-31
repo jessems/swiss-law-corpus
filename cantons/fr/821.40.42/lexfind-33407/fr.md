@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.42"
 title: "Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19)"
 lang: "fr"
-version: "2021-03-09"
-source: "https://www.lexfind.ch/tolv/200614/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215226/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33407"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance déléguant aux communes de Corminbœuf,
 Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villarssur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-SaintDenis la compétence d'infliger des amendes d'ordre
 (COVID-19)
-du 09.03.2021 (version entrée en vigueur le 09.03.2021)
+du 09.03.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'ordonnance fédérale du 19 juin 2020 sur les mesures destinées à lutter
@@ -51,7 +51,7 @@ tard jusqu'à la suppression des infractions COVID-19. Lorsque les mesures
 ne sont plus nécessaires, le Conseil d'Etat abroge cette compétence.
 Art. 2
 1
-Les communes visées par la présente ordonnance se conforment aux dispositions fédérales et cantonales en la matière ainsi qu'aux directives de la Direction de la sécurité et de la justice.
+Les communes visées par la présente ordonnance se conforment aux dispositions fédérales et cantonales en la matière ainsi qu'aux directives de la Direction de la sécurité, de la justice et du sport.
 Art. 3
 1
 La doctrine d'engagement et les lignes opérationnelles relèvent de la compétence exclusive de la Police cantonale.
@@ -68,38 +68,48 @@ Adoption
 Elément touché
 
 09.03.2021
+01.04.2022
 
 Acte
+Art. 2 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 09.03.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 09.03.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2021_031
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 09.03.2021
+01.04.2022
 
 3
 
 2021_031
+2022_045

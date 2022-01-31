@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.42"
 title: "Verordnung über die Verhängung von Ordnungsbussen durch die Gemeinden Corminbœuf, Freiburg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Murten, Romont, Estavayer und Châtel-Saint-Denis (COVID-19)"
 lang: "de"
-version: "2021-03-09"
-source: "https://www.lexfind.ch/tolv/200614/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215226/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33407"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ durch die Gemeinden Corminbœuf, Freiburg, Givisiez,
 Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle,
 Murten, Romont, Estavayer und Châtel-Saint-Denis
 (COVID-19)
-vom 09.03.2021 (Fassung in Kraft getreten am 09.03.2021)
+vom 09.03.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bundesverordnung vom 19. Juni 2020 über Massnahmen in
@@ -56,7 +56,7 @@ nicht mehr notwendig sind, hebt der Staatsrat die Zuständigkeit auf.
 Art. 2
 1
 Die von dieser Verordnung betroffenen Gemeinden müssen die einschlägigen eidgenössischen und kantonalen Bestimmungen sowie die Richtlinien der
-Sicherheits- und Justizdirektion beachten.
+Sicherheits-, Justiz- und Sportdirektion beachten.
 Art. 3
 1
 Für die Einsatzmethode und die operativen Leitlinien ist ausschliesslich die
@@ -71,29 +71,39 @@ Die Gemeindepolizeien legen der Kantonspolizei regelmässig eine Statistik
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 09.03.2021
+01.04.2022
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 09.03.2021
 2021_031
+01.02.2022
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 09.03.2021
+01.04.2022
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
 09.03.2021
 2021_031
+01.02.2022
+2022_045
