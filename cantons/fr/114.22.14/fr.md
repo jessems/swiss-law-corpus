@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.14"
 title: "Verordnung über die Bekämpfung des Menschenhandels"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/6078/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/7233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6293"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la lutte contre la traite des êtres humains
 
-du 18.12.2007 (version entrée en vigueur le 01.07.2019)
+du 18.12.2007 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,11 +47,11 @@ Arrête:
 - d) le Ministère public;
 - e) les Centres de consultation LAVI.
 
-<sup>2</sup> Si l'efficacité de la lutte contre la traite des êtres humains le requiert, la Direction de la sécurité et de la justice intègre dans le mécanisme, avec leur accord, d'autres organismes intéressés.
+<sup>2</sup> Si l'efficacité de la lutte contre la traite des êtres humains le requiert, la Direction de la sécurité, de la justice et du sport intègre dans le mécanisme, avec leur accord, d'autres organismes intéressés.
 
 ###### Art. 3
 
-<sup>1</sup> Les services et organismes participant au mécanisme remettent chaque année au Conseil d'Etat, par l'intermédiaire de la Direction de la sécurité et de la justice, un rapport sur les résultats obtenus. En cas de besoin, ils proposent à cette occasion des adaptations du mécanisme.
+<sup>1</sup> Les services et organismes participant au mécanisme remettent chaque année au Conseil d'Etat, par l'intermédiaire de la Direction de la sécurité, de la justice et du sport, un rapport sur les résultats obtenus. En cas de besoin, ils proposent à cette occasion des adaptations du mécanisme.
 
 ###### Art. 4
 
@@ -66,6 +66,8 @@ Arrête:
 | 18.12.2007 | Acte | acte de base | 01.01.2008 | 2007_140 |
 | 30.11.2010 | Art. 2 | modifié | 01.01.2011 | 2010_153 |
 | 26.06.2019 | Préambule | modifié | 01.07.2019 | 2019_055 |
+| 18.02.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -74,3 +76,5 @@ Arrête:
 | Acte | acte de base | 18.12.2007 | 01.01.2008 | 2007_140 |
 | Préambule | modifié | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 2 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
