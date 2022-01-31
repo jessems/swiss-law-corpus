@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20200602/it/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20200602-it-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20220201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>che istituisce un consiglio<br>di cooperazione doganale
 
-Conchiusa a Bruxelles il 15 dicembre 1950
+Conchiusa a Bruxelles il 15 dicembre 1950<br>Approvata dall’Assemblea federale il 18 giugno 1952[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952<br>Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-Approvata dall’Assemblea federale il 18 giugno 1952[^1]
-
-Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952
-
-Entrata in vigore per la Svizzera il 19 dicembre 1952
-
-(Stato 2 giugno 2020)
+(Stato 1° febbraio 2022)
 
 I Governi firmatari della presente Convenzione,
 
@@ -361,7 +355,7 @@ Fatto a Bruxelles, il 15 dicembre 1950, in un solo esemplare, nelle lingue franc
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 giugno 2020
+Campo d’applicazione il 1° febbraio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -402,8 +396,8 @@ Campo d’applicazione il 2 giugno 2020
 | Ciad | 16 febbraio | 2005 A | 16 febbraio | 2005 |
 | Cile | 1° luglio | 1966 A | 1° luglio | 1966 |
 | Cina | 18 luglio | 1983 A | 18 luglio | 1983 |
-| [tab]Hong Kong <sup>a</sup> <sup>b</sup> | 1° luglio | 1987 | 1° luglio | 1987 |
-| [tab]Macao <sup>a</sup> <sup>c</sup> | 7 luglio | 1993 | 7 luglio | 1993 |
+| Hong Kong <sup>a</sup> <sup>b</sup> | 1° luglio | 1987 | 1° luglio | 1987 |
+| Macao <sup>a</sup> <sup>c</sup> | 7 luglio | 1993 | 7 luglio | 1993 |
 | Cipro | 31 agosto | 1967 A | 31 agosto | 1967 |
 | Colombia | 1° luglio | 1993 A | 1° luglio | 1993 |
 | Comore | 1° luglio | 1993 A | 1° luglio | 1993 |
@@ -421,8 +415,8 @@ Campo d’applicazione il 2 giugno 2020
 | El Salvador | 7 luglio | 2005 A | 7 luglio | 2005 |
 | Emirati Arabi Uniti | 7 febbraio | 1979 A | 7 febbraio | 1979 |
 | Eritrea | 8 agosto | 1995 A | 8 agosto | 1995 |
-| Eswatini | 15 maggio | 1981 A | 15 maggio | 1981 |
 | Estonia | 18 giugno | 1992 A | 18 giugno | 1992 |
+| Eswatini | 15 maggio | 1981 A | 15 maggio | 1981 |
 | Etiopia | 6 agosto | 1973 A | 6 agosto | 1973 |
 | Figi | 1° luglio | 1997 A | 1° luglio | 1997 |
 | Filippine | 1° ottobre | 1980 A | 1° ottobre | 1980 |
@@ -440,6 +434,7 @@ Campo d’applicazione il 2 giugno 2020
 | Grecia | 10 dicembre | 1951 | 4 novembre | 1952 |
 | Guatemala | 22 febbraio | 1985 A | 22 febbraio | 1985 |
 | Guinea | 30 ottobre | 1991 A | 30 ottobre | 1991 |
+| Guinea equatoriale | 22 dicembre | 2021 A | 22 dicembre | 2021 |
 | Guinea-Bissau | 19 agosto | 2010 A | 19 agosto | 2010 |
 | Guyana | 29 luglio | 1976 A | 29 luglio | 1976 |
 | Haiti | 31 gennaio | 1958 A | 31 gennaio | 1958 |

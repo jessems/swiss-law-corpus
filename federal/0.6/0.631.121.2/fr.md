@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convention du 15 décembre 1950 portant création d'un conseil de coopération douanière (avec annexe et protocole)"
 lang: "fr"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20200602/fr/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20200602-fr-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20220201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>portant création d’un conseil de coopération douanière
 
 Conclue à Bruxelles le 15 décembre 1950<br>Approuvée par l’Assemblée fédérale le 18 juin 1952[^1]<br>Instrument d’adhésion déposé par la Suisse le 19 décembre 1952<br>Entrée en vigueur pour la Suisse le 19 décembre 1952
 
-(Etat le 2 juin 2020)
+(Etat le 1<sup>er</sup> février 2022)
 
 Les Gouvernements signataires de la présente Convention,
 
@@ -355,7 +355,11 @@ Fait à Bruxelles, le 15 décembre 1950 en langue française et en langue anglai
 
 (Suivent les signatures)
 
-Champ d’application le 2 juin 2020
+Champ d’application le 1
+
+er
+
+février 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -430,6 +434,7 @@ Champ d’application le 2 juin 2020
 | Grèce | 10 décembre | 1951 | 4 novembre | 1952 |
 | Guatemala | 22 février | 1985 A | 22 février | 1985 |
 | Guinée | 30 octobre | 1991 A | 30 octobre | 1991 |
+| Guinée équatoriale | 22 décembre | 2021 A | 22 décembre | 2021 |
 | Guinée-Bissau | 19 août | 2010 A | 19 août | 2010 |
 | Guyana | 29 juillet | 1976 A | 29 juillet | 1976 |
 | Haïti | 31 janvier | 1958 A | 31 janvier | 1958 |
