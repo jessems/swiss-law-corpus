@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.52"
 title: "Reglement über die Beförderung im 2. Ausbildungsjahr der Fachangestellten Gesundheit"
 lang: "de"
-version: "2004-07-06"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.52/versions/5484/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.52/versions/7408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5077"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Beförderung im 2. Ausbildungsjahr der Fachangestellten Gesundheit
 
-vom 06.07.2004 (Fassung in Kraft getreten am 06.07.2004)
+vom 06.07.2004 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -150,7 +150,7 @@ Die betreffenden Lernenden sind verpflichtet, während der ersten vierzehn Tage 
 
 <sup>1</sup> Jeder Entscheid, der gegen eine Lernende oder einen Lernenden getroffen wurde, kann innert zehn Tagen nach Mitteilung bei der Direktion mit Einsprache angefochten werden.
 
-<sup>2</sup> Gegen jeden Einspracheentscheid kann innert zehn Tagen nach Mitteilung bei der Direktion für Erziehung, Kultur und Sport Beschwerde eingereicht werden.
+<sup>2</sup> Gegen jeden Einspracheentscheid kann innert zehn Tagen nach Mitteilung bei der Direktion für Bildung und kulturelle Angelegenheiten Beschwerde eingereicht werden.
 
 # 7 Schlussbestimmung
 
@@ -165,9 +165,11 @@ Die betreffenden Lernenden sind verpflichtet, während der ersten vierzehn Tage 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 06.07.2004 | Erlass | Grunderlass | 06.07.2004 | 2004_089 |
+| 01.04.2022 | Art. 8 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.07.2004 | 06.07.2004 | 2004_089 |
+| Art. 8 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
