@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "420.24"
-title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
+title: "Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6994/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/8019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "lexwork"
 ---
 
 420.24
 
-Règlement relatif au personnel enseignant dépendant de la Direction de l'économie et de l'emploi
+Règlement relatif au personnel enseignant dépendant de la Direction de l'économie, de l'emploi et de la formation professionnelle
 
-(RPEns DEE)
+(RPEns DEEF)
 
-du 11.10.2011 (version entrée en vigueur le 01.01.2022)
+du 11.10.2011 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 2 Champ d'application
 
-<sup>1</sup> Ce règlement s'applique au personnel enseignant dépendant de la Direction de l'économie et de l'emploi (ci-après: la Direction), soumis à la loi sur le personnel de l'Etat.
+<sup>1</sup> Ce règlement s'applique au personnel enseignant dépendant de la Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: la Direction), soumis à la loi sur le personnel de l'Etat.
 
 <sup>2</sup> Le corps enseignant qui fait partie de la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR), de même que le corps enseignant engagé auprès du Centre de perfectionnement interprofessionnel (CPI), n'est pas soumis à ce règlement.
 
@@ -205,10 +205,10 @@ Arrête:
 
 <sup>2</sup> Dans le cadre de l'enseignement dispensé dans les Ecoles, le temps de travail est réparti dans chacun des champs d'activité selon le degré, le type d'enseignement et les conditions cadres de travail comme il suit:
 
-- a) enseignement: 80–85 %
-- b) suivi des personnes en formation: 5–10 %
-- c) fonctionnement de l'Ecole: 5–10 %
-- d) formation continue: 3–5 %
+- a) enseignement:
+- b) suivi des personnes en formation:
+- c) fonctionnement de l'Ecole:
+- d) formation continue:
 
 ###### Art. 19 Cahier des charges
 
@@ -552,13 +552,17 @@ Arrête:
 | 30.11.2021 | Art. 14 al. 1, d) | abrogé | 01.01.2022 | 2021_159 |
 | 30.11.2021 | Art. 14 al. 1, e) | modifié | 01.01.2022 | 2021_159 |
 | 30.11.2021 | Art. 14 al. 3 | modifié | 01.01.2022 | 2021_159 |
+| 04.03.2022 | Titre de l'acte | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.10.2011 | 01.09.2011 | 2011_098 |
+| Titre de l'acte | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 3 al. 1 | modifié | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 5 | modifié | 24.05.2016 | 01.05.2016 | 2016_077 |
