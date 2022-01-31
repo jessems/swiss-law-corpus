@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "de"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6844/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/7298/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Abschlussprüfungen an Fachmittelschulen
 
 (FMSPR)
 
-vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2021)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Art. 2 Prüfungskommission – Bildung und Befugnisse der Präsidentin oder des Präsidenten
 
-<sup>1</sup> In der FMSF und in der FMS des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet wird.
+<sup>1</sup> In der FMSF und in der FMS des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) bezeichnet wird.
 
 <sup>2</sup> Die Präsidentin oder der Präsident der Prüfungskommission:
 
@@ -249,7 +249,7 @@ beschliesst:
 
 <sup>1</sup> Der FMS-Ausweis enthält folgende Angaben:
 
-- a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Erziehung, Kultur und Sport des Kantons Freiburg»;
+- a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Bildung und kulturelle Angelegenheiten des Kantons Freiburg»;
 - b) die Bezeichnung der Schule, also entweder Fachmittelschule Freiburg oder FMS des Kollegiums des Südens;
 - c) den genauen Vermerk «entsprechend den erzielten Resultaten und gemäss dem Reglement über die Abschlussprüfungen an Fachmittelschulen»;
 - d) die Angabe des gewählten Berufsfeldes;
@@ -466,6 +466,8 @@ beschliesst:
 | 07.01.2020 | Art. A1-3 | eingefügt | 01.08.2020 | 2020_004 |
 | 26.05.2021 | Art. 8 | aufgehoben | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 9 | aufgehoben | 01.08.2021 | 2021_056 |
+| 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 33 Abs. 1, a) | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -475,6 +477,7 @@ beschliesst:
 | Art. 1 Abs. 2 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 2 | Titel geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 2 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 Abs. 2, b) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 2 Abs. 2, c) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 3 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
@@ -504,6 +507,7 @@ beschliesst:
 | Art. 24 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 24 Abs. 6 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 24 Abs. 8 | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 Abs. 1, a) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 33 Abs. 1, b) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 33 Abs. 1, c) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 33 Abs. 1, d) | geändert | 07.01.2020 | 01.08.2020 | 2020_004 |

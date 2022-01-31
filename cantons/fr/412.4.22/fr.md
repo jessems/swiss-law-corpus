@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/6844/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.22/versions/7298/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les examens de certificat de culture générale
 
 (RCCG)
 
-du 10.06.2008 (version entrée en vigueur le 01.08.2021)
+du 10.06.2008 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 ###### Art. 2 Jury des examens – Constitution et compétences du président ou de la présidente
 
-<sup>1</sup> A l'ECGF et à l'ECG du Collège du Sud est constitué un jury des examens dont le président ou la présidente est désigné‑e par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>1</sup> A l'ECGF et à l'ECG du Collège du Sud est constitué un jury des examens dont le président ou la présidente est désigné‑e par la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 <sup>2</sup> Le président ou la présidente du jury:
 
@@ -249,7 +249,7 @@ Arrête:
 
 <sup>1</sup> Le certificat ECG porte les indications suivantes:
 
-- a) la dénomination du canton, soit la mention: «Direction de l'instruction publique, de la culture et du sport du canton de Fribourg»;
+- a) la dénomination du canton, soit la mention: «Direction de la formation et des affaires culturelles du canton de Fribourg»;
 - b) la dénomination de l'école, soit Ecole de culture générale de Fribourg ou Collège du Sud;
 - c) la précision «sur la base des résultats obtenus et conformément au règlement concernant les examens de certificat ECG»;
 - d) l'indication du domaine professionnel choisi;
@@ -466,6 +466,8 @@ Arrête:
 | 07.01.2020 | Art. A1-3 | introduit | 01.08.2020 | 2020_004 |
 | 26.05.2021 | Art. 8 | abrogé | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 9 | abrogé | 01.08.2021 | 2021_056 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 33 al. 1, a) | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -475,6 +477,7 @@ Arrête:
 | Art. 1 al. 2 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 2 | titre modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 2 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 al. 2, b) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 2 al. 2, c) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 3 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
@@ -504,6 +507,7 @@ Arrête:
 | Art. 24 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 24 al. 6 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 24 al. 8 | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
+| Art. 33 al. 1, a) | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 33 al. 1, b) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 33 al. 1, c) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
 | Art. 33 al. 1, d) | modifié | 07.01.2020 | 01.08.2020 | 2020_004 |
