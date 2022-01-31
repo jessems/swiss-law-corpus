@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.10.51"
 title: "Beschluss zur Genehmigung der interkantonalen Vereinbarung über die Ausbildung in Berufen des Gesundheitswesens (medizinische Berufe ausgenommen) und ihre Finanzierung sowie der Anhänge zu dieser Vereinbarung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.10.51/versions/5480/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.10.51/versions/7406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4817"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté approuvant la convention intercantonale concernant la formation aux professions de la santé (professions médicales exceptées) et son financement ainsi que ses annexes
 
-du 12.07.1996 (version entrée en vigueur le 01.01.2003)
+du 12.07.1996 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -61,7 +61,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport désigne le représentant du canton de Fribourg dans l'organe intercantonal de coordination, conformément à l'article 21 de la convention intercantonale du 4 mars 1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement.
+<sup>1</sup> La Direction de la formation et des affaires culturelles désigne le représentant du canton de Fribourg dans l'organe intercantonal de coordination, conformément à l'article 21 de la convention intercantonale du 4 mars 1996 concernant la formation aux professions de la santé (professions médicales exceptées) et son financement.
 
 <sup>2</sup> Elle se prononce sur la modification des listes des formations, des écoles et des centres de formation et des programmes, en application de l'article 9 de la convention précitée.
 
@@ -87,6 +87,7 @@ BL/AGS 1996 f 331 / d 334
 |---|---|---|---|---|
 | 12.07.1996 | Acte | acte de base | 01.01.1996 | BL/AGS 1996 f 331 / d 334 |
 | 08.04.2003 | Art. 2 | modifié | 01.01.2003 | 2003_054 |
+| 01.04.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -94,3 +95,4 @@ BL/AGS 1996 f 331 / d 334
 |---|---|---|---|---|
 | Acte | acte de base | 12.07.1996 | 01.01.1996 | BL/AGS 1996 f 331 / d 334 |
 | Art. 2 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |

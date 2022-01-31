@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.10.51"
 title: "Beschluss zur Genehmigung der interkantonalen Vereinbarung über die Ausbildung in Berufen des Gesundheitswesens (medizinische Berufe ausgenommen) und ihre Finanzierung sowie der Anhänge zu dieser Vereinbarung"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.10.51/versions/5480/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.10.51/versions/7406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4817"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss zur Genehmigung der interkantonalen Vereinbarung über die Ausbildung in Berufen des Gesundheitswesens (medizinische Berufe ausgenommen) und ihre Finanzierung sowie der Anhänge zu dieser Vereinbarung
 
-vom 12.07.1996 (Fassung in Kraft getreten am 01.01.2003)
+vom 12.07.1996 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Direktion für Erziehung, Kultur und Sport bezeichnet den Vertreter des Kantons Freiburg in der interkantonalen Koordinationsstelle gemäss dem Artikel 21 der interkantonalen Vereinbarung vom 4. März 1996 über die Ausbildung in Berufen des Gesundheitswesens (medizinische Berufe ausgenommen) und ihre Finanzierung.
+<sup>1</sup> Die Direktion für Bildung und kulturelle Angelegenheiten bezeichnet den Vertreter des Kantons Freiburg in der interkantonalen Koordinationsstelle gemäss dem Artikel 21 der interkantonalen Vereinbarung vom 4. März 1996 über die Ausbildung in Berufen des Gesundheitswesens (medizinische Berufe ausgenommen) und ihre Finanzierung.
 
 <sup>2</sup> In Anwendung von Artikel 9 dieser Vereinbarung äussert sie sich zu Änderungen der Listen der Ausbildungen, Schulen, Ausbildungszentren und Programme.
 
@@ -87,6 +87,7 @@ BL/AGS 1996 f 331 / d 334
 |---|---|---|---|---|
 | 12.07.1996 | Erlass | Grunderlass | 01.01.1996 | BL/AGS 1996 f 331 / d 334 |
 | 08.04.2003 | Art. 2 | geändert | 01.01.2003 | 2003_054 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -94,3 +95,4 @@ BL/AGS 1996 f 331 / d 334
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.07.1996 | 01.01.1996 | BL/AGS 1996 f 331 / d 334 |
 | Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
