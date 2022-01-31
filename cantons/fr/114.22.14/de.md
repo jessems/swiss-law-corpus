@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.14"
 title: "Verordnung über die Bekämpfung des Menschenhandels"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/6078/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/7233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6293"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Bekämpfung des Menschenhandels
 
-vom 18.12.2007 (Fassung in Kraft getreten am 01.07.2019)
+vom 18.12.2007 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,11 +47,11 @@ beschliesst:
 - d) die Staatsanwaltschaft;
 - e) die Opferhilfe-Beratungsstellen.
 
-<sup>2</sup> Erweist es sich für eine wirksame Bekämpfung des Menschenhandels als nötig, so nimmt die Sicherheits- und Justizdirektion mit der Zustimmung der genannten Organe weitere interessierte Stellen in den Mechanismus auf.
+<sup>2</sup> Erweist es sich für eine wirksame Bekämpfung des Menschenhandels als nötig, so nimmt die Sicherheits-, Justiz- und Sportdirektion mit der Zustimmung der genannten Organe weitere interessierte Stellen in den Mechanismus auf.
 
 ###### Art. 3
 
-<sup>1</sup> Die am Mechanismus beteiligten Organe erstatten dem Staatsrat über die Sicherheits- und Justizdirektion alljährlich einen Bericht über die erzielten Ergebnisse. Wenn nötig schlagen sie bei dieser Gelegenheit Anpassungen des Mechanismus vor.
+<sup>1</sup> Die am Mechanismus beteiligten Organe erstatten dem Staatsrat über die Sicherheits-, Justiz- und Sportdirektion alljährlich einen Bericht über die erzielten Ergebnisse. Wenn nötig schlagen sie bei dieser Gelegenheit Anpassungen des Mechanismus vor.
 
 ###### Art. 4
 
@@ -66,6 +66,8 @@ beschliesst:
 | 18.12.2007 | Erlass | Grunderlass | 01.01.2008 | 2007_140 |
 | 30.11.2010 | Art. 2 | geändert | 01.01.2011 | 2010_153 |
 | 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 18.02.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -74,3 +76,5 @@ beschliesst:
 | Erlass | Grunderlass | 18.12.2007 | 01.01.2008 | 2007_140 |
 | Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
 | Art. 2 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 2 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
