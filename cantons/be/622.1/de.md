@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207284/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Finanzkontrolle (Kantonales Finanzkontrollgesetz, KFKG)
-vom 01.12.1999 (Stand 01.07.2021)
+vom 01.12.1999 (Stand 01.02.2022)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -66,9 +66,9 @@ Sie bildet eine selbstständige Organisationseinheit innerhalb der Verwaltung.
 Art. 5
 Leitung
 1
-Der Regierungsrat ernennt nach Anhören der Finanzkommission des Grossen
-Rates eine Person mit Revisionsfachkenntnissen als Vorsteherin oder Vorsteher der Finanzkontrolle auf eine Amtsdauer von vier Jahren. Die Ernennung
-bedarf der Bestätigung durch den Grossen Rat. *
+Der Regierungsrat ernennt nach Anhören der Finanzkommission des
+Grossen Rates eine Person mit Revisionsfachkenntnissen als Vorsteherin oder
+Vorsteher der Finanzkontrolle auf eine Amtsdauer von vier Jahren. Die Ernennung bedarf der Bestätigung durch den Grossen Rat. *
 2
 
 Die Bestimmungen des Personalgesetzes vom 16. September 2004 (PG 1))
@@ -176,27 +176,21 @@ Kontrollbereich
 1
 Der Aufsicht der Finanzkontrolle unterliegen
 a
-b*
-c
-d
-e
-
 die kantonale Verwaltung,
-die Gerichtsbehörden und die Staatsanwaltschaft,
+b * die Gerichtsbehörden und die Staatsanwaltschaft,
+c
 die kantonalen Anstalten, sofern die besondere Gesetzgebung keine
 andere Bestimmung enthält,
+d
 Organisationen und Personen ausserhalb der kantonalen Verwaltung, denen der Kanton öffentliche Aufgaben übertragen hat,
+e
 Organisationen und Personen, die kantonale Leistungen empfangen.
-
 Art. 15
 Kernaufgaben
 1
 Die Kernaufgaben der Finanzkontrolle sind die
-a*
-b*
-
-Prüfung der Jahresrechnung,
-Prüfung der Rechnungsführung und Rechnungslegung sowie der Haushaltsführung der Organisationseinheiten (Dienststellenrevision),
+a * Prüfung der Jahresrechnung,
+b * Prüfung der Rechnungsführung und Rechnungslegung sowie der Haushaltsführung der Organisationseinheiten (Dienststellenrevision),
 c
 Prüfung von Planungs- und Bauleistungen im Zusammenhang mit der
 kantonalen Bautätigkeit (Baurevision),
@@ -234,9 +228,7 @@ Sonderprüfungen erfolgen durch die Finanzkontrolle oder Dritte.
 
 Sie erfolgen *
 
-a*
-
-auf Anordnung der Finanzkommission, der Geschäftsprüfungskommission, der Justizkommission, des Regierungsrates oder der Justizleitung,
+a * auf Anordnung der Finanzkommission, der Geschäftsprüfungskommission, der Justizkommission, des Regierungsrates oder der Justizleitung,
 b
 auf Antrag einer Direktion, der Staatskanzlei, der obersten Gerichte oder
 der Generalstaatsanwaltschaft.
@@ -281,6 +273,10 @@ Es besteht kein Anspruch auf Abklärung des gemeldeten Sachverhalts.
 
 Die Meldestelle behandelt die Meldungen vertraulich. Ohne Einverständnis
 der meldenden Mitarbeiterin oder des meldenden Mitarbeiters gibt sie keine Informationen zu deren oder dessen Person bekannt.
+5
+
+Im Einvernehmen mit der Finanzkontrolle kann der Regierungsrat durch Verordnung vorsehen, dass die Finanzkontrolle Aufgaben gemäss Absatz 1 auch
+für die Mitarbeiterinnen und Mitarbeiter anderer Behörden wahrnimmt. *
 
 6 Geschäftsverkehr
 Art. 18
@@ -310,18 +306,11 @@ Wem bei einer Prüfung ein pflichtwidriges Verhalten vorgeworfen wird, kann
 a
 b
 
+1)
+
 in die sie oder ihn betreffenden Akten Einsicht nehmen, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen, und
 sich vor Abschluss der Prüfung zu den sie oder ihn betreffenden Punkten
 äussern.
-
-Art. 20
-Dokumentation
-1
-Die Staatskanzlei stellt der Finanzkontrolle alle Beschlüsse des Volkes, des
-Grossen Rates und des Regierungsrates zu, welche die Haushaltsführung
-betreffen.
-
-1)
 
 Entspricht dem bisherigen Absatz 2
 
@@ -329,6 +318,12 @@ Entspricht dem bisherigen Absatz 2
 
 622.1
 
+Art. 20
+Dokumentation
+1
+Die Staatskanzlei stellt der Finanzkontrolle alle Beschlüsse des Volkes, des
+Grossen Rates und des Regierungsrates zu, welche die Haushaltsführung
+betreffen.
 Art. 21 *
 Geschäftsverkehr mit dem Regierungsrat und der Justizleitung
 1
@@ -365,6 +360,10 @@ Tätigkeitsbericht
 1
 Die Finanzkontrolle erstattet dem Grossen Rat und dem Regierungsrat jährlich einen Bericht über ihre Tätigkeit.
 
+622.1
+
+8
+
 7 Berichterstattung und Beanstandungen
 7.1 Berichterstattung
 Art. 24 *
@@ -372,11 +371,6 @@ Art. 24 *
 Die Finanzkontrolle teilt der geprüften Stelle und der betroffenen Direktion,
 der Staatskanzlei, den obersten Gerichten, der Generalstaatsanwaltschaft oder
 der betroffenen kantonalen Anstalt die Ergebnisse ihrer Prüfung schriftlich mit.
-
-622.1
-
-8
-
 2
 
 Bei der Prüfung von Organisationen und Personen ausserhalb der kantonalen
@@ -409,17 +403,16 @@ sie betreffenden wesentlichen Ergebnisse mitgeteilt. *
 Bestehen Hinweise auf strafbare Handlungen, meldet die Finanzkontrolle diese der zuständigen Direktion, der Staatskanzlei oder der Justizleitung. Wird die
 zuständige Direktion, die Staatskanzlei oder die Justizleitung nicht innert angemessener Frist tätig, kann die Finanzkontrolle direkt an die für die Strafverfolgung zuständige Gerichtsbehörde gelangen. Sie informiert darüber den Regierungsrat, die Finanzkommission und die Justizkommission, soweit diese betroffen ist. *
 
+9
+
+622.1
+
 7.2 Verfahren bei Beanstandungen
 Art. 25
 Geringfügige Beanstandungen
 1
 Mängel und Fehler von geringer Bedeutung, die nicht bereits im Rahmen der
 Prüfung behoben werden können, sind innert einer von der Finanzkontrolle anzusetzenden Frist zu beheben. Die geprüfte Stelle meldet den Vollzug der Finanzkontrolle schriftlich vor Ablauf dieser Frist.
-
-9
-
-622.1
-
 Art. 26
 Wesentliche Beanstandungen
 1
@@ -447,31 +440,25 @@ Akteneinsicht
 1
 Die Akten und die Berichterstattung der Finanzkontrolle sowie die Akten des
 Verfahrens bei Beanstandungen sind nicht öffentlich.
-2
 
-Öffentlich sind
-
-a*
-b*
-c
-d*
 1)
-2)
-
-die Zusammenfassung über das Ergebnis der Prüfung der Jahresrechnung,
-…
-die Akten der Finanzkontrolle, die nicht die Finanzaufsicht betreffen, unter
-Vorbehalt von Artikel 27 ff. des Gesetzes vom 2. November 1993 über die
-Information der Bevölkerung2) (Informationsgesetz, IG),
-der jährliche Tätigkeitsbericht.
 
 BSG 155.21
-BSG 107.1
 
 622.1
+2
 
 10
 
+Öffentlich sind
+
+a * die Zusammenfassung über das Ergebnis der Prüfung der Jahresrechnung,
+b* …
+c
+die Akten der Finanzkontrolle, die nicht die Finanzaufsicht betreffen, unter
+Vorbehalt von Artikel 27 ff. des Gesetzes vom 2. November 1993 über die
+Information der Bevölkerung1) (Informationsgesetz, IG),
+d * der jährliche Tätigkeitsbericht.
 Art. 29 *
 Information
 1
@@ -491,14 +478,36 @@ Folgende Erlasse werden geändert:
 5.
 6.
 
+1)
+2)
+3)
+4)
+
+5)
+6)
+7)
+
 Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz;
-GRG)1)
+GRG)2)
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG) 2)
-Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG)3)
-Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)4)
-Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)5)
-Lotteriegesetz vom 4. Mai 19936)
+und der Verwaltung (Organisationsgesetz, OrG)3)
+Gesetz vom 10. November 1987 über den Finanzhaushalt (Finanzhaushaltgesetz, FHG)4)
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Altersund Hinterlassenenversicherung (EG AHVG)5)
+Einführungsgesetz vom 23. Juni 1993 zum Bundesgesetz über die Invalidenversicherung (EG IVG)6)
+Lotteriegesetz vom 4. Mai 19937)
+
+BSG 107.1
+Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+BSG 152.01
+Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
+620.0
+BSG 841.11
+BSG 841.21
+BSG 935.52
+
+11
+
+622.1
 
 Art. 31
 Inkrafttreten
@@ -509,26 +518,8 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. Die Inkraftsetzung 
 Der Regierungsrat legt für jede Anstalt den Zeitpunkt fest, ab welchem die
 Prüfung im Sinne von Artikel 15 Absatz 1 Buchstabe e durch die Finanzkontrolle erfolgt.
 
-1)
-2)
-3)
-
-4)
-5)
-6)
-
-Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
-BSG 152.01
-Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
-620.0
-BSG 841.11
-BSG 841.21
-BSG 935.52
-
-11
 Bern, 1. Dezember 1999
 
-622.1
 Im Namen des Grossen Rates
 Der Präsident: Neuenschwander
 Der Vizestaatsschreiber: Krähenbühl
@@ -545,8 +536,8 @@ Rat (Grossratsgesetz; GRG).
 RRB 3358 vom 1. November 2000:
 Gestützt auf die vorangehenden Ausführungen und auf Artikel 31 Absatz 1
 KFKG beschliesst der Regierungsrat:
-1. Auf den 1. Januar 2001 werden mit Ausnahme der nachfolgend unter Ziffer 2
-und 3 erwähnten Bestimmungen alle noch nicht in Kraft gesetzten Artikel des
+1. Auf den 1. Januar 2001 werden mit Ausnahme der nachfolgend unter Ziffer
+2 und 3 erwähnten Bestimmungen alle noch nicht in Kraft gesetzten Artikel des
 KFKG in Kraft gesetzt.
 2. Auf den 1. Januar 2002 wird in Kraft gesetzt: Artikel 8 Absatz 3 KFKG.
 3. Nicht in Kraft gesetzt wird die nachfolgende Bestimmung: Artikel 30, Ziffer 5.
@@ -806,6 +797,7 @@ Beschluss
 17.03.2014
 07.04.2021
 07.04.2021
+08.06.2021
 
 622.1
 Inkrafttreten
@@ -835,6 +827,7 @@ Inkrafttreten
 01.09.2014
 01.07.2021
 01.07.2021
+01.02.2022
 
 Element
 Art. 10 Abs. 3
@@ -863,6 +856,7 @@ Art. 24
 Art. 28 Abs. 2, d
 Art. 27 Abs. 2
 Art. 27 Abs. 3
+Art. 17a Abs. 5
 
 Änderung
 geändert
@@ -891,6 +885,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 BAG-Fundstelle
 09-86
@@ -919,6 +914,7 @@ BAG-Fundstelle
 14-71
 21-033
 21-033
+21-109
 
 622.1
 
@@ -963,10 +959,10 @@ Art. 16a Abs. 3
 Art. 17
 Art. 17
 Art. 17a
+Art. 17a Abs. 5
 Art. 19 Abs. 2
 Art. 19a
 Art. 21
-Art. 22
 Art. 22
 
 Beschluss
@@ -1007,11 +1003,11 @@ Beschluss
 09.02.2004
 17.03.2014
 17.03.2014
+08.06.2021
 17.03.2014
 04.06.2007
 17.03.2014
 09.02.2004
-17.03.2014
 
 Inkrafttreten
 01.06.2000
@@ -1051,11 +1047,11 @@ Inkrafttreten
 01.09.2004
 01.09.2014
 01.09.2014
+01.02.2022
 01.09.2014
 01.01.2008
 01.09.2014
 01.09.2004
-01.09.2014
 
 Änderung
 Erstfassung
@@ -1095,9 +1091,9 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 
@@ -1139,14 +1135,15 @@ BAG-Fundstelle
 04-48
 14-71
 14-71
+21-109
 14-71
 07-137
 14-71
 04-48
-14-71
 
 15
 Element
+Art. 22
 Art. 22 Abs. 1
 Art. 22a
 Art. 22a Abs. 2
@@ -1176,6 +1173,7 @@ Art. 29 Abs. 1
 
 622.1
 Beschluss
+17.03.2014
 04.06.2013
 04.06.2007
 19.01.2009
@@ -1204,6 +1202,7 @@ Beschluss
 19.01.2009
 
 Inkrafttreten
+01.09.2014
 01.06.2014
 01.01.2008
 01.06.2010
@@ -1233,6 +1232,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1260,6 +1260,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+14-71
 13-86
 07-137
 09-86
