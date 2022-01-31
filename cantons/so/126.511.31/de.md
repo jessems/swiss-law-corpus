@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208983/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213661/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. Oktober 2021)
+Vom 23. September 2002 (Stand 1. Februar 2022)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
@@ -353,10 +353,17 @@ Anhang 1
 
 Anhang 2
 
+30.11.2021
+
+01.02.2022
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -393,6 +400,7 @@ GS 2021, 5
 GS 2021, 12
 GS 2021, 24
 GS 2021, 24
+GS 2021, 55
 
 5
 
@@ -512,12 +520,19 @@ Anhang 2
 
 01.10.2021
 
+Anhang 2
+
+30.11.2021
+
+01.02.2022
+
 6
 
 Änderung
 aufgehoben
 totalrevidiert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -554,6 +569,7 @@ GS 2016, 29
 GS 2020, 34
 GS 2021, 5
 GS 2021, 24
+GS 2021, 55
 
 126.511.31
 Anhang 11)
@@ -1019,24 +1035,14 @@ bis 5000
 
 Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
 kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
-)
-
-1
-
-)
-)
-)
-5
-)
-6
-)
-7
-)
-8
-)
-2
-3
-4
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
 2
 
@@ -1062,9 +1068,11 @@ Für die Teilnahme am obligatorischen Expertenkurs (Taggeld)
 3804)
 
 Beschwerdekommission der Berufsbildung
-Präsident oder Präsidentin: pro Beschwerdefall
+Mitglieder5): pro Beschwerdefall
+Mitglieder: für das Aktenstudium, pro Sitzung6)
 
 105
+200
 
 Berufsmaturitätsprüfungen
 Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
@@ -1074,23 +1082,29 @@ Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
 
 Maturitätsprüfungen
 Ressortleitende der Maturitätskommission: für Arbeiten ausserhalb
-der Sitzungen; pauschal jährlich5)
+der Sitzungen; pauschal jährlich7)
 Fachexperten oder Fachexpertinnen: insbesondere für Genehmigung
 der mündlichen und mündlich-praktischen Prüfungsaufgaben, Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht
 verfassen über Prüfungsverlauf, Prüfungsevaluation, Schulbesuche
-und Besprechungen; pro Stunde6)
+und Besprechungen; pro Stunde8)
 
 2‘000
 
 40
 
-…7 )
+…)
+9
 
 Finanzdepartement
-...8)
+...10)
 Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
 Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
 Mitglieder: für die Vorbereitung der mündlichen Prüfung
+
+Franken
+
+320
+75
 
 )
 )
@@ -1103,27 +1117,25 @@ Mitglieder: für die Vorbereitung der mündlichen Prüfung
 )
 7
 )
-1
-2
-3
-
+8
+)
+9
 )
 
-8
-
-Franken
-
-320
-75
-
 Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
 Fassung vom 22. Juni 2020.
+Fassung vom 30. November 2021.
+Fassung vom 30. November 2021.
 Eingefügt am 25. Februar 2013.
 Fassung vom 25. Februar 2013.
 Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
-Abschnitt Pensionskasse aufgehoben am 13. September 2016.
+10
+) Abschnitt Pensionskasse aufgehoben am 13. September 2016.
+1
+2
+3
 
 3
 
