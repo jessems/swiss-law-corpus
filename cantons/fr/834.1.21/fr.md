@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.21"
 title: "Reglement über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.21/versions/7369/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.21/versions/7422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les institutions spécialisées et les familles d'accueil profess
 
 (RIFAP)
 
-du 16.12.2019 (version entrée en vigueur le 01.01.2020)
+du 16.12.2019 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,7 +35,7 @@ Arrête:
 
 <sup>1</sup> Sauf mention contraire du présent règlement, les compétences attribuées à une Direction sont exercées:
 
-- a) par la Direction de l'instruction publique, de la culture et du sport dans le domaine de la pédagogie spécialisée (ci-après: la DICS);
+- a) par la Direction de la formation et des affaires culturelles dans le domaine de la pédagogie spécialisée (ci-après: la DFAC);
 - b) par la Direction de la santé et des affaires sociales (ci-après: la DSAS) dans les autres domaines.
 
 ###### Art. 2 Services
@@ -109,7 +109,7 @@ Arrête:
 
 <sup>2</sup> Elle est composée de onze à treize membres représentant, en particulier, les Directions et services compétents, l'Administration des finances, les communes, l'association faîtière des institutions spécialisées (INFRI) ainsi que d'autres prestataires de services.
 
-<sup>3</sup> Elle est présidée par le conseiller ou la conseillère d'Etat en charge de la DSAS, et la vice-présidence est assurée par le conseiller ou la conseillère d'Etat en charge de la DICS.
+<sup>3</sup> Elle est présidée par le conseiller ou la conseillère d'Etat en charge de la DSAS, et la vice-présidence est assurée par le conseiller ou la conseillère d'Etat en charge de la DFAC.
 
 ## 2.3 Autorisation d'exploiter
 
@@ -593,9 +593,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.12.2019 | Acte | acte de base | 01.01.2020 | 2019_105 |
+| 01.04.2022 | Art. 1 al. 1, a) | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 8 al. 3 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.12.2019 | 01.01.2020 | 2019_105 |
+| Art. 1 al. 1, a) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 8 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |

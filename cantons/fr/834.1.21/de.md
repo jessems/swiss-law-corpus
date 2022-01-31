@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.21"
 title: "Reglement über die sonder- und sozialpädagogischen Institutionen und die professionellen Pflegefamilien"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.21/versions/7369/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.1.21/versions/7422/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die sonder- und sozialpädagogischen Institutionen und die profe
 
 (SIPR)
 
-vom 16.12.2019 (Fassung in Kraft getreten am 01.01.2020)
+vom 16.12.2019 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>1</sup> Sofern in diesem Reglement nicht anders vermerkt gilt auf Direktionsstufe folgende Zuständigkeitsregelung:
 
-- a) Direktion für Erziehung, Kultur und Sport (EKSD): Bereich sonderpädagogischer Schulunterricht;
+- a) Direktion für Bildung und kulturelle Angelegenheiten (BKAD): Bereich sonderpädagogischer Schulunterricht;
 - b) Direktion für Gesundheit und Soziales (GSD): alle übrigen Bereiche.
 
 ###### Art. 2 Ämter
@@ -109,7 +109,7 @@ beschliesst:
 
 <sup>2</sup> Sie besteht aus elf bis dreizehn Vertreterinnen und Vertretern, insbesondere der zuständigen Direktionen und Ämter, der Finanzverwaltung, der Gemeinden, der Dachorganisation der sonder- und sozialpädagogischen Institutionen (INFRI) und anderer Leistungserbringenden.
 
-<sup>3</sup> Die oder der für die GSD verantwortliche Staatsrätin oder Staatsrat übt das Präsidium, die oder der für die EKSD verantwortliche Staatsrätin oder Staatsrat übt das Vizepräsidium aus.
+<sup>3</sup> Die oder der für die GSD verantwortliche Staatsrätin oder Staatsrat übt das Präsidium, die oder der für die BKAD verantwortliche Staatsrätin oder Staatsrat übt das Vizepräsidium aus.
 
 ## 2.3 Betriebsbewilligung
 
@@ -593,9 +593,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.12.2019 | Erlass | Grunderlass | 01.01.2020 | 2019_105 |
+| 01.04.2022 | Art. 1 Abs. 1, a) | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 8 Abs. 3 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.12.2019 | 01.01.2020 | 2019_105 |
+| Art. 1 Abs. 1, a) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 8 Abs. 3 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
