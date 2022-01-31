@@ -3,385 +3,184 @@ jurisdiction: "FR"
 number: "411.0.71"
 title: "Beschluss über die Verkehrserziehung in der Schule"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/23470/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.71/versions/7287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5331"
-format: "pdf"
+format: "lexwork"
 ---
 
 411.0.71
+
 Beschluss über die Verkehrserziehung in der Schule
-vom 24.08.1993 (Fassung in Kraft getreten am 01.07.2017)
+
+vom 24.08.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Schulgesetz vom 23. Mai 1985;
+
 gestützt auf das Einführungsgesetz vom 19. September 1985 zum Bundesgesetz über die Berufsbildung;
+
 gestützt auf das Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr;
+
 gestützt auf das Gesetz vom 15. November 1990 über die Kantonspolizei;
-auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten, der
-Justiz-, Polizei- und Militärdirektion sowie der Volkswirtschafts-, Verkehrsund Energiedirektion,
+
+auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten, der Justiz-, Polizei- und Militärdirektion sowie der Volkswirtschafts-, Verkehrs- und Energiedirektion,
 
 beschliesst:
-Art. 1
-Inhalt und Zweck
-1
-Dieser Beschluss legt die Grundsätze und den Umfang der Verkehrserzie hung fest und bezeichnet die zuständigen Organe.
-2
-Er bezweckt:
-a) eine angemessene Verkehrserziehung der Schüler zu gewährleisten;
-b) in ihnen ein Verhalten zu wecken und zu fördern, das auf die Vorbeu gung von Gefahren auf den Strassen und den Schutz der Umwelt ausgerichtet ist;
-c) den Verantwortungssinn der Jugendlichen als Lenker zu fördern.
-Art. 2
-Grundsatz des Unterrichts
-1
-Der Unterricht in Verkehrserziehung ist in der Primarschule Bestandteil
-des Lehrplans.
-2
-In den Orientierungs- und Mittelschulen sowie den Berufsschulen wird der
-Unterricht in Verkehrserziehung entsprechend den von der Direktion für Erziehung, Kultur und Sport oder vom Amt für Berufsbildung festgelegten Erfordernissen erteilt.
 
-1
+###### Art. 1 Inhalt und Zweck
 
-411.0.71
+<sup>1</sup> Dieser Beschluss legt die Grundsätze und den Umfang der Verkehrserziehung fest und bezeichnet die zuständigen Organe.
 
-Verkehrserziehung in der Schule – B
-3
+<sup>2</sup> Er bezweckt:
 
-Die Verkehrserziehung findet während der Unterrichtszeit statt.
+- a) eine angemessene Verkehrserziehung der Schüler zu gewährleisten;
+- b) in ihnen ein Verhalten zu wecken und zu fördern, das auf die Vorbeugung von Gefahren auf den Strassen und den Schutz der Umwelt ausgerichtet ist;
+- c) den Verantwortungssinn der Jugendlichen als Lenker zu fördern.
 
-Art. 3
-Schülerverkehrspatrouillen
-1
-Um die Sicherheit insbesondere der Schüler auf den Strassen zu
-gewährleisten, können Schülerverkehrspatrouillen eingesetzt werden.
-2
-Der Einsatz von Schülerverkehrspatrouillen wird zwischen der Kantonspolizei und der lokalen Schulbehörde abgesprochen. Die Teilnahme ist für die
-Schüler fakultativ.
-3
-Die Ausbildung der Schülerverkehrspatrouillen findet während der Unterrichtszeit statt.
-Art. 4
-Organe – Direktion für Erziehung, Kultur und Sport
-1
-Die Direktion für Erziehung, Kultur und Sport übt die Aufsicht über die
-Verkehrserziehung aus.
-2
-Sie bestimmt, nachdem sie die Kantonspolizei und das Amt für Strassen verkehr und Schifffahrt angehört hat, für die ihr angegliederten Schulen:
-a) das Programm der Verkehrserziehung;
-b) die entsprechenden pädagogischen und didaktischen Lehrmittel;
-c) die für die Verkehrserziehung und die Ausbildung von Schülerverkehrspatrouillen aufzuwendende Zeit.
-Art. 5
-Organe – Amt für Berufsbildung
-1
-Das Amt für Berufsbildung bestimmt für die Berufsschulen nach Anhören
-der Direktorenkonferenz der Berufsschulen, des Amtes für Strassenverkehr
-und Schifffahrt:
-a) das Programm der Verkehrserziehung;
-b) die entsprechenden pädagogischen und didaktischen Lehrmittel;
-c) die für die Verkehrserziehung aufzuwendende Zeit.
-Art. 6
-Organe – Kantonspolizei
-1
-Die Kantonspolizei, die zu diesem Zweck über eine Abteilung für Ver kehrserziehung verfügt, hat folgende Aufgaben:
-a) Sie beteiligt sich und in der Primarschule alljährlich aktiv an den Lektionen in Verkehrserziehung.
-b) Sie erteilt im Rahmen ihrer Verfügbarkeit und auf Verlangen der Direktion für Erziehung, Kultur und Sport den Schülern der Orientierungsschule Lektionen in Verkehrserziehung.
+###### Art. 2 Grundsatz des Unterrichts
 
-2
+<sup>1</sup> Der Unterricht in Verkehrserziehung ist in der Primarschule Bestandteil des Lehrplans.
 
-411.0.71
+<sup>2</sup> In den Orientierungs- und Mittelschulen sowie den Berufsschulen wird der Unterricht in Verkehrserziehung entsprechend den von der Direktion für Bildung und kulturelle Angelegenheiten oder vom Amt für Berufsbildung festgelegten Erfordernissen erteilt.
 
-Verkehrserziehung in der Schule – B
+<sup>3</sup> Die Verkehrserziehung findet während der Unterrichtszeit statt.
 
-c)
+###### Art. 3 Schülerverkehrspatrouillen
 
-Sie stellt in Zusammenarbeit mit der Schulbehörde die Ausbildung
-und Überwachung der Schülerverkehrspatrouillen sicher und legt deren Programm fest.
+<sup>1</sup> Um die Sicherheit insbesondere der Schüler auf den Strassen zu gewährleisten, können Schülerverkehrspatrouillen eingesetzt werden.
 
-Art. 7
-Organe – Amt für Strassenverkehr und Schifffahrt
-1
-Das Amt für Strassenverkehr und Schifffahrt erteilt auf Verlangen des
-Amtes für Berufsbildung Informationskurse und berät die Schüler der Sekundarstufe II und der Berufsschulen.
-Art. 8
+<sup>2</sup> Der Einsatz von Schülerverkehrspatrouillen wird zwischen der Kantonspolizei und der lokalen Schulbehörde abgesprochen. Die Teilnahme ist für die Schüler fakultativ.
 
-Organe – Kommission für Verkehrserziehung
-a) Einsetzung und Zusammensetzung
-1
-Es wird eine Kommission für Verkehrserziehung eingesetzt, die sich aus
-elf Mitgliedern zusammensetzt; diese werden vom Staatsrat ernannt.
-2
-Der Kommission für Verkehrserziehung gehören an:
-a) eine Vertreterin oder ein Vertreter der Schulinspektoren-Konferenz;
-b) eine Vertreterin oder ein Vertreter der Konferenz der Orientierungsschuldirektoren;
-c) eine Vertreterin oder ein Vertreter der Primarschullehrkräfte;
-cbis ) eine Vertreterin oder ein Vertreter der Konferenz der Rektoren und Direktoren der Schulen der Sekundarstufe II;
-d) eine Vertreterin oder ein Vertreter des Amts für Berufsbildung;
-e) die Chefin oder der Chef der Sektion Analyse, Prävention und Verkehrserziehung bei der Verkehrspolizei;
-f)
-eine Vertreterin oder ein Vertreter des Amts für Strassenverkehr und
-Schifffahrt;
-g) eine Vertreterin oder ein Vertreter des Amts für Mobilität;
-h) eine Vertreterin oder ein Vertreter des Verbands der Elternvereine;
-i)
-eine Vertreterin oder ein Vertreter des Freiburger Gemeindeverbands;
-j)
-eine Vertreterin oder ein Vertreter der Strassenverkehrsverbände.
-3
-Die Kommission konstituiert sich selbst; die Präsidentin oder der Präsident
-kann jedoch nicht unter den Personen nach Absatz 2 Bst. a–g gewählt werden.
-4
-Sie ist der Direktion für Erziehung, Kultur und Sport administrativ zugewiesen; diese führt das Sekretariat.
+<sup>3</sup> Die Ausbildung der Schülerverkehrspatrouillen findet während der Unterrichtszeit statt.
 
-3
+###### Art. 4 Organe – Direktion für Bildung und kulturelle Angelegenheiten
 
-411.0.71
+<sup>1</sup> Die Direktion für Bildung und kulturelle Angelegenheiten übt die Aufsicht über die Verkehrserziehung aus.
 
-Verkehrserziehung in der Schule – B
+<sup>2</sup> Sie bestimmt, nachdem sie die Kantonspolizei und das Amt für Strassenverkehr und Schifffahrt angehört hat, für die ihr angegliederten Schulen:
 
-Art. 9
+- a) das Programm der Verkehrserziehung;
+- b) die entsprechenden pädagogischen und didaktischen Lehrmittel;
+- c) die für die Verkehrserziehung und die Ausbildung von Schülerverkehrspatrouillen aufzuwendende Zeit.
 
-Organe – Kommission für Verkehrserziehung
-b) Befugnisse
-1
-Die Kommission für Verkehrserziehung hat die Aufgabe, Stellung zu nehmen:
-a) zum Programm für Verkehrserziehung und zu den Lehrmitteln;
-b) zu Verkehrserziehungsaktionen;
-c) zu allen anderen Fragen, die die Verkehrserziehung betreffen.
-2
-Sie kommt mindestens einmal jährlich zusammen.
-Art. 10
-Inkrafttreten
-1
-Dieser Beschluss tritt am 1. September 1993 in Kraft.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
+###### Art. 5 Organe – Amt für Berufsbildung
 
-4
+<sup>1</sup> Das Amt für Berufsbildung bestimmt für die Berufsschulen nach Anhören der Direktorenkonferenz der Berufsschulen, des Amtes für Strassenverkehr und Schifffahrt:
 
-411.0.71
+- a) das Programm der Verkehrserziehung;
+- b) die entsprechenden pädagogischen und didaktischen Lehrmittel;
+- c) die für die Verkehrserziehung aufzuwendende Zeit.
 
-Verkehrserziehung in der Schule – B
+###### Art. 6 Organe – Kantonspolizei
 
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-24.08.1993
-30.06.1998
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-14.11.2002
-04.02.2003
-04.02.2003
-04.02.2003
-04.02.2003
-03.11.2003
-05.12.2006
-05.12.2006
-05.12.2006
-05.12.2006
-05.12.2006
-09.05.2017
-09.05.2017
-09.05.2017
+<sup>1</sup> Die Kantonspolizei, die zu diesem Zweck über eine Abteilung für Verkehrserziehung verfügt, hat folgende Aufgaben:
 
-Berührtes Element
-Erlass
-Art. 8
-Art. 2
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 2
-Art. 4
-Art. 6
-Art. 8
-Art. 8
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 2
-Art. 6
-Art. 8
+- a) Sie beteiligt sich und in der Primarschule alljährlich aktiv an den Lektionen in Verkehrserziehung.
+- b) Sie erteilt im Rahmen ihrer Verfügbarkeit und auf Verlangen der Direktion für Bildung und kulturelle Angelegenheiten den Schülern der Orientierungsschule Lektionen in Verkehrserziehung.
+- c) Sie stellt in Zusammenarbeit mit der Schulbehörde die Ausbildung und Überwachung der Schülerverkehrspatrouillen sicher und legt deren Programm fest.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+###### Art. 7 Organe – Amt für Strassenverkehr und Schifffahrt
 
-Inkrafttreten
-01.09.1993
-01.07.1998
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2004
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.07.2017
-01.07.2017
-01.07.2017
+<sup>1</sup> Das Amt für Strassenverkehr und Schifffahrt erteilt auf Verlangen des Amtes für Berufsbildung Informationskurse und berät die Schüler der Sekundarstufe II und der Berufsschulen.
 
-Quelle (ASF seit 2002)
+###### Art. 8 Organe – Kommission für Verkehrserziehung a) Einsetzung und Zusammensetzung
+
+<sup>1</sup> Es wird eine Kommission für Verkehrserziehung eingesetzt, die sich aus elf Mitgliedern zusammensetzt; diese werden vom Staatsrat ernannt.
+
+<sup>2</sup> Der Kommission für Verkehrserziehung gehören an:
+
+- a) eine Vertreterin oder ein Vertreter der Schulinspektoren-Konferenz;
+- b) eine Vertreterin oder ein Vertreter der Konferenz der Orientierungsschuldirektoren;
+- c) eine Vertreterin oder ein Vertreter der Primarschullehrkräfte;
+- c<sup>bis</sup> ) eine Vertreterin oder ein Vertreter der Konferenz der Rektoren und Direktoren der Schulen der Sekundarstufe II;
+- d) eine Vertreterin oder ein Vertreter des Amts für Berufsbildung;
+- e) die Chefin oder der Chef der Sektion Analyse, Prävention und Verkehrserziehung bei der Verkehrspolizei;
+- f) eine Vertreterin oder ein Vertreter des Amts für Strassenverkehr und Schifffahrt;
+- g) eine Vertreterin oder ein Vertreter des Amts für Mobilität;
+- h) eine Vertreterin oder ein Vertreter des Verbands der Elternvereine;
+- i) eine Vertreterin oder ein Vertreter des Freiburger Gemeindeverbands;
+- j) eine Vertreterin oder ein Vertreter der Strassenverkehrsverbände.
+
+<sup>3</sup> Die Kommission konstituiert sich selbst; die Präsidentin oder der Präsident kann jedoch nicht unter den Personen nach Absatz 2 Bst. a–g gewählt werden.
+
+<sup>4</sup> Sie ist der Direktion für Bildung und kulturelle Angelegenheiten administrativ zugewiesen; diese führt das Sekretariat.
+
+###### Art. 9 Organe – Kommission für Verkehrserziehung b) Befugnisse
+
+<sup>1</sup> Die Kommission für Verkehrserziehung hat die Aufgabe, Stellung zu nehmen:
+
+- a) zum Programm für Verkehrserziehung und zu den Lehrmitteln;
+- b) zu Verkehrserziehungsaktionen;
+- c) zu allen anderen Fragen, die die Verkehrserziehung betreffen.
+
+<sup>2</sup> Sie kommt mindestens einmal jährlich zusammen.
+
+###### Art. 10 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. September 1993 in Kraft.
+
+<sup>2</sup> Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
 BL/AGS 1993 f 395 / d 399
-AGS/BL 1998 f 349 / d 351
-2002_120
-2002_120
-2002_120
-2002_120
-2002_120
-2003_029
-2003_029
-2003_029
-2003_029
-2003_146
-2006_146
-2006_146
-2006_146
-2006_146
-2006_146
-2017_037
-2017_037
-2017_037
 
-Inkrafttreten
-01.09.1993
-01.01.2003
-01.01.2003
-01.07.2017
-01.01.2003
-01.01.2007
-01.01.2003
-01.01.2007
-01.01.2003
-01.01.2003
-01.01.2007
-01.07.2017
-01.01.2003
-01.01.2007
-01.07.1998
-01.01.2003
-01.01.2003
-01.01.2004
-01.01.2007
-01.07.2017
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-BL/AGS 1993 f 395 / d 399
-2002_120
-2003_029
-2017_037
-2003_029
-2006_146
-2002_120
-2006_146
-2002_120
-2003_029
-2006_146
-2017_037
-2002_120
-2006_146
-AGS/BL 1998 f 349 / d 351
-2002_120
-2003_029
-2003_146
-2006_146
-2017_037
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 24.08.1993 | Erlass | Grunderlass | 01.09.1993 | BL/AGS 1993 f 395 / d 399 |
+| 30.06.1998 | Art. 8 | geändert | 01.07.1998 | AGS/BL 1998 f 349 / d 351 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 6 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
+| 04.02.2003 | Art. 2 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 4 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 6 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 8 | geändert | 01.01.2003 | 2003_029 |
+| 03.11.2003 | Art. 8 | geändert | 01.01.2004 | 2003_146 |
+| 05.12.2006 | Art. 4 | geändert | 01.01.2007 | 2006_146 |
+| 05.12.2006 | Art. 5 | geändert | 01.01.2007 | 2006_146 |
+| 05.12.2006 | Art. 6 | geändert | 01.01.2007 | 2006_146 |
+| 05.12.2006 | Art. 7 | geändert | 01.01.2007 | 2006_146 |
+| 05.12.2006 | Art. 8 | geändert | 01.01.2007 | 2006_146 |
+| 09.05.2017 | Art. 2 | geändert | 01.07.2017 | 2017_037 |
+| 09.05.2017 | Art. 6 | geändert | 01.07.2017 | 2017_037 |
+| 09.05.2017 | Art. 8 | geändert | 01.07.2017 | 2017_037 |
+| 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 | Titel geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 6 Abs. 1, b) | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 8 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 2
-Art. 2
-Art. 2
-Art. 4
-Art. 4
-Art. 5
-Art. 5
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 7
-Art. 7
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 8
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-24.08.1993
-14.11.2002
-04.02.2003
-09.05.2017
-04.02.2003
-05.12.2006
-14.11.2002
-05.12.2006
-14.11.2002
-04.02.2003
-05.12.2006
-09.05.2017
-14.11.2002
-05.12.2006
-30.06.1998
-14.11.2002
-04.02.2003
-03.11.2003
-05.12.2006
-09.05.2017
-
-5
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 24.08.1993 | 01.09.1993 | BL/AGS 1993 f 395 / d 399 |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 2 | geändert | 09.05.2017 | 01.07.2017 | 2017_037 |
+| Art. 2 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 4 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 4 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
+| Art. 4 | Titel geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 4 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
+| Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 6 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 6 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
+| Art. 6 | geändert | 09.05.2017 | 01.07.2017 | 2017_037 |
+| Art. 6 Abs. 1, b) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
+| Art. 8 | geändert | 30.06.1998 | 01.07.1998 | AGS/BL 1998 f 349 / d 351 |
+| Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 8 | geändert | 03.11.2003 | 01.01.2004 | 2003_146 |
+| Art. 8 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
+| Art. 8 | geändert | 09.05.2017 | 01.07.2017 | 2017_037 |
+| Art. 8 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
