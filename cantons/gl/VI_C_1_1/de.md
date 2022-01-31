@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/1"
 title: "Steuergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211688/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213587/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7323"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI C/1/1
 Steuergesetz *
 (StG)
-Vom 7. Mai 2000 (Stand 1. Januar 2022)
+Vom 7. Mai 2000 (Stand 1. Februar 2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -3774,7 +3774,8 @@ Willensvollstrecker und Erbschaftsverwalter gelten als Inhaber einer Vertretungs
 1.8.4a. Beschwerdeverfahren vor der Steuerrekurskommission *
 Art. 165a
 Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen
-nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben. *
+nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine
+Anwendung. *
 2
 Die Beschwerde ist zu begründen. Es können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden. *
 3
@@ -3791,15 +3792,17 @@ Beschwerdefrist und Klagebefugnis
 
 Gegen den Beschwerdeentscheid der Steuerrekurskommission können der
 Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes
-über die Verwaltungsrechtspflege erheben. *
-2
-Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht
-auch dem Schuldner der steuerbaren Leistung zu.
+über die Verwaltungsrechtspflege erheben. Die Vorschriften von Artikel 90
+des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung. *
 1
 
 70
 
 VI C/1/1
+Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht
+auch dem Schuldner der steuerbaren Leistung zu.
+2
+
 Art. 167
 
 Verfahren
@@ -3844,22 +3847,22 @@ Revisionsbegehren
 
 Das Revisionsbegehren ist schriftlich der Behörde einzureichen, die den
 Entscheid getroffen hat.
-2
-Das Revisionsbegehren muss enthalten:
-1.
-die genaue Bezeichnung der einzelnen Revisionsgründe;
-2.
-einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
 1
 
 71
 
 VI C/1/1
+Das Revisionsbegehren muss enthalten:
+1.
+die genaue Bezeichnung der einzelnen Revisionsgründe;
+2.
+einen Antrag, in welchem Umfang der frühere Entscheid aufzuheben und wie neu zu entscheiden sei.
+3
 Die Beweismittel für die Revisionsgründe sowie für die Behauptung, dass
 seit Entdeckung der Revisionsgründe noch nicht 90 Tage verflossen sind,
 sollen dem Revisionsbegehren beigelegt oder, sofern dies nicht möglich ist,
 genau bezeichnet werden.
-3
+2
 
 Art. 172
 
@@ -4270,7 +4273,8 @@ Die kantonale Steuerverwaltung entscheidet über den Erlass einer geschuldeten S
 
 Art. 199 * Beschwerde
 Gegen den Entscheid der kantonalen Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung unmittelbar Beschwerde beim
-Verwaltungsgericht erheben.
+Verwaltungsgericht erheben. Die Vorschriften von Artikel 90 des Gesetzes
+über die Verwaltungsrechtspflege finden dabei keine Anwendung. *
 2
 …… *
 1
@@ -4310,13 +4314,14 @@ Bestand und Umfang
 Die Bestimmungen über die Steuerpflicht und das Verfahrensrecht für die
 Kantonssteuer gelten unter Vorbehalt der nachfolgenden Bestimmungen
 auch für die Gemeindesteuern.
-2
-Die für die Kantonssteuer getroffenen Entscheide über Bestand und Umfang der Steuerpflicht gelten auch für die Gemeindesteuern.
 1
 
 79
 
 VI C/1/1
+Die für die Kantonssteuer getroffenen Entscheide über Bestand und Umfang der Steuerpflicht gelten auch für die Gemeindesteuern.
+2
+
 Art. 204
 
 Verlegung des Wohnsitzes oder Sitzes
@@ -4366,18 +4371,17 @@ Die Vorschriften über das Einsprache- und Beschwerdeverfahren sowie
 sinngemäss angewendet.
 1
 
-Art. 206c * Steuermass
-Die Bausteuer darf 10 Prozent der einfachen Steuer im Sinne von Artikel
-202 nicht übersteigen.
-1
-
 80
 
 VI C/1/1
+Art. 206c * Steuermass
+Die Bausteuer darf 10 Prozent der einfachen Steuer im Sinne von Artikel
+202 nicht übersteigen.
+2
 Die politischen Gemeinden setzen alljährlich die Höhe und die Verwendung
 der kommunalen Bausteuer zusammen mit dem Steuerfuss (Art. 202) für das
 Folgejahr fest.
-2
+1
 
 2.3. Kirchensteuer
 Art. 207
@@ -7056,21 +7060,21 @@ SBE 2013 17
 
 05.05.2013
 
-01.01.2014
-
-Art. 81a
-
-aufgehoben
-
-SBE 2013 17
-
-05.05.2013
-
 01.01.2013
 
 Art. 81a
 
 Sachüberschrift geänd.
+
+SBE 2013 17
+
+05.05.2013
+
+01.01.2014
+
+Art. 81a
+
+aufgehoben
 
 SBE 2013 17
 
@@ -8708,6 +8712,36 @@ SBE 2019 22
 
 05.09.2021
 
+01.02.2022
+
+Art. 165a Abs. 1
+
+geändert
+
+SBE 2021 29
+
+05.09.2021
+
+01.02.2022
+
+Art. 166 Abs. 1
+
+geändert
+
+SBE 2021 29
+
+05.09.2021
+
+01.02.2022
+
+Art. 199 Abs. 1
+
+geändert
+
+SBE 2021 29
+
+05.09.2021
+
 01.01.2022
 
 Art. 86
@@ -8806,6 +8840,19 @@ eingefügt
 
 SBE 2021 38
 
+102
+
+VI C/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
 05.09.2021
 
 01.01.2022
@@ -8835,19 +8882,6 @@ Art. 89
 aufgehoben
 
 SBE 2021 38
-
-102
-
-VI C/1/1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
 
 05.09.2021
 
@@ -9229,6 +9263,19 @@ Sachüberschrift geänd.
 
 SBE 2021 38
 
+103
+
+VI C/1/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
 05.09.2021
 
 01.01.2022
@@ -9258,19 +9305,6 @@ Art. 159 Abs. 1, 2.
 eingefügt
 
 SBE 2021 38
-
-103
-
-VI C/1/1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-SBE Fundstelle
 
 05.09.2021
 
@@ -12255,6 +12289,16 @@ geändert
 
 SBE 2014 37
 
+Art. 165a Abs. 1
+
+05.09.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 29
+
 Art. 165a Abs. 2
 
 04.05.2014
@@ -12262,16 +12306,6 @@ Art. 165a Abs. 2
 01.01.2015
 
 geändert
-
-SBE 2014 37
-
-Art. 165a Abs. 3
-
-04.05.2014
-
-01.01.2015
-
-aufgehoben
 
 SBE 2014 37
 
@@ -12287,6 +12321,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 165a Abs. 3
+
+04.05.2014
+
+01.01.2015
+
+aufgehoben
+
+SBE 2014 37
 
 Titel 1.8.5.
 
@@ -12307,6 +12351,16 @@ Art. 166 Abs. 1
 geändert
 
 SBE 2014 37
+
+Art. 166 Abs. 1
+
+05.09.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 29
 
 Art. 167 Abs. 1
 
@@ -12538,6 +12592,16 @@ totalrevidiert
 
 SBE X/7 517
 
+Art. 199 Abs. 1
+
+05.09.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 29
+
 Art. 199 Abs. 2
 
 04.05.2014
@@ -12668,6 +12732,19 @@ eingefügt
 
 SBE 2019 20
 
+112
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 206a
 
 05.05.2019
@@ -12697,19 +12774,6 @@ Art. 206c
 eingefügt
 
 SBE 2019 20
-
-112
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 207 Abs. 1
 
@@ -13091,6 +13155,19 @@ geändert
 
 SBE X/7 479
 
+113
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 241
 
 06.05.2007
@@ -13120,19 +13197,6 @@ Art. 241 Abs. 1
 geändert
 
 SBE X/5 334
-
-113
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 241 Abs. 1
 
@@ -13514,6 +13578,19 @@ geändert
 
 SBE X/7 479
 
+114
+
+VI C/1/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 248 Abs. 2
 
 06.05.2007
@@ -13543,19 +13620,6 @@ Art. 250
 totalrevidiert
 
 SBE XI/5 337
-
-114
-
-VI C/1/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 251 Abs. 1
 
