@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/6979/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/7396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la gestion des déchets
 
 (RGD)
 
-du 20.01.1998 (version entrée en vigueur le 01.01.2022)
+du 20.01.1998 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 1 Directives et normes professionnelles
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction) peut, si nécessaire, émettre des directives, notamment sur la définition de certaines catégories de déchets, la gestion des déchets particuliers et des déchets spéciaux produits en petites quantités par les ménages.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (ci-après: la Direction) peut, si nécessaire, émettre des directives, notamment sur la définition de certaines catégories de déchets, la gestion des déchets particuliers et des déchets spéciaux produits en petites quantités par les ménages.
 
 <sup>2</sup> Elle peut aussi prescrire l'application de certaines normes professionnelles.
 
@@ -189,6 +189,7 @@ BL/AGS 1998 f 25 / d 25
 | 23.11.2021 | Art. 14c | abrogé | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 15a al. 1 | modifié | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 15a al. 2 | modifié | 01.01.2022 | 2021_148 |
+| 01.04.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -197,6 +198,7 @@ BL/AGS 1998 f 25 / d 25
 | Acte | acte de base | 20.01.1998 | 01.02.1998 | BL/AGS 1998 f 25 / d 25 |
 | Préambule | modifié | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 2 | modifié | 01.12.2009 | 01.01.2010 | 2009_133 |
 | Art. 3 | abrogé | 04.06.2013 | 01.07.2013 | 2013_041 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
