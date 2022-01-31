@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.16"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/32599/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6679"
 format: "pdf"
 ---
@@ -13,21 +13,21 @@ format: "pdf"
 Ordonnance concernant les taxes et les contributions dues
 par les étudiants et étudiantes immatriculés à la Haute Ecole
 spécialisée de Suisse occidentale//Fribourg
-du 19.12.2017 (version entrée en vigueur le 01.01.2018)
+du 19.12.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la Convention intercantonale du 26 mai 2011 sur la Haute Ecole spécia lisée de Suisse occidentale (HES-SO);
-Vu le règlement du 26 mai 2011 relatif aux taxes à la HES-SO, adopté par
-les comités stratégiques HES-SO et HES-S2;
-Vu la loi du 15 mai 2014 sur la Haute Ecole spécialisée de Suisse occiden tale //Fribourg (LHES-SO//FR);
+Vu la Convention intercantonale du 26 mai 2011 sur la Haute Ecole spécialisée de Suisse occidentale (HES-SO);
+Vu le règlement du 26 mai 2011 relatif aux taxes à la HES-SO, adopté par les
+comités stratégiques HES-SO et HES-S2;
+Vu la loi du 15 mai 2014 sur la Haute Ecole spécialisée de Suisse occidentale
+//Fribourg (LHES-SO//FR);
 Vu la loi du 13 octobre 2005 sur le tourisme;
 Considérant:
 Les taxes et les contributions perçues auprès des étudiants et étudiantes immatriculés à la Haute Ecole spécialisée de Suisse occidentale//Fribourg
 (HES-SO//FR) font l'objet d'une harmonisation.
-Par ailleurs, selon la loi sur le tourisme, la HES-SO//FR a l'obligation de
-percevoir la taxe de séjour auprès des étudiants et étudiantes assujettis et
-d'en verser les montants à l'Union fribourgeoise du tourisme.
-Enfin, avec le développement des infrastructures informatiques et l'utilisa tion, devenue systématique, par les étudiants et étudiantes d'un ordinateur
+Par ailleurs, selon la loi sur le tourisme, la HES-SO//FR a l'obligation de per cevoir la taxe de séjour auprès des étudiants et étudiantes assujettis et d'en
+verser les montants à l'Union fribourgeoise du tourisme.
+Enfin, avec le développement des infrastructures informatiques et l'utilisation, devenue systématique, par les étudiants et étudiantes d'un ordinateur
 portable, les frais dans ce domaine, et notamment ceux qui sont liés aux
 consommables, ont sensiblement augmenté. Les coûts de reprographie, en
 particulier, ne sauraient être entièrement à la charge des écoles de la HESSO//FR.
@@ -47,8 +47,8 @@ Dispositions générales
 
 Art. 1
 1
-Les montants de la taxe d'inscription et de la taxe d'études sont fixés par
-les organes compétents de la HES-SO.
+Les montants de la taxe d'inscription et de la taxe d'études sont fixés par les
+organes compétents de la HES-SO.
 Art. 2
 1
 La perception de toutes les taxes et contributions mentionnées à l'article 1
@@ -56,18 +56,16 @@ relève de l'administration des hautes écoles.
 Art. 3
 1
 Les frais de logement, de repas ou de déplacements sont en principe à la
-charge des étudiants et étudiantes durant les périodes de formation et les pé riodes de formation pratique.
-2
-
-Taxe d'inscription
-
+charge des étudiants et étudiantes durant les périodes de formation et les périodes de formation pratique.
+2 Taxe d'inscription
 Art. 4
 1
-Lors du dépôt de la demande d'admission à la formation bachelor ou master et de la demande d'admission aux modules complémentaires auprès
-d'une haute école de la HES-SO//FR, pour toute nouvelle ouverture de dossier, les candidats et candidates s'acquittent d'une taxe d'inscription.
+Lors du dépôt de la demande d'admission à la formation bachelor ou master
+et de la demande d'admission aux modules complémentaires auprès d'une
+haute école de la HES-SO//FR, pour toute nouvelle ouverture de dossier, les
+candidats et candidates s'acquittent d'une taxe d'inscription.
 2
 Le montant de la taxe est de 150 francs.
-3
 La preuve de ce paiement accompagne la demande d'admission. Exceptionnellement, le montant peut être perçu une semaine après.
 4
 Ce montant n'est pas remboursable et reste acquis.
@@ -76,13 +74,12 @@ Le non-paiement de la taxe d'inscription entraîne la nullité de l'inscription
 du candidat ou de la candidate.
 3
 
-Taxe d'études
-
+3 Taxe d'études
 Art. 5
 1
-Le montant de la taxe d'études est de 500 francs par semestre. Cette taxe
-est due par tous les étudiants et toutes les étudiantes dans une haute école de
-la HES-SO//FR.
+Le montant de la taxe d'études est de 500 francs par semestre. Cette taxe est
+due par tous les étudiants et toutes les étudiantes dans une haute école de la
+HES-SO//FR.
 2
 Elle peut être réduite à 150 francs par semestre dans les cas de congés semestriels.
 
@@ -91,49 +88,50 @@ Elle peut être réduite à 150 francs par semestre dans les cas de congés seme
 432.12.16
 
 HES-SO//FR, taxes et contributions – O
-3
 
 Elle couvre les montants liés en particulier à:
 a) la carte d'étudiant ou d'étudiante;
 b) l'usage de la bibliothèque;
 c) l'établissement d'un compte informatique;
 d) les examens et les évaluations en cours d'études;
-e) l'émission d'une attestation d'admission et d'une attestation d'exmatri culation;
+e) l'émission d'une attestation d'admission et d'une attestation d'exmatriculation;
 f)
-l'établissement des bulletins de notes, d'un supplément au diplôme et
-du titre.
+l'établissement des bulletins de notes, d'un supplément au diplôme et du
+titre.
 4
-La taxe d'études ne comprend pas l'achat des supports de cours utilisés
-dans l'enseignement; l'acquisition du matériel didactique est à la charge des
-étudiants et étudiantes.
+La taxe d'études ne comprend pas l'achat des supports de cours utilisés dans
+l'enseignement; l'acquisition du matériel didactique est à la charge des étudiants et étudiantes.
 5
 La taxe d'études est perçue en principe au début du semestre correspondant.
 6
 La taxe d'études ne fait pas l'objet de remboursement. Elle reste acquise en
 cas d'arrêt de formation décidé par l'étudiant ou l'étudiante ou en cas d'exclusion.
+3
+
 Art. 6
 1
-Les étudiants et étudiantes qui suivent les modules complémentaires s'acquittent d'une taxe d'études annuelle non remboursable de 375 francs. Les
-accords intercantonaux sont réservés.
+Les étudiants et étudiantes qui suivent les modules complémentaires s'acquittent d'une taxe d'études annuelle non remboursable de 375 francs. Les accords intercantonaux sont réservés.
 Art. 7
 1
 Le non-paiement de la taxe d'études entraîne l'exmatriculation.
 2
-Tout étudiant et toute étudiante exmatriculé-e pour défaut de paiement de
-la taxe d'études est tenu-e de s'acquitter de sa dette en cas de nouvelle de mande d'immatriculation.
+Tout étudiant et toute étudiante exmatriculé-e pour défaut de paiement de la
+taxe d'études est tenu-e de s'acquitter de sa dette en cas de nouvelle demande
+d'immatriculation.
 4
 
 Auditeurs et auditrices
 
 Art. 8
 1
-Les auditeurs et auditrices sont soumis à une taxe d'inscription de
-50 francs par semestre.
+Les auditeurs et auditrices sont soumis à une taxe d'inscription de 50 francs
+par semestre.
 2
-L'auditeur ou l'auditrice s'inscrivant à un module précise les cours aux quels il ou elle désire prendre part.
+L'auditeur ou l'auditrice s'inscrivant à un module précise les cours auxquels
+il ou elle désire prendre part.
 3
-En sus, il est perçu une taxe d'études de 30 francs, mais au minimum de
-150 francs, par période horaire hebdomadaire et par semestre.
+En sus, il est perçu une taxe d'études de 30 francs, mais au minimum de 150
+francs, par période horaire hebdomadaire et par semestre.
 3
 
 432.12.16
@@ -148,39 +146,36 @@ Contributions aux frais d'études
 
 Art. 9
 1
-Les hautes écoles de la HES-SO//FR peuvent prélever des contributions
-aux frais d'études pour certaines prestations particulières:
+Les hautes écoles de la HES-SO//FR peuvent prélever des contributions aux
+frais d'études pour certaines prestations particulières:
 a) une contribution aux frais d'infrastructures informatiques et aux coûts
 des consommables informatiques utilisés par les étudiants et étudiantes;
-b) une contribution aux frais d'études pour le matériel didactique, pour
-les prestations et fournitures liées à l'enseignement, non comprises
-dans la taxe d'études.
+b) une contribution aux frais d'études pour le matériel didactique, pour les
+prestations et fournitures liées à l'enseignement, non comprises dans la
+taxe d'études.
 2
-Ces contributions sont fixées par les organes compétents de la HESSO//FR, sur la proposition de la direction de la haute école concernée.
+Ces contributions sont fixées par les organes compétents de la HES-SO//FR,
+sur la proposition de la direction de la haute école concernée.
 3
 Est réservée la facturation des frais effectifs liés à l'utilisation abusive.
 Art. 10
 1
-Cette contribution est perçue en début de semestre et n'est pas rembour sable.
-6
-
-Taxe de séjour et frais divers
-
+Cette contribution est perçue en début de semestre et n'est pas remboursable.
+6 Taxe de séjour et frais divers
 Art. 11
 1
-Les hautes écoles de la HES-SO//FR encaissent la taxe de séjour auprès
-des étudiants et étudiantes qui y sont assujettis.
+Les hautes écoles de la HES-SO//FR encaissent la taxe de séjour auprès des
+étudiants et étudiantes qui y sont assujettis.
 Art. 12
 1
 Les frais pour l'établissement de duplicata et d'attestations supplémentaires
 sont fixés par les hautes écoles. Ils sont plafonnés à 50 francs par document.
-7
-
-Exemption des taxes
-
+7 Exemption des taxes
 Art. 13
 1
-La Direction de l'économie et de l'emploi peut accorder, sur requête moti vée et sur le préavis de la direction de la haute école concernée, une exemp tion des taxes.
+La Direction de l'économie, de l'emploi et de la formation professionnelle
+peut accorder, sur requête motivée et sur le préavis de la direction de la haute
+école concernée, une exemption des taxes.
 
 4
 
@@ -190,38 +185,34 @@ HES-SO//FR, taxes et contributions – O
 
 Art. 14
 1
-Peuvent déposer une requête d'exemption totale ou partielle du paiement
-de la taxe d'études et/ou des contributions aux frais d'études les étudiants et
-étudiantes régulièrement inscrits dans une des hautes écoles de la HESSO//FR et indigents.
+Peuvent déposer une requête d'exemption totale ou partielle du paiement de
+la taxe d'études et/ou des contributions aux frais d'études les étudiants et étudiantes régulièrement inscrits dans une des hautes écoles de la HES-SO//FR
+et indigents.
 2
-La requête d'exemption est adressée à la direction de la haute école
-concernée de la HES-SO//FR.
+La requête d'exemption est adressée à la direction de la haute école concernée de la HES-SO//FR.
 3
 La requête d'exemption porte sur le semestre d'automne et le semestre de
-printemps suivant. Elle doit être déposée avant le 1er mai au moyen des for mulaires disponibles sur le site Internet de la HES-SO//FR. Les étudiants et
+printemps suivant. Elle doit être déposée avant le 1er mai au moyen des formulaires disponibles sur le site Internet de la HES-SO//FR. Les étudiants et
 étudiantes de première année peuvent exceptionnellement déposer leur requête au plus tard le 31 octobre.
 4
 La requête doit être renouvelée chaque année académique.
 Art. 15
 1
 La requête est accompagnée de pièces justificatives différentes et relatives
-au statut de l'étudiant ou de l'étudiante. En effet, l'étudiant ou l'étudiante
-peut être considéré-e comme dépendant-e ou indépendant-e.
+au statut de l'étudiant ou de l'étudiante. En effet, l'étudiant ou l'étudiante peut
+être considéré-e comme dépendant-e ou indépendant-e.
 2
 Sont considérés comme dépendants les requérants et requérantes:
 a) qui sont entretenus par leurs parents, ou
-b) qui sont âgés de moins de 25 ans révolus au début des cours du se mestre correspondant, ou
+b) qui sont âgés de moins de 25 ans révolus au début des cours du semestre correspondant, ou
 c) qui sont engagés dans une première formation.
 3
-Sont considérés comme indépendants les requérants et requérantes ne rem plissant pas les conditions de l'alinéa 2.
+Sont considérés comme indépendants les requérants et requérantes ne remplissant pas les conditions de l'alinéa 2.
 4
 Toutefois, peut être considéré-e comme indépendant-e un requérant ou une
-requérante qui est âgé-e de moins de 25 ans révolus au début des cours du
-semestre correspondant, ou qui est engagé-e dans une première formation, si
+requérante qui est âgé-e de moins de 25 ans révolus au début des cours du semestre correspondant, ou qui est engagé-e dans une première formation, si
 ses parents ne sont pas en mesure ou n'ont plus l'obligation de subvenir à ses
-besoins. Il en va de même si le requérant ou la requérante a à sa charge un
-enfant ou si son conjoint ou sa conjointe n'est pas en situation d'exercer une
-activité lucrative ou ne touche plus d'indemnités de chômage.
+besoins. Il en va de même si le requérant ou la requérante a à sa charge un enfant ou si son conjoint ou sa conjointe n'est pas en situation d'exercer une activité lucrative ou ne touche plus d'indemnités de chômage.
 
 5
 
@@ -233,9 +224,9 @@ Art. 16
 1
 Si le requérant ou la requérante dépend de ses parents, la requête motivée
 contient:
-a) le dernier avis de taxation fiscale des parents ou, si ces derniers sont
-divorcés, le dernier avis de taxation fiscale du parent auquel le requérant ou la requérante a été confié-e et une attestation officielle relative
-au montant des pensions alimentaires;
+a) le dernier avis de taxation fiscale des parents ou, si ces derniers sont divorcés, le dernier avis de taxation fiscale du parent auquel le requérant
+ou la requérante a été confié-e et une attestation officielle relative au
+montant des pensions alimentaires;
 b) pour les étudiants et étudiantes domiciliés en Suisse, leur dernier avis
 de taxation fiscale;
 c) pour les étudiants et étudiantes domiciliés à l'étranger, une attestation
@@ -245,8 +236,7 @@ d) pour les étudiants et étudiantes domiciliés dans un pays tiers hors de
 l'UE, avec obligation de prise en charge par une tierce personne, l'attestation de prise en charge;
 e) ainsi que, le cas échéant, les dernières attestations de bourses du requérant ou de la requérante.
 2
-Si le requérant ou la requérante ne dépend pas de ses parents, la requête
-motivée contient:
+Si le requérant ou la requérante ne dépend pas de ses parents, la requête motivée contient:
 a) pour les étudiants et étudiantes domiciliés en Suisse, leur dernier avis
 de taxation fiscale;
 b) pour les étudiants et étudiantes domiciliés à l'étranger, une attestation
@@ -263,24 +253,23 @@ g) ainsi que, le cas échéant, les dernières attestations de tout autre revenu
 h) ainsi que, le cas échéant, si le requérant ou la requérante est marié-e à
 une personne étrangère, une attestation du Service cantonal des contributions, Secteur de l'impôt à la source, portant sur les revenus réalisés
 par cette personne.
+
 6
 
 432.12.16
 
 HES-SO//FR, taxes et contributions – O
-3
 
-En sus des autres documents propres à établir la situation financière de
-l'étudiant ou de l'étudiante (p. ex. contrat de bail à loyer, contrat d'assurance-maladie), la requête motivée contient:
+En sus des autres documents propres à établir la situation financière de l'étudiant ou de l'étudiante (p. ex. contrat de bail à loyer, contrat d'assurance-maladie), la requête motivée contient:
 a) la décision du Service des subsides de formation;
 b) un préavis non contraignant de ce dernier;
-c) ainsi qu'un formulaire de levée du secret établi par le Service en fa veur de la direction de la haute école concernée.
+c) ainsi qu'un formulaire de levée du secret établi par le Service en faveur
+de la direction de la haute école concernée.
 4
-Dans l'examen des requêtes d'exemption, il est tenu compte de l'état
-d'avancement des études du requérant ou de la requérante, sous réserve de
-justifications spéciales. En principe, aucune exemption n'est accordée à des
-étudiants ou étudiantes qui totalisent une durée d'études de plus de douze
-semestres.
+Dans l'examen des requêtes d'exemption, il est tenu compte de l'état d'avancement des études du requérant ou de la requérante, sous réserve de justifications spéciales. En principe, aucune exemption n'est accordée à des étudiants
+ou étudiantes qui totalisent une durée d'études de plus de douze semestres.
+3
+
 Art. 17
 1
 Sont réservées les procédures relatives aux fonds liés à des fondations.
@@ -291,7 +280,8 @@ Dispositions finales
 Art. 18
 1
 Sont abrogées:
-a) l'ordonnance du 21 septembre 2010 concernant la finance d'inscrip tion, les taxes et les émoluments dus par les étudiants et étudiantes immatriculés à l'Ecole d'ingénieurs et d'architectes de Fribourg (RSF
+a) l'ordonnance du 21 septembre 2010 concernant la finance d'inscription,
+les taxes et les émoluments dus par les étudiants et étudiantes immatriculés à l'Ecole d'ingénieurs et d'architectes de Fribourg (RSF
 432.12.52);
 b) l'ordonnance du 3 octobre 2011 concernant la taxe d'inscription et les
 taxes d'études pour la formation bachelor et les modules complémentaires à la Haute Ecole de santé Fribourg (RSF 432.12.56);
@@ -305,51 +295,60 @@ comme il suit:
 ...
 Art. 20
 1
-La présente ordonnance entre en vigueur le 1 er janvier 2018.
+La présente ordonnance entre en vigueur le 1er janvier 2018.
 7
 
 432.12.16
 
 HES-SO//FR, taxes et contributions – O
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 19.12.2017
+04.03.2022
 
 Acte
+Art. 13 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.01.2018
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2018
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2017_122
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 13 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 19.12.2017
+04.03.2022
 
 8
 
 2017_122
+2022_026

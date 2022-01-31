@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.16"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/32599/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6679"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 432.12.16
 Verordnung über die Gebühren und Beiträge von
 Studierenden an der Fachhochschule Westschweiz//Freiburg
-vom 19.12.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.12.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die interkantonale Vereinbarung der Fachhochschule Westschweiz (HES-SO) vom 26. Mai 2011;
@@ -22,12 +22,12 @@ gestützt auf das Gesetz vom 13. Oktober 2005 über den Tourismus;
 in Erwägung:
 Die bei den Studierenden an der Fachhochschule Westschweiz//Freiburg
 (HES-SO//FR) erhobenen Gebühren und Beiträge werden harmonisiert.
-Gestützt auf das Gesetz über den Tourismus ist die HES-SO//FR verpflichtet, bei den unterstellten Studierenden die Aufenthaltstaxen zu erheben und
-sie dem Freiburger Tourismusverband zu überweisen.
-Aufgrund der Entwicklung der Informatikinfrastrukturen und der inzwischen systematischen Verwendung von Laptops durch die Studierenden sind
-die Kosten in diesem Bereich besonders bei den Verbrauchsartikeln stark
-angestiegen. Insbesondere für die Druckkosten sollten die Hochschulen der
-HES-SO//FR nicht vollständig aufkommen müssen.
+Gestützt auf das Gesetz über den Tourismus ist die HES-SO//FR verpflichtet,
+bei den unterstellten Studierenden die Aufenthaltstaxen zu erheben und sie
+dem Freiburger Tourismusverband zu überweisen.
+Aufgrund der Entwicklung der Informatikinfrastrukturen und der inzwischen
+systematischen Verwendung von Laptops durch die Studierenden sind die
+Kosten in diesem Bereich besonders bei den Verbrauchsartikeln stark angestiegen. Insbesondere für die Druckkosten sollten die Hochschulen der HESSO//FR nicht vollständig aufkommen müssen.
 Auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
@@ -48,18 +48,15 @@ HES-SO//FR, Gebühren und Beiträge – V
 
 Art. 2
 1
-Für die Erhebung der Gebühren nach Artikel 1 ist die Verwaltung der
-Hochschulen zuständig.
+Für die Erhebung der Gebühren nach Artikel 1 ist die Verwaltung der Hochschulen zuständig.
 Art. 3
 1
 Die Übernachtungs-, Verpflegungs- und Reisekosten tragen die Studierenden während der Ausbildung und der praktischen Ausbildungsphasen grundsätzlich selber.
-2
-
-Einschreibegebühr
-
+2 Einschreibegebühr
 Art. 4
 1
-Die Einschreibegebühr wird für jeden Zulassungsantrag zu einem Bachelor- oder Master-Studiengang oder zu den Zusatzmodulen an einer Hochschule der HES-SO//FR geschuldet.
+Die Einschreibegebühr wird für jeden Zulassungsantrag zu einem Bacheloroder Master-Studiengang oder zu den Zusatzmodulen an einer Hochschule
+der HES-SO//FR geschuldet.
 2
 Die Einschreibegebühr beträgt 150 Franken.
 3
@@ -70,23 +67,22 @@ werden.
 Dieser Betrag wird nicht zurückerstattet.
 5
 Wird die Einschreibegebühr nicht bezahlt, so gilt die Anmeldung der Kandidatin oder des Kandidaten als nichtig.
-3
-
-Studiengebühr
-
+3 Studiengebühr
 Art. 5
 1
 Die Studiengebühr beträgt 500 Franken pro Semester. Diese Gebühr wird
-von allen Studierenden geschuldet, die an einer Hochschule der HESSO//FR eingeschrieben sind.
+von allen Studierenden geschuldet, die an einer Hochschule der HES-SO//FR
+eingeschrieben sind.
 2
-Sie kann im Falle eines Semesterurlaubs auf 150 Franken pro Semester
-herabgesetzt werden.
+Sie kann im Falle eines Semesterurlaubs auf 150 Franken pro Semester herabgesetzt werden.
 3
 Die Gebühr umfasst insbesondere die Kosten für:
 a) den Studierendenausweis;
 b) die Nutzung der Bibliothek;
 c) die Einrichtung eines Informatikbenutzerkontos;
-d) die Prüfungen und Lernkontrollen während des Studiums;
+d)
+
+die Prüfungen und Lernkontrollen während des Studiums;
 
 2
 
@@ -100,24 +96,24 @@ die Ausstellung einer Zulassungsbestätigung und einer Exmatrikulationsbestätig
 f)
 die Ausstellung von Zeugnissen, des Diploms und des Diplomzusatzes.
 4
-In der Studiengebühr nicht inbegriffen sind Hilfsmittel des Unterrichts.
-Der Kauf von didaktischem Material geht zulasten der Studierenden.
+In der Studiengebühr nicht inbegriffen sind Hilfsmittel des Unterrichts. Der
+Kauf von didaktischem Material geht zulasten der Studierenden.
 5
 Die Studiengebühr wird grundsätzlich zu Beginn des entsprechenden Semesters eingezogen.
 6
-Sie wird nicht zurückerstattet. Bricht eine Person das Studium ab oder
-wird sie von der Hochschule ausgeschlossen, so verbleibt die Studiengebühr
-bei der Hochschule.
+Sie wird nicht zurückerstattet. Bricht eine Person das Studium ab oder wird
+sie von der Hochschule ausgeschlossen, so verbleibt die Studiengebühr bei
+der Hochschule.
 Art. 6
 1
-Die Studierenden der Zusatzmodule entrichten eine nicht rückzahlbare
-Studiengebühr von 375 Franken pro Jahr. Die interkantonalen Vereinbarungen bleiben vorbehalten.
+Die Studierenden der Zusatzmodule entrichten eine nicht rückzahlbare Studiengebühr von 375 Franken pro Jahr. Die interkantonalen Vereinbarungen
+bleiben vorbehalten.
 Art. 7
 1
 Wer die Studiengebühr nicht bezahlt, wird exmatrikuliert.
 2
 Eine Person, die wegen Nichtzahlung der Studiengebühr exmatrikuliert
-wurde, ist verpflichtet, den geschuldeten Betrag im Falle eines neuen Zulas sungsantrags zu begleichen.
+wurde, ist verpflichtet, den geschuldeten Betrag im Falle eines neuen Zulassungsantrags zu begleichen.
 4
 
 Hörerinnen und Hörer
@@ -138,17 +134,13 @@ Die Beiträge an die Studienkosten bleiben vorbehalten.
 
 HES-SO//FR, Gebühren und Beiträge – V
 
-5
-
-Beiträge an die Studienkosten
-
+5 Beiträge an die Studienkosten
 Art. 9
 1
 Die Hochschulen der HES-SO//FR können für besondere Angebote die folgenden Beiträge an die Studienkosten verlangen:
 a) für die Benützung der Informatikinfrastrukturen und für Informatikverbrauchsartikel;
 b) für das didaktische Material sowie für Sach- und Dienstleistungen in
-Zusammenhang mit der Ausbildung, die in der Studiengebühr nicht
-enthalten sind.
+Zusammenhang mit der Ausbildung, die in der Studiengebühr nicht enthalten sind.
 2
 Diese Beiträge werden von den zuständigen Organen der HES-SO//FR auf
 Antrag der betreffenden Schuldirektion festgelegt.
@@ -162,21 +154,18 @@ Die Beiträge werden zu Semesterbeginn eingezogen und können nicht zurückersta
 Aufenthaltstaxe und diverse Kosten
 
 Art. 11
-1
 Die Hochschulen der HES-SO//FR kassieren die Aufenthaltstaxe bei den
 Studierenden, die ihr unterstellt sind, ein.
+1
+
 Art. 12
 1
 Die Kosten für die Ausstellung eines Duplikats oder einer zusätzlichen Bescheinigung werden von den Hochschulen festgesetzt. Sie werden auf
 50 Franken pro Dokument begrenzt.
-7
-
-Befreiung von den Gebühren
-
+7 Befreiung von den Gebühren
 Art. 13
 1
-Die Volkswirtschaftsdirektion kann auf ein begründetes Gesuch hin die
-Gebühren auf Antrag der betreffenden Schuldirektion erlassen.
+Die Volkswirtschafts- und Berufsbildungsdirektion kann auf ein begründetes Gesuch hin die Gebühren auf Antrag der betreffenden Schuldirektion erlassen.
 
 4
 
@@ -199,7 +188,8 @@ ersten Studienjahr können ausnahmsweise ihr Gesuch bis spätestens 31. Oktober 
 Das Gesuch muss für jedes Studienjahr erneuert werden.
 Art. 15
 1
-Dem Gesuch sind je nach Situation der oder des Studierenden unterschied liche Belege beizulegen. Es wird zwischen selbständigen und von den Eltern abhängigen Studierenden unterschieden.
+Dem Gesuch sind je nach Situation der oder des Studierenden unterschiedliche Belege beizulegen. Es wird zwischen selbständigen und von den Eltern
+abhängigen Studierenden unterschieden.
 2
 Als abhängig von den Eltern gelten Gesuchstellerinnen und Gesuchsteller,
 a) die von ihren Eltern unterhalten werden oder
@@ -211,12 +201,10 @@ Als selbständig gelten Gesuchstellerinnen und Gesuchsteller, welche die
 Bedingungen von Absatz 2 nicht erfüllen.
 4
 Gesuchstellerinnen und Gesuchsteller, die zu Beginn des entsprechenden
-Semesters jünger als 25 Jahre sind oder eine Erstausbildung absolvieren,
-können gleichwohl als selbständig betrachtet werden, wenn ihre Eltern nicht
-imstande oder nicht mehr verpflichtet sind, für ihren Unterhalt aufzukom men. Dasselbe gilt für Gesuchstellerinnen und Gesuchsteller, die für den
-Unterhalt eines Kindes aufkommen müssen oder deren Ehepartner bzw.
-Ehepartnerin nicht in der Lage ist, eine entlöhnte Tätigkeit auszuüben, oder
-keine Arbeitslosenentschädigung mehr bezieht.
+Semesters jünger als 25 Jahre sind oder eine Erstausbildung absolvieren, können gleichwohl als selbständig betrachtet werden, wenn ihre Eltern nicht imstande oder nicht mehr verpflichtet sind, für ihren Unterhalt aufzukommen.
+Dasselbe gilt für Gesuchstellerinnen und Gesuchsteller, die für den Unterhalt
+eines Kindes aufkommen müssen oder deren Ehepartner bzw. Ehepartnerin
+nicht in der Lage ist, eine entlöhnte Tätigkeit auszuüben, oder keine Arbeitslosenentschädigung mehr bezieht.
 
 5
 
@@ -226,8 +214,8 @@ HES-SO//FR, Gebühren und Beiträge – V
 
 Art. 16
 1
-Falls die Gesuchstellerin oder der Gesuchsteller von den Eltern abhängig
-ist, gehören zum begründeten Gesuch:
+Falls die Gesuchstellerin oder der Gesuchsteller von den Eltern abhängig ist,
+gehören zum begründeten Gesuch:
 a) die letzte Steuerveranlagung der Eltern oder, bei geschiedenen Eltern,
 die letzte Steuerveranlagung des Elternteils, dem die Gesuchstellerin
 oder der Gesuchsteller zugesprochen wurde, und eine offizielle Bescheinigung über die Unterhaltsbeiträge;
@@ -270,7 +258,7 @@ Zusätzlich zu den weiteren Unterlagen, die es ermöglichen, die finanzielle
 Lage zu bestimmen (z. B. Mietvertrag, Versicherungspolice der Krankenkasse), gehören zum begründeten Gesuch:
 a) der Entscheid des Amts für Ausbildungsbeiträge;
 b) eine unverbindliche Stellungnahme dieses Amts;
-c) ein Formular, mit dem das Amt gegenüber der betroffenen Schuldirek tion vom Amtsgeheimnis entbunden wird.
+c) ein Formular, mit dem das Amt gegenüber der betroffenen Schuldirektion vom Amtsgeheimnis entbunden wird.
 4
 Bei der Behandlung des Befreiungsgesuchs wird der Studienfortschritt der
 Gesuchstellerin oder des Gesuchstellers unter Vorbehalt besonderer Gründe
@@ -279,26 +267,22 @@ berücksichtigt. In der Regel wird Studierenden mit einer Studiendauer von
 Art. 17
 1
 Vorbehalten bleiben die Verfahren für Beiträge von Stiftungen.
-8
-
-Schlussbestimmungen
-
+8 Schlussbestimmungen
 Art. 18
 1
 Aufgehoben werden:
 a) die Verordnung vom 21. September 2010 über die Einschreibe- und
-Studiengebühren sowie die Beiträge zulasten der immatrikulierten
-Studierenden der Hochschule für Technik und Architektur Freiburg
-(SGF 432.12.52);
-b) die Verordnung vom 3. Oktober 2011 über die Einschreibe- und Studiengebühren für die Bachelorausbildung und die Zusatzmodule an
-der Hochschule für Gesundheit Freiburg (SGF 432.12.56);
+Studiengebühren sowie die Beiträge zulasten der immatrikulierten Studierenden der Hochschule für Technik und Architektur Freiburg (SGF
+432.12.52);
+b) die Verordnung vom 3. Oktober 2011 über die Einschreibe- und Studiengebühren für die Bachelorausbildung und die Zusatzmodule an der
+Hochschule für Gesundheit Freiburg (SGF 432.12.56);
 c) die Verordnung vom 8. November 2011 über die Einschreibe- und Studiengebühren an der Fachhochschule Freiburg für Soziale Arbeit (SGF
 432.12.58).
 Art. 19
 1
 Die Verordnung vom 19. September 2006 über die Bachelor-Ausbildung in
-Pflege an der Hochschule für Gesundheit Freiburg (SGF 432.12.57) wird
-wie folgt geändert:
+Pflege an der Hochschule für Gesundheit Freiburg (SGF 432.12.57) wird wie
+folgt geändert:
 7
 
 432.12.16
@@ -315,33 +299,42 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 432.12.16
 
 HES-SO//FR, Gebühren und Beiträge – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 19.12.2017
+04.03.2022
 
 Berührtes Element
 Erlass
+Art. 13 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2018
 2017_122
+01.02.2022
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 13 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 19.12.2017
+04.03.2022
 
 9
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2018
 2017_122
+01.02.2022
+2022_026
