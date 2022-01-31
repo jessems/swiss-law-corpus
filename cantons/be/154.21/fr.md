@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211443/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2022)
+du 22.02.1995 (état au 01.02.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2837,6 +2837,7 @@ Annexe 05A
 23.06.2021
 30.06.2021
 30.06.2021
+17.11.2021
 24.11.2021
 24.11.2021
 01.12.2021
@@ -2845,6 +2846,7 @@ Annexe 05A
 01.01.2022
 01.08.2021
 01.08.2021
+01.02.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2853,6 +2855,7 @@ Annexe 06
 Annexe 04A
 Annexe 03
 Annexe 03A
+Annexe 06
 Annexe 07
 Annexe 03A
 Annexe 05A
@@ -2860,13 +2863,16 @@ Annexe 05A
 01.12.2021
 01.12.2021
 01.12.2021
+02.03.2022
 
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
 
 Annexe 05B
 Annexe 05C
+Annexe 06
 Annexe 06
 
 Titre et contenu
@@ -2902,8 +2908,10 @@ abrogé
 introduit
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre et contenu
 modifiés
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -2930,12 +2938,14 @@ Contenu modifié
 21-060
 21-057
 21-057
+21-111
 21-116
 21-123
 21-127
 21-127
 21-127
 21-127
+22-022
 
 154.21
 
@@ -3614,9 +3624,9 @@ Entrée en vigueur
 01.01.2000
 01.08.2000
 01.01.2001
+01.01.2002
 01.08.2001
 01.01.2001
-01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3899,8 +3909,8 @@ Titre et contenu
 modifiés
 introduit
 Contenu modifié
-Contenu modifié
 abrogé
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4478,6 +4488,8 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
+Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4514,7 +4526,9 @@ Annexe 07
 05.11.2014
 16.09.2015
 20.01.2021
+17.11.2021
 01.12.2021
+02.03.2022
 09.08.1995
 09.10.1996
 18.12.1996
@@ -4552,7 +4566,9 @@ Entrée en vigueur
 01.01.2015
 01.01.2016
 01.03.2021
+01.02.2022
 01.01.2022
+01.02.2022
 01.10.1995
 01.01.1997
 01.04.1997
@@ -4578,29 +4594,25 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
-Annexe 08
 
 24.11.2021
 17.09.1997
 21.01.1998
 24.06.1998
 14.10.1998
-17.03.2004
-20.10.2004
 
 01.01.2022
 01.01.1998
 01.04.1998
 01.10.1998
 28.12.1998
-01.07.2004
-01.01.2005
 
 Modification
 
 Référence ROB
 
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4643,8 +4655,6 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
-Contenu modifié
 
 10-108
 15-4
@@ -4662,7 +4672,9 @@ Contenu modifié
 14-109
 15-64
 21-006
+21-111
 21-127
+22-022
 95-48
 96-85
 97-16
@@ -4687,8 +4699,6 @@ Contenu modifié
 98-7
 98-45
 98-74
-04-24
-04-86
 
 154.21
 
@@ -4722,6 +4732,8 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -4737,6 +4749,8 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+17.03.2004
+20.10.2004
 26.01.2005
 24.08.2005
 26.10.2005
@@ -4777,6 +4791,8 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.07.2004
+01.01.2005
 01.04.2005
 01.11.2005
 01.01.2006
@@ -4842,6 +4858,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -4859,6 +4877,8 @@ Contenu modifié
 introduit
 Contenu modifié
 
+04-24
+04-86
 05-11
 05-104
 05-129
@@ -9585,371 +9605,141 @@ d'utilité publique ou de bienfaisance.
 
 1
 
-154.21-A5C
+154.21-A6
 
-Annexe 5C: Emoluments de la Police cantonale (POCA)
-(état au 01.01.2022)
+Annexe 6: Emoluments de la Direction des finances
+(état au 01.02.2022)
 
-Les émoluments suivants sont exprimés en points. Leur équivalent en francs
-est obtenu en multipliant le nombre de points par la valeur du point indiquée à
-l'article 4, alinéa 2 de la partie générale. Les émoluments fixés en fonction du
-temps requis sont régis par l'article 8 de la partie générale.
+Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
+obtenu en multipliant le nombre de points par la valeur du point indiquée à l’article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
+régis par l’article 8 de la partie générale.
 Points
 1.
 1.1
 1.2
 1.3
-1.4
-1.5
-1.6
-1.7
-1.8
-1.9
 2.
 2.1
-2.1.1
-2.1.2
-2.1.3
 2.2
-2.2.1
-2.2.2
-2.2.3
-2.2.4
-2.2.5
-
-1
-2
-
-Travail du personnel
-Instruction et travaux y relatifs avant ou après l'instruction, travail sur les
-lieux
-Constats, expertises, évaluations et enquêtes préliminaires (dans la
-mesure imputable), mesures spécifiques (acoustique du bruit)
-Transfert de personnes en établissement et transport de personnes pour
-les établissements
-Recherches et expertises dans des domaines spécifiques, participation à
-des procédures d'approbation des plans
-Plans établis suite à des accidents, et autres plans
-Travail pour des tiers, sur mandat
-Service d'ordre dépassant le service ordinaire de la police, avec service
-de piquet lors de manifestations, dans la mesure où aucune autre collectivité ne s'en charge
-Actions de recherche, par cas
-Décisions prononcées sur la base de la loi du 8 juin 1997 sur la police
-(LPol)1 ou du concordat du 15 novembre 2007 instituant des mesures
-contre la violence lors de manifestations sportives. 2
-Moyens, matériel et appareils
-Moyens d'engagement
-Moyens généraux (test d'haleine, test d'urine rapide, etc.)
-Utilisation de chiens de police, forfait par chien
-Piège à voleurs, forfait
-Matériel
-Matériel général (images, photographies, pièces de légitimation, frais de
-matériel de tiers, etc.)
-Matériel d'engagement
-...
-Plans établis par des services spécialisés
-Matériel de signalisation en prêt par pièce et par jour
-
-selon le temps requis
-selon le temps requis
-selon le temps requis
-selon le temps requis
-selon le temps requis
-selon le temps requis
-selon le temps requis
-selon le temps requis
-50 à 1000
-
-frais effectifs
-300
-250
-
-frais effectifs
-frais effectifs
-frais effectifs
-20
-
-RSB 551.1
-Annexe 1 à l'arrêté du Grand Conseil portant adhésion au concordat instituant des mesures
-contre la violence lors de manifestations sportives (RSB 559.14)
-
-2
-
-154.21-A5C
-
-2.2.6
-
-Coûts d'entrepôt du matériel
-
-2.2.7
 2.3
 
-Coûts de destruction du matériel
-Appareils
-Forfait pour utilisation d'appareil, entretien compris (en supplément à un
-émolument prévu au chiffre 1)
-Appareils d'une valeur inférieure ou égale à CHF 5000.Appareils d'une valeur supérieure à CHF 5000.- et inférieure ou égale à
-10'000.Appareils d'une valeur supérieure à CHF 10'000.Grue à bateau
-Par intervention, avec croisillon et câbles
-Par intervention, sans croisillon et câbles
-Suspension d'un bateau à la grue, par jour
-Stationnement d'un bateau à l'emplacement de la grue, par jour
-Supplément pour la mise en cale sèche, le mât restant dressé, par intervention
-Supplément par demi-heure supplémentaire
-Systèmes d'immobilisation (p. ex. sabot)
-Utilisation de ponts à bascules et de pèseroues
-Véhicules
-Emolument de base
-Émolument de base pour motocycles
-Émolument de base pour voitures
-Émolument de base pour véhicules spéciaux
-Emolument de base pour camion lance-eau, avec personnel (sauf règlement particulier)
-Indemnisation d'utilisation
-Motocycle, par km
-Voiture, par km
-Véhicule spécial, par km
-Véhicule spécial, par heure de fonctionnement (s'il n'y a pas d'indemnisation par km)
-Camion lance-eau, avec personnel, par 24 h (sauf règlement particulier)
-Bateaux
-...
-Bateau avec moteur hors-bord, par heure
-Bateau avec moteur-bord, par heure
-Bateau avec plusieurs moteurs-bord, par heure
-Remorquage de véhicules
-Émolument de traitement, vélos
-Émolument de traitement, motocycles
-Émolument de traitement, voitures
-Frais de dépannage par une entreprise privée
-Remise de carburant lors de pannes
-
-2.3.1
-2.3.1.1
-2.3.1.2
-2.3.1.3
-2.3.2
-2.3.2.1
-2.3.2.2
-2.3.2.3
-2.3.2.4
-2.3.2.5
-2.3.2.6
-2.3.3
-2.3.4
+2.4
+2.5
+2.6
+2.7
+2.8
+2.9
+2.10
 3.
 3.1
-3.1.1
-3.1.2
-3.1.3
-3.1.4
 3.2
-3.2.1
-3.2.2
-3.2.3
-3.2.4
-3.2.5
 3.3
-3.3.1
-3.3.2
-3.3.3
-3.3.4
 3.4
-3.4.1
-3.4.2
-3.4.3
-3.4.4
-3.5
-
-Points
-25 par m2 ou 35 par
-m3 (par mois)
-frais effectifs
-
-100
-200
-500
-80
-60
-160
-40
-70
-50
-260
-10 à 35
-
-60
-100
-250
-1000
-
-1
-1,5
-2,5
-100
-10 000
-
-100
-150
-350
-40
-250
-300
-frais effectifs
-
-3
-3.5.1
-3.5.2
-3.6
-3.6.1
-3.6.2
-3.6.3
 4.
 4.1
-4.1.1
-4.1.2
-4.1.3
-4.1.4
+
+1
+
+RS 211.412.11
+
+Administration des finances
+Décisions concernant la péréquation financière directe
+Prestations extraordinaires du service des statistiques
+Publications de la section Péréquation financière en matière de
+statistiques
+Intendance des impôts
+Décisions de sursis en matière fiscale
+Décisions et avis préalables en matière fiscale
+Décisions de remise en matière fiscale portant sur un montant de
+a moins de CHF 2000 par an
+b CHF 2000 et plus
+...
+Examen des demandes de prolongation de délais en matière
+fiscale
+Rappel pour déclarations d’impôt non remises
+Prestations de services informatiques extraordinaires
+Attestation officielle en vue de l’exécution d’une convention de
+double imposition certifiant que les conditions requises pour l’assujettissement illimité sont remplies
+Estimation officielle de la valeur de rendement selon l’article 87 de
+la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)1
+Rappel en procédure d’encaissement
+Office du personnel
+Etablissement de statistiques et préparation de rapports concernant les traitements, les allocations sociales, etc.
+Réalisation de fastidieux calculs de traitement rétrospectifs ou
+prospectifs
+Réalisation d’évaluations informatiques
+Fourniture de conseils en matière d’informatique dans le domaine
+du personnel
+Office d’informatique et d’organisation
+Matériel de travail et de formation tel que brochures, guides,
+programmes, etc.
+
+gratuit
+selon le temps requis
+10 à 40
+
+gratuit
+50 à 2000
+gratuit
+50 à 1000
+
+5 à 300
+60
+selon les frais globaux
+10 à 60
+50 à 2000
+60
+
+selon le temps requis
+selon le temps requis
+selon les frais globaux
+selon le temps requis
+
+30 à 1000
+
+2
+
+154.21-A6
+
 4.2
+4.2.1
+4.2.2
 
+4.2.2a
+
+4.2.3
+
+4.2.4
 4.3
-
-4.3.1
-
-4.3.2
-
-4.3.3
 5.
-5.1
-5.1.1
-5.1.2
-5.1.3
-5.1.4
-5.1.5
-5.1.6
-5.1.7
-5.1.8
-5.2
-5.2.1
-5.2.2
-5.2.3
 
-154.21-A5C
-Essence, 5 l
-Diesel, 20 l
-Dépôt
-Émolument de dépôt pour véhicules de tout type séquestrés par la police,
-par jour (dès la levée, la décision de mise sous séquestre, etc.)
-Émolument de dépôt pour bateaux de tout type séquestrés par la police,
-par jour (dès la levée, la décision de mise sous séquestre, etc.)
-Émolument de dépôt pour véhicules de tout type séquestrés par des tiers,
-par jour (dès le 1er jour)
-Alarme et intervention
-Emolument annuel pour dispositif d'alarme en cas d'agression, d'effraction ou d'incendie, avec raccordement direct à la police
-Dispositif d'alarme effraction/agression (type A)
-Dispositif d'alarme effraction/agression (type B)
-Dispositif d'alarme incendie (type F)
-Les installations d'alarme des édifices servant des buts purement idéels
-(p.ex. musées) sont exemptées.
-Émolument unique pour le traitement et la mise en service, avec élaboration du dispositif d'intervention, mais sans dispositif d'alarme incendie
-Emolument pour fausse alarme (sauf alarme incendie) dans le cas d'une
-installation avec ou sans raccordement direct à la police, si un engagement policier est déclenché; facturation à partir de la deuxième fausse
-alarme survenue la même année civile
-pour les installations d'alarme avec raccordement à la police ou les
-installations où l'alarme est transmise à la Police cantonale par une
-centrale d'alarme privée via Alarmlink
-pour les installations d'alarme où l'alarme est transmise à la Police cantonale par une centrale d'alarme privée au moyen du téléphone ou par un
-autre moyen (sans utilisation du système Alarmlink)
-pour les installations d'alarme où l'alarme est directement transmise à la
-Police cantonale au moyen du téléphone ou par un autre moyen (sans
-passer par un raccordement à la police ou une centrale d'alarme privée)
-Autres émoluments
-Formulaires et attestations
-Attestations à l'intention des assurances
-Attestations à l'intention de tiers
-Établissement d'avis de perte de pièces de légitimation
-Communication de renseignements et de dossiers aux sociétés d'assurance
-Dossier de photographies, jusqu'à six pages
-Dossier de photographies, jusqu'à douze pages
-Dossier de photographies, plus de douze pages
-Absence sans excuse en cas de convocation à une expertise
-Cas OTR
-Décision d'exemption, par personne
-Forfait pour accompagnement de transports
-Rappel pour renouvellement d'autorisation
+1
 
-Points
-70
-100
+RSB 731.21
 
-10
-40
-10
+Services selon l’article 40, alinéa 3 O GERES (RSB 152.051)
+Communication de données des registres sous forme de liste
+simple, triée par caractères, par liste
+Communication de données des registres sous forme de liste complexe, triée par groupes de données et classée par caractère, par
+liste
+Communication de données des registres en procédure d’appel ou
+d’annonce, par compte d’utilisateur et par an (hors coûts externes,
+qui sont facturés en plus)
+Communication de données des registres sous forme de liste programmée avec sélection par groupes de données et classée selon
+plusieurs caractères, par liste (hors coûts externes, qui sont facturés en plus)
+Autres services en matière de tenue des registres (hors coûts externes, qui sont facturés en plus)
+Certificat au sens de l’article 7, alinéa 4 de l’ordonnance du 17 novembre 2021 concernant l’accord intercantonal sur les marchés publics (OAIMP)1
+...
 
-660
-270
-270
+1500
+3300
 
-680
+1500
 
-400
-
-480
-
-530
-
-70
-70
-40
-10 à 80
-600
-700
 selon le temps requis
-50
-80
-130
-50
 
-4
-
-5.3
-5.3.1
-5.3.2
-5.3.3
-5.4
-5.5
-5.6
-5.7
-6.
-6.1
-6.1.1
-6.1.2
-6.1.3
-6.2
-
-154.21-A5C
-Points
-Exécution de la législation sur les prestations de sécurité par des entreprises de sécurité privées
-Procédure de demande d'une autorisation d'exploitation (octroi ou rejet)
-500 à 1000
-Avertissement ou retrait de l'autorisation d'exploitation
-300 à 800
-Contrôle
 selon le temps requis
-Examen de la capacité à subir la détention
-selon le temps requis
-Cours sur les services de circulation
-200 à 400
-Cours sur les contrôles d'identité
-200 à 400
-Cours sur les amendes d'ordre
-200 à 400
-Divers
-Les émoluments de la présente annexe peuvent être réduits lorsque
-la perception totale de l'émolument ne respecterait manifestement pas le
-principe de proportionnalité;
-l'acte administratif s'applique à une organisation permanente ou provisoire
-d'utilité publique ou de bienfaisance.
-…
-…
+150
 
 1
 
