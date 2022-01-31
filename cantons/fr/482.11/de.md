@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/25590/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220524/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 482.11
 Ausführungsreglement zum Gesetz über den Schutz der
 Kulturgüter (ARKGSG)
-vom 17.08.1993 (Fassung in Kraft getreten am 01.10.2012)
+vom 17.08.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 7. November 1991 über den Schutz der Kulturgüter (KGSG);
@@ -41,8 +41,9 @@ Das Unterstützungsgesuch ist zusammen mit einer Beschreibung des
 Projekts, einem detaillierten Voranschlag und einem Finanzierungsplan
 schriftlich an das Amt für Kulturgüter zu richten. Auf Verlangen hat der Gesuchsteller alle weiteren Auskünfte und Belege nachzuliefern.
 2
-Die Direktion für Erziehung, Kultur und Sport (die Direktion) entscheidet
-auf Antrag der Kulturgüterkommission (die Kommission) über die Gewährung und die Art der Unterstützung.
+Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion)
+entscheidet auf Antrag der Kulturgüterkommission (die Kommission) über
+die Gewährung und die Art der Unterstützung.
 3
 Ist die Unterstützung finanzieller Art, so hat sie die Form einer Subvention.
 1
@@ -793,13 +794,10 @@ Kulturgüter.
 Kulturgüterschutz – R
 
 d)
-
 e)
-
 f)
 
 g)
-
 h)
 i)
 j)
@@ -842,12 +840,10 @@ Ausführung ihrer Aufgaben für den Schutz der archäologischen Kulturgüter.
 Kulturgüterschutz – R
 
 e)
-
 f)
 
 g)
 h)
-
 i)
 j)
 
@@ -1344,6 +1340,7 @@ Beschluss
 09.11.2010
 26.06.2012
 25.09.2012
+04.03.2022
 
 Berührtes Element
 Art. 59
@@ -1360,8 +1357,10 @@ Art. 59
 Art. 33
 Art. 10
 Art. 41
+Art. 2 Abs. 2
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -1392,6 +1391,7 @@ Inkrafttreten
 01.07.2010
 01.03.2012
 01.10.2012
+01.02.2022
 
 Quelle (ASF seit 2002)
 2003_029
@@ -1408,10 +1408,12 @@ Quelle (ASF seit 2002)
 2010_117
 2012_054
 2012_088
+2022_026
 
 Inkrafttreten
 01.09.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1439,12 +1441,11 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
-01.01.2003
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 373 / d 377
 2003_029
+2022_026
 2002_120
 2003_029
 2002_120
@@ -1472,13 +1473,12 @@ BL/AGS 2001 f 295 / d 298
 2002_120
 2003_029
 2002_120
-2002_120
-2003_029
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 2
+Art. 2 Abs. 2
 Art. 6
 Art. 6
 Art. 8
@@ -1506,12 +1506,9 @@ Art. 33
 Art. 34
 Art. 34
 Art. 35
-Art. 36
-Art. 36
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 geändert
@@ -1545,6 +1542,7 @@ geändert
 Beschluss
 17.08.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
 14.11.2002
@@ -1572,8 +1570,6 @@ Beschluss
 14.11.2002
 04.02.2003
 14.11.2002
-14.11.2002
-04.02.2003
 
 24
 
@@ -1581,6 +1577,8 @@ Beschluss
 
 Kulturgüterschutz – R
 Berührtes Element
+Art. 36
+Art. 36
 Art. 39
 Art. 40
 Art. 41
@@ -1649,8 +1647,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Beschluss
+14.11.2002
+04.02.2003
 04.02.2003
 04.02.2003
 04.02.2003
@@ -1691,6 +1693,8 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2003
+01.01.2003
 01.10.2012
 01.01.2003
 01.01.2003
@@ -1723,6 +1727,8 @@ Inkrafttreten
 01.01.2003
 
 Quelle (ASF seit 2002)
+2002_120
+2003_029
 2003_029
 2003_029
 2003_029

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/25590/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 482.11
 Règlement d'exécution de la loi sur la protection des biens
 culturels (RELPBC)
-du 17.08.1993 (version entrée en vigueur le 01.10.2012)
+du 17.08.1993 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 7 novembre 1991 sur la protection des biens culturels (LPBC);
@@ -46,9 +46,8 @@ La demande d'aide doit être adressée par écrit au Service des biens culturels
 accompagnée d'une présentation du projet, d'un budget détaillé et d'un plan
 de financement. Le requérant fournira, sur demande, tous les autres renseignements et pièces justificatives nécessaires.
 2
-La Direction de l'instruction publique, de la culture et du sport (ci-après: la
-Direction) décide de l'octroi de l'aide et en détermine la nature, sur le préavis
-de la Commission des biens culturels (ci-après: la Commission).
+La Direction de la formation et des affaires culturelles (ci-après: la Direction) décide de l'octroi de l'aide et en détermine la nature, sur le préavis de la
+Commission des biens culturels (ci-après: la Commission).
 3
 Si l'aide est financière, elle revêt la forme de la subvention.
 
@@ -1318,6 +1317,7 @@ Elément touché
 09.11.2010
 26.06.2012
 25.09.2012
+04.03.2022
 
 Art. 58
 Art. 59
@@ -1334,9 +1334,11 @@ Art. 59
 Art. 33
 Art. 10
 Art. 41
+Art. 2 al. 2
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -1370,6 +1372,7 @@ vigueur
 01.07.2010
 01.03.2012
 01.10.2012
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1377,6 +1380,7 @@ Entrée en
 vigueur
 01.09.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2003
@@ -1401,8 +1405,6 @@ vigueur
 01.01.2003
 01.01.2003
 01.07.2010
-01.01.2003
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -1421,11 +1423,13 @@ Source (ROF depuis 2002)
 2010_117
 2012_054
 2012_088
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2
+Art. 2 al. 2
 Art. 6
 Art. 6
 Art. 8
@@ -1450,8 +1454,6 @@ Art. 32
 Art. 33
 Art. 33
 Art. 33
-Art. 34
-Art. 34
 
 Type de
 modification
@@ -1482,11 +1484,11 @@ modifié
 modifié
 modifié
 modifié
-modifié
 
 Adoption
 17.08.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
 14.11.2002
@@ -1511,13 +1513,12 @@ Adoption
 14.11.2002
 04.02.2003
 09.11.2010
-14.11.2002
-04.02.2003
 
 23
 
 BL/AGS 1993 f 373 / d 377
 2003_029
+2022_026
 2002_120
 2003_029
 2002_120
@@ -1542,13 +1543,13 @@ BL/AGS 2001 f 295 / d 298
 2002_120
 2003_029
 2010_117
-2002_120
-2003_029
 
 482.11
 
 Protection des biens culturels – R
 Elément touché
+Art. 34
+Art. 34
 Art. 35
 Art. 36
 Art. 36
@@ -1624,8 +1625,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 Adoption
+14.11.2002
+04.02.2003
 14.11.2002
 14.11.2002
 04.02.2003
@@ -1673,6 +1678,8 @@ vigueur
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2003
+01.01.2003
 01.10.2012
 01.01.2003
 01.01.2003
@@ -1705,6 +1712,8 @@ vigueur
 01.01.2003
 
 Source (ROF depuis 2002)
+2002_120
+2003_029
 2002_120
 2002_120
 2003_029
