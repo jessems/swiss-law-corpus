@@ -3,1258 +3,405 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211583/fr"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/7236/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.0.13
-Ordonnance désignant les unités administratives des
-Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.01.2022)
+
+Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
+
+du 09.07.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
-l'organisation du Conseil d'Etat et de l'administration (LOCEA);
+
+Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
 
 Arrête:
-Art. 1
 
-Direction de l'instruction publique, de la culture et du sport
-(DICS)
-1
-La Direction de l'instruction publique, de la culture et du sport comprend les
-unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DICS);
-b) le Service de l'enseignement obligatoire de langue française (SEnOF);
-c) le Service de l'enseignement obligatoire de langue allemande (SEnOA);
-d) le Service de l'enseignement spécialisé et des mesures d'aide (SESAM);
-e) le Service de l'enseignement secondaire du deuxième degré (S2);
-f)
-le Service des affaires universitaires (SAfU);
-g) le Service de l'orientation professionnelle et de la formation des adultes
-(SOPFA);
-h) le Service des subsides de formation (SSF);
-i)
-le Service du sport (SSpo);
-j)
-le Service de la culture (SeCu);
-k) le Service archéologique (SAEF);
-l)
-le Service des biens culturels (SBC);
-m) le Service des ressources (SRess).
-2
-Lui sont rattachées administrativement les unités suivantes:
-a) l'Université (Uni);
-b) la Haute Ecole pédagogique (HEP);
+###### Art. 1 Direction de la formation et des affaires culturelles (DFAC)
 
-1
+<sup>1</sup> La Direction de la formation et des affaires culturelles comprend les unités administratives subordonnées suivantes:
 
-Unités administratives des Directions et de la Chancellerie – O
+- a) le Secrétariat général (SG-DFAC);
+- b) le Service de l'enseignement obligatoire de langue française (SEnOF);
+- c) le Service de l'enseignement obligatoire de langue allemande (SEnOA);
+- d) le Service de l'enseignement spécialisé et des mesures d'aide (SESAM);
+- e) le Service de l'enseignement secondaire du deuxième degré (S2);
+- f) le Service des affaires universitaires (SAfU);
+- g) le Service de l'orientation professionnelle et de la formation des adultes (SOPFA);
+- h) le Service des subsides de formation (SSF);
+- i) …
+- j) le Service de la culture (SeCu);
+- k) le Service archéologique (SAEF);
+- l) le Service des biens culturels (SBC);
+- m) le Service des ressources (SRess).
 
-c)
-d)
-e)
+<sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
-122.0.13
+- a) l'Université (Uni);
+- b) la Haute Ecole pédagogique (HEP);
+- c) …
+- d) …
+- e) l'Office cantonal du matériel scolaire (OCMS).
 
-…
-…
-l'Office cantonal du matériel scolaire (OCMS).
+###### Art. 2 Direction de la sécurité, de la justice et du sport (DSJS)
 
-Art. 2
-Direction de la sécurité et de la justice (DSJ)
-1
-La Direction de la sécurité et de la justice comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DSJ);
-b) la Police cantonale (Pol);
-c) le Service de la protection de la population et des affaires militaires
-(SPPAM);
-d) le Service de la population et des migrants (SPoMi);
-e) le Service de la police du commerce (SPoCo);
-f)
-le Service de la justice (SJ);
-g) le Service de l'exécution des sanctions pénales et de la probation
-(SESPP);
-bis
-g ) ...
-h) …
-i)
-…
-j)
-…
-2
-Lui sont rattachées administrativement les unités suivantes:
-a) l'Office de la circulation et de la navigation (OCN);
-b) l'Etablissement cantonal d'assurance des bâtiments (ECAB);
-c) …
-d) l'Etablissement de détention fribourgeois (EDFR);
-e) …
-Art. 3
-Direction des institutions, de l'agriculture et des forêts (DIAF)
-1
-La Direction des institutions, de l'agriculture et des forêts comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DIAF);
-b) le Service des affaires institutionnelles, des naturalisations et de l'état
-civil (SAINEC);
-c) le Service des communes (SCom);
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport comprend les unités administratives subordonnées suivantes:
 
-2
+- a) le Secrétariat général (SG-DSJS);
+- b) la Police cantonale (Pol);
+- c) le Service de la protection de la population et des affaires militaires (SPPAM);
+- d) le Service de la population et des migrants (SPoMi);
+- e) le Service de la police du commerce (SPoCo);
+- f) le Service de la justice (SJ);
+- g) le Service de l'exécution des sanctions pénales et de la probation (SESPP);
+- g<sup>bis</sup>) ...
+- h) …
+- i) …
+- j) …
+- k) le Service du sport (SSpo).
 
-Unités administratives des Directions et de la Chancellerie – O
+<sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
-122.0.13
+- a) l'Office de la circulation et de la navigation (OCN);
+- b) l'Etablissement cantonal d'assurance des bâtiments (ECAB);
+- c) …
+- d) l'Etablissement de détention fribourgeois (EDFR);
+- e) …
 
-d) …
-e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
-f)
-…
-g) le Service des forêts et de la nature (SFN).
-2
-Lui sont rattachées administrativement les unités suivantes:
-a) les Préfectures;
-b) …
-c) Grangeneuve;
-d) l'Etablissement d'assurance des animaux de rente (Sanima);
-e) …
-Art. 4
-Direction de l'économie et de l'emploi (DEE)
-1
-La Direction de l'économie et de l'emploi comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DEE);
-b) la Promotion économique du canton de Fribourg (PromFR);
-c) le Service public de l'emploi (SPE);
-d) le Service du registre du commerce (SRC);
-e) le Service de la formation professionnelle (SFP);
-f)
-le Service de l'énergie (SdE);
-g) le Service de la statistique (SStat);
-h) le Service du logement (SLog).
-2
-Lui sont rattachées administrativement les unités suivantes:
-a) la Caisse publique de chômage (CPCh);
-b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//
-FR);
-c) l'Etablissement cantonal de promotion foncière (ECPF).
-Art. 5
-Direction de la santé et des affaires sociales (DSAS)
-1
-La Direction de la santé et des affaires sociales comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DSAS);
-b) le Service de la santé publique (SSP);
-c) le Service du médecin cantonal (SMC);
-3
+###### Art. 3 Direction des institutions, de l'agriculture et des forêts (DIAF)
 
-Unités administratives des Directions et de la Chancellerie – O
+<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts comprend les unités administratives subordonnées suivantes:
 
-122.0.13
+- a) le Secrétariat général (SG-DIAF);
+- b) le Service des affaires institutionnelles, des naturalisations et de l'état civil (SAINEC);
+- c) le Service des communes (SCom);
+- d) …
+- e) le Service de la sécurité alimentaire et des affaires vétérinaires (SAAV);
+- f) …
+- g) le Service des forêts et de la nature (SFN).
 
-d) le Service dentaire scolaire (SDS);
-e) …
-f)
-…
-g) …
-h) …
-i)
-le Service de la prévoyance sociale (SPS);
-j)
-le Service de l'action sociale (SASoc);
-k) le Service de l'enfance et de la jeunesse (SEJ);
-l)
-…
-2
-Lui sont rattachées administrativement les unités suivantes:
-a) l'hôpital fribourgeois (HFR);
-b) le Réseau fribourgeois de soins en santé mentale (RFSM);
-c) l'Etablissement cantonal des assurances sociales (ECAS);
-d) le Bureau de l'égalité hommes-femmes et de la famille (BEF).
-Art. 6
-Direction des finances (DFIN)
-1
-La Direction des finances comprend les unités administratives subordonnées
-suivantes:
-a) le Secrétariat général (SG-DFIN);
-b) l'Administration des finances (AFin);
-c) le Service cantonal des contributions (SCC);
-d) …
-e) le Service du personnel et d'organisation (SPO);
-f)
-le Service de l'informatique et des télécommunications (SITel);
-g) le Service du cadastre et de la géomatique (SCG);
-h) les Registres fonciers (par district: RFSa, RFSi, RFGr, RFLac, RFGl,
-RFBr, RFVe).
-2
-Lui sont rattachées administrativement les unités suivantes:
-a) l'Inspection des finances (IF);
-b) la Caisse de prévoyance du personnel de l'Etat (CPPEF).
+<sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
-4
+- a) les Préfectures;
+- b) …
+- c) Grangeneuve;
+- d) l'Etablissement d'assurance des animaux de rente (Sanima);
+- e) …
 
-Unités administratives des Directions et de la Chancellerie – O
+###### Art. 4 Direction de l'économie, de l'emploi et de la formation professionnelle (DEEF)
 
-122.0.13
+<sup>1</sup> La Direction de l'économie, de l'emploi et de la formation professionnelle comprend les unités administratives subordonnées suivantes:
 
-Art. 7
+- a) le Secrétariat général (SG-DEEF);
+- b) la Promotion économique du canton de Fribourg (PromFR);
+- c) le Service public de l'emploi (SPE);
+- d) le Service du registre du commerce (SRC);
+- e) le Service de la formation professionnelle (SFP);
+- f) le Service de l'énergie (SdE);
+- g) le Service de la statistique (SStat);
+- h) le Service du logement (SLog).
 
-Direction de l'aménagement, de l'environnement et des constructions (DAEC)
-1
-La Direction de l'aménagement, de l'environnement et des constructions
-comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DAEC);
-b) le Service des constructions et de l'aménagement (SeCA);
-c) le Service de l'environnement (SEn);
-cbis) le Service de la mobilité (SMo);
-d) le Service des ponts et chaussées (SPC);
-e) …
-f)
-le Service des bâtiments (SBat).
-Art. 8
-Chancellerie d'Etat (CHA)
-1
-La Chancellerie d'Etat comprend les unités administratives subordonnées
-suivantes:
-a) le Service de législation (SLeg);
-b) le Service d'achat du matériel et des imprimés (SAMI);
-c) les Archives de l'Etat (AEF).
-2
-Lui sont en outre rattachés administrativement l'Autorité cantonale de la
-transparence et de la protection des données (ATPrD) ainsi que le médiateur
-ou la médiatrice cantonal-e.
-Art. 9
-Services centraux
-1
-Sont des services centraux au sens de l'article 51 LOCEA les unités administratives suivantes:
-a) le Service de législation;
-b) l'Administration des finances;
-c) le Service du personnel et d'organisation;
-d) le Service de l'informatique et des télécommunications;
-e) le Service des bâtiments;
-f)
-le Service d'achat du matériel et des imprimés;
-g) les Archives de l'Etat.
+<sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
-5
+- a) la Caisse publique de chômage (CPCh);
+- b) la Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR);
+- c) l'Etablissement cantonal de promotion foncière (ECPF).
 
-Unités administratives des Directions et de la Chancellerie – O
+###### Art. 5 Direction de la santé et des affaires sociales (DSAS)
 
-122.0.13
+<sup>1</sup> La Direction de la santé et des affaires sociales comprend les unités administratives subordonnées suivantes:
 
-Art. 10
-Organigrammes
-1
-Les organigrammes officiels des Directions du Conseil d'Etat et de la Chancellerie d'Etat figurent dans l'annexe 1 de la présente ordonnance.
-2
-Le Service du personnel et d'organisation édicte des directives relatives aux
-organigrammes, soumises à l'approbation du Conseil d'Etat et portant notamment sur:
-a) les aspects complémentaires relatifs à la présentation graphique des organigrammes des Directions, en vue de la diffusion de ces derniers sur
-Internet et dans d'autres publications;
-b) la présentation des organigrammes des unités administratives soumises
-aux règles de l'identité visuelle de l'Etat;
-c) les processus d'établissement et de mise à jour des organigrammes;
-d) les principes de publication des organigrammes sur les sites Internet de
-l'Etat et dans d'autres publications.
-Art. 11
-Exécution et entrée en vigueur
-1
-La Direction des finances est chargée de l'exécution de la présente ordonnance, qui entre en vigueur le 1er janvier 2003.
+- a) le Secrétariat général (SG-DSAS);
+- b) le Service de la santé publique (SSP);
+- c) le Service du médecin cantonal (SMC);
+- d) le Service dentaire scolaire (SDS);
+- e) …
+- f) …
+- g) …
+- h) …
+- i) le Service de la prévoyance sociale (SPS);
+- j) le Service de l'action sociale (SASoc);
+- k) le Service de l'enfance et de la jeunesse (SEJ);
+- l) …
 
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
+<sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
-Organigrammes (art. 10)
+- a) l'hôpital fribourgeois (HFR);
+- b) le Réseau fribourgeois de soins en santé mentale (RFSM);
+- c) l'Etablissement cantonal des assurances sociales (ECAS);
+- d) le Bureau de l'égalité hommes-femmes et de la famille (BEF).
 
-6
+###### Art. 6 Direction des finances (DFIN)
 
-122.0.13
+<sup>1</sup> La Direction des finances comprend les unités administratives subordonnées suivantes:
 
-Unités administratives des Directions et de la Chancellerie – O
-Tableau des modifications – Par date d'adoption
-Adoption
+- a) le Secrétariat général (SG-DFIN);
+- b) l'Administration des finances (AFin);
+- c) le Service cantonal des contributions (SCC);
+- d) …
+- e) le Service du personnel et d'organisation (SPO);
+- f) le Service de l'informatique et des télécommunications (SITel);
+- g) le Service du cadastre et de la géomatique (SCG);
+- h) les Registres fonciers (par district: RFSa, RFSi, RFGr, RFLac, RFGl, RFBr, RFVe).
 
-Elément touché
+<sup>2</sup> Lui sont rattachées administrativement les unités suivantes:
 
-09.07.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-03.12.2002
-21.12.2004
-21.12.2004
-18.05.2005
-28.06.2005
-12.12.2006
-12.12.2006
-27.03.2007
-27.03.2007
-03.07.2007
-03.07.2007
-04.09.2007
-04.09.2007
-10.12.2007
-10.12.2007
-10.12.2007
-11.02.2008
-11.02.2008
-19.05.2009
-19.05.2009
-15.09.2009
-15.09.2009
-15.09.2009
-29.06.2010
-29.06.2010
-30.11.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-14.12.2010
-06.12.2011
-06.12.2011
-06.12.2011
-20.12.2011
-28.02.2012
-28.02.2012
+- a) l'Inspection des finances (IF);
+- b) la Caisse de prévoyance du personnel de l'Etat (CPPEF).
 
-Acte
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Titre de l'acte
-Art. 1
-Art. 2
-Art. 2
-Art. 5
-Art. 8
-Art. 2
-Art. 2
-Annexe 1
-Art. 3
-Annexe 1
-Art. 2
-Annexe 1
-Art. 1
-Annexe 1
-Art. 3
-Art. 5
-Annexe 1
-Art. 5
-Annexe 1
-Art. 5
-Annexe 1
-Art. 3
-Art. 5
-Annexe 1
-Art. 2
-Annexe 1
-Art. 2
-Art. 2
-Art. 8
-Annexe 1
-Art. 2
-Art. 8
-Annexe 1
-Art. 4
-Art. 7
-Annexe 1
-Art. 2
-Art. 5
-Annexe 1
+###### Art. 7 Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (DIME)
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement comprend les unités administratives subordonnées suivantes:
 
-7
+- a) le Secrétariat général (SG-DIME);
+- b) le Service des constructions et de l'aménagement (SeCA);
+- c) le Service de l'environnement (SEn);
+- c<sup>bis</sup>) le Service de la mobilité (SMo);
+- d) le Service des ponts et chaussées (SPC);
+- e) …
+- f) le Service des bâtiments (SBat).
 
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2005
-01.01.2005
-01.06.2005
-01.07.2005
-01.01.2007
-01.01.2007
-01.03.2007
-01.03.2007
-01.07.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.06.2009
-01.06.2009
-01.01.2010
-01.01.2010
-01.01.2010
-01.07.2010
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+###### Art. 8 Chancellerie d'Etat (CHA)
 
-Source (ROF depuis 2002)
-2002_078
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_131
-2002_132
-2002_132
-2002_132
-2004_166
-2004_166
-2005_049
-2005_070
-2006_161
-2006_161
-2007_044
-2007_044
-2007_072
-2007_072
-2007_082
-2007_082
-2007_126
-2007_126
-2007_126
-2008_016
-2008_016
-2009_057
-2009_057
-2009_102
-2009_102
-2009_102
-2010_075
-2010_075
-2010_153
-2010_138
-2010_138
-2010_138
-2010_144
-2010_144
-2010_144
-2011_135
-2011_135
-2011_135
-2011_148
-2012_017
-2012_017
+<sup>1</sup> La Chancellerie d'Etat comprend les unités administratives subordonnées suivantes:
 
-122.0.13
+- a) le Service de législation (SLeg);
+- b) le Service d'achat du matériel et des imprimés (SAMI);
+- c) les Archives de l'Etat (AEF).
 
-Unités administratives des Directions et de la Chancellerie – O
-Adoption
+<sup>2</sup> Lui est en outre rattachée administrativement l'Autorité cantonale de la transparence, de la protection des données et de la médiation (ATPrDM).
 
-Elément touché
+###### Art. 9 Services centraux
 
-13.03.2012
-13.03.2012
-03.12.2012
-27.05.2014
-27.05.2014
-04.11.2014
-16.03.2015
-16.03.2015
-16.06.2015
-16.06.2015
-07.12.2015
-07.12.2015
-07.12.2015
-14.12.2015
-14.12.2015
-14.12.2015
-08.11.2016
-08.11.2016
-05.12.2017
-05.12.2017
-02.04.2019
-02.04.2019
-02.04.2019
+<sup>1</sup> Sont des services centraux au sens de l'article 51 LOCEA les unités administratives suivantes:
 
-Art. 10
-Annexe 1
-Art. 3
-Art. 7
-Annexe 1
-Art. 5
-Art. 3
-Annexe 1
-Art. 6
-Annexe 1
-Art. 8
-Art. 9
-Annexe 1
-Art. 1
-Art. 4
-Annexe 1
-Art. 8
-Annexe 1
-Art. 2
-Annexe 1
-Art. 3 al. 1, g)
-Art. 7 al. 1, e)
-Annexe 1
+- a) le Service de législation;
+- b) l'Administration des finances;
+- c) le Service du personnel et d'organisation;
+- d) le Service de l'informatique et des télécommunications;
+- e) le Service des bâtiments;
+- f) le Service d'achat du matériel et des imprimés;
+- g) les Archives de l'Etat.
 
-31.08.2021
-31.08.2021
-14.12.2021
-14.12.2021
-14.12.2021
+###### Art. 10 Organigrammes
 
-Art. 4 al. 2, c)
-Annexe 1
-Art. 3 al. 1, d)
-Art. 3 al. 2, c)
-Annexe 1
+<sup>1</sup> Les organigrammes officiels des Directions du Conseil d'Etat et de la Chancellerie d'Etat figurent dans l'annexe 1 de la présente ordonnance.
 
-Type de
-modification
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-contenu modifié
-modifié
-abrogé
-titre et contenu modifiés
-introduit
-contenu modifié
-abrogé
-modifié
-contenu modifié
+<sup>2</sup> Le Service du personnel et d'organisation édicte des directives relatives aux organigrammes, soumises à l'approbation du Conseil d'Etat et portant notamment sur:
 
-Entrée en
-vigueur
-15.03.2012
-15.03.2012
-01.01.2013
-01.07.2014
-01.07.2014
-01.01.2015
-01.04.2015
-01.04.2015
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2017
-01.01.2017
-01.01.2018
-01.01.2018
-01.04.2019
-01.04.2019
-01.04.2019
+- a) les aspects complémentaires relatifs à la présentation graphique des organigrammes des Directions, en vue de la diffusion de ces derniers sur Internet et dans d'autres publications;
+- b) la présentation des organigrammes des unités administratives soumises aux règles de l'identité visuelle de l'Etat;
+- c) les processus d'établissement et de mise à jour des organigrammes;
+- d) les principes de publication des organigrammes sur les sites Internet de l'Etat et dans d'autres publications.
 
-Source (ROF depuis 2002)
+###### Art. 11 Exécution et entrée en vigueur
 
-01.10.2020
-01.10.2020
-01.01.2022
-01.01.2022
-01.01.2022
-
-2021_103
-2021_103
-2021_186
-2021_186
-2021_186
-
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2015
-01.01.2003
-01.01.2003
-01.01.2005
-01.07.2005
-01.01.2007
-01.07.2007
-01.07.2010
-01.01.2011
-
-Source (ROF depuis 2002)
-
-2012_023
-2012_023
-2012_115
-2014_052
-2014_052
-2014_080
-2015_025
-2015_025
-2015_054
-2015_054
-2015_134
-2015_134
-2015_134
-2015_137
-2015_137
-2015_137
-2016_149
-2016_149
-2017_107
-2017_107
-2019_023
-2019_023
-2019_023
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Titre de l'acte
-Art. 1
-Art. 1
-Art. 1
-Art. 1
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-09.07.2002
-03.12.2002
-03.12.2002
-03.12.2002
-04.09.2007
-14.12.2015
-03.12.2002
-03.12.2002
-21.12.2004
-28.06.2005
-12.12.2006
-03.07.2007
-29.06.2010
-30.11.2010
-
-8
+<sup>1</sup> La Direction des finances est chargée de l'exécution de la présente ordonnance, qui entre en vigueur le 1<sup>er</sup> janvier 2003.
 
 2002_078
-2002_132
-2002_131
-2002_132
-2007_082
-2015_137
-2002_131
-2002_132
-2004_166
-2005_070
-2006_161
-2007_072
-2010_075
-2010_153
 
-122.0.13
-
-Unités administratives des Directions et de la Chancellerie – O
-Elément touché
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3 al. 1, d)
-Art. 3 al. 1, g)
-Art. 3 al. 2, c)
-Art. 4
-Art. 4
-Art. 4
-Art. 4 al. 2, c)
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 6
-Art. 6
-Art. 7
-Art. 7
-Art. 7
-Art. 7 al. 1, e)
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 8
-Art. 9
-Art. 10
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-
-Adoption
-14.12.2010
-14.12.2010
-20.12.2011
-05.12.2017
-03.12.2002
-27.03.2007
-10.12.2007
-15.09.2009
-03.12.2012
-16.03.2015
-14.12.2021
-02.04.2019
-14.12.2021
-03.12.2002
-06.12.2011
-14.12.2015
-31.08.2021
-03.12.2002
-21.12.2004
-10.12.2007
-11.02.2008
-19.05.2009
-15.09.2009
-28.02.2012
-04.11.2014
-03.12.2002
-16.06.2015
-03.12.2002
-06.12.2011
-27.05.2014
-02.04.2019
-03.12.2002
-18.05.2005
-14.12.2010
-14.12.2010
-07.12.2015
-08.11.2016
-07.12.2015
-13.03.2012
-12.12.2006
-27.03.2007
-03.07.2007
-04.09.2007
-10.12.2007
-11.02.2008
-19.05.2009
-15.09.2009
-29.06.2010
-14.12.2010
-14.12.2010
-06.12.2011
-
-9
-
-Entrée en
-vigueur
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2018
-01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
-01.04.2015
-01.01.2022
-01.04.2019
-01.01.2022
-01.01.2003
-01.01.2012
-01.01.2015
-01.10.2020
-01.01.2003
-01.01.2005
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.01.2012
-01.01.2015
-01.01.2003
-01.01.2016
-01.01.2003
-01.01.2012
-01.07.2014
-01.04.2019
-01.01.2003
-01.06.2005
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2017
-01.01.2016
-15.03.2012
-01.01.2007
-01.03.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2012
-
-Source (ROF depuis 2002)
-2010_138
-2010_144
-2011_148
-2017_107
-2002_131
-2007_044
-2007_126
-2009_102
-2012_115
-2015_025
-2021_186
-2019_023
-2021_186
-2002_131
-2011_135
-2015_137
-2021_103
-2002_131
-2004_166
-2007_126
-2008_016
-2009_057
-2009_102
-2012_017
-2014_080
-2002_131
-2015_054
-2002_131
-2011_135
-2014_052
-2019_023
-2002_131
-2005_049
-2010_138
-2010_144
-2015_134
-2016_149
-2015_134
-2012_023
-2006_161
-2007_044
-2007_072
-2007_082
-2007_126
-2008_016
-2009_057
-2009_102
-2010_075
-2010_138
-2010_144
-2011_135
-
-122.0.13
-
-Unités administratives des Directions et de la Chancellerie – O
-Elément touché
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-titre et contenu modifiés
-contenu modifié
-contenu modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
-28.02.2012
-13.03.2012
-27.05.2014
-16.03.2015
-16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
-05.12.2017
-02.04.2019
-
-Entrée en
-vigueur
-01.01.2012
-15.03.2012
-01.07.2014
-01.04.2015
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
-01.01.2018
-01.04.2019
-
-31.08.2021
-14.12.2021
-
-01.10.2020
-01.01.2022
-
-2021_103
-2021_186
-
-10
-
-2012_017
-2012_023
-2014_052
-2015_025
-2015_054
-2015_134
-2015_137
-2016_149
-2017_107
-2019_023
-
-Unités administratives des Directions et de la Chancellerie – O
-
-122.0.13
-
-ANNEXE 1
-Organigrammes (art. 10)
-Direction de l’instruction publique, de la culture et du sport (DICS)
-
-1
-
-Unités administratives des Directions et de la Chancellerie – O
-
-Direction de la sécurité et de la justice (DSJ)
-
-2
-
-122.0.13
-
-Unités administratives des Directions et de la Chancellerie – O
-
-122.0.13
-
-Direction des institutions, de l’agriculture et des forêts (DIAF)
-
-3
-
-Unités administratives des Directions et de la Chancellerie – O
-
-Direction de l’économie et de l’emploi (DEE)
-
-4
-
-122.0.13
-
-Unités administratives des Directions et de la Chancellerie – O
-
-122.0.13
-
-Direction de la santé et des affaires sociales (DSAS)
-
-Direction
-
-Direction de la santé
-et des affaires sociales
-(DSAS)
-
-Secrétariat général
-
-Secrétariat général
-(SG-DSAS)
-
-Unité administrative
-subordonnée (Service)
-
-Service
-de la santé publique
-(SSP)
-
-Service du médecin
-cantonal
-(SMC)
-
-Service dentaire
-scolaire
-(SDS)
-
-Service de la
-prévoyance sociale
-(SPS)
-
-Service
-de l’action sociale
-(SASoc)
-
-Service
-de l’enfance
-et de la jeunesse
-(SEJ)
-
-hôpital fribourgeois
-(HFR)
-
-Réseau fribourgeois
-de soins en santé mentale
-(RFSM)
-
-Etablissement
-cantonal des
-assurances sociales
-(ECAS)
-
-Unité rattachée
-administrativement
-
-Bureau de l’égalité
-hommes-femmes
-et de la famille
-(BEF)
-
-5
-
-Unités administratives des Directions et de la Chancellerie – O
-
-Direction des finances (DFIN)
-
-6
-
-122.0.13
-
-Unités administratives des Directions et de la Chancellerie – O
-
-122.0.13
-
-Direction de l’aménagement, de l’environnement et des constructions
-(DAEC)
-
-7
-
-Unités administratives des Directions et de la Chancellerie – O
-
-Chancellerie d’Etat (CHA)
-
-8
-
-122.0.13
+# ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
+
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/4029)
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 09.07.2002 | Acte | acte de base | 01.01.2003 | 2002_078 |
+| 03.12.2002 | Art. 1 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 2 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 3 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 4 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 5 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 6 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 7 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Art. 8 | modifié | 01.01.2003 | 2002_131 |
+| 03.12.2002 | Titre de l'acte | modifié | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 1 | modifié | 01.01.2003 | 2002_132 |
+| 03.12.2002 | Art. 2 | modifié | 01.01.2003 | 2002_132 |
+| 21.12.2004 | Art. 2 | modifié | 01.01.2005 | 2004_166 |
+| 21.12.2004 | Art. 5 | modifié | 01.01.2005 | 2004_166 |
+| 18.05.2005 | Art. 8 | modifié | 01.06.2005 | 2005_049 |
+| 28.06.2005 | Art. 2 | modifié | 01.07.2005 | 2005_070 |
+| 12.12.2006 | Art. 2 | modifié | 01.01.2007 | 2006_161 |
+| 12.12.2006 | Annexe 1 | contenu modifié | 01.01.2007 | 2006_161 |
+| 27.03.2007 | Art. 3 | modifié | 01.03.2007 | 2007_044 |
+| 27.03.2007 | Annexe 1 | contenu modifié | 01.03.2007 | 2007_044 |
+| 03.07.2007 | Art. 2 | modifié | 01.07.2007 | 2007_072 |
+| 03.07.2007 | Annexe 1 | contenu modifié | 01.07.2007 | 2007_072 |
+| 04.09.2007 | Art. 1 | modifié | 01.01.2008 | 2007_082 |
+| 04.09.2007 | Annexe 1 | contenu modifié | 01.01.2008 | 2007_082 |
+| 10.12.2007 | Art. 3 | modifié | 01.01.2008 | 2007_126 |
+| 10.12.2007 | Art. 5 | modifié | 01.01.2008 | 2007_126 |
+| 10.12.2007 | Annexe 1 | contenu modifié | 01.01.2008 | 2007_126 |
+| 11.02.2008 | Art. 5 | modifié | 01.01.2008 | 2008_016 |
+| 11.02.2008 | Annexe 1 | contenu modifié | 01.01.2008 | 2008_016 |
+| 19.05.2009 | Art. 5 | modifié | 01.06.2009 | 2009_057 |
+| 19.05.2009 | Annexe 1 | contenu modifié | 01.06.2009 | 2009_057 |
+| 15.09.2009 | Art. 3 | modifié | 01.01.2010 | 2009_102 |
+| 15.09.2009 | Art. 5 | modifié | 01.01.2010 | 2009_102 |
+| 15.09.2009 | Annexe 1 | contenu modifié | 01.01.2010 | 2009_102 |
+| 29.06.2010 | Art. 2 | modifié | 01.07.2010 | 2010_075 |
+| 29.06.2010 | Annexe 1 | contenu modifié | 01.07.2010 | 2010_075 |
+| 30.11.2010 | Art. 2 | modifié | 01.01.2011 | 2010_153 |
+| 14.12.2010 | Art. 2 | modifié | 01.01.2011 | 2010_138 |
+| 14.12.2010 | Art. 8 | modifié | 01.01.2011 | 2010_138 |
+| 14.12.2010 | Annexe 1 | contenu modifié | 01.01.2011 | 2010_138 |
+| 14.12.2010 | Art. 2 | modifié | 01.01.2011 | 2010_144 |
+| 14.12.2010 | Art. 8 | modifié | 01.01.2011 | 2010_144 |
+| 14.12.2010 | Annexe 1 | contenu modifié | 01.01.2011 | 2010_144 |
+| 06.12.2011 | Art. 4 | modifié | 01.01.2012 | 2011_135 |
+| 06.12.2011 | Art. 7 | modifié | 01.01.2012 | 2011_135 |
+| 06.12.2011 | Annexe 1 | contenu modifié | 01.01.2012 | 2011_135 |
+| 20.12.2011 | Art. 2 | modifié | 01.01.2012 | 2011_148 |
+| 28.02.2012 | Art. 5 | modifié | 01.01.2012 | 2012_017 |
+| 28.02.2012 | Annexe 1 | contenu modifié | 01.01.2012 | 2012_017 |
+| 13.03.2012 | Art. 10 | modifié | 15.03.2012 | 2012_023 |
+| 13.03.2012 | Annexe 1 | contenu modifié | 15.03.2012 | 2012_023 |
+| 03.12.2012 | Art. 3 | modifié | 01.01.2013 | 2012_115 |
+| 27.05.2014 | Art. 7 | modifié | 01.07.2014 | 2014_052 |
+| 27.05.2014 | Annexe 1 | contenu modifié | 01.07.2014 | 2014_052 |
+| 04.11.2014 | Art. 5 | modifié | 01.01.2015 | 2014_080 |
+| 16.03.2015 | Art. 3 | modifié | 01.04.2015 | 2015_025 |
+| 16.03.2015 | Annexe 1 | contenu modifié | 01.04.2015 | 2015_025 |
+| 16.06.2015 | Art. 6 | modifié | 01.01.2016 | 2015_054 |
+| 16.06.2015 | Annexe 1 | contenu modifié | 01.01.2016 | 2015_054 |
+| 07.12.2015 | Art. 8 | modifié | 01.01.2016 | 2015_134 |
+| 07.12.2015 | Art. 9 | modifié | 01.01.2016 | 2015_134 |
+| 07.12.2015 | Annexe 1 | contenu modifié | 01.01.2016 | 2015_134 |
+| 14.12.2015 | Art. 1 | modifié | 01.01.2015 | 2015_137 |
+| 14.12.2015 | Art. 4 | modifié | 01.01.2015 | 2015_137 |
+| 14.12.2015 | Annexe 1 | contenu modifié | 01.01.2015 | 2015_137 |
+| 08.11.2016 | Art. 8 | modifié | 01.01.2017 | 2016_149 |
+| 08.11.2016 | Annexe 1 | contenu modifié | 01.01.2017 | 2016_149 |
+| 05.12.2017 | Art. 2 | modifié | 01.01.2018 | 2017_107 |
+| 05.12.2017 | Annexe 1 | contenu modifié | 01.01.2018 | 2017_107 |
+| 02.04.2019 | Art. 3 al. 1, g) | modifié | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Art. 7 al. 1, e) | abrogé | 01.04.2019 | 2019_023 |
+| 02.04.2019 | Annexe 1 | titre et contenu modifiés | 01.04.2019 | 2019_023 |
+| 31.08.2021 | Art. 4 al. 2, c) | introduit | 01.10.2020 | 2021_103 |
+| 31.08.2021 | Annexe 1 | contenu modifié | 01.10.2020 | 2021_103 |
+| 14.12.2021 | Art. 3 al. 1, d) | abrogé | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Art. 3 al. 2, c) | modifié | 01.01.2022 | 2021_186 |
+| 14.12.2021 | Annexe 1 | contenu modifié | 01.01.2022 | 2021_186 |
+| 31.01.2022 | Art. 1 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 al. 1, i) | abrogé | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 al. 1, k) | introduit | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 4 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 7 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 7 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 8 al. 2 | modifié | 01.01.2022 | 2022_010 |
+| 31.01.2022 | Annexe 1 | contenu modifié | 01.01.2022 | 2022_010 |
+| 18.02.2022 | Art. 1 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 2 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 4 | titre modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 4 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 7 al. 1, a) | modifié | 01.02.2022 | 2022_018 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 09.07.2002 | 01.01.2003 | 2002_078 |
+| Titre de l'acte | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 1 | modifié | 04.09.2007 | 01.01.2008 | 2007_082 |
+| Art. 1 | modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Art. 1 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 1 al. 1, i) | abrogé | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 2 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
+| Art. 2 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
+| Art. 2 | modifié | 28.06.2005 | 01.07.2005 | 2005_070 |
+| Art. 2 | modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
+| Art. 2 | modifié | 03.07.2007 | 01.07.2007 | 2007_072 |
+| Art. 2 | modifié | 29.06.2010 | 01.07.2010 | 2010_075 |
+| Art. 2 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 2 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Art. 2 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 2 | modifié | 20.12.2011 | 01.01.2012 | 2011_148 |
+| Art. 2 | modifié | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Art. 2 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 2 al. 1, k) | introduit | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 3 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 3 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
+| Art. 3 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Art. 3 | modifié | 03.12.2012 | 01.01.2013 | 2012_115 |
+| Art. 3 | modifié | 16.03.2015 | 01.04.2015 | 2015_025 |
+| Art. 3 al. 1, d) | abrogé | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 3 al. 1, g) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 3 al. 2, c) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 4 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 4 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 4 | modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Art. 4 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 4 | titre modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 4 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 4 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 4 al. 2, c) | introduit | 31.08.2021 | 01.10.2020 | 2021_103 |
+| Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 5 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
+| Art. 5 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
+| Art. 5 | modifié | 11.02.2008 | 01.01.2008 | 2008_016 |
+| Art. 5 | modifié | 19.05.2009 | 01.06.2009 | 2009_057 |
+| Art. 5 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Art. 5 | modifié | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 5 | modifié | 04.11.2014 | 01.01.2015 | 2014_080 |
+| Art. 6 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 6 | modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Art. 7 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 7 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 7 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 7 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 7 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 7 al. 1, a) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 7 al. 1, e) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 8 | modifié | 03.12.2002 | 01.01.2003 | 2002_131 |
+| Art. 8 | modifié | 18.05.2005 | 01.06.2005 | 2005_049 |
+| Art. 8 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Art. 8 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Art. 8 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 8 | modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
+| Art. 8 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 9 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 10 | modifié | 13.03.2012 | 15.03.2012 | 2012_023 |
+| Annexe 1 | contenu modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
+| Annexe 1 | contenu modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Annexe 1 | contenu modifié | 03.07.2007 | 01.07.2007 | 2007_072 |
+| Annexe 1 | contenu modifié | 04.09.2007 | 01.01.2008 | 2007_082 |
+| Annexe 1 | contenu modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
+| Annexe 1 | contenu modifié | 11.02.2008 | 01.01.2008 | 2008_016 |
+| Annexe 1 | contenu modifié | 19.05.2009 | 01.06.2009 | 2009_057 |
+| Annexe 1 | contenu modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
+| Annexe 1 | contenu modifié | 29.06.2010 | 01.07.2010 | 2010_075 |
+| Annexe 1 | contenu modifié | 14.12.2010 | 01.01.2011 | 2010_138 |
+| Annexe 1 | contenu modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
+| Annexe 1 | contenu modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Annexe 1 | contenu modifié | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Annexe 1 | contenu modifié | 13.03.2012 | 15.03.2012 | 2012_023 |
+| Annexe 1 | contenu modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Annexe 1 | contenu modifié | 16.03.2015 | 01.04.2015 | 2015_025 |
+| Annexe 1 | contenu modifié | 16.06.2015 | 01.01.2016 | 2015_054 |
+| Annexe 1 | contenu modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Annexe 1 | contenu modifié | 14.12.2015 | 01.01.2015 | 2015_137 |
+| Annexe 1 | contenu modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
+| Annexe 1 | contenu modifié | 05.12.2017 | 01.01.2018 | 2017_107 |
+| Annexe 1 | titre et contenu modifiés | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Annexe 1 | contenu modifié | 31.08.2021 | 01.10.2020 | 2021_103 |
+| Annexe 1 | contenu modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Annexe 1 | contenu modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
