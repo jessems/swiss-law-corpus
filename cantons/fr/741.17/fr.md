@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.17"
 title: "Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse"
 lang: "fr"
-version: "2012-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.17/versions/6862/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.17/versions/7351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33524"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance déléguant à la commune de Fribourg des compétences en matière routière
 
-du 22.05.2012 (version entrée en vigueur le 01.06.2012)
+du 22.05.2012 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 - b) d'exécuter le service d'hiver et les autres travaux d'entretien et d'exploitation pour les sections représentées sur le plan no 2;
 - c) d'interdire et de restreindre la circulation et le stationnement sur son territoire, à l'exception des limitations de vitesse.
 
-<sup>2</sup> L'Etat, par la Direction de l'aménagement, de l'environnement et des constructions, reste toutefois compétent pour interdire et restreindre la circulation et le stationnement pour les projets cantonaux situés sur le territoire de la commune.
+<sup>2</sup> L'Etat, par la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement, reste toutefois compétent pour interdire et restreindre la circulation et le stationnement pour les projets cantonaux situés sur le territoire de la commune.
 
 ###### Art. 2
 
@@ -72,11 +72,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 22.05.2012 | Acte | acte de base | 01.06.2012 | 2012_045 |
+| 18.03.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 22.05.2012 | 01.06.2012 | 2012_045 |
+| Art. 1 al. 2 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 
 [^1]: Note d'auteur: les plans mentionnés à l'alinéa 1 let. a et b de cet article peuvent être consultés au- près du Service des ponts et chaussées.
