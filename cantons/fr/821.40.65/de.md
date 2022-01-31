@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "de"
-version: "2021-03-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/6788/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/7415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMME-COVID-19)
 
-vom 05.05.2020 (Fassung in Kraft getreten am 09.03.2021)
+vom 05.05.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -105,14 +105,14 @@ beschliesst:
 
 <sup>1</sup> Für die Einreichung und Bearbeitung der Gesuche gemäss Artikel 3 Abs. 1 und 2 gelten die folgenden Modalitäten:
 
-- a) Einreichung: Das begründete Gesuch um Finanzhilfe wird dem Generalsekretariat der Volkswirtschaftsdirektion (GS-VWD) gestützt auf die Verluste im Quartal, das dem Gesuch vorangeht, vorgelegt.
-- b) Auskunftspflicht: Das GS-VWD ist befugt, von der Gesuchstellerin oder vom Gesuchsteller zu verlangen, dass sie oder er innert einer angemessenen Frist zusätzliche Informationen oder Auskünfte erteilt, die für die Bearbeitung des Gesuchs benötigt werden. Werden die verlangten Auskünfte nicht innerhalb der gesetzten Frist erteilt, wird dies als Rückzug des Gesuchs gewertet.
+- a) Einreichung: Das begründete Gesuch um Finanzhilfe wird dem Generalsekretariat der Volkswirtschafts- und Berufsbildungsdirektion (GS-VWBD) gestützt auf die Verluste im Quartal, das dem Gesuch vorangeht, vorgelegt.
+- b) Auskunftspflicht: Das GS-VWBD ist befugt, von der Gesuchstellerin oder vom Gesuchsteller zu verlangen, dass sie oder er innert einer angemessenen Frist zusätzliche Informationen oder Auskünfte erteilt, die für die Bearbeitung des Gesuchs benötigt werden. Werden die verlangten Auskünfte nicht innerhalb der gesetzten Frist erteilt, wird dies als Rückzug des Gesuchs gewertet.
 - c) Vorbehalt: Der Staat behält sich das Recht vor, die Gesuche von Medien, die vor der Coronakrise mit strukturellen Schwierigkeiten konfrontiert waren, einer vertieften Prüfung zu unterziehen.
-- d) Entscheid: Die Volkswirtschaftsdirektion (VWD) erlässt den Entscheid; der Entscheid ist nicht anfechtbar.
+- d) Entscheid: Die Volkswirtschafts- und Berufsbildungsdirektion (VWBD) erlässt den Entscheid; der Entscheid ist nicht anfechtbar.
 
-<sup>3</sup> Für die Gewährung der Finanzhilfen gemäss Artikel 3 Abs. 2 Bst. c Ziff. 3 wird die Finanzkompetenz des Volkswirtschaftsdirektors auf 50'000 Franken erhöht.
+<sup>3</sup> Für die Gewährung der Finanzhilfen gemäss Artikel 3 Abs. 2 Bst. c Ziff. 3 wird die Finanzkompetenz des Volkswirtschafts- und Berufsbildungsdirektors auf 50'000 Franken erhöht.
 
-<sup>4</sup> Mit dem Ausfüllen des Gesuchformulars ermächtigen die Gesuchstellerinnen und Gesuchsteller das GS-VWD, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton und Gemeinde) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
+<sup>4</sup> Mit dem Ausfüllen des Gesuchformulars ermächtigen die Gesuchstellerinnen und Gesuchsteller das GS-VWBD, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton und Gemeinde) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 
 ###### Art. 4a Verlängerung des A-fonds-perdu-Beitrags
 
@@ -154,12 +154,22 @@ beschliesst:
 | 01.09.2020 | Art. 6 | eingefügt | 11.09.2020 | 2020_106 |
 | 09.03.2021 | Art. 4a | eingefügt | 09.03.2021 | 2021_032 |
 | 09.03.2021 | Art. 6 Abs. 3 | eingefügt | 09.03.2021 | 2021_032 |
+| 01.04.2022 | Art. 4 Abs. 1, a) | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 Abs. 1, b) | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 Abs. 1, d) | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 Abs. 3 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 Abs. 4 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.05.2020 | 08.05.2020 | 2020_051 |
+| Art. 4 Abs. 1, a) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 Abs. 1, b) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 Abs. 1, d) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 Abs. 3 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 Abs. 4 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4a | eingefügt | 09.03.2021 | 09.03.2021 | 2021_032 |
 | Art. 6 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
 | Art. 6 Abs. 3 | eingefügt | 09.03.2021 | 09.03.2021 | 2021_032 |
