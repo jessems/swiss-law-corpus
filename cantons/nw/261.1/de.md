@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/942/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gerichte und die Justizbehörden
 
 (Gerichtsgesetz, GerG)
 
-vom 09.06.2010 (Stand 01.01.2021)
+vom 09.06.2010 (Stand 01.02.2022)
 
 Der Landrat von Nidwalden,
 
@@ -66,7 +66,7 @@ beschliesst:
 
 ###### Art. 5 Gerichtsschreiberinnen und Gerichtsschreiber
 
-<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber wirken bei der Instruktion der Fälle und bei der Entscheidfindung mit. Sie haben beratende Stimme.
+<sup>1</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber wirken auf Verlangen des Präsidiums beziehungsweise der Prozessleitung bei der Instruktion der Fälle und bei der Entscheidfindung mit. \*
 
 <sup>2</sup> Sie erarbeiten unter der Verantwortung einer Richterin oder eines Richters Referate und redigieren die Entscheide der Gerichte.
 
@@ -622,7 +622,7 @@ beschliesst:
 
 <sup>1</sup> Jedes Mitglied des Gerichts muss bei der Beratung seine Meinung bekanntgeben und kann Anträge stellen.
 
-<sup>2</sup> Bei allen Gerichten hat die Gerichtsschreiberin oder der Gerichtsschreiber beratende Stimme.
+<sup>2</sup> Die Gerichtsschreiberinnen und Gerichtsschreiber haben beratende Stimme, sofern sie vom Präsidium beziehungsweise der Prozessleitung beigezogen werden. \*
 
 ###### Art. 75 Beschlussfassung
 
@@ -1156,12 +1156,15 @@ A 2010,1031, 1575
 | 26.08.2020 | 01.01.2021 | Art. 12 Abs. 2 | geändert | A 2020, 1761, 2456 |
 | 26.08.2020 | 01.01.2021 | Art. 41 Abs. 1 | geändert | A 2020, 1761, 2456 |
 | 26.08.2020 | 01.01.2021 | Art. 130c | eingefügt | A 2020, 1761, 2456 |
+| 27.10.2021 | 01.02.2022 | Art. 5 Abs. 1 | geändert | A 2021, 1944, A 2022, 104 |
+| 27.10.2021 | 01.02.2022 | Art. 74 Abs. 2 | geändert | A 2021, 1944, A 2022, 104 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2011 | Erstfassung | A 2010,1031, 1575 |
+| Art. 5 Abs. 1 | 27.10.2021 | 01.02.2022 | geändert | A 2021, 1944, A 2022, 104 |
 | Art. 7 Abs. 1 | 22.10.2014 | 30.12.2014 | geändert | A 2014, 1851, A 2015, 52 |
 | Art. 9 Abs. 2, 4. | 29.06.2016 | 01.01.2017 | aufgehoben | A 2016, 1180, 1604 |
 | Art. 12 Abs. 1, 1. | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
@@ -1186,6 +1189,7 @@ A 2010,1031, 1575
 | Art. 61 | 29.06.2016 | 01.01.2017 | aufgehoben | A 2016, 1180, 1604 |
 | Art. 71 Abs. 2 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
 | Art. 72 | 29.06.2016 | 01.01.2017 | aufgehoben | A 2016, 1180, 1604 |
+| Art. 74 Abs. 2 | 27.10.2021 | 01.02.2022 | geändert | A 2021, 1944, A 2022, 104 |
 | Art. 79 | 29.06.2016 | 01.01.2017 | totalrevidiert | A 2016, 1180, 1604 |
 | Art. 83a | 11.06.2014 | 01.11.2014 | eingefügt | A 2014, 1085, 1578 |
 | Art. 85 Abs. 3, 3. | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743, A 2012, 558 |
