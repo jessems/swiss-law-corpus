@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/6843/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/7296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Vollzeit-Handelsmittelschule
 
 (VHR)
 
-vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2021)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -56,7 +56,7 @@ beschliesst:
 
 <sup>5</sup> Der Eintritt erfolgt zu Beginn des Schuljahres, ausser es liegen aussergewöhnliche Umstände vor.
 
-<sup>6</sup> Die Angaben zum Aufnahmeverfahren, darunter insbesondere die Anmeldefrist, werden von der Direktion für Erziehung, Kultur und Sport (nachfolgend: die Direktion) jeweils vor dem 31. Januar im Amtsblatt veröffentlicht.
+<sup>6</sup> Die Angaben zum Aufnahmeverfahren, darunter insbesondere die Anmeldefrist, werden von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) jeweils vor dem 31. Januar im Amtsblatt veröffentlicht.
 
 ###### Art. 3 Verteilung
 
@@ -644,11 +644,13 @@ beschliesst:
 | 21.06.2016 | Erlass | Grunderlass | 01.08.2016 | 2016_086 |
 | 26.05.2021 | Art. 36 | aufgehoben | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 37 | aufgehoben | 01.08.2021 | 2021_056 |
+| 04.03.2022 | Art. 2 Abs. 6 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.06.2016 | 01.08.2016 | 2016_086 |
+| Art. 2 Abs. 6 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 36 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 37 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
