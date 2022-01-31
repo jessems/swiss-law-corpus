@@ -3,159 +3,94 @@ jurisdiction: "FR"
 number: "190.12"
 title: "Verordnung über die kantonale Kommission für Fragen der Anstaltsseelsorge"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23319/fr"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.12/versions/8420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5312"
-format: "pdf"
+format: "lexwork"
 ---
 
 190.12
-Ordonnance relative à la Commission cantonale pour les
-questions d'aumônerie
-du 03.06.2003 (version entrée en vigueur le 01.01.2011)
+
+Ordonnance relative à la Commission cantonale pour les questions d'aumônerie
+
+du 03.06.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 23 de la loi du 26 septembre 1990 concernant les rapports entre
-les Eglises et l'Etat;
+
+Vu l'article 23 de la loi du 26 septembre 1990 concernant les rapports entre les Eglises et l'Etat;
+
 Considérant:
-Actuellement, les questions d'aumônerie sont réglées par les Directions dont
-relèvent les établissements concernés. Or les problèmes qui se posent aujourd'hui dans ce domaine nécessitent impérativement une coordination
-cantonale et une plate-forme de discussion réunissant tous les partenaires
-concernés. L'institution d'une commission répond à cette nécessité.
+
+Actuellement, les questions d'aumônerie sont réglées par les Directions dont relèvent les établissements concernés. Or les problèmes qui se posent aujourd'hui dans ce domaine nécessitent impérativement une coordination cantonale et une plate-forme de discussion réunissant tous les partenaires concernés. L'institution d'une commission répond à cette nécessité.
+
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
 Arrête:
-Art. 1
-Statut
-1
-Il est institué une Commission cantonale pour les questions d'aumônerie
-(ci-après: la Commission).
-2
-La Commission est rattachée administrativement à la Direction des institutions, de l'agriculture et des forêts.
-Art. 2
-Composition
-1
-La Commission est composée d'un président ou d'une présidente et de huit
-autres membres, nommés par le Conseil d'Etat sur la proposition des ins tances représentées.
-2
-Elle comprend:
-a) deux personnes représentant l'Eglise catholique romaine;
-b) deux personnes représentant l'Eglise évangélique réformée;
 
-1
+###### Art. 1 Statut
 
-Commission cantonale pour les questions d'aumônerie - O
+<sup>1</sup> Il est institué une Commission cantonale pour les questions d'aumônerie (ci-après: la Commission).
 
-190.12
+<sup>2</sup> La Commission est rattachée administrativement à la Direction des institutions, de l'agriculture et des forêts.
 
-c)
+###### Art. 2 Composition
 
-quatre personnes représentant les Directions concernées (Direction de
-l'économie et de l'emploi, Direction de l'instruction publique, de la
-culture et du sport, Direction de la sécurité et de la justice, Direction
-de la santé et des affaires sociales).
-3
-Le président ou la présidente ne peut appartenir ni à l'administration cantonale ni à un organe d'une Eglise reconnue.
-4
-Le secrétariat de la Commission est assumé par le Secrétariat général de la
-Direction des institutions, de l'agriculture et des forêts.
-Art. 3
-Attributions
-1
-La Commission a les attributions suivantes:
-a) elle est l'organe consultatif du Conseil d'Etat pour toutes les questions
-relatives à l'aumônerie dans les établissements de l'Etat;
-b) elle tient à jour l'inventaire des aumôneries;
-c) elle évalue les besoins en matière d'aumônerie en tenant compte des
-intérêts des collectivités publiques et des Eglises reconnues;
-d) elle établit les projets de conventions prévus à l'article 23 al. 2 de la
-loi du 26 septembre 1990 concernant les rapports entre les Eglises et
-l'Etat;
-e) elle peut faire au Conseil d'Etat toute proposition concernant les questions d'aumônerie.
-Art. 4
-Fonctionnement
-1
-La Commission est convoquée par son président ou sa présidente chaque
-fois que les affaires l'exigent, ainsi qu'à la demande de deux membres; dans
-tous les cas, elle se réunit au moins deux fois par année.
-2
-Elle prend ses décisions en séance, en présence d'au moins cinq membres,
-à la majorité des membres présents; en cas d'égalité des voix, celle du pré sident ou de la présidente départage.
-3
-Elle peut constituer des groupes de travail particuliers et faire appel à des
-experts ou expertes externes.
-4
-Elle adresse chaque année un rapport au Conseil d'Etat sur son activité.
-Art. 5
-Indemnisation
-1
-Les membres de la Commission, ainsi que son ou sa secrétaire, sont in demnisés conformément aux dispositions en la matière.
+<sup>1</sup> La Commission est composée d'un président ou d'une présidente et de huit autres membres, nommés par le Conseil d'Etat sur la proposition des instances représentées.
 
-2
+<sup>2</sup> Elle comprend:
 
-Commission cantonale pour les questions d'aumônerie - O
+- a) deux personnes représentant l'Eglise catholique romaine;
+- b) deux personnes représentant l'Eglise évangélique réformée;
+- c) quatre personnes représentant les Directions concernées (Direction de l'économie, de l'emploi et de la formation professionnelle, Direction de la formation et des affaires culturelles, Direction de la sécurité, de la justice et du sport, Direction de la santé et des affaires sociales).
 
-Art. 6
-Entrée en vigueur
-1
-Cette ordonnance entre en vigueur le 1 er juillet 2003.
+<sup>3</sup> Le président ou la présidente ne peut appartenir ni à l'administration cantonale ni à un organe d'une Eglise reconnue.
 
-3
+<sup>4</sup> Le secrétariat de la Commission est assumé par le Secrétariat général de la Direction des institutions, de l'agriculture et des forêts.
 
-190.12
+###### Art. 3 Attributions
 
-190.12
+<sup>1</sup> La Commission a les attributions suivantes:
 
-Commission cantonale pour les questions d'aumônerie - O
+- a) elle est l'organe consultatif du Conseil d'Etat pour toutes les questions relatives à l'aumônerie dans les établissements de l'Etat;
+- b) elle tient à jour l'inventaire des aumôneries;
+- c) elle évalue les besoins en matière d'aumônerie en tenant compte des intérêts des collectivités publiques et des Eglises reconnues;
+- d) elle établit les projets de conventions prévus à l'article 23 al. 2 de la loi du 26 septembre 1990 concernant les rapports entre les Eglises et l'Etat[^1];
+- e) elle peut faire au Conseil d'Etat toute proposition concernant les questions d'aumônerie.
 
-Tableau des modifications – Par date d'adoption
-Adoption
+###### Art. 4 Fonctionnement
 
-Elément touché
+<sup>1</sup> La Commission est convoquée par son président ou sa présidente chaque fois que les affaires l'exigent, ainsi qu'à la demande de deux membres; dans tous les cas, elle se réunit au moins deux fois par année.
 
-03.06.2003
-21.12.2010
+<sup>2</sup> Elle prend ses décisions en séance, en présence d'au moins cinq membres, à la majorité des membres présents; en cas d'égalité des voix, celle du président ou de la présidente départage.
 
-Acte
-Art. 2
+<sup>3</sup> Elle peut constituer des groupes de travail particuliers et faire appel à des experts ou expertes externes.
 
-Type de
-modification
-acte de base
-modifié
+<sup>4</sup> Elle adresse chaque année un rapport au Conseil d'Etat sur son activité.
 
-Entrée en
-vigueur
-01.07.2003
-01.01.2011
+###### Art. 5 Indemnisation
 
-Source (ROF depuis 2002)
+<sup>1</sup> Les membres de la Commission, ainsi que son ou sa secrétaire, sont indemnisés conformément aux dispositions en la matière.
 
-Entrée en
-vigueur
-01.07.2003
-01.01.2011
+###### Art. 6 Entrée en vigueur
 
-Source (ROF depuis 2002)
+<sup>1</sup> Cette ordonnance entre en vigueur le 1<sup>er</sup> juillet 2003.
 
 2003_074
-2010_156
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 2
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 03.06.2003 | Acte | acte de base | 01.07.2003 | 2003_074 |
+| 21.12.2010 | Art. 2 | modifié | 01.01.2011 | 2010_156 |
+| 18.02.2022 | Art. 2 al. 2, c) | modifié | 01.02.2022 | 2022_018 |
 
-Adoption
-03.06.2003
-21.12.2010
+# Tableau des modifications – Par article
 
-4
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 03.06.2003 | 01.07.2003 | 2003_074 |
+| Art. 2 | modifié | 21.12.2010 | 01.01.2011 | 2010_156 |
+| Art. 2 al. 2, c) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 
-2003_074
-2010_156
+[^1]: RSF 190.1
