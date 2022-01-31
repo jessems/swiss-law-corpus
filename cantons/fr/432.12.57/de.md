@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.57"
 title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/32266/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6617"
 format: "pdf"
 ---
@@ -12,29 +12,28 @@ format: "pdf"
 432.12.57
 Verordnung über die Bachelor-Ausbildung in Pflege an der
 Hochschule für Gesundheit Freiburg
-vom 19.09.2006 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.09.2006 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg 1)
 gestützt auf das Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen (FHSG) und die entsprechenden Ausführungsbestimmungen;
-gestützt auf die interkantonale Vereinbarung vom 6. Juli 2001 über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale
-Arbeit (FH-GS);
+gestützt auf die interkantonale Vereinbarung vom 6. Juli 2001 über die Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit
+(FH-GS);
 gestützt auf die Interpretationsrichtlinien vom 5. und 6. Juni 2003 zu Artikel
 42 der interkantonalen Vereinbarung über die Errichtung der FH-GS;
 gestützt auf das Profil des Fachhochschulbereichs Gesundheit der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
 vom 13. Mai 2004;
 gestützt auf die Rahmenrichtlinien vom 10. März 2006 für die Organisation
 der Bachelorstudien HES-SO;
-gestützt auf die Richtlinien für den Studiengang Bachelor of Science in
-Pflege der HES-SO 8. September 2006;
+gestützt auf die Richtlinien für den Studiengang Bachelor of Science in Pflege der HES-SO 8. September 2006;
 gestützt auf die Richtlinien für die Zulassung zu den Bachelorstudiengängen
 im Bereich Gesundheit an der HES-SO vom 16. Oktober 2008, geändert am
 6. März 2009;
 gestützt auf die Rahmenrichtlinien vom 10. März 2006 für die Stellung der
 Bachelorstudierenden an der HES-SO;
-gestützt auf die Übergangsrichtlinien vom 19. Mai 2006 für den Umstieg
-von einem FH-Diplomstudium auf das Bachelor-System für die Studierenden des Bereichs Gesundheit an der HES-SO, die ihr Studienjahr nicht bestanden haben;
-gestützt auf den Rahmenstudienplan Bachelor HES-SO in Pflege vom
-8. September 2006;
+gestützt auf die Übergangsrichtlinien vom 19. Mai 2006 für den Umstieg von
+einem FH-Diplomstudium auf das Bachelor-System für die Studierenden des
+Bereichs Gesundheit an der HES-SO, die ihr Studienjahr nicht bestanden haben;
+gestützt auf den Rahmenstudienplan Bachelor HES-SO in Pflege vom 8. September 2006;
 gestützt auf das Gesetz vom 21. Juni 1994 über die Krankenpflegeschule
 (KPSG);
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
@@ -82,7 +81,8 @@ Art. 4
 
 Aufnahmekommission HfG-FR – Zusammensetzung und Organisation
 1
-Die Kommission setzt sich zusammen aus der Direktorin oder dem Direktor der HfG-FR, der oder dem Studiengangsverantwortlichen, zwei Lehrpersonen der HfG-FR und zwei Personen, die das Pflegepersonal vertreten.
+Die Kommission setzt sich zusammen aus der Direktorin oder dem Direktor
+der HfG-FR, der oder dem Studiengangsverantwortlichen, zwei Lehrpersonen der HfG-FR und zwei Personen, die das Pflegepersonal vertreten.
 2
 Sie wird vom Direktionsrat der HfG-FR bezeichnet.
 3
@@ -92,8 +92,9 @@ Aufnahmekommission HfG-FR – Befugnisse
 1
 Die Kommission übt folgende Befugnisse aus:
 a) Sie prüft die Bewerbungsdossiers.
-b) Sie entscheidet aufgrund des Bewerbungsdossiers und der Stellungnahme von Fachpersonen über die Aufnahme der Kandidatin oder des
-Kandidaten.
+b)
+
+Sie entscheidet aufgrund des Bewerbungsdossiers und der Stellungnahme von Fachpersonen über die Aufnahme der Kandidatin oder des Kandidaten.
 2
 
 Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
@@ -105,7 +106,7 @@ e)
 432.12.57
 
 Sie informiert die Kandidatin oder den Kandidaten.
-Sie stellt den Aufnahmeentscheid aus, der zur Immatrikulation berech tigt.
+Sie stellt den Aufnahmeentscheid aus, der zur Immatrikulation berechtigt.
 Sie evaluiert die Aufnahmekriterien und das Aufnahmeverfahren der
 HfG-FR und schlägt dem Direktionsrat der HfG-FR die Änderungen
 vor, die ihr nützlich erscheinen.
@@ -113,14 +114,13 @@ vor, die ihr nützlich erscheinen.
 Art. 6
 Aufnahmekommission HfG-FR – Arbeitsweise
 1
-Die Kommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder
-anwesend ist.
+Die Kommission ist beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 2
 Die oder der Studiengangsverantwortliche stellt die Dossiers der Kandidatinnen und Kandidaten vor.
 3
 Die Kommission beschliesst mit der Mehrheit der anwesenden Mitglieder.
-Die Präsidentin oder der Präsident kann stimmen; bei Stimmengleichheit
-fällt sie oder er den Stichentscheid.
+Die Präsidentin oder der Präsident kann stimmen; bei Stimmengleichheit fällt
+sie oder er den Stichentscheid.
 4
 Die Verhandlungen werden in einem Protokoll festgehalten.
 5
@@ -131,8 +131,7 @@ Aufnahmekommission HfG-FR – Entscheide
 Die Aufnahme kann davon abhängig gemacht werden, dass der verlangte
 Titel erlangt wird.
 2
-Ablehnende Entscheide müssen begründet werden und die Rechtsmittel
-anführen.
+Ablehnende Entscheide müssen begründet werden und die Rechtsmittel anführen.
 3
 
 Allgemeiner Ausbildungsrahmen
@@ -157,17 +156,17 @@ Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
 
 432.12.57
 
-2
-
 In besonderen Fällen können Ausnahmen bewilligt werden.
 Die maximale Studiendauer schliesst die Unterbrechung im Rahmen eines
 Langzeiturlaubs nicht ein.
+2
 3
 
 Art. 10
 Alternierende Ausbildung
 1
-In der Ausbildung alternieren theoretische und praktische Ausbildungsphasen an der Schule und am praktischen Ausbildungsort (praktische Ausbildung im weiten Sinne).
+In der Ausbildung alternieren theoretische und praktische Ausbildungsphasen an der Schule und am praktischen Ausbildungsort (praktische Ausbildung
+im weiten Sinne).
 2
 Die praktischen Ausbildungsphasen umfassen 40 Wochen, verteilt über die
 gesamte Ausbildungszeit.
@@ -175,18 +174,15 @@ gesamte Ausbildungszeit.
 Die praktischen Ausbildungsphasen werden nach dem Dispositiv der praktischen Ausbildung HES-S2 der HES-SO und den entsprechenden drei Vertragsebenen organisiert, d. h.:
 a) der Vereinbarung über die Praxisausbildung HES-S2 (zwischen der
 HES-SO und der Institution);
-b) dem Übereinkommen über die Organisation der Praxisausbildung
-(zwischen der Ausbildungsstätte und der Institution);
+b) dem Übereinkommen über die Organisation der Praxisausbildung (zwischen der Ausbildungsstätte und der Institution);
 c) dem Pädagogischen Dreiervertrag.
 Art. 11
 Übertritt innerhalb des Studiengangs
 1
-Die Studierenden können innerhalb des gleichen Studienganges beantra gen, die Ausbildungsstätte gemäss den in Artikel 4 der Richtlinien für den
-Studiengang Bachelor of Science in Pflege der HES-SO genannten Modali täten zu wechseln.
-4
-
-Studienorganisation
-
+Die Studierenden können innerhalb des gleichen Studienganges beantragen,
+die Ausbildungsstätte gemäss den in Artikel 4 der Richtlinien für den Studiengang Bachelor of Science in Pflege der HES-SO genannten Modalitäten
+zu wechseln.
+4 Studienorganisation
 Art. 12
 Studienjahr
 1
@@ -205,11 +201,11 @@ Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
 
 432.12.57
 
-2
-
 Jedes Semester besteht aus vier theoretischen Modulen im Umfang von 5
 ECTS-Credits und einem praktischen Ausbildungsmodul im Umfang von 10
 ECTS-Credits. Im letzten Jahr entspricht die Zeit, die für das Bachelor-Thesis-Modul aufgewendet wird, zwei theoretischen Modulen.
+2
+
 Art. 14
 Unterrichtssprache
 1
@@ -217,7 +213,8 @@ Die Unterrichtssprache ist Deutsch oder Französisch.
 Art. 15
 Zweisprachige Ausbildung
 1
-Die Studierenden können ihre Ausbildung zweisprachig deutsch-französisch absolvieren.
+Die Studierenden können ihre Ausbildung zweisprachig deutsch-französisch
+absolvieren.
 2
 Die Bedingungen für die zweisprachige Ausbildung richten sich nach den
 Bestimmungen der HES-SO.
@@ -230,11 +227,12 @@ sind in der Beschreibung der einzelnen Module festgelegt.
 Im Verhinderungsfall müssen die Studierenden die HfG-FR informieren.
 Dauert die Abwesenheit länger als drei Tage, so muss ein Arztzeugnis vorgelegt werden.
 3
-Im Zusammenhang mit den Modalitäten des Unterrichtsbesuchs entschei det die oder der lokale Studiengangsverantwortliche auf Vorschlag der oder
-des Modulverantwortlichen, wie die Abwesenheit kompensiert werden
-muss.
+Im Zusammenhang mit den Modalitäten des Unterrichtsbesuchs entscheidet
+die oder der lokale Studiengangsverantwortliche auf Vorschlag der oder des
+Modulverantwortlichen, wie die Abwesenheit kompensiert werden muss.
 4
-Für die Teilnahme an nichtobligatorischem Unterricht kann eine vorgängige Anmeldung verlangt werden. Die HfG-FR kann bei ungenügender Teilnehmerzahl einen Kurs streichen.
+Für die Teilnahme an nichtobligatorischem Unterricht kann eine vorgängige
+Anmeldung verlangt werden. Die HfG-FR kann bei ungenügender Teilnehmerzahl einen Kurs streichen.
 Art. 17
 Anwesenheitsregelung für die praktischen Ausbildungsphasen
 1
@@ -244,8 +242,7 @@ Pflicht. Im Verhinderungsfall müssen die Studierenden den praktischen Ausbildun
 Absenzen sind zu begründen.
 3
 Jedes Verhalten, das nicht mit den Anforderungen der Ausbildung und der
-Berufsausübung vereinbar ist, wird von der Bezugsperson oder der Praktikumsausbildnerin oder dem Praktikumsausbildner der oder dem lokalen
-Studiengangsverantwortlichen gemeldet.
+Berufsausübung vereinbar ist, wird von der Bezugsperson oder der Praktikumsausbildnerin oder dem Praktikumsausbildner der oder dem lokalen Studiengangsverantwortlichen gemeldet.
 
 5
 
@@ -258,7 +255,8 @@ Langzeiturlaub
 1
 Studierende, die ihre Ausbildung unterbrechen und später wieder aufnehmen möchten, können Urlaub beantragen. Die Direktion der HfG-FR entscheidet auf Empfehlung der oder des Studiengangsverantwortlichen.
 2
-Der Urlaub wird für ein Semester oder ein Jahr gewährt. Er kann verlängert werden. Die kumulierte Dauer des Urlaubs darf zwei Jahre nicht über schreiten.
+Der Urlaub wird für ein Semester oder ein Jahr gewährt. Er kann verlängert
+werden. Die kumulierte Dauer des Urlaubs darf zwei Jahre nicht überschreiten.
 3
 Während des Urlaubs bleibt die Studentin oder der Student an der HfG-FR
 immatrikuliert und bezahlt keine Studiengebühr.
@@ -266,15 +264,11 @@ Art. 19
 Anwendungsorientierte Forschung und Entwicklung
 1
 Die Studierenden können in die Forschung des Lehrkörpers und des Forschungspersonals einbezogen werden.
-5
-
-Evaluation und Promotion
-
+5 Evaluation und Promotion
 Art. 20
 Anrechnung
 1
-Alle Module sind obligatorisch und erlauben es insgesamt, das Ausbildungsprofil Pflege zu erreichen. Die Validierung aufgrund eines Evaluati onsdispositivs führt zur Anrechnung von ECTS-Credits. Die Credits werden
-gesamthaft gewährt oder nicht gewährt.
+Alle Module sind obligatorisch und erlauben es insgesamt, das Ausbildungsprofil Pflege zu erreichen. Die Validierung aufgrund eines Evaluationsdispositivs führt zur Anrechnung von ECTS-Credits. Die Credits werden gesamthaft gewährt oder nicht gewährt.
 2
 Das Evaluationsdispositiv für die Module wird in einer spezifischen Dokumentation für die Studierenden und die praktischen Ausbildungsorte ausgeführt.
 Art. 21
@@ -301,19 +295,18 @@ Wiederholung
 Wer die Credits (Kreditpunkte) eines Moduls nicht erhält, muss dieses validieren lassen, indem er oder sie es wiederholt oder die Prüfung des Moduls
 beim zweiten Mal besteht.
 2
-Jedes Modul kann nur einmal wiederholt werden. Wird ein Modul abge brochen, gilt es als nicht bestanden.
+Jedes Modul kann nur einmal wiederholt werden. Wird ein Modul abgebrochen, gilt es als nicht bestanden.
 3
-Die Unterrichtsform eines Moduls kann für Studierende, die das Modul
-zum ersten Mal absolvieren, und für diejenigen, die das Modul wiederholen,
-unterschiedlich sein.
+Die Unterrichtsform eines Moduls kann für Studierende, die das Modul zum
+ersten Mal absolvieren, und für diejenigen, die das Modul wiederholen, unterschiedlich sein.
 4
 Die Modalitäten für die Wiederholung werden von der oder dem lokalen
 Studiengangsverantwortlichen auf Vorschlag der oder des Modulverantwortlichen festgelegt.
 5
 Die bei der Wiederholung erzielte Note ersetzt die frühere Note.
 6
-Ein zweiter Misserfolg hat das definitive Nichtbestehen des Moduls und
-den Ausschluss vom Studiengang zur Folge.
+Ein zweiter Misserfolg hat das definitive Nichtbestehen des Moduls und den
+Ausschluss vom Studiengang zur Folge.
 Art. 23
 Zusatzarbeit
 1
@@ -324,8 +317,7 @@ Die praktischen Ausbildungsmodule können nicht mit einer Zusatzarbeit
 nachgeholt werden.
 3
 Die Modalitäten für die Zusatzarbeit sind im Modulbeschrieb festgehalten
-und werden von der oder dem lokalen Sudiengangsverantwortlichen auf
-Vorschlag der oder des Modulverantwortlichen festgelegt.
+und werden von der oder dem lokalen Sudiengangsverantwortlichen auf Vorschlag der oder des Modulverantwortlichen festgelegt.
 4
 Je nach Note, die für diese Zusatzarbeit erzielt wird (A bis E oder F, ausser
 Einschränkungen, die im Modulbeschrieb explizit erwähnt werden), werden
@@ -339,10 +331,10 @@ Die Anwesenheitsbedingungen gemäss Artikel 17 müssen eingehalten werden.
 Art. 25
 Misserfolg in der praktischen Ausbildung
 1
-Wird ein praktisches Ausbildungsmodul nicht bestanden, muss es wieder holt werden.
+Wird ein praktisches Ausbildungsmodul nicht bestanden, muss es wiederholt werden.
 2
-Ein zweiter Misserfolg hat das definitive Nichtbestehen des Moduls und
-den Ausschluss vom Studiengang zur Folge.
+Ein zweiter Misserfolg hat das definitive Nichtbestehen des Moduls und den
+Ausschluss vom Studiengang zur Folge.
 7
 
 Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
@@ -353,8 +345,7 @@ Art. 26
 Bachelor-Thesis
 1
 Die Studierenden müssen eine Bachelor-Thesis abfassen. Sie stellt einen
-ersten Schritt in die Forschung dar und unterstützt die Entwicklung der
-beruflichen Kompetenzen der Studierenden.
+ersten Schritt in die Forschung dar und unterstützt die Entwicklung der beruflichen Kompetenzen der Studierenden.
 2
 Die Bachelor-Thesis entspricht 15 ECTS-Credits und setzt sich aus zwei
 Elementen zusammen:
@@ -367,17 +358,19 @@ Die Bachelor-Thesis besteht aus einem schriftlichen Bericht und einer
 mündlichen Verteidigung vor einer mindestens aus zwei Personen bestehenden Jury, der die Betreuerin oder der Betreuer der Bachelor-Thesis und eine
 externe Fachperson aus der Berufspraxis angehören.
 4
-Die Bachelor-Thesis wird gemäss den allgemeinen Rahmenbedingungen
-zur Erstellung und Evaluation der Bachelor-Thesis des Studiengangs Bachelor HES-SO in Pflege verfasst.
+Die Bachelor-Thesis wird gemäss den allgemeinen Rahmenbedingungen zur
+Erstellung und Evaluation der Bachelor-Thesis des Studiengangs Bachelor
+HES-SO in Pflege verfasst.
 Art. 27
 Misserfolg bei der Bachelor-Thesis – Wiederholung
 1
-Wer für die Bachelor-Thesis die Note «F» erzielt, kann sie nur einmal wiederholen. Die Erstgutachterin oder der Erstgutachter der Bachelor-Thesis
-legt die Modalitäten der Wiederholung fest.
+Wer für die Bachelor-Thesis die Note «F» erzielt, kann sie nur einmal wiederholen. Die Erstgutachterin oder der Erstgutachter der Bachelor-Thesis legt
+die Modalitäten der Wiederholung fest.
 2
 Die bei der Wiederholung erzielte Note ersetzt die frühere Note.
 3
-Ein zweiter Misserfolg hat das definitive Nichtbestehen der Bachelor-The sis und den Ausschluss vom Studiengang zur Folge.
+Ein zweiter Misserfolg hat das definitive Nichtbestehen der Bachelor-Thesis
+und den Ausschluss vom Studiengang zur Folge.
 Art. 28
 Diplom
 1
@@ -385,26 +378,27 @@ Zur Erlangung des Diploms müssen 180 ECTS-Credits erworben worden
 sein.
 2
 Das Diplom trägt die Unterschriften der Direktorin oder des Direktors der
-HfG-FR und der Direktorin oder des Direktors für Erziehung, Kultur und
-Sport.
+HfG-FR und der Direktorin oder des Direktors für Bildung und kulturelle
+Angelegenheiten.
 Art. 29
 Ausschluss vom Studiengang
 1
 Wer ein für den Studiengang obligatorisch erklärtes Modul definitiv nicht
 bestanden hat, wird vom Studiengang ausgeschlossen.
 2
-Vom Studiengang wird ebenfalls ausgeschlossen, wer die für den Erhalt
-des Bachelor-Diploms notwendigen Credits nicht innerhalb der vorgegebenen Zeit erworben hat.
+Vom Studiengang wird ebenfalls ausgeschlossen, wer die für den Erhalt des
+Bachelor-Diploms notwendigen Credits nicht innerhalb der vorgegebenen
+Zeit erworben hat.
 8
 
 Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
 
 432.12.57
 
-3
-
 Der Ausschlussentscheid wird von der Direktorin oder dem Direktor der
 HfG-FR auf Empfehlung der oder des Studiengangsverantwortlichen getroffen.
+3
+
 6
 
 Gesundheitsschutz
@@ -423,27 +417,25 @@ Art. 31
 Art. 32
 Prophylaktische Massnahmen
 1
-Die HfG-FR gibt Empfehlungen über prophylaktische Massnahmen heraus, die vor Beginn der Ausbildung umgesetzt werden müssen. Die Studierenden erhalten zusammen mit der Mitteilung über den Aufnahmeentscheid
-eine diesbezügliche schriftliche Information. Gegebenenfalls müssen sie bei
-ihrer behandelnden Ärztin oder ihrem behandelnden Arzt die nötigen Schritte unternehmen.
+Die HfG-FR gibt Empfehlungen über prophylaktische Massnahmen heraus,
+die vor Beginn der Ausbildung umgesetzt werden müssen. Die Studierenden
+erhalten zusammen mit der Mitteilung über den Aufnahmeentscheid eine
+diesbezügliche schriftliche Information. Gegebenenfalls müssen sie bei ihrer
+behandelnden Ärztin oder ihrem behandelnden Arzt die nötigen Schritte unternehmen.
 Art. 33
 Ausbildung im Ausland
 1
 Bei praktischen Ausbildungsphasen im Ausland stellt die HfG-FR sicher,
 dass die Studierenden alle üblichen prophylaktischen Massnahmen getroffen
-haben, die vor Ort zu beachtenden Präventionsmassnahmen kennen und
-über einen ausreichenden Versicherungsschutz gegen das Krankheits- und
-Unfallrisiko im Ausland verfügen.
+haben, die vor Ort zu beachtenden Präventionsmassnahmen kennen und über
+einen ausreichenden Versicherungsschutz gegen das Krankheits- und Unfallrisiko im Ausland verfügen.
 Art. 34
 Risikosituationen
 1
 La HfG-FR erlässt Verhaltensrichtlinien, die die Studierenden beachten
 müssen, wenn sie in den praktischen Ausbildungsphasen Risikosituationen
 ausgesetzt sind.
-7
-
-Stellung der Studierenden
-
+7 Stellung der Studierenden
 Art. 35
 Gegenseitige Verständigung
 1
@@ -455,9 +447,10 @@ Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
 
 432.12.57
 
+Die Befugnisse dieses Kollegiums werden in einem Dokument beschrieben,
+das vom Direktionsrat der HfG-FR genehmigt wird.
 2
 
-Die Befugnisse dieses Kollegiums werden in einem Dokument beschrie ben, das vom Direktionsrat der HfG-FR genehmigt wird.
 Art. 36
 Vertretung
 1
@@ -466,14 +459,16 @@ der HfG-FR, das sie vertritt.
 Art. 37
 Evaluation durch die Studierenden
 1
-Die HfG-FR lässt die Ausbildungs- und Unterrichtsprogramme regelmässig durch die Studierenden evaluieren.
+Die HfG-FR lässt die Ausbildungs- und Unterrichtsprogramme regelmässig
+durch die Studierenden evaluieren.
 Art. 38
 Teilnahme an Berufsveranstaltungen
 1
-Die Studierenden werden zur Teilnahme an externen Berufsveranstaltungen (Kongresse, Vorträge) ermutigt. Die Studierenden reichen dafür bei der
-oder dem Studiengangsverantwortlichen ein schriftliches Gesuch ein. Sie
-können nach der Veranstaltung zur Berichterstattung über den Kongress
-oder den Vortrag aufgefordert werden.
+Die Studierenden werden zur Teilnahme an externen Berufsveranstaltungen
+(Kongresse, Vorträge) ermutigt. Die Studierenden reichen dafür bei der oder
+dem Studiengangsverantwortlichen ein schriftliches Gesuch ein. Sie können
+nach der Veranstaltung zur Berichterstattung über den Kongress oder den
+Vortrag aufgefordert werden.
 Art. 39
 Nationaler und internationaler Studienaustausch
 1
@@ -481,17 +476,17 @@ Während der Ausbildung und innerhalb des von der HES-SO festgelegten
 Rahmens können die Studierenden um Teilnahme an einem nationalen oder
 internationalen Studienaustausch ersuchen.
 2
-Die HfG-FR erarbeitet mit der oder dem betreffenden Studierenden und
-der Gasthochschule ein Studienabkommen; darin werden die Module festgelegt, welche die HfG-FR anerkennt und die, sofern sie bestanden werden,
-keine Verlängerung der Bachelor-Ausbildung nach sich ziehen.
+Die HfG-FR erarbeitet mit der oder dem betreffenden Studierenden und der
+Gasthochschule ein Studienabkommen; darin werden die Module festgelegt,
+welche die HfG-FR anerkennt und die, sofern sie bestanden werden, keine
+Verlängerung der Bachelor-Ausbildung nach sich ziehen.
 3
-Das definitive Nichtbestehen dieser Module hat keinen Ausschluss aus
-dem Studiengang zur Folge. In diesem Fall werden die ECTS-Kreditpunkte
-nicht gewährt und müssen im Bachelor-Studiengang der HfG-FR kompensiert werden.
+Das definitive Nichtbestehen dieser Module hat keinen Ausschluss aus dem
+Studiengang zur Folge. In diesem Fall werden die ECTS-Kreditpunkte nicht
+gewährt und müssen im Bachelor-Studiengang der HfG-FR kompensiert werden.
 4
 Studierende, die einen Teil ihres Studiums an einer Partnereinrichtung im
-Ausland absolvieren wollen, können finanziell und logistisch unterstützt
-werden.
+Ausland absolvieren wollen, können finanziell und logistisch unterstützt werden.
 Art. 40
 
 ...
@@ -525,8 +520,7 @@ Art. 44
 Verletzung der normativen Bestimmungen
 1
 Studierende, die die normativen Bestimmungen verletzen, längere unentschuldigte Absenzen aufweisen oder mit ihrem Verhalten den ordentlichen
-Ablauf der theoretischen oder praktischen Ausbildungsphasen oder der Bachelor-Thesis stören, müssen mit einer der folgenden Disziplinarstrafe rechnen, die von der Direktorin oder dem Direktor der HfG-FR beschlossen
-wird:
+Ablauf der theoretischen oder praktischen Ausbildungsphasen oder der Bachelor-Thesis stören, müssen mit einer der folgenden Disziplinarstrafe rechnen, die von der Direktorin oder dem Direktor der HfG-FR beschlossen wird:
 a) Verwarnung;
 b) vorübergehender Ausschluss von einer Unterrichtsphase oder einem
 Ausbildungsmodul;
@@ -538,16 +532,16 @@ e) Ausschluss von der HfG-FR;
 f)
 Ausschluss vom Studiengang Bachelor of Science HES-SO in Pflege.
 2
-Bevor eine Strafe ausgesprochen wird, muss die Studentin oder der Student angehört werden.
+Bevor eine Strafe ausgesprochen wird, muss die Studentin oder der Student
+angehört werden.
 3
 Der Entscheid wird schriftlich mitgeteilt.
 Art. 45
 Betrug
 1
-Jeder Betrug einschliesslich Plagiat oder versuchter Betrug im Rahmen
-von Evaluationen, Prüfungen und der Erarbeitung der Bachelor-Thesis hat
-zur Folge, dass die entsprechenden ECTS-Credits oder das Diplom nicht
-vergeben werden oder das Diplom für ungültig erklärt wird.
+Jeder Betrug einschliesslich Plagiat oder versuchter Betrug im Rahmen von
+Evaluationen, Prüfungen und der Erarbeitung der Bachelor-Thesis hat zur
+Folge, dass die entsprechenden ECTS-Credits oder das Diplom nicht vergeben werden oder das Diplom für ungültig erklärt wird.
 
 11
 
@@ -563,10 +557,10 @@ Art. 46
 Grundsatz
 1
 In Übereinstimmung mit den Interpretationsrichtlinien vom 5. und 6. Juni
-2003 zu Artikel 42 der interkantonalen Vereinbarung über die Errichtung
-der FH-GS können Entscheide der HfG-FR gegen Kandidatinnen und Kandidaten oder Studierende, insbesondere im Zusammenhang mit der Aufnahme, der Beförderung, mit Prüfungen und mit der Abschlusszertifizierung,
-sowie jede Massnahme, die zum Ausschluss vom Studiengang führen kann,
-mit Beschwerde angefochten werden.
+2003 zu Artikel 42 der interkantonalen Vereinbarung über die Errichtung der
+FH-GS können Entscheide der HfG-FR gegen Kandidatinnen und Kandidaten oder Studierende, insbesondere im Zusammenhang mit der Aufnahme,
+der Beförderung, mit Prüfungen und mit der Abschlusszertifizierung, sowie
+jede Massnahme, die zum Ausschluss vom Studiengang führen kann, mit Beschwerde angefochten werden.
 2
 Vorgängig kann gegen diese Entscheide Einsprache erhoben werden.
 Art. 47
@@ -575,28 +569,25 @@ Einsprache
 Die Einsprache richtet sich nach Artikel 25 KPSG.
 2
 Die Einsprecherin oder der Einsprecher oder die bevollmächtigte Person
-muss die Einsprache schriftlich, begründet, mit Datum versehen und eigenhändig unterschrieben einreichen und ihr gegebenenfalls eine Vollmacht
-und die für die Instruktion erforderlichen Akten beifügen.
+muss die Einsprache schriftlich, begründet, mit Datum versehen und eigenhändig unterschrieben einreichen und ihr gegebenenfalls eine Vollmacht und
+die für die Instruktion erforderlichen Akten beifügen.
 3
 Die Einsprachebehörde führt das Verfahren in kürzester Zeit durch. Sie
 kann die betroffene Person anhören, wenn dies von den Umständen her gerechtfertigt ist.
 4
-Der Einspracheentscheid erfolgt schriftlich und begründet. Entspricht er
-voll und ganz den Anträgen der einsprechenden Person, so kann die Ein sprachebehörde auf die Begründung verzichten, wenn sie von keiner Partei
-verlangt wird, oder sie kann den Entscheid nur mündlich begründen.
+Der Einspracheentscheid erfolgt schriftlich und begründet. Entspricht er voll
+und ganz den Anträgen der einsprechenden Person, so kann die Einsprachebehörde auf die Begründung verzichten, wenn sie von keiner Partei verlangt
+wird, oder sie kann den Entscheid nur mündlich begründen.
 Art. 48
 Beschwerde
 1
-Gegen den Einspracheentscheid kann bei der Direktion für Erziehung,
-Kultur und Sport Beschwerde eingereicht werden.
+Gegen den Einspracheentscheid kann bei der Direktion für Bildung und kulturelle Angelegenheiten Beschwerde eingereicht werden.
 2
-Die Beschwerde muss innert zehn Tagen nach Erhalt des Einspracheentscheids eingereicht werden. Sie muss von der beschwerdeführenden oder
-der bevollmächtigten Person schriftlich, begründet, mit Datum versehen,
-eigenhändig unterschrieben und gegebenenfalls mit einer Vollmacht und
-den für die Instruktion erforderlichen Akten eingereicht werden.
+Die Beschwerde muss innert zehn Tagen nach Erhalt des Einspracheentscheids eingereicht werden. Sie muss von der beschwerdeführenden oder der
+bevollmächtigten Person schriftlich, begründet, mit Datum versehen, eigenhändig unterschrieben und gegebenenfalls mit einer Vollmacht und den für
+die Instruktion erforderlichen Akten eingereicht werden.
 3
-Der Beschwerdeentscheid der Direktion für Erziehung, Kultur und Sport
-kann bei der Rekurskommission der FH-GS angefochten werden.
+Der Beschwerdeentscheid der Direktion für Bildung und kulturelle Angelegenheiten kann bei der Rekurskommission der FH-GS angefochten werden.
 Art. 49
 Aufsichtsbeschwerde
 1
@@ -608,24 +599,21 @@ Hochschule für Gesundheit, Bachelor-Ausbildung in Pflege – V
 
 432.12.57
 
-2
-
-Die Beschwerdeführerin oder der Beschwerdeführer oder die bevollmächtigte Person muss die Aufsichtsbeschwerde schriftlich, begründet, mit Datum versehen, eigenhändig unterschrieben und gegebenenfalls mit einer
-Vollmacht und den für die Instruktion erforderlichen Akten einreichen.
+Die Beschwerdeführerin oder der Beschwerdeführer oder die bevollmächtigte Person muss die Aufsichtsbeschwerde schriftlich, begründet, mit Datum
+versehen, eigenhändig unterschrieben und gegebenenfalls mit einer Vollmacht und den für die Instruktion erforderlichen Akten einreichen.
 3
 Beschwerdebehörde ist:
 a) die Direktorin oder der Direktor der HfG-FR bei Handlungen oder Unterlassungen einer Lehrperson der HfG-FR;
-b) die Direktion für Erziehung, Kultur und Sport bei Handlungen oder
-Unterlassungen der Direktorin oder des Direktors der HfG-FR.
+b) die Direktion für Bildung und kulturelle Angelegenheiten bei Handlungen oder Unterlassungen der Direktorin oder des Direktors der HfG-FR.
 4
-Die Beschwerdebehörde stellt den Sachverhalt fest. Sie hört die von der
-Beschwerde betroffene Person an. Sie kann die Beschwerdeführerin oder
-den Beschwerdeführer anhören, wenn die Umstände es rechtfertigen. Der
-Beschwerdeentscheid erfolgt schriftlich und wird begründet.
+Die Beschwerdebehörde stellt den Sachverhalt fest. Sie hört die von der Beschwerde betroffene Person an. Sie kann die Beschwerdeführerin oder den
+Beschwerdeführer anhören, wenn die Umstände es rechtfertigen. Der Beschwerdeentscheid erfolgt schriftlich und wird begründet.
 5
-Die Verfahrenskosten nach Artikel 29 Abs. 3 KPSG bestehen aus den
-speziell bei der Beschwerdeinstruktion entstandenen Ausgaben, insbesondere den Kosten der Beweiserhebung, den Reisekostenentschädigungen und
-den Honoraren für Dritte.
+Die Verfahrenskosten nach Artikel 29 Abs. 3 KPSG bestehen aus den speziell bei der Beschwerdeinstruktion entstandenen Ausgaben, insbesondere den
+Kosten der Beweiserhebung, den Reisekostenentschädigungen und den
+Honoraren für Dritte.
+2
+
 Art. 50
 Inkrafttreten
 1
@@ -652,6 +640,10 @@ Beschluss
 09.12.2009
 09.12.2009
 19.12.2017
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -666,6 +658,10 @@ Art. 26
 Art. 39
 Art. 48
 Art. 40
+Art. 28 Abs. 2
+Art. 48 Abs. 1
+Art. 48 Abs. 3
+Art. 49 Abs. 3, b)
 
 Änderungstyp
 Grunderlass
@@ -680,6 +676,10 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.09.2006
@@ -694,6 +694,10 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2018
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2006_096
@@ -708,6 +712,10 @@ Quelle (ASF seit 2002)
 2009_136
 2009_136
 2017_122
+2022_026
+2022_026
+2022_026
+2022_026
 
 Inkrafttreten
 01.09.2006
@@ -718,10 +726,14 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.02.2022
 01.01.2007
 01.01.2010
 01.01.2018
 01.01.2010
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2006_096
@@ -732,10 +744,14 @@ Quelle (ASF seit 2002)
 2009_136
 2009_136
 2009_136
+2022_026
 2007_028
 2009_136
 2017_122
 2009_136
+2022_026
+2022_026
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -747,10 +763,14 @@ Art. 10
 Art. 12
 Art. 22
 Art. 26
+Art. 28 Abs. 2
 Art. 31
 Art. 39
 Art. 40
 Art. 48
+Art. 48 Abs. 1
+Art. 48 Abs. 3
+Art. 49 Abs. 3, b)
 
 Änderungstyp
 Grunderlass
@@ -761,9 +781,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 
 Beschluss
@@ -775,9 +799,13 @@ Beschluss
 09.12.2009
 09.12.2009
 09.12.2009
+04.03.2022
 13.02.2007
 09.12.2009
 19.12.2017
 09.12.2009
+04.03.2022
+04.03.2022
+04.03.2022
 
 14
