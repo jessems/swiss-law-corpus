@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.42"
 title: "Beschluss über die Kommission für das Verzeichnis der Kunstdenkmäler"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.42/versions/5247/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.42/versions/7323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5039"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté instituant une commission du recensement du patrimoine artistique
 
-du 20.12.1983 (version entrée en vigueur le 01.01.2003)
+du 20.12.1983 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,7 +25,7 @@ Arrête:
 
 <sup>1</sup> Il est institué une commission du recensement du patrimoine artistique (ci-après: la Commission).
 
-<sup>2</sup> La Commission est rattachée administrativement à la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>2</sup> La Commission est rattachée administrativement à la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 ###### Art. 2
 
@@ -79,6 +79,7 @@ BL/AGS 1983 f 466 / d 472
 | 04.02.2003 | Art. 1 | modifié | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 2 | modifié | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 3 | modifié | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -88,6 +89,7 @@ BL/AGS 1983 f 466 / d 472
 | Titre de l'acte | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 1 | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 1 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 2 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 3 | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
