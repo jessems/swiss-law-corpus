@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.23.11"
 title: "Asylverordnung"
 lang: "fr"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.23.11/versions/4978/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.23.11/versions/7235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5244"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur l'asile
 
 (OAs)
 
-du 26.11.2002 (version entrée en vigueur le 01.01.2007)
+du 26.11.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -65,9 +65,9 @@ Arrête:
 - f) il peut confier à des institutions privées, par convention, des tâches en matière d'assistance;
 - g) il peut conclure, avec d'autres cantons, des accords en vue d'accomplir les tâches qui lui incombent par la législation fédérale sur l'asile.
 
-###### Art. 5 Direction de la sécurité et de la justice
+###### Art. 5 Direction de la sécurité, de la justice et du sport
 
-<sup>1</sup> La Direction de la sécurité et de la justice (ci-après: la Direction) est chargée de l'application de la législation fédérale sur l'asile, sous réserve des compétences attribuées à la Direction de la santé et des affaires sociales. Elle dispose à cet effet du Service de la population et des migrants.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport (ci-après: la Direction) est chargée de l'application de la législation fédérale sur l'asile, sous réserve des compétences attribuées à la Direction de la santé et des affaires sociales. Elle dispose à cet effet du Service de la population et des migrants.
 
 <sup>2</sup> Elle planifie les mesures à prendre en cas de circonstances exceptionnelles.
 
@@ -151,6 +151,8 @@ Arrête:
 | 26.11.2002 | Acte | acte de base | 01.01.2003 | 2002_128 |
 | 05.12.2006 | Art. 5 | modifié | 01.01.2007 | 2006_147 |
 | 05.12.2006 | Art. 7 | modifié | 01.01.2007 | 2006_147 |
+| 18.02.2022 | Art. 5 | titre modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -158,4 +160,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 26.11.2002 | 01.01.2003 | 2002_128 |
 | Art. 5 | modifié | 05.12.2006 | 01.01.2007 | 2006_147 |
+| Art. 5 | titre modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 7 | modifié | 05.12.2006 | 01.01.2007 | 2006_147 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.23.11"
 title: "Asylverordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.23.11/versions/4978/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.23.11/versions/7235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5244"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Asylverordnung
 
 (AsV)
 
-vom 26.11.2002 (Fassung in Kraft getreten am 01.01.2007)
+vom 26.11.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -65,9 +65,9 @@ beschliesst:
 - f) Er kann mit Vertrag private Institutionen mit der Wahrung bestimmter Aufgaben im Bereich der Fürsorge beauftragen.
 - g) Er kann mit anderen Kantonen Vereinbarungen über die gemeinsame Erfüllung von bundesrechtlich vorgeschriebenen Aufgaben im Bereich des Asylwesens abschliessen.
 
-###### Art. 5 Sicherheits- und Justizdirektion
+###### Art. 5 Sicherheits-, Justiz- und Sportdirektion
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion (die Direktion) ist, unter Vorbehalt der Befugnisse der Direktion für Gesundheit und Soziales, für den Vollzug des Bundesrechts im Asylwesen zuständig. Sie verfügt hierfür über das Amt für Bevölkerung und Migration.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist, unter Vorbehalt der Befugnisse der Direktion für Gesundheit und Soziales, für den Vollzug des Bundesrechts im Asylwesen zuständig. Sie verfügt hierfür über das Amt für Bevölkerung und Migration.
 
 <sup>2</sup> Sie plant die entsprechenden Massnahmen für den Fall ausserordentlicher Umstände.
 
@@ -151,6 +151,8 @@ beschliesst:
 | 26.11.2002 | Erlass | Grunderlass | 01.01.2003 | 2002_128 |
 | 05.12.2006 | Art. 5 | geändert | 01.01.2007 | 2006_147 |
 | 05.12.2006 | Art. 7 | geändert | 01.01.2007 | 2006_147 |
+| 18.02.2022 | Art. 5 | Titel geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -158,4 +160,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 26.11.2002 | 01.01.2003 | 2002_128 |
 | Art. 5 | geändert | 05.12.2006 | 01.01.2007 | 2006_147 |
+| Art. 5 | Titel geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 7 | geändert | 05.12.2006 | 01.01.2007 | 2006_147 |
