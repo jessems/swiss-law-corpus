@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "de"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8601/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die öffentlichen Gaststätten
 
 (ÖGR)
 
-vom 16.11.1992 (Fassung in Kraft getreten am 01.07.2020)
+vom 16.11.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -400,7 +400,7 @@ beschliesst:
 
 ###### Art. 44 Fähigkeitsausweis
 
-<sup>1</sup> Hat der Kandidat die Prüfung über das Programm der obligatorischen Ausbildung nach Artikel 28 bestanden, so händigt ihm die Sicherheits- und Justizdirektion einen Fähigkeitsausweis aus.
+<sup>1</sup> Hat der Kandidat die Prüfung über das Programm der obligatorischen Ausbildung nach Artikel 28 bestanden, so händigt ihm die Sicherheits-, Justiz- und Sportdirektion einen Fähigkeitsausweis aus.
 
 <sup>2</sup> In den Fällen nach Artikel 29 erhält der Kandidat eine dem Fähigkeitsausweis im Sinne von Artikel 31 des Gesetzes gleichgestellte Bestätigung.
 
@@ -944,6 +944,7 @@ BL/AGS 1992 f 470 / d 471
 | 29.06.2020 | Art. 3a | aufgehoben | 01.07.2020 | 2020_082 |
 | 29.06.2020 | Art. 3b | Titel geändert | 01.07.2020 | 2020_082 |
 | 29.06.2020 | Art. 3b Abs. 1 | geändert | 01.07.2020 | 2020_082 |
+| 08.04.2022 | Art. 44 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1080,6 +1081,7 @@ BL/AGS 1992 f 470 / d 471
 | Art. 44 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 44 | geändert | 27.06.2006 | 01.07.2006 | 2006_050 |
 | Art. 44 | geändert | 11.12.2012 | 01.01.2013 | 2012_124 |
+| Art. 44 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Abschnitt 2.4 | geändert | 11.12.2012 | 01.01.2013 | 2012_124 |
 | Abschnitt 2.4 | geändert | 12.12.2016 | 01.01.2017 | 2016_162 |
 | Art. 45 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
