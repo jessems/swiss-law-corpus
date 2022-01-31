@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "129.3.31"
 title: "Beschluss zur Bezeichnung des Freiburgischen Grenadierkorps als Ehrengarde der obersten Behörden des Kantons Freiburg"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/129.3.31/versions/5067/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/129.3.31/versions/7245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5646"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté déclarant le Contingent des grenadiers fribourgeois garde d'honneur officielle des autorités supérieures du canton de Fribourg
 
-du 02.10.1964 (version entrée en vigueur le 01.01.2003)
+du 02.10.1964 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 ###### Art. 4
 
-<sup>1</sup> La Direction de la sécurité et de la justice est chargée de l'exécution du présent arrêté qui entre en vigueur le 11 octobre 1964.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport est chargée de l'exécution du présent arrêté qui entre en vigueur le 11 octobre 1964.
 
 ###### Art. 5
 
@@ -64,6 +64,7 @@ BL/AGS 1964 f 145 / d 125
 | 02.10.1964 | Acte | acte de base | 11.10.1964 | BL/AGS 1964 f 145 / d 125 |
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
 | 03.12.2002 | Art. 3 | modifié | 01.01.2003 | 2002_132 |
+| 18.02.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -72,3 +73,4 @@ BL/AGS 1964 f 145 / d 125
 | Acte | acte de base | 02.10.1964 | 11.10.1964 | BL/AGS 1964 f 145 / d 125 |
 | Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
