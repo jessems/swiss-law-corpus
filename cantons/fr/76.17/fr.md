@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.17"
 title: "Tarif betreffend die Parteikosten im Enteignungsverfahren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.17/versions/5390/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.17/versions/7357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5540"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarif des dépens en matière d'expropriation
 
-du 26.02.1985 (version entrée en vigueur le 01.01.2003)
+du 26.02.1985 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,7 +25,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Le présent tarif régit les dépens en matière d'expropriation, à l'exclusion de la procédure devant la Direction de l'aménagement, de l'environnement et des constructions.
+<sup>1</sup> Le présent tarif régit les dépens en matière d'expropriation, à l'exclusion de la procédure devant la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 
 ###### Art. 2
 
@@ -65,6 +65,7 @@ BL/AGS 1985 f 55 / d 56
 | 26.02.1985 | Acte | acte de base | 01.07.1984 | BL/AGS 1985 f 55 / d 56 |
 | 03.12.1991 | Art. 1 | modifié | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 18.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -73,3 +74,4 @@ BL/AGS 1985 f 55 / d 56
 | Acte | acte de base | 26.02.1985 | 01.07.1984 | BL/AGS 1985 f 55 / d 56 |
 | Art. 1 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
