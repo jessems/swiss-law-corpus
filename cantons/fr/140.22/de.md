@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "140.22"
 title: "Reglement über die Agglomerationen"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208252/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33575"
 format: "pdf"
 ---
 
 140.22
 Reglement über die Agglomerationen (AggR)
-vom 17.08.2021 (Fassung in Kraft getreten am 01.09.2021)
+vom 17.08.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 21. August 2020 über die Agglomerationen
@@ -23,9 +23,9 @@ Art. 1
 Betreuung von Agglomerationsprogrammen
 1
 Die mit der Umsetzung der Agglomerationspolitik des Bundes beauftragte
-Direktion, d. h. die Raumplanungs-, Umwelt- und Baudirektion (die Direktion), wird an den Arbeiten zur Ausarbeitung der Agglomerationsprogramme
-beteiligt. Sie wird über ihre Entwicklung informiert und angehört, insbesondere was die Massnahmen von kantonaler oder überregionaler Bedeutung
-betrifft.
+Direktion, d. h. die Direktion für Raumentwicklung, Infrastruktur, Mobilität
+und Umwelt (die Direktion), wird an den Arbeiten zur Ausarbeitung der Agglomerationsprogramme beteiligt. Sie wird über ihre Entwicklung informiert
+und angehört, insbesondere was die Massnahmen von kantonaler oder überregionaler Bedeutung betrifft.
 2
 Die Agglomerationsprogramme müssen einer Vorprüfung unterzogen und
 in die öffentliche Vernehmlassung gegeben werden. Sie enthalten insbesondere eine Kostenschätzung der Massnahmen, die es dem Staat erlaubt, seine
@@ -75,29 +75,39 @@ Agglomerationen – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 17.08.2021
+18.02.2022
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.09.2021
 2021_093
+01.02.2022
+2022_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 17.08.2021
+18.02.2022
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.09.2021
 2021_093
+01.02.2022
+2022_018

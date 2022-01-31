@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "140.22"
 title: "Reglement über die Agglomerationen"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208252/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33575"
 format: "pdf"
 ---
 
 140.22
 Règlement sur les agglomérations (RAgg)
-du 17.08.2021 (version entrée en vigueur le 01.09.2021)
+du 17.08.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 21 août 2020 sur les agglomérations (LAgg);
@@ -21,9 +21,10 @@ Arrête:
 Art. 1
 Accompagnement des projets d'agglomération
 1
-La Direction chargée de la mise en œuvre de la politique fédérale des agglomérations, soit la Direction de l'aménagement, de l'environnement et des
-constructions (ci-après: la Direction), est associée aux travaux relatifs à l'élaboration des projets d'agglomération. Elle est informée et consultée sur leur
-évolution, en particulier pour ce qui concerne les mesures d'importance cantonale ou suprarégionale.
+La Direction chargée de la mise en œuvre de la politique fédérale des agglomérations, soit la Direction du développement territorial, des infrastructures,
+de la mobilité et de l'environnement (ci-après: la Direction), est associée aux
+travaux relatifs à l'élaboration des projets d'agglomération. Elle est informée
+et consultée sur leur évolution, en particulier pour ce qui concerne les mesures d'importance cantonale ou suprarégionale.
 2
 Les projets d'agglomération doivent faire l'objet d'un examen préalable et
 d'une mise en consultation publique. Ils contiennent notamment une estimation des coûts des mesures permettant à l'Etat d'évaluer sa participation financière.
@@ -84,38 +85,48 @@ Adoption
 Elément touché
 
 17.08.2021
+18.02.2022
 
 Acte
+Art. 1 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.09.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.09.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2021_093
+2022_018
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 17.08.2021
+18.02.2022
 
 3
 
 2021_093
+2022_018
