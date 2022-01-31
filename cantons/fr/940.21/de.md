@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.21"
 title: "Verordnung über die Ausübung der Prostitution"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.21/versions/5727/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.21/versions/7457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6440"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Ausübung der Prostitution
 
-vom 23.11.2010 (Fassung in Kraft getreten am 01.07.2015)
+vom 23.11.2010 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 - b) das Bewilligungsverfahren für die Bereitstellung von Räumlichkeiten, die für die Ausübung der Prostitution bestimmt sind, und für die Kontaktvermittlung zwischen Prostituierten (weiblichen und männlichen) und potentiellen Kundinnen und Kunden;
 - c) die Subventionierung der Institutionen, die Prostituierten Hilfe leisten und sie unterstützen, und der Projekte mit diesem Zweck.
 
-<sup>2</sup> Die Sicherheits- und Justizdirektion (die Direktion) vollzieht die Gesetzgebung über die Ausübung der Prostitution.
+<sup>2</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) vollzieht die Gesetzgebung über die Ausübung der Prostitution.
 
 ###### Art. 2 Meldung
 
@@ -220,7 +220,7 @@ beschliesst:
 
 ###### Art. 20 Beratende Kommission im Bereich der Prostitution – Zusammensetzung
 
-<sup>1</sup> Die Kommission wird von der Sicherheits- und Justizdirektorin oder vom Sicherheits- und Justizdirektor geleitet. Ihr gehören ausserdem folgende vom Staatsrat ernannte Mitglieder an:
+<sup>1</sup> Die Kommission wird von der Sicherheits-, Justiz- und Sportdirektorin oder vom Sicherheits-, Justiz- und Sportdirektor geleitet. Ihr gehören ausserdem folgende vom Staatsrat ernannte Mitglieder an:
 
 - a) eine Vertreterin oder ein Vertreter der Organisationen für die Unterstützung der Prostituierten;
 - b) eine Vertreterin oder ein Vertreter der Beratungsstellen OHG;
@@ -277,14 +277,18 @@ beschliesst:
 | 06.07.2012 | Art. 22 | geändert | 01.01.2011 | 2010_129a |
 | 21.08.2012 | Art. 12 | geändert | 01.09.2012 | 2012_065 |
 | 22.06.2015 | Art. 3 | geändert | 01.07.2015 | 2015_057 |
+| 08.04.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 20 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.11.2010 | 01.01.2011 | 2010_129 |
+| Art. 1 Abs. 2 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 3 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 12 | geändert | 21.08.2012 | 01.09.2012 | 2012_065 |
 | Art. 14 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
 | Art. 18 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 20 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 22 | geändert | 06.07.2012 | 01.01.2011 | 2010_129a |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.21"
 title: "Verordnung über die Ausübung der Prostitution"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.21/versions/5727/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.21/versions/7457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6440"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur l'exercice de la prostitution
 
-du 23.11.2010 (version entrée en vigueur le 01.07.2015)
+du 23.11.2010 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 - b) à la procédure d'autorisation pour la mise à la disposition de tiers de locaux affectés à l'exercice de la prostitution et pour la mise en contact de personnes exerçant la prostitution et de clients ou clientes potentiels;
 - c) en matière de subventionnement des institutions et des projets d'aide et de soutien des professionnel-le-s du sexe.
 
-<sup>2</sup> La Direction de la sécurité et de la justice (ci-après: la Direction) est chargée de la mise en œuvre de la législation sur l'exercice de la prostitution.
+<sup>2</sup> La Direction de la sécurité, de la justice et du sport (ci-après: la Direction) est chargée de la mise en œuvre de la législation sur l'exercice de la prostitution.
 
 ###### Art. 2 Annonce
 
@@ -220,7 +220,7 @@ Arrête:
 
 ###### Art. 20 Commission consultative dans le domaine de la prostitution – Composition
 
-<sup>1</sup> La Commission est présidée par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice de la sécurité et de la justice et comprend en outre les membres suivants, nommés par le Conseil d'Etat:
+<sup>1</sup> La Commission est présidée par le conseiller d'Etat-Directeur ou la conseillère d'Etat-Directrice de la sécurité, de la justice et du sport et comprend en outre les membres suivants, nommés par le Conseil d'Etat:
 
 - a) une personne représentant les organisations de soutien des professionnel-le-s du sexe;
 - b) une personne représentant les centres de consultation LAVI;
@@ -277,14 +277,18 @@ Arrête:
 | 06.07.2012 | Art. 22 | modifié | 01.01.2011 | 2010_129a |
 | 21.08.2012 | Art. 12 | modifié | 01.09.2012 | 2012_065 |
 | 22.06.2015 | Art. 3 | modifié | 01.07.2015 | 2015_057 |
+| 08.04.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 20 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.11.2010 | 01.01.2011 | 2010_129 |
+| Art. 1 al. 2 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 3 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 12 | modifié | 21.08.2012 | 01.09.2012 | 2012_065 |
 | Art. 14 | modifié | 28.02.2012 | 01.01.2012 | 2012_017 |
 | Art. 18 | modifié | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 20 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 22 | modifié | 06.07.2012 | 01.01.2011 | 2010_129a |
