@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.42"
 title: "Beschluss über die Entschädigungen der Mitglieder der Kommissionen für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.42/versions/5169/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.42/versions/7293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4243"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté sur les indemnités dues aux membres des jurys des examens finals des écoles du secondaire du deuxième degré
 
-du 20.11.1989 (version entrée en vigueur le 01.07.2016)
+du 20.11.1989 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Reçoivent une indemnité les membres du jury des examens pour l'octroi du diplôme ou du certificat final délivré par les écoles du secondaire du deuxième degré dépendant de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction), à l'exception des enseignants examinateurs et des enseignantes examinatrices, ainsi que les personnes surveillant ces examens, dans la mesure où celles-ci ne sont pas des personnes enseignantes libérées de leurs cours en raison de la session d'examens.
+<sup>1</sup> Reçoivent une indemnité les membres du jury des examens pour l'octroi du diplôme ou du certificat final délivré par les écoles du secondaire du deuxième degré dépendant de la Direction de la formation et des affaires culturelles (ci-après: la Direction), à l'exception des enseignants examinateurs et des enseignantes examinatrices, ainsi que les personnes surveillant ces examens, dans la mesure où celles-ci ne sont pas des personnes enseignantes libérées de leurs cours en raison de la session d'examens.
 
 <sup>2</sup> Le montant de l'indemnité est calculé comme il suit:
 
@@ -97,6 +97,7 @@ BL/AGS 1989 f 408 / d 414
 | 16.12.2003 | Art. 4 | modifié | 01.09.2004 | 2003_187 |
 | 19.04.2016 | Art. 1 | modifié | 01.07.2016 | 2016_063 |
 | 19.04.2016 | Art. 2 | abrogé | 01.07.2016 | 2016_063 |
+| 04.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -108,6 +109,7 @@ BL/AGS 1989 f 408 / d 414
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 1 | modifié | 19.04.2016 | 01.07.2016 | 2016_063 |
+| Art. 1 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 | modifié | 05.07.1994 | 01.06.1994 | BL/AGS 1994 f 391 / d 395 |
 | Art. 2 | modifié | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 2 | abrogé | 19.04.2016 | 01.07.2016 | 2016_063 |
