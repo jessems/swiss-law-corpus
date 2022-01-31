@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)"
 short: "CEDH"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20210801-fr-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Convention <br>de sauvegarde des droits de l’homme <br>et des libertés fondam
 
 Conclue à Rome le 4 novembre 1950 <br>Approuvée par l’Assemblée fédérale le 3 octobre 1974[^2] <br>Instrument de ratification déposé par la Suisse le 28 novembre 1974 <br>Entrée en vigueur pour la Suisse le 28 novembre 1974
 
-(Etat le 1<sup>er</sup> août 2021)
+(Etat le 1<sup>er</sup> février 2022)
 
 Les Gouvernements signataires,<br>membres du Conseil de l’Europe,
 
@@ -294,7 +294,7 @@ La Cour peut être saisie d’une requête par toute personne physique, toute or
 
 ###### Art. 35 Conditions de recevabilité
 
-<sup>1.</sup> La Cour ne peut être saisie qu’après l’épuisement des voies de recours internes, tel qu’il est entendu selon les principes de droit international généralement reconnus, et dans un délai de six mois à partir de la date de la décision interne définitive.
+<sup>1.</sup> La Cour ne peut être saisie qu’après l’épuisement des voies de recours internes, tel qu’il est entendu selon les principes de droit international généralement reconnus, et dans un délai de quatre[^22] mois à partir de la date de la décision interne définitive.
 
 <sup>2.</sup> La Cour ne retient aucune requête individuelle introduite en application de l’art. 34, lorsque
 
@@ -306,7 +306,7 @@ La Cour peut être saisie d’une requête par toute personne physique, toute or
 La Cour déclare irrecevable toute requête individuelle introduite en application de l’art. 34 lorsqu’elle estime:
 
 - a) que la requête est incompatible avec les dispositions de la Convention ou de ses Protocoles, manifestement mal fondée ou abusive;
-- b)[^22] que le requérant n’a subi aucun préjudice important, sauf si le respect des droits de l’homme garantis par la Convention et ses Protocoles exige un examen de la requête au fond ...[^23].
+- b)[^23] que le requérant n’a subi aucun préjudice important, sauf si le respect des droits de l’homme garantis par la Convention et ses Protocoles exige un examen de la requête au fond ...[^24].
 
 <sup>4.</sup> La Cour rejette toute requête qu’elle considère comme irrecevable par application du présent article. Elle peut procéder ainsi à tout stade de la procédure.
 
@@ -316,7 +316,7 @@ La Cour déclare irrecevable toute requête individuelle introduite en applicati
 
 <sup>2.</sup> Dans l’intérêt d’une bonne administration de la justice, le président de la Cour peut inviter toute Haute Partie contractante qui n’est pas partie à l’instance ou toute personne intéressée autre que le requérant à présenter des observations écrites ou à prendre part aux audiences.
 
-<sup>3.</sup> Dans toute affaire devant une Chambre ou la Grande Chambre, le Commissaire aux Droits de l’Homme du Conseil de l’Europe peut présenter des observations écrites et prendre part aux audiences.[^24]
+<sup>3.</sup> Dans toute affaire devant une Chambre ou la Grande Chambre, le Commissaire aux Droits de l’Homme du Conseil de l’Europe peut présenter des observations écrites et prendre part aux audiences.[^25]
 
 ###### Art. 37 Radiation
 
@@ -330,11 +330,11 @@ Toutefois, la Cour poursuit l’examen de la requête si le respect des droits d
 
 <sup>2.</sup> La Cour peut décider la réinscription au rôle d’une requête lorsqu’elle estime que les circonstances le justifient.
 
-###### Art. 38[^25] Examen contradictoire de l’affaire
+###### Art. 38[^26] Examen contradictoire de l’affaire
 
 La Cour examine l’affaire de façon contradictoire avec les représentants des parties et, s’il y a lieu, procède à une enquête pour la conduite efficace de laquelle les Hautes Parties contractantes intéressées fourniront toutes facilités nécessaires.
 
-###### Art. 39[^26] Règlements amiables
+###### Art. 39[^27] Règlements amiables
 
 <sup>1.</sup> À tout moment de la procédure, la Cour peut se mettre à la disposition des intéressés en vue de parvenir à un règlement amiable de l’affaire s’inspirant du respect des droits de l’homme tels que les reconnaissent la Convention et ses Protocoles.
 
@@ -384,7 +384,7 @@ Les arrêts des Chambres deviennent définitifs conformément aux dispositions d
 
 <sup>2.</sup> Si l’arrêt n’exprime pas en tout ou en partie l’opinion unanime des juges, tout juge a le droit d’y joindre l’exposé de son opinion séparée.
 
-###### Art. 46[^27] Force obligatoire et exécution des arrêts
+###### Art. 46[^28] Force obligatoire et exécution des arrêts
 
 <sup>1.</sup> Les Hautes Parties contractantes s’engagent à se conformer aux arrêts définitifs de la Cour dans les litiges auxquels elles sont parties.
 
@@ -422,9 +422,9 @@ Les frais de fonctionnement de la Cour sont à la charge du Conseil de l’Europ
 
 ###### Art. 51 Privilèges et immunités des juges
 
-Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe[^28] et dans les accords conclus au titre de cet article.
+Les juges jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe[^29] et dans les accords conclus au titre de cet article.
 
-# Titre III[^29] Dispositions diverses
+# Titre III[^30] Dispositions diverses
 
 ###### Art. 52 Enquêtes du Secrétaire Général
 
@@ -436,7 +436,7 @@ Aucune des dispositions de la présente Convention ne sera interprétée comme l
 
 ###### Art. 54 Pouvoirs du Comité des Ministres
 
-Aucune disposition de la présente Convention ne porte atteinte aux pouvoirs conférés au Comité des Ministres par le Statut du Conseil de l’Europe[^30].
+Aucune disposition de la présente Convention ne porte atteinte aux pouvoirs conférés au Comité des Ministres par le Statut du Conseil de l’Europe[^31].
 
 ###### Art. 55 Renonciation à d’autres modes de règlement des différends
 
@@ -472,13 +472,13 @@ Les Hautes Parties contractantes renoncent réciproquement, sauf compromis spéc
 
 <sup>1.</sup> La présente Convention est ouverte à la signature des membres du Conseil de l’Europe. Elle sera ratifiée. Les ratifications seront déposées près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> L’Union européenne peut adhérer à la présente Convention.[^31]
+<sup>2.</sup> L’Union européenne peut adhérer à la présente Convention.[^32]
 
-3.[^32] La présente Convention entrera en vigueur après le dépôt de dix instruments de ratification.
+3.[^33] La présente Convention entrera en vigueur après le dépôt de dix instruments de ratification.
 
-4.[^33] Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
+4.[^34] Pour tout signataire qui la ratifiera ultérieurement, la Convention entrera en vigueur dès le dépôt de l’instrument de ratification.
 
-5.[^34] Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
+5.[^35] Le Secrétaire Général du Conseil de l’Europe notifiera à tous les membres du Conseil de l’Europe l’entrée en vigueur de la Convention, les noms des Hautes Parties contractantes qui l’auront ratifiée, ainsi que le dépôt de tout instrument de ratification intervenu ultérieurement.
 
 Fait à Rome, le 4 novembre 1950, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera des copies certifiées conformes à tous les signataires.
 
@@ -575,16 +575,17 @@ Champ d’application le 23 février 2012
 [^19]: Introduite par par l’art. 10 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
 [^20]: Anciennement let. b.
 [^21]: Mise à jour selon l’art. 11 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^22]: Nouvelle teneur selon l’art. 12 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^23]: Partie de la phrase abrogée par l’art. 5 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et avec effet pour la Suisse au 1er août 2021 (RO 2021 461; FF 2015 2137).
-[^24]: Introduit par l’art. 13 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^25]: Nouvelle teneur selon l’art. 14 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^26]: Nouvelle teneur selon l’art. 15 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^27]: Nouvelle teneur selon l’art. 16 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^28]: RS 0.192.030
-[^29]: Anciennement tit. V. Mise à jour selon l’art. 2 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
-[^30]: RS 0.192.030
-[^31]: Introduit par l’art. 17 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
-[^32]: Anciennement par. 2.
-[^33]: Anciennement par. 3.
-[^34]: Anciennement par. 4.
+[^22]: Nouvelle expression selon l’art. 4 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et en vigueur pour la Suisse depuis le 1er fév. 2022 (RO 2021 461; FF 2015 2137).
+[^23]: Nouvelle teneur selon l’art. 12 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^24]: Partie de la phrase abrogée par l’art. 5 du prot. no 15 du 24 juin 2013, approuvé par l’Ass. féd. le 18 mars 2016 et avec effet pour la Suisse au 1er août 2021 (RO 2021 461; FF 2015 2137).
+[^25]: Introduit par l’art. 13 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^26]: Nouvelle teneur selon l’art. 14 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^27]: Nouvelle teneur selon l’art. 15 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^28]: Nouvelle teneur selon l’art. 16 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^29]: RS 0.192.030
+[^30]: Anciennement tit. V. Mise à jour selon l’art. 2 du prot. no 11 du 11 mai 1994, approuvé par l’Ass. féd. le 12 juin 1995 et en vigueur depuis le 1er nov. 1998 (RO 1998 2993 2992; FF 1995 I 987).
+[^31]: RS 0.192.030
+[^32]: Introduit par l’art. 17 du prot. no 14 du 13 mai 2004, approuvé par l’Ass. féd. le 16 déc. 2005, et en vigueur depuis le 1er juin 2010 (RO 2009 3067 3065, 2010 1241; FF 2005 1989).
+[^33]: Anciennement par. 2.
+[^34]: Anciennement par. 3.
+[^35]: Anciennement par. 4.

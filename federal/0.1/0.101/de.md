@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)"
 short: "EMRK"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20210801/de/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20210801-de-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220201/de/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 28. November 1974
 
 In Kraft getreten für die Schweiz am 28. November 1974
 
-(Stand am 1. August 2021)
+(Stand am 1. Februar 2022)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarats –
 
@@ -296,7 +296,7 @@ Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisatio
 
 ###### Art. 35 Zulässigkeitsvoraussetzungen
 
-<sup>(1)</sup> Der Gerichtshof kann sich mit einer Angelegenheit erst nach Erschöpfung aller innerstaatlichen Rechtsbehelfe in Übereinstimmung mit den allgemein anerkannten Grundsätzen des Völkerrechts und nur innerhalb einer Frist von sechs Monaten nach der endgültigen innerstaatlichen Entscheidung befassen.
+<sup>(1)</sup> Der Gerichtshof kann sich mit einer Angelegenheit erst nach Erschöpfung aller innerstaatlichen Rechtsbehelfe in Übereinstimmung mit den allgemein anerkannten Grundsätzen des Völkerrechts und nur innerhalb einer Frist von vier[^24] Monaten nach der endgültigen innerstaatlichen Entscheidung befassen.
 
 <sup>(2)</sup> Der Gerichtshof befasst sich nicht mit einer nach Artikel 34 erhobenen Individualbeschwerde, die
 
@@ -308,7 +308,7 @@ Der Gerichtshof kann von jeder natürlichen Person, nichtstaatlichen Organisatio
 Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für unzulässig:
 
 - a) wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen dazu, für offensichtlich unbegründet oder für missbräuchlich hält; oder
-- b)[^24] wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, ...[^25].
+- b)[^25] wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, ...[^26].
 
 <sup>(4)</sup> Der Gerichtshof weist eine Beschwerde zurück, die er nach diesem Artikel für unzulässig hält. Er kann dies in jedem Stadium des Verfahrens tun.
 
@@ -318,7 +318,7 @@ Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für
 
 <sup>(2)</sup> Im Interesse der Rechtspflege kann der Präsident des Gerichtshofs jeder Hohen Vertragspartei, die in dem Verfahren nicht Partei ist, oder jeder betroffenen Person, die nicht Beschwerdeführer ist, Gelegenheit geben, schriftlich Stellung zu nehmen oder an den mündlichen Verhandlungen teilzunehmen.
 
-<sup>(3)</sup> In allen bei einer Kammer oder der Grossen Kammer anhängigen Rechtssachen kann der Kommissar für Menschenrechte des Europarats schriftliche Stellungnahmen abgeben und an den mündlichen Verhandlungen teilnehmen.[^26]
+<sup>(3)</sup> In allen bei einer Kammer oder der Grossen Kammer anhängigen Rechtssachen kann der Kommissar für Menschenrechte des Europarats schriftliche Stellungnahmen abgeben und an den mündlichen Verhandlungen teilnehmen.[^27]
 
 ###### Art. 37 Streichung von Beschwerden
 
@@ -332,11 +332,11 @@ Der Gerichtshof setzt jedoch die Prüfung der Beschwerde fort, wenn die Achtung 
 
 <sup>(2)</sup> Der Gerichtshof kann die Wiedereintragung einer Beschwerde in sein Register anordnen, wenn er dies den Umständen nach für gerechtfertigt hält.
 
-###### Art. 38[^27] Prüfung der Rechtssache
+###### Art. 38[^28] Prüfung der Rechtssache
 
 Der Gerichtshof prüft die Rechtssache mit den Vertretern der Parteien und nimmt, falls erforderlich, Ermittlungen vor; die betreffenden Hohen Vertragsparteien haben alle zur wirksamen Durchführung der Ermittlungen erforderlichen Erleichterungen zu gewähren.
 
-###### Art. 39[^28] Gütliche Einigung
+###### Art. 39[^29] Gütliche Einigung
 
 <sup>(1)</sup> Der Gerichtshof kann sich jederzeit während des Verfahrens zur Verfügung der Parteien halten mit dem Ziel, eine gütliche Einigung auf der Grundlage der Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, zu erreichen.
 
@@ -386,7 +386,7 @@ Urteile der Kammern werden nach Massgabe des Artikels 44 Absatz 2 endgültig.
 
 <sup>(2)</sup> Bringt ein Urteil ganz oder teilweise nicht die übereinstimmende Meinung der Richter zum Ausdruck, so ist jeder Richter berechtigt, seine abweichende Meinung darzulegen.
 
-###### Art. 46[^29] Verbindlichkeit und Vollzug der Urteile
+###### Art. 46[^30] Verbindlichkeit und Vollzug der Urteile
 
 <sup>(1)</sup> Die Hohen Vertragsparteien verpflichten sich, in allen Rechtssachen, in denen sie Partei sind, das endgültige Urteil des Gerichtshofs zu befolgen.
 
@@ -424,9 +424,9 @@ Die Kosten des Gerichtshofs werden vom Europarat getragen.
 
 ###### Art. 51 Privilegien und Immunitäten der Richter
 
-Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats[^30] und den aufgrund jenes Artikels geschlossenen Übereinkünften vorgesehen sind.
+Die Richter geniessen bei der Ausübung ihres Amtes die Privilegien und Immunitäten, die in Artikel 40 der Satzung des Europarats[^31] und den aufgrund jenes Artikels geschlossenen Übereinkünften vorgesehen sind.
 
-# Abschnitt III:[^31] Verschiedene Bestimmungen
+# Abschnitt III:[^32] Verschiedene Bestimmungen
 
 ###### Art. 52 Anfragen des Generalsekretärs
 
@@ -438,7 +438,7 @@ Diese Konvention ist nicht so auszulegen, als beschränke oder beeinträchtige s
 
 ###### Art. 54 Befugnisse des Ministerkomitees
 
-Diese Konvention berührt nicht die dem Ministerkomitee durch die Satzung des Europarats[^32] übertragenen Befugnisse.
+Diese Konvention berührt nicht die dem Ministerkomitee durch die Satzung des Europarats[^33] übertragenen Befugnisse.
 
 ###### Art. 55 Ausschluss anderer Verfahren zur Streitbeilegung
 
@@ -474,13 +474,13 @@ Die Hohen Vertragsparteien kommen überein, dass sie sich vorbehaltlich besonder
 
 <sup>(1)</sup> Diese Konvention liegt für die Mitglieder des Europarats zur Unterzeichnung auf. Sie bedarf der Ratifikation. Die Ratifikationsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 
-<sup>(2)</sup> Die Europäische Union kann dieser Konvention beitreten.[^33]
+<sup>(2)</sup> Die Europäische Union kann dieser Konvention beitreten.[^34]
 
-<sup>(3)</sup> Diese Konvention tritt nach Hinterlegung von zehn Ratifikationsurkunden in Kraft.[^34]
+<sup>(3)</sup> Diese Konvention tritt nach Hinterlegung von zehn Ratifikationsurkunden in Kraft.[^35]
 
-<sup>(4)</sup> Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der Hinterlegung seiner Ratifikationsurkunde in Kraft.[^35]
+<sup>(4)</sup> Für jeden Unterzeichner, der die Konvention später ratifiziert, tritt sie mit der Hinterlegung seiner Ratifikationsurkunde in Kraft.[^36]
 
-<sup>(5)</sup> Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.[^36]
+<sup>(5)</sup> Der Generalsekretär des Europarats notifiziert allen Mitgliedern des Europarats das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.[^37]
 
 Geschehen zu Rom am 4. November 1950 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt allen Unterzeichnern beglaubigte Abschriften.
 
@@ -589,16 +589,17 @@ Geltungsbereich am 23. Februar 2012
 [^21]: Eingefügt durch Art. 10 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
 [^22]: Ursprünglich: Bst. b.
 [^23]: Bereinigt gemäss Art. 11 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^24]: Fassung gemäss Art. 12 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^25]: Satzteil aufgehoben durch Art. 5 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und mit Wirkung für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
-[^26]: Eingefügt durch Art. 13 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^27]: Fassung gemäss Art. 14 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^28]: Fassung gemäss Art. 15 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^29]: Fassung gemäss Art. 16 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^30]: SR 0.192.030
-[^31]: Ursprünglich: Abschn. V. Bereinigt gemäss Art. 2 des Prot. Nr. 11 vom 11. Mai 1994, von der BVers genehmigt am 12. Juni 1995 und in Kraft seit 1. Nov. 1998 (AS 1998 2993 2992; BBl 1995 I 999).
-[^32]: SR 0.192.030
-[^33]: Eingefügt durch Art. 17 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
-[^34]: Ursprünglich: Abs. 2.
-[^35]: Ursprünglich: Abs. 3.
-[^36]: Ursprünglich: Abs. 4.
+[^24]: Ausdruck gemäss Art. 4 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und in Kraft für die Schweiz seit 1. Febr. 2022 (AS 2021 461; BBl 2015 2347).
+[^25]: Fassung gemäss Art. 12 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^26]: Satzteil aufgehoben durch Art. 5 des Prot. Nr. 15 vom 24. Juni 2013, von der BVers genehmigt am 18. März 2016 und mit Wirkung für die Schweiz seit 1. Aug. 2021 (AS 2021 461; BBl 2015 2347).
+[^27]: Eingefügt durch Art. 13 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^28]: Fassung gemäss Art. 14 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^29]: Fassung gemäss Art. 15 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^30]: Fassung gemäss Art. 16 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^31]: SR 0.192.030
+[^32]: Ursprünglich: Abschn. V. Bereinigt gemäss Art. 2 des Prot. Nr. 11 vom 11. Mai 1994, von der BVers genehmigt am 12. Juni 1995 und in Kraft seit 1. Nov. 1998 (AS 1998 2993 2992; BBl 1995 I 999).
+[^33]: SR 0.192.030
+[^34]: Eingefügt durch Art. 17 des Prot. Nr. 14 vom 13. Mai 2004, von der BVers genehmigt am 16. Dez. 2005 und in Kraft seit 1. Juni 2010 (AS 2009 3067 3065, 2010 1241; BBl 2005 2119).
+[^35]: Ursprünglich: Abs. 2.
+[^36]: Ursprünglich: Abs. 3.
+[^37]: Ursprünglich: Abs. 4.
