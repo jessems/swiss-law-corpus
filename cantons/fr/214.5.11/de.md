@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2018-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8588/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/214.5.11/versions/8589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über das Grundbuch
 
 (ARGBG)
 
-vom 09.12.1986 (Fassung in Kraft getreten am 01.12.2018)
+vom 09.12.1986 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -93,7 +93,7 @@ beschliesst:
 
 <sup>1</sup> Die Weisungen der Aufsichtsbehörde werden der Direktion zugestellt und, soweit sie für die Ausübung ihres Berufes von Bedeutung sind:
 
-- a) mit Genehmigung der Sicherheits- und Justizdirektion den Notarinnen und Notaren über die Präsidentin oder den Präsidenten der Notariatskammer und
+- a) mit Genehmigung der Sicherheits-, Justiz- und Sportdirektion den Notarinnen und Notaren über die Präsidentin oder den Präsidenten der Notariatskammer und
 - b) den Geometerinnen und Geometern über das Amt für Vermessung und Geomatik.
 
 ###### Art. 17 Aufgaben (Art. 10 GBG) – Ausarbeitung von Mustern und Formularen
@@ -637,22 +637,22 @@ BL/AGS 1986 f 531 / d 547
 | 14.03.2000 | Art. 54g | eingefügt | 10.05.2000 | BL/AGS 2000 f 85 / d 89 |
 | 14.03.2000 | Art. 54h | eingefügt | 10.05.2000 | BL/AGS 2000 f 85 / d 89 |
 | 14.03.2000 | Art. 54i | eingefügt | 10.05.2000 | BL/AGS 2000 f 85 / d 89 |
+| 14.11.2002 | Abschnitt 1.1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 14 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 16 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 18 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 19 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 25 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 26 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 30 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 32 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 54b | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 54h | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 62 | geändert | 01.01.2003 | 2002_120 |
-| 14.11.2002 | Abschnitt 1.1 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 14 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 26 | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 54h | geändert | 01.01.2003 | 2002_120 (f) |
-| 14.11.2002 | Art. 63 | geändert | 01.01.2003 | 2002_120 (f) |
+| 14.11.2002 | Art. 63 | geändert | 01.01.2003 | 2002_120 |
 | 03.12.2002 | Art. 1 | geändert | 01.01.2003 | 2002_132 |
 | 03.12.2002 | Art. 16 | geändert | 01.01.2003 | 2002_132 |
 | 03.12.2002 | Art. 20 | geändert | 01.01.2003 | 2002_132 |
@@ -693,9 +693,11 @@ BL/AGS 1986 f 531 / d 547
 | 22.02.2005 | Art. 42 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 43 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 44 | geändert | 01.04.2005 | 2005_018 |
+| 22.02.2005 | Art. 45 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 46 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 47 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 48 | aufgehoben | 01.04.2005 | 2005_018 |
+| 22.02.2005 | Art. 49 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 50 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 51 | aufgehoben | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 53 | aufgehoben | 01.04.2005 | 2005_018 |
@@ -728,8 +730,6 @@ BL/AGS 1986 f 531 / d 547
 | 22.02.2005 | Abschnitt 3.5 | geändert | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 72a | eingefügt | 01.04.2005 | 2005_018 |
 | 22.02.2005 | Art. 72b | geändert | 01.04.2005 | 2005_018 |
-| 22.02.2005 | Art. 49 | geändert | 01.04.2005 | 2005_018 (d) |
-| 22.02.2005 | Art. 45 | geändert | 01.04.2005 | 2005_018 (f) |
 | 07.11.2006 | Art. 54e | geändert | 01.01.2007 | 2006_140 |
 | 07.11.2006 | Art. 54f | geändert | 01.01.2007 | 2006_140 |
 | 16.11.2010 | Art. 9 | geändert | 01.01.2012 | 2010_127 |
@@ -749,14 +749,15 @@ BL/AGS 1986 f 531 / d 547
 | 20.08.2013 | Art. 72a | geändert | 01.10.2013 | 2013_051 |
 | 21.02.2017 | Art. 57 | geändert | 01.04.2017 | 2017_018 |
 | 08.10.2018 | Art. 54h Abs. 4 | geändert | 01.12.2018 | 2018_088 |
+| 25.02.2022 | Art. 16 Abs. 1, a) | geändert | 01.02.2022 | 2022_024 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.12.1986 | 01.01.1987 | BL/AGS 1986 f 531 / d 547 |
-| Abschnitt 1.1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
-| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Abschnitt 1.1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 2 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
@@ -774,12 +775,13 @@ BL/AGS 1986 f 531 / d 547
 | Art. 11 | aufgehoben | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 12 | aufgehoben | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 13 | aufgehoben | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
-| Art. 14 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 14 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 14 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 15 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 16 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 16 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 16 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
+| Art. 16 Abs. 1, a) | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 17 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
@@ -792,7 +794,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 24 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 25 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 25 | aufgehoben | 22.02.2005 | 01.04.2005 | 2005_018 |
-| Art. 26 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 26 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 26 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 27 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 28 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
@@ -815,11 +817,11 @@ BL/AGS 1986 f 531 / d 547
 | Art. 43 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 43 | geändert | 20.08.2013 | 01.10.2013 | 2013_051 |
 | Art. 44 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
-| Art. 45 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 (f) |
+| Art. 45 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 46 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 47 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 48 | aufgehoben | 22.02.2005 | 01.04.2005 | 2005_018 |
-| Art. 49 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 (d) |
+| Art. 49 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 50 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 51 | aufgehoben | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 52 | aufgehoben | 07.11.1995 | 01.01.1996 | BL/AGS 1995 f 557 / d 556 |
@@ -846,7 +848,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 54g | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 54g | geändert | 20.08.2013 | 01.10.2013 | 2013_051 |
 | Art. 54h | eingefügt | 14.03.2000 | 10.05.2000 | BL/AGS 2000 f 85 / d 89 |
-| Art. 54h | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 54h | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 54h | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 54h | geändert | 20.08.2013 | 01.10.2013 | 2013_051 |
 | Art. 54h Abs. 4 | geändert | 08.10.2018 | 01.12.2018 | 2018_088 |
@@ -866,7 +868,7 @@ BL/AGS 1986 f 531 / d 547
 | Art. 62 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 62 | geändert | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 63 | geändert | 07.11.1995 | 01.01.1996 | BL/AGS 1995 f 557 / d 556 |
-| Art. 63 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 (f) |
+| Art. 63 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 63 | aufgehoben | 22.02.2005 | 01.04.2005 | 2005_018 |
 | Art. 64 | geändert | 07.11.1995 | 01.01.1996 | BL/AGS 1995 f 557 / d 556 |
 | Art. 64 | aufgehoben | 22.02.2005 | 01.04.2005 | 2005_018 |
