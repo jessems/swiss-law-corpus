@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.2"
 title: "Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/761.2/versions/903/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/761.2/versions/1025/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13607"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Angebote für Personen mit besonderen Betreuungsbedürfnisse
 
 (Betreuungsgesetz, BetrG)
 
-vom 22.10.2014 (Stand 01.01.2019)
+vom 22.10.2014 (Stand 01.02.2022)
 
 Der Landrat von Nidwalden,
 
@@ -252,7 +252,7 @@ beschliesst:
 
 <sup>3</sup> Der Kanton legt die Beiträge in einer Kostenübernahmegarantie fest.
 
-<sup>4</sup> Er zahlt die Beiträge direkt dem Leistungserbringer aus. Diese stellen den Betreuungsbedürftigen ausschliesslich die durch diese zu erbringenden Eigenleistungen in Rechnung.
+<sup>4</sup> Er zahlt die Beiträge direkt dem Leistungserbringer aus. Diese stellen den Betreuungsbedürftigen ausschliesslich die durch diese zu erbringenden Eigenleistungen und die individuellen Nebenkosten in Rechnung. \*
 
 ###### Art. 22 Voraussetzungen
 
@@ -282,7 +282,7 @@ beschliesst:
 
 <sup>3</sup> Die Eigenleistung für invalide Personen ist so zu bemessen, dass diese deswegen nicht wirtschaftliche Sozialhilfe benötigen.
 
-<sup>4</sup> Bei Inkassoproblemen hat die für die wirtschaftliche Sozialhilfe gemäss Sozialhilfegesetzgebung[^17] zuständige Gemeinde die Eigenleistung zu bevorschussen; der Regierungsrat erlässt die erforderlichen Bestimmungen in einer Verordnung.
+<sup>4</sup> Bei Inkassoproblemen hat die für die wirtschaftliche Sozialhilfe zuständige Gemeinde beziehungsweise der Kanton im Anwendungsbereich von Art. 28 des Gesetzes über die Sozialhilfe (Sozialhilfegesetz, SHG)[^17] die Eigenleistung und die individuellen Nebenkosten zu bevorschussen; der Regierungsrat erlässt die erforderlichen Bestimmungen in einer Verordnung. \*
 
 ###### Art. 25 Rückerstattungspflicht der Leistungserbringer 1. unrechtmässig bezogene Beiträge
 
@@ -451,6 +451,8 @@ A 2014, 1853; A 2015, 52
 | 27.05.2015 | 01.01.2016 | Art. 36 | aufgehoben | A 2015, 881, 1338 |
 | 13.12.2017 | 01.01.2019 | Art. 2 Abs. 2, 4. | geändert | A 2017, 2183; 2018, 584 |
 | 13.12.2017 | 01.01.2019 | Art. 21 Abs. 2, 4. | geändert | A 2017, 2183; 2018, 584 |
+| 12.02.2020 | 01.02.2022 | Art. 21 Abs. 4 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 24 Abs. 4 | geändert | A 2020, 327, 2029 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -459,6 +461,8 @@ A 2014, 1853; A 2015, 52
 | Erlass | 22.10.2014 | 01.01.2015 | Erstfassung | A 2014, 1853; A 2015, 52 |
 | Art. 2 Abs. 2, 4. | 13.12.2017 | 01.01.2019 | geändert | A 2017, 2183; 2018, 584 |
 | Art. 21 Abs. 2, 4. | 13.12.2017 | 01.01.2019 | geändert | A 2017, 2183; 2018, 584 |
+| Art. 21 Abs. 4 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 24 Abs. 4 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
 | Art. 36 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
 [^1]: SR 210
