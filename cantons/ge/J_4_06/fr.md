@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2021-08-28"
-source: "https://www.lexfind.ch/tolv/208232/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31752"
 format: "pdf"
 ---
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 
-Texte en vigueur
-Dernières modifications au 28 août 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er février 2022
 
 Loi sur le revenu déterminant
 unifié
@@ -73,14 +74,12 @@ alinéa 3.
 prestation demandée s’applique.
 Art. 3A(7) Organe d’exécution
 Le département chargé des politiques sociales est l’organe d’exécution de la présente loi.
-Art. 3B(7)
-
-Organe responsable de l’exploitation du dispositif du revenu déterminant unifié
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
-1 Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif
 
+Art. 3B(7) Organe responsable de l’exploitation du dispositif du revenu déterminant unifié
+1 Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif
 organisationnel.
 2 Le Conseil d’Etat adopte les dispositions réglementaires relatives aux attributions et à l’organisation du centre
 de compétences du revenu déterminant unifié.
@@ -142,16 +141,16 @@ concernant des mesures en matière de lutte contre le travail au noir, du 17 jui
 44 LIPP;(7)
 b) les cotisations pour l'assurance-accidents non professionnels;
 c) les cotisations, à l'exception de tout autre versement, versées en vue d'acquérir des droits dans une
-institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP;(1)
+institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP; (1)
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 d) les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de
 perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de
 l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP
-silgeneve, 2
-
-rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des
 intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une
-société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale; (8)
+société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;(8)
 e) les frais de garde des enfants au sens de l'article 35 LIPP;(1)
 f) la pension alimentaire et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé
 judiciairement ou de fait, ainsi que les contributions d’entretien versées au partenaire ou ex-partenaire
@@ -211,19 +210,18 @@ définitive.
 unifié est calculé sur la base des revenus bruts, multipliés par un coefficient défini par voie réglementaire, et
 augmentés d'un quinzième de la fortune calculée en application des articles 6 et 7.
 3 Le socle du revenu déterminant unifié au sens des alinéas 1 et 2 peut être actualisé.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 Art. 10(7) Actualisation et contrôle
 1 Le revenu déterminant unifié est en principe actualisé sur la base des derniers éléments de revenus et de
 fortune connus de la personne; les articles 4, alinéa 2, et 5, alinéa 2, sont réservés.(8)
-silgeneve, 3
-
-rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
 2 Le revenu déterminant unifié est actualisé sur demande d’un service et/ou lorsque la condition économique
-
 de l’intéressé s’est modifiée entre la période qui a servi de base au calcul de la prestation et le moment où il
 présente sa demande. Ces changements sont annoncés et justifiés par l’intéressé.
 3 Le processus d'actualisation du revenu déterminant unifié selon l'alinéa 1 s'applique à l'examen ou au
 réexamen des seules demandes de prestations catégorielles et de comblement visées à l'article 13, alinéa 1.
-Les exceptions définies par le Conseil d'Etat sont réservées.(8)
+Les exceptions définies par le Conseil d'Etat sont réservées. (8)
 4 Le Conseil d'Etat détermine par règlement les éléments composant le socle du revenu déterminant unifié pour
 lesquels le processus d'actualisation se fonde sur la situation au 31 décembre de l'année précédant
 l'actualisation.(8)
@@ -273,20 +271,19 @@ a) les prestations catégorielles :
 3° les allocations de logement,
 4° les subventions personnalisées habitations mixtes (HM);
 b) les prestations de comblement :
-1° les prestations complémentaires fédérales à l’AVS,
-2° les prestations complémentaires fédérales à l’AI,
-3° les prestations complémentaires cantonales à l’AVS,
-4° les prestations complémentaires cantonales à l’AI,
-5° les bourses d’études,
-6° les prestations complémentaires familiales,
-7° l’aide sociale,
-8° l’aide sociale aux rentiers AVS/AI.
-
-silgeneve, 4
+1° les prestations transitoires pour les chômeurs âgés,(10)
+2° les prestations complémentaires fédérales à l’AVS,(10)
+3° les prestations complémentaires fédérales à l’AI,(10)
+4° les prestations complémentaires cantonales à l’AVS,(10)
+5° les prestations complémentaires cantonales à l’AI,(10)
+6° les bourses d’études,(10)
+7° les prestations complémentaires familiales,(10)
+Source SILGENEVE PUBLIC, 4
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+8° l’aide sociale,(10)
+9° l’aide sociale aux rentiers AVS/AI.(10)
 2 Les allocations de logement et les subventions personnalisées habitations mixtes (HM) sont calculées sur la
-
 base du revenu déterminant prévu pour la prestation tarifaire d’accès au logement selon l’article 13A, alinéa 1,
 nonobstant leur positionnement dans la hiérarchie des prestations définie à l’alinéa 1 du présent article.
 Art. 13A(7) Lien avec les prestations tarifaires
@@ -343,11 +340,12 @@ détermination d'une prestation tarifaire ou à l'exécution d'une autre tâche 
 la présente loi s'appliquent.(8)
 2 Dans le cadre de la communication des données, les services et institutions soumis à la présente loi sont
 autorisés à utiliser systématiquement le numéro AVS, selon les dispositions de la loi fédérale sur l’assurancevieillesse et survivants, du 20 décembre 1946.
-3 Les services et institutions délivrant des prestations visées au sens de l’article 13 sont tenus de transmettre à
-la base unique de données du revenu déterminant unifié :
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+3 Les services et institutions délivrant des prestations visées au sens de l’article 13 sont tenus de transmettre à
+
+la base unique de données du revenu déterminant unifié :
 a) toutes les données qu’ils ont obtenues de l’intéressé dans l’examen de la demande de prestation et qui
 sont indispensables au calcul du revenu déterminant unifié au sens de l’article 9 de la présente loi;
 b) la décision de prestation établie sur la base du revenu déterminant unifié et notifiée à l’intéressé.
@@ -381,7 +379,7 @@ Art. 13G(9) Emoluments
 1 La communication de données entre institutions soumises à la présente loi ne donne pas lieu à la perception
 d’un émolument.
 2 Les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données
-personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011, sont applicables aux
+personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011 , sont applicables aux
 institutions non soumises à la présente loi.
 Art. 13H(9) Restitution
 La restitution des prestations, ainsi que la remise de l’obligation de rembourser les prestations perçues
@@ -400,7 +398,7 @@ Art. 14
 Evaluation
 1 Les effets de la présente loi sont évalués 2 ans après son entrée en vigueur, puis tous les 5 ans par une
 instance extérieure désignée par le Conseil d’Etat.
-2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation. (7)
+2 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.(7)
 Art. 15
 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
@@ -411,13 +409,13 @@ Art. 17
 Dispositions transitoires
 1 La présente loi régit les demandes de prestations sociales introduites après son entrée en vigueur ainsi que
 celles qui sont pendantes au moment de son entrée en vigueur.
-Modification du 5 juin 2014
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE J 4 06: Loi sur le revenu déterminant unifié(7) (LRDU)
+Modification du 5 juin 2014
 2 Les prestations versées en application de l’article 60, alinéas 3 à 8, de la loi sur l’insertion et l’aide sociale
 
-individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi. (7)
+individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi.(7)
 
 RSG
 J 4 06
@@ -451,6 +449,8 @@ n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1,
 13A/1, 13E/1
 9. n. : 1/3, (d. : 13F-13H >> 13G-13I) 13F;
 n.t. : 3/2
+10. n. : (d. : 13/1b 1°-8° >> 13/1b 2°-9°)
+13/1b 1°
 
 Date
 d'adoption
@@ -490,4 +490,8 @@ vigueur
 
 28.08.2021
 
-silgeneve, 7
+12.11.2021
+
+01.02.2022
+
+Source SILGENEVE PUBLIC, 7
