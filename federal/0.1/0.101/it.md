@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)"
 short: "CEDU"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20210801/it/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20210801-it-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20220201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974
 
 Entrata in vigore per la Svizzera il 28 novembre 1974
 
-(Stato 1° agosto 2021)
+(Stato 1° febbraio 2022)
 
 I Governi firmatari, Membri del Consiglio dell’Europa,
 
@@ -300,7 +300,7 @@ La Corte può essere adita per ricorsi presentati da ogni persona fisica, ogni o
 
 ###### Art. 35 Criteri di ricevibilità
 
-<sup>1.</sup> Una questione può essere rimessa alla Corte solo dopo l’esaurimento di tutte le vie di ricorso interne, qual è inteso secondo i principi di diritto internazionale generalmente riconosciuti, ed entro un periodo di sei mesi dalla data della decisione interna definitiva.
+<sup>1.</sup> Una questione può essere rimessa alla Corte solo dopo l’esaurimento di tutte le vie di ricorso interne, qual è inteso secondo i principi di diritto internazionale generalmente riconosciuti, ed entro un periodo di quattro[^22] mesi dalla data della decisione interna definitiva.
 
 <sup>2.</sup>
 
@@ -314,7 +314,7 @@ La Corte non prende in considerazione alcun ricorso individuale presentato in vi
 La Corte dichiara irricevibile ogni ricorso individuale presentato in virtù dell’articolo 34 qualora:
 
 - a) lo ritenga incompatibile con le disposizioni della Convenzione o dei suoi Protocolli, o manifestamente infondato o abusivo; o
-- b)[^22] il ricorrente non abbia subito alcun pregiudizio significativo, a meno che il rispetto dei diritti dell’uomo garantiti dalla Convenzione e dai suoi Protocolli non esiga l’esame del merito del ricorso ...[^23].
+- b)[^23] il ricorrente non abbia subito alcun pregiudizio significativo, a meno che il rispetto dei diritti dell’uomo garantiti dalla Convenzione e dai suoi Protocolli non esiga l’esame del merito del ricorso ...[^24].
 
 <sup>4.</sup> La Corte respinge tutti i ricorsi irricevibili ai sensi del presente articolo. Può procedere in tal senso in ogni fase della procedura.
 
@@ -324,7 +324,7 @@ La Corte dichiara irricevibile ogni ricorso individuale presentato in virtù del
 
 <sup>2.</sup> Nell’interesse di una buona amministrazione della giustizia, il presidente della Corte può invitare un’Alta Parte contraente che non è parte o ogni altra persona interessata che non sia il ricorrente a presentare osservazioni scritte o a prendere parte alle udienze.
 
-<sup>3.</sup> Per tutte le cause rimesse ad una sezione o alla sezione allargata, il Commissario per i Diritti dell’Uomo del Consiglio d’Europa può presentare osservazioni scritte e prendere parte alle udienze.[^24]
+<sup>3.</sup> Per tutte le cause rimesse ad una sezione o alla sezione allargata, il Commissario per i Diritti dell’Uomo del Consiglio d’Europa può presentare osservazioni scritte e prendere parte alle udienze.[^25]
 
 ###### Art. 37 Cancellazione dei ricorsi dal ruolo
 
@@ -340,11 +340,11 @@ La Corte continua tuttavia ad esaminare il ricorso se il rispetto dei diritti de
 
 <sup>2.</sup> La Corte può decidere di reiscrivere un ricorso nel ruolo allorquando ritenga che le circostanze lo giustifichino.
 
-###### Art. 38[^25] Esame della causa
+###### Art. 38[^26] Esame della causa
 
 La Corte esamina la causa con i rappresentanti delle parti e, nel caso in cui sia necessario, procede a un’indagine, per la cui conduzione efficace le Alte Parti contraenti interessate forniranno tutte le agevolazioni necessarie.
 
-###### Art. 39[^26] Composizione amichevole
+###### Art. 39[^27] Composizione amichevole
 
 <sup>1.</sup> In qualsiasi momento della procedura, la Corte può mettersi a disposizione delle parti interessate al fine di giungere ad una composizione amichevole della causa che si ispiri al rispetto dei diritti dell’uomo riconosciuti dalla Convenzione e dai suoi Protocolli.
 
@@ -396,7 +396,7 @@ La sentenza di una sezione diviene definitiva:
 
 <sup>2.</sup> Se una sentenza non esprime, nella sua totalità o in parte, l’opinione unanime dei giudici, ogni giudice ha il diritto di allegare la sua opinione separata.
 
-###### Art. 46[^27] Forza vincolante ed esecuzione delle sentenze
+###### Art. 46[^28] Forza vincolante ed esecuzione delle sentenze
 
 <sup>1.</sup> Le Alte Parti contraenti si impegnano a conformarsi alla sentenza definitiva della Corte per le controversie di cui sono parti.
 
@@ -434,9 +434,9 @@ Le spese di funzionamento della Corte sono a carico del Consiglio d’Europa.
 
 ###### Art. 51 Privilegi e immunità dei giudici
 
-I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa[^28] e dagli accordi conclusi in virtù di detto articolo.
+I giudici, durante l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti dall’articolo 40 dello Statuto del Consiglio d’Europa[^29] e dagli accordi conclusi in virtù di detto articolo.
 
-# Titolo III:[^29] Disposizioni diverse
+# Titolo III:[^30] Disposizioni diverse
 
 ###### Art. 52 Richieste del Segretario generale
 
@@ -448,7 +448,7 @@ Nessuna delle disposizioni della presente Convenzione può essere interpretata c
 
 ###### Art. 54 Poteri del Comitato dei Ministri
 
-Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.[^30]
+Nessuna disposizione della presente Convenzione porta pregiudizio ai poteri conferiti al Comitato dei Ministri dallo Statuto del Consiglio d’Europa.[^31]
 
 ###### Art. 55 Rinuncia ad altri mezzi di risoluzione delle controversie
 
@@ -484,13 +484,13 @@ Le Alte Parti Contraenti rinunziano reciprocamente, salvo compromesso speciale, 
 
 <sup>1.</sup> La presente Convenzione è aperta alla firma dei Membri del Consiglio d’Europa. Essa sarà ratificata. Le ratifiche saranno depositate presso il Segretario Generale del Consiglio d’Europa.
 
-<sup>2.</sup> L’Unione europea può aderire alla presente Convenzione.[^31]
+<sup>2.</sup> L’Unione europea può aderire alla presente Convenzione.[^32]
 
-<sup>3.</sup> La presente Convenzione entrerà in vigore dopo il deposito di dieci strumenti di ratifica.[^32]
+<sup>3.</sup> La presente Convenzione entrerà in vigore dopo il deposito di dieci strumenti di ratifica.[^33]
 
-<sup>4.</sup> Per ogni firmatario che la ratificherà successivamente, la Convenzione entrerà in vigore dal momento del deposito dello strumento di ratifica.[^33]
+<sup>4.</sup> Per ogni firmatario che la ratificherà successivamente, la Convenzione entrerà in vigore dal momento del deposito dello strumento di ratifica.[^34]
 
-<sup>5.</sup> Il Segretario Generale del Consiglio d’Europa notificherà a tutti i membri del Consiglio d’Europa l’entrata in vigore della Convenzione, i nomi delle Alte Parti Contraenti che l’avranno ratificata, come anche il deposito di ogni altro strumento di ratifica che si sia avuto successivamente.[^34]
+<sup>5.</sup> Il Segretario Generale del Consiglio d’Europa notificherà a tutti i membri del Consiglio d’Europa l’entrata in vigore della Convenzione, i nomi delle Alte Parti Contraenti che l’avranno ratificata, come anche il deposito di ogni altro strumento di ratifica che si sia avuto successivamente.[^35]
 
 Fatto a Roma, il 4 novembre 1950 in francese e in inglese, le due versioni facendo egualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale ne comunicherà copie certificate conformi a tutti i firmatari.
 
@@ -564,7 +564,7 @@ Campo d’applicazione il 23 febbraio 2012
 | Turchia | 18 maggio | 1954 | 18 maggio | 1954 |
 | Ucraina<sup>*</sup> | 11 settembre | 1997 | 11 settembre | 1997 |
 | Ungheria | 5 novembre | 1992 | 5 novembre | 1992 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > <br>Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Il 9 mag. 2007 nella sua 994 (bis) sessione il comitato dei Ministri del Consiglio di Europa a deciso considerare il Montenegro come Stato parte a questa Conv. con effetto dal 6 giu. 2006. Le firma e ratificazione sono quelle della «Serbia e Montenegro». |  |  |  |  |
 | <sup>b</sup> Dichiarazione d'applicazione giusta l'art. 56. |  |  |  |  |
 | <sup>c</sup>Dichiarazione d'accettazione permanente della competenza della Corte conforme agli art. 34 e 56 par. 4 dal 1° mag. 2004. |  |  |  |  |
@@ -597,16 +597,17 @@ Campo d’applicazione il 23 febbraio 2012
 [^19]: Introdotta dall’art. 10 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
 [^20]: Originaria lett. b).
 [^21]: Aggiornato dall’art. 11 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^22]: Nuovo testo giusta l’art. 12 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^23]: Locuzione abrogata dall’art. 5 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, con effetto per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
-[^24]: Introdotto dall’art. 13 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^25]: Nuovo testo giusta l’art. 14 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^26]: Nuovo testo giusta l’art. 15 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^27]: Nuovo testo giusta l’art. 16 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^28]: RS 0.192.030
-[^29]: Originario Tit. V. Aggiornato dall’art. 2 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
-[^30]: RS 0.192.030
-[^31]: Introdotto dall’art. 17 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
-[^32]: Originario n. 2.
-[^33]: Originario n. 3.
-[^34]: Originario n. 4.
+[^22]: Nuova locuzione giusta l’art. 4 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, in vigore per la Svizzera il 1° feb. 2022 (RU 2021 461; FF 2015 1935).
+[^23]: Nuovo testo giusta l’art. 12 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^24]: Locuzione abrogata dall’art. 5 del Prot. n. 15 del 24 giu. 2013, approvato dall’AF il 18 mar. 2016, con effetto per la Svizzera il 1° ago. 2021 (RU 2021 461; FF 2015 1935).
+[^25]: Introdotto dall’art. 13 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^26]: Nuovo testo giusta l’art. 14 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^27]: Nuovo testo giusta l’art. 15 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^28]: Nuovo testo giusta l’art. 16 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^29]: RS 0.192.030
+[^30]: Originario Tit. V. Aggiornato dall’art. 2 del Prot. n. 11 dell’11 mag. 1994, approvato dall’AF il 12 giu. 1995, in vigore dal 1° nov. 1998 (RU 1998 2993 2992; FF 1995 I 835).
+[^31]: RS 0.192.030
+[^32]: Introdotto dall’art. 17 del Prot. n. 14 del 13 mag. 2004, approvato dall’AF il 16 dic. 2005, in vigore dal 1° giu. 2010 (RU 2009 3067 3065, 2010 1241; FF 2005 1913).
+[^33]: Originario n. 2.
+[^34]: Originario n. 3.
+[^35]: Originario n. 4.
