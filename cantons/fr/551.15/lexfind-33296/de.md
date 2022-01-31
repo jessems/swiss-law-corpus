@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.15"
 title: "Verordnung über das Bedrohungsmanagement"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.15/versions/6721/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.15/versions/8613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33296"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Bedrohungsmanagement
 
-vom 12.01.2021 (Fassung in Kraft getreten am 01.01.2021)
+vom 12.01.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Diese Verordnung regelt die Zusammensetzung und die Arbeitsweise der Organe, die für das Bedrohungsmanagement gemäss den Artikeln 30f und folgende PolG eingesetzt wurden.
+<sup>1</sup> Diese Verordnung regelt die Zusammensetzung und die Arbeitsweise der Organe, die für das Bedrohungsmanagement gemäss den Artikeln 30f und folgende PolG[^1] eingesetzt wurden.
 
 <sup>2</sup> Sie regelt ausserdem die Verwaltung der Daten, die von der Abteilung Bedrohungsmanagement der Kantonspolizei bearbeitet werden, und den Zugriff darauf.
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Bedrohungsmanagement der Kantonspolizei (die Abteilung) besteht aus Polizeibeamtinnen und Polizeibeamten sowie aus zivilen Mitarbeiterinnen und Mitarbeitern der Kantonspolizei, die sich aufgrund ihrer Ausbildung für den Auftrag und die Aufgaben der Abteilung eignen.
 
-<sup>2</sup> Die Regeln für die Personalzuteilung gemäss Artikel 20 PolG bleiben vorbehalten.
+<sup>2</sup> Die Regeln für die Personalzuteilung gemäss Artikel 20 PolG[^2] bleiben vorbehalten.
 
 # 3. Meldenetzwerk
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>2</sup> Bei Bedarf überprüft der Staatsrat die Liste der Fachpersonen und passt sie an.
 
-<sup>3</sup> Für die Mitglieder der Fachgruppe gelten die Bedingungen für die Entschädigung gemäss Artikel 2 der Verordnung vom 16. November 2010 über die Entschädigung der Mitglieder der Kommissionen des Staates.
+<sup>3</sup> Für die Mitglieder der Fachgruppe gelten die Bedingungen für die Entschädigung gemäss Artikel 2 der Verordnung vom 16. November 2010 über die Entschädigung der Mitglieder der Kommissionen des Staates[^3].
 
 ###### Art. 5 Ständige Expertinnen und Experten
 
@@ -79,15 +79,15 @@ beschliesst:
 
 ###### Art. 6 Externe Expertinnen und Experten
 
-<sup>1</sup> Wenn für die Bearbeitung eines Falles die Einschätzung einer besonderen Fachperson erforderlich ist, kann die Abteilung eine Fachperson hinzuziehen, die nicht in Artikel 5 aufgeführt ist; die Sicherheits- und Justizdirektion genehmigt den Beizug der betreffenden Fachperson.
+<sup>1</sup> Wenn für die Bearbeitung eines Falles die Einschätzung einer besonderen Fachperson erforderlich ist, kann die Abteilung eine Fachperson hinzuziehen, die nicht in Artikel 5 aufgeführt ist; die Sicherheits-, Justiz- und Sportdirektion genehmigt den Beizug der betreffenden Fachperson.
 
-<sup>2</sup> Die Entschädigung für externe Expertinnen und Experten richtet sich sinngemäss nach den Beträgen, die in Artikel 3 Abs. 2 der Verordnung vom 16. November 2010 über die Entschädigung der Mitglieder der Kommissionen des Staates vorgesehen sind.
+<sup>2</sup> Die Entschädigung für externe Expertinnen und Experten richtet sich sinngemäss nach den Beträgen, die in Artikel 3 Abs. 2 der Verordnung vom 16. November 2010 über die Entschädigung der Mitglieder der Kommissionen des Staates[^4] vorgesehen sind.
 
 ###### Art. 7 Zusammenarbeit mit der Abteilung
 
 <sup>1</sup> Wenn es die Situation erfordert, zieht die Abteilung die für die Fallanalyse geeigneten Fachpersonen bei; sie legt ihnen dabei nur die Personendaten vor, die für ihre Einschätzung absolut notwendig sind.
 
-<sup>2</sup> Die Abteilung stützt sich auf die Analyse der Fachpersonen, wenn sie über allfällige Massnahmen nach Artikel 30j PolG entscheidet.
+<sup>2</sup> Die Abteilung stützt sich auf die Analyse der Fachpersonen, wenn sie über allfällige Massnahmen nach Artikel 30j PolG[^5] entscheidet.
 
 <sup>3</sup> Die Abteilung beruft die Fachgruppe mindestens einmal im Jahr zu einer Plenarsitzung ein.
 
@@ -99,7 +99,7 @@ beschliesst:
 
 <sup>2</sup> Bevor ein Eintrag in der Datenbank erfolgt, wird jeder Fall, welcher der Abteilung gemeldet wird, analysiert. Nur Personen, die nach dieser Analyse als Gefährderinnen und Gefährder gelten, werden in die besondere Datenbank aufgenommen.
 
-<sup>3</sup> Die Datenbank der Abteilung enthält alle Daten, die für das Fallmanagement erforderlich sind, einschliesslich der besonders schützenswerten Personendaten nach Artikel 38c Abs. 1 PolG.
+<sup>3</sup> Die Datenbank der Abteilung enthält alle Daten, die für das Fallmanagement erforderlich sind, einschliesslich der besonders schützenswerten Personendaten nach Artikel 38c Abs. 1 PolG[^6].
 
 <sup>4</sup> Die Anonymität der meldenden Personen wird von der Kantonspolizei gewährleistet. Ausgenommen sind Daten, die im Rahmen eines Strafverfahrens bereitgestellt werden.
 
@@ -117,7 +117,7 @@ beschliesst:
 
 <sup>2</sup> Wird die Auskunft ganz oder teilweise verweigert oder aufgeschoben, weil überwiegende öffentliche und/oder private Interessen vorliegen, so verfügt die Kommandantin oder der Kommandant der Kantonspolizei einen Entscheid.
 
-<sup>3</sup> Der Entscheid über die ganze oder teilweise Verweigerung oder den Aufschub der Auskunft ist mit Beschwerde bei der Sicherheits- und Justizdirektion anfechtbar. Im Übrigen sind die Regeln der Datenschutzgesetzgebung und des Gesetzes über die Verwaltungsrechtspflege anwendbar.
+<sup>3</sup> Der Entscheid über die ganze oder teilweise Verweigerung oder den Aufschub der Auskunft ist mit Beschwerde bei der Sicherheits-, Justiz- und Sportdirektion anfechtbar. Im Übrigen sind die Regeln der Datenschutzgesetzgebung und des Gesetzes über die Verwaltungsrechtspflege[^7] anwendbar.
 
 2021_003
 
@@ -126,9 +126,21 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.01.2021 | Erlass | Grunderlass | 01.01.2021 | 2021_003 |
+| 11.03.2022 | Art. 6 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 10 Abs. 3 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.01.2021 | 01.01.2021 | 2021_003 |
+| Art. 6 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 10 Abs. 3 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+
+[^1]: SGF 551.1
+[^2]: SGF 551.1
+[^3]: SGF 122.8.41
+[^4]: SGF 122.8.41
+[^5]: SGF 551.1
+[^6]: SGF 551.1
+[^7]: SGF 150.1
