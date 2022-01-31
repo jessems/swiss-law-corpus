@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.40"
 title: "Beschluss über die Zulassungsergänzungen für die Krankenpflegeschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.40/versions/5481/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.40/versions/7407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5561"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Zulassungsergänzungen für die Krankenpflegeschule
 
-vom 10.07.2001 (Fassung in Kraft getreten am 01.07.2008)
+vom 10.07.2001 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Direktion für Erziehung, Kultur und Sport setzt eine für die Praktika verantwortliche Kommission ein. Diese untersteht administrativ der kantonalen Koordinationsinstanz, die in der interkantonalen Vereinbarung über die Errichtung der FH-GS vorgesehen ist.
+<sup>1</sup> Die Direktion für Bildung und kulturelle Angelegenheiten setzt eine für die Praktika verantwortliche Kommission ein. Diese untersteht administrativ der kantonalen Koordinationsinstanz, die in der interkantonalen Vereinbarung über die Errichtung der FH-GS vorgesehen ist.
 
 ###### Art. 3
 
@@ -52,6 +52,7 @@ BL/AGS 2001 f 329 / d 332
 | 04.02.2003 | Erlasstitel | geändert | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 1 | geändert | 01.01.2003 | 2003_029 |
 | 20.08.2008 | Art. 1 | geändert | 01.07.2008 | 2008_091 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -62,5 +63,6 @@ BL/AGS 2001 f 329 / d 332
 | Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 1 | geändert | 20.08.2008 | 01.07.2008 | 2008_091 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 
 [^1]: Erlass bis 31.12.2002 unter 428.82 eingeordnet.
