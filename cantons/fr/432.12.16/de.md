@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.16"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/5211/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/7308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg
 
-vom 19.12.2017 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.12.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -141,7 +141,7 @@ beschliesst:
 
 ###### Art. 13
 
-<sup>1</sup> Die Volkswirtschaftsdirektion kann auf ein begründetes Gesuch hin die Gebühren auf Antrag der betreffenden Schuldirektion erlassen.
+<sup>1</sup> Die Volkswirtschafts- und Berufsbildungsdirektion kann auf ein begründetes Gesuch hin die Gebühren auf Antrag der betreffenden Schuldirektion erlassen.
 
 ###### Art. 14
 
@@ -227,9 +227,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 19.12.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_122 |
+| 04.03.2022 | Art. 13 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.12.2017 | 01.01.2018 | 2017_122 |
+| Art. 13 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
