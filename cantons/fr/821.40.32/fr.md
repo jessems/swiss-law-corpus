@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "fr"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/6580/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/7410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture
 
-du 14.04.2020 (version entrée en vigueur le 11.09.2020)
+du 14.04.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -73,7 +73,7 @@ Arrête:
 <sup>1</sup> Sur la base du préavis de la commission ad hoc (art. 4 al. 2), l'autorité compétente est:
 
 - a) le Service de la culture pour décider de l'octroi d'un montant jusqu'à 30'000 francs;
-- b) la Direction de l'instruction publique, de la culture et du sport pour décider de l'octroi d'un montant se situant entre 30'001 et 100'000 francs;
+- b) la Direction de la formation et des affaires culturelles pour décider de l'octroi d'un montant se situant entre 30'001 et 100'000 francs;
 - c) le Conseil d'Etat pour décider de l'octroi d'une subvention dont le montant est supérieur à 100'000 francs.
 
 <sup>2</sup> Une indemnisation des pertes financières dépassant 100'000 francs ne sera accordée que sous réserve d'une disponibilité financière à l'issue du traitement de toutes les demandes.
@@ -115,6 +115,7 @@ Arrête:
 | 09.06.2020 | Art. 10 | introduit | 03.06.2020 | 2020_075 |
 | 01.09.2020 | Art. 10 al. 1 | modifié | 11.09.2020 | 2020_106 |
 | 01.09.2020 | Art. 10 al. 2 | introduit | 11.09.2020 | 2020_106 |
+| 01.04.2022 | Art. 7 al. 1, b) | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -126,6 +127,7 @@ Arrête:
 | Art. 3 al. 1 | modifié | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 3 al. 1, a) | modifié | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 4 al. 1 | modifié | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 7 al. 1, b) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 8 al. 1 | modifié | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 8 al. 1, a) | abrogé | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 8 al. 1, b) | abrogé | 09.06.2020 | 03.06.2020 | 2020_075 |
