@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.21"
 title: "Reglement über die Abfallbewirtschaftung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/6979/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.21/versions/7396/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32088"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Abfallbewirtschaftung
 
 (ABR)
 
-vom 20.01.1998 (Fassung in Kraft getreten am 01.01.2022)
+vom 20.01.1998 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1 Richtlinien und branchenspezifische Normen
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion (die Direktion) kann wenn nötig Richtlinien herausgeben, namentlich zur Definition bestimmter Abfallkategorien, zur Bewirtschaftung besonderer Abfälle und von Sonderabfällen, die in kleinen Mengen in den Haushalten anfallen.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion) kann wenn nötig Richtlinien herausgeben, namentlich zur Definition bestimmter Abfallkategorien, zur Bewirtschaftung besonderer Abfälle und von Sonderabfällen, die in kleinen Mengen in den Haushalten anfallen.
 
 <sup>2</sup> Sie kann ebenfalls die Anwendung verschiedener branchenspezifischer Normen vorschreiben.
 
@@ -189,6 +189,7 @@ BL/AGS 1998 f 25 / d 25
 | 23.11.2021 | Art. 14c | aufgehoben | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 15a Abs. 1 | geändert | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 15a Abs. 2 | geändert | 01.01.2022 | 2021_148 |
+| 01.04.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -197,6 +198,7 @@ BL/AGS 1998 f 25 / d 25
 | Erlass | Grunderlass | 20.01.1998 | 01.02.1998 | BL/AGS 1998 f 25 / d 25 |
 | Ingress | geändert | 21.06.2011 | 01.07.2011 | 2011_061 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 2 | geändert | 01.12.2009 | 01.01.2010 | 2009_133 |
 | Art. 3 | aufgehoben | 04.06.2013 | 01.07.2013 | 2013_041 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
