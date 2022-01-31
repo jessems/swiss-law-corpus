@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "422.12"
 title: "Reglement über die Ausbildung zur Technikerin oder zum Techniker HF Bauführung"
 lang: "fr"
-version: "2017-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/422.12/versions/6890/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/422.12/versions/7306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6583"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur la formation de technicien ou technicienne ES en conduite de travaux
 
-du 03.11.2015 (version entrée en vigueur le 01.09.2017)
+du 03.11.2015 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -225,7 +225,7 @@ Arrête:
 
 ###### Art. 24 Recours
 
-<sup>1</sup> Toute décision prise sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction de l'économie et de l'emploi.
+<sup>1</sup> Toute décision prise sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction de l'économie, de l'emploi et de la formation professionnelle.
 
 ###### Art. 25 Abrogation
 
@@ -243,6 +243,7 @@ Arrête:
 |---|---|---|---|---|
 | 03.11.2015 | Acte | acte de base | 14.09.2015 | 2015_109 |
 | 22.08.2017 | Art. 11 | modifié | 01.09.2017 | 2017_070 |
+| 04.03.2022 | Art. 24 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -250,3 +251,4 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 03.11.2015 | 14.09.2015 | 2015_109 |
 | Art. 11 | modifié | 22.08.2017 | 01.09.2017 | 2017_070 |
+| Art. 24 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
