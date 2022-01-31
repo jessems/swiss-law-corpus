@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200516/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "pdf"
 ---
 
 940.11
 Reglement über die Ausübung des Handels (HAR)
-vom 14.09.1998 (Fassung in Kraft getreten am 01.01.2021)
+vom 14.09.1998 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 25. September 1997 über die Ausübung des
@@ -26,8 +26,7 @@ Ausführungsorgane
 Art. 1
 Amt für Gewerbepolizei
 1
-Das Amt für Gewerbepolizei (das Amt) ist das ordentliche Ausführungsorgan der Sicherheits- und Justizdirektion für die Anwendung des Gesetzes
-über die Ausübung des Handels (das Gesetz).
+Das Amt für Gewerbepolizei (das Amt) ist das ordentliche Ausführungsorgan der Sicherheits-, Justiz- und Sportdirektion für die Anwendung des Gesetzes über die Ausübung des Handels (das Gesetz).
 2
 Es ist zuständig für:
 a) die Erteilung, die Erneuerung und den Entzug der Patente;
@@ -109,8 +108,9 @@ Art. 9
 Gemeinderegelung
 1
 Das von einer Gemeinde angenommene allgemein verbindliche Reglement
-über die Öffnungszeiten der Geschäfte wird der Sicherheits- und Justizdirektion zur Genehmigung unterbreitet; diese holt vorgängig die Stellungnahmen
-des Amts für Gemeinden und des Amts für den Arbeitsmarkt ein.
+über die Öffnungszeiten der Geschäfte wird der Sicherheits-, Justiz- und
+Sportdirektion zur Genehmigung unterbreitet; diese holt vorgängig die Stellungnahmen des Amts für Gemeinden und des Amts für den Arbeitsmarkt
+ein.
 3 Eichung und Kontrolle der Masse und Gewichte
 Art. 10
 Aufteilung nach Gebieten
@@ -137,17 +137,18 @@ Entschädigungen – Kontrolle vorverpackter Waren
 Für jede Kontrolle der auf Verpackungen und Behältern von vorverpackten
 Waren angegebenen Menge durch Auswertung von Stichproben erhält der
 Eichmeister eine Entschädigung von 37 Franken pro Stunde.
-Art. 14
-Entschädigungen – Miete
-1
-Jeder Eichmeister erhält als Beteiligung an den Mietkosten für sein Eichamt
-eine monatliche Entschädigung von 400 bis 600 Franken.
+
 3
 
 940.11
 
 Ausübung des Handels – R
 
+Art. 14
+Entschädigungen – Miete
+1
+Jeder Eichmeister erhält als Beteiligung an den Mietkosten für sein Eichamt
+eine monatliche Entschädigung von 400 bis 600 Franken.
 Art. 15
 Entschädigungen – Reisen
 1
@@ -205,18 +206,20 @@ a) der Name, der Vorname und die Privatadresse des Gesuchstellers oder,
 für eine juristische Person, eines zuständigen Vertreters;
 b) ein Auszug aus dem Strafregister oder ein durch die zuständige Behörde des Heimatstaates ausgestelltes, als gleichwertig anerkanntes Dokument. Diese Unterlagen dürfen bei ihrer Einreichung nicht älter als drei
 Monate sein;
-c) der Standort und die Bezeichnung des Geschäfts, das geplant ist oder
-übernommen werden soll;
-d)
-
-die Art der alkoholhaltigen Getränke, die der Kundschaft angeboten
-werden.
 
 4
 
 940.11
 
 Ausübung des Handels – R
+
+c)
+d)
+
+der Standort und die Bezeichnung des Geschäfts, das geplant ist oder
+übernommen werden soll;
+die Art der alkoholhaltigen Getränke, die der Kundschaft angeboten
+werden.
 
 Art. 26
 Frist
@@ -257,19 +260,20 @@ Betriebsabgabe – Zwischenzeitliche Änderung
 Bei einem Wechsel des Patentinhabers oder der Eröffnung eines Geschäfts
 während des Jahres setzt das Amt provisorisch den vom neuen Inhaber geschuldeten Betrag der Betriebsabgabe fest und informiert den Finanzdienst
 des Bezirkes darüber.
-2
-Gibt der Inhaber während des Jahres seine Tätigkeit auf oder unterbricht er
-sie, so wird der Betrag der Abgabe proportional reduziert.
-Art. 31
-Patententzug
-1
-Der Artikel 23 gilt ebenfalls für den Handel mit alkoholhaltigen Getränken.
 5
 
 940.11
 
 Ausübung des Handels – R
 
+Gibt der Inhaber während des Jahres seine Tätigkeit auf oder unterbricht er
+sie, so wird der Betrag der Abgabe proportional reduziert.
+2
+
+Art. 31
+Patententzug
+1
+Der Artikel 23 gilt ebenfalls für den Handel mit alkoholhaltigen Getränken.
 Art. 32
 Gebühren
 1
@@ -302,13 +306,6 @@ Art. 36a Konsumkredit
 Für die Erteilung einer Bewilligung für die Gewährung oder die Vermittlung von Konsumkrediten wird eine Gebühr von 1000 Franken erhoben.
 2
 Für jede Erneuerung der Bewilligung wird eine Gebühr von 250 Franken erhoben.
-3
-Für die Verweigerung einer Bewilligung sowie für alle Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und Komplexität der geleisteten
-Arbeit eine Gebühr von 50 bis 500 Franken erhoben.
-Art. 36b Unterhaltungsspiele
-1
-Für jede Bewilligung für die Durchführung eines Unterhaltungsspiels erhebt
-das Amt eine Gebühr von 100 Franken.
 
 6
 
@@ -316,6 +313,14 @@ das Amt eine Gebühr von 100 Franken.
 
 Ausübung des Handels – R
 
+Für die Verweigerung einer Bewilligung sowie für alle Aufsichtsmassnahmen in diesem Bereich wird je nach Umfang und Komplexität der geleisteten
+Arbeit eine Gebühr von 50 bis 500 Franken erhoben.
+3
+
+Art. 36b Unterhaltungsspiele
+1
+Für jede Bewilligung für die Durchführung eines Unterhaltungsspiels erhebt
+das Amt eine Gebühr von 100 Franken.
 Art. 37
 
 …
@@ -347,14 +352,6 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a) das Ausführungsreglement vom 21. Dezember 1959 zum Gesetz vom
 25. Februar 1959 betreffend Regelung des Mäklergeschäftes in Grundstücken und Geschäftsfonds (SGF 222.6.11);
-b) das Reglement vom 28. Oktober 1960 betreffend die Prüfungsordnung
-für Mäkler in Grundstücken und Geschäftsfonds (SGF 222.6.12);
-c) der Tarif vom 1. Juli 1970 betreffend die Mäklerprovisionen (SGF
-222.6.171);
-d) der Beschluss vom 12. März 1973 betreffend Änderung des Tarifs der
-öffentlichen Waagen (SGF 943.13);
-e) der Beschluss vom 20. Januar 1976 betreffend die Zahl der Eichkreise
-(SGF 943.21);
 
 7
 
@@ -362,10 +359,22 @@ e) der Beschluss vom 20. Januar 1976 betreffend die Zahl der Eichkreise
 
 Ausübung des Handels – R
 
+b)
+c)
+d)
+e)
 f)
 g)
 h)
 
+das Reglement vom 28. Oktober 1960 betreffend die Prüfungsordnung
+für Mäkler in Grundstücken und Geschäftsfonds (SGF 222.6.12);
+der Tarif vom 1. Juli 1970 betreffend die Mäklerprovisionen (SGF
+222.6.171);
+der Beschluss vom 12. März 1973 betreffend Änderung des Tarifs der
+öffentlichen Waagen (SGF 943.13);
+der Beschluss vom 20. Januar 1976 betreffend die Zahl der Eichkreise
+(SGF 943.21);
 der Beschluss vom 17. März 1987 zur Festsetzung der staatlichen Entschädigungen an die Eichmeister (SGF 943.22);
 der Beschluss vom 7. April 1950 betreffend die öffentlichen Brückenwaagen (SGF 943.31);
 das Ausführungsreglement vom 20. Mai 1974 zum Gesetz vom 21. November 1972 über die öffentlichen Gaststätten, den Tanz und den Getränkehandel (SGF 947.1.11).
@@ -424,6 +433,8 @@ Beschluss
 04.09.2018
 04.09.2018
 23.02.2021
+08.04.2022
+08.04.2022
 
 Berührtes Element
 Erlass
@@ -465,6 +476,8 @@ Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, d)
 Art. 36b
+Art. 1 Abs. 1
+Art. 9 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -506,6 +519,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 Inkrafttreten
 01.01.1999
@@ -547,6 +562,8 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.01.2021
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 434 / d 439
@@ -588,45 +605,38 @@ BL/AGS 1998 f 434 / d 439
 2018_072
 2018_072
 2021_026
-
-Inkrafttreten
-01.01.1999
-01.01.2003
-01.01.2003
-01.10.2003
-
-Quelle (ASF seit 2002)
-BL/AGS 1998 f 434 / d 439
-2002_120
-2003_054
-2003_118
+2022_046
+2022_046
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
-Art. 1
-Art. 1
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
 geändert
 
 Beschluss
 14.09.1998
 14.11.2002
-08.04.2003
-16.09.2003
 
 9
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.1999
+BL/AGS 1998 f 434 / d 439
+01.01.2003
+2002_120
 
 940.11
 
 Ausübung des Handels – R
 Berührtes Element
 Art. 1
+Art. 1
+Art. 1
+Art. 1 Abs. 1
 Art. 2
 Art. 3
 Art. 3 Abs. 1, a)
@@ -635,6 +645,7 @@ Art. 3 Abs. 1, c)
 Art. 3 Abs. 1, d)
 Art. 4
 Art. 9
+Art. 9 Abs. 1
 Art. 11
 Abschnitt 4
 Art. 16
@@ -669,7 +680,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -700,7 +715,10 @@ geändert
 aufgehoben
 
 Beschluss
+08.04.2003
+16.09.2003
 16.12.2003
+08.04.2022
 14.11.2002
 16.02.2016
 04.09.2018
@@ -709,6 +727,7 @@ Beschluss
 04.09.2018
 16.02.2016
 08.04.2003
+08.04.2022
 14.11.2002
 16.09.2003
 14.11.2002
@@ -739,7 +758,10 @@ Beschluss
 10
 
 Inkrafttreten
+01.01.2003
+01.10.2003
 01.01.2004
+01.02.2022
 01.01.2003
 16.02.2016
 01.10.2018
@@ -748,6 +770,7 @@ Inkrafttreten
 01.10.2018
 16.02.2016
 01.01.2003
+01.02.2022
 01.01.2003
 01.10.2003
 01.01.2003
@@ -776,7 +799,10 @@ Inkrafttreten
 01.01.2011
 
 Quelle (ASF seit 2002)
+2003_054
+2003_118
 2004_006
+2022_046
 2002_120
 2016_019
 2018_072
@@ -785,6 +811,7 @@ Quelle (ASF seit 2002)
 2018_072
 2016_019
 2003_054
+2022_046
 2002_120
 2003_118
 2002_120

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200516/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "pdf"
 ---
 
 940.11
 Règlement sur l'exercice du commerce (RCom)
-du 14.09.1998 (version entrée en vigueur le 01.01.2021)
+du 14.09.1998 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 25 septembre 1997 sur l'exercice du commerce (LCom; la loi);
@@ -26,7 +26,8 @@ Art. 1
 Service de la police du commerce
 1
 Le Service de la police du commerce (ci-après: le Service) est l'organe
-d'exécution ordinaire de la Direction de la sécurité et de la justice pour l'application de la loi sur l'exercice du commerce (ci-après: la loi).
+d'exécution ordinaire de la Direction de la sécurité, de la justice et du sport
+pour l'application de la loi sur l'exercice du commerce (ci-après: la loi).
 2
 Il est compétent pour:
 a) octroyer, renouveler et retirer les patentes;
@@ -107,8 +108,8 @@ Art. 9
 Réglementation communale
 1
 Le règlement de portée générale relatif aux heures d'ouverture des commerces adopté par une commune est soumis à l'approbation de la Direction de
-la sécurité et de la justice, qui requiert préalablement le préavis du Service
-des communes et du Service public de l'emploi.
+la sécurité, de la justice et du sport, qui requiert préalablement le préavis du
+Service des communes et du Service public de l'emploi.
 3
 
 Vérifications et contrôles métrologiques
@@ -369,7 +370,6 @@ c) le tarif du 1er juillet 1970 concernant les commissions de courtage (RSF
 d) l'arrêté du 12 mars 1973 modifiant le tarif des poids publics (RSF
 943.13);
 e) l'arrêté du 20 janvier 1976 fixant le nombre des arrondissements de vérification des poids et mesures (RSF 943.21);
-
 7
 
 940.11
@@ -443,6 +443,8 @@ Elément touché
 04.09.2018
 04.09.2018
 23.02.2021
+08.04.2022
+08.04.2022
 
 Acte
 Art. 1
@@ -483,6 +485,8 @@ Art. 3 al. 1, b)
 Art. 3 al. 1, c)
 Art. 3 al. 1, d)
 Art. 36b
+Art. 1 al. 1
+Art. 9 al. 1
 
 Type de
 modification
@@ -525,6 +529,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -567,16 +573,12 @@ vigueur
 01.10.2018
 01.10.2018
 01.01.2021
+01.02.2022
+01.02.2022
+
+9
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.01.1999
-01.01.2003
-
-Source (ROF depuis 2002)
-
 BL/AGS 1998 f 434 / d 439
 2002_120
 2002_120
@@ -616,33 +618,20 @@ BL/AGS 1998 f 434 / d 439
 2018_072
 2018_072
 2021_026
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1
-
-Type de
-modification
-acte de base
-modifié
-
-Adoption
-14.09.1998
-14.11.2002
-
-9
-
-BL/AGS 1998 f 434 / d 439
-2002_120
+2022_046
+2022_046
 
 940.11
 
 Exercice du commerce – R
+Tableau des modifications – Par article
 Elément touché
+Acte
 Art. 1
 Art. 1
 Art. 1
+Art. 1
+Art. 1 al. 1
 Art. 2
 Art. 3
 Art. 3 al. 1, a)
@@ -651,6 +640,7 @@ Art. 3 al. 1, c)
 Art. 3 al. 1, d)
 Art. 4
 Art. 9
+Art. 9 al. 1
 Art. 11
 Section 4
 Art. 16
@@ -680,6 +670,9 @@ Art. 37
 
 Type de
 modification
+acte de base
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -689,6 +682,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -719,9 +713,12 @@ modifié
 abrogé
 
 Adoption
+14.09.1998
+14.11.2002
 08.04.2003
 16.09.2003
 16.12.2003
+08.04.2022
 14.11.2002
 16.02.2016
 04.09.2018
@@ -730,6 +727,7 @@ Adoption
 04.09.2018
 16.02.2016
 08.04.2003
+08.04.2022
 14.11.2002
 16.09.2003
 14.11.2002
@@ -761,9 +759,12 @@ Adoption
 
 Entrée en
 vigueur
+01.01.1999
+01.01.2003
 01.01.2003
 01.10.2003
 01.01.2004
+01.02.2022
 01.01.2003
 16.02.2016
 01.10.2018
@@ -772,6 +773,7 @@ vigueur
 01.10.2018
 16.02.2016
 01.01.2003
+01.02.2022
 01.01.2003
 01.10.2003
 01.01.2003
@@ -800,9 +802,12 @@ vigueur
 01.01.2011
 
 Source (ROF depuis 2002)
+BL/AGS 1998 f 434 / d 439
+2002_120
 2003_054
 2003_118
 2004_006
+2022_046
 2002_120
 2016_019
 2018_072
@@ -811,6 +816,7 @@ Source (ROF depuis 2002)
 2018_072
 2016_019
 2003_054
+2022_046
 2002_120
 2003_118
 2002_120
