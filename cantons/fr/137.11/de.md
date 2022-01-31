@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211570/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "pdf"
 ---
 
 137.11
 Verordnung über den Anwaltsberuf (AnwV)
-vom 01.07.2003 (Fassung in Kraft getreten am 01.01.2022)
+vom 01.07.2003 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf;
@@ -83,9 +83,7 @@ angeordneten oder befristeten Berufsausübungsverbotes.
 Art. 4
 Anwaltskommission (Art. 3, 4 und 5 AnwG) – Beratendes Organ
 1
-Die Anwaltskommission wird von der Sicherheits- und Justizdirektion und
-vom Staatsrat in allen Belangen in Zusammenhang mit dem Anwaltsberuf zu
-Rate gezogen. Sie kann in den Bereichen ihrer Zuständigkeit Vorschläge unterbreiten.
+Die Anwaltskommission wird von der Sicherheits-, Justiz- und Sportdirektion und vom Staatsrat in allen Belangen in Zusammenhang mit dem Anwaltsberuf zu Rate gezogen. Sie kann in den Bereichen ihrer Zuständigkeit Vorschläge unterbreiten.
 Art. 4a
 Prüfungskommission für die Anwaltsprüfungen
 1
@@ -286,7 +284,6 @@ Die von der Anwaltskommission getroffenen Entscheide werden begründet
 und den betroffenen Anwältinnen oder Anwälten mitgeteilt.
 2
 Das vorsorglich angeordnete, das befristete und das dauernde Berufsausübungsverbot werden den Aufsichtsbehörden der anderen Kantone mitgeteilt.
-
 6
 
 137.11
@@ -464,18 +461,25 @@ Art. 20
 Es werden folgende Gebühren erhoben:
 a) Anwaltspraktikum:
 1.
-Bewilligung: Fr. 120
+Bewilligung:
 2.
-Verlängerung der Bewilligung: Fr. 120
-b) Register- oder Listeneintragung: Fr. 500
-c) Streichung eines Register- oder Listeneintrags: Fr. 120
-d) Bewilligung zur Berufsausübung für einen bestimmten Fall: Fr. 120
-e) Disziplinarentscheid:
+Verlängerung der Bewilligung:
+b) Register- oder Listeneintragung:
+c) Streichung eines Register- oder Listeneintrags:
+d) Bewilligung zur Berufsausübung für einen bestimmten Fall:
+e)
+
+Disziplinarentscheid:
 1.
-
-je nach Umfang der Untersuchung: Fr. 60 à 5500
-
+je nach Umfang der Untersuchung:
 10
+
+Fr. 120
+Fr. 120
+Fr. 500
+Fr. 120
+Fr. 120
+Fr. 60 à 5500
 
 137.11
 
@@ -485,17 +489,22 @@ f)
 
 Eignungsprüfung:
 1.
-je nach Umfang der Prüfung: Fr. 500 à 1600
-g) Gespräch zur Beurteilung der beruflichen Fähigkeiten: Fr. 120
+je nach Umfang der Prüfung:
+Fr. 500 à 1600
+g) Gespräch zur Beurteilung der beruflichen Fähigkeiten:
+Fr. 120
 h) Anwaltsexamen:
 1.
-schriftliche Prüfungen: Fr. 400
+schriftliche Prüfungen:
+Fr. 400
 2.
-zusätzlich pro Prüfung: Fr. 200
+zusätzlich pro Prüfung:
+Fr. 200
 i)
 Anwaltsexamen:
 1.
-mündliche Prüfungen: Fr. 600
+mündliche Prüfungen:
+Fr. 600
 2
 Die Gebühren für die Anwaltsexamen beinhalten, falls die Prüfungen bestanden werden, die Erteilung des Anwaltspatentes.
 3
@@ -558,6 +567,7 @@ Beschluss
 14.12.2021
 14.12.2021
 14.12.2021
+18.02.2022
 
 Berührtes Element
 Erlass
@@ -593,6 +603,7 @@ Art. 19c Abs. 5
 Art. 19h Abs. 1a
 Art. 19h Abs. 2
 Art. 19k Abs. 5
+Art. 4 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -628,6 +639,7 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
 
 Inkrafttreten
 01.07.2003
@@ -663,6 +675,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2003_095
@@ -698,15 +711,15 @@ Quelle (ASF seit 2002)
 2021_182
 2021_182
 2021_182
+2022_018
 
 Inkrafttreten
 01.07.2003
 01.01.2013
+01.02.2022
 01.01.2013
 01.07.2015
 01.07.2015
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -714,11 +727,10 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 2003_095
 2012_121
+2022_018
 2012_121
 2015_057
 2015_057
-2012_121
-2012_121
 2012_121
 2012_121
 2012_121
@@ -727,35 +739,32 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 1
+Art. 4 Abs. 1
 Art. 4a
 Art. 6
 Art. 9
 Art. 12
 Abschnitt 4a
 Abschnitt 4a.1
-Art. 19a
-Art. 19b
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
 Beschluss
 01.07.2003
 11.12.2012
+18.02.2022
 11.12.2012
 22.06.2015
 22.06.2015
-11.12.2012
-11.12.2012
 11.12.2012
 11.12.2012
 11.12.2012
@@ -766,6 +775,8 @@ Beschluss
 
 Anwaltsberuf – V
 Berührtes Element
+Art. 19a
+Art. 19b
 Art. 19c
 Art. 19c Abs. 2, b)
 Art. 19c Abs. 4
@@ -792,6 +803,8 @@ Art. 20
 
 Änderungstyp
 eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 eingefügt
@@ -816,6 +829,8 @@ eingefügt
 geändert
 
 Beschluss
+11.12.2012
+11.12.2012
 11.12.2012
 14.12.2021
 14.12.2021
@@ -844,6 +859,8 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.01.2013
+01.01.2013
 01.01.2022
 01.01.2022
 01.01.2022
@@ -868,6 +885,8 @@ Inkrafttreten
 01.01.2013
 
 Quelle (ASF seit 2002)
+2012_121
+2012_121
 2012_121
 2021_182
 2021_182

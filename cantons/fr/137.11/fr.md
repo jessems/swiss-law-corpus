@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211570/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "pdf"
 ---
 
 137.11
 Ordonnance sur la profession d'avocat (OAv)
-du 01.07.2003 (version entrée en vigueur le 01.01.2022)
+du 01.07.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 12 décembre 2002 sur la profession d'avocat;
@@ -83,8 +83,8 @@ de surveillance d'un autre canton.
 Art. 4
 Commission du barreau (art. 3, 4 et 5 LAv) – Organe consultatif
 1
-La Commission du barreau est consultée par la Direction de la sécurité et de
-la justice ou par le Conseil d'Etat sur tous les problèmes concernant la profession d'avocat et peut formuler des propositions dans les domaines de sa compétence.
+La Commission du barreau est consultée par la Direction de la sécurité, de
+la justice et du sport ou par le Conseil d'Etat sur tous les problèmes concernant la profession d'avocat et peut formuler des propositions dans les domaines de sa compétence.
 Art. 4a
 Commission d'examen des candidats au barreau
 1
@@ -466,25 +466,36 @@ g)
 h)
 
 1.
-autorisation: Fr. 120
+autorisation:
 2.
-prolongation de l'autorisation: Fr. 120
-Inscription au registre et au tableau: Fr. 500
-Radiation du registre et du tableau: Fr. 120
-Autorisation de pratiquer pour une cause déterminée: Fr. 120
+prolongation de l'autorisation:
+Inscription au registre et au tableau:
+Radiation du registre et du tableau:
+Autorisation de pratiquer pour une cause déterminée:
 Décision disciplinaire:
 1.
-selon l'importance de l'instruction: Fr. 60 à 5500
+selon l'importance de l'instruction:
 Epreuve d'aptitude:
 1.
-selon l'importance de l'examen: Fr. 500 à 1600
-Entretien de vérification: Fr. 120
+selon l'importance de l'examen:
+Entretien de vérification:
 Examen au barreau:
 1.
-épreuves écrites: Fr. 400
+épreuves écrites:
 2.
 
-plus, par épreuve subie: Fr. 200
+plus, par épreuve subie:
+
+Fr. 120
+Fr. 120
+Fr. 500
+Fr. 120
+Fr. 120
+Fr. 60 à 5500
+Fr. 500 à 1600
+Fr. 120
+Fr. 400
+Fr. 200
 
 10
 
@@ -496,7 +507,8 @@ i)
 
 Examen au barreau:
 1.
-épreuves orales: Fr. 600
+épreuves orales:
+Fr. 600
 2
 Les émoluments d'examen au barreau comprennent la délivrance du brevet
 en cas de réussite des examens.
@@ -565,6 +577,7 @@ Elément touché
 14.12.2021
 14.12.2021
 14.12.2021
+18.02.2022
 
 Acte
 Art. 1
@@ -599,6 +612,7 @@ Art. 19c al. 5
 Art. 19h al. 1a
 Art. 19h al. 2
 Art. 19k al. 5
+Art. 4 al. 1
 
 Type de
 modification
@@ -635,6 +649,7 @@ introduit
 introduit
 modifié
 abrogé
+modifié
 
 Entrée en
 vigueur
@@ -671,6 +686,7 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -678,11 +694,10 @@ Entrée en
 vigueur
 01.07.2003
 01.01.2013
+01.02.2022
 01.01.2013
 01.07.2015
 01.07.2015
-01.01.2013
-01.01.2013
 01.01.2013
 
 Source (ROF depuis 2002)
@@ -720,54 +735,53 @@ Source (ROF depuis 2002)
 2021_182
 2021_182
 2021_182
+2022_018
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1
+Art. 4 al. 1
 Art. 4a
 Art. 6
 Art. 9
 Art. 12
-Section 4a
-Section 4a.1
 
 Type de
 modification
 acte de base
 modifié
+modifié
 introduit
 modifié
 modifié
 modifié
-introduit
-introduit
 
 Adoption
 01.07.2003
 11.12.2012
+18.02.2022
 11.12.2012
 22.06.2015
 22.06.2015
-11.12.2012
-11.12.2012
 11.12.2012
 
 12
 
 2003_095
 2012_121
+2022_018
 2012_121
 2015_057
 2015_057
-2012_121
-2012_121
 2012_121
 
 137.11
 
 Profession d'avocat – O
 Elément touché
+Section 4a
+Section 4a.1
 Art. 19a
 Art. 19b
 Art. 19c
@@ -799,6 +813,8 @@ modification
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
 modifié
 introduit
@@ -823,6 +839,8 @@ introduit
 modifié
 
 Adoption
+11.12.2012
+11.12.2012
 11.12.2012
 11.12.2012
 11.12.2012
@@ -856,6 +874,8 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2013
+01.01.2013
 01.01.2022
 01.01.2022
 01.01.2022
@@ -880,6 +900,8 @@ vigueur
 01.01.2013
 
 Source (ROF depuis 2002)
+2012_121
+2012_121
 2012_121
 2012_121
 2012_121
