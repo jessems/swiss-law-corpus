@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/6842/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/7295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les examens de maturité gymnasiale
 
 (REMG)
 
-du 17.09.2001 (version entrée en vigueur le 01.08.2021)
+du 17.09.2001 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 <sup>2</sup> Le canton de Fribourg décerne un certificat de maturité gymnasiale conforme à la réglementation de reconnaissance de la maturité adoptée conjointement par le Conseil fédéral suisse et la Conférence suisse des directeurs cantonaux de l'instruction publique.
 
-<sup>3</sup> Ce certificat peut porter la mention «bilingue» s'il correspond aux conditions fixées par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>3</sup> Ce certificat peut porter la mention «bilingue» s'il correspond aux conditions fixées par la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 <sup>4</sup> Ce certificat est délivré par les collèges cantonaux (ci-après: les collèges) suivants:
 
@@ -428,6 +428,7 @@ BL/AGS 2001 f 380 / d 384
 | 13.06.2017 | Art. 41 | modifié | 01.08.2017 | 2017_047 |
 | 26.05.2021 | Art. 8 | abrogé | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 9 | abrogé | 01.08.2021 | 2021_056 |
+| 04.03.2022 | Art. 1 al. 3 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -437,6 +438,7 @@ BL/AGS 2001 f 380 / d 384
 | Titre de l'acte | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
+| Art. 1 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 8 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 | modifié | 09.12.2009 | 01.01.2010 | 2009_135 |
