@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7031/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7243/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat
 
-du 28.06.2021 (version entrée en vigueur le 01.01.2022)
+du 28.06.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -348,7 +348,7 @@ Arrête:
 
 <sup>1</sup> La Commission informatique des autorités judiciaires (ci-après: la CIAJ) est une commission spécialisée au sens de l'article 15 dont le domaine de compétence s'étend à l'ensemble des autorités judiciaires telles qu'elles sont définies à l'article 3 de la loi du 31 mai 2010 sur la justice, à l'exception des préfets.
 
-<sup>2</sup> Elle est rattachée administrativement à la Direction de la sécurité et de la justice et est présidée par un ou une juge cantonal‑e.
+<sup>2</sup> Elle est rattachée administrativement à la Direction de la sécurité, de la justice et du sport et est présidée par un ou une juge cantonal‑e.
 
 <sup>3</sup> Elle est dotée d'un bureau dont la présidence est assurée par le ou la secrétaire général‑e du Tribunal cantonal.
 
@@ -362,7 +362,7 @@ Arrête:
 - d) un magistrat ou une magistrate représentant les tribunaux d'arrondissement;
 - e) un magistrat ou une magistrate représentant les justices de paix;
 - f) un magistrat ou une magistrate représentant le Tribunal des mineurs;
-- g) une personne représentant la Direction de la sécurité et de la justice;
+- g) une personne représentant la Direction de la sécurité, de la justice et du sport;
 - h) une personne représentant le SITel;
 - i) une personne représentant le Conseil de la magistrature.
 
@@ -381,7 +381,7 @@ Arrête:
 
 <sup>1</sup> La Commission informatique de l'enseignement (CIEns) est une commission spécialisée au sens de l'article 15.
 
-<sup>2</sup> Elle est rattachée administrativement à la Direction de l'instruction publique, de la culture et du sport et est présidée par un ou une chef‑fe de service de l'enseignement auprès de la Direction de l'instruction publique, de la culture et du sport, de la Direction de l'économie et de l'emploi ou de la Direction des institutions, de l'agriculture et des forêts.
+<sup>2</sup> Elle est rattachée administrativement à la Direction de la formation et des affaires culturelles et est présidée par un ou une chef‑fe de service de l'enseignement auprès de la Direction de la formation et des affaires culturelles, de la Direction de l'économie, de l'emploi et de la formation professionnelle ou de la Direction des institutions, de l'agriculture et des forêts.
 
 <sup>3</sup> Son secrétariat est assumé par le Centre de compétences Fritic.
 
@@ -496,7 +496,7 @@ Arrête:
 
 ###### Art. A6-1 Dispositions générales
 
-<sup>1</sup> Le Centre de compétences Fritic (Fritic) est un centre pédagogique cantonal des technologies de l'information et de la communication dans l'enseignement, subordonné à la Direction de l'instruction publique, de la culture et du sport.
+<sup>1</sup> Le Centre de compétences Fritic (Fritic) est un centre pédagogique cantonal des technologies de l'information et de la communication dans l'enseignement, subordonné à la Direction de la formation et des affaires culturelles.
 
 <sup>2</sup> Le périmètre d'activités de Fritic comprend, d'une part, les outils de gestion administrative (programme d'harmonisation de l'administration des écoles – programme HAE – et ses suites) et, d'autre part, les outils pédagogiques. Sur le plan organisationnel, il couvre le même périmètre que celui de la CIEns ainsi que les institutions de pédagogie spécialisées relevant de la compétence du Service de l'enseignement spécialisé et des mesures d'aide.
 
@@ -557,10 +557,18 @@ Arrête:
 |---|---|---|---|---|
 | 28.06.2021 | Acte | acte de base | 01.07.2021 | 2021_087 |
 | 14.12.2021 | Art. A2-2 al. 1, a) | modifié | 01.01.2022 | 2021_186 |
+| 18.02.2022 | Art. A1-1 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. A1-2 al. 1, g) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. A2-1 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. A6-1 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.06.2021 | 01.07.2021 | 2021_087 |
+| Art. A1-1 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. A1-2 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. A2-1 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 al. 1, a) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. A6-1 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |

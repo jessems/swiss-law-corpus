@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7031/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.96.11/versions/7243/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates
 
-vom 28.06.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -348,7 +348,7 @@ beschliesst:
 
 <sup>1</sup> Die Informatikkommission für die Gerichtsbehörden (IKGB) ist eine IT-Fachkommission im Sinne von Artikel 15. Ihr Zuständigkeitsbereich erstreckt sich auf alle Gerichtsbehörden, wie sie in Artikel 3 des Justizgesetzes vom 31. Mai 2010 definiert werden, mit Ausnahme der Oberamtspersonen.
 
-<sup>2</sup> Sie ist administrativ der Sicherheits- und Justizdirektion zugewiesen und wird von einer Kantonsrichterin oder einem Kantonsrichter präsidiert.
+<sup>2</sup> Sie ist administrativ der Sicherheits-, Justiz- und Sportdirektion zugewiesen und wird von einer Kantonsrichterin oder einem Kantonsrichter präsidiert.
 
 <sup>3</sup> Sie verfügt über ein Büro, das von der Generalsekretärin oder vom Generalsekretär des Kantonsgerichts geleitet wird.
 
@@ -362,7 +362,7 @@ beschliesst:
 - d) einer Magistratsperson als Vertretung der Bezirksgerichte;
 - e) einer Magistratsperson als Vertretung der Friedensgerichte;
 - f) einer Magistratsperson als Vertretung des Jugendstrafgerichts;
-- g) einer Person als Vertretung der Direktion für Sicherheit und Justiz;
+- g) einer Person als Vertretung der Sicherheits-, Justiz- und Sportdirektion;
 - h) einer Person als Vertretung des ITA;
 - i) einer Person als Vertretung des Justizrats.
 
@@ -381,7 +381,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommission für Informatik im Unterrichtswesen (IKU) ist eine IT-Fachkommission im Sinne von Artikel 15.
 
-<sup>2</sup> Sie ist administrativ der Direktion für Erziehung, Kultur und Sport zugewiesen und wird von einer Dienstchefin oder einem Dienstchef im Unterrichtswesen bei der Direktion für Erziehung, Kultur und Sport, der Volkswirtschaftsdirektion oder der Direktion der Institutionen und der Land- und Forstwirtschaft präsidiert.
+<sup>2</sup> Sie ist administrativ der Direktion für Bildung und kulturelle Angelegenheiten zugewiesen und wird von einer Dienstchefin oder einem Dienstchef im Unterrichtswesen bei der Direktion für Bildung und kulturelle Angelegenheiten, der Volkswirtschafts- und Berufsbildungsdirektion oder der Direktion der Institutionen und der Land- und Forstwirtschaft präsidiert.
 
 <sup>3</sup> Die Fachstelle Fritic führt ihr Sekretariat.
 
@@ -496,7 +496,7 @@ beschliesst:
 
 ###### Art. A6-1 Allgemeine Bestimmungen
 
-<sup>1</sup> Die Fachstelle Fritic ist ein kantonales pädagogisches Zentrum für die Informations- und Kommunikationstechnologien im Unterricht, das der Direktion für Erziehung, Kultur und Sport untersteht.
+<sup>1</sup> Die Fachstelle Fritic ist ein kantonales pädagogisches Zentrum für die Informations- und Kommunikationstechnologien im Unterricht, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht.
 
 <sup>2</sup> Der Tätigkeitsbereich der Fachstelle Fritic umfasst einerseits die Verwaltungsmanagementtools (Programm zur Harmonisierung der Schulverwaltungs-Informationssysteme – HAE-Programm – und seine Fortsetzungen) und andererseits die pädagogischen IT-Tools. Organisatorisch deckt sie den gleichen Bereich wie die IKU und die sonderpädagogischen Einrichtungen in der Zuständigkeit des Amts für Sonderpädagogik ab.
 
@@ -557,10 +557,18 @@ beschliesst:
 |---|---|---|---|---|
 | 28.06.2021 | Erlass | Grunderlass | 01.07.2021 | 2021_087 |
 | 14.12.2021 | Art. A2-2 Abs. 1, a) | geändert | 01.01.2022 | 2021_186 |
+| 18.02.2022 | Art. A1-1 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. A1-2 Abs. 1, g) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. A2-1 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. A6-1 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.06.2021 | 01.07.2021 | 2021_087 |
+| Art. A1-1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. A1-2 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. A2-1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. A2-2 Abs. 1, a) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. A6-1 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
