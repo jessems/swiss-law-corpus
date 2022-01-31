@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.23.31"
 title: "Beschluss über die Errichtung der Stiftung Altenryf"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.23.31/versions/5112/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.23.31/versions/7251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5595"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant l'érection de la Fondation d'Hauterive
 
-du 27.12.1966 (version entrée en vigueur le 01.01.2003)
+du 27.12.1966 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -91,7 +91,7 @@ Arrête:
 
 ###### Art. 9
 
-<sup>1</sup> Le Conseil de fondation établira le programme des réparations à effectuer, étalé sur plusieurs années, qui sera présenté avec devis à la Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction).
+<sup>1</sup> Le Conseil de fondation établira le programme des réparations à effectuer, étalé sur plusieurs années, qui sera présenté avec devis à la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (ci-après: la Direction).
 
 <sup>2</sup> Il soumet périodiquement pour approbation à la Direction le budget des reconstructions, rénovations et réparations majeures.
 
@@ -126,6 +126,7 @@ Arrête:
 | 27.12.1966 | Acte | acte de base | 27.12.1966 | - |
 | 14.11.2002 | Art. 9 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
+| 18.02.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -133,6 +134,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 27.12.1966 | 27.12.1966 | - |
 | Art. 9 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 
 [^1]: Les dispositions énumérant les biens-fonds transférés à la Fondation ne sont pas reproduites ici.
