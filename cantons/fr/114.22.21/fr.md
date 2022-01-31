@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.21"
 title: "Verordnung über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/4977/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/7234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6500"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur l'intégration des migrants et des migrantes et la prévention du
 
 (OInt)
 
-du 06.03.2012 (version entrée en vigueur le 01.07.2017)
+du 06.03.2012 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -44,7 +44,7 @@ Arrête:
 - a) il encourage et conseille les personnes responsables de projets dans le canton dans le domaine de l'intégration des migrants et des migrantes et dans celui de la prévention du racisme;
 - b) il assume l'information, la coordination et la mise en réseau des acteurs et actrices cantonaux et communaux publics ou privés dans ces deux domaines;
 - c) il assure la coordination avec les organes chargés de l'intégration des réfugié-e-s et des personnes admises à titre provisoire;
-- d) il préavise, à l'intention de la Direction de la sécurité et de la justice, l'octroi de subventions cantonales pour les projets d'intégration des migrants et des migrantes et de prévention du racisme.
+- d) il préavise, à l'intention de la Direction de la sécurité, de la justice et du sport, l'octroi de subventions cantonales pour les projets d'intégration des migrants et des migrantes et de prévention du racisme.
 
 <sup>2</sup> Le Bureau est placé sous la responsabilité du ou de la délégué-e à l'intégration.
 
@@ -52,7 +52,7 @@ Arrête:
 
 <sup>1</sup> Il est institué une Commission cantonale pour l'intégration des migrants et des migrantes et la prévention du racisme (ci-après: la Commission pour l'intégration).
 
-<sup>2</sup> La Commission pour l'intégration est un organe consultatif rattaché administrativement à la Direction de la sécurité et de la justice.
+<sup>2</sup> La Commission pour l'intégration est un organe consultatif rattaché administrativement à la Direction de la sécurité, de la justice et du sport.
 
 ###### Art. 4 Commission pour l'intégration – Objectifs
 
@@ -73,9 +73,9 @@ Arrête:
 - d) une personne représentant les salarié-e-s, proposée par les organisations syndicales;
 - e) une personne représentant les employeurs, proposée par les organisations patronales;
 - f) deux personnes représentant l'Association des communes fribourgeoises (ACF), si possible issues des deux régions linguistiques du canton;
-- g) une personne représentant la Direction de l'instruction publique, de la culture et du sport;
-- h) une personne représentant la Direction de la sécurité et de la justice;
-- i) une personne représentant la Direction de l'économie et de l'emploi;
+- g) une personne représentant la Direction de la formation et des affaires culturelles;
+- h) une personne représentant la Direction de la sécurité, de la justice et du sport;
+- i) une personne représentant la Direction de l'économie, de l'emploi et de la formation professionnelle;
 - j) une personne représentant la Direction de la santé et des affaires sociales.
 
 <sup>2</sup> La Commission pour l'intégration désigne son vice-président ou sa vice-présidente, qui doit être choisi-e parmi les personnes représentant les communautés étrangères.
@@ -104,9 +104,9 @@ Arrête:
 
 <sup>1</sup> Il est institué une Commission cantonale de la scolarisation et de l'intégration des enfants de migrants (ci-après: la Commission de la scolarisation et de l'intégration).
 
-<sup>2</sup> La Commission de la scolarisation et de l'intégration est un organe consultatif rattaché administrativement à la Direction de l'instruction publique, de la culture et du sport.
+<sup>2</sup> La Commission de la scolarisation et de l'intégration est un organe consultatif rattaché administrativement à la Direction de la formation et des affaires culturelles.
 
-<sup>3</sup> La Direction de l'instruction publique, de la culture et du sport pourvoit au secrétariat de la Commission de la scolarisation et de l'intégration.
+<sup>3</sup> La Direction de la formation et des affaires culturelles pourvoit au secrétariat de la Commission de la scolarisation et de l'intégration.
 
 ###### Art. 9 Commission de la scolarisation et de l'intégration – Objectifs
 
@@ -127,7 +127,7 @@ Arrête:
 - d) ...
 - e) une personne représentant les conseillers et conseillères en orientation professionnelle;
 - f) une personne représentant la Direction de la santé et des affaires sociales;
-- g) une personne représentant la Direction de la sécurité et de la justice;
+- g) une personne représentant la Direction de la sécurité, de la justice et du sport;
 - h) une personne représentant le Service de l'enfance et de la jeunesse;
 - i) une personne représentant les associations de parents d'élèves;
 - j) une personne représentant l'Association des communes fribourgeoises (ACF);
@@ -135,7 +135,7 @@ Arrête:
 - l) une personne représentant ORS Service AG;
 - m) une personne représentant Caritas Suisse;
 - n) ...
-- o) une personne représentant les chef-fe-s de service de la Direction de l'instruction publique, de la culture et du sport, qui en assume la présidence.
+- o) une personne représentant les chef-fe-s de service de la Direction de la formation et des affaires culturelles, qui en assume la présidence.
 
 ###### Art. 11 Commission de la scolarisation et de l'intégration – Attributions
 
@@ -148,7 +148,7 @@ Arrête:
 - e) elle propose des mesures favorisant l'accueil et la scolarisation des enfants de migrants et migrantes;
 - f) elle émet des propositions visant à améliorer l'efficacité des mesures développées dans le domaine de l'accueil et de la scolarisation des enfants de migrants et migrantes (relations école–famille comprises);
 - g) elle soumet au Conseil d'Etat toute proposition utile en matière d'accueil et de scolarisation des enfants de migrants et migrantes;
-- h) elle adresse, chaque année, un rapport d'activité à l'intention de la Direction de l'instruction publique, de la culture et du sport.
+- h) elle adresse, chaque année, un rapport d'activité à l'intention de la Direction de la formation et des affaires culturelles.
 
 ###### Art. 12 Commission de la scolarisation et de l'intégration – Fonctionnement
 
@@ -211,10 +211,30 @@ Arrête:
 |---|---|---|---|---|
 | 06.03.2012 | Acte | acte de base | 01.04.2012 | 2012_020 |
 | 25.04.2017 | Art. 10 | modifié | 01.07.2017 | 2017_033 |
+| 18.02.2022 | Art. 2 al. 1, d) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 3 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 al. 1, g) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 al. 1, h) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 al. 1, i) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 8 al. 2 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 8 al. 3 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 10 al. 1, g) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 10 al. 1, o) | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 11 al. 1, h) | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.03.2012 | 01.04.2012 | 2012_020 |
+| Art. 2 al. 1, d) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 al. 1, h) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 al. 1, i) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 8 al. 2 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 8 al. 3 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 | modifié | 25.04.2017 | 01.07.2017 | 2017_033 |
+| Art. 10 al. 1, g) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 10 al. 1, o) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 11 al. 1, h) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
