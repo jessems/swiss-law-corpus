@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "fr"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190977/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien et du conseil
 aux entreprises (OME-entreprises COVID-19)
-du 21.04.2020 (version entrée en vigueur le 11.09.2020)
+du 21.04.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -105,10 +105,9 @@ Les demandes d'aide au sens de l'alinéa 1 du présent article sont traitées se
 a) les demandes, accompagnées des pièces et documents nécessaires,
 doivent être déposées par le biais du portail covid19.easygov.swiss;
 b) l'association FriUp, instance désignée par le canton, en fait l'analyse et
-transmet son évaluation à la Direction de l'économie et de l'emploi
-(DEE) pour préavis; FriUp transmet ensuite son analyse et le préavis de
-la DEE à l'organisme de cautionnement compétent (Cautionnement romand) pour décision; sur la base de cette décision, l'entreprise peut
-contacter la banque de son choix;
+transmet son évaluation à la Direction de l'économie, de l'emploi et de
+la formation professionnelle (DEEF) pour préavis; FriUp transmet ensuite son analyse et le préavis de la DEEF à l'organisme de cautionnement compétent (Cautionnement romand) pour décision; sur la base de
+cette décision, l'entreprise peut contacter la banque de son choix;
 c) l'aide n'est pas conditionnée à une clause de restitution en cas de fermeture de la société.
 3
 L'Etat ne prélève ni frais d'expertise sur chaque cautionnement accordé ni
@@ -209,6 +208,7 @@ Elément touché
 05.05.2020
 05.05.2020
 01.09.2020
+01.04.2022
 
 Acte
 Art. 3 al. 1
@@ -221,6 +221,7 @@ Art. 3 al. 1, f)
 Art. 3 al. 2, a)
 Art. 3 al. 2, b)
 Art. 7
+Art. 3 al. 2, b)
 
 Type de
 modification
@@ -235,6 +236,7 @@ introduit
 modifié
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -249,6 +251,7 @@ vigueur
 08.05.2020
 08.05.2020
 11.09.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -264,6 +267,7 @@ vigueur
 08.05.2020
 08.05.2020
 08.05.2020
+01.02.2022
 11.09.2020
 
 Source (ROF depuis 2002)
@@ -279,6 +283,7 @@ Source (ROF depuis 2002)
 2020_050
 2020_050
 2020_106
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
@@ -291,6 +296,7 @@ Art. 3 al. 1, d)
 Art. 3 al. 1, e)
 Art. 3 al. 1, f)
 Art. 3 al. 2, a)
+Art. 3 al. 2, b)
 Art. 3 al. 2, b)
 Art. 7
 
@@ -306,6 +312,7 @@ introduit
 introduit
 modifié
 modifié
+modifié
 introduit
 
 Adoption
@@ -319,6 +326,7 @@ Adoption
 05.05.2020
 05.05.2020
 05.05.2020
+01.04.2022
 01.09.2020
 
 6
@@ -333,4 +341,5 @@ Adoption
 2020_050
 2020_050
 2020_050
+2022_045
 2020_106

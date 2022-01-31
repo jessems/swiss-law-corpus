@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "de"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190977/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215220/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen
 zur Abfederung der Auswirkungen des Coronavirus
 durch Beiträge und Beratung für Unternehmen (WMVUnternehmen-COVID-19)
-vom 21.04.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 21.04.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -91,10 +91,10 @@ Die gestützt auf Absatz 1 gestellten Gesuche werden wie folgt bearbeitet:
 a) Die Gesuche müssen zusammen mit den erforderlichen Belegen und
 Unterlagen über die Website covid19.easygov.swiss eingereicht werden;
 b) Der Verein FriUp, die vom Kanton dafür bezeichnete Stelle, prüft das
-Gesuch und leitet seine Beurteilung an die Volkswirtschaftsdirektion
-(VWD) zur Stellungnahme weiter. FriUp leitet ihre Beurteilung und die
-Stellungnahme der VWD zum Entscheid an die zuständige Bürgschaftsorganisation (Bürgschaftsgenossenschaft Westschweiz) weiter. Auf der
-Grundlage dieses Entscheids kann das Unternehmen bei einer beliebigen Bank einen verbürgten Kredit beantragen;
+Gesuch und leitet seine Beurteilung an die Volkswirtschafts- und
+Berufsbildungsdirektion (VWBD) zur Stellungnahme weiter. FriUp
+leitet ihre Beurteilung und die Stellungnahme der VWBD zum Entscheid an die zuständige Bürgschaftsorganisation (Bürgschaftsgenossenschaft Westschweiz) weiter. Auf der Grundlage dieses Entscheids
+kann das Unternehmen bei einer beliebigen Bank einen verbürgten Kredit beantragen;
 c) Der Beitrag wird nicht zurückgefordert, falls die Firma ihre Tätigkeit
 aufgibt.
 3
@@ -105,7 +105,6 @@ A-fonds-perdu-Beiträge – Beratung und Coaching
 1
 In Abweichung von den Bedingungen nach Artikel 7 und 8 WFG und Artikel 4 und 5 Abs. 3 WFR gelten für A-fonds-perdu-Beiträge in Form von Beratung und Coaching die folgenden Bedingungen:
 a) Empfängerkreis: spätestens am 1. Januar 2018 gegründete Unternehmen;
-
 3
 
 COVID-19, Beiträge und Beratung für Unternehmen - V
@@ -189,6 +188,7 @@ Beschluss
 05.05.2020
 05.05.2020
 01.09.2020
+01.04.2022
 
 Berührtes Element
 Erlass
@@ -202,6 +202,7 @@ Art. 3 Abs. 1, f)
 Art. 3 Abs. 2, a)
 Art. 3 Abs. 2, b)
 Art. 7
+Art. 3 Abs. 2, b)
 
 Änderungstyp
 Grunderlass
@@ -215,6 +216,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 Inkrafttreten
 24.04.2020
@@ -228,6 +230,7 @@ Inkrafttreten
 08.05.2020
 08.05.2020
 11.09.2020
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_042
@@ -241,6 +244,7 @@ Quelle (ASF seit 2002)
 2020_050
 2020_050
 2020_106
+2022_045
 
 Inkrafttreten
 24.04.2020
@@ -253,6 +257,7 @@ Inkrafttreten
 08.05.2020
 08.05.2020
 08.05.2020
+01.02.2022
 11.09.2020
 
 Quelle (ASF seit 2002)
@@ -266,6 +271,7 @@ Quelle (ASF seit 2002)
 2020_050
 2020_050
 2020_050
+2022_045
 2020_106
 
 Änderungstabelle – Nach Artikel
@@ -280,6 +286,7 @@ Art. 3 Abs. 1, e)
 Art. 3 Abs. 1, f)
 Art. 3 Abs. 2, a)
 Art. 3 Abs. 2, b)
+Art. 3 Abs. 2, b)
 Art. 7
 
 Änderungstyp
@@ -291,6 +298,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -306,6 +314,7 @@ Beschluss
 05.05.2020
 05.05.2020
 05.05.2020
+01.04.2022
 01.09.2020
 
 6
