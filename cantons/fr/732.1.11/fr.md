@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.11"
 title: "Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207526/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214933/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5814"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 732.1.11
 Règlement sur l'assurance immobilière, la prévention et les
 secours en matière de feu et d'éléments naturels (RECAB)
-du 18.06.2018 (version entrée en vigueur le 01.07.2021)
+du 18.06.2018 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 21 de la loi du 9 septembre 2016 sur l'assurance immobilière, la
@@ -29,7 +29,7 @@ Organisation
 Art. 1
 Rattachement administratif
 1
-L'Etablissement cantonal d'assurance des bâtiments (ci-après: l'Etablissement) est rattaché administrativement à la Direction de la sécurité et de la justice.
+L'Etablissement cantonal d'assurance des bâtiments (ci-après: l'Etablissement) est rattaché administrativement à la Direction de la sécurité, de la justice et du sport.
 Art. 2
 Durée des fonctions
 1
@@ -2014,6 +2014,7 @@ Elément touché
 21.06.2021
 21.06.2021
 21.06.2021
+18.03.2022
 
 Acte
 Art. 15 al. 1
@@ -2036,6 +2037,7 @@ Art. 122 al. 2
 Art. 122 al. 3, a)
 Art. 122 al. 3, b)
 Art. 153a
+Art. 1 al. 1
 
 Type de
 modification
@@ -2060,6 +2062,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -2084,14 +2087,14 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2018
-01.07.2021
-01.07.2021
+01.02.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2133,10 +2136,12 @@ Source (ROF depuis 2002)
 2021_073
 2021_073
 2021_073
+2022_032
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1
 Art. 15 al. 1
 Section 2.2
 Art. 17 al. 1
@@ -2154,8 +2159,6 @@ Art. 46 al. 2b
 Art. 46 al. 3
 Art. 116 al. 1
 Art. 122 al. 2
-Art. 122 al. 3, a)
-Art. 122 al. 3, b)
 
 Type de
 modification
@@ -2165,6 +2168,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2174,16 +2178,13 @@ modifié
 abrogé
 introduit
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
 
 Adoption
 18.06.2018
-21.06.2021
-21.06.2021
+18.03.2022
 21.06.2021
 21.06.2021
 21.06.2021
@@ -2205,8 +2206,7 @@ Adoption
 43
 
 2018_041
-2021_073
-2021_073
+2022_032
 2021_073
 2021_073
 2021_073
@@ -2229,13 +2229,19 @@ Adoption
 
 Assurance immobilière, prévention et secours en matière de feu – R
 Elément touché
+Art. 122 al. 3, a)
+Art. 122 al. 3, b)
 Art. 153a
 
 Type de
 modification
+modifié
+modifié
 introduit
 
 Adoption
+21.06.2021
+21.06.2021
 21.06.2021
 
 44
@@ -2243,6 +2249,10 @@ Adoption
 Entrée en
 vigueur
 01.07.2021
+01.07.2021
+01.07.2021
 
 Source (ROF depuis 2002)
+2021_073
+2021_073
 2021_073
