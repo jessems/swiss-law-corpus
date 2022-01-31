@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "97.11"
 title: "Verordnung über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2012-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/97.11/versions/5751/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/97.11/versions/8384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6499"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe
 
-vom 06.03.2012 (Fassung in Kraft getreten am 01.04.2012)
+vom 06.03.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -34,7 +34,7 @@ beschliesst:
 
 ###### Art. 2 Zuständigkeit
 
-<sup>1</sup> Die Justiz- und Sicherheitsdirektion ist für die Entwicklungszusammenarbeit zuständig. Sie verfügt hierzu über das Generalsekretariat.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion ist für die Entwicklungszusammenarbeit zuständig. Sie verfügt hierzu über das Generalsekretariat.
 
 <sup>2</sup> Die Finanzdirektion ist für die humanitäre Hilfe zuständig. Sie verfügt hierzu über das Generalsekretariat.
 
@@ -42,21 +42,21 @@ beschliesst:
 
 <sup>1</sup> Die Kantonale Kommission für Entwicklungszusammenarbeit und humanitäre Hilfe (die Kommission) setzt sich wie folgt zusammen:
 
-- a) ein Mitglied der Sicherheits- und Justizdirektion;
+- a) ein Mitglied der Sicherheits-, Justiz- und Sportdirektion;
 - b) ein Mitglied der Finanzdirektion;
-- c) ein Mitglied der Direktion für Erziehung, Kultur und Sport;
-- d) ein Mitglied der Raumplanungs-, Umwelt- und Baudirektion;
+- c) ein Mitglied der Direktion für Bildung und kulturelle Angelegenheiten;
+- d) ein Mitglied der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt;
 - e) ein Mitglied der Direktion für Gesundheit und Soziales;
 - f) ein Mitglied der Direktion der Institutionen und der Land- und Forstwirtschaft;
-- g) ein Mitglied der Volkswirtschaftsdirektion;
+- g) ein Mitglied der Volkswirtschafts- und Berufsbildungsdirektion;
 - h) ein Mitglied des Freiburger Gemeindeverbandes;
 - i) zwei Personen aus den Fachkreisen für internationale Entwicklungszusammenarbeit und humanitäre Hilfe der lokalen Universität und Hochschulen;
 - j) zwei Mitglieder des kantonalen Dachverbandes der Organisationen der Entwicklungszusammenarbeit Solidarisches Freiburg;
 - k) eine Expertin oder ein Experte für humanitäre Hilfe.
 
-<sup>2</sup> Sie wird von der Vertreterin oder vom Vertreter der Sicherheits- und Justizdirektion präsidiert.
+<sup>2</sup> Sie wird von der Vertreterin oder vom Vertreter der Sicherheits-, Justiz- und Sportdirektion präsidiert.
 
-<sup>3</sup> Sie ist der Sicherheits- und Justizdirektion angegliedert, die das Sekretariat führt.
+<sup>3</sup> Sie ist der Sicherheits-, Justiz- und Sportdirektion angegliedert, die das Sekretariat führt.
 
 ###### Art. 4 Befugnisse
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 5 Entschädigung
 
-<sup>1</sup> Die Mitglieder der Kommission werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
+<sup>1</sup> Die Mitglieder der Kommission werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates[^1] entschädigt.
 
 ###### Art. 6 Änderung bisherigen Rechts – Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
 
@@ -94,9 +94,25 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 06.03.2012 | Erlass | Grunderlass | 01.04.2012 | 2012_021 |
+| 08.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 3 Abs. 1, a) | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 3 Abs. 1, c) | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 3 Abs. 1, d) | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 3 Abs. 1, g) | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 3 Abs. 2 | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 3 Abs. 3 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.03.2012 | 01.04.2012 | 2012_021 |
+| Art. 2 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 3 Abs. 1, a) | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 3 Abs. 1, c) | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 3 Abs. 1, d) | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 3 Abs. 1, g) | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 3 Abs. 2 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 3 Abs. 3 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
+
+[^1]: SGF 122.8.41
