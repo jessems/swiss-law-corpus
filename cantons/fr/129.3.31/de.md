@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "129.3.31"
 title: "Beschluss zur Bezeichnung des Freiburgischen Grenadierkorps als Ehrengarde der obersten Behörden des Kantons Freiburg"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/129.3.31/versions/5067/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/129.3.31/versions/7245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5646"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss zur Bezeichnung des Freiburgischen Grenadierkorps als Ehrengarde der obersten Behörden des Kantons Freiburg
 
-vom 02.10.1964 (Fassung in Kraft getreten am 01.01.2003)
+vom 02.10.1964 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 4
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion ist mit der Ausführung dieses Beschlusses beauftragt, der am 11. Oktober 1964 in Kraft tritt.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion ist mit der Ausführung dieses Beschlusses beauftragt, der am 11. Oktober 1964 in Kraft tritt.
 
 ###### Art. 5
 
@@ -64,6 +64,7 @@ BL/AGS 1964 f 145 / d 125
 | 02.10.1964 | Erlass | Grunderlass | 11.10.1964 | BL/AGS 1964 f 145 / d 125 |
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
 | 03.12.2002 | Art. 3 | geändert | 01.01.2003 | 2002_132 |
+| 18.02.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -72,3 +73,4 @@ BL/AGS 1964 f 145 / d 125
 | Erlass | Grunderlass | 02.10.1964 | 11.10.1964 | BL/AGS 1964 f 145 / d 125 |
 | Art. 3 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
