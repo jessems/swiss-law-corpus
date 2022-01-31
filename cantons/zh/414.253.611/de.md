@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/414.253.611-104.html"
+version: "2022-02-01"
+source: "https://zh.odat.ch/cc/414.253.611-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -84,13 +84,13 @@ Die Praxisausbildung findet in einer vom Departement Soziale Arbeit anerkannten 
 
 ###### § 10 Expertinnen und Experten
 
-<sup>1</sup> Mündliche Prüfungen finden unter Beizug von Expertinnen und Experten statt.
+<sup>1</sup> Expertinnen und Experten können zur Beurteilung von Leistungsnachweisen, insbesondere von Bachelorarbeiten und mündlichen Prüfungen, herangezogen werden.[^5]
 
 <sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid dem oder der prüfenden Dozierenden zu.
 
 <sup>3</sup> Die Studienleitung ernennt die Expertinnen und Experten.
 
-###### § 11[^5] Nachbesserung
+###### § 11[^6] Nachbesserung
 
 <sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wurden, kann eine Nachbesserung erbracht werden, wenn die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht oder es sich um Module zur Praxisausbildung oder die Bachelorarbeit handelt.
 
@@ -104,7 +104,7 @@ Die Praxisausbildung findet in einer vom Departement Soziale Arbeit anerkannten 
 
 <sup>2</sup> Eine Nachprüfung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
 
-###### § 12[^5] Bachelorarbeit
+###### § 12[^6] Bachelorarbeit
 
 <sup>1</sup> Die Bachelorarbeit wird frühestens im fünften Semester des Vollzeitstudiums verfasst. Mit der Bachelorarbeit kann begonnen werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
 
@@ -166,4 +166,5 @@ www.zhaw.ch ) eingesehen werden.
 [^2]: Inkrafttreten: 1. August 2011.
 [^3]: LS 414.252.3.
 [^4]: Eingefügt durch B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
-[^5]: Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
+[^6]: Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
