@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/7040/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.11/versions/7402/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4553"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbeschluss zur Bundesgesetzgebung über die Luftreinhaltung
 
-vom 23.06.1992 (Fassung in Kraft getreten am 01.01.2022)
+vom 23.06.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -32,7 +32,7 @@ beschliesst:
 <sup>1</sup> Vollziehende Behörden im Sinne der Bundesgesetzgebung sind:
 
 - a) der Staatsrat,
-- b) die Raumplanungs-, Umwelt- und Baudirektion (die Direktion),
+- b) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion),
 - c) das Amt für Umwelt (das Amt),
 - c<sup>bis</sup> ) das Amt für Wald und Natur,
 - c<sup>ter</sup> ) Grangeneuve,
@@ -118,6 +118,7 @@ BL/AGS 1992 f 263 / d 263
 | 14.12.2021 | Art. 1 Abs. 1, c<sup>ter</sup> ) | geändert | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 4b Abs. 2 | geändert | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 6 Abs. 2 | eingefügt | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 1 Abs. 1, b) | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -129,6 +130,7 @@ BL/AGS 1992 f 263 / d 263
 | Art. 1 | geändert | 28.04.1998 | 01.05.1998 | BL/AGS 1998 f 218 / d 218 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 1 Abs. 1, b) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 1 Abs. 1, c<sup>bis</sup> ) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 1 Abs. 1, c<sup>ter</sup> ) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
