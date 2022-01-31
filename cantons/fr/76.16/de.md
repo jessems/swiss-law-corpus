@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.16"
 title: "Tarif betreffend die Verfahrenskosten im Enteignungsverfahren"
 lang: "de"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.16/versions/6357/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.16/versions/7356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4682"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarif betreffend die Verfahrenskosten im Enteignungsverfahren
 
-vom 26.02.1985 (Fassung in Kraft getreten am 01.01.2008)
+vom 26.02.1985 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 <sup>1</sup> Der vorliegende Tarif regelt die Verfahrenskosten in jenen Streitigkeiten, auf die das Enteignungsgesetz Anwendung findet.
 
-<sup>2</sup> Die Verfahrenskosten im Verfahren vor der Raumplanungs-, Umwelt- und Baudirektion bestimmen sich jedoch nach dem Tarif der Verwaltungsgebühren.
+<sup>2</sup> Die Verfahrenskosten im Verfahren vor der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt bestimmen sich jedoch nach dem Tarif der Verwaltungsgebühren.
 
 ###### Art. 2 Enteignungskommission – Gebühren
 
@@ -81,6 +81,7 @@ BL/AGS 1985 f 57 / d 58
 | 14.11.2002 | Art. 5 | geändert | 01.01.2003 | 2002_120 |
 | 08.04.2003 | Art. 7 | geändert | 01.01.2003 | 2003_054 |
 | 08.01.2008 | Art. 6 | geändert | 01.01.2008 | 2008_001 |
+| 18.03.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -89,6 +90,7 @@ BL/AGS 1985 f 57 / d 58
 | Erlass | Grunderlass | 26.02.1985 | 01.07.1984 | BL/AGS 1985 f 57 / d 58 |
 | Art. 1 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 6 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
