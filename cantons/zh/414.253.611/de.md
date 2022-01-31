@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/133549/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ B. Zulassung zum Studium
 § 6. 1 Nicht prüfungsfrei zugelassene Studienanwärterinnen und AufnahmeStudienanwärter müssen eine Aufnahmeprüfung ablegen. Die Anforde- prüfung
 rungen der Aufnahmeprüfung entsprechen dem allgemeinbildenden
 Teil der Berufsmaturität.
-1. 4. 19 - 104
+1. 4. 22 - 116
 
 1
 
@@ -92,7 +92,8 @@ D. Prüfungen und andere Leistungsnachweise
 Expertinnen
 und Experten
 
-§ 10. 1 Mündliche Prüfungen finden unter Beizug von Expertinnen und Experten statt.
+§ 10. 1 Expertinnen und Experten können zur Beurteilung von
+Leistungsnachweisen, insbesondere von Bachelorarbeiten und mündlichen Prüfungen, herangezogen werden.6
 2 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid dem
 oder der prüfenden Dozierenden zu.
 3 Die Studienleitung ernennt die Expertinnen und Experten.
@@ -130,7 +131,7 @@ tionsrelevanten Modulnoten.
 2 Die Modulnoten werden grundsätzlich nach der Anzahl Credits
 eines Moduls gewichtet.
 
-1. 4. 19 - 104
+1. 4. 22 - 116
 
 3
 
@@ -165,6 +166,8 @@ am 14. Dezember 2010.
 seit 1. Februar 2019.
 5 Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft
 seit 1. Februar 2019.
+6 Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft
+seit 1. Februar 2022.
 
 4
 
@@ -185,6 +188,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 19 - 104
+1. 4. 22 - 116
 
 5
