@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207801/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213603/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. August 2021)
+vom 25. Oktober 2004 (Stand 1. Februar 2022)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -4461,47 +4461,9 @@ Mitarbeitende mit Stellenantritt ab dem 1. Januar 2016 gilt der Erfahrungszuschl
 § 243 Fassung vom 11. August 2015.
 § 244 Fassung vom 24. Oktober 2016.
 
-LK
-
-81
-
-126.3
-
 1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
 
-NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
-
-§ 245 Fassung vom 24. Oktober 2016.
+)
 
 1
 2
@@ -4751,15 +4713,53 @@ E20
 45%
 45%
 
+LK Erfahrungsstufen
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+LK
+
+126.3
+
+NB AT Anhang 2 AHV-Ersatzrente (§ 203 ff. GAV)
+
 §245.
 Berechnung der AHV-Ersatzrente1)
 Die AHV-Ersatzrente berechnet sich wie folgt: Jahresbruttolohn inkl. 13 Monatslohn und unkl. Teuerungszulagen ohne Leistungsbonus.
 
-)
+§ 245 Fassung vom 24. Oktober 2016.
 
-1
-
-LK Erfahrungsstufen
+81
 
 126.3
 Normative Bestimmungen,
@@ -6393,6 +6393,16 @@ Kantonales Bezirkslehrerpatent
 
 Lehrbeauftragte
 
+)
+)
+)
+
+1
+2
+3
+
+118
+
 Diplom gemäss Art. 19* des Reglementes über die
 Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August 19993)
 (ausgenommen sind Hauswirtschaftslehrerinnenund Arbeitslehrerinnenpatente)
@@ -6404,6 +6414,10 @@ Hochschuldiplom oder kantonales Primarschulpatent
 Hochschulstudium ohne Abschluss oder Studierende
 Berufsausbildung oder Maturität
 
+§ 384 Fassung vom 20. Juni 2011.
+EDK Rechtssammlung 4.2.2.4.
+EDK Rechtssammlung 4.2.2.4.
+
 20
 
 20
@@ -6413,13 +6427,47 @@ Berufsausbildung oder Maturität
 15
 12
 
-Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:
+126.3
+Lehrpersonen und Lehrbeauftragte für den sonder- bzw. heilpädagogischen Unterricht werden wie folgt eingereiht:1)
 Kategorie
 Voraussetzung
 LK
-Lehrpersonen Diplom gemäss Art. 15 des Reglementes über die 21
+LehrpersoDiplom gemäss Art. 15 des Reglementes über die 21
+nen
 Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung
-Schulische Heilpädagogik) vom 12. Juni 20084)
+Schulische Heilpädagogik) vom 12. Juni 20082)
+Diplom gemäss Art. 22 des Reglementes über die 20
+Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung
+Schulische Heilpädagogik) vom 12. Juni 20083)
+Sonderpädagogik- bzw. Heilpädagogik-Patente 20
+anderer Kantone
+Alte Diplome Früherziehung
+19
+LehrbeaufDiplom gemäss Art. 11 des Reglementes über die 21
+tragte
+Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August
+19994) oder kantonales Bezirkslehrerpatent
+Diplom gemäss Art. 19 des Reglementes über die 20
+Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I vom 26. August
+19995) oder kantonale Sekundarstufenpatente
+Hochschuldiplom oder Diplom gemäss Art. 10 15,
+und 18 des Reglements über die Anerkennung 18;
+von Hochschuldiplomen für Lehrkräfte der Vor- Ge
+schulstufe und der Primarstufe vom 10. Juni mäs
+19996) oder kantonales Primarschulpatent
+s
+Einsatz
+auf
+der
+Sch
+ulst
+ufe
+Hochschulstudium ohne Abschluss oder Studie- 12,
+rende
+15;
+gemäs
+s
+Ein-
 
 2
 
@@ -6428,35 +6476,42 @@ Schulische Heilpädagogik) vom 12. Juni 20084)
 )
 4
 )
+5
+)
+6
+)
 1
 2
 3
 
-118
-
-§ 384 Fassung vom 20. Juni 2011.
-EDK Rechtssammlung 4.2.2.4.
-EDK Rechtssammlung 4.2.2.4.
+§ 384 Absatz 2 Fassung vom 21. Dezember 2021.
 EDK Rechtssammlung 4.2.2.2.
+EDK Rechtssammlung 4.2.2.2.
+EDK Rechtssammlung 4.2.2.4.
+EDK Rechtssammlung 4.2.2.4.
+EDK Rechtssammlung 4.2.2.3.
+
+119
 
 126.3
-Diplom gemäss Art. 22* des Reglementes über die 20
-Anerkennung der Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung
-Schulische Heilpädagogik vom 12. Juni 20081)
-sowie kantonales Bezirkslehrerpatent
-Sonderpädagogik- bzw. Heilpädagogik-Patente 20
-oder Sekundarstufenpatente anderer Kantone
-Altrechtliche Diplome Früherziehung
-19
-Lehrbeauftragte
-
-Hochschuldiplom oder kantonales Primarschulpa- 18
-tent
-Hochschulstudium ohne Abschluss oder Studie- 15
-rende
+satz
+auf
+der
+Sch
+ulst
+ufe
 Berufsausbildung oder Maturität
-12
-
+9,
+12;
+gemäs
+s
+Einsatz
+auf
+der
+Sch
+ulst
+ufe
+3
 Lehrpersonen und Lehrbeauftragte für den Primarschulunterricht werden
 wie folgt eingereiht:
 Kategorie
@@ -6464,7 +6519,7 @@ Voraussetzung
 LK
 Lehrpersonen Diplom gemäss den Art. 10 und 18* des Regle- 18
 mentes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der
-Primarstufe vom 10. Juni 19992)
+Primarstufe vom 10. Juni 19991)
 Andere kantonale Primarschulpatente oder Son- 18
 derpädagogik- bzw. Heilpädagogik-Patente oder
 Sekundarstufenpatente
@@ -6472,18 +6527,9 @@ Arbeitslehrerinnenpatent mit Präsenzstudium als 18
 Fachvertiefung von mindestens 100 Stunden
 Arbeitslehrerinnenpatent
 17
+Lehrbeauftragte2)
 
-3
-
-Lehrbeauftragte3)
-
-)
-)
-)
-
-1
-2
-3
+4
 
 Kantonales Kindergärtnerinnendiplom
 
@@ -6498,29 +6544,39 @@ oder Studierende
 Berufsausbildung oder Maturität
 
 12
-9
 
-EDK Rechtssammlung 4.2.2.2.
+…)
+3
+
+)
+)
+)
+
+1
+2
+3
+
+120
+
 EDK Rechtssammlung 4.2.2.3.
 § 384 Absatz 3 Abschnitt «Lehrbeauftragte» Fassung vom 5. Juli 2021.
+§ 384 Absatz 4 aufgehoben am 26. Juni 2012.
 
-119
+9
 
 126.3
-…1)
+5
 Lehrpersonen und Lehrbeauftragte für den Kindergartenunterricht werden wie folgt eingereiht (ab 1. August 2012):
 Kategorie
 Voraussetzung
 LK
 Lehrpersonen Diplom gemäss Art. 10 des Reglementes über die 18
 Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom
-10. Juni 19992) oder Primarschulpatent
+10. Juni 19991) oder Primarschulpatent
 Kindergärtnerinnendiplom mit Präsenzstudium 18
 als Fachvertiefung von mindestens 100 Stunden
 Kantonales Kindergärtnerinnendiplom
 17
-4
-5
 
 Lehrbeauftragte
 
@@ -6538,7 +6594,7 @@ Kategorie
 Voraussetzung
 LK
 Lehrpersonen Diplom gemäss Art. 11 des Reglementes über die 18
-Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie vom 3. November 20003)
+Anerkennung der Hochschuldiplome in Logopädie und der Hochschuldiplome in Psychomotoriktherapie vom 3. November 20002)
 Altrechtliche Diplome in Logopädie
 19
 LehrbeaufHochschuldiplom oder kantonales Kindergärtne- 15
@@ -6553,7 +6609,7 @@ Berufsausbildung oder Maturität
 
 *Altrechtliche Diplome bzw. Patente, die formal als Teiläquivalent (Voraussetzung für die Verwendung des geschützten Titels), jedoch nicht als
 akademisches Äquivalent gelten.
-§ 385.4) Einreihung der Stellvertretenden
+§ 385.3) Einreihung der Stellvertretenden
 1
 Die Entschädigung für Stellvertretungen entspricht dem Grundlohn in
 der jeweils massgebenden Lohnklasse. Dazu kommt der 13. Monatslohn
@@ -6562,21 +6618,20 @@ und die Teuerungszulage.
 Hat eine Stellvertretung an der gleichen Stelle mindestens ein Schulhalbjahr oder 19 Schulwochen gedauert, so ist der stellvertretenden Person
 rückwirkend ab Beginn der Vertretung der Lohn auszurichten, der ihr als
 Lehrperson beziehungsweise Lehrbeauftragte oder Lehrbeauftragter zustünde.
+
 )
 )
 )
-4
-)
+
 1
 2
 3
 
-120
-
-§ 384 Absatz 4 aufgehoben am 26. Juni 2012.
 EDK Rechtssammlung 4.2.2.3.
 EDK Rechtssammlung 4.2.2.5.
 § 385 Fassung vom 20. Juni 2011.
+
+121
 
 126.3
 a. …1)
@@ -6596,13 +6651,13 @@ b. …3)
 2
 3
 
+122
+
 Titel aufgehoben am 20. Juni 2011.
 §§ 386 – 392 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 393 - 394 aufgehoben am 20. Juni 2011.
 § 395 aufgehoben am 3. Dezember 2007.
-
-121
 
 126.3
 Anhang 2: Lohnnebenleistungen
@@ -6646,10 +6701,10 @@ und Beratung angemessene Entschädigungen festsetzen.
 1
 2
 
-122
-
 § 399 Fassung vom 26. Juni 2012.
 § 400 aufgehoben am 3. Dezember 2007.
+
+123
 
 126.3
 Anhang 3: Weitere Regelungen
@@ -6671,12 +6726,12 @@ e) ...4)
 2
 3
 
+124
+
 § 401 Buchstabe a aufgehoben am 8. Juni 2010.
 § 401 Buchstabe c aufgehoben am 8. Juni 2010.
 § 401 Buchstabe d aufgehoben am 3. Dezember 2007.
 § 401 Buchstabe e aufgehoben am 9. Mai 2011.
-
-123
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -6723,11 +6778,11 @@ Unterrichtstätigkeit an einer Mittelschule und dem Bestehen eines schulinternen
 1
 2
 
-124
-
 § 402 bis eingefügt am 17. Februar 2015.
 § 403 Fassung vom 20. Juni 2011.
 § 404 Fassung vom 20. Juni 2011.
+
+125
 
 126.3
 Soweit das Pensum oder ein Teil davon voraussichtlich nicht für mehr als
@@ -6772,11 +6827,11 @@ Volksschule angelegten Prozess fort und legt Grundlagen für weitere Entwicklung
 1
 2
 
+126
+
 § 404bis eingefügt am 20. Juni 2011.
 § 405 Fassung vom 17. Februar 2015.
 § 406 Fassung vom 9. Mai 2011.
-
-125
 
 126.3
 Die Lehrpersonen sind verantwortlich für das Fach und den Unterricht,
@@ -6821,9 +6876,9 @@ in der Schulentwicklung;
 
 1
 
-126
-
 § 406bis eingefügt am 9. Mai 2011.
+
+127
 
 126.3
 - Weiterbildung in allen Tätigkeitsbereichen, persönliche Weiterbil-
@@ -6880,6 +6935,8 @@ Dauer vom Departement für Bildung und Kultur gewährt.
 3
 4
 
+128
+
 Die Aufhebung von § 406bis Absatz 2 Buchstabe b viertes Lemma vom 26. August 2013 (Inkrafttreten 1. August 2014) wurde mit RRB Nr. 2014/570 vom
 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch
 nicht in Kraft. Inkrafttreten gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018
@@ -6888,8 +6945,6 @@ am 1. August 2019.
 § 407 Absatz 3 angefügt am 9. Mai 2011.
 § 407 Absatz 4 angefügt am 9. Mai 2011.
 § 407bis eingefügt am 25. Juni 2018.
-
-127
 
 126.3
 Diese Regelung gilt nicht für den Mutterschafts- und Vaterschaftsurlaub.1)
@@ -6937,10 +6992,10 @@ Die jährliche Gesamtarbeitsleistung der Lehrpersonen entspricht grundsätzlich 
 1
 2
 
-128
-
 § 409 Absatz 2 Fassung vom 15. Dezember 2020.
 § 412bis eingefügt am 9. Mai 2011.
+
+129
 
 126.3
 zit festgesetzt. Die zeitliche Mehrbelastung wird in der unterrichtsfreien
@@ -6999,6 +7054,8 @@ angesetzt werden.
 
 5
 
+130
+
 Der Regierungsrat hat am 16. November 2010 die prozentuale Aufteilung der
 Arbeitszeit auch für den Mittelschulbereich festgelegt. Der Unterricht gemäss
 § 406bis Absatz 2 Buchstabe a umfasst mindestens 85 % der Jahresarbeitszeit einer Lehrperson (RRB Nr. 2010/2086).
@@ -7008,8 +7065,6 @@ Die Änderung von § 413 Absatz 4 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft. Inkrafttreten
 gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018 am 1. August 2019.
 § 313bis eingefügt am 9. Mai 2011.
-
-129
 
 126.3
 1b. Weiterbildung1)
@@ -7062,14 +7117,14 @@ Lehrpersonen, die eine Intensivweiterbildung absolvieren, sind verpflichtet, der
 2
 3
 
-130
-
 Titel eingefügt am 9. Mai 2011.
 § 414 Fassung vom 20. Juni 2011.
 § 414bis eingefügt am 9. Mai 2011.
 § 414ter eingefügt am 9. Mai 2011.
 § 414quater eingefügt am 9. Mai 2011.
 § 414quinquies eingefügt am 9. Mai 2011.
+
+131
 
 126.3
 2. Urlaub
@@ -7124,13 +7179,13 @@ b) für ein Pensum von 14–18.5 Lektionen: 2 Lektionen pro Woche;
 2
 3
 
+132
+
 § 415 Absatz 3 Fassung vom 15. Dezember 2020.
 § 417 Fassung vom 4. Juni 2013.
 § 418 Fassung vom 4. Juni 2013.
 § 418 Absatz 1 Fassung vom 4. Dezember 2018.
 § 418 Absatz 1bis eingefügt am 4. Dezember 2018.
-
-131
 
 126.3
 c) für ein Pensum von 9.5–13.5 Lektionen: 1 Lektion pro Woche.
@@ -7176,9 +7231,9 @@ Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die
 
 1
 
-132
-
 § 420 Fassung vom 4. Juni 2013.
+
+133
 
 126.3
 b. Löhne und Lohnnebenleistungen
@@ -7219,9 +7274,9 @@ möglich ist, werden die Zusatzlektionen entschädigt.
 
 1
 
-§ 425 Fassung vom 20. Juni 2011.
+134
 
-133
+§ 425 Fassung vom 20. Juni 2011.
 
 126.3
 § 430.1) Entschädigung für Zusatzlektionen
@@ -7259,13 +7314,13 @@ in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 2
 3
 
-134
-
 § 430 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 432 – 437 aufgehoben am 20. Juni 2011.
 § 438 Fassung vom 20. Juni 2011.
 § 439bis eingefügt am 8. Mai 2012.
+
+135
 
 126.3
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
@@ -7292,10 +7347,10 @@ dem neuen Lohn entspricht.
 1
 2
 
+136
+
 § 440bis eingefügt am 20. Juni 2011.
 § 440ter eingefügt am 17. Februar 2015.
-
-135
 
 126.3
 Anhang 1: Lohn
@@ -7348,8 +7403,6 @@ Anhang 2: …6)
 2
 3
 
-136
-
 § 441 aufgehoben am 20. Juni 2011.
 § 442 Fassung vom 17. Februar 2015.
 § 443 Fassung vom 20. Juni 2011.
@@ -7358,6 +7411,8 @@ Anhang 2: …6)
 Anhang 2 aufgehoben am 20. Juni 2011.
 §§ 445 und 446 aufgehoben am 20. Juni 2011.
 § 447 aufgehoben am 9. Mai 2011.
+
+137
 
 126.3
 Anhang 3: Einzelregelungen
@@ -7387,10 +7442,10 @@ Anhang 4: …1)
 1
 2
 
+138
+
 Anhang 4 aufgehoben am 9. Mai 2011.
 § 451 aufgehoben am 9. Mai 2011.
-
-137
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -7437,11 +7492,11 @@ wirksam, wenn die Lehrperson nicht innert 10 Tagen seit Erhalt der schriftlichen
 2
 3
 
-138
-
 § 452 Fassung vom 9. Mai 2011.
 § 453 Fassung vom 20. Juni 2011.
 § 454 Fassung vom 20. Juni 2011.
+
+139
 
 126.3
 § 454bis.1) Befristete Anstellung
@@ -7494,12 +7549,12 @@ sich durch eine hohe Professionalität aus.4)
 1
 2
 
+140
+
 § 454bis eingefügt am 20. Juni 2011.
 § 455 Fassung vom 17. Februar 2015.
 § 456 Sachüberschrift Fassung vom 9. Mai 2011.
 § 456 Absatz 3 Fassung vom 9. Mai 2011.
-
-139
 
 126.3
 Die gewissenhafte Erfüllung der Pflichten allein vermag den Lehrerfolg
@@ -7545,13 +7600,13 @@ e) Übernahme von besonderen Aufgaben in Absprache mit der Schulleitung wie Schu
 2
 3
 
-140
-
 § 456 Absatz 5 Fassung vom 9. Mai 2011.
 § 456 Absatz 6 Fassung vom 9. Mai 2011.
 § 456 Absatz 7 Fassung vom 9. Mai 2011.
 § 456 Absatz 8 aufgehoben am 9. Mai 2011.
 § 456bis eingefügt am 9. Mai 2011.
+
+141
 
 126.3
 § 457. Pflichten bei Teilzeitbeschäftigung
@@ -7601,12 +7656,12 @@ verursachen, vorbehältlich anderslautender eidgenössischer oder kantona)
 2
 3
 
+142
+
 § 457 Absatz 1 Fassung vom 9. Mai 2011.
 § 457 Absatz 2 aufgehoben am 9. Mai 2011.
 § 457bis eingefügt am 25. Juni 2018.
 § 459 Absatz 2 Fassung vom 15. Dezember 2020.
-
-141
 
 126.3
 ler Bestimmungen, nach Möglichkeit vor- oder nachzuholen. Der Direktor
@@ -7653,9 +7708,9 @@ a) Unterricht, definiert durch die Lektionenzahl pro Woche;
 
 1
 
-142
-
 § 463bis eingefügt am 9. Mai 2011.
+
+143
 
 126.3
 b) weitere Arbeit mit Präsenzverpflichtung wie Teilnahme an Sitzungen,
@@ -7707,6 +7762,8 @@ Das Departement für Bildung und Kultur kann, wenn triftige Gründe vorliegen, d
 
 7
 
+144
+
 § 464 Fassung vom 22. April 2008.
 § 464 Absatz 1 Fassung vom 20. Juni 2011.
 § 464 Absatz 2 Fassung vom 20. Juni 2011.
@@ -7716,8 +7773,6 @@ Die Änderung von § 464 Absatz 5 eingefügt am 26. August 2013 (Inkrafttreten
 1. August 2014) wurde mit RRB Nr. 2014/570 vom 24. März 2014 für die Globalbudgetperiode 2016-2018 sistiert und tritt noch nicht in Kraft. Inkrafttreten
 gemäss RRB Nr. 2018/1915 vom 4. Dezember 2018 am 1. August 2019.
 § 465 Sachüberschrift Fassung vom 20. Juni 2011.
-
-143
 
 126.3
 2. Urlaub
@@ -7764,9 +7819,9 @@ Schuldienstes im Kanton Solothurn zu beziehen.
 
 1
 
-144
-
 § 466 Absatz 3 Fassung vom 15. Dezember 2020.
+
+145
 
 126.3
 6
@@ -7821,9 +7876,9 @@ Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
 
 1
 
-§ 474 Fassung vom 4. Juni 2013.
+146
 
-145
+§ 474 Fassung vom 4. Juni 2013.
 
 126.3
 5
@@ -7876,12 +7931,12 @@ Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektione
 2
 3
 
-146
-
 § 475 Fassung vom 4. Juni 2013.
 § 475 Absatz 1 Fassung vom 4. Dezember 2018.
 § 475 Absatz 1bis eingefügt am 4. Dezember 2018.
 § 477 Fassung vom 4. Juni 2013.
+
+147
 
 126.3
 2
@@ -7919,9 +7974,9 @@ Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 
 1
 
-§ 482 Fassung vom 20. Juni 2011.
+148
 
-147
+§ 482 Fassung vom 20. Juni 2011.
 
 126.3
 2. Zusatzlektionen
@@ -7961,13 +8016,13 @@ Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen s
 2
 3
 
-148
-
 § 487 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
 Titel 4. eingefügt am 8. Mai 2012.
 § 494bis eingefügt am 8. Mai 2012.
+
+149
 
 126.3
 E. Schlussbestimmungen
@@ -7990,9 +8045,9 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 
 1
 
-§ 496bis eingefügt am 20. Juni 2011.
+150
 
-149
+§ 496bis eingefügt am 20. Juni 2011.
 
 126.3
 Anhang 1: Lohn
@@ -8040,12 +8095,12 @@ die Einreihung nach Absatz 1. Eine Höhereinreihung als in die maximale
 2
 3
 
-150
-
 § 497 aufgehoben am 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 § 498 Fassung vom 20. Juni 2011.
 § 499 Fassung vom 20. Juni 2011.
+
+151
 
 126.3
 Lohnklasse für Lehrpersonen der entsprechenden Berufsschulstufe ist nicht
@@ -8073,12 +8128,12 @@ c. …3)
 2
 3
 
+152
+
 Titel aufgehoben am 20. Juni 2011.
 § 500 Fassung vom 20. Juni 2011.
 Titel aufgehoben am 20. Juni 2011.
 §§ 501 und 502 aufgehoben am 20. Juni 2011.
-
-151
 
 126.3
 Anhang 2: Einzelregelungen
@@ -8120,12 +8175,12 @@ Mentorate errichten.
 2
 3
 
-152
-
 § 503 aufgehoben am 20. Juni 2011.
 Titel Fassung vom 22. April 2014.
 § 505 Fassung vom 22. April 2014.
 Sachüberschrift Fassung vom 22. April 2014.
+
+153
 
 126.3
 Wo die besonderen Umstände es erfordern, kann auch einer bereits im
@@ -8163,7 +8218,7 @@ oder die betreffende Mentorin während der Dauer der Stundenentlastung
 für andere Betreuungsaufgaben einsetzen.
 1
 
-153
+154
 
 126.3
 § 514. Entschädigung
@@ -8199,12 +8254,12 @@ Anhang 3: …3)
 2
 3
 
-154
-
 Titel c aufgehoben am 22. April 2008.
 §§ 516-518 aufgehoben am 22. April 2008.
 Anhang 3 aufgehoben am 9. Mai 2011.
 § 519 aufgehoben am 9. Mai 2011.
+
+155
 
 126.3
 Normative Bestimmungen, Besonderer Teil:
@@ -8220,11 +8275,11 @@ A. ...2)
 2
 3
 
+156
+
 Titel XI aufgehoben am 8. Juni 2010.
 Titel A aufgehoben am 8. Juni 2010.
 §§ 520 - 521 aufgehoben am 8. Juni 2010.
-
-155
 
 126.3
 Inkrafttreten GAV am 1. Januar 2005 (§ 21).1)
@@ -8232,8 +8287,6 @@ Inkrafttreten GAV am 1. Januar 2005 (§ 21).1)
 )
 
 1
-
-156
 
 Inkrafttreten der Änderungen vom:
 - 6. Dezember 2005 am 1. Juli 2005;
@@ -8288,4 +8341,7 @@ Bst. d);
 - 24. September 2019 am 1. Oktober 2019;
 - 28. April 2020 am 1. Mai 2020;
 - 15. Dezember 2020 am 1. Januar 2021;
-- 5. Juli 2021 am 1. August 2021.
+- 5. Juli 2021 am 1. August 2021;
+- 21. Dezember 2021 am 1. Februar 2022.
+
+157
