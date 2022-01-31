@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.8"
 title: "Verordnung über den preisgünstigen Wohnraum"
 lang: "de"
-version: "2019-11-01"
-source: "https://zh.odat.ch/cc/700.8-107.html"
+version: "2022-02-01"
+source: "https://zh.odat.ch/cc/700.8-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24099"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -155,9 +155,7 @@ Wohnraum gilt als preisgünstig, wenn die tatsächlichen Kosten des Bauvorhabens
 
 <sup>2</sup> Sie lässt die Nebenbestimmungen im Grundbuch anmerken.
 
-###### § 14 Gebäude- und Wohnungsregister
-
-Die zum Vollzug notwendigen Informationen über preisgünstigen Wohnraum werden im kantonalen Gebäude- und Wohnungsregister (GWR-ZH) erfasst.
+###### § 14[^8]
 
 [^1]: OS 74, 549; Begründung siehe ABl 2018-07-20. Vom Kantonsrat genehmigt am 27. Mai 2019.
 [^2]: Inkrafttreten: 1. November 2019 (ABl 2019-08-30).
@@ -166,3 +164,4 @@ Die zum Vollzug notwendigen Informationen über preisgünstigen Wohnraum werden 
 [^5]: LS 841.1.
 [^6]: SR 221.213.11.
 [^7]: SR 272.
+[^8]: Aufgehoben durch RRB vom 27. Oktober 2021 (OS 77, 56; ABl 2021-11-05). In Kraft seit 1. Februar 2022.
