@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Ausbildung an Fachmittelschulen"
 lang: "fr"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/6436/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/7297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement concernant les études en écoles de culture générale
 
 (RECG)
 
-du 10.06.2008 (version entrée en vigueur le 01.08.2020)
+du 10.06.2008 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -57,7 +57,7 @@ Arrête:
 
 <sup>1</sup> Les demandes d'admission sont adressées à la direction de l'ECG concernée.
 
-<sup>2</sup> Les indications relatives aux demandes d'admission, notamment le délai d'inscription, sont publiées dans la Feuille officielle, en janvier, par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>2</sup> Les indications relatives aux demandes d'admission, notamment le délai d'inscription, sont publiées dans la Feuille officielle, en janvier, par la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 ###### Art. 4 Décision
 
@@ -486,6 +486,7 @@ Arrête:
 | 07.01.2020 | Art. A1-1 | introduit | 01.08.2020 | 2020_003 |
 | 07.01.2020 | Art. A1-2 | introduit | 01.08.2020 | 2020_003 |
 | 07.01.2020 | Art. A1-3 | introduit | 01.08.2020 | 2020_003 |
+| 04.03.2022 | Art. 3 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -495,6 +496,7 @@ Arrête:
 | Art. 1 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_003 |
 | Art. 1 al. 2 | modifié | 07.01.2020 | 01.08.2020 | 2020_003 |
 | Art. 3 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_003 |
+| Art. 3 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 4 al. 1 | modifié | 07.01.2020 | 01.08.2020 | 2020_003 |
 | Art. 5 al. 1, a) | modifié | 07.01.2020 | 01.08.2020 | 2020_003 |

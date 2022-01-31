@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Ausbildung an Fachmittelschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/6436/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.4.21/versions/7297/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausbildung an Fachmittelschulen
 
 (FMSR)
 
-vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2020)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahmegesuche müssen an die Direktion der betreffenden FMS gerichtet werden.
 
-<sup>2</sup> Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden im Januar von der Direktion für Erziehung, Kultur und Sport (die Direktion) im Amtsblatt veröffentlicht.
+<sup>2</sup> Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden im Januar von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) im Amtsblatt veröffentlicht.
 
 ###### Art. 4 Entscheid
 
@@ -488,6 +488,7 @@ beschliesst:
 | 07.01.2020 | Art. A1-1 | eingefügt | 01.08.2020 | 2020_003 |
 | 07.01.2020 | Art. A1-2 | eingefügt | 01.08.2020 | 2020_003 |
 | 07.01.2020 | Art. A1-3 | eingefügt | 01.08.2020 | 2020_003 |
+| 04.03.2022 | Art. 3 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -497,6 +498,7 @@ beschliesst:
 | Art. 1 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_003 |
 | Art. 1 Abs. 2 | geändert | 07.01.2020 | 01.08.2020 | 2020_003 |
 | Art. 3 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_003 |
+| Art. 3 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 4 Abs. 1 | geändert | 07.01.2020 | 01.08.2020 | 2020_003 |
 | Art. 5 Abs. 1, a) | geändert | 07.01.2020 | 01.08.2020 | 2020_003 |
