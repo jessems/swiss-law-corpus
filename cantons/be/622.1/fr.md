@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "622.1"
 title: "Gesetz über die Finanzkontrolle"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207284/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20654"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 cantonale sur le Contrôle des finances (LCCF)
-du 01.12.1999 (état au 01.07.2021)
+du 01.12.1999 (état au 01.02.2022)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -82,7 +82,7 @@ Les nominations et les promotions sont possibles, dans les limites du budget
 voté par le Grand Conseil.
 3
 
-En droit du personnel, le statut du chef ou de la cheffe du Contrôle des finances est celui d’un chef ou d’une cheffe de Direction.
+En droit du personnel, le statut du chef ou de la cheffe du Contrôle des fi nances est celui d’un chef ou d’une cheffe de Direction.
 Art. 7
 Service de révision
 1
@@ -176,45 +176,36 @@ Etendue du contrôle
 1
 Sont soumis à la surveillance du Contrôle des finances
 a
-b*
-c
-d
-e
-
 l'administration cantonale,
-les autorités judiciaires et le Ministère public,
+b * les autorités judiciaires et le Ministère public,
+c
 les établissements cantonaux, pour autant que la législation spéciale ne
 contienne pas de disposition contraire,
+d
 les organisations et personnes extérieures à l'administration cantonale
 auxquelles le canton confie des tâches publiques,
+e
 les organisations et personnes bénéficiant de prestations cantonales.
-
 Art. 15
 Tâches essentielles
 1
 Le Contrôle des finances a pour tâches essentielles
-a*
-b*
+a * de procéder à la révision des comptes annuels;
+b * de contrôler la comptabilité et la reddition des comptes ainsi que la gestion financière des unités administratives (révision des services);
 c
-d*
-e
-f
-
-de procéder à la révision des comptes annuels;
-de contrôler la comptabilité et la reddition des comptes ainsi que la gestion financière des unités administratives (révision des services);
 de contrôler les planifications et les projets de construction en rapport
 avec les activités de construction du canton (révision des constructions);
-de contrôler les systèmes informatiques qui touchent aux finances;
+d * de contrôler les systèmes informatiques qui touchent aux finances;
+e
 de procéder à la révision des comptes annuels des établissements cantonaux;
+f
 de remplir les mandats de contrôle attribués par la Confédération;
 
 5
 
 622.1
 
-g*
-
-d'assurer l'information courante du Conseil-exécutif et de la Commission
+g * d'assurer l'information courante du Conseil-exécutif et de la Commission
 des finances et de leur fournir des conseils spécialisés.
 2
 Le Contrôle des finances peut refuser les mandats de contrôle extraordinaire
@@ -236,9 +227,7 @@ Les mandats de contrôle extraordinaire sont menés par le Contrôle des finance
 
 Les mandats de contrôle extraordinaire sont menés *
 
-a*
-
-sur ordre de la Commission des finances, de la Commission de gestion,
+a * sur ordre de la Commission des finances, de la Commission de gestion,
 de la Commission de justice, du Conseil-exécutif ou de la Direction de la
 magistrature,
 b
@@ -287,6 +276,11 @@ Nul ne peut faire valoir le droit à la clarification d'une irrégularité signa
 
 Le service d'enregistrement traite les avis de manière confidentielle. Il ne révèle aucune information concernant le collaborateur ou la collaboratrice qui l'a
 avisé sans l'accord de cette personne.
+5
+
+D'entente avec le Contrôle des finances, le Conseil-exécutif peut prévoir par
+voie d'ordonnance que le Contrôle des finances assume aussi pour les collaborateurs et collaboratrices d'autres autorités les tâches mentionnées à l'alinéa
+1. *
 
 6 Relations avec les autorités et les institutions
 Art. 18
@@ -297,19 +291,19 @@ Art. 19
 Obligation de collaborer
 1
 Les institutions et les personnes soumises à la surveillance du Contrôle des
-finances sont tenues de le renseigner, de lui permettre de consulter des docu ments et plus généralement de l'assister dans l'accomplissement de ses
+finances sont tenues de le renseigner, de lui permettre de consulter des documents et plus généralement de l'assister dans l'accomplissement de ses
 tâches. Elles ne peuvent invoquer aucune obligation légale de garder le secret.
+
+7
+
+622.1
+
 2
 
 Le Contrôle des finances peut accéder aux données nécessaires à l’exercice
 de la surveillance financière que renferment les systèmes d’informations financières. Cet accès peut au besoin s’étendre aux données particulièrement
 dignes de protection. Il doit être consigné dans un procès-verbal. A l’issue de la
 procédure de révision, les données sont détruites. *
-
-7
-
-622.1
-
 3
 
 Si le Contrôle des finances a connaissance de faits soumis au secret, il est
@@ -318,7 +312,7 @@ les expertes et les sociétés d’audit auxquels recourt le Contrôle des finan
 (art. 12).1)
 Art. 19a * Droit d’être entendu
 1
-Toute personne à qui, lors d’un contrôle, il est fait grief d’avoir failli à ses obligations a le droit
+Toute personne à qui, lors d’un contrôle, il est fait grief d’avoir failli à ses obli gations a le droit
 a
 b
 
@@ -352,11 +346,6 @@ informé la Commission des finances.
 
 Le chef ou la cheffe du Contrôle des finances rencontre régulièrement la
 Commission des finances et la Commission de gestion pour un entretien.
-Art. 22a * Comité Contrôle des finances
-1
-Dans les affaires le concernant, le Contrôle des finances traite avec le
-Conseil-exécutif et le Grand Conseil par l’intermédiaire du Comité Contrôle des
-finances.
 1)
 
 Ancien alinéa 2
@@ -365,6 +354,11 @@ Ancien alinéa 2
 
 8
 
+Art. 22a * Comité Contrôle des finances
+1
+Dans les affaires le concernant, le Contrôle des finances traite avec le
+Conseil-exécutif et le Grand Conseil par l’intermédiaire du Comité Contrôle des
+finances.
 2
 
 Le Comité Contrôle des finances est composé de trois membres du Conseilexécutif et de trois à cinq membres de la Commission des finances. *
@@ -403,15 +397,15 @@ comptes annuels des établissements cantonaux aux établissements concernés, à
 
 Il communique les résultats des mandats de contrôle spécial selon l’article 16,
 lettre a aux services concernés et à la Direction compétente. *
-6
-
-Il communique les résultats des mandats de contrôle extraordinaire aux mandants ou aux mandantes et à la Direction compétente, à la Chancellerie d’Etat
-ou à la Direction de la magistrature, ainsi qu’au service concerné.
 
 9
 
 622.1
 
+6
+
+Il communique les résultats des mandats de contrôle extraordinaire aux mandants ou aux mandantes et à la Direction compétente, à la Chancellerie d’Etat
+ou à la Direction de la magistrature, ainsi qu’au service concerné.
 7
 
 Lors de son rapport trimestriel, il communique les résultats importants des
@@ -446,20 +440,17 @@ Lorsque le service contrôlé conteste les observations figurant dans le rapport
 de révision ou qu'il n'élimine pas dans le délai imparti les irrégularités constatées, le Conseil-exécutif statue sur les mesures à prendre, sur proposition du
 Contrôle des finances. La décision du Conseil-exécutif est communiquée au
 service concerné et au Contrôle des finances.
+
+622.1
+
+10
+
 2
 
 La Direction de l'intérieur et de la justice instruit la procédure devant le
 Conseil-exécutif. Lorsque la contestation la concerne, l’instruction est menée
 par la Chancellerie d’Etat. Les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) 1) sont applicables par analogie à
 la procédure. *
-1)
-
-RSB 155.21
-
-622.1
-
-10
-
 3
 
 S’il n’est pas d’accord avec les mesures arrêtées par le Conseil-exécutif, le
@@ -476,16 +467,11 @@ Les documents et les rapports du Contrôle des finances ainsi que les documents 
 
 Les documents suivants sont publics:
 
-a*
-b*
+a * le résumé des résultats de la révision des comptes annuels,
+b* …
 c
-d*
-
-le résumé des résultats de la révision des comptes annuels,
-…
-les documents du Contrôle des finances qui ne concernent pas la surveillance des finances, sous réserve des articles 27ss de la loi du 2 novembre 1993 sur l'information du public (loi sur l'information, LIn) 1),
-le rapport d'activité annuel.
-
+les documents du Contrôle des finances qui ne concernent pas la surveillance des finances, sous réserve des articles 27ss de la loi du 2 novembre 1993 sur l'information du public (loi sur l'information, LIn) 2),
+d * le rapport d'activité annuel.
 Art. 29 *
 Information
 1
@@ -498,33 +484,29 @@ Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
-2.
-3.
-
 1)
 2)
 3)
-4)
 
-Loi du 8 novembre 1988 sur le Grand Conseil (LGC):2)
-Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA):3)
-Loi du 10 novembre 1987 sur les finances (LF):4)
-
+Loi du 8 novembre 1988 sur le Grand Conseil (LGC):3)
+RSB 155.21
 RSB 107.1
 Abrogée par L du 4. 6. 2013 sur le Grand Conseil (LGC); RSB 151.21
-RSB 152.01
-Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
 
 11
 
 622.1
 
+2.
+
+Loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA):2)
+Loi du 10 novembre 1987 sur les finances (LF):3)
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS):4)
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assuranceinvalidité (LiLAI):5)
+Loi du 4 mai 1993 sur les loteries:6)
+
+3.
 4.
-
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS):5)
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assuranceinvalidité (LiLAI):4)
-Loi du 4 mai 1993 sur les loteries:5)
-
 5.
 6.
 
@@ -541,17 +523,21 @@ au sens de l'article 15, 1er alinéa, lettre e.
 
 Berne, 1er décembre 1999
 
-5)
+2)
+3)
 4)
 5)
-
-RSB 841.11
-RSB 841.21
-RSB 935.52
+6)
 
 Au nom du Grand Conseil,
 le président: Neuenschwander
 le vice-chancelier: Krähenbühl
+
+RSB 152.01
+Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
+RSB 841.11
+RSB 841.21
+RSB 935.52
 
 622.1
 
@@ -569,7 +555,7 @@ article 47, 2e alinéa, lettre a de la loi du 8 novembre 1988 sur le Grand Conse
 ACE n° 3358 du 1er novembre 2000:
 vu ce qui précède et vu l'article 31, alinéa 1 LCCF, le Conseil-exécutif arrête:
 1. Toutes les dispositions de la LCCF qui ne sont pas encore entrées en vigueur entreront en vigueur le 1er janvier 2001, à l'exception des articles mentionnés sous chiffres 2 et 3 ci-après.
-2. L'article 8, alinéa 3 LCCF entre en vigueur le 1er janvier 2002.
+2. L'article 8, alinéa 3 LCCF entre en vigueur le 1 er janvier 2002.
 3. L'article 30, chiffre 5, modification de la loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurance-invalidité, article 7, alinéa 4, n'entre pas
 en vigueur.
 
@@ -825,6 +811,7 @@ Décision
 17.03.2014
 07.04.2021
 07.04.2021
+08.06.2021
 
 14
 Entrée en vigueur
@@ -855,6 +842,7 @@ Entrée en vigueur
 01.09.2014
 01.07.2021
 01.07.2021
+01.02.2022
 
 Elément
 
@@ -889,6 +877,7 @@ Art. 24
 Art. 28 al. 2, d
 Art. 27 al. 2
 Art. 27 al. 3
+Art. 17a al. 5
 
 modifié
 modifié
@@ -917,6 +906,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 09-86
 09-86
@@ -945,6 +935,7 @@ modifié
 14-71
 21-033
 21-033
+21-109
 
 15
 
@@ -992,10 +983,10 @@ Art. 16a al. 3
 Art. 17
 Art. 17
 Art. 17a
+Art. 17a al. 5
 Art. 19 al. 2
 Art. 19a
 Art. 21
-Art. 22
 
 01.12.1999
 04.06.2007
@@ -1034,10 +1025,10 @@ Art. 22
 09.02.2004
 17.03.2014
 17.03.2014
+08.06.2021
 17.03.2014
 04.06.2007
 17.03.2014
-09.02.2004
 
 Entrée en vigueur
 01.06.2000
@@ -1077,10 +1068,10 @@ Entrée en vigueur
 01.09.2004
 01.09.2014
 01.09.2014
+01.02.2022
 01.09.2014
 01.01.2008
 01.09.2014
-01.09.2004
 
 Modification
 
@@ -1123,9 +1114,9 @@ modifié
 modifié
 modifié
 introduit
-modifié
 introduit
 modifié
+introduit
 modifié
 
 00-29
@@ -1165,10 +1156,10 @@ modifié
 04-48
 14-71
 14-71
+21-109
 14-71
 07-137
 14-71
-04-48
 
 622.1
 
@@ -1178,6 +1169,7 @@ Elément
 
 Décision
 
+Art. 22
 Art. 22
 Art. 22 al. 1
 Art. 22a
@@ -1206,6 +1198,7 @@ Art. 28 al. 2, d
 Art. 29
 Art. 29 al. 1
 
+09.02.2004
 17.03.2014
 04.06.2013
 04.06.2007
@@ -1235,6 +1228,7 @@ Art. 29 al. 1
 19.01.2009
 
 Entrée en vigueur
+01.09.2004
 01.09.2014
 01.06.2014
 01.01.2008
@@ -1269,6 +1263,7 @@ Référence ROB
 
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -1295,6 +1290,7 @@ modifié
 modifié
 modifié
 
+04-48
 14-71
 13-86
 07-137
