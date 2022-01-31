@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.83"
 title: "Beschluss über den Unterhalt, die Instandsetzung und die Erneuerung von Über- und Unterführungen von Nationalstrassen"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.83/versions/5919/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.83/versions/7352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4318"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über den Unterhalt, die Instandsetzung und die Erneuerung von Über- und Unterführungen von Nationalstrassen
 
-vom 05.06.1979 (Fassung in Kraft getreten am 01.01.2003)
+vom 05.06.1979 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Die Über- und Unterführungen umfassen ein Bauwerk (Brücke, Fussgängersteg, Übergang, usw.) und den dazugehörenden Strassenteil (Teile zwischen den Grenzen der öffentlichen Sachen der Nationalstrasse und dem Bauwerk).
 
-<sup>3</sup> Die Anlagen in, über oder unter den Über- und Unterführungen, welche vom Eigentümer der Kreuzungsstrasse oder von Dritten erstellt wurden (wie Leitungen, Signalisation, Beleuchtung), werden nicht durch diesen Beschluss geregelt; nach dem Gesetz über die öffentlichen Sachen sind sie Gegenstand einer widerruflichen Bewilligung, die von der Raumplanungs-, Umwelt- und Baudirektion mit den zu befolgenden Bedingungen erteilt wird.
+<sup>3</sup> Die Anlagen in, über oder unter den Über- und Unterführungen, welche vom Eigentümer der Kreuzungsstrasse oder von Dritten erstellt wurden (wie Leitungen, Signalisation, Beleuchtung), werden nicht durch diesen Beschluss geregelt; nach dem Gesetz über die öffentlichen Sachen sind sie Gegenstand einer widerruflichen Bewilligung, die von der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt mit den zu befolgenden Bedingungen erteilt wird.
 
 <sup>4</sup> Diesem Beschluss ist ein Schema über die Begriffe beigelegt (Anhang 1).
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### Art. 10
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion ist dafür besorgt, dass den Eigentümern der Kreuzungsstrassen dieser Beschluss mit der Liste und der Bezeichnung der fraglichen Kreuzungen übergeben wird.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist dafür besorgt, dass den Eigentümern der Kreuzungsstrassen dieser Beschluss mit der Liste und der Bezeichnung der fraglichen Kreuzungen übergeben wird.
 
 ###### Art. 11
 
@@ -111,7 +111,7 @@ BL/AGS 1979 f 121 / d 125
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Schema über die Begriffe (Art. 2 Abs. 4) 1](https://bdlf.fr.ch/api/annex_document_dictionaries/92)
+- [Anhang 1: Schema über die Begriffe (Art. 2 Abs. 4) 1](https://bdlf.fr.ch/api/annex_document_dictionaries/3944)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -120,6 +120,8 @@ BL/AGS 1979 f 121 / d 125
 | 05.06.1979 | Erlass | Grunderlass | 15.06.1979 | BL/AGS 1979 f 121 / d 125 |
 | 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
+| 18.03.2022 | Art. 2 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 10 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -127,4 +129,6 @@ BL/AGS 1979 f 121 / d 125
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.06.1979 | 15.06.1979 | BL/AGS 1979 f 121 / d 125 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
