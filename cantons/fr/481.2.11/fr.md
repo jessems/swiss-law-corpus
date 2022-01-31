@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.2.11"
 title: "Reglement der Kantons- und Universitätsbibliothek"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/28270/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260217/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6019"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 481.2.11
 Règlement concernant la Bibliothèque cantonale et
 universitaire
-du 02.03.1993 (version entrée en vigueur le 01.10.2014)
+du 02.03.1993 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 octobre 1991 sur les institutions culturelles de l'Etat (LICE);
@@ -38,33 +38,30 @@ sises à l'Université (ci-après: les bibliothèques décentralisées).
 2
 Il prépare les affaires à traiter par la commission.
 3
-Le directeur est engagé par la Direction de l'instruction publique, de la
-culture et du sport (ci-après: la DICS) et est subordonné au Service de la
-culture.
+Le directeur est engagé par la Direction de la formation et des affaires culturelles (ci-après: la DFAC) et est subordonné au Service de la culture.
 Art. 2
 Commission – Composition
 1
 La commission est composée d'un président, d'un vice-président et de neuf
 membres, nommés par le Conseil d'Etat pour une période administrative.
-
+2
+Les facultés de l'Université y sont représentées par cinq professeurs et le
+Rectorat, par un membre désigné en son sein.
 1
 
 481.2.11
 
 Bibliothèque cantonale et universitaire – R
-
-Les facultés de l'Université y sont représentées par cinq professeurs et le
-Rectorat, par un membre désigné en son sein.
 3
+
 La commission désigne un secrétaire.
-2
 
 Art. 3
 Commission – Attributions
 1
 La commission veille au bon fonctionnement de la Bibliothèque et elle
 contribue à son rayonnement. Elle est un organe de liaison entre l'institution
-et les milieux intéressés par les buts qu'elle poursuit. Elle peut faire toute proposition de nature à favoriser sa gestion et son développement, notamment
+et les milieux intéressés par les buts qu'elle poursuit. Elle peut faire toute pro position de nature à favoriser sa gestion et son développement, notamment
 comme centre de documentation à vocation cantonale.
 2
 La commission est consultée sur toute question importante en relation avec
@@ -87,7 +84,7 @@ Commission – Séances
 1
 La commission se réunit au moins deux fois par an et aussi souvent que le
 président l'estime nécessaire. Elle doit être en outre convoquée à la demande
-de la DICS ou de trois membres.
+de la DFAC ou de trois membres.
 2
 Elle ne peut prendre de décision que si la majorité de ses membres sont présents.
 3
@@ -96,6 +93,7 @@ président peut voter; en cas d'égalité des voix, il départage. Si un membre 
 demande, le vote a lieu au bulletin secret.
 4
 Les délibérations de la commission font l'objet d'un procès-verbal.
+
 2
 
 481.2.11
@@ -106,7 +104,7 @@ Art. 5
 Commission – Bureau
 1
 Le bureau de la commission est formé du président, du vice-président et
-d'un membre de la commission désigné par celle-ci. Le directeur de la Bibliothèque et le représentant de la DICS peuvent assister aux séances avec voix
+d'un membre de la commission désigné par celle-ci. Le directeur de la Bibliothèque et le représentant de la DFAC peuvent assister aux séances avec voix
 consultative.
 2
 Le bureau examine préalablement les affaires à traiter par la commission et
@@ -148,7 +146,7 @@ Le groupe de coordination établit, pour chaque domaine et en collaboration
 avec les responsables des bibliothèques décentralisées, un concept de répartition des ouvrages entre la bibliothèque centrale et les bibliothèques décentralisées.
 2
 Chaque concept de répartition doit être approuvé par le directeur ainsi que
-par le Rectorat de l'Université. En cas de désaccord, la DICS tranche.
+par le Rectorat de l'Université. En cas de désaccord, la DFAC tranche.
 
 3
 
@@ -220,7 +218,7 @@ matière, cotation, etc.) s'effectue selon les normes établies par le directeur
 Art. 15
 Reliure
 1
-La procédure à suivre en matière de reliure des ouvrages est fixée par le directeur.
+La procédure à suivre en matière de reliure des ouvrages est fixée par le di recteur.
 2
 Les responsables de la bibliothèque centrale et des bibliothèques décentralisées déterminent pour leur bibliothèque les ouvrages à relier.
 3
@@ -232,7 +230,7 @@ Les responsables de la bibliothèque centrale et des bibliothèques décentralis
 Art. 17
 Consultation et prêt
 1
-Les heures d'ouverture de la bibliothèque centrale sont fixées par la DICS,
+Les heures d'ouverture de la bibliothèque centrale sont fixées par la DFAC,
 sur la proposition du directeur.
 2
 Les heures d'ouverture des bibliothèques décentralisées doivent en principe
@@ -260,8 +258,7 @@ Prêts, dépôts, échanges et aliénations des collections
 Art. 18
 Organe de décision
 1
-La DICS décide de tout échange ou aliénation d'un bien culturel appartenant
-aux collections de la Bibliothèque.
+La DFAC décide de tout échange ou aliénation d'un bien culturel appartenant aux collections de la Bibliothèque.
 2
 Le directeur décide de tout prêt ou dépôt d'un bien culturel précieux ou
 ayant une importance historique, et appartenant aux collections de la Bibliothèque.
@@ -269,7 +266,7 @@ ayant une importance historique, et appartenant aux collections de la Bibliothè
 Le contrat indique les charges et conditions qui sont liées au prêt, au dépôt
 ou à l'échange.
 4
-La DICS et le directeur peuvent restreindre ou refuser de telles transactions
+La DFAC et le directeur peuvent restreindre ou refuser de telles transactions
 pour des motifs tirés de la protection du patrimoine culturel, de la protection
 de la personnalité, de la volonté des déposants ou de la gestion de l'institution.
 Art. 19
@@ -317,20 +314,20 @@ Art. 22
 Ressources
 1
 Le Fonds est alimenté par:
-a) les legs, dons et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi sur les impôts cantonaux;
+a) les legs, dons et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi du 6 juin 2000 sur les impôts cantonaux directs 1);
 b) le produit de la fortune du Fonds;
 c) toutes les autres ressources qui peuvent lui être affectées.
 2
-Le Fonds peut recevoir, sous réserve de l'accord de la DICS, des libéralités
+Le Fonds peut recevoir, sous réserve de l'accord de la DFAC, des libéralités
 dont l'affectation est proposée par le donateur.
 Art. 23
 Fonctionnement
 1
-La DICS décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 20'000 francs relève du Conseil d'Etat.
+La DFAC décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 20'000 francs relève du Conseil d'Etat.
 Art. 24
 Gestion
 1
-Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles.
+Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles 2).
 7
 
 Dispositions finales
@@ -339,15 +336,28 @@ Art. 25
 Abrogation
 1
 Le règlement du 22 janvier 1963 de la Bibliothèque cantonale et universitaire (RSF 481.2.11) est abrogé.
+
+1)
+2)
+
+RSF 631.1
+RSF 480.11
+
+7
+
+481.2.11
+
+Bibliothèque cantonale et universitaire – R
+
 Art. 26
 Entrée en vigueur et publication
 1
 Le présent règlement entre en vigueur avec effet rétroactif au 1 er janvier
 1993.
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 2
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et im primé en livrets.
 
-7
+8
 
 481.2.11
 
@@ -368,6 +378,15 @@ Elément touché
 04.02.2003
 04.02.2003
 30.09.2014
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Acte
 Art. 4
@@ -380,10 +399,28 @@ Art. 18
 Art. 22
 Art. 23
 Art. 24
+Art. 1 al. 3
+Art. 4 al. 1
+Art. 5 al. 1
+Art. 8 al. 2
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 18 al. 4
+Art. 22 al. 2
+Art. 23 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -408,6 +445,15 @@ vigueur
 01.01.2003
 01.01.2003
 01.10.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -415,14 +461,23 @@ Entrée en
 vigueur
 01.01.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.10.2014
 
 Source (ROF depuis 2002)
@@ -438,19 +493,37 @@ BL/AGS 1993 f 165 / d 163
 2003_029
 2003_029
 2014_074
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1
+Art. 1 al. 3
 Art. 4
 Art. 4
+Art. 4 al. 1
 Art. 5
+Art. 5 al. 1
 Art. 8
+Art. 8 al. 2
 Art. 17
+Art. 17 al. 1
 Art. 18
+Art. 18 al. 1
+Art. 18 al. 4
 Art. 22
+Art. 22 al. 2
 Art. 23
+Art. 23 al. 1
 Art. 24
 
 Type de
@@ -466,30 +539,57 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 02.03.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 30.09.2014
 
-8
+9
 
 BL/AGS 1993 f 165 / d 163
 2003_029
+2022_026
 2002_120
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2014_074

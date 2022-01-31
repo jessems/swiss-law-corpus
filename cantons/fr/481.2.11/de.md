@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "481.2.11"
 title: "Reglement der Kantons- und Universitätsbibliothek"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/28270/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6019"
 format: "pdf"
 ---
 
 481.2.11
 Reglement der Kantons- und Universitätsbibliothek
-vom 02.03.1993 (Fassung in Kraft getreten am 01.10.2014)
+vom 02.03.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen Institutionen des Staates (KISG);
@@ -37,8 +37,7 @@ Bibliotheken an der Universität (die dezentralen Bibliotheken) dieselben biblio
 2
 Er bereitet die Geschäfte vor, die die Kommission zu behandeln hat.
 3
-Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die
-EKSD) angestellt; er untersteht dem Amt für Kultur.
+Der Direktor wird von der Direktion für Bildung und kulturelle Angelegenheiten (die BKAD) angestellt; er untersteht dem Amt für Kultur.
 Art. 2
 Kommission – Zusammensetzung
 1
@@ -83,7 +82,7 @@ h) zum Entwurf des Voranschlags, zur Rechnung und zum Tätigkeitsbericht der Bib
 Art. 4
 Kommission – Sitzungen
 1
-Die Kommission tagt mindestens zweimal im Jahr und sooft es der Präsident für nötig hält. Sie muss aussserdem einberufen werden, wenn die EKSD
+Die Kommission tagt mindestens zweimal im Jahr und sooft es der Präsident für nötig hält. Sie muss aussserdem einberufen werden, wenn die BKAD
 oder drei Mitglieder es verlangen.
 2
 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -104,12 +103,15 @@ Art. 5
 Kommission – Büro
 1
 Das Büro der Kommission setzt sich aus dem Präsidenten, dem Vizepräsidenten und einem von der Kommission bezeichneten Kommissionsmitglied
-zusammen. Der Direktor der Bibliothek und der Vertreter der EKSD können
+zusammen. Der Direktor der Bibliothek und der Vertreter der BKAD können
 mit beratender Stimme an den Sitzungen teilnehmen.
 2
 Das Büro prüft die von der Kommission zu behandelnden Geschäfte im voraus und stellt ihr Anträge.
-2 Beziehungen zwischen der Zentralbibliothek und den dezentralen
+2
+
+Beziehungen zwischen der Zentralbibliothek und den dezentralen
 Bibliotheken an der Universität
+
 Art. 6
 Koordinationsgruppe – Zusammensetzung
 1
@@ -142,7 +144,7 @@ Koordinationsgruppe – Aufgaben
 Die Koordinationsgruppe erstellt für jeden Bereich in Zusammenarbeit mit
 den Verantwortlichen der dezentralen Bibliotheken ein Konzept für die Aufteilung der Werke auf die Zentralbibliothek und die dezentralen Bibliotheken.
 2
-Jedes Aufteilungskonzept muss vom Direktor und vom Rektorat der Universität genehmigt werden. Bei Uneinigkeit entscheidet die EKSD.
+Jedes Aufteilungskonzept muss vom Direktor und vom Rektorat der Universität genehmigt werden. Bei Uneinigkeit entscheidet die BKAD.
 
 3
 
@@ -202,7 +204,10 @@ Bibliotheken untergebracht sind, in die Zentralbibliothek zurückfordern.
 
 Kantons- und Universitätsbibliothek – R
 
-3 Bibliothekarische Grundsätze
+3
+
+Bibliothekarische Grundsätze
+
 Art. 13
 
 Auflösung eines Abonnements für eine Zeitschrift oder eine Folge
@@ -230,8 +235,7 @@ die Vorschriften des Direktors.
 Art. 17
 Benützung und Ausleihe
 1
-Die Öffnungszeiten der Zentralbibliothek werden von der EKSD auf Antrag
-des Direktors festgesetzt.
+Die Öffnungszeiten der Zentralbibliothek werden von der BKAD auf Antrag des Direktors festgesetzt.
 2
 Die Öffnungszeiten der dezentralen Bibliotheken müssen grundsätzlich jenen der Zentralbibliothek entsprechen.
 3
@@ -257,7 +261,8 @@ Ausleihe, Hinterlegung, Tausch und Veräusserung von Sammlungen
 Art. 18
 Zuständigkeit
 1
-Die EKSD entscheidet über jeden Tausch und jede Veräusserung eines Kulturgutes, das zu den Sammlungen der Bibliothek gehört.
+Die BKAD entscheidet über jeden Tausch und jede Veräusserung eines
+Kulturgutes, das zu den Sammlungen der Bibliothek gehört.
 2
 Der Direktor entscheidet über jede Ausleihe oder Hinterlegung eines wertvollen oder geschichtlich bedeutenden Kulturgutes aus den Sammlungen der
 Bibliothek.
@@ -265,13 +270,17 @@ Bibliothek.
 Der Vertrag nennt die Auflagen und Bedingungen, die an die Ausleihe, die
 Hinterlegung oder den Tausch geknüpft sind.
 4
-Die EKSD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger
+Die BKAD und der Direktor können solche Geschäfte aus Gründen des
+Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger
 oder des Bibliotheksbetriebes beschränken oder verweigern.
 Art. 19
 Erwerb von Gegenständen und Sammlungen
 1
 Der Direktor entscheidet über den Erwerb von Gegenständen und Sammlungen. Die Bestimmungen des Finanzgesetzes und seiner Ausführungsbestimmungen bleiben vorbehalten.
-5 Benützung der Räumlichkeiten
+5
+
+Benützung der Räumlichkeiten
+
 Art. 20
 Kulturelle Veranstaltungen
 1
@@ -281,7 +290,10 @@ für kulturelle Veranstaltungen bewilligen, die in Zusammenhang mit den Tätigke
 Der Gesuchsteller reicht seine Anfrage mit einer Beschreibung der vorgesehenen Tätigkeit und einem detaillierten Voranschlag ein.
 3
 Der Direktor kann die Bewilligung mit besonderen Auflagen versehen, insbesondere mit einer Beteiligung an den Kosten für die Organisation der bewilligten Veranstaltung.
-6 Bibliotheksfonds
+6
+
+Bibliotheksfonds
+
 Art. 21
 Zweck
 1
@@ -305,23 +317,27 @@ Mittel
 1
 Der Fonds wird gespiesen durch:
 a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel
-36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
+36 Bst. m des Gesetzes über die direkten Kantonssteuern 1) gewährt
+werden;
 b) den Ertrag des Fondsvermögens;
 c) alle übrigen Mittel, die ihm zugewiesen werden können.
 2
-In den Fonds können mit dem Einverständnis der EKSD Zuwendungen
+In den Fonds können mit dem Einverständnis der BKAD Zuwendungen
 fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
 Art. 23
 Zuständigkeit
 1
-Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so ist der Staatsrat zuständig.
+Die BKAD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so ist der Staatsrat zuständig.
 Art. 24
 Verwaltung
 1
 Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom
-10. Dezember 2007 über die kulturellen Angelegenheiten eingesetzt wird,
+10. Dezember 2007 über die kulturellen Angelegenheiten 2) eingesetzt wird,
 verwaltet.
-7 Schlussbestimmungen
+7
+
+Schlussbestimmungen
+
 Art. 25
 Aufhebung bisherigen Rechts
 1
@@ -333,6 +349,12 @@ Dieses Reglement wird rückwirkend auf den 1. Januar 1993 in Kraft gesetzt.
 2
 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
+
+1)
+2)
+
+SGF 631.1
+SGF 480.11
 
 7
 
@@ -352,6 +374,15 @@ Beschluss
 04.02.2003
 04.02.2003
 30.09.2014
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -365,6 +396,15 @@ Art. 18
 Art. 22
 Art. 23
 Art. 24
+Art. 1 Abs. 3
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 8 Abs. 2
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 4
+Art. 22 Abs. 2
+Art. 23 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -378,6 +418,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.1993
@@ -391,6 +440,15 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.10.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 165 / d 163
@@ -404,49 +462,94 @@ BL/AGS 1993 f 165 / d 163
 2003_029
 2003_029
 2014_074
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Inkrafttreten
 01.01.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.10.2014
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 165 / d 163
 2003_029
+2022_026
 2002_120
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2014_074
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
+Art. 1 Abs. 3
 Art. 4
 Art. 4
+Art. 4 Abs. 1
 Art. 5
+Art. 5 Abs. 1
 Art. 8
+Art. 8 Abs. 2
 Art. 17
+Art. 17 Abs. 1
 Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 4
 Art. 22
+Art. 22 Abs. 2
 Art. 23
+Art. 23 Abs. 1
 Art. 24
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -461,14 +564,23 @@ geändert
 Beschluss
 02.03.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 30.09.2014
 
 8
