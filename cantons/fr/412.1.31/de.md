@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/6842/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.31/versions/7295/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Maturitätsprüfungen
 
 (MPR)
 
-vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2021)
+vom 17.09.2001 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>2</sup> Der Kanton Freiburg stellt einen gymnasialen Maturitätsausweis aus, der mit der vom Schweizerischen Bundesrat und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren gemeinsam genehmigten Reglementierung übereinstimmt.
 
-<sup>3</sup> Der Ausweis kann mit dem Vermerk «zweisprachig» versehen sein, wenn er den Bedingungen entspricht, die von der Direktion für Erziehung, Kultur und Sport festgelegt wurden.
+<sup>3</sup> Der Ausweis kann mit dem Vermerk «zweisprachig» versehen sein, wenn er den Bedingungen entspricht, die von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) festgelegt wurden.
 
 <sup>4</sup> Der Ausweis wird von den folgenden kantonalen Kollegien (die Kollegien) ausgestellt:
 
@@ -428,6 +428,7 @@ BL/AGS 2001 f 380 / d 384
 | 13.06.2017 | Art. 41 | geändert | 01.08.2017 | 2017_047 |
 | 26.05.2021 | Art. 8 | aufgehoben | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 9 | aufgehoben | 01.08.2021 | 2021_056 |
+| 04.03.2022 | Art. 1 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -437,6 +438,7 @@ BL/AGS 2001 f 380 / d 384
 | Erlasstitel | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
+| Art. 1 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
 | Art. 8 | aufgehoben | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 9 | geändert | 09.12.2009 | 01.01.2010 | 2009_135 |
