@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211668/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220420/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "pdf"
 ---
 
 812.11
 Règlement sur les eaux (RCEaux)
-du 21.06.2011 (version entrée en vigueur le 01.01.2022)
+du 21.06.2011 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 24 janvier 1991 sur la protection des eaux (LEaux) et
@@ -38,9 +38,12 @@ Organes d'exécution
 
 Art. 2
 
-Direction de l'aménagement, de l'environnement et des constructions
+Direction du développement territorial, des infrastructures, de la
+mobilité et de l'environnement
 1
-La Direction de l'aménagement, de l'environnement et des constructions (ciaprès: DAEC) exécute toutes les tâches qui ne sont pas confiées à un autre organe d'exécution.
+La Direction du développement territorial, des infrastructures, de la mobilité
+et de l'environnement (ci-après: DIME) exécute toutes les tâches qui ne sont
+pas confiées à un autre organe d'exécution.
 
 1
 
@@ -59,7 +62,7 @@ c) la surveillance de l'état qualitatif et quantitatif des eaux (art. 5 LCEaux)
 d) l'organisation de la police de la protection des eaux (art. 49 LEaux).
 2
 Il est constitué de personnes représentant les services et organes concernés
-par la gestion des eaux; il est présidé par une personne représentant la DAEC.
+par la gestion des eaux; il est présidé par une personne représentant la DIME.
 Art. 4
 Service de l'environnement
 1
@@ -194,7 +197,7 @@ Décisions en vertu du droit fédéral – Compétence
 La décision est de la compétence de:
 a) la Direction des institutions, de l'agriculture et des forêts pour les cas
 visés à l'article 9 al. 1 let. f à h;
-b) la DAEC dans les autres cas.
+b) la DIME dans les autres cas.
 
 4
 
@@ -255,13 +258,13 @@ l'article 14 LCEaux, le détenteur ou la détentrice présente à bref délai un
 Eaux – R
 
 Si le projet présenté est accepté par le SEn ou si le détenteur ou la détentrice
-ne présente pas de projet, la DAEC rend une décision d'assainissement.
+ne présente pas de projet, la DIME rend une décision d'assainissement.
 3
 La décision d'assainissement est notifiée au détenteur ou à la détentrice. Au
 besoin, elle fait l'objet d'une publication dans la Feuille officielle.
 4
 A défaut d'exécution de l'assainissement par le détenteur ou la détentrice, la
-DAEC y pourvoit aux frais de l'obligé-e.
+DIME y pourvoit aux frais de l'obligé-e.
 5
 Tant que l'assainissement n'est pas exécuté, le détenteur ou la détentrice doit
 prendre toutes les mesures nécessaires afin de respecter les prescriptions en
@@ -454,8 +457,8 @@ garde d'animaux de rente – Surface utile pour l'épandage
 La charge en fertilisant provenant d'engrais de ferme est évaluée sur la base
 d'un bilan de fumure, conformément à l'ordonnance fédérale sur les paiements directs versés dans l'agriculture (OPD) ou sur la base du nombre d'unités de gros bétail-fumure par hectare de surface fertilisable (UGBF/ha SF).
 2
-En l'absence de bilan de fumure équilibré, le maximum admissible d'UGBF/
-ha SF (art. 14 al. 6 LEaux) est fixé comme il suit:
+En l'absence de bilan de fumure équilibré, le maximum admissible
+d'UGBF/ha SF (art. 14 al. 6 LEaux) est fixé comme il suit:
 a) zone de grandes cultures et zone intermédiaire: 2,5 UGBF/ha SF
 b) zone préalpine des collines: 2,1 UGBF/ha SF
 c) zone de montagne I: 1,8 UGBF/ha SF
@@ -694,7 +697,7 @@ le fait d'un de ses travailleurs ou d'une de ses travailleuses ou autres auxilia
 Eaux – R
 
 Lorsque le perturbateur ou la perturbatrice est inconnu-e ou insolvable et
-que l'origine de la pollution ne peut être attribuée précisément à une commune, la DAEC rend une décision fixant une répartition équitable de la part
+que l'origine de la pollution ne peut être attribuée précisément à une commune, la DIME rend une décision fixant une répartition équitable de la part
 communale entre les communes concernées si celles-ci n'ont pas trouvé une
 entente.
 5
@@ -770,9 +773,9 @@ mise en place d'un dispositif qui permet de vérifier le respect du débit de do
 Art. 49
 Assainissement des prélèvements d'eau existants
 1
-L'assainissement des prélèvements d'eau existants, tel qu'il est défini aux articles 80 à 83 LEaux, est ordonné par la DAEC après consultation des services et organes concernés.
+L'assainissement des prélèvements d'eau existants, tel qu'il est défini aux articles 80 à 83 LEaux, est ordonné par la DIME après consultation des services et organes concernés.
 2
-Avant d'ordonner les mesures d'assainissement, la DAEC entend le ou la bénéficiaire du prélèvement et les organisations concernées par la protection
+Avant d'ordonner les mesures d'assainissement, la DIME entend le ou la bénéficiaire du prélèvement et les organisations concernées par la protection
 des eaux en leur communiquant le projet de décision.
 3
 La décision d'assainissement est notifiée au ou à la bénéficiaire du prélèvement. Elle fait l'objet d'une publication dans la Feuille officielle.
@@ -780,10 +783,10 @@ Art. 50
 Assainissement des éclusées et du régime de charriage
 1
 L'assainissement des éclusées et du régime de charriage (art. 83a LEaux)
-fait l'objet d'une planification adoptée par la DAEC après consultation des
+fait l'objet d'une planification adoptée par la DIME après consultation des
 services et organes concernés.
 2
-En exécution de la planification, la DAEC ordonne les mesures d'assainissement nécessaires après consultation des services et organes concernés.
+En exécution de la planification, la DIME ordonne les mesures d'assainissement nécessaires après consultation des services et organes concernés.
 
 15
 
@@ -791,7 +794,7 @@ En exécution de la planification, la DAEC ordonne les mesures d'assainissement 
 
 Eaux – R
 
-Avant d'ordonner ces mesures, la DAEC entend le détenteur ou la détentrice
+Avant d'ordonner ces mesures, la DIME entend le détenteur ou la détentrice
 de l'installation et les organisations concernées en leur communiquant le projet de décision.
 4
 La décision d'assainissement est notifiée au détenteur ou à la détentrice de
@@ -912,7 +915,7 @@ Le requérant ou la requérante d'une extraction de matériaux du domaine public
 l'étendue de l'extraction, sur la destination des matériaux et, si nécessaire, sur
 le régime de charriage.
 2
-Les extractions doivent faire l'objet d'une notice d'impact sur l'environnement. Une dérogation à ce principe peut être accordée par la DAEC selon le
+Les extractions doivent faire l'objet d'une notice d'impact sur l'environnement. Une dérogation à ce principe peut être accordée par la DIME selon le
 type et l'importance du cours d'eau ainsi que selon la quantité de gravier à extraire.
 3
 Les dépotoirs ne sont pas soumis à cette obligation.
@@ -947,12 +950,12 @@ Les travaux pour lesquels une subvention est demandée ne peuvent pas
 commencer avant que la couverture des frais ne soit assurée.
 2
 La compétence d'octroyer les subventions jusqu'à 500'000 francs par projet
-est déléguée à la DAEC.
+est déléguée à la DIME.
 3
 Pour les projets d'aménagement de cours d'eau, les exigences suivantes
 doivent être respectées pour avoir droit aux subventions:
-a) les investissements doivent être économiquement justifiés (rapport coût/
-avantage);
+a) les investissements doivent être économiquement justifiés (rapport
+coût/avantage);
 b) la qualité écologique des cours d'eau doit être améliorée ou, à défaut,
 maintenue;
 c) la solution technique doit répondre aux standards actuels et combler
@@ -1025,7 +1028,7 @@ Art. 63
 Subventions complémentaires (art. 48 et 49 LCEaux)
 1
 Le taux de la subvention complémentaire pour les travaux d'aménagement
-de cours d'eau en région de montagne est de 5 %. La DAEC délimite le périmètre concerné. A défaut, la région de montagne est fixée selon les limites
+de cours d'eau en région de montagne est de 5 %. La DIME délimite le périmètre concerné. A défaut, la région de montagne est fixée selon les limites
 des zones agricoles définies par l'Office fédéral de l'agriculture.
 2
 Le taux de la subvention complémentaire pour les travaux d'aménagement
@@ -1338,6 +1341,21 @@ Elément touché
 14.12.2021
 14.12.2021
 14.12.2021
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Acte
 Art. 11a
@@ -1360,6 +1378,21 @@ Art. 33 al. 1
 Art. 34 al. 1
 Art. 34 al. 2
 Art. 68 al. 1, c)
+Art. 2
+Art. 2 al. 1
+Art. 3 al. 2
+Art. 10 al. 1, b)
+Art. 14 al. 2
+Art. 14 al. 4
+Art. 44 al. 5
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 58 al. 2
+Art. 60 al. 2
+Art. 63 al. 1
 
 Type de
 modification
@@ -1384,6 +1417,21 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1408,31 +1456,31 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2011
+01.02.2022
+01.02.2022
+01.02.2022
 01.05.2016
-01.05.2016
-01.01.2015
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.04.2019
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2022
-01.01.2015
-01.01.2015
 
 Source (ROF depuis 2002)
 
@@ -1457,13 +1505,62 @@ Source (ROF depuis 2002)
 2021_186
 2021_186
 2021_186
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2
+Art. 2 al. 1
+Art. 3 al. 2
 Art. 4
+
+Type de
+modification
+acte de base
+titre modifié
+modifié
+modifié
+modifié
+
+Adoption
+21.06.2011
+01.04.2022
+01.04.2022
+01.04.2022
+12.09.2016
+
+26
+
+2011_061
+2022_045
+2022_045
+2022_045
+2016_111
+
+812.11
+
+Eaux – R
+Elément touché
 Art. 5
+Art. 10 al. 1, b)
 Art. 11a
+Art. 14 al. 2
+Art. 14 al. 4
 Art. 25 al. 1
 Art. 26 al. 1
 Art. 26 al. 2
@@ -1472,20 +1569,29 @@ Art. 33 al. 1
 Art. 34 al. 1
 Art. 34 al. 2
 Art. 42 al. 3
+Art. 44 al. 5
 Art. 48
+Art. 49 al. 1
+Art. 49 al. 2
+Art. 50 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
 Art. 52
 Art. 55
 Art. 57
+Art. 58 al. 2
 Art. 60
+Art. 60 al. 2
+Art. 63 al. 1
 Art. 68 al. 1, c)
 Art. 69a
 Section A1
+Art. A1-1
 
 Type de
 modification
-acte de base
-modifié
 abrogé
+modifié
 introduit
 modifié
 modifié
@@ -1501,14 +1607,27 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 introduit
 
 Adoption
-21.06.2011
 12.09.2016
-12.09.2016
+01.04.2022
 15.12.2014
+01.04.2022
+01.04.2022
 14.12.2021
 14.12.2021
 14.12.2021
@@ -1517,21 +1636,67 @@ Adoption
 14.12.2021
 14.12.2021
 02.04.2019
+01.04.2022
+12.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 12.09.2016
 12.09.2016
 12.09.2016
+01.04.2022
 12.09.2016
-12.09.2016
+01.04.2022
+01.04.2022
 14.12.2021
 15.12.2014
 15.12.2014
+15.12.2014
 
-26
+27
 
-2011_061
+Entrée en
+vigueur
+01.05.2016
+01.02.2022
+01.01.2015
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2019
+01.02.2022
+01.05.2016
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.05.2016
+01.05.2016
+01.05.2016
+01.02.2022
+01.05.2016
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2015
+01.01.2015
+01.01.2015
+
+Source (ROF depuis 2002)
 2016_111
-2016_111
+2022_045
 2014_110
+2022_045
+2022_045
 2021_186
 2021_186
 2021_186
@@ -1540,33 +1705,21 @@ Adoption
 2021_186
 2021_186
 2019_023
+2022_045
+2016_111
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 2016_111
 2016_111
 2016_111
+2022_045
 2016_111
-2016_111
+2022_045
+2022_045
 2021_186
 2014_110
 2014_110
-
-812.11
-
-Eaux – R
-Elément touché
-Art. A1-1
-
-Type de
-modification
-introduit
-
-Adoption
-15.12.2014
-
-27
-
-Entrée en
-vigueur
-01.01.2015
-
-Source (ROF depuis 2002)
 2014_110

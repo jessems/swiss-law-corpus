@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "812.11"
 title: "Gewässerreglement"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211668/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5865"
 format: "pdf"
 ---
 
 812.11
 Gewässerreglement (GewR)
-vom 21.06.2011 (Fassung in Kraft getreten am 01.01.2022)
+vom 21.06.2011 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 24. Januar 1991 über den Schutz der
@@ -39,10 +39,13 @@ Die Gewässerbewirtschaftung folgt den Grundsätzen der nachhaltigen Entwicklung
 Vollzugsorgane
 
 Art. 2
-Raumplanungs-, Umwelt- und Baudirektion
+
+Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt
 1
-Die Raumplanungs-, Umwelt- und Baudirektion (RUBD) führt alle Aufgaben aus, die nicht ausdrücklich einem anderen Vollzugsorgan übertragen
-werden.
+Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
+(RIMU) führt alle Aufgaben aus, die nicht ausdrücklich einem anderen
+Vollzugsorgan übertragen werden.
 
 1
 
@@ -64,7 +67,7 @@ d) die Organisation der Gewässerschutzpolizei (Art. 49 GSchG).
 2
 Sie setzt sich zusammen aus Vertreterinnen und Vertretern der von der
 Gewässerbewirtschaftung betroffenen Dienststellen und Organe; den Vorsitz
-hat die Vertreterin oder der Vertreter der RUBD.
+hat die Vertreterin oder der Vertreter der RIMU.
 Art. 4
 Amt für Umwelt
 1
@@ -92,7 +95,6 @@ Es ist in Zusammenarbeit mit anderen Stellen für die Gewässerschutzpolizei
 (Art. 49 GSchG) zuständig.
 6
 Es ist befugt, Verstösse bei der Staatsanwaltschaft anzuzeigen.
-
 2
 
 812.11
@@ -208,7 +210,7 @@ Verfügungen nach Massgabe des Bundesrechts – Zuständigkeit
 Zuständig für die Verfügung ist:
 a) die Direktion der Institutionen und der Land- und Forstwirtschaft in den
 Fällen nach Artikel 9 Abs. 1 Bst. f–h;
-b) die RUBD in allen anderen Fällen.
+b) die RIMU in allen anderen Fällen.
 1.3
 
 Planung
@@ -268,14 +270,14 @@ Verfahren für die Sanierung einer Anlage oder Einrichtung
 Ist eine Sanierung einer Anlage oder Einrichtung nach Artikel 14 GewG nötig, so unterbreitet die Inhaberin oder der Inhaber der Gemeinde und dem
 AfU innerhalb kurzer Frist ein Sanierungsprojekt zur Prüfung.
 2
-Falls das Projekt vom AfU genehmigt wird oder die Inhaberin beziehungsweise der Inhaber kein Sanierungsprojekt unterbreitet, erlässt die RUBD eine
+Falls das Projekt vom AfU genehmigt wird oder die Inhaberin beziehungsweise der Inhaber kein Sanierungsprojekt unterbreitet, erlässt die RIMU eine
 Sanierungsverfügung.
 3
 Die Sanierungsverfügung wird der Inhaberin oder dem Inhaber der Anlage
 zugestellt und nötigenfalls im Amtsblatt veröffentlicht.
 4
 Führt die Inhaberin oder der Inhaber die Sanierung nicht aus, lässt sie die
-RUBD auf deren bzw. dessen Kosten ausführen.
+RIMU auf deren bzw. dessen Kosten ausführen.
 5
 Solange die Sanierung nicht verwirklicht wurde, muss die Inhaberin oder
 der Inhaber alle Massnahmen ergreifen, die für die Einhaltung der Vorschriften im Bereich des Gewässerschutzes nötig sind.
@@ -687,7 +689,7 @@ einen Arbeitnehmer oder eine Hilfskraft verursacht, so gehen die Einsatzkosten z
 5
 Ist die Störerin oder der Störer unbekannt oder zahlungsunfähig, konnte der
 Ursprung nicht präzise einer Gemeinde zugeordnet werden und können sich
-die Gemeinden nicht einigen, so erlässt die RUBD eine Verfügung, in der die
+die Gemeinden nicht einigen, so erlässt die RIMU eine Verfügung, in der die
 Kosten angemessen unter den betroffenen Gemeinden aufgeteilt werden.
 Art. 45
 
@@ -771,10 +773,10 @@ Art. 49
 Sanierung der bestehenden Wasserentnahmen
 1
 Die Sanierung der bestehenden Wasserentnahmen nach den Artikeln 80–83
-GSchG wird von der RUBD nach Anhörung der betroffenen Dienststellen
+GSchG wird von der RIMU nach Anhörung der betroffenen Dienststellen
 und Organe verfügt.
 2
-Bevor die RUBD die Sanierungsmassnahmen verfügt, hört sie die Nutzniesserin oder den Nutzniesser der Bewilligung zur Wasserentnahme und die im
+Bevor die RIMU die Sanierungsmassnahmen verfügt, hört sie die Nutzniesserin oder den Nutzniesser der Bewilligung zur Wasserentnahme und die im
 Bereich des Gewässerschutzes tätigen Organisationen an und übermittelt ihnen den Verfügungsentwurf.
 3
 Die Sanierungsverfügung wird der Nutzniesserin oder dem Nutzniesser der
@@ -783,13 +785,13 @@ Art. 50
 Sanierung bei Schwall und Sunk sowie des Geschiebehaushalts
 1
 Die Sanierung bei Schwall und Sunk sowie des Geschiebehaushalts (Art.
-83a GSchG) ist Gegenstand einer Planung, die die RUBD nach Anhörung der
+83a GSchG) ist Gegenstand einer Planung, die die RIMU nach Anhörung der
 betroffenen Dienststellen und Organe verabschiedet.
 2
-Die RUBD ordnet nach Anhörung der betroffenen Dienststellen und Organe
+Die RIMU ordnet nach Anhörung der betroffenen Dienststellen und Organe
 die zur Umsetzung der Planung erforderlichen Sanierungsmassnahmen an.
 3
-Bevor die RUBD die Sanierungsmassnahmen verfügt, hört sie die Inhaberin
+Bevor die RIMU die Sanierungsmassnahmen verfügt, hört sie die Inhaberin
 oder den Inhaber der Anlage und die betroffenen Organisationen an und
 übermittelt ihnen den Verfügungsentwurf.
 4
@@ -900,7 +902,6 @@ Dringliche Massnahmen (Art. 30 GewG)
 Die dringlichen Massnahmen bestehen in Räumungsarbeiten und in der
 Wiederinstandstellung der Schutzbauten während des Ereignisses sowie in
 Arbeiten zur schnellstmöglichen Behebung bestehender Sicherheitsmängel.
-
 18
 
 812.11
@@ -926,7 +927,7 @@ Wer ein Gesuch für eine Materialgewinnung aus öffentlichen Gewässern
 einreicht, muss genaue Angaben zu Standort, Volumen und Ausmass der Materialentnahmen, zur Bestimmung des Materials und gegebenenfalls zum Geschiebehaushalt machen.
 2
 Für eine Materialentnahme muss ein Kurzbericht zur Umweltverträglichkeit
-verfasst werden. Die RUBD kann je nach Art und Bedeutung des Fliessgewässers und Volumen der Materialentnahme einer Abweichung von diesem
+verfasst werden. Die RIMU kann je nach Art und Bedeutung des Fliessgewässers und Volumen der Materialentnahme einer Abweichung von diesem
 Grundsatz zustimmen.
 3
 Schlammsammler sind von dieser Pflicht ausgenommen.
@@ -959,7 +960,7 @@ in Angriff genommen werden, wenn deren Kostendeckung gewährleistet ist.
 
 Gewässerreglement
 
-Die RUBD entscheidet über die Gewährung von Beiträgen bis zu 500'000
+Die RIMU entscheidet über die Gewährung von Beiträgen bis zu 500'000
 Franken pro Projekt.
 3
 Damit ein Wasserbauprojekt Anrecht auf Beiträge gibt, müssen folgende
@@ -1036,7 +1037,7 @@ Art. 63
 Zusätzliche Subventionen (Art. 48 und 49 GewG)
 1
 Der Satz der zusätzlichen Subvention für Wasserbauarbeiten im Berggebiet
-beträgt 5 %. Die RUBD legt den Perimeter dieses Gebiets fest. Andernfalls
+beträgt 5 %. Die RIMU legt den Perimeter dieses Gebiets fest. Andernfalls
 wird das Berggebiet nach den vom Bundesamt für Landwirtschaft definierten
 landwirtschaftlichen Zonengrenzen festgelegt.
 2
@@ -1171,7 +1172,6 @@ Gewässerreglement
 g)
 
 h)
-
 i)
 
 der Beschluss vom 2. November 1982 über die Revision, die Instandstellung und die Ausserbetriebsetzung von Anlagen für die Lagerung,
@@ -1342,6 +1342,21 @@ Beschluss
 14.12.2021
 14.12.2021
 14.12.2021
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Berührtes Element
 Erlass
@@ -1365,6 +1380,21 @@ Art. 33 Abs. 1
 Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 68 Abs. 1, c)
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 2
+Art. 10 Abs. 1, b)
+Art. 14 Abs. 2
+Art. 14 Abs. 4
+Art. 44 Abs. 5
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
+Art. 58 Abs. 2
+Art. 60 Abs. 2
+Art. 63 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1388,6 +1418,21 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.07.2011
@@ -1411,6 +1456,21 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2011_061
@@ -1434,59 +1494,77 @@ Quelle (ASF seit 2002)
 2021_186
 2021_186
 2021_186
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 
 Inkrafttreten
 01.07.2011
+01.02.2022
+01.02.2022
+01.02.2022
 01.05.2016
 01.05.2016
-01.01.2015
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.04.2019
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2022
-01.01.2015
-01.01.2015
-01.01.2015
+01.02.2022
 
 Quelle (ASF seit 2002)
 2011_061
+2022_045
+2022_045
+2022_045
 2016_111
 2016_111
-2014_110
-2021_186
-2021_186
-2021_186
-2021_186
-2021_186
-2021_186
-2021_186
-2019_023
-2016_111
-2016_111
-2016_111
-2016_111
-2016_111
-2021_186
-2014_110
-2014_110
-2014_110
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 2
 Art. 4
 Art. 5
+Art. 10 Abs. 1, b)
+
+Änderungstyp
+Grunderlass
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+Beschluss
+21.06.2011
+01.04.2022
+01.04.2022
+01.04.2022
+12.09.2016
+12.09.2016
+01.04.2022
+
+27
+
+812.11
+
+Gewässerreglement
+Berührtes Element
 Art. 11a
+Art. 14 Abs. 2
+Art. 14 Abs. 4
 Art. 25 Abs. 1
 Art. 26 Abs. 1
 Art. 26 Abs. 2
@@ -1495,21 +1573,38 @@ Art. 33 Abs. 1
 Art. 34 Abs. 1
 Art. 34 Abs. 2
 Art. 42 Abs. 3
+Art. 44 Abs. 5
 Art. 48
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 50 Abs. 1
+Art. 50 Abs. 2
+Art. 50 Abs. 3
 Art. 52
 Art. 55
 Art. 57
+Art. 58 Abs. 2
 Art. 60
+Art. 60 Abs. 2
+Art. 63 Abs. 1
 Art. 68 Abs. 1, c)
 Art. 69a
 Abschnitt A1
 Art. A1-1
 
 Änderungstyp
-Grunderlass
-geändert
-aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1529,10 +1624,9 @@ eingefügt
 eingefügt
 
 Beschluss
-21.06.2011
-12.09.2016
-12.09.2016
 15.12.2014
+01.04.2022
+01.04.2022
 14.12.2021
 14.12.2021
 14.12.2021
@@ -1541,20 +1635,85 @@ Beschluss
 14.12.2021
 14.12.2021
 02.04.2019
+01.04.2022
+12.09.2016
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 12.09.2016
 12.09.2016
 12.09.2016
+01.04.2022
 12.09.2016
-12.09.2016
+01.04.2022
+01.04.2022
 14.12.2021
 15.12.2014
 15.12.2014
 15.12.2014
 
-27
-
-812.11
-
-Gewässerreglement
-
 28
+
+Inkrafttreten
+01.01.2015
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.04.2019
+01.02.2022
+01.05.2016
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.05.2016
+01.05.2016
+01.05.2016
+01.02.2022
+01.05.2016
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2015
+01.01.2015
+01.01.2015
+
+Quelle (ASF seit 2002)
+2014_110
+2022_045
+2022_045
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2021_186
+2019_023
+2022_045
+2016_111
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
+2016_111
+2016_111
+2016_111
+2022_045
+2016_111
+2022_045
+2022_045
+2021_186
+2014_110
+2014_110
+2014_110
