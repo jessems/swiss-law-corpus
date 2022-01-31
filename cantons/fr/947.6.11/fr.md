@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "947.6.11"
 title: "Verordnung über Waffen, Waffenzubehör und Munition"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/947.6.11/versions/5735/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/947.6.11/versions/7459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4531"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les armes, les accessoires d'armes et les munitions
 
-du 09.12.2002 (version entrée en vigueur le 01.01.2003)
+du 09.12.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -55,7 +55,7 @@ Arrête:
 
 ###### Art. 6 Disposition transitoire
 
-<sup>1</sup> Jusqu'à la réalisation définitive du transfert des tâches et compétences du Département de la police à la Police cantonale, les attributions de celle-ci sont exercées par la Direction de la sécurité et de la justice (ci-après: la Direction).
+<sup>1</sup> Jusqu'à la réalisation définitive du transfert des tâches et compétences du Département de la police à la Police cantonale, les attributions de celle-ci sont exercées par la Direction de la sécurité, de la justice et du sport (ci-après: la Direction).
 
 <sup>2</sup> La Police cantonale donne à la Direction son préavis sur les demandes d'autorisations et contrôle les locaux commerciaux des armuriers. Elle peut être chargée d'autres tâches par la Direction.
 
@@ -74,9 +74,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 09.12.2002 | Acte | acte de base | 01.01.2003 | 2002_143 |
+| 08.04.2022 | Art. 6 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.12.2002 | 01.01.2003 | 2002_143 |
+| Art. 6 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |

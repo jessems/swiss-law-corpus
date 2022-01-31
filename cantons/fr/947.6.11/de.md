@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "947.6.11"
 title: "Verordnung über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/947.6.11/versions/5735/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/947.6.11/versions/7459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4531"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über Waffen, Waffenzubehör und Munition
 
-vom 09.12.2002 (Fassung in Kraft getreten am 01.01.2003)
+vom 09.12.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -55,7 +55,7 @@ beschliesst:
 
 ###### Art. 6 Übergangsbestimmung
 
-<sup>1</sup> Bis zur endgültigen Übertragung der Aufgaben und Befugnisse des Polizeidepartements an die Kantonspolizei ist die Sicherheits- und Justizdirektion (die Direktion) dafür zuständig.
+<sup>1</sup> Bis zur endgültigen Übertragung der Aufgaben und Befugnisse des Polizeidepartements an die Kantonspolizei ist die Sicherheits-, Justiz- und Sportdirektion (die Direktion) dafür zuständig.
 
 <sup>2</sup> Die Kantonspolizei nimmt zuhanden der Direktion zu den Bewilligungsgesuchen Stellung und kontrolliert die Geschäftsräume der Waffenhändler. Sie kann von der Direktion mit weiteren Aufgaben betraut werden.
 
@@ -74,9 +74,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.12.2002 | Erlass | Grunderlass | 01.01.2003 | 2002_143 |
+| 08.04.2022 | Art. 6 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.12.2002 | 01.01.2003 | 2002_143 |
+| Art. 6 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
