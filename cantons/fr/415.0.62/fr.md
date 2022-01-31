@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.62"
 title: "Beschluss der das Statut des Lehrpersonals festsetzt, das in Sonderschulen der Gemeinden unterrichtet"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.62/versions/5188/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.62/versions/7302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5665"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant le statut des maîtres qui enseignent dans les classes spéciales relevant des communes
 
-du 13.07.1979 (version entrée en vigueur le 01.01.2003)
+du 13.07.1979 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,7 +45,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> Le personnel enseignant spécialisé des écoles citées à l'article premier est engagé par la Direction de l'instruction publique, de la culture et du sport, sur préavis du comité de gestion de l'école, de l'inspecteur scolaire concerné et, en ce qui concerne l'application des directives de l'Office fédéral des assurances sociales, de la Direction de la santé et des affaires sociales.
+<sup>1</sup> Le personnel enseignant spécialisé des écoles citées à l'article premier est engagé par la Direction de la formation et des affaires culturelles, sur préavis du comité de gestion de l'école, de l'inspecteur scolaire concerné et, en ce qui concerne l'application des directives de l'Office fédéral des assurances sociales, de la Direction de la santé et des affaires sociales.
 
 <sup>2</sup> Il fait partie du corps enseignant primaire aux statuts et obligations duquel il est soumis, sous réserve d'une classification des fonctions qui lui est propre.
 
@@ -53,7 +53,7 @@ Arrête:
 
 <sup>1</sup> Pour être engagé, le personnel enseignant spécialisé doit, toutes les autres conditions étant remplies, être détenteur du diplôme de capacité pour l'enseignement spécialisé ou, pour les maîtres qui ont achevé leur formation avant 1975, du diplôme de pédagogie curative, délivré par l'Institut de pédagogie curative de l'Université de Fribourg.
 
-<sup>2</sup> Les autres diplômes peuvent faire l'objet d'un examen en vue de leur reconnaître l'équivalence. La Direction de l'instruction publique, de la culture et du sport décide, sur préavis de l'inspecteur scolaire concerné et d'experts.
+<sup>2</sup> Les autres diplômes peuvent faire l'objet d'un examen en vue de leur reconnaître l'équivalence. La Direction de la formation et des affaires culturelles décide, sur préavis de l'inspecteur scolaire concerné et d'experts.
 
 ###### Art. 4
 
@@ -73,6 +73,8 @@ BL/AGS 1979 f 158 / d 163
 | 28.01.2003 | Art. 2 | modifié | 01.01.2003 | 2003_027 |
 | 28.01.2003 | Art. 3 | modifié | 01.01.2003 | 2003_027 |
 | 04.02.2003 | Art. 3 | modifié | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 3 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -82,5 +84,7 @@ BL/AGS 1979 f 158 / d 163
 | Préambule | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | modifié | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 3 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 3 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |

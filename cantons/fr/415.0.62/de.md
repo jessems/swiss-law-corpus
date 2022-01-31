@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.0.62"
 title: "Beschluss der das Statut des Lehrpersonals festsetzt, das in Sonderschulen der Gemeinden unterrichtet"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.62/versions/5188/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.62/versions/7302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5665"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss der das Statut des Lehrpersonals festsetzt, das in Sonderschulen der Gemeinden unterrichtet
 
-vom 13.07.1979 (Fassung in Kraft getreten am 01.01.2003)
+vom 13.07.1979 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Das Lehrpersonal der in Artikel 1 erwähnten Sonderschulen wird von der Direktion für Erziehung, Kultur und Sport angestellt, nach Einholen des Gutachtens des Schulvorstandes, des Schulinspektors und der Direktion für Gesundheit und Soziales, gemäss Anwendung der Verordnungen des Bundesamtes für Sozialversicherung.
+<sup>1</sup> Das Lehrpersonal der in Artikel 1 erwähnten Sonderschulen wird von der Direktion für Bildung und kulturelle Angelegenheiten angestellt, nach Einholen des Gutachtens des Schulvorstandes, des Schulinspektors und der Direktion für Gesundheit und Soziales, gemäss Anwendung der Verordnungen des Bundesamtes für Sozialversicherung.
 
 <sup>2</sup> Es gehört zum Lehrpersonal der Primarschulen. Unter Vorbehalt einer eigenen Einreihung der Funktion hat es dessen Statut und Pflichten.
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Um angestellt zu werden, müssen die Sonderschullehrer nebst den anderen Erfordernissen im Besitze eines Diploms für Sonderschulunterricht sein oder, sofern die Lehrpersonen ihre Ausbildung vor 1975 vollendet haben, eines Diploms in Heilpädagogik, das vom Heilpädagogischen Institut der Universität Freiburg verliehen wird.
 
-<sup>2</sup> Die andern Diplome können hinsichtlich einer Anerkennung der Gleichwertigkeit überprüft werden. Die Direktion für Erziehung, Kultur und Sport entscheidet, nach Anhören des zuständigen Schulinspektors und von Experten.
+<sup>2</sup> Die andern Diplome können hinsichtlich einer Anerkennung der Gleichwertigkeit überprüft werden. Die Direktion für Bildung und kulturelle Angelegenheiten entscheidet, nach Anhören des zuständigen Schulinspektors und von Experten.
 
 ###### Art. 4
 
@@ -73,6 +73,8 @@ BL/AGS 1979 f 158 / d 163
 | 28.01.2003 | Art. 2 | geändert | 01.01.2003 | 2003_027 |
 | 28.01.2003 | Art. 3 | geändert | 01.01.2003 | 2003_027 |
 | 04.02.2003 | Art. 3 | geändert | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 3 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -82,5 +84,7 @@ BL/AGS 1979 f 158 / d 163
 | Ingress | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
+| Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 3 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 3 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
