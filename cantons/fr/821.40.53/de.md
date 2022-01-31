@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/7041/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/7412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels
 
-vom 16.11.2020 (Fassung in Kraft getreten am 01.01.2022)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Zu diesem Zweck wird ein Betrag von 2'000'000 Franken bereitgestellt. Dieser Betrag deckt die Kosten des staatlichen Beitrags an die Gutscheine sowie die Verwaltungs- und Betriebskosten der Online-Plattform.
 
-<sup>2</sup> Für die Weiterentwicklung der Online-Plattform wird ab dem 1. Januar 2022 ein zusätzlicher einmaliger Betrag von 160'000 Franken bereitgestellt. Er wird dem Betrag von 1'000'000 Franken entnommen, der ursprünglich für die Massnahme Nr.° 21 des Wiederankurbelungsplans vorgesehen war. Die Direktion der Institutionen und der Land- und Forstwirtschaft und die Volkswirtschaftsdirektion entscheiden über die Art der Unterstützung.
+<sup>2</sup> Für die Weiterentwicklung der Online-Plattform wird ab dem 1. Januar 2022 ein zusätzlicher einmaliger Betrag von 160'000 Franken bereitgestellt. Er wird dem Betrag von 1'000'000 Franken entnommen, der ursprünglich für die Massnahme Nr. 21 des Wiederankurbelungsplans vorgesehen war. Die Direktion der Institutionen und der Land- und Forstwirtschaft und die Volkswirtschafts- und Berufsbildungsdirektion entscheiden über die Art der Unterstützung.
 
 <sup>3</sup> Die erwähnten Beträge sind Teil der Massnahme zur Unterstützung der Wiederaufnahme von touristischen Veranstaltungen und des lokalen Handels (Art. 3 Abs. 3 des Dekrets vom 13. Oktober 2020 zum Wiederankurbelungsplan).
 
@@ -111,12 +111,14 @@ beschliesst:
 | 20.04.2021 | Art. 5 Abs. 3 | aufgehoben | 01.05.2021 | 2021_047 |
 | 20.04.2021 | Art. 8 Abs. 1 | geändert | 01.05.2021 | 2021_047 |
 | 14.12.2021 | Art. 6 Abs. 2 | geändert | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.11.2020 | 24.11.2020 | 2020_158 |
+| Art. 2 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 5 Abs. 1 | geändert | 20.04.2021 | 01.05.2021 | 2021_047 |
 | Art. 5 Abs. 3 | aufgehoben | 20.04.2021 | 01.05.2021 | 2021_047 |
 | Art. 6 Abs. 2 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
