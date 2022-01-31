@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/27352/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
 
 481.4.11
 Ordonnance concernant le Conservatoire
-du 07.09.2004 (version entrée en vigueur le 01.09.2016)
+du 07.09.2004 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 octobre 1991 sur les institutions culturelles de l'Etat (LICE);
@@ -40,8 +40,9 @@ et administrative de l'école, organise et surveille l'enseignement.
 2
 Il ou elle prépare les affaires à traiter par la commission.
 3
-Le directeur ou la directrice est engagé-e par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) et est subordonné-e au
-Service de la culture (ci-après: le Service).
+Le directeur ou la directrice est engagé-e par la Direction de la formation et
+des affaires culturelles (ci-après: la Direction) et est subordonné-e au Service
+de la culture (ci-après: le Service).
 Art. 4
 Commission – Composition
 1
@@ -102,7 +103,7 @@ Art. 7
 Commission – Bureau
 1
 Le bureau de la commission est formé du président ou de la présidente, du
-vice-président ou de la vice-présidente et de trois autres membres de la commission désignés par celle-ci. Le directeur ou la directrice et la personne représentant la Direction peuvent assister aux séances avec voix consultative.
+vice-président ou de la vice-présidente et de trois autres membres de la commission désignés par celle-ci. Le directeur ou la directrice et la personne re présentant la Direction peuvent assister aux séances avec voix consultative.
 2
 Le bureau examine préalablement les affaires à traiter par la commission et
 lui fait des propositions.
@@ -332,12 +333,15 @@ d'un point d'enseignement décentralisé, en collaboration avec le Conservatoire
 2
 Il ou elle participe aux séances d'information et de coordination convoquées
 par le directeur ou la directrice.
-2.3 Elèves
+2.3
+
+Elèves
+
 Art. 26
 Inscription
 1
 Tout nouveau ou toute nouvelle élève s'inscrit pour une année scolaire dans
-les délais fixés par le Conservatoire. Sauf avis écrit de sa part, l'élève est automatiquement réinscrit-e l'année scolaire suivante.
+les délais fixés par le Conservatoire. Sauf avis écrit de sa part, l'élève est au tomatiquement réinscrit-e l'année scolaire suivante.
 
 7
 
@@ -412,15 +416,14 @@ Statut
 Les professeur-e-s sont engagés par la Direction.
 2
 Ils sont soumis à la législation sur le personnel de l'Etat ainsi qu'aux prescriptions réglementaires relatives au personnel enseignant de la Direction de
-l'instruction publique, de la culture et du sport, sous réserve des dispositions
-particulières de la présente ordonnance.
+la formation et des affaires culturelles, sous réserve des dispositions particulières de la présente ordonnance.
 Art. 31
 
 Attributions des chef-fe-s de service et délégation de compétences
 1
 Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1, 68
 al. 1 let. a, 76 al. 1, 79 al. 2 et 123 al. 2 du règlement du 17 décembre 2002
-du personnel de l'Etat (RPers) sont exercées par le directeur ou la directrice
+du personnel de l'Etat (RPers) 3) sont exercées par le directeur ou la directrice
 du Conservatoire.
 2
 Les autres attributions dévolues aux chef-fe-s de service par le RPers sont
@@ -437,6 +440,10 @@ rendre dans des points d'enseignement décentralisés.
 2
 L'indemnisation se fait par le versement d'une indemnité de transport.
 
+3)
+
+RSF 122.70.11
+
 9
 
 481.4.11
@@ -444,7 +451,9 @@ L'indemnisation se fait par le versement d'une indemnité de transport.
 Conservatoire – O
 
 L'indemnité de transport est calculée selon l'article 38 du règlement du 6
-juillet 2004 relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport (RPens) et sur la base du nombre de kilomètres parcourus en sus de ceux qui sont compris entre le domicile de l'enseignant ou de l'enseignante et son lieu d'engagement.
+juillet 2004 relatif au personnel enseignant de la Direction de la formation et
+des affaires culturelles (RPens) 4) et sur la base du nombre de kilomètres parcourus en sus de ceux qui sont compris entre le domicile de l'enseignant ou
+de l'enseignante et son lieu d'engagement.
 3
 
 3
@@ -481,6 +490,10 @@ Financement – Notion de jeune élève
 Est considérée comme jeune élève d'une commune toute personne âgée de
 moins de 18 ans révolus, domiciliée sur son territoire et inscrite comme élève
 au Conservatoire.
+
+4)
+
+RSF 415.0.11
 
 10
 
@@ -593,7 +606,7 @@ Le directeur ou la directrice demande aux professeur-e-s ou aux doyens ou
 doyennes de se déterminer sans délai sur la réclamation.
 5
 Le directeur ou la directrice mène la procédure avec célérité et statue à bref
-délai. Il ou elle établit les faits sans être limité-e par le contenu de la réclamation; il ou elle entend l'élève concerné-e et ses parents s'il ou si elle est mi neur-e ou si les circonstances le justifient. Il ou elle tient un procès-verbal de
+délai. Il ou elle établit les faits sans être limité-e par le contenu de la réclama tion; il ou elle entend l'élève concerné-e et ses parents s'il ou si elle est mi neur-e ou si les circonstances le justifient. Il ou elle tient un procès-verbal de
 l'ensemble des opérations de procédure.
 6
 La décision sur réclamation est rendue par écrit; elle est brièvement motivée. Lorsqu'elle donne entièrement satisfaction à l'auteur-e de la réclamation,
@@ -674,8 +687,7 @@ titre final de leur filière.
 Art. 76
 Modification
 1
-Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport (RPens; RSF 415.0.11)
-est modifié comme il suit:
+Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de la formation et des affaires culturelles (RPens; RSF 415.0.11) est modifié comme il suit:
 ...
 
 14
@@ -743,6 +755,10 @@ Elément touché
 30.08.2016
 30.08.2016
 30.08.2016
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Acte
 Art. 40-42
@@ -783,6 +799,10 @@ Art. 14
 Art. 16
 Art. 19
 Art. 64
+Art. 3 al. 3
+Art. 30 al. 2
+Art. 33 al. 3
+Art. 76 al. 1
 
 Type de
 modification
@@ -825,6 +845,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+
+16
 
 Entrée en
 vigueur
@@ -840,10 +866,10 @@ vigueur
 01.09.2009
 01.09.2009
 01.09.2009
-01.09.2010
 01.09.2009
 01.09.2010
 01.09.2009
+01.09.2010
 01.09.2009
 01.09.2009
 01.09.2009
@@ -867,16 +893,12 @@ vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.09.2004
-01.09.2009
-
-Source (ROF depuis 2002)
-
 2004_100
 2006_094
 2008_001
@@ -916,31 +938,20 @@ Source (ROF depuis 2002)
 2016_107
 2016_107
 2016_107
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1
-
-Type de
-modification
-acte de base
-modifié
-
-Adoption
-07.09.2004
-18.08.2009
-
-16
-
-2004_100
-2009_087
+2022_026
+2022_026
+2022_026
+2022_026
 
 481.4.11
 
 Conservatoire – O
+Tableau des modifications – Par article
 Elément touché
+Acte
+Art. 1
 Art. 2
+Art. 3 al. 3
 Section 2
 Art. 8
 Art. 9
@@ -965,6 +976,8 @@ Art. 26a
 Art. 26b
 Art. 26c
 Art. 29
+Art. 30 al. 2
+Art. 33 al. 3
 Art. 34–39
 Art. 40-42
 Art. 40-42
@@ -977,10 +990,14 @@ Art. 67
 Art. 68
 Art. 70
 Art. 75
+Art. 76 al. 1
 
 Type de
 modification
+acte de base
+modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1005,10 +1022,13 @@ modifié
 introduit
 introduit
 modifié
+modifié
+modifié
 abrogé
 modifié
 abrogé
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1019,7 +1039,10 @@ modifié
 modifié
 
 Adoption
+07.09.2004
 18.08.2009
+18.08.2009
+04.03.2022
 18.08.2009
 18.08.2009
 18.08.2009
@@ -1044,6 +1067,8 @@ Adoption
 18.08.2009
 18.08.2009
 18.08.2009
+04.03.2022
+04.03.2022
 18.08.2009
 19.09.2006
 18.08.2009
@@ -1056,12 +1081,16 @@ Adoption
 03.11.2008
 08.01.2008
 18.08.2009
+04.03.2022
 
 17
 
 Entrée en
 vigueur
+01.09.2004
 01.09.2009
+01.09.2009
+01.02.2022
 01.09.2009
 01.09.2009
 01.09.2009
@@ -1086,6 +1115,8 @@ vigueur
 01.09.2009
 01.09.2009
 01.09.2009
+01.02.2022
+01.02.2022
 01.09.2009
 01.09.2006
 01.09.2009
@@ -1098,9 +1129,13 @@ vigueur
 01.01.2009
 01.01.2008
 01.09.2009
+01.02.2022
 
 Source (ROF depuis 2002)
+2004_100
 2009_087
+2009_087
+2022_026
 2009_087
 2009_087
 2009_087
@@ -1125,6 +1160,8 @@ Source (ROF depuis 2002)
 2009_087
 2009_087
 2009_087
+2022_026
+2022_026
 2009_087
 2006_094
 2009_087
@@ -1137,3 +1174,4 @@ Source (ROF depuis 2002)
 2008_123
 2008_001
 2009_087
+2022_026

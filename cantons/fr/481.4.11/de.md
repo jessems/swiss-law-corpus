@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/27352/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "pdf"
 ---
 
 481.4.11
 Verordnung über das Konservatorium
-vom 07.09.2004 (Fassung in Kraft getreten am 01.09.2016)
+vom 07.09.2004 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen Institutionen des Staates (KISG);
@@ -44,8 +44,9 @@ den Unterricht.
 Sie oder er bereitet die Geschäfte vor, die von der Kommission behandelt
 werden.
 3
-Die Direktorin oder der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die Direktion) angestellt und untersteht dem Amt für Kultur
-(das Amt).
+Die Direktorin oder der Direktor wird von der Direktion für Bildung und
+kulturelle Angelegenheiten (die Direktion) angestellt und untersteht dem Amt
+für Kultur (das Amt).
 Art. 4
 Kommission – Zusammensetzung
 1
@@ -242,8 +243,7 @@ Die Unterrichtsjahre vor dem vollendeten 10. Altersjahr zählen halb.
 3
 Die Direktorin oder der Direktor kann ausnahmsweise ein Überschreiten der
 maximalen Ausbildungsdauer bewilligen, wenn besondere Umstände dies
-rechtfertigen. Wer in den Genuss einer solchen Bewilligung kommt, muss
-eine Zusatzgebühr nach Artikel 63 Abs. 4 dieser Verordnung bezahlen.
+rechtfertigen. Wer in den Genuss einer solchen Bewilligung kommt, muss eine Zusatzgebühr nach Artikel 63 Abs. 4 dieser Verordnung bezahlen.
 1)
 2)
 
@@ -333,7 +333,10 @@ Die oder der örtliche Verantwortliche ist in Zusammenarbeit mit dem Konservator
 2
 Sie oder er nimmt an den Informations- und Koordinationssitzungen teil, die
 von der Direktorin oder vom Direktor einberufen werden.
-2.3 Schülerinnen und Schüler
+2.3
+
+Schülerinnen und Schüler
+
 Art. 26
 Einschreibung
 1
@@ -415,14 +418,13 @@ Dienstverhältnis
 1
 Die Dozentinnen und Dozenten werden von der Direktion angestellt.
 2
-Sie unterstehen der Gesetzgebung über das Dienstverhältnis des Staatspersonals sowie den besonderen reglementarischen Bestimmungen für das Lehrpersonal der Direktion für Erziehung, Kultur und Sport. Vorbehalten bleiben
-die besonderen Bestimmungen dieser Verordnung.
+Sie unterstehen der Gesetzgebung über das Dienstverhältnis des Staatspersonals sowie den besonderen reglementarischen Bestimmungen für das Lehrpersonal der Direktion für Bildung und kulturelle Angelegenheiten. Vorbehalten bleiben die besonderen Bestimmungen dieser Verordnung.
 Art. 31
 
 Befugnisse der Dienstchefinnen und Dienstchefs und Kompetenzübertragung
 1
 Die Kompetenzen der Dienstchefinnen und Dienstchefs nach den Artikeln
-67 Abs. 1, 68 Abs. 1 Bst. a, 76 Abs. 1, 79 Abs. 2 und 123 Abs. 2 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR) werden von
+67 Abs. 1, 68 Abs. 1 Bst. a, 76 Abs. 1, 79 Abs. 2 und 123 Abs. 2 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR) 3) werden von
 der Direktorin oder vom Direktor ausgeübt.
 2
 Die übrigen den Dienstchefinnen und Dienstchefs vom StPR übertragenen
@@ -431,6 +433,17 @@ Art. 32
 Wöchentliche Unterrichtseinheiten der Lehrpersonen
 1
 Ein Vollpensum umfasst 26 Lektionen pro Woche.
+
+3)
+
+SGF 122.70.11
+
+9
+
+481.4.11
+
+Konservatorium – V
+
 Art. 33
 Fahrt zum Arbeitsort
 1
@@ -438,16 +451,10 @@ Die Dozentinnen und Dozenten werden für die Fahrten an die dezentralen
 Unterrichtsorte entschädigt.
 2
 Die Entschädigung besteht in einer Vergütung der Fahrkosten.
-9
-
-481.4.11
-
-Konservatorium – V
-
-Die Berechnung der Fahrkostenvergütung erfolgt nach Artikel 38 des Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht (LPR), und aufgrund der zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der Dozentinnen und Dozenten
-und ihrem Arbeitsort.
 3
-
+Die Berechnung der Fahrkostenvergütung erfolgt nach Artikel 38 des Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht (LPR) 4), und aufgrund der
+zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der Dozentinnen
+und Dozenten und ihrem Arbeitsort.
 3
 
 Musikhochschule (MHS)
@@ -477,12 +484,10 @@ Die Raummiete für einen dezentralen Unterrichtsort, die Heizungs-, Beleuchtungs
 oder des Gemeindeverbands des Unterrichtsorts.
 3
 Werden Räume im Sinne von Artikel 33 Abs. 3 KISG eigens für den Musikunterricht erstellt oder eingerichtet, so bedürfen diese Arbeiten der vorgängigen Bewilligung durch die Direktion.
-Art. 60
-Finanzierung – Junge Schülerinnen und Schüler
-1
-Als junge Schülerinnen und Schüler einer Gemeinde gelten Personen, die
-das 18. Altersjahr noch nicht vollendet haben, auf dem Gemeindegebiet
-wohnhaft und am Konservatorium eingeschrieben sind.
+
+4)
+
+SGF 415.0.11
 
 10
 
@@ -490,6 +495,12 @@ wohnhaft und am Konservatorium eingeschrieben sind.
 
 Konservatorium – V
 
+Art. 60
+Finanzierung – Junge Schülerinnen und Schüler
+1
+Als junge Schülerinnen und Schüler einer Gemeinde gelten Personen, die
+das 18. Altersjahr noch nicht vollendet haben, auf dem Gemeindegebiet
+wohnhaft und am Konservatorium eingeschrieben sind.
 Art. 61
 Finanzierung – Rechnungseinheit
 1
@@ -530,29 +541,27 @@ Den Schülerinnen und Schülern, die wegen ärztlich bestätigter Krankheit
 fehlen, werden die Kursgebühren ab der siebten verpassten Woche zurückerstattet; den Schülerinnen und Schülern, deren Lehrerin oder Lehrer abwesend
 ist, werden die Kursgebühren ab der zweiten Woche zurückerstattet, wenn
 keine Stellvertretung eingerichtet wurde.
-3
-Die Rückerstattung der Gebühren wird vom Konservatorium auf Antrag der
-betroffenen Schülerinnen und Schüler gewährt. Der Antrag muss eingereicht
-werden, sobald die Schülerin oder der Schüler von einem Rückerstattungsgrund Kenntnis hat.
-
 11
 
 481.4.11
 
 Konservatorium – V
 
+Die Rückerstattung der Gebühren wird vom Konservatorium auf Antrag der
+betroffenen Schülerinnen und Schüler gewährt. Der Antrag muss eingereicht
+werden, sobald die Schülerin oder der Schüler von einem Rückerstattungsgrund Kenntnis hat.
+3
+
 Art. 65
 Zusatzgebühren – Erwachsene Schülerinnen und Schüler
 1
-Schülerinnen und Schüler, die das 18. Altersjahr vollendet haben, zahlen
-eine zusätzliche Semestergebühr, die in einer Verordnung festgelegt wird.
+Schülerinnen und Schüler, die das 18. Altersjahr vollendet haben, zahlen eine zusätzliche Semestergebühr, die in einer Verordnung festgelegt wird.
 2
 Ausgenommen von dieser Zusatzgebühr sind Auszubildende bis zur Vollendung des 25. Altersjahres, die eine Legitimationskarte vorweisen.
 Art. 66
 Zusatzgebühren – Ausserkantonale Schülerinnen und Schüler
 1
-Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons, zahlen
-eine zusätzliche Semestergebühr, die in einer Verordnung festgelegt wird. Sie
+Schülerinnen und Schüler mit Wohnsitz ausserhalb des Kantons, zahlen eine zusätzliche Semestergebühr, die in einer Verordnung festgelegt wird. Sie
 ist zusätzlich zu der in Artikel 65 vorgesehenen Gebühr zu entrichten.
 2
 Ausgenommen von dieser Zusatzgebühr sind Schülerinnen und Schüler, die
@@ -567,6 +576,13 @@ Besucht ein Aktivmitglied einer Musikgesellschaft des Kantons am Konservatorium 
 3
 Auf Antrag der Direktorin oder des Direktors kann die Direktion verdienstvollen Schülerinnen und Schülern in schwierigen finanziellen Verhältnissen
 die Kursgebühren ermässigen.
+
+12
+
+481.4.11
+
+Konservatorium – V
+
 5
 
 Rechtsmittel
@@ -584,13 +600,7 @@ Schülerinnen und Schüler können nur mit dem Einverständnis ihrer Eltern
 Einsprache erheben.
 2
 …
-
-12
-
-481.4.11
-
-Konservatorium – V
-
+3
 Die Einsprache muss eine kurze Darstellung des Sachverhalts und eine Begründung sowie Rechtsbegehren enthalten.
 4
 Die Direktorin oder der Direktor fordert die Dozentinnen und Dozenten und
@@ -601,8 +611,6 @@ Umstände es rechtfertigen, ihre Eltern an. Sie oder er hält alle Verfahrenssch
 6
 Der Einspracheentscheid erfolgt schriftlich; er enthält eine kurze Begründung. Wenn der Entscheid den Begehren der Einsprecherin oder des Einsprechers voll entspricht und keine Partei eine Begründung verlangt, kann die Direktorin oder der Direktor auf eine Begründung des Entscheids verzichten
 oder ihn nur mündlich begründen.
-3
-
 Art. 69
 
 Entscheide über die Stellung der Schülerinnen und Schüler –
@@ -613,6 +621,13 @@ einer Schülerin oder eines Schülers beeinträchtigt oder zu beeinträchtigen
 vermag, insbesondere die Entscheide über einen Ausschluss oder Disziplinarstrafen, können die Eltern und die Schülerin oder der Schüler innert 10 Tagen
 bei der Direktion Beschwerde einreichen. Minderjährige Schülerinnen und
 Schüler können nur mit dem Einverständnis der Eltern Beschwerde einreichen.
+
+13
+
+481.4.11
+
+Konservatorium – V
+
 Art. 70
 
 Entscheide über die Stellung der Schülerinnen und Schüler –
@@ -629,16 +644,9 @@ eine Abteilungsleiterin oder einen Abteilungsleiter, die Direktorin oder den
 Direktor Klage wegen Handlungen oder Unterlassungen erheben, die sie persönlich und schwer schädigen oder Bestimmungen dieser Verordnung verletzen.
 2
 Die Klagebehörde entscheidet über die Berechtigung der Klage und informiert die Klägerin oder den Kläger darüber.
-13
-
-481.4.11
-
-Konservatorium – V
-
+3
 Die Klägerin oder der Kläger kann innert 10 Tagen gegen den Entscheid
 Beschwerde führen, mit dem die Klage für unzulässig oder unbegründet erklärt oder Verfahrenskosten auferlegt werden.
-3
-
 Art. 72
 Klagen der Eltern, Schüler und Schülerinnen – Klageverfahren
 1
@@ -661,19 +669,6 @@ Angabe der Rechtsmittel
 1
 Schriftliche Entscheide, die die Stellung einer Schülerin oder eines Schülers
 beeinträchtigen, insbesondere Entscheide über den Ausschluss oder Disziplinarstrafen, müssen die Einsprache- und Beschwerdemittel und die entsprechenden Fristen anführen.
-Art. 74
-
-Gesuche, Klagen und Beschwerden der Dozentinnen und Dozenten
-1
-Gesuche, Klagen und Beschwerden von Dozentinnen und Dozenten werden
-in der Gesetzgebung über das Dienstverhältnis des Staatspersonals geregelt.
-6 Schlussbestimmungen
-Art. 75
-Übergangsbestimmungen
-1
-Schülerinnen und Schüler, die vor dem 1. September 2009 an der Musikhochschule eingeschrieben waren, setzen ihr Studium bis zur Erlangung des
-Abschlussausweises ihres Studiengangs nach den Artikeln 34–57 der Verordnung vom 7. September 2004 über das Konservatorium und der Verordnung
-vom 5. April 2005 über die Prüfungen am Konservatorium fort.
 
 14
 
@@ -681,12 +676,28 @@ vom 5. April 2005 über die Prüfungen am Konservatorium fort.
 
 Konservatorium – V
 
+Art. 74
+
+Gesuche, Klagen und Beschwerden der Dozentinnen und Dozenten
+1
+Gesuche, Klagen und Beschwerden von Dozentinnen und Dozenten werden
+in der Gesetzgebung über das Dienstverhältnis des Staatspersonals geregelt.
+6
+
+Schlussbestimmungen
+
+Art. 75
+Übergangsbestimmungen
+1
+Schülerinnen und Schüler, die vor dem 1. September 2009 an der Musikhochschule eingeschrieben waren, setzen ihr Studium bis zur Erlangung des
+Abschlussausweises ihres Studiengangs nach den Artikeln 34–57 der Verordnung vom 7. September 2004 über das Konservatorium und der Verordnung
+vom 5. April 2005 über die Prüfungen am Konservatorium fort.
 Art. 76
 Änderung bisherigen Rechts
 1
 Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für
-Erziehung, Kultur und Sport untersteht (LPR; SGF 415.0.11), wird wie folgt
-geändert:
+Bildung und kulturelle Angelegenheiten untersteht (LPR; SGF 415.0.11),
+wird wie folgt geändert:
 ...
 Art. 77
 Aufhebung bisherigen Rechts
@@ -745,6 +756,10 @@ Beschluss
 30.08.2016
 30.08.2016
 30.08.2016
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -786,6 +801,10 @@ Art. 14
 Art. 16
 Art. 19
 Art. 64
+Art. 3 Abs. 3
+Art. 30 Abs. 2
+Art. 33 Abs. 3
+Art. 76 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -827,6 +846,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+
+16
 
 Inkrafttreten
 01.09.2004
@@ -841,10 +866,10 @@ Inkrafttreten
 01.09.2009
 01.09.2009
 01.09.2009
-01.09.2010
 01.09.2009
 01.09.2010
 01.09.2009
+01.09.2010
 01.09.2009
 01.09.2009
 01.09.2009
@@ -868,6 +893,10 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2004_100
@@ -909,44 +938,21 @@ Quelle (ASF seit 2002)
 2016_107
 2016_107
 2016_107
+2022_026
+2022_026
+2022_026
+2022_026
 
-Inkrafttreten
-01.09.2004
-01.09.2009
-01.09.2009
-01.09.2009
+481.4.11
 
-Quelle (ASF seit 2002)
-2004_100
-2009_087
-2009_087
-2009_087
-
+Konservatorium – V
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
 Art. 2
+Art. 3 Abs. 3
 Abschnitt 2
-
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-geändert
-
-Beschluss
-07.09.2004
-18.08.2009
-18.08.2009
-18.08.2009
-
-16
-
-481.4.11
-
-Konservatorium – V
-Berührtes Element
 Art. 8
 Art. 9
 Art. 10
@@ -970,6 +976,8 @@ Art. 26a
 Art. 26b
 Art. 26c
 Art. 29
+Art. 30 Abs. 2
+Art. 33 Abs. 3
 Art. 34–39
 Art. 40-42
 Art. 40-42
@@ -982,8 +990,14 @@ Art. 67
 Art. 68
 Art. 70
 Art. 75
+Art. 76 Abs. 1
 
 Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1007,10 +1021,13 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1021,6 +1038,11 @@ geändert
 geändert
 
 Beschluss
+07.09.2004
+18.08.2009
+18.08.2009
+04.03.2022
+18.08.2009
 18.08.2009
 18.08.2009
 18.08.2009
@@ -1044,6 +1066,8 @@ Beschluss
 18.08.2009
 18.08.2009
 18.08.2009
+04.03.2022
+04.03.2022
 18.08.2009
 19.09.2006
 18.08.2009
@@ -1056,10 +1080,16 @@ Beschluss
 03.11.2008
 08.01.2008
 18.08.2009
+04.03.2022
 
 17
 
 Inkrafttreten
+01.09.2004
+01.09.2009
+01.09.2009
+01.02.2022
+01.09.2009
 01.09.2009
 01.09.2009
 01.09.2009
@@ -1083,6 +1113,8 @@ Inkrafttreten
 01.09.2009
 01.09.2009
 01.09.2009
+01.02.2022
+01.02.2022
 01.09.2009
 01.09.2006
 01.09.2009
@@ -1095,8 +1127,14 @@ Inkrafttreten
 01.01.2009
 01.01.2008
 01.09.2009
+01.02.2022
 
 Quelle (ASF seit 2002)
+2004_100
+2009_087
+2009_087
+2022_026
+2009_087
 2009_087
 2009_087
 2009_087
@@ -1120,6 +1158,8 @@ Quelle (ASF seit 2002)
 2009_087
 2009_087
 2009_087
+2022_026
+2022_026
 2009_087
 2006_094
 2009_087
@@ -1132,3 +1172,4 @@ Quelle (ASF seit 2002)
 2008_123
 2008_001
 2009_087
+2022_026
