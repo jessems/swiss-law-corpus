@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.2.12"
 title: "Verordnung über die Zuteilung der ausländischen Arbeitskräfte"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.12/versions/6081/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.2.12/versions/7424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5612"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Zuteilung der ausländischen Arbeitskräfte
 
-vom 10.12.2007 (Fassung in Kraft getreten am 01.07.2019)
+vom 10.12.2007 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1</sup> An den Sitzungen der Kommission nehmen je eine Vertreterin oder ein Vertreter des Amtes für Bevölkerung und Migration, des Amtes für den Arbeitsmarkt und der Wirtschaftsförderung Kanton Freiburg mit beratender Stimme teil, wenn die Kommission für Fragen in Verbindung mit dieser Verordnung einberufen wird.
 
-<sup>2</sup> Wenn die Kommission den Antrag zuhanden des Staatsrates für die Zuteilung der Kontingente vorbereitet, nehmen auch je eine Vertreterin oder ein Vertreter der Direktion für Erziehung, Kultur und Sport sowie der Direktion für Gesundheit und Soziales mit beratender Stimme teil.
+<sup>2</sup> Wenn die Kommission den Antrag zuhanden des Staatsrates für die Zuteilung der Kontingente vorbereitet, nehmen auch je eine Vertreterin oder ein Vertreter der Direktion für Bildung und kulturelle Angelegenheiten sowie der Direktion für Gesundheit und Soziales mit beratender Stimme teil.
 
 <sup>3</sup> Für besondere Fragen kann die Kommission auch andere Expertinnen und Experten beiziehen.
 
@@ -85,6 +85,7 @@ beschliesst:
 | 02.07.2012 | Art. 5 | geändert | 01.08.2012 | 2012_058 |
 | 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
 | 26.06.2019 | Art. 6 Abs. 2 | geändert | 01.07.2019 | 2019_055 |
+| 01.04.2022 | Art. 5 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -95,4 +96,5 @@ beschliesst:
 | Art. 2 | geändert | 02.07.2012 | 01.08.2012 | 2012_058 |
 | Art. 3 | aufgehoben | 02.07.2012 | 01.08.2012 | 2012_058 |
 | Art. 5 | geändert | 02.07.2012 | 01.08.2012 | 2012_058 |
+| Art. 5 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 6 Abs. 2 | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
