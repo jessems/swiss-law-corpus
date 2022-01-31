@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.14"
 title: "Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/31568/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6497"
 format: "pdf"
 ---
@@ -13,20 +13,19 @@ format: "pdf"
 Règlement concernant la passerelle de la maturité
 professionnelle ou spécialisée aux hautes écoles
 universitaires
-du 13.12.2011 (version entrée en vigueur le 01.08.2017)
+du 13.12.2011 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
 Vu le règlement du 27 juin 1995 sur l'enseignement secondaire supérieur
 (RESS);
-Vu l'ordonnance du 2 février 2011 du Conseil fédéral suisse relative à l'exa men complémentaire permettant aux titulaires d'un certificat fédéral de ma turité professionnelle ou d'un certificat de maturité spécialisée reconnu au
-niveau suisse d'être admis aux hautes écoles universitaires;
-Vu le règlement du 17 mars 2011 de la Conférence suisse des directeurs
-cantonaux de l'instruction publique relatif à l'examen complémentaire permettant aux titulaires d'une maturité professionnelle fédérale ou d'un certifi cat de maturité spécialisée reconnu à l'échelle suisse d'être admis aux hautes
-écoles universitaires;
-Vu les directives de février 2011 de la Commission suisse de maturité intitu lées «Passerelle de la maturité professionnelle / maturité spécialisée à l'uni versité, Directives 2012, Programmes et procédures»;
-Sur la proposition de la Direction de l'instruction publique, de la culture et
-du sport,
+Vu l'ordonnance du 2 février 2011 du Conseil fédéral suisse relative à l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires;
+Vu le règlement du 17 mars 2011 de la Conférence suisse des directeurs cantonaux de l'instruction publique relatif à l'examen complémentaire permettant
+aux titulaires d'une maturité professionnelle fédérale ou d'un certificat de maturité spécialisée reconnu à l'échelle suisse d'être admis aux hautes écoles
+universitaires;
+Vu les directives de février 2011 de la Commission suisse de maturité intitulées «Passerelle de la maturité professionnelle / maturité spécialisée à l'université, Directives 2012, Programmes et procédures»;
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
 
 Arrête:
 1
@@ -38,9 +37,9 @@ Objet
 1
 Le présent règlement fixe les dispositions régissant le cours préparatoire et
 l'examen complémentaire permettant aux titulaires d'un certificat fédéral de
-maturité professionnelle ou d'un certificat de maturité spécialisée reconnu
-au niveau suisse d'être admis aux hautes écoles universitaires (passerelle
-maturité professionnelle / maturité spécialisée – hautes écoles universitaires).
+maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au
+niveau suisse d'être admis aux hautes écoles universitaires (passerelle maturité professionnelle / maturité spécialisée – hautes écoles universitaires).
+
 1
 
 Passerelle de la maturité professionnelle aux hautes écoles universitaires – R
@@ -57,8 +56,7 @@ ces disciplines. Un certificat est décerné en cas de succès, qui donne accès
 aux hautes écoles universitaires.
 2
 L'organisation des cours et de l'examen complémentaire est placée sous la
-responsabilité de la Direction de l'instruction publique, de la culture et du
-sport (ci-après: la Direction).
+responsabilité de la Direction de la formation et des affaires culturelles (ciaprès: la Direction).
 Art. 3
 But
 1
@@ -72,12 +70,13 @@ Cette formation a lieu au Collège Saint-Michel.
 Art. 5
 Frais d'études
 1
-Une taxe d'inscription pour le cours préparatoire et une taxe d'examen
-pour l'examen complémentaire peuvent être perçues.
+Une taxe d'inscription pour le cours préparatoire et une taxe d'examen pour
+l'examen complémentaire peuvent être perçues.
 2
 Un écolage annuel pour le cours préparatoire est perçu.
 3
-Le Conseil d'Etat fixe, par voie d'arrêté, le montant de la taxe d'inscrip tion, de la taxe d'examen et de l'écolage.
+Le Conseil d'Etat fixe, par voie d'arrêté, le montant de la taxe d'inscription,
+de la taxe d'examen et de l'écolage.
 2
 
 Cours préparatoire
@@ -93,8 +92,7 @@ du titre requis.
 3
 L'admission de personnes dont les parents ne sont pas domiciliés dans le
 canton peut être prononcée si elle n'engendre pas l'ouverture d'une classe.
-Sont réservées les conditions particulières des conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un
-canton autre que celui de domicile.
+Sont réservées les conditions particulières des conventions scolaires régionales et intercantonales en matière de fréquentation d'une école dans un canton autre que celui de domicile.
 2
 
 Passerelle de la maturité professionnelle aux hautes écoles universitaires – R
@@ -118,10 +116,7 @@ La Direction établit la grille des leçons hebdomadaires.
 2
 Comme le canton de Fribourg est un canton bilingue, la deuxième langue
 est obligatoirement la langue partenaire.
-3
-
-Examen complémentaire
-
+3 Examen complémentaire
 3.1
 
 Dispositions générales
@@ -163,8 +158,8 @@ Passerelle de la maturité professionnelle aux hautes écoles universitaires –
 Art. 13
 Délai d'inscription
 1
-La personne candidate aux examens doit s'inscrire auprès de la direction
-du Collège Saint-Michel jusqu'au 15 février de l'année de l'examen.
+La personne candidate aux examens doit s'inscrire auprès de la direction du
+Collège Saint-Michel jusqu'au 15 février de l'année de l'examen.
 Art. 14
 Taxe d'examen
 1
@@ -173,42 +168,42 @@ Saint-Michel avant l'ouverture de la session.
 Art. 15
 Retrait de l'inscription et restitution de la taxe
 1
-La personne candidate peut retirer son inscription par déclaration écrite à
-la présidence du jury, au plus tard avant le début des épreuves écrites.
+La personne candidate peut retirer son inscription par déclaration écrite à la
+présidence du jury, au plus tard avant le début des épreuves écrites.
 2
 La taxe d'examen est restituée lorsque le désistement survient plus de huit
-jours avant le début des épreuves et, dans les autres cas, si la personne can didate avait un motif valable de se désister passé ce délai.
+jours avant le début des épreuves et, dans les autres cas, si la personne candidate avait un motif valable de se désister passé ce délai.
 Art. 16
 Epreuves orales anticipées
 1
-Lorsque la personne candidate est empêchée de prendre part à tout ou partie des épreuves orales de la session ordinaire, elle peut demander par écrit,
-à la présidence du jury, l'anticipation des épreuves orales.
+Lorsque la personne candidate est empêchée de prendre part à tout ou partie
+des épreuves orales de la session ordinaire, elle peut demander par écrit, à la
+présidence du jury, l'anticipation des épreuves orales.
 2
 La demande éventuelle d'organisation d'une session anticipée d'épreuves
-orales doit être présentée au plus tard trois semaines avant le début de la
-session ordinaire.
+orales doit être présentée au plus tard trois semaines avant le début de la session ordinaire.
 3
 La présidence décide de l'organisation anticipée d'épreuves orales selon le
-caractère prévisible ou imprévisible (cas de force majeure) du motif invo qué par la personne candidate à l'appui de sa demande.
+caractère prévisible ou imprévisible (cas de force majeure) du motif invoqué
+par la personne candidate à l'appui de sa demande.
 Art. 17
 Session extraordinaire
 1
-La personne candidate qui est empêchée pour un motif valable et sérieux
-de se présenter à une session ordinaire, ou qui a retiré son inscription pour
-un tel motif, peut demander, jusqu'au 31 juillet, à la présidence du jury d'organiser une session extraordinaire.
+La personne candidate qui est empêchée pour un motif valable et sérieux de
+se présenter à une session ordinaire, ou qui a retiré son inscription pour un tel
+motif, peut demander, jusqu'au 31 juillet, à la présidence du jury d'organiser
+une session extraordinaire.
 2
-En cas de motif valable d'empêchement, les frais de la session extraordi naire sont mis à la charge de la personne candidate. En cas de force majeure, les frais sont à la charge de l'Etat.
+En cas de motif valable d'empêchement, les frais de la session extraordinaire sont mis à la charge de la personne candidate. En cas de force majeure,
+les frais sont à la charge de l'Etat.
 
 4
 
 Passerelle de la maturité professionnelle aux hautes écoles universitaires – R
 
-3.3
-
 412.0.14
 
-Structure de l'examen
-
+3.3 Structure de l'examen
 Art. 18
 Disciplines faisant l'objet d'un examen
 1
@@ -234,17 +229,19 @@ d) le domaine des sciences expérimentales;
 e) le domaine des sciences humaines.
 2
 La durée d'une épreuve écrite est de quatre heures pour la première langue
-nationale, le domaine des sciences expérimentales et le domaine des
-sciences humaines. Elle est de trois heures pour la deuxième langue natio nale et les mathématiques.
+nationale, le domaine des sciences expérimentales et le domaine des sciences
+humaines. Elle est de trois heures pour la deuxième langue nationale et les
+mathématiques.
 Art. 20
 Epreuves écrites – Nature des sujets
 1
-Les épreuves écrites comprennent, pour toutes les disciplines, des questions ou des problèmes adaptés aux plans d'études. Il est tenu compte du ca ractère interdisciplinaire de certaines branches.
+Les épreuves écrites comprennent, pour toutes les disciplines, des questions
+ou des problèmes adaptés aux plans d'études. Il est tenu compte du caractère
+interdisciplinaire de certaines branches.
 Art. 21
 Epreuves écrites – Choix des sujets
 1
-Les sujets et les questions des épreuves écrites sont choisis par les examinateurs ou examinatrices et soumis aux experts ou expertes des disciplines
-respectives.
+Les sujets et les questions des épreuves écrites sont choisis par les examinateurs ou examinatrices et soumis aux experts ou expertes des disciplines respectives.
 
 5
 
@@ -252,14 +249,14 @@ Passerelle de la maturité professionnelle aux hautes écoles universitaires –
 
 412.0.14
 
-2
-
-Ils sont ensuite soumis à la présidence du jury, qui s'assure de leur qualité
-et de leur conformité avec les directives, le cas échéant, en faisant appel à
-des avis extérieurs.
+Ils sont ensuite soumis à la présidence du jury, qui s'assure de leur qualité et
+de leur conformité avec les directives, le cas échéant, en faisant appel à des
+avis extérieurs.
 3
 Les personnes candidates appartenant à des classes parallèles de la même
 section linguistique sont soumises à la même épreuve.
+2
+
 Art. 22
 Epreuves écrites – Evaluation des épreuves
 1
@@ -277,7 +274,8 @@ c) les mathématiques.
 Art. 24
 Epreuves orales – Durée
 1
-La durée de chaque épreuve orale est de quinze minutes. La personne can didate dispose d'un temps équivalent pour sa préparation, sauf pour l'examen de mathématiques qui se fait sans temps de préparation.
+La durée de chaque épreuve orale est de quinze minutes. La personne candidate dispose d'un temps équivalent pour sa préparation, sauf pour l'examen de
+mathématiques qui se fait sans temps de préparation.
 Art. 25
 Epreuves orales – Questions
 1
@@ -289,13 +287,12 @@ durant l'épreuve sur toute la matière d'examen.
 Art. 26
 Epreuves orales – Fixation de la note
 1
-Les notes des épreuves orales sont attribuées conjointement par l'examina teur ou l'examinatrice et par l'expert ou l'experte.
+Les notes des épreuves orales sont attribuées conjointement par l'examinateur ou l'examinatrice et par l'expert ou l'experte.
 Art. 27
 Epreuves orales – Procès-verbal
 1
-L'examinateur ou l'examinatrice et l'expert ou l'experte établissent indivi duellement un bref procès-verbal de l'examen oral qui doit notamment indiquer l'heure du début et de la fin de l'examen, les questions posées et une
-appréciation générale des réponses de la personne candidate. Ils le
-conservent pendant une année.
+L'examinateur ou l'examinatrice et l'expert ou l'experte établissent individuellement un bref procès-verbal de l'examen oral qui doit notamment indiquer l'heure du début et de la fin de l'examen, les questions posées et une appréciation générale des réponses de la personne candidate. Ils le conservent
+pendant une année.
 
 6
 
@@ -310,8 +307,8 @@ Octroi du certificat, échecs et voies de droit
 Art. 28
 Octroi du certificat
 1
-Le jury des examens reçoit, contrôle et prend acte des résultats. Il entérine
-la réussite ou l'échec de toutes les personnes candidates.
+Le jury des examens reçoit, contrôle et prend acte des résultats. Il entérine la
+réussite ou l'échec de toutes les personnes candidates.
 2
 Le certificat est délivré par la Direction, sur rapport de la présidence du
 jury.
@@ -319,40 +316,42 @@ Art. 29
 Contenu formel du certificat
 1
 Le certificat porte les indications suivantes:
-a) la dénomination du canton, soit la mention: «Direction de l'instruction
-publique, de la culture et du sport du canton de Fribourg»;
+a) la dénomination du canton, soit la mention: «Direction de la formation
+et des affaires culturelles du canton de Fribourg»;
 b) la dénomination de l'école, soit «Collège Saint-Michel»;
-c) les données personnelles de la personne certifiée, soit ses nom, prénom, date de naissance et lieu d'origine;
+c) les données personnelles de la personne certifiée, soit ses nom, prénom,
+date de naissance et lieu d'origine;
 d) la mention indiquant que l'examen complémentaire a été «organisé
-conformément à l'ordonnance du 2 février 2011 du Conseil fédéral et
-au règlement du 17 mars 2011 de la CDIP sur l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires»;
+conformément à l'ordonnance du 2 février 2011 du Conseil fédéral et au
+règlement du 17 mars 2011 de la CDIP sur l'examen complémentaire
+permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse
+d'être admis aux hautes écoles universitaires»;
 e) la précision: «a suivi le cours préparatoire dispensé par le Collège
-Saint-Michel et a réussi l'examen complémentaire de la passerelle de
-la maturité professionnelle ou spécialisée aux hautes écoles universitaires»;
+Saint-Michel et a réussi l'examen complémentaire de la passerelle de la
+maturité professionnelle ou spécialisée aux hautes écoles universitaires»;
 f)
 les cinq notes obtenues dans les disciplines mentionnées à l'article 18;
 g) le lieu et la date;
-h) la signature du conseiller d'Etat-Directeur ou de la conseillère d'EtatDirectrice et celle du recteur ou de la rectrice du Collège Saint-Michel.
+h) la signature du conseiller d'Etat-Directeur ou de la conseillère d'Etat-Directrice et celle du recteur ou de la rectrice du Collège Saint-Michel.
 Art. 30
 Notes, total des points et pondération des notes
 1
 Les résultats dans chacune des cinq disciplines sont exprimés en notes entières et en demi-notes. La meilleure note est 6, la plus mauvaise est 1; les
 notes en dessous de 4 sanctionnent des résultats insuffisants.
 2
-Dans les disciplines soumises à deux épreuves, la note finale est la
-moyenne des deux, arrondie à une demi-note.
-
+Dans les disciplines soumises à deux épreuves, la note finale est la moyenne
+des deux, arrondie à une demi-note.
+3
+Le total des points est la somme des notes obtenues dans les cinq disciplines.
 7
 
 Passerelle de la maturité professionnelle aux hautes écoles universitaires – R
+4
 
 412.0.14
 
-3
-
-Le total des points est la somme des notes obtenues dans les cinq disci plines.
-4
 Les notes ont toutes le même poids.
+
 Art. 31
 Critères de réussite
 1
@@ -383,10 +382,10 @@ dû.
 Art. 33
 Communication des résultats
 1
-A la fin de chaque session, la présidence du jury établit et signe pour
-chaque personne candidate un procès-verbal des résultats obtenus, contenant
-le détail des notes d'examens. La remise de ce procès-verbal à la personne
-candidate constitue la communication des résultats.
+A la fin de chaque session, la présidence du jury établit et signe pour chaque
+personne candidate un procès-verbal des résultats obtenus, contenant le détail
+des notes d'examens. La remise de ce procès-verbal à la personne candidate
+constitue la communication des résultats.
 2
 Les notes des épreuves d'examens ne doivent pas être communiquées à la
 personne candidate en cours de session.
@@ -397,6 +396,7 @@ La personne candidate qui a recours à des moyens frauduleux est exclue de
 la session par la présidence du jury.
 2
 Cette exclusion est considérée comme un échec.
+
 8
 
 Passerelle de la maturité professionnelle aux hautes écoles universitaires – R
@@ -410,14 +410,13 @@ Le refus du certificat et l'exclusion de la session peuvent faire l'objet d'une
 réclamation écrite et motivée adressée à la présidence du jury, dans un délai
 de cinq jours dès la communication des résultats.
 2
-A moins de circonstances spéciales, dont le réclamant doit être avisé, le
-bureau des examens rend sa nouvelle décision dans un délai de vingt jours,
+A moins de circonstances spéciales, dont le réclamant doit être avisé, le bureau des examens rend sa nouvelle décision dans un délai de vingt jours,
 après avoir consulté les examinateurs ou examinatrices et les experts ou expertes concernés.
 Art. 36
 Recours
 1
-La décision sur réclamation du bureau des examens peut, dans les dix
-jours dès sa communication, faire l'objet d'un recours à la Direction.
+La décision sur réclamation du bureau des examens peut, dans les dix jours
+dès sa communication, faire l'objet d'un recours à la Direction.
 2
 La décision de la Direction peut, dans les trente jours dès sa communication, faire l'objet d'un recours au Tribunal cantonal.
 4
@@ -427,8 +426,9 @@ Dispositions finales
 Art. 37
 Modification
 1
-L'arrêté du 27 juin 1995 fixant les écolages versés par les parents des
-élèves des écoles du secondaire du deuxième degré (RSF 412.0.16) est modifié comme il suit:
+L'arrêté du 27 juin 1995 fixant les écolages versés par les parents des élèves
+des écoles du secondaire du deuxième degré (RSF 412.0.16) est modifié
+comme il suit:
 ...
 Art. 38
 Entrée en vigueur
@@ -454,6 +454,8 @@ Elément touché
 13.06.2017
 13.06.2017
 13.06.2017
+04.03.2022
+04.03.2022
 
 Acte
 Titre de l'acte
@@ -463,6 +465,8 @@ Art. 2
 Art. 3
 Art. 6
 Art. 29
+Art. 2 al. 2
+Art. 29 al. 1, a)
 
 Type de
 modification
@@ -474,6 +478,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -485,6 +491,8 @@ vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -495,9 +503,11 @@ vigueur
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2022
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -509,6 +519,8 @@ Source (ROF depuis 2002)
 2017_046
 2017_046
 2017_046
+2022_026
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
@@ -517,13 +529,17 @@ Titre de l'acte
 Préambule
 Art. 1
 Art. 2
+Art. 2 al. 2
 Art. 3
 Art. 6
 Art. 29
+Art. 29 al. 1, a)
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -538,9 +554,11 @@ Adoption
 13.06.2017
 13.06.2017
 13.06.2017
+04.03.2022
 13.06.2017
 13.06.2017
 13.06.2017
+04.03.2022
 
 10
 
@@ -549,6 +567,8 @@ Adoption
 2017_046
 2017_046
 2017_046
+2022_026
 2017_046
 2017_046
 2017_046
+2022_026

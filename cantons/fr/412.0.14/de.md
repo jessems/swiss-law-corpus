@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.14"
 title: "Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/31568/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6497"
 format: "pdf"
 ---
@@ -12,15 +12,18 @@ format: "pdf"
 412.0.14
 Reglement über die Passerelle Berufsmaturität /
 Fachmaturität – universitäre Hochschulen
-vom 13.12.2011 (Fassung in Kraft getreten am 01.08.2017)
+vom 13.12.2011 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
 (MSG);
-gestützt auf das Reglement vom 27. Juni 1995 über den Mittelschulunterricht (MSR);
-gestützt auf die Bundesverordnung vom 2. Februar 2011 über die Ergän zungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidge nössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen;
+gestützt auf das Reglement vom 27. Juni 1995 über den Mittelschulunterricht
+(MSR);
+gestützt auf die Bundesverordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen;
 gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) vom 17. März 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen;
+Erziehungsdirektoren (EDK) vom 17. März 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
+Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten
+Fachmaturitätszeugnisses zu den universitären Hochschulen;
 gestützt auf die Richtlinien der Schweizerischen Maturitätskommission von
 Februar 2011 «Passerelle ‘Berufsmaturität / Fachmaturität – universitäre
 Hochschulen', Richtlinien 2012, Prüfungsinhalte und -verfahren»;
@@ -34,7 +37,11 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Dieses Reglement regelt den Vorbereitungskurs und die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen (Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen).
+Dieses Reglement regelt den Vorbereitungskurs und die Ergänzungsprüfung
+für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
+Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten
+Fachmaturitätszeugnisses zu den universitären Hochschulen (Passerelle
+Berufsmaturität / Fachmaturität – universitäre Hochschulen).
 
 1
 
@@ -46,11 +53,11 @@ Art. 2
 Definition
 1
 Die Passerelle dauert ein Jahr und richtet sich an Inhaberinnen und Inhaber
-eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses. Sie umfasst die Fächer Französisch, Deutsch, Mathematik, Naturwissenschaften sowie Geistes- und
-Sozialwissenschaften und wird mit Prüfungen in all diesen Fächern abgeschlossen. Nach bestandener Ergänzungsprüfung wird ein Zeugnis ausgestellt, das zur Zulassung zu den universitären Hochschulen berechtigt.
+eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses. Sie umfasst die Fächer Französisch, Deutsch, Mathematik, Naturwissenschaften sowie Geistes- und Sozialwissenschaften und wird mit Prüfungen in all diesen Fächern abgeschlossen. Nach bestandener Ergänzungsprüfung wird ein Zeugnis ausgestellt, das
+zur Zulassung zu den universitären Hochschulen berechtigt.
 2
-Für die Organisation der Vorbereitungskurse und der Ergänzungsprüfung
-ist die Direktion für Erziehung, Kultur und Sport (die Direktion) zuständig.
+Für die Organisation der Vorbereitungskurse und der Ergänzungsprüfung ist
+die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) zuständig.
 Art. 3
 Zweck
 1
@@ -88,13 +95,12 @@ Passerelle Berufsmaturität - universitäre Hochschulen – R
 
 412.0.14
 
-3
-
 Personen, deren Eltern nicht im Kanton wohnhaft sind, können nur zugelassen werden, sofern ihre Aufnahme keine Klasseneröffnung zur Folge hat.
-Vorbehalten sind die besonderen Bestimmungen der regionalen und inter kantonalen Schulvereinbarungen über den Schulbesuch ausserhalb des
-Wohnsitzkantons.
+Vorbehalten sind die besonderen Bestimmungen der regionalen und interkantonalen Schulvereinbarungen über den Schulbesuch ausserhalb des Wohnsitzkantons.
 4
 Die Direktion kann zusätzliche Aufnahmebedingungen festlegen.
+3
+
 Art. 7
 Aufnahmeverfahren
 1
@@ -107,26 +113,27 @@ Stundentafel
 1
 Die Direktion erstellt die wöchentliche Stundentafel.
 2
-Im zweisprachigen Kanton Freiburg ist die Partnersprache obligatorisch
-die zweite Landessprache.
-3
+Im zweisprachigen Kanton Freiburg ist die Partnersprache obligatorisch die
+zweite Landessprache.
+3 Ergänzungsprüfung
 3.1
 
-Ergänzungsprüfung
 Allgemeine Bestimmungen
 
 Art. 9
+
 Zeitraum
-1
+
 Die Prüfungen finden während der Prüfungssession der ordentlichen Maturitätsprüfungen am Ende des zweiten Semesters des Schuljahres statt. Die
 Daten der Prüfungen werden jeweils vor dem 31. Januar im Amtsblatt veröffentlicht.
+1
+
 Art. 10
 Aufsicht
 1
-Die Prüfungsaufsicht, insbesondere was die Prüfungskommission sowie
-die Kantonale Prüfungskommission der Sekundarstufe 2 betrifft, erfolgt
-nach den Bestimmungen des Reglements vom 17. September 2001 über die
-Maturitätsprüfungen (MPR).
+Die Prüfungsaufsicht, insbesondere was die Prüfungskommission sowie die
+Kantonale Prüfungskommission der Sekundarstufe 2 betrifft, erfolgt nach den
+Bestimmungen des Reglements vom 17. September 2001 über die Maturitätsprüfungen (MPR).
 Art. 11
 Rahmen
 1
@@ -159,17 +166,18 @@ Art. 15
 
 Rücktritt von der Anmeldung und Rückerstattung der Prüfungsgebühr
 1
-Eine Anmeldung kann spätestens bis vor Beginn der schriftlichen Prüfungen mit einer schriftlichen Erklärung an die Präsidentin oder den Präsiden ten der Prüfungskommission zurückgezogen werden.
+Eine Anmeldung kann spätestens bis vor Beginn der schriftlichen Prüfungen
+mit einer schriftlichen Erklärung an die Präsidentin oder den Präsidenten der
+Prüfungskommission zurückgezogen werden.
 2
 Die Prüfungsgebühr wird zurückerstattet, wenn der Rückzug mehr als acht
-Tage vor Prüfungsbeginn erfolgt oder die Kandidatin oder der Kandidat
-nach Ablauf dieser Frist einen stichhaltigen Grund für den Rückzug geltend
-machen kann.
+Tage vor Prüfungsbeginn erfolgt oder die Kandidatin oder der Kandidat nach
+Ablauf dieser Frist einen stichhaltigen Grund für den Rückzug geltend machen kann.
 Art. 16
 Vorgezogene mündliche Prüfungen
 1
-Wer verhindert ist, an einzelnen oder allen ordentlichen mündlichen Prüfungen teilzunehmen, kann bei der Präsidentin oder beim Präsidenten der
-Prüfungskommission schriftlich eine Vorverlegung der mündlichen Prüfungen beantragen.
+Wer verhindert ist, an einzelnen oder allen ordentlichen mündlichen Prüfungen teilzunehmen, kann bei der Präsidentin oder beim Präsidenten der Prüfungskommission schriftlich eine Vorverlegung der mündlichen Prüfungen
+beantragen.
 2
 Ein allfälliges Gesuch um Vorverlegung der mündlichen Prüfungen muss
 spätestens drei Wochen vor Beginn der ordentlichen Prüfungen eingereicht
@@ -187,12 +195,12 @@ Passerelle Berufsmaturität - universitäre Hochschulen – R
 Art. 17
 Ausserordentliche Prüfungen
 1
-Wer aus triftigem und ernsthaftem Grund verhindert ist, an den ordentlichen Prüfungen teilzunehmen, oder aus einem solchen Grund die Anmeldung zurückgezogen hat, kann bis zum 31. Juli bei der Präsidentin oder
-beim Präsidenten der Prüfungskommission die Durchführung ausserordentlicher Prüfungen beantragen.
+Wer aus triftigem und ernsthaftem Grund verhindert ist, an den ordentlichen
+Prüfungen teilzunehmen, oder aus einem solchen Grund die Anmeldung zurückgezogen hat, kann bis zum 31. Juli bei der Präsidentin oder beim Präsidenten der Prüfungskommission die Durchführung ausserordentlicher Prüfungen beantragen.
 2
-Liegt ein triftiger Verhinderungsgrund vor, so muss die Kandidatin oder
-der Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen.
-Im Falle von höherer Gewalt übernimmt der Kanton die Kosten.
+Liegt ein triftiger Verhinderungsgrund vor, so muss die Kandidatin oder der
+Kandidat für die Kosten der ausserordentlichen Prüfungen aufkommen. Im
+Falle von höherer Gewalt übernimmt der Kanton die Kosten.
 3.3
 
 Prüfungsart
@@ -220,7 +228,7 @@ c) Mathematik;
 d) Naturwissenschaften;
 e) Geistes- und Sozialwissenschaften.
 2
-Die schriftliche Prüfung dauert in der ersten Landessprache, den Naturwis senschaften sowie den Geistes- und Sozialwissenschaften vier Stunden. In
+Die schriftliche Prüfung dauert in der ersten Landessprache, den Naturwissenschaften sowie den Geistes- und Sozialwissenschaften vier Stunden. In
 der zweiten Landessprache und in der Mathematik dauert sie drei Stunden.
 
 5
@@ -263,8 +271,7 @@ Art. 24
 Mündliche Prüfungen – Dauer
 1
 Jede mündliche Prüfung dauert fünfzehn Minuten. Die Kandidatin oder der
-Kandidat verfügt über eine gleich lange Vorbereitungszeit, ausser für die
-Mathematikprüfung, für die es keine Vorbereitungszeit gibt.
+Kandidat verfügt über eine gleich lange Vorbereitungszeit, ausser für die Mathematikprüfung, für die es keine Vorbereitungszeit gibt.
 Art. 25
 Mündliche Prüfungen – Fragen
 1
@@ -277,10 +284,10 @@ Passerelle Berufsmaturität - universitäre Hochschulen – R
 
 412.0.14
 
-2
-
 Die Examinatorin oder der Examinator kann während der Prüfung Fragen
 zum gesamten Prüfungsstoff stellen.
+2
+
 Art. 26
 Mündliche Prüfungen – Benotung
 1
@@ -292,19 +299,14 @@ Mündliche Prüfungen – Protokoll
 1
 Die Examinatorin oder der Examinator und die Expertin oder der Experte
 erstellen jeweils ein kurzes Prüfungsprotokoll und bewahren dieses ein Jahr
-lang auf. Dieses Protokoll hält Beginn und Ende der Prüfung, die Fragen
-und eine allgemeine Bewertung der Antworten der Kandidatin oder des
-Kandidaten fest.
-3.4
-
-Erteilung des Zeugnisses sowie Misserfolge und Rechtsmittel
-
+lang auf. Dieses Protokoll hält Beginn und Ende der Prüfung, die Fragen und
+eine allgemeine Bewertung der Antworten der Kandidatin oder des Kandidaten fest.
+3.4 Erteilung des Zeugnisses sowie Misserfolge und Rechtsmittel
 Art. 28
 Verleihung des Zeugnisses
 1
-Die Prüfungskommission nimmt die Resultate entgegen, kontrolliert sie
-und nimmt diese zu Protokoll. Sie bestätigt den Erfolg oder Misserfolg der
-Kandidatinnen und Kandidaten.
+Die Prüfungskommission nimmt die Resultate entgegen, kontrolliert sie und
+nimmt diese zu Protokoll. Sie bestätigt den Erfolg oder Misserfolg der Kandidatinnen und Kandidaten.
 2
 Die Direktion stellt das Zeugnis gestützt auf den Bericht der Präsidentin
 oder des Präsidenten der Prüfungskommission aus.
@@ -312,11 +314,11 @@ Art. 29
 Formeller Zeugnisinhalt
 1
 Das Zeugnis enthält folgende Angaben:
-a) die Kantonsbezeichnung, also den Vermerk: «Direktion für Erziehung,
-Kultur und Sport des Kantons Freiburg»;
+a) die Kantonsbezeichnung, also den Vermerk: «Direktion für Bildung
+und kulturelle Angelegenheiten des Kantons Freiburg»;
 b) den Namen der Schule, also «Kollegium St. Michael»;
-c) die persönlichen Daten der Inhaberin oder des Inhabers, also Name
-und Vorname, Geburtsdatum und Heimatort;
+c) die persönlichen Daten der Inhaberin oder des Inhabers, also Name und
+Vorname, Geburtsdatum und Heimatort;
 d) einen Vermerk, der bestätigt, dass die Ergänzungsprüfung den Anforderungen der Bundesverordnung vom 2. Februar 2011 und dem Reglement der EDK vom 17. März 2011 über die Ergänzungsprüfung für die
 Zulassung von Inhaberinnen und Inhabern eines eidgenössischen
 Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen entspricht;
@@ -326,7 +328,6 @@ Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmatur
 Passerelle Berufsmaturität - universitäre Hochschulen – R
 
 e)
-
 f)
 g)
 h)
@@ -344,11 +345,9 @@ Art. 30
 Noten, Punktzahl und Notengewichtung
 1
 Die Leistung in jedem der fünf Fächer wird in ganzen oder halben Noten
-ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für
-ungenügende Leistungen.
+ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter 4 stehen für ungenügende Leistungen.
 2
-In den Fächern mit schriftlichen und mündlichen Prüfungen ist die
-Schlussnote das auf eine halbe Note gerundete arithmetische Mittel.
+In den Fächern mit schriftlichen und mündlichen Prüfungen ist die Schlussnote das auf eine halbe Note gerundete arithmetische Mittel.
 3
 Die Punktzahl ist die Summe der Noten in den fünf Fächern.
 4
@@ -365,48 +364,47 @@ Die Prüfung ist nicht bestanden, wenn die Kandidatin oder der Kandidat:
 a) die Voraussetzungen nach Absatz 1 nicht erfüllt;
 b) ohne rechtzeitige Angabe triftiger Gründe der Prüfung fernbleibt;
 c) ohne Bewilligung die angefangene Prüfung nicht fortsetzt;
-d) sich unerlaubter Hilfsmittel bedient oder sich andere Unredlichkeiten
-zu Schulden kommen lässt.
+d) sich unerlaubter Hilfsmittel bedient oder sich andere Unredlichkeiten zu
+Schulden kommen lässt.
 Art. 32
 Wiederholung der Prüfung
 1
 Die Prüfung kann einmal wiederholt werden.
 2
-Die Kandidatin oder der Kandidat kann ganz oder teilweise auf den Besuch des Vorbereitungskurses zur Ergänzungsprüfung verzichten.
+Die Kandidatin oder der Kandidat kann ganz oder teilweise auf den Besuch
+des Vorbereitungskurses zur Ergänzungsprüfung verzichten.
 3
 Prüfungen in Fächern, in denen beim ersten Versuch mindestens die Note 5
 erreicht wurde, müssen nicht wiederholt werden.
-
 8
 
 Passerelle Berufsmaturität - universitäre Hochschulen – R
 
 412.0.14
 
-4
-
 Bei einer teilweisen Prüfungswiederholung wird die volle Prüfungsgebühr
 geschuldet.
+4
+
 Art. 33
 Mitteilung der Resultate
 1
 Nach jeder Prüfungssession erstellt und unterzeichnet die Präsidentin oder
 der Präsident der Prüfungskommission für jede Kandidatin und jeden Kandidaten ein Prüfungsprotokoll, das die einzelnen Prüfungsnoten enthält. Die
-Übergabe dieses Protokolls an die Kandidatin oder den Kandidaten ist zu gleich die Mitteilung der erzielten Resultate.
+Übergabe dieses Protokolls an die Kandidatin oder den Kandidaten ist zugleich die Mitteilung der erzielten Resultate.
 2
 Die Prüfungsnoten dürfen den Kandidatinnen und Kandidaten während der
 Prüfungssession nicht mitgeteilt werden.
 Art. 34
 Betrug
 1
-Wer betrügerische Mittel anwendet, wird von der Präsidentin oder vom
-Präsidenten der Prüfungskommission von den Prüfungen ausgeschlossen.
+Wer betrügerische Mittel anwendet, wird von der Präsidentin oder vom Präsidenten der Prüfungskommission von den Prüfungen ausgeschlossen.
 2
 Der Ausschluss gilt als Misserfolg.
 Art. 35
 Einsprache
 1
-Gegen die Verweigerung des Zeugnisses und den Ausschluss von den Prüfungen kann innert fünf Tagen nach Mitteilung der Resultate bei der Präsi dentin oder beim Präsidenten der Prüfungskommission Einsprache erhoben
+Gegen die Verweigerung des Zeugnisses und den Ausschluss von den Prüfungen kann innert fünf Tagen nach Mitteilung der Resultate bei der Präsidentin oder beim Präsidenten der Prüfungskommission Einsprache erhoben
 werden. Diese Einsprache muss schriftlich erfolgen und begründet werden.
 2
 Der Prüfungsausschuss fällt seinen neuen Entscheid innerhalb von zwanzig
@@ -417,11 +415,8 @@ Beschwerde
 Gegen den Einspracheentscheid des Prüfungsausschusses kann innert zehn
 Tagen ab Mitteilung bei der Direktion Beschwerde eingereicht werden.
 2
-Gegen den Entscheid der Direktion kann innert dreissig Tagen ab Mittei lung mit Beschwerde beim Kantonsgericht Beschwerde erhoben werden.
-4
-
-Schlussbestimmungen
-
+Gegen den Entscheid der Direktion kann innert dreissig Tagen ab Mitteilung mit Beschwerde beim Kantonsgericht Beschwerde erhoben werden.
+4 Schlussbestimmungen
 Art. 37
 Änderung bisherigen Rechts
 1
@@ -456,6 +451,8 @@ Beschluss
 13.06.2017
 13.06.2017
 13.06.2017
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -466,6 +463,8 @@ Art. 2
 Art. 3
 Art. 6
 Art. 29
+Art. 2 Abs. 2
+Art. 29 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -476,6 +475,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.04.2012
@@ -486,6 +487,8 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2011_141
@@ -496,6 +499,8 @@ Quelle (ASF seit 2002)
 2017_046
 2017_046
 2017_046
+2022_026
+2022_026
 
 Inkrafttreten
 01.04.2012
@@ -503,9 +508,11 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2022
 01.08.2017
 01.08.2017
 01.08.2017
+01.02.2022
 
 Quelle (ASF seit 2002)
 2011_141
@@ -513,9 +520,11 @@ Quelle (ASF seit 2002)
 2017_046
 2017_046
 2017_046
+2022_026
 2017_046
 2017_046
 2017_046
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -524,12 +533,16 @@ Erlasstitel
 Ingress
 Art. 1
 Art. 2
+Art. 2 Abs. 2
 Art. 3
 Art. 6
 Art. 29
+Art. 29 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -544,8 +557,10 @@ Beschluss
 13.06.2017
 13.06.2017
 13.06.2017
+04.03.2022
 13.06.2017
 13.06.2017
 13.06.2017
+04.03.2022
 
 11
