@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.21"
 title: "Verordnung zum Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2016-09-30"
-source: "https://www.lexfind.ch/tolv/8941/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213573/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2469"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 526.21
 
 Verordnung
-zum Gesetz über Jagd, Wild- und Vogelschutz
+zum Gesetz über Jagd, Wild- und
+Vogelschutz
 (Jagdverordnung)
-vom 23. April 2003 (Stand 30. September 2016)
+vom 23. April 2003 (Stand 1. Februar 2022)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 24 Abs. 1 des Gesetzes vom 17. Februar 2003 über Jagd,
@@ -46,7 +47,6 @@ Jahren die Jagd in der Schweiz ausgeübt haben.
 Soweit der Betrieb der Hochjagd in den jährlichen Jagdvorschriften einer
 anerkannten Jagdorganisation übertragen wird, ist die Patentinhaberin oder
 der Patentinhaber bei der Ausübung der Jagd an deren Richtlinien gebunden. Die Richtlinien sind jährlich dem Regierungsrat zur Genehmigung vorzulegen.
-
 1)
 
 Jagdgesetz (bGS 526.2)
@@ -129,7 +129,7 @@ f)
 526.21
 
 Nachweis über die bestandene Eignungsprüfung;
-Nachweis über aktive Mitgliedschaft in einer anerkannten appenzell-ausserrhodischen Jagdorganisation;
+Nachweis über aktive Mitgliedschaft in einer anerkannten appenzellausserrhodischen Jagdorganisation;
 Auszug aus dem schweizerischen Zentralstrafregister.
 
 Art. 7
@@ -157,13 +157,7 @@ kennt.
 3
 
 Erstmaligen Gesuchen ist der Nachweis über die bestandene Eignungsprüfung beizulegen.
-
-3
-
-526.21
 Art. 8
-
-Ausserrhodische Gesetzessammlung
 
 Patenterteilung
 
@@ -174,8 +168,33 @@ Auskünfte verlangen und ihren Entscheid mit Bedingungen und Auflagen
 verbinden.
 2
 
-Das Patent wird erteilt, wenn die oder der Bewerbende über die erforderliche Jagdhaftpflichtversicherung verfügt, die obligatorische Schiessübung1)
-absolviert und die Patentgebühren bezahlt hat.
+Das Patent wird erteilt, wenn die oder der Bewerbende die Voraussetzungen nach Art. 15 des Jagdgesetzes erfüllt und den Treffsicherheitsnachweis
+nach Art. 8a erbracht hat. *
+Art. 8a *
+
+Obligatorische Schiessübung
+
+1
+
+Die jährliche obligatorische Schiessübung (Treffsicherheitsnachweis) wird
+erbracht durch ein erfolgreich absolviertes Schiessprogramm gemäss dem
+Standard der schweizerischen Jagd- und Fischereiverwalterkonferenz (JFK).
+2
+
+Der Treffsicherheitsnachweis muss im laufenden Kalenderjahr sowohl für
+den Kugel- wie auch für den Schrotschuss erbracht werden.
+
+3
+
+526.21
+
+Ausserrhodische Gesetzessammlung
+
+3
+
+Treffsicherheitsnachweise anderer Kantone werden anerkannt, wenn sie
+den JFK-Standard erfüllen und im laufenden Kalenderjahr erbracht worden
+sind.
 Art. 9
 
 Patententzug
@@ -183,7 +202,7 @@ Patententzug
 1
 
 Die Jagdverwaltung leitet ein Entzugsverfahren ein, sobald sie Kenntnis
-von möglichen Entzugsgründen2) erhält.
+von möglichen Entzugsgründen1) erhält.
 2
 
 Sie klärt den Sachverhalt von Amtes wegen ab und trifft die erforderlichen
@@ -204,41 +223,41 @@ Gebühren für Bewilligungen für Jagdgäste werden nicht zurückerstattet.
 
 II. Jagdbetrieb
 Art. 11
+1
+
+(2.)
 
 Jagdzeiten
 
-1
-
 Das Jagdjahr beginnt am 1. April und endet am 31. März.
+
+2
+
+Für die Ausübung der ordentlichen Jagd gelten unter Vorbehalt des Bundesrechts2) folgende Rahmenzeiten:
+a) *
+b) *
+c)
+
+Hochwildjagd: 15. August bis 31. Dezember
+Niederwildjagd: 15. August bis 31. Januar
+Passjagd: 1. November bis 28. Februar
+
+3
+
+Die Jagd ist verboten an Sonn- und allgemeinen Feiertagen.
 
 1)
 
-Art. 12 Abs. 3 Jagdgesetz
 Vgl. Art. 16 Jagdgesetz
+Art. 5 eidg. Jagdgesetz (SR 922.0)
 
 2)
 
 4
 
-(2.)
-
 Ausserrhodische Gesetzessammlung
 
 526.21
-
-2
-
-Für die Ausübung der ordentlichen Jagd gelten unter Vorbehalt des Bundesrechts1) folgende Rahmenzeiten:
-a)
-b)
-c)
-3
-
-Hochwildjagd: 1. September bis 31. Dezember
-Niederwildjagd: 1. September bis 31. Januar
-Passjagd: 1. November bis 28. Februar
-
-Die Jagd ist verboten an Sonn- und allgemeinen Feiertagen.
 
 4
 
@@ -259,9 +278,11 @@ a)
 b)
 c)
 
-Vorderland mit den Gemeinden Rehetobel, Wald, Grub, Heiden, Wolfhalden, Lutzenberg, Walzenhausen, Reute;
+Vorderland mit den Gemeinden Rehetobel, Wald, Grub, Heiden,
+Wolfhalden, Lutzenberg, Walzenhausen, Reute;
 Mittelland mit den Gemeinden Teufen, Bühler, Gais, Speicher, Trogen;
-Hinterland mit den Gemeinden Urnäsch, Herisau, Schwellbrunn, Hundwil, Stein, Schönengrund, Waldstatt.
+Hinterland mit den Gemeinden Urnäsch, Herisau, Schwellbrunn,
+Hundwil, Stein, Schönengrund, Waldstatt.
 
 2
 
@@ -282,26 +303,15 @@ Die Jagd ist verboten in:
 a)
 b)
 c)
-
-1)
-
-Friedhöfen;
-Gebäuden und ihrer nächsten Umgebung ohne Bewilligung der Besitzerin oder des Besitzers;
-Baumschulen, Park- und Gartenanlagen ohne Bewilligung der Besitzerin oder des Besitzers;
-
-Art. 5 eidg. Jagdgesetz (SR 922.0)
-
-5
-
-526.21
 d)
 e)
 3
 
-Ausserrhodische Gesetzessammlung
-
-Getreidefeldern, Obstgärten, Weinbergen und Gemüsepflanzungen vor
-Abschluss der Ernte;
+Friedhöfen;
+Gebäuden und ihrer nächsten Umgebung ohne Bewilligung der Besitzerin oder des Besitzers;
+Baumschulen, Park- und Gartenanlagen ohne Bewilligung der Besitzerin oder des Besitzers;
+Getreidefeldern, Obstgärten, Weinbergen und Gemüsepflanzungen
+vor Abschluss der Ernte;
 Bannbezirken und Schongebieten ohne besondere Bewilligung.
 
 Vorbehalten sind die besondern Vorschriften über die Passjagd.
@@ -311,7 +321,12 @@ Vorbehalten sind die besondern Vorschriften über die Passjagd.
 Die Nachsuche, die Abgabe des Fangschusses und die Behändigung verendeten Wildes ist nach Orientierung einer Wildhüterin oder eines Wildhüters oder der Jagdverwalterin oder des Jagdverwalters ungeachtet dieser
 Beschränkungen gestattet; ist unverzügliches Handeln erforderlich, genügt
 die nachträgliche Mitteilung.
+5
+
+526.21
 Art. 14
+
+Ausserrhodische Gesetzessammlung
 
 Jagdbare Wild- und Vogelarten
 
@@ -354,17 +369,6 @@ a) Jagdplanung
 
 Mit den jährlichen Jagdvorschriften wird der Abschussplan festgelegt; er
 berücksichtigt wildbiologische und waldbauliche Kriterien.
-
-1)
-
-6
-
-Art. 5 eidg. Jagdgesetz (SR 922.0)
-
-Ausserrhodische Gesetzessammlung
-
-526.21
-
 2
 
 Die Naturverjüngung mit standortgemässen Baumarten muss sichergestellt
@@ -381,6 +385,17 @@ anhand von Stichproben. *
 
 Die Jagdverwaltung sorgt für die Beschaffung wildbiologischer Grundlagen.
 Diese umfassen namentlich Erhebungen über Bestand, Jagdstrecke, Fallwild, Gesundheitszustand, Kondition, Alter, Geschlecht und räumliche Verteilung.
+
+1)
+
+6
+
+Art. 5 eidg. Jagdgesetz (SR 922.0)
+
+Ausserrhodische Gesetzessammlung
+
+526.21
+
 3
 
 Der Bestand wird je nach Tierart durch vollständige Zählung oder durch
@@ -416,25 +431,18 @@ a) Grundsatz
 
 Die Jagd erfolgt nach weidmännischen Grundsätzen. Dazu gehören namentlich:
 a)
-
-die gewissenhafte Beurteilung der Jagdbarkeit des Wildes;
-
-7
-
-526.21
 b)
 c)
 d)
 e)
 f)
 
-Ausserrhodische Gesetzessammlung
-
-der Verzicht auf den Schuss bei ungünstiger Distanz und ungünstigem
-Winkel;
+die gewissenhafte Beurteilung der Jagdbarkeit des Wildes;
+der Verzicht auf den Schuss bei ungünstiger Distanz und ungünstigem Winkel;
 die zeitgerechte und fachmännische Nachsuche nach angeschossenem Wild;
 das rasche Töten angeschossenen Wildes durch Fangschuss;
-die Schonung des Tieres vor unnötiger Angst und unnötigem Schmerz;
+die Schonung des Tieres vor unnötiger Angst und unnötigem
+Schmerz;
 die Beachtung der Wildbret-Hygiene.
 
 2
@@ -445,15 +453,19 @@ kein Schaden an fremdem Eigentum entsteht.
 
 Die Jägerin oder der Jäger ist für ihren oder seinen Schuss in jedem Fall
 persönlich verantwortlich.
+
+7
+
+526.21
 Art. 20
+1
+
+Ausserrhodische Gesetzessammlung
 
 b) Waffen
 
-1
+…*
 
-Als Jagdschusswaffen dürfen nur Waffen verwendet werden, für die ein
-gültiger Jagdwaffenausweis einer oder eines von der Jagdverwaltung anerkannten amtlichen Waffenkontrolleurin oder Waffenkontrolleurs vorliegt. Die
-Jagdverwaltung setzt die Kontrollperiode fest.
 2
 
 Als Jagdschusswaffen kommen in Betracht: ein- oder mehrläufige Kugelgewehre, Repetierkugelgewehre, kombinierte Waffen mit einem oder zwei Kugelläufen und einem oder zwei Schrotläufen, ein- oder mehrläufige Schrotflinten und zweischüssige automatische Schrotflinten.
@@ -479,36 +491,51 @@ Die Verwendung von Schrotpatronen und Flintenlaufgeschossen erfolgt
 nach den für die betreffenden Wildarten geltenden weidmännischen Grundsätzen. *
 4
 
-8
-
 Schrotgrössen über 4,5 mm sind nicht zulässig. *
+
+5
+
+Die Verwendung und das Mitführen von bleihaltigen Jagdkugelpatronen ist
+verboten. Davon ausgenommen ist Munition für den Fangschuss. *
+Art. 21a * d) Schussdistanzen
+1
+
+Die maximal erlaubten Schussdistanzen betragen für den Kugelschuss 200
+Meter und für den Schuss mit Schrot oder Flintenlaufgeschossen 35 Meter.
+2
+
+Bei der maximalen Schussdistanz wird ein Schätzfehler von höchstens 10
+Prozent toleriert.
+Art. 22
+1
+
+e) Jagd- und Schweisshunde *
+
+Für die Jagd dürfen nur Jagdgebrauchshunde sowie Mischlinge innerhalb
+dieser Rassen verwendet werden. *
+
+8
 
 Ausserrhodische Gesetzessammlung
 
-Art. 22
-
 526.21
 
-d) Jagd- und Schweisshunde
-
-1
-
-Für die laute Jagd verwendete Jagdhunde dürfen eine Risthöhe von höchstens 42 cm aufweisen.
 2
 
-Für die Nachsuche müssen auf Schweiss geprüfte Hunde eingesetzt werden.
+Die für die Jagdausübung und zur Nachsuche eingesetzten Hunde müssen
+gemäss den Minimalstandards der technischen Kommission für das Jagdhundewesen (TKJ) der Arbeitsgemeinschaft für das Jagdhundewesen (AGJ)
+ausgebildet und geprüft sein. Über Ausnahmen entscheidet die Jagdverwaltung. *
 3
 
-Die Jagdverwaltung kann die Verwendung von Jagd- und Schweisshunden
-verbieten, die für das Wild eine echte Bedrohung darstellen. Nötigenfalls
-verfügt sie deren entschädigungslose Beseitigung.
+Die Jagdverwaltung kann die Verwendung von einzelnen ungeeigneten
+Jagd- und Schweisshunden verbieten. Im Zweifelsfall ordnet sie eine Eignungsprüfung an. *
 4
 
-Die Jagdverwaltung erlässt in Zusammenarbeit mit den Jagdorganisationen ein Reglement über die Prüfung von Schweisshunden.
+Die Jagdverwaltung erlässt in Zusammenarbeit mit den Jagdorganisationen ein Reglement über den Einsatz der Jagd- und Schweisshunde. *
 Art. 23
 1
 
-e) Motorfahrzeuge, Fallen
+f) Motorfahrzeuge, Fallen *
 
 Die Schussabgabe aus Motorfahrzeugen ist verboten.
 
@@ -518,7 +545,7 @@ Der Gebrauch von Kastenfallen ist ab Beginn der Niederwildjagd bis zum
 Ende der Passjagd gestattet. Gestellte Fallen sind täglich zu kontrollieren.
 Art. 24
 
-f) Ausgraben von Wild und Hunden
+g) Ausgraben von Wild und Hunden *
 
 1
 
@@ -528,12 +555,12 @@ Wildhüter oder an die Jagdverwaltung ausgegraben werden. Die Wildhüterin
 oder der Wildhüter kontrolliert die ordentliche Wiederherstellung des Baus.
 Art. 25
 
-g) Mithilfe Dritter, Personen in Jagdausbildung
+h) Mithilfe Dritter, Personen in Jagdausbildung *
 
 1
 
 Die Mithilfe von Drittpersonen ohne Jagdpatent ist unzulässig. Davon ausgenommen sind der Transport von Rucksäcken, Proviant, Kleidern und
-rechtmässig erlegtem Wild sowie das Führen von Hunden auf der Nachsuche.
+rechtmässig erlegtem Wild, das Führen von Hunden auf der Nachsuche sowie das Treiben auf geführten Treibjagden bei der Niederjagd. *
 2
 
 Personen in Jagdausbildung dürfen als Begleiterinnen oder Begleiter auf
@@ -541,12 +568,13 @@ die Jagd mitgehen und bei Treibjagden mitwirken. Sie dürfen selbst keine
 Abschüsse tätigen.
 Art. 26
 
-h) Eigentum an erlegtem Wild
+i) Eigentum an erlegtem Wild *
 
 1
 
 Das Wild, welches eine Jägerin oder ein Jäger rechtmässig erlegt hat,
 steht ihr oder ihm als Eigentum zu.
+
 9
 
 526.21
@@ -561,7 +589,7 @@ Fallwild und widerrechtlich getötetes Wild gehören dem Staat. Die Jagdpolizeio
 Überfahrenes, vermähtes oder verendet aufgefundenes Wild ist den Jagdpolizeiorganen unverzüglich zu melden.
 Art. 27
 
-i) Schadenersatz
+j) Schadenersatz *
 
 1
 
@@ -612,13 +640,13 @@ b)
 1)
 2)
 
-10
-
 widerrechtlich eingefangene, gefangen gehaltene, erlegte, feilgebotene, erworbene, veräusserte oder transportierte Tiere;
 verbotene Waffen und Fanggeräte;
 
 bGS 321.1
 Vgl. Art. 1 eidg. Jagdverordnung (SR 922.01)
+
+10
 
 Ausserrhodische Gesetzessammlung
 
@@ -672,11 +700,11 @@ c)
 d)
 e)
 f)
-1)
+3)
 
 Kantonale Jagdbanngebiete und Vogelreservate
 
-Als kantonale Jagdbanngebiete und Vogelreservate1) gelten:
+Als kantonale Jagdbanngebiete und Vogelreservate3) gelten:
 
 a)
 b)
@@ -760,10 +788,10 @@ Es koordiniert Massnahmen für den Schutz, die Vernetzung und die Verbesserung d
 1)
 2)
 
-12
-
 Vgl. Art. 10 Tierschutzverordnung (bGS 422.2)
 (bGS 931.11)
+
+12
 
 Ausserrhodische Gesetzessammlung
 
@@ -817,12 +845,9 @@ Jagdberechtigten oder der Jagdpolizeiorgane bedienen.
 
 Die oder der Jagdberechtigte, welche oder welcher zur Selbsthilfe beigezogen wird, meldet dies zum Voraus einer Wildhüterin oder einem Wildhüter
 oder der Jagdverwaltung.
-Art. 42
 
 1)
 2)
-
-b) Ausübung
 
 bGS 931.1
 Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
@@ -830,8 +855,11 @@ Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
 13
 
 526.21
+Art. 42
 
 Ausserrhodische Gesetzessammlung
+
+b) Ausübung
 
 1
 
@@ -851,8 +879,8 @@ c) Mittel
 
 1
 
-Zum Abschuss von Dachs, Fuchs und Marder dürfen nur Schrotflinten, zum
-Abschuss von Sperlingen, Krähen und Elstern auch Flobertwaffen verwendet werden.
+Zum Abschuss von Dachs, Fuchs und Marder dürfen nur Schrotflinten,
+zum Abschuss von Sperlingen, Krähen und Elstern auch Flobertwaffen verwendet werden.
 2
 
 Die Verwendung von Kastenfallen ist zulässig. Sie sind täglich zu
@@ -887,19 +915,20 @@ Das Departement Bau und Volkswirtschaft gibt Fähigkeitsausweise für Jägerinne
 Das Departement Bau und Volkswirtschaft kann ausserkantonale oder im
 angrenzenden Ausland erworbene Fähigkeitsausweise ganz oder teilweise
 anerkennen. *
-Art. 46
 
 1)
 
-14
-
-Jagdprüfungskommission
-
 Art. 2 eidg. Jagdverordnung (SR 922.01)
+
+14
 
 Ausserrhodische Gesetzessammlung
 
+Art. 46
+
 526.21
+
+Jagdprüfungskommission
 
 1
 
@@ -958,7 +987,6 @@ nur im Einverständnis mit der Jagdbehörde des Wohnsitzkantons zur Prüfung zug
 Personen, die inner- und ausserhalb des Kantons eine Eignungsprüfung
 nicht bestanden haben, können erst nach einer Wartefrist von einem Jahr zu
 einer neuen Prüfung antreten.
-
 1)
 
 Vgl. Art. 8 G über die Verwaltungsrechtspflege (bGS 143.1)
@@ -977,8 +1005,8 @@ Die Prüfung umfasst zwei Prüfungsteile.
 
 2
 
-Wer den ersten Prüfungsteil nicht vollständig besteht, wird zum zweiten Teil
-nicht zugelassen.
+Wer den ersten Prüfungsteil nicht vollständig besteht, wird zum zweiten
+Teil nicht zugelassen.
 Art. 50
 1
 
@@ -987,18 +1015,22 @@ a) Fächer
 
 Der erste Prüfungsteil umfasst folgende Fächer:
 
-a) * Waffen, Munition, Optik;
+a) *
 b)
-Waffenhandhabung;
 c)
+
+Waffen, Munition, Optik;
+Waffenhandhabung;
 Schiessen.
+
 2
 
 Er besteht aus einer Schiess- und einer Theorieprüfung.
 
 3
 
-Wer die Schiessprüfung nicht besteht, wird zur Theorieprüfung nicht zugelassen.
+…*
+
 Art. 51
 
 b) Waffen und Munition
@@ -1014,22 +1046,31 @@ der Prüfungskommission zu erwerben.
 Art. 52
 1
 
-c) Schiessprogramm
-
 Für den Kugelschuss gilt folgendes Programm:
 
-a) * Scheibe: Stehender Bock, internationale Rehscheibe, 10er-Einteilung;
-b) * Distanz: 100 Meter;
-c) * Stellung: Wahlweise liegend frei oder sitzend, knieend, stehend angestrichen;
-d) * Anzahl Schüsse: 5;
-e) * Mindestpunktzahl: 42.
+a) *
+b) *
+c) *
+d) *
+e) *
 2
+
+c) Schiessprogramm
+
+Scheibe: Stehender Bock, internationale Rehscheibe, 10er-Einteilung;
+Distanz: 100 Meter;
+Stellung: Wahlweise liegend frei oder sitzend, knieend, stehend
+angestrichen;
+Anzahl Schüsse: 5;
+Mindestpunktzahl: 42.
 
 Für den Schrotschuss gilt folgendes Programm:
 
-a) * Scheibe: Dreiteilige Kipphasenanlage;
+a) *
 
 16
+
+Scheibe: Dreiteilige Kipphasenanlage;
 
 Ausserrhodische Gesetzessammlung
 
@@ -1141,9 +1182,13 @@ Gebühren
 
 Für die Prüfungen werden folgende Gebühren erhoben:
 
-a) * Prüfung in allen Fächern
-b) * Teilprüfung gemäss Art. 45 Abs. 2
-c) * Nachprüfung
+a) *
+b) *
+c) *
+
+Prüfung in allen Fächern
+Teilprüfung gemäss Art. 45 Abs. 2
+Nachprüfung
 
 Fr. 350.–;
 Fr. 250.–;
@@ -1168,9 +1213,21 @@ Regierungsrat offen. Es können nur Rechtsfehler gerügt werden; die Rüge
 der Unangemessenheit ist ausgeschlossen.
 
 VI. Schlussbestimmung
-Art. 58
 
 (6.)
+
+Art. 57a * Übergangsbestimmung vom 25. Januar 2022
+1
+
+Bis zum 31. März 2024 (Ende Jagdjahr 2023/2024) bleibt bleihaltige Jagdkugelmunition zulässig.
+
+18
+
+Ausserrhodische Gesetzessammlung
+
+Art. 58
+
+526.21
 
 Inkrafttreten
 
@@ -1181,15 +1238,16 @@ zusammen mit dem Gesetz in Kraft.
 2
 
 Mit ihrem Inkrafttreten wird die Verordnung vom 1. März 1994 über den Fähigkeitsausweis für die Ausübung der Jagd1) aufgehoben.
-1)
 
-18
+1)
 
 bGS 526.212 (lf. Nr. 476)
 
-Ausserrhodische Gesetzessammlung
+19
 
 526.21
+
+Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1230,6 +1288,20 @@ Beschluss
 27.09.2016
 27.09.2016
 27.09.2016
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+
+20
 
 Inkrafttreten
 18.10.2005
@@ -1269,6 +1341,18 @@ Inkrafttreten
 30.09.2016
 30.09.2016
 30.09.2016
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Element
 Art. 14 Abs. 2, f)
@@ -1308,6 +1392,18 @@ Art. 16 Abs. 1
 Art. 36 Abs. 2
 Art. 39 Abs. 2
 Art. 40 Abs. 1
+Art. 8 Abs. 2
+Art. 8a
+Art. 11 Abs. 2, a)
+Art. 11 Abs. 2, b)
+Art. 20 Abs. 1
+Art. 21 Abs. 5
+Art. 21a
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
 
 Änderung
 geändert
@@ -1343,6 +1439,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1386,8 +1494,73 @@ Lf. Nr. / Abl.
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
 1321 / 2016, S. 1332
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
 
-19
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+
+Inkrafttreten
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Element
+Art. 23
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 26
+Art. 27
+Art. 50 Abs. 3
+Art. 57a
+
+Änderung
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+aufgehoben
+eingefügt
+
+526.21
+Lf. Nr. / Abl.
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+
+21
 
 526.21
 
@@ -1395,11 +1568,29 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 8 Abs. 2
+Art. 8a
+Art. 11 Abs. 2, a)
+Art. 11 Abs. 2, b)
 Art. 14 Abs. 2, f)
 Art. 16 Abs. 1
 Art. 17 Abs. 1
+Art. 20 Abs. 1
 Art. 21 Abs. 3
 Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 21a
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 23
+Art. 24
+Art. 25
+Art. 25 Abs. 1
+Art. 26
+Art. 27
 Art. 27 Abs. 1
 Art. 28 Abs. 2
 Art. 36 Abs. 2
@@ -1410,6 +1601,7 @@ Art. 45 Abs. 1
 Art. 45 Abs. 2
 Art. 46 Abs. 2
 Art. 50 Abs. 1, a)
+Art. 50 Abs. 3
 Art. 52 Abs. 1, a)
 Art. 52 Abs. 1, b)
 Art. 52 Abs. 1, c)
@@ -1425,6 +1617,216 @@ Art. 53 Abs. 1, c)
 Art. 53 Abs. 1, d)
 Art. 53 Abs. 1, e)
 Art. 53 Abs. 1, f)
+
+22
+
+Beschluss
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+18.10.2005
+27.09.2016
+11.05.2015
+25.01.2022
+18.10.2005
+18.10.2005
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+25.01.2022
+11.05.2015
+11.05.2015
+27.09.2016
+11.05.2015
+27.09.2016
+27.09.2016
+11.05.2015
+11.05.2015
+11.05.2015
+20.08.2013
+25.01.2022
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+20.08.2013
+
+Inkrafttreten
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+18.10.2005
+30.09.2016
+01.01.2016
+01.02.2022
+18.10.2005
+18.10.2005
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2016
+01.01.2016
+30.09.2016
+01.01.2016
+30.09.2016
+30.09.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2014
+01.02.2022
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+Lf. Nr. / Abl.
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+924 / 2005, S. 968
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
+1453 / 28.01.2022
+924 / 2005, S. 968
+924 / 2005, S. 968
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1453 / 28.01.2022
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
+1321 / 2016, S. 1332
+1321 / 2016, S. 1332
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1287 / 2015, S. 588
+1259 / 2013, S. 932
+1453 / 28.01.2022
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+1259 / 2013, S. 932
+
+Ausserrhodische Gesetzessammlung
+
+Element
 Art. 53 Abs. 1, g)
 Art. 53 Abs. 1, h)
 Art. 53 Abs. 2
@@ -1432,40 +1834,9 @@ Art. 56 Abs. 1, a)
 Art. 56 Abs. 1, b)
 Art. 56 Abs. 1, c)
 Art. 57 Abs. 1
-
-20
+Art. 57a
 
 Beschluss
-18.10.2005
-27.09.2016
-11.05.2015
-18.10.2005
-18.10.2005
-11.05.2015
-11.05.2015
-27.09.2016
-11.05.2015
-27.09.2016
-27.09.2016
-11.05.2015
-11.05.2015
-11.05.2015
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
-20.08.2013
 20.08.2013
 20.08.2013
 20.08.2013
@@ -1473,38 +1844,9 @@ Beschluss
 20.08.2013
 20.08.2013
 11.05.2015
+25.01.2022
 
 Inkrafttreten
-18.10.2005
-30.09.2016
-01.01.2016
-18.10.2005
-18.10.2005
-01.01.2016
-01.01.2016
-30.09.2016
-01.01.2016
-30.09.2016
-30.09.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1512,38 +1854,9 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2016
+01.02.2022
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1551,38 +1864,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
+526.21
 Lf. Nr. / Abl.
-924 / 2005, S. 968
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-924 / 2005, S. 968
-924 / 2005, S. 968
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
-1259 / 2013, S. 932
 1259 / 2013, S. 932
 1259 / 2013, S. 932
 1259 / 2013, S. 932
@@ -1590,3 +1875,6 @@ Lf. Nr. / Abl.
 1259 / 2013, S. 932
 1259 / 2013, S. 932
 1287 / 2015, S. 588
+1453 / 28.01.2022
+
+23
