@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/22451/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "pdf"
 ---
 
 52.11
 Reglement über den Zivilschutz (ZSR)
-vom 23.06.2004 (Fassung in Kraft getreten am 01.01.2013)
+vom 23.06.2004 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 23. März 2004 über den Zivilschutz (ZSG);
@@ -19,8 +19,8 @@ gestützt auf die Verordnung des Bundesrates vom 5. Dezember 2003 über
 den Zivilschutz (ZSV);
 gestützt auf die Verordnung des Bundesrates vom 6. Juni 2008 über Einsätze
 des Zivilschutzes zugunsten der Gemeinschaft (VEZG);
-gestützt auf die Verordnung des Bundesrates vom 9. Dezember 2003 über
-die Funktionen, die Grade und den Sold im Zivilschutz (FGSV);
+gestützt auf die Verordnung des Bundesrates vom 9. Dezember 2003 über die
+Funktionen, die Grade und den Sold im Zivilschutz (FGSV);
 gestützt auf die Verordnung des Bundesrates vom 18. August 2010 über die
 Warnung und Alarmierung (AV);
 auf Antrag der Sicherheits- und Justizdirektion,
@@ -41,23 +41,26 @@ deren Zuständigkeiten fest.
 Die Bestimmungen des Gesetzes über den Bevölkerungsschutz (BevSG)
 bleiben vorbehalten.
 Art. 2
-Sicherheits- und Justizdirektion (Art. 4 ZSG)
+Sicherheits-, Justiz- und Sportdirektion (Art. 4 ZSG)
 1
-Die Sicherheits- und Justizdirektion (die Direktion) ist die zuständige
-kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer
-Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für Bevölkerungsschutz und Militär (das Amt).
+Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist die zuständige kantonale Behörde im Bereich des Zivilschutzes. Für die Erfüllung ihrer
+Aufgaben und für die Wahrnehmung ihrer Kompetenzen gemäss den Bestimmungen dieses Reglements verfügt sie über das Amt für Bevölkerungsschutz
+und Militär (das Amt).
 
 1
 
 52.11
 
 Zivilschutz – R
-2
 
-Sie ernennt die Kommandanten der Einsatzkompanien, die stellvertreten den Kommandanten sowie die Stabsoffiziere dieser Kompanien. Die betroffenen Oberamtmänner nehmen dazu Stellung.
+Sie ernennt die Kommandanten der Einsatzkompanien, die stellvertretenden
+Kommandanten sowie die Stabsoffiziere dieser Kompanien. Die betroffenen
+Oberamtmänner nehmen dazu Stellung.
 3
 Sie erlässt die notwendigen Ausführungsbestimmungen zuhanden der
 Gemeinden und der Privatpersonen.
+2
+
 Art. 3
 Amt für Gesundheit (Art. 4 und 19 ZSG)
 1
@@ -85,7 +88,8 @@ a) Züge für die Führungsunterstützung;
 b) Betreuungszüge;
 c) Unterstützungszüge;
 d) einen Logistikzug;
-e) einen Infrastrukturzug für die periodischen Kontrollen der Schutzbauten und den Unterhalt der Zivilschutzeinrichtungen im ganzen Kanton;
+e) einen Infrastrukturzug für die periodischen Kontrollen der Schutzbauten
+und den Unterhalt der Zivilschutzeinrichtungen im ganzen Kanton;
 f)
 Führungsunterstützungsgruppen, die von den Gemeindeführungsorganen (GFO) eingesetzt werden können.
 3
@@ -95,15 +99,14 @@ a) einen Zug für die Führungsunterstützung;
 b) Unterstützungszüge;
 c) einen Betreuungszug;
 d) einen Logistikzug.
-
+4
+Das Amt legt die Organisation der Einsatzkompanien genauer fest. Es ernennt die Mitglieder des Kaders, die nicht von der Direktion ernannt werden.
 2
 
 52.11
 
 Zivilschutz – R
-4
 
-Das Amt legt die Organisation der Einsatzkompanien genauer fest. Es ernennt die Mitglieder des Kaders, die nicht von der Direktion ernannt wer den.
 Art. 7
 Grade (Art. 1 FGSV)
 1
@@ -131,63 +134,63 @@ Art. 10
 
 …
 
-4
-
-Schutzdienstpflichtige Personen
-
+4 Schutzdienstpflichtige Personen
 Art. 11
 Einteilung (Art. 10 ZSG)
 1
 Das Amt meldet den Kommandanten der Rekrutierungszentren jährlich die
 Anzahl der benötigten Schutzdienstpflichtigen nach Grundfunktionen sowie
 den ungefähren Zeitpunkt und den Ort der Grundausbildung.
-2
-Schutzdienstpflichtige Personen, die älter als 30 Jahre sind oder die bis
-zum vollendeten 23. Altersjahr die Grundausbildung nicht absolviert haben,
-werden in die Reserve eingeteilt, sofern der vorgeschriebene Personalbedarf
-der Formationen gedeckt ist.
+Schutzdienstpflichtige Personen, die älter als 30 Jahre sind oder die bis zum
+vollendeten 23. Altersjahr die Grundausbildung nicht absolviert haben, werden in die Reserve eingeteilt, sofern der vorgeschriebene Personalbedarf der
+Formationen gedeckt ist.
 3
-Das Amt entscheidet über die Aufnahme von Freiwilligen und kann diese
-zu einem Informationstag einladen. Es entscheidet auf deren schriftliches
-Gesuch hin über die Entlassung der Freiwilligen.
+Das Amt entscheidet über die Aufnahme von Freiwilligen und kann diese zu
+einem Informationstag einladen. Es entscheidet auf deren schriftliches Gesuch hin über die Entlassung der Freiwilligen.
+2
+
 Art. 12
 Befreiung, vorzeitige Entlassung und Ausschluss (Art. 11 ZSG)
 1
 Das Amt entscheidet über die Befreiung, die vorzeitige Entlassung und den
 Ausschluss vom Zivilschutzdienst. Es entscheidet ebenfalls über die Wiederaufnahme in den Zivilschutzdienst.
-
+2
+Gesuche um vorzeitige Entlassung sind an das Amt zu richten. Sie müssen
+schriftlich und gegebenenfalls unter Beilage des Dienstbüchleins eingereicht
+werden. Bei der vorzeitigen Entlassung der Feuerwehrleute wird zuvor die
+Stellungnahme der Kantonalen Gebäudeversicherungsanstalt eingeholt.
 3
 
 52.11
 
 Zivilschutz – R
-2
 
-Gesuche um vorzeitige Entlassung sind an das Amt zu richten. Sie müssen
-schriftlich und gegebenenfalls unter Beilage des Dienstbüchleins eingereicht werden. Bei der vorzeitigen Entlassung der Feuerwehrleute wird zu vor die Stellungnahme der Kantonalen Gebäudeversicherungsanstalt eingeholt.
-3
 Die Befreiung von der Dienstpflicht wird von Amtes wegen verfügt.
-4
 Das Amt entlässt die schutzdienstpflichtigen Personen, die ihre Dienstpflicht erfüllt haben.
+3
+4
+
 Art. 13
 
 Dienstverschiebung und Urlaub (Art. 12 Abs. 2 ZSG) – Im Allgemeinen
 1
-Das Amt entscheidet über Gesuche um Dienstverschiebung und über Urlaubsgesuche, die vor Dienstbeginn eingereicht worden sind. Bei Mitgliedern des Kaders wird zuvor der betreffende Kommandant angehört. Während des Dienstes liegt die Zuständigkeit für Urlaube und administrative
-Entlassungen beim Kommandanten des Kurses oder der betreffenden Formation.
+Das Amt entscheidet über Gesuche um Dienstverschiebung und über Urlaubsgesuche, die vor Dienstbeginn eingereicht worden sind. Bei Mitgliedern
+des Kaders wird zuvor der betreffende Kommandant angehört. Während des
+Dienstes liegt die Zuständigkeit für Urlaube und administrative Entlassungen
+beim Kommandanten des Kurses oder der betreffenden Formation.
 2
-Dienstverschiebung und Urlaub können nur aus wichtigen Gründen
-gewährt werden. Die Bestimmungen der Verordnung des Bundesrates vom
-19. November 2003 über die Militärdienstpflicht (MDV) gelten sinngemäss.
+Dienstverschiebung und Urlaub können nur aus wichtigen Gründen gewährt
+werden. Die Bestimmungen der Verordnung des Bundesrates vom 19. November 2003 über die Militärdienstpflicht (MDV) gelten sinngemäss.
 3
 Bei einer Verschiebung eines Ausbildungskurses setzt das Amt einen Nachholkurs an, der in der Regel im gleichen Jahr besucht werden muss.
 Art. 14
 
 Dienstverschiebung und Urlaub (Art. 12 Abs. 2 ZSG) – Gesundheitliche Gründe
 1
-Die ärztliche Beurteilung der Diensttauglichkeit der schutzdienstpflichtigen Personen erfolgt durch:
-a) den Vertrauensarzt, wenn das Gesuch vor Kursbeginn eingereicht
-wird; das Gesuch ist an das Amt zu richten;
+Die ärztliche Beurteilung der Diensttauglichkeit der schutzdienstpflichtigen
+Personen erfolgt durch:
+a) den Vertrauensarzt, wenn das Gesuch vor Kursbeginn eingereicht wird;
+das Gesuch ist an das Amt zu richten;
 b) den Kursarzt, wenn das Gesuch während des Kurses eingereicht wird.
 2
 Kranke Personen, die sich fortbewegen können, müssen sich bei Dienstbeginn melden.
@@ -200,12 +203,6 @@ Art. 14a
 
 …
 
-4
-
-52.11
-
-Zivilschutz – R
-
 Art. 15
 Kontrolle über die Schutzdienstpflichtigen (Art. 12 Abs. 3 ZSG)
 1
@@ -213,13 +210,19 @@ Die Kontrolle über die Schutzdienstpflichtigen umfasst den Namen, den
 Vornamen, die AHV-Nummer, die Adresse, die Zivilschutzfunktion, die geleisteten Tage und Dienste sowie die Gründe für die vorzeitige Entlassung
 und für die Befreiung.
 2
-Das Amt verfügt gemäss den Bestimmungen des Bundesrechts über die
-Daten des Personal-Informationssystems der Armee (PISA).
-3
-Das Amt hat gemäss der einschlägigen Verordnung Zugang zur Informatik plattform der Einwohnerregisterdaten.
+Das Amt verfügt gemäss den Bestimmungen des Bundesrechts über die Daten des Personal-Informationssystems der Armee (PISA).
+4
+
+52.11
+
+Zivilschutz – R
+
+Das Amt hat gemäss der einschlägigen Verordnung Zugang zur Informatikplattform der Einwohnerregisterdaten.
 4
 Das Amt teilt den Kommandanten der Formationen die Ergebnisse der
 Kontrolle über die Schutzdienstpflichtigen mit.
+3
+
 5
 
 Ausbildung
@@ -255,6 +258,13 @@ den Ort der Kurse.
 2
 Die Prioritäten der Ausbildung werden folgendermassen festgelegt:
 a) Übungen der Formationen;
+b) Kontrolle der Schutzräume;
+c) Einsätze zu Gunsten des Gemeinwesens;
+d) Einsätze zu Gunsten von Privatpersonen.
+3
+Das Kursplakat gilt als Aufgebot für die Wiederholungskurse; die Schutzdienstpflichtigen erhalten ausserdem ein persönliches Aufgebot.
+4
+…
 
 5
 
@@ -262,16 +272,10 @@ a) Übungen der Formationen;
 
 Zivilschutz – R
 
-b) Kontrolle der Schutzräume;
-c) Einsätze zu Gunsten des Gemeinwesens;
-d) Einsätze zu Gunsten von Privatpersonen.
-3
-Das Kursplakat gilt als Aufgebot für die Wiederholungskurse; die Schutz dienstpflichtigen erhalten ausserdem ein persönliches Aufgebot.
-4
-…
-5
 Schutzdienstpflichtige, die zehn Tage vor Beginn des Wiederholungskurses
 noch kein Aufgebot erhalten haben, informieren unverzüglich das Amt.
+5
+
 Art. 19
 Kursprogramm und Kursbericht (Art. 13 Abs. 1 ZSG)
 1
@@ -289,50 +293,46 @@ Kurskosten
 Das Amt übernimmt die Kosten für die Ausbildungsdienste bis zu einem
 Betrag von 30 Franken pro Person und Tag.
 2
-Diese Kosten bestehen namentlich aus dem Sold sowie den Kosten für
-Verpflegung, Verbrauchsmaterial und die Benützung von Fahrzeugen.
+Diese Kosten bestehen namentlich aus dem Sold sowie den Kosten für Verpflegung, Verbrauchsmaterial und die Benützung von Fahrzeugen.
 3
 Nach dem Kurs lässt der verantwortliche Fourier dem Amt eine Kostenabrechnung zukommen.
-6
-
-Einsatz
-
+6 Einsatz
 Art. 21
 Alarm – Im Allgemeinen (Art. 17 AV)
 1
 Das Amt erstellt eine allgemeine Planung des Alarmnetzes und der Installation von stationären Sirenen.
 2
-Die Gemeinden erstellen eine Planung für die Inbetriebsetzung der not wendigen Alarmierungsmittel für die Information jenes Bevölkerungsteils,
-der durch die üblichen Alarmierungsmittel nicht erreicht werden kann.
+Die Gemeinden erstellen eine Planung für die Inbetriebsetzung der notwendigen Alarmierungsmittel für die Information jenes Bevölkerungsteils, der
+durch die üblichen Alarmierungsmittel nicht erreicht werden kann.
+3
+Die Alarmierungsbereitschaft, die Alarmierung der Bevölkerung und die
+Verbreitung von Verhaltensanweisungen werden von den Organen ausgeführt, die in der Gesetzgebung über den Bevölkerungsschutz dafür vorgesehen sind. Die Zuständigkeit der Bundesorgane bleibt vorbehalten.
+Art. 22
+Alarm – Sirenen (Art. 18 AV)
+1
+Die Gemeinden sind gemäss den Bestimmungen des Bundesrechts und den
+Richtlinien des Amtes dazu verpflichtet, Alarmsirenen zu installieren und für
+deren Wartung zu sorgen.
 
 6
 
 52.11
 
 Zivilschutz – R
-3
 
-Die Alarmierungsbereitschaft, die Alarmierung der Bevölkerung und die
-Verbreitung von Verhaltensanweisungen werden von den Organen ausgeführt, die in der Gesetzgebung über den Bevölkerungsschutz dafür vorgese hen sind. Die Zuständigkeit der Bundesorgane bleibt vorbehalten.
-Art. 22
-Alarm – Sirenen (Art. 18 AV)
-1
-Die Gemeinden sind gemäss den Bestimmungen des Bundesrechts und den
-Richtlinien des Amtes dazu verpflichtet, Alarmsirenen zu installieren und
-für deren Wartung zu sorgen.
-2
 Kommen die Gemeinden ihren Pflichten nicht nach, so kann das Amt die
 Ausführung anordnen.
 3
 Probealarme für den «Allgemeinen Alarm» werden entsprechend den Vorschriften des Bundes durchgeführt. Das Amt benachrichtigt die Bevölkerung
 über das Amtsblatt und die Presse.
+2
+
 Art. 23
 Einsatz der Formationen (Art. 14 ZSG) – Gesuche
 1
-Körperschaften und Organe, die den Einsatz von Zivilschutzformationen
-beantragen wollen, teilen dies dem Amt unverzüglich mit und geben die Art
-und die voraussichtliche Dauer des Einsatzes sowie die vorgesehene Zahl
-der einzusetzenden Schutzdienstpflichtigen an.
+Körperschaften und Organe, die den Einsatz von Zivilschutzformationen beantragen wollen, teilen dies dem Amt unverzüglich mit und geben die Art
+und die voraussichtliche Dauer des Einsatzes sowie die vorgesehene Zahl der
+einzusetzenden Schutzdienstpflichtigen an.
 2
 Bei Einsatzende liefern die Kommandanten der eingesetzten Formationen
 dem Amt einen Einsatzbericht mit der Teilnehmerliste und der Anzahl der
@@ -343,27 +343,17 @@ Einsatz der Formationen (Art. 14 ZSG) – Kosten
 Die Einsatzkosten werden von der Körperschaft übernommen, die um den
 Einsatz der Zivilschutzformation ersucht.
 2
-Bei den Kosten handelt es sich um den Sold der schutzdienstpflichtigen
-Personen, die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und
-die Benützung von Fahrzeugen.
+Bei den Kosten handelt es sich um den Sold der schutzdienstpflichtigen Personen, die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und die
+Benützung von Fahrzeugen.
 Art. 25
 
 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–
 12 VEZG) – Gesuche
 1
-Gemeinden, die den Einsatz des Zivilschutzes für praktische Arbeiten zu
-ihren Gunsten beantragen, müssen grundsätzlich vor dem 30. September des
+Gemeinden, die den Einsatz des Zivilschutzes für praktische Arbeiten zu ihren Gunsten beantragen, müssen grundsätzlich vor dem 30. September des
 Vorjahres ein begründetes schriftliches Gesuch beim Amt einreichen.
 2
-Gesuche von Privatpersonen für Arbeiten müssen in derselben Form und
-innerhalb derselben Frist beim Amt eingereicht werden.
-
-7
-
-52.11
-
-Zivilschutz – R
-
+Gesuche von Privatpersonen für Arbeiten müssen in derselben Form und innerhalb derselben Frist beim Amt eingereicht werden.
 Art. 26
 
 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–
@@ -377,7 +367,16 @@ sind.
 3
 Sie fügen ihrem Gesuch die notwendigen Unterlagen bei, insbesondere:
 a) ein Programm der Veranstaltung oder der beantragten Arbeiten, gegebenenfalls mit den Statuten der Vereinigung;
-b) das Budget der Veranstaltung oder der Arbeiten.
+7
+
+52.11
+
+Zivilschutz – R
+
+b)
+
+das Budget der Veranstaltung oder der Arbeiten.
+
 Art. 27
 
 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–
@@ -394,35 +393,23 @@ Art. 28
 Praktische Arbeiten zugunsten der Gemeinschaft (Art. 2 und 8–
 12 VEZG) – Kosten
 1
-Die Kosten der zu Gunsten von Gemeinden geleisteten Arbeiten werden
-gemäss den in Artikel 23 Abs. 2 und 4 ZSG festgelegten Grundsätzen zwischen dem Staat und allen Gemeinden aufgeteilt.
+Die Kosten der zu Gunsten von Gemeinden geleisteten Arbeiten werden gemäss den in Artikel 23 Abs. 2 und 4 ZSG festgelegten Grundsätzen zwischen
+dem Staat und allen Gemeinden aufgeteilt.
 2
 Die Privatpersonen tragen die Kosten der von ihnen verlangten Arbeiten.
 3
 Diese Kosten umfassen den Sold für die schutzdienstpflichtigen Personen,
-die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und die Benützung von Fahrzeugen, sofern sie nicht vom Gesuchssteller übernommen
-werden.
-7
-7.1
-
-Schutzbauten und Material
-Schutzräume und Kommandoeinrichtungen
-
+die Kosten für Verpflegung, Unterkunft, Verbrauchsmaterial und die Benützung von Fahrzeugen, sofern sie nicht vom Gesuchssteller übernommen werden.
+7 Schutzbauten und Material
+7.1 Schutzräume und Kommandoeinrichtungen
 Art. 29
 Baupflicht (Art. 15 Abs. 1, 17 und 19 ZSG) – Grundsatz
 1
-Der Staatsrat legt die Bauplanung für die Kommandoeinrichtungen fest,
-die namentlich den Ort und die Frist zur Erstellung dieser Einrichtungen
-beinhaltet.
-
-8
-
-52.11
-
-Zivilschutz – R
+Der Staatsrat legt die Bauplanung für die Kommandoeinrichtungen fest, die
+namentlich den Ort und die Frist zur Erstellung dieser Einrichtungen beinhaltet.
 2
-
-Die Gemeinden sind verpflichtet, bei jeder sich bietenden Gelegenheit öffentliche Schutzräume und gegebenenfalls gemeinsame private Schutzräu me zu bauen.
+Die Gemeinden sind verpflichtet, bei jeder sich bietenden Gelegenheit öffentliche Schutzräume und gegebenenfalls gemeinsame private Schutzräume
+zu bauen.
 3
 …
 Art. 30
@@ -432,9 +419,16 @@ Baupflicht (Art. 18 ZSV)
 1
 Das Amt ist für die Befreiung von der Pflicht, einen privaten oder öffentlichen Schutzraum in den von der Bundesgesetzgebung vorgesehenen Fällen
 zu erstellen, zuständig.
-2
+8
+
+52.11
+
+Zivilschutz – R
+
 Das begründete Gesuch muss vor der öffentlichen Planauflage eingereicht
 werden.
+2
+
 Art. 31
 
 Baupflicht (Art. 15 Abs. 1, 17 und 19 ZSG) – Steuerung des
@@ -468,22 +462,23 @@ Die Schlusskontrollen der neuen und der modernisierten Schutzräume werden vom A
 Schlusskontrolle der Kommandoeinrichtungen beauftragt werden.
 4
 Die Gemeinden, die über die notwendigen technischen Dienste verfügen,
-nehmen die Schlusskontrolle der privaten Schutzräume und der gemeinsa men privaten Schutzräume vor. Das Amt kann bei diesen Kontrollen mitwirken.
-9
-
-52.11
-
-Zivilschutz – R
+nehmen die Schlusskontrolle der privaten Schutzräume und der gemeinsamen
+privaten Schutzräume vor. Das Amt kann bei diesen Kontrollen mitwirken.
 5
-
 Die Bestimmungen der Gesetzgebung über die Raumplanung und die Bauten zum Baubewilligungsverfahren bleiben vorbehalten.
 Art. 35
 Periodische Kontrollen (Art. 15 Abs. 3 ZSG)
 1
 Die Schutzräume sowie die Kommandoeinrichtungen und deren Ausrüstungsmaterial werden mindestens alle zehn Jahre kontrolliert.
 2
-Über diese Kontrollen wird für das Amt und den Eigentümer ein Bericht
-erstellt.
+Über diese Kontrollen wird für das Amt und den Eigentümer ein Bericht erstellt.
+
+9
+
+52.11
+
+Zivilschutz – R
+
 Art. 36
 Ersatzvornahme (Art. 20 ZSG)
 1
@@ -493,17 +488,13 @@ eingehalten, ordnet es folgende Massnahmen an:
 a) die rückwirkende Entrichtung eines Ersatzbeitrages für jeden nicht erstellten oder nicht konformen Schutzplatz;
 b) Ersatzvornahme auf Kosten des Verpflichteten.
 2
-Kommen die Gemeinden ihren Pflichten nicht nach, so ergreift der Oberamtmann auf Verlangen des Amtes die Vollzugsmassnahmen, die in der Gesetzgebung über die Gemeinden vorgesehen sind. Falls jedoch eine Gemeinde die fehlenden Schutzplätze, für die bereits Ersatzbeiträge einkassiert
-wurden, nicht erstellt, kann der Oberamtmann auf Ersuchen des Amtes fordern, dass der Schutzraum in irgendeinem neuen Gebäude erstellt wird.
+Kommen die Gemeinden ihren Pflichten nicht nach, so ergreift der Oberamtmann auf Verlangen des Amtes die Vollzugsmassnahmen, die in der Gesetzgebung über die Gemeinden vorgesehen sind. Falls jedoch eine Gemeinde die fehlenden Schutzplätze, für die bereits Ersatzbeiträge einkassiert wurden, nicht erstellt, kann der Oberamtmann auf Ersuchen des Amtes fordern,
+dass der Schutzraum in irgendeinem neuen Gebäude erstellt wird.
 Art. 37
 Aufhebung (Art. 29 ZSV)
 1
-Das Amt ist dafür zuständig, die Aufhebung von Schutzräumen zu bewilligen und Massnahmen zu ergreifen, wenn Schutzräume ohne Bewilligung
-aufgehoben werden.
-7.2
-
-Bauten des Sanitätsdienstes
-
+Das Amt ist dafür zuständig, die Aufhebung von Schutzräumen zu bewilligen und Massnahmen zu ergreifen, wenn Schutzräume ohne Bewilligung aufgehoben werden.
+7.2 Bauten des Sanitätsdienstes
 Art. 38
 Baupflicht und Unterhalt (Art. 19 ZSG)
 1
@@ -514,14 +505,7 @@ Standort, die Erstellung und die Verwaltung dieser Bauten umfasst.
 Das Amt für Gesundheit sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung der Bauten des Sanitätsdienstes. Es kann diese
 Aufgabe durch Vertrag einer anderen Instanz übertragen.
 3
-Die Aufgaben, die vom Bundesrecht den Trägerschaften der Bauten des
-Sanitätsdienstes übertragen werden, bleiben vorbehalten.
-10
-
-52.11
-
-Zivilschutz – R
-
+Die Aufgaben, die vom Bundesrecht den Trägerschaften der Bauten des Sanitätsdienstes übertragen werden, bleiben vorbehalten.
 Art. 39
 Periodische Kontrollen (Art. 19 ZSG)
 1
@@ -532,6 +516,13 @@ anfordern.
 2
 Es kann von der zuständigen Bundesbehörde mit der Schlusskontrolle der
 neuen Bauten und der erneuerten Anlagen beauftragt werden.
+
+10
+
+52.11
+
+Zivilschutz – R
+
 7.3
 
 Unterhalt von Material und Anlagen der Gemeinden
@@ -539,8 +530,10 @@ Unterhalt von Material und Anlagen der Gemeinden
 Art. 40
 Unterhalt
 1
-Unter dem Unterhalt von Material und von Anlagen der Gemeinden versteht man die geeigneten Massnahmen zur Erhaltung und zur Wiederherstel lung des betriebssicheren und einwandfreien Zustands des Rettungsmaterials der Gemeinden, des Materials der öffentlichen Schutzräume und der
-Kommandoeinrichtungen und der entsprechenden Anlagen.
+Unter dem Unterhalt von Material und von Anlagen der Gemeinden versteht
+man die geeigneten Massnahmen zur Erhaltung und zur Wiederherstellung
+des betriebssicheren und einwandfreien Zustands des Rettungsmaterials der
+Gemeinden, des Materials der öffentlichen Schutzräume und der Kommandoeinrichtungen und der entsprechenden Anlagen.
 2
 Der Unterhalt umfasst Wartungsarbeiten, Reparaturen und Kontrollen.
 3
@@ -551,30 +544,22 @@ Reparaturen
 1
 Kleinere Reparaturen werden von den Einsatzkompanien durchgeführt.
 2
-Formationen, die nicht in der Lage sind, diese Reparaturen selbst auszu führen, teilen dies dem Amt mit. Das Amt lässt von einem spezialisierten
-Unternehmen einen Kostenvoranschlag erstellen.
+Formationen, die nicht in der Lage sind, diese Reparaturen selbst auszuführen, teilen dies dem Amt mit. Das Amt lässt von einem spezialisierten Unternehmen einen Kostenvoranschlag erstellen.
 3
 Kostenvoranschläge von über 1000 Franken müssen dem Amt unterbreitet
-werden; dieses entscheidet, ob die Reparatur von einem anerkannten Reparaturzentrum oder einem privaten Unternehmen ausgeführt werden soll.
-Wenn sich die Reparatur angesichts der Abnützung des in Frage stehenden
-Gegenstandes als zu kostspielig erweist, kann das Amt verlangen, dass er ersetzt wird.
+werden; dieses entscheidet, ob die Reparatur von einem anerkannten Reparaturzentrum oder einem privaten Unternehmen ausgeführt werden soll. Wenn
+sich die Reparatur angesichts der Abnützung des in Frage stehenden Gegenstandes als zu kostspielig erweist, kann das Amt verlangen, dass er ersetzt
+wird.
 Art. 42
 Inventar
 1
 Das Amt und die Zivilschutformationen führen über das Rettungsmaterial
 und das Material der Anlagen ein Inventar. Das Material muss zweckmässig
 gelagert werden.
-
-11
-
-52.11
-
-Zivilschutz – R
-
 Art. 43
 Materialwart
 1
-Die Zivilschutzformationen verfügen je über mindestens einen Material wart.
+Die Zivilschutzformationen verfügen je über mindestens einen Materialwart.
 2
 Sie stellen dem Amt jährlich im Januar einen Bericht über den Zustand des
 Materials und der Anlagen zu. Die Berichte sind vorher von den Kommandanten der betreffenden Formationen zu genehmigen.
@@ -582,9 +567,16 @@ Art. 44
 Kontrolle des Rettungsmaterials
 1
 Das Amt kontrolliert das Rettungsmaterial in der Regel alle fünf Jahre.
+
+11
+
+52.11
+
+Zivilschutz – R
+
+Die Zivilschutzformationen bleiben für die periodische Kontrolle ihres Materials selbst verantwortlich.
 2
-Die Zivilschutzformationen bleiben für die periodische Kontrolle ihres
-Materials selbst verantwortlich.
+
 Art. 45
 Andere Benützung
 1
@@ -592,7 +584,7 @@ Das Material der Bauten und Anlagen darf nur mit der Zustimmung des
 Amtes für zivilschutzfremde Zwecke verwendet werden.
 2
 Wird Rettungsmaterial Partnerorganisationen zur Verfügung gestellt (Art.
-21 Abs. 3 ZSG), so muss ein Protokoll über die Materialabgabe erstellt wer den.
+21 Abs. 3 ZSG), so muss ein Protokoll über die Materialabgabe erstellt werden.
 8
 
 Finanzierung
@@ -613,23 +605,13 @@ h) die Kosten für Zubehör und kleineres Gebrauchsmaterial;
 i)
 die Verwaltungskosten.
 2
-Als Betriebskosten der Alarmsysteme im Sinne von Artikel 23 Abs. 2 Bst.
-d ZSG gelten:
+Als Betriebskosten der Alarmsysteme im Sinne von Artikel 23 Abs. 2 Bst. d
+ZSG gelten:
 a) die Kosten für Mietleitungen;
 b) die Kosten für die Wartung des Fernsteuerungssystems;
-12
-
-52.11
-
-Zivilschutz – R
-
-c)
-d)
-
-die Reparaturkosten;
-die Kosten für den Austausch von Sirenen, sofern diese nicht vom
-Bund übernommen werden.
-
+c) die Reparaturkosten;
+d) die Kosten für den Austausch von Sirenen, sofern diese nicht vom Bund
+übernommen werden.
 Art. 47
 
 Belastung der Kostenanteile der Gemeinden (Art. 23 Abs. 4
@@ -637,17 +619,23 @@ ZSG)
 1
 Der Kostenanteil zu Lasten einer Gemeinde wird dem Konto dieser
 Gemeinde bei der Finanzverwaltung belastet.
+
+12
+
+52.11
+
+Zivilschutz – R
+
 Art. 48
 Ersatzbeiträge (Art. 24a und 24b ZSG)
 1
-Die Ersatzbeiträge für Schutzplätze in öffentlichen, privaten oder gemein samen privaten Schutzräumen betragen 800 Franken pro Platz.
+Die Ersatzbeiträge für Schutzplätze in öffentlichen, privaten oder gemeinsamen privaten Schutzräumen betragen 800 Franken pro Platz.
 2
 Die Oberämter stellen den Betrag der Ersatzbeiträge bei der Erteilung der
 Baubewilligung aufgrund der Angaben des Amts in Rechnung.
 3
 Das Amt bestimmt die Beträge, die von den Gemeinden oder vom Staat an
-die Eigentümer ausgerichtet werden müssen, die gemeinsame private
-Schutzräume errichten.
+die Eigentümer ausgerichtet werden müssen, die gemeinsame private Schutzräume errichten.
 Art. 48a
 
 …
@@ -665,10 +653,7 @@ Die Pauschalbeiträge des Bundes für die Unterhaltskosten der geschützten
 Bauten werden an das Amt überwiesen.
 2
 Das Amt verteilt diese Beiträge an die Empfänger.
-9
-
-Strafverfolgung (Art. 30 ZSG)
-
+9 Strafverfolgung (Art. 30 ZSG)
 Art. 50
 1
 Die Ermittlungen im Rahmen eines Strafverfahrens werden vom Amt
@@ -676,21 +661,11 @@ durchgeführt. Es hört die beschuldigte Person an, nimmt alle notwendigen
 Untersuchungshandlungen vor und erstellt ein Einvernahmeprotokoll.
 2
 Das Amt kann in leichten Fällen Verwarnungen aussprechen. Für diese
-Massnahme wird eine Gebühr von 80 bis 200 Franken erhoben, je nach
-Zeit- und Arbeitaufwand. Im Übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
-
-13
-
-52.11
-
-Zivilschutz – R
+Massnahme wird eine Gebühr von 80 bis 200 Franken erhoben, je nach Zeitund Arbeitaufwand. Im Übrigen gelten die Bestimmungen des Gesetzes über
+die Verwaltungsrechtspflege.
 3
-
-Die Staatsanwaltschaft informiert das Amt über die ausgesprochenen Strafurteile. Das Amt hat Zugang zu den Strafakten der verurteilten schutzdienst pflichtigen Personen. Die Bestimmungen der Schweizerische Strafprozessordnung gelten sinngemäss.
-10
-
-Schlussbestimmungen
-
+Die Staatsanwaltschaft informiert das Amt über die ausgesprochenen Strafurteile. Das Amt hat Zugang zu den Strafakten der verurteilten schutzdienstpflichtigen Personen. Die Bestimmungen der Schweizerische Strafprozessordnung gelten sinngemäss.
+10 Schlussbestimmungen
 Art. 51
 
 …
@@ -698,6 +673,11 @@ Art. 51
 Art. 52
 
 …
+13
+
+52.11
+
+Zivilschutz – R
 
 Art. 53
 
@@ -713,8 +693,8 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a) das Reglement vom 26. September 2000 über den Zivilschutz (RZS;
 SGF 52.11);
-b) der Tarif vom 23. November 1999 über die Beiträge für den Ersatz
-und den Einkauf von Schutzplätzen;
+b) der Tarif vom 23. November 1999 über die Beiträge für den Ersatz und
+den Einkauf von Schutzplätzen;
 c) der Beschluss vom 11. Januar 1999 über die Organisation des Zivilschutzes «ZSO 2000 FR» (SGF 52.22).
 Art. 56
 
@@ -729,13 +709,6 @@ Art. 57
 1
 Das Ausführungsreglement vom 18. Dezember 1984 zum Raumplanungsund Baugesetz vom 9. Mai 1983 (SGF 710.11) wird wie folgt geändert:
 ...
-
-14
-
-52.11
-
-Zivilschutz – R
-
 Art. 58
 
 Änderung bisherigen Rechts – Stützpunkte für die Brandbekämpfung
@@ -751,9 +724,16 @@ Dieses Reglement wird rückwirkend auf den 1. Januar 2004 in Kraft gesetzt.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
-Anhang 2:
 
 …
+14
+
+52.11
+
+Zivilschutz – R
+
+Anhang 2:
+
 …
 
 15
@@ -761,7 +741,6 @@ Anhang 2:
 52.11
 
 Zivilschutz – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.06.2004
@@ -813,6 +792,7 @@ Beschluss
 11.12.2012
 11.12.2012
 11.12.2012
+11.03.2022
 
 Berührtes Element
 Erlass
@@ -864,6 +844,7 @@ Art. 53
 Art. 54
 Anhang 1
 Anhang 2
+Art. 2
 
 Änderungstyp
 Grunderlass
@@ -915,6 +896,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+Titel geändert
 
 16
 
@@ -968,6 +950,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.02.2022
 
 Quelle (ASF seit 2002)
 2004_081
@@ -1019,10 +1002,23 @@ Quelle (ASF seit 2002)
 2012_123
 2012_123
 2012_123
+2022_030
 
 52.11
 
 Zivilschutz – R
+Beschluss
+11.03.2022
+
+Berührtes Element
+Art. 2 Abs. 1
+
+Änderungstyp
+geändert
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.02.2022
+2022_030
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1031,6 +1027,8 @@ Ingress
 Art. 1
 Art. 2
 Art. 2
+Art. 2
+Art. 2 Abs. 1
 Art. 4
 Art. 5
 Art. 6
@@ -1068,13 +1066,6 @@ Art. 48b
 Art. 48b
 Art. 48b
 Art. 50
-Art. 50
-Art. 51
-Art. 52
-Art. 53
-Art. 54
-Anhang 1
-Anhang 2
 
 Änderungstyp
 Grunderlass
@@ -1082,6 +1073,8 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1119,13 +1112,6 @@ eingefügt
 geändert
 aufgehoben
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 Beschluss
 23.06.2004
@@ -1133,6 +1119,8 @@ Beschluss
 22.02.2011
 09.11.2010
 11.12.2012
+11.03.2022
+11.03.2022
 11.12.2012
 11.12.2012
 11.12.2012
@@ -1170,13 +1158,6 @@ Beschluss
 15.06.2012
 11.12.2012
 30.11.2010
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
-11.12.2012
 
 17
 
@@ -1186,6 +1167,8 @@ Inkrafttreten
 01.04.2011
 01.07.2010
 01.01.2013
+01.02.2022
+01.02.2022
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1223,13 +1206,6 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 
 Quelle (ASF seit 2002)
 2004_081
@@ -1237,6 +1213,8 @@ Quelle (ASF seit 2002)
 2011_017
 2010_117
 2012_123
+2022_030
+2022_030
 2012_123
 2012_123
 2012_123
@@ -1274,6 +1252,49 @@ Quelle (ASF seit 2002)
 2011_149a
 2012_123
 2010_153
+
+52.11
+
+Zivilschutz – R
+Berührtes Element
+Art. 50
+Art. 51
+Art. 52
+Art. 53
+Art. 54
+Anhang 1
+Anhang 2
+
+Änderungstyp
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Beschluss
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+11.12.2012
+
+18
+
+Inkrafttreten
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Quelle (ASF seit 2002)
 2012_123
 2012_123
 2012_123
