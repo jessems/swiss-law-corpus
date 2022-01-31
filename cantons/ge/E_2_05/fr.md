@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/209111/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/218434/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 1er février 2022
 
 Loi sur l’organisation judiciaire
 (LOJ)
@@ -78,7 +78,6 @@ Abréviations
 Source SILGENEVE PUBLIC, 1
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-
 Art. 3
 Droit fédéral
 Les abréviations utilisées dans la présente loi pour faire référence au droit fédéral ont la signification suivante :
@@ -117,18 +116,18 @@ d) est titulaire du brevet d’avocat;
 e) possède 3 ans au moins de pratique professionnelle utile au poste, stage d’avocat non compris;
 f) jouit d’une bonne réputation et ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des
 faits portant atteinte à la probité ou à l’honneur;(11)
-g) ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite. (11)
+g) ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite.(11)
 2 Les exigences posées à l’alinéa 1, lettres d et e, ne s’appliquent pas aux juges assesseurs.
 3 Les exigences posées à l’alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes et aux juges
 conciliateurs-assesseurs du Tribunal des prud’hommes.(28)
 4 Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des
 prud’hommes.(28)
-5 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.(28)
+5 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats. (28)
 Art. 6
 Incompatibilités à raison de la fonction
 1 Les magistrats du pouvoir judiciaire ne peuvent :
 a) être membres du Conseil national ou du Conseil des Etats;
-b) être membres du Grand Conseil, du Conseil d’Etat ou de la Cour des comptes; (11)
+b) être membres du Grand Conseil, du Conseil d’Etat ou de la Cour des comptes;(11)
 c) être membres des organes d’une commune suisse;
 d) exercer quelque fonction officielle pour un autre canton suisse;
 e) exercer quelque fonction officielle pour un Etat étranger ni accepter des titres ou des décorations octroyés
@@ -145,11 +144,10 @@ a) aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-a
 prud’hommes;(28)
 b) aux juges assesseurs;
 c) aux juges de la Cour d’appel du pouvoir judiciaire.
+3 En dérogation à l’alinéa 1, lettres c et g, les juges suppléants peuvent :
 Source SILGENEVE PUBLIC, 2
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-3 En dérogation à l’alinéa 1, lettres c et g, les juges suppléants peuvent :
-
 a) être membres des organes d’une commune suisse;
 b) exercer la profession d’avocat, la charge d’enseignant à l’université ou une activité lucrative
 indépendante.(11)
@@ -389,7 +387,7 @@ Chaque année civile, les juridictions adressent à la commission de gestion du 
 de leurs activités.
 Art. 27
 Dotation
-Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2 e partie de la présente
+Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2e partie de la présente
 loi s’entend en autant de pleines charges.
 Art. 28
 Pleines charges et demi-charges
@@ -1003,12 +1001,12 @@ Dispositions générales
 
 Art. 83
 Dotation
-1 Le Tribunal civil est doté de 25 postes de juge titulaire. (6)
+1 Le Tribunal civil est doté de 25 postes de juge titulaire.(6)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal civil.
 3 36 juges assesseurs, soit 18 représentants des groupements de locataires et 18 représentants des bailleurs,
 sont rattachés au Tribunal des baux et loyers.(16)
 4 60 juges assesseurs, soit 30 représentants des groupements de locataires et 30 représentants des bailleurs,
-sont rattachés à la commission de conciliation en matière de baux et loyers. (6)
+sont rattachés à la commission de conciliation en matière de baux et loyers.(6)
 Art. 84
 Allocation des postes
 Siégeant en séance plénière, le Tribunal civil alloue aux différents tribunaux qui le composent les postes de
@@ -1087,7 +1085,7 @@ Dispositions générales
 
 Art. 91
 Dotation
-1 Le Tribunal pénal est doté de 23 postes de juge titulaire. (30)
+1 Le Tribunal pénal est doté de 23 postes de juge titulaire.(30)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
 3 20 juges assesseurs sont rattachés au Tribunal criminel. (24)
 Art. 92
@@ -1283,7 +1281,7 @@ Art. 115 Composition
 1 Le Tribunal administratif de première instance siège dans la composition d’un juge unique.
 2 Dans les cas prévus par la loi, il s’adjoint le nombre indiqué de juges assesseurs. (11)
 3 Lorsque le Tribunal administratif de première instance siège avec des juges assesseurs, le juge qui préside
-la composition conduit la procédure et peut prendre seul les décisions incidentes y relatives. (35)
+la composition conduit la procédure et peut prendre seul les décisions incidentes y relatives.(35)
 4 Il peut prendre seul les décisions finales :
 a) de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
 b) d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison
@@ -1298,7 +1296,7 @@ du droit public, pour lesquels la loi le prévoit.(11)
 2 Il connaît en première instance des litiges portant sur les assurances complémentaires à l’assuranceaccidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mars 1981.
 3 Il connaît en tant qu’instance de conciliation des recours portés devant la chambre administrative de la Cour
 de justice, lorsque la loi le prévoit.(11)
-4 Il exerce en outre les compétences qui lui sont attribuées par la loi.(22)
+4 Il exerce en outre les compétences qui lui sont attribuées par la loi. (22)
 
 Titre VIII
 
@@ -1387,7 +1385,7 @@ Art. 123 Composition
 1 La chambre des prud’hommes siège dans la composition d’un juge, qui la préside, d’un juge prud’homme
 employeur et d’un juge prud’homme salarié.
 2 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995,
-la chambre des prud’hommes comprend au moins une personne de chaque sexe.(3)
+la chambre des prud’hommes comprend au moins une personne de chaque sexe. (3)
 3 Lorsqu’elle connaît d’un appel ou d’un recours contre une décision du Tribunal des prud’hommes dans sa
 composition prévue à l’article 12, alinéa 5, LTPH, la chambre des prud’hommes siège dans la composition d’un
 juge, qui la préside, de 2 juges prud’hommes employeurs et de 2 juges prud’hommes salariés. (11)
@@ -1485,7 +1483,7 @@ a) de radiation du rôle pour cause de retrait du recours, ainsi que de défaut 
 b) d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison
 d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du
 12 septembre 1985.(35)
-4 Le juge délégué peut réviser ses décisions. (35)
+4 Le juge délégué peut réviser ses décisions.(35)
 5 Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans
 une décision qu’il a prise.(35)
 Art. 130B(21) Compétence
@@ -1518,13 +1516,13 @@ d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur 
 Source SILGENEVE PUBLIC, 22
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-5 Le juge délégué peut réviser ses décisions.(35)
+5 Le juge délégué peut réviser ses décisions. (35)
 6 Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans
 
 une décision qu’il a prise.(35)
 Art. 132 Compétence
 1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les
-compétences de la chambre constitutionnelle et de la chambre des assurances sociales sont réservées.(21)
+compétences de la chambre constitutionnelle et de la chambre des assurances sociales sont réservées. (21)
 2 Le recours à la chambre administrative est ouvert contre les décisions des autorités et juridictions
 administratives au sens des articles 4, 4A, 5, 6, alinéa 1, lettres a et e, et 57 de la loi sur la procédure
 administrative, du 12 septembre 1985. Sont réservées les exceptions prévues par la loi.
@@ -1585,7 +1583,8 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales,
-du 24 mars 2006;(34)
+du 24 mars 2006,(34)
+11° la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020; (37)
 b) des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance,
 employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi
 qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la
@@ -1644,6 +1643,7 @@ Dispositions finales et transitoires
 Source SILGENEVE PUBLIC, 24
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+
 Art. 140 Adaptation de la dénomination des juridictions
 La chancellerie d’Etat est chargée d’adapter la dénomination des juridictions dans le recueil systématique de la
 législation genevoise.
@@ -1683,7 +1683,7 @@ présente loi sont reprises par la Cour d’appel du pouvoir judiciaire.
 9 La Cour de justice dispose d’un délai au 1er janvier 2013 pour respecter les articles 35, 36 et 61.
 Modification du 29 juin 2012
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux
-affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant. (12)
+affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12)
 Modification du 11 avril 2014
 11 La chambre administrative est compétente pour connaître des recours en matière de votations et élections
 dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014. (21)
@@ -1698,10 +1698,10 @@ b) Tribunal tutélaire et Justice de paix;
 c) Cour de justice;
 d) Tribunal des conflits.
 2 A l’entrée en vigueur de la présente loi :
-a) les juges d’instruction sont transférés de plein droit au Ministère public;
 Source SILGENEVE PUBLIC, 25
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+a) les juges d’instruction sont transférés de plein droit au Ministère public;
 b) les juges titulaires d’une chambre civile du Tribunal de première instance ou d’une chambre du Tribunal
 des baux et loyers sont transférés de plein droit au Tribunal civil;
 c) les juges suppléants du Tribunal de première instance sont transférés de plein droit au Tribunal civil;
@@ -1758,25 +1758,27 @@ c) les membres de la commission de préavis de la médiation.
 2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la
 présente loi.
 3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
-4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas
-16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que
-premiers procureurs.(2)
+
 Source SILGENEVE PUBLIC, 26
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
-5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil
+4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas
 
+16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que
+premiers procureurs.(2)
+5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil
 supérieur de la magistrature postérieur à son adoption.(11)
 Modification du 2 juin 2016
 6 Le mandat des membres du conseil supérieur de la magistrature visés à l’article 17, alinéa 1, lettres c à e, est
 prolongé jusqu’à l’entrée en fonction du conseil supérieur de la magistrature désigné conformément à l’article
-126 de la constitution de la République et canton de Genève, du 14 octobre 2012.(25)
+126 de la constitution de la République et canton de Genève, du 14 octobre 2012. (25)
 
 RSG
 
 Intitulé
 
-E 2 05 L sur l’organisation judiciaire
+E 2 05
+L sur l’organisation judiciaire
 Modifications et commentaire :
 a. ad 144/6 : (autre date d’entrée en
 vigueur)
@@ -1821,10 +1823,6 @@ n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1,
 58/a, titre IV de la 2e partie, chap. I du
 titre IV de la 2e partie, 103, 104, 105,
 106, 126/1b, 126/3
-13. n.t. : rectification selon 7C/1, B 2 05
-(56/2, 68/1a)
-14. n.t. : 4/a, 41/1k
-15. n.t. : 76/b
 
 Date
 d'adoption
@@ -1874,18 +1872,13 @@ vigueur
 
 01.01.2013
 
-03.09.2012
-
-03.09.2012
-
-11.10.2012
-21.03.2013
-
-01.01.2013
-18.05.2013
 Source SILGENEVE PUBLIC, 27
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
+13. n.t. : rectification selon 7C/1, B 2 05
+(56/2, 68/1a)
+14. n.t. : 4/a, 41/1k
+15. n.t. : 76/b
 16. n.t. : 83/3
 17. n. : 16/3, 18A;
 n.t. : 15, 22;
@@ -1934,10 +1927,19 @@ n.t. : 124/b
 133/6
 36. n.t. : rectification selon 7C/1, B 2 05
 (56/2, 68/1a)
+37. n. : 134/1a 11°
 
+03.09.2012
+
+03.09.2012
+
+11.10.2012
+21.03.2013
 22.09.2013
 04.10.2013
 
+01.01.2013
+18.05.2013
 02.11.2013
 30.11.2013
 
@@ -2003,5 +2005,9 @@ n.t. : 124/b
 31.08.2021
 
 31.08.2021
+
+12.11.2021
+
+01.02.2022
 
 Source SILGENEVE PUBLIC, 28
