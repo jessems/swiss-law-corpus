@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "814.010"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/814.010/versions/1567/show_as_json"
+version: "2022-02-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.010/versions/2071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1457"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz \*
 
 (VEG USG)
 
-vom 25.10.1993 (Stand 01.01.2011)
+vom 25.10.1993 (Stand 01.02.2022)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -91,6 +91,16 @@ beschliesst:
 - a) Hauskehricht inkl. Küchen- und Gartenabfälle;
 - b) sperrige Abfälle (Haushalt-Sperrgut);
 - c) mit dem Hauskehricht oder dem Haushaltsperrgut vergleichbare Abfälle aus Landwirtschafts-, Gewerbe-, Industrie- und Dienstleistungsbetrieben.
+
+###### Art. 10<sup>bis</sup> \* Abfallentsorgung
+
+<sup>1</sup> Zur Entsorgung von Siedlungsabfällen kann der Kanton ein flächendeckendes Netz von Unterfluranlagen erstellen.
+
+<sup>2</sup> Bereits erstellte private Anlagen, welche in das flächendeckende Netz von Unterfluranlagen passen, können vom Kanton mit dem Einverständnis der bisherigen Eigentümerschaft übernommen werden. Die Standeskommission regelt das Erforderliche für die Übernahme.
+
+<sup>3</sup> Das Recht, Unterfluranlagen auf einem Grundstück zu erstellen, ist grundbuchlich zu sichern.
+
+<sup>4</sup> Die Beanspruchung von fremdem Boden wird entschädigt.
 
 ###### Art. 11 \* Tierische Nebenprodukte
 
@@ -180,6 +190,7 @@ cGS -
 | 25.10.2004 | 25.10.2004 | Art. 23 Abs. 1 | geändert | - |
 | 25.10.2004 | 25.10.2004 | Art. 24 | geändert | - |
 | 08.02.2010 | 01.01.2011 | Art. 11 | geändert | - |
+| 25.10.2021 | 01.02.2022 | Art. 10<sup>bis</sup> | eingefügt | 2021-58 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -193,6 +204,7 @@ cGS -
 | Art. 4 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
 | Art. 7 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 8 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 10<sup>bis</sup> | 25.10.2021 | 01.02.2022 | eingefügt | 2021-58 |
 | Art. 11 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 11 | 08.02.2010 | 01.01.2011 | geändert | - |
 | Art. 12 | 28.10.1996 | 01.01.1997 | geändert | - |
