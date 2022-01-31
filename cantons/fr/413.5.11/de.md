@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.5.11"
 title: "Reglement über die Schulzahnmedizin"
 lang: "de"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.11/versions/5181/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.11/versions/8518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4253"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Schulzahnmedizin
 
 (SZMR)
 
-vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2016)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,9 +25,9 @@ auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 
-###### Art. 1 Geltungsbereich (Art. 2 SZMG)
+###### Art. 1 Geltungsbereich (Art. 2 SZMG[^1])
 
-<sup>1</sup> Das Gesetz über die Schulzahnmedizin (das Gesetz) gilt namentlich für folgende im Kanton Freiburg wohnhafte Kinder und Jugendliche (die Schülerinnen und Schüler):
+<sup>1</sup> Das Gesetz über die Schulzahnmedizin[^2] (das Gesetz) gilt namentlich für folgende im Kanton Freiburg wohnhafte Kinder und Jugendliche (die Schülerinnen und Schüler):
 
 - a) Schülerinnen und Schüler öffentlicher und privater Schulen (einschliesslich Sondereinrichtungen), die den obligatorischen Unterricht inner- oder ausserhalb des Kantons besuchen;
 - b) Schülerinnen und Schüler, die im Rahmen des obligatorischen Unterrichts zu Hause unterrichtet werden.
@@ -36,7 +36,7 @@ beschliesst:
 
 <sup>1</sup> Der Schulzahnpflegedienst (der Dienst) arbeitet mit allen Diensten, die für die Gesundheitsförderung und Prävention zuständig sind, sowie mit allen anderen Partnerinnen und Partnern der Gesundheit in der Schule zusammen.
 
-###### Art. 3 Prophylaxe (Art. 6 SZMG)
+###### Art. 3 Prophylaxe (Art. 6 SZMG[^3])
 
 <sup>1</sup> Der Prophylaxe-Unterricht vermittelt theoretische und praktische Massnahmen zur Vorbeugung gegen Mund- und Zahnerkrankungen:
 
@@ -47,9 +47,9 @@ beschliesst:
 
 <sup>2</sup> Der Unterricht wird grundsätzlich einmal pro Jahr und Klasse in den Stufen 1H bis 8H von den Schulzahnpflege-Assistentinnen und -Assistenten des Dienstes erteilt.
 
-###### Art. 4 Zusammenarbeit mit den Schulbehörden (Art. 7 und 11 Abs. 3 SZMG)
+###### Art. 4 Zusammenarbeit mit den Schulbehörden (Art. 7 und 11 Abs. 3 SZMG[^4])
 
-<sup>1</sup> Die Schulleiterinnen und Schulleiter sowie die Direktionen der Orientierungsschulen und der Sondereinrichtungen arbeiten für den Vollzug des Gesetzes mit dem Dienst zusammen. Sie bestätigen dem Dienst die Termine, an denen der Prophylaxe-Unterricht und die Kontrollen stattfinden können.
+<sup>1</sup> Die Schulleiterinnen und Schulleiter sowie die Direktionen der Orientierungsschulen und der Sondereinrichtungen arbeiten für den Vollzug des Gesetzes[^5] mit dem Dienst zusammen. Sie bestätigen dem Dienst die Termine, an denen der Prophylaxe-Unterricht und die Kontrollen stattfinden können.
 
 <sup>2</sup> Sie übernehmen namentlich folgende Aufgaben:
 
@@ -59,11 +59,11 @@ beschliesst:
 
 ###### Art. 5 Zusammenarbeit bei Unterricht in einer Privatschule oder Hausunterricht
 
-<sup>1</sup> Der Dienst arbeitet mit den Privatschulen und den Eltern, deren Kinder zu Hause unterrichtet werden, zusammen, damit die Umsetzung des Gesetzes gewährleistet wird.
+<sup>1</sup> Der Dienst arbeitet mit den Privatschulen und den Eltern, deren Kinder zu Hause unterrichtet werden, zusammen, damit die Umsetzung des Gesetzes[^6] gewährleistet wird.
 
-<sup>2</sup> Die diesbezüglichen Informationen werden dem Dienst von der Direktion für Erziehung, Kultur und Sport übermittelt.
+<sup>2</sup> Die diesbezüglichen Informationen werden dem Dienst von der Direktion für Bildung und kulturelle Angelegenheiten übermittelt.
 
-###### Art. 6 Organisation der Kontrollen und Behandlungen für die Schulen durch den Dienst (Art. 11 Abs. 2 SZMG) – Allgemein
+###### Art. 6 Organisation der Kontrollen und Behandlungen für die Schulen durch den Dienst (Art. 11 Abs. 2 SZMG[^7]) – Allgemein
 
 <sup>1</sup> Die Kontrollen werden grundsätzlich klassenweise organisiert. Sie finden während der Unterrichtszeit statt.
 
@@ -71,7 +71,7 @@ beschliesst:
 
 <sup>3</sup> Die Ergebnisse der Kontrolle, die erforderlichen Behandlungen und die voraussichtlichen Kosten sowie die durchgeführten Behandlungen werden im zahnärztlichen Dossier der Schülerin oder des Schülers eingetragen.
 
-###### Art. 7 Organisation der Kontrollen und Behandlungen für die Schulen durch den Dienst (Art. 11 Abs. 2 SZMG) – Stationierung für die Kontrollen
+###### Art. 7 Organisation der Kontrollen und Behandlungen für die Schulen durch den Dienst (Art. 11 Abs. 2 SZMG[^8]) – Stationierung für die Kontrollen
 
 <sup>1</sup> Voraussetzung für eine Stationierung bei der Schule ist, dass rund 50 Schülerinnen und Schüler pro Tag (oder rund 30 Schüler/innen am Morgen oder rund 20 Schüler/innen am Nachmittag) kontrolliert werden können.
 
@@ -82,7 +82,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinden stellen der mobilen Klinik kostenlos die notwendigen externen Infrastrukturen zur Verfügung (Standplatz, Elektrizität, Abfallentsorgung).
 
-###### Art. 8 Kontroll- und Behandlungskosten (Art. 11 Abs. 4 und 5 SZMG)
+###### Art. 8 Kontroll- und Behandlungskosten (Art. 11 Abs. 4 und 5 SZMG[^9])
 
 <sup>1</sup> Die Kosten für die Kontrollen und Behandlungen, die der Dienst durchgeführt hat, werden bei der Finanzverwaltung auf dem Kontokorrent der Gemeinden belastet oder gutgeschrieben.
 
@@ -96,21 +96,21 @@ beschliesst:
 
 <sup>2</sup> Der Dienst stellt die Kontroll- und Behandlungskosten der Wohnsitzgemeinde oder, wenn die Schülerin oder der Schüler unter Vormundschaft steht, ihrer oder seiner Aufenthaltsgemeinde in Rechnung. Die mobilitätsbedingten Kosten werden den Sondereinrichtungen in Rechnung gestellt.
 
-###### Art. 10 Durchführung der Behandlungen (Art. 11 Abs. 2 SZMG)
+###### Art. 10 Durchführung der Behandlungen (Art. 11 Abs. 2 SZMG[^10])
 
 <sup>1</sup> Bevor eine Behandlung durchgeführt wird, unterzeichnen die gesetzlichen Vertreter einen Kostenvoranschlag. Dieser kann ihnen ‒ wenn nötig via Schulleiterin oder Schulleiter oder Direktionen der Orientierungsschulen oder Sondereinrichtungen ‒ übermittelt werden, wobei die Gesetzgebung über den Datenschutz zu beachten ist.
 
-###### Art. 11 Vertrauenszahnärztin/-zahnarzt (Art. 19 Abs. 2 SZMG)
+###### Art. 11 Vertrauenszahnärztin/-zahnarzt (Art. 19 Abs. 2 SZMG[^11])
 
 <sup>1</sup> Die Vertrauenszahnärztin oder der Vertrauenszahnarzt hat namentlich die folgenden Befugnisse:
 
 - a) Sie oder er definiert den obligatorischen Inhalt des theoretischen und des praktischen Prophylaxe-Unterrichts.
 - b) Sie oder er kümmert sich um die Weiterbildung der Schulzahnpflege-Assistentinnen und -Assistenten des Dienstes und trägt die Verantwortung für die Qualität der im Rahmen des Prophylaxe-Unterrichts erbrachten Leistungen.
-- c) Sie oder er übt die medizinische Aufsicht über die Schulzahnärztinnen und Schulzahnärzte im Sinne von Artikel 19 Abs. 2 und 3 des Gesetzes aus.
-- d) Sie oder er trifft die geeigneten Massnahmen im Sinne von Artikel 13 Abs. 2 des Gesetzes.
-- e) Sie oder er behandelt die Einsprachen im Sinne von Artikel 21 des Gesetzes.
+- c) Sie oder er übt die medizinische Aufsicht über die Schulzahnärztinnen und Schulzahnärzte im Sinne von Artikel 19 Abs. 2 und 3 des Gesetzes[^12] aus.
+- d) Sie oder er trifft die geeigneten Massnahmen im Sinne von Artikel 13 Abs. 2 des Gesetzes[^13].
+- e) Sie oder er behandelt die Einsprachen im Sinne von Artikel 21 des Gesetzes[^14].
 
-###### Art. 12 Einspracheverfahren (Art. 21 SZMG)
+###### Art. 12 Einspracheverfahren (Art. 21 SZMG[^15])
 
 <sup>1</sup> Die Vertrauenszahnärztin oder der Vertrauenszahnarzt kann die Einsprache im Einvernehmen mit den Patientinnen und Patienten vorgängig der zahnärztlichen Begutachtungskommission (die Kommission) der Schweizerischen Zahnärzte-Gesellschaft, Sektion Freiburg (SSO-Freiburg), zur Schlichtung unterbreiten. Können sich die Parteien nicht einigen, so geht das Dossier zwecks Entscheids an sie oder ihn zurück.
 
@@ -118,7 +118,7 @@ beschliesst:
 
 <sup>3</sup> Die Kommission kann von den Parteien eine Entschädigung einfordern.
 
-###### Art. 13 Gebühren des Dienstes für Aufsichtsaufgaben (Art. 19 Abs. 4 und 21 Abs. 1 SZMG)
+###### Art. 13 Gebühren des Dienstes für Aufsichtsaufgaben (Art. 19 Abs. 4 und 21 Abs. 1 SZMG[^16])
 
 <sup>1</sup> Die vom Dienst erhobenen Gebühren setzen sich zusammen aus:
 
@@ -144,9 +144,28 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 21.06.2016 | Erlass | Grunderlass | 01.08.2016 | 2016_089 |
+| 04.03.2022 | Art. 5 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 21.06.2016 | 01.08.2016 | 2016_089 |
+| Art. 5 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+
+[^1]: SGF 413.5.1
+[^2]: SGF 413.5.1
+[^3]: SGF 413.5.1
+[^4]: SGF 413.5.1
+[^5]: SGF 413.5.1
+[^6]: SGF 413.5.1
+[^7]: SGF 413.5.1
+[^8]: SGF 413.5.1
+[^9]: SGF 413.5.1
+[^10]: SGF 413.5.1
+[^11]: SGF 413.5.1
+[^12]: SGF 413.5.1
+[^13]: SGF 413.5.1
+[^14]: SGF 413.5.1
+[^15]: SGF 413.5.1
+[^16]: SGF 413.5.1
