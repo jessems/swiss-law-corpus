@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "942.100"
 title: "Legge sugli esercizi alberghieri e sulla ristorazione"
 lang: "it"
-version: "2017-06-15"
-source: "https://www.lexfind.ch/tolv/122585/it"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213606/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22103"
 format: "pdf"
 ---
@@ -17,19 +17,13 @@ sugli esercizi alberghieri e sulla ristorazione
 (del 1° giugno 2010)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-–
-–
-
 visto il messaggio 1° aprile 2009 n. 6193 del Consiglio di Stato;
-vista la Legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull’alcool);
-vista la Legge federale del 3 ottobre 2008 concernente la protezione contro il fumo passivo;
+vista la legge federale del 21 giugno 1932 sulle bevande distillate (Legge sull’alcool);
+vista la legge federale del 3 ottobre 2008 concernente la protezione contro il fumo passivo;
 visto il rapporto 5 maggio 2010 n. 6193R della Commissione della legislazione,
 decreta:
 CAPITOLO I
 Disposizioni generali e definizioni
-
 Scopo
 Art. 1
 La presente legge disciplina le condizioni per la conduzione degli esercizi alberghieri e
@@ -40,8 +34,8 @@ La presente legge si applica:
 a) alla vendita di cibi e bevande da consumare sul posto;
 b) all’alloggio di ospiti;
 c) alla vendita di bevande alcoliche ai sensi della legge federale sulle bevande distillate;
-d) al divieto di fumare nelle imprese del settore alberghiero e della ristorazione ai sensi della
-legge federale concernente la protezione contro il fumo passivo.
+d) al divieto di fumare nelle imprese del settore alberghiero e della ristorazione ai sensi della legge
+federale concernente la protezione contro il fumo passivo.
 Eccezioni
 Art. 3
 La presente legge non si applica a:
@@ -85,12 +79,12 @@ stabile oppure costituiscono una sola unità turistica o commerciale.
 CAPITOLO III
 Presupposti per l’autorizzazione, l’esclusioni e la revoca
 Idoneità dei locali
-1Il municipio nell’ambito della procedura di rilascio della licenza edilizia è competente
+1Il municipio nell’ambito della procedura di rilascio della licenza edilizia è competente per
 Art. 7
-per l’esame degli aspetti strutturali degli esercizi.
+l’esame degli aspetti strutturali degli esercizi.
 2In tale ambito, l’ottenimento del preavviso del Laboratorio cantonale è d’obbligo e vincolante.
-3I requisiti strutturali ai quali il municipio deve attenersi nell’ambito della procedura di licenza
-edilizia, sono stabiliti nel regolamento di applicazione.
+3I requisiti strutturali ai quali il municipio deve attenersi nell’ambito della procedura di licenza edilizia,
+sono stabiliti nel regolamento di applicazione.
 Presupposti
 1Colui che richiede l’autorizzazione deve:
 Art. 8
@@ -111,10 +105,9 @@ Art. 9
 a) è stato condannato per reati intenzionali alla pena detentiva o alla pena pecuniaria, finché
 l’iscrizione non è stata cancellata dal casellario giudiziale;
 b) …;2
-c) è affetto da malattie o colpito da infermità tali da impedirgli la normale conduzione
-dell’esercizio.
-2Il Dipartimento può consentire eccezioni alla lett. a) trattandosi di pene detentive o pene
-pecuniarie per reati di minore gravità, di regola nei limiti di pena del decreto d’accusa.
+c) è affetto da malattie o colpito da infermità tali da impedirgli la normale conduzione dell’esercizio.
+2Il Dipartimento può consentire eccezioni alla lett. a) trattandosi di pene detentive o pene pecuniarie
+per reati di minore gravità, di regola nei limiti di pena del decreto d’accusa.
 3L’autorizzazione è pure revocata quando i presupposti per il rilascio non sono più adempiuti ai
 sensi dell’art. 8.
 CAPITOLO IV
@@ -130,8 +123,9 @@ CAPITOLO V
 Diploma cantonale di esercente
 Definizione
 Art. 11
-Il diploma cantonale di esercente (in seguito: diploma), attesta che una persona
-possiede le conoscenze professionali necessarie per condurre un esercizio.
+Il diploma cantonale di esercente (in seguito: diploma), attesta che una persona possiede
+le conoscenze professionali necessarie per condurre un esercizio.
+Diploma
 2
 
 2
@@ -139,11 +133,11 @@ possiede le conoscenze professionali necessarie per condurre un esercizio.
 Lett. abrogata dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 32.
 
 942.100
-Diploma
 1Il Consiglio di Stato organizza l’esame per l’ottenimento del diploma.
 Art. 12
-2Sono esentati dall’esame per l’ottenimento del diploma coloro che hanno ottenuto il diploma di
-una scuola alberghiera riconosciuta dalla Confederazione.
+2Sono esentati dall’esame per l’ottenimento del diploma coloro che hanno ottenuto il diploma di una
+scuola alberghiera riconosciuta dalla Confederazione.
+
 Condizioni
 1Il diploma si ottiene dopo aver svolto un periodo di pratica e superato l’esame finale.
 Art. 13
@@ -151,9 +145,9 @@ Art. 13
 CAPITOLO VI
 Accesso agli esercizi / limitazioni
 Accesso dei giovani
-1In tutti gli esercizi dopo le ore 23:00 le persone di età inferiore ai 16 anni devono
+1In tutti gli esercizi dopo le ore 23:00 le persone di età inferiore ai 16 anni devono essere
 Art. 14
-essere accompagnate da un maggiorenne responsabile del loro comportamento.
+accompagnate da un maggiorenne responsabile del loro comportamento.
 2L’accesso ai locali notturni è vietato ai minorenni.
 Allontanamento e divieto di accesso
 1Le persone che non danno seguito alle disposizioni del gerente o del personale di
@@ -173,8 +167,7 @@ settimana.
 rimanere aperti fino alle ore 02.00.
 2Il municipio può prevedere eccezioni all’obbligo di apertura di cui al cpv. 1.
 3I locali notturni possono aprire dalle ore 19:00 e devono chiudere entro le 05:00.
-3bisIl venerdì, il sabato e i giorni prefestivi, i locali notturni possono rimanere aperti fino alle ore
-06.00.
+3bisIl venerdì, il sabato e i giorni prefestivi, i locali notturni possono rimanere aperti fino alle ore 06.00.
 4Il municipio può regolare la chiusura dei locali notturni tra le ore 03:00 e le 06:00.
 Esercizi con alloggio
 Art. 17
@@ -195,18 +188,18 @@ Il municipio può concedere deroghe d’orario estese a tutto l’anno o a un de
 periodo agli esercizi inseriti nelle aree autostradali.
 CAPITOLO VIII
 Obblighi e facoltà del gerente
-
+Responsabilità della conduzione
+1Il gerente è responsabile della conduzione dell’esercizio e garantisce, con la sua
+Art. 21
+presenza, il rispetto delle leggi e dei regolamenti.
 3
 
 Art. modificato dalla L 11.4.2017; in vigore dal 15.6.2017 - BU 2017, 151.
 3
 
 942.100
-Responsabilità della conduzione
-1Il gerente è responsabile della conduzione dell’esercizio e garantisce, con la sua
-Art. 21
-presenza, il rispetto delle leggi e dei regolamenti.
 2Il regolamento fissa le modalità della sua presenza e reperibilità.
+
 Ordine e quiete pubblica
 Art. 21a4 1Il gerente è responsabile del mantenimento dell’ordine e della quiete pubblica tanto
 all’interno dei propri locali quanto nelle immediate vicinanze dell’esercizio pubblico.
@@ -216,8 +209,8 @@ competente.
 3Qualora le circostanze lo esigono, il municipio può imporre delle misure volte alla salvaguardia
 dell’ordine pubblico.
 4In caso di ripetute violazioni della quiete e dell’ordine pubblico, il Dipartimento, su richiesta del
-municipio, può ordinare che l’esercizio pubblico organizzi a sue spese un servizio d’ordine
-adeguato, affinché il mantenimento dell’ordine venga assicurato.
+municipio, può ordinare che l’esercizio pubblico organizzi a sue spese un servizio d’ordine adeguato,
+affinché il mantenimento dell’ordine venga assicurato.
 Sostituzione
 1Il gerente in caso di assenza temporanea fino a 30 giorni è tenuto ad incaricare in sua
 Art. 22
@@ -240,9 +233,9 @@ Divieto di incentivi al consumo di alcolici
 Art. 25
 È vietata:
 a) la vendita di bevande alcoliche ad un prezzo fisso indipendente dalla quantità offerta (happyhour e 2x1);
-b) la distribuzione di bevande alcoliche a favore di persone minorenni, come premio per la
-vincita di giochi organizzati, quali tombole, lotterie, ruote della fortuna, riffe, pesche di
-beneficenza o altri giochi analoghi.
+b) la distribuzione di bevande alcoliche a favore di persone minorenni, come premio per la vincita
+di giochi organizzati, quali tombole, lotterie, ruote della fortuna, riffe, pesche di beneficenza o
+altri giochi analoghi.
 c) l’impiego di personale il cui scopo è quello di incentivare il maggior consumo di bevande
 alcoliche.
 Notifica degli ospiti
@@ -260,6 +253,8 @@ Obbligo di esposizione degli orari
 Art. 28
 Il gerente espone, in modo ben visibile dall’esterno, gli orari di apertura e di chiusura
 dell’esercizio.
+Accertamento età
+
 4
 
 4
@@ -267,24 +262,22 @@ dell’esercizio.
 Art. introdotto dalla L 11.4.2017; in vigore dal 15.6.2017 - BU 2017, 151.
 
 942.100
-
-Accertamento età
 Art. 29
 In caso di dubbi circa l’età del cliente il gerente deve esigere la presentazione di un
 documento ufficiale di legittimazione.
 CAPITOLO IX
 Permessi speciali
 Permessi speciali
-Art. 305 1Il municipio può rilasciare al gerente permessi speciali della durata massima di tre
-mesi, da utilizzare in maniera consecutiva, per la vendita di cibi e di bevande in occasioni
-straordinarie segnatamente manifestazioni ricreative.
+Art. 305 1Il municipio può rilasciare al gerente permessi speciali della durata massima di tre mesi,
+da utilizzare in maniera consecutiva, per la vendita di cibi e di bevande in occasioni straordinarie
+segnatamente manifestazioni ricreative.
 2I permessi speciali devono essere legati ad una manifestazione ben precisa e sono rilasciati per
 un periodo definito, non rinnovabile. Esso dev’essere inoltre legato ad installazioni mobili o locali
 determinati. L’autorizzazione può essere munita di oneri e condizioni.
 3I permessi speciali sono rilasciati al gerente, il quale si occupa personalmente della gestione ed è
 responsabile dell’esercizio durante la manifestazione.
-4La decisione di rilascio del permesso da parte del municipio è subordinata al preavviso positivo
-da parte del Dipartimento. Il municipio dovrà inoltre informare obbligatoriamente il Laboratorio
+4La decisione di rilascio del permesso da parte del municipio è subordinata al preavviso positivo da
+parte del Dipartimento. Il municipio dovrà inoltre informare obbligatoriamente il Laboratorio
 cantonale circa la richiesta di rilascio del permesso speciale.
 Controllo
 Art. 31
@@ -309,13 +302,13 @@ Esposizione prezzi
 Art. 34
 principali piatti e delle bevande.
 2Una lista completa dei prezzi deve inoltre essere esposta all’interno oppure presentata al cliente.
-3La lista dei prezzi delle camere è consultabile al ricevimento; inoltre il prezzo deve essere
-esposto in ogni camera.
+3La lista dei prezzi delle camere è consultabile al ricevimento; inoltre il prezzo deve essere esposto
+in ogni camera.
 Fumo
 1All’interno degli esercizi è vietato fumare.
 Art. 35
-2È riservata la facoltà di creare spazi o locali fisicamente separati e opportunamente ventilati
-adibiti ai fumatori.
+2È riservata la facoltà di creare spazi o locali fisicamente separati e opportunamente ventilati adibiti
+ai fumatori.
 3Il divieto di cui al cpv. 1 non si applica alle camere degli esercizi con alloggio.
 Interventi di controllo
 Art. 366 Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
@@ -323,6 +316,7 @@ funzionari preposti dell’autorità cantonale possono:
 a) ispezionare gli esercizi;
 b) accertare l’identità di chi vi si trova;
 c) ordinare lo sgombero dell’esercizio, qualora si verificassero disordini.
+Limitazione da parte del municipio
 
 5
 6
@@ -332,13 +326,9 @@ Art. modificato dalla L 14.4.2014; in vigore dal 13.6.2014 - BU 2014, 296.
 5
 
 942.100
-Limitazione da parte del municipio
 Art. 37
-Al fine di prevenire la violenza e i disordini il municipio
-bevande alcoliche nei luoghi ove si svolgono manifestazioni.
-
-può vietare la vendita di
-
+Al fine di prevenire la violenza e i disordini il municipio può vietare la vendita di bevande
+alcoliche nei luoghi ove si svolgono manifestazioni.
 CAPITOLO XI
 Tasse
 Tassa di autorizzazione alla conduzione
@@ -347,12 +337,12 @@ L’autorizzazione è soggetta a una tassa unica da fr. 50.– a fr. 500.–.
 Tassa sull’alcool
 Art. 39
 L’autorizzazione all’esercizio del commercio al minuto di bevande alcoliche è rilasciata
-per un anno civile, previo pagamento di una tassa da fr. 150.– a fr. 10’000.–, commisurata al
-genere e all’importanza dell’azienda.
+per un anno civile, previo pagamento di una tassa da fr. 150.– a fr. 10’000.–, commisurata al genere
+e all’importanza dell’azienda.
 Tasse per deroghe d’orario e permessi speciali
 Art. 40
-Il municipio preleva una tassa da fr. 20.– a fr. 1’000.– per il rilascio di deroghe d’orario
-e permessi speciali.
+Il municipio preleva una tassa da fr. 20.– a fr. 1’000.– per il rilascio di deroghe d’orario e
+permessi speciali.
 Tassa d’esame
 Art. 41
 Per l’organizzazione dell’esame per l’ottenimento del diploma è prelevata una tassa a
@@ -390,50 +380,88 @@ Indipendenza delle sanzioni
 Art. 46
 Le sanzioni degli art. 44 e 45 possono essere cumulate.
 Pubblicazione delle decisioni
-1Il Dipartimento pubblica, in caso di reiterata condanna, le decisioni passate in
+1Il Dipartimento pubblica, in caso di reiterata condanna, le decisioni passate in giudicato
 Art. 47
-giudicato inerenti alle violazioni delle norme previste dalla presente legge.
+inerenti alle violazioni delle norme previste dalla presente legge.
 2La pubblicazione avviene sul Foglio ufficiale.
+Competenze
 
 6
 
 942.100
-Competenze
 Art. 487 1Il municipio punisce le infrazioni relative agli ambiti di sua competenza; è applicabile la
 legge organica comunale del 10 marzo 1987.
-2Ogni altra infrazione è perseguita dal Dipartimento; è applicabile la legge del 20 aprile 2010 di
-procedura per le contravvenzioni.
+2Ogni altra infrazione è perseguita dal Dipartimento; è applicabile la legge di procedura per le
+contravvenzioni del 20 aprile 2010.
 CAPITOLO XIII
 Autorità giudiziarie
 Obbligo di notifica da parte dell’autorità
 1Le autorità amministrative cantonali e comunali, nonché le autorità giudiziarie e di
 Art. 49
 polizia, anche se vincolate dal segreto d’ufficio, comunicano gratuitamente, su richiesta scritta e
-motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie
-per l’applicazione della presente legge.
+motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie per
+l’applicazione della presente legge.
 2Esse segnalano inoltre d’ufficio tutti i casi constatati nella loro attività, che possono dare adito ad
 un intervento da parte del Dipartimento.
-3Le autorità giudiziarie del Cantone comunicano al Dipartimento, una volta cresciute in giudicato,
-le sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
+3Le autorità giudiziarie del Cantone comunicano al Dipartimento, una volta cresciute in giudicato, le
+sentenze ed i decreti di accusa aventi tratto a comportamenti illeciti.
 CAPITOLO XIV
 Procedura di ricorso
 In generale
 Art. 508 1Contro le decisioni dei municipi e del Dipartimento è dato ricorso al Consiglio di Stato.
 È riservato l’art. 52.
-2Le decisioni del Consiglio di Stato sono impugnabili davanti al Tribunale cantonale
-amministrativo.
-Art. 51
+2Le decisioni del Consiglio di Stato sono impugnabili davanti al Tribunale cantonale amministrativo.
+CAPITOLO XV9
+Banca dati
+Banca dati
+a) disposizioni generali
+Art. 5110 1Il Consiglio di Stato istituisce una banca dati (SEPU) nella quale sono registrati gli
+esercizi pubblici che sottostanno alla presente legge nonché le notifiche degli ospiti alla polizia.
+2Il Dipartimento, con il supporto tecnico del Centro sistemi informativi, è l’organo responsabile per
+la gestione della banca dati SEPU e regola l’accesso degli utilizzatori appartenenti
+all’amministrazione cantonale.
+3La banca dati persegue i seguenti scopi:
+a) la verifica dell’adempimento dei presupposti della presente legge per il rilascio
+dell’autorizzazione per la conduzione degli esercizi pubblici;
+b) il monitoraggio nonché l’ottimizzazione dei controlli dell’attività;
+c) l’allestimento di statistiche anonimizzate;
+d) la verifica degli ospiti presenti sul territorio cantonale.
+4La banca dati contiene dati personali necessari all’adempimento degli scopi di cui al cpv. 3, inclusi
+dati meritevoli di particolare protezione relativi alle sanzioni penali e amministrative e il certificato
+medico relativo all’idoneità a svolgere la professione.
+b) disposizioni esecutive
+Art. 51a11 Il Consiglio di Stato disciplina i particolari, segnatamente:
+a) il catalogo dei dati personali elaborati;
+b) i diritti di accesso e la trasmissione dei dati, tenendo proporzionatamente conto della cerchia
+dei destinatari;
+c) la durata di conservazione, l’archiviazione e la distruzione dei dati;
+d) le misure di sicurezza.
+c) trasmissione dei dati e aventi diritto di accesso
+Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
+Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
+9 Capitolo introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 400.
+10 Art. reintrodotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 400; precedente modifica: BU
+2012, 368.
+11 Art. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 400.
+7
+8
 
-…9
-CAPITOLO XV
-Norme finali, transitorie e abrogative
+7
 
+942.100
+Art. 51b12 1Gli altri servizi della Polizia cantonale possono accedere alla banca dati in qualità di
+utenti, limitatamente a quanto necessario per lo svolgimento dei loro compiti e previa autorizzazione
+dell’organo responsabile.
+2L’organo responsabile autorizza la trasmissione su base regolare di una lista di dati nella
+piattaforma online dell’Azienda turistica ticinese.
+CAPITOLO XVI13
+Disposizioni varie e finali
 Competenze comunali
 Art. 52
 Il municipio disciplina mediante ordinanza le materie delegategli dalla presente legge.
 Norme transitorie
 a) patente
-1La validità delle patenti rilasciate conformemente all’art. 5 della Legge sugli esercizi
+1La validità delle patenti rilasciate conformemente all’art. 5 della legge sugli esercizi
 Art. 53
 pubblici del 21 dicembre 1994 (LesPubb) decade 3 anni dopo l’entrata in vigore della presente
 legge.
@@ -451,43 +479,32 @@ Art. 55
 2I certificati di capacità professionale tipo 2, tipo 3 o tipo II dei titolari attivi professionalmente,
 mantengono la loro validità per la conduzione di un esercizio corrispondente al tipo di certificato
 rilasciato.
-
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-9 Art. abrogato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 368.
-7
-8
-
-7
-
-942.100
-3La validità dei certificati di capacità professionale tipo 2, tipo 3 o tipo II, decade se entro 2 anni
-
-dal mancato esercizio dell’attività, il loro titolare non ha assunto o ripreso la conduzione di un
-esercizio corrispondente al tipo di certificato rilasciato.
+3La validità dei certificati di capacità professionale tipo 2, tipo 3 o tipo II, decade se entro 2 anni dal
+mancato esercizio dell’attività, il loro titolare non ha assunto o ripreso la conduzione di un esercizio
+corrispondente al tipo di certificato rilasciato.
 d) agriturismo
 Art. 56
 Gli operatori attivi nella conduzione di agriturismo sono tenuti ad acquisire il diploma
 cantonale di esercente entro 5 anni dall’entrata in vigore della presente legge.
 e) tasse di promozione
-Art. 5710 Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 23
+Art. 5714 Sino alla scadenza della validità della patente il calcolo delle aliquote di cui all’art. 23
 cpv. 4 della legge sul turismo del 25 giugno 2014 avviene sulla base del numero dei posti da essa
 stabilito.
 Norma abrogativa
 Art. 58
-È abrogata la Legge sugli esercizi pubblici del 21 dicembre 1994.
+È abrogata la legge sugli esercizi pubblici del 21 dicembre 1994.
 Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la legge è pubblicata sul
 Art. 59
 Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato fissa la data dell’entrata in vigore.11
-
+2Il Consiglio di Stato fissa la data dell’entrata in vigore.15
 Pubblicata nel BU 2011, 135.
 
-10
-11
+Art. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 400.
+Capitolo modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 400.
+14 Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
+15 Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
+12
+13
 
 8
-
-Art. modificato dalla L 25.6.2014; in vigore dal 1.1.2015 - BU 2014, 439.
-Entrata in vigore: 1° aprile 2011 - BU 2011, 135.
