@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185642/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "pdf"
 ---
@@ -36,11 +36,15 @@ ter ihres Erwerbs angerechnet. Die Studiengangleitung entscheidet über Credits
 Ausnahmen.
 
 B. Zulassung zum Studium
-§ 5. 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
+§ 5.10 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
 werden zum Studium zugelassen:5
-a. Bachelorabschluss in Business Administration von 180 ECTS-Credits7 mit mindestens guten Leistungen,
-b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 ECTS-Credits7 mit mindestens guten Leistungen.
-1. 4. 20 - 108
+Anforderuna. Bachelorabschluss in Business Administration von 180 ECTS-Cre- a.
+gen an den
+7
+dits mit mindestens guten Leistungen,
+Bachelorb. gleichwertiger Hochschulabschluss aus einem verwandten Studien- abschluss
+gang von 180 ECTS-Credits7 mit mindestens guten Leistungen.
+1. 4. 22 - 116
 
 1
 
@@ -50,13 +54,19 @@ International Business an der ZHAW
 
 2 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. b.
-3 Die Bewerberinnen und Bewerber müssen ausserdem
+3 Bewerberinnen und Bewerber mit Abschlüssen gemäss Abs. 1, die
+nicht mindestens gute Leistungen aufweisen, müssen einen Zusatznachweis bestehen.
+4 Einzelheiten zum Zusatznachweis sind im Anhang geregelt.
+
+b. Zusätzliche
+Zulassungsvoraussetzungen
+
+§ 6.8, 9 1 Die Bewerberinnen und Bewerber müssen ausserdem
 a. einen Nachweis der Englischkenntnisse auf Stufe C1 gemäss Common European Framework of Reference for Languages (CEFR)
 erbringen, sofern Englisch nicht ihre Muttersprache ist,
 b. die Eignungsabklärung erfolgreich absolvieren.
-4 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.6
+2 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
-§ 6.8
 Endgültige
 Abweisung an
 einer anderen
@@ -106,9 +116,9 @@ erfolgte. Nach erfolgter Nachbesserung kann höchstens die Note 4,00
 vergeben werden.
 2 Die Studiengangleitung entscheidet über Art, Umfang, Form und
 Zeitpunkt der Nachbesserung oder Nachprüfung.
-§ 11. Von nicht bestandenen Modulen sind nur alle nicht bestan- Wiederholung
+§ 11.10 Wer ein Modul nicht besteht, muss die Leistungsnachweise Wiederholung
 von Modulen
-denen Leistungsnachweise zu wiederholen.
+des Moduls nach Massgabe des Anhangs wiederholen.
 
 E. Studienabschluss und Masterdiplom
 § 12. Das Masterstudium wird mit dem Titel «Master of Science Titel
@@ -137,7 +147,7 @@ Wahlpflichtmodule überzählig sind.
 OS 71, 120; Begründung siehe ABl 2016-02-26. Vom Fachhochschulrat genehmigt am 9. Februar 2016.
 2 Inkrafttreten: 1. Mai 2016.
 3 LS 414.252.3.
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 3
 
@@ -157,6 +167,10 @@ seit 1. April 2020.
 seit 1. April 2020.
 8 Aufgehoben durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In
 Kraft seit 1. April 2020.
+9 Eingefügt durch B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
+10 Fassung gemäss B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
 
 4
 
@@ -177,6 +191,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 5
