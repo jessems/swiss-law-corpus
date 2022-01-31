@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "426.11"
 title: "Reglement des Interprofessionellen Weiterbildungszentrums"
 lang: "de"
-version: "2010-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/426.11/versions/6258/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/426.11/versions/7307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6585"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement des Interprofessionellen Weiterbildungszentrums
 
 (IWZR)
 
-vom 06.07.2004 (Fassung in Kraft getreten am 01.01.2010)
+vom 06.07.2004 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -53,9 +53,9 @@ beschliesst:
 
 <sup>2</sup> Es verfolgt eine wirkungsvolle Strategie bei der Informations- und Öffentlichkeitsarbeit.
 
-###### Art. 5 Vollzugsbehörden – Volkswirtschaftsdirektion
+###### Art. 5 Vollzugsbehörden – Volkswirtschafts- und Berufsbildungsdirektion
 
-<sup>1</sup> Die Volkswirtschaftsdirektion (die Direktion) unterstützt das IWZ besonders in seiner Bildungstätigkeit zugunsten der Wirtschaft des Kantons.
+<sup>1</sup> Die Volkswirtschafts- und Berufsbildungsdirektion (die Direktion) unterstützt das IWZ besonders in seiner Bildungstätigkeit zugunsten der Wirtschaft des Kantons.
 
 <sup>2</sup> Sie fördert die Zusammenarbeit des IWZ mit den Organisationen der Arbeitswelt und den öffentlichen Körperschaften und deren Verwaltungen.
 
@@ -184,6 +184,8 @@ beschliesst:
 | 23.03.2010 | Art. 15 | geändert | 01.01.2010 | 2010_043 |
 | 23.03.2010 | Art. 16 | geändert | 01.01.2010 | 2010_043 |
 | 23.03.2010 | Art. 17 | geändert | 01.01.2010 | 2010_043 |
+| 04.03.2022 | Art. 5 | Titel geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -195,6 +197,8 @@ beschliesst:
 | Art. 2 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 4 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 5 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 5 | Titel geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 5 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 7 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 8 | aufgehoben | 23.03.2010 | 01.01.2010 | 2010_043 |
