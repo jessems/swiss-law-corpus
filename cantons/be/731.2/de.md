@@ -1,466 +1,151 @@
 ---
 jurisdiction: "BE"
 number: "731.2"
-title: "Gesetz über das öffentliche Beschaffungswesen"
+title: "Gesetz über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/107561/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/253774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20348"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Gesetz über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG)
 
-731.2
-
-Gesetz
-über das öffentliche Beschaffungswesen (ÖBG)
-vom 11.06.2002 (Stand 01.01.2020)
+vom 08.06.2021 (Stand 01.02.2022)
 
 Der Grosse Rat des Kantons Bern,
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-Interkantonale Vereinbarung
-1
-Der Kanton Bern ist Unterzeichnerkanton der bereinigten interkantonalen Vereinbarung vom 25. November 1994 über das öffentliche Beschaffungswesen
-(IVöB).
-2
 
-Die unter der BSG-Nummer 731.2-11) wiedergegebenen Änderungen der
-IVöB vom 15. März 2001 werden genehmigt.
-Art. 2
-Geltungsbereich
-1
-Diesem Gesetz unterstehen
-a
+###### Art. 1 Gegenstand und Zweck
 
-der Kanton, seine Anstalten und die öffentlich-rechtlichen Körperschaften,
-an denen er beteiligt ist,
-b
-die Gemeinden nach Artikel 2 des Gemeindegesetzes vom 16. März 1998
-(GG)2), ihre Anstalten und die öffentlich-rechtlichen Körperschaften, an denen sie beteiligt sind,
-b1 * die Landeskirchen und ihre regionalen Einheiten nach Artikel 1 bzw. Artikel 9 des Gesetzes vom 21. März 2018 über die bernischen Landeskirchen (Landeskirchengesetz, LKG)3),
-c
-die Organisationen und Unternehmen, gleich welcher Rechtsform, die in
-den Sektoren Wasser-, Energie- und Verkehrsversorgung, Abwasser- und
-Abfallentsorgung sowie im Telekommunikationsbereich tätig sind und
-durch Körperschaften nach Buchstabe a oder b mehrheitlich beherrscht
-werden oder von diesen mit ausschliesslichen oder besonderen Rechten,
-insbesondere Konzessionen, ausgestattet sind,
+<sup>1</sup> Dieses Gesetz regelt
 
-1)
+- a den Beitritt des Kantons Bern zur Interkantonalen Vereinbarung vom 15. November 2019 über das öffentliche Beschaffungswesen (IVöB)[^1],
+- b die Einführung der IVöB im Kanton Bern.
 
-Siehe BAG 02-92 S. 17 ff.
-BSG 170.11
-3)
-BSG 410.11
-* Änderungstabellen am Schluss des Erlasses
-02-92
-2)
+<sup>2</sup> Es bezweckt nachhaltige und transparente öffentliche Beschaffungen, die Gleichbehandlung der Anbieter und die Förderung des wirksamen, fairen Wettbewerbs (Art. 2 IVöB).
 
-731.2
+###### Art. 2 Beitritt
 
-2
+<sup>1</sup> Der Kanton Bern tritt der unter der BAG-Nummer 21-110 veröffentlichten IVöB bei.
 
-d
+<sup>2</sup> Der Regierungsrat erklärt gemäss Artikel 63 IVöB den Beitritt gegenüber dem Interkantonalen Organ für das öffentliche Beschaffungswesen (InöB).
 
-private Vergabestellen für Objekte und Leistungen, die mit mehr als 50
-Prozent der Gesamtkosten von Bund, Kanton oder Gemeinden subventioniert werden.
-2
-Die Auftraggeberinnen und Auftraggeber nach Absatz 1 haben im Rahmen
-dieses Gesetzes Verfügungsbefugnis.
-3
+###### Art. 3 Vorbehalte
 
-Erhalten Behörden, Organisationen oder Unternehmen nach Absatz 1 im
-Rahmen einer öffentlichen Beschaffung den Zuschlag, so müssen sie bei einer
-Weitervergabe des Auftrags an Dritte kein Vergabeverfahren durchführen.
-Art. 3 *
-Schwellenwerte
-1
-Für die Bestimmung der Verfahrensart sind die Schwellenwerte gemäss Anhang 2 der IVöB massgebend.
-2
+<sup>1</sup> Der Kanton Bern tritt der IVöB mit den Vorbehalten gemäss diesem Artikel bei.
 
-Die Gemeinden können für ihre Beschaffungen tiefere Schwellenwerte vorsehen.
-Art. 4
-Einladungsverfahren *
-1
-Im Einladungsverfahren bestimmen die Auftraggeberinnen und Auftraggeber,
-welche Anbieterinnen und Anbieter sie ohne Ausschreibung direkt zur
-Angebotsabgabe einladen wollen. *
-2
+<sup>2</sup> Anstelle von Artikel 52 Absatz 1 IVöB findet Artikel 6 dieses Gesetzes Anwendung.
 
-Es müssen mindestens drei Anbieterinnen oder Anbieter zur Offertstellung
-eingeladen werden. *
-3
+<sup>3</sup> Artikel 42 Absatz 1 IVöB und Artikel 54 Absatz 2 IVöB finden Anwendung mit der Massgabe, dass sie statt auf das Verwaltungsgericht auf die gemäss Artikel 6 dieses Gesetzes zuständige Beschwerdeinstanz Bezug nehmen.
 
-Der Regierungsrat kann bestimmen, in welchen Bereichen die Auftraggeberin
-oder der Auftraggeber vom Erfordernis von drei Offerten abweichen kann.
-Art. 5 *
+###### Art. 4 Subsidiäre Anwendung der IVöB als kantonales Recht
 
-…
+<sup>1</sup> Kann der Beitritt des Kantons zur IVöB mit den Vorbehalten gemäss Artikel 3 nicht wirksam erfolgen, gilt die IVöB mit diesen Vorbehalten sowie nach Massgabe dieses Artikels sinngemäss als kantonales Gesetzesrecht. Der Regierungsrat stellt dies gegebenenfalls durch Verordnung fest.
 
-Art. 6
-Freihändiges Verfahren
-1
-Der Auftrag kann im freihändigen Verfahren vergeben werden,
-a
-b
+<sup>2</sup> Die folgenden Bestimmungen der IVöB finden in dem Fall gemäss Absatz 1 keine Anwendung:
 
-1)
+- a 9. Kapitel (Behörden),
+- b 10. Kapitel (Schlussbestimmungen).
 
-in Fällen von Artikel XV Ziffer 1 des Übereinkommens vom 15. April 1994
-über das öffentliche Beschaffungswesen (GATT)1),
-wenn die Schwellenwerte des Einladungsverfahrens oder die tieferen
-kommunalen Schwellenwerte nicht erreicht werden.
+<sup>3</sup> Mit der Zustimmung des Kantons finden in dem Fall gemäss Absatz 1 jedoch auch Anwendung:
 
-SR 0.632.231.422
+- a Änderungen der IVöB gemäss Artikel 61 Absatz 2 Buchstabe b IVöB,
+- b Anpassungen der Schwellenwerte gemäss Artikel 61 Absatz 2 Buchstabe c IVöB.
 
-3
+<sup>4</sup> Zuständig für die Zustimmung gemäss Absatz 3 sind:
 
-731.2
+- a bei unbedeutenden Änderungen oder Anpassungen der Regierungsrat,
+- b in den anderen Fällen der Grosse Rat.
 
-2
+###### Art. 5 Beschwerde
 
-Der Entscheid über die Durchführung des freihändigen Verfahrens nach Absatz 1 Buchstabe a ist vor dem Zuschlag auf der Website des Vereins für ein
-Informationssystem über das öffentliche Beschaffungswesen in der Schweiz
-(http://www.simap.ch) zu veröffentlichen, wenn die Schwellenwerte des offenen
-und des selektiven Verfahrens erreicht werden. *
-3
+<sup>1</sup> Die Beschwerde gegen Verfügungen der Auftraggeber ist ab dem für das Einladungsverfahren massgebenden Auftragswert zulässig.
 
-a
-b
+<sup>2</sup> Die Bestimmungen über den Fristenstillstand sind nicht anwendbar.
 
-Auf eine Veröffentlichung kann verzichtet werden, wenn
-die Beschaffung auf Grund unvorhersehbarer Ereignisse so dringlich wird,
-dass kein offenes oder selektives Verfahren durchgeführt werden kann,
-die Auftraggeberin oder der Auftraggeber Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen kann, der
-erheblich unter den üblichen Preisen liegt, insbesondere bei Liquidationsverkäufen.
+###### Art. 6 Zuständigkeit für Beschwerden
 
-Art. 7
-Freier Zugang zum Markt, Wirtschaftlichkeit
-1
-Bei sämtlichen Vergabeverfahren ist der freie Zugang zum Markt für alle Anbieterinnen und Anbieter in gleichem Mass zu gewährleisten und der Grundsatz der Wirtschaftlichkeit zu beachten.
-Art. 8
-Sanktionen
-1
-Verletzt die Zuschlagsempfängerin oder der Zuschlagsempfänger die Vergabebestimmungen, so kann die Auftraggeberin oder der Auftraggeber die Zuschlagsverfügung widerrufen, insbesondere wenn die Zuschlagsempfängerin
-oder der Zuschlagsempfänger
-a
-b
-c
-d
+<sup>1</sup> Verfügungen kommunaler Auftraggeber sind mit Beschwerde bei der Regierungsstatthalterin oder beim Regierungsstatthalter anfechtbar.
 
-e
-f
-g
-h
-i
+<sup>2</sup> Verfügungen kantonaler Auftraggeber sind mit Beschwerde bei der in der Sache zuständigen Direktion oder der Staatskanzlei anfechtbar.
 
-die geforderten Eignungskriterien nicht mehr erfüllt,
-der Auftraggeberin oder dem Auftraggeber falsche Auskünfte erteilt hat,
-Steuern oder Sozialabgaben nicht bezahlt hat,
-ihrem oder seinem Personal nicht Arbeitsbedingungen bietet, welche namentlich hinsichtlich Entlöhnung, Lohngleichheit für Mann und Frau sowie
-Sozialleistungen der Gesetzgebung und dem Gesamtarbeitsvertrag der
-Branche entsprechen,
-Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder erheblich beeinträchtigen,
-die Einhaltung der schweizerischen und bernischen Umweltschutzgesetzgebung im Rahmen der Produktion nicht gewährleisten kann,
-im Konkurs ist,
-das Selbstdeklarationsblatt nicht wahrheitsgetreu ausgefüllt hat,
-für eine richtige Vertragserfüllung keine Gewähr mehr bieten kann.
+<sup>3</sup> Verfügungen und Beschwerdeentscheide der folgenden Behörden sind mit Beschwerde beim Verwaltungsgericht anfechtbar:
 
-731.2
+- a der Regierungsstatthalterin oder des Regierungsstatthalters,
+- b der Direktionen und der Staatskanzlei,
+- c der Gerichtsbehörden und der Staatsanwaltschaft,
+- d des Grossen Rates.
 
-4
+###### Art. 7 Berücksichtigung der kleinen und mittleren Unternehmen
 
-2
+<sup>1</sup> Die Auftraggeber tragen den Bedürfnissen und der Leistungsfähigkeit kleiner und mittlerer Unternehmen auf geeignete Weise Rechnung.
 
-In schwer wiegenden Fällen kann die Auftraggeberin oder der Auftraggeber
-die Zuschlagsempfängerin oder den Zuschlagsempfänger zusätzlich für eine
-Dauer von bis zu fünf Jahren von ihren oder seinen künftigen Vergabeverfahren ausschliessen.
-Art. 9
-Beizug von Subunternehmen
-1
-Die Zuschlagsempfängerin oder der Zuschlagsempfänger hat der Auftraggeberin oder dem Auftraggeber Art und Umfang der Arbeiten, die untervergeben
-werden sollen, sowie Namen und Sitz der an der Ausführung des Auftrags beteiligten Unternehmen bekannt zu geben.
-2
+<sup>2</sup> Sie beachten dabei die allgemeinen Grundsätze des Verfassungs- und Völkerrechts sowie des Bundesgesetzes vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM)[^2].
 
-Die Auftraggeberin oder der Auftraggeber hat vertraglich sicherzustellen, dass
-alle an der Ausführung des Auftrags beteiligten Unternehmen die Bestimmungen von Artikel 8 Absatz 1 Buchstaben c, d, f und h einhalten.
-3
+###### Art. 8 Ausführungsbestimmungen
 
-Für den Fall der Verletzung dieser Pflichten sind im Vertrag Konventionalstrafen vorzusehen. Sanktionen nach Artikel 8 bleiben vorbehalten.
-Art. 10
-Schadenersatz
-1
-Die Auftraggeberin oder der Auftraggeber haftet für einen Schaden, den sie
-oder er durch eine rechtswidrige Verfügung verursacht hat.
-2
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zur IVöB durch Verordnung.
 
-Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die der Anbieterin oder dem Anbieter im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-3
+<sup>2</sup> Er kann Einzelheiten des Vollzugs, des Verfahrens und der Organisation regeln wie namentlich
 
-Im Übrigen sind die Bestimmungen über die Staatshaftung anwendbar.
+- a die Erweiterung des Geltungsbereichs der IVöB auf weitere Auftraggeber oder Aufträge,
+- b die Veröffentlichung des Zuschlags im freihändigen Verfahren auch ausserhalb des Staatsvertragsbereichs,
+- c die Sprachen des Verfahrens und des Angebots,
+- d die Ausbildung oder die Vertrauenswürdigkeit der mit öffentlichen Beschaffungen betrauten Personen,
+- e Massnahmen, welche die Auftraggeber gegen Risiken wie das Fehlverhalten von Anbietern oder des Beschaffungspersonals treffen,
+- f die Erhebung, Weitergabe oder Veröffentlichung von Daten über öffentliche Beschaffungen,
+- g die Organisation der zuständigen Stellen für einen einheitlichen Vollzug, die Beratung und Unterstützung der Auftraggeber sowie die Aus- und Weiterbildung im öffentlichen Beschaffungswesen,
+- h die für die Teilnahme an Vergabeverfahren erforderlichen Nachweise (Art. 12 und 26 IVöB).
 
-Art. 11
+<sup>3</sup> Er erlässt Ausführungsbestimmungen über die Durchführung von Lohngleichheitskontrollen.
 
-Rechtspflege
-1. Anfechtbare Verfügungen
-1
-Unabhängig von den Schwellenwerten gelten als anfechtbare Verfügungen
-der Auftraggeberin oder des Auftraggebers
-a
-b
+###### Art. 9 Vollzug
 
-der Ausschluss von künftigen Vergabeverfahren,
-die Aufnahme von Anbieterinnen oder Anbietern in ständige Listen oder
-die Streichung aus solchen Listen,
-c
-der Entscheid, einen Auftrag nach Artikel 6 Absatz 1 Buchstabe a freihändig zu vergeben.
-2
-Folgende Verfügungen sind nur anfechtbar, wenn die Schwellenwerte des
-Einladungsverfahrens oder die tieferen kommunalen Schwellenwerte erreicht
-werden:
-a
+<sup>1</sup> Der Regierungsrat wird ermächtigt,
 
-die Ausschreibung des Auftrags,
+- a Vereinbarungen mit Grenzregionen und Nachbarstaaten abzuschliessen (Art. 6 Abs. 4 IVöB),
+- b das für Kontrollen zuständige Organ zu bezeichnen (Art. 12 Abs. 5 IVöB),
+- c die für den Vollzug, die Kontrolle und die Aufsicht verantwortlichen Stellen zu bezeichnen (Art. 28 Abs. 1, Art. 45, Art. 50 Abs. 1, Art. 62 Abs. 1 und 2 IVöB),
+- d die Mitteilungsbefugnis des Auftraggebers zur Eröffnung von Verfügungen (Art. 51 Abs. 1 IVöB) zu delegieren,
+- e Änderungen der IVöB, soweit sie von untergeordneter Bedeutung sind, zuzustimmen (Art. 61 Abs. 2 Bst. b IVöB),
+- f den Austritt des Kantons Bern aus der Interkantonalen Vereinbarung vom 15. März 2001 über das öffentliche Beschaffungswesen (IVöB)[^3] zu erklären (Art. 63 IVöB).
 
-5
+###### Art. 10 Änderung eines Erlasses
 
-731.2
+<sup>1</sup> Das Arbeitsmarktgesetz vom 23. Juni 2003 (AMG)[^4] wird geändert.
 
-b
-c
-d
-e
-f
+###### Art. 11 Aufhebung eines Erlasses
 
-der Zuschlag,
-der Abbruch des Verfahrens,
-die Auswahl der Teilnehmerinnen und Teilnehmer im selektiven Verfahren,
-der Ausschluss vom Vergabeverfahren,
-der Widerruf des Zuschlags.
+<sup>1</sup> Das Gesetz vom 11. Juni 2002 über das öffentliche Beschaffungswesen (ÖBG)[^5] wird aufgehoben.
 
-Art. 12
-2. Rechtsmittel bei kantonalen Aufträgen
-1
-Gegen Verfügungen kantonaler Auftraggeberinnen oder Auftraggeber nach
-Artikel 2 Absatz 1 Buchstabe a und der von ihnen mehrheitlich beherrschten
-oder konzessionierten Auftraggeberinnen oder Auftraggeber nach Artikel 2 Absatz 1 Buchstabe c sowie von Privaten nach Artikel 2 Absatz 1 Buchstabe d
-kann bei der in der Sache zuständigen Direktion des Regierungsrates Beschwerde erhoben werden.
-2
+<sup>2</sup> Die Interkantonale Vereinbarung vom 15. März 2001 über das öffentliche Beschaffungswesen (IVöB) wird aus der Bernischen Systematischen Gesetzessammlung entfernt, sobald der Beitritt gemäss Artikel 2 erfolgt ist.
 
-Verfügungen und Beschwerdeentscheide der Direktion sind mit Beschwerde
-beim Verwaltungsgericht anfechtbar.
-3
+###### Art. 12 Inkrafttreten
 
-Auftragsvergaben unterhalb der Schwellenwerte des Einladungsverfahrens
-sind nicht anfechtbar.
-Art. 13
-3. Rechtsmittel bei kommunalen Aufträgen
-1
-Gegen Verfügungen kommunaler Auftraggeberinnen oder Auftraggeber nach
-Artikel 2 Absatz 1 Buchstabe b und der von ihnen mehrheitlich beherrschten
-oder konzessionierten Auftraggeberinnen oder Auftraggeber nach Artikel 2 Absatz 1 Buchstabe c kann bei der Regierungsstatthalterin oder beim Regierungsstatthalter Beschwerde erhoben werden. *
-2
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
-Die Beschwerdeentscheide der Regierungsstatthalterin oder des Regierungsstatthalters sind mit Beschwerde beim Verwaltungsgericht anfechtbar.
-3
+Bern, 8. Juni 2021 Im Namen des Grossen Rates Der Präsident: Gullotti Der Generalsekretär: Trees
 
-Auftragsvergaben unterhalb der Schwellenwerte des Einladungsverfahrens
-oder tieferer kommunaler Schwellenwerte sind nicht anfechtbar.
-Art. 14
-4. Verfahrensbestimmungen
-1
-Die Beschwerdefrist beträgt zehn Tage.
-2
-
-a
-b
-
-Mit Beschwerde können gerügt werden:
-Rechtsverletzungen, einschliesslich Rechtsfehler bei der Ausübung des
-Ermessens,
-unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
-
-731.2
-
-6
-
-3
-
-Die Beschwerde hat keine aufschiebende Wirkung. Im Übrigen gilt Artikel 17
-der interkantonalen Vereinbarung.
-4
-
-Schadenersatzansprüche auf Grund von Artikel 10 sind im Klageverfahren
-nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)1) geltend zu machen.
-Art. 15
-Ausführungsbestimmungen, Änderungen, Austritt
-1
-Der Regierungsrat erlässt die Ausführungsbestimmungen.
-2
-
-Er stimmt Änderungen der interkantonalen Vereinbarung zu, soweit es sich
-um geringfügige Anpassungen in Fragen des Verfahrens oder der Organisation
-handelt, und beschliesst den Austritt nach Artikel 20 Absatz 2 der interkantonalen Vereinbarung.
-Art. 16
-Änderung eines Erlasses
-1
-Das Staatsbeitragsgesetz (StBG) vom 16. September 1992 2) wird wie folgt geändert:
-Art. 17
-Aufhebung eines Erlasses
-1
-Das Gesetz vom 27. November 1997 über den Beitritt des Kantons Bern zur
-interkantonalen Vereinbarung über das öffentliche Beschaffungswesen wird
-aufgehoben.
-Art. 18
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-
-Bern, 11. Juni 2002
-
-Im Namen des Grossen Rates
-Der Präsident: Widmer
-Der Vizestaatsschreiber: Krähenbühl
-
-RRB Nr. 3938 vom 20. November 2002:
-Inkraftsetzung auf den 1. Januar 2003
-
-1)
-2)
-
-BSG 155.21
-BSG 641.1
-
-7
-
-731.2
+Auszug aus dem Protokoll des Regierungsrates vom 17. November 2021 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist. Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen. Für getreuen Protokollauszug Der Staatsschreiber: Auer RRB Nr. 1298 vom 17. November 2021: Inkraftsetzung auf den 1. Februar 2022
 
 Änderungstabelle - nach Beschluss
-Beschluss
-11.06.2002
-09.02.2004
-29.10.2008
-21.01.2014
-21.01.2014
-21.01.2014
-21.01.2014
-21.01.2014
-21.01.2014
-21.03.2018
 
-Inkrafttreten
-01.01.2003
-23.08.2004
-01.01.2009
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.01.2020
-
-Element
-Erlass
-Art. 5 Abs. 1
-Art. 13 Abs. 1
-Art. 3
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 5
-Art. 6 Abs. 2
-Art. 2 Abs. 1, b1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-
-BAG-Fundstelle
-02-92
-04-56
-08-123
-14-62
-14-62
-14-62
-14-62
-14-62
-14-62
-18-062
-
-731.2
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 08.06.2021 | 01.02.2022 | Erlass | Erstfassung | 21-109 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1, b1
-Art. 3
-Art. 4
-Art. 4 Abs. 1
-Art. 4 Abs. 2
-Art. 5
-Art. 5 Abs. 1
-Art. 6 Abs. 2
-Art. 13 Abs. 1
 
-Beschluss
-11.06.2002
-21.03.2018
-21.01.2014
-21.01.2014
-21.01.2014
-21.01.2014
-21.01.2014
-09.02.2004
-21.01.2014
-29.10.2008
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.06.2021 | 01.02.2022 | Erstfassung | 21-109 |
 
-Inkrafttreten
-01.01.2003
-01.01.2020
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-01.10.2014
-23.08.2004
-01.10.2014
-01.01.2009
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-02-92
-18-062
-14-62
-14-62
-14-62
-14-62
-14-62
-04-56
-14-62
-08-123
+[^1]: BSG 731.2-1
+[^2]: SR 943.02
+[^3]: BSG 731.2-1
+[^4]: BSG 836.11
+[^5]: BSG 731.2
