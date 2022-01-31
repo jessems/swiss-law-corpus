@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "76.16"
 title: "Tarif betreffend die Verfahrenskosten im Enteignungsverfahren"
 lang: "fr"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.16/versions/6357/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.16/versions/7356/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4682"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tarif des frais de procédure en matière d'expropriation
 
-du 26.02.1985 (version entrée en vigueur le 01.01.2008)
+du 26.02.1985 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 <sup>1</sup> Le présent tarif régit les frais de procédure dans les causes soumises à la loi sur l'expropriation.
 
-<sup>2</sup> Les frais de procédure devant la Direction de l'aménagement, de l'environnement et des constructions sont toutefois fixés conformément au tarif des émoluments administratifs.
+<sup>2</sup> Les frais de procédure devant la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement sont toutefois fixés conformément au tarif des émoluments administratifs.
 
 ###### Art. 2 Commission d'expropriation – Emoluments
 
@@ -81,6 +81,7 @@ BL/AGS 1985 f 57 / d 58
 | 14.11.2002 | Art. 5 | modifié | 01.01.2003 | 2002_120 |
 | 08.04.2003 | Art. 7 | modifié | 01.01.2003 | 2003_054 |
 | 08.01.2008 | Art. 6 | modifié | 01.01.2008 | 2008_001 |
+| 18.03.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -89,6 +90,7 @@ BL/AGS 1985 f 57 / d 58
 | Acte | acte de base | 26.02.1985 | 01.07.1984 | BL/AGS 1985 f 57 / d 58 |
 | Art. 1 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 2 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 6 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
