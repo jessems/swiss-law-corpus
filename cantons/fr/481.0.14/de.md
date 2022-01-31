@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.0.14"
 title: "Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen"
 lang: "de"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/29921/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6248"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 481.0.14
 Beteiligung des Staates an der Finanzierung von Dritten
 gegründeter kultureller Institutionen
-vom 29.05.2018 (Fassung in Kraft getreten am 01.06.2018)
+vom 29.05.2018 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 4 Abs. 3 des Gesetzes vom 2. Oktober 1991 über die
-kulturellen Institutionen des Staates;
+gestützt auf Artikel 4 Abs. 3 des Gesetzes vom 2. Oktober 1991 über die kulturellen Institutionen des Staates;
 gestützt auf das Subventionsgesetz vom 17. November 1999;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
@@ -24,15 +23,16 @@ beschliesst:
 Art. 1
 Grundsatz
 1
-Der Staatsrat kann sich an der Finanzierung von Dritten gegründeter kultureller Institutionen subsidiär beteiligen. Im Sinne einer dynamischen Kulturpolitik, die der Entwicklung und neuen Situationen Rechnung trägt, muss
-die Gewährung eines finanziellen Beitrags den in dieser Verordnung erwähnten Opportunitätsgründen und festgelegten Kriterien entsprechen.
+Der Staatsrat kann sich an der Finanzierung von Dritten gegründeter kultureller Institutionen subsidiär beteiligen. Im Sinne einer dynamischen Kulturpolitik, die der Entwicklung und neuen Situationen Rechnung trägt, muss die
+Gewährung eines finanziellen Beitrags den in dieser Verordnung erwähnten
+Opportunitätsgründen und festgelegten Kriterien entsprechen.
 2
 Diese Verordnung gibt keinen Anspruch auf einen staatlichen Beitrag und
 dessen Erneuerung.
 Art. 2
 Mittel
 1
-Die Beteiligung erfolgt in Form einer einmaligen Investitionshilfe als Bei trag an den Bau oder den Erwerb von Immobilien, die für kulturelle Veran staltungen vorgesehen sind.
+Die Beteiligung erfolgt in Form einer einmaligen Investitionshilfe als Beitrag an den Bau oder den Erwerb von Immobilien, die für kulturelle Veranstaltungen vorgesehen sind.
 2
 Die Beteiligung kann auch in Form einer Finanzhilfe an Kulturprogramme
 sowie zum Erwerb, zur Erneuerung oder Ersetzung von Einrichtungen in
@@ -70,7 +70,8 @@ Art. 5
 Verfahren und Zuständigkeit
 1
 Das Beitragsgesuch muss zusammen mit einer ausführlichen Beschreibung
-der kulturellen Institution, einem detaillierten Voranschlag und einem Finanzierungsplan bei der Direktion für Erziehung, Kultur und Sport (die Direktion) eingereicht werden. Die Institution muss auf Verlangen alle weiteren erforderlichen Auskünfte und Beweisstücke vorlegen.
+der kulturellen Institution, einem detaillierten Voranschlag und einem Finanzierungsplan bei der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) eingereicht werden. Die Institution muss auf Verlangen
+alle weiteren erforderlichen Auskünfte und Beweisstücke vorlegen.
 2
 Die Direktion kann im Rahmen der budgetären Möglichkeiten über die
 Gewährung des beantragten Beitrags oder eines Teils davon entscheiden.
@@ -80,16 +81,18 @@ der Staatsrat.
 Art. 6
 Gewährungskriterien
 1
-Ein Beitrag kann gewährt werden, wenn die folgenden Bedingungen erfüllt sind:
-a) Die Notwendigkeit, eine kulturelle Institution zu schaffen, ist wegen
-ihrer Bedeutung für das kantonale kulturelle Leben und weil sie einen
+Ein Beitrag kann gewährt werden, wenn die folgenden Bedingungen erfüllt
+sind:
+a) Die Notwendigkeit, eine kulturelle Institution zu schaffen, ist wegen ihrer Bedeutung für das kantonale kulturelle Leben und weil sie einen
 Auftrag erfüllt, den noch keine andere Institution wahrnimmt, erwiesen.
 b) Der Rechtsträger der kulturellen Institution ist eine juristische Person.
 c) Das direkt betroffene Gemeinwesen des Orts oder der Region gewährt
 der kulturellen Institution eine Unterstützung gemäss seinen Mitteln.
 d) Die kulturelle Institution stellt sicher, dass sie ihre kulturellen und finanziellen Ziele erreichen kann.
-e) Die kulturelle Institution liefert dem Staat alle nützlichen Informationen über die Entwicklung ihres Projekts, dessen Konkretisierung und
-dessen Betrieb.
+e) Die kulturelle Institution liefert dem Staat alle nützlichen Informationen
+über die Entwicklung ihres Projekts, dessen Konkretisierung und dessen
+Betrieb.
+
 2
 
 Von Dritten gegründete kulturelle Institutionen, Finanzierung des Staates – V
@@ -108,9 +111,9 @@ Art. 8
 Aufhebung bisherigen Rechts
 1
 Aufgehoben werden:
-a) die Verordnung vom 9. Januar 2007 über die Beteiligung des Staates
-an der Finanzierung von Dritten gegründeter kultureller Institutionen
-(SGF 481.0.14);
+a) die Verordnung vom 9. Januar 2007 über die Beteiligung des Staates an
+der Finanzierung von Dritten gegründeter kultureller Institutionen (SGF
+481.0.14);
 b) die Verordnung vom 5. März 2013 zur Aussetzung der Anwendung der
 Verordnung über die Beteiligung des Staates an der Finanzierung von
 Dritten gegründeter kultureller Institutionen (ASF 2013_011).
@@ -128,29 +131,39 @@ Von Dritten gegründete kulturelle Institutionen, Finanzierung des Staates – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 29.05.2018
+04.03.2022
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.06.2018
 2018_033
+01.02.2022
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 29.05.2018
+04.03.2022
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.06.2018
 2018_033
+01.02.2022
+2022_026
