@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "212.5.11"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2020-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/6594/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/212.5.11/versions/8454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la protection de l'enfant et de l'adulte
 
 (OPEA)
 
-du 18.12.2012 (version entrée en vigueur le 01.09.2020)
+du 18.12.2012 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,53 +25,53 @@ Sur la proposition de la Direction de la sécurité et de la justice,
 
 Arrête:
 
-###### Art. 1 Droit d'aviser (art. 1 al. 3 LPEA)
+###### Art. 1 Droit d'aviser (art. 1 al. 3 LPEA[^1])
 
 <sup>1</sup> Toute personne a le droit d'aviser l'autorité de protection qu'une personne semble avoir besoin d'aide.
 
 <sup>2</sup> Les professionnels de la santé peuvent aviser l'autorité de protection du cas d'une personne semblant avoir besoin d'aide, sans se faire délier du secret professionnel.
 
-###### Art. 2 Obligation d'aviser (art. 1 al. 3 LPEA)
+###### Art. 2 Obligation d'aviser (art. 1 al. 3 LPEA[^2])
 
-<sup>1</sup> En vertu des articles 314d et 443 al. 2 du code civil suisse du 10 décembre 1907 (CC), toute personne qui, dans l'exercice d'une fonction officielle, a connaissance du cas d'une personne semblant avoir besoin d'aide est tenue d'en informer l'autorité de protection.
+<sup>1</sup> En vertu des articles 314d et 443 al. 2 du code civil suisse du 10 décembre 1907 (CC[^3]), toute personne qui, dans l'exercice d'une fonction officielle, a connaissance du cas d'une personne semblant avoir besoin d'aide est tenue d'en informer l'autorité de protection.
 
-###### Art. 3 Compétences attestées des assesseur-e-s (art. 2 al. 2 LPEA)
+###### Art. 3 Compétences attestées des assesseur-e-s (art. 2 al. 2 LPEA[^4])
 
 <sup>1</sup> Les compétences des assesseur-e-s doivent être attestées par un diplôme reconnu, une bonne expérience professionnelle ou des connaissances particulières dans le domaine de spécialité concerné.
 
 <sup>2</sup> Les assesseur-e-s doivent en outre faire preuve de connaissances pratiques suffisantes pour l'exercice de leur mandat.
 
-###### Art. 4 Formation continue des membres de l'autorité de protection (art. 2 al. 3 LPEA)
+###### Art. 4 Formation continue des membres de l'autorité de protection (art. 2 al. 3 LPEA[^5])
 
 <sup>1</sup> L'Etat met en place des formations continues pour les membres des autorités de protection ou leur permet de suivre de telles formations organisées par d'autres entités.
 
 <sup>2</sup> Les membres de l'autorité de protection sont responsables de la mise à jour régulière et du développement de leurs compétences professionnelles, dans la mesure nécessitée par l'exécution de leurs tâches.
 
-<sup>3</sup> La Direction de la sécurité et de la justice préavise le choix d'une formation proposée par le président ou la présidente de l'autorité de protection. Le président ou la présidente de l'autorité de protection préavise celui d'un ou d'une assesseur-e ou d'un greffier ou d'une greffière.
+<sup>3</sup> La Direction de la sécurité, de la justice et du sport préavise le choix d'une formation proposée par le président ou la présidente de l'autorité de protection. Le président ou la présidente de l'autorité de protection préavise celui d'un ou d'une assesseur-e ou d'un greffier ou d'une greffière.
 
 <sup>4</sup> Pour le surplus, les dispositions générales relatives à la formation continue du personnel de l'Etat sont applicables.
 
-###### Art. 5 Frais de procédure (art. 6 al. 2 LPEA)
+###### Art. 5 Frais de procédure (art. 6 al. 2 LPEA[^6])
 
 <sup>1</sup> Les frais perçus par l'autorité de protection sont réglés dans le règlement sur la justice.
 
-###### Art. 6 Aptitude des curateurs et curatrices privés (art. 9 al. 1 let. a et 10 LPEA)
+###### Art. 6 Aptitude des curateurs et curatrices privés (art. 9 al. 1 let. a et 10 LPEA[^7])
 
 <sup>1</sup> L'autorité de protection encourage les curateurs et curatrices privés à acquérir les connaissances requises pour l'exécution de leur mission.
 
-###### Art. 7 Institutions sociales reconnues (art. 9 al. 1 let. d LPEA)
+###### Art. 7 Institutions sociales reconnues (art. 9 al. 1 let. d LPEA[^8])
 
-<sup>1</sup> Le Conseil d'Etat, par la Direction de la sécurité et de la justice, tient à jour une liste des institutions reconnues et communique cette liste aux autorités de protection.
+<sup>1</sup> Le Conseil d'Etat, par la Direction de la sécurité, de la justice et du sport, tient à jour une liste des institutions reconnues et communique cette liste aux autorités de protection.
 
-###### Art. 8 Rémunération du curateur ou de la curatrice (art. 11 al. 3 LPEA) – Frais
+###### Art. 8 Rémunération du curateur ou de la curatrice (art. 11 al. 3 LPEA[^9]) – Frais
 
-<sup>1</sup> Les frais sont les dépenses effectives nécessaires à l'accomplissement du mandat de curatelle, tels ports de lettres, téléphones, frais de déplacements indispensables. Les indemnités de déplacements et de subsistance sont rémunérées, par analogie, selon le tarif prévu par le règlement sur le personnel de l'Etat.
+<sup>1</sup> Les frais sont les dépenses effectives nécessaires à l'accomplissement du mandat de curatelle, tels ports de lettres, téléphones, frais de déplacements indispensables. Les indemnités de déplacements et de subsistance sont rémunérées, par analogie, selon le tarif prévu par le règlement sur le personnel de l'Etat[^10].
 
 <sup>2</sup> Les frais font l'objet d'une liste détaillée que le curateur ou la curatrice présente à l'autorité de protection en même temps que son rapport annuel. Une justification sommaire suffit lorsque ces frais ne dépassent pas 100 francs par an.
 
-###### Art. 9 Rémunération du curateur ou de la curatrice (art. 11 al. 3 LPEA) – Equitable indemnité
+###### Art. 9 Rémunération du curateur ou de la curatrice (art. 11 al. 3 LPEA[^11]) – Equitable indemnité
 
-<sup>1</sup> L'indemnité à laquelle le curateur ou la curatrice a droit est fixée par l'autorité de protection chaque année en même temps que le dépôt de son rapport et la présentation de ses comptes pour la période comptable écoulée. L'autorité détermine également dans la même décision si, au regard de la situation financière de la personne protégée, la rémunération du curateur ou de la curatrice peut être prélevée sur les biens de l'intéressé-e ou doit être mise à la charge de sa commune de domicile, en application de l'article 11 al. 2 LPEA.
+<sup>1</sup> L'indemnité à laquelle le curateur ou la curatrice a droit est fixée par l'autorité de protection chaque année en même temps que le dépôt de son rapport et la présentation de ses comptes pour la période comptable écoulée. L'autorité détermine également dans la même décision si, au regard de la situation financière de la personne protégée, la rémunération du curateur ou de la curatrice peut être prélevée sur les biens de l'intéressé-e ou doit être mise à la charge de sa commune de domicile, en application de l'article 11 al. 2 LPEA[^12].
 
 <sup>2</sup> Cette indemnité se monte à:
 
@@ -90,7 +90,7 @@ Arrête:
 
 <sup>5</sup> Pour les couples, un montant réduit de 30 à 50 % est fixé pour la seconde personne lors du calcul de l'indemnité.
 
-###### Art. 10 Rémunération du curateur ou de la curatrice (art. 11 al. 3 LPEA) – Indemnités pour actes particuliers
+###### Art. 10 Rémunération du curateur ou de la curatrice (art. 11 al. 3 LPEA[^13]) – Indemnités pour actes particuliers
 
 <sup>1</sup> Pour certains actes particuliers, le curateur ou la curatrice a droit, en plus de l'indemnité de l'article 9, à une indemnité qui se monte à:
 
@@ -106,7 +106,7 @@ Arrête:
 
 <sup>2</sup> Le curateur ou la curatrice appelé-e à fournir des services propres à son activité professionnelle a droit à une rémunération fixée sur la base du tarif usuel dans sa profession. Lorsqu'il ou elle effectue aussi des opérations sans lien avec son activité professionnelle, celles-ci sont indemnisées conformément à l'article 9 ainsi qu'à l'alinéa 1 du présent article.
 
-###### Art. 11 Exigences requises des curateurs et curatrices des services officiels de curatelles (art. 12 al. 3 LPEA)
+###### Art. 11 Exigences requises des curateurs et curatrices des services officiels de curatelles (art. 12 al. 3 LPEA[^14])
 
 <sup>1</sup> Les curateurs et curatrices des services officiels de curatelles doivent pouvoir attester de compétences dans le domaine de la protection de l'adulte et/ou de l'enfant, notamment dans le domaine juridique, en matière de travail social, en matière de psychologie/pédagogie, dans le domaine de la santé ou dans celui de la comptabilité ou de la gestion de biens.
 
@@ -114,7 +114,7 @@ Arrête:
 
 <sup>3</sup> Les curateurs et curatrices des services officiels de curatelles doivent en outre faire preuve de connaissances pratiques suffisantes pour l'exercice de la fonction envisagée.
 
-###### Art. 12 Inventaire (art. 13 et 15 LPEA)
+###### Art. 12 Inventaire (art. 13 et 15 LPEA[^15])
 
 <sup>1</sup> L'inventaire mentionne l'état des avoirs et des dettes de la personne protégée au jour de la réception du mandat.
 
@@ -122,7 +122,7 @@ Arrête:
 
 <sup>1</sup> Le placement et la préservation des biens qui sont gérés dans le cadre d'une curatelle ou d'une tutelle sont régis par l'ordonnance fédérale sur la gestion du patrimoine dans le cadre d'une curatelle ou d'une tutelle.
 
-###### Art. 14 Comptes (art. 14 et 15 LPEA)
+###### Art. 14 Comptes (art. 14 et 15 LPEA[^16])
 
 <sup>1</sup> Le rapport comptable doit indiquer le détail de toutes les recettes et dépenses faites pendant la période comptable; les pièces justificatives doivent être communiquées à l'appui.
 
@@ -130,27 +130,27 @@ Arrête:
 
 <sup>3</sup> Le rapport comptable contient également l'état de la fortune actuelle de la personne concernée et est certifié exact par la signature du curateur ou de la curatrice.
 
-###### Art. 15 Rapports périodiques (art. 14 et 15 LPEA)
+###### Art. 15 Rapports périodiques (art. 14 et 15 LPEA[^17])
 
 <sup>1</sup> En plus du rapport comptable, ou séparément lorsque son mandat ne porte pas sur les questions financières, le curateur ou la curatrice remet à l'autorité de protection un rapport écrit sur son activité. Le rapport comprend l'analyse de l'exercice révolu et fixe les objectifs pour le suivant; il fait en particulier état de tout fait important concernant la personne protégée.
 
-###### Art. 16 Formules en matière de placement à des fins d'assistance (art. 18 LPEA)
+###### Art. 16 Formules en matière de placement à des fins d'assistance (art. 18 LPEA[^18])
 
 <sup>1</sup> Lorsqu'un placement à des fins d'assistance est décidé par un ou une médecin, celui-ci ou celle-ci utilise la formule officielle prévue à cet effet.
 
-<sup>2</sup> Cette formule satisfait aux exigences de l'article 430 al. 2 CC et indique la possibilité d'en appeler au juge conformément à l'article 439 CC.
+<sup>2</sup> Cette formule satisfait aux exigences de l'article 430 al. 2 CC[^19] et indique la possibilité d'en appeler au juge conformément à l'article 439 CC[^20].
 
 ###### Art. 17 Maintien d'une personne entrée de son plein gré dans une institution
 
-<sup>1</sup> La mesure prévue à l'article 427 CC peut être prise par un ou une médecin-chef-fe ou, en cas de délégation par le ou la médecin-chef-fe, par un ou une médecin cadre disposant des qualifications spécifiques nécessaires pour prononcer la décision.
+<sup>1</sup> La mesure prévue à l'article 427 CC[^21] peut être prise par un ou une médecin-chef-fe ou, en cas de délégation par le ou la médecin-chef-fe, par un ou une médecin cadre disposant des qualifications spécifiques nécessaires pour prononcer la décision.
 
-###### Art. 18 Suivi post-institutionnel et mesures ambulatoires (art. 26 LPEA)
+###### Art. 18 Suivi post-institutionnel et mesures ambulatoires (art. 26 LPEA[^22])
 
 <sup>1</sup> Fondé sur un préavis médical, le traitement ambulatoire peut notamment consister en la prescription d'un mode de vie déterminé ou de la prise de certains médicaments, en l'obligation de se présenter régulièrement à une autorité sanitaire déterminée ou de suivre une thérapie.
 
 <sup>2</sup> La législation sur la lutte contre les dépendances est réservée.
 
-###### Art. 19 Institutions appropriées (art. 28 LPEA)
+###### Art. 19 Institutions appropriées (art. 28 LPEA[^23])
 
 <sup>1</sup> Sont des institutions appropriées les institutions de santé et les institutions socio-thérapeutiques ou, exceptionnellement, les établissements pénitentiaires qui garantissent, d'une part, la présence de personnel de soins formé dans les domaines de la psychiatrie et de la psychologie et, d'autre part, la collaboration étroite avec une clinique psychiatrique extérieure.
 
@@ -158,11 +158,11 @@ Arrête:
 
 <sup>3</sup> La procédure d'autorisation est réglée par la législation spéciale.
 
-###### Art. 20 Disposition transitoire concernant les services officiels de curatelles (art. 12 LPEA)
+###### Art. 20 Disposition transitoire concernant les services officiels de curatelles (art. 12 LPEA[^24])
 
 <sup>1</sup> Les communes doivent mettre en place leur service officiel de curatelles jusqu'au 31 décembre 2013.
 
-<sup>2</sup> Dans les cas exceptionnels et sur requête motivée, ce délai peut être prolongé par la Direction de la sécurité et de la justice jusqu'au 31 décembre 2014 au plus tard.
+<sup>2</sup> Dans les cas exceptionnels et sur requête motivée, ce délai peut être prolongé par la Direction de la sécurité, de la justice et du sport jusqu'au 31 décembre 2014 au plus tard.
 
 ###### Art. 21 Abrogation
 
@@ -328,6 +328,9 @@ Arrête:
 | 22.06.2015 | Art. 9 | modifié | 01.07.2015 | 2015_057 |
 | 22.06.2015 | Art. 10 | modifié | 01.07.2015 | 2015_057 |
 | 25.08.2020 | Art. 2 al. 1 | modifié | 01.09.2020 | 2020_099 |
+| 25.02.2022 | Art. 4 al. 3 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 7 al. 1 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 20 al. 2 | modifié | 01.02.2022 | 2022_024 |
 
 # Tableau des modifications – Par article
 
@@ -335,7 +338,35 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 2 al. 1 | modifié | 25.08.2020 | 01.09.2020 | 2020_099 |
+| Art. 4 al. 3 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 7 al. 1 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 9 | modifié | 26.03.2013 | 01.01.2013 | 2013_019 |
 | Art. 9 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 10 | modifié | 26.03.2013 | 01.01.2013 | 2013_019 |
 | Art. 10 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
+| Art. 20 al. 2 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+
+[^1]: RSF 212.5.1
+[^2]: RSF 212.5.1
+[^3]: RS 210
+[^4]: RSF 212.5.1
+[^5]: RSF 212.5.1
+[^6]: RSF 212.5.1
+[^7]: RSF 212.5.1
+[^8]: RSF 212.5.1
+[^9]: RSF 212.5.1
+[^10]: RSF 122.70.11
+[^11]: RSF 212.5.1
+[^12]: RSF 212.5.1
+[^13]: RSF 212.5.1
+[^14]: RSF 212.5.1
+[^15]: RSF 212.5.1
+[^16]: RSF 212.5.1
+[^17]: RSF 212.5.1
+[^18]: RSF 212.5.1
+[^19]: RS 210
+[^20]: RS 210
+[^21]: RS 210
+[^22]: RSF 212.5.1
+[^23]: RSF 212.5.1
+[^24]: RSF 212.5.1
