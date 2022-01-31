@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.98"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus durch die Unterstützung der öffentlichen Gaststätten"
 lang: "de"
-version: "2021-10-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.98/versions/6933/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.98/versions/7418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33620"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung de
 
 (WPRV-COVID-19)
 
-vom 12.10.2021 (Fassung in Kraft getreten am 12.10.2021)
+vom 12.10.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -121,9 +121,9 @@ beschliesst:
 
 ###### Art. 9 Wiedererwägung
 
-<sup>1</sup> Gesuche um Wiedererwägung von Entscheiden, die von der WIF gestützt auf Artikel 3 Abs. 4 dieser Verordnung getroffen werden, sind an die Volkswirtschaftsdirektion (VWD) zu richten.
+<sup>1</sup> Gesuche um Wiedererwägung von Entscheiden, die von der WIF gestützt auf Artikel 3 Abs. 4 dieser Verordnung getroffen werden, sind an die Volkswirtschafts- und Berufsbildungsdirektion (VWBD) zu richten.
 
-<sup>2</sup> Die Verfügungen der VWD können mit Beschwerde angefochten werden.
+<sup>2</sup> Die Verfügungen der VWBD können mit Beschwerde angefochten werden.
 
 ###### Art. 10 Kontrollen
 
@@ -144,9 +144,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.10.2021 | Erlass | Grunderlass | 12.10.2021 | 2021_128 |
+| 01.04.2022 | Art. 9 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 9 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.10.2021 | 12.10.2021 | 2021_128 |
+| Art. 9 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 9 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
