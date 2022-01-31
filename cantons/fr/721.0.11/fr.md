@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211666/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/259222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.0.11
 Règlement sur la protection de la nature et du paysage
 (RPNat)
-du 27.05.2014 (version entrée en vigueur le 01.01.2022)
+du 27.05.2014 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 12 septembre 2012 sur la protection de la nature et du paysage
@@ -42,11 +42,10 @@ notamment en matière d'approbation des plans d'affectation cantonaux (art.
 Art. 2
 Direction compétente – Compétences particulières
 1
-La Direction de l'instruction publique, de la culture et du sport (DICS) est la
-Direction compétente en matière de curiosités naturelles mobilières (art. 36 et
-37 LPNat).
+La Direction de la formation et des affaires culturelles (DFAC) est la Direction compétente en matière de curiosités naturelles mobilières (art. 36 et 37
+LPNat).
 2
-La DICS et les autres Directions en charge de tâches d'enseignement
+La DFAC et les autres Directions en charge de tâches d'enseignement
 veillent à favoriser, dans les programmes de formation, une prise de
 conscience de l'importance que revêtent la conservation de la biodiversité et
 la préservation des paysages et géotopes.
@@ -369,7 +368,7 @@ voisines intéressés et disposent également d'un délai de quatorze jours
 pour faire opposition.
 2
 Dans les autres cas, les décisions relatives aux dérogations incombent aux
-communes, sur le préavis du Service; elles sont publiées dans la Feuille officielle et ne deviennent en principe exécutoires qu'au terme du délai de recours.
+communes, sur le préavis du Service; elles sont publiées dans la Feuille officielle et ne deviennent en principe exécutoires qu'au terme du délai de re cours.
 8
 
 721.0.11
@@ -543,7 +542,7 @@ Art. 29
 Décisions
 1
 Les décisions relatives aux curiosités naturelles mobilières (art. 36 al. 1 et 3
-et art. 37 al. 1 et 3 LPNat) sont prises par la DICS.
+et art. 37 al. 1 et 3 LPNat) sont prises par la DFAC.
 2
 L'autorisation permettant la recherche et la récolte, dans un but commercial,
 de fossiles, roches ou minéraux précise notamment les limites de quantité,
@@ -576,7 +575,10 @@ de sensibilisation.
 L'article 2 al. 2 est en outre réservé.
 2
 
-7 SUBVENTIONNEMENT ET FINANCEMENT
+7
+
+SUBVENTIONNEMENT ET FINANCEMENT
+
 Art. 31
 Règles générales de subventionnement – Principes
 1
@@ -642,7 +644,7 @@ Art. 35
 Catégories de subventions – Surfaces agricoles
 1
 Sur les surfaces agricoles, les subventions pour l'exécution des mesures de
-protection des biotopes, pour la protection des espèces et pour la compensation écologique (art. 42 al. 1 let. b, d et h LPNat) peuvent être accordées uniquement pour des prestations écologiques qui ne sont pas déjà rétribuées sur
+protection des biotopes, pour la protection des espèces et pour la compensation écologique (art. 42 al. 1 let. b, d et h LPNat) peuvent être accordées uni quement pour des prestations écologiques qui ne sont pas déjà rétribuées sur
 la base de la législation sur les paiements directs dans l'agriculture.
 2
 Elles sont fixées:
@@ -776,7 +778,10 @@ les moyens ordinaires.
 2
 Le Service des communes fournit les instructions nécessaires à l'inscription
 des montants concernés dans les budgets et comptes des communes.
-8 SURVEILLANCE ET DISPOSITIONS PÉNALES
+8
+
+SURVEILLANCE ET DISPOSITIONS PÉNALES
+
 Art. 42
 Surveillance – En général
 1
@@ -1039,6 +1044,9 @@ Elément touché
 02.04.2019
 02.04.2019
 14.12.2021
+18.03.2022
+18.03.2022
+18.03.2022
 
 Acte
 Art. 11a
@@ -1055,6 +1063,9 @@ Art. 5
 Art. 6 al. 3
 Art. 49 al. 1
 Art. 3 al. 3
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 29 al. 1
 
 Type de
 modification
@@ -1073,6 +1084,9 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1091,6 +1105,9 @@ vigueur
 01.04.2019
 01.04.2019
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1098,6 +1115,8 @@ Entrée en
 vigueur
 01.07.2014
 01.04.2019
+01.02.2022
+01.02.2022
 01.04.2019
 01.04.2019
 01.04.2019
@@ -1109,6 +1128,7 @@ vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.02.2022
 01.04.2019
 01.01.2019
 
@@ -1129,11 +1149,16 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 2021_186
+2022_032
+2022_032
+2022_032
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
 Art. 3
 Art. 3 al. 1
 Art. 3 al. 3
@@ -1145,6 +1170,7 @@ Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 29 al. 1
 Art. 49 al. 1
 Annexe 1
 
@@ -1152,6 +1178,8 @@ Type de
 modification
 acte de base
 modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -1163,12 +1191,15 @@ introduit
 introduit
 introduit
 introduit
+modifié
 modifié
 contenu modifié
 
 Adoption
 27.05.2014
 02.04.2019
+18.03.2022
+18.03.2022
 02.04.2019
 02.04.2019
 02.04.2019
@@ -1180,6 +1211,7 @@ Adoption
 18.12.2018
 18.12.2018
 18.12.2018
+18.03.2022
 02.04.2019
 18.12.2018
 
@@ -1187,6 +1219,8 @@ Adoption
 
 2014_052
 2019_023
+2022_032
+2022_032
 2019_023
 2019_023
 2019_023
@@ -1198,6 +1232,7 @@ Adoption
 2018_130
 2018_130
 2018_130
+2022_032
 2019_023
 2018_130
 
@@ -1207,12 +1242,11 @@ Protection de la nature et du paysage – R
 
 ANNEXE 1
 Biotopes d’importance cantonale (art. 11)
-La désignation des biotopes d’importance cantonale fait l’objet des listes
-qui suivent, établies par catégorie de biotopes. La description des objets,
-publiée séparément, fait partie intégrante du présent règlement. Elle est
-accessible en ligne 1) et peut être consultée auprès du Service de la nature et
-du paysage.
-1) www.fr.ch > Energie, agriculture et environnement > Faune et biodiversité
+La désignation des biotopes d’importance cantonale fait l’objet des listes qui
+suivent, établies par catégorie de biotopes. La description des objets, publiée
+séparément, fait partie intégrante du présent règlement. Elle est accessible en
+ligne 1) et peut être consultée auprès du Service des forêts et de la nature.
+1) Inventaire des biotopes d'importance cantonale
 
 1.1 Liste des bas-marais d’importance cantonale
 Objet
@@ -1318,6 +1352,13 @@ Plaffeien
 Kloster
 
 Plaffeien
+
+115-042
+
+Hergarteners Spitzli
+
+Plaffeien
+
 1
 
 721.0.11
@@ -1328,12 +1369,6 @@ Objet
 Nom
 
 Commune(s)
-
-115-042
-
-Hergarteners Spitzli
-
-Plaffeien
 
 115-036
 
@@ -1487,7 +1522,12 @@ La Guèyre
 Val-de-Charmey
 
 DISTRICT DU LAC
+114-004
+
+Murtenseeufer
 2
+
+Greng
 
 721.0.11
 
@@ -1497,12 +1537,6 @@ Objet
 Nom
 
 Commune(s)
-
-114-004
-
-Murtenseeufer
-
-Greng
 
 114-003
 
@@ -1582,7 +1616,7 @@ Châtel-Saint-Denis
 
 102-013
 
-La Joux-Verte-Dessous
+La Joux-VerteDessous
 
 Châtel-Saint-Denis
 
@@ -1915,13 +1949,13 @@ Bas-Intyamon
 
 FR46
 
-Les Merlas, Lile-Marie
+Les Merlas, LileMarie
 
 Bas-Intyamon
 
 FR45
 
-Porcheresse-des-Goilles
+Porcheresse-desGoilles
 
 Bas-Intyamon
 
@@ -1954,13 +1988,6 @@ FR355
 Sautaux
 
 Bulle
-
-FR577
-
-Canal-des-Usiniers
-
-Bulle
-
 5
 
 721.0.11
@@ -1971,6 +1998,12 @@ Objet
 Nom
 
 Commune(s)
+
+FR577
+
+Canal-des-Usiniers
+
+Bulle
 
 FR469
 
@@ -2134,12 +2167,6 @@ FR361
 Obere Rebe
 
 Gurmels
-
-FR527
-
-Schabelrain
-
-Morat
 6
 
 721.0.11
@@ -2150,6 +2177,12 @@ Objet
 Nom
 
 Commune(s)
+
+FR527
+
+Schabelrain
+
+Morat
 
 FR371
 
@@ -2270,13 +2303,13 @@ FR250
 
 Pra-Puri
 
-Vuisternens-devant-Romont
+Vuisternens-devantRomont
 
 FR569
 
 La Place
 
-Vuisternens-devant-Romont
+Vuisternens-devantRomont
 
 DISTRICT DE LA BROYE
 FR603
@@ -2290,6 +2323,16 @@ FR554
 Vers-le-Ru
 
 Belmont-Broye
+7
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
 
 FR2
 
@@ -2308,16 +2351,6 @@ FR231
 Le Péchau
 
 Châtillon
-7
-
-721.0.11
-
-Protection de la nature et du paysage – R
-Objet
-
-Nom
-
-Commune(s)
 
 FR238
 
@@ -2441,6 +2474,16 @@ FR425
 Maigrauge
 
 Fribourg
+8
+
+721.0.11
+
+Protection de la nature et du paysage – R
+Objet
+
+Nom
+
+Commune(s)
 
 FR19
 
@@ -2459,16 +2502,6 @@ FR341
 Boussevent
 
 Gibloux
-8
-
-721.0.11
-
-Protection de la nature et du paysage – R
-Objet
-
-Nom
-
-Commune(s)
 
 FR448
 
@@ -2610,12 +2643,6 @@ La Joux-des-Ponts
 
 Sâles
 
-DISTRICT DU LAC
-FR432
-
-L’Enclose
-
-Courtepin
 9
 
 721.0.11
@@ -2626,6 +2653,13 @@ Objet
 Nom
 
 Commune(s)
+
+DISTRICT DU LAC
+FR432
+
+L’Enclose
+
+Courtepin
 
 FR407
 
@@ -2733,12 +2767,6 @@ Les Auges
 
 Hauterive, Matran, Neyruz
 
-DISTRICT DE LA GLÂNE
-20505
-
-La Glâne
-
-La Folliaz, Villaz-SaintPierre, Villorsonnens
 10
 
 721.0.11
@@ -2749,6 +2777,13 @@ Objet
 Nom
 
 Commune(s)
+
+DISTRICT DE LA GLÂNE
+20505
+
+La Glâne
+
+La Folliaz, Villaz-SaintPierre, Villorsonnens
 
 DISTRICT DE LA BROYE
 20016
@@ -3175,7 +3210,7 @@ Belmont-Broye
 
 8
 
-Arzilier, Côte-de-Russy
+Arzilier, Côte-deRussy
 
 Belmont-Broye
 
@@ -3285,9 +3320,9 @@ ANNEXE 3
 Modalités de calcul du subventionnement pour les prairies extensives,
 les prés à litière, les pâturages et les alpages (art. 31 al. 3 et 35 al. 2 let. a)
 Subventions pour l’exécution des mesures de protection des biotopes, pour
-la protection des espèces et pour la compensation écologique sur les
-prairies extensives, les prés à litière, les pâturages et les alpages – Forfaits
-pour les objets d’importance nationale et cantonale :
+la protection des espèces et pour la compensation écologique sur les prairies
+extensives, les prés à litière, les pâturages et les alpages – Forfaits pour les
+objets d’importance nationale et cantonale :
 Montants en francs par hectare
 
 Supplément
@@ -3408,32 +3443,28 @@ Protection de la nature et du paysage – R
 
 2) Les structures pour la faune comprennent les haies, les buissons, les lisières, les
 
-fossés humides, les ruisseaux, les murs et pierres sèches ou les tas d’épierrage,
-etc. Un paysage avec quelques structures donne droit à 50 francs par hectare. Un
-paysage riche en structures avec des éléments adaptés au milieu de vie des
-espèces cibles présentes donne droit à 100 francs par hectare. Pas de
-contributions pour les pâturages qui doivent obligatoirement avoir de telles
-structures sur la base de la législation sur les paiements directs.
-
+fossés humides, les ruisseaux, les murs et pierres sèches ou les tas d’épierrage, etc.
+Un paysage avec quelques structures donne droit à 50 francs par hectare. Un
+paysage riche en structures avec des éléments adaptés au milieu de vie des espèces
+cibles présentes donne droit à 100 francs par hectare. Pas de contributions pour les
+pâturages qui doivent obligatoirement avoir de telles structures sur la base de la
+législation sur les paiements directs.
 3) Date de coupe imposée : pas pour les fanages éloignés ou les prairies humides
 
-fauchées avant le 1er septembre. Prairies sèches fauchées au moins quinze jours
+fauchées avant le 1 er septembre. Prairies sèches fauchées au moins quinze jours
 plus tard que prévu par la législation sur les paiements directs : de 0 à 200 francs
-par hectare. Prés à litière fauchés après le 1er septembre : de 0 à 400 francs par
+par hectare. Prés à litière fauchés après le 1 er septembre : de 0 à 400 francs par
 hectare.
-
 4) Correspond à un travail manuel plus important lié au terrain détrempé (p. ex.
 
 motofaucheuse et râtelage).
+5) Accès difficile : en cas de transport du foin sans machines sur une certaine distance
 
-5) Accès difficile : en cas de transport du foin sans machines sur une certaine
-
-distance (max. 300 francs), surface éloignée de l’exploitation (max. 100 francs).
+(max. 300 francs), surface éloignée de l’exploitation (max. 100 francs).
 Supplément pour obstacles : en cas de difficultés liées à la présence de cailloux,
 affleurements rocheux, forme de la parcelle ou de topographie très accidentée
-(max. 400 francs), pour les travaux manuels nécessaires. Les suppléments
-cumulés donnent au maximum 800 francs par hectare.
-
+(max. 400 francs), pour les travaux manuels nécessaires. Les suppléments cumulés
+donnent au maximum 800 francs par hectare.
 6) Lutte
 
 déprise : surfaces embroussaillées avec haut potentiel floristique. Le
