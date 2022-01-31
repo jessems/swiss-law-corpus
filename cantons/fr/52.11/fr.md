@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "52.11"
 title: "Reglement über den Zivilschutz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.11/versions/5255/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/52.11/versions/7329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la protection civile
 
 (RPCi)
 
-du 23.06.2004 (version entrée en vigueur le 01.01.2013)
+du 23.06.2004 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,9 +43,9 @@ Arrête:
 
 <sup>3</sup> Les dispositions de la loi sur la protection de la population (LProtPop) sont réservées.
 
-###### Art. 2 Direction de la sécurité et de la justice (art. 4 LPCi)
+###### Art. 2 Direction de la sécurité, de la justice et du sport (art. 4 LPCi)
 
-<sup>1</sup> La Direction de la sécurité et de la justice (ci-après: la Direction) est l'autorité cantonale compétente en matière de protection civile. Elle exerce ses tâches et compétences par le Service de la protection de la population et des affaires militaires (ci-après: le Service), conformément aux dispositions du présent règlement.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport (ci-après: la Direction) est l'autorité cantonale compétente en matière de protection civile. Elle exerce ses tâches et compétences par le Service de la protection de la population et des affaires militaires (ci-après: le Service), conformément aux dispositions du présent règlement.
 
 <sup>2</sup> Elle nomme les commandants des compagnies d'intervention, les commandants remplaçants et les officiers de l'état-major de ces compagnies. Les préfets concernés donnent leur préavis.
 
@@ -534,6 +534,8 @@ Arrête:
 | 11.12.2012 | Art. 54 | abrogé | 01.01.2013 | 2012_123 |
 | 11.12.2012 | Annexe 1 | abrogé | 01.01.2013 | 2012_123 |
 | 11.12.2012 | Annexe 2 | abrogé | 01.01.2013 | 2012_123 |
+| 11.03.2022 | Art. 2 | titre modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
@@ -544,6 +546,8 @@ Arrête:
 | Art. 1 | modifié | 22.02.2011 | 01.04.2011 | 2011_017 |
 | Art. 2 | modifié | 09.11.2010 | 01.07.2010 | 2010_117 |
 | Art. 2 | modifié | 11.12.2012 | 01.01.2013 | 2012_123 |
+| Art. 2 | titre modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 2 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 4 | abrogé | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 5 | abrogé | 11.12.2012 | 01.01.2013 | 2012_123 |
 | Art. 6 | modifié | 11.12.2012 | 01.01.2013 | 2012_123 |
