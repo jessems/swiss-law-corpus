@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.11"
 title: "Ausführungsreglement zum Verkehrsgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.11/versions/5403/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.11/versions/7430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5720"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur les transports
 
 (RTr)
 
-du 25.11.1996 (version entrée en vigueur le 01.01.2012)
+du 25.11.1996 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -153,11 +153,11 @@ Arrête:
 <sup>4</sup> Les prestations de transport public mandatées par une communauté régionale avec l'aide financière de l'Etat doivent, en ce qui concerne les taux d'occupation et de couverture des coûts, viser les objectifs et respecter les valeurs minimales fixés selon les principes suivants:
 
 - a) Objectifs:
-  -  Taux d'utilisation (nombre de personnes par course): 18 personnes
-  -  Taux de couverture des coûts: 40 %
+  -  Taux d'utilisation (nombre de personnes par course):
+  -  Taux de couverture des coûts:
 - b) Exigences minimales:
-  -  Taux d'utilisation (nombre de personnes par course): 11 personnes
-  -  Taux de couverture des coûts: 20 %
+  -  Taux d'utilisation (nombre de personnes par course):
+  -  Taux de couverture des coûts:
 - c) Le taux d'utilisation se mesure sur la section la plus chargée de la ligne considérée.
 - d) Les taux d'utilisation et de couverture des coûts s'appliquent aux lignes de bus et de trolleybus, les autres systèmes de transport (funiculaire, etc.) devant satisfaire uniquement aux exigences concernant le taux de couverture des coûts.
 
@@ -228,7 +228,7 @@ Arrête:
 
 <sup>2</sup> Afin de diminuer les coûts des transports, les écoles adaptent, dans la mesure du possible, leurs horaires à ceux des transports publics.
 
-<sup>3</sup> Les coûts des transports au bénéfice d'une autorisation, au sens de l'article 19 du règlement, sont pris en charge par la Direction de l'instruction publique, de la culture et du sport et par les communes, conformément à la loi scolaire.
+<sup>3</sup> Les coûts des transports au bénéfice d'une autorisation, au sens de l'article 19 du règlement, sont pris en charge par la Direction de la formation et des affaires culturelles et par les communes, conformément à la loi scolaire.
 
 # 4 Dispositions diverses
 
@@ -238,7 +238,7 @@ Arrête:
 
 <sup>2</sup> Le Groupe horaire participe également à l'élaboration des conventions d'offres en matière de trafic régional.
 
-<sup>3</sup> Il invite à ses séances les représentants de la Direction de l'instruction publique, de la culture et du sport ainsi que ceux des entreprises de transports publics et des régions concernées.
+<sup>3</sup> Il invite à ses séances les représentants de la Direction de la formation et des affaires culturelles ainsi que ceux des entreprises de transports publics et des régions concernées.
 
 ###### Art. 19 …
 
@@ -291,6 +291,8 @@ BL/AGS 1996 f 696 / d 707
 | 14.11.2002 | Art. 18 | modifié | 01.01.2003 | 2002_120 |
 | 04.10.2010 | Art. 13a | modifié | 01.01.2011 | 2010_101 |
 | 06.12.2011 | Art. 2 | modifié | 01.01.2012 | 2011_135 |
+| 18.03.2022 | Art. 17 al. 3 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 18 al. 3 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -310,6 +312,8 @@ BL/AGS 1996 f 696 / d 707
 | Art. 13c | introduit | 05.03.2002 | 01.03.2002 | 2002_024 |
 | Art. 14 | modifié | 05.03.2002 | 01.03.2002 | 2002_024 |
 | Art. 17 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 17 al. 3 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 18 al. 3 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 19 | abrogé | 03.11.1999 | 01.01.2000 | BL/AGS 1999 f 407 / d 417 |
 | Art. 20 | modifié | 05.03.2002 | 01.03.2002 | 2002_024 |

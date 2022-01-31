@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.11"
 title: "Ausführungsreglement zum Verkehrsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.11/versions/5403/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.11/versions/7430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5720"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Verkehrsgesetz
 
 (VR)
 
-vom 25.11.1996 (Fassung in Kraft getreten am 01.01.2012)
+vom 25.11.1996 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -153,11 +153,11 @@ beschliesst:
 <sup>4</sup> Leistungen des öffentlichen Verkehrs, die von einem regionalen Verkehrsverbund mit finanzieller Unterstützung des Kantons bestellt werden, müssen bei der Auslastung und der Kostendeckung folgende Zielvorgaben und Minimalanforderungen erfüllen:
 
 - a) Zielvorgaben:
-  -  Auslastung (Personen pro Kurs): 18 Personen
-  -  Kostendeckungsgrad: 40 %
+  -  Auslastung (Personen pro Kurs):
+  -  Kostendeckungsgrad:
 - b) Minimalanforderungen:
-  -  Auslastung (Personen pro Kurs): 11 Personen
-  -  Kostendeckungsgrad: 20 %
+  -  Auslastung (Personen pro Kurs):
+  -  Kostendeckungsgrad:
 - c) Die Auslastung wird auf dem meistbelasteten Teilstück der entsprechenden Linie gemessen.
 - d) Auslastung und Kostendeckungsgrad gelten nur für Bus- und Trolleybuslinien; andere Verkehrsmittel (Standseilbahnen usw.) müssen nur die Anforderungen an den Kostendeckungsgrad erfüllen.
 
@@ -228,7 +228,7 @@ beschliesst:
 
 <sup>2</sup> Um die Transportkosten zu vermindern, passen die Schulen ihre Stundenpläne soweit wie möglich den Fahrplänen des öffentlichen Verkehrs an.
 
-<sup>3</sup> Die nach Artikel 19 dieses Reglements bewilligten Transportkosten werden im Sinne des Schulgesetzes von der Direktion für Erziehung, Kultur und Sport und den Gemeinden übernommen.
+<sup>3</sup> Die nach Artikel 19 dieses Reglements bewilligten Transportkosten werden im Sinne des Schulgesetzes von der Direktion für Bildung und kulturelle Angelegenheiten und den Gemeinden übernommen.
 
 # 4 Verschiedene Bestimmungen
 
@@ -238,7 +238,7 @@ beschliesst:
 
 <sup>2</sup> Die Fahrplangruppe nimmt auch an der Ausarbeitung der Angebotsvereinbarungen für den Regionalverkehr teil.
 
-<sup>3</sup> Sie lädt die Vertreter der Direktion für Erziehung, Kultur und Sport sowie der öffentlichen Transportunternehmen und der betroffenen Regionen zu ihren Sitzungen ein.
+<sup>3</sup> Sie lädt die Vertreter der Direktion für Bildung und kulturelle Angelegenheiten sowie der öffentlichen Transportunternehmen und der betroffenen Regionen zu ihren Sitzungen ein.
 
 ###### Art. 19 …
 
@@ -291,6 +291,8 @@ BL/AGS 1996 f 696 / d 707
 | 14.11.2002 | Art. 18 | geändert | 01.01.2003 | 2002_120 |
 | 04.10.2010 | Art. 13a | geändert | 01.01.2011 | 2010_101 |
 | 06.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_135 |
+| 18.03.2022 | Art. 17 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 18 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -310,6 +312,8 @@ BL/AGS 1996 f 696 / d 707
 | Art. 13c | eingefügt | 05.03.2002 | 01.03.2002 | 2002_024 |
 | Art. 14 | geändert | 05.03.2002 | 01.03.2002 | 2002_024 |
 | Art. 17 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 17 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 18 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 19 | aufgehoben | 03.11.1999 | 01.01.2000 | BL/AGS 1999 f 407 / d 417 |
 | Art. 20 | geändert | 05.03.2002 | 01.03.2002 | 2002_024 |
