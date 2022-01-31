@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "773.11"
 title: "Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/773.11/versions/6356/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/773.11/versions/7358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5177"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté pour l'exécution de la loi fédérale sur l'utilisation des forces hydrauliques
 
-du 12.10.1917 (version entrée en vigueur le 01.01.2013)
+du 12.10.1917 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -104,7 +104,7 @@ Arrête:
 
 <sup>2</sup> Les plans prévus sous let. e, f et g ci-dessus doivent être établis par un géomètre breveté.
 
-<sup>3</sup> La Direction de l'aménagement, de l'environnement et des constructions peut autoriser, suivant les circonstances, la levée à une échelle plus réduite de tout ou partie de ces plans.
+<sup>3</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement peut autoriser, suivant les circonstances, la levée à une échelle plus réduite de tout ou partie de ces plans.
 
 ###### Art. 12 60 LF
 
@@ -118,7 +118,7 @@ Arrête:
 
 ###### Art. 14 60 LF
 
-<sup>1</sup> En cas d'octroi de la concession demandée, toutes les pièces et renseignements produits à l'appui de la demande de concession demeurent entre les mains de la Direction de l'aménagement, de l'environnement et des constructions, au dossier de la concession. Les intéressés peuvent en tout temps les consulter et en faire prendre des copies à leurs frais.
+<sup>1</sup> En cas d'octroi de la concession demandée, toutes les pièces et renseignements produits à l'appui de la demande de concession demeurent entre les mains de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement, au dossier de la concession. Les intéressés peuvent en tout temps les consulter et en faire prendre des copies à leurs frais.
 
 ###### Art. 15 48 LF
 
@@ -142,7 +142,7 @@ Arrête:
 
 <sup>1</sup> Le présent arrêté entre en vigueur en même temps que la loi fédérale, soit le 1<sup>er</sup> janvier 1918. Il sera publié par la voie de la Feuille officielle, imprimé en livrets et inséré au Bulletin des lois.
 
-<sup>2</sup> La Direction de l'aménagement, de l'environnement et des constructions pourvoit à son exécution.
+<sup>2</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement pourvoit à son exécution.
 
 **Approbation**
 
@@ -164,6 +164,9 @@ BL/AGS 1917 f 202 / d 186
 | 08.01.2008 | Art. 16 | modifié | 01.01.2008 | 2008_001 |
 | 01.12.2009 | Art. 5 | modifié | 01.01.2010 | 2009_133 |
 | 11.12.2012 | Art. 7 | modifié | 01.01.2013 | 2012_122 |
+| 18.03.2022 | Art. 11 al. 3 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 14 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 18 al. 2 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -175,7 +178,10 @@ BL/AGS 1917 f 202 / d 186
 | Art. 7 | modifié | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | modifié | 22.03.2005 | 01.04.2005 | 2005_036 |
+| Art. 11 al. 3 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 14 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 14 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 16 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 16 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 18 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 18 al. 2 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |

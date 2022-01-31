@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "773.11"
 title: "Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/773.11/versions/6356/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/773.11/versions/7358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5177"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte
 
-vom 12.10.1917 (Fassung in Kraft getreten am 01.01.2013)
+vom 12.10.1917 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>2</sup> Die unter obigen Buchstaben e, f und g vorgesehenen Pläne müssen von einem patentierten Geometer erstellt werden.
 
-<sup>3</sup> Die Raumplanungs-, Umwelt- und Baudirektion kann je nach Umständen die Aufnahme aller oder eines Teiles dieser Pläne zu einem kleineren Massstab erlauben.
+<sup>3</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt kann je nach Umständen die Aufnahme aller oder eines Teiles dieser Pläne zu einem kleineren Massstab erlauben.
 
 ###### Art. 12 60 BG
 
@@ -118,7 +118,7 @@ beschliesst:
 
 ###### Art. 14
 
-<sup>1</sup> Im Falle der Verleihung der nachgesuchten Konzession verbleiben sämtliche Urkunden und vorgewiesenen Belege zur Unterstützung des Konzessionsgesuches auf der Raumplanungs-, Umwelt- und Baudirektion im Aktenstoss der Konzession. Die Interessenten können jederzeit davon Einsicht nehmen und auf ihre Kosten Kopien machen.
+<sup>1</sup> Im Falle der Verleihung der nachgesuchten Konzession verbleiben sämtliche Urkunden und vorgewiesenen Belege zur Unterstützung des Konzessionsgesuches auf der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt im Aktenstoss der Konzession. Die Interessenten können jederzeit davon Einsicht nehmen und auf ihre Kosten Kopien machen.
 
 ###### Art. 15
 
@@ -142,7 +142,7 @@ beschliesst:
 
 <sup>1</sup> Vorliegender Beschluss tritt gleichzeitig mit dem Bundesgesetz, also am 1. Januar 1918 in Kraft. Er wird im Amtsblatt veröffentlicht, in Heften gedruckt und der Gesetzessammlung einverleibt.
 
-<sup>2</sup> Die Raumplanungs-, Umwelt- und Baudirektion sorgt für dessen Vollzug.
+<sup>2</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt sorgt für dessen Vollzug.
 
 **Genehmigung**
 
@@ -164,6 +164,9 @@ BL/AGS 1917 f 202 / d 186
 | 08.01.2008 | Art. 16 | geändert | 01.01.2008 | 2008_001 |
 | 01.12.2009 | Art. 5 | geändert | 01.01.2010 | 2009_133 |
 | 11.12.2012 | Art. 7 | geändert | 01.01.2013 | 2012_122 |
+| 18.03.2022 | Art. 11 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 14 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 18 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -175,7 +178,10 @@ BL/AGS 1917 f 202 / d 186
 | Art. 7 | geändert | 11.12.2012 | 01.01.2013 | 2012_122 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 11 | geändert | 22.03.2005 | 01.04.2005 | 2005_036 |
+| Art. 11 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 14 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 14 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 16 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 16 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 18 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
