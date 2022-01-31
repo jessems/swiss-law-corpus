@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.71"
 title: "Beschluss über die Verkehrserziehung in der Schule"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.71/versions/5160/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.0.71/versions/7287/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5331"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Verkehrserziehung in der Schule
 
-vom 24.08.1993 (Fassung in Kraft getreten am 01.07.2017)
+vom 24.08.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Der Unterricht in Verkehrserziehung ist in der Primarschule Bestandteil des Lehrplans.
 
-<sup>2</sup> In den Orientierungs- und Mittelschulen sowie den Berufsschulen wird der Unterricht in Verkehrserziehung entsprechend den von der Direktion für Erziehung, Kultur und Sport oder vom Amt für Berufsbildung festgelegten Erfordernissen erteilt.
+<sup>2</sup> In den Orientierungs- und Mittelschulen sowie den Berufsschulen wird der Unterricht in Verkehrserziehung entsprechend den von der Direktion für Bildung und kulturelle Angelegenheiten oder vom Amt für Berufsbildung festgelegten Erfordernissen erteilt.
 
 <sup>3</sup> Die Verkehrserziehung findet während der Unterrichtszeit statt.
 
@@ -55,9 +55,9 @@ beschliesst:
 
 <sup>3</sup> Die Ausbildung der Schülerverkehrspatrouillen findet während der Unterrichtszeit statt.
 
-###### Art. 4 Organe – Direktion für Erziehung, Kultur und Sport
+###### Art. 4 Organe – Direktion für Bildung und kulturelle Angelegenheiten
 
-<sup>1</sup> Die Direktion für Erziehung, Kultur und Sport übt die Aufsicht über die Verkehrserziehung aus.
+<sup>1</sup> Die Direktion für Bildung und kulturelle Angelegenheiten übt die Aufsicht über die Verkehrserziehung aus.
 
 <sup>2</sup> Sie bestimmt, nachdem sie die Kantonspolizei und das Amt für Strassenverkehr und Schifffahrt angehört hat, für die ihr angegliederten Schulen:
 
@@ -78,7 +78,7 @@ beschliesst:
 <sup>1</sup> Die Kantonspolizei, die zu diesem Zweck über eine Abteilung für Verkehrserziehung verfügt, hat folgende Aufgaben:
 
 - a) Sie beteiligt sich und in der Primarschule alljährlich aktiv an den Lektionen in Verkehrserziehung.
-- b) Sie erteilt im Rahmen ihrer Verfügbarkeit und auf Verlangen der Direktion für Erziehung, Kultur und Sport den Schülern der Orientierungsschule Lektionen in Verkehrserziehung.
+- b) Sie erteilt im Rahmen ihrer Verfügbarkeit und auf Verlangen der Direktion für Bildung und kulturelle Angelegenheiten den Schülern der Orientierungsschule Lektionen in Verkehrserziehung.
 - c) Sie stellt in Zusammenarbeit mit der Schulbehörde die Ausbildung und Überwachung der Schülerverkehrspatrouillen sicher und legt deren Programm fest.
 
 ###### Art. 7 Organe – Amt für Strassenverkehr und Schifffahrt
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>3</sup> Die Kommission konstituiert sich selbst; die Präsidentin oder der Präsident kann jedoch nicht unter den Personen nach Absatz 2 Bst. a–g gewählt werden.
 
-<sup>4</sup> Sie ist der Direktion für Erziehung, Kultur und Sport administrativ zugewiesen; diese führt das Sekretariat.
+<sup>4</sup> Sie ist der Direktion für Bildung und kulturelle Angelegenheiten administrativ zugewiesen; diese führt das Sekretariat.
 
 ###### Art. 9 Organe – Kommission für Verkehrserziehung b) Befugnisse
 
@@ -149,6 +149,11 @@ BL/AGS 1993 f 395 / d 399
 | 09.05.2017 | Art. 2 | geändert | 01.07.2017 | 2017_037 |
 | 09.05.2017 | Art. 6 | geändert | 01.07.2017 | 2017_037 |
 | 09.05.2017 | Art. 8 | geändert | 01.07.2017 | 2017_037 |
+| 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 | Titel geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 6 Abs. 1, b) | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 8 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -158,14 +163,18 @@ BL/AGS 1993 f 395 / d 399
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 2 | geändert | 09.05.2017 | 01.07.2017 | 2017_037 |
+| Art. 2 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 4 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
+| Art. 4 | Titel geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 4 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 5 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 6 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
 | Art. 6 | geändert | 09.05.2017 | 01.07.2017 | 2017_037 |
+| Art. 6 Abs. 1, b) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
 | Art. 8 | geändert | 30.06.1998 | 01.07.1998 | AGS/BL 1998 f 349 / d 351 |
@@ -174,3 +183,4 @@ BL/AGS 1993 f 395 / d 399
 | Art. 8 | geändert | 03.11.2003 | 01.01.2004 | 2003_146 |
 | Art. 8 | geändert | 05.12.2006 | 01.01.2007 | 2006_146 |
 | Art. 8 | geändert | 09.05.2017 | 01.07.2017 | 2017_037 |
+| Art. 8 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
