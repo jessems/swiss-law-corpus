@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "fr"
-version: "2020-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8601/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/952.11/versions/8602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les établissements publics
 
 (REPu)
 
-du 16.11.1992 (version entrée en vigueur le 01.07.2020)
+du 16.11.1992 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -400,7 +400,7 @@ Arrête:
 
 ###### Art. 44 Certificat de capacité
 
-<sup>1</sup> Lorsque l'examen portant sur le programme de formation obligatoire fixée à l'article 28 est réussi, la Direction de la sécurité et de la justice remet au candidat un certificat de capacité professionnelle.
+<sup>1</sup> Lorsque l'examen portant sur le programme de formation obligatoire fixée à l'article 28 est réussi, la Direction de la sécurité, de la justice et du sport remet au candidat un certificat de capacité professionnelle.
 
 <sup>2</sup> Dans les cas visés par l'article 29, le candidat reçoit une attestation qui est assimilée au certificat de capacité professionnelle au sens de l'article 31 de la loi.
 
@@ -944,6 +944,7 @@ BL/AGS 1992 f 470 / d 471
 | 29.06.2020 | Art. 3a | abrogé | 01.07.2020 | 2020_082 |
 | 29.06.2020 | Art. 3b | titre modifié | 01.07.2020 | 2020_082 |
 | 29.06.2020 | Art. 3b al. 1 | modifié | 01.07.2020 | 2020_082 |
+| 08.04.2022 | Art. 44 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
@@ -1080,6 +1081,7 @@ BL/AGS 1992 f 470 / d 471
 | Art. 44 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 44 | modifié | 27.06.2006 | 01.07.2006 | 2006_050 |
 | Art. 44 | modifié | 11.12.2012 | 01.01.2013 | 2012_124 |
+| Art. 44 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Section 2.4 | modifié | 11.12.2012 | 01.01.2013 | 2012_124 |
 | Section 2.4 | modifié | 12.12.2016 | 01.01.2017 | 2016_162 |
 | Art. 45 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
