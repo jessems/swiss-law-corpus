@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.15"
 title: "Verordnung über das Bedrohungsmanagement"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.15/versions/6721/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.15/versions/8613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33296"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la gestion des menaces
 
-du 12.01.2021 (version entrée en vigueur le 01.01.2021)
+du 12.01.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> La présente ordonnance règle la composition et le fonctionnement des organes mis en place pour assurer la gestion des menaces définies aux articles 30f et suivants LPol.
+<sup>1</sup> La présente ordonnance règle la composition et le fonctionnement des organes mis en place pour assurer la gestion des menaces définies aux articles 30f et suivants LPol[^1].
 
 <sup>2</sup> Elle règle également la gestion des données traitées par l'unité de gestion des menaces de la Police cantonale et leur accès.
 
@@ -39,7 +39,7 @@ Arrête:
 
 <sup>1</sup> L'unité de gestion des menaces de la Police cantonale (ci-après: l'unité) est composée d'agents et agentes de police et de collaborateurs et collaboratrices civils de la Police cantonale, disposant d'une formation adaptée aux tâches et aux missions de l'unité.
 
-<sup>2</sup> Les règles relatives à l'affectation du personnel selon l'article 20 LPol sont réservées.
+<sup>2</sup> Les règles relatives à l'affectation du personnel selon l'article 20 LPol[^2] sont réservées.
 
 # 3. Réseau d'annonce
 
@@ -59,7 +59,7 @@ Arrête:
 
 <sup>2</sup> Il réexamine et adapte la liste des experts et expertes en cas de besoin.
 
-<sup>3</sup> Les conditions de rémunération fixées à l'article 2 de l'ordonnance du 16 novembre 2010 concernant la rémunération des membres des commissions de l'Etat s'appliquent au groupe d'experts et expertes.
+<sup>3</sup> Les conditions de rémunération fixées à l'article 2 de l'ordonnance du 16 novembre 2010 concernant la rémunération des membres des commissions de l'Etat[^3] s'appliquent au groupe d'experts et expertes.
 
 ###### Art. 5 Experts et expertes permanents
 
@@ -79,15 +79,15 @@ Arrête:
 
 ###### Art. 6 Experts et expertes externes
 
-<sup>1</sup> Lorsque le traitement d'un cas nécessite un avis particulier d'un expert ou d'une experte, l'unité peut faire appel à un expert ou une experte dont il n'est pas fait mention à l'article 5; la Direction de la sécurité et de la justice valide la consultation de l'expert ou de l'experte concerné‑e.
+<sup>1</sup> Lorsque le traitement d'un cas nécessite un avis particulier d'un expert ou d'une experte, l'unité peut faire appel à un expert ou une experte dont il n'est pas fait mention à l'article 5; la Direction de la sécurité, de la justice et du sport valide la consultation de l'expert ou de l'experte concerné‑e.
 
-<sup>2</sup> Le montant de la rémunération des experts et expertes externes se fonde par analogie sur les montants prévus par l'article 3 al. 2 de l'ordonnance du 16 novembre 2010 concernant la rémunération des membres des commissions de l'Etat.
+<sup>2</sup> Le montant de la rémunération des experts et expertes externes se fonde par analogie sur les montants prévus par l'article 3 al. 2 de l'ordonnance du 16 novembre 2010 concernant la rémunération des membres des commissions de l'Etat[^4].
 
 ###### Art. 7 Collaboration avec l'unité
 
 <sup>1</sup> Lorsque la situation le requiert, l'unité sollicite les experts et expertes ayant compétence pour l'analyse du cas, en ne leur communiquant que les données personnelles strictement nécessaires à leur appréciation.
 
-<sup>2</sup> L'unité s'appuie sur l'analyse des experts et expertes pour décider des éventuelles mesures à prendre au sens de l'article 30j LPol.
+<sup>2</sup> L'unité s'appuie sur l'analyse des experts et expertes pour décider des éventuelles mesures à prendre au sens de l'article 30j LPol[^5].
 
 <sup>3</sup> L'unité réunit au moins une fois par année le groupe d'experts et expertes en séance plénière.
 
@@ -99,7 +99,7 @@ Arrête:
 
 <sup>2</sup> Avant toute intégration à la base de données, chaque cas annoncé à l'unité fait l'objet d'une analyse. Seules les personnes à risques, au terme de cette analyse, figurent dans la base de données spécifique.
 
-<sup>3</sup> Figurent dans la base de données de l'unité toutes les données nécessaires à la gestion du cas, y compris des données sensibles, conformément à l'article 38c al. 1 LPol.
+<sup>3</sup> Figurent dans la base de données de l'unité toutes les données nécessaires à la gestion du cas, y compris des données sensibles, conformément à l'article 38c al. 1 LPol[^6].
 
 <sup>4</sup> L'anonymat des personnes procédant à l'annonce est garanti par la Police cantonale. Sont exceptées les données fournies dans le cadre d'une procédure pénale.
 
@@ -117,7 +117,7 @@ Arrête:
 
 <sup>2</sup> Un refus total ou partiel de l'accès aux données, de même qu'un report de l'accès à ces données, en présence d'intérêts publics et/ou privés prépondérants, fait l'objet d'une décision du commandant ou de la commandante de la Police cantonale.
 
-<sup>3</sup> La décision de refus, total ou partiel, ou de report peut faire l'objet d'un recours auprès de la Direction de la sécurité et de la justice. Au surplus, les règles de la législation sur la protection des données et du code de procédure et de juridiction administrative s'appliquent.
+<sup>3</sup> La décision de refus, total ou partiel, ou de report peut faire l'objet d'un recours auprès de la Direction de la sécurité, de la justice et du sport. Au surplus, les règles de la législation sur la protection des données et du code de procédure et de juridiction administrative[^7] s'appliquent.
 
 2021_003
 
@@ -126,9 +126,21 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.01.2021 | Acte | acte de base | 01.01.2021 | 2021_003 |
+| 11.03.2022 | Art. 6 al. 1 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 10 al. 3 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.01.2021 | 01.01.2021 | 2021_003 |
+| Art. 6 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 10 al. 3 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+
+[^1]: RSF 551.1
+[^2]: RSF 551.1
+[^3]: RSF 122.8.41
+[^4]: RSF 122.8.41
+[^5]: RSF 551.1
+[^6]: RSF 551.1
+[^7]: RSF 150.1
