@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.31"
 title: "Reglement über belastete Standorte"
 lang: "fr"
-version: "2013-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.31/versions/5451/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.31/versions/7399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6535"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les sites pollués
 
 (RSites)
 
-du 04.06.2013 (version entrée en vigueur le 01.07.2013)
+du 04.06.2013 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Conseil d'Etat et Direction
 
-<sup>1</sup> Les compétences, en matière d'assainissement des sites pollués, du Conseil d'Etat et de la Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction) sont fixées par la loi.
+<sup>1</sup> Les compétences, en matière d'assainissement des sites pollués, du Conseil d'Etat et de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (ci-après: la Direction) sont fixées par la loi.
 
 <sup>2</sup> La Direction prend les décisions administratives qui lui incombent en vertu de la loi; elle peut cependant renoncer à rendre une décision lorsque, comme le prévoit le droit fédéral, l'exécution des mesures d'investigation, de surveillance et d'assainissement requises est assurée d'une autre manière.
 
@@ -242,9 +242,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 04.06.2013 | Acte | acte de base | 01.07.2013 | 2013_041 |
+| 01.04.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 1 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
