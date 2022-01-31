@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.835"
 title: "Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185640/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23891"
 format: "pdf"
 ---
@@ -36,12 +36,14 @@ werden während sechs Jahren ab dem Semester ihres Erwerbs angerech- von ECTSCre
 net. Die Studiengangleitung entscheidet über Ausnahmen.
 
 B. Zulassung zum Studium
-§ 5. 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
+§ 5.5 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen Voraussetzungen
 werden zum Studium zugelassen:
-a. Bachelorabschluss in Wirtschaftsinformatik im Umfang von 180
+Anforderuna. Bachelorabschluss in Wirtschaftsinformatik im Umfang von 180 a.
+gen an den
 ECTS-Credits mit mindestens guten Leistungen,
+Bachelorabschluss
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 1
 
@@ -54,13 +56,20 @@ stammen,
 c. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang im Umfang von 180 ECTS-Credits mit mindestens guten Leistungen. Von den 180 ECTS-Credits müssen mindestens 40 ECTSCredits aus dem Fachgebiet «Wirtschaftsinformatik» stammen.
 2 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. c.
-3 Falls die verlangten ECTS-Credits für den Nachweis im Fachgebiet «Wirtschaftsinformatik» bei Studienbeginn noch nicht vorliegen,
+3 Bewerberinnen und Bewerber mit Abschlüssen gemäss Abs. 1, die
+nicht mindestens gute Leistungen aufweisen, müssen einen Zusatznachweis bestehen.
+4 Einzelheiten zum Zusatznachweis sind im Anhang geregelt.
+5 Falls die verlangten ECTS-Credits für den Nachweis im Fachgebiet «Wirtschaftsinformatik» bei Studienbeginn noch nicht vorliegen,
 kann das Studium dennoch begonnen werden. Die fehlenden Eingangskompetenzen müssen im ersten und zweiten Semester nachgearbeitet
 werden.
-4 Die Bewerberinnen und Bewerber müssen ausserdem
+b. Zusätzliche
+Zulassungsvoraussetzungen
+
+§ 5 a.4 1 Die Bewerberinnen und Bewerber müssen ausserdem
 a. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
 b. eine Eignungsabklärung erfolgreich absolvieren.
-5 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+2 Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
+
 Endgültige
 Abweisung an
 einer anderen
@@ -109,8 +118,8 @@ Wiederholung
 a. die Modulnote mindestens 4,00 beträgt und
 von Modulen
 b. alle nicht benoteten Leistungsnachweise des Moduls bestanden sind.
-2 Wer ein Modul nicht besteht, muss alle nicht bestandenen Leistungsnachweise des Moduls wiederholen. Die Studiengangleitung legt
-Termine und Modalitäten fest.
+2 Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe des Anhangs wiederholen. Die Studiengangleitung
+legt Termine und Modalitäten fest.5
 
 E. Studienabschluss und Masterdiplom
 § 13. Das Studium ist bestanden, wenn
@@ -123,7 +132,7 @@ Bestehensvoraussetzungen
 Noten der promotionsrelevanten Module. Die Modulnoten werden nach
 ECTS-Credits gewichtet.
 
-1. 4. 20 - 108
+1. 4. 22 - 116
 
 3
 
@@ -165,5 +174,30 @@ vom 22. August
 OS 75, 44; Begründung siehe ABl 2019-11-01. Vom Fachhochschulrat genehmigt am 1. Oktober 2019.
 2 Inkrafttreten: 1. April 2020.
 3 LS 414.252.3.
+4 Eingefügt durch B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
+5 Fassung gemäss B vom 8. Juli 2021 (OS 77, 20; ABl 2021-10-29). In Kraft seit
+1. Februar 2022.
 
 4
+
+Masterstudiengang Wirtschaftsinformatik – ZHAW
+
+414.253.835
+
+Anhang4
+zur Studienordnung für den Masterstudiengang
+Wirtschaftsinformatik an der Zürcher Hochschule
+für Angewandte Wissenschaften
+Der Anhang zur Studienordnung für den Masterstudiengang Wirtschaftsinformatik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die
+Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter (www.zhaw.ch) eingesehen werden.
+
+1. 4. 22 - 116
+
+5
