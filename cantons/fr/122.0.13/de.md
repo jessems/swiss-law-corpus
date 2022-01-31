@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211583/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.01.2022)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -20,10 +20,11 @@ vom 16. Oktober 2001 über die Organisation des Staatsrates und der Verwaltung (
 
 beschliesst:
 Art. 1
-Direktion für Erziehung, Kultur und Sport (EKSD)
+Direktion für Bildung und kulturelle Angelegenheiten (BKAD)
 1
-Der Direktion für Erziehung, Kultur und Sport sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-EKSD);
+Der Direktion für Bildung und kulturelle Angelegenheiten sind folgende
+Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-BKAD);
 b) das Amt für französischsprachigen obligatorischen Unterricht (FOA);
 c) das Amt für deutschsprachigen obligatorischen Unterricht (DOA);
 d) das Amt für Sonderpädagogik (SoA);
@@ -33,7 +34,7 @@ das Amt für Universitätsfragen (UFA);
 g) das Amt für Berufsberatung und Erwachsenenbildung (BEA);
 h) das Amt für Ausbildungsbeiträge (ABBA);
 i)
-das Amt für Sport (SpA);
+…
 j)
 das Amt für Kultur (KA);
 k) das Amt für Archäologie (AAFR);
@@ -58,11 +59,10 @@ e)
 die Kantonale Lehrmittelverwaltung (KLV).
 
 Art. 2
-Sicherheits- und Justizdirektion (SJD)
+Sicherheits-, Justiz- und Sportdirektion (SJSD)
 1
-Der Sicherheits- und Justizdirektion sind folgende Verwaltungseinheiten
-unterstellt:
-a) das Generalsekretariat (GS-SJD);
+Der Sicherheits-, Justiz- und Sportdirektion sind folgende Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-SJSD);
 b) die Kantonspolizei (Pol);
 c) das Amt für Bevölkerungsschutz und Militär (BSMA);
 d) das Amt für Bevölkerung und Migration (BMA);
@@ -76,6 +76,7 @@ i)
 …
 j)
 …
+k) das Amt für Sport (SpA).
 2
 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Amt für Strassenverkehr und Schifffahrt (ASS);
@@ -93,13 +94,13 @@ a) das Generalsekretariat (GS-ILFD);
 b) das Amt für institutionelle Angelegenheiten, Einbürgerungen und Zivilstandswesen (IAEZA);
 c) das Amt für Gemeinden (GemA);
 d) …
-e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
 2
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+e) das Amt für Lebensmittelsicherheit und Veterinärwesen (LSVW);
 f)
 …
 g) das Amt für Wald und Natur (WNA).
@@ -111,10 +112,10 @@ c) Grangeneuve;
 d) die Nutztierversicherungsanstalt (Sanima);
 e) …
 Art. 4
-Volkswirtschaftsdirektion (VWD)
+Volkswirtschafts- und Berufsbildungsdirektion (VWBD)
 1
-Der Volkswirtschaftsdirektion sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-VWD);
+Der Volkswirtschafts- und Berufsbildungsdirektion sind folgende Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-VWBD);
 b) die Wirtschaftsförderung Kanton Freiburg (WIF);
 c) das Amt für den Arbeitsmarkt (AMA);
 d) das Handelsregisteramt (HRA);
@@ -137,14 +138,14 @@ b) das Amt für Gesundheit (GesA);
 c) das Kantonsarztamt (KAA);
 d) der Schulzahnpflegedienst (SZPD);
 e) …
-f)
-…
 3
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+f)
+…
 g) …
 h) …
 i)
@@ -179,30 +180,27 @@ GBGl, GBBr, GBVi).
 Folgende Einheiten sind ihr administrativ zugewiesen:
 a) das Finanzinspektorat (FI);
 b) die Pensionskasse des Staatspersonals (PKSPF).
-Art. 7
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-1
-Der Raumplanungs-, Umwelt und Baudirektion sind folgende Verwaltungseinheiten unterstellt:
-a) das Generalsekretariat (GS-RUBD);
-b) das Bau- und Raumplanungsamt (BRPA);
+
 4
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-c)
-cbis)
-d)
-e)
-f)
-
 122.0.13
 
-das Amt für Umwelt (AfU);
-das Amt für Mobilität (MobA);
-das Tiefbauamt (TBA);
-…
-das Hochbauamt (HBA).
+Art. 7
 
+Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt (RIMU)
+1
+Der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt sind folgende Verwaltungseinheiten unterstellt:
+a) das Generalsekretariat (GS-RIMU);
+b) das Bau- und Raumplanungsamt (BRPA);
+c) das Amt für Umwelt (AfU);
+cbis) das Amt für Mobilität (MobA);
+d) das Tiefbauamt (TBA);
+e) …
+f)
+das Hochbauamt (HBA).
 Art. 8
 Staatskanzlei (SK)
 1
@@ -211,8 +209,8 @@ a) das Amt für Gesetzgebung (GeGA);
 b) das Amt für Drucksachen und Material (DMA);
 c) das Staatsarchiv (StAF).
 2
-Ihr sind ausserdem die kantonale Behörde für Öffentlichkeit und Datenschutz (ÖDSB) sowie die kantonale Mediatorin oder der kantonale Mediator
-administrativ zugewiesen.
+Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit, Datenschutz und
+Mediation (ÖDSMB) administrativ zugewiesen.
 Art. 9
 Zentrale Dienste
 1
@@ -230,24 +228,20 @@ Art. 10
 Organigramme
 1
 Die offiziellen Organigramme der Direktionen und der Staatskanzlei werden im Anhang 1 zu dieser Verordnung aufgeführt.
-2
-Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
-a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
 
 5
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-b)
-c)
-d)
-
 122.0.13
 
-Darstellung der Organigramme der Verwaltungseinheiten nach den Regeln des Corporate Design des Staates;
-Erstellungs- und Nachführungsprozess der Organigramme;
-Grundsätze der Veröffentlichung der Organigramme auf den Websites
+Das Amt für Personal und Organisation erlässt Richtlinien zu diesen Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf folgende Punkte beziehen:
+a) weitere Aspekte der grafischen Darstellung der Organigramme der Direktionen, die nötig sind, damit diese im Internet und in anderen Publikationen verbreitet werden können;
+b) Darstellung der Organigramme der Verwaltungseinheiten nach den Regeln des Corporate Design des Staates;
+c) Erstellungs- und Nachführungsprozess der Organigramme;
+d) Grundsätze der Veröffentlichung der Organigramme auf den Websites
 des Staates und in anderen Publikationen.
+2
 
 Art. 11
 Vollzug und Inkrafttreten
@@ -585,12 +579,46 @@ Anhang 1
 14.12.2021
 14.12.2021
 14.12.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Art. 4 Abs. 2, c)
 Anhang 1
 Art. 3 Abs. 1, d)
 Art. 3 Abs. 2, c)
 Anhang 1
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1, i)
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, k)
+Art. 4
+Art. 4 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 8 Abs. 2
+Anhang 1
+Art. 1 Abs. 1, a)
+Art. 2 Abs. 1, a)
+Art. 4
+Art. 4 Abs. 1, a)
+Art. 7 Abs. 1, a)
 
 Änderungstyp
 Inhalt geändert
@@ -620,6 +648,25 @@ Inhalt geändert
 aufgehoben
 geändert
 Inhalt geändert
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+8
 
 Inkrafttreten
 15.03.2012
@@ -674,50 +721,50 @@ Quelle (ASF seit 2002)
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 2021_103
 2021_103
 2021_186
 2021_186
 2021_186
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_010
+2022_010
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
 
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2015
-01.01.2003
-01.01.2003
-01.01.2005
-01.07.2005
-01.01.2007
-01.07.2007
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-Quelle (ASF seit 2002)
-2002_078
-2002_132
-2002_131
-2002_132
-2007_082
-2015_137
-2002_131
-2002_132
-2004_166
-2005_070
-2006_161
-2007_072
-2010_075
-2010_153
-2010_138
-2010_144
-2011_148
+122.0.13
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -727,6 +774,10 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, i)
 Art. 2
 Art. 2
 Art. 2
@@ -738,6 +789,35 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a)
+Art. 2 Abs. 1, k)
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3 Abs. 1, d)
+Art. 3 Abs. 1, g)
+Art. 3 Abs. 2, c)
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 2, c)
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
 
 Änderungstyp
 Grunderlass
@@ -746,10 +826,43 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -765,6 +878,10 @@ Beschluss
 03.12.2002
 04.09.2007
 14.12.2015
+31.01.2022
+31.01.2022
+18.02.2022
+31.01.2022
 03.12.2002
 03.12.2002
 21.12.2004
@@ -776,38 +893,155 @@ Beschluss
 14.12.2010
 14.12.2010
 20.12.2011
+05.12.2017
+31.01.2022
+31.01.2022
+18.02.2022
+31.01.2022
+03.12.2002
+27.03.2007
+10.12.2007
+15.09.2009
+03.12.2012
+16.03.2015
+14.12.2021
+02.04.2019
+14.12.2021
+03.12.2002
+06.12.2011
+14.12.2015
+31.01.2022
+18.02.2022
+31.01.2022
+18.02.2022
+31.08.2021
+03.12.2002
+21.12.2004
+10.12.2007
+11.02.2008
+19.05.2009
+15.09.2009
+28.02.2012
 
-8
+9
+
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2008
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2003
+01.01.2003
+01.01.2005
+01.07.2005
+01.01.2007
+01.07.2007
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2018
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2003
+01.03.2007
+01.01.2008
+01.01.2010
+01.01.2013
+01.04.2015
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2003
+01.01.2012
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.10.2020
+01.01.2003
+01.01.2005
+01.01.2008
+01.01.2008
+01.06.2009
+01.01.2010
+01.01.2012
+
+Quelle (ASF seit 2002)
+2002_078
+2002_132
+2002_131
+2002_132
+2007_082
+2015_137
+2022_009
+2022_009
+2022_018
+2022_009
+2002_131
+2002_132
+2004_166
+2005_070
+2006_161
+2007_072
+2010_075
+2010_153
+2010_138
+2010_144
+2011_148
+2017_107
+2022_009
+2022_009
+2022_018
+2022_009
+2002_131
+2007_044
+2007_126
+2009_102
+2012_115
+2015_025
+2021_186
+2019_023
+2021_186
+2002_131
+2011_135
+2015_137
+2022_009
+2022_018
+2022_009
+2022_018
+2021_103
+2002_131
+2004_166
+2007_126
+2008_016
+2009_057
+2009_102
+2012_017
+
+122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 2, c)
-Art. 4
-Art. 4
-Art. 4
-Art. 4 Abs. 2, c)
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
 Art. 5
 Art. 6
 Art. 6
 Art. 7
 Art. 7
 Art. 7
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1, a)
 Art. 7 Abs. 1, e)
 Art. 8
 Art. 8
@@ -815,6 +1049,7 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8 Abs. 2
 Art. 9
 Art. 10
 Anhang 1
@@ -833,6 +1068,15 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
 geändert
@@ -841,25 +1085,7 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 aufgehoben
@@ -871,6 +1097,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -884,38 +1111,29 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Titel und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 Beschluss
-05.12.2017
-03.12.2002
-27.03.2007
-10.12.2007
-15.09.2009
-03.12.2012
-16.03.2015
-14.12.2021
-02.04.2019
-14.12.2021
-03.12.2002
-06.12.2011
-14.12.2015
-31.08.2021
-03.12.2002
-21.12.2004
-10.12.2007
-11.02.2008
-19.05.2009
-15.09.2009
-28.02.2012
 04.11.2014
 03.12.2002
 16.06.2015
 03.12.2002
 06.12.2011
 27.05.2014
+31.01.2022
+31.01.2022
+18.02.2022
 02.04.2019
 03.12.2002
 18.05.2005
@@ -923,6 +1141,7 @@ Beschluss
 14.12.2010
 07.12.2015
 08.11.2016
+31.01.2022
 07.12.2015
 13.03.2012
 12.12.2006
@@ -941,37 +1160,23 @@ Beschluss
 13.03.2012
 27.05.2014
 16.03.2015
-
-9
+16.06.2015
+07.12.2015
+14.12.2015
+08.11.2016
+05.12.2017
+02.04.2019
 
 Inkrafttreten
-01.01.2018
-01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
-01.04.2015
-01.01.2022
-01.04.2019
-01.01.2022
-01.01.2003
-01.01.2012
-01.01.2015
-01.10.2020
-01.01.2003
-01.01.2005
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.01.2012
 01.01.2015
 01.01.2003
 01.01.2016
 01.01.2003
 01.01.2012
 01.07.2014
+01.02.2022
+01.02.2022
+01.02.2022
 01.04.2019
 01.01.2003
 01.06.2005
@@ -979,6 +1184,7 @@ Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2017
+01.01.2022
 01.01.2016
 15.03.2012
 01.01.2007
@@ -997,36 +1203,23 @@ Inkrafttreten
 15.03.2012
 01.07.2014
 01.04.2015
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2017
+01.01.2018
+01.04.2019
 
-122.0.13
 Quelle (ASF seit 2002)
-2017_107
-2002_131
-2007_044
-2007_126
-2009_102
-2012_115
-2015_025
-2021_186
-2019_023
-2021_186
-2002_131
-2011_135
-2015_137
-2021_103
-2002_131
-2004_166
-2007_126
-2008_016
-2009_057
-2009_102
-2012_017
 2014_080
 2002_131
 2015_054
 2002_131
 2011_135
 2014_052
+2022_009
+2022_009
+2022_018
 2019_023
 2002_131
 2005_049
@@ -1034,6 +1227,7 @@ Quelle (ASF seit 2002)
 2010_144
 2015_134
 2016_149
+2022_010
 2015_134
 2012_023
 2006_161
@@ -1052,47 +1246,6 @@ Quelle (ASF seit 2002)
 2012_023
 2014_052
 2015_025
-
-122.0.13
-
-Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
-Berührtes Element
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-
-Änderungstyp
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Titel und Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-
-Beschluss
-16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
-05.12.2017
-02.04.2019
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
-01.01.2018
-01.04.2019
-
-Quelle (ASF seit 2002)
 2015_054
 2015_134
 2015_137
@@ -1102,28 +1255,31 @@ Quelle (ASF seit 2002)
 
 31.08.2021
 14.12.2021
+31.01.2022
 
 01.10.2020
+01.01.2022
 01.01.2022
 
 2021_103
 2021_186
+2022_010
 
 10
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
+122.0.13
+
 ANHANG 1
 Organigramme (Art. 10)
-Direktion für Erziehung, Kultur und Sport (EKSD)
+Direktion für Bildung und kulturelle Angelegenheiten (BKAD)
 
 1
 
-122.0.13
-
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-Sicherheits- und Justizdirektion (SJD)
+Sicherheits- , Justiz- und Sportdirektion (SJSD)
 
 2
 
@@ -1139,7 +1295,7 @@ Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD)
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-Volkswirtschaftsdirektion (VWD)
+Volkswirtschafts- und Berufsbildungsdirektion (VWBD)
 
 4
 
@@ -1214,11 +1370,12 @@ Finanzdirektion (FIND)
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
+122.0.13
+
+Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
+(RIMU)
 
 7
-
-122.0.13
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 

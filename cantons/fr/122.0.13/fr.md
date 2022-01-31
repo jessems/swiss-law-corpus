@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211583/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Ordonnance désignant les unités administratives des
 Directions du Conseil d'Etat et de la Chancellerie d'Etat
-du 09.07.2002 (version entrée en vigueur le 01.01.2022)
+du 09.07.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 71 al. 1 let. b et c et 51 al. 3 de la loi du 16 octobre 2001 sur
@@ -20,13 +20,11 @@ l'organisation du Conseil d'Etat et de l'administration (LOCEA);
 
 Arrête:
 Art. 1
-
-Direction de l'instruction publique, de la culture et du sport
-(DICS)
+Direction de la formation et des affaires culturelles (DFAC)
 1
-La Direction de l'instruction publique, de la culture et du sport comprend les
-unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DICS);
+La Direction de la formation et des affaires culturelles comprend les unités
+administratives subordonnées suivantes:
+a) le Secrétariat général (SG-DFAC);
 b) le Service de l'enseignement obligatoire de langue française (SEnOF);
 c) le Service de l'enseignement obligatoire de langue allemande (SEnOA);
 d) le Service de l'enseignement spécialisé et des mesures d'aide (SESAM);
@@ -37,7 +35,7 @@ g) le Service de l'orientation professionnelle et de la formation des adultes
 (SOPFA);
 h) le Service des subsides de formation (SSF);
 i)
-le Service du sport (SSpo);
+…
 j)
 le Service de la culture (SeCu);
 k) le Service archéologique (SAEF);
@@ -48,26 +46,24 @@ m) le Service des ressources (SRess).
 Lui sont rattachées administrativement les unités suivantes:
 a) l'Université (Uni);
 b) la Haute Ecole pédagogique (HEP);
-
+c) …
 1
 
 Unités administratives des Directions et de la Chancellerie – O
 
-c)
 d)
 e)
 
 122.0.13
 
 …
-…
 l'Office cantonal du matériel scolaire (OCMS).
 
 Art. 2
-Direction de la sécurité et de la justice (DSJ)
+Direction de la sécurité, de la justice et du sport (DSJS)
 1
-La Direction de la sécurité et de la justice comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DSJ);
+La Direction de la sécurité, de la justice et du sport comprend les unités administratives subordonnées suivantes:
+a) le Secrétariat général (SG-DSJS);
 b) la Police cantonale (Pol);
 c) le Service de la protection de la population et des affaires militaires
 (SPPAM);
@@ -77,13 +73,13 @@ f)
 le Service de la justice (SJ);
 g) le Service de l'exécution des sanctions pénales et de la probation
 (SESPP);
-bis
-g ) ...
+gbis) ...
 h) …
 i)
 …
 j)
 …
+k) le Service du sport (SSpo).
 2
 Lui sont rattachées administrativement les unités suivantes:
 a) l'Office de la circulation et de la navigation (OCN);
@@ -119,10 +115,11 @@ c) Grangeneuve;
 d) l'Etablissement d'assurance des animaux de rente (Sanima);
 e) …
 Art. 4
-Direction de l'économie et de l'emploi (DEE)
+
+Direction de l'économie, de l'emploi et de la formation professionnelle (DEEF)
 1
-La Direction de l'économie et de l'emploi comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DEE);
+La Direction de l'économie, de l'emploi et de la formation professionnelle comprend les unités administratives subordonnées suivantes:
+a) le Secrétariat général (SG-DEEF);
 b) la Promotion économique du canton de Fribourg (PromFR);
 c) le Service public de l'emploi (SPE);
 d) le Service du registre du commerce (SRC);
@@ -143,13 +140,13 @@ Direction de la santé et des affaires sociales (DSAS)
 La Direction de la santé et des affaires sociales comprend les unités administratives subordonnées suivantes:
 a) le Secrétariat général (SG-DSAS);
 b) le Service de la santé publique (SSP);
-c) le Service du médecin cantonal (SMC);
 3
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+c) le Service du médecin cantonal (SMC);
 d) le Service dentaire scolaire (SDS);
 e) …
 f)
@@ -197,11 +194,12 @@ Unités administratives des Directions et de la Chancellerie – O
 
 Art. 7
 
-Direction de l'aménagement, de l'environnement et des constructions (DAEC)
+Direction du développement territorial, des infrastructures, de la
+mobilité et de l'environnement (DIME)
 1
-La Direction de l'aménagement, de l'environnement et des constructions
-comprend les unités administratives subordonnées suivantes:
-a) le Secrétariat général (SG-DAEC);
+La Direction du développement territorial, des infrastructures, de la mobilité
+et de l'environnement comprend les unités administratives subordonnées suivantes:
+a) le Secrétariat général (SG-DIME);
 b) le Service des constructions et de l'aménagement (SeCA);
 c) le Service de l'environnement (SEn);
 cbis) le Service de la mobilité (SMo);
@@ -218,9 +216,8 @@ a) le Service de législation (SLeg);
 b) le Service d'achat du matériel et des imprimés (SAMI);
 c) les Archives de l'Etat (AEF).
 2
-Lui sont en outre rattachés administrativement l'Autorité cantonale de la
-transparence et de la protection des données (ATPrD) ainsi que le médiateur
-ou la médiatrice cantonal-e.
+Lui est en outre rattachée administrativement l'Autorité cantonale de la
+transparence, de la protection des données et de la médiation (ATPrDM).
 Art. 9
 Services centraux
 1
@@ -591,12 +588,46 @@ Annexe 1
 14.12.2021
 14.12.2021
 14.12.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Art. 4 al. 2, c)
 Annexe 1
 Art. 3 al. 1, d)
 Art. 3 al. 2, c)
 Annexe 1
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 1, i)
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 1, k)
+Art. 4
+Art. 4 al. 1
+Art. 7
+Art. 7 al. 1
+Art. 8 al. 2
+Annexe 1
+Art. 1 al. 1, a)
+Art. 2 al. 1, a)
+Art. 4
+Art. 4 al. 1, a)
+Art. 7 al. 1, a)
 
 Type de
 modification
@@ -628,6 +659,25 @@ contenu modifié
 abrogé
 modifié
 contenu modifié
+titre modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+contenu modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+
+8
 
 Entrée en
 vigueur
@@ -662,31 +712,46 @@ Source (ROF depuis 2002)
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2022
+01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 2021_103
 2021_103
 2021_186
 2021_186
 2021_186
-
-Entrée en
-vigueur
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2015
-01.01.2003
-01.01.2003
-01.01.2005
-01.07.2005
-01.01.2007
-01.07.2007
-01.07.2010
-01.01.2011
-
-Source (ROF depuis 2002)
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_010
+2022_010
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
 
 2012_023
 2012_023
@@ -712,6 +777,9 @@ Source (ROF depuis 2002)
 2019_023
 2019_023
 
+122.0.13
+
+Unités administratives des Directions et de la Chancellerie – O
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -720,6 +788,10 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1
+Art. 1 al. 1
+Art. 1 al. 1, a)
+Art. 1 al. 1, i)
 Art. 2
 Art. 2
 Art. 2
@@ -728,6 +800,37 @@ Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 1, a)
+Art. 2 al. 1, k)
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3
+Art. 3 al. 1, d)
+Art. 3 al. 1, g)
+Art. 3 al. 2, c)
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4
+Art. 4 al. 1
+Art. 4 al. 1, a)
+Art. 4 al. 2, c)
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
+Art. 5
 
 Type de
 modification
@@ -737,8 +840,43 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -753,6 +891,10 @@ Adoption
 03.12.2002
 04.09.2007
 14.12.2015
+31.01.2022
+31.01.2022
+18.02.2022
+31.01.2022
 03.12.2002
 03.12.2002
 21.12.2004
@@ -761,15 +903,103 @@ Adoption
 03.07.2007
 29.06.2010
 30.11.2010
+14.12.2010
+14.12.2010
+20.12.2011
+05.12.2017
+31.01.2022
+31.01.2022
+18.02.2022
+31.01.2022
+03.12.2002
+27.03.2007
+10.12.2007
+15.09.2009
+03.12.2012
+16.03.2015
+14.12.2021
+02.04.2019
+14.12.2021
+03.12.2002
+06.12.2011
+14.12.2015
+31.01.2022
+18.02.2022
+31.01.2022
+18.02.2022
+31.08.2021
+03.12.2002
+21.12.2004
+10.12.2007
+11.02.2008
+19.05.2009
+15.09.2009
 
-8
+9
 
+Entrée en
+vigueur
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2008
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2003
+01.01.2003
+01.01.2005
+01.07.2005
+01.01.2007
+01.07.2007
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2018
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2003
+01.03.2007
+01.01.2008
+01.01.2010
+01.01.2013
+01.04.2015
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2003
+01.01.2012
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.10.2020
+01.01.2003
+01.01.2005
+01.01.2008
+01.01.2008
+01.06.2009
+01.01.2010
+
+Source (ROF depuis 2002)
 2002_078
 2002_132
 2002_131
 2002_132
 2007_082
 2015_137
+2022_009
+2022_009
+2022_018
+2022_009
 2002_131
 2002_132
 2004_166
@@ -778,34 +1008,42 @@ Adoption
 2007_072
 2010_075
 2010_153
+2010_138
+2010_144
+2011_148
+2017_107
+2022_009
+2022_009
+2022_018
+2022_009
+2002_131
+2007_044
+2007_126
+2009_102
+2012_115
+2015_025
+2021_186
+2019_023
+2021_186
+2002_131
+2011_135
+2015_137
+2022_009
+2022_018
+2022_009
+2022_018
+2021_103
+2002_131
+2004_166
+2007_126
+2008_016
+2009_057
+2009_102
 
 122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 Elément touché
-Art. 2
-Art. 2
-Art. 2
-Art. 2
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3
-Art. 3 al. 1, d)
-Art. 3 al. 1, g)
-Art. 3 al. 2, c)
-Art. 4
-Art. 4
-Art. 4
-Art. 4 al. 2, c)
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
-Art. 5
 Art. 5
 Art. 5
 Art. 6
@@ -813,6 +1051,9 @@ Art. 6
 Art. 7
 Art. 7
 Art. 7
+Art. 7
+Art. 7 al. 1
+Art. 7 al. 1, a)
 Art. 7 al. 1, e)
 Art. 8
 Art. 8
@@ -820,6 +1061,7 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8 al. 2
 Art. 9
 Art. 10
 Annexe 1
@@ -834,6 +1076,19 @@ Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 1
 
 Type de
 modification
@@ -844,27 +1099,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+titre modifié
 modifié
 modifié
 abrogé
@@ -876,6 +1111,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 contenu modifié
 contenu modifié
 contenu modifié
@@ -885,34 +1121,27 @@ contenu modifié
 contenu modifié
 contenu modifié
 contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+contenu modifié
+titre et contenu modifiés
 contenu modifié
 contenu modifié
 contenu modifié
 
 Adoption
-14.12.2010
-14.12.2010
-20.12.2011
-05.12.2017
-03.12.2002
-27.03.2007
-10.12.2007
-15.09.2009
-03.12.2012
-16.03.2015
-14.12.2021
-02.04.2019
-14.12.2021
-03.12.2002
-06.12.2011
-14.12.2015
-31.08.2021
-03.12.2002
-21.12.2004
-10.12.2007
-11.02.2008
-19.05.2009
-15.09.2009
+
+Source (ROF depuis 2002)
+
 28.02.2012
 04.11.2014
 03.12.2002
@@ -920,6 +1149,9 @@ Adoption
 03.12.2002
 06.12.2011
 27.05.2014
+31.01.2022
+31.01.2022
+18.02.2022
 02.04.2019
 03.12.2002
 18.05.2005
@@ -927,6 +1159,7 @@ Adoption
 14.12.2010
 07.12.2015
 08.11.2016
+31.01.2022
 07.12.2015
 13.03.2012
 12.12.2006
@@ -941,152 +1174,6 @@ Adoption
 14.12.2010
 14.12.2010
 06.12.2011
-
-9
-
-Entrée en
-vigueur
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2018
-01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
-01.04.2015
-01.01.2022
-01.04.2019
-01.01.2022
-01.01.2003
-01.01.2012
-01.01.2015
-01.10.2020
-01.01.2003
-01.01.2005
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.01.2012
-01.01.2015
-01.01.2003
-01.01.2016
-01.01.2003
-01.01.2012
-01.07.2014
-01.04.2019
-01.01.2003
-01.06.2005
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2017
-01.01.2016
-15.03.2012
-01.01.2007
-01.03.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.06.2009
-01.01.2010
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2012
-
-Source (ROF depuis 2002)
-2010_138
-2010_144
-2011_148
-2017_107
-2002_131
-2007_044
-2007_126
-2009_102
-2012_115
-2015_025
-2021_186
-2019_023
-2021_186
-2002_131
-2011_135
-2015_137
-2021_103
-2002_131
-2004_166
-2007_126
-2008_016
-2009_057
-2009_102
-2012_017
-2014_080
-2002_131
-2015_054
-2002_131
-2011_135
-2014_052
-2019_023
-2002_131
-2005_049
-2010_138
-2010_144
-2015_134
-2016_149
-2015_134
-2012_023
-2006_161
-2007_044
-2007_072
-2007_082
-2007_126
-2008_016
-2009_057
-2009_102
-2010_075
-2010_138
-2010_144
-2011_135
-
-122.0.13
-
-Unités administratives des Directions et de la Chancellerie – O
-Elément touché
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-Annexe 1
-
-Type de
-modification
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-contenu modifié
-titre et contenu modifiés
-contenu modifié
-contenu modifié
-
-Adoption
-
-Source (ROF depuis 2002)
-
 28.02.2012
 13.03.2012
 27.05.2014
@@ -1101,6 +1188,38 @@ Source (ROF depuis 2002)
 Entrée en
 vigueur
 01.01.2012
+01.01.2015
+01.01.2003
+01.01.2016
+01.01.2003
+01.01.2012
+01.07.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.04.2019
+01.01.2003
+01.06.2005
+01.01.2011
+01.01.2011
+01.01.2016
+01.01.2017
+01.01.2022
+01.01.2016
+15.03.2012
+01.01.2007
+01.03.2007
+01.07.2007
+01.01.2008
+01.01.2008
+01.01.2008
+01.06.2009
+01.01.2010
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2012
 15.03.2012
 01.07.2014
 01.04.2015
@@ -1113,15 +1232,50 @@ vigueur
 
 31.08.2021
 14.12.2021
+31.01.2022
 
 01.10.2020
+01.01.2022
 01.01.2022
 
 2021_103
 2021_186
+2022_010
 
 10
 
+2012_017
+2014_080
+2002_131
+2015_054
+2002_131
+2011_135
+2014_052
+2022_009
+2022_009
+2022_018
+2019_023
+2002_131
+2005_049
+2010_138
+2010_144
+2015_134
+2016_149
+2022_010
+2015_134
+2012_023
+2006_161
+2007_044
+2007_072
+2007_082
+2007_126
+2008_016
+2009_057
+2009_102
+2010_075
+2010_138
+2010_144
+2011_135
 2012_017
 2012_023
 2014_052
@@ -1135,17 +1289,17 @@ vigueur
 
 Unités administratives des Directions et de la Chancellerie – O
 
-122.0.13
-
 ANNEXE 1
 Organigrammes (art. 10)
-Direction de l’instruction publique, de la culture et du sport (DICS)
+Direction de la formation et des affaires culturelles (DFAC)
 
 1
 
+122.0.13
+
 Unités administratives des Directions et de la Chancellerie – O
 
-Direction de la sécurité et de la justice (DSJ)
+Direction de la sécurité, de la justice et du sport (DSJS)
 
 2
 
@@ -1161,11 +1315,12 @@ Direction des institutions, de l’agriculture et des forêts (DIAF)
 
 Unités administratives des Directions et de la Chancellerie – O
 
-Direction de l’économie et de l’emploi (DEE)
+122.0.13
+
+Direction de l’économie, de l’emploi et de la formation professionnelle
+(DEEF)
 
 4
-
-122.0.13
 
 Unités administratives des Directions et de la Chancellerie – O
 
@@ -1246,8 +1401,8 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
-Direction de l’aménagement, de l’environnement et des constructions
-(DAEC)
+Direction du développement territorial, des infrastructures, de la
+mobilité et de l'environnement (DIME)
 
 7
 
