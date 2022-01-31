@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211576/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 340.11
 Verordnung über den Straf- und Massnahmenvollzug
 (SMVV)
-vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2022)
+vom 05.12.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 7. Oktober 2016 über den Straf- und Massnahmenvollzug (SMVG);
@@ -45,7 +45,6 @@ c) Es genehmigt den Vollzugsplan für Strafen und Massnahmen (Art. 67
 SMVG).
 d) Es entscheidet über die Verlegung von Gefangenen.
 e) Es entscheidet über abweichende Vollzugsformen.
-
 1
 
 340.11
@@ -57,15 +56,11 @@ g)
 h)
 i)
 j)
-
 k)
 l)
 m)
-
 n)
-
 o)
-
 p)
 
 2.2
@@ -196,7 +191,8 @@ Ein- und Austritt der gefangenen und verwahrten Personen
 Die Eintritts- und Austrittsformalitäten werden für jeden Standort in einem
 internen Reglement der FRSA festgelegt.
 2
-Die Reglemente werden von der Sicherheits- und Justizdirektion (die Direktion) genehmigt.
+Die Reglemente werden von der Sicherheits-, Justiz- und Sportdirektion
+(die Direktion) genehmigt.
 3
 Den Gefangenen steht ein Exemplar des sie betreffenden Reglements zur
 Verfügung.
@@ -301,7 +297,6 @@ Identitätskontrolle und erkennungsdienstliche Massnahmen
 1
 Die Mitarbeiterinnen und Mitarbeiter, die mit der Aufsicht und Betreuung
 der Gefangenen beauftragt sind, sind befugt, bei Gefangenen und Drittpersonen Identitätskontrollen vorzunehmen.
-
 6
 
 340.11
@@ -852,15 +847,12 @@ Straf- und Massnahmenvollzug – V
 b)
 c)
 d)
-
 e)
 f)
 g)
 h)
 i)
-
 j)
-
 k)
 l)
 
@@ -937,38 +929,52 @@ Straf- und Massnahmenvollzug – V
 Beschluss
 05.12.2017
 25.08.2020
+25.02.2022
 
 Berührtes Element
 Erlass
 Art. 2 Abs. 1, p)
+Art. 10 Abs. 2
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2018
-2017_107
 01.01.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2017_107
 2020_099
+2022_025
+
+Inkrafttreten
+01.01.2018
+01.01.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2017_107
+2020_099
+2022_025
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 2 Abs. 1, p)
+Art. 10 Abs. 2
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
 
 Beschluss
 05.12.2017
 25.08.2020
+25.02.2022
 
 20
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2018
-2017_107
-01.01.2022
-2020_099

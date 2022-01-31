@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211576/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 340.11
 Ordonnance relative à l'exécution des peines et des mesures
 (OEPM)
-du 05.12.2017 (version entrée en vigueur le 01.01.2022)
+du 05.12.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 7 octobre 2016 sur l'exécution des peines et des mesures
@@ -46,7 +46,6 @@ c) approuver le plan d'exécution de la peine ou de la mesure (art. 67
 LEPM);
 d) statuer sur le transfert des personnes détenues;
 e) statuer sur les formes d'exécution dérogatoires;
-
 1
 
 340.11
@@ -61,11 +60,8 @@ j)
 k)
 l)
 m)
-
 n)
-
 o)
-
 p)
 
 statuer sur l'interruption de l'exécution des peines et mesures;
@@ -198,8 +194,8 @@ Accueil et sortie des personnes détenues et internées
 Les formalités d'entrée et de sortie sont déterminées pour chaque site dans
 un règlement interne établi par l'EDFR.
 2
-Ces règlements sont approuvés par la Direction de la sécurité et de la justice
-(ci-après: la Direction).
+Ces règlements sont approuvés par la Direction de la sécurité, de la justice
+et du sport (ci-après: la Direction).
 3
 Un exemplaire du règlement la concernant est à la disposition de la personne détenue.
 
@@ -598,7 +594,6 @@ a) les dates de l'exécution de la sanction pénale;
 b) les données personnelles de la personne condamnée;
 c)
 d)
-
 e)
 f)
 
@@ -857,9 +852,7 @@ f)
 g)
 h)
 i)
-
 j)
-
 k)
 
 l'ordonnance du 6 octobre 2008 concernant le Service de probation
@@ -939,19 +932,23 @@ Elément touché
 
 05.12.2017
 25.08.2020
+25.02.2022
 
 Acte
 Art. 2 al. 1, p)
+Art. 10 al. 2
 
 Type de
 modification
 acte de base
 introduit
+modifié
 
 Entrée en
 vigueur
 01.01.2018
 01.01.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -959,27 +956,33 @@ Entrée en
 vigueur
 01.01.2018
 01.01.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2017_107
 2020_099
+2022_025
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2 al. 1, p)
+Art. 10 al. 2
 
 Type de
 modification
 acte de base
 introduit
+modifié
 
 Adoption
 05.12.2017
 25.08.2020
+25.02.2022
 
 19
 
 2017_107
 2020_099
+2022_025
