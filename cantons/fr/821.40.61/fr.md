@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "fr"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190967/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.61
 Ordonnance sur les mesures économiques à la suite
 du coronavirus (OME COVID-19)
-du 06.04.2020 (version entrée en vigueur le 11.09.2020)
+du 06.04.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'ordonnance fédérale 2 du 13 mars 2020 sur les mesures destinées à lutter
@@ -59,8 +59,9 @@ Une enveloppe financière maximale de 60'200'000 francs est mise à disposition 
 2
 Les montants alloués au travers des différentes mesures font l'objet d'ordonnances séparées.
 3
-La Direction de l'économie et de l'emploi est chargée d'assurer, en coordination avec la Direction des finances, le suivi financier et comptable de chacune
-des mesures décidées.
+La Direction de l'économie, de l'emploi et de la formation professionnelle
+est chargée d'assurer, en coordination avec la Direction des finances, le suivi
+financier et comptable de chacune des mesures décidées.
 Art. 3
 Instruments de soutien économique – Prêts et cautionnements
 1
@@ -74,10 +75,9 @@ Art. 4
 
 Instruments de soutien économique – Nouvelle politique régionale
 1
-En matière de Nouvelle politique régionale, la Direction de l'économie et de
-l'emploi est autorisée à avancer le paiement à fonds perdu, au sens de l'article
-19b de la loi du 3 octobre 1996 sur la promotion économique, pour la période
-2020–2023.
+En matière de Nouvelle politique régionale, la Direction de l'économie, de
+l'emploi et de la formation professionnelle est autorisée à avancer le paiement
+à fonds perdu, au sens de l'article 19b de la loi du 3 octobre 1996 sur la pro motion économique, pour la période 2020–2023.
 Art. 5
 Soutien sectoriel spécifique – Culture, sport et tourisme
 1
@@ -126,12 +126,16 @@ Elément touché
 01.09.2020
 01.09.2020
 01.09.2020
+01.04.2022
+01.04.2022
 
 Acte
 Art. 2 al. 1
 Art. 7
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 2 al. 3
+Art. 4 al. 1
 
 Type de
 modification
@@ -140,6 +144,8 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -148,6 +154,8 @@ vigueur
 11.09.2020
 11.09.2020
 11.09.2020
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -155,6 +163,8 @@ Entrée en
 vigueur
 13.03.2020
 03.06.2020
+01.02.2022
+01.02.2022
 11.09.2020
 11.09.2020
 11.09.2020
@@ -166,11 +176,15 @@ Source (ROF depuis 2002)
 2020_106
 2020_106
 2020_106
+2022_045
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2 al. 1
+Art. 2 al. 3
+Art. 4 al. 1
 Art. 7
 Art. 7 al. 1
 Art. 7 al. 2
@@ -178,6 +192,8 @@ Art. 7 al. 2
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 titre modifié
 modifié
@@ -186,6 +202,8 @@ modifié
 Adoption
 06.04.2020
 03.06.2020
+01.04.2022
+01.04.2022
 01.09.2020
 01.09.2020
 01.09.2020
@@ -194,6 +212,8 @@ Adoption
 
 2020_037
 2020_071
+2022_045
+2022_045
 2020_106
 2020_106
 2020_106

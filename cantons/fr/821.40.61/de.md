@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "de"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190967/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215237/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.61
 Verordnung über die wirtschaftlichen Massnahmen infolge
 des Coronavirus (WMV-COVID-19)
-vom 06.04.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 06.04.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bundesverordnung 2 vom 13. März 2020 über Massnahmen
@@ -63,7 +63,8 @@ im Umfang von höchstens 60'200'000 Franken zur Verfügung gestellt.
 2
 Die in Form verschiedener Massnahmen gewährten Beträge werden in getrennten Verordnungen geregelt.
 3
-Die Volkswirtschaftsdirektion wird beauftragt, in Koordination mit der Finanzdirektion die finanzielle und buchhalterische Kontrolle jeder beschlossenen Massnahme sicherzustellen.
+Die Volkswirtschafts- und Berufsbildungsdirektion wird beauftragt, in Koordination mit der Finanzdirektion die finanzielle und buchhalterische
+Kontrolle jeder beschlossenen Massnahme sicherzustellen.
 Art. 3
 
 Instrumente zur wirtschaftlichen Unterstützung – Darlehen und
@@ -80,9 +81,9 @@ Art. 4
 
 Instrumente zur wirtschaftlichen Unterstützung – Neue Regionalpolitik
 1
-Im Bereich der Neuen Regionalpolitik wird die Volkswirtschaftsdirektion
-ermächtigt, die A-Fonds-Perdu-Beiträge im Sinn von Artikel 19b des Gesetzes vom 3. Oktober 1996 über die Wirtschaftsförderung, für die Jahre 2020–
-2023 vorzuschiessen.
+Im Bereich der Neuen Regionalpolitik wird die Volkswirtschafts- und
+Berufsbildungsdirektion ermächtigt, die A-Fonds-Perdu-Beiträge im Sinn
+von Artikel 19b des Gesetzes vom 3. Oktober 1996 über die Wirtschaftsförderung, für die Jahre 2020–2023 vorzuschiessen.
 
 2
 
@@ -133,6 +134,8 @@ Beschluss
 01.09.2020
 01.09.2020
 01.09.2020
+01.04.2022
+01.04.2022
 
 Berührtes Element
 Erlass
@@ -140,6 +143,8 @@ Art. 2 Abs. 1
 Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 2 Abs. 3
+Art. 4 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -147,6 +152,8 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 13.03.2020
@@ -154,6 +161,8 @@ Inkrafttreten
 11.09.2020
 11.09.2020
 11.09.2020
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_037
@@ -161,10 +170,14 @@ Quelle (ASF seit 2002)
 2020_106
 2020_106
 2020_106
+2022_045
+2022_045
 
 Inkrafttreten
 13.03.2020
 03.06.2020
+01.02.2022
+01.02.2022
 11.09.2020
 11.09.2020
 11.09.2020
@@ -172,6 +185,8 @@ Inkrafttreten
 Quelle (ASF seit 2002)
 2020_037
 2020_071
+2022_045
+2022_045
 2020_106
 2020_106
 2020_106
@@ -180,12 +195,16 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
+Art. 2 Abs. 3
+Art. 4 Abs. 1
 Art. 7
 Art. 7 Abs. 1
 Art. 7 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -194,6 +213,8 @@ geändert
 Beschluss
 06.04.2020
 03.06.2020
+01.04.2022
+01.04.2022
 01.09.2020
 01.09.2020
 01.09.2020
