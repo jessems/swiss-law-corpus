@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.32"
 title: "Verordnung über die Änderungen des kantonalen Verkehrsplans"
 lang: "fr"
-version: "2014-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.32/versions/5407/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.32/versions/7362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6553"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance portant adoption de modifications du plan cantonal des transports
 
-du 04.02.2014 (version entrée en vigueur le 01.04.2014)
+du 04.02.2014 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de l'application de la présente ordonnance.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est chargée de l'application de la présente ordonnance.
 
 <sup>2</sup> Le Service de la mobilité est le service chargé de la gestion du plan cantonal des transports. Il est également dépositaire du plan et le tient à la disposition du public pour consultation.
 
@@ -48,9 +48,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 04.02.2014 | Acte | acte de base | 01.04.2014 | 2014_012 |
+| 18.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.02.2014 | 01.04.2014 | 2014_012 |
+| Art. 2 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
