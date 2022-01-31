@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.42"
 title: "Beschluss über die Entschädigungen der Mitglieder der Kommissionen für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2016-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.42/versions/5169/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.42/versions/7293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4243"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Entschädigungen der Mitglieder der Kommissionen für die Schlussprüfungen an den Schulen der Sekundarstufe 2
 
-vom 20.11.1989 (Fassung in Kraft getreten am 01.07.2016)
+vom 20.11.1989 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Folgende Personen erhalten eine Entschädigung: die Mitglieder der Kommissionen für die Schlussprüfungen der von der Direktion für Erziehung, Kultur und Sport (die Direktion) abhängigen Schulen der Sekundarstufe 2, mit Ausnahme der Lehrerinnen-Examinatorinnen und der Lehrer-Examinatoren, sowie die Aufsichtspersonen an diesen Prüfungen, sofern es sich nicht um Lehrkräfte handelt, die wegen dieser Prüfungssitzungen vom Unterricht entbunden werden.
+<sup>1</sup> Folgende Personen erhalten eine Entschädigung: die Mitglieder der Kommissionen für die Schlussprüfungen der von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) abhängigen Schulen der Sekundarstufe 2, mit Ausnahme der Lehrerinnen-Examinatorinnen und der Lehrer-Examinatoren, sowie die Aufsichtspersonen an diesen Prüfungen, sofern es sich nicht um Lehrkräfte handelt, die wegen dieser Prüfungssitzungen vom Unterricht entbunden werden.
 
 <sup>2</sup> Die Entschädigung wird wie folgt berechnet:
 
@@ -97,6 +97,7 @@ BL/AGS 1989 f 408 / d 414
 | 16.12.2003 | Art. 4 | geändert | 01.09.2004 | 2003_187 |
 | 19.04.2016 | Art. 1 | geändert | 01.07.2016 | 2016_063 |
 | 19.04.2016 | Art. 2 | aufgehoben | 01.07.2016 | 2016_063 |
+| 04.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -108,6 +109,7 @@ BL/AGS 1989 f 408 / d 414
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 1 | geändert | 19.04.2016 | 01.07.2016 | 2016_063 |
+| Art. 1 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 | geändert | 05.07.1994 | 01.06.1994 | BL/AGS 1994 f 391 / d 395 |
 | Art. 2 | geändert | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 2 | aufgehoben | 19.04.2016 | 01.07.2016 | 2016_063 |
