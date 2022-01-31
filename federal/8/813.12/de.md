@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220101-de-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220201/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von und den Umgang <br>mit Biozidproduk
 
 (Biozidprodukteverordnung, VBP)
 
-vom 18. Mai 2005 (Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
+vom 18. Mai 2005 (Stand am 1. Februar 2022) (Stand am 1. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -53,7 +53,7 @@ Diese Verordnung gilt nicht für:
 - c. den Transport von Biozidprodukten und behandelten Waren auf der Strasse, der Schiene, dem Wasser, in der Luft und in Rohrleitungsanlagen;
 - d. Lebensmittel und Futtermittel, die als Repellentien oder Lockmittel verwendet werden;
 - e. Biozidprodukte, die als Verarbeitungshilfsstoffe im Sinne von Artikel 3 Absatz 2 Buchstabe i der Futtermittel-Verordnung vom 26. Oktober 2011[^7] (FMV) und von Artikel 2 Absatz 1 Ziffer 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^8] (LGV)[^9] verwendet werden;
-- f. [^10] ...
+- f. [^10] …
 
 <sup>4</sup> Für eingeführte Biozidprodukte und behandelte Waren, die ausschliesslich umettikettiert und ansonsten unverändert ausgeführt werden, gelten die Artikel 42 und 45.[^11]
 
@@ -252,7 +252,7 @@ Für Biozidprodukte gibt es folgende Zulassungsarten:
 | [tab] | 2. 10 Jahre für Biozidprodukte, deren Zulassung auf einer Anerkennung oder auf einer Anerkennung einer Unionszulassung basiert, |
 | [tab] | 3. so lange, wie die Zulassungsdauer für das Referenzprodukt gilt, für Biozidprodukte, deren Zulassung auf einer Zulassung Z<sub>N</sub> oder Z<sub>B</sub> basiert. |
 
-<sup>2–4</sup> ...[^64]
+<sup>2–4</sup> …[^64]
 
 <sup>5</sup> Ist die Geltungsdauer der Zulassung abgelaufen, so gilt für das weitere Inverkehrbringen, die Abgabe an Endverbraucherinnen und die berufliche und gewerbliche Verwendung des Biozidprodukts Artikel 26*a*.[^65]
 
@@ -622,7 +622,7 @@ Die Beurteilungsstellen bewerten die Unterlagen in ihrem Zuständigkeitsbereich 
 - c<sup>bis</sup>.[^116] Unterlagen für Zulassungen Z<sub>N</sub>: unter dem Gesichtspunkt, ob der Wirkstoff für die beantragte Verwendung und Produktart geeignet ist; bei erhöhtem Risiko oder in anderen begründeten Fällen wird eine Bewertung nach Buchstabe d durchgeführt;
 - d. andere Unterlagen: nach dem Stand von Wissenschaft und Technik.[^117]
 
-<sup>2</sup> ...[^118]
+<sup>2</sup> …[^118]
 
 <sup>3</sup> Für Biozidprodukte mit zu ersetzenden Wirkstoffen nehmen die Beurteilungsstellen eine vergleichende Bewertung nach Artikel 11*g* vor.
 
@@ -775,7 +775,7 @@ Sie ändert eine Zulassung auf begründeten Antrag von deren Inhaberin. Dabei ha
 
 <sup>1</sup> Für den Widerruf gelten die Voraussetzungen nach Artikel 24 Absätze 1 und 2 sinngemäss.[^125]
 
-<sup>2</sup> ...[^126]
+<sup>2</sup> …[^126]
 
 <sup>3</sup> Die Anmeldestelle kann im Einvernehmen mit den Beurteilungsstellen die Zulassung für den Parallelhandel widerrufen, wenn die Zulassung des Biozidprodukts im Ursprungsstaat aus Gründen der Sicherheit oder Wirksamkeit widerrufen wird*.*
 
@@ -1124,7 +1124,7 @@ Die Angaben nach den Absätzen 3 Buchstaben c, e, f und i–l und 4 Buchstabe b 
 - a. auf der Verpackung; oder
 - b. auf einem der Verpackung beigefügten Merkblatt.[^179]
 
-<sup>6</sup> ...[^180]
+<sup>6</sup> …[^180]
 
 ###### Art. 38a[^181] Kennzeichnung für bestimmte <br>als gefährlich eingestufte Biozidprodukte
 
@@ -1182,7 +1182,7 @@ Die Dokumentation umfasst mindestens:
 
 <sup>3</sup> Das Biozidprodukt darf nur für den vorgesehenen Zweck verwendet werden. Es dürfen nur Geräte eingesetzt werden, die eine fachgerechte und gezielte Verwendung des Biozidprodukts ermöglichen.
 
-<sup>4</sup> ...[^193]
+<sup>4</sup> …[^193]
 
 ###### Art. 41a[^194]
 
@@ -1447,7 +1447,7 @@ Anhang 1
 
 Anhang 2
 
-(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22,<br>31 Abs. 1, 62 Abs. 2 sowie 62*c*Abs. 1)
+(Art. 7 Abs. 1, 8 Abs. 1, 9 Abs. 1 und 3, 10 Abs. 1, 11 Abs. 2 und 3, 22,<br>31 Abs. 1, 62 Abs. 2 und 62*c*Abs. 1)
 
 # Unionsliste genehmigter Wirkstoffe[^253]
 
@@ -1465,7 +1465,7 @@ Die nachstehenden Ausdrücke der Verordnung (EU) Nr. 528/2012 und der vorliegend
 
 | Europäische Union | Schweiz |
 |---|---|
-| *a. Deutsche Ausdrücke:* |  |
+| a. Deutsche Ausdrücke: |  |
 | Gemisch | Zubereitung |
 | Erzeugnis | Gegenstand |
 | Bereitstellung auf dem Markt | Inverkehrbringen nach Artikel 4 Absatz 1 Buchstabe i des Chemikaliengesetzes vom 15. Dezember 2000 |
@@ -1474,7 +1474,7 @@ Die nachstehenden Ausdrücke der Verordnung (EU) Nr. 528/2012 und der vorliegend
 | Zugangsbescheinigung | Zugangsbescheinigung nach Artikel 2 Absatz 2 Buchstabe e |
 | befasste bzw. bewertende zuständige Behörde | Anmeldestelle bzw. Beurteilungsstellen |
 | vereinfachtes Zulassungsverfahren | vereinfachte Zulassung |
-| *b. Französische Ausdrücke:* |  |
+| b. Französische Ausdrücke: |  |
 | Mélange | Préparation |
 | Article | Objet |
 | Mise à disposition sur le marché | Mise sur le marché selon l’art. 4, al. 1, let. i, de la loi du 15 décembre 2000 sur les produits chimiques |
@@ -1483,7 +1483,7 @@ Die nachstehenden Ausdrücke der Verordnung (EU) Nr. 528/2012 und der vorliegend
 | Lettre d’accès | Lettre d’accès selon l’art. 2, al. 2, let. e |
 | Autorité compétente réceptrice <br>ou d’évaluation | Organe de réception des notifications (ON) ou organes d’évaluation |
 | Procédure d’autorisation simplifiée | Autorisation simplifiée |
-| *c. Italienische Ausdrücke:* |  |
+| c. Italienische Ausdrücke: |  |
 | Miscela | Preparato |
 | Prodotto | Oggetto |
 | Messa a disposizione sul mercato | Immissione sul mercato secondo l’articolo 4 capoverso 1 lettera i della legge del 15 dicembre 2000 sui prodotti chimici |
@@ -1516,16 +1516,16 @@ Die nachstehenden Ausdrücke der EU-Rechtsakte, auf die in der Liste nach Anhang
 
 | Europäische Union | Schweiz |
 |---|---|
-| *a. Deutsche Ausdrücke:* |  |
+| a. Deutsche Ausdrücke: |  |
 | in Mitgliedstaaten zur Verwendung zugelassen | in der Schweiz zur Verwendung zugelassen |
 | die Mitgliedstaaten bewerten | die Beurteilungsstellen (BS) bewerten |
 | Rückstandshöchstgehalte (RHG) | Höchstkonzentrationen bzw. Höchstwerte |
 | Antrag | Gesuch |
-| *b. Französische Ausdrücke:* |  |
+| b. Französische Ausdrücke: |  |
 | autorisés à des fins d’utilisation dans les États membres | autorisés à des fins d’utilisation en Suisse |
 | les États membres étudient | les Organes d’évaluation (OE) étudient |
 | limites maximales de résidus (LMR) | concentrations maximales ou valeurs maximales |
-| *c. Italienische Ausdrücke:* |  |
+| c. Italienische Ausdrücke: |  |
 | autorizzati per l’impiego negli Stati membri | autorizzati per l’impiego in Svizzera |
 | gli Stati membri valutare | gli Servizi di valutazione (SV) valutare |
 | livelli massimi di residui (LMR) | concentrazioni massime o valori massimi |
@@ -2139,7 +2139,7 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^250]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2022 (AS 2020 5125).
 [^251]: Eingefügt durch Ziff. I der V vom 31. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 817).
 [^252]: Der Inhalt der Liste der für das vereinfachte Verfahren geeigneten Wirkstoffe wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 1. Sie gilt in der Fassung vom 1. September 2021.
-[^253]: Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung vom 1. September 2021.
+[^253]: Der Inhalt der Unionsliste der genehmigten Wirkstoffe wird in der AS nicht veröffentlicht. Die Unionsliste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Biozidprodukteverordnung > Anhang 2. Sie gilt in der Fassung vom 1. Februar 2022.
 [^254]: Siehe Fussnote zu Art. 1b Abs. 3.
 [^255]: SR 814.600
 [^256]: SR 814.610

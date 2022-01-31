@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220101-it-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220201/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato e <br>l’utilizzazione di b
 
 (Ordinanza sui biocidi, OBioc)
 
-del 18 maggio 2005 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 18 maggio 2005 (Stato 1° febbraio 2022) (Stato 1° febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1444,7 +1444,7 @@ Allegato 1
 
 Allegato 2
 
-(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2 e 62*c*cpv. 1)
+(art. 7 cpv. 1, 8 cpv. 1, 9 cpv. 1 e 3, 10 cpv. 1, 11 cpv. 2 e 3, 22,<br>31 cpv. 1, 62 cpv. 2, 62*c*cpv. 1)
 
 # Elenco dell’Unione contenente i principi attivi approvati[^250]
 
@@ -1462,7 +1462,7 @@ Le espressioni qui appresso del regolamento (UE) n. 528/2012 hanno nella present
 
 | Unione europea | Svizzera |
 |---|---|
-| *a. Termini in tedesco:* |  |
+| a. Termini in tedesco: |  |
 | Gemisch | Zubereitung |
 | Erzeugnis | Gegenstand |
 | Bereitstellung auf dem Markt | Inverkehrbringen nach Artikel 4 Absatz 1 Buchstabe i des Chemikaliengesetzes vom 15. Dezember 2000 |
@@ -1471,7 +1471,7 @@ Le espressioni qui appresso del regolamento (UE) n. 528/2012 hanno nella present
 | Zugangsbescheinigung | Zugangsbescheinigung nach Artikel 2 Absatz 2 Buchstabe e |
 | befasste bzw. bewertende zuständige Behörde | Anmeldestelle bzw. Beurteilungsstellen |
 | vereinfachtes Zulassungsverfahren | vereinfachte Zulassung |
-| *b. Termini in francese:* |  |
+| b. Termini in francese: |  |
 | Mélange | Préparation |
 | Article | Objet |
 | Mise à disposition sur le marché | Mise sur le marché selon l’art. 4, al. 1, let. i, de la loi du 15 décembre 2000 sur les produits chimiques |
@@ -1480,7 +1480,7 @@ Le espressioni qui appresso del regolamento (UE) n. 528/2012 hanno nella present
 | Lettre d’accès | Lettre d’accès selon l’art. 2, al. 2, let. e |
 | Autorité compétente réceptrice ou d’évaluation | Organe de réception des notifications (ON) ou organes d’évaluation |
 | Procédure d’autorisation simplifiée | Autorisation simplifiée |
-| *c. Termini in italiano:* |  |
+| c. Termini in italiano: |  |
 | Miscela | Preparato |
 | Prodotto | Oggetto |
 | Messa a disposizione sul mercato | Immissione sul mercato secondo l’articolo 4 capoverso 1 lettera i della legge del 15 dicembre 2000 sui prodotti chimici |
@@ -1513,16 +1513,16 @@ Le espressioni qui appresso degli atti del diritto dell’UE, cui rinvia l’ele
 
 | Unione europea | Svizzera |
 |---|---|
-| *a. Termini in tedesco:* |  |
+| a. Termini in tedesco: |  |
 | in Mitgliedstaaten zur Verwendung zugelassen | in der Schweiz zur Verwendung zugelassen |
 | die Mitgliedstaaten bewerten | die Beurteilungsstellen (BS) bewerten |
 | Rückstandshöchstgehalte (RHG) | Höchstkonzentrationen bzw. Höchstwerte |
 | Antrag | Gesuch |
-| *b. Termini in francese:* |  |
+| b. Termini in francese: |  |
 | autorisés à des fins d’utilisation dans les États membres | autorisés à des fins d’utilisation en Suisse |
 | les États membres étudient | les Organes d’évaluation (OE) étudient |
 | limites maximales de résidus (LMR) | concentrations maximales ou valeurs maximales |
-| *c. Termini in italiano:* |  |
+| c. Termini in italiano: |  |
 | autorizzati per l’impiego negli Stati membri | autorizzati per l’impiego in Svizzera |
 | gli Stati membri valutano | i servizi di valutazione (SV) valutano |
 | livelli massimi di residui (LMR) | concentrazioni massime o valori massimi |
@@ -2145,7 +2145,7 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^247]: Introdotta dal n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
 [^248]: Introdotto dal n. I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 817).
 [^249]: Il contenuto dell’elenco dei principi attivi cui può essere applicata la procedura semplificata non è pubblicato nella RU. Può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi (OBioc) > Allegato 1. Fa stato la versione del 1° set. 2021.
-[^250]: Il contenuto dell’elenco dell’Unione contenente i principi attivi approvati non è pubblicato nella RU. L’elenco dell’Unione può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi > Allegato 2. Fa stato la versione del 1° set. 2021.
+[^250]: Il contenuto dell’elenco dell’Unione contenente i principi attivi approvati non è pubblicato nella RU. L’elenco dell’Unione può essere consultato gratuitamente all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui biocidi > Allegato 2. Fa stato la versione del 1° feb. 2022.
 [^251]: Cfr. nota a piè di pagina relativa all’art. 1b cpv. 3.
 [^252]: RS 814.600
 [^253]: RS 814.610

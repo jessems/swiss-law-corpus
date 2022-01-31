@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinance of 18 May 2005 on the Placing on the Market and Handling of Biocidal Products (Ordinance on Biocidal Products, OBP)"
 short: "OBP"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220101-en-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220201/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220201-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Placing on the Market and Handling of Biocidal Products
 
 (Ordinance on Biocidal Products, OBP)
 
-of 18 May 2005 (Status as of 1 January 2022)
+of 18 May 2005 (Status as of 1 February 2022)
 
 The Swiss Federal Council,
 
@@ -2117,7 +2117,7 @@ Products used for the disinfection and preservation of human or animal corpses, 
 [^250]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2022 (AS 2020 5125).
 [^251]: Inserted by No I of the O of 31 Jan. 2018, in force since 1 March 2018 (AS 2018 817).
 [^252]: The list of active substances suitable for the simplified procedure is not published in the Official Compilation. The list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 1. The version of 1 Sept. 2021 applies.
-[^253]: The Union list of approved active substances is not published in the Official Compilation. The Union list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 2. The version of 1 Sept. 2021 applies.
+[^253]: The Union list of approved active substances is not published in the Official Compilation. The Union list may be viewed free of charge at www.anmeldestelle.admin.ch > Topics > Chemicals Legislation and Guidelines > Chemicals Legislation > Ordinance on Biocidal Products > Annex 2. The version of 1 Feb. 2022 applies.
 [^254]: See footnote to Art. 1b para. 3.
 [^255]: SR 814.600
 [^256]: SR 814.610
