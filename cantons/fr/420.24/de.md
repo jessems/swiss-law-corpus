@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "420.24"
-title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
+title: "Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/6994/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.24/versions/8019/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "lexwork"
 ---
 
 420.24
 
-Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht
+Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht
 
-(LPR VWD)
+(LPR VWBD)
 
-vom 11.10.2011 (Fassung in Kraft getreten am 01.01.2022)
+vom 11.10.2011 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement gilt für das Lehrpersonal, das der Volkswirtschaftsdirektion (die Direktion) unterstellt ist und dem Gesetz über das Staatspersonal untersteht.
+<sup>1</sup> Dieses Reglement gilt für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion (die Direktion) unterstellt ist und dem Gesetz über das Staatspersonal untersteht.
 
 <sup>2</sup> Das Lehrpersonal der Fachhochschule Westschweiz//Freiburg (HES-SO//FR) und das Lehrpersonal, das beim Interprofessionellen Weiterbildungszentrum (IWZ) angestellt ist, unterstehen diesem Reglement nicht.
 
@@ -205,10 +205,10 @@ beschliesst:
 
 <sup>2</sup> Im Rahmen des an den Schulen erteilten Unterrichts verteilt sich die Arbeitszeit je nach Ausbildungsstufe, Unterrichtsart und Rahmenarbeitsbedingungen wie folgt auf die vier Arbeitsbereiche:
 
-- a) Unterricht: 80–85 %
-- b) Begleitung der Lernenden: 5–10 %
-- c) Schulleben: 5–10 %
-- d) Weiterbildung: 3–5 %
+- a) Unterricht:
+- b) Begleitung der Lernenden:
+- c) Schulleben:
+- d) Weiterbildung:
 
 ###### Art. 19 Pflichtenheft
 
@@ -552,13 +552,17 @@ beschliesst:
 | 30.11.2021 | Art. 14 Abs. 1, d) | aufgehoben | 01.01.2022 | 2021_159 |
 | 30.11.2021 | Art. 14 Abs. 1, e) | geändert | 01.01.2022 | 2021_159 |
 | 30.11.2021 | Art. 14 Abs. 3 | geändert | 01.01.2022 | 2021_159 |
+| 04.03.2022 | Erlasstitel | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.10.2011 | 01.09.2011 | 2011_098 |
+| Erlasstitel | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
+| Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
 | Art. 3 Abs. 1 | geändert | 29.06.2020 | 01.07.2020 | 2020_083 |
 | Art. 5 | geändert | 24.05.2016 | 01.05.2016 | 2016_077 |
