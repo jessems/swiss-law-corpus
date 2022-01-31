@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "de"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/6878/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat
 
 (NR)
 
-vom 07.10.1986 (Fassung in Kraft getreten am 01.09.2021)
+vom 07.10.1986 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 6 Haftpflichtversicherung (Art. 11 NG)
 
-<sup>1</sup> Ein Notar muss eine Haftpflichtversicherung über einen Mindestbetrag von 5 Millionen Franken abschliessen. Die Sicherheits- und Justizdirektion kann diesen Betrag der Entwicklung der Lebenshaltungskosten anpassen.
+<sup>1</sup> Ein Notar muss eine Haftpflichtversicherung über einen Mindestbetrag von 5 Millionen Franken abschliessen. Die Sicherheits-, Justiz- und Sportdirektion kann diesen Betrag der Entwicklung der Lebenshaltungskosten anpassen.
 
 <sup>2</sup> Die Versicherungsgesellschaft muss der Kommission die Auflösung dieser Haftpflichtversicherung und jede Verminderung der Versicherungssumme melden.
 
@@ -304,6 +304,7 @@ BL/AGS 1986 f 281 / d 288
 | 28.06.2016 | Art. 24 | geändert | 01.07.2016 | 2016_091 |
 | 28.06.2016 | Art. 28 | geändert | 01.07.2016 | 2016_091 |
 | 15.06.2021 | Art. 1 Abs. 1, b) | aufgehoben | 01.09.2021 | 2021_082 |
+| 25.02.2022 | Art. 6 Abs. 1 | geändert | 01.02.2022 | 2022_024 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -320,6 +321,7 @@ BL/AGS 1986 f 281 / d 288
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 6 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
+| Art. 6 Abs. 1 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 8 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 11 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 11a | eingefügt | 08.10.1991 | 01.11.1991 | BL/AGS 1991 f 541 / d 552 |
