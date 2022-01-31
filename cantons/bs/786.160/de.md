@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "786.160"
-title: "Verordnung über Abfallgebühren"
+title: "Verordnung über Abfallgebühren der Stadt Basel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/186300/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/240552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4155"
 format: "pdf"
 ---
@@ -13,87 +13,90 @@ format: "pdf"
 
 Abfallgebühren: Verordnung
 
-Verordnung über Abfallgebühren
-
+Verordnung über Abfallgebühren der Stadt Basel *
 1)
 
-Vom 11. Mai 1993 (Stand 1. Januar 2013)
+Vom 11. Mai 1993 (Stand 1. Februar 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Umweltschutzgesetz Basel-Stadt vom 13. März 1993 2) und das Gesetz über die
-Verwaltungsgebühren vom 9. März 1972 3), 4)
+Verwaltungsgebühren vom 9. März 1972 3), *
 beschliesst:
 
-I. Gebühren für die Kehrichtabfuhr der Stadt Basel
-1. Sackgebühren
+I. … *
+1. … *
 § 1
-Für die Beseitigung nicht verwertbarer Siedlungsabfälle gelangen in der Stadt Basel gebührenpflichtige Abfallsäcke zum Einsatz. 5)
+
+Kehricht *
+
+Für die Entsorgung von nicht verwertbaren Siedlungsabfällen gelangen gebührenpflichtige Abfallsäcke zum Einsatz. *
+1bis
+Für die Siedlungsabfälle Sperrgut, unbrennbare Abfälle und Asche gilt § 3. *
 2
 Es werden folgende Gebühren erhoben (einschliesslich Herstellungs- und Vertriebskosten sowie
-Mehrwertsteuer): 6)
+Mehrwertsteuer): *
 1
 
-Sackinhalt
+Sackvolumen (Liter)
 
 Gebühr pro Sack
 
-17 Liter
+10 *
 
-CHF 1.20
+Fr. 0.70 *
 
-35 Liter
+17 *
 
-CHF 2.30
+Fr. 1.20
 
-60 Liter
+35 *
 
-CHF 3.30
+Fr. 2.30 *
 
-Das Departement für Wirtschaft, Soziales und Umwelt legt die Wiederverkäuferrabatte fest. 7)
+60 *
+
+Fr. 3.30 *
+
+Das Departement für Wirtschaft, Soziales und Umwelt legt die Wiederverkäuferrabatte fest. *
 
 3
 
-2. Container
-§ 2
-Für die Entsorgung der Abfälle in Containern sind Gebühren für die Übergabe der Abfälle an die
-Kehrichtverwertungsanlage (KVA) Basel zu entrichten. Es gilt die Tarifstufe III gemäss § 2 des Gebührentarifs der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Ver brennung in der Kehrichtverwertungsanlage (KVA). 8)
-2
-Die Gebühren für die Sammlung von Abfällen in Containern werden in Form folgender Zuschläge zu
-den Gebühren gemäss Abs. 1 entrichtet: 9)
+§ 1a *
+
+Wertstoffe
+
+Für die Entsorgung von Wertstoffen können gebührenpflichtige Sammelsäcke eingesetzt werden.
+Es werden folgende Gebühren erhoben (einschliesslich Herstellungs- und Vertriebskosten sowie
+Mehrwertsteuer):
 1
+2
 
-Containerinhalt
+Wertstoff
 
-Zuschlag der Sammlung (exkl. MWSt.)
+Sammelsystem
 
-140 l
+Sackvolumen
 
-CHF 5
+Gebühr pro Sack
 
-240 l
+Rüst- und Speiseabfälle
 
-CHF 6
+Bioklappen
+
+10 Liter
+
+Fr. 0.55
+
+Für Grünabfälle mit Gebührenvignetten gilt § 4.
 
 1)
 
 2)
 3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der
 Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 95 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 1 Abs. 3; 2 Abs. 2; 3 Abs. 2; 5; 7 Abs. 2).
 SG 780.100.
 SG 153.800.
-Ingress in der Fassung des RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
-§ 1 Abs. 1 in der Fassung des RRB vom 10. 8. 2004 (wirksam seit 22. 8. 2004).
-§ 1 Abs. 2 in der Fassung des RRB vom 25. 11. 2008 (wirksam seit 1. 12. 2008, publiziert am 13. 12. 2008).
-§ 1 Abs. 3 in der Fassung des RRB vom 10. 8. 2004 (wirksam seit 22. 8. 2004).
-§ 2 Abs. 1 in der Fasssung des RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-§ 2 Abs. 2 in der Fassung des RRB vom 10. 3. 2009 (wirksam seit 15. 3. 2009).
 
 1
 
@@ -101,169 +104,1455 @@ Ingress in der Fassung des RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
 
 Abfallgebühren: Verordnung
 
-Containerinhalt
+2. … *
+§ 2
+
+Container *
+
+Für die Entsorgung von brennbaren Abfällen in Containern, die nach Gewicht abgerechnet werden,
+sind Gebühren für die Übergabe der Abfälle an die Kehrichtverwertungsanlage (KVA) Basel zu ent richten. Es gilt die Tarifstufe III gemäss § 2 des Gebührentarifs der IWB Industrielle Werke Basel
+betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage
+(KVA). *
+1bis
+Für die Entsorgung von Grünabfällen in Containern, die nach Gewicht abgerechnet werden, sind
+Gebühren für die Übergabe der Wertstoffe an die Kompostier- und Vergärungsanlage zu entrichten. *
+2
+Die Gebühren für die Sammlung von Abfällen in Containern werden in Form folgender Zuschläge zu
+den Gebühren gemäss Abs. 1 und 1bis entrichtet: *
+1
+
+Containervolumen (Liter)
 
 Zuschlag der Sammlung (exkl. MWSt.)
 
-350 l / 400 l
+bis 140 *
 
-CHF 9
+Fr. 5 *
 
-600 l
+bis 240 *
 
-CHF 13
+Fr. 6 *
 
-800 l
+bis 360 *
 
-CHF 15
+Fr. 9 *
 
-Die Gebühren für die Sammlung können vom Tiefbauamt dem Index des Schweizerischen Nutzfahr zeugverbandes (ASTAG) angepasst werden.
+bis 600 *
+
+Fr. 13 *
+
+bis und ab 770 *
+
+Fr. 15 *
+
+Es können nur Container berücksichtigt werden, die mit der Kammschüttung der bestehenden Kehrichtfahrzeuge kompatibel sind.
 3
-Die Gebühren für die Beseitigung von Abfällen in Containern mit deutlich geringerem Abfuhraufwand pro Behälter (z.B. mehrere Behälter zur Bereitstellung) können vom Tiefbauamt entsprechend
-dem Minderaufwand reduziert werden. 10)
-3. Sperrgut und Asche 11)
+Die Gebühren für die Beseitigung von Abfällen in Containern mit deutlich geringerem Abfuhraufwand pro Gebinde (z.B. mehrere Gebinde zur Bereitstellung) können vom Tiefbauamt entsprechend
+dem Minderaufwand reduziert werden. *
+3. … *
 § 3
-Die Gebühren für brennbares Sperrgut sind in Form von Sperrgutvignetten zu entrichten: 1 Vignette
-à CHF 4.50 pro 10 kg. Vorbehalten bleibt die Bezahlung mit Containergebühren nach § 2. 12)
+
+Sperrgut, Asche und unbrennbare Abfälle *
+
+Die Gebühren für die Abfuhr von brennbarem Sperrgut sind in Form von Gebührenvignetten zu entrichten. Vorbehalten bleibt die Abfuhr mit Containern nach § 2. *
+1bis
+Die Gebühren für Asche und Schlacke in Eimern sind in Form von Gebührenvignetten zu entrichten. *
+1ter
+Die Gebühren für die Abfuhr von unbrennbaren Abfällen sind in Form von Gebührenvignetten zu
+entrichten. *
 2
-Die Gebühren für Asche und Schlacke in Eimern sind in Form von Sperrgutvignetten zu entrichten: 1
-Vignette à CHF 4.50 pro Eimer (max. 35 l). 13)
-3
-Grössere Mengen können nach Gewicht entsorgt werden. Dafür gilt die Tarifstufe III gemäss § 2 des
-Gebührentarifs der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur
-Verbrennung in der Kehrichtverwertungsanlage (KVA) zuzüglich des Aufwands für Sammlung und
-Transport. 14)
-4
-Das Departement für Wirtschaft, Soziales und Umwelt kann pro Haushalt und Jahr bis zu zwei Gratis-Sperrgutvignetten abgeben. 15)
+Es werden Gebühren nach Abs. 2bis bis 2quater erhoben (einschliesslich Herstellungs- und Vertriebskosten sowie Mehrwertsteuer). *
+2bis
+Sperrgut. Maximal 20 kg. *
 1
 
-II. Gebühren für die Grünabfuhr der Stadt Basel
-§ 4 16)
-1
+Gewicht
 
-Die Gebühren für die Abfuhr kompostierbarer Abfälle sind in Form folgender Grünabfuhrstreifen zu
-entrichten, soweit sie nicht nach Gewicht nach § 2 Abs. 1 und 2 17) eintrichtet werden:
+Anzahl Gebührenvignetten
 
-a) Bereitstellung in Bündeln oder offenen Behältern
+pro 10 kg
 
-b) Bereitstellung in Containern
+1 zu Fr. 4.50
 
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
+2ter
 
-Masse und Inhalt
+Asche. Maximal 35 Liter. *
 
-Grünabfuhrvignetten à CHF 3
+Einheit
 
-bis 200 × 50 cm oder 60 l
+Anzahl Gebührenvignetten
 
-1
+pro Eimer
 
-bis 200 × 100 cm oder 120 l
+1 zu Fr. 4.50
 
-2
+2quater
 
-Containerinhalt
+Unbrennbare Abfälle. Maximal 20 kg. *
 
-Grünabfuhrvignetten à CHF 14
+Gewicht
 
-bis 350 l
+Anzahl Gebührenvignetten
 
-1
+pro 10 kg
 
-bis 600 l
+1 zu Fr. 4.50
 
 2
-
-bis 800 l
-
-3
-
-§ 2 Abs. 3 in der Fassung des RRB vom 10. 3. 2009 (wirksam seit 15. 3. 2009).
-§ 3 Titel in der Fassung des RRB vom 16. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 3 Abs. 1 in der Fassung des RRB vom 16. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 3 Abs. 2 in der Fassung des RRB vom 16. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 3 Abs. 3 in der Fassung des RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-§ 3 Abs. 4 in der Fassung des RRB vom 16. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 4 in der Fassung des RRB vom 25. 11. 2008 (wirksam seit 1. 12. 2008, publiziert am 13. 12. 2008).
-§ 4 Einleitungssatz: Verweis redaktionell berichtigt.
-
-2
-
-Abfallgebühren: Verordnung
 
 786.160
 
-§ 5 18)
-Das Amt für Umwelt und Energie kann für die Bezahlung der Entsorgung in bar oder auf Rechnung
-eine Bearbeitungsgebühr von CHF 5 einfordern. Bei grösseren Aufwendungen kann diese Gebühr verdoppelt werden.
-1
+Abfallgebühren: Verordnung
 
-III. Gebühren der Kehrichtverbrennungsanlagen
-§ 6 19)
-§ 6a 20)
-§ 6b 21)
-§ 6c 22)
-§ 6d 23)
-
-IV. Gebühr bei Widerhandlungen 24)
-§ 7 25)
-Die Gebühr für die Ermittlung des Verursachers und die Entsorgung nicht ordnungsgemäss bereitgestellten Abfalls beträgt CHF 200.
-2
-Die Gebühr für Beanstandungen, Mahnungen oder Verwarnungen an Verursacher von unzeitig bereitgestellten Abfallsäcken und Containern beträgt CHF 100.
+…*
+Das Departement für Wirtschaft, Soziales und Umwelt kann pro Haushalt und Jahr bis zu zwei Gratis-Sperrgutvignetten abgeben. *
 3
-Das Amt für Umwelt und Energie kann in begründeten Fällen die Gebühr reduzieren.
-1
-
-V. Mahngebühren 26)
-§ 8 27)
-Die Zahlungsfrist von Gebühren beträgt 30 Tage.
-Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
-3
-Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
-Diese betragen:
-a)
-erste Mahnung
-gratis
-b) Mahngebühren ab zweiter Mahnung
-je CHF 40
-c)
-Umtriebsgebühr für Inkassomassnahmen
-CHF 50
-1
-2
-
-Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
 4
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
-18)
-19)
-20)
-21)
-22)
-23)
-24)
-25)
-26)
-27)
+II. … *
+§ 4
 
-§ 5 eingefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999); dadurch wurde der bisherige § 5 zu § 6.
-§ 6 (früher § 5. Siehe auch die Fussnote zu § 5) aufgehoben durch RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-§ 6a (eingefügt durch RRB vom 6. 7. 2004) aufgehoben durch RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-§ 6b (eingefügt durch RRB vom 6. 7. 2004) aufgehoben durch RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-§ 6c (eingefügt durch RRB vom 29. 11. 2005) aufgehoben durch RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-§ 6d (eingefügt durch RRB vom 26. 8. 2008) aufgehoben durch RRB vom 3. 7. 2012 (wirksam seit 1. 1. 2013).
-Abschn. IV beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
-§ 7 beigefügt durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999); Abs. 2 eingefügt durch RRB vom 24. 8. 2010 (wirksam seit 1. 10. 2010);
-dadurch wurde der bisherige Abs. 2 zu Abs. 3.
-Abschn. V mit § 8 eingefügt durch RRB vom 5. 8. 2003 (wirksam seit 10. 8. 2003);
-§ 8 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+Grünabfuhr *
 
+Für die Entsorgung von Grünabfällen werden Gebührenvignetten verwendet, soweit die Grünabfälle
+nicht in Containern nach Gewicht nach § 2 Abs. 1 und 2 entsorgt werden. *
+1
+
+a) Bereitstellung in Bündeln oder offenen Behältern *
+
+…
+
+…
+
+*
+
+…
+
+…
+
+*
+
+…
+
+…
+
+b) Bereitstellung in Containern *
+
+…
+
+…
+
+*
+
+…
+
+…
+
+*
+
+…
+
+…
+
+*
+
+…
+
+…
+
+Es werden Gebühren nach Abs. 3 bis 5 erhoben (einschliesslich Herstellungs- und Vertriebskosten
+sowie Mehrwertsteuer). *
 3
+Bereitstellung in Bündeln. Gewicht maximal 20 kg. *
+2
+
+4
+
+5
+
+Masse Länge x Umfang (cm)
+
+Anzahl Gebührenvignetten
+
+bis 200 x 50
+
+1 zu Fr. 3
+
+bis 200 x 100
+
+2 zu Fr. 3
+
+Bereitstellung in Behältern/Tragtaschen. Gewicht maximal 20 kg. *
+Volumen (Liter)
+
+Anzahl Gebührenvignetten
+
+bis 60
+
+1 zu Fr. 3
+
+bis 120
+
+2 zu Fr. 3
+
+bis 180
+
+3 zu Fr. 3
+
+Bereitstellung in Containern *
+Volumen (Liter)
+
+Anzahl Gebührenvignetten
+
+bis 140
+
+2 zu Fr. 3
+
+bis 240
+
+3 zu Fr. 3
+
+bis 360
+
+1 zu Fr. 14
+
+bis 800
+
+2 zu Fr. 14
+
+§ 5*
+1
+
+…*
+
+III. … *
+§ 6*
+
+…
+3
+
+Abfallgebühren: Verordnung
+
+§ 6a *
+
+…
+
+§ 6b *
+
+…
+
+§ 6c *
+
+…
+
+§ 6d *
+
+…
+
+786.160
+
+IV. … *
+§ 7*
+
+…
+
+V. … *
+§ 8*
+
+…
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam.
+
+4
+
+786.160
+
+Abfallgebühren: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+11.05.1993 01.07.1993
+
+Erlass
+
+Erstfassung
+
+KB 26.05.1993
+
+30.11.1993 01.01.1994
+
+Ingress
+
+geändert
+
+-
+
+15.12.1998 01.01.1999
+
+§5
+
+totalrevidiert
+
+-
+
+10.08.2004 22.08.2004
+
+§ 1 Abs. 3
+
+geändert
+
+-
+
+25.11.2008 01.12.2008
+
+§ 1 Abs. 2
+
+geändert
+
+-
+
+16.11.2010 01.01.2011
+
+§ 3 Abs. 4
+
+geändert
+
+-
+
+03.07.2012 01.01.2013
+
+§6
+
+aufgehoben
+
+-
+
+03.07.2012 01.01.2013
+
+§ 6a
+
+aufgehoben
+
+-
+
+03.07.2012 01.01.2013
+
+§ 6b
+
+aufgehoben
+
+-
+
+03.07.2012 01.01.2013
+
+§ 6c
+
+aufgehoben
+
+-
+
+03.07.2012 01.01.2013
+
+§ 6d
+
+aufgehoben
+
+-
+
+11.01.2022 01.02.2022
+
+Erlasstitel
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel I.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel 1.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§1
+
+Titel geändert KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 1
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 1
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 2, Tabelle, "10"
+
+11.01.2022 01.02.2022
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+eingefügt
+
+KB 15.01.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "10" / "Gebühr pro Sack"
+
+geändert
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "17"
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 2, Tabelle, "35"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 2, Tabelle, "35" / "Gebühr pro Sack"
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 2, Tabelle, "60"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 1 Abs. 2, Tabelle, "60" / "Gebühr pro Sack"
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 1a
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel 2.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§2
+
+Titel geändert KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 1
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 1
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2
+
+11.01.2022 01.02.2022
+
+bis
+
+geändert
+
+KB 15.01.2022
+
+eingefügt
+
+KB 15.01.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 140"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 140" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 240"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 240" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 360"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 360" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 600"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis 600" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis und ab 770"
+
+umbenannt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 2 Abs. 2, Tabelle, "bis und ab 770" / "Zuschlag der Sammlung (exkl.
+
+geändert
+
+KB 15.01.2022
+
+bis
+
+MWSt.)"
+11.01.2022 01.02.2022
+
+§ 2 Abs. 3
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel 3.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§3
+
+Titel geändert KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 1
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 1
+
+bis
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 1ter
+
+eingefügt
+
+KB 15.01.2022
+
+5
+
+786.160
+
+Abfallgebühren: Verordnung
+Beschluss
+
+Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 2
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 2bis
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 2
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 2quater
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 3 Abs. 3
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel II.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§4
+
+Titel geändert KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1
+
+geändert
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, "a) Bereitstellung in Bündeln oder offenen Behältern"
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, "b) Bereitstellung in Containern"
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 2
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 3
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 4
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 4 Abs. 5
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§ 5 Abs. 1
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel III.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel IV.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§7
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+Titel V.
+
+aufgehoben
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+§8
+
+aufgehoben
+
+KB 15.01.2022
+
+ter
+
+6
+
+786.160
+
+Abfallgebühren: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten Änderung
+
+Fundstelle
+
+Erlass
+
+11.05.1993 01.07.1993
+
+Erstfassung
+
+KB 26.05.1993
+
+Erlasstitel
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+Ingress
+
+30.11.1993 01.01.1994
+
+geändert
+
+-
+
+Titel I.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+Titel 1.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§1
+
+11.01.2022 01.02.2022
+
+Titel geändert KB 15.01.2022
+
+§ 1 Abs. 1
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 1 Abs. 1bis
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 1 Abs. 2
+
+25.11.2008 01.12.2008
+
+geändert
+
+-
+
+§ 1 Abs. 2, Tabelle, "10"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "10" / "Gebühr pro Sack"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "17"
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "35"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "35" / "Gebühr pro Sack"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "60"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 1 Abs. 2, Tabelle, "60" / "Gebühr pro Sack"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 1 Abs. 3
+
+10.08.2004 22.08.2004
+
+geändert
+
+-
+
+§ 1a
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+Titel 2.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§2
+
+11.01.2022 01.02.2022
+
+Titel geändert KB 15.01.2022
+
+§ 2 Abs. 1
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 1bis
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 2 Abs. 2
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 140"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 140" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 240"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 240" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 360"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 360" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 600"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis 600" / "Zuschlag der Sammlung (exkl. MWSt.)"
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis und ab 770"
+
+11.01.2022 01.02.2022
+
+umbenannt
+
+KB 15.01.2022
+
+§ 2 Abs. 2, Tabelle, "bis und ab 770" / "Zuschlag der Sammlung (exkl.
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 2 Abs. 3
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+Titel 3.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§3
+
+11.01.2022 01.02.2022
+
+Titel geändert KB 15.01.2022
+
+§ 3 Abs. 1
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 3 Abs. 1bis
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 3 Abs. 1
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+bis
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 3 Abs. 2ter
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 3 Abs. 2
+
+MWSt.)"
+
+ter
+
+§ 3 Abs. 2
+§ 3 Abs. 2
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 3 Abs. 3
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 3 Abs. 4
+
+16.11.2010 01.01.2011
+
+geändert
+
+-
+
+Titel II.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+quater
+
+7
+
+786.160
+
+Abfallgebühren: Verordnung
+Element
+
+Beschluss
+
+Inkrafttreten Änderung
+
+Fundstelle
+
+§4
+
+11.01.2022 01.02.2022
+
+Titel geändert KB 15.01.2022
+
+§ 4 Abs. 1
+
+11.01.2022 01.02.2022
+
+geändert
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, "a) Bereitstellung in Bündeln oder offenen Behältern"
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, "b) Bereitstellung in Containern"
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 1, Tabelle, ""
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§ 4 Abs. 2
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 4 Abs. 3
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 4 Abs. 4
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§ 4 Abs. 5
+
+11.01.2022 01.02.2022
+
+eingefügt
+
+KB 15.01.2022
+
+§5
+
+15.12.1998 01.01.1999
+
+totalrevidiert
+
+-
+
+§ 5 Abs. 1
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+Titel III.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§6
+
+03.07.2012 01.01.2013
+
+aufgehoben
+
+-
+
+§ 6a
+
+03.07.2012 01.01.2013
+
+aufgehoben
+
+-
+
+§ 6b
+
+03.07.2012 01.01.2013
+
+aufgehoben
+
+-
+
+§ 6c
+
+03.07.2012 01.01.2013
+
+aufgehoben
+
+-
+
+§ 6d
+
+03.07.2012 01.01.2013
+
+aufgehoben
+
+-
+
+Titel IV.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§7
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+Titel V.
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+§8
+
+11.01.2022 01.02.2022
+
+aufgehoben
+
+KB 15.01.2022
+
+8
