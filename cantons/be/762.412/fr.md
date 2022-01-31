@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.412"
 title: "Verordnung über das Angebot im öffentlichen Verkehr"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209987/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/253649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20225"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'offre de transports publics (OOT)
-du 10.09.1997 (état au 01.11.2021)
+du 10.09.1997 (état au 01.02.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 5e alinéa et 15 de la loi du 16 septembre 1993 sur les transports publics1),
@@ -23,8 +23,7 @@ sur proposition de la Direction des travaux publics, des transports et de l'éne
 arrête:
 
 1 Dispositions générales
-Art. 1
-Objet
+Art. 1 Objet
 1
 La présente ordonnance a pour objet
 a
@@ -34,11 +33,10 @@ d'offre de transports publics,
 b * de définir le cadre des conventions d'offre et de prestations entre le canton et les entreprises de transport et
 c * de fixer les taux d’utilisation et de couverture des coûts au sens de l’article
 7, 1er et 2e alinéas de la loi sur les transports publics.
-Art. 2
-Champ d'application
+Art. 2 Champ d'application
 1
 La présente ordonnance définit l’offre de transports publics non touristiques
-qui doit être indemnisée par le canton conformément à l’article 28 de la loi fé dérale du 20 mars 2009 sur le transport de voyageurs (LTV) 2) et aux articles 3
+qui doit être indemnisée par le canton conformément à l’article 28 de la loi fédérale du 20 mars 2009 sur le transport de voyageurs (LTV) 2) et aux articles 3
 et 4 de la loi sur les transports publics. *
 2
 
@@ -57,10 +55,9 @@ RS 745.1
 2
 
 2 Desserte
-Art. 3
-Principes de desserte
+Art. 3 Principes de desserte
 1
-Les agglomérations d'un seul tenant au sens de l'article 5, 2 e alinéa de l’ordonnance fédérale du 4 novembre 2009 sur le transport de voyageurs (OTV) 1)
+Les agglomérations d'un seul tenant au sens de l'article 5, 2 e alinéa de l’ordonnance fédérale du 4 novembre 2009 sur le transport de voyageurs (OTV) 3)
 sont en règle générale desservies par un arrêt au minimum si elles comptent
 au moins 300 habitants et habitantes permanents, emplois ou postes d'apprentissage, la part des habitants et habitantes permanents ne devant toutefois pas
 être inférieure à 100. Il sera tenu compte des zones constructibles non encore
@@ -80,8 +77,7 @@ montagne selon le plan directeur cantonal. *
 
 Les équipements de loisirs peuvent être pris en compte dans le cadre du 2 e
 alinéa.
-Art. 4
-Qualité de la desserte
+Art. 4 Qualité de la desserte
 1
 Lorsque la fonction de desserte est donnée, la distance à vol d'oiseau entre le
 domicile, le lieu de travail ou de formation et l'arrêt ne doit pas, sous réserve de
@@ -89,18 +85,18 @@ conditions topographiques particulières, dépasser
 a
 
 400 m pour les lignes dont les départs à partir des stations sont pondérés
-par les facteurs 1 à 1,5 (desserte capillaire, art. 5, 1er alinéa OPCTP2));
+par les facteurs 1 à 1,5 (desserte capillaire, art. 5, 1er alinéa OPCTP4));
 b
 750 m pour les lignes dont les départs à partir des stations sont pondérés
-par les facteurs 2 à 4 (desserte de base, art. 5, 1 er alinéa OPCTP3)).
+par les facteurs 2 à 4 (desserte de base, art. 5, 1er alinéa OPCTP5)).
 2
 Des formes d'exploitation non conventionnelles au sens de l'article 14
 peuvent être étudiées en faveur des zones où il n'y a pas de mouvements de
 trafic groupés et où la demande de transport est faible.
 
-1)
-2)
 3)
+4)
+5)
 
 RS 745.11
 RSB 762.415
@@ -110,8 +106,7 @@ RSB 762.415
 
 762.412
 
-Art. 5
-Niveaux d'offre
+Art. 5 Niveaux d'offre
 1
 L’exploitation de ligne distingue quatre niveaux d’offre: *
 a
@@ -129,8 +124,7 @@ d
 offre de niveau 4 à cadence semi-horaire au moins dans les agglomérations étendues à forte concentration de population et d'emplois, comprenant 40 allers retours quotidiens et plus.
 2–3
 …*
-Art. 5a *
-Commande et indemnisation de l'offre de nuit
+Art. 5a * Commande et indemnisation de l'offre de nuit
 1
 Les courses qui arrivent au lieu de destination avant 5 h 30 et celles qui
 quittent ce lieu après 1 h 00 ne seront, en règle générale, ni commandées ni indemnisées par le canton. Fait exception l'offre de nuit au sens de l'alinéa 2.
@@ -141,8 +135,7 @@ comprend en particulier les courses pendant les nuits de vendredi à samedi et
 de samedi à dimanche entre 1 h 00 et 5 h 30.
 
 3 Principes d'offre
-Art. 6
-Elaboration de l'offre et de l'horaire
+Art. 6 Elaboration de l'offre et de l'horaire
 1
 L'offre de transports publics constitue un système global qu'il convient d'optimiser.
 2
@@ -155,10 +148,10 @@ Il y a lieu d'harmoniser les différentes offres pour créer ou améliorer les
 chaînes de transport.
 4
 
-Il convient d’éviter les dessertes multiples au sens de l’article 6, 1 er alinéa,
+Il convient d’éviter les dessertes multiples au sens de l’article 6, 1er alinéa,
 lettre b de l’ordonnance fédérale du 11 novembre 2009 sur l’indemnisation du
-trafic régional de voyageurs (OITRV)1). *
-1)
+trafic régional de voyageurs (OITRV)6). *
+6)
 
 RS 745.16
 
@@ -181,8 +174,7 @@ d * centres des niveaux 1 à 3 selon le plan directeur du canton accessibles
 en utilisant en principe au maximum une seule correspondance.
 6
 Les véhicules doivent être mis en service en fonction de la demande en tenant compte de critères écologiques et économiques.
-Art. 7
-Prestations des entreprises de transport
+Art. 7 Prestations des entreprises de transport
 1
 Il appartient en particulier aux entreprises de transport
 a
@@ -213,8 +205,7 @@ et de les exploiter, notamment les infrastructures telles que les points de
 vente et d'information, les possibilités de restauration dans les gares et
 dans les trains, les possibilités de transport de bicyclettes et autres services du même ordre.
 
-Art. 8
-Tarifs
+Art. 8 Tarifs
 1
 Les entreprises de transport fixent leurs tarifs. Les tarifs ainsi que les réseaux
 de vente et de distribution doivent, autant que possible, être les mêmes sur
@@ -232,9 +223,7 @@ pertes de recettes qui résultent de l'harmonisation des tarifs dans les communa
 3
 
 Le canton et les entreprises de transport s'efforcent de proposer des tarifs tenant compte des réalités sociales et conformes au marché.
-Art. 9
-
-Procédure de commande et conventions d'offre et de prestations *
+Art. 9 Procédure de commande et conventions d'offre et de prestations *
 1
 L'Office des transports publics et de la coordination des transports passe
 avec les entreprises de transport des conventions d'offre et de prestations qui
@@ -254,8 +243,8 @@ l'opportunité au sens de l'article 12,
 c
 le respect des principes d'offre.
 4
-Il rejette les offres s’il existe des motifs d’exclusion au sens de l’article 24 de
-l’ordonnance du 16 octobre 2002 sur les marchés publics (OCMP) 1). *
+Il rejette les offres s’il existe des motifs d’exclusion au sens de l’article 44 de
+l’accord intercantonal du 15 novembre 2019 sur les marchés publics (AIMP)7). *
 5
 
 Les entreprises de transport transmettent à l'Office des transports publics et
@@ -263,25 +252,24 @@ de la coordination des transports leurs offres pour la nouvelle période d'offre
 dans les délais fixés par l'Office fédéral des transports. *
 6
 
-1)
-
 …*
 
-RSB 731.21
-
-762.412
-
-6
-
 4 Evaluation de l'efficacité de la gestion et examen de l'opportunité
-Art. 10
-Objectifs
+Art. 10 Objectifs
 1
 Les entreprises de transport exploitent les lignes fixées par le Grand Conseil
 de telle manière que le taux d'utilisation exprimé en nombre de personnes par
 course et le taux de couverture des coûts de toute une ligne (ou d'un groupe de
 lignes géré comme un tout) respectent les objectifs figurant aux tableaux 1 et
 2: *
+7)
+
+RSB 731.2-1
+
+762.412
+
+6
+
 1a
 
 Tableau 1 (taux d'utilisation moyen exprimé en nombre de personnes par
@@ -369,21 +357,27 @@ Taux de couverture des coûts, objectifs
 
 Pour les minibus, l'objectif visé est un taux de couverture des coûts réduit de
 dix pour cent.
-
-7
 2
-
-762.412
-Les catégories de bus sont définies comme ci-après: *
 
 a
 
-Les minibus sont des véhicules d’un poids total de cinq tonnes au maximum (catégorie M2 au sens de l’art. 12, 1 er al., lit. b de l’ordonnance fédérale du 19 juin 1995 concernant les exigences techniques requises pour
-les véhicules routiers [OETV]1));
 b
+
+8)
+
+Les catégories de bus sont définies comme ci-après: *
+Les minibus sont des véhicules d’un poids total de cinq tonnes au maximum (catégorie M2 au sens de l’art. 12, 1 er al., lit. b de l’ordonnance fédérale du 19 juin 1995 concernant les exigences techniques requises pour
+les véhicules routiers [OETV]8));
 Les midibus et bus standard sont des véhicules d’un poids total de plus
 de cinq tonnes et d’une longueur de 13 mètres au maximum;
+RS 741.41
+
+7
+
+762.412
+
 c
+
 Les bus articulés et les mégabus sont des véhicules d’une longueur supérieure à 13 mètres.
 3
 Les objectifs du niveau d'offre 1 s'appliquent aux lignes de l'offre de nuit. *
@@ -391,8 +385,7 @@ Les objectifs du niveau d'offre 1 s'appliquent aux lignes de l'offre de nuit. *
 
 …*
 
-Art. 11
-Exigences minimales
+Art. 11 Exigences minimales
 1
 Les offres qui n'atteignent pas non plus les exigences minimales figurant aux
 tableaux 3 et 4 doivent faire l'objet d'un examen approfondi de leur opportunité
@@ -463,14 +456,6 @@ Les objectifs du niveau d'offre 1 s’appliquent aux lignes de l'offre de nuit.
 
 Tableau 4 (taux de couverture des coûts, exigences minimales): *
 
-1)
-
-RS 741.41
-
-762.412
-
-8
-
 Niveau d'offre
 
 Taux minimal de couverture des coûts
@@ -491,6 +476,10 @@ Taux minimal de couverture des coûts
 
 30%
 
+762.412
+
+8
+
 Pour les minibus, un taux minimal de couverture réduit de cinq pour cent s'applique. Pour les lignes de l’offre de nuit, un taux minimal de couverture de dix
 pour cent s'applique.
 2
@@ -507,8 +496,7 @@ de mode d'exploitation, y compris les formes d'exploitation non conventionnelles
 
 L'Office des transports publics et de la coordination des transports examine
 les propositions des entreprises de transport en collaboration avec les conférences régionales des transports concernées et, éventuellement, avec les communes. Il peut proposer de nouvelles solutions. *
-Art. 12
-Opportunité
+Art. 12 Opportunité
 1
 Les lignes qui ne satisfont pas aux exigences minimales des tableaux 3 et 4
 sont opportunes si elles remplissent les conditions minimales en vertu de l’article 7, 2e alinéa OITRV. Des lignes peuvent en outre être considérées comme
@@ -523,13 +511,7 @@ c* …
 d
 leur suppression ne permet pas, compte tenu des conséquences sur
 d'autres lignes, de réaliser une économie nette effective.
-
-9
-
-762.412
-
-Art. 13
-Décisions sur les modifications fondamentales
+Art. 13 Décisions sur les modifications fondamentales
 1
 L'Office des transports publics et de la coordination des transports soumet,
 pour décision, à l'organe compétent, les propositions de modifications fondamentales corrigées (art. 11, 4e al.). *
@@ -537,8 +519,11 @@ pour décision, à l'organe compétent, les propositions de modifications fondam
 
 …*
 
-Art. 14
-Solutions particulières
+9
+
+762.412
+
+Art. 14 Solutions particulières
 1
 Il est possible, dans le cadre du niveau d'offre 1 au sens de l'article 5, de remplacer une exploitation en trafic de ligne par des modes d'exploitation non
 conventionnels tels que les bus sur appel ou les «Bürgerbusse» (bus exploités
@@ -554,8 +539,7 @@ Il est possible, à cette fin, d'exiger une subvention supplémentaire de la par
 de la commune afin de couvrir les coûts d'exploitation (art. 12, 4 e al. de la loi
 sur les transports publics) ou de convenir d'une indemnité forfaitaire (art. 7, 8e
 al. OITRV). *
-Art. 15
-Exploitations pilotes
+Art. 15 Exploitations pilotes
 1
 De nouvelles offres ne faisant pas partie de l’arrêté sur l’offre du Grand
 Conseil sont introduites, dans un premier temps, à titre d’exploitations pilotes
@@ -576,28 +560,25 @@ et à la couverture des coûts au sens de l'article 11 seront atteintes.
 Le canton peut participer aux coûts d'exploitation jusqu'à hauteur d'un tiers.
 Les autres coûts seront financés par le produit des transports et par des contributions des communes ou de tiers. *
 3
+4
 
 …*
-
-762.412
-
-10
-
-4
 
 Les offres qui ont été révisées à la suite d'une réorganisation de l'exploitation
 (chemin de fer/autobus), qui permettent au canton de réaliser des économies
 ou qui répondent à un intérêt supérieur du canton, seront financées en vertu
 des articles 6 et 12, 1er alinéa de la loi sur les transports publics. *
 
+762.412
+
+10
+
 5 Dispositions transitoires et finales
-Art. 16
-Modification d'un acte législatif
+Art. 16 Modification d'un acte législatif
 1
 L'ordonnance du 23 août 1995 sur la participation des communes aux coûts
-des transports publics est modifiée comme suit1).
-Art. 17
-Dispositions transitoires
+des transports publics est modifiée comme suit9).
+Art. 17 Dispositions transitoires
 1
 Les dispositions de la présente ordonnance s'appliquent à partir de la période
 d'horaire 1998-1999.
@@ -613,14 +594,13 @@ base des dispositions d'exécution de la loi fédérale sur les chemins de fer o
 pour autant qu'un complément aux prescriptions fédérales soit nécessaire et
 admis, sur la base d'instructions édictées par la Direction des travaux publics,
 des transports et de l'énergie.
-Art. 18
-Entrée en vigueur
+Art. 18 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er novembre 1997.
 
 Berne, le 10 septembre 1997
 
-1)
+9)
 
 RSB 762.415
 
@@ -899,6 +879,7 @@ Entrée en vigueur
 22.09.2021
 22.09.2021
 22.09.2021
+17.11.2021
 
 01.11.2021
 01.11.2021
@@ -908,6 +889,7 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 01.11.2021
+01.02.2022
 
 Elément
 
@@ -942,6 +924,7 @@ Art. 13 al. 2
 Art. 15 al. 2
 Art. 15 al. 3
 Art. 15 al. 4
+Art. 9 al. 4
 
 modifié
 modifié
@@ -985,6 +968,7 @@ abrogé
 modifié
 abrogé
 modifié
+modifié
 
 21-078
 21-078
@@ -994,6 +978,7 @@ modifié
 21-078
 21-078
 21-078
+21-111
 
 13
 
@@ -1037,6 +1022,7 @@ Référence ROB
 21.12.2011
 21.12.2011
 22.09.2021
+17.11.2021
 21.12.2011
 29.10.2014
 22.09.2021
@@ -1075,6 +1061,7 @@ Entrée en vigueur
 01.03.2012
 01.03.2012
 01.11.2021
+01.02.2022
 01.03.2012
 01.01.2015
 01.11.2021
@@ -1112,6 +1099,7 @@ Art. 9 al. 3
 Art. 9 al. 3, a
 Art. 9 al. 4
 Art. 9 al. 4
+Art. 9 al. 4
 Art. 9 al. 5
 Art. 9 al. 5
 Art. 9 al. 5
@@ -1122,7 +1110,6 @@ Art. 10 al. 1a, Tableau, "2 Midibus
 et bus standard,
 téléphérique"
 Art. 10 al. 1b
-Art. 10 al. 2
 
 première version
 modifié
@@ -1144,6 +1131,7 @@ modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1190,6 +1178,7 @@ renommé
 12-13
 12-13
 21-078
+21-111
 12-13
 14-100
 21-078
@@ -1199,15 +1188,11 @@ renommé
 21-078
 
 21.12.2011
-21.12.2011
 
-01.03.2012
 01.03.2012
 
 modifié
-modifié
 
-12-13
 12-13
 
 762.412
@@ -1222,6 +1207,7 @@ Modification
 
 Référence ROB
 
+21.12.2011
 22.09.2021
 22.09.2021
 29.10.2014
@@ -1233,6 +1219,7 @@ Référence ROB
 22.09.2021
 
 Entrée en vigueur
+01.03.2012
 01.11.2021
 01.11.2021
 01.01.2015
@@ -1243,6 +1230,7 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 
+Art. 10 al. 2
 Art. 10 al. 3
 Art. 10 al. 4
 Art. 10 al. 5
@@ -1273,6 +1261,7 @@ Art. 15 al. 4
 Art. 15 al. 4
 
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -1282,6 +1271,7 @@ modifié
 modifié
 renommé
 
+12-13
 21-078
 21-078
 14-100
