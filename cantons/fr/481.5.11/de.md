@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "481.5.11"
 title: "Reglement des Museums für Kunst und Geschichte"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/21358/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260209/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4874"
 format: "pdf"
 ---
 
 481.5.11
 Reglement des Museums für Kunst und Geschichte
-vom 02.02.1993 (Fassung in Kraft getreten am 01.10.2014)
+vom 02.02.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen Institutionen des Staates (KISG);
@@ -34,8 +34,7 @@ Er kann durch einen stellvertretenden Direktor in seinen Aufgaben unterstützt w
 3
 Er bereitet die Geschäfte vor, welche die Kommission zu behandeln hat.
 4
-Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die
-EKSD) angestellt; er untersteht dem Amt für Kultur.
+Der Direktor wird von der Direktion für Bildung und kulturelle Angelegenheiten (die BKAD) angestellt; er untersteht dem Amt für Kultur.
 Art. 2
 Kommission – Zusammensetzung
 1
@@ -78,7 +77,7 @@ h) zum Entwurf des Voranschlages, zur Rechnung und zum Tätigkeitsbericht der In
 Art. 4
 Kommission – Sitzungen
 1
-Die Kommission tagt mindestens zweimal pro Jahr und sooft es der Präsident für nötig erachtet. Sie muss einberufen werden, wenn die EKSD oder
+Die Kommission tagt mindestens zweimal pro Jahr und sooft es der Präsident für nötig erachtet. Sie muss einberufen werden, wenn die BKAD oder
 drei Mitglieder dies verlangen.
 2
 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -93,7 +92,7 @@ Kommission – Büro
 1
 Das Büro der Kommission setzt sich aus dem Präsidenten, dem Vizepräsidenten und einem weiteren Kommissionsmitglied zusammen, welches die
 Kommission selbst bezeichnet. Der Direktor des Museums und der Vertreter
-der EKSD können mit beratender Stimme an den Sitzungen teilnehmen.
+der BKAD können mit beratender Stimme an den Sitzungen teilnehmen.
 
 2
 
@@ -104,7 +103,10 @@ Museum für Kunst und Geschichte – R
 Das Büro prüft die von der Kommission zu behandelnden Geschäfte im voraus und stellt ihr Anträge.
 2
 
-2 Sammlungen, Käufe und Bestellungen von Kulturgütern
+2
+
+Sammlungen, Käufe und Bestellungen von Kulturgütern
+
 Art. 6
 Kunstsammlungen des Staates
 1
@@ -114,7 +116,7 @@ Staat gehören und künstlerischen oder geschichtlichen Charakter haben.
 Es sorgt für den Unterhalt, die Restaurierung, die Aufbewahrung und die
 geeignete Ausstellungsweise.
 3
-Es erlässt Richtlinien über die Sicherheit von nicht im Museum untergebrachten beweglichen Sachen. Die Richtlinien werden der EKSD zur Genehmigung vorgelegt.
+Es erlässt Richtlinien über die Sicherheit von nicht im Museum untergebrachten beweglichen Sachen. Die Richtlinien werden der BKAD zur Genehmigung vorgelegt.
 Art. 7
 Beschränkungen des Zugangs zu den Sammlungen
 1
@@ -123,11 +125,14 @@ Art. 8
 Käufe und Bestellungen von Kulturgütern
 1
 Der Direktor entscheidet über den Kauf oder die Bestellung eines Kulturgutes. Die Bestimmungen des Finanzgesetzes und dessen Ausführungsbestimmungen bleiben vorbehalten.
-3 Tausch, Veräusserung, Ausleihe und Hinterlegung von Sammlungen
+3
+
+Tausch, Veräusserung, Ausleihe und Hinterlegung von Sammlungen
+
 Art. 9
 Entscheidungsorgane
 1
-Die EKSD entscheidet über jeden Tausch oder jede Veräusserung eines
+Die BKAD entscheidet über jeden Tausch oder jede Veräusserung eines
 Kulturgutes aus den Sammlungen des Museums.
 2
 Der Direktor entscheidet über jede Ausleihe oder jede Hinterlegung eines
@@ -136,7 +141,8 @@ Kulturgutes aus den Sammlungen des Museums.
 Der Vertrag nennt die Auflagen und Bedingungen, die mit der Ausleihe, der
 Hinterlegung oder dem Tausch verbunden sind.
 4
-Die EKSD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger
+Die BKAD und der Direktor können solche Geschäfte aus Gründen des
+Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger
 oder des Museumsbetriebs beschränken oder verweigern.
 
 3
@@ -152,7 +158,7 @@ Ausstellungen und andere Veranstaltungen
 Art. 10
 Ausstellungen – Öffnungszeiten
 1
-Die Ausstellungen sind der Öffentlichkeit während den von der EKSD auf
+Die Ausstellungen sind der Öffentlichkeit während den von der BKAD auf
 Vorschlag des Direktors festgelegten Zeiten zugänglich.
 2
 Der Direktor kann auf Anfrage vor allem für Schulen oder Gruppen Besuche ausserhalb der Öffnungszeiten bewilligen.
@@ -183,14 +189,6 @@ Zugunsten des Museums wird ein Fonds errichtet, der es Dritten ermöglichen soll
 a) Käufe von Kulturgütern sowie Werkaufträge, Publikationen und kulturelle Anlässe von ausserordentlichem Charakter zu finanzieren;
 b) sich an der Finanzierung von Bau-, Erweiterungs- und Umbauarbeiten
 des Museums zu beteiligen.
-Art. 14
-
-Mittel
-
-Der Fonds wird gespiesen durch:
-a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel
-36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
-1
 
 4
 
@@ -198,22 +196,32 @@ a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel
 
 Museum für Kunst und Geschichte – R
 
+Art. 14
+Mittel
+1
+Der Fonds wird gespiesen durch:
+a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel
+36 Bst. m des Gesetzes über die direkten Kantonssteuern 1) gewährt
+werden;
 b) den Ertrag des Fondsvermögens;
 c) alle übrigen Mittel, die ihm zugewiesen werden können.
 2
-In den Fonds können mit dem Einverständnis der EKSD Zuwendungen
+In den Fonds können mit dem Einverständnis der BKAD Zuwendungen
 fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
 Art. 15
 Zuständigkeit
 1
-Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 30'000 Franken, so ist der Staatsrat zuständig.
+Die BKAD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 30'000 Franken, so ist der Staatsrat zuständig.
 Art. 16
 Verwaltung
 1
 Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom
-10. Dezember 2007 über die kulturellen Angelegenheiten eingesetzt wird,
+10. Dezember 2007 über die kulturellen Angelegenheiten 2) eingesetzt wird,
 verwaltet.
-6 Schlussbestimmungen
+6
+
+Schlussbestimmungen
+
 Art. 17
 Aufhebung bisherigen Rechts
 1
@@ -225,6 +233,12 @@ Dieses Reglement wird rückwirkend auf den 1. Januar 1993 in Kraft gesetzt.
 2
 Es wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
 aufgenommen und im Sonderdruck herausgegeben.
+
+1)
+2)
+
+SGF 631.1
+SGF 480.11
 
 5
 
@@ -244,6 +258,15 @@ Beschluss
 04.02.2003
 04.02.2003
 30.09.2014
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -257,6 +280,15 @@ Art. 10
 Art. 14
 Art. 15
 Art. 16
+Art. 1 Abs. 4
+Art. 4 Abs. 1
+Art. 5 Abs. 1
+Art. 6 Abs. 3
+Art. 9 Abs. 1
+Art. 9 Abs. 4
+Art. 10 Abs. 1
+Art. 14 Abs. 2
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -270,6 +302,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.1993
@@ -283,6 +324,15 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.10.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 102 / d 102
@@ -296,49 +346,94 @@ BL/AGS 1993 f 102 / d 102
 2003_029
 2003_029
 2014_074
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Inkrafttreten
 01.01.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.10.2014
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 102 / d 102
 2003_029
+2022_026
 2002_120
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2014_074
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
+Art. 1 Abs. 4
 Art. 4
 Art. 4
+Art. 4 Abs. 1
 Art. 5
+Art. 5 Abs. 1
 Art. 6
+Art. 6 Abs. 3
 Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 4
 Art. 10
+Art. 10 Abs. 1
 Art. 14
+Art. 14 Abs. 2
 Art. 15
+Art. 15 Abs. 1
 Art. 16
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -353,14 +448,23 @@ geändert
 Beschluss
 02.02.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 30.09.2014
 
 6
