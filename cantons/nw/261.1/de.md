@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/210750/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/229276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ format: "pdf"
 Gesetz
 über die Gerichte und die Justizbehörden
 (Gerichtsgesetz, GerG)
-vom 9. Juni 2010 (Stand 1. Januar 2021)
+vom 9. Juni 2010 (Stand 1. Februar 2022)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 41 Abs. 5, Art. 44 Abs. 2, Art. 60 und Art. 66–69a der
 Kantonsverfassung,
 beschliesst:
-
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -110,7 +109,7 @@ Art. 5
 
 Gerichtsschreiberinnen und Gerichtsschreiber
 
-Die Gerichtsschreiberinnen und Gerichtsschreiber wirken bei der Instruktion der Fälle und bei der Entscheidfindung mit. Sie haben beratende Stimme.
+Die Gerichtsschreiberinnen und Gerichtsschreiber wirken auf Verlangen des Präsidiums beziehungsweise der Prozessleitung bei der Instruktion der Fälle und bei der Entscheidfindung mit. *
 1
 
 Sie erarbeiten unter der Verantwortung einer Richterin oder eines
@@ -1260,7 +1259,9 @@ Beratung
 Jedes Mitglied des Gerichts muss bei der Beratung seine Meinung bekanntgeben und kann Anträge stellen.
 1
 
-Bei allen Gerichten hat die Gerichtsschreiberin oder der Gerichtsschreiber beratende Stimme.
+Die Gerichtsschreiberinnen und Gerichtsschreiber haben beratende
+Stimme, sofern sie vom Präsidium beziehungsweise der Prozessleitung
+beigezogen werden. *
 2
 
 Art. 75
@@ -2415,7 +2416,6 @@ NG 132.2
 40
 
 261.1
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -2830,10 +2830,29 @@ eingefügt
 
 A 2020, 1761, 2456
 
+27.10.2021
+
+01.02.2022
+
+Art. 5 Abs. 1
+
+geändert
+
+A 2021, 1944, A 2022, 104
+
+27.10.2021
+
+01.02.2022
+
+Art. 74 Abs. 2
+
+geändert
+
+A 2021, 1944, A 2022, 104
+
 42
 
 261.1
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2854,6 +2873,16 @@ Erlass
 Erstfassung
 
 A 2010,1031, 1575
+
+Art. 5 Abs. 1
+
+27.10.2021
+
+01.02.2022
+
+geändert
+
+A 2021, 1944, A 2022, 104
 
 Art. 7 Abs. 1
 
@@ -3095,6 +3124,16 @@ aufgehoben
 
 A 2016, 1180, 1604
 
+Art. 74 Abs. 2
+
+27.10.2021
+
+01.02.2022
+
+geändert
+
+A 2021, 1944, A 2022, 104
+
 Art. 79
 
 29.06.2016
@@ -3175,6 +3214,19 @@ geändert
 
 A 2016, 1180, 1604
 
+43
+
+261.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 104 Abs. 6
 
 29.06.2016
@@ -3194,19 +3246,6 @@ Art. 104a
 eingefügt
 
 A 2019, 1108, 1579
-
-43
-
-261.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 104b
 
