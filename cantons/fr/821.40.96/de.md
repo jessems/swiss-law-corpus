@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/7044/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/7417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)
 
-vom 24.11.2020 (Fassung in Kraft getreten am 01.01.2022)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -67,9 +67,9 @@ beschliesst:
 
 ###### Art. 6
 
-<sup>1</sup> Die Volkswirtschaftsdirektion und das Amt sind für die Ausführung dieses Reglements zuständig.
+<sup>1</sup> Die Volkswirtschafts- und Berufsbildungsdirektion und das Amt sind für die Ausführung dieses Reglements zuständig.
 
-<sup>2</sup> Das Amt gewährleistet die ständige Kontrolle über die verpflichteten Beträge. Es erstattet der Volkswirtschaftsdirektion und der Finanzverwaltung regelmässig Bericht über die verpflichteten und ausgezahlten Beträge.
+<sup>2</sup> Das Amt gewährleistet die ständige Kontrolle über die verpflichteten Beträge. Es erstattet der Volkswirtschafts- und Berufsbildungsdirektion und der Finanzverwaltung regelmässig Bericht über die verpflichteten und ausgezahlten Beträge.
 
 ###### Art. 7
 
@@ -105,6 +105,8 @@ beschliesst:
 |---|---|---|---|---|
 | 24.11.2020 | Erlass | Grunderlass | 24.11.2020 | 2020_164 |
 | 14.12.2021 | Art. 4 Abs. 4 | geändert | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 6 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 6 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -112,3 +114,5 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 24.11.2020 | 24.11.2020 | 2020_164 |
 | Art. 4 Abs. 4 | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 6 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 6 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |

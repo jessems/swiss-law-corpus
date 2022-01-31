@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/7044/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.96/versions/7417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'exécution du plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus («Contribution au financement des salaires des apprenti-e-s de première année»)
 
-du 24.11.2020 (version entrée en vigueur le 01.01.2022)
+du 24.11.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -67,9 +67,9 @@ Arrête:
 
 ###### Art. 6
 
-<sup>1</sup> La Direction de l'économie et de l'emploi ainsi que le SFP sont chargés de l'exécution du présent règlement.
+<sup>1</sup> La Direction de l'économie, de l'emploi et de la formation professionnelle ainsi que le SFP sont chargés de l'exécution du présent règlement.
 
-<sup>2</sup> Le SFP assure un contrôle permanent des engagements financiers pris. Il rapporte périodiquement ces engagements ainsi que les paiements effectués à la Direction de l'économie et de l'emploi et à l'Administration des finances.
+<sup>2</sup> Le SFP assure un contrôle permanent des engagements financiers pris. Il rapporte périodiquement ces engagements ainsi que les paiements effectués à la Direction de l'économie, de l'emploi et de la formation professionnelle à l'Administration des finances.
 
 ###### Art. 7
 
@@ -105,6 +105,8 @@ Arrête:
 |---|---|---|---|---|
 | 24.11.2020 | Acte | acte de base | 24.11.2020 | 2020_164 |
 | 14.12.2021 | Art. 4 al. 4 | modifié | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 6 al. 1 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 6 al. 2 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -112,3 +114,5 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 24.11.2020 | 24.11.2020 | 2020_164 |
 | Art. 4 al. 4 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
+| Art. 6 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 6 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
