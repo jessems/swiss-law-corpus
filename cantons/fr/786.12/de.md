@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "786.12"
 title: "Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 kg"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214523/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33761"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 786.12
 Verordnung über unbemannte Luftfahrzeuge mit einem
 Gewicht von weniger als 30 kg (LfzV)
-vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt
@@ -85,7 +85,6 @@ Art. A2-4);
 Unbemannte Luftfahrzeuge – V
 
 c)
-
 d)
 
 Interventionszentren der Kantonspolizei, namentlich Interventionszentren der Gendarmerie (IZG) Zentrum, Nord und Süd (Anhang 2 Art.
@@ -95,7 +94,7 @@ Gebäude des Kantonsspitals Freiburg (HFR), Standorte Villars-sur-Glâne, Tafers
 Art. 3
 Temporäre Flugverbotszonen
 1
-Die für die Sicherheit zuständige Direktion kann in Form eines im Amtsblatt veröffentlichten Beschlusses weitere temporäre Flugverbotszonen beschliessen, namentlich:
+Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) kann in Form eines im Amtsblatt veröffentlichten Beschlusses weitere temporäre Flugverbotszonen beschliessen, namentlich:
 a) bei grossen Menschenansammlungen;
 b) bei besonderen Ereignissen, die eine höhere Sicherheit erfordern.
 2
@@ -111,19 +110,21 @@ zuständige Behörde sofort die Kantonspolizei.
 2
 Zuständig für die Bewilligung von Ausnahmen von Artikel 2 ist:
 a) in den Fällen nach Absatz 1 Bst. a und d die Direktorin oder der Direktor der betreffenden Einrichtung;
-b) in den Fällen nach Absatz 1 Bst. b die für die Sicherheit zuständige Direktion;
+b) in den Fällen nach Absatz 1 Bst. b die Direktion;
 c) in den Fällen nach Absatz 1 Bst. c die Kommandantin oder der Kommandant der Kantonspolizei.
 3
-Die für die Sicherheit zuständige Direktion ist für die Bewilligung von Ausnahmen von den Flugverboten nach Artikel 3 zuständig. Die Ausnahmebewilligung kann an Bedingungen geknüpft werden.
+Die Direktion ist für die Bewilligung von Ausnahmen von den Flugverboten
+nach Artikel 3 zuständig. Die Ausnahmebewilligung kann an Bedingungen
+geknüpft werden.
 4
 Ausnahmegesuche müssen bei der zuständigen Behörde mindestens 5
 Arbeitstage vor dem beantragten Flugdatum eingehen.
 Art. 5
 Kommunale Flugverbotszonen – Verfahren
 1
-Die Gemeinden können bei der für die Sicherheit zuständigen Direktion die
-Schaffung von permanenten oder temporären Flugverbotszonen auf ihrem
-Gebiet beantragen.
+Die Gemeinden können bei der Direktion die Schaffung von permanenten
+oder temporären Flugverbotszonen auf ihrem Gebiet beantragen.
+
 3
 
 786.12
@@ -140,11 +141,13 @@ c) ihre Begründung.
 Die Einrichtung einer permanenten oder temporären Flugverbotszone muss
 aus Gründen der Sicherheit von Personen und Sachen erfolgen.
 4
-Wird das Gesuch bewilligt, so informiert die für die Sicherheit zuständige
-Direktion sofort die Kantonspolizei und die FRSA, wenn diese davon betroffen sind. Sie sorgt für die Bekanntmachung der Flugverbotszonen.
+Wird das Gesuch bewilligt, so informiert die Direktion sofort die Kantonspolizei und die FRSA, wenn diese davon betroffen sind. Sie sorgt für die Bekanntmachung der Flugverbotszonen.
 5
-Die für die Sicherheit zuständige Direktion ist für die Bewilligung von Ausnahmen von den kommunalen Flugverboten zuständig. Entsprechende Gesuche müssen mindestens 5 Arbeitstage vor dem beantragten Flugdatum bei der
-Direktion eingehen. Wird eine Bewilligung erteilt, so informiert die Direktion sofort die Kantonspolizei und die FRSA.
+Die Direktion ist für die Bewilligung von Ausnahmen von den kommunalen
+Flugverboten zuständig. Entsprechende Gesuche müssen mindestens 5
+Arbeitstage vor dem beantragten Flugdatum bei der Direktion eingehen. Wird
+eine Bewilligung erteilt, so informiert die Direktion sofort die Kantonspolizei
+und die FRSA.
 2
 
 Art. 6
@@ -198,13 +201,6 @@ b) das Amt für Archäologie des Kantons Freiburg (AAFR);
 c) das Amt für Vermessung und Geomatik (VGA);
 d) das Amt für Wald und Natur (WNA);
 e) das Tiefbauamt (TBA).
-
-5
-
-786.12
-
-Unbemannte Luftfahrzeuge – V
-
 A2
 
 ANHANG 2 – Permanente Flugverbotszonen (Art. 2)
@@ -213,7 +209,7 @@ Art. A2-1 Karte des Kantons Freiburg
 1
 Karte des Kantons Freiburg:
 
-6
+5
 
 786.12
 
@@ -222,6 +218,12 @@ Unbemannte Luftfahrzeuge – V
 Art. A2-2 Zentralgefängnis
 1
 Permanente Flugverbotszone:
+
+6
+
+786.12
+
+Unbemannte Luftfahrzeuge – V
 
 7
 
@@ -311,29 +313,93 @@ Unbemannte Luftfahrzeuge – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 14.12.2021
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
 
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 4
+Art. 5 Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
 2021_185
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
+
+Inkrafttreten
+01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2021_185
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 3 Abs. 1
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 4
+Art. 5 Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 14.12.2021
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
 
 16
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2022
-2021_185

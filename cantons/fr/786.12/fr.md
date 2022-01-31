@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "786.12"
 title: "Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 kg"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214523/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33761"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 786.12
 Ordonnance sur les aéronefs sans occupants d'un poids
 inférieur à 30 kg (OAero)
-du 14.12.2021 (version entrée en vigueur le 01.01.2022)
+du 14.12.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 21 décembre 1948 sur l'aviation (LA);
@@ -85,8 +85,9 @@ Aéronefs sans occupants – O
 Art. 3
 Zones d'exclusion de vol temporaires
 1
-La Direction chargée de la sécurité peut arrêter, sous forme d'arrêté publié
-dans la feuille officielle, d'autres zones d'exclusion de vol temporaires, notamment:
+La Direction de la sécurité, la justice et du sport (ci-après: la Direction) peut
+arrêter, sous forme d'arrêté publié dans la feuille officielle, d'autres zones
+d'exclusion de vol temporaires, notamment:
 a) en cas de grands rassemblements de personnes;
 b) en cas d'événements particuliers nécessitant une sécurité accrue.
 2
@@ -102,12 +103,11 @@ la dérogation, l'autorité compétente en avise aussitôt la Police cantonale.
 Est compétent pour octroyer des dérogations à l'article 2:
 a) dans les cas visés à l'alinéa 1 let. a et d, le directeur ou la directrice du
 site concerné;
-b) dans les cas visés à l'alinéa 1 let. b, la Direction en charge de la sécuri té;
+b) dans les cas visés à l'alinéa 1 let. b, la Direction;
 c) dans les cas visés à l'alinéa 1 let. c, le Commandant ou la Commandante
 de la Police cantonale.
 3
-La Direction en charge de la sécurité est compétente pour octroyer des dérogations aux zones d'exclusion de vol prévues à l'article 3. Elles peuvent être
-assorties de conditions.
+La Direction est compétente pour octroyer des dérogations aux zones d'exclusion de vol prévues à l'article 3. Elles peuvent être assorties de conditions.
 4
 Les demandes de dérogations doivent parvenir à l'autorité compétente au
 moins 5 jours ouvrables avant la date de vol requise.
@@ -115,13 +115,14 @@ Art. 5
 Zones d'exclusion de vol communales – Procédure
 1
 Les communes ont la possibilité de requérir l'introduction de zones d'exclusion de vol permanentes ou temporaires sur leur propre territoire auprès de la
-Direction en charge de la sécurité.
+Direction.
 2
 Les communes fournissent à la Direction à l'appui de leur requête:
 a) les cartes des zones d'exclusion de vol qu'elle souhaitent introduire sur
 leur territoire;
 b) les coordonnées des répondants et répondantes à contacter en cas de besoin;
 c) leur motivation.
+
 3
 
 786.12
@@ -131,11 +132,12 @@ Aéronefs sans occupants – O
 L'introduction d'une zone d'exclusion de vol permanente ou temporaire doit
 reposer sur des motifs de sécurité des personnes et des biens.
 4
-Lorsque la requête est admise, la Direction en charge de la sécurité informe
-aussitôt la Police cantonale et l'EDFR pour les cas qui le concernent. Elle assure la publicité des zones d'exclusion de vol.
+Lorsque la requête est admise, la Direction informe aussitôt la Police cantonale et l'EDFR pour les cas qui le concernent. Elle assure la publicité des
+zones d'exclusion de vol.
 5
-La Direction en charge de la sécurité est compétente pour octroyer des dérogations aux zones d'exclusion de vol communales. Les demandes doivent lui
-parvenir au moins 5 jours ouvrables avant la date de vol requise. En cas d'octroi d'une dérogation, celle-ci en avise aussitôt la Police cantonale et l'EDFR.
+La Direction est compétente pour octroyer des dérogations aux zones d'exclusion de vol communales. Les demandes doivent lui parvenir au moins 5
+jours ouvrables avant la date de vol requise. En cas d'octroi d'une dérogation,
+celle-ci en avise aussitôt la Police cantonale et l'EDFR.
 3
 
 Art. 6
@@ -190,13 +192,6 @@ b) le Service archéologique de l'Etat de Fribourg (SAEF);
 c) le Service du cadastre et de la géomatique (SCG);
 d) le Service des forêts et de la nature (SFN);
 e) le Service des ponts et chaussées (SPC).
-
-5
-
-786.12
-
-Aéronefs sans occupants – O
-
 A2
 
 ANNEXE 2 – Zones d'exclusion de vol permanentes (art. 2)
@@ -205,7 +200,7 @@ Art. A2-1 Carte du canton de Fribourg
 1
 Délimitation du territoire cantonal:
 
-6
+5
 
 786.12
 
@@ -214,6 +209,12 @@ Aéronefs sans occupants – O
 Art. A2-2 Prison centrale
 1
 Zone d'exclusion de vol permanente:
+
+6
+
+786.12
+
+Aéronefs sans occupants – O
 
 7
 
@@ -306,38 +307,98 @@ Adoption
 Elément touché
 
 14.12.2021
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
 
 Acte
+Art. 3 al. 1
+Art. 4 al. 2, b)
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 5 al. 4
+Art. 5 al. 5
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2021_185
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 3 al. 1
+Art. 4 al. 2, b)
+Art. 4 al. 3
+Art. 5 al. 1
+Art. 5 al. 4
+Art. 5 al. 5
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 14.12.2021
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
+18.03.2022
 
 16
 
 2021_185
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
+2022_032
