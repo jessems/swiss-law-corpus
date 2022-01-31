@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189228/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
 
 952.11
 Reglement über die öffentlichen Gaststätten (ÖGR)
-vom 16.11.1992 (Fassung in Kraft getreten am 01.07.2020)
+vom 16.11.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten und den Tanz (GTG);
@@ -268,7 +268,6 @@ Fahrende Küche
 1
 Für das Patentgesuch für die Inbetriebnahme einer fahrenden Küche braucht
 es die Stellungnahme des Amts für Lebensmittelsicherheit und Veterinärwesen, durch den Kantonschemiker, und des Amts für Umwelt.
-
 6
 
 952.11
@@ -687,7 +686,7 @@ Art. 43
 Art. 44
 Fähigkeitsausweis
 1
-Hat der Kandidat die Prüfung über das Programm der obligatorischen Ausbildung nach Artikel 28 bestanden, so händigt ihm die Sicherheits- und Justizdirektion einen Fähigkeitsausweis aus.
+Hat der Kandidat die Prüfung über das Programm der obligatorischen Ausbildung nach Artikel 28 bestanden, so händigt ihm die Sicherheits-, Justizund Sportdirektion einen Fähigkeitsausweis aus.
 2
 In den Fällen nach Artikel 29 erhält der Kandidat eine dem Fähigkeitsausweis im Sinne von Artikel 31 des Gesetzes gleichgestellte Bestätigung.
 2bis
@@ -911,7 +910,6 @@ Art. 63
 Rechtsmittel
 1
 Gegen Entscheide über die Festsetzung der Betriebsabgabe für eine öffentliche Gaststätte kann beim Amt innert dreissig Tagen Einsprache erhoben werden.
-
 17
 
 952.11
@@ -2322,6 +2320,7 @@ Beschluss
 29.06.2020
 29.06.2020
 29.06.2020
+08.04.2022
 
 Berührtes Element
 Art. 82-85
@@ -2343,6 +2342,7 @@ Art. 65
 Art. 3a
 Art. 3b
 Art. 3b Abs. 1
+Art. 44 Abs. 1
 
 Änderungstyp
 aufgehoben
@@ -2363,6 +2363,7 @@ geändert
 geändert
 aufgehoben
 Titel geändert
+geändert
 geändert
 
 Inkrafttreten
@@ -2385,6 +2386,7 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.07.2020
+01.02.2022
 
 Quelle (ASF seit 2002)
 2012_124
@@ -2406,6 +2408,7 @@ Quelle (ASF seit 2002)
 2020_082
 2020_082
 2020_082
+2022_046
 
 Inkrafttreten
 01.01.1993
@@ -2433,7 +2436,6 @@ Inkrafttreten
 01.07.2006
 01.01.2008
 01.01.2013
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 470 / d 471
@@ -2461,7 +2463,6 @@ BL/AGS 1999 f 563 / d 577
 2006_050
 2007_125
 2012_124
-2002_120
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2490,7 +2491,6 @@ Art. 4
 Art. 4
 Art. 4
 Art. 4
-Art. 5
 
 Änderungstyp
 Grunderlass
@@ -2510,7 +2510,6 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -2546,7 +2545,6 @@ Beschluss
 27.06.2006
 10.12.2007
 11.12.2012
-14.11.2002
 
 28
 
@@ -2554,6 +2552,7 @@ Beschluss
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 5
 Art. 5
 Art. 6
 Art. 6
@@ -2605,52 +2604,51 @@ Art. 25
 Art. 25
 Art. 25
 Art. 25
-Art. 25
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
+eingefügt
+aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2662,6 +2660,7 @@ geändert
 geändert
 
 Beschluss
+14.11.2002
 11.12.2012
 14.11.2002
 11.12.2012
@@ -2713,11 +2712,11 @@ Beschluss
 21.12.1999
 08.04.2003
 10.12.2007
-11.12.2012
 
 29
 
 Inkrafttreten
+01.01.2003
 01.01.2013
 01.01.2003
 01.01.2013
@@ -2769,9 +2768,9 @@ Inkrafttreten
 01.01.2000
 01.01.2003
 01.01.2008
-01.01.2013
 
 Quelle (ASF seit 2002)
+2002_120
 2012_124
 2002_120
 2012_124
@@ -2823,12 +2822,12 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1999 f 563 / d 577
 2003_054
 2007_125
-2012_124
 
 952.11
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 25
 Art. 26
 Art. 26
 Art. 27
@@ -2880,7 +2879,6 @@ Art. 44
 Art. 44
 Art. 44
 Art. 44
-Art. 44
 
 Änderungstyp
 geändert
@@ -2924,19 +2922,20 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
+aufgehoben
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 
 Beschluss
+11.12.2012
 08.04.2003
 11.12.2012
 02.12.1996
@@ -2988,11 +2987,11 @@ Beschluss
 21.12.1999
 19.11.2002
 08.04.2003
-27.06.2006
 
 30
 
 Inkrafttreten
+01.01.2013
 01.01.2003
 01.01.2013
 01.01.1997
@@ -3044,9 +3043,9 @@ Inkrafttreten
 01.01.2000
 01.06.2002
 01.01.2003
-01.07.2006
 
 Quelle (ASF seit 2002)
+2012_124
 2003_054
 2012_124
 BL/AGS 1996 f 761 / d 772
@@ -3098,13 +3097,14 @@ BL/AGS 1996 f 761 / d 772
 BL/AGS 1999 f 563 / d 577
 2002_125
 2003_054
-2006_050
 
 952.11
 
 Öffentliche Gaststätten – R
 Berührtes Element
 Art. 44
+Art. 44
+Art. 44 Abs. 1
 Abschnitt 2.4
 Abschnitt 2.4
 Art. 45
@@ -3154,8 +3154,6 @@ Art. 64
 Art. 64
 Art. 64
 Art. 65
-Art. 65
-Art. 65
 
 Änderungstyp
 geändert
@@ -3176,21 +3174,21 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -3212,7 +3210,9 @@ geändert
 geändert
 
 Beschluss
+27.06.2006
 11.12.2012
+08.04.2022
 11.12.2012
 12.12.2016
 14.11.2002
@@ -3262,13 +3262,13 @@ Beschluss
 23.11.2010
 12.12.2016
 21.12.1999
-14.11.2002
-10.12.2007
 
 31
 
 Inkrafttreten
+01.07.2006
 01.01.2013
+01.02.2022
 01.01.2013
 01.01.2017
 01.01.2003
@@ -3318,11 +3318,11 @@ Inkrafttreten
 01.01.2011
 01.01.2017
 01.01.2000
-01.01.2003
-01.01.2008
 
 Quelle (ASF seit 2002)
+2006_050
 2012_124
+2022_046
 2012_124
 2016_162
 2002_120
@@ -3372,13 +3372,13 @@ BL/AGS 1996 f 761 / d 772
 2010_129
 2016_162
 BL/AGS 1999 f 563 / d 577
-2002_120
-2007_125
 
 952.11
 
 Öffentliche Gaststätten – R
 Berührtes Element
+Art. 65
+Art. 65
 Art. 65
 Art. 65
 Art. 65a
@@ -3426,6 +3426,8 @@ Art. 87
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3469,6 +3471,8 @@ geändert
 aufgehoben
 
 Beschluss
+14.11.2002
+10.12.2007
 23.11.2010
 12.12.2016
 02.12.1996
@@ -3516,6 +3520,8 @@ Beschluss
 32
 
 Inkrafttreten
+01.01.2003
+01.01.2008
 01.01.2011
 01.01.2017
 01.01.1997
@@ -3561,6 +3567,8 @@ Inkrafttreten
 01.01.2013
 
 Quelle (ASF seit 2002)
+2002_120
+2007_125
 2010_129
 2016_162
 BL/AGS 1996 f 761 / d 772

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Reglement über die öffentlichen Gaststätten"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189228/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
 
 952.11
 Règlement sur les établissements publics (REPu)
-du 16.11.1992 (version entrée en vigueur le 01.07.2020)
+du 16.11.1992 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 24 septembre 1991 sur les établissements publics et la danse
@@ -282,7 +282,6 @@ Cuisine ambulante
 1
 La demande de patente en vue de la mise en exploitation d'une cuisine ambulante est soumise au préavis du Service de la sécurité alimentaire et des affaires vétérinaires, par le chimiste cantonal, ainsi qu'à celui du Service de
 l'environnement.
-
 6
 
 952.11
@@ -689,7 +688,7 @@ Art. 44
 Certificat de capacité
 1
 Lorsque l'examen portant sur le programme de formation obligatoire fixée à
-l'article 28 est réussi, la Direction de la sécurité et de la justice remet au can didat un certificat de capacité professionnelle.
+l'article 28 est réussi, la Direction de la sécurité, de la justice et du sport remet au candidat un certificat de capacité professionnelle.
 2
 Dans les cas visés par l'article 29, le candidat reçoit une attestation qui est
 assimilée au certificat de capacité professionnelle au sens de l'article 31 de la
@@ -2348,6 +2347,7 @@ Elément touché
 29.06.2020
 29.06.2020
 29.06.2020
+08.04.2022
 
 Art. 78
 Art. 79
@@ -2372,6 +2372,7 @@ Art. 65
 Art. 3a
 Art. 3b
 Art. 3b al. 1
+Art. 44 al. 1
 
 Type de
 modification
@@ -2397,6 +2398,7 @@ modifié
 modifié
 abrogé
 titre modifié
+modifié
 modifié
 
 Entrée en
@@ -2424,6 +2426,7 @@ vigueur
 01.07.2020
 01.07.2020
 01.07.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -2448,7 +2451,6 @@ vigueur
 01.01.2017
 01.01.1997
 01.01.2013
-01.01.2000
 
 Source (ROF depuis 2002)
 
@@ -2475,6 +2477,7 @@ Source (ROF depuis 2002)
 2020_082
 2020_082
 2020_082
+2022_046
 
 Tableau des modifications – Par article
 Elément touché
@@ -2497,7 +2500,6 @@ Art. 3c
 Art. 3d
 Section 2.1
 Section 2.1
-Art. 4
 
 Type de
 modification
@@ -2518,7 +2520,6 @@ introduit
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 
@@ -2542,7 +2543,6 @@ Adoption
 12.12.2016
 02.12.1996
 11.12.2012
-21.12.1999
 
 28
 
@@ -2565,12 +2565,12 @@ BL/AGS 1996 f 761 / d 772
 2016_162
 BL/AGS 1996 f 761 / d 772
 2012_124
-BL/AGS 1999 f 563 / d 577
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 4
 Art. 4
 Art. 4
 Art. 4
@@ -2621,7 +2621,6 @@ Art. 22
 Art. 22a
 Art. 23
 Art. 23
-Art. 23
 
 Type de
 modification
@@ -2635,49 +2634,50 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
+introduit
+abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 
 Adoption
+21.12.1999
 14.11.2002
 19.11.2002
 27.06.2006
@@ -2728,12 +2728,12 @@ Adoption
 19.11.2002
 21.12.1999
 14.11.2002
-11.12.2012
 
 29
 
 Entrée en
 vigueur
+01.01.2000
 01.01.2003
 01.06.2002
 01.07.2006
@@ -2784,9 +2784,9 @@ vigueur
 01.06.2002
 01.01.2000
 01.01.2003
-01.01.2013
 
 Source (ROF depuis 2002)
+BL/AGS 1999 f 563 / d 577
 2002_120
 2002_125
 2006_050
@@ -2837,12 +2837,12 @@ BL/AGS 1999 f 563 / d 577
 2002_125
 BL/AGS 1999 f 563 / d 577
 2002_120
-2012_124
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 23
 Art. 24
 Art. 24
 Art. 25
@@ -2893,7 +2893,6 @@ Art. 39
 Art. 39
 Art. 40
 Art. 41
-Art. 42
 
 Type de
 modification
@@ -2945,11 +2944,12 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
 modifié
+abrogé
+abrogé
 
 Adoption
+11.12.2012
 02.12.1996
 14.11.2002
 02.12.1996
@@ -3000,12 +3000,12 @@ Adoption
 11.12.2012
 21.12.1999
 21.12.1999
-21.12.1999
 
 30
 
 Entrée en
 vigueur
+01.01.2013
 01.01.1997
 01.01.2003
 01.01.1997
@@ -3056,9 +3056,9 @@ vigueur
 01.01.2013
 01.01.2000
 01.01.2000
-01.01.2000
 
 Source (ROF depuis 2002)
+2012_124
 BL/AGS 1996 f 761 / d 772
 2002_120
 BL/AGS 1996 f 761 / d 772
@@ -3109,12 +3109,12 @@ BL/AGS 1999 f 563 / d 577
 2012_124
 BL/AGS 1999 f 563 / d 577
 BL/AGS 1999 f 563 / d 577
-BL/AGS 1999 f 563 / d 577
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 42
 Art. 42
 Art. 43
 Art. 43
@@ -3124,6 +3124,7 @@ Art. 44
 Art. 44
 Art. 44
 Art. 44
+Art. 44 al. 1
 Section 2.4
 Section 2.4
 Art. 45
@@ -3164,36 +3165,11 @@ Art. 61
 Art. 61
 Art. 62
 Art. 62
-Art. 63
-Art. 63
 
 Type de
 modification
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
 modifié
@@ -3207,9 +3183,32 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 modifié
 modifié
@@ -3222,6 +3221,7 @@ modifié
 modifié
 
 Adoption
+21.12.1999
 11.12.2012
 02.12.1996
 21.12.1999
@@ -3231,6 +3231,7 @@ Adoption
 08.04.2003
 27.06.2006
 11.12.2012
+08.04.2022
 11.12.2012
 12.12.2016
 14.11.2002
@@ -3271,13 +3272,12 @@ Adoption
 14.11.2002
 21.12.1999
 14.11.2002
-02.12.1996
-14.11.2002
 
 31
 
 Entrée en
 vigueur
+01.01.2000
 01.01.2013
 01.01.1997
 01.01.2000
@@ -3287,6 +3287,7 @@ vigueur
 01.01.2003
 01.07.2006
 01.01.2013
+01.02.2022
 01.01.2013
 01.01.2017
 01.01.2003
@@ -3327,10 +3328,9 @@ vigueur
 01.01.2003
 01.01.2000
 01.01.2003
-01.01.1997
-01.01.2003
 
 Source (ROF depuis 2002)
+BL/AGS 1999 f 563 / d 577
 2012_124
 BL/AGS 1996 f 761 / d 772
 BL/AGS 1999 f 563 / d 577
@@ -3340,6 +3340,7 @@ BL/AGS 1999 f 563 / d 577
 2003_054
 2006_050
 2012_124
+2022_046
 2012_124
 2016_162
 2002_120
@@ -3380,13 +3381,13 @@ BL/AGS 1999 f 563 / d 577
 2002_120
 BL/AGS 1999 f 563 / d 577
 2002_120
-BL/AGS 1996 f 761 / d 772
-2002_120
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 63
+Art. 63
 Art. 63
 Art. 64
 Art. 64
@@ -3436,8 +3437,6 @@ Art. 81
 Art. 81
 Art. 82-85
 Art. 82-85
-Art. 86
-Art. 87
 
 Type de
 modification
@@ -3452,18 +3451,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
 modifié
 modifié
 modifié
@@ -3472,6 +3462,17 @@ introduit
 modifié
 modifié
 modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -3490,10 +3491,10 @@ modifié
 abrogé
 modifié
 abrogé
-abrogé
-modifié
 
 Adoption
+02.12.1996
+14.11.2002
 08.01.2008
 13.12.1994
 02.12.1996
@@ -3543,13 +3544,13 @@ Adoption
 11.12.2012
 02.12.1996
 11.12.2012
-11.12.2012
-16.07.1993
 
 32
 
 Entrée en
 vigueur
+01.01.1997
+01.01.2003
 01.01.2008
 01.01.1994
 01.01.1997
@@ -3599,10 +3600,10 @@ vigueur
 01.01.2013
 01.01.1997
 01.01.2013
-01.01.2013
-01.01.1993
 
 Source (ROF depuis 2002)
+BL/AGS 1996 f 761 / d 772
+2002_120
 2008_001
 BL/AGS 1994 f 670 / d 677
 BL/AGS 1996 f 761 / d 772
@@ -3652,20 +3653,24 @@ BL/AGS 1999 f 563 / d 577
 2012_124
 BL/AGS 1996 f 761 / d 772
 2012_124
-2012_124
-BL/AGS 1993 f 363 / d 367
 
 952.11
 
 Etablissements publics – R
 Elément touché
+Art. 86
+Art. 87
 Art. 87
 
 Type de
 modification
 abrogé
+modifié
+abrogé
 
 Adoption
+11.12.2012
+16.07.1993
 11.12.2012
 
 33
@@ -3673,6 +3678,10 @@ Adoption
 Entrée en
 vigueur
 01.01.2013
+01.01.1993
+01.01.2013
 
 Source (ROF depuis 2002)
+2012_124
+BL/AGS 1993 f 363 / d 367
 2012_124
