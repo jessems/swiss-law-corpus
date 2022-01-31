@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "de"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190966/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsverordnung der Bundesverordnung
 über die Abfederung der wirtschaftlichen Auswirkungen
 des Coronavirus (COVID-19) im Kultursektor
-vom 14.04.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 79 Abs. 1 und 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV);
@@ -107,8 +107,8 @@ Entscheidbehörde
 Folgende Behörde entscheidet, gestützt auf die Stellungnahme der Ad-HocKommission (Art. 4 Abs. 2), über das Gesuch:
 a) das Amt für Kultur für die Gewährung eines Betrags bis höchstens
 30'000 Franken;
-b) die Direktion für Erziehung, Kultur und Sport für die Gewährung eines
-Betrags zwischen 30'001 und 100'000 Franken;
+b) die Direktion für Bildung und kulturelle Angelegenheiten für die
+Gewährung eines Betrags zwischen 30'001 und 100'000 Franken;
 c) der Staatsrat für die Gewährung einer Finanzhilfe, deren Betrag 100'000
 Franken übersteigt.
 2
@@ -165,6 +165,7 @@ Beschluss
 09.06.2020
 01.09.2020
 01.09.2020
+01.04.2022
 
 Berührtes Element
 Erlass
@@ -179,6 +180,7 @@ Art. 8 Abs. 1, b)
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 7 Abs. 1, b)
 
 Änderungstyp
 Grunderlass
@@ -193,6 +195,7 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
 
 Inkrafttreten
 14.04.2020
@@ -207,6 +210,7 @@ Inkrafttreten
 03.06.2020
 11.09.2020
 11.09.2020
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_039
@@ -221,6 +225,7 @@ Quelle (ASF seit 2002)
 2020_075
 2020_106
 2020_106
+2022_045
 
 Inkrafttreten
 14.04.2020
@@ -229,6 +234,7 @@ Inkrafttreten
 03.06.2020
 03.06.2020
 03.06.2020
+01.02.2022
 03.06.2020
 03.06.2020
 03.06.2020
@@ -243,6 +249,7 @@ Quelle (ASF seit 2002)
 2020_075
 2020_075
 2020_075
+2022_045
 2020_075
 2020_075
 2020_075
@@ -258,6 +265,7 @@ Art. 2
 Art. 3 Abs. 1
 Art. 3 Abs. 1, a)
 Art. 4 Abs. 1
+Art. 7 Abs. 1, b)
 Art. 8 Abs. 1
 Art. 8 Abs. 1, a)
 Art. 8 Abs. 1, b)
@@ -269,6 +277,7 @@ Art. 10 Abs. 2
 Grunderlass
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -286,6 +295,7 @@ Beschluss
 09.06.2020
 09.06.2020
 09.06.2020
+01.04.2022
 09.06.2020
 09.06.2020
 09.06.2020
