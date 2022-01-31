@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.98.11"
 title: "Beschluss über die Zuteilung und die Verwaltung von Parkplätzen für Personenwagen"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.98.11/versions/5055/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.98.11/versions/8393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5002"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Zuteilung und die Verwaltung von Parkplätzen für Personenwagen
 
-vom 12.07.1991 (Fassung in Kraft getreten am 01.01.2014)
+vom 12.07.1991 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,13 +35,13 @@ beschliesst:
 
 <sup>3</sup> Die Anstalten des Staates regeln die Zuteilung und die Verwaltung von Parkplätzen im Sinne dieses Beschlusses; dabei hören sie vorgängig die Direktion an, der sie unterstellt sind. Ihre Anordnungen bedürfen der Genehmigung der Direktion.
 
-<sup>4</sup> Die Anstalten des Staates sind in Artikel 2 des Reglements vom 17. Dezember 2002 über das Staatspersonal aufgezählt. Dazu gehören ferner die weiteren Ausbildungsanstalten, die vom Staat abhängen.
+<sup>4</sup> Die Anstalten des Staates sind in Artikel 2 des Reglements vom 17. Dezember 2002 über das Staatspersonal[^1] aufgezählt. Dazu gehören ferner die weiteren Ausbildungsanstalten, die vom Staat abhängen.
 
 <sup>5</sup> Der Beschluss findet ebenfalls für den Gerichtsbereich Anwendung.
 
 ###### Art. 2 Erstellen und Mieten von Parkplätzen
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion ist beauftragt, Parkplätze zu erstellen oder zu mieten, die der kantonalen Verwaltung und den Anstalten zur Verfügung gestellt werden.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist beauftragt, Parkplätze zu erstellen oder zu mieten, die der kantonalen Verwaltung und den Anstalten zur Verfügung gestellt werden.
 
 ###### Art. 3 Gesuche für Parkplätze
 
@@ -147,6 +147,7 @@ BL/AGS 1991 f 355 / d 361
 | 28.01.2003 | Art. 8 | geändert | 01.01.2003 | 2003_027 |
 | 18.05.2005 | Art. 1 | geändert | 01.06.2005 | 2005_049 |
 | 11.11.2013 | Art. 6 | geändert | 01.01.2014 | 2013_114 |
+| 18.02.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -157,6 +158,7 @@ BL/AGS 1991 f 355 / d 361
 | Art. 1 | geändert | 28.01.2003 | 01.01.2003 | 2003_027 |
 | Art. 1 | geändert | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 14.12.1993 | 01.01.1994 | BL/AGS 1993 f 605 / d 595 |
 | Art. 6 | geändert | 13.06.1995 | 01.03.1995 | BL/AGS 1995 f 250 / d 253 |
@@ -169,3 +171,5 @@ BL/AGS 1991 f 355 / d 361
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 10 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 10 | geändert | 09.12.1998 | 01.01.1999 | BL/AGS 1998 f 623 / d 632 |
+
+[^1]: SGF 122.70.1
