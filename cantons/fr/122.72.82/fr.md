@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.82"
 title: "Verordnung über die Einreihung subventionierter Funktionen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.82/versions/6762/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.82/versions/7240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33344"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la classification de fonctions subventionnées
 
-du 02.02.2021 (version entrée en vigueur le 01.01.2021)
+du 02.02.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Dans les institutions subventionnées relevant de la compétence de la Direction de la santé et des affaires sociales et de la Direction de l'instruction publique, de la culture et du sport, les fonctions mentionnées ci-dessous sont subventionnées, jusqu'à concurrence de la classification indiquée:
+<sup>1</sup> Dans les institutions subventionnées relevant de la compétence de la Direction de la santé et des affaires sociales et de la Direction de la formation et des affaires culturelles, les fonctions mentionnées ci-dessous sont subventionnées, jusqu'à concurrence de la classification indiquée:
 
 - a) Fonctions ayant déjà fait l'objet d'une évaluation
   -  Accompagnateur/trice pour personnes âgées
@@ -63,7 +63,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de la santé et des affaires sociales et la Direction de l'instruction publique, de la culture et du sport émettent des directives d'application concernant la présente ordonnance.
+<sup>1</sup> La Direction de la santé et des affaires sociales et la Direction de la formation et des affaires culturelles émettent des directives d'application concernant la présente ordonnance.
 
 2021_012
 
@@ -72,9 +72,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.02.2021 | Acte | acte de base | 01.01.2021 | 2021_012 |
+| 18.02.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.02.2021 | 01.01.2021 | 2021_012 |
+| Art. 1 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 2 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
