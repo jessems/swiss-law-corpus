@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.15"
 title: "Verordnung über den Schutz vor dem Passivrauchen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.15/versions/5467/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.15/versions/7405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la protection contre la fumée passive
 
-du 03.06.2009 (version entrée en vigueur le 01.01.2010)
+du 03.06.2009 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -50,7 +50,7 @@ Arrête:
 - c) être dotés de portes à fermeture automatique, sans possibilité d'ouverture non intentionnelle;
 - d) être désignés comme tels de manière bien visible à l'entrée.
 
-<sup>2</sup> La Direction de la sécurité et de la justice peut fixer des conditions particulières pour les exigences techniques et la surface maximale des espaces fumeurs des établissements suivants:
+<sup>2</sup> La Direction de la sécurité, de la justice et du sport peut fixer des conditions particulières pour les exigences techniques et la surface maximale des espaces fumeurs des établissements suivants:
 
 - a) les casinos;
 - b) les locaux de dégustation des commerces spécialisés dans le domaine du tabac.
@@ -113,6 +113,7 @@ Arrête:
 | 01.12.2009 | Art. 3 | modifié | 01.01.2010 | 2009_131 |
 | 01.12.2009 | Art. 4 | modifié | 01.01.2010 | 2009_131 |
 | 01.12.2009 | Art. 8 | modifié | 01.01.2010 | 2009_131 |
+| 01.04.2022 | Art. 4 al. 2 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -121,4 +122,5 @@ Arrête:
 | Acte | acte de base | 03.06.2009 | 01.07.2009 | 2009_065 |
 | Art. 3 | modifié | 01.12.2009 | 01.01.2010 | 2009_131 |
 | Art. 4 | modifié | 01.12.2009 | 01.01.2010 | 2009_131 |
+| Art. 4 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 8 | modifié | 01.12.2009 | 01.01.2010 | 2009_131 |
