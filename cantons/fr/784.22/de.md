@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "784.22"
 title: "Beschluss betreffend das Verfahren über die Erteilung von Bewilligungen für den Bau und den Betrieb der Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und der Skilifte"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/784.22/versions/5417/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/784.22/versions/7364/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6071"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss betreffend das Verfahren über die Erteilung von Bewilligungen für den Bau und den Betrieb der Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und der Skilifte
 
-vom 09.12.1980 (Fassung in Kraft getreten am 01.01.2012)
+vom 09.12.1980 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für Mobilität (das Amt) ist die zuständige Behörde für die Erteilung oder den Entzug von Bau- und Betriebsbewilligungen für mechanische Liftanlagen, welche dem interkantonalen Konkordat über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte unterstellt sind.
 
-<sup>2</sup> Vorbehalten bleibt die Zuständigkeit anderer Behörden gemäss besonderer Gesetzgebung, namentlich des Oberamtmannes hinsichtlich der Erteilung der Baubewilligung für Gebäude und Werke, welche einer solchen Bewilligungspflicht unterstehen, sowie der Raumplanungs-, Umwelt- und Baudirektion hinsichtlich der Erteilung der Sonderbewilligung, welche durch die Gesetzgebung über die Raumplanung vorgesehen ist.
+<sup>2</sup> Vorbehalten bleibt die Zuständigkeit anderer Behörden gemäss besonderer Gesetzgebung, namentlich des Oberamtmannes hinsichtlich der Erteilung der Baubewilligung für Gebäude und Werke, welche einer solchen Bewilligungspflicht unterstehen, sowie der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt hinsichtlich der Erteilung der Sonderbewilligung, welche durch die Gesetzgebung über die Raumplanung vorgesehen ist.
 
 ###### Art. 2
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ###### Art. 10
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion kann das gemäss vorliegendem Beschluss geregelte Verfahren durch Vorschriften ergänzen.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt kann das gemäss vorliegendem Beschluss geregelte Verfahren durch Vorschriften ergänzen.
 
 ###### Art. 11
 
@@ -133,6 +133,8 @@ BL/AGS 1980 f 311 / d 317
 | 08.04.2003 | Art. 10 | geändert | 01.01.2003 | 2003_054 |
 | 06.12.2011 | Art. 1 | geändert | 01.01.2012 | 2011_135 |
 | 06.12.2011 | Art. 10 | geändert | 01.01.2012 | 2011_135 |
+| 18.03.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 10 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -141,6 +143,7 @@ BL/AGS 1980 f 311 / d 317
 | Erlass | Grunderlass | 09.12.1980 | 01.01.1981 | BL/AGS 1980 f 311 / d 317 |
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 1 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 3 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 4 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
@@ -152,3 +155,4 @@ BL/AGS 1980 f 311 / d 317
 | Art. 9a | eingefügt | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
 | Art. 10 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 10 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 10 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
