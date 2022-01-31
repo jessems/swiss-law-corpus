@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/212037/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/222019/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Gebühren für die Nachführungsarbeiten in der
 amtlichen Vermessung
-Vom 25. November 1997 (Stand 1. Januar 2015)
-
+Vom 25. November 1997 (Stand 1. Februar 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 174 des Gesetzes vom 16. November 20061) über die Einführung des Zivilgesetzbuches (EG ZGB), *
 beschliesst:
@@ -25,34 +24,29 @@ beschliesst:
 Honorarordnung 33
 1
 Für die Gebühren der Nachführungsarbeiten in der amtlichen Vermessung gilt
-die Vereinbarung über die Honorarordnung 33 zwischen der Konferenz der
-kantonalen Vermessungsämter und der Gruppe der Freierwerbenden des
-Schweizerischen Vereins für Vermessungswesen, Ausgabe 1992, mit den
-basellandschaftlichen Modifikationen gemäss § 2 (kurz: Honorarordnung 33).
+die Vereinbarung über die Honorarordnung 33 (HO33) zwischen der Konferenz
+der kantonalen Geoinformations- und Katasterstellen (KGK) und der Marktkommission der Ingenieur-Geometer Schweiz (IGS), Ausgabe 2018, mit den
+basellandschaftlichen Ergänzungen in § 2. *
 2
-Die Honorarordnung 33 gilt auch für die Gebühren der Nachführungsarbeiten
-in der amtlichen Vermessung neuer Ordnung.
+Die HO33 gilt für die Nachführungsarbeiten der amtlichen Vermessung vorwiegend im AV93-Standard. *
 3
 Sie kann auf dem Amt für Geoinformation eingesehen oder bezogen werden. *
 § 2
-Modifikationen
+Ergänzungen *
 1
-Im Unterkapitel 332, Büroarbeiten, des Kapitels 5.2 der Honorarordnung 33
-gelten folgende Modifikationen: *
-a.
-Position 3320.1, administrative Vorbereitung Grenzmutation, umfasst zusätzlich die Eingabe eines Parzellierungsgesuches:
-1.
-für die Vermessungsstandards «halbgraphisch» (HG), «teilnumerisch» (TN) und «vollnumerisch» (VN) gilt ein Tarifpreis von je
-179.50 Fr.;
+Für Büroarbeiten gelten folgende Ergänzungen zur HO33 als Tarifpreis: *
+a. * gestützt auf § 42 Abs. 1 der Verordnung zum Raumplanungs- und Baugesetz (RBV)2) eingereichtes Parzellierungsgesuches: CHF 179.50;
+1. * …
+*
 b.
-zusätzlich gilt Position 3320.15: Begründung von Stockwerkeigentum
-(STWE) und Miteigentum (ME) gemäss Antrag der Bezirksschreiberei:
-1.
-Auftrag (AUFTR): Tarifpreis 140 Fr.;
-2.
-Anzahl (ANZ): Begründung/Löschung von STWE und/oder ME:
-Stückpreis 10 Fr.;
+Begründung von Stockwerkeigentum (STWE) und Miteigentum (ME) gemäss Antrag des Grundbuchs:
+1. * Auftrag: CHF 140.–;
+2. * Begründung/Löschung von STWE und/oder ME: Stückpreis
+CHF 10.–;
+c. * Nachführung Plankopie Gemeinde:
+1. * Auftrag: CHF 25.–;
 1) SGS 211, GS 36.0153
+2) SGS 400.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -62,127 +56,96 @@ GS 32.947
 
 211.55
 
-c.
+d. *
 
-zusätzlich gilt Position 3325.25: Nachführung Plankopie Gemeinde:
-1.
-Auftrag (AUFTR); Tarifpreis HG, TN und VN je 25 Fr.
-d.
-zusätzlich gilt Position 3320.16: Erteilte Bewilligung eines Parzellierungsgesuches:
-1.
-Bewilligung (BEW); Tarifpreis HG, TN und VN je 50 Fr.
+bei Parzellierungsgesuchen (§ 42 Abs. 1 RBV3)):
+1. * Bewilligung: CHF 50.–
+2. * Keine Bewilligung: CHF 100.–
+3. * Ausnahmebewilligung aus §§ 144–145 EG ZGB4): CHF 200.–;
+*
 e.
-Position 33231); Erfassung/Löschung eines projektierten Gebäudes bestehend aus dem Grundriss der Hauptfassade sowie die Erfassung der Gebäudenummer und des Gebäude-Identifikators (EGID) für die endgültige
-Gebäudeadresse; die Verrechnung erfolgt:
-1.
-anlässlich der laufenden Nachführung mit der Aufnahme des fertig
-gestellten Neubaus
-2.
-oder bei Nicht-Erstellung des Neubaus nach dem Ablauf der Gültigkeit der Baubewilligung
-f.
-Zusätzlich gilt Position 3323a: Änderung von bestehenden Gebäudeadressen:
-1.
-Auftrag (AUFTR): Tarifpreis 128.60 Fr.
-2.
-Gebäude (GEB): 16 Fr. pro geänderter Gebäudeadresse
-3.
-Liegenschaftsbeschrieb (DATEI): unabhängig von der Anzahl der
-Änderungen in einer Mutation einmaliger Tarifpreis 70.90 Fr.
+Erfassung/Löschung eines projektierten Gebäudes bestehend aus dem
+Grundriss der Hauptfassade sowie die Erfassung der Gebäudenummer
+und des Gebäude-Identifikators (EGID) für die endgültige Gebäudeadresse; gestützt auf Position 3323 HO33 erfolgt die Verrechnung:
+1. * anlässlich der laufenden Nachführung mit der Aufnahme des fertiggestellten Neubaus;
+2. * oder bei Nichterstellung des Neubaus nach dem Ablauf der Gültigkeit der Baubewilligung;
+f. * Änderung von bestehenden Gebäudeadressen:
+1. * Auftrag: CHF 128.60;
+2. * Gebäude: CHF 16.– pro geänderter Gebäudeadresse;
+3. * Liegenschaftsbeschreibung: unabhängig von der Anzahl der Änderungen in einer Mutation einmalig: CHF 70.90.
 2
-Die Position 3331, Material, des Kapitels 5.2 der Honorarordnung gilt modifiziert wie folgt: *
-a.
-Stein für Lagefixpunkt 3 (LFP3): 28 Fr.
-b.
-Gussschacht: 158 Fr.
-c.
-Gussschacht, Campanovo, Ø 19.5cm: 122 Fr.
-d.
-Gussschacht, Campanovo, Ø 14.5 cm: 91 Fr.
-e.
-LFP3 Gussring mit Schlaudern: 64 Fr.
-f.
-LFP3 Messingbolzen: 8 Fr.
-g.
-Messing-Grenzbolzen: 6 Fr.
-h.
-Dübel-Bolzen: 5 Fr.
-i.
-Granit-Markstein: 24 Fr.
-k.
-Kunststoffmarke: 24 Fr.
-l.
-Bodenpfahl oder Zeigerpfahl: 2 Fr.
-m. übriges Material nach effektiven Preisen zuzüglich 20% für Transport und
-Lagerung.
+Materialkosten inklusive Administration und Lagerungskosten liegen im Anhang 1 auf. *
+a. * …
+b. * …
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+i. * …
+k. * …
+l. * …
+m. * …
 3
-Aus dem Unterkapitel 334, Datenbewirtschaftung, des Kapitels 5.2 der
-Honorarordnung 33 finden Anwendung: *
+Aus dem HO33-Unterkapitel 334, Datenbewirtschaftung, finden Anwendung: *
 a. * Position 3342.1, EDV-Daten;
-
-1) Honorarordnung 33, Erweiterung Oktober 2009.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.947
-
-3
-
-211.55
-
-b. *
-
-Position 3344, Auskunftserteilung im Zusammenhang mit der amtlichen
+b. * Position 3344, Auskunftserteilung im Zusammenhang mit der amtlichen
 Vermessung:
 1.
 Zuschlag von 5% auf den Gesamtbetrag des Auftrages.
+
+3) SGS 400.11
+4) SGS 211
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.947
+
+3
+
+211.55
+
+Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20105) für Geobasisdaten und Geodienste. *
 4
-Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20101) für Geobasisdaten und Geodienste. *
+
 § 3*
 Gebühren für Arbeiten nach Zeitaufwand
 1
-Die Gebühren, die gemäss der Honorarordnung 33 nach Zeitaufwand abgerechnet werden, betragen mit Gleichsetzung zu den Architekten- und Ingenieurverträgen: Grundsätze, Honorierung und Teuerung: *
-a.
-bei der Honorarkategorie A: 206 Fr. pro Stunde
-b.
-bei der Honorarkategorie B: 175 Fr. pro Stunde
-c.
-bei der Honorarkategorie C: 149 Fr. pro Stunde
-d.
-bei der Honorarkategorie D: 129 Fr. pro Stunde
-e.
-bei der Honorarkategorie E: 108 Fr. pro Stunde
-f.
-bei der Honorarkategorie F: 98 Fr. pro Stunde
-g.
-bei der Honorarkategorie G: 88 Fr. pro Stunde
-h.
-bei Lehrlingen, 3. und 4. Lehrjahr, 75% G: 66 Fr. pro Stunde
-i.
-bei Lehrlingen, 1. und 2. Lehrjahr, 50% G: 44 Fr. pro Stunde
+Zeitaufwand kann für Leistungen in Rechnung gestellt werden, welche durch
+die HO33 nicht abgedeckt sind. Das sind insbesondere: *
+a. * Dienstbarkeitspläne und -listen;
+b. * Ergänzung nach erfolgter Auftragserteilung;
+c. * Variantenstudium beauftragt;
+d. * weitere beauftragte übergeordnete Vorabklärungen.
+e. * …
+f. * …
+g. * …
+h. * …
+i. * …
 2
-Dauern die Arbeiten über einen längeren Zeitraum, sind die Gebühren um
-10% zu reduzieren.
+Die für diese Arbeiten anzuwendende Tarifempfehlung liegt im Anhang 2
+auf. *
 § 4
 Preisentwicklung und Mehrwertsteuer
 1
-Die Gebühren für das Material gemäss Position 3331 (§ 2 Absatz 2) sowie für
-die Arbeiten nach Zeitaufwand (§ 3) werden vom Regierungsrat periodisch der
-Preisentwicklung angepasst.
+Die Gebühren für das Material (§ 2 Abs. 2) werden vom Regierungsrat periodisch gemäss der Preisentwicklung angepasst. *
 2
-Die übrigen Gebühren betragen ein teuerungsbedingtes Vielfaches der Preistarife der Honorarordnung 33, die auf der Preisbasis von 1992 beruhen. Das
-Vielfache wird durch den Anwendungsfaktor bestimmt, der vom Regierungsrat
-periodisch der Preisentwicklung angepasst wird. Der Anwendungsfaktor beträgt 1,22. *
+Die übrigen Gebühren betragen ein teuerungsbedingtes Vielfaches der Preistarife der HO33, die auf der Preisbasis von 1992 beruhen. Das Vielfache wird
+durch den Anwendungsfaktor bestimmt, der von der Kommission Preisbasis
+IGS und KGK periodisch gemäss der Preisentwicklung angepasst wird. Der
+Anwendungsfaktor beträgt 1,23. *
 3
 Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet.
 § 5
 Schlussbestimmungen
 1
-Die Verordnung vom 5. Dezember 1978 2) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
+Die Verordnung vom 5. Dezember 1978 6) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-1) SGS 211.57, GS 37.0001
-2) GS 26.870, SGS 211.55
+5) SGS 211.57, GS 37.0001
+6) GS 26.870, SGS 211.55
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -192,8 +155,8 @@ GS 32.947
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -332,6 +295,256 @@ GS 2015.004
 eingefügt
 
 GS 2015.004
+
+18.01.2022
+
+01.02.2022
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 1 Abs. 2
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§2
+
+Titel geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. a.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. a., 1.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. b., 1.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. b., 2.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. c.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. c., 1.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. d.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. d., 1.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. d., 2.
+
+eingefügt
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. d., 3.
+
+eingefügt
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. e.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. e., 1.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. e., 2.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. f.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. f., 1.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. f., 2.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 1, lit. f., 3.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. a.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. b.
+
+aufgehoben
+
+GS 2022.012
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -340,11 +553,288 @@ GS 32.947
 211.55
 
 5
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. d.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. f.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. g.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. h.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. i.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. k.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. l.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 2, lit. m.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. a.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. c.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. d.
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. e.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. g.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. h.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 1, lit. i.
+
+aufgehoben
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 3 Abs. 2
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+Anhang 1
+
+eingefügt
+
+GS 2022.012
+
+18.01.2022
+
+01.02.2022
+
+Anhang 2
+
+eingefügt
+
+GS 2022.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.947
+
+211.55
+
+6
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -372,6 +862,26 @@ geändert
 
 GS 2015.004
 
+§ 1 Abs. 1
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 1 Abs. 2
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
 § 1 Abs. 3
 
 29.03.2011
@@ -381,6 +891,16 @@ GS 2015.004
 geändert
 
 GS 37.478
+
+§2
+
+18.01.2022
+
+01.02.2022
+
+Titel geändert
+
+GS 2022.012
 
 § 2 Abs. 1
 
@@ -392,6 +912,196 @@ geändert
 
 GS 37.478
 
+§ 2 Abs. 1
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. a.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. a., 1.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. b.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. b., 1.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. b., 2.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. c.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. c., 1.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. d.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. d., 1.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. d., 2.
+
+18.01.2022
+
+01.02.2022
+
+eingefügt
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. d., 3.
+
+18.01.2022
+
+01.02.2022
+
+eingefügt
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. e.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. e., 1.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. e., 2.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. f.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. f., 1.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. f., 2.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 1, lit. f., 3.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
 § 2 Abs. 2
 
 24.06.2008
@@ -401,6 +1111,153 @@ GS 37.478
 geändert
 
 GS 36.716
+
+§ 2 Abs. 2
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. a.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. b.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. c.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. d.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. e.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. f.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. g.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. h.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. i.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. k.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.947
+
+211.55
+
+7
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 2 Abs. 2, lit. l.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 2 Abs. 2, lit. m.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
 
 § 2 Abs. 3
 
@@ -421,6 +1278,16 @@ GS 37.4
 geändert
 
 GS 2015.004
+
+§ 2 Abs. 3
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
 
 § 2 Abs. 3, lit. a.
 
@@ -472,6 +1339,126 @@ geändert
 
 GS 36.941
 
+§ 3 Abs. 1
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. a.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. b.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. c.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. d.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. e.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. f.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. g.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. h.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 3 Abs. 1, lit. i.
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+GS 2022.012
+
+§ 3 Abs. 2
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+§ 4 Abs. 1
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
 § 4 Abs. 2
 
 03.02.2009
@@ -482,6 +1469,128 @@ geändert
 
 GS 36.941
 
+§ 4 Abs. 2
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
+
+Anhang 1
+
+18.01.2022
+
+01.02.2022
+
+eingefügt
+
+GS 2022.012
+
+Anhang 2
+
+18.01.2022
+
+01.02.2022
+
+eingefügt
+
+GS 2022.012
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.947
+
+1
+
+SGS 211.55 – Anhang 1
+
+Anhang 1: Materialkosten in CHF zur laufenden
+Nachführung amtliche Vermessung
+(Stand 01.02.2022)
+Tabelle:
+Gussschacht Camponovo Typ II, 4-eckig (604.20)
+
+190.–
+
+Gussschacht Camponovo Typ I (604.10)
+
+136.–
+
+Ring mit Aufschrift «Vermessung»
+
+68.–
+
+Stein für Lagefixpunkt 3 (LFP3) rund
+
+28.–
+
+Fixpunktbolzen aus Messing
+
+10.–
+
+Gemeinde- oder Kantonsgrenzbolzen Messing
+
+10.–
+
+Grenzstein aus Granit
+
+24.–
+
+Kunststoffgrenzmarke
+
+24.–
+
+Grenzbolzen aus Messing
+
+7.–
+
+Dübel-Bolzen
+
+6.–
+
+Bodenpfahl, Zeigerpfahl oder Vermessungsnagel
+
+2.50
+
+1
+
+SGS 211.55 – Anhang 2
+
+Anhang 2: Tarife in CHF für die Regiestunden für die
+Nachführung der amtlichen Vermessung
+(Stand 01.02.2022)
+Tabelle:
+Nachführungsgeometer*in mit Eintrag im Bundesregister
+
+232.–
+
+Geomatik-Ingenieur*in Hochschule
+
+182.–
+
+Geomatiktechniker*in
+
+157.–
+
+Geomatiker*in
+
+133.–
+
+Technische*r Angestellte*r
+
+111.–
+
+Praktikant*in
+
+101.–
+
+Auszubildende 3. und 4. Jahr
+
+72.75
+
+Auszubildende 1. und 2. Jahr
+
+48.50
