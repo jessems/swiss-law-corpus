@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "fr"
-version: "2010-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/5177/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur l'orientation professionnelle, universitaire et de carrière
 
-du 11.05.2010 (version entrée en vigueur le 01.09.2010)
+du 11.05.2010 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 ###### Art. 1 Objet
 
-<sup>1</sup> Le présent règlement fixe les modalités d'application de la loi sur l'orientation professionnelle, universitaire et de carrière.
+<sup>1</sup> Le présent règlement fixe les modalités d'application de la loi sur l'orientation professionnelle, universitaire et de carrière[^1].
 
 ###### Art. 2 Consultations
 
@@ -77,7 +77,7 @@ Arrête:
 
 <sup>3</sup> L'orientation des élèves en situation de handicap se fait en collaboration avec les services compétents.
 
-<sup>4</sup> Le mode de collaboration avec les écoles du cycle d'orientation fait l'objet de directives de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>4</sup> Le mode de collaboration avec les écoles du cycle d'orientation fait l'objet de directives de la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 ###### Art. 9 Centre d'orientation universitaire
 
@@ -127,7 +127,7 @@ Arrête:
 
 ###### Art. 15 Modification
 
-<sup>1</sup> Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport (RPens) (RSF 415.0.11) est modifié comme il suit:
+<sup>1</sup> Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de la formation et des affaires culturelles (RPens) (RSF 415.0.11) est modifié comme il suit:
 
 ...
 
@@ -142,9 +142,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 11.05.2010 | Acte | acte de base | 01.09.2010 | 2010_057 |
+| 04.03.2022 | Art. 8 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 15 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 11.05.2010 | 01.09.2010 | 2010_057 |
+| Art. 8 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 15 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+
+[^1]: RSF 413.1.1
