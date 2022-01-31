@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209994/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213582/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur les droits d'accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de l'intérieur et de la justice (FDP OD DIJ)
-du 24.09.2021 (état au 01.11.2021)
+du 24.09.2021 (état au 01.02.2022)
 
 La Direction de l'intérieur et de la justice du canton de Berne,
 vu l'article 8 de la loi du 10 mars 2020 sur les fichiers centralisés de données
@@ -94,9 +94,13 @@ Allemann
 Tableau des modifications par date de décision
 Décision
 24.09.2021
+20.12.2021
+20.12.2021
 
 Entrée en vigueur
 01.11.2021
+01.02.2022
+01.02.2022
 
 Elément
 
@@ -105,10 +109,16 @@ Modification
 Référence ROB
 
 Texte législatif
+Annexe 1
+Annexe 2
 
 première version
+Contenu modifié
+Contenu modifié
 
 21-083
+22-001
+22-001
 
 152.053.2
 
@@ -120,23 +130,39 @@ Elément
 Décision
 
 Texte législatif
+Annexe 1
+Annexe 2
 
 24.09.2021
+20.12.2021
+20.12.2021
 
 Entrée en vigueur
 01.11.2021
+01.02.2022
+01.02.2022
 
 Modification
 
 Référence ROB
 
 première version
+Contenu modifié
+Contenu modifié
 
 21-083
+22-001
+22-001
 
 Profils et fonctionnalités GERES
 selon les annexes 1 et 2
 O GERES1
+
+1.1.1 Service des finances et des ressources
+But: calcul de la participation aux coûts des personnes
+concernées et des personnes ayant une obligation
+d’entretien en cas de prestations pour des enfants
+ayant un besoin particulier d’encouragement et de protection au sens de la LPEP3.
 
 1
 
@@ -146,21 +172,15 @@ RSB 152.051
 RSB 152.04
 3
 RSB 213.319
-
-1.1 Demande de droits pour le personnel: direction du Service des finances et des ressources et sa suppléance
-1.1.1 Service des finances et des ressources
-But: calcul de la participation aux coûts des personnes
-concernées et des personnes ayant une obligation
 X
 X
 X
 X
-d’entretien en cas de prestations pour des enfants
-ayant un besoin particulier d’encouragement et de
-protection au sens de la LPEP3.
 X
 
 1 Office des mineurs (OM)
+
+1.1 Demande de droits pour le personnel: direction du Service des finances et des ressources et sa suppléance
 
 canton
 
@@ -194,8 +214,7 @@ Profil standard 10: confession
 
 Profil standard 9: lien parents / enfants
 
-Profil standard 8: mesures de protection de
-l'enfant
+Profil standard 8: mesures de protection de l'enfant
 
 Profil standard 7: mesures de protection de
 l'adulte
@@ -218,7 +237,7 @@ Profil de base
 Annexe 1 à l’article 2, alinéa 2, lettre a
 152.053.2-A1
 
-(état au 01.11.2021)
+(état au 01.02.2022)
 
 Réglementation de la DIJ des droits d’accès à la plateforme GERES
 
@@ -226,8 +245,7 @@ Profils et fonctionnalités GERES
 selon les annexes 1 et 2 O GERES
 
 1.1.2 Service du droit et de l’adoption
-But: communication des informations au sens de
-l’article 268d CC1
+But: communication des informations au sens de l’article 268d CC1
 
 1
 
@@ -267,8 +285,7 @@ Profil standard 10: confession
 
 Profil standard 9: lien parents / enfants
 
-Profil standard 8: mesures de protection de
-l'enfant
+Profil standard 8: mesures de protection de l'enfant
 
 Profil standard 7: mesures de protection de
 l'adulte
@@ -294,32 +311,33 @@ Profils et fonctionnalités GERES
 selon les annexes 1 et 2
 O GERES
 
-2.1 Demande de droits pour le personnel: direction au sein de l’OAS et sa suppléance
 2.1.1 Personnel du domaine de l’assurance obligatoire des soins (suppléance comprise)
-X
-X
-X
-X
-X
-X
 But: contrôle du respect de l’obligation de contracter
 une assurance-maladie
 2.1.2 Personnel du domaine de la réduction des
 primes (suppléance comprise)
-X
-X
-X
-X
-X
-X
 But: application de la réduction des primes
 X
+X
+X
+X
+X
+X
+
+X
+X
+X
+X
+X
+X
 
 X
 
-Relation d'annonce (établissement, séjour, autre
-domicile)
+X
 
+2.1 Demande de droits pour le personnel: direction au sein de l’OAS et sa suppléance
+
+X
 5
 canton
 tous
@@ -339,6 +357,11 @@ tous
 Art. 14 LCPD, accès aux données des personnes
 bloquées
 
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
 Nationalité
 
 Confession
@@ -348,10 +371,6 @@ Etendue territoriale des données
 Historisation
 
 Droit de modification
-
-Statut des personnes (active, partie, décédée)
-
-X
 
 Sexe
 
@@ -369,8 +388,7 @@ Profil standard 10: confession
 
 Profil standard 9: lien parents / enfants
 
-Profil standard 8: mesures de protection de
-l'enfant
+Profil standard 8: mesures de protection de l'enfant
 
 Profil standard 7: mesures de protection de
 l'adulte
@@ -392,8 +410,19 @@ Profil de base
 3
 152.053.2-A1
 
-Relation d'annonce (établissement, séjour, autre
-domicile)
+X
+
+X
+
+5
+
+canton
+
+tous
+
+tous
+
+toutes
 
 tous
 
@@ -417,21 +446,16 @@ tous
 
 tous
 
-Historisation
-
 2.2 Demande de droits pour le système: responsable de l’application pour l’OAS et sa suppléance
 2.2.1 EVOK
-- Accès aux données personnelles par
-l’intermédiaire du service web de GERES en vue
-de la production de dossiers personnels complets, l’application ne permettant pas
-d’enregistrer ou de modifier notamment les noms
-et les coordonnées.
+- Accès aux données personnelles par l’intermédiaire du service web de GERES en vue de la
+production de dossiers personnels complets,
+l’application ne permettant pas d’enregistrer ou
+de modifier notamment les noms et les coordonnées.
 - Accès aux avis d’inscription aux registres par
-l’intermédiaire de l’interface de la plateforme
-(sedex) en vue de la mise à jour des dossiers
-personnels lors de changements (emménagement, mariage, déménagement, etc.)
-- Développement, maintenance, exploitation et
-assistance technique:
+l’intermédiaire de l’interface de la plateforme (sedex) en vue de la mise à jour des dossiers personnels lors de changements (emménagement,
+mariage, déménagement, etc.)
+- Développement, maintenance, exploitation et assistance technique:
 DV Bern SA (voir ch. 2.3.1)
 
 X
@@ -471,42 +495,37 @@ X
 Art. 14 LCPD, accès aux données des personnes
 bloquées
 
-Statut des personnes (active, partie, décédée)
+Relation d'annonce (établissement, séjour, autre
+domicile)
 
-toutes
+Statut des personnes (active, partie, décédée)
 
 Nationalité
 
-tous
+Sexe
 
 Confession
 
-Sexe
-
-tous
+Age
 
 Etendue territoriale des données
-canton
+
+Historisation
 
 Droit de modification
 
-Age
-
-Profil standard 11: ménage
 Profil standard 12: saisie des documents d'identité et autres documents officiels
 
-5
+Profil standard 11: ménage
 
 Profil standard 10: confession
-X
 
 Profil standard 9: lien parents / enfants
 
-X
+Profil standard 8: mesures de protection de l'enfant
 
 Profil standard 7: mesures de protection de
 l'adulte
-Profil standard 8: mesures de protection de l'enfant
 
 Profil standard 6: numéro SYMIC
 
@@ -525,27 +544,519 @@ O GERES
 Profil standard 4: mouvement de population
 
 152.053.2-A1
-
 Profil standard 2: lieu d'origine / nationalité
 
 4
 
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2
+O GERES
+
+3 Bureaux du registre foncier
+
+3.1 Demande de droits pour le personnel: direction au sein du Bureau cantonal du registre foncier et sa suppléance; délégation aux conservateurs et conservatrices en chef des bureaux régionaux et
+aux responsables des agences
+3.1.1 Personnel chargé de l’examen des demandes
+d’exonération de l’impôt sur les mutations
+cantou touX
+X
+X
+X
+X
+X
+5
+tous tous
+tous tous
+But: examen des demandes d’exonération de l’impôt
+ton
+tes
+tes
+sur les mutations
+3.1.2 Personnel chargé de l’inscription d’ayants droit
+au registre foncier
+cantou touX
+X
+X
+1
+tous tous
+tous tous
+But: vérification de la maîtrise des données lors de
+ton
+tes
+tes
+modifications dans la GCP
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
+Nationalité
+
+Confession
+
+Sexe
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+5
+152.053.2-A1
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2
+O GERES
+
+4.1.1 Tout le personnel
+But: accomplissement des tâches légales
+4.1.2 Personnel du domaine des expulsions
+But: accomplissement des tâches légales
+X
+X
+
+X
+X
+
+4 Préfectures
+
+4.1 Demande de droits pour le personnel: préfets, préfètes et leur suppléance
+
+X
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
+Nationalité
+
+Confession
+
+Sexe
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+6
+152.053.2-A1
+
+.Profils et fonctionnalités GERES
+
+selon les annexes 1 et 2
+O GERES
+
+4.2.1 Glaux Soft SA
+- Mandat: développement, maintenance et exploitation du système de gestion des affaires Evidence et assistance technique
+- Ayants droit: analystes d’affaires, ingénieurs en
+développement logiciel et personnes chargées
+de l’assistance de premier niveau
+X
+X
+
+4.2 Demande de droits pour le mandataire: Directoire des préfectures
+
+X
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
+Nationalité
+
+Confession
+
+Sexe
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+7
+152.053.2-A1
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2
+O GERES
+
+5.1.1 Tout le personnel
+But: consultation des données en vue de l’accomplissement des tâches (CC, LPEA1, OPEA2)
+
+1
+
+2
+
+RSB 213.316
+RSB 213.316.1
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
 5
 
+5.1 Demande de droits pour le personnel: présidence de chacune des onze APEA; direction au sein du Secrétariat général du directoire des APEA
+canton
+tous
+tou
+tes
+toutes
+tous
+tous
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
+Nationalité
+
+tous
+
+Confession
+
+Sexe
+
+5 Autorité de protection de l’enfant et de l’adulte (APEA)
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+8
 152.053.2-A1
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2
+O GERES
+
+6.1.1 Tout le personnel
+But: exécution des tâches fédérales et cantonales
+déléguées à la CCB
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+5
+
+6.1 Demande de droits pour le personnel: direction au sein du domaine de l’informatique de la division Support et services (DSS)
+canton
+tous
+tous
+toutes
+tous
+tous
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Statut des personnes (active, partie, décédée)
+
+Nationalité
+
+Confession
+
+Sexe
+
+6 Caisse de compensation du canton de Berne (CCB)
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 3: état civil
+
+Profil standard 2: lieu d'origine / nationalité
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+9
+152.053.2-A1
+
+7 Service de la surveillance du notariat
+7.1 Demande de droits pour les personnes inscrites au registre des notaires du canton de Berne: personnes inscrites au registre des notaires du canton de Berne
+7.1.1 Personnes inscrites au registre des notaires du
+canton de Berne; employés diplômés spécialisés
+dans le domaine du notariat; membres de la chancellerie
+But: exercice de l’activité principale; garantie de
+l’exactitude des données personnelles transmises
+lors de l’inscription des minutes au registre foncier
+ou au registre du commerce
+
+X
+
+X
+
+X
+
 Avis du Bureau pour la surveillance de la protection des données:
 Date de la version
 14.09.2021
+01.02.2022
 
 Date de l’avis
 14.09.2021
+09.12.2021
+
+X
+
+canton
+
+tous
+
+tous
+
+tous
+
+tous
+
+Art. 14 LCPD, accès aux données des personnes
+bloquées
+
+toutes
+
+Relation d'annonce (établissement, séjour, autre
+domicile)
+
+Nationalité
+
+tou
+tes
+
+Statut des personnes (active, partie, décédée)
+
+Confession
+
+Sexe
+
+Age
+
+Etendue territoriale des données
+
+Historisation
+
+Droit de modification
+
+Profil standard 12: saisie des documents d'identité et autres documents officiels
+
+Profil standard 11: ménage
+
+Profil standard 10: confession
+
+Profil standard 9: lien parents / enfants
+
+Profil standard 8: mesures de protection de l'enfant
+
+Profil standard 7: mesures de protection de
+l'adulte
+
+Profil standard 6: numéro SYMIC
+
+Profil standard 5: droit des étrangers
+
+Profil standard 4: mouvement de population
+
+Profil standard 1: numéro AVS
+
+Profil de base
+
+Profils et fonctionnalités GERES
+selon les annexes 1 et 2
+O GERES
+
+Profil standard 3: état civil
+
+152.053.2-A1
+Profil standard 2: lieu d'origine / nationalité
+
+10
 
 1
 
 152.053.2-A2
 
 Annexe 2 à l’article 2, alinéa 2, lettre b
-(état au 01.11.2021)
+(état au 01.02.2022)
 
 Réglementation de la DIJ des droits d’accès à la Gestion centrale des personnes (GCP)
 Profils GCP selon l’annexe 1 O GCP
@@ -572,53 +1083,175 @@ Profils GCP selon l’annexe 1 O GCP
 
 1 Office des assurances sociales (OAS)
 1.1 Demande de droits pour le personnel: direction au sein de l’OAS et sa suppléance
-1.1.1 Personnel du domaine de
-l’assurance obligatoire des soins (suppléance comprise)
+1.1.1 Personnel du domaine de l’assurance obligatoire des soins (suppléance
+comprise)
+X
+X
 But: contrôle du respect de l’obligation
 de contracter une assurance-maladie
 1.1.2 Personnel du domaine de la réduction des primes (suppléance comprise)
+X
+X
 But: application de la réduction des
 primes
-
-X
-
-X
-
-X
-
-X
-
 1.2 Demande de droits pour le système: responsable de l’application pour l’OAS et sa suppléance
 1.2.1 EVOK
 - Accès aux données personnelles par
 l’intermédiaire du service web de la
-GCP en vue de la production de dossiers personnels complets,
-l’application ne permettant pas
-d’enregistrer ou de modifier notamment les noms et les coordonnées.
+GCP en vue de la production de dossiers personnels complets, l’application ne permettant pas d’enregistrer
+X
+X
+ou de modifier notamment les noms
+et les coordonnées.
 - Développement, maintenance, exploitation et assistance technique:
 DV Bern SA (voir ch. 1.3.1)
-
-X
-
-X
-
 1.3 Demande de droit pour le mandataire: responsable de l’application pour l’OAS et sa suppléance (mandant)
 1.3.1 DV Bern SA
-- Mandat: développement, maintenance et exploitation d’EVOK et assistance technique
-- Ayants droit: analystes d’affaires,
-ingénieurs en développement logiciel
-
+- Mandat: développement, maintenance et exploitation d’EVOK et asX
 X
+sistance technique
+- Ayants droit: analystes d’affaires, ingénieurs en développement logiciel
 
-X
+2 Office de l’information géographique (OIG)
+2.1 Demande de droits pour le système: direction au sein de l’OIG et sa suppléance; direction au
+sein du Bureau cantonal du registre foncier et sa suppléance
 
 2
 
 152.053.2-A2
+Profils GCP selon l’annexe 1 O GCP
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+2.1.1 Capitastra
+But: tenue du registre foncier (données
+du registre foncier électronique) et des
+X
+X
+X
+données de la mensuration officielle
+(GRUDA-MO)
+2.1.2 GRUDIS
+But: système d’information sur les donX
+X
+nées relatives aux immeubles pour les
+ayants droit
+2.2 Demande de droits pour le mandataire: direction au sein de l’OIG et sa suppléance; direction
+au sein du Bureau cantonal du registre foncier et sa suppléance
+2.2.1 Bedag Solutions SA
+But: développement et maintenance de
+Capitastra et de GRUDIS
+X
+X
+X
+Ayants droit: analystes d’affaires, ingénieurs en développement logiciel
+2.2.2 TIC DIJ
+But: contrôle de la gestion des services
+GRIBE, en particulier en ce qui concerne
+Capitastra et GRUDIS, leur exploitation,
+X
+X
+les tests qui s’y rapportent et l’assistance
+technique
+Ayants droit: gestionnaires des services
+3 Office du registre du commerce (ORC)
+3.1 Demande de droits pour le personnel: direction au sein de l’ORC et sa suppléance
+3.1.1 Tout le personnel
+X
+X
+But: tenue du registre du commerce
+4 Offices des poursuites et des faillites (OPF)
+4.1 Demande de droits pour le personnel: direction au sein des OPF et sa suppléance
+4.1.1 Tout le personnel
+But: examen de la compétence à raison
+du lieu dans les procédures de poursuite
+X
+X
+et/ou de faillite; examen de la capacité
+de poursuivre et d’être poursuivi; évaluation de la fortune auprès de tiers
+
+4.2 Systèmes
+4.2.1 eXpert (poursuite)
+But: traitement des procédures de poursuite
+4.2.2 eXpert (faillite)
+But: traitement des procédures de faillite
+5 Bureaux du registre foncier
+
+X
+
+X
+
+X
+
+X
+
+3
+
+152.053.2-A2
+Profils GCP selon l’annexe 1 O GCP
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+5.1 Demande de droits pour le personnel: direction au sein du Bureau cantonal du registre foncier
+et sa suppléance; délégation aux conservateurs et conservatrices en chef des bureaux régionaux
+et aux responsables des agences
+5.1.1 Tout le personnel
+X
+X
+But: tenue du registre foncier
+5.2 Demande de droits pour le système: direction au sein du Bureau cantonal du registre foncier
+et sa suppléance; direction au sein de l’OIG et sa suppléance
+5.2.1 Capitastra
+But: tenue du registre foncier (données
+du registre foncier électronique) et des
+X
+X
+X
+données de la mensuration officielle
+(GRUDA-MO)
+5.2.2 GRUDIS
+But: système d’information sur les donX
+X
+nées relatives aux immeubles pour les
+ayants droit
+5.3 Demande de droits pour le mandataire: direction au sein du Bureau cantonal du registre foncier
+et sa suppléance; direction au sein de l’OIG et sa suppléance
+5.3.1 Bedag Solutions SA
+But: développement et maintenance de
+Capitastra et de GRUDIS
+X
+X
+X
+Ayants droit: analystes d’affaires, ingénieurs en développement logiciel
+5.3.2 TIC DIJ
+But: contrôle de la gestion des services
+GRIBE, en particulier en ce qui concerne
+Capitastra et GRUDIS, leur exploitation,
+X
+X
+les tests qui s’y rapportent et l’assistance
+technique
+Ayants droit: gestionnaires des services
 
 Avis du Bureau pour la surveillance de la protection des données:
 Date de la version
 14.09.2021
+01.02.2022
 
 Date de l’avis
 14.09.2021
+09.12.2021
