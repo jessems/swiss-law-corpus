@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.52"
 title: "Reglement über die Beförderung im 2. Ausbildungsjahr der Fachangestellten Gesundheit"
 lang: "fr"
-version: "2004-07-06"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.52/versions/5484/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.52/versions/7408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5077"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement de promotion de la deuxième année de la formation d'assistance en soins et santé communautaire
 
-du 06.07.2004 (version entrée en vigueur le 06.07.2004)
+du 06.07.2004 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -150,7 +150,7 @@ Les apprenants et apprenantes sont tenus d'effectuer un stage supplémentaire de
 
 <sup>1</sup> Toute décision prise à l'égard d'un apprenant ou d'une apprenante peut, dans les dix jours qui suivent la notification de la décision contestée, faire l'objet d'une réclamation auprès de la direction.
 
-<sup>2</sup> Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction de l'instruction publique, de la culture et du sport.
+<sup>2</sup> Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction de la formation et des affaires culturelles.
 
 # 7 Disposition finale
 
@@ -165,9 +165,11 @@ Les apprenants et apprenantes sont tenus d'effectuer un stage supplémentaire de
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 06.07.2004 | Acte | acte de base | 06.07.2004 | 2004_089 |
+| 01.04.2022 | Art. 8 al. 2 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.07.2004 | 06.07.2004 | 2004_089 |
+| Art. 8 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
