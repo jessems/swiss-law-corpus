@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.95"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Gutschein für Forschung und Entwicklung», «Gutschein für Digitalisierung und Automatisierung» und «COVID Service Pack / Innovationsförderung»)"
 lang: "fr"
-version: "2020-11-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.95/versions/6654/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.95/versions/7416/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33059"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'exécution du plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus («Chèques à la recherche et au développement», «Chèques à la digitalisation et à l'automation» et «COVID Service Pack / Soutien à l'innovation»)
 
-du 24.11.2020 (version entrée en vigueur le 24.11.2020)
+du 24.11.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -74,7 +74,7 @@ Arrête:
 
 <sup>2</sup> En remplissant la formule de demande, elle s'engage sur l'exactitude des informations et des documents fournis, elle délie les autorités de leur devoir de confidentialité et autorise ainsi lesdites autorités à communiquer entre elles.
 
-<sup>3</sup> La Promotion économique du canton de Fribourg (ci-après: la Promotion économique) évalue le dossier et soumet une proposition de décision à la Direction de l'économie et de l'emploi, qui est compétente pour allouer l'aide sollicitée ou la préaviser à l'intention du Conseil d'Etat, selon les compétences définies par la législation sur les finances de l'Etat.
+<sup>3</sup> La Promotion économique du canton de Fribourg (ci-après: la Promotion économique) évalue le dossier et soumet une proposition de décision à la Direction de l'économie, de l'emploi et de la formation professionnelle, qui est compétente pour allouer l'aide sollicitée ou la préaviser à l'intention du Conseil d'Etat, selon les compétences définies par la législation sur les finances de l'Etat.
 
 ###### Art. 7 Financement
 
@@ -112,7 +112,7 @@ Arrête:
 
 <sup>2</sup> En remplissant la formule de demande, elle s'engage sur l'exactitude des informations et des documents fournis, elle délie les autorités de leur devoir de confidentialité et autorise ainsi lesdites autorités à communiquer entre elles.
 
-<sup>3</sup> La Promotion économique évalue le dossier et soumet une proposition de décision à la Direction de l'économie et de l'emploi, qui est compétente pour allouer l'aide sollicitée ou la préaviser à l'intention du Conseil d'Etat, selon les compétences définies par la législation sur les finances de l'Etat.
+<sup>3</sup> La Promotion économique évalue le dossier et soumet une proposition de décision à la Direction de l'économie, de l'emploi et de la formation professionnelle, qui est compétente pour allouer l'aide sollicitée ou la préaviser à l'intention du Conseil d'Etat, selon les compétences définies par la législation sur les finances de l'Etat.
 
 ###### Art. 12 Financement
 
@@ -153,7 +153,7 @@ Arrête:
 
 <sup>3</sup> La société est contactée par la plate-forme Innosquare pour préciser la prestation souhaitée et évaluer une possible entrée en matière.
 
-<sup>4</sup> La plate-forme Innosquare transmet son préavis à la Promotion économique qui évalue le dossier sur la base d'une analyse externe et soumet une proposition de décision à la Direction de l'économie et de l'emploi, qui est compétente pour allouer l'aide sollicitée.
+<sup>4</sup> La plate-forme Innosquare transmet son préavis à la Promotion économique qui évalue le dossier sur la base d'une analyse externe et soumet une proposition de décision à la Direction de l'économie, de l'emploi et de la formation professionnelle, qui est compétente pour allouer l'aide sollicitée.
 
 ###### Art. 17 Financement
 
@@ -200,9 +200,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Acte | acte de base | 24.11.2020 | 2020_163 |
+| 01.04.2022 | Art. 6 al. 3 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 11 al. 3 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 16 al. 4 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.11.2020 | 24.11.2020 | 2020_163 |
+| Art. 6 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 11 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 16 al. 4 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
