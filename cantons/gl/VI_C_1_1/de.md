@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/1"
 title: "Steuergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/1/versions/2262/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20C/1/1/versions/2264/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz \*
 
 (StG)
 
-Vom 07.05.2000 (Stand 01.01.2022)
+Vom 07.05.2000 (Stand 01.02.2022)
 
 (Erlassen von der Landsgemeinde am 7. Mai 2000)
 
@@ -1890,7 +1890,7 @@ Vom 07.05.2000 (Stand 01.01.2022)
 
 ###### Art. 165a
 
-<sup>1</sup> Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben. \*
+<sup>1</sup> Der Steuerpflichtige kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung bei einer von der Steuerbehörde unabhängigen Steuerrekurskommission schriftlich Beschwerde erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung. \*
 
 <sup>2</sup> Die Beschwerde ist zu begründen. Es können alle Mängel des angefochtenen Entscheides und des vorangegangenen Verfahrens gerügt werden. \*
 
@@ -1902,7 +1902,7 @@ Vom 07.05.2000 (Stand 01.01.2022)
 
 ###### Art. 166 Beschwerdefrist und Klagebefugnis
 
-<sup>1</sup> Gegen den Beschwerdeentscheid der Steuerrekurskommission können der Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes über die Verwaltungsrechtspflege erheben. \*
+<sup>1</sup> Gegen den Beschwerdeentscheid der Steuerrekurskommission können der Steuerpflichtige und die Veranlagungsbehörde innert 30 Tagen nach Zustellung Verwaltungsgerichtsbeschwerde im Sinne von Artikel 105 des Gesetzes über die Verwaltungsrechtspflege erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung. \*
 
 <sup>2</sup> Im Verfahren bei Erhebung der Quellensteuer steht das Beschwerderecht auch dem Schuldner der steuerbaren Leistung zu.
 
@@ -2169,7 +2169,7 @@ Vom 07.05.2000 (Stand 01.01.2022)
 
 ###### Art. 199 \* Beschwerde
 
-<sup>1</sup> Gegen den Entscheid der kantonalen Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung unmittelbar Beschwerde beim Verwaltungsgericht erheben.
+<sup>1</sup> Gegen den Entscheid der kantonalen Steuerverwaltung kann der Steuerpflichtige innert 30 Tagen nach Zustellung unmittelbar Beschwerde beim Verwaltungsgericht erheben. Die Vorschriften von Artikel 90 des Gesetzes über die Verwaltungsrechtspflege finden dabei keine Anwendung. \*
 
 <sup>2</sup> … \*
 
@@ -2989,6 +2989,9 @@ SBE VII/6 197
 | 05.05.2019 | 01.01.2020 | Art. 201 Abs. 1, 2. | geändert | SBE 2019 22 |
 | 05.05.2019 | 01.01.2020 | Art. 207 Abs. 1 | geändert | SBE 2019 22 |
 | 05.05.2019 | 01.01.2020 | Art. 260b | eingefügt | SBE 2019 22 |
+| 05.09.2021 | 01.02.2022 | Art. 165a Abs. 1 | geändert | SBE 2021 29 |
+| 05.09.2021 | 01.02.2022 | Art. 166 Abs. 1 | geändert | SBE 2021 29 |
+| 05.09.2021 | 01.02.2022 | Art. 199 Abs. 1 | geändert | SBE 2021 29 |
 | 05.09.2021 | 01.01.2022 | Art. 86 | Sachüberschrift geänd. | SBE 2021 38 |
 | 05.09.2021 | 01.01.2022 | Art. 86 Abs. 1 | geändert | SBE 2021 38 |
 | 05.09.2021 | 01.01.2022 | Art. 86 Abs. 2 | geändert | SBE 2021 38 |
@@ -3338,10 +3341,12 @@ SBE VII/6 197
 | Art. 160 Abs. 3 | 05.09.2021 | 01.01.2022 | eingefügt | SBE 2021 38 |
 | Titel 1.8.4a. | 04.05.2014 | 01.01.2015 | geändert | SBE 2014 37 |
 | Art. 165a Abs. 1 | 04.05.2014 | 01.01.2015 | geändert | SBE 2014 37 |
+| Art. 165a Abs. 1 | 05.09.2021 | 01.02.2022 | geändert | SBE 2021 29 |
 | Art. 165a Abs. 2 | 04.05.2014 | 01.01.2015 | geändert | SBE 2014 37 |
 | Art. 165a Abs. 3 | 04.05.2014 | 01.01.2015 | aufgehoben | SBE 2014 37 |
 | Titel 1.8.5. | 04.05.2014 | 01.01.2015 | geändert | SBE 2014 37 |
 | Art. 166 Abs. 1 | 04.05.2014 | 01.01.2015 | geändert | SBE 2014 37 |
+| Art. 166 Abs. 1 | 05.09.2021 | 01.02.2022 | geändert | SBE 2021 29 |
 | Art. 167 Abs. 1 | 04.05.2014 | 01.01.2015 | aufgehoben | SBE 2014 37 |
 | Art. 168 | 04.05.2008 | 01.01.2009 | aufgehoben | SBE X/7 517 |
 | Art. 176 Abs. 1a | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 479 |
@@ -3365,6 +3370,7 @@ SBE VII/6 197
 | Art. 192 Abs. 3 | 04.05.2008 | 01.01.2009 | geändert | SBE X/7 517 |
 | Art. 199 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 49 |
 | Art. 199 | 04.05.2008 | 01.01.2009 | totalrevidiert | SBE X/7 517 |
+| Art. 199 Abs. 1 | 05.09.2021 | 01.02.2022 | geändert | SBE 2021 29 |
 | Art. 199 Abs. 2 | 04.05.2014 | 01.01.2015 | aufgehoben | SBE 2014 37 |
 | Art. 200 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 317 |
 | Art. 200 | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/5 337 |
