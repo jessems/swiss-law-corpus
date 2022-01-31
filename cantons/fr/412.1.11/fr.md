@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "fr"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/6435/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/7294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les études gymnasiales
 
 (REG)
 
-du 15.04.1998 (version entrée en vigueur le 01.08.2020)
+du 15.04.1998 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -56,7 +56,7 @@ Arrête:
 
 <sup>1</sup> Les demandes d'admission sont adressées à la Conférence des recteurs.
 
-<sup>2</sup> Les indications relatives aux demandes d'admission, notamment le délai d'inscription, sont publiées par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) dans la Feuille officielle, en janvier.
+<sup>2</sup> Les indications relatives aux demandes d'admission, notamment le délai d'inscription, sont publiées par la Direction de la formation et des affaires culturelles (ci-après: la Direction) dans la Feuille officielle, en janvier.
 
 ###### Art. 4 Compétence de décision
 
@@ -306,6 +306,7 @@ BL/AGS 1998 f 179 / d 178
 | 07.01.2020 | Art. 27 | titre modifié | 01.08.2020 | 2020_002 |
 | 07.01.2020 | Art. 27 al. 1 | modifié | 01.08.2020 | 2020_002 |
 | 07.01.2020 | Art. 27 al. 2 | introduit | 01.08.2020 | 2020_002 |
+| 04.03.2022 | Art. 3 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -313,6 +314,7 @@ BL/AGS 1998 f 179 / d 178
 |---|---|---|---|---|
 | Acte | acte de base | 15.04.1998 | 15.08.1998 | BL/AGS 1998 f 179 / d 178 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 8 | modifié | 20.01.2004 | 01.01.2004 | 2004_014 |
 | Art. 8 | modifié | 09.12.2009 | 01.01.2010 | 2009_134 |
