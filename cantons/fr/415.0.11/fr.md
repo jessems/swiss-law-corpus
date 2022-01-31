@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "415.0.11"
-title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
+title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6993/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/7301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
 
 415.0.11
 
-Règlement relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport
+Règlement relatif au personnel enseignant de la Direction de la formation et des affaires culturelles
 
 (RPEns)
 
-du 14.03.2016 (version entrée en vigueur le 01.01.2022)
+du 14.03.2016 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 2 Champ d'application
 
-<sup>1</sup> Ce règlement s'applique au personnel enseignant dépendant de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) et qui est soumis à la législation sur le personnel de l'Etat.
+<sup>1</sup> Ce règlement s'applique au personnel enseignant dépendant de la Direction de la formation et des affaires culturelles (ci-après: la Direction) et qui est soumis à la législation sur le personnel de l'Etat.
 
 <sup>2</sup> Les membres du corps professoral de l'Université et de la Haute Ecole pédagogique ne sont pas soumis à ce règlement.
 
@@ -505,12 +505,16 @@ Arrête:
 | 30.11.2021 | Art. 14 al. 1, d) | abrogé | 01.01.2022 | 2021_158 |
 | 30.11.2021 | Art. 14 al. 1, e) | modifié | 01.01.2022 | 2021_158 |
 | 30.11.2021 | Art. 14 al. 3 | modifié | 01.01.2022 | 2021_158 |
+| 04.03.2022 | Titre de l'acte | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.03.2016 | 01.03.2016 | 2016_036 |
+| Titre de l'acte | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 al. 1, b) | modifié | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 14 al. 1, d) | abrogé | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 al. 1, e) | modifié | 30.11.2021 | 01.01.2022 | 2021_158 |

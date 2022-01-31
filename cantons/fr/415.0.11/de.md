@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "415.0.11"
-title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
+title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/6993/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.0.11/versions/7301/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "lexwork"
 ---
 
 415.0.11
 
-Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht
+Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht
 
 (LPR)
 
-vom 14.03.2016 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 2 Geltungsbereich
 
-<sup>1</sup> Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport (die Direktion) und der Gesetzgebung über das Staatspersonal untersteht.
+<sup>1</sup> Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) und der Gesetzgebung über das Staatspersonal untersteht.
 
 <sup>2</sup> Die Mitglieder des Lehrkörpers der Universität und der Pädagogischen Hochschule sind diesem Reglement nicht unterstellt.
 
@@ -505,12 +505,16 @@ beschliesst:
 | 30.11.2021 | Art. 14 Abs. 1, d) | aufgehoben | 01.01.2022 | 2021_158 |
 | 30.11.2021 | Art. 14 Abs. 1, e) | geändert | 01.01.2022 | 2021_158 |
 | 30.11.2021 | Art. 14 Abs. 3 | geändert | 01.01.2022 | 2021_158 |
+| 04.03.2022 | Erlasstitel | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.03.2016 | 01.03.2016 | 2016_036 |
+| Erlasstitel | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 Abs. 1, b) | geändert | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 14 Abs. 1, d) | aufgehoben | 30.11.2021 | 01.01.2022 | 2021_158 |
 | Art. 14 Abs. 1, e) | geändert | 30.11.2021 | 01.01.2022 | 2021_158 |
