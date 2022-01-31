@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.93.12"
 title: "Reglement betreffend die Kommission für Grundstückerwerb"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7030/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.93.12/versions/7242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5518"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement betreffend die Kommission für Grundstückerwerb
 
-vom 28.12.1984 (Fassung in Kraft getreten am 01.01.2022)
+vom 28.12.1984 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommission für Grundstückerwerb (die Kommission) schätzt die Grundstücke und Rechte, die für die Verwirklichung von Projekten und die Erfüllung von anderen Aufgaben des Staates erforderlich sind. Ausgenommen sind Projekte und Aufgaben, für die das Amt für Wald und Natur zuständig ist.
 
-<sup>2</sup> Sie ist der Raumplanungs-, Umwelt- und Baudirektion (die Direktion) administrativ zugewiesen.
+<sup>2</sup> Sie ist der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion) administrativ zugewiesen.
 
 ###### Art. 2 Zusammensetzung
 
@@ -190,6 +190,7 @@ BL/AGS 1984 f 418 / d 427
 | 02.04.2019 | Art. 1 Abs. 1 | geändert | 01.04.2019 | 2019_023 |
 | 04.06.2019 | Art. 15 Abs. 1, e) | geändert | 01.07.2019 | 2019_043 |
 | 14.12.2021 | Art. 2 Abs. 1, d) | geändert | 01.01.2022 | 2021_186 |
+| 18.02.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -201,6 +202,7 @@ BL/AGS 1984 f 418 / d 427
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
 | Art. 1 Abs. 1 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 1 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 2 | geändert | 16.09.1996 | 01.10.1996 | BL/AGS 1996 f 406 / d 410 |
 | Art. 2 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
