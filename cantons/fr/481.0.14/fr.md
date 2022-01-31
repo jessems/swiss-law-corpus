@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.0.14"
 title: "Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen"
 lang: "fr"
-version: "2018-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.0.14/versions/5324/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.0.14/versions/7315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6248"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la participation de l'Etat au financement de nouvelles institutions culturelles fondées par des tiers
 
-du 29.05.2018 (version entrée en vigueur le 01.06.2018)
+du 29.05.2018 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -53,7 +53,7 @@ Arrête:
 
 ###### Art. 5 Procédure et compétence
 
-<sup>1</sup> Toute demande de subvention doit être adressée à la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction), accompagnée d'une présentation exhaustive de l'institution culturelle concernée, d'un budget détaillé et d'un plan de financement. L'institution a l'obligation de fournir, sur demande, tous les autres renseignements et toutes les pièces justificatives nécessaires.
+<sup>1</sup> Toute demande de subvention doit être adressée à la Direction de la formation et des affaires culturelles (ci-après: la Direction), accompagnée d'une présentation exhaustive de l'institution culturelle concernée, d'un budget détaillé et d'un plan de financement. L'institution a l'obligation de fournir, sur demande, tous les autres renseignements et toutes les pièces justificatives nécessaires.
 
 <sup>2</sup> Dans les limites des disponibilités budgétaires, la Direction est compétente pour décider de l'octroi de la subvention demandée ou d'une partie seulement de celle-ci.
 
@@ -93,9 +93,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 29.05.2018 | Acte | acte de base | 01.06.2018 | 2018_033 |
+| 04.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 29.05.2018 | 01.06.2018 | 2018_033 |
+| Art. 5 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
