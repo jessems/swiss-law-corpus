@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "481.6.11"
 title: "Reglement des Naturhistorischen Museums"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/24472/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5481"
 format: "pdf"
 ---
 
 481.6.11
 Reglement des Naturhistorischen Museums
-vom 02.02.1993 (Fassung in Kraft getreten am 01.10.2014)
+vom 02.02.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen Institutionen des Staates (KISG);
@@ -34,8 +34,7 @@ Er kann durch einen stellvertretenden Direktor in seinen Aufgaben unterstützt w
 3
 Er bereitet die Geschäfte vor, welche die Kommission zu behandeln hat.
 4
-Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die
-EKSD) angestellt; er untersteht dem Amt für Kultur.
+Der Direktor wird von der Direktion für Bildung und kulturelle Angelegenheiten (die BKAD) angestellt; er untersteht dem Amt für Kultur.
 Art. 2
 Kommission – Zusammensetzung
 1
@@ -84,7 +83,7 @@ Art. 4
 Kommission – Sitzungen
 1
 Die Kommission tagt mindestens zweimal pro Jahr und sooft der Präsident
-es für nötig hält. Sie muss ausserdem einberufen werden, wenn die EKSD
+es für nötig hält. Sie muss ausserdem einberufen werden, wenn die BKAD
 oder drei Mitglieder dies verlangen.
 2
 Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -94,7 +93,10 @@ ist stimmberechtigt; bei Stimmengleichheit hat er den Stichentscheid. Es wird
 eine geheime Abstimmung durchgeführt, wenn ein Mitglied dies verlangt.
 4
 Über die Beratungen der Kommission wird Protokoll geführt.
-2 Sammlungen
+2
+
+Sammlungen
+
 Art. 5
 Zugang zu den Sammlungen des Museums
 1
@@ -121,7 +123,7 @@ Art. 7
 
 Tausch, Veräusserung, Ausleihe und Hinterlegung von Gegenständen und Sammlungen
 1
-Die EKSD entscheidet über Tausch und Veräusserung eines bedeutenden
+Die BKAD entscheidet über Tausch und Veräusserung eines bedeutenden
 Gegenstandes aus den Sammlungen des Museums.
 2
 Der Direktor entscheidet über Ausleihe und Hinterlegung eines Gegenstandes aus den Sammlungen des Museums.
@@ -129,7 +131,8 @@ Der Direktor entscheidet über Ausleihe und Hinterlegung eines Gegenstandes aus 
 Der Vertrag nennt die Auflagen und Bedingungen, die mit der Ausleihe, der
 Hinterlegung oder dem Tausch verbunden sind.
 4
-Die EKSD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger
+Die BKAD und der Direktor können solche Geschäfte aus Gründen des
+Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger
 oder der Institutionsführung beschränken oder verweigern.
 Art. 8
 Kauf von Gegenständen und Sammlungen
@@ -140,7 +143,7 @@ Verzeichnis der Sammlungen
 1
 Das Museum erlässt in Zusammenarbeit mit den betroffenen Instituten der
 Universität und den betroffenen Dienststellen Richtlinien für die Erstellung
-der Verzeichnisse. Diese Richtlinien sind von der EKSD zu genehmigen.
+der Verzeichnisse. Diese Richtlinien sind von der BKAD zu genehmigen.
 2
 Sie sorgt für eine regelmässige Nachführung der Verzeichnisse.
 Art. 10
@@ -163,7 +166,7 @@ Verzeichnis der wissenschaftlichen und didaktischen Geräte
 Die wissenschaftlichen und didaktischen Geräte, die für den naturwissenschaftlichen Unterricht an den Anstalten des Staates verwendet werden, sind
 vom betroffenen Organ, von der betroffenen Dienststelle oder Anstalt zu erfassen.
 2
-Hat ein wissenschaftliches oder didaktisches Gerät für seinen Anwender offensichtlich keinen praktischen Nutzen mehr, sondern ist einzig noch historisch von Interesse, so informiert das betroffene Organ, die betroffene Dienststelle oder Anstalt das Museum darüber. Nachdem das Museum die Stellungnahme der EKSD eingeholt hat, kann es entscheiden, ob es dieses Gerät in
+Hat ein wissenschaftliches oder didaktisches Gerät für seinen Anwender offensichtlich keinen praktischen Nutzen mehr, sondern ist einzig noch historisch von Interesse, so informiert das betroffene Organ, die betroffene Dienststelle oder Anstalt das Museum darüber. Nachdem das Museum die Stellungnahme der BKAD eingeholt hat, kann es entscheiden, ob es dieses Gerät in
 seine Sammlungen aufnehmen will.
 3
 
@@ -184,7 +187,7 @@ Verfügung.
 Art. 13
 Ausstellungen – Öffnungszeiten
 1
-Die Ausstellungen sind der Öffentlichkeit während den von der EKSD auf
+Die Ausstellungen sind der Öffentlichkeit während den von der BKAD auf
 Antrag des Direktors festgesetzten Zeiten zugänglich.
 2
 Der Direktor kann auf Anfrage, vor allem für Schulen oder Gruppen, Besuche ausserhalb der Öffnungszeiten bewilligen.
@@ -221,38 +224,47 @@ Art. 16
 Mittel
 1
 Der Fonds wird gespiesen durch:
-a) die Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
+a) die Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die direkten Kantonssteuern 2) gewährt
+werden;
 b) den Ertrag des Fondsvermögens;
 c) alle anderen Mittel, die ihm zugewiesen werden können.
 2
-In den Fonds können mit dem Einverständnis der EKSD auch Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen
+In den Fonds können mit dem Einverständnis der BKAD auch Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen
 wird.
 Art. 17
 Zuständigkeit
 1
-Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so entscheidet der Staatsrat.
+Die BKAD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so entscheidet der Staatsrat.
 Art. 18
 Verwaltung
 1
 Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom
-10. Dezember 2007 über die kulturellen Angelegenheiten eingesetzt wird,
+10. Dezember 2007 über die kulturellen Angelegenheiten 3) eingesetzt wird,
 verwaltet.
-5 Schlussbestimmungen
-Art. 19
-Aufhebung bisherigen Rechts
-1
-Es werden aufgehoben:
-a) der Beschluss vom 18. Juli 1972 betreffend das Statut des Naturhistorischen Museums (SGF 481.6.11);
-b)
 
-das Reglement der Kommission des Naturhistorischen Museums vom
-18. Juli 1972 (SGF 481.6.12).
+2)
+3)
+
+SGF 631.1
+SGF 480.11
+
 5
 
 481.6.11
 
 Naturhistorisches Museum – R
 
+5
+
+Schlussbestimmungen
+
+Art. 19
+Aufhebung bisherigen Rechts
+1
+Es werden aufgehoben:
+a) der Beschluss vom 18. Juli 1972 betreffend das Statut des Naturhistorischen Museums (SGF 481.6.11);
+b) das Reglement der Kommission des Naturhistorischen Museums vom
+18. Juli 1972 (SGF 481.6.12).
 Art. 20
 Inkrafttreten
 1
@@ -279,6 +291,15 @@ Beschluss
 04.02.2003
 04.02.2003
 30.09.2014
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -292,6 +313,15 @@ Art. 13
 Art. 16
 Art. 17
 Art. 18
+Art. 1 Abs. 4
+Art. 4 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 4
+Art. 9 Abs. 1
+Art. 11 Abs. 2
+Art. 13 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -305,6 +335,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.1993
@@ -318,6 +357,15 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.10.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 107 / d 107
@@ -331,49 +379,94 @@ BL/AGS 1993 f 107 / d 107
 2003_029
 2003_029
 2014_074
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Inkrafttreten
 01.01.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.10.2014
 
 Quelle (ASF seit 2002)
 BL/AGS 1993 f 107 / d 107
 2003_029
+2022_026
 2002_120
 2003_029
+2022_026
 2003_029
+2022_026
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2014_074
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
+Art. 1 Abs. 4
 Art. 4
 Art. 4
+Art. 4 Abs. 1
 Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 4
 Art. 9
+Art. 9 Abs. 1
 Art. 11
+Art. 11 Abs. 2
 Art. 13
+Art. 13 Abs. 1
 Art. 16
+Art. 16 Abs. 2
 Art. 17
+Art. 17 Abs. 1
 Art. 18
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -388,14 +481,23 @@ geändert
 Beschluss
 02.02.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 30.09.2014
 
 7

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "481.6.11"
 title: "Reglement des Naturhistorischen Museums"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/24472/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/260210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5481"
 format: "pdf"
 ---
 
 481.6.11
 Règlement concernant le Musée d'histoire naturelle
-du 02.02.1993 (version entrée en vigueur le 01.10.2014)
+du 02.02.1993 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 octobre 1991 sur les institutions culturelles de l'Etat (LICE);
@@ -34,9 +34,7 @@ Il peut être secondé dans ses tâches par un directeur adjoint.
 3
 Il prépare les affaires à traiter par la commission.
 4
-Le directeur est engagé par la Direction de l'instruction publique, de la
-culture et du sport (ci-après: la DICS) et est subordonné au Service de la
-culture.
+Le directeur est engagé par la Direction de la formation et des affaires culturelles (ci-après: la DFAC) et est subordonné au Service de la culture.
 Art. 2
 Commission – Composition
 1
@@ -83,7 +81,7 @@ Commission – Séances
 1
 La commission se réunit au moins deux fois par an et aussi souvent que le
 président l'estime nécessaire. Elle doit être en outre convoquée à la demande
-de la DICS ou de trois membres.
+de la DFAC ou de trois membres.
 2
 Elle ne peut prendre de décision que si la majorité de ses membres est présente.
 3
@@ -122,14 +120,14 @@ soient perturbés.
 Art. 7
 Echanges, aliénations, prêts et dépôts d'objets et de collections
 1
-La DICS décide de tout échange ou aliénation d'un objet significatif appartenant aux collections du Musée.
+La DFAC décide de tout échange ou aliénation d'un objet significatif appartenant aux collections du Musée.
 2
 Le directeur décide de tout prêt ou dépôt d'un objet appartenant aux collections du Musée.
 3
 Le contrat indique les charges et conditions qui sont liées au prêt, au dépôt
 ou à l'échange.
 4
-La DICS et le directeur peuvent restreindre ou refuser de telles transactions
+La DFAC et le directeur peuvent restreindre ou refuser de telles transactions
 pour des motifs tirés de la protection du patrimoine culturel, de la protection
 de la personnalité, de la volonté des déposants ou de la gestion de l'institution.
 Art. 8
@@ -141,7 +139,7 @@ réservées.
 Art. 9
 Recensement des collections
 1
-Le Musée émet des directives pour l'établissement des recensements, en collaboration avec les instituts universitaires et les services concernés. Ces directives sont approuvées par la DICS.
+Le Musée émet des directives pour l'établissement des recensements, en collaboration avec les instituts universitaires et les services concernés. Ces directives sont approuvées par la DFAC.
 2
 Il veille à ce que les recensements soient régulièrement mis à jour.
 Art. 10
@@ -169,9 +167,12 @@ le service ou l'établissement concerné.
 Lorsqu'un instrument scientifique ou didactique paraît ne plus présenter
 d'utilité pratique pour son utilisateur mais seulement un intérêt historique,
 l'organe, le service ou l'établissement concerné en informe le Musée. Après
-avoir pris l'avis de la DICS, le Musée peut décider d'adjoindre cet instrument
+avoir pris l'avis de la DFAC, le Musée peut décider d'adjoindre cet instrument
 à ses collections.
-3 Expositions et autres manifestations
+3
+
+Expositions et autres manifestations
+
 Art. 12
 Expositions – Collaboration entre le Musée et les instituts
 1
@@ -183,7 +184,7 @@ Art. 13
 Expositions – Heures d'ouverture
 1
 Les expositions sont accessibles au public durant les heures d'ouverture
-fixées par la DICS, sur la proposition du directeur.
+fixées par la DFAC, sur la proposition du directeur.
 2
 Le directeur peut autoriser, sur demande, des visites en dehors des heures
 d'ouverture, en particulier pour les écoles ou les groupes.
@@ -220,20 +221,20 @@ Art. 16
 Ressources
 1
 Le Fonds est alimenté par:
-a) les legs, dons, et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi sur les impôts cantonaux;
+a) les legs, dons, et les libéralités consenties en sa faveur en vertu de l'ar ticle 36 let. m de la loi sur les impôts cantonaux directs 2);
 b) le produit de la fortune du Fonds;
 c) toutes les autres ressources qui peuvent lui être affectées.
 2
-Le Fonds peut recevoir, sous réserve de l'accord de la DICS, des libéralités
+Le Fonds peut recevoir, sous réserve de l'accord de la DFAC, des libéralités
 dont l'affectation est proposée par le donateur.
 Art. 17
 Fonctionnement
 1
-La DICS décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 20'000 francs relève du Conseil d'Etat.
+La DFAC décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 20'000 francs relève du Conseil d'Etat.
 Art. 18
 Gestion
 1
-Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles.
+Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles 3).
 5
 
 Dispositions finales
@@ -245,6 +246,11 @@ Sont abrogés:
 a) l'arrêté du 18 juillet 1972 concernant le statut du Musée d'histoire naturelle (RSF 481.6.11);
 b) le règlement du 18 juillet 1972 de la Commission du Musée d'histoire
 naturelle (RSF 481.6.12).
+2)
+3)
+
+RSF [[FR|631.1]
+RSF 480.11
 
 5
 
@@ -258,7 +264,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur avec effet rétroactif au 1 er janvier
 1993.
 2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et im primé en livrets.
 
 6
 
@@ -281,6 +287,15 @@ Elément touché
 04.02.2003
 04.02.2003
 30.09.2014
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Acte
 Art. 4
@@ -293,10 +308,28 @@ Art. 13
 Art. 16
 Art. 17
 Art. 18
+Art. 1 al. 4
+Art. 4 al. 1
+Art. 7 al. 1
+Art. 7 al. 4
+Art. 9 al. 1
+Art. 11 al. 2
+Art. 13 al. 1
+Art. 16 al. 2
+Art. 17 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -321,6 +354,15 @@ vigueur
 01.01.2003
 01.01.2003
 01.10.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -328,14 +370,23 @@ Entrée en
 vigueur
 01.01.1993
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
+01.02.2022
 01.10.2014
 
 Source (ROF depuis 2002)
@@ -351,19 +402,37 @@ BL/AGS 1993 f 107 / d 107
 2003_029
 2003_029
 2014_074
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1
+Art. 1 al. 4
 Art. 4
 Art. 4
+Art. 4 al. 1
 Art. 7
+Art. 7 al. 1
+Art. 7 al. 4
 Art. 9
+Art. 9 al. 1
 Art. 11
+Art. 11 al. 2
 Art. 13
+Art. 13 al. 1
 Art. 16
+Art. 16 al. 2
 Art. 17
+Art. 17 al. 1
 Art. 18
 
 Type de
@@ -379,30 +448,57 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 02.02.1993
 04.02.2003
+04.03.2022
 14.11.2002
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 04.02.2003
+04.03.2022
 30.09.2014
 
 7
 
 BL/AGS 1993 f 107 / d 107
 2003_029
+2022_026
 2002_120
 2003_029
+2022_026
 2003_029
+2022_026
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2003_029
+2022_026
 2014_074
