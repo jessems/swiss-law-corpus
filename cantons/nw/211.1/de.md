@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/210729/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches *
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
-vom 24. April 1988 (Stand 1. November 2020)
+vom 24. April 1988 (Stand 1. Februar 2022)
 
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 52
@@ -131,8 +131,7 @@ Anfechtung der Vaterschaftsanerkennung (Art. 259 und 260a
 ZGB);
 4.
 Vaterschaftsprozess (Art. 261 ZGB);
-5. * Vorkehren betreffend geistesschwache oder geisteskranke Hausgenossinnen und Hausgenossen (Art. 333 ZGB);
-6. * …
+5.–6. * …
 7.
 Erfüllung der weitern ihm durch die Gesetzgebung zugewiesenen
 Aufgaben.
@@ -163,16 +162,14 @@ Bildung der Erbschaftslose (Art. 611 ZGB);
 Mitwirkung bei der Erbteilung (Art. 609 Abs. 1 ZGB);
 8.
 Inventaraufnahme gemäss Art. 70;
+9.
+Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen
+Aufgaben.
 1
 
 3
 
 211.1
-9.
-
-Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen
-Aufgaben.
-
 Art. 9 *
 
 Kantonales Steueramt
@@ -219,6 +216,16 @@ Aufgaben.
 Diese Abteilung ist eine Verwaltungsabteilung des Amtes für Schuldbetreibung und Konkurs.
 2
 
+Art. 10a *
+
+Kantonspolizei
+
+Die Kantonspolizei ist zuständig in folgenden Fällen:
+1.
+Anordnung der Versteigerung einer gefundenen Sache (Art. 721
+Abs. 2 ZGB);
+1
+
 3)
 4)
 
@@ -228,20 +235,12 @@ SR 210
 SR 210
 
 211.1
-Art. 10a *
-
-Kantonspolizei
-
-Die Kantonspolizei ist zuständig in folgenden Fällen:
-1.
-Anordnung der Versteigerung einer gefundenen Sache (Art. 721
-Abs. 2 ZGB);
 2.
+3.
+
 Entgegennahme von Anzeigen über den Fund von Tieren
 (Art. 720a Abs. 2 ZGB);
-3.
 Erfüllung weiterer ihr durch die Gesetzgebung zugewiesener Aufgaben.
-1
 
 Art. 11 *
 
@@ -285,17 +284,8 @@ Aufgaben.
 
 Art. 14 *
 
-5)
-6)
-
 …
 
-vgl. NG 741.41
-SR 211.231
-
-5
-
-211.1
 Art. 15
 
 Regierungsrat
@@ -305,7 +295,19 @@ Der Regierungsrat ist zuständig in folgenden Fällen:
 3.
 Erhebung der Klage auf Auflösung eines Vereines (Art. 78 ZGB);
 4.–5. * …
+1
+
+5)
+6)
+
+vgl. NG 741.41
+SR 211.231
+
+5
+
+211.1
 6.
+
 Bezeichnung der Ehe- und Familienberatungsstelle (Art. 171
 ZGB);
 7.
@@ -322,8 +324,6 @@ Landes;
 10b. * Erteilen von Verleihungen zur Benützung des Untergrundes;
 11. Erfüllung der weitern ihm durch die Gesetzgebung zugewiesenen
 Aufgaben.
-1
-
 2.3 … *
 Art. 15a *
 
@@ -351,9 +351,6 @@ Der Kanton bildet einen Zivilstandskreis.
 
 Er führt ein Zivilstandsamt mit Sitz in Stans.
 
-6
-
-211.1
 Art. 18 *
 
 Aufsicht
@@ -362,6 +359,9 @@ Die zuständige Direktion ist die Aufsichtsbehörde im Sinne von Art. 45
 ZGB.
 1
 
+6
+
+211.1
 Art. 18a *
 1
 
@@ -417,9 +417,6 @@ durch das kantonale Zivilstandsamt, wenn es für die Beurkundung zuständig ist;
 durch die Einwohnerkontrolle der Gemeinde, wenn diese die Meldung von einem ausserkantonalen Zivilstandsamt erhält.
 1
 
-7
-
-211.1
 Art. 18f *
 
 Beschwerde
@@ -432,6 +429,9 @@ Verfügungen und Beschwerdeentscheide der Aufsichtsbehörde können binnen 20 Ta
 Verwaltungsgericht angefochten werden.
 2
 
+7
+
+211.1
 3.3 Juristische Personen des kantonalen Rechts
 3.3.1 Allgemeine Bestimmungen
 Art. 19
@@ -462,13 +462,6 @@ und Statuten geregelt.
 Soweit die Satzungen und Statuten keine Vorschriften enthalten, gelten die Bestimmungen gemäss Art. 23–28.
 2
 
-7)
-
-8
-
-NG 181.1
-
-211.1
 3.3.2 Genossenschaften
 Art. 22
 
@@ -490,6 +483,13 @@ Mittel und Haftung.
 In den Satzungen von Alpgenossenschaften müssen zudem Bestimmungen über den Erwerb von Alptiteln enthalten sein.
 2
 
+7)
+
+8
+
+NG 181.1
+
+211.1
 Art. 23
 
 Organisation
@@ -536,9 +536,6 @@ Die Beschlüsse werden mit absoluter Mehrheit der Stimmenden gefasst.
 Statuten ausdrücklich vorgesehen ist.
 3
 
-9
-
-211.1
 Art. 26
 
 Aufhebung von Beschlüssen
@@ -555,6 +552,9 @@ Das Grundeigentum der Alpgenossenschaften, das der Alpwirtschaft
 dient, darf nicht veräussert werden.
 1
 
+9
+
+211.1
 Die Veräusserung eines kleinen Teils eines Grundstückes ist ausnahmsweise zulässig für öffentliche oder gesamtwirtschaftliche Zwecke,
 wenn dadurch für die Alpwirtschaft kein erheblicher Nachteil entsteht.
 2
@@ -570,6 +570,13 @@ Soweit die kantonale Gesetzgebung sowie die Satzungen und Statuten keine Vorschr
 Anwendung.
 1
 
+8)
+
+SR 220
+
+10
+
+211.1
 3.4 Kindes- und Erwachsenenschutz *
 3.4.1 Organisation
 Art. 29
@@ -580,120 +587,161 @@ Kindes- und Erwachsenenschutzbehörde
 Die kantonale Kindes- und Erwachsenenschutzbehörde ist die unabhängige Fachbehörde im Sinne von Art. 440 ZGB9).
 1
 
-Der Regierungsrat wählt:
-1.
-das Präsidium, das Vizepräsidium und ein weiteres Mitglied;
-2.
-auf Antrag der Kindes- und Erwachsenenschutzbehörde zwei
-Ersatzmitglieder.
-2
-
-8)
-9)
-
-SR 220
-SR 210
-
-10
-
-211.1
-Die Kindes- und Erwachsenenschutzbehörde sowie ihr Personal unterstehen der kantonalen Personalgesetzgebung10).
+Der Regierungsrat wählt das Präsidium, das Vizepräsidium und mindestens drei weitere Mitglieder. *
 3
+Die Kindes- und Erwachsenenschutzbehörde sowie ihr Personal unterstehen der kantonalen Personalgesetzgebung10).
+2
 
 Art. 30
 
 2. Präsidium
 
-In die Zuständigkeit des Präsidiums fallen folgende Geschäfte des Kindesschutzes:
-1.
-Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB11));
-2.
-Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern
-(Art. 134 Abs. 3 und Art. 287 ZGB);
-3.
-Genehmigung der Neuregelung der elterlichen Sorge bei Einigkeit
-der Eltern (Art. 134 Abs. 3 ZGB);
-4.
-Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 146 Abs. 2 Ziff. 2 ZGB);
-5.
-Zustimmung zur Adoption des bevormundeten Kindes (Art. 265
-Abs. 3 ZGB);
-6.
-Entgegennahme der Zustimmungserklärung von Vater und Mutter
-zur Adoption (Art. 265a Abs. 2 ZGB);
-7.
-Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2
-ZGB);
-8.
-Übertragung der elterlichen Sorge an den anderen Elternteil
-(Art. 298 Abs. 3 ZGB);
-9.
-Übertragung der gemeinsamen elterlichen Sorge (Art. 298a
-Abs. 1 ZGB);
-10. Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309
-Abs. 1 ZGB);
-11. Entgegennahme des Kindesvermögensinventars nach dem Tod
-eines Elternteils (Art. 318 Abs. 2 ZGB);
-12. Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen
-(Art. 318 Abs. 3 und Art. 322 Abs. 2 ZGB);
-13. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320
-Abs. 2 ZGB);
-14. Anordnung einer Vertretungsbeistandschaft für das ungeborene
-Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis
-ZGB).
+Das Präsidium: *
+1. * besorgt die allgemeine Geschäftsleitung;
+2. * ist Anstellungsinstanz für das Personal im Sinne der kantonalen
+Personalgesetzgebung;
+3. * erlässt allgemeine Weisungen zu den Verfahren und Entscheiden;
+4. * vertritt die Kindes- und Erwachsenschutzbehörde nach aussen.
+5.–14. * …
 1
 
-10)
-11)
+2
+3
 
-NG 165.1
+Das Vizepräsidium nimmt die Stellvertretung des Präsidiums wahr. *
+…*
+
+Art. 30a *
+
+3. Entscheide
+
+Die Kindes- und Erwachsenenschutzbehörde entscheidet in Dreierbesetzung, soweit gesetzlich nicht eine andere Besetzung vorgeschrieben
+ist.
+1
+
+Die Kindes- und Erwachsenenschutzbehörde kann bei Geschäften, die
+gemäss Art. 30b grundsätzlich in die Einzelzuständigkeit der Verfahrensleitung fallen, in Dreierbesetzung entscheiden.
+2
+
+Die Verfahrensleitung entscheidet, ob in Dreierbesetzung entschieden
+wird. Das Präsidium legt die Dreierbesetzung fest.
+3
+
+9)
+10)
+
 SR 210
+NG 165.1
 
 11
 
 211.1
-In die Zuständigkeit des Präsidiums fallen folgende Geschäfte des Erwachsenenschutzes:
+Art. 30b *
+
+4. Verfahrensleitung
+
+Das Präsidium weist die Verfahrensleitung jeweils einem Behördenmitglied zu.
+1
+
+In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Kindes- und Erwachsenenschutzes:
 1.
-Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages
-sowie Einweisung der beauftragten Person in ihre Pflichten
-(Art. 363 und 364 ZGB);
+die Ernennung einer Vormundin oder eines Vormunds beziehungsweise einer Beiständin oder eines Beistands (Art. 298 Abs.
+3, Art. 327a und Art. 400 ff. ZGB);
 2.
-Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen
-der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3
-ZGB);
+die Ernennung eines Ersatzes der Vormundin oder des Vormunds
+beziehungsweise der Beiständin oder des Beistandes (Art. 403
+Abs. 1 ZGB);
 3.
-Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 ZGB);
+die Festlegung der Entschädigung und des Spesenersatzes für
+Vormundinnen und Vormunde beziehungsweise Beiständinnen
+und Beistände (Art. 404 Abs. 2 ZGB);
 4.
-Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB);
+die Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB);
 5.
-Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405
-Abs. 3 ZGB);
+die Anordnung der Aufnahme eines öffentlichen Inventars (Art.
+405 Abs. 3 ZGB);
 6.
-Rechnungsprüfung (Art. 415 Abs. 1 und Art. 425 Abs. 2 ZGB);
+die Prüfung von Bericht und Rechnung beziehungsweise
+Schlussbericht und Schlussrechnung sowie deren Genehmigung
+oder Nichtgenehmigung (Art. 415 und 425 ZGB);
 7.
-Entbindung von der Pflicht zur Abgabe des Schlussberichts und
-der Schlussrechnung gemäss Art. 425 Abs. 1 Satz 2 ZGB;
+die Entlassung der Vormundin oder des Vormunds beziehungsweise der Beiständin oder des Beistands aus dem Amt (Art. 422
+und 423 ZGB);
 8.
-Einleitung der Übertragung der bestehenden Massnahme an die
-Behörde des neuen Wohnsitzes (Art. 442 und Art. 444 ZGB);
+die Entbindung von der Pflicht zur Abgabe des Schlussberichts
+und der Schlussrechnung (Art. 425 Abs. 1 ZGB);
 9.
-Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
-10. Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
-11. Mitteilung an das Zivilstandsamt bezüglich umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB);
-12. Mitteilung der eingeschränkten oder entzogenen Handlungsfähigkeit an die Schuldner (Art. 452 Abs. 2 ZGB);
-13. Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1
-Ziff. 3 ZGB).
+die Übertragung oder die Übernahme einer bestehenden Massnahme (Art. 442 Abs. 5 und Art. 444 ZGB);
+10. die Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
+11. der Antrag auf Anordnung eines Erbschaftsinventars (Art. 553
+Abs. 1 Ziff. 3 ZGB);
+12. der Erlass verfahrensleitender Entscheide wie insbesondere Entscheide über die unentgeltliche Rechtspflege, die Anordnung eines Gutachtens, die Gewährung des Akteneinsichtsrechts und
+ent-sprechende Einschränkung oder die Anordnung einer Vertretung für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde (Art. 314abis, 449b und 449a ZGB).
 2
 
-Der Regierungsrat kann dem Präsidium in der Vollzugsverordnung
-weitere Geschäfte des Kindes- und Erwachsenenschutzes zuweisen.
+In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Kindesschutzes:
+1.
+der Antrag auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB);
 3
 
+12
+
+211.1
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+
+die Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern
+(Art. 134 Abs. 3 und Art. 287 ZGB);
+die Genehmigung der Neuregelung der elterlichen Sorge oder der
+Obhut bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB);
+der Antrag zur Anordnung einer Kindesvertretung in Zivilprozessen betreffend Kinderbelange (Art. 299 Abs. 2 lit. b der Zivilprozessordnung11));
+die Zustimmung zur Adoption des bevormundeten oder verbeiständeten Kindes (Art. 265 Abs. 2 ZGB);
+die Entgegennahme der Zustimmungserklärung von Mutter und
+Vater zur Adoption (Art. 265a Abs. 2 ZGB);
+die Zuteilung der elterlichen Sorge auf den überlebenden Elternteil (Art. 297 Abs. 2 ZGB);
+die Entgegennahme der Erklärung über die gemeinsame elterliche Sorge (Art. 298a Abs. 4 ZGB);
+der Entscheid über Massnahmen zum Schutz des Kindesvermögens (Art. 318 Abs. 2 und 3, Art. 320 Abs. 2, Art. 322 Abs. 2 und
+Art. 324 ZGB);
+die Anrechnung der Erziehungsgutschriften (Art. 52fbis der Verordnung über Alters- und Hinterlassenenversicherung12)).
+
+In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Erwachsenenschutzes:
+1.
+der Entscheid über die Gültigkeit und Wirksamkeit eines Vorsorgeauftrags, über die Eignung der beauftragten Person sowie über
+die Auslegung und Ergänzung des Vorsorgeauftrags einschliesslich Festlegung von Entschädigung und Spesen und den Verzicht
+auf weitere Massnahmen (Art. 363 Abs. 2 Ziff. 1-4, Art. 364 und
+366 ZGB);
+2.
+die Zustimmung zu Rechtshandlungen der Ehegattin und des
+Ehegatten sowie der eingetragenen Partnerin und des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+3.
+der Entscheid über Voraussetzungen und Umfang des Vertretungsrechts der Ehegattin und des Ehegatten sowie der eingetragenen Partnerin und des eingetragenen Partners (Art. 376 Abs. 1
+und Art. 374 Abs. 1 und 2 ZGB);
+4.
+die Erteilung der Befugnis, die Post zu öffnen und Wohnräume zu
+betreten (Art. 391 Abs. 3 ZGB).
+4
+
+11)
+12)
+
+SR 272
+SR 831.101
+
+13
+
+211.1
 Art. 31
 
-Amtsbeistandschaft
+Berufsbeistandschaft *
 
-Der Kanton führt zum Zwecke der Übernahme von Kindes- und Erwachsenenschutzmassnahmen eine Amtsbeistandschaft.
+Der Kanton betreibt zur Führung von Beistandschaften eine Berufsbeistandschaft. *
 1
 
 Art. 32
@@ -705,9 +753,6 @@ Die Kindes- und Erwachsenenschutzbehörde steht unter der Aufsicht
 der Direktion und erstattet dieser jährlich Bericht über ihre Tätigkeit.
 1
 
-12
-
-211.1
 Die Direktion kann:
 1.
 bei der Kindes- und Erwachsenenschutzbehörde Inspektionen
@@ -724,7 +769,7 @@ Art. 33
 
 Soweit nicht durch bundesrechtliche Vorschriften bereits gewährleistet,
 richtet sich die Aufsicht über Wohn- und Pflegeeinrichtungen nach den
-Vorschriften der Sozialhilfegesetzgebung12).
+Vorschriften der Sozialhilfegesetzgebung13).
 1
 
 3.4.2 Verfahren
@@ -732,7 +777,7 @@ Art. 34 *
 
 Verfahrensrecht
 
-Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz13), soweit nicht Bundesrecht gilt.
+Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz14), soweit nicht Bundesrecht gilt.
 1
 
 Art. 35
@@ -741,40 +786,36 @@ Amtshilfe, Informationspflicht
 
 Die kantonalen und die kommunalen Verwaltungsbehörden sowie die
 Gerichte leisten der Kindes- und Erwachsenenschutzbehörde Amtshilfe
-gemäss Art. 448 Abs. 4 ZGB14).
+gemäss Art. 448 Abs. 4 ZGB15).
 1
 
 Die Kindes- und Erwachsenenschutzbehörde informiert die Gemeinde
 am Wohnsitz der betroffenen Person über die Anordnung und Aufhebung von Kindes- und Erwachsenenschutzmassnahmen.
 2
 
+NG 761.1
+NG 265.1
+15)
+SR 210
+13)
+14)
+
+14
+
+211.1
 Art. 36
 
 Verantwortlichkeit
 
 Die Verantwortlichkeit im Rahmen der behördlichen Massnahmen des
 Kindes- und Erwachsenenschutzrechtes richtet sich nach Art. 454
-ZGB15).
+ZGB16).
 1
 
 Der Rückgriff des Kantons auf die Person, die den Schaden verursacht
-hat, richtet sich nach den Vorschriften des kantonalen Haftungsgesetzes16).
+hat, richtet sich nach den Vorschriften des kantonalen Haftungsgesetzes17).
 2
 
-NG 761.1
-NG 265.1
-14)
-SR 210
-15)
-SR 210
-16)
-NG 161.2
-12)
-13)
-
-13
-
-211.1
 Art. 37
 
 Beschwerde
@@ -782,7 +823,7 @@ Beschwerde
 Beim Verwaltungsgericht kann Beschwerde erhoben werden gegen:
 1.
 Unterbringungen, Zurückbehaltungen, Abweisungen von Gesuchen sowie Behandlungen und Massnahmen gemäss Art. 439
-ZGB17);
+ZGB18);
 2.
 Verfügungen der Kindes- und Erwachsenenschutzbehörde;
 3.
@@ -805,13 +846,13 @@ regelmässig vor einer bestimmten Person oder Instanz zu erscheinen;
 sich einer Therapie zu unterziehen.
 1
 
-Die Dauer einer Massnahme ist auf längstens drei Jahre beschränkt
-und kann um jeweils höchstens zwei Jahre verlängert werden.
 2
+
+…*
 
 3
 
-Sie ist im Sinne von Art. 431 ZGB18) periodisch zu überprüfen.
+Sie ist im Sinne von Art. 431 ZGB19) periodisch zu überprüfen.
 
 Art. 39
 
@@ -821,8 +862,20 @@ Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der
 fürsorgerischen Unterbringung und die Entlassung zuständig.
 1
 
+SR 210
+NG 161.2
+18)
+SR 210
+19)
+SR 210
+16)
+17)
+
+15
+
+211.1
 Für die Dauer von höchstens sechs Wochen können gestützt auf
-Art. 429 Abs. 1 ZGB19) auch die zur selbständigen Berufsausübung im
+Art. 429 Abs. 1 ZGB20) auch die zur selbständigen Berufsausübung im
 Kanton zugelassenen Ärztinnen und Ärzte sowie die Chefärztinnen und
 Chefärzte, die leitenden Ärztinnen und Ärzte und die Oberärztinnen und
 Oberärzte des Kantonsspitals eine Unterbringung anordnen.
@@ -831,16 +884,6 @@ Oberärzte des Kantonsspitals eine Unterbringung anordnen.
 Der Entscheid ist unverzüglich der Kindes- und Erwachsenenschutzbehörde zuzustellen.
 3
 
-SR 210
-SR 210
-19)
-SR 210
-17)
-18)
-
-14
-
-211.1
 Art. 40
 
 Nachbetreuung
@@ -855,77 +898,95 @@ Sie kann diese Personen insbesondere verpflichten, sich nach dem
 Austritt aus der Einrichtung unter ärztlicher Aufsicht weiterhin medizinisch ambulant behandeln zu lassen.
 2
 
-Die Dauer der Massnahme und die periodische Überprüfung richten
-sich nach Art. 38 Abs. 2 und 3.
+Die Massnahme ist im Sinne von Art. 431 ZGB periodisch zu überprüfen. *
 3
 
 3.4.4 Kosten, Entschädigung
 Art. 41
 
-Behördliche Massnahmen
-1. im Erwachsenenschutzverfahren
+Erwachsenenschutz *
 
-Im Rahmen des Erwachsenenschutzverfahrens trägt die betroffene
-Person die Kosten des Einschreitens der Kindes- und Erwachsenenschutzbehörde und der angeordneten Massnahmen wie insbesondere
-für die:
-1.
-Anordnung und Aufhebung von Erwachsenenschutzmassnahmen;
-2.
-Einsetzung von Beiständinnen oder Beiständen inklusive Entschädigung für die Mandatsführung;
-3.
-Bericht- und Rechnungsabnahme;
-4.
-Anstaltsunterbringung.
-1
-
-Die Kostenübernahme durch den Kanton gestützt auf das Betreuungsgesetz20) bleibt vorbehalten. *
-2
-
-Art. 42
-
-2. im Kindesschutzverfahren
-
-Im Rahmen des Kindesschutzverfahrens tragen die Eltern in der Regel
-die Kosten für:
-1.
-das Einschreiten der Kindes- und Erwachsenenschutzbehörde,
-sofern dieses zur Anordnung einer Massnahme führt;
-2.
-die Anordnung einer Massnahme;
-3.
-die angeordnete Massnahme.
+Ordnet
+die
+Kindesund
+Erwachsenenschutzbehörde
+Erwachsenenschutzmassnahmen an, trägt die betroffene Person die
+Kosten des Verfahrens und der angeordneten Massnahmen wie insbesondere für: *
+1. * die Anordnung, Änderung und Aufhebung von Erwachsenenschutzmassnahmen (amtliche Kosten);
+2. * die Einsetzung von Beiständinnen oder Beiständen einschliesslich die Entschädigung für die Mandatsführung;
+3. * die Bericht- und Rechnungsabnahme;
+4. * die Durchführung ambulanter Massnahmen;
+5. * die Unterbringung in einer stationären Einrichtung.
 1
 
 20)
 
-NG 761.2
+SR 210
 
-15
+16
 
 211.1
-Sind die Eltern dazu nicht in der Lage, trägt das Kind die Kosten nach
-Ermessen der Kindes- und Erwachsenenschutzbehörde, soweit es sich
-in wirtschaftlich guten Verhältnissen befindet.
+Die Kostentragung von Erwachsenenschutzmassnahmen, die vom Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BetrG)21) erfasst sind, richtet sich nach der
+Betreuungsgesetzgebung. *
 2
 
-Die Kostenübernahme durch den Kanton gestützt auf das Betreuungsgesetz21) bleibt vorbehalten. *
+Ist die betroffene Person mittellos, trägt der Kanton die Kosten mit
+Ausnahme eines Kostenanteils für ambulante und stationäre Massnahmen. Die betroffene Person kann diesen Kostenanteil bei der für die
+wirtschaftliche Sozialhilfe zuständigen Gemeinde beziehungsweise im
+Anwendungsbereich von Art. 28 des Gesetzes über die Sozialhilfe
+(Sozialhilfegesetz, SHG)22) beim Kanton geltend machen. *
 3
 
-Art. 43 *
+Der Kostenanteil gemäss Abs. 3 entspricht der Kostenbeteiligung gemäss Betreuungsgesetzgebung. *
+4
 
-3. Kostentragung bei Mittellosigkeit
+Art. 42
 
-Verfügen die kostenpflichtigen Personen nicht über hinreichende finanzielle Mittel, trägt der Kanton unter Vorbehalt von Abs. 2 die Kosten.
+Kindesschutz *
+
+Der Kanton trägt die Kosten des Kindesschutzverfahrens und der
+angeordneten oder vereinbarten Kindesschutzmassnahmen wie insbesondere für: *
+1. * die Anordnung, Änderung und Aufhebung von Kindesschutzmassnahmen (amtliche Kosten);
+2. * die Einsetzung von Vormundinnen und Vormunden beziehungsweise Beiständinnen oder Beiständen einschliesslich die Entschädigung für die Mandatsführung;
+3. * die Bericht- und Rechnungsabnahme;
+4. * die Durchführung ambulanter Massnahmen;
+5. * die Unterbringung in einer stationären Einrichtung.
 1
 
-Bei Mittellosigkeit hat die zuständige Gemeinde gestützt auf die Bestimmungen zur wirtschaftlichen Sozialhilfe die Eigenleistung gemäss
-Betreuungsgesetz22) zu tragen. Bei stationären Massnahmen, die nicht
-gestützt auf das Betreuungsgesetz23) finanziert werden, setzt der Regierungsrat den Kostenanteil der Gemeinde bei Mittellosigkeit in einer Verordnung sinngemäss nach der Regelung zur Eigenleistung fest.
+Die unterhaltspflichtigen Personen haben einen angemessenen Teil
+der Kosten ambulanter oder stationärer Massnahmen zu tragen. Der
+Kostenanteil entspricht der Kostenbeteiligung gemäss der Betreuungsgesetzgesetzgebung23). *
 2
 
-Das Gemeinwesen, das die Kosten zu tragen hat, kann diese auf dem
-zivilrechtlichen Weg bei den nach Art. 328 ZGB24) unterstützungspflichtigen Verwandten geltend machen.
+Sind die unterhaltspflichtigen Personen mittellos, können sie ihren
+Kostenanteil bei der für die wirtschaftliche Sozialhilfe zuständige
+Gemeinde beziehungsweise im Anwendungsbereich von Art. 28 SHG 24)
+beim Kanton geltend machen. *
 3
+
+NG 761.2
+NG 761.1
+23)
+NG 761.2
+24)
+NG 761.1
+21)
+22)
+
+17
+
+211.1
+Art. 43 *
+
+Unterstützungspflicht *
+
+Gemeinden, welche Kosten zu tragen haben, können diese auf dem
+zivilrechtlichen Weg bei den nach Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen. *
+1
+
+2–3
+
+…*
 
 Art. 44
 
@@ -955,20 +1016,6 @@ Abs. 1 ZGB25).
 Der Regierungsrat erlässt in einer Vollziehungsverordnung die Ausführungsbestimmungen gemäss Art. 404 Abs. 3 ZGB.
 2
 
-NG 761.2
-NG 761.2
-23)
-NG 761.2
-24)
-SR 210
-25)
-SR 210
-21)
-22)
-
-16
-
-211.1
 3.4.5 Vorsorgeauftrag *
 Art. 46
 
@@ -993,6 +1040,13 @@ Zu hinterlegende Vorsorgeaufträge sind in einem verschlossenen und
 eindeutig bezeichneten Umschlag einzureichen.
 1
 
+25)
+
+SR 210
+
+18
+
+211.1
 2
 
 Jede Person hat einen separaten Vorsorgeauftrag zu hinterlegen.
@@ -1035,9 +1089,6 @@ Falls die Hinterlegungsstelle Kenntnis vom Wegzug einer auftraggebenden Person e
 gegen Zustellnachweis zu.
 2
 
-17
-
-211.1
 Kann eine neue Adresse nicht zweifelsfrei festgestellt werden, so ist
 der hinterlegte Vorsorgeauftrag während 10 Jahren ab dem Wegzugsdatum zu verwahren; nach Ablauf dieser Frist kann der hinterlegte Vorsorgeauftrag vernichtet werden.
 3
@@ -1056,6 +1107,13 @@ Gebühren
 
 Die Gebühren richten sich nach der Gebührengesetzgebung 26).
 
+26)
+
+NG 265.5
+
+19
+
+211.1
 Für die Errichtung eines Depots in der jeweiligen Wohnsitzgemeinde
 wird eine einmalige Gebühr erhoben.
 2
@@ -1078,13 +1136,6 @@ Gemeinderates und der Gemeindeschreiberin oder dem Gemeindeschreiber; die Aufgab
 durch Beschluss der Gemeindeversammlung einer Amtsstelle übertragen werden.
 2
 
-26)
-
-NG 265.5
-
-18
-
-211.1
 3.5.2 Erbrecht des Gemeinwesens
 Art. 66
 
@@ -1103,6 +1154,9 @@ Verfügungen von Todes wegen können bei der Wohnsitzgemeinde
 hinterlegt werden.
 1
 
+20
+
+211.1
 Die Verfahrensbestimmungen bezüglich der Hinterlegung von Vorsorgeaufträgen gemäss Art. 46 ff. sind mit folgenden Abweichungen sinngemäss anwendbar:
 1.
 mehrere verfügende Personen können Erbverträge nur gemeinsam einreichen und deren Herausgabe auch nur gemeinsam verlangen;
@@ -1140,13 +1194,6 @@ Das Kantonsgericht als Einzelgericht hat die von den Zeugen verfasste
 Urkunde der Wohnsitzgemeinde zur Aufbewahrung zu übergeben.
 2
 
-27)
-
-NG 265.5
-
-19
-
-211.1
 Benachrichtigen die beiden Zeugen das Kantonsgericht als Einzelgericht mündlich über ein Nottestament, ist darüber ein Protokoll aufzunehmen. Dieses ist der Wohnsitzgemeinde zur Aufbewahrung zu übergeben.
 3
 
@@ -1158,6 +1205,13 @@ Anzeige des Todesfalles
 Die Einwohnerkontrolle der Gemeinde leitet der kommunalen Teilungsbehörde jede Meldung eines Todesfalls ohne Verzug weiter.
 1
 
+27)
+
+NG 265.5
+
+21
+
+211.1
 Art. 70
 
 Inventaraufnahme
@@ -1201,9 +1255,6 @@ Bewilligt die Justiz- und Sicherheitsdirektion gestützt auf Art. 580 ZGB
 die Errichtung eines öffentlichen Inventars, ordnet die Abteilung für öffentliche Inventarisationen einen Rechnungsruf durch öffentliche Auskündung an. *
 1
 
-20
-
-211.1
 Der Rechnungsruf ist im Amtsblatt und nötigenfalls in weiteren Publikationsorganen zu veröffentlichen.
 2
 
@@ -1218,6 +1269,9 @@ Ist kein oder zu wenig Vermögen vorhanden, sind die Kosten von den
 Gesuchstellern solidarisch zu tragen.
 2
 
+22
+
+211.1
 3.5.6 Erbteilung
 Art. 76
 
@@ -1225,10 +1279,8 @@ Amtliche Mitwirkung
 1. Grundsatz
 
 Amtliche Mitwirkung bei der Teilung hat zu erfolgen, wenn:
-1.
-Minderjährige oder Bevormundete erbberechtigt sind;
-2.
-der Erbberechtigte unter Beistandschaft oder Beiratschaft steht;
+1. * Minderjährige erbberechtigt sind;
+2. * Erbberechtigte unter Beistandschaft stehen;
 3.
 ein gemäss Art. 609 Abs. 1 ZGB berechtigter Gläubiger ein Gesuch stellt.
 1
@@ -1259,9 +1311,6 @@ Können sich die Erbinnen und Erben über den Anrechnungswert eines
 Grundstückes nicht verständigen, wird er durch das kantonale Steueramt bestimmt. *
 1
 
-21
-
-211.1
 Das Verfahren richtet sich nach den Bestimmungen der Steuerverordnung28) beziehungsweise des Bundesgesetzes über das bäuerliche Bodenrecht29). *
 2
 
@@ -1274,6 +1323,15 @@ Gegen Beschlüsse der kommunalen Teilungsbehörde kann binnen 20
 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
 1
 
+28)
+29)
+
+NG 521.11
+SR 211.412.1
+
+23
+
+211.1
 3.6 Sachenrecht
 3.6.1 Bestandteil
 Art. 83
@@ -1307,15 +1365,6 @@ ausschliesslichen Verfügung zu.
 
 Privatrechte bleiben vorbehalten.
 
-28)
-29)
-
-NG 521.11
-SR 211.412.1
-
-22
-
-211.1
 Art. 83b *
 
 Übertrag auf Dritte
@@ -1343,6 +1392,9 @@ Verfahren
 Bewerberinnen und Bewerber um eine Verleihung haben bei der Direktion zuhanden des Regierungsrates ein Verleihungsgesuch einzureichen. *
 1
 
+24
+
+211.1
 Form und Inhalt des Gesuches und der Verleihungsurkunde ordnet der
 Landrat in einer Verordnung.
 2
@@ -1376,13 +1428,6 @@ einem solchen Gebiet kann binnen 20 Tagen nach erfolgter Zustellung
 beim Regierungsrat Einsprache erhoben werden. *
 2
 
-30)
-
-NG 611.1
-
-23
-
-211.1
 Die Zugehörigkeit eines Grundstückes zu einem solchen Gebiet ist im
 Grundbuch anzumerken.
 3
@@ -1409,6 +1454,15 @@ Bei Abgrabungen und Aufschüttungen gelten die Bestimmungen der
 Planungs- und Baugesetzgebung31). *
 1
 
+30)
+31)
+
+NG 611.1
+NG 611.1
+
+25
+
+211.1
 Bei der Anlage von Gruben zur Gewinnung von Steinen, Kies, Sand
 und anderen Materialien beträgt der Grenzabstand mindestens drei Meter.
 2
@@ -1445,13 +1499,6 @@ gezogen werden: 0.50 m;
 alle übrigen Bäume und Sträucher: 4 m.
 1
 
-31)
-
-NG 611.1
-
-24
-
-211.1
 2
 
 Vorbehalten bleiben die Bestimmungen gemäss Art. 95 und 96.
@@ -1474,6 +1521,9 @@ in den übrigen Fällen, namentlich gegenüber bestehendem Wald:
 1 m.
 2
 
+26
+
+211.1
 Art. 90
 
 Überragende Äste; Anries
@@ -1516,9 +1566,6 @@ Bei der Zuteilung der Einfriedungsstrecke ist nicht nur die Länge der
 Strecke, sondern auch der mit dem einen oder andern Streckenteil verbundene Aufwand zu berücksichtigen.
 2
 
-25
-
-211.1
 Ist die Einfriedung nur für einen Anstösser nötig, hat dieser sie allein
 zu erstellen und zu unterhalten.
 3
@@ -1540,6 +1587,13 @@ zu entschädigen.
 sind die Bestimmungen des Strassengesetzes32) massgebend.
 3
 
+32)
+
+NG 622.1
+
+27
+
+211.1
 Art. 94 *
 
 Grenzabstand
@@ -1572,15 +1626,6 @@ Grünhäge, die mehr als 1.50 m über das massgebende Terrain hinausragen, müss
 von der Grenze entfernt gehalten werden.
 3
 
-32)
-33)
-
-NG 622.1
-NG 611.1
-
-26
-
-211.1
 Art. 96
 
 Hecken
@@ -1603,6 +1648,13 @@ Für Einfriedungen darf entlang von öffentlichen Strassen kein Draht
 mit eisernen Spitzen, Stacheln oder dergleichen verwendet werden.
 1
 
+33)
+
+NG 611.1
+
+28
+
+211.1
 Entlang von öffentlichen Fusswegen und Kirchwegen darf eine Einfriedung nur derart angebracht werden, dass der Freiraum mindestens
 0.90 m beträgt; wird beidseits des Weges Draht mit eisernen Spitzen,
 Stacheln oder dergleichen verwendet, muss der Abstand vom Wegrand
@@ -1635,9 +1687,6 @@ Für den Schaden, der durch das Reisten verursacht wird, haftet der
 Berechtigte.
 2
 
-27
-
-211.1
 Art. 100
 
 Belasteter Grundeigentümer
@@ -1662,6 +1711,9 @@ Der Wegberechtigte kann vom Richter auch dann zu einer angemessenen Sicherheitsl
 solches nicht bestritten ist.
 3
 
+29
+
+211.1
 3.6.4.2 Die einzelnen kantonalen Wegrechte
 
 Art. 102
@@ -1689,9 +1741,6 @@ volle Entschädigung das Recht einräumen, eine Luftseilanlage oder
 eine Luftseilbahn zu errichten und zu betreiben.
 1
 
-28
-
-211.1
 Art. 104
 
 Winterweg
@@ -1730,6 +1779,9 @@ das Reistwegrecht nur bis zu dieser Strasse geltend gemacht werden;
 das Holz ist auf der Strasse abzuführen.
 4
 
+30
+
+211.1
 Art. 106
 
 2. vorübergehendes Holzablagerungsrecht
@@ -1758,9 +1810,6 @@ Viehfahrweg
 Das Recht des Viehfahrweges berechtigt, Vieh über den Weg zu treiben.
 1
 
-29
-
-211.1
 Art. 109
 
 Fussweg
@@ -1798,6 +1847,9 @@ die eine Breite von höchstens 2.50 m aufweisen, zu benutzen.
 Das öffentliche Fahrwegrecht beinhaltet auch das öffentliche Fusswegrecht sowie das Recht des Viehfahrweges gemäss Art. 110 und 108.
 2
 
+31
+
+211.1
 Art. 113
 1
 
@@ -1828,9 +1880,6 @@ Die Verpfändung von öffentlichem Grund und Boden, von Allmenden,
 Weiden und Wäldern, die sich im Eigentum von Gemeinden oder Korporationen befinden, ist nur mit Bewilligung des Regierungsrates gestattet.
 1
 
-30
-
-211.1
 Art. 117
 
 Gesetzliche Grundpfandrechte
@@ -1854,33 +1903,34 @@ Dauer von zwei Jahren seit ihrer Fälligkeit;
 6. * für die Betriebs- und Anschlussgebühren zugunsten der Inhaber
 von Wasserversorgungs- und Abwasseranlagen auf eine Dauer
 von zwei Jahren seit ihrer Fälligkeit;
+1
+
+34)
+
+NG 631.1
+
+32
+
+211.1
 7.
+8.
+
+9.
+
 für die Forderungen aus Bewilligungen und Verleihungen gemäss
 dem Bergregalgesetz35) auf eine Dauer von zwei Jahren seit ihrer
 Fälligkeit;
-8.
 für die gestützt auf die kantonale Gesetzgebung geschuldeten
 Beiträge an die Kosten der Erstellung, des Ausbaus und des
 Betriebs von Strassen, Bodenverbesserungen, Güterzusammenlegungen und Abwasserbeseitigungsanlagen auf die Dauer von
 zehn Jahren seit ihrer Fälligkeit;
-9.
 für die Kosten von im Vollstreckungsverfahren auf Anweisung der
 zuständigen Behörde des Kantons oder der Gemeinde ausgeführten Arbeiten.
-1
 
 Gelangen mehrere gesetzliche Grundpfandrechte zur Eintragung, haben sie, auch wenn sie von verschiedenem Datum sind, untereinander
 den gleichen Anspruch auf Befriedigung aus dem Pfand.
 2
 
-34)
-35)
-
-NG 631.1
-NG 852.1
-
-31
-
-211.1
 Nicht im Grundbuch eingetragene, gesetzliche Grundpfandrechte von
 über 1'000 Franken, die nicht binnen vier Monaten nach der Fälligkeit
 der zugrunde liegenden Forderung, spätestens jedoch binnen zweier
@@ -1911,6 +1961,13 @@ ohne Übertragung des Besitzes zu bestellen.
 
 Das Protokoll der Viehverpfändung wird vom Betreibungsamt geführt.
 
+35)
+
+NG 852.1
+
+33
+
+211.1
 Art. 122
 
 Pfandleihgewerbe
@@ -1922,9 +1979,6 @@ gemeinnützigen Gesellschaft die Bewilligung zu erteilen, das Pfandleihgewerbe z
 3.7 Heimatschutz
 Art. 123–124 * …
 
-32
-
-211.1
 4 Übergangsbestimmungen
 Art. 125
 
@@ -1961,6 +2015,9 @@ Beibehaltung der Güterverbindung gemäss Art. 9e des Schlusstitels des ZGB;
 Unterstellung unter den Güterstand der Errungenschaftsbeteiligung gemäss Art. 10b des Schlusstitels des ZGB.
 1
 
+34
+
+211.1
 Art. 128
 
 Bestehende Pflanzungen
@@ -1977,9 +2034,6 @@ Das kantonale Zivilstandsamt nimmt am 1. Oktober 2003 seinen
 Betrieb auf.
 1
 
-33
-
-211.1
 Bis zur Überführung in das kantonale Zivilstandsamt, längstens aber
 bis am 31. Dezember 2003, führen die Zivilstandsämter der Gemeinden
 ihre bisherige zivilstandsamtliche Tätigkeiten weiter.
@@ -2009,6 +2063,9 @@ vom 24. Oktober 2018
 Das kantonale Amtsnotariat übergibt die bei ihm hinterlegten Verfügungen von Todes wegen auf den Zeitpunkt des Inkrafttretens der Änderung vom 24. Oktober 2018 der jeweils zuständigen Wohnsitzgemeinde.
 1
 
+35
+
+211.1
 5 Schlussbestimmungen
 Art. 129
 
@@ -2018,9 +2075,6 @@ Art. 123 und 124 bleiben bis zu jenem Zeitpunkt in Kraft, bis neue gesetzliche B
 Bestimmungen über Reklamen in Kraft getreten sind.
 1
 
-34
-
-211.1
 Art. 130
 
 Flurgenossenschaften
@@ -2075,7 +2129,7 @@ A 1911, 129, NG 211.0; vom Bundesrat genehmigt am 26. Mai 1911 (Fassung per Ende
 1987)
 36)
 
-35
+36
 
 211.1
 
@@ -2440,7 +2494,7 @@ eingefügt
 
 A 1999 1751, A 2000, 178
 
-36
+37
 
 211.1
 Beschluss
@@ -2833,7 +2887,7 @@ aufgehoben
 
 A 2011, 1743; A 2012, 558
 
-37
+38
 
 211.1
 Beschluss
@@ -3118,6 +3172,682 @@ A 2018,1817, 2182
 
 12.02.2020
 
+01.02.2022
+
+Art. 7 Abs. 1, 5.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 29 Abs. 2
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 29 Abs. 2, 1.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 29 Abs. 2, 2.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 1.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 2.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 3.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 4.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 5.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 6.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+39
+
+211.1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 7.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 8.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 9.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 10.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 11.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 12.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 13.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 1, 14.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 1.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 2.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 3.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 4.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 5.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 6.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 7.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 8.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 9.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 10.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 11.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 12.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 2, 13.
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30 Abs. 3
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30a
+
+eingefügt
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 30b
+
+eingefügt
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 31
+
+Titel geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 31 Abs. 1
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 38 Abs. 2
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 40 Abs. 3
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41
+
+Titel geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 1
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 1, 1.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 1, 2.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 1, 3.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 1, 4.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 1, 5.
+
+eingefügt
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 2
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 3
+
+eingefügt
+
+A 2020, 327, 2029
+
+40
+
+211.1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.02.2020
+
+01.02.2022
+
+Art. 41 Abs. 4
+
+eingefügt
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42
+
+Titel geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 1
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 1, 1.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 1, 2.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 1, 3.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 1, 4.
+
+eingefügt
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 1, 5.
+
+eingefügt
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 2
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 42 Abs. 3
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 43
+
+Titel geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 43 Abs. 1
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 43 Abs. 2
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 43 Abs. 3
+
+aufgehoben
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 76 Abs. 1, 1.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
+01.02.2022
+
+Art. 76 Abs. 1, 2.
+
+geändert
+
+A 2020, 327, 2029
+
+12.02.2020
+
 01.11.2020
 
 Art. 117 Abs. 1, 5.
@@ -3136,7 +3866,7 @@ geändert
 
 A 2020, 327, 2029
 
-38
+41
 
 211.1
 
@@ -3280,6 +4010,16 @@ Art. 7 Abs. 1, 5.
 geändert
 
 A 1999, 1481, A 2000, 75
+
+Art. 7 Abs. 1, 5.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
 
 Art. 7 Abs. 1, 6.
 
@@ -3491,17 +4231,7 @@ totalrevidiert
 
 A 2003, 825, 1221
 
-Art. 18
-
-25.06.2003
-
-01.10.2003
-
-totalrevidiert
-
-A 2003, 825, 1221
-
-39
+42
 
 211.1
 Element
@@ -3513,6 +4243,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 18
+
+25.06.2003
+
+01.10.2003
+
+totalrevidiert
+
+A 2003, 825, 1221
 
 Art. 18a
 
@@ -3604,6 +4344,389 @@ geändert
 
 A 2018,1817, 2182
 
+Art. 29 Abs. 2
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 29 Abs. 2, 1.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 29 Abs. 2, 2.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 1.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 2.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 3.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 4.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 5.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 6.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 7.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 8.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 9.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 10.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 11.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 12.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 13.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 1, 14.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 1.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 2.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 3.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 4.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 5.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 6.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 7.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 8.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 9.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+43
+
+211.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Art. 30 Abs. 2, 10.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 11.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 12.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 2, 13.
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30 Abs. 3
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 30a
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
+
+Art. 30b
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
+
+Art. 31
+
+12.02.2020
+
+01.02.2022
+
+Titel geändert
+
+A 2020, 327, 2029
+
+Art. 31 Abs. 1
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
 Art. 34
 
 27.05.2015
@@ -3613,6 +4736,96 @@ Art. 34
 totalrevidiert
 
 A 2015, 881, 1338
+
+Art. 38 Abs. 2
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 40 Abs. 3
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41
+
+12.02.2020
+
+01.02.2022
+
+Titel geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 1
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 1, 1.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 1, 2.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 1, 3.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 1, 4.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 1, 5.
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
 
 Art. 41 Abs. 2
 
@@ -3624,6 +4837,116 @@ geändert
 
 A 2014, 1853, A 2015, 52
 
+Art. 41 Abs. 2
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 3
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
+
+Art. 41 Abs. 4
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
+
+Art. 42
+
+12.02.2020
+
+01.02.2022
+
+Titel geändert
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 1
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 1, 1.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 1, 2.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 1, 3.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 1, 4.
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 1, 5.
+
+12.02.2020
+
+01.02.2022
+
+eingefügt
+
+A 2020, 327, 2029
+
+Art. 42 Abs. 2
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
 Art. 42 Abs. 3
 
 22.10.2014
@@ -3634,6 +4957,16 @@ geändert
 
 A 2014, 1853, A 2015, 52
 
+Art. 42 Abs. 3
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
 Art. 43
 
 22.10.2014
@@ -3643,6 +4976,59 @@ Art. 43
 totalrevidiert
 
 A 2014, 1853, A 2015, 52
+
+Art. 43
+
+12.02.2020
+
+01.02.2022
+
+Titel geändert
+
+A 2020, 327, 2029
+
+Art. 43 Abs. 1
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 43 Abs. 2
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+Art. 43 Abs. 3
+
+12.02.2020
+
+01.02.2022
+
+aufgehoben
+
+A 2020, 327, 2029
+
+44
+
+211.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 Titel 3.4.5
 
@@ -3844,6 +5230,26 @@ geändert
 
 A 1999, 1481, A 2000, 75
 
+Art. 76 Abs. 1, 1.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
+Art. 76 Abs. 1, 2.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
 Art. 79
 
 23.10.1994
@@ -3893,19 +5299,6 @@ Art. 81 Abs. 2
 geändert
 
 A 2005, 1009, 1855
-
-40
-
-211.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 82
 
@@ -4016,6 +5409,19 @@ Art. 83f
 eingefügt
 
 A 1996, 550
+
+45
+
+211.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 Art. 83f Abs. 2
 
@@ -4197,4 +5603,4 @@ totalrevidiert
 
 A 2001, 935, 1252
 
-41
+46
