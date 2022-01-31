@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.32"
 title: "Verordnung über die Änderungen des kantonalen Verkehrsplans"
 lang: "de"
-version: "2014-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.32/versions/5407/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.32/versions/7362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6553"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Änderungen des kantonalen Verkehrsplans
 
-vom 04.02.2014 (Fassung in Kraft getreten am 01.04.2014)
+vom 04.02.2014 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug dieser Verordnung beauftragt.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt wird mit dem Vollzug dieser Verordnung beauftragt.
 
 <sup>2</sup> Das Amt für Mobilität ist für die Verwaltung und die Nachführung des kantonalen Verkehrsplans zuständig. Er wird vom selben Amt aufbewahrt, bei welchem er eingesehen werden kann.
 
@@ -48,9 +48,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 04.02.2014 | Erlass | Grunderlass | 01.04.2014 | 2014_012 |
+| 18.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.02.2014 | 01.04.2014 | 2014_012 |
+| Art. 2 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
