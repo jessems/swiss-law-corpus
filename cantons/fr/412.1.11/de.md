@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.11"
 title: "Reglement über die Gymnasialausbildung"
 lang: "de"
-version: "2020-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/6435/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.1.11/versions/7294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Gymnasialausbildung
 
 (GAR)
 
-vom 15.04.1998 (Fassung in Kraft getreten am 01.08.2020)
+vom 15.04.1998 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -56,7 +56,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufnahmegesuche sind an die Rektorenkonferenz zu richten.
 
-<sup>2</sup> Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden von der Direktion für Erziehung, Kultur und Sport im Januar im Amtsblatt veröffentlicht.
+<sup>2</sup> Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden von der Direktion für Bildung und kulturelle Angelegenheiten im Januar (die Direktion) im Amtsblatt veröffentlicht.
 
 ###### Art. 4 Entscheid
 
@@ -306,6 +306,7 @@ BL/AGS 1998 f 179 / d 178
 | 07.01.2020 | Art. 27 | Titel geändert | 01.08.2020 | 2020_002 |
 | 07.01.2020 | Art. 27 Abs. 1 | geändert | 01.08.2020 | 2020_002 |
 | 07.01.2020 | Art. 27 Abs. 2 | eingefügt | 01.08.2020 | 2020_002 |
+| 04.03.2022 | Art. 3 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -313,6 +314,7 @@ BL/AGS 1998 f 179 / d 178
 |---|---|---|---|---|
 | Erlass | Grunderlass | 15.04.1998 | 15.08.1998 | BL/AGS 1998 f 179 / d 178 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 8 | geändert | 20.01.2004 | 01.01.2004 | 2004_014 |
 | Art. 8 | geändert | 09.12.2009 | 01.01.2010 | 2009_134 |
