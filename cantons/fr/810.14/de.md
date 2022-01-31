@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/18979/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "pdf"
 ---
 
 810.14
 Ausführungsbeschluss zur Störfallverordnung des Bundes
-vom 23.06.1992 (Fassung in Kraft getreten am 01.01.2013)
+vom 23.06.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
@@ -25,7 +25,7 @@ Art. 1
 1
 Vollziehende Behörden im Sinne der Bundesgesetzgebung über den Schutz
 gegen Störfälle sind:
-a) die Raumplanungs-, Umwelt- und Baudirektion (RUBD),
+a) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU),
 b) das Amt für Umwelt (das Amt),
 c) die Koordinationsgruppe für Störfälle (KOST),
 d) die Kantonale Gebäudeversicherung (KGV),
@@ -69,8 +69,7 @@ Das Sekretariat wird vom Amt geführt.
 4
 Die KOST übernimmt folgende Aufgaben:
 a) Sie vollzieht die Artikel 7, 15 und 16 StFV.
-b) Sie stellt sicher, dass die aus dem Vollzug der StFV hervorgehenden
-Informationen korrekt an die kantonale Meldestelle gemäss Artikel 12
+b) Sie stellt sicher, dass die aus dem Vollzug der StFV hervorgehenden Informationen korrekt an die kantonale Meldestelle gemäss Artikel 12
 StFV übermittelt werden.
 c) Sie achtet darauf, dass die in der StFV enthaltenen Aufgaben zwischen
 den verschiedenen Dienststellen koordiniert ausgeführt werden.
@@ -87,20 +86,19 @@ Die KGV ist die Vollzugsbehörde für die Beurteilung der Mittel und Einsatzplä
 Die anwendbaren Verfahren werden in einer Empfehlung der KGV beschrieben.
 3
 Die Gebühren für die von der KGV im Rahmen der Erarbeitung der Einsatzpläne ausgeführten Leistungen (Beratungen, Überprüfung der Akten,
-Gutachten, Expertisen, Entscheide usw.) werden in einem speziellen Tarif
-geregelt.
+Gutachten, Expertisen, Entscheide usw.) werden in einem speziellen Tarif geregelt.
 
 2
 
 810.14
 
 Störfallverordnung – B
-4
 
 Die Einsatzpläne werden von der KGV periodisch überprüft.
 Der Inhaber einer Anlage informiert unverzüglich das Amt und die KGV
 über Betriebsänderungen oder über neue Tatsachen oder Erkenntnisse, die
 den Einsatzplan beeinflussen können. Die KGV entscheidet, ob die Einsatzpläne angepasst werden müssen.
+4
 5
 
 Art. 5
@@ -108,16 +106,15 @@ Art. 5
 Das kantonale Führungsorgan nimmt die Aufgaben nach den Artikeln 12,
 13 und 14 StFV wahr.
 2
-Es verfügt über die Einsatz- und Alarmzentrale der Kantonspolizei als
-Warnungs- und Alarmierungsorgan.
+Es verfügt über die Einsatz- und Alarmzentrale der Kantonspolizei als Warnungs- und Alarmierungsorgan.
 Art. 6
 1
-Der Vollzug der StFV ist wenn möglich mit dem Baugesuchsverfahren
-(Art. 140 ff. des Raumplanungs- und Baugesetzes vom 2. Dezember 2008,
-RPBG) oder den Genehmigungsverfahren der Ortsplanungen oder der Detailbebauungspläne zu koordinieren (Art. 83 ff. RPBG).
+Der Vollzug der StFV ist wenn möglich mit dem Baugesuchsverfahren (Art.
+140 ff. des Raumplanungs- und Baugesetzes vom 2. Dezember 2008, RPBG)
+oder den Genehmigungsverfahren der Ortsplanungen oder der Detailbebauungspläne zu koordinieren (Art. 83 ff. RPBG).
 Art. 6a
 1
-Die Gebühren für die Leistungen des Amtes werden gemäss der Verordnung vom 20. Dezember 2011 über die Gebühren des Amtes für Umwelt be rechnet. Die Kosten für den Beizug von Fachleuten nach Artikel 4 Abs. 2
+Die Gebühren für die Leistungen des Amtes werden gemäss der Verordnung vom 20. Dezember 2011 über die Gebühren des Amtes für Umwelt berechnet. Die Kosten für den Beizug von Fachleuten nach Artikel 4 Abs. 2
 werden dem Inhaber der Anlage in Rechnung gestellt.
 Art. 7
 1
@@ -134,7 +131,6 @@ aufzunehmen und im Sonderdruck herauszugeben.
 810.14
 
 Störfallverordnung – B
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 23.06.1992
@@ -154,6 +150,7 @@ Beschluss
 22.02.2011
 20.12.2011
 03.12.2012
+01.04.2022
 
 Berührtes Element
 Erlass
@@ -173,6 +170,7 @@ Art. 4
 Art. 5
 Art. 6a
 Art. 4
+Art. 1 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
@@ -192,6 +190,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 01.07.1992
@@ -211,6 +210,7 @@ Inkrafttreten
 01.04.2011
 01.01.2012
 01.01.2013
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1992 f 265 / d 265
@@ -230,12 +230,14 @@ BL/AGS 1992 f 265 / d 265
 2011_017
 2011_155
 2012_115
+2022_045
 
 Inkrafttreten
 01.07.1992
 01.01.2003
 01.03.2004
 01.04.2011
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2003
@@ -255,6 +257,7 @@ BL/AGS 1992 f 265 / d 265
 2002_120
 2004_033
 2011_017
+2022_045
 2002_120
 2002_120
 2002_120
@@ -275,6 +278,7 @@ Erlass
 Art. 1
 Art. 1
 Art. 1
+Art. 1 Abs. 1, a)
 Art. 2
 Art. 3
 Art. 4
@@ -301,6 +305,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -313,6 +318,7 @@ Beschluss
 14.11.2002
 17.02.2004
 22.02.2011
+01.04.2022
 14.11.2002
 14.11.2002
 14.11.2002
