@@ -1,22 +1,22 @@
 ---
 jurisdiction: "FR"
 number: "420.24"
-title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
+title: "Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211658/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/239721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
 
 420.24
 Règlement relatif au personnel enseignant dépendant de la
-Direction de l'économie et de l'emploi (RPEns DEE)
-du 11.10.2011 (version entrée en vigueur le 01.01.2022)
+Direction de l'économie, de l'emploi et de la formation
+professionnelle (RPEns DEEF)
+du 11.10.2011 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle
-(LFPr) et son ordonnance du 19 novembre 2003 (OFPr);
+Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr) et son ordonnance du 19 novembre 2003 (OFPr);
 Vu la loi du 13 décembre 2007 sur la formation professionnelle (LFP) et son
 règlement du 23 mars 2010 (RFP);
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) et son règlement du 17 décembre 2002 (RPers);
@@ -37,7 +37,7 @@ Art. 2
 Champ d'application
 1
 Ce règlement s'applique au personnel enseignant dépendant de la Direction
-de l'économie et de l'emploi (ci-après: la Direction), soumis à la loi sur le personnel de l'Etat.
+de l'économie, de l'emploi et de la formation professionnelle (ci-après: la Direction), soumis à la loi sur le personnel de l'Etat.
 2
 Le corps enseignant qui fait partie de la Haute Ecole spécialisée de Suisse
 occidentale//Fribourg (HES-SO//FR), de même que le corps enseignant engagé auprès du Centre de perfectionnement interprofessionnel (CPI), n'est pas
@@ -45,9 +45,9 @@ soumis à ce règlement.
 
 1
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 3
 Personnel enseignant
@@ -91,9 +91,9 @@ sont régis par les articles 17 et 18 du présent règlement.
 
 2
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Les doyens et doyennes sont engagés par un seul contrat qui indique les traitements des activités de «doyen/ne» et de «maître/sse professionnel/le». Une
 résiliation du contrat d'engagement est valable pour les deux activités.
@@ -145,9 +145,9 @@ candidatures à l'intention du Service et de l'autorité d'engagement.
 
 3
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 10
 Cas particuliers
@@ -192,9 +192,9 @@ contrat oral suffit.
 
 4
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 13
 Conclusion du contrat
@@ -237,9 +237,9 @@ Le contrat d'engagement de durée indéterminée mentionne si le poste est garan
 
 5
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 En cas de garantie partielle, celle-ci est exprimée en nombre d'unités d'enseignement garanties.
 2bis
@@ -289,9 +289,9 @@ et la surveillance des personnes en formation,
 
 6
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 2.
 c)
@@ -331,10 +331,14 @@ Détermination du temps de travail
 De façon générale, le temps de travail annuel du corps enseignant est équivalent à celui de l'administration cantonale.
 2
 Dans le cadre de l'enseignement dispensé dans les Ecoles, le temps de travail est réparti dans chacun des champs d'activité selon le degré, le type d'enseignement et les conditions cadres de travail comme il suit:
-a) enseignement: 80–85 %
-b) suivi des personnes en formation: 5–10 %
-c) fonctionnement de l'Ecole: 5–10 %
-d) formation continue: 3–5 %
+a) enseignement:
+80–85 %
+b) suivi des personnes en formation:
+5–10 %
+c) fonctionnement de l'Ecole:
+5–10 %
+d) formation continue:
+3–5 %
 Art. 19
 Cahier des charges
 1
@@ -343,9 +347,9 @@ personnel de l'Etat.
 
 7
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Pour des mandats et projets spécifiques, un descriptif des tâches est établi.
 Les fiches de charges ou horaires spécifient les enseignements et les décharges accordées.
@@ -391,9 +395,9 @@ les décharges correspondantes.
 
 8
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 23
 Temps de présence sur le lieu de travail
@@ -411,7 +415,10 @@ lieu de travail selon une planification propre à chaque Ecole.
 Les enseignants et enseignantes engagés à temps partiel ainsi que les remplaçants et remplaçantes participent à ces tâches au prorata de leur taux d'activité.
 4
 Le reste du temps de travail est librement géré par l'enseignant ou l'enseignante.
-4 Evaluation des prestations (art. 22 al. 2 et 3 et art. 72 LPers)
+4
+
+Evaluation des prestations (art. 22 al. 2 et 3 et art. 72 LPers)
+
 Art. 24
 Procédure
 1
@@ -440,11 +447,11 @@ L'évaluation est réalisée conformément aux articles 22 al. 2 et 3 et 72 LPer
 et à la procédure du Service.
 9
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
+420.24
+
+Personnel enseignant de la DEEF – R
 
 5
-
-420.24
 
 Formation
 
@@ -489,9 +496,9 @@ Formation pédagogique – Rémunération
 Dès l'entrée en formation pédagogique et jusqu'à l'obtention du titre, l'enseignant ou l'enseignante est rémunéré-e selon la classe et le palier correspondant à sa formation et à son expérience.
 10
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 La rémunération est fixée dans une classe inférieure aux classes attribuées à
 la fonction, en application de l'article 87 LPers.
@@ -531,11 +538,11 @@ L'enseignant ou l'enseignante n'est pas autorisé-e à commercialiser les élém
 
 11
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
+420.24
+
+Personnel enseignant de la DEEF – R
 
 6
-
-420.24
 
 Prise en compte d'activités antérieures lors de la fixation du
 traitement
@@ -581,9 +588,9 @@ du traitement.
 
 12
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 37
 Autres activités prises en compte
@@ -631,9 +638,9 @@ l'article 36.
 
 13
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 40
 Remplacements d'une durée inférieure à trois mois
@@ -680,9 +687,9 @@ convention, sur l'année scolaire suivante.
 
 14
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Lorsqu'elles ne peuvent pas être compensées, elles sont rémunérées selon
 les règles suivantes:
@@ -728,11 +735,11 @@ En cas d'absence pour maladie, accident, congé de maternité, service militaire
 exercé durant les semaines de non-classe.
 15
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
+420.24
+
+Personnel enseignant de la DEEF – R
 
 Art. 48
-
-420.24
 
 ...
 
@@ -780,9 +787,9 @@ Le déplacement de service est le déplacement effectué par le personnel enseig
 ou des lieux de travail autres que l'Ecole figurant dans son contrat, pour y dispenser son enseignement.
 16
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
-
 420.24
+
+Personnel enseignant de la DEEF – R
 
 Le déplacement de service donne droit à une prise en compte de la durée
 des trajets durant le temps de travail ainsi qu'à l'indemnité de transport
@@ -829,7 +836,7 @@ Le présent règlement entre en vigueur avec effet rétroactif au 1 er septembre
 
 420.24
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
+Personnel enseignant de la DEEF – R
 Tableau des modifications – Par date d'adoption
 Adoption
 
@@ -877,6 +884,8 @@ Elément touché
 30.11.2021
 30.11.2021
 30.11.2021
+04.03.2022
+04.03.2022
 
 Acte
 Art. 2
@@ -920,6 +929,8 @@ Art. 54a
 Art. 14 al. 1, d)
 Art. 14 al. 1, e)
 Art. 14 al. 3
+Titre de l'acte
+Art. 2 al. 1
 
 Type de
 modification
@@ -963,6 +974,8 @@ abrogé
 modifié
 introduit
 abrogé
+modifié
+modifié
 modifié
 modifié
 
@@ -1012,6 +1025,8 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 2011_098
@@ -1056,14 +1071,18 @@ Source (ROF depuis 2002)
 2021_159
 2021_159
 2021_159
+2022_026
+2022_026
 
 420.24
 
-Personnel enseignant de la Direction de l'économie et de l'emploi – R
+Personnel enseignant de la DEEF – R
 Tableau des modifications – Par article
 Elément touché
 Acte
+Titre de l'acte
 Art. 2
+Art. 2 al. 1
 Art. 3
 Art. 3 al. 1
 Art. 5
@@ -1112,6 +1131,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 introduit
 modifié
@@ -1152,7 +1173,9 @@ introduit
 
 Adoption
 11.10.2011
+04.03.2022
 24.05.2016
+04.03.2022
 24.05.2016
 29.06.2020
 24.05.2016
@@ -1199,7 +1222,9 @@ Adoption
 Entrée en
 vigueur
 01.09.2011
+01.02.2022
 01.05.2016
+01.02.2022
 01.05.2016
 01.07.2020
 01.05.2016
@@ -1243,7 +1268,9 @@ vigueur
 
 Source (ROF depuis 2002)
 2011_098
+2022_026
 2016_077
+2022_026
 2016_077
 2020_083
 2016_077

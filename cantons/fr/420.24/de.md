@@ -1,18 +1,17 @@
 ---
 jurisdiction: "FR"
 number: "420.24"
-title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
+title: "Reglement für das Lehrpersonal, das der Volkswirtschafts- und Berufsbildungsdirektion untersteht"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211658/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/239721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
 
 420.24
-Reglement für das Lehrpersonal, das der
-Volkswirtschaftsdirektion untersteht (LPR VWD)
-vom 11.10.2011 (Fassung in Kraft getreten am 01.01.2022)
+Reglement für das Lehrpersonal, das der Volkswirtschaftsund Berufsbildungsdirektion untersteht (LPR VWBD)
+vom 11.10.2011 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung (BBG) und seine Verordnung vom 19. November 2003 (BBV);
@@ -34,7 +33,9 @@ Dieses Reglement beinhaltet die besonderen und ergänzenden Bestimmungen zum Ges
 Art. 2
 Geltungsbereich
 1
-Dieses Reglement gilt für das Lehrpersonal, das der Volkswirtschaftsdirektion (die Direktion) unterstellt ist und dem Gesetz über das Staatspersonal untersteht.
+Dieses Reglement gilt für das Lehrpersonal, das der Volkswirtschafts- und
+Berufsbildungsdirektion (die Direktion) unterstellt ist und dem Gesetz über
+das Staatspersonal untersteht.
 2
 Das Lehrpersonal der Fachhochschule Westschweiz//Freiburg (HES-SO//
 FR) und das Lehrpersonal, das beim Interprofessionellen Weiterbildungszentrum (IWZ) angestellt ist, unterstehen diesem Reglement nicht.
@@ -43,7 +44,7 @@ FR) und das Lehrpersonal, das beim Interprofessionellen Weiterbildungszentrum (I
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Art. 3
 Lehrpersonal
@@ -89,7 +90,7 @@ Unterricht und den damit verbundenen Aufgaben gewidmet ist, gelten die Artikel 1
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Die Abteilungsvorsteherinnen und Abteilungsvorsteher erhalten einen einzigen Anstellungsvertrag, in dem die Gehälter für ihre Tätigkeit als «Abteilungsvorsteher/in» und als «Berufsfachschullehrer/in» aufgeführt sind. Eine
 Kündigung des Anstellungsvertrags gilt für beide Tätigkeiten.
@@ -139,7 +140,7 @@ der Anstellungsbehörde eine Liste der Kandidatinnen und Kandidaten.
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Art. 10
 Sonderfälle
@@ -148,8 +149,7 @@ Wird innerhalb von drei Monaten nach der Ausschreibung einer bestimmten
 Stelle eine ähnliche Stelle frei, so kann die Anstellungsbehörde auf eine erneute Ausschreibung verzichten und unter den Bewerberinnen und Bewerbern der ersten Ausschreibung auswählen.
 2
 Wird eine Stelle während des Schuljahres frei, so wird sie im internen oder
-externen Verfahren mit einer stellvertretenden Lehrperson besetzt, die für
-eine bestimmte Dauer, höchstens jedoch bis zum letzten Unterrichtstag des
+externen Verfahren mit einer stellvertretenden Lehrperson besetzt, die für eine bestimmte Dauer, höchstens jedoch bis zum letzten Unterrichtstag des
 Schuljahres, angestellt wird. Die Stelle wird für das folgende Schuljahr ausgeschrieben. Falls die Stelle im internen Verfahren besetzt wurde, kann die
 Anstellungsbehörde jedoch auf eine Ausschreibung verzichten.
 Art. 11
@@ -182,7 +182,7 @@ Der Vertrag wird schriftlich abgeschlossen. Ein mündlicher Vertrag ist ausreich
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Art. 13
 Vertragsabschluss
@@ -226,7 +226,7 @@ Ob eine Stellengarantie besteht oder nicht, wird im unbefristeten Anstellungsver
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Bei einer teilweisen Stellengarantie wird die Anzahl garantierter Unterrichtseinheiten angegeben.
 2bis
@@ -236,7 +236,10 @@ Wenn der Beschäftigungsgrad auf Verlangen der Lehrperson für eine Dauer
 von maximal zwei Jahren reduziert wird, kann ein entsprechender unbezahlter Teilurlaub unter Beibehaltung der Stellengarantie gewährt werden.
 2
 
-3 Berufsauftrag
+3
+
+Berufsauftrag
+
 Art. 16
 Definition des Berufsauftrags
 1
@@ -275,7 +278,7 @@ Zusammenarbeit mit den familiären Betreuungspersonen der Lernenden, den Schuldi
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 c)
 
@@ -312,10 +315,14 @@ Die jährliche Arbeitszeit einer Lehrperson ist jener des Verwaltungspersonals g
 2
 Im Rahmen des an den Schulen erteilten Unterrichts verteilt sich die
 Arbeitszeit je nach Ausbildungsstufe, Unterrichtsart und Rahmenarbeitsbedingungen wie folgt auf die vier Arbeitsbereiche:
-a) Unterricht: 80–85 %
-b) Begleitung der Lernenden: 5–10 %
-c) Schulleben: 5–10 %
-d) Weiterbildung: 3–5 %
+a) Unterricht:
+80–85 %
+b) Begleitung der Lernenden:
+5–10 %
+c) Schulleben:
+5–10 %
+d) Weiterbildung:
+3–5 %
 Art. 19
 Pflichtenheft
 1
@@ -329,7 +336,7 @@ Für spezifische Aufträge und Projekte wird eine Aufgabenbeschreibung erstellt.
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Art. 20
 Wöchentliche Unterrichtseinheiten der Lehrpersonen
@@ -383,7 +390,7 @@ Lehrpersonen zudem eine Präsenzzeit nach besonderer Planung der Schule.
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 
 Lehrpersonen mit einem Teilpensum sowie Stellvertreterinnen und Stellvertreter erfüllen die Präsenzzeit im Verhältnis zu ihrem Beschäftigungsgrad.
 4
@@ -434,9 +441,9 @@ und der Lehrperson festgelegt.
 
 9
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 420.24
+
+Lehrpersonal der VWBD – R
 
 Art. 28
 Pädagogische Bildung – Grundsatz
@@ -478,9 +485,9 @@ Art. 30
 
 10
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 420.24
+
+Lehrpersonal der VWBD – R
 
 Art. 31
 Weiterbildung (Art. 121 StPG)
@@ -523,9 +530,9 @@ Staatsdienst stehenden Mitarbeiterinnen und Mitarbeiter mit gleicher beruflicher
 
 11
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 420.24
+
+Lehrpersonal der VWBD – R
 
 Art. 34
 
@@ -555,8 +562,11 @@ Art. 37
 Anerkennung anderer Tätigkeiten
 1
 Personen, die ihre berufliche Tätigkeit unterbrochen haben, um sich der Erziehung ihrer Kinder zu widmen (bis zum 16. Lebensjahr des jüngsten Kindes), oder die im Rahmen von öffentlichen oder als von öffentlichem Interesse anerkannten Einrichtungen eine Tätigkeit im sozialpädagogischen, soziokulturellen oder humanitären Bereich ausgeübt haben, wird pro drei vollständige Jahre eine Gehaltsstufe, höchstens aber drei Gehaltsstufen gewährt.
-7 Einreihung des Lehrpersonals und Gehalt der Stellvertreterinnen
+7
+
+Einreihung des Lehrpersonals und Gehalt der Stellvertreterinnen
 und Stellvertreter
+
 Art. 38
 Einreihung
 1
@@ -567,9 +577,9 @@ als Berufsfachschullehrerin oder Berufsfachschullehrer eingereiht.
 
 12
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 420.24
+
+Lehrpersonal der VWBD – R
 
 Lehrpersonen, die nicht über die verlangten Abschlüsse verfügen und die
 Anforderungen nicht erfüllen, werden gemäss Artikel 29 dieses Reglements
@@ -616,9 +626,9 @@ geleistet werden.
 
 13
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 420.24
+
+Lehrpersonal der VWBD – R
 
 Zusatzstunden sind Unterrichtslektionen, die zusätzlich zu einem Teilpensum geleistet werden.
 2
@@ -664,11 +674,11 @@ Der Ferienanteil beträgt 15,55 % und der Feiertagsanteil 2 % des Grundgehalts.
 Die Zusatzstunden sind bei der Pensionskasse des Staatspersonals versichert.
 14
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+420.24
+
+Lehrpersonal der VWBD – R
 
 9
-
-420.24
 
 Ferien und Urlaub (Art. 60–71 StPR)
 
@@ -715,11 +725,11 @@ Anzahl Tage, die den Ferienanspruch, die Feiertage und die unterrichtsfreie Zeit
 
 15
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+420.24
+
+Lehrpersonal der VWBD – R
 
 c)
-
-420.24
 
 Urlaub von einem Jahr und mehr: die Gehaltszahlung wird während der
 ganzen Urlaubsdauer unterbrochen.
@@ -753,7 +763,10 @@ Vergütung der Fahrkosten
 1
 Die Vergütung der Fahrkosten wird nach der Tabelle im Anhang II des
 Staatspersonalreglements berechnet.
-11 Schlussbestimmungen
+11
+
+Schlussbestimmungen
+
 Art. 54a Übergangsrecht zur Änderung vom 29. Juni 2020
 1
 In den am 1. August 2017 geltenden Anstellungsverträgen kann während
@@ -768,9 +781,9 @@ Schweizerischen Institut für Berufspädagogik (SIBP) absolviert (SGF
 
 16
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
-
 420.24
+
+Lehrpersonal der VWBD – R
 
 Art. 56
 Änderung bisherigen Rechts
@@ -788,7 +801,7 @@ Dieses Reglement wird rückwirkend auf den 1. September 2011 in Kraft gesetzt.
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 11.10.2011
@@ -833,6 +846,8 @@ Beschluss
 30.11.2021
 30.11.2021
 30.11.2021
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -877,6 +892,8 @@ Art. 54a
 Art. 14 Abs. 1, d)
 Art. 14 Abs. 1, e)
 Art. 14 Abs. 3
+Erlasstitel
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -921,6 +938,10 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+
+18
 
 Inkrafttreten
 01.09.2011
@@ -965,6 +986,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2011_098
@@ -1009,28 +1032,18 @@ Quelle (ASF seit 2002)
 2021_159
 2021_159
 2021_159
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-
-Änderungstyp
-Grunderlass
-
-Beschluss
-11.10.2011
-
-18
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.09.2011
-2011_098
+2022_026
+2022_026
 
 420.24
 
-Lehrpersonal der Volkswirtschaftsdirektion – R
+Lehrpersonal der VWBD – R
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
+Erlasstitel
 Art. 2
+Art. 2 Abs. 1
 Art. 3
 Art. 3 Abs. 1
 Art. 5
@@ -1073,6 +1086,9 @@ Art. 50 Abs. 1, b)
 Art. 54a
 
 Änderungstyp
+Grunderlass
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1116,7 +1132,10 @@ geändert
 eingefügt
 
 Beschluss
+11.10.2011
+04.03.2022
 24.05.2016
+04.03.2022
 24.05.2016
 29.06.2020
 24.05.2016
@@ -1161,7 +1180,10 @@ Beschluss
 19
 
 Inkrafttreten
+01.09.2011
+01.02.2022
 01.05.2016
+01.02.2022
 01.05.2016
 01.07.2020
 01.05.2016
@@ -1204,7 +1226,10 @@ Inkrafttreten
 01.07.2020
 
 Quelle (ASF seit 2002)
+2011_098
+2022_026
 2016_077
+2022_026
 2016_077
 2020_083
 2016_077
