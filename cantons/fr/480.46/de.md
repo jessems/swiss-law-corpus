@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.46"
 title: "Verordnung über Schaffensbeiträge an anerkannte Theatergruppen"
 lang: "de"
-version: "2012-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.46/versions/5233/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.46/versions/7314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6514"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über Schaffensbeiträge an anerkannte Theatergruppen
 
-vom 02.07.2012 (Fassung in Kraft getreten am 01.09.2012)
+vom 02.07.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2 Fachgruppe – Auftrag
 
-<sup>1</sup> Eine Fachgruppe hat die Aufgabe, der Direktion für Erziehung, Kultur und Sport (die Direktion) Vorschläge für die Vergabe von Schaffensbeiträgen an anerkannte Theatergruppen zu unterbreiten.
+<sup>1</sup> Eine Fachgruppe hat die Aufgabe, der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) Vorschläge für die Vergabe von Schaffensbeiträgen an anerkannte Theatergruppen zu unterbreiten.
 
 ###### Art. 3 Fachgruppe – Zusammensetzung
 
@@ -106,9 +106,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.07.2012 | Erlass | Grunderlass | 01.09.2012 | 2012_063 |
+| 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.07.2012 | 01.09.2012 | 2012_063 |
+| Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |

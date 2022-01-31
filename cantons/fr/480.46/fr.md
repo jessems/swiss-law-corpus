@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.46"
 title: "Verordnung über Schaffensbeiträge an anerkannte Theatergruppen"
 lang: "fr"
-version: "2012-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.46/versions/5233/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.46/versions/7314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6514"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant l'octroi d'aides ponctuelles à la création en faveur des compagnies théâtrales confirmées
 
-du 02.07.2012 (version entrée en vigueur le 01.09.2012)
+du 02.07.2012 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 2 Groupe d'évaluation – Mission
 
-<sup>1</sup> Un groupe d'évaluation (ci-après: le groupe) est chargé de proposer à la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) l'attribution d'aides ponctuelles à la création en faveur des compagnies théâtrales confirmées.
+<sup>1</sup> Un groupe d'évaluation (ci-après: le groupe) est chargé de proposer à la Direction de la formation et des affaires culturelles (ci-après: la Direction) l'attribution d'aides ponctuelles à la création en faveur des compagnies théâtrales confirmées.
 
 ###### Art. 3 Groupe d'évaluation – Composition
 
@@ -106,9 +106,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.07.2012 | Acte | acte de base | 01.09.2012 | 2012_063 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.07.2012 | 01.09.2012 | 2012_063 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
