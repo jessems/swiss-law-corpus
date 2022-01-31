@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "814.11"
 title: "Lärmschutz- und Schallverordnung"
 lang: "de"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/814.11/versions/6832/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/814.11/versions/7544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5887"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Lärmschutz- und Schallverordnung
 
 (LSSV)
 
-vom 17.03.2009 (Fassung in Kraft getreten am 01.04.2021)
+vom 17.03.2009 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -50,9 +50,9 @@ beschliesst:
 
 # 2 Zuständigkeiten
 
-###### Art. 2 Raumplanungs-, Umwelt- und Baudirektion (RUBD)
+###### Art. 2 Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU)
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion (RUBD):
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU):
 
 - a) ordnet Sanierungen an;
 - b) gewährt Erleichterungen;
@@ -69,7 +69,7 @@ beschliesst:
 <sup>1</sup> Das Amt für Umwelt (AfU):
 
 - a) ordnet Lärmmessungen an;
-- b) kontrolliert die Einhaltung der Emissionsbegrenzungen und der Schallschutzmassnahmen, die von der RUBD oder der Oberamtsperson angeordnet wurden;
+- b) kontrolliert die Einhaltung der Emissionsbegrenzungen und der Schallschutzmassnahmen, die von der RIMU oder der Oberamtsperson angeordnet wurden;
 - c) ermittelt die Aussenlärmimmissionen ortsfester Anlagen oder ordnet deren Ermittlung an, wenn Grund zur Annahme besteht, dass die massgebenden Belastungsgrenzwerte überschritten werden oder ihre Überschreitung zu erwarten ist;
 - d) beurteilt die Lärmimmissionen nach Artikel 15 USG, wenn Belastungsgrenzwerte fehlen;
 - e) bewertet Sanierungsprojekte;
@@ -84,7 +84,7 @@ beschliesst:
 - k3) nimmt die Meldungen über Veranstaltungen mit elektroakustisch verstärktem Schall nach den Artikeln 20 Abs. 1 V-NISSG und 72 ÖGR entgegen;
 - l) führt alle Aufgaben aus, die diese Verordnung nicht ausdrücklich einer andern Behörde überträgt.
 
-<sup>2</sup> Das AfU erstellt regelmässig einen Bericht über die kantonalen Prioritäten und Massnahmen im Bereich des Lärmschutzes. Der Bericht wird der RUBD zur Genehmigung unterbreitet; diese holt die Meinungen der betroffenen Direktionen ein.
+<sup>2</sup> Das AfU erstellt regelmässig einen Bericht über die kantonalen Prioritäten und Massnahmen im Bereich des Lärmschutzes. Der Bericht wird der RIMU zur Genehmigung unterbreitet; diese holt die Meinungen der betroffenen Direktionen ein.
 
 ###### Art. 4 Tiefbauamt (TBA)
 
@@ -133,7 +133,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeinden legen in den Zonennutzungsplänen und den einschlägigen Reglementen die Empfindlichkeitsstufe der verschiedenen Zonen fest.
 
-<sup>4</sup> Die Gemeinden behandeln die Klagen in ihrem Zuständigkeitsbereich und bemühen sich dabei um eine Schlichtung. Auf ihr Ersuchen nimmt das AfU eine technische Bewertung der Immissionen vor. Erweist sich eine Sanierungsverfügung als nötig, so leiten die Gemeinden das Dossier an die RUBD weiter.
+<sup>4</sup> Die Gemeinden behandeln die Klagen in ihrem Zuständigkeitsbereich und bemühen sich dabei um eine Schlichtung. Auf ihr Ersuchen nimmt das AfU eine technische Bewertung der Immissionen vor. Erweist sich eine Sanierungsverfügung als nötig, so leiten die Gemeinden das Dossier an die RIMU weiter.
 
 <sup>5</sup> Die Befugnisse nach kommunalem Polizeirecht im Bereich der öffentlichen Ruhe bleiben vorbehalten.
 
@@ -143,7 +143,7 @@ beschliesst:
 
 <sup>1</sup> Emissionsbegrenzungen bei neuen oder geänderten ortsfesten Anlagen werden von der Verfügungsbehörde im Rahmen des massgeblichen Verfahrens festgelegt.
 
-<sup>2</sup> Eine allfällige Erleichterung wird von der RUBD vor der Hauptverfügung gewährt.
+<sup>2</sup> Eine allfällige Erleichterung wird von der RIMU vor der Hauptverfügung gewährt.
 
 ###### Art. 9 Wahrnehmbar stärkere Lärmimmissionen (Art. 8 und 9 LSV)
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### Art. 10 Sanierungen (Art. 13 ff. LSV) – Allgemein
 
-<sup>1</sup> Die RUBD ordnet bei ortsfesten Anlagen, die wesentlich zur Überschreitung der Immissionsgrenzwerte beitragen, die notwendigen Sanierungen an.
+<sup>1</sup> Die RIMU ordnet bei ortsfesten Anlagen, die wesentlich zur Überschreitung der Immissionsgrenzwerte beitragen, die notwendigen Sanierungen an.
 
 <sup>2</sup> Sie verlangt von der Inhaberschaft der Anlage Sanierungspläne.
 
@@ -169,15 +169,15 @@ beschliesst:
 
 ###### Art. 13 Sanierungen (Art. 13 ff. LSV) – Anhörung der Betroffenen
 
-<sup>1</sup> Bevor die RUBD Sanierungsmassnahmen nach den Artikeln 10 und 12 anordnet, hört sie die Betroffenen und die Inhaberschaft der Anlage an und lässt ihnen hierfür den Verfügungsentwurf zukommen.
+<sup>1</sup> Bevor die RIMU Sanierungsmassnahmen nach den Artikeln 10 und 12 anordnet, hört sie die Betroffenen und die Inhaberschaft der Anlage an und lässt ihnen hierfür den Verfügungsentwurf zukommen.
 
-<sup>2</sup> Können die Betroffenen der Sanierung einer ortsfesten Anlage nicht genau definiert werden, so veröffentlicht die RUBD den Entwurf zur Sanierungsverfügung im Amtsblatt und informiert die Inhaberschaft der Anlage über diese Anhörung.
+<sup>2</sup> Können die Betroffenen der Sanierung einer ortsfesten Anlage nicht genau definiert werden, so veröffentlicht die RIMU den Entwurf zur Sanierungsverfügung im Amtsblatt und informiert die Inhaberschaft der Anlage über diese Anhörung.
 
-<sup>3</sup> Die Inhaberschaft der Anlage und alle Betroffenen können innerhalb von 30 Tagen zuhanden der RUBD eine Stellungnahme einreichen.
+<sup>3</sup> Die Inhaberschaft der Anlage und alle Betroffenen können innerhalb von 30 Tagen zuhanden der RIMU eine Stellungnahme einreichen.
 
 ###### Art. 14 Sanierungen (Art. 13 ff. LSV) – Verfügung
 
-<sup>1</sup> Die Sanierungsverfügung der RUBD wird der Inhaberschaft der Anlage zugestellt. Erfolgte die Anhörung mit Veröffentlichung im Amtsblatt, so wird auch die Sanierungsverfügung im Amtsblatt publiziert.
+<sup>1</sup> Die Sanierungsverfügung der RIMU wird der Inhaberschaft der Anlage zugestellt. Erfolgte die Anhörung mit Veröffentlichung im Amtsblatt, so wird auch die Sanierungsverfügung im Amtsblatt publiziert.
 
 <sup>2</sup> Ist die Sanierung Bestandteil eines Bauprojekts oder einer Nutzungsänderung, so wird die Sanierungsverfügung zusammen mit der Hauptverfügung kommuniziert.
 
@@ -228,7 +228,7 @@ beschliesst:
 
 **Genehmigung**
 
-Die Änderung vom 23.02.2021 ist vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 12.05.2021 genehmigt worden (siehe ASF INFO 2021-21).
+Die Änderung vom 23.02.2021 ist vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 12.05.2021 genehmigt worden (ASF INFO 2021-21).
 
 2009_030
 
@@ -262,6 +262,17 @@ Die Änderung vom 23.02.2021 ist vom Eidgenössischen Departement für Umwelt, V
 | 23.02.2021 | Art. 7 Abs. 5 | eingefügt | 01.04.2021 | 2021_027 |
 | 23.02.2021 | Abschnitt 4 | geändert | 01.04.2021 | 2021_027 |
 | 23.02.2021 | Art. 16 Abs. 2 | aufgehoben | 01.04.2021 | 2021_027 |
+| 01.04.2022 | Art. 2 | Titel geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 Abs. 1, b) | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 7 Abs. 4 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 8 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 10 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 13 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 13 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 13 Abs. 3 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 14 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -273,11 +284,15 @@ Die Änderung vom 23.02.2021 ist vom Eidgenössischen Departement für Umwelt, V
 | Art. 1 Abs. 1 | geändert | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 1 Abs. 1, a) | geändert | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 1 Abs. 2 | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 2 | Titel geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 2 Abs. 1, e) | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 3 Abs. 1, b) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 3 Abs. 1, k1) | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 3 Abs. 1, k2) | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 3 Abs. 1, k3) | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 3 Abs. 2 | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 3 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4 Abs. 1, a) | geändert | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 4a | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 6 Abs. 1 | geändert | 23.02.2021 | 01.04.2021 | 2021_027 |
@@ -290,6 +305,13 @@ Die Änderung vom 23.02.2021 ist vom Eidgenössischen Departement für Umwelt, V
 | Art. 7 Abs. 1, d) | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 7 Abs. 1, e) | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 7 Abs. 4 | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 7 Abs. 4 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 Abs. 5 | eingefügt | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 8 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 10 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 13 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 13 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 13 Abs. 3 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 14 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Abschnitt 4 | geändert | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 16 Abs. 2 | aufgehoben | 23.02.2021 | 01.04.2021 | 2021_027 |

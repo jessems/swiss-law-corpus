@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "814.11"
 title: "Lärmschutz- und Schallverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/814.11/versions/6832/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/814.11/versions/7544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5887"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la protection contre le bruit et les dangers liés au son
 
 (OPBS)
 
-du 17.03.2009 (version entrée en vigueur le 01.04.2021)
+du 17.03.2009 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -50,9 +50,9 @@ Arrête:
 
 # 2 Organisation
 
-###### Art. 2 Direction de l'aménagement, de l'environnement et des constructions (DAEC)
+###### Art. 2 Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (DIME)
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions (DAEC) est l'autorité compétente pour:
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (DIME) est l'autorité compétente pour:
 
 - a) ordonner un assainissement;
 - b) accorder des allégements;
@@ -69,7 +69,7 @@ Arrête:
 <sup>1</sup> Le Service de l'environnement (SEn) est compétent pour:
 
 - a) ordonner de procéder à des mesures du bruit;
-- b) procéder aux contrôles du respect des limitations d'émissions et des mesures d'isolation acoustique ordonnées par la DAEC ou le préfet;
+- b) procéder aux contrôles du respect des limitations d'émissions et des mesures d'isolation acoustique ordonnées par la DIME ou le préfet;
 - c) déterminer les immissions de bruit extérieur dues aux installations fixes ou ordonner leur détermination s'il y a des raisons de supposer que les valeurs limites d'exposition en vigueur sont déjà ou vont être dépassées;
 - d) évaluer les immissions de bruit au sens de l'article 15 LPE, lorsque les valeurs limites d'exposition font défaut;
 - e) évaluer les projets d'assainissement;
@@ -84,7 +84,7 @@ Arrête:
 - k3) recevoir les annonces relatives aux manifestations avec des sons amplifiés par électroacoustique, conformément aux articles 20 al. 1 O-LRNIS et 72 REPu;
 - l) exécuter toutes les tâches qui ne sont pas expressément confiées par la présente ordonnance à un autre organe.
 
-<sup>2</sup> Le SEn établit régulièrement un rapport qui détermine les priorités et les mesures cantonales en matière de protection contre le bruit. Le rapport est soumis à la DAEC pour approbation. Celle-ci consulte les autres Directions.
+<sup>2</sup> Le SEn établit régulièrement un rapport qui détermine les priorités et les mesures cantonales en matière de protection contre le bruit. Le rapport est soumis à la DIME pour approbation. Celle-ci consulte les autres Directions.
 
 ###### Art. 4 Service des ponts et chaussées (SPC)
 
@@ -133,7 +133,7 @@ Arrête:
 
 <sup>3</sup> Les communes attribuent les degrés de sensibilité aux zones d'affectation dans le plan d'affectation des zones et la réglementation y relative.
 
-<sup>4</sup> Dans leur domaine de compétence, les communes traitent les plaintes et procèdent par voie de conciliation. A leur demande, le SEn procède à une évaluation technique des nuisances. Si une décision d'assainissement s'avère nécessaire, les communes transmettent le dossier à la DAEC.
+<sup>4</sup> Dans leur domaine de compétence, les communes traitent les plaintes et procèdent par voie de conciliation. A leur demande, le SEn procède à une évaluation technique des nuisances. Si une décision d'assainissement s'avère nécessaire, les communes transmettent le dossier à la DIME.
 
 <sup>5</sup> Les compétences des communes fondées sur leur réglementation de police en matière d'ordre et de tranquillité publics sont réservées.
 
@@ -143,7 +143,7 @@ Arrête:
 
 <sup>1</sup> La limitation des émissions d'une nouvelle installation fixe ou d'une installation fixe modifiée est ordonnée par l'autorité de décision dans le cadre de la procédure principale.
 
-<sup>2</sup> Un éventuel allégement est accordé par la DAEC préalablement à la décision principale.
+<sup>2</sup> Un éventuel allégement est accordé par la DIME préalablement à la décision principale.
 
 ###### Art. 9 Perception d'immissions de bruit plus élevées (art. 8 et 9 OPB)
 
@@ -151,7 +151,7 @@ Arrête:
 
 ###### Art. 10 Assainissement (art. 13ss OPB) – En général
 
-<sup>1</sup> La DAEC ordonne l'assainissement d'une installation fixe existante qui contribue de manière notable au dépassement des valeurs limites d'immissions.
+<sup>1</sup> La DIME ordonne l'assainissement d'une installation fixe existante qui contribue de manière notable au dépassement des valeurs limites d'immissions.
 
 <sup>2</sup> Elle demande un plan d'assainissement au détenteur ou à la détentrice de l'installation à assainir.
 
@@ -169,15 +169,15 @@ Arrête:
 
 ###### Art. 13 Assainissement (art. 13ss OPB) – Consultation des intéressés
 
-<sup>1</sup> Avant de décider des mesures d'assainissement selon les articles 10 et 12, la DAEC entend les intéressés et le détenteur ou la détentrice de l'installation en leur communiquant le projet de décision.
+<sup>1</sup> Avant de décider des mesures d'assainissement selon les articles 10 et 12, la DIME entend les intéressés et le détenteur ou la détentrice de l'installation en leur communiquant le projet de décision.
 
-<sup>2</sup> Si le cercle des intéressés par l'assainissement d'une installation fixe existante ne peut pas être défini de manière précise, la DAEC met le projet de décision d'assainissement en consultation par publication dans la Feuille officielle. Elle annonce cette consultation au détenteur ou à la détentrice de l'installation.
+<sup>2</sup> Si le cercle des intéressés par l'assainissement d'une installation fixe existante ne peut pas être défini de manière précise, la DIME met le projet de décision d'assainissement en consultation par publication dans la Feuille officielle. Elle annonce cette consultation au détenteur ou à la détentrice de l'installation.
 
-<sup>3</sup> Durant un délai de trente jours, le détenteur ou la détentrice de l'installation ainsi que toutes les personnes intéressées peuvent déposer une détermination auprès de la DAEC.
+<sup>3</sup> Durant un délai de trente jours, le détenteur ou la détentrice de l'installation ainsi que toutes les personnes intéressées peuvent déposer une détermination auprès de la DIME.
 
 ###### Art. 14 Assainissement (art. 13ss OPB) – Décision
 
-<sup>1</sup> La décision d'assainissement de la DAEC est notifiée au détenteur ou à la détentrice de l'installation. S'il y a eu une consultation par publication dans la Feuille officielle, la décision fait également l'objet d'une publication dans la Feuille officielle.
+<sup>1</sup> La décision d'assainissement de la DIME est notifiée au détenteur ou à la détentrice de l'installation. S'il y a eu une consultation par publication dans la Feuille officielle, la décision fait également l'objet d'une publication dans la Feuille officielle.
 
 <sup>2</sup> Si l'assainissement fait partie intégrante d'un projet de construction ou d'un changement d'affectation, la décision est communiquée simultanément à la décision principale.
 
@@ -228,7 +228,7 @@ Arrête:
 
 **Approbation**
 
-La modification du 23.02.2021 a été approuvée par le Département fédéral de l'environnement, des transports, de l'énergie et de la communication le 12.05.2021 (cf. ROF INFO 2021-21).
+La modification du 23.02.2021 a été approuvée par le Département fédéral de l'environnement, des transports, de l'énergie et de la communication le 12.05.2021 (ROF INFO 2021-21).
 
 2009_030
 
@@ -262,6 +262,17 @@ La modification du 23.02.2021 a été approuvée par le Département fédéral d
 | 23.02.2021 | Art. 7 al. 5 | introduit | 01.04.2021 | 2021_027 |
 | 23.02.2021 | Section 4 | modifié | 01.04.2021 | 2021_027 |
 | 23.02.2021 | Art. 16 al. 2 | abrogé | 01.04.2021 | 2021_027 |
+| 01.04.2022 | Art. 2 | titre modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 al. 1, b) | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 al. 2 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 7 al. 4 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 8 al. 2 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 10 al. 1 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 13 al. 1 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 13 al. 2 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 13 al. 3 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 14 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -273,11 +284,15 @@ La modification du 23.02.2021 a été approuvée par le Département fédéral d
 | Art. 1 al. 1 | modifié | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 1 al. 1, a) | modifié | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 1 al. 2 | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 2 | titre modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 2 al. 1, e) | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 3 al. 1, b) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 3 al. 1, k1) | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 3 al. 1, k2) | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 3 al. 1, k3) | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 3 al. 2 | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 3 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4 al. 1, a) | modifié | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 4a | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 6 al. 1 | modifié | 23.02.2021 | 01.04.2021 | 2021_027 |
@@ -290,6 +305,13 @@ La modification du 23.02.2021 a été approuvée par le Département fédéral d
 | Art. 7 al. 1, d) | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 7 al. 1, e) | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 7 al. 4 | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 7 al. 4 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 al. 5 | introduit | 23.02.2021 | 01.04.2021 | 2021_027 |
+| Art. 8 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 10 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 13 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 13 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 13 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 14 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Section 4 | modifié | 23.02.2021 | 01.04.2021 | 2021_027 |
 | Art. 16 al. 2 | abrogé | 23.02.2021 | 01.04.2021 | 2021_027 |
