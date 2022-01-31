@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/24717/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "pdf"
 ---
@@ -12,26 +12,27 @@ format: "pdf"
 412.0.17
 Arrêté fixant les taxes d'examens finals des écoles du
 secondaire du deuxième degré
-du 16.01.1990 (version entrée en vigueur le 01.04.2012)
+du 16.01.1990 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 février 1951 sur l'enseignement secondaire;
-Vu l'ordonnance fédérale du 22 mai 1968 sur la reconnaissance de certifi cats de maturité;
+Vu l'ordonnance fédérale du 22 mai 1968 sur la reconnaissance de certificats
+de maturité;
 Vu la loi fédérale du 19 avril 1978 sur la formation professionnelle et l'ordonnance du Conseil fédéral du 7 novembre 1979 sur la formation professionnelle;
-Vu le règlement du 21 août 1984 concernant le diplôme d'enseignement pri maire;
+Vu le règlement du 21 août 1984 concernant le diplôme d'enseignement primaire;
 Vu le règlement du 10 juillet 1987 concernant les examens de baccalauréat;
-Vu le règlement du 10 juillet 1987 concernant le diplôme d'études commer ciales;
-Vu le règlement du 17 janvier 1989 concernant le diplôme de culture géné rale de l'Ecole cantonale de degré diplôme;
-Vu la décision du Conseil d'Etat du 10 mars 1987 relative à la restructuration de l'Ecole normale;
+Vu le règlement du 10 juillet 1987 concernant le diplôme d'études commerciales;
+Vu le règlement du 17 janvier 1989 concernant le diplôme de culture générale de l'Ecole cantonale de degré diplôme;
+Vu la décision du Conseil d'Etat du 10 mars 1987 relative à la restructuration
+de l'Ecole normale;
 Considérant:
-Les taxes d'examens fixées par arrêté du 27 septembre 1976 pour les diplômes d'enseignement dans les écoles primaires et dans les écoles enfantines, par arrêté du 19 octobre 1976 pour le baccalauréat et la maturité, le
-diplôme d'études commerciales ainsi que le diplôme d'études administratives ne recouvrent plus les diplômes actuellement délivrés par les écoles du
-degré secondaire supérieur.
-C'est ainsi que le diplôme d'études administratives n'existe plus et que le di plôme d'enseignement de l'économie familiale, le diplôme d'aide familiale,
-délivrés par l'Ecole normale cantonale, le diplôme cantonal de secrétariat,
-délivré par le Collège de Gambach, le diplôme de culture générale, délivré
-par l'Ecole cantonale de degré diplôme, ne sont pas mentionnés dans les arrêtés en vigueur, soit parce que ces diplômes étaient auparavant délivrés par
-une école privée, soit parce qu'ils sont postérieurs aux arrêtés.
+Les taxes d'examens fixées par arrêté du 27 septembre 1976 pour les diplômes d'enseignement dans les écoles primaires et dans les écoles enfantines, par arrêté du 19 octobre 1976 pour le baccalauréat et la maturité, le diplôme d'études commerciales ainsi que le diplôme d'études administratives ne
+recouvrent plus les diplômes actuellement délivrés par les écoles du degré secondaire supérieur.
+C'est ainsi que le diplôme d'études administratives n'existe plus et que le diplôme d'enseignement de l'économie familiale, le diplôme d'aide familiale,
+délivrés par l'Ecole normale cantonale, le diplôme cantonal de secrétariat, délivré par le Collège de Gambach, le diplôme de culture générale, délivré par
+l'Ecole cantonale de degré diplôme, ne sont pas mentionnés dans les arrêtés
+en vigueur, soit parce que ces diplômes étaient auparavant délivrés par une
+école privée, soit parce qu'ils sont postérieurs aux arrêtés.
 Il y a donc lieu d'établir une base réglementaire fixant les taxes d'examens
 1
 
@@ -40,8 +41,8 @@ Ecoles du secondaire du deuxième degré, taxes des examens finals – A
 412.0.17
 
 pour chacun des diplômes actuellement délivrés par les écoles du degré secondaire supérieur et de les adapter partiellement par rapport aux montants
-arrêtés en 1976, l'indice suisse des prix à la consommation ayant augmenté
-de 45 % entre 1976 et 1989.
+arrêtés en 1976, l'indice suisse des prix à la consommation ayant augmenté de
+45 % entre 1976 et 1989.
 Sur la proposition de la Direction de l'instruction publique et des affaires
 culturelles,
 
@@ -49,19 +50,18 @@ Arrête:
 Art. 1
 1
 Les taxes des examens finals des écoles du secondaire du deuxième degré
-dépendant de la Direction de l'instruction publique, de la culture et du sport
-(ci-après: la Direction) s'élèvent à:
+dépendant de la Direction de la formation et des affaires culturelles (ci-après:
+la Direction) s'élèvent à:
 a) 250 francs pour les élèves dont les parents sont domiciliés dans le canton;
-b) 650 francs pour les élèves dont les parents sont domiciliés dans un
-autre canton;
+b) 650 francs pour les élèves dont les parents sont domiciliés dans un autre
+canton;
 c) 900 francs pour les élèves dont les parents sont domiciliés à l'étranger.
 2
 …
 3
 Les accords intercantonaux demeurent réservés.
 4
-Il n'est pas perçu d'émoluments pour l'établissement des certificats et des
-diplômes.
+Il n'est pas perçu d'émoluments pour l'établissement des certificats et des diplômes.
 Art. 2
 1
 Les taxes sont adaptées dès que l'évolution de l'indice suisse des prix à la
@@ -73,9 +73,8 @@ le montant de la taxe d'examens, si des circonstances spéciales le justifient.
 Art. 4
 1
 Sont abrogés:
-a) l'arrêté du 27 septembre 1976 fixant les taxes d'examens en vue de
-l'obtention des diplômes d'enseignement dans les écoles primaires et
-dans les écoles enfantines;
+a) l'arrêté du 27 septembre 1976 fixant les taxes d'examens en vue de l'obtention des diplômes d'enseignement dans les écoles primaires et dans
+les écoles enfantines;
 
 2
 
@@ -85,9 +84,9 @@ b)
 
 412.0.17
 
-l'arrêté du 19 octobre 1976 fixant les taxes d'inscription aux examens
-de baccalauréat et de maturité, de diplôme d'études commerciales ain si que de diplôme d'études administratives dans les écoles secondaires
-cantonales du degré supérieur.
+l'arrêté du 19 octobre 1976 fixant les taxes d'inscription aux examens de
+baccalauréat et de maturité, de diplôme d'études commerciales ainsi que
+de diplôme d'études administratives dans les écoles secondaires cantonales du degré supérieur.
 
 Art. 5
 1
@@ -113,6 +112,7 @@ Elément touché
 16.12.2003
 16.12.2003
 13.12.2011
+04.03.2022
 
 Acte
 Art. 1
@@ -121,10 +121,12 @@ Art. 3
 Titre de l'acte
 Art. 1
 Art. 1
+Art. 1 al. 1
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -141,6 +143,7 @@ vigueur
 01.09.2004
 01.09.2004
 01.04.2012
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -152,6 +155,7 @@ vigueur
 01.01.2003
 01.09.2004
 01.04.2012
+01.02.2022
 01.01.2003
 
 Source (ROF depuis 2002)
@@ -163,6 +167,7 @@ BL/AGS 1995 f 256 / d 257
 2003_187
 2003_187
 2011_142
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
@@ -172,11 +177,13 @@ Art. 1
 Art. 1
 Art. 1
 Art. 1
+Art. 1 al. 1
 Art. 3
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -191,6 +198,7 @@ Adoption
 14.11.2002
 16.12.2003
 13.12.2011
+04.03.2022
 14.11.2002
 
 4
@@ -201,4 +209,5 @@ BL/AGS 1995 f 256 / d 257
 2002_120
 2003_187
 2011_142
+2022_026
 2002_120
