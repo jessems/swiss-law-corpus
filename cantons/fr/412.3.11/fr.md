@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "fr"
-version: "2021-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/6843/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.3.11/versions/7296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'école de commerce à plein temps
 
 (RECPT)
 
-du 21.06.2016 (version entrée en vigueur le 01.08.2021)
+du 21.06.2016 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -56,7 +56,7 @@ Arrête:
 
 <sup>5</sup> Sauf circonstances exceptionnelles, l'entrée se fait au début de l'année scolaire.
 
-<sup>6</sup> Les indications relatives à la procédure d'admission, notamment le délai d'inscription, sont publiées par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) dans la Feuille officielle avant le 31 janvier.
+<sup>6</sup> Les indications relatives à la procédure d'admission, notamment le délai d'inscription, sont publiées par la Direction de la formation et des affaires culturelles (ci-après: la Direction) dans la Feuille officielle avant le 31 janvier.
 
 ###### Art. 3 Répartition
 
@@ -644,11 +644,13 @@ Arrête:
 | 21.06.2016 | Acte | acte de base | 01.08.2016 | 2016_086 |
 | 26.05.2021 | Art. 36 | abrogé | 01.08.2021 | 2021_056 |
 | 26.05.2021 | Art. 37 | abrogé | 01.08.2021 | 2021_056 |
+| 04.03.2022 | Art. 2 al. 6 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.06.2016 | 01.08.2016 | 2016_086 |
+| Art. 2 al. 6 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 36 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
 | Art. 37 | abrogé | 26.05.2021 | 01.08.2021 | 2021_056 |
