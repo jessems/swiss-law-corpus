@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "426.11"
 title: "Reglement des Interprofessionellen Weiterbildungszentrums"
 lang: "fr"
-version: "2010-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/426.11/versions/6258/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/426.11/versions/7307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6585"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement du Centre de perfectionnement interprofessionnel
 
 (RCPI)
 
-du 06.07.2004 (version entrée en vigueur le 01.01.2010)
+du 06.07.2004 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -53,9 +53,9 @@ Arrête:
 
 <sup>2</sup> Il met en œuvre une stratégie efficace d'information et de promotion de ses activités.
 
-###### Art. 5 Autorités d'exécution – Direction de l'économie et de l'emploi
+###### Art. 5 Autorités d'exécution – Direction de l'économie, de l'emploi et de la formation professionnelle
 
-<sup>1</sup> La Direction de l'économie et de l'emploi (ci-après: la Direction) soutient le CPI, notamment dans son action de formation en faveur de l'économie cantonale.
+<sup>1</sup> La Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: la Direction) soutient le CPI, notamment dans son action de formation en faveur de l'économie cantonale.
 
 <sup>2</sup> Elle encourage la collaboration de l'institution avec les organisations du monde du travail ainsi qu'avec les collectivités publiques et leurs administrations.
 
@@ -184,6 +184,8 @@ Arrête:
 | 23.03.2010 | Art. 15 | modifié | 01.01.2010 | 2010_043 |
 | 23.03.2010 | Art. 16 | modifié | 01.01.2010 | 2010_043 |
 | 23.03.2010 | Art. 17 | modifié | 01.01.2010 | 2010_043 |
+| 04.03.2022 | Art. 5 | titre modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -195,6 +197,8 @@ Arrête:
 | Art. 2 | modifié | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 4 | modifié | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 5 | modifié | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 5 | titre modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 5 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | modifié | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 7 | modifié | 23.03.2010 | 01.01.2010 | 2010_043 |
 | Art. 8 | abrogé | 23.03.2010 | 01.01.2010 | 2010_043 |
