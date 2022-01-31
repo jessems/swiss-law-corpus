@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/7041/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/7412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance pour le soutien à la relance du commerce local
 
-du 16.11.2020 (version entrée en vigueur le 01.01.2022)
+du 16.11.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 <sup>1</sup> Un montant de 2'000'000 de francs est alloué à cette fin. Ce montant couvre le coût de la contribution de l'Etat sur les bons d'achat ainsi que les frais de gestion et d'exploitation de la plate-forme en ligne.
 
-<sup>2</sup> Un montant complémentaire unique de 160'000 francs est alloué pour le développement de la plate-forme en ligne dès le 1<sup>er</sup> janvier 2022. Il est prélevé sur le montant de 1'000'000 de francs qui était prévu initialement pour la mesure Nº 21 du plan de relance. La Direction des institutions, de l'agriculture et des forêts et la Direction de l'économie et de l'emploi décident du mode de soutien.
+<sup>2</sup> Un montant complémentaire unique de 160'000 francs est alloué pour le développement de la plate-forme en ligne dès le 1<sup>er</sup> janvier 2022. Il est prélevé sur le montant de 1'000'000 de francs qui était prévu initialement pour la mesure Nº 21 du plan de relance. La Direction des institutions, de l'agriculture et des forêts et la Direction de l'économie, de l'emploi et de la formation professionnelle décident du mode de soutien.
 
 <sup>3</sup> Les montants précités font partie de la mesure soutenant la relance des manifestations touristiques et le commerce local (art. 3 al. 3 du décret du 13 octobre 2020 concernant le plan de relance).
 
@@ -111,12 +111,14 @@ Arrête:
 | 20.04.2021 | Art. 5 al. 3 | abrogé | 01.05.2021 | 2021_047 |
 | 20.04.2021 | Art. 8 al. 1 | modifié | 01.05.2021 | 2021_047 |
 | 14.12.2021 | Art. 6 al. 2 | modifié | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.11.2020 | 24.11.2020 | 2020_158 |
+| Art. 2 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 5 al. 1 | modifié | 20.04.2021 | 01.05.2021 | 2021_047 |
 | Art. 5 al. 3 | abrogé | 20.04.2021 | 01.05.2021 | 2021_047 |
 | Art. 6 al. 2 | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
