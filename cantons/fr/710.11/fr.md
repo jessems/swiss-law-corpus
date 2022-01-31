@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/6414/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/7342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur l'aménagement du territoire et les constr
 
 (ReLATeC)
 
-du 01.12.2009 (version entrée en vigueur le 01.01.2020)
+du 01.12.2009 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 - b) veille à recueillir toutes les informations nécessaires à l'examen de la conformité légale du projet;
 - c) veille à assurer une concordance matérielle des différentes décisions, de façon qu'elles ne soient pas contradictoires.
 
-<sup>3</sup> La Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction), le préfet, la commune effectuent la pondération des intérêts en présence avant de statuer sur les oppositions ou sur les recours et de rendre leurs décisions sur les plans et règlements ou sur les demandes de permis. Les motifs de la décision principale doivent rendre compte des éventuels avis divergents des services et organes consultés.
+<sup>3</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (ci-après: la Direction), le préfet, la commune effectuent la pondération des intérêts en présence avant de statuer sur les oppositions ou sur les recours et de rendre leurs décisions sur les plans et règlements ou sur les demandes de permis. Les motifs de la décision principale doivent rendre compte des éventuels avis divergents des services et organes consultés.
 
 <sup>4</sup> Les autres décisions rendues dans le cours de la procédure sont notifiées simultanément à la décision principale.
 
@@ -1193,9 +1193,9 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/1321)
-- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/1323)
-- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/1325)
+- [Annexe 1: Schémas relatifs à l&amp;#39;ordre contigu (art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/3999)
+- [Annexe 2: Schémas relatifs aux talus et aux murs (art. 59 et 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/4001)
+- [Annexe 3: Schémas relatifs aux distances réduites (art. 82 al. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/4003)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -1253,12 +1253,14 @@ L'article 44 al. 3 de ce règlement a été approuvé par le Département fédé
 | 04.12.2018 | Art. 51e al. 1, a) | modifié | 01.01.2019 | 2018_113 |
 | 05.11.2019 | Art. 84 al. 1, d) | modifié | 01.01.2020 | 2019_095 |
 | 05.11.2019 | Art. 85 al. 1, d) | modifié | 01.01.2020 | 2019_095 |
+| 18.03.2022 | Art. 1 al. 3 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 1 al. 3 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 2 | modifié | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 3 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 6 | modifié | 11.12.2017 | 01.01.2018 | 2017_114 |
