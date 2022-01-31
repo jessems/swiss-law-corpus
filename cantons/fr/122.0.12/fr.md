@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/6883/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Cha
 
 (OADir)
 
-du 12.03.2002 (version entrée en vigueur le 01.07.2021)
+du 12.03.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,19 +31,19 @@ Arrête:
 
 <sup>1</sup> Les Directions du Conseil d'Etat sont:
 
-- a) la Direction de l'instruction publique, de la culture et du sport (DICS);
-- b) la Direction de la sécurité et de la justice (DSJ);
+- a) la Direction de la formation et des affaires culturelles (DFAC);
+- b) la Direction de la sécurité, de la justice et du sport (DSJS);
 - c) la Direction des institutions, de l'agriculture et des forêts (DIAF);
-- d) la Direction de l'économie et de l'emploi (DEE);
+- d) la Direction de l'économie, de l'emploi et de la formation professionnelle (DEEF);
 - e) la Direction de la santé et des affaires sociales (DSAS);
 - f) la Direction des finances (DFIN);
-- g) la Direction de l'aménagement, de l'environnement et des constructions (DAEC).
+- g) la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (DIME).
 
 # 2 Attributions des Directions et de la Chancellerie d'Etat
 
-###### Art. 2 Direction de l'instruction publique, de la culture et du sport
+###### Art. 2 Direction de la formation et des affaires culturelles
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport a dans ses attributions:
+<sup>1</sup> La Direction de la formation et des affaires culturelles a dans ses attributions:
 
 - a) l'enseignement obligatoire;
 - b) l'enseignement du degré secondaire 2 de formation générale;
@@ -57,13 +57,13 @@ Arrête:
 - j) la promotion des activités culturelles;
 - k) les institutions culturelles de l'Etat, à l'exception des Archives de l'Etat;
 - l) la conservation des sites archéologiques et des biens culturels ainsi que la protection des curiosités naturelles mobilières;
-- m) l'éducation physique et la promotion du sport,
+- m) le sport scolaire et les mesures scolaires du programme sports-arts-formation ressortissant de la législation scolaire,
 
 et les autres tâches placées dans sa compétence.
 
-###### Art. 3 Direction de la sécurité et de la justice
+###### Art. 3 Direction de la sécurité, de la justice et du sport
 
-<sup>1</sup> La Direction de la sécurité et de la justice a dans ses attributions:
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport a dans ses attributions:
 
 - a) la sécurité et l'ordre publics;
 - b) l'organisation en cas de catastrophe;
@@ -83,6 +83,7 @@ et les autres tâches placées dans sa compétence.
 - n) la surveillance des institutions de prévoyance professionnelle et des fondations,
 - o) l'intégration des migrants et des migrantes et la prévention du racisme;
 - p) la coopération au développement,
+- q) la promotion, le développement et l'encouragement du sport et de l'activité physique ainsi que les mesures favorisant la pratique du sport de haut niveau,
 
 et les autres tâches placées dans sa compétence.
 
@@ -111,9 +112,9 @@ et les autres tâches placées dans sa compétence.
 
 et les autres tâches placées dans sa compétence.
 
-###### Art. 5 Direction de l'économie et de l'emploi
+###### Art. 5 Direction de l'économie, de l'emploi et de la formation professionnelle
 
-<sup>1</sup> La Direction de l'économie et de l'emploi a dans ses attributions:
+<sup>1</sup> La Direction de l'économie, de l'emploi et de la formation professionnelle a dans ses attributions:
 
 - a) le développement économique;
 - b) la politique de l'emploi et la lutte contre le chômage;
@@ -182,9 +183,9 @@ et les autres tâches placées dans sa compétence.
 
 et les autres tâches placées dans sa compétence.
 
-###### Art. 8 Direction de l'aménagement, de l'environnement et des constructions
+###### Art. 8 Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions a dans ses attributions:
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement a dans ses attributions:
 
 - a) l'aménagement du territoire;
 - a<sup>bis</sup>) le développement durable;
@@ -294,6 +295,20 @@ et les autres tâches placées dans sa compétence.
 | 02.04.2019 | Art. 4 al. 1, r) | introduit | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 8 al. 1, d) | abrogé | 01.04.2019 | 2019_023 |
 | 28.06.2021 | Art. 7 al. 1, m) | modifié | 01.07.2021 | 2021_087 |
+| 31.01.2022 | Art. 1 al. 1, a) | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 al. 1, b) | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 al. 1, d) | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 al. 1, g) | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 al. 1, m) | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 3 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 3 al. 1, q) | introduit | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 5 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 8 | titre modifié | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 8 al. 1 | modifié | 01.02.2022 | 2022_009 |
 
 # Tableau des modifications – Par article
 
@@ -301,12 +316,19 @@ et les autres tâches placées dans sa compétence.
 |---|---|---|---|---|
 | Acte | acte de base | 12.03.2002 | 01.01.2003 | 2002_034 |
 | Préambule | modifié | 29.02.2016 | 01.03.2016 | 2016_032 |
+| Art. 1 al. 1, a) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 al. 1, b) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 al. 1, d) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 al. 1, g) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 2 | modifié | 03.06.2008 | 01.07.2008 | 2008_058 |
 | Art. 2 | modifié | 09.12.2008 | 01.08.2009 | 2008_146 |
 | Art. 2 | modifié | 23.11.2010 | 01.01.2011 | 2010_130 |
 | Art. 2 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 2 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
 | Art. 2 | modifié | 14.12.2015 | 01.01.2015 | 2015_136 |
+| Art. 2 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 al. 1, m) | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 3 | modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
 | Art. 3 | modifié | 06.10.2008 | 01.11.2008 | 2008_105 |
@@ -315,12 +337,17 @@ et les autres tâches placées dans sa compétence.
 | Art. 3 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 3 | modifié | 06.03.2012 | 01.04.2012 | 2012_020 |
 | Art. 3 | modifié | 06.03.2012 | 01.04.2012 | 2012_021 |
+| Art. 3 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 al. 1, q) | introduit | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 4 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 4 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 4 al. 1, r) | introduit | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | modifié | 23.11.2010 | 01.01.2011 | 2010_130 |
 | Art. 5 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 5 | modifié | 14.12.2015 | 01.01.2015 | 2015_136 |
+| Art. 5 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 5 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 6 | modifié | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 6 | modifié | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 6 | modifié | 15.09.2009 | 01.01.2010 | 2009_102 |
@@ -331,6 +358,8 @@ et les autres tâches placées dans sa compétence.
 | Art. 8 | modifié | 13.04.2010 | 01.05.2010 | 2010_047 |
 | Art. 8 | modifié | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 8 | modifié | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 8 | titre modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 8 al. 1 | modifié | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 8 al. 1, d) | abrogé | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | modifié | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 9 | modifié | 14.12.2010 | 01.01.2011 | 2010_138 |

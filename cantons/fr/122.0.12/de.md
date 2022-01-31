@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/6883/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/7117/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.07.2021)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,19 +31,19 @@ beschliesst:
 
 <sup>1</sup> Die Direktionen des Staatsrates sind:
 
-- a) die Direktion für Erziehung, Kultur und Sport (EKSD);
-- b) die Sicherheits- und Justizdirektion (SJD);
+- a) die Direktion für Bildung und kulturelle Angelegenheiten (BKAD);
+- b) die Sicherheits-, Justiz- und Sportdirektion (SJSD);
 - c) die Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD);
-- d) die Volkswirtschaftsdirektion (VWD);
+- d) die Volkswirtschafts- und Berufsbildungsdirektion (VWBD);
 - e) die Direktion für Gesundheit und Soziales (GSD);
 - f) die Finanzdirektion (FIND);
-- g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
+- g) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU).
 
 # 2 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
 
-###### Art. 2 Direktion für Erziehung, Kultur und Sport
+###### Art. 2 Direktion für Bildung und kulturelle Angelegenheiten
 
-<sup>1</sup> Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport umfasst:
+<sup>1</sup> Der Zuständigkeitsbereich der Direktion für Bildung und kulturelle Angelegenheiten umfasst:
 
 - a) die obligatorische Schule;
 - b) die Allgemeinbildung auf der Sekundarstufe 2;
@@ -57,13 +57,13 @@ beschliesst:
 - j) die Kulturförderung;
 - k) die kulturellen Institutionen des Staates mit Ausnahme des Staatsarchivs;
 - l) die Erhaltung der archäologischen Stätten und der Kulturgüter sowie den Schutz der beweglichen Naturdenkmäler;
-- m) den Sportunterricht und die Sportförderung,
+- m) den Schulsport und die schulischen Massnahmen des Programms Sport-Kunst-Ausbildung gemäss der Schulgesetzgebung,
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
-###### Art. 3 Sicherheits- und Justizdirektion
+###### Art. 3 Sicherheits-, Justiz- und Sportdirektion
 
-<sup>1</sup> Der Zuständigkeitsbereich der Sicherheits- und Justizdirektion umfasst:
+<sup>1</sup> Der Zuständigkeitsbereich der Sicherheits-, Justiz- und Sportdirektion umfasst:
 
 - a) die öffentliche Sicherheit und Ordnung;
 - b) die Organisation im Katastrophenfall;
@@ -83,6 +83,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die Stiftungen;
 - o) die Integration der Migrantinnen und Migranten und die Rassismusprävention;
 - p) die Entwicklungszusammenarbeit,
+- q) die Förderung und die Entwicklung des Sports, der Bewegung sowie die Massnahmen zur Förderung der Ausübung des Leistungssports,
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
@@ -111,9 +112,9 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
-###### Art. 5 Volkswirtschaftsdirektion
+###### Art. 5 Volkswirtschafts- und Berufsbildungsdirektion
 
-<sup>1</sup> Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
+<sup>1</sup> Der Zuständigkeitsbereich der Volkswirtschafts- und Berufsbildungsdirektion umfasst:
 
 - a) die Wirtschaftsförderung;
 - b) die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
@@ -182,9 +183,9 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
-###### Art. 8 Raumplanungs-, Umwelt- und Baudirektion
+###### Art. 8 Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
 
-<sup>1</sup> Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion umfasst:
+<sup>1</sup> Der Zuständigkeitsbereich der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt umfasst:
 
 - a) die Raumplanung;
 - a<sup>bis</sup>) die nachhaltige Entwicklung;
@@ -294,6 +295,20 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 02.04.2019 | Art. 4 Abs. 1, r) | eingefügt | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 8 Abs. 1, d) | aufgehoben | 01.04.2019 | 2019_023 |
 | 28.06.2021 | Art. 7 Abs. 1, m) | geändert | 01.07.2021 | 2021_087 |
+| 31.01.2022 | Art. 1 Abs. 1, a) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 Abs. 1, b) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 Abs. 1, d) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 1 Abs. 1, g) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 | Titel geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 2 Abs. 1, m) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 3 | Titel geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 3 Abs. 1, q) | eingefügt | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 5 | Titel geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 8 | Titel geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_009 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -301,12 +316,19 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.03.2002 | 01.01.2003 | 2002_034 |
 | Ingress | geändert | 29.02.2016 | 01.03.2016 | 2016_032 |
+| Art. 1 Abs. 1, a) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 Abs. 1, b) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 Abs. 1, d) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 1 Abs. 1, g) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 2 | geändert | 03.06.2008 | 01.07.2008 | 2008_058 |
 | Art. 2 | geändert | 09.12.2008 | 01.08.2009 | 2008_146 |
 | Art. 2 | geändert | 23.11.2010 | 01.01.2011 | 2010_130 |
 | Art. 2 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 2 | geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
 | Art. 2 | geändert | 14.12.2015 | 01.01.2015 | 2015_136 |
+| Art. 2 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 2 Abs. 1, m) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 3 | geändert | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 3 | geändert | 12.12.2006 | 01.01.2007 | 2006_161 |
 | Art. 3 | geändert | 06.10.2008 | 01.11.2008 | 2008_105 |
@@ -315,12 +337,17 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 3 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 3 | geändert | 06.03.2012 | 01.04.2012 | 2012_020 |
 | Art. 3 | geändert | 06.03.2012 | 01.04.2012 | 2012_021 |
+| Art. 3 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 3 Abs. 1, q) | eingefügt | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 4 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 4 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
 | Art. 4 Abs. 1, r) | eingefügt | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 5 | geändert | 23.11.2010 | 01.01.2011 | 2010_130 |
 | Art. 5 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 5 | geändert | 14.12.2015 | 01.01.2015 | 2015_136 |
+| Art. 5 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 5 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 6 | geändert | 21.12.2004 | 01.01.2005 | 2004_166 |
 | Art. 6 | geändert | 10.12.2007 | 01.01.2008 | 2007_126 |
 | Art. 6 | geändert | 15.09.2009 | 01.01.2010 | 2009_102 |
@@ -331,6 +358,8 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 8 | geändert | 13.04.2010 | 01.05.2010 | 2010_047 |
 | Art. 8 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 8 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
+| Art. 8 | Titel geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 8 Abs. 1 | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 8 Abs. 1, d) | aufgehoben | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 9 | geändert | 18.05.2005 | 01.06.2005 | 2005_049 |
 | Art. 9 | geändert | 14.12.2010 | 01.01.2011 | 2010_138 |
