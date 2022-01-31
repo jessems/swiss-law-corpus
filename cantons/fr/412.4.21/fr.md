@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Ausbildung an Fachmittelschulen"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189598/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.4.21
 Règlement concernant les études en écoles de culture
 générale (RECG)
-du 10.06.2008 (version entrée en vigueur le 01.08.2020)
+du 10.06.2008 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
@@ -67,7 +67,7 @@ Demandes
 Les demandes d'admission sont adressées à la direction de l'ECG concernée.
 2
 Les indications relatives aux demandes d'admission, notamment le délai
-d'inscription, sont publiées dans la Feuille officielle, en janvier, par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+d'inscription, sont publiées dans la Feuille officielle, en janvier, par la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 Art. 4
 Décision
 1
@@ -1086,6 +1086,7 @@ Elément touché
 07.01.2020
 07.01.2020
 07.01.2020
+04.03.2022
 
 Art. 8 al. 1
 Art. 9
@@ -1127,6 +1128,7 @@ Section A1
 Art. A1-1
 Art. A1-2
 Art. A1-3
+Art. 3 al. 2
 
 Type de
 modification
@@ -1170,6 +1172,7 @@ introduit
 introduit
 introduit
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -1213,6 +1216,7 @@ vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1220,7 +1224,6 @@ Entrée en
 vigueur
 01.03.2008
 01.08.2020
-01.08.2020
 
 Source (ROF depuis 2002)
 
@@ -1264,35 +1267,34 @@ Source (ROF depuis 2002)
 2020_003
 2020_003
 2020_003
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 1
-Art. 1 al. 2
 
 Type de
 modification
 acte de base
 modifié
-modifié
 
 Adoption
 10.06.2008
-07.01.2020
 07.01.2020
 
 14
 
 2008_059
 2020_003
-2020_003
 
 412.4.21
 
 Etudes en écoles de culture générale – R
 Elément touché
+Art. 1 al. 2
 Art. 3 al. 1
+Art. 3 al. 2
 Art. 4
 Art. 4 al. 1
 Art. 5 al. 1, a)
@@ -1341,8 +1343,6 @@ Art. 8 al. 1
 Art. 9
 Art. 9 al. 1
 Art. 9 al. 2
-Art. 11
-Art. 11 al. 1
 
 Type de
 modification
@@ -1353,6 +1353,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1394,15 +1396,13 @@ abrogé
 modifié
 titre modifié
 modifié
-modifié
-titre modifié
 modifié
 
 Adoption
 07.01.2020
+07.01.2020
+04.03.2022
 18.12.2012
-07.01.2020
-07.01.2020
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1456,9 +1456,9 @@ Adoption
 Entrée en
 vigueur
 01.08.2020
+01.08.2020
+01.02.2022
 01.01.2013
-01.08.2020
-01.08.2020
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1509,9 +1509,9 @@ vigueur
 
 Source (ROF depuis 2002)
 2020_003
+2020_003
+2022_026
 2012_129
-2020_003
-2020_003
 2020_003
 2020_003
 2020_003
@@ -1564,6 +1564,8 @@ Source (ROF depuis 2002)
 
 Etudes en écoles de culture générale – R
 Elément touché
+Art. 11
+Art. 11 al. 1
 Art. 11 al. 1, a)
 Art. 11 al. 1, b)
 Art. 11 al. 1, c)
@@ -1602,6 +1604,8 @@ Art. A1-3
 
 Type de
 modification
+titre modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -1639,6 +1643,8 @@ introduit
 introduit
 
 Adoption
+07.01.2020
+07.01.2020
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1707,6 +1713,8 @@ vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2020
+01.08.2020
 01.01.2009
 01.08.2020
 01.08.2020
@@ -1716,6 +1724,8 @@ vigueur
 01.08.2020
 
 Source (ROF depuis 2002)
+2020_003
+2020_003
 2020_003
 2020_003
 2020_003

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.21"
 title: "Reglement über die Ausbildung an Fachmittelschulen"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189598/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6312"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.4.21
 Reglement über die Ausbildung an Fachmittelschulen
 (FMSR)
-vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2020)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
@@ -66,8 +66,8 @@ Gesuche
 1
 Die Aufnahmegesuche müssen an die Direktion der betreffenden FMS gerichtet werden.
 2
-Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden im Januar von der Direktion für Erziehung, Kultur und
-Sport (die Direktion) im Amtsblatt veröffentlicht.
+Informationen über die Aufnahmegesuche, insbesondere was die Anmeldefrist betrifft, werden im Januar von der Direktion für Bildung und kulturelle
+Angelegenheiten (die Direktion) im Amtsblatt veröffentlicht.
 Art. 4
 Entscheid
 1
@@ -135,7 +135,6 @@ b) Biologie;
 c) Chemie;
 d) Physik;
 e) Informatik.
-
 3
 
 412.4.21
@@ -1077,6 +1076,7 @@ Beschluss
 07.01.2020
 07.01.2020
 07.01.2020
+04.03.2022
 
 Berührtes Element
 Art. 9
@@ -1118,6 +1118,7 @@ Abschnitt A1
 Art. A1-1
 Art. A1-2
 Art. A1-3
+Art. 3 Abs. 2
 
 Änderungstyp
 Titel geändert
@@ -1159,6 +1160,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 Inkrafttreten
 01.08.2020
@@ -1200,6 +1202,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_003
@@ -1241,22 +1244,21 @@ Quelle (ASF seit 2002)
 2020_003
 2020_003
 2020_003
+2022_026
 
 Inkrafttreten
 01.03.2008
 01.08.2020
 01.08.2020
 01.08.2020
-01.01.2013
-01.08.2020
+01.02.2022
 
 Quelle (ASF seit 2002)
 2008_059
 2020_003
 2020_003
 2020_003
-2012_129
-2020_003
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1264,12 +1266,10 @@ Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 3 Abs. 1
-Art. 4
-Art. 4 Abs. 1
+Art. 3 Abs. 2
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 geändert
@@ -1280,8 +1280,7 @@ Beschluss
 07.01.2020
 07.01.2020
 07.01.2020
-18.12.2012
-07.01.2020
+04.03.2022
 
 15
 
@@ -1289,6 +1288,8 @@ Beschluss
 
 Ausbildung an Fachmittelschulen – R
 Berührtes Element
+Art. 4
+Art. 4 Abs. 1
 Art. 5 Abs. 1, a)
 Art. 6 Abs. 1
 Art. 6 Abs. 2
@@ -1339,14 +1340,14 @@ Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a)
 Art. 11 Abs. 1, b)
-Art. 11 Abs. 1, c)
-Art. 11 Abs. 1, d)
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1391,13 +1392,11 @@ geändert
 geändert
 Titel geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 
 Beschluss
-07.01.2020
+18.12.2012
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1453,7 +1452,7 @@ Beschluss
 16
 
 Inkrafttreten
-01.08.2020
+01.01.2013
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1507,7 +1506,7 @@ Inkrafttreten
 01.08.2020
 
 Quelle (ASF seit 2002)
-2020_003
+2012_129
 2020_003
 2020_003
 2020_003
@@ -1564,6 +1563,8 @@ Quelle (ASF seit 2002)
 
 Ausbildung an Fachmittelschulen – R
 Berührtes Element
+Art. 11 Abs. 1, c)
+Art. 11 Abs. 1, d)
 Art. 11 Abs. 1, e)
 Art. 11 Abs. 1, f)
 Art. 11 Abs. 1, g)
@@ -1604,6 +1605,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1630,6 +1633,8 @@ eingefügt
 eingefügt
 
 Beschluss
+07.01.2020
+07.01.2020
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1689,6 +1694,8 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2020
+01.08.2020
 01.01.2009
 01.08.2020
 01.08.2020
@@ -1698,6 +1705,8 @@ Inkrafttreten
 01.08.2020
 
 Quelle (ASF seit 2002)
+2020_003
+2020_003
 2020_003
 2020_003
 2020_003
