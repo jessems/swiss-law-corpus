@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.13/versions/6391/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.13/versions/8154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über den Vollzug der Haft im Bereich des Ausländerrechts
 
-vom 08.04.1997 (Fassung in Kraft getreten am 01.01.2018)
+vom 08.04.1997 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -373,11 +373,11 @@ beschliesst:
 
 ###### Art. 49 Zuständigkeit und Verfahren
 
-<sup>1</sup> Zuständig zur Verhängung von Disziplinarstrafen ist der Direktor oder seine Stellvertretung. Für die Verhängung eines scharfen Zellenarrests von 10 oder mehr Tagen ist jedoch die Sicherheits- und Justizdirektion zuständig.
+<sup>1</sup> Zuständig zur Verhängung von Disziplinarstrafen ist der Direktor oder seine Stellvertretung. Für die Verhängung eines scharfen Zellenarrests von 10 oder mehr Tagen ist jedoch die Sicherheits-, Justiz- und Sportdirektion zuständig.
 
 <sup>2</sup> Die Disziplinarstrafen werden nach Anhören des Inhaftierten verhängt. Scharfer Zellenarrest wird schriftlich eröffnet. Die übrigen Disziplinarsanktionen werden mündlich eröffnet und, wenn der Betroffene dies innert 10 Tagen verlangt, schriftlich bestätigt.
 
-<sup>3</sup> Die Sicherheits- und Justizdirektion wird über die verhängten Strafen in Kenntnis gesetzt; wird gegen eine Person scharfer Zellenarrest verfügt, so ist auch der Gesundheitsdienst des Gefängnisses zu informieren.
+<sup>3</sup> Die Sicherheits-, Justiz- und Sportdirektion wird über die verhängten Strafen in Kenntnis gesetzt; wird gegen eine Person scharfer Zellenarrest verfügt, so ist auch der Gesundheitsdienst des Gefängnisses zu informieren.
 
 <sup>4</sup> Der Abteilungsleiter oder seine Stellvertreter sind zuständig für alle sichernden Massnahmen, die vor oder während der Ermittlung notwendig sind, um die geordnete Durchführung der Untersuchung zu gewährleisten (Einschliessung der gefangenen Person in der Zelle, Zwangsmassnahmen …); der Direktor oder seine Stellvertretung wird so rasch wie möglich informiert.
 
@@ -393,13 +393,13 @@ beschliesst:
 
 <sup>2</sup> Beschwerden gegen das Personal sind mündlich oder schriftlich beim Direktor einzureichen; über die mündliche Beschwerde wird ein Protokoll aufgenommen, das vom Inhaftierten unterschrieben werden muss.
 
-<sup>3</sup> Beschwerden gegen den Direktor sind diesem in verschlossenem Umschlag zu Handen der Sicherheits- und Justizdirektion einzureichen.
+<sup>3</sup> Beschwerden gegen den Direktor sind diesem in verschlossenem Umschlag zu Handen der Sicherheits-, Justiz- und Sportdirektion einzureichen.
 
 ###### Art. 52 Beschwerde
 
-<sup>1</sup> Entscheide des Direktors oder seiner Stellvertretung können mit Beschwerde bei der Sicherheits- und Justizdirektion angefochten werden.
+<sup>1</sup> Entscheide des Direktors oder seiner Stellvertretung können mit Beschwerde bei der Sicherheits-, Justiz- und Sportdirektion angefochten werden.
 
-<sup>2</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege.
+<sup>2</sup> Im Übrigen gilt das Gesetz über die Verwaltungsrechtspflege[^1].
 
 ###### Art. 53 Kontrolle bei Überführungen
 
@@ -499,6 +499,10 @@ BL/AGS 1997 f 147 / d 148
 | 15.11.2017 | Art. 50 | geändert | 01.01.2018 | 2017_107 |
 | 15.11.2017 | Art. 51 | geändert | 01.01.2018 | 2017_107 |
 | 15.11.2017 | Art. 52 | geändert | 01.01.2018 | 2017_107 |
+| 18.02.2022 | Art. 49 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 49 Abs. 3 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 51 Abs. 3 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 52 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -562,15 +566,21 @@ BL/AGS 1997 f 147 / d 148
 | Art. 49 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 49 | geändert | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 49 | geändert | 15.11.2017 | 01.01.2018 | 2017_107 |
+| Art. 49 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 49 Abs. 3 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 50 | geändert | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 50 | geändert | 15.11.2017 | 01.01.2018 | 2017_107 |
 | Art. 51 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | geändert | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 51 | geändert | 03.07.2007 | 01.07.2007 | 2007_072 |
 | Art. 51 | geändert | 15.11.2017 | 01.01.2018 | 2017_107 |
+| Art. 51 Abs. 3 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 52 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 52 | geändert | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 52 | geändert | 15.11.2017 | 01.01.2018 | 2017_107 |
+| Art. 52 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 53 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 53 | geändert | 21.06.2010 | 01.07.2010 | 2010_073 |
 | Art. 53 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+
+[^1]: SGF 150.1
