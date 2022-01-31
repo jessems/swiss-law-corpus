@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2010-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/5177/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.1.11/versions/8515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Berufs-, Studien- und Laufbahnberatung
 
-vom 11.05.2010 (Fassung in Kraft getreten am 01.09.2010)
+vom 11.05.2010 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Dieses Reglement regelt den Vollzug des Gesetzes über die Berufs-, Studien- und Laufbahnberatung.
+<sup>1</sup> Dieses Reglement regelt den Vollzug des Gesetzes über die Berufs-, Studien- und Laufbahnberatung[^1].
 
 ###### Art. 2 Beraterinnen und Berater
 
@@ -77,7 +77,7 @@ beschliesst:
 
 <sup>3</sup> Die Berufsberatung der Schülerinnen und Schüler mit einer Behinderung erfolgt in Zusammenarbeit mit den zuständigen Stellen.
 
-<sup>4</sup> Die Direktion für Erziehung, Kultur und Sport (die Direktion) erlässt Richtlinien für die Zusammenarbeit zwischen der Berufs-, Studien- und Laufbahnberatung und den Orientierungsschulen.
+<sup>4</sup> Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) erlässt Richtlinien für die Zusammenarbeit zwischen der Berufs-, Studien- und Laufbahnberatung und den Orientierungsschulen.
 
 ###### Art. 9 Studienberatungsstelle
 
@@ -127,7 +127,7 @@ beschliesst:
 
 ###### Art. 15 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht (LPR) (SGF 415.0.11) wird wie folgt geändert:
+<sup>1</sup> Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht (LPR) (SGF 415.0.11) wird wie folgt geändert:
 
 ...
 
@@ -142,9 +142,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 11.05.2010 | Erlass | Grunderlass | 01.09.2010 | 2010_057 |
+| 04.03.2022 | Art. 8 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 15 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.05.2010 | 01.09.2010 | 2010_057 |
+| Art. 8 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 15 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+
+[^1]: SGF 413.1.1
