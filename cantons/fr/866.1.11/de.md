@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "de"
-version: "2021-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6881/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/7536/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Beschäftigung und den Arbeitsmarkt
 
 (BAMR)
 
-vom 02.07.2012 (Fassung in Kraft getreten am 01.07.2021)
+vom 02.07.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### Art. 5 Besondere Kommissionen (Art. 19 BAMG) – Errichtung und Organisation
 
-<sup>1</sup> Die Einsetzung von besonderen Kommissionen wird vom Staatsrat auf Antrag der Volkswirtschaftsdirektion (die Direktion) oder der BAMK angeordnet.
+<sup>1</sup> Die Einsetzung von besonderen Kommissionen wird vom Staatsrat auf Antrag der Volkswirtschafts- und Berufsbildungsdirektion (die Direktion) oder der BAMK angeordnet.
 
 <sup>2</sup> Der Staatsrat ernennt die Präsidentin oder den Präsidenten sowie alle übrigen Mitglieder von besonderen Kommissionen; deren Mitgliederzahl hängt von der Fragestellung ab.
 
@@ -293,7 +293,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt sorgt für die Grundausbildung und Weiterbildung der Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung, namentlich im Bereich der Konfliktbewältigung und Selbstbeherrschung in schwierigen Situationen.
 
-<sup>2</sup> Die Schulung der Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung mit gerichtspolizeilichen Kompetenzen findet gemäss einem Ausbildungsplan statt, der in Absprache mit der Sicherheits- und Justizdirektion aufgestellt wird, die für die Kantonspolizei zuständig ist.
+<sup>2</sup> Die Schulung der Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung mit gerichtspolizeilichen Kompetenzen findet gemäss einem Ausbildungsplan statt, der in Absprache mit der Sicherheits-, Justiz- und Sportdirektion aufgestellt wird, die für die Kantonspolizei zuständig ist.
 
 <sup>3</sup> Im Übrigen achtet das Amt darauf, dass das Personal der beauftragten Dritten über die Kompetenzen verfügt, die für die Vereidigung als Hilfsinspektorin oder Hilfsinspektor des Staates erforderlich sind. Die Pflicht der Grundausbildung und der Weiterbildung fällt dem mit den Kontrollen beauftragten Unternehmen zu. Das Amt kann jederzeit die Ausbildungsbestätigung der Inspektorinnen und Inspektoren einfordern.
 
@@ -595,6 +595,12 @@ beschliesst:
 
 <sup>3</sup> Hat sich das Vermögen der Gesuchstellerin oder des Gesuchstellers zwischen dem massgeblichen Zeitpunkt der letzten Steuerveranlagung und dem Einreichen des Gesuches verändert, so muss der Beweis dafür erbracht werden.
 
+**Genehmigung**
+
+Dieses Reglement wurde am 20.06.2018 vom Bundesrat genehmigt (ASF INFO 2022-07).
+
+Die Änderungen vom 22.09.2020 und vom 28.06.2021 wurden am 11.11.2021 vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung genehmigt (ASF INFO 2022-07).
+
 2012_058
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -669,6 +675,8 @@ beschliesst:
 | 22.09.2020 | Art. 38 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
 | 22.09.2020 | Abschnitt A1 | geändert | 01.11.2020 | 2020_115 |
 | 28.06.2021 | Art. 13 | aufgehoben | 01.07.2021 | 2021_085 |
+| 01.04.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 23a Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -680,6 +688,7 @@ beschliesst:
 | Art. 4 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 4 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 5 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 5 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 7 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 7 Abs. 3 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
@@ -718,6 +727,7 @@ beschliesst:
 | Art. 23 Abs. 5 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 23 Abs. 6 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 23a | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23a Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 23b | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 23c | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
 | Art. 23d | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
