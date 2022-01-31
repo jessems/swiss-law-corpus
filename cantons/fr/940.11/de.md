@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6777/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/7456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Ausübung des Handels
 
 (HAR)
 
-vom 14.09.1998 (Fassung in Kraft getreten am 01.01.2021)
+vom 14.09.1998 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Amt für Gewerbepolizei
 
-<sup>1</sup> Das Amt für Gewerbepolizei (das Amt) ist das ordentliche Ausführungsorgan der Sicherheits- und Justizdirektion für die Anwendung des Gesetzes über die Ausübung des Handels (das Gesetz).
+<sup>1</sup> Das Amt für Gewerbepolizei (das Amt) ist das ordentliche Ausführungsorgan der Sicherheits-, Justiz- und Sportdirektion für die Anwendung des Gesetzes über die Ausübung des Handels (das Gesetz).
 
 <sup>2</sup> Es ist zuständig für:
 
@@ -87,7 +87,7 @@ beschliesst:
 
 ###### Art. 9 Gemeinderegelung
 
-<sup>1</sup> Das von einer Gemeinde angenommene allgemein verbindliche Reglement über die Öffnungszeiten der Geschäfte wird der Sicherheits- und Justizdirektion zur Genehmigung unterbreitet; diese holt vorgängig die Stellungnahmen des Amts für Gemeinden und des Amts für den Arbeitsmarkt ein.
+<sup>1</sup> Das von einer Gemeinde angenommene allgemein verbindliche Reglement über die Öffnungszeiten der Geschäfte wird der Sicherheits-, Justiz- und Sportdirektion zur Genehmigung unterbreitet; diese holt vorgängig die Stellungnahmen des Amts für Gemeinden und des Amts für den Arbeitsmarkt ein.
 
 # 3 Eichung und Kontrolle der Masse und Gewichte
 
@@ -306,6 +306,8 @@ BL/AGS 1998 f 434 / d 439
 | 04.09.2018 | Art. 3 Abs. 1, c) | geändert | 01.10.2018 | 2018_072 |
 | 04.09.2018 | Art. 3 Abs. 1, d) | eingefügt | 01.10.2018 | 2018_072 |
 | 23.02.2021 | Art. 36b | eingefügt | 01.01.2021 | 2021_026 |
+| 08.04.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 9 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -316,6 +318,7 @@ BL/AGS 1998 f 434 / d 439
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | geändert | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 1 | geändert | 16.12.2003 | 01.01.2004 | 2004_006 |
+| Art. 1 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | geändert | 16.02.2016 | 16.02.2016 | 2016_019 |
 | Art. 3 Abs. 1, a) | geändert | 04.09.2018 | 01.10.2018 | 2018_072 |
@@ -324,6 +327,7 @@ BL/AGS 1998 f 434 / d 439
 | Art. 3 Abs. 1, d) | eingefügt | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 4 | geändert | 16.02.2016 | 16.02.2016 | 2016_019 |
 | Art. 9 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 9 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Abschnitt 4 | aufgehoben | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 16 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
