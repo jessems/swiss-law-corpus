@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/6906/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/7274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'exécution des peines et des mesures
 
 (OEPM)
 
-du 05.12.2017 (version entrée en vigueur le 01.01.2022)
+du 05.12.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -130,7 +130,7 @@ Arrête:
 
 <sup>1</sup> Les formalités d'entrée et de sortie sont déterminées pour chaque site dans un règlement interne établi par l'EDFR.
 
-<sup>2</sup> Ces règlements sont approuvés par la Direction de la sécurité et de la justice (ci-après: la Direction).
+<sup>2</sup> Ces règlements sont approuvés par la Direction de la sécurité, de la justice et du sport (ci-après: la Direction).
 
 <sup>3</sup> Un exemplaire du règlement la concernant est à la disposition de la personne détenue.
 
@@ -564,6 +564,7 @@ Arrête:
 |---|---|---|---|---|
 | 05.12.2017 | Acte | acte de base | 01.01.2018 | 2017_107 |
 | 25.08.2020 | Art. 2 al. 1, p) | introduit | 01.01.2022 | 2020_099 |
+| 25.02.2022 | Art. 10 al. 2 | modifié | 01.02.2022 | 2022_025 |
 
 # Tableau des modifications – Par article
 
@@ -571,3 +572,4 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 05.12.2017 | 01.01.2018 | 2017_107 |
 | Art. 2 al. 1, p) | introduit | 25.08.2020 | 01.01.2022 | 2020_099 |
+| Art. 10 al. 2 | modifié | 25.02.2022 | 01.02.2022 | 2022_025 |
