@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.21"
 title: "Verordnung über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/31593/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214056/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6500"
 format: "pdf"
 ---
@@ -12,11 +12,10 @@ format: "pdf"
 114.22.21
 Verordnung über die Integration der Migrantinnen und
 Migranten und die Rassismusprävention (IntV)
-vom 06.03.2012 (Fassung in Kraft getreten am 01.07.2017)
+vom 06.03.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Gesetz vom 24. März 2011 über die Integration der Migrantinnen und Migranten und die Rassismusprävention, insbesondere Artikel
-13;
+gestützt auf das Gesetz vom 24. März 2011 über die Integration der Migrantinnen und Migranten und die Rassismusprävention, insbesondere Artikel 13;
 auf Antrag der Sicherheits- und Justizdirektion und der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -32,8 +31,8 @@ a) die Zuständigkeitsbereiche und Aufgaben der Fachstelle für die Integration 
 b) die Verfahren und Modalitäten der Vergabe von kantonalen Subventionen an Projekte zur Integration und Rassismusprävention;
 c) die Kommission für die Integration der Migrantinnen und Migranten
 und für Rassismusprävention und die kantonale Kommission für die
-schulische Betreuung und Integration der Kinder von Migrantinnen
-und Migranten.
+schulische Betreuung und Integration der Kinder von Migrantinnen und
+Migranten.
 
 1
 
@@ -47,37 +46,35 @@ Organisation
 
 Art. 2
 
-Zuständigkeitsbereiche der Fachstelle für die Integration der
-Migrantinnen und Migranten und für Rassismusprävention
+Zuständigkeitsbereiche der Fachstelle für die Integration der Migrantinnen und Migranten und für Rassismusprävention
 1
 Die Fachstelle für die Integration der Migrantinnen und Migranten und für
 Rassismusprävention (die Fachstelle) ist zuständig für die Ausführung der
 kantonalen Politik zur Integration der Migrantinnen und Migranten und zur
-Rassismusprävention, wie sie im Gesetz vorgesehen ist, und setzt insbesondere die Ziele um, die der Staatsrat in diesem Bereich jährlich festlegt. Sie
-hat namentlich die folgenden Zuständigkeitsbereiche und Aufgaben:
+Rassismusprävention, wie sie im Gesetz vorgesehen ist, und setzt insbesondere die Ziele um, die der Staatsrat in diesem Bereich jährlich festlegt. Sie hat
+namentlich die folgenden Zuständigkeitsbereiche und Aufgaben:
 a) Sie unterstützt und berät die Verantwortlichen von kantonalen
 Projekten in den Bereichen der Integration der Migrantinnen und Migranten und der Rassismusprävention.
 b) Sie übernimmt die Information, die Koordination und die Vernetzung
 der kantonalen und kommunalen öffentlichen oder privaten Akteurinnen und Akteure in diesen beiden Bereichen.
-c) Sie stellt die Koordination mit den Organen sicher, die für die Integra tion von Flüchtlingen und vorläufig aufgenommenen Personen zuständig sind.
-d) Sie nimmt zuhanden der Sicherheits- und Justizdirektion Stellung zur
-Vergabe von Subventionen für Projekte zur Integration der Migrantinnen und Migranten und zur Rassismusprävention.
+c) Sie stellt die Koordination mit den Organen sicher, die für die Integration von Flüchtlingen und vorläufig aufgenommenen Personen zuständig
+sind.
+d) Sie nimmt zuhanden der Sicherheits-, Justiz- und Sportdirektion Stellung zur Vergabe von Subventionen für Projekte zur Integration der Migrantinnen und Migranten und zur Rassismusprävention.
 2
 Die oder der Delegierte für die Integration leitet die Fachstelle.
 Art. 3
 Kommission für die Integration – Stellung
 1
 Es wird eine kantonale Kommission für die Integration der Migrantinnen
-und Migranten und für Rassismusprävention (die Kommission für die Inte gration) eingesetzt.
+und Migranten und für Rassismusprävention (die Kommission für die Integration) eingesetzt.
 2
-Die Kommission für die Integration ist der Sicherheits- und Justizdirektion
-administrativ zugewiesen.
+Die Kommission für die Integration ist der Sicherheits-, Justiz- und Sportdirektion administrativ zugewiesen.
 Art. 4
 Kommission für die Integration – Ziele
 1
 Die Kommission für die Integration hat zum Ziel:
-a) ein gutes Einvernehmen zwischen den Schweizerinnen und Schweizern sowie den Ausländerinnen und Ausländern in einem Klima des
-gegenseitigen Respekts zu fördern;
+a) ein gutes Einvernehmen zwischen den Schweizerinnen und Schweizern
+sowie den Ausländerinnen und Ausländern in einem Klima des gegenseitigen Respekts zu fördern;
 b) Informations-, Präventions-, Mediations- und Bildungstätigkeiten für
 die Integration und die Rassismusprävention zu fördern und zu koordinieren;
 
@@ -105,8 +102,7 @@ vom Staatsrat ernannt werden:
 a) die Präsidentin oder der Präsident; diese Person darf weder der
 Kantonsverwaltung noch den in der Kommission für die Integration
 vertretenen Organisationen angehören;
-b) drei Vertreterinnen und Vertreter von Ausländervereinigungen oder
--gruppen;
+b) drei Vertreterinnen und Vertreter von Ausländervereinigungen oder gruppen;
 c) drei Vertreterinnen und Vertreter von Organisationen oder privaten Institutionen, die in den Bereichen der Integration von Ausländerinnen
 und Ausländern oder der Rassismusprävention tätig sind;
 d) eine Person, die die Arbeitnehmerinnen und Arbeitnehmer vertritt und
@@ -116,20 +112,19 @@ von den Arbeitgeberorganisationen vorgeschlagen wird;
 f)
 zwei Vertreterinnen und Vertreter des Freiburger Gemeindeverbandes,
 wenn möglich aus beiden Sprachregionen des Kantons;
-g) eine Vertreterin oder ein Vertreter der Direktion für Erziehung, Kultur
-und Sport;
-h) eine Vertreterin oder ein Vertreter der Sicherheits- und Justizdirektion;
+g) eine Vertreterin oder ein Vertreter der Direktion für Bildung und kulturelle Angelegenheiten;
+h) eine Vertreterin oder ein Vertreter der Sicherheits-, Justiz- und Sportdirektion;
 i)
-eine Vertreterin oder ein Vertreter der Volkswirtschaftsdirektion;
+eine Vertreterin oder ein Vertreter der Volkswirtschafts- und Berufsbildungsdirektion;
 j)
 eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und
 Soziales.
 2
 Die Kommission für die Integration bezeichnet eine Vertreterin oder einen
-Vertreter der Ausländervereinigungen als Vizepräsidentin oder Vizepräsi denten.
+Vertreter der Ausländervereinigungen als Vizepräsidentin oder Vizepräsidenten.
 3
-Das Sekretariat der Kommission wird von der oder dem Delegierten für
-die Integration geführt.
+Das Sekretariat der Kommission wird von der oder dem Delegierten für die
+Integration geführt.
 
 3
 
@@ -141,39 +136,36 @@ Art. 6
 Kommission für die Integration – Befugnisse
 1
 Die Kommission für die Integration hat folgende Befugnisse:
-a) Sie informiert sich laufend über die Situation bei der Migration und
-der Integration der Ausländerinnen und Ausländer und bei den Rassismusfragen im Kanton.
+a) Sie informiert sich laufend über die Situation bei der Migration und der
+Integration der Ausländerinnen und Ausländer und bei den Rassismusfragen im Kanton.
 b) Sie informiert und berät die Bevölkerung oder bestimmte Bevölkerungskreise.
 c) Sie unterhält regelmässige Kontakte zu anderen Organen, die auf
 Kantons- oder Gemeindeebene in diesen Bereichen tätig sind.
 d) Sie wird zu allen Gesetzesentwürfen und sonstigen Vorhaben angehört,
-die die Migration, die Integration oder die Rassismusprävention
-betreffen.
+die die Migration, die Integration oder die Rassismusprävention betreffen.
 e) Sie berät die Direktionen des Staatsrats und die Gemeinden.
 f)
 Sie schlägt dem Staatsrat und seinen Direktionen die präventiven und
-erzieherischen Massnahmen vor, die sie in den Bereichen der Migrati on, der Integration und der Rassismusprävention für nötig erachtet.
+erzieherischen Massnahmen vor, die sie in den Bereichen der Migration, der Integration und der Rassismusprävention für nötig erachtet.
 g) Sie erstattet dem Staatsrat jährlich einen Tätigkeitsbericht.
 Art. 7
 Kommission für die Integration – Organisation
 1
-Die Kommission für die Integration bestimmt die Anzahl der Sitzungen
-und regelt ihre interne Organisation.
+Die Kommission für die Integration bestimmt die Anzahl der Sitzungen und
+regelt ihre interne Organisation.
 2
 Sie kann Untergruppen bilden.
 Art. 8
 
-Kommission für die schulische Betreuung und Integration –
-Stellung
+Kommission für die schulische Betreuung und Integration – Stellung
 1
-Es wird eine kantonale Kommission für die schulische Betreuung und Integration der Kinder von Migrantinnen und Migranten (die Kommission für
-die schulische Betreuung und Integration) eingesetzt.
+Es wird eine kantonale Kommission für die schulische Betreuung und Integration der Kinder von Migrantinnen und Migranten (die Kommission für die
+schulische Betreuung und Integration) eingesetzt.
 2
-Die Kommission für die schulische Betreuung und Integration ist ein beratendes Organ, das der Direktion für Erziehung, Kultur und Sport
+Die Kommission für die schulische Betreuung und Integration ist ein beratendes Organ, das der Direktion für Bildung und kulturelle Angelegenheiten
 administrativ zugewiesen ist.
 3
-Die Direktion für Erziehung, Kultur und Sport führt das Sekretariat der
-Kommission für die schulische Betreuung und Integration.
+Die Direktion für Bildung und kulturelle Angelegenheiten führt das Sekretariat der Kommission für die schulische Betreuung und Integration.
 
 4
 
@@ -183,30 +175,26 @@ Integration der Migranten und Rassismusprävention – V
 
 Art. 9
 
-Kommission für die schulische Betreuung und Integration –
-Ziele
+Kommission für die schulische Betreuung und Integration – Ziele
 1
-Die Kommission für die schulische Betreuung und Integration hat zum
-Ziel:
-a) die Umsetzung der Empfehlungen zur schulischen Betreuung und Integration der Schülerinnen und Schüler sowie der Bestimmungen der
-interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule (HarmoS) zu den Kursen in heimatlicher Sprache und
+Die Kommission für die schulische Betreuung und Integration hat zum Ziel:
+a) die Umsetzung der Empfehlungen zur schulischen Betreuung und Integration der Schülerinnen und Schüler sowie der Bestimmungen der interkantonalen Vereinbarung über die Harmonisierung der obligatorischen Schule (HarmoS) zu den Kursen in heimatlicher Sprache und
 Kultur (Art. 4 Abs. 4 der interkantonalen Vereinbarung) zu fördern und
 zu unterstützen;
 b) dafür zu sorgen, dass die Besonderheiten der Kinder von Migrantinnen
 und Migranten bei der Umsetzung der Aufnahme- und schulischen
 Betreuungsmassnahmen berücksichtigt werden;
 c) dafür zu sorgen, dass die Vorschläge des Kantonalen Konzepts für den
-Erwerb von Fremdsprachen in der Schule zur heimatlichen Sprache
-umgesetzt werden;
-d) die Informations- und Ausbildungsaktivitäten bei den Bildungsakteurinnen und -akteuren, die für Kinder von Migrantinnen und Migranten
-zuständig sind, und insbesondere bei den regulären und den Aushilfslehrkräften zu fördern und zu koordinieren.
+Erwerb von Fremdsprachen in der Schule zur heimatlichen Sprache umgesetzt werden;
+d) die Informations- und Ausbildungsaktivitäten bei den Bildungsakteurinnen und -akteuren, die für Kinder von Migrantinnen und Migranten zuständig sind, und insbesondere bei den regulären und den Aushilfslehrkräften zu fördern und zu koordinieren.
 Art. 10
 
 Kommission für die schulische Betreuung und Integration – Zusammensetzung
 1
 Der Kommission für die schulische Betreuung und Integration gehören folgende Mitglieder an, die vom Staatsrat bezeichnet werden:
 a) die Koordinatorin oder der Koordinator der schulischen Betreuung der
-Kinder von Migrantinnen und Migranten für den französischsprachigen Kantonsteil;
+Kinder von Migrantinnen und Migranten für den französischsprachigen
+Kantonsteil;
 b) die Koordinatorin oder der Koordinator der schulischen Betreuung der
 Kinder von Migrantinnen und Migranten für den deutschsprachigen
 Kantonsteil;
@@ -216,7 +204,7 @@ e) eine Vertreterin oder ein Vertreter der Berufsberaterinnen und Berufsberater;
 f)
 eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und
 Soziales;
-g) eine Vertreterin oder ein Vertreter der Sicherheits- und Justizdirektion;
+g) eine Vertreterin oder ein Vertreter der Sicherheits-, Justiz- und Sportdirektion;
 h) eine Vertreterin oder ein Vertreter des Jugendamts;
 5
 
@@ -239,28 +227,30 @@ eine Vertreterin oder ein Vertreter der Schuldirektion der Stadt Freiburg;
 eine Vertreterin oder ein Vertreter von ORS Service AG;
 eine Vertreterin oder ein Vertreter von Caritas Schweiz;
 ...
-eine Vertreterin oder ein Vertreter der Amtsvorsteherinnen und Amtsvorsteher der Direktion für Erziehung, Kultur und Sport; diese Person
-hat den Vorsitz inne.
+eine Vertreterin oder ein Vertreter der Amtsvorsteherinnen und Amtsvorsteher der Direktion für Bildung und kulturelle Angelegenheiten;
+diese Person hat den Vorsitz inne.
 
 Art. 11
 
 Kommission für die schulische Betreuung und Integration – Befugnisse
 1
-Die Kommission für die schulische Betreuung und Integration hat folgen de Befugnisse:
+Die Kommission für die schulische Betreuung und Integration hat folgende
+Befugnisse:
 a) Sie informiert sich laufend über die Situation in den Klassen und über
-Fragen im Zusammenhang mit der schulischen Betreuung von Kindern von Migrantinnen und Migranten.
+Fragen im Zusammenhang mit der schulischen Betreuung von Kindern
+von Migrantinnen und Migranten.
 b) Sie informiert die zuständigen Direktionen jedes Mal, wenn die Situation es erfordert, und schlägt ihnen gegebenenfalls geeignete Massnahmen vor.
 c) Sie macht Vorschläge für die Grundausbildung und Weiterbildung der
 Lehrpersonen, die mit der schulischen Betreuung der Kinder von Migrantinnen und Migranten befasst sind.
-d) Sie schlägt geeignete Massnahmen vor für eine stärkere Vernetzung
-der Lehrpersonen der Aufnahme- und Sprachklassen oder Sprachkurse
-und der Personen, die sich mit den Kindern von Migrantinnen und Migranten beschäftigen.
+d) Sie schlägt geeignete Massnahmen vor für eine stärkere Vernetzung der
+Lehrpersonen der Aufnahme- und Sprachklassen oder Sprachkurse und
+der Personen, die sich mit den Kindern von Migrantinnen und Migranten beschäftigen.
 e) Sie schlägt Massnahmen zur Förderung der Aufnahme und der schulischen Betreuung der Kinder von Migrantinnen und Migranten vor.
 f)
 Sie macht Vorschläge für eine bessere Wirksamkeit der Massnahmen
 auf dem Gebiet der Aufnahme und der schulischen Betreuung der Kinder von Migrantinnen und Migranten (inklusive Schule-ElternhausBeziehungen).
-g) Sie unterbreitet dem Staatsrat alle nützlichen Anträge in den Berei chen der Aufnahme und der schulischen Betreuung der Kinder von
-Migrantinnen und Migranten.
+g) Sie unterbreitet dem Staatsrat alle nützlichen Anträge in den Bereichen
+der Aufnahme und der schulischen Betreuung der Kinder von Migrantinnen und Migranten.
 
 6
 
@@ -270,15 +260,14 @@ h)
 
 114.22.21
 
-Sie legt der Direktion für Erziehung, Kultur und Sport jährlich einen
-Tätigkeitsbericht vor.
+Sie legt der Direktion für Bildung und kulturelle Angelegenheiten jährlich einen Tätigkeitsbericht vor.
 
 Art. 12
 
 Kommission für die schulische Betreuung und Integration – Organisation
 1
-Die Kommission für die schulische Betreuung und Integration bestimmt
-die Anzahl der Sitzungen und regelt ihre interne Organisation.
+Die Kommission für die schulische Betreuung und Integration bestimmt die
+Anzahl der Sitzungen und regelt ihre interne Organisation.
 2
 Sie kann Untergruppen bilden.
 Art. 13
@@ -288,18 +277,15 @@ Die Mitglieder der Kommission für die Integration der Migrantinnen und
 Migranten und für Rassismusprävention und die Mitglieder der kantonalen
 Kommission für die schulische Betreuung und Integration der Kinder von
 Migrantinnen und Migranten werden gemäss der Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
-3
-
-Subventionen für Projekte zur Integration der Migrantinnen und
+3 Subventionen für Projekte zur Integration der Migrantinnen und
 Migranten und Rassismusprävention
-
 Art. 14
 1
-Grundsätzlich gewährt der Staat nur Subventionen für Projekte zur Integration der Migrantinnen und Migranten und Rassismusprävention, wenn
-sich die Gemeinden oder Dritte an den Kosten beteiligen.
-2
-Das Subventionsgesuch wird an die Fachstelle gerichtet. Es enthält mindestens eine Beschreibung des Projekts, der Organisation und der Ziele sowie Angaben zu den verantwortlichen Personen und ein Budget. Die Gesuchstellerin oder der Gesuchsteller ist verpflichtet, auf Anfrage jegliche
-weiteren Auskünfte oder Belege einzureichen.
+Grundsätzlich gewährt der Staat nur Subventionen für Projekte zur Integration der Migrantinnen und Migranten und Rassismusprävention, wenn sich
+die Gemeinden oder Dritte an den Kosten beteiligen.
+Das Subventionsgesuch wird an die Fachstelle gerichtet. Es enthält mindestens eine Beschreibung des Projekts, der Organisation und der Ziele sowie
+Angaben zu den verantwortlichen Personen und ein Budget. Die Gesuchstellerin oder der Gesuchsteller ist verpflichtet, auf Anfrage jegliche weiteren
+Auskünfte oder Belege einzureichen.
 3
 Die Beiträge werden bemessen nach:
 a) der Art und dem Umfang des Projekts;
@@ -309,19 +295,18 @@ c) dem Kreis der begünstigten Personen.
 Die Gewährung der finanziellen Hilfe ist mit Auflagen zur Begleitung und
 Auswertung des Projektes sowie zur Rechnungslegung und zur Einreichung
 eines Schlussberichts versehen.
-5
+2
+
 Im Übrigen gelten das Subventionsgesetz und dessen Ausführungsreglement.
+5
 
 7
 
 Integration der Migranten und Rassismusprävention – V
 
-4
-
 114.22.21
 
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 Art. 15
 Aufhebung bisherigen Rechts
 1
@@ -342,8 +327,8 @@ wird wie folgt geändert:
 Art. 17
 Änderung bisherigen Rechts – Subventionen
 1
-Das Subventionsreglement vom 22. August 2000 (SubR) (SGF 616.11)
-wird wie folgt geändert:
+Das Subventionsreglement vom 22. August 2000 (SubR) (SGF 616.11) wird
+wie folgt geändert:
 ...
 Art. 18
 Inkrafttreten
@@ -352,46 +337,149 @@ Diese Verordnung tritt am 1. April 2012 in Kraft.
 
 8
 
-Integration der Migranten und Rassismusprävention – V
-
 114.22.21
 
+Integration der Migranten und Rassismusprävention – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 06.03.2012
 25.04.2017
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Berührtes Element
 Erlass
 Art. 10
+Art. 2 Abs. 1, d)
+Art. 3 Abs. 2
+Art. 5 Abs. 1, g)
+Art. 5 Abs. 1, h)
+Art. 5 Abs. 1, i)
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 10 Abs. 1, g)
+Art. 10 Abs. 1, o)
+Art. 11 Abs. 1, h)
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.04.2012
-2012_020
 01.07.2017
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2012_020
 2017_033
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+
+Inkrafttreten
+01.04.2012
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.07.2017
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2012_020
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2022_018
+2017_033
+2022_018
+2022_018
+2022_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1, d)
+Art. 3 Abs. 2
+Art. 5 Abs. 1, g)
+Art. 5 Abs. 1, h)
+Art. 5 Abs. 1, i)
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 Art. 10
+Art. 10 Abs. 1, g)
+Art. 10 Abs. 1, o)
+Art. 11 Abs. 1, h)
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 06.03.2012
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 25.04.2017
+18.02.2022
+18.02.2022
+18.02.2022
 
 9
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.04.2012
-2012_020
-01.07.2017
-2017_033
