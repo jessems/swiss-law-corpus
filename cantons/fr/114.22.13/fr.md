@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.13"
 title: "Reglement über den Vollzug der Haft im Bereich des Ausländerrechts"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.13/versions/6391/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.13/versions/8154/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la détention en matière de droit des étrangers
 
-du 08.04.1997 (version entrée en vigueur le 01.01.2018)
+du 08.04.1997 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -373,11 +373,11 @@ Arrête:
 
 ###### Art. 49 Compétence et procédure
 
-<sup>1</sup> Les sanctions disciplinaires sont prononcées par le directeur ou son remplaçant. Toutefois, les arrêts en cellule forte d'une durée de dix jours et plus sont prononcés par la Direction de la sécurité et de la justice.
+<sup>1</sup> Les sanctions disciplinaires sont prononcées par le directeur ou son remplaçant. Toutefois, les arrêts en cellule forte d'une durée de dix jours et plus sont prononcés par la Direction de la sécurité, de la justice et du sport.
 
 <sup>2</sup> Les sanctions disciplinaires sont prononcées après audition du détenu. Les sanctions d'arrêts en cellule forte sont notifiées par écrit. Les autres sanctions disciplinaires sont notifiées verbalement; elles sont confirmées par écrit si l'intéressé le demande dans les dix jours.
 
-<sup>3</sup> La Direction de la sécurité et de la justice est avisée des sanctions prononcées; le service médical de la prison est informé lorsqu'une personne subit des arrêts en cellule forte.
+<sup>3</sup> La Direction de la sécurité, de la justice et du sport est avisée des sanctions prononcées; le service médical de la prison est informé lorsqu'une personne subit des arrêts en cellule forte.
 
 <sup>4</sup> Le chef de division, ou ses remplaçants, est compétent pour prendre, avant ou pendant l'enquête, toutes les mesures de sûreté nécessaires afin de garantir le bon déroulement de l'enquête (consignement du détenu en cellule, mesures de contrainte, …); il en avise au plus tôt le directeur ou son remplaçant.
 
@@ -393,13 +393,13 @@ Arrête:
 
 <sup>2</sup> Les plaintes à l'encontre du personnel sont adressées au directeur, oralement ou par écrit; la plainte orale est consignée dans un procès-verbal, signé par le détenu.
 
-<sup>3</sup> Les plaintes contre le directeur sont déposées sous pli fermé auprès de celui-ci, à l'attention de la Direction de la sécurité et de la justice.
+<sup>3</sup> Les plaintes contre le directeur sont déposées sous pli fermé auprès de celui-ci, à l'attention de la Direction de la sécurité, de la justice et du sport.
 
 ###### Art. 52 Recours
 
-<sup>1</sup> Les décisions du directeur ou de son remplaçant peuvent faire l'objet d'un recours auprès de la Direction de la sécurité et de la justice.
+<sup>1</sup> Les décisions du directeur ou de son remplaçant peuvent faire l'objet d'un recours auprès de la Direction de la sécurité, de la justice et du sport.
 
-<sup>2</sup> Pour le surplus, le code de procédure et de juridiction administrative est applicable.
+<sup>2</sup> Pour le surplus, le code de procédure et de juridiction administrative[^1] est applicable.
 
 ###### Art. 53 Contrôle lors de transferts
 
@@ -499,6 +499,10 @@ BL/AGS 1997 f 147 / d 148
 | 15.11.2017 | Art. 50 | modifié | 01.01.2018 | 2017_107 |
 | 15.11.2017 | Art. 51 | modifié | 01.01.2018 | 2017_107 |
 | 15.11.2017 | Art. 52 | modifié | 01.01.2018 | 2017_107 |
+| 18.02.2022 | Art. 49 al. 1 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 49 al. 3 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 51 al. 3 | modifié | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 52 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -562,15 +566,21 @@ BL/AGS 1997 f 147 / d 148
 | Art. 49 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 49 | modifié | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 49 | modifié | 15.11.2017 | 01.01.2018 | 2017_107 |
+| Art. 49 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 49 al. 3 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 50 | modifié | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 50 | modifié | 15.11.2017 | 01.01.2018 | 2017_107 |
 | Art. 51 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 51 | modifié | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 51 | modifié | 03.07.2007 | 01.07.2007 | 2007_072 |
 | Art. 51 | modifié | 15.11.2017 | 01.01.2018 | 2017_107 |
+| Art. 51 al. 3 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 52 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 52 | modifié | 12.12.2006 | 01.01.2007 | 2007_022 |
 | Art. 52 | modifié | 15.11.2017 | 01.01.2018 | 2017_107 |
+| Art. 52 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 53 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 53 | modifié | 21.06.2010 | 01.07.2010 | 2010_073 |
 | Art. 53 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+
+[^1]: RSF 150.1
