@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/704.11-111.html"
+version: "2022-02-01"
+source: "https://zh.odat.ch/cc/704.11-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -339,7 +339,7 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Stauanlagen unter kantonaler Aufsicht |  | AWEL |  | A | ja | ja | 194 |
 | Ruhezonen für Wildtiere<br>(inkl. Routennetz) |  | ALN |  | A | ja | ja | 195 |
 
-# Anhang 2 <sup>7</sup>
+# Anhang 2 <sup>7, 9</sup>
 
 # Geobasisdaten des kantonalen Rechts in der Zuständigkeit von Kanton und Gemeinden
 
@@ -498,7 +498,6 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 | Bezeichnung | Rechtsgrundlage | Zuständige Stelle<br>gemäss § 6<br>Kantonales Geoinformationsgesetz<br>vom 24. Oktober<br>2011 (KGeoIG)<br>[Kantonale<br>Fachstelle] | ÖREB-Kataster | Zugangs-<br>berechtigungsstufe | Freie Nutzung und<br>Weitergabe | Download-Dienst | Priorität | Identifikator<sup>3</sup> |
 |---|---|---|---|---|---|---|---|---|
 | Fischfanggebiete (Patentgewässer) | LS 923.1<br>§§ 3, 4 Abs. 1 lit. c, d, 20 | ALN |  | A | ja | ja | 3 | 148-ZH |
-| Kantonales Gebäude- und Wohnungsregister | LS 704.16<br>§§ 1–6 | ARE |  | B | nein | opt. | 1 | 150-ZH |
 | B-Betriebe (Bio-Risikokataster) | LS 528.1<br>§ 26 lit. e | AWEL |  | C | nein | nein | 1 | 151-ZH |
 | Kindes- und Erwachsenenschutzkreise | LS 232.3<br>§§ 2, 3 | GAZ |  | A | ja | ja | 2 | 152-ZH |
 | Lichtsignalinventar Staatsstrassen<br>(ohne Städte Zürich und Winterthur) | LS 722.1<br>§ 3 lit. f | TBA |  | A | ja | ja |  | 153-ZH |
@@ -618,3 +617,4 @@ Die zuständigen Stellen des Kantons und die kantonalen Fachstellen melden dem A
 [^6]: SR 510.620.
 [^7]: Eingefügt durch RRB vom 30. August 2017 (OS 72, 487; ABl 2017-09-15). In Kraft seit 1. Januar 2018.
 [^8]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 655; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
+[^9]: Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 57; ABl 2021-11-05). In Kraft seit 1. Februar 2022.
