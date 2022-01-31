@@ -3,97 +3,74 @@ jurisdiction: "FR"
 number: "810.22"
 title: "Beschluss zur Genehmigung der kantonalen Abfallplanung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18234/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.22/versions/7397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4259"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.22
-Beschluss zur Genehmigung der kantonalen Abfallplanung
-vom 19.04.1994 (Fassung in Kraft getreten am 01.01.2003)
 
-Der Staatsrat des Kantons Freiburg 1)
+Beschluss zur Genehmigung der kantonalen Abfallplanung
+
+vom 19.04.1994 (Fassung in Kraft getreten am 01.02.2022)
+
+Der Staatsrat des Kantons Freiburg[^1]
+
 gestützt auf den Artikel 31 Abs. 4 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983;
-gestützt auf die Artikel 15–18 der Technischen Verordnung über Abfälle
-vom 10. Dezember 1990;
+
+gestützt auf die Artikel 15–18 der Technischen Verordnung über Abfälle vom 10. Dezember 1990;
+
 gestützt auf den Artikel 26a der Luftreinhalte-Verordnung vom 16. Dezember 1985;
+
 auf Antrag der Baudirektion,
 
 beschliesst:
-Art. 1
-1
-Die kantonale Abfallplanung wird genehmigt.
-Art. 2
-1
-Die Planung ist für das weitere Vorgehen der Kantons- und Gemeindebehörden verbindlich.
-Art. 3
-1
-Sofern nichts anderes bestimmt wird, ist die Raumplanungs-, Umwelt- und
-Baudirektion die planausführende Behörde.
-Art. 4
-1
-Es wird eine ständige Arbeitsgruppe für die Abfallplanung eingesetzt. Diese Arbeitsgruppe nimmt Stellung zu den wichtigen Problemen bei der Verwirklichung der Planung.
-2
-Die Mitglieder der Arbeitsgruppe, die an der Ausarbeitung der Planung
-mitgewirkt haben, führen ihre Tätigkeit bis zum Ende der Amtsperiode weiter.
 
-1)
+###### Art. 1
 
-Beschluss bis 31.01.1998 unter 810.21 eingeordnet.
+<sup>1</sup> Die kantonale Abfallplanung wird genehmigt.
 
-1
+###### Art. 2
 
-810.22
-Art. 5
-1
-Der Beschluss vom 3. Dezember 1973 betreffend die Beseitigung von Abfällen aus Haushalt und Industrie (SGF 812.15) wird aufgehoben.
-Art. 6
-1
-Dieser Beschluss tritt am 1. Mai 1994 in Kraft.
-2
-Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
-aufgenommen und im Sonderdruck herausgegeben.
+<sup>1</sup> Die Planung ist für das weitere Vorgehen der Kantons- und Gemeindebehörden verbindlich.
 
-2
+###### Art. 3
 
-810.22
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-19.04.1994
-14.11.2002
+<sup>1</sup> Sofern nichts anderes bestimmt wird, ist die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt die planausführende Behörde.
 
-Berührtes Element
-Erlass
-Art. 3
+###### Art. 4
 
-Änderungstyp
-Grunderlass
-geändert
+<sup>1</sup> Es wird eine ständige Arbeitsgruppe für die Abfallplanung eingesetzt. Diese Arbeitsgruppe nimmt Stellung zu den wichtigen Problemen bei der Verwirklichung der Planung.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.05.1994
+<sup>2</sup> Die Mitglieder der Arbeitsgruppe, die an der Ausarbeitung der Planung mitgewirkt haben, führen ihre Tätigkeit bis zum Ende der Amtsperiode weiter.
+
+###### Art. 5
+
+<sup>1</sup> Der Beschluss vom 3. Dezember 1973 betreffend die Beseitigung von Abfällen aus Haushalt und Industrie (SGF 812.15) wird aufgehoben.
+
+###### Art. 6
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Mai 1994 in Kraft.
+
+<sup>2</sup> Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung aufgenommen und im Sonderdruck herausgegeben.
+
 BL/AGS 1994 f 235 / d 239
-01.01.2003
-2002_120
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 3
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
-geändert
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 19.04.1994 | Erlass | Grunderlass | 01.05.1994 | BL/AGS 1994 f 235 / d 239 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 01.04.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
-Beschluss
-19.04.1994
-14.11.2002
+# Änderungstabelle – Nach Artikel
 
-3
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 19.04.1994 | 01.05.1994 | BL/AGS 1994 f 235 / d 239 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.05.1994
-BL/AGS 1994 f 235 / d 239
-01.01.2003
-2002_120
+[^1]: Beschluss bis 31.01.1998 unter 810.21 eingeordnet.
