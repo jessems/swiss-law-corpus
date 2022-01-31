@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/1971/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20G/1/versions/2254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 04.05.1986 (Stand 01.01.2018)
+Vom 04.05.1986 (Stand 01.02.2022)
 
 Die Landsgemeinde,
 
@@ -308,7 +308,7 @@ beschliesst:
 
 <sup>1</sup> Gesetzliche Fristen können nicht erstreckt werden.
 
-<sup>2</sup> Behördlich angesetzte Fristen können ein erstes Mal erstreckt werden, wenn die Partei vor Ablauf der Frist darum ersucht. Eine weitere Erstreckung ist nur möglich, wenn die Partei unvorhergesehene und von ihr nicht verschuldete Gründe geltend machen kann oder wenn die Gegenpartei zustimmt.
+<sup>2</sup> Behördlich angesetzte Fristen können einmal erstreckt werden, wenn die Partei vor Ablauf der Frist darum ersucht. \*
 
 ###### Art. 34 Einhaltung der Frist
 
@@ -799,7 +799,7 @@ beschliesst:
 
 ###### Art. 90 \* Stillstand der Fristen
 
-<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder durch die Behörden angesetzten Fristen still: \*
+<sup>1</sup> Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten Fristen still: \*
 
 - a. vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 - b. vom 15. Juli bis und mit 15. August;
@@ -1293,6 +1293,10 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen über die Zuständigkeit und den Ausstand (Art. 10-14) und über die Revision und Erläuterung (Art. 117-122) sind mit Inkrafttreten auf alle Verfahren anwendbar.
 
+###### Art. 140a \* Übergangsbestimmung zur Änderung vom 5. September 2021
+
+<sup>1</sup> Für Verfahren, welche beim Inkrafttreten dieser Änderungen rechtshängig sind, findet das bisherige Recht bis zum Abschluss des Verfahrens vor der betroffenen Instanz Anwendung.
+
 ###### Art. 141 Änderungen des bisherigen Rechts
 
 <sup>1</sup> Geltende Gesetzesbestimmungen werden gemäss besonderer Vorlage geändert.
@@ -1390,6 +1394,9 @@ SBE III/1 32
 | 04.05.2014 | 01.09.2014 | Art. 135 Abs. 3 | geändert | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 135a Abs. 1, c. | aufgehoben | SBE 2014 41 |
 | 07.05.2017 | 01.01.2018 | Art. 114 Abs. 1 | geändert | SBE 2017 25 |
+| 05.09.2021 | 01.02.2022 | Art. 33 Abs. 2 | geändert | SBE 2021 29 |
+| 05.09.2021 | 01.02.2022 | Art. 90 Abs. 1 | geändert | SBE 2021 29 |
+| 05.09.2021 | 01.02.2022 | Art. 140a | eingefügt | SBE 2021 29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1414,6 +1421,7 @@ SBE III/1 32
 | Art. 27 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 40 |
 | Art. 30 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 30 Abs. 3a | 04.05.2014 | 01.09.2014 | eingefügt | SBE 2014 41 |
+| Art. 33 Abs. 2 | 05.09.2021 | 01.02.2022 | geändert | SBE 2021 29 |
 | Art. 42 Abs. 2 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 48 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
 | Art. 48 Abs. 3 | 07.05.2006 | 01.01.2007 | geändert | SBE X/1 4 |
@@ -1431,6 +1439,7 @@ SBE III/1 32
 | Art. 89 Abs. 3 | 03.05.2009 | 03.05.2009 | aufgehoben | SBE XI/3 181 |
 | Art. 90 | 03.05.1998 | 01.07.1998 | totalrevidiert | SBE VII/1 41 |
 | Art. 90 Abs. 1 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
+| Art. 90 Abs. 1 | 05.09.2021 | 01.02.2022 | geändert | SBE 2021 29 |
 | Art. 90 Abs. 3 | 02.05.2004 | 07.05.2006 | geändert | SBE IX/2 126 |
 | Art. 91 Abs. 2 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 95 Abs. 3 | 07.05.2006 | 07.05.2006 | geändert | SBE X/1 40 |
@@ -1475,6 +1484,7 @@ SBE III/1 32
 | Art. 139 a | 06.05.2001 | 06.05.2001 | eingefügt | SBE VII/9 483 |
 | Art. 139 a | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 40 |
 | Art. 139 a | 02.05.2010 | 01.01.2011 | totalrevidiert | SBE XI/6 421 |
+| Art. 140a | 05.09.2021 | 01.02.2022 | eingefügt | SBE 2021 29 |
 | Art. 141 Abs. 2 | 02.05.2004 | 07.05.2006 | aufgehoben | SBE IX/2 126 |
 
 [^1]: GS I A/1/1; KV vom 1. Mai 1988 Art. 113
