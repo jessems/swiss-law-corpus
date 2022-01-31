@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.21"
 title: "Verordnung zum Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/526.21/versions/1126/show_as_json"
+version: "2022-02-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/526.21/versions/1409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Jagd, Wild- und Vogelschutz
 
 (Jagdverordnung)
 
-vom 23.04.2003 (Stand 30.09.2016)
+vom 23.04.2003 (Stand 01.02.2022)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -82,11 +82,19 @@ verordnet:
 
 <sup>1</sup> Die Jagdverwaltung prüft das Gesuch um Patenterwerb innert angemessener Frist. Sie kann von der oder vom Bewerbenden weitere Unterlagen und Auskünfte verlangen und ihren Entscheid mit Bedingungen und Auflagen verbinden.
 
-<sup>2</sup> Das Patent wird erteilt, wenn die oder der Bewerbende über die erforderliche Jagdhaftpflichtversicherung verfügt, die obligatorische Schiessübung[^2] absolviert und die Patentgebühren bezahlt hat.
+<sup>2</sup> Das Patent wird erteilt, wenn die oder der Bewerbende die Voraussetzungen nach Art. 15 des Jagdgesetzes erfüllt und den Treffsicherheitsnachweis nach Art. 8a erbracht hat. \*
+
+###### Art. 8a \* Obligatorische Schiessübung
+
+<sup>1</sup> Die jährliche obligatorische Schiessübung (Treffsicherheitsnachweis) wird erbracht durch ein erfolgreich absolviertes Schiessprogramm gemäss dem Standard der schweizerischen Jagd- und Fischereiverwalterkonferenz (JFK).
+
+<sup>2</sup> Der Treffsicherheitsnachweis muss im laufenden Kalenderjahr sowohl für den Kugel- wie auch für den Schrotschuss erbracht werden.
+
+<sup>3</sup> Treffsicherheitsnachweise anderer Kantone werden anerkannt, wenn sie den JFK-Standard erfüllen und im laufenden Kalenderjahr erbracht worden sind.
 
 ###### Art. 9 Patententzug
 
-<sup>1</sup> Die Jagdverwaltung leitet ein Entzugsverfahren ein, sobald sie Kenntnis von möglichen Entzugsgründen[^3] erhält.
+<sup>1</sup> Die Jagdverwaltung leitet ein Entzugsverfahren ein, sobald sie Kenntnis von möglichen Entzugsgründen[^2] erhält.
 
 <sup>2</sup> Sie klärt den Sachverhalt von Amtes wegen ab und trifft die erforderlichen vorsorglichen Massnahmen; nötigenfalls verfügt sie den vorläufigen Entzug des Patentes.
 
@@ -102,10 +110,10 @@ verordnet:
 
 <sup>1</sup> Das Jagdjahr beginnt am 1. April und endet am 31. März.
 
-<sup>2</sup> Für die Ausübung der ordentlichen Jagd gelten unter Vorbehalt des Bundesrechts[^4] folgende Rahmenzeiten:
+<sup>2</sup> Für die Ausübung der ordentlichen Jagd gelten unter Vorbehalt des Bundesrechts[^3] folgende Rahmenzeiten:
 
-- a) Hochwildjagd: 1. September bis 31. Dezember
-- b) Niederwildjagd: 1. September bis 31. Januar
+- a) \* Hochwildjagd: 15. August bis 31. Dezember
+- b) \* Niederwildjagd: 15. August bis 31. Januar
 - c) Passjagd: 1. November bis 28. Februar
 
 <sup>3</sup> Die Jagd ist verboten an Sonn- und allgemeinen Feiertagen.
@@ -142,7 +150,7 @@ verordnet:
 
 ###### Art. 14 Jagdbare Wild- und Vogelarten
 
-<sup>1</sup> Die Jagdbarkeit und der Schutz wildlebender Säugetiere und Vögel richten sich nach dem Bundesrecht[^5].
+<sup>1</sup> Die Jagdbarkeit und der Schutz wildlebender Säugetiere und Vögel richten sich nach dem Bundesrecht[^4].
 
 <sup>2</sup> Sofern die jährlichen Jagdvorschriften nichts anderes vorsehen, sind zusätzlich geschützt:
 
@@ -199,7 +207,7 @@ verordnet:
 
 ###### Art. 20 b) Waffen
 
-<sup>1</sup> Als Jagdschusswaffen dürfen nur Waffen verwendet werden, für die ein gültiger Jagdwaffenausweis einer oder eines von der Jagdverwaltung anerkannten amtlichen Waffenkontrolleurin oder Waffenkontrolleurs vorliegt. Die Jagdverwaltung setzt die Kontrollperiode fest.
+<sup>1</sup> … \*
 
 <sup>2</sup> Als Jagdschusswaffen kommen in Betracht: ein- oder mehrläufige Kugelgewehre, Repetierkugelgewehre, kombinierte Waffen mit einem oder zwei Kugelläufen und einem oder zwei Schrotläufen, ein- oder mehrläufige Schrotflinten und zweischüssige automatische Schrotflinten.
 
@@ -215,33 +223,41 @@ verordnet:
 
 <sup>4</sup> Schrotgrössen über 4,5 mm sind nicht zulässig. \*
 
-###### Art. 22 d) Jagd- und Schweisshunde
+<sup>5</sup> Die Verwendung und das Mitführen von bleihaltigen Jagdkugelpatronen ist verboten. Davon ausgenommen ist Munition für den Fangschuss. \*
 
-<sup>1</sup> Für die laute Jagd verwendete Jagdhunde dürfen eine Risthöhe von höchstens 42 cm aufweisen.
+###### Art. 21a \* d) Schussdistanzen
 
-<sup>2</sup> Für die Nachsuche müssen auf Schweiss geprüfte Hunde eingesetzt werden.
+<sup>1</sup> Die maximal erlaubten Schussdistanzen betragen für den Kugelschuss 200 Meter und für den Schuss mit Schrot oder Flintenlaufgeschossen 35 Meter.
 
-<sup>3</sup> Die Jagdverwaltung kann die Verwendung von Jagd- und Schweisshunden verbieten, die für das Wild eine echte Bedrohung darstellen. Nötigenfalls verfügt sie deren entschädigungslose Beseitigung.
+<sup>2</sup> Bei der maximalen Schussdistanz wird ein Schätzfehler von höchstens 10 Prozent toleriert.
 
-<sup>4</sup> Die Jagdverwaltung erlässt in Zusammenarbeit mit den Jagdorganisationen ein Reglement über die Prüfung von Schweisshunden.
+###### Art. 22 e) Jagd- und Schweisshunde \*
 
-###### Art. 23 e) Motorfahrzeuge, Fallen
+<sup>1</sup> Für die Jagd dürfen nur Jagdgebrauchshunde sowie Mischlinge innerhalb dieser Rassen verwendet werden. \*
+
+<sup>2</sup> Die für die Jagdausübung und zur Nachsuche eingesetzten Hunde müssen gemäss den Minimalstandards der technischen Kommission für das Jagdhundewesen (TKJ) der Arbeitsgemeinschaft für das Jagdhundewesen (AGJ) ausgebildet und geprüft sein. Über Ausnahmen entscheidet die Jagdverwaltung. \*
+
+<sup>3</sup> Die Jagdverwaltung kann die Verwendung von einzelnen ungeeigneten Jagd- und Schweisshunden verbieten. Im Zweifelsfall ordnet sie eine Eignungsprüfung an. \*
+
+<sup>4</sup> Die Jagdverwaltung erlässt in Zusammenarbeit mit den Jagdorganisationen ein Reglement über den Einsatz der Jagd- und Schweisshunde. \*
+
+###### Art. 23 f) Motorfahrzeuge, Fallen \*
 
 <sup>1</sup> Die Schussabgabe aus Motorfahrzeugen ist verboten.
 
 <sup>2</sup> Der Gebrauch von Kastenfallen ist ab Beginn der Niederwildjagd bis zum Ende der Passjagd gestattet. Gestellte Fallen sind täglich zu kontrollieren.
 
-###### Art. 24 f) Ausgraben von Wild und Hunden
+###### Art. 24 g) Ausgraben von Wild und Hunden \*
 
 <sup>1</sup> Das Ausgraben von Wild ist verboten. Angeschossenes Wild und im Bau gebliebene Hunde dürfen unter Mitteilung an eine Wildhüterin oder einen Wildhüter oder an die Jagdverwaltung ausgegraben werden. Die Wildhüterin oder der Wildhüter kontrolliert die ordentliche Wiederherstellung des Baus.
 
-###### Art. 25 g) Mithilfe Dritter, Personen in Jagdausbildung
+###### Art. 25 h) Mithilfe Dritter, Personen in Jagdausbildung \*
 
-<sup>1</sup> Die Mithilfe von Drittpersonen ohne Jagdpatent ist unzulässig. Davon ausgenommen sind der Transport von Rucksäcken, Proviant, Kleidern und rechtmässig erlegtem Wild sowie das Führen von Hunden auf der Nachsuche.
+<sup>1</sup> Die Mithilfe von Drittpersonen ohne Jagdpatent ist unzulässig. Davon ausgenommen sind der Transport von Rucksäcken, Proviant, Kleidern und rechtmässig erlegtem Wild, das Führen von Hunden auf der Nachsuche sowie das Treiben auf geführten Treibjagden bei der Niederjagd. \*
 
 <sup>2</sup> Personen in Jagdausbildung dürfen als Begleiterinnen oder Begleiter auf die Jagd mitgehen und bei Treibjagden mitwirken. Sie dürfen selbst keine Abschüsse tätigen.
 
-###### Art. 26 h) Eigentum an erlegtem Wild
+###### Art. 26 i) Eigentum an erlegtem Wild \*
 
 <sup>1</sup> Das Wild, welches eine Jägerin oder ein Jäger rechtmässig erlegt hat, steht ihr oder ihm als Eigentum zu.
 
@@ -249,7 +265,7 @@ verordnet:
 
 <sup>3</sup> Überfahrenes, vermähtes oder verendet aufgefundenes Wild ist den Jagdpolizeiorganen unverzüglich zu melden.
 
-###### Art. 27 i) Schadenersatz
+###### Art. 27 j) Schadenersatz \*
 
 <sup>1</sup> Das Departement Bau und Volkswirtschaft erlässt eine Liste über den bei widerrechtlichem Erlegen von Wild dem Staat geschuldeten Schadenersatz. \*
 
@@ -266,9 +282,9 @@ verordnet:
 - c) die nebenamtlichen Jagdaufseherinnen und Jagdaufseher;
 - d) die Kantonspolizei.
 
-<sup>2</sup> Den Jagdpolizeiorganen stehen die polizeilichen Befugnisse gemäss der Strafprozessordnung[^6] zu. Das Departement Bau und Volkswirtschaft erlässt die Pflichtenhefte. \*
+<sup>2</sup> Den Jagdpolizeiorganen stehen die polizeilichen Befugnisse gemäss der Strafprozessordnung[^5] zu. Das Departement Bau und Volkswirtschaft erlässt die Pflichtenhefte. \*
 
-<sup>3</sup> Sie sind befugt, die grundsätzlich verbotenen Hilfsmittel[^7] anzuwenden.
+<sup>3</sup> Sie sind befugt, die grundsätzlich verbotenen Hilfsmittel[^6] anzuwenden.
 
 ###### Art. 29 Massnahmen
 
@@ -294,7 +310,7 @@ verordnet:
 
 ###### Art. 31 Kantonale Jagdbanngebiete und Vogelreservate
 
-<sup>1</sup> Als kantonale Jagdbanngebiete und Vogelreservate[^8] gelten:
+<sup>1</sup> Als kantonale Jagdbanngebiete und Vogelreservate[^7] gelten:
 
 - a) der Gübsenpark in Herisau;
 - b) der Saumweiher in Herisau;
@@ -320,7 +336,7 @@ verordnet:
 
 ###### Art. 34 Halten von wildlebenden Tieren
 
-<sup>1</sup> Das Aufziehen und Halten von wildlebenden Tieren bedarf einer Bewilligung der Kantonstierärztin oder des Kantonstierarztes[^9].
+<sup>1</sup> Das Aufziehen und Halten von wildlebenden Tieren bedarf einer Bewilligung der Kantonstierärztin oder des Kantonstierarztes[^8].
 
 ###### Art. 35 Präparieren geschützter Tiere
 
@@ -330,7 +346,7 @@ verordnet:
 
 <sup>1</sup> Die Jagdpolizeiorgane wachen zusammen mit den Forstorganen über die Einhaltung der zum Schutze der Lebensräume des Wildes erlassenen Vorschriften.
 
-<sup>2</sup> Störende Veranstaltungen bedürfen einer Bewilligung nach Art. 8 der kantonalen Waldverordnung[^10]. \*
+<sup>2</sup> Störende Veranstaltungen bedürfen einer Bewilligung nach Art. 8 der kantonalen Waldverordnung[^9]. \*
 
 <sup>3</sup> Weidzäune für Vieh dürfen den Wildwechsel nicht übermässig beeinträchtigen. Flexible Maschenzäune sind nach dem Abweiden der Wiesfläche innert acht Tagen zu entfernen.
 
@@ -342,7 +358,7 @@ verordnet:
 
 ###### Art. 38 Wildgerechte Waldbewirtschaftung
 
-<sup>1</sup> Bei der Pflege und Nutzung des Waldes ist neben der Einhaltung der Grundsätze von Art. 16 des kantonalen Waldgesetzes[^11] auch auf eine wildgerechte Waldbewirtschaftung mit hinreichenden Äsungs- und Deckungsmöglichkeiten für freilebende Wildtiere zu achten.
+<sup>1</sup> Bei der Pflege und Nutzung des Waldes ist neben der Einhaltung der Grundsätze von Art. 16 des kantonalen Waldgesetzes[^10] auch auf eine wildgerechte Waldbewirtschaftung mit hinreichenden Äsungs- und Deckungsmöglichkeiten für freilebende Wildtiere zu achten.
 
 ###### Art. 39 Wildschaden a) Verhütung
 
@@ -356,7 +372,7 @@ verordnet:
 
 ###### Art. 41 Erlaubte Selbsthilfe a) Grundsatz
 
-<sup>1</sup> Ausserhalb der Schonzeiten[^12] dürfen Dachse, Füchse, Marder, Sperlinge, Krähen und Elstern erlegt werden, wenn sie Privateigentum beschädigen oder unmittelbar bedrohen.
+<sup>1</sup> Ausserhalb der Schonzeiten[^11] dürfen Dachse, Füchse, Marder, Sperlinge, Krähen und Elstern erlegt werden, wenn sie Privateigentum beschädigen oder unmittelbar bedrohen.
 
 <sup>2</sup> Zur Selbsthilfe berechtigt ist die Eigentümerin oder der Eigentümer, die Mieterin oder der Mieter oder die Pächterin oder der Pächter der Liegenschaft. Sie oder er kann sie, sofern sie oder er über die nötigen Kenntnisse und Fähigkeiten verfügt, selbst ausüben oder sich der Hilfe einer oder eines Jagdberechtigten oder der Jagdpolizeiorgane bedienen.
 
@@ -376,7 +392,7 @@ verordnet:
 
 <sup>2</sup> Die Verwendung von Kastenfallen ist zulässig. Sie sind täglich zu kontrollieren.
 
-<sup>3</sup> Die Anwendung der für die Jagd verbotenen Hilfsmittel[^13] ist untersagt.
+<sup>3</sup> Die Anwendung der für die Jagd verbotenen Hilfsmittel[^12] ist untersagt.
 
 <sup>4</sup> Das Beködern von Kastenfallen ist im Rahmen der Selbsthilfe gegen Marder gestattet. Andere Beköderungen sind verboten.
 
@@ -398,7 +414,7 @@ verordnet:
 
 <sup>2</sup> Die Jagdprüfungskommission hat in voller Besetzung zu tagen. Das Departement Bau und Volkswirtschaft ernennt nötigenfalls Ersatzmitglieder für einzelne Prüfungen. \*
 
-<sup>3</sup> Die Mitglieder der Jagdprüfungskommission treten bei Befangenheit in den Ausstand[^14].
+<sup>3</sup> Die Mitglieder der Jagdprüfungskommission treten bei Befangenheit in den Ausstand[^13].
 
 ###### Art. 47 Jagdverwaltung
 
@@ -439,7 +455,7 @@ verordnet:
 
 <sup>2</sup> Er besteht aus einer Schiess- und einer Theorieprüfung.
 
-<sup>3</sup> Wer die Schiessprüfung nicht besteht, wird zur Theorieprüfung nicht zugelassen.
+<sup>3</sup> … \*
 
 ###### Art. 51 b) Waffen und Munition
 
@@ -522,11 +538,15 @@ verordnet:
 
 # (6.) VI. Schlussbestimmung
 
+###### Art. 57a \* Übergangsbestimmung vom 25. Januar 2022
+
+<sup>1</sup> Bis zum 31. März 2024 (Ende Jagdjahr 2023/2024) bleibt bleihaltige Jagdkugelmunition zulässig.
+
 ###### Art. 58 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund zusammen mit dem Gesetz in Kraft.
 
-<sup>2</sup> Mit ihrem Inkrafttreten wird die Verordnung vom 1. März 1994 über den Fähigkeitsausweis für die Ausübung der Jagd[^15] aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten wird die Verordnung vom 1. März 1994 über den Fähigkeitsausweis für die Ausübung der Jagd[^14] aufgehoben.
 
 Lf. Nr. / Abl. 834
 
@@ -572,17 +592,55 @@ Lf. Nr. / Abl. 834
 | 27.09.2016 | 30.09.2016 | Art. 36 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 39 Abs. 2 | geändert | 1321 / 2016, S. 1332 |
 | 27.09.2016 | 30.09.2016 | Art. 40 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 25.01.2022 | 01.02.2022 | Art. 8 Abs. 2 | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 8a | eingefügt | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 11 Abs. 2, a) | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 11 Abs. 2, b) | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 20 Abs. 1 | aufgehoben | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 21 Abs. 5 | eingefügt | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 21a | eingefügt | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 22 | Titel geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 22 Abs. 1 | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 22 Abs. 2 | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 22 Abs. 3 | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 22 Abs. 4 | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 23 | Titel geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 24 | Titel geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 25 | Titel geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 25 Abs. 1 | geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 26 | Titel geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 27 | Titel geändert | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 50 Abs. 3 | aufgehoben | 1453 / 28.01.2022 |
+| 25.01.2022 | 01.02.2022 | Art. 57a | eingefügt | 1453 / 28.01.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 23.04.2003 | 01.05.2003 | Erstfassung | 834 |
+| Art. 8 Abs. 2 | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 8a | 25.01.2022 | 01.02.2022 | eingefügt | 1453 / 28.01.2022 |
+| Art. 11 Abs. 2, a) | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 11 Abs. 2, b) | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
 | Art. 14 Abs. 2, f) | 18.10.2005 | 18.10.2005 | geändert | 924 / 2005, S. 968 |
 | Art. 16 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
 | Art. 17 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 20 Abs. 1 | 25.01.2022 | 01.02.2022 | aufgehoben | 1453 / 28.01.2022 |
 | Art. 21 Abs. 3 | 18.10.2005 | 18.10.2005 | geändert | 924 / 2005, S. 968 |
 | Art. 21 Abs. 4 | 18.10.2005 | 18.10.2005 | geändert | 924 / 2005, S. 968 |
+| Art. 21 Abs. 5 | 25.01.2022 | 01.02.2022 | eingefügt | 1453 / 28.01.2022 |
+| Art. 21a | 25.01.2022 | 01.02.2022 | eingefügt | 1453 / 28.01.2022 |
+| Art. 22 | 25.01.2022 | 01.02.2022 | Titel geändert | 1453 / 28.01.2022 |
+| Art. 22 Abs. 1 | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 22 Abs. 2 | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 22 Abs. 3 | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 22 Abs. 4 | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 23 | 25.01.2022 | 01.02.2022 | Titel geändert | 1453 / 28.01.2022 |
+| Art. 24 | 25.01.2022 | 01.02.2022 | Titel geändert | 1453 / 28.01.2022 |
+| Art. 25 | 25.01.2022 | 01.02.2022 | Titel geändert | 1453 / 28.01.2022 |
+| Art. 25 Abs. 1 | 25.01.2022 | 01.02.2022 | geändert | 1453 / 28.01.2022 |
+| Art. 26 | 25.01.2022 | 01.02.2022 | Titel geändert | 1453 / 28.01.2022 |
+| Art. 27 | 25.01.2022 | 01.02.2022 | Titel geändert | 1453 / 28.01.2022 |
 | Art. 27 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 28 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 36 Abs. 2 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
@@ -593,6 +651,7 @@ Lf. Nr. / Abl. 834
 | Art. 45 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 46 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 50 Abs. 1, a) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
+| Art. 50 Abs. 3 | 25.01.2022 | 01.02.2022 | aufgehoben | 1453 / 28.01.2022 |
 | Art. 52 Abs. 1, a) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 52 Abs. 1, b) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 52 Abs. 1, c) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
@@ -615,19 +674,19 @@ Lf. Nr. / Abl. 834
 | Art. 56 Abs. 1, b) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 56 Abs. 1, c) | 20.08.2013 | 01.01.2014 | geändert | 1259 / 2013, S. 932 |
 | Art. 57 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 57a | 25.01.2022 | 01.02.2022 | eingefügt | 1453 / 28.01.2022 |
 
 [^1]: Jagdgesetz (bGS 526.2)
-[^2]: Art. 12 Abs. 3 Jagdgesetz
-[^3]: Vgl. Art. 16 Jagdgesetz
+[^2]: Vgl. Art. 16 Jagdgesetz
+[^3]: Art. 5 eidg. Jagdgesetz (SR 922.0)
 [^4]: Art. 5 eidg. Jagdgesetz (SR 922.0)
-[^5]: Art. 5 eidg. Jagdgesetz (SR 922.0)
-[^6]: bGS 321.1
-[^7]: Vgl. Art. 1 eidg. Jagdverordnung (SR 922.01)
-[^8]: Art. 11 eidg. Jagdgesetz (SR 922.0)
-[^9]: Vgl. Art. 10 Tierschutzverordnung (bGS 422.2)
-[^10]: (bGS 931.11)
-[^11]: bGS 931.1
-[^12]: Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
-[^13]: Art. 2 eidg. Jagdverordnung (SR 922.01)
-[^14]: Vgl. Art. 8 G über die Verwaltungsrechtspflege (bGS 143.1)
-[^15]: bGS 526.212 (lf. Nr. 476)
+[^5]: bGS 321.1
+[^6]: Vgl. Art. 1 eidg. Jagdverordnung (SR 922.01)
+[^7]: Art. 11 eidg. Jagdgesetz (SR 922.0)
+[^8]: Vgl. Art. 10 Tierschutzverordnung (bGS 422.2)
+[^9]: (bGS 931.11)
+[^10]: bGS 931.1
+[^11]: Vgl. Art. 5 eidg. Jagdgesetz (SR 922.0)
+[^12]: Art. 2 eidg. Jagdverordnung (SR 922.01)
+[^13]: Vgl. Art. 8 G über die Verwaltungsrechtspflege (bGS 143.1)
+[^14]: bGS 526.212 (lf. Nr. 476)
