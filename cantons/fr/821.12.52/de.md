@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.52"
 title: "Reglement über die Beförderung im 2. Ausbildungsjahr der Fachangestellten Gesundheit"
 lang: "de"
-version: "2004-07-06"
-source: "https://www.lexfind.ch/tolv/22252/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5077"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.12.52
 Reglement über die Beförderung im 2. Ausbildungsjahr der
 Fachangestellten Gesundheit
-vom 06.07.2004 (Fassung in Kraft getreten am 06.07.2004)
+vom 06.07.2004 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Bildungsverordnung vom 6. Juni 2002 der Schweizerischen
@@ -29,20 +29,14 @@ Art. 1
 Zweck
 1
 Dieses Reglement legt die Grundsätze und die Art der Beurteilung fest, die
-an der Krankenpflegeschule Freiburg im 2. Ausbildungsjahr für das Eidge nössische Fähigkeitszeugnis für Fachangestellte Gesundheit angewendet
-werden.
+an der Krankenpflegeschule Freiburg im 2. Ausbildungsjahr für das Eidgenössische Fähigkeitszeugnis für Fachangestellte Gesundheit angewendet werden.
 2
-Es soll gewährleisten, dass für alle Lernenden die gleichen Beurteilungskriterien gelten, und legt die Bedingungen für die Beförderung in das
-3. Ausbildungsjahr fest.
-2
-
-System der summativen Beurteilung
-
+Es soll gewährleisten, dass für alle Lernenden die gleichen Beurteilungskriterien gelten, und legt die Bedingungen für die Beförderung in das 3. Ausbildungsjahr fest.
+2 System der summativen Beurteilung
 Art. 2
 Beurteilungsgrundsätze
 1
-Anhand der summativen Beurteilung werden Kenntnisse und berufliche
-Fähigkeiten am Ende des 2. Jahres geprüft; sie umfasst:
+Anhand der summativen Beurteilung werden Kenntnisse und berufliche Fähigkeiten am Ende des 2. Jahres geprüft; sie umfasst:
 – die Prüfungen in der Schule;
 – die praktische Prüfung während des 2. Praktikums;
 – den Praktikumsbericht der oder des Praktikumsverantwortlichen über das
@@ -69,17 +63,17 @@ Turnen und Sport werden nicht summativ beurteilt.
 Art. 3
 Allgemeine Modalitäten
 1
-Die theoretischen Berufskenntnisse werden in jedem Unterrichtsbereich
-und jedem Fach summativ geprüft.
+Die theoretischen Berufskenntnisse werden in jedem Unterrichtsbereich und
+jedem Fach summativ geprüft.
 2
 Die Berufspraxis wird in einem praktischen Examen geprüft, das während
-dem zweiten Praktikum von einer Fachperson und einer Berufsbildnerin
-oder einem Berufsbildner summativ beurteilt wird (Wertung: ⅓).
+dem zweiten Praktikum von einer Fachperson und einer Berufsbildnerin oder
+einem Berufsbildner summativ beurteilt wird (Wertung: ⅓).
 3
 Ebenfalls für die Berufspraxis wird der Bericht des letzten Praktikums der
 oder des Praktikumsverantwortlichen summativ beurteilt (Wertung: ⅔).
 4
-Am Ende des 2. Jahres muss die oder der Lernende die medizinaltechni schen Verrichtungen des Validierungshefts ausgeführt haben.
+Am Ende des 2. Jahres muss die oder der Lernende die medizinaltechnischen Verrichtungen des Validierungshefts ausgeführt haben.
 5
 In jedem Ausbildungsbereich und Fach wird ein Prüfungsdurchschnitt berechnet.
 6
@@ -102,18 +96,15 @@ Fachangestellte Gesundheit, 2. Ausbildungsjahr – R
 
 821.12.52
 
-3
-
 Die Noten für die Unterrichtsbereiche und Fächer werden auf eine Dezimalstelle gerundet.
 4
 Die im Zeugnis aufgeführten Semesternoten werden auf halbe Noten gerundet.
 5
-Der Jahresdurchschnitt und der Jahres-Gesamtdurchschnitt werden auf
-eine Dezimalstelle gerundet.
+Der Jahresdurchschnitt und der Jahres-Gesamtdurchschnitt werden auf eine
+Dezimalstelle gerundet.
 3
 
-Beförderung in das 3. Ausbildungsjahr
-
+3 Beförderung in das 3. Ausbildungsjahr
 Art. 5
 Beförderung
 1
@@ -123,7 +114,8 @@ a) Der Jahresdurchschnitt für die theoretischen Berufskenntnisse beträgt
 4,0 und mehr.
 b) Der Jahres-Gesamtdurchschnitt in den berufspraktischen Kenntnissen
 beträgt 4,0 und mehr.
-c) Die verlangten medizinaltechnischen Verrichtungen wurden erfolgreich ausgeführt.
+c) Die verlangten medizinaltechnischen Verrichtungen wurden erfolgreich
+ausgeführt.
 d) Der Jahres-Gesamtdurchschnitt beträgt 4,0 und mehr.
 2
 Ist eine dieser Bedingungen nicht erfüllt, so wird die oder der Lernende
@@ -156,16 +148,16 @@ Fachangestellte Gesundheit, 2. Ausbildungsjahr – R
 
 b) vier Tagen pro Praktikum.
 Die betreffenden Lernenden sind verpflichtet, während der ersten vierzehn
-Tage der Sommerferien ein zusätzliches Praktikum von zwei Wochen zu ab solvieren und eine schriftliche Arbeit zu schreiben, um in das 3. Jahr befördert zu werden. Die Direktion legt die Art und die Modalitäten des Prakti kums je nach Situation fest.
+Tage der Sommerferien ein zusätzliches Praktikum von zwei Wochen zu absolvieren und eine schriftliche Arbeit zu schreiben, um in das 3. Jahr befördert zu werden. Die Direktion legt die Art und die Modalitäten des Praktikums je nach Situation fest.
 4
 Sind Lernende während des letzten Praktikums der praktischen Ausbildung
 sechs Tage oder länger abwesend (Krankheit, Sonderurlaube oder anderer
-Urlaub), so werden sie bedingt in das 3. Jahr befördert. Der Bericht des ersten Praktikums des 3. Jahres aus der Hand der oder des Praktikumsverantwortlichen wird summativ beurteilt. Die Note muss 4,0 oder mehr betragen,
-damit die Lernenden definitiv in das 3. Jahr befördert werden.
+Urlaub), so werden sie bedingt in das 3. Jahr befördert. Der Bericht des ersten
+Praktikums des 3. Jahres aus der Hand der oder des Praktikumsverantwortlichen wird summativ beurteilt. Die Note muss 4,0 oder mehr betragen, damit
+die Lernenden definitiv in das 3. Jahr befördert werden.
 5
-Ausnahmefälle, insbesondere krankheits- oder unfallbedingte Absenzen,
-die zu längerem Ausbildungsunterbruch führen, werden von der Direktion
-individuell geprüft.
+Ausnahmefälle, insbesondere krankheits- oder unfallbedingte Absenzen, die
+zu längerem Ausbildungsunterbruch führen, werden von der Direktion individuell geprüft.
 5
 
 Wiederholung eines Ausbildungsjahrs
@@ -186,12 +178,9 @@ Jeder Entscheid, der gegen eine Lernende oder einen Lernenden getroffen
 wurde, kann innert zehn Tagen nach Mitteilung bei der Direktion mit Einsprache angefochten werden.
 2
 Gegen jeden Einspracheentscheid kann innert zehn Tagen nach Mitteilung
-bei der Direktion für Erziehung, Kultur und Sport Beschwerde eingereicht
-werden.
-7
-
-Schlussbestimmung
-
+bei der Direktion für Bildung und kulturelle Angelegenheiten Beschwerde
+eingereicht werden.
+7 Schlussbestimmung
 Art. 9
 Inkrafttreten
 1
@@ -205,29 +194,39 @@ Fachangestellte Gesundheit, 2. Ausbildungsjahr – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 06.07.2004
+01.04.2022
 
 Berührtes Element
 Erlass
+Art. 8 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 06.07.2004
 2004_089
+01.02.2022
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 8 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 06.07.2004
+01.04.2022
 
 5
 
 Inkrafttreten Quelle (ASF seit 2002)
 06.07.2004
 2004_089
+01.02.2022
+2022_045

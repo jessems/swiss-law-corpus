@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.52"
 title: "Reglement über die Beförderung im 2. Ausbildungsjahr der Fachangestellten Gesundheit"
 lang: "fr"
-version: "2004-07-06"
-source: "https://www.lexfind.ch/tolv/22252/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5077"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 821.12.52
 Règlement de promotion de la deuxième année de la
 formation d'assistance en soins et santé communautaire
-du 06.07.2004 (version entrée en vigueur le 06.07.2004)
+du 06.07.2004 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'ordonnance du 6 juin 2002 de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) et de la Croix-Rouge suisse (CRS) sur
 la formation des assistants et assistantes en soins et santé communautaire;
-Sur la proposition de la Direction de l'instruction publique, de la culture et
-du sport,
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
 
 Arrête:
 1
@@ -28,14 +28,12 @@ Disposition générale
 Art. 1
 Buts
 1
-Le présent règlement définit les principes et modalités d'évaluation prati qués à l'Ecole du personnel soignant, à Fribourg, pour le programme de formation de deuxième année menant au certificat fédéral de capacité d'assistant et assistante en soins et santé communautaire.
+Le présent règlement définit les principes et modalités d'évaluation pratiqués à l'Ecole du personnel soignant, à Fribourg, pour le programme de formation de deuxième année menant au certificat fédéral de capacité d'assistant
+et assistante en soins et santé communautaire.
 2
-Il garantit à chaque apprenant et apprenante les mêmes bases d'évaluation
-et fixe les conditions de promotion en troisième année de formation.
-2
-
-Système d'évaluation sommative
-
+Il garantit à chaque apprenant et apprenante les mêmes bases d'évaluation et
+fixe les conditions de promotion en troisième année de formation.
+2 Système d'évaluation sommative
 Art. 2
 Principes d'évaluation
 1
@@ -66,16 +64,13 @@ L'éducation physique et sportive ne fait pas l'objet d'une évaluation sommativ
 Art. 3
 Modalités générales
 1
-Pour les connaissances professionnelles théoriques, chaque domaine d'enseignement et chaque branche donnent lieu à une ou plusieurs épreuves
-sommatives.
+Pour les connaissances professionnelles théoriques, chaque domaine d'enseignement et chaque branche donnent lieu à une ou plusieurs épreuves sommatives.
 2
 Pour la pratique professionnelle, un examen pratique organisé, lors du
-deuxième stage, par un praticien ou une praticienne du terrain et un enseignant ou une enseignante donne lieu à une évaluation sommative (valeur:
-⅓).
+deuxième stage, par un praticien ou une praticienne du terrain et un enseignant ou une enseignante donne lieu à une évaluation sommative (valeur: ⅓).
 3
 Toujours pour la pratique professionnelle, le rapport du dernier stage établi
-par le ou la responsable de stage donne lieu à une évaluation sommative
-(valeur: ⅔).
+par le ou la responsable de stage donne lieu à une évaluation sommative (valeur: ⅔).
 4
 A la fin de la deuxième année, l'apprenant ou l'apprenante aura exercé les
 gestes médico-techniques figurant dans le carnet de validation.
@@ -119,14 +114,16 @@ Conditions de promotion en troisième année de formation
 Art. 5
 Promotion
 1
-Les apprenants et apprenantes sont promus en troisième année de forma tion s'ils satisfont aux quatre conditions suivantes:
+Les apprenants et apprenantes sont promus en troisième année de formation
+s'ils satisfont aux quatre conditions suivantes:
 a) obtention de la moyenne annuelle, égale ou supérieure à 4,0, dans les
 connaissances professionnelles théoriques;
 b) obtention de la moyenne annuelle, égale ou supérieure à 4,0, en pratique professionnelle;
 c) réussite des gestes médico-techniques exigés;
 d) obtention de la moyenne générale annuelle, égale ou supérieure à 4,0.
 2
-Si une seule de ces conditions n'est pas remplie, l'apprenant ou l'appre nante n'est pas promu-e.
+Si une seule de ces conditions n'est pas remplie, l'apprenant ou l'apprenante
+n'est pas promu-e.
 3
 L'article 7 est en outre réservé.
 4
@@ -135,11 +132,14 @@ Absences
 
 Art. 6
 1
-La fréquentation des cours, des ateliers pratiques et des stages de forma tion pratique est obligatoire.
+La fréquentation des cours, des ateliers pratiques et des stages de formation
+pratique est obligatoire.
 2
 En cas d'absence prolongée de plus de dix jours (maladie, congés spéciaux
-ou autres) lors des cours et ateliers pratiques de la deuxième année, l'apprenant ou l'apprenante ne peut être promu-e en troisième année. La direction
-de l'Ecole du personnel soignant (ci-après: la direction) impose le complément de formation nécessaire à l'acquisition des connaissances et des compétences professionnelles en vue d'une promotion en troisième année.
+ou autres) lors des cours et ateliers pratiques de la deuxième année, l'apprenant ou l'apprenante ne peut être promu-e en troisième année. La direction de
+l'Ecole du personnel soignant (ci-après: la direction) impose le complément
+de formation nécessaire à l'acquisition des connaissances et des compétences
+professionnelles en vue d'une promotion en troisième année.
 
 3
 
@@ -147,23 +147,26 @@ Assistance en soins, formation de deuxième année – R
 
 821.12.52
 
-3
-
 En cas d'absence prolongée (maladie, congés spéciaux ou autres) en stage
 de formation pratique, l'apprenant ou l'apprenante ne peut être promu-e en
 troisième année s'il ou si elle est absent-e:
 a) dès le septième jour sur l'ensemble des trois stages,
 b) dès le quatrième jour par stage.
-Les apprenants et apprenantes sont tenus d'effectuer un stage supplémen taire de deux semaines et de rédiger un travail écrit durant les quinze premiers jours des vacances d'été de l'année scolaire en cours pour être promus
-en troisième année. La direction détermine le choix et les modalités du
-stage en fonction de la situation.
+Les apprenants et apprenantes sont tenus d'effectuer un stage supplémentaire
+de deux semaines et de rédiger un travail écrit durant les quinze premiers
+jours des vacances d'été de l'année scolaire en cours pour être promus en troisième année. La direction détermine le choix et les modalités du stage en
+fonction de la situation.
 4
 En cas d'absence prolongée de six jours ou plus (maladie, congés spéciaux
-ou autres) lors du dernier stage de formation pratique, l'apprenant ou l'ap prenante bénéficiera d'un passage conditionnel en troisième année. Le rapport du premier stage de troisième année, établi par le ou la responsable de
-stage, sera sommatif. Il devra être égal ou supérieur à 4,0 pour que l'apprenant ou l'apprenante soit définitivement promu-e en troisième année.
+ou autres) lors du dernier stage de formation pratique, l'apprenant ou l'apprenante bénéficiera d'un passage conditionnel en troisième année. Le rapport du
+premier stage de troisième année, établi par le ou la responsable de stage,
+sera sommatif. Il devra être égal ou supérieur à 4,0 pour que l'apprenant ou
+l'apprenante soit définitivement promu-e en troisième année.
 5
-Les cas exceptionnels, en particulier ceux qui sont dus à une maladie ou
-un accident occasionnant une interruption durable de la formation, sont examinés individuellement par la direction.
+Les cas exceptionnels, en particulier ceux qui sont dus à une maladie ou un
+accident occasionnant une interruption durable de la formation, sont examinés individuellement par la direction.
+3
+
 5
 
 Possibilité de répéter une année de formation
@@ -182,12 +185,11 @@ Voies de droit
 Art. 8
 Réclamation et recours
 1
-Toute décision prise à l'égard d'un apprenant ou d'une apprenante peut,
-dans les dix jours qui suivent la notification de la décision contestée, faire
-l'objet d'une réclamation auprès de la direction.
+Toute décision prise à l'égard d'un apprenant ou d'une apprenante peut, dans
+les dix jours qui suivent la notification de la décision contestée, faire l'objet
+d'une réclamation auprès de la direction.
 2
-Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un
-recours à la Direction de l'instruction publique, de la culture et du sport.
+Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours à la Direction de la formation et des affaires culturelles.
 
 4
 
@@ -209,45 +211,54 @@ Ce règlement entre immédiatement en vigueur.
 821.12.52
 
 Assistance en soins, formation de deuxième année – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 06.07.2004
+01.04.2022
 
 Acte
+Art. 8 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 06.07.2004
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 06.07.2004
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2004_089
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 8 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 06.07.2004
+01.04.2022
 
 6
 
 2004_089
+2022_045
