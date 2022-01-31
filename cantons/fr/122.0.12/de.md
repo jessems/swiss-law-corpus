@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207630/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Verordnung über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
-vom 12.03.2002 (Fassung in Kraft getreten am 01.07.2021)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
@@ -27,24 +27,22 @@ Namen der Direktionen
 Art. 1
 1
 Die Direktionen des Staatsrates sind:
-a) die Direktion für Erziehung, Kultur und Sport (EKSD);
-b) die Sicherheits- und Justizdirektion (SJD);
+a) die Direktion für Bildung und kulturelle Angelegenheiten (BKAD);
+b) die Sicherheits-, Justiz- und Sportdirektion (SJSD);
 c) die Direktion der Institutionen und der Land- und Forstwirtschaft
 (ILFD);
-d) die Volkswirtschaftsdirektion (VWD);
+d) die Volkswirtschafts- und Berufsbildungsdirektion (VWBD);
 e) die Direktion für Gesundheit und Soziales (GSD);
 f)
 die Finanzdirektion (FIND);
-g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
+g) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU).
 2 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
 Art. 2
-Direktion für Erziehung, Kultur und Sport
+Direktion für Bildung und kulturelle Angelegenheiten
 1
-Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
-umfasst:
+Der Zuständigkeitsbereich der Direktion für Bildung und kulturelle Angelegenheiten umfasst:
 a) die obligatorische Schule;
 b) die Allgemeinbildung auf der Sekundarstufe 2;
-
 1
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -73,12 +71,12 @@ die kulturellen Institutionen des Staates mit Ausnahme des Staatsarchivs;
 l)
 die Erhaltung der archäologischen Stätten und der Kulturgüter sowie
 den Schutz der beweglichen Naturdenkmäler;
-m) den Sportunterricht und die Sportförderung,
+m) den Schulsport und die schulischen Massnahmen des Programms SportKunst-Ausbildung gemäss der Schulgesetzgebung,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 3
-Sicherheits- und Justizdirektion
+Sicherheits-, Justiz- und Sportdirektion
 1
-Der Zuständigkeitsbereich der Sicherheits- und Justizdirektion umfasst:
+Der Zuständigkeitsbereich der Sicherheits-, Justiz- und Sportdirektion umfasst:
 a) die öffentliche Sicherheit und Ordnung;
 b) die Organisation im Katastrophenfall;
 c) die militärischen Angelegenheiten und den Zivilschutz;
@@ -97,21 +95,24 @@ k) die Beziehungen zu den Gerichtsbehörden;
 kbis) die Mediation in Zivil- und Strafsachen;
 l)
 den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
-lbis) die Bewährungshilfe;
-m) die Advokatur und das Notariat;
-
+bis
+l ) die Bewährungshilfe;
 2
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+m)
 n)
 
+die Advokatur und das Notariat;
 die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
 Stiftungen;
 o) die Integration der Migrantinnen und Migranten und die Rassismusprävention;
 p) die Entwicklungszusammenarbeit,
+q) die Förderung und die Entwicklung des Sports, der Bewegung sowie
+die Massnahmen zur Förderung der Ausübung des Leistungssports,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 4
 Direktion der Institutionen und der Land- und Forstwirtschaft
@@ -143,7 +144,6 @@ q) die Staatsreben,
 r)
 den Natur- und Landschaftsschutz und die Begleitung der Natur-pärke,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
-
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -151,9 +151,9 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 122.0.12
 
 Art. 5
-Volkswirtschaftsdirektion
+Volkswirtschafts- und Berufsbildungsdirektion
 1
-Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
+Der Zuständigkeitsbereich der Volkswirtschafts- und Berufsbildungsdirektion umfasst:
 a) die Wirtschaftsförderung;
 b) die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
 c) die Arbeitsbeziehungen;
@@ -189,7 +189,6 @@ e) die Gesundheitspolizei;
 f)
 die Schulzahnpflege;
 g) die Schwangerschaftsberatung und die Sexualinformation;
-
 4
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -250,10 +249,11 @@ r)
 die humanitäre Hilfe,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 8
-Raumplanungs-, Umwelt- und Baudirektion
+
+Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt
 1
-Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
-umfasst:
+Der Zuständigkeitsbereich der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt umfasst:
 a) die Raumplanung;
 abis) die nachhaltige Entwicklung;
 ater) die Umsetzung der Agglomerationspolitik des Bundes;
@@ -284,13 +284,13 @@ Der Zuständigkeitsbereich der Staatskanzlei umfasst:
 a) das Sekretariat des Staatsrates;
 b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in Zusammenarbeit mit dem Sekretariat des Grossen Rates;
 c) die Information und den Zugang zu den Dokumenten;
-cbis) den Datenschutz;
 6
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
+cbis) den Datenschutz;
 cter) die Archivierung der Dokumente der öffentlichen Organe;
 d) die amtlichen Veröffentlichungen;
 e) den Sprachendienst;
@@ -378,6 +378,16 @@ Beschluss
 02.04.2019
 02.04.2019
 28.06.2021
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 Berührtes Element
 Erlass
@@ -420,6 +430,16 @@ Art. 9
 Art. 4 Abs. 1, r)
 Art. 8 Abs. 1, d)
 Art. 7 Abs. 1, m)
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, g)
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, m)
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, q)
 
 Änderungstyp
 Grunderlass
@@ -462,6 +482,18 @@ geändert
 eingefügt
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+
+8
 
 Inkrafttreten
 01.01.2003
@@ -504,6 +536,16 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.07.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2002_034
@@ -546,42 +588,153 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2021_087
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+2022_009
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+Beschluss
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+
+Berührtes Element
+Art. 5
+Art. 5 Abs. 1
+Art. 8
+Art. 8 Abs. 1
+
+Änderungstyp
+Titel geändert
+geändert
+Titel geändert
+geändert
+
+122.0.12
+
+Inkrafttreten
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2022_009
+2022_009
+2022_009
+2022_009
 
 Inkrafttreten
 01.01.2003
 01.03.2016
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.07.2008
+01.08.2009
+01.01.2011
+01.07.2014
+01.01.2016
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2005
+01.01.2007
+01.11.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.04.2012
+01.04.2012
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2008
+01.01.2010
+01.04.2019
+01.01.2011
+01.01.2012
+01.01.2015
+01.02.2022
+01.02.2022
+01.01.2005
+01.01.2008
+01.01.2010
+01.10.2011
+01.04.2012
+01.07.2021
 01.07.2008
 
 Quelle (ASF seit 2002)
 2002_034
 2016_032
+2022_009
+2022_009
+2022_009
+2022_009
+2008_058
+2008_146
+2010_130
+2014_052
+2015_134
+2015_136
+2022_009
+2022_009
+2022_009
+2004_166
+2006_161
+2008_105
+2010_153
+2010_138
+2010_144
+2012_020
+2012_021
+2022_009
+2022_009
+2022_009
+2007_126
+2009_102
+2019_023
+2010_130
+2011_135
+2015_136
+2022_009
+2022_009
+2004_166
+2007_126
+2009_102
+2011_090
+2012_021
+2021_087
 2008_058
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Ingress
-Art. 2
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-
-Beschluss
-12.03.2002
-29.02.2016
-03.06.2008
-
-8
-
-Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
-Berührtes Element
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, d)
+Art. 1 Abs. 1, g)
 Art. 2
 Art. 2
 Art. 2
 Art. 2
 Art. 2
+Art. 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, m)
 Art. 3
 Art. 3
 Art. 3
@@ -590,12 +743,17 @@ Art. 3
 Art. 3
 Art. 3
 Art. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, q)
 Art. 4
 Art. 4
 Art. 4 Abs. 1, r)
 Art. 5
 Art. 5
 Art. 5
+Art. 5
+Art. 5 Abs. 1
 Art. 6
 Art. 6
 Art. 6
@@ -603,9 +761,102 @@ Art. 6
 Art. 7
 Art. 7 Abs. 1, m)
 Art. 8
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+12.03.2002
+29.02.2016
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
+03.06.2008
+09.12.2008
+23.11.2010
+27.05.2014
+07.12.2015
+14.12.2015
+31.01.2022
+31.01.2022
+31.01.2022
+21.12.2004
+12.12.2006
+06.10.2008
+30.11.2010
+14.12.2010
+14.12.2010
+06.03.2012
+06.03.2012
+31.01.2022
+31.01.2022
+31.01.2022
+10.12.2007
+15.09.2009
+02.04.2019
+23.11.2010
+06.12.2011
+14.12.2015
+31.01.2022
+31.01.2022
+21.12.2004
+10.12.2007
+15.09.2009
+27.09.2011
+06.03.2012
+28.06.2021
+03.06.2008
+
+9
+
+Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
+Berührtes Element
 Art. 8
 Art. 8
 Art. 8
+Art. 8
+Art. 8 Abs. 1
 Art. 8 Abs. 1, d)
 Art. 9
 Art. 9
@@ -619,31 +870,7 @@ Art. 9a
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 aufgehoben
 geändert
@@ -655,35 +882,11 @@ geändert
 eingefügt
 
 Beschluss
-09.12.2008
-23.11.2010
-27.05.2014
-07.12.2015
-14.12.2015
-21.12.2004
-12.12.2006
-06.10.2008
-30.11.2010
-14.12.2010
-14.12.2010
-06.03.2012
-06.03.2012
-10.12.2007
-15.09.2009
-02.04.2019
-23.11.2010
-06.12.2011
-14.12.2015
-21.12.2004
-10.12.2007
-15.09.2009
-27.09.2011
-06.03.2012
-28.06.2021
-03.06.2008
 13.04.2010
 06.12.2011
 27.05.2014
+31.01.2022
+31.01.2022
 02.04.2019
 18.05.2005
 14.12.2010
@@ -693,38 +896,14 @@ Beschluss
 15.05.2017
 29.02.2016
 
-9
+10
 
 Inkrafttreten
-01.08.2009
-01.01.2011
-01.07.2014
-01.01.2016
-01.01.2015
-01.01.2005
-01.01.2007
-01.11.2008
-01.01.2011
-01.01.2011
-01.01.2011
-01.04.2012
-01.04.2012
-01.01.2008
-01.01.2010
-01.04.2019
-01.01.2011
-01.01.2012
-01.01.2015
-01.01.2005
-01.01.2008
-01.01.2010
-01.10.2011
-01.04.2012
-01.07.2021
-01.07.2008
 01.05.2010
 01.01.2012
 01.07.2014
+01.02.2022
+01.02.2022
 01.04.2019
 01.06.2005
 01.01.2011
@@ -736,35 +915,11 @@ Inkrafttreten
 
 122.0.12
 Quelle (ASF seit 2002)
-2008_146
-2010_130
-2014_052
-2015_134
-2015_136
-2004_166
-2006_161
-2008_105
-2010_153
-2010_138
-2010_144
-2012_020
-2012_021
-2007_126
-2009_102
-2019_023
-2010_130
-2011_135
-2015_136
-2004_166
-2007_126
-2009_102
-2011_090
-2012_021
-2021_087
-2008_058
 2010_047
 2011_135
 2014_052
+2022_009
+2022_009
 2019_023
 2005_049
 2010_138
