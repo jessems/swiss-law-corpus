@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.5.11"
 title: "Reglement über die Sonderpädagogik"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.5.11/versions/6428/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/411.5.11/versions/8488/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4738"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Sonderpädagogik
 
 (SPR)
 
-vom 16.12.2019 (Fassung in Kraft getreten am 01.01.2020)
+vom 16.12.2019 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ## 1.1 Gegenstand und Grundsätze
 
-###### Art. 1 Schulung einer Schülerin oder eines Schülers mit besonderem Bildungsbedarf (Art. 3 Abs. 1 Bst. b und 6 Abs. 1 SPG)
+###### Art. 1 Schulung einer Schülerin oder eines Schülers mit besonderem Bildungsbedarf (Art. 3 Abs. 1 Bst. b und 6 Abs. 1 SPG[^1])
 
 <sup>1</sup> Die Art der Schulung einer Schülerin und eines Schülers mit besonderem Bildungsbedarf muss sowohl in schulischer wie auch in sozialer Hinsicht am besten geeignet sein.
 
@@ -47,9 +47,9 @@ beschliesst:
 
 ## 1.2 Sonderpädagogisches Angebot und Schülertransporte
 
-### 1.2.1 Allgemeines (Art. 5–8 SPG)
+### 1.2.1 Allgemeines (Art. 5–8 SPG[^2])
 
-###### Art. 2 Standardisiertes Abklärungsverfahren (SAV) (Art. 31 Abs. 3 SPG)
+###### Art. 2 Standardisiertes Abklärungsverfahren (SAV) (Art. 31 Abs. 3 SPG[^3])
 
 <sup>1</sup> Das standardisierte Abklärungsverfahren (SAV) ermöglicht es, die für die Abklärung der individuellen Bedürfnisse eines Kindes oder einer Schülerin bzw. eines Schülers mit besonderem Bildungsbedarf relevanten Informationen zu ermitteln. Es beruht auf einem interdisziplinären Ansatz, der sich auf die internationalen Definitionen von Behinderung bezieht und das familiäre und schulische Umfeld berücksichtigt, in dem sich das Kind oder die Schülerin bzw. der Schüler befindet.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 <sup>1</sup> Verstärkte Massnahmen (VM) richten sich an Kinder sowie Schülerinnen und Schüler mit besonderem Bildungsbedarf aufgrund einer Behinderung, die von der Abklärungsstelle nach dem standardisierten Abklärungsverfahren (SAV) und nach den vom Amt für Sonderpädagogik (SoA) festgelegten Kriterien anerkannt worden ist.
 
-###### Art. 4 Verstärkte sonderpädagogische Massnahmen (VM) im Zusammenhang mit einer Seh- oder Hörbehinderung (Art. 6 Abs. 2 Bst. c SPG)
+###### Art. 4 Verstärkte sonderpädagogische Massnahmen (VM) im Zusammenhang mit einer Seh- oder Hörbehinderung (Art. 6 Abs. 2 Bst. c SPG[^4])
 
 <sup>1</sup> Verstärkte sonderpädagogische Massnahmen (VM) im Zusammenhang mit einer Seh- oder Hörbehinderung werden von spezialisierten Förderzentren für diese Bereiche erbracht.
 
@@ -73,7 +73,7 @@ beschliesst:
 
 <sup>4</sup> Das betroffene Kind oder die betroffene Schülerin bzw. der betroffene Schüler kann je nach Alter und Reife ebenfalls an den Gesprächen des Netzwerks teilnehmen.
 
-###### Art. 6 Rahmenbedingungen für die Schülertransporte (Art. 8 SPG)
+###### Art. 6 Rahmenbedingungen für die Schülertransporte (Art. 8 SPG[^5])
 
 <sup>1</sup> Die sonderpädagogischen Einrichtungen organisieren die Schülertransporte.
 
@@ -83,9 +83,9 @@ beschliesst:
 
 <sup>1</sup> In Anwendung der Gesetzgebung über den Kindesschutz melden die Lehrpersonen und die beteiligten Fachpersonen der Leitung der sonderpädagogischen Einrichtung, wenn ein Kind oder eine Schülerin bzw. ein Schüler Hilfe zu benötigen scheint. Die Leitung der sonderpädagogischen Einrichtung meldet den Fall der Kinderschutzbehörde und informiert in der Regel das Sonderschulinspektorat.
 
-### 1.2.2 Vorschulbereich (Art. 5 SPG)
+### 1.2.2 Vorschulbereich (Art. 5 SPG[^6])
 
-###### Art. 8 Logopädische Massnahmen im Vorschulbereich – Art der Massnahmen (Art. 5 Abs. 2 Bst. b SPG)
+###### Art. 8 Logopädische Massnahmen im Vorschulbereich – Art der Massnahmen (Art. 5 Abs. 2 Bst. b SPG[^7])
 
 <sup>1</sup> Die logopädischen Massnahmen im Vorschulbereich setzen unter anderem bei den drei folgenden Präventionsebenen an:
 
@@ -93,7 +93,7 @@ beschliesst:
 - b) Sekundärprävention, die darin besteht, dass Logopädinnen und Logopäden in bestimmten Kleinkinderbereichen tätig werden oder die Eltern beraten;
 - c) Tertiärprävention, bei der es sich in der Regel um individuelle logopädische Massnahmen unterschiedlicher Art und Zielsetzung bei Kindern mit Sprach- und Kommunikationsschwierigkeiten oder anderen Störungen im Bereich der Logopädie handelt.
 
-###### Art. 9 Logopädische Massnahmen im Vorschulbereich – Organisation (Art. 5 Abs. 2 Bst. b und 23 Abs. 2 und 3 SPG)
+###### Art. 9 Logopädische Massnahmen im Vorschulbereich – Organisation (Art. 5 Abs. 2 Bst. b und 23 Abs. 2 und 3 SPG[^8])
 
 <sup>1</sup> Die Primärpräventionsmassnahmen werden vom SoA organisiert, das namentlich Treffen mit den betroffenen Fachkreisen organisiert, die der Information und Zusammenarbeit dienen. Das SoA kann solche Präventionsmassnahmen in Mandatsform an anerkannte freischaffende Logopädinnen und Logopäden vergeben.
 
@@ -103,71 +103,71 @@ beschliesst:
 
 #### 1.2.3.1 Allgemeines
 
-###### Art. 10 Förderplan (Art. 33 SPG)
+###### Art. 10 Förderplan (Art. 33 SPG[^9])
 
 <sup>1</sup> Der Förderplan enthält insbesondere eine Beschreibung des schulischen Umfelds (Art. 1 Abs. 2), der Fähigkeiten und Bedürfnisse der Schülerin oder des Schülers, des Bezugs des Förderplans zu den Grundansprüchen des Lehrplans, der Ziele und der für deren Erreichung benötigten Mittel, der Beurteilungskriterien, der Beurteilungsvoraussetzungen sowie der allfälligen Anpassungen des Stundenplans oder der Präsenzzeit in der Klasse.
 
 <sup>2</sup> Der Förderplan wird in der Regel für ein Schuljahr erstellt und nach Bedarf neu beurteilt.
 
-<sup>3</sup> Am Ende des Schuljahres wird auf der Grundlage des Förderplans ein Lernbericht (Art. 77 Abs. 3 SchR) erstellt, der dem Schulzeugnis beigelegt wird.
+<sup>3</sup> Am Ende des Schuljahres wird auf der Grundlage des Förderplans ein Lernbericht (Art. 77 Abs. 3 SchR[^10]) erstellt, der dem Schulzeugnis beigelegt wird.
 
 ###### Art. 11 Beurteilung der Schülerin oder des Schülers, die oder der eine VM erhält
 
 <sup>1</sup> Die Gewährung einer verstärkten sonderpädagogischen Massnahme (VM) hat in der Regel Auswirkungen auf die Beurteilung der Schülerin oder des Schülers.
 
-<sup>2</sup> Artikel 77 SchR gilt für Schülerinnen und Schüler, die eine solche Massnahme erhalten.
+<sup>2</sup> Artikel 77 SchR[^11] gilt für Schülerinnen und Schüler, die eine solche Massnahme erhalten.
 
-###### Art. 12 Individueller Übergangsplan (Art. 34 SPG)
+###### Art. 12 Individueller Übergangsplan (Art. 34 SPG[^12])
 
 <sup>1</sup> Mit dem Erstellen eines individuellen Übergangsplans soll mit einem genauen Protokoll sichergestellt werden, dass im Hinblick auf den Eintritt der Schülerin oder des Schülers in den offenen oder geschützten Arbeitsmarkt oder die nachfolgende Bildungsstufe auf ihre oder seine Bedürfnisse eingegangen wird und entsprechende Massnahmen ergriffen werden.
 
 <sup>2</sup> Die schulische Heilpädagogin oder der schulische Heilpädagoge ist für das Erstellen und die Begleitung dieses Übergangsplans verantwortlich.
 
-<sup>3</sup> Im Falle eines invalidisierenden Gesundheitsschadens im Sinne von Artikel 4 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung (IVG) wird die kantonale Invalidenversicherungsstelle (die IV-Stelle) in die Erarbeitung dieses Übergangsplans einbezogen. Andernfalls wird das Amt für Berufsberatung und Erwachsenenbildung (BEA) in die Erarbeitung und Betreuung dieses Übergangsplans einbezogen.
+<sup>3</sup> Im Falle eines invalidisierenden Gesundheitsschadens im Sinne von Artikel 4 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung (IVG)[^13] wird die kantonale Invalidenversicherungsstelle (die IV-Stelle) in die Erarbeitung dieses Übergangsplans einbezogen. Andernfalls wird das Amt für Berufsberatung und Erwachsenenbildung (BEA) in die Erarbeitung und Betreuung dieses Übergangsplans einbezogen.
 
 <sup>4</sup> Wenn sich eine oder mehrere Lösungen ergeben, wird der Übergangsplan gegebenenfalls an das für den Nachschulbereich zuständige Amt weitergeleitet.
 
-###### Art. 13 Zuständigkeiten der schulischen Heilpädagoginnen und Heilpädagogen (Art. 33 SPG)
+###### Art. 13 Zuständigkeiten der schulischen Heilpädagoginnen und Heilpädagogen (Art. 33 SPG[^14])
 
 <sup>1</sup> Schulische Heilpädagoginnen und Heilpädagogen sind für das Erstellen und das Begleiten des Förderplans von Schülerinnen oder Schülern verantwortlich, die eine verstärkte sonderpädagogische Massnahme (VM) erhalten. Zur Erfüllung dieser Aufgaben müssen sie eng mit dem Netzwerk zusammenarbeiten.
 
 <sup>2</sup> Sie setzen den Förderplan um, namentlich indem sie in Zusammenarbeit mit den übrigen Fachpersonen, welche die Schülerin oder den Schüler betreuen, die nötigen Anpassungen vornehmen, damit die Ziele dieses Förderplans erreicht werden.
 
-###### Art. 14 Inanspruchnahme von Leistungen der Invalidenversicherung (Art. 35 Abs. 2 SPG)
+###### Art. 14 Inanspruchnahme von Leistungen der Invalidenversicherung (Art. 35 Abs. 2 SPG[^15])
 
-<sup>1</sup> Zwei Jahre vor Ende der obligatorischen Schulzeit können die Eltern mit Unterstützung der Schuldirektion oder der Leitung der sonderpädagogischen Einrichtung sowie in Zusammenarbeit mit den Fachpersonen, welche die Schülerin oder den Schüler betreuen, einen Leistungsantrag bei der IV-Stelle stellen, um die Betreuung im Nachschulbereich gemäss Artikel 7 Abs. SPG abklären zu lassen.
+<sup>1</sup> Zwei Jahre vor Ende der obligatorischen Schulzeit können die Eltern mit Unterstützung der Schuldirektion oder der Leitung der sonderpädagogischen Einrichtung sowie in Zusammenarbeit mit den Fachpersonen, welche die Schülerin oder den Schüler betreuen, einen Leistungsantrag bei der IV-Stelle stellen, um die Betreuung im Nachschulbereich gemäss Artikel 7 Abs. SPG[^16] abklären zu lassen.
 
 <sup>2</sup> Im Falle eines invalidisierenden Gesundheitsschadens im Sinne von Artikel 4 IVG prüft die IV-Stelle die Möglichkeiten einer beruflichen Eingliederung und die zu treffenden Massnahmen.
 
-#### 1.2.3.2 Im Rahmen der Regelschule (Art. 6 Abs. 2 SPG)
+#### 1.2.3.2 Im Rahmen der Regelschule (Art. 6 Abs. 2 SPG[^17])
 
-###### Art. 15 Von freischaffenden Leistungsanbietern erbrachte logopädische Massnahmen (Art. 5 Abs. 5 und 23 Abs. 2 SPG)
+###### Art. 15 Von freischaffenden Leistungsanbietern erbrachte logopädische Massnahmen (Art. 5 Abs. 5 und 23 Abs. 2 SPG[^18])
 
 <sup>1</sup> Ab der 1H können die logopädischen Massnahmen ausnahmsweise von anerkannten freischaffenden Leistungsanbietern erbracht werden, falls die aktualisierte Beurteilung der Situation und die Bedürfnisse der Schülerin oder des Schülers eine solche Ausnahmeregelung erfordern.
 
 <sup>2</sup> In diesen Ausnahmefällen werden in der Stellungnahme der Abklärungsstelle zuhanden der Sonderschulinspektorin oder des Sonderschulinspektors namentlich der Name des Leistungsanbieters sowie die Dauer und die Häufigkeit der Massnahme angegeben.
 
-<sup>3</sup> Während einer Übergangsperiode bis zum 31. Juli 2031 kann das SoA anerkannte freischaffende Leistungsanbieter mit der Durchführung von logopädischen Massnahmen beauftragen, falls die logopädischen, psychologischen und psychomotorischen Dienste überlastet sind (Art. 63 SchG).
+<sup>3</sup> Während einer Übergangsperiode bis zum 31. Juli 2031 kann das SoA anerkannte freischaffende Leistungsanbieter mit der Durchführung von logopädischen Massnahmen beauftragen, falls die logopädischen, psychologischen und psychomotorischen Dienste überlastet sind (Art. 63 SchG[^19]).
 
-<sup>4</sup> Die Direktion für Erziehung, Kultur und Sport (die Direktion) erlässt entsprechende Richtlinien.
+<sup>4</sup> Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) erlässt entsprechende Richtlinien.
 
-###### Art. 16 Zuständigkeiten der Schuldirektion (Art. 35 SPG)
+###### Art. 16 Zuständigkeiten der Schuldirektion (Art. 35 SPG[^20])
 
 <sup>1</sup> Die Schuldirektion legt besonderen Wert auf ein gutes Schulklima, achtet die Verschiedenheit der Schülerinnen und Schüler und ergreift die notwendigen Massnahmen, um sicherzustellen, dass die Schülerinnen und Schüler, die eine verstärkte sonderpädagogische Massnahme (VM) erhalten, bestmöglich in ihre Schule integriert werden.
 
 <sup>2</sup> Ihr unterstehen die schulischen Heilpädagoginnen und Heilpädagogen sowie die Assistenzpersonen, die an ihrer Schule tätig sind. Ausgenommen davon sind die sonderpädagogischen Fachpersonen im Bereich der Seh- oder Hörbehinderung (Art. 4).
 
-<sup>3</sup> Sie sorgt für die Umsetzung und Begleitung von verstärkten sonderpädagogischen Massnahmen (VM) gemäss Artikel 84 Abs. 1 SchR.
+<sup>3</sup> Sie sorgt für die Umsetzung und Begleitung von verstärkten sonderpädagogischen Massnahmen (VM) gemäss Artikel 84 Abs. 1 SchR[^21].
 
 <sup>4</sup> Im Zusammenhang mit den Förderplänen koordiniert sie die Aufgaben der schulischen Heilpädagoginnen und Heilpädagogen (Art. 13) und arbeitet mit der Koordinationsstelle für die niederschwelligen sonderpädagogischen Massnahmen (NM) und die verstärkten sonderpädagogischen Massnahmen (VM) (die Koordinationsstelle) zusammen (Art. 28 Abs. 2 Bst. b).
 
 ###### Art. 17 Zusammenarbeit
 
-<sup>1</sup> Die schulischen Heilpädagoginnen und Heilpädagogen arbeiten gemäss Artikel 84 Abs. 2 SchR eng mit den Lehrpersonen der Regelschule zusammen.
+<sup>1</sup> Die schulischen Heilpädagoginnen und Heilpädagogen arbeiten gemäss Artikel 84 Abs. 2 SchR[^22] eng mit den Lehrpersonen der Regelschule zusammen.
 
 <sup>2</sup> Die Lehrpersonen der Regelschule und die schulischen Heilpädagoginnen und Heilpädagogen sind ebenfalls gehalten, in der Betreuung von Schülerinnen und Schülern, die verstärkte sonderpädagogische Massnahmen (VM) erhalten, mit den sonderpädagogischen Mitarbeiterinnen und Mitarbeitern sowie mit allen beteiligten Fachpersonen zusammenzuarbeiten.
 
-###### Art. 18 Assistenzperson (Art. 6 Abs. 2 Bst. d und 32 Abs. 1 SPG)
+###### Art. 18 Assistenzperson (Art. 6 Abs. 2 Bst. d und 32 Abs. 1 SPG[^23])
 
 <sup>1</sup> Wird einer Schülerin oder einem Schüler eine Assistenzperson für nichtpädagogische Hilfestellungen zugewiesen, so gilt dies als verstärkte sonderpädagogische Massnahme (VM).
 
@@ -175,9 +175,9 @@ beschliesst:
 
 <sup>3</sup> Die Assistenzperson arbeitet mit dem Netzwerk zusammen. Jedes Mitglied des Netzwerks kann sie in seinem jeweiligen Zuständigkeitsbereich beraten.
 
-#### 1.2.3.3 In den sonderpädagogischen Einrichtungen (Art. 6 Abs. 3 SPG)
+#### 1.2.3.3 In den sonderpädagogischen Einrichtungen (Art. 6 Abs. 3 SPG[^24])
 
-###### Art. 19 Zuständigkeiten der Leitung der sonderpädagogischen Einrichtung (Art. 35 SPG)
+###### Art. 19 Zuständigkeiten der Leitung der sonderpädagogischen Einrichtung (Art. 35 SPG[^25])
 
 <sup>1</sup> Die Leitung der sonderpädagogischen Einrichtung sorgt für die Umsetzung der Förderpläne. Falls nötig kann sie beschliessen, diese anzupassen.
 
@@ -197,7 +197,7 @@ beschliesst:
 
 <sup>1</sup> Eine sonderpädagogische Einrichtung kann, je nach den spezifischen Bedürfnissen einer Schülerin oder eines Schülers, Fachpersonen aus dem medizinischen Bereich beiziehen.
 
-### 1.2.4 Nachschulbereich (Art. 7 SPG)
+### 1.2.4 Nachschulbereich (Art. 7 SPG[^26])
 
 ###### Art. 23 Mögliche Bildungswege
 
@@ -205,17 +205,17 @@ beschliesst:
 
 ###### Art. 24 Fortsetzung der Ausbildung an einer Mittelschule
 
-<sup>1</sup> Auf Gesuch der volljährigen Schülerin oder des volljährigen Schülers bzw. der Eltern entscheidet die IV-Stelle über die Kostenübernahme allfälliger invaliditätsbedingter Mehrkosten (Art. 38 Abs. 4 SPG).
+<sup>1</sup> Auf Gesuch der volljährigen Schülerin oder des volljährigen Schülers bzw. der Eltern entscheidet die IV-Stelle über die Kostenübernahme allfälliger invaliditätsbedingter Mehrkosten (Art. 38 Abs. 4 SPG[^27]).
 
 <sup>2</sup> Im Falle einer Weiterführung der Ausbildung an einer Mittelschule ohne finanzielle Unterstützung durch die IV-Stelle können die Eltern bzw. die volljährigen Schülerinnen und Schüler ausnahmsweise und für einen begrenzten Zeitraum von drei Monaten die Verlängerung oder gegebenenfalls die Gewährung einer verstärkten sonderpädagogischen Massnahme (VM) beantragen. Die Sonderschulinspektorin oder der Sonderschulinspektor entscheidet gestützt auf die Empfehlung der Abklärungsstelle über die Gewährung dieser Massnahme.
 
 ###### Art. 25 Berufliche Grundbildung
 
-<sup>1</sup> Auf Gesuch der volljährigen Schülerin oder des volljährigen Schülers bzw. der Eltern entscheidet die IV-Stelle über die Kostenübernahme allfälliger invaliditätsbedingter Mehrkosten (Art. 38 Abs. 4 SPG).
+<sup>1</sup> Auf Gesuch der volljährigen Schülerin oder des volljährigen Schülers bzw. der Eltern entscheidet die IV-Stelle über die Kostenübernahme allfälliger invaliditätsbedingter Mehrkosten (Art. 38 Abs. 4 SPG[^28]).
 
 ###### Art. 26 Verlängerung der Schulzeit in einer sonderpädagogischen Einrichtung
 
-<sup>1</sup> Anerkennt die IV-Stelle eine Gesundheitsschädigung im Sinne von Artikel 4 IVG und schlägt eine Verlängerung der Schulzeit in einer sonderpädagogischen Einrichtung vor oder liegt noch kein definitiver Entscheid der IV-Stelle vor, so können die Eltern gemäss Artikel 36 Abs. 4 SPG bei der Abklärungsstelle eine Verlängerung der Schulzeit bis zum 18. Altersjahr und ausnahmsweise bis zum 20. Altersjahr beantragen.
+<sup>1</sup> Anerkennt die IV-Stelle eine Gesundheitsschädigung im Sinne von Artikel 4 IVG[^29] und schlägt eine Verlängerung der Schulzeit in einer sonderpädagogischen Einrichtung vor oder liegt noch kein definitiver Entscheid der IV-Stelle vor, so können die Eltern gemäss Artikel 36 Abs. 4 SPG[^30] bei der Abklärungsstelle eine Verlängerung der Schulzeit bis zum 18. Altersjahr und ausnahmsweise bis zum 20. Altersjahr beantragen.
 
 <sup>2</sup> Die Sonderschulinspektorin oder der Sonderschulinspektor entscheidet auf der Grundlage der Stellungnahme der Abklärungsstelle über die Verlängerung.
 
@@ -223,11 +223,11 @@ beschliesst:
 
 <sup>4</sup> In Ausnahmefällen kann die Sonderschulinspektorin oder der Sonderschulinspektor gestützt auf die Stellungnahme der Abklärungsstelle über die Durchführung einer pädagogisch-therapeutischen Massnahme durch einen anerkannten freischaffenden Leistungsanbieter entscheiden.
 
-<sup>5</sup> Die Finanzierung wird nach Artikel 37 SPG vom Staat und den Gemeinden übernommen, auch für die in der Einrichtung erbrachten pädagogisch-therapeutischen Massnahmen.
+<sup>5</sup> Die Finanzierung wird nach Artikel 37 SPG[^31] vom Staat und den Gemeinden übernommen, auch für die in der Einrichtung erbrachten pädagogisch-therapeutischen Massnahmen.
 
 ## 1.3 Behörden
 
-###### Art. 27 Direktion (Art. 10 SPG und Art. 28 Abs. 2 SIPG)
+###### Art. 27 Direktion (Art. 10 SPG[^32] und Art. 28 Abs. 2 SIPG[^33])
 
 <sup>1</sup> Im Rahmen ihrer Aufsichtstätigkeit über die sonderpädagogischen Einrichtungen ist die Direktion insbesondere für folgende Bereiche zuständig:
 
@@ -239,8 +239,8 @@ beschliesst:
 - f) die Aufsicht über die Anstellung und die Einreihung des Personals durch die sonderpädagogischen Einrichtungen;
 - g) die Aus- und Weiterbildung des Personals;
 - h) die Lehrpläne und Lehrmittel;
-- i) die Überwachung der Einhaltung der mehrjährigen Rahmenvereinbarungen (Art. 25 und Art. 48 SPG);
-- j) die Überwachung der Einhaltung der jährlichen Leistungsverträge (Art. 26 SPG).
+- i) die Überwachung der Einhaltung der mehrjährigen Rahmenvereinbarungen (Art. 25 und Art. 48 SPG[^34]);
+- j) die Überwachung der Einhaltung der jährlichen Leistungsverträge (Art. 26 SPG[^35]).
 
 <sup>2</sup> Die Direktion beaufsichtigt zudem die anerkannten freischaffenden Leistungsanbieter.
 
@@ -258,17 +258,17 @@ beschliesst:
 
 <sup>3</sup> Die Koordinationsstelle wird von einer Sonderschulinspektorin oder einem Sonderschulinspektor sowie einer Schulinspektorin oder einem Schulinspektor der Regelschule, die oder der für die Unterstützungsmassnahmen zuständig ist, gemeinsam geleitet.
 
-###### Art. 29 Inspektoratskreise der Sonderschulinspektorinnen und Sonderschulinspektoren (Art. 11 SPG)
+###### Art. 29 Inspektoratskreise der Sonderschulinspektorinnen und Sonderschulinspektoren (Art. 11 SPG[^36])
 
 <sup>1</sup> Der Kanton ist in zwei Sonderschulinspektoratskreise eingeteilt, die jeweils einer Sprachregion entsprechen.
 
-###### Art. 30 Dienstverhältnis der Sonderschulinspektorinnen und Sonderschulinspektoren (Art. 11 SPG)
+###### Art. 30 Dienstverhältnis der Sonderschulinspektorinnen und Sonderschulinspektoren (Art. 11 SPG[^37])
 
 <sup>1</sup> Die Sonderschulinspektorinnen und Sonderschulinspektoren werden von der Direktion auf Antrag des SoA angestellt.
 
 <sup>2</sup> Sie sind dem SoA unterstellt.
 
-###### Art. 31 Öffentliches Amt der Sonderschulinspektorinnen und Sonderschulinspektoren (Art. 11 SPG)
+###### Art. 31 Öffentliches Amt der Sonderschulinspektorinnen und Sonderschulinspektoren (Art. 11 SPG[^38])
 
 <sup>1</sup> Die Sonderschulinspektorinnen und Sonderschulinspektoren dürfen in ihrem Inspektoratskreis als Gemeinderätin oder als Gemeinderat nicht das Ressort Schulen übernehmen.
 
@@ -282,28 +282,28 @@ beschliesst:
 
 <sup>2</sup> An den sonderpädagogischen Einrichtungen sind die Sonderschulinspektorinnen und Sonderschulinspektoren zuständig für folgende Aufgaben:
 
-- a) Sie kontrollieren die Qualität der Leistungen gemäss Artikel 11 Abs. 2 SPG.
+- a) Sie kontrollieren die Qualität der Leistungen gemäss Artikel 11 Abs. 2 SPG[^39].
 - b) Sie stellen sicher, dass die in jedem Förderplan festgelegten Ziele den Bedürfnissen der Schülerinnen und Schüler entsprechen.
 
-###### Art. 33 Ausserkantonale Sonderschulung (Art. 22 und 39 SPG)
+###### Art. 33 Ausserkantonale Sonderschulung (Art. 22 und 39 SPG[^40])
 
 <sup>1</sup> Die Sonderschulinspektorinnen und Sonderschulinspektoren können die ausserkantonale Sonderschulung einer Schülerin oder eines Schülers verfügen, wenn das Interesse der Schülerin oder des Schülers dies verlangt.
 
-###### Art. 34 Stationäre Unterbringung einer Schülerin oder eines Schülers (Art. 3 Bst. d SPG)
+###### Art. 34 Stationäre Unterbringung einer Schülerin oder eines Schülers (Art. 3 Bst. d SPG[^41])
 
 <sup>1</sup> Lehnen die Eltern der Schülerin oder des Schülers eine stationäre Unterbringung ab, so können sich die Sonderschulinspektorinnen und Sonderschulinspektoren an die Kindesschutzbehörde wenden.
 
 ## 1.4 Sonderpädagogisches Fachpersonal
 
-###### Art. 35 Anerkennung von Unterrichtsjahren (Art. 14 SPG)
+###### Art. 35 Anerkennung von Unterrichtsjahren (Art. 14 SPG[^42])
 
-<sup>1</sup> Die an einer vom Staat anerkannten sonderpädagogischen Einrichtung geleisteten Unterrichtsjahre werden als Dienstjahre angerechnet, wenn eine schulische Heilpädagogin oder ein schulischer Heilpädagoge bzw. eine sonderpädagogische Mitarbeiterin oder ein sonderpädagogischer Mitarbeiter vom Staat mit einer vergleichbaren Funktion angestellt wird. Die Bedingungen der Artikel 75 und 149 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR) müssen dabei erfüllt sein.
+<sup>1</sup> Die an einer vom Staat anerkannten sonderpädagogischen Einrichtung geleisteten Unterrichtsjahre werden als Dienstjahre angerechnet, wenn eine schulische Heilpädagogin oder ein schulischer Heilpädagoge bzw. eine sonderpädagogische Mitarbeiterin oder ein sonderpädagogischer Mitarbeiter vom Staat mit einer vergleichbaren Funktion angestellt wird. Die Bedingungen der Artikel 75 und 149 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)[^43] müssen dabei erfüllt sein.
 
 ## 1.5 Datenschutz und Schutz der Privatsphäre
 
-###### Art. 36 Inhalt von Datenbanken oder Dateien zu Kindern sowie Schülerinnen und Schülern (Art. 19 Abs. 2 SPG)
+###### Art. 36 Inhalt von Datenbanken oder Dateien zu Kindern sowie Schülerinnen und Schülern (Art. 19 Abs. 2 SPG[^44])
 
-<sup>1</sup> Die Daten nach Artikel 103 SchR können vom SoA und von den sonderpädagogischen Einrichtungen bearbeitet werden.
+<sup>1</sup> Die Daten nach Artikel 103 SchR[^45] können vom SoA und von den sonderpädagogischen Einrichtungen bearbeitet werden.
 
 <sup>2</sup> Letztere und die Schuldirektionen dürfen zudem insbesondere folgende Personendaten bearbeiten:
 
@@ -330,11 +330,11 @@ beschliesst:
 
 <sup>2</sup> Das Personal der sonderpädagogischen Einrichtungen darf nur diejenigen Daten bearbeiten, die es zur Ausübung seiner jeweiligen Aufgaben benötigt.
 
-###### Art. 39 Datenzugriff (Art. 19 Abs. 2 SPG)
+###### Art. 39 Datenzugriff (Art. 19 Abs. 2 SPG[^46])
 
 <sup>1</sup> Der Zugang zu den Datenbanken ist in den Schranken ihrer jeweiligen gesetzlichen Aufgaben und Zuständigkeiten strikte auf das Lehrpersonal sowie das wissenschaftliche und administrative Personal des SoA und der Direktion beschränkt.
 
-###### Art. 40 Systematische Datenbekanntgabe (Art. 20 SPG)
+###### Art. 40 Systematische Datenbekanntgabe (Art. 20 SPG[^47])
 
 <sup>1</sup> Wird eine verstärkte sonderpädagogische Massnahme (VM) gewährt, so wird das Dossier des Kindes oder der Schülerin bzw. des Schülers an die zuständige Schuldirektion oder Leitung der sonderpädagogischen Einrichtung weitergeleitet.
 
@@ -350,13 +350,13 @@ beschliesst:
 
 <sup>1</sup> Das SoA und die Leitungen der sonderpädagogischen Einrichtungen dürfen im Einzelfall Personendaten, auch besonders schützenswerte, eines Kindes oder einer Schülerin bzw. eines Schülers ohne die Zustimmung der betroffenen Personen bekanntgeben, wenn der Datenempfänger eine öffentliche, dem Interesse des Kindes oder der Schülerin bzw. des Schülers dienende Funktion ausübt. Es werden ausschliesslich diejenigen Daten bekanntgegeben, die unbedingt nötig sind, damit der Datenempfänger seine Funktion ausüben kann.
 
-<sup>2</sup> Die besonderen Schweigepflichten (Art. 18 SPG) und die Grundsätze der Datenschutzgesetzgebung bleiben vorbehalten.
+<sup>2</sup> Die besonderen Schweigepflichten (Art. 18 SPG[^48]) und die Grundsätze der Datenschutzgesetzgebung bleiben vorbehalten.
 
 ###### Art. 42 Aufbewahrung, Archivierung und Vernichtung der Daten
 
-<sup>1</sup> Unter Vorbehalt von Absatz 2 gilt Artikel 108 SchR für die Aufbewahrung, Archivierung und Vernichtung der Daten, wobei die Daten zur schulischen Laufbahn alle Unterlagen enthalten müssen, die zum Nachweis der Kompetenzen der Schülerin oder des Schülers am Ende der Schulzeit erforderlich sind, insbesondere ein allenfalls dem Schulzeugnis beigefügter Lernbericht (Art. 77 Abs. 3 SchR).
+<sup>1</sup> Unter Vorbehalt von Absatz 2 gilt Artikel 108 SchR[^49] für die Aufbewahrung, Archivierung und Vernichtung der Daten, wobei die Daten zur schulischen Laufbahn alle Unterlagen enthalten müssen, die zum Nachweis der Kompetenzen der Schülerin oder des Schülers am Ende der Schulzeit erforderlich sind, insbesondere ein allenfalls dem Schulzeugnis beigefügter Lernbericht (Art. 77 Abs. 3 SchR[^50]).
 
-<sup>2</sup> Im Gegensatz zu Artikel 108 SchR werden alle Personendaten der Schülerin oder des Schülers, insbesondere die Förderpläne, der individuelle Übergangsplan und die Diagnosen zehn Jahre in der sonderpädagogischen Einrichtung, in der die Schülerin oder der Schüler die Schulausbildung abgeschlossen hat, bzw. im SoA , wenn die Schülerin oder Schüler die Schulausbildung integrativ in der Regelschule abgeschlossen hat, aufbewahrt. Der Datenzugriff ist dabei auf die Leitung der sonderpädagogischen Einrichtung beziehungsweise auf die Vorsteherin oder den Vorsteher des SoA beschränkt.
+<sup>2</sup> Im Gegensatz zu Artikel 108 SchR[^51] werden alle Personendaten der Schülerin oder des Schülers, insbesondere die Förderpläne, der individuelle Übergangsplan und die Diagnosen zehn Jahre in der sonderpädagogischen Einrichtung, in der die Schülerin oder der Schüler die Schulausbildung abgeschlossen hat, bzw. im SoA , wenn die Schülerin oder Schüler die Schulausbildung integrativ in der Regelschule abgeschlossen hat, aufbewahrt. Der Datenzugriff ist dabei auf die Leitung der sonderpädagogischen Einrichtung beziehungsweise auf die Vorsteherin oder den Vorsteher des SoA beschränkt.
 
 <sup>3</sup> Nach Ablauf der oben genannten Frist werden die aufbewahrten Daten gemäss der geltenden Gesetzgebung dem Staatsarchiv zur Archivierung angeboten.
 
@@ -368,13 +368,13 @@ beschliesst:
 
 ## 2.1 Leistungsanbieter
 
-###### Art. 43 Wahl des Leistungsanbieters und Kostenübernahme (Art. 23 SPG)
+###### Art. 43 Wahl des Leistungsanbieters und Kostenübernahme (Art. 23 SPG[^52])
 
 <sup>1</sup> Die volljährigen Schülerinnen und Schüler sowie die Eltern können den Leistungsanbieter nicht frei wählen; die Artikel 50 und 60 bleiben vorbehalten.
 
 <sup>2</sup> Es werden nur die Kosten für Massnahmen übernommen, die von Leistungsanbietern, die von der Direktion anerkannt und zugelassen sind, erbracht werden.
 
-###### Art. 44 Verhältnis zwischen den anerkannten freischaffenden Leistungsanbietern und der Direktion (Art. 23 SPG)
+###### Art. 44 Verhältnis zwischen den anerkannten freischaffenden Leistungsanbietern und der Direktion (Art. 23 SPG[^53])
 
 <sup>1</sup> Die Direktion legt die Voraussetzungen für die Anerkennung von freischaffenden Leistungsanbietern in Richtlinien fest.
 
@@ -382,15 +382,15 @@ beschliesst:
 
 ## 2.2 Sonderpädagogische Einrichtungen und Leistungsverträge
 
-###### Art. 45 Betriebsbewilligung und Anerkennung (Art. 24 SPG)
+###### Art. 45 Betriebsbewilligung und Anerkennung (Art. 24 SPG[^54])
 
 <sup>1</sup> Die Artikel 9 ff. SIPG zur Betriebsbewilligung und zur Anerkennung gelten für das SoA.
 
 <sup>2</sup> Gemäss den Qualitätsstandards der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) zur Anerkennung von Leistungsanbietern im der Sonderpädagogik sind die Eltern der Schülerinnen und Schüler, entsprechend der jeweiligen Rechtsform, in der sonderpädagogischen Einrichtung vertreten, um ihre Mitwirkung zu gewährleisten.
 
-###### Art. 46 Mehrjährige Rahmenvereinbarung (Art. 25 SPG)
+###### Art. 46 Mehrjährige Rahmenvereinbarung (Art. 25 SPG[^55])
 
-<sup>1</sup> Zusätzlich zu Artikel 18 SIPR werden in der mehrjährigen Rahmenvereinbarung namentlich die Pflichten der sonderpädagogischen Einrichtung festgelegt, darunter folgende:
+<sup>1</sup> Zusätzlich zu Artikel 18 SIPR[^56] werden in der mehrjährigen Rahmenvereinbarung namentlich die Pflichten der sonderpädagogischen Einrichtung festgelegt, darunter folgende:
 
 - a) Zusammenarbeit mit dem SoA und dessen Abklärungsstelle;
 - b) Erarbeitung eines Förderplans für jede Schülerin und jeden Schüler;
@@ -401,13 +401,13 @@ beschliesst:
 
 # 3 Zugang zum sonderpädagogischen Angebot
 
-## 3.1 Vorschulbereich (Art. 27 SPG)
+## 3.1 Vorschulbereich (Art. 27 SPG[^57])
 
 ###### Art. 47 Antragsverfahren
 
 <sup>1</sup> Die Eltern beantragen, in der Regel auf Anraten der Fachpersonen, die das Kind betreuen, beim Früherziehungsdienst (FED) eine Massnahme der heilpädagogischen Früherziehung.
 
-###### Art. 48 Massnahmen der heilpädagogischen Früherziehung – NM (Art. 5 Abs. 2 Bst. a und Abs. 3 SPG)
+###### Art. 48 Massnahmen der heilpädagogischen Früherziehung – NM (Art. 5 Abs. 2 Bst. a und Abs. 3 SPG[^58])
 
 <sup>1</sup> Die niederschwelligen sonderpädagogischen Massnahmen (NM) in der heilpädagogischen Früherziehung richten sich an Kinder, die keine nachgewiesene Behinderung haben oder deren Behinderung noch nicht anerkannt ist, die aber besondere Bildungsbedürfnisse haben.
 
@@ -423,23 +423,23 @@ beschliesst:
 
 <sup>3</sup> Die verstärkten sonderpädagogischen Massnahmen (VM) werden regelmässig vom Früherziehungsdienst (FED) neu beurteilt; gegebenenfalls reicht dieser beim Sonderschulinspektorat ein Gesuch um Verlängerung oder Änderung (Art. 59) oder einen Schlussbericht zur Massnahme ein.
 
-###### Art. 50 Logopädie und Psychomotorik (Art. 5 Abs. 2 Bst. b und c und 27 SPG)
+###### Art. 50 Logopädie und Psychomotorik (Art. 5 Abs. 2 Bst. b und c und 27 SPG[^59])
 
 <sup>1</sup> Die Eltern ziehen in der Regel auf Anraten der Fachpersonen, die ihr Kind betreuen, eine anerkannte freischaffende Fachperson für Logopädie oder Psychomotorik bei, wenn sie für ihr Kind eine therapeutische Intervention wünschen.
 
-<sup>2</sup> Die anerkannte freischaffende Fachperson für Logopädie oder Psychomotorik beurteilt die Fähigkeiten und die Bedürfnisse des Kindes in ihrem jeweiligen Zuständigkeitsbereich und stellt dem SoA gegebenenfalls einen Antrag mit Begleitbericht, wie dies gemäss Artikel 27 Abs. 3 SPG vorgesehen ist.
+<sup>2</sup> Die anerkannte freischaffende Fachperson für Logopädie oder Psychomotorik beurteilt die Fähigkeiten und die Bedürfnisse des Kindes in ihrem jeweiligen Zuständigkeitsbereich und stellt dem SoA gegebenenfalls einen Antrag mit Begleitbericht, wie dies gemäss Artikel 27 Abs. 3 SPG[^60] vorgesehen ist.
 
 <sup>3</sup> Die Sonderschulinspektorin oder der Sonderschulinspektor entscheidet gestützt auf die Stellungnahme der Fachperson des SoA über die Gewährung der Massnahme. In der Stellungnahme werden namentlich der Name des Leistungsanbieters sowie die Dauer und die Häufigkeit der Massnahme angegeben.
 
 <sup>4</sup> Wenn die Bedürfnisse des Kindes dies rechtfertigen, wird gemäss den Absätzen 2 und 3 eine Verlängerung der Massnahme beantragt.
 
-## 3.2 Obligatorische Schulzeit (Art. 28 ff. SPG)
+## 3.2 Obligatorische Schulzeit (Art. 28 ff. SPG[^61])
 
-###### Art. 51 Vorgegebenes Verfahren für einen Antrag auf VM (Art. 30 Abs. 3 SPG)
+###### Art. 51 Vorgegebenes Verfahren für einen Antrag auf VM (Art. 30 Abs. 3 SPG[^62])
 
 <sup>1</sup> An der Netzwerksitzung erörtern die Teilnehmenden ihre jeweiligen Beobachtungen. Sie legen auch Ziele, Perspektiven und Lösungen fest und entscheiden gegebenenfalls, je nach dem besonderen Bildungsbedarf der Schülerin oder des Schülers, über die Weiterführung des Verfahrens.
 
-###### Art. 52 Frist für die Antragstellung auf VM (Art. 30 SPG)
+###### Art. 52 Frist für die Antragstellung auf VM (Art. 30 SPG[^63])
 
 <sup>1</sup> Anträge auf verstärkte sonderpädagogische Massnahmen (VM) müssen bis zum 31. Januar vor Beginn des folgenden Schuljahres an die Abklärungsstelle gerichtet werden. Die Berichte der Fachleute, welche die Schülerin oder den Schüler betreuen, können, allenfalls in vereinfachter Form, dem Antrag bis zum 28. Februar nachgereicht werden.
 
@@ -447,17 +447,17 @@ beschliesst:
 
 <sup>3</sup> Dringende Fälle wie ein Unfall, eine plötzliche Verschlechterung des Gesundheitszustands der Schülerin bzw. des Schülers oder ein Umzug aus einem anderen Kanton oder aus dem Ausland bleiben vorbehalten.
 
-###### Art. 53 Berücksichtigung der Stellungnahme der Lehrpersonen zu den Anträgen auf VM (Art. 30 SPG)
+###### Art. 53 Berücksichtigung der Stellungnahme der Lehrpersonen zu den Anträgen auf VM (Art. 30 SPG[^64])
 
 <sup>1</sup> Erachtet eine Lehrperson eine von den Eltern beantragte verstärkte sonderpädagogische Massnahme (VM) nicht als erforderlich, so informiert sie die Schuldirektion.
 
 <sup>2</sup> Bestätigt die Schuldirektion die Einschätzung der Lehrperson, so teilt sie dies der Abklärungsstelle mit.
 
-###### Art. 54 Zugang zu VM ohne Einbezug der Eltern (Art. 30 Abs. 4 SPG)
+###### Art. 54 Zugang zu VM ohne Einbezug der Eltern (Art. 30 Abs. 4 SPG[^65])
 
 <sup>1</sup> Wurden die Bilanzberichte und Diagnosen von der Sonderschulinspektorin oder vom Sonderschulinspektor angeordnet, so übernimmt das SoA die entsprechenden Kosten.
 
-###### Art. 55 Inhalt des für die Abklärungsstelle vorbereiteten Dossiers (Art. 31 SPG)
+###### Art. 55 Inhalt des für die Abklärungsstelle vorbereiteten Dossiers (Art. 31 SPG[^66])
 
 <sup>1</sup> Das Dossier, das der Abklärungsstelle unterbreitet wird, umfasst das Antragsformular für die Gewährung einer verstärkten sonderpädagogischen Massnahme (VM), das von den Eltern unterzeichnet wurde, und Beilagen, die je nach Fall namentlich folgende Unterlagen beinhalten können:
 
@@ -469,7 +469,7 @@ beschliesst:
 
 <sup>2</sup> Mit der Unterzeichnung des Antragsformulars für eine verstärkte sonderpädagogische Massnahme (VM) ermächtigen die Eltern alle Fachpersonen, welche die Schülerin oder den Schüler betreuen oder betreut haben, der Abklärungsstelle alle nötigen Auskünfte zur Beurteilung des Antrags zu erteilen.
 
-###### Art. 56 Zusammensetzung und Arbeitsweise der Abklärungsstelle (Art. 31 SPG)
+###### Art. 56 Zusammensetzung und Arbeitsweise der Abklärungsstelle (Art. 31 SPG[^67])
 
 <sup>1</sup> Die Abklärungsstelle ist eine interdisziplinäre Behörde. Sie besteht grundsätzlich aus:
 
@@ -485,13 +485,13 @@ beschliesst:
 
 <sup>1</sup> Die Sonderschulinspektorin oder der Sonderschulinspektor und die Mitglieder der Abklärungsstelle können sich über Schülerinnen und Schüler austauschen, für die eine verstärkte sonderpädagogische Massnahme (VM) beantragt worden ist.
 
-###### Art. 58 Stellungnahme der Abklärungsstelle (Art. 31 Abs. 3 SPG)
+###### Art. 58 Stellungnahme der Abklärungsstelle (Art. 31 Abs. 3 SPG[^68])
 
 <sup>1</sup> Die Abklärungsstelle begründet ihre Stellungnahme.
 
 <sup>2</sup> Nach Erhalt der Stellungnahme können die Eltern innerhalb von zehn Tagen der Sonderschulinspektorin oder dem Sonderschulinspektor ihre Bemerkungen mitteilen.
 
-###### Art. 59 Vereinfachtes Verfahren für die Überprüfung von VM (Art. 32 Abs. 2 SPG)
+###### Art. 59 Vereinfachtes Verfahren für die Überprüfung von VM (Art. 32 Abs. 2 SPG[^69])
 
 <sup>1</sup> Die Überprüfung der Massnahme kann zu ihrer Verlängerung, Änderung oder Beendigung führen.
 
@@ -503,15 +503,15 @@ beschliesst:
 
 <sup>5</sup> Die Sonderschulinspektorin oder der Sonderschulinspektor entscheidet über die Verlängerung, Änderung oder Beendigung der Massnahme.
 
-## 3.3 Nachschulbereich (Art. 36 SPG)
+## 3.3 Nachschulbereich (Art. 36 SPG[^70])
 
-###### Art. 60 Logopädie und Psychomotorik (Art. 7 Abs. 2 und 36 Abs. 3 SPG)
+###### Art. 60 Logopädie und Psychomotorik (Art. 7 Abs. 2 und 36 Abs. 3 SPG[^71])
 
 <sup>1</sup> Jede Person mit besonderem Bildungsbedarf kann bis zum 20. Altersjahr pädagogisch-therapeutische Massnahmen in Anspruch nehmen, sofern sie die von der Direktion festgelegten Kriterien erfüllt.
 
 <sup>2</sup> Die volljährige Schülerin oder der volljährige Schüler bzw. die Eltern ziehen, in der Regel auf Anraten der Fachpersonen, welche die Schülerin oder den Schüler betreuen, eine anerkannte freischaffende Fachperson für Logopädie oder Psychomotorik bei, wenn eine therapeutische Intervention gewünscht wird.
 
-<sup>3</sup> Die anerkannte freischaffende Fachperson für Logopädie oder Psychomotorik beurteilt die Fähigkeiten und die Bedürfnisse der Schülerin oder des Schülers und stellt dem SoA gegebenenfalls einen Antrag mit Begleitbericht zu, wie dies gemäss Artikel 36 Abs. 3 SPG vorgesehen ist.
+<sup>3</sup> Die anerkannte freischaffende Fachperson für Logopädie oder Psychomotorik beurteilt die Fähigkeiten und die Bedürfnisse der Schülerin oder des Schülers und stellt dem SoA gegebenenfalls einen Antrag mit Begleitbericht zu, wie dies gemäss Artikel 36 Abs. 3 SPG[^72] vorgesehen ist.
 
 <sup>4</sup> Die Sonderschulinspektorin oder der Sonderschulinspektor entscheidet gestützt auf die Stellungnahme der Fachperson des SoA über die Gewährung der Massnahme. In der Stellungnahme werden namentlich der Name des Leistungsanbieters sowie die Dauer und die Häufigkeit der Massnahme angegeben.
 
@@ -521,28 +521,28 @@ beschliesst:
 
 # 4 Finanzierung des sonderpädagogischen Angebots
 
-###### Art. 61 Anwendung des SIPR
+###### Art. 61 Anwendung des SIPR[^73]
 
-<sup>1</sup> Die Artikel 21–31 SIPR über die Finanzierung gelten für die sonderpädagogischen Einrichtungen, unter Vorbehalt der nachfolgenden Artikel.
+<sup>1</sup> Die Artikel 21–31 SIPR[^74] über die Finanzierung gelten für die sonderpädagogischen Einrichtungen, unter Vorbehalt der nachfolgenden Artikel.
 
 ###### Art. 62 Aufwand
 
-<sup>1</sup> Zusätzlich zum Aufwand nach Artikel 22 Abs. 1 SIPR sind auch die Kosten für den Schülertransport zwischen der sonderpädagogischen Einrichtung und dem Wohnort sowie die übrigen Transporte während der Unterrichtszeit gemäss Artikel 17 SchR anrechenbar. Die Finanzierung wird gemäss Artikel 39 Abs. 2 SPG übernommen.
+<sup>1</sup> Zusätzlich zum Aufwand nach Artikel 22 Abs. 1 SIPR[^75] sind auch die Kosten für den Schülertransport zwischen der sonderpädagogischen Einrichtung und dem Wohnort sowie die übrigen Transporte während der Unterrichtszeit gemäss Artikel 17 SchR[^76] anrechenbar. Die Finanzierung wird gemäss Artikel 39 Abs. 2 SPG[^77] übernommen.
 
-<sup>2</sup> Zudem werden die medizinisch-therapeutischen Kosten nach Artikel 22 Abs. 2 SIPR nicht übernommen.
+<sup>2</sup> Zudem werden die medizinisch-therapeutischen Kosten nach Artikel 22 Abs. 2 SIPR[^78] nicht übernommen.
 
 # 5 Rechtsmittel
 
-###### Art. 63 Verwaltungsakte ohne Einsprache- und Beschwerdemöglichkeit (Art. 43 und 44 SPG)
+###### Art. 63 Verwaltungsakte ohne Einsprache- und Beschwerdemöglichkeit (Art. 43 und 44 SPG[^79])
 
-<sup>1</sup> Gegen Entscheide, die die Stellung einer Schülerin oder eines Schülers nicht beeinträchtigen, namentlich die Situationen nach Artikel 146 SchR, besteht in der Regel keine Einsprache- und Beschwerdemöglichkeit.
+<sup>1</sup> Gegen Entscheide, die die Stellung einer Schülerin oder eines Schülers nicht beeinträchtigen, namentlich die Situationen nach Artikel 146 SchR[^80], besteht in der Regel keine Einsprache- und Beschwerdemöglichkeit.
 
 <sup>2</sup> Für folgende Verwaltungsakte, die die Stellung einer Schülerin oder eines Schülers nicht beeinträchtigen, besteht ebenfalls keine Einsprache- und Beschwerdemöglichkeit:
 
-- a) Die Anordnung der Sonderschulinspektorin oder des Sonderschulinspektors, die für die Beurteilung durch die Abklärungsstelle benötigten Bilanzberichte und Diagnosen erstellen zu lassen (Art. 30 Abs. 4 SPG).
-- b) Die Stellungnahme der Abklärungsstelle zu Umfang, Art und Durchführungsort der verstärkten sonderpädagogischen Massnahme (VM) (Art. 31 Abs. 3 SPG).
+- a) Die Anordnung der Sonderschulinspektorin oder des Sonderschulinspektors, die für die Beurteilung durch die Abklärungsstelle benötigten Bilanzberichte und Diagnosen erstellen zu lassen (Art. 30 Abs. 4 SPG[^81]).
+- b) Die Stellungnahme der Abklärungsstelle zu Umfang, Art und Durchführungsort der verstärkten sonderpädagogischen Massnahme (VM) (Art. 31 Abs. 3 SPG[^82]).
 
-###### Art. 64 Einspracheverfahren (Art. 43 SPG)
+###### Art. 64 Einspracheverfahren (Art. 43 SPG[^83])
 
 <sup>1</sup> Die Einsprache enthält eine kurze Darstellung des Sachverhalts, eine Begründung und ein Rechtsbegehren.
 
@@ -552,15 +552,15 @@ beschliesst:
 
 <sup>4</sup> Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
 
-###### Art. 65 Aufsichtsbeschwerde – Behörde (Art. 47 SPG)
+###### Art. 65 Aufsichtsbeschwerde – Behörde (Art. 47 SPG[^84])
 
 <sup>1</sup> Aufsichtsbeschwerdebehörden sind:
 
-- a) die Leitung der sonderpädagogischen Einrichtung, bei Beschwerden gegen Handlungen oder Unterlassungen einer schulischen Heilpädagogin bzw. eines schulischen Heilpädagogen oder eines anderen Mitglieds des von der Einrichtung angestellten Personals (Art. 14 Abs. 4 SPG);
+- a) die Leitung der sonderpädagogischen Einrichtung, bei Beschwerden gegen Handlungen oder Unterlassungen einer schulischen Heilpädagogin bzw. eines schulischen Heilpädagogen oder eines anderen Mitglieds des von der Einrichtung angestellten Personals (Art. 14 Abs. 4 SPG[^85]);
 - b) die Sonderschulinspektorin oder der Sonderschulinspektor, bei Beschwerden gegen Handlungen oder Unterlassungen der Leitung einer sonderpädagogischen Einrichtung;
 - c) das SoA, bei Beschwerden gegen Handlungen oder Unterlassungen einer Sonderschulinspektorin oder eines Sonderschulinspektors oder eines anerkannten freischaffenden Leistungsanbieters.
 
-###### Art. 66 Aufsichtsbeschwerde – Verfahren (Art. 47 SPG)
+###### Art. 66 Aufsichtsbeschwerde – Verfahren (Art. 47 SPG[^86])
 
 <sup>1</sup> Die Aufsichtsbeschwerde wird, mit Datum versehen und eigenhändig unterschrieben, in schriftlicher Form bei der zuständigen Behörde eingereicht. Sie enthält eine kurze Darlegung des Sachverhalts und der Gründe.
 
@@ -568,7 +568,7 @@ beschliesst:
 
 <sup>3</sup> Der Einspracheentscheid erfolgt schriftlich und wird kurz begründet.
 
-###### Art. 67 Aufsichtsbeschwerde – Verfahrenskosten (Art. 47 SPG)
+###### Art. 67 Aufsichtsbeschwerde – Verfahrenskosten (Art. 47 SPG[^87])
 
 <sup>1</sup> Verfahrenskosten sind die von der Instruktion verursachten Auslagen, insbesondere die Kosten für die Beweiserhebung, die Reiseentschädigungen und die Honorare Dritter.
 
@@ -585,9 +585,99 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.12.2019 | Erlass | Grunderlass | 01.01.2020 | 2019_104 |
+| 04.03.2022 | Art. 15 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.12.2019 | 01.01.2020 | 2019_104 |
+| Art. 15 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+
+[^1]: SGF 411.5.1
+[^2]: SGF 411.5.1
+[^3]: SGF 411.5.1
+[^4]: SGF 411.5.1
+[^5]: SGF 411.5.1
+[^6]: SGF 411.5.1
+[^7]: SGF 411.5.1
+[^8]: SGF 411.5.1
+[^9]: SGF 411.5.1
+[^10]: SGF 411.0.11
+[^11]: SGF 411.0.11
+[^12]: SGF 411.5.1
+[^13]: SR 831.20
+[^14]: SGF 411.5.1
+[^15]: SGF 411.5.1
+[^16]: SGF 411.5.1
+[^17]: SGF 411.5.1
+[^18]: SGF 411.5.1
+[^19]: SGF 411.0.1
+[^20]: SGF 411.5.1
+[^21]: SGF 411.0.11
+[^22]: SGF 411.0.11
+[^23]: SGF 411.5.1
+[^24]: SGF 411.5.1
+[^25]: SGF 411.5.1
+[^26]: SGF 411.5.1
+[^27]: SGF 411.5.1
+[^28]: SGF 411.5.1
+[^29]: SR 831.20
+[^30]: SGF 411.5.1
+[^31]: SGF 411.5.1
+[^32]: SGF 411.5.1
+[^33]: SGF 834.1.2
+[^34]: SGF 411.5.1
+[^35]: SGF 411.5.1
+[^36]: SGF 411.5.1
+[^37]: SGF 411.5.1
+[^38]: SGF 411.5.1
+[^39]: SGF 411.5.1
+[^40]: SGF 411.5.1
+[^41]: SGF 411.5.1
+[^42]: SGF 411.5.1
+[^43]: SGF 122.70.11
+[^44]: SGF 411.5.1
+[^45]: SGF 411.0.11
+[^46]: SGF 411.5.1
+[^47]: SGF 411.5.1
+[^48]: SGF 411.5.1
+[^49]: SGF 411.0.11
+[^50]: SGF 411.0.11
+[^51]: SGF 411.0.11
+[^52]: SGF 411.5.1
+[^53]: SGF 411.5.1
+[^54]: SGF 411.5.1
+[^55]: SGF 411.5.1
+[^56]: SGF 834.1.21
+[^57]: SGF 411.5.1
+[^58]: SGF 411.5.1
+[^59]: SGF 411.5.1
+[^60]: SGF 411.5.1
+[^61]: SGF 411.5.1
+[^62]: SGF 411.5.1
+[^63]: SGF 411.5.1
+[^64]: SGF 411.5.1
+[^65]: SGF 411.5.1
+[^66]: SGF 411.5.1
+[^67]: SGF 411.5.1
+[^68]: SGF 411.5.1
+[^69]: SGF 411.5.1
+[^70]: SGF 411.5.1
+[^71]: SGF 411.5.1
+[^72]: SGF 411.5.1
+[^73]: SGF 834.1.21
+[^74]: SGF 834.1.21
+[^75]: SGF 834.1.21
+[^76]: SGF 411.0.11
+[^77]: SGF 411.5.1
+[^78]: SGF 834.1.21
+[^79]: SGF 411.5.1
+[^80]: SGF 411.0.11
+[^81]: SGF 411.5.1
+[^82]: SGF 411.5.1
+[^83]: SGF 411.5.1
+[^84]: SGF 411.5.1
+[^85]: SGF 411.5.1
+[^86]: SGF 411.5.1
+[^87]: SGF 411.5.1
