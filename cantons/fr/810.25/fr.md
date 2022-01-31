@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.25"
 title: "Verordnung zur Annahme der Teilrevision der Abfallplanung (Kapitel «Deponien des Typs B»)"
 lang: "fr"
-version: "2017-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.25/versions/5449/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.25/versions/7398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6668"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance portant adoption de la modification partielle du plan de gestion des déchets (chapitre «Décharges de type B»)
 
-du 09.10.2017 (version entrée en vigueur le 01.10.2017)
+du 09.10.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de l'application de la présente ordonnance.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est chargée de l'application de la présente ordonnance.
 
 ###### Art. 3
 
@@ -60,9 +60,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 09.10.2017 | Acte | acte de base | 01.10.2017 | 2017_081 |
+| 01.04.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 09.10.2017 | 01.10.2017 | 2017_081 |
+| Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
