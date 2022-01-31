@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.22.11"
 title: "Verordnung über die Betäubungsmittel"
 lang: "de"
-version: "2016-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.22.11/versions/5489/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.22.11/versions/7436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Betäubungsmittel
 
-vom 12.04.2016 (Fassung in Kraft getreten am 01.04.2016)
+vom 12.04.2016 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -44,9 +44,9 @@ beschliesst:
 - c) einer Medizinalperson, die betäubungsmittelabhängig ist, im Sinne von Artikel 12 BetmG für bestimmte Zeit oder dauernd die Befugnis entziehen, Betäubungsmittel im Rahmen des Heilmittelgesetzes zu beziehen, zu lagern, zu verwenden und abzugeben;
 - d) Krankenanstalten und Instituten, die der wissenschaftlichen Forschung dienen, die Bewilligung erteilen, Betäubungsmittel zu beziehen, zu lagern oder zu verwenden (Art. 14 Abs. 1 und 2 BetmG).
 
-###### Art. 2 Zuständige kantonale Behörden – Sicherheits- und Justizdirektion
+###### Art. 2 Zuständige kantonale Behörden – Sicherheits-, Justiz- und Sportdirektion
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion übt folgende Kompetenzen aus:
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion übt folgende Kompetenzen aus:
 
 - a) Sie organisiert die von den Gerichtsbehörden angeordnete Überführung oder Vernichtung von Vorräten verbotener Betäubungsmittel (Art. 8 Abs. 4 BetmG).
 - b) Sie erteilt den kantonalen Behörden und namentlich der Polizei auf Stellungnahme des Generalstaatsanwalts die Bewilligung, Betäubungsmittel zu beziehen, einzuführen, zu lagern, zu verwenden, abzugeben oder auszuführen (Art. 14a Abs. 1<sup>bis</sup> BetmG).
@@ -160,8 +160,8 @@ beschliesst:
 
 <sup>1</sup> Der Stundentarif beträgt:
 
-- a) Mitarbeitende ab Lohnklasse 20: Fr. 180
-- b) Mitarbeitende bis Lohnklasse 19: Fr. 80
+- a) Mitarbeitende ab Lohnklasse 20:
+- b) Mitarbeitende bis Lohnklasse 19:
 
 <sup>2</sup> Es werden mindestens 80 Franken verrechnet.
 
@@ -186,9 +186,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.04.2016 | Erlass | Grunderlass | 01.04.2016 | 2016_059 |
+| 01.04.2022 | Art. 2 | Titel geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.04.2016 | 01.04.2016 | 2016_059 |
+| Art. 2 | Titel geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |

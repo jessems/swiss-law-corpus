@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.22.11"
 title: "Verordnung über die Betäubungsmittel"
 lang: "fr"
-version: "2016-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.22.11/versions/5489/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.22.11/versions/7436/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les stupéfiants
 
-du 12.04.2016 (version entrée en vigueur le 01.04.2016)
+du 12.04.2016 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -44,9 +44,9 @@ Arrête:
 - c) priver, en vertu de l'article 12 LStup, les professionnel-le-s de la santé qui deviennent dépendants, pour un temps déterminé ou à titre définitif, du droit de se procurer, de détenir, d'utiliser et de remettre des stupéfiants dans le cadre de la loi sur les produits thérapeutiques;
 - d) autoriser les établissements hospitaliers et les instituts de recherche scientifique à se procurer, à détenir ou à utiliser des stupéfiants (art. 14 al. 1 et 2 LStup).
 
-###### Art. 2 Autorités cantonales compétentes – La Direction de la sécurité et de la justice
+###### Art. 2 Autorités cantonales compétentes – La Direction de la sécurité, de la justice et du sport
 
-<sup>1</sup> La Direction de la sécurité et de la justice exerce les compétences suivantes:
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport exerce les compétences suivantes:
 
 - a) organiser la transformation ou la destruction de stocks de stupéfiants prohibés ordonnées par les autorités judiciaires (art. 8 al. 4 LStup);
 - b) autoriser les autorités cantonales et notamment la police à se procurer, à importer, à détenir, à utiliser, à remettre ou à exporter des stupéfiants, sur le préavis du ou de la procureur-e général-e (art. 14a al. 1<sup>bis</sup> LStup);
@@ -160,8 +160,8 @@ Arrête:
 
 <sup>1</sup> Le tarif horaire est fixé comme il suit:
 
-- a) collaborateurs et collaboratrices en classe de traitement 20 et plus: Fr. 180
-- b) collaborateurs et collaboratrices en classe de traitement 19 et moins: Fr. 80
+- a) collaborateurs et collaboratrices en classe de traitement 20 et plus:
+- b) collaborateurs et collaboratrices en classe de traitement 19 et moins:
 
 <sup>2</sup> Un minimum de 80 francs est facturé.
 
@@ -186,9 +186,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.04.2016 | Acte | acte de base | 01.04.2016 | 2016_059 |
+| 01.04.2022 | Art. 2 | titre modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.04.2016 | 01.04.2016 | 2016_059 |
+| Art. 2 | titre modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
