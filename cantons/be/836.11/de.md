@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.11"
 title: "Arbeitsmarktgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211433/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/253734/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19984"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 836.11
 
 Arbeitsmarktgesetz (AMG)
-vom 23.06.2003 (Stand 01.01.2022)
+vom 23.06.2003 (Stand 01.02.2022)
 
 Der Grosse Rat des Kantons Bern,
 In Ausführung von Artikel 30 Absatz 1 Buchstabe a und Artikel 39 der Kantonsverfassung1), gestützt auf Artikel 7 Absatz 1 Buchstabe d des Bundesgesetzes
@@ -96,8 +96,7 @@ wo immer möglich eine Regelung auf dem Wege der Sozialpartnerschaft. *
 Die kollektivvertragliche Regelung der Befugnisse paritätischer Kommissionen wird mit diesem Gesetz nicht eingeschränkt.
 
 2.2 Tripartite Kommission
-Art. 3
-Kantonale Arbeitsmarktkommission (KAMKO)
+Art. 3 Kantonale Arbeitsmarktkommission (KAMKO)
 1
 Die Kantonale Arbeitsmarktkommission (KAMKO) berät die zuständige Stelle
 der Wirtschafts-, Energie- und Umweltdirektion im Bereich Arbeitsmarkt und
@@ -115,8 +114,7 @@ Sie erfüllt die bundesrechtlich festgelegten Aufgaben der tripartiten Kommissio
 Sie nimmt Stellung zu grundsätzlichen Fragen betreffend die Sanktionen, die
 bundesrechtlich im Zusammenhang mit den in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmern und in Fällen festgestellter Schwarzarbeit
 vorgesehen sind.
-Art. 4
-Übertragung von Aufgaben
+Art. 4 Übertragung von Aufgaben
 1
 Die KAMKO kann zur zeitgerechten und effizienten Erfüllung ihrer Aufgaben
 a* …
@@ -127,8 +125,7 @@ c
 Expertinnen und Experten beiziehen,
 d * die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion mit
 Abklärungen und der Vorbereitung von Entscheiden beauftragen.
-Art. 5
-Zusammensetzung und Organisation
+Art. 5 Zusammensetzung und Organisation
 1
 Der Regierungsrat ernennt auf Vorschlag der Sozialpartner und auf Antrag
 der betroffenen Direktionen die Mitglieder der KAMKO und genehmigt deren
@@ -146,19 +143,13 @@ mit je einer Person aus dem französischsprachigen Kantonsteil vertreten.
 Soweit bundesrechtlich zulässig, können Aufgaben der KAMKO in deren Geschäftsreglement der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion übertragen werden. *
 
 2.3 … *
-Art. 6 *
-
-…
+Art. 6 * …
 
 2.4 … *
-Art. 7 *
-
-…
+Art. 7 * …
 
 2.5 … *
-Art. 8 *
-
-…
+Art. 8 * …
 
 836.11
 
@@ -186,8 +177,7 @@ Sie holt die Zustimmung der KAMKO zu Vorhaben grundsätzlicher Art ein und
 berichtet ihr über deren Verlauf.
 
 2.7 Datenschutz und Zusammenarbeit
-Art. 10
-Datenschutz
+Art. 10 Datenschutz
 1
 Die KAMKO und die von ihr beauftragten Personen und Stellen bearbeiten im
 Rahmen des Vollzugs dieses Gesetzes Daten von Betrieben und Personen.
@@ -200,8 +190,7 @@ des Vollzugs dieses Gesetzes benutzt werden.
 Personen, die in den von der KAMKO und der zuständigen Stelle der
 Wirtschafts-, Energie- und Umweltdirektion für die Durchführung dieses Gesetzes beauftragten Stellen tätig sind, haben gegenüber anderen Behörden und
 Privaten Verschwiegenheit zu bewahren. *
-Art. 11
-Datenbekanntgabe
+Art. 11 Datenbekanntgabe
 1
 Stösst die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion
 beim Vollzug der Arbeitsaufsicht nach diesem Gesetz auf Sachverhalte, welche
@@ -217,7 +206,7 @@ zuständigen Aufsichts-, Kontroll- und Vollzugsstellen zur Erfüllung ihrer Aufg
 
 Diese Daten dürfen den folgenden mit der Durchführung gesetzlicher oder gesamtarbeitsvertraglicher Bestimmungen zur Bekämpfung der Schwarzarbeit
 befassten Behörden und Organen bekannt gegeben werden:
-a * den mit der Anwendung des Gesetzes vom 11. Juni 2002 über das öffentliche Beschaffungswesen (ÖBG)1) betrauten Verwaltungsstellen,
+a * den mit der Anwendung der Gesetzgebung über das öffentliche Beschaffungswesen betrauten Behörden,
 b
 Asyl- und Ausländerbehörden,
 c
@@ -240,31 +229,25 @@ Arbeitsmarktbeobachtung beteiligen. *
 
 3 Arbeitsvermittlung und Arbeitslosenversicherung
 3.1 Arbeitsvermittlung *
-Art. 13
-Zusammenarbeit *
+Art. 13 Zusammenarbeit *
 1
 Die Regionale Arbeitsvermittlung fördert die Zusammenarbeit mit den Arbeitslosenkassen sowie den Arbeitgeber- und Arbeitnehmerverbänden. *
-
-1)
-
-BSG 731.2
-
-836.11
-
-6
-
 2
 
 Sie fördert und führt die interinstitutionelle Zusammenarbeit (IIZ) zwischen
 den Institutionen der sozialen Sicherheit, der Bildung, der Arbeitsmarktintegration sowie den Migrationsbehörden gemäss der Gesetzgebung über die Arbeitslosenversicherung und die Insolvenzentschädigung. *
-Art. 14
-Datenbearbeitung und -bekanntgabe *
+Art. 14 Datenbearbeitung und -bekanntgabe *
 1
 Die folgenden Institutionen dürfen Personendaten, einschliesslich besonders
 schützenswerter Personendaten, die sie im Einzelfall für die Abklärung von geeigneten Wiedereingliederungsmassnahmen oder von Leistungsansprüchen
 benötigen, bearbeiten lassen und einander bekannt geben: *
 a * die zur Ausrichtung von wirtschaftlicher Sozialhilfe zuständigen Stellen
 gemäss der Sozialhilfegesetzgebung,
+
+836.11
+
+6
+
 b * die Anbieter von Angeboten zur Beschäftigung, Arbeitsvermittlung und
 beruflichen Wiedereingliederung gemäss der Gesetzgebung über die
 sozialen Leistungsangebote,
@@ -280,32 +263,25 @@ g * die IV-Stellen gemäss der Gesetzgebung über die Invalidenversicherung,
 h * die Versicherer gemäss der Gesetzgebung über die Unfallversicherung.
 2
 Koordination und Datenaustausch für die Datenbearbeitung und -bekanntgabe gemäss Absatz 1 können über eine elektronische Plattform im Abrufverfahren erfolgen. *
-Art. 15
-Entlassungen und Betriebsschliessungen *
+Art. 15 Entlassungen und Betriebsschliessungen *
 1
 Bundesrechtlich vorgeschriebene Meldungen der Arbeitgeberinnen und
 Arbeitgeber über Entlassungen von Arbeitnehmerinnen und Arbeitnehmern sowie Meldungen über Betriebsschliessungen sind bei der zuständigen Stelle der
 Wirtschafts-, Energie- und Umweltdirektion einzureichen. Diese orientiert die
 KAMKO. *
 
+3.2 … *
+Art. 16 * …
+
+3.3 Arbeitslosenversicherung
+Art. 17 * …
+Art. 18 Kantonale Feiertage
+1
+Neben den bundesrechtlich bestimmten Feiertagen mit Entschädigungsanspruch besteht ein Anspruch auf Arbeitslosenentschädigung zusätzlich am Karfreitag, Ostermontag, Pfingstmontag, 26. Dezember sowie am 2. Januar, soweit diese Daten auf einen Arbeitstag fallen.
+
 7
 
 836.11
-
-3.2 … *
-Art. 16 *
-
-…
-
-3.3 Arbeitslosenversicherung
-Art. 17 *
-
-…
-
-Art. 18
-Kantonale Feiertage
-1
-Neben den bundesrechtlich bestimmten Feiertagen mit Entschädigungsanspruch besteht ein Anspruch auf Arbeitslosenentschädigung zusätzlich am Karfreitag, Ostermontag, Pfingstmontag, 26. Dezember sowie am 2. Januar, soweit diese Daten auf einen Arbeitstag fallen.
 
 4 Arbeitsmarktliche Massnahmen
 4.1 Grundsätze
@@ -324,8 +300,7 @@ Art. 20–21 *
 …
 
 4.3 Kantonale arbeitsmarktliche Massnahmen
-Art. 22
-Grundsätze
+Art. 22 Grundsätze
 1
 Im Rahmen von kantonalen arbeitsmarktlichen Massnahmen können Leistungen gewährt werden an Organisationen der Arbeitgeber- und der Arbeitnehmerschaft, an gemeinsame Einrichtungen der Sozialpartner, an Gemeinden
 und Gemeindeverbände und an andere öffentliche und private Institutionen sowie an vermittlungsfähige Personen, welche gegenüber der Arbeitslosenversicherung nicht oder nicht mehr anspruchsberechtigt sind.
@@ -334,14 +309,9 @@ und Gemeindeverbände und an andere öffentliche und private Institutionen sowie
 a
 
 Die Leistungen im Sinne von Absatz 1 werden gewährt
+
 zur Sicherstellung des Abschlusses einer nach AVIG eingeleiteten Massnahme,
-
-836.11
-
-8
-
 b
-
 für einmalige Massnahmen, mit denen drohende Arbeitslosigkeit vermieden werden kann oder die der Eingliederung dienen und für die keine
 oder nur unzureichende Leistungen der Arbeitslosenversicherung erbracht werden,
 c
@@ -353,12 +323,17 @@ oder Arbeitslose wieder einzugliedern,
 e * für Pilotprojekte, die dazu dienen, die interinstitutionelle Zusammenarbeit
 nach den Bundesvorschriften zu fördern,
 f * für die Schweizer Berufsmeisterschaften.
+
+836.11
+
+8
+
 3
+
 Der Regierungsrat kann zeitlich befristet besondere Massnahmen zur Förderung der Vermittlung und der vorübergehenden Beschäftigung älterer arbeitsloser Personen oder Massnahmen zur Förderung des Vorruhestandes einführen,
 wenn eine andauernde und erhebliche Arbeitslosigkeit, die eine Region, eine
 Branche oder den ganzen Kanton betrifft, dies erfordert.
-Art. 23
-Leistungen
+Art. 23 Leistungen
 1
 Für vermittlungsfähige Personen, welche gegenüber der Arbeitslosenversicherung nicht oder nicht mehr anspruchsberechtigt sind, können folgende Leistungen erbracht werden:
 a
@@ -374,13 +349,7 @@ Der Regierungsrat legt die Voraussetzungen und das Verfahren sowie weitere Einze
 
 Die Art und die Höhe der Leistungen sollen soweit als möglich mit denjenigen
 nach AVIG abgestimmt werden.
-
-9
-
-836.11
-
-Art. 24
-Dauer der Leistungen
+Art. 24 Dauer der Leistungen
 1
 An die Kosten für Kurse zur Umschulung, Weiterbildung und Eingliederung
 können innerhalb einer Rahmenfrist von zwei Jahren während insgesamt
@@ -392,22 +361,23 @@ Einarbeitungszuschüsse sowie Pendlerkostenbeiträge und Beiträge an Wochenaufe
 3
 
 Ausbildungszuschüsse können während höchstens zwölf Monaten ausgerichtet werden.
-Art. 25
-Teilnahme
+Art. 25 Teilnahme
 1
 Es besteht kein Rechtsanspruch auf eine Teilnahme an kantonalen arbeitsmarktlichen Massnahmen.
+
+9
+
+836.11
+
 2
 
 Die Teilnahme von vermittlungsfähigen Personen kann vom Verhalten der
 Stellensuchenden während der Dauer der Arbeitslosigkeit und von vertraglich
 geregelten Mitwirkungspflichten abhängig gemacht werden.
-Art. 26 *
-
-…
+Art. 26 * …
 
 5 Finanzierung und Beiträge
-Art. 27
-Kostentragung durch den Kanton
+Art. 27 Kostentragung durch den Kanton
 1
 Der Kanton trägt die Kosten des Vollzugs dieses Gesetzes nach Abzug der
 Bundesbeiträge. *
@@ -415,8 +385,7 @@ Art. 28–29 *
 
 …
 
-Art. 30
-Beitragshöhe und Ausgabenbefugnisse *
+Art. 30 Beitragshöhe und Ausgabenbefugnisse *
 1
 Beiträge nach Artikel 22 und 34 können bis zu 100 Prozent der anrechenbaren Kosten ausgerichtet werden, soweit Massnahmen nach diesem Gesetz
 nicht ausschliesslich durch den Bund finanziert werden oder soweit nach
@@ -424,11 +393,6 @@ Abzug des Bundesbeitrags und übriger Einnahmen Restkosten verbleiben. *
 2
 
 Die anrechenbaren Kosten für kantonale arbeitsmarktliche Massnahmen richten sich grundsätzlich nach dem AVIG.
-
-836.11
-
-10
-
 3
 
 Für kantonale arbeitsmarktliche Massnahmen kann die zuständige Stelle der
@@ -439,8 +403,7 @@ Die Ausgabenbefugnisse des Volkes und des Grossen Rates für Zahlungen,
 die der Kanton gestützt auf dieses Gesetz vornimmt, werden dem Regierungsrat übertragen. *
 
 6 Vollzug, Rechtspflege und Parteirechte
-Art. 31
-Ausführungsbestimmungen
+Art. 31 Ausführungsbestimmungen
 1
 Der Regierungsrat erlässt die Ausführungsbestimmungen.
 2
@@ -451,8 +414,12 @@ a
 Aufgaben und Zusammensetzung der KAMKO,
 b * die Datenbearbeitung und -bekanntgabe in der IIZ,
 c * die Entschädigung der KAMKO.
-Art. 32
-Zusammenarbeit
+
+836.11
+
+10
+
+Art. 32 Zusammenarbeit
 1
 Der Regierungsrat ist befugt, für die Arbeitsvermittlung, die Arbeitsmarktaufsicht, die Arbeitsmarktbeobachtung und -statistik sowie für arbeitsmarktliche
 Massnahmen mit anderen Kantonen, Institutionen oder Organisationen Verträge abzuschliessen und die entsprechenden Beitragsverpflichtungen einzugehen.
@@ -460,13 +427,11 @@ Massnahmen mit anderen Kantonen, Institutionen oder Organisationen Verträge abz
 
 Er kann diese Zuständigkeit durch Verordnung der Wirtschafts-, Energie- und
 Umweltdirektion übertragen. *
-Art. 33
-Vollzug
+Art. 33 Vollzug
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion vollzieht
 dieses Gesetz, soweit nichts anderes vorgesehen ist. *
-Art. 34
-Delegation von kantonalen Aufgaben
+Art. 34 Delegation von kantonalen Aufgaben
 1
 Der Regierungsrat kann geeigneten Dritten durch Verordnung Vollzugsaufgaben aus diesem Gesetz und die damit allenfalls verbundenen Verfügungskompetenzen übertragen.
 2
@@ -474,16 +439,10 @@ Der Regierungsrat kann geeigneten Dritten durch Verordnung Vollzugsaufgaben aus 
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann im
 Rahmen des Vollzugs dieses Gesetzes mittels Leistungsverträgen geeignete
 Dritte beiziehen. *
-
-11
-
-836.11
-
 3
 
 Die Leistungen Dritter werden grundsätzlich nach im Voraus festgelegten Ansätzen abgegolten. Das eigene Interesse der Dritten an der Erfüllung der Aufgabe ist angemessen zu berücksichtigen.
-Art. 35
-Rechtspflege
+Art. 35 Rechtspflege
 1
 Gegen in Anwendung des AVIG ergangene Verfügungen der zuständigen
 Stelle der Wirtschafts-, Energie- und Umweltdirektion sowie Dritter nach Artikel 34 Absatz 1 kann innert 30 Tagen seit Eröffnung bei der verfügenden Stelle
@@ -497,21 +456,26 @@ Die Beschwerde an das Verwaltungsgericht ist auch zulässig gegen Verfügungen, 
 4
 
 Im Übrigen gelten die Vorschriften des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG)1).
-Art. 36
-Parteirechte
+Verwaltungsrechtspflege (VRPG)8).
+8)
+
+BSG 155.21
+
+11
+
+836.11
+
+Art. 36 Parteirechte
 1
 Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann in
 Strafverfahren, die gestützt auf die in Artikel 1 erwähnte Bundesgesetzgebung
 durchgeführt werden, Parteirechte ausüben. *
 2
 
-Der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion sind
-alle Strafurteile nach Absatz 1 mitzuteilen. *
+Der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion sind alle Strafurteile nach Absatz 1 mitzuteilen. *
 
 7 Übergangs- und Schlussbestimmungen
-Art. 37
-Übergangsbestimmung
+Art. 37 Übergangsbestimmung
 1
 Eine vom Bund für das Jahr 2003 in Rechnung gestellte kantonale Beteiligung zur Finanzierung der Arbeitslosenversicherung kann bis am 31. Dezember 2004 dem Arbeitsmarktfonds belastet werden.
 2
@@ -521,20 +485,10 @@ für das Jahr 2004 im Umfang der Beteiligung nach Absatz 1 überschritten werden
 3
 
 Guthaben aus Darlehen zu Lasten des Arbeitsmarktfonds, die vor Inkrafttreten dieses Gesetzes gewährt worden sind, sind dem Fondsbestand nicht anzurechnen.
-1)
-
-BSG 155.21
-
-836.11
-
-12
-
-Art. 38
-Änderung eines Erlasses
+Art. 38 Änderung eines Erlasses
 1
-Das Gesetz vom 7. Februar 1978 über die Einigungsämter 2) wird wie folgt geändert:
-Art. 39
-Aufhebung von Erlassen
+Das Gesetz vom 7. Februar 1978 über die Einigungsämter9) wird wie folgt geändert:
+Art. 39 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -545,13 +499,18 @@ Kreditkasse zur Beschaffung von Mitteln für die Bekämpfung der Arbeitslosigkei
 Gesetz vom 30. August 1989 über die Arbeitsvermittlung, die Arbeitslosenversicherung und die Arbeitslosenunterstützung (AVUG) (BSG
 836.31).
 
-Art. 40
-Inkrafttreten
+Art. 40 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
+9)
+
+BSG 833.21
+
+836.11
 Bern, 19. November 2015
 
+12
 Im Namen des Grossen Rates
 Der Präsident: Jost
 Der Generalsekretär: Trees
@@ -559,10 +518,6 @@ Der Generalsekretär: Trees
 RRB Nr. 3139 vom 19. November 2003:
 Inkraftsetzung auf den 1. Januar 2004
 Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 25. September 2003.
-
-2)
-
-BSG 833.21
 
 13
 
@@ -821,6 +776,7 @@ Beschluss
 17.02.2021
 17.02.2021
 09.03.2021
+08.06.2021
 
 14
 Inkrafttreten
@@ -854,6 +810,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.01.2022
+01.02.2022
 
 Element
 Art. 17
@@ -886,6 +843,7 @@ Art. 35 Abs. 1
 Art. 36 Abs. 1
 Art. 36 Abs. 2
 Art. 14 Abs. 1, b
+Art. 11 Abs. 2, a
 
 Änderung
 aufgehoben
@@ -900,6 +858,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -950,6 +909,7 @@ BAG-Fundstelle
 21-016
 21-016
 21-121
+21-109
 
 15
 
@@ -978,6 +938,7 @@ Art. 9 Abs. 1
 Art. 10 Abs. 3
 Art. 11 Abs. 1
 Art. 11 Abs. 2, a
+Art. 11 Abs. 2, a
 Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 2
@@ -998,7 +959,6 @@ Art. 14 Abs. 1, d
 Art. 14 Abs. 1, e
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
-Art. 14 Abs. 1, h
 
 Beschluss
 23.06.2003
@@ -1022,6 +982,7 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+08.06.2021
 19.11.2015
 17.02.2021
 19.11.2015
@@ -1037,7 +998,6 @@ Beschluss
 19.11.2015
 19.11.2015
 09.03.2021
-19.11.2015
 19.11.2015
 19.11.2015
 19.11.2015
@@ -1066,6 +1026,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.02.2022
 01.01.2017
 01.04.2021
 01.01.2017
@@ -1081,7 +1042,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2022
-01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1112,6 +1072,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -1125,7 +1086,6 @@ geändert
 eingefügt
 eingefügt
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1154,6 +1114,7 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+21-109
 16-068
 21-016
 16-068
@@ -1174,10 +1135,10 @@ BAG-Fundstelle
 16-068
 16-068
 16-068
-16-068
 
 836.11
 Element
+Art. 14 Abs. 1, h
 Art. 14 Abs. 2
 Art. 15
 Art. 15 Abs. 1
@@ -1214,6 +1175,7 @@ Beschluss
 19.11.2015
 19.11.2015
 19.11.2015
+19.11.2015
 17.02.2021
 19.11.2015
 19.11.2015
@@ -1246,6 +1208,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
 01.04.2021
 01.01.2017
 01.01.2017
@@ -1275,6 +1238,7 @@ Inkrafttreten
 01.04.2021
 
 Änderung
+eingefügt
 geändert
 Titel geändert
 geändert
@@ -1307,6 +1271,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+16-068
 16-068
 16-068
 16-068
