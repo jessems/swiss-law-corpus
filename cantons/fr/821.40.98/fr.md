@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.98"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus durch die Unterstützung der öffentlichen Gaststätten"
 lang: "fr"
-version: "2021-10-12"
-source: "https://www.lexfind.ch/tolv/209832/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33620"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue
 de contrer les effets de la crise sanitaire et économique due
 au coronavirus par un soutien aux établissements publics de
 restauration (OPRR COVID-19)
-du 12.10.2021 (version entrée en vigueur le 12.10.2021)
+du 12.10.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 3 du décret du 13 octobre 2020 relatif au plan cantonal de relance
@@ -189,10 +189,9 @@ Sa surveillance relève de la PromFR.
 Art. 9
 Reconsidération
 1
-Les décisions de la PromFR prises sur la base de l'article 3 al. 4 de la présente ordonnance peuvent faire l'objet d'une demande de reconsidération auprès de la Direction de l'économie et de l'emploi (ci-après: la DEE).
+Les décisions de la PromFR prises sur la base de l'article 3 al. 4 de la présente ordonnance peuvent faire l'objet d'une demande de reconsidération auprès de la Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: la DEEF).
 2
-Les décisions de la DEE sont sujettes à recours.
-
+Les décisions de la DEEF sont sujettes à recours.
 4
 
 821.40.98
@@ -220,38 +219,58 @@ Adoption
 Elément touché
 
 12.10.2021
+01.04.2022
+01.04.2022
 
 Acte
+Art. 9 al. 1
+Art. 9 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Entrée en
 vigueur
 12.10.2021
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 12.10.2021
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2021_128
+2022_045
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 9 al. 1
+Art. 9 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
 
 Adoption
 12.10.2021
+01.04.2022
+01.04.2022
 
 6
 
 2021_128
+2022_045
+2022_045

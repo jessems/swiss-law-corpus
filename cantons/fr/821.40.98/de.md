@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.98"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus durch die Unterstützung der öffentlichen Gaststätten"
 lang: "de"
-version: "2021-10-12"
-source: "https://www.lexfind.ch/tolv/209832/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215232/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33620"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsverordnung zum kantonalen
 Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise infolge des Coronavirus durch die
 Unterstützung der öffentlichen Gaststätten (WPRV-COVID19)
-vom 12.10.2021 (Fassung in Kraft getreten am 12.10.2021)
+vom 12.10.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 des Dekrets vom 13. Oktober 2020 zum kantonalen
@@ -185,9 +185,9 @@ Art. 9
 Wiedererwägung
 1
 Gesuche um Wiedererwägung von Entscheiden, die von der WIF gestützt
-auf Artikel 3 Abs. 4 dieser Verordnung getroffen werden, sind an die Volkswirtschaftsdirektion (VWD) zu richten.
+auf Artikel 3 Abs. 4 dieser Verordnung getroffen werden, sind an die Volkswirtschafts- und Berufsbildungsdirektion (VWBD) zu richten.
 2
-Die Verfügungen der VWD können mit Beschwerde angefochten werden.
+Die Verfügungen der VWBD können mit Beschwerde angefochten werden.
 Art. 10
 Kontrollen
 1
@@ -210,29 +210,53 @@ Diese Verordnung gilt bis 31. Dezember 2022.
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 12.10.2021
+01.04.2022
+01.04.2022
 
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 12.10.2021
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
 2021_128
+2022_045
+2022_045
+
+Inkrafttreten
+12.10.2021
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2021_128
+2022_045
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 12.10.2021
+01.04.2022
+01.04.2022
 
 6
-
-Inkrafttreten Quelle (ASF seit 2002)
-12.10.2021
-2021_128
