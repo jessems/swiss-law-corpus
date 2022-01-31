@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "fr"
-version: "2016-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.11/versions/6366/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.11/versions/8579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant le Conservatoire
 
-du 07.09.2004 (version entrée en vigueur le 01.09.2016)
+du 07.09.2004 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -39,7 +39,7 @@ Arrête:
 
 <sup>2</sup> Il ou elle prépare les affaires à traiter par la commission.
 
-<sup>3</sup> Le directeur ou la directrice est engagé-e par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) et est subordonné-e au Service de la culture (ci-après: le Service).
+<sup>3</sup> Le directeur ou la directrice est engagé-e par la Direction de la formation et des affaires culturelles (ci-après: la Direction) et est subordonné-e au Service de la culture (ci-après: le Service).
 
 ###### Art. 4 Commission – Composition
 
@@ -286,11 +286,11 @@ Arrête:
 
 <sup>1</sup> Les professeur-e-s sont engagés par la Direction.
 
-<sup>2</sup> Ils sont soumis à la législation sur le personnel de l'Etat ainsi qu'aux prescriptions réglementaires relatives au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport, sous réserve des dispositions particulières de la présente ordonnance.
+<sup>2</sup> Ils sont soumis à la législation sur le personnel de l'Etat ainsi qu'aux prescriptions réglementaires relatives au personnel enseignant de la Direction de la formation et des affaires culturelles, sous réserve des dispositions particulières de la présente ordonnance.
 
 ###### Art. 31 Attributions des chef-fe-s de service et délégation de compétences
 
-<sup>1</sup> Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1, 68 al. 1 let. a, 76 al. 1, 79 al. 2 et 123 al. 2 du règlement du 17 décembre 2002 du personnel de l'Etat (RPers) sont exercées par le directeur ou la directrice du Conservatoire.
+<sup>1</sup> Les attributions dévolues aux chef-fe-s de service par les articles 67 al. 1, 68 al. 1 let. a, 76 al. 1, 79 al. 2 et 123 al. 2 du règlement du 17 décembre 2002 du personnel de l'Etat (RPers)[^3] sont exercées par le directeur ou la directrice du Conservatoire.
 
 <sup>2</sup> Les autres attributions dévolues aux chef-fe-s de service par le RPers sont exercées par le ou la chef-fe du Service de la culture.
 
@@ -304,7 +304,7 @@ Arrête:
 
 <sup>2</sup> L'indemnisation se fait par le versement d'une indemnité de transport.
 
-<sup>3</sup> L'indemnité de transport est calculée selon l'article 38 du règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport (RPens) et sur la base du nombre de kilomètres parcourus en sus de ceux qui sont compris entre le domicile de l'enseignant ou de l'enseignante et son lieu d'engagement.
+<sup>3</sup> L'indemnité de transport est calculée selon l'article 38 du règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de la formation et des affaires culturelles (RPens)[^4] et sur la base du nombre de kilomètres parcourus en sus de ceux qui sont compris entre le domicile de l'enseignant ou de l'enseignante et son lieu d'engagement.
 
 # 3 Haute Ecole de musique (HEM)
 
@@ -440,7 +440,7 @@ Arrête:
 
 ###### Art. 76 Modification
 
-<sup>1</sup> Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de l'instruction publique, de la culture et du sport (RPens; RSF 415.0.11) est modifié comme il suit:
+<sup>1</sup> Le règlement du 6 juillet 2004 relatif au personnel enseignant de la Direction de la formation et des affaires culturelles (RPens; RSF 415.0.11) est modifié comme il suit:
 
 ...
 
@@ -497,6 +497,10 @@ Arrête:
 | 30.08.2016 | Art. 16 | modifié | 01.09.2016 | 2016_107 |
 | 30.08.2016 | Art. 19 | modifié | 01.09.2016 | 2016_107 |
 | 30.08.2016 | Art. 64 | modifié | 01.09.2016 | 2016_107 |
+| 04.03.2022 | Art. 3 al. 3 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 30 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 33 al. 3 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 76 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -505,6 +509,7 @@ Arrête:
 | Acte | acte de base | 07.09.2004 | 01.09.2004 | 2004_100 |
 | Art. 1 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 2 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 3 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Section 2 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 8 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 9 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
@@ -529,6 +534,8 @@ Arrête:
 | Art. 26b | introduit | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 26c | introduit | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 29 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 30 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 33 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 34–39 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 40-42 | modifié | 19.09.2006 | 01.09.2006 | 2006_094 |
 | Art. 40-42 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
@@ -541,6 +548,9 @@ Arrête:
 | Art. 68 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
 | Art. 70 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 75 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 76 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 
 [^1]: Date d'entrée en vigueur de l'article. 14 al. 1 let. d: 1<sup>er</sup> septembre 2010.
 [^2]: Date d'entrée en vigueur de l'article. 16 al. 1 let. d: 1<sup>er</sup> septembre 2010.
+[^3]: RSF 122.70.11
+[^4]: RSF 415.0.11

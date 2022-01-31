@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.11"
 title: "Verordnung über das Konservatorium"
 lang: "de"
-version: "2016-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.11/versions/6366/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.11/versions/8579/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5894"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Konservatorium
 
-vom 07.09.2004 (Fassung in Kraft getreten am 01.09.2016)
+vom 07.09.2004 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -39,7 +39,7 @@ beschliesst:
 
 <sup>2</sup> Sie oder er bereitet die Geschäfte vor, die von der Kommission behandelt werden.
 
-<sup>3</sup> Die Direktorin oder der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die Direktion) angestellt und untersteht dem Amt für Kultur (das Amt).
+<sup>3</sup> Die Direktorin oder der Direktor wird von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) angestellt und untersteht dem Amt für Kultur (das Amt).
 
 ###### Art. 4 Kommission – Zusammensetzung
 
@@ -286,11 +286,11 @@ beschliesst:
 
 <sup>1</sup> Die Dozentinnen und Dozenten werden von der Direktion angestellt.
 
-<sup>2</sup> Sie unterstehen der Gesetzgebung über das Dienstverhältnis des Staatspersonals sowie den besonderen reglementarischen Bestimmungen für das Lehrpersonal der Direktion für Erziehung, Kultur und Sport. Vorbehalten bleiben die besonderen Bestimmungen dieser Verordnung.
+<sup>2</sup> Sie unterstehen der Gesetzgebung über das Dienstverhältnis des Staatspersonals sowie den besonderen reglementarischen Bestimmungen für das Lehrpersonal der Direktion für Bildung und kulturelle Angelegenheiten. Vorbehalten bleiben die besonderen Bestimmungen dieser Verordnung.
 
 ###### Art. 31 Befugnisse der Dienstchefinnen und Dienstchefs und Kompetenzübertragung
 
-<sup>1</sup> Die Kompetenzen der Dienstchefinnen und Dienstchefs nach den Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 76 Abs. 1, 79 Abs. 2 und 123 Abs. 2 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR) werden von der Direktorin oder vom Direktor ausgeübt.
+<sup>1</sup> Die Kompetenzen der Dienstchefinnen und Dienstchefs nach den Artikeln 67 Abs. 1, 68 Abs. 1 Bst. a, 76 Abs. 1, 79 Abs. 2 und 123 Abs. 2 des Reglements vom 17. Dezember 2002 über das Staatspersonal (StPR)[^3] werden von der Direktorin oder vom Direktor ausgeübt.
 
 <sup>2</sup> Die übrigen den Dienstchefinnen und Dienstchefs vom StPR übertragenen Befugnisse werden vom Amt ausgeübt.
 
@@ -304,7 +304,7 @@ beschliesst:
 
 <sup>2</sup> Die Entschädigung besteht in einer Vergütung der Fahrkosten.
 
-<sup>3</sup> Die Berechnung der Fahrkostenvergütung erfolgt nach Artikel 38 des Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht (LPR), und aufgrund der zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der Dozentinnen und Dozenten und ihrem Arbeitsort.
+<sup>3</sup> Die Berechnung der Fahrkostenvergütung erfolgt nach Artikel 38 des Reglements vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht (LPR)[^4], und aufgrund der zusätzlichen Kilometer zur Strecke zwischen dem Wohnort der Dozentinnen und Dozenten und ihrem Arbeitsort.
 
 # 3 Musikhochschule (MHS)
 
@@ -440,7 +440,7 @@ beschliesst:
 
 ###### Art. 76 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht (LPR; SGF 415.0.11), wird wie folgt geändert:
+<sup>1</sup> Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht (LPR; SGF 415.0.11), wird wie folgt geändert:
 
 ...
 
@@ -497,6 +497,10 @@ beschliesst:
 | 30.08.2016 | Art. 16 | geändert | 01.09.2016 | 2016_107 |
 | 30.08.2016 | Art. 19 | geändert | 01.09.2016 | 2016_107 |
 | 30.08.2016 | Art. 64 | geändert | 01.09.2016 | 2016_107 |
+| 04.03.2022 | Art. 3 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 30 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 33 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 76 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -505,6 +509,7 @@ beschliesst:
 | Erlass | Grunderlass | 07.09.2004 | 01.09.2004 | 2004_100 |
 | Art. 1 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 2 | aufgehoben | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 3 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Abschnitt 2 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 8 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 9 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
@@ -529,6 +534,8 @@ beschliesst:
 | Art. 26b | eingefügt | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 26c | eingefügt | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 29 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 30 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 33 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 34–39 | aufgehoben | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 40-42 | geändert | 19.09.2006 | 01.09.2006 | 2006_094 |
 | Art. 40-42 | aufgehoben | 18.08.2009 | 01.09.2009 | 2009_087 |
@@ -541,6 +548,9 @@ beschliesst:
 | Art. 68 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
 | Art. 70 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 75 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 76 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 
 [^1]: Datum des Inkrafttretens des Artikels 14 Abs. 1 Bst. d: 1. September 2010.
 [^2]: Datum des Inkrafttretens des Artikels 16 Abs. 1 Bst. d: 1. September 2010.
+[^3]: SGF 122.70.11
+[^4]: SGF 415.0.11
