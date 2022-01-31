@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.11"
 title: "Verordnung über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.11/versions/5140/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.11/versions/8471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4550"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag
 
 (MPVV)
 
-vom 30.11.2010 (Fassung in Kraft getreten am 01.07.2017)
+vom 30.11.2010 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Schlichtungskommissionen – Zusammensetzung
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion veröffentlicht die Zusammensetzung der Schlichtungskommissionen und ihre örtliche Zuständigkeit im Internet.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion veröffentlicht die Zusammensetzung der Schlichtungskommissionen und ihre örtliche Zuständigkeit im Internet.
 
 ###### Art. 2 Schlichtungskommissionen – Geschäftsstatistik
 
@@ -43,11 +43,11 @@ beschliesst:
 
 ###### Art. 4 Zinssatz für hinterlegte Mietzinse
 
-<sup>1</sup> Der nach Artikel 24 Abs. 2 MPVG hinterlegte Mietzins wird mit dem bei der betreffenden Bank üblichen Zinssatz für Sparhefte verzinst.
+<sup>1</sup> Der nach Artikel 24 Abs. 2 MPVG[^1] hinterlegte Mietzins wird mit dem bei der betreffenden Bank üblichen Zinssatz für Sparhefte verzinst.
 
 ###### Art. 5 Begriff des Wohnungsmangels
 
-<sup>1</sup> Wohnungsmangel nach Artikel 27 Abs. 1 MPVG besteht, wenn der Leerwohnungsbestand im Kanton unter 1,8 % des Wohnungsbestands liegt.
+<sup>1</sup> Wohnungsmangel nach Artikel 27 Abs. 1 MPVG[^2] besteht, wenn der Leerwohnungsbestand im Kanton unter 1,8 % des Wohnungsbestands liegt.
 
 ###### Art. 6 Aufhebung bisherigen Rechts
 
@@ -65,6 +65,7 @@ beschliesst:
 |---|---|---|---|---|
 | 30.11.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_133 |
 | 27.06.2017 | Art. 1 | geändert | 01.07.2017 | 2017_061 |
+| 25.02.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_024 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -72,3 +73,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.11.2010 | 01.01.2011 | 2010_133 |
 | Art. 1 | geändert | 27.06.2017 | 01.07.2017 | 2017_061 |
+| Art. 1 Abs. 1 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+
+[^1]: SGF 222.3.1
+[^2]: SGF 222.3.1

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "222.3.11"
 title: "Verordnung über den Mietvertrag und den nichtlandwirtschaftlichen Pachtvertrag"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.11/versions/5140/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/222.3.11/versions/8471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4550"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative au bail à loyer et au bail à ferme non agricole
 
 (OBLFNA)
 
-du 30.11.2010 (version entrée en vigueur le 01.07.2017)
+du 30.11.2010 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Commissions de conciliation – Composition
 
-<sup>1</sup> La Direction de la sécurité et de la justice publie sur Internet la composition des commissions de conciliation ainsi que leur compétence à raison du lieu.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport publie sur Internet la composition des commissions de conciliation ainsi que leur compétence à raison du lieu.
 
 ###### Art. 2 Commissions de conciliation – Statistique des affaires
 
@@ -43,11 +43,11 @@ Arrête:
 
 ###### Art. 4 Taux d'intérêt du loyer consigné
 
-<sup>1</sup> Le loyer consigné aux conditions de l'article 24 al. 2 LABLF porte intérêt selon le taux usuel pratiqué pour les comptes d'épargne par l'établissement bancaire concerné.
+<sup>1</sup> Le loyer consigné aux conditions de l'article 24 al. 2 LABLF[^1] porte intérêt selon le taux usuel pratiqué pour les comptes d'épargne par l'établissement bancaire concerné.
 
 ###### Art. 5 Notion de pénurie de logements
 
-<sup>1</sup> Il y a pénurie, au sens de l'article 27 al. 1 LABLF, lorsque le taux des logements vacants, dans le canton, est inférieur à 1,8 % du parc immobilier.
+<sup>1</sup> Il y a pénurie, au sens de l'article 27 al. 1 LABLF[^2], lorsque le taux des logements vacants, dans le canton, est inférieur à 1,8 % du parc immobilier.
 
 ###### Art. 6 Abrogation
 
@@ -65,6 +65,7 @@ Arrête:
 |---|---|---|---|---|
 | 30.11.2010 | Acte | acte de base | 01.01.2011 | 2010_133 |
 | 27.06.2017 | Art. 1 | modifié | 01.07.2017 | 2017_061 |
+| 25.02.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_024 |
 
 # Tableau des modifications – Par article
 
@@ -72,3 +73,7 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 30.11.2010 | 01.01.2011 | 2010_133 |
 | Art. 1 | modifié | 27.06.2017 | 01.07.2017 | 2017_061 |
+| Art. 1 al. 1 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+
+[^1]: RSF 222.3.1
+[^2]: RSF 222.3.1
