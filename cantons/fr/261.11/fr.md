@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208251/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214556/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 261.11
 Règlement d'exécution de la loi du 20 septembre 1967 sur le
 notariat (RN)
-du 07.10.1986 (version entrée en vigueur le 01.09.2021)
+du 07.10.1986 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 20 septembre 1967 sur le notariat (LN), notamment son article
@@ -85,8 +85,8 @@ Art. 6
 Assurance-responsabilité civile (art. 11 LN)
 1
 Le notaire doit conclure une assurance-responsabilité civile pour un montant
-minimal de 5 millions de francs. La Direction de la sécurité et de la justice
-peut adapter ce montant à l'évolution du coût de la vie.
+minimal de 5 millions de francs. La Direction de la sécurité, de la justice et
+du sport peut adapter ce montant à l'évolution du coût de la vie.
 2
 La suppression ou la réduction de l'assurance-responsabilité civile doit être
 annoncée par la compagnie d'assurance à la Commission.
@@ -443,6 +443,7 @@ Elément touché
 28.06.2016
 28.06.2016
 15.06.2021
+25.02.2022
 
 Acte
 Art. 11a
@@ -483,6 +484,7 @@ Art. 23
 Art. 24
 Art. 28
 Art. 1 al. 1, b)
+Art. 6 al. 1
 
 Type de
 modification
@@ -525,6 +527,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 
 Entrée en
 vigueur
@@ -567,13 +570,13 @@ vigueur
 01.07.2016
 01.07.2016
 01.09.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.11.1986
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -616,30 +619,28 @@ BL/AGS 1991 f 541 / d 552
 2016_091
 2016_091
 2021_082
+2022_024
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1
 
 Type de
 modification
 acte de base
-modifié
 
 Adoption
 07.10.1986
-03.12.2002
 
 9
 
 BL/AGS 1986 f 281 / d 288
-2002_132
 
 261.11
 
 Notariat – R
 Elément touché
+Art. 1
 Art. 1
 Art. 1 al. 1, b)
 Art. 3
@@ -649,6 +650,7 @@ Art. 5
 Art. 6
 Art. 6
 Art. 6
+Art. 6 al. 1
 Art. 8
 Art. 11
 Art. 11a
@@ -681,7 +683,9 @@ Art. 28
 Type de
 modification
 modifié
+modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -719,6 +723,7 @@ modifié
 modifié
 
 Adoption
+03.12.2002
 28.06.2016
 15.06.2021
 03.12.2002
@@ -728,6 +733,7 @@ Adoption
 14.11.2002
 03.12.2002
 28.06.2016
+25.02.2022
 28.06.2016
 28.06.2016
 08.10.1991
@@ -761,6 +767,7 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
 01.07.2016
 01.09.2021
 01.01.2003
@@ -770,6 +777,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.07.2016
+01.02.2022
 01.07.2016
 01.07.2016
 01.11.1991
@@ -800,6 +808,7 @@ vigueur
 01.07.2016
 
 Source (ROF depuis 2002)
+2002_132
 2016_091
 2021_082
 2002_132
@@ -809,6 +818,7 @@ Source (ROF depuis 2002)
 2002_120
 2002_132
 2016_091
+2022_024
 2016_091
 2016_091
 BL/AGS 1991 f 541 / d 552

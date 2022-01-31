@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208251/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214556/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 261.11
 Reglement zur Ausführung des Gesetzes vom 20. September
 1967 über das Notariat (NR)
-vom 07.10.1986 (Fassung in Kraft getreten am 01.09.2021)
+vom 07.10.1986 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 20. September 1967 über das Notariat (NG), insbesondere auf dessen Artikel 80;
@@ -76,8 +76,7 @@ Art. 6
 Haftpflichtversicherung (Art. 11 NG)
 1
 Ein Notar muss eine Haftpflichtversicherung über einen Mindestbetrag von
-5 Millionen Franken abschliessen. Die Sicherheits- und Justizdirektion kann
-diesen Betrag der Entwicklung der Lebenshaltungskosten anpassen.
+5 Millionen Franken abschliessen. Die Sicherheits-, Justiz- und Sportdirektion kann diesen Betrag der Entwicklung der Lebenshaltungskosten anpassen.
 2
 Die Versicherungsgesellschaft muss der Kommission die Auflösung dieser
 Haftpflichtversicherung und jede Verminderung der Versicherungssumme
@@ -422,6 +421,7 @@ Beschluss
 28.06.2016
 28.06.2016
 15.06.2021
+25.02.2022
 
 Berührtes Element
 Erlass
@@ -463,6 +463,7 @@ Art. 23
 Art. 24
 Art. 28
 Art. 1 Abs. 1, b)
+Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -504,6 +505,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 Inkrafttreten
 01.11.1986
@@ -545,6 +547,7 @@ Inkrafttreten
 01.07.2016
 01.07.2016
 01.09.2021
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 281 / d 288
@@ -586,37 +589,33 @@ BL/AGS 1991 f 541 / d 552
 2016_091
 2016_091
 2021_082
+2022_024
 
 Inkrafttreten
 01.11.1986
 01.01.2003
 01.07.2016
-01.09.2021
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 281 / d 288
 2002_132
 2016_091
-2021_082
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
 Art. 1
-Art. 1 Abs. 1, b)
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
-aufgehoben
 
 Beschluss
 07.10.1986
 03.12.2002
 28.06.2016
-15.06.2021
 
 9
 
@@ -624,6 +623,7 @@ Beschluss
 
 Notariat – R
 Berührtes Element
+Art. 1 Abs. 1, b)
 Art. 3
 Art. 3
 Art. 5
@@ -631,6 +631,7 @@ Art. 5
 Art. 6
 Art. 6
 Art. 6
+Art. 6 Abs. 1
 Art. 8
 Art. 11
 Art. 11a
@@ -661,6 +662,8 @@ Art. 28
 Art. 28
 
 Änderungstyp
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -698,6 +701,7 @@ geändert
 geändert
 
 Beschluss
+15.06.2021
 03.12.2002
 28.06.2016
 03.12.2002
@@ -705,6 +709,7 @@ Beschluss
 14.11.2002
 03.12.2002
 28.06.2016
+25.02.2022
 28.06.2016
 28.06.2016
 08.10.1991
@@ -737,6 +742,7 @@ Beschluss
 10
 
 Inkrafttreten
+01.09.2021
 01.01.2003
 01.07.2016
 01.01.2003
@@ -744,6 +750,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.07.2016
+01.02.2022
 01.07.2016
 01.07.2016
 01.11.1991
@@ -774,6 +781,7 @@ Inkrafttreten
 01.07.2016
 
 Quelle (ASF seit 2002)
+2021_082
 2002_132
 2016_091
 2002_132
@@ -781,6 +789,7 @@ Quelle (ASF seit 2002)
 2002_120
 2002_132
 2016_091
+2022_024
 2016_091
 2016_091
 BL/AGS 1991 f 541 / d 552
