@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "422.12"
 title: "Reglement über die Ausbildung zur Technikerin oder zum Techniker HF Bauführung"
 lang: "de"
-version: "2017-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/422.12/versions/6890/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/422.12/versions/7306/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6583"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Ausbildung zur Technikerin oder zum Techniker HF Bauführung
 
-vom 03.11.2015 (Fassung in Kraft getreten am 01.09.2017)
+vom 03.11.2015 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -225,7 +225,7 @@ beschliesst:
 
 ###### Art. 24 Beschwerde
 
-<sup>1</sup> Gegen den Einspracheentscheid kann innerhalb von zehn Tagen eine Beschwerde an die Volkswirtschaftsdirektion gerichtet werden.
+<sup>1</sup> Gegen den Einspracheentscheid kann innerhalb von zehn Tagen eine Beschwerde an die Volkswirtschafts- und Berufsbildungsdirektion gerichtet werden.
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
@@ -243,6 +243,7 @@ beschliesst:
 |---|---|---|---|---|
 | 03.11.2015 | Erlass | Grunderlass | 14.09.2015 | 2015_109 |
 | 22.08.2017 | Art. 11 | geändert | 01.09.2017 | 2017_070 |
+| 04.03.2022 | Art. 24 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -250,3 +251,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.11.2015 | 14.09.2015 | 2015_109 |
 | Art. 11 | geändert | 22.08.2017 | 01.09.2017 | 2017_070 |
+| Art. 24 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
