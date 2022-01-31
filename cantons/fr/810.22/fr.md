@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.22"
 title: "Beschluss zur Genehmigung der kantonalen Abfallplanung"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.22/versions/5446/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.22/versions/7397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4259"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté approuvant le plan cantonal de gestion des déchets
 
-du 19.04.1994 (version entrée en vigueur le 01.01.2003)
+du 19.04.1994 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 3
 
-<sup>1</sup> A défaut d'autres dispositions, la Direction de l'aménagement, de l'environnement et des constructions est l'autorité d'exécution du plan.
+<sup>1</sup> A défaut d'autres dispositions, la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est l'autorité d'exécution du plan.
 
 ###### Art. 4
 
@@ -63,6 +63,7 @@ BL/AGS 1994 f 235 / d 239
 |---|---|---|---|---|
 | 19.04.1994 | Acte | acte de base | 01.05.1994 | BL/AGS 1994 f 235 / d 239 |
 | 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 01.04.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -70,5 +71,6 @@ BL/AGS 1994 f 235 / d 239
 |---|---|---|---|---|
 | Acte | acte de base | 19.04.1994 | 01.05.1994 | BL/AGS 1994 f 235 / d 239 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 
 [^1]: Acte classé sous 810.21 jusqu'au 31.01.1998.

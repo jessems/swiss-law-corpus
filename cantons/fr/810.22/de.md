@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.22"
 title: "Beschluss zur Genehmigung der kantonalen Abfallplanung"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.22/versions/5446/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.22/versions/7397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4259"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss zur Genehmigung der kantonalen Abfallplanung
 
-vom 19.04.1994 (Fassung in Kraft getreten am 01.01.2003)
+vom 19.04.1994 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 3
 
-<sup>1</sup> Sofern nichts anderes bestimmt wird, ist die Raumplanungs-, Umwelt- und Baudirektion die planausführende Behörde.
+<sup>1</sup> Sofern nichts anderes bestimmt wird, ist die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt die planausführende Behörde.
 
 ###### Art. 4
 
@@ -63,6 +63,7 @@ BL/AGS 1994 f 235 / d 239
 |---|---|---|---|---|
 | 19.04.1994 | Erlass | Grunderlass | 01.05.1994 | BL/AGS 1994 f 235 / d 239 |
 | 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 01.04.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -70,5 +71,6 @@ BL/AGS 1994 f 235 / d 239
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.04.1994 | 01.05.1994 | BL/AGS 1994 f 235 / d 239 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 
 [^1]: Beschluss bis 31.01.1998 unter 810.21 eingeordnet.
