@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "fr"
-version: "2021-03-09"
-source: "https://www.lexfind.ch/tolv/200585/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220577/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus dans le domaine des médias
 (MEM COVID-19)
-du 05.05.2020 (version entrée en vigueur le 09.03.2021)
+du 05.05.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -129,7 +129,6 @@ jusqu'au 31 juillet 2020 pour le 2e trimestre 2020;
 jusqu'au 31 octobre 2020 pour le 3e trimestre 2020;
 4.
 jusqu'au 31 janvier 2021 pour le 4e trimestre 2020.
-
 3
 
 COVID-19, mesures économiques dans le domaine des médias - O
@@ -201,43 +200,40 @@ Modalités
 1
 Les modalités de dépôt et de traitement des demandes d'aide en vertu de
 l'article 3 al. 1 et 2 de la présente ordonnance sont les suivantes:
-a) Dépôt: la demande d'aide est adressée au Secrétariat général de la Direction de l'économie et de l'emploi (SG-DEE), dûment motivée, sur la
-base des pertes constatées durant le trimestre précédant la demande.
-b) Obligation de renseigner: le SG-DEE est autorisé à exiger du requérant
-qu'il lui fournisse, dans des délais raisonnables, les compléments et/ou
-clarifications nécessaires au traitement de la demande. Si le requérant
-ne fournit pas les renseignements demandés dans le délai imparti, il est
-présumé retirer sa demande.
+a) Dépôt: la demande d'aide est adressée au Secrétariat général de la Direction de l'économie, de l'emploi et de la formation professionnelle
+(SG-DEEF), dûment motivée, sur la base des pertes constatées durant le
+trimestre précédant la demande.
+b) Obligation de renseigner: le SG-DEEF est autorisé à exiger du requérant qu'il lui fournisse, dans des délais raisonnables, les compléments
+et/ou clarifications nécessaires au traitement de la demande. Si le requérant ne fournit pas les renseignements demandés dans le délai imparti, il
+est présumé retirer sa demande.
 c) Réserve: pour les titres faisant état de difficultés structurelles avant la
 crise due au COVID-19, un examen approfondi de la demande est réservé.
-d) Décision: la Direction de l'économie et de l'emploi (DEE) statue par
-voie de décision; la décision n'est pas sujette à recours.
+d) Décision: la Direction de l'économie, de l'emploi et de la formation professionnelle (DEEF) statue par voie de décision; la décision n'est pas
+sujette à recours.
 3
 Pour l'octroi des aides au sens de l'article 3 al. 2 let. c ch. 3 de la présente
-ordonnance, la compétence financière du Directeur EE est augmentée à
+ordonnance, la compétence financière du Directeur EEF est augmentée à
 50'000 francs.
 4
-En remplissant la formule de demande, les requérants autorisent le SG-DEE
-à échanger toutes les données contenues dans leurs demandes avec d'autres
-autorités publiques (fédérales, cantonales et communales) qu'ils délient de
-leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces
-données.
+En remplissant la formule de demande, les requérants autorisent le SGDEEF à échanger toutes les données contenues dans leurs demandes avec
+d'autres autorités publiques (fédérales, cantonales et communales) qu'ils délient de leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces données.
 Art. 4a
 Prolongation de la contribution à fonds perdu
 1
 En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement des demandes de contributions en raison de la prolongation sont les suivantes:
 a) étendue de l'aide pour 2021: l'Etat prend en charge 50 % des pertes publicitaires par rapport à l'exercice 2019 pour la même période, compensées par d'éventuels revenus supplémentaires dus à une hausse des
 abonnements;
-b) demande unique: un bénéficiaire ne peut formuler qu'une seule demande pour l'ensemble des titres qu'il fait paraître et distribue sur le territoire cantonal;
+
 5
 
 COVID-19, mesures économiques dans le domaine des médias - O
 
 821.40.65
 
-c)
+b)
 
-délai de dépôt des demandes: les demandes doivent être déposées au
+demande unique: un bénéficiaire ne peut formuler qu'une seule demande pour l'ensemble des titres qu'il fait paraître et distribue sur le territoire cantonal;
+c) délai de dépôt des demandes: les demandes doivent être déposées au
 plus tard
 1.
 jusqu'au 30 avril 2021 pour le 1er trimestre 2021;
@@ -287,11 +283,21 @@ Elément touché
 01.09.2020
 09.03.2021
 09.03.2021
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Acte
 Art. 6
 Art. 4a
 Art. 6 al. 3
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
+Art. 4 al. 1, d)
+Art. 4 al. 3
+Art. 4 al. 4
 
 Type de
 modification
@@ -299,6 +305,11 @@ acte de base
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -306,12 +317,22 @@ vigueur
 11.09.2020
 09.03.2021
 09.03.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 08.05.2020
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 09.03.2021
 11.09.2020
 09.03.2021
@@ -322,10 +343,20 @@ Source (ROF depuis 2002)
 2020_106
 2021_032
 2021_032
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 4 al. 1, a)
+Art. 4 al. 1, b)
+Art. 4 al. 1, d)
+Art. 4 al. 3
+Art. 4 al. 4
 Art. 4a
 Art. 6
 Art. 6 al. 3
@@ -333,12 +364,22 @@ Art. 6 al. 3
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
 
 Adoption
 05.05.2020
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 09.03.2021
 01.09.2020
 09.03.2021
@@ -346,6 +387,11 @@ Adoption
 7
 
 2020_051
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 2021_032
 2020_106
 2021_032

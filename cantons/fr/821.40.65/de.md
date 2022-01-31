@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "de"
-version: "2021-03-09"
-source: "https://www.lexfind.ch/tolv/200585/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220577/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die wirtschaftlichen Massnahmen
 zur Abfederung der Auswirkungen des Coronavirus
 im Bereich der Medien (WMME-COVID-19)
-vom 05.05.2020 (Fassung in Kraft getreten am 09.03.2021)
+vom 05.05.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -191,30 +191,26 @@ Modalitäten
 1
 Für die Einreichung und Bearbeitung der Gesuche gemäss Artikel 3 Abs. 1
 und 2 gelten die folgenden Modalitäten:
-a) Einreichung: Das begründete Gesuch um Finanzhilfe wird dem Generalsekretariat der Volkswirtschaftsdirektion (GS-VWD) gestützt auf die
-Verluste im Quartal, das dem Gesuch vorangeht, vorgelegt.
-b) Auskunftspflicht: Das GS-VWD ist befugt, von der Gesuchstellerin
+a) Einreichung: Das begründete Gesuch um Finanzhilfe wird dem Generalsekretariat der Volkswirtschafts- und Berufsbildungsdirektion (GSVWBD) gestützt auf die Verluste im Quartal, das dem Gesuch vorangeht, vorgelegt.
+b) Auskunftspflicht: Das GS-VWBD ist befugt, von der Gesuchstellerin
 oder vom Gesuchsteller zu verlangen, dass sie oder er innert einer angemessenen Frist zusätzliche Informationen oder Auskünfte erteilt, die für
 die Bearbeitung des Gesuchs benötigt werden. Werden die verlangten
 Auskünfte nicht innerhalb der gesetzten Frist erteilt, wird dies als Rückzug des Gesuchs gewertet.
 c) Vorbehalt: Der Staat behält sich das Recht vor, die Gesuche von Medien, die vor der Coronakrise mit strukturellen Schwierigkeiten konfrontiert waren, einer vertieften Prüfung zu unterziehen.
-d) Entscheid: Die Volkswirtschaftsdirektion (VWD) erlässt den Entscheid;
-der Entscheid ist nicht anfechtbar.
+d) Entscheid: Die Volkswirtschafts- und Berufsbildungsdirektion
+(VWBD) erlässt den Entscheid; der Entscheid ist nicht anfechtbar.
 3
 Für die Gewährung der Finanzhilfen gemäss Artikel 3 Abs. 2 Bst. c Ziff. 3
-wird die Finanzkompetenz des Volkswirtschaftsdirektors auf 50'000 Franken
-erhöht.
+wird die Finanzkompetenz des Volkswirtschafts- und Berufsbildungsdirektors auf 50'000 Franken erhöht.
 4
-Mit dem Ausfüllen des Gesuchformulars ermächtigen die Gesuchstellerinnen und Gesuchsteller das GS-VWD, sämtliche im Gesuch enthaltenen Daten
-mit anderen Behörden (Bund, Kanton und Gemeinde) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis
-im Zusammenhang mit der Bearbeitung dieser Daten.
+Mit dem Ausfüllen des Gesuchformulars ermächtigen die Gesuchstellerinnen und Gesuchsteller das GS-VWBD, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton und Gemeinde) auszutauschen. Zu
+diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 Art. 4a
 Verlängerung des A-fonds-perdu-Beitrags
 1
 In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die
 Gewährung der Beiträge und die Modalitäten für die Bearbeitung der Gesuche infolge der Verlängerung:
 a) Umfang des Beitrags für 2021: Der Staat übernimmt 50 % der gegenüber dem Jahr 2019 weggefallenen Werbeeinnahmen nach Kompensation allfälliger Mehreinnahmen aus dem Verkauf zusätzlicher Abonnemente;
-
 5
 
 COVID-19, wirtschaftliche Massnahmen im Bereich der Medien - V
@@ -275,39 +271,74 @@ Beschluss
 01.09.2020
 09.03.2021
 09.03.2021
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Berührtes Element
 Erlass
 Art. 6
 Art. 4a
 Art. 6 Abs. 3
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, d)
+Art. 4 Abs. 3
+Art. 4 Abs. 4
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 08.05.2020
 11.09.2020
 09.03.2021
 09.03.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_051
 2020_106
 2021_032
 2021_032
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 
 Inkrafttreten
 08.05.2020
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 09.03.2021
 11.09.2020
 09.03.2021
 
 Quelle (ASF seit 2002)
 2020_051
+2022_045
+2022_045
+2022_045
+2022_045
+2022_045
 2021_032
 2020_106
 2021_032
@@ -315,18 +346,33 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 1, d)
+Art. 4 Abs. 3
+Art. 4 Abs. 4
 Art. 4a
 Art. 6
 Art. 6 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 
 Beschluss
 05.05.2020
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 09.03.2021
 01.09.2020
 09.03.2021
