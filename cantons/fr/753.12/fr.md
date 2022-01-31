@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.12"
 title: "Beschluss über die Benützung der Seeufer durch Privatpersonen"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.12/versions/6010/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.12/versions/7354/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5522"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant l'utilisation des rives des lacs par les particuliers
 
-du 20.02.1973 (version entrée en vigueur le 01.04.2019)
+du 20.02.1973 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,17 +51,17 @@ Arrête:
 
 ###### Art. 3
 
-<sup>1</sup> Les passerelles et débarcadères privés établis sans autorisation seront démolis sur ordre de la Direction de l'aménagement, de l'environnement et des constructions. A défaut, la démolition sera effectuée aux frais du propriétaire.
+<sup>1</sup> Les passerelles et débarcadères privés établis sans autorisation seront démolis sur ordre de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement. A défaut, la démolition sera effectuée aux frais du propriétaire.
 
 ###### Art. 4
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions demandera, moyennant un avis donné six mois à l'avance, la démolition des passerelles et autres débarcadères privés au bénéfice d'une autorisation à bien plaire.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement demandera, moyennant un avis donné six mois à l'avance, la démolition des passerelles et autres débarcadères privés au bénéfice d'une autorisation à bien plaire.
 
 <sup>2</sup> Ces installations devront être enlevées au plus tard dans le délai d'un an dès l'établissement de ports collectifs de remplacement.
 
 ###### Art. 5
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de l'exécution du présent arrêté qui entre en vigueur immédiatement.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est chargée de l'exécution du présent arrêté qui entre en vigueur immédiatement.
 
 <sup>2</sup> Il sera publié dans la Feuille officielle, imprimé en livrets et inséré dans le Bulletin des lois.
 
@@ -80,6 +80,9 @@ BL/AGS 1973 f 31 / d 31
 | 27.05.2014 | Art. 1 | modifié | 01.07.2014 | 2014_052 |
 | 12.09.2016 | Art. 1 | modifié | 01.05.2016 | 2016_111 |
 | 02.04.2019 | Art. 1 al. 1 | modifié | 01.04.2019 | 2019_023 |
+| 18.03.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -92,5 +95,8 @@ BL/AGS 1973 f 31 / d 31
 | Art. 1 | modifié | 12.09.2016 | 01.05.2016 | 2016_111 |
 | Art. 1 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 5 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
