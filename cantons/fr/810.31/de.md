@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.31"
 title: "Reglement über belastete Standorte"
 lang: "de"
-version: "2013-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.31/versions/5451/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.31/versions/7399/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6535"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über belastete Standorte
 
 (AltlastR)
 
-vom 04.06.2013 (Fassung in Kraft getreten am 01.07.2013)
+vom 04.06.2013 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1 Staatsrat und Direktion
 
-<sup>1</sup> Die Zuständigkeiten des Staatsrats und der Raumplanungs-, Umwelt- und Baudirektion (die Direktion) bei der Sanierung von belasteten Standorten werden im Gesetz geregelt.
+<sup>1</sup> Die Zuständigkeiten des Staatsrats und der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion) bei der Sanierung von belasteten Standorten werden im Gesetz geregelt.
 
 <sup>2</sup> Die Direktion erlässt die Verwaltungsverfügungen, für die sie aufgrund des Gesetzes zuständig ist; sie kann jedoch gestützt auf das Bundesrecht darauf verzichten, wenn die Ausführung der notwendigen Untersuchungs-, Überwachungs- und Sanierungsmassnahmen auch ohne Verfügung sichergestellt ist.
 
@@ -242,9 +242,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 04.06.2013 | Erlass | Grunderlass | 01.07.2013 | 2013_041 |
+| 01.04.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.06.2013 | 01.07.2013 | 2013_041 |
+| Art. 1 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
