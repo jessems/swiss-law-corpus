@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.15"
 title: "Verordnung über den Schutz vor dem Passivrauchen"
 lang: "de"
-version: "2010-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.15/versions/5467/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.15/versions/7405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Schutz vor dem Passivrauchen
 
-vom 03.06.2009 (Fassung in Kraft getreten am 01.01.2010)
+vom 03.06.2009 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -50,7 +50,7 @@ beschliesst:
 - c) mit automatisch schliessenden Türen ausgestattet sein, die sich nicht ungewollt öffnen;
 - d) am Eingang gut erkennbar als solche gekennzeichnet sein.
 
-<sup>2</sup> Die Sicherheits- und Justizdirektion kann besondere Bedingungen in Bezug auf die technischen Anforderungen und die Maximalfläche von Raucherräumen der folgenden Einrichtungen festlegen:
+<sup>2</sup> Die Sicherheits-, Justiz- und Sportdirektion kann besondere Bedingungen in Bezug auf die technischen Anforderungen und die Maximalfläche von Raucherräumen der folgenden Einrichtungen festlegen:
 
 - a) Spielcasinos;
 - b) Degustationsräume von Geschäften, die auf Tabakwaren spezialisiert sind.
@@ -113,6 +113,7 @@ beschliesst:
 | 01.12.2009 | Art. 3 | geändert | 01.01.2010 | 2009_131 |
 | 01.12.2009 | Art. 4 | geändert | 01.01.2010 | 2009_131 |
 | 01.12.2009 | Art. 8 | geändert | 01.01.2010 | 2009_131 |
+| 01.04.2022 | Art. 4 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -121,4 +122,5 @@ beschliesst:
 | Erlass | Grunderlass | 03.06.2009 | 01.07.2009 | 2009_065 |
 | Art. 3 | geändert | 01.12.2009 | 01.01.2010 | 2009_131 |
 | Art. 4 | geändert | 01.12.2009 | 01.01.2010 | 2009_131 |
+| Art. 4 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 8 | geändert | 01.12.2009 | 01.01.2010 | 2009_131 |
