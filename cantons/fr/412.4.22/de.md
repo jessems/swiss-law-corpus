@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207911/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.4.22
 Reglement über die Abschlussprüfungen an
 Fachmittelschulen (FMSPR)
-vom 10.06.2008 (Fassung in Kraft getreten am 01.08.2021)
+vom 10.06.2008 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
@@ -42,7 +42,8 @@ Art. 2
 Prüfungskommission – Bildung und Befugnisse der Präsidentin
 oder des Präsidenten
 1
-In der FMSF und in der FMS des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Erziehung, Kultur und Sport (die Direktion) bezeichnet wird.
+In der FMSF und in der FMS des Kollegiums des Südens wird je eine Prüfungskommission gebildet, deren Präsidentin oder Präsident von der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) bezeichnet
+wird.
 
 1
 
@@ -389,7 +390,7 @@ Art. 33
 Formeller Ausweisinhalt
 1
 Der FMS-Ausweis enthält folgende Angaben:
-a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Erziehung, Kultur und Sport des Kantons Freiburg»;
+a) die Bezeichnung des Kantons, also die Erwähnung: «Direktion für Bildung und kulturelle Angelegenheiten des Kantons Freiburg»;
 8
 
 412.4.22
@@ -398,12 +399,10 @@ Abschlussprüfungen an Fachmittelschulen – R
 
 b)
 c)
-
 d)
 e)
 f)
 g)
-
 h)
 i)
 j)
@@ -514,16 +513,15 @@ Unterrichtsfächer
 
 Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
 
-Erste Landessprache
+Erste Landessprache x
 
 x
 
 x
 
-x
+Zweite Landessprache
 
-Zweite Landesspra- x
-che
+x
 
 x
 
@@ -594,8 +592,7 @@ Sport
 
 0
 
-Selbstständige
-Arbeit
+Selbstständige Arbeit
 
 x
 
@@ -616,16 +613,15 @@ Unterrichtsfächer
 
 Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
 
-Erste Landessprache
+Erste Landessprache x
 
 x
 
 x
 
-x
+Zweite Landessprache
 
-Zweite Landesspra- x
-che
+x
 
 x
 
@@ -668,22 +664,18 @@ Geografie***
 x
 
 Geschichte***
-
-x
-
-x
-
-Wirtschaft und
-Recht
-
-x
-
-x
-
+Wirtschaft und Recht
 Psychologie
 
 x
 
+x
+
+x
+
+x
+
+x
 x
 
 Philosophie****
@@ -710,8 +702,7 @@ Sport
 
 0
 
-Selbstständige
-Arbeit
+Selbstständige Arbeit
 
 x
 
@@ -720,6 +711,8 @@ Note.
 ** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
 *** Geografie und Geschichte sind integrierte Fächer und ergeben eine
 gemeinsame Note.
+**** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
+gemeinsame Note.
 
 12
 
@@ -727,8 +720,6 @@ gemeinsame Note.
 
 Abschlussprüfungen an Fachmittelschulen – R
 
-**** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
-gemeinsame Note.
 ***** Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer
 und ergeben eine gemeinsame Note.
 Art. A1-3 Berufsfeld PÄDAGOGIK
@@ -739,16 +730,15 @@ Unterrichtsfächer
 
 Schriftliche Prüfung Mündliche Prüfung Note im letzten Unterrichtsjahr
 
-Erste Landessprache
+Erste Landessprache x
 
 x
 
 x
 
-x
+Zweite Landessprache
 
-Zweite Landesspra- x
-che
+x
 
 x
 
@@ -825,26 +815,18 @@ Sport
 
 0
 
-Selbstständige
-Arbeit
+Selbstständige Arbeit
 
 x
 
 * Biologie und Chemie sind integrierte Fächer und ergeben eine gemeinsame
 Note.
 ** Physik und Informatik sind integrierte Fächer und ergeben eine gemeinsame Note.
-13
-
-412.4.22
-
-Abschlussprüfungen an Fachmittelschulen – R
-
 *** Philosophie und Soziologie sind integrierte Fächer und ergeben eine
 gemeinsame Note.
 **** Bildnerisches Gestalten, Musik und Theater sind integrierte Fächer und
 ergeben eine gemeinsame Note.
-
-14
+13
 
 412.4.22
 
@@ -1006,7 +988,7 @@ eingefügt
 eingefügt
 aufgehoben
 
-15
+14
 
 Inkrafttreten
 01.03.2008
@@ -1117,22 +1099,123 @@ Quelle (ASF seit 2002)
 Abschlussprüfungen an Fachmittelschulen – R
 Beschluss
 26.05.2021
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Art. 9
+Art. 2 Abs. 1
+Art. 33 Abs. 1, a)
 
 Änderungstyp
 aufgehoben
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.08.2021
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
 2021_056
+2022_026
+2022_026
+
+Inkrafttreten
+01.03.2008
+01.08.2020
+01.08.2020
+01.08.2020
+01.02.2022
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2021
+01.08.2020
+01.08.2021
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.02.2022
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+
+Quelle (ASF seit 2002)
+2008_060
+2020_004
+2020_004
+2020_004
+2022_026
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2021_056
+2020_004
+2021_056
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2022_026
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
+2020_004
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1 Abs. 2
 Art. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 2, b)
 Art. 2 Abs. 2, c)
@@ -1163,6 +1246,7 @@ Art. 21 Abs. 1
 Art. 24 Abs. 1
 Art. 24 Abs. 6
 Art. 24 Abs. 8
+Art. 33 Abs. 1, a)
 Art. 33 Abs. 1, b)
 Art. 33 Abs. 1, c)
 Art. 33 Abs. 1, d)
@@ -1170,10 +1254,6 @@ Art. 33 Abs. 1, e)
 Art. 33 Abs. 1, f)
 Art. 33 Abs. 1, g)
 Art. 33 Abs. 1, h)
-Art. 33 Abs. 1, i)
-Art. 33 Abs. 1, j)
-Art. 33 Abs. 1, k)
-Art. 36 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1185,6 +1265,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1216,9 +1297,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
-eingefügt
 geändert
 
 Beschluss
@@ -1226,6 +1304,7 @@ Beschluss
 07.01.2020
 07.01.2020
 07.01.2020
+04.03.2022
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1255,10 +1334,7 @@ Beschluss
 07.01.2020
 07.01.2020
 07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
+04.03.2022
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1267,104 +1343,16 @@ Beschluss
 07.01.2020
 07.01.2020
 
-16
-
-Inkrafttreten
-01.03.2008
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2021
-01.08.2020
-01.08.2021
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-
-Quelle (ASF seit 2002)
-2008_060
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2021_056
-2020_004
-2021_056
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
-2020_004
+15
 
 412.4.22
 
 Abschlussprüfungen an Fachmittelschulen – R
 Berührtes Element
+Art. 33 Abs. 1, i)
+Art. 33 Abs. 1, j)
+Art. 33 Abs. 1, k)
+Art. 36 Abs. 1
 Art. 37 Abs. 1
 Art. 38
 Art. 38a
@@ -1375,6 +1363,10 @@ Art. A1-3
 
 Änderungstyp
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1384,6 +1376,10 @@ eingefügt
 
 Beschluss
 07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 03.11.2008
 07.01.2020
 07.01.2020
@@ -1391,9 +1387,13 @@ Beschluss
 07.01.2020
 07.01.2020
 
-17
+16
 
 Inkrafttreten
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.08.2020
 01.01.2009
 01.08.2020
@@ -1403,6 +1403,10 @@ Inkrafttreten
 01.08.2020
 
 Quelle (ASF seit 2002)
+2020_004
+2020_004
+2020_004
+2020_004
 2020_004
 2008_123
 2020_004

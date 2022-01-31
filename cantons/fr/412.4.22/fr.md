@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.4.22"
 title: "Reglement über die Abschlussprüfungen an Fachmittelschulen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207911/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5605"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.4.22
 Règlement concernant les examens de certificat de culture
 générale (RCCG)
-du 10.06.2008 (version entrée en vigueur le 01.08.2021)
+du 10.06.2008 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 15 de la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
@@ -40,7 +40,7 @@ Jury des examens – Constitution et compétences du président ou
 de la présidente
 1
 A l'ECGF et à l'ECG du Collège du Sud est constitué un jury des examens
-dont le président ou la présidente est désigné-e par la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+dont le président ou la présidente est désigné-e par la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 1
 
@@ -371,8 +371,8 @@ Art. 33
 Contenu formel du certificat
 1
 Le certificat ECG porte les indications suivantes:
-a) la dénomination du canton, soit la mention: «Direction de l'instruction
-publique, de la culture et du sport du canton de Fribourg»;
+a) la dénomination du canton, soit la mention: «Direction de la formation
+et des affaires culturelles du canton de Fribourg»;
 b) la dénomination de l'école, soit Ecole de culture générale de Fribourg
 ou Collège du Sud;
 c) la précision «sur la base des résultats obtenus et conformément au règlement concernant les examens de certificat ECG»;
@@ -482,19 +482,18 @@ culture générale en 3e année pour le domaine professionnel d'études santé
 sont les suivantes:
 Disciplines d'enseignement
 
-Examen écrit Examen oral Note de la dernière année enseignée
+Examen écrit Examen oral Note de la dernière année
+enseignée
 
-Première langue na- x
-tionale
+Première langue nationale
+
+x
 
 x
 
 x
 
-Deuxième langue
-nationale
-
-x
+Deuxième langue nationale x
 
 x
 
@@ -536,7 +535,14 @@ Informatique
 x
 
 Géographie*
+Histoire*
 
+x
+x
+
+Psychologie**
+
+x
 x
 
 10
@@ -546,17 +552,8 @@ x
 Examens de certificat de culture générale – R
 Disciplines d'enseignement
 
-Examen écrit Examen oral Note de la dernière année enseignée
-
-Histoire*
-
-x
-
-x
-
-Psychologie**
-
-x
+Examen écrit Examen oral Note de la dernière année
+enseignée
 
 Philosophie**
 
@@ -589,19 +586,18 @@ culture générale en 3e année pour le domaine professionnel d'études travail
 social sont les suivantes:
 Disciplines d'enseignement
 
-Examen écrit Examen oral Note de la dernière année enseignée
+Examen écrit Examen oral Note de la dernière année
+enseignée
 
-Première langue na- x
-tionale
+Première langue nationale
+
+x
 
 x
 
 x
 
-Deuxième langue
-nationale
-
-x
+Deuxième langue nationale x
 
 x
 
@@ -644,16 +640,18 @@ Géographie***
 x
 
 Histoire***
+
+x
+
+x
+
 Economie et droit
+
+x
+
+x
+
 Psychologie
-
-x
-
-x
-
-x
-
-x
 
 x
 
@@ -666,14 +664,6 @@ x
 Sociologie****
 
 x
-11
-
-412.4.22
-
-Examens de certificat de culture générale – R
-Disciplines d'enseignement
-
-Examen écrit Examen oral Note de la dernière année enseignée
 
 Arts visuels*****
 
@@ -686,6 +676,16 @@ x
 Théâtre*****
 
 x
+
+11
+
+412.4.22
+
+Examens de certificat de culture générale – R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année
+enseignée
 
 Sport
 
@@ -711,19 +711,18 @@ Les disciplines et les disciplines intégrées comptant pour le certificat de
 culture générale en 3e année pour le domaine professionnel d'études pédagogie sont les suivantes:
 Disciplines d'enseignement
 
-Examen écrit Examen oral Note de la dernière année enseignée
+Examen écrit Examen oral Note de la dernière année
+enseignée
 
-Première langue na- x
-tionale
+Première langue nationale
+
+x
 
 x
 
 x
 
-Deuxième langue
-nationale
-
-x
+Deuxième langue nationale x
 
 x
 
@@ -766,24 +765,12 @@ Géographie
 x
 
 Histoire
-
-x
-
-x
-
-12
-
-412.4.22
-
-Examens de certificat de culture générale – R
-Disciplines d'enseignement
-
-Examen écrit Examen oral Note de la dernière année enseignée
-
 Psychologie
 
 x
+x
 
+x
 x
 
 Philosophie***
@@ -795,14 +782,21 @@ Sociologie***
 x
 
 Arts visuels****
-
-x
-
 Musique****
 
 x
+x
+12
 
 x
+
+412.4.22
+
+Examens de certificat de culture générale – R
+Disciplines d'enseignement
+
+Examen écrit Examen oral Note de la dernière année
+enseignée
 
 Théâtre****
 
@@ -1101,19 +1095,27 @@ Elément touché
 
 26.05.2021
 26.05.2021
+04.03.2022
+04.03.2022
 
 Art. 8
 Art. 9
+Art. 2 al. 1
+Art. 33 al. 1, a)
 
 Type de
 modification
 abrogé
 abrogé
+modifié
+modifié
 
 Entrée en
 vigueur
 01.08.2021
 01.08.2021
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1123,6 +1125,7 @@ vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.02.2022
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1152,10 +1155,7 @@ vigueur
 01.08.2020
 01.08.2020
 01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
-01.08.2020
+01.02.2022
 01.08.2020
 01.08.2020
 01.08.2020
@@ -1165,12 +1165,15 @@ Source (ROF depuis 2002)
 
 2021_056
 2021_056
+2022_026
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 2
 Art. 2
+Art. 2 al. 1
 Art. 2 al. 1
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
@@ -1201,14 +1204,11 @@ Art. 21 al. 1
 Art. 24 al. 1
 Art. 24 al. 6
 Art. 24 al. 8
+Art. 33 al. 1, a)
 Art. 33 al. 1, b)
 Art. 33 al. 1, c)
 Art. 33 al. 1, d)
 Art. 33 al. 1, e)
-Art. 33 al. 1, f)
-Art. 33 al. 1, g)
-Art. 33 al. 1, h)
-Art. 33 al. 1, i)
 
 Type de
 modification
@@ -1221,6 +1221,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -1241,9 +1242,6 @@ abrogé
 introduit
 abrogé
 abrogé
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1259,6 +1257,7 @@ Adoption
 07.01.2020
 07.01.2020
 07.01.2020
+04.03.2022
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1288,10 +1287,7 @@ Adoption
 07.01.2020
 07.01.2020
 07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
-07.01.2020
+04.03.2022
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1303,6 +1299,7 @@ Adoption
 2020_004
 2020_004
 2020_004
+2022_026
 2020_004
 2020_004
 2020_004
@@ -1332,10 +1329,7 @@ Adoption
 2020_004
 2020_004
 2020_004
-2020_004
-2020_004
-2020_004
-2020_004
+2022_026
 2020_004
 2020_004
 2020_004
@@ -1345,6 +1339,10 @@ Adoption
 
 Examens de certificat de culture générale – R
 Elément touché
+Art. 33 al. 1, f)
+Art. 33 al. 1, g)
+Art. 33 al. 1, h)
+Art. 33 al. 1, i)
 Art. 33 al. 1, j)
 Art. 33 al. 1, k)
 Art. 36 al. 1
@@ -1358,6 +1356,10 @@ Art. A1-3
 
 Type de
 modification
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -1370,6 +1372,10 @@ introduit
 introduit
 
 Adoption
+07.01.2020
+07.01.2020
+07.01.2020
+07.01.2020
 07.01.2020
 07.01.2020
 07.01.2020
@@ -1389,6 +1395,10 @@ vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
+01.08.2020
 01.01.2009
 01.08.2020
 01.08.2020
@@ -1397,6 +1407,10 @@ vigueur
 01.08.2020
 
 Source (ROF depuis 2002)
+2020_004
+2020_004
+2020_004
+2020_004
 2020_004
 2020_004
 2020_004
