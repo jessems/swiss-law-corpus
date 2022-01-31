@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/6905/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/8433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance d'application du code civil suisse
 
 (OACC)
 
-du 11.12.2012 (version entrée en vigueur le 01.01.2022)
+du 11.12.2012 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 # 1 Dispositions d'exécution
 
-## 1.1 Mesures contre la violence, les menaces ou le harcèlement (art. 6 LACC)
+## 1.1 Mesures contre la violence, les menaces ou le harcèlement (art. 6 LACC[^1])
 
 ###### Art. 1 Reconnaissance des organisations
 
@@ -45,7 +45,7 @@ Arrête:
 
 ###### Art. 2 Contributions de l'Etat
 
-<sup>1</sup> La DSAS accorde, dans le cadre du budget, les contributions prévues à l'article 6 al. 5 LACC.
+<sup>1</sup> La DSAS accorde, dans le cadre du budget, les contributions prévues à l'article 6 al. 5 LACC[^2].
 
 <sup>2</sup> Elle contrôle régulièrement le respect des conditions fixées à l'article 1 al. 3 et peut, le cas échéant, retirer la reconnaissance.
 
@@ -53,7 +53,7 @@ Arrête:
 
 ###### Art. 3 …
 
-###### Art. 3a Procédure en cas d'expulsion immédiate du logement commun (art. 6 al. 6 LACC)
+###### Art. 3a Procédure en cas d'expulsion immédiate du logement commun (art. 6 al. 6 LACC[^3])
 
 <sup>1</sup> La Police cantonale notifie à l'auteur‑e de violence expulsé‑e qu'il ou elle a l'obligation de participer à trois entretiens auprès d'un organisme reconnu de prise en charge des auteur‑e‑s de violence domestique et lui transmet les coordonnées de l'organisme actif dans le canton de Fribourg. La Police cantonale transmet les données personnelles utiles de l'auteur‑e à l'organisme.
 
@@ -69,7 +69,7 @@ Arrête:
 
 <sup>4</sup> Le SESPP perçoit les frais d'exécution de la surveillance électronique. Il délègue sa compétence à un autre canton si nécessaire.
 
-## 1.2 Choses trouvées (art. 69 LACC)
+## 1.2 Choses trouvées (art. 69 LACC[^4])
 
 ###### Art. 4 Avis et dépôt
 
@@ -81,15 +81,15 @@ Arrête:
 
 ###### Art. 5 Droits de la personne qui a trouvé la chose
 
-<sup>1</sup> Si la personne qui a trouvé la chose entend conserver ses droits au sens de l'article 722 du code civil suisse (CC), elle requiert un récépissé du dépôt à son nom.
+<sup>1</sup> Si la personne qui a trouvé la chose entend conserver ses droits au sens de l'article 722 du code civil suisse (CC)[^5], elle requiert un récépissé du dépôt à son nom.
 
-<sup>2</sup> A défaut de récépissé lors du dépôt en mains publiques, la personne qui a trouvé la chose est présumée avoir renoncé à son expectative de propriété (art. 722 al. 1 CC). Elle est mise en garde de cela par l'autorité qui a réceptionné la chose.
+<sup>2</sup> A défaut de récépissé lors du dépôt en mains publiques, la personne qui a trouvé la chose est présumée avoir renoncé à son expectative de propriété (art. 722 al. 1 CC[^6]). Elle est mise en garde de cela par l'autorité qui a réceptionné la chose.
 
 ###### Art. 6 Solution informatique
 
 <sup>1</sup> La commune publie sur le site Internet désigné par le Conseil d'Etat les indications nécessaires relatives à la chose trouvée.
 
-<sup>2</sup> La Direction de la sécurité et de la justice (ci-après: la DSJ) se charge de la mise en œuvre du site Internet et soutient les communes dans l'utilisation de ce dernier.
+<sup>2</sup> La Direction de la sécurité, de la justice et du sport (ci-après: la DSJS) se charge de la mise en œuvre du site Internet et soutient les communes dans l'utilisation de ce dernier.
 
 <sup>3</sup> Les coûts financiers engendrés par la mise en œuvre et l'utilisation du site Internet sont à la charge de l'Etat.
 
@@ -105,17 +105,17 @@ Arrête:
 
 ###### Art. 8 Enchères publiques
 
-<sup>1</sup> La commune remet à l'Office cantonal des faillites (ci-après: l'OFAIL) les choses à valeur marchande à réaliser aux enchères publiques (art. 721 CC).
+<sup>1</sup> La commune remet à l'Office cantonal des faillites (ci-après: l'OFAIL) les choses à valeur marchande à réaliser aux enchères publiques (art. 721 CC[^7]).
 
 <sup>2</sup> L'OFAIL est compétent pour autoriser les enchères publiques.
 
-<sup>3</sup> La vente aux enchères n'est pas soumise aux dispositions des articles 17 et suivants de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
+<sup>3</sup> La vente aux enchères n'est pas soumise aux dispositions des articles 17 et suivants de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^8].
 
 <sup>4</sup> Les choses n'ayant pas ou que peu de valeur marchande sont remises à des œuvres de bienfaisance ou détruites par la commune, à ses frais.
 
 <sup>5</sup> Les choses mises aux enchères qui n'ont pas pu être réalisées sont détruites par l'OFAIL, aux frais de l'Etat.
 
-<sup>6</sup> La DSJ édicte des directives précisant la nature des choses trouvées à réaliser, les modalités de la remise de celles-ci par la commune à l'OFAIL ainsi que les conditions des ventes aux enchères.
+<sup>6</sup> La DSJS édicte des directives précisant la nature des choses trouvées à réaliser, les modalités de la remise de celles-ci par la commune à l'OFAIL ainsi que les conditions des ventes aux enchères.
 
 ###### Art. 8a Produit des enchères publiques
 
@@ -123,7 +123,7 @@ Arrête:
 
 <sup>2</sup> L'Etat rembourse toutefois à la commune ses frais effectifs de conservation, jusqu'à concurrence du produit net obtenu lors de la vente.
 
-## 1.3 Gages sur le bétail (art. 74 LACC)
+## 1.3 Gages sur le bétail (art. 74 LACC[^9])
 
 ###### Art. 9 Compétences
 
@@ -133,13 +133,13 @@ Arrête:
 
 ###### Art. 10 Emoluments
 
-<sup>1</sup> Un émolument est perçu en application, par analogie, des articles 7, 9 à 15 et 42 de l'ordonnance fédérale du 23 septembre 1996 sur les émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite pour les inscriptions, notifications, établissement de pièces, communications, renseignements, publications, déplacements et débours.
+<sup>1</sup> Un émolument est perçu en application, par analogie, des articles 7, 9 à 15 et 42 de l'ordonnance fédérale du 23 septembre 1996 sur les émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite[^10] pour les inscriptions, notifications, établissement de pièces, communications, renseignements, publications, déplacements et débours.
 
-## 1.4 Prêts sur gages (art. 75 LACC)
+## 1.4 Prêts sur gages (art. 75 LACC[^11])
 
 ###### Art. 11 Organisation
 
-<sup>1</sup> Les établissements publics, les communes ou les entreprises d'utilité générale qui exercent l'activité de prêt sur gages doivent être au bénéfice d'une autorisation délivrée par la DSJ. L'autorisation est accordée à une personne physique, âgée de 18 ans révolus, désignée comme responsable et répondant aux conditions suivantes:
+<sup>1</sup> Les établissements publics, les communes ou les entreprises d'utilité générale qui exercent l'activité de prêt sur gages doivent être au bénéfice d'une autorisation délivrée par la DSJS. L'autorisation est accordée à une personne physique, âgée de 18 ans révolus, désignée comme responsable et répondant aux conditions suivantes:
 
 - a) établir, par la production d'un extrait de son casier judiciaire, qu'elle n'a pas fait l'objet, dans les deux ans précédant le dépôt de la requête d'autorisation, de condamnation incompatible avec l'exercice de l'activité;
 - b) fournir une déclaration de l'office des poursuites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'est pas sous le coup d'un acte de défaut de biens, et fournir une déclaration de l'office des faillites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'a pas fait l'objet d'une procédure de faillite;
@@ -155,7 +155,7 @@ Arrête:
 
 <sup>1</sup> La personne requérante doit, au moyen de sûretés, garantir les dommages et intérêts revendiqués par les clients.
 
-<sup>2</sup> La DSJ fixe le montant des sûretés dans une fourchette comprise entre 10'000 et 100'000 francs.
+<sup>2</sup> La DSJS fixe le montant des sûretés dans une fourchette comprise entre 10'000 et 100'000 francs.
 
 <sup>3</sup> Les sûretés peuvent être fournies sous la forme:
 
@@ -170,7 +170,7 @@ Arrête:
 
 <sup>1</sup> La personne requérante qui entend exercer sur le territoire cantonal le prêt sur gages doit pouvoir, en tout temps, justifier la provenance de ses marchandises, par des pièces comptables, et l'identité complète de ses fournisseurs.
 
-<sup>2</sup> La DSJ se réserve le droit de contrôler ces pièces, en tout temps.
+<sup>2</sup> La DSJS se réserve le droit de contrôler ces pièces, en tout temps.
 
 ###### Art. 14 Taux d'intérêt et éventuels coûts supplémentaires
 
@@ -182,11 +182,11 @@ Arrête:
 
 <sup>1</sup> La personne qui entend exercer sur le territoire cantonal le prêt sur gages est tenue de s'assurer du droit de disposition de ses fournisseurs. Elle sera particulièrement circonspecte en présence de marchandises, de valeurs et d'objets usuellement vendus sous réserve de propriété.
 
-## 1.5 Enchères publiques volontaires (art. 78 LACC)
+## 1.5 Enchères publiques volontaires (art. 78 LACC[^12])
 
-###### Art. 16 Autorisation de la DSJ
+###### Art. 16 Autorisation de la DSJS
 
-<sup>1</sup> La personne que la DSJ autorise à veiller au bon déroulement des enchères doit être âgée de 18 ans révolus et répondre aux conditions suivantes:
+<sup>1</sup> La personne que la DSJS autorise à veiller au bon déroulement des enchères doit être âgée de 18 ans révolus et répondre aux conditions suivantes:
 
 - a) établir, par la production d'un extrait de son casier judiciaire, qu'elle n'a pas fait l'objet, dans les deux ans précédant le dépôt de la requête d'autorisation, de condamnation incompatible avec l'exercice de l'activité;
 - b) fournir une déclaration de l'office des poursuites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'est pas sous le coup d'un acte de défaut de biens, et fournir une déclaration de l'office des faillites de son ou de ses domiciles pour les cinq années précédentes, attestant qu'elle n'a pas fait l'objet d'une procédure de faillite;
@@ -239,25 +239,25 @@ Arrête:
 
 ###### Art. 24 Modifications – Subventions
 
-<sup>1</sup> Le règlement du 22 août 2000 sur les subventions (RSF 616.11) est modifié comme il suit:
+<sup>1</sup> Le règlement du 22 août 2000 sur les subventions (RSF 616.11[^13]) est modifié comme il suit:
 
 ...
 
 ###### Art. 25 Modifications – Inventaire fiscal au décès
 
-<sup>1</sup> L'arrêté du 20 mars 2001 sur l'inventaire fiscal au décès (RSF 631.38) est modifié comme il suit:
+<sup>1</sup> L'arrêté du 20 mars 2001 sur l'inventaire fiscal au décès (RSF 631.38[^14]) est modifié comme il suit:
 
 ...
 
 ###### Art. 26 Modifications – Protection de la faune et de la flore fribourgeoises
 
-<sup>1</sup> L'arrêté du 12 mars 1973 concernant la protection de la faune et de la flore fribourgeoises (RSF 721.1.11) est modifié comme il suit:
+<sup>1</sup> L'arrêté du 12 mars 1973 concernant la protection de la faune et de la flore fribourgeoises (RSF 721.1.11[^15]) est modifié comme il suit:
 
 ...
 
 ###### Art. 27 Modifications – Protection des escargots
 
-<sup>1</sup> L'arrêté du 24 mars 1981 relatif à la protection des escargots (RSF 721.1.21) est modifié comme il suit:
+<sup>1</sup> L'arrêté du 24 mars 1981 relatif à la protection des escargots (RSF 721.1.21[^16]) est modifié comme il suit:
 
 ...
 
@@ -269,43 +269,43 @@ Arrête:
 
 ###### Art. 29 Modifications – Réserve mycologique La Chanéaz
 
-<sup>1</sup> L'ordonnance du 14 décembre 2009 concernant la réserve mycologique La Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de la Chanéaz (RSF 721.1.52), est modifiée comme il suit:
+<sup>1</sup> L'ordonnance du 14 décembre 2009 concernant la réserve mycologique La Chanéaz, sur le territoire de la commune de Montagny, forêt domaniale de la Chanéaz (RSF 721.1.52[^17]), est modifiée comme il suit:
 
 ...
 
 ###### Art. 30 Modifications – Réserve mycologique Moosboden
 
-<sup>1</sup> L'arrêté du 12 octobre 1999 concernant la réserve mycologique Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale du Höllbach (RSF 721.1.53), est modifié comme il suit:
+<sup>1</sup> L'arrêté du 12 octobre 1999 concernant la réserve mycologique Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale du Höllbach (RSF 721.1.53[^18]), est modifié comme il suit:
 
 ...
 
 ###### Art. 31 Modifications – Réserve naturelle du lac de Pérolles
 
-<sup>1</sup> Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolles (RSF 721.2.31) est modifié comme il suit:
+<sup>1</sup> Le règlement du 31 mai 1983 concernant la réserve naturelle du lac de Pérolles (RSF 721.2.31[^19]) est modifié comme il suit:
 
 ...
 
 ###### Art. 32 Modifications – Protection de la réserve du Vanil-Noir
 
-<sup>1</sup> Le règlement du 11 janvier 1983 concernant la protection de la réserve du Vanil-Noir (RSF 721.2.51) est modifié comme il suit:
+<sup>1</sup> Le règlement du 11 janvier 1983 concernant la protection de la réserve du Vanil-Noir (RSF 721.2.51[^20]) est modifié comme il suit:
 
 ...
 
 ###### Art. 33 Modifications – Réserve forestière des Vanils du Paradis et de la Fayère
 
-<sup>1</sup> L'arrêté du 19 avril 1995 concernant la réserve forestière des Vanils du Paradis et de la Fayère, sur le territoire de la commune d'Estavannens (RSF 721.3.12), est modifié comme il suit:
+<sup>1</sup> L'arrêté du 19 avril 1995 concernant la réserve forestière des Vanils du Paradis et de la Fayère, sur le territoire de la commune d'Estavannens (RSF 721.3.12[^21]), est modifié comme il suit:
 
 ...
 
 ###### Art. 34 Modifications – Utilisation des forces hydrauliques
 
-<sup>1</sup> L'arrêté du 12 octobre 1917 pour l'exécution de la loi fédérale sur l'utilisation de forces hydrauliques (RSF 773.11) est modifié comme il suit:
+<sup>1</sup> L'arrêté du 12 octobre 1917 pour l'exécution de la loi fédérale sur l'utilisation de forces hydrauliques (RSF 773.11[^22]) est modifié comme il suit:
 
 ...
 
 ###### Art. 35 Modifications – Agriculture
 
-<sup>1</sup> Le règlement du 27 mars 2007 sur l'agriculture (RSF 910.11) est modifié comme il suit:
+<sup>1</sup> Le règlement du 27 mars 2007 sur l'agriculture (RSF 910.11[^23]) est modifié comme il suit:
 
 ...
 
@@ -325,6 +325,13 @@ Arrête:
 | 25.08.2020 | Art. 3 | abrogé | 01.01.2022 | 2020_099 |
 | 25.08.2020 | Art. 3a | introduit | 01.09.2020 | 2020_099 |
 | 25.08.2020 | Art. 3b | introduit | 01.01.2022 | 2020_099 |
+| 25.02.2022 | Art. 6 al. 2 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 8 al. 6 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 11 al. 1 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 12 al. 2 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 13 al. 2 | modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 16 | titre modifié | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 16 al. 1 | modifié | 01.02.2022 | 2022_024 |
 
 # Tableau des modifications – Par article
 
@@ -334,5 +341,36 @@ Arrête:
 | Art. 3 | abrogé | 25.08.2020 | 01.01.2022 | 2020_099 |
 | Art. 3a | introduit | 25.08.2020 | 01.09.2020 | 2020_099 |
 | Art. 3b | introduit | 25.08.2020 | 01.01.2022 | 2020_099 |
+| Art. 6 al. 2 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 8 | modifié | 30.11.2015 | 30.11.2015 | 2015_121 |
+| Art. 8 al. 6 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 8a | introduit | 30.11.2015 | 30.11.2015 | 2015_121 |
+| Art. 11 al. 1 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 12 al. 2 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 13 al. 2 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 16 | titre modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 16 al. 1 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
+
+[^1]: RSF 210.1
+[^2]: RSF 210.1
+[^3]: RSF 210.1
+[^4]: RSF 210.1
+[^5]: RS 210
+[^6]: RS 210
+[^7]: RS 210
+[^8]: RS 281.1
+[^9]: RSF 210.1
+[^10]: RS 281.35
+[^11]: RSF 210.1
+[^12]: RSF 210.1
+[^13]: RSF 616.11
+[^14]: RSF 631.38
+[^15]: RSF 721.1.11
+[^16]: RSF 721.1.21
+[^17]: RSF 721.1.52
+[^18]: RSF 721.1.53
+[^19]: RSF 721.2.31
+[^20]: RSF 721.2.51
+[^21]: RSF 721.3.12
+[^22]: RSF 773.11
+[^23]: RSF 910.11
