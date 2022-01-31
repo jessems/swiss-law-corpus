@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/6414/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.11/versions/7342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Raumplanungs- und Baugesetz
 
 (RPBR)
 
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2020)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 - b) sorgt dafür, dass sämtliche Informationen, die erforderlich sind, um die Gesetzesmässigkeit des Projekts zu überprüfen, eingeholt werden;
 - c) achtet auf eine inhaltliche Abstimmung der verschiedenen Verfügungen, so dass sich diese nicht widersprechen.
 
-<sup>3</sup> Bevor über Einsprachen, Beschwerden, Pläne und Reglemente oder Baubewilligungsgesuche entschieden wird, nehmen die Raumplanungs-, Bau- und Umweltdirektion (die Direktion), die Oberamtsperson und die Gemeinde eine Abwägung der betroffenen Interessen vor. In der Begründung zum Hauptentscheid ist allfälligen abweichenden Standpunkten der angehörten Amtsstellen und Organe Rechnung zu tragen.
+<sup>3</sup> Bevor über Einsprachen, Beschwerden, Pläne und Reglemente oder Baubewilligungsgesuche entschieden wird, nehmen die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion), die Oberamtsperson und die Gemeinde eine Abwägung der betroffenen Interessen vor. In der Begründung zum Hauptentscheid ist allfälligen abweichenden Standpunkten der angehörten Amtsstellen und Organe Rechnung zu tragen.
 
 <sup>4</sup> Die anderen im Laufe des Verfahrens getroffenen Verfügungen werden gleichzeitig mit dem Hauptentscheid eröffnet.
 
@@ -1193,9 +1193,9 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Schemas über die geschlossene Bauweise (Art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/1322)
-- [Anhang 2: Schemas über die Böschungen und die Mauern (art. 59 und 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/1324)
-- [Anhang 3: Schemas über die verringerten Abstände (Art. 82 Abs. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/1326)
+- [Anhang 1: Schemas über die geschlossene Bauweise (Art. 54)](https://bdlf.fr.ch/api/annex_document_dictionaries/4000)
+- [Anhang 2: Schemas über die Böschungen und die Mauern (art. 59 und 60)](https://bdlf.fr.ch/api/annex_document_dictionaries/4002)
+- [Anhang 3: Schemas über die verringerten Abstände (Art. 82 Abs. 1)](https://bdlf.fr.ch/api/annex_document_dictionaries/4004)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -1253,12 +1253,14 @@ Der Artikel 44 Abs. 3 dieses Reglements ist vom Eidgenössischen Justiz- und Pol
 | 04.12.2018 | Art. 51e Abs. 1, a) | geändert | 01.01.2019 | 2018_113 |
 | 05.11.2019 | Art. 84 Abs. 1, d) | geändert | 01.01.2020 | 2019_095 |
 | 05.11.2019 | Art. 85 Abs. 1, d) | geändert | 01.01.2020 | 2019_095 |
+| 18.03.2022 | Art. 1 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 01.12.2009 | 01.01.2010 | 2009_133 |
+| Art. 1 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 2 | geändert | 10.12.2014 | 01.01.2015 | 2014_100 |
 | Art. 3 | geändert | 27.05.2014 | 01.07.2014 | 2014_052 |
 | Art. 6 | geändert | 11.12.2017 | 01.01.2018 | 2017_114 |
