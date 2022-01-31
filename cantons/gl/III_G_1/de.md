@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III G/1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/193963/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7339"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 III G/1
 Gesetz über die Verwaltungsrechtspflege
 (Verwaltungsrechtspflegegesetz)
-Vom 4. Mai 1986 (Stand 1. Januar 2018)
+Vom 4. Mai 1986 (Stand 1. Februar 2022)
 
 Die Landsgemeinde,
 gestützt auf die Artikel 54a und 59a der Kantonsverfassung 1),
@@ -533,9 +533,8 @@ Erstreckung von Fristen
 
 Gesetzliche Fristen können nicht erstreckt werden.
 2
-Behördlich angesetzte Fristen können ein erstes Mal erstreckt werden,
-wenn die Partei vor Ablauf der Frist darum ersucht. Eine weitere Erstreckung
-ist nur möglich, wenn die Partei unvorhergesehene und von ihr nicht verschuldete Gründe geltend machen kann oder wenn die Gegenpartei zustimmt.
+Behördlich angesetzte Fristen können einmal erstreckt werden, wenn die
+Partei vor Ablauf der Frist darum ersucht. *
 1
 
 Art. 34
@@ -574,15 +573,14 @@ handeln, und innert zehn Tagen nach Wegfall des Hindernisses ein begründetes Be
 Unter diesen Voraussetzungen kann eine Wiederherstellung auch nach der
 Eröffnung des Entscheides bewilligt werden, der in diesem Fall aufgehoben
 wird.
+3
+Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte
+Rechtshandlung von der Zustellung dieser Entscheidung an.
 1
 
 10
 
 III G/1
-Wird die Wiederherstellung gewährt, so läuft die Frist für die versäumte
-Rechtshandlung von der Zustellung dieser Entscheidung an.
-3
-
 3.5. Feststellung des Sachverhalts
 3.5.1. Allgemeine Beweisregeln
 Art. 37
@@ -645,9 +643,6 @@ Für ein künftiges Verfahren kann sie von Amtes wegen oder auf Begehren
 einer Partei vorsorglich Beweise erheben oder sichern, soweit diese bei längerem Zuwarten als gefährdet erscheinen.
 1
 
-11
-
-III G/1
 Art. 41
 
 Beweiswürdigung
@@ -655,6 +650,9 @@ Beweiswürdigung
 Die entscheidende Behörde würdigt die Beweismittel und den Wert der Beweise nach eigenem, pflichtgemässem Ermessen.
 1
 
+11
+
+III G/1
 3.5.2. Beweis durch Urkunden
 Art. 42
 
@@ -703,19 +701,20 @@ möglich ist, sie einzureichen, oder wenn durch das Einreichen berechtigte
 Interessen verletzt würden, kann die Behörde beim Besitzer einen Augenschein (Art. 58 und 59) nehmen.
 1
 
-12
-
-III G/1
 Art. 46
 
 Beweiswert
 
 Öffentliche Urkunden erbringen für die durch sie bezeugten Tatsachen den
 vollen Beweis, solange nicht ihre Unechtheit oder die Unrichtigkeit ihres Inhaltes nachgewiesen ist.
-2
+1
+
+12
+
+III G/1
 Im Übrigen würdigt die Behörde den Beweiswert von Urkunden nach eigenem, pflichtgemässem Ermessen; das gilt auch, wenn eine öffentliche oder
 private Urkunde Einschaltungen, Durchstreichungen oder andere Veränderungen aufweist.
-1
+2
 
 3.5.3. Befragung der Parteien
 Art. 47
@@ -1413,8 +1412,7 @@ Art. 90 *
 
 Stillstand der Fristen
 
-Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten oder
-durch die Behörden angesetzten Fristen still: *
+Im Beschwerdeverfahren vor dem Regierungsrat und vor den Departementen sowie in den Verfahren vor Verwaltungsgericht und den verwaltungsunabhängigen Rekurskommissionen stehen die durch Gesetz bestimmten Fristen still: *
 a.
 vom siebten Tag vor Ostern bis und mit dem siebten Tag nach Ostern;
 b.
@@ -2328,6 +2326,12 @@ und über die Revision und Erläuterung (Art. 117-122) sind mit Inkrafttreten
 auf alle Verfahren anwendbar.
 1
 
+Art. 140a * Übergangsbestimmung zur Änderung vom 5. September 2021
+Für Verfahren, welche beim Inkrafttreten dieser Änderungen rechtshängig
+sind, findet das bisherige Recht bis zum Abschluss des Verfahrens vor der
+betroffenen Instanz Anwendung.
+1
+
 Art. 141
 
 Änderungen des bisherigen Rechts
@@ -3190,6 +3194,36 @@ geändert
 
 SBE 2017 25
 
+05.09.2021
+
+01.02.2022
+
+Art. 33 Abs. 2
+
+geändert
+
+SBE 2021 29
+
+05.09.2021
+
+01.02.2022
+
+Art. 90 Abs. 1
+
+geändert
+
+SBE 2021 29
+
+05.09.2021
+
+01.02.2022
+
+Art. 140a
+
+eingefügt
+
+SBE 2021 29
+
 45
 
 III G/1
@@ -3385,6 +3419,16 @@ eingefügt
 
 SBE 2014 41
 
+Art. 33 Abs. 2
+
+05.09.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 29
+
 Art. 42 Abs. 2
 
 07.05.2006
@@ -3555,6 +3599,29 @@ geändert
 
 SBE X/1 40
 
+Art. 90 Abs. 1
+
+05.09.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 29
+
+46
+
+III G/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 90 Abs. 3
 
 02.05.2004
@@ -3574,19 +3641,6 @@ Art. 91 Abs. 2
 geändert
 
 SBE 2014 41
-
-46
-
-III G/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 95 Abs. 3
 
@@ -3978,6 +4032,19 @@ totalrevidiert
 
 SBE VII/9 483
 
+47
+
+III G/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 139 a
 
 06.05.2001
@@ -3998,19 +4065,6 @@ totalrevidiert
 
 SBE X/1 40
 
-47
-
-III G/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 139 a
 
 02.05.2010
@@ -4020,6 +4074,16 @@ Art. 139 a
 totalrevidiert
 
 SBE XI/6 421
+
+Art. 140a
+
+05.09.2021
+
+01.02.2022
+
+eingefügt
+
+SBE 2021 29
 
 Art. 141 Abs. 2
 
