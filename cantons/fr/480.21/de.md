@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.21"
 title: "Verordnung über das immaterielle Kulturerbe"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191197/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32931"
 format: "pdf"
 ---
 
 480.21
 Verordnung über das immaterielle Kulturerbe
-vom 08.09.2020 (Fassung in Kraft getreten am 01.10.2020)
+vom 08.09.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Übereinkommen der Generalkonferenz der Organisation der
@@ -134,8 +134,10 @@ Immaterielles Kulturerbe – V
 Art. 8
 Aufträge – Verfahren und Zuständigkeiten
 1
-Die Direktion für Erziehung, Kultur und Sport (die Direktion) kann gegebenenfalls auf Antrag der Kommission einen schriftlichen Auftrag an einen
-Dritten, insbesondere für Forschung und Dokumentation, zu einem oder mehreren Themen oder Projekten im Zusammenhang mit dem immateriellen Kulturerbe festlegen und erteilen.
+Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion)
+kann gegebenenfalls auf Antrag der Kommission einen schriftlichen Auftrag
+an einen Dritten, insbesondere für Forschung und Dokumentation, zu einem
+oder mehreren Themen oder Projekten im Zusammenhang mit dem immateriellen Kulturerbe festlegen und erteilen.
 Art. 9
 Gruppe für immaterielles Erbe – Auftrag
 1
@@ -188,29 +190,39 @@ Immaterielles Kulturerbe – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 08.09.2020
+04.03.2022
 
 Berührtes Element
 Erlass
+Art. 8 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.10.2020
 2020_107
+01.02.2022
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 8 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 08.09.2020
+04.03.2022
 
 6
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.10.2020
 2020_107
+01.02.2022
+2022_026

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "480.21"
 title: "Verordnung über das immaterielle Kulturerbe"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191197/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32931"
 format: "pdf"
 ---
 
 480.21
 Ordonnance relative au patrimoine culturel immatériel
-du 08.09.2020 (version entrée en vigueur le 01.10.2020)
+du 08.09.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la Convention de la Conférence générale de l'Organisation des Nations
@@ -122,19 +122,17 @@ Selon la nature, l'importance et la complexité de la demande, le Service peut
 la transmettre au groupe cantonal d'experts et expertes du patrimoine culturel
 immatériel (ci-après: le groupe du patrimoine immatériel) pour que ce dernier
 émette un préavis à l'attention de la Commission cantonale des affaires culturelles (ci-après: la Commission).
-
+Art. 8
+Mandats – Procédure et compétence
+1
+La Direction de la formation et des affaires culturelles (ci-après: la Direction) peut, le cas échéant sur la proposition de la Commission, définir et octroyer un mandat écrit à un tiers, notamment de recherche et documentation,
+sur un ou des thèmes ou projets relatifs au patrimoine culturel immatériel.
 3
 
 480.21
 
 Patrimoine culturel immatériel – O
 
-Art. 8
-Mandats – Procédure et compétence
-1
-La Direction de l'instruction publique, de la culture et du sport (ci-après: la
-Direction) peut, le cas échéant sur la proposition de la Commission, définir et
-octroyer un mandat écrit à un tiers, notamment de recherche et documentation, sur un ou des thèmes ou projets relatifs au patrimoine culturel immatériel.
 Art. 9
 Groupe du patrimoine immatériel – Mission
 1
@@ -169,19 +167,12 @@ Le groupe du patrimoine immatériel s'organise de manière autonome et est
 présidé par un membre désigné par la Direction.
 2
 Le secrétariat du groupe du patrimoine immatériel est assuré par le Service.
-
-4
-
-480.21
-
-Patrimoine culturel immatériel – O
-
+3
 Le groupe du patrimoine immatériel peut délibérer si quatre de ses membres
 au moins, dont le président ou la présidente, sont présents. Les votes ont lieu
 à la majorité. La présidence tranche en cas d'égalité.
-3
 
-5
+4
 
 480.21
 
@@ -192,38 +183,48 @@ Adoption
 Elément touché
 
 08.09.2020
+04.03.2022
 
 Acte
+Art. 8 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.10.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.10.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2020_107
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 8 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 08.09.2020
+04.03.2022
 
-6
+5
 
 2020_107
+2022_026
