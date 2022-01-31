@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "420.11"
 title: "Reglement über die Berufsbildung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.11/versions/6420/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/420.11/versions/7304/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5190"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la formation professionnelle
 
 (RFP)
 
-du 23.03.2010 (version entrée en vigueur le 01.01.2020)
+du 23.03.2010 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 <sup>1</sup> Le Service de la formation professionnelle (ci-après: le Service) peut émettre des directives et des recommandations portant sur l'application des dispositions légales ou sur l'organisation interne des unités administratives et entités compétentes en matière de formation professionnelle.
 
-<sup>2</sup> Le Service élabore à l'intention de la Direction de l'économie et de l'emploi (ci-après: la Direction) les mandats à confier aux prestataires de la formation professionnelle, lesquels doivent être au bénéfice d'un système qualité.
+<sup>2</sup> Le Service élabore à l'intention de la Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: la Direction) les mandats à confier aux prestataires de la formation professionnelle, lesquels doivent être au bénéfice d'un système qualité.
 
 <sup>3</sup> Le Service peut prendre toutes les mesures d'encadrement et d'accompagnement permettant aux personnes en formation d'achever leur formation, notamment en établissant des conventions de suivi ou d'encadrement; il peut déléguer cette compétence en particulier aux écoles professionnelles, écoles de métiers et écoles stages.
 
@@ -591,12 +591,14 @@ Arrête:
 | 07.12.2015 | Art. 43 | modifié | 01.01.2016 | 2015_133 |
 | 03.07.2018 | Art. 60 al. 1 | modifié | 01.08.2018 | 2018_053 |
 | 10.12.2019 | Art. 64a | introduit | 01.01.2020 | 2019_099 |
+| 04.03.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 1 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 43 | modifié | 07.12.2015 | 01.01.2016 | 2015_133 |
 | Art. 60 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 60 al. 1 | modifié | 03.07.2018 | 01.08.2018 | 2018_053 |
