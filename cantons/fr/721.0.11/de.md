@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "721.0.11"
 title: "Reglement über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211666/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/259222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5347"
 format: "pdf"
 ---
 
 721.0.11
 Reglement über den Natur- und Landschaftsschutz (NatR)
-vom 27.05.2014 (Fassung in Kraft getreten am 01.01.2022)
+vom 27.05.2014 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 12. September 2012 über den Natur- und Landschaftsschutz (NatG);
@@ -35,10 +35,9 @@ Massnahmen (Art. 18 NatG).
 Art. 2
 Zuständige Direktion – Besondere Zuständigkeiten
 1
-Die Direktion für Erziehung, Kultur und Sport (EKSD) ist zuständig für die
-beweglichen Naturdenkmäler (Art. 36 und 37 NatG).
+Die Direktion für Bildung und kulturelle Angelegenheiten (BKAD) ist zuständig für die beweglichen Naturdenkmäler (Art. 36 und 37 NatG).
 2
-Die EKSD und die anderen im Bildungswesen tätigen Direktionen fördern
+Die BKAD und die anderen im Bildungswesen tätigen Direktionen fördern
 in den Unterrichtsprogrammen das Bewusstsein für die Bedeutung der Erhaltung der Biodiversität und der Schonung der Landschaft und der Geotope.
 
 1
@@ -53,7 +52,7 @@ Amt für Wald und Natur – Im Allgemeinen
 Das Amt für Wald und Natur (das Amt) ist die für den Natur- und Landschaftsschutz und die Begleitung der Naturpärke zuständige Verwaltungseinheit; es sorgt generell für die Umsetzung der einschlägigen Gesetzgebung
 und erledigt die Aufgaben, die ihm in diesem Reglement und in der Spezialgesetzgebung übertragen werden.
 2
-Es ist der Direktion unterstellt und erledigt für sie die Vor- und Nachberei tung der Geschäfte, für die letztere zuständig ist.
+Es ist der Direktion unterstellt und erledigt für sie die Vor- und Nachbereitung der Geschäfte, für die letztere zuständig ist.
 3
 Es arbeitet eng zusammen mit den anderen in seinem Bereich tätigen Verwaltungseinheiten, insbesondere mit dem Bau- und Raumplanungsamt, Grangeneuve, dem Tiefbauamt, dem Amt für Umwelt und dem Naturhistorischen
 Museum; bei Unklarheiten zu den Kompetenzen gelten die Artikel 18 ff. des
@@ -144,7 +143,10 @@ Die Direktion bezeichnet das Amt oder die Person, das oder die das Sekretariat d
 2
 Im Übrigen gilt das Reglement über die Organisation und die Arbeitsweise
 der Kommissionen des Staates.
-2 BIOTOPSCHUTZ
+2
+
+BIOTOPSCHUTZ
+
 Art. 9
 Kommunale Inventare (Art. 8 Abs. 2 und 9 NatG) – Kriterien
 1
@@ -279,7 +281,8 @@ Art. 13
 
 Massnahmen, die von den Gemeinden getroffenen werden müssen (Art. 14 NatG)
 1
-Das Amt präzisiert in seinen Handlungsanweisungen zuhanden der Gemeinden:
+Das Amt präzisiert in seinen Handlungsanweisungen zuhanden der
+Gemeinden:
 a) die Art und Weise, wie die Gemeinden die in einem kantonalen Nutzungsplan definierten Massnahmen in ihre Ortspläne übernehmen müssen;
 b) die Möglichkeiten der Unterschutzstellung der Objekte von lokaler Bedeutung;
 c) die provisorischen Massnahmen, die getroffen werden müssen, bis die
@@ -333,7 +336,9 @@ des Schutzes
 Der periodische Unterhaltsschnitt fällt nicht unter das gesetzliche Verbot
 der Entfernung von Gehölzen ausserhalb des Waldareals.
 2
-Gemäss den Bestimmungen über den Biotopschutz definieren die Gemeinden innerhalb der Bauzone und im Alpgebiet den Schutz der Gehölze ausserhalb des Waldareals.
+Gemäss den Bestimmungen über den Biotopschutz definieren die
+Gemeinden innerhalb der Bauzone und im Alpgebiet den Schutz der Gehölze
+ausserhalb des Waldareals.
 Art. 18
 Gehölze ausserhalb des Waldareals (Art. 22 NatG) – Ausnahmen
 1
@@ -496,7 +501,10 @@ in den Nachbarkantonen getroffen werden, koordiniert werden.
 
 Natur- und Landschaftsschutz – R
 
-5 BEWEGLICHE NATURDENKMÄLER
+5
+
+BEWEGLICHE NATURDENKMÄLER
+
 Art. 28
 Funde (Art. 36 Abs. 2 NatG)
 1
@@ -515,7 +523,7 @@ Art. 29
 Entscheide
 1
 Für die Entscheide zu beweglichen Naturdenkmälern (Art. 36 Abs. 1 und 3
-und Art. 37 Abs. 1 und 3 NatG) ist die EKSD zuständig.
+und Art. 37 Abs. 1 und 3 NatG) ist die BKAD zuständig.
 2
 Bewilligungen für die Suche und das Sammeln von Fossilien, Gesteinen
 und Mineralien zu Erwerbszwecken präzisieren insbesondere die erlaubten
@@ -526,7 +534,10 @@ b) Die Sammeltätigkeit muss in Einklang mit den Schutzmassnahmen für
 die Biotope, Arten, Geotope und Landschaften stehen.
 c) Sämtliche gefundenen Objekte müssen vor ihrer Kommerzialisierung
 dem Naturhistorischen Museum zur Prüfung vorgelegt werden.
-6 BEWUSSTSEIN FÜR NATURGÜTER
+6
+
+BEWUSSTSEIN FÜR NATURGÜTER
+
 Art. 30
 1
 Das Amt und das Naturhistorische Museum informieren und sensibilisieren
@@ -547,7 +558,10 @@ Sensibilisierungsaufgaben.
 Artikel 2 Abs. 2 bleibt zudem vorbehalten.
 3
 
-7 SUBVENTIONIERUNG UND FINANZIERUNG
+7
+
+SUBVENTIONIERUNG UND FINANZIERUNG
+
 Art. 31
 Allgemeine Regeln für die Subventionierung – Grundsätze
 1
@@ -777,7 +791,7 @@ Art. 45
 Strafbarkeit von bundesrechtlichen Übertretungen (Art. 57 Abs.
 2 NatG)
 1
-Mit einer Busse bis zu 20'000 Franken nach Artikel 24a Bst. b des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Landschaftsschutz wird bestraft, wer ohne die hierfür notwendige Ausnahmebewilligung oder Genehmigung:
+Mit einer Busse bis zu 20'000 Franken nach Artikel 24a Bst. b des Bundes gesetzes vom 1. Juli 1966 über den Natur- und Landschaftsschutz wird bestraft, wer ohne die hierfür notwendige Ausnahmebewilligung oder Genehmigung:
 a) eine mit einem Nutzungsplan, einer Vereinbarung oder einer Verfügung
 verordnete Biotopschutzmassnahme missachtet (Art. 15 ff. NatG);
 b) gegen das Verbot nach Artikel 22 Abs. 1 NatG, Gehölze ausserhalb des
@@ -811,12 +825,14 @@ e)
 
 f)
 
+9
+
 die Suche und das Sammeln von Fossilien, Gesteinen, Mineralien und
 anderen beweglichen Naturdenkmälern zu Erwerbszwecken, ohne im
 Besitz der Bewilligung gemäss Artikel 36 Abs. 1 NatG zu sein;
 die Verletzung von Verboten und Einschränkungen in Naturschutzgebieten (Art. 35 NatG).
+SCHLUSSBESTIMMUNGEN
 
-9 SCHLUSSBESTIMMUNGEN
 Art. 47
 Übergangsrecht – Biotope und Naturschutzgebiete
 1
@@ -973,6 +989,9 @@ Beschluss
 02.04.2019
 02.04.2019
 14.12.2021
+18.03.2022
+18.03.2022
+18.03.2022
 
 Berührtes Element
 Erlass
@@ -990,6 +1009,9 @@ Art. 5
 Art. 6 Abs. 3
 Art. 49 Abs. 1
 Art. 3 Abs. 3
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 29 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -1007,6 +1029,9 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.07.2014
@@ -1024,6 +1049,9 @@ Inkrafttreten
 01.04.2019
 01.04.2019
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2014_052
@@ -1041,10 +1069,15 @@ Quelle (ASF seit 2002)
 2019_023
 2019_023
 2021_186
+2022_032
+2022_032
+2022_032
 
 Inkrafttreten
 01.07.2014
 01.04.2019
+01.02.2022
+01.02.2022
 01.04.2019
 01.04.2019
 01.04.2019
@@ -1056,12 +1089,15 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.02.2022
 01.04.2019
 01.01.2019
 
 Quelle (ASF seit 2002)
 2014_052
 2019_023
+2022_032
+2022_032
 2019_023
 2019_023
 2019_023
@@ -1073,6 +1109,7 @@ Quelle (ASF seit 2002)
 2018_130
 2018_130
 2018_130
+2022_032
 2019_023
 2018_130
 
@@ -1080,6 +1117,8 @@ Quelle (ASF seit 2002)
 Berührtes Element
 Erlass
 Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 3
 Art. 3 Abs. 1
 Art. 3 Abs. 3
@@ -1091,12 +1130,15 @@ Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 29 Abs. 1
 Art. 49 Abs. 1
 Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1108,12 +1150,15 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 Inhalt geändert
 
 Beschluss
 27.05.2014
 02.04.2019
+18.03.2022
+18.03.2022
 02.04.2019
 02.04.2019
 02.04.2019
@@ -1125,6 +1170,7 @@ Beschluss
 18.12.2018
 18.12.2018
 18.12.2018
+18.03.2022
 02.04.2019
 18.12.2018
 
@@ -1139,9 +1185,9 @@ Biotope von kantonaler Bedeutung (Art. 11)
 Die Biotope von kantonaler Bedeutung werden anhand der nachfolgenden,
 nach Biotopkategorie eingeteilten Listen bezeichnet. Die Umschreibung der
 Objekte, die getrennt veröffentlicht wird, ist Bestandteil dieser Verordnung.
-Sie ist online zugänglich 1) und kann beim Amt für Natur und Landschaft
+Sie ist online zugänglich 1) und kann beim Amt für Wald und Natur
 eingesehen werden.
-1) www.fr.ch > Energie, Landwirtschaft und Umwelt > Fauna und Biodiversität
+1) Inventar der Biotope von kantonaler Bedeutung
 
 1.1 Liste der Flachmoore von kantonaler Bedeutung
 Objekt
@@ -1247,6 +1293,7 @@ Plaffeien
 Kloster
 
 Plaffeien
+
 1
 
 721.0.11
@@ -1511,7 +1558,7 @@ Châtel-Saint-Denis
 
 102-013
 
-La Joux-Verte-Dessous
+La Joux-VerteDessous
 
 Châtel-Saint-Denis
 
@@ -1562,13 +1609,6 @@ La Verrerie
 Joux-à-Britze
 
 Sâles
-
-114-035
-
-Niremont FM2 et FM3
-
-Semsales
-
 3
 
 721.0.11
@@ -1579,6 +1619,12 @@ Objekt
 Name
 
 Gemeinde(n)
+
+114-035
+
+Niremont FM2 et FM3
+
+Semsales
 
 114-034
 
@@ -1844,19 +1890,13 @@ Bas-Intyamon
 
 FR46
 
-Les Merlas, Lile-Marie
+Les Merlas, LileMarie
 
 Bas-Intyamon
 
 FR45
 
-Porcheresse-des-Goilles
-
-Bas-Intyamon
-
-FR47
-
-Les Merlas, chalet
+Porcheresse-desGoilles
 
 Bas-Intyamon
 
@@ -1870,6 +1910,12 @@ Objekt
 Name
 
 Gemeinde(n)
+
+FR47
+
+Les Merlas, chalet
+
+Bas-Intyamon
 
 FR44
 
@@ -2039,11 +2085,6 @@ Frejima-Derrey
 
 Val-de-Charmey
 
-FR37
-
-Tissiniva
-
-Val-de-Charmey
 6
 
 721.0.11
@@ -2054,6 +2095,12 @@ Objekt
 Name
 
 Gemeinde(n)
+
+FR37
+
+Tissiniva
+
+Val-de-Charmey
 
 SEEBEZIRK
 FR522
@@ -2199,14 +2246,7 @@ FR250
 
 Pra-Puri
 
-Vuisternens-devant-Romont
-
-FR569
-
-La Place
-
-Vuisternens-devant-Romont
-
+Vuisternens-devantRomont
 7
 
 721.0.11
@@ -2217,6 +2257,12 @@ Objekt
 Name
 
 Gemeinde(n)
+
+FR569
+
+La Place
+
+Vuisternens-devantRomont
 
 BROYEBEZIRK
 FR603
@@ -2352,18 +2398,13 @@ Notre-Dame-duNiremont
 
 Semsales
 
-Name
-
-Gemeinde(n)
-
-B) Wanderobjekte
-Objekt
-
 8
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
+
+B) Wanderobjekte
 Objekt
 
 Name
@@ -2505,6 +2546,17 @@ La Deléje
 
 Bas-Intyamon
 
+9
+
+721.0.11
+
+Natur- und Landschaftsschutz – R
+Objekt
+
+Name
+
+Gemeinde(n)
+
 FR29
 
 Fin-du-Chêne
@@ -2516,16 +2568,6 @@ FR592
 Corberettes
 
 Corbières
-9
-
-721.0.11
-
-Natur- und Landschaftsschutz – R
-Objekt
-
-Name
-
-Gemeinde(n)
 
 FR50
 
@@ -2650,18 +2692,13 @@ Les Combettes
 
 Vallon
 
-1.3 Liste der Auengebiete von kantonaler Bedeutung
-Objekt
-
-Name
-
-Gemeinde(n)
-
 10
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
+
+1.3 Liste der Auengebiete von kantonaler Bedeutung
 Objekt
 
 Name
@@ -2673,7 +2710,8 @@ SAANEBEZIRK
 
 Les Auges
 
-Hauterive, Matran, Neyruz
+Hauterive, Matran,
+Neyruz
 
 GLANEBEZIRK
 20505
@@ -3107,7 +3145,7 @@ Belmont-Broye
 
 8
 
-Arzilier, Côte-de-Russy
+Arzilier, Côte-deRussy
 
 Belmont-Broye
 
@@ -3317,7 +3355,6 @@ Arbeitsaufwand
 
 Gegen
 Nutzungsaufgabe 6
-
 )
 
 Spezialmassnahme
@@ -3325,34 +3362,31 @@ n 7)
 
 Von Fall zu Fall zu bestimmen
 
-1) Flora: 5 Kategorien. Der Zuschlag ist beschränkt auf 700 Franken/ha. Fünf
+1) Flora: 5 Kategorien. Der Zuschlag ist beschränkt auf 700 Franken/ha. Fünf Stufen
 
-Stufen je nach Anzahl Arten, ihrer Seltenheit (Indikatorarten, Arten der Roten
+je nach Anzahl Arten, ihrer Seltenheit (Indikatorarten, Arten der Roten Liste usw.),
 1
 
 721.0.11
 
 Natur- und Landschaftsschutz – R
 
-Liste usw.), ihrer Bedeutung (national oder kantonal) und dem Grad der
-Bedrohung: 0 Franken; 100 Franken; 250 Franken; 500 Franken; 700 Franken.
-Einzig sehr artenreiche und stark bedrohte Flächen von nationaler Bedeutung
-können den Maximalbeitrag erreichen.
+ihrer Bedeutung (national oder kantonal) und dem Grad der Bedrohung: 0 Franken;
+100 Franken; 250 Franken; 500 Franken; 700 Franken. Einzig sehr artenreiche und
+stark bedrohte Flächen von nationaler Bedeutung können den Maximalbeitrag
+erreichen.
 2) Die Strukturen für die Fauna umfassen Hecken, Gebüsche, stufige Waldränder,
 
-Gräben, Gewässer, Trockenmauern, Lesesteinhaufen usw. Eine Fläche mit
-einigen wenigen Strukturen erhält einen Beitrag von 50 Franken/ha. Eine sehr
+Gräben, Gewässer, Trockenmauern, Lesesteinhaufen usw. Eine Fläche mit einigen
+wenigen Strukturen erhält einen Beitrag von 50 Franken/ha. Eine sehr
 strukturreiche Fläche mit speziellen Lebensräumen für Zielarten erhält 100
 Franken/ha. Weiden erhalten keine Beiträge, da sie gemäss den Bestimmungen
 über die Direktzahlungen sowieso derartige Strukturen aufweisen müssen.
+3) Vorgeschriebener Schnittzeitpunkt: keine Beiträge für entlegene Heuwiesen und
 
-3) Vorgeschriebener Schnittzeitpunkt: keine Beiträge für entlegene Heuwiesen
-
-und vor dem 1. September geschnittene Feuchtwiesen. Trockenwiesen, die mind.
-15 Tage nach dem Termin gemäss Direktzahlungsverordnung gemäht werden: 0–
-200 Franken/ha. Nach dem 1. September gemähte Streueflächen: 0–400
-Franken/ha.
-
+vor dem 1. September geschnittene Feuchtwiesen. Trockenwiesen, die mind. 15
+Tage nach dem Termin gemäss Direktzahlungsverordnung gemäht werden: 0–200
+Franken/ha. Nach dem 1. September gemähte Streueflächen: 0–400 Franken/ha.
 4) Entspricht
 
 dem Mehraufwand infolge der Vernässung der Parzelle (z. B.
@@ -3366,14 +3400,12 @@ Bedingungen wie sehr steinigem Grund, Präsenz von Felsbändern, speziellen
 Parzellenformen oder sehr schwierigen topographischen Bedingungen, die viel
 Handarbeit erfordern (max. 400 Franken). Die Zuschläge ergeben insgesamt
 maximal 800 Franken/ha.
-
 6) Massnahme gegen die Nutzungsaufgabe: für verbuschte Flächen mit potentiell
 
 reichhaltiger Flora. Das Amt entscheidet, auf welchen Flächen eine Intervention
-(mechanische Entbuschung oder gezielte Beweidung mit Ziegen) nötig ist.
-Priorität haben Flächen von nationaler Bedeutung. Abschluss von
-Vereinbarungen von Fall zu Fall.
-
+(mechanische Entbuschung oder gezielte Beweidung mit Ziegen) nötig ist. Priorität
+haben Flächen von nationaler Bedeutung. Abschluss von Vereinbarungen von Fall
+zu Fall.
 7) Spezialmassnahmen: die Erhaltung spezieller Arten (sowohl Fauna wie Flora)
 
 erfordert manchmal Massnahmen, die nicht zum Vornherein festgelegt werden
