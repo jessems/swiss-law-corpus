@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.16"
 title: "Verordnung über die Gebühren und Beiträge von Studierenden an der Fachhochschule Westschweiz//Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/5211/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.16/versions/7308/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6679"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant les taxes et les contributions dues par les étudiants et étudiantes immatriculés à la Haute Ecole spécialisée de Suisse occidentale//Fribourg
 
-du 19.12.2017 (version entrée en vigueur le 01.01.2018)
+du 19.12.2017 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -141,7 +141,7 @@ Arrête:
 
 ###### Art. 13
 
-<sup>1</sup> La Direction de l'économie et de l'emploi peut accorder, sur requête motivée et sur le préavis de la direction de la haute école concernée, une exemption des taxes.
+<sup>1</sup> La Direction de l'économie, de l'emploi et de la formation professionnelle peut accorder, sur requête motivée et sur le préavis de la direction de la haute école concernée, une exemption des taxes.
 
 ###### Art. 14
 
@@ -227,9 +227,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 19.12.2017 | Acte | acte de base | 01.01.2018 | 2017_122 |
+| 04.03.2022 | Art. 13 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 19.12.2017 | 01.01.2018 | 2017_122 |
+| Art. 13 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
