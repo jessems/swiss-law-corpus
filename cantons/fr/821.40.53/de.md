@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211632/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.53
 Verordnung zur Unterstützung der Wiederankurbelung des
 lokalen Handels
-vom 16.11.2020 (Fassung in Kraft getreten am 01.01.2022)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie;
@@ -58,8 +58,8 @@ Dieser Betrag deckt die Kosten des staatlichen Beitrags an die Gutscheine sowie 
 Für die Weiterentwicklung der Online-Plattform wird ab dem 1. Januar
 2022 ein zusätzlicher einmaliger Betrag von 160'000 Franken bereitgestellt.
 Er wird dem Betrag von 1'000'000 Franken entnommen, der ursprünglich für
-die Massnahme Nr.° 21 des Wiederankurbelungsplans vorgesehen war. Die
-Direktion der Institutionen und der Land- und Forstwirtschaft und die Volkswirtschaftsdirektion entscheiden über die Art der Unterstützung.
+die Massnahme Nr. 21 des Wiederankurbelungsplans vorgesehen war. Die
+Direktion der Institutionen und der Land- und Forstwirtschaft und die Volkswirtschafts- und Berufsbildungsdirektion entscheiden über die Art der Unterstützung.
 3
 Die erwähnten Beträge sind Teil der Massnahme zur Unterstützung der
 Wiederaufnahme von touristischen Veranstaltungen und des lokalen Handels
@@ -79,7 +79,6 @@ für die Registrierung auf der Online-Plattform nicht erfüllen.
 3
 Die Wirtschaftsförderung Kanton Freiburg (die WIF) entscheidet darüber,
 welche Geschäfte und Dienstleistungsanbieter Anrecht auf staatliche Förderung haben.
-
 2
 
 COVID-19, Unterstützung der Wiederankurbelung des lokalen Handels – V
@@ -159,6 +158,7 @@ Beschluss
 20.04.2021
 20.04.2021
 14.12.2021
+01.04.2022
 
 Berührtes Element
 Erlass
@@ -166,6 +166,7 @@ Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 8 Abs. 1
 Art. 6 Abs. 2
+Art. 2 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -173,6 +174,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 
 Inkrafttreten
 24.11.2020
@@ -180,6 +182,7 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.01.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_158
@@ -187,9 +190,11 @@ Quelle (ASF seit 2002)
 2021_047
 2021_047
 2021_186
+2022_045
 
 Inkrafttreten
 24.11.2020
+01.02.2022
 01.05.2021
 01.05.2021
 01.01.2022
@@ -197,6 +202,7 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2020_158
+2022_045
 2021_047
 2021_047
 2021_186
@@ -205,6 +211,7 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 2
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 6 Abs. 2
@@ -213,12 +220,14 @@ Art. 8 Abs. 1
 Änderungstyp
 Grunderlass
 geändert
+geändert
 aufgehoben
 geändert
 geändert
 
 Beschluss
 16.11.2020
+01.04.2022
 20.04.2021
 20.04.2021
 14.12.2021

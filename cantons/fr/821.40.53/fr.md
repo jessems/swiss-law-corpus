@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211632/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215231/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
 
 821.40.53
 Ordonnance pour le soutien à la relance du commerce local
-du 16.11.2020 (version entrée en vigueur le 01.01.2022)
+du 16.11.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 octobre 2020 approuvant les mesures urgentes du Conseil
@@ -62,8 +62,7 @@ gestion et d'exploitation de la plate-forme en ligne.
 2
 Un montant complémentaire unique de 160'000 francs est alloué pour le développement de la plate-forme en ligne dès le 1 er janvier 2022. Il est prélevé
 sur le montant de 1'000'000 de francs qui était prévu initialement pour la mesure Nº 21 du plan de relance. La Direction des institutions, de l'agriculture et
-des forêts et la Direction de l'économie et de l'emploi décident du mode de
-soutien.
+des forêts et la Direction de l'économie, de l'emploi et de la formation professionnelle décident du mode de soutien.
 3
 Les montants précités font partie de la mesure soutenant la relance des manifestations touristiques et le commerce local (art. 3 al. 3 du décret du 13 octobre 2020 concernant le plan de relance).
 Art. 3
@@ -153,18 +152,21 @@ Elément touché
 20.04.2021
 20.04.2021
 14.12.2021
+01.04.2022
 
 Acte
 Art. 5 al. 1
 Art. 5 al. 3
 Art. 8 al. 1
 Art. 6 al. 2
+Art. 2 al. 2
 
 Type de
 modification
 acte de base
 modifié
 abrogé
+modifié
 modifié
 modifié
 
@@ -175,12 +177,14 @@ vigueur
 01.05.2021
 01.05.2021
 01.01.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.11.2020
+01.02.2022
 01.05.2021
 01.05.2021
 01.01.2022
@@ -193,10 +197,12 @@ Source (ROF depuis 2002)
 2021_047
 2021_047
 2021_186
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 2
 Art. 5 al. 1
 Art. 5 al. 3
 Art. 6 al. 2
@@ -206,12 +212,14 @@ Type de
 modification
 acte de base
 modifié
+modifié
 abrogé
 modifié
 modifié
 
 Adoption
 16.11.2020
+01.04.2022
 20.04.2021
 20.04.2021
 14.12.2021
@@ -220,6 +228,7 @@ Adoption
 4
 
 2020_158
+2022_045
 2021_047
 2021_047
 2021_186
