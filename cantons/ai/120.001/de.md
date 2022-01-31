@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2021-12-11"
-source: "https://www.lexfind.ch/tolv/211107/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 11. Dezember 2021)
+vom 14. April 2020 (Stand 1. Februar 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -107,17 +107,7 @@ Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
 Kanton Appenzell Innerrhoden
 Art. 5c *
 
-120.001
-
-Pflichten bei positivem Testergebnis
-
-Wer positiv auf eine Infektion mi dem Coronavirus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden
-vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation. *
-1
-
-Die benachrichtigte Person begibt sich unverzüglich in Quarantäne und
-lässt sich testen, wenn Symptome auftreten.
-2
+*
 
 Art. 6 *
 
@@ -130,6 +120,8 @@ Art. 7 *
 Art. 8
 
 Wirtschaft
+
+120.001
 
 Aus dem Fonds für die Wirtschaftsförderung können zinslose Darlehen
 ausgerichtet werden an strukturell gesunde Unternehmen mit Sitz im
@@ -161,19 +153,22 @@ Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein
 weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. *
 1a
 
-3
+Für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022 steht ein
+weiterer Betrag aus dem Swisslos-Fonds von Fr. 100'000.-- zur Verfügung.
+Die Entschädigungen und Projekte müssen bis spätestens Ende 2023 abgerechnet sein. *
+1b
 
-120.001
-
-Kanton Appenzell Innerrhoden
-
-Die Leistung von Unterstützungsbeiträgen richtet sich nach den mit dem
-Bund abgeschlossenen Leistungsvereinbarungen. *
+Die Leistungen richten sich nach den mit dem Bund abgeschlossenen Leistungsvereinbarungen. *
 2
 
 Art. 9a *
 
 …*
+3
+
+120.001
+
+Kanton Appenzell Innerrhoden
 
 Art. 9b *
 
@@ -217,7 +212,6 @@ d)
 e)
 f)
 g)
-4
 
 Kinder vor ihrem 12. Geburtstag;
 Personen mit einem Nachweis, dass sie aus besonderen Gründen,
@@ -229,16 +223,17 @@ Gäste für die Zeit, während welcher sie Speisen und Getränke konsumieren;
 Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
 Personen an privaten Veranstaltungen.
 
-Kanton Appenzell Innerrhoden
-
-120.001
-
 Art. 10b * Maskenpflicht im öffentlicher Verkehr und in Fussgängerbereichen
 In den Warte- und Zugangsbereichen des öffentlichen Verkehrs sowie in
 belebten Fussgängerbereichen von Dorfkernen gilt eine Maskenpflicht.
 1
 
+4
+
+Kanton Appenzell Innerrhoden
 2
+
+120.001
 
 Von der Pflicht nach Abs. 1 sind ausgenommen:
 
@@ -288,21 +283,18 @@ Der Testnachweis kann mittels gepoolter Speichel-PCR-Tests im Betrieb
 erbracht werden.
 2
 
-5
-
-120.001
-
-Kanton Appenzell Innerrhoden
-
 Bei beruflichen Tätigkeiten mit direktem Kontakt zu anderen Personen tragen die Mitarbeitenden eine Maske.
 3
 
 Art. 11 *
 
 …
+5
 
+120.001
 Art. 12
 
+Kanton Appenzell Innerrhoden
 Inkrafttreten
 
 Dieser Beschluss tritt am 14. April 2020 in Kraft; Art. 2 Abs. 4, Art. 5 und
@@ -802,6 +794,56 @@ geändert
 
 2021-40
 
+18.01.2022
+
+01.02.2022
+
+Art. 5c
+
+Titel geändert
+
+2022-4
+
+18.01.2022
+
+01.02.2022
+
+Art. 5c Abs. 1
+
+geändert
+
+2022-4
+
+18.01.2022
+
+01.02.2022
+
+Art. 5c Abs. 2
+
+geändert
+
+2022-4
+
+18.01.2022
+
+01.02.2022
+
+Art. 9 Abs. 1b
+
+eingefügt
+
+2022-4
+
+18.01.2022
+
+01.02.2022
+
+Art. 9 Abs. 2
+
+geändert
+
+2022-4
+
 8
 
 120.001
@@ -959,6 +1001,16 @@ eingefügt
 
 2020-48
 
+Art. 5c
+
+18.01.2022
+
+01.02.2022
+
+Titel geändert
+
+2022-4
+
 Art. 5c Abs. 1
 
 30.11.2021
@@ -968,6 +1020,26 @@ Art. 5c Abs. 1
 geändert
 
 2021-39
+
+Art. 5c Abs. 1
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+2022-4
+
+Art. 5c Abs. 2
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+2022-4
 
 Art. 6
 
@@ -1009,6 +1081,16 @@ eingefügt
 
 2020-34
 
+Art. 9 Abs. 1b
+
+18.01.2022
+
+01.02.2022
+
+eingefügt
+
+2022-4
+
 Art. 9 Abs. 2
 
 20.10.2020
@@ -1018,6 +1100,16 @@ Art. 9 Abs. 2
 geändert
 
 2020-34
+
+Art. 9 Abs. 2
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+2022-4
 
 Art. 9a
 
@@ -1079,6 +1171,22 @@ aufgehoben
 
 2020-34
 
+9
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 9a Abs. 4
 
 20.10.2020
@@ -1128,22 +1236,6 @@ Art. 9c
 aufgehoben
 
 2020-48
-
-9
-
-120.001
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 9c Abs. 1
 
