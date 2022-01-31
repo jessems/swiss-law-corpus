@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "fr"
-version: "2012-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.12/versions/6365/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.12/versions/7318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant les examens au Conservatoire
 
-du 05.04.2005 (version entrée en vigueur le 01.09.2012)
+du 05.04.2005 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 2 Dispositions techniques
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport (ci-après: la DICS) peut édicter des dispositions techniques complémentaires, en particulier sur le programme des examens.
+<sup>1</sup> La Direction de la formation et des affaires culturelles (ci-après: la DFAC) peut édicter des dispositions techniques complémentaires, en particulier sur le programme des examens.
 
 ###### Art. 3 Dispositions concernant l'examinateur ou l'examinatrice et les jurys – Récusation de l'examinateur ou de l'examinatrice
 
@@ -248,29 +248,29 @@ Arrête:
 
 <sup>1</sup> L'échec à un examen de passage peut faire l'objet d'une réclamation écrite et motivée à l'examinateur ou à l'examinatrice, dans les dix jours dès la communication écrite du résultat.
 
-###### Art. 53 Voies de droit en matière d'examen de passage – Recours à la DICS
+###### Art. 53 Voies de droit en matière d'examen de passage – Recours à la DFAC
 
-<sup>1</sup> La nouvelle décision de l'examinateur ou de l'examinatrice peut faire l'objet d'un recours à la DICS, dans les trente jours dès sa communication.
+<sup>1</sup> La nouvelle décision de l'examinateur ou de l'examinatrice peut faire l'objet d'un recours à la DFAC, dans les trente jours dès sa communication.
 
 <sup>2</sup> …
 
 ###### Art. 54 Voies de droit en matière d'examen de passage – Recours au Tribunal cantonal
 
-<sup>1</sup> La décision de la DICS peut faire l'objet d'un recours auprès du Tribunal cantonal. Les dispositions du code de procédure et de juridiction administrative sont applicables.
+<sup>1</sup> La décision de la DFAC peut faire l'objet d'un recours auprès du Tribunal cantonal. Les dispositions du code de procédure et de juridiction administrative sont applicables.
 
 ###### Art. 55 Voies de droit en matière d'autres examens – Réclamation
 
 <sup>1</sup> L'échec à un examen et l'exclusion de la session peuvent faire l'objet d'une réclamation écrite et motivée au jury, dans les dix jours dès la communication des résultats.
 
-###### Art. 56 Voies de droit en matière d'autres examens – Recours à la DICS
+###### Art. 56 Voies de droit en matière d'autres examens – Recours à la DFAC
 
-<sup>1</sup> La nouvelle décision du jury peut faire l'objet d'un recours à la DICS, dans les trente jours dès sa communication.
+<sup>1</sup> La nouvelle décision du jury peut faire l'objet d'un recours à la DFAC, dans les trente jours dès sa communication.
 
-<sup>2</sup> La DICS se prononce sur la décision du jury sous l'angle du respect des règles d'organisation ou de procédure et de l'interdiction de l'arbitraire.
+<sup>2</sup> La DFAC se prononce sur la décision du jury sous l'angle du respect des règles d'organisation ou de procédure et de l'interdiction de l'arbitraire.
 
 ###### Art. 57 Voies de droit en matière d'autres examens – Recours au Tribunal cantonal
 
-<sup>1</sup> La décision de la DICS peut faire l'objet d'un recours auprès du Tribunal cantonal. Les dispositions du code de procédure et de juridiction administrative sont applicables.
+<sup>1</sup> La décision de la DFAC peut faire l'objet d'un recours auprès du Tribunal cantonal. Les dispositions du code de procédure et de juridiction administrative sont applicables.
 
 ###### Art. 57a Dispositions transitoires
 
@@ -328,6 +328,14 @@ Arrête:
 | 21.08.2012 | Art. 27 | abrogé | 01.09.2012 | 2012_064 |
 | 21.08.2012 | Art. 28 | abrogé | 01.09.2012 | 2012_064 |
 | 21.08.2012 | Art. 29 | abrogé | 01.09.2012 | 2012_064 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 53 | titre modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 53 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 54 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 56 | titre modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 56 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 56 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 57 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -336,6 +344,7 @@ Arrête:
 | Acte | acte de base | 05.04.2005 | 01.05.2005 | 2005_038 |
 | Art. 1 | modifié | 19.09.2006 | 01.09.2006 | 2006_094 |
 | Art. 1 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Section 2 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 9 | modifié | 18.08.2009 | 01.09.2009 | 2009_087 |
@@ -365,7 +374,14 @@ Arrête:
 | Section 3.2 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 36–51 | abrogé | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 53 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 53 | titre modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 53 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 54 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 54 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 56 | modifié | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 56 | titre modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 56 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 56 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 57 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 57 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 57a | introduit | 18.08.2009 | 01.09.2009 | 2009_087 |
