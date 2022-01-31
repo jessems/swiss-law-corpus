@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220101-de-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220201/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren des Bundesamtes <br>für Lebensmittelsicherhei
 
 (Gebührenverordnung BLV)**<sup>[^1]</sup>**
 
-vom 30. Oktober 1985 (Stand am 1. Januar 2022)
+vom 30. Oktober 1985 (Stand am 1. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -232,27 +232,28 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 
 <sup>3</sup> Es erhebt für das Ausstellen des Fähigkeitszeugnisses nach bestandener Prüfung eine Gebühr von 50 Franken.
 
-## 9. Abschnitt:[^67] Benutzung des Informationssystems E-Tierversuche
+## 9. Abschnitt:[^67] Benutzung des Informationssystems Animex-ch[^68]
 
 ###### Art. 24b
 
-<sup>1</sup> Das BLV erhebt für die Benutzung des Informationssystems E-Tierversuche von den Kantonen folgende Gebühren:
+<sup>1</sup> Das BLV erhebt für die Benutzung des Informationssystems Animex-ch von den Kantonen folgende Gebühren:
 
 |  | Fr. |
 |---|---|
 | a. Abwicklung von Bewilligungen für Tierversuche oder <br>Versuchstierhaltungen, einschliesslich Berichte | <br>200.– bis 300.– |
 | b. Abwicklung von Bewilligungen für die Ergänzung eines Tierversuchs oder einer Versuchstierhaltung | <br>60.– bis 80.– |
 | c. Abwicklung von Entscheiden zu belasteten Linien und Stämmen (Art. 127 TSchV) | <br>200.– bis 300.– |
+| [tab] |  |
 | d. Abwicklung von Ergänzungen zu Entscheiden zu belasteten Linien und Stämmen (Art. 127 TSchV) | <br>60.– bis 80.– |
 | e. jährlich für die Akkreditierung einer Person einschliesslich des fortlaufenden Managements der Aus-, Weiter- und Fortbildung | <br><br>60.– bis 80.– |
 
-<sup>2</sup> Übernimmt das BLV die Aufgaben eines Kantons, der selbst nicht mit dem Informationssystem E-Tierversuche arbeitet, so beträgt die Gebühr das Zweifache des Betrages nach Absatz 1.
+<sup>2</sup> Übernimmt das BLV die Aufgaben eines Kantons, der selbst nicht mit dem Informationssystem Animex-ch arbeitet, so beträgt die Gebühr das Zweifache des Betrages nach Absatz 1.
 
-## 10. Abschnitt:[^68] Zulassung von Pflanzenschutzmitteln
+## 10. Abschnitt:[^69] Zulassung von Pflanzenschutzmitteln
 
 ###### Art. 24c
 
-Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^69]</sup> (PSMV) folgende Gebühren:
+Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^70]</sup> (PSMV) folgende Gebühren:
 
 |  | Fr. |
 |---|---|
@@ -273,12 +274,12 @@ Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmit
 
 Es werden aufgehoben:
 
-- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^70];
-- 2. der Gebührentarif vom 1. April 1972[^71] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^71];
+- 2. der Gebührentarif vom 1. April 1972[^72] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 ###### Art. 26 Übergangsbestimmung
 
-Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^72].
+Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^73].
 
 ###### Art. 27 Inkrafttreten
 
@@ -309,7 +310,7 @@ Anhang
 [^21]: SR 172.041.1
 [^22]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
 [^23]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2709).
-[^24]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff. 7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371 Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6, 2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
+[^24]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 Ziff. III; 1973 644; 1974 1857 Anhang Ziff. 7; 1980 1793 Ziff. I 1; 1992 1670 Ziff. III; 1994 1634 Ziff. I 3; 1995 1816; 1996 3371 Anhang 2 Ziff. 2; 1997 2465 Anhang Ziff. 13; 2000 1300 Art. 92, 1891 Ziff. VI 6; 2002 248 Ziff. I 1 Art. 41; 2004 4763 Anhang Ziff. II 1; 2006 2197 Anhang Ziff. 50. AS 2007 1411 Art. 131 Abs. 1]. Siehe heute: das Zollgesetz vom 18. März 2005 (SR 631.0).
 [^25]: Aufgehoben durch Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Aug. 2006 (AS 2006 2709).
 [^26]: Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
 [^27]: Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
@@ -353,8 +354,9 @@ Anhang
 [^65]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
 [^66]: Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
 [^67]: Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012 (AS 2010 3953).
-[^68]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^69]: SR 916.161
-[^70]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
-[^71]: [AS 1972 783]
-[^72]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^68]: Ausdruck gemäss Ziff. III 2 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^69]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^70]: SR 916.161
+[^71]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^72]: [AS 1972 783]
+[^73]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
