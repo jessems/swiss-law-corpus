@@ -3,69 +3,56 @@ jurisdiction: "FR"
 number: "780.32"
 title: "Verordnung über die Änderungen des kantonalen Verkehrsplans"
 lang: "de"
-version: "2014-04-01"
-source: "https://www.lexfind.ch/tolv/31893/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.32/versions/7362/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6553"
-format: "pdf"
+format: "lexwork"
 ---
 
 780.32
-Verordnung über die Änderungen des kantonalen
-Verkehrsplans
-vom 04.02.2014 (Fassung in Kraft getreten am 01.04.2014)
+
+Verordnung über die Änderungen des kantonalen Verkehrsplans
+
+vom 04.02.2014 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Verkehrsgesetz vom 20. September 1994;
+
 gestützt auf die Verordnung vom 28. März 2006 über den kantonalen Verkehrsplan;
-gestützt auf den Bericht 2013-DAEC-23 des Staatsrats an den Grossen Rat
-über die Änderungen des kantonalen Richtplans im Zusammenhang mit der
-Änderungen des kantonalen Verkehrsplans;
+
+gestützt auf den Bericht 2013-DAEC-23 des Staatsrats an den Grossen Rat über die Änderungen des kantonalen Richtplans im Zusammenhang mit der Änderungen des kantonalen Verkehrsplans;
+
 auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
-Art. 1
-1
-Die Änderungen des kantonalen Verkehrsplans werden verabschiedet.
-Art. 2
-1
-Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug die ser Verordnung beauftragt.
-2
-Das Amt für Mobilität ist für die Verwaltung und die Nachführung des
-kantonalen Verkehrsplans zuständig. Er wird vom selben Amt aufbewahrt,
-bei welchem er eingesehen werden kann.
-Art. 3
-1
-Diese Verordnung tritt am 1. April 2014 in Kraft.
 
-1
+###### Art. 1
 
-780.32
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-04.02.2014
+<sup>1</sup> Die Änderungen des kantonalen Verkehrsplans werden verabschiedet.
 
-Berührtes Element
-Erlass
+###### Art. 2
 
-Änderungstyp
-Grunderlass
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt wird mit dem Vollzug dieser Verordnung beauftragt.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.04.2014
+<sup>2</sup> Das Amt für Mobilität ist für die Verwaltung und die Nachführung des kantonalen Verkehrsplans zuständig. Er wird vom selben Amt aufbewahrt, bei welchem er eingesehen werden kann.
+
+###### Art. 3
+
+<sup>1</sup> Diese Verordnung tritt am 1. April 2014 in Kraft.
+
 2014_012
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 04.02.2014 | Erlass | Grunderlass | 01.04.2014 | 2014_012 |
+| 18.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
-Beschluss
-04.02.2014
+# Änderungstabelle – Nach Artikel
 
-2
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.04.2014
-2014_012
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 04.02.2014 | 01.04.2014 | 2014_012 |
+| Art. 2 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
