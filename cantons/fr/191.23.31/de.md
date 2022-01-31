@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "191.23.31"
 title: "Beschluss über die Errichtung der Stiftung Altenryf"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.23.31/versions/5112/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/191.23.31/versions/7251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5595"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Errichtung der Stiftung Altenryf
 
-vom 27.12.1966 (Fassung in Kraft getreten am 01.01.2003)
+vom 27.12.1966 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### Art. 9
 
-<sup>1</sup> Der Stiftungsrat erstellt das Ausführungsprogramm der auf mehrere Jahre zu verteilenden Renovationsarbeiten und unterbreitet dieses mit Kostenvoranschlag der Raumplanungs-, Umwelt- und Baudirektion (die Direktion.
+<sup>1</sup> Der Stiftungsrat erstellt das Ausführungsprogramm der auf mehrere Jahre zu verteilenden Renovationsarbeiten und unterbreitet dieses mit Kostenvoranschlag der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion).
 
 <sup>2</sup> Er unterbreitet der Direktion in regelmässigen Abständen den Voranschlag für die Wiederaufbau-, Renovations- und die grösseren Reparaturarbeiten zur Genehmigung.
 
@@ -122,6 +122,7 @@ beschliesst:
 | 27.12.1966 | Erlass | Grunderlass | 27.12.1966 | - |
 | 14.11.2002 | Art. 9 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | geändert | 01.01.2003 | 2002_120 |
+| 18.02.2022 | Art. 9 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -129,6 +130,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 27.12.1966 | 27.12.1966 | - |
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 9 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 
 [^1]: Die Bestimmungen, welche die der Stiftung übertragenen Liegenschaften aufzählen, sind hier nicht wiedergegeben.
