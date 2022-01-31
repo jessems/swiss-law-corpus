@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.42"
 title: "Reglement über die Beförderung im gemeinsamen 1. Ausbildungsjahr der Hauspflegerinnen und Hauspfleger, der Fachangestellten Gesundheit und der Hauswirtschafterinnen und Hauswirtschafter"
 lang: "de"
-version: "2003-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/823.42/versions/5549/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/823.42/versions/7421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5419"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Beförderung im gemeinsamen 1. Ausbildungsjahr der Hauspflegerinnen und Hauspfleger, der Fachangestellten Gesundheit und der Hauswirtschafterinnen und Hauswirtschafter
 
-vom 03.06.2003 (Fassung in Kraft getreten am 03.06.2003)
+vom 03.06.2003 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -123,7 +123,7 @@ beschliesst:
 
 <sup>1</sup> Jeder Entscheid, der gegen eine auszubildende Person getroffen wurde, kann innert 10 Tagen nach dessen Mitteilung bei der Direktion des Ausbildungsortes, dem die auszubildende Person administrativ zugeordnet ist, mit Einsprache angefochten werden.
 
-<sup>2</sup> Gegen jeden Einspracheentscheid kann innert 10 Tagen nach dessen Mitteilung entweder bei der Direktion für Erziehung, Kultur und Sport oder bei der Direktion der Institutionen und der Land- und Forstwirtschaft Beschwerde eingereicht werden.
+<sup>2</sup> Gegen jeden Einspracheentscheid kann innert 10 Tagen nach dessen Mitteilung entweder bei der Direktion für Bildung und kulturelle Angelegenheiten oder bei der Direktion der Institutionen und der Land- und Forstwirtschaft Beschwerde eingereicht werden.
 
 # 7 Inkrafttreten
 
@@ -138,9 +138,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 03.06.2003 | Erlass | Grunderlass | 03.06.2003 | 2003_101 |
+| 01.04.2022 | Art. 8 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.06.2003 | 03.06.2003 | 2003_101 |
+| Art. 8 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
