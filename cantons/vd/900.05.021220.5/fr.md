@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "900.05.021220.5"
 title: "ARRÊTÉ sur les mesures économiques destinées à lutter contre les effets du coronavirus (COVID-19) par un soutien aux entreprises, dans des cas de rigueur"
 lang: "fr"
-version: "2021-12-03"
-source: "https://www.lexfind.ch/tolv/211094/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213668/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33091"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 03.12.2021 (Actuelle)
-Document généré le : 07.12.2021
+Entrée en vigueur dès le 01.02.2022 (Actuelle)
+Document généré le : 02.02.2022
 
 ARRÊTÉ
 900.05.021220.5
@@ -108,40 +108,42 @@ qui n'exerce pas d'activité commerciale et n'emploie pas de personnel en Suisse
 
 Art. 4
 
-Définition d'un cas de rigueur 1, 2, 3, 4
+Définition d'un cas de rigueur 1, 2, 3, 4, 5
 
 1 Se trouve dans un cas de rigueur l'entreprise dont la marche des affaires a été atteinte par les
 
 mesures de lutte contre l'épidémie de COVID-19 en 2020 ou 2021 dans les proportions indiquées à
 l'alinéa 2.
-2 Un cas de rigueur existe si, en raison des mesures ordonnées par les autorités aux fins de la lutte
-
-contre la pandémie COVID-19, la perte de chiffre d'affaires de l'entreprise durant l'année 2020
-représente plus de 40% du chiffre d'affaires de référence au sens de l'article 5, alinéa 1, lettre b et alinéa
-3 du présent arrêté.
 
 1
 2
 3
 4
+5
 
 Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
 Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
 Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
 Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
 
 2
 
+2 Un cas de rigueur existe si, en raison des mesures ordonnées par les autorités aux fins de la lutte
+
+contre la pandémie COVID-19, la perte de chiffre d'affaires de l'entreprise durant l'année 2020
+représente plus de 40% du chiffre d'affaires de référence au sens de l'article 5, alinéa 1, lettre b et alinéa
+3 du présent arrêté.
 2bis En cas de recul du chiffre d'affaires enregistré entre les mois de janvier 2021 et de juin 2021 en
 
 raison des mesures ordonnées par les autorités aux fins de la lutte contre l'épidémie de COVID-19,
-l'entreprise peut calculer le recul de son chiffre d'affaires sur la base du chiffre d'affaires des 12
-derniers mois au lieu du chiffre d'affaires de l'exercice 2020.
-2ter Lorsque la perte de chiffre d'affaires reconnue selon l'alinéa 2bis du présent article se poursuit
+l'entreprise peut calculer le recul de son chiffre d'affaires au sens de l'alinéa 2 sur la base du chiffre
+d'affaires des 12 derniers mois au lieu du chiffre d'affaires de l'exercice 2020.
+2ter Lorsque la perte de chiffre d'affaires se poursuit durant les deux derniers trimestres 2021, celle-ci se
 
-durant les deux premiers trimestres 2021, celle-ci se calcule en comparant le chiffre d'affaires réalisé
-durant le trimestre 2021 concerné au quart du chiffre d'affaires annuel moyen de référence au sens de
-l'article 5 alinéa 1 lettre b ou alinéa 3. La présente disposition s'applique par analogie à l'article 4a.
+calcule en comparant le chiffre d'affaires réalisé durant le trimestre 2021 concerné au quart du chiffre
+d'affaires annuel moyen de référence au sens de l'article 5 alinéa 1 lettre b ou alinéa 3. La présente
+disposition s'applique par analogie à l'article 4a.
 2quater Les entreprises relevant du secteur de l'hôtellerie et dont la perte de chiffre d'affaires du secteur
 
 "hébergement" durant l'année 2021, en raison des mesures ordonnées par les autorités aux fins de la
@@ -150,26 +152,40 @@ l'article 5, alinéa 1, lettre b et alinéa 3 du présent arrêté peuvent se vo
 complémentaire au titre des cas de rigueur, couvrant les troisième et quatrième trimestres de l'année
 2021, conformément à l'article 4c du présent arrêté.
 2quinquies ...
+2sexies Les entreprises dont la perte de chiffre d'affaires durant l'année 2021, en raison des mesures
+
+ordonnées par les autorités aux fins de la lutte contre la pandémie de COVID-19, représente plus de
+40% du chiffre d'affaires de référence au sens de l'article 5, alinéa 1, lettre b et alinéa 3 peuvent se voir
+allouer une aide complémentaire au titre des cas de rigueur, couvrant les troisième et quatrième
+trimestres de l'année 2021, conformément à l'article 4d.
 3 Le chiffre d'affaires déterminant pour la perte de chiffre d'affaires est calculé sur la base de la valeur
 
 des biens vendus et des services fournis durant l'année civile 2020, respectivement durant les 12 mois
 concernés en cas d'application de l'alinéa 2bis à 2quater. Il se réfère au compte individuel de l'entreprise
-requérante..
+requérante.
 
 Art. 4a
 
-Dérogation en faveur des entreprises fermées par les autorités 1
+Dérogation en faveur des entreprises fermées par les autorités 1, 5
 
 1 Les entreprises qui, en raison des mesures prises par la Confédération ou les cantons pour endiguer
 
 l'épidémie de COVID-19, doivent cesser leur activité pour au moins 40 jours entre le 1er novembre 2020
 et le 30 juin 2021 ne sont pas tenues de démontrer une perte de chiffre d'affaires durant l'année 2020,
-ni durant les mois de janvier 2021 à juin 2021. Elles ne sont également pas tenues de remplir les
+ni durant les mois de janvier 2021 à décembre 2021. Elles ne sont également pas tenues de remplir les
 conditions d'octroi fixées à l'article 6, alinéa 1, lettre b.
 2 Si une entreprise exploite plusieurs établissements, ceux qui sont concernés par la cessation
 
 d'activité doivent avoir généré au moins 50% du chiffre d'affaires de l'entreprise calculé conformément
 à l'article 9 alinéa 3bis. L'article 4b s'applique par analogie.
+
+1
+5
+
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+
+3
 
 Art. 4b
 
@@ -183,16 +199,6 @@ présent arrêté soit vérifié séparément pour certains ou plusieurs de ses 
 secteurs éligibles pris ensemble représentent plus de 50% du chiffre d'affaires de l'entreprise. Dans ce
 cas, les plafonds des aides pour les cas de rigueur fixés à l'art. 11 en pourcentage et en montants
 nominaux doivent être appliqués proportionnellement au secteur.
-
-1
-2
-4
-
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-
-3
 
 Art. 4c
 
@@ -240,31 +246,48 @@ francs : 25%.
 7 Le Service peut fixer des parts de coûts fixes plus faibles s'il constate que les parts de coûts fixes
 
 forfaitaires visées à l'alinéa 6 occasionneraient une surindemnisation.
+1
+2
+4
+
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+
+4
+
+Art. 4d
+
+Aide complémentaire pour les entreprises les plus impactées en 2021 5
+
+1 Les entreprises dont la perte de chiffre d'affaires durant l'année 2021, en raison des mesures
+
+ordonnées par les autorités aux fins de la lutte contre la pandémie de COVID-19, représente plus de
+40% du chiffre d'affaires de référence au sens de l'article 5, alinéa 1, lettre b et alinéa 3 peuvent se voir
+allouer une aide complémentaire au titre des cas de rigueur, couvrant les troisième et quatrième
+trimestres de l'année 2021 et dont le montant maximal diffère de celui fixé pour les aides ordinaires.
+2 Pour être éligibles à cette aide complémentaire, ces entreprises doivent en outre avoir déposé une
+
+première demande d'aide «cas de rigueur» sur une période de 12 mois ayant fait l'objet une décision
+positive du Service de la promotion de l'économie et de l'innovation (ci-après: "le Service").
+3 Les modalités de calcul de cette aide complémentaire se fondent sur le chiffre d'affaires réalisé
+
+durant les troisième et quatrième trimestres 2021 comparé au chiffre d'affaires réalisé durant les
+troisième et quatrième trimestres du chiffre d'affaires de référence au sens de l'article 5, alinéa 1, lettre
+b et alinéa 3 du présent arrêté, multiplié par les charges d'exploitation reconnues au sens de l'article 10.
 
 Section II
 Art. 5
 
 Conditions d'éligibilité
-Date de création, siège et chiffre d'affaires de référence 1, 2, 3
+Date de création, siège et chiffre d'affaires de référence 1, 2, 3, 5
 
 1 L'entreprise doit remplir les conditions suivantes et en attester :
 
 a.
 
-4
-1
-2
-3
-
 elle a été inscrite au registre du commerce avant le 1er octobre 2020 ou, en cas de défaut de cette
 inscription, a été créée avant le 1er octobre 2020;
-
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
-
-4
 
 b.
 
@@ -289,20 +312,32 @@ inscription, doit avoir été créée avant le 31 mars 2021.
 
 a.
 
+Pour une l'entreprise créée ou qui a commencé son activité commerciale entre le 31 décembre 2017
+et le 31 août 2019, le plus élevé entre :
+1.
+
+5
+1
+2
+3
+
+le chiffre d'affaires moyen qui a été réalisé entre la création de l'entreprise ou le début de
+l'activité commerciale et le 29 février 2020, calculé sur 12 mois;
+
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
+
+5
+
+2.
+
 b.
 
 c.
 
 d.
-
-Pour une l'entreprise créée ou qui a commencé son activité commerciale entre le 31 décembre 2017
-et le 31 août 2019, le plus élevé entre :
-1.
-
-le chiffre d'affaires moyen qui a été réalisé entre la création de l'entreprise ou le début de
-l'activité commerciale et le 29 février 2020, calculé sur 12 mois;
-
-2.
 
 le chiffre d'affaires moyen qui a été réalisé entre la création de l'entreprise ou le début de
 l'activité commerciale et le 31 décembre 2020, calculé sur 12 mois.
@@ -327,8 +362,8 @@ le chiffre d'affaires moyen qui a été réalisé entre la création de l'entrep
 
 2.
 
-le chiffre d'affaires réalisé lors du trimestre 2019 ou 2020 qui a généré le plus gros chiffre
-d'affaires, extrapolé sur 12 mois;
+le chiffre d'affaires réalisé lors du trimestre 2020 qui a généré le plus gros chiffre d'affaires,
+extrapolé sur 12 mois.
 
 Pour une entreprise fermée plus de 40 jours sur décision d'autorité au sens de l'article 4a, créée ou
 qui a commencé son activité commerciale entre le 1er octobre 2020 et le 31 mars 2021:
@@ -337,19 +372,11 @@ qui a commencé son activité commerciale entre le 1er octobre 2020 et le 31 mar
 Art. 6
 
 le chiffre d'affaires mensuel le plus élevé réalisé entre le début de l'activité commerciale et le
-30 juin 2021.
+30 juin 2021, extrapolé sur 12 mois.
 
 Situation patrimoniale et dotation en capital 1, 2
 
 1 L'entreprise doit remplir les conditions suivantes et en attester :
-
-1
-2
-
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-
-5
 
 a.
 
@@ -367,6 +394,10 @@ l'exception de ceux admis à l'article 8, alinéa 2.
 2 Est considérée comme rentable ou viable en vertu de l'article 6, alinéa 1, lettre a, l'entreprise qui
 
 remplit les conditions suivantes et en atteste :
+
+1
+2
+
 a.
 
 ...
@@ -386,6 +417,11 @@ paiement au moment du dépôt de la demande;
 d.
 
 ...
+
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+
+6
 
 e.
 
@@ -409,8 +445,7 @@ a.
 
 b.
 
-1
-2
+Art. 8
 
 elle ne distribuera aucun dividende ou tantième, ne remboursera pas d'apports de capital et
 n'octroiera pas de prêts à ses propriétaires :
@@ -428,13 +463,6 @@ elle ne transférera pas les fonds accordés à une société du groupe qui lui 
 indirectement et n'a pas son siège en Suisse; il lui est toutefois permis en particulier de s'acquitter
 d'obligation préexistantes de paiement d'intérêts et d'amortissement à l'intérieur d'un groupe.
 
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-
-6
-
-Art. 8
-
 Interdiction du cumul des aides 1, 2
 
 1 Il n'est pas alloué de soutien financier au sens du présent arrêté si l'entreprise a bénéficié d'un ou de
@@ -449,6 +477,9 @@ dont les domaines d'activité sont clairement délimités au moyen d'une comptab
 peuvent demander que le respect des exigences pour l'obtention d'un soutien financier au sens du
 présent arrêté soit vérifié séparément pour chaque secteur.
 2 Ne tombent pas sous le coup de l'interdiction du cumul des aides :
+
+1
+2
 
 a.
 
@@ -468,6 +499,11 @@ d.
 
 toute autre aide cantonale COVID-19 ayant pour effet de soutenir les entreprises vaudoises en raison
 des mesures ordonnées par les autorités aux fins de lutte contre la pandémie.
+
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+
+7
 
 Section III
 
@@ -496,10 +532,6 @@ dans la limite des plafonds fixés à l'article 11.
 
 sens de l'article 5, des charges d'exploitation au sens de l'article 10, et des aides COVID-19 au sens de
 l'article 8, alinéa 2, lettre d.
-
-1
-2
-
 a.
 
 ...
@@ -507,11 +539,6 @@ a.
 b.
 
 ...
-
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-
-7
 
 3bis Les entreprises réalisant un chiffre d'affaires de référence compris entre 50'000 francs au moins et
 
@@ -534,6 +561,9 @@ Calcul de charges fixes d'exploitation 1, 2
 
 1 Sont considérées comme charges fixes au sens du présent arrêté:
 
+2
+1
+
 a.
 
 10% des charges de personnel couvrant de manière forfaitaire les cotisations de l'employeur à la
@@ -550,6 +580,11 @@ les autres charges d'exploitation, en particulier l'électricité, le chauffage 
 d.
 
 les intérêts sur prêts bancaires ou fournisseurs.
+
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+
+8
 
 1bis Le département en charge de l'économie[F] a la possibilité, pour simplifier le calcul des charges fixes
 
@@ -568,16 +603,11 @@ de chiffre d'affaires conformément à l'article 4.
 
 Art. 11
 
-Montants maximaux et durée 1, 2, 4
+Montants maximaux et durée 1, 2, 4, 5
 
 1 Sous réserve de l'alinéa 1bis, le montant de l'aide pour cas de rigueur par entreprise est plafonné, pour
 
 l'entier de la période considérée au sens de l'article 12a :
-
-1
-2
-4
-
 a.
 
 pour les aides à fonds perdu, à 20% du chiffre d'affaires de référence, mais au maximum à 1 million
@@ -588,48 +618,54 @@ b.
 pour les cautionnements, à 25% du chiffre d'affaires de référence, mais au maximum à 1'250'000
 francs, sur une durée de 10 ans maximum.
 
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-
-8
-
 2 Le cumul des formes d'aides est possible ; le montant global des aides par entreprise ne peut pas
 
 dépasser 25% du chiffre d'affaires de référence, et au maximum 1'250'000 francs.
 
-1bis Pour les entreprises éligibles à une aide complémentaire au sens de l'article 4c du présent arrêté, le
+1bis Pour les entreprises éligibles à une aide complémentaire au sens des articles 4c et 4d, le montant
 
-montant de l'aide à fonds perdu par entreprise est plafonné, pour l'entier de la période considérée au
-sens de l'article 12a alinéa 2 du présent arrêté, à 30% du chiffre d'affaires de référence, mais au
-maximum à 5 millions de francs.
+de l'aide à fonds perdu par entreprise est plafonné, pour l'entier de la période considérée au sens de
+l'article 12a alinéa 2, à 30% du chiffre d'affaires de référence, mais au maximum à 5 millions de francs.
 3 L'aide peut être échelonnée.
 
-Art. 11bis
+Art. 11a
 
-Exception aux montants maximaux 3, 4
+Exception aux montants maximaux
 
 1 Pour les entreprises dont la perte de chiffre d'affaires 2020 ou sur 12 mois est supérieure à 70%, le
 
 montant de l'aide à fonds perdu par entreprise est plafonné, pour l'entier de la période considérée au
 sens de l'article 12a, à 30% du chiffre d'affaires de référence, mais au maximum à 1,5 million de francs.
-2 Pour les entreprises éligibles à une aide complémentaire au sens de l'article 4c et dont la perte de
+2 Pour les entreprises éligibles à une aide complémentaire au sens des articles 4c et 4d et dont la perte
 
-chiffre d'affaires 2020 ou sur 12 mois est supérieure à 70%, le montant de l'aide à fonds perdu par
-entreprise est plafonné, pour l'entier de la période considérée au sens de l'article 12a alinéa 2 à 30% du
-chiffre d'affaires de référence, mais au maximum à 5 millions de francs.
+de chiffre d'affaires 2020 ou sur 12 mois est supérieure à 70%, le montant de l'aide à fonds perdu par
+entreprise est plafonné, pour l'entier de la période considérée au sens de l'article 12a, alinéa 2 à 30% du
+chiffre d'affaires de référence, mais au maximum à 10 millions de francs.
+
+1
+2
+4
+5
+
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+
+9
 
 Art. 12
 
-Bénéfice 2
+Bénéfice 2, 5
 
 1 Une entreprise dont le chiffre d'affaires annuel de référence est inférieur ou égal à 5 millions de francs
 
 peut se voir allouer une aide pour cas de rigueur quand bien même les comptes de l'entreprise pour la
 période considérée affichent un bénéfice, cas échéant avant prélèvement privé de l'exploitant.
-2 Le bénéfice de l'exercice considéré, y compris l'aide pour les cas de rigueur, ne peut en aucun cas
 
-excéder :
+2 Le bénéfice des exercices 2020 et 2021, y compris l'aide pour les cas de rigueur, ne peut en aucun cas
+
+excéder, pour chacun des exercices :
 a.
 
 pour une entreprise en raison individuelle ou en nom collectif : le bénéfice annuel le plus élevé entre
@@ -646,33 +682,55 @@ pour une personne morale dont la perte de chiffre d'affaires durant l'année 202
 40% du chiffre d'affaires de référence au sens de l'article 5, alinéa 1, lettre b et alinéa 3 du présent
 arrêté: au maximum 30'000 francs.
 
-3 Lorsque les exercices 2018 et 2019, s'ils existent, affichent une perte, l'aide est néanmoins allouée.
+3 Lorsque les exercices 2018 et 2019 existent et affichent une perte ou à défaut d'exercice antérieur à
+
+2020, l'aide est néanmoins allouée. Dans un tel cas, le bénéfice des exercices 2020 et 2021, y compris
+l'aide pour les cas de rigueur, ne peut en aucun cas excéder, pour chacun des exercices :
+a.
+
+Pour une entreprise en raison individuelle ou en nom collectif : à la part de salaire propre admissible
+par comparaison avec des entreprises similaires du même secteur, mais au maximum à 120'000
+francs ;
+
+b.
+
+Pour une personne morale au sens de l'alinéa 2, lettre b ou c : au maximum à 30'000 francs.
+
 4 Les éventuelles aides pour RHT ou APG sont à considérer comme un revenu de l'entreprise
 
 individuelle ou de la société en nom collectif.
 
-3
-4
-2
-
-Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-
-9
-
 Art. 12a
 
-Période de couverture 2, 4
+Période de couverture 2, 4, 5
 
 1 Les mesures prévues par le présent arrêté couvrent au maximum la période qui s'étend du 1er avril
 
-2020 au 30 juin 2021.
+2020 au 31 décembre 2021.
 
-2 Pour les entreprises éligibles à une aide complémentaire au sens de l'article 4c, les mesures prévues
+2 Pour être éligibles à une aide complémentaire sur la période du 1er juillet 2021 au 31 décembre 2021,
 
-par le présent arrêté couvrent au maximum la période qui s'étend du 1er avril 2020 au 31 décembre
-2021.
+les entreprises :
+
+2
+5
+4
+
+a.
+
+doivent avoir déposé une première demande d'aide «cas de rigueur» sur une période de 12 mois
+ayant fait l'objet d'une décision positive du Service ;
+
+b.
+
+ne doivent pas avoir atteint, par les montants qui leur ont déjà été octroyés pour la période du 1er
+janvier 2020 au 30 juin 2021, les plafonds fixés à l'article 11.
+
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+
+10
 
 Section IIIa
 
@@ -682,7 +740,7 @@ Exigences relatives à la forme des mesures pour les cas de
 rigueur pour les entreprises dont le chiffre d'affaires annuel de
 référence est supérieur à 5 millions de francs 2
 
-Montants maximaux, mode de calcul et participation au bénéfice 2, 4
+Montants maximaux, mode de calcul et participation au bénéfice 2, 4, 5
 
 1 Les modalités applicables aux entreprises dont le chiffre d'affaires annuel de référence est supérieur
 
@@ -697,21 +755,24 @@ du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées au
 avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur) de fixer des parts de coûts fixes
 plus faibles s'il constate que les parts de coûts fixes forfaitaires visées à l'article 8b alinéa 3 de ladite
 ordonnance occasionneraient une surindemnisation.
-3 Pour les entreprises éligibles à une aide complémentaire au sens de l'article 4c du présent arrêté dont
+3 Pour les entreprises éligibles à une aide complémentaire au sens des articles 4c et 4d du présent
 
-le chiffre d'affaires annuel de référence est supérieur à 5 millions de francs, le montant de l'aide à fonds
-perdu par entreprise est plafonné, pour l'entier de la période considérée au sens de l'article 12a alinéa 2
-du présent arrêté, à 30% du chiffre d'affaires de référence, mais au maximum à 5 millions de francs.
+arrêté dont le chiffre d'affaires annuel de référence est supérieur à 5 millions de francs, le montant de
+l'aide à fonds perdu par entreprise est plafonné, pour l'entier de la période considérée au sens de
+l'article 12a, alinéa 2 du présent arrêté, à 30% du chiffre d'affaires de référence, mais au maximum à 5
+millions de francs..
 
 Section IV
 Art. 13
 
 Procédure
-Demandes 1, 2, 3, 4
+Demandes d'aide ordinaire relatives à la période du 1er janvier 2020 au 30 juin
+2021 1, 2, 3, 4, 5
 
-1 L'entreprise qui s'estime éligible à la mesure de soutien dans des cas de rigueur dépose sa demande
+1 L'entreprise qui s'estime éligible à la mesure de soutien dans des cas de rigueur pour la période du 1er
 
-auprès du Service au moyen du formulaire en ligne dédié.
+janvier 2020 au 30 juin 2021 dépose sa demande auprès du Service au moyen du formulaire en ligne
+dédié.
 
 2 L'entreprise dont le chiffre d'affaires annuel de référence est inférieur ou égal à 5 millions de francs
 
@@ -719,6 +780,7 @@ annexe à sa demande :
 
 2
 4
+5
 1
 3
 
@@ -730,14 +792,6 @@ les états financiers, soit au minimum son bilan et comptes de pertes et profits
 b.
 
 les documents attestant :
-
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
-Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
-
-10
-
 1.
 
 de son chiffre d'affaires pour l'année 2020 (décompte TVA) et le cas échéant des mois
@@ -747,6 +801,14 @@ supplémentaires de 2021;
 
 de ses charges fixes effectives au sens de l'article 10 alinéa 1 du présent arrêté par le biais des
 comptes clôturés 2020 audités, si disponibles, ou de bouclements intermédiaires pour 2021;
+
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
+
+11
 
 3.
 
@@ -795,14 +857,15 @@ contrôles sont nécessaires.
 Art. 13a
 
 Demandes d'aide complémentaire pour les entreprises relevant du secteur de
-l'hôtellerie 4
+l'hôtellerie et pour les entreprises les plus impactées en 2021 4, 5
 
-1 L'entreprise qui s'estime éligible à une aide complémentaire au sens de l'article 4c dépose sa
+1 L'entreprise qui s'estime éligible à une aide complémentaire au sens des articles 4c ou 4d dépose sa
 
 demande auprès du Service au moyen du formulaire en ligne dédié.
 2 Elle annexe à sa demande :
 
 4
+5
 
 a.
 
@@ -812,11 +875,6 @@ les états financiers, soit au minimum son bilan et ses comptes de pertes et pro
 b.
 
 les documents attestant :
-
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-
-11
-
 1.
 
 de son chiffre d'affaires pour l'année 2021, soit les décomptes TVA des quatre trimestres 2021
@@ -827,11 +885,16 @@ de son chiffre d'affaires pour l'année 2021, soit les décomptes TVA des quatre
 de ses charges fixes au sens de l'article 10 alinéa 1 par le biais des comptes clôturés 2021
 audités , si disponibles, ou de bouclements intermédiaires pour 2021.
 
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+
+12
+
 3.
 
-des justificatifs concernant le chiffre d'affaires de référence des années 2018 et 2019.
+...
 
-3 Elle dépose une demande au moyen du formulaire en ligne dédié :
+3 L'entreprise qui dépose une demande au moyen du formulaire en ligne dédié :
 
 a.
 
@@ -859,14 +922,88 @@ contrôles sont nécessaires.
 
 6 Le Service peut s'adjoindre les services de tiers mandatés afin de traiter les demandes.
 
+Art. 13b
+
+Demandes d'aide ordinaire relatives à la période du 1er juillet 2021 au 31
+décembre 2021 5
+
+1 L'entreprise qui s'estime éligible à la mesure de soutien dans des cas de rigueur pour la période du 1er
+
+juillet 2021 au 31 décembre 2021 dépose sa demande auprès du Service au moyen du formulaire en
+ligne dédié.
+2 Elle annexe à sa demande :
+
+a.
+
+les états financiers, soit au minimum son bilan et ses comptes de pertes et profits pour l'année
+2021 (bouclement intermédiaire pour 2021) ;
+
+b.
+
+les documents attestant :
+1.
+
+de son chiffre d'affaires pour l'année 2021, soit les décomptes TVA des quatre trimestres 2021
+;
+
+2.
+
+de ses charges fixes au sens de l'article 10, alinéa 1 par le biais des comptes clôturés 2021
+audités , si disponibles, ou de bouclements intermédiaires pour 2021.
+
+3 L'entreprise qui dépose une demande au moyen du formulaire en ligne dédié :
+
+5
+
+a.
+
+s'engage sur l'honneur à respecter toutes les conditions prévues par le présent arrêté ;
+
+b.
+
+confirme que le recul de son chiffre d'affaires est dû aux mesures ordonnées par les autorités aux
+fins de la lutte contre la pandémie COVID -19 et entraîne d'importants coûts fixes non couverts,
+excepté si elle est éligible au sens de l'article 4a ;
+
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+
+13
+
+c.
+
+autorise le Service à échanger toutes les données contenues dans la demande et les documents
+annexés avec d'autres autorités publiques (fédérales, cantonales et communales), en relation avec
+le traitement de sa demande.
+
+4 Le Service est autorisé à exiger de l'entreprise qu'elle lui fournisse, dans des délais raisonnables, les
+
+compléments ou clarifications nécessaires au traitement de la demande. Si l'entreprise ne fournit pas
+les renseignements demandés dans le délai imparti, la demande est réputée retirée.
+5 L'obligation de renseigner s'étend également au-delà de la période de soutien, dans la mesure où des
+
+contrôles sont nécessaires.
+
+6 Le Service peut s'adjoindre les services de tiers mandatés afin de traiter les demandes.
+
 Art. 14
 
-Délai de dépôt des demandes 2, 4
+Délai de dépôt des demandes 2, 4, 5
 
-1 Les demandes d'aides pour cas de rigueur peuvent être déposées jusqu'au 31 août 2021.
+1 Les demandes d'aide ordinaire relatives à la période du 1er janvier 2020 au 30 juin 2021 peuvent être
+
+déposées jusqu'au 31 août 2021.
+
 2 Les demandes d'aide complémentaire au sens de l'article 4c peuvent être déposées jusqu'au 31
 
 décembre 2021.
+
+3 Les demandes d'aide complémentaire au sens de l'article 4d peuvent être déposées jusqu'au 31 mars
+
+2022.
+
+4 Les demandes d'aide ordinaire relatives à la période du 1er juillet 2021 au 31 décembre 2021 peuvent
+
+être déposées jusqu'au 31 mars 2022.
 
 Art. 14a
 
@@ -888,16 +1025,6 @@ pour les décisions de refus, par écrit sous pli recommandé.
 de la décision par voie électronique. Elle est dispensée de la signature olographe prévue à l'article 42
 LPA-VD, la signature numérique apposée sur les décisions faisant foi.
 
-2
-4
-3
-
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
-
-12
-
 Art. 15
 
 Compétences décisionnelles
@@ -910,6 +1037,18 @@ l'article 2.
 
 aides prévues par le présent arrêté, avec possibilité de délégation au Service. Il statue par voie de
 décision.
+
+2
+4
+5
+3
+
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+Modifié par le arrêté du 26.01.2022 entré en vigueur le 01.02.2022
+Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
+
+14
 
 Art. 16
 
@@ -955,16 +1094,6 @@ bénéficiaires, car ils influencent notamment la détermination du résultat im
 du Service sur les aides octroyées peuvent en outre être requises par l'Administration cantonale des
 impôts.
 
-2
-3
-4
-
-Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
-Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
-Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
-
-13
-
 Section V
 Art. 19
 
@@ -980,6 +1109,17 @@ dédiée aux cas de rigueur si la Confédération revoit sa part de financement 
 2 Le Conseil d'Etat peut adapter ponctuellement le présent dispositif par voie de décision, afin
 
 notamment de réduire les effets de seuil découlant du droit fédéral.
+2
+3
+4
+1
+
+Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
+Modifié par le arrêté du 07.07.2021 entré en vigueur le 07.07.2021
+Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
+Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
+
+15
 
 Art. 20
 
@@ -994,12 +1134,10 @@ et échoit le 31 décembre 2031.
 arrêté jusqu'à l'issue de la procédure.
 3 ...
 
-1
 2
 4
 
-Modifié par le arrêté du 20.01.2021 entré en vigueur le 20.01.2021
 Modifié par le arrêté du 19.05.2021 entré en vigueur le 19.05.2021
 Modifié par le arrêté du 24.11.2021 entré en vigueur le 03.12.2021
 
-14
+16
