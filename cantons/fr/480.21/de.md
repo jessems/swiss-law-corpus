@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.21"
 title: "Verordnung über das immaterielle Kulturerbe"
 lang: "de"
-version: "2020-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.21/versions/6595/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.21/versions/7313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32931"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das immaterielle Kulturerbe
 
-vom 08.09.2020 (Fassung in Kraft getreten am 01.10.2020)
+vom 08.09.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### Art. 8 Aufträge – Verfahren und Zuständigkeiten
 
-<sup>1</sup> Die Direktion für Erziehung, Kultur und Sport (die Direktion) kann gegebenenfalls auf Antrag der Kommission einen schriftlichen Auftrag an einen Dritten, insbesondere für Forschung und Dokumentation, zu einem oder mehreren Themen oder Projekten im Zusammenhang mit dem immateriellen Kulturerbe festlegen und erteilen.
+<sup>1</sup> Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) kann gegebenenfalls auf Antrag der Kommission einen schriftlichen Auftrag an einen Dritten, insbesondere für Forschung und Dokumentation, zu einem oder mehreren Themen oder Projekten im Zusammenhang mit dem immateriellen Kulturerbe festlegen und erteilen.
 
 ###### Art. 9 Gruppe für immaterielles Erbe – Auftrag
 
@@ -136,9 +136,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 08.09.2020 | Erlass | Grunderlass | 01.10.2020 | 2020_107 |
+| 04.03.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.09.2020 | 01.10.2020 | 2020_107 |
+| Art. 8 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
