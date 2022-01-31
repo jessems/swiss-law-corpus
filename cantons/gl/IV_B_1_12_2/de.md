@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/2051/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/1/12/2/versions/2252/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/1/12/2
 
 Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen
 
-Vom 18.02.1993 (Stand 01.01.2017)
+Vom 18.02.1993 (Stand 01.02.2022)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 
@@ -193,24 +193,28 @@ können Gebühren in der Höhe von mindestens 100 Franken bis höchstens 3000 Fr
 
 - a. Osteopathin und Osteopath mit interkantonalem Diplom GDK
 - b. Diplomierte Logopädin und diplomierter Logopäde (EDK)
-- c. \* Bachelor of Science FH in Ernährung und Diätetik
-- d. \* Bachelor/Master of Science FH in Ergotherapie
-- e. \* Bachelor of Science FH in Hebamme
-- f. \* Bachelor/Master of Science FH in Physiotherapie
-- g. \* Pflegefachfrau und Pflegefachmann HF
+- c. \* …
+- d. \* Master of Science FH in Ergotherapie
+- e. \* Master of Science FH in Hebamme
+- f. \* Master of Science FH in Physiotherapie
+- g. \* …
 - h. Aktivierungsfachfrau und Aktivierungsfachmann HF
 - i. Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 - j. Dentalhygienikerin und Deantalhygieniker HF
 - k. Drogistin und Drogist HF
-- l. \* Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor of Science HES-SO en Technique en radiologie médicale[^1]
+- l. \* Radiologiefachfrau und Radiologiefachmann HF
+- l1. \* Bachelor of Science HES-SO en technique en radiologie médicale
 - m. Fachfrau und Fachmann Operationstechnik HF
 - n. Orthoptistin und Orthoptist HF
 - o. Podologin und Podologe HF
 - p. Rettungssanitäterin und Rettungssanitäter HF
 - q. Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 - r. \* Augenoptikerin und Augenoptiker HFP
-- s. \* Bachelor/Master of Science FH in Pflege / Master of Science in Nursing[^2]
-- t. \* Bachelor/Master of Science FH in Optometrie
+- s. \* Master of Science FH in Pflege / Master of Science in Nursing
+- t. \* …
+- u. \* Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem Diplom
+- v. \* Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+- w. \* Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
 
 Datum des Inkrafttretens: 1. Januar 1995
 
@@ -269,6 +273,18 @@ SBE V/7 408
 | 05.03.2014 | 01.01.2017 | Art. 12b Abs. 9 | geändert | SBE 2018 33 |
 | 05.03.2014 | 01.01.2017 | Art. 12b Abs. 10 | geändert | SBE 2018 33 |
 | 05.03.2014 | 01.01.2017 | Art. 12b Abs. 11 | eingefügt | SBE 2018 33 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, c. | aufgehoben | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, d. | geändert | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, e. | geändert | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, f. | geändert | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, g. | aufgehoben | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, l. | geändert | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, l1. | eingefügt | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, s. | geändert | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, t. | aufgehoben | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, u. | eingefügt | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, v. | eingefügt | SBE 2021 27 |
+| 21.10.2021 | 01.02.2022 | Art. A1-1a Abs. 1, w. | eingefügt | SBE 2021 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -315,14 +331,23 @@ SBE V/7 408
 | Art. A1-1 Abs. 1 | 19.05.2005 | 01.01.2013 | aufgehoben | SBE 2013 47 |
 | Art. A1-1a | 19.05.2005 | 01.01.2013 | eingefügt | SBE 2013 47 |
 | Art. A1-1a Abs. 1, c. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, c. | 21.10.2021 | 01.02.2022 | aufgehoben | SBE 2021 27 |
 | Art. A1-1a Abs. 1, d. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, d. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, e. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, e. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, f. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, f. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, g. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, g. | 21.10.2021 | 01.02.2022 | aufgehoben | SBE 2021 27 |
 | Art. A1-1a Abs. 1, l. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, l. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
+| Art. A1-1a Abs. 1, l1. | 21.10.2021 | 01.02.2022 | eingefügt | SBE 2021 27 |
 | Art. A1-1a Abs. 1, r. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
 | Art. A1-1a Abs. 1, s. | 09.04.2005 | 01.05.2015 | geändert | SBE 2015 09 |
+| Art. A1-1a Abs. 1, s. | 21.10.2021 | 01.02.2022 | geändert | SBE 2021 27 |
 | Art. A1-1a Abs. 1, t. | 09.04.2005 | 01.05.2015 | eingefügt | SBE 2015 09 |
-
-[^1]: Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
-[^2]: Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
+| Art. A1-1a Abs. 1, t. | 21.10.2021 | 01.02.2022 | aufgehoben | SBE 2021 27 |
+| Art. A1-1a Abs. 1, u. | 21.10.2021 | 01.02.2022 | eingefügt | SBE 2021 27 |
+| Art. A1-1a Abs. 1, v. | 21.10.2021 | 01.02.2022 | eingefügt | SBE 2021 27 |
+| Art. A1-1a Abs. 1, w. | 21.10.2021 | 01.02.2022 | eingefügt | SBE 2021 27 |
