@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "786.12"
 title: "Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 kg"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/786.12/versions/7262/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/786.12/versions/7365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33761"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über unbemannte Luftfahrzeuge mit einem Gewicht von weniger als 30 k
 
 (LfzV)
 
-vom 14.12.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -73,7 +73,7 @@ beschliesst:
 
 ###### Art. 3 Temporäre Flugverbotszonen
 
-<sup>1</sup> Die für die Sicherheit zuständige Direktion kann in Form eines im Amtsblatt veröffentlichten Beschlusses weitere temporäre Flugverbotszonen beschliessen, namentlich:
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) kann in Form eines im Amtsblatt veröffentlichten Beschlusses weitere temporäre Flugverbotszonen beschliessen, namentlich:
 
 - a) bei grossen Menschenansammlungen;
 - b) bei besonderen Ereignissen, die eine höhere Sicherheit erfordern.
@@ -87,16 +87,16 @@ beschliesst:
 <sup>2</sup> Zuständig für die Bewilligung von Ausnahmen von Artikel 2 ist:
 
 - a) in den Fällen nach Absatz 1 Bst. a und d die Direktorin oder der Direktor der betreffenden Einrichtung;
-- b) in den Fällen nach Absatz 1 Bst. b die für die Sicherheit zuständige Direktion;
+- b) in den Fällen nach Absatz 1 Bst. b die Direktion;
 - c) in den Fällen nach Absatz 1 Bst. c die Kommandantin oder der Kommandant der Kantonspolizei.
 
-<sup>3</sup> Die für die Sicherheit zuständige Direktion ist für die Bewilligung von Ausnahmen von den Flugverboten nach Artikel 3 zuständig. Die Ausnahmebewilligung kann an Bedingungen geknüpft werden.
+<sup>3</sup> Die Direktion ist für die Bewilligung von Ausnahmen von den Flugverboten nach Artikel 3 zuständig. Die Ausnahmebewilligung kann an Bedingungen geknüpft werden.
 
 <sup>4</sup> Ausnahmegesuche müssen bei der zuständigen Behörde mindestens 5 Arbeitstage vor dem beantragten Flugdatum eingehen.
 
 ###### Art. 5 Kommunale Flugverbotszonen – Verfahren
 
-<sup>1</sup> Die Gemeinden können bei der für die Sicherheit zuständigen Direktion die Schaffung von permanenten oder temporären Flugverbotszonen auf ihrem Gebiet beantragen.
+<sup>1</sup> Die Gemeinden können bei der Direktion die Schaffung von permanenten oder temporären Flugverbotszonen auf ihrem Gebiet beantragen.
 
 <sup>2</sup> Die Gemeinden reichen der Direktion zur Unterstützung ihres Gesuchs folgende Unterlagen ein:
 
@@ -106,9 +106,9 @@ beschliesst:
 
 <sup>3</sup> Die Einrichtung einer permanenten oder temporären Flugverbotszone muss aus Gründen der Sicherheit von Personen und Sachen erfolgen.
 
-<sup>4</sup> Wird das Gesuch bewilligt, so informiert die für die Sicherheit zuständige Direktion sofort die Kantonspolizei und die FRSA, wenn diese davon betroffen sind. Sie sorgt für die Bekanntmachung der Flugverbotszonen.
+<sup>4</sup> Wird das Gesuch bewilligt, so informiert die Direktion sofort die Kantonspolizei und die FRSA, wenn diese davon betroffen sind. Sie sorgt für die Bekanntmachung der Flugverbotszonen.
 
-<sup>5</sup> Die für die Sicherheit zuständige Direktion ist für die Bewilligung von Ausnahmen von den kommunalen Flugverboten zuständig. Entsprechende Gesuche müssen mindestens 5 Arbeitstage vor dem beantragten Flugdatum bei der Direktion eingehen. Wird eine Bewilligung erteilt, so informiert die Direktion sofort die Kantonspolizei und die FRSA.
+<sup>5</sup> Die Direktion ist für die Bewilligung von Ausnahmen von den kommunalen Flugverboten zuständig. Entsprechende Gesuche müssen mindestens 5 Arbeitstage vor dem beantragten Flugdatum bei der Direktion eingehen. Wird eine Bewilligung erteilt, so informiert die Direktion sofort die Kantonspolizei und die FRSA.
 
 ###### Art. 6 Abfangen unbemannter Luftfahrzeuge
 
@@ -215,9 +215,21 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.12.2021 | Erlass | Grunderlass | 01.01.2022 | 2021_185 |
+| 18.03.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 4 Abs. 2, b) | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 4 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 5 Abs. 4 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 5 Abs. 5 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2021 | 01.01.2022 | 2021_185 |
+| Art. 3 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 4 Abs. 2, b) | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 4 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 5 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 5 Abs. 4 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 5 Abs. 5 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
