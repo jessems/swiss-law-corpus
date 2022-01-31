@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.6.11"
 title: "Reglement des Naturhistorischen Museums"
 lang: "fr"
-version: "2014-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.6.11/versions/6266/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.6.11/versions/8582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5481"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant le Musée d'histoire naturelle
 
-du 02.02.1993 (version entrée en vigueur le 01.10.2014)
+du 02.02.1993 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,7 +35,7 @@ Arrête:
 
 <sup>3</sup> Il prépare les affaires à traiter par la commission.
 
-<sup>4</sup> Le directeur est engagé par la Direction de l'instruction publique, de la culture et du sport (ci-après: la DICS) et est subordonné au Service de la culture.
+<sup>4</sup> Le directeur est engagé par la Direction de la formation et des affaires culturelles (ci-après: la DFAC) et est subordonné au Service de la culture.
 
 ###### Art. 2 Commission – Composition
 
@@ -65,7 +65,7 @@ Arrête:
 
 ###### Art. 4 Commission – Séances
 
-<sup>1</sup> La commission se réunit au moins deux fois par an et aussi souvent que le président l'estime nécessaire. Elle doit être en outre convoquée à la demande de la DICS ou de trois membres.
+<sup>1</sup> La commission se réunit au moins deux fois par an et aussi souvent que le président l'estime nécessaire. Elle doit être en outre convoquée à la demande de la DFAC ou de trois membres.
 
 <sup>2</sup> Elle ne peut prendre de décision que si la majorité de ses membres est présente.
 
@@ -87,13 +87,13 @@ Arrête:
 
 ###### Art. 7 Echanges, aliénations, prêts et dépôts d'objets et de collections
 
-<sup>1</sup> La DICS décide de tout échange ou aliénation d'un objet significatif appartenant aux collections du Musée.
+<sup>1</sup> La DFAC décide de tout échange ou aliénation d'un objet significatif appartenant aux collections du Musée.
 
 <sup>2</sup> Le directeur décide de tout prêt ou dépôt d'un objet appartenant aux collections du Musée.
 
 <sup>3</sup> Le contrat indique les charges et conditions qui sont liées au prêt, au dépôt ou à l'échange.
 
-<sup>4</sup> La DICS et le directeur peuvent restreindre ou refuser de telles transactions pour des motifs tirés de la protection du patrimoine culturel, de la protection de la personnalité, de la volonté des déposants ou de la gestion de l'institution.
+<sup>4</sup> La DFAC et le directeur peuvent restreindre ou refuser de telles transactions pour des motifs tirés de la protection du patrimoine culturel, de la protection de la personnalité, de la volonté des déposants ou de la gestion de l'institution.
 
 ###### Art. 8 Achats d'objets et de collections
 
@@ -101,7 +101,7 @@ Arrête:
 
 ###### Art. 9 Recensement des collections
 
-<sup>1</sup> Le Musée émet des directives pour l'établissement des recensements, en collaboration avec les instituts universitaires et les services concernés. Ces directives sont approuvées par la DICS.
+<sup>1</sup> Le Musée émet des directives pour l'établissement des recensements, en collaboration avec les instituts universitaires et les services concernés. Ces directives sont approuvées par la DFAC.
 
 <sup>2</sup> Il veille à ce que les recensements soient régulièrement mis à jour.
 
@@ -115,7 +115,7 @@ Arrête:
 
 <sup>1</sup> Les instruments scientifiques et didactiques, utilisés pour l'enseignement des sciences naturelles dans les établissements d'Etat, sont recensés par l'organe, le service ou l'établissement concerné.
 
-<sup>2</sup> Lorsqu'un instrument scientifique ou didactique paraît ne plus présenter d'utilité pratique pour son utilisateur mais seulement un intérêt historique, l'organe, le service ou l'établissement concerné en informe le Musée. Après avoir pris l'avis de la DICS, le Musée peut décider d'adjoindre cet instrument à ses collections.
+<sup>2</sup> Lorsqu'un instrument scientifique ou didactique paraît ne plus présenter d'utilité pratique pour son utilisateur mais seulement un intérêt historique, l'organe, le service ou l'établissement concerné en informe le Musée. Après avoir pris l'avis de la DFAC, le Musée peut décider d'adjoindre cet instrument à ses collections.
 
 # 3 Expositions et autres manifestations
 
@@ -127,7 +127,7 @@ Arrête:
 
 ###### Art. 13 Expositions – Heures d'ouverture
 
-<sup>1</sup> Les expositions sont accessibles au public durant les heures d'ouverture fixées par la DICS, sur la proposition du directeur.
+<sup>1</sup> Les expositions sont accessibles au public durant les heures d'ouverture fixées par la DFAC, sur la proposition du directeur.
 
 <sup>2</sup> Le directeur peut autoriser, sur demande, des visites en dehors des heures d'ouverture, en particulier pour les écoles ou les groupes.
 
@@ -152,19 +152,19 @@ Arrête:
 
 <sup>1</sup> Le Fonds est alimenté par:
 
-- a) les legs, dons, et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi sur les impôts cantonaux;
+- a) les legs, dons, et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi sur les impôts cantonaux directs[^2];
 - b) le produit de la fortune du Fonds;
 - c) toutes les autres ressources qui peuvent lui être affectées.
 
-<sup>2</sup> Le Fonds peut recevoir, sous réserve de l'accord de la DICS, des libéralités dont l'affectation est proposée par le donateur.
+<sup>2</sup> Le Fonds peut recevoir, sous réserve de l'accord de la DFAC, des libéralités dont l'affectation est proposée par le donateur.
 
 ###### Art. 17 Fonctionnement
 
-<sup>1</sup> La DICS décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 20'000 francs relève du Conseil d'Etat.
+<sup>1</sup> La DFAC décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 20'000 francs relève du Conseil d'Etat.
 
 ###### Art. 18 Gestion
 
-<sup>1</sup> Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles.
+<sup>1</sup> Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles[^3].
 
 # 5 Dispositions finales
 
@@ -198,6 +198,15 @@ BL/AGS 1993 f 107 / d 107
 | 04.02.2003 | Art. 16 | modifié | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 17 | modifié | 01.01.2003 | 2003_029 |
 | 30.09.2014 | Art. 18 | modifié | 01.10.2014 | 2014_074 |
+| 04.03.2022 | Art. 1 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 7 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 7 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 11 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 13 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 16 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 17 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -205,14 +214,25 @@ BL/AGS 1993 f 107 / d 107
 |---|---|---|---|---|
 | Acte | acte de base | 02.02.1993 | 01.01.1993 | BL/AGS 1993 f 107 / d 107 |
 | Art. 1 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 4 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 7 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 7 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 7 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 9 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 9 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 11 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 11 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 13 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 13 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 16 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 16 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 17 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 17 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 18 | modifié | 30.09.2014 | 01.10.2014 | 2014_074 |
 
 [^1]: Actuellement: Faculté des sciences et de médecine
+[^2]: RSF [[FR|631.1]
+[^3]: RSF 480.11
