@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207912/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.1.31
 Règlement concernant les examens de maturité gymnasiale
 (REMG)
-du 17.09.2001 (version entrée en vigueur le 01.08.2021)
+du 17.09.2001 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 avril 1991 sur l'enseignement secondaire supérieur (LESS);
@@ -40,8 +40,7 @@ Le canton de Fribourg décerne un certificat de maturité gymnasiale
 conforme à la réglementation de reconnaissance de la maturité adoptée
 conjointement par le Conseil fédéral suisse et la Conférence suisse des directeurs cantonaux de l'instruction publique.
 3
-Ce certificat peut porter la mention «bilingue» s'il correspond aux conditions fixées par la Direction de l'instruction publique, de la culture et du sport
-(ci-après: la Direction).
+Ce certificat peut porter la mention «bilingue» s'il correspond aux conditions fixées par la Direction de la formation et des affaires culturelles (ciaprès: la Direction).
 4
 Ce certificat est délivré par les collèges cantonaux (ci-après: les collèges)
 suivants:
@@ -638,6 +637,7 @@ Elément touché
 13.06.2017
 26.05.2021
 26.05.2021
+04.03.2022
 
 Acte
 Art. 1
@@ -675,6 +675,7 @@ Art. 37
 Art. 41
 Art. 8
 Art. 9
+Art. 1 al. 3
 
 Type de
 modification
@@ -714,6 +715,7 @@ modifié
 modifié
 abrogé
 abrogé
+modifié
 
 Entrée en
 vigueur
@@ -753,6 +755,7 @@ vigueur
 01.08.2017
 01.08.2021
 01.08.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -761,7 +764,6 @@ vigueur
 01.09.2001
 01.01.2010
 01.01.2003
-01.01.2010
 01.01.2010
 
 Source (ROF depuis 2002)
@@ -802,6 +804,7 @@ BL/AGS 2001 f 380 / d 384
 2017_047
 2021_056
 2021_056
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
@@ -809,12 +812,10 @@ Acte
 Titre de l'acte
 Art. 1
 Art. 1
-Art. 8
 
 Type de
 modification
 acte de base
-modifié
 modifié
 modifié
 modifié
@@ -824,7 +825,6 @@ Adoption
 09.12.2009
 14.11.2002
 09.12.2009
-09.12.2009
 
 13
 
@@ -832,12 +832,13 @@ BL/AGS 2001 f 380 / d 384
 2009_135
 2002_120
 2009_135
-2009_135
 
 412.1.31
 
 Examens de maturité gymnasiale – R
 Elément touché
+Art. 1 al. 3
+Art. 8
 Art. 8
 Art. 9
 Art. 9
@@ -872,6 +873,8 @@ Art. 48a
 
 Type de
 modification
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -905,6 +908,8 @@ abrogé
 introduit
 
 Adoption
+04.03.2022
+09.12.2009
 26.05.2021
 09.12.2009
 26.05.2021
@@ -941,6 +946,8 @@ Adoption
 
 Entrée en
 vigueur
+01.02.2022
+01.01.2010
 01.08.2021
 01.01.2010
 01.08.2021
@@ -974,6 +981,8 @@ vigueur
 01.01.2010
 
 Source (ROF depuis 2002)
+2022_026
+2009_135
 2021_056
 2009_135
 2021_056

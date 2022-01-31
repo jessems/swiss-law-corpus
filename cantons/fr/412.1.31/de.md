@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.1.31"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207912/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5882"
 format: "pdf"
 ---
 
 412.1.31
 Reglement über die Maturitätsprüfungen (MPR)
-vom 17.09.2001 (Fassung in Kraft getreten am 01.08.2021)
+vom 17.09.2001 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 11. April 1991 über den Mittelschulunterricht
@@ -39,8 +39,8 @@ mit der vom Schweizerischen Bundesrat und der Schweizerischen Konferenz
 der kantonalen Erziehungsdirektoren gemeinsam genehmigten Reglementierung übereinstimmt.
 3
 Der Ausweis kann mit dem Vermerk «zweisprachig» versehen sein, wenn er
-den Bedingungen entspricht, die von der Direktion für Erziehung, Kultur und
-Sport festgelegt wurden.
+den Bedingungen entspricht, die von der Direktion für Bildung und kulturelle
+Angelegenheiten (die Direktion) festgelegt wurden.
 4
 Der Ausweis wird von den folgenden kantonalen Kollegien (die Kollegien)
 ausgestellt:
@@ -640,6 +640,7 @@ Beschluss
 13.06.2017
 26.05.2021
 26.05.2021
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -678,6 +679,7 @@ Art. 37
 Art. 41
 Art. 8
 Art. 9
+Art. 1 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -716,6 +718,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 Inkrafttreten
 01.09.2001
@@ -754,6 +757,7 @@ Inkrafttreten
 01.08.2017
 01.08.2021
 01.08.2021
+01.02.2022
 
 Quelle (ASF seit 2002)
 BL/AGS 2001 f 380 / d 384
@@ -792,14 +796,14 @@ BL/AGS 2001 f 380 / d 384
 2017_047
 2021_056
 2021_056
+2022_026
 
 Inkrafttreten
 01.09.2001
 01.01.2010
 01.01.2003
 01.01.2010
-01.01.2010
-01.08.2021
+01.02.2022
 01.01.2010
 
 Quelle (ASF seit 2002)
@@ -807,8 +811,7 @@ BL/AGS 2001 f 380 / d 384
 2009_135
 2002_120
 2009_135
-2009_135
-2021_056
+2022_026
 2009_135
 
 Änderungstabelle – Nach Artikel
@@ -817,9 +820,8 @@ Erlass
 Erlasstitel
 Art. 1
 Art. 1
+Art. 1 Abs. 3
 Art. 8
-Art. 8
-Art. 9
 
 Änderungstyp
 Grunderlass
@@ -827,7 +829,6 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
 
 Beschluss
@@ -835,8 +836,7 @@ Beschluss
 09.12.2009
 14.11.2002
 09.12.2009
-09.12.2009
-26.05.2021
+04.03.2022
 09.12.2009
 
 14
@@ -845,6 +845,8 @@ Beschluss
 
 Maturitätsprüfungen – R
 Berührtes Element
+Art. 8
+Art. 9
 Art. 9
 Abschnitt 3
 Art. 17
@@ -878,6 +880,8 @@ Art. 48a
 Änderungstyp
 aufgehoben
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -907,6 +911,8 @@ aufgehoben
 eingefügt
 
 Beschluss
+26.05.2021
+09.12.2009
 26.05.2021
 09.12.2009
 09.12.2009
@@ -942,6 +948,8 @@ Beschluss
 Inkrafttreten
 01.08.2021
 01.01.2010
+01.08.2021
+01.01.2010
 01.01.2010
 01.01.2004
 01.01.2010
@@ -971,6 +979,8 @@ Inkrafttreten
 01.01.2010
 
 Quelle (ASF seit 2002)
+2021_056
+2009_135
 2021_056
 2009_135
 2009_135
