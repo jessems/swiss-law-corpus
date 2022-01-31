@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2021-10-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/6930/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.11/versions/7310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la Haute Ecole pédagogique Fribourg
 
 (RHEPF)
 
-du 14.01.2020 (version entrée en vigueur le 12.10.2021)
+du 14.01.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -180,7 +180,7 @@ Arrête:
 
 ###### Art. 20 Modalités d'accès
 
-<sup>1</sup> L'accès aux banques de données est strictement restreint au personnel de la HEP-PH FR et au personnel de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction), dans les limites de leurs attributions et compétences légales.
+<sup>1</sup> L'accès aux banques de données est strictement restreint au personnel de la HEP-PH FR et au personnel de la Direction de la formation et des affaires culturelles (ci-après: la Direction), dans les limites de leurs attributions et compétences légales.
 
 ###### Art. 21 Conservation, archivage et destruction des données
 
@@ -663,15 +663,25 @@ Arrête:
 | 12.10.2021 | Art. 26 al. 3 | modifié | 12.10.2021 | 2021_124 |
 | 12.10.2021 | Art. 26 al. 4 | modifié | 12.10.2021 | 2021_124 |
 | 12.10.2021 | Art. 26 al. 5 | introduit | 12.10.2021 | 2021_124 |
+| 04.03.2022 | Art. 20 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 22 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 57 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 66 al. 1, c) | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 66 al. 6 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.01.2020 | 01.01.2020 | 2020_008 |
+| Art. 20 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 22 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 26 | titre modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 al. 1 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 al. 2 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 al. 3 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 al. 4 | modifié | 12.10.2021 | 12.10.2021 | 2021_124 |
 | Art. 26 al. 5 | introduit | 12.10.2021 | 12.10.2021 | 2021_124 |
+| Art. 57 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 66 al. 1, c) | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 66 al. 6 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
