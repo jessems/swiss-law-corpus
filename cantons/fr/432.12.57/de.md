@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.57"
 title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg"
 lang: "de"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.57/versions/5321/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.57/versions/7309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6617"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg
 
-vom 19.09.2006 (Fassung in Kraft getreten am 01.01.2018)
+vom 19.09.2006 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg[^1]
 
@@ -272,7 +272,7 @@ F: Nicht bestanden – Ungenügend – Wiederholung des Moduls erforderlich
 
 <sup>1</sup> Zur Erlangung des Diploms müssen 180 ECTS-Credits erworben worden sein.
 
-<sup>2</sup> Das Diplom trägt die Unterschriften der Direktorin oder des Direktors der HfG-FR und der Direktorin oder des Direktors für Erziehung, Kultur und Sport.
+<sup>2</sup> Das Diplom trägt die Unterschriften der Direktorin oder des Direktors der HfG-FR und der Direktorin oder des Direktors für Bildung und kulturelle Angelegenheiten.
 
 ###### Art. 29 Ausschluss vom Studiengang
 
@@ -391,11 +391,11 @@ F: Nicht bestanden – Ungenügend – Wiederholung des Moduls erforderlich
 
 ###### Art. 48 Beschwerde
 
-<sup>1</sup> Gegen den Einspracheentscheid kann bei der Direktion für Erziehung, Kultur und Sport Beschwerde eingereicht werden.
+<sup>1</sup> Gegen den Einspracheentscheid kann bei der Direktion für Bildung und kulturelle Angelegenheiten Beschwerde eingereicht werden.
 
 <sup>2</sup> Die Beschwerde muss innert zehn Tagen nach Erhalt des Einspracheentscheids eingereicht werden. Sie muss von der beschwerdeführenden oder der bevollmächtigten Person schriftlich, begründet, mit Datum versehen, eigenhändig unterschrieben und gegebenenfalls mit einer Vollmacht und den für die Instruktion erforderlichen Akten eingereicht werden.
 
-<sup>3</sup> Der Beschwerdeentscheid der Direktion für Erziehung, Kultur und Sport kann bei der Rekurskommission der FH-GS angefochten werden.
+<sup>3</sup> Der Beschwerdeentscheid der Direktion für Bildung und kulturelle Angelegenheiten kann bei der Rekurskommission der FH-GS angefochten werden.
 
 ###### Art. 49 Aufsichtsbeschwerde
 
@@ -406,7 +406,7 @@ F: Nicht bestanden – Ungenügend – Wiederholung des Moduls erforderlich
 <sup>3</sup> Beschwerdebehörde ist:
 
 - a) die Direktorin oder der Direktor der HfG-FR bei Handlungen oder Unterlassungen einer Lehrperson der HfG-FR;
-- b) die Direktion für Erziehung, Kultur und Sport bei Handlungen oder Unterlassungen der Direktorin oder des Direktors der HfG-FR.
+- b) die Direktion für Bildung und kulturelle Angelegenheiten bei Handlungen oder Unterlassungen der Direktorin oder des Direktors der HfG-FR.
 
 <sup>4</sup> Die Beschwerdebehörde stellt den Sachverhalt fest. Sie hört die von der Beschwerde betroffene Person an. Sie kann die Beschwerdeführerin oder den Beschwerdeführer anhören, wenn die Umstände es rechtfertigen. Der Beschwerdeentscheid erfolgt schriftlich und wird begründet.
 
@@ -434,6 +434,10 @@ F: Nicht bestanden – Ungenügend – Wiederholung des Moduls erforderlich
 | 09.12.2009 | Art. 39 | geändert | 01.01.2010 | 2009_136 |
 | 09.12.2009 | Art. 48 | geändert | 01.01.2010 | 2009_136 |
 | 19.12.2017 | Art. 40 | aufgehoben | 01.01.2018 | 2017_122 |
+| 04.03.2022 | Art. 28 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 48 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 48 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 49 Abs. 3, b) | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -447,9 +451,13 @@ F: Nicht bestanden – Ungenügend – Wiederholung des Moduls erforderlich
 | Art. 12 | geändert | 09.12.2009 | 01.01.2010 | 2009_136 |
 | Art. 22 | geändert | 09.12.2009 | 01.01.2010 | 2009_136 |
 | Art. 26 | geändert | 09.12.2009 | 01.01.2010 | 2009_136 |
+| Art. 28 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 31 | aufgehoben | 13.02.2007 | 01.01.2007 | 2007_028 |
 | Art. 39 | geändert | 09.12.2009 | 01.01.2010 | 2009_136 |
 | Art. 40 | aufgehoben | 19.12.2017 | 01.01.2018 | 2017_122 |
 | Art. 48 | geändert | 09.12.2009 | 01.01.2010 | 2009_136 |
+| Art. 48 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 48 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 49 Abs. 3, b) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 
 [^1]: Erlass bis 31.12.2015 unter 428.83 eingeordnet.
