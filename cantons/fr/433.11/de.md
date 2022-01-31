@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "de"
-version: "2021-10-12"
-source: "https://www.lexfind.ch/tolv/209831/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.11
 Reglement über die Pädagogische Hochschule Freiburg
 (PHFR)
-vom 14.01.2020 (Fassung in Kraft getreten am 12.10.2021)
+vom 14.01.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung
@@ -277,8 +277,8 @@ Zugangsmodalitäten
 1
 Der Zugang zu den Datenbanken ist innerhalb der jeweiligen gesetzlichen
 Aufgaben und Zuständigkeiten strikte auf das Personal der HEP-PH FR und
-auf das Personal der Direktion für Erziehung, Kultur und Sport (die EKSD)
-beschränkt.
+auf das Personal der Direktion für Bildung und kulturelle Angelegenheiten
+(die BKAD) beschränkt.
 Art. 21
 Aufbewahrung, Archivierung und Vernichtung der Daten
 1
@@ -349,7 +349,7 @@ spezifischen Bedingungen, die von der Universität Freiburg angewendet werden.
 3
 Die Prüfung, die zum Zugang zum Aufnahmeverfahren in die Grundausbildung der HEP-PH FR berechtigt, dient der Feststellung der Allgemeinbildung, wie sie üblicherweise auf der Stufe Fachmaturität im Berufsfeld Pädagogik erworben wird.
 4
-Die EKSD regelt die Einzelheiten der Prüfung, insbesondere die je nach
+Die BKAD regelt die Einzelheiten der Prüfung, insbesondere die je nach
 Vorbildung der Kandidatin und des Kandidaten zu prüfenden Fächer. Prüfungen, die in anderen Schweizer Kantonen bestanden worden sind, können anerkannt werden.
 5
 Die Bestimmungen von Artikel 23 dieses Reglements bleiben vorbehalten.
@@ -879,7 +879,7 @@ der Entwicklung des Unterrichts und des Lehrberufs tätig. Ihre Tätigkeiten
 orientieren sich hauptsächlich an den in der Praxis erkannten Bedürfnissen,
 den Ergebnissen der Bildungsforschung und an bildungspolitischen Fragen.
 2
-Für die von der EKSD subventionierten Fort- und Weiterbildungsangebote
+Für die von der BKAD subventionierten Fort- und Weiterbildungsangebote
 wird die Zusammenarbeit zwischen der HEP-PH FR und der Direktion in einem Leistungsauftrag geregelt.
 3
 Die HEP-PH FR kann alleine oder in Zusammenarbeit mit anderen Partnern
@@ -1033,8 +1033,8 @@ oder einer Praktikumslehrperson richtet;
 b) die Rektorin oder der Rektor, wenn sich die Aufsichtsbeschwerde gegen Handlungen oder Unterlassungen einer Abteilungsleiterin bzw. eines Abteilungsleiters, der Leiterin bzw. des Leiters der Verwaltung oder
 eines Mitglieds des administrativen und technischen Personals, das ihr
 oder ihm direkt unterstellt ist, richtet;
-c) die Direktion, wenn sich die Aufsichtsbeschwerde gegen Handlungen
-oder Unterlassungen der Rektorin oder des Rektors richtet.
+c) die BKAD, wenn sich die Aufsichtsbeschwerde gegen Handlungen oder
+Unterlassungen der Rektorin oder des Rektors richtet.
 2
 Die Aufsichtsbeschwerde muss schriftlich abgefasst und mit Datum und
 Unterschrift versehen werden; sie muss eine kurze Erläuterung des Sachverhalts und der Gründe sowie die Anträge enthalten.
@@ -1051,7 +1051,7 @@ erklärt oder abweist oder Verfahrenskosten auferlegt.
 6
 Bei Beschwerden gegen den Entscheid der Rektorin oder des Rektors, die
 oder der die Aufsichtsbeschwerde als unzulässig erklärt oder abweist oder
-Verfahrenskosten auferlegt, ist die Beschwerdebehörde die EKSD.
+Verfahrenskosten auferlegt, ist die Beschwerdebehörde die BKAD.
 
 22
 
@@ -1067,6 +1067,11 @@ Beschluss
 12.10.2021
 12.10.2021
 12.10.2021
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -1076,6 +1081,11 @@ Art. 26 Abs. 2
 Art. 26 Abs. 3
 Art. 26 Abs. 4
 Art. 26 Abs. 5
+Art. 20 Abs. 1
+Art. 22 Abs. 4
+Art. 57 Abs. 2
+Art. 66 Abs. 1, c)
+Art. 66 Abs. 6
 
 Änderungstyp
 Grunderlass
@@ -1085,6 +1095,11 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 01.01.2020
@@ -1094,6 +1109,11 @@ Inkrafttreten
 12.10.2021
 12.10.2021
 12.10.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_008
@@ -1103,51 +1123,81 @@ Quelle (ASF seit 2002)
 2021_124
 2021_124
 2021_124
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Inkrafttreten
 01.01.2020
+01.02.2022
+01.02.2022
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2020_008
+2022_026
+2022_026
 2021_124
 2021_124
 2021_124
 2021_124
 2021_124
 2021_124
+2022_026
+2022_026
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 20 Abs. 1
+Art. 22 Abs. 4
 Art. 26
 Art. 26 Abs. 1
 Art. 26 Abs. 2
 Art. 26 Abs. 3
 Art. 26 Abs. 4
 Art. 26 Abs. 5
+Art. 57 Abs. 2
+Art. 66 Abs. 1, c)
+Art. 66 Abs. 6
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 Beschluss
 14.01.2020
+04.03.2022
+04.03.2022
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
+04.03.2022
+04.03.2022
+04.03.2022
 
 23

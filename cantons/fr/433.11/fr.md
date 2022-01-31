@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.11"
 title: "Reglement über die Pädagogische Hochschule Freiburg"
 lang: "fr"
-version: "2021-10-12"
-source: "https://www.lexfind.ch/tolv/209831/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32217"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 433.11
 Règlement sur la Haute Ecole pédagogique Fribourg
 (RHEPF)
-du 14.01.2020 (version entrée en vigueur le 12.10.2021)
+du 14.01.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2011 sur l'encouragement des hautes
@@ -273,8 +273,9 @@ Art. 20
 Modalités d'accès
 1
 L'accès aux banques de données est strictement restreint au personnel de la
-HEP-PH FR et au personnel de la Direction de l'instruction publique, de la
-culture et du sport (ci-après: la Direction), dans les limites de leurs attributions et compétences légales.
+HEP-PH FR et au personnel de la Direction de la formation et des affaires
+culturelles (ci-après: la Direction), dans les limites de leurs attributions et
+compétences légales.
 Art. 21
 Conservation, archivage et destruction des données
 1
@@ -1048,6 +1049,11 @@ Elément touché
 12.10.2021
 12.10.2021
 12.10.2021
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Acte
 Art. 26
@@ -1056,6 +1062,11 @@ Art. 26 al. 2
 Art. 26 al. 3
 Art. 26 al. 4
 Art. 26 al. 5
+Art. 20 al. 1
+Art. 22 al. 4
+Art. 57 al. 2
+Art. 66 al. 1, c)
+Art. 66 al. 6
 
 Type de
 modification
@@ -1066,6 +1077,11 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -1076,18 +1092,28 @@ vigueur
 12.10.2021
 12.10.2021
 12.10.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2020
+01.02.2022
+01.02.2022
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1098,42 +1124,67 @@ Source (ROF depuis 2002)
 2021_124
 2021_124
 2021_124
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 20 al. 1
+Art. 22 al. 4
 Art. 26
 Art. 26 al. 1
 Art. 26 al. 2
 Art. 26 al. 3
 Art. 26 al. 4
 Art. 26 al. 5
+Art. 57 al. 2
+Art. 66 al. 1, c)
+Art. 66 al. 6
 
 Type de
 modification
 acte de base
+modifié
+modifié
 titre modifié
 modifié
 modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
 
 Adoption
 14.01.2020
+04.03.2022
+04.03.2022
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
 12.10.2021
+04.03.2022
+04.03.2022
+04.03.2022
 
 23
 
 2020_008
+2022_026
+2022_026
 2021_124
 2021_124
 2021_124
 2021_124
 2021_124
 2021_124
+2022_026
+2022_026
+2022_026
