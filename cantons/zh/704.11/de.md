@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "704.11"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193148/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213618/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23901"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ nach den für die amtliche Vermessung geltenden geodätischen Bezugssystemen.
 Grundlage der Informationsebene Liegenschaften der amtlichen Vermessung gemäss Art. 6 Abs. 2 Bst. f der Verordnung vom 18. November
 1992 über die amtliche Vermessung4 erfasst. Soweit zweckmässig, gilt
 dies auch für die behördenverbindlichen Geobasisdaten.
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 1
 
@@ -127,7 +127,7 @@ Stufe C.
 3 Bei der Abgabe von Daten werden Nutzerinnen und Nutzer in
 geeigneter Form über die Qualität, Aktualität und Vollständigkeit der
 Daten informiert.
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 3
 
@@ -217,7 +217,7 @@ d. Festlegung der Geodaten von externen Lieferanten, die durch die
 Abteilung Geoinformation zentral bereitgestellt werden.
 3 Die Umsetzungsstrategie gemäss Abs. 2 lit. b bedarf der Genehmigung durch den Regierungsrat.
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 5
 
@@ -265,6 +265,8 @@ Kraft seit 1. Januar 2018.
 Kraft seit 1. Januar 2018.
 8 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 655; ABl 2020-12-11). In
 Kraft seit 1. Januar 2021.
+9 Fassung gemäss RRB vom 27. Oktober 2021 (OS 77, 57; ABl 2021-11-05). In
+Kraft seit 1. Februar 2022.
 2
 
 6
@@ -447,7 +449,7 @@ SR 510.62
 Gemäss Anhang 1 der Verordnung vom 21. Mai 2008 über Geoinformation
 (GeoIV; SR 510.620).
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 7
 
@@ -1026,7 +1028,7 @@ LS 701.12
 Stand der Erschliessung
 Planungszonen
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 LS 700.1
 § 346
@@ -1617,7 +1619,7 @@ ja
 
 160
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 11
 
@@ -1950,7 +1952,7 @@ ja
 
 Kantonale Geoinformationsverordnung (KGeoIV)
 
-Anhang 27
+Anhang 27, 9
 
 3
 
@@ -2224,7 +2226,7 @@ des kantonalen Rechts in der Zuständigkeit von Kanton und Gemeinden
 Allen Geobasisdaten wird ein eindeutiger numerischer Identifikator zugeordnet.
 Neue Geobasisdaten werden fortlaufend nummeriert.
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 13
 
@@ -2905,7 +2907,7 @@ ja
 
 64-ZH
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 15
 
@@ -3538,7 +3540,7 @@ ja
 
 99-ZH
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 ÖREB-Kataster
 
@@ -4171,7 +4173,7 @@ ja
 
 130-ZH
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 ÖREB-Kataster
 
@@ -4553,23 +4555,6 @@ ja
 
 148-ZH
 
-Kantonales Gebäude- und Wohnungsregister
-
-LS 704.16
-§§ 1–6
-
-ARE
-
-B
-
-nein
-
-opt.
-
-1
-
-150-ZH
-
 B-Betriebe (Bio-Risikokataster)
 
 LS 528.1
@@ -4618,7 +4603,7 @@ ja
 
 ja
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 ÖREB-Kataster
 
@@ -5304,7 +5289,7 @@ ja
 
 56-GIS-ZH
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 23
 
@@ -5558,6 +5543,6 @@ Sachplan FFF
 Sachplan Fruchtfolgeflächen vom 8. April
 1992 (Bundesratsbeschluss, BBl 1992 II 1649)
 
-1. 1. 21 - 111
+1. 4. 22 - 116
 
 25
