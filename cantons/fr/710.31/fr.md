@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.31"
 title: "Verordnung über die Annahme des kantonalen Richtplans"
 lang: "fr"
-version: "2018-10-15"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/6607/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/7344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance portant adoption du plan directeur cantonal
 
-du 02.10.2018 (version entrée en vigueur le 15.10.2018)
+du 02.10.2018 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de l'application de la présente ordonnance.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est chargée de l'application de la présente ordonnance.
 
 <sup>2</sup> Le Service des constructions et de l'aménagement est chargé de la gestion du plan directeur cantonal et de la coordination des tâches relatives à l'aménagement cantonal. Il est également dépositaire du plan et le tient à la disposition du public pour consultation.
 
@@ -66,9 +66,11 @@ Les autres parties du plan directeur cantonal ont été approuvées par le Conse
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.10.2018 | Acte | acte de base | 15.10.2018 | 2018_085 |
+| 18.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.10.2018 | 15.10.2018 | 2018_085 |
+| Art. 2 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
