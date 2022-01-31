@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.0.14"
 title: "Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen"
 lang: "de"
-version: "2018-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.0.14/versions/5324/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.0.14/versions/7315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6248"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beteiligung des Staates an der Finanzierung von Dritten gegründeter kultureller Institutionen
 
-vom 29.05.2018 (Fassung in Kraft getreten am 01.06.2018)
+vom 29.05.2018 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### Art. 5 Verfahren und Zuständigkeit
 
-<sup>1</sup> Das Beitragsgesuch muss zusammen mit einer ausführlichen Beschreibung der kulturellen Institution, einem detaillierten Voranschlag und einem Finanzierungsplan bei der Direktion für Erziehung, Kultur und Sport (die Direktion) eingereicht werden. Die Institution muss auf Verlangen alle weiteren erforderlichen Auskünfte und Beweisstücke vorlegen.
+<sup>1</sup> Das Beitragsgesuch muss zusammen mit einer ausführlichen Beschreibung der kulturellen Institution, einem detaillierten Voranschlag und einem Finanzierungsplan bei der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) eingereicht werden. Die Institution muss auf Verlangen alle weiteren erforderlichen Auskünfte und Beweisstücke vorlegen.
 
 <sup>2</sup> Die Direktion kann im Rahmen der budgetären Möglichkeiten über die Gewährung des beantragten Beitrags oder eines Teils davon entscheiden.
 
@@ -93,9 +93,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 29.05.2018 | Erlass | Grunderlass | 01.06.2018 | 2018_033 |
+| 04.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 29.05.2018 | 01.06.2018 | 2018_033 |
+| Art. 5 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
