@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/28207/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 550.12
 Ordonnance sur les mesures visant au maintien de la sûreté
 intérieure et sur le renseignement
-du 20.08.2019 (version entrée en vigueur le 01.01.2020)
+du 20.08.2019 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 6 de la loi fédérale du 21 mars 1997 instituant des mesures visant
@@ -33,7 +33,7 @@ Champ d'application
 1
 L'application de la législation fédérale sur les mesures visant au maintien de
 la sûreté intérieure et de la législation fédérale sur le renseignement incombe
-à la Direction de la sécurité et de la justice (ci-après: la Direction).
+à la Direction de la sécurité, de la justice et du sport (ci-après: la Direction).
 Art. 2
 Sûreté intérieure
 1
@@ -88,38 +88,48 @@ Adoption
 Elément touché
 
 20.08.2019
+11.03.2022
 
 Acte
+Art. 1 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.01.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2019_065
+2022_030
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 20.08.2019
+11.03.2022
 
 3
 
 2019_065
+2022_030

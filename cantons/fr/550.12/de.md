@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "550.12"
 title: "Verordnung über die Massnahmen zur Wahrung der inneren Sicherheit und über den Nachrichtendienst"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/28207/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214854/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6007"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 550.12
 Verordnung über die Massnahmen zur Wahrung der
 inneren Sicherheit und über den Nachrichtendienst
-vom 20.08.2019 (Fassung in Kraft getreten am 01.01.2020)
+vom 20.08.2019 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 des Bundesgesetzes vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS);
@@ -29,9 +29,9 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1
-Die Sicherheits- und Justizdirektion (die Direktion) ist zuständig für die
-Ausführung der Bundesgesetzgebung über die Massnahmen zur Wahrung der
-inneren Sicherheit und der Bundesgesetzgebung über den Nachrichtendienst.
+Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) ist zuständig für
+die Ausführung der Bundesgesetzgebung über die Massnahmen zur Wahrung
+der inneren Sicherheit und der Bundesgesetzgebung über den Nachrichtendienst.
 Art. 2
 Innere Sicherheit
 1
@@ -43,7 +43,6 @@ kantonalen Sicherheitsorgan überträgt.
 3
 Sie ist zuständig für die Anordnung der Sicherstellung, der Beschlagnahme
 und der Einziehung von Propagandamaterial.
-
 1
 
 550.12
@@ -84,29 +83,39 @@ Spezialverordnung geregelt.
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 20.08.2019
+11.03.2022
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2020
 2019_065
+01.02.2022
+2022_030
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 20.08.2019
+11.03.2022
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2020
 2019_065
+01.02.2022
+2022_030
