@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.62"
 title: "Beschluss über die Gebühren der Kantonspolizei für Dienstleistungen bei interkantonalen Sportveranstaltungen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.62/versions/5272/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.62/versions/7334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5556"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant les émoluments perçus pour les services assurés par la Police cantonale lors de manifestations sportives intercantonales
 
-du 11.04.2000 (version entrée en vigueur le 01.01.2003)
+du 11.04.2000 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -38,7 +38,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de la sécurité et de la justice est chargée de l'exécution de cet arrêté qui entre en vigueur le 1<sup>er</sup> mai 2000.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport est chargée de l'exécution de cet arrêté qui entre en vigueur le 1<sup>er</sup> mai 2000.
 
 <sup>2</sup> Cet arrêté est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
 
@@ -50,6 +50,7 @@ BL/AGS 2000 f 202 / d 209
 |---|---|---|---|---|
 | 11.04.2000 | Acte | acte de base | 01.05.2000 | BL/AGS 2000 f 202 / d 209 |
 | 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
+| 11.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
@@ -57,3 +58,4 @@ BL/AGS 2000 f 202 / d 209
 |---|---|---|---|---|
 | Acte | acte de base | 11.04.2000 | 01.05.2000 | BL/AGS 2000 f 202 / d 209 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |

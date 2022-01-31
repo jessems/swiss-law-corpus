@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.62"
 title: "Beschluss über die Gebühren der Kantonspolizei für Dienstleistungen bei interkantonalen Sportveranstaltungen"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.62/versions/5272/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.62/versions/7334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5556"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Gebühren der Kantonspolizei für Dienstleistungen bei interkantonalen Sportveranstaltungen
 
-vom 11.04.2000 (Fassung in Kraft getreten am 01.01.2003)
+vom 11.04.2000 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -38,7 +38,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion wird mit dem Vollzug dieses Beschlusses beauftragt, der am 1. Mai 2000 in Kraft tritt.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion wird mit dem Vollzug dieses Beschlusses beauftragt, der am 1. Mai 2000 in Kraft tritt.
 
 <sup>2</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen.
 
@@ -50,6 +50,7 @@ BL/AGS 2000 f 202 / d 209
 |---|---|---|---|---|
 | 11.04.2000 | Erlass | Grunderlass | 01.05.2000 | BL/AGS 2000 f 202 / d 209 |
 | 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -57,3 +58,4 @@ BL/AGS 2000 f 202 / d 209
 |---|---|---|---|---|
 | Erlass | Grunderlass | 11.04.2000 | 01.05.2000 | BL/AGS 2000 f 202 / d 209 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
