@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.44"
 title: "Beschluss über die Kommission für das Verzeichnis der Alphütten"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.44/versions/5249/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.44/versions/7325/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4431"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Kommission für das Verzeichnis der Alphütten
 
-vom 22.12.1987 (Fassung in Kraft getreten am 01.01.2003)
+vom 22.12.1987 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Eine Kommission für das Inventar der Alphütten (im folgenden: die Kommission) wird eingesetzt.
 
-<sup>2</sup> Die Kommission ist der Direktion für Erziehung, Kultur und Sport (die Direktion) administrativ zugewiesen.
+<sup>2</sup> Die Kommission ist der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) administrativ zugewiesen.
 
 ###### Art. 2
 
@@ -77,6 +77,7 @@ BL/AGS 1987 f 371 / d 375
 | 04.02.2003 | Art. 1 | geändert | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 2 | geändert | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 3 | geändert | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -85,6 +86,7 @@ BL/AGS 1987 f 371 / d 375
 | Erlass | Grunderlass | 22.12.1987 | 01.01.1988 | BL/AGS 1987 f 371 / d 375 |
 | Erlasstitel | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 2 | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 2 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 3 | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
