@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.2-1"
 title: "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/211119/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/253560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24020"
 format: "pdf"
 ---
@@ -15,18 +15,16 @@ format: "pdf"
 
 Interkantonale Vereinbarung über das öffentliche Beschaffungswesen
 (IVöB)
-vom 15.11.2019 (Stand 01.07.2021)
+vom 15.11.2019 (Stand 01.02.2022)
 
 Erlassen vom Interkantonalen Organ für das öffentliche Beschaffungswesen
 (InöB) am 15. November 2019.
 
 1 Gegenstand, Zweck und Begriffe
-Art. 1
-Gegenstand
+Art. 1 Gegenstand
 1
 Diese Vereinbarung findet auf die Vergabe öffentlicher Aufträge durch unterstellte Auftraggeber innerhalb und ausserhalb des Staatsvertragsbereichs Anwendung.
-Art. 2
-Zweck
+Art. 2 Zweck
 1
 Diese Vereinbarung bezweckt:
 a
@@ -41,8 +39,7 @@ die Gleichbehandlung und Nichtdiskriminierung der Anbieter;
 die Förderung des wirksamen, fairen Wettbewerbs unter den Anbietern,
 insbesondere durch Massnahmen gegen unzulässige Wettbewerbsabreden und Korruption.
 
-Art. 3
-Begriffe
+Art. 3 Begriffe
 1
 In dieser Vereinbarung bedeuten:
 a
@@ -105,8 +102,7 @@ SR 822.11
 
 2 Geltungsbereich
 1. Subjektiver Geltungsbereich
-Art. 4
-Auftraggeber
+Art. 4 Auftraggeber
 1
 Im Staatsvertragsbereich unterstehen dieser Vereinbarung die staatlichen Behörden sowie zentrale und dezentrale Verwaltungseinheiten, einschliesslich
 der Einrichtungen des öffentlichen Rechts auf Kantons-, Bezirks- und Gemeindeebene im Sinne des kantonalen und kommunalen Rechts, mit Ausnahme ihrer gewerblichen Tätigkeiten.
@@ -164,8 +160,7 @@ mit öffentlichen Geldern subventioniert werden.
 5
 Führt eine Drittperson die Vergabe eines öffentlichen Auftrags für einen oder
 mehrere Auftraggeber durch, so untersteht diese Drittperson dieser Vereinbarung wie der von ihm vertretene Auftraggeber.
-Art. 5
-Anwendbares Recht
+Art. 5 Anwendbares Recht
 1
 Beteiligen sich mehrere dem Bundesrecht und dieser Vereinbarung unterstellte Auftraggeber an einer Beschaffung, so ist das Recht des Gemeinwesens anwendbar, dessen Auftraggeber den grössten Teil an der Finanzierung trägt.
 Überwiegt der kantonale Anteil insgesamt den Bundesanteil, so kommt diese
@@ -198,8 +193,7 @@ Recht an ihrem Sitz oder dem Bundesrecht unterstellen.
 
 731.2-1
 
-Art. 6
-Anbieter
+Art. 6 Anbieter
 1
 Nach dieser Vereinbarung sind Anbieter aus der Schweiz zum Angebot zugelassen sowie Anbieter aus Staaten, denen gegenüber die Schweiz sich vertraglich zur Gewährung des Marktzutritts verpflichtet hat, Letzteres im Rahmen der
 gegenseitig eingegangenen Verpflichtungen.
@@ -215,8 +209,7 @@ nachgeführt.
 4
 
 Die Kantone können Vereinbarungen mit den Grenzregionen und Nachbarstaaten abschliessen.
-Art. 7
-Befreiung von der Unterstellung
+Art. 7 Befreiung von der Unterstellung
 1
 Herrscht in einem Sektorenmarkt nach Artikel 4 Absatz 2 wirksamer Wettbewerb, kann das Interkantonale Organ für das öffentliche Beschaffungswesen
 (InöB) dem Bundesrat vorschlagen, die entsprechenden Beschaffungen ganz
@@ -229,8 +222,7 @@ Eine Befreiung gilt für die entsprechenden Beschaffungen aller im betroffenen
 Sektorenmarkt tätigen Auftraggeber.
 
 2. Objektiver Geltungsbereich
-Art. 8
-Art. 8 Öffentlicher Auftrag
+Art. 8 Art. 8 Öffentlicher Auftrag
 1
 Ein öffentlicher Auftrag ist ein Vertrag, der zwischen Auftraggeber und Anbieter abgeschlossen wird und der Erfüllung einer öffentlichen Aufgabe dient. Er
 ist gekennzeichnet durch seine Entgeltlichkeit sowie den Austausch von Leistung und Gegenleistung, wobei die charakteristische Leistung durch den Anbieter erbracht wird.
@@ -253,13 +245,10 @@ Dienstleistungen.
 
 Gemischte Aufträge setzen sich aus unterschiedlichen Leistungen nach Absatz 2 zusammen und bilden ein Gesamtgeschäft. Die Qualifikation des Gesamtgeschäfts folgt der finanziell überwiegenden Leistung. Leistungen dürfen
 nicht mit der Absicht oder Wirkung gemischt oder gebündelt werden, die Bestimmungen dieser Vereinbarung zu umgehen.
-Art. 9
-
-Übertragung öffentlicher Aufgaben und Verleihung von Konzessionen
+Art. 9 Übertragung öffentlicher Aufgaben und Verleihung von Konzessionen
 1
-Die Übertragung einer öffentlichen Aufgabe oder die Verleihung einer Konzession gilt als öffentlicher Auftrag, wenn dem Anbieter dadurch ausschliessliche oder besondere Rechte zukommen, die er im öffentlichen Interesse wahrnimmt, und ihm dafür direkt oder indirekt ein Entgelt oder eine Abgeltung zu kommt. Spezialgesetzliche Bestimmungen des Bundesrechts und des kantonalen Rechts gehen vor.
-Art. 10
-Ausnahmen
+Die Übertragung einer öffentlichen Aufgabe oder die Verleihung einer Konzession gilt als öffentlicher Auftrag, wenn dem Anbieter dadurch ausschliessliche oder besondere Rechte zukommen, die er im öffentlichen Interesse wahrnimmt, und ihm dafür direkt oder indirekt ein Entgelt oder eine Abgeltung zukommt. Spezialgesetzliche Bestimmungen des Bundesrechts und des kantonalen Rechts gehen vor.
+Art. 10 Ausnahmen
 1
 Diese Vereinbarung findet keine Anwendung auf:
 a
@@ -286,21 +275,21 @@ Gemeinden.
 Diese Vereinbarung findet zudem keine Anwendung auf die Beschaffung von
 Leistungen:
 a
+b
 
 bei Anbietern, denen ein ausschliessliches Recht zur Erbringung solcher
 Leistungen zusteht;
+bei anderen, rechtlich selbständigen Auftraggebern, die ihrerseits dem
+Beschaffungsrecht unterstellt sind, soweit diese Auftraggeber diese Leistungen nicht im Wettbewerb mit privaten Anbietern erbringen;
 
 7
 
 731.2-1
 
-b
-
-bei anderen, rechtlich selbständigen Auftraggebern, die ihrerseits dem
-Beschaffungsrecht unterstellt sind, soweit diese Auftraggeber diese Leistungen nicht im Wettbewerb mit privaten Anbietern erbringen;
 c
-bei unselbständigen Organisationseinheiten des Auftraggebers;
 d
+
+bei unselbständigen Organisationseinheiten des Auftraggebers;
 bei Anbietern, über die der Auftraggeber eine Kontrolle ausübt, die der
 Kontrolle über seine eigenen Dienststellen entspricht, soweit diese Unternehmen ihre Leistungen im Wesentlichen für den Auftraggeber erbringen.
 3
@@ -317,8 +306,7 @@ soweit deren Ausschreibung Rechte des geistigen Eigentums verletzen
 würde.
 
 3 Allgemeine Grundsätze
-Art. 11
-Verfahrensgrundsätze
+Art. 11 Verfahrensgrundsätze
 1
 Bei der Vergabe öffentlicher Aufträge beachtet der Auftraggeber folgende
 Verfahrensgrundsätze:
@@ -335,16 +323,16 @@ Anbieter;
 er verzichtet auf Abgebotsrunden;
 er wahrt den vertraulichen Charakter der Angaben der Anbieter.
 
-Art. 12
-
-Einhaltung der Arbeitsschutzbestimmungen, der Arbeitsbedingungen, der Lohngleichheit und des Umweltrechts
+Art. 12 Einhaltung der Arbeitsschutzbestimmungen, der Arbeitsbedingungen,
+der Lohngleichheit und des Umweltrechts
 1
 Für die im Inland zu erbringenden Leistungen vergibt der Auftraggeber einen
 öffentlichen Auftrag nur an Anbieter, welche die im Inland massgeblichen
 Arbeitsschutzbestimmungen und Arbeitsbedingungen, die Melde- und Bewilligungspflichten nach dem Bundesgesetz vom 17. Juni 2005 gegen die
-Schwarzarbeit (BGSA)1), sowie die Bestimmungen über die Gleichbehandlung
+Schwarzarbeit (BGSA)3), sowie die Bestimmungen über die Gleichbehandlung
 von Frau und Mann in Bezug auf die Lohngleichheit einhalten.
-1)
+
+3)
 
 SR 822.41
 
@@ -380,8 +368,7 @@ Verfügung stellen. Auf Verlangen hat der Anbieter die erforderlichen Nachweise 
 
 Die mit der Einhaltung der Anforderungen nach den Absätzen 1 bis 3 befassten Behörden und Kontrollorgane erstatten dem Auftraggeber Bericht über die
 Ergebnisse der Kontrollen und über allfällige getroffene Massnahmen.
-Art. 13
-Ausstand
+Art. 13 Ausstand
 1
 Am Vergabeverfahren dürfen auf Seiten des Auftraggebers oder eines Expertengremiums keine Personen mitwirken, die:
 a
@@ -413,8 +400,7 @@ vorzubringen.
 
 Der Auftraggeber kann in der Ausschreibung vorgeben, dass Anbieter, die bei
 Wettbewerben und Studienaufträgen in einem ausstandsbegründenden Verhältnis zu einem Jurymitglied stehen, vom Verfahren ausgeschlossen sind.
-Art. 14
-Vorbefassung
+Art. 14 Vorbefassung
 1
 Anbieter, die an der Vorbereitung eines Vergabeverfahrens beteiligt waren,
 sind zum Angebot nicht zugelassen, wenn der ihnen dadurch entstandene
@@ -434,8 +420,7 @@ die Verlängerung der Mindestfristen.
 3
 Eine der öffentlichen Ausschreibung vorgelagerte Marktabklärung durch den
 Auftraggeber führt nicht zur Vorbefassung der angefragten Anbieter. Der Auftraggeber gibt die Ergebnisse der Marktabklärung in den Ausschreibungsunterlagen bekannt.
-Art. 15
-Bestimmung des Auftragswerts
+Art. 15 Bestimmung des Auftragswerts
 1
 Der Auftraggeber schätzt den voraussichtlichen Auftragswert.
 2
@@ -468,8 +453,7 @@ Auftragswert aufgrund des geleisteten Entgelts für solche Leistungen während
 der letzten 12 Monate oder, bei einer Erstbeauftragung, anhand des geschätzten Bedarfs über die nächsten 12 Monate.
 
 4 Vergabeverfahren
-Art. 16
-Schwellenwerte
+Art. 16 Schwellenwerte
 1
 Die Wahl des Verfahrens richtet sich danach, ob ein Auftrag einen Schwellenwert nach den Anhängen 1 und 2 erreicht. Das InöB passt die Schwellenwerte
 nach Konsultation des Bundesrates periodisch gemäss den internationalen
@@ -494,22 +478,19 @@ Bauleistungen anhand des Wertes der einzelnen Leistungen bestimmt.
 
 731.2-1
 
-Art. 17
-Verfahrensarten
+Art. 17 Verfahrensarten
 1
 In Abhängigkeit vom Auftragswert und der Schwellenwerte werden öffentliche
 Aufträge nach Wahl des Auftraggebers entweder im offenen Verfahren, im selektiven Verfahren, im Einladungsverfahren oder im freihändigen Verfahren
 vergeben.
-Art. 18
-Offenes Verfahren
+Art. 18 Offenes Verfahren
 1
 Im offenen Verfahren schreibt der Auftraggeber den Auftrag öffentlich aus.
 2
 
 Alle Anbieter können ein Angebot einreichen.
 
-Art. 19
-Selektives Verfahren
+Art. 19 Selektives Verfahren
 1
 Im selektiven Verfahren schreibt der Auftraggeber den Auftrag öffentlich aus
 und fordert die Anbieter auf, vorerst einen Antrag auf Teilnahme zu stellen.
@@ -520,8 +501,7 @@ Der Auftraggeber wählt die Anbieter, die ein Angebot einreichen dürfen, aufgru
 
 Der Auftraggeber kann die Zahl der zum Angebot zugelassenen Anbieter so
 weit beschränken, als ein wirksamer Wettbewerb gewährleistet bleibt. Es werden wenn möglich mindestens drei Anbieter zum Angebot zugelassen.
-Art. 20
-Einladungsverfahren
+Art. 20 Einladungsverfahren
 1
 Das Einladungsverfahren findet Anwendung für öffentliche Aufträge ausserhalb des Staatsvertragsbereichs nach Massgabe der Schwellenwerte von Anhang 2.
 2
@@ -530,8 +510,7 @@ Im Einladungsverfahren bestimmt der Auftraggeber, welche Anbieter er ohne
 öffentliche Ausschreibung zur Angebotsabgabe einladen will. Zu diesem Zweck
 erstellt er Ausschreibungsunterlagen. Es werden wenn möglich mindestens
 drei Angebote eingeholt.
-Art. 21
-Freihändiges Verfahren
+Art. 21 Freihändiges Verfahren
 1
 Im freihändigen Verfahren vergibt der Auftraggeber einen öffentlichen Auftrag
 direkt ohne Ausschreibung. Der Auftraggeber ist berechtigt, Vergleichsofferten
@@ -602,13 +581,11 @@ Art und Wert der beschafften Leistung;
 Erklärung der Umstände und Bedingungen, welche die Anwendung des
 freihändigen Verfahrens rechtfertigen.
 
-Art. 22
-Wettbewerbe sowie Studienaufträge
+Art. 22 Wettbewerbe sowie Studienaufträge
 1
 Der Auftraggeber, der einen Planungs- oder Gesamtleistungswettbewerb veranstaltet oder Studienaufträge erteilt, regelt im Rahmen der Grundsätze dieser
 Vereinbarung das Verfahren im Einzelfall. Er kann auf einschlägige Bestimmungen von Fachverbänden verweisen.
-Art. 23
-Elektronische Auktionen
+Art. 23 Elektronische Auktionen
 1
 Der Auftraggeber kann für die Beschaffung standardisierter Leistungen im
 Rahmen eines Verfahrens nach dieser Vereinbarung eine elektronische Auktion durchführen. Dabei werden die Angebote nach einer ersten vollständigen
@@ -629,7 +606,7 @@ Angebot erteilt wird.
 3
 Der Auftraggeber prüft, ob die Anbieter die Eignungskriterien und ob die
 Angebote die technischen Spezifikationen erfüllen. Er nimmt anhand der Zuschlagskriterien und der dafür festgelegten Gewichtung eine erste Bewertung
-der Angebote vor. Vor Beginn der Auktion stellt er jedem Anbieter zur Verfü gung:
+der Angebote vor. Vor Beginn der Auktion stellt er jedem Anbieter zur Verfügung:
 a
 b
 c
@@ -653,8 +630,7 @@ dies in der Ausschreibung oder in den Ausschreibungsunterlagen bekannt gegeben h
 Die elektronische Auktion kann mehrere aufeinander folgende Durchgänge
 umfassen. Der Auftraggeber informiert alle Anbieter in jedem Durchgang über
 ihren jeweiligen Rang.
-Art. 24
-Dialog
+Art. 24 Dialog
 1
 Bei komplexen Aufträgen, bei intellektuellen Dienstleistungen oder bei der Beschaffung innovativer Leistungen kann ein Auftraggeber im Rahmen eines offenen oder selektiven Verfahrens einen Dialog durchführen mit dem Ziel, den
 Leistungsgegenstand zu konkretisieren sowie die Lösungswege oder Vorgehensweisen zu ermitteln und festzulegen. Auf den Dialog ist in der Ausschreibung hinzuweisen.
@@ -686,8 +662,7 @@ nachvollziehbarer Weise.
 
 731.2-1
 
-Art. 25
-Rahmenverträge
+Art. 25 Rahmenverträge
 1
 Der Auftraggeber kann Vereinbarungen mit einem oder mehreren Anbietern
 ausschreiben, die zum Ziel haben, die Bedingungen für die Leistungen, die im
@@ -729,8 +704,7 @@ Rahmenvertrag definierten Kriterien das beste Angebot unterbreitet.
 16
 
 5 Vergabeanforderungen
-Art. 26
-Teilnahmebedingungen
+Art. 26 Teilnahmebedingungen
 1
 Der Auftraggeber stellt im Rahmen des Vergabeverfahrens und bei der Erbringung der zugeschlagenen Leistungen sicher, dass der Anbieter und seine
 Subunternehmer die Teilnahmebedingungen, namentlich die Voraussetzungen
@@ -744,8 +718,7 @@ ein Verzeichnis nachweist.
 
 Er gibt in der Ausschreibung oder in den Ausschreibungsunterlagen bekannt,
 zu welchem Zeitpunkt welche Nachweise einzureichen sind.
-Art. 27
-Eignungskriterien
+Art. 27 Eignungskriterien
 1
 Der Auftraggeber legt in der Ausschreibung oder in den Ausschreibungsunterlagen die Kriterien zur Eignung des Anbieters abschliessend fest. Die Kriterien
 müssen im Hinblick auf das Beschaffungsvorhaben objektiv erforderlich und
@@ -762,8 +735,7 @@ Der Auftraggeber gibt in der Ausschreibung oder in den Ausschreibungsunterlagen 
 
 Er darf nicht zur Bedingung machen, dass der Anbieter bereits einen oder
 mehrere öffentliche Aufträge eines dieser Vereinbarung unterstellten Auftraggebers erhalten hat.
-Art. 28
-Verzeichnisse
+Art. 28 Verzeichnisse
 1
 Der Auftraggeber oder die nach gesetzlicher Anordnung zuständige Behörde
 kann ein Verzeichnis der Anbieter führen, die aufgrund ihrer Eignung die Voraussetzungen zur Übernahme öffentlicher Aufträge erfüllen.
@@ -797,8 +769,7 @@ die nicht in einem Verzeichnis aufgeführt sind, sofern sie den Eignungsnachweis
 
 Wird das Verzeichnis aufgehoben, so werden die darin aufgeführten Anbieter
 informiert.
-Art. 29
-Zuschlagskriterien
+Art. 29 Zuschlagskriterien
 1
 Der Auftraggeber prüft die Angebote anhand leistungsbezogener Zuschlagskriterien. Neben dem Preis und der Qualität einer Leistung kann er insbesondere Kriterien wie Zweckmässigkeit, Termine, technischer Wert, Wirtschaftlichkeit, Lebenszykluskosten, Ästhetik, Nachhaltigkeit, Plausibilität des Angebots,
 Kreativität, Kundendienst, Lieferbedingungen, Infrastruktur, Innovationsgehalt,
@@ -818,8 +789,7 @@ auf eine Bekanntgabe der Gewichtung verzichtet werden.
 
 Für standardisierte Leistungen kann der Zuschlag ausschliesslich nach dem
 Kriterium des niedrigsten Preises erfolgen.
-Art. 30
-Technische Spezifikationen
+Art. 30 Technische Spezifikationen
 1
 Der Auftraggeber bezeichnet in der Ausschreibung oder in den Ausschreibungsunterlagen die erforderlichen technischen Spezifikationen. Diese legen
 die Merkmale des Beschaffungsgegenstands wie Funktion, Leistung, Qualität,
@@ -843,8 +813,7 @@ ist durch den Anbieter nachzuweisen.
 4
 
 Der Auftraggeber kann technische Spezifikationen zur Erhaltung der natürlichen Ressourcen oder zum Schutz der Umwelt vorsehen.
-Art. 31
-Bietergemeinschaften und Subunternehmer
+Art. 31 Bietergemeinschaften und Subunternehmer
 1
 Bietergemeinschaften und Subunternehmer sind zugelassen, soweit der Auftraggeber dies in der Ausschreibung oder in den Ausschreibungsunterlagen
 nicht ausschliesst oder beschränkt.
@@ -857,8 +826,7 @@ oder in den Ausschreibungsunterlagen ausdrücklich zugelassen werden.
 
 Die charakteristische Leistung ist grundsätzlich vom Anbieter zu erbringen.
 
-Art. 32
-Lose und Teilleistungen
+Art. 32 Lose und Teilleistungen
 1
 Der Anbieter hat ein Gesamtangebot für den Beschaffungsgegenstand einzureichen.
 2
@@ -882,8 +850,7 @@ zuzuschlagen.
 
 731.2-1
 
-Art. 33
-Varianten
+Art. 33 Varianten
 1
 Den Anbietern steht es frei, zusätzlich zum Angebot der in der Ausschreibung
 beschriebenen Leistung Varianten vorzuschlagen. Der Auftraggeber kann diese Möglichkeit in der Ausschreibung beschränken oder ausschliessen.
@@ -891,8 +858,7 @@ beschriebenen Leistung Varianten vorzuschlagen. Der Auftraggeber kann diese Mög
 
 Als Variante gilt jedes Angebot, mit dem das Ziel der Beschaffung auf andere
 Art als vom Auftraggeber vorgesehen erreicht werden kann.
-Art. 34
-Formerfordernisse
+Art. 34 Formerfordernisse
 1
 Angebote und Anträge auf Teilnahme müssen schriftlich, vollständig und fristgerecht gemäss den Angaben in der Ausschreibung oder in den Ausschreibungsunterlagen eingereicht werden.
 2
@@ -901,8 +867,7 @@ Sie können elektronisch eingereicht werden, wenn dies in der Ausschreibung
 oder in den Ausschreibungsunterlagen vorgesehen ist und die seitens des Auftraggebers definierten Anforderungen eingehalten werden.
 
 6 Ablauf des Vergabeverfahrens
-Art. 35
-Inhalt der Ausschreibung
+Art. 35 Inhalt der Ausschreibung
 1
 Die Veröffentlichung einer Ausschreibung enthält mindestens folgende Informationen:
 a
@@ -914,13 +879,13 @@ f
 g
 h
 
-1)
+4)
 
-2)
+5)
 
 Name und Adresse des Auftraggebers;
-Auftrags- und Verfahrensart sowie die einschlägige CPV-Klassifikation 1),
-bei Dienstleistungen zusätzlich die einschlägige CPC-Klassifikation 2);
+Auftrags- und Verfahrensart sowie die einschlägige CPV-Klassifikation4),
+bei Dienstleistungen zusätzlich die einschlägige CPC-Klassifikation5);
 Beschreibung der Leistungen, einschliesslich der Art und Menge, oder
 wenn die Menge unbekannt ist, eine diesbezügliche Schätzung, sowie allfällige Optionen;
 Ort und Zeitpunkt der Leistungserbringung;
@@ -970,8 +935,7 @@ einen Hinweis, ob die Beschaffung in den Staatsvertragsbereich fällt;
 gegebenenfalls zum Verfahren zugelassene, vorbefasste Anbieter;
 eine Rechtsmittelbelehrung.
 
-Art. 36
-Inhalt der Ausschreibungsunterlagen
+Art. 36 Inhalt der Ausschreibungsunterlagen
 1
 Soweit diese Angaben nicht bereits in der Ausschreibung enthalten sind, geben die Ausschreibungsunterlagen Aufschluss über:
 a
@@ -1010,8 +974,7 @@ Termine für die Erbringung der Leistungen.
 h
 i
 
-Art. 37
-Angebotsöffnung
+Art. 37 Angebotsöffnung
 1
 Im offenen und im selektiven Verfahren sowie im Einladungsverfahren werden alle fristgerecht eingereichten Angebote durch mindestens zwei Vertreter
 des Auftraggebers geöffnet.
@@ -1026,8 +989,7 @@ Sind Leistung und Preis in separaten Couverts anzubieten, so ist für die Öffnu
 
 Allen Anbietern wird spätestens nach dem Zuschlag auf Verlangen Einsicht in
 das Protokoll gewährt.
-Art. 38
-Prüfung der Angebote
+Art. 38 Prüfung der Angebote
 1
 Der Auftraggeber prüft die eingegangenen Angebote auf die Einhaltung der
 Formerfordernisse. Offensichtliche Rechenfehler werden von Amtes wegen berichtigt.
@@ -1049,8 +1011,7 @@ Angebote. In einem zweiten Schritt bewertet er die Gesamtpreise.
 
 22
 
-Art. 39
-Bereinigung der Angebote
+Art. 39 Bereinigung der Angebote
 1
 Der Auftraggeber kann mit den Anbietern die Angebote hinsichtlich der Leistungen sowie der Modalitäten ihrer Erbringung bereinigen, um das vorteilhafteste Angebot zu ermitteln.
 2
@@ -1073,8 +1034,7 @@ Tatbeständen von Absatz 2 zulässig.
 
 Der Auftraggeber hält die Resultate der Bereinigung in einem Protokoll fest.
 
-Art. 40
-Bewertung der Angebote
+Art. 40 Bewertung der Angebote
 1
 Sofern die Eignungskriterien und die technischen Spezifikationen erfüllt sind,
 werden die Angebote nach Massgabe der Zuschlagskriterien objektiv, einheitlich und nachvollziehbar geprüft und bewertet. Der Auftraggeber dokumentiert
@@ -1085,12 +1045,10 @@ Erfordert die umfassende Prüfung und Bewertung der Angebote einen erheblichen A
 einer ersten Prüfung unterziehen und rangieren. Auf dieser Grundlage wählt er
 nach Möglichkeit die drei bestrangierten Angebote aus und unterzieht sie einer
 umfassenden Prüfung und Bewertung.
-Art. 41
-Zuschlag
+Art. 41 Zuschlag
 1
 Das vorteilhafteste Angebot erhält den Zuschlag.
-Art. 42
-Vertragsabschluss
+Art. 42 Vertragsabschluss
 1
 Der Vertrag mit dem berücksichtigten Anbieter darf nach Ablauf der Frist für
 die Beschwerde gegen den Zuschlag abgeschlossen werden, es sei denn, das
@@ -1105,8 +1063,7 @@ aufschiebende Wirkung erteilt.
 
 Ist ein Beschwerdeverfahren gegen den Zuschlag hängig, ohne dass die aufschiebende Wirkung verlangt oder gewährt wurde, so teilt der Auftraggeber
 den Vertragsabschluss umgehend dem Gericht mit.
-Art. 43
-Abbruch
+Art. 43 Abbruch
 1
 Der Auftraggeber kann das Vergabeverfahren abbrechen, insbesondere
 wenn:
@@ -1129,8 +1086,7 @@ wird.
 2
 Im Fall eines gerechtfertigten Abbruchs haben die Anbieter keinen Anspruch
 auf eine Entschädigung.
-Art. 44
-Ausschluss vom Verfahren und Widerruf des Zuschlags
+Art. 44 Ausschluss vom Verfahren und Widerruf des Zuschlags
 1
 Der Auftraggeber kann einen Anbieter von einem Vergabeverfahren ausschliessen, aus einem Verzeichnis streichen oder einen ihm bereits erteilten
 Zuschlag widerrufen, wenn festgestellt wird, dass auf den betreffenden Anbieter, seine Organe, eine beigezogene Drittperson oder deren Organe einer der
@@ -1187,8 +1143,8 @@ f
 g
 h
 
-1)
-2)
+6)
+7)
 
 sie haben unwahre oder irreführende Aussagen und Auskünfte gegenüber
 dem Auftraggeber gemacht;
@@ -1204,8 +1160,8 @@ sie missachten die Arbeitsschutzbestimmungen, die Arbeitsbedingungen,
 die Bestimmungen über die Gleichbehandlung von Frau und Mann in Bezug auf die Lohngleichheit oder die Bestimmungen über die Vertraulichkeit, die Bestimmungen des schweizerischen Umweltrechts oder die vom
 Bundesrat bezeichneten internationalen Übereinkommen zum Schutz der
 Umwelt;
-sie haben Melde- oder Bewilligungspflichten nach dem BGSA 1) verletzt;
-sie verstossen gegen das Bundesgesetz vom 19. Dezember 1986 2) gegen
+sie haben Melde- oder Bewilligungspflichten nach dem BGSA6) verletzt;
+sie verstossen gegen das Bundesgesetz vom 19. Dezember 19867) gegen
 den unlauteren Wettbewerb.
 
 SR 822.41
@@ -1215,8 +1171,7 @@ SR 241
 
 731.2-1
 
-Art. 45
-Sanktionen
+Art. 45 Sanktionen
 1
 Der Auftraggeber oder die nach gesetzlicher Anordnung zuständige Behörde
 kann einen Anbieter oder Subunternehmer, der selber oder durch seine Organe in schwerwiegender Weise einen oder mehrere der Tatbestände von Artikel
@@ -1247,8 +1202,7 @@ Werden für einen öffentlichen Auftrag finanzielle Beiträge gesprochen, so
 können diese Beiträge ganz oder teilweise entzogen oder zurückgefordert werden, wenn der Auftraggeber gegen beschaffungsrechtliche Vorgaben verstösst.
 
 7 Fristen und Veröffentlichungen, Statistik
-Art. 46
-Fristen
+Art. 46 Fristen
 1
 Bei der Bestimmung der Fristen für die Einreichung der Angebote oder Teilnahmeanträge trägt der Auftraggeber der Komplexität des Auftrags, der voraussichtlichen Anzahl von Unteraufträgen sowie den Übermittlungswegen
 Rechnung.
@@ -1275,8 +1229,7 @@ oder zu veröffentlichen.
 
 Ausserhalb des Staatsvertragsbereichs beträgt die Frist für die Einreichung
 der Angebote in der Regel mindestens 20 Tage. Bei weitgehend standardisierten Leistungen kann die Frist auf nicht weniger als 5 Tage reduziert werden.
-Art. 47
-Fristverkürzung im Staatsvertragsbereich
+Art. 47 Fristverkürzung im Staatsvertragsbereich
 1
 Der Auftraggeber kann die Minimalfristen nach Artikel 46 Absatz 2 in Fällen
 nachgewiesener Dringlichkeit auf nicht weniger als 10 Tage verkürzen.
@@ -1323,8 +1276,7 @@ Angebotseinreichung auf nicht weniger als 13 Tage verkürzen, sofern er die
 Ausschreibungsunterlagen gleichzeitig mit der Ausschreibung elektronisch veröffentlicht. Nimmt der Auftraggeber Angebote für gewerbliche Waren oder
 Dienstleistungen elektronisch entgegen, so kann er ausserdem die Frist auf
 nicht weniger als 10 Tage verkürzen.
-Art. 48
-Veröffentlichungen
+Art. 48 Veröffentlichungen
 1
 Im offenen und im selektiven Verfahren veröffentlicht der Auftraggeber die
 Vorankündigung, die Ausschreibung, den Zuschlag sowie den Abbruch des
@@ -1378,8 +1330,7 @@ Name und Adresse des berücksichtigten Anbieters;
 Gesamtpreis des berücksichtigten Angebots einschliesslich Mehrwertsteuer.
 7
 Die Kantone können zusätzliche Publikationsorgane vorsehen.
-Art. 49
-Aufbewahrung der Unterlagen
+Art. 49 Aufbewahrung der Unterlagen
 1
 Die Auftraggeber bewahren die massgeblichen Unterlagen im Zusammenhang mit einem Vergabeverfahren während mindestens drei Jahren ab
 rechtskräftigem Zuschlag auf.
@@ -1409,8 +1360,7 @@ Dokumentationen über im Staatsvertragsbereich freihändig vergebene öffentlich
 3
 Alle Unterlagen sind für die Dauer ihrer Aufbewahrung vertraulich zu behandeln, soweit diese Vereinbarung nicht eine Offenlegung vorsieht. Vorbehalten
 bleibt die Auskunftspflicht, soweit hierfür eine gesetzliche Grundlage besteht.
-Art. 50
-Statistik
+Art. 50 Statistik
 1
 Die Kantone erstellen innerhalb von 12 Monaten nach Ablauf jedes Kalenderjahres zuhanden des Staatssekretariats für Wirtschaft (SECO) eine elektronisch geführte Statistik über die Beschaffungen des Vorjahres im Staatsvertragsbereich.
 2
@@ -1440,8 +1390,7 @@ Die Gesamtstatistik des SECO ist unter Vorbehalt des Datenschutzes und der
 Wahrung von Geschäftsgeheimnissen öffentlich zugänglich.
 
 8 Rechtsschutz
-Art. 51
-Eröffnung von Verfügungen
+Art. 51 Eröffnung von Verfügungen
 1
 Der Auftraggeber eröffnet Verfügungen durch Veröffentlichung oder durch individuelle Zustellung an die Anbieter. Die Anbieter haben vor Eröffnung der
 Verfügung keinen Anspruch auf rechtliches Gehör.
@@ -1474,8 +1423,7 @@ berechtigte wirtschaftliche Interessen der Anbieter beeinträchtigt würden;
 oder
 der lautere Wettbewerb zwischen den Anbietern gefährdet würde.
 
-Art. 52
-Beschwerde
+Art. 52 Beschwerde
 1
 Gegen Verfügungen der Auftraggeber ist mindestens ab dem für das Einladungsverfahren massgebenden Auftragswert die Beschwerde an das kantonale Verwaltungsgericht als einzige kantonale Instanz zulässig.
 2
@@ -1490,8 +1438,7 @@ Für Beschwerden gegen Beschaffungen der oberen kantonalen Gerichtsbehörden ist
 
 Ausländische Anbieter sind bei Aufträgen ausserhalb des Staatsvertragsbereichs zur Beschwerde nur zugelassen, soweit der Staat, in dem sie ihren Sitz
 haben, Gegenrecht gewährt.
-Art. 53
-Beschwerdeobjekt
+Art. 53 Beschwerdeobjekt
 1
 Durch Beschwerde anfechtbar sind ausschliesslich die folgenden Verfügungen:
 a
@@ -1532,8 +1479,7 @@ Im Übrigen ist der Rechtsschutz gegen Verfügungen nach dieser Vereinbarung aus
 
 Die Beschwerde gegen den Abschluss von Einzelverträgen nach Artikel 25
 Absätze 4 und 5 ist ausgeschlossen.
-Art. 54
-Aufschiebende Wirkung
+Art. 54 Aufschiebende Wirkung
 1
 Die Beschwerde hat keine aufschiebende Wirkung.
 2
@@ -1550,13 +1496,11 @@ Schriftenwechsel statt.
 
 Ein rechtsmissbräuchliches oder treuwidriges Gesuch um aufschiebende Wirkung wird nicht geschützt. Schadenersatzansprüche des Auftraggebers und
 des berücksichtigten Anbieters sind von den Zivilgerichten zu beurteilen.
-Art. 55
-Anwendbares Recht
+Art. 55 Anwendbares Recht
 1
 Das Verfügungs- und das Beschwerdeverfahren richten sich nach den Bestimmungen der kantonalen Gesetze über die Verwaltungsrechtspflege, soweit
 diese Vereinbarung nichts anderes bestimmt.
-Art. 56
-Beschwerdefrist, Beschwerdegründe und Legitimation
+Art. 56 Beschwerdefrist, Beschwerdegründe und Legitimation
 1
 Beschwerden müssen schriftlich und begründet innert 20 Tagen seit Eröffnung der Verfügung eingereicht werden.
 2
@@ -1582,16 +1526,14 @@ Gegen Zuschläge im freihändigen Verfahren kann nur Beschwerde führen,
 wer nachweist, dass er die nachgefragten Leistungen oder damit substituierbare Leistungen erbringen kann und erbringen will. Es kann nur gerügt werden,
 das freihändige Verfahren sei zu Unrecht angewandt oder der Zuschlag sei
 aufgrund von Korruption erteilt worden.
-Art. 57
-Akteneinsicht
+Art. 57 Akteneinsicht
 1
 Im Verfügungsverfahren besteht kein Anspruch auf Akteneinsicht.
 2
 
 Im Beschwerdeverfahren ist dem Beschwerdeführer auf Gesuch hin Einsicht
 in die Bewertung seines Angebots und in weitere entscheidrelevante Verfahrensakten zu gewähren, soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-Art. 58
-Beschwerdeentscheid
+Art. 58 Beschwerdeentscheid
 1
 Die Beschwerdeinstanz kann in der Sache selbst entscheiden oder diese an
 die Vorinstanz oder an den Auftraggeber zurückweisen. Im Fall einer Zurückweisung hat sie verbindliche Anweisungen zu erteilen.
@@ -1612,15 +1554,13 @@ Gleichzeitig mit der Feststellung der Rechtsverletzung entscheidet die Beschwerd
 Der Schadenersatz ist beschränkt auf die erforderlichen Aufwendungen, die
 dem Anbieter im Zusammenhang mit der Vorbereitung und Einreichung seines
 Angebots erwachsen sind.
-Art. 59
-Revision
+Art. 59 Revision
 1
 Hat die Beschwerdeinstanz über ein Revisionsgesuch zu entscheiden, so gilt
 Artikel 58 Absatz 2 sinngemäss.
 
 9 Behörden
-Art. 60
-Kommission Beschaffungswesen Bund-Kantone
+Art. 60 Kommission Beschaffungswesen Bund-Kantone
 1
 Die Überwachung der internationalen Verpflichtungen der Schweiz im Bereich
 des öffentlichen Beschaffungswesens obliegt der Kommission Beschaffungswesen Bund-Kantone (KBBK). Diese setzt sich paritätisch aus Vertretern des
@@ -1658,8 +1598,7 @@ Die KBBK kann Gutachten erstellen oder Sachverständige damit beauftragen.
 
 Sie gibt sich ein Geschäftsreglement. Dieses bedarf der Genehmigung des
 Bundesrates und des InöB.
-Art. 61
-Interkantonales Organ
+Art. 61 Interkantonales Organ
 1
 Die Mitglieder der an der Vereinbarung beteiligten Kantone in der Schweizerischen Bau-, Planungs- und Umweltdirektoren-Konferenz (BPUK) bilden das Interkantonale Organ für das öffentliche Beschaffungswesen (InöB).
 2
@@ -1698,8 +1637,7 @@ Kanton hat eine Stimme, die von einem Mitglied der Kantonsregierung wahrgenommen
 
 Das InöB arbeitet mit den Konferenzen der Vorsteher der betroffenen kantonalen Direktionen, mit den Fachkonferenzen der Kantone und mit dem Bund
 zusammen.
-Art. 62
-Kontrollen
+Art. 62 Kontrollen
 1
 Die Kantone überwachen die Einhaltung dieser Vereinbarung.
 2
@@ -1721,8 +1659,7 @@ Anspruch auf einen Entscheid.
 Das InöB erlässt hierzu ein Reglement.
 
 10 Schlussbestimmungen
-Art. 63
-Beitritt, Austritt, Änderung und Aufhebung
+Art. 63 Beitritt, Austritt, Änderung und Aufhebung
 1
 Jeder Kanton kann der Vereinbarung durch Erklärung gegenüber dem InöB
 beitreten.
@@ -1738,8 +1675,7 @@ Der Beitritt und der Austritt sowie die Änderung oder Aufhebung dieser Vereinba
 Die Kantone können unter Beachtung der internationalen Verpflichtungen der
 Schweiz Ausführungsbestimmungen insbesondere zu den Artikeln 10, 12 und
 26 erlassen.
-Art. 64
-Übergangsrecht
+Art. 64 Übergangsrecht
 1
 Vergabeverfahren, die vor Inkrafttreten dieser Vereinbarung eingeleitet wurden, werden nach bisherigem Recht zu Ende geführt.
 2
@@ -1747,8 +1683,7 @@ Vergabeverfahren, die vor Inkrafttreten dieser Vereinbarung eingeleitet wurden, 
 Im Fall des Austrittes eines Kantons gilt diese Vereinbarung für die Vergabe
 von öffentlichen Aufträgen, die vor dem Ende eines Kalenderjahres, auf das
 der Austritt wirksam wird, ausgeschrieben werden.
-Art. 65
-Inkrafttreten
+Art. 65 Inkrafttreten
 1
 Diese Vereinbarung tritt in Kraft, sobald ihr zwei Kantone beigetreten sind.
 Das Inkrafttreten wird der Bundeskanzlei durch das InöB zur Kenntnis gebracht.
@@ -1759,9 +1694,8 @@ Vereinbarung vom 15. März 2001.
 
 A1 Anhang 1: Schwellenwerte im Staatsvertragsbereich
 Art. A1-1
-1
-
 Government Procurement Agreement GPA (WTO-Übereinkommen über das öffentliche Beschaffungswesen)
+1
 
 35
 
@@ -1807,26 +1741,20 @@ Telekommunikation
 (400'000 SZR)
 
 Art. A1-2
-
 Gemäss Bilateralem Abkommen zwischen der Europäischen
-Gemeinschaft und der Schweizerischen Eidgenossenschaft sind
-auch folgende Auftraggeber dem Staatsvertragsbereich unterstellt:
-
+Gemeinschaft und der Schweizerischen Eidgenossenschaft sind auch folgende
+Auftraggeber dem Staatsvertragsbereich unterstellt:
 1
 
 Auftraggeber
 
 Auftragswert CHF
-(Auftragswert EURO)
-Bauleistungen (Gesamtwert)
-
 Auftragswert CHF
-(Auftragswert EURO)
-Lieferungen
-
 Auftragswert CHF
-(Auftragswert EURO)
+(Auftragswert EURO) (Auftragswert EURO) (Auftragswert EURO)
+Bauleistungen (GeLieferungen
 Dienstleistungen
+samtwert)
 
 Gemeinden / Bezirke
 
@@ -1870,26 +1798,20 @@ Auftraggeber
 
 36
 Auftragswert CHF
-(Auftragswert EURO)
-Bauleistungen (Gesamtwert)
+Auftragswert CHF
+Auftragswert CHF
+(Auftragswert EURO) (Auftragswert EURO) (Auftragswert EURO)
+Bauleistungen (GeLieferungen
+Dienstleistungen
+samtwert)
 
 Öffentliche sowie auf- 8’000'000 CHF
 grund eines besonde- (5'000'000 EURO)
 ren oder ausschliesslichen Rechts tätige private Unternehmen im
-Bereich der Telekommunikation1)
+Bereich der Telekommunikation8)
 
-Auftragswert CHF
-(Auftragswert EURO)
-Lieferungen
-
-Auftragswert CHF
-(Auftragswert EURO)
-Dienstleistungen
-
-960'000 CHF (600'000
+960'000 CHF (600'000 960'000 CHF (600'000
 EURO)
-
-960'000 CHF (600'000
 EURO)
 
 A2 Anhang 2: Schwellenwerte und Verfahren im von
@@ -1942,14 +1864,14 @@ ab 500'000
 ab 250'000
 
 A3 Anhang 3: Kernübereinkommen der Internationalen
-Arbeitsorganisation (ILO)2)
+Arbeitsorganisation (ILO)9)
 Art. A3-1
 1
 Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit
 (SR 0.822.713.9);
-1)
+8)
 
-2)
+9)
 
 Dieser Bereich ist ausgeklinkt (VO des UVEK über die Nichtunterstellung unter das öffentliche
 Beschaffungsrecht, insbesondere Anhang – SR 172.056.111)
