@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2019-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/617/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/1024/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlichrechtliche Arbeitsverhältnis \*
 
 (Personalgesetz, PersG)
 
-vom 03.06.1998 (Stand 01.01.2019)
+vom 03.06.1998 (Stand 01.02.2022)
 
 Der Landrat von Nidwalden,
 
@@ -384,7 +384,7 @@ beschliesst:
 - 2. \* in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder verschwägert ist;
 - 2a. \* in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener Partnerschaft;
 - 2b. \* in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener Partnerschaft von Geschwistern;
-- 3. in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund, Beirat oder Beistand sie sind;
+- 3. \* in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund oder Beistand sie ist;
 - 4. in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, der sie als Organ angehören, und in Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
 - 5. \* in Sachen, in denen sie mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer Partei in einem Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
 - 6. in Sachen, in denen sie selbst oder eine Partei aus begründeten Bedenken gegen ihre Unbefangenheit den Ausstand verlangen.
@@ -744,6 +744,7 @@ A 1998, 981, 1530
 | 31.01.2018 | 01.01.2019 | Art. 72a | eingefügt | A 2018, 231, 822 |
 | 31.01.2018 | 01.01.2019 | Art. 79a | eingefügt | A 2018, 231, 822 |
 | 31.01.2018 | 01.01.2019 | Art. 83c | eingefügt | A 2018, 231, 822 |
+| 12.02.2020 | 01.02.2022 | Art. 53 Abs. 1, 3. | geändert | A 2020, 327, 2029 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -771,6 +772,7 @@ A 1998, 981, 1530
 | Art. 53 Abs. 1, 2. | 23.01.2008 | 01.05.2008 | geändert | A 2008, 179, 694 |
 | Art. 53 Abs. 1, 2a. | 23.01.2008 | 01.05.2008 | eingefügt | A 2008, 179, 694 |
 | Art. 53 Abs. 1, 2b. | 23.01.2008 | 01.05.2008 | eingefügt | A 2008, 179, 694 |
+| Art. 53 Abs. 1, 3. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
 | Art. 53 Abs. 1, 5. | 23.01.2008 | 01.05.2008 | geändert | A 2008, 179, 694 |
 | Art. 59 Abs. 1, 2. | 18.11.2009 | 01.05.2010 | geändert | A 2009, 2103, A 2010, 739 |
 | Art. 59 Abs. 1, 4a. | 18.11.2009 | 01.05.2010 | eingefügt | A 2009, 2103, A 2010, 739 |
