@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "823.42"
 title: "Reglement über die Beförderung im gemeinsamen 1. Ausbildungsjahr der Hauspflegerinnen und Hauspfleger, der Fachangestellten Gesundheit und der Hauswirtschafterinnen und Hauswirtschafter"
 lang: "fr"
-version: "2003-06-03"
-source: "https://www.lexfind.ch/tolv/24080/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5419"
 format: "pdf"
 ---
@@ -14,50 +14,44 @@ Règlement de promotion de la première année tronc
 commun des formations d'aide familiale, d'assistance en
 soins et santé communautaire et de gestion en économie
 familiale
-du 03.06.2003 (version entrée en vigueur le 03.06.2003)
+du 03.06.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la convention du 1er décembre 2002 entre l'Institut agricole de Grangeneuve et l'Ecole du personnel soignant sur la coopération en matière de formation professionnelle d'aide familial-e, d'assistant et assistante en soins et
 santé communautaire et de gestionnaire en économie familiale;
 Vu l'ordonnance du 21 mai 2002 de la Croix-Rouge suisse sur la formation
 des assistants et assistantes en soins et santé communautaire;
-Vu le règlement du 5 février 2001 concernant l'apprentissage et l'enseigne ment professionnel, les stages et l'examen de fin d'apprentissage d'aide familial-e;
-Vu le règlement du 20 mai 1999 d'apprentissage et d'examen de fin d'ap prentissage de gestionnaire en économie familiale;
-Sur la proposition de la Direction de l'instruction publique, de la culture et
-du sport,
+Vu le règlement du 5 février 2001 concernant l'apprentissage et l'enseignement professionnel, les stages et l'examen de fin d'apprentissage d'aide familial-e;
+Vu le règlement du 20 mai 1999 d'apprentissage et d'examen de fin d'apprentissage de gestionnaire en économie familiale;
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
 
 Arrête:
-1
-
-Buts
-
+1 Buts
 Art. 1
 1
-Le présent règlement définit les principes et modalités d'évaluation prati qués dans les deux sites de formation, à savoir le Centre de formation en
-économie familiale, à Grangeneuve, et l'Ecole du personnel soignant, à Fribourg, pour le programme de formation de la première année tronc commun
-menant aux certificats fédéraux de capacité d'aide familial-e, d'assistant et
-assistante en soins et santé communautaire et de gestionnaire en économie
-familiale.
+Le présent règlement définit les principes et modalités d'évaluation pratiqués dans les deux sites de formation, à savoir le Centre de formation en économie familiale, à Grangeneuve, et l'Ecole du personnel soignant, à Fribourg,
+pour le programme de formation de la première année tronc commun menant
+aux certificats fédéraux de capacité d'aide familial-e, d'assistant et assistante
+en soins et santé communautaire et de gestionnaire en économie familiale.
 2
 Il garantit à chaque apprenti-e les mêmes bases d'évaluation et fixe les
 conditions de promotion en deuxième année de formation.
+
 1
 
 Formations d'aide familiale et de gestion en économie familiale – R
 
-2
-
 823.42
 
-Système d'évaluation sommative
-
+2 Système d'évaluation sommative
 Art. 2
 Principes d'évaluation
 1
-L'évaluation sommative, par le biais d'examens en école (théoriques et
-pratiques), d'un travail écrit effectué lors du dernier stage et d'un rapport de
-stage établi par le ou la responsable de stage vérifie l'atteinte des objectifs
-de fin de première année de formation. Ces objectifs de formation se répartissent dans les domaines d'enseignement suivants:
+L'évaluation sommative, par le biais d'examens en école (théoriques et pratiques), d'un travail écrit effectué lors du dernier stage et d'un rapport de stage
+établi par le ou la responsable de stage vérifie l'atteinte des objectifs de fin de
+première année de formation. Ces objectifs de formation se répartissent dans
+les domaines d'enseignement suivants:
 a) soins et assistance,
 b) conception du milieu et organisation de la vie quotidienne,
 c) administration et logistique (qui peuvent être intégrées dans les autres
@@ -72,11 +66,11 @@ L'éducation physique et sportive ne fait pas l'objet d'une évaluation sommativ
 Art. 3
 Modalités générales
 1
-En école, chaque domaine d'enseignement et chaque branche donnent lieu
-à une ou plusieurs épreuves sommatives.
+En école, chaque domaine d'enseignement et chaque branche donnent lieu à
+une ou plusieurs épreuves sommatives.
 2
-Lors du dernier stage, une production personnelle sous la forme d'un travail écrit effectué par l'apprenti-e et un rapport de stage établi par le ou la
-responsable de stage donnent lieu à une évaluation sommative.
+Lors du dernier stage, une production personnelle sous la forme d'un travail
+écrit effectué par l'apprenti-e et un rapport de stage établi par le ou la responsable de stage donnent lieu à une évaluation sommative.
 3
 Pour chacun des domaines d'enseignement et chacune des branches, il est
 calculé une moyenne des épreuves.
@@ -122,7 +116,7 @@ conception du milieu et organisation de la vie quotidienne;
 b) obtenir la moyenne générale de l'année, égale ou supérieure à 4,0;
 c) obtenir l'appréciation «Acquis» pour le rapport de stage «Option».
 2
-Si une seule de ces conditions n'est pas remplie, l'apprenti-e n'est pas pro mu-e.
+Si une seule de ces conditions n'est pas remplie, l'apprenti-e n'est pas promu-e.
 3
 Est en outre réservé l'article 7.
 4
@@ -131,11 +125,12 @@ Absences
 
 Art. 6
 1
-La fréquentation des cours, des ateliers pratiques et des stages de forma tion pratique est obligatoire.
+La fréquentation des cours, des ateliers pratiques et des stages de formation
+pratique est obligatoire.
 2
-En cas d'absence prolongée de plus de vingt jours (maladie, congés spé ciaux ou autres) lors des cours et ateliers pratiques de la première année,
-l'apprenti-e ne peut être promu-e en deuxième année. Les directions de sites
-imposent le complément de formation nécessaire à l'acquisition des compétences professionnelles en vue d'une promotion en deuxième année.
+En cas d'absence prolongée de plus de vingt jours (maladie, congés spéciaux
+ou autres) lors des cours et ateliers pratiques de la première année, l'apprentie ne peut être promu-e en deuxième année. Les directions de sites imposent le
+complément de formation nécessaire à l'acquisition des compétences professionnelles en vue d'une promotion en deuxième année.
 
 3
 
@@ -143,21 +138,22 @@ Formations d'aide familiale et de gestion en économie familiale – R
 
 823.42
 
-3
-
-En cas d'absence prolongée de plus de quatre jours et demi (maladie,
-congés spéciaux ou autres) en stage de formation pratique en première an née, l'apprenti-e est tenu-e d'effectuer un stage supplémentaire de deux semaines durant les vacances d'été de l'année scolaire en cours pour être promu-e en deuxième année. Les directions de sites déterminent le choix et les
-modalités du stage en fonction de la situation.
+En cas d'absence prolongée de plus de quatre jours et demi (maladie, congés
+spéciaux ou autres) en stage de formation pratique en première année, l'apprenti-e est tenu-e d'effectuer un stage supplémentaire de deux semaines durant les vacances d'été de l'année scolaire en cours pour être promu-e en
+deuxième année. Les directions de sites déterminent le choix et les modalités
+du stage en fonction de la situation.
 4
 Les cas exceptionnels, en particulier ceux qui sont liés à une maladie ou à
 un accident occasionnant une interruption durable de la formation, sont examinés individuellement par les directions de sites.
+3
+
 5
 
 Possibilité de répéter une année de formation
 
 Art. 7
 1
-En cas de non-promotion, la direction du site dont dépend administrative ment l'apprenti-e détermine, dans chaque cas et après étude du dossier et audition de l'intéressé-e, si:
+En cas de non-promotion, la direction du site dont dépend administrativement l'apprenti-e détermine, dans chaque cas et après étude du dossier et audition de l'intéressé-e, si:
 a) l'apprenti-e peut reprendre le cours de sa formation en répétant l'année
 scolaire;
 b) la direction du site met un terme à la formation de l'apprenti-e.
@@ -166,19 +162,14 @@ b) la direction du site met un terme à la formation de l'apprenti-e.
 Réclamation et recours
 
 Art. 8
-1
 Toute décision prise à l'égard d'un ou d'une apprenti-e peut, dans les dix
-jours qui suivent la notification de la décision contestée, faire l'objet d'une
-réclamation auprès de la direction du site dont dépend administrativement
-l'apprenti-e.
+jours qui suivent la notification de la décision contestée, faire l'objet d'une réclamation auprès de la direction du site dont dépend administrativement l'apprenti-e.
 2
-Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un
-recours soit à la Direction de l'instruction publique, de la culture et du sport,
-soit à la Direction des institutions, de l'agriculture et des forêts.
-7
+Toute décision sur réclamation peut, dans les dix jours, faire l'objet d'un recours soit à la Direction de la formation et des affaires culturelles, soit à la
+Direction des institutions, de l'agriculture et des forêts.
+1
 
-Entrée en vigueur
-
+7 Entrée en vigueur
 Art. 9
 1
 Ce règlement entre en vigueur immédiatement.
@@ -188,45 +179,54 @@ Ce règlement entre en vigueur immédiatement.
 823.42
 
 Formations d'aide familiale et de gestion en économie familiale – R
-
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
 03.06.2003
+01.04.2022
 
 Acte
+Art. 8 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 03.06.2003
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 03.06.2003
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2003_101
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 8 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 03.06.2003
+01.04.2022
 
 5
 
 2003_101
+2022_045
