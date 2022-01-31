@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211589/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.15
 Ordonnance sur les études d'impact sur l'environnement et
 les procédures décisives (OEIEP)
-du 02.07.2002 (version entrée en vigueur le 01.01.2022)
+du 02.07.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 7 octobre 1983 sur la protection de l'environnement;
@@ -83,11 +83,10 @@ pour les cas fixés aux articles 62 et suivants LATeC;
 c) le permis d'implantation pour les cas prévus à l'article 152 LATeC;
 d) le permis de construire pour tous les autres cas (art. 135ss LATeC).
 3
-La Direction de l'aménagement, de l'environnement et des constructions
-(DAEC) est l'autorité compétente pour les cas mentionnés aux lettres a et b et
-pour ceux qui sont mentionnés à la lettre d lorsque le projet est situé hors de
-la zone à bâtir (art. 16a et 24 de la loi fédérale sur l'aménagement du territoire
-et art. 136 LATeC).
+La Direction du développement territorial, des infrastructures, de la mobilité
+et de l'environnement (DIME) est l'autorité compétente pour les cas mentionnés aux lettres a et b et pour ceux qui sont mentionnés à la lettre d lorsque le
+projet est situé hors de la zone à bâtir (art. 16a et 24 de la loi fédérale sur
+l'aménagement du territoire et art. 136 LATeC).
 4
 Le préfet est l'autorité compétente pour les cas mentionnés aux lettres c et d
 de l'alinéa 2.
@@ -106,8 +105,8 @@ Procédure décisive selon la loi sur le domaine public
 Pour les projets dont la réalisation dépend uniquement de la loi sur le domaine public (Annexe 4), la procédure décisive est celle de l'autorisation ou
 de la concession (art. 21ss de la loi du 4 février 1972 sur le domaine public).
 2
-La Direction de l'aménagement, de l'environnement et des constructions est
-l'autorité compétente.
+La Direction du développement territorial, des infrastructures, de la mobilité
+et de l'environnement est l'autorité compétente.
 3
 Le SEn est le service de coordination.
 Art. 6
@@ -117,8 +116,8 @@ Pour les projets dont la réalisation dépend de la loi sur les routes (Annexe
 2), la procédure décisive est celle de l'approbation du plan de route (art. 37 de
 la loi sur les routes).
 2
-La Direction de l'aménagement, de l'environnement et des constructions est
-l'autorité compétente.
+La Direction du développement territorial, des infrastructures, de la mobilité
+et de l'environnement est l'autorité compétente.
 3
 Le Service des ponts et chaussées est le service de coordination.
 Art. 7
@@ -158,7 +157,6 @@ c)
 d)
 e)
 f)
-
 g)
 
 3
@@ -272,11 +270,8 @@ La présente ordonnance entre en vigueur avec effet rétroactif au 1 er juillet
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
-
 Annexe 2:
-
 Annexe 3:
-
 Annexe 4:
 
 Installations soumises à l'EIE pour lesquelles la procédure décisive dépend de la loi du 2 décembre 2008 sur l'aménagement
@@ -358,6 +353,9 @@ Annexe 1
 27.02.2018
 02.04.2019
 14.12.2021
+01.04.2022
+01.04.2022
+01.04.2022
 
 Annexe 2
 Annexe 3
@@ -374,6 +372,9 @@ Annexe 2
 Annexe 4
 Art. 7 al. 4
 Art. 7 al. 3
+Art. 5 al. 3
+Art. 5a al. 2
+Art. 6 al. 2
 
 Type de
 modification
@@ -414,6 +415,11 @@ contenu modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+
+7
 
 Entrée en
 vigueur
@@ -457,6 +463,9 @@ Source (ROF depuis 2002)
 01.03.2018
 01.04.2019
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 2010_041
 2010_041
@@ -473,14 +482,9 @@ Source (ROF depuis 2002)
 2018_014
 2019_023
 2021_186
-
-Entrée en
-vigueur
-01.07.2002
-01.01.2010
-01.03.2018
-
-Source (ROF depuis 2002)
+2022_045
+2022_045
+2022_045
 
 2002_077
 2002_120
@@ -505,33 +509,14 @@ Source (ROF depuis 2002)
 2010_041
 2010_041
 
+810.15
+
+Etudes d'impact sur l'environnement – O
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
 Préambule
-
-Type de
-modification
-acte de base
-modifié
-modifié
-
-Adoption
-02.07.2002
-15.03.2010
-27.02.2018
-
-7
-
-2002_077
-2010_041
-2018_014
-
-810.15
-
-Etudes d'impact sur l'environnement – O
-Elément touché
 Art. 3
 Art. 3
 Art. 3
@@ -541,8 +526,11 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5
+Art. 5 al. 3
 Art. 5a
+Art. 5a al. 2
 Art. 6
+Art. 6 al. 2
 Art. 7
 Art. 7
 Art. 7 al. 3
@@ -569,6 +557,10 @@ Annexe 4
 
 Type de
 modification
+acte de base
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -579,6 +571,8 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -608,6 +602,9 @@ Adoption
 
 Source (ROF depuis 2002)
 
+02.07.2002
+15.03.2010
+27.02.2018
 14.11.2002
 01.12.2009
 15.03.2010
@@ -617,8 +614,11 @@ Source (ROF depuis 2002)
 01.12.2009
 15.03.2010
 27.02.2018
+01.04.2022
 27.02.2018
+01.04.2022
 14.11.2002
+01.04.2022
 14.11.2002
 27.03.2007
 14.12.2021
@@ -640,6 +640,9 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.07.2002
+01.01.2010
+01.03.2018
 01.01.2003
 01.01.2010
 01.01.2010
@@ -649,8 +652,11 @@ vigueur
 01.01.2010
 01.01.2010
 01.03.2018
+01.02.2022
 01.03.2018
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
 01.03.2007
 01.01.2022
@@ -690,6 +696,9 @@ vigueur
 
 8
 
+2002_077
+2010_041
+2018_014
 2002_120
 2009_133
 2010_041
@@ -699,8 +708,11 @@ vigueur
 2009_133
 2010_041
 2018_014
+2022_045
 2018_014
+2022_045
 2002_120
+2022_045
 2002_120
 2007_044
 2021_186

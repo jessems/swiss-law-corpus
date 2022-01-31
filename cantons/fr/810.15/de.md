@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.15"
 title: "Verordnung über die Umweltverträglichkeitsprüfungen und die massgeblichen Verfahren"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211589/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5701"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.15
 Verordnung über die Umweltverträglichkeitsprüfungen und
 die massgeblichen Verfahren (UVPVV)
-vom 02.07.2002 (Fassung in Kraft getreten am 01.01.2022)
+vom 02.07.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
@@ -87,8 +87,8 @@ RPBG).
 3
 Für die Fälle nach Absatz 2 Bst. a und b sowie für Projekte ausserhalb der
 Bauzonen nach Absatz 2 Bst. d (Art. 16a und 24 des Bundesgesetzes über die
-Raumplanung und Art. 136 RPBG) ist die Raumplanungs-, Umwelt- und
-Baudirektion (RUBD) zuständig.
+Raumplanung und Art. 136 RPBG) ist die Direktion für Raumentwicklung,
+Infrastruktur, Mobilität und Umwelt (RIMU) zuständig.
 4
 Der Oberamtmann ist die zuständige Behörde für die in Absatz 2 Bst. c und
 d erwähnten Fälle.
@@ -109,7 +109,7 @@ Sachen
 Für Projekte, deren Realisierung ausschliesslich vom Gesetz über die öffentlichen Sachen abhängt (Anhang 4), ist die Konzession oder die Bewilligung das massgebliche Verfahren (Art. 21 ff. des Gesetzes vom 4. Februar
 1972 über die öffentlichen Sachen).
 2
-Die Raumplanungs-, Umwelt- und Baudirektion ist die zuständige Behörde.
+Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist die zuständige Behörde.
 3
 Das AfU ist die Koordinationsbehörde.
 Art. 6
@@ -118,7 +118,7 @@ Massgebliches Verfahren gemäss Strassengesetz
 Für Projekte, deren Realisierung vom Strassengesetz (Anhang 2) abhängt,
 ist die Plangenehmigung das massgebliche Verfahren (Art. 37 Strassengesetz).
 2
-Die Raumplanungs-, Umwelt- und Baudirektion ist die zuständige Behörde.
+Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt ist die zuständige Behörde.
 3
 Das Tiefbauamt ist die Koordinationsbehörde.
 Art. 7
@@ -144,7 +144,6 @@ Die Koordinationsbehörden nach den Artikeln 5, 5a, 6 und 7 dieser Verordnung ne
 Die Koordinationsbehörde muss namentlich:
 a) vorgängig die Gesuchstellerin oder den Gesuchsteller, die Umweltschutzfachstelle und die übrigen vom Projekt betroffenen Dienststellen
 zusammenbringen, um alle für die Ausarbeitung des Projekts notwendigen Informationen zu sammeln;
-
 3
 
 810.15
@@ -266,10 +265,8 @@ Diese Verordnung wird rückwirkend auf den 1. Juli 2002 in Kraft gesetzt.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
-
 Anhang 2:
 Anhang 3:
-
 Anhang 4:
 
 UVP-pflichtige Anlagen, für die das massgebliche Verfahren
@@ -353,6 +350,9 @@ Anhang 1
 27.02.2018
 02.04.2019
 14.12.2021
+01.04.2022
+01.04.2022
+01.04.2022
 
 Anhang 2
 Anhang 3
@@ -369,6 +369,9 @@ Anhang 2
 Anhang 4
 Art. 7 Abs. 4
 Art. 7 Abs. 3
+Art. 5 Abs. 3
+Art. 5a Abs. 2
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -406,6 +409,9 @@ geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -472,6 +478,9 @@ Quelle (ASF seit 2002)
 01.03.2018
 01.04.2019
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 2010_041
 2010_041
@@ -488,49 +497,38 @@ Quelle (ASF seit 2002)
 2018_014
 2019_023
 2021_186
-
-Inkrafttreten
-01.07.2002
-01.01.2010
-01.03.2018
-01.01.2003
-01.01.2010
-
-Quelle (ASF seit 2002)
-2002_077
-2010_041
-2018_014
-2002_120
-2009_133
+2022_045
+2022_045
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Ingress
-Ingress
-Art. 3
-Art. 3
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
 geändert
 
 Beschluss
 02.07.2002
 15.03.2010
-27.02.2018
-14.11.2002
-01.12.2009
 
 7
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2002
+2002_077
+01.01.2010
+2010_041
 
 810.15
 
 Umweltverträglichkeitsprüfungen – V
 Berührtes Element
+Ingress
+Art. 3
+Art. 3
 Art. 3
 Art. 3
 Art. 4
@@ -538,8 +536,11 @@ Art. 5
 Art. 5
 Art. 5
 Art. 5
+Art. 5 Abs. 3
 Art. 5a
+Art. 5a Abs. 2
 Art. 6
+Art. 6 Abs. 2
 Art. 7
 Art. 7
 Art. 7 Abs. 3
@@ -572,7 +573,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -599,6 +606,9 @@ Inhalt geändert
 eingefügt
 
 Beschluss
+27.02.2018
+14.11.2002
+01.12.2009
 15.03.2010
 27.02.2018
 14.11.2002
@@ -606,8 +616,11 @@ Beschluss
 01.12.2009
 15.03.2010
 27.02.2018
+01.04.2022
 27.02.2018
+01.04.2022
 14.11.2002
+01.04.2022
 14.11.2002
 27.03.2007
 14.12.2021
@@ -628,6 +641,9 @@ Beschluss
 15.03.2010
 
 Inkrafttreten
+01.03.2018
+01.01.2003
+01.01.2010
 01.01.2010
 01.03.2018
 01.01.2003
@@ -635,8 +651,11 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.03.2018
+01.02.2022
 01.03.2018
+01.02.2022
 01.01.2003
+01.02.2022
 01.01.2003
 01.03.2007
 01.01.2022
@@ -657,6 +676,9 @@ Inkrafttreten
 01.01.2010
 
 Quelle (ASF seit 2002)
+2018_014
+2002_120
+2009_133
 2010_041
 2018_014
 2002_120
@@ -664,8 +686,11 @@ Quelle (ASF seit 2002)
 2009_133
 2010_041
 2018_014
+2022_045
 2018_014
+2022_045
 2002_120
+2022_045
 2002_120
 2007_044
 2021_186
