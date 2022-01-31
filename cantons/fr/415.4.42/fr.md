@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "415.4.42"
 title: "Verordnung über die Entschädigung für die Praktikumsbetreuung auf der Vorschul- oder Primarschulstufe"
 lang: "fr"
-version: "2002-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.4.42/versions/5190/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/415.4.42/versions/7388/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5795"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les honoraires pour l'encadrement de stages dans les classes enfantines et primaires
 
-du 13.05.2003 (version entrée en vigueur le 01.09.2002)
+du 13.05.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,12 +33,12 @@ Arrête:
 
 <sup>1</sup> Les enseignants et enseignantes qui reçoivent des candidats et candidates à l'enseignement dans les classes enfantines et primaires sont en principe rétribués comme il suit:
 
-- a) une semaine entière: Fr. 300
-- b) un jour isolé: Fr. 60
+- a) une semaine entière:
+- b) un jour isolé:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) peut décider de varier la rétribution pour une semaine entière en fonction des éléments suivants:
+<sup>1</sup> La Direction de la formation et des affaires culturelles (ci-après: la Direction) peut décider de varier la rétribution pour une semaine entière en fonction des éléments suivants:
 
 - a) nombre de stagiaires par classe (1, 2 ou plus);
 - b) type de stage: stage d'enseignement normal, stage dans l'autre région linguistique, stage final en responsabilité.
@@ -80,9 +80,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 13.05.2003 | Acte | acte de base | 01.09.2002 | 2003_063 |
+| 04.03.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 13.05.2003 | 01.09.2002 | 2003_063 |
+| Art. 2 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
