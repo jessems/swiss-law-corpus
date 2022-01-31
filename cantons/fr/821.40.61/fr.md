@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "fr"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6583/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/7413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques à la suite du coronavirus
 
 (OME COVID-19)
 
-du 06.04.2020 (version entrée en vigueur le 11.09.2020)
+du 06.04.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -52,7 +52,7 @@ Arrête:
 
 <sup>2</sup> Les montants alloués au travers des différentes mesures font l'objet d'ordonnances séparées.
 
-<sup>3</sup> La Direction de l'économie et de l'emploi est chargée d'assurer, en coordination avec la Direction des finances, le suivi financier et comptable de chacune des mesures décidées.
+<sup>3</sup> La Direction de l'économie, de l'emploi et de la formation professionnelle est chargée d'assurer, en coordination avec la Direction des finances, le suivi financier et comptable de chacune des mesures décidées.
 
 ###### Art. 3 Instruments de soutien économique – Prêts et cautionnements
 
@@ -62,7 +62,7 @@ Arrête:
 
 ###### Art. 4 Instruments de soutien économique – Nouvelle politique régionale
 
-<sup>1</sup> En matière de Nouvelle politique régionale, la Direction de l'économie et de l'emploi est autorisée à avancer le paiement à fonds perdu, au sens de l'article 19b de la loi du 3 octobre 1996 sur la promotion économique, pour la période 2020–2023.
+<sup>1</sup> En matière de Nouvelle politique régionale, la Direction de l'économie, de l'emploi et de la formation professionnelle est autorisée à avancer le paiement à fonds perdu, au sens de l'article 19b de la loi du 3 octobre 1996 sur la promotion économique, pour la période 2020–2023.
 
 ###### Art. 5 Soutien sectoriel spécifique – Culture, sport et tourisme
 
@@ -93,6 +93,8 @@ Arrête:
 | 01.09.2020 | Art. 7 | titre modifié | 11.09.2020 | 2020_106 |
 | 01.09.2020 | Art. 7 al. 1 | modifié | 11.09.2020 | 2020_106 |
 | 01.09.2020 | Art. 7 al. 2 | modifié | 11.09.2020 | 2020_106 |
+| 01.04.2022 | Art. 2 al. 3 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -100,6 +102,8 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 06.04.2020 | 13.03.2020 | 2020_037 |
 | Art. 2 al. 1 | modifié | 03.06.2020 | 03.06.2020 | 2020_071 |
+| Art. 2 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 | titre modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
 | Art. 7 al. 1 | modifié | 01.09.2020 | 11.09.2020 | 2020_106 |
 | Art. 7 al. 2 | modifié | 01.09.2020 | 11.09.2020 | 2020_106 |

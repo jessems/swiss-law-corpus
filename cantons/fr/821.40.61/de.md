@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.61"
 title: "Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus"
 lang: "de"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/6583/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.61/versions/7413/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen infolge des Coronavirus
 
 (WMV-COVID-19)
 
-vom 06.04.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 06.04.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>2</sup> Die in Form verschiedener Massnahmen gewährten Beträge werden in getrennten Verordnungen geregelt.
 
-<sup>3</sup> Die Volkswirtschaftsdirektion wird beauftragt, in Koordination mit der Finanzdirektion die finanzielle und buchhalterische Kontrolle jeder beschlossenen Massnahme sicherzustellen.
+<sup>3</sup> Die Volkswirtschafts- und Berufsbildungsdirektion wird beauftragt, in Koordination mit der Finanzdirektion die finanzielle und buchhalterische Kontrolle jeder beschlossenen Massnahme sicherzustellen.
 
 ###### Art. 3 Instrumente zur wirtschaftlichen Unterstützung – Darlehen und Bürgschaften
 
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### Art. 4 Instrumente zur wirtschaftlichen Unterstützung – Neue Regionalpolitik
 
-<sup>1</sup> Im Bereich der Neuen Regionalpolitik wird die Volkswirtschaftsdirektion ermächtigt, die A-Fonds-Perdu-Beiträge im Sinn von Artikel 19b des Gesetzes vom 3. Oktober 1996 über die Wirtschaftsförderung, für die Jahre 2020–2023 vorzuschiessen.
+<sup>1</sup> Im Bereich der Neuen Regionalpolitik wird die Volkswirtschafts- und Berufsbildungsdirektion ermächtigt, die A-Fonds-Perdu-Beiträge im Sinn von Artikel 19b des Gesetzes vom 3. Oktober 1996 über die Wirtschaftsförderung, für die Jahre 2020–2023 vorzuschiessen.
 
 ###### Art. 5 Spezifische Unterstützung für gewisse Wirtschaftszweige – Kultur, Sport und Tourismus
 
@@ -93,6 +93,8 @@ beschliesst:
 | 01.09.2020 | Art. 7 | Titel geändert | 11.09.2020 | 2020_106 |
 | 01.09.2020 | Art. 7 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
 | 01.09.2020 | Art. 7 Abs. 2 | geändert | 11.09.2020 | 2020_106 |
+| 01.04.2022 | Art. 2 Abs. 3 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -100,6 +102,8 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.04.2020 | 13.03.2020 | 2020_037 |
 | Art. 2 Abs. 1 | geändert | 03.06.2020 | 03.06.2020 | 2020_071 |
+| Art. 2 Abs. 3 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 | Titel geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
 | Art. 7 Abs. 1 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
 | Art. 7 Abs. 2 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
