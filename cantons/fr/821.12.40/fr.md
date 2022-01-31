@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.12.40"
 title: "Beschluss über die Zulassungsergänzungen für die Krankenpflegeschule"
 lang: "fr"
-version: "2008-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.40/versions/5481/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.12.40/versions/7407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5561"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté relatif aux compléments d'admission à l'Ecole du personnel soignant
 
-du 10.07.2001 (version entrée en vigueur le 01.07.2008)
+du 10.07.2001 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport institue une commission responsable des stages. Cette dernière est placée sous l'autorité de la direction administrative de l'instance cantonale de coordination prévue par la convention intercantonale créant la HES-S2.
+<sup>1</sup> La Direction de la formation et des affaires culturelles institue une commission responsable des stages. Cette dernière est placée sous l'autorité de la direction administrative de l'instance cantonale de coordination prévue par la convention intercantonale créant la HES-S2.
 
 ###### Art. 3
 
@@ -52,6 +52,7 @@ BL/AGS 2001 f 329 / d 332
 | 04.02.2003 | Titre de l'acte | modifié | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 1 | modifié | 01.01.2003 | 2003_029 |
 | 20.08.2008 | Art. 1 | modifié | 01.07.2008 | 2008_091 |
+| 01.04.2022 | Art. 2 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -62,5 +63,6 @@ BL/AGS 2001 f 329 / d 332
 | Art. 1 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 1 | modifié | 20.08.2008 | 01.07.2008 | 2008_091 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 
 [^1]: Acte classé sous 428.82 jusqu'au 31.12.2002.
