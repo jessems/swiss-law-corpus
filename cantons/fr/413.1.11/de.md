@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.1.11"
 title: "Reglement über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/26918/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/259906/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5843"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.1.11
 Reglement über die Berufs-, Studien- und
 Laufbahnberatung
-vom 11.05.2010 (Fassung in Kraft getreten am 01.09.2010)
+vom 11.05.2010 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. März 2007 über die Berufs-, Studien- und
@@ -27,24 +27,26 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Dieses Reglement regelt den Vollzug des Gesetzes über die Berufs-, Studien- und Laufbahnberatung.
+Dieses Reglement regelt den Vollzug des Gesetzes über die Berufs-, Studien- und Laufbahnberatung 1).
 Art. 2
 Beraterinnen und Berater
 1
-Die Berufs-, Studien- und Laufbahnberatung (die Berufsberatung) kann
-von allen Personen, die im Kanton Freiburg ihren Wohnsitz haben oder hier
-eine Ausbildung absolvieren, in Anspruch genommen werden. Personen aus
-anderen Kantonen können die Beratungsdienste ebenfalls in Anspruch nehmen, sofern mit ihrem Wohnkanton eine Gegenrechtsvereinbarung über die
-Inanspruchnahme und/oder die Unentgeltlichkeit von Leistungen besteht.
+Die Berufs-, Studien- und Laufbahnberatung (die Berufsberatung) kann von
+allen Personen, die im Kanton Freiburg ihren Wohnsitz haben oder hier eine
+Ausbildung absolvieren, in Anspruch genommen werden. Personen aus anderen Kantonen können die Beratungsdienste ebenfalls in Anspruch nehmen,
+sofern mit ihrem Wohnkanton eine Gegenrechtsvereinbarung über die Inanspruchnahme und/oder die Unentgeltlichkeit von Leistungen besteht.
 2
-Die Beratung wird auf Ersuchen der betreffenden Personen erteilt. Die Beraterinnen und Berater sorgen jedoch dafür, dass die Schülerinnen und
-Schüler sich mit ihrer Schul- und Berufswahl auseinandersetzen, und laden
-sie ein, die dazu nötigen Schritte zu unternehmen.
+Die Beratung wird auf Ersuchen der betreffenden Personen erteilt. Die Beraterinnen und Berater sorgen jedoch dafür, dass die Schülerinnen und Schüler sich mit ihrer Schul- und Berufswahl auseinandersetzen, und laden sie ein,
+die dazu nötigen Schritte zu unternehmen.
 Art. 3
 Kostenpflichtige Leistungen
 1
-Zu den kostenpflichtigen Leistungen gehören namentlich das Erstellen ei ner Kompetenzbilanz im Rahmen des Anerkennungs- und Validierungver fahrens für Bildungsleistungen sowie die in Erfüllung eines Auftrags oder
-einer Leistungsvereinbarung ausgeführten Arbeiten.
+Zu den kostenpflichtigen Leistungen gehören namentlich das Erstellen einer
+Kompetenzbilanz im Rahmen des Anerkennungs- und Validierungverfahrens
+für Bildungsleistungen sowie die in Erfüllung eines Auftrags oder einer Leistungsvereinbarung ausgeführten Arbeiten.
+1)
+
+SGF 413.1.1
 
 1
 
@@ -55,21 +57,20 @@ Berufs-, Studien- und Laufbahnberatung – R
 Art. 4
 Qualität
 1
-Für die Leistungen in der Berufs-, Studien- und Laufbahnberatung wird
-ein Qualitätssicherungs- und Qualitätsförderungsverfahren eingerichtet.
+Für die Leistungen in der Berufs-, Studien- und Laufbahnberatung wird ein
+Qualitätssicherungs- und Qualitätsförderungsverfahren eingerichtet.
 Art. 5
 Vorbereitung auf die erste Berufswahl
 1
 Die Vorbereitung auf die erste Berufswahl erfolgt insbesondere durch
-berufskundliche Informations- und Sensibilisierungsveranstaltungen im
-Rahmen des Unterrichts sowie durch Elternveranstaltungen, Besichtigungen, Schnupperlehren und die Bereitstellung von Dokumentationsmaterial.
-Die Berufswahlvorbereitung ist ein kontinuierlich angelegter Prozess, der
-während der Orientierungsschule durchlaufen wird.
+berufskundliche Informations- und Sensibilisierungsveranstaltungen im Rahmen des Unterrichts sowie durch Elternveranstaltungen, Besichtigungen,
+Schnupperlehren und die Bereitstellung von Dokumentationsmaterial. Die
+Berufswahlvorbereitung ist ein kontinuierlich angelegter Prozess, der während der Orientierungsschule durchlaufen wird.
 2
 In den Schulen wird sie von den Beraterinnen und Beratern oder von dafür
 ausgebildeten Lehrpersonen vermittelt.
 3
-Die Eltern tragen die Erstverantwortung für die Berufsberatung ihres Kin des. Ihr Einbezug in den Berufswahlprozess wird gefördert.
+Die Eltern tragen die Erstverantwortung für die Berufsberatung ihres Kindes. Ihr Einbezug in den Berufswahlprozess wird gefördert.
 Art. 6
 Lehrstellen
 1
@@ -86,10 +87,13 @@ Amt für Berufsberatung und Erwachsenenbildung
 Das Amt übt – zusätzlich zu den im Gesetz vorgesehenen – folgende Aufgaben aus:
 a) Es erstellt eine Jahresplanung seiner Tätigkeiten.
 b) Gemeinsam mit den Beraterinnen und Beratern legt es die Methoden,
-Instrumente und Programme für die Ausübung der Beratungstätigkei ten fest.
+Instrumente und Programme für die Ausübung der Beratungstätigkeiten
+fest.
 c) Es koordiniert auf Kantonsebene die Kontakte mit den Wirtschaftskreisen.
-d) Es ist zuständig für die Organisation der obligatorischen Weiterbildung des Personals.
-e) Für den Dokumentationsdienst stellt es die Dokumentation von kantonalem Interesse zusammen, beteiligt sich an interkantonalen Dokumentationsarbeiten, sorgt für die laufende Aktualisierung der Internetseiten des Amtes und wirkt an der nationalen Plattform mit.
+d) Es ist zuständig für die Organisation der obligatorischen Weiterbildung
+des Personals.
+e) Für den Dokumentationsdienst stellt es die Dokumentation von kantonalem Interesse zusammen, beteiligt sich an interkantonalen Dokumentationsarbeiten, sorgt für die laufende Aktualisierung der Internetseiten
+des Amtes und wirkt an der nationalen Plattform mit.
 2
 
 413.1.11
@@ -100,7 +104,6 @@ Berufs-, Studien- und Laufbahnberatung – R
 Es kann den Beraterinnen und Beratern besondere Aufgaben übertragen.
 
 Art. 8
-
 Regionale Berufsinformationszentren und Berufsberatungsstellen
 1
 Die Schülerinnen und Schüler richten sich in erster Linie an das Berufsinformationszentrum und die Berufsberatungsstelle ihrer Region.
@@ -108,12 +111,10 @@ Die Schülerinnen und Schüler richten sich in erster Linie an das Berufsinforma
 Schülerinnen und Schüler mit grossen schulischen Schwierigkeiten werden
 gezielt betreut.
 3
-Die Berufsberatung der Schülerinnen und Schüler mit einer Behinderung
-erfolgt in Zusammenarbeit mit den zuständigen Stellen.
+Die Berufsberatung der Schülerinnen und Schüler mit einer Behinderung erfolgt in Zusammenarbeit mit den zuständigen Stellen.
 4
-Die Direktion für Erziehung, Kultur und Sport (die Direktion) erlässt
-Richtlinien für die Zusammenarbeit zwischen der Berufs-, Studien- und
-Laufbahnberatung und den Orientierungsschulen.
+Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion)
+erlässt Richtlinien für die Zusammenarbeit zwischen der Berufs-, Studienund Laufbahnberatung und den Orientierungsschulen.
 Art. 9
 Studienberatungsstelle
 1
@@ -121,12 +122,12 @@ Die Studienberatungsstelle berät die Schülerinnen und Schüler der Sekundarstu
 die Interesse an einem tertiären Bildungsgang haben, können sich ebenfalls
 an die Studienberatungsstelle wenden.
 2
-Sie arbeitet mit den Schulen der Sekundarstufe 2 und der Tertiärstufe zu sammen.
+Sie arbeitet mit den Schulen der Sekundarstufe 2 und der Tertiärstufe zusammen.
 Art. 10
 
 Berufsinformationszentrum und Berufsberatungsstelle für Erwachsene
 1
-Das Berufsinformationszentrum und die Berufsberatungsstelle für Erwachsene sind auf die Beratung und Information von Erwachsenen speziali siert.
+Das Berufsinformationszentrum und die Berufsberatungsstelle für Erwachsene sind auf die Beratung und Information von Erwachsenen spezialisiert.
 2
 Das Zentrum stellt eine Fachdokumentation über die berufliche Weiterbildung, Umschulung und Wiedereingliederung zur Verfügung.
 3
@@ -137,18 +138,22 @@ Mitarbeiterinnen und Mitarbeiter
 Die Arbeitszeit der in den Schulen tätigen Beraterinnen und Berater wird
 den Bedürfnissen des Amtes angepasst.
 2
-Die in den Schulen tätigen Beraterinnen und Berater können ihr Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auflösen. Der Rücktritt muss auf das Ende eines Schuljahres oder eines Semesters erfolgen. Ein Rücktritt auf einen anderen Zeitpunkt kann nur aus wichtigen Gründen oder im gegenseitigen Einvernehmen eingereicht werden.
+Die in den Schulen tätigen Beraterinnen und Berater können ihr Arbeitsverhältnis unter Einhaltung einer Kündigungsfrist von drei Monaten auflösen.
+Der Rücktritt muss auf das Ende eines Schuljahres oder eines Semesters erfolgen. Ein Rücktritt auf einen anderen Zeitpunkt kann nur aus wichtigen
+Gründen oder im gegenseitigen Einvernehmen eingereicht werden.
+
 3
 
 413.1.11
 
 Berufs-, Studien- und Laufbahnberatung – R
-3
 
-Die Mitarbeitenden können an einem anderen Arbeitsort eingesetzt werden, wenn die Entwicklung des Beratungsbedarfs in der Bevölkerung dies
-erfordert.
+Die Mitarbeitenden können an einem anderen Arbeitsort eingesetzt werden,
+wenn die Entwicklung des Beratungsbedarfs in der Bevölkerung dies erfordert.
 4
 Die Direktion beurteilt bei der Anstellung die Gleichwertigkeit der Ausbildung der Beraterinnen und Berater.
+3
+
 Art. 12
 Besondere Aufgaben
 1
@@ -167,8 +172,8 @@ Finanzierung
 Art. 13
 Kosten der regionalen Zentren
 1
-Die regionalen Berufsinformationszentren und Berufsberatungsstellen
-übermitteln ihren Voranschlag und die Abrechnung ihrer Kosten, die zulasten der Gemeinden gehen, dem Amt zur Kenntnisnahme.
+Die regionalen Berufsinformationszentren und Berufsberatungsstellen übermitteln ihren Voranschlag und die Abrechnung ihrer Kosten, die zulasten der
+Gemeinden gehen, dem Amt zur Kenntnisnahme.
 4
 
 Schlussbestimmungen
@@ -182,8 +187,8 @@ Art. 15
 Änderung bisherigen Rechts
 1
 Das Reglement vom 6. Juli 2004 für das Lehrpersonal, das der Direktion
-für Erziehung, Kultur und Sport untersteht (LPR) (SGF 415.0.11) wird wie
-folgt geändert:
+für Bildung und kulturelle Angelegenheiten untersteht (LPR) (SGF 415.0.11)
+wird wie folgt geändert:
 ...
 Art. 16
 Inkrafttreten
@@ -195,33 +200,56 @@ Dieses Reglement tritt am 1. September 2010 in Kraft.
 413.1.11
 
 Berufs-, Studien- und Laufbahnberatung – R
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 11.05.2010
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
+Art. 8 Abs. 4
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.09.2010
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
 2010_057
+2022_026
+2022_026
+
+Inkrafttreten
+01.09.2010
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2010_057
+2022_026
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 8 Abs. 4
+Art. 15 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 
 Beschluss
 11.05.2010
+04.03.2022
+04.03.2022
 
 5
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.09.2010
-2010_057
