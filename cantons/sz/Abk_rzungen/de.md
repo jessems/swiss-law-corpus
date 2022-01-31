@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/206709/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/225130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32679"
 format: "pdf-layout"
 ---
@@ -15,8 +15,7 @@ format: "pdf-layout"
 
 | Abl | Amtsblatt des Kantons Schwyz |
 |---|---|
-| AS | Amtliche Sammlung des Bundesrechts BG Bundesgesetz |
-| DR | Dienstreglement der Kantonspolizei EG Einführungsgesetz |
+| AS | Amtliche Sammlung des Bundesrechts BG Bundesgesetz EG Einführungsgesetz |
 | GS | Gesetzsammlung des Kantons Schwyz, neue Folge seit 1892 KRB Kantonsratsbeschluss |
 | KVV | Kantonale Vollziehungs- bzw. Vollzugsverordnung |
 | RGS | Amtliche Sammlung aller noch geltenden Gesetze und Verordnungen des Kantons Schwyz bis 1889. Neue revidierte, nach Materien geordnete Ausgabe in zwei Bänden, 1892 |
@@ -25,7 +24,7 @@ RRB Regierungsratsbeschluss
 
 | SR | Systematische Sammlung des Bundesrechts |
 |---|---|
-| SRSZ | Systematische Gesetzsammlung des Kantons Schwyz |
+| SRSZ | Systematische Gesetzsammlung des Kanton Schwyz |
 
 VO Verordnung VV Vollzugsverordnung
 
@@ -53,7 +52,7 @@ DSG Denkmalschutzgesetz DSV Denkmalschutzverordnung
 
 # Abkürzungsverzeichnis
 
-| EGzSchKG | Einführungsgesetz zum Bundesgesetz über Schuld betreibung und Konkurs |
+| EGzSchKG | Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs |
 |---|---|
 | EGzStromVG | Einführungsgesetz zum Stromversorgungsgesetz |
 | EGzSVG | Einführungsgesetz zum Strassenverkehrsgesetz |
@@ -93,6 +92,7 @@ GGStV Grundstückgewinnsteuerverordnung
 | IKTV | Verordnung über die Informations- und Kommunikations-Technologie |
 | IPHV | Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch |
 | IRV | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung) |
+| IUV | Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten von universitären Hochschulen (Interkantonale Universitätsvereinbarung) |
 | IVHSM | Interkantonale Vereinbarung über die hochspezialisierte Medizin |
 | IVöB | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen |
 | IVRV | Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees |
@@ -117,12 +117,12 @@ KRWG Kantonsratswahlgesetz KTG Kurtaxengesetz KV Kantonsverfassung
 
 | KVAV | Verordnung über die amtliche Vermessung |
 |---|---|
-| KVPStA | Kantonale Verordnung über die pauschale Steueranrechnung |
 
 # Abkürzungsverzeichnis
 
-| KVStV | Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |
+| KVStA | Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern |
 |---|---|
+| KVStV | Kantonale Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer |
 | KWaG | Kantonales Waldgesetz KWRG Wasserrechtsgesetz |
 | KWRV | Vollzugsverordnung zum Wasserrechtsgesetz LG Landwirtschaftsgesetz |
 | LSchätzG | Gesetz über die steueramtliche Schätzung landwirtschaftlicher Grundstücke und Gewerbe |
@@ -140,7 +140,7 @@ MSG Mittelschulgesetz MSV Mittelschulverordnung
 | PBV | Vollzugsverordnung zum Planungs- und Baugesetz |
 | PG | Personal- und Besoldungsgesetz (Personalgesetz) |
 | PGL | Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule |
-| PKG | Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz) PolG Polizeigesetz |
+| PKG | Gesetz über die Pensionskasse des Kantons Schwyz (Pensionskassengesetz) PolG Polizeigesetz PolV Polizeiverordnung |
 | PReglN | Prüfungsreglement für Notare |
 | PV | Personal- und Besoldungsverordnung (Personalverordnung) |
 | PVL | Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule |
@@ -150,9 +150,9 @@ MSG Mittelschulgesetz MSV Mittelschulverordnung
 | ShG | Gesetz über die Sozialhilfe |
 | ShV | Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung) |
 
-SpitG Spitalgesetz StG Steuergesetz
-
 # Abkürzungsverzeichnis
+
+SpitG Spitalgesetz StG Steuergesetz
 
 | StHG | Gesetz über die Haftung des Gemeinwesens und die Verantwortlichkeit seiner Funktionäre |
 |---|---|
