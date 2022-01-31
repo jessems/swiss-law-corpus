@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.22"
 title: "Verordnung über die Organisation des öffentlichen Beschaffungswesens"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206381/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213580/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23870"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’organisation des marchés publics (OOMP)
-du 05.11.2014 (état au 01.05.2021)
+du 05.11.2014 (état au 01.02.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 20, alinéa 4 et l'article 21, alinéa 1 de la loi du 20 juin 1995 sur l'or ganisation du Conseil-exécutif et de l'administration (loi d'organisation,
@@ -94,6 +94,23 @@ Art. 6
 Standardisation
 1
 Les achats sont réalisés autant que possible suivant des procédures uniformes, ainsi qu'en vertu de spécifications fonctionnelles et de normes techniques uniformes.
+Art. 6a *
+Durabilité
+1
+Les services d'achat prennent en considération le caractère durable des prestations achetées.
+2
+
+Ils prévoient à cette fin des critères correspondants ou des spécifications
+techniques, pour autant que cela n'implique pas une restriction excessive de la
+concurrence.
+3
+
+Ils tiennent compte dans le prix, lorsque c'est possible, de tous les coûts pendant et après la durée d'utilisation prévue de la prestation.
+
+3
+
+731.22
+
 Art. 7
 Coopération
 1
@@ -106,11 +123,6 @@ Les services d'achat peuvent faire participer des organisations cantonales
 chargées de tâches publiques qui ne relèvent pas de la présente ordonnance à
 des achats de l'administration cantonale, si le montant des charges supplémentaires qui en résulte pour l'administration cantonale est inférieur à celui des
 économies qu'elle réalise grâce à cette participation.
-
-3
-
-731.22
-
 Art. 8
 Politique fournisseurs
 1
@@ -144,26 +156,20 @@ Intégrité et traçabilité
 1
 Les services d'achat garantissent l'intégrité et la traçabilité de leurs achats, au
 moyen notamment des mesures suivantes:
-a
+a* …
 
+731.22
 b
 
-La justification des décisions d'adjudication comprend au minimum les
-éléments suivants: soumissionnaires, prix offerts et le cas échéant montants finaux corrigés, ainsi que nombre de points par critère selon l'appel
-d'offres ou l'invitation.
+4
+
 Les décisions suivantes sont confirmées par la signature électronique ou
 manuscrite d'au moins deux personnes lorsque le seuil de la procédure
 sur invitation est atteint: définition des exigences, adjudication, conclusion, modification ou résiliation du contrat.
 
 Art. 12
+
 Surveillance
-1
-Les Directions et la Chancellerie d'Etat s'assurent que les services d'achat qui
-leur sont subordonnés respectent les prescriptions relatives aux marchés publics.
-
-731.22
-
-4
 
 3 Organisation des achats
 3.1 Compétence pour l'achat de biens et de services
@@ -172,10 +178,8 @@ Principe
 1
 Les achats de biens et de services sont réalisés,
 a
-b*
-
 lorsque l'annexe le prévoit, de manière centralisée par la CAC;
-pour les prestations de construction, par les offices compétents de la Direction des travaux publics et des transports (DTT) selon les prescriptions
+b * pour les prestations de construction, par les offices compétents de la Direction des travaux publics et des transports (DTT) selon les prescriptions
 applicables;
 c
 dans les autres cas, de manière décentralisée par les services demandeurs.
@@ -329,9 +333,8 @@ les réponses aux interventions parlementaires dans le domaine des
 achats lorsqu'elles concernent les tâches des services d'achat de plusieurs Directions.
 f
 Il assure le secrétariat de la CCA.
-g
-Il attribue des certificats selon l'article 20, alinéa 2 de l'ordonnance du 16
-octobre 2002 sur les marchés publics (OCMP)1).
+g * Il attribue des certificats conformément à l'article 7, alinéa 4 de l'ordonnance du 17 novembre 2021 concernant l’accord intercantonal sur les
+marchés publics (OAIMP)1).
 h
 Il informe sur son offre de prestations et sur ses activités.
 i
@@ -344,6 +347,7 @@ l
 Il collecte et publie des informations statistiques sur les marchés publics.
 m Il reçoit les requêtes des organisations des employeurs et des employés
 en relation avec la pratique de l'administration en matière d'achats.
+n * Il assiste si nécessaire les autorités de surveillance dans leur activité.
 2
 L'Office d'informatique et d'organisation (OIO) assume les tâches du BCCA.
 Art. 20
@@ -356,7 +360,6 @@ b
 c
 d
 e
-
 1)
 
 la Chancellerie d'Etat (CHA) pour le matériel de bureau, les imprimés, les
@@ -369,7 +372,6 @@ management de l'entretien, l'exploitation des bâtiments et le mobilier de
 bureau,
 l'OIO pour les technologies de l'information et de la communication (TIC),
 l'Administration des finances (AF) pour les assurances.
-
 RSB 731.21
 
 731.22
@@ -395,7 +397,7 @@ de la représentation du canton dans la coopération intercantonale, dans
 leur domaine de compétence.
 
 Art. 21
-Collaboration et procédure en cas de désaccord
+Collaboration *
 1
 Les organes chargés des achats travaillent en partenariat dans l'accomplissement de leurs tâches. Ils correspondent directement entre eux.
 2
@@ -439,13 +441,13 @@ RSB 152.211
 2.
 
 Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la police et des affaires militaires (Ordonnance d'organisation
-POM, OO POM):1)
-Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (Ordonnance d'organisation FIN, OO FIN): 2)
+POM, OO POM):2)
+Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (Ordonnance d'organisation FIN, OO FIN): 3)
 Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (Ordonnance
-d'organisation TTE, OO TTE):3)
-Ordonnance du 18 mai 2005 sur le personnel (OPers): 4)
-Ordonnance fixant les émoluments de l'administration cantonale (Ordonnance sur les émoluments; OEmo):5)
-Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP): 6)
+d'organisation TTE, OO TTE):4)
+Ordonnance du 18 mai 2005 sur le personnel (OPers): 5)
+Ordonnance fixant les émoluments de l'administration cantonale (Ordonnance sur les émoluments; OEmo):6)
+Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP): 7)
 
 3.
 4.
@@ -460,12 +462,12 @@ La présente ordonnance entre en vigueur le 1er janvier 2015.
 
 Berne, le 5 novembre 2014
 
-1)
 2)
 3)
 4)
 5)
 6)
+7)
 
 RSB 152.221.141
 RSB 152.221.171
@@ -486,10 +488,24 @@ Tableau des modifications par date de décision
 Décision
 05.11.2014
 10.03.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
 
 Entrée en vigueur
 01.01.2015
 01.05.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Elément
 
@@ -499,12 +515,33 @@ Référence ROB
 
 Texte législatif
 Art. 13 al. 1, b
+Art. 6a
+Art. 11 al. 1, a
+Art. 12 al. 1
+Art. 19 al. 1, g
+Art. 19 al. 1, n
+Art. 21
+Annexe 1
 
 première version
 modifié
+introduit
+abrogé
+abrogé
+modifié
+introduit
+titre modifié
+Contenu modifié
 
 14-109
 21-026
+21-111
+21-111
+21-111
+21-111
+21-111
+21-111
+21-111
 
 11
 
@@ -516,31 +553,66 @@ Elément
 Décision
 
 Texte législatif
+Art. 6a
+Art. 11 al. 1, a
+Art. 12 al. 1
 Art. 13 al. 1, b
+Art. 19 al. 1, g
+Art. 19 al. 1, n
+Art. 21
+Annexe 1
 
 05.11.2014
+17.11.2021
+17.11.2021
+17.11.2021
 10.03.2021
+17.11.2021
+17.11.2021
+17.11.2021
+17.11.2021
 
 Entrée en vigueur
 01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
 01.05.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Modification
 
 Référence ROB
 
 première version
+introduit
+abrogé
+abrogé
 modifié
+modifié
+introduit
+titre modifié
+Contenu modifié
 
 14-109
+21-111
+21-111
+21-111
 21-026
+21-111
+21-111
+21-111
+21-111
 
 1
 
 731.22-A1
 
 Annexe 1 aux articles 13 et 20
-(état au 01.01.2015)
+(état au 01.02.2022)
 No
 1.
 1.1
@@ -548,37 +620,38 @@ No
 1.3
 1.4
 1.5
+1.6
+2.
+
+2.2
+2.3
 
 Prestation
 Achats de la CAC de la CHA
-Imprimés (p. ex. livres, brochures, dépliants)
+Imprimés, enveloppes
 Matériel de bureau
 Produits de presse
 Ouvrages spécialisés
 Services de courrier
-
-1.6
-
-Prestations postales (courriers A et B)
-
-2.
-
+Prestations de services postaux
 Achats de la CAC de la POCA
-Véhicules destinés à des usages spéAchat, entretien et élimination de véhicules standards (p.
-ciaux (p. ex. entretien des routes, consex. voitures de tourisme, voitures de livraison et véhicules à
-tructions, sauvetage ou exploitation foresdeux roues)
-tière)
+Achat, entretien et élimination de véhicules standards (p.
+ex. voitures de tourisme, voitures de livraison et véhicules à
+deux roues)
 Déplacement avec les transports publics
-Déplacements en avion, à l'étranger
 Location ou partage de véhicules
-Véhicules spéciaux
-Carburant spécial pour machines et appaCarburant
-reils
+
+2.4
+
+Carburant
+
+3.
+3.1
+
 Achats de la CAC de l'OIO
 Applications du groupe
 Logiciels disponibles dans toutes les unités administratives
-(y compris licences, maintenance, support et développeApplications spécialisées
-ment)
+(y compris licences, maintenance, support et développement)
 Services de base TIC
 Organisation et sécurité
 Direction et réalisation de projets TIC
@@ -599,13 +672,10 @@ abonnement)
 Infrastructure
 Réseaux, y compris réseaux longues distances (WAN),
 réseaux locaux (LAN) et réseaux sans fil (WLAN)
+Prestations d'impression et de copie
 
 2.1
-2.2
-2.3
-2.4
-3.
-3.1
+
 3.1.1
 3.2
 3.2.1
@@ -622,16 +692,23 @@ réseaux locaux (LAN) et réseaux sans fil (WLAN)
 3.2.3.3
 3.2.4
 3.2.4.1
+3.2.4.2
 
 Exceptions et délimitations
 
 Revues spécialisées et périodiques
 
-Paquets, courrier en recommandé, express, actes judiciaires et courrier A+, etc.
+Véhicules destinés à des usages spéciaux
+(p. ex. entretien des routes, constructions,
+sauvetage ou exploitation forestière)
+Déplacements en avion, à l'étranger
+Véhicules spéciaux
+Carburant spécial pour machines et appareils
+
+Applications spécialisées
 
 2
 No
-3.2.4.2
 3.2.4.3
 4.
 4.1
@@ -643,43 +720,12 @@ No
 5.1.1.3
 5.1.2
 5.1.2.1
-
-731.22-A1
-Prestation
-Prestations d'impression et de copie
-Exploitation technique des applications (y compris monitoring et reporting)
-Achats de la CAC de l'AF
-Contrats d'assurance
-Achats de la CAC de l'OIC
-Exploitation et entretien
-Fourniture
-Combustibles (mazout, gaz, copeaux de bois, granulé de
-bois)
-Electricité (approvisionnement bâtiment et site, courant
-vert)
-Sources lumineuses standardisées pour infrastructure du
-bâtiment
-Elimination
-Elimination de matériaux recyclables (p. ex. papier, métal,
-verre, matériaux lumineux, PET, etc.)
-
 5.1.2.2
 
-Elimination de documents papier confidentiels (conteneurs
-de collecte de sociétés spécialisées)
-
-5.1.2.3.
-
-Autres éliminations de déchets selon accord avec les destinataires des prestations
+5.1.2.3
 
 5.1.3
-
-Nettoyage et entretien
-
 5.1.3.1
-
-Nettoyage interne et externe de bâtiments administratifs et
-de leurs sites
 
 5.1.3.2
 
@@ -690,87 +736,97 @@ de leurs sites
 5.1.4.1
 5.1.5
 
+731.22-A1
+Prestation
 Exceptions et délimitations
-
+Exploitation technique des applications (y compris monitoring et reporting)
+Achats de la CAC de l'AF
+Contrats d'assurance
+Achats de la CAC de l'OIC
+Exploitation et entretien
+Fourniture
+Combustibles (mazout, gaz, copeaux de bois, granulé de
+bois)
+Electricité (approvisionnement bâtiment et site, courant vert)
+Sources lumineuses standardisées pour infrastructure du
 Eclairage des routes (OPC)
-
+bâtiment
+Elimination
+Elimination de matériaux recyclables (p. ex. papier, métal,
 Matériaux pollués
-Elimination de supports de données
-électroniques, achat et exploitation de
-déchiqueteuses
+verre, matériaux lumineux, PET, etc.)
+Elimination de supports de données élecElimination de documents papier confidentiels (conteneurs
+troniques, achat et exploitation de déchide collecte de sociétés spécialisées)
+queteuses
 – Eaux usées, eaux et boues des routes
 – Ordures ménagères
-– Déchets spéciaux (p. ex. produits chimiques, cadavres, déchets de cuisine, de
-laboratoire ou d'exploitation)
-
-Sites de travail, écoles, centres psychiatriques, centres d'entretien, établissements, centres d'expertises et d'examens,
+Autres éliminations de déchets selon accord avec les desti– Déchets spéciaux (p. ex. produits
+nataires des prestations
+chimiques, cadavres, déchets de cuisine, de laboratoire ou d'exploitation)
+Nettoyage et entretien
+Sites de travail, écoles, centres psychiaNettoyage interne et externe de bâtiments administratifs et
+triques, centres d'entretien, établissede leurs sites
+ments, centres d'expertises et d'examens,
 etc.
 – Sel et produits à épandre abrasifs
 – Infrastructures routières (OPC)
-– Sites de travail, écoles, centres psychiaService hivernal pour bâtiments administratifs et leurs sites
-triques, centres d'entretien, établissements, centres d'expertises et d'examens,
-etc.
-– Sites de travail, terrains de sport, centres psychiatriques, centres d'entretien,
-établissements, centres d'expertises et
-Espaces verts (entretien des extérieurs des bâtiments)
+– Sites de travail, écoles, centres psyService hivernal pour bâtiments administratifs et leurs sites
+chiatriques, centres d'entretien, établissements, centres d'expertises et
 d'examens, etc.
+– Sites de travail, terrains de sport,
+centres psychiatriques, centres d'entretien, établissements, centres d'experEspaces verts (entretien des extérieurs des bâtiments)
+tises et d'examens, etc.
 – Plantes à l'intérieur des bâtiments
 – Infrastructures routières (OPC)
-Elimination primaire des déchets (collecte et acheminement – Tri des déchets et des matériaux recydes déchets vers le point d'élimination)
+Elimination primaire des déchets (collecte et acheminement Tri des déchets et des matériaux recydes déchets vers le point d'élimination)
 clables
 Exploitation
-Conciergerie et services techniques pour bâtiments admi– Sites de travail, écoles, centres psychianistratifs (exploitation et surveillance des installations,
-triques, centres d'entretien, établisseréalisation et documentation de contrôles de fonctionnements, centres d'expertises et d'examens,
-ment, remplacement de consommables, etc.)
+Conciergerie et services techniques pour bâtiments admiSites de travail, écoles, centres psychianistratifs (exploitation et surveillance des installations, réali- triques, centres d'entretien, établissesation et documentation de contrôles de fonctionnement,
+ments, centres d'expertises et d'examens,
+remplacement de consommables, etc.)
 etc.
 Maintien en état
 
 3
 No
 
-5.1.5.1
-
-5.2
-5.2.1
-
-5.2.1.1
-
-5.2.1.2
-5.2.2
-5.2.2.1
-5.2.3
-5.2.3.1
-
-731.22-A1
 Prestation
 Maintien en état des installations et des éléments de construction (maintien en état des éléments en relation avec le
-bâtiment, tels que portails, systèmes de détection d'incendie, dispositifs d'alarme, dispositifs de fermeture, ascenseurs et engins élévateurs, etc.)
+5.1.5.1 bâtiment, tels que portails, systèmes de détection d'incendie, dispositifs d'alarme, dispositifs de fermeture, ascenseurs et engins élévateurs, etc.)
+5.2
 Services
+5.2.1
 Mobilier
+Achat de mobilier de bureau (achat de mobilier standard du
+poste de travail de bureau, comme tables, sièges, élé5.2.1.1
+ments, étagères et lampadaires dans le cadre de l'éclairage
+de base)
+Entretien de mobilier de bureau (entretien et réparation de
+mobilier standard du poste de travail de bureau, comme
+5.2.1.2
+tables, sièges, éléments, étagères et lampadaires dans le
+cadre de l'éclairage de base)
+5.2.2
+Déménagement
+Achat de prestations de déménagement (évaluation des
+5.2.2.1
+entreprises de déménagement)
+5.2.3
+Autres services
+5.2.3.1 Selon accord avec les bénéficiaires de prestations
 
+731.22-A1
 Exceptions et délimitations
 – Maintien en état des infrastructures et
-du mobilier d'exploitation dans le domaine
-de responsabilité des utilisateurs
+du mobilier d'exploitation dans le domaine de responsabilité des utilisateurs
 – Infrastructures routières (OPC)
 
 Mobilier d'exploitation et mobilier spécial
-Achat de mobilier de bureau (achat de mobilier standard du
 (p. ex. pour salles de réunion, écoles,
-poste de travail de bureau, comme tables, sièges, éléateliers, bibliothèques, secteur de la
-ments, étagères et lampadaires dans le cadre de l'éclairage
+ateliers, bibliothèques, secteur de la
 restauration, de la santé ou de l'exécution
-de base)
 des peines)
-Entretien de mobilier de bureau (entretien et réparation de
-mobilier standard du poste de travail de bureau, comme
 Mobilier d'exploitation et mobilier spécial
-tables, sièges, éléments, étagères et lampadaires dans le
-cadre de l'éclairage de base)
-Déménagement
-Achat de prestations de déménagement (évaluation des
-Planification et coordination, réalisation
-entreprises de déménagement)
-de déménagements
-Autres services
-Selon accord avec les bénéficiaires de prestations
+
+Planification et coordination, réalisation de
+déménagements
