@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.16"
 title: "Verordnung über den Tarif der Gebühren und Verfahrenskosten im Bereich der Raumplanung und des Bauwesens"
 lang: "fr"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.16/versions/5333/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.16/versions/7425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6572"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant le tarif des émoluments et des frais de procédure dans le domaine de l'aménagement du territoire et des constructions
 
-du 30.06.2015 (version entrée en vigueur le 01.07.2017)
+du 30.06.2015 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,7 +43,7 @@ Arrête:
 
 <sup>1</sup> La présente ordonnance fixe le tarif des émoluments et des frais de procédure pour toutes les prestations effectuées en matière d'aménagement du territoire et de constructions, à savoir:
 
-- a) Direction de l'aménagement, de l'environnement et des constructions:
+- a) Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement:
   -  pour les autorisations et décisions qu'elle prononce en sa qualité d'autorité cantonale compétente hors de la zone à bâtir;
   -  pour les décisions qu'elle prononce en matière de procédure de rétablissement de l'état conforme au droit hors de la zone à bâtir;
   -  pour les autres autorisations et décisions qu'elle accorde en vertu des attributions qui lui sont dévolues par la loi;
@@ -84,9 +84,9 @@ Arrête:
 
 <sup>3</sup> Les montants se composent comme il suit:
 
-- a) Inspection des lieux, par collaborateur ou collaboratrice: Fr. 100 /h
-- b) Séance de coordination, par collaborateur ou collaboratrice: Fr. 100 /h
-- c) Saisie des documents pour une demande préalable ou pour une demande de permis (procédure ordinaire ou simplifiée) dans l'application pour la gestion de la procédure de permis de construire: Fr. 80 /h
+- a) Inspection des lieux, par collaborateur ou collaboratrice:
+- b) Séance de coordination, par collaborateur ou collaboratrice:
+- c) Saisie des documents pour une demande préalable ou pour une demande de permis (procédure ordinaire ou simplifiée) dans l'application pour la gestion de la procédure de permis de construire:
 
 # 2 Plans d'aménagement
 
@@ -99,25 +99,25 @@ Arrête:
 <sup>1</sup> Les émoluments pour la procédure d'examen des plans d'aménagement sont fixés comme il suit:
 
 - a) Plan d'aménagement local:
-  -  émolument de base par dossier: Fr. 500
-  -  examen du dossier: Fr. 1000 à 10'000
+  -  émolument de base par dossier:
+  -  examen du dossier:
 - b) Plan d'aménagement de détail:
-  -  émolument de base par dossier: Fr. 500
-  -  examen du dossier: Fr. 1000 à 7500
+  -  émolument de base par dossier:
+  -  examen du dossier:
 
 <sup>2</sup> Les émoluments pour les décisions d'approbation de plans sont fixés comme il suit:
 
-- a) Décision d'approbation jusqu'à un total d'émoluments inférieur à 3000 francs: Fr. 500
-- b) Décision d'approbation jusqu'à un total d'émoluments dès 3000 francs et plus: Fr. 1000
+- a) Décision d'approbation jusqu'à un total d'émoluments inférieur à 3000 francs:
+- b) Décision d'approbation jusqu'à un total d'émoluments dès 3000 francs et plus:
 
-<sup>3</sup> Dans les cas où la Direction de l'aménagement, de l'environnement et des constructions statue simultanément sur des recours, les frais découlant de ces procédures sont régis par le tarif des frais de procédure et des indemnités en matière de juridiction administrative.
+<sup>3</sup> Dans les cas où la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement statue simultanément sur des recours, les frais découlant de ces procédures sont régis par le tarif des frais de procédure et des indemnités en matière de juridiction administrative.
 
 ###### Art. 8 Commissions
 
 <sup>1</sup> Les émoluments des commissions pour la procédure d'examen des plans d'aménagement sont fixés comme il suit:
 
-- a) Emolument de base par dossier: Fr. 150
-- b) Examen du dossier: Fr. 300 à 3000
+- a) Emolument de base par dossier:
+- b) Examen du dossier:
 
 # 3 Permis
 
@@ -129,12 +129,12 @@ Arrête:
 
 <sup>1</sup> Les émoluments pour la procédure ordinaire d'examen des demandes de permis sont fixés comme il suit (par cas):
 
-- a) Emolument de base par dossier: Fr. 150
+- a) Emolument de base par dossier:
 - b) Examen du dossier en fonction du coût des travaux projetés:
-  -  jusqu'à 2 000 000 de francs: 2 ‰ (minimum Fr. 150)
-  -  par tranche supplémentaire de 1 000 000 de francs: 1 ‰
-  -  à partir de 5'000'000 de francs: Fr. 7000
-- c) Autorisation spéciale hors de la zone à bâtir: Fr. 100 à 800
+  -  jusqu'à 2 000 000 de francs:
+  -  par tranche supplémentaire de 1 000 000 de francs:
+  -  à partir de 5'000'000 de francs:
+- c) Autorisation spéciale hors de la zone à bâtir:
 
 <sup>2</sup> En cas de projet particulièrement complexe, l'émolument peut être majoré de 50 % au maximum. Cette majoration n'est applicable qu'au montant prévu à l'alinéa 1 let. b ci-dessus.
 
@@ -142,12 +142,12 @@ Arrête:
 
 <sup>1</sup> Les émoluments pour la procédure d'examen des demandes de permis d'exploiter des matériaux sont fixés comme il suit:
 
-- a) Emolument de base par dossier: Fr. 150
+- a) Emolument de base par dossier:
 - b) Emolument en fonction du volume autorisé:
-  -  jusqu'à 99'999 m³: Fr. 1000
-  -  de 100'000 m³ à 299'999 m³: Fr. 3000
-  -  dès 300'000 m³ et plus: Fr. 5000
-- c) Autorisation d'exploitation: Fr. 100 à 800
+  -  jusqu'à 99'999 m³:
+  -  de 100'000 m³ à 299'999 m³:
+  -  dès 300'000 m³ et plus:
+- c) Autorisation d'exploitation:
 
 <sup>2</sup> Les montants fixés à l'alinéa 1 let. a et b ci-dessus peuvent être majorés de 200 à 2000 francs en cas de coordination particulière à mener, notamment en cas d'étude d'impact ou de demande de défrichement.
 
@@ -157,16 +157,16 @@ Arrête:
 
 <sup>1</sup> Les émoluments pour la procédure simplifiée d'examen des demandes de permis sont fixés comme il suit:
 
-- a) Emolument de base par dossier: Fr. 100
-- b) Examen du dossier: Fr. 50 à 500
-- c) Autorisation spéciale hors de la zone à bâtir: Fr. 100 à 500
+- a) Emolument de base par dossier:
+- b) Examen du dossier:
+- c) Autorisation spéciale hors de la zone à bâtir:
 
 ###### Art. 13 Commissions
 
 <sup>1</sup> Les frais pour le traitement par les commissions des demandes de permis de construire sont fixés comme il suit:
 
-- a) Emolument de base par dossier: Fr. 100
-- b) Examen du dossier: Fr. 100 à 2000
+- a) Emolument de base par dossier:
+- b) Examen du dossier:
 
 # 4 Rétablissement de l'état conforme au droit
 
@@ -176,8 +176,8 @@ Arrête:
 
 <sup>2</sup> Les émoluments sont fixés comme il suit:
 
-- a) Emolument de base par dossier: Fr. 100
-- b) Examen du dossier et décision: Fr. 100 à 10'000
+- a) Emolument de base par dossier:
+- b) Examen du dossier et décision:
 
 # 5 Autres procédures cantonales
 
@@ -187,9 +187,9 @@ Arrête:
 
 <sup>2</sup> Les émoluments sont fixés comme il suit:
 
-- a) Pour toute décision fondée sur la compétence cantonale pour les constructions et installations hors de la zone à bâtir: Fr. 100 à 1000
-- b) Pour toute décision en matière de remaniement de terrains à bâtir et de régularisation de limites: Fr. 100 à 500
-- c) Pour toute décision d'approbation d'un règlement communal: Fr. 100 à 500
+- a) Pour toute décision fondée sur la compétence cantonale pour les constructions et installations hors de la zone à bâtir:
+- b) Pour toute décision en matière de remaniement de terrains à bâtir et de régularisation de limites:
+- c) Pour toute décision d'approbation d'un règlement communal:
 
 # 6 Dispositions finales
 
@@ -211,10 +211,14 @@ Arrête:
 |---|---|---|---|---|
 | 30.06.2015 | Acte | acte de base | 01.07.2015 | 2015_070 |
 | 19.06.2017 | Art. 5 | modifié | 01.07.2017 | 2017_054 |
+| 18.03.2022 | Art. 1 al. 1, a) | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 7 al. 3 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 30.06.2015 | 01.07.2015 | 2015_070 |
+| Art. 1 al. 1, a) | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 | modifié | 19.06.2017 | 01.07.2017 | 2017_054 |
+| Art. 7 al. 3 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
