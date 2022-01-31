@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "Abkürzungen"
 title: "Abkürzungsverzeichnis"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/206709/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/225130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32679"
 format: "pdf"
 ---
@@ -16,7 +16,6 @@ Allgemeine Abkürzungen
 Abl
 AS
 BG
-DR
 EG
 GS
 KRB
@@ -32,7 +31,6 @@ VV
 Amtsblatt des Kantons Schwyz
 Amtliche Sammlung des Bundesrechts
 Bundesgesetz
-Dienstreglement der Kantonspolizei
 Einführungsgesetz
 Gesetzsammlung des Kantons Schwyz, neue Folge
 seit 1892
@@ -44,7 +42,7 @@ Neue revidierte, nach Materien geordnete Ausgabe
 in zwei Bänden, 1892
 Regierungsratsbeschluss
 Systematische Sammlung des Bundesrechts
-Systematische Gesetzsammlung des Kantons Schwyz
+Systematische Gesetzsammlung des Kanton Schwyz
 Verordnung
 Vollzugsverordnung
 
@@ -65,7 +63,7 @@ EGzGSchG
 EGzNSG
 EGzOR
 EGzRLG
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 Archivgesetz
 Archivverordnung
@@ -128,8 +126,7 @@ IFSV
 
 2
 
-Einführungsgesetz zum Bundesgesetz über Schuld
-betreibung und Konkurs
+Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs
 Einführungsgesetz zum Stromversorgungsgesetz
 Einführungsgesetz zum Strassenverkehrsgesetz
 Einführungsgesetz zum Umweltschutzgesetz
@@ -174,6 +171,7 @@ Ik-GBV
 IKTV
 IPHV
 IRV
+IUV
 IVHSM
 IVöB
 IVRV
@@ -201,15 +199,16 @@ KRWG
 KTG
 KV
 KVAV
-KVPStA
-
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
 Verordnung über die Ersterfassung und Führung des
 Grundbuchs mittels Informatik
 Verordnung über die Informations- und Kommunikations-Technologie
 Konkordat über Errichtung und Betrieb einer interkantonalen Polizeischule Hitzkirch
 Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung)
+Interkantonale Vereinbarung über die Beiträge an die
+Ausbildungskosten von universitären Hochschulen
+(Interkantonale Universitätsvereinbarung)
 Interkantonale Vereinbarung über die hochspezialisierte Medizin
 Interkantonale Vereinbarung über das öffentliche
 Beschaffungswesen
@@ -241,11 +240,10 @@ Kantonsratswahlgesetz
 Kurtaxengesetz
 Kantonsverfassung
 Verordnung über die amtliche Vermessung
-Kantonale Verordnung über die pauschale Steueranrechnung
-
 3
 
 Abkürzungsverzeichnis
+KVStA
 KVStV
 KWaG
 KWRG
@@ -267,6 +265,7 @@ PG
 PGL
 PKG
 PolG
+PolV
 PReglN
 PV
 PVL
@@ -275,11 +274,10 @@ SEG
 SFV
 ShG
 ShV
-SpitG
-StG
 
 4
 
+Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern
 Kantonale Vollzugsverordnung zum Bundesgesetz
 über die Verrechnungssteuer
 Kantonales Waldgesetz
@@ -306,6 +304,7 @@ Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule
 Gesetz über die Pensionskasse des Kantons Schwyz
 (Pensionskassengesetz)
 Polizeigesetz
+Polizeiverordnung
 Prüfungsreglement für Notare
 Personal- und Besoldungsverordnung (Personalverordnung)
 Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
@@ -316,10 +315,10 @@ Gesetz über soziale Einrichtungen
 Verordnung über die Förderung des Sports
 Gesetz über die Sozialhilfe
 Vollziehungsverordnung zum Gesetz über die Sozialhilfe (Sozialhilfeverordnung)
-Spitalgesetz
-Steuergesetz
 
 Abkürzungsverzeichnis
+SpitG
+StG
 StHG
 StrafG
 StraG
@@ -345,8 +344,10 @@ WAG
 WAV
 WBV
 
-SRSZ 1.2.2021
+SRSZ 1.2.2022
 
+Spitalgesetz
+Steuergesetz
 Gesetz über die Haftung des Gemeinwesens und die
 Verantwortlichkeit seiner Funktionäre
 Gesetz über das kantonale Strafrecht
