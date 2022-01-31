@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.22"
 title: "Verordnung über die Durchführung eines Pilotversuchs für die elektronische Umzugsmeldung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213773/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214057/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33397"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 114.21.22
 Verordnung über die Durchführung eines Pilotversuchs
 für die elektronische Umzugsmeldung
-vom 23.02.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 23.02.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 6 Abs. 2, letzter Satz, des Gesetzes vom 23. Mai 1986
@@ -142,9 +142,9 @@ meldenden Person. Die Ausstellung und Übergabe der Niederlassungsbescheinigung 
 Art. 9
 FriPers-Schnittstelle
 1
-Die Sicherheits- und Justizdirektion (die SJD) bewilligt die erforderlichen
-Schnittstellen zwischen der Plattform FriPers und der Plattform eUmzugCH.
-Es gilt das Bewilligungsverfahren gemäss der Verordnung über die Informatikplattform für die Einwohnerregisterdaten.
+Die Sicherheits-, Justiz- und Sportdirektion (die SJSD) bewilligt die erforderlichen Schnittstellen zwischen der Plattform FriPers und der Plattform
+eUmzugCH. Es gilt das Bewilligungsverfahren gemäss der Verordnung über
+die Informatikplattform für die Einwohnerregisterdaten.
 2
 Die in diesem Rahmen ausgetauschten Daten dürfen nur bearbeitet werden,
 um die vom Umzug betroffenen Personen zu identifizieren und um der Wegzugsgemeinde und der Zuzugsgemeinde ihren Wohnsitzwechsel zu melden.
@@ -180,13 +180,13 @@ Staat Freiburg und eOperations Schweiz AG sichergestellt.
 Elektronische Umzugsmeldung – V
 
 Im Falle eines Datenlecks oder einer Funktionsstörung informiert eOperations Schweiz AG sofort das Amt für Informatik und Telekommunikation
-(ITA). Das ITA informiert seinerseits unverzüglich die SJD und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation.
+(ITA). Das ITA informiert seinerseits unverzüglich die SJSD und die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation.
 2
 
 Art. 13
 Verantwortliche Organe
 1
-Die SJD ist für die Datenverarbeitung im Rahmen des Online-Umzugsmeldeverfahrens verantwortlich.
+Die SJSD ist für die Datenverarbeitung im Rahmen des Online-Umzugsmeldeverfahrens verantwortlich.
 2
 Die Staatskanzlei übernimmt die Projektleitung.
 Art. 14
@@ -197,10 +197,10 @@ Die Staatskanzlei und die Vorsteherinnen und Vorsteher der Einwohnerregister inf
 eUmzugCH.
 2
 Nach einem ausreichend langen Zeitraum, spätestens aber zwei Jahre nach
-Beginn der Pilotphase, legt die SJD dem Staatsrat in Zusammenarbeit mit der
-Staatskanzlei einen Evaluationsbericht vor, in dem sie die Ausweitung des
-Projekts auf den gesamten Kanton oder dessen Einstellung vorschlägt. Der
-Bericht wird der kantonalen Behörde für Öffentlichkeit, Datenschutz und
+Beginn der Pilotphase, legt die SJSD dem Staatsrat in Zusammenarbeit mit
+der Staatskanzlei einen Evaluationsbericht vor, in dem sie die Ausweitung
+des Projekts auf den gesamten Kanton oder dessen Einstellung vorschlägt.
+Der Bericht wird der kantonalen Behörde für Öffentlichkeit, Datenschutz und
 Mediation übermittelt.
 Art. 15
 Geltungsdauer
@@ -218,51 +218,91 @@ Beschluss
 23.02.2021
 31.01.2022
 31.01.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Berührtes Element
 Erlass
 Art. 12 Abs. 2
+Art. 14 Abs. 2
+Art. 9 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
 Art. 14 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 Inkrafttreten
 23.02.2021
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2021_024
 2022_010
 2022_010
+2022_018
+2022_018
+2022_018
+2022_018
 
 Inkrafttreten
 23.02.2021
+01.02.2022
 01.01.2022
+01.02.2022
+01.02.2022
 01.01.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2021_024
+2022_018
 2022_010
+2022_018
+2022_018
 2022_010
+2022_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 9 Abs. 1
 Art. 12 Abs. 2
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Art. 14 Abs. 2
 Art. 14 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
 Beschluss
 23.02.2021
+18.02.2022
 31.01.2022
+18.02.2022
+18.02.2022
 31.01.2022
+18.02.2022
 
 6

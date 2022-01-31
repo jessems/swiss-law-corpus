@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.21.22"
 title: "Verordnung über die Durchführung eines Pilotversuchs für die elektronische Umzugsmeldung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213773/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33397"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 114.21.22
 Ordonnance concernant la mise en place d'un essai pilote
 d'annonce électronique des déménagements
-du 23.02.2021 (version entrée en vigueur le 01.01.2022)
+du 23.02.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 6 al. 2, dernière phr., de la loi du 23 mai 1986 sur le contrôle des
@@ -147,9 +147,8 @@ condition que cette prestation soit disponible.
 Art. 9
 Interfaçage FriPers
 1
-La Direction de la sécurité et de la justice (ci-après: la DSJ) autorise les interfaçages nécessaires entre la plate-forme FriPers et la plate-forme eDéménagement. La procédure d'autorisation prévue par l'ordonnance relative à la
-plate-forme informatique contenant les données des registres des habitants est
-applicable.
+La Direction de la sécurité, de la justice et du sport (ci-après: la DSJS) autorise les interfaçages nécessaires entre la plate-forme FriPers et la plate-forme
+eDéménagement. La procédure d'autorisation prévue par l'ordonnance relative à la plate-forme informatique contenant les données des registres des habitants est applicable.
 2
 Les données échangées dans ce cadre ne peuvent être traitées qu'aux fins
 d'identification et d'annonce du changement de domicile aux communes de
@@ -188,13 +187,13 @@ Fribourg et la société eOperations Suisse SA, conformément à l'article 18 de
 la loi du 25 novembre 1994 sur la protection des données (LPrD).
 2
 La société eOperations Suisse SA informe immédiatement le Service de l'informatique et des télécommunications (SITel) en cas de fuite de données ou
-de dysfonctionnement. Le SITel en informe à son tour et sans délai la DSJ
+de dysfonctionnement. Le SITel en informe à son tour et sans délai la DSJS
 ainsi que l'Autorité cantonale de la transparence, de la protection des données
 et de la médiation.
 Art. 13
 Organes responsables
 1
-La DSJ est responsable des traitements de données relatifs à la procédure
+La DSJS est responsable des traitements de données relatifs à la procédure
 d'annonce de déménagement en ligne.
 2
 La Chancellerie d'Etat assure le pilotage du projet.
@@ -205,7 +204,7 @@ Durant toute la durée de l'essai pilote, la Chancellerie d'Etat et les prépos�
 de leurs constatations et de leurs expériences concernant la plate-forme eDéménagement.
 2
 Après une période suffisante mais au plus tard deux ans après le début de la
-phase pilote, la DSJ, en collaboration avec la Chancellerie d'Etat, remet au
+phase pilote, la DSJS, en collaboration avec la Chancellerie d'Etat, remet au
 Conseil d'Etat un rapport d'évaluation dans lequel elle propose l'extension du
 projet à l'ensemble du canton ou sa cessation. Ce rapport est transmis à l'Autorité cantonale de la transparence, de la protection des données et de la médiation.
 Art. 15
@@ -227,9 +226,17 @@ Elément touché
 23.02.2021
 31.01.2022
 31.01.2022
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Acte
 Art. 12 al. 2
+Art. 14 al. 2
+Art. 9 al. 1
+Art. 12 al. 2
+Art. 13 al. 1
 Art. 14 al. 2
 
 Type de
@@ -237,46 +244,78 @@ modification
 acte de base
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
 23.02.2021
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 23.02.2021
+01.02.2022
 01.01.2022
+01.02.2022
+01.02.2022
 01.01.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2021_024
 2022_010
 2022_010
+2022_018
+2022_018
+2022_018
+2022_018
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 9 al. 1
 Art. 12 al. 2
+Art. 12 al. 2
+Art. 13 al. 1
+Art. 14 al. 2
 Art. 14 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
 Adoption
 23.02.2021
+18.02.2022
 31.01.2022
+18.02.2022
+18.02.2022
 31.01.2022
+18.02.2022
 
 6
 
 2021_024
+2022_018
 2022_010
+2022_018
+2022_018
 2022_010
+2022_018
