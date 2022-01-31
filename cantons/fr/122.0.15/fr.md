@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.15"
 title: "Protokollreglement"
 lang: "fr"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/32637/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6691"
 format: "pdf"
 ---
 
 122.0.15
 Règlement protocolaire
-du 10.12.2018 (version entrée en vigueur le 01.02.2019)
+du 10.12.2018 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 26 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil
@@ -176,8 +176,8 @@ Art. 11
 Consuls généraux
 1
 Les consuls de carrière ayant juridiction dans le canton de Fribourg qui en
-font la demande sont reçus en audience par le Directeur de la sécurité et de la
-justice.
+font la demande sont reçus en audience par le Directeur de la sécurité, de la
+justice et du sport.
 2
 Cette rencontre est organisée par sa Direction.
 4.3
@@ -506,41 +506,51 @@ Adoption
 Elément touché
 
 10.12.2018
+18.02.2022
 
 Acte
+Art. 11 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.02.2019
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.02.2019
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2019_005
+2022_018
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 11 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 10.12.2018
+18.02.2022
 
 11
 
 2019_005
+2022_018
 
 122.0.15
 
