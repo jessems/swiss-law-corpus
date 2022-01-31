@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2020-12-19"
-source: "https://www.lexfind.ch/tolv/201552/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 
-Texte en vigueur
-Dernières modifications au 19 décembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er février 2022
 
 Loi générale sur le logement et la
 protection des locataires
@@ -76,8 +77,7 @@ logements d'utilité publique, du 24 mai 2007.
 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse.
 Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre
 financement.
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 3 Le montant annuel de 35 000 000 de francs est attribué, chaque année, au Fonds, jusqu'à ce que la part des
@@ -116,7 +116,7 @@ sens de la loi générale sur les zones de développement, du 29 juin 1957, qui 
 construction de logements, sont grevés d’un droit de préemption au profit de l’Etat et des communes
 intéressées. Le droit de préemption ne peut s’exercer qu’aux fins de construction de logements au sens de la
 présente loi.(20)
-2 Le droit de préemption de l’Etat et des communes fait l’objet d’une mention au registre foncier. (20)
+2 Le droit de préemption de l’Etat et des communes fait l’objet d’une mention au registre foncier.(20)
 3 Dans les communes de moins de 3 000 habitants, le droit de préemption communal est prioritaire sur celui de
 l’Etat.
 4 Le droit de préemption en faveur de l’Etat et des communes est subsidiaire au droit de préemption légal de
@@ -144,7 +144,7 @@ conformément à l’article 6.
 Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune
 intéressée postérieurement à la date du dépôt de l’acte à l'office du registre foncier (48), le délai de 60 jours
 ne commence à courir qu’après réception de cet avis et de la copie de l’acte. (25)
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 2 Dans le cas prévu à l’alinéa 1, lettre a, le Conseil d’Etat avise la commune en même temps que les intéressés.
@@ -205,7 +205,7 @@ lucratif. La commune peut, en outre, construire elle-même des logements d’uti
 3 Des échanges de terrains acquis en vertu du droit de préemption ou d’expropriation peuvent être effectués
 
 contre d’autres terrains situés en zone de développement qui offrent des droits à bâtir au moins équivalents, si
-ces échanges permettent de favoriser la construction de logements d’utilité publique. (25)
+ces échanges permettent de favoriser la construction de logements d’utilité publique.(25)
 
 Chapitre IIA
 
@@ -222,7 +222,7 @@ Art. 10(26) Constitution et buts
 1 La fondation de droit public, nommée « Fondation pour la promotion du logement bon marché et de l’habitat
 coopératif » (ci-après : la Fondation), est créée afin de développer le parc de logements d’utilité publique dans
 le canton.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 2 La Fondation poursuit notamment les buts suivants :
@@ -283,7 +283,7 @@ de la classe inférieure et au maximum de la classe supérieure de l'échelle de
 personnel de l'Etat de Genève;
 b) il nomme et révoque les membres du personnel, sous réserve des décisions en la matière, qu'il délègue à
 la direction.(46)
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 
@@ -343,7 +343,7 @@ d) des rémunérations des mandats qui leur sont confiés par des tiers;
 e) des subsides, dons et legs.
 Art. 14D(28) Administration
 1 Les fondations immobilières sont administrées pour une durée de 5 ans par un conseil désigné comme suit :(46)
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine
@@ -406,7 +406,7 @@ i) la gestion et l’archivage des dossiers techniques, administratifs et financ
 j) l’observation, l’analyse et la diffusion de l’évolution des techniques et des normes dans le domaine de la
 construction et de la gestion immobilière;(46)
 k) engager des études sur les sujets intéressant l’ensemble des fondations.(46)
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 5 Les
@@ -476,7 +476,7 @@ Aide au financement
 Art. 17
 
 Taux
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 1 Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts
@@ -540,7 +540,7 @@ Art. 23(14) Taux des subventions
 suivantes :
 a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de
 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/9 tous
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 les 2 ans, pour disparaître totalement dès la 21e année; sur demande du propriétaire, l’annuité peut être
@@ -579,7 +579,8 @@ année de 100 francs par pièce, de la 21e à la 25e année. Dès la 26e année,
 supprimée.(43)
 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à
-l'assurance-vieillesse, survivants et invalidité est exclu. (33)
+l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre la
+subvention personnalisée et les prestations transitoires pour les chômeurs âgés. (50)
 
 § 2 Régime fiscal(25)
 Art. 24(25) Impôt immobilier complémentaire
@@ -597,12 +598,12 @@ b) 70% lorsque les fonds propres représentent de 26 à 50% du prix de revient d
 c) 50% lorsque les fonds propres représentent de 51 à 75% du prix de revient des immeubles;
 d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
 2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite
-réduit de moitié pendant les 10 années suivantes pour disparaître totalement dès la 21e année. Dans les cas
+réduit de moitié pendant les 10 années suivantes pour disparaître totalement dès la 21 e année. Dans les cas
 d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas
-5% du prix de revient des immeubles, le pourcentage de réduction accordé initialement est fixe pendant 20 ans
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+5% du prix de revient des immeubles, le pourcentage de réduction accordé initialement est fixe pendant 20 ans
 pour prendre fin dès la 21e année. La dégressivité ou la suppression du pourcentage de réduction accordé en
 vertu du présent article n’est pas prise en considération pour les modifications de l’état locatif prévues par
 l’article 42, alinéa 1, de la loi.
@@ -637,7 +638,7 @@ les possibilités de logements, d’en améliorer les conditions ou lorsqu’ell
 favorable qu’une démolition et une reconstruction; des motifs d’ordre esthétique, historique ou d’autres
 motifs d’intérêt général peuvent être pris en considération dans l’appréciation des cas;
 c) des immeubles comprenant des chambres individuelles lorsqu’ils sont exploités par des institutions sans
-but lucratif, notamment par des foyers d’étudiants, de personnes âgées ou d’infirmes;(25)
+but lucratif, notamment par des foyers d’étudiants, de personnes âgées ou d’infirmes; (25)
 d) (25)
 e) des immeubles dans le cadre desquels un bail associatif est conclu au profit d’une association sans but
 lucratif.(25)
@@ -658,18 +659,20 @@ par déduction sur le montant des subventions de l’Etat.
 Art. 29(25)
 
 Section 4
+Art. 30(6)
 
 Conditions relatives aux locataires
 
-Art. 30(6)
-
 Limites de revenu
 Principe
-1 Les logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la
-conclusion du bail, n’excède pas le barème d’entrée et dont le revenu, en cours de bail, n’excède pas le barème
-silgeneve, 10
+
+Source SILGENEVE PUBLIC, 10
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+1 Les
+
+logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la
+conclusion du bail, n’excède pas le barème d’entrée et dont le revenu, en cours de bail, n’excède pas le barème
 de sortie. Dans les immeubles de catégorie 4, les 60% au moins des logements sont destinés, lors de la
 première location, à des locataires pouvant bénéficier d’une subvention personnalisée au sens de l’article 30A;
 en cas de relocation, la priorité doit être donnée à un locataire respectant les conditions fixées à l’article 30A,
@@ -680,8 +683,8 @@ d’eau chaude et du loyer du garage) par le taux d’effort.
 Taux d’effort
 3 Les taux d’effort sont les suivants :
 a) pour l’occupation d’un logement d’une pièce de plus que
-le nombre de personnes
 21%
+le nombre de personnes
 b) pour une occupation supérieure à celle visée à la lettre a
 19%
 c) pour une occupation inférieure à celle visée à la lettre a
@@ -698,7 +701,7 @@ Barème de sortie
 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
 Art. 30A(21) Subvention personnalisée au logement pour les immeubles HM
 1 La subvention personnalisée au logement est accordée aux locataires proportionnellement à leur revenu, afin
-de ramener leur taux d’effort au niveau de ceux fixés à l’article 30.(25)
+de ramener leur taux d’effort au niveau de ceux fixés à l’article 30. (25)
 2 L’article 31 n’est pas applicable pour les immeubles de la catégorie 4.
 Art. 31(6)
 
@@ -732,13 +735,12 @@ sous le contrôle de l’autorité compétente.(25)
 locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi et au montant de l’allocation de
 logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer
 un délai pour appliquer le taux d’effort prévu en cas de sous-occupation, en particulier pour des motifs sociaux.(25)
-Art. 31B(18) Autres conditions relatives aux locataires
-Congé
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+Art. 31B(18) Autres conditions relatives aux locataires
+Congé
 1 Le propriétaire de l’immeuble peut être requis par le service compétent de résilier le bail du locataire en cas
-
 de sous-location, de sous-occupation, de dépassement des normes de revenu (barème de sortie), de nonpaiement des surtaxes ou de défaut d’une autre condition légale ou réglementaire permettant d’occuper le
 logement ou lorsque le locataire n’a pas constitué son domicile civil et fiscal dans le canton.
 Fortune
@@ -763,7 +765,7 @@ d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu dé
 e) sous-occupation : il y a sous-occupation lorsque le nombre de pièces du logement dépasse de plus de
 deux unités le nombre de personnes occupant le logement;(25)
 f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un
-domicile légal, déclaré à l’office cantonal de la population et des migrations (42), identique à celui du titulaire
+domicile légal, déclaré à l’office cantonal de la population et des migrations(42), identique à celui du titulaire
 du bail;(25)
 g) garde alternée : les enfants mineurs sont considérés comme occupant les logements respectifs de leurs
 parents de façon simultanée, en dérogation à la lettre f du présent article. Le département règle le cas des
@@ -799,13 +801,13 @@ plein droit échus et exigibles, les avantages fiscaux sont rapportés avec effe
 et les subventions versées dès l’origine doivent être immédiatement remboursées. (25)
 2 En outre, il est dû, par le propriétaire qui n’a pas observé ces conditions, une amende administrative dont le
 montant peut atteindre 20% du prix de revient total de l’immeuble.
-3 Les créances de l’Etat découlant de l’application du présent article portent intérêt dès la date de mise au
-bénéfice de la présente loi.
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
-4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une
+3 Les créances de l’Etat découlant de l’application du présent article portent intérêt dès la date de mise au
 
+bénéfice de la présente loi.
+4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une
 société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes
 qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise
 individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou
@@ -869,13 +871,11 @@ Conditions générales
 
 (18)
 
-Art. 39A(18) Principe
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
-1 Si
-
-le loyer d’un immeuble admis au bénéfice de la présente loi constitue pour le locataire une charge
+Art. 39A(18) Principe
+1 Si le loyer d’un immeuble admis au bénéfice de la présente loi constitue pour le locataire une charge
 manifestement trop lourde, eu égard à son revenu et à sa fortune, et si un échange avec un logement moins
 onéreux ne peut se réaliser sans inconvénients majeurs, ce locataire peut être mis au bénéfice d’une allocation
 de logement.(25)
@@ -884,8 +884,9 @@ de logement dans les mêmes conditions, pour autant que le logement qu’il occu
 à l’article 39B.
 3 Le Conseil d’Etat détermine les conditions auxquelles le locataire a droit à une allocation, ainsi que le calcul
 de celle-ci.(23)
-4 Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à
-l'assurance-vieillesse, survivants et invalidité est exclu. (33)
+4 Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à
+l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre
+l’allocation de logement et les prestations transitoires pour les chômeurs âgés. (50)
 
 Section 2(18)
 
@@ -936,13 +937,13 @@ Art. 39E(27) Prêts à terme consentis aux coopérateurs
 1 Si l’acquisition des parts sociales constitue pour un candidat locataire d’une coopérative d’habitation une
 charge trop lourde eu égard à son revenu et à sa fortune, l’Etat peut accorder un prêt, avec intérêt, garanti par
 le nantissement des parts sociales.
-2 Ce prêt doit être remboursé dans les 5 ans au plus tard, par mensualités fixes, le taux de référence étant le
-taux moyen des emprunts de l’Etat.
-silgeneve, 14
+Source SILGENEVE PUBLIC, 14
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
-3 Ce prêt peut être accordé à la coopérative pour les coopérateurs, sous la responsabilité de la coopérative
+2 Ce prêt doit être remboursé dans les 5 ans au plus tard, par mensualités fixes, le taux de référence étant le
 
+taux moyen des emprunts de l’Etat.
+3 Ce prêt peut être accordé à la coopérative pour les coopérateurs, sous la responsabilité de la coopérative
 pour l’encaissement et le remboursement à l’Etat.
 
 Chapitre IV
@@ -1009,11 +1010,12 @@ les décisions visées à l’article 42.
 compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir
 à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la
 décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
-3 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec
-indication de la voie et du délai de recours.
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+3 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec
+
+indication de la voie et du délai de recours.
 Art. 44(13) Réclamation du locataire
 1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès
 du service compétent, contre les décisions visées à l’article 42 et plus particulièrement contre les avis notifiés
@@ -1076,12 +1078,12 @@ Dispositions transitoires
 Immeubles
 1 Les immeubles édifiés antérieurement au 1 er janvier 1978, au bénéfice d’une aide de l’Etat en faveur du
 logement, sont soumis aux dispositions de la présente loi, sous réserve des clauses et conditions fixées dans
+Source SILGENEVE PUBLIC, 16
+
+rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 les arrêtés du Conseil d’Etat qui leur étaient applicables pour la durée prévue. Les dispositions du chapitre VI
 sont dans tous les cas applicables à ces immeubles.
 2 Les immeubles visés à l’alinéa 1 sont les suivants :
-silgeneve, 16
-
-rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
 a) immeubles soumis à la loi autorisant le Conseil d’Etat à accorder des prêts hypothécaires de l’Etat, à taux
 réduit, et des exemptions fiscales en vue de promouvoir la création de logements à loyers modérés, du
 2 avril 1955;
@@ -1112,7 +1114,7 @@ Aide de l’Etat
 Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24
 de la présente loi;
-b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
+b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2.(9)
 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à
 aucun immeuble à caractère social.
 
@@ -1140,10 +1142,6 @@ n.t. : 16/2, 30, 31
 9. n. : 42/1 phr. 2;
 n.t. : 23/2, 24/1c, 24/2, 51/5b;
 a. : 24/3, 51/5c
-b. ad 41/1 : est fondé sur l’art. 80A Cst.
-pour les immeubles propriété privée de
-l’Etat (cf. a)
-10. n. : 26/d, 32A, 37A; n.t. : 27
 
 Date
 d'adoption
@@ -1181,16 +1179,13 @@ vigueur
 01.01.1983
 28.05.1983
 
-10.03.1985
-
-30.03.1985
-
-19.04.1985
-
-01.06.1985
-silgeneve, 17
+Source SILGENEVE PUBLIC, 17
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+b. ad 41/1 : est fondé sur l’art. 80A Cst.
+pour les immeubles propriété privée de
+l’Etat (cf. a)
+10. n. : 26/d, 32A, 37A; n.t. : 27
 11. n.t. : 23/1a
 12. n. : 23A
 c. ad 23A/3 : pour les immeubles édifiés
@@ -1244,15 +1239,16 @@ a. : section 5 du chap. II
 28. n. : section 2 du chap. IIA, 14A-14G
 29. n. : 10/2h, 11/4; n.t. : 13/1
 30. n. : 34/4
-31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5;
-n.t. : 14F/1
-32. n.t. : 4/3
-33. n. : 23B/4, 39A/4;
-n.t. : 30/3, 31/4, 31B/2, 31C/1a
 
+10.03.1985
+
+30.03.1985
+
+19.04.1985
 20.03.1986
 27.11.1986
 
+01.06.1985
 24.05.1986
 24.01.1987
 
@@ -1298,22 +1294,19 @@ n.t. : 30/3, 31/4, 31B/2, 31C/1a
 05.10.2001
 23.01.2004
 07.10.2005
-17.02.2006
 
 27.10.2001
 01.12.2001
 20.03.2004
 10.12.2005
-29.04.2006
-
-20.05.2007
-20.05.2007
-
-19.06.2007
-01.04.2013
-silgeneve, 18
+Source SILGENEVE PUBLIC, 18
 
 rsGE I 4 05: Loi générale sur le logement et la protection des locataires (LGL)
+31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5;
+n.t. : 14F/1
+32. n.t. : 4/3
+33. n. : 23B/4, 39A/4;
+n.t. : 30/3, 31/4, 31B/2, 31C/1a
 34. n.t. : 15/2
 35. n.t. : 14B/1, 27
 36. n.t. : 36
@@ -1334,6 +1327,17 @@ n.t. : 13/1, 14D/1 phr. 1
 48. n.t. : rectification selon 7C/1, B 2 05 (4/1,
 5/1 phr. 1, 5/1d, 5/4)
 49. n.t. : 31C (note), 31C/1g
+50. n.t. : 23B/4, 39A/4
+
+17.02.2006
+
+29.04.2006
+
+20.05.2007
+20.05.2007
+
+19.06.2007
+01.04.2013
 
 16.12.2007
 14.03.2008
@@ -1372,7 +1376,9 @@ n.t. : 13/1, 14D/1 phr. 1
 03.09.2019
 
 30.10.2020
+12.11.2021
 
 19.12.2020
+01.02.2022
 
-silgeneve, 19
+Source SILGENEVE PUBLIC, 19
