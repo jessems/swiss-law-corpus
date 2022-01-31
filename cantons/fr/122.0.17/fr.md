@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192663/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.17
 Ordonnance sur la gestion des séances du Conseil d'Etat
 (OGSCE)
-du 08.04.2014 (version entrée en vigueur le 01.01.2021)
+du 08.04.2014 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA), notamment ses articles 22, 26 et 29 à 42;
@@ -120,10 +120,10 @@ Les délégations permanentes sont constituées lors de la séance de reconstitu
 2
 Les délégations permanentes sont:
 a) la Délégation des affaires économiques et financières;
-b) la Délégation des travaux publics et de l'environnement;
-c) la Délégation des affaires du personnel;
-d) la Délégation de la santé et des affaires sociales;
-e) la Délégation pour les structures territoriales;
+b) …
+c) la Délégation pour les questions du personnel;
+d) la Délégation de la santé;
+e) la Délégation pour les agglomérations et les structures territoriales;
 f)
 
 la Délégation en matière de digitalisation et de systèmes d'information.
@@ -600,47 +600,87 @@ Elément touché
 
 08.04.2014
 14.12.2020
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 Acte
 Art. 7 al. 2, f)
+Art. 7 al. 2, b)
+Art. 7 al. 2, c)
+Art. 7 al. 2, d)
+Art. 7 al. 2, e)
 
 Type de
 modification
 acte de base
 introduit
+abrogé
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
 08.04.2014
 01.01.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 08.04.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 01.01.2021
 
 Source (ROF depuis 2002)
 
 2014_042
 2020_185
+2022_009
+2022_009
+2022_009
+2022_009
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7 al. 2, b)
+Art. 7 al. 2, c)
+Art. 7 al. 2, d)
+Art. 7 al. 2, e)
 Art. 7 al. 2, f)
 
 Type de
 modification
 acte de base
+abrogé
+modifié
+modifié
+modifié
 introduit
 
 Adoption
 08.04.2014
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 14.12.2020
 
 13
 
 2014_042
+2022_009
+2022_009
+2022_009
+2022_009
 2020_185

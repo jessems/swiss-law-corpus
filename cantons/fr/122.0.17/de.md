@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192663/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220393/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "pdf"
 ---
 
 122.0.17
 Verordnung über die Staatsratssitzungen (SRSVV)
-vom 08.04.2014 (Fassung in Kraft getreten am 01.01.2021)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -121,15 +121,15 @@ Staatsrats gebildet.
 2
 Ständige Delegationen sind:
 a) die Delegation für das Wirtschafts- und Finanzwesen;
-b) die Delegation für öffentliche Bauten und Umweltschutz;
+b) …
 c)
 d)
 e)
 f)
 
 die Delegation für das Personalwesen;
-die Delegation für das Gesundheits- und Sozialwesen;
-die Delegation für die territorialen Strukturen;
+die Delegation für das Gesundheitswesen;
+die Delegation für die Agglomerationen und die territorialen Strukturen;
 die Delegation für die Digitalisierung und die Informationssysteme.
 
 Art. 8
@@ -521,7 +521,6 @@ Geschäfte zum Entscheid werden in Form einer Notiz unterbreitet; sie umfasst:
 a) das Entscheiddispositiv, das als Grundlage für das Protokoll dient;
 b) eine Zusammenfassung des Problems, die eine Darstellung des Problems und dessen, worum es geht, sowie eine Beschreibung der
 gewählten Lösung enthält;
-
 11
 
 122.0.17
@@ -601,38 +600,82 @@ Staatsratssitzungen – V
 Beschluss
 08.04.2014
 14.12.2020
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 
 Berührtes Element
 Erlass
 Art. 7 Abs. 2, f)
+Art. 7 Abs. 2, b)
+Art. 7 Abs. 2, c)
+Art. 7 Abs. 2, d)
+Art. 7 Abs. 2, e)
 
 Änderungstyp
 Grunderlass
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 08.04.2014
-2014_042
 01.01.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2014_042
+2020_185
+2022_009
+2022_009
+2022_009
+2022_009
+
+Inkrafttreten
+08.04.2014
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2021
+
+Quelle (ASF seit 2002)
+2014_042
+2022_009
+2022_009
+2022_009
+2022_009
 2020_185
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 7 Abs. 2, b)
+Art. 7 Abs. 2, c)
+Art. 7 Abs. 2, d)
+Art. 7 Abs. 2, e)
 Art. 7 Abs. 2, f)
 
 Änderungstyp
 Grunderlass
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 
 Beschluss
 08.04.2014
+31.01.2022
+31.01.2022
+31.01.2022
+31.01.2022
 14.12.2020
 
 14
-
-Inkrafttreten Quelle (ASF seit 2002)
-08.04.2014
-2014_042
-01.01.2021
-2020_185
