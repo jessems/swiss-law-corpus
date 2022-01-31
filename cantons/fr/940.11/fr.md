@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.11"
 title: "Reglement über die Ausübung des Handels"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/6777/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.11/versions/7456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'exercice du commerce
 
 (RCom)
 
-du 14.09.1998 (version entrée en vigueur le 01.01.2021)
+du 14.09.1998 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -29,7 +29,7 @@ Arrête:
 
 ###### Art. 1 Service de la police du commerce
 
-<sup>1</sup> Le Service de la police du commerce (ci-après: le Service) est l'organe d'exécution ordinaire de la Direction de la sécurité et de la justice pour l'application de la loi sur l'exercice du commerce (ci-après: la loi).
+<sup>1</sup> Le Service de la police du commerce (ci-après: le Service) est l'organe d'exécution ordinaire de la Direction de la sécurité, de la justice et du sport pour l'application de la loi sur l'exercice du commerce (ci-après: la loi).
 
 <sup>2</sup> Il est compétent pour:
 
@@ -87,7 +87,7 @@ Arrête:
 
 ###### Art. 9 Réglementation communale
 
-<sup>1</sup> Le règlement de portée générale relatif aux heures d'ouverture des commerces adopté par une commune est soumis à l'approbation de la Direction de la sécurité et de la justice, qui requiert préalablement le préavis du Service des communes et du Service public de l'emploi.
+<sup>1</sup> Le règlement de portée générale relatif aux heures d'ouverture des commerces adopté par une commune est soumis à l'approbation de la Direction de la sécurité, de la justice et du sport, qui requiert préalablement le préavis du Service des communes et du Service public de l'emploi.
 
 # 3 Vérifications et contrôles métrologiques
 
@@ -306,6 +306,8 @@ BL/AGS 1998 f 434 / d 439
 | 04.09.2018 | Art. 3 al. 1, c) | modifié | 01.10.2018 | 2018_072 |
 | 04.09.2018 | Art. 3 al. 1, d) | introduit | 01.10.2018 | 2018_072 |
 | 23.02.2021 | Art. 36b | introduit | 01.01.2021 | 2021_026 |
+| 08.04.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
@@ -316,6 +318,7 @@ BL/AGS 1998 f 434 / d 439
 | Art. 1 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | modifié | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 1 | modifié | 16.12.2003 | 01.01.2004 | 2004_006 |
+| Art. 1 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 | modifié | 16.02.2016 | 16.02.2016 | 2016_019 |
 | Art. 3 al. 1, a) | modifié | 04.09.2018 | 01.10.2018 | 2018_072 |
@@ -324,6 +327,7 @@ BL/AGS 1998 f 434 / d 439
 | Art. 3 al. 1, d) | introduit | 04.09.2018 | 01.10.2018 | 2018_072 |
 | Art. 4 | modifié | 16.02.2016 | 16.02.2016 | 2016_019 |
 | Art. 9 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 9 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Section 4 | abrogé | 16.09.2003 | 01.10.2003 | 2003_118 |
 | Art. 16 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
