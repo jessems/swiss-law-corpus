@@ -3,124 +3,75 @@ jurisdiction: "FR"
 number: "76.17"
 title: "Tarif betreffend die Parteikosten im Enteignungsverfahren"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24869/fr"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/76.17/versions/7357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5540"
-format: "pdf"
+format: "lexwork"
 ---
 
 76.17
+
 Tarif des dépens en matière d'expropriation
-du 26.02.1985 (version entrée en vigueur le 01.01.2003)
+
+du 26.02.1985 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
+
 Vu l'article 149 al. 2 de la loi du 23 février 1984 sur l'expropriation (LEx);
-Sur la proposition de la Direction de la justice, de la police et des affaires
-militaires,
+
+Sur la proposition de la Direction de la justice, de la police et des affaires militaires,
 
 Arrête:
-Art. 1
-1
-Le présent tarif régit les dépens en matière d'expropriation, à l'exclusion
-de la procédure devant la Direction de l'aménagement, de l'environnement
-et des constructions.
-Art. 2
-1
-L'indemnité allouée à une partie pour les dépenses résultant de sa représentation est fixée en fonction du travail accompli, de la nécessité des opérations, de l'importance et de la difficulté de la cause, dans les limites suivantes:
-a) en première instance de 100 à 20'000 francs;
-b) en seconde instance de 200 à 15'000 francs.
-2
-En cas de difficultés spéciales ou lorsque la valeur du droit exproprié dépasse un million de francs, ces maxima peuvent être augmentés jusqu'au
-double.
-3
-L'autorité de fixation n'est pas liée par les tarifs professionnels ni par la
-convention de rémunération passée entre la partie et son représentant, sans
-préjudice de leurs droits et obligations réciproques.
-Art. 3
-1
-L'autorité de fixation veille spécialement, lorsque des dépens ont été alloués à l'expropriant, à ce que seules des opérations concernant l'exproprié
-en cause soient prises en compte.
 
-1
+###### Art. 1
 
-76.17
-Art. 4
-1
-La partie à laquelle des dépens ont été alloués doit produire une liste indiquant la perte de gain et les dépenses dont elle réclame l'indemnisation,
-dans les trente jours après que la décision d'attribution des dépens est devenue définitive.
-2
-Passé ce délai, l'autorité de fixation peut allouer une indemnité globale
-fixée d'office sur la base du dossier.
-3
-La procédure n'est pas contradictoire; l'autorité de fixation provoque au
-besoin des explications et se fait produire des justificatifs.
-Art. 5
-1
-Cet arrêté entre en vigueur rétroactivement au 1 er juillet 1984.
-2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+<sup>1</sup> Le présent tarif régit les dépens en matière d'expropriation, à l'exclusion de la procédure devant la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 
-2
+###### Art. 2
 
-76.17
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> L'indemnité allouée à une partie pour les dépenses résultant de sa représentation est fixée en fonction du travail accompli, de la nécessité des opérations, de l'importance et de la difficulté de la cause, dans les limites suivantes:
 
-Elément touché
+- a) en première instance de 100 à 20'000 francs;
+- b) en seconde instance de 200 à 15'000 francs.
 
-26.02.1985
-03.12.1991
-14.11.2002
+<sup>2</sup> En cas de difficultés spéciales ou lorsque la valeur du droit exproprié dépasse un million de francs, ces maxima peuvent être augmentés jusqu'au double.
 
-Acte
-Art. 1
-Art. 1
+<sup>3</sup> L'autorité de fixation n'est pas liée par les tarifs professionnels ni par la convention de rémunération passée entre la partie et son représentant, sans préjudice de leurs droits et obligations réciproques.
 
-Type de
-modification
-acte de base
-modifié
-modifié
+###### Art. 3
 
-Entrée en
-vigueur
-01.07.1984
-01.01.1992
-01.01.2003
+<sup>1</sup> L'autorité de fixation veille spécialement, lorsque des dépens ont été alloués à l'expropriant, à ce que seules des opérations concernant l'exproprié en cause soient prises en compte.
 
-Source (ROF depuis 2002)
+###### Art. 4
 
-Entrée en
-vigueur
-01.07.1984
-01.01.1992
-01.01.2003
+<sup>1</sup> La partie à laquelle des dépens ont été alloués doit produire une liste indiquant la perte de gain et les dépenses dont elle réclame l'indemnisation, dans les trente jours après que la décision d'attribution des dépens est devenue définitive.
 
-Source (ROF depuis 2002)
+<sup>2</sup> Passé ce délai, l'autorité de fixation peut allouer une indemnité globale fixée d'office sur la base du dossier.
+
+<sup>3</sup> La procédure n'est pas contradictoire; l'autorité de fixation provoque au besoin des explications et se fait produire des justificatifs.
+
+###### Art. 5
+
+<sup>1</sup> Cet arrêté entre en vigueur rétroactivement au 1<sup>er</sup> juillet 1984.
+
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
 BL/AGS 1985 f 55 / d 56
-BL/AGS 1991 f 753 / d 767
-2002_120
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1
-Art. 1
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 26.02.1985 | Acte | acte de base | 01.07.1984 | BL/AGS 1985 f 55 / d 56 |
+| 03.12.1991 | Art. 1 | modifié | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
+| 18.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
-Adoption
-26.02.1985
-03.12.1991
-14.11.2002
+# Tableau des modifications – Par article
 
-3
-
-BL/AGS 1985 f 55 / d 56
-BL/AGS 1991 f 753 / d 767
-2002_120
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 26.02.1985 | 01.07.1984 | BL/AGS 1985 f 55 / d 56 |
+| Art. 1 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
+| Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
