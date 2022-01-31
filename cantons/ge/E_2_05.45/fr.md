@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 2 05.45"
 title: "Règlement du Tribunal des mineurs"
 lang: "fr"
-version: "2014-08-22"
-source: "https://www.lexfind.ch/tolv/201341/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31971"
 format: "pdf"
 ---
 
 rsGE E 2 05.45: Règlement du Tribunal des mineurs (RTMin)
 
-Texte en vigueur
-Refonte
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er février 2022
 
 Règlement du Tribunal des
 mineurs
@@ -24,7 +25,7 @@ du 16 juin 2014
 (Entrée en vigueur : 22 août 2014)
 
 Le TRIBUNAL DES MINEURS,
-vu les article 25 et suivants de la loi sur l'organisation judiciaire, du 26 septembre 2010,
+vu les articles 25 et suivants de la loi sur l'organisation judiciaire, du 26 septembre 2010,
 adopte le règlement suivant :
 
 Titre I
@@ -70,15 +71,12 @@ la décision.
 juges exerçant une demi-charge comptent comme celles des juges exerçant une pleine charge. En cas d'égalité
 des voix, le président dispose d'une voix prépondérante.
 3 Le résultat du vote est consigné au procès-verbal.
-Art. 7
-
-Greffier de juridiction
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE E 2 05.45: Règlement du Tribunal des mineurs (RTMin)
-1 La séance plénière est assistée par
-
-le greffier de juridiction; celui-ci assiste, avec voix consultative, aux
+Art. 7
+Greffier de juridiction
+1 La séance plénière est assistée par le greffier de juridiction; celui-ci assiste, avec voix consultative, aux
 séances.
 2 Le greffier de juridiction est chargé de l'exécution des décisions de la séance plénière.
 3 Le greffier de juridiction adjoint supplée le greffier de juridiction en cas d'absence, d'empêchement ou de
@@ -120,9 +118,8 @@ Chapitre I
 
 Chambres et attribution des procédures
 
-Art. 11
-Chambres
-Le Tribunal des mineurs est composé de 7 chambres, dont 2 occupées par des juges à mi-charges.
+Art. 11(1) Chambres
+Le Tribunal des mineurs est composé de 6 chambres, dont 1 peut être occupée par des juges à mi-charge.
 Art. 12
 Attribution des procédures
 1 Les procédures sont attribuées aux juges titulaires à tour de rôle, au fur et à mesure de leur dépôt auprès de
@@ -136,8 +133,8 @@ dans cette cause.
 tour de rôle.
 5 Les causes sont classées en 2 catégories, chaque catégorie donnant lieu à une répartition particulière entre
 les juges :
-a) les contraventions au sens de l’article 103 du code pénal suisse;
-b) les crimes et les délits au sens de l’article 11 du code pénal suisse.
+a) les contraventions au sens de l’article 103 du code pénal suisse, du 21 décembre 1937;
+b) les crimes et les délits au sens de l’article 11 du code pénal suisse, du 21 décembre 1937.
 6 Les causes pouvant impliquer les juges ou le personnel administratif sont attribuées au président de la
 juridiction sous réserve des cas de récusation.
 7 Le président s'assure que le nombre de causes est réparti équitablement entre chacune des chambres.
@@ -150,10 +147,10 @@ Art. 13
 Organisation
 1 Les juges titulaires assurent à tour de rôle la permanence, conformément au planning adopté chaque année
 par la séance plénière. Dans la répartition, il est tenu compte des demi-charges.
-2 Les juges suppléants peuvent être amenés à assurer des permanences dans les cas visés par l'article 10.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE E 2 05.45: Règlement du Tribunal des mineurs (RTMin)
+2 Les juges suppléants peuvent être amenés à assurer des permanences dans les cas visés par l'article 10.
 
 Chapitre III
 
@@ -182,7 +179,8 @@ RSG
 Intitulé
 
 E 2 05.45 R du Tribunal des mineurs
-Modification : néant
+Modification :
+1. n.t. : 11
 
 Date
 d'adoption
@@ -194,4 +192,8 @@ vigueur
 
 22.08.2014
 
-silgeneve, 3
+07.06.2021
+
+01.02.2022
+
+Source SILGENEVE PUBLIC, 3
