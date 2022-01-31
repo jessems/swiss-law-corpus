@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/28122/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Règlement d'exécution de la loi sur l'aménagement du
 territoire et les constructions (ReLATeC)
-du 01.12.2009 (version entrée en vigueur le 01.01.2020)
+du 01.12.2009 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 2 décembre 2008 sur l'aménagement du territoire et les constructions (LATeC);
@@ -47,9 +47,10 @@ façon qu'elles ne soient pas contradictoires.
 
 Aménagement du territoire et constructions – R
 
-La Direction de l'aménagement, de l'environnement et des constructions (ciaprès: la Direction), le préfet, la commune effectuent la pondération des intérêts en présence avant de statuer sur les oppositions ou sur les recours et de
-rendre leurs décisions sur les plans et règlements ou sur les demandes de permis. Les motifs de la décision principale doivent rendre compte des éventuels
-avis divergents des services et organes consultés.
+La Direction du développement territorial, des infrastructures, de la mobilité
+et de l'environnement (ci-après: la Direction), le préfet, la commune effectuent la pondération des intérêts en présence avant de statuer sur les oppositions ou sur les recours et de rendre leurs décisions sur les plans et règlements
+ou sur les demandes de permis. Les motifs de la décision principale doivent
+rendre compte des éventuels avis divergents des services et organes consultés.
 4
 Les autres décisions rendues dans le cours de la procédure sont notifiées simultanément à la décision principale.
 3
@@ -84,7 +85,6 @@ en consultation.
 Lorsqu'une demande de permis de construire nécessite simultanément la
 mise à l'enquête publique d'un plan, d'un règlement ou d'une demande de défrichement, l'octroi d'une dérogation à une mesure de protection de la nature
 et du paysage ou la mise en consultation d'un rapport d'impact sur l'environnement, la durée d'enquête publique est de trente jours.
-
 2
 
 710.11
@@ -919,7 +919,6 @@ des frais engagés mais à concurrence de 300'000 francs pour les projets
 d'agglomération, de 150'000 francs pour les plans directeurs régionaux
 ou leur révision et de 50'000 francs pour les autres études régionales et
 communales;
-
 19
 
 Aménagement du territoire et constructions – R
@@ -2307,13 +2306,16 @@ Elément touché
 04.12.2018
 05.11.2019
 05.11.2019
+18.03.2022
 
 Art. 51e al. 1, a)
 Art. 84 al. 1, d)
 Art. 85 al. 1, d)
+Art. 1 al. 3
 
 Type de
 modification
+modifié
 modifié
 modifié
 modifié
@@ -2323,12 +2325,14 @@ vigueur
 01.01.2019
 01.01.2020
 01.01.2020
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2010
+01.02.2022
 01.01.2015
 01.07.2014
 01.01.2018
@@ -2366,18 +2370,18 @@ vigueur
 01.01.2018
 01.07.2011
 01.01.2015
-01.01.2020
-01.07.2011
 
 Source (ROF depuis 2002)
 
 2018_113
 2019_095
 2019_095
+2022_032
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 3
 Art. 2
 Art. 3
 Art. 6
@@ -2415,8 +2419,6 @@ Art. 83
 Art. 83a
 Art. 84
 Art. 84
-Art. 84 al. 1, d)
-Art. 85
 
 Type de
 modification
@@ -2424,33 +2426,29 @@ acte de base
 modifié
 modifié
 modifié
-introduit
 modifié
 introduit
 modifié
 introduit
-introduit
 modifié
 introduit
 introduit
-introduit
-introduit
 modifié
-modifié
+introduit
 introduit
 introduit
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2458,11 +2456,15 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 
 Adoption
 01.12.2009
+18.03.2022
 10.12.2014
 27.05.2014
 11.12.2017
@@ -2500,12 +2502,11 @@ Adoption
 11.12.2017
 21.06.2011
 10.12.2014
-05.11.2019
-21.06.2011
 
 45
 
 2009_133
+2022_032
 2014_100
 2014_052
 2017_114
@@ -2543,13 +2544,13 @@ Adoption
 2017_114
 2011_061
 2014_100
-2019_095
-2011_061
 
 710.11
 
 Aménagement du territoire et constructions – R
 Elément touché
+Art. 84 al. 1, d)
+Art. 85
 Art. 85
 Art. 85
 Art. 85
@@ -2573,12 +2574,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
 
 Adoption
+05.11.2019
+21.06.2011
 10.12.2014
 27.06.2017
 11.12.2017
@@ -2596,6 +2601,8 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2020
+01.07.2011
 01.01.2015
 01.09.2017
 01.01.2018
@@ -2610,6 +2617,8 @@ vigueur
 01.07.2017
 
 Source (ROF depuis 2002)
+2019_095
+2011_061
 2014_100
 2017_060
 2017_114

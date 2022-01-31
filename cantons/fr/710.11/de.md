@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.11"
 title: "Ausführungsreglement zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/28122/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5995"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.11
 Ausführungsreglement zum Raumplanungs- und Baugesetz
 (RPBR)
-vom 01.12.2009 (Fassung in Kraft getreten am 01.01.2020)
+vom 01.12.2009 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
@@ -41,10 +41,8 @@ b) sorgt dafür, dass sämtliche Informationen, die erforderlich sind, um die
 Gesetzesmässigkeit des Projekts zu überprüfen, eingeholt werden;
 c) achtet auf eine inhaltliche Abstimmung der verschiedenen Verfügungen, so dass sich diese nicht widersprechen.
 3
-Bevor über Einsprachen, Beschwerden, Pläne und Reglemente oder Baubewilligungsgesuche entschieden wird, nehmen die Raumplanungs-, Bau- und
-Umweltdirektion (die Direktion), die Oberamtsperson und die Gemeinde eine
-Abwägung der betroffenen Interessen vor. In der Begründung zum Hauptentscheid ist allfälligen abweichenden Standpunkten der angehörten Amtsstellen
-und Organe Rechnung zu tragen.
+Bevor über Einsprachen, Beschwerden, Pläne und Reglemente oder Baubewilligungsgesuche entschieden wird, nehmen die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion), die Oberamtsperson und die Gemeinde eine Abwägung der betroffenen Interessen vor. In
+der Begründung zum Hauptentscheid ist allfälligen abweichenden Standpunkten der angehörten Amtsstellen und Organe Rechnung zu tragen.
 1
 
 710.11
@@ -1441,7 +1439,6 @@ h) Sport- und Freizeiteinrichtungen, wie Sportplätze, Eisbahnen, Häfen,
 Raumplanungs- und Baugesetz – R
 
 i)
-
 j)
 k)
 l)
@@ -2284,161 +2281,31 @@ Raumplanungs- und Baugesetz – R
 Beschluss
 05.11.2019
 05.11.2019
+18.03.2022
 
 Berührtes Element
 Art. 84 Abs. 1, d)
 Art. 85 Abs. 1, d)
+Art. 1 Abs. 3
 
 Änderungstyp
 geändert
 geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2020
-2019_095
 01.01.2020
+01.02.2022
+
+Quelle (ASF seit 2002)
 2019_095
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Art. 2
-Art. 3
-Art. 6
-Art. 14a
-Art. 25
-Art. 27a
-Art. 36
-Abschnitt 2.5
-Art. 51a
-Art. 51a Abs. 3, b)
-Art. 51b
-Art. 51c
-Art. 51d
-Art. 51e
-Art. 51e Abs. 1
-Art. 51e Abs. 1, a)
-Art. 51f
-Art. 51g
-Art. 51h
-Art. 53
-Art. 56
-Art. 59
-Art. 60
-Art. 63
-Art. 68
-Art. 72
-Art. 76
-Art. 78
-Art. 79
-Art. 79a
-Art. 80
-Art. 80
-Art. 81
-Art. 83
-Art. 83a
-Art. 84
-Art. 84
-Art. 84 Abs. 1, d)
-Art. 85
-Art. 85
-Art. 85
-Art. 85
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-01.12.2009
-10.12.2014
-27.05.2014
-11.12.2017
-04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-04.12.2018
-04.12.2018
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-03.02.2015
-11.12.2017
-11.12.2017
-11.12.2017
-11.12.2017
-21.06.2011
-10.12.2014
-05.11.2019
-21.06.2011
-10.12.2014
-27.06.2017
-11.12.2017
-
-46
+2019_095
+2022_032
 
 Inkrafttreten
 01.01.2010
+01.02.2022
 01.01.2015
 01.07.2014
 01.01.2018
@@ -2479,11 +2346,10 @@ Inkrafttreten
 01.01.2020
 01.07.2011
 01.01.2015
-01.09.2017
-01.01.2018
 
 Quelle (ASF seit 2002)
 2009_133
+2022_032
 2014_100
 2014_052
 2017_114
@@ -2524,13 +2390,148 @@ Quelle (ASF seit 2002)
 2019_095
 2011_061
 2014_100
-2017_060
-2017_114
+
+Änderungstabelle – Nach Artikel
+Berührtes Element
+Erlass
+Art. 1 Abs. 3
+Art. 2
+Art. 3
+Art. 6
+Art. 14a
+Art. 25
+Art. 27a
+Art. 36
+Abschnitt 2.5
+Art. 51a
+Art. 51a Abs. 3, b)
+Art. 51b
+Art. 51c
+Art. 51d
+Art. 51e
+Art. 51e Abs. 1
+Art. 51e Abs. 1, a)
+Art. 51f
+Art. 51g
+Art. 51h
+Art. 53
+Art. 56
+Art. 59
+Art. 60
+Art. 63
+Art. 68
+Art. 72
+Art. 76
+Art. 78
+Art. 79
+Art. 79a
+Art. 80
+Art. 80
+Art. 81
+Art. 83
+Art. 83a
+Art. 84
+Art. 84
+Art. 84 Abs. 1, d)
+Art. 85
+Art. 85
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Beschluss
+01.12.2009
+18.03.2022
+10.12.2014
+27.05.2014
+11.12.2017
+04.12.2018
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+04.12.2018
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+04.12.2018
+04.12.2018
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+03.02.2015
+11.12.2017
+11.12.2017
+11.12.2017
+11.12.2017
+21.06.2011
+10.12.2014
+05.11.2019
+21.06.2011
+10.12.2014
+
+46
 
 710.11
 
 Raumplanungs- und Baugesetz – R
 Berührtes Element
+Art. 85
+Art. 85
 Art. 85 Abs. 1, d)
 Art. 87
 Art. 87
@@ -2547,12 +2548,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 
 Beschluss
+27.06.2017
+11.12.2017
 05.11.2019
 10.12.2014
 27.06.2017
@@ -2566,6 +2571,8 @@ Beschluss
 47
 
 Inkrafttreten
+01.09.2017
+01.01.2018
 01.01.2020
 01.01.2015
 01.09.2017
@@ -2577,6 +2584,8 @@ Inkrafttreten
 01.07.2017
 
 Quelle (ASF seit 2002)
+2017_060
+2017_114
 2019_095
 2014_100
 2017_060
