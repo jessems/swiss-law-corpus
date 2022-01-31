@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.46"
 title: "Verordnung über Schaffensbeiträge an anerkannte Theatergruppen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/31663/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6514"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 480.46
 Verordnung über Schaffensbeiträge an anerkannte
 Theatergruppen
-vom 02.07.2012 (Fassung in Kraft getreten am 01.09.2012)
+vom 02.07.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 24. Mai 1991 über die kulturellen Angelegenheiten (KAG);
@@ -24,18 +24,16 @@ beschliesst:
 Art. 1
 Gegenstand und Definition
 1
-Diese Verordnung regelt die Vergabe von Schaffensbeiträgen an anerkannte Theatergruppen. Die Bestimmungen des Reglements über die kulturellen
+Diese Verordnung regelt die Vergabe von Schaffensbeiträgen an anerkannte
+Theatergruppen. Die Bestimmungen des Reglements über die kulturellen
 Angelegenheiten bleiben vorbehalten.
 2
-Unter einer anerkannten Theatergruppe versteht man eine Gruppe von
-Theaterschaffenden, die seit mindestens fünf Jahren im Kanton besteht und
-mindestens drei professionelle Bühnenproduktionen realisiert hat.
+Unter einer anerkannten Theatergruppe versteht man eine Gruppe von Theaterschaffenden, die seit mindestens fünf Jahren im Kanton besteht und mindestens drei professionelle Bühnenproduktionen realisiert hat.
 Art. 2
 Fachgruppe – Auftrag
 1
-Eine Fachgruppe hat die Aufgabe, der Direktion für Erziehung, Kultur und
-Sport (die Direktion) Vorschläge für die Vergabe von Schaffensbeiträgen an
-anerkannte Theatergruppen zu unterbreiten.
+Eine Fachgruppe hat die Aufgabe, der Direktion für Bildung und kulturelle
+Angelegenheiten (die Direktion) Vorschläge für die Vergabe von Schaffensbeiträgen an anerkannte Theatergruppen zu unterbreiten.
 Art. 3
 Fachgruppe – Zusammensetzung
 1
@@ -43,8 +41,8 @@ Die Fachgruppe setzt sich zusammen aus der Vorsteherin oder dem Vorsteher des Am
 vier weiteren Mitgliedern, die von der Direktion für jeweils eine Amtsdauer
 gewählt werden.
 2
-Der Fachgruppe gehören Personen an, die beruflich im Bereich Theater tätig sind und sich verpflichten, alle Bühnenproduktionen der anerkannten
-Theatergruppen zu besuchen.
+Der Fachgruppe gehören Personen an, die beruflich im Bereich Theater tätig
+sind und sich verpflichten, alle Bühnenproduktionen der anerkannten Theatergruppen zu besuchen.
 
 1
 
@@ -60,7 +58,8 @@ präsidiert.
 2
 Das Sekretariat der Fachgruppe wird vom Amt für Kultur (Amt) besorgt.
 3
-Die Fachgruppe ist beschlussfähig, wenn wenigstens vier Mitglieder anwesend sind. Sie fasst ihre Beschlüsse mit der Stimmenmehrheit der anwesenden Mitglieder; bei Stimmengleichheit hat die Präsidentin oder der Präsident den Stichentscheid.
+Die Fachgruppe ist beschlussfähig, wenn wenigstens vier Mitglieder anwesend sind. Sie fasst ihre Beschlüsse mit der Stimmenmehrheit der anwesenden Mitglieder; bei Stimmengleichheit hat die Präsidentin oder der Präsident
+den Stichentscheid.
 Art. 5
 Höhe der Schaffensbeiträge
 1
@@ -100,11 +99,12 @@ Projekts;
 Theatergruppen, Schaffensbeiträge – V
 
 c)
-
 d)
 e)
 
-das Produktionsbudget mit einer genauen Auflistung der veranschlagten Ausgaben und der erwarteten Einnahmen sowie der übrigen erwarteten oder bestätigten Finanzierungsquellen;
+das Produktionsbudget mit einer genauen Auflistung der veranschlagten
+Ausgaben und der erwarteten Einnahmen sowie der übrigen erwarteten
+oder bestätigten Finanzierungsquellen;
 die Abrechnung der letzten Produktion oder der früheren Produktionen
 sowie Medienberichte;
 Orte und Daten der geplanten Aufführungen.
@@ -113,7 +113,8 @@ Art. 9
 Auswahlkriterien
 1
 Die Fachgruppe trifft ihre Wahl namentlich unter Berücksichtigung der
-Qualität des Projekts, des Professionalitätsgrads der Theater- und Produktionsgruppe, der Wirklichkeitsnähe des Budgets, der Plausibilität des Budgets, des Erfolgs des oder der früheren Projekte und der Verbreitungsmöglichkeiten (Tourneen usw.).
+Qualität des Projekts, des Professionalitätsgrads der Theater- und Produktionsgruppe, der Wirklichkeitsnähe des Budgets, der Plausibilität des Budgets,
+des Erfolgs des oder der früheren Projekte und der Verbreitungsmöglichkeiten (Tourneen usw.).
 Art. 10
 Informations- und Kontrollpflicht
 1
@@ -140,33 +141,42 @@ Diese Verordnung tritt am 1. September 2012 in Kraft.
 480.46
 
 Theatergruppen, Schaffensbeiträge – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 02.07.2012
+04.03.2022
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.09.2012
 2012_063
+01.02.2022
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 02.07.2012
+04.03.2022
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.09.2012
 2012_063
+01.02.2022
+2022_026
