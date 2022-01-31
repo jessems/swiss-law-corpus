@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.13"
 title: "Verordnung über das Vorrücken und die Beförderung der Beamtinnen und Beamten der Kantonspolizei"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/21167/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/219150/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4828"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 551.13
 Verordnung über das Vorrücken und die Beförderung der
 Beamtinnen und Beamten der Kantonspolizei
-vom 02.05.2017 (Fassung in Kraft getreten am 01.01.2017)
+vom 02.05.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 15. November 1990 über die Kantonspolizei;
@@ -37,15 +37,15 @@ Vorrücken festgelegt.
 Art. 2
 Zuordnung der Stellen und der Grade
 1
-Die Sicherheits- und Justizdirektion bestimmt durch Weisungen im Einvernehmen mit dem Amt für Personal und Organisation die Zuordnung der
-Stellen und der Grade der Kantonspolizei zur Einreihung der Funktionen
+Die Sicherheits-, Justiz- und Sportdirektion bestimmt durch Weisungen im
+Einvernehmen mit dem Amt für Personal und Organisation die Zuordnung
+der Stellen und der Grade der Kantonspolizei zur Einreihung der Funktionen
 beim Staat.
 Art. 3
 Definitionen
 1
 Ein Vorrücken gemäss diesem Reglement ist die Erlangung eines höheren
-Grades oder einer höheren Klasse in der gleichen Referenz-Funktion nach
-einer bestimmten Anzahl von Dienstjahren.
+Grades oder einer höheren Klasse in der gleichen Referenz-Funktion nach einer bestimmten Anzahl von Dienstjahren.
 2
 Eine Beförderung gemäss diesem Reglement ist die Erlangung einer hierarchisch höheren Referenz-Funktion bei der Kantonspolizei.
 1
@@ -53,18 +53,16 @@ Eine Beförderung gemäss diesem Reglement ist die Erlangung einer hierarchisch 
 551.13
 
 Kantonspolizei, Beförderung der Beamten – V
-3
 
 Das Vorrücken und die Beförderungen des zivilen Personals unterliegen
 dem ordentlichen Verfahren, das für Verwaltungsangestellte gilt.
+3
+
 2
 
 Vorrücken in eine höhere Klasse
 
-2.1
-
-Bedingungen und Zuständigkeit
-
+2.1 Bedingungen und Zuständigkeit
 Art. 4
 1
 Die Beamtinnen und Beamten kommen unter folgenden Bedingungen in
@@ -74,12 +72,13 @@ b) Sie erfüllen voll und ganz die Anforderungen ihrer Stelle in Bezug auf
 ihre Fähigkeiten, insbesondere ihre physischen Möglichkeiten, ihre
 Leistungen und ihr Verhalten.
 2
-Wird das Vorrücken einer Beamtin oder eines Beamten wegen unbefriedigender Leistung oder unbefriedigenden Verhaltens hinausgeschoben, so
-kann die Person, wenn sie anschliessend zu besonderer Zufriedenheit Anlass
-gibt, bereits nach einer geringeren als der in diesem Reglement vorgesehenen Anzahl Jahre vorrücken und dadurch die den Dienstjahren entsprechen de Klasse und Gehaltsstufe erlangen.
+Wird das Vorrücken einer Beamtin oder eines Beamten wegen unbefriedigender Leistung oder unbefriedigenden Verhaltens hinausgeschoben, so kann
+die Person, wenn sie anschliessend zu besonderer Zufriedenheit Anlass gibt,
+bereits nach einer geringeren als der in diesem Reglement vorgesehenen Anzahl Jahre vorrücken und dadurch die den Dienstjahren entsprechende Klasse
+und Gehaltsstufe erlangen.
 3
-Die Sicherheits- und Justizdirektion entscheidet über das Vorrücken auf
-Antrag der Kommandantin oder des Kommandanten der Kantonspolizei.
+Die Sicherheits-, Justiz- und Sportdirektion entscheidet über das Vorrücken
+auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei.
 2.2
 
 Gendarmerie
@@ -103,20 +102,18 @@ Kantonspolizei, Beförderung der Beamten – V
 Art. 7
 Polizist/in
 1
-Polizistinnen und Polizisten, die ihre Funktion während mindestens 5
-Jahren bekleidet haben, können zum nächsthöheren Grad vorrücken.
-Gleichzeitig erhalten sie eine zusätzliche Gehaltsstufe zur jährlichen Gehaltserhöhung.
+Polizistinnen und Polizisten, die ihre Funktion während mindestens 5 Jahren
+bekleidet haben, können zum nächsthöheren Grad vorrücken. Gleichzeitig erhalten sie eine zusätzliche Gehaltsstufe zur jährlichen Gehaltserhöhung.
 2
-Korporale, die ihre Funktion als Polizistin oder Polizist während mindestens 8 Jahren bekleidet haben, können zum nächsthöheren Grad vorrücken.
+Korporale, die ihre Funktion als Polizistin oder Polizist während mindestens
+8 Jahren bekleidet haben, können zum nächsthöheren Grad vorrücken.
 Gleichzeitig erhalten sie zwei zusätzliche Gehaltsstufen zur jährlichen Gehaltserhöhung.
 Art. 8
 Postenchef/in
 1
 Postenchefinnen und Postenchefs, die ihre Funktion während mindestens 8
-Jahren bekleidet haben, können zum nächsthöheren Grad vorrücken.
-Gleichzeitig erhalten sie zwei zusätzliche Gehaltsstufen zur jährlichen Gehaltserhöhung.
+Jahren bekleidet haben, können zum nächsthöheren Grad vorrücken. Gleichzeitig erhalten sie zwei zusätzliche Gehaltsstufen zur jährlichen Gehaltserhöhung.
 Art. 9
-
 Stellvertretende Regionschefin und stellvertretender Regionschef
 1
 Stellvertretende Regionschefinnen und Regionschefs II, die ihre Funktion
@@ -126,16 +123,12 @@ Art. 10
 
 Stellvertretende Chefin und stellvertretender Chef der Verkehrspolizei
 1
-Stellvertretende Chefinnen und Chefs der Verkehrspolizei II, die ihre
-Funktion während mindestens 2 Jahren bekleidet haben, können zur stellvertretenden Chefin bzw. zum stellvertretenden Chef der Verkehrspolizei I
-vorrücken.
+Stellvertretende Chefinnen und Chefs der Verkehrspolizei II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur stellvertretenden Chefin bzw. zum stellvertretenden Chef der Verkehrspolizei I vorrücken.
 Art. 11
 
 Spezialisierte Polizei-Offizierin und spezialisierter Polizei-Offizier
 1
-Spezialisierte Polizei-Offizierinnen und -Offiziere II, die ihre Funktion
-während mindestens 2 Jahren bekleidet haben, können zur spezialisierten
-Polizei-Offizierin I bzw. zum spezialisierten Polizei-Offizier I vorrücken.
+Spezialisierte Polizei-Offizierinnen und -Offiziere II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur spezialisierten PolizeiOffizierin I bzw. zum spezialisierten Polizei-Offizier I vorrücken.
 Art. 12
 Regionschef/in
 1
@@ -152,8 +145,8 @@ Kantonspolizei, Beförderung der Beamten – V
 Art. 13
 Chef/in der Verkehrspolizei
 1
-Chefinnen und Chefs der Verkehrspolizei III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Chefin bzw. zum
-Chef der Verkehrspolizei I vorrücken.
+Chefinnen und Chefs der Verkehrspolizei III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Chefin bzw. zum Chef
+der Verkehrspolizei I vorrücken.
 Art. 14
 Korps-Chef/in
 1
@@ -165,8 +158,7 @@ Kriminalpolizei
 Art. 15
 Inspektor/in
 1
-Mitarbeitende, die während mindestens 5 Jahren die Funktion einer Inspektorin bzw. eines Inspektors bekleidet haben, rücken vor, indem sie eine
-zusätzliche Gehaltsstufe zur jährlichen Gehaltserhöhung erhalten.
+Mitarbeitende, die während mindestens 5 Jahren die Funktion einer Inspektorin bzw. eines Inspektors bekleidet haben, rücken vor, indem sie eine zusätzliche Gehaltsstufe zur jährlichen Gehaltserhöhung erhalten.
 2
 Mitarbeitende, die während mindestens 13 Jahren die Funktion einer Inspektorin bzw. eines Inspektors bekleidet haben, rücken vor, indem sie zwei
 zusätzliche Gehaltsstufen zur jährlichen Gehaltserhöhung erhalten.
@@ -176,16 +168,14 @@ Spezialisierte Polizei-Unteroffizierin und spezialisierter PolizeiUnteroffizier 
 Dienst)
 1
 Spezialisierte Polizei-Unteroffizierinnen und -Unteroffiziere III, die ihre
-Funktion während mindestens 5 Jahren bekleidet haben, können zur spezia lisierten Polizei-Unteroffizierin II bzw. zum spezialisierten Polizei-Unteroffizier II vorrücken.
+Funktion während mindestens 5 Jahren bekleidet haben, können zur spezialisierten Polizei-Unteroffizierin II bzw. zum spezialisierten Polizei-Unteroffizier II vorrücken.
 2
 Spezialisierte Polizei-Unteroffizierinnen und -Unteroffiziere II, die ihre
-Funktion während mindestens 8 Jahren bekleidet haben, können zur spezia lisierten Polizei-Unteroffizierin I bzw. zum spezialisierten Polizei-Unteroffizier I vorrücken.
+Funktion während mindestens 8 Jahren bekleidet haben, können zur spezialisierten Polizei-Unteroffizierin I bzw. zum spezialisierten Polizei-Unteroffizier I vorrücken.
 Art. 17
 Sektorchef/in
 1
-Sektorchefinnen und Sektorchefs III und II, die ihre Funktion während
-mindestens 2 Jahren bekleidet haben, können zur Sektorchefin I bzw. zum
-Sektorchef I vorrücken.
+Sektorchefinnen und Sektorchefs III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Sektorchefin I bzw. zum Sektorchef I vorrücken.
 
 4
 
@@ -197,10 +187,7 @@ Art. 18
 Korps-Chef/in
 1
 Korps-Chefinnen und -Chefs III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Korps-Chefin I bzw. zum KorpsChef I vorrücken.
-2.4
-
-Stabsdienste, Personalwesen und Kommando
-
+2.4 Stabsdienste, Personalwesen und Kommando
 Art. 19
 Sektorchef/in
 1
@@ -210,19 +197,21 @@ vorrücken.
 Art. 20
 Chef/in der Stabsdienste
 1
-Chefinnen und Chefs der Stabsdienste III und II, die ihre Funktion während mindestens 2 Jahren bekleidet haben, können zur Chefin bzw. zum
-Chef der Stabsdienste I vorrücken.
-3
-
-Beförderung
-
+Chefinnen und Chefs der Stabsdienste III und II, die ihre Funktion während
+mindestens 2 Jahren bekleidet haben, können zur Chefin bzw. zum Chef der
+Stabsdienste I vorrücken.
+3 Beförderung
 Art. 21
 Beförderungskriterien
 1
 Über Beförderungen wird anhand folgender Kriterien entschieden:
 a) Eignung zur Ausübung der zu übernehmenden Funktion und der Stelle;
-b) in der ausgeübten Funktion erhaltene Qualifikationen;
-c) subsidiär die Anzahl Dienstjahre.
+b)
+c)
+
+in der ausgeübten Funktion erhaltene Qualifikationen;
+subsidiär die Anzahl Dienstjahre.
+
 Art. 22
 Zuständigkeit
 1
@@ -230,7 +219,8 @@ Die Beförderungen in Funktionen, die in der Klasse 25 und höher der Gehaltsska
 werden vom Staatsrat beschlossen.
 2
 Die Beförderungen in Funktionen, die in tieferen Klassen als 25 eingereiht
-sind, werden von der Sicherheits- und Justizdirektion auf Antrag der Kommandantin oder des Kommandanten der Kantonspolizei beschlossen.
+sind, werden von der Sicherheits-, Justiz- und Sportdirektion auf Antrag der
+Kommandantin oder des Kommandanten der Kantonspolizei beschlossen.
 
 5
 
@@ -238,10 +228,7 @@ sind, werden von der Sicherheits- und Justizdirektion auf Antrag der Kommandanti
 
 Kantonspolizei, Beförderung der Beamten – V
 
-4
-
-Schlussbestimmungen
-
+4 Schlussbestimmungen
 Art. 23
 Aufhebung bisherigen Rechts
 1
@@ -257,33 +244,66 @@ Diese Verordnung wird rückwirkend auf 1. Januar 2017 in Kraft gesetzt.
 551.13
 
 Kantonspolizei, Beförderung der Beamten – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 02.05.2017
+11.03.2022
+11.03.2022
+11.03.2022
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 4 Abs. 3
+Art. 22 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2017
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
 2017_035
+2022_030
+2022_030
+2022_030
+
+Inkrafttreten
+01.01.2017
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2017_035
+2022_030
+2022_030
+2022_030
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 4 Abs. 3
+Art. 22 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 
 Beschluss
 02.05.2017
+11.03.2022
+11.03.2022
+11.03.2022
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2017
-2017_035
