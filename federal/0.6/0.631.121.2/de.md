@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
 lang: "de"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20200602/de/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20200602-de-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20220201/de/xml/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20220201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Konvention <br>betreffend die Gründung eines Rates <br>für die Zusammenarbeit 
 
 Abgeschlossen in Brüssel am 15. Dezember 1950 <br>Von der Bundesversammlung genehmigt am 18. Juni 1952[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952 <br>In Kraft getreten für die Schweiz am 19. Dezember 1952
 
-(Stand am 2. Juni 2020)
+(Stand am 1. Februar 2022)
 
 Die Signatarstaaten vorliegender Konvention,
 
@@ -355,7 +355,7 @@ Ausgefertigt in Brüssel, am 15. Dezember 1950, in einem einzigen Exemplar in fr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Juni 2020
+Geltungsbereich am 1. Februar 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -365,6 +365,7 @@ Geltungsbereich am 2. Juni 2020
 | Algerien | 19. Dezember | 1966 B | 19. Dezember | 1966 |
 | Andorra | 3. September | 1998 B | 3. September | 1998 |
 | Angola | 26. September | 1990 B | 26. September | 1990 |
+| Äquatorialguinea | 22. Dezember | 2021 B | 22. Dezember | 2021 |
 | Argentinien | 1. Juli | 1968 B | 1. Juli | 1968 |
 | Armenien | 30. Juni | 1992 B | 30. Juni | 1992 |
 | Aserbaidschan | 17. Juni | 1992 B | 17. Juni | 1992 |
