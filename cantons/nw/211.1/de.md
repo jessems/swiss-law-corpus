@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2020-11-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/832/show_as_json"
+version: "2022-02-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1002/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches \*
 
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
 
-vom 24.04.1988 (Stand 01.11.2020)
+vom 24.04.1988 (Stand 01.02.2022)
 
 Die Landsgemeinde,
 
@@ -77,8 +77,7 @@ beschliesst:
 - 2. \* …
 - 3. Anfechtung der Vaterschaftsanerkennung (Art. 259 und 260a ZGB);
 - 4. Vaterschaftsprozess (Art. 261 ZGB);
-- 5. \* Vorkehren betreffend geistesschwache oder geisteskranke Hausgenossinnen und Hausgenossen (Art. 333 ZGB);
-- 6. \* …
+- 5.–6. \* …
 - 7. Erfüllung der weitern ihm durch die Gesetzgebung zugewiesenen Aufgaben.
 
 ###### Art. 8 Kommunale Teilungsbehörde
@@ -301,53 +300,74 @@ beschliesst:
 
 <sup>1</sup> Die kantonale Kindes- und Erwachsenenschutzbehörde ist die unabhängige Fachbehörde im Sinne von Art. 440 ZGB[^9].
 
-<sup>2</sup> Der Regierungsrat wählt:
-
-- 1. das Präsidium, das Vizepräsidium und ein weiteres Mitglied;
-- 2. auf Antrag der Kindes- und Erwachsenenschutzbehörde zwei Ersatzmitglieder.
+<sup>2</sup> Der Regierungsrat wählt das Präsidium, das Vizepräsidium und mindestens drei weitere Mitglieder. \*
 
 <sup>3</sup> Die Kindes- und Erwachsenenschutzbehörde sowie ihr Personal unterstehen der kantonalen Personalgesetzgebung[^10].
 
 ###### Art. 30 2. Präsidium
 
-<sup>1</sup> In die Zuständigkeit des Präsidiums fallen folgende Geschäfte des Kindesschutzes:
+<sup>1</sup> Das Präsidium: \*
 
-- 1. Antragstellung auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB[^11]);
-- 2. Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern (Art. 134 Abs. 3 und Art. 287 ZGB);
-- 3. Genehmigung der Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB);
-- 4. Antragstellung zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 146 Abs. 2 Ziff. 2 ZGB);
-- 5. Zustimmung zur Adoption des bevormundeten Kindes (Art. 265 Abs. 3 ZGB);
-- 6. Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (Art. 265a Abs. 2 ZGB);
-- 7. Zuteilung der elterlichen Sorge an den Vater (Art. 298 Abs. 2 ZGB);
-- 8. Übertragung der elterlichen Sorge an den anderen Elternteil (Art. 298 Abs. 3 ZGB);
-- 9. Übertragung der gemeinsamen elterlichen Sorge (Art. 298a Abs. 1 ZGB);
-- 10. Ernennung des Beistandes zur Vaterschaftsabklärung (Art. 309 Abs. 1 ZGB);
-- 11. Entgegennahme des Kindesvermögensinventars nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB);
-- 12. Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (Art. 318 Abs. 3 und Art. 322 Abs. 2 ZGB);
-- 13. Bewilligung zur Anzehrung des Kindesvermögens (Art. 320 Abs. 2 ZGB);
-- 14. Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB).
+- 1. \* besorgt die allgemeine Geschäftsleitung;
+- 2. \* ist Anstellungsinstanz für das Personal im Sinne der kantonalen Personalgesetzgebung;
+- 3. \* erlässt allgemeine Weisungen zu den Verfahren und Entscheiden;
+- 4. \* vertritt die Kindes- und Erwachsenschutzbehörde nach aussen.
+- 5.–14. \* …
 
-<sup>2</sup> In die Zuständigkeit des Präsidiums fallen folgende Geschäfte des Erwachsenenschutzes:
+<sup>2</sup> Das Vizepräsidium nimmt die Stellvertretung des Präsidiums wahr. \*
 
-- 1. Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrages sowie Einweisung der beauftragten Person in ihre Pflichten (Art. 363 und 364 ZGB);
-- 2. Zustimmung zu Rechtshandlungen des Ehegatten im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
-- 3. Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (Art. 381 ZGB);
-- 4. Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB);
-- 5. Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB);
-- 6. Rechnungsprüfung (Art. 415 Abs. 1 und Art. 425 Abs. 2 ZGB);
-- 7. Entbindung von der Pflicht zur Abgabe des Schlussberichts und der Schlussrechnung gemäss Art. 425 Abs. 1 Satz 2 ZGB;
-- 8. Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (Art. 442 und Art. 444 ZGB);
-- 9. Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
-- 10. Gewährung des Akteneinsichtsrechts und entsprechende Einschränkung (Art. 449b ZGB);
-- 11. Mitteilung an das Zivilstandsamt bezüglich umfassender Beistandschaft und Vorsorgeauftrag (Art. 449c ZGB);
-- 12. Mitteilung der eingeschränkten oder entzogenen Handlungsfähigkeit an die Schuldner (Art. 452 Abs. 2 ZGB);
-- 13. Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3 ZGB).
+<sup>3</sup> … \*
 
-<sup>3</sup> Der Regierungsrat kann dem Präsidium in der Vollzugsverordnung weitere Geschäfte des Kindes- und Erwachsenenschutzes zuweisen.
+###### Art. 30a \* 3. Entscheide
 
-###### Art. 31 Amtsbeistandschaft
+<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde entscheidet in Dreierbesetzung, soweit gesetzlich nicht eine andere Besetzung vorgeschrieben ist.
 
-<sup>1</sup> Der Kanton führt zum Zwecke der Übernahme von Kindes- und Erwachsenenschutzmassnahmen eine Amtsbeistandschaft.
+<sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde kann bei Geschäften, die gemäss Art. 30b grundsätzlich in die Einzelzuständigkeit der Verfahrensleitung fallen, in Dreierbesetzung entscheiden.
+
+<sup>3</sup> Die Verfahrensleitung entscheidet, ob in Dreierbesetzung entschieden wird. Das Präsidium legt die Dreierbesetzung fest.
+
+###### Art. 30b \* 4. Verfahrensleitung
+
+<sup>1</sup> Das Präsidium weist die Verfahrensleitung jeweils einem Behördenmitglied zu.
+
+<sup>2</sup> In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Kindes- und Erwachsenenschutzes:
+
+- 1. die Ernennung einer Vormundin oder eines Vormunds beziehungsweise einer Beiständin oder eines Beistands (Art. 298 Abs. 3, Art. 327a und Art. 400 ff. ZGB);
+- 2. die Ernennung eines Ersatzes der Vormundin oder des Vormunds beziehungsweise der Beiständin oder des Beistandes (Art. 403 Abs. 1 ZGB);
+- 3. die Festlegung der Entschädigung und des Spesenersatzes für Vormundinnen und Vormunde beziehungsweise Beiständinnen und Beistände (Art. 404 Abs. 2 ZGB);
+- 4. die Aufnahme eines Inventars (Art. 405 Abs. 2 ZGB);
+- 5. die Anordnung der Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB);
+- 6. die Prüfung von Bericht und Rechnung beziehungsweise Schlussbericht und Schlussrechnung sowie deren Genehmigung oder Nichtgenehmigung (Art. 415 und 425 ZGB);
+- 7. die Entlassung der Vormundin oder des Vormunds beziehungsweise der Beiständin oder des Beistands aus dem Amt (Art. 422 und 423 ZGB);
+- 8. die Entbindung von der Pflicht zur Abgabe des Schlussberichts und der Schlussrechnung (Art. 425 Abs. 1 ZGB);
+- 9. die Übertragung oder die Übernahme einer bestehenden Massnahme (Art. 442 Abs. 5 und Art. 444 ZGB);
+- 10. die Anordnung vorsorglicher Massnahmen bei besonderer Dringlichkeit (Art. 445 Abs. 2 ZGB);
+- 11. der Antrag auf Anordnung eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3 ZGB);
+- 12. der Erlass verfahrensleitender Entscheide wie insbesondere Entscheide über die unentgeltliche Rechtspflege, die Anordnung eines Gutachtens, die Gewährung des Akteneinsichtsrechts und ent-sprechende Einschränkung oder die Anordnung einer Vertretung für das Verfahren vor der Kindes- und Erwachsenenschutzbehörde (Art. 314abis, 449b und 449a ZGB).
+
+<sup>3</sup> In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Kindesschutzes:
+
+- 1. der Antrag auf Neuregelung der elterlichen Sorge beim Scheidungs- oder Trennungsgericht (Art. 134 Abs. 1 ZGB);
+- 2. die Genehmigung von Unterhaltsverträgen bei Einigkeit der Eltern (Art. 134 Abs. 3 und Art. 287 ZGB);
+- 3. die Genehmigung der Neuregelung der elterlichen Sorge oder der Obhut bei Einigkeit der Eltern (Art. 134 Abs. 3 ZGB);
+- 4. der Antrag zur Anordnung einer Kindesvertretung in Zivilprozessen betreffend Kinderbelange (Art. 299 Abs. 2 lit. b der Zivilprozessordnung[^11]);
+- 5. die Zustimmung zur Adoption des bevormundeten oder verbeiständeten Kindes (Art. 265 Abs. 2 ZGB);
+- 6. die Entgegennahme der Zustimmungserklärung von Mutter und Vater zur Adoption (Art. 265a Abs. 2 ZGB);
+- 7. die Zuteilung der elterlichen Sorge auf den überlebenden Elternteil (Art. 297 Abs. 2 ZGB);
+- 8. die Entgegennahme der Erklärung über die gemeinsame elterliche Sorge (Art. 298a Abs. 4 ZGB);
+- 9. der Entscheid über Massnahmen zum Schutz des Kindesvermögens (Art. 318 Abs. 2 und 3, Art. 320 Abs. 2, Art. 322 Abs. 2 und Art. 324 ZGB);
+- 10. die Anrechnung der Erziehungsgutschriften (Art. 52fbis der Verordnung über Alters- und Hinterlassenenversicherung[^12]).
+
+<sup>4</sup> In die Einzelzuständigkeit der Verfahrensleitung fallen folgende Geschäfte des Erwachsenenschutzes:
+
+- 1. der Entscheid über die Gültigkeit und Wirksamkeit eines Vorsorgeauftrags, über die Eignung der beauftragten Person sowie über die Auslegung und Ergänzung des Vorsorgeauftrags einschliesslich Festlegung von Entschädigung und Spesen und den Verzicht auf weitere Massnahmen (Art. 363 Abs. 2 Ziff. 1-4, Art. 364 und 366 ZGB);
+- 2. die Zustimmung zu Rechtshandlungen der Ehegattin und des Ehegatten sowie der eingetragenen Partnerin und des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
+- 3. der Entscheid über Voraussetzungen und Umfang des Vertretungsrechts der Ehegattin und des Ehegatten sowie der eingetragenen Partnerin und des eingetragenen Partners (Art. 376 Abs. 1 und Art. 374 Abs. 1 und 2 ZGB);
+- 4. die Erteilung der Befugnis, die Post zu öffnen und Wohnräume zu betreten (Art. 391 Abs. 3 ZGB).
+
+###### Art. 31 Berufsbeistandschaft \*
+
+<sup>1</sup> Der Kanton betreibt zur Führung von Beistandschaften eine Berufsbeistandschaft. \*
 
 ###### Art. 32 Aufsicht 1. über die Kindes- und Erwachsenenschutzbehörde
 
@@ -361,31 +381,31 @@ beschliesst:
 
 ###### Art. 33 2. über Wohn- und Pflegeeinrichtungen
 
-<sup>1</sup> Soweit nicht durch bundesrechtliche Vorschriften bereits gewährleistet, richtet sich die Aufsicht über Wohn- und Pflegeeinrichtungen nach den Vorschriften der Sozialhilfegesetzgebung[^12].
+<sup>1</sup> Soweit nicht durch bundesrechtliche Vorschriften bereits gewährleistet, richtet sich die Aufsicht über Wohn- und Pflegeeinrichtungen nach den Vorschriften der Sozialhilfegesetzgebung[^13].
 
 ### 3.4.2 Verfahren
 
 ###### Art. 34 \* Verfahrensrecht
 
-<sup>1</sup> Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz[^13], soweit nicht Bundesrecht gilt.
+<sup>1</sup> Das Verfahren richtet sich nach dem Verwaltungsrechtspflegegesetz[^14], soweit nicht Bundesrecht gilt.
 
 ###### Art. 35 Amtshilfe, Informationspflicht
 
-<sup>1</sup> Die kantonalen und die kommunalen Verwaltungsbehörden sowie die Gerichte leisten der Kindes- und Erwachsenenschutzbehörde Amtshilfe gemäss Art. 448 Abs. 4 ZGB[^14].
+<sup>1</sup> Die kantonalen und die kommunalen Verwaltungsbehörden sowie die Gerichte leisten der Kindes- und Erwachsenenschutzbehörde Amtshilfe gemäss Art. 448 Abs. 4 ZGB[^15].
 
 <sup>2</sup> Die Kindes- und Erwachsenenschutzbehörde informiert die Gemeinde am Wohnsitz der betroffenen Person über die Anordnung und Aufhebung von Kindes- und Erwachsenenschutzmassnahmen.
 
 ###### Art. 36 Verantwortlichkeit
 
-<sup>1</sup> Die Verantwortlichkeit im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzrechtes richtet sich nach Art. 454 ZGB[^15].
+<sup>1</sup> Die Verantwortlichkeit im Rahmen der behördlichen Massnahmen des Kindes- und Erwachsenenschutzrechtes richtet sich nach Art. 454 ZGB[^16].
 
-<sup>2</sup> Der Rückgriff des Kantons auf die Person, die den Schaden verursacht hat, richtet sich nach den Vorschriften des kantonalen Haftungsgesetzes[^16].
+<sup>2</sup> Der Rückgriff des Kantons auf die Person, die den Schaden verursacht hat, richtet sich nach den Vorschriften des kantonalen Haftungsgesetzes[^17].
 
 ###### Art. 37 Beschwerde
 
 <sup>1</sup> Beim Verwaltungsgericht kann Beschwerde erhoben werden gegen:
 
-- 1. Unterbringungen, Zurückbehaltungen, Abweisungen von Gesuchen sowie Behandlungen und Massnahmen gemäss Art. 439 ZGB[^17];
+- 1. Unterbringungen, Zurückbehaltungen, Abweisungen von Gesuchen sowie Behandlungen und Massnahmen gemäss Art. 439 ZGB[^18];
 - 2. Verfügungen der Kindes- und Erwachsenenschutzbehörde;
 - 3. Verfügungen des Präsidiums der Kindes- und Erwachsenenschutzbehörde.
 
@@ -399,15 +419,15 @@ beschliesst:
 - 2. regelmässig vor einer bestimmten Person oder Instanz zu erscheinen;
 - 3. sich einer Therapie zu unterziehen.
 
-<sup>2</sup> Die Dauer einer Massnahme ist auf längstens drei Jahre beschränkt und kann um jeweils höchstens zwei Jahre verlängert werden.
+<sup>2</sup> … \*
 
-<sup>3</sup> Sie ist im Sinne von Art. 431 ZGB[^18] periodisch zu überprüfen.
+<sup>3</sup> Sie ist im Sinne von Art. 431 ZGB[^19] periodisch zu überprüfen.
 
 ###### Art. 39 Fürsorgerische Unterbringung
 
 <sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist für die Anordnung der fürsorgerischen Unterbringung und die Entlassung zuständig.
 
-<sup>2</sup> Für die Dauer von höchstens sechs Wochen können gestützt auf Art. 429 Abs. 1 ZGB[^19] auch die zur selbständigen Berufsausübung im Kanton zugelassenen Ärztinnen und Ärzte sowie die Chefärztinnen und Chefärzte, die leitenden Ärztinnen und Ärzte und die Oberärztinnen und Oberärzte des Kantonsspitals eine Unterbringung anordnen.
+<sup>2</sup> Für die Dauer von höchstens sechs Wochen können gestützt auf Art. 429 Abs. 1 ZGB[^20] auch die zur selbständigen Berufsausübung im Kanton zugelassenen Ärztinnen und Ärzte sowie die Chefärztinnen und Chefärzte, die leitenden Ärztinnen und Ärzte und die Oberärztinnen und Oberärzte des Kantonsspitals eine Unterbringung anordnen.
 
 <sup>3</sup> Der Entscheid ist unverzüglich der Kindes- und Erwachsenenschutzbehörde zuzustellen.
 
@@ -417,40 +437,45 @@ beschliesst:
 
 <sup>2</sup> Sie kann diese Personen insbesondere verpflichten, sich nach dem Austritt aus der Einrichtung unter ärztlicher Aufsicht weiterhin medizinisch ambulant behandeln zu lassen.
 
-<sup>3</sup> Die Dauer der Massnahme und die periodische Überprüfung richten sich nach Art. 38 Abs. 2 und 3.
+<sup>3</sup> Die Massnahme ist im Sinne von Art. 431 ZGB periodisch zu überprüfen. \*
 
 ### 3.4.4 Kosten, Entschädigung
 
-###### Art. 41 Behördliche Massnahmen 1. im Erwachsenenschutzverfahren
+###### Art. 41 Erwachsenenschutz \*
 
-<sup>1</sup> Im Rahmen des Erwachsenenschutzverfahrens trägt die betroffene Person die Kosten des Einschreitens der Kindes- und Erwachsenenschutzbehörde und der angeordneten Massnahmen wie insbesondere für die:
+<sup>1</sup> Ordnet die Kindes- und Erwachsenenschutzbehörde Erwachsenenschutzmassnahmen an, trägt die betroffene Person die Kosten des Verfahrens und der angeordneten Massnahmen wie insbesondere für: \*
 
-- 1. Anordnung und Aufhebung von Erwachsenenschutzmassnahmen;
-- 2. Einsetzung von Beiständinnen oder Beiständen inklusive Entschädigung für die Mandatsführung;
-- 3. Bericht- und Rechnungsabnahme;
-- 4. Anstaltsunterbringung.
+- 1. \* die Anordnung, Änderung und Aufhebung von Erwachsenenschutzmassnahmen (amtliche Kosten);
+- 2. \* die Einsetzung von Beiständinnen oder Beiständen einschliesslich die Entschädigung für die Mandatsführung;
+- 3. \* die Bericht- und Rechnungsabnahme;
+- 4. \* die Durchführung ambulanter Massnahmen;
+- 5. \* die Unterbringung in einer stationären Einrichtung.
 
-<sup>2</sup> Die Kostenübernahme durch den Kanton gestützt auf das Betreuungsgesetz[^20] bleibt vorbehalten. \*
+<sup>2</sup> Die Kostentragung von Erwachsenenschutzmassnahmen, die vom Gesetz über die Angebote für Personen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz, BetrG)[^21] erfasst sind, richtet sich nach der Betreuungsgesetzgebung. \*
 
-###### Art. 42 2. im Kindesschutzverfahren
+<sup>3</sup> Ist die betroffene Person mittellos, trägt der Kanton die Kosten mit Ausnahme eines Kostenanteils für ambulante und stationäre Massnahmen. Die betroffene Person kann diesen Kostenanteil bei der für die wirtschaftliche Sozialhilfe zuständigen Gemeinde beziehungsweise im Anwendungsbereich von Art. 28 des Gesetzes über die Sozialhilfe (Sozialhilfegesetz, SHG)[^22] beim Kanton geltend machen. \*
 
-<sup>1</sup> Im Rahmen des Kindesschutzverfahrens tragen die Eltern in der Regel die Kosten für:
+<sup>4</sup> Der Kostenanteil gemäss Abs. 3 entspricht der Kostenbeteiligung gemäss Betreuungsgesetzgebung. \*
 
-- 1. das Einschreiten der Kindes- und Erwachsenenschutzbehörde, sofern dieses zur Anordnung einer Massnahme führt;
-- 2. die Anordnung einer Massnahme;
-- 3. die angeordnete Massnahme.
+###### Art. 42 Kindesschutz \*
 
-<sup>2</sup> Sind die Eltern dazu nicht in der Lage, trägt das Kind die Kosten nach Ermessen der Kindes- und Erwachsenenschutzbehörde, soweit es sich in wirtschaftlich guten Verhältnissen befindet.
+<sup>1</sup> Der Kanton trägt die Kosten des Kindesschutzverfahrens und der angeordneten oder vereinbarten Kindesschutzmassnahmen wie insbesondere für: \*
 
-<sup>3</sup> Die Kostenübernahme durch den Kanton gestützt auf das Betreuungsgesetz[^21] bleibt vorbehalten. \*
+- 1. \* die Anordnung, Änderung und Aufhebung von Kindesschutzmassnahmen (amtliche Kosten);
+- 2. \* die Einsetzung von Vormundinnen und Vormunden beziehungsweise Beiständinnen oder Beiständen einschliesslich die Entschädigung für die Mandatsführung;
+- 3. \* die Bericht- und Rechnungsabnahme;
+- 4. \* die Durchführung ambulanter Massnahmen;
+- 5. \* die Unterbringung in einer stationären Einrichtung.
 
-###### Art. 43 \* 3. Kostentragung bei Mittellosigkeit
+<sup>2</sup> Die unterhaltspflichtigen Personen haben einen angemessenen Teil der Kosten ambulanter oder stationärer Massnahmen zu tragen. Der Kostenanteil entspricht der Kostenbeteiligung gemäss der Betreuungsgesetzgesetzgebung[^23]. \*
 
-<sup>1</sup> Verfügen die kostenpflichtigen Personen nicht über hinreichende finanzielle Mittel, trägt der Kanton unter Vorbehalt von Abs. 2 die Kosten.
+<sup>3</sup> Sind die unterhaltspflichtigen Personen mittellos, können sie ihren Kostenanteil bei der für die wirtschaftliche Sozialhilfe zuständige Gemeinde beziehungsweise im Anwendungsbereich von Art. 28 SHG[^24] beim Kanton geltend machen. \*
 
-<sup>2</sup> Bei Mittellosigkeit hat die zuständige Gemeinde gestützt auf die Bestimmungen zur wirtschaftlichen Sozialhilfe die Eigenleistung gemäss Betreuungsgesetz[^22] zu tragen. Bei stationären Massnahmen, die nicht gestützt auf das Betreuungsgesetz[^23] finanziert werden, setzt der Regierungsrat den Kostenanteil der Gemeinde bei Mittellosigkeit in einer Verordnung sinngemäss nach der Regelung zur Eigenleistung fest.
+###### Art. 43 \* Unterstützungspflicht \*
 
-<sup>3</sup> Das Gemeinwesen, das die Kosten zu tragen hat, kann diese auf dem zivilrechtlichen Weg bei den nach Art. 328 ZGB[^24] unterstützungspflichtigen Verwandten geltend machen.
+<sup>1</sup> Gemeinden, welche Kosten zu tragen haben, können diese auf dem zivilrechtlichen Weg bei den nach Art. 328 ZGB unterstützungspflichtigen Verwandten geltend machen. \*
+
+<sup>2–3</sup> … \*
 
 ###### Art. 44 Gerichtliches Verfahren
 
@@ -601,8 +626,8 @@ beschliesst:
 
 <sup>1</sup> Amtliche Mitwirkung bei der Teilung hat zu erfolgen, wenn:
 
-- 1. Minderjährige oder Bevormundete erbberechtigt sind;
-- 2. der Erbberechtigte unter Beistandschaft oder Beiratschaft steht;
+- 1. \* Minderjährige erbberechtigt sind;
+- 2. \* Erbberechtigte unter Beistandschaft stehen;
 - 3. ein gemäss Art. 609 Abs. 1 ZGB berechtigter Gläubiger ein Gesuch stellt.
 
 ###### Art. 77 2. Protokollierung
@@ -1107,6 +1132,71 @@ A 1988, 875
 | 24.10.2018 | 01.01.2019 | Art. 67 | totalrevidiert | A 2018,1817, 2182 |
 | 24.10.2018 | 01.01.2019 | Art. 68 | totalrevidiert | A 2018,1817, 2182 |
 | 24.10.2018 | 01.01.2019 | Art. 128b | eingefügt | A 2018,1817, 2182 |
+| 12.02.2020 | 01.02.2022 | Art. 7 Abs. 1, 5. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 29 Abs. 2 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 29 Abs. 2, 1. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 29 Abs. 2, 2. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 1. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 2. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 3. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 4. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 5. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 6. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 7. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 8. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 9. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 10. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 11. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 12. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 13. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 1, 14. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 1. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 2. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 3. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 4. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 5. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 6. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 7. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 8. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 9. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 10. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 11. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 12. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 2, 13. | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30 Abs. 3 | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30a | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 30b | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 31 | Titel geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 31 Abs. 1 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 38 Abs. 2 | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 40 Abs. 3 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 | Titel geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 1 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 1, 1. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 1, 2. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 1, 3. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 1, 4. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 1, 5. | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 2 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 3 | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 41 Abs. 4 | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 | Titel geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 1 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 1, 1. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 1, 2. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 1, 3. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 1, 4. | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 1, 5. | eingefügt | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 2 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 42 Abs. 3 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 43 | Titel geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 43 Abs. 1 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 43 Abs. 2 | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 43 Abs. 3 | aufgehoben | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 76 Abs. 1, 1. | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.02.2022 | Art. 76 Abs. 1, 2. | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 5. | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 6. | geändert | A 2020, 327, 2029 |
 
@@ -1127,6 +1217,7 @@ A 1988, 875
 | Art. 6 | 20.10.1999 | 20.10.1999 | aufgehoben | A 1999, 1481, A 2000, 75 |
 | Art. 7 Abs. 1, 2. | 20.10.1999 | 20.10.1999 | aufgehoben | A 1999, 1481, A 2000, 75 |
 | Art. 7 Abs. 1, 5. | 20.10.1999 | 20.10.1999 | geändert | A 1999, 1481, A 2000, 75 |
+| Art. 7 Abs. 1, 5. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
 | Art. 7 Abs. 1, 6. | 20.10.1999 | 20.10.1999 | aufgehoben | A 1999, 1481, A 2000, 75 |
 | Art. 9 | 14.12.2011 | 01.01.2012 | totalrevidiert | A 2011, 1769 |
 | Art. 10 | 20.10.1999 | 20.10.1999 | totalrevidiert | A 1999, 1481, A 2000, 75 |
@@ -1158,10 +1249,72 @@ A 1988, 875
 | Art. 18e | 25.06.2008 | 01.10.2008 | totalrevidiert | A 2008, 1403, 1845 |
 | Art. 18f | 25.06.2003 | 01.10.2003 | eingefügt | A 2003, 825, 1221 |
 | Titel 3.4 | 24.10.2018 | 01.01.2019 | geändert | A 2018,1817, 2182 |
+| Art. 29 Abs. 2 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 29 Abs. 2, 1. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 29 Abs. 2, 2. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 1. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 2. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 3. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 4. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 5. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 6. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 7. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 8. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 9. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 10. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 11. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 12. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 13. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 1, 14. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 1. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 2. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 3. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 4. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 5. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 6. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 7. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 8. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 9. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 10. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 11. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 12. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 2, 13. | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30 Abs. 3 | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 30a | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
+| Art. 30b | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
+| Art. 31 | 12.02.2020 | 01.02.2022 | Titel geändert | A 2020, 327, 2029 |
+| Art. 31 Abs. 1 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
 | Art. 34 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 38 Abs. 2 | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 40 Abs. 3 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 | 12.02.2020 | 01.02.2022 | Titel geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 1 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 1, 1. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 1, 2. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 1, 3. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 1, 4. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 1, 5. | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
 | Art. 41 Abs. 2 | 22.10.2014 | 01.01.2015 | geändert | A 2014, 1853, A 2015, 52 |
+| Art. 41 Abs. 2 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 41 Abs. 3 | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
+| Art. 41 Abs. 4 | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
+| Art. 42 | 12.02.2020 | 01.02.2022 | Titel geändert | A 2020, 327, 2029 |
+| Art. 42 Abs. 1 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 42 Abs. 1, 1. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 42 Abs. 1, 2. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 42 Abs. 1, 3. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 42 Abs. 1, 4. | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
+| Art. 42 Abs. 1, 5. | 12.02.2020 | 01.02.2022 | eingefügt | A 2020, 327, 2029 |
+| Art. 42 Abs. 2 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
 | Art. 42 Abs. 3 | 22.10.2014 | 01.01.2015 | geändert | A 2014, 1853, A 2015, 52 |
+| Art. 42 Abs. 3 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
 | Art. 43 | 22.10.2014 | 01.01.2015 | totalrevidiert | A 2014, 1853, A 2015, 52 |
+| Art. 43 | 12.02.2020 | 01.02.2022 | Titel geändert | A 2020, 327, 2029 |
+| Art. 43 Abs. 1 | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 43 Abs. 2 | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
+| Art. 43 Abs. 3 | 12.02.2020 | 01.02.2022 | aufgehoben | A 2020, 327, 2029 |
 | Titel 3.4.5 | 24.10.2018 | 01.01.2019 | geändert | A 2018,1817, 2182 |
 | Art. 52 | 14.12.2011 | 01.01.2013 | aufgehoben | A 2011, 1743; A 2012, 558 |
 | Art. 53 | 14.12.2011 | 01.01.2013 | aufgehoben | A 2011, 1743; A 2012, 558 |
@@ -1182,6 +1335,8 @@ A 1988, 875
 | Art. 69 | 25.06.2003 | 01.10.2003 | totalrevidiert | A 2003, 825, 1221 |
 | Art. 73 | 20.10.1999 | 20.10.1999 | totalrevidiert | A 1999, 1481, A 2000, 75 |
 | Art. 74 Abs. 1 | 20.10.1999 | 20.10.1999 | geändert | A 1999, 1481, A 2000, 75 |
+| Art. 76 Abs. 1, 1. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 76 Abs. 1, 2. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
 | Art. 79 | 23.10.1994 | 23.10.1994 | aufgehoben | A 1994, 1727 |
 | Art. 80 | 24.10.2001 | 01.01.2002 | aufgehoben | A 2001, 1459, A 2002, 6 |
 | Art. 81 | 23.10.1994 | 23.10.1994 | totalrevidiert | A 1994, 1727 |
@@ -1227,20 +1382,20 @@ A 1988, 875
 [^8]: SR 220
 [^9]: SR 210
 [^10]: NG 165.1
-[^11]: SR 210
-[^12]: NG 761.1
-[^13]: NG 265.1
-[^14]: SR 210
+[^11]: SR 272
+[^12]: SR 831.101
+[^13]: NG 761.1
+[^14]: NG 265.1
 [^15]: SR 210
-[^16]: NG 161.2
-[^17]: SR 210
+[^16]: SR 210
+[^17]: NG 161.2
 [^18]: SR 210
 [^19]: SR 210
-[^20]: NG 761.2
+[^20]: SR 210
 [^21]: NG 761.2
-[^22]: NG 761.2
+[^22]: NG 761.1
 [^23]: NG 761.2
-[^24]: SR 210
+[^24]: NG 761.1
 [^25]: SR 210
 [^26]: NG 265.5
 [^27]: NG 265.5
