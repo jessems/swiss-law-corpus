@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211443/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2022)
+vom 22.02.1995 (Stand 01.02.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2764,6 +2764,7 @@ Anhang 05A
 23.06.2021
 30.06.2021
 30.06.2021
+17.11.2021
 24.11.2021
 24.11.2021
 01.12.2021
@@ -2772,6 +2773,7 @@ Anhang 05A
 01.01.2022
 01.08.2021
 01.08.2021
+01.02.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -2780,6 +2782,7 @@ Anhang 06
 Anhang 04A
 Anhang 03
 Anhang 03A
+Anhang 06
 Anhang 07
 Anhang 03A
 Anhang 05A
@@ -2787,13 +2790,16 @@ Anhang 05A
 01.12.2021
 01.12.2021
 01.12.2021
+02.03.2022
 
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
 
 Anhang 05B
 Anhang 05C
+Anhang 06
 Anhang 06
 
 Änderung
@@ -2836,8 +2842,10 @@ aufgehoben
 eingefügt
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2871,12 +2879,14 @@ BAG-Fundstelle
 21-060
 21-057
 21-057
+21-111
 21-116
 21-123
 21-127
 21-127
 21-127
 21-127
+22-022
 
 27
 
@@ -3523,9 +3533,9 @@ Anhang 02C
 01.01.2000
 01.08.2000
 01.01.2001
+01.01.2002
 01.08.2001
 01.01.2001
-01.01.2002
 01.09.2002
 01.01.2003
 01.01.2004
@@ -3805,8 +3815,8 @@ Name und Inhalt
 geändert
 eingefügt
 Inhalt geändert
-Inhalt geändert
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4355,9 +4365,6 @@ BAG-Fundstelle
 19-076
 
 154.21
-
-34
-
 Element
 Anhang 05B
 Anhang 05C
@@ -4383,7 +4390,8 @@ Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 07
+Anhang 06
+Anhang 06
 Anhang 07
 Anhang 07
 Anhang 07
@@ -4403,6 +4411,7 @@ Anhang 07
 Anhang 07
 Anhang 07
 
+34
 Beschluss
 01.12.2021
 26.02.1997
@@ -4427,7 +4436,9 @@ Beschluss
 05.11.2014
 16.09.2015
 20.01.2021
+17.11.2021
 01.12.2021
+02.03.2022
 09.08.1995
 09.10.1996
 18.12.1996
@@ -4446,7 +4457,6 @@ Beschluss
 08.02.2017
 20.09.2017
 22.08.2018
-23.10.2019
 
 Inkrafttreten
 01.01.2022
@@ -4472,7 +4482,9 @@ Inkrafttreten
 01.01.2015
 01.01.2016
 01.03.2021
+01.02.2022
 01.01.2022
+01.02.2022
 01.10.1995
 01.01.1997
 01.04.1997
@@ -4491,13 +4503,6 @@ Inkrafttreten
 01.04.2017
 01.02.2018
 01.10.2018
-01.01.2020
-
-Anhang 07
-
-24.11.2021
-
-01.01.2022
 
 Änderung
 Inhalt geändert
@@ -4542,8 +4547,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt
-geändert
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
@@ -4570,7 +4574,9 @@ BAG-Fundstelle
 14-109
 15-64
 21-006
+21-111
 21-127
+22-022
 95-48
 96-85
 97-16
@@ -4589,58 +4595,65 @@ BAG-Fundstelle
 17-006
 17-044
 18-059
-19-062
-21-116
 
 35
-Element
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 08
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 09
-Anhang 10
-Anhang 10
 
 154.21
+
+Element
+Anhang 07
+
 Beschluss
+23.10.2019
+
+Inkrafttreten
+01.01.2020
+
+Anhang 07
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 08
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+Anhang 09
+
+24.11.2021
 17.09.1997
 21.01.1998
 24.06.1998
@@ -4683,10 +4696,8 @@ Beschluss
 05.12.2012
 08.02.2017
 14.11.2018
-24.10.2012
-15.02.2017
 
-Inkrafttreten
+01.01.2022
 01.01.1998
 01.04.1998
 01.10.1998
@@ -4729,10 +4740,11 @@ Inkrafttreten
 01.04.2013
 01.04.2017
 01.01.2019
-01.01.2013
-01.04.2017
 
 Änderung
+Name und Inhalt
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4775,10 +4787,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-Inhalt geändert
 
 BAG-Fundstelle
+19-062
+21-116
 97-75
 98-7
 98-45
@@ -4821,6 +4833,26 @@ BAG-Fundstelle
 13-7
 17-006
 18-078
+
+154.21
+Element
+Anhang 10
+Anhang 10
+
+36
+Beschluss
+24.10.2012
+15.02.2017
+
+Inkrafttreten
+01.01.2013
+01.04.2017
+
+Änderung
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
 12-97
 17-011
 
@@ -9005,7 +9037,7 @@ Taxpunkte
 154.21-A6
 
 Anhang 6: Gebührentarif der Finanzdirektion
-(Stand 01.03.2021)
+(Stand 01.02.2022)
 
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
@@ -9042,9 +9074,9 @@ Mahnungen für noch nicht eingereichte Steuererklärungen
 Ausserordentliche EDV-Dienstleistungen
 
 Amtliche Bescheinigungen über die Erfüllung der Voraussetzungen für die unbeschränkte Steuerpflicht beim Vollzug der Doppelbesteuerungsabkommen
-Amtliche Schätzung des Ertragswertes gemäss Artikel 87 des Bundesgesetzes
+Amtliche Schätzung des Ertragswerts gemäss Artikel 87 des Bundesgesetzes vom
 2.9
-über das bäuerliche Bodenrecht1
+4. Oktober 1991 über das bäuerliche Bodenrecht (BGBB)1
 2.10 Mahnungen im Inkassoverfahren
 3.
 Personalamt
@@ -9108,11 +9140,16 @@ Bekanntgabe von Registerdaten in Form einer programmierten Liste mit Selektion
 Andere Dienstleistungen im Bereich des Registerwesens (exkl. externe Kosten,
 4.2.4
 diese werden zusätzlich in Rechnung gestellt)
-Zertifikat nach Artikel 20 Absatz 2 der Verordnung über das öffentliche Beschaf4.3
-fungswesen (ÖBV, BSG 731.21)
+Zertifikat gemäss Artikel 7 Absatz 4 der Verordnung vom 17. November 2021 zur
+4.3
+Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen (IVöBV)1
 5.
 ...
 4.2.1
+
+1
+
+BSG 731.21
 
 1500
 3300
@@ -9120,7 +9157,7 @@ fungswesen (ÖBV, BSG 731.21)
 
 nach Zeitaufwand
 nach Zeitaufwand
-100
+150
 
 1
 
