@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlichrechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/210712/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/229231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -13,12 +13,11 @@ format: "pdf"
 Gesetz
 über das öffentlichrechtliche Arbeitsverhältnis *
 (Personalgesetz, PersG)
-vom 3. Juni 1998 (Stand 1. Januar 2019)
+vom 3. Juni 1998 (Stand 1. Februar 2022)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 10 Ziff. 3, Art. 46 und Art. 52a Ziff. 1 der Kantonsverfassung,
 beschliesst:
-
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -762,10 +761,9 @@ dritten Grad der Seitenlinie blutsverwandt oder verschwägert ist;
 oder des Partners aus eingetragener Partnerschaft;
 2b. * in Sachen der Ehegattin oder des Ehegatten und der Partnerin
 oder des Partners aus eingetragener Partnerschaft von Geschwistern;
-3.
-in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder
-Pflegekindes sowie einer Person, deren Vormund, Beirat oder
-Beistand sie sind;
+3. * in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder
+Pflegekindes sowie einer Person, deren Vormund oder Beistand
+sie ist;
 4.
 in Sachen einer juristischen Person des öffentlichen oder privaten
 Rechts, der sie als Organ angehören, und in Sachen einer
@@ -1434,7 +1432,6 @@ A 1990, 685
 25
 
 165.1
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1859,10 +1856,19 @@ eingefügt
 
 A 2018, 231, 822
 
+12.02.2020
+
+01.02.2022
+
+Art. 53 Abs. 1, 3.
+
+geändert
+
+A 2020, 327, 2029
+
 27
 
 165.1
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2094,6 +2100,16 @@ eingefügt
 
 A 2008, 179, 694
 
+Art. 53 Abs. 1, 3.
+
+12.02.2020
+
+01.02.2022
+
+geändert
+
+A 2020, 327, 2029
+
 Art. 53 Abs. 1, 5.
 
 23.01.2008
@@ -2214,16 +2230,6 @@ eingefügt
 
 A 2018, 231, 822
 
-Art. 83a
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-A 2015, 864, 2102
-
 28
 
 165.1
@@ -2236,6 +2242,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 83a
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+A 2015, 864, 2102
 
 Art. 83b
 
