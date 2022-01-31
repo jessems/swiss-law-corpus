@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "134.11"
 title: "Verordnung über die Mediation in Zivil-, Straf- und Jugendstrafsachen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/31009/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6410"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 134.11
 Verordnung über die Mediation in Zivil-, Straf- und
 Jugendstrafsachen (MedV)
-vom 06.12.2010 (Fassung in Kraft getreten am 01.01.2016)
+vom 06.12.2010 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 125, 126 und 127 des Justizgesetzes vom 31. Mai
@@ -27,13 +27,12 @@ Allgemeine Bestimmungen
 Art. 1
 Gegenstand
 1
-Diese Verordnung setzt die Modalitäten für die Schaffung der im Justizgesetz vorgesehenen Mediation in Zivil-, Straf- und Jugendstrafsachen im
-Rahmen eines Gerichtsverfahrens fest.
+Diese Verordnung setzt die Modalitäten für die Schaffung der im Justizgesetz vorgesehenen Mediation in Zivil-, Straf- und Jugendstrafsachen im Rahmen eines Gerichtsverfahrens fest.
 Art. 2
 Definition
 1
-Die Mediation ist das Verfahren, mit dem eine qualifizierte und unabhängige Person, die Mediatorin oder der Mediator, Gespräche in Gang setzt, um
-in einem Streitfall zwischen den beteiligten Personen eine freiwillig ausge handelte Lösung zu finden.
+Die Mediation ist das Verfahren, mit dem eine qualifizierte und unabhängige Person, die Mediatorin oder der Mediator, Gespräche in Gang setzt, um in
+einem Streitfall zwischen den beteiligten Personen eine freiwillig ausgehandelte Lösung zu finden.
 2
 Die Mediation kann auf Initiative einer richterlichen Behörde oder einer
 oder mehrerer Parteien stattfinden.
@@ -45,10 +44,8 @@ Art. 3
 
 Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen – Organisation und Arbeitsweise
 1
-Es wird eine Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen (die Kommission) durch den Staatsrat eingesetzt. Ihr gehören
-an:
-a) die Vorsteherin oder der Vorsteher der Sicherheits- und Justizdirektion
-als Präsidentin oder Präsident;
+Es wird eine Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen (die Kommission) durch den Staatsrat eingesetzt. Ihr gehören an:
+a) die Vorsteherin oder der Vorsteher der Sicherheits-, Justiz- und Sportdirektion als Präsidentin oder Präsident;
 1
 
 Mediation in Zivil-, Straf- und Jugendstrafsachen – V
@@ -63,11 +60,11 @@ c) zwei Mediatorinnen oder Mediatoren und zwei Stellvertretungen;
 d) eine Vertreterin oder ein Vertreter des Freiburger Anwaltsverbandes
 und eine Stellvertretung.
 2
-Die Kommission wird für eine Amtsperiode gemäss der Gesetzgebung
-über die Dauer der öffentlichen Nebenämter ernannt.
+Die Kommission wird für eine Amtsperiode gemäss der Gesetzgebung über
+die Dauer der öffentlichen Nebenämter ernannt.
 3
-Sie ist der Sicherheits- und Justizdirektion administrativ zugewiesen. Das
-Amt für Justiz führt ihr Sekretariat.
+Sie ist der Sicherheits-, Justiz- und Sportdirektion administrativ zugewiesen.
+Das Amt für Justiz führt ihr Sekretariat.
 4
 Im Übrigen richten sich Organisation und Arbeitsweise nach dem Reglement vom 31. Oktober 2005 über die Organisation und die Arbeitsweise der
 Kommissionen des Staates.
@@ -75,12 +72,13 @@ Art. 4
 
 Kommission für Mediation in Zivil-, Straf- und Jugendstrafsachen – Auftrag
 1
-Die Kommission übt die Oberaufsicht über die dieser Verordnung unter stellten Personen aus.
+Die Kommission übt die Oberaufsicht über die dieser Verordnung unterstellten Personen aus.
 2
 Sie hat ferner die folgenden Aufgaben und Befugnisse:
 a) Sie entscheidet über Eintragungen, Nachführungen und Streichungen
 im Register der Mediatorinnen und Mediatoren.
-b) Sie wacht darüber, ob die Mediatorinnen und Mediatoren ihre Tätigkeit gemäss ihrem Eid oder ihrem feierlichen Versprechen ausüben.
+b) Sie wacht darüber, ob die Mediatorinnen und Mediatoren ihre Tätigkeit
+gemäss ihrem Eid oder ihrem feierlichen Versprechen ausüben.
 c) Sie übt die Disziplinargewalt aus.
 d) Sie erlässt die notwendigen Weisungen.
 Art. 5
@@ -112,13 +110,14 @@ a) Sie sind mindestens 30 Jahre alt.
 b) Sie sind im Besitz eines Hochschulabschlusses oder einer als gleichwertig erachteten Ausbildung.
 c) Sie verfügen über eine gute Berufserfahrung.
 d) Sie verfügen über eine fachliche Ausbildung, die von einer in der
-Schweiz auf dem Gebiet der Mediation anerkannten Vereinigung (namentlich Schweizerische Kammer für Wirtschaftsmediation, Schweizerischer Dachverband Mediation, Schweizerischer Anwaltsverband
-oder Schweizerischer Verein für Mediation) anerkannt wird, und können sich über Fähigkeiten im Mediationsbereich ausweisen.
+Schweiz auf dem Gebiet der Mediation anerkannten Vereinigung (namentlich Schweizerische Kammer für Wirtschaftsmediation, Schweizerischer Dachverband Mediation, Schweizerischer Anwaltsverband oder
+Schweizerischer Verein für Mediation) anerkannt wird, und können
+sich über Fähigkeiten im Mediationsbereich ausweisen.
 e) Sie verfügen über genügend Erfahrung und Kenntnisse im betroffenen
 Fachgebiet, die die Aufnahme ins Register mit den Tätigkeitsgebieten
 oder besonderen Qualifikationen rechtfertigen.
 f)
-Sie sind nicht im Strafregister eingetragen für eine vorsätzlich began gene Widerhandlung gegen Redlichkeit und Ehre.
+Sie sind nicht im Strafregister eingetragen für eine vorsätzlich begangene Widerhandlung gegen Redlichkeit und Ehre.
 Art. 8
 Voraussetzungen für die Amtsausübung – Familienmediation
 1
@@ -130,8 +129,8 @@ verfügen.
 Art. 9
 Vereidigung
 1
-Vor der Amtsübernahme legt die Mediatorin oder der Mediator vor der
-Präsidentin oder dem Präsidenten der Kommission folgenden Eid oder folgendes feierliches Versprechen ab:
+Vor der Amtsübernahme legt die Mediatorin oder der Mediator vor der Präsidentin oder dem Präsidenten der Kommission folgenden Eid oder folgendes
+feierliches Versprechen ab:
 «Ich schwöre oder ich verspreche auf meine Ehre und mein Gewissen:
 a) meine Aufgabe unter Beachtung der Gesetze, mit Ehrenhaftigkeit,
 Kompetenz und Menschlichkeit auszuüben;
@@ -158,8 +157,7 @@ die Berufsregeln zu beachten.»
 Art. 10
 Register
 1
-Die Kommission führt ein Register der vereidigten Mediatorinnen und
-Mediatoren.
+Die Kommission führt ein Register der vereidigten Mediatorinnen und Mediatoren.
 2
 Wird ein Eintragungsgesuch eingereicht, so prüft die Kommission, ob die
 Kandidatin oder der Kandidat die Voraussetzungen nach Artikel 7 und gegebenenfalls nach Artikel 8 erfüllt. Wenn nötig, hört sie die betroffene Person
@@ -196,9 +194,9 @@ Mediation in Zivil-, Straf- und Jugendstrafsachen – V
 
 134.11
 
+Die Bestimmungen des Gesetzes über die Verwaltungspflege sind anwendbar.
 2
 
-Die Bestimmungen des Gesetzes über die Verwaltungspflege sind anwendbar.
 Art. 13
 Verjährung
 1
@@ -227,41 +225,40 @@ Rechte und Pflichten der Mediatorinnen und Mediatoren
 Art. 16
 Freie Wahl
 1
-Die Parteien wählen die Mediatorin oder den Mediator frei unter den zuge lassenen Personen. Die Artikel 8 und 30 dieser Verordnung und die Bestimmungen über die unentgeltliche Rechtspflege bleiben vorbehalten.
+Die Parteien wählen die Mediatorin oder den Mediator frei unter den zugelassenen Personen. Die Artikel 8 und 30 dieser Verordnung und die Bestimmungen über die unentgeltliche Rechtspflege bleiben vorbehalten.
 2
-Die Mediatorin oder der Mediator verpflichtet sich, die freie Wahl der Me diatorin oder des Mediators durch die Parteien zu gewährleisten.
+Die Mediatorin oder der Mediator verpflichtet sich, die freie Wahl der Mediatorin oder des Mediators durch die Parteien zu gewährleisten.
 Art. 17
 Unabhängigkeit
 1
-Die Mediatorinnen und Mediatoren üben ihr Amt namentlich gegenüber
-der mit der Sache befassten Gerichtsbehörde in völliger Unabhängigkeit
-aus.
+Die Mediatorinnen und Mediatoren üben ihr Amt namentlich gegenüber der
+mit der Sache befassten Gerichtsbehörde in völliger Unabhängigkeit aus.
 2
 Sie üben ihre Tätigkeit auf eigene Verantwortung aus. Die Haftung des
 Staates ist ausgeschlossen. Vorbehalten bleibt Artikel 30 Abs. 1.
+
 5
 
 Mediation in Zivil-, Straf- und Jugendstrafsachen – V
 
 134.11
 
-3
-
 Eine Mediatorin oder ein Mediator muss in den Ausstand treten, wenn die
 Ausstandsgründe des anwendbaren Verfahrensrechts gegeben sind.
+3
+
 Art. 18
 Unparteilichkeit und Neutralität
 1
-Die Mediatorin oder der Mediator bevorzugt weder die eine noch die
-andere Konfliktpartei.
+Die Mediatorin oder der Mediator bevorzugt weder die eine noch die andere
+Konfliktpartei.
 2
 Sie oder er darf keinerlei Druck auf die Parteien ausüben, um deren Zustimmung zu einer Einigung zu erlangen.
 Art. 19
 Vertraulichkeit
 1
 Die Mediatorinnen und Mediatoren müssen Stillschweigen bewahren über
-alle Tatsachen, von denen sie in Ausübung des Amtes Kenntnis erhielten,
-sowie über die Vorkehrungen, die sie getroffen haben, an denen sie beteiligt
+alle Tatsachen, von denen sie in Ausübung des Amtes Kenntnis erhielten, sowie über die Vorkehrungen, die sie getroffen haben, an denen sie beteiligt
 waren oder die sie unterstützt haben. Diese Verpflichtung besteht weiter,
 auch wenn sie nicht mehr das Amt einer Mediatorin oder eines Mediators
 ausüben.
@@ -274,8 +271,9 @@ können nicht weitergeleitet oder beschlagnahmt werden.
 Art. 20
 Zügige Abwicklung des Verfahrens
 1
-Die Mediatorin oder der Mediator sorgt dafür, dass das Mediationsverfahren innert einer angemessenen Frist durchgeführt wird, soweit nicht die
-Richterin oder der Richter selber eine Frist festgesetzt hat.
+Die Mediatorin oder der Mediator sorgt dafür, dass das Mediationsverfahren
+innert einer angemessenen Frist durchgeführt wird, soweit nicht die Richterin
+oder der Richter selber eine Frist festgesetzt hat.
 Art. 21
 Räumlichkeiten
 1
@@ -284,8 +282,7 @@ Vertraulichkeit gewährleistet.
 Art. 22
 Berufsregeln
 1
-Im Übrigen sind die Berufsregeln des Schweizerischen Dachverbandes
-Mediation anwendbar.
+Im Übrigen sind die Berufsregeln des Schweizerischen Dachverbandes Mediation anwendbar.
 
 6
 
@@ -301,17 +298,15 @@ Art. 23
 Vorgespräche
 1
 Grundsätzlich lädt die Mediatorin oder der Mediator in einer ersten Phase
-die Parteien im Hinblick auf die Herstellung eines ersten persönlichen Kontakts einzeln vor, um die Lage zu beurteilen und die zu unternehmenden
-Verfahrensschritte abzuklären. Zu demselben Zweck kann die Unterredung
-in der Gruppe erfolgen.
+die Parteien im Hinblick auf die Herstellung eines ersten persönlichen Kontakts einzeln vor, um die Lage zu beurteilen und die zu unternehmenden Verfahrensschritte abzuklären. Zu demselben Zweck kann die Unterredung in der
+Gruppe erfolgen.
 Art. 24
 Verfahrensablauf
 1
-Der Verfahrensablauf der Mediation ist geprägt durch die aktive Suche
-nach einer Lösung mittels Gesprächen, bei denen in der Regel alle Verfahrensparteien anwesend sein müssen.
+Der Verfahrensablauf der Mediation ist geprägt durch die aktive Suche nach
+einer Lösung mittels Gesprächen, bei denen in der Regel alle Verfahrensparteien anwesend sein müssen.
 2
-Die Mediation kann jederzeit sowohl von den Parteien als auch von der
-Mediatorin oder vom Mediator abgebrochen werden.
+Die Mediation kann jederzeit sowohl von den Parteien als auch von der Mediatorin oder vom Mediator abgebrochen werden.
 3
 Der Abbruch des Mediationsverfahrens wird den Beteiligten unverzüglich
 schriftlich mitgeteilt.
@@ -331,14 +326,14 @@ abgeschlossen haben.
 Art. 27
 Rückgabe an die zuständige Behörde
 1
-Die Mediatorinnen und Mediatoren, die ihre Aufgabe als beendet betrach ten, teilen der zuständigen Behörde unverzüglich das Ergebnis der Mediati on mit, indem sie ihr die Vereinbarung oder die Feststellung des Scheiterns
-zustellen.
+Die Mediatorinnen und Mediatoren, die ihre Aufgabe als beendet betrachten, teilen der zuständigen Behörde unverzüglich das Ergebnis der Mediation
+mit, indem sie ihr die Vereinbarung oder die Feststellung des Scheiterns zustellen.
 Art. 28
 Vertraulichkeit des Verfahrens
 1
 Sofern die anwendbare Prozessordnung nicht ausdrücklich etwas anderes
 bestimmt, kann sich – ungeachtet des Ergebnisses der Mediation – niemand
-vor einer Straf-, Zivil- oder Verwaltungsbehörde auf die im Verlauf der Me diationsgespräche gemachten Aussagen oder angefertigten Schriftstücke
+vor einer Straf-, Zivil- oder Verwaltungsbehörde auf die im Verlauf der Mediationsgespräche gemachten Aussagen oder angefertigten Schriftstücke
 berufen.
 7
 
@@ -349,10 +344,11 @@ Mediation in Zivil-, Straf- und Jugendstrafsachen – V
 Art. 29
 Kosten des Verfahrens
 1
-Die Kosten des Mediationsverfahrens sind im Justizgesetz und im anwend baren Verfahrensgesetz geregelt.
+Die Kosten des Mediationsverfahrens sind im Justizgesetz und im anwendbaren Verfahrensgesetz geregelt.
 2
-Der Betrag der Kosten für die Mediation und der Betrag der Entschädigung der Mediatorinnen und Mediatoren bei unentgeltlicher Rechtspflege
-richten sich nach dem Justizreglement.
+Der Betrag der Kosten für die Mediation und der Betrag der Entschädigung
+der Mediatorinnen und Mediatoren bei unentgeltlicher Rechtspflege richten
+sich nach dem Justizreglement.
 3
 Bei unentgeltlicher Rechtspflege und in den Fällen von Artikel 127 Abs. 2,
 1. Satz, JG kann das Amt für Justiz gemäss den Prozessordnungen innert
@@ -373,18 +369,19 @@ Art. 31
 Ort der Mediation
 1
 Die Sitzungen finden unter Ausschluss der Öffentlichkeit und in der Regel
-in den Räumlichkeiten des Büros für Mediation oder an einem von der Me diatorin oder vom Mediator bestimmten Ort statt.
+in den Räumlichkeiten des Büros für Mediation oder an einem von der Mediatorin oder vom Mediator bestimmten Ort statt.
 Art. 32
 Grundsatz
 1
-Das Mediationsverfahren kann von der Richterin oder vom Richter in jedem Stand des Verfahrens in Gang gesetzt werden.
+Das Mediationsverfahren kann von der Richterin oder vom Richter in jedem
+Stand des Verfahrens in Gang gesetzt werden.
 2
-Mit Beginn des Mediationsverfahrens wird das Strafverfahren vorläufig
-eingestellt.
+Mit Beginn des Mediationsverfahrens wird das Strafverfahren vorläufig eingestellt.
 Art. 33
 Kriterien für die Delegation
 1
-Die Richterin oder der Richter kann die Mediation anordnen, wenn folgende Bedingungen erfüllt sind:
+Die Richterin oder der Richter kann die Mediation anordnen, wenn folgende
+Bedingungen erfüllt sind:
 a) Die geschädigte Person oder das Opfer sind identifiziert worden.
 b) Die wesentlichen strafrechtlichen Tatbestände sind ermittelt worden.
 c) Die Täterin oder der Täter hat die wesentlichen Tatbestände anerkannt.
@@ -395,13 +392,15 @@ Mediation in Zivil-, Straf- und Jugendstrafsachen – V
 
 134.11
 
+Wenn sich die Täterin oder der Täter einer Straftat schuldig gemacht zu haben scheint, für die das Strafgesetzbuch eine Freiheitsstrafe von mindestens
+einem Jahr vorsieht, bedarf die Mediation der vorgängigen Genehmigung
+durch die Staatsanwaltschaft. Die Genehmigung ist in der Übermittlungsverfügung zuhanden der Mediatorin oder des Mediators festzuhalten. Ohne Genehmigung kann das Mediationsverfahren nicht durchgeführt werden.
+3
+In bestimmten Fällen kann die Richterin oder der Richter die Stellungnahme
+der Mediatorin oder des Mediators einholen, bevor sie oder er die Mediation
+anordnet.
 2
 
-Wenn sich die Täterin oder der Täter einer Straftat schuldig gemacht zu
-haben scheint, für die das Strafgesetzbuch eine Freiheitsstrafe von mindestens einem Jahr vorsieht, bedarf die Mediation der vorgängigen Genehmi gung durch die Staatsanwaltschaft. Die Genehmigung ist in der Übermitt lungsverfügung zuhanden der Mediatorin oder des Mediators festzuhalten.
-Ohne Genehmigung kann das Mediationsverfahren nicht durchgeführt werden.
-3
-In bestimmten Fällen kann die Richterin oder der Richter die Stellungnah me der Mediatorin oder des Mediators einholen, bevor sie oder er die Me diation anordnet.
 Art. 34
 Information der Parteien
 1
@@ -409,29 +408,30 @@ Sobald die Richterin oder der Richter die Voraussetzungen für ein Mediationsver
 darüber in Kenntnis.
 2
 In der Folge orientiert die Mediatorin oder der Mediator die Parteien über
-ihre Rechte im Zusammenhang mit diesem Verfahren, über die Freiwilligkeit und über die Tragweite des Verfahrens und die möglichen Konsequenzen ihres Entscheides für das Strafverfahren.
+ihre Rechte im Zusammenhang mit diesem Verfahren, über die Freiwilligkeit
+und über die Tragweite des Verfahrens und die möglichen Konsequenzen ihres Entscheides für das Strafverfahren.
 Art. 35
 Übergabe der Akten
 1
 Das Mediationsverfahren beginnt formell mit der Übergabe der Strafakten
 an die Mediatorin oder den Mediator.
 2
-Die Richterin oder der Richter setzt der Mediatorin oder dem Mediator
-eine angemessene Frist für die Durchführung der Mediation, wobei den Besonderheiten des Falles, insbesondere der Natur der Widerhandlung und der
-persönlichen Situation der Parteien, Rechnung zu tragen ist.
+Die Richterin oder der Richter setzt der Mediatorin oder dem Mediator eine
+angemessene Frist für die Durchführung der Mediation, wobei den Besonderheiten des Falles, insbesondere der Natur der Widerhandlung und der persönlichen Situation der Parteien, Rechnung zu tragen ist.
 3
-Während des ganzen Verfahrens hat die Richterin oder der Richter die Ent scheidbefugnis über die Strafverfolgung. Sie oder er kann sich jederzeit
-über den Stand der Entwicklung der Mediation erkundigen.
+Während des ganzen Verfahrens hat die Richterin oder der Richter die Entscheidbefugnis über die Strafverfolgung. Sie oder er kann sich jederzeit über
+den Stand der Entwicklung der Mediation erkundigen.
 Art. 36
 Verfahrensablauf
 1
 Die Mediation für die Jugendlichen verläuft nach den Artikeln 23 und Folgende.
 2
-Sie findet in der Regel in Anwesenheit der gesetzlichen Vertreterinnen
-oder Vertreter der Parteien statt.
+Sie findet in der Regel in Anwesenheit der gesetzlichen Vertreterinnen oder
+Vertreter der Parteien statt.
 3
-Die Parteien können sich von ihren Rechtsbeiständen, einer Vertreterin
-oder einem Vertreter des Jugendamts und von einer Vertrauensperson begleiten lassen.
+Die Parteien können sich von ihren Rechtsbeiständen, einer Vertreterin oder
+einem Vertreter des Jugendamts und von einer Vertrauensperson begleiten
+lassen.
 
 9
 
@@ -455,7 +455,7 @@ Mediation im Zivilverfahren
 Art. 39
 Verfahren
 1
-Die Mediation im Zivilverfahren richtet sich nach der Schweizerischen Zi vilprozessordnung und dem Justizgesetz.
+Die Mediation im Zivilverfahren richtet sich nach der Schweizerischen Zivilprozessordnung und dem Justizgesetz.
 Art. 40
 Kosten
 1
@@ -463,8 +463,7 @@ Die Kosten der Mediation müssen von den Parteien getragen werden.
 2
 Die Mediation ist jedoch unentgeltlich, wenn die Voraussetzungen der unentgeltlichen Rechtspflege erfüllt sind und die Gerichtsbehörde die Durchführung einer Mediation empfiehlt.
 3
-In kindes- und familienrechtlichen Angelegenheiten nichtvermögensrecht licher Natur ist die Mediation unentgeltlich, wenn den Parteien die erforderlichen Mittel fehlen und das Gericht die Durchführung einer Mediation
-empfiehlt.
+In kindes- und familienrechtlichen Angelegenheiten nichtvermögensrechtlicher Natur ist die Mediation unentgeltlich, wenn den Parteien die erforderlichen Mittel fehlen und das Gericht die Durchführung einer Mediation empfiehlt.
 4
 In den Fällen nach den Absätzen 2 und 3 kann das Amt für Justiz innert
 zehn Jahren gemäss den Prozessordnungen die Rückerstattung der Kosten
@@ -476,12 +475,12 @@ Mediation im Strafverfahren für Erwachsene
 Art. 41
 Verfahren
 1
-Bei Antragsdelikten kann die strafrechtliche Mediation im Rahmen des
-Vergleichsverfahrens nach Artikel 316 der Schweizerischen Strafprozessordnung durchgeführt werden.
+Bei Antragsdelikten kann die strafrechtliche Mediation im Rahmen des Vergleichsverfahrens nach Artikel 316 der Schweizerischen Strafprozessordnung
+durchgeführt werden.
 2
-In strafrechtlichen Angelegenheiten, die von Amtes wegen verfolgt werden, können die Parteien in Bezug auf den zivilrechtlichen Aspekt oder die
-Wiedergutmachung nach Artikel 53 des Schweizerischen Strafgesetzbuches
-die Durchführung einer Mediation beanspruchen, soweit die mit der Angelegenheit befasste gerichtliche Behörde der Mediation zustimmt.
+In strafrechtlichen Angelegenheiten, die von Amtes wegen verfolgt werden,
+können die Parteien in Bezug auf den zivilrechtlichen Aspekt oder die Wiedergutmachung nach Artikel 53 des Schweizerischen Strafgesetzbuches die
+Durchführung einer Mediation beanspruchen, soweit die mit der Angelegenheit befasste gerichtliche Behörde der Mediation zustimmt.
 
 10
 
@@ -495,56 +494,76 @@ Kosten
 In Anwendung von Artikel 427 Abs. 3 der Schweizerischen Strafprozessordnung ist die Mediation unentgeltlich, wenn sie zu einem Rückzug des
 Strafantrags führt. In den übrigen Fällen werden die Kosten der Mediation
 gemäss den Artikeln 422 ff. der Schweizerischen Strafprozessordnung festgesetzt.
-8
-
-Schlussbestimmung
-
+8 Schlussbestimmung
 Art. 43
 1
 Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 
 11
 
-Mediation in Zivil-, Straf- und Jugendstrafsachen – V
-
 134.11
 
+Mediation in Zivil-, Straf- und Jugendstrafsachen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 06.12.2010
 07.12.2015
+18.02.2022
+18.02.2022
 
 Berührtes Element
 Erlass
 Art. 3
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2011
-2010_154
 01.01.2016
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2010_154
 2015_133
+2022_018
+2022_018
+
+Inkrafttreten
+01.01.2011
+01.01.2016
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2010_154
+2015_133
+2022_018
+2022_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 3
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 
 Beschluss
 06.12.2010
 07.12.2015
+18.02.2022
+18.02.2022
 
 12
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2011
-2010_154
-01.01.2016
-2015_133
