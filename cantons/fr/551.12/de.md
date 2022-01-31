@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.12"
 title: "Verordnung über den kantonalen Rat für Prävention und Sicherheit"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.12/versions/5262/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.12/versions/7331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den kantonalen Rat für Prävention und Sicherheit
 
-vom 04.05.2009 (Fassung in Kraft getreten am 01.01.2012)
+vom 04.05.2009 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Es wird ein kantonaler Rat für Prävention und Sicherheit (der Rat) eingesetzt.
 
-<sup>2</sup> Der Rat ist der Sicherheits- und Justizdirektion administrativ zugewiesen.
+<sup>2</sup> Der Rat ist der Sicherheits-, Justiz- und Sportdirektion administrativ zugewiesen.
 
 ###### Art. 2 Aufgaben
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>1</sup> Dem Rat gehören an:
 
-- a) die Sicherheits- und Justizdirektorin oder der Sicherheits- und Justizdirektor als Präsidentin oder Präsident;
+- a) die Sicherheits-, Justiz-, und Sportdirektorin oder der Sicherheits-, Justiz- und Sportdirektor als Präsidentin oder Präsident;
 - b) eine Oberamtsperson;
 - c) die Generalstaatsanwältin oder der Generalstaatsanwalt;
 - d) die Kommandantin oder der Kommandant der Kantonspolizei;
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>4</sup> Die Mitglieder des Rats werden vom Staatsrat ernannt. Der Rat bezeichnet seine Vizepräsidentin oder seinen Vizepräsidenten.
 
-<sup>5</sup> Das Sekretariat des Rats wird von der Sicherheits- und Justizdirektion geführt.
+<sup>5</sup> Das Sekretariat des Rats wird von der Sicherheits-, Justiz- und Sportdirektion geführt.
 
 ###### Art. 4 Befugnisse
 
@@ -105,11 +105,17 @@ beschliesst:
 | 04.05.2009 | Erlass | Grunderlass | 01.07.2009 | 2009_047 |
 | 16.11.2010 | Art. 6 | geändert | 01.01.2012 | 2010_127 |
 | 22.11.2011 | Art. 3 | geändert | 01.01.2012 | 2011_124 |
+| 11.03.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 3 Abs. 1, a) | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 3 Abs. 5 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.05.2009 | 01.07.2009 | 2009_047 |
+| Art. 1 Abs. 2 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 3 | geändert | 22.11.2011 | 01.01.2012 | 2011_124 |
+| Art. 3 Abs. 1, a) | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 3 Abs. 5 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 6 | geändert | 16.11.2010 | 01.01.2012 | 2010_127 |
