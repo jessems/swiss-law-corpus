@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "210.11"
 title: "Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/6905/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/210.11/versions/8433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6519"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsverordnung zum Schweizerischen Zivilgesetzbuch
 
 (AVZGB)
 
-vom 11.12.2012 (Fassung in Kraft getreten am 01.01.2022)
+vom 11.12.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 # 1 Ausführungsbestimmungen
 
-## 1.1 Massnahmen gegen Gewalt, Drohungen oder Nachstellungen (Art. 6 EGZGB)
+## 1.1 Massnahmen gegen Gewalt, Drohungen oder Nachstellungen (Art. 6 EGZGB[^1])
 
 ###### Art. 1 Anerkennung der Organisationen
 
@@ -45,7 +45,7 @@ beschliesst:
 
 ###### Art. 2 Beiträge des Staates
 
-<sup>1</sup> Die GSD gewährt, im Rahmen des Voranschlags, die Beiträge nach Artikel 6 Abs. 5 EGZGB.
+<sup>1</sup> Die GSD gewährt, im Rahmen des Voranschlags, die Beiträge nach Artikel 6 Abs. 5 EGZGB[^2].
 
 <sup>2</sup> Sie kontrolliert regelmässig, ob die Bedingungen nach Artikel 1 Abs. 3 erfüllt werden, und kann gegebenenfalls die Anerkennung zurückziehen.
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### Art. 3 …
 
-###### Art. 3a Verfahren bei der sofortigen Wegweisung aus der gemeinsamen Wohnung (Art. 6 Abs. 6 EGZGB)
+###### Art. 3a Verfahren bei der sofortigen Wegweisung aus der gemeinsamen Wohnung (Art. 6 Abs. 6 EGZGB[^3])
 
 <sup>1</sup> Die Kantonspolizei teilt der weggewiesenen Urheberin von Gewalt oder dem weggewiesenen Urheber von Gewalt mit, dass sie oder er verpflichtet ist, an drei Gesprächen bei einer anerkannten Organisation zur Betreuung von Urheberinnen und Urhebern von häuslicher Gewalt teilzunehmen, und gibt ihr oder ihm die Kontaktdaten der im Kanton Freiburg tätigen Organisation. Die Kantonspolizei leitet die sachdienlichen Personendaten an die Organisation weiter.
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>4</sup> Das JVBHA zieht die Kosten für den Vollzug der elektronischen Überwachung ein. Bei Bedarf delegiert es diese Kompetenz an einen anderen Kanton.
 
-## 1.2 Fundsachen (Art. 69 EGZGB)
+## 1.2 Fundsachen (Art. 69 EGZGB[^4])
 
 ###### Art. 4 Anzeige und Aufbewahrung
 
@@ -81,15 +81,15 @@ beschliesst:
 
 ###### Art. 5 Rechte der Finderin oder des Finders
 
-<sup>1</sup> Will die Finderin oder der Finder ihre beziehungsweise seine Rechte im Sinne von Artikel 722 des Zivilgesetzbuchs (ZGB) wahren, so fordert sie oder er eine Empfangsbestätigung für die Hinterlegung auf ihren beziehungsweise seinen Namen.
+<sup>1</sup> Will die Finderin oder der Finder ihre beziehungsweise seine Rechte im Sinne von Artikel 722 des Zivilgesetzbuchs (ZGB)[^5] wahren, so fordert sie oder er eine Empfangsbestätigung für die Hinterlegung auf ihren beziehungsweise seinen Namen.
 
-<sup>2</sup> Wird bei der Hinterlegung bei der Behörde keine Empfangsbestätigung ausgestellt, so wird davon ausgegangen, dass die Finderin oder der Finder auf den Anspruch auf Eigentumserwerb verzichtet (Art. 722 Abs. 1 ZGB). Sie oder er wird von der Behörde, die die Fundsache entgegennimmt, darauf hingewiesen.
+<sup>2</sup> Wird bei der Hinterlegung bei der Behörde keine Empfangsbestätigung ausgestellt, so wird davon ausgegangen, dass die Finderin oder der Finder auf den Anspruch auf Eigentumserwerb verzichtet (Art. 722 Abs. 1 ZGB[^6]). Sie oder er wird von der Behörde, die die Fundsache entgegennimmt, darauf hingewiesen.
 
 ###### Art. 6 Informatiklösung
 
 <sup>1</sup> Die Gemeinde veröffentlicht auf der vom Staatsrat bezeichneten Website die erforderlichen Angaben zur Fundsache.
 
-<sup>2</sup> Die Sicherheits- und Justizdirektion (die SJD) übernimmt die Umsetzung der Website und unterstützt die Gemeinden bei deren Benützung.
+<sup>2</sup> Die Sicherheits-, Justiz- und Sportdirektion (die SJSD) übernimmt die Umsetzung der Website und unterstützt die Gemeinden bei deren Benützung.
 
 <sup>3</sup> Die finanziellen Kosten, die durch die Einrichtung und die Nutzung der Website entstehen, gehen zu Lasten des Staates.
 
@@ -105,17 +105,17 @@ beschliesst:
 
 ###### Art. 8 Öffentliche Versteigerungen
 
-<sup>1</sup> Die Gemeinde übergibt dem Kantonalen Konkursamt (das KKA) die Fundsachen mit Handelswert zur öffentlichen Versteigerung (Art. 721 ZGB).
+<sup>1</sup> Die Gemeinde übergibt dem Kantonalen Konkursamt (das KKA) die Fundsachen mit Handelswert zur öffentlichen Versteigerung (Art. 721 ZGB[^7]).
 
 <sup>2</sup> Das KKA ist für die Bewilligung der öffentlichen Versteigerung zuständig.
 
-<sup>3</sup> Die öffentliche Versteigerung untersteht nicht den Bestimmungen der Artikel 17 ff. des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs.
+<sup>3</sup> Die öffentliche Versteigerung untersteht nicht den Bestimmungen der Artikel 17 ff. des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs[^8].
 
 <sup>4</sup> Fundsachen ohne oder mit geringem Handelswert werden wohltätigen Zwecken zugeführt oder von der Gemeinde auf eigene Kosten vernichtet.
 
 <sup>5</sup> Fundsachen, die in einer Versteigerung nicht verwertet werden konnten, werden vom KKA auf Staatskosten vernichtet.
 
-<sup>6</sup> Die SJD erlässt Richtlinien, in denen die Art der zu verwertenden Fundsachen, die Modalitäten ihrer Abgabe an das KKA durch die Gemeinde und die Bedingungen der Versteigerung genauer bestimmt werden.
+<sup>6</sup> Die SJSD erlässt Richtlinien, in denen die Art der zu verwertenden Fundsachen, die Modalitäten ihrer Abgabe an das KKA durch die Gemeinde und die Bedingungen der Versteigerung genauer bestimmt werden.
 
 ###### Art. 8a Steigerungserlös
 
@@ -123,7 +123,7 @@ beschliesst:
 
 <sup>2</sup> Der Staat zahlt der Gemeinde die tatsächlichen Aufbewahrungskosten bis zur Höhe des Nettoerlöses aus der Versteigerung zurück.
 
-## 1.3 Viehverpfändung (Art. 74 EGZGB)
+## 1.3 Viehverpfändung (Art. 74 EGZGB[^9])
 
 ###### Art. 9 Zuständigkeit
 
@@ -133,13 +133,13 @@ beschliesst:
 
 ###### Art. 10 Gebühren
 
-<sup>1</sup> Die Gebühren für Eintragungen, Zustellungen, die Erstellung von Schriftstücken, Telefongespräche und Nachrichten, öffentliche Bekanntmachungen, Auskünfte, Auslagen und Wegspesen werden in sinngemässer Anwendung der Artikel 7, 9–15 und 42 der Gebührenverordnung des Bundes vom 23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs erhoben.
+<sup>1</sup> Die Gebühren für Eintragungen, Zustellungen, die Erstellung von Schriftstücken, Telefongespräche und Nachrichten, öffentliche Bekanntmachungen, Auskünfte, Auslagen und Wegspesen werden in sinngemässer Anwendung der Artikel 7, 9–15 und 42 der Gebührenverordnung des Bundes vom 23. September 1996 zum Bundesgesetz über Schuldbetreibung und Konkurs[^10] erhoben.
 
-## 1.4 Pfandleihe (Art. 75 EGZGB)
+## 1.4 Pfandleihe (Art. 75 EGZGB[^11])
 
 ###### Art. 11 Organisation
 
-<sup>1</sup> Öffentliche Anstalten, Gemeinden oder gemeinnützige Unternehmungen, die das Pfandleihgewerbe ausüben, müssen im Besitz einer Bewilligung der SJD sein. Die Bewilligung wird einer volljährigen natürlichen Person erteilt, die als Verantwortliche bezeichnet worden ist und die:
+<sup>1</sup> Öffentliche Anstalten, Gemeinden oder gemeinnützige Unternehmungen, die das Pfandleihgewerbe ausüben, müssen im Besitz einer Bewilligung der SJSD sein. Die Bewilligung wird einer volljährigen natürlichen Person erteilt, die als Verantwortliche bezeichnet worden ist und die:
 
 - a) durch Vorlage eines Auszuges aus dem Strafregister nachweist, dass sie in den zwei Jahren vor dem Einreichen des Bewilligungsgesuchs nicht in einer Angelegenheit verurteilt worden ist, die mit der Ausübung der Tätigkeit nicht vereinbar ist;
 - b) eine Bestätigung des Betreibungsamtes des Wohnsitzes oder der Wohnsitze der letzten fünf Jahre, aus der hervorgeht, dass gegen sie keine Verlustscheine bestehen, sowie eine Bestätigung des Konkursamtes des Wohnsitzes oder der Wohnsitze der letzten fünf Jahre vorlegt, aus der hervorgeht, dass gegen sie kein Konkursverfahren eröffnet wurde;
@@ -155,7 +155,7 @@ beschliesst:
 
 <sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller muss über Sicherheiten verfügen, um von Kundinnen und Kunden eingeforderten Schadenersatz gewährleisten zu können.
 
-<sup>2</sup> Die SJD setzt den Betrag der Sicherheiten in einer Bandbreite von 10'000 bis 100'000 Franken fest.
+<sup>2</sup> Die SJSD setzt den Betrag der Sicherheiten in einer Bandbreite von 10'000 bis 100'000 Franken fest.
 
 <sup>3</sup> Die Sicherheit kann geleistet werden:
 
@@ -170,7 +170,7 @@ beschliesst:
 
 <sup>1</sup> Die Gesuchstellerin oder der Gesuchsteller, die oder der auf dem Kantonsgebiet das Pfandleihgewerbe ausüben will, muss, durch Buchungsbelege, jederzeit die Herkunft der Waren und die vollständige Identität der Verpfänderinnen und Verpfänder belegen können.
 
-<sup>2</sup> Die SJD behält sich das Recht vor, diese Belege jederzeit zu kontrollieren.
+<sup>2</sup> Die SJSD behält sich das Recht vor, diese Belege jederzeit zu kontrollieren.
 
 ###### Art. 14 Zinssätze und eventuelle zusätzliche Kosten
 
@@ -182,11 +182,11 @@ beschliesst:
 
 <sup>1</sup> Wer auf Kantonsgebiet das Pfandleihgewerbe ausüben will, muss sicherstellen, dass die Verpfänderinnen und Verpfänder über die Verfügungsbefugnis verfügen. Besondere Vorsicht ist angezeigt bei Waren, Werten und Gegenständen, die üblicherweise unter Eigentumsvorbehalt verkauft werden.
 
-## 1.5 Freiwillige öffentliche Versteigerungen (Art. 78 EGZGB)
+## 1.5 Freiwillige öffentliche Versteigerungen (Art. 78 EGZGB[^12])
 
-###### Art. 16 Bewilligung der SJD
+###### Art. 16 Bewilligung der SJSD
 
-<sup>1</sup> Die Person, die die SJD zur Durchführung der Versteigerungen berechtigt, muss volljährig sein und:
+<sup>1</sup> Die Person, welche die SJSD zur Durchführung der Versteigerungen berechtigt, muss volljährig sein und:
 
 - a) durch Vorlage eines Auszuges aus dem Strafregister nachweisen, dass sie in den letzten zwei Jahren nicht in einer Angelegenheit verurteilt worden ist, die mit der Ausübung der Tätigkeit nicht vereinbar ist;
 - b) eine Bestätigung des Betreibungsamtes des Wohnsitzes oder der Wohnsitze der letzten fünf Jahre, aus der hervorgeht, dass gegen sie keine Verlustscheine bestehen, sowie eine Bestätigung des Konkursamtes des Wohnsitzes oder der Wohnsitze der letzten fünf Jahre vorlegen, aus der hervorgeht, dass gegen sie kein Konkursverfahren eröffnet wurde;
@@ -239,25 +239,25 @@ beschliesst:
 
 ###### Art. 24 Änderungen bisherigen Rechts – Subventionen
 
-<sup>1</sup> Das Subventionsreglement vom 22. August 2000 (SGF 616.11) wird wie folgt geändert:
+<sup>1</sup> Das Subventionsreglement vom 22. August 2000 (SGF 616.11[^13]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 25 Änderungen bisherigen Rechts – Steuerinventar im Todesfall
 
-<sup>1</sup> Der Beschluss vom 20. März 2001 über das Steuerinventar im Todesfall (SGF 631.38) wird wie folgt geändert:
+<sup>1</sup> Der Beschluss vom 20. März 2001 über das Steuerinventar im Todesfall (SGF 631.38[^14]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 26 Änderungen bisherigen Rechts – Schutz der freiburgischen Tier- und Pflanzenwelt
 
-<sup>1</sup> Der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt (SGF 721.1.11) wird wie folgt geändert:
+<sup>1</sup> Der Beschluss vom 12. März 1973 betreffend den Schutz der freiburgischen Tier- und Pflanzenwelt (SGF 721.1.11[^15]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 27 Änderungen bisherigen Rechts – Schutz von Weinbergschnecken
 
-<sup>1</sup> Der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21) wird wie folgt geändert:
+<sup>1</sup> Der Beschluss vom 24. März 1981 über den Schutz von Weinbergschnecken (SGF 721.1.21[^16]) wird wie folgt geändert:
 
 ...
 
@@ -269,43 +269,43 @@ beschliesst:
 
 ###### Art. 29 Änderungen bisherigen Rechts – Pilzreservat La Chanéaz
 
-<sup>1</sup> Die Verordnung vom 14. Dezember 2009 über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF 721.1.52) wird wie folgt geändert:
+<sup>1</sup> Die Verordnung vom 14. Dezember 2009 über das Pilzreservat La Chanéaz, Gemeinde Montagny, Staatswald La Chanéaz (SGF 721.1.52[^17]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 30 Änderungen bisherigen Rechts – Pilzreservat Moosboden
 
-<sup>1</sup> Der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53) wird wie folgt geändert:
+<sup>1</sup> Der Beschluss vom 12. Oktober 1999 über das Pilzreservat Moosboden, Gemeinde Cerniat, Staatswald Höllbach (SGF 721.1.53[^18]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 31 Änderungen bisherigen Rechts – Naturschutzgebiet des Pérolles-See
 
-<sup>1</sup> Das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet des Pérolles-Sees (SGF 721.2.31) wird wie folgt geändert:
+<sup>1</sup> Das Reglement vom 31. Mai 1983 betreffend das Naturschutzgebiet des Pérolles-Sees (SGF 721.2.31[^19]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 32 Änderungen bisherigen Rechts – Naturschutzgebiet des Vanil-Noir
 
-<sup>1</sup> Das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet des Vanil-Noir (SGF 721.2.51) wird wie folgt geändert:
+<sup>1</sup> Das Reglement vom 11. Januar 1983 betreffend das Naturschutzgebiet des Vanil-Noir (SGF 721.2.51[^20]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 33 Änderungen bisherigen Rechts – Waldreservat Vanil du Paradis und Vanil de la Fayère
 
-<sup>1</sup> Der Beschluss vom 19. April 1995 über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens (SGF 721.3.12) wird wie folgt geändert:
+<sup>1</sup> Der Beschluss vom 19. April 1995 über das Waldreservat Vanil du Paradis und Vanil de la Fayère auf dem Gebiet der Gemeinde Estavannens (SGF 721.3.12[^21]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 34 Änderungen bisherigen Rechts – Nutzbarmachung der Wasserkräfte
 
-<sup>1</sup> Die Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte (SGF 773.11) wird wie folgt geändert:
+<sup>1</sup> Die Vollzugsverordnung vom 12. Oktober 1917 zum Bundesgesetz über die Nutzbarmachung der Wasserkräfte (SGF 773.11[^22]) wird wie folgt geändert:
 
 ...
 
 ###### Art. 35 Änderungen bisherigen Rechts – Landwirtschaft
 
-<sup>1</sup> Das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11) wird wie folgt geändert:
+<sup>1</sup> Das Landwirtschaftsreglement vom 27. März 2007 (SGF 910.11[^23]) wird wie folgt geändert:
 
 ...
 
@@ -325,6 +325,13 @@ beschliesst:
 | 25.08.2020 | Art. 3 | aufgehoben | 01.01.2022 | 2020_099 |
 | 25.08.2020 | Art. 3a | eingefügt | 01.09.2020 | 2020_099 |
 | 25.08.2020 | Art. 3b | eingefügt | 01.01.2022 | 2020_099 |
+| 25.02.2022 | Art. 6 Abs. 2 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 8 Abs. 6 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 11 Abs. 1 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 12 Abs. 2 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 13 Abs. 2 | geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 16 | Titel geändert | 01.02.2022 | 2022_024 |
+| 25.02.2022 | Art. 16 Abs. 1 | geändert | 01.02.2022 | 2022_024 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -334,5 +341,36 @@ beschliesst:
 | Art. 3 | aufgehoben | 25.08.2020 | 01.01.2022 | 2020_099 |
 | Art. 3a | eingefügt | 25.08.2020 | 01.09.2020 | 2020_099 |
 | Art. 3b | eingefügt | 25.08.2020 | 01.01.2022 | 2020_099 |
+| Art. 6 Abs. 2 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 8 | geändert | 30.11.2015 | 30.11.2015 | 2015_121 |
+| Art. 8 Abs. 6 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 8a | eingefügt | 30.11.2015 | 30.11.2015 | 2015_121 |
+| Art. 11 Abs. 1 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 12 Abs. 2 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 13 Abs. 2 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 16 | Titel geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+| Art. 16 Abs. 1 | geändert | 25.02.2022 | 01.02.2022 | 2022_024 |
+
+[^1]: RSF 210.1
+[^2]: RSF 210.1
+[^3]: RSF 210.1
+[^4]: RSF 210.1
+[^5]: SR 210
+[^6]: SR 210
+[^7]: SR 210
+[^8]: SR 281.1
+[^9]: RSF 210.1
+[^10]: SR 281.35
+[^11]: RSF 210.1
+[^12]: RSF 210.1
+[^13]: RSF 616.11
+[^14]: RSF 631.38
+[^15]: RSF 721.1.11
+[^16]: RSF 721.1.21
+[^17]: RSF 721.1.52
+[^18]: RSF 721.1.53
+[^19]: RSF 721.2.31
+[^20]: RSF 721.2.51
+[^21]: RSF 721.3.12
+[^22]: RSF 773.11
+[^23]: RSF 910.11
