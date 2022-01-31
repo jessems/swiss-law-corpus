@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/12/2"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/194253/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/242994/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7212"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/12/2
 Interkantonale Vereinbarung über die Anerkennung von
 Ausbildungsabschlüssen
-Vom 18. Februar 1993 (Stand 1. Januar 2017)
+Vom 18. Februar 1993 (Stand 1. Februar 2022)
 
 (Beschlossen von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren)
 Art. 1
@@ -39,7 +39,7 @@ Geltungsbereich
 Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in
 die Zuständigkeit der Kantone fällt.
 2
-…… *
+…*
 1
 
 Art. 3
@@ -303,8 +303,7 @@ Für die Erfassung der nach Absatz 5 notwendigen Daten werden bei den in
 Absatz 1 genannten Personen, für die Erteilung von Auskünften an Private
 und ausserkantonale Stellen von den Auskunftsersuchenden Gebühren gemäss Artikel 12 erhoben. *
 9
-Alle Einträge zu einer Person werden aus dem Register entfernt, sobald
-eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung,
+Alle Einträge zu einer Person werden aus dem Register entfernt, sobald eine Behörde deren Ableben meldet. Die Daten können danach in anonymisierter Form für statistische Zwecke verwendet werden. Der Eintrag von Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung,
 der Eintrag von Einschränkungen der Bewilligung fünf Jahre nach deren Aufhebung entfernt. Beim Eintrag eines befristeten Berufsausübungsverbotes
 wird zehn Jahre nach seiner Aufhebung im Register der Vermerk „gelöscht“
 angebracht. *
@@ -356,6 +355,7 @@ i.
 j.
 k.
 l. *
+l1. *
 m.
 n.
 o.
@@ -364,20 +364,23 @@ q.
 r. *
 s. *
 t. *
+u. *
+v. *
+w. *
 
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
-Bachelor of Science FH in Ernährung und Diätetik
-Bachelor/Master of Science FH in Ergotherapie
-Bachelor of Science FH in Hebamme
-Bachelor/Master of Science FH in Physiotherapie
-Pflegefachfrau und Pflegefachmann HF
+…
+Master of Science FH in Ergotherapie
+Master of Science FH in Hebamme
+Master of Science FH in Physiotherapie
+…
 Aktivierungsfachfrau und Aktivierungsfachmann HF
 Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
-Fachfrau und Fachmann für medizinisch-technische Radiologie
-HF/Bachelor of Science HES-SO en Technique en radiologie médicale1)
+Radiologiefachfrau und Radiologiefachmann HF
+Bachelor of Science HES-SO en technique en radiologie médicale
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
 Podologin und Podologe HF
@@ -385,17 +388,14 @@ Rettungssanitäterin und Rettungssanitäter HF
 Medizinische Masseurin und medizinischer Masseur mit eidg.
 Fachausweis
 Augenoptikerin und Augenoptiker HFP
-Bachelor/Master of Science FH in Pflege / Master of Science in
-Nursing2)
-Bachelor/Master of Science FH in Optometrie
+Master of Science FH in Pflege / Master of Science in Nursing
+…
+Naturheilpraktikerin und Naturheilpraktiker mit eidgenössischem
+Diplom
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+Podologin und Podologe EFZ mit kantonaler Berufsausübungsbewilligung
 
 Datum des Inkrafttretens: 1. Januar 1995
-1)
-
-2)
-
-Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
-Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 
 7
 
@@ -905,6 +905,126 @@ eingefügt
 
 SBE 2018 33
 
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, c.
+
+aufgehoben
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, d.
+
+geändert
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, e.
+
+geändert
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, f.
+
+geändert
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, g.
+
+aufgehoben
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, l.
+
+geändert
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, l1.
+
+eingefügt
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, s.
+
+geändert
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, t.
+
+aufgehoben
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, u.
+
+eingefügt
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, v.
+
+eingefügt
+
+SBE 2021 27
+
+21.10.2021
+
+01.02.2022
+
+Art. A1-1a Abs. 1, w.
+
+eingefügt
+
+SBE 2021 27
+
 9
 
 IV B/1/12/2
@@ -1333,6 +1453,16 @@ geändert
 
 SBE 2015 09
 
+Art. A1-1a Abs. 1, c.
+
+21.10.2021
+
+01.02.2022
+
+aufgehoben
+
+SBE 2021 27
+
 Art. A1-1a Abs. 1, d.
 
 09.04.2005
@@ -1342,6 +1472,16 @@ Art. A1-1a Abs. 1, d.
 geändert
 
 SBE 2015 09
+
+Art. A1-1a Abs. 1, d.
+
+21.10.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 27
 
 Art. A1-1a Abs. 1, e.
 
@@ -1353,6 +1493,16 @@ geändert
 
 SBE 2015 09
 
+Art. A1-1a Abs. 1, e.
+
+21.10.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 27
+
 Art. A1-1a Abs. 1, f.
 
 09.04.2005
@@ -1362,6 +1512,16 @@ Art. A1-1a Abs. 1, f.
 geändert
 
 SBE 2015 09
+
+Art. A1-1a Abs. 1, f.
+
+21.10.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 27
 
 Art. A1-1a Abs. 1, g.
 
@@ -1373,6 +1533,16 @@ geändert
 
 SBE 2015 09
 
+Art. A1-1a Abs. 1, g.
+
+21.10.2021
+
+01.02.2022
+
+aufgehoben
+
+SBE 2021 27
+
 Art. A1-1a Abs. 1, l.
 
 09.04.2005
@@ -1382,6 +1552,26 @@ Art. A1-1a Abs. 1, l.
 geändert
 
 SBE 2015 09
+
+Art. A1-1a Abs. 1, l.
+
+21.10.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 27
+
+Art. A1-1a Abs. 1, l1.
+
+21.10.2021
+
+01.02.2022
+
+eingefügt
+
+SBE 2021 27
 
 Art. A1-1a Abs. 1, r.
 
@@ -1403,6 +1593,16 @@ geändert
 
 SBE 2015 09
 
+Art. A1-1a Abs. 1, s.
+
+21.10.2021
+
+01.02.2022
+
+geändert
+
+SBE 2021 27
+
 Art. A1-1a Abs. 1, t.
 
 09.04.2005
@@ -1412,5 +1612,45 @@ Art. A1-1a Abs. 1, t.
 eingefügt
 
 SBE 2015 09
+
+Art. A1-1a Abs. 1, t.
+
+21.10.2021
+
+01.02.2022
+
+aufgehoben
+
+SBE 2021 27
+
+Art. A1-1a Abs. 1, u.
+
+21.10.2021
+
+01.02.2022
+
+eingefügt
+
+SBE 2021 27
+
+Art. A1-1a Abs. 1, v.
+
+21.10.2021
+
+01.02.2022
+
+eingefügt
+
+SBE 2021 27
+
+Art. A1-1a Abs. 1, w.
+
+21.10.2021
+
+01.02.2022
+
+eingefügt
+
+SBE 2021 27
 
 11
