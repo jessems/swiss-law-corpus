@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.72"
 title: "Beschluss betreffend die Kollekten"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.72/versions/6334/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.72/versions/7458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss betreffend die Kollekten
 
-vom 20.09.1946 (Fassung in Kraft getreten am 01.01.2013)
+vom 20.09.1946 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -133,7 +133,7 @@ beschliesst:
 
 ###### Art. 12 Kinder
 
-<sup>1</sup> Wer zum Verkauf von kleinen Blumen oder ähnlichen Gegenständen schulpflichtige Kinder heranzieht, hat bei der Direktion für Erziehung, Kultur und Sport eine Bewilligung einzuholen. Die Mitwirkung von Mädchen unter 12 Jahren ist nicht erlaubt.
+<sup>1</sup> Wer zum Verkauf von kleinen Blumen oder ähnlichen Gegenständen schulpflichtige Kinder heranzieht, hat bei der Direktion für Bildung und kulturelle Angelegenheiten eine Bewilligung einzuholen. Die Mitwirkung von Mädchen unter 12 Jahren ist nicht erlaubt.
 
 <sup>2</sup> Findet der Verkauf nur in der Gemeinde statt, so hat die Schulkommission ihr Einverständnis zu erklären.
 
@@ -175,6 +175,7 @@ BL/AGS 1946 f 59 / d 60
 | 08.04.2003 | Art. 10 | geändert | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 11 | geändert | 01.01.2003 | 2003_054 |
 | 18.12.2012 | Art. 10 | geändert | 01.01.2013 | 2012_129 |
+| 08.04.2022 | Art. 12 Abs. 1 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -191,4 +192,5 @@ BL/AGS 1946 f 59 / d 60
 | Art. 10 | geändert | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 11 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 12 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 12 Abs. 1 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 13 | geändert | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
