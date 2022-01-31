@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.0.11"
 title: "Reglement über den Mittelschulunterricht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213775/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6199"
 format: "pdf"
 ---
 
 412.0.11
 Règlement sur l'enseignement secondaire supérieur (RESS)
-du 26.05.2021 (version entrée en vigueur le 01.01.2022)
+du 26.05.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 11 décembre 2018 sur l'enseignement secondaire supérieur
@@ -129,8 +129,7 @@ L'accomplissement avec succès d'une formation bilingue permet l'obtention
 d'un certificat bilingue.
 4
 Les conditions d'admission et l'organisation de ces classes sont précisées par
-la Direction de l'instruction publique, de la culture et du sport (ci-après: la
-DICS).
+la Direction de la formation et des affaires culturelles (ci-après: la DFAC).
 Art. 8
 Echanges linguistiques et culturels
 1
@@ -138,7 +137,7 @@ Lorsque les échanges linguistiques et culturels prennent la forme d'un séjour,
 semestres. Les frais y relatifs, en particulier les frais de logement, de repas et
 de transport, sont à la charge des élèves.
 2
-Le directeur ou la directrice autorise le séjour, conformément aux dispositions fixées par la DICS.
+Le directeur ou la directrice autorise le séjour, conformément aux dispositions fixées par la DFAC.
 3
 
 Fonctionnement général de l'école
@@ -154,7 +153,13 @@ Le calendrier scolaire fixe les dates du début et de la fin de l'année scolair
 les périodes de vacances scolaires et éventuellement certaines manifestations
 particulières.
 2
-La DICS veille à coordonner le calendrier scolaire du degré secondaire supérieur avec ceux des autres degrés de formation, compte tenu des dispositions légales ou réglementaires spécifiques.
+La DFAC veille à coordonner le calendrier scolaire du degré secondaire supérieur avec ceux des autres degrés de formation, compte tenu des dispositions légales ou réglementaires spécifiques.
+Art. 10
+
+Nombre et durée des cours
+
+La DFAC fixe le nombre de cours hebdomadaires de chaque voie de formation en fonction de son plan d'études.
+1
 
 3
 
@@ -162,12 +167,9 @@ La DICS veille à coordonner le calendrier scolaire du degré secondaire supéri
 
 Enseignement secondaire supérieur – R
 
-Art. 10
-Nombre et durée des cours
-1
-La DICS fixe le nombre de cours hebdomadaires de chaque voie de formation en fonction de son plan d'études.
+La durée d'un cours est de cinquante minutes, y compris le temps de déplacement, sous réserve de dérogations autorisées par la DFAC.
 2
-La durée d'un cours est de cinquante minutes, y compris le temps de déplacement, sous réserve de dérogations autorisées par la DICS.
+
 Art. 11
 Autres formes d'enseignement
 1
@@ -195,27 +197,28 @@ imprévues le justifient.
 2
 L'octroi d'un congé à une classe pour toute autre raison ou pour une durée
 supérieure à un jour, de même que l'octroi d'un congé à toute une école ou à
-plusieurs écoles, relève de la compétence de la DICS, sur la proposition du
+plusieurs écoles, relève de la compétence de la DFAC, sur la proposition du
 directeur ou de la directrice.
 3
 Une journée ou deux demi-journées de formation pédagogique par année
 scolaire réunissant l'ensemble du corps enseignant peuvent être organisées
 sur le temps scolaire par le directeur ou la directrice. Les élèves sont mis en
-congé. Le directeur ou la directrice soumet à la DICS, pour approbation, les
+congé. Le directeur ou la directrice soumet à la DFAC, pour approbation, les
 dates retenues et le contenu de la formation. Les jours de formation supplémentaires organisés par l'école ont lieu hors du temps scolaire.
 Art. 13
 Congé octroyé à un ou une élève
 1
 Un congé peut être octroyé à un ou une élève pour des motifs justifiés. Seuls
 sont pris en considération les motifs dûment attestés pouvant exceptionnellement l'emporter sur l'obligation de fréquenter tous les cours.
+2
+La demande de congé est présentée par écrit suffisamment à l'avance à l'autorité compétente. Elle est motivée, le cas échéant avec une pièce justificative, et signée par les parents ou l'élève majeur-e.
+
 4
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
-La demande de congé est présentée par écrit suffisamment à l'avance à l'autorité compétente. Elle est motivée, le cas échéant avec une pièce justificative, et signée par les parents ou l'élève majeur-e.
-3
 Sont compétents pour accorder un congé à l'élève, dans les limites prévues
 par le règlement d'école:
 a) jusqu'à un jour par demande de congé, l'enseignant ou l'enseignante titulaire de classe;
@@ -224,7 +227,7 @@ c) jusqu'à vingt jours par année scolaire, le directeur ou la directrice.
 4
 La décision est communiquée par écrit aux parents ou à l'élève majeur-e
 ainsi qu'aux enseignants et enseignantes concernés.
-2
+3
 
 Art. 14
 Congé de longue durée pour un ou une élève
@@ -253,17 +256,18 @@ Absences – Justification écrite
 1
 L'absence pour maladie ou accident doit être justifiée par les parents ou par
 l'élève majeur-e au moyen d'un certificat médical dès le quatrième jour d'absence, week-end et jours fériés non compris, ou en cas d'absences répétées.
+2
+La demande de dispense d'un cours particulier ou d'une activité scolaire motivée par des raisons de santé doit être accompagnée d'un certificat médical.
+
 5
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
-La demande de dispense d'un cours particulier ou d'une activité scolaire motivée par des raisons de santé doit être accompagnée d'un certificat médical.
-3
 D'autres justifications écrites peuvent être exigées lors d'absences dues à
 d'autres motifs.
-2
+3
 
 Art. 18
 Obligation de rattrapage
@@ -290,13 +294,22 @@ Plan d'études (art. 17 LESS)
 Art. 20
 Contenu
 1
-Pour chaque voie de formation, la DICS adopte un plan d'études cantonal
+Pour chaque voie de formation, la DFAC adopte un plan d'études cantonal
 sur la recommandation de la conférence des directeurs et directrices et sur
 celles des conférences de branche. Ce plan précise notamment:
 a) les objectifs et les compétences visés ainsi que les contenus à traiter,
 b) les éventuels moyens d'enseignement officiels,
 c) des indications méthodologiques et didactiques,
 d) et la grille horaire.
+3.4 Examens finals (art. 18 LESS)
+Art. 21
+Conditions d'obtention des certificats
+1
+Pour chaque voie de formation du degré secondaire supérieur, le Conseil
+d'Etat fixe les normes et les conditions d'obtention des certificats suivants:
+a)
+
+certificat de maturité gymnasiale;
 
 6
 
@@ -304,14 +317,9 @@ d) et la grille horaire.
 
 Enseignement secondaire supérieur – R
 
-3.4 Examens finals (art. 18 LESS)
-Art. 21
-Conditions d'obtention des certificats
-1
-Pour chaque voie de formation du degré secondaire supérieur, le Conseil
-d'Etat fixe les normes et les conditions d'obtention des certificats suivants:
-a) certificat de maturité gymnasiale;
-b) certificat fédéral de capacité et de maturité professionnelle dans le domaine du commerce;
+b)
+
+certificat fédéral de capacité et de maturité professionnelle dans le domaine du commerce;
 c) certificat de culture générale et de maturité spécialisée;
 d) certificat de l'examen complémentaire Passerelle maturité professionnelle/spécialisée – hautes écoles universitaires;
 e) attestation de l'examen complémentaire permettant l'accès à la procédure d'admission de la HEP-PH FR.
@@ -341,16 +349,9 @@ en favorisant des échanges réguliers à l'intérieur des écoles, entre école
 degré secondaire supérieur, avec les instituts de formation œuvrant en amont
 et en aval ainsi que grâce à la participation aux travaux de divers groupes nationaux.
 5
-La DICS élabore un concept de maintien et de développement de la qualité
+La DFAC élabore un concept de maintien et de développement de la qualité
 et met en place un dispositif d'évaluation à l'aide d'indicateurs quantitatifs et
 qualitatifs permettant l'observation, l'analyse et le pilotage de la formation.
-
-7
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 Art. 23
 Projets pédagogiques (art. 21 LESS)
 1
@@ -358,11 +359,19 @@ Est considéré comme projet pédagogique un projet dont les buts sont en
 adéquation avec les objectifs des plans d'études et qui concourt à les faire atteindre ou qui sert au développement de l'école sur le plan organisationnel,
 pédagogique, didactique ou éducatif. Le projet peut concerner un groupe
 d'élèves, une école ou plusieurs écoles.
-2
+
+7
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Le projet est soumis au directeur ou à la directrice, avec l'indication des objectifs, des intervenants et intervenantes, des moyens nécessaires, de la durée,
 des effets attendus, des modalités d'évaluation et de communication. Le projet est mis en œuvre après l'autorisation délivrée par le directeur ou la directrice.
 3
 La commission d'école est informée des projets importants mis en œuvre.
+2
+
 3.6 Effectif des classes (art. 23 LESS)
 Art. 24
 Principes
@@ -390,25 +399,25 @@ b) lorsque la classe concernée est, pour son degré, la seule disponible dans
 sa voie de formation;
 c) lorsque la classe concernée est une classe du dernier degré et si sa composition doit être la même que celle de l'année précédente en raison de
 l'organisation des études et des examens finals.
-8
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 Art. 26
 Cours à option, cours spécifiques et cours facultatifs
 1
 L'effectif des cours à option, des cours spécifiques et des cours facultatifs
 est de 12 élèves par cours au minimum, l'effectif moyen de l'ensemble de ces
 cours dans l'école devant être de 16 élèves.
-2
+
+8
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 L'effectif des cours à option spécifiques et complémentaires est de 12 élèves
 par cours au minimum, l'effectif moyen de l'ensemble de ces cours dans les
 gymnases devant être de 17 élèves.
 3
 Les cours doivent être organisés de façon rationnelle, selon les objectifs
-fixés par la DICS. Chaque fois que cela est possible, ils sont groupés à l'intérieur d'un établissement ou entre établissements.
+fixés par la DFAC. Chaque fois que cela est possible, ils sont groupés à l'intérieur d'un établissement ou entre établissements.
 4
 Toutefois, l'effectif minimal de ces cours peut être abaissé lorsque la voie de
 formation l'impose, notamment lorsqu'il s'agit d'un cours obligatoire prévu
@@ -418,18 +427,20 @@ en conséquence.
 5
 Il peut être dérogé à l'effectif moyen des cours à option spécifiques et complémentaires lorsqu'il s'agit de garantir une offre de formation équivalente
 pour les deux communautés linguistiques du canton.
+2
+
 Art. 27
 Compétences
 1
-La DICS décide, à la fin mai pour l'année scolaire suivante, de la création,
+La DFAC décide, à la fin mai pour l'année scolaire suivante, de la création,
 de la suppression ou du maintien de classes, sur le préavis du directeur ou de
-la directrice adressé à la DICS jusqu'au 15 mai, sous réserve d'une prolongation de délai liée à des circonstances particulières.
+la directrice adressé à la DFAC jusqu'au 15 mai, sous réserve d'une prolongation de délai liée à des circonstances particulières.
 2
 En cas de variations importantes, le nombre et la composition des classes
 peuvent être modifiés avant la rentrée scolaire, le cas échéant en cours d'année scolaire.
 3
 Le directeur ou la directrice décide de l'organisation des cours à option et
-des cours facultatifs, les dérogations à l'effectif minimal étant toutefois soumises à l'accord préalable de la DICS.
+des cours facultatifs, les dérogations à l'effectif minimal étant toutefois soumises à l'accord préalable de la DFAC.
 3.7
 
 Règles de fonctionnement général
@@ -441,6 +452,10 @@ Le directeur ou la directrice édicte, en collaboration avec le corps enseignant
 règles de vie à respecter.
 2
 Le règlement est soumis pour préavis à la commission d'école, aux associations de parents et au conseil des élèves.
+3
+Le règlement est publié sur le site Internet de l'école.
+4
+Les élèves, l'ensemble du personnel de l'école, de même que les autres intervenants et intervenantes, y sont soumis.
 
 9
 
@@ -448,14 +463,10 @@ Le règlement est soumis pour préavis à la commission d'école, aux associatio
 
 Enseignement secondaire supérieur – R
 
-Le règlement est publié sur le site Internet de l'école.
-Les élèves, l'ensemble du personnel de l'école, de même que les autres intervenants et intervenantes, y sont soumis.
-5
 Les enseignants et enseignantes veillent au respect du règlement d'école
 dans leur classe et dans le cadre de l'école. Leur autorité s'exerce sur tous les
 élèves de l'école.
-3
-4
+5
 
 Art. 29
 Intervention de tiers auprès des élèves
@@ -479,7 +490,7 @@ Des activités ou des projets particuliers peuvent être soutenus par des tiers,
 la condition que ce soutien n'affecte pas l'image de l'école ni ne porte atteinte
 à ses finalités et ses buts.
 2
-La DICS règle la collecte de fonds, le parrainage et d'autres formes de collaboration avec le secteur privé.
+La DFAC règle la collecte de fonds, le parrainage et d'autres formes de collaboration avec le secteur privé.
 Art. 31
 Mesures de sécurité
 1
@@ -493,19 +504,20 @@ Art. 32
 Principes
 1
 Les locaux, les installations et les équipements scolaires sont réservés durant le temps scolaire aux élèves, au personnel de l'école et aux autres personnes dûment légitimées.
+2
+Le directeur ou la directrice peut interdire, sous peine de plainte pénale, l'accès au périmètre scolaire à toute personne qui perturbe l'enseignement ou le
+bon fonctionnement de l'école (art. 83 LESS).
+
 10
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
-Le directeur ou la directrice peut interdire, sous peine de plainte pénale, l'accès au périmètre scolaire à toute personne qui perturbe l'enseignement ou le
-bon fonctionnement de l'école (art. 83 LESS).
-3
 Les locaux scolaires peuvent être mis à la disposition de tiers dans le cadre
 d'activités culturelles, sportives, associatives, voire privées, dans la mesure
 où il n'en résulte aucune perturbation pour l'école.
-2
+3
 
 Art. 33
 Conditions d'octroi de l'autorisation
@@ -516,7 +528,7 @@ les responsabilités des tiers utilisateurs sont clairement définies.
 2
 Des conventions particulières, notamment lorsque les locaux sont utilisés
 régulièrement, peuvent être conclues entre le directeur ou la directrice et des
-tiers. Elles sont soumises à l'approbation de la DICS.
+tiers. Elles sont soumises à l'approbation de la DFAC.
 Art. 34
 Taxe d'utilisation
 1
@@ -524,7 +536,7 @@ Toute utilisation de locaux scolaires fait l'objet d'une taxe indexée annuellem
 Art. 35
 Barèmes et règles
 1
-La DICS est chargée d'édicter le barème des taxes et les règles d'utilisation
+La DFAC est chargée d'édicter le barème des taxes et les règles d'utilisation
 des locaux scolaires par des tiers, de concert avec le Service des bâtiments.
 4
 
@@ -544,16 +556,15 @@ Dès sa majorité, toutes les communications sont transmises à l'élève. La d�
 tout temps et sans indication de motifs.
 2
 Dans ce cas, l'école en informe les parents.
+3
+Les dispositions de l'article 36 ne s'appliquent pas aux parents d'élèves majeurs suivant une voie de formation complémentaire au sens de l'article 13
+LESS.
 
 11
 
 412.0.11
 
 Enseignement secondaire supérieur – R
-
-Les dispositions de l'article 36 ne s'appliquent pas aux parents d'élèves majeurs suivant une voie de formation complémentaire au sens de l'article 13
-LESS.
-3
 
 Art. 38
 
@@ -582,18 +593,32 @@ Modalités d'admission
 1
 Selon les études antérieures de l'élève et la voie de formation envisagée, les
 modalités d'admission se fondent:
-a) soit sur les seuls résultats obtenus dans l'établissement de formation
+a)
+b)
+c)
+d)
+
+soit sur les seuls résultats obtenus dans l'établissement de formation
 précédent,
-b) soit sur les résultats obtenus dans l'établissement de formation précédent et sur ceux qui ont été obtenus lors d'un examen d'admission,
-c) soit sur les seuls résultats de l'examen d'admission,
-d) et, selon les cas, sur une appréciation complémentaire circonstanciée
+soit sur les résultats obtenus dans l'établissement de formation précédent et sur ceux qui ont été obtenus lors d'un examen d'admission,
+soit sur les seuls résultats de l'examen d'admission,
+et, selon les cas, sur une appréciation complémentaire circonstanciée
 délivrée par l'établissement de formation précédent.
+
 Art. 41
 Limite d'âge (art. 31 al. 3 LESS)
 1
 A l'exception des voies de formation complémentaire au sens de l'article 13
 LESS, un ou une élève ne peut, en principe, avoir plus de quatre années de
 retard sur l'âge habituel des élèves de sa volée.
+Art. 42
+
+Conditions et modalités d'admission et de passage
+
+La DFAC édicte des dispositions concernant les conditions et les modalités
+d'admission dans les différentes filières du degré secondaire supérieur et de
+passage entre les voies de formation de ces écoles.
+1
 
 12
 
@@ -601,13 +626,6 @@ retard sur l'âge habituel des élèves de sa volée.
 
 Enseignement secondaire supérieur – R
 
-Art. 42
-Conditions et modalités d'admission et de passage
-1
-La DICS édicte des dispositions concernant les conditions et les modalités
-d'admission dans les différentes filières du degré secondaire supérieur et de
-passage entre les voies de formation de ces écoles.
-2
 Les élèves provenant d'écoles publiques d'autres cantons peuvent être admis
 s'ils remplissent les conditions de passage dans les classes analogues de leur
 canton, sous réserve de rattrapages éventuels.
@@ -618,6 +636,8 @@ prévue à l'article 40 al. 1 let. c du présent règlement, sous réserve de co
 L'admission d'élèves dont les parents ne sont pas domiciliés dans le canton
 ne peut être prononcée que si elle ne provoque pas l'ouverture d'une classe,
 sous réserve de convention intercantonale particulière.
+2
+
 Art. 43
 Elèves hôtes
 1
@@ -636,13 +656,6 @@ Décisions
 La compétence de décision concernant l'admission est réglée dans les règlements des différentes voies de formation.
 2
 L'admission d'élèves hôtes relève de la compétence du directeur ou de la directrice.
-
-13
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 5.2 Lieu de formation
 Art. 45
 Répartition des élèves
@@ -653,10 +666,18 @@ du Sud;
 b) les élèves de l'aire de recrutement du Gymnase intercantonal de la
 Broye, définie par la convention intercantonale y relative, fréquentent
 cet établissement;
-c) les autres élèves sont répartis entre les Collèges Saint-Michel, SainteCroix, de Gambach ou l'Ecole de culture générale de Fribourg.
+13
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
+c)
+
+les autres élèves sont répartis entre les Collèges Saint-Michel, SainteCroix, de Gambach ou l'Ecole de culture générale de Fribourg.
 2
 La répartition globale des élèves entre les écoles est décidée chaque année
-par la conférence des directeurs et directrices. Elle est soumise à l'approbation de la DICS.
+par la conférence des directeurs et directrices. Elle est soumise à l'approbation de la DFAC.
 3
 Lors de la répartition des élèves entre les écoles de la ville de Fribourg, il
 est tenu compte non seulement du souhait de l'élève mais aussi notamment:
@@ -668,7 +689,7 @@ L'article 54 ainsi que des motifs de santé dûment attestés sont réservés.
 Art. 46
 Fréquentation d'une école hors du canton (art. 69 LESS)
 1
-Conformément aux conventions intercantonales, la DICS peut, pour de
+Conformément aux conventions intercantonales, la DFAC peut, pour de
 justes motifs, autoriser la fréquentation d'une école située dans un autre canton et émettre une garantie de prise en charge pour les contributions aux écolages demandées.
 5.3
 
@@ -679,13 +700,6 @@ Conseil des élèves
 1
 Le conseil de direction soutient la création et le bon fonctionnement d'un
 conseil des élèves en lui offrant des conditions favorables.
-
-14
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 Art. 48
 Information et consultation (art. 36 al. 3 LESS)
 1
@@ -698,6 +712,13 @@ manifestations organisées dans le cadre de l'enseignement.
 3
 Si les circonstances ou l'objet le justifient, le conseil de direction procède à
 une consultation des élèves ou du conseil des élèves.
+
+14
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Art. 49
 Demandes et propositions
 1
@@ -726,13 +747,6 @@ présentent un danger.
 2
 L'utilisation d'appareils électroniques à des fins privées est interdite durant
 les cours. Leur utilisation à des fins pédagogiques est précisée dans le règlement d'école.
-
-15
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 5.4
 
 Mesures d'encouragement et de soutien (art. 38 LESS)
@@ -745,13 +759,19 @@ moyennes des élèves de sa volée ainsi qu'à l'élève admis-e au programme
 «sports-arts-formation» selon la législation sur le sport.
 2
 Les mesures de soutien s'adressent à l'élève en situation de handicap ou de
-trouble fonctionnel attesté par un ou une spécialiste agréé-e par la DICS ainsi
-qu'à l'élève primo-arrivant-e allophone.
+trouble fonctionnel attesté par un ou une spécialiste agréé-e par la DFAC ainsi qu'à l'élève primo-arrivant-e allophone.
 3
 Le directeur ou la directrice décide, à la demande des parents ou de l'élève
 majeur-e, des mesures d'encouragement et de soutien et les met en œuvre.
+15
+
+412.0.11
+
+Enseignement secondaire supérieur – R
 4
-La DICS fixe des dispositions en la matière.
+
+La DFAC fixe des dispositions en la matière.
+
 Art. 53
 Mesures pour l'élève ayant des aptitudes exceptionnelles
 1
@@ -763,7 +783,7 @@ l'école ou dans une autre école du canton;
 c) l'accélération de la formation;
 d) l'autorisation de participer, durant deux demi-jours par semaine au
 maximum, à un programme d'enseignement spécial extérieur admis par
-la DICS.
+la DFAC.
 2
 Ces mesures ne doivent pas nuire au déroulement de la formation de l'élève,
 ni perturber le fonctionnement de l'école.
@@ -776,16 +796,7 @@ Mesures pour les élèves admis au programme «sports-arts-formation»
 L'élève admis-e au programme «sports-arts-formation» selon la législation
 sur le sport et la culture peut bénéficier:
 a) d'un aménagement ou/et d'un allégement de son horaire hebdomadaire;
-
-16
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
-b)
-
-d'une dispense, totale ou partielle, de cours particuliers pour une période donnée ou pour l'année scolaire; au minimum 25 leçons hebdomadaires doivent toutefois être suivies;
+b) d'une dispense, totale ou partielle, de cours particuliers pour une période donnée ou pour l'année scolaire; au minimum 25 leçons hebdomadaires doivent toutefois être suivies;
 c) de congés pour la préparation et la participation à des événements sportifs ou artistiques d'importance;
 d) d'un soutien pédagogique lors d'absences liées à la pratique d'un sport
 ou d'un art;
@@ -798,17 +809,23 @@ voire également répartir les examens finals sur deux ans.
 En cas de résultats scolaires insuffisants ou de comportement insatisfaisant,
 le conseil de direction peut supprimer, temporairement ou définitivement, les
 mesures après avoir entendu les personnes concernées.
+16
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Art. 55
 Mesures de compensation des désavantages
 1
 L'élève en situation de handicap ou de trouble fonctionnel attesté par un ou
-une spécialiste agréé-e par la DICS peut bénéficier de mesures de compensation des désavantages sous forme d'aménagements spécifiques en classe et/ou
-de conditions particulières d'exécution d'examen, à la condition qu'il ou elle
-soit en mesure d'atteindre les objectifs des plans d'études.
+une spécialiste agréé-e par la DFAC peut bénéficier de mesures de compensation des désavantages sous forme d'aménagements spécifiques en classe et/
+ou de conditions particulières d'exécution d'examen, à la condition qu'il ou
+elle soit en mesure d'atteindre les objectifs des plans d'études.
 2
 Les mesures de compensation des désavantages doivent respecter le principe de proportionnalité et être adaptées à la formation visée.
 3
-La DICS fixe les conditions et les modalités d'octroi.
+La DFAC fixe les conditions et les modalités d'octroi.
 Art. 56
 Mesures pour les élèves primo-arrivants allophones
 1
@@ -821,13 +838,6 @@ Autres mesures de soutien
 1
 L'octroi de mesures pédago-thérapeutiques et de mesures d'aide renforcées
 de pédagogie spécialisée est régi par la législation spéciale.
-
-17
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 5.5 Evaluation du travail scolaire (art. 39 LESS)
 Art. 58
 Buts de l'évaluation
@@ -845,7 +855,13 @@ Les évaluations se réfèrent aux objectifs fixés dans les plans d'études et 
 fondent sur des critères explicites et communiqués aux élèves.
 2
 Les évaluations peuvent prendre des formes écrites, orales ou pratiques.
-3
+
+17
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Selon le but principal d'une évaluation et le moment où elle a lieu, cette dernière peut avoir les visées suivantes:
 a) l'évaluation à visée formative intégrée à l'enseignement-apprentissage,
 laquelle permet de repérer les éventuelles difficultés d'apprentissage;
@@ -854,6 +870,8 @@ un moment donné; elle compte pour la promotion ou l'obtention du certificat.
 4
 La conférence des directeurs et directrices peut fixer les principes généraux
 de l'évaluation.
+3
+
 Art. 60
 Echelle de notation et évaluation
 1
@@ -866,23 +884,16 @@ Le travail scolaire des élèves est évalué par des notes, selon l'échelle su
 1 = très mauvais
 2
 Les notes peuvent être fractionnées.
-18
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
+3
 Le directeur ou la directrice édicte des dispositions sur l'évaluation au sein
 de son école.
-3
-
 Art. 61
 Evaluation en commun
 1
 L'évaluation en commun a pour but d'encourager les échanges pédagogiques
 et de promouvoir la comparabilité des examens au niveau des exigences.
 2
-La DICS favorise l'évaluation en commun sur la base d'un concept élaboré
+La DFAC favorise l'évaluation en commun sur la base d'un concept élaboré
 en collaboration avec la conférence des directeurs et directrices.
 3
 Les écoles mettent en œuvre de manière autonome le concept, en collaboration avec les conférences de branche.
@@ -892,11 +903,19 @@ Bulletin scolaire
 Le bulletin scolaire est le moyen officiel de communication des résultats de
 l'élève.
 2
-La DICS fixe le contenu et la forme du bulletin scolaire.
-3
+La DFAC fixe le contenu et la forme du bulletin scolaire.
+
+18
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Le bulletin scolaire est remis à l'élève deux fois par année, au terme de
 chaque semestre. Par leur signature, les parents d'élèves mineurs attestent
 avoir pris connaissance des résultats qui y sont consignés.
+3
+
 5.6
 
 Promotion et répétition (art. 40 LESS)
@@ -919,13 +938,6 @@ santé physique et psychique ainsi qu'aux difficultés personnelles des élèves
 2
 Au besoin, l'élève, ses parents ou les enseignants et enseignantes peuvent
 s'adresser à la médiation ou au service de consultation psychologique.
-
-19
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 Au besoin, une coordination est mise en place avec les parents ou les services de conseils.
 3
 
@@ -945,6 +957,13 @@ En application de la législation en matière de protection de l'enfant et de
 l'adulte, les proviseur-e-s, le corps enseignant et le personnel des services de
 conseil sont tenus d'informer le directeur ou la directrice lorsqu'un ou une
 élève semble avoir besoin d'aide. Le directeur ou la directrice avise, si néces saire, l'autorité de protection de l'enfant et de l'adulte.
+
+19
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Art. 67
 Etat des locaux scolaires
 1
@@ -968,20 +987,12 @@ le cursus scolaire de l'élève, y compris les notes du bulletin scolaire et
 les certificats obtenus;
 g) l'évaluation du travail de l'élève;
 h) les absences et arrivées tardives de l'élève;
-20
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 i)
-j)
-k)
-l)
-
 les congés ou dispenses octroyés ou refusés à l'élève;
+j)
 les mesures éducatives liées au comportement de l'élève;
-les sanctions disciplinaires prononcées à l'égard de l'élève;
+k) les sanctions disciplinaires prononcées à l'égard de l'élève;
+l)
 les sanctions pénales ou informations concernant une enquête en cours,
 lorsqu'elles concernent un ou une élève dont le comportement pourrait
 mettre en danger les autres élèves ou le personnel de l'école ou affecter
@@ -990,10 +1001,17 @@ m) les besoins particuliers de l'élève, en particulier les mesures d'encourage
 n) des remarques concernant le suivi pédagogique de l'élève.
 2
 D'autres données personnelles des élèves peuvent être traitées, avec l'accord
-de la DICS, à des fins statistiques ou de recherches scientifiques. Ces données sont rendues anonymes.
+de la DFAC, à des fins statistiques ou de recherches scientifiques. Ces données sont rendues anonymes.
 3
 Le catalogue des données est soumis pour ratification à l'Autorité cantonale
 de la transparence, de la protection des données et de la médiation.
+
+20
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Art. 69
 Responsables du traitement des données
 1
@@ -1006,7 +1024,7 @@ Accès aux banques de données
 1
 L'accès aux banques de données est strictement restreint au personnel enseignant et administratif au sens de l'article 69 al. 2, dans les limites de leurs attributions et compétences légales.
 2
-La DICS fixe les droits et les modalités d'accès.
+La DFAC fixe les droits et les modalités d'accès.
 Art. 71
 Communication systématique
 1
@@ -1014,13 +1032,7 @@ En vue de garantir la qualité et la cohérence du système éducatif fribourgeo
 élèves peuvent être communiquées à la fin du premier semestre et/ou à la fin
 de la première année aux directions des écoles du cycle d'orientation dont ils
 sont issus.
-
-21
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
+2
 Afin de faciliter l'accès aux services de formation en ligne, les données suivantes concernant les élèves, les enseignants et enseignantes ainsi que le personnel administratif peuvent être transmises à la fédération des services
 d'identité de l'espace suisse de formation, mandatée par la Conférence suisse
 des directeurs cantonaux de l'instruction publique (CDIP):
@@ -1041,14 +1053,24 @@ a) le prénom, le nom, la date de naissance, l'adresse postale et l'adresse de
 courriel de l'élève attribuée par l'école;
 b) le numéro de contrat de formation de l'élève et son numéro AVS qui
 sert d'identificateur technique;
-c) les dates de début et de fin du contrat de formation de l'élève;
-d) l'établissement scolaire, la voie de formation, le degré, la branche de
-formation et la langue d'enseignement de l'élève;
-e) le prénom, le nom, l'adresse de courriel attribuée par l'école et le numéro de téléphone professionnel de l'enseignant référent ou de l'enseignante référente de l'école;
+21
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
+c)
+d)
+e)
+
 f)
+
+les dates de début et de fin du contrat de formation de l'élève;
+l'établissement scolaire, la voie de formation, le degré, la branche de
+formation et la langue d'enseignement de l'élève;
+le prénom, le nom, l'adresse de courriel attribuée par l'école et le numéro de téléphone professionnel de l'enseignant référent ou de l'enseignante référente de l'école;
 la raison sociale et l'adresse postale de l'entreprise de stage de l'élève
 ainsi que le prénom, le nom, le sexe, l'adresse de courriel professionnelle et le numéro de téléphone professionnel du formateur ou de la formatrice en entreprise.
-2
 
 Art. 72
 Communication dans un cas d'espèce
@@ -1058,18 +1080,10 @@ données personnelles d'un ou d'une élève sans le consentement des personnes
 concernées, si le ou la destinataire exerce une tâche publique qui sert l'intérêt
 de l'élève et que les données communiquées lui soient absolument nécessaires
 pour l'accomplissement de sa fonction.
-
-22
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
+2
 Sont réservés les obligations particulières de garder le secret (art. 42 LESS)
 ainsi que les principes régissant le traitement de données personnelles selon
 la législation y relative.
-2
-
 Art. 73
 Conservation, archivage et destruction des données
 1
@@ -1083,14 +1097,20 @@ ordinaires.
 Les données sans intérêt archivistique sont détruites de façon à écarter toute
 possibilité de reconstitution.
 4
-Au besoin, la DICS peut émettre des directives sur l'archivage.
+Au besoin, la DFAC peut émettre des directives sur l'archivage.
 Art. 74
 Publication sur le web et réseau informatique des écoles
 1
 Toute publication sur le web engage la responsabilité de l'école. Le directeur ou la directrice doit veiller au respect de la législation sur la protection
 des données. Sans le consentement des personnes concernées, il est, en particulier, interdit de publier des contenus visuels ou des informations permettant
 l'identification d'une personne dans un contenu visuel.
-2
+
+22
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Les informations publiées sur Internet et les discussions sont soumises aux
 règles relatives à la protection de la personnalité et au droit d'auteur. Le créateur ou la créatrice est responsable de l'intégralité du contenu diffusé, y compris des commentaires laissés par les visiteurs et visiteuses.
 3
@@ -1101,14 +1121,8 @@ d'utilisation aux élèves.
 En cas de non-respect, l'élève s'expose à des sanctions disciplinaires et/ou
 pénales.
 5
-La DICS peut régler, en particulier, les contenus obligatoires du site Internet
-et la publication de données personnelles.
-
-23
-
-412.0.11
-
-Enseignement secondaire supérieur – R
+La DFAC peut régler, en particulier, les contenus obligatoires du site Internet et la publication de données personnelles.
+2
 
 5.9
 
@@ -1142,24 +1156,24 @@ peuvent être prononcées:
 a) la suspension temporaire des cours jusqu'à deux semaines;
 b) la menace d'exclusion;
 c) l'exclusion.
-3
+23
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 La suspension temporaire des cours peut être assortie d'une menace d'exclusion.
 4
 L'exclusion, sauf cas d'une gravité exceptionnelle, ne peut être prononcée
 que si elle a été précédée d'une menace d'exclusion.
+3
+
 Art. 77
 Détermination de la sanction
 1
 La sanction disciplinaire est déterminée en tenant compte des circonstances,
 du comportement de l'élève, de la faute commise et de l'atteinte portée au
 fonctionnement ou à la réputation de l'école.
-
-24
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 Art. 78
 Travail scolaire non exécuté
 1
@@ -1191,16 +1205,17 @@ Avant tout prononcé de sanction, l'élève concerné-e doit être entendu-e; de
 plus, avant toute décision de suspension temporaire des cours, de menace
 d'exclusion ou d'exclusion, outre l'élève concerné-e, ses parents, s'il ou si elle
 est mineur-e, et les enseignants et enseignantes concernés doivent être entendus.
-3
-En cas de suspension temporaire des cours, de menace d'exclusion ou d'exclusion, les parents ou l'élève majeur-e doivent être informés par écrit de la
-faute commise et de la sanction. Les parents de l'élève majeur-e doivent être
-également informés lorsque l'obligation d'entretien subsiste, malgré sa déclaration contraire au sens de l'article 37 al. 1.
 
-25
+24
 
 412.0.11
 
 Enseignement secondaire supérieur – R
+
+En cas de suspension temporaire des cours, de menace d'exclusion ou d'exclusion, les parents ou l'élève majeur-e doivent être informés par écrit de la
+faute commise et de la sanction. Les parents de l'élève majeur-e doivent être
+également informés lorsque l'obligation d'entretien subsiste, malgré sa déclaration contraire au sens de l'article 37 al. 1.
+3
 
 5.10
 
@@ -1225,9 +1240,9 @@ Art. 82
 Nomination et destitution des membres
 1
 Les membres et le président ou la présidente de la commission d'école sont
-désignés par la DICS pour une durée de cinq ans.
+désignés par la DFAC pour une durée de cinq ans.
 2
-La DICS peut démettre une personne qui nuit au fonctionnement ou à
+La DFAC peut démettre une personne qui nuit au fonctionnement ou à
 l'image de la commission ou de l'école. Sauf cas grave, cette décision est précédée d'un avertissement.
 Art. 83
 Réunions
@@ -1235,7 +1250,14 @@ Réunions
 Le président ou la présidente de la commission d'école réunit la commission
 en principe au minimum deux fois par année.
 2
-La commission est en outre convoquée à la demande de la DICS, du directeur ou de la directrice ou d'un tiers de ses membres.
+La commission est en outre convoquée à la demande de la DFAC, du directeur ou de la directrice ou d'un tiers de ses membres.
+
+25
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Art. 84
 Attributions (art. 54 LESS)
 1
@@ -1247,28 +1269,15 @@ direction;
 c) elle est informée de l'engagement des enseignants et enseignantes;
 d) elle veille à la bonne collaboration entre les partenaires de l'éducation et
 de la formation;
-26
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
-e)
-
-g)
-h)
-
-elle est consultée sur les projets de dispositions légales et réglementaires relatives à l'école concernée et informée sur les budgets et les
+e) elle est consultée sur les projets de dispositions légales et réglementaires relatives à l'école concernée et informée sur les budgets et les
 comptes;
+f)
 elle formule toute suggestion propre à favoriser la qualité et le développement de l'école;
-elle préavise le règlement d'école;
-elle approuve les statuts du conseil des élèves.
-
+g) elle préavise le règlement d'école;
+h) elle approuve les statuts du conseil des élèves.
 6.2
 
 Conseil de direction (art. 56 LESS)
-
-f)
 
 Art. 85
 Fonctionnement
@@ -1291,28 +1300,33 @@ a) l'orientation stratégique de l'école;
 b) le fonctionnement général de l'école;
 c) les projets pédagogiques;
 d) la mise en œuvre du concept de qualité;
-e) l'application des plans d'études, l'actualisation des programmes internes
-et l'utilisation des moyens d'enseignement;
-f)
-les situations particulières d'élèves et d'enseignants ou enseignantes;
-g) l'ouverture, la fermeture et la répartition de classes;
-h) la sélection des candidatures pour l'engagement du personnel enseignant ainsi que du personnel administratif et technique;
-i)
-la formation continue obligatoire du corps enseignant;
-j)
-la communication interne et externe;
-k) le budget et les comptes d'exploitation;
-l)
-l'organisation des examens;
-27
+
+26
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
 m)
 n)
 
+l'application des plans d'études, l'actualisation des programmes internes
+et l'utilisation des moyens d'enseignement;
+les situations particulières d'élèves et d'enseignants ou enseignantes;
+l'ouverture, la fermeture et la répartition de classes;
+la sélection des candidatures pour l'engagement du personnel enseignant ainsi que du personnel administratif et technique;
+la formation continue obligatoire du corps enseignant;
+la communication interne et externe;
+le budget et les comptes d'exploitation;
+l'organisation des examens;
 les modifications du règlement d'école;
 les demandes d'accès au corps enseignant et aux élèves à des fins de recherches et d'enquêtes scientifiques.
 
@@ -1340,7 +1354,16 @@ e) accompagner, conseiller et qualifier les membres du conseil de direction et d
 f)
 encourager la formation continue et le développement du personnel de
 l'école;
-g) veiller au suivi des élèves et statuer sur la promotion, les situations particulières et, le cas échéant, les sanctions disciplinaires;
+
+27
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
+g)
+
+veiller au suivi des élèves et statuer sur la promotion, les situations particulières et, le cas échéant, les sanctions disciplinaires;
 h) assurer la collaboration entre l'école et les parents;
 i)
 concrétiser et mettre en œuvre le concept de qualité dans son école;
@@ -1352,13 +1375,7 @@ de l'école;
 l)
 assurer la communication interne et externe;
 m) représenter l'école dans les organes cantonaux et extracantonaux.
-
-28
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
+2
 Peuvent être déléguées aux proviseur-e-s les attributions suivantes:
 a) la qualification du personnel enseignant;
 b) les décisions relatives aux mesures d'encouragement et de soutien;
@@ -1377,9 +1394,8 @@ le prononcé d'une menace d'exclusion;
 k) le traitement d'une plainte au sens de l'article 81 LESS portée contre les
 actes ou les omissions d'un enseignant ou d'une enseignante.
 3
-Un cahier des charges du directeur ou de la directrice, adapté aux particularités de chaque école, est établi par la DICS, compte tenu des attributions générales fixées à l'article 58 LESS.
-2
-
+Un cahier des charges du directeur ou de la directrice, adapté aux particularités de chaque école, est établi par la DFAC, compte tenu des attributions
+générales fixées à l'article 58 LESS.
 Art. 89
 
 Conférence des directeurs et directrices (art. 63 al. 1 LESS) –
@@ -1390,19 +1406,19 @@ La conférence des directeurs et directrices se dote d'un règlement d'organisat
 Le président ou la présidente, désigné-e par ses pairs, dirige les séances de
 la conférence et s'assure que les décisions de la conférence sont mises en
 œuvre.
-3
+28
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 La conférence se réunit chaque fois que son président ou sa présidente l'estime nécessaire ou à la demande de l'un de ses membres, mais au moins une
 fois par trimestre; le Service peut également la convoquer.
 4
 Les personnes représentant le Service participent aux séances de la conférence.
 5
 L'ordre du jour et le procès-verbal des séances sont transmis au Service.
-
-29
-
-412.0.11
-
-Enseignement secondaire supérieur – R
+3
 
 Art. 90
 
@@ -1435,20 +1451,22 @@ plans d'études, à l'utilisation des moyens d'enseignement officiels ainsi
 qu'au respect des règlements, des dispositions et des instructions;
 b) assurer les tâches administratives en lien avec l'organisation de l'année
 scolaire et des examens, les admissions, la répartition des élèves, la gestion des absences, les changements d'école ou de section;
-c) coordonner, en collaboration avec les autres proviseur-e-s, les travaux
-des conférences de branche internes;
-d) contribuer au maintien et au développement de la qualité de l'enseignement, assurer la mise en œuvre du concept y relatif et coordonner les
-projets pédagogiques;
-e) visiter les cours, soutenir et conseiller les enseignants et enseignantes
-dans leurs tâches pédagogiques et éducatives et évaluer leurs prestations;
-30
+
+29
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
-f)
+c)
 
+coordonner, en collaboration avec les autres proviseur-e-s, les travaux
+des conférences de branche internes;
+d) contribuer au maintien et au développement de la qualité de l'enseignement, assurer la mise en œuvre du concept y relatif et coordonner les
+projets pédagogiques;
+e) visiter les cours, soutenir et conseiller les enseignants et enseignantes
+dans leurs tâches pédagogiques et éducatives et évaluer leurs prestations;
+f)
 suivre les élèves avec des besoins scolaires particuliers et coordonner la
 mise en œuvre des mesures d'encouragement et de soutien au sens des
 articles 52 à 57;
@@ -1483,16 +1501,23 @@ dans la conduite administrative de l'école. Il ou elle a notamment les attribu 
 a) établir le projet de budget, assurer la gestion financière et veiller à une
 utilisation efficiente des ressources, sous la responsabilité du directeur
 ou de la directrice;
-b) conduire le personnel administratif dont il ou elle est le ou la supérieur-e hiérarchique et collaborer à la gestion administrative du personnel enseignant;
-c) organiser le travail du secrétariat;
-d) gérer, en collaboration avec les services cantonaux compétents, les infrastructures et les équipements;
-e) représenter le conseil de direction dans les domaines de ses attributions.
 
-31
+30
 
 412.0.11
 
 Enseignement secondaire supérieur – R
+
+b)
+
+c)
+d)
+e)
+
+conduire le personnel administratif dont il ou elle est le ou la supérieur-e hiérarchique et collaborer à la gestion administrative du personnel enseignant;
+organiser le travail du secrétariat;
+gérer, en collaboration avec les services cantonaux compétents, les infrastructures et les équipements;
+représenter le conseil de direction dans les domaines de ses attributions.
 
 Art. 93
 
@@ -1520,37 +1545,44 @@ b) des présidents ou présidentes et des secrétaires des jurys de chaque
 règlements des différentes voies de formation;
 c) du représentant ou de la représentante fribourgeois-e à la Commission
 suisse de maturité;
-d) d'une personne représentant la DICS qui préside la Commission cantonale.
+d) d'une personne représentant la DFAC qui préside la Commission cantonale.
 Art. 95
 
 Commission cantonale des examens de l'enseignement secondaire supérieur – Compétences
 1
 La Commission cantonale des examens de l'enseignement secondaire supérieur:
 a) contrôle l'application des règlements des voies de formation;
-b) détermine les ouvrages auxiliaires et les instruments de travail autorisés
-pour les épreuves écrites;
-c) valide les examens en s'assurant de leur adéquation avec les plans
-d'études cantonaux et de l'équivalence des exigences dans les écoles;
-d) fixe les dates de la session ordinaire et la durée des congés accordés aux
-personnes candidates pour leur préparation;
-e) maintient les contacts nécessaires avec la Commission suisse de maturité;
-32
+
+31
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
+b)
+
 f)
 g)
 h)
 
-propose à la DICS les changements à apporter au règlement;
+détermine les ouvrages auxiliaires et les instruments de travail autorisés
+pour les épreuves écrites;
+valide les examens en s'assurant de leur adéquation avec les plans
+d'études cantonaux et de l'équivalence des exigences dans les écoles;
+fixe les dates de la session ordinaire et la durée des congés accordés aux
+personnes candidates pour leur préparation;
+maintient les contacts nécessaires avec la Commission suisse de maturité;
+propose à la DFAC les changements à apporter au règlement;
 décide des autorisations d'exception et valide les mesures particulières;
 peut faire appel à des experts et expertes.
 
 6.7
 
 Conférence des enseignants et enseignantes (art. 64 LESS)
+
+c)
+d)
+e)
 
 Art. 96
 Composition et fonctionnement
@@ -1563,7 +1595,7 @@ Une séance de la conférence des enseignants et enseignantes peut être
 convoquée à la demande d'un quart du corps enseignant de l'école.
 3
 Les séances de la conférence des enseignants et enseignantes ont lieu, en
-principe, en dehors du temps de classe; les dérogations relèvent de la DICS.
+principe, en dehors du temps de classe; les dérogations relèvent de la DFAC.
 Art. 97
 Information et consultation
 1
@@ -1580,24 +1612,24 @@ Composition et fonctionnement
 Les conférences de branche se composent de tous les enseignants et de
 toutes les enseignantes d'une école qui enseignent la même branche. Les
 conférences de branche peuvent être distinctes selon la langue d'enseignement.
-2
+
+32
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Chaque conférence de branche est présidée par un ou une responsable, nommé-e par le directeur ou la directrice d'école sur la proposition des enseignants et enseignantes.
 3
 Les conférences de branche se réunissent pour traiter des thématiques liées à
 leur branche au moins trois fois par année ou lorsque le directeur ou la direc trice le demande. Elles établissent un ordre du jour puis un procès-verbal à
 l'attention du conseil de direction. En principe, un membre du conseil de direction prend part à une séance de la conférence de branche au minimum une
 fois par année.
-
-33
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
+4
 La conférence des directeurs et directrices peut réunir les responsables de
 branche des écoles au sein d'une conférence cantonale. Cette dernière est subordonnée à la conférence des directeurs et directrices. Le Service peut aussi
 lui confier des tâches.
-4
+2
 
 Art. 99
 Attributions
@@ -1621,6 +1653,13 @@ toutes les questions relatives à la branche en question;
 b) elle contribue à l'élaboration des plans d'études cantonaux;
 c) elle entretient, en coordination avec la conférence des directeurs et directrices, le contact entre les écoles ainsi qu'avec l'école obligatoire et
 les hautes écoles.
+
+33
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 6.9 Tâches particulières
 Art. 100 Enseignant ou enseignante titulaire de classe
 1
@@ -1630,17 +1669,8 @@ est confiée.
 2
 En matière pédagogique, il ou elle remplit notamment les fonctions suivantes:
 a) assurer au premier chef le lien entre l'école et les parents;
-34
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
-b)
-c)
-
-connaître ses élèves, leur situation et leurs besoins;
-veiller à créer dans sa classe une atmosphère favorable à l'étude et à
+b) connaître ses élèves, leur situation et leurs besoins;
+c) veiller à créer dans sa classe une atmosphère favorable à l'étude et à
 l'épanouissement personnel des élèves dont il ou elle est l'interlocuteur
 ou l'interlocutrice privilégié-e;
 d) prendre les mesures utiles avec les enseignants et enseignantes de
@@ -1661,8 +1691,15 @@ Art. 101 Gestion pédagogique et administrative
 D'autres tâches peuvent être confiées à des enseignants et enseignantes, notamment:
 a) l'élaboration des plans d'études cantonaux;
 b) la formation d'enseignants ou enseignantes stagiaires;
-c) la collaboration aux examens organisés par l'école ou la DICS;
+c) la collaboration aux examens organisés par l'école ou la DFAC;
 d) la coordination des échanges scolaires.
+
+34
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 7
 
 Financement des écoles (art. 66 à 69 LESS)
@@ -1675,13 +1712,6 @@ Art. 103 Ecolages et taxes d'inscription
 1
 Le montant et les modalités de perception des écolages et des taxes d'inscription sont fixés par des dispositions particulières arrêtées par le Conseil
 d'Etat.
-
-35
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
 Art. 104
 
 Taxes pour prestations particulières – Activités culturelles et
@@ -1704,34 +1734,33 @@ Le directeur ou la directrice et les enseignants et enseignantes veillent à lim
 pour les activités culturelles et sportives ainsi que les autres prestations particulières par des mesures de coordination ou de modération des objectifs.
 2
 Les directeurs et directrices prêtent attention aux difficultés financières auxquelles peuvent être confrontés certains élèves. Ils prennent toutes les mesures utiles pour y remédier discrètement, en collaboration avec les associations et services compétents.
-8 Ecoles privées (art. 70 à 72 LESS)
-Art. 108 Ouverture d'une école (art. 70 LESS)
-1
-Lors de l'annonce de l'ouverture d'une école privée, la DICS s'assure que les
-formations dispensées sont clairement définies et que les certificats délivrés
-correspondent à cette formation et ne prêtent pas à confusion avec d'autres
-certificats.
-Art. 109 Surveillance des écoles privées (art. 70 LESS)
-1
-Sauf circonstances exigeant une mesure immédiate, l'interdiction d'exploiter
-une école privée doit être précédée d'un avertissement.
 
-36
+35
 
 412.0.11
 
 Enseignement secondaire supérieur – R
 
+8 Ecoles privées (art. 70 à 72 LESS)
+Art. 108 Ouverture d'une école (art. 70 LESS)
+1
+Lors de l'annonce de l'ouverture d'une école privée, la DFAC s'assure que
+les formations dispensées sont clairement définies et que les certificats délivrés correspondent à cette formation et ne prêtent pas à confusion avec
+d'autres certificats.
+Art. 109 Surveillance des écoles privées (art. 70 LESS)
+1
+Sauf circonstances exigeant une mesure immédiate, l'interdiction d'exploiter
+une école privée doit être précédée d'un avertissement.
 Art. 110 Reconnaissance d'une voie de formation
 1
 Une voie de formation dispensée dans une école privée peut faire l'objet
-d'une reconnaissance par convention passée avec la DICS et approuvée par le
-Conseil d'Etat. Cette reconnaissance peut être indépendante de tout octroi de
-subvention.
+d'une reconnaissance par convention passée avec la DFAC et approuvée par
+le Conseil d'Etat. Cette reconnaissance peut être indépendante de tout octroi
+de subvention.
 Art. 111 Conditions et charges liées au subventionnement (art. 72 LESS)
 1
 Si une école privée obtient une subvention conformément à l'article 72
-LESS, une convention avec la DICS, approuvée par le Conseil d'Etat, doit
+LESS, une convention avec la DFAC, approuvée par le Conseil d'Etat, doit
 être établie. Celle-ci doit notamment régler les éléments suivants:
 a) l'offre de formation;
 b) le maintien et le développement de la qualité;
@@ -1744,7 +1773,14 @@ g) les modalités de la surveillance de l'Etat.
 9 Services de conseils (art. 73 à 75 LESS)
 Art. 112 Service de consultation psychologique
 1
-Le Service de consultation psychologique relève du Service sur le plan administratif; son fonctionnement interne est réglé par des dispositions particulières émises par la DICS.
+Le Service de consultation psychologique relève du Service sur le plan administratif; son fonctionnement interne est réglé par des dispositions particulières émises par la DFAC.
+
+36
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Art. 113 Médiation et travail social en milieu scolaire
 1
 La médiation et le travail social en milieu scolaire compte parmi les dispositifs dont les écoles peuvent bénéficier afin de développer et maintenir un climat scolaire de qualité.
@@ -1754,19 +1790,12 @@ rencontrant des difficultés relationnelles. Les personnes chargées du travail
 social encouragent l'intégration des élèves à l'école et soutiennent ainsi le
 mandat de formation et d'éducation de celle-ci.
 3
-Elles sont engagées par la DICS, sur le préavis du directeur ou de la direc trice à qui elles sont subordonnées.
+Elles sont engagées par la DFAC, sur le préavis du directeur ou de la directrice à qui elles sont subordonnées.
 4
 Leurs attributions sont définies dans un cahier des charges approuvé par la
-DICS.
-37
-
-412.0.11
-
-Enseignement secondaire supérieur – R
+DFAC.
 5
-
 Elles peuvent exercer leur mission dans une ou plusieurs écoles.
-
 10
 
 Voies de droit
@@ -1789,13 +1818,21 @@ l'énoncé des conclusions.
 2
 Le directeur ou la directrice demande aux enseignants et enseignantes ou
 aux proviseur-e-s de se déterminer par écrit et dans un bref délai sur la réclamation.
-3
+
+37
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
 Le directeur ou la directrice mène la procédure avec célérité. Il ou elle établit les faits sans être limité-e par le contenu de la réclamation; il ou elle entend l'élève concerné-e et ses parents s'il ou si elle est mineur-e ou lorsque les
 circonstances le justifient. Il ou elle tient un procès-verbal de l'ensemble des
 opérations de procédure.
 4
 La décision sur réclamation est rendue par écrit; elle est brièvement motivée. Lorsqu'elle donne entièrement satisfaction à l'auteur-e de la réclamation,
 le directeur ou la directrice peut, si aucune partie ne l'exige, renoncer à la motivation de sa décision ou ne donner les motifs qu'oralement.
+3
+
 Art. 116
 
 Réclamation et recours en matière d'utilisation par des tiers
@@ -1804,18 +1841,10 @@ de locaux scolaires
 Le refus d'autorisation et la facturation de la taxe d'utilisation peuvent, dans
 les trente jours, faire l'objet d'une réclamation du requérant ou de la requérante.
 2
-La réclamation est adressée à la DICS.
-
-38
-
-412.0.11
-
-Enseignement secondaire supérieur – R
-
-La décision de la DICS peut faire l'objet d'un recours au Tribunal cantonal,
-selon la procédure prévue par le code de procédure et de juridiction administrative.
+La réclamation est adressée à la DFAC.
 3
-
+La décision de la DFAC peut faire l'objet d'un recours au Tribunal cantonal,
+selon la procédure prévue par le code de procédure et de juridiction administrative.
 Art. 117
 
 Plainte des parents et des élèves (art. 81 LESS) – Autorités compétentes
@@ -1824,10 +1853,10 @@ L'autorité de plainte est:
 a) le directeur ou la directrice lorsque la plainte est portée contre les actes
 ou les omissions d'un enseignant ou d'une enseignante ou d'un ou d'une
 proviseur-e;
-b) la DICS lorsque la plainte est portée contre les actes ou les omissions
+b) la DFAC lorsque la plainte est portée contre les actes ou les omissions
 d'un directeur ou d'une directrice.
 2
-La DICS est l'autorité de recours contre la décision du directeur ou de la directrice qui déclare la plainte irrecevable ou mal fondée ou qui met des frais
+La DFAC est l'autorité de recours contre la décision du directeur ou de la directrice qui déclare la plainte irrecevable ou mal fondée ou qui met des frais
 de procédure à la charge du plaignant ou de la plaignante.
 Art. 118
 
@@ -1839,8 +1868,16 @@ La plainte est déposée par écrit, datée et signée, auprès de l'autorité c
 L'autorité de plainte établit les faits; elle demande à la personne visée par la
 plainte de se déterminer par écrit et dans un bref délai. Elle peut entendre
 l'élève concerné-e et, lorsque les circonstances le justifient, ses parents.
+
+38
+
+412.0.11
+
+Enseignement secondaire supérieur – R
 3
+
 La décision sur plainte est rendue par écrit; elle est brièvement motivée.
+
 Art. 119
 
 Plainte des parents et des élèves (art. 81 LESS) – Frais de procédure
@@ -1861,47 +1898,526 @@ Elément touché
 
 26.05.2021
 31.01.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
 Acte
 Art. 68 al. 3
+Art. 7 al. 4
+Art. 8 al. 2
+Art. 9 al. 2
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 20 al. 1
+Art. 22 al. 5
+Art. 26 al. 3
+Art. 27 al. 1
+Art. 27 al. 3
+Art. 30 al. 2
+Art. 33 al. 2
+Art. 35 al. 1
+Art. 42 al. 1
+Art. 45 al. 2
+Art. 46 al. 1
+Art. 52 al. 2
+Art. 52 al. 4
+Art. 53 al. 1, d)
+Art. 55 al. 1
+Art. 55 al. 3
+Art. 61 al. 2
+Art. 62 al. 2
+Art. 68 al. 2
+Art. 70 al. 2
+Art. 73 al. 4
+Art. 74 al. 5
+Art. 82 al. 1
+Art. 82 al. 2
+Art. 83 al. 2
+Art. 88 al. 3
+Art. 94 al. 1, d)
+Art. 95 al. 1, f)
+Art. 96 al. 3
+Art. 101 al. 1, c)
+Art. 108 al. 1
+Art. 110 al. 1
+Art. 111 al. 1
+Art. 112 al. 1
+Art. 113 al. 3
+Art. 113 al. 4
+Art. 116 al. 2
+Art. 116 al. 3
+Art. 117 al. 1, b)
+Art. 117 al. 2
 
 Type de
 modification
 acte de base
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+40
 
 Entrée en
 vigueur
 01.08.2021
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.08.2021
-01.01.2022
-
-Source (ROF depuis 2002)
-
 2021_056
 2022_010
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 
+412.0.11
+
+Enseignement secondaire supérieur – R
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 7 al. 4
+Art. 8 al. 2
+Art. 9 al. 2
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 12 al. 2
+Art. 12 al. 3
+Art. 20 al. 1
+Art. 22 al. 5
+Art. 26 al. 3
+Art. 27 al. 1
+Art. 27 al. 3
+Art. 30 al. 2
+Art. 33 al. 2
+Art. 35 al. 1
+Art. 42 al. 1
+Art. 45 al. 2
+Art. 46 al. 1
+Art. 52 al. 2
+Art. 52 al. 4
+Art. 53 al. 1, d)
+Art. 55 al. 1
+Art. 55 al. 3
+Art. 61 al. 2
+Art. 62 al. 2
+Art. 68 al. 2
 Art. 68 al. 3
+Art. 70 al. 2
+Art. 73 al. 4
+Art. 74 al. 5
+Art. 82 al. 1
+Art. 82 al. 2
+Art. 83 al. 2
+Art. 88 al. 3
+Art. 94 al. 1, d)
+Art. 95 al. 1, f)
+Art. 96 al. 3
+Art. 101 al. 1, c)
+Art. 108 al. 1
+Art. 110 al. 1
+Art. 111 al. 1
+Art. 112 al. 1
+Art. 113 al. 3
+Art. 113 al. 4
+Art. 116 al. 2
+Art. 116 al. 3
+Art. 117 al. 1, b)
+Art. 117 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Adoption
 26.05.2021
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 31.01.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
+04.03.2022
 
-40
+41
 
+Entrée en
+vigueur
+01.08.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Source (ROF depuis 2002)
 2021_056
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
 2022_010
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+2022_026
+
+412.0.11
+
+Enseignement secondaire supérieur – R
+
+42
