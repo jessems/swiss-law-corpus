@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.25"
 title: "Verordnung zur Annahme der Teilrevision der Abfallplanung (Kapitel «Deponien des Typs B»)"
 lang: "de"
-version: "2017-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.25/versions/5449/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.25/versions/7398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6668"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Annahme der Teilrevision der Abfallplanung (Kapitel «Deponien des Typs B»)
 
-vom 09.10.2017 (Fassung in Kraft getreten am 01.10.2017)
+vom 09.10.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug dieser Verordnung beauftragt.
+<sup>1</sup> Die Direkion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt wird mit dem Vollzug dieser Verordnung beauftragt.
 
 ###### Art. 3
 
@@ -60,9 +60,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.10.2017 | Erlass | Grunderlass | 01.10.2017 | 2017_081 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.10.2017 | 01.10.2017 | 2017_081 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
