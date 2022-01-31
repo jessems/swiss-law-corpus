@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.511"
 title: "Richtlinie SK über die Information und die Kommunikation"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/7106/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/8189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Directives CHA relatives à l'information et à la communication
 
 (DirInf)
 
-du 30.03.2015 (version entrée en vigueur le 01.01.2022)
+du 30.03.2015 (version entrée en vigueur le 01.02.2022)
 
 La Chancellerie d'Etat du canton de Fribourg
 
@@ -44,8 +44,8 @@ Adopte ce qui suit:
 
 <sup>2</sup> Sont toutefois réservés:
 
-- a) de manière générale, le statut d'indépendance de l'Autorité cantonale de la transparence, de la protection des données et de la médiation (art. 31 OInf);
-- b) pour les règles relatives aux sites Internet, les dérogations découlant de la situation particulière des entités qui ne sont pas soumises à l'obligation d'administrer leurs sites à l'aide du système de gestion de contenu de l'Etat (CMS) (art. 35 al. 2 OInf) ou qui ne sont pas soumises aux exigences relatives à l'identité visuelle (art. 3 al. 1 OIV).
+- a) de manière générale, le statut d'indépendance de l'Autorité cantonale de la transparence, de la protection des données et de la médiation (art. 31 OInf[^1]);
+- b) pour les règles relatives aux sites Internet, les dérogations découlant de la situation particulière des entités qui ne sont pas soumises à l'obligation d'administrer leurs sites à l'aide du système de gestion de contenu de l'Etat (CMS) (art. 35 al. 2 OInf[^2]) ou qui ne sont pas soumises aux exigences relatives à l'identité visuelle (art. 3 al. 1 OIV[^3]).
 
 ###### Art. 3 Champ d'application – Situations particulières
 
@@ -57,7 +57,7 @@ Adopte ce qui suit:
 
 ###### Art. 4 Aspects linguistiques
 
-<sup>1</sup> La langue de l'information est régie par les articles 2 et 3 OInf.
+<sup>1</sup> La langue de l'information est régie par les articles 2 et 3 OInf[^4].
 
 <sup>2</sup> Sont en outre applicables aux textes rédigés dans le contexte de l'information et de la communication de l'Etat:
 
@@ -66,20 +66,20 @@ Adopte ce qui suit:
 
 <sup>3</sup> Les règles particulières prévues à l'article 15 pour les communications aux médias sont cependant réservées.
 
-###### Art. 5 Identité visuelle (art. 4 al. 3 OInf)
+###### Art. 5 Identité visuelle (art. 4 al. 3 OInf[^5])
 
 <sup>1</sup> Le domaine de l'information du public est, en ce qui concerne aussi bien les sites Internet que les documents diffusés dans ce contexte sous forme imprimée ou sous forme électronique, soumis aux exigences de l'ordonnance relative à l'identité visuelle de l'Etat de Fribourg et de la charte graphique qui l'accompagne, dans les limites fixées par cette ordonnance.
 
-<sup>2</sup> Pour les dossiers issus de décisions du Conseil d'Etat, l'article 25 al. 2 OGSCE est en outre réservé.
+<sup>2</sup> Pour les dossiers issus de décisions du Conseil d'Etat, l'article 25 al. 2 OGSCE[^6] est en outre réservé.
 
-<sup>3</sup> Sous réserve de dispenses accordées par le Conseil d'Etat, les unités administratives qui ne sont pas soumises aux règles de l'ordonnance relative à l'identité visuelle de l'Etat de Fribourg sont tenues de mentionner, sur leur site et dans ces documents, leur appartenance à l'Etat de Fribourg (art. 3 al. 2 OIV).
+<sup>3</sup> Sous réserve de dispenses accordées par le Conseil d'Etat, les unités administratives qui ne sont pas soumises aux règles de l'ordonnance relative à l'identité visuelle de l'Etat de Fribourg sont tenues de mentionner, sur leur site et dans ces documents, leur appartenance à l'Etat de Fribourg (art. 3 al. 2 OIV[^7]).
 
 ###### Art. 6 Directives particulières
 
 <sup>1</sup> Sont réservées:
 
-- a) les directives prises par les Directions ou les établissements personnalisés en application de l'article 30 OInf;
-- b) les directives prises par la Direction de l'instruction publique, de la culture et du sport relatives aux sites Internet des écoles et à la publication de données personnelles sur ces sites;
+- a) les directives prises par les Directions ou les établissements personnalisés en application de l'article 30 OInf[^8];
+- b) les directives prises par la Direction de la formation et des affaires culturelles relatives aux sites Internet des écoles et à la publication de données personnelles sur ces sites;
 - c) les directives et règles particulières mentionnées aux articles 30 al. 2 et 35.
 
 # 2 Organisation
@@ -90,21 +90,21 @@ Adopte ce qui suit:
 
 <sup>2</sup> La Chancellerie assume également cette responsabilité pour les publications et le site Internet du Conseil d'Etat ainsi que pour les comptes ou profils de l'Etat sur les médias sociaux.
 
-###### Art. 8 Bureau de l'information (art. 6 OInf)
+###### Art. 8 Bureau de l'information (art. 6 OInf[^9])
 
 <sup>1</sup> En complément des tâches qui lui sont confiées par l'ordonnance relative à l'information sur les activités du Conseil d'Etat et de l'administration, le Bureau de l'information (ci-après: le BdI):
 
 - a) veille à la qualité de l'information émanant du Conseil d'Etat et de son administration, en assurant une certaine unité de doctrine en la matière;
 - b) veille à la coordination et à la cohérence de l'information fournie par l'administration;
-- c) tient l'agenda des conférences de presse en vue de sa soumission hebdomadaire au Conseil d'Etat (art. 14 al. 2 OInf et art. 25 al. 3 OGSCE) ainsi qu'un répertoire des remises de documents importants à la presse accréditée;
+- c) tient l'agenda des conférences de presse en vue de sa soumission hebdomadaire au Conseil d'Etat (art. 14 al. 2 OInf[^10] et art. 25 al. 3 OGSCE[^11]) ainsi qu'un répertoire des remises de documents importants à la presse accréditée;
 - d) établit quotidiennement une revue de presse générale des sujets et thèmes intéressants pour le canton, qu'il met à la disposition des membres du Conseil d'Etat et de l'administration cantonale;
-- e) collabore à la mise en place de cours de formation continue destinés aux collaborateurs et collaboratrices chargés de tâches d'information (art. 4 al. 2 OInf);
+- e) collabore à la mise en place de cours de formation continue destinés aux collaborateurs et collaboratrices chargés de tâches d'information (art. 4 al. 2 OInf[^12]);
 - f) assume, outre la gestion du site portail de l'Etat et du site du Conseil d'Etat, la gestion du site de la Chancellerie et celle du site consacré à l'identité visuelle de l'Etat;
 - g) fonctionne comme centre de compétence pour les médias sociaux;
 - h) renseigne les Directions et leurs unités administratives sur les problèmes relatifs à la publication d'images (art. 32ss);
 - i) suit l'évolution des projets de cyberadministration et se tient informé des avancées technologiques dans le domaine de l'information.
 
-###### Art. 9 Correspondants et correspondantes des Directions en matière d'information (art. 7 OInf)
+###### Art. 9 Correspondants et correspondantes des Directions en matière d'information (art. 7 OInf[^13])
 
 <sup>1</sup> En complément des tâches qui leur sont confiées par l'ordonnance relative à l'information sur les activités du Conseil d'Etat et de l'administration, les correspondants et correspondantes des Directions en matière d'information:
 
@@ -117,13 +117,13 @@ Adopte ce qui suit:
 
 ###### Art. 10 Compétences
 
-<sup>1</sup> La compétence pour fournir aux médias des informations sur les activités de l'administration est régie par les articles 26 et 27 OInf.
+<sup>1</sup> La compétence pour fournir aux médias des informations sur les activités de l'administration est régie par les articles 26 et 27 OInf[^14].
 
-<sup>2</sup> Les articles 22 et suivants OInf sont en outre applicables à l'information sur les intentions et décisions du Conseil d'Etat.
+<sup>2</sup> Les articles 22 et suivants OInf[^15] sont en outre applicables à l'information sur les intentions et décisions du Conseil d'Etat.
 
-###### Art. 11 Nature des informations (art. 27 OInf)
+###### Art. 11 Nature des informations (art. 27 OInf[^16])
 
-<sup>1</sup> Sont de nature politique au sens de l'article 27 al. 1 OInf les informations qui:
+<sup>1</sup> Sont de nature politique au sens de l'article 27 al. 1 OInf[^17] les informations qui:
 
 - a) portent sur des sujets présentant des variantes quant aux solutions à trouver ou suscitant l'expression d'avis divergents;
 - b) concernent des thèmes controversés ou des questions délicates de la vie cantonale;
@@ -131,15 +131,15 @@ Adopte ce qui suit:
 
 <sup>2</sup> Sont de nature technique ou administrative les informations purement factuelles ainsi que celles qui sont relatives aux modalités de la mesure décidée et qui ne demandent pas d'appréciation sur le fond du sujet.
 
-###### Art. 12 Moyens d'informer (art. 13ss OInf)
+###### Art. 12 Moyens d'informer (art. 13ss OInf[^18])
 
 <sup>1</sup> Les Directions et, le cas échéant, leurs unités administratives décident des moyens appropriés pour diffuser leurs informations, en fonction de l'importance qu'elles entendent leur donner.
 
-<sup>2</sup> L'organisation d'une conférence de presse par une unité administrative nécessite l'accord préalable de la Direction concernée. Cette obligation ne s'applique toutefois ni aux préfectures, ni aux unités qui en sont exemptées par leur Direction en application de l'article 30 al. 1 OInf.
+<sup>2</sup> L'organisation d'une conférence de presse par une unité administrative nécessite l'accord préalable de la Direction concernée. Cette obligation ne s'applique toutefois ni aux préfectures, ni aux unités qui en sont exemptées par leur Direction en application de l'article 30 al. 1 OInf[^19].
 
 <sup>3</sup> Les Directions et leurs unités administratives respectent les principes généraux qui gouvernent l'établissement d'un plan de communication, la rédaction d'un communiqué de presse et l'organisation d'une conférence de presse ou d'un point presse. Ces principes sont précisés en annexe (annexe 1).
 
-###### Art. 13 Diffusion des informations (art. 29 OInf) – En général
+###### Art. 13 Diffusion des informations (art. 29 OInf[^20]) – En général
 
 <sup>1</sup> Dans le respect du principe de célérité, le BdI veille à une diffusion régulière des informations, tenant compte à la fois du rythme de parution des médias fribourgeois et de la nécessité d'en assurer la meilleure visibilité possible.
 
@@ -147,7 +147,7 @@ Adopte ce qui suit:
 
 <sup>3</sup> Les réponses du Conseil d'Etat aux consultations fédérales sont publiées sur Internet et sont en principe remises aux médias sans explications complémentaires.
 
-###### Art. 14 Diffusion des informations (art. 29 OInf) – Par les unités administratives
+###### Art. 14 Diffusion des informations (art. 29 OInf[^21]) – Par les unités administratives
 
 <sup>1</sup> Les Directions communiquent au BdI la liste de leurs unités administratives qui diffusent elles-mêmes leurs informations auprès des médias.
 
@@ -155,7 +155,7 @@ Adopte ce qui suit:
 
 ###### Art. 15 Langues et traductions – Règles particulières
 
-<sup>1</sup> Lorsqu'ils font office de communication aux médias, les rapports explicatifs relatifs à des ordonnances du Conseil d'Etat doivent être établis et diffusés dans les deux langues officielles (art. 26 al. 2 OGSCE). Lorsqu'ils sont mis à disposition en tant que simples annexes à une communication, ils peuvent être diffusés uniquement dans leur langue originelle (art. 3 al. 1 OInf).
+<sup>1</sup> Lorsqu'ils font office de communication aux médias, les rapports explicatifs relatifs à des ordonnances du Conseil d'Etat doivent être établis et diffusés dans les deux langues officielles (art. 26 al. 2 OGSCE[^22]). Lorsqu'ils sont mis à disposition en tant que simples annexes à une communication, ils peuvent être diffusés uniquement dans leur langue originelle (art. 3 al. 1 OInf[^23]).
 
 <sup>2</sup> La traduction des communications destinées aux médias incombe à la Direction chargée du dossier, même lorsque la communication est finalement diffusée au nom du Conseil d'Etat.
 
@@ -165,7 +165,7 @@ Adopte ce qui suit:
 
 <sup>1</sup> La gestion des noms de domaines pour les sites de l'Etat incombe conjointement à la Chancellerie et au Service de l'informatique et des télécommunications.
 
-###### Art. 17 Système de gestion de contenu (art. 35 al. 1 OInf)
+###### Art. 17 Système de gestion de contenu (art. 35 al. 1 OInf[^24])
 
 <sup>1</sup> Le système informatique de gestion de contenu centralisé des sites de l'Etat (CMS) fournit les modèles nécessaires à la présentation des informations et contient une application spécifique destinée à la gestion des actualités.
 
@@ -233,7 +233,7 @@ Adopte ce qui suit:
 <sup>1</sup> Les sites créés par les unités administratives subordonnées font l'objet d'un double contrôle:
 
 - a) la Direction compétente effectue un contrôle du contenu matériel du site et délivre sur cette base une autorisation de publication préalable;
-- b) le BdI effectue le contrôle formel requis par l'article 35 al. 3 OInf et délivre sur cette base l'autorisation de publication définitive.
+- b) le BdI effectue le contrôle formel requis par l'article 35 al. 3 OInf[^25] et délivre sur cette base l'autorisation de publication définitive.
 
 <sup>2</sup> Pour les sites créés par les Directions et les unités administratives rattachées administrativement, seuls le contrôle formel par le BdI et l'autorisation de publication définitive qui l'accompagne sont requis.
 
@@ -258,7 +258,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> Le BdI assure la publication des actualités du Conseil d'Etat et de la Chancellerie. Il procède en outre au tri des autres actualités et coordonne leur diffusion sur les différents sites dont il assume la gestion.
 
-<sup>3</sup> La reprise, sur le site portail, des actualités transmises par le Secrétariat du Grand Conseil, le Conseil de la magistrature et le Tribunal cantonal est régie par l'article 32 al. 3 OInf.
+<sup>3</sup> La reprise, sur le site portail, des actualités transmises par le Secrétariat du Grand Conseil, le Conseil de la magistrature et le Tribunal cantonal est régie par l'article 32 al. 3 OInf[^26].
 
 ###### Art. 29 Site portail
 
@@ -275,7 +275,7 @@ Adopte ce qui suit:
 
 ###### Art. 30 Sites des Directions et des unités administratives
 
-<sup>1</sup> En complément du contenu minimal mentionné à l'article 33 al. 2 OInf, les Directions, la Chancellerie et les unités administratives doivent également publier sur leur site:
+<sup>1</sup> En complément du contenu minimal mentionné à l'article 33 al. 2 OInf[^27], les Directions, la Chancellerie et les unités administratives doivent également publier sur leur site:
 
 - a) une carte d'identité de la Direction ou de l'unité, les différents moyens de la contacter ainsi qu'un formulaire de contact doté des mesures de sécurité nécessaires;
 - b) une rubrique «actualités», accompagnée d'un lien vers les actualités du site portail;
@@ -306,7 +306,7 @@ Adopte ce qui suit:
 
 <sup>2</sup> L'organe public qui utilise des images dans sa communication veille au respect de la législation sur le droit d'auteur. Si nécessaire, il s'entend au préalable avec l'auteur-e sur l'utilisation de l'œuvre et l'étendue des droits cédés.
 
-<sup>3</sup> La publication d'images représentant des personnes identifiées ou identifiables constitue une communication de données personnelles au public, régie par les articles 11 et 12 LInf et par les dispositions qui suivent.
+<sup>3</sup> La publication d'images représentant des personnes identifiées ou identifiables constitue une communication de données personnelles au public, régie par les articles 11 et 12 LInf[^28] et par les dispositions qui suivent.
 
 ###### Art. 33 Consentement des personnes représentées – Accord préalable
 
@@ -363,9 +363,9 @@ Adopte ce qui suit:
 
 <sup>3</sup> En raison de leur caractère d'intérêt général, les présentes directives sont publiées dans le Recueil officiel fribourgeois, à l'exception de leurs annexes; celles-ci peuvent être consultées sur le site Internet de la Chancellerie ou auprès du Bureau de l'information.
 
-# A1 ANNEXE 1 – Plan de communication, communiqué de presse et conférence de presse – Principes généraux (art. 12 al. 3)[^1]
+# A1 ANNEXE 1 – Plan de communication, communiqué de presse et conférence de presse – Principes généraux (art. 12 al. 3)[^29]
 
-# A2 ANNEXE 2 – Sites Internet – Charte rédactionnelle (art. 20 al. 1)[^2]
+# A2 ANNEXE 2 – Sites Internet – Charte rédactionnelle (art. 20 al. 1)[^30]
 
 **Approbation**
 
@@ -379,6 +379,7 @@ Les présentes directives ont été approuvées par le Conseil d'Etat le 28.04.2
 |---|---|---|---|---|
 | 30.03.2015 | Acte | acte de base | 28.04.2015 | 2015_041 |
 | 31.01.2022 | Art. 2 al. 2, a) | modifié | 01.01.2022 | 2022_010 |
+| 18.02.2022 | Art. 6 al. 1, b) | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -386,6 +387,35 @@ Les présentes directives ont été approuvées par le Conseil d'Etat le 28.04.2
 |---|---|---|---|---|
 | Acte | acte de base | 30.03.2015 | 28.04.2015 | 2015_041 |
 | Art. 2 al. 2, a) | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 6 al. 1, b) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 
-[^1]: Conformément à l'article 39 al. 3 DirInf, cette annexe peut être consultée sur le site Internet de la Chancellerie d'Etat (www.fr.ch/cha) ou auprès du Bureau de l'information.
-[^2]: Conformément à l'article 39 al. 3 DirInf, cette annexe peut être consultée sur le site Internet de la Chancellerie d'Etat (www.fr.ch/cha) ou auprès du Bureau de l'information.
+[^1]: RSF 122.0.51
+[^2]: RSF 122.0.51
+[^3]: RSF 122.0.14
+[^4]: RSF 122.0.51
+[^5]: RSF 122.0.51
+[^6]: RSF 122.0.17
+[^7]: RSF 122.0.14
+[^8]: RSF 122.0.51
+[^9]: RSF 122.0.51
+[^10]: RSF 122.0.51
+[^11]: RSF 122.0.17
+[^12]: RSF 122.0.51
+[^13]: RSF 122.0.51
+[^14]: RSF 122.0.51
+[^15]: RSF 122.0.51
+[^16]: RSF 122.0.51
+[^17]: RSF 122.0.51
+[^18]: RSF 122.0.51
+[^19]: RSF 122.0.51
+[^20]: RSF 122.0.51
+[^21]: RSF 122.0.51
+[^22]: RSF 122.0.17
+[^23]: RSF 122.0.51
+[^24]: RSF 122.0.51
+[^25]: RSF 122.0.51
+[^26]: RSF 122.0.51
+[^27]: RSF 122.0.51
+[^28]: RSF 17.5
+[^29]: Conformément à l'article 39 al. 3 DirInf, cette annexe peut être consultée sur le site Internet de la Chancellerie d'Etat (www.fr.ch/cha) ou auprès du Bureau de l'information.
+[^30]: Conformément à l'article 39 al. 3 DirInf, cette annexe peut être consultée sur le site Internet de la Chancellerie d'Etat (www.fr.ch/cha) ou auprès du Bureau de l'information.
