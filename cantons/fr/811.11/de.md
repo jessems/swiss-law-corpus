@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/7038/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/7400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Bodenschutz
 
-vom 20.08.2002 (Fassung in Kraft getreten am 01.01.2022)
+vom 20.08.2002 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsorgane für die Bestimmungen über den Bodenschutz sind:
 
-- a) die Raumplanungs-, Umwelt- und Baudirektion;
+- a) die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt;
 - b) die Direktion der Institutionen und der Land- und Forstwirtschaft;
 - c) das Amt für Umwelt;
 - d) …
@@ -50,9 +50,9 @@ beschliesst:
 
 <sup>3</sup> Nicht landwirtschaftliche Böden sind Böden in einer Bauzone, die nicht landwirtschaftlich genutzt werden.
 
-###### Art. 3 Zuständigkeiten der Raumplanungs-, Umwelt- und Baudirektion
+###### Art. 3 Zuständigkeiten der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
 
-<sup>1</sup> Bei chemischen Belastungen von landwirtschaftlichen und nicht landwirtschaftlichen Böden, die nicht auf die landwirtschaftliche Nutzung zurückzuführen sind, trifft die Raumplanungs-, Umwelt- und Baudirektion die Entscheide gemäss Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel 10 VBBo.
+<sup>1</sup> Bei chemischen Belastungen von landwirtschaftlichen und nicht landwirtschaftlichen Böden, die nicht auf die landwirtschaftliche Nutzung zurückzuführen sind, trifft die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt die Entscheide gemäss Artikel 8 Abs. 3 und 4, Artikel 9 Abs. 2 und Artikel 10 VBBo.
 
 <sup>2</sup> Sie kann bestimmte Entscheide für die in Absatz 1 genannten Fälle dem Amt für Umwelt delegieren.
 
@@ -151,6 +151,9 @@ beschliesst:
 | 14.12.2021 | Art. 7 Abs. 5 | eingefügt | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 7 Abs. 6 | eingefügt | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 11 Abs. 1 | geändert | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 1 Abs. 1, a) | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 | Titel geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -160,10 +163,13 @@ beschliesst:
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 Abs. 1, a) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 1 Abs. 1, d) | aufgehoben | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 1 Abs. 1, e) | geändert | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 1 Abs. 1, f) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | Titel geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 3 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 4 Abs. 2 | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |

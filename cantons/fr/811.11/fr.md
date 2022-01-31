@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "811.11"
 title: "Verordnung über den Bodenschutz"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/7038/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/811.11/versions/7400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5943"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la protection des sols
 
-du 20.08.2002 (version entrée en vigueur le 01.01.2022)
+du 20.08.2002 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 <sup>1</sup> Les organes d'exécution des dispositions relatives à la protection des sols sont:
 
-- a) la Direction de l'aménagement, de l'environnement et des constructions;
+- a) la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement;
 - b) la Direction des institutions, de l'agriculture et des forêts;
 - c) le Service de l'environnement (SEn);
 - d) …
@@ -50,9 +50,9 @@ Arrête:
 
 <sup>3</sup> On entend par sols non agricoles les sols en zone à bâtir qui ne sont pas exploités par l'agriculture.
 
-###### Art. 3 Compétence de la Direction de l'aménagement, de l'environnement et des constructions
+###### Art. 3 Compétence de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions prend les décisions prévues à l'article 8 al. 3 et 4, à l'article 9 al. 2 et à l'article 10 OSol pour les sols non agricoles et pour les sols agricoles lors d'atteintes chimiques d'origine extérieure à l'agriculture.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement prend les décisions prévues à l'article 8 al. 3 et 4, à l'article 9 al. 2 et à l'article 10 OSol pour les sols non agricoles et pour les sols agricoles lors d'atteintes chimiques d'origine extérieure à l'agriculture.
 
 <sup>2</sup> Elle peut déléguer certaines décisions au SEn pour les cas cités à l'alinéa 1.
 
@@ -151,6 +151,9 @@ Arrête:
 | 14.12.2021 | Art. 7 al. 5 | introduit | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 7 al. 6 | introduit | 01.01.2022 | 2021_186 |
 | 14.12.2021 | Art. 11 al. 1 | modifié | 01.01.2022 | 2021_186 |
+| 01.04.2022 | Art. 1 al. 1, a) | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 | titre modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -160,10 +163,13 @@ Arrête:
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 1 | modifié | 27.03.2007 | 01.03.2007 | 2007_044 |
+| Art. 1 al. 1, a) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 1 al. 1, d) | abrogé | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 1 al. 1, e) | modifié | 14.12.2021 | 01.01.2022 | 2021_186 |
 | Art. 1 al. 1, f) | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | titre modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 3 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 4 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
