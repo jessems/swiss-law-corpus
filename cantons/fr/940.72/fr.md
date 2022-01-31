@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.72"
 title: "Beschluss betreffend die Kollekten"
 lang: "fr"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.72/versions/6334/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.72/versions/7458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté relatif aux collectes
 
-du 20.09.1946 (version entrée en vigueur le 01.01.2013)
+du 20.09.1946 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -133,7 +133,7 @@ Arrête:
 
 ###### Art. 12 Collaboration d'enfants
 
-<sup>1</sup> Celui qui, pour une vente de petites fleurs ou d'objets analogues, a recours à la collaboration d'enfants en âge de scolarité, doit en demander l'autorisation à la Direction de l'instruction publique, de la culture et du sport. La participation de fillettes avant l'âge de 12 ans n'est pas autorisée.
+<sup>1</sup> Celui qui, pour une vente de petites fleurs ou d'objets analogues, a recours à la collaboration d'enfants en âge de scolarité, doit en demander l'autorisation à la Direction de la formation et des affaires culturelles. La participation de fillettes avant l'âge de 12 ans n'est pas autorisée.
 
 <sup>2</sup> Si la vente n'a lieu que dans la commune, c'est la commission scolaire qui donne son approbation.
 
@@ -175,6 +175,7 @@ BL/AGS 1946 f 59 / d 60
 | 08.04.2003 | Art. 10 | modifié | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 11 | modifié | 01.01.2003 | 2003_054 |
 | 18.12.2012 | Art. 10 | modifié | 01.01.2013 | 2012_129 |
+| 08.04.2022 | Art. 12 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
@@ -191,4 +192,5 @@ BL/AGS 1946 f 59 / d 60
 | Art. 10 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
 | Art. 11 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 12 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 12 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 13 | modifié | 03.12.1991 | 01.01.1992 | BL/AGS 1991 f 753 / d 767 |
