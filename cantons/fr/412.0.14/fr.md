@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.14"
 title: "Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen"
 lang: "fr"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/5166/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/7290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6497"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant la passerelle de la maturité professionnelle ou spécialisée aux hautes écoles universitaires
 
-du 13.12.2011 (version entrée en vigueur le 01.08.2017)
+du 13.12.2011 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 <sup>1</sup> La formation passerelle dure un an et s'adresse aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse. Elle se conclut par des examens dans chacune de ces disciplines. Un certificat est décerné en cas de succès, qui donne accès aux hautes écoles universitaires.
 
-<sup>2</sup> L'organisation des cours et de l'examen complémentaire est placée sous la responsabilité de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>2</sup> L'organisation des cours et de l'examen complémentaire est placée sous la responsabilité de la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 ###### Art. 3 But
 
@@ -215,7 +215,7 @@ Arrête:
 
 <sup>1</sup> Le certificat porte les indications suivantes:
 
-- a) la dénomination du canton, soit la mention: «Direction de l'instruction publique, de la culture et du sport du canton de Fribourg»;
+- a) la dénomination du canton, soit la mention: «Direction de la formation et des affaires culturelles du canton de Fribourg»;
 - b) la dénomination de l'école, soit «Collège Saint-Michel»;
 - c) les données personnelles de la personne certifiée, soit ses nom, prénom, date de naissance et lieu d'origine;
 - d) la mention indiquant que l'examen complémentaire a été «organisé conformément à l'ordonnance du 2 février 2011 du Conseil fédéral et au règlement du 17 mars 2011 de la CDIP sur l'examen complémentaire permettant aux titulaires d'un certificat fédéral de maturité professionnelle ou d'un certificat de maturité spécialisée reconnu au niveau suisse d'être admis aux hautes écoles universitaires»;
@@ -309,6 +309,8 @@ Arrête:
 | 13.06.2017 | Art. 3 | modifié | 01.08.2017 | 2017_046 |
 | 13.06.2017 | Art. 6 | modifié | 01.08.2017 | 2017_046 |
 | 13.06.2017 | Art. 29 | modifié | 01.08.2017 | 2017_046 |
+| 04.03.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 29 al. 1, a) | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -319,6 +321,8 @@ Arrête:
 | Préambule | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 1 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 2 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
+| Art. 2 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 6 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 29 | modifié | 13.06.2017 | 01.08.2017 | 2017_046 |
+| Art. 29 al. 1, a) | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
