@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.65"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus im Bereich der Medien"
 lang: "fr"
-version: "2021-03-09"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/6788/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.65/versions/7415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32560"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (MEM COVID-19)
 
-du 05.05.2020 (version entrée en vigueur le 09.03.2021)
+du 05.05.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -105,14 +105,14 @@ Arrête:
 
 <sup>1</sup> Les modalités de dépôt et de traitement des demandes d'aide en vertu de l'article 3 al. 1 et 2 de la présente ordonnance sont les suivantes:
 
-- a) Dépôt: la demande d'aide est adressée au Secrétariat général de la Direction de l'économie et de l'emploi (SG-DEE), dûment motivée, sur la base des pertes constatées durant le trimestre précédant la demande.
-- b) Obligation de renseigner: le SG-DEE est autorisé à exiger du requérant qu'il lui fournisse, dans des délais raisonnables, les compléments et/ou clarifications nécessaires au traitement de la demande. Si le requérant ne fournit pas les renseignements demandés dans le délai imparti, il est présumé retirer sa demande.
+- a) Dépôt: la demande d'aide est adressée au Secrétariat général de la Direction de l'économie, de l'emploi et de la formation professionnelle (SG-DEEF), dûment motivée, sur la base des pertes constatées durant le trimestre précédant la demande.
+- b) Obligation de renseigner: le SG-DEEF est autorisé à exiger du requérant qu'il lui fournisse, dans des délais raisonnables, les compléments et/ou clarifications nécessaires au traitement de la demande. Si le requérant ne fournit pas les renseignements demandés dans le délai imparti, il est présumé retirer sa demande.
 - c) Réserve: pour les titres faisant état de difficultés structurelles avant la crise due au COVID-19, un examen approfondi de la demande est réservé.
-- d) Décision: la Direction de l'économie et de l'emploi (DEE) statue par voie de décision; la décision n'est pas sujette à recours.
+- d) Décision: la Direction de l'économie, de l'emploi et de la formation professionnelle (DEEF) statue par voie de décision; la décision n'est pas sujette à recours.
 
-<sup>3</sup> Pour l'octroi des aides au sens de l'article 3 al. 2 let. c ch. 3 de la présente ordonnance, la compétence financière du Directeur EE est augmentée à 50'000 francs.
+<sup>3</sup> Pour l'octroi des aides au sens de l'article 3 al. 2 let. c ch. 3 de la présente ordonnance, la compétence financière du Directeur EEF est augmentée à 50'000 francs.
 
-<sup>4</sup> En remplissant la formule de demande, les requérants autorisent le SG-DEE à échanger toutes les données contenues dans leurs demandes avec d'autres autorités publiques (fédérales, cantonales et communales) qu'ils délient de leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces données.
+<sup>4</sup> En remplissant la formule de demande, les requérants autorisent le SG-DEEF à échanger toutes les données contenues dans leurs demandes avec d'autres autorités publiques (fédérales, cantonales et communales) qu'ils délient de leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces données.
 
 ###### Art. 4a Prolongation de la contribution à fonds perdu
 
@@ -154,12 +154,22 @@ Arrête:
 | 01.09.2020 | Art. 6 | introduit | 11.09.2020 | 2020_106 |
 | 09.03.2021 | Art. 4a | introduit | 09.03.2021 | 2021_032 |
 | 09.03.2021 | Art. 6 al. 3 | introduit | 09.03.2021 | 2021_032 |
+| 01.04.2022 | Art. 4 al. 1, a) | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 al. 1, b) | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 al. 1, d) | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 al. 3 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 4 al. 4 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.05.2020 | 08.05.2020 | 2020_051 |
+| Art. 4 al. 1, a) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 al. 1, b) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 al. 1, d) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 4 al. 4 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 4a | introduit | 09.03.2021 | 09.03.2021 | 2021_032 |
 | Art. 6 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
 | Art. 6 al. 3 | introduit | 09.03.2021 | 09.03.2021 | 2021_032 |
