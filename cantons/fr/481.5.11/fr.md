@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.5.11"
 title: "Reglement des Museums für Kunst und Geschichte"
 lang: "fr"
-version: "2014-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.11/versions/6265/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.11/versions/8581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4874"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant le Musée d'art et d'histoire
 
-du 02.02.1993 (version entrée en vigueur le 01.10.2014)
+du 02.02.1993 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -35,7 +35,7 @@ Arrête:
 
 <sup>3</sup> Il prépare les affaires à traiter par la commission.
 
-<sup>4</sup> Le directeur est engagé par la Direction de l'instruction publique, de la culture et du sport (ci-après: la DICS) et est subordonné au Service de la culture.
+<sup>4</sup> Le directeur est engagé par la Direction de la formation et des affaires culturelles (ci-après: la DFAC) et est subordonné au Service de la culture.
 
 ###### Art. 2 Commission – Composition
 
@@ -64,7 +64,7 @@ Arrête:
 
 ###### Art. 4 Commission – Séances
 
-<sup>1</sup> La commission se réunit au moins deux fois par an et aussi souvent que le président l'estime nécessaire. Elle doit être en outre convoquée à la demande de la DICS ou de trois membres.
+<sup>1</sup> La commission se réunit au moins deux fois par an et aussi souvent que le président l'estime nécessaire. Elle doit être en outre convoquée à la demande de la DFAC ou de trois membres.
 
 <sup>2</sup> Elle ne peut prendre de décision que si la majorité de ses membres est présente.
 
@@ -74,7 +74,7 @@ Arrête:
 
 ###### Art. 5 Commission – Bureau
 
-<sup>1</sup> Le bureau de la commission est formé du président, du vice-président et d'un autre membre de la commission désigné par celle-ci. Le directeur du Musée et le représentant de la DICS peuvent assister aux séances avec voix consultative.
+<sup>1</sup> Le bureau de la commission est formé du président, du vice-président et d'un autre membre de la commission désigné par celle-ci. Le directeur du Musée et le représentant de la DFAC peuvent assister aux séances avec voix consultative.
 
 <sup>2</sup> Le bureau examine préalablement les affaires à traiter par la commission et lui fait des propositions.
 
@@ -86,7 +86,7 @@ Arrête:
 
 <sup>2</sup> Il en assure l'entretien, la restauration, la conservation et la mise en valeur.
 
-<sup>3</sup> Il émet des directives, soumises à l'approbation de la DICS, sur la sécurité des biens mobiliers déposés ailleurs qu'au Musée.
+<sup>3</sup> Il émet des directives, soumises à l'approbation de la DFAC, sur la sécurité des biens mobiliers déposés ailleurs qu'au Musée.
 
 ###### Art. 7 Restrictions à l'accès aux collections
 
@@ -100,19 +100,19 @@ Arrête:
 
 ###### Art. 9 Organes de décision
 
-<sup>1</sup> La DICS décide de tout échange ou aliénation d'un bien culturel appartenant aux collections du Musée.
+<sup>1</sup> La DFAC décide de tout échange ou aliénation d'un bien culturel appartenant aux collections du Musée.
 
 <sup>2</sup> Le directeur décide de tout prêt ou dépôt d'un bien culturel appartenant aux collections du Musée.
 
 <sup>3</sup> Le contrat indique les charges et conditions qui sont liées au prêt, au dépôt ou à l'échange.
 
-<sup>4</sup> La DICS et le directeur peuvent restreindre ou refuser de telles transactions pour des motifs tirés de la protection du patrimoine culturel, de la protection de la personnalité, de la volonté des déposants ou de la gestion de l'institution.
+<sup>4</sup> La DFAC et le directeur peuvent restreindre ou refuser de telles transactions pour des motifs tirés de la protection du patrimoine culturel, de la protection de la personnalité, de la volonté des déposants ou de la gestion de l'institution.
 
 # 4 Expositions et autres manifestations
 
 ###### Art. 10 Expositions – Heures d'ouverture
 
-<sup>1</sup> Les expositions sont accessibles au public durant les heures d'ouverture fixées par la DICS, sur la proposition du directeur.
+<sup>1</sup> Les expositions sont accessibles au public durant les heures d'ouverture fixées par la DFAC, sur la proposition du directeur.
 
 <sup>2</sup> Le directeur peut autoriser, sur demande, des visites en dehors des heures d'ouverture, en particulier pour les écoles ou les groupes.
 
@@ -143,19 +143,19 @@ Arrête:
 
 <sup>1</sup> Le Fonds est alimenté par:
 
-- a) les legs, dons, et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi sur les impôts cantonaux;
+- a) les legs, dons, et les libéralités consenties en sa faveur en vertu de l'article 36 let. m de la loi sur les impôts cantonaux directs[^1];
 - b) le produit de la fortune du Fonds;
 - c) toutes les autres ressources qui peuvent lui être affectées.
 
-<sup>2</sup> Le Fonds peut recevoir, sous réserve de l'accord de la DICS, des libéralités dont l'affectation est proposée par le donateur.
+<sup>2</sup> Le Fonds peut recevoir, sous réserve de l'accord de la DFAC, des libéralités dont l'affectation est proposée par le donateur.
 
 ###### Art. 15 Fonctionnement
 
-<sup>1</sup> La DICS décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 30'000 francs relève du Conseil d'Etat.
+<sup>1</sup> La DFAC décide de l'utilisation du Fonds. L'attribution d'un montant supérieur à 30'000 francs relève du Conseil d'Etat.
 
 ###### Art. 16 Gestion
 
-<sup>1</sup> Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles.
+<sup>1</sup> Le Fonds est administré par la commission instituée à l'article 18 du règlement du 10 décembre 2007 sur les affaires culturelles[^2].
 
 # 6 Dispositions finales
 
@@ -186,6 +186,15 @@ BL/AGS 1993 f 102 / d 102
 | 04.02.2003 | Art. 14 | modifié | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 15 | modifié | 01.01.2003 | 2003_029 |
 | 30.09.2014 | Art. 16 | modifié | 01.10.2014 | 2014_074 |
+| 04.03.2022 | Art. 1 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 6 al. 3 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 9 al. 4 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 10 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 14 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 15 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -193,12 +202,24 @@ BL/AGS 1993 f 102 / d 102
 |---|---|---|---|---|
 | Acte | acte de base | 02.02.1993 | 01.01.1993 | BL/AGS 1993 f 102 / d 102 |
 | Art. 1 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 4 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 5 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 5 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 6 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 9 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 9 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 9 al. 4 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 10 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 10 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 14 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 14 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 15 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 15 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 16 | modifié | 30.09.2014 | 01.10.2014 | 2014_074 |
+
+[^1]: RSF 631.1
+[^2]: RSF 480.11
