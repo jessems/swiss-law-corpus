@@ -3,719 +3,220 @@ jurisdiction: "AI"
 number: "814.010"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/5466/de"
+version: "2022-02-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.010/versions/2071/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1457"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 814.010
 
-Verordnung zum Einführungsgesetz zum
-Bundesgesetz über den Umweltschutz *
+Verordnung zum Einführungsgesetz zum Bundesgesetz über den Umweltschutz \*
+
 (VEG USG)
-vom 25. Oktober 1993 (Stand 1. Januar 2011)
+
+vom 25.10.1993 (Stand 01.02.2022)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf Art. 28 des Einführungsgesetzes zum Bundesgesetz über den
-Umweltschutz vom 25. April 1993 (EG USG), *
+
+gestützt auf Art. 28 des Einführungsgesetzes zum Bundesgesetz über den Umweltschutz vom 25. April 1993 (EG USG), \*
+
 beschliesst:
 
-l. Behörden
-Art. 1
+# l. Behörden
 
-Standeskommission
+###### Art. 1 Standeskommission
 
-Die Standeskommission hat die Aufsicht über den Vollzug der Umweltschutzgesetzgebung.
-1
+<sup>1</sup> Die Standeskommission hat die Aufsicht über den Vollzug der Umweltschutzgesetzgebung.
 
-Sie regelt den Zuständigkeitsbereich und die Zusammenarbeit der Departemente näher und legt das Pflichtenheft der Fachstelle fest.
-2
+<sup>2</sup> Sie regelt den Zuständigkeitsbereich und die Zusammenarbeit der Departemente näher und legt das Pflichtenheft der Fachstelle fest.
 
-Art. 2
+###### Art. 2 Departement
 
-Departement
+<sup>1</sup> Das Departement vollzieht die ihm durch Gesetz oder Verordnung zugewiesenen Aufgaben.
 
-Das Departement vollzieht die ihm durch Gesetz oder Verordnung zugewiesenen Aufgaben.
-1
+<sup>2</sup> Es kann für den Vollzug der zugewiesenen Aufgaben Weisungen und Richtlinien erlassen. \*
 
-Es kann für den Vollzug der zugewiesenen Aufgaben Weisungen und
-Richtlinien erlassen. *
-2
+###### Art. 3 \* Bezirke
 
-Art. 3 *
+<sup>1</sup> Der Bezirksrat vollzieht die dem Bezirk durch Gesetz und Ausführungserlasse übertragenen Aufgaben.
 
-Bezirke
+# II. Übertragung von Vollzugsaufgaben
 
-Der Bezirksrat vollzieht die dem Bezirk durch Gesetz und Ausführungserlasse übertragenen Aufgaben.
-1
+###### Art. 4 \* …
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 5 Vollzug durch Dritte
 
-814.010
+<sup>1</sup> Werden Vollzugsaufgaben dauernd an andere öffentlich-rechtliche Körperschaften oder Private übertragen, ist dies von der Behörde vertraglich zu regeln. Im Vertrag sind namentlich die übertragenen Befugnisse sowie die Abgeltung von Kosten festzulegen.
 
-Kanton Appenzell Innerrhoden
+<sup>2</sup> Der Vertrag bedarf der Zustimmung durch die Standeskommission.
 
-II. Übertragung von Vollzugsaufgaben
-Art. 4 *
+# III. Beiträge des Kantons
 
-…
+###### Art. 6 Auslösung von Bundesbeiträgen
 
-Art. 5
+<sup>1</sup> Sind Bundesbeiträge an Massnahmen des Umweltschutzes an die Leistung eines Kantonsbeitrages geknüpft, übernimmt der Kanton den zur Leistung des maximalen Bundesbeitrages erforderlichen Anteil.
 
-Vollzug durch Dritte
+###### Art. 7 Übrige Beiträge
 
-Werden Vollzugsaufgaben dauernd an andere öffentlich-rechtliche Körperschaften oder Private übertragen, ist dies von der Behörde vertraglich zu regeln. Im Vertrag sind namentlich die übertragenen Befugnisse sowie die Abgeltung von Kosten festzulegen.
-1
+<sup>1</sup> Im Rahmen der ordentlichen Finanzkompetenzen kann der Kanton mit Beiträgen bis zu einem Drittel der Gesamtkosten insbesonders unterstützen:
 
-2
+- a) Massnahmen von Privaten, die ein umweltgerechtes Verhalten der Bevölkerung zum Ziele haben;
+- b) Entwicklung und Einführung neuer Technologien durch Private, die zur Entlastung der Umwelt führen.
 
-Der Vertrag bedarf der Zustimmung durch die Standeskommission.
+<sup>2</sup> Die interessierten Bezirke können zur Leistung eines gleich hohen Beitrages verpflichtet werden. Die Standeskommission entscheidet über die Beitragspflicht des Bezirkes und legt den Beitragssatz fest. Dabei werden das Interesse der Bezirke an der beitragsauslösenden Massnahme und die Finanzkraft der Bezirke berücksichtigt. \*
 
-III. Beiträge des Kantons
-Art. 6
+<sup>3</sup> Beitragsgesuche sind der Standeskommission schriftlich und mit den erforderlichen Unterlagen einzureichen.
 
-Auslösung von Bundesbeiträgen
+# IV. Verfahren bei der Umweltverträglichkeitsprüfung
 
-Sind Bundesbeiträge an Massnahmen des Umweltschutzes an die Leistung eines Kantonsbeitrages geknüpft, übernimmt der Kanton den zur Leistung des maximalen Bundesbeitrages erforderlichen Anteil.
-1
+###### Art. 8 Voruntersuchung und Pflichtenheft
 
-Art. 7
+<sup>1</sup> Der Gesuchsteller[^1] klärt nach den Anweisungen des Amtes für Umweltschutz (nachfolgend Amt genannt) in einer Voruntersuchung ab, welche Auswirkungen seiner Anlage die Umwelt voraussichtlich belasten. \*
 
-Übrige Beiträge
+<sup>2</sup> Sind erhebliche Auswirkungen auf die Umwelt zu erwarten, legt der Gesuchsteller dem Amt ein Pflichtenheft für die Erstellung des Berichtes zur Umweltverträglichkeit vor. Das Amt berät den Gesuchsteller bei der Erarbeitung des Pflichtenheftes und nimmt zu diesem Stellung.
 
-Im Rahmen der ordentlichen Finanzkompetenzen kann der Kanton mit Beiträgen bis zu einem Drittel der Gesamtkosten insbesonders unterstützen:
-1
+###### Art. 9 Einreichen des Berichtes
 
-a)
-b)
+<sup>1</sup> Wenn dem Amt das Pflichtenheft vorliegt, legt es fest, zu welchem Zeitpunkt und durch welche Behörde der Bericht öffentlich aufzulegen ist.
 
-Massnahmen von Privaten, die ein umweltgerechtes Verhalten der
-Bevölkerung zum Ziele haben;
-Entwicklung und Einführung neuer Technologien durch Private, die
-zur Entlastung der Umwelt führen.
+# V. Abfallbewirtschaftung
 
-Die interessierten Bezirke können zur Leistung eines gleich hohen Beitrages verpflichtet werden. Die Standeskommission entscheidet über die Beitragspflicht des Bezirkes und legt den Beitragssatz fest. Dabei werden das
-Interesse der Bezirke an der beitragsauslösenden Massnahme und die Finanzkraft der Bezirke berücksichtigt. *
-2
+###### Art. 10 Siedlungsabfälle
 
-Beitragsgesuche sind der Standeskommission schriftlich und mit den erforderlichen Unterlagen einzureichen.
-3
+<sup>1</sup> Siedlungsabfälle sind die aus Haushalten stammenden Abfälle sowie andere Abfälle in vergleichbarer Zusammensetzung und Menge.
 
-2
+<sup>2</sup> Es fallen darunter namentlich:
 
-Kanton Appenzell Innerrhoden
+- a) Hauskehricht inkl. Küchen- und Gartenabfälle;
+- b) sperrige Abfälle (Haushalt-Sperrgut);
+- c) mit dem Hauskehricht oder dem Haushaltsperrgut vergleichbare Abfälle aus Landwirtschafts-, Gewerbe-, Industrie- und Dienstleistungsbetrieben.
 
-814.010
+###### Art. 10<sup>bis</sup> \* Abfallentsorgung
 
-IV. Verfahren bei der Umweltverträglichkeitsprüfung
-Art. 8
+<sup>1</sup> Zur Entsorgung von Siedlungsabfällen kann der Kanton ein flächendeckendes Netz von Unterfluranlagen erstellen.
 
-Voruntersuchung und Pflichtenheft
+<sup>2</sup> Bereits erstellte private Anlagen, welche in das flächendeckende Netz von Unterfluranlagen passen, können vom Kanton mit dem Einverständnis der bisherigen Eigentümerschaft übernommen werden. Die Standeskommission regelt das Erforderliche für die Übernahme.
 
-Der Gesuchsteller1) klärt nach den Anweisungen des Amtes für Umweltschutz (nachfolgend Amt genannt) in einer Voruntersuchung ab, welche
-Auswirkungen seiner Anlage die Umwelt voraussichtlich belasten. *
-1
+<sup>3</sup> Das Recht, Unterfluranlagen auf einem Grundstück zu erstellen, ist grundbuchlich zu sichern.
 
-Sind erhebliche Auswirkungen auf die Umwelt zu erwarten, legt der Gesuchsteller dem Amt ein Pflichtenheft für die Erstellung des Berichtes zur
-Umweltverträglichkeit vor. Das Amt berät den Gesuchsteller bei der Erarbeitung des Pflichtenheftes und nimmt zu diesem Stellung.
-2
+<sup>4</sup> Die Beanspruchung von fremdem Boden wird entschädigt.
 
-Art. 9
+###### Art. 11 \* Tierische Nebenprodukte
 
-Einreichen des Berichtes
+<sup>1</sup> Die Entsorgung tierischer Nebenprodukte richtet sich nach den Bestimmungen der Verordnung über die Entsorgung von tierischen Nebenprodukten vom 23. Juni 2004 (VTNP) und den Vorschriften der kantonalen Tierseuchenverordnung.
 
-Wenn dem Amt das Pflichtenheft vorliegt, legt es fest, zu welchem Zeitpunkt und durch welche Behörde der Bericht öffentlich aufzulegen ist.
-1
+###### Art. 12 \* Abfallgebühren
 
-V. Abfallbewirtschaftung
-Art. 10
+<sup>1</sup> Die Standeskommission legt die Abfallgebühren fest. \*
 
-Siedlungsabfälle
+<sup>2</sup> Bei der Bewilligung von Abfallanlagen kann zur Auflage gemacht werden, dass die Gebührentarife der Standeskommission zur Genehmigung vorgelegt werden müssen.
 
-Siedlungsabfälle sind die aus Haushalten stammenden Abfälle sowie andere Abfälle in vergleichbarer Zusammensetzung und Menge.
-1
+###### Art. 13 Bemessungsgrundsatz
 
-2
+<sup>1</sup> Abfallgebühren sind nach dem Kostendeckungs- und dem Verursacherprinzip festzulegen.
 
-Es fallen darunter namentlich:
+###### Art. 14 Kostendeckungsprinzip
 
-a)
-b)
-c)
+<sup>1</sup> Abfallgebühren sind so festzulegen, dass sie die gesamten Aufwendungen für Betrieb und Unterhalt der Sammeldienste sowie der Anlagen und Einrichtungen für die Behandlung und Entsorgung der Abfälle decken und die Verzinsung und Abschreibung des Anlagekapitals ermöglichen.
 
-Hauskehricht inkl. Küchen- und Gartenabfälle;
-sperrige Abfälle (Haushalt-Sperrgut);
-mit dem Hauskehricht oder dem Haushaltsperrgut vergleichbare Abfälle aus Landwirtschafts-, Gewerbe-, Industrie- und Dienstleistungsbetrieben.
+<sup>2</sup> Abweichungen vom Kostendeckungsprinzip können vorgesehen werden, wenn dadurch die sinnvolle Verwertung von Abfällen gefördert werden kann oder die volle Weiterverrechnung der Kosten unverhältnismässig wäre.
 
-Art. 11 *
+###### Art. 15 Verursacherprinzip
 
-Tierische Nebenprodukte
+<sup>1</sup> Bemessungsgrundlagen für die Abfallgebühren ist die Abfallmenge, welche der Verursacher zur Behandlung und Entsorgung abgibt. Es kann zudem eine mengenunabhängige Grundgebühr erhoben werden.
 
-Die Entsorgung tierischer Nebenprodukte richtet sich nach den Bestimmungen der Verordnung über die Entsorgung von tierischen Nebenprodukten vom 23. Juni 2004 (VTNP) und den Vorschriften der kantonalen Tierseuchenverordnung.
-1
+###### Art. 16 \* Bewilligung von Abfallanlagen
 
-1)
+<sup>1</sup> Die Errichtung einer Abfallanlage kann nur bewilligt werden, wenn die Anlage mit der kantonalen Abfallplanung sowie mit den Richt- und Nutzungsplänen übereinstimmt. Die weiteren Anforderungen gemäss technischer Verordnung über Abfälle vom 10. Dezember 1990 (TVA) bleiben vorbehalten.
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+# VI. Luftreinhaltung, Wärmekostenabrechnung
 
-3
+###### Art. 17 \* …
 
-814.010
-Art. 12 *
-1
+###### Art. 18 \* …
 
-Kanton Appenzell Innerrhoden
-Abfallgebühren
+###### Art. 19 \* …
 
-Die Standeskommission legt die Abfallgebühren fest. *
+# VII. Lärmschutz
 
-Bei der Bewilligung von Abfallanlagen kann zur Auflage gemacht werden,
-dass die Gebührentarife der Standeskommission zur Genehmigung vorgelegt werden müssen.
-2
+###### Art. 20 Zuordnung der Empfindlichkeitsstufen
 
-Art. 13
+<sup>1</sup> Die Empfindlichkeitsstufen werden den Nutzungszonen im Zonenplan oder im Baureglement zugeordnet.
 
-Bemessungsgrundsatz
+<sup>2</sup> Während der öffentlichen Auflage von Zonenplan und Baureglement gemäss Baugesetz kann beim Bezirksrat auch gegen die Zuordnung der Empfindlichkeitsstufen Einsprache erhoben werden. Das Verfahren richtet sich nach der Baugesetzgebung.
 
-Abfallgebühren sind nach dem Kostendeckungs- und dem Verursacherprinzip festzulegen.
-1
+<sup>3</sup> In bestehenden Zonenplänen sind die Empfindlichkeitsstufen innert 2 Jahren nach Inkrafttreten dieser Verordnung zuzuordnen.
 
-Art. 14
+# VIII. Verschiedene Bestimmungen
 
-Kostendeckungsprinzip
+###### Art. 21 \* …
 
-Abfallgebühren sind so festzulegen, dass sie die gesamten Aufwendungen
-für Betrieb und Unterhalt der Sammeldienste sowie der Anlagen und Einrichtungen für die Behandlung und Entsorgung der Abfälle decken und die Verzinsung und Abschreibung des Anlagekapitals ermöglichen.
-1
+###### Art. 22 \* …
 
-Abweichungen vom Kostendeckungsprinzip können vorgesehen werden,
-wenn dadurch die sinnvolle Verwertung von Abfällen gefördert werden kann
-oder die volle Weiterverrechnung der Kosten unverhältnismässig wäre.
-2
+###### Art. 23 Übernahme bestehender Verträge
 
-Art. 15
+<sup>1</sup> Vereinbarungen und Verträge, namentlich im Bereich der Abfallbewirtschaftung, welche von Behörden des Kantons, der Landesteile oder der Bezirke vor Inkrafttreten dieser Verordnung abgeschlossen worden sind, werden von jener Behörde übernommen, welche gemäss Einführungsgesetz zum Bundesgesetz über den Umweltschutz in der betreffenden Sache zuständig ist. \*
 
-Verursacherprinzip
+<sup>2</sup> Die Übernahme ist vertraglich zu regeln. Rechte und Pflichten gehen vollumfänglich auf den Rechtsnachfolger über.
 
-Bemessungsgrundlagen für die Abfallgebühren ist die Abfallmenge, welche
-der Verursacher zur Behandlung und Entsorgung abgibt. Es kann zudem
-eine mengenunabhängige Grundgebühr erhoben werden.
-1
+###### Art. 24 \* Inkrafttreten
 
-Art. 16 *
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt der Genehmigung durch den Bund[^2] am 1. Januar 1994 in Kraft.
 
-Bewilligung von Abfallanlagen
+cGS -
 
-Die Errichtung einer Abfallanlage kann nur bewilligt werden, wenn die Anlage mit der kantonalen Abfallplanung sowie mit den Richt- und Nutzungsplänen übereinstimmt. Die weiteren Anforderungen gemäss technischer Verordnung über Abfälle vom 10. Dezember 1990 (TVA) bleiben vorbehalten.
-1
+# Änderungstabelle – Nach Beschluss
 
-VI. Luftreinhaltung, Wärmekostenabrechnung
-Art. 17 *
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.10.1993 | 01.01.1994 | Erlass | Erstfassung | - |
+| 28.10.1996 | 01.01.1997 | Art. 3 | geändert | - |
+| 28.10.1996 | 01.01.1997 | Art. 4 | aufgehoben | - |
+| 28.10.1996 | 01.01.1997 | Art. 12 | geändert | - |
+| 24.06.2002 | 24.06.2002 | Art. 17 | aufgehoben | - |
+| 24.06.2002 | 24.06.2002 | Art. 18 | aufgehoben | - |
+| 24.06.2002 | 24.06.2002 | Art. 19 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Erlasstitel | geändert | - |
+| 25.10.2004 | 25.10.2004 | Ingress | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 2 Abs. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 7 Abs. 2 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 8 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 11 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 12 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 16 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 21 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Art. 22 | aufgehoben | - |
+| 25.10.2004 | 25.10.2004 | Art. 23 Abs. 1 | geändert | - |
+| 25.10.2004 | 25.10.2004 | Art. 24 | geändert | - |
+| 08.02.2010 | 01.01.2011 | Art. 11 | geändert | - |
+| 25.10.2021 | 01.02.2022 | Art. 10<sup>bis</sup> | eingefügt | 2021-58 |
 
-4
+# Änderungstabelle – Nach Artikel
 
-…
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.10.1993 | 01.01.1994 | Erstfassung | - |
+| Erlasstitel | 25.10.2004 | 25.10.2004 | geändert | - |
+| Ingress | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 2 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 3 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 4 | 28.10.1996 | 01.01.1997 | aufgehoben | - |
+| Art. 7 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 8 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 10<sup>bis</sup> | 25.10.2021 | 01.02.2022 | eingefügt | 2021-58 |
+| Art. 11 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 11 | 08.02.2010 | 01.01.2011 | geändert | - |
+| Art. 12 | 28.10.1996 | 01.01.1997 | geändert | - |
+| Art. 12 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 16 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 17 | 24.06.2002 | 24.06.2002 | aufgehoben | - |
+| Art. 18 | 24.06.2002 | 24.06.2002 | aufgehoben | - |
+| Art. 19 | 24.06.2002 | 24.06.2002 | aufgehoben | - |
+| Art. 21 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
+| Art. 22 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
+| Art. 23 Abs. 1 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 24 | 25.10.2004 | 25.10.2004 | geändert | - |
 
-Kanton Appenzell Innerrhoden
-Art. 18 *
-
-…
-
-Art. 19 *
-
-…
-
-814.010
-
-VII. Lärmschutz
-Art. 20
-
-Zuordnung der Empfindlichkeitsstufen
-
-Die Empfindlichkeitsstufen werden den Nutzungszonen im Zonenplan oder
-im Baureglement zugeordnet.
-1
-
-Während der öffentlichen Auflage von Zonenplan und Baureglement gemäss Baugesetz kann beim Bezirksrat auch gegen die Zuordnung der Empfindlichkeitsstufen Einsprache erhoben werden. Das Verfahren richtet sich
-nach der Baugesetzgebung.
-2
-
-In bestehenden Zonenplänen sind die Empfindlichkeitsstufen innert 2
-Jahren nach Inkrafttreten dieser Verordnung zuzuordnen.
-3
-
-VIII. Verschiedene Bestimmungen
-Art. 21 *
-
-…
-
-Art. 22 *
-
-…
-
-Art. 23
-
-Übernahme bestehender Verträge
-
-Vereinbarungen und Verträge, namentlich im Bereich der Abfallbewirtschaftung, welche von Behörden des Kantons, der Landesteile oder der Bezirke vor Inkrafttreten dieser Verordnung abgeschlossen worden sind, werden von jener Behörde übernommen, welche gemäss Einführungsgesetz
-zum Bundesgesetz über den Umweltschutz in der betreffenden Sache zuständig ist. *
-1
-
-Die Übernahme ist vertraglich zu regeln. Rechte und Pflichten gehen vollumfänglich auf den Rechtsnachfolger über.
-2
-
-5
-
-814.010
-Art. 24 *
-
-Kanton Appenzell Innerrhoden
-Inkrafttreten
-
-Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem
-Vorbehalt der Genehmigung durch den Bund1) am 1. Januar 1994 in Kraft.
-1
-
-1)
-
-6
-
-Genehmigung durch Eidg. Departement des Innern: 17. Januar 1994 (Art. 8–11 und
-Art. 16).
-
-814.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-25.10.1993
-
-01.01.1994
-
-Erlass
-
-Erstfassung
-
--
-
-28.10.1996
-
-01.01.1997
-
-Art. 3
-
-geändert
-
--
-
-28.10.1996
-
-01.01.1997
-
-Art. 4
-
-aufgehoben
-
--
-
-28.10.1996
-
-01.01.1997
-
-Art. 12
-
-geändert
-
--
-
-24.06.2002
-
-24.06.2002
-
-Art. 17
-
-aufgehoben
-
--
-
-24.06.2002
-
-24.06.2002
-
-Art. 18
-
-aufgehoben
-
--
-
-24.06.2002
-
-24.06.2002
-
-Art. 19
-
-aufgehoben
-
--
-
-25.10.2004
-
-25.10.2004
-
-Erlasstitel
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Ingress
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 2 Abs. 2
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 7 Abs. 2
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 8 Abs. 1
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 11
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 12 Abs. 1
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 16
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 21
-
-aufgehoben
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 22
-
-aufgehoben
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 23 Abs. 1
-
-geändert
-
--
-
-25.10.2004
-
-25.10.2004
-
-Art. 24
-
-geändert
-
--
-
-08.02.2010
-
-01.01.2011
-
-Art. 11
-
-geändert
-
--
-
-7
-
-814.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-25.10.1993
-
-01.01.1994
-
-Erstfassung
-
--
-
-Erlasstitel
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Ingress
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 2 Abs. 2
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 3
-
-28.10.1996
-
-01.01.1997
-
-geändert
-
--
-
-Art. 4
-
-28.10.1996
-
-01.01.1997
-
-aufgehoben
-
--
-
-Art. 7 Abs. 2
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 8 Abs. 1
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 11
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 11
-
-08.02.2010
-
-01.01.2011
-
-geändert
-
--
-
-Art. 12
-
-28.10.1996
-
-01.01.1997
-
-geändert
-
--
-
-Art. 12 Abs. 1
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 16
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 17
-
-24.06.2002
-
-24.06.2002
-
-aufgehoben
-
--
-
-Art. 18
-
-24.06.2002
-
-24.06.2002
-
-aufgehoben
-
--
-
-Art. 19
-
-24.06.2002
-
-24.06.2002
-
-aufgehoben
-
--
-
-Art. 21
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-Art. 22
-
-25.10.2004
-
-25.10.2004
-
-aufgehoben
-
--
-
-Art. 23 Abs. 1
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-Art. 24
-
-25.10.2004
-
-25.10.2004
-
-geändert
-
--
-
-8
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Genehmigung durch Eidg. Departement des Innern: 17. Januar 1994 (Art. 8–11 und Art. 16).
