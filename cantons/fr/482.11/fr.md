@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2012-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/6267/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/7322/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur la protection des biens culturels
 
 (RELPBC)
 
-du 17.08.1993 (version entrée en vigueur le 01.10.2012)
+du 17.08.1993 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 <sup>1</sup> La demande d'aide doit être adressée par écrit au Service des biens culturels, accompagnée d'une présentation du projet, d'un budget détaillé et d'un plan de financement. Le requérant fournira, sur demande, tous les autres renseignements et pièces justificatives nécessaires.
 
-<sup>2</sup> La Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) décide de l'octroi de l'aide et en détermine la nature, sur le préavis de la Commission des biens culturels (ci-après: la Commission).
+<sup>2</sup> La Direction de la formation et des affaires culturelles (ci-après: la Direction) décide de l'octroi de l'aide et en détermine la nature, sur le préavis de la Commission des biens culturels (ci-après: la Commission).
 
 <sup>3</sup> Si l'aide est financière, elle revêt la forme de la subvention.
 
@@ -747,6 +747,7 @@ BL/AGS 1993 f 373 / d 377
 | 09.11.2010 | Art. 33 | modifié | 01.07.2010 | 2010_117 |
 | 26.06.2012 | Art. 10 | modifié | 01.03.2012 | 2012_054 |
 | 25.09.2012 | Art. 41 | modifié | 01.10.2012 | 2012_088 |
+| 04.03.2022 | Art. 2 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -754,6 +755,7 @@ BL/AGS 1993 f 373 / d 377
 |---|---|---|---|---|
 | Acte | acte de base | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 2 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 2 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
