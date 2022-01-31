@@ -3,341 +3,284 @@ jurisdiction: "ZG"
 number: "821.18"
 title: "Verordnung zum Register über die Gesundheitsfachpersonen NAREG"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/119346/de"
+version: "2022-02-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.18/versions/2293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21630"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 821.18
 
-Verordnung
-zum Register über die Gesundheitsfachpersonen NAREG
-(NAREG­VO)
-Vom 22. Oktober 2015 (Stand 1. Oktober 2018)
+Verordnung<br>zum Register über die Gesundheitsfachpersonen NAREG
 
-Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheits­
-direktorinnen und ­direktoren (GDK),
-gestützt auf Art. 12ter der Interkantonalen Vereinbarung über die Anerken­
-nung von Ausbildungsabschlüssen vom 18. Februar 1993 (IKV)1),
+(NAREG-VO)
+
+Vom 22. Oktober 2015 (Stand 1. Februar 2022)
+
+Der Vorstand der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK),
+
+gestützt auf Art. 12<sup>ter</sup> der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (IKV)[^1],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
-Gegenstand
-1
-Diese Verordnung regelt den Betrieb und den Inhalt des Registers über die
-Gesundheitsfachpersonen (NAREG) sowie die Modalitäten der Bearbeitung
-der im Register enthaltenen Daten.
-2
-Das NAREG enthält Daten zu Personen mit Ausbildungsabschlüssen ge­
-mäss dem Anhang zu Art. 12ter Abs. 1 IKV.
-Art. 2
-Betrieb des NAREG
-1
-Das Schweizerische Rote Kreuz (SRK) führt den administrativen Betrieb
-des NAREG im Auftrag der GDK.
-2
-Es koordiniert seine Tätigkeiten mit den Stellen, die die zur Erreichung
-seines Zwecks im NAREG einzutragenden Daten liefern.
-3
-Es erteilt die individuellen Bearbeitungsrechte und Initialpasswörter für
-das NAREG.
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-1)
+###### Art. 1 Gegenstand
 
-BGS 411.2
+<sup>1</sup> Diese Verordnung regelt den Betrieb und den Inhalt des Registers über die Gesundheitsfachpersonen (NAREG) sowie die Modalitäten der Bearbeitung der im Register enthaltenen Daten.
+
+<sup>2</sup> Das NAREG enthält Daten zu Personen mit Ausbildungsabschlüssen gemäss dem Anhang zu Art. 12<sup>ter</sup> Abs. 1 IKV.
+
+###### Art. 2 Betrieb des NAREG
+
+<sup>1</sup> Das Schweizerische Rote Kreuz (SRK) führt den administrativen Betrieb des NAREG im Auftrag der GDK.
+
+<sup>2</sup> Es koordiniert seine Tätigkeiten mit den Stellen, die die zur Erreichung seines Zwecks im NAREG einzutragenden Daten liefern, sowie mit den Nutzerinnen und Nutzern der Standardschnittstelle. \*
+
+<sup>3</sup> Es erteilt die individuellen Bearbeitungsrechte und Initialpasswörter für das NAREG sowie für die Nutzung der Standardschnittstelle. \*
+
+<sup>4</sup> Die Einzelheiten regeln die GDK und das SRK in einem Leistungsvertrag über die Registerführung. \*
+
+###### Art. 2<sup>bis</sup> \* Aufsicht
+
+<sup>1</sup> Die GDK beaufsichtigt die Registerführung des SRK. Zu diesem Zweck erstattet das SRK der GDK einmal jährlich einen Bericht über seine Tätigkeit.
+
+# 2. Abschnitt: Datenlieferung
+
+###### Art. 3 Mitteilungspflicht
+
+<sup>1</sup> Die Mitteilung der im NAREG einzutragenden Daten erfolgt entweder durch Lieferung an das SRK oder in der Weise, dass die Daten von der zur Mitteilung verpflichteten Stelle direkt ins NAREG eingetragen werden.
+
+<sup>2</sup> Die mit der Bearbeitung von Daten im Sinne von Art. 12<sup>ter</sup> Abs. 5 Satz 1 IKV betrauten Personen erhalten die jeweils erforderlichen Benutzerrechte und Initialpasswörter.
+
+###### Art. 4 Ausbildungsabschlüsse
+
+<sup>1</sup> Erteilte bzw. anerkannte oder gemäss Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012[^2] nachgeprüfte Ausbildungsabschlüsse werden von den zuständigen Stellen unverzüglich dem SRK mitgeteilt, das diese Daten im NAREG einträgt (Art. 12<sup>ter</sup> Abs. 6 Satz 1 IKV).
+
+<sup>2</sup> Das SRK trägt folgende Daten im NAREG ein:
+
+- a. Name, Vorname(n)
+- b. Früherer Name
+- c. Geburtsdatum
+- d. Geschlecht
+- e. Korrespondenzsprache
+- f. Heimatort(e)
+- g. Nationalität(en)
+- h. \* Beruf und Ausbildungsabschlusstyp mit Datum und Land der Erteilung
+- i. \* anerkannter/nachgeprüfter ausländischer Ausbildungsabschluss mit Datum und Land der Ausstellung und Datum der Anerkennung/Nachprüfung
+- j. Datum der Registrierung und Registrierungsnummer
+- k. Sterbedatum
+- l. \* die Angabe, ob besonders schützenswerte Personendaten nach Artikel 5 Absatz 2 vorhanden sind
+- m. \* den Vermerk «gelöscht» nach Artikel 12<sup>ter</sup> Absatz 9 Satz 4 IKV sowie das Datum des Vermerks
+
+<sup>3</sup> Es legt die besonders schützenswerten Personendaten nach Artikel 5 Absatz 2 in einem vom restlichen NAREG getrennten sicheren Bereich ab. \*
+
+###### Art. 5 Daten zur Berufsausübung
+
+<sup>1</sup> Die zuständigen kantonalen Behörden tragen folgende Informationen zur Berufsausübung ins NAREG ein (Art. 12<sup>ter</sup> Abs. 6 Satz 2 IKV):
+
+- a. \* den Kanton, der die Berufsausübungsbewilligung erteilt hat (Bewilligungskanton), und die Rechtsgrundlage der Bewilligung
+- b. das Datum einer allfälligen Befristung der Berufsausübungsbewilligung
+- c. den Bewilligungsstatus (erteilt, eingeschränkt, verweigert, entzogen, abgemeldet) mit dem entsprechenden Datum
+- d. \* die Praxis- bzw. Betriebsadresse (Name, Strasse, PLZ, Ort) sowie fakultativ Telefonnummer und E-Mail-Adresse
+- e. \* …
+- f. \* vorhandene Auflagen oder Einschränkungen zu den Berufsausübungsbewilligungen (fachlich, räumlich oder zeitlich) und deren Beschreibung mit Datum der Verfügung und Datum allfälliger Befristung der Auflagen oder Einschränkungen
+- g. \* …
+- h. \* …
+- i. Dienstleistungserbringende, die sich nach dem BGMD gemeldet haben und ihre Tätigkeit ausüben dürfen:
+  -  Meldekantone und -datum und Kalenderjahr
+  -  Start- und Enddatum und Anzahl bewilligter Tage (fakultativ)
+  -  die Tatsache, dass die Dienstleistungserbringerin oder der -erbringer die 90 Tage im entsprechenden Kalenderjahr ausgeschöpft hat
+  -  Praxis- bzw. Betriebsadresse (Name, Strasse, PLZ, Ort) sowie fakultativ Telefonnummer und E-Mail-Adresse
+- j. \* die Angabe, ob es sich bei der Praxis oder dem Betrieb um ein Einzelunternehmen handelt oder nicht
+- k. \* fakultativ die Rechtsform der juristischen Person sowie deren Unternehmensidentifikations-Nummer (UID)
+
+<sup>2</sup> Sie melden dem SRK gestützt auf Artikel 12<sup>ter</sup> Absatz 6 Satz 2 IKV ohne Verzug folgende besonders schützenswerten Personendaten: \*
+
+- a. die aufgehobenen Einschränkungen mit Datum der Aufhebung
+- b. die Gründe für die Verweigerung der Bewilligung oder für deren Entzug
+- c. Verwarnungen mit Grund und Datum des Entscheids
+- d. Verweise mit Grund und Datum des Entscheids
+- e. die Erteilung von Bussen mit Grund und Datum des Entscheids sowie die Höhe der Busse
+- f. befristete Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Grund und Datum des Entscheids sowie Beginn und Ende des Verbots
+- g. definitive Verbote der Berufsausübung in eigener fachlicher Verantwortung mit Grund und Datum des Entscheids
+- h. andere aufsichtsrechtliche Massnahmen mit Grund und Datum des Entscheids
+
+<sup>3</sup> Sie melden dem SRK ohne Verzug das Todesdatum einer Gesundheitsfachperson. \*
+
+###### Art. 6 AHV-Versichertennummer
+
+<sup>1</sup> Die Zentrale Ausgleichsstelle (ZAS) überträgt die AHVN13 in das NAREG.
+
+<sup>2</sup> Die Einzelheiten der Datenlieferung werden in einer Vereinbarung festgehalten.
+
+###### Art. 7 Global Location Number
+
+<sup>1</sup> Die Firma HCI Solutions[^3] überträgt die GLN (eindeutige Identifikationsnummer) im Auftrag der Stiftung Refdata Zug[^4] in das NAREG.
+
+###### Art. 8 Unternehmens-Identifikationsnummer (UID)
+
+<sup>1</sup> Das Bundesamt für Statistik (BFS) überträgt die Unternehmens-Identifikationsnummer (UID) in das NAREG.
+
+# 3. Abschnitt: Rechte und Pflichten der Datenlieferantinnen und -lieferanten
+
+###### Art. 9 Datenbearbeitung
+
+<sup>1</sup> Alle Datenlieferantinnen und -lieferanten stellen sicher, dass nur richtige und vollständig nachgeführte Daten in das NAREG eingetragen oder der zuständigen Stelle mitgeteilt werden.
+
+<sup>2</sup> Die Datenlieferantinnen und -lieferanten, die Daten in das NAREG eintragen oder übertragen, sind für die Mutation dieser Daten verantwortlich.
+
+<sup>3</sup> Alle Datenlieferantinnen und -lieferanten müssen Mutationsanträge von Dritten auf ihre Richtigkeit überprüfen.
+
+<sup>4</sup> Gesundheitsfachpersonen im Sinne des Art. 1 Abs. 1 teilen der für die Eintragung der entsprechenden Daten zuständigen Stelle falsche oder fehlende Angaben durch Mutationsantrag mit.
+
+<sup>5</sup> Jede Mutation ist durch das SRK zu protokollieren.
+
+###### Art. 10 Löschung und Entfernung von Eintragungen im NAREG
+
+<sup>1</sup> Eintragungen im NAREG werden gemäss Art. 12<sup>ter</sup> Abs. 9 IKV gelöscht, entfernt und anonymisiert.
+
+<sup>2</sup> Das SRK trifft die notwendigen Massnahmen, um die fristgerechte Löschung und Entfernung der Daten sicherzustellen.
+
+# 4. Abschnitt: Datenbekanntgabe
+
+###### Art. 11 Bekanntgabe der öffentlich zugänglichen Daten
+
+<sup>1</sup> Öffentlich zugänglich sind:
+
+- 1. \* Daten gemäss Art. 4 Abs. 2 Bst. a - k
+- 2. \* Daten gemäss Art. 5 Abs. 1
+- 3. Daten gemäss Art. 7
+- 4. Daten gemäss Art. 8
+
+Sie werden entweder in einem Abrufverfahren (Internet) oder auf Anfrage bekanntgegeben.
+
+<sup>2</sup> Die Daten gemäss Artikel 4 Absatz 2 Buchstaben c, e, f und k sowie die Daten gemäss Artikel 5 Absatz 1 Buchstaben b, d (E-Mail-Adresse), f (Beschreibung), i (Start- und Enddatum und Anzahl bewilligter Tage; E-Mail-Adresse), j und k (Rechtsform) werden nur auf Anfrage bekannt gegeben. \*
+
+###### Art. 11<sup>bis</sup> \* Zugang über eine Standardschnittstelle
+
+<sup>1</sup> Den folgenden Nutzerinnen und Nutzern wird ein Zugang zu den öffentlich zugänglichen Daten über eine Standardschnittstelle gewährt: \*
+
+- a. den Datenlieferantinnen und -lieferanten gemäss Art. 5-8
+- b. den öffentlichen und privaten Stellen, die mit der Durchführung von gesetzlichen Aufgaben betraut sind oder eine Aufgabe im öffentlichen Interesse erfüllen, die dem Zweck des NAREG entspricht.
+
+<sup>2</sup> Die Datenlieferantinnen und -lieferanten erhalten über die Standardschnittstelle nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben im Rahmen der IKV[^5] erforderlich sind.
+
+<sup>3</sup> Die öffentlichen und privaten Stellen erhalten über die Standardschnittstelle nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung ihrer Aufgaben erforderlich sind. Die GDK entscheidet auf schriftlichen Antrag hin und gegen Gebühr über den Zugang. Auf das Verfahren finden die bundesrechtlichen Vorschriften über das Verwaltungsverfahren[^6] sinngemäss Anwendung. \*
+
+<sup>4</sup> Das SRK veröffentlicht im Internet eine Liste der Stellen nach Absatz 1 Buchstabe b, denen der Zugang über die Standardschnittstelle gewährt wurde. \*
+
+###### Art. 12 Bekanntgabe der besonders schützenswerten Daten
+
+<sup>1</sup> Daten zu Artikel 4 Absatz 2 Buchstaben l und m sowie Daten zu Artikel 5 Absatz 2 stehen als besonders schützenswerte Personendaten nur den für die Erteilung von Berufsausübungsbewilligungen und den für die Aufsicht zuständigen kantonalen Behörden zur Verfügung. \*
+
+<sup>2</sup> Der Antrag auf Auskunft über die besonders schützenswerten Personendaten nach Artikel 5 Absatz 2 muss elektronisch innerhalb des NAREG gestellt werden. \*
+
+<sup>3</sup> Das SRK gibt den zuständigen Behörden die beantragten besonders schützenswerten Personendaten nach Artikel 5 Absatz 2 über eine sichere Verbindung bekannt. \*
+
+###### Art. 12<sup>bis</sup> \* Bekanntgabe der besonders schützenswerten Daten an die betroffene Gesundheitsfachperson
+
+<sup>1</sup> Jede im NAREG eingetragene Gesundheitsfachperson kann beim SRK schriftlich Auskunft über Einträge von besonders schützenswerten Personendaten gemäss Artikel 5 Absatz 2 zu ihrer Person beantragen.
+
+<sup>2</sup> Will sie den Antrag elektronisch stellen, so muss sie beim SRK einen Benutzernamen und ein Passwort beantragen.
+
+<sup>3</sup> Das SRK gibt der betroffenen Gesundheitsfachperson die beantragten besonders schützenswerten Personendaten nach Artikel 5 Absatz 2 über eine sichere Verbindung bekannt.
+
+###### Art. 13 Bekanntgabe der AHV-Versichertennummer
+
+<sup>1</sup> Die AHV-Versichertennummer steht nur dem SRK sowie den für die Erteilung der Berufsausübungsbewilligungen zuständigen kantonalen Behörden zur Verfügung.
+
+###### Art. 13<sup>bis</sup> \* Datensicherheit
+
+<sup>1</sup> Alle am NAREG beteiligten Stellen treffen die organisatorischen und technischen Massnahmen, die nach den datenschutzrechtlichen Bestimmungen erforderlich sind, damit ihre Daten vor Verlust und gegen jegliche unbefugte Bearbeitung, Kenntnisnahme oder Entwendung geschützt sind.
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt zusammen mit der Revision der IKV in Kraft.
 
 GS 2017/026
 
-1
+# Änderungstabelle - Nach Beschluss
 
-821.18
-2. Abschnitt: Datenlieferung
-Art. 3
-Mitteilungspflicht
-1
-Die Mitteilung der im NAREG einzutragenden Daten erfolgt entweder
-durch Lieferung an das SRK oder in der Weise, dass die Daten von der zur
-Mitteilung verpflichteten Stelle direkt ins NAREG eingetragen werden.
-2
-Die mit der Bearbeitung von Daten im Sinne von Art. 12ter Abs. 5 Satz 1
-IKV betrauten Personen erhalten die jeweils erforderlichen Benutzerrechte
-und Initialpasswörter.
-Art. 4
-Ausbildungsabschlüsse
-1
-Erteilte bzw. anerkannte oder gemäss Bundesgesetz über die Meldepflicht
-und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbrin­
-gerinnen und ­erbringern in reglementierten Berufen (BGMD) vom 14. De­
-zember 20121) nachgeprüfte Ausbildungsabschlüsse werden von den zustän­
-digen Stellen unverzüglich dem SRK mitgeteilt, das diese Daten im NA­
-REG einträgt (Art. 12ter Abs. 6 Satz 1 IKV).
-2
-Das SRK trägt folgende Daten im NAREG ein:
-a.
-Name, Vorname(n)
-b.
-Früherer Name
-c.
-Geburtsdatum
-d.
-Geschlecht
-e.
-Korrespondenzsprache
-f.
-Heimatort(e)
-g.
-Nationalität(en)
-h.
-Beruf und Ausbildungsabschlusstyp mit Datum, Ort und Land der Er­
-teilung
-i.
-Anerkannter/nachgeprüfter ausländischer Ausbildungsabschluss mit
-Datum, Ort und Land der Ausstellung und Datum der Anerkennung
-j.
-Datum der Registrierung und Registrierungsnummer
-k.
-Sterbedatum
-Art. 5
-Daten zur Berufsausübung
-1
-Die zuständigen kantonalen Behörden tragen folgende Informationen zur
-Berufsausübung ins NAREG ein (Art. 12ter Abs. 6 Satz 2 IKV):
-a.
-den Kanton, der die Berufsausübungsbewilligung erteilt hat (Bewilli­
-gungskanton)
-1)
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 22.10.2015 | 01.01.2017 | Erlass | Erstfassung | GS 2017/026 |
+| 28.06.2018 | 01.10.2018 | Art. 11<sup>bis</sup> | eingefügt | GS 2018/032 |
+| 21.10.2021 | 01.02.2022 | Art. 2 Abs. 2 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 2 Abs. 3 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 2 Abs. 4 | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 2<sup>bis</sup> | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 4 Abs. 2, h. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 4 Abs. 2, i. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 4 Abs. 2, l. | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 4 Abs. 2, m. | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 4 Abs. 3 | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, a. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, d. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, e. | aufgehoben | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, f. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, g. | aufgehoben | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, h. | aufgehoben | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, i., 3. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, i., 4. | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, j. | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 1, k. | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 2 | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 5 Abs. 3 | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 11 Abs. 1, 1. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 11 Abs. 1, 2. | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 11 Abs. 2 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 11<sup>bis</sup> Abs. 1 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 11<sup>bis</sup> Abs. 3 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 11<sup>bis</sup> Abs. 4 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 12 Abs. 1 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 12 Abs. 2 | geändert | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 12 Abs. 3 | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 12<sup>bis</sup> | eingefügt | GS 2021/074 |
+| 21.10.2021 | 01.02.2022 | Art. 13<sup>bis</sup> | eingefügt | GS 2021/074 |
 
-2
+# Änderungstabelle - Nach Artikel
 
-SR 935.01
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.10.2015 | 01.01.2017 | Erstfassung | GS 2017/026 |
+| Art. 2 Abs. 2 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 2 Abs. 3 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 2 Abs. 4 | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 2<sup>bis</sup> | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 4 Abs. 2, h. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 4 Abs. 2, i. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 4 Abs. 2, l. | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 4 Abs. 2, m. | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 4 Abs. 3 | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 5 Abs. 1, a. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 5 Abs. 1, d. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 5 Abs. 1, e. | 21.10.2021 | 01.02.2022 | aufgehoben | GS 2021/074 |
+| Art. 5 Abs. 1, f. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 5 Abs. 1, g. | 21.10.2021 | 01.02.2022 | aufgehoben | GS 2021/074 |
+| Art. 5 Abs. 1, h. | 21.10.2021 | 01.02.2022 | aufgehoben | GS 2021/074 |
+| Art. 5 Abs. 1, i., 3. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 5 Abs. 1, i., 4. | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 5 Abs. 1, j. | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 5 Abs. 1, k. | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 5 Abs. 2 | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 5 Abs. 3 | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 11 Abs. 1, 1. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 11 Abs. 1, 2. | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 11 Abs. 2 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 11<sup>bis</sup> | 28.06.2018 | 01.10.2018 | eingefügt | GS 2018/032 |
+| Art. 11<sup>bis</sup> Abs. 1 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 11<sup>bis</sup> Abs. 3 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 11<sup>bis</sup> Abs. 4 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 12 Abs. 1 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 12 Abs. 2 | 21.10.2021 | 01.02.2022 | geändert | GS 2021/074 |
+| Art. 12 Abs. 3 | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 12<sup>bis</sup> | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
+| Art. 13<sup>bis</sup> | 21.10.2021 | 01.02.2022 | eingefügt | GS 2021/074 |
 
-821.18
-b.
-c.
-d.
-e.
-f.
-
-g.
-h.
-i.
-
-das Datum einer allfälligen Befristung der Berufsausübungsbewilli­
-gung
-den Bewilligungsstatus (erteilt, eingeschränkt, verweigert, entzogen,
-abgemeldet) mit dem entsprechenden Datum
-die Praxis­ bzw. Betriebsadresse (Name, Strasse, PLZ, Ort) sowie fa­
-kultativ Telefon­ und Faxnummer, E­Mail­Adresse
-das Datum der Praxis­ bzw. Betriebseröffnung sowie der Praxis­ bzw.
-Betriebsaufgabe (fakultativ)
-vorhandene Auflagen oder Einschränkungen zu den Berufsausübungs­
-bewilligungen (fachlich, räumlich oder zeitlich) mit Datum der Verfü­
-gung und Datum allfälliger Befristung der Auflagen oder Einschrän­
-kungen
-ob und in welchem Kanton zu einer Person besonders schützenswerte
-Daten vorliegen gemäss Art. 12ter Abs. 7 Satz 2 IKV
-den Vermerk "gelöscht" gemäss Art. 12ter Abs. 9 Satz 4 IKV
-Dienstleistungserbringende, die sich nach dem BGMD gemeldet ha­
-ben und ihre Tätigkeit ausüben dürfen:
-1.
-Meldekantone und ­datum und Kalenderjahr
-2.
-Start­ und Enddatum und Anzahl bewilligter Tage (fakultativ)
-3.
-Praxis­ bzw. Betriebsadresse
-
-Art. 6
-AHV­Versichertennummer
-1
-Die Zentrale Ausgleichsstelle (ZAS) überträgt die AHVN13 in das NA­
-REG.
-2
-Die Einzelheiten der Datenlieferung werden in einer Vereinbarung festge­
-halten.
-Art. 7
-Global Location Number
-1
-Die Firma HCI Solutions1) überträgt die GLN (eindeutige Identifikations­
-nummer) im Auftrag der Stiftung Refdata Zug2) in das NAREG.
-Art. 8
-Unternehmens­Identifikationsnummer (UID)
-1
-Das Bundesamt für Statistik (BFS) überträgt die Unternehmens­Identifika­
-tionsnummer (UID) in das NAREG.
-
-1)
-2)
-
-Bis 31.12.2015 E­mediat
-Unabhängige Stiftung zur Referenzierung von Produkten, Dienstleistungen, Personen und
-Institutionen
-
-3
-
-821.18
-3. Abschnitt: Rechte und Pflichten der Datenlieferantinnen und
-­lieferanten
-Art. 9
-Datenbearbeitung
-1
-Alle Datenlieferantinnen und ­lieferanten stellen sicher, dass nur richtige
-und vollständig nachgeführte Daten in das NAREG eingetragen oder der zu­
-ständigen Stelle mitgeteilt werden.
-2
-Die Datenlieferantinnen und ­lieferanten, die Daten in das NAREG eintra­
-gen oder übertragen, sind für die Mutation dieser Daten verantwortlich.
-3
-Alle Datenlieferantinnen und ­lieferanten müssen Mutationsanträge von
-Dritten auf ihre Richtigkeit überprüfen.
-4
-Gesundheitsfachpersonen im Sinne des Art. 1 Abs. 1 teilen der für die Ein­
-tragung der entsprechenden Daten zuständigen Stelle falsche oder fehlende
-Angaben durch Mutationsantrag mit.
-5
-Jede Mutation ist durch das SRK zu protokollieren.
-Art. 10
-Löschung und Entfernung von Eintragungen im NAREG
-1
-Eintragungen im NAREG werden gemäss Art. 12ter Abs. 9 IKV gelöscht,
-entfernt und anonymisiert.
-2
-Das SRK trifft die notwendigen Massnahmen, um die fristgerechte Lö­
-schung und Entfernung der Daten sicherzustellen.
-
-4. Abschnitt: Datenbekanntgabe
-Art. 11
-Bekanntgabe der öffentlich zugänglichen Daten
-1
-Öffentlich zugänglich sind:
-1.
-Daten gemäss Art. 4 Abs. 2
-2.
-Daten gemäss Art. 5 Bst. a. ­ e., i.
-3.
-Daten gemäss Art. 7
-4.
-Daten gemäss Art. 8
-Sie werden entweder in einem Abrufverfahren (Internet) oder auf Anfrage
-bekanntgegeben.
-2
-Die Daten gemäss Art. 4 Abs. 2 Bst. c., e., f., k. einschliesslich der Ertei­
-lungsort gemäss Bst. h. und i., die Daten gemäss Art. 5 Bst. e., Start­ und
-Enddatum und Anzahl bewilligter Tage (Bst. i.) sowie die E­Mail­Adresse
-(Bst. d.) werden nur auf Anfrage bekannt gegeben.
-
-4
-
-821.18
-Art. 11bis * Zugang über eine Standardschnittstelle
-1
-Das SRK ermöglicht folgenden Nutzerinnen und Nutzern den Zugang zu
-den öffentlich zugänglichen Daten über eine Standardschnittstelle:
-a.
-den Datenlieferantinnen und ­lieferanten gemäss Art. 5­8
-b.
-den öffentlichen und privaten Stellen, die mit der Durchführung von
-gesetzlichen Aufgaben betraut sind oder eine Aufgabe im öffentlichen
-Interesse erfüllen, die dem Zweck des NAREG entspricht.
-2
-Die Datenlieferantinnen und ­lieferanten erhalten über die Standardschnitt­
-stelle nur zu denjenigen Daten Zugang, die die im NAREG erfassten Ge­
-sundheitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfül­
-lung ihrer Aufgaben im Rahmen der IKV1) erforderlich sind.
-3
-Die öffentlichen und privaten Stellen erhalten über die Standardschnittstel­
-le nur zu denjenigen Daten Zugang, die die im NAREG erfassten Gesund­
-heitsfachpersonen in ihrem Aufgabengebiet betreffen und für die Erfüllung
-ihrer Aufgaben erforderlich sind. Der Zugang wird nur auf schriftlichen An­
-trag hin und gegen Gebühr gewährt. Auf das Verfahren finden die bundes­
-rechtlichen Vorschriften über das Verwaltungsverfahren2) sinngemäss An­
-wendung.
-4
-Das SRK veröffentlicht im Internet eine Liste der Stellen nach Absatz 1
-Buchstabe b, die Zugang zu den öffentlich zugänglichen Daten über eine
-Standardschnittstelle erhalten.
-Art. 12
-Bekanntgabe der besonders schützenswerten Daten
-1
-Daten zu Art. 5 Bst. f., g. und h. stehen als besonders schützenswerte Per­
-sonendaten nur den für die Erteilung der Berufsausübungsbewilligungen
-und den für die Aufsicht zuständigen kantonalen Behörden zur Verfügung.
-2
-Das SRK erteilt den betroffenen Gesundheitsfachpersonen auf schriftli­
-chen Antrag Auskunft über die zu ihrer Person im NAREG eingetragenen
-besonders schützenswerten Daten.
-Art. 13
-Bekanntgabe der AHV­Versichertennummer
-1
-Die AHV­Versichertennummer steht nur dem SRK sowie den für die Er­
-teilung der Berufsausübungsbewilligungen zuständigen kantonalen Behör­
-den zur Verfügung.
-
-1)
-2)
-
-Art. 12ter IKV
-SR 172.021
-
-5
-
-821.18
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt zusammen mit der Revision der IKV in Kraft.
-
-6
-
-821.18
-
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-22.10.2015
-28.06.2018
-
-Inkrafttreten
-01.01.2017
-01.10.2018
-
-Element
-Erlass
-Art. 11bis
-
-Änderung
-Erstfassung
-eingefügt
-
-GS Fundstelle
-GS 2017/026
-GS 2018/032
-
-7
-
-821.18
-
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Art. 11bis
-
-8
-
-Beschluss
-22.10.2015
-28.06.2018
-
-Inkrafttreten
-01.01.2017
-01.10.2018
-
-Änderung
-Erstfassung
-eingefügt
-
-GS Fundstelle
-GS 2017/026
-GS 2018/032
+[^1]: BGS 411.2
+[^2]: SR 935.01
+[^3]: Bis 31.12.2015 E-mediat
+[^4]: Unabhängige Stiftung zur Referenzierung von Produkten, Dienstleistungen, Personen und Institutionen
+[^5]: Art. 12<sup>ter</sup> IKV
+[^6]: SR 172.021
