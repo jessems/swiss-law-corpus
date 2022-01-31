@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.98"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus durch die Unterstützung der öffentlichen Gaststätten"
 lang: "fr"
-version: "2021-10-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.98/versions/6933/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.98/versions/7418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33620"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue de contrer les effets
 
 (OPRR COVID-19)
 
-du 12.10.2021 (version entrée en vigueur le 12.10.2021)
+du 12.10.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -121,9 +121,9 @@ Arrête:
 
 ###### Art. 9 Reconsidération
 
-<sup>1</sup> Les décisions de la PromFR prises sur la base de l'article 3 al. 4 de la présente ordonnance peuvent faire l'objet d'une demande de reconsidération auprès de la Direction de l'économie et de l'emploi (ci-après: la DEE).
+<sup>1</sup> Les décisions de la PromFR prises sur la base de l'article 3 al. 4 de la présente ordonnance peuvent faire l'objet d'une demande de reconsidération auprès de la Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: la DEEF).
 
-<sup>2</sup> Les décisions de la DEE sont sujettes à recours.
+<sup>2</sup> Les décisions de la DEEF sont sujettes à recours.
 
 ###### Art. 10 Contrôles
 
@@ -144,9 +144,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.10.2021 | Acte | acte de base | 12.10.2021 | 2021_128 |
+| 01.04.2022 | Art. 9 al. 1 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 9 al. 2 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.10.2021 | 12.10.2021 | 2021_128 |
+| Art. 9 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 9 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
