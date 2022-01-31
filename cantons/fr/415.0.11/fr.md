@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "415.0.11"
-title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
+title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211578/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
 
 415.0.11
 Règlement relatif au personnel enseignant de la Direction de
-l'instruction publique, de la culture et du sport (RPEns)
-du 14.03.2016 (version entrée en vigueur le 01.01.2022)
+la formation et des affaires culturelles (RPEns)
+du 14.03.2016 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers) et son règlement du 17 décembre 2002 (RPers);
@@ -35,8 +35,8 @@ Art. 2
 Champ d'application
 1
 Ce règlement s'applique au personnel enseignant dépendant de la Direction
-de l'instruction publique, de la culture et du sport (ci-après: la Direction) et
-qui est soumis à la législation sur le personnel de l'Etat.
+de la formation et des affaires culturelles (ci-après: la Direction) et qui est
+soumis à la législation sur le personnel de l'Etat.
 2
 Les membres du corps professoral de l'Université et de la Haute Ecole pédagogique ne sont pas soumis à ce règlement.
 Art. 3
@@ -826,7 +826,6 @@ classe et le même palier que le degré pour lequel il ou elle est diplômé-e. 
 revanche, son horaire est celui du nouveau degré.
 3
 Lorsqu'un enseignant ou une enseignante enseigne à un degré précédant celui qui correspond à son diplôme, sa rémunération est fixée dans la classe attribuée à la fonction du nouveau degré, le palier acquis étant maintenu. En revanche, son horaire est celui du nouveau degré.
-
 16
 
 415.0.11
@@ -881,6 +880,8 @@ Elément touché
 30.11.2021
 30.11.2021
 30.11.2021
+04.03.2022
+04.03.2022
 
 Acte
 Art. 41
@@ -893,6 +894,8 @@ Art. 3 al. 1, b)
 Art. 14 al. 1, d)
 Art. 14 al. 1, e)
 Art. 14 al. 3
+Titre de l'acte
+Art. 2 al. 1
 
 Type de
 modification
@@ -905,6 +908,8 @@ abrogé
 introduit
 modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 
@@ -921,12 +926,16 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.03.2016
+01.02.2022
+01.02.2022
 01.08.2021
 01.01.2022
 01.01.2022
@@ -951,10 +960,14 @@ Source (ROF depuis 2002)
 2021_158
 2021_158
 2021_158
+2022_026
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Titre de l'acte
+Art. 2 al. 1
 Art. 3 al. 1, b)
 Art. 14 al. 1, d)
 Art. 14 al. 1, e)
@@ -970,6 +983,8 @@ Type de
 modification
 acte de base
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -982,6 +997,8 @@ modifié
 
 Adoption
 14.03.2016
+04.03.2022
+04.03.2022
 26.05.2021
 30.11.2021
 30.11.2021
@@ -996,6 +1013,8 @@ Adoption
 18
 
 2016_036
+2022_026
+2022_026
 2021_056
 2021_158
 2021_158

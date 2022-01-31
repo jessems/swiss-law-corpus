@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "415.0.11"
-title: "Reglement für das Lehrpersonal, das der Direktion für Erziehung, Kultur und Sport untersteht"
+title: "Reglement für das Lehrpersonal, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211578/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5153"
 format: "pdf"
 ---
 
 415.0.11
 Reglement für das Lehrpersonal, das der Direktion für
-Erziehung, Kultur und Sport untersteht (LPR)
-vom 14.03.2016 (Fassung in Kraft getreten am 01.01.2022)
+Bildung und kulturelle Angelegenheiten untersteht (LPR)
+vom 14.03.2016 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal (StPG)
@@ -36,9 +36,8 @@ Lehrpersonal.
 Art. 2
 Geltungsbereich
 1
-Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion für
-Erziehung, Kultur und Sport (die Direktion) und der Gesetzgebung über das
-Staatspersonal untersteht.
+Das vorliegende Reglement gilt für das Lehrpersonal, das der Direktion
+für Bildung und kulturelle Angelegenheiten (die Direktion) und der Gesetzgebung über das Staatspersonal untersteht.
 2
 Die Mitglieder des Lehrkörpers der Universität und der Pädagogischen
 Hochschule sind diesem Reglement nicht unterstellt.
@@ -340,7 +339,6 @@ c) Schulleben:
 5–10 %
 d) Weiterbildung:
 3–5 %.
-
 6
 
 415.0.11
@@ -857,6 +855,8 @@ Beschluss
 30.11.2021
 30.11.2021
 30.11.2021
+04.03.2022
+04.03.2022
 
 Berührtes Element
 Erlass
@@ -870,6 +870,8 @@ Art. 3 Abs. 1, b)
 Art. 14 Abs. 1, d)
 Art. 14 Abs. 1, e)
 Art. 14 Abs. 3
+Erlasstitel
+Art. 2 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -883,6 +885,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 
 Inkrafttreten
 01.03.2016
@@ -896,6 +900,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.02.2022
+01.02.2022
 
 Quelle (ASF seit 2002)
 2016_036
@@ -909,9 +915,13 @@ Quelle (ASF seit 2002)
 2021_158
 2021_158
 2021_158
+2022_026
+2022_026
 
 Inkrafttreten
 01.03.2016
+01.02.2022
+01.02.2022
 01.08.2021
 01.01.2022
 01.01.2022
@@ -925,6 +935,8 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2016_036
+2022_026
+2022_026
 2021_056
 2021_158
 2021_158
@@ -939,6 +951,8 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Erlasstitel
+Art. 2 Abs. 1
 Art. 3 Abs. 1, b)
 Art. 14 Abs. 1, d)
 Art. 14 Abs. 1, e)
@@ -953,6 +967,8 @@ Art. 53
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -965,6 +981,8 @@ geändert
 
 Beschluss
 14.03.2016
+04.03.2022
+04.03.2022
 26.05.2021
 30.11.2021
 30.11.2021
