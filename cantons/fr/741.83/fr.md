@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.83"
 title: "Beschluss über den Unterhalt, die Instandsetzung und die Erneuerung von Über- und Unterführungen von Nationalstrassen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.83/versions/5919/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.83/versions/7352/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4318"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté relatif à l'entretien, la réfection et la reconstruction des passages supérieurs et inférieurs des routes nationales
 
-du 05.06.1979 (version entrée en vigueur le 01.01.2003)
+du 05.06.1979 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,7 +51,7 @@ Arrête:
 
 <sup>2</sup> Les PS et les PI comprennent un ouvrage (pont, passerelle, passage, etc.) et un complément de route (parties entre les limites du domaine public de la route nationale et l'ouvrage).
 
-<sup>3</sup> Les installations aménagées dans, sur ou sous les PS et les PI, par le propriétaire de la route de croisement ou par des tiers (telles que conduits, signalisation, éclairage), ne sont pas régies par le présent arrêté. Conformément à la loi sur le domaine public, elles font l'objet d'une autorisation accordée par la Direction de l'aménagement, de l'environnement et des constructions à titre précaire et qui précise les conditions à observer.
+<sup>3</sup> Les installations aménagées dans, sur ou sous les PS et les PI, par le propriétaire de la route de croisement ou par des tiers (telles que conduits, signalisation, éclairage), ne sont pas régies par le présent arrêté. Conformément à la loi sur le domaine public, elles font l'objet d'une autorisation accordée par la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement à titre précaire et qui précise les conditions à observer.
 
 <sup>4</sup> Un schéma des définitions est annexé à cet arrêté (annexe 1).
 
@@ -99,7 +99,7 @@ Arrête:
 
 ###### Art. 10
 
-<sup>1</sup> La Direction de l'aménagement, de l'environnement et des constructions est chargée de veiller à ce que le présent arrêté soit remis aux propriétaires des routes de croisement, avec la liste et le repérage des croisements concernés.
+<sup>1</sup> La Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement est chargée de veiller à ce que le présent arrêté soit remis aux propriétaires des routes de croisement, avec la liste et le repérage des croisements concernés.
 
 ###### Art. 11
 
@@ -111,7 +111,7 @@ BL/AGS 1979 f 121 / d 125
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Schéma des définitions (art. 2 al. 4)](https://bdlf.fr.ch/api/annex_document_dictionaries/91)
+- [Annexe 1: Schéma des définitions (art. 2 al. 4)](https://bdlf.fr.ch/api/annex_document_dictionaries/3943)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -120,6 +120,8 @@ BL/AGS 1979 f 121 / d 125
 | 05.06.1979 | Acte | acte de base | 15.06.1979 | BL/AGS 1979 f 121 / d 125 |
 | 14.11.2002 | Art. 2 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 10 | modifié | 01.01.2003 | 2002_120 |
+| 18.03.2022 | Art. 2 al. 3 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 10 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -127,4 +129,6 @@ BL/AGS 1979 f 121 / d 125
 |---|---|---|---|---|
 | Acte | acte de base | 05.06.1979 | 15.06.1979 | BL/AGS 1979 f 121 / d 125 |
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 al. 3 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 10 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 10 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
