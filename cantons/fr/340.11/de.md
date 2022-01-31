@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "340.11"
 title: "Verordnung über den Straf- und Massnahmenvollzug"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/6906/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/340.11/versions/7274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6678"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Straf- und Massnahmenvollzug
 
 (SMVV)
 
-vom 05.12.2017 (Fassung in Kraft getreten am 01.01.2022)
+vom 05.12.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -130,7 +130,7 @@ beschliesst:
 
 <sup>1</sup> Die Eintritts- und Austrittsformalitäten werden für jeden Standort in einem internen Reglement der FRSA festgelegt.
 
-<sup>2</sup> Die Reglemente werden von der Sicherheits- und Justizdirektion (die Direktion) genehmigt.
+<sup>2</sup> Die Reglemente werden von der Sicherheits-, Justiz- und Sportdirektion (die Direktion) genehmigt.
 
 <sup>3</sup> Den Gefangenen steht ein Exemplar des sie betreffenden Reglements zur Verfügung.
 
@@ -564,6 +564,7 @@ beschliesst:
 |---|---|---|---|---|
 | 05.12.2017 | Erlass | Grunderlass | 01.01.2018 | 2017_107 |
 | 25.08.2020 | Art. 2 Abs. 1, p) | eingefügt | 01.01.2022 | 2020_099 |
+| 25.02.2022 | Art. 10 Abs. 2 | geändert | 01.02.2022 | 2022_025 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -571,3 +572,4 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 05.12.2017 | 01.01.2018 | 2017_107 |
 | Art. 2 Abs. 1, p) | eingefügt | 25.08.2020 | 01.01.2022 | 2020_099 |
+| Art. 10 Abs. 2 | geändert | 25.02.2022 | 01.02.2022 | 2022_025 |
