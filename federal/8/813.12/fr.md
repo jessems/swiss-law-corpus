@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220101-fr-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20220201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la mise sur le marché et l’utilisation<br>des produi
 
 (Ordonnance sur les produits biocides, OPBio)
 
-du 18 mai 2005 (Etat le 1<sup>er</sup> janvier 2022)
+du 18 mai 2005 (Etat le 1<sup>er</sup> février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1462,7 +1462,7 @@ Les équivalences entre les expressions figurant dans règlement (UE) n<sup>o</s
 
 | Union européenne | Suisse |
 |---|---|
-| *a. Expressions en allemand* |  |
+| a. Expressions en allemand |  |
 | Gemisch | Zubereitung |
 | Erzeugnis | Gegenstand |
 | Bereitstellung auf dem Markt | Inverkehrbringen nach Artikel 4 Absatz 1 Buchstabe i des Chemikaliengesetzes vom 15. Dezember 2000 |
@@ -1471,7 +1471,7 @@ Les équivalences entre les expressions figurant dans règlement (UE) n<sup>o</s
 | Zugangsbescheinigung | Zugangsbescheinigung nach Artikel 2 Absatz 2 Buchstabe e |
 | befasste bzw. bewertende zuständige Behörde | Anmeldestelle bzw. Beurteilungsstellen |
 | vereinfachtes Zulassungsverfahren | vereinfachte Zulassung |
-| *b. Expressions en français* |  |
+| b. Expressions en français |  |
 | Mélange | Préparation |
 | Article | Objet |
 | Mise à disposition sur le marché | Mise sur le marché selon l’art. 4, al. 1, let. i, de la loi du 15 décembre 2000 sur les produits chimiques |
@@ -1480,7 +1480,7 @@ Les équivalences entre les expressions figurant dans règlement (UE) n<sup>o</s
 | Lettre d’accès | Lettre d’accès selon l’art. 2, al. 2, let. e |
 | Autorité compétente réceptrice ou d’évaluation | Organe de réception des notifications (organe de réception des notifications) ou organes d’évaluation |
 | Procédure d’autorisation simplifiée | Autorisation simplifiée |
-| *c. Expressions en italien* |  |
+| c. Expressions en italien |  |
 | Miscela | Preparato |
 | Prodotto | Oggetto |
 | Messa a disposizione sul mercato | Immissione sul mercato secondo l’articolo 4 capoverso 1 lettera i della legge del 15 dicembre 2000 sui prodotti chimici |
@@ -1513,16 +1513,16 @@ Les équivalences entre les expressions figurant dans les actes de l’UE auxque
 
 | Union européenne | Suisse |
 |---|---|
-| *a. Deutsche Ausdrücke:* |  |
+| a. Deutsche Ausdrücke: |  |
 | in Mitgliedstaaten zur Verwendung zugelassen | in der Schweiz zur Verwendung zugelassen |
 | die Mitgliedstaaten bewerten | die Beurteilungsstellen (BS) bewerten |
 | Rückstandshöchstgehalte (RHG) | Höchstkonzentrationen bzw. Höchstwerte |
 | Antrag | Gesuch |
-| *b. Expressions françaises:* |  |
+| b. Expressions françaises: |  |
 | autorisés à des fins d’utilisation dans les États membres | autorisés à des fins d’utilisation en Suisse |
 | les États membres étudient | les Organes d’évaluation (OE) étudient |
 | limites maximales de résidus (LMR) | concentrations maximales ou valeurs maximales |
-| *c. Italienische Ausdrücke:* |  |
+| c. Italienische Ausdrücke: |  |
 | autorizzati per l’impiego negli Stati membri | autorizzati per l’impiego in Svizzera |
 | gli Stati membri valutare | gli Servizi di valutazione (SV) valutare |
 | livelli massimi di residui (LMR) | concentrazioni massime o valori massimi |
@@ -2135,7 +2135,7 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^249]: Introduite par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2022 (RO 2020 5125).
 [^250]: Introduit par le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 817).
 [^251]: Le contenu de la liste des substances actives qui se prêtent à la procédure simplifiée n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 1. La version en vigueur est celle du 1er septembre 2021.
-[^252]: Le contenu de la liste de l’Union des substances actives approuvées n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 2. La version en vigueur est celle du 1er septembre 2021.
+[^252]: Le contenu de la liste de l’Union des substances actives approuvées n’est pas publié dans le RO. La liste peut être consultée gratuitement sous www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits biocides > Annexe 2. La version en vigueur est celle du 1er février 2022.
 [^253]: Cf. note de bas de page relative à l’art. 1b, al. 3.
 [^254]: RS 814.600
 [^255]: RS 814.610
