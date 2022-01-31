@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211586/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Ordonnance sur la gouvernance de la digitalisation et des
 systèmes d'information de l'Etat
-du 28.06.2021 (version entrée en vigueur le 01.01.2022)
+du 28.06.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
@@ -93,7 +93,6 @@ d'outils, méthodes ou prestations et ayant comme finalité la digitalisation ou
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 e)
-
 f)
 
 2
@@ -138,7 +137,6 @@ Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 c)
 d)
 e)
-
 f)
 g)
 
@@ -284,7 +282,6 @@ de l'Etat;
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 b)
-
 c)
 d)
 e)
@@ -581,8 +578,7 @@ La Commission informatique des autorités judiciaires (ci-après: la CIAJ) est
 une commission spécialisée au sens de l'article 15 dont le domaine de compétence s'étend à l'ensemble des autorités judiciaires telles qu'elles sont définies
 à l'article 3 de la loi du 31 mai 2010 sur la justice, à l'exception des préfets.
 2
-Elle est rattachée administrativement à la Direction de la sécurité et de la
-justice et est présidée par un ou une juge cantonal-e.
+Elle est rattachée administrativement à la Direction de la sécurité, de la justice et du sport et est présidée par un ou une juge cantonal-e.
 3
 Elle est dotée d'un bureau dont la présidence est assurée par le ou la secrétaire général-e du Tribunal cantonal.
 Art. A1-2 Composition
@@ -596,7 +592,8 @@ d) un magistrat ou une magistrate représentant les tribunaux d'arrondissement;
 e) un magistrat ou une magistrate représentant les justices de paix;
 f)
 un magistrat ou une magistrate représentant le Tribunal des mineurs;
-g) une personne représentant la Direction de la sécurité et de la justice;
+g) une personne représentant la Direction de la sécurité, de la justice et du
+sport;
 h) une personne représentant le SITel;
 i)
 une personne représentant le Conseil de la magistrature.
@@ -625,8 +622,10 @@ Art. A2-1 Statut
 1
 La Commission informatique de l'enseignement (CIEns) est une commission spécialisée au sens de l'article 15.
 2
-Elle est rattachée administrativement à la Direction de l'instruction publique, de la culture et du sport et est présidée par un ou une chef -fe de service de l'enseignement auprès de la Direction de l'instruction publique, de la
-culture et du sport, de la Direction de l'économie et de l'emploi ou de la Direction des institutions, de l'agriculture et des forêts.
+Elle est rattachée administrativement à la Direction de la formation et des
+affaires culturelles et est présidée par un ou une chef-fe de service de l'enseignement auprès de la Direction de la formation et des affaires culturelles, de
+la Direction de l'économie, de l'emploi et de la formation professionnelle ou
+de la Direction des institutions, de l'agriculture et des forêts.
 3
 
 Son secrétariat est assumé par le Centre de compétences Fritic.
@@ -818,8 +817,7 @@ ANNEXE 6 – Centre de compétences Fritic (art. 2 al. 1)
 Art. A6-1 Dispositions générales
 1
 Le Centre de compétences Fritic (Fritic) est un centre pédagogique cantonal
-des technologies de l'information et de la communication dans l'enseignement, subordonné à la Direction de l'instruction publique, de la culture et du
-sport.
+des technologies de l'information et de la communication dans l'enseignement, subordonné à la Direction de la formation et des affaires culturelles.
 2
 Le périmètre d'activités de Fritic comprend, d'une part, les outils de gestion
 administrative (programme d'harmonisation de l'administration des écoles –
@@ -847,18 +845,17 @@ service;
 b) il met en œuvre les projets informatiques pédagogiques préalablement
 validés par la commission spécialisée dont il dépend; le SITel peut participer aux comités de pilotage;
 c) il assure la formation et l'assistance du personnel enseignant;
-
+d) il crée et met à disposition la documentation et les documents de formation correspondant aux solutions informatiques pédagogiques et aux
+prestations qu'il fournit;
 19
 
 Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-d)
+e)
 
-il crée et met à disposition la documentation et les documents de formation correspondant aux solutions informatiques pédagogiques et aux
-prestations qu'il fournit;
-e) il assure l'évolution fonctionnelle, la maintenance, l'exploitation et l'assistance des usagers et usagères en ce qui concerne les solutions informatiques pédagogiques qu'il fournit;
+il assure l'évolution fonctionnelle, la maintenance, l'exploitation et l'assistance des usagers et usagères en ce qui concerne les solutions informatiques pédagogiques qu'il fournit;
 f)
 il participe à l'élaboration de la stratégie cantonale d'intégration des médias et des technologies de l'information et de la communication (MITIC) et en pilote la mise en œuvre;
 g) il élabore le SDI en ce qui concerne le domaine de l'éducation et le soumet, pour préavis, à la commission spécialisée dont il dépend;
@@ -925,47 +922,87 @@ Elément touché
 
 28.06.2021
 14.12.2021
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Acte
 Art. A2-2 al. 1, a)
+Art. A1-1 al. 2
+Art. A1-2 al. 1, g)
+Art. A2-1 al. 2
+Art. A6-1 al. 1
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
+modifié
 modifié
 
 Entrée en
 vigueur
 01.07.2021
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.07.2021
+01.02.2022
+01.02.2022
+01.02.2022
 01.01.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2021_087
 2021_186
+2022_018
+2022_018
+2022_018
+2022_018
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. A1-1 al. 2
+Art. A1-2 al. 1, g)
+Art. A2-1 al. 2
 Art. A2-2 al. 1, a)
+Art. A6-1 al. 1
 
 Type de
 modification
 acte de base
 modifié
+modifié
+modifié
+modifié
+modifié
 
 Adoption
 28.06.2021
+18.02.2022
+18.02.2022
+18.02.2022
 14.12.2021
+18.02.2022
 
 22
 
 2021_087
+2022_018
+2022_018
+2022_018
 2021_186
+2022_018

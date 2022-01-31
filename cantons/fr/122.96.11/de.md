@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.96.11"
 title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211586/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.96.11
 Verordnung über die Governance der Digitalisierung und
 der Informationssysteme des Staates
-vom 28.06.2021 (Fassung in Kraft getreten am 01.01.2022)
+vom 28.06.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. Oktober 2001 über die Organisation des
@@ -91,7 +91,6 @@ oder Leistungen mit der Zweckbestimmung Digitalisierung oder Informationssysteme
 Governance der Digitalisierung und der Informationssysteme des Staates – V
 
 e)
-
 f)
 
 2
@@ -136,7 +135,6 @@ Governance der Digitalisierung und der Informationssysteme des Staates – V
 c)
 d)
 e)
-
 f)
 g)
 
@@ -565,8 +563,8 @@ Art. A1-1 Status
 Die Informatikkommission für die Gerichtsbehörden (IKGB) ist eine ITFachkommission im Sinne von Artikel 15. Ihr Zuständigkeitsbereich erstreckt sich auf alle Gerichtsbehörden, wie sie in Artikel 3 des Justizgesetzes
 vom 31. Mai 2010 definiert werden, mit Ausnahme der Oberamtspersonen.
 2
-Sie ist administrativ der Sicherheits- und Justizdirektion zugewiesen und
-wird von einer Kantonsrichterin oder einem Kantonsrichter präsidiert.
+Sie ist administrativ der Sicherheits-, Justiz- und Sportdirektion zugewiesen
+und wird von einer Kantonsrichterin oder einem Kantonsrichter präsidiert.
 3
 Sie verfügt über ein Büro, das von der Generalsekretärin oder vom Generalsekretär des Kantonsgerichts geleitet wird.
 Art. A1-2 Zusammensetzung
@@ -595,7 +593,7 @@ Zwangsmassnahmengerichts;
 einer Magistratsperson als Vertretung der Bezirksgerichte;
 einer Magistratsperson als Vertretung der Friedensgerichte;
 einer Magistratsperson als Vertretung des Jugendstrafgerichts;
-einer Person als Vertretung der Direktion für Sicherheit und Justiz;
+einer Person als Vertretung der Sicherheits-, Justiz- und Sportdirektion;
 einer Person als Vertretung des ITA;
 einer Person als Vertretung des Justizrats.
 
@@ -617,7 +615,9 @@ Art. A2-1 Status
 1
 Die Kommission für Informatik im Unterrichtswesen (IKU) ist eine ITFachkommission im Sinne von Artikel 15.
 2
-Sie ist administrativ der Direktion für Erziehung, Kultur und Sport zugewiesen und wird von einer Dienstchefin oder einem Dienstchef im Unterrichtswesen bei der Direktion für Erziehung, Kultur und Sport, der Volkswirtschaftsdirektion oder der Direktion der Institutionen und der Land- und Forstwirtschaft präsidiert.
+Sie ist administrativ der Direktion für Bildung und kulturelle Angelegenheiten zugewiesen und wird von einer Dienstchefin oder einem Dienstchef im
+Unterrichtswesen bei der Direktion für Bildung und kulturelle Angelegenheiten, der Volkswirtschafts- und Berufsbildungsdirektion oder der Direktion
+der Institutionen und der Land- und Forstwirtschaft präsidiert.
 3
 Die Fachstelle Fritic führt ihr Sekretariat.
 
@@ -731,10 +731,8 @@ Art. A4-3 Besondere Aufgaben
 Die KGSI hat folgende besondere Aufgaben:
 a)
 b)
-
 c)
 d)
-
 e)
 f)
 
@@ -815,7 +813,7 @@ ANHANG 6 – Fachstelle Fritic (Art. 2 Abs. 1)
 
 Art. A6-1 Allgemeine Bestimmungen
 1
-Die Fachstelle Fritic ist ein kantonales pädagogisches Zentrum für die Informations- und Kommunikationstechnologien im Unterricht, das der Direktion für Erziehung, Kultur und Sport untersteht.
+Die Fachstelle Fritic ist ein kantonales pädagogisches Zentrum für die Informations- und Kommunikationstechnologien im Unterricht, das der Direktion für Bildung und kulturelle Angelegenheiten untersteht.
 2
 Der Tätigkeitsbereich der Fachstelle Fritic umfasst einerseits die Verwaltungsmanagementtools (Programm zur Harmonisierung der Schulverwaltungs-Informationssysteme – HAE-Programm – und seine Fortsetzungen)
 und andererseits die pädagogischen IT-Tools. Organisatorisch deckt sie den
@@ -917,38 +915,82 @@ Governance der Digitalisierung und der Informationssysteme des Staates – V
 Beschluss
 28.06.2021
 14.12.2021
+18.02.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Berührtes Element
 Erlass
 Art. A2-2 Abs. 1, a)
+Art. A1-1 Abs. 2
+Art. A1-2 Abs. 1, g)
+Art. A2-1 Abs. 2
+Art. A6-1 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.07.2021
-2021_087
 01.01.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2021_087
 2021_186
+2022_018
+2022_018
+2022_018
+2022_018
+
+Inkrafttreten
+01.07.2021
+01.02.2022
+01.02.2022
+01.02.2022
+01.01.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2021_087
+2022_018
+2022_018
+2022_018
+2021_186
+2022_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. A1-1 Abs. 2
+Art. A1-2 Abs. 1, g)
+Art. A2-1 Abs. 2
 Art. A2-2 Abs. 1, a)
+Art. A6-1 Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 28.06.2021
+18.02.2022
+18.02.2022
+18.02.2022
 14.12.2021
+18.02.2022
 
 22
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.07.2021
-2021_087
-01.01.2022
-2021_186
