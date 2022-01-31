@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/6878/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7273/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi du 20 septembre 1967 sur le notariat
 
 (RN)
 
-du 07.10.1986 (version entrée en vigueur le 01.09.2021)
+du 07.10.1986 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -69,7 +69,7 @@ Arrête:
 
 ###### Art. 6 Assurance-responsabilité civile (art. 11 LN)
 
-<sup>1</sup> Le notaire doit conclure une assurance-responsabilité civile pour un montant minimal de 5 millions de francs. La Direction de la sécurité et de la justice peut adapter ce montant à l'évolution du coût de la vie.
+<sup>1</sup> Le notaire doit conclure une assurance-responsabilité civile pour un montant minimal de 5 millions de francs. La Direction de la sécurité, de la justice et du sport peut adapter ce montant à l'évolution du coût de la vie.
 
 <sup>2</sup> La suppression ou la réduction de l'assurance-responsabilité civile doit être annoncée par la compagnie d'assurance à la Commission.
 
@@ -304,6 +304,7 @@ BL/AGS 1986 f 281 / d 288
 | 28.06.2016 | Art. 24 | modifié | 01.07.2016 | 2016_091 |
 | 28.06.2016 | Art. 28 | modifié | 01.07.2016 | 2016_091 |
 | 15.06.2021 | Art. 1 al. 1, b) | abrogé | 01.09.2021 | 2021_082 |
+| 25.02.2022 | Art. 6 al. 1 | modifié | 01.02.2022 | 2022_024 |
 
 # Tableau des modifications – Par article
 
@@ -320,6 +321,7 @@ BL/AGS 1986 f 281 / d 288
 | Art. 6 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 6 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
+| Art. 6 al. 1 | modifié | 25.02.2022 | 01.02.2022 | 2022_024 |
 | Art. 8 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 11 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 11a | introduit | 08.10.1991 | 01.11.1991 | BL/AGS 1991 f 541 / d 552 |
