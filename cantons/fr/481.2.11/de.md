@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.2.11"
 title: "Reglement der Kantons- und Universitätsbibliothek"
 lang: "de"
-version: "2014-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.2.11/versions/6263/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.2.11/versions/8578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6019"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement der Kantons- und Universitätsbibliothek
 
-vom 02.03.1993 (Fassung in Kraft getreten am 01.10.2014)
+vom 02.03.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -38,7 +38,7 @@ beschliesst:
 
 <sup>2</sup> Er bereitet die Geschäfte vor, die die Kommission zu behandeln hat.
 
-<sup>3</sup> Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die EKSD) angestellt; er untersteht dem Amt für Kultur.
+<sup>3</sup> Der Direktor wird von der Direktion für Bildung und kulturelle Angelegenheiten (die BKAD) angestellt; er untersteht dem Amt für Kultur.
 
 ###### Art. 2 Kommission – Zusammensetzung
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### Art. 4 Kommission – Sitzungen
 
-<sup>1</sup> Die Kommission tagt mindestens zweimal im Jahr und sooft es der Präsident für nötig hält. Sie muss aussserdem einberufen werden, wenn die EKSD oder drei Mitglieder es verlangen.
+<sup>1</sup> Die Kommission tagt mindestens zweimal im Jahr und sooft es der Präsident für nötig hält. Sie muss aussserdem einberufen werden, wenn die BKAD oder drei Mitglieder es verlangen.
 
 <sup>2</sup> Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### Art. 5 Kommission – Büro
 
-<sup>1</sup> Das Büro der Kommission setzt sich aus dem Präsidenten, dem Vizepräsidenten und einem von der Kommission bezeichneten Kommissionsmitglied zusammen. Der Direktor der Bibliothek und der Vertreter der EKSD können mit beratender Stimme an den Sitzungen teilnehmen.
+<sup>1</sup> Das Büro der Kommission setzt sich aus dem Präsidenten, dem Vizepräsidenten und einem von der Kommission bezeichneten Kommissionsmitglied zusammen. Der Direktor der Bibliothek und der Vertreter der BKAD können mit beratender Stimme an den Sitzungen teilnehmen.
 
 <sup>2</sup> Das Büro prüft die von der Kommission zu behandelnden Geschäfte im voraus und stellt ihr Anträge.
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>1</sup> Die Koordinationsgruppe erstellt für jeden Bereich in Zusammenarbeit mit den Verantwortlichen der dezentralen Bibliotheken ein Konzept für die Aufteilung der Werke auf die Zentralbibliothek und die dezentralen Bibliotheken.
 
-<sup>2</sup> Jedes Aufteilungskonzept muss vom Direktor und vom Rektorat der Universität genehmigt werden. Bei Uneinigkeit entscheidet die EKSD.
+<sup>2</sup> Jedes Aufteilungskonzept muss vom Direktor und vom Rektorat der Universität genehmigt werden. Bei Uneinigkeit entscheidet die BKAD.
 
 <sup>3</sup> Jedes Konzept berücksichtigt, welche Werke über den Voranschlag der Universität und welche über den Voranschlag für Neuanschaffungen der Zentralbibliothek erworben wurden.
 
@@ -159,7 +159,7 @@ beschliesst:
 
 ###### Art. 17 Benützung und Ausleihe
 
-<sup>1</sup> Die Öffnungszeiten der Zentralbibliothek werden von der EKSD auf Antrag des Direktors festgesetzt.
+<sup>1</sup> Die Öffnungszeiten der Zentralbibliothek werden von der BKAD auf Antrag des Direktors festgesetzt.
 
 <sup>2</sup> Die Öffnungszeiten der dezentralen Bibliotheken müssen grundsätzlich jenen der Zentralbibliothek entsprechen.
 
@@ -173,13 +173,13 @@ beschliesst:
 
 ###### Art. 18 Zuständigkeit
 
-<sup>1</sup> Die EKSD entscheidet über jeden Tausch und jede Veräusserung eines Kulturgutes, das zu den Sammlungen der Bibliothek gehört.
+<sup>1</sup> Die BKAD entscheidet über jeden Tausch und jede Veräusserung eines Kulturgutes, das zu den Sammlungen der Bibliothek gehört.
 
 <sup>2</sup> Der Direktor entscheidet über jede Ausleihe oder Hinterlegung eines wertvollen oder geschichtlich bedeutenden Kulturgutes aus den Sammlungen der Bibliothek.
 
 <sup>3</sup> Der Vertrag nennt die Auflagen und Bedingungen, die an die Ausleihe, die Hinterlegung oder den Tausch geknüpft sind.
 
-<sup>4</sup> Die EKSD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger oder des Bibliotheksbetriebes beschränken oder verweigern.
+<sup>4</sup> Die BKAD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger oder des Bibliotheksbetriebes beschränken oder verweigern.
 
 ###### Art. 19 Erwerb von Gegenständen und Sammlungen
 
@@ -208,19 +208,19 @@ beschliesst:
 
 <sup>1</sup> Der Fonds wird gespiesen durch:
 
-- a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
+- a) Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die direkten Kantonssteuern[^1] gewährt werden;
 - b) den Ertrag des Fondsvermögens;
 - c) alle übrigen Mittel, die ihm zugewiesen werden können.
 
-<sup>2</sup> In den Fonds können mit dem Einverständnis der EKSD Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
+<sup>2</sup> In den Fonds können mit dem Einverständnis der BKAD Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
 
 ###### Art. 23 Zuständigkeit
 
-<sup>1</sup> Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so ist der Staatsrat zuständig.
+<sup>1</sup> Die BKAD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so ist der Staatsrat zuständig.
 
 ###### Art. 24 Verwaltung
 
-<sup>1</sup> Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom 10. Dezember 2007 über die kulturellen Angelegenheiten eingesetzt wird, verwaltet.
+<sup>1</sup> Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom 10. Dezember 2007 über die kulturellen Angelegenheiten[^2] eingesetzt wird, verwaltet.
 
 # 7 Schlussbestimmungen
 
@@ -251,6 +251,15 @@ BL/AGS 1993 f 165 / d 163
 | 04.02.2003 | Art. 22 | geändert | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 23 | geändert | 01.01.2003 | 2003_029 |
 | 30.09.2014 | Art. 24 | geändert | 01.10.2014 | 2014_074 |
+| 04.03.2022 | Art. 1 Abs. 3 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 8 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 17 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 18 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 18 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 22 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 23 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -258,12 +267,24 @@ BL/AGS 1993 f 165 / d 163
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.03.1993 | 01.01.1993 | BL/AGS 1993 f 165 / d 163 |
 | Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 Abs. 3 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 4 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 5 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 5 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 8 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 17 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 17 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 18 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 18 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 18 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 22 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 22 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 23 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 23 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 24 | geändert | 30.09.2014 | 01.10.2014 | 2014_074 |
+
+[^1]: SGF 631.1
+[^2]: SGF 480.11
