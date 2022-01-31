@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.11"
 title: "Reglement über die Wirtschaftsförderung"
 lang: "fr"
-version: "2018-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.11/versions/5925/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.11/versions/7454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5977"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la promotion économique
 
 (RPEc)
 
-du 18.09.2018 (version entrée en vigueur le 01.10.2018)
+du 18.09.2018 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -111,7 +111,7 @@ Arrête:
 
 <sup>1</sup> Les structures régionales de cautionnement prévues à l'article 9 LPEc comprennent la société coopérative Cautionnement romand et son antenne fribourgeoise, l'association Cautionnement Fribourg (CRC-PME Fribourg).
 
-<sup>2</sup> Le Conseil d'Etat décide, sur la proposition de la Direction de l'économie et de l'emploi (ci-après: la Direction), de la prise de participation au capital de la société coopérative Cautionnement romand.
+<sup>2</sup> Le Conseil d'Etat décide, sur la proposition de la Direction de l'économie, de l'emploi et de la formation professionnelle (ci-après: la Direction), de la prise de participation au capital de la société coopérative Cautionnement romand.
 
 <sup>3</sup> Les montants nécessaires au financement des activités de l'association CRC-PME Fribourg liées au cautionnement supracantonal sont portés au budget de la Promotion économique du canton de Fribourg (ci-après: la Promotion économique).
 
@@ -361,9 +361,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 18.09.2018 | Acte | acte de base | 01.10.2018 | 2018_079 / 2018_079a |
+| 08.04.2022 | Art. 6 al. 2 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 18.09.2018 | 01.10.2018 | 2018_079 / 2018_079a |
+| Art. 6 al. 2 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
