@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.31"
 title: "Verordnung über die Annahme des kantonalen Richtplans"
 lang: "de"
-version: "2018-10-15"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/6607/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.31/versions/7344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4345"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Annahme des kantonalen Richtplans
 
-vom 02.10.2018 (Fassung in Kraft getreten am 15.10.2018)
+vom 02.10.2018 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug dieser Verordnung beauftragt.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt wird mit dem Vollzug dieser Verordnung beauftragt.
 
 <sup>2</sup> Das Bau- und Raumplanungsamt ist für die Verwaltung und die Nachführung des kantonalen Richtplans sowie die Koordination der raumplanerischen Tätigkeit im Kanton zuständig. Der Richtplan wird beim BRPA aufbewahrt, wo er eingesehen werden kann.
 
@@ -66,9 +66,11 @@ Am 19.08.2020 hat der Bundesrat die andere Teile des kantonalen Richtplans geneh
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.10.2018 | Erlass | Grunderlass | 15.10.2018 | 2018_085 |
+| 18.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.10.2018 | 15.10.2018 | 2018_085 |
+| Art. 2 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
