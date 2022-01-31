@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.21"
 title: "Beschluss betreffend die Benützung von öffentlichen oder privaten Grundstücken des Staates zwecks Erstellung von Ferienhäusern"
 lang: "fr"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.21/versions/5384/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.21/versions/7450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5841"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant l'utilisation du domaine public ou privé de l'Etat en vue de la construction de maisons de vacances
 
-du 31.12.1963 (version entrée en vigueur le 01.01.2008)
+du 31.12.1963 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -33,7 +33,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> L'utilisation d'un bien-fonds, propriété publique ou privée du canton, en vue de la construction de maisons de vacances, cottages, week-end houses, cabanes de pêche ou autres immeubles est subordonnée à l'octroi d'une autorisation à bien plaire par la Direction des institutions, de l'agriculture et des forêts ou la Direction de l'aménagement, de l'environnement et des constructions selon qu'il s'agit respectivement du domaine privé ou du domaine public de l'Etat; elles se consultent réciproquement.
+<sup>1</sup> L'utilisation d'un bien-fonds, propriété publique ou privée du canton, en vue de la construction de maisons de vacances, cottages, week-end houses, cabanes de pêche ou autres immeubles est subordonnée à l'octroi d'une autorisation à bien plaire par la Direction des institutions, de l'agriculture et des forêts ou la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement selon qu'il s'agit respectivement du domaine privé ou du domaine public de l'Etat; elles se consultent réciproquement.
 
 <sup>2</sup> L'octroi du permis de construire est toujours réservé.
 
@@ -68,9 +68,9 @@ Arrête:
 
 - I. Octroi de l'autorisation ou transfert
   -  Examen de la requête, fixation de l'emplacement:
-  -  par cabane de pêcheur, émolument unique: Fr. 60
-  -  par maison de vacances, émolument unique: Fr. 310
-  -  Transfert d'une autorisation pour maison de vacances (payables dès le dépôt de la demande): Fr. 310
+  -  par cabane de pêcheur, émolument unique:
+  -  par maison de vacances, émolument unique:
+  -  Transfert d'une autorisation pour maison de vacances (payables dès le dépôt de la demande):
 - II. Taxes annuelles
   -  Cabanes de pêcheurs professionnels: la taxe en vigueur jusqu'au 31 décembre 2001 est majorée de 10 % dès le 1<sup>er</sup> janvier 2002. Les cabanes de pêcheurs professionnels ne peuvent être ni habitées ni louées.
   -  Maison de vacances: la taxe globale en vigueur jusqu'au 31 décembre 2001 est majorée de 10 %. La taxe est en plus augmentée lorsqu'un agrandissement d'immeuble est réalisé ou a été réalisé dès le 1<sup>er</sup> janvier 1994.
@@ -83,7 +83,7 @@ Arrête:
 
 ###### Art. 8
 
-<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts et la Direction de l'aménagement, de l'environnement et des constructions, chacune dans le domaine de ses compétences, sont chargées de l'exécution du présent arrêté qui entre en vigueur le 1<sup>er</sup> janvier 1964.[^1]
+<sup>1</sup> La Direction des institutions, de l'agriculture et des forêts et la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement, chacune dans le domaine de ses compétences, sont chargées de l'exécution du présent arrêté qui entre en vigueur le 1<sup>er</sup> janvier 1964.[^1]
 
 ###### Art. 9
 
@@ -107,6 +107,8 @@ BL/AGS 1963 f 147 / d 145
 | 14.11.2002 | Art. 1 | modifié | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 8 | modifié | 01.01.2003 | 2002_120 |
 | 08.04.2003 | Art. 2 | modifié | 01.01.2003 | 2003_054 |
+| 18.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 8 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -115,6 +117,7 @@ BL/AGS 1963 f 147 / d 145
 | Acte | acte de base | 31.12.1963 | 01.01.1964 | BL/AGS 1963 f 147 / d 145 |
 | Art. 1 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 2 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 2 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 6 | modifié | 07.03.1983 | 01.01.1983 | BL/AGS 1983 f 113 / d 115 |
@@ -122,5 +125,6 @@ BL/AGS 1963 f 147 / d 145
 | Art. 6 | modifié | 11.09.2001 | 01.01.2002 | BL/AGS 2001 f 361 / d 365 |
 | Art. 8 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 8 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 
 [^1]: Cet arrêté a été abrogé par l'art. 14 let. a de l'ordonnance du 27 novembre 2007 relative à l'établissement d'un contrat nature pour les chalets de vacances sur le domaine de l'Etat au bord du lac de Neuchâtel (ROF 2007_115). Il a ensuite été remis en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2008 par l'ordonnance du 04.10.2010 abrogeant l'ordonnance du 27.11.2007 relative à l'établissement d'un contrat nature pour les chalets de vacances sur le domaine de l'Etat au bord du lac de Neuchâtel (ROF 2010_103).

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.21"
 title: "Beschluss betreffend die Benützung von öffentlichen oder privaten Grundstücken des Staates zwecks Erstellung von Ferienhäusern"
 lang: "de"
-version: "2008-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.21/versions/5384/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/750.21/versions/7450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5841"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss betreffend die Benützung von öffentlichen oder privaten Grundstücken des Staates zwecks Erstellung von Ferienhäusern
 
-vom 31.12.1963 (Fassung in Kraft getreten am 01.01.2008)
+vom 31.12.1963 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Benützung von öffentlichen oder privaten Grundstücken des Staates für die Erstellung von Ferien-, Land-, Wochenendhäuschen, von Fischerhütten oder andern Bauten bedarf einer Bewilligung auf Zusehen hin, die durch die Direktion der Institutionen und der Land- und Forstwirtschaft oder die Raumplanungs-, Umwelt- und Baudirektion erteilt wird, je nachdem, ob es sich um privaten oder öffentlichen Grund und Boden des Staates handelt; die beiden Direktionen sprechen sich untereinander ab.
+<sup>1</sup> Die Benützung von öffentlichen oder privaten Grundstücken des Staates für die Erstellung von Ferien-, Land-, Wochenendhäuschen, von Fischerhütten oder andern Bauten bedarf einer Bewilligung auf Zusehen hin, die durch die Direktion der Institutionen und der Land- und Forstwirtschaft oder die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt erteilt wird, je nachdem, ob es sich um privaten oder öffentlichen Grund und Boden des Staates handelt; die beiden Direktionen sprechen sich untereinander ab.
 
 <sup>2</sup> Die Baubewilligung bleibt stets vorbehalten.
 
@@ -68,9 +68,9 @@ beschliesst:
 
 - I. Erteilung oder Übertrag der Bewilligung
   -  Prüfung des Gesuches, Bestimmung des Platzes:
-  -  pro Fischerhütte: einmalige Gebühr: Fr. 60
-  -  pro Ferienhaus: einmalige Gebühr: Fr. 310
-  -  Übertragung der Bewilligung für Ferienhäuser (zahlbar bei Einreichung des Gesuches): Fr. 310
+  -  pro Fischerhütte: einmalige Gebühr:
+  -  pro Ferienhaus: einmalige Gebühr:
+  -  Übertragung der Bewilligung für Ferienhäuser (zahlbar bei Einreichung des Gesuches):
 - II. Jährliche Abgaben
   -  Hütte für Berufsfischer: Die bis zum 31. Dezember 2001 geltende Abgabe wird ab 1. Januar 2002 um 10 Prozent heraufgesetzt. Die Hütten der Berufsfischer dürfen weder bewohnt noch vermietet werden.
   -  Ferienhäuser: Die bis zum 31. Dezember 2001 geltende Abgabe wird um 10 Prozent heraufgesetzt. Die Abgabe wird zudem erhöht, wenn das Gebäude vergrössert wird oder nach dem 1. Januar 1994 vergrössert wurde.
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### Art. 8
 
-<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft und die Raumplanungs-, Umwelt- und Baudirektion sind, jede in ihrem Kompetenzbereich, mit der Ausführung dieses Beschlusses beauftragt, der am 1. Januar 1964 in Kraft tritt.[^1]
+<sup>1</sup> Die Direktion der Institutionen und der Land- und Forstwirtschaft und die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt sind, jede in ihrem Kompetenzbereich, mit der Ausführung dieses Beschlusses beauftragt, der am 1. Januar 1964 in Kraft tritt.[^1]
 
 ###### Art. 9
 
@@ -107,6 +107,8 @@ BL/AGS 1963 f 147 / d 145
 | 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
 | 14.11.2002 | Art. 8 | geändert | 01.01.2003 | 2002_120 |
 | 08.04.2003 | Art. 2 | geändert | 01.01.2003 | 2003_054 |
+| 18.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -115,6 +117,7 @@ BL/AGS 1963 f 147 / d 145
 | Erlass | Grunderlass | 31.12.1963 | 01.01.1964 | BL/AGS 1963 f 147 / d 145 |
 | Art. 1 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 2 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
 | Art. 6 | geändert | 07.03.1983 | 01.01.1983 | BL/AGS 1983 f 113 / d 115 |
@@ -122,5 +125,6 @@ BL/AGS 1963 f 147 / d 145
 | Art. 6 | geändert | 11.09.2001 | 01.01.2002 | BL/AGS 2001 f 361 / d 365 |
 | Art. 8 | geändert | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 8 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 
 [^1]: Dieser Beschluss ist durch Art. 14 Bst. a der Verordnung vom 27. November 2007 über die Naturverträge für die Ferienhäuser auf den Grundstücken des Staates am Ufer des Neuenburgersees aufgehoben (ASF 2007_115). Er ist danach durch die Verordnung vom 04.10.2010 zur Aufhebung der Verordnung vom 27.11.2007 über die Naturverträge für die Ferienhäuser auf den Grundstücken des Staates am Ufer des Neuenburgersees (ASF 2010_103) rückwirkend auf den 1. Januar 2008 wieder in Kraft gesetzt worden.
