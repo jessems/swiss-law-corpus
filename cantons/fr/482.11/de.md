@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2012-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/6267/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.11/versions/7322/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter
 
 (ARKGSG)
 
-vom 17.08.1993 (Fassung in Kraft getreten am 01.10.2012)
+vom 17.08.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Das Unterstützungsgesuch ist zusammen mit einer Beschreibung des Projekts, einem detaillierten Voranschlag und einem Finanzierungsplan schriftlich an das Amt für Kulturgüter zu richten. Auf Verlangen hat der Gesuchsteller alle weiteren Auskünfte und Belege nachzuliefern.
 
-<sup>2</sup> Die Direktion für Erziehung, Kultur und Sport (die Direktion) entscheidet auf Antrag der Kulturgüterkommission (die Kommission) über die Gewährung und die Art der Unterstützung.
+<sup>2</sup> Die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) entscheidet auf Antrag der Kulturgüterkommission (die Kommission) über die Gewährung und die Art der Unterstützung.
 
 <sup>3</sup> Ist die Unterstützung finanzieller Art, so hat sie die Form einer Subvention.
 
@@ -747,6 +747,7 @@ BL/AGS 1993 f 373 / d 377
 | 09.11.2010 | Art. 33 | geändert | 01.07.2010 | 2010_117 |
 | 26.06.2012 | Art. 10 | geändert | 01.03.2012 | 2012_054 |
 | 25.09.2012 | Art. 41 | geändert | 01.10.2012 | 2012_088 |
+| 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -754,6 +755,7 @@ BL/AGS 1993 f 373 / d 377
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
 | Art. 2 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 2 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 6 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 6 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
 | Art. 8 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
