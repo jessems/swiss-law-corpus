@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220101-it-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20220201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)**[^1]**
 
-del 29 settembre 1995 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 29 settembre 1995 (Stato 1° febbraio 2022) (Stato 1° febbraio 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1674,5 +1674,5 @@ Allegato 4
 [^291]: Non pubblicato nella RU (art. 1). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1 dell ’OPre
 [^292]: Non pubblicato nella RU (art. 3c). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazioni mediche > Allegato 1a dell OPre.
 [^293]: Non pubblicato nella RU (art. 20a). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
-[^294]: Non pubblicato nella RU (art. 28). La modifica può essere consultata all ’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > ww.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
+[^294]: Non pubblicato nella RU (art. 28). La mod. può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi (EMAp).
 [^295]: Lʼelenco può essere consultata all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
