@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.4.12"
 title: "Verordnung über die Prüfungen am Konservatorium"
 lang: "de"
-version: "2012-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.12/versions/6365/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.4.12/versions/7318/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5030"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Prüfungen am Konservatorium
 
-vom 05.04.2005 (Fassung in Kraft getreten am 01.09.2012)
+vom 05.04.2005 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2 Technische Bestimmungen
 
-<sup>1</sup> Die Direktion für Erziehung, Kultur und Sport (EKSD) kann zusätzliche technische Bestimmungen, insbesondere über das Prüfungsprogramm, erlassen.
+<sup>1</sup> Die Direktion für Bildung und kulturelle Angelegenheiten (BKAD) kann zusätzliche technische Bestimmungen, insbesondere über das Prüfungsprogramm, erlassen.
 
 ###### Art. 3 Bestimmungen über die Examinatorinnen oder Examinatoren und die Prüfungskommissionen – Ausstand der Examinatorinnen oder Examinatoren
 
@@ -248,29 +248,29 @@ beschliesst:
 
 <sup>1</sup> Der Misserfolg an der Übertrittsprüfung kann innert zehn Tagen ab Mitteilung der Resultate bei der Examinatorin oder beim Examinator mit schriftlicher und begründeter Einsprache angefochten werden.
 
-###### Art. 53 Rechtsmittel bei der Übertrittsprüfung – Beschwerde bei der EKSD
+###### Art. 53 Rechtsmittel bei der Übertrittsprüfung – Beschwerde bei der BKAD
 
-<sup>1</sup> Gegen den neuen Entscheid der Examinatorin oder des Examinators kann innert dreissig Tagen ab Mitteilung bei der EKSD Beschwerde erhoben werden.
+<sup>1</sup> Gegen den neuen Entscheid der Examinatorin oder des Examinators kann innert dreissig Tagen ab Mitteilung bei der BKAD Beschwerde erhoben werden.
 
 <sup>2</sup> …
 
 ###### Art. 54 Rechtsmittel bei der Übertrittsprüfung – Beschwerde beim Kantonsgericht
 
-<sup>1</sup> Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde erhoben werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind anwendbar.
+<sup>1</sup> Gegen den Entscheid der BKAD kann beim Kantonsgericht Beschwerde erhoben werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind anwendbar.
 
 ###### Art. 55 Rechtsmittel bei anderen Prüfungen – Einsprache
 
 <sup>1</sup> Der Misserfolg an einer Prüfung und der Ausschluss von weiteren Prüfungen können innert zehn Tagen ab Mitteilung der Resultate bei der Prüfungskommission mit einer schriftlichen und begründeten Einsprache angefochten werden.
 
-###### Art. 56 Rechtsmittel bei anderen Prüfungen – Beschwerde bei der EKSD
+###### Art. 56 Rechtsmittel bei anderen Prüfungen – Beschwerde bei der BKAD
 
-<sup>1</sup> Gegen den neuen Entscheid der Prüfungskommission kann innert dreissig Tagen ab Mitteilung bei der EKSD Beschwerde erhoben werden.
+<sup>1</sup> Gegen den neuen Entscheid der Prüfungskommission kann innert dreissig Tagen ab Mitteilung bei der BKAD Beschwerde erhoben werden.
 
-<sup>2</sup> Die EKSD prüft den Entscheid der Prüfungskommission auf Einhaltung der Organisations- und Verfahrensregeln und auf Willkür.
+<sup>2</sup> Die BKAD prüft den Entscheid der Prüfungskommission auf Einhaltung der Organisations- und Verfahrensregeln und auf Willkür.
 
 ###### Art. 57 Rechtsmittel bei anderen Prüfungen – Beschwerde beim Kantonsgericht
 
-<sup>1</sup> Gegen den Entscheid der EKSD kann beim Kantonsgericht Beschwerde erhoben werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind anwendbar.
+<sup>1</sup> Gegen den Entscheid der BKAD kann beim Kantonsgericht Beschwerde erhoben werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege sind anwendbar.
 
 ###### Art. 57a Übergangsbestimmungen
 
@@ -328,6 +328,14 @@ beschliesst:
 | 21.08.2012 | Art. 27 | aufgehoben | 01.09.2012 | 2012_064 |
 | 21.08.2012 | Art. 28 | aufgehoben | 01.09.2012 | 2012_064 |
 | 21.08.2012 | Art. 29 | aufgehoben | 01.09.2012 | 2012_064 |
+| 04.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 53 | Titel geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 53 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 54 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 56 | Titel geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 56 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 56 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 57 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -336,6 +344,7 @@ beschliesst:
 | Erlass | Grunderlass | 05.04.2005 | 01.05.2005 | 2005_038 |
 | Art. 1 | geändert | 19.09.2006 | 01.09.2006 | 2006_094 |
 | Art. 1 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
+| Art. 2 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 8 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Abschnitt 2 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 9 | geändert | 18.08.2009 | 01.09.2009 | 2009_087 |
@@ -365,9 +374,16 @@ beschliesst:
 | Abschnitt 3.2 | aufgehoben | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 36–51 | aufgehoben | 18.08.2009 | 01.09.2009 | 2009_087 |
 | Art. 53 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 53 | Titel geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 53 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 54 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 54 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 56 | geändert | 03.11.2008 | 01.01.2009 | 2008_123 |
+| Art. 56 | Titel geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 56 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 56 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 57 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 57 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 57a | eingefügt | 18.08.2009 | 01.09.2009 | 2009_087 |
 
 [^1]: Datum des Inkrafttretens des Artikels 16 Bst. b: 1. September 2010.
