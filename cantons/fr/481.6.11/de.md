@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.6.11"
 title: "Reglement des Naturhistorischen Museums"
 lang: "de"
-version: "2014-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.6.11/versions/6266/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.6.11/versions/8582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5481"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement des Naturhistorischen Museums
 
-vom 02.02.1993 (Fassung in Kraft getreten am 01.10.2014)
+vom 02.02.1993 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>3</sup> Er bereitet die Geschäfte vor, welche die Kommission zu behandeln hat.
 
-<sup>4</sup> Der Direktor wird von der Direktion für Erziehung, Kultur und Sport (die EKSD) angestellt; er untersteht dem Amt für Kultur.
+<sup>4</sup> Der Direktor wird von der Direktion für Bildung und kulturelle Angelegenheiten (die BKAD) angestellt; er untersteht dem Amt für Kultur.
 
 ###### Art. 2 Kommission – Zusammensetzung
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### Art. 4 Kommission – Sitzungen
 
-<sup>1</sup> Die Kommission tagt mindestens zweimal pro Jahr und sooft der Präsident es für nötig hält. Sie muss ausserdem einberufen werden, wenn die EKSD oder drei Mitglieder dies verlangen.
+<sup>1</sup> Die Kommission tagt mindestens zweimal pro Jahr und sooft der Präsident es für nötig hält. Sie muss ausserdem einberufen werden, wenn die BKAD oder drei Mitglieder dies verlangen.
 
 <sup>2</sup> Sie ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
 
@@ -87,13 +87,13 @@ beschliesst:
 
 ###### Art. 7 Tausch, Veräusserung, Ausleihe und Hinterlegung von Gegenständen und Sammlungen
 
-<sup>1</sup> Die EKSD entscheidet über Tausch und Veräusserung eines bedeutenden Gegenstandes aus den Sammlungen des Museums.
+<sup>1</sup> Die BKAD entscheidet über Tausch und Veräusserung eines bedeutenden Gegenstandes aus den Sammlungen des Museums.
 
 <sup>2</sup> Der Direktor entscheidet über Ausleihe und Hinterlegung eines Gegenstandes aus den Sammlungen des Museums.
 
 <sup>3</sup> Der Vertrag nennt die Auflagen und Bedingungen, die mit der Ausleihe, der Hinterlegung oder dem Tausch verbunden sind.
 
-<sup>4</sup> Die EKSD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger oder der Institutionsführung beschränken oder verweigern.
+<sup>4</sup> Die BKAD und der Direktor können solche Geschäfte aus Gründen des Kulturgüterschutzes, des Persönlichkeitsschutzes, des Willens der Hinterleger oder der Institutionsführung beschränken oder verweigern.
 
 ###### Art. 8 Kauf von Gegenständen und Sammlungen
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### Art. 9 Verzeichnis der Sammlungen
 
-<sup>1</sup> Das Museum erlässt in Zusammenarbeit mit den betroffenen Instituten der Universität und den betroffenen Dienststellen Richtlinien für die Erstellung der Verzeichnisse. Diese Richtlinien sind von der EKSD zu genehmigen.
+<sup>1</sup> Das Museum erlässt in Zusammenarbeit mit den betroffenen Instituten der Universität und den betroffenen Dienststellen Richtlinien für die Erstellung der Verzeichnisse. Diese Richtlinien sind von der BKAD zu genehmigen.
 
 <sup>2</sup> Sie sorgt für eine regelmässige Nachführung der Verzeichnisse.
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>1</sup> Die wissenschaftlichen und didaktischen Geräte, die für den naturwissenschaftlichen Unterricht an den Anstalten des Staates verwendet werden, sind vom betroffenen Organ, von der betroffenen Dienststelle oder Anstalt zu erfassen.
 
-<sup>2</sup> Hat ein wissenschaftliches oder didaktisches Gerät für seinen Anwender offensichtlich keinen praktischen Nutzen mehr, sondern ist einzig noch historisch von Interesse, so informiert das betroffene Organ, die betroffene Dienststelle oder Anstalt das Museum darüber. Nachdem das Museum die Stellungnahme der EKSD eingeholt hat, kann es entscheiden, ob es dieses Gerät in seine Sammlungen aufnehmen will.
+<sup>2</sup> Hat ein wissenschaftliches oder didaktisches Gerät für seinen Anwender offensichtlich keinen praktischen Nutzen mehr, sondern ist einzig noch historisch von Interesse, so informiert das betroffene Organ, die betroffene Dienststelle oder Anstalt das Museum darüber. Nachdem das Museum die Stellungnahme der BKAD eingeholt hat, kann es entscheiden, ob es dieses Gerät in seine Sammlungen aufnehmen will.
 
 # 3 Ausstellungen und andere Veranstaltungen
 
@@ -127,7 +127,7 @@ beschliesst:
 
 ###### Art. 13 Ausstellungen – Öffnungszeiten
 
-<sup>1</sup> Die Ausstellungen sind der Öffentlichkeit während den von der EKSD auf Antrag des Direktors festgesetzten Zeiten zugänglich.
+<sup>1</sup> Die Ausstellungen sind der Öffentlichkeit während den von der BKAD auf Antrag des Direktors festgesetzten Zeiten zugänglich.
 
 <sup>2</sup> Der Direktor kann auf Anfrage, vor allem für Schulen oder Gruppen, Besuche ausserhalb der Öffnungszeiten bewilligen.
 
@@ -152,19 +152,19 @@ beschliesst:
 
 <sup>1</sup> Der Fonds wird gespiesen durch:
 
-- a) die Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die Kantonssteuern gewährt werden;
+- a) die Vermächtnisse, Schenkungen und Zuwendungen, die ihm nach Artikel 36 Bst. m des Gesetzes über die direkten Kantonssteuern[^2] gewährt werden;
 - b) den Ertrag des Fondsvermögens;
 - c) alle anderen Mittel, die ihm zugewiesen werden können.
 
-<sup>2</sup> In den Fonds können mit dem Einverständnis der EKSD auch Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
+<sup>2</sup> In den Fonds können mit dem Einverständnis der BKAD auch Zuwendungen fliessen, deren Zweckbestimmung vom Schenkenden vorgeschlagen wird.
 
 ###### Art. 17 Zuständigkeit
 
-<sup>1</sup> Die EKSD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so entscheidet der Staatsrat.
+<sup>1</sup> Die BKAD entscheidet über die Verwendung des Fonds. Übersteigt der Betrag 20'000 Franken, so entscheidet der Staatsrat.
 
 ###### Art. 18 Verwaltung
 
-<sup>1</sup> Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom 10. Dezember 2007 über die kulturellen Angelegenheiten eingesetzt wird, verwaltet.
+<sup>1</sup> Der Fonds wird von der Kommission, die in Artikel 18 des Reglements vom 10. Dezember 2007 über die kulturellen Angelegenheiten[^3] eingesetzt wird, verwaltet.
 
 # 5 Schlussbestimmungen
 
@@ -198,6 +198,15 @@ BL/AGS 1993 f 107 / d 107
 | 04.02.2003 | Art. 16 | geändert | 01.01.2003 | 2003_029 |
 | 04.02.2003 | Art. 17 | geändert | 01.01.2003 | 2003_029 |
 | 30.09.2014 | Art. 18 | geändert | 01.10.2014 | 2014_074 |
+| 04.03.2022 | Art. 1 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 7 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 7 Abs. 4 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 9 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 11 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 13 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 16 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 17 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -205,14 +214,25 @@ BL/AGS 1993 f 107 / d 107
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.02.1993 | 01.01.1993 | BL/AGS 1993 f 107 / d 107 |
 | Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 4 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 4 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 7 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 7 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 7 Abs. 4 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 9 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 9 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 11 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 11 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 13 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 13 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 16 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 16 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 17 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 17 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 18 | geändert | 30.09.2014 | 01.10.2014 | 2014_074 |
 
 [^1]: Heute: Mathematisch-Naturwissenschaftliche und Medizinische Fakultät.
+[^2]: SGF 631.1
+[^3]: SGF 480.11
