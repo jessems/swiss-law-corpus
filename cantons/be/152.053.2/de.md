@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.2"
 title: "Direktionsverordnung über die Berechtigungen der Direktion für Inneres und Justiz für die zentralen Personendatensammlungen"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209994/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33622"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Direktionsverordnung
 über die Berechtigungen der Direktion für Inneres und Justiz für die
 zentralen Personendatensammlungen (PDS DV DIJ)
-vom 24.09.2021 (Stand 01.11.2021)
+vom 24.09.2021 (Stand 01.02.2022)
 
 Die Direktion für Inneres und Justiz des Kantons Bern,
 gestützt auf Artikel 8 des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)1), Artikel
@@ -93,18 +93,28 @@ Allemann
 Änderungstabelle - nach Beschluss
 Beschluss
 24.09.2021
+20.12.2021
+20.12.2021
 
 Inkrafttreten
 01.11.2021
+01.02.2022
+01.02.2022
 
 Element
 Erlass
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 21-083
+22-001
+22-001
 
 152.053.2
 
@@ -113,26 +123,35 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Anhang 1
+Anhang 2
 
 Beschluss
 24.09.2021
+20.12.2021
+20.12.2021
 
 Inkrafttreten
 01.11.2021
+01.02.2022
+01.02.2022
 
 Änderung
 Erstfassung
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 21-083
+22-001
+22-001
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V1
 
 1.1.1 Abteilung Finanzen und Ressourcen
-Zweck: Berechnung der Kostenbeteiligung der Betroffenen und Unterhaltspflichtigen, wenn Leistungen für
-Kinder mit besonderem Förder- und Schutzbedarf im
-Sinne des KFSG3 bezogen werden.
+Zweck: Berechnung der Kostenbeteiligung der Betroffenen und Unterhaltspflichtigen, wenn Leistungen für Kinder mit besonderem Förder- und Schutzbedarf im Sinne
+des KFSG3 bezogen werden.
 
 1
 
@@ -205,7 +224,7 @@ Basisprofil
 Anhang 1 zu Artikel 2 Absatz 2 Buchstabe a
 152.053.2-A1
 
-(Stand 01.11.2021)
+(01.02.2022)
 
 Berechtigungsregeln der DIJ für die GERES-Plattform
 
@@ -304,8 +323,6 @@ X
 X
 
 Personenstatus (aktiv, weggezogen, verstorben)
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
 
 5 J.
 Kt.
@@ -324,6 +341,9 @@ Alle
 Alle
 
 Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
 
 Konfession
 Staatsangehörigkeit
@@ -375,19 +395,11 @@ Basisprofil
 3
 152.053.2-A1
 
-Alter
-
 Geschlecht
 
 Staatsangehörigkeit
 
 Personenstatus (aktiv, weggezogen, verstorben)
-
-Meldeverhältnis (Niederlassung, Aufenthalt,
-anderer Wohnsitz)
-
-Alle
-
 Alle
 
 Alle
@@ -410,6 +422,8 @@ Alle
 
 Alle
 
+Standardprofil 11: Haushalt
+
 2.2 Systeme Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
 2.2.1 EVOK
 - Bezug von Personendaten via GERES-Webservice
@@ -419,6 +433,10 @@ da in der Applikation u.a. Namen und Adressinformationen weder persistent gespei
 etc.)
 - Entwicklung, Wartung, Betrieb und Support:
 DV Bern AG (siehe Ziff. 2.3.1)
+
+X
+
+X
 
 X
 
@@ -452,6 +470,13 @@ X
 
 Art. 14 KDSG, gesperrte Personen einsehen
 
+Alter
+
+Alle
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
 Datenraum
 
 Alle
@@ -470,24 +495,200 @@ Standardprofil 12: Ausweis- und Schriftensperre
 
 5 J.
 
-Standardprofil 11: Haushalt
-X
-
 Standardprofil 10: Konfession
-
 X
 
 Standardprofil 9: Eltern-/Kindbeziehungen
-
 X
 
 Standardprofil 8: KS-Massnahmen
 
+Standardprofil 7: ES-Massnahmen
+
 Standardprofil 6: ZEMIS-Nummer
 
-X
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 1: AHV - Nummer
+
+Basisprofil
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+Standardprofil 4: Bevölkerungsbewegung
+
+152.053.2-A1
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+4
+
+3 Grundbuchämter
+3.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt; Delegation an Leitungen der regionalen Ämter bzw. Dienststellen-Leiterinnen und Leiter
+3.1.1 Mitarbeiterinnen und Mitarbeiter, die mit der Beurteilung von Gesuchen zur Befreiung von der Handänderungssteuer befasst sind
+Zweck: Beurteilung von Gesuchen zur Befreiung von
+der Handänderungssteuer
+3.1.2 Mitarbeiterinnen und Mitarbeiter, die mit der Eintragung von berechtigten Personen im Grundbuch befasst sind
+Zweck: Überprüfung der Datenhoheit bei Mutationen in
+der ZPV
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+5 J.
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+jährlich
+
+Kt.
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Alle
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Staatsangehörigkeit
+
+Konfession
+
+Geschlecht
+
+Alter
+
+Datenraum
+
+Historisierung
+
+Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
+
+Standardprofil 11: Haushalt
+
+Standardprofil 10: Konfession
+
+Standardprofil 9: Eltern-/Kindbeziehungen
+
+Standardprofil 8: KS-Massnahmen
 
 Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 1: AHV - Nummer
+
+Basisprofil
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+Standardprofil 4: Bevölkerungsbewegung
+
+152.053.2-A1
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+5
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+4.1.1 alle Mitarbeiterinnen und Mitarbeiter
+Zweck: Erfüllung der gesetzlichen Aufgaben
+4.1.2 Mitarbeiterinnen und Mitarbeiter mit Aufgabengebiet «Exmissionen»
+Zweck: Erfüllung der gesetzlichen Aufgaben
+x
+x
+
+x
+x
+x
+
+4 Regierungsstatthalterämter
+
+4.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Regierungsstatthalterinnen und Regierungsstatthalter sowie Stellvertretung
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Staatsangehörigkeit
+
+Konfession
+
+Geschlecht
+
+Alter
+
+Datenraum
+
+Historisierung
+
+Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
+
+Standardprofil 11: Haushalt
+
+Standardprofil 10: Konfession
+
+Standardprofil 9: Eltern-/Kindbeziehungen
+
+Standardprofil 8: KS-Massnahmen
+
+Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
 
 Standardprofil 5: Ausländerrecht
 
@@ -495,35 +696,342 @@ Standardprofil 4: Bevölkerungsbewegung
 
 Standardprofil 3: Zivilstandsangaben
 
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
+
 Basisprofil
+
+6
+152.053.2-A1
 
 GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
 GERES V
 
-Standardprofil 2: Heimatort / Staatsangehörigkeit
+4.2.1 Glaux Soft AG
+- Auftrag: Entwicklung, Wartung, Betrieb und Support
+der Geschäftsverwaltung Evidence
+- Berechtigte: Business Analyst, Software-Entwickler,
+1st Level Support
+x
+x
 
-152.053.2-A1
+4.2 Beauftragte Antragsrecht: Geschäftsleitung der Regierungsstatthalterinnen und Regierungsstatthalter
+
+x
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Staatsangehörigkeit
+
+Konfession
+
+Geschlecht
+
+Alter
+
+Datenraum
+
+Historisierung
+
+Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
+
+Standardprofil 11: Haushalt
+
+Standardprofil 10: Konfession
+
+Standardprofil 9: Eltern-/Kindbeziehungen
+
+Standardprofil 8: KS-Massnahmen
+
+Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 4: Bevölkerungsbewegung
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 2: Heimatort / Staatsangehörigkeit
 
 Standardprofil 1: AHV - Nummer
 
-4
+Basisprofil
 
-5
+7
+152.053.2-A1
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+5.1.1 alle Mitarbeiterinnen und Mitarbeiter
+Zweck: Datenabfragen zwecks Aufgabenerfüllung
+(ZGB, KESG1, KESV2)
+
+1
+
+2
+
+BSG 213.316
+BSG 213.316.1
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Geschlecht
+Konfession
+Staatsangehörigkeit
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+5 J.
+Kt
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Alter
+
+5.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Präsidien der 11 KESB-Standorte; Leitung GL-Sekretariat/Geschäftsstelle
+
+Datenraum
+
+5 Kindes- und Erwachsenenschutzbehörde KESB
+
+Historisierung
+
+x
+
+Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
+
+Standardprofil 11: Haushalt
+
+Standardprofil 10: Konfession
+
+Standardprofil 9: Eltern-/Kindbeziehungen
+
+Standardprofil 8: KS-Massnahmen
+
+Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 4: Bevölkerungsbewegung
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
+
+Basisprofil
+
+8
+152.053.2-A1
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+6.1.1 alle Mitarbeiterinnen und Mitarbeiter
+Zweck: Erfüllung der der AKB übertragenen Bundesaufgaben und kantonalen Aufgaben
+x
+x
+x
+x
+x
+x
+x
+x
+x
+x
+
+Geschlecht
+
+5 J.
+Kt.
+Alle
+Alle
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Alle
+Alle
+Alle
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Staatsangehörigkeit
+
+Konfession
+
+Alter
+
+6.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Leitung Informatik, Abteilungsleitung Support und Dienstleistungen ASD
+
+Datenraum
+
+6 Ausgleichskasse des Kantons Bern AKB
+
+Historisierung
+
+x
+
+Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
+
+Standardprofil 11: Haushalt
+
+Standardprofil 10: Konfession
+
+Standardprofil 9: Eltern-/Kindbeziehungen
+
+Standardprofil 8: KS-Massnahmen
+
+Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 4: Bevölkerungsbewegung
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
+
+Basisprofil
+
+9
+152.053.2-A1
+
+GERES-Profile und -Funktionalitäten nach den Anhängen 1 und 2
+GERES V
+
+7.1.1 Personen mit Eintrag im bernischen Notariatsregister des Kantons Bern; diplomierte Notariatsfachangestellte; Kanzleipersonal
+Zweck: Erfüllung hauptberuflicher Aufgaben; Sicherstellung der korrekten Anmeldung der Urschriften in Bezug
+auf die Personendaten beim Grundbuch- oder Handelsregisteramt
+x
+x
+x
+
+Staatsangehörigkeit
+
+Personenstatus (aktiv, weggezogen, verstorben)
+
+Kt.
+Alle
+Alle
+Alle
+Alle
+Alle
+Alle
+
+Art. 14 KDSG, gesperrte Personen einsehen
+
+Meldeverhältnis (Niederlassung, Aufenthalt,
+anderer Wohnsitz)
+
+Konfession
+
+Historisierung
+
+Mutationsrecht
+
+Standardprofil 12: Ausweis- und Schriftensperre
+
+Standardprofil 11: Haushalt
+
+Standardprofil 10: Konfession
+
+Standardprofil 9: Eltern-/Kindbeziehungen
+
+Geschlecht
+
+7.1 Personen mit Eintrag im Notariatsregister des Kantons Bern Antragsrecht: Personen mit Eintrag im Notariatsregister des Kantons Bern
+
+Alter
+
+7 Notariatswesen
+
+Datenraum
+
+x
+
+Standardprofil 8: KS-Massnahmen
+
+Standardprofil 7: ES-Massnahmen
+
+Standardprofil 6: ZEMIS-Nummer
+
+Standardprofil 5: Ausländerrecht
+
+Standardprofil 4: Bevölkerungsbewegung
+
+Standardprofil 3: Zivilstandsangaben
+
+Standardprofil 2: Heimatort / Staatsangehörigkeit
+
+Standardprofil 1: AHV - Nummer
+
+Basisprofil
+
+10
+152.053.2-A1
+
+11
 
 152.053.2-A1
+
 Stellungnahmen der Datenschutzaufsichtsstelle
 Datum Version
 14.09.2021
+01.02.2022
 
 Datum Stellungnahme
 14.09.2021
+09.12.2021
 
 1
 
 152.053.2-A2
 
 Anhang 2 zu Artikel 2 Absatz 2 Buchstabe b
-(Stand 01.11.2021)
+(01.02.2022)
 
 Berechtigungsregeln der DIJ für das Zentrale Personenverzeichnis ZPV
 ZPV-Profile gemäss Anhang 1 ZPV V
@@ -554,19 +1062,14 @@ ZPV-Profile gemäss Anhang 1 ZPV V
 Fachbereich obligatorische Krankenpflegeversicherung (inklusive Stellvertretungen)
 Zweck: Sicherstellen der Prüfung der
 Einhaltung der Krankenversicherungspflicht
+X
+X
 1.1.2 Mitarbeiterinnen und Mitarbeiter im
 Fachbereich Prämienverbilligung (inklusive Stellvertretungen)
 Zweck: Sicherstellen der Durchführung
 der Prämienverbilligung
-
 X
-
 X
-
-X
-
-X
-
 1.2 System Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV
 1.2.1 EVOK
 - Bezug von Personendaten via ZPVWebservice zur vollständigen Abbildung von Personendossiers, da in
@@ -576,27 +1079,148 @@ gespeichert noch gepflegt werden.
 - Entwicklung, Wartung, Betrieb und
 Support:
 DV Bern AG (siehe Ziff. 1.3.1)
-
 X
-
 X
-
 1.3 Beauftragte Antragsrecht: Applikationsverantwortliche und Stellvertretung ASV (Auftraggeber)
 1.3.1 DV Bern
 - Auftrag: Entwicklung, Wartung, Betrieb und Support von EVOK
 - Berechtigte: Business Analyst, Software-Entwickler
-
 X
-
 X
+2 Amt für Geoinformation AGI
+2.1 Systeme Antragsrecht: Leitung und Stellvertretung AGI sowie Leitung und Stellvertretung kantonales Grundbuchamt
+2.1.1 Capitastra
+
+x
+
+x
+
+x
 
 2
 
 152.053.2-A2
+ZPV-Profile gemäss Anhang 1 ZPV V
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Zweck: Führen des Grundbuchs (Grundbuchdaten eGB) und der AV-Registerdaten (GRUDA-AV)
+2.1.2 GRUDIS
+Zweck: Grundstückdaten-Informationsx
+x
+system für Berechtigte
+2.2 Beauftragte Antragsrecht: Leitung und Stellvertretung AGI sowie Leitung und Stellvertretung
+kantonales Grundbuchamt
+2.2.1 Bedag Solutions AG
+Auftrag: Entwicklung und Wartung von
+Capitastra und GRUDIS
+Berechtigte: Business Analyst (BA), Softx
+x
+x
+ware Developer (DEV)
+2.2.2 ICT DIJ
+Auftrag: Sicherstellen Servicemanagement GRIBE, insbesondere Betrieb, Testing und Support Capitastra und GRUDIS
+Berechtigte: Servicemanager und -manax
+x
+gerin
+3 Handelsregisteramt HRA
+3.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Amtsleitung und Stellvertretung
+3.1.1 alle Mitarbeiterinnen und Mitarbeiter
+Zweck: Führung Handelsregister
+x
+x
+4 Betreibungs- und Konkursämter
+4.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Amtsleitung und Stellvertretung
+4.1.1 Alle Mitarbeiterinnen und Mitarbeiter
+Zweck: Prüfung der örtlichen Zuständigkeit im Betreibung- und/oder Konkursverfahren sowie der Betreibungsfähigkeit, Abklärung von Vermögenswerten
+x
+x
+bei Dritten
+4.2 Systeme
+4.2.1 eXpert Betreibung
+Zweck: Bearbeitung von Betreibungsverfahren
+4.2.2 eXpert Konkurs
+Zweck: Bearbeitung von Konkursverfahren
+
+x
+
+x
+
+x
+
+x
+
+5 Grundbuchämter
+5.1 Mitarbeiterinnen und Mitarbeiter Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt; Delegation an Leitungen der regionalen Ämter bzw. Dienststellen-Leiterinnen und Leiter
+5.1.1 Mitarbeiterinnen und Mitarbeiter
+
+x
+
+x
+
+3
+
+152.053.2-A2
+ZPV-Profile gemäss Anhang 1 ZPV V
+Zweck: Führen des Grundbuchs
+
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+5.2 Systeme Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt sowie Leitung
+und Stellvertretung AGI
+5.2.1 Capitastra
+Zweck: Führen des Grundbuchs (Grundx
+x
+x
+buchdaten eGB) und der AV-Registerdaten (GRUDA-AV)
+5.2.2 GRUDIS
+Zweck: Grundstückdaten-Informationsx
+x
+system für Berechtigte
+5.3 Beauftragte Antragsrecht: Leitung und Stellvertretung kantonales Grundbuchamt sowie Leitung und Stellvertretung AGI
+5.3.1 Bedag Solutions AG
+Auftrag: Entwicklung und Wartung von
+Capitastra und GRUDIS
+Berechtigte: Business Analyst (BA), Soft- x
+x
+x
+ware Developer (DEV)
+5.3.2 ICT DIJ
+Auftrag: Sicherstellen Servicemanagement GRIBE, insbesondere Betrieb, Testing und Support Capitastra und GRUDIS
+Berechtigte: Servicemanager und -max
+x
+nagerin
 
 Stellungnahmen der Datenschutzaufsichtsstelle
 Datum Version
 14.09.2021
+01.02.2022
 
 Datum Stellungnahme
 14.09.2021
+09.12.2021
