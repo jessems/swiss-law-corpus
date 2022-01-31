@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "432.12.57"
 title: "Verordnung über die Bachelor-Ausbildung in Pflege an der Hochschule für Gesundheit Freiburg"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.57/versions/5321/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/432.12.57/versions/7309/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6617"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur la formation bachelor en soins infirmiers à la Haute Ecole de santé Fribourg
 
-du 19.09.2006 (version entrée en vigueur le 01.01.2018)
+du 19.09.2006 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg[^1]
 
@@ -272,7 +272,7 @@ F: non acquis – Résultat insuffisant exigeant la répétition du module
 
 <sup>1</sup> L'obtention du diplôme est subordonnée à l'acquisition des 180 crédits ECTS requis.
 
-<sup>2</sup> Le diplôme porte les signatures du directeur ou de la directrice de la HEdS-FR et du Directeur ou de la Directrice de la Direction de l'instruction publique, de la culture et du sport.
+<sup>2</sup> Le diplôme porte les signatures du directeur ou de la directrice de la HEdS-FR et du Directeur ou de la Directrice de la Direction de la formation et des affaires culturelles.
 
 ###### Art. 29 Exclusion définitive de la filière
 
@@ -391,11 +391,11 @@ F: non acquis – Résultat insuffisant exigeant la répétition du module
 
 ###### Art. 48 Recours
 
-<sup>1</sup> Les décisions prises sur réclamation peuvent faire l'objet d'un recours auprès de la Direction de l'instruction publique, de la culture et du sport.
+<sup>1</sup> Les décisions prises sur réclamation peuvent faire l'objet d'un recours auprès de la Direction de la formation et des affaires culturelles.
 
 <sup>2</sup> Le recours doit être déposé dans un délai de dix jours dès réception de la décision sur réclamation. Il s'exerce au moyen d'un acte écrit, motivé, daté et signé par la personne candidate ou par l'étudiant ou l'étudiante, voire par leur mandataire, et s'accompagne, le cas échéant, d'une procuration et des pièces nécessaires à son instruction.
 
-<sup>3</sup> Les décisions prises sur recours par la Direction de l'instruction publique, de la culture et du sport peuvent être attaquées auprès de la commission de recours de la HES-S2.
+<sup>3</sup> Les décisions prises sur recours par la Direction de la formation et des affaires culturelles peuvent être attaquées auprès de la commission de recours de la HES-S2.
 
 ###### Art. 49 Plainte
 
@@ -406,7 +406,7 @@ F: non acquis – Résultat insuffisant exigeant la répétition du module
 <sup>3</sup> L'autorité de plainte est:
 
 - a) le directeur ou la directrice de la HEdS-FR, lorsque la plainte est portée contre les actes ou omissions d'un membre du personnel enseignant de la HEdS-FR;
-- b) la Direction de l'instruction publique, de la culture et du sport, lorsque la plainte est portée contre les actes ou omissions du directeur ou de la directrice de la HEdS-FR.
+- b) la Direction de la formation et des affaires culturelles, lorsque la plainte est portée contre les actes ou omissions du directeur ou de la directrice de la HEdS-FR.
 
 <sup>4</sup> L'autorité de plainte établit les faits. Elle entend la personne visée par la plainte. Elle peut entendre oralement le plaignant ou la plaignante, si les circonstances le justifient. La décision sur plainte est rendue par écrit et est motivée.
 
@@ -434,6 +434,10 @@ F: non acquis – Résultat insuffisant exigeant la répétition du module
 | 09.12.2009 | Art. 39 | modifié | 01.01.2010 | 2009_136 |
 | 09.12.2009 | Art. 48 | modifié | 01.01.2010 | 2009_136 |
 | 19.12.2017 | Art. 40 | abrogé | 01.01.2018 | 2017_122 |
+| 04.03.2022 | Art. 28 al. 2 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 48 al. 1 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 48 al. 3 | modifié | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 49 al. 3, b) | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -447,9 +451,13 @@ F: non acquis – Résultat insuffisant exigeant la répétition du module
 | Art. 12 | modifié | 09.12.2009 | 01.01.2010 | 2009_136 |
 | Art. 22 | modifié | 09.12.2009 | 01.01.2010 | 2009_136 |
 | Art. 26 | modifié | 09.12.2009 | 01.01.2010 | 2009_136 |
+| Art. 28 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 31 | abrogé | 13.02.2007 | 01.01.2007 | 2007_028 |
 | Art. 39 | modifié | 09.12.2009 | 01.01.2010 | 2009_136 |
 | Art. 40 | abrogé | 19.12.2017 | 01.01.2018 | 2017_122 |
 | Art. 48 | modifié | 09.12.2009 | 01.01.2010 | 2009_136 |
+| Art. 48 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 48 al. 3 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 49 al. 3, b) | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 
 [^1]: Acte classé sous 428.83 jusqu'au 31.12.2015.
