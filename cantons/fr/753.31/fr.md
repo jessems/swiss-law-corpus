@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "753.31"
 title: "Beschluss zur Einführung von Massnahmen betreffend die Ferienhäuser auf den öffentlichen und privaten Grundstücken des Staates am Ufer des Neuenburgersees"
 lang: "fr"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.31/versions/6287/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/753.31/versions/7355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5740"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté instaurant des mesures concernant les maisons de vacances sur le domaine public et privé de l'Etat au bord du lac de Neuchâtel
 
-du 26.04.1983 (version entrée en vigueur le 01.04.2019)
+du 26.04.1983 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -113,7 +113,7 @@ Arrête:
 
 <sup>1</sup> Le périmètre de zone naturelle 6.1.2 let. d, à Font, comprenant la forêt riveraine (pinède), sans roselière, et considéré comme une zone tampon, est soumis au même régime que le périmètre voisin 6.2 let. b (art. 3 al. 5).
 
-<sup>2</sup> Le Conseil d'Etat peut accorder le transfert des autorisations concernant des maisons existantes dans le périmètre des zones naturelles et dans les périmètres affectés à l'urbanisation (zones d'aménagements publics), pour autant que les circonstances le permettent. La requête est adressée à la Direction de l'aménagement, de l'environnement et des constructions pour les maisons sises sur le domaine public et au Service des forêts et de la nature pour celles qui sont implantées sur le domaine privé de l'Etat.
+<sup>2</sup> Le Conseil d'Etat peut accorder le transfert des autorisations concernant des maisons existantes dans le périmètre des zones naturelles et dans les périmètres affectés à l'urbanisation (zones d'aménagements publics), pour autant que les circonstances le permettent. La requête est adressée à la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement pour les maisons sises sur le domaine public et au Service des forêts et de la nature pour celles qui sont implantées sur le domaine privé de l'Etat.
 
 ###### Art. 6 Champ d'application
 
@@ -147,6 +147,7 @@ BL/AGS 1983 f 171 / d 174
 | 02.04.2019 | Art. 2 al. 4 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 3 al. 4 | modifié | 01.04.2019 | 2019_023 |
 | 02.04.2019 | Art. 5 al. 2 | modifié | 01.04.2019 | 2019_023 |
+| 18.03.2022 | Art. 5 al. 2 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -164,5 +165,6 @@ BL/AGS 1983 f 171 / d 174
 | Art. 5 | modifié | 11.12.2001 | 01.01.2002 | 2002_008 |
 | Art. 5 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 5 al. 2 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
+| Art. 5 al. 2 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 
 [^1]: Cet arrêté a été abrogé par l'art. 14 let. b de l'ordonnance du 27 novembre 2007 relative à l'établissement d'un contrat nature pour les chalets de vacances sur le domaine de l'Etat au bord du lac de Neuchâtel (ROF 2007_115). Il a ensuite été remis en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2008 par l'ordonnance du 04.10.2010 abrogeant l'ordonnance du 27.11.2007 relative à l'établissement d'un contrat nature pour les chalets de vacances sur le domaine de l'Etat au bord du lac de Neuchâtel (ROF 2010_103).
