@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.22"
 title: "Reglement über die Agglomerationen"
 lang: "de"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.22/versions/6898/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.22/versions/7249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33575"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Agglomerationen
 
 (AggR)
 
-vom 17.08.2021 (Fassung in Kraft getreten am 01.09.2021)
+vom 17.08.2021 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### Art. 1 Betreuung von Agglomerationsprogrammen
 
-<sup>1</sup> Die mit der Umsetzung der Agglomerationspolitik des Bundes beauftragte Direktion, d. h. die Raumplanungs-, Umwelt- und Baudirektion (die Direktion), wird an den Arbeiten zur Ausarbeitung der Agglomerationsprogramme beteiligt. Sie wird über ihre Entwicklung informiert und angehört, insbesondere was die Massnahmen von kantonaler oder überregionaler Bedeutung betrifft.
+<sup>1</sup> Die mit der Umsetzung der Agglomerationspolitik des Bundes beauftragte Direktion, d. h. die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (die Direktion), wird an den Arbeiten zur Ausarbeitung der Agglomerationsprogramme beteiligt. Sie wird über ihre Entwicklung informiert und angehört, insbesondere was die Massnahmen von kantonaler oder überregionaler Bedeutung betrifft.
 
 <sup>2</sup> Die Agglomerationsprogramme müssen einer Vorprüfung unterzogen und in die öffentliche Vernehmlassung gegeben werden. Sie enthalten insbesondere eine Kostenschätzung der Massnahmen, die es dem Staat erlaubt, seine finanzielle Beteiligung zu veranschlagen.
 
@@ -56,9 +56,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 17.08.2021 | Erlass | Grunderlass | 01.09.2021 | 2021_093 |
+| 18.02.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 17.08.2021 | 01.09.2021 | 2021_093 |
+| Art. 1 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |

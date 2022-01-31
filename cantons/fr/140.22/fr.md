@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.22"
 title: "Reglement über die Agglomerationen"
 lang: "fr"
-version: "2021-09-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.22/versions/6898/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/140.22/versions/7249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33575"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les agglomérations
 
 (RAgg)
 
-du 17.08.2021 (version entrée en vigueur le 01.09.2021)
+du 17.08.2021 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,7 +27,7 @@ Arrête:
 
 ###### Art. 1 Accompagnement des projets d'agglomération
 
-<sup>1</sup> La Direction chargée de la mise en œuvre de la politique fédérale des agglomérations, soit la Direction de l'aménagement, de l'environnement et des constructions (ci-après: la Direction), est associée aux travaux relatifs à l'élaboration des projets d'agglomération. Elle est informée et consultée sur leur évolution, en particulier pour ce qui concerne les mesures d'importance cantonale ou suprarégionale.
+<sup>1</sup> La Direction chargée de la mise en œuvre de la politique fédérale des agglomérations, soit la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (ci-après: la Direction), est associée aux travaux relatifs à l'élaboration des projets d'agglomération. Elle est informée et consultée sur leur évolution, en particulier pour ce qui concerne les mesures d'importance cantonale ou suprarégionale.
 
 <sup>2</sup> Les projets d'agglomération doivent faire l'objet d'un examen préalable et d'une mise en consultation publique. Ils contiennent notamment une estimation des coûts des mesures permettant à l'Etat d'évaluer sa participation financière.
 
@@ -56,9 +56,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 17.08.2021 | Acte | acte de base | 01.09.2021 | 2021_093 |
+| 18.02.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 17.08.2021 | 01.09.2021 | 2021_093 |
+| Art. 1 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
