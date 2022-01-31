@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/26480/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 214.5.11
 Ausführungsreglement zum Gesetz über das Grundbuch
 (ARGBG)
-vom 09.12.1986 (Fassung in Kraft getreten am 01.12.2018)
+vom 09.12.1986 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 28. Februar 1986 über das Grundbuch (GBG);
@@ -49,7 +49,6 @@ Wählbarkeit (Art. 8 GBG)
 1
 Die allgemeinen Voraussetzungen für die Wählbarkeit der Mitglieder der
 Aufsichtsbehörde richten sich nach den Artikeln 9, 10 und 15 ff. des Justizgesetzes.
-
 1
 
 214.5.11
@@ -136,8 +135,7 @@ Aufgaben (Art. 10 GBG) – Zustellung von Weisungen
 1
 Die Weisungen der Aufsichtsbehörde werden der Direktion zugestellt und,
 soweit sie für die Ausübung ihres Berufes von Bedeutung sind:
-a) mit Genehmigung der Sicherheits- und Justizdirektion den Notarinnen
-und Notaren über die Präsidentin oder den Präsidenten der Notariatskammer und
+a) mit Genehmigung der Sicherheits-, Justiz- und Sportdirektion den Notarinnen und Notaren über die Präsidentin oder den Präsidenten der Notariatskammer und
 b) den Geometerinnen und Geometern über das Amt für Vermessung und
 Geomatik.
 Art. 17
@@ -1560,6 +1558,7 @@ Beschluss
 20.08.2013
 21.02.2017
 08.10.2018
+25.02.2022
 
 Berührtes Element
 Art. 62
@@ -1595,6 +1594,7 @@ Art. 69
 Art. 72a
 Art. 57
 Art. 54h Abs. 4
+Art. 16 Abs. 1, a)
 
 Änderungstyp
 geändert
@@ -1620,6 +1620,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1665,6 +1666,7 @@ Inkrafttreten
 01.10.2013
 01.04.2017
 01.12.2018
+01.02.2022
 
 Quelle (ASF seit 2002)
 2005_018
@@ -1700,6 +1702,7 @@ Quelle (ASF seit 2002)
 2013_051
 2017_018
 2018_088
+2022_024
 
 Inkrafttreten
 01.01.1987
@@ -1713,7 +1716,6 @@ Inkrafttreten
 01.01.2011
 01.04.2005
 01.04.2005
-01.04.2005
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 531 / d 547
@@ -1725,7 +1727,6 @@ BL/AGS 1986 f 531 / d 547
 2002_120
 2005_018
 2010_153
-2005_018
 2005_018
 2005_018
 
@@ -1742,11 +1743,9 @@ Art. 3
 Art. 4
 Art. 5
 Art. 6
-Art. 7
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 geändert
@@ -1770,7 +1769,6 @@ Beschluss
 30.11.2010
 22.02.2005
 22.02.2005
-22.02.2005
 
 23
 
@@ -1778,6 +1776,7 @@ Beschluss
 
 Grundbuch – R
 Berührtes Element
+Art. 7
 Art. 8
 Art. 8
 Art. 9
@@ -1792,6 +1791,7 @@ Art. 15
 Art. 16
 Art. 16
 Art. 16
+Art. 16 Abs. 1, a)
 Art. 17
 Art. 18
 Art. 18
@@ -1828,37 +1828,17 @@ Art. 43
 Art. 43
 Art. 44
 Art. 45
-Art. 46
-Art. 47
 
 Änderungstyp
 geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
 aufgehoben
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1874,10 +1854,28 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1886,6 +1884,7 @@ geändert
 geändert
 
 Beschluss
+22.02.2005
 14.11.2002
 22.02.2005
 22.02.2005
@@ -1900,6 +1899,7 @@ Beschluss
 14.11.2002
 03.12.2002
 22.02.2005
+25.02.2022
 22.02.2005
 14.11.2002
 22.02.2005
@@ -1936,12 +1936,11 @@ Beschluss
 20.08.2013
 22.02.2005
 22.02.2005
-22.02.2005
-22.02.2005
 
 24
 
 Inkrafttreten
+01.04.2005
 01.01.2003
 01.04.2005
 01.04.2005
@@ -1956,6 +1955,7 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.04.2005
+01.02.2022
 01.04.2005
 01.01.2003
 01.04.2005
@@ -1990,12 +1990,11 @@ Inkrafttreten
 01.04.2005
 01.04.2005
 01.10.2013
-01.04.2005
-01.04.2005
 01.04.2005
 01.04.2005
 
 Quelle (ASF seit 2002)
+2005_018
 2002_120
 2005_018
 2005_018
@@ -2010,6 +2009,7 @@ BL/AGS 1991 f 753 / d 767
 2002_120
 2002_132
 2005_018
+2022_024
 2005_018
 2002_120
 2005_018
@@ -2046,13 +2046,13 @@ BL/AGS 1991 f 753 / d 767
 2013_051
 2005_018
 2005_018
-2005_018
-2005_018
 
 214.5.11
 
 Grundbuch – R
 Berührtes Element
+Art. 46
+Art. 47
 Art. 48
 Art. 49
 Art. 50
@@ -2103,10 +2103,10 @@ Art. 62
 Art. 63
 Art. 63
 Art. 63
-Art. 64
-Art. 64
 
 Änderungstyp
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2155,12 +2155,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 geändert
 aufgehoben
 
 Beschluss
+22.02.2005
+22.02.2005
 22.02.2005
 22.02.2005
 22.02.2005
@@ -2211,12 +2211,12 @@ Beschluss
 07.11.1995
 14.11.2002
 22.02.2005
-07.11.1995
-22.02.2005
 
 25
 
 Inkrafttreten
+01.04.2005
+01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
@@ -2267,10 +2267,10 @@ Inkrafttreten
 01.01.1996
 01.01.2003
 01.04.2005
-01.01.1996
-01.04.2005
 
 Quelle (ASF seit 2002)
+2005_018
+2005_018
 2005_018
 2005_018
 2005_018
@@ -2321,13 +2321,13 @@ BL/AGS 1995 f 557 / d 556
 BL/AGS 1995 f 557 / d 556
 2002_120
 2005_018
-BL/AGS 1995 f 557 / d 556
-2005_018
 
 214.5.11
 
 Grundbuch – R
 Berührtes Element
+Art. 64
+Art. 64
 Art. 65
 Art. 66
 Art. 67
@@ -2350,6 +2350,8 @@ Abschnitt 4.2
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2370,6 +2372,8 @@ geändert
 geändert
 
 Beschluss
+07.11.1995
+22.02.2005
 22.02.2005
 22.02.2005
 22.02.2005
@@ -2393,6 +2397,8 @@ Beschluss
 26
 
 Inkrafttreten
+01.01.1996
+01.04.2005
 01.04.2005
 01.04.2005
 01.04.2005
@@ -2414,6 +2420,8 @@ Inkrafttreten
 01.01.1992
 
 Quelle (ASF seit 2002)
+BL/AGS 1995 f 557 / d 556
+2005_018
 2005_018
 2005_018
 2005_018

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/26480/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 214.5.11
 Règlement d'exécution de la loi sur le registre foncier
 (RELRF)
-du 09.12.1986 (version entrée en vigueur le 01.12.2018)
+du 09.12.1986 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 28 février 1986 sur le registre foncier (LRF);
@@ -48,7 +48,6 @@ Art. 4
 Eligibilité (Art. 8 LRF)
 1
 Les conditions générales d'éligibilité des membres de l'Autorité de surveillance sont celles des articles 9, 10 et 15 et suivants de la loi sur la justice.
-
 1
 
 214.5.11
@@ -136,8 +135,7 @@ Attributions (Art. 10 LRF) – Transmission des instructions
 1
 Les instructions de l'Autorité de surveillance sont transmises à la Direction
 et, dans la mesure où elles ont un intérêt pour l'exercice de leur profession,
-a) aux notaires, avec l'approbation de la Direction de la sécurité et de la
-justice, par l'intermédiaire du président ou de la présidente de la
+a) aux notaires, avec l'approbation de la Direction de la sécurité, de la justice et du sport, par l'intermédiaire du président ou de la présidente de la
 Chambre des notaires, et
 b) aux géomètres, par l'intermédiaire du Service du cadastre et de la géomatique.
 Art. 17
@@ -312,7 +310,6 @@ encore produire des procurations ou d'autres pièces justificatives à les produ
 Outre les éléments prescrits par l'article 27 de la loi, la décision contient:
 a) la composition de la commission de reconnaissance,
 b) la date du dépôt du cadastre transitoire au registre foncier,
-
 6
 
 214.5.11
@@ -958,13 +955,11 @@ Les modifications suivantes ont été approuvées:
 1. l'arrêté du 07.11.1995: approuvé par le Département fédéral de justice et
 police le 03.01.1996
 2. l'arrêté du 14.03.2000: approuvé par le Département fédéral de justice et
-police le 10.05.2000; à la même date, le Département a accordé au canton
-de Fribourg l'autorisation de tenir le registre foncier informatisé (cf. FO
+police le 10.05.2000; à la même date, le Département a accordé au canton de
+Fribourg l'autorisation de tenir le registre foncier informatisé (cf. FO
 2000/20)
-3. l'ordonnance du 22.02.2005: approuvée par le Département fédéral de
-justice et police le 13.04.2005
-4. l'ordonnance du 20.08.2013: approuvée par le Département fédéral de
-justice et police le 09.11.2013
+3. l'ordonnance du 22.02.2005: approuvée par le Département fédéral de justice et police le 13.04.2005
+4. l'ordonnance du 20.08.2013: approuvée par le Département fédéral de justice et police le 09.11.2013
 
 19
 
@@ -1549,6 +1544,7 @@ Elément touché
 20.08.2013
 21.02.2017
 08.10.2018
+25.02.2022
 
 Art. 60
 Art. 61
@@ -1585,6 +1581,7 @@ Art. 69
 Art. 72a
 Art. 57
 Art. 54h al. 4
+Art. 16 al. 1, a)
 
 Type de
 modification
@@ -1613,6 +1610,7 @@ modifié
 modifié
 abrogé
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1661,6 +1659,7 @@ vigueur
 01.10.2013
 01.04.2017
 01.12.2018
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1673,7 +1672,6 @@ vigueur
 01.04.2005
 01.04.2005
 01.01.2003
-01.04.2005
 
 Source (ROF depuis 2002)
 
@@ -1712,6 +1710,7 @@ Source (ROF depuis 2002)
 2013_051
 2017_018
 2018_088
+2022_024
 
 Tableau des modifications – Par article
 Elément touché
@@ -1722,12 +1721,10 @@ Art. 1
 Art. 1
 Art. 2
 Art. 3
-Art. 3
 
 Type de
 modification
 acte de base
-modifié
 modifié
 modifié
 modifié
@@ -1743,7 +1740,6 @@ Adoption
 22.02.2005
 22.02.2005
 14.11.2002
-22.02.2005
 
 22
 
@@ -1754,12 +1750,12 @@ BL/AGS 1986 f 531 / d 547
 2005_018
 2005_018
 2002_120
-2005_018
 
 214.5.11
 
 Registre foncier – R
 Elément touché
+Art. 3
 Art. 4
 Art. 5
 Art. 6
@@ -1778,6 +1774,7 @@ Art. 15
 Art. 16
 Art. 16
 Art. 16
+Art. 16 al. 1, a)
 Art. 17
 Art. 18
 Art. 18
@@ -1809,8 +1806,6 @@ Art. 37
 Art. 38
 Art. 39
 Art. 41
-Art. 42
-Art. 43
 
 Type de
 modification
@@ -1819,32 +1814,14 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
 modifié
 modifié
-modifié
-modifié
 abrogé
-modifié
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -1860,13 +1837,32 @@ modifié
 modifié
 abrogé
 modifié
-abrogé
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
 modifié
 
 Adoption
+22.02.2005
 30.11.2010
 22.02.2005
 22.02.2005
@@ -1885,6 +1881,7 @@ Adoption
 14.11.2002
 03.12.2002
 22.02.2005
+25.02.2022
 22.02.2005
 14.11.2002
 22.02.2005
@@ -1916,13 +1913,12 @@ Adoption
 22.02.2005
 22.02.2005
 22.02.2005
-22.02.2005
-22.02.2005
 
 23
 
 Entrée en
 vigueur
+01.04.2005
 01.01.2011
 01.04.2005
 01.04.2005
@@ -1941,6 +1937,7 @@ vigueur
 01.01.2003
 01.01.2003
 01.04.2005
+01.02.2022
 01.04.2005
 01.01.2003
 01.04.2005
@@ -1972,10 +1969,9 @@ vigueur
 01.04.2005
 01.04.2005
 01.04.2005
-01.04.2005
-01.04.2005
 
 Source (ROF depuis 2002)
+2005_018
 2010_153
 2005_018
 2005_018
@@ -1994,6 +1990,7 @@ BL/AGS 1991 f 753 / d 767
 2002_120
 2002_132
 2005_018
+2022_024
 2005_018
 2002_120
 2005_018
@@ -2025,13 +2022,13 @@ BL/AGS 1991 f 753 / d 767
 2005_018
 2005_018
 2005_018
-2005_018
-2005_018
 
 214.5.11
 
 Registre foncier – R
 Elément touché
+Art. 42
+Art. 43
 Art. 43
 Art. 44
 Art. 45
@@ -2081,8 +2078,6 @@ Art. 57
 Art. 58
 Art. 59
 Art. 60
-Art. 61
-Art. 62
 
 Type de
 modification
@@ -2091,6 +2086,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2135,10 +2132,10 @@ modifié
 modifié
 abrogé
 abrogé
-modifié
-modifié
 
 Adoption
+22.02.2005
+22.02.2005
 20.08.2013
 22.02.2005
 22.02.2005
@@ -2188,13 +2185,13 @@ Adoption
 22.02.2005
 07.11.1995
 22.02.2005
-22.02.2005
-14.11.2002
 
 24
 
 Entrée en
 vigueur
+01.04.2005
+01.04.2005
 01.10.2013
 01.04.2005
 01.04.2005
@@ -2244,10 +2241,10 @@ vigueur
 01.04.2005
 01.01.1996
 01.04.2005
-01.04.2005
-01.01.2003
 
 Source (ROF depuis 2002)
+2005_018
+2005_018
 2013_051
 2005_018
 2005_018
@@ -2297,13 +2294,13 @@ BL/AGS 1995 f 557 / d 556
 2005_018
 BL/AGS 1995 f 557 / d 556
 2005_018
-2005_018
-2002_120
 
 214.5.11
 
 Registre foncier – R
 Elément touché
+Art. 61
+Art. 62
 Art. 62
 Art. 63
 Art. 63
@@ -2335,6 +2332,8 @@ modification
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -2359,6 +2358,8 @@ modifié
 modifié
 
 Adoption
+22.02.2005
+14.11.2002
 22.02.2005
 07.11.1995
 14.11.2002
@@ -2390,6 +2391,8 @@ Adoption
 Entrée en
 vigueur
 01.04.2005
+01.01.2003
+01.04.2005
 01.01.1996
 01.01.2003
 01.04.2005
@@ -2416,6 +2419,8 @@ vigueur
 01.01.1992
 
 Source (ROF depuis 2002)
+2005_018
+2002_120
 2005_018
 BL/AGS 1995 f 557 / d 556
 2002_120
