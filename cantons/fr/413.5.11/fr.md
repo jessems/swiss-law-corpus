@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "413.5.11"
 title: "Reglement über die Schulzahnmedizin"
 lang: "fr"
-version: "2016-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.11/versions/5181/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/413.5.11/versions/8518/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4253"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la médecine dentaire scolaire
 
 (RMDS)
 
-du 21.06.2016 (version entrée en vigueur le 01.08.2016)
+du 21.06.2016 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,9 +25,9 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
 
-###### Art. 1 Champ d'application (art. 2 LMDS)
+###### Art. 1 Champ d'application (art. 2 LMDS[^1])
 
-<sup>1</sup> La loi sur la médecine dentaire scolaire (ci-après: la loi) s'applique notamment aux enfants et aux jeunes domiciliés dans le canton de Fribourg (ci-après: les élèves) suivants:
+<sup>1</sup> La loi sur la médecine dentaire scolaire[^2] (ci-après: la loi) s'applique notamment aux enfants et aux jeunes domiciliés dans le canton de Fribourg (ci-après: les élèves) suivants:
 
 - a) les élèves fréquentant les établissements publics et privés (y compris les établissements spécialisés) de la scolarité obligatoire dans le canton et hors du canton;
 - b) les élèves au bénéfice d'un enseignement à domicile dans le cadre de la scolarité obligatoire.
@@ -36,7 +36,7 @@ Arrête:
 
 <sup>1</sup> Le Service dentaire scolaire (ci-après: le Service) collabore avec l'ensemble des services compétents pour la prévention et la promotion de la santé ainsi qu'avec tous les autres partenaires de la santé à l'école.
 
-###### Art. 3 Enseignement de la prophylaxie (art. 6 LMDS)
+###### Art. 3 Enseignement de la prophylaxie (art. 6 LMDS[^3])
 
 <sup>1</sup> La prophylaxie comprend un enseignement théorique et pratique des mesures de prévention des maladies bucco-dentaires, soit:
 
@@ -47,9 +47,9 @@ Arrête:
 
 <sup>2</sup> L'enseignement est donné en principe annuellement, de la 1H à la 8H et par classe, par les éducateurs et éducatrices en hygiène dentaire du Service.
 
-###### Art. 4 Collaboration des autorités scolaires (art. 7 et 11 al. 3 LMDS)
+###### Art. 4 Collaboration des autorités scolaires (art. 7 et 11 al. 3 LMDS[^4])
 
-<sup>1</sup> Les responsables d'établissement ainsi que les directions des écoles du cycle d'orientation et des établissements spécialisés collaborent avec le Service en vue de l'exécution de la loi. Ils confirment au Service les périodes durant lesquelles l'enseignement de la prophylaxie ainsi que les contrôles peuvent être dispensés.
+<sup>1</sup> Les responsables d'établissement ainsi que les directions des écoles du cycle d'orientation et des établissements spécialisés collaborent avec le Service en vue de l'exécution de la loi[^5]. Ils confirment au Service les périodes durant lesquelles l'enseignement de la prophylaxie ainsi que les contrôles peuvent être dispensés.
 
 <sup>2</sup> Ils assument notamment les tâches suivantes:
 
@@ -59,11 +59,11 @@ Arrête:
 
 ###### Art. 5 Collaboration en cas de scolarisation dans un établissement privé ou à domicile
 
-<sup>1</sup> Le Service collabore avec les établissements privés et les parents dont les enfants sont scolarisés à domicile afin de garantir l'exécution de la loi.
+<sup>1</sup> Le Service collabore avec les établissements privés et les parents dont les enfants sont scolarisés à domicile afin de garantir l'exécution de la loi[^6].
 
-<sup>2</sup> Les informations nécessaires à ce sujet sont transmises au Service par la Direction de l'instruction publique, de la culture et du sport.
+<sup>2</sup> Les informations nécessaires à ce sujet sont transmises au Service par la Direction de la formation et des affaires culturelles.
 
-###### Art. 6 Organisation par le Service des contrôles et des soins pour les établissements scolaires (art. 11 al. 2 LMDS) – En général
+###### Art. 6 Organisation par le Service des contrôles et des soins pour les établissements scolaires (art. 11 al. 2 LMDS[^7]) – En général
 
 <sup>1</sup> Le contrôle est organisé en principe par classe. Il a lieu durant les heures de classe.
 
@@ -71,7 +71,7 @@ Arrête:
 
 <sup>3</sup> Le résultat du contrôle, les soins nécessaires et leurs coûts prévisibles ainsi que les traitements effectués sont inscrits dans le dossier médico-dentaire de l'élève.
 
-###### Art. 7 Organisation par le Service des contrôles et des soins pour les établissements scolaires (art. 11 al. 2 LMDS) – Stationnement pour les contrôles
+###### Art. 7 Organisation par le Service des contrôles et des soins pour les établissements scolaires (art. 11 al. 2 LMDS[^8]) – Stationnement pour les contrôles
 
 <sup>1</sup> Le Service stationne au sein de l'établissement scolaire, à la condition que 50 élèves environ par jour (ou 30 élèves environ pour une matinée ou 20 élèves environ pour un après-midi) puissent être contrôlés.
 
@@ -82,7 +82,7 @@ Arrête:
 
 <sup>3</sup> Les communes mettent gratuitement à la disposition de la clinique mobile les infrastructures externes nécessaires (place de stationnement, électricité, évacuation des déchets).
 
-###### Art. 8 Frais de contrôle et de soins (art. 11 al. 4 et 5 LMDS)
+###### Art. 8 Frais de contrôle et de soins (art. 11 al. 4 et 5 LMDS[^9])
 
 <sup>1</sup> Les coûts des contrôles et des soins dispensés par le Service sont débités ou crédités sur le compte courant des communes auprès de l'Administration des finances.
 
@@ -96,21 +96,21 @@ Arrête:
 
 <sup>2</sup> Le Service facture aux communes de domicile, ou, si l'élève est sous tutelle, à sa commune de résidence, les coûts des contrôles et des soins. Le coût lié au déplacement de la clinique mobile est facturé aux établissements spécialisés.
 
-###### Art. 10 Exécution des soins (art. 11 al. 2 LMDS)
+###### Art. 10 Exécution des soins (art. 11 al. 2 LMDS[^10])
 
 <sup>1</sup> Avant tout traitement, les représentants légaux signent un devis. Celui-ci peut leur être transmis, si nécessaire, par l'intermédiaire des responsables d'établissement et des directions des écoles du cycle d'orientation et des écoles spécialisées, dans le respect de la législation sur la protection des données.
 
-###### Art. 11 Médecin dentiste-conseil (art. 19 al. 2 LMDS)
+###### Art. 11 Médecin dentiste-conseil (art. 19 al. 2 LMDS[^11])
 
 <sup>1</sup> Le ou la médecin dentiste-conseil a notamment les attributions suivantes:
 
 - a) définir le contenu obligatoire de l'enseignement théorique et pratique de la prophylaxie;
 - b) assurer la formation continue des éducateurs et éducatrices en hygiène dentaire du Service et assumer la responsabilité de la qualité des prestations fournies en matière de prophylaxie dentaire;
-- c) exercer la surveillance médicale des médecins dentistes scolaires au sens de l'article 19 al. 2 et 3 de la loi;
-- d) prendre les mesures appropriées au sens de l'article 13 al. 2 de la loi;
-- e) traiter des réclamations au sens de l'article 21 de la loi.
+- c) exercer la surveillance médicale des médecins dentistes scolaires au sens de l'article 19 al. 2 et 3 de la loi[^12];
+- d) prendre les mesures appropriées au sens de l'article 13 al. 2 de la loi[^13];
+- e) traiter des réclamations au sens de l'article 21 de la loi[^14].
 
-###### Art. 12 Procédure de réclamation (art. 21 LMDS)
+###### Art. 12 Procédure de réclamation (art. 21 LMDS[^15])
 
 <sup>1</sup> Avec l'accord des patients et patientes, le ou la médecin dentiste-conseil peut préalablement transmettre la réclamation à la Commission d'expertise médico-dentaire (ci-après: la Commission) de la Société suisse des médecins dentistes, section fribourgeoise (ci-après: SSO-Fribourg), pour conciliation. Si aucun accord n'est trouvé entre les parties, le dossier lui est retourné pour décision.
 
@@ -118,7 +118,7 @@ Arrête:
 
 <sup>3</sup> La Commission peut percevoir un dédommagement auprès des parties.
 
-###### Art. 13 Emoluments du Service pour les tâches de surveillance (art. 19 al. 4 et 21 al. 1 LMDS)
+###### Art. 13 Emoluments du Service pour les tâches de surveillance (art. 19 al. 4 et 21 al. 1 LMDS[^16])
 
 <sup>1</sup> Les émoluments perçus par le Service se composent:
 
@@ -144,9 +144,28 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.06.2016 | Acte | acte de base | 01.08.2016 | 2016_089 |
+| 04.03.2022 | Art. 5 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.06.2016 | 01.08.2016 | 2016_089 |
+| Art. 5 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+
+[^1]: RSF 413.5.1
+[^2]: RSF 413.5.1
+[^3]: RSF 413.5.1
+[^4]: RSF 413.5.1
+[^5]: RSF 413.5.1
+[^6]: RSF 413.5.1
+[^7]: RSF 413.5.1
+[^8]: RSF 413.5.1
+[^9]: RSF 413.5.1
+[^10]: RSF 413.5.1
+[^11]: RSF 413.5.1
+[^12]: RSF 413.5.1
+[^13]: RSF 413.5.1
+[^14]: RSF 413.5.1
+[^15]: RSF 413.5.1
+[^16]: RSF 413.5.1
