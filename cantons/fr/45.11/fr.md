@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "45.11"
 title: "Ausführungsreglement zum Gesetz über die Erwachsenenbildung"
 lang: "fr"
-version: "2020-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/6455/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/45.11/versions/7312/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5230"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur la formation des adultes
 
 (RFAd)
 
-du 08.02.1999 (version entrée en vigueur le 01.02.2020)
+du 08.02.1999 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -64,7 +64,7 @@ Arrête:
 
 ###### Art. 4 Demandes de subvention
 
-<sup>1</sup> Les demandes de subvention doivent être adressées à la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction), au plus tard deux mois avant le début de l'activité envisagée. La Direction peut refuser d'entrer en matière sur des demandes tardives.
+<sup>1</sup> Les demandes de subvention doivent être adressées à la Direction de la formation et des affaires culturelles (ci-après: la Direction), au plus tard deux mois avant le début de l'activité envisagée. La Direction peut refuser d'entrer en matière sur des demandes tardives.
 
 <sup>2</sup> La demande doit être accompagnée d'une présentation de l'activité de formation envisagée et d'un budget suffisamment détaillé. La requérante a l'obligation de fournir, sur demande, tous les autres renseignements et pièces justificatives nécessaires.
 
@@ -210,6 +210,7 @@ BL/AGS 1999 f 36 / d 37
 | 11.02.2020 | Art. 5 al. 1 | modifié | 01.02.2020 | 2020_019 |
 | 11.02.2020 | Art. 5 al. 2 | modifié | 01.02.2020 | 2020_019 |
 | 11.02.2020 | Art. 5 al. 3 | introduit | 01.02.2020 | 2020_019 |
+| 04.03.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -217,6 +218,7 @@ BL/AGS 1999 f 36 / d 37
 |---|---|---|---|---|
 | Acte | acte de base | 08.02.1999 | 01.04.1999 | BL/AGS 1999 f 36 / d 37 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 5 al. 1 | modifié | 11.02.2020 | 01.02.2020 | 2020_019 |
 | Art. 5 al. 2 | modifié | 11.02.2020 | 01.02.2020 | 2020_019 |
 | Art. 5 al. 3 | introduit | 11.02.2020 | 01.02.2020 | 2020_019 |
