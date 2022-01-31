@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.511"
 title: "Richtlinie SK über die Information und die Kommunikation"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/7106/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.511/versions/8189/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6568"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Richtlinie SK über die Information und die Kommunikation
 
 (InfoRL)
 
-vom 30.03.2015 (Fassung in Kraft getreten am 01.01.2022)
+vom 30.03.2015 (Fassung in Kraft getreten am 01.02.2022)
 
 Die Staatskanzlei des Kantons Freiburg
 
@@ -44,8 +44,8 @@ beschliesst:
 
 <sup>2</sup> Vorbehalten bleiben:
 
-- a) allgemein die unabhängige Stellung der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation (Art. 31 InfoV);
-- b) für die Vorschriften über die Websites die Ausnahmen aufgrund der besonderen Situation der Einheiten, die ihre Sites nicht mit dem Content Management des Staates (CMS) verwalten müssen (Art. 35 Abs. 2 InfoV) und die nicht die Anforderungen des Corporate Design erfüllen müssen (Art. 3 Abs. 1 CDV).
+- a) allgemein die unabhängige Stellung der kantonalen Behörde für Öffentlichkeit, Datenschutz und Mediation (Art. 31 InfoV[^1]);
+- b) für die Vorschriften über die Websites die Ausnahmen aufgrund der besonderen Situation der Einheiten, die ihre Sites nicht mit dem Content Management des Staates (CMS) verwalten müssen (Art. 35 Abs. 2 InfoV[^2]) und die nicht die Anforderungen des Corporate Design erfüllen müssen (Art. 3 Abs. 1 CDV[^3]).
 
 ###### Art. 3 Geltungsbereich – Ausserordentliche Situationen
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### Art. 4 Sprachliche Aspekte
 
-<sup>1</sup> Die Sprache der Information wird in den Artikeln 2 und 3 InfoV geregelt.
+<sup>1</sup> Die Sprache der Information wird in den Artikeln 2 und 3 InfoV[^4] geregelt.
 
 <sup>2</sup> Ausserdem gelten für Texte, die vor dem Hintergrund der Information und der Kommunikation des Staates verfasst werden:
 
@@ -66,20 +66,20 @@ beschliesst:
 
 <sup>3</sup> Die besonderen Vorschriften nach Artikel 15 für die Mitteilungen an die Medien bleiben aber vorbehalten.
 
-###### Art. 5 Corporate Design (Art. 4 Abs. 3 InfoV)
+###### Art. 5 Corporate Design (Art. 4 Abs. 3 InfoV[^5])
 
 <sup>1</sup> Für den Bereich der Information der Öffentlichkeit gelten sowohl für die Websites als auch für die in diesem Zusammenhang in gedruckter Form oder elektronisch verbreiteten Dokumente die Anforderungen der Verordnung über das Corporate Design des Staates Freiburg und der dazugehörigen Grafikcharta innerhalb der in dieser Verordnung festgelegten Grenzen.
 
-<sup>2</sup> Für die Dossiers im Zusammenhang mit den Entscheiden des Staatsrats bleibt ausserdem Artikel 25 Abs. 2 SRSVV vorbehalten.
+<sup>2</sup> Für die Dossiers im Zusammenhang mit den Entscheiden des Staatsrats bleibt ausserdem Artikel 25 Abs. 2 SRSVV[^6] vorbehalten.
 
-<sup>3</sup> Die Verwaltungseinheiten, für welche die Regeln der Verordnung über das Corporate Design des Staates Freiburg nicht gelten, müssen auf ihrer Website und ihren Dokumenten ihre Zugehörigkeit zum Staat Freiburg erwähnen (Art. 3 Abs. 2 CDV); vom Staatsrat erteilte Dispense bleiben vorbehalten.
+<sup>3</sup> Die Verwaltungseinheiten, für welche die Regeln der Verordnung über das Corporate Design des Staates Freiburg nicht gelten, müssen auf ihrer Website und ihren Dokumenten ihre Zugehörigkeit zum Staat Freiburg erwähnen (Art. 3 Abs. 2 CDV[^7]); vom Staatsrat erteilte Dispense bleiben vorbehalten.
 
 ###### Art. 6 Besondere Weisungen
 
 <sup>1</sup> Vorbehalten bleiben:
 
-- a) die Weisungen, welche die Direktionen und die Anstalten mit eigener Rechtspersönlichkeit in Anwendung von Artikel 30 InfoV erlassen haben;
-- b) die Weisungen, welche die Direktion für Erziehung, Kultur und Sport zu den Websites der Schulen und zur Veröffentlichung persönlicher Daten auf diesen Websites erlassen hat;
+- a) die Weisungen, welche die Direktionen und die Anstalten mit eigener Rechtspersönlichkeit in Anwendung von Artikel 30 InfoV[^8] erlassen haben;
+- b) die Weisungen, welche die Direktion für Bildung und kulturelle Angelegenheiten zu den Websites der Schulen und zur Veröffentlichung persönlicher Daten auf diesen Websites erlassen hat;
 - c) die Weisungen und die besonderen Vorschriften nach den Artikeln 30 Abs. 2 und 35.
 
 # 2 Organisation
@@ -90,21 +90,21 @@ beschliesst:
 
 <sup>2</sup> Die Staatskanzlei übernimmt diese Verantwortung auch für die Veröffentlichungen und die Website des Staatsrats sowie für die Konten und Profile des Staates auf den Social Media.
 
-###### Art. 8 Büro für Information (Art. 6 InfoV)
+###### Art. 8 Büro für Information (Art. 6 InfoV[^9])
 
 <sup>1</sup> Das Büro für Information (BfI) führt zusätzlich zu den Aufgaben, die ihm in der Verordnung über die Information über die Tätigkeit des Staatsrats und der Verwaltung übertragen werden, folgende Tätigkeiten aus:
 
 - a) Es achtet auf die Qualität der Information, die vom Staatsrat und von der Verwaltung kommt; ferner sorgt es für ein einheitliches Vorgehen auf diesem Gebiet.
 - b) Es sorgt für die Koordination und die Einheitlichkeit der Information, die von der Verwaltung kommt.
-- c) Es führt die Agenda der Medienkonferenzen, die jede Woche dem Staatsrat unterbreitet wird (Art. 14 Abs. 2 InfoV und Art. 25 Abs. 3 SRSVV), und ein Verzeichnis der wichtigen Dokumente, die an die akkreditierten Medien abgegeben wurden.
+- c) Es führt die Agenda der Medienkonferenzen, die jede Woche dem Staatsrat unterbreitet wird (Art. 14 Abs. 2 InfoV[^10] und Art. 25 Abs. 3 SRSVV[^11]), und ein Verzeichnis der wichtigen Dokumente, die an die akkreditierten Medien abgegeben wurden.
 - d) Es erstellt täglich einen Medienspiegel mit Themen, die für den Kanton interessant sind, und stellt diesen den Mitgliedern des Staatsrats und der Kantonsverwaltung zur Verfügung.
-- e) Es wirkt an der Schaffung von Weiterbildungskursen für die Mitarbeiterinnen und Mitarbeiter, die mit Informationsaufgaben beauftragt sind, mit (Art. 4 Abs. 2 InfoV).
+- e) Es wirkt an der Schaffung von Weiterbildungskursen für die Mitarbeiterinnen und Mitarbeiter, die mit Informationsaufgaben beauftragt sind, mit (Art. 4 Abs. 2 InfoV[^12]).
 - f) Es übernimmt neben der Verwaltung des Webportals des Staates und der Website des Staatsrats die Verwaltung der Website der Staatskanzlei und diejenige der Website zum Corporate Design des Staates.
 - g) Es funktioniert als Kompetenzzentrum für die Social Media.
 - h) Es gibt den Direktionen und ihren Verwaltungseinheiten Auskunft über die Probleme im Zusammenhang mit der Veröffentlichung von Bildern (Art. 32 ff.).
 - i) Es verfolgt die Entwicklung der E-Government-Projekte und hält sich über den technologischen Fortschritt im Informationsbereich auf dem Laufenden.
 
-###### Art. 9 Ansprechpersonen für die Information in den Direktionen (Art. 7 InfoV)
+###### Art. 9 Ansprechpersonen für die Information in den Direktionen (Art. 7 InfoV[^13])
 
 <sup>1</sup> Die Ansprechpersonen in den Direktionen führen zusätzlich zu den Aufgaben, die ihnen in der Verordnung über die Information über die Tätigkeit des Staatsrats und der Verwaltung übertragen werden, folgende Tätigkeiten aus:
 
@@ -117,13 +117,13 @@ beschliesst:
 
 ###### Art. 10 Zuständigkeit
 
-<sup>1</sup> Die Zuständigkeit, den Medien Informationen über die Tätigkeit der Verwaltung abzugeben, wird in den Artikeln 26 und 27 InfoV geregelt.
+<sup>1</sup> Die Zuständigkeit, den Medien Informationen über die Tätigkeit der Verwaltung abzugeben, wird in den Artikeln 26 und 27 InfoV[^14] geregelt.
 
-<sup>2</sup> Ausserdem gelten die Artikel 22 ff. InfoV für die Informationen über die Absichten und die Entscheide des Staatsrats.
+<sup>2</sup> Ausserdem gelten die Artikel 22 ff. InfoV[^15] für die Informationen über die Absichten und die Entscheide des Staatsrats.
 
-###### Art. 11 Art der Informationen (Art. 27 InfoV)
+###### Art. 11 Art der Informationen (Art. 27 InfoV[^16])
 
-<sup>1</sup> Informationen sind politischer Art im Sinne von Artikel 27 Abs. 1 InfoV, wenn sie:
+<sup>1</sup> Informationen sind politischer Art im Sinne von Artikel 27 Abs. 1 InfoV[^17], wenn sie:
 
 - a) Themen, für die es mehrere Lösungsvarianten gibt oder zu denen verschiedene Meinungen geäussert werden, zum Inhalt haben;
 - b) kontroverse Themen oder heikle Fragen des Kantonslebens betreffen;
@@ -131,15 +131,15 @@ beschliesst:
 
 <sup>2</sup> Rein tatsachenbezogene Informationen und solche über Einzelheiten der beschlossenen Massnahme, die keine Beurteilung des Hintergrunds des Themas verlangen, sind technischer oder administrativer Art.
 
-###### Art. 12 Informationsmittel (Art. 13 ff. InfoV)
+###### Art. 12 Informationsmittel (Art. 13 ff. InfoV[^18])
 
 <sup>1</sup> Die Direktionen und allenfalls ihre Verwaltungseinheiten beschliessen je nach der Bedeutung, die sie ihren Informationen geben wollen, welche Mittel angemessen sind, um die Informationen zu verbreiten.
 
-<sup>2</sup> Für die Organisation einer Medienkonferenz braucht eine Verwaltungseinheit das vorgängige Einverständnis der betreffenden Direktion. Diese Pflicht gilt weder für die Oberämter noch für die Einheiten, die von ihrer Direktion in Anwendung von Artikel 30 Abs. 1 InfoV ausgenommen werden.
+<sup>2</sup> Für die Organisation einer Medienkonferenz braucht eine Verwaltungseinheit das vorgängige Einverständnis der betreffenden Direktion. Diese Pflicht gilt weder für die Oberämter noch für die Einheiten, die von ihrer Direktion in Anwendung von Artikel 30 Abs. 1 InfoV[^19] ausgenommen werden.
 
 <sup>3</sup> Die Direktionen und ihre Verwaltungseinheiten beachten die allgemeinen Grundsätze, welche für die Ausarbeitung eines Kommunikationsplans, die Verfassung einer Medienmitteilung und die Organisation einer Medienkonferenz oder einer Medienorientierung gelten; diese Grundsätze werden im Anhang weiter ausgeführt (Anhang 1).
 
-###### Art. 13 Verbreitung der Informationen (Art. 29 InfoV) – Im Allgemeinen
+###### Art. 13 Verbreitung der Informationen (Art. 29 InfoV[^20]) – Im Allgemeinen
 
 <sup>1</sup> Das BfI sorgt in Beachtung des Beschleunigungsgebots für eine regelmässige Verbreitung der Informationen, wobei es gleichzeitig den Erscheinungsrhythmus der Freiburger Medien und die Notwendigkeit, die bestmögliche Sichtbarkeit sicherzustellen, berücksichtigt.
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>3</sup> Die Antworten des Staatsrats auf Vernehmlassungen des Bundes werden im Internet veröffentlicht und den Medien grundsätzlich ohne zusätzliche Erläuterungen abgegeben.
 
-###### Art. 14 Verbreitung der Informationen (Art. 29 InfoV) – Durch die Verwaltungseinheiten
+###### Art. 14 Verbreitung der Informationen (Art. 29 InfoV[^21]) – Durch die Verwaltungseinheiten
 
 <sup>1</sup> Die Direktionen teilen dem BfI die Liste ihrer Verwaltungseinheiten, die ihre Informationen selber bei den Medien verbreiten, mit.
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ###### Art. 15 Sprachen und Übersetzungen – Besondere Vorschriften
 
-<sup>1</sup> Wenn erläuternde Berichte zu den Verordnungen des Staatsrats als Mitteilung an die Medien dienen, müssen sie in beiden Amtssprachen ausgearbeitet und verbreitet werden (Art. 26 Abs. 2 SRSVV). Wenn sie ihnen als einfache Beilagen zu einer Mitteilung zur Verfügung gestellt werden, müssen sie nur in der Originalsprache verbreitet werden (Art. 3 Abs. 1 InfoV).
+<sup>1</sup> Wenn erläuternde Berichte zu den Verordnungen des Staatsrats als Mitteilung an die Medien dienen, müssen sie in beiden Amtssprachen ausgearbeitet und verbreitet werden (Art. 26 Abs. 2 SRSVV[^22]). Wenn sie ihnen als einfache Beilagen zu einer Mitteilung zur Verfügung gestellt werden, müssen sie nur in der Originalsprache verbreitet werden (Art. 3 Abs. 1 InfoV[^23]).
 
 <sup>2</sup> Für die Übersetzung der Mitteilungen an die Medien ist die Direktion, die mit der Angelegenheit beauftragt ist, zuständig, selbst wenn die Mitteilung letztlich im Namen des Staatsrats verbreitet wird.
 
@@ -165,7 +165,7 @@ beschliesst:
 
 <sup>1</sup> Für die Verwaltung der Domänen-Namen für die Websites des Staates sind die Staatskanzlei und das Amt für Informatik und Telekommunikation zuständig.
 
-###### Art. 17 Content-Management-System (Art. 35 Abs. 1 InfoV)
+###### Art. 17 Content-Management-System (Art. 35 Abs. 1 InfoV[^24])
 
 <sup>1</sup> Das zentrale Informatiksystem zum Content-Management (CMS) bietet die nötigen Modelle für die Präsentation der Informationen und enthält eine spezielle Anwendung für die Verwaltung von News.
 
@@ -233,7 +233,7 @@ beschliesst:
 <sup>1</sup> Für die Websites, die von den unterstellten Verwaltungseinheiten geschaffen werden, gibt es eine doppelte Kontrolle:
 
 - a) Die zuständige Direktion führt eine materielle Kontrolle des Inhalts der Website durch und erteilt auf dieser Grundlage eine vorgängige Veröffentlichungsbewilligung.
-- b) Das BfI führt die formale Kontrolle, die in Artikel 35 Abs. 3 InfoV vorgeschrieben wird, durch und erteilt auf dieser Grundlage die definitive Veröffentlichungsbewilligung.
+- b) Das BfI führt die formale Kontrolle, die in Artikel 35 Abs. 3 InfoV[^25] vorgeschrieben wird, durch und erteilt auf dieser Grundlage die definitive Veröffentlichungsbewilligung.
 
 <sup>2</sup> Für die Websites, die von den Direktionen und den administrativ zugewiesenen Verwaltungseinheiten geschaffen werden, braucht es nur die formale Kontrolle und die dazugehörige definitive Veröffentlichungsbewilligung.
 
@@ -258,7 +258,7 @@ beschliesst:
 
 <sup>2</sup> Das BfI stellt die Veröffentlichung der News des Staatsrats und der Staatskanzlei sicher. Es sortiert ausserdem die weiteren News und koordiniert deren Verbreitung auf den verschiedenen Websites, die es verwaltet.
 
-<sup>3</sup> Die Übernahme der News, die vom Sekretariat des Grossen Rates, vom Justizrat oder vom Kantonsgericht übermittelt werden, auf dem Webportal wird in Artikel 32 Abs. 3 InfoV geregelt.
+<sup>3</sup> Die Übernahme der News, die vom Sekretariat des Grossen Rates, vom Justizrat oder vom Kantonsgericht übermittelt werden, auf dem Webportal wird in Artikel 32 Abs. 3 InfoV[^26] geregelt.
 
 ###### Art. 29 Webportal
 
@@ -275,7 +275,7 @@ beschliesst:
 
 ###### Art. 30 Websites der Direktionen und der Verwaltungseinheiten
 
-<sup>1</sup> Als Ergänzung zum Mindestinhalt nach Artikel 33 Abs. 2 InfoV müssen die Direktionen, die Staatskanzlei und die Verwaltungseinheiten auf ihrer Website auch Folgendes veröffentlichen:
+<sup>1</sup> Als Ergänzung zum Mindestinhalt nach Artikel 33 Abs. 2 InfoV[^27] müssen die Direktionen, die Staatskanzlei und die Verwaltungseinheiten auf ihrer Website auch Folgendes veröffentlichen:
 
 - a) eine Identitätskarte der Direktion oder der Einheit, die verschiedenen Mittel, um sie zu kontaktieren, und ein Kontaktformular mit den nötigen Sicherheitsmassnahmen;
 - b) eine Rubrik «News» mit einem Link zu den News des Webportals;
@@ -306,7 +306,7 @@ beschliesst:
 
 <sup>2</sup> Das öffentliche Organ, das in seiner Kommunikation Bilder verwendet, sorgt dafür, dass die Gesetzgebung über das Urheberrecht beachtet wird. Wenn nötig verständigt es sich vorgängig mit der Urheberin oder dem Urheber darüber, wie das Bild verwendet wird und in welchem Ausmass Rechte abgetreten werden.
 
-<sup>3</sup> Die Veröffentlichung von Bildern, auf denen identifizierte oder identifizierbare Personen abgebildet sind, bildet ein Bekanntgeben von Personendaten an die Öffentlichkeit, das in den Artikeln 11 und 12 InfoG und in den folgenden Bestimmungen geregelt wird.
+<sup>3</sup> Die Veröffentlichung von Bildern, auf denen identifizierte oder identifizierbare Personen abgebildet sind, bildet ein Bekanntgeben von Personendaten an die Öffentlichkeit, das in den Artikeln 11 und 12 InfoG[^28] und in den folgenden Bestimmungen geregelt wird.
 
 ###### Art. 33 Zustimmung der abgebildeten Personen – Vorheriges Einverständnis
 
@@ -363,9 +363,9 @@ beschliesst:
 
 <sup>3</sup> Weil diese Richtlinie von allgemeinem Interesse ist, wird sie mit Ausnahme der Anhänge in der Amtlichen Sammlung des Kantons Freiburg veröffentlicht; diese können auf der Website der Staatskanzlei oder beim Büro für Information eingesehen werden.
 
-# A1 ANHANG 1 – Kommunikationsplan, Medienmitteilung und Medienkonferenz– Allgemeine Grundsätze (Art. 12 Abs. 3)[^1]
+# A1 ANHANG 1 – Kommunikationsplan, Medienmitteilung und Medienkonferenz– Allgemeine Grundsätze (Art. 12 Abs. 3)[^29]
 
-# A2 ANHANG 2 – Websites – Redaktionscharta (Art. 20 Abs. 1)[^2]
+# A2 ANHANG 2 – Websites – Redaktionscharta (Art. 20 Abs. 1)[^30]
 
 **Genehmigung**
 
@@ -379,6 +379,7 @@ Diese Richtlinie ist am 28.4.2015 vom Staatsrat genehmigt worden.
 |---|---|---|---|---|
 | 30.03.2015 | Erlass | Grunderlass | 28.04.2015 | 2015_041 |
 | 31.01.2022 | Art. 2 Abs. 2, a) | geändert | 01.01.2022 | 2022_010 |
+| 18.02.2022 | Art. 6 Abs. 1, b) | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -386,6 +387,35 @@ Diese Richtlinie ist am 28.4.2015 vom Staatsrat genehmigt worden.
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.03.2015 | 28.04.2015 | 2015_041 |
 | Art. 2 Abs. 2, a) | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
+| Art. 6 Abs. 1, b) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 
-[^1]: Dieser Anhang kann gemäss Artikel 39 Abs. 3 InfoRL auf der Website der Staatskanzlei (www.fr.ch/sk) oder beim Büro für Information eingesehen werden.
-[^2]: Dieser Anhang kann gemäss Artikel 39 Abs. 3 InfoRL auf der Website der Staatskanzlei (www.fr.ch/sk) oder beim Büro für Information eingesehen werden.
+[^1]: SGF 122.0.51
+[^2]: SGF 122.0.51
+[^3]: SGF 122.0.14
+[^4]: SGF 122.0.51
+[^5]: SGF 122.0.51
+[^6]: SGF 122.0.17
+[^7]: SGF 122.0.14
+[^8]: SGF 122.0.51
+[^9]: SGF 122.0.51
+[^10]: SGF 122.0.51
+[^11]: SGF 122.0.17
+[^12]: SGF 122.0.51
+[^13]: SGF 122.0.51
+[^14]: SGF 122.0.51
+[^15]: SGF 122.0.51
+[^16]: SGF 122.0.51
+[^17]: SGF 122.0.51
+[^18]: SGF 122.0.51
+[^19]: SGF 122.0.51
+[^20]: SGF 122.0.51
+[^21]: SGF 122.0.51
+[^22]: SGF 122.0.17
+[^23]: SGF 122.0.51
+[^24]: SGF 122.0.51
+[^25]: SGF 122.0.51
+[^26]: SGF 122.0.51
+[^27]: SGF 122.0.51
+[^28]: SGF 17.5
+[^29]: Dieser Anhang kann gemäss Artikel 39 Abs. 3 InfoRL auf der Website der Staatskanzlei (www.fr.ch/sk) oder beim Büro für Information eingesehen werden.
+[^30]: Dieser Anhang kann gemäss Artikel 39 Abs. 3 InfoRL auf der Website der Staatskanzlei (www.fr.ch/sk) oder beim Büro für Information eingesehen werden.
