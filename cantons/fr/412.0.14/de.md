@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.14"
 title: "Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen"
 lang: "de"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/5166/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.14/versions/7290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6497"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Passerelle Berufsmaturität / Fachmaturität – universitäre Hochschulen
 
-vom 13.12.2011 (Fassung in Kraft getreten am 01.08.2017)
+vom 13.12.2011 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>1</sup> Die Passerelle dauert ein Jahr und richtet sich an Inhaberinnen und Inhaber eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses. Sie umfasst die Fächer Französisch, Deutsch, Mathematik, Naturwissenschaften sowie Geistes- und Sozialwissenschaften und wird mit Prüfungen in all diesen Fächern abgeschlossen. Nach bestandener Ergänzungsprüfung wird ein Zeugnis ausgestellt, das zur Zulassung zu den universitären Hochschulen berechtigt.
 
-<sup>2</sup> Für die Organisation der Vorbereitungskurse und der Ergänzungsprüfung ist die Direktion für Erziehung, Kultur und Sport (die Direktion) zuständig.
+<sup>2</sup> Für die Organisation der Vorbereitungskurse und der Ergänzungsprüfung ist die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) zuständig.
 
 ###### Art. 3 Zweck
 
@@ -215,7 +215,7 @@ beschliesst:
 
 <sup>1</sup> Das Zeugnis enthält folgende Angaben:
 
-- a) die Kantonsbezeichnung, also den Vermerk: «Direktion für Erziehung, Kultur und Sport des Kantons Freiburg»;
+- a) die Kantonsbezeichnung, also den Vermerk: «Direktion für Bildung und kulturelle Angelegenheiten des Kantons Freiburg»;
 - b) den Namen der Schule, also «Kollegium St. Michael»;
 - c) die persönlichen Daten der Inhaberin oder des Inhabers, also Name und Vorname, Geburtsdatum und Heimatort;
 - d) einen Vermerk, der bestätigt, dass die Ergänzungsprüfung den Anforderungen der Bundesverordnung vom 2. Februar 2011 und dem Reglement der EDK vom 17. März 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen entspricht;
@@ -309,6 +309,8 @@ beschliesst:
 | 13.06.2017 | Art. 3 | geändert | 01.08.2017 | 2017_046 |
 | 13.06.2017 | Art. 6 | geändert | 01.08.2017 | 2017_046 |
 | 13.06.2017 | Art. 29 | geändert | 01.08.2017 | 2017_046 |
+| 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 29 Abs. 1, a) | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -319,6 +321,8 @@ beschliesst:
 | Ingress | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 1 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 2 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
+| Art. 2 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 6 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
 | Art. 29 | geändert | 13.06.2017 | 01.08.2017 | 2017_046 |
+| Art. 29 Abs. 1, a) | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
