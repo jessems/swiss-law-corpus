@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.17"
 title: "Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/207499/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33524"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 741.17
 Ordonnance déléguant à la commune de Fribourg des
 compétences en matière routière
-du 22.05.2012 (version entrée en vigueur le 01.06.2012)
+du 22.05.2012 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 3 al. 2 de la loi fédérale du 19 décembre 1958 sur la circulation
@@ -47,9 +47,10 @@ d'art;
 b) d'exécuter le service d'hiver et les autres travaux d'entretien et d'exploitation pour les sections représentées sur le plan no 2;
 c) d'interdire et de restreindre la circulation et le stationnement sur son territoire, à l'exception des limitations de vitesse.
 2
-L'Etat, par la Direction de l'aménagement, de l'environnement et des
-constructions, reste toutefois compétent pour interdire et restreindre la circulation et le stationnement pour les projets cantonaux situés sur le territoire de
-la commune.
+L'Etat, par la Direction du développement territorial, des infrastructures, de
+la mobilité et de l'environnement, reste toutefois compétent pour interdire et
+restreindre la circulation et le stationnement pour les projets cantonaux situés
+sur le territoire de la commune.
 Art. 2
 1
 La commune de Fribourg fait l'avance des frais relatifs à la tâche mentionnée à l'article 1 al. 1 let. a.
@@ -86,38 +87,48 @@ Adoption
 Elément touché
 
 22.05.2012
+18.03.2022
 
 Acte
+Art. 1 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.06.2012
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.06.2012
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2012_045
+2022_032
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 22.05.2012
+18.03.2022
 
 3
 
 2012_045
+2022_032

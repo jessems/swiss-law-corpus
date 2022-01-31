@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.17"
 title: "Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/207499/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33524"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 741.17
 Verordnung über die Zuständigkeit der Gemeinde Freiburg
 im Bereich Strasse
-vom 22.05.2012 (Fassung in Kraft getreten am 01.06.2012)
+vom 22.05.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 Abs. 2 des Strassenverkehrsgesetzes des Bundes vom
@@ -53,9 +53,8 @@ c) das Erlassen von Bestimmungen über Verbot und Einschränkung des
 Verkehrs und des Parkierens auf ihrem Gebiet; davon ausgenommen
 sind Bestimmungen über die Höchstgeschwindigkeit.
 2
-Bei kantonalen Projekten auf dem Gemeindegebiet bleibt der Staat, vertreten von der Raumplanungs-, Umwelt- und Baudirektion, zuständig für das
-Erlassen von Bestimmungen über Verbot und Einschränkung des Verkehrs
-und des Parkierens.
+Bei kantonalen Projekten auf dem Gemeindegebiet bleibt der Staat, vertreten von der Direktion für Raumentwicklung, Infrastruktur, Mobilität und
+Umwelt, zuständig für das Erlassen von Bestimmungen über Verbot und Einschränkung des Verkehrs und des Parkierens.
 Art. 2
 1
 Die Gemeinde Freiburg leistet den Kostenvorschuss für die Aufgaben nach
@@ -87,29 +86,39 @@ Diese Verordnung tritt am 1. Juni 2012 in Kraft.
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 22.05.2012
+18.03.2022
 
 Berührtes Element
 Erlass
+Art. 1 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.06.2012
 2012_045
+01.02.2022
+2022_032
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 22.05.2012
+18.03.2022
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.06.2012
 2012_045
+01.02.2022
+2022_032
