@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "947.7.11"
 title: "Beschluss zum Vollzug des Bundesgesetzes vom 25. März 1977 über explosionsgefährliche Stoffe"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/947.7.11/versions/5736/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/947.7.11/versions/7460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4440"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté d'application de la loi fédérale du 25 mars 1977 sur les substances explosibles
 
-du 07.06.1982 (version entrée en vigueur le 01.01.2003)
+du 07.06.1982 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,7 +45,7 @@ Arrête:
 
 ###### Art. 3 Police cantonale – Engins pyrotechniques
 
-<sup>1</sup> La Direction de la sécurité et de la justice peut, en accord avec l'Etablissement cantonal d'assurance des bâtiments, interdire la vente de certaines pièces d'artifice (art. 44 LF).
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport peut, en accord avec l'Etablissement cantonal d'assurance des bâtiments, interdire la vente de certaines pièces d'artifice (art. 44 LF).
 
 <sup>2</sup> Elle dresse une liste des engins pyrotechniques visés à l'alinéa précédent et la fait publier de manière appropriée.
 
@@ -137,6 +137,7 @@ BL/AGS 1982 f 73 / d 74
 | 09.12.2002 | Art. 8 | modifié | 01.01.2003 | 2002_144 |
 | 09.12.2002 | Art. 9 | modifié | 01.01.2003 | 2002_144 |
 | 09.12.2002 | Art. 11 | modifié | 01.01.2003 | 2002_144 |
+| 08.04.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
@@ -147,6 +148,7 @@ BL/AGS 1982 f 73 / d 74
 | Art. 1 | modifié | 09.12.2002 | 01.01.2003 | 2002_144 |
 | Art. 2 | modifié | 09.12.2002 | 01.01.2003 | 2002_144 |
 | Art. 3 | modifié | 09.12.2002 | 01.01.2003 | 2002_144 |
+| Art. 3 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
 | Art. 4 | modifié | 09.12.2002 | 01.01.2003 | 2002_144 |
 | Art. 5 | modifié | 28.06.1988 | 01.07.1988 | BL/AGS 1988 f 181 / d 185 |
 | Art. 5 | modifié | 11.04.2000 | 01.05.2000 | BL/AGS 2000 f 203 / d 210 |
