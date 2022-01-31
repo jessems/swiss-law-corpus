@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.32"
 title: "Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor"
 lang: "de"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/6580/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.32/versions/7410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32454"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsverordnung der Bundesverordnung über die Abfederung der wirtschaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor
 
-vom 14.04.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 14.04.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -73,7 +73,7 @@ beschliesst:
 <sup>1</sup> Folgende Behörde entscheidet, gestützt auf die Stellungnahme der Ad-Hoc-Kommission (Art. 4 Abs. 2), über das Gesuch:
 
 - a) das Amt für Kultur für die Gewährung eines Betrags bis höchstens 30'000 Franken;
-- b) die Direktion für Erziehung, Kultur und Sport für die Gewährung eines Betrags zwischen 30'001 und 100'000 Franken;
+- b) die Direktion für Bildung und kulturelle Angelegenheiten für die Gewährung eines Betrags zwischen 30'001 und 100'000 Franken;
 - c) der Staatsrat für die Gewährung einer Finanzhilfe, deren Betrag 100'000 Franken übersteigt.
 
 <sup>2</sup> Eine Ausfallentschädigung von über 100'000 Franken wird nur gewährt, wenn nach der Bearbeitung sämtlicher Gesuche genügend finanzielle Mittel verbleiben.
@@ -115,6 +115,7 @@ beschliesst:
 | 09.06.2020 | Art. 10 | eingefügt | 03.06.2020 | 2020_075 |
 | 01.09.2020 | Art. 10 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
 | 01.09.2020 | Art. 10 Abs. 2 | eingefügt | 11.09.2020 | 2020_106 |
+| 01.04.2022 | Art. 7 Abs. 1, b) | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -126,6 +127,7 @@ beschliesst:
 | Art. 3 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 3 Abs. 1, a) | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 4 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
+| Art. 7 Abs. 1, b) | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 8 Abs. 1 | geändert | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 8 Abs. 1, a) | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
 | Art. 8 Abs. 1, b) | aufgehoben | 09.06.2020 | 03.06.2020 | 2020_075 |
