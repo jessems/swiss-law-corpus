@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "546a"
 title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185560/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11934"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über das Weiterbildungsangebot CAS «Palliative
 Care» der Universität Luzern und des Luzerner
 Kantonsspitals *
-vom 19. Dezember 2018 (Stand 1. April 2020)
+vom 19. Dezember 2018 (Stand 1. Februar 2022)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -42,6 +42,7 @@ Der Zertifikatslehrgang vermittelt eine Auswahl interdisziplinärer Kompetenzen 
 den Gebieten Medizin, Psychologie, Ethik, Spiritualität, Sozialwissenschaften, Kommunikation, Recht und Management, die sich auf den Kompetenzkatalog von palliativ.ch
 beziehen. Grundsatz dieses Zertifikatslehrgangs ist der ganzheitliche Ansatz, wobei alle
 Dimensionen des Individuums betrachtet werden.
+
 1
 
 *
@@ -80,8 +81,7 @@ die akademische Aufsicht über das Weiterbildungsangebot aus. *
 § 4
 
 Vorstand
-Der Vorstand des Weiterbildungsangebots (Studienleitung) setzt sich paritätisch zusammen aus zwei bis vier Personen der Universität Luzern und des LUKS. Die Mitglieder
-des Vorstands werden für vier Jahre gewählt. Wiederwahl ist zulässig. Der Vorstand
+Der Vorstand des Weiterbildungsangebots (Studienleitung) setzt sich paritätisch zusammen aus zwei bis vier Personen der Universität Luzern und des LUKS. Die Mitglieder des Vorstands werden für vier Jahre gewählt. Wiederwahl ist zulässig. Der Vorstand
 kann weitere Mitglieder als Beisitzer ernennen.
 1
 
@@ -103,8 +103,8 @@ ECTS-Punkten,
 c.
 Zulassung von Studierenden,
 d.
-Genehmigung des Budgets, der Honorare für die Dozierenden, der Jahresrechnung, des Jahresberichts zuhanden des LUKS und des Departements für Gesundheitswissenschaften und Medizin sowie Bewilligung von Ausgaben ausserhalb des
-Budgets,
+Genehmigung des Budgets, der Honorare für die Dozierenden, der Jahresrechnung, des Jahresberichts zuhanden des LUKS und des Departements für Gesundheitswissenschaften und Medizin sowie Bewilligung von Ausgaben ausserhalb
+des Budgets,
 e.
 Antrag der Studiengebühren zuhanden der Rektorin oder des Rektors,
 f.
@@ -172,8 +172,8 @@ Erstellung des Budgets und der Rechnungsabschlüsse sowie des Jahresberichts zuh
 
 Lehrkörper
 Der Lehrkörper besteht sowohl aus Dozierenden der Universität Luzern und des LUKS
-sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Palliative Care und affinen Bereichen. Die Studienleitung ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen
-und didaktischen Kriterien erfolgt.
+sowie aus beigezogenen Referentinnen und Referenten anderer Universitäten und weiteren Fachpersonen aus dem Bereich Palliative Care und affinen Bereichen. Der Vorstand
+ist für die Auswahl des Lehrkörpers verantwortlich, die nach wissenschaftlichen und didaktischen Kriterien erfolgt. *
 1
 
 2
@@ -188,17 +188,14 @@ Das Weiterbildungsangebot ist modular aufgebaut. Die Ziele und die Inhalte der M
 1
 
 4
-
-Nr. 546a
-
 2
 
+Nr. 546a
 Der Zertifikatslehrgang umfasst 15 ECTS-Punkte.
 
 3
 
 Der Zertifikatslehrgang besteht aus Präsenzstunden sowie Vor- und Nachbereitungszeit.
-
 4
 
 Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifikatsarbeit) erstellt werden.
@@ -207,7 +204,9 @@ Zusätzlich zur Absolvierung der Module muss eine schriftliche Arbeit (Zertifika
 
 Zulassung
 Zum Zertifikatslehrgang kann zugelassen werden, wer einen Abschluss an einer anerkannten Hochschule erworben hat und mindestens drei Jahre qualifizierte Berufserfahrung im Bereich Palliative Care oder in einem affinen Bereich nachweisen kann. Die
-Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über vergleichbare Kompetenzen verfügen und Erfahrungen nachweisen können. *
+Studienleitung kann darüber hinaus Personen «sur dossier» zulassen, wenn sie über vergleichbare Kompetenzen verfügen und Erfahrungen nachweisen können. Personen, die
+sich «sur dossier» anmelden, sollen einen Motivationsbrief sowie eine Referenz mit den
+Anmeldungsunterlagen einreichen. *
 1
 
 2
@@ -218,7 +217,6 @@ abgeschlossenen Studiums sind.
 3
 
 Der Vorstand entscheidet über die Zulassung auf Antrag des Studiengangmanagements.
-
 4
 
 Über die Äquivalenz der Abschlüsse entscheidet die Zulassungsstelle der Universität
@@ -229,8 +227,8 @@ Einzelne Module oder Teile des ganzen Zertifikatslehrgangs können für weitere 
 6
 
 Pro Kurs werden in der Regel 15 bis 25 Teilnehmende zugelassen. Bei weniger als 15
-zugelassenen Teilnehmerinnen und Teilnehmern entscheidet die Studienleitung über die
-Durchführung des Kurses.
+zugelassenen Teilnehmerinnen und Teilnehmern entscheidet der Vorstand über die
+Durchführung des Kurses. *
 
 § 9
 1
@@ -245,25 +243,26 @@ Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit 
 
 Die jeweilige Form des Leistungsnachweises wird von der Studiengangleitung in Absprache mit den zuständigen Dozierenden festgelegt.
 4
+5
 
 Die Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-5
-
 Ein ungenügender Leistungsnachweis kann einmal wiederholt werden. Die Wiederholung muss innerhalb von drei Monaten nach Kenntnis des Nichtbestehens am nächstmöglichen Termin erfolgen. Andernfalls gilt er als definitiv nicht bestanden.
-6
-
-Für den erfolgreichen Abschluss Certified Advanced Study (CAS) ist eine Zertifikatsarbeit zu verfassen. Die Anforderungen an die Zertifikatsarbeit sind in der Wegleitung
-beschrieben.
 
 Nr. 546a
 
 5
 
+6
+
+Für den erfolgreichen Abschluss Certified Advanced Study (CAS) ist eine Zertifikatsarbeit zu verfassen. Die Anforderungen an die Zertifikatsarbeit sind in der Wegleitung
+beschrieben.
+
 § 10
 
 Qualitätssicherung und Reporting
-Das Weiterbildungsprogramm wird durch systematische Rückmeldeverfahren und Auswertungen kontrolliert, permanent evaluiert und weiterentwickelt.
+Das Weiterbildungsprogramm wird durch systematische Rückmeldeverfahren und
+Auswertungen kontrolliert, permanent evaluiert und weiterentwickelt.
 1
 
 2
@@ -286,10 +285,8 @@ Der Vorstand erstattet in der Departementsversammlung dem Departement für Gesun
 
 Abschlüsse
 Die Abschlüsse werden im Namen des Departements für Gesundheitswissenschaften
-und Medizin der Universität Luzern ausgestellt und von der Rektorin oder vom Rektor
-der Universität Luzern, von der Departementsleiterin oder vom Departementsleiter und
-von der Vizepräsidentin oder vom Vizepräsidenten des Vorstands, welche das LUKS
-vertreten, unterschrieben.
+und Medizin der Universität Luzern ausgestellt und von der Vorstandspräsidentin oder
+vom Vorstandspräsidenten im Namen der Universität Luzern sowie von der Vizepräsidentin oder vom Vizepräsidenten des Vorstands, welche das LUKS vertritt, unterschrieben. *
 1
 
 § 12
@@ -311,6 +308,10 @@ Die einzelnen Kurse sind kostendeckend durchzuführen. Über die Verwendung der
 Gewinne entscheidet die Universitätsleitung.
 1
 
+6
+
+Nr. 546a
+
 2
 
 Die Studiengebühren können auf Antrag an den Vorstand teilweise erlassen werden. Es
@@ -319,11 +320,6 @@ besteht kein Anspruch auf Reduktion der Studiengebühren bei einem freiwilligen 
 
 Die Honorare der Dozierenden werden vom Vorstand festgelegt. Dabei sind die geltenden Regeln der Universität Luzern einzuhalten. Die Mitglieder des Vorstands arbeiten
 ehrenamtlich. Spesen werden vergütet.
-
-6
-
-Nr. 546a
-
 4
 
 Die beanspruchten Querschnittsleistungen der Universität und des LUKS (Infrastruktur, Administration usw.) werden in Übereinstimmung mit den Richtlinien der Universität Luzern kostendeckend abgegolten.
@@ -354,7 +350,11 @@ Erlasstitel
 § 1 Abs. 1
 § 3 Abs. 1
 § 4 Abs. 4, j.
+§ 6 Abs. 1
 § 8 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 6
+§ 11 Abs. 1
 § 12 Abs. 1
 
 Beschlussdatum
@@ -363,7 +363,11 @@ Beschlussdatum
 26.06.2019
 25.03.2020
 25.03.2020
+17.12.2021
 25.03.2020
+17.12.2021
+17.12.2021
+17.12.2021
 26.06.2019
 
 Inkrafttreten
@@ -372,11 +376,19 @@ Inkrafttreten
 01.07.2019
 01.04.2020
 01.04.2020
+01.02.2022
 01.04.2020
+01.02.2022
+01.02.2022
+01.02.2022
 01.07.2019
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -390,7 +402,11 @@ G 2019-033
 G 2019-033
 G 2020-026
 G 2020-026
+G 2022-007
 G 2020-026
+G 2022-007
+G 2022-007
+G 2022-007
 G 2019-033
 
 8
@@ -406,6 +422,10 @@ Beschlussdatum
 25.03.2020
 25.03.2020
 25.03.2020
+17.12.2021
+17.12.2021
+17.12.2021
+17.12.2021
 
 Inkrafttreten
 01.01.2019
@@ -415,6 +435,10 @@ Inkrafttreten
 01.04.2020
 01.04.2020
 01.04.2020
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
 
 Element
 Erlass
@@ -424,9 +448,17 @@ Erlasstitel
 § 3 Abs. 1
 § 4 Abs. 4, j.
 § 8 Abs. 1
+§ 6 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 6
+§ 11 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -442,3 +474,7 @@ G 2019-033
 G 2020-026
 G 2020-026
 G 2020-026
+G 2022-007
+G 2022-007
+G 2022-007
+G 2022-007
