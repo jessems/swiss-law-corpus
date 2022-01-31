@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "fr"
-version: "2016-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.61/versions/5271/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.61/versions/7333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant les émoluments de la Police cantonale
 
-du 22.12.2009 (version entrée en vigueur le 01.10.2016)
+du 22.12.2009 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -225,11 +225,11 @@ Arrête:
 
 <sup>2</sup> Celui qui conteste le principe ou le montant d'un émolument ainsi perçu peut, dans les dix jours, interjeter une réclamation auprès du commandant.
 
-<sup>3</sup> La décision sur réclamation est sujette à recours auprès de la Direction de la sécurité et de la justice.
+<sup>3</sup> La décision sur réclamation est sujette à recours auprès de la Direction de la sécurité, de la justice et du sport.
 
 ###### Art. 15 Réduction et remise
 
-<sup>1</sup> Les émoluments peuvent, d'office ou sur requête, être réduits ou remis par la Direction de la sécurité et de la justice dans les mêmes cas que ceux qui sont prévus par le code de procédure et de juridiction administrative.
+<sup>1</sup> Les émoluments peuvent, d'office ou sur requête, être réduits ou remis par la Direction de la sécurité, de la justice et du sport dans les mêmes cas que ceux qui sont prévus par le code de procédure et de juridiction administrative.
 
 # 3<sup>bis</sup> Frais pour le service d'ordre lié aux manifestations sportives
 
@@ -275,6 +275,8 @@ Arrête:
 | 24.03.2014 | Section 3<sup>bis</sup> | introduit | 01.05.2014 | 2014_030 |
 | 24.03.2014 | Art. 15a | introduit | 01.05.2014 | 2014_030 |
 | 04.07.2016 | Art. 8 | modifié | 01.10.2016 | 2016_092 |
+| 11.03.2022 | Art. 14 al. 3 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 15 al. 1 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
@@ -294,5 +296,7 @@ Arrête:
 | Art. 12 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 12 | modifié | 24.03.2014 | 01.05.2014 | 2014_030 |
 | Art. 13 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 14 al. 3 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 15 al. 1 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Section 3<sup>bis</sup> | introduit | 24.03.2014 | 01.05.2014 | 2014_030 |
 | Art. 15a | introduit | 24.03.2014 | 01.05.2014 | 2014_030 |

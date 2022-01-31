@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.61"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "de"
-version: "2016-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.61/versions/5271/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.61/versions/7333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4813"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren der Kantonspolizei
 
-vom 22.12.2009 (Fassung in Kraft getreten am 01.10.2016)
+vom 22.12.2009 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -225,11 +225,11 @@ beschliesst:
 
 <sup>2</sup> Wer eine so erhobene Gebühr dem Grundsatz oder dem Betrag nach bestreitet, kann innert zehn Tagen beim Kommandanten Einsprache erheben.
 
-<sup>3</sup> Gegen den Einspracheentscheid kann bei der Sicherheits- und Justizdirektion Beschwerde erhoben werden.
+<sup>3</sup> Gegen den Einspracheentscheid kann bei der Sicherheits-, Justiz- und Sportdirektion Beschwerde erhoben werden.
 
 ###### Art. 15 Ermässigung und Erlass
 
-<sup>1</sup> Die Gebühren können von der Sicherheits- und Justizdirektion in den im Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen von Amtes wegen oder auf Antrag ermässigt oder erlassen werden.
+<sup>1</sup> Die Gebühren können von der Sicherheits-, Justiz- und Sportdirektion in den im Gesetz über die Verwaltungsrechtspflege vorgesehenen Fällen von Amtes wegen oder auf Antrag ermässigt oder erlassen werden.
 
 # 3<sup>bis</sup> Kosten für den Ordnungsdienst an Sportveranstaltungen
 
@@ -275,6 +275,8 @@ beschliesst:
 | 24.03.2014 | Abschnitt 3<sup>bis</sup> | eingefügt | 01.05.2014 | 2014_030 |
 | 24.03.2014 | Art. 15a | eingefügt | 01.05.2014 | 2014_030 |
 | 04.07.2016 | Art. 8 | geändert | 01.10.2016 | 2016_092 |
+| 11.03.2022 | Art. 14 Abs. 3 | geändert | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 15 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -294,5 +296,7 @@ beschliesst:
 | Art. 12 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
 | Art. 12 | geändert | 24.03.2014 | 01.05.2014 | 2014_030 |
 | Art. 13 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 14 Abs. 3 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 15 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Abschnitt 3<sup>bis</sup> | eingefügt | 24.03.2014 | 01.05.2014 | 2014_030 |
 | Art. 15a | eingefügt | 24.03.2014 | 01.05.2014 | 2014_030 |
