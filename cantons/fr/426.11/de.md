@@ -3,419 +3,212 @@ jurisdiction: "FR"
 number: "426.11"
 title: "Reglement des Interprofessionellen Weiterbildungszentrums"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/32078/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/426.11/versions/7307/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6585"
-format: "pdf"
+format: "lexwork"
 ---
 
 426.11
-Reglement des Interprofessionellen Weiterbildungszentrums
-(IWZR)
-vom 06.07.2004 (Fassung in Kraft getreten am 01.01.2010)
 
-Der Staatsrat des Kantons Freiburg 1)
-gestützt auf die Artikel 30 ff. des Bundesgesetzes vom 13. Dezember 2002
-über die Berufsbildung (BBG);
-gestützt auf die Artikel 28–32 des Einführungsgesetzes vom 19. September
-1985 zum Bundesgesetz über die Berufsbildung;
+Reglement des Interprofessionellen Weiterbildungszentrums
+
+(IWZR)
+
+vom 06.07.2004 (Fassung in Kraft getreten am 01.02.2022)
+
+Der Staatsrat des Kantons Freiburg[^1]
+
+gestützt auf die Artikel 30 ff. des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (BBG);
+
+gestützt auf die Artikel 28–32 des Einführungsgesetzes vom 19. September 1985 zum Bundesgesetz über die Berufsbildung;
+
 auf Antrag der Volkswirtschaftsdirektion,
 
 beschliesst:
-Art. 1
-Stellung und Auftrag
-1
-Das Interprofessionelle Weiterbildungszentrum (IWZ) ist eine Ausbildungsstätte mit dem Auftrag, die höhere Berufsbildung und die berufsorientierte
-Weiterbildung hauptsächlich im Kanton Freiburg zu fördern.
-2
-Es ist dem Amt für Berufsbildung unterstellt und organisiert und erteilt
-Kurse auf seinem Tätigkeitsgebiet. Es arbeitet mit anderen Bildungsinstitutionen zusammen und fördert die interkantonale Zusammenarbeit.
-Art. 2
-Aufgaben
-1
-Das IWZ führt namentlich folgende Aufgaben aus:
-a) Es bereitet die Personen auf die Berufsprüfungen (für den eidgenössischen Fachausweis) und auf die höheren Fachprüfungen (für das eidgenössische Diplom) vor.
-b) Es erteilt Kurse und Ausbildungsgänge an qualifizierte Fachpersonen
-aller Berufsrichtungen, die durch die einschlägige Bundesgesetzgebung
-geregelt werden.
-c) Es erteilt Kurse und Ausbildungsgänge an ungelernte Personen im Hinblick auf ihre berufliche Integration.
 
-1)
+###### Art. 1 Stellung und Auftrag
 
-Erlass bis 31.12.2015 unter 423.31 eingeordnet.
+<sup>1</sup> Das Interprofessionelle Weiterbildungszentrum (IWZ) ist eine Ausbildungsstätte mit dem Auftrag, die höhere Berufsbildung und die berufsorientierte Weiterbildung hauptsächlich im Kanton Freiburg zu fördern.
 
-1
+<sup>2</sup> Es ist dem Amt für Berufsbildung unterstellt und organisiert und erteilt Kurse auf seinem Tätigkeitsgebiet. Es arbeitet mit anderen Bildungsinstitutionen zusammen und fördert die interkantonale Zusammenarbeit.
 
-Interprofessionelles Weiterbildungszentrum – R
+###### Art. 2 Aufgaben
 
-d)
+<sup>1</sup> Das IWZ führt namentlich folgende Aufgaben aus:
 
-e)
+- a) Es bereitet die Personen auf die Berufsprüfungen (für den eidgenössischen Fachausweis) und auf die höheren Fachprüfungen (für das eidgenössische Diplom) vor.
+- b) Es erteilt Kurse und Ausbildungsgänge an qualifizierte Fachpersonen aller Berufsrichtungen, die durch die einschlägige Bundesgesetzgebung geregelt werden.
+- c) Es erteilt Kurse und Ausbildungsgänge an ungelernte Personen im Hinblick auf ihre berufliche Integration.
+- d) Es arbeitet eng mit der Wirtschaft und den Organisationen der Arbeitswelt sowie den öffentlichen Körperschaften und deren Verwaltungen zusammen.
+- e) Es befasst sich mit Entwicklungsarbeiten im Rahmen seines Tätigkeitsgebiets und kann Dienstleistungen für Dritte erbringen. Es bezieht die Ergebnisse dieser verschiedenen Aktivitäten in den Unterricht ein.
 
-426.11
+###### Art. 3 Sprachen
 
-Es arbeitet eng mit der Wirtschaft und den Organisationen der Arbeitswelt sowie den öffentlichen Körperschaften und deren Verwaltungen
-zusammen.
-Es befasst sich mit Entwicklungsarbeiten im Rahmen seines Tätigkeitsgebiets und kann Dienstleistungen für Dritte erbringen. Es bezieht die
-Ergebnisse dieser verschiedenen Aktivitäten in den Unterricht ein.
+<sup>1</sup> Die Unterrichtssprachen sind Französisch und Deutsch. Um die Zweisprachigkeit zu fördern, werden die Kurse und Ausbildungsgänge möglichst ausgewogen auf Deutsch und Französisch angeboten.
 
-Art. 3
-Sprachen
-1
-Die Unterrichtssprachen sind Französisch und Deutsch. Um die Zweisprachigkeit zu fördern, werden die Kurse und Ausbildungsgänge möglichst ausgewogen auf Deutsch und Französisch angeboten.
-Art. 4
-Qualitätsmanagement und Information
-1
-Das IWZ wendet ein Qualitätsmanagementsystem an, für das die Direktion
-der Ausbildungsstätte verantwortlich ist.
-2
-Es verfolgt eine wirkungsvolle Strategie bei der Informations- und Öffentlichkeitsarbeit.
-Art. 5
-Vollzugsbehörden – Volkswirtschaftsdirektion
-1
-Die Volkswirtschaftsdirektion (die Direktion) unterstützt das IWZ besonders in seiner Bildungstätigkeit zugunsten der Wirtschaft des Kantons.
-2
-Sie fördert die Zusammenarbeit des IWZ mit den Organisationen der
-Arbeitswelt und den öffentlichen Körperschaften und deren Verwaltungen.
-3
-Sie genehmigt die internen Reglemente des IWZ.
-4
-Sie ist im Rahmen der Befugnisse, die ihr gemäss der Gesetzgebung über
-das Staatspersonal zustehen, für die Anstellung des Personals des IWZ zuständig.
-Art. 6
-Vollzugsbehörden – Amt für Berufsbildung
-1
-Das Amt für Berufsbildung (das Amt) übt gegenüber dem IWZ die Befugnisse der kantonalen Behörde gemäss der Bundesgesetzgebung über die höhere Berufsbildung und die berufsorientierte Weiterbildung aus.
-2
-Es sorgt dafür, dass das IWZ seine Aufgaben erfüllt, und überwacht dessen
-Verwaltung.
-3
-Es nimmt Stellung zum Voranschlag und zur Jahresrechnung des IWZ.
-4
-Es nimmt Stellung zur Anstellung von Personal im IWZ.
+###### Art. 4 Qualitätsmanagement und Information
 
-2
+<sup>1</sup> Das IWZ wendet ein Qualitätsmanagementsystem an, für das die Direktion der Ausbildungsstätte verantwortlich ist.
 
-Interprofessionelles Weiterbildungszentrum – R
+<sup>2</sup> Es verfolgt eine wirkungsvolle Strategie bei der Informations- und Öffentlichkeitsarbeit.
 
-426.11
+###### Art. 5 Vollzugsbehörden – Volkswirtschafts- und Berufsbildungsdirektion
 
-Art. 7
-Organe des IWZ
-1
-Die Organe des IWZ sind:
-a) die kantonale Berufsbildungskommission;
-b) der Direktionsrat;
-c) die Direktion.
-Art. 8
+<sup>1</sup> Die Volkswirtschafts- und Berufsbildungsdirektion (die Direktion) unterstützt das IWZ besonders in seiner Bildungstätigkeit zugunsten der Wirtschaft des Kantons.
 
-…
+<sup>2</sup> Sie fördert die Zusammenarbeit des IWZ mit den Organisationen der Arbeitswelt und den öffentlichen Körperschaften und deren Verwaltungen.
 
-Art. 9
-Kantonale Berufsbildungskommission
-1
-Die kantonale Berufsbildungskommission sorgt für den guten Betrieb des
-IWZ und fördert die Kontakte mit der Wirtschaft und den öffentlichen Verwaltungen.
-2
-Sie berät die Direktion des IWZ bei der Festlegung ihrer Strategie und ihrer
-Ziele.
-3
-Sie genehmigt den Voranschlag und die Jahresrechnung des IWZ.
-Art. 10
-Direktionsrat
-1
-Der Direktionsrat besteht aus der Direktorin oder dem Direktor, die oder der
-den Vorsitz innehat, und den Sektorverantwortlichen. Er legt die strategischen Leitlinien des IWZ fest und vergewissert sich, dass das IWZ die vereinbarten Ziele erreicht und seinen Auftrag erfüllt.
-2
-Der Direktionsrat gewährleistet unter operationellen Gesichtspunkten den
-guten Betrieb des IWZ, indem er besonderen Wert auf die Aufgabenkoordination und eine effiziente Information legt.
-Art. 11
-Direktion
-1
-Das IWZ wird auf administrativer und pädagogischer Ebene von einer Direktorin oder einem Direktor geleitet. Diese Person ist gegenüber dem Amt
-für das IWZ verantwortlich. Sie untersteht der Personalgesetzgebung des
-Staats.
-2
-Die Direktion verfügt ihrem Bedarf entsprechend über administratives Personal, das ihr direkt unterstellt ist.
-3
-Sie stellt das Personal im Auftragsverhältnis an.
-4
-Sie erstellt ein Organigramm des IWZ, das sie dem Amt zur Genehmigung
-unterbreitet.
+<sup>3</sup> Sie genehmigt die internen Reglemente des IWZ.
 
-3
+<sup>4</sup> Sie ist im Rahmen der Befugnisse, die ihr gemäss der Gesetzgebung über das Staatspersonal zustehen, für die Anstellung des Personals des IWZ zuständig.
 
-Interprofessionelles Weiterbildungszentrum – R
+###### Art. 6 Vollzugsbehörden – Amt für Berufsbildung
 
-426.11
+<sup>1</sup> Das Amt für Berufsbildung (das Amt) übt gegenüber dem IWZ die Befugnisse der kantonalen Behörde gemäss der Bundesgesetzgebung über die höhere Berufsbildung und die berufsorientierte Weiterbildung aus.
 
-Art. 12
-Personal
-1
-Das Personal des IWZ, das nicht im Auftragsverhältnis angestellt ist, untersteht der Personalgesetzgebung des Staats.
-2
-Die betreffenden Stellen, mit Ausnahme der Stelle der Direktorin oder des
-Direktors, werden aber nicht in den Stellenplan des Staats aufgenommen.
-Art. 13
-Lohnkosten
-1
-Die Lohnkosten für das Personal im Sinne von Artikel 12 Abs. 1 werden
-dem IWZ vom Amt für Personal und Organisation in Rechnung gestellt.
-Art. 14
-Kursteilnehmerinnen und Kursteilnehmer
-1
-Als Kursteilnehmerinnen und Kursteilnehmer gelten Personen, die einen
-Kurs oder Ausbildungsgang zur Erlangung einer Bestätigung, eines Zeugnisses, eines Fachausweises oder eines Diploms besuchen.
-2
-Die Kursteilnehmerinnen und Kursteilnehmer sind verpflichtet, an 80 % des
-gesamten Kurses oder Ausbildungsgangs teilzunehmen, um einen der erwähnten Abschlüsse zu erlangen.
-Art. 15
-Kursgebühren
-1
-Das IWZ erhebt Kursgebühren, deren Einzelheiten in den allgemeinen Bedingungen der einzelnen Kurse oder Ausbildungsgänge festgelegt sind.
-2
-Wird der Kurs oder die Ausbildung abgebrochen, so werden die Gebühren
-geschuldet, sofern keine wichtigen Gründe für den Abbruch nachgewiesen
-werden können.
-Art. 16
-Finanzielle Mittel des IWZ
-1
-Die finanziellen Mittel des IWZ sind hauptsächlich:
-a) die Kurs- und Ausbildungsgebühren;
-b) die Beiträge des Bundes und des Kantons;
-c) die Beiträge von Dritten;
-d) der Erlös aus dem Verkauf von Kursunterlagen;
-e) die Erträge aus Dienstleistungen für Dritte.
-Art. 17
-Grundsätze der Haushaltsführung
-1
-Die Tätigkeit des IWZ ist in der Regel selbsttragend.
-2
-Je nach Ergebnis der Jahresrechnung unterbreitet das IWZ der Stiftung zur
-Förderung der Berufsbildung im Kanton Freiburg namentlich für die Finanzierung seiner Investitionen ein Gesuch um Beiträge.
-4
+<sup>2</sup> Es sorgt dafür, dass das IWZ seine Aufgaben erfüllt, und überwacht dessen Verwaltung.
 
-Interprofessionelles Weiterbildungszentrum – R
+<sup>3</sup> Es nimmt Stellung zum Voranschlag und zur Jahresrechnung des IWZ.
 
-426.11
+<sup>4</sup> Es nimmt Stellung zur Anstellung von Personal im IWZ.
 
-Ein allfälliges Defizit der Jahresrechnung kann ausnahmsweise durch den
-Staat gedeckt werden.
-4
-Die Rechnungen des IWZ werden vom Kontrollorgan der Vereinigung des
-kantonalen Berufszentrums geprüft.
-3
+###### Art. 7 Organe des IWZ
 
-Art. 18
-Rechtsmittel
-1
-Gegen Entscheide über die Prüfungsresultate zur Ausstellung einer kantonalen Bestätigung kann innert zehn Tagen ab Eröffnung beim Amt Einsprache
-erhoben werden.
-2
-Gegen Entscheide über andere Prüfungsresultate kann gemäss den Bestimmungen der Berufsverbände Beschwerde erhoben werden.
-3
-Gegen andere Verfügungen kann bei der Direktion Beschwerde erhoben
-werden.
-Art. 19
-Inkrafttreten
-1
-Dieses Reglement tritt am 1. August 2004 in Kraft.
+<sup>1</sup> Die Organe des IWZ sind:
 
-5
+- a) die kantonale Berufsbildungskommission;
+- b) der Direktionsrat;
+- c) die Direktion.
 
-426.11
+###### Art. 8 …
 
-Interprofessionelles Weiterbildungszentrum – R
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-06.07.2004
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
+###### Art. 9 Kantonale Berufsbildungskommission
 
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 2
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 15
-Art. 16
-Art. 17
+<sup>1</sup> Die kantonale Berufsbildungskommission sorgt für den guten Betrieb des IWZ und fördert die Kontakte mit der Wirtschaft und den öffentlichen Verwaltungen.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>2</sup> Sie berät die Direktion des IWZ bei der Festlegung ihrer Strategie und ihrer Ziele.
 
-Inkrafttreten
-01.08.2004
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
+<sup>3</sup> Sie genehmigt den Voranschlag und die Jahresrechnung des IWZ.
 
-Quelle (ASF seit 2002)
+###### Art. 10 Direktionsrat
+
+<sup>1</sup> Der Direktionsrat besteht aus der Direktorin oder dem Direktor, die oder der den Vorsitz innehat, und den Sektorverantwortlichen. Er legt die strategischen Leitlinien des IWZ fest und vergewissert sich, dass das IWZ die vereinbarten Ziele erreicht und seinen Auftrag erfüllt.
+
+<sup>2</sup> Der Direktionsrat gewährleistet unter operationellen Gesichtspunkten den guten Betrieb des IWZ, indem er besonderen Wert auf die Aufgabenkoordination und eine effiziente Information legt.
+
+###### Art. 11 Direktion
+
+<sup>1</sup> Das IWZ wird auf administrativer und pädagogischer Ebene von einer Direktorin oder einem Direktor geleitet. Diese Person ist gegenüber dem Amt für das IWZ verantwortlich. Sie untersteht der Personalgesetzgebung des Staats.
+
+<sup>2</sup> Die Direktion verfügt ihrem Bedarf entsprechend über administratives Personal, das ihr direkt unterstellt ist.
+
+<sup>3</sup> Sie stellt das Personal im Auftragsverhältnis an.
+
+<sup>4</sup> Sie erstellt ein Organigramm des IWZ, das sie dem Amt zur Genehmigung unterbreitet.
+
+###### Art. 12 Personal
+
+<sup>1</sup> Das Personal des IWZ, das nicht im Auftragsverhältnis angestellt ist, untersteht der Personalgesetzgebung des Staats.
+
+<sup>2</sup> Die betreffenden Stellen, mit Ausnahme der Stelle der Direktorin oder des Direktors, werden aber nicht in den Stellenplan des Staats aufgenommen.
+
+###### Art. 13 Lohnkosten
+
+<sup>1</sup> Die Lohnkosten für das Personal im Sinne von Artikel 12 Abs. 1 werden dem IWZ vom Amt für Personal und Organisation in Rechnung gestellt.
+
+###### Art. 14 Kursteilnehmerinnen und Kursteilnehmer
+
+<sup>1</sup> Als Kursteilnehmerinnen und Kursteilnehmer gelten Personen, die einen Kurs oder Ausbildungsgang zur Erlangung einer Bestätigung, eines Zeugnisses, eines Fachausweises oder eines Diploms besuchen.
+
+<sup>2</sup> Die Kursteilnehmerinnen und Kursteilnehmer sind verpflichtet, an 80 % des gesamten Kurses oder Ausbildungsgangs teilzunehmen, um einen der erwähnten Abschlüsse zu erlangen.
+
+###### Art. 15 Kursgebühren
+
+<sup>1</sup> Das IWZ erhebt Kursgebühren, deren Einzelheiten in den allgemeinen Bedingungen der einzelnen Kurse oder Ausbildungsgänge festgelegt sind.
+
+<sup>2</sup> Wird der Kurs oder die Ausbildung abgebrochen, so werden die Gebühren geschuldet, sofern keine wichtigen Gründe für den Abbruch nachgewiesen werden können.
+
+###### Art. 16 Finanzielle Mittel des IWZ
+
+<sup>1</sup> Die finanziellen Mittel des IWZ sind hauptsächlich:
+
+- a) die Kurs- und Ausbildungsgebühren;
+- b) die Beiträge des Bundes und des Kantons;
+- c) die Beiträge von Dritten;
+- d) der Erlös aus dem Verkauf von Kursunterlagen;
+- e) die Erträge aus Dienstleistungen für Dritte.
+
+###### Art. 17 Grundsätze der Haushaltsführung
+
+<sup>1</sup> Die Tätigkeit des IWZ ist in der Regel selbsttragend.
+
+<sup>2</sup> Je nach Ergebnis der Jahresrechnung unterbreitet das IWZ der Stiftung zur Förderung der Berufsbildung im Kanton Freiburg namentlich für die Finanzierung seiner Investitionen ein Gesuch um Beiträge.
+
+<sup>3</sup> Ein allfälliges Defizit der Jahresrechnung kann ausnahmsweise durch den Staat gedeckt werden.
+
+<sup>4</sup> Die Rechnungen des IWZ werden vom Kontrollorgan der Vereinigung des kantonalen Berufszentrums geprüft.
+
+###### Art. 18 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide über die Prüfungsresultate zur Ausstellung einer kantonalen Bestätigung kann innert zehn Tagen ab Eröffnung beim Amt Einsprache erhoben werden.
+
+<sup>2</sup> Gegen Entscheide über andere Prüfungsresultate kann gemäss den Bestimmungen der Berufsverbände Beschwerde erhoben werden.
+
+<sup>3</sup> Gegen andere Verfügungen kann bei der Direktion Beschwerde erhoben werden.
+
+###### Art. 19 Inkrafttreten
+
+<sup>1</sup> Dieses Reglement tritt am 1. August 2004 in Kraft.
+
 2004_090
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
 
-Inkrafttreten
-01.08.2004
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2004_090
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
-2010_043
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 06.07.2004 | Erlass | Grunderlass | 01.08.2004 | 2004_090 |
+| 23.03.2010 | Erlasstitel | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 1 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 2 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 4 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 5 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 6 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 7 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 8 | aufgehoben | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 9 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 10 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 11 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 12 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 13 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 15 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 16 | geändert | 01.01.2010 | 2010_043 |
+| 23.03.2010 | Art. 17 | geändert | 01.01.2010 | 2010_043 |
+| 04.03.2022 | Art. 5 | Titel geändert | 01.02.2022 | 2022_026 |
+| 04.03.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 2
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 15
-Art. 16
-Art. 17
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 06.07.2004 | 01.08.2004 | 2004_090 |
+| Erlasstitel | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 1 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 2 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 4 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 5 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 5 | Titel geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 5 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 6 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 7 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 8 | aufgehoben | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 9 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 10 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 11 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 12 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 13 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 15 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 16 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
+| Art. 17 | geändert | 23.03.2010 | 01.01.2010 | 2010_043 |
 
-Beschluss
-06.07.2004
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-23.03.2010
-
-6
+[^1]: Erlass bis 31.12.2015 unter 423.31 eingeordnet.
