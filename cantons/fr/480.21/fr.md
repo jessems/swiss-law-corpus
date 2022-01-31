@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.21"
 title: "Verordnung über das immaterielle Kulturerbe"
 lang: "fr"
-version: "2020-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.21/versions/6595/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/480.21/versions/7313/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32931"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative au patrimoine culturel immatériel
 
-du 08.09.2020 (version entrée en vigueur le 01.10.2020)
+du 08.09.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -99,7 +99,7 @@ Arrête
 
 ###### Art. 8 Mandats – Procédure et compétence
 
-<sup>1</sup> La Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) peut, le cas échéant sur la proposition de la Commission, définir et octroyer un mandat écrit à un tiers, notamment de recherche et documentation, sur un ou des thèmes ou projets relatifs au patrimoine culturel immatériel.
+<sup>1</sup> La Direction de la formation et des affaires culturelles (ci-après: la Direction) peut, le cas échéant sur la proposition de la Commission, définir et octroyer un mandat écrit à un tiers, notamment de recherche et documentation, sur un ou des thèmes ou projets relatifs au patrimoine culturel immatériel.
 
 ###### Art. 9 Groupe du patrimoine immatériel – Mission
 
@@ -136,9 +136,11 @@ Arrête
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 08.09.2020 | Acte | acte de base | 01.10.2020 | 2020_107 |
+| 04.03.2022 | Art. 8 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 08.09.2020 | 01.10.2020 | 2020_107 |
+| Art. 8 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
