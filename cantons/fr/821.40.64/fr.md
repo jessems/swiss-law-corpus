@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.64"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge und Beratung für Unternehmen"
 lang: "fr"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/6586/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.64/versions/7414/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32490"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OME-entreprises COVID-19)
 
-du 21.04.2020 (version entrée en vigueur le 11.09.2020)
+du 21.04.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -62,7 +62,7 @@ Arrête:
 <sup>2</sup> Les demandes d'aide au sens de l'alinéa 1 du présent article sont traitées selon les modalités suivantes:
 
 - a) les demandes, accompagnées des pièces et documents nécessaires, doivent être déposées par le biais du portail covid19.easygov.swiss;
-- b) l'association FriUp, instance désignée par le canton, en fait l'analyse et transmet son évaluation à la Direction de l'économie et de l'emploi (DEE) pour préavis; FriUp transmet ensuite son analyse et le préavis de la DEE à l'organisme de cautionnement compétent (Cautionnement romand) pour décision; sur la base de cette décision, l'entreprise peut contacter la banque de son choix;
+- b) l'association FriUp, instance désignée par le canton, en fait l'analyse et transmet son évaluation à la Direction de l'économie, de l'emploi et de la formation professionnelle (DEEF) pour préavis; FriUp transmet ensuite son analyse et le préavis de la DEEF à l'organisme de cautionnement compétent (Cautionnement romand) pour décision; sur la base de cette décision, l'entreprise peut contacter la banque de son choix;
 - c) l'aide n'est pas conditionnée à une clause de restitution en cas de fermeture de la société.
 
 <sup>3</sup> L'Etat ne prélève ni frais d'expertise sur chaque cautionnement accordé ni prime de risque annuelle sur le solde ouvert du crédit cautionné.
@@ -130,6 +130,7 @@ Arrête:
 | 05.05.2020 | Art. 3 al. 2, a) | modifié | 08.05.2020 | 2020_050 |
 | 05.05.2020 | Art. 3 al. 2, b) | modifié | 08.05.2020 | 2020_050 |
 | 01.09.2020 | Art. 7 | introduit | 11.09.2020 | 2020_106 |
+| 01.04.2022 | Art. 3 al. 2, b) | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -145,4 +146,5 @@ Arrête:
 | Art. 3 al. 1, f) | introduit | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 al. 2, a) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
 | Art. 3 al. 2, b) | modifié | 05.05.2020 | 08.05.2020 | 2020_050 |
+| Art. 3 al. 2, b) | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
 | Art. 7 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
