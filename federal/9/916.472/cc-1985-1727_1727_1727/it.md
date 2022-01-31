@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220101-it-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20220201/it/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20220201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle tasse dell’Ufficio federale della sicurezza <br>alimentare 
 
 (Ordinanza sulle tasse dell’USAV)**[^1]**
 
-del 30 ottobre 1985 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 30 ottobre 1985 (Stato 1° febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -229,11 +229,11 @@ Per il riconoscimento di un laboratorio di diagnostica e per la revoca del ricon
 
 <sup>3</sup> Per il rilascio dell’attestato di capacità ai candidati che hanno superato l’esame, esso riscuote una tassa di 50 franchi.
 
-## Sezione 9:[^64] Utilizzo del sistema d’informazione elettronico per la gestione degli esperimenti sugli animali
+## Sezione 9:[^64] Utilizzo del sistema d’informazione animex-ch[^65]
 
 ###### Art. 24b
 
-<sup>1</sup> Per l’utilizzo del sistema d’informazione elettronico per la gestione degli esperimenti sugli animali l’Ufficio federale riscuote dai Cantoni le tasse seguenti:
+<sup>1</sup> Per l’utilizzo del sistema d’informazione animex-ch l’Ufficio federale riscuote dai Cantoni le tasse seguenti:
 
 |  | Fr. |
 |---|---|
@@ -243,13 +243,13 @@ Per il riconoscimento di un laboratorio di diagnostica e per la revoca del ricon
 | d. complementi di decisioni concernenti linee e ceppi con mutazioni patologiche (art. 127 OPAn) | 60.– fino a 80.– |
 | e. annualmente per l’accreditamento di una persona, inclusa la gestione continua della formazione, del perfezionamento e dell’aggiornamento | 60.– fino a 80.– |
 
-<sup>2</sup> Se l’USAV svolge i compiti di un Cantone che non lavora con il sistema d’informazione elettronico, la tassa ammonta al doppio dell’importo di cui al capoverso 1.
+<sup>2</sup> Se l’USAV svolge i compiti di un Cantone che non lavora con il sistema d’informazione animex-ch, la tassa ammonta al doppio dell’importo di cui al capoverso 1.
 
-## Sezione 10:[^65] Omologazione di prodotti fitosanitari
+## Sezione 10:[^66] Omologazione di prodotti fitosanitari
 
 ###### Art. 24c
 
-Per gli esami e i controlli secondo l’ordinanza del 12 maggio 2010[^66] sui prodotti fitosanitari (OPF), l’USAV riscuote le seguenti tasse:
+Per gli esami e i controlli secondo l’ordinanza del 12 maggio 2010[^67] sui prodotti fitosanitari (OPF), l’USAV riscuote le seguenti tasse:
 
 |  | Fr. |
 |---|---|
@@ -270,12 +270,12 @@ Per gli esami e i controlli secondo l’ordinanza del 12 maggio 2010[^66] sui pr
 
 Sono abrogate:
 
-- 1. La tariffa del 13 giugno 1977[^67] delle tasse dell’Ufficio federale di veterinaria;
-- 2. La tariffa delle tasse del 1° aprile 1972[^68] per la visita veterinaria di confine del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
+- 1. La tariffa del 13 giugno 1977[^68] delle tasse dell’Ufficio federale di veterinaria;
+- 2. La tariffa delle tasse del 1° aprile 1972[^69] per la visita veterinaria di confine del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
 
 ###### Art. 26 Disposizione transitoria
 
-La tariffa del 13 giugno 1977[^69] è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
+La tariffa del 13 giugno 1977[^70] è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
 
 ###### Art. 27 Entrata in vigore
 
@@ -347,8 +347,9 @@ Allegato
 [^62]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinariopubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
 [^63]: Nuovo testo giusta l’all. 2 n. II 8 dell’O del 16 nov. 2011 concernente la formazione’ il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
 [^64]: Introdotta dall’all. 2 n. 2 dell’O del 1° set. 2010 concernente il sistema d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2012 (RU 2010 3953).
-[^65]: Introdotta dall’all. n. 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^66]: RS 916.161
-[^67]: [RU 1977 1230, 1979 2633 art. 2 n. 7, 1981 572art. 72 n. 5 1248 art. 24 n. 2]
-[^68]: [RU 1972 715]
-[^69]: [RU 1977 1230, 1979 2633 art. 2 n. 7, 1981 572art. 72 n. 5 1248 art. 24 n. 2]
+[^65]: Nuova espr. giusta il n. III 2 dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. è tenuto conto in tutto il presente testo.
+[^66]: Introdotta dall’all. n. 4 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^67]: RS 916.161
+[^68]: [RU 1977 1230, 1979 2633 art. 2 n. 7, 1981 572art. 72 n. 5 1248 art. 24 n. 2]
+[^69]: [RU 1972 715]
+[^70]: [RU 1977 1230, 1979 2633 art. 2 n. 7, 1981 572art. 72 n. 5 1248 art. 24 n. 2]
