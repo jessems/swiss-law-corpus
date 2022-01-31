@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.0.15"
 title: "Protokollreglement"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/32637/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6691"
 format: "pdf"
 ---
 
 122.0.15
 Protokollreglement
-vom 10.12.2018 (Fassung in Kraft getreten am 01.02.2019)
+vom 10.12.2018 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 26 Abs. 2 des Gesetzes vom 16. Oktober 2001 über die
@@ -164,8 +164,8 @@ Art. 11
 Generalkonsulinnen und Generalkonsuln
 1
 Berufskonsulinnen und Berufskonsuln, zu deren Zuständigkeitsgebiet der
-Kanton Freiburg gehört, werden auf Anfrage von der Sicherheits- und Justizdirektorin oder vom Sicherheits- und Justizdirektor zu einer Unterredung
-empfangen.
+Kanton Freiburg gehört, werden auf Anfrage von der Sicherheits-, Justiz- und
+Sportdirektorin oder vom Sicherheits-, Justiz- und Sportdirektor zu einer Unterredung empfangen.
 2
 Diese Unterredung wird von ihrer oder seiner Direktion organisiert.
 
@@ -472,41 +472,45 @@ Tabelle der Rangordnungen (Art. 3)
 122.0.15
 
 Protokollreglement
-
-11
-
-122.0.15
-
-Protokollreglement
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 10.12.2018
+18.02.2022
 
 Berührtes Element
 Erlass
+Art. 11 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.02.2019
 2019_005
+01.02.2022
+2022_018
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 11 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 10.12.2018
+18.02.2022
 
-12
+11
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.02.2019
 2019_005
+01.02.2022
+2022_018
 
 122.0.15
 
