@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.16"
 title: "Verordnung über den Tarif der Gebühren und Verfahrenskosten im Bereich der Raumplanung und des Bauwesens"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.16/versions/5333/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.16/versions/7425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6572"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Tarif der Gebühren und Verfahrenskosten im Bereich der Raumplanung und des Bauwesens
 
-vom 30.06.2015 (Fassung in Kraft getreten am 01.07.2017)
+vom 30.06.2015 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt den Tarif der Gebühren und Verfahrenskosten für alle Leistungen im Bereich der Raumplanung und des Bauwesens, nämlich:
 
-- a) Raumplanungs-, Umwelt- und Baudirektion:
+- a) Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt:
   -  für Bewilligungen und Verfügungen, die sie als zuständige kantonale Behörde für Bauten ausserhalb der Bauzone erlässt;
   -  für Verfügungen, die sie in Verfahren zur Wiederherstellung des rechtmässigen Zustands ausserhalb der Bauzone erlässt;
   -  für die anderen Bewilligungen und Verfügungen, die sie im Rahmen ihrer Befugnisse, die ihr vom Gesetz übertragen werden, erlässt;
@@ -84,9 +84,9 @@ beschliesst:
 
 <sup>3</sup> Die Höhe der Personalkosten wird wie folgt berechnet:
 
-- a) Augenschein je Mitarbeiterin oder Mitarbeiter: Fr. 100 /Std.
-- b) Koordinationssitzung je Mitarbeiterin oder Mitarbeiter: Fr. 100 /Std.
-- c) Erfassen von Unterlagen für ein Vorprüfungs- oder ein Baugesuch (ordentliches oder vereinfachtes Verfahren) in der Informatikanwendung für das Baubewilligungsverfahren: Fr. 80 /Std.
+- a) Augenschein je Mitarbeiterin oder Mitarbeiter: .
+- b) Koordinationssitzung je Mitarbeiterin oder Mitarbeiter:
+- c) Erfassen von Unterlagen für ein Vorprüfungs- oder ein Baugesuch (ordentliches oder vereinfachtes Verfahren) in der Informatikanwendung für das Baubewilligungsverfahren:
 
 # 2 Nutzungspläne
 
@@ -99,25 +99,25 @@ beschliesst:
 <sup>1</sup> Die Gebühren für das Prüfungsverfahren der Nutzungspläne betragen:
 
 - a) Ortsplan:
-  -  Grundgebühr pro Dossier: Fr. 500
-  -  Prüfung des Dossiers: Fr. 1000 bis 10'000
+  -  Grundgebühr pro Dossier:
+  -  Prüfung des Dossiers:
 - b) Detailbebauungsplan:
-  -  Grundgebühr pro Dossier: Fr. 500
-  -  Prüfung des Dossiers: Fr. 1000 bis 7500
+  -  Grundgebühr pro Dossier:
+  -  Prüfung des Dossiers:
 
 <sup>2</sup> Die Gebühren für die Genehmigungsverfügungen der Pläne betragen:
 
-- a) Genehmigungsverfügung für eine Gebührensumme von weniger als 3000 Franken: Fr. 500
-- b) Genehmigungsverfügung für eine Gebührensumme von 3000 Franken oder mehr: Fr. 1000
+- a) Genehmigungsverfügung für eine Gebührensumme von weniger als 3000 Franken:
+- b) Genehmigungsverfügung für eine Gebührensumme von 3000 Franken oder mehr:
 
-<sup>3</sup> Entscheidet die Raumplanungs-, Umwelt- und Baudirektion gleichzeitig über Beschwerden, so fallen für diese Verfahren die Gebühren gemäss Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz an.
+<sup>3</sup> Entscheidet die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt gleichzeitig über Beschwerden, so fallen für diese Verfahren die Gebühren gemäss Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz an.
 
 ###### Art. 8 Kommissionen
 
 <sup>1</sup> Die Gebühren der Kommissionen für die Prüfungsverfahren der Nutzungspläne betragen:
 
-- a) Grundgebühr pro Dossier: Fr. 150
-- b) Prüfung des Dossiers: Fr. 300 bis 3000
+- a) Grundgebühr pro Dossier:
+- b) Prüfung des Dossiers:
 
 # 3 Bewilligungen
 
@@ -129,12 +129,12 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für das ordentliche Prüfungsverfahren der Bewilligungsgesuche betragen (pro Fall):
 
-- a) Grundgebühr pro Dossier: Fr. 150
+- a) Grundgebühr pro Dossier:
 - b) Prüfung des Dossiers nach Kosten der projektierten Arbeiten:
-  -  bis 2'000'000 Franken: 2 ‰ (mindestens Fr. 150)
-  -  je weitere 1'000'000 Franken: 1 ‰
-  -  ab 5'000'000 Franken: Fr. 7000
-- c) Sonderbewilligung ausserhalb der Bauzone: Fr. 100 bis 800
+  -  bis 2'000'000 Franken:
+  -  je weitere 1'000'000 Franken:
+  -  ab 5'000'000 Franken:
+- c) Sonderbewilligung ausserhalb der Bauzone:
 
 <sup>2</sup> Bei besonders komplizierten Projekten kann die Gebühr um bis zu 50 % erhöht werden. Dieser Zuschlag gilt einzig für die Gebühr nach Absatz 1 Bst. b.
 
@@ -142,12 +142,12 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für das Prüfungsverfahren der Bewilligungsgesuche für Materialabbau betragen:
 
-- a) Grundgebühr pro Dossier: Fr. 150
+- a) Grundgebühr pro Dossier:
 - b) Gebühr nach bewilligtem Volumen:
-  -  bis 99'999 m³: Fr. 1000
-  -  von 100'000 m³ bis 299'999 m³: Fr. 3000
-  -  300'000 m³ und mehr: Fr. 5000
-- c) Abbaubewilligung: Fr. 100 bis 800
+  -  bis 99'999 m³:
+  -  von 100'000 m³ bis 299'999 m³:
+  -  300'000 m³ und mehr:
+- c) Abbaubewilligung:
 
 <sup>2</sup> Die Gebühren nach Absatz 1 Bst. a und b können im Fall eines besonderen Koordinationsbedarfs um 200 bis 2000 Franken erhöht werden; dies gilt namentlich für Umweltverträglichkeitsprüfungen und Rodungsgesuche.
 
@@ -157,16 +157,16 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für das vereinfachte Prüfungsverfahren der Bewilligungsgesuche betragen:
 
-- a) Grundgebühr pro Dossier: Fr. 100
-- b) Prüfung des Dossiers: Fr. 50 bis 500
-- c) Sonderbewilligung ausserhalb der Bauzone: Fr. 100 bis 500
+- a) Grundgebühr pro Dossier:
+- b) Prüfung des Dossiers:
+- c) Sonderbewilligung ausserhalb der Bauzone:
 
 ###### Art. 13 Kommissionen
 
 <sup>1</sup> Die Gebühren für die Behandlung der Baubewilligungsgesuche durch die Kommissionen betragen:
 
-- a) Grundgebühr pro Dossier: Fr. 100
-- b) Prüfung des Dossiers: Fr. 100 bis 2000
+- a) Grundgebühr pro Dossier:
+- b) Prüfung des Dossiers:
 
 # 4 Wiederherstellung des rechtmässigen Zustands
 
@@ -176,8 +176,8 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren betragen:
 
-- a) Grundgebühr pro Dossier: Fr. 100
-- b) Prüfung des Dossiers und Verfügung: Fr. 100 bis 10'000
+- a) Grundgebühr pro Dossier:
+- b) Prüfung des Dossiers und Verfügung:
 
 # 5 Weitere kantonale Verfahren
 
@@ -187,9 +187,9 @@ beschliesst:
 
 <sup>2</sup> Die Gebühren betragen:
 
-- a) Für eine Verfügung aufgrund der kantonalen Kompetenz im Bereich der Bauten und Anlagen ausserhalb der Bauzone: Fr. 100 bis 1000
-- b) Für eine Verfügung im Bereich der Baulandumlegungen und Grenzbereinigungen: Fr. 100 bis 500
-- c) Für eine Verfügung zur Genehmigung eines Gemeindereglements: Fr. 100 bis 500
+- a) Für eine Verfügung aufgrund der kantonalen Kompetenz im Bereich der Bauten und Anlagen ausserhalb der Bauzone:
+- b) Für eine Verfügung im Bereich der Baulandumlegungen und Grenzbereinigungen:
+- c) Für eine Verfügung zur Genehmigung eines Gemeindereglements:
 
 # 6 Schlussbestimmungen
 
@@ -211,10 +211,14 @@ beschliesst:
 |---|---|---|---|---|
 | 30.06.2015 | Erlass | Grunderlass | 01.07.2015 | 2015_070 |
 | 19.06.2017 | Art. 5 | geändert | 01.07.2017 | 2017_054 |
+| 18.03.2022 | Art. 1 Abs. 1, a) | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 7 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.06.2015 | 01.07.2015 | 2015_070 |
+| Art. 1 Abs. 1, a) | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 5 | geändert | 19.06.2017 | 01.07.2017 | 2017_054 |
+| Art. 7 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
