@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.78"
 title: "Beschluss über die Beteiligung des Staates an den Kosten der Krankenversicherung der mit Polizeigewalt ausgestatteten Beamten (Übergangsregelung)"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.78/versions/5273/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.78/versions/8630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4260"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Beteiligung des Staates an den Kosten der Krankenversicherung der mit Polizeigewalt ausgestatteten Beamten (Übergangsregelung)
 
-vom 22.12.1995 (Fassung in Kraft getreten am 01.01.2003)
+vom 22.12.1995 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Der Staat beteiligt sich an den Kosten der Krankenversicherung der mit Polizeigewalt ausgestatteten Beamten, die der Übergangsregelung nach Artikel 51a des Gesetzes über die Kantonspolizei unterstehen.
+<sup>1</sup> Der Staat beteiligt sich an den Kosten der Krankenversicherung der mit Polizeigewalt ausgestatteten Beamten, die der Übergangsregelung nach Artikel 51a des Gesetzes vom 15. November 1990 über die Kantonspolizei[^1] unterstehen.
 
 <sup>2</sup> Zu diesem Zweck richtet er diesen Beamten eine Entschädigung aus, deren Betrag jenem der Grundprämie für die obligatorische Krankenversicherung entspricht.
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion wird beauftragt, in Zusammenarbeit mit dem Amt für Personal und Organisation und den anderen zuständigen Organen die Durchführung dieses Beschlusses näher zu regeln.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion wird beauftragt, in Zusammenarbeit mit dem Amt für Personal und Organisation und den anderen zuständigen Organen die Durchführung dieses Beschlusses näher zu regeln.
 
 ###### Art. 3
 
@@ -59,6 +59,7 @@ BL/AGS 1995 f 659 / d 657
 |---|---|---|---|---|
 | 22.12.1995 | Erlass | Grunderlass | 01.01.1996 | BL/AGS 1995 f 659 / d 657 |
 | 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 11.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_030 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -66,3 +67,6 @@ BL/AGS 1995 f 659 / d 657
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.12.1995 | 01.01.1996 | BL/AGS 1995 f 659 / d 657 |
 | Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 Abs. 1 | geändert | 11.03.2022 | 01.02.2022 | 2022_030 |
+
+[^1]: SGF 551.1
