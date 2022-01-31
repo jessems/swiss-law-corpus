@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2012-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/5168/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/7292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2
 
-vom 16.01.1990 (Fassung in Kraft getreten am 01.04.2012)
+vom 16.01.1990 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Die Gebühren für die Schlussprüfungen an den der Direktion für Erziehung, Kultur und Sport (die Direktion) unterstellten Schulen der Sekundarstufe 2 betragen:
+<sup>1</sup> Die Gebühren für die Schlussprüfungen an den der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) unterstellten Schulen der Sekundarstufe 2 betragen:
 
 - a) 250 Franken für die Schülerinnen und Schüler, deren Eltern im Kanton Wohnsitz haben;
 - b) 650 Franken für die Schülerinnen und Schüler, deren Eltern in einem anderen Kanton Wohnsitz haben;
@@ -93,6 +93,7 @@ BL/AGS 1990 f 20 / d 20
 | 16.12.2003 | Erlasstitel | geändert | 01.09.2004 | 2003_187 |
 | 16.12.2003 | Art. 1 | geändert | 01.09.2004 | 2003_187 |
 | 13.12.2011 | Art. 1 | geändert | 01.04.2012 | 2011_142 |
+| 04.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -104,4 +105,5 @@ BL/AGS 1990 f 20 / d 20
 | Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | geändert | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 1 | geändert | 13.12.2011 | 01.04.2012 | 2011_142 |
+| Art. 1 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |

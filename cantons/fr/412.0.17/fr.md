@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2012-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/5168/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/7292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les taxes d'examens finals des écoles du secondaire du deuxième degré
 
-du 16.01.1990 (version entrée en vigueur le 01.04.2012)
+du 16.01.1990 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Les taxes des examens finals des écoles du secondaire du deuxième degré dépendant de la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction) s'élèvent à:
+<sup>1</sup> Les taxes des examens finals des écoles du secondaire du deuxième degré dépendant de la Direction de la formation et des affaires culturelles (ci-après: la Direction) s'élèvent à:
 
 - a) 250 francs pour les élèves dont les parents sont domiciliés dans le canton;
 - b) 650 francs pour les élèves dont les parents sont domiciliés dans un autre canton;
@@ -93,6 +93,7 @@ BL/AGS 1990 f 20 / d 20
 | 16.12.2003 | Titre de l'acte | modifié | 01.09.2004 | 2003_187 |
 | 16.12.2003 | Art. 1 | modifié | 01.09.2004 | 2003_187 |
 | 13.12.2011 | Art. 1 | modifié | 01.04.2012 | 2011_142 |
+| 04.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -104,4 +105,5 @@ BL/AGS 1990 f 20 / d 20
 | Art. 1 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 1 | modifié | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 1 | modifié | 13.12.2011 | 01.04.2012 | 2011_142 |
+| Art. 1 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
