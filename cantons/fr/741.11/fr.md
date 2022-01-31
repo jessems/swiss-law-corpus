@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.11"
 title: "Ausführungsreglement zum Strassengesetz"
 lang: "fr"
-version: "2012-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.11/versions/5918/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.11/versions/7427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5707"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi sur les routes
 
 (RELR)
 
-du 07.12.1992 (version entrée en vigueur le 01.07.2012)
+du 07.12.1992 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -170,7 +170,7 @@ Arrête:
 
 ###### Art. 21 Autorité compétente
 
-<sup>1</sup> La classification des routes cantonales en routes principales et secondaires et leur subdivision en catégories, ainsi que la mise à jour périodique, relèvent de la compétence de la Direction de l'aménagement, de l'environnement et des constructions.
+<sup>1</sup> La classification des routes cantonales en routes principales et secondaires et leur subdivision en catégories, ainsi que la mise à jour périodique, relèvent de la compétence de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 
 # 2 Construction et aménagement des routes (art. 20 al. 2, 21, 24 al. 3, 36 al. 2 et 54a LR)
 
@@ -280,7 +280,7 @@ Arrête:
 
 ###### Art. 33 Plans de routes (art. 32 LR)
 
-<sup>1</sup> Le détail du contenu des plans de routes est fixé dans des directives de la Direction de l'aménagement, de l'environnement et des constructions.
+<sup>1</sup> Le détail du contenu des plans de routes est fixé dans des directives de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 
 ## 2.5 Domaine public
 
@@ -288,7 +288,7 @@ Arrête:
 
 <sup>1</sup> Les trottoirs, les pistes et les bandes cyclables ainsi que les autres ouvrages annexes, jouxtant une route, sont intégrés au même domaine public que celle-ci.
 
-<sup>2</sup> Lorsque de tels ouvrages sont exécutés ultérieurement à l'aménagement de la chaussée, il est procédé à la mise à jour du bornage et à l'établissement d'un plan de la situation cadastrale définitive, selon les directives de la Direction de l'aménagement, de l'environnement et des constructions.
+<sup>2</sup> Lorsque de tels ouvrages sont exécutés ultérieurement à l'aménagement de la chaussée, il est procédé à la mise à jour du bornage et à l'établissement d'un plan de la situation cadastrale définitive, selon les directives de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement.
 
 <sup>3</sup> Le long des routes cantonales, les surfaces du domaine public cantonal peuvent être mises temporairement à la disposition des communes pour les trottoirs, pistes et bandes cyclables et les autres ouvrages annexes. Elles sont reportées sur un plan et font l'objet d'une convention; elles restent la propriété de l'Etat.
 
@@ -422,32 +422,32 @@ Arrête:
 <sup>1</sup> Le taux de la subvention variable résulte de la somme des points obtenus en fonction des critères légaux suivants:
 
 - a) Classe de la commune:
-  -  Classe 1: 5 points
-  -  Classe 2: 10 points
-  -  Classe 3: 15 points
-  -  Classe 4: 20 points
-  -  Classe 5: 25 points
-  -  Classe 6: 30 points
+  -  Classe 1:
+  -  Classe 2:
+  -  Classe 3:
+  -  Classe 4:
+  -  Classe 5:
+  -  Classe 6:
 - b) Population:
-  -  Nombre d'habitants inférieur ou égal à 100: 24 points
-  -  Nombre d'habitants de 101 à 200: 20 points
-  -  Nombre d'habitants de 201 à 300: 16 points
-  -  Nombre d'habitants de 301 à 500: 12 points
-  -  Nombre d'habitants de 501 à 1500: 8 points
-  -  Nombre d'habitants de 1501 à 3000: 4 points
-  -  Plus de 3000 habitants: 0 point
+  -  Nombre d'habitants inférieur ou égal à 100:
+  -  Nombre d'habitants de 101 à 200:
+  -  Nombre d'habitants de 201 à 300:
+  -  Nombre d'habitants de 301 à 500:
+  -  Nombre d'habitants de 501 à 1500:
+  -  Nombre d'habitants de 1501 à 3000:
+  -  Plus de 3000 habitants:
 - c) Position géographique:
-  -  Echelon 1 – Commune dont la localité est sise sur plusieurs routes cantonales ou commune dont la localité est sise sur une seule route cantonale, mais qui possède une ou plusieurs autres routes cantonales sur son territoire: 4 points
-  -  Echelon 2 – Commune dont la localité est sise sur une seule route cantonale et qui n'a pas d'autre route cantonale: 8 points
-  -  Echelon 3 – Commune dont la localité est sise à proximité d'une route cantonale, avec liaison facile: 12 points
-  -  Echelon 4 – Commune ayant une route cantonale sur son territoire, mais avec liaison à la localité longue, difficile ou indirecte: 16 points
-  -  Echelon 5 – Commune ayant une route cantonale sur son territoire, mais sans liaison de la localité à celle-là sur son territoire: 20 points
-  -  Echelon 6 – Commune sans route cantonale: 24 points
+  -  Echelon 1 – Commune dont la localité est sise sur plusieurs routes cantonales ou commune dont la localité est sise sur une seule route cantonale, mais qui possède une ou plusieurs autres routes cantonales sur son territoire:
+  -  Echelon 2 – Commune dont la localité est sise sur une seule route cantonale et qui n'a pas d'autre route cantonale:
+  -  Echelon 3 – Commune dont la localité est sise à proximité d'une route cantonale, avec liaison facile:
+  -  Echelon 4 – Commune ayant une route cantonale sur son territoire, mais avec liaison à la localité longue, difficile ou indirecte:
+  -  Echelon 5 – Commune ayant une route cantonale sur son territoire, mais sans liaison de la localité à celle-là sur son territoire:
+  -  Echelon 6 – Commune sans route cantonale:
 - d) Intérêt de l'aménagement:
-  -  Echelon 1 – Aménagement dans la localité: 2 points
-  -  Echelon 2 – Aménagement de la liaison à la route cantonale: 4 points
-  -  Echelon 3 – Liaison intercommunale de grand intérêt pour la commune: 6 points
-  -  Echelon 4 – Liaison intercommunale d'intérêt secondaire pour la commune, mais vital pour une commune voisine: 8 points
+  -  Echelon 1 – Aménagement dans la localité:
+  -  Echelon 2 – Aménagement de la liaison à la route cantonale:
+  -  Echelon 3 – Liaison intercommunale de grand intérêt pour la commune:
+  -  Echelon 4 – Liaison intercommunale d'intérêt secondaire pour la commune, mais vital pour une commune voisine:
 
 <sup>2</sup> Dans l'application des critères c et d de l'alinéa 1, le nombre de points crédités à un projet peut résulter d'une interpolation entre deux échelons en fonction d'une appréciation plus précise du cas.
 
@@ -504,7 +504,7 @@ Arrête:
 
 <sup>3</sup> Si une demande de subvention est de la compétence du Grand Conseil, elle doit être présentée au plus tard douze semaines avant le début d'une session.
 
-<sup>4</sup> Des directives de la Direction de l'aménagement, de l'environnement et des constructions, propres à chaque type d'ouvrage, fixent le contenu des plans prévus à l'alinéa 2 let. c.
+<sup>4</sup> Des directives de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement, propres à chaque type d'ouvrage, fixent le contenu des plans prévus à l'alinéa 2 let. c.
 
 ###### Art. 53 Dépenses prises en considération pour le subventionnement (art. 67 LR)
 
@@ -535,7 +535,7 @@ Arrête:
 
 <sup>1</sup> La mise en soumission et l'adjudication sont régies par la législation spéciale.
 
-<sup>2</sup> L'adjudication des travaux qui ont fait l'objet d'un décret du Grand Conseil est soumise à l'approbation de la Direction de l'aménagement, de l'environnement et des constructions; celle des travaux subventionnés par un arrêté du Conseil d'Etat est soumise à l'approbation du Service des ponts et chaussées.
+<sup>2</sup> L'adjudication des travaux qui ont fait l'objet d'un décret du Grand Conseil est soumise à l'approbation de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement; celle des travaux subventionnés par un arrêté du Conseil d'Etat est soumise à l'approbation du Service des ponts et chaussées.
 
 ###### Art. 57 Versement de la subvention (art. 69 LR)
 
@@ -621,7 +621,7 @@ Arrête:
 
 ###### Art. 64 Planification et modalités de collaboration
 
-<sup>1</sup> Le Conseil d'Etat constitue une commission de coordination placée sous l'égide de la Direction de l'aménagement, de l'environnement et des constructions et composée de représentants du Service des ponts et chaussées, de services spécialisés de l'Etat, des organisations et milieux intéressés ainsi que de l'Association des communes, en vue de la planification cantonale du réseau cyclable.
+<sup>1</sup> Le Conseil d'Etat constitue une commission de coordination placée sous l'égide de la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement et composée de représentants du Service des ponts et chaussées, de services spécialisés de l'Etat, des organisations et milieux intéressés ainsi que de l'Association des communes, en vue de la planification cantonale du réseau cyclable.
 
 ###### Art. 65 Participation financière de l'Etat
 
@@ -712,8 +712,8 @@ BL/AGS 1992 f 515 / d 515
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Représentation graphique des croisements de routes (art. 58)](https://bdlf.fr.ch/api/annex_document_dictionaries/87)
-- [Annexe 2: Schémas relatifs à la répartition des frais d’assainissement des croisements de routes (art. 61)](https://bdlf.fr.ch/api/annex_document_dictionaries/89)
+- [Annexe 1: Représentation graphique des croisements de routes (art. 58)](https://bdlf.fr.ch/api/annex_document_dictionaries/4161)
+- [Annexe 2: Schémas relatifs à la répartition des frais d&amp;#39;assainissement des croisements de routes (art. 61)](https://bdlf.fr.ch/api/annex_document_dictionaries/4163)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -734,6 +734,12 @@ BL/AGS 1992 f 515 / d 515
 | 08.04.2003 | Art. 52 | modifié | 01.01.2003 | 2003_054 |
 | 15.05.2012 | Art. 61 | modifié | 01.07.2012 | 2012_044 |
 | 15.05.2012 | Annexe 2 | contenu modifié | 01.07.2012 | 2012_044 |
+| 18.03.2022 | Art. 21 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 33 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 34 al. 2 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 52 al. 4 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 56 al. 2 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 64 al. 1 | modifié | 01.02.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -742,16 +748,22 @@ BL/AGS 1992 f 515 / d 515
 | Acte | acte de base | 07.12.1992 | 01.01.1993 | BL/AGS 1992 f 515 / d 515 |
 | Art. 11 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 21 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 33 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 33 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 34 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 34 al. 2 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 44 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 49 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 52 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 52 al. 4 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 56 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 56 al. 2 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 57 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 61 | modifié | 15.05.2012 | 01.07.2012 | 2012_044 |
 | Art. 63 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 64 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 64 al. 1 | modifié | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 71 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Annexe 2 | contenu modifié | 15.05.2012 | 01.07.2012 | 2012_044 |
 

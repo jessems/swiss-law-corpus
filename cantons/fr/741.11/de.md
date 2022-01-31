@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.11"
 title: "Ausführungsreglement zum Strassengesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.11/versions/5918/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.11/versions/7427/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5707"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Strassengesetz
 
 (ARStrG)
 
-vom 07.12.1992 (Fassung in Kraft getreten am 01.07.2012)
+vom 07.12.1992 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -170,7 +170,7 @@ beschliesst:
 
 ###### Art. 21 Zuständige Behörde
 
-<sup>1</sup> Die Einteilung der Kantonsstrassen in die Klassen der Haupt- und Nebenstrassen und in Kategorien sowie deren periodische Nachführung sind der Raumplanungs-, Umwelt- und Baudirektion zur Genehmigung zu unterbreiten.
+<sup>1</sup> Die Einteilung der Kantonsstrassen in die Klassen der Haupt- und Nebenstrassen und in Kategorien sowie deren periodische Nachführung sind der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt zur Genehmigung zu unterbreiten.
 
 # 2 Bau und Ausbau der Strassen (Art. 20 Abs. 2, 21, 24 Abs. 3, 36 Abs. 2 und 54a StrG)
 
@@ -280,7 +280,7 @@ beschliesst:
 
 ###### Art. 33 Strassenpläne (Art. 32 StrG)
 
-<sup>1</sup> Die Einzelheiten der Strassenpläne werden in den Richtlinien der Raumplanungs-, Umwelt- und Baudirektion festgelegt.
+<sup>1</sup> Die Einzelheiten der Strassenpläne werden in den Richtlinien der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt festgelegt.
 
 ## 2.5 Öffentliche Sachen
 
@@ -288,7 +288,7 @@ beschliesst:
 
 <sup>1</sup> Die Trottoirs, die Radwege und die Radstreifen sowie die weitern Nebenanlagen einer Strasse gehören zur selben öffentlichen Sache wie die Strasse.
 
-<sup>2</sup> Werden solche Anlagen nach dem Ausbau der Fahrbahn erstellt, so werden nach Weisung der Raumplanungs-, Umwelt- und Baudirektion die Vermarkung nachgeführt und ein definitiver Kataster-Situationsplan erstellt.
+<sup>2</sup> Werden solche Anlagen nach dem Ausbau der Fahrbahn erstellt, so werden nach Weisung der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt die Vermarkung nachgeführt und ein definitiver Kataster-Situationsplan erstellt.
 
 <sup>3</sup> Längs der Kantonsstrassen kann das zu den öffentlichen Sachen des Kantons gehörende Land den Gemeinden für Trottoirs, Radwege und Radstreifen sowie für weitere Nebenanlagen vorübergehend zur Verfügung gestellt werden. Es wird in einem Plan dargestellt und ist Gegenstand einer Vereinbarung; es bleibt Eigentum des Staates.
 
@@ -422,32 +422,32 @@ beschliesst:
 <sup>1</sup>
 
 - a) Klasse der Gemeinde:
-  -  Klasse 1: 5 Punkte
-  -  Klasse 2: 10 Punkte
-  -  Klasse 3: 15 Punkte
-  -  Klasse 4: 20 Punkte
-  -  Klasse 5: 25 Punkte
-  -  Klasse 6: 30 Punkte
+  -  Klasse 1:
+  -  Klasse 2:
+  -  Klasse 3:
+  -  Klasse 4:
+  -  Klasse 5:
+  -  Klasse 6:
 - b) Bevölkerung:
-  -  Einwohnerzahl bis 100: 24 Punkte
-  -  Einwohnerzahl 101 – 200: 20 Punkte
-  -  Einwohnerzahl 201 – 300: 16 Punkte
-  -  Einwohnerzahl 301 – 500: 12 Punkte
-  -  Einwohnerzahl 501 – 1500: 8 Punkte
-  -  Einwohnerzahl 1501 – 3000: 4 Punkte
-  -  Einwohnerzahl über 3000: 0 Punkte
+  -  Einwohnerzahl bis 100:
+  -  Einwohnerzahl 101 – 200:
+  -  Einwohnerzahl 201 – 300:
+  -  Einwohnerzahl 301 – 500:
+  -  Einwohnerzahl 501 – 1500:
+  -  Einwohnerzahl 1501 – 3000:
+  -  Einwohnerzahl über 3000:
 - c) Geografische Lage:
-  -  Stufe 1 – Gemeinde, deren Ortschaft an mehreren Kantonsstrassen liegt oder Gemeinde, deren Ortschaft an einer einzigen Kantonsstrasse liegt, durch deren Gebiet jedoch eine oder mehrere andere Kantonsstrassen führen: 4 Punkte
-  -  Stufe 2 – Gemeinde, deren Ortschaft an einer einzigen Kantonsstrasse liegt und durch deren Gebiet keine andere Kantonsstrasse führt: 8 Punkte
-  -  Stufe 3 – Gemeinde, deren Ortschaft in der Nähe einer Kantonsstrasse liegt und leicht zugänglich ist: 12 Punkte
-  -  Stufe 4 – Gemeinde mit einer Kantonsstrasse auf ihrem Gebiet, jedoch mit einer langen, schwierigen oder indirekten Verbindung zur Ortschaft: 16 Punkte
-  -  Stufe 5 – Gemeinde mit einer Kantonsstrasse auf ihrem Gebiet, jedoch ohne Verbindung auf ihrem Gebiet zur Ortschaft: 20 Punkte
-  -  Stufe 6 – Gemeinde ohne Kantonsstrasse: 24 Punkte
+  -  Stufe 1 – Gemeinde, deren Ortschaft an mehreren Kantonsstrassen liegt oder Gemeinde, deren Ortschaft an einer einzigen Kantonsstrasse liegt, durch deren Gebiet jedoch eine oder mehrere andere Kantonsstrassen führen:
+  -  Stufe 2 – Gemeinde, deren Ortschaft an einer einzigen Kantonsstrasse liegt und durch deren Gebiet keine andere Kantonsstrasse führt:
+  -  Stufe 3 – Gemeinde, deren Ortschaft in der Nähe einer Kantonsstrasse liegt und leicht zugänglich ist:
+  -  Stufe 4 – Gemeinde mit einer Kantonsstrasse auf ihrem Gebiet, jedoch mit einer langen, schwierigen oder indirekten Verbindung zur Ortschaft:
+  -  Stufe 5 – Gemeinde mit einer Kantonsstrasse auf ihrem Gebiet, jedoch ohne Verbindung auf ihrem Gebiet zur Ortschaft:
+  -  Stufe 6 – Gemeinde ohne Kantonsstrasse:
 - d) Ausbauinteresse:
-  -  Stufe 1 – Ausbau in der Ortschaft: 2 Punkte
-  -  Stufe 2 – Ausbau der Verbindung zur Kantonsstrasse: 4 Punkte
-  -  Stufe 3 – Interkommunale Verbindung von bedeutendem Interesse für die Gemeinde: 6 Punkte
-  -  Stufe 4 – Interkommunale Verbindung von untergeordnetem Interesse für die Gemeinde, jedoch von grösstem Interesse für eine Nachbargemeinde: 8 Punkte
+  -  Stufe 1 – Ausbau in der Ortschaft:
+  -  Stufe 2 – Ausbau der Verbindung zur Kantonsstrasse:
+  -  Stufe 3 – Interkommunale Verbindung von bedeutendem Interesse für die Gemeinde:
+  -  Stufe 4 – Interkommunale Verbindung von untergeordnetem Interesse für die Gemeinde, jedoch von grösstem Interesse für eine Nachbargemeinde:
 
 <sup>2</sup> Bei der Anwendung der Kriterien nach Absatz 1 Buchstaben c und d kann die Punktezahl für ein Projekt durch eine Interpolation zwischen zwei Stufen aufgrund einer genaueren Bewertung des Falles ermittelt werden.
 
@@ -504,7 +504,7 @@ beschliesst:
 
 <sup>3</sup> Ist für ein Beitragsgesuch der Grosse Rat zuständig, so muss es in der Regel mindestens zwölf Wochen vor Beginn einer Session vorgelegt werden.
 
-<sup>4</sup> Die Richtlinien der Raumplanungs-, Umwelt- und Baudirektion legen je nach der Art der Anlage den Inhalt der im Absatz 2 Buchstabe c vorgesehenen Pläne fest.
+<sup>4</sup> Die Richtlinien der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt legen je nach der Art der Anlage den Inhalt der im Absatz 2 Buchstabe c vorgesehenen Pläne fest.
 
 ###### Art. 53 Anrechenbare Ausgaben (Art. 67 StrG)
 
@@ -535,7 +535,7 @@ beschliesst:
 
 <sup>1</sup> Die Ausschreibung und die Vergabe der Arbeiten werden in der Spezialgesetzgebung geregelt.
 
-<sup>2</sup> Bei Arbeiten, die Gegenstand eines Dekretes des Grossen Rates waren, ist die Vergabe der Raumplanungs-, Umwelt- und Baudirektion zur Genehmigung zu unterbreiten; bei Arbeiten, die durch einen Staatsratsbeschluss subventioniert wurden, ist die Vergabe dem Tiefbauamt zu unterbreiten.
+<sup>2</sup> Bei Arbeiten, die Gegenstand eines Dekretes des Grossen Rates waren, ist die Vergabe der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt zur Genehmigung zu unterbreiten; bei Arbeiten, die durch einen Staatsratsbeschluss subventioniert wurden, ist die Vergabe dem Tiefbauamt zu unterbreiten.
 
 ###### Art. 57 Auszahlung des Beitrages (Art. 69 StrG)
 
@@ -621,7 +621,7 @@ beschliesst:
 
 ###### Art. 64 Planung und Zusammenarbeit
 
-<sup>1</sup> Der Staatsrat setzt eine Koordinationskommission ein, die von der Raumplanungs-, Umwelt- und Baudirektion geleitet wird. Diese Kommission besteht aus Vertretern des Tiefbauamtes, der Fachstellen des Staates, der interessierten Organisationen und Kreise sowie des Gemeindeverbandes. Diese Kommission befasst sich mit der kantonalen Planung der Radwege und Radstreifen.
+<sup>1</sup> Der Staatsrat setzt eine Koordinationskommission ein, die von der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt geleitet wird. Diese Kommission besteht aus Vertretern des Tiefbauamtes, der Fachstellen des Staates, der interessierten Organisationen und Kreise sowie des Gemeindeverbandes. Diese Kommission befasst sich mit der kantonalen Planung der Radwege und Radstreifen.
 
 ###### Art. 65 Finanzielle Beteiligung des Staates
 
@@ -712,8 +712,8 @@ BL/AGS 1992 f 515 / d 515
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Grafische Darstellung der Strassenkreuzungen (Art. 58)](https://bdlf.fr.ch/api/annex_document_dictionaries/88)
-- [Anhang 2: Schemas über die Aufteilung der Sanierungskosten von Strassenkreuzungen (Art. 61)](https://bdlf.fr.ch/api/annex_document_dictionaries/90)
+- [Anhang 1: Grafische Darstellung der Strassenkreuzungen (Art. 58)](https://bdlf.fr.ch/api/annex_document_dictionaries/4162)
+- [Anhang 2: Schemas über die Aufteilung der Sanierungskosten von Strassenkreuzungen (Art. 61)](https://bdlf.fr.ch/api/annex_document_dictionaries/4164)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -734,6 +734,12 @@ BL/AGS 1992 f 515 / d 515
 | 08.04.2003 | Art. 52 | geändert | 01.01.2003 | 2003_054 |
 | 15.05.2012 | Art. 61 | geändert | 01.07.2012 | 2012_044 |
 | 15.05.2012 | Anhang 2 | Inhalt geändert | 01.07.2012 | 2012_044 |
+| 18.03.2022 | Art. 21 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 33 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 34 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 52 Abs. 4 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 56 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 64 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -742,16 +748,22 @@ BL/AGS 1992 f 515 / d 515
 | Erlass | Grunderlass | 07.12.1992 | 01.01.1993 | BL/AGS 1992 f 515 / d 515 |
 | Art. 11 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 21 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 21 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 33 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 33 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 34 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 34 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 44 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 49 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 52 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 52 Abs. 4 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 56 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 56 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 57 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 61 | geändert | 15.05.2012 | 01.07.2012 | 2012_044 |
 | Art. 63 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 64 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 64 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 | Art. 71 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Anhang 2 | Inhalt geändert | 15.05.2012 | 01.07.2012 | 2012_044 |
 
