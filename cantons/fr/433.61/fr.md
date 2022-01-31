@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.61"
 title: "Reglement über das Finanz- und Rechnungswesen der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.61/versions/5932/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.61/versions/7311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6693"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement sur la gestion financière et les principes comptables de la Haute Ecole pédagogique Fribourg
 
-du 22.01.2019 (version entrée en vigueur le 01.01.2019)
+du 22.01.2019 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -67,7 +67,7 @@ Arrête:
 
 <sup>1</sup> Le conseil de direction de la HEP-PH FR élabore à l'attention de la commission de la HEP-PH FR une proposition de budget, en référence à l'enveloppe budgétaire.
 
-<sup>2</sup> La commission de la HEP-PH FR arrête la proposition de budget pour transmission à la Direction de l'instruction publique, de la culture et du sport (ci-après: la Direction).
+<sup>2</sup> La commission de la HEP-PH FR arrête la proposition de budget pour transmission à la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
 <sup>3</sup> La Direction soumet la proposition de budget au Conseil d'Etat, qui l'adopte.
 
@@ -175,9 +175,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 22.01.2019 | Acte | acte de base | 01.01.2019 | 2019_006 |
+| 04.03.2022 | Art. 5 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 22.01.2019 | 01.01.2019 | 2019_006 |
+| Art. 5 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |

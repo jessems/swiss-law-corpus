@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.61"
 title: "Reglement über das Finanz- und Rechnungswesen der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.61/versions/5932/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.61/versions/7311/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6693"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Finanz- und Rechnungswesen der Pädagogischen Hochschule Freiburg
 
-vom 22.01.2019 (Fassung in Kraft getreten am 01.01.2019)
+vom 22.01.2019 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -67,7 +67,7 @@ beschliesst:
 
 <sup>1</sup> Der Direktionsrat der HEP-PH FR erarbeitet auf Grundlage des Globalbudgets einen Budgetvorschlag und unterbreitet diesen der Kommission der HEP-PH FR.
 
-<sup>2</sup> Die Kommission der HEP-PH FR genehmigt den Budgetvorschlag und leitet diesen anschliessend an die Direktion für Erziehung, Kultur und Sport (die Direktion) weiter.
+<sup>2</sup> Die Kommission der HEP-PH FR genehmigt den Budgetvorschlag und leitet diesen anschliessend an die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) weiter.
 
 <sup>3</sup> Die Direktion legt den Budgetvorschlag dem Staatsrat zur Genehmigung vor.
 
@@ -175,9 +175,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.01.2019 | Erlass | Grunderlass | 01.01.2019 | 2019_006 |
+| 04.03.2022 | Art. 5 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.01.2019 | 01.01.2019 | 2019_006 |
+| Art. 5 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
