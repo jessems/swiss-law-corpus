@@ -3,112 +3,78 @@ jurisdiction: "FR"
 number: "114.22.14"
 title: "Verordnung über die Bekämpfung des Menschenhandels"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/30238/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.14/versions/7233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6293"
-format: "pdf"
+format: "lexwork"
 ---
 
 114.22.14
+
 Verordnung über die Bekämpfung des Menschenhandels
-vom 18.12.2007 (Fassung in Kraft getreten am 01.07.2019)
+
+vom 18.12.2007 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 30 Abs. 1 Bst. e des Bundesgesetzes vom 16. Dezember
-2005 über die Ausländerinnen und Ausländer und über die Integration (AIG);
+
+gestützt auf Artikel 30 Abs. 1 Bst. e des Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (AIG);
+
 gestützt auf die Artikel 35 und 36 der Verordnung des Bundes vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit;
+
 in Erwägung:
-Nach den Feststellungen des Bundes nimmt der Menschenhandel in der
-Schweiz immer grössere Ausmasse an. Zur Bekämpfung dieses Phänomens
-hat das Eidgenössische Justiz- und Polizeidepartement im Jahr 2002 die Koordinationsstelle gegen Menschenhandel und Menschenschmuggel (KSMM)
-geschaffen.
-Diese Koordinationsstelle hat einen Leitfaden über die möglichen Formen
-der Kooperation zwischen Strafverfolgungsbehörden und Opferschutzstellen
-erarbeitet.
-Um einen besseren Schutz der Opfer von Menschenhandel zu erreichen und
-dazu beizutragen, dass die Täter bestraft werden, müssen die von der Koordinationsstelle vorgeschlagenen Massnahmen im Kanton umgesetzt werden.
+
+Nach den Feststellungen des Bundes nimmt der Menschenhandel in der Schweiz immer grössere Ausmasse an. Zur Bekämpfung dieses Phänomens hat das Eidgenössische Justiz- und Polizeidepartement im Jahr 2002 die Koordinationsstelle gegen Menschenhandel und Menschenschmuggel (KSMM) geschaffen.
+
+Diese Koordinationsstelle hat einen Leitfaden über die möglichen Formen der Kooperation zwischen Strafverfolgungsbehörden und Opferschutzstellen erarbeitet.
+
+Um einen besseren Schutz der Opfer von Menschenhandel zu erreichen und dazu beizutragen, dass die Täter bestraft werden, müssen die von der Koordinationsstelle vorgeschlagenen Massnahmen im Kanton umgesetzt werden.
+
 Auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
-Art. 1
-1
-Im Kanton wird ein Kooperationsmechanismus gegen Menschenhandel eingerichtet.
-Art. 2
-1
-Folgende Dienststellen und Einrichtungen beteiligen sich am Kooperationsmechanismus:
-a) die Kantonspolizei;
-b) das Amt für Bevölkerung und Migration;
-c) das Kantonale Sozialamt;
-1
 
-114.22.14
-d) die Staatsanwaltschaft;
-e) die Opferhilfe-Beratungsstellen.
-2
-Erweist es sich für eine wirksame Bekämpfung des Menschenhandels als
-nötig, so nimmt die Sicherheits- und Justizdirektion mit der Zustimmung der
-genannten Organe weitere interessierte Stellen in den Mechanismus auf.
-Art. 3
-1
-Die am Mechanismus beteiligten Organe erstatten dem Staatsrat über die Sicherheits- und Justizdirektion alljährlich einen Bericht über die erzielten Ergebnisse. Wenn nötig schlagen sie bei dieser Gelegenheit Anpassungen des
-Mechanismus vor.
-Art. 4
-1
-Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+###### Art. 1
 
-2
+<sup>1</sup> Im Kanton wird ein Kooperationsmechanismus gegen Menschenhandel eingerichtet.
 
-114.22.14
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-18.12.2007
-30.11.2010
-26.06.2019
+###### Art. 2
 
-Berührtes Element
-Erlass
-Art. 2
-Ingress
+<sup>1</sup> Folgende Dienststellen und Einrichtungen beteiligen sich am Kooperationsmechanismus:
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
+- a) die Kantonspolizei;
+- b) das Amt für Bevölkerung und Migration;
+- c) das Kantonale Sozialamt;
+- d) die Staatsanwaltschaft;
+- e) die Opferhilfe-Beratungsstellen.
 
-Inkrafttreten
-01.01.2008
-01.01.2011
-01.07.2019
+<sup>2</sup> Erweist es sich für eine wirksame Bekämpfung des Menschenhandels als nötig, so nimmt die Sicherheits-, Justiz- und Sportdirektion mit der Zustimmung der genannten Organe weitere interessierte Stellen in den Mechanismus auf.
 
-Quelle (ASF seit 2002)
+###### Art. 3
+
+<sup>1</sup> Die am Mechanismus beteiligten Organe erstatten dem Staatsrat über die Sicherheits-, Justiz- und Sportdirektion alljährlich einen Bericht über die erzielten Ergebnisse. Wenn nötig schlagen sie bei dieser Gelegenheit Anpassungen des Mechanismus vor.
+
+###### Art. 4
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2008 in Kraft.
+
 2007_140
-2010_153
-2019_055
 
-Inkrafttreten
-01.01.2008
-01.07.2019
-01.01.2011
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-2007_140
-2019_055
-2010_153
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 18.12.2007 | Erlass | Grunderlass | 01.01.2008 | 2007_140 |
+| 30.11.2010 | Art. 2 | geändert | 01.01.2011 | 2010_153 |
+| 26.06.2019 | Ingress | geändert | 01.07.2019 | 2019_055 |
+| 18.02.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Ingress
-Art. 2
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-
-Beschluss
-18.12.2007
-26.06.2019
-30.11.2010
-
-3
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 18.12.2007 | 01.01.2008 | 2007_140 |
+| Ingress | geändert | 26.06.2019 | 01.07.2019 | 2019_055 |
+| Art. 2 | geändert | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 2 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
