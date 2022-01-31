@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.21"
 title: "Wintersmog-Verordnung"
 lang: "fr"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.21/versions/5458/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.21/versions/7403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6253"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur le smog hivernal
 
-du 19.12.2006 (version entrée en vigueur le 01.01.2009)
+du 19.12.2006 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,11 +37,11 @@ Arrête:
 
 ###### Art. 1 Compétences et coordination
 
-<sup>1</sup> Dans le cadre de la lutte à court terme contre les immissions atmosphériques excessives, la Direction de l'aménagement, de l'environnement et des constructions (DAEC) est l'autorité compétente pour toutes les tâches qui ne sont pas expressément confiées à un autre organe.
+<sup>1</sup> Dans le cadre de la lutte à court terme contre les immissions atmosphériques excessives, la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement (DIME) est l'autorité compétente pour toutes les tâches qui ne sont pas expressément confiées à un autre organe.
 
-<sup>2</sup> La Direction de la santé et des affaires sociales (DSAS) est l'autorité compétente pour les mesures prévues à l'article 4, à l'exception de l'interdiction d'allumer des feux en plein air. Elle décide sur la proposition et en accord avec la DAEC.
+<sup>2</sup> La Direction de la santé et des affaires sociales (DSAS) est l'autorité compétente pour les mesures prévues à l'article 4, à l'exception de l'interdiction d'allumer des feux en plein air. Elle décide sur la proposition et en accord avec la DIME.
 
-<sup>3</sup> La DAEC assure la coordination avec les cantons voisins ainsi que les instances cantonales concernées, en particulier la DSAS.
+<sup>3</sup> La DIME assure la coordination avec les cantons voisins ainsi que les instances cantonales concernées, en particulier la DSAS.
 
 ###### Art. 2 Niveau d'information et niveaux d'intervention
 
@@ -96,6 +96,9 @@ Arrête:
 |---|---|---|---|---|
 | 19.12.2006 | Acte | acte de base | 01.01.2007 | 2007_017 |
 | 30.09.2008 | Art. 1 | modifié | 01.01.2009 | 2008_104 |
+| 01.04.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 1 al. 3 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
@@ -103,3 +106,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 19.12.2006 | 01.01.2007 | 2007_017 |
 | Art. 1 | modifié | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 1 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 1 al. 2 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 1 al. 3 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |

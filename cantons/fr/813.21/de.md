@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "813.21"
 title: "Wintersmog-Verordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.21/versions/5458/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/813.21/versions/7403/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6253"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Wintersmog-Verordnung
 
-vom 19.12.2006 (Fassung in Kraft getreten am 01.01.2009)
+vom 19.12.2006 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,11 +37,11 @@ beschliesst:
 
 ###### Art. 1 Zuständigkeit und Koordination
 
-<sup>1</sup> Bei der kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen ist die Raumplanungs-, Umwelt- und Baudirektion (RUBD) zuständig für alle Aufgaben, die nicht ausdrücklich einer anderen Behörde übertragen sind.
+<sup>1</sup> Bei der kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen ist die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU) zuständig für alle Aufgaben, die nicht ausdrücklich einer anderen Behörde übertragen sind.
 
-<sup>2</sup> Die Direktion für Gesundheit und Soziales (GSD) ist zuständig für die Massnahmen nach Artikel 4; davon ausgenommen ist das Verbot, Feuer im Freien zu entfachen. Sie entscheidet auf Antrag und mit Zustimmung der RUBD.
+<sup>2</sup> Die Direktion für Gesundheit und Soziales (GSD) ist zuständig für die Massnahmen nach Artikel 4; davon ausgenommen ist das Verbot, Feuer im Freien zu entfachen. Sie entscheidet auf Antrag und mit Zustimmung der RIMU.
 
-<sup>3</sup> Die RUBD stellt die Koordination mit den Nachbarkantonen und mit den betroffenen kantonalen Stellen, insbesondere der GSD, sicher.
+<sup>3</sup> Die RIMU stellt die Koordination mit den Nachbarkantonen und mit den betroffenen kantonalen Stellen, insbesondere der GSD, sicher.
 
 ###### Art. 2 Informationsstufe und Interventionsstufen
 
@@ -96,6 +96,9 @@ beschliesst:
 |---|---|---|---|---|
 | 19.12.2006 | Erlass | Grunderlass | 01.01.2007 | 2007_017 |
 | 30.09.2008 | Art. 1 | geändert | 01.01.2009 | 2008_104 |
+| 01.04.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_045 |
+| 01.04.2022 | Art. 1 Abs. 3 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -103,3 +106,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 19.12.2006 | 01.01.2007 | 2007_017 |
 | Art. 1 | geändert | 30.09.2008 | 01.01.2009 | 2008_104 |
+| Art. 1 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 1 Abs. 2 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
+| Art. 1 Abs. 3 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
