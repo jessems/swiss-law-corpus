@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "741.17"
 title: "Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse"
 lang: "de"
-version: "2012-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.17/versions/6862/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/741.17/versions/7351/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33524"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Zuständigkeit der Gemeinde Freiburg im Bereich Strasse
 
-vom 22.05.2012 (Fassung in Kraft getreten am 01.06.2012)
+vom 22.05.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ Auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 - b) das Ausführen des Winterdienstes und der anderen für den Unterhalt und Betrieb nötigen Arbeiten auf den im Plan Nr. 2 festgelegten Abschnitten;
 - c) das Erlassen von Bestimmungen über Verbot und Einschränkung des Verkehrs und des Parkierens auf ihrem Gebiet; davon ausgenommen sind Bestimmungen über die Höchstgeschwindigkeit.
 
-<sup>2</sup> Bei kantonalen Projekten auf dem Gemeindegebiet bleibt der Staat, vertreten von der Raumplanungs-, Umwelt- und Baudirektion, zuständig für das Erlassen von Bestimmungen über Verbot und Einschränkung des Verkehrs und des Parkierens.
+<sup>2</sup> Bei kantonalen Projekten auf dem Gemeindegebiet bleibt der Staat, vertreten von der Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt, zuständig für das Erlassen von Bestimmungen über Verbot und Einschränkung des Verkehrs und des Parkierens.
 
 ###### Art. 2
 
@@ -70,11 +70,13 @@ Auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.05.2012 | Erlass | Grunderlass | 01.06.2012 | 2012_045 |
+| 18.03.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.05.2012 | 01.06.2012 | 2012_045 |
+| Art. 1 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
 
 [^1]: Anmerkung des Autors: die im Absatz 1 Bst. a und b erwähnten Pläne können beim Tiefbauamt eingesehen werden.
