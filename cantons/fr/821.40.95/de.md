@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.95"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Gutschein für Forschung und Entwicklung», «Gutschein für Digitalisierung und Automatisierung» und «COVID Service Pack / Innovationsförderung»)"
 lang: "de"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192093/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33059"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise info
 für Forschung und Entwicklung», «Gutschein für
 Digitalisierung und Automatisierung» und «COVID Service
 Pack / Innovationsförderung»)
-vom 24.11.2020 (Fassung in Kraft getreten am 24.11.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 7–21 und 36 des Dekrets vom 13. Oktober 2020 zum
@@ -107,9 +107,8 @@ Das Unternehmen stellt sein Gesuch über das dafür vorgesehene OnlinePortal.
 Mit Ausfüllen des Formulars bestätigt das Unternehmen, dass die übermittelten Informationen und Unterlagen wahrheitsgetreu sind, befreit die Behörden von der Geheimhaltungspflicht und erlaubt ihnen, Informationen auszutauschen.
 3
 Die Wirtschaftsförderung Kanton Freiburg (die Wirtschaftsförderung) prüft
-das Dossier und legt der Volkswirtschaftsdirektion (VWD) einen Entscheidentwurf vor. Im Rahmen ihrer Zuständigkeit gemäss der Gesetzgebung über
-den Finanzhaushalt des Staates entscheidet die VWD über die Zusicherung
-des Beitrags oder legt dem Staatsrat ihre Stellungnahme zum Gesuch vor.
+das Dossier und legt der Volkswirtschafts- und Berufsbildungsdirektion (VWBD) einen Entscheidentwurf vor. Im Rahmen ihrer Zuständigkeit gemäss der Gesetzgebung über den Finanzhaushalt des Staates entscheidet die
+VWBD über die Zusicherung des Beitrags oder legt dem Staatsrat ihre Stellungnahme zum Gesuch vor.
 Art. 7
 Finanzierung
 1
@@ -138,14 +137,18 @@ a) im Kanton Freiburg in der Industrie, im Gewerbe oder im Handel tätig
 sind oder Forschung betreiben;
 b) die Entwicklung eines Digitalisierungs- oder Automatisierungsprojekts
 im Kanton Freiburg planen;
-c) von den wirtschaftlichen Auswirkungen des Coronavirus betroffen sind
-und deshalb im Jahr 2020 während mindestens drei Monaten Kurzarbeit
-eingeführt haben.
+
 3
 
 COVID-19, Wiederankurbelungsplan – Forschung und Entwicklung – R
 
+c)
+
 821.40.95
+
+von den wirtschaftlichen Auswirkungen des Coronavirus betroffen sind
+und deshalb im Jahr 2020 während mindestens drei Monaten Kurzarbeit
+eingeführt haben.
 
 Art. 10
 Höhe des Beitrags
@@ -170,9 +173,9 @@ Das Unternehmen stellt sein Gesuch über das dafür vorgesehene OnlinePortal.
 2
 Mit Ausfüllen des Formulars bestätigt das Unternehmen, dass die übermittelten Informationen und Unterlagen wahrheitsgetreu sind, befreit die Behörden von der Geheimhaltungspflicht und erlaubt ihnen, Informationen auszutauschen.
 3
-Die Wirtschaftsförderung prüft das Dossier und legt der Volkswirtschaftsdirektion (VWD) einen Entscheidentwurf vor. Im Rahmen ihrer Zuständigkeit
-gemäss der Gesetzgebung über den Finanzhaushalt des Staates entscheidet
-die VWD über die Zusicherung des Beitrags oder legt dem Staatsrat ihre Stellungnahme zum Gesuch vor.
+Die Wirtschaftsförderung prüft das Dossier und legt der Volkswirtschaftsund Berufsbildungsdirektion (VWBD) einen Entscheidentwurf vor. Im Rahmen ihrer Zuständigkeit gemäss der Gesetzgebung über den Finanzhaushalt
+des Staates entscheidet die VWBD über die Zusicherung des Beitrags oder
+legt dem Staatsrat ihre Stellungnahme zum Gesuch vor.
 Art. 12
 Finanzierung
 1
@@ -180,7 +183,6 @@ Zur Finanzierung der Gutscheine für Digitalisierung und Automatisierung
 wird bis am 31. Dezember 2022 ein Maximalbetrag von 2'400'000 Franken
 bereitgestellt, der dem Wiederankurbelungsfonds entnommen wird, sofern
 dieser über ausreichend Mittel verfügt.
-
 4
 
 COVID-19, Wiederankurbelungsplan – Forschung und Entwicklung – R
@@ -241,7 +243,7 @@ Das Unternehmen wird von der Plattform Innosquare kontaktiert, um die
 gewünschten Leistungen zu klären und zu prüfen, ob auf das Gesuch eingetreten werden kann.
 4
 Die Plattform Innosquare übermittelt ihre Stellungnahme an die
-Wirtschaftsförderung, die das Dossier prüft und der VWD, die für die Zusicherung des Beitrags zuständig ist, einen Entscheidentwurf vorlegt.
+Wirtschaftsförderung, die das Dossier prüft und der VWBD, die für die Zusicherung des Beitrags zuständig ist, einen Entscheidentwurf vorlegt.
 2
 
 Art. 17
@@ -306,29 +308,63 @@ COVID-19, Wiederankurbelungsplan – Forschung und Entwicklung – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 24.11.2020
+01.04.2022
+01.04.2022
+01.04.2022
 
 Berührtes Element
 Erlass
+Art. 6 Abs. 3
+Art. 11 Abs. 3
+Art. 16 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.11.2020
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
 2020_163
+2022_045
+2022_045
+2022_045
+
+Inkrafttreten
+24.11.2020
+01.02.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2020_163
+2022_045
+2022_045
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 6 Abs. 3
+Art. 11 Abs. 3
+Art. 16 Abs. 4
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
 
 Beschluss
 24.11.2020
+01.04.2022
+01.04.2022
+01.04.2022
 
 8
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.11.2020
-2020_163

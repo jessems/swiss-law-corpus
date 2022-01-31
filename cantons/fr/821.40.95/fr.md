@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.95"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Gutschein für Forschung und Entwicklung», «Gutschein für Digitalisierung und Automatisierung» und «COVID Service Pack / Innovationsförderung»)"
 lang: "fr"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192093/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33059"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ contrer les effets de la crise sanitaire et économique due au
 coronavirus («Chèques à la recherche et au développement»,
 «Chèques à la digitalisation et à l'automation» et «COVID
 Service Pack / Soutien à l'innovation»)
-du 24.11.2020 (version entrée en vigueur le 24.11.2020)
+du 24.11.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 7 à 21 et 36 du décret du 13 octobre 2020 relatif au plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique
@@ -112,9 +112,9 @@ En remplissant la formule de demande, elle s'engage sur l'exactitude des informa
 confidentialité et autorise ainsi lesdites autorités à communiquer entre elles.
 3
 La Promotion économique du canton de Fribourg (ci-après: la Promotion
-économique) évalue le dossier et soumet une proposition de décision à la Direction de l'économie et de l'emploi, qui est compétente pour allouer l'aide
-sollicitée ou la préaviser à l'intention du Conseil d'Etat, selon les compétences
-définies par la législation sur les finances de l'Etat.
+économique) évalue le dossier et soumet une proposition de décision à la Direction de l'économie, de l'emploi et de la formation professionnelle, qui est
+compétente pour allouer l'aide sollicitée ou la préaviser à l'intention du
+Conseil d'Etat, selon les compétences définies par la législation sur les finances de l'Etat.
 Art. 7
 Financement
 1
@@ -146,7 +146,6 @@ dans le canton de Fribourg;
 c) avoir été impactée économiquement par le coronavirus et, à ce titre,
 avoir eu recours aux RHT pour une durée minimale de trois mois durant
 l'année 2020.
-
 3
 
 COVID-19, plan de relance – Recherche et développement – R
@@ -182,9 +181,9 @@ En remplissant la formule de demande, elle s'engage sur l'exactitude des informa
 confidentialité et autorise ainsi lesdites autorités à communiquer entre elles.
 3
 La Promotion économique évalue le dossier et soumet une proposition de
-décision à la Direction de l'économie et de l'emploi, qui est compétente pour
-allouer l'aide sollicitée ou la préaviser à l'intention du Conseil d'Etat, selon les
-compétences définies par la législation sur les finances de l'Etat.
+décision à la Direction de l'économie, de l'emploi et de la formation professionnelle, qui est compétente pour allouer l'aide sollicitée ou la préaviser à
+l'intention du Conseil d'Etat, selon les compétences définies par la législation
+sur les finances de l'Etat.
 Art. 12
 Financement
 1
@@ -196,16 +195,18 @@ Suivi et «claw-back»
 1
 Durant toute la durée du projet, l'entreprise bénéficiaire s'engage à fournir à
 la Promotion économique, l'état de ses emplois et ses comptes annuels.
-2
-Si les contributions financières octroyées ne sont pas utilisées conformément à leur destination ou si des abus sont constatés, le soutien est supprimé
-et le remboursement des montants déjà versés est exigé.
+
 4
 
 COVID-19, plan de relance – Recherche et développement – R
 
-4
-
 821.40.95
+
+Si les contributions financières octroyées ne sont pas utilisées conformément à leur destination ou si des abus sont constatés, le soutien est supprimé
+et le remboursement des montants déjà versés est exigé.
+2
+
+4
 
 Covid Service Pack / Soutien à l'innovation
 
@@ -240,15 +241,17 @@ En remplissant la formule de demande, elle s'engage sur l'exactitude des informa
 confidentialité et autorise ainsi lesdites autorités à communiquer entre elles.
 3
 La société est contactée par la plate-forme Innosquare pour préciser la prestation souhaitée et évaluer une possible entrée en matière.
-4
-La plate-forme Innosquare transmet son préavis à la Promotion économique
-qui évalue le dossier sur la base d'une analyse externe et soumet une proposi tion de décision à la Direction de l'économie et de l'emploi, qui est compétente pour allouer l'aide sollicitée.
 
 5
 
 COVID-19, plan de relance – Recherche et développement – R
 
 821.40.95
+
+La plate-forme Innosquare transmet son préavis à la Promotion économique
+qui évalue le dossier sur la base d'une analyse externe et soumet une proposi tion de décision à la Direction de l'économie, de l'emploi et de la formation
+professionnelle, qui est compétente pour allouer l'aide sollicitée.
+4
 
 Art. 17
 Financement
@@ -294,14 +297,22 @@ Contrôles
 1
 Les Services concernés assurent le suivi du traitement des demandes et de
 l'allocation des aides en conformité avec l'article 36 al. 1 LSub.
-2
+
+6
+
+COVID-19, plan de relance – Recherche et développement – R
+
+821.40.95
+
 Conformément à l'article 37 LSub, l'Etat exige du ou de la bénéficiaire la
 restitution totale ou partielle des aides versées indûment.
 3
 Les dispositions pénales de l'article 41 LSub sont applicables au demeurant.
 4
 Des contrôles peuvent être effectués en tout temps par l'Inspection des finances, y compris après l'allocation des aides.
-6
+2
+
+7
 
 821.40.95
 
@@ -312,38 +323,68 @@ Adoption
 Elément touché
 
 24.11.2020
+01.04.2022
+01.04.2022
+01.04.2022
 
 Acte
+Art. 6 al. 3
+Art. 11 al. 3
+Art. 16 al. 4
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
 
 Entrée en
 vigueur
 24.11.2020
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.11.2020
+01.02.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2020_163
+2022_045
+2022_045
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 3
+Art. 11 al. 3
+Art. 16 al. 4
 
 Type de
 modification
 acte de base
+modifié
+modifié
+modifié
 
 Adoption
 24.11.2020
+01.04.2022
+01.04.2022
+01.04.2022
 
-7
+8
 
 2020_163
+2022_045
+2022_045
+2022_045
