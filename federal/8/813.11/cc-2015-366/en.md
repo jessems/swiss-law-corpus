@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinance of 5 June 2015 on Protection against Dangerous Substances and Preparations (Chemicals Ordinance, ChemO)"
 short: "ChemO"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220101-en-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220201/en/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220201-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Dangerous Substances and Preparations
 
 (Chemicals Ordinance, ChemO)
 
-of 5 June 2015 (Status as of 1 January 2022)
+of 5 June 2015 (Status as of 1 February 2022)
 
 The Swiss Federal Council,
 
@@ -1849,7 +1849,7 @@ The following legislation shall be amended as follows:
 [^158]: Commission Delegated Regulation (EU) 2020/217 of 4 October 2019 amending, for the purposes of its adaptation to technical and scientific progress, Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 44 of 18.2.2020, p. 1.
 [^159]: Commission Delegated Regulation (EU) 2020/1182 of 19 May 2020 amending, for the purposes of its adaptation to technical and scientific progress, Part 3 of Annex VI to Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 261 of 11.8.2020, p. 2.
 [^160]: Commission Delegated Regulation (EU) 2021/849 of 11 March 2021 amending, for the purposes of its adaptation to technical and scientific progress, Part 3 of Annex VI to Regulation (EC) No 1272/2008 of the European Parliament and of the Council on classification, labelling and packaging of substances and mixtures, OJ L 188 of 28.5.2021, p. 27.
-[^161]: The content of the candidate list is not published in the AS. The list may be inspected free of charge at www.anmeldestelle.admin.ch > Themen > Chemikalienrecht and Wegleitungen > Chemikalienrecht > Chemikalienverordnung. It has been updated to 1 Sept. 2021 and contains 211 substances and substance groups.
+[^161]: The content of the candidate list is not published in the AS. The list may be inspected free of charge at www.anmeldestelle.admin.ch > Themen > Chemikalienrecht and Wegleitungen > Chemikalienrecht > Chemikalienverordnung. It has been updated to 1 Feb. 2022 and contains 219 substances and substance groups.
 [^162]: Regulation (EC) No 1907/2006 of the European Parliament and of the Council of 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396 of 30.12.2006, p. 1; last amended by Regulation (EU) No 2017/706, OJ L 104 of 20.04.2017, p. 8.
 [^163]: See footnote to Annex 2 No 1.
 [^164]: See footnote to Art. 2 para. 4.
