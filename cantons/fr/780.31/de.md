@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.31"
 title: "Verordnung über den kantonalen Verkehrsplan"
 lang: "de"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.31/versions/5406/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.31/versions/7361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4334"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den kantonalen Verkehrsplan
 
-vom 28.03.2006 (Fassung in Kraft getreten am 01.01.2012)
+vom 28.03.2006 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug dieser Verordnung beauftragt.
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt wird mit dem Vollzug dieser Verordnung beauftragt.
 
 <sup>2</sup> Das Amt für Mobilität ist für die Verwaltung und die Nachführung des kantonalen Verkehrsplans zuständig. Der Verkehrsplan wird beim VEA aufbewahrt, wo er eingesehen werden kann.
 
@@ -50,6 +50,7 @@ beschliesst:
 | 28.03.2006 | Erlass | Grunderlass | 01.04.2006 | 2006_026 |
 | 06.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_135 |
 | 11.05.2012 | Art. 2 | geändert | 01.04.2006 | 2006_026a |
+| 18.03.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -58,3 +59,4 @@ beschliesst:
 | Erlass | Grunderlass | 28.03.2006 | 01.04.2006 | 2006_026 |
 | Art. 2 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
 | Art. 2 | geändert | 11.05.2012 | 01.04.2006 | 2006_026a |
+| Art. 2 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
