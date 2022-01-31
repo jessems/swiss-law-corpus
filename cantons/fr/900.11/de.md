@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.11"
 title: "Reglement über die Wirtschaftsförderung"
 lang: "de"
-version: "2018-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.11/versions/5925/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.11/versions/7454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5977"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Wirtschaftsförderung
 
 (WFR)
 
-vom 18.09.2018 (Fassung in Kraft getreten am 01.10.2018)
+vom 18.09.2018 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -111,7 +111,7 @@ beschliesst:
 
 <sup>1</sup> Die regionalen Bürgschaftsorganisationen nach Artikel 9 WFG umfassen die Bürgschaftsgenossenschaft Westschweiz und ihre Freiburger Zweigstelle, den Verein Cautionnement Fribourg (CRC-PME Fribourg).
 
-<sup>2</sup> Der Staatsrat entscheidet auf Antrag der Volkswirtschaftsdirektion (die Direktion) über die Beteiligung am Kapital der Bürgschaftsgenossenschaft Westschweiz.
+<sup>2</sup> Der Staatsrat entscheidet auf Antrag der Volkswirtschafts- und Berufsbildungsdirektion (die Direktion) über die Beteiligung am Kapital der Bürgschaftsgenossenschaft Westschweiz.
 
 <sup>3</sup> Die nötigen Beträge zur Finanzierung der Tätigkeit des Vereins CRC-PME Fribourg in Verbindung mit überkantonalen Bürgschaften werden in den Voranschlag der Wirtschaftsförderung Kanton Freiburg (die Wirtschaftsförderung) aufgenommen.
 
@@ -361,9 +361,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 18.09.2018 | Erlass | Grunderlass | 01.10.2018 | 2018_079 / 2018_079a |
+| 08.04.2022 | Art. 6 Abs. 2 | geändert | 01.02.2022 | 2022_046 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.09.2018 | 01.10.2018 | 2018_079 / 2018_079a |
+| Art. 6 Abs. 2 | geändert | 08.04.2022 | 01.02.2022 | 2022_046 |
