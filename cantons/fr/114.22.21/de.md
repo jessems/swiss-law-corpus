@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.21"
 title: "Verordnung über die Integration der Migrantinnen und Migranten und die Rassismusprävention"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/4977/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.21/versions/7234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6500"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Integration der Migrantinnen und Migranten und die Rassismu
 
 (IntV)
 
-vom 06.03.2012 (Fassung in Kraft getreten am 01.07.2017)
+vom 06.03.2012 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -44,7 +44,7 @@ beschliesst:
 - a) Sie unterstützt und berät die Verantwortlichen von kantonalen Projekten in den Bereichen der Integration der Migrantinnen und Migranten und der Rassismusprävention.
 - b) Sie übernimmt die Information, die Koordination und die Vernetzung der kantonalen und kommunalen öffentlichen oder privaten Akteurinnen und Akteure in diesen beiden Bereichen.
 - c) Sie stellt die Koordination mit den Organen sicher, die für die Integration von Flüchtlingen und vorläufig aufgenommenen Personen zuständig sind.
-- d) Sie nimmt zuhanden der Sicherheits- und Justizdirektion Stellung zur Vergabe von Subventionen für Projekte zur Integration der Migrantinnen und Migranten und zur Rassismusprävention.
+- d) Sie nimmt zuhanden der Sicherheits-, Justiz- und Sportdirektion Stellung zur Vergabe von Subventionen für Projekte zur Integration der Migrantinnen und Migranten und zur Rassismusprävention.
 
 <sup>2</sup> Die oder der Delegierte für die Integration leitet die Fachstelle.
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>1</sup> Es wird eine kantonale Kommission für die Integration der Migrantinnen und Migranten und für Rassismusprävention (die Kommission für die Integration) eingesetzt.
 
-<sup>2</sup> Die Kommission für die Integration ist der Sicherheits- und Justizdirektion administrativ zugewiesen.
+<sup>2</sup> Die Kommission für die Integration ist der Sicherheits-, Justiz- und Sportdirektion administrativ zugewiesen.
 
 ###### Art. 4 Kommission für die Integration – Ziele
 
@@ -73,9 +73,9 @@ beschliesst:
 - d) eine Person, die die Arbeitnehmerinnen und Arbeitnehmer vertritt und von den Gewerkschaften vorgeschlagen wird;
 - e) eine Person, die die Arbeitgeberinnen und Arbeitgeber vertritt und die von den Arbeitgeberorganisationen vorgeschlagen wird;
 - f) zwei Vertreterinnen und Vertreter des Freiburger Gemeindeverbandes, wenn möglich aus beiden Sprachregionen des Kantons;
-- g) eine Vertreterin oder ein Vertreter der Direktion für Erziehung, Kultur und Sport;
-- h) eine Vertreterin oder ein Vertreter der Sicherheits- und Justizdirektion;
-- i) eine Vertreterin oder ein Vertreter der Volkswirtschaftsdirektion;
+- g) eine Vertreterin oder ein Vertreter der Direktion für Bildung und kulturelle Angelegenheiten;
+- h) eine Vertreterin oder ein Vertreter der Sicherheits-, Justiz- und Sportdirektion;
+- i) eine Vertreterin oder ein Vertreter der Volkswirtschafts- und Berufsbildungsdirektion;
 - j) eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und Soziales.
 
 <sup>2</sup> Die Kommission für die Integration bezeichnet eine Vertreterin oder einen Vertreter der Ausländervereinigungen als Vizepräsidentin oder Vizepräsidenten.
@@ -104,9 +104,9 @@ beschliesst:
 
 <sup>1</sup> Es wird eine kantonale Kommission für die schulische Betreuung und Integration der Kinder von Migrantinnen und Migranten (die Kommission für die schulische Betreuung und Integration) eingesetzt.
 
-<sup>2</sup> Die Kommission für die schulische Betreuung und Integration ist ein beratendes Organ, das der Direktion für Erziehung, Kultur und Sport administrativ zugewiesen ist.
+<sup>2</sup> Die Kommission für die schulische Betreuung und Integration ist ein beratendes Organ, das der Direktion für Bildung und kulturelle Angelegenheiten administrativ zugewiesen ist.
 
-<sup>3</sup> Die Direktion für Erziehung, Kultur und Sport führt das Sekretariat der Kommission für die schulische Betreuung und Integration.
+<sup>3</sup> Die Direktion für Bildung und kulturelle Angelegenheiten führt das Sekretariat der Kommission für die schulische Betreuung und Integration.
 
 ###### Art. 9 Kommission für die schulische Betreuung und Integration – Ziele
 
@@ -127,7 +127,7 @@ beschliesst:
 - d) ...
 - e) eine Vertreterin oder ein Vertreter der Berufsberaterinnen und Berufsberater;
 - f) eine Vertreterin oder ein Vertreter der Direktion für Gesundheit und Soziales;
-- g) eine Vertreterin oder ein Vertreter der Sicherheits- und Justizdirektion;
+- g) eine Vertreterin oder ein Vertreter der Sicherheits-, Justiz- und Sportdirektion;
 - h) eine Vertreterin oder ein Vertreter des Jugendamts;
 - i) eine Vertreterin oder ein Vertreter der Elternvereine;
 - j) eine Vertreterin oder ein Vertreter des Freiburger Gemeindeverbandes (FGV);
@@ -135,7 +135,7 @@ beschliesst:
 - l) eine Vertreterin oder ein Vertreter von ORS Service AG;
 - m) eine Vertreterin oder ein Vertreter von Caritas Schweiz;
 - n) ...
-- o) eine Vertreterin oder ein Vertreter der Amtsvorsteherinnen und Amtsvorsteher der Direktion für Erziehung, Kultur und Sport; diese Person hat den Vorsitz inne.
+- o) eine Vertreterin oder ein Vertreter der Amtsvorsteherinnen und Amtsvorsteher der Direktion für Bildung und kulturelle Angelegenheiten; diese Person hat den Vorsitz inne.
 
 ###### Art. 11 Kommission für die schulische Betreuung und Integration – Befugnisse
 
@@ -148,7 +148,7 @@ beschliesst:
 - e) Sie schlägt Massnahmen zur Förderung der Aufnahme und der schulischen Betreuung der Kinder von Migrantinnen und Migranten vor.
 - f) Sie macht Vorschläge für eine bessere Wirksamkeit der Massnahmen auf dem Gebiet der Aufnahme und der schulischen Betreuung der Kinder von Migrantinnen und Migranten (inklusive Schule-Elternhaus-Beziehungen).
 - g) Sie unterbreitet dem Staatsrat alle nützlichen Anträge in den Bereichen der Aufnahme und der schulischen Betreuung der Kinder von Migrantinnen und Migranten.
-- h) Sie legt der Direktion für Erziehung, Kultur und Sport jährlich einen Tätigkeitsbericht vor.
+- h) Sie legt der Direktion für Bildung und kulturelle Angelegenheiten jährlich einen Tätigkeitsbericht vor.
 
 ###### Art. 12 Kommission für die schulische Betreuung und Integration – Organisation
 
@@ -211,10 +211,30 @@ beschliesst:
 |---|---|---|---|---|
 | 06.03.2012 | Erlass | Grunderlass | 01.04.2012 | 2012_020 |
 | 25.04.2017 | Art. 10 | geändert | 01.07.2017 | 2017_033 |
+| 18.02.2022 | Art. 2 Abs. 1, d) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 3 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 Abs. 1, g) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 Abs. 1, h) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 5 Abs. 1, i) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 8 Abs. 2 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 8 Abs. 3 | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 10 Abs. 1, g) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 10 Abs. 1, o) | geändert | 01.02.2022 | 2022_018 |
+| 18.02.2022 | Art. 11 Abs. 1, h) | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.03.2012 | 01.04.2012 | 2012_020 |
+| Art. 2 Abs. 1, d) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 3 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 Abs. 1, h) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 5 Abs. 1, i) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 8 Abs. 2 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 8 Abs. 3 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 10 | geändert | 25.04.2017 | 01.07.2017 | 2017_033 |
+| Art. 10 Abs. 1, g) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 10 Abs. 1, o) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+| Art. 11 Abs. 1, h) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
