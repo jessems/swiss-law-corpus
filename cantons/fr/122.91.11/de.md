@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/26219/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
 
 122.91.11
 Reglement über das öffentliche Beschaffungswesen (ÖBR)
-vom 28.04.1998 (Fassung in Kraft getreten am 01.10.2011)
+vom 28.04.1998 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 6. Oktober 1995 über den Binnenmarkt
@@ -266,7 +266,6 @@ h)
 i)
 j)
 k)
-
 l)
 m)
 n)
@@ -766,8 +765,9 @@ Art. 47
 
 Art. 47a Statistik (Art. 4 Abs. 2 Bst. e IVöB)
 1
-Die Raumplanungs-, Umwelt- und Baudirektion übermittelt dem Interkantonalen Organ auf dessen Aufforderung die jährliche Statistik über die Aufträge
-im Staatsvertragsbereich zuhanden des Bundes.
+Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
+übermittelt dem Interkantonalen Organ auf dessen Aufforderung die jährliche
+Statistik über die Aufträge im Staatsvertragsbereich zuhanden des Bundes.
 Art. 47b Archivierung (Art. 13 Bst. i IVöB)
 1
 Soweit nicht weitergehende Bestimmungen bestehen, werden die Vergabeakten während mindestens drei Jahren nach dem rechtsgültigen Abschluss
@@ -836,7 +836,6 @@ a) das Reglement vom 16. April 1974 über die Ausschreibung und Vergebung von Ar
 
 b)
 c)
-
 d)
 
 der Beschluss vom 27. Januar 1975 über die Schaffung einer Zentralkartei für Vergebungen (SGF 122.91.42);
@@ -1148,6 +1147,7 @@ Beschluss
 21.12.2010
 21.12.2010
 05.09.2011
+18.02.2022
 
 Berührtes Element
 Art. 12
@@ -1167,6 +1167,7 @@ Art. 12
 Art. 32
 Art. 34
 Art. 41
+Art. 47a Abs. 1
 
 Änderungstyp
 geändert
@@ -1182,6 +1183,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1205,6 +1207,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.10.2011
+01.02.2022
 
 Quelle (ASF seit 2002)
 2004_173
@@ -1224,6 +1227,7 @@ Quelle (ASF seit 2002)
 2010_163
 2010_163
 2011_071
+2022_018
 
 Inkrafttreten
 01.07.1998
@@ -1253,7 +1257,6 @@ Inkrafttreten
 01.01.2003
 01.01.2005
 01.01.2003
-01.01.2003
 
 Quelle (ASF seit 2002)
 BL/AGS 1998 f 199 / d 199
@@ -1282,7 +1285,6 @@ BL/AGS 1999 f 139 / d 142
 2004_173
 2002_130
 2004_173
-2002_130
 2002_130
 
 Änderungstabelle – Nach Artikel
@@ -1314,7 +1316,6 @@ Art. 14
 Art. 15
 Art. 15
 Art. 16
-Art. 17a
 
 Änderungstyp
 Grunderlass
@@ -1344,7 +1345,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 Beschluss
 28.04.1998
@@ -1374,7 +1374,6 @@ Beschluss
 26.11.2002
 21.12.2004
 26.11.2002
-26.11.2002
 
 21
 
@@ -1382,6 +1381,7 @@ Beschluss
 
 Öffentliches Beschaffungswesen – R
 Berührtes Element
+Art. 17a
 Art. 19
 Art. 20
 Art. 23
@@ -1418,11 +1418,13 @@ Art. 46
 Art. 47
 Art. 47
 Art. 47a
+Art. 47a Abs. 1
 Art. 47b
 Art. 49
 Art. 49
 
 Änderungstyp
+eingefügt
 geändert
 geändert
 geändert
@@ -1459,11 +1461,13 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
 
 Beschluss
+26.11.2002
 21.12.2004
 26.11.2002
 26.11.2002
@@ -1500,6 +1504,7 @@ Beschluss
 26.11.2002
 20.05.2008
 26.11.2002
+18.02.2022
 26.11.2002
 26.11.2002
 08.01.2008
@@ -1507,6 +1512,7 @@ Beschluss
 22
 
 Inkrafttreten
+01.01.2003
 01.01.2005
 01.01.2003
 01.01.2003
@@ -1543,11 +1549,13 @@ Inkrafttreten
 01.01.2003
 01.07.2008
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2008
 
 Quelle (ASF seit 2002)
+2002_130
 2004_173
 2002_130
 2002_130
@@ -1584,6 +1592,7 @@ BL/AGS 1999 f 139 / d 142
 2002_130
 2008_056
 2002_130
+2022_018
 2002_130
 2002_130
 2008_001

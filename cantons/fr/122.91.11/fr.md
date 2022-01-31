@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/26219/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "pdf"
 ---
 
 122.91.11
 Règlement sur les marchés publics (RMP)
-du 28.04.1998 (version entrée en vigueur le 01.10.2011)
+du 28.04.1998 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 6 octobre 1995 sur le marché intérieur (LMI);
@@ -275,7 +275,6 @@ h)
 i)
 j)
 k)
-
 l)
 m)
 n)
@@ -563,7 +562,6 @@ Interdiction des négociations (art. 11 let. c AIMP)
 1
 Les négociations entre l'adjudicateur et les soumissionnaires sur les prix, les
 remises de prix et les modifications de prestations sont interdites.
-
 12
 
 122.91.11
@@ -765,16 +763,17 @@ Art. 47
 
 …
 
-Art. 47a Statistiques (art. 4 al. 2 let. e AIMP)
-1
-Sur demande de l'autorité intercantonale, la Direction de l'aménagement, de
-l'environnement et des constructions lui transmet, à l'intention de la Confédération, la statistique annuelle des marchés soumis aux traités internationaux.
 16
 
 122.91.11
 
 Marchés publics – R
 
+Art. 47a Statistiques (art. 4 al. 2 let. e AIMP)
+1
+Sur demande de l'autorité intercantonale, la Direction du développement territorial, des infrastructures, de la mobilité et de l'environnement lui transmet,
+à l'intention de la Confédération, la statistique annuelle des marchés soumis
+aux traités internationaux.
 Art. 47b Archivage (art. 13 let. i AIMP)
 1
 Sauf dispositions contraires, les dossiers relatifs aux marchés publics
@@ -809,6 +808,13 @@ Il peut également y renoncer s'il s'agit d'une transformation ou si l'objet pr�
 4
 Les règlements des concours d'architecture et de génie civil établis par la
 Société suisse des ingénieurs et des architectes sont en principe applicables.
+
+17
+
+122.91.11
+
+Marchés publics – R
+
 5 Sanctions
 Art. 49
 1
@@ -817,16 +823,9 @@ jusqu'à 10 % du prix final de l'offre ou l'exclusion de tout nouveau marché
 durant cinq ans.
 2
 Cette décision est susceptible de recours dans les dix jours au Tribunal cantonal.
-17
-
-122.91.11
-
-Marchés publics – R
-
+3
 Ces possibilités de sanctions n'excluent pas d'autres poursuites judiciaires à
 l'encontre du soumissionnaire fautif.
-3
-
 6
 
 Dispositions finales
@@ -1149,6 +1148,7 @@ Elément touché
 21.12.2010
 21.12.2010
 05.09.2011
+18.02.2022
 
 Art. 49
 Art. 12
@@ -1168,6 +1168,7 @@ Art. 12
 Art. 32
 Art. 34
 Art. 41
+Art. 47a al. 1
 
 Type de
 modification
@@ -1185,6 +1186,7 @@ modifié
 modifié
 abrogé
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1210,6 +1212,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.10.2011
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -1239,7 +1242,6 @@ vigueur
 01.01.2005
 01.01.2003
 01.01.2005
-01.01.2003
 
 Source (ROF depuis 2002)
 
@@ -1261,6 +1263,7 @@ Source (ROF depuis 2002)
 2010_163
 2010_163
 2011_071
+2022_018
 
 Tableau des modifications – Par article
 Elément touché
@@ -1288,7 +1291,6 @@ Art. 13
 Art. 13
 Art. 14
 Art. 14
-Art. 15
 
 Type de
 modification
@@ -1312,7 +1314,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -1343,7 +1344,6 @@ Adoption
 21.12.2004
 26.11.2002
 21.12.2004
-26.11.2002
 
 20
 
@@ -1371,12 +1371,12 @@ BL/AGS 1999 f 139 / d 142
 2004_173
 2002_130
 2004_173
-2002_130
 
 122.91.11
 
 Marchés publics – R
 Elément touché
+Art. 15
 Art. 15
 Art. 16
 Art. 17a
@@ -1416,6 +1416,7 @@ Art. 46
 Art. 47
 Art. 47
 Art. 47a
+Art. 47a al. 1
 Art. 47b
 Art. 49
 Art. 49
@@ -1424,23 +1425,24 @@ Type de
 modification
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 abrogé
 modifié
@@ -1461,11 +1463,13 @@ abrogé
 modifié
 abrogé
 introduit
+modifié
 introduit
 modifié
 modifié
 
 Adoption
+26.11.2002
 21.12.2004
 26.11.2002
 26.11.2002
@@ -1505,6 +1509,7 @@ Adoption
 26.11.2002
 20.05.2008
 26.11.2002
+18.02.2022
 26.11.2002
 26.11.2002
 08.01.2008
@@ -1513,6 +1518,7 @@ Adoption
 
 Entrée en
 vigueur
+01.01.2003
 01.01.2005
 01.01.2003
 01.01.2003
@@ -1552,11 +1558,13 @@ vigueur
 01.01.2003
 01.07.2008
 01.01.2003
+01.02.2022
 01.01.2003
 01.01.2003
 01.01.2008
 
 Source (ROF depuis 2002)
+2002_130
 2004_173
 2002_130
 2002_130
@@ -1596,6 +1604,7 @@ BL/AGS 1999 f 139 / d 142
 2002_130
 2008_056
 2002_130
+2022_018
 2002_130
 2002_130
 2008_001
