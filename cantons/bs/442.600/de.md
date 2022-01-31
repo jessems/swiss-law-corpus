@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "442.600"
 title: "Ordnung betreffend die Erhebung von Gebühren an der Universität Basel"
 lang: "de"
-version: "2017-02-12"
-source: "https://www.lexfind.ch/tolv/186436/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/223131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2792"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gebührenordnung Universität
 
 Ordnung betreffend die Erhebung von Gebühren an der Universität Basel
 (Gebührenordnung)
-Vom 19. Dezember 2013 (Stand 12. Februar 2017)
+Vom 19. Dezember 2013 (Stand 1. Februar 2022)
 Der Universitätsrat der Universität Basel,
 gestützt auf § 25 Abs. 1 lit. i des Vertrags zwischen den Kantonen Basel-Stadt und Basel-Landschaft über die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1),
 beschliesst:
@@ -43,15 +43,18 @@ Zuständigkeit des Universitätsrats
 Zuständigkeit des Rektorats
 
 Das Rektorat setzt die übrigen Gebühren fest. Es handelt sich dabei insbesondere um Gebühren: 2)
-a) 3) für Studierende anderer Hochschulen, Hörende sowie Weiterbildungsstudierende, sofern dies
-nicht bereits in der Studierenden-Ordnung der Universität Basel festgesetzt ist;
-b) für die Anmeldung oder Ummeldung und die Bearbeitung derselben;
+a) 3)
+für Studierende anderer Hochschulen, Hörende sowie Weiterbildungsstudierende, sofern
+dies nicht bereits in der Studierenden-Ordnung der Universität Basel festgesetzt ist;
+b)
+für die Anmeldung oder Ummeldung und die Bearbeitung derselben;
 c)
 für verspätete Anmeldungen;
-d) für das Ausstellen von zusätzlichen Studienbescheinigungen, Ersatzdokumenten, Beglaubigungen u.ä.;
-e) 4) für die Rückmeldung in der Nachfrist, so insbesondere für die Semestereinschreibung, den
-Antrag auf Studiengang- respektive Studienfachwechsel, den Antrag auf Beurlaubung und
-die Exmatrikulation auf eigenes Begehren;
+d)
+für das Ausstellen von zusätzlichen Studienbescheinigungen, Ersatzdokumenten, Beglaubigungen u.ä.;
+e) 4)
+für die Rückmeldung in der Nachfrist, so insbesondere für die Semestereinschreibung,
+den Antrag auf Studiengang- respektive Studienfachwechsel, den Antrag auf Beurlaubung und die Exmatrikulation auf eigenes Begehren;
 f)
 für das Belegen von Lehrveranstaltungen nach Ablauf der Frist;
 
@@ -66,20 +69,24 @@ II. Immatrikulierte Studierende
 2)
 3)
 4)
+5)
 
 Gruppen der immatrikulierten Studierenden
 
 Bei den immatrikulierten Studierenden werden folgende Gruppen unterschieden:
 a)
 ordentliche Studierende im Bachelor- oder Masterstudium;
-b) beurlaubte Studierende gemäss § 25 der Studierenden-Ordnung der Universität Basel;
+b)
+beurlaubte Studierende gemäss § 25 der Studierenden-Ordnung der Universität Basel;
 c)
 Doktorierende;
-d) Studierende im Wahlstudienjahr des Masterstudiums Medizin.
+d) 5)
+…
 SG 442.400.
 Fassung vom 4. Juni 2015, wirksam seit 14. Juni 2015 (KB 13.06.2015)
 Fassung vom 4. Juni 2015, wirksam seit 14. Juni 2015 (KB 13.06.2015)
 Fassung vom 4. Juni 2015, wirksam seit 14. Juni 2015 (KB 13.06.2015)
+Aufgehoben am 19. Oktober 2020, in Kraft seit 1. Februar 2022 (KB 09.12.2020)
 
 1
 
@@ -97,8 +104,7 @@ Für beurlaubte Studierende wird eine reduzierte Gebühr von Fr. 150.- je Semest
 3
 Für Doktorierende wird eine Gebühr von Fr. 350.– je Semester erhoben.
 4
-Für Studierende im Wahlstudienjahr des Masterstudiums Medizin wird je Semester eine reduzierte
-Gebühr von Fr. 150.- erhoben.
+… 6)
 1
 
 III. Andere Teilnehmerinnen und Teilnehmer an Lehrveranstaltungen
@@ -143,21 +149,23 @@ Benützungsgebühren
 Die Benützung der Infrastruktur und die Inanspruchnahme von Dienstleistungen der Universität Basel sind gebührenpflichtig. Sie sind in der Regel kostendeckend in Rechnung zu Stellen.
 1
 
-V. Erlass von Semestergebühren 5)
+V. Erlass von Semestergebühren 7)
 § 10
 
-Gebührenerlass 6)
+Gebührenerlass 8)
 
-… 7)
-2
-ESKAS-Stipendiaten der Eidgenössischen Stipendienkommission und Entwicklungsländer-Stipendiaten des Kantons Basel-Stadt werden die Semestergebühren erlassen. 8)
+… 9)
+ESKAS-Stipendiaten der Eidgenössischen Stipendienkommission und Entwicklungsländer-Stipendiaten des Kantons Basel-Stadt werden die Semestergebühren erlassen. 10)
 1
+2
 
-5)
 6)
 7)
 8)
+9)
+10)
 
+Aufgehoben am 19. Oktober 2020, in Kraft seit 1. Februar 2022 (KB 09.12.2020)
 Fassung vom 19. Januar 2017, wirksam seit 12. Februar 2017 (KB 11.02.2017)
 Fassung vom 19. Januar 2017, wirksam seit 12. Februar 2017 (KB 11.02.2017)
 Aufgehoben am 19. Januar 2017, wirksam seit 12. Februar 2017 (KB 11.02.2017)
