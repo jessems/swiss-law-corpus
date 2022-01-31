@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207913/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "pdf"
 ---
 
 412.3.11
 Règlement sur l'école de commerce à plein temps (RECPT)
-du 21.06.2016 (version entrée en vigueur le 01.08.2021)
+du 21.06.2016 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle;
@@ -60,9 +60,8 @@ disponibles.
 Sauf circonstances exceptionnelles, l'entrée se fait au début de l'année scolaire.
 6
 Les indications relatives à la procédure d'admission, notamment le délai
-d'inscription, sont publiées par la Direction de l'instruction publique, de la
-culture et du sport (ci-après: la Direction) dans la Feuille officielle avant le 31
-janvier.
+d'inscription, sont publiées par la Direction de la formation et des affaires
+culturelles (ci-après: la Direction) dans la Feuille officielle avant le 31 janvier.
 2
 
 Art. 3
@@ -976,28 +975,33 @@ Elément touché
 21.06.2016
 26.05.2021
 26.05.2021
+04.03.2022
 
 Acte
 Art. 36
 Art. 37
+Art. 2 al. 6
 
 Type de
 modification
 acte de base
 abrogé
 abrogé
+modifié
 
 Entrée en
 vigueur
 01.08.2016
 01.08.2021
 01.08.2021
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.08.2016
+01.02.2022
 01.08.2021
 01.08.2021
 
@@ -1006,26 +1010,31 @@ Source (ROF depuis 2002)
 2016_086
 2021_056
 2021_056
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 6
 Art. 36
 Art. 37
 
 Type de
 modification
 acte de base
+modifié
 abrogé
 abrogé
 
 Adoption
 21.06.2016
+04.03.2022
 26.05.2021
 26.05.2021
 
 20
 
 2016_086
+2022_026
 2021_056
 2021_056

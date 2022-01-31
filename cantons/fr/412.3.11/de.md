@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "412.3.11"
 title: "Reglement über die Vollzeit-Handelsmittelschule"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207913/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/220529/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4603"
 format: "pdf"
 ---
 
 412.3.11
 Reglement über die Vollzeit-Handelsmittelschule (VHR)
-vom 21.06.2016 (Fassung in Kraft getreten am 01.08.2021)
+vom 21.06.2016 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 13. Dezember 2002 über die Berufsbildung;
@@ -59,7 +59,8 @@ Die Zulassung kann entsprechend der Anzahl verfügbarer Ausbildungsplätze besch
 5
 Der Eintritt erfolgt zu Beginn des Schuljahres, ausser es liegen aussergewöhnliche Umstände vor.
 6
-Die Angaben zum Aufnahmeverfahren, darunter insbesondere die Anmeldefrist, werden von der Direktion für Erziehung, Kultur und Sport (nachfolgend: die Direktion) jeweils vor dem 31. Januar im Amtsblatt veröffentlicht.
+Die Angaben zum Aufnahmeverfahren, darunter insbesondere die Anmeldefrist, werden von der Direktion für Bildung und kulturelle Angelegenheiten
+(die Direktion) jeweils vor dem 31. Januar im Amtsblatt veröffentlicht.
 2
 
 Art. 3
@@ -723,7 +724,6 @@ keine Fachnote unter 3 liegt;
 b) für den schulischen Teil
 1.
 die Gesamtnote 4 oder höher ist,
-
 15
 
 412.3.11
@@ -964,50 +964,60 @@ Beschluss
 21.06.2016
 26.05.2021
 26.05.2021
+04.03.2022
 
 Berührtes Element
 Erlass
 Art. 36
 Art. 37
+Art. 2 Abs. 6
 
 Änderungstyp
 Grunderlass
 aufgehoben
 aufgehoben
+geändert
 
 Inkrafttreten
 01.08.2016
 01.08.2021
 01.08.2021
+01.02.2022
 
 Quelle (ASF seit 2002)
 2016_086
 2021_056
 2021_056
+2022_026
 
 Inkrafttreten
 01.08.2016
+01.02.2022
 01.08.2021
 01.08.2021
 
 Quelle (ASF seit 2002)
 2016_086
+2022_026
 2021_056
 2021_056
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 6
 Art. 36
 Art. 37
 
 Änderungstyp
 Grunderlass
+geändert
 aufgehoben
 aufgehoben
 
 Beschluss
 21.06.2016
+04.03.2022
 26.05.2021
 26.05.2021
 
