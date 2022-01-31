@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2021-12-11"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1972/show_as_json"
+version: "2022-02-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/2003/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona
 
 (StKB COVID-19)
 
-vom 14.04.2020 (Stand 11.12.2021)
+vom 14.04.2020 (Stand 01.02.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -61,11 +61,11 @@ beschliesst:
 
 <sup>4</sup> Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
 
-###### Art. 5c \* Pflichten bei positivem Testergebnis
+###### Art. 5c \* \*
 
-<sup>1</sup> Wer positiv auf eine Infektion mi dem Coronavirus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation. \*
+<sup>1</sup> \*
 
-<sup>2</sup> Die benachrichtigte Person begibt sich unverzüglich in Quarantäne und lässt sich testen, wenn Symptome auftreten.
+<sup>2</sup> \*
 
 ###### Art. 6 \* …
 
@@ -87,7 +87,9 @@ beschliesst:
 
 <sup>1a</sup> Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. \*
 
-<sup>2</sup> Die Leistung von Unterstützungsbeiträgen richtet sich nach den mit dem Bund abgeschlossenen Leistungsvereinbarungen. \*
+<sup>1b</sup> Für die Zeit vom 1. Januar 2022 bis zum 31. Dezember 2022 steht ein weiterer Betrag aus dem Swisslos-Fonds von Fr. 100'000.-- zur Verfügung. Die Entschädigungen und Projekte müssen bis spätestens Ende 2023 abgerechnet sein. \*
+
+<sup>2</sup> Die Leistungen richten sich nach den mit dem Bund abgeschlossenen Leistungsvereinbarungen. \*
 
 ###### Art. 9a \* … \*
 
@@ -209,6 +211,11 @@ cGS 2020-10
 | 30.11.2021 | 03.12.2021 | Art. 10c | eingefügt | 2021-39 |
 | 30.11.2021 | 03.12.2021 | Art. 10d | eingefügt | 2021-39 |
 | 09.12.2021 | 11.12.2021 | Art. 10a Abs. 1 | geändert | 2021-40 |
+| 18.01.2022 | 01.02.2022 | Art. 5c | Titel geändert | 2022-4 |
+| 18.01.2022 | 01.02.2022 | Art. 5c Abs. 1 | geändert | 2022-4 |
+| 18.01.2022 | 01.02.2022 | Art. 5c Abs. 2 | geändert | 2022-4 |
+| 18.01.2022 | 01.02.2022 | Art. 9 Abs. 1b | eingefügt | 2022-4 |
+| 18.01.2022 | 01.02.2022 | Art. 9 Abs. 2 | geändert | 2022-4 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -228,12 +235,17 @@ cGS 2020-10
 | Art. 5b | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
 | Art. 5b Abs. 3 | 30.11.2021 | 03.12.2021 | aufgehoben | 2021-39 |
 | Art. 5c | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
+| Art. 5c | 18.01.2022 | 01.02.2022 | Titel geändert | 2022-4 |
 | Art. 5c Abs. 1 | 30.11.2021 | 03.12.2021 | geändert | 2021-39 |
+| Art. 5c Abs. 1 | 18.01.2022 | 01.02.2022 | geändert | 2022-4 |
+| Art. 5c Abs. 2 | 18.01.2022 | 01.02.2022 | geändert | 2022-4 |
 | Art. 6 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 7 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 8 Abs. 3 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 9 Abs. 1a | 20.10.2020 | 23.10.2020 | eingefügt | 2020-34 |
+| Art. 9 Abs. 1b | 18.01.2022 | 01.02.2022 | eingefügt | 2022-4 |
 | Art. 9 Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
+| Art. 9 Abs. 2 | 18.01.2022 | 01.02.2022 | geändert | 2022-4 |
 | Art. 9a | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
 | Art. 9a | 20.10.2020 | 23.10.2020 | Titel geändert | 2020-34 |
 | Art. 9a | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
