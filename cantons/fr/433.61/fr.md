@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.61"
 title: "Reglement über das Finanz- und Rechnungswesen der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/32641/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214676/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6693"
 format: "pdf"
 ---
@@ -12,16 +12,15 @@ format: "pdf"
 433.61
 Règlement sur la gestion financière et les principes
 comptables de la Haute Ecole pédagogique Fribourg
-du 22.01.2019 (version entrée en vigueur le 01.01.2019)
+du 22.01.2019 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2011 sur l'encouragement des hautes
 écoles et la coordination dans le domaine suisse des hautes écoles;
-Vu la loi du 21 mai 2015 sur la Haute Ecole pédagogique Fribourg
-(LHEPF);
+Vu la loi du 21 mai 2015 sur la Haute Ecole pédagogique Fribourg (LHEPF);
 Vu la loi du 25 novembre 1994 sur les finances de l'Etat (LFE) et son règlement d'exécution du 12 mars 1996;
-Sur la proposition de la Direction de l'instruction publique, de la culture et
-du sport,
+Sur la proposition de la Direction de l'instruction publique, de la culture et du
+sport,
 
 Arrête:
 Art. 1
@@ -32,18 +31,16 @@ Haute Ecole pédagogique Fribourg (ci-après: la HEP-PH FR) en matière de
 gestion financière.
 2
 Il règle notamment la procédure liée à la planification pluriannuelle et à la
-fixation des enveloppes budgétaires y relatives, le droit de la HEP-PH FR
-de disposer de ces enveloppes budgétaires et de son budget et les principes
-applicables à la comptabilité, aux comptes et à leur révision.
+fixation des enveloppes budgétaires y relatives, le droit de la HEP-PH FR de
+disposer de ces enveloppes budgétaires et de son budget et les principes applicables à la comptabilité, aux comptes et à leur révision.
 Art. 2
 
 Attributions du conseil de direction de la HEP-PH FR
 (art. 37 LHEPF)
 1
-En application des attributions qui lui sont octroyées par la loi, le conseil
-de direction de la HEP-PH FR assume les tâches suivantes:
-a) adopter des règles de compétences en matière de représentation de
-l'établissement vis-à-vis de tiers;
+En application des attributions qui lui sont octroyées par la loi, le conseil de
+direction de la HEP-PH FR assume les tâches suivantes:
+a) adopter des règles de compétences en matière de représentation de l'établissement vis-à-vis de tiers;
 b) élaborer des directives en matière de délégation de compétences internes à la HEP-PH FR, que la commission de la HEP-PH FR doit approuver;
 
 1
@@ -55,8 +52,8 @@ e)
 f)
 g)
 
-élaborer les éléments nécessaires à la planification financière de l'Etat
-et à la gestion budgétaire et comptable;
+élaborer les éléments nécessaires à la planification financière de l'Etat et
+à la gestion budgétaire et comptable;
 adapter la réalisation des objectifs de la planification pluriannuelle en
 conséquence, le cas échéant;
 adopter les règles d'allocation interne des ressources;
@@ -66,14 +63,12 @@ engager les dépenses dans le cadre du budget;
 Art. 3
 Planification pluriannuelle (art. 30, 31, 35 et 37 LHEPF)
 1
-Le conseil de direction élabore une proposition de planification pluriannuelle portant sur une période de cinq ans. Elle inclut les objectifs de poli tique générale et de stratégie de développement de la HEP-PH FR et définit
+Le conseil de direction élabore une proposition de planification pluriannuelle portant sur une période de cinq ans. Elle inclut les objectifs de politique générale et de stratégie de développement de la HEP-PH FR et définit
 un programme, par secteur, d'objectifs et priorités à atteindre. Elle contient
-également les ressources nécessaires, dont les charges en personnel et une
-estimation par année des dépenses et des recettes.
+également les ressources nécessaires, dont les charges en personnel et une estimation par année des dépenses et des recettes.
 2
-Cette proposition est préavisée par la commission de la HEP-PH FR et
-soumise au Conseil d'Etat pour approbation au début de chaque législature,
-dans le cadre de l'arrêté fixant les enveloppes budgétaires.
+Cette proposition est préavisée par la commission de la HEP-PH FR et soumise au Conseil d'Etat pour approbation au début de chaque législature, dans
+le cadre de l'arrêté fixant les enveloppes budgétaires.
 Art. 4
 Enveloppe budgétaire (art. 30, 31, 35, 37 et 43 LHEPF)
 1
@@ -82,55 +77,50 @@ Le conseil de direction de la HEP-PH FR élabore une proposition d'enveloppes bu
 La commission de la HEP-PH FR adopte à l'intention du Conseil d'Etat la
 proposition d'enveloppes budgétaires.
 3
-Le Conseil d'Etat fixe tous les cinq ans, dans le cadre de la planification
-pluriannuelle, les enveloppes budgétaires annuelles nécessaires au fonctionnement de la HEP-PH FR.
+Le Conseil d'Etat fixe tous les cinq ans, dans le cadre de la planification pluriannuelle, les enveloppes budgétaires annuelles nécessaires au fonctionnement de la HEP-PH FR.
 4
-Si le Grand Conseil ou le Conseil d'Etat modifie les moyens financiers octroyés à la HEP-PH FR dans le cadre de la procédure budgétaire, les objec tifs formulés dans l'arrêté fixant les enveloppes budgétaires sont adaptés en
+Si le Grand Conseil ou le Conseil d'Etat modifie les moyens financiers octroyés à la HEP-PH FR dans le cadre de la procédure budgétaire, les objectifs
+formulés dans l'arrêté fixant les enveloppes budgétaires sont adaptés en
 conséquence.
 5
-Les dépenses et recettes d'investissement ne sont pas comprises dans les
-enveloppes budgétaires. Elles sont établies dans le cadre de la planification
-financière de l'Etat de Fribourg.
+Les dépenses et recettes d'investissement ne sont pas comprises dans les enveloppes budgétaires. Elles sont établies dans le cadre de la planification financière de l'Etat de Fribourg.
 Art. 5
 Budget (art. 30, 31, 35, 37 et 43 LHEPF)
 1
-Le conseil de direction de la HEP-PH FR élabore à l'attention de la commission de la HEP-PH FR une proposition de budget, en référence à l'enveloppe budgétaire.
+Le conseil de direction de la HEP-PH FR élabore à l'attention de la commission de la HEP-PH FR une proposition de budget, en référence à l'enveloppe
+budgétaire.
 2
 
 433.61
+La commission de la HEP-PH FR arrête la proposition de budget pour transmission à la Direction de la formation et des affaires culturelles (ci-après: la
+Direction).
+3
+La Direction soumet la proposition de budget au Conseil d'Etat, qui l'adopte.
+4
+Le budget de la HEP-PH FR, établi par année civile, présente l'ensemble des
+dépenses et des recettes prévisibles pour un exercice annuel et tient compte
+de la législation cantonale en la matière et des directives budgétaires de l'Etat.
 2
 
-La commission de la HEP-PH FR arrête la proposition de budget pour
-transmission à la Direction de l'instruction publique, de la culture et du
-sport (ci-après: la Direction).
-3
-La Direction soumet la proposition de budget au Conseil d'Etat, qui
-l'adopte.
-4
-Le budget de la HEP-PH FR, établi par année civile, présente l'ensemble
-des dépenses et des recettes prévisibles pour un exercice annuel et tient
-compte de la législation cantonale en la matière et des directives budgé taires de l'Etat.
 Art. 6
 Liberté de disposer (art. 30, 31, 35, 37 et 43 LHEPF)
 1
-La HEP-PH FR dispose librement de l'enveloppe budgétaire et de son budget, dans les limites de la législation sur le personnel de l'Etat et de la plani fication pluriannuelle de la HEP-PH FR.
+La HEP-PH FR dispose librement de l'enveloppe budgétaire et de son budget, dans les limites de la législation sur le personnel de l'Etat et de la planifi cation pluriannuelle de la HEP-PH FR.
 2
-Chaque année, avant la clôture des comptes, la HEP-PH FR transmet à
-l'Administration des finances une demande dûment justifiée pour toutes les
-rubriques pour lesquelles un report de crédit est sollicité.
+Chaque année, avant la clôture des comptes, la HEP-PH FR transmet à l'Administration des finances une demande dûment justifiée pour toutes les rubriques pour lesquelles un report de crédit est sollicité.
 3
 Dans le cadre de la gestion par enveloppe, la HEP-PH FR bénéficie d'une
 dérogation au principe de la spécification du budget, à la condition qu'elle
 respecte la nature des rubriques «Charges du personnel» et «Biens, services
-et autres charges d'exploitation». Cette dérogation ne s'applique pas aux ru briques mentionnées dans l'Annexe 1.
+et autres charges d'exploitation». Cette dérogation ne s'applique pas aux rubriques mentionnées dans l'Annexe 1.
 Art. 7
 Information et rapport de réalisation des objectifs pluriannuels
 1
-Le conseil de direction de la HEP-PH FR informe la Direction annuellement sur l'état de réalisation de la planification pluriannuelle.
+Le conseil de direction de la HEP-PH FR informe la Direction annuellement
+sur l'état de réalisation de la planification pluriannuelle.
 2
-A la fin de chaque législature, le conseil de direction de la HEP-PH FR
-présente au Conseil d'Etat un rapport sur la réalisation des objectifs de la
-planification pluriannuelle. Ce rapport est soumis au préavis de la commission de la HEP-PH FR.
+A la fin de chaque législature, le conseil de direction de la HEP-PH FR présente au Conseil d'Etat un rapport sur la réalisation des objectifs de la planification pluriannuelle. Ce rapport est soumis au préavis de la commission de la
+HEP-PH FR.
 3
 Le rapport précise dans quelle mesure les objectifs de politique générale et
 de stratégie de développement ont été atteints et la manière dont les moyens
@@ -149,7 +139,7 @@ Sa présentation respecte le plan comptable de l'Etat.
 Art. 9
 Flux financiers
 1
-Les flux financiers entre la HEP-PH FR et l'Etat sont gérés par l'intermé diaire d'un compte courant ouvert auprès de l'Administration des finances.
+Les flux financiers entre la HEP-PH FR et l'Etat sont gérés par l'intermédiaire d'un compte courant ouvert auprès de l'Administration des finances.
 Art. 10
 Autres comptes
 1
@@ -168,26 +158,25 @@ par le Service des bâtiments.
 Art. 12
 Sources externes de financement
 1
-La HEP-PH FR gère les moyens financiers provenant de sources externes
-de financement.
+La HEP-PH FR gère les moyens financiers provenant de sources externes de
+financement.
 2
 Lors du bouclement annuel des comptes, le conseil de direction de la HEPPH FR peut proposer au Conseil d'Etat de transférer une partie d'éventuels
-excédents de recettes découlant de l'activité de recherche, de formation
-continue et de services à des tiers de la HEP-PH FR dans un fonds de réserve dédié à la recherche et au développement.
+excédents de recettes découlant de l'activité de recherche, de formation continue et de services à des tiers de la HEP-PH FR dans un fonds de réserve dédié à la recherche et au développement.
 3
-Le montant transféré doit être constitué de performances financières
-constatées sur les mandats et les projets de recherche (fonds exogènes) ou
-sur des prestations de services à des tiers ou des prestations de formation
-continue meilleures que celles qui étaient prévues dans le budget.
+Le montant transféré doit être constitué de performances financières constatées sur les mandats et les projets de recherche (fonds exogènes) ou sur des
+prestations de services à des tiers ou des prestations de formation continue
+meilleures que celles qui étaient prévues dans le budget.
 4
 Ce fonds de réserve peut également être alimenté par des dons ou des legs
 affectés à ce but ou sans but particulier.
 5
-Le capital et les revenus de ce fonds sont affectés au financement de projets de recherche, de développement et de prestations à des tiers, en accord
-avec la stratégie prévue dans la planification pluriannuelle.
+Le capital et les revenus de ce fonds sont affectés au financement de projets
+de recherche, de développement et de prestations à des tiers, en accord avec
+la stratégie prévue dans la planification pluriannuelle.
 6
-Le capital du fonds ne doit pas dépasser 5 % des charges brutes de fonctionnement de la HEP-PH FR. Au-delà de ce plafond, l'alimentation du
-fonds n'est plus autorisée.
+Le capital du fonds ne doit pas dépasser 5 % des charges brutes de fonctionnement de la HEP-PH FR. Au-delà de ce plafond, l'alimentation du fonds
+n'est plus autorisée.
 7
 La gestion du fonds fait l'objet d'un contrôle de l'Inspection des finances.
 8
@@ -197,17 +186,17 @@ conditions de son utilisation.
 4
 
 433.61
+La HEP-PH FR tient à jour un état de l'ensemble des fonds dont elle dispose.
 9
 
-La HEP-PH FR tient à jour un état de l'ensemble des fonds dont elle dispose.
 Art. 13
 Révision
 1
-La HEP-PH FR fournit à l'Inspection des finances les renseignements et
-les pièces nécessaires à l'accomplissement de sa tâche.
+La HEP-PH FR fournit à l'Inspection des finances les renseignements et les
+pièces nécessaires à l'accomplissement de sa tâche.
 2
-En outre, l'Inspection des finances peut avoir accès en tout temps aux documents de gestion de la HEP-PH FR et à toute autre information nécessaire
-à la bonne réalisation de sa mission de suivi et de contrôle.
+En outre, l'Inspection des finances peut avoir accès en tout temps aux documents de gestion de la HEP-PH FR et à toute autre information nécessaire à
+la bonne réalisation de sa mission de suivi et de contrôle.
 3
 Si le Conseil d'Etat fait appel à un organe de révision externe en lieu et
 place de l'Inspection des finances, ces mêmes principes s'appliquent envers
@@ -215,7 +204,8 @@ cet organe de révision.
 Art. 14
 Mise en application
 1
-La mise en application du présent règlement se fera de manière progres sive, en accord avec l'Administration des finances.
+La mise en application du présent règlement se fera de manière progressive,
+en accord avec l'Administration des finances.
 A1
 
 ANNEXE 1 – Rubriques budgétaires exclues (art. 6 al. 3)
@@ -223,16 +213,15 @@ ANNEXE 1 – Rubriques budgétaires exclues (art. 6 al. 3)
 Art. A1-1
 1
 Pour le calcul des dépenses en personnel, la différence financière entre le
-taux d'indexation budgétisé et le taux d'indexation appliqué n'est pas prise
-en considération, et il en est de même des rubriques suivantes:
+taux d'indexation budgétisé et le taux d'indexation appliqué n'est pas prise en
+considération, et il en est de même des rubriques suivantes:
 a) Traitement pour réintégration d'invalides (3010.126)
 b) Traitement pour l'intégration des jeunes sans emploi (3010.139)
 c) Participation de l'Etat au financement de l'avance AVS (3064.000).
 Art. A1-2
 1
-Pour le calcul des dépenses des rubriques «Biens, services et autres
-charges d'exploitation», ne sont pas prises en considération les rubriques
-suivantes:
+Pour le calcul des dépenses des rubriques «Biens, services et autres charges
+d'exploitation», ne sont pas prises en considération les rubriques suivantes:
 a) Chauffage (3120.000)
 b) Eclairage (3120.001)
 c) Eau (3120.002)
@@ -240,16 +229,14 @@ d) Impôts et contributions (3120.004)
 e) Taxes postales (3130.002)
 f)
 Assurances (3134.000)
-
+g) Locations de locaux (3160.100)
 5
 
 433.61
-g)
 h)
 i)
 j)
 
-Locations de locaux (3160.100)
 Amortissement immeubles (3300.001)
 Versements aux fonds (3510.001)
 Versements aux provisions (3511.007).
@@ -263,38 +250,48 @@ Adoption
 Elément touché
 
 22.01.2019
+04.03.2022
 
 Acte
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 01.01.2019
+01.02.2022
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2019
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2019_006
+2022_026
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 22.01.2019
+04.03.2022
 
 7
 
 2019_006
+2022_026

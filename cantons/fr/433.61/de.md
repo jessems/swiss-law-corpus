@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.61"
 title: "Reglement über das Finanz- und Rechnungswesen der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/32641/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/214676/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6693"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 433.61
 Reglement über das Finanz- und Rechnungswesen der
 Pädagogischen Hochschule Freiburg
-vom 22.01.2019 (Fassung in Kraft getreten am 01.01.2019)
+vom 22.01.2019 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung
 der Hochschulen und die Koordination im schweizerischen Hochschulbereich;
-gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule Freiburg (PHFG);
-gestützt auf das Gesetz vom 25. November 1994 über den Finanzhaushalt
-des Staates (FHG) und auf das entsprechende Ausführungsreglement vom
-12. März 1996;
+gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule
+Freiburg (PHFG);
+gestützt auf das Gesetz vom 25. November 1994 über den Finanzhaushalt des
+Staates (FHG) und auf das entsprechende Ausführungsreglement vom 12.
+März 1996;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -42,8 +43,9 @@ Befugnisse des Direktionsrats der HEP-PH FR (Art. 37 PHFG)
 Im Rahmen der ihm gesetzlich eingeräumten Befugnisse erfüllt der Direktionsrat der HEP-PH FR folgende Aufgaben:
 a) Er erlässt Zuständigkeitsregelungen für die Vertretung der Hochschule
 gegenüber Dritten.
-b) Er erarbeitet Richtlinien zur internen Verteilung der Zuständigkeiten
-an der HEP-PH FR, die von der Kommission der HEP-PH FR genehmigt werden müssen.
+b) Er erarbeitet Richtlinien zur internen Verteilung der Zuständigkeiten an
+der HEP-PH FR, die von der Kommission der HEP-PH FR genehmigt
+werden müssen.
 1
 
 433.61
@@ -53,8 +55,8 @@ e)
 f)
 g)
 
-Er erstellt die notwendigen Elemente zur Finanzplanung des Staats
-und zur Haushalts- und Rechnungsführung.
+Er erstellt die notwendigen Elemente zur Finanzplanung des Staats und
+zur Haushalts- und Rechnungsführung.
 Gegebenenfalls passt er die Ziele der Mehrjahresplanung entsprechend
 an.
 Er erlässt interne Regeln über die Mittelzuteilung.
@@ -64,12 +66,11 @@ Er erarbeitet ein internes Kontrollsystem (IKS) und wendet dieses an.
 Art. 3
 Mehrjahresplanung (Art. 30, 31, 35 und 37 PHFG)
 1
-Der Direktionsrat erarbeitet einen Vorschlag für die Mehrjahresplanung,
-die einen Zeitraum von fünf Jahren abdeckt. Diese Planung beinhaltet die
-allgemeinpolitischen und entwicklungsstrategischen Ziele der HEP-PH FR
-sowie pro Abteilung ein Programm, in dem Ziele und zu erreichende Prioritäten festgelegt werden. Sie muss zudem die benötigten Mittel aufführen,
-darunter die Personalausgaben und eine jährliche Schätzung der Kosten und
-Einnahmen.
+Der Direktionsrat erarbeitet einen Vorschlag für die Mehrjahresplanung, die
+einen Zeitraum von fünf Jahren abdeckt. Diese Planung beinhaltet die allgemeinpolitischen und entwicklungsstrategischen Ziele der HEP-PH FR sowie
+pro Abteilung ein Programm, in dem Ziele und zu erreichende Prioritäten
+festgelegt werden. Sie muss zudem die benötigten Mittel aufführen, darunter
+die Personalausgaben und eine jährliche Schätzung der Kosten und Einnahmen.
 2
 Dieser Vorschlag wird zusammen mit der Stellungnahme der Kommission
 der HEP-PH FR im Rahmen des Beschlusses über die Globalbudgets dem
@@ -79,16 +80,16 @@ Globalbudget (Art. 30, 31, 35, 37 und 43 PHFG)
 1
 Der Direktionsrat der HEP-PH FR erarbeitet, gestützt auf die Mehrjahresplanung, einen Vorschlag für das Globalbudget.
 2
-Die Kommission der HEP-PH FR genehmigt den Antrag für das Global budget zuhanden des Staatsrats.
+Die Kommission der HEP-PH FR genehmigt den Antrag für das Globalbudget zuhanden des Staatsrats.
 3
-Der Staatsrat verabschiedet alle fünf Jahre im Rahmen der Mehrjahrespla nung die jährlichen Globalbudgets, welche die HEP-PH FR für ihren
-Betrieb benötigt.
+Der Staatsrat verabschiedet alle fünf Jahre im Rahmen der Mehrjahresplanung die jährlichen Globalbudgets, welche die HEP-PH FR für ihren Betrieb
+benötigt.
 4
 Ändert der Grosse Rat oder der Staatsrat die der HEP-PH FR im Rahmen
-des Haushaltsverfahrens gewährten Finanzmittel, so werden die im Beschluss über die Globalbudgets formulierten Ziele entsprechend angepasst.
+des Haushaltsverfahrens gewährten Finanzmittel, so werden die im Beschluss
+über die Globalbudgets formulierten Ziele entsprechend angepasst.
 5
-Die Investitionsausgaben und -einnahmen sind nicht im Globalbudget inbegriffen. Sie werden im Rahmen der Finanzplanung des Staats Freiburg
-festgelegt.
+Die Investitionsausgaben und -einnahmen sind nicht im Globalbudget inbegriffen. Sie werden im Rahmen der Finanzplanung des Staats Freiburg festgelegt.
 Art. 5
 Budget (Art. 30, 31, 35, 37 und 43 PHFG)
 1
@@ -97,30 +98,28 @@ HEP-PH FR.
 2
 
 433.61
-2
-
 Die Kommission der HEP-PH FR genehmigt den Budgetvorschlag und
-leitet diesen anschliessend an die Direktion für Erziehung, Kultur und Sport
-(die Direktion) weiter.
+leitet diesen anschliessend an die Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) weiter.
 3
 Die Direktion legt den Budgetvorschlag dem Staatsrat zur Genehmigung
 vor.
 4
 Das Budget der HEP-PH FR für ein Kalenderjahr zeigt alle vorhersehbaren
-Ausgaben und Einnahmen des Rechnungsjahres und berücksichtigt die
-kantonale Gesetzgebung in diesem Bereich sowie die Budgetrichtlinien des
-Staats.
+Ausgaben und Einnahmen des Rechnungsjahres und berücksichtigt die kantonale Gesetzgebung in diesem Bereich sowie die Budgetrichtlinien des Staats.
+2
+
 Art. 6
 Dispositionsfreiheit (Art. 30, 31, 35, 37 und 43 PHFG)
 1
-Die HEP-PH FR verfügt im Rahmen der Gesetzgebung über das Staatspersonal und der Mehrjahresplanung der HEP-PH FR frei über das Globalbud get und das Budget.
+Die HEP-PH FR verfügt im Rahmen der Gesetzgebung über das Staatspersonal und der Mehrjahresplanung der HEP-PH FR frei über das Globalbudget
+und das Budget.
 2
 Die HEP-PH FR übermittelt der Finanzdirektion jedes Jahr vor dem Rechnungsabschluss einen hinreichend begründeten Antrag für alle Rubriken, bei
 denen eine Übertragung erfolgte.
 3
-Die HEP-PH FR ist im Rahmen der Führung mit Globalbudget ebenfalls
-befugt, vom Grundsatz der Spezifikation des Budgets abzuweichen, sofern
-sie die Rubriken «Personal» und «Sach- und übriger Betriebsaufwand» beachtet. Diese Abweichung gilt jedoch nicht für die Rubriken nach Anhang 1.
+Die HEP-PH FR ist im Rahmen der Führung mit Globalbudget ebenfalls befugt, vom Grundsatz der Spezifikation des Budgets abzuweichen, sofern sie
+die Rubriken «Personal» und «Sach- und übriger Betriebsaufwand» beachtet.
+Diese Abweichung gilt jedoch nicht für die Rubriken nach Anhang 1.
 Art. 7
 
 Information und Bericht zur Umsetzung der Ziele der Mehrjahresplanung
@@ -129,9 +128,9 @@ Der Direktionsrat der HEP-PH FR informiert die Direktion jährlich über
 den Umsetzungsstand der Mehrjahresplanung.
 2
 Am Ende jeder Legislaturperiode legt der Direktionsrat der HEP-PH FR
-dem Staatsrat einen Bericht über die Umsetzung der Ziele der Mehrjahres planung vor. Dieser Bericht wird der Kommission der HEP-PH FR zur Stellungnahme unterbreitet.
+dem Staatsrat einen Bericht über die Umsetzung der Ziele der Mehrjahresplanung vor. Dieser Bericht wird der Kommission der HEP-PH FR zur Stellungnahme unterbreitet.
 3
-Der Bericht legt dar, inwieweit die allgemeinpolitischen und entwick lungsstrategischen Ziele erfüllt und wie die Finanzmittel verwendet wurden.
+Der Bericht legt dar, inwieweit die allgemeinpolitischen und entwicklungsstrategischen Ziele erfüllt und wie die Finanzmittel verwendet wurden.
 Art. 8
 Rechnungsführung (Art. 44 PHFG; Art. 19 und 20 FHG)
 1
@@ -146,8 +145,8 @@ Die Gliederung richtet sich nach dem Kontenplan des Staates.
 Art. 9
 Finanzströme
 1
-Die Finanzströme zwischen der HEP-PH FR und dem Staat werden über
-ein Kontokorrent der Finanzverwaltung abgewickelt.
+Die Finanzströme zwischen der HEP-PH FR und dem Staat werden über ein
+Kontokorrent der Finanzverwaltung abgewickelt.
 Art. 10
 Andere Konten
 1
@@ -167,11 +166,13 @@ Externe Finanzquellen
 1
 Die HEP-PH FR verwaltet die aus externen Quellen stammenden Finanzmittel selber.
 2
-Beim Jahresabschluss kann der Direktionsrat der HEP-PH FR dem Staatsrat vorschlagen, einen Teil der allfälligen Ertragsüberschüsse aus den Tätigkeiten Forschung und Weiterbildung sowie Dienstleistungen für Dritte in
-einen Reservefonds für Forschung und Entwicklung zu übertragen.
+Beim Jahresabschluss kann der Direktionsrat der HEP-PH FR dem Staatsrat
+vorschlagen, einen Teil der allfälligen Ertragsüberschüsse aus den Tätigkeiten Forschung und Weiterbildung sowie Dienstleistungen für Dritte in einen
+Reservefonds für Forschung und Entwicklung zu übertragen.
 3
 Die übertragene Summe muss sich aus Finanzleistungen zusammensetzen,
-die aus Forschungsaufträgen und -projekten (Drittmittel) oder aus Dienstleistungen für Dritte oder Weiterbildungsleistungen stammen, deren finanzi elles Ergebnis besser als budgetiert ausfiel.
+die aus Forschungsaufträgen und -projekten (Drittmittel) oder aus Dienstleistungen für Dritte oder Weiterbildungsleistungen stammen, deren finanzielles
+Ergebnis besser als budgetiert ausfiel.
 4
 Dieser Reservefonds kann auch mit Spenden oder Vermächtnissen gespeist
 werden, die für diesen Zweck bestimmt oder nicht zweckgebunden sind.
@@ -179,13 +180,13 @@ werden, die für diesen Zweck bestimmt oder nicht zweckgebunden sind.
 Das Kapital und die Erträge dieses Fonds werden gemäss der in der Mehrjahresplanung festgelegten Strategie zur Finanzierung von Forschungs- und
 Entwicklungsprojekten sowie Dienstleistungen für Dritte verwendet.
 6
-Die den Fonds gutgeschriebenen Mittel dürfen 5 % der Bruttobetriebskosten der HEP-PH FR nicht übersteigen. Oberhalb dieser Grenze dürfen den
-Fonds keine Mittel mehr gutgeschrieben werden.
+Die den Fonds gutgeschriebenen Mittel dürfen 5 % der Bruttobetriebskosten
+der HEP-PH FR nicht übersteigen. Oberhalb dieser Grenze dürfen den Fonds
+keine Mittel mehr gutgeschrieben werden.
 7
 Die Verwaltung des Fonds wird vom Finanzinspektorat kontrolliert.
 8
-Die Einzelheiten für die Verwendung der Fondsmittel werden von der
-Kommission der HEP-PH FR in Richtlinien festgelegt.
+Die Einzelheiten für die Verwendung der Fondsmittel werden von der Kommission der HEP-PH FR in Richtlinien festgelegt.
 9
 Die HEP-PH FR führt ein aktuelles Verzeichnis aller Fonds, über die sie
 verfügt.
@@ -197,24 +198,21 @@ Revision
 1
 Die HEP-PH FR übermittelt dem Finanzinspektorat diejenigen Informationen und Unterlagen, die für dessen Aufgabenerfüllung notwendig sind.
 2
-Weiter kann das Finanzinspektorat jederzeit Zugang zu den Verwaltungsunterlagen der HEP-PH FR und weiteren Informationen verlangen, die zur
-Erfüllung seiner Überwachungs- und Kontrolltätigkeit notwendig sind.
+Weiter kann das Finanzinspektorat jederzeit Zugang zu den Verwaltungsunterlagen der HEP-PH FR und weiteren Informationen verlangen, die zur Erfüllung seiner Überwachungs- und Kontrolltätigkeit notwendig sind.
 3
 Wenn der Staatsrat anstelle des Finanzinspektorats eine externe Revisionsstelle hinzuzieht, gelten für diese Revisionsstelle die gleichen Grundsätze.
 Art. 14
 Anwendung
 1
-Die Anwendung dieses Reglements erfolgt schrittweise in Übereinstim mung mit der Finanzverwaltung.
+Die Anwendung dieses Reglements erfolgt schrittweise in Übereinstimmung mit der Finanzverwaltung.
 A1
 
-ANHANG 1 – Nicht berücksichtigte Budgetrubriken
-(Art. 6 Abs. 3)
+ANHANG 1 – Nicht berücksichtigte Budgetrubriken (Art. 6 Abs. 3)
 
 Art. A1-1
 1
 Bei der Berechnung des Personalaufwands wird die finanzielle Differenz
-zwischen dem budgetierten Indexierungssatz und dem angewandten Indexierungssatz nicht berücksichtigt. Ebenso werden folgende Rubriken nicht
-miteinbezogen:
+zwischen dem budgetierten Indexierungssatz und dem angewandten Indexierungssatz nicht berücksichtigt. Ebenso werden folgende Rubriken nicht miteinbezogen:
 a) Gehälter für die Wiedereingliederung Invalider (3010.126)
 b) Gehälter für die Integration von beschäftigungslosen Jugendlichen
 (3010.139)
@@ -232,14 +230,13 @@ e) Posttaxen (3130.002)
 f)
 Versicherungen (3134.000)
 g) Miete von Räumen (3160.100)
+h) Abschreibungen auf Gebäuden (3300.001)
 5
 
 433.61
-h)
 i)
 j)
 
-Abschreibungen auf Gebäuden (3300.001)
 Einlagen in Fonds (3510.001)
 Einlagen in die Rückstellungen (3511.007).
 
@@ -249,29 +246,39 @@ Einlagen in die Rückstellungen (3511.007).
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 22.01.2019
+04.03.2022
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2019
 2019_006
+01.02.2022
+2022_026
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
 
 Beschluss
 22.01.2019
+04.03.2022
 
 7
 
 Inkrafttreten Quelle (ASF seit 2002)
 01.01.2019
 2019_006
+01.02.2022
+2022_026
