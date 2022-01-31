@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.5.15"
 title: "Beschluss über den Fonds Jean Tinguely–Niki de Saint Phalle"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.15/versions/5243/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.15/versions/7320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5387"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant le Fonds Jean Tinguely–Niki de Saint Phalle
 
-du 27.11.2001 (version entrée en vigueur le 01.01.2003)
+du 27.11.2001 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -50,7 +50,7 @@ Arrête:
 
 ###### Art. 3 Utilisation
 
-<sup>1</sup> Le directeur ou la directrice du Musée d'art et d'histoire, en accord avec la Direction de l'instruction publique, de la culture et du sport, décide de l'utilisation du Fonds.
+<sup>1</sup> Le directeur ou la directrice du Musée d'art et d'histoire, en accord avec la Direction de la formation et des affaires culturelles, décide de l'utilisation du Fonds.
 
 ###### Art. 4 Administration et contrôle
 
@@ -77,6 +77,7 @@ BL/AGS 2001 f 628 / d 639
 | 27.11.2001 | Acte | acte de base | 01.01.2002 | BL/AGS 2001 f 628 / d 639 |
 | 14.11.2002 | Art. 4 | modifié | 01.01.2003 | 2002_120 |
 | 04.02.2003 | Art. 3 | modifié | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 3 al. 1 | modifié | 01.02.2022 | 2022_026 |
 
 # Tableau des modifications – Par article
 
@@ -84,4 +85,5 @@ BL/AGS 2001 f 628 / d 639
 |---|---|---|---|---|
 | Acte | acte de base | 27.11.2001 | 01.01.2002 | BL/AGS 2001 f 628 / d 639 |
 | Art. 3 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 3 al. 1 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "481.5.15"
 title: "Beschluss über den Fonds Jean Tinguely–Niki de Saint Phalle"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.15/versions/5243/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/481.5.15/versions/7320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5387"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über den Fonds Jean Tinguely–Niki de Saint Phalle
 
-vom 27.11.2001 (Fassung in Kraft getreten am 01.01.2003)
+vom 27.11.2001 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -50,7 +50,7 @@ beschliesst:
 
 ###### Art. 3 Verwendung
 
-<sup>1</sup> Die Direktorin oder der Direktor des Museums für Kunst und Geschichte entscheidet im Einvernehmen mit der Direktion für Erziehung, Kultur und Sport über die Verwendung des Fonds.
+<sup>1</sup> Die Direktorin oder der Direktor des Museums für Kunst und Geschichte entscheidet im Einvernehmen mit der Direktion für Bildung und kulturelle Angelegenheiten über die Verwendung des Fonds.
 
 ###### Art. 4 Verwaltung und Kontrolle
 
@@ -77,6 +77,7 @@ BL/AGS 2001 f 628 / d 639
 | 27.11.2001 | Erlass | Grunderlass | 01.01.2002 | BL/AGS 2001 f 628 / d 639 |
 | 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
 | 04.02.2003 | Art. 3 | geändert | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -84,4 +85,5 @@ BL/AGS 2001 f 628 / d 639
 |---|---|---|---|---|
 | Erlass | Grunderlass | 27.11.2001 | 01.01.2002 | BL/AGS 2001 f 628 / d 639 |
 | Art. 3 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 3 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
