@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "551.12"
 title: "Verordnung über den kantonalen Rat für Prävention und Sicherheit"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.12/versions/5262/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/551.12/versions/7331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6348"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance instituant un Conseil cantonal de prévention et de sécurité
 
-du 04.05.2009 (version entrée en vigueur le 01.01.2012)
+du 04.05.2009 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -37,7 +37,7 @@ Arrête:
 
 <sup>1</sup> Il est institué un Conseil cantonal de prévention et de sécurité (ci-après: le Conseil).
 
-<sup>2</sup> Le Conseil est rattaché administrativement à la Direction de la sécurité et de la justice.
+<sup>2</sup> Le Conseil est rattaché administrativement à la Direction de la sécurité, de la justice et du sport.
 
 ###### Art. 2 Tâches
 
@@ -52,7 +52,7 @@ Arrête:
 
 <sup>1</sup> Le Conseil est composé des membres suivants:
 
-- a) le Directeur ou la Directrice de la sécurité et de la justice, qui en assure la présidence;
+- a) le Directeur ou la Directrice de la sécurité, de la justice et du sport, qui en assure la présidence;
 - b) un préfet;
 - c) le ou la procureur-e général-e;
 - d) le commandant ou la commandante de la Police cantonale;
@@ -68,7 +68,7 @@ Arrête:
 
 <sup>4</sup> Les membres du Conseil sont nommés par le Conseil d'Etat. Le Conseil désigne son vice-président ou sa vice-présidente.
 
-<sup>5</sup> Le secrétariat du Conseil est assumé par la Direction de la sécurité et de la justice.
+<sup>5</sup> Le secrétariat du Conseil est assumé par la Direction de la sécurité, de la justice et du sport.
 
 ###### Art. 4 Attributions
 
@@ -105,11 +105,17 @@ Arrête:
 | 04.05.2009 | Acte | acte de base | 01.07.2009 | 2009_047 |
 | 16.11.2010 | Art. 6 | modifié | 01.01.2012 | 2010_127 |
 | 22.11.2011 | Art. 3 | modifié | 01.01.2012 | 2011_124 |
+| 11.03.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 3 al. 1, a) | modifié | 01.02.2022 | 2022_030 |
+| 11.03.2022 | Art. 3 al. 5 | modifié | 01.02.2022 | 2022_030 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.05.2009 | 01.07.2009 | 2009_047 |
+| Art. 1 al. 2 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 3 | modifié | 22.11.2011 | 01.01.2012 | 2011_124 |
+| Art. 3 al. 1, a) | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
+| Art. 3 al. 5 | modifié | 11.03.2022 | 01.02.2022 | 2022_030 |
 | Art. 6 | modifié | 16.11.2010 | 01.01.2012 | 2010_127 |
