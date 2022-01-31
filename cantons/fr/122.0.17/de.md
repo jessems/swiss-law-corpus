@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.17"
 title: "Verordnung über die Staatsratssitzungen"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/6706/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.17/versions/7119/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4836"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Staatsratssitzungen
 
 (SRSVV)
 
-vom 08.04.2014 (Fassung in Kraft getreten am 01.01.2021)
+vom 08.04.2014 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -98,10 +98,10 @@ beschliesst:
 <sup>2</sup> Ständige Delegationen sind:
 
 - a) die Delegation für das Wirtschafts- und Finanzwesen;
-- b) die Delegation für öffentliche Bauten und Umweltschutz;
+- b) …
 - c) die Delegation für das Personalwesen;
-- d) die Delegation für das Gesundheits- und Sozialwesen;
-- e) die Delegation für die territorialen Strukturen;
+- d) die Delegation für das Gesundheitswesen;
+- e) die Delegation für die Agglomerationen und die territorialen Strukturen;
 - f) die Delegation für die Digitalisierung und die Informationssysteme.
 
 ###### Art. 8 Befristete Delegationen
@@ -393,10 +393,18 @@ beschliesst:
 |---|---|---|---|---|
 | 08.04.2014 | Erlass | Grunderlass | 08.04.2014 | 2014_042 |
 | 14.12.2020 | Art. 7 Abs. 2, f) | eingefügt | 01.01.2021 | 2020_185 |
+| 31.01.2022 | Art. 7 Abs. 2, b) | aufgehoben | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 7 Abs. 2, c) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 7 Abs. 2, d) | geändert | 01.02.2022 | 2022_009 |
+| 31.01.2022 | Art. 7 Abs. 2, e) | geändert | 01.02.2022 | 2022_009 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 08.04.2014 | 08.04.2014 | 2014_042 |
+| Art. 7 Abs. 2, b) | aufgehoben | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 7 Abs. 2, c) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 7 Abs. 2, d) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
+| Art. 7 Abs. 2, e) | geändert | 31.01.2022 | 01.02.2022 | 2022_009 |
 | Art. 7 Abs. 2, f) | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
