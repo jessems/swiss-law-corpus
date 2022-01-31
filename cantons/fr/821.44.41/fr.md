@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.44.41"
 title: "Verordnung über die Verwendung des Fonds für die Bekämpfung der Drogenabhängigkeit"
 lang: "fr"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.41/versions/5526/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.41/versions/7420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6573"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur l'utilisation du fonds pour la lutte contre les toxicomanies
 
-du 22.06.2015 (version entrée en vigueur le 01.07.2015)
+du 22.06.2015 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 ###### Art. 5 Compétence
 
-<sup>1</sup> La Direction de la sécurité et de la justice (ci-après: la Direction), après avoir pris l'avis de la ou des Directions concernées par la demande adressée au fonds, décide de l'affectation des montants disponibles pour les demandes d'octroi jusqu'à 50'000 francs.
+<sup>1</sup> La Direction de la sécurité, de la justice et du sport (ci-après: la Direction), après avoir pris l'avis de la ou des Directions concernées par la demande adressée au fonds, décide de l'affectation des montants disponibles pour les demandes d'octroi jusqu'à 50'000 francs.
 
 <sup>2</sup> La Direction soumet au Conseil d'Etat, pour décision, les demandes d'octroi de subvention d'un montant supérieur à 50'000 francs. Toutefois, lorsque la demande d'aide financière est complémentaire à d'autres aides de l'Etat octroyées pour le même projet, le montant déterminant pour la compétence d'octroi correspond à l'addition de l'ensemble des aides octroyées et demandées.
 
@@ -98,9 +98,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 22.06.2015 | Acte | acte de base | 01.07.2015 | 2015_058 |
+| 01.04.2022 | Art. 5 al. 1 | modifié | 01.02.2022 | 2022_045 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 22.06.2015 | 01.07.2015 | 2015_058 |
+| Art. 5 al. 1 | modifié | 01.04.2022 | 01.02.2022 | 2022_045 |

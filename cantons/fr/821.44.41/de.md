@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.44.41"
 title: "Verordnung über die Verwendung des Fonds für die Bekämpfung der Drogenabhängigkeit"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.41/versions/5526/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.41/versions/7420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6573"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verwendung des Fonds für die Bekämpfung der Drogenabhängigkeit
 
-vom 22.06.2015 (Fassung in Kraft getreten am 01.07.2015)
+vom 22.06.2015 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 5 Zuständigkeit
 
-<sup>1</sup> Die Sicherheits- und Justizdirektion (die Direktion) entscheidet über die Verwendung der vorhandenen Mittel für Gesuche um Beiträge bis zu 50'000 Franken, nachdem sie die Meinung der Direktionen eingeholt hat, die vom Antrag an den Fonds betroffen sind.
+<sup>1</sup> Die Sicherheits-, Justiz- und Sportdirektion (die Direktion) entscheidet über die Verwendung der vorhandenen Mittel für Gesuche um Beiträge bis zu 50'000 Franken, nachdem sie die Meinung der Direktionen eingeholt hat, die vom Antrag an den Fonds betroffen sind.
 
 <sup>2</sup> Die Direktion legt dem Staatsrat Gesuche um Subventionsbeiträge in der Höhe von mehr als 50'000 Franken zum Entscheid vor. Wenn die Finanzhilfe weitere Hilfen des Staates für dasselbe Projekt ergänzt, ist für die Zuständigkeit für die Gewährung die Summe aller verlangten und gewährten Mittel massgebend.
 
@@ -98,9 +98,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.06.2015 | Erlass | Grunderlass | 01.07.2015 | 2015_058 |
+| 01.04.2022 | Art. 5 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.06.2015 | 01.07.2015 | 2015_058 |
+| Art. 5 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
