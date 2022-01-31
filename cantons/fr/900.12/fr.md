@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.12"
 title: "Reglement über den Wirtschaftsförderungs-Fonds"
 lang: "fr"
-version: "2008-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.12/versions/5658/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.12/versions/7455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6315"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement relatif au Fonds institué par la loi sur la promotion économique
 
-du 10.06.2008 (version entrée en vigueur le 01.07.2008)
+du 10.06.2008 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -57,7 +57,7 @@ Arrête:
 
 <sup>2</sup> La Promotion économique tient un contrôle permanent des engagements pris.
 
-<sup>3</sup> A la fin de chaque année, elle adresse à la Direction de l'économie et de l'emploi et à l'Administration des finances un état des engagements financiers.
+<sup>3</sup> A la fin de chaque année, elle adresse à la Direction de l'économie, de l'emploi et de la formation professionnelle et à l'Administration des finances un état des engagements financiers.
 
 ###### Art. 6 Gestion
 
@@ -67,7 +67,7 @@ Arrête:
 
 ###### Art. 7 Surveillance
 
-<sup>1</sup> La surveillance de la gestion du Fonds est exercée par la Direction de l'économie et de l'emploi.
+<sup>1</sup> La surveillance de la gestion du Fonds est exercée par la Direction de l'économie, de l'emploi et de la formation professionnelle.
 
 <sup>2</sup> L'Inspection des finances procède chaque année au contrôle du Fonds.
 
@@ -82,9 +82,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 10.06.2008 | Acte | acte de base | 01.07.2008 | 2008_061 |
+| 08.04.2022 | Art. 5 al. 3 | modifié | 01.02.2022 | 2022_046 |
+| 08.04.2022 | Art. 7 al. 1 | modifié | 01.02.2022 | 2022_046 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.06.2008 | 01.07.2008 | 2008_061 |
+| Art. 5 al. 3 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
+| Art. 7 al. 1 | modifié | 08.04.2022 | 01.02.2022 | 2022_046 |
