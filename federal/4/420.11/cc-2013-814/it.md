@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Ordinanza del 29 novembre 2013 relativa alla legge federale sulla promozione della ricerca e dell'innovazione (Ordinanza sulla promozione della ricerca e dell'innovazione, O-LPRI)"
 short: "O-LPRI"
 lang: "it"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2013-814-20210415-it-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20220201/it/xml/fedlex-data-admin-ch-eli-cc-2013-814-20220201-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla legge federale sulla promozione della ricerca <br>e d
 
 (Ordinanza sulla promozione della ricerca e dell’innovazione, O-LPRI)
 
-del 29 novembre 2013 (Stato 15 aprile 2021)
+del 29 novembre 2013 (Stato 1° febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -580,7 +580,7 @@ I sussidi permettono ai servizi svizzeri interessati, nell’ambito di un’isti
 - b. integrarsi nei progetti di grande importanza per la futura politica svizzera nel settore della ricerca e dell’innovazione, per la piazza scientifica svizzera o per la presenza del settore scientifico svizzero all’estero;
 - c. utilizzare le infrastrutture di organizzazioni scientifiche internazionali.
 
-<sup>2</sup> Sono fatti salvi i trattati internazionali e le disposizioni di diritto speciale, in particolare quelle relative alla partecipazione ai programmi quadro di ricerca dell’Unione europea.
+<sup>2</sup> Sono fatti salvi i trattati internazionali e le disposizioni di diritto speciale, in particolare quelle relative alla partecipazione ai programmi quadro di ricerca dell’Unione europea e alle attività nazionali nel settore spaziale.[^31]
 
 ###### Art. 46 Condizioni e calcolo dei sussidi
 
@@ -619,7 +619,7 @@ La SEFRI consulta altri uffici o organi di ricerca che potrebbero essere interes
 
 <sup>4</sup> I sussidi possono essere concessi tramite decisioni o nell’ambito di contratti.
 
-###### Art. 50[^31] Informazione e consulenza
+###### Art. 50[^32] Informazione e consulenza
 
 La SEFRI può informare gli organi di ricerca, le organizzazioni e le imprese con sede in Svizzera sulle attività sostenute dalla Confederazione riguardanti programmi e progetti internazionali e fornire loro consulenza per l’elaborazione e la presentazione delle domande.
 
@@ -641,7 +641,7 @@ La SEFRI può informare gli organi di ricerca, le organizzazioni e le imprese co
 
 <sup>1</sup> La SEFRI designa per i Paesi o le regioni prioritari dei comitati direttivi nazionali. I comitati stabiliscono, se del caso d’intesa con la leading house competente di cui al capoverso 2, l’orientamento del programma di cooperazione dal punto di vista nazionale.
 
-<sup>2</sup> La SEFRI può designare quale leading house per i singoli Paesi o regioni prioritari un centro di ricerca universitario svizzero incaricato del coordinamento e dell’attuazione del programma di cooperazione. A tal fine, consulta preventivamente la Conferenza dei rettori delle università svizzere.[^32] Se per un Paese prioritario o una regione prioritaria non è stata designata una leading house, la SEFRI adotta le misure e le decisioni del caso.
+<sup>2</sup> La SEFRI può designare quale leading house per i singoli Paesi o regioni prioritari un centro di ricerca universitario svizzero incaricato del coordinamento e dell’attuazione del programma di cooperazione. A tal fine, consulta preventivamente la Conferenza dei rettori delle università svizzere.[^33] Se per un Paese prioritario o una regione prioritaria non è stata designata una leading house, la SEFRI adotta le misure e le decisioni del caso.
 
 <sup>3</sup> Il FNS è responsabile su incarico della SEFRI della messa a concorso dei progetti di ricerca comuni nell’ambito della cooperazione scientifica bilaterale e della valutazione dei progetti e decide quali progetti ammettere alla selezione finale secondo i criteri del proprio regolamento sui sussidi.
 
@@ -673,7 +673,7 @@ La SEFRI elabora per il Consiglio federale, periodicamente o all’occorrenza, u
 - b. gli sviluppi nello spazio della ricerca e dell’innovazione europeo ed extraeuropeo;
 - c. i provvedimenti di cui all’articolo 29 LPRI adottati nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
 
-<sup>2</sup> Coordina tale attività con i servizi competenti per la politica estera del Dipartimento federale degli affari esteri e con altri servizi federali interessati e consulta il FNS e Innosuisse, segnatamente riguardo ai compiti loro delegati secondo gli articoli 30 LPRI e 3 capoverso 3 LASPI.[^33]
+<sup>2</sup> Coordina tale attività con i servizi competenti per la politica estera del Dipartimento federale degli affari esteri e con altri servizi federali interessati e consulta il FNS e Innosuisse, segnatamente riguardo ai compiti loro delegati secondo gli articoli 30 LPRI e 3 capoverso 3 LASPI.[^34]
 
 <sup>3</sup> Il Consiglio federale prende atto del rapporto di cui al capoverso 1 e decide in merito ai provvedimenti di coordinamento necessari.
 
@@ -690,7 +690,7 @@ La SEFRI elabora per il Consiglio federale, periodicamente o all’occorrenza, u
 
 <sup>2</sup> Consulta a tale proposito gli organi di ricerca, i servizi federali interessati e, all’occorrenza, il CSS e garantisce le necessarie perizie scientifiche.
 
-<sup>3</sup> Garantisce inoltre che in presenza di legami diretti con i settori particolarmente onerosi secondo la legge federale del 30 settembre 2011[^34] sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione materiale fra la pianificazione della politica in materia di ricerca e innovazione secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.[^35]
+<sup>3</sup> Garantisce inoltre che in presenza di legami diretti con i settori particolarmente onerosi secondo la legge federale del 30 settembre 2011[^35] sulla promozione e sul coordinamento del settore universitario svizzero (LPSU) vi sia un’armonizzazione materiale fra la pianificazione della politica in materia di ricerca e innovazione secondo la LPRI e il coordinamento della politica universitaria secondo la LPSU.[^36]
 
 <sup>4</sup> Il Consiglio federale prende atto del rapporto e decide i provvedimenti di coordinamento necessari.
 
@@ -746,7 +746,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 <sup>1</sup> Nell’ambito della procedura di domanda gli organi di promozione chiedono informazioni sul contributo dei progetti allo sviluppo sostenibile.
 
-<sup>2</sup> Conformemente all’obbligo di rapporto di cui all’articolo 52 LPRI le istituzioni di promozione della ricerca e l’Amministrazione federale, così come Innosuisse nel suo rapporto di gestione secondo l’articolo 7 capoverso 1 lettera o LASPI, illustrano in che modo hanno rispettato gli obiettivi della Confederazione per uno sviluppo sostenibile della società, dell’economia e dell’ambiente nell’ambito della loro attività di promozione.[^36]
+<sup>2</sup> Conformemente all’obbligo di rapporto di cui all’articolo 52 LPRI le istituzioni di promozione della ricerca e l’Amministrazione federale, così come Innosuisse nel suo rapporto di gestione secondo l’articolo 7 capoverso 1 lettera o LASPI, illustrano in che modo hanno rispettato gli obiettivi della Confederazione per uno sviluppo sostenibile della società, dell’economia e dell’ambiente nell’ambito della loro attività di promozione.[^37]
 
 # Capitolo 8: Consiglio svizzero della scienza
 
@@ -754,7 +754,7 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 ###### Art. 61
 
-<sup>1</sup> Il Consiglio svizzero della scienza (CSS) è una commissione consultiva permanente secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^37] sull’organizzazione del Governo e dell’Amministrazione. È aggregato amministrativamente al DEFR.
+<sup>1</sup> Il Consiglio svizzero della scienza (CSS) è una commissione consultiva permanente secondo l’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^38] sull’organizzazione del Governo e dell’Amministrazione. È aggregato amministrativamente al DEFR.
 
 <sup>2</sup> Dispone di una segreteria propria.
 
@@ -764,25 +764,25 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 
 ###### Art. 62 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 10 giugno 1985[^38] sulla promozione della ricerca e dell’innovazione è abrogata.
+<sup>1</sup> L’ordinanza del 10 giugno 1985[^39] sulla promozione della ricerca e dell’innovazione è abrogata.
 
 <sup>2</sup> Le seguenti ordinanze sono modificate come segue:
 
-...[^39]
+...[^40]
 
 ###### Art. 63 Disposizioni transitorie
 
-<sup>1</sup> Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 della LPSU[^40] e al massimo fino al 31 dicembre 2016, per la concessione dei sussidi overhead di Innosuisse e per i dettagli relativi al calcolo dei sussidi valgono l’articolo 10*s* capoversi 6 e 7 con allegato dell’ordinanza del 10 giugno 1985[^41] sulla promozione della ricerca e dell’innovazione e la relativa disposizione transitoria del 24 novembre 2010.
+<sup>1</sup> Fino all’entrata in vigore delle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 della LPSU[^41] e al massimo fino al 31 dicembre 2016, per la concessione dei sussidi overhead di Innosuisse e per i dettagli relativi al calcolo dei sussidi valgono l’articolo 10*s* capoversi 6 e 7 con allegato dell’ordinanza del 10 giugno 1985[^42] sulla promozione della ricerca e dell’innovazione e la relativa disposizione transitoria del 24 novembre 2010.
 
 <sup>2</sup> Fino all’entrata in vigore dei capitoli 1–5 della LPSU il tenore dell’articolo 52 capoverso 2 secondo periodo è il seguente:
 
-...[^42]
+...[^43]
 
 ###### Art. 64 Entrata in vigore
 
 <sup>1</sup> Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° gennaio 2014.
 
-<sup>2</sup> L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5 LPSU[^43].
+<sup>2</sup> L’articolo 55 capoverso 3 entra in vigore contemporaneamente ai capitoli 1–5 LPSU[^44].
 
 <sup>3</sup> Gli articoli 37 e 38 entrano in vigore contemporaneamente alle disposizioni sul finanziamento e i sussidi federali secondo i capitoli 7 e 8 LPSU, ma non oltre il 1° gennaio 2017.
 
@@ -816,16 +816,17 @@ Gli organi della ricerca informano nei loro programmi pluriennali sulle attivit�
 [^28]: RS 235.1
 [^29]: RS 172.010
 [^30]: Abrogato dal n. I dell’O del 15 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 6607
-[^31]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^32]: In vigore dal 1° gen. 2015.
-[^33]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^34]: RS 414.20
-[^35]: In vigore dal 1° gen. 2015.
-[^36]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
-[^37]: RS 172.010.1
-[^38]: [RU 1985 775, 1996 1807, 2000 187 art. 21 n. 3 1861, 2004 4263 4871, 2008 683 4617 5747 all. n. 8, 2010 5461, 2012 3631 n. I 8, 2013 2641]
-[^39]: Le mod. possono essere consultate alla RU 2013 4593.
-[^40]: RS 414.20
-[^41]: RU 2010 5461
-[^42]: Testoinserito nel disp. menzionata al 31 dic. 2014.
-[^43]: RS 414.20
+[^31]: Nuovo testo giusta l’art. 20 dell’O del 17 dic. 2021 sulla promozione delle attività nazionali nel settore spaziale, in vigore dal 1° feb. 2022 (RU 2021 929).
+[^32]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^33]: In vigore dal 1° gen. 2015.
+[^34]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^35]: RS 414.20
+[^36]: In vigore dal 1° gen. 2015.
+[^37]: Nuovo testo giusta il n. I dell’O del 15 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6607).
+[^38]: RS 172.010.1
+[^39]: [RU 1985 775, 1996 1807, 2000 187 art. 21 n. 3 1861, 2004 4263 4871, 2008 683 4617 5747 all. n. 8, 2010 5461, 2012 3631 n. I 8, 2013 2641]
+[^40]: Le mod. possono essere consultate alla RU 2013 4593.
+[^41]: RS 414.20
+[^42]: RU 2010 5461
+[^43]: Testoinserito nel disp. menzionata al 31 dic. 2014.
+[^44]: RS 414.20
