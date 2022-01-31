@@ -3,83 +3,68 @@ jurisdiction: "FR"
 number: "810.25"
 title: "Verordnung zur Annahme der Teilrevision der Abfallplanung (Kapitel «Deponien des Typs B»)"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/32553/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.25/versions/7398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6668"
-format: "pdf"
+format: "lexwork"
 ---
 
 810.25
-Verordnung zur Annahme der Teilrevision der
-Abfallplanung (Kapitel «Deponien des Typs B»)
-vom 09.10.2017 (Fassung in Kraft getreten am 01.10.2017)
+
+Verordnung zur Annahme der Teilrevision der Abfallplanung (Kapitel «Deponien des Typs B»)
+
+vom 09.10.2017 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz;
-gestützt auf die Verordnung vom 4. Dezember 2015 über die Vermeidung
-und die Entsorgung von Abfällen (VVEA);
+
+gestützt auf die Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen (VVEA);
+
 gestützt auf das Gesetz vom 13. November 1996 über die Abfallbewirtschaftung und das dazugehörige Reglement vom 20. Januar 1998;
+
 gestützt auf den Beschluss vom 19. April 1994 zur Genehmigung der kantonalen Abfallplanung;
-gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008 und
-das dazugehörige Ausführungsreglement vom 1. Dezember 2009;
+
+gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008 und das dazugehörige Ausführungsreglement vom 1. Dezember 2009;
+
 in Erwägung:
-Das Kapitel «Deponien des Typs B» (früher als «Inertstoffdeponien ID» bezeichnet) der kantonalen Abfallplanung (ABP) ist mehrmals angepasst worden, letztmalig im Jahre 2009. Angesichts der Entwicklung der städtischen
-und stadtnahen Regionen des Kantons Freiburg im Laufe der letzten Jahre
-und angesichts der grossen interkantonalen Abfallströme erweist sich eine
-neue Anpassung des ABP als notwendig, um weiterhin ausreichende Lagerungskapazitäten in den Deponien des Typs B garantieren zu können.
+
+Das Kapitel «Deponien des Typs B» (früher als «Inertstoffdeponien ID» bezeichnet) der kantonalen Abfallplanung (ABP) ist mehrmals angepasst worden, letztmalig im Jahre 2009. Angesichts der Entwicklung der städtischen und stadtnahen Regionen des Kantons Freiburg im Laufe der letzten Jahre und angesichts der grossen interkantonalen Abfallströme erweist sich eine neue Anpassung des ABP als notwendig, um weiterhin ausreichende Lagerungskapazitäten in den Deponien des Typs B garantieren zu können.
+
 Auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
-Art. 1
-1
-Die Teilrevision der kantonalen Abfallplanung, Kapitel «Deponien des
-Typs B», wird angenommen.
-Art. 2
-1
-Die Raumplanungs-, Umwelt- und Baudirektion wird mit dem Vollzug die ser Verordnung beauftragt.
-1
 
-810.25
-Art. 3
-1
-Gemäss Artikel 4 Abs. 4 VVEA werden die Änderung der Abfallplanung
-und die Pläne dem Bundesamt für Umwelt übermittelt.
-Art. 4
-1
-Diese Verordnung wird rückwirkend auf 1. Oktober 2017 in Kraft gesetzt.
-2
-Sie wird aufgrund des Interesses für die Öffentlichkeit in der Amtlichen
-Sammlung des Kantons Freiburg veröffentlicht.
+###### Art. 1
 
-2
+<sup>1</sup> Die Teilrevision der kantonalen Abfallplanung, Kapitel «Deponien des Typs B», wird angenommen.
 
-810.25
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-09.10.2017
+###### Art. 2
 
-Berührtes Element
-Erlass
+<sup>1</sup> Die Direkion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt wird mit dem Vollzug dieser Verordnung beauftragt.
 
-Änderungstyp
-Grunderlass
+###### Art. 3
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.10.2017
+<sup>1</sup> Gemäss Artikel 4 Abs. 4 VVEA werden die Änderung der Abfallplanung und die Pläne dem Bundesamt für Umwelt übermittelt.
+
+###### Art. 4
+
+<sup>1</sup> Diese Verordnung wird rückwirkend auf 1. Oktober 2017 in Kraft gesetzt.
+
+<sup>2</sup> Sie wird aufgrund des Interesses für die Öffentlichkeit in der Amtlichen Sammlung des Kantons Freiburg veröffentlicht.
+
 2017_081
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 09.10.2017 | Erlass | Grunderlass | 01.10.2017 | 2017_081 |
+| 01.04.2022 | Art. 2 Abs. 1 | geändert | 01.02.2022 | 2022_045 |
 
-Beschluss
-09.10.2017
+# Änderungstabelle – Nach Artikel
 
-3
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.10.2017
-2017_081
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 09.10.2017 | 01.10.2017 | 2017_081 |
+| Art. 2 Abs. 1 | geändert | 01.04.2022 | 01.02.2022 | 2022_045 |
