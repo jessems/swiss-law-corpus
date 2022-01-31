@@ -3,186 +3,94 @@ jurisdiction: "FR"
 number: "482.42"
 title: "Beschluss über die Kommission für das Verzeichnis der Kunstdenkmäler"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22089/de"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.42/versions/7323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5039"
-format: "pdf"
+format: "lexwork"
 ---
 
 482.42
-Beschluss über die Kommission für das Verzeichnis der
-Kunstdenkmäler
-vom 20.12.1983 (Fassung in Kraft getreten am 01.01.2003)
+
+Beschluss über die Kommission für das Verzeichnis der Kunstdenkmäler
+
+vom 20.12.1983 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
+
 auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
 
 beschliesst:
-Art. 1
-1
-Es wird eine Kommission für das Verzeichnis der Kunstdenkmäler (im folgenden: die Kommission) eingesetzt.
-2
-Die Kommission ist der Direktion für Erziehung, Kultur und Sport (die Direktion) administrativ zugewiesen.
-Art. 2
-1
-Die Kommission setzt sich aus fünf bis sieben Mitgliedern zusammen, dar unter ein Vertreter der Direktion, der Konservator der Kulturgüter und ein
-Vertreter der Gesellschaft für schweizerische Kunstgeschichte.
-2
-Der Präsident, der Vizepräsident und die andern Mitglieder werden durch
-den Staatsrat ernannt.
-3
-Der Redaktor des Verzeichnisses nimmt an den Sitzungen mit beratender
-Stimme teil. Der Kommission bleibt die Möglichkeit vorbehalten, ohne den
-Redaktor des Verzeichnisses zu verhandeln.
-4
-Der Redaktor des Verzeichnisses oder, im Falle seiner Abwesenheit, eine
-vom Präsidenten bezeichnete Person besorgt das Sekretariat der Kommission.
-Art. 3
-1
-Die Kommission hat folgende Befugnisse, in deren Ausübung sie der Direktion untersteht:
-a) sie schlägt das Programm für die Redaktion und die Veröffentlichung
-des Verzeichnisses vor;
-b) sie nimmt Stellung zu den diesbezüglichen Voranschlägen;
-1
 
-482.42
-c)
-d)
-e)
-f)
-g)
+###### Art. 1
 
-sie nimmt Stellung zur Auswahl des Redaktors;
-sie unterstützt und berät den Redaktor;
-sie überwacht die Redaktions- und Veröffentlichungsarbeiten, insbesondere ist sie um die Einhaltung des Programms besorgt;
-sie ist um die Koordination mit der Gesellschaft der schweizerischen
-Kunstgeschichte besorgt;
-sie kommt jeder anderen Aufgabe nach, die ihr von der Direktion in
-Bezug auf die Redaktion und die Veröffentlichung des Verzeichnisses
-übertragen wird.
+<sup>1</sup> Es wird eine Kommission für das Verzeichnis der Kunstdenkmäler (im folgenden: die Kommission) eingesetzt.
 
-Art. 4
-1
-Die Kommission tritt jährlich mindestens zweimal zusammen und sooft es
-dem Präsidenten als erforderlich erscheint. Sie muss ferner einberufen werden, wenn dies von zwei Mitgliedern verlangt wird.
-2
-Sie ist nur verhandlungsfähig, wenn die Mehrheit der Mitglieder anwesend
-ist.
-3
-Sie trifft ihre Entscheidungen mit der Mehrheit der stimmenden Mitglie der. Der Präsident ist stimmberechtigt; bei Stimmengleichheit gibt er den
-Ausschlag. Auf Verlangen eines Mitgliedes wird geheim abgestimmt.
-4
-Die Verhandlungen der Kommission werden protokolliert.
-Art. 5
-1
-Dieser Beschluss tritt am 1. Januar 1984 in Kraft.
-2
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
-aufzunehmen und im Sonderdruck herauszugeben.
+<sup>2</sup> Die Kommission ist der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) administrativ zugewiesen.
 
-2
+###### Art. 2
 
-482.42
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-20.12.1983
-17.08.1993
-17.08.1993
-17.08.1993
-17.08.1993
-04.02.2003
-04.02.2003
-04.02.2003
+<sup>1</sup> Die Kommission setzt sich aus fünf bis sieben Mitgliedern zusammen, darunter ein Vertreter der Direktion, der Konservator der Kulturgüter und ein Vertreter der Gesellschaft für schweizerische Kunstgeschichte.
 
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 2
-Art. 3
-Art. 1
-Art. 2
-Art. 3
+<sup>2</sup> Der Präsident, der Vizepräsident und die andern Mitglieder werden durch den Staatsrat ernannt.
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+<sup>3</sup> Der Redaktor des Verzeichnisses nimmt an den Sitzungen mit beratender Stimme teil. Der Kommission bleibt die Möglichkeit vorbehalten, ohne den Redaktor des Verzeichnisses zu verhandeln.
 
-Inkrafttreten
-01.01.1984
-01.09.1993
-01.09.1993
-01.09.1993
-01.09.1993
-01.01.2003
-01.01.2003
-01.01.2003
+<sup>4</sup> Der Redaktor des Verzeichnisses oder, im Falle seiner Abwesenheit, eine vom Präsidenten bezeichnete Person besorgt das Sekretariat der Kommission.
 
-Quelle (ASF seit 2002)
+###### Art. 3
+
+<sup>1</sup> Die Kommission hat folgende Befugnisse, in deren Ausübung sie der Direktion untersteht:
+
+- a) sie schlägt das Programm für die Redaktion und die Veröffentlichung des Verzeichnisses vor;
+- b) sie nimmt Stellung zu den diesbezüglichen Voranschlägen;
+- c) sie nimmt Stellung zur Auswahl des Redaktors;
+- d) sie unterstützt und berät den Redaktor;
+- e) sie überwacht die Redaktions- und Veröffentlichungsarbeiten, insbesondere ist sie um die Einhaltung des Programms besorgt;
+- f) sie ist um die Koordination mit der Gesellschaft der schweizerischen Kunstgeschichte besorgt;
+- g) sie kommt jeder anderen Aufgabe nach, die ihr von der Direktion in Bezug auf die Redaktion und die Veröffentlichung des Verzeichnisses übertragen wird.
+
+###### Art. 4
+
+<sup>1</sup> Die Kommission tritt jährlich mindestens zweimal zusammen und sooft es dem Präsidenten als erforderlich erscheint. Sie muss ferner einberufen werden, wenn dies von zwei Mitgliedern verlangt wird.
+
+<sup>2</sup> Sie ist nur verhandlungsfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+
+<sup>3</sup> Sie trifft ihre Entscheidungen mit der Mehrheit der stimmenden Mitglieder. Der Präsident ist stimmberechtigt; bei Stimmengleichheit gibt er den Ausschlag. Auf Verlangen eines Mitgliedes wird geheim abgestimmt.
+
+<sup>4</sup> Die Verhandlungen der Kommission werden protokolliert.
+
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 1984 in Kraft.
+
+<sup>2</sup> Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
 BL/AGS 1983 f 466 / d 472
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-2003_029
-2003_029
-2003_029
 
-Inkrafttreten
-01.01.1984
-01.09.1993
-01.09.1993
-01.01.2003
-01.09.1993
-01.01.2003
-01.09.1993
-01.01.2003
+# Änderungstabelle – Nach Beschlussdatum
 
-Quelle (ASF seit 2002)
-BL/AGS 1983 f 466 / d 472
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-2003_029
-BL/AGS 1993 f 373 / d 377
-2003_029
-BL/AGS 1993 f 373 / d 377
-2003_029
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 20.12.1983 | Erlass | Grunderlass | 01.01.1984 | BL/AGS 1983 f 466 / d 472 |
+| 17.08.1993 | Erlasstitel | geändert | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 17.08.1993 | Art. 1 | geändert | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 17.08.1993 | Art. 2 | geändert | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 17.08.1993 | Art. 3 | geändert | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 04.02.2003 | Art. 1 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 2 | geändert | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 3 | geändert | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 1 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-Erlasstitel
-Art. 1
-Art. 1
-Art. 2
-Art. 2
-Art. 3
-Art. 3
+# Änderungstabelle – Nach Artikel
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Beschluss
-20.12.1983
-17.08.1993
-17.08.1993
-04.02.2003
-17.08.1993
-04.02.2003
-17.08.1993
-04.02.2003
-
-3
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 20.12.1983 | 01.01.1984 | BL/AGS 1983 f 466 / d 472 |
+| Erlasstitel | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 1 | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 1 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 2 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 3 | geändert | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 3 | geändert | 04.02.2003 | 01.01.2003 | 2003_029 |

@@ -3,193 +3,94 @@ jurisdiction: "FR"
 number: "482.42"
 title: "Beschluss über die Kommission für das Verzeichnis der Kunstdenkmäler"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22089/fr"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/482.42/versions/7323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5039"
-format: "pdf"
+format: "lexwork"
 ---
 
 482.42
-Arrêté instituant une commission du recensement du
-patrimoine artistique
-du 20.12.1983 (version entrée en vigueur le 01.01.2003)
+
+Arrêté instituant une commission du recensement du patrimoine artistique
+
+du 20.12.1983 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
-Sur la proposition de la Direction de l'instruction publique et des affaires
-culturelles,
+
+Sur la proposition de la Direction de l'instruction publique et des affaires culturelles,
 
 Arrête:
-Art. 1
-1
-Il est institué une commission du recensement du patrimoine artistique (ciaprès: la Commission).
-2
-La Commission est rattachée administrativement à la Direction de l'ins truction publique, de la culture et du sport (ci-après: la Direction).
-Art. 2
-1
-La Commission est composée de cinq à sept membres, dont un représentant de la Direction, le conservateur des biens culturels et un représentant de
-la Société d'histoire de l'art en Suisse.
-2
-Le président, le vice-président et les autres membres sont nommés par le
-Conseil d'Etat.
-3
-Le rédacteur du recensement assiste aux séances avec voix consultative.
-Est réservée la faculté de la Commission de délibérer sans le rédacteur du
-recensement.
-4
-Le secrétariat de la Commission est assumé par le rédacteur du recense ment ou, en son absence, par une personne désignée par le président.
-Art. 3
-1
-La Commission a les attributions suivantes, qu'elle exerce sous l'autorité
-de la Direction:
-a) elle propose le programme de rédaction et de publication du recense ment;
-b) elle donne son avis sur les projets de budget y relatifs;
-1
 
-482.42
-c)
-d)
-e)
-f)
-g)
+###### Art. 1
 
-elle donne son avis sur le choix du rédacteur;
-elle aide et conseille le rédacteur;
-elle surveille les travaux de rédaction et de publication, en particulier
-elle veille au respect du programme;
-elle veille à la coordination avec la Société d'histoire de l'art en
-Suisse;
-elle accomplit toute autre tâche dont la Direction la charge en vue de
-la rédaction et de la publication du recensement.
+<sup>1</sup> Il est institué une commission du recensement du patrimoine artistique (ci-après: la Commission).
 
-Art. 4
-1
-La Commission se réunit au moins deux fois par an et aussi souvent que le
-président l'estime nécessaire. Elle doit être convoquée en outre à la demande de deux membres.
-2
-Elle ne peut délibérer que si la majorité de ses membres sont présents.
-3
-Elle prend ses décisions à la majorité des membres qui se prononcent. Le
-président peut voter; en cas d'égalité des voix, il départage. Si un membre le
-demande, le vote a lieu au bulletin secret.
-4
-Les délibérations de la Commission font l'objet d'un procès-verbal.
-Art. 5
-1
-Cet arrêté entre en vigueur le 1er janvier 1984.
-2
-Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+<sup>2</sup> La Commission est rattachée administrativement à la Direction de la formation et des affaires culturelles (ci-après: la Direction).
 
-2
+###### Art. 2
 
-482.42
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> La Commission est composée de cinq à sept membres, dont un représentant de la Direction, le conservateur des biens culturels et un représentant de la Société d'histoire de l'art en Suisse.
 
-Elément touché
+<sup>2</sup> Le président, le vice-président et les autres membres sont nommés par le Conseil d'Etat.
 
-20.12.1983
-17.08.1993
-17.08.1993
-17.08.1993
-17.08.1993
-04.02.2003
-04.02.2003
-04.02.2003
+<sup>3</sup> Le rédacteur du recensement assiste aux séances avec voix consultative. Est réservée la faculté de la Commission de délibérer sans le rédacteur du recensement.
 
-Acte
-Titre de l'acte
-Art. 1
-Art. 2
-Art. 3
-Art. 1
-Art. 2
-Art. 3
+<sup>4</sup> Le secrétariat de la Commission est assumé par le rédacteur du recensement ou, en son absence, par une personne désignée par le président.
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+###### Art. 3
 
-Entrée en
-vigueur
-01.01.1984
-01.09.1993
-01.09.1993
-01.09.1993
-01.09.1993
-01.01.2003
-01.01.2003
-01.01.2003
+<sup>1</sup> La Commission a les attributions suivantes, qu'elle exerce sous l'autorité de la Direction:
 
-Source (ROF depuis 2002)
+- a) elle propose le programme de rédaction et de publication du recensement;
+- b) elle donne son avis sur les projets de budget y relatifs;
+- c) elle donne son avis sur le choix du rédacteur;
+- d) elle aide et conseille le rédacteur;
+- e) elle surveille les travaux de rédaction et de publication, en particulier elle veille au respect du programme;
+- f) elle veille à la coordination avec la Société d'histoire de l'art en Suisse;
+- g) elle accomplit toute autre tâche dont la Direction la charge en vue de la rédaction et de la publication du recensement.
 
-Entrée en
-vigueur
-01.01.1984
-01.09.1993
-01.09.1993
-01.01.2003
-01.09.1993
-01.01.2003
-01.09.1993
-01.01.2003
+###### Art. 4
 
-Source (ROF depuis 2002)
+<sup>1</sup> La Commission se réunit au moins deux fois par an et aussi souvent que le président l'estime nécessaire. Elle doit être convoquée en outre à la demande de deux membres.
+
+<sup>2</sup> Elle ne peut délibérer que si la majorité de ses membres sont présents.
+
+<sup>3</sup> Elle prend ses décisions à la majorité des membres qui se prononcent. Le président peut voter; en cas d'égalité des voix, il départage. Si un membre le demande, le vote a lieu au bulletin secret.
+
+<sup>4</sup> Les délibérations de la Commission font l'objet d'un procès-verbal.
+
+###### Art. 5
+
+<sup>1</sup> Cet arrêté entre en vigueur le 1<sup>er</sup> janvier 1984.
+
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
 
 BL/AGS 1983 f 466 / d 472
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-2003_029
-2003_029
-2003_029
 
-Tableau des modifications – Par article
-Elément touché
-Acte
-Titre de l'acte
-Art. 1
-Art. 1
-Art. 2
-Art. 2
-Art. 3
-Art. 3
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 20.12.1983 | Acte | acte de base | 01.01.1984 | BL/AGS 1983 f 466 / d 472 |
+| 17.08.1993 | Titre de l'acte | modifié | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 17.08.1993 | Art. 1 | modifié | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 17.08.1993 | Art. 2 | modifié | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 17.08.1993 | Art. 3 | modifié | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| 04.02.2003 | Art. 1 | modifié | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 2 | modifié | 01.01.2003 | 2003_029 |
+| 04.02.2003 | Art. 3 | modifié | 01.01.2003 | 2003_029 |
+| 04.03.2022 | Art. 1 al. 2 | modifié | 01.02.2022 | 2022_026 |
 
-Adoption
-20.12.1983
-17.08.1993
-17.08.1993
-04.02.2003
-17.08.1993
-04.02.2003
-17.08.1993
-04.02.2003
+# Tableau des modifications – Par article
 
-3
-
-BL/AGS 1983 f 466 / d 472
-BL/AGS 1993 f 373 / d 377
-BL/AGS 1993 f 373 / d 377
-2003_029
-BL/AGS 1993 f 373 / d 377
-2003_029
-BL/AGS 1993 f 373 / d 377
-2003_029
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 20.12.1983 | 01.01.1984 | BL/AGS 1983 f 466 / d 472 |
+| Titre de l'acte | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 1 | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 1 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 1 al. 2 | modifié | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 2 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
+| Art. 3 | modifié | 17.08.1993 | 01.09.1993 | BL/AGS 1993 f 373 / d 377 |
+| Art. 3 | modifié | 04.02.2003 | 01.01.2003 | 2003_029 |
