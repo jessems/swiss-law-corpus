@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.855"
 title: "Studienordnung für den Masterstudiengang International Business an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/414.253.855-108.html"
+version: "2022-02-01"
+source: "https://zh.odat.ch/cc/414.253.855-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24013"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,7 +42,7 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene ECTS-Credits[
 
 # B. Zulassung zum Studium
 
-###### § 5 Voraussetzungen
+###### § 5[^6] Voraussetzungen – a. Anforderungen an den Bachelorabschluss
 
 <sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen werden zum Studium zugelassen:[^4]
 
@@ -51,14 +51,18 @@ An der ZHAW oder andernorts auf konsekutiver Masterebene erworbene ECTS-Credits[
 
 <sup>2</sup> Die Studiengangleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
 
-<sup>3</sup> Die Bewerberinnen und Bewerber müssen ausserdem
+<sup>3</sup> Bewerberinnen und Bewerber mit Abschlüssen gemäss Abs. 1, die nicht mindestens gute Leistungen aufweisen, müssen einen Zusatznachweis bestehen.
+
+<sup>4</sup> Einzelheiten zum Zusatznachweis sind im Anhang geregelt.
+
+###### § 6[^7][^8] b. Zusätzliche Zulassungsvoraussetzungen
+
+<sup>1</sup> Die Bewerberinnen und Bewerber müssen ausserdem
 
 - a. einen Nachweis der Englischkenntnisse auf Stufe C1 gemäss Common European Framework of Reference for Languages (CEFR) erbringen, sofern Englisch nicht ihre Muttersprache ist,
 - b. die Eignungsabklärung erfolgreich absolvieren.
 
-<sup>4</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.[^6]
-
-###### § 6[^7]
+<sup>2</sup> Einzelheiten zur Eignungsabklärung sind im Anhang geregelt.
 
 ###### § 6a[^5] Endgültige Abweisung an einer anderen Hochschule
 
@@ -93,9 +97,9 @@ In der Modulbeschreibung kann vorgesehen werden, dass Expertinnen und Experten z
 
 <sup>2</sup> Die Studiengangleitung entscheidet über Art, Umfang, Form und Zeitpunkt der Nachbesserung oder Nachprüfung.
 
-###### § 11 Wiederholung von Modulen
+###### § 11[^6] Wiederholung von Modulen
 
-Von nicht bestandenen Modulen sind nur alle nicht bestandenen Leistungsnachweise zu wiederholen.
+Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe des Anhangs wiederholen.
 
 # E. Studienabschluss und Masterdiplom
 
@@ -114,7 +118,7 @@ Der Mastertitel wird vergeben, wenn
 
 Die Abschlussnote errechnet sich aus dem Durchschnitt der Noten der promotionsrelevanten Module. Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 15[^6] Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 15[^9] Überzählige ECTS-Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -146,6 +150,8 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 24. Oktober 2017 (OS 73, 58; ABl 2017-11-17). In Kraft seit 1. Februar 2018.
 [^5]: Fassung gemäss B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^6]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^6]: Fassung gemäss B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^7]: Aufgehoben durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
-[^8]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
+[^8]: Eingefügt durch B vom 8. Juli 2021 (OS 77, 22; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
+[^9]: Eingefügt durch B vom 22. August 2019 (OS 75, 51; ABl 2019-11-01). In Kraft seit 1. April 2020.
+[^10]: Eingefügt durch B vom 3. November 2016 (OS 72, 121; ABl 2017-01-13). In Kraft seit 1. April 2017.
