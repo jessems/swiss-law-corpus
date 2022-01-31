@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.15"
 title: "Rahmenverordnung über die Durchführung von Online-Prüfungen an der Universität Zürich während der Covid-19-Pandemie"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/818.15-111.html"
+version: "2022-02-01"
+source: "https://zh.odat.ch/cc/818.15-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33213"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -62,10 +62,9 @@ Die Durchführung von Prüfungen im Rahmen dieser Verordnung dient insbesondere 
 
 <sup>3</sup> Den Studierenden wird vor der Prüfung ausreichend Gelegenheit gegeben, sich mit dem System von Online-Prüfungen vertraut zu machen.
 
-###### § 6 Inkrafttreten und Geltungsdauer
+###### § 6[^4]
 
-Diese Rahmenverordnung tritt am 1. Januar 2021 in Kraft und gilt bis zum Herbstsemester 2021 einschliesslich der dazugehörigen Prüfungsperiode.
-
-[^1]: OS 75, 661; Begründung ABl 2020-12-11.
+[^1]: OS 75, 661; Begründung siehe ABl 2020-12-11.
 [^2]: Inkrafttreten: 1. Januar 2021.
 [^3]: LS 415.11.
+[^4]: Aufgehoben durch URB vom 8. November 2021 (OS 77, 58; ABl 2021-11-19). In Kraft seit 1. Februar 2022.
