@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211581/fr"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Règlement d'exécution du plan cantonal de relance en vue de
 contrer les effets de la crise sanitaire et économique due au
 coronavirus («Contribution au financement des salaires des
 apprenti-e-s de première année»)
-du 24.11.2020 (version entrée en vigueur le 01.01.2022)
+du 24.11.2020 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 22 à 25 et 36 du décret du 13 octobre 2020 relatif au plan can tonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus dans le canton de Fribourg;
@@ -97,12 +97,13 @@ considérée.
 
 Art. 6
 1
-La Direction de l'économie et de l'emploi ainsi que le SFP sont chargés de
-l'exécution du présent règlement.
+La Direction de l'économie, de l'emploi et de la formation professionnelle
+ainsi que le SFP sont chargés de l'exécution du présent règlement.
 2
 Le SFP assure un contrôle permanent des engagements financiers pris. Il
 rapporte périodiquement ces engagements ainsi que les paiements effectués à
-la Direction de l'économie et de l'emploi et à l'Administration des finances.
+la Direction de l'économie, de l'emploi et de la formation professionnelle à
+l'Administration des finances.
 Art. 7
 1
 Il n'existe pas de droit à l'obtention d'une subvention.
@@ -144,19 +145,27 @@ Elément touché
 
 24.11.2020
 14.12.2021
+01.04.2022
+01.04.2022
 
 Acte
 Art. 4 al. 4
+Art. 6 al. 1
+Art. 6 al. 2
 
 Type de
 modification
 acte de base
+modifié
+modifié
 modifié
 
 Entrée en
 vigueur
 24.11.2020
 01.01.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
@@ -164,27 +173,39 @@ Entrée en
 vigueur
 24.11.2020
 01.01.2022
+01.02.2022
+01.02.2022
 
 Source (ROF depuis 2002)
 
 2020_164
 2021_186
+2022_045
+2022_045
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 4 al. 4
+Art. 6 al. 1
+Art. 6 al. 2
 
 Type de
 modification
 acte de base
 modifié
+modifié
+modifié
 
 Adoption
 24.11.2020
 14.12.2021
+01.04.2022
+01.04.2022
 
 4
 
 2020_164
 2021_186
+2022_045
+2022_045

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.96"
 title: "Ausführungsreglement zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Beitrag an den Lohn von Lernenden im 1. Lehrjahr»)"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211581/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/215221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33061"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsreglement zum kantonalen
 Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise infolge des Coronavirus («Beitrag an
 den Lohn von Lernenden im 1. Lehrjahr»)
-vom 24.11.2020 (Fassung in Kraft getreten am 01.01.2022)
+vom 24.11.2020 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 22–25 und 36 des Dekrets vom 13. Oktober 2020 zum
@@ -93,10 +93,11 @@ COVID-19, Wiederankurbelungsplan – Lohn von Lernenden – R
 
 Art. 6
 1
-Die Volkswirtschaftsdirektion und das Amt sind für die Ausführung dieses
-Reglements zuständig.
+Die Volkswirtschafts- und Berufsbildungsdirektion und das Amt sind für
+die Ausführung dieses Reglements zuständig.
 2
-Das Amt gewährleistet die ständige Kontrolle über die verpflichteten Beträge. Es erstattet der Volkswirtschaftsdirektion und der Finanzverwaltung regelmässig Bericht über die verpflichteten und ausgezahlten Beträge.
+Das Amt gewährleistet die ständige Kontrolle über die verpflichteten Beträge. Es erstattet der Volkswirtschafts- und Berufsbildungsdirektion und der Finanzverwaltung regelmässig Bericht über die verpflichteten und ausgezahlten
+Beträge.
 Art. 7
 1
 Es besteht kein Anspruch auf diesen Beitrag.
@@ -134,38 +135,62 @@ COVID-19, Wiederankurbelungsplan – Lohn von Lernenden – R
 Beschluss
 24.11.2020
 14.12.2021
+01.04.2022
+01.04.2022
 
 Berührtes Element
 Erlass
 Art. 4 Abs. 4
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.11.2020
-2020_164
 01.01.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2020_164
 2021_186
+2022_045
+2022_045
+
+Inkrafttreten
+24.11.2020
+01.01.2022
+01.02.2022
+01.02.2022
+
+Quelle (ASF seit 2002)
+2020_164
+2021_186
+2022_045
+2022_045
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 4 Abs. 4
+Art. 6 Abs. 1
+Art. 6 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
 geändert
 
 Beschluss
 24.11.2020
 14.12.2021
+01.04.2022
+01.04.2022
 
 4
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.11.2020
-2020_164
-01.01.2022
-2021_186
