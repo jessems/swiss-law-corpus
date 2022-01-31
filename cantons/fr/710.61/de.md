@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.61"
 title: "Verordnung über die finanziellen Sicherheiten für Materialausbeutungen und Deponien"
 lang: "de"
-version: "2015-10-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.61/versions/5342/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.61/versions/7345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6486"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die finanziellen Sicherheiten für Materialausbeutungen und Dep
 
 (FSV)
 
-vom 22.09.2015 (Fassung in Kraft getreten am 01.10.2015)
+vom 22.09.2015 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,9 +41,9 @@ beschliesst:
 
 # 2 Organisation
 
-###### Art. 3 Raumplanungs-, Umwelt- und Baudirektion
+###### Art. 3 Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt
 
-<sup>1</sup> Die Raumplanungs-, Umwelt- und Baudirektion (RUBD):
+<sup>1</sup> Die Direktion für Raumentwicklung, Infrastruktur, Mobilität und Umwelt (RIMU):
 
 - a) verlangt die in dieser Verordnung vorgesehenen finanziellen Sicherheiten und verwaltet diese für den Staat;
 - b) gibt die finanziellen Sicherheiten frei, nachdem sie sich mit adäquaten Kontrollen vergewissert hat, dass das Gelände vorschriftsgemäss instand gesetzt wurde;
@@ -54,9 +54,9 @@ beschliesst:
 
 ###### Art. 4 Bau- und Raumplanungsamt
 
-<sup>1</sup> Das Bau- und Raumplanungsamt (BRPA) ist zuständig für die Vorbereitung und Begleitung der Dossiers für die RUBD.
+<sup>1</sup> Das Bau- und Raumplanungsamt (BRPA) ist zuständig für die Vorbereitung und Begleitung der Dossiers für die RIMU.
 
-<sup>2</sup> Es kann von der RUBD mit allgemeinen Vollzugsaufgaben beauftragt werden. Es berät und unterstützt die anderen betroffenen Verwaltungsorgane und arbeitet mit diesen zusammen.
+<sup>2</sup> Es kann von der RIMU mit allgemeinen Vollzugsaufgaben beauftragt werden. Es berät und unterstützt die anderen betroffenen Verwaltungsorgane und arbeitet mit diesen zusammen.
 
 <sup>3</sup> Es trifft alle Massnahmen, für die keine formelle Verfügung nötig ist.
 
@@ -76,7 +76,7 @@ beschliesst:
 
 ###### Art. 6 Form und Verwaltung (Art. 108 RPBR)
 
-<sup>1</sup> Der Gesamtbetrag der finanziellen Sicherheiten, die gemäss dieser Verordnung verlangt werden, wird in einem Gesamtvertrag zugunsten der RUBD, den die RUBD für sich selber und für die Direktion der Institutionen und der Land- und Forstwirtschaft verwaltet, geregelt.
+<sup>1</sup> Der Gesamtbetrag der finanziellen Sicherheiten, die gemäss dieser Verordnung verlangt werden, wird in einem Gesamtvertrag zugunsten der RIMU, den die RIMU für sich selber und für die Direktion der Institutionen und der Land- und Forstwirtschaft verwaltet, geregelt.
 
 ###### Art. 7 Kategorien
 
@@ -119,7 +119,7 @@ beschliesst:
 
 ###### Art. 12 Freigabe (Art. 159 Abs. 2 RPBG) – Bedingungen
 
-<sup>1</sup> Freigabegesuche müssen von der Betreiberin oder vom Betreiber an die RUBD gerichtet werden.
+<sup>1</sup> Freigabegesuche müssen von der Betreiberin oder vom Betreiber an die RIMU gerichtet werden.
 
 <sup>2</sup> Um die Freigabe der variablen Beträge zu erreichen, muss die Betreiberin oder der Betreiber nachweisen, dass:
 
@@ -140,11 +140,11 @@ beschliesst:
 
 ###### Art. 14 Freigabe (Art. 159 Abs. 2 RPBG) – Verfahren
 
-<sup>1</sup> Nachdem die RUBD die erforderlichen Kontrollen vorgenommen hat, stellt sie fest, ob die Bedingungen für die Freigabe der finanziellen Sicherheiten erfüllt sind. Sind die Bedingungen erfüllt, so erfolgt die Freigabe gemäss den Artikeln 11 und 13.
+<sup>1</sup> Nachdem die RIMU die erforderlichen Kontrollen vorgenommen hat, stellt sie fest, ob die Bedingungen für die Freigabe der finanziellen Sicherheiten erfüllt sind. Sind die Bedingungen erfüllt, so erfolgt die Freigabe gemäss den Artikeln 11 und 13.
 
-<sup>2</sup> Vor ihrem Entscheid hört die RUBD alle betroffenen Dienststellen, Organe, Gemeinwesen und Personen, namentlich die betroffenen Gemeinden, Eigentümerinnen und Eigentümer, Bewirtschafterinnen und Bewirtschafter, sowie betroffene Dritte an.
+<sup>2</sup> Vor ihrem Entscheid hört die RIMU alle betroffenen Dienststellen, Organe, Gemeinwesen und Personen, namentlich die betroffenen Gemeinden, Eigentümerinnen und Eigentümer, Bewirtschafterinnen und Bewirtschafter, sowie betroffene Dritte an.
 
-<sup>3</sup> Sofern unter den Parteien Einigkeit herrscht, eröffnet die RUBD ihren Entscheid mündlich und ohne Begründung. Im Streitfall erlässt die RUBD eine schriftliche und begründete Verfügung.
+<sup>3</sup> Sofern unter den Parteien Einigkeit herrscht, eröffnet die RIMU ihren Entscheid mündlich und ohne Begründung. Im Streitfall erlässt die RIMU eine schriftliche und begründete Verfügung.
 
 # 6 Rechtsmittel
 
@@ -169,9 +169,29 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 22.09.2015 | Erlass | Grunderlass | 01.10.2015 | 2015_094 |
+| 18.03.2022 | Art. 3 | Titel geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 3 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 4 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 6 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 8 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 12 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 14 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 14 Abs. 2 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 14 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 22.09.2015 | 01.10.2015 | 2015_094 |
+| Art. 3 | Titel geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 3 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 4 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 4 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 6 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 8 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 12 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 14 Abs. 1 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 14 Abs. 2 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 14 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
