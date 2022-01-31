@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220101-fr-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les substances et<br>les préparations da
 
 (Ordonnance sur les produits chimiques, OChim)
 
-du 5 juin 2015 (Etat le 1<sup>er</sup> janvier 2022)
+du 5 juin 2015 (Etat le 1<sup>er</sup> février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -1848,7 +1848,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^164]: Règlement délégué (UE) 2020/217 de la Commission du 4 octobre 2019 modifiant, aux fins de son adaptation au progrès technique et scientifique, le règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges et corrigeant le règlement (UE) 2017/776 de la Commission, version du JO L 44 du 18.2.2020, p. 1.
 [^165]: Règlement délégué (UE) 2020/1182 de la Commission du 19 mai 2020 modifiant, aux fins de son adaptation au progrès technique et scientifique, l’annexe VI, partie 3, du règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 261 du 11.8.2020, p. 2.
 [^166]: Règlement délégué (UE) 2021/849 de la Commission du 11 mars 2021 modifiant, aux fins de son adaptation au progrès technique et scientifique, l’annexe VI, partie 3, du règlement (CE) no 1272/2008 du Parlement européen et du Conseil relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, version du JO L 188 du 28.5.2021, p. 27
-[^167]: Le contenu de la liste des substances candidates n’est pas publié dans le RO. La liste peut être consultée gratuitement à l’adresse www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits chimiques. Elle est applicable dans sa teneur du 1er septembre 2021 et contient 211 substances et groupes de substances.
+[^167]: Le contenu de la liste des substances candidates n’est pas publié dans le RO. La liste peut être consultée gratuitement à l’adresse www.anmeldestelle.admin.ch > Thèmes > Législation sur les produits chimiques et guides d’application > Législation sur les produits chimiques > Ordonnance sur les produits chimiques. Elle est applicable dans sa teneur du 1er février 2022 et contient 219 substances et groupes de substances.
 [^168]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le Règlement (CEE) no 793/93 du Conseil et le Règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2017/706, JO L 104 du 20.4.2017, p. 8.
 [^169]: Voir note relative à l’annexe 2, ch. 1.
 [^170]: Voir note relative à l’art. 2, al. 4.

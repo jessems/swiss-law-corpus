@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Verordnung vom 5. Juni 2015 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220101-de-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20220201/de/xml/fedlex-data-admin-ch-eli-cc-2015-366-20220201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz vor gefährlichen Stoffen und <br>Zubereitungen
 
 (Chemikalienverordnung, ChemV)
 
-vom 5. Juni 2015 (Stand am 1. Januar 2022)
+vom 5. Juni 2015 (Stand am 1. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -456,7 +456,7 @@ Absatz 2 Buchstabe c ist nicht anwendbar für neue Stoffe, die in Form von Zuber
 - a. den Berücksichtigungsgrenzwerten nach Artikel 11 Absatz 3 der EU-CLP-Verordnung[^67]; oder
 - b. 0,1 Gewichtsprozent bei PBT- oder vPvB-Stoffen.
 
-<sup>4</sup> ...[^68]
+<sup>4</sup> …[^68]
 
 <sup>5</sup> Die Anmeldestelle kann von der Anmelderin Prüfberichte verlangen, die über das technische Dossier hinausgehen und für die Beurteilung des Stoffs relevant sind, sofern sie vorhanden sind und mit zumutbarem Aufwand beschafft werden können.
 
@@ -1337,7 +1337,7 @@ Für Zubereitungen, die vor dem Inkrafttreten der vorliegenden Verordnung nach d
 
 <sup>1</sup> Herstellerinnen von Stoffen, Zubereitungen und Nanomaterialien nach Artikel 48, die zum Zeitpunkt des Inkrafttretens der Änderung vom 31. Januar 2018 bereits in Verkehr gebracht worden sind und die nach Inkrafttreten der Änderung vom 31. Januar 2018 erneut in Verkehr gebracht werden, müssen der Meldepflicht nach den Artikeln 48–54 spätestens drei Monate nach dem erneuten Inverkehrbringen nachkommen.
 
-<sup>2</sup> ...[^126]
+<sup>2</sup> …[^126]
 
 ###### Art. 93b[^127] Übergangsbestimmung zur Änderung vom 18. November 2020
 
@@ -1497,7 +1497,7 @@ Stoffe, die in der Verordnung (EU) 2021/849[^160] (sog. 17. ATP) aufgelistet sin
 
 Anhang 3
 
-(Art. 5 Abs. 2 und 3, 19 Bst. c und d, 70 Abs. 1 sowie 84 Bst. b)
+(Art. 5 Abs. 2 und 3, 19 Bst. c und d, 70 Abs. 1 und 84 Bst. b)
 
 # Liste der besonders besorgniserregenden Stoffe (Kandidatenliste)[^161]
 
@@ -1681,7 +1681,7 @@ Anhang 6
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^168]
+…[^168]
 
 [^1]: SR 455
 [^2]: SR 813.1
@@ -1843,7 +1843,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^158]: Delegierte Verordnung (EU) 2020/217 der Kommission vom 4. Oktober 2019 zur Änderung der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, ABl. L 44 vom 18.2.2020, S. 1.
 [^159]: Delegierte Verordnung (EU) 2020/1182 der Kommission vom 19. Mai 2020 zur Änderung des Anhangs VI Teil 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 261 vom 11.8.2020, S. 2.
 [^160]: Delegierte Verordnung (EU) 2021/849 der Kommission vom 11. März 2021 zur Änderung des Anhangs VI Teil 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen zwecks Anpassung an den technischen und wissenschaftlichen Fortschritt, Fassung gemäss ABl. L 188 vom 28.5.2021, S. 27.
-[^161]: Der Inhalt der Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom 1. September 2021 und enthält 211 Stoffe und Stoffgruppen.
+[^161]: Der Inhalt der Kandidatenliste wird in der AS nicht veröffentlicht. Die Liste kann kostenlos eingesehen werden unter www.anmeldestelle.admin.ch > Themen > Chemikalienrecht und Wegleitungen > Chemikalienrecht > Chemikalienverordnung. Sie gilt in der Fassung vom 1. Februar 2022 und enthält 219 Stoffe und Stoffgruppen.
 [^162]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) 2017/706, ABl. L 104 vom 20.4.2017, S. 8.
 [^163]: Siehe Fussnote zu Anhang 2 Ziff. 1.
 [^164]: Siehe Fussnote zu Art. 2 Abs. 4.
