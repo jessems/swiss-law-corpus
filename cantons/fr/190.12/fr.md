@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.12"
 title: "Verordnung über die kantonale Kommission für Fragen der Anstaltsseelsorge"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.12/versions/5108/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.12/versions/8420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5312"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative à la Commission cantonale pour les questions d'aumônerie
 
-du 03.06.2003 (version entrée en vigueur le 01.01.2011)
+du 03.06.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,7 +41,7 @@ Arrête:
 
 - a) deux personnes représentant l'Eglise catholique romaine;
 - b) deux personnes représentant l'Eglise évangélique réformée;
-- c) quatre personnes représentant les Directions concernées (Direction de l'économie et de l'emploi, Direction de l'instruction publique, de la culture et du sport, Direction de la sécurité et de la justice, Direction de la santé et des affaires sociales).
+- c) quatre personnes représentant les Directions concernées (Direction de l'économie, de l'emploi et de la formation professionnelle, Direction de la formation et des affaires culturelles, Direction de la sécurité, de la justice et du sport, Direction de la santé et des affaires sociales).
 
 <sup>3</sup> Le président ou la présidente ne peut appartenir ni à l'administration cantonale ni à un organe d'une Eglise reconnue.
 
@@ -54,7 +54,7 @@ Arrête:
 - a) elle est l'organe consultatif du Conseil d'Etat pour toutes les questions relatives à l'aumônerie dans les établissements de l'Etat;
 - b) elle tient à jour l'inventaire des aumôneries;
 - c) elle évalue les besoins en matière d'aumônerie en tenant compte des intérêts des collectivités publiques et des Eglises reconnues;
-- d) elle établit les projets de conventions prévus à l'article 23 al. 2 de la loi du 26 septembre 1990 concernant les rapports entre les Eglises et l'Etat;
+- d) elle établit les projets de conventions prévus à l'article 23 al. 2 de la loi du 26 septembre 1990 concernant les rapports entre les Eglises et l'Etat[^1];
 - e) elle peut faire au Conseil d'Etat toute proposition concernant les questions d'aumônerie.
 
 ###### Art. 4 Fonctionnement
@@ -83,6 +83,7 @@ Arrête:
 |---|---|---|---|---|
 | 03.06.2003 | Acte | acte de base | 01.07.2003 | 2003_074 |
 | 21.12.2010 | Art. 2 | modifié | 01.01.2011 | 2010_156 |
+| 18.02.2022 | Art. 2 al. 2, c) | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -90,3 +91,6 @@ Arrête:
 |---|---|---|---|---|
 | Acte | acte de base | 03.06.2003 | 01.07.2003 | 2003_074 |
 | Art. 2 | modifié | 21.12.2010 | 01.01.2011 | 2010_156 |
+| Art. 2 al. 2, c) | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
+
+[^1]: RSF 190.1

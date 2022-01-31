@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "190.12"
 title: "Verordnung über die kantonale Kommission für Fragen der Anstaltsseelsorge"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.12/versions/5108/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/190.12/versions/8420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5312"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die kantonale Kommission für Fragen der Anstaltsseelsorge
 
-vom 03.06.2003 (Fassung in Kraft getreten am 01.01.2011)
+vom 03.06.2003 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,7 @@ beschliesst:
 
 - a) zwei Personen, die die Römisch-katholische Kirche vertreten;
 - b) zwei Personen, die die Evangelisch-reformierte Kirche vertreten;
-- c) vier Personen, die die betreffenden Direktionen vertreten (Volkswirtschaftsdirektion; Direktion für Erziehung, Kultur und Sport; Sicherheits- und Justizdirektion; Direktion für Gesundheit und Soziales).
+- c) vier Personen, die die betreffenden Direktionen vertreten (Volkswirtschafts- und Berufsbildungsdirektion; Direktion für Bildung und kulturelle Angelegenheiten; Sicherheits-, Justiz- und Sportdirektion; Direktion für Gesundheit und Soziales).
 
 <sup>3</sup> Die Präsidentin oder der Präsident dürfen weder der Kantonsverwaltung noch einem Organ einer anerkannten Kirche angehören.
 
@@ -54,7 +54,7 @@ beschliesst:
 - a) Sie ist das beratende Organ des Staatsrats für alle Fragen der Seelsorge in den staatlichen Anstalten.
 - b) Sie hält die Liste der Tätigkeiten im Bereich der Anstaltsseelsorge auf dem neuesten Stand.
 - c) Sie beurteilt die Bedürfnisse im Bereich der Anstaltsseelsorge unter Berücksichtigung der Interessen der Öffentlichkeit und der anerkannten Kirchen.
-- d) Sie arbeitet die in Artikel 23 Abs. 2 des Gesetzes vom 26. September 1990 über die Beziehungen zwischen den Kirchen und dem Staat vorgesehenen Vereinbarungsentwürfe aus.
+- d) Sie arbeitet die in Artikel 23 Abs. 2 des Gesetzes vom 26. September 1990 über die Beziehungen zwischen den Kirchen und dem Staat[^1] vorgesehenen Vereinbarungsentwürfe aus.
 - e) Sie kann dem Staatsrat Anträge stellen, die die Anstaltsseelsorge betreffen.
 
 ###### Art. 4 Arbeitsweise
@@ -83,6 +83,7 @@ beschliesst:
 |---|---|---|---|---|
 | 03.06.2003 | Erlass | Grunderlass | 01.07.2003 | 2003_074 |
 | 21.12.2010 | Art. 2 | geändert | 01.01.2011 | 2010_156 |
+| 18.02.2022 | Art. 2 Abs. 2, c) | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -90,3 +91,6 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.06.2003 | 01.07.2003 | 2003_074 |
 | Art. 2 | geändert | 21.12.2010 | 01.01.2011 | 2010_156 |
+| Art. 2 Abs. 2, c) | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
+
+[^1]: SGF 190.1
