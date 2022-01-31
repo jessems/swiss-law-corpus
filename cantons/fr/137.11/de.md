@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7053/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Anwaltsberuf
 
 (AnwV)
 
-vom 01.07.2003 (Fassung in Kraft getreten am 01.01.2022)
+vom 01.07.2003 (Fassung in Kraft getreten am 01.02.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -70,7 +70,7 @@ beschliesst:
 
 ###### Art. 4 Anwaltskommission (Art. 3, 4 und 5 AnwG) – Beratendes Organ
 
-<sup>1</sup> Die Anwaltskommission wird von der Sicherheits- und Justizdirektion und vom Staatsrat in allen Belangen in Zusammenhang mit dem Anwaltsberuf zu Rate gezogen. Sie kann in den Bereichen ihrer Zuständigkeit Vorschläge unterbreiten.
+<sup>1</sup> Die Anwaltskommission wird von der Sicherheits-, Justiz- und Sportdirektion und vom Staatsrat in allen Belangen in Zusammenhang mit dem Anwaltsberuf zu Rate gezogen. Sie kann in den Bereichen ihrer Zuständigkeit Vorschläge unterbreiten.
 
 ###### Art. 4a Prüfungskommission für die Anwaltsprüfungen
 
@@ -335,21 +335,21 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 <sup>1</sup> Es werden folgende Gebühren erhoben:
 
 - a) Anwaltspraktikum:
-  -  Bewilligung: Fr. 120
-  -  Verlängerung der Bewilligung: Fr. 120
-- b) Register- oder Listeneintragung: Fr. 500
-- c) Streichung eines Register- oder Listeneintrags: Fr. 120
-- d) Bewilligung zur Berufsausübung für einen bestimmten Fall: Fr. 120
+  -  Bewilligung:
+  -  Verlängerung der Bewilligung:
+- b) Register- oder Listeneintragung:
+- c) Streichung eines Register- oder Listeneintrags:
+- d) Bewilligung zur Berufsausübung für einen bestimmten Fall:
 - e) Disziplinarentscheid:
-  -  je nach Umfang der Untersuchung: Fr. 60 à 5500
+  -  je nach Umfang der Untersuchung:
 - f) Eignungsprüfung:
-  -  je nach Umfang der Prüfung: Fr. 500 à 1600
-- g) Gespräch zur Beurteilung der beruflichen Fähigkeiten: Fr. 120
+  -  je nach Umfang der Prüfung:
+- g) Gespräch zur Beurteilung der beruflichen Fähigkeiten:
 - h) Anwaltsexamen:
-  -  schriftliche Prüfungen: Fr. 400
-  -  zusätzlich pro Prüfung: Fr. 200
+  -  schriftliche Prüfungen:
+  -  zusätzlich pro Prüfung:
 - i) Anwaltsexamen:
-  -  mündliche Prüfungen: Fr. 600
+  -  mündliche Prüfungen:
 
 <sup>2</sup> Die Gebühren für die Anwaltsexamen beinhalten, falls die Prüfungen bestanden werden, die Erteilung des Anwaltspatentes.
 
@@ -410,6 +410,7 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 | 14.12.2021 | Art. 19h Abs. 1a | eingefügt | 01.01.2022 | 2021_182 |
 | 14.12.2021 | Art. 19h Abs. 2 | geändert | 01.01.2022 | 2021_182 |
 | 14.12.2021 | Art. 19k Abs. 5 | aufgehoben | 01.01.2022 | 2021_182 |
+| 18.02.2022 | Art. 4 Abs. 1 | geändert | 01.02.2022 | 2022_018 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -417,6 +418,7 @@ Die Dauer der Befragung beträgt in der Regel fünfzehn Minuten.
 |---|---|---|---|---|
 | Erlass | Grunderlass | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 1 | geändert | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 4 Abs. 1 | geändert | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 4a | eingefügt | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 6 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 9 | geändert | 22.06.2015 | 01.07.2015 | 2015_057 |

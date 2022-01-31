@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "137.11"
 title: "Verordnung über den Anwaltsberuf"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7053/show_as_json"
+version: "2022-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/137.11/versions/7383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5388"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la profession d'avocat
 
 (OAv)
 
-du 01.07.2003 (version entrée en vigueur le 01.01.2022)
+du 01.07.2003 (version entrée en vigueur le 01.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -70,7 +70,7 @@ Arrête:
 
 ###### Art. 4 Commission du barreau (art. 3, 4 et 5 LAv) – Organe consultatif
 
-<sup>1</sup> La Commission du barreau est consultée par la Direction de la sécurité et de la justice ou par le Conseil d'Etat sur tous les problèmes concernant la profession d'avocat et peut formuler des propositions dans les domaines de sa compétence.
+<sup>1</sup> La Commission du barreau est consultée par la Direction de la sécurité, de la justice et du sport ou par le Conseil d'Etat sur tous les problèmes concernant la profession d'avocat et peut formuler des propositions dans les domaines de sa compétence.
 
 ###### Art. 4a Commission d'examen des candidats au barreau
 
@@ -335,21 +335,21 @@ La durée d'une interrogation est de quinze minutes en principe.
 <sup>1</sup> Les émoluments suivants sont perçus:
 
 - a) Stage d'avocat ou d'avocate:
-  -  autorisation: Fr. 120
-  -  prolongation de l'autorisation: Fr. 120
-- b) Inscription au registre et au tableau: Fr. 500
-- c) Radiation du registre et du tableau: Fr. 120
-- d) Autorisation de pratiquer pour une cause déterminée: Fr. 120
+  -  autorisation:
+  -  prolongation de l'autorisation:
+- b) Inscription au registre et au tableau:
+- c) Radiation du registre et du tableau:
+- d) Autorisation de pratiquer pour une cause déterminée:
 - e) Décision disciplinaire:
-  -  selon l'importance de l'instruction: Fr. 60 à 5500
+  -  selon l'importance de l'instruction:
 - f) Epreuve d'aptitude:
-  -  selon l'importance de l'examen: Fr. 500 à 1600
-- g) Entretien de vérification: Fr. 120
+  -  selon l'importance de l'examen:
+- g) Entretien de vérification:
 - h) Examen au barreau:
-  -  épreuves écrites: Fr. 400
-  -  plus, par épreuve subie: Fr. 200
+  -  épreuves écrites:
+  -  plus, par épreuve subie:
 - i) Examen au barreau:
-  -  épreuves orales: Fr. 600
+  -  épreuves orales:
 
 <sup>2</sup> Les émoluments d'examen au barreau comprennent la délivrance du brevet en cas de réussite des examens.
 
@@ -410,6 +410,7 @@ La durée d'une interrogation est de quinze minutes en principe.
 | 14.12.2021 | Art. 19h al. 1a | introduit | 01.01.2022 | 2021_182 |
 | 14.12.2021 | Art. 19h al. 2 | modifié | 01.01.2022 | 2021_182 |
 | 14.12.2021 | Art. 19k al. 5 | abrogé | 01.01.2022 | 2021_182 |
+| 18.02.2022 | Art. 4 al. 1 | modifié | 01.02.2022 | 2022_018 |
 
 # Tableau des modifications – Par article
 
@@ -417,6 +418,7 @@ La durée d'une interrogation est de quinze minutes en principe.
 |---|---|---|---|---|
 | Acte | acte de base | 01.07.2003 | 01.07.2003 | 2003_095 |
 | Art. 1 | modifié | 11.12.2012 | 01.01.2013 | 2012_121 |
+| Art. 4 al. 1 | modifié | 18.02.2022 | 01.02.2022 | 2022_018 |
 | Art. 4a | introduit | 11.12.2012 | 01.01.2013 | 2012_121 |
 | Art. 6 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
 | Art. 9 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
