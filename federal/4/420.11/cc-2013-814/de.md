@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/814"
 title: "Verordnung vom 29. November 2013 zum Bundesgesetz über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsverordnung, V-FIFG)"
 short: "V-FIFG"
 lang: "de"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2013-814-20210415-de-xml-1.xml"
+version: "2022-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/814/20220201/de/xml/fedlex-data-admin-ch-eli-cc-2013-814-20220201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Bundesgesetz über die Förderung der Forschung <br>und der In
 
 (Forschungs- und Innovationsförderungsverordnung, V-FIFG)
 
-vom 29. November 2013 (Stand am 15. April 2021)
+vom 29. November 2013 (Stand am 1. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -575,10 +575,10 @@ Die arbeitgebende Institution hat Zugriff ausschliesslich auf Daten über Forsch
 Die Beiträge ermöglichen es interessierten schweizerischen Stellen, im Rahmen einer Institution oder Organisation:
 
 - a. sich auf internationale Projekte und Programme vorzubereiten oder an ihnen teilzunehmen;
-- b. sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz oder für die Präsenz der Schweizer Wissenschaft im Ausland von grosser Bedeutung sind;
+- b. sich in Vorhaben zu integrieren, die für die zukünftige schweizerische Forschungs- und Innovationspolitik, für den Wissenschaftsstandort Schweiz <br> oder für die Präsenz der Schweizer Wissenschaft im Ausland von grosser Bedeutung sind;
 - c. die Infrastruktur internationaler wissenschaftlicher Organisationen zu nutzen.
 
-<sup>2</sup> Vorbehalten bleiben völkerrechtliche Verträge sowie spezialrechtliche Bestimmungen, namentlich für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union.
+<sup>2</sup> Vorbehalten bleiben völkerrechtliche Verträge sowie spezialrechtliche Bestimmungen, namentlich für die Teilnahme an den Forschungsrahmenprogrammen der Europäischen Union und die nationalen Aktivitäten im Bereich der Raumfahrt.[^30]
 
 ###### Art. 46 Beitragsvoraussetzungen und -bemessungen
 
@@ -617,7 +617,7 @@ Das SBFI konsultiert andere Ämter oder Forschungsorgane, die durch das Vorhaben
 
 <sup>4</sup> Die Beiträge können durch Verfügungen oder im Rahmen von Verträgen gewährt werden.
 
-###### Art. 50[^30] Information und Beratung
+###### Art. 50[^31] Information und Beratung
 
 Das SBFI kann Forschungsorgane, Organisationen und Unternehmen mit Sitz in der Schweiz über die vom Bund unterstützten Aktivitäten bezüglich internationaler Programme und Projekte informieren und sie bei der Erarbeitung und Einreichung von Gesuchen beraten.
 
@@ -639,7 +639,7 @@ Das SBFI kann Forschungsorgane, Organisationen und Unternehmen mit Sitz in der S
 
 <sup>1</sup> Das SBFI setzt für die Schwerpunktländer oder -regionen nationale Steuerungsausschüsse ein. Diese bestimmen, gegebenenfalls in Abstimmung mit dem zuständigen Leading House nach Absatz 2, die Ausrichtung des Zusammenarbeitsprogramms aus nationaler Sicht.
 
-<sup>2</sup> Das SBFI kann für jedes Schwerpunktland oder jede Schwerpunktregion eine Schweizer Hochschulforschungsstätte als Leading House bestimmen, das mit der Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.[^31] Ist für ein Schwerpunktland oder eine Schwerpunktregion kein Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen und Entscheide.
+<sup>2</sup> Das SBFI kann für jedes Schwerpunktland oder jede Schwerpunktregion eine Schweizer Hochschulforschungsstätte als Leading House bestimmen, das mit der Koordination und der Umsetzung des Zusammenarbeitsprogramms beauftragt werden kann. Dazu konsultiert das SBFI vorgängig die Rektorenkonferenz der schweizerischen Hochschulen.[^32] Ist für ein Schwerpunktland oder eine Schwerpunktregion kein Leading House eingesetzt, so trifft das SBFI die erforderlichen Massnahmen und Entscheide.
 
 <sup>3</sup> Der SNF ist im Auftrag des SBFI für die Ausschreibung der gemeinsamen Forschungsprojekte im Rahmen der bilateralen wissenschaftlichen Zusammenarbeit sowie für deren Evaluation zuständig und entscheidet gemäss den Kriterien seines Beitragsreglements über die Aufnahme der Projekte in die engere Wahl.
 
@@ -671,7 +671,7 @@ Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen B
 - b. die Entwicklungen im europäischen und im aussereuropäischen Forschungs- und Innovationsraum;
 - c. die Massnahmen nach Artikel 29 FIFG, die im Rahmen der internationalen Zusammenarbeit im Bereich von Forschung und Innovation getroffen wurden.
 
-<sup>2</sup> Es koordiniert sich dabei mit den für die Aussenpolitik zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten sowie mit weiteren interessierten Bundesstellen und konsultiert den SNF und die Innosuisse namentlich hinsichtlich der an sie delegierten Aufgaben nach Artikel 30 FIFG und Artikel 3 Absatz 3 SAFIG.[^32]
+<sup>2</sup> Es koordiniert sich dabei mit den für die Aussenpolitik zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten sowie mit weiteren interessierten Bundesstellen und konsultiert den SNF und die Innosuisse namentlich hinsichtlich der an sie delegierten Aufgaben nach Artikel 30 FIFG und Artikel 3 Absatz 3 SAFIG.[^33]
 
 <sup>3</sup> Der Bundesrat nimmt vom Bericht nach Absatz 1 Kenntnis und beschliesst die notwendigen Koordinationsmassnahmen.
 
@@ -688,7 +688,7 @@ Das SBFI erarbeitet periodisch oder nach Bedarf zuhanden des Bundesrates einen B
 
 <sup>2</sup> Es konsultiert dabei die Förderorgane, betroffene Bundesstellen sowie bei Bedarf den SWR, und stellt die notwendige wissenschaftliche Expertise sicher.
 
-<sup>3</sup> Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^33] (HFKG) ergibt, eine sachliche Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG und hochschulpolitischer Koordination nach HFKG erfolgt.[^34]
+<sup>3</sup> Es stellt im Weiteren sicher, dass in Fällen, wo sich ein direkter Zusammenhang mit den besonders kostenintensiven Bereichen nach dem Hochschulförderungs- und -koordinationsgesetz vom 30. September 2011[^34] (HFKG) ergibt, eine sachliche Abstimmung zwischen forschungs- und innovationspolitischer Planung nach FIFG und hochschulpolitischer Koordination nach HFKG erfolgt.[^35]
 
 <sup>4</sup> Der Bundesrat nimmt vom Bericht Kenntnis und beschliesst die notwendigen Koordinationsmassnahmen.
 
@@ -744,7 +744,7 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 <sup>1</sup> Die Förderorgane verlangen im Rahmen der Gesuchsverfahren Angaben über den Beitrag der Projekte zur nachhaltigen Entwicklung.
 
-<sup>2</sup> Die Forschungsförderungsinstitutionen und die Bundesverwaltung geben im Rahmen ihrer Berichterstattung nach Artikel 52 FIFG sowie die Innosuisse in ihrem Geschäftsbericht nach Artikel 7 Absatz 1 Buchstabe o SAFIG Auskunft darüber, wie sie bei der Erfüllung ihrer Fördertätigkeit die Bundesziele für eine nachhaltige Entwicklung von Gesellschaft, Wirtschaft und Umwelt berücksichtigt haben.[^35]
+<sup>2</sup> Die Forschungsförderungsinstitutionen und die Bundesverwaltung geben im Rahmen ihrer Berichterstattung nach Artikel 52 FIFG sowie die Innosuisse in ihrem Geschäftsbericht nach Artikel 7 Absatz 1 Buchstabe o SAFIG Auskunft darüber, wie sie bei der Erfüllung ihrer Fördertätigkeit die Bundesziele für eine nachhaltige Entwicklung von Gesellschaft, Wirtschaft und Umwelt berücksichtigt haben.[^36]
 
 # 8. Kapitel: Schweizerischer Wissenschaftsrat
 
@@ -752,7 +752,7 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 ###### Art. 61
 
-<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR) ist eine ständige Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^36]. Er ist administrativ dem WBF zugeordnet.
+<sup>1</sup> Der Schweizerische Wissenschaftsrat (SWR) ist eine ständige Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^37]. Er ist administrativ dem WBF zugeordnet.
 
 <sup>2</sup> Er führt eine eigene Geschäftsstelle.
 
@@ -762,25 +762,25 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 
 ###### Art. 62 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985[^37] wird aufgehoben.
+<sup>1</sup> Die Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985[^38] wird aufgehoben.
 
 <sup>2</sup> Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^38]
+…[^39]
 
 ###### Art. 63 Übergangsbestimmungen
 
-<sup>1</sup> Für die Gewährung der Overheadbeiträge der Innosuisse sowie für die Einzelheiten der Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG[^39], längstens jedoch bis zum 31. Dezember 2016, Artikel 10*s* Absätze 6 und 7 mit Anhang sowie die dazugehörige Übergangsbestimmung vom 24. November 2010[^40] der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
+<sup>1</sup> Für die Gewährung der Overheadbeiträge der Innosuisse sowie für die Einzelheiten der Beitragsbemessung gilt bis zum Inkrafttreten der Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel des HFKG[^40], längstens jedoch bis zum 31. Dezember 2016, Artikel 10*s* Absätze 6 und 7 mit Anhang sowie die dazugehörige Übergangsbestimmung vom 24. November 2010[^41] der Forschungs- und Innovationsförderungsverordnung vom 10. Juni 1985.
 
 <sup>2</sup> Bis zum Inkrafttreten der Kapitel 1–5 des HFKG hat Artikel 52 Absatz 2, zweiter Satz folgenden Wortlaut:
 
-...[^41]
+…[^42]
 
 ###### Art. 64 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt, unter Vorbehalt der Absätze 2 und 3, am 1. Januar 2014 in Kraft.
 
-<sup>2</sup> Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG[^42] in Kraft.
+<sup>2</sup> Artikel 55 Absatz 3 tritt gleichzeitig mit den Kapiteln 1–5 des HFKG[^43] in Kraft.
 
 <sup>3</sup> Die Artikel 37 und 38 treten gleichzeitig mit den Bestimmungen über die Finanzierung und die Bundesbeiträge nach dem 7. und dem 8. Kapitel HFKG, spätestens jedoch am 1. Januar 2017 in Kraft.
 
@@ -813,16 +813,17 @@ Mit ihren Mehrjahresprogrammen geben die Forschungsorgane Auskunft über die bea
 [^27]: SR 235.1
 [^28]: SR 172.010
 [^29]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6607).
-[^30]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^31]: In Kraft seit 1. Jan. 2015.
-[^32]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^33]: SR 414.20
-[^34]: In Kraft seit 1. Jan. 2015
-[^35]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
-[^36]: SR 172.010.1
-[^37]: [AS 1985 775, 1996 1807, 2000 187 Art. 21 Ziff. 3 1861, 2004 4263 4871, 2008 683 4617 5747 Anhang Ziff. 8, 2010 5461, 2012 3631 Ziff. I 8, 2013 2641]
-[^38]: Die Änderungen können unter AS 2013 4593 konsultiert werden.
-[^39]: SR 414.20
-[^40]: AS 2010 5461
-[^41]: Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
-[^42]: SR 414.20
+[^30]: Fassung gemäss Art. 20 der V vom 17. Dez. 2021 über die Förderung von nationalen Aktivitäten im Bereich der Raumfahrt, in Kraft seit 1. Febr. 2022 (AS 2021 929).
+[^31]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^32]: In Kraft seit 1. Jan. 2015.
+[^33]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^34]: SR 414.20
+[^35]: In Kraft seit 1. Jan. 2015
+[^36]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6607).
+[^37]: SR 172.010.1
+[^38]: [AS 1985 775; 1996 1807, 2000 187 Art. 21 Ziff. 3, 1861; 2004 4263, 4871; 2008 683, 4617, 5747 Anhang Ziff. 8; 2010 5461; 2012 3631 Ziff. I 8; 2013 2641]
+[^39]: Die Änderungen können unter AS 2013 4593 konsultiert werden.
+[^40]: SR 414.20
+[^41]: AS 2010 5461
+[^42]: Eingefügt in der genannten Bestimmung bis 31. Dez. 2014
+[^43]: SR 414.20
