@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/194263/de"
+version: "2022-02-01"
+source: "https://www.lexfind.ch/tolv/213589/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
 Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 6. März 2018 (Stand 1. Januar 2020)
+Vom 6. März 2018 (Stand 1. Februar 2022)
 
 Der Regierungsrat,
 gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds 1),
@@ -89,12 +89,9 @@ Für Teilsanierungen von Altbauten werden pauschale Förderbeiträge pro
 Quadratmeter sanierter Fläche gewährt.
 1
 
-Art. 7
+Art. 7 *
 
-Gesamtsanierung
-
-Für die Gesamtsanierung (mehr als 90 % aller Aussenflächen Dach, Fassaden und Fenster) wird ein Bonusbeitrag ausbezahlt.
-1
+……
 
 Art. 8
 
@@ -131,15 +128,14 @@ Ersatz von Heizöl-, Erdgas- oder Elektroheizungen
 
 Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch Holzfeuerungen, Luft/Wasser-, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen
 wird ein Förderbeitrag gewährt.
+2
+Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des
+hydraulischen Systems ein Förderbeitrag gewährt.
 1
 
 2
 
 VII E/1/3/1
-Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des
-hydraulischen Systems ein Förderbeitrag gewährt.
-2
-
 Art. 12
 
 Automatische Holzfeuerungen
@@ -202,9 +198,6 @@ g.
 zeitlich oder mengenmässig befristete Förderprojekte.
 1
 
-3
-
-VII E/1/3/1
 4. Förderbereich Energiecoaching / Energieeffizienz
 Art. 17
 
@@ -213,7 +206,11 @@ plus) und Heizungsersatz *
 
 Energie-Coaches sind durch den Kanton zertifizierte ausgewiesene und
 unabhängige Energiefachpersonen.
-2
+1
+
+3
+
+VII E/1/3/1
 Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträgen unterstützt.
 3
 Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone
@@ -224,7 +221,7 @@ a. *
 die Impulsberatung Heizungsersatz;
 b. *
 die Beratung «makeheatsimple».
-1
+2
 
 Art. 18
 
@@ -350,6 +347,36 @@ Inhalt geändert
 
 SBE 2019 40
 
+18.01.2022
+
+01.02.2022
+
+Art. 7
+
+aufgehoben
+
+SBE 2022 02
+
+18.01.2022
+
+01.02.2022
+
+Anhang A1
+
+Inhalt geändert
+
+SBE 2022 02
+
+18.01.2022
+
+01.02.2022
+
+Anhang A3
+
+Inhalt geändert
+
+SBE 2022 02
+
 5
 
 VII E/1/3/1
@@ -364,6 +391,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 7
+
+18.01.2022
+
+01.02.2022
+
+aufgehoben
+
+SBE 2022 02
 
 Art. 17
 
@@ -425,6 +462,16 @@ Inhalt geändert
 
 SBE 2018 48
 
+Anhang A1
+
+18.01.2022
+
+01.02.2022
+
+Inhalt geändert
+
+SBE 2022 02
+
 Anhang A2
 
 17.12.2019
@@ -454,6 +501,16 @@ Anhang A3
 Inhalt geändert
 
 SBE 2019 40
+
+Anhang A3
+
+18.01.2022
+
+01.02.2022
+
+Inhalt geändert
+
+SBE 2022 02
 
 6
 
@@ -529,12 +586,6 @@ obligatorisch.
 - Der Maximalbeitrag pro Objekt liegt bei 100 000 Franken.
 - Vorhaben in der Gemeinde Glarus Süd erhalten um 25 Prozent
 erhöhte Beiträge.
-Gesamtsanierungsbonus
-Bei einer Gesamtsanierung von mehr als 90 Prozent der Aussenhüllfläche (Fassade und Dach inkl. Fenster exkl. Wand und Boden
-gegen Erdreich) unter Einhaltung der Einzelbauteilanforderungen,
-besteht Anspruch auf einen Gesamtsanierungsbonus.
-Beitragsbemessung:
-Die Flächenbeiträge der Einzelanforderungen werden verdoppelt.
 
 Ersatzneubauten
 
@@ -906,12 +957,16 @@ Fachspezialisten und Erstellung des Rapport
 Heizsystemwechsel:
 Beitragsbemessung
 Heizimpulsberatung
+Heizimpulsberatung grosses
+Mehrfamilienhaus (> 6 Wohnungen)
 
 300 Fr.
+1500 Fr.
 
 Zusatzbestimmungen
 - Die einzureichenden Unterlagen sind im Fördergesuch
 aufgeführt.
+
 Energieeffizienz
 Beleuchtungsersatz
 
@@ -959,6 +1014,7 @@ Sanierung
 6 Fr./m2 EBF
 3 Fr./m2 EBF
 5 Fr./m2 EBF
+
 20 000 Fr.
 
 Zusatzbestimmungen
