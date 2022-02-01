@@ -4,8 +4,8 @@ sr: "0.748.710.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/487"
 title: "Convenzione del 10 settembre 2010 per la repressione di atti illeciti contro l'aviazione civile internazionale"
 lang: "it"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20200903/it/xml/fedlex-data-admin-ch-eli-cc-2018-487-20200903-it-xml-1.xml"
+version: "2022-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20220202/it/xml/fedlex-data-admin-ch-eli-cc-2018-487-20220202-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di adesione depositato dalla Svizzera l’11 dicembre 2014
 
 Entrata in vigore per la Svizzera il 1° luglio 2018
 
-(Stato 3 settembre 2020)
+(Stato 2 febbraio 2022)
 
 Gli Stati Parte alla presente Convenzione,
 
@@ -313,13 +313,14 @@ Fatto a Pechino il 10 settembre 2010, nelle lingue francese, inglese, araba, cin
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 settembre 2020
+Campo d’applicazione il 2 febbraio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Angola | 11 giugno | 2013 A | 1° luglio | 2018 |
 | Bahrein<sup>*</sup> | 26 ottobre | 2017 A | 1° luglio | 2018 |
 | Benin | 27 ottobre | 2017 | 1° luglio | 2018 |
+| Botswana | 30 aprile | 2021 A | 1° giugno | 2021 |
 | Burkina Faso | 24 settembre | 2019 | 1° novembre | 2019 |
 | Ceca, Repubblica<sup>*</sup> | 2 luglio | 2013 | 1° luglio | 2018 |
 | Cipro | 28 marzo | 2019 | 1° maggio | 2019 |
@@ -328,12 +329,16 @@ Campo d’applicazione il 3 settembre 2020
 | Cuba<sup>*</sup> | 22 marzo | 2013 | 1° luglio | 2018 |
 | Dominicana, Repubblica | 27 novembre | 2012 | 1° luglio | 2018 |
 | Eswatini | 23 novembre | 2016 A | 1° luglio | 2018 |
+| Finlandia* | 28 giugno | 2021 A | 1° agosto | 2021 |
 | Francia | 15 dicembre | 2016 | 1° luglio | 2018 |
 | Gabon | 24 settembre | 2019 A | 1° novembre | 2019 |
+| Gambia | 15 febbraio | 2021 | 1° aprile | 2021 |
 | Ghana | 4 giugno | 2018 | 1° agosto | 2018 |
 | Guyana | 26 febbraio | 2013 A | 1° luglio | 2018 |
+| Honduras* | 23 agosto | 2021 A | 1° ottobre | 2021 |
 | Kazakistan | 20 gennaio | 2019 A | 1° marzo | 2019 |
 | Kuwait | 28 luglio | 2014 A | 1° luglio | 2018 |
+| Lussemburgo | 19 novembre | 2021 A | 1° gennaio | 2022 |
 | Mali | 14 novembre | 2012 | 1° luglio | 2018 |
 | Malta | 26 settembre | 2016 A | 1° luglio | 2018 |
 | Mozambico | 17 agosto | 2016 A | 1° luglio | 2018 |
@@ -342,7 +347,9 @@ Campo d’applicazione il 3 settembre 2020
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)<sup>*</sup> | 17 marzo | 2016 | 1° luglio | 2018 |
 | Panama | 9 ottobre | 2015 | 1° luglio | 2018 |
 | Paraguay | 3 agosto | 2018 | 1° ottobre | 2018 |
+| Portogallo | 22 aprile | 2021 | 1° giugno | 2021 |
 | Romania | 22 giugno | 2018 | 1° agosto | 2018 |
+| Ruanda | 9 dicembre | 2021 A | 1° febbraio | 2022 |
 | Saint Lucia<sup>*</sup> | 12 settembre | 2012 | 1° luglio | 2018 |
 | Sierra Leone | 25 novembre | 2015 | 1° luglio | 2018 |
 | Svezia<sup>*</sup> | 12 luglio | 2018 A | 1° settembre | 2018 |
@@ -351,7 +358,7 @@ Campo d’applicazione il 3 settembre 2020
 | Turkmenistan | 17 giugno | 2019 A | 1° agosto | 2019 |
 | Uganda | 28 novembre | 2017 | 1° luglio | 2018 |
 | Uruguay | 5 dicembre | 2019 A | 1° febbraio | 2020 |
-| * Riserve e dichiarazioniLe riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese ed in inglese si possono consultare sul sito internet (Organizzazione internazionale dell’aviazione civile (OACI) e www.icao.int) > Français > Recueil des traités > Current lists of parties o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. a del DF del 20 giu. 2018 (RU 2018 257).
 [^2]: RS 0.732.011
