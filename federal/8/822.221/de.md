@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Verordnung vom 19. Juni 1995 über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen (Chauffeurverordnung, ARV 1)"
 short: "ARV 1"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220101-de-xml-1.xml"
+version: "2022-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220202/de/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220202-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arbeits- und Ruhezeit der berufsmässigen <br>Motorfahrz
 
 (Chauffeurverordnung, ARV 1)
 
-vom 19. Juni 1995 (Stand am 1. Januar 2022)
+vom 19. Juni 1995 (Stand am 2. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -375,7 +375,7 @@ Der Führer oder die Führerin hat auf dem Einlageblatt folgende Angaben einzutr
 
 ###### Art. 14b[^89] Bedienung des digitalen Fahrtschreibers
 
-<sup>1</sup> Der Führer oder die Führerin hat das Land des Beginns und des Endes der beruflichen Tätigkeit in den Fahrtschreiber einzugeben. Diese Eingabe ist nicht erforderlich, wenn der Fahrtschreiber mit einem Positionsbestimmungsdienst auf der Basis eines Satellitennavigationssystems verbunden ist und diese Angaben automatisch aufzeichnet.[^90]
+<sup>1</sup> Der Führer oder die Führerin hat das Land des Beginns und des Endes der beruflichen Tätigkeit in den Fahrtschreiber einzugeben. Ferner hat er oder sie zu Beginn des nächstmöglichen Halts nach Überqueren der Landesgrenze das Land einzugeben, in das eingereist wurde. Diese Eingaben sind nicht erforderlich, wenn der Fahrtschreiber mit einem Positionsbestimmungsdienst auf der Basis eines Satellitennavigationssystems verbunden ist und diese Angaben automatisch aufzeichnet.[^90]
 
 <sup>2</sup> Die Fahrer- und die Beifahrerkarte müssen während der gesamten beruflichen Tätigkeit eingesteckt bleiben. Beim Einstecken und bei der Entnahme der Fahrerkarte muss der Führer oder die Führerin die Eingabeaufforderungen des Fahrtschreibers mit Ja oder Nein beantworten.[^91]
 
@@ -730,7 +730,7 @@ Diese Verordnung tritt am 1. Oktober 1995 in Kraft.
 [^87]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
 [^88]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
 [^89]: Eingefügt durch Ziff. I der V vom 29. März 2006, in Kraft seit 1. Nov. 2006 (AS 2006 1689).
-[^90]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
+[^90]: Fassung gemäss Ziff. I der V vom 17. Nov. 2021, in Kraft seit 2. Febr. 2022 (AS 2021 792).
 [^91]: Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. Mai 2015 (AS 2015 1089).
 [^92]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
 [^93]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011 (AS 2011 3905).
