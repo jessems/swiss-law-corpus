@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2021-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20210202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20210202-fr-xml-1.xml"
+version: "2022-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20220202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20220202-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 11 septembre 2009
 
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 2 février 2021)
+(Etat le 2 février 2022)
 
 *Préambule*
 
@@ -654,5 +654,5 @@ Champ d’application le 2 décembre 2020
 [^5]: [RO 1984 107]
 [^6]: [RO 1996 116]
 [^7]: [RO 2005 2647]
-[^8]: Prorogé jusqu’au 2 fév. 2022 par la résolution no 471 du 11 septembre 2020 (RO 2020 6601).
+[^8]: Prorogé à nouveau jusqu’au 1er fév. 2024 par la résolution no 473 du 10 sept. 2021 (RO 2022 324; 2020 6601).
 [^9]: RS 0.111
