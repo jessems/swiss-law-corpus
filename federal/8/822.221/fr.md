@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220101-fr-xml-1.xml"
+version: "2022-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20220202/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20220202-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la durée du travail et du repos des conducteurs professionnel
 
 (Ordonnance sur les chauffeurs, OTR 1)
 
-du 19 juin 1995 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 juin 1995 (Etat le 2 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -375,7 +375,7 @@ Le conducteur porte les inscriptions suivantes sur le disque d’enregistrement:
 
 ###### Art. 14b[^91] Utilisation du tachygraphe numérique
 
-<sup>1</sup> Le conducteur saisit le pays du début et de la fin de l’activité professionnelle dans le tachygraphe. Cette manipulation n’est pas nécessaire si le tachygraphe est relié à un service de positionnement reposant sur un système de navigation par satellite et enregistre automatiquement ces données.[^92]
+<sup>1</sup> Le conducteur saisit le pays du début et de la fin de l’activité professionnelle dans le tachygraphe. Il saisit en outre, au début du prochain arrêt possible après le franchissement de la frontière nationale, le pays dans lequel il est entré. Ces manipulations ne sont pas nécessaires si le tachygraphe est relié à un service de positionnement reposant sur un système de navigation par satellite et enregistre automatiquement ces données.[^92]
 
 <sup>2</sup> La carte du conducteur et celle du passager doivent rester insérées pendant toute la durée de l’activité professionnelle. En introduisant et en retirant la carte de conducteur, le conducteur doit répondre par oui ou par non aux ordres de saisie donnés par l’appareil.[^93]
 
@@ -732,7 +732,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1995.
 [^89]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
 [^90]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
 [^91]: Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006 (RO 2006 1689).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1089).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 17 nov. 2021, en vigueur depuis le 2 fév. 2022 (RO 2021 792).
 [^93]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1089).
 [^94]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
 [^95]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3905).
