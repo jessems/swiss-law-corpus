@@ -4,8 +4,8 @@ sr: "0.748.710.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/487"
 title: "Convention du 10 septembre 2010 sur la répression des actes illicites dirigés contre l'aviation civile internationale"
 lang: "fr"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20200903/fr/xml/fedlex-data-admin-ch-eli-cc-2018-487-20200903-fr-xml-1.xml"
+version: "2022-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20220202/fr/xml/fedlex-data-admin-ch-eli-cc-2018-487-20220202-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 11 décembre 2014
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2018
 
-(Etat le 3 septembre 2020)
+(Etat le 2 février 2022)
 
 Les États parties à la présente Convention,
 
@@ -315,25 +315,30 @@ Fait à Pékin le 10 septembre 2010 en langues française, anglaise, arabe, chin
 
 (Suivent les signatures)
 
-Champ d’application le 3 septembre 2020
+Champ d’application le 2 février 2022
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Angola | 11 juin | 2013 A | 1<sup>er</sup> juillet | 2018 |
 | Bahreïn* | 26 octobre | 2017 A | 1<sup>er</sup> juillet | 2018 |
 | Bénin | 27 octobre | 2017 | 1<sup>er</sup> juillet | 2018 |
+| Botswana | 30 avril | 2021 A | 1<sup>er</sup> juin | 2021 |
 | Burkina Faso | 24 septembre | 2019 | 1<sup>er</sup> novembre | 2019 |
 | Chypre | 28 mars | 2019 | 1<sup>er</sup> mai | 2019 |
 | Congo (Brazzaville) | 24 septembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
 | Côte d’Ivoire* | 20 mars | 2015 | 1<sup>er</sup> juillet | 2018 |
 | Cuba* | 22 mars | 2013 | 1<sup>er</sup> juillet | 2018 |
 | Eswatini | 23 novembre | 2016 A | 1<sup>er</sup> juillet | 2018 |
+| Finlande* | 28 juin | 2021 A | 1<sup>er</sup> août | 2021 |
 | France | 15 décembre | 2016 | 1<sup>er</sup> juillet | 2018 |
 | Gabon | 24 septembre | 2019 A | 1<sup>er</sup> novembre | 2019 |
+| Gambie | 15 février | 2021 | 1<sup>er</sup> avril | 2021 |
 | Ghana | 4 juin | 2018 | 1<sup>er</sup> août | 2018 |
 | Guyana | 26 février | 2013 A | 1<sup>er</sup> juillet | 2018 |
+| Honduras* | 23 août | 2021 A | 1<sup>er</sup> octobre | 2021 |
 | Kazakhstan | 20 janvier | 2019 A | 1<sup>er</sup> mars | 2019 |
 | Koweït | 28 juillet | 2014 A | 1<sup>er</sup> juillet | 2018 |
+| Luxembourg | 19 novembre | 2021 A | 1<sup>er</sup> janvier | 2022 |
 | Mali | 14 novembre | 2012 | 1<sup>er</sup> juillet | 2018 |
 | Malte | 26 septembre | 2016 A | 1<sup>er</sup> juillet | 2018 |
 | Mozambique | 17 août | 2016 A | 1<sup>er</sup> juillet | 2018 |
@@ -343,9 +348,11 @@ Champ d’application le 3 septembre 2020
 | Paraguay | 3 août | 2018 | 1<sup>er</sup> octobre | 2018 |
 | Pays-Bas* | 17 mars | 2016 | 1<sup>er</sup> juillet | 2018 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba)* | 17 mars | 2016 | 1<sup>er</sup> juillet | 2018 |
+| Portugal | 22 avril | 2021 | 1<sup>er</sup> juin | 2021 |
 | République dominicaine | 27 novembre | 2012 | 1<sup>er</sup> juillet | 2018 |
 | République tchèque* | 2 juillet | 2013 | 1<sup>er</sup> juillet | 2018 |
 | Roumanie | 22 juin | 2018 | 1<sup>er</sup> août | 2018 |
+| Rwanda | 9 décembre | 2021 A | 1<sup>er</sup> février | 2022 |
 | Sainte-Lucie* | 12 septembre | 2012 | 1<sup>er</sup> juillet | 2018 |
 | Sierra Leone | 25 novembre | 2015 | 1<sup>er</sup> juillet | 2018 |
 | Suède* | 12 juillet | 2018 A | 1<sup>er</sup> septembre | 2018 |

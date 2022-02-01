@@ -4,8 +4,8 @@ sr: "0.748.710.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/487"
 title: "Übereinkommen vom 10. September 2010 über die Bekämpfung widerrechtlicher Handlungen mit Bezug auf die internationale Zivilluftfahrt"
 lang: "de"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20200903/de/xml/fedlex-data-admin-ch-eli-cc-2018-487-20200903-de-xml-1.xml"
+version: "2022-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/487/20220202/de/xml/fedlex-data-admin-ch-eli-cc-2018-487-20220202-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 11. Dezember 2014
 
 In Kraft getreten für die Schweiz am 1. Juli 2018
 
-(Stand am 3. September 2020)
+(Stand am 2. Februar 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -314,25 +314,30 @@ Geschehen zu Peking am 10. September 2010 in arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. September 2020
+Geltungsbereich am 2. Februar 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Angola | 11. Juni | 2013 B | 1. Juli | 2018 |
 | Bahrain* | 26. Oktober | 2017 B | 1. Juli | 2018 |
 | Benin | 27. Oktober | 2017 | 1. Juli | 2018 |
+| Botsuana | 30. April | 2021 B | 1. Juni | 2021 |
 | Burkina Faso | 24. September | 2019 | 1. November | 2019 |
 | Côte d’Ivoire* | 20. März | 2015 | 1. Juli | 2018 |
 | Dominikanische Republik | 27. November | 2012 | 1. Juli | 2018 |
 | Eswatini | 23. November | 2016 B | 1. Juli | 2018 |
+| Finnland* | 28. Juni | 2021 B | 1. August | 2021 |
 | Frankreich | 15. Dezember | 2016 | 1. Juli | 2018 |
 | Gabun | 24. September | 2019 B | 1. November | 2019 |
+| Gambia | 15. Februar | 2021 | 1. April | 2021 |
 | Ghana | 4. Juni | 2018 | 1. August | 2018 |
 | Guyana | 26. Februar | 2013 B | 1. Juli | 2018 |
+| Honduras* | 23. August | 2021 B | 1. Oktober | 2021 |
 | Kasachstan | 20. Januar | 2019 B | 1. März | 2019 |
 | Kongo (Brazzaville) | 24. September | 2019 B | 1. November | 2019 |
 | Kuba* | 22. März | 2013 | 1. Juli | 2018 |
 | Kuwait | 28. Juli | 2014 B | 1. Juli | 2018 |
+| Luxemburg | 19. November | 2021 B | 1. Januar | 2022 |
 | Mali | 14. November | 2012 | 1. Juli | 2018 |
 | Malta | 26. September | 2016 B | 1. Juli | 2018 |
 | Mosambik | 17. August | 2016 B | 1. Juli | 2018 |
@@ -341,6 +346,8 @@ Geltungsbereich am 3. September 2020
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba)* | 17. März | 2016 | 1. Juli | 2018 |
 | Panama | 9. Oktober | 2015 | 1. Juli | 2018 |
 | Paraguay | 3. August | 2018 | 1. Oktober | 2018 |
+| Portugal | 22. April | 2021 | 1. Juni | 2021 |
+| Ruanda | 9. Dezember | 2021 B | 1. Februar | 2022 |
 | Rumänien | 22. Juni | 2018 | 1. August | 2018 |
 | Schweden* | 12. Juli | 2018 B | 1. September | 2018 |
 | Schweiz | 11. Dezember | 2014 B | 1. Juli | 2018 |
