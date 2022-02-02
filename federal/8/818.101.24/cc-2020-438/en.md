@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220131/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220131-en-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220203/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220203-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 31 January 2022)
+of 19 June 2020 (Status as of 3 February 2022)
 
 The Swiss Federal Council,
 
@@ -777,9 +777,11 @@ Annex 6
 - 1.1.1
   The Confederation shall pay the costs of molecular-biological analyses for Sars-CoV-2 in following cases only:
   - a. persons who have symptoms;
-  - b. persons who have been in close contact with an infected person as defined in Article 7 paragraph 1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^110];
-  - c. persons who wish to leave contact quarantine early in accordance with Article 8 of the COVID-19 Special Situation Ordinance;
-  - d. ...
+  - b.
+    persons who have in any of the following periods lived in the same household as or in a similar way have had close contact with:
+    - 1. a person whose infection with Sars-VoV-2 has been confirmed or is probable and who has symptoms: in the 48 hours prior to the appearance of symptoms and for 5 days thereafter,
+    - 2. a person whose infection with Sars-VoV-2 has been confirmed but who is asymptomatic: in the 48 hours prior to the sample being taken and until the person went into isolation;
+  - c. and d. …
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
@@ -797,16 +799,16 @@ Annex 6
   - a.
     when collecting a sample, by:
     - 1.
-      the following service providers under the HIA<sup>[^111]</sup>:
+      the following service providers under the HIA<sup>[^110]</sup>:
       - – doctors
       - – pharmacists
       - – hospitals
-      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^112] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
+      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^111] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
       - – care homes
       - – organisations that provide nursing services and other assistance at home,
     - 2. test centres operated by or on behalf of a canton,
     - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
-    - 4. assistants as defined in the InvIA[^113];
+    - 4. assistants as defined in the InvIA[^112];
   - b. when an analysis is conducted, by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 1.1.3
   It shall pay a maximum of 153.50 francs of the cost of molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
@@ -932,9 +934,11 @@ Annex 6
 - 1.4.1.
   The Confederation shall pay the costs of immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard in the following cases only:
   - a. persons who have symptoms;
-  - b. persons who have been in close contact with an infected person as defined in Article 7 paragraph 1 of the COVID-19 Special Situation Ordinance;
-  - c. persons who wish to leave contact quarantine early in accordance with Article 8 of the COVID-19 Special Situation Ordinance;
-  - d. ...
+  - b.
+    persons who have in any of the following periods lived in the same household as or in a similar way have had close contact with:
+    - 1. a person whose infection with Sars-VoV-2 has been confirmed or is probable and who has symptoms: in the 48 hours prior to the appearance of symptoms and for 5 days thereafter,
+    - 2. a person whose infection with Sars-VoV-2 has been confirmed but who is asymptomatic: in the 48 hours prior to the sample being taken and until the person went into isolation;
+  - c. and d. …
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
@@ -942,9 +946,9 @@ Annex 6
     - 1. in accordance with Number 1.2,
     - 2. in accordance with Numbers 1.7, 2.2 and 3.2;
   - i. as part of outbreak investigation and control procedures ordered by a doctor:
-  - j.[^114] ...
+  - j.[^113] ...
   - k. children under the age of 16;
-  - l. persons who can prove that they cannot be vaccinated on medical grounds; as proof, a medical certificate is required from a doctor who who is authorised to practise their profession under their own professional responsibility under the Medical Professions Act of 23 June 2006[^115];
+  - l. persons who can prove that they cannot be vaccinated on medical grounds; as proof, a medical certificate is required from a doctor who who is authorised to practise their profession under their own professional responsibility under the Medical Professions Act of 23 June 2006[^114];
   - m. visitors to hospitals, homes for the elderly and care homes and other socio-medical institutions that admit persons for treatment or care, rehabilitation or for socio-professional rehabilitation or employment;
   - n. persons who do not fall under letters a–m, provided they have already received one dose of a vaccine but they are not vaccinated in accordance with Annex 1*a* number 1, for six weeks from receiving the single dose of the vaccine, in the case of the Janssen Ad26.COV2.S / Covid-19 vaccine, for 22 days.
   - o. any persons who do not fall under letters a–n.
@@ -1212,7 +1216,7 @@ Annex 6
 | – surcharge for additional sampling up to a maximum pool size of 25– for conducting a centralised pool in cases under number 3.2.1 letters b and c for the creation of each pool | 8 Fr. 18.50 Fr. |
 | For issuing the COVID-19 test certificate | 2.50 Fr. |
 
-### 3.3[^116] ...
+### 3.3[^115] ...
 
 ## 4 Limitations
 
@@ -1438,10 +1442,9 @@ According to the current state of science, a high risk can only be assumed for c
 [^107]: SR 818.102.2
 [^108]: SR 812.213
 [^109]: SR 930.115
-[^110]: SR 818.101.26
-[^111]: SR 832.10
-[^112]: SR 832.102
-[^113]: SR 831.20
-[^114]: In force until 10 Oct. 2021 (AS 2021 145, 507, 582).
-[^115]: SR 811.11
-[^116]: In force until 30 Sept. 2021 (AS 2021 507).
+[^110]: SR 832.10
+[^111]: SR 832.102
+[^112]: SR 831.20
+[^113]: In force until 10 Oct. 2021 (AS 2021 145, 507, 582).
+[^114]: SR 811.11
+[^115]: In force until 30 Sept. 2021 (AS 2021 507).
