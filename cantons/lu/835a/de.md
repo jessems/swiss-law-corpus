@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-06"
-source: "https://www.lexfind.ch/tolv/211054/de"
+version: "2022-02-03"
+source: "https://www.lexfind.ch/tolv/213670/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 3. Dezember 2021 (Stand 6. Dezember 2021)
+vom 3. Dezember 2021 (Stand 3. Februar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 2 und
@@ -81,10 +81,8 @@ Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
 § 4
 
 Maskenpflicht in Bildungseinrichtungen
-Die Lernenden ab der 1. Klasse der Primarschule (ausgenommen Basisstufe) und die
-Lernenden der Sekundarstufen I und II, die Lehrpersonen und die Fachpersonen der
-schulischen Dienste sowie Dritte müssen in den Innenräumen der Bildungseinrichtungen
-eine Gesichtsmaske tragen.
+Die Lernenden der Sekundarstufen I und II, die Lehrpersonen und die Fachpersonen
+der schulischen Dienste sowie Dritte müssen in den Innenräumen der Bildungseinrichtungen eine Gesichtsmaske tragen. *
 1
 
 2
@@ -191,18 +189,23 @@ Nr. 835a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 4 Abs. 1
 
 Beschlussdatum
 03.12.2021
+02.02.2022
 
 Inkrafttreten
 06.12.2021
+03.02.2022
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2021-087
+G 2022-009
 
 6
 
@@ -211,15 +214,20 @@ Nr. 835a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 03.12.2021
+02.02.2022
 
 Inkrafttreten
 06.12.2021
+03.02.2022
 
 Element
 Erlass
+§ 4 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Fundstelle G
 G 2021-087
+G 2022-009
