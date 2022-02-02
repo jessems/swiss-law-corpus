@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220131-fr-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220203/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220203-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 31 janvier 2022)
+du 19 juin 2020 (Etat le 3 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -66,7 +66,7 @@ Par pays ou région à risque, on entend notamment tout pays ou toute région o�
 Se voient refuser l’entrée les personnes suivantes qui souhaitent entrer en Suisse pour un séjour non soumis à autorisation d’une durée de trois mois au plus sans avoir pour but d’exercer une activité lucrative (art. 10 de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration[^8]):
 
 - a. les étrangers en provenance d’un pays à risque ou d’une région à risque qui souhaitent entrer en Suisse et qui ne peuvent se prévaloir de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)[^9] ou de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (convention AELE)[^10];
-- b. et c.[^11] ... .[^12]
+- b. et c.[^11] … .[^12]
 
 <sup>2</sup>
 
@@ -521,7 +521,7 @@ Les tests rapides SARS-CoV-2 avec application par un professionnel autorisés en
 
 <sup>2</sup> Elle a effet jusqu’au 13 septembre 2020.[^99]
 
-<sup>3</sup> ...[^100]
+<sup>3</sup> …[^100]
 
 <sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2021, sous réserve de l’al. 5.[^101]
 
@@ -767,9 +767,11 @@ Annexe 6
 - 1.1.1
   La Confédération ne prend en charge les coûts des analyses de biologie moléculaire pour le SARS-CoV-2 que dans les cas suivants:
   - a. pour les personnes symptomatiques;
-  - b. pour les personnes qui ont eu un contact étroit au sens de l’art. 7, al. 1, de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^110];
-  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 8 de l’ordonnance COVID-19 situation particulière;
-  - d. ...
+  - b.
+    pour les personnes qui faisaient ménage commun ou ont eu des contacts réguliers et étroits comparables dans un des laps de temps suivants:
+    - 1. avec une personne dont l’infection au SARS-CoV-2 est confirmée ou probable et qui est symptomatique: les 48 heures précédant l’apparition des symptômes et les 5 jours qui suivent,
+    - 2. avec une personne dont l’infection au SARS-CoV-2 est confirmée et qui est asymptomatique: les 48 heures précédant le prélèvement de l’échantillon et jusqu’à l’isolement de la personne;
+  - c et d. …
   - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement été en contact étroit avec une personne infectée au SARS-CoV-2;
   - f. pour les personnes domiciliées à l’étranger qui travaillent ou suivent une formation en Suisse, à condition qu’elles aient l’obligation, à l’entrée dans leur pays de domicile, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
   - g. pour les personnes domiciliées en Suisse qui travaillent ou suivent une formation à l’étranger, à condition qu’elles aient l’obligation, à l’entrée dans le pays étranger, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
@@ -786,17 +788,17 @@ Annexe 6
   - a.
     pour le prélèvement de l’échantillon par:
     - 1.
-      les fournisseurs de prestations suivants visés par la LAMal<sup>[^111]</sup>:
+      les fournisseurs de prestations suivants visés par la LAMal<sup>[^110]</sup>:
       - – médecins
       - – pharmaciens
       - – hôpitaux
-      - – laboratoires visés à l’art. 54, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)<sup>[^112]</sup> et laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp
+      - – laboratoires visés à l’art. 54, al. 3, de l’ordonnance du 27 juin 1995 sur l’assurance-maladie (OAMal)<sup>[^111]</sup> et laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp
       - – établissements médico-sociaux
       - – organisations de soins et d’aide à domicile,
     - 2. les centres de tests exploités par le canton ou sur son mandat,
     - 3. les institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation,
-    - 4. les assistants au sens de la LAI[^113];
-- b. pour l’analyse par les laboratoires visés à l’art. 54, al. 3, OAMal<sup>[^114]</sup> et les laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp.
+    - 4. les assistants au sens de la LAI[^112];
+- b. pour l’analyse par les laboratoires visés à l’art. 54, al. 3, OAMal<sup>[^113]</sup> et les laboratoires d’hôpitaux visés à l’art. 54, al. 2, OAMal, qui disposent d’une autorisation conformément à l’art. 16, al. 1, LEp.
 - 1.1.3
   Elle prend en charge au maximum 153,50 francs pour les analyses de biologie moléculaire pour le SARS-CoV-2. Ce montant comprend les prestations et les coûts suivants:
   - a. pour le prélèvement de l’échantillon:
@@ -922,9 +924,11 @@ Annexe 6
 - 1.4.1
   La Confédération prend en charge les coûts pour les analyses des antigènes du SARS-CoV-2 par immunologie et pour les tests rapides SARS-CoV-2 avec application par un professionnel dans les cas suivants:
   - a. pour les personnes symptomatiques;
-  - b. pour les personnes qui ont eu un contact étroit au sens de l’art. 7, al. 1, de l’ordonnance COVID-19 situation particulière;
-  - c. pour les personnes souhaitant mettre fin de manière anticipée à une quarantaine-contact en vertu de l’art. 8 de l’ordonnance COVID-19 situation particulière;
-  - d. ...
+  - b.
+    pour les personnes qui faisaient ménage commun ou ont eu des contacts réguliers et étroits comparables dans un des laps de temps suivants:
+    - 1. avec une personne dont l’infection au SARS-CoV-2 est confirmée ou probable et qui est symptomatique: les 48 heures précédant l’apparition des symptômes et les 5 jours qui suivent,
+    - 2. avec une personne dont l’infection au SARS-CoV-2 est confirmée et qui est asymptomatique: les 48 heures précédant le prélèvement de l’échantillon et jusqu’à l’isolement de la personne;
+  - c et d. …
   - e. pour les personnes qui reçoivent une notification de l’application SwissCovid selon laquelle elles ont potentiellement eu un contact étroit avec une personne infectée au SARS-CoV-2; la Confédération prend en charge les coûts pour un test unique;
   - f. pour les personnes domiciliées à l’étranger qui travaillent ou suivent une formation en Suisse, à condition qu’elles aient l’obligation, à l’entrée dans leur pays de domicile, de présenter un résultat négatif à une analyse des antigènes du SARS-CoV-2 par immunologie ou à un test rapide SARS-CoV-2 avec application par un professionnel et que les coûts ne soient pas pris en charge autrement;
   - g. pour les personnes domiciliées en Suisse qui travaillent ou suivent une formation à l’étranger, à condition qu’elles aient l’obligation, à l’entrée dans le pays étranger, de présenter un résultat négatif à une analyse des antigènes du SARS-CoV-2 par immunologie ou à un test rapide SARS-CoV-2 avec application par un professionnel et que les coûts ne soient pas pris en charge autrement;
@@ -932,13 +936,13 @@ Annexe 6
     - 1. au sens du ch. 1.2,
   - 2. au sens des ch. 1.7, 2.2 et 3.2;
   - i. pour un contrôle et une enquête d’entourage ordonnés par un médecin;
-  - j.[^115] ...
+  - j.[^114] …
   - k. pour les enfants de moins de 16 ans;
-  - l. pour les personnes pouvant attester qu’elles ne peuvent pas se faire vacciner pour des motifs médicaux; l’invocation de raisons médicales doit pouvoir être attestée par un certificat délivré par un médecin titulaire d’une autorisation d’exercer sa profession sous sa propre responsabilité professionnelle au sens de la loi du 23 juin 2006 sur les professions médicales[^116];
+  - l. pour les personnes pouvant attester qu’elles ne peuvent pas se faire vacciner pour des motifs médicaux; l’invocation de raisons médicales doit pouvoir être attestée par un certificat délivré par un médecin titulaire d’une autorisation d’exercer sa profession sous sa propre responsabilité professionnelle au sens de la loi du 23 juin 2006 sur les professions médicales[^115];
   - m. pour les visiteurs des hôpitaux, des établissements médico-sociaux et des autres institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation;
   - n. pour les personnes qui ne remplissent pas les critères des let. a à m, si elles ont reçu une dose de vaccin mais qu’elles ne sont pas encore vaccinées conformément à l’annexe 1*a*, ch. 1, pendant 6 semaines à compter de l’administration du vaccin; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen pendant 22 jours;
   - o. pour toutes les personnes qui ne sont pas visées par les let. a à n.
-- 1.4.2 ...
+- 1.4.2 …
 - 1.4.3
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - a.
@@ -1084,7 +1088,7 @@ Annexe 6
     - 2. les centres de tests exploités par le canton ou sur son mandat,
     - 3. les institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation,
     - 4. les assistants visés par la LAI.
-- 2.1.3 2.1.3 Elle prend en charge au maximum 30,50 francs pour un test rapide SARS-CoV-2 avec application par un professionnel. Ce montant comprend les prestations et les coûts suivants:
+- 2.1.3 Elle prend en charge au maximum 30,50 francs pour un test rapide SARS-CoV-2 avec application par un professionnel. Ce montant comprend les prestations et les coûts suivants:
 
 | Prestation | Montant maximal |
 |---|---|
@@ -1159,7 +1163,7 @@ Annexe 6
   - b. lors de tests ciblés et répétitifs dans des entreprises et des associations, dans la mesure où le service cantonal compétent présente un projet à l’OFSP.
   - c. lorsqu’une personne-contact est en quarantaine et qu’un dépistage ciblé et répétitif est effectué au moins une fois par semaine dans l’entreprise dans laquelle travaille la personne-contact;
   - d. …
-- 3.1.2 ...
+- 3.1.2 …
 - 3.1.3
   Elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le ch. 3.1.1 uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - 1.
@@ -1204,7 +1208,7 @@ Annexe 6
 | – pour la réalisation d’un pooling centralisé dans les cas visés au ch. 3.2.1, par création de pool | 18,50 francs |
 | Pour l’établissement du certificat de test COVID-19 | 2,50 francs |
 
-### 3.3[^117] …
+### 3.3[^116] …
 
 ## 4 Limitations
 
@@ -1430,11 +1434,10 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^107]: RS 818.102.2
 [^108]: RS 812.213
 [^109]: RS 930.115
-[^110]: RS 818.101.26
-[^111]: RS 832.10
-[^112]: RS 832.102
-[^113]: RS 831.20
-[^114]: RS 832.102
-[^115]: En vigueur jusqu’au 10 oct. 2021 (RO 2021 145, 507, 582).
-[^116]: RS 811.11
-[^117]: En vigueur jusqu’au 30 sept. 2021 (RO 2021 507).
+[^110]: RS 832.10
+[^111]: RS 832.102
+[^112]: RS 831.20
+[^113]: RS 832.102
+[^114]: En vigueur jusqu’au 10 oct. 2021 (RO 2021 145, 507, 582).
+[^115]: RS 811.11
+[^116]: En vigueur jusqu’au 30 sept. 2021 (RO 2021 507).
