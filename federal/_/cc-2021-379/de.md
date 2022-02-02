@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220131/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220131-de-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220203/de/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220203-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 23. Juni 2021 (Stand am 31. Januar 2022)
+vom 23. Juni 2021 (Stand am 3. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -108,52 +108,11 @@ Sozialmedizinische Institutionen können nach Rücksprache mit der zuständigen 
 
 <sup>6</sup> Welche Personen im Sinne von Absatz 5 Buchstabe a als geimpft gelten, wird in Anhang 2 geregelt.
 
-# 3. Abschnitt: Massnahmen betreffend die Kontaktquarantäne und die Absonderung
+# 3. Abschnitt: Massnahmen betreffend die Absonderung[^18]
 
-###### Art. 7[^18] Anordnung der Kontaktquarantäne
+###### Art. 7 und 8[^19]
 
-<sup>1</sup>
-
-Die zuständige kantonale Behörde stellt Personen unter Kontaktquarantäne, die in einem der folgenden Zeiträume im selben Haushalt lebten oder in ähnlicher Weise regelmässigen und engen Kontakt hatten mit:
-
-- a. einer Person, deren Ansteckung mit Sars-CoV-2 bestätigt oder wahrscheinlich ist und die symptomatisch ist: in den letzten 48 Stunden vor dem Auftreten der Symptome und bis 5 Tage danach;
-- b. einer Person, deren Ansteckung mit Sars-CoV-2 bestätigt ist und die asymptomatisch ist: in den letzten 48 Stunden vor der Probenentnahme und bis zur Absonderung der Person.
-
-<sup>2</sup>
-
-Von der Kontaktquarantäne ausgenommen sind Personen, die:
-
-- a. nachweisen, dass sie gegen Covid-19 geimpft wurden: für die in Anhang 2 festgelegten Impfstoffe und festgelegte Dauer;
-- b. nachweisen, dass sie sich mit Sars-CoV-2 angesteckt haben und als genesen gelten: für die in Anhang 2 festgelegte Dauer;
-- c. eine Tätigkeit ausüben, die für die Gesellschaft von grosser Bedeutung ist und bei der ein akuter Personalmangel herrscht: während der Ausübung der beruflichen Tätigkeit und auf dem Arbeitsweg.
-
-<sup>3</sup>
-
-Die zuständige kantonale Behörde kann Personen oder Kategorien von Personen während der Ausübung der beruflichen Tätigkeit und auf dem Arbeitsweg von der Kontaktquarantäne ausnehmen, sofern sie in Betrieben tätig sind, die über ein Testkonzept verfügen, das gewährleistet, dass:
-
-- a. die Mitarbeitenden einfachen Zugang zu Tests haben und regelmässig über die Vorteile der Tests informiert werden;
-- b. die Mitarbeitenden sich mindestens einmal pro Woche testen lassen können;
-- c. die Voraussetzungen für die Übernahme der Kosten der Tests durch den Bund nach Anhang 6 Ziffern 3.1 und 3.2 der Covid-19-Verordnung 3 vom 19. Juni 2020[^19] erfüllt sind.
-
-<sup>4</sup> Die Personen nach den Absätzen 2 Buchstabe c und 3 müssen ausserhalb ihrer Wohnung oder Unterkunft eine Gesichtsmaske tragen und den erforderlichen Abstand zu anderen Personen einhalten. Sie müssen sich ausserhalb der beruflichen Tätigkeit und des Arbeitswegs an die Kontaktquarantäne halten.
-
-<sup>5</sup>
-
-Die zuständige kantonale Behörde kann in begründeten Fällen für bestimmte Personen oder Kategorien von Personen:
-
-- a. weitere Ausnahmen von der Kontaktquarantäne bewilligen, Erleichterungen gewähren oder die Kontaktquarantäne vorzeitig aufheben;
-- b. eine längere Dauer der Kontaktquarantäne anordnen;
-- c. eine Kontaktquarantäne vorsehen, obwohl die Voraussetzungen nach Absatz 1 nicht erfüllt oder die Voraussetzungen nach den Absätzen 2 Buchstabe c oder 3 erfüllt sind.
-
-<sup>6</sup> Sie informiert das BAG über Massnahmen gegenüber Kategorien von Personen nach Absatz 5.
-
-###### Art. 8[^20] Dauer der Kontaktquarantäne
-
-<sup>1</sup> Die Kontaktquarantäne dauert 5 Tage ab dem Zeitpunkt des letzten engen Kontakts mit der Person nach Artikel 7 Absatz 1.
-
-<sup>2</sup> Anderslautende Anordnungen der zuständigen kantonalen Behörde nach Artikel 7 Absatz 5 bleiben vorbehalten.
-
-###### Art. 9[^21] Absonderung
+###### Art. 9[^20] …[^21]
 
 <sup>1</sup> Die zuständige kantonale Behörde ordnet bei Personen, die an Covid-19 erkrankt sind oder sich mit Sars-CoV-2 angesteckt haben, eine Absonderung von 5 Tagen an.
 
@@ -419,24 +378,24 @@ In Innenräumen, einschliesslich Fahrzeugen, in denen sich mehr als eine Person 
 - a. Tätigkeiten ausüben, bei denen aus Sicherheitsgründen oder aufgrund der Art der Tätigkeit keine Maske getragen werden kann; oder
 - b. nach Artikel 6 Absatz 2 Buchstaben b, c, e und f keine Gesichtsmaske tragen müssen.
 
-<sup>3</sup> Die Arbeitgeber sehen weitere Massnahmen nach dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung) vor, namentlich die physische Trennung, getrennte Teams, regelmässiges Lüften oder das Tragen von Gesichtsmasken im Freien.
+<sup>3</sup> Die Arbeitgeber sehen weitere Massnahmen nach dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung) vor, namentlich die Möglichkeit, die Arbeitsverpflichtungen von zu Hause aus zu erfüllen, die physische Trennung, getrennte Teams, regelmässiges Lüften oder das Tragen von Gesichtsmasken im Freien.[^47]
 
 <sup>4</sup>
 
 Sie sind unter den folgenden Voraussetzungen berechtigt, zu überprüfen, ob ihre Arbeitnehmerinnen und Arbeitnehmer über ein Impf-, Genesungs- oder Testzertifikat verfügen:
 
-- a. Die Überprüfung dient einzig der Festlegung von angemessenen Schutzmassnahmen oder der Umsetzung des Testkonzepts nach Artikel 7 Absatz 3.
+- a.[^48] Die Überprüfung dient einzig der Festlegung von angemessenen Schutzmassnahmen.
 - b. Das Ergebnis der Überprüfung wird nicht für andere Zwecke verwendet.
 - c. Die Überprüfung und die daraus abgeleiteten Massnahmen werden schriftlich festgehalten.
 - d. Die Arbeitnehmerinnen und Arbeitnehmer oder deren Vertretung werden vorgängig angehört.
 
-<sup>5</sup> Die Arbeitgeber sind verpflichtet sicherzustellen, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen von zu Hause aus erfüllen, wo dies aufgrund der Art der Aktivität möglich und mit verhältnismässigem Aufwand umsetzbar ist. Sie treffen die geeigneten organisatorischen und technischen Massnahmen.
+<sup>5</sup> …[^49]
 
-<sup>6</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^47].
+<sup>6</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^50].
 
 ###### Art. 26 Vollzug, Kontrollen und Mitwirkungspflichten
 
-<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^48] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^49] über die Unfallversicherung.
+<sup>1</sup> Der Vollzug von Artikel 25 obliegt in Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^51] den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981[^52] über die Unfallversicherung.
 
 <sup>2</sup> Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten jederzeit unangemeldet Kontrollen durchführen.
 
@@ -459,7 +418,7 @@ Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Fo
 
 # 7. Abschnitt: Strafbestimmungen
 
-###### Art. 28[^50]
+###### Art. 28[^53]
 
 Mit Busse wird bestraft, wer:
 
@@ -476,7 +435,7 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 29
 
-<sup>1</sup> Das Eidgenössische Departement des Innern führt die Anhänge 1, 2 und 4 gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.[^51]
+<sup>1</sup> Das Eidgenössische Departement des Innern führt die Anhänge 1, 2 und 4 gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.[^54]
 
 <sup>2</sup> Es führt Anhang 1 im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung nach, Anhang 2 nach Anhörung der Eidgenössischen Kommission für Impffragen.
 
@@ -484,7 +443,7 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^52] wird aufgehoben.
+Die Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^55] wird aufgehoben.
 
 ###### Art. 31 Änderung anderer Erlasse
 
@@ -492,13 +451,17 @@ Die Änderung anderer Erlasse ist in Anhang 3 geregelt.
 
 ###### Art. 32 Übergangsbestimmung
 
-Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^53] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
+Bewilligungen für Pilotprojekte, die gestützt auf Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^56] erteilt worden sind, bleiben bis am 30. Juni 2021 gültig.
 
-###### Art. 32a[^54] Übergangsbestimmung zur Änderung vom 19. Januar 2022
+###### Art. 32a[^57] Übergangsbestimmung zur Änderung vom 19. Januar 2022
 
 <sup>1</sup> Bis zum 13. Februar 2022 haben Personen mit einem Attest, das belegt, dass sie aus medizinischen Gründen weder geimpft noch getestet werden können, den gleichen Zugang zu Einrichtungen, Betrieben oder Veranstaltungen wie Personen, die sowohl über ein Impf- oder Genesungs- als auch über ein Testzertifikat verfügen. Die Ausnahme von der Maskenpflicht nach Artikel 6 Absatz 2 Buchstabe i gilt für sie nicht.
 
-<sup>2</sup> Das Attest muss von einer in der Schweiz niedergelassenen Ärztin oder einem in der Schweiz niedergelassenen Arzt ausgestellt sein, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^55] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
+<sup>2</sup> Das Attest muss von einer in der Schweiz niedergelassenen Ärztin oder einem in der Schweiz niedergelassenen Arzt ausgestellt sein, die oder der nach dem Medizinalberufegesetz vom 23. Juni 2006[^58] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
+
+###### Art. 32b[^59] Übergangsbestimmung zur Änderung vom 2. Februar 2022
+
+Für Personen, die beim Inkrafttreten der Änderung vom 2. Februar 2022 unter Quarantäne gestellt sind, ist die Quarantäne auf den Zeitpunkt des Inkrafttretens dieser Änderung aufgehoben.
 
 ###### Art. 33 Inkrafttreten und Geltungsdauer
 
@@ -540,7 +503,7 @@ Anhang 1
 
 Das Schutzkonzept enthält Massnahmen in Bezug auf:
 
-- a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals sowie der elektronischen Überprüfung von Zertifikaten mit der Überprüfungs-App nach Artikel 29 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^56] oder einer anderen App, die datenminimierte Zertifikate nach Artikel 28 der Covid-19-Verordnung Zertifikate validieren kann und den in Artikel 29 Absatz 2 Buchstabe a und b der Covid-19-Verordnung Zertifikate genannten Grundsätzen entspricht;
+- a. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals sowie der elektronischen Überprüfung von Zertifikaten mit der Überprüfungs-App nach Artikel 29 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^60] oder einer anderen App, die datenminimierte Zertifikate nach Artikel 28 der Covid-19-Verordnung Zertifikate validieren kann und den in Artikel 29 Absatz 2 Buchstabe a und b der Covid-19-Verordnung Zertifikate genannten Grundsätzen entspricht;
 - b. die Überprüfung der Identität der Personen im Rahmen der Zugangskontrolle nach Buchstabe a; diese muss anhand eines geeigneten Identitätsnachweises mit Foto erfolgen;
 - c.
   die Bearbeitung von Personendaten im Rahmen der Zugangskontrolle nach Buchstabe a; dabei gilt Folgendes:
@@ -555,28 +518,27 @@ Das Schutzkonzept enthält Massnahmen in Bezug auf:
 
 Anhang 2
 
-(Art. 6 Abs. 5 und 6, 7 Abs. 2 sowie 29)
+(Art. 6 Abs. 5 und 6 sowie Art. 29)
 
-# Vorgaben für die Ausnahmen von der Maskenpflicht und von der Kontaktquarantäne für geimpfte und genesene Personen
+# Vorgaben für die Ausnahmen von der Maskenpflicht für geimpfte und genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen
 
 ## 1 Geimpfte Personen
 
 - 1.1
-  Als geimpfte Personen im Sinne dieser Verordnung gelten Personen, die mit einem Impfstoff geimpft wurden, der:
+  Als geimpfte Personen im Sinne von Artikel 6 Absatz 5 Buchstabe a gelten Personen, die mit einem Impfstoff geimpft wurden, der:
   - a. über eine Zulassung in der Schweiz verfügt und gemäss den Empfehlungen des BAG vollständig verimpft wurde;
   - b. über eine Zulassung der Europäischen Arzneimittelagentur für die Europäische Union verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
 - 1.2 Die Dauer, während der geimpfte Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. a) ausgenommen sind, beträgt 270 Tage ab vollständig erfolgter Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 270 Tage ab dem 22. Tag nach erfolgter Impfung.
-- 1.3 Die Dauer, während der geimpfte Personen nach der Impfung von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. a) ausgenommen sind, beträgt 120 Tage ab vollständig erfolgter Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 120 Tage ab dem 22. Tag nach erfolgter Impfung.
 
 ## 2 Genesene Personen
 
 - 2.1
   Während der folgenden Zeitdauern sind genesene Bewohnerinnen und Bewohner sozialmedizinischer Institutionen von der Maskenpflicht (Art. 6 Abs. 5 Bst. b) ausgenommen:
   - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2, eines Sars-CoV-2-Schnelltests zur Fachanwendung oder einer laborbasierten immunologischen Analyse auf Sars-CoV-2-Antigene: vom Ende der Absonderung bis zum 270. Tag ab Bestätigung der Ansteckung;
-  - b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^57]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
-- 2.2 Genesene Personen sind während folgender Zeitdauer von der Kontaktquarantäne (Art. 7 Abs. 2 Bst. b) ausgenommen: vom 6. bis zum 120. Tag ab Bestätigung der Ansteckung durch eine molekularbiologische Analyse auf Sars-CoV-2, einen Sars-CoV-2-Schnelltest zur Fachanwendung oder eine laborbasierte immunologische Analyse auf Sars-CoV-2-Antigene.
+  - b. im Falle einer Analyse auf Sars-CoV-2-Antikörper nach Artikel 16 Absatz 3 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^61]: während der Dauer der Gültigkeit des entsprechenden Zertifikats.
+- 2.2 …
 - [tab]
 
 Anhang 3
@@ -587,7 +549,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^58]
+…[^62]
 
 Anhang 4
 
@@ -626,10 +588,10 @@ Als medizinische Gründe dafür, dass sich eine Person nicht impfen lassen kann,
 [^15]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
 [^16]: Eingefügt durch Ziff. I der V vom 3. Dez. 2021 (Ausweitung der Pflicht zum Tragen einer Gesichtsmaske und der Zugangsbeschränkung auf Personen mit einem Zertifikat) (AS 2021 813). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
 [^17]: Aufgehoben durch Ziff. I der V vom 8. Sept. 2021 (Ausweitung der Verwendung des Covid-19-Zertifikats), mit Wirkung vom 13. Sept. 2021 bis zum 31. März 2022 (AS 2021 542; 2022 21).
-[^18]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
-[^19]: SR 818.101.24
+[^18]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
+[^19]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
 [^20]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
-[^21]: Fassung gemäss Ziff. I der V vom 12. Jan. 2022 (Kontaktquarantäne und Absonderung), in Kraft seit 13. Jan. 2022 (AS 2022 5).
+[^21]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
 [^22]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21, 29).
 [^23]: SR 818.102.2
 [^24]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21, 29).
@@ -655,15 +617,19 @@ Als medizinische Gründe dafür, dass sich eine Person nicht impfen lassen kann,
 [^44]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
 [^45]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
 [^46]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022, Abs. 5 in Kraft bis zum 28. Febr. 2022 (AS 2022 21).
-[^47]: SR 818.101.24
-[^48]: SR 822.11
-[^49]: SR 832.20
-[^50]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
-[^51]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
-[^52]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^53]: AS 2021 297
-[^54]: Eingefügt durch Anhang Ziff. 2 der V vom 3. Nov. 2021 (AS 2021 653). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
-[^55]: SR 811.11
-[^56]: SR 818.102.2
-[^57]: SR 818.102.2
-[^58]: Die Änderungen können unter AS 2021 379 konsultiert werden.
+[^47]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
+[^48]: Fassung gemäss Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
+[^49]: Aufgehoben durch Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
+[^50]: SR 818.101.24
+[^51]: SR 822.11
+[^52]: SR 832.20
+[^53]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^54]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^55]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^56]: AS 2021 297
+[^57]: Eingefügt durch Anhang Ziff. 2 der V vom 3. Nov. 2021 (AS 2021 653). Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^58]: SR 811.11
+[^59]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
+[^60]: SR 818.102.2
+[^61]: SR 818.102.2
+[^62]: Die Änderungen können unter AS 2021 379 konsultiert werden.

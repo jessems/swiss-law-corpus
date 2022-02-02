@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinance of 23 June 2021 on Measures during the Special Situation to combat the COVID-19 Epidemic"
 short: "COVID-19 Special Situation Ordinance"
 lang: "en"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220131/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220131-en-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220203/en/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220203-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Measures during the Special Situation <br>to combat the COVID-19
 
 (COVID-19 Special Situation Ordinance)
 
-of 23 June 2021 (Status as of 31 January 2022)
+of 23 June 2021 (Status as of 3 February 2022)
 
 The Swiss Federal Council,
 
@@ -111,52 +111,11 @@ Socio-medical institutions may in consultation with the responsible cantonal aut
 
 <sup>6</sup> The persons who are regarded as vaccinated in terms of paragraph 5 letter a are defined in Annex 2.
 
-# Section 3 Measures relating to Contact Quarantine and Isolation
+# Section 3 Measures relating to Isolation[^18]
 
-###### Art. 7[^18] Ordering contact quarantine
+###### Art. 7 and 8[^19]
 
-<sup>1</sup>
-
-The responsible cantonal authority shall place into quarantine persons who within the periods specified below have lived in the same household as or in a similar manner have had regular and close contact with the following persons:
-
-- a. a person whose infection with Sars-CoV-2 has been confirmed or is probable and who is displaying symptoms, where contact takes place in the period from 48 hours before the symptoms began until 5 days thereafter;
-- b. a person whose infection with Sars-CoV-2 has been confirmed but who is asymptomatic, where contact takes place in the period from 48 hours before the person was tested until the person goes into isolation.
-
-<sup>2</sup>
-
-The following persons are exempt from contact quarantine:
-
-- a. persons who prove that they have been vaccinated against COVID-19: for the vaccines and period specified in Annex 2;
-- b. persons who prove that they were infected with Sars-CoV-2 and have recovered: for the period specified in Annex 2;
-- c. persons who carry out an activity that is of high importance to society and for which there is an acute shortage of staff; while working and when travelling to work.
-
-<sup>3</sup>
-
-The responsible cantonal authority may exempt specific persons or categories of persons from contact quarantine while working and when travelling to work provided they work for businesses that have a testing plan that guarantees that:
-
-- a. the employees have simple access to tests and are regularly informed of the advantages of the tests;
-- b. the employees are able to take a test at least once a week;
-- c. the requirements are met for the Confederation to pay the cost of the tests in accordance with Annex 6 Sections 3.1 and 3.2 the COVID-19 Ordinance 3 of 19 June 2020[^19].
-
-<sup>4</sup> The persons mentioned in paragraphs 2 letter c and 3 must wear a face mask outside their homes or accommodation and maintain the required distance from other persons. They must remain in contact quarantine when not at work or travelling to work.
-
-<sup>5</sup>
-
-In respect of specific persons or categories of persons, the responsible cantonal authority may in justified cases:
-
-- a. authorise additional exemptions from or relaxations of the regulations on contact quarantine or terminate contact quarantine early;
-- b. order contact quarantine for a longer duration;
-- c. provide for contact quarantine even though the requirements under paragraph 1 are not met or the requirements under paragraphs 2 letter c or 3 are met.
-
-<sup>6</sup> It shall notify the FOPH of measures taken in respect of specific categories of persons under paragraph 5.
-
-###### Art. 8[^20] Duration of contact quarantine
-
-<sup>1</sup> Contact quarantine shall last for 5 days from the time of last close contact with the person under Article 7 paragraph 1.
-
-<sup>2</sup> Orders issued by the responsible cantonal authority in accordance with Article 7 paragraph 5 that provide otherwise remain reserved.
-
-###### Art. 9[^21] Isolation
+###### Art. 9[^20] …[^21]
 
 <sup>1</sup> The responsible cantonal authority shall order persons who are suffering from COVID-19 or who have been infected with Sars-CoV-2 to isolate for 5 days.
 
@@ -422,23 +381,24 @@ In indoor areas, including vehicles, in which two or more persons are present, e
 - a. engage in activities during which a mask cannot be worn on safety grounds or because of the nature of the activity; or
 - b. are not required to wear a face mask in accordance with Article 6 paragraph 2 letters b, c, e and f.
 
-<sup>3</sup> Employers shall arrange for further measures in accordance with the STOP Principle (Substitution, Technical measures, Organisational measures, Personal protective equipment), in particular the option of physical separation, separate teams, regular ventilation of rooms or wearing face masks outdoors.
+<sup>3</sup> Employers shall arrange for further measures in accordance with the STOP Principle (Substitution, Technical measures, Organisational measures, Personal protective equipment), in particular the option of working from home, physical separation, separate teams, regular ventilation of rooms or wearing face masks outdoors.[^47]
 
 <sup>4</sup>
 
 They are entitled under the following conditions to verify that their employees hold a vaccination, recovery or test certificate:
 
-- a. Verification is to ensure appropriate precautionary measures or implementation of the testing plan pursuant to Article 7 paragraph 3.
+- [tab] a.[^48] Verification is solely to ensure appropriate protective measures.
 - b. The result of such a verification may not be used for any other purpose.
 - c. Verification and any resulting measures are recorded in writing.
 - d. The employees or their representatives are consulted in advance.
-- [tab] <sup>5</sup> Employers are required to ensure that their employees are able to work from home where the nature of the activity permits and provided this can be reasonably expected. They shall implement the required organisational and technical measures.
 
-<sup>6</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^47] also applies.
+<sup>5</sup> …[^49]
+
+<sup>6</sup> For the protection of particularly vulnerable employees, Article 27*a* of COVID-19 Ordinance 3 of 19 June 2020[^50] also applies.
 
 ###### Art. 26 Implementation, inspections and obligations to cooperate
 
-<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^48], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^49]</sup> on Accident Insurance are responsible for implementing Article 25.
+<sup>1</sup> Pursuant to the health protection provisions in Article 6 of the Employment Act of 13 March 1964[^51], the authorities implementing the Employment Act and the Federal Act of 20 March 1981<sup>[^52]</sup> on Accident Insurance are responsible for implementing Article 25.
 
 <sup>2</sup> The competent implementing authorities may conduct inspections of businesses and locations at any time without prior notice.
 
@@ -461,7 +421,7 @@ The cantons are required to report the following to the Coordinated Medical Serv
 
 # Section 7 Criminal Provisions
 
-###### Art. 28[^50]
+###### Art. 28[^53]
 
 Any person who commits any of the following acts shall be liable to a fine:
 
@@ -478,7 +438,7 @@ Any person who commits any of the following acts shall be liable to a fine:
 
 ###### Art. 29
 
-<sup>1</sup> The Federal Department of Home Affairs shall update Annexes 1, 2 and 4 in accordance with the latest scientific knowledge.[^51]
+<sup>1</sup> The Federal Department of Home Affairs shall update Annexes 1, 2 and 4 in accordance with the latest scientific knowledge.[^54]
 
 <sup>2</sup> It shall update Annex 1 in consultation with the Federal Department of Economic Affairs, Education and Research and Annex 2 in consultation with the Federal Commission for Vaccination.
 
@@ -486,7 +446,7 @@ Any person who commits any of the following acts shall be liable to a fine:
 
 ###### Art. 30 Repeal of another ordinance
 
-The COVID-19 Special Situation Ordinance of 19 June 2020[^52] is repealed.
+The COVID-19 Special Situation Ordinance of 19 June 2020[^55] is repealed.
 
 ###### Art. 31 Amendment of other legislation
 
@@ -494,13 +454,17 @@ The amendment of other legislation is regulated in Annex 3.
 
 ###### Art. 32 Transitional provision
 
-Authorisations for pilot projects that have been granted on the basis of Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020[^53] remain valid until 30 June 2021.
+Authorisations for pilot projects that have been granted on the basis of Article 6*b*<sup>quater</sup> of the COVID-19 Special Situation Ordinance of 19 June 2020[^56] remain valid until 30 June 2021.
 
-###### Art. 32a[^54] Transitional provision to the Amendment of 19 January 2022
+###### Art. 32a[^57] Transitional provision to the Amendment of 19 January 2022
 
 <sup>1</sup> Until 13 February 2022, persons who can provide a certificate confirming that they can neither be vaccinated nor tested on medical grounds may have the same access to businesses, establishments and events as persons who have a vaccination, recovery or test certificate. The exception to the requirement to wear a mask under Article 6 paragraph 2 letter i does not apply to them.
 
-<sup>2</sup> The certificate must be issued by a doctor registered in Switzerland who is authorised to practise their profession under their own professional responsibility in accordance with the Medical Professions Act of 23 June 2006[^55].
+<sup>2</sup> The certificate must be issued by a doctor registered in Switzerland who is authorised to practise their profession under their own professional responsibility in accordance with the Medical Professions Act of 23 June 2006[^58].
+
+###### Art. 32b[^59] Transitional provision to the Amendment of 2 February 2022
+
+Persons in quarantine at the time the Amendment of 2 February 2022 comes into force are no longer required to quarantine from that point in time.
 
 ###### Art. 33 Commencement and duration
 
@@ -542,7 +506,7 @@ Annex 1
 
 The precautionary measures plan shall include measures related to:
 
-- a. the orderly and uninterrupted conduct of entry checks, including the training of staff and the electronic verification of certificates with the verification app pursuant to Article 29 of the COVID-19 Ordinance on Certificates of 4 June 2021[^56] or a different app that can verify certificates with data minimisation pursuant to Article 28 of the COVID-19 Ordinance on Certificates and that complies with the principles set out in Article 29 paragraph 2 letters a and b of the COVID-19 Ordinance on Certificates;
+- a. the orderly and uninterrupted conduct of entry checks, including the training of staff and the electronic verification of certificates with the verification app pursuant to Article 29 of the COVID-19 Ordinance on Certificates of 4 June 2021[^60] or a different app that can verify certificates with data minimisation pursuant to Article 28 of the COVID-19 Ordinance on Certificates and that complies with the principles set out in Article 29 paragraph 2 letters a and b of the COVID-19 Ordinance on Certificates;
 - b. checking the identity of persons during entry checks pursuant to letter a; suitable photo ID must be shown;
 - c.
   recording personal data during entry checks pursuant to letter a; the following shall apply:
@@ -556,27 +520,26 @@ The precautionary measures plan shall include measures related to:
 
 Annex 2
 
-(Art. 6 para. 5 and 6, 7 para. 2 and 29)
+(Art. 6 para. 5 and 6 and 29)
 
-# Requirements for an exemption from the requirement to wear a mask and from contact quarantine for persons who have been vaccinated or who have recovered
+# Requirements for an exemption from the requirement to wear a mask for residents of socio-medical institutions who have been vaccinated or who have recovered
 
 ## 1 Persons who have been vaccinated
 
 - 1.1
-  Persons who have been vaccinated in terms of this Ordinance are persons, who have been vaccinated with a vaccine that:
+  Persons who have been vaccinated pursuant to Article 6 paragraph 5 letter a are persons, who have been vaccinated with a vaccine that:
   - a. is authorised in Switzerland and which has been administered in full in accordance with the FOPH recommendations;
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - d. has been shown to have the same composition as a vaccine licensed under letters a, b or c, but marketed by the licence holder under another name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
 - 1.2 The period during which vaccinated residents of socio-medical institutions are exempt from the requirement to wear a mask (Art. 6 para. 5 let. a) shall amount to 270 days from the date of vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
-- 1.3 The period during which persons who have been vaccinated are exempt from contact quarantine (Art. 7 para. 2 let. a) shall amount to 120 days from the date of vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 120 days from the 22nd day after it was administered in full.
 
 ## 2 Persons who have recovered
 
 - 2.1 Residents of socio-medical institutions who have recovered are exempt from the requirement to wear a mask (Art. 6 para. 5 let. b) for the following periods:
 - a. when based on a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use or a laboratory immunological analysis for Sars-CoV-2 antigens: from the end of isolation until the 270th day after confirmation of infection;
-- b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^57]: for the term of validity of the certificate concerned.
-- 2.2 Persons who have recovered are exempt from contact quarantine (Art. 7 para. 2 let. a) for the following period: from the 6th to the 120th day following confirmation of infection based on a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use or a laboratory immunological analysis for Sars-CoV-2 antigens.
+- b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^61]: for the term of validity of the certificate concerned.
+- 2.2 …
 
 Annex 3
 
@@ -586,7 +549,7 @@ Annex 3
 
 The legislation below is amended as follows:
 
-...[^58]
+...[^62]
 
 Annex 4
 
@@ -625,10 +588,10 @@ Medical reasons why a person may not be able to receive a vaccine are as follows
 [^15]: Inserted by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate) (AS 2021 813). Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
 [^16]: Inserted by No I of the O of 3 Dec. 2021 (Extension of the Requirement to wear a Face Mask and Access Restrictions to Persons with a Certificate) (AS 2021 813). Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
 [^17]: Repealed by No I of the O of 8 Sept. 2021 (Extension of use of COVID-19 certificate), with effect from 13 Sept. 2021 to 31 March 2022 (AS 2021 542, 2022 21).
-[^18]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
-[^19]: SR 818.101.24
+[^18]: Amended by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), in force since 3 Feb. 2022 (AS 2022 59).
+[^19]: Repealed by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), with effect from 3 Feb. 2022 (AS 2022 59).
 [^20]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
-[^21]: Amended by Annex No I of the O of 12 Jan. 2022 (Contact Quarantine and Isolation), in force since 13 Jan. 2022 (AS 2022 5).
+[^21]: Repealed by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), with effect from 3 Feb. 2022 (AS 2022 59).
 [^22]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21, 29).
 [^23]: SR 818.102.2
 [^24]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21, 29).
@@ -654,15 +617,19 @@ Medical reasons why a person may not be able to receive a vaccine are as follows
 [^44]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
 [^45]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
 [^46]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022, with exception of para. 5 in force to 28 Feb. 2022 (AS 2022 21).
-[^47]: SR 818.101.24
-[^48]: SR 822.11
-[^49]: SR 832.20
-[^50]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
-[^51]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
-[^52]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^53]: AS 2021 297
-[^54]: Inserted by Annex No 2 of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
-[^55]: SR 811.11
-[^56]: SR 818.102.2
-[^57]: SR 818.102.2
-[^58]: The amendments may be consulted under AS 2021 379.
+[^47]: Amended by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), in force since 3 Feb. 2022 (AS 2022 59).
+[^48]: Amended by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), in force since 3 Feb. 2022 (AS 2022 59).
+[^49]: Repealed by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), with effect from 3 Feb. 2022 (AS 2022 59).
+[^50]: SR 818.101.24
+[^51]: SR 822.11
+[^52]: SR 832.20
+[^53]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
+[^54]: Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
+[^55]: [AS 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^56]: AS 2021 297
+[^57]: Inserted by Annex No 2 of the O of 3 Nov. 2021 (AS 2021 653). Amended by No I of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
+[^58]: SR 811.11
+[^59]: Inserted by No I of the O of 2 Feb. 2022 (Lifting the Requirement for Contact Quarantine and to Work from Home), in force since 3 Feb. 2022 (AS 2022 59).
+[^60]: SR 818.102.2
+[^61]: SR 818.102.2
+[^62]: The amendments may be consulted under AS 2021 379.
