@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Verordnung vom 20. März 2020 über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Erwerbsausfall)"
 lang: "de"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220125-de-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220203/de/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220203-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen bei Erwerbsausfall im Zusammenhang mit dem Coron
 
 (Covid-19-Verordnung Erwerbsausfall)[^1]
 
-vom 20. März 2020 (Stand am 25. Januar 2022)
+vom 20. März 2020 (Stand am 3. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -46,29 +46,23 @@ Anspruchsberechtigt sind, sofern sie die Voraussetzungen nach Absatz 1<sup>bis</
 
 Die Personen nach Absatz 1 sind anspruchsberechtigt, sofern sie die folgenden Voraussetzungen erfüllen:
 
-- a.[^7]
-  Sie müssen aufgrund von behördlichen Massnahmen gemäss Artikel 6 Absatz 2 Buchstabe a oder b, 35 oder 40 des Epidemiengesetzes vom 28. September 2012[^8] (EpG) im Zusammenhang mit dem Coronavirus die Erwerbstätigkeit unterbrechen und erleiden einen Erwerbsausfall:
-  - 1.
-    infolge Ausfalls der Fremdbetreuung ihres Kindes:
-    - – aufgrund einer angeordneten vorübergehenden Schliessung der Einrichtung, namentlich des Kindergartens, der Kindertagesstätte, der Schule oder der Anstalt oder Werkstätte nach Artikel 27 Absatz 1 IVG, oder
-    - – aufgrund einer angeordneten Quarantäne der für die Fremdbetreuung vorgesehenen Person; oder
-  - 2. infolge einer für sie oder das Kind angeordneten Quarantäne.
+- a.[^7] Sie müssen aufgrund von behördlichen Massnahmen gemäss Artikel 6 Ab-satz 2 Buchstabe a oder b, 35 oder 40 des Epidemiengesetzes vom 28. September 2012[^8] (EpG) im Zusammenhang mit dem Coronavirus die Erwerbstätigkeit unterbrechen und erleiden einen Erwerbsausfall infolge Ausfalls der Fremdbetreuung ihres Kindes aufgrund einer angeordneten vorübergehenden Schliessung der Einrichtung, namentlich der Kindertagesstätte, des Kindergartens, der Schule oder der Anstalt oder Werkstätte nach Artikel 27 Absatz 1 IVG;
 - b.
   Im Zeitpunkt der Unterbrechung der Erwerbstätigkeit sind sie:
   - 1. Arbeitnehmerinnen oder Arbeitnehmer im Sinne von Artikel 10 ATSG[^9]; oder
   - 2. Selbstständigerwerbende im Sinne von Artikel 12 ATSG.
 - c. Sie sind im Sinne des Bundesgesetzes vom 20. Dezember 1946[^10] über die Alters- und Hinterlassenenversicherung obligatorisch versichert.[^11]
 
-<sup>2</sup> Eltern, die ihre Erwerbstätigkeit unterbrechen müssen, um ihr Kind während der Schulferien zu betreuen, sind nur anspruchsberechtigt, wenn die für die Betreuung vorgesehene Einrichtung geschlossen wurde oder die dafür vorgesehene Person unter Quarantäne gestellt wurde.[^12]
+<sup>2</sup> Eltern, die ihre Erwerbstätigkeit unterbrechen müssen, um ihr Kind während der Schulferien zu betreuen, sind nur anspruchsberechtigt, wenn die für die Betreuung vorgesehene Einrichtung geschlossen wurde.[^12]
 
-<sup>2bis</sup> Der Erwerbsausfall aufgrund einer Einreisequarantäne im Sinne von Artikel 9 der Covid-19-Verordnung internationaler Personenverkehr vom 23. Juni 2021[^13] begründet keinen Anspruch auf Entschädigung.[^14]
+<sup>2bis</sup> …[^13]
 
 <sup>3</sup>
 
-Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 31 Absatz 3 Buchstaben b und c des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^15] (AVIG) sind unter der Voraussetzung von Absatz 1<sup>bis</sup> Buchstabe c anspruchsberechtigt, wenn sie:
+Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 31 Absatz 3 Buchstaben b und c des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^14] (AVIG) sind unter der Voraussetzung von Absatz 1<sup>bis</sup> Buchstabe c anspruchsberechtigt, wenn sie:
 
 - a. ihre Erwerbstätigkeit aufgrund von behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie unterbrechen müssen; und
-- b. einen Erwerbs- oder Lohnausfall erleiden.[^16]
+- b. einen Erwerbs- oder Lohnausfall erleiden.[^15]
 
 <sup>3bis</sup>
 
@@ -76,32 +70,32 @@ Selbstständigerwerbende im Sinne von Artikel 12 ATSG und Personen nach Artikel 
 
 - a. ihre Erwerbstätigkeit aufgrund von behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie massgeblich eingeschränkt ist;
 - b. sie einen Erwerbs- oder Lohnausfall erleiden; und
-- c. sie im Jahr 2019 für diese Tätigkeit ein AHV-pflichtiges Erwerbseinkommen von mindestens 10 000 Franken erzielt haben; diese Voraussetzung gilt sinngemäss, wenn die Tätigkeit nach dem Jahr 2019 aufgenommen wurde; wurde die Tätigkeit nicht während eines vollen Jahres ausgeübt, so gilt diese Voraussetzung proportional zu deren Dauer.[^17]
+- c. sie im Jahr 2019 für diese Tätigkeit ein AHV-pflichtiges Erwerbseinkommen von mindestens 10 000 Franken erzielt haben; diese Voraussetzung gilt sinngemäss, wenn die Tätigkeit nach dem Jahr 2019 aufgenommen wurde; wurde die Tätigkeit nicht während eines vollen Jahres ausgeübt, so gilt diese Voraussetzung proportional zu deren Dauer.[^16]
 
-<sup>3ter</sup> Die Erwerbstätigkeit gilt als massgeblich eingeschränkt, wenn pro Monat eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen monatlichen Umsatz der Jahre 2015–2019 vorliegt. Wurde die Tätigkeit nach 2015 und vor 2020 aufgenommen, so ist der Durchschnitt der entsprechenden Erwerbsdauer massgebend. Personen, die ihre Erwerbstätigkeit nach dem Jahr 2019 aufgenommen haben, müssen nachweisen, dass pro Monat eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen Umsatz von mindestens drei Monaten vorliegt; massgebend ist der Durchschnitt der drei Monate mit den höchsten Umsätzen.[^18]
+<sup>3ter</sup> Die Erwerbstätigkeit gilt als massgeblich eingeschränkt, wenn pro Monat eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen monatlichen Umsatz der Jahre 2015–2019 vorliegt. Wurde die Tätigkeit nach 2015 und vor 2020 aufgenommen, so ist der Durchschnitt der entsprechenden Erwerbsdauer massgebend. Personen, die ihre Erwerbstätigkeit nach dem Jahr 2019 aufgenommen haben, müssen nachweisen, dass pro Monat eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen Umsatz von mindestens drei Monaten vorliegt; massgebend ist der Durchschnitt der drei Monate mit den höchsten Umsätzen.[^17]
 
-<sup>3quater</sup> Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^19] sind anspruchsberechtigt, wenn es nicht möglich ist, sie nach Artikel 27*a* Absätze 1–4 der Covid-19-Verordnung 3 zu beschäftigen, oder wenn diese die zugewiesene Arbeit im Sinne von Artikel 27*a* Absatz 6 der Covid-19-Verordnung 3 ablehnen. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^20]
+<sup>3quater</sup> Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer im Sinne von Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^18] sind anspruchsberechtigt, wenn es nicht möglich ist, sie nach Artikel 27*a* Absätze 1–4 der Covid-19-Verordnung 3 zu beschäftigen, oder wenn diese die zugewiesene Arbeit im Sinne von Artikel 27*a* Absatz 6 der Covid-19-Verordnung 3 ablehnen. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^19]
 
-<sup>3quinquies</sup> Selbstständigerwerbende im Sinne von Artikel 12 ATSG, die besonders gefährdet sind, sind anspruchsberechtigt, wenn sie ihre Arbeit nicht von zuhause aus verrichten können. Für die Definition von besonders gefährdeten Personen gilt Artikel 27*a* Absätze 10–12 der Covid-19-Verordnung 3 sinngemäss. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^21]
+<sup>3quinquies</sup> Selbstständigerwerbende im Sinne von Artikel 12 ATSG, die besonders gefährdet sind, sind anspruchsberechtigt, wenn sie ihre Arbeit nicht von zuhause aus verrichten können. Für die Definition von besonders gefährdeten Personen gilt Artikel 27*a* Absätze 10–12 der Covid-19-Verordnung 3 sinngemäss. Die besondere Gefährdung muss mittels ärztlichem Attest nachgewiesen werden.[^20]
 
-<sup>4</sup> Die Entschädigung ist subsidiär zu sämtlichen Leistungen von Sozialversicherungen und Versicherungen nach dem Versicherungsvertragsgesetz vom 2. April 1908[^22]. Dies gilt nicht für Leistungen nach Artikel 12 des Covid-19-Gesetzes vom 25. September 2020.[^23]
+<sup>4</sup> Die Entschädigung ist subsidiär zu sämtlichen Leistungen von Sozialversicherungen und Versicherungen nach dem Versicherungsvertragsgesetz vom 2. April 1908[^21]. Dies gilt nicht für Leistungen nach Artikel 12 des Covid-19-Gesetzes vom 25. September 2020.[^22]
 
-<sup>5</sup> …[^24]
+<sup>5</sup> …[^23]
 
 <sup>6</sup> Es können beide Elternteile aufgrund des Ausfalls der Fremdbetreuung anspruchsberechtigt sein. Pro Erwerbstag kann jedoch nur ein Taggeld beansprucht werden.
 
 - [tab] <sup>7</sup> Pflegeeltern haben Anspruch auf die Entschädigung, wenn sie das Pflegekind unentgeltlich zu dauernder Pflege und Erziehung aufgenommen haben.
 - [tab] <sup>8</sup> Hat die anspruchsberechtigte Person aufgrund verschiedener Massnahmen des EpG Anspruch auf die Entschädigung, so wird nur ein Taggeld ausgerichtet.
 
-###### Art. 3[^25] Beginn und Ende des Anspruchs, Höchstmenge an Taggeldern
+###### Art. 3[^24] Beginn und Ende des Anspruchs, Höchstmenge an Taggeldern
 
-<sup>1</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 entsteht der Anspruch am vierten Tag nach der angeordneten Schliessung der Einrichtung oder der angeordneten Quarantäne der für die Betreuung vorgesehenen Drittperson.
+<sup>1</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a entsteht der Anspruch am vierten Tag nach der angeordneten Schliessung der Einrichtung. [^25]
 
-<sup>2</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 1<sup>bis</sup>Buchstabe a Ziffer 2 entsteht der Anspruch mit dem Beginn der angeordneten Kontaktquarantäne der erwerbstätigen Person oder ihres Kindes. Der Anspruch endet mit dem Ende der angeordneten Kontaktquarantäne.[^26]
+<sup>2</sup> …[^26]
 
 <sup>3</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3 oder 3<sup>bis</sup> entsteht der Anspruch mit dem Beginn der behördlich angeordneten Massnahme.[^27]
 
-<sup>4</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a Ziffer 1 oder Artikel 2 Absatz 3 oder 3<sup>bis</sup> endet der Anspruch mit dem Ende der angeordneten Massnahme.[^28]
+<sup>4</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 1<sup>bis</sup> Buchstabe a oder Artikel 2 Absatz 3 oder 3<sup>bis</sup> endet der Anspruch mit dem Ende der angeordneten Massnahme. [^28]
 
 <sup>5</sup> Für eine anspruchsberechtigte Person nach Artikel 2 Absatz 3<sup>quater</sup> entsteht der Anspruch, sobald eine Beschäftigung nach Artikel 27*a* Absätze 1–4 der Covid-19-Verordnung 3 vom 19. Juni 2020[^29] nicht möglich ist oder wenn die zugewiesene Arbeit im Sinne von Artikel 27*a* Absatz 6 der Covid-19-Verordnung 3 abgelehnt wird. Der Anspruch endet mit der Wiederaufnahme der Arbeit oder mit der Aufhebung von Artikel 27*a* der Covid-19-Verordnung 3.[^30]
 
@@ -233,28 +227,28 @@ Auf der Entschädigung werden Beiträge bezahlt:
 [^4]: SR 830.1
 [^5]: SR 831.20
 [^6]: Fassung gemäss Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
-[^7]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
+[^7]: Fassung gemäss Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
 [^8]: SR 818.101
 [^9]: SR 830.1
 [^10]: SR 831.10
 [^11]: Eingefügt durch Ziff. I der V vom 16. April 2020, in Kraft seit 17. März 2020 (AS 2020 1257).
-[^12]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
-[^13]: SR 818.101.27
-[^14]: Eingefügt durch Art. 6 Ziff. 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020 (AS 2020 2737). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 906).
-[^15]: SR 837.0
-[^16]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^17]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^18]: Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
-[^19]: SR 818.101.24
+[^12]: Fassung gemäss Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
+[^13]: Eingefügt durch Art. 6 Ziff. 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020 (AS 2020 2737). Aufgehoben durch Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
+[^14]: SR 837.0
+[^15]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^16]: Eingefügt durch Ziff. I der V vom 16. April 2020 (AS 2020 1257). Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^17]: Eingefügt durch Ziff. I der V vom 1. Juli 2020 (AS 2020 2729). Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 183).
+[^18]: SR 818.101.24
+[^19]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
 [^20]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^21]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
-[^22]: SR 221.229.1
-[^23]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^24]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
-[^25]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
-[^26]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022, in Kraft seit 25. Jan. 2022 (AS 2022 22).
+[^21]: SR 221.229.1
+[^22]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^23]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 17. Sept. 2020 (AS 2020 3705).
+[^24]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 3705).
+[^25]: Fassung gemäss Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
+[^26]: Aufgehoben durch Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), mit Wirkung seit 3. Febr. 2022 (AS 2022 59).
 [^27]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
-[^28]: Fassung gemäss Ziff. I der V vom 4. Nov. 2020, in Kraft seit 17. Sept. 2020 (AS 2020 4571).
+[^28]: Fassung gemäss Ziff. III 2 der V vom 2. Febr. 2022 (Aufhebung der Kontaktquarantäne und der Homeofficepflicht), in Kraft seit 3. Febr. 2022 (AS 2022 59).
 [^29]: SR 818.101.24
 [^30]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
 [^31]: Eingefügt durch Anhang der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 906; Art. 11 Abs. 8).
