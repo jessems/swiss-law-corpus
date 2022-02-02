@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19)"
 lang: "fr"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220125-fr-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20220203/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20220203-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures en cas de pertes de gain <br>en lien avec le coro
 
 (Ordonnance sur les pertes de gain COVID-19)
 
-du 20 mars 2020 (Etat le 25 janvier 2022)
+du 20 mars 2020 (Etat le 3 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -46,29 +46,23 @@ Ont droit à l’allocation, pour autant qu’ils remplissent les conditions pr�
 
 Les personnes visées à l’al. 1 ont droit à l’allocation pour autant qu’elles remplissent les conditions suivantes:
 
-- a.[^6]
-  elles doivent, en raison de mesures ordonnées par une autorité en lien avec le coronavirus en vertu de l’art. 6, al. 2, let. a ou b, 35 ou 40 de la loi du 28 septembre 2012 sur les épidémies (LEp)[^7], interrompre leur activité lucrative et subir une perte de gain:
-  - 1.
-    parce que la garde de leur enfant par des tiers n’est plus assurée:
-    - – en raison d’une fermeture temporaire, ordonnée par l’autorité, d’une institution, à savoir l’école maternelle, la structure d’accueil collectif de jour, l’école ou l’établissement ou l’atelier visé à l’art. 27, al. 1, LAI, ou
-    - – en raison d’une mesure de quarantaine ordonnée à la personne prévue pour assurer la garde, ou
-  - 2. parce qu’une mesure de quarantaine a été ordonnée à elles-mêmes ou à l’enfant;
+- a.[^6] elles doivent, en raison de mesures ordonnées par une autorité en lien avec le coronavirus en vertu de l’art. 6, al. 2, let. a ou b, 35 ou 40 de la loi du 28 septembre 2012 sur les épidémies (LEp)[^7], interrompre leur activité lucrative et subir une perte de gain parce que la garde de leur enfant par des tiers n’est plus assurée en raison d’une fermeture temporaire, ordonnée par l’autorité, d’une institution, à savoir la structure d’accueil collectif de jour, l’école maternelle, l’école ou l’établissement ou l’atelier visé à l’art. 27, al. 1, LAI;
 - b.
   au moment de l’interruption de leur activité lucrative:
   - 1. elles sont salariées au sens de l’art. 10 LPGA[^8], ou
   - 2. elles exercent une activité lucrative indépendante au sens de l’art. 12 LPGA;
 - c. elles sont assurées obligatoirement au sens de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^9].[^10]
 
-<sup>2</sup> Les parents qui doivent interrompre leur activité lucrative pour assurer la garde de leur enfant pendant les vacances scolaires n’ont droit à l’allocation qu’en cas de fermeture de l’institution prévue pour assurer cette garde ou de mise en quarantaine de la personne prévue pour assurer cette garde.[^11]
+<sup>2</sup> Les parents qui doivent interrompre leur activité lucrative pour assurer la garde de leur enfant pendant les vacances scolaires n’ont droit à l’allocation qu’en cas de fermeture de l’institution prévue pour assurer cette garde.[^11]
 
-<sup>2bis</sup> Les pertes de gain dues à une quarantaine-voyage au sens de l’art. 9 de l’ordonnance COVID-19 du 23 juin 2021 transport international de voyageurs[^12] ne donnent pas droit à l’allocation.[^13]
+<sup>2bis</sup> …[^12]
 
 <sup>3</sup>
 
-Les personnes qui exercent une activité lucrative indépendante au sens de l’art. 12 LPGA et les personnes visées à l’art. 31, al. 3, let. b et c, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^14], pour autant qu’elles remplissent la condition prévue à l’al. 1<sup>bis</sup>, let. c, , ont droit à l’allocation:
+Les personnes qui exercent une activité lucrative indépendante au sens de l’art. 12 LPGA et les personnes visées à l’art. 31, al. 3, let. b et c, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^13], pour autant qu’elles remplissent la condition prévue à l’al. 1<sup>bis</sup>, let. c, , ont droit à l’allocation:
 
 - a. si elles doivent interrompre leur activité lucrative en raison de mesures de lutte contre l’épidémie de COVID-19 ordonnées par une autorité, et
-- b. si elles subissent une perte de gain ou une perte de salaire.[^15]
+- b. si elles subissent une perte de gain ou une perte de salaire.[^14]
 
 <sup>3bis</sup>
 
@@ -76,17 +70,17 @@ Les personnes qui exercent une activité lucrative indépendante au sens de l’
 
 - a. si leur activité lucrative est significativement limitée en raison de mesures de lutte contre l’épidémie de COVID-19 ordonnées par une autorité;
 - b. si elles subissent une perte de gain ou une perte de salaire, et
-- c. si elles ont touché pour cette activité au moins 10 000 francs à titre de revenu soumis aux cotisations AVS en 2019; cette condition s’applique par analogie si l’activité a débuté après 2019; si celle-ci n’a pas été exercée pendant une année complète, cette condition s’applique proportionnellement à sa durée.[^16]
+- c. si elles ont touché pour cette activité au moins 10 000 francs à titre de revenu soumis aux cotisations AVS en 2019; cette condition s’applique par analogie si l’activité a débuté après 2019; si celle-ci n’a pas été exercée pendant une année complète, cette condition s’applique proportionnellement à sa durée.[^15]
 
-<sup>3ter</sup> L’activité lucrative est considérée comme significativement limitée lorsque le chiffre d’affaires mensuel baisse d’au moins 30 % par rapport au chiffre d’affaires mensuel moyen des années 2015 à 2019. Si l’activité lucrative a débuté après 2015 et avant 2020, la moyenne doit être calculée sur la période de revenu correspondante. Les personnes ayant débuté leur activité lucrative après 2019 doivent prouver qu’elles ont subi une baisse de chiffre d’affaires d’au moins 30 % par mois comparé au chiffre d’affaires moyen réalisé sur au moins trois mois; la moyenne des trois mois où le chiffre d’affaires était le plus élevé étant déterminante.[^17]
+<sup>3ter</sup> L’activité lucrative est considérée comme significativement limitée lorsque le chiffre d’affaires mensuel baisse d’au moins 30 % par rapport au chiffre d’affaires mensuel moyen des années 2015 à 2019. Si l’activité lucrative a débuté après 2015 et avant 2020, la moyenne doit être calculée sur la période de revenu correspondante. Les personnes ayant débuté leur activité lucrative après 2019 doivent prouver qu’elles ont subi une baisse de chiffre d’affaires d’au moins 30 % par mois comparé au chiffre d’affaires moyen réalisé sur au moins trois mois; la moyenne des trois mois où le chiffre d’affaires était le plus élevé étant déterminante.[^16]
 
-<sup>3quater</sup> Les employés vulnérables au sens de l’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^18] ont droit à l’allocation s’il n’est pas possible de les occuper conformément à l’art. 27*a*, al. 1 à 4, de l’ordonnance 3 COVID-19, ou dès lors qu’ils refusent d’accomplir la tâche qui leur a été attribuée conformément à l’art. 27*a*, al. 6, de l’ordonnance 3 COVID-19. Les employés doivent prouver leur vulnérabilité au moyen d’un certificat médical.[^19]
+<sup>3quater</sup> Les employés vulnérables au sens de l’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^17] ont droit à l’allocation s’il n’est pas possible de les occuper conformément à l’art. 27*a*, al. 1 à 4, de l’ordonnance 3 COVID-19, ou dès lors qu’ils refusent d’accomplir la tâche qui leur a été attribuée conformément à l’art. 27*a*, al. 6, de l’ordonnance 3 COVID-19. Les employés doivent prouver leur vulnérabilité au moyen d’un certificat médical.[^18]
 
-<sup>3quinquies</sup> Les personnes vulnérables exerçant une activité lucrative indépendante au sens de l’art. 12 LPGA ont droit à l’allocation lorsqu’elles ne peuvent pas travailler depuis leur domicile. Pour la définition des personnes vulnérables, l’art. 27*a*, al. 10 à 12 de l’ordonnance 3 COVID-19 s’applique par analogie. Les employés doivent prouver leur vulnérabilité au moyen d’un certificat médical.[^20]
+<sup>3quinquies</sup> Les personnes vulnérables exerçant une activité lucrative indépendante au sens de l’art. 12 LPGA ont droit à l’allocation lorsqu’elles ne peuvent pas travailler depuis leur domicile. Pour la définition des personnes vulnérables, l’art. 27*a*, al. 10 à 12 de l’ordonnance 3 COVID-19 s’applique par analogie. Les employés doivent prouver leur vulnérabilité au moyen d’un certificat médical.[^19]
 
-<sup>4</sup> L’allocation est octroyée subsidiairement aux prestations des assurances sociales et aux prestations des assurances régies par la loi du 2 avril 1908 sur le contrat d’assurance[^21]. Ce principe ne s’applique pas aux prestations octroyées en vertu de l’art. 12 de la loi COVID-19 du 25 septembre 2020.[^22]
+<sup>4</sup> L’allocation est octroyée subsidiairement aux prestations des assurances sociales et aux prestations des assurances régies par la loi du 2 avril 1908 sur le contrat d’assurance[^20]. Ce principe ne s’applique pas aux prestations octroyées en vertu de l’art. 12 de la loi COVID-19 du 25 septembre 2020.[^21]
 
-<sup>5</sup> …[^23]
+<sup>5</sup> …[^22]
 
 <sup>6</sup> Les deux parents peuvent avoir droit à l’allocation si la garde des enfants par un tiers n’est plus assurée. Toutefois, ils ne peuvent faire valoir qu’une seule indemnité journalière par jour de travail.
 
@@ -94,15 +88,15 @@ Les personnes qui exercent une activité lucrative indépendante au sens de l’
 
 <sup>8</sup> Si l’ayant droit est concerné par plusieurs mesures de la LEp donnant droit à l’allocation, une seule indemnité journalière est versée.
 
-###### Art. 3[^24] Début et fin du droit aux prestations, nombre maximal d’indemnités journalières
+###### Art. 3[^23] Début et fin du droit aux prestations, nombre maximal d’indemnités journalières
 
-<sup>1</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1, le droit à l’allocation prend effet le quatrième jour suivant la fermeture ordonnée de l’institution ou la mesure de quarantaine ordonnée au tiers prévu pour assurer la garde de l’enfant.
+<sup>1</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, le droit à l’allocation prend effet le quatrième jour suivant la fermeture ordonnée de l’institution.[^24]
 
-<sup>2</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 2, le droit à l’allocation prend effet dès le début de la mesure de quarantaine-contact ordonnée à la personne exerçant une activité lucrative ou à l’enfant. Le droit prend fin à la fin de la quarantaine-contact ordonnée.[^25]
+<sup>2</sup> …[^25]
 
 <sup>3</sup> Pour un ayant droit au sens de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend effet dès le début des mesures ordonnées par l’autorité.[^26]
 
-<sup>4</sup> Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ch. 1, ou de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend fin lorsque les mesures ordonnées sont levées.[^27]
+<sup>4</sup> Pour un Pour un ayant droit au sens de l’art. 2, al. 1<sup>bis</sup>, let. a, ou de l’art. 2, al. 3 ou 3<sup>bis</sup>, le droit à l’allocation prend fin lorsque les mesures ordonnées sont levées.[^27]
 
 <sup>5</sup> Pour un ayant droit au sens de l’art. 2, al. 3<sup>quater</sup>, le droit à l’allocation prend effet dès le moment où il n’est pas possible de l’occuper conformément à l’art. 27*a*, al. 1 à 4, de l’ordonnance 3 COVID-19 du 19 juin 2020[^28], ou dès lors qu’il refuse d’accomplir la tâche qui lui a été attribuée conformément à l’art. 27*a*, al. 6, de l’ordonnance 3 COVID-19. Le droit à l’allocation prend fin dès la reprise du travail ou dès l’abrogation de l’art. 27*a* de l’ordonnance 3 COVID-19.[^29]
 
@@ -233,28 +227,28 @@ En dérogation à l'art. 58, al. 1, LPGA[^49], les décisions et les décisions 
 [^3]: RS 830.1
 [^4]: RS 831.20
 [^5]: Nouvelle teneur selon le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
+[^6]: Nouvelle teneur selon le ch. III 2 de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
 [^7]: RS 818.101
 [^8]: RS 830.1
 [^9]: RS 831.10
 [^10]: Introduit par le ch. I de l’O du 16 avr. 2020, en vigueur depuis le 17 mars 2020 (RO 2020 1257).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
-[^12]: RS 818.101.27
-[^13]: Introduit par l’art. 6 ch. 2 de l’O COVID-19 mesures dans le domaine du transport international de voyageurs du 2 juil. 2020 (RO 2020 2737). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 906).
-[^14]: RS 837.0
-[^15]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^16]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^17]: Introduit par le ch. I de l’O du 1er juil. 2020 (RO 2020 2729). Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 183).
-[^18]: RS 818.101.24
+[^11]: Nouvelle teneur selon le ch. III 2 de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
+[^12]: Introduit par l’art. 6 ch. 2 de l’O COVID-19 mesures dans le domaine du transport international de voyageurs du 2 juil. 2020 (RO 2020 2737). Abrogé par le ch. III 2 de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), avec effet au 3 fév. 2022 (RO 2022 59).
+[^13]: RS 837.0
+[^14]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^15]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^16]: Introduit par le ch. I de l’O du 1er juil. 2020 (RO 2020 2729). Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 183).
+[^17]: RS 818.101.24
+[^18]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables) (RO 2021 5). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 mars 2022 (RO 2021 906; art. 11, al. 8).
 [^19]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables) (RO 2021 5). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 mars 2022 (RO 2021 906; art. 11, al. 8).
-[^20]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables) (RO 2021 5). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 mars 2022 (RO 2021 906; art. 11, al. 8).
-[^21]: RS 221.229.1
-[^22]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^23]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 25 janv. 2022 (RO 2022 22).
+[^20]: RS 221.229.1
+[^21]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^22]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
+[^24]: Nouvelle teneur selon le ch. III 2 de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
+[^25]: Abrogé par le ch. III 2 de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), avec effet au 3 fév. 2022 (RO 2022 59).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
+[^27]: Nouvelle teneur selon le ch. III 2 de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
 [^28]: RS 818.101.24
 [^29]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables) (RO 2021 5). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 mars 2022 (RO 2021 906; art. 11, al. 8).
 [^30]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables) (RO 2021 5). Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur du 1er janv. au 31 mars 2022 (RO 2021 906; art. 11, al. 8).
