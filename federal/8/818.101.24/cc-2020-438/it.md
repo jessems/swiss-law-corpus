@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220131-it-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220203/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220203-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 31 gennaio 2022) (Stato 31 gennaio 2022)
+del 19 giugno 2020 (Stato 3 febbraio 2022) (Stato 3 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -711,9 +711,11 @@ Allegato 6
 - 1.1.1
   La Confederazione assume le spese per le analisi di biologia molecolare per il SARS-CoV-2 soltanto nei seguenti casi:
   - a. per le persone sintomatiche;
-  - b. per le persone che hanno avuto un contatto stretto ai sensi dell’articolo 7 capoverso 1 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021[^110];
-  - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 8 dell’ordinanza COVID-19 situazione particolare;
-  - d. ...
+  - b.
+    per le persone che in una delle circostanze temporali seguenti vivevano nella stessa economia domestica o hanno similmente avuto un contatto regolare e stretto con:
+    - 1. una persona il cui contagio con il SARS-CoV-2 è confermato o probabile e che è sintomatica: nelle 48 ore prima della comparsa dei sintomi e fino a cinque giorni dopo,
+    - 2. una persona il cui contagio con il SARS-CoV-2 è confermato e che è asintomatica: nelle 48 ore prima del prelievo del campione e fino all’isolamento della persona;
+  - [tab] c. e d. ...
   - e. per le persone informate dall’app SwissCovid di essere potenzialmente entrate in contatto stretto con una persona infettata dal SARS-CoV-2; la Confederazione assume le spese per un singolo test;
   - f. per le persone domiciliate all’estero che lavorano o seguono una formazione in Svizzera, se per entrare nello Stato estero di residenza è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
   - g. per le persone domiciliate in Svizzera che lavorano o seguono una formazione all’estero, se per entrare nello Stato estero è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
@@ -731,16 +733,16 @@ Allegato 6
   - a.
     per il prelievo del campione:
     - 1.
-      dai seguenti fornitori di prestazioni secondo la LAMal[^111]:
+      dai seguenti fornitori di prestazioni secondo la LAMal[^110]:
       - – medici
       - – farmacisti
       - – ospedali
-      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^112] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
+      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^111] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
       - – case di cura
       - – organizzazioni di cure e d’aiuto a domicilio,
     - 2. da centri di test gestiti dal Cantone o su suo incarico,
     - 3. da istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale,
-    - 4. da assistenti secondo la LAI[^113];
+    - 4. da assistenti secondo la LAI[^112];
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 1.1.3
   Per le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo 153.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
@@ -868,9 +870,11 @@ Allegato 6
 - 1.4.1
   La Confederazione assume le spese per le analisi immunologiche degli antigeni SARS-CoV-2 e per i test rapidi SARS-CoV-2 per uso professionale nei seguenti casi:
   - a. per le persone sintomatiche;
-  - b. per le persone che hanno avuto un contatto stretto ai sensi dell’articolo 7 capoverso 1 dell’ordinanza COVID-19 situazione particolare;
-  - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 8 dell’ordinanza COVID-19 situazione particolare;
-  - d. ...
+  - b.
+    per le persone che in una delle circostanze temporali seguenti vivevano nella stessa economia domestica o hanno similmente avuto un contatto regolare e stretto con:
+    - 1. una persona il cui contagio con il SARS-CoV-2 è confermato o probabile e che è sintomatica: nelle 48 ore prima della comparsa dei sintomi e fino a cinque giorni dopo,
+    - 2. una persona il cui contagio con il SARS-CoV-2 è confermato e che è asintomatica: nelle 48 ore prima del prelievo del campione e fino all’isolamento della persona;
+  - [tab] c. e d. ...
   - e. per le persone informate dall’app SwissCovid di essere potenzialmente entrate in contatto stretto con una persona infettata dal SARS-CoV-2; la Confederazione assume le spese per un singolo test;
   - f. per le persone domiciliate all’estero che lavorano o seguono una formazione in Svizzera, se per entrare nello Stato estero di residenza è richiesto il risultato negativo di un’analisi immunologica degli antigeni SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale e i costi non sono assunti in altro modo;
   - g. per le persone domiciliate in Svizzera che lavorano o seguono una formazione all’estero, se per entrare nello Stato estero è richiesto il risultato negativo di un’analisi immunologica degli antigeni SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale e i costi non sono assunti in altro modo;
@@ -878,9 +882,9 @@ Allegato 6
     - 1. secondo il numero 1.2,
     - 2. secondo i numeri 1.7, 2.2 e 3.2;
   - i. nell’ambito dello studio e del controllo di un focolaio su ordine di un medico;
-  - j.[^114] ...
+  - j.[^113] ...
   - k. bambini al di sotto dei 16 anni;
-  - l. persone che possono attestare di non potersi far vaccinare per motivi medici; quale attestato è ammesso il certificato di un medico autorizzato a esercitare la professione sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006<sup>[^115]</sup> sulle professioni mediche;
+  - l. persone che possono attestare di non potersi far vaccinare per motivi medici; quale attestato è ammesso il certificato di un medico autorizzato a esercitare la professione sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006<sup>[^114]</sup> sulle professioni mediche;
   - m. visitatori di ospedali, case di cura e per anziani nonché altri istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale;
   - n. per le persone che non rientrano nelle lettere a–m, se è già stata somministrata loro una dose di vaccino, ma non sono ancora vaccinate secondo l’allegato 1*a* numero 1, per sei settimane dalla somministrazione della dose di vaccino; nel caso del vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen per 22 giorni;
   - o. per tutte le persone che non rientrano nelle lettere a–n.
@@ -1144,6 +1148,7 @@ Allegato 6
 | – per l’analisi in caso di dimensione minima del campione aggregato di 4 campioni singoli | 82 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
 | – supplemento per ogni altro campione prelevato fino a una dimensione massima del campione aggregato di 25 campioni singoli | 8 fr. |
+| [tab] |  |
 | – per l’esecuzione di un’aggregazione centralizzata nei casi di cui al numero 3.2.1, per ogni campione aggregato | 18.50 fr. |
 | Se eseguita senza incarico di un altro fornitore di prestazioni, di cui: | 255 fr. |
 | – per l’analisi in caso di dimensione minima del campione aggregato di 4 campioni singoli | 82 fr. |
@@ -1152,7 +1157,7 @@ Allegato 6
 | – per l’esecuzione di un’aggregazione centralizzata nei casi di cui al numero 3.2.1, per ogni campione aggregato | 18.50 fr. |
 | Per l’emissione del certificato di test COVID-19 | 2.50 fr. |
 
-### 3.3[^116] ...
+### 3.3[^115] ...
 
 ## 4 Limitazioni
 
@@ -1378,10 +1383,9 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^107]: RS 818.102.2
 [^108]: RS 812.213
 [^109]: RS 930.115
-[^110]: RS 818.101.26
-[^111]: RS 832.10
-[^112]: RS 832.102
-[^113]: RS 831.20
-[^114]: In vigore fino al 10 ott. 2021 (RU 2021 145, 507, 582).
-[^115]: RS 811.11
-[^116]: In vigore fino al 30 set. 2021 (RU 2021 507).
+[^110]: RS 832.10
+[^111]: RS 832.102
+[^112]: RS 831.20
+[^113]: In vigore fino al 10 ott. 2021 (RU 2021 145, 507, 582).
+[^114]: RS 811.11
+[^115]: In vigore fino al 30 set. 2021 (RU 2021 507).
