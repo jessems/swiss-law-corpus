@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220131-fr-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220203/fr/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220203-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 23 juin 2021 (Etat le 31 janvier 2022)
+du 23 juin 2021 (Etat le 3 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -99,7 +99,7 @@ Les personnes suivantes sont exemptées de l’obligation prévue à l’al. 1:
 - h.[^15] les personnes dans la zone réservée au public des manifestations lorsqu’elles consomment assises à leur place;
 - i.[^16] les personnes dans les installations et les établissements accessibles au public ou les manifestations auxquels l’accès est limité aux personnes disposant à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test*.*
 
-<sup>3</sup> et <sup>4</sup> ...[^17]
+<sup>3</sup> et <sup>4</sup> …[^17]
 
 <sup>5</sup>
 
@@ -110,52 +110,11 @@ Les institutions médico-sociales peuvent, après consultation de l’autorité 
 
 <sup>6</sup> L’annexe 2 définit les personnes qui sont considérées comme vaccinées au sens de l’al. 5, let. a.
 
-# Section 3 Mesures de quarantaine-contact et d’isolement
+# Section 3 Mesures d’isolement[^18]
 
-###### Art. 7[^18] Ordre de quarantaine-contact
+###### Art. 7 et 8[^19]
 
-<sup>1</sup>
-
-L’autorité cantonale compétente met en quarantaine les personnes qui faisaient ménage commun ou ont eu des contacts réguliers et étroits comparables (quarantaine-contact) dans un des laps de temps suivants:
-
-- a. avec une personne dont l’infection au SARS-CoV-2 est confirmée ou probable et qui est symptomatique: les 48 heures précédant l’apparition des symptômes et les 5 jours qui suivent;
-- b. avec une personne dont l’infection au SARS-CoV-2 est confirmée et qui est asymptomatique: les 48 heures précédant le prélèvement de l’échantillon et jusqu’à l’isolement de la personne.
-
-<sup>2</sup>
-
-Sont exemptées de la quarantaine-contact les personnes:
-
-- a. qui peuvent prouver qu’elles ont été vaccinées contre le COVID-19: pour le vaccin et la durée fixés à l’annexe 2;
-- b. qui peuvent prouver qu’elles ont contracté le SARS-CoV-2 et qu’elles sont considérées comme guéries: pour la durée fixée à l’annexe 2;
-- c. dont l’activité revêt une grande importance pour la société, et ce dans un secteur marqué par une grave pénurie de personnel: pour se rendre au travail et exercer leur activité professionnelle.
-
-<sup>3</sup>
-
-L’autorité cantonale compétente peut exempter de la quarantaine-contact pour se rendre au travail et exercer leur activité professionnelle des personnes ou catégories de personnes, si elles travaillent dans des entreprises ayant un plan de dépistage qui garantit que:
-
-- a. le personnel peut se faire tester facilement et est informé régulièrement des avantages que le test procure;
-- b. le personnel peut se faire tester au minimum une fois par semaine;
-- c. les conditions pour la prise en charge des tests par la Confédération au sens de l’annexe 6, ch. 3.1 et 3.2, de l’ordonnance 3 COVID-19 du 19 juin 2020[^19] sont remplies.
-
-<sup>4</sup> Les personnes visées aux al. 2, let. c, et 3 doivent porter un masque facial et respecter la distance requise avec les autres personnes à l’extérieur de leur logement ou de leur lieu d’hébergement. Elles doivent respecter la quarantaine-contact en dehors de leur activité professionnelle et du trajet pour se rendre au travail.
-
-<sup>5</sup>
-
-L’autorité cantonale compétente peut, pour certaines personnes ou catégories de personne et dans des cas justifiés:
-
-- a. autoriser d’autres dérogations à la quarantaine-contact, décider d’autres allègements ou mettre fin à la quarantaine-contact de manière anticipée;
-- b. ordonner une période de quarantaine-contact plus longue;
-- c. prévoir une quarantaine-contact bien que les conditions prévues à l’al. 1 ne soient pas remplies ou que celles prévues aux al. 2, let. c, ou 3 le soient.
-
-<sup>6</sup> Elle informe l’OFSP des mesures prises pour certaines catégories de personnes en vertu de l’al. 5.
-
-###### Art. 8[^20] Durée de la quarantaine-contact
-
-<sup>1</sup> La quarantaine-contact dure 5 jours à compter du dernier jour où les personnes ont été en contact étroit avec une personne au sens de l’art. 7, al. 1.
-
-<sup>2</sup> Les ordres contraires de l’autorité cantonale compétente au sens de l’art. 7, al. 5, demeurent réservés.
-
-###### Art. 9[^21] Isolement
+###### Art. 9[^20] …[^21]
 
 <sup>1</sup> L’autorité cantonale compétente ordonne une période d’isolement de 5 jours pour les personnes atteintes du COVID-19 ou qui ont contracté le SARS-CoV-2.
 
@@ -424,24 +383,24 @@ Dans les espaces intérieurs, y compris les véhicules où se tiennent plus d’
 - a. exercent des activités pour lesquelles il est impossible de porter un masque pour des raisons de sécurité ou à cause de la nature de l’activité, ou qui
 - b. ne sont pas tenues de porter un masque facial en vertu de l’art. 6, al. 2, let. b, c, e et f.
 
-<sup>3</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la mise en place de séparations physiques, la séparation des équipes, l’aération régulière ou le port d’un masque facial en plein air.
+<sup>3</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la possibilité de remplir les obligations professionnelles depuis le domicile, la mise en place de séparations physiques, la séparation des équipes, l’aération régulière ou le port d’un masque facial en plein air.[^47]
 
 <sup>4</sup>
 
 Il est habilité à vérifier que son personnel dispose d’un certificat de vaccination, de guérison ou de test aux conditions suivantes:
 
-- a. la vérification permet de définir des mesures de protection appropriées ou de mettre en œuvre le plan de dépistage prévu à l’art. 7, al. 3;
+- a.[^48] la vérification permet uniquement de définir des mesures de protection appropriées;
 - b. le résultat de la vérification n’est pas utilisé à d’autres fins;
 - c. la vérification et les mesures qui en découlent sont consignées par écrit;
 - d. les employés ou leurs représentants sont consultés au préalable.
 
-<sup>5</sup> Lorsque la nature de l’activité le rend possible et réalisable sans efforts disproportionnés, l’employeur est tenu de garantir que les employés remplissent leurs obligations professionnelles depuis leur domicile. Il prend les mesures organisationnelles et techniques appropriées.
+<sup>5</sup> …[^49]
 
-<sup>6</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^47] s’applique en sus à la protection des employés vulnérables.
+<sup>6</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^50] s’applique en sus à la protection des employés vulnérables.
 
 ###### Art. 26 Exécution, contrôles et obligations de collaborer
 
-<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^48], l’exécution de l’art. 25 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^49].
+<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^51], l’exécution de l’art. 25 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^52].
 
 <sup>2</sup> Les autorités d’exécution compétentes peuvent en tout temps effectuer des contrôles sans préavis dans les établissements et dans des lieux.
 
@@ -464,7 +423,7 @@ Les cantons ont l’obligation de communiquer régulièrement au Service sanitai
 
 # Section 7 Dispositions pénales
 
-###### Art. 28[^50]
+###### Art. 28[^53]
 
 Est puni de l’amende quiconque:
 
@@ -481,7 +440,7 @@ Est puni de l’amende quiconque:
 
 ###### Art. 29
 
-<sup>1</sup> Le Département fédéral de l’intérieur actualise les annexes 1, 2 et 4 en fonction de l’état actuel des connaissances scientifiques.[^51]
+<sup>1</sup> Le Département fédéral de l’intérieur actualise les annexes 1, 2 et 4 en fonction de l’état actuel des connaissances scientifiques.[^54]
 
 <sup>2</sup> Il actualise l’annexe 1 après avoir consulté le Département fédéral de l’économie, de la formation et de la recherche, et l’annexe 2 après avoir consulté la Commission fédérale pour les vaccinations.
 
@@ -489,7 +448,7 @@ Est puni de l’amende quiconque:
 
 ###### Art. 30 Abrogation d’un autre acte
 
-L’ordonnance COVID-19 du 19 juin 2020 situation particulière[^52] est abrogée.
+L’ordonnance COVID-19 du 19 juin 2020 situation particulière[^55] est abrogée.
 
 ###### Art. 31 Modification d’autres actes
 
@@ -497,13 +456,17 @@ La modification d’autres actes est réglée dans l’annexe 3.
 
 ###### Art. 32 Disposition transitoire
 
-Les autorisations octroyées pour des projets pilotes en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^53] ont effet jusqu’au 30 juin 2021.
+Les autorisations octroyées pour des projets pilotes en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière[^56] ont effet jusqu’au 30 juin 2021.
 
-###### Art. 32a[^54] Disposition transitoire relative à la modification du 19 janvier 2022
+###### Art. 32a[^57] Disposition transitoire relative à la modification du 19 janvier 2022
 
 <sup>1</sup> Jusqu’au 13 février 2022, les personnes disposant d’une attestation certifiant que, pour des raisons médicales, elles ne peuvent ni se faire vacciner ni se faire tester bénéficient du même accès aux installations, établissements et manifestations que les personnes qui disposent à la fois d’un certificat de vaccination ou de guérison et d’un certificat de test. L’exemption de l’obligation du port du masque prévue à l’art. 6, al. 2, let. i, ne s’applique pas à ces personnes.
 
-<sup>2</sup> L’attestation doit être établie par un médecin établi en Suisse habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^55].
+<sup>2</sup> L’attestation doit être établie par un médecin établi en Suisse habilité à exercer sous sa propre responsabilité professionnelle en vertu de la loi du 23 juin 2006 sur les professions médicales[^58].
+
+###### Art. 32b[^59] Disposition transitoire de la modification du 2 février 2022
+
+Pour les personnes en quarantaine à l’entrée en vigueur de la modification du 2 février 2022, la quarantaine est levée avec effet à l’entrée en vigueur de ladite modification.
 
 ###### Art. 33 Entrée en vigueur et durée de validité
 
@@ -544,7 +507,7 @@ Annexe 1
 
 Le plan de protection comprend des mesures concernant les points suivants:
 
-- a. l’organisation ordonnée et complète du contrôle d’accès, formation du personnel comprise, et la vérification électronique des certificats au moyen de l’application de vérification visée à l’art. 29 de l’ordonnance COVID-19 du 4 juin 2021 certificats[^56] ou d’une autre application apte à valider les certificats ne contenant que les données strictement nécessaires visés à l’art. 28 de l’ordonnance COVID-19 certificats et correspondant aux principes énoncés à l’art. 29, al. 2, let. a et b, de l’ordonnance COVID-19 certificats;
+- a. l’organisation ordonnée et complète du contrôle d’accès, formation du personnel comprise, et la vérification électronique des certificats au moyen de l’application de vérification visée à l’art. 29 de l’ordonnance COVID-19 du 4 juin 2021 certificats[^60] ou d’une autre application apte à valider les certificats ne contenant que les données strictement nécessaires visés à l’art. 28 de l’ordonnance COVID-19 certificats et correspondant aux principes énoncés à l’art. 29, al. 2, let. a et b, de l’ordonnance COVID-19 certificats;
 - b. la vérification de l’identité des personnes lors du contrôle d’accès visé à la let. a; la vérification se fait à l’aide d’un document d’identité adapté avec photo;
 - c.
   le traitement des données personnelles lors du contrôle d’accès visé à la let. a; les règles suivantes s’appliquent:
@@ -558,28 +521,27 @@ Le plan de protection comprend des mesures concernant les points suivants:
 
 Annexe 2
 
-(art. 6, al. 5 et 6, 7, al. 2, et 29)
+(art. 6, al. 5 et 6, et 29)
 
-# Prescriptions concernant les exemptions de l’obligation de porter un masque et de la quarantaine-contact pour les personnes vaccinées et guéries
+# Prescriptions concernant les exemptions de l’obligation de porter un masque pour les résidents vaccinés ou guéris d’une institution médico-sociale
 
 ## 1 Personnes vaccinées
 
 - 1.1
-  Sont considérées comme vaccinées au sens de la présente ordonnance les personnes ayant reçu un vaccin:
+  Sont considérées comme vaccinées au sens de l’art. 6, al. 5, let. a, les personnes ayant reçu un vaccin:
   - a. autorisé en Suisse et complètement administré, conformément aux recommandations de l’OFSP;
   - b. autorisé par l’Agence européenne des médicaments pour l’Union européenne et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée;
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée;
   - d. dont il peut être prouvé qu’il a la même composition qu’un vaccin autorisé au sens des let. a, b ou c, mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
 - 1.2 La durée pendant laquelle les résidents vaccinés des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. a) est de 270 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 270 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
-- 1.3 La durée pendant laquelle les personnes vaccinées sont exemptées de la quarantaine-contact après la vaccination (art. 7, al. 2, let. a) est de 120 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 120 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
 
 ## 2 Personnes guéries
 
 - 2.1
   Les résidents guéris des institutions médico-sociales sont exemptés de l’obligation de porter un masque (art. 6, al. 5, let. b) pendant les durées suivantes:
   - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2, d’un test rapide SARS-CoV-2 avec application par un professionnel ou d’une analyse immunologique en laboratoire des antigènes du SARS-CoV-2: de la fin de l’isolement jusqu’au 270<sup>e</sup> jour à compter de la confirmation de leur infection;
-  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^57]: pendant la durée de validité du certificat correspondant.
-- 2.2 Les personnes guéries sont exemptées de la quarantaine-contact (art. 7, al. 2, let. b) pendant la durée suivante: du 6<sup>e</sup> au 120<sup>e</sup> jour à compter de la confirmation de leur infection par une analyse de biologie moléculaire pour le SARS-CoV-2, un test rapide SARS-CoV-2 avec application par un professionnel ou une analyse immunologique en laboratoire des antigènes du SARS-CoV-2.
+  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^61]: pendant la durée de validité du certificat correspondant.
+- 2.2 …
 
 Annexe 3
 
@@ -589,7 +551,7 @@ Annexe 3
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^58]
+…[^62]
 
 Annexe 4
 
@@ -628,10 +590,10 @@ Sont réputées raisons médicales pour lesquelles une personne ne peut pas se f
 [^15]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat) (RO 2021 813). Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
 [^16]: Introduite par le ch. I de l’O du 3 déc. 2021 (Extension de l’obligation de porter un masque facial et de la limitation des accès aux personnes disposant d’un certificat) (RO 2021 813). Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
 [^17]: Abrogés par le ch. I de l’O du 8 sept. 2021 (Extension de l’utilisation du certificat COVID-19), avec effet du 13 sept. 2021 au 31 mars 2022 (RO 2021 542; 2022 21).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 12 janv. 2022 (Quarantaine-contact et isolement), en vigueur depuis le 13 janv. 2022 (RO 2022 5).
-[^19]: RS 818.101.24
+[^18]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
+[^19]: Abrogés par le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), avec effet au 3 fév. 2022 (RO 2022 59).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 12 janv. 2022 (Quarantaine-contact et isolement), en vigueur depuis le 13 janv. 2022 (RO 2022 5).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 12 janv. 2022 (Quarantaine-contact et isolement), en vigueur depuis le 13 janv. 2022 (RO 2022 5).
+[^21]: Abrogé par le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), avec effet au 3 fév. 2022 (RO 2022 59).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21, 29).
 [^23]: RS 818.102.2
 [^24]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21, 29).
@@ -657,15 +619,19 @@ Sont réputées raisons médicales pour lesquelles une personne ne peut pas se f
 [^44]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022, sous réserve de l’al. 5, en vigueur jusqu’au 28 fév. 2022 (RO 2022 21).
-[^47]: RS 818.101.24
-[^48]: RS 822.11
-[^49]: RS 832.20
-[^50]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
-[^52]: [RO 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^53]: RO 2021 297
-[^54]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021 (RO 2021 653). Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
-[^55]: RS 811.11
-[^56]: RS 818.102.2
-[^57]: RS 818.102.2
-[^58]: Les mod. peuvent être consultées au RO 2021 379.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
+[^49]: Abrogé par le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), avec effet au 3 fév. 2022 (RO 2022 59).
+[^50]: RS 818.101.24
+[^51]: RS 822.11
+[^52]: RS 832.20
+[^53]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
+[^55]: [RO 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^56]: RO 2021 297
+[^57]: Introduit par l’annexe ch. 2 de l’O du 3 nov. 2021 (RO 2021 653). Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Prolongation des mesures, réduction de la durée de validité des certificats de vaccination et de guérison, renoncement à la collecte des coordonnées, exceptions à l’obligation de certificat pour les délégations internationales, dispositions concernant les examens fédéraux de maturité et de maturité professionnelle), en vigueur du 25 janv. au 31 mars 2022 (RO 2022 21).
+[^58]: RS 811.11
+[^59]: Introduit par le ch. I de l’O du 2 fév. 2022 (Suppression de la quarantaine-contact et de l’obligation de travailler à domicile), en vigueur depuis le 3 fév. 2022 (RO 2022 59).
+[^60]: RS 818.102.2
+[^61]: RS 818.102.2
+[^62]: Les mod. peuvent être consultées au RO 2021 379.

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/379"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l’epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220131/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220131-it-xml-1.xml"
+version: "2022-02-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/379/20220203/it/xml/fedlex-data-admin-ch-eli-cc-2021-379-20220203-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia <br>di COVID-19 nella
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 23 giugno 2021 (Stato 31 gennaio 2022) (Stato 31 gennaio 2022)
+del 23 giugno 2021 (Stato 3 febbraio 2022) (Stato 3 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -108,52 +108,11 @@ Sentita l’autorità cantonale competente, gli istituti medico-sociali possono 
 
 <sup>6</sup> L’allegato 2 disciplina quali persone sono considerate vaccinate ai sensi del capoverso 5 lettera a.
 
-# Sezione 3: Provvedimenti concernenti la quarantena dei contatti e l’isolamento
+# Sezione 3: Provvedimenti concernenti l’isolamento[^18]
 
-###### Art. 7[^18] Ordine della quarantena dei contatti
+###### Art. 7 e 8[^19]
 
-<sup>1</sup>
-
-L’autorità cantonale competente sottopone alla quarantena dei contatti le persone che in una delle circostanze temporali seguenti vivevano nella stessa economia domestica o hanno similmente avuto un contatto regolare e stretto con:
-
-- a. una persona il cui contagio con il SARS-CoV-2 è confermato o probabile e che è sintomatica: nelle 48 ore prima della comparsa dei sintomi e fino a cinque giorni dopo;
-- b. una persona il cui contagio con il SARS-CoV-2 è confermato e che è asintomatica: nelle 48 ore prima del prelievo del campione e fino all’isolamento della persona.
-
-<sup>2</sup>
-
-Sono esentate dalla quarantena dei contatti le persone che:
-
-- a. possono provare di essere state vaccinate contro il COVID-19: per i vaccini e il lasso di tempo stabiliti nell’allegato 2;
-- b. possono provare di essere state contagiate dal SARS-CoV-2 e sono considerate guarite: per il lasso di tempo stabilito nell’allegato 2;
-- c. svolgono un’attività che è di grande importanza per la società e per la quale vi è una grave mancanza di personale: durante l’esercizio dell’attività professionale e lungo il tragitto per andare al lavoro.
-
-<sup>3</sup>
-
-L’autorità cantonale competente può esentare dalla quarantena dei contatti durante l’esercizio dell’attività professionale e lungo il tragitto per andare al lavoro determinate persone o categorie di persone, purché lavorino in aziende che dispongono di un piano di test che garantisce che:
-
-- a. i collaboratori abbiano un accesso semplice ai test e siano informati regolarmente sui vantaggi dei test;
-- b. i collaboratori possano sottoporsi a un test almeno una volta alla settimana;
-- c. siano soddisfatte le condizioni per l’assunzione delle spese dei test da parte della Confederazione secondo l’allegato 6 numeri 3.1 e 3.2 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^19].
-
-<sup>4</sup> Al di fuori della loro abitazione o del loro alloggio, le persone di cui ai capoversi 2 lettera c e 3 devono portare una mascherina facciale e rispettare la distanza obbligatoria dalle altre persone. Al di fuori dell’attività professionale e del tragitto per andare al lavoro, devono attenersi alla quarantena dei contatti.
-
-<sup>5</sup>
-
-In casi motivati, per determinate persone o categorie di persone l’autorità cantonale competente può:
-
-- a. autorizzare altre deroghe alla quarantena dei contatti, concedere agevolazioni o revocare anticipatamente la quarantena dei contatti;
-- b. ordinare una quarantena dei contatti più lunga;
-- c. prevedere una quarantena dei contatti nonostante le condizioni di cui al capoverso 1 non siano soddisfatte o le condizioni di cui ai capoversi 2 lettera c o 3 siano soddisfatte.
-
-<sup>6</sup> Informa l’UFSP in merito ai provvedimenti adottati nei confronti di categorie di persone secondo il capoverso 5.
-
-###### Art. 8[^20] Durata della quarantena dei contatti
-
-<sup>1</sup> La quarantena dei contatti dura cinque giorni a decorrere dall’ultimo contatto stretto avuto con una persona di cui all’articolo 7 capoverso 1.
-
-<sup>2</sup> Sono fatti salvi ordini diversi dell’autorità cantonale competente secondo l’articolo 7 capoverso 5.
-
-###### Art. 9[^21] Isolamento
+###### Art. 9[^20] ... [^21]
 
 <sup>1</sup> L’autorità cantonale competente ordina un isolamento di cinque giorni alle persone malate di COVID-19 o contagiate dal SARS-CoV-2.
 
@@ -419,24 +378,24 @@ Nei luoghi chiusi, compresi i veicoli, in cui si trova più di una persona, ogni
 - a. svolgono attività durante le quali, per motivi di sicurezza o a causa della natura dell’attività, non può essere portata una mascherina; o
 - b. non devono portare una mascherina facciale secondo l’articolo 6 capoverso 2 lettere b, c, e ed f.
 
-<sup>3</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate, la regolare aerazione o l’uso della mascherina all’aperto.
+<sup>3</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la possibilità di adempiere da casa gli obblighi lavorativi, la separazione fisica, squadre separate, la regolare aerazione o l’uso della mascherina all’aperto.[^47]
 
 <sup>4</sup>
 
 Sono autorizzati a verificare se i loro lavoratori possiedono un certificato di vaccinazione, guarigione o test alle seguenti condizioni:
 
-- a. la verifica serve soltanto a stabilire misure di protezione opportune o all’attuazione del piano di test di cui all’articolo 7 capoverso 3;
+- a.[^48] la verifica serve soltanto a stabilire misure di protezione opportune;
 - b. il risultato della verifica non è utilizzato per altri scopi;
 - c. la verifica e i provvedimenti risultanti sono documentati per scritto;
 - d. sono sentiti preventivamente i lavoratori o i loro rappresentanti.
 
-<sup>5</sup> I datori di lavoro sono tenuti a garantire che i lavoratori adempiano da casa i loro obblighi lavorativi, qualora per la natura dell’attività ciò sia possibile e attuabile senza un onere sproporzionato. Adottano provvedimenti organizzativi e tecnici idonei a tal fine.
+<sup>5</sup> ... [^49]
 
-<sup>6</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^47].
+<sup>6</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^50].
 
 ###### Art. 26 Esecuzione, controlli e obblighi di collaborazione
 
-<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^48] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^49] sull’assicurazione contro gli infortuni.
+<sup>1</sup> L’esecuzione dell’articolo 25 in applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^51] sul lavoro compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^52] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Le autorità esecutive competenti possono effettuare in ogni momento e senza preavviso controlli nelle strutture e nei luoghi.
 
@@ -459,7 +418,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 # Sezione 7: Disposizioni penali
 
-###### Art. 28[^50]
+###### Art. 28[^53]
 
 È punito con la multa chi:
 
@@ -476,7 +435,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 ###### Art. 29
 
-<sup>1</sup> Il Dipartimento federale dell’interno aggiorna gli allegati 1, 2 e 4 secondo le conoscenze scientifiche più recenti.[^51]
+<sup>1</sup> Il Dipartimento federale dell’interno aggiorna gli allegati 1, 2 e 4 secondo le conoscenze scientifiche più recenti.[^54]
 
 <sup>2</sup> Aggiorna l’allegato 1 d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca e l’allegato 2 dopo aver sentito la Commissione federale per le vaccinazioni.
 
@@ -484,7 +443,7 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 ###### Art. 30 Modifica di un altro atto normativo
 
-L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^52] è abrogata.
+L’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^55] è abrogata.
 
 ###### Art. 31 Modifica di altri atti normativi
 
@@ -492,13 +451,17 @@ La modifica di altri atti normativi è disciplinata nell’allegato 3.
 
 ###### Art. 32 Disposizione transitoria
 
-Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^53]</sup> restano valide sino al 30 giugno 2021.
+Le autorizzazioni per progetti pilota rilasciate in virtù dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020<sup>[^56]</sup> restano valide sino al 30 giugno 2021.
 
-###### Art. 32a[^54] Disposizione transitoria della modifica del 19 gennaio 2022
+###### Art. 32a[^57] Disposizione transitoria della modifica del 19 gennaio 2022
 
 <sup>1</sup> Fino al 13 febbraio 2022, le persone con un certificato attestante che, per motivi medici, non possono farsi vaccinare né testare possono accedere alle strutture o alle manifestazioni come le persone provviste sia di un certificato di vaccinazione o guarigione sia di un certificato di test. A queste persone non si applica la deroga all’obbligo della mascherina di cui all’articolo 6 capoverso 2 lettera i.
 
-<sup>2</sup> Il certificato deve essere rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^55] sulle professioni mediche
+<sup>2</sup> Il certificato deve essere rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^58] sulle professioni mediche
+
+###### Art. 32b[^59] Disposizione transitoria della modifica del 2 febbraio 2022
+
+Le quarantene in corso all’entrata in vigore della modifica del 2 febbraio 2022 sono revocate al momento dell’entrata in vigore di tale modifica.
 
 ###### Art. 33 Entrata in vigore
 
@@ -540,7 +503,7 @@ Allegato 1
 
 Il piano di protezione prevede misure per quanto riguarda:
 
-- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^56] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
+- a. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale e la verifica elettronica dei certificati con l’applicazione per la verifica di cui all’articolo 29 dell’ordinanza del 4 giugno 2021[^60] sui certificati COVID-19 o un’altra applicazione che possa validare i certificati contenenti soltanto i dati strettamente necessari di cui all’articolo 28 dell’ordinanza sui certificati COVID-19 e corrisponda ai principi di cui all’articolo 29 capoverso 2 lettere a e b dell’ordinanza sui certificati COVID-19;
 - b. la verifica dell’identità di persone nel quadro dei controlli all’ingresso secondo la lettera a; questa deve avvenire mediante un documento d’identità appropriato con foto;
 - c.
   il trattamento di dati personali nel quadro dei controlli all’ingresso secondo la lettera a; in questo caso si applica quanto segue:
@@ -551,33 +514,31 @@ Il piano di protezione prevede misure per quanto riguarda:
 - e. l’igiene, in particolare la messa a disposizione di disinfettanti, le pulizie periodiche, l’aerazione;
 - f. un eventuale obbligo per i lavoratori e per le altre persone che lavorano per la manifestazione che hanno contatti sul posto con i visitatori di portare una mascherina facciale;
 - g. la presenza di persone con un attestato secondo gli articoli 3*a* capoverso 4 o 32*a* capoverso 1, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
-- [tab]
 
 Allegato 2
 
-(art. 6 cpv. 5 e 6, 7 cpv. 2 nonché 29)
+(art. 6 cpv. 5 e 6 e 29)
 
-# Prescrizioni relative all’esenzione delle persone vaccinate o guarite dall’obbligo della mascherina e della quarantena dei contatti
+# Prescrizioni relative all’esenzione degli ospiti vaccinati o guariti di istituti medico-sociali dall’obbligo della mascherina
 
 ## 1 Persone vaccinate
 
 - 1.1
-  Sono considerate persone vaccinate ai sensi della presente ordinanza le persone che sono state vaccinate con un vaccino:
+  Sono considerate persone vaccinate ai sensi dell’articolo 6 capoverso 5 lettera a le persone che sono state vaccinate con un vaccino:
   - a. omologato in Svizzera e che è stato interamente somministrato conformemente alle raccomandazioni dell’UFSP;
   - b. omologato dall’Agenzia europea per i medicinali per l’Unione europea e che è stato interamente somministrato conformemente alle prescrizioni o alle raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - c. omologato secondo la Lista per l’uso di emergenza dell’OMS e che è stato interamente somministrato conformemente alle prescrizioni o alle raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. che presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata;
   - e. la presenza di persone con un attestato secondo l’articolo 3 capoverso 2<sup>bis</sup>, ad esempio l’obbligo per queste persone di portare una mascherina facciale o, in caso di compresenza di un attestato per l’esonero dall’obbligo di portare una mascherina facciale secondo l’articolo 5 capoverso 1 lettera b, prescrizioni per il rispetto della distanza obbligatoria.
 - 1.2 Il lasso di tempo durante il quale gli ospiti vaccinati di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. a) è di 270 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione.
-- 1.3 Il lasso di tempo durante il quale le persone vaccinate sono esentate dall’obbligo della quarantena dei contatti dopo la vaccinazione (art. 7 cpv. 2 lett. a) è di 120 giorni a partire dal completamento della vaccinazione; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen la durata è di 120 giorni a partire dal 22° giorno dopo la vaccinazione.
 
 ## 2 Persone guarite
 
 - 2.1
   Durante il seguente lasso di tempo gli ospiti guariti di istituti medico-sociali sono esentati dall’obbligo della mascherina (art. 6 cpv. 5 lett. b):
   - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2, di test rapido per il SARS-CoV-2 per uso professionale o di analisi immunologica di laboratorio degli antigeni SARS-CoV-2: dalla fine dell’isolamento al 270° giorno dalla conferma del contagio;
-  - b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^57] sui certificati COVID-19: per la durata di validità del relativo certificato.
-- 2.2 Le persone guarite sono esentate dalla quarantena dei contatti (art. 7 cpv. 2 lett. b) dal 6° al 120° giorno dalla conferma del contagio mediante analisi di biologia molecolare per il rilevamento del SARS-CoV-2, test rapido per il SARS-CoV-2 per uso professionale o analisi immunologica di laboratorio degli antigeni SARS-CoV-2.
+  - b. in caso di analisi per gli anticorpi contro il SARS-CoV-2 di cui all’articolo 16 capoverso 3 dell’ordinanza del 4 giugno 2021[^61] sui certificati COVID-19: per la durata di validità del relativo certificato.
+- 2.2 ...
 
 Allegato 3
 
@@ -587,7 +548,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^58]
+...[^62]
 
 Allegato 4
 
@@ -626,10 +587,10 @@ Sono considerati motivi medici per cui una persona non può essere vaccinata:
 [^15]: Introdotta dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato) (RU 2021 813). Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
 [^16]: Introdotta dal n. I dell’O del 3 dic. 2021 (Estensione dell’obbligo di portare una mascherina facciale e della limitazione dell’accesso a persone con un certificato (RU 2021 813). Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
 [^17]: Abrogati dal n. I dell’O dell’8 set. 2021 (Estensione dell’impiego del certificato COVID-19), con effetto dal 13 set. 2021 al 31 mar. 2022 (RU 2021 542; 2022 21).
-[^18]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
-[^19]: RS 818.101.24
+[^18]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), in vigore dal 3 feb. 2022 (RU 2022 59).
+[^19]: Abrogati dal n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), con effetto dal 3 feb. 2022 (RU 2022 59).
 [^20]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
-[^21]: Nuovo testo giusta il n. I dell’O del 12 gen. 2022 (Quarantena dei contatti e isolamento), in vigore dal 13 gen. 2022 (RU 2022 5).
+[^21]: Abrogata dal n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), con effetto dal 3 feb. 2022 (RU 2022 59).
 [^22]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21, 29).
 [^23]: RS 818.102.2
 [^24]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21, 29).
@@ -655,15 +616,19 @@ Sono considerati motivi medici per cui una persona non può essere vaccinata:
 [^44]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
 [^45]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
 [^46]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022, ad eccezione del cpv. 5 in vigore fino al 28 feb. 2022 (RU 2022 21).
-[^47]: RS 818.101.24
-[^48]: RS 822.11
-[^49]: RS 832.20
-[^50]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
-[^51]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
-[^52]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
-[^53]: RU 2021 297
-[^54]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
-[^55]: RS 811.11
-[^56]: RS 818.102.2
-[^57]: RS 818.102.2
-[^58]: Le mod. possono essere consultate alla RU 2021 379.
+[^47]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), in vigore dal 3 feb. 2022 (RU 2022 59).
+[^48]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), in vigore dal 3 feb. 2022 (RU 2022 59).
+[^49]: Abrogato dal n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), con effetto dal 3 feb. 2022 (RU 2022 59).
+[^50]: RS 818.101.24
+[^51]: RS 822.11
+[^52]: RS 832.20
+[^53]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
+[^54]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
+[^55]: [RU 2020 2213, 2735, 3547, 3679, 4159, 4503, 5189; 2021 52, 60, 110, 145, 213, 222, 275, 297, 300, 308]
+[^56]: RU 2021 297
+[^57]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
+[^58]: RS 811.11
+[^59]: Introdotto giusta il n. I dell’O del 2 feb. 2022 (Revoca della quarantena dei contatti e dell’obbligo di telelavoro), in vigore dal 3 feb. 2022 (RU 2022 59).
+[^60]: RS 818.102.2
+[^61]: RS 818.102.2
+[^62]: Le mod. possono essere consultate alla RU 2021 379.
