@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-06"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3877/show_as_json"
+version: "2022-02-03"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3890/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 03.12.2021 (Stand 06.12.2021)
+vom 03.12.2021 (Stand 03.02.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 4 Maskenpflicht in Bildungseinrichtungen
 
-<sup>1</sup> Die Lernenden ab der 1. Klasse der Primarschule (ausgenommen Basisstufe) und die Lernenden der Sekundarstufen I und II, die Lehrpersonen und die Fachpersonen der schulischen Dienste sowie Dritte müssen in den Innenräumen der Bildungseinrichtungen eine Gesichtsmaske tragen.
+<sup>1</sup> Die Lernenden der Sekundarstufen I und II, die Lehrpersonen und die Fachpersonen der schulischen Dienste sowie Dritte müssen in den Innenräumen der Bildungseinrichtungen eine Gesichtsmaske tragen. \*
 
 <sup>2</sup> Von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe gilt Artikel 5 Absatz 1b Covid-19-Verordnung besondere Lage[^5].
 
@@ -100,12 +100,14 @@ G 2021-087
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.12.2021 | 06.12.2021 | Erstfassung | G 2021-087 |
+| § 4 Abs. 1 | 02.02.2022 | 03.02.2022 | geändert | G 2022-009 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 03.12.2021 | 06.12.2021 | Erlass | Erstfassung | G 2021-087 |
+| 02.02.2022 | 03.02.2022 | § 4 Abs. 1 | geändert | G 2022-009 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
