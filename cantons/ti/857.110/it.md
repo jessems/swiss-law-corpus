@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "857.110"
 title: "Regolamento della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati"
 lang: "it"
-version: "2021-04-02"
-source: "https://www.lexfind.ch/tolv/200935/it"
+version: "2022-02-04"
+source: "https://www.lexfind.ch/tolv/213702/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21651"
 format: "pdf"
 ---
 
 857.110
-
 Regolamento
 della legge sul rilancio dell’occupazione e sul sostegno ai disoccupati
 (RL-rilocc)1
@@ -52,6 +51,7 @@ c) prendere le decisioni e svolgere i compiti che l’ordinamento federale e can
 disoccupazione e collocamento, non riserva esplicitamente ad altre autorità;8
 d) preavvisare gli addebiti diretti del Fondo di compensazione dell'assicurazione contro la
 disoccupazione a carico dell'autorità cantonale;9
+
 Titolo modificato dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550.
 Art. modificato dal R 5.6.2019; in vigore dal 19.7.2019 - BU 2019, 263; precedenti modifiche: BU 2003,
 281 e 513; BU 2008, 37.
@@ -659,28 +659,28 @@ R
 Attività artistiche, di intrattenimento e divertimento
 * La suddivisione delle attività segue la sistematica della nomenclatura generale delle attività
 economiche (NOGA) dell’Ufficio federale di statistica, Berna (Ed. 2008).
-Fino al 31 dicembre 2021 tutti i settori economici possono beneficiare dell’incentivo all’assunzione
-di giovani al primo impiego (art. 4a cpv. 3 L-rilocc).
-Allegato 1a82
-Nessun distretto può beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc).
-Fino al 31 dicembre 2021 il tasso di riferimento per l’incentivo all’assunzione di giovani al primo
-impiego è del 2%. Tutti i distretti possono beneficiare dell’incentivo all’assunzione di giovani al primo
-impiego (art. 4a cpv. 3 L-rilocc).
-Allegato 283
+Fino al 31 dicembre 2022 tutti i settori economici possono beneficiare dell’incentivo all’assunzione
+di giovani al primo impiego (art. 4a cpv. 3 L-rilocc).82
+Allegato 1a83
+Nessun distretto può beneficiare dell’incentivo all’assunzione (art. 3 cpv. 6 L-rilocc). Fino al 31
+dicembre 2022 il tasso di riferimento per l’incentivo all’assunzione di giovani al primo impiego è
+dell’1%. Tutti i distretti possono beneficiare dell’incentivo all’assunzione di giovani al primo impiego
+(art. 4a cpv. 3 L-rilocc).
+
 80 Art. reintrodotto dal R 10.12.2015; in vigore dal 1.1.2016 - BU 2015, 550; precedente modifica: BU 2008,
 
 37.
 Allegato modificato dal R 31.3.2021; in vigore dal 2.4.2021 - BU 2021, 114; precedenti modifiche: BU
 2000, 290 e 312; BU 2003, 240; BU 2004, 332; BU 2011, 366; BU 2015, 550; BU 2017, 93.
-82 Allegato modificato dal R 31.3.2021; in vigore dal 2.4.2021 - BU 2021, 114; precedenti modifiche: BU
-2015, 550; BU 2017, 93; BU 2019, 143.
-83 Allegato modificato dal R 12.4.2017; in vigore dal 1.5.2017 - BU 2017, 93; precedente modifica: BU
-2008, 37.
+82 Frase modificata dal R 2.2.2022; in vigore dal 4.2.2022 - BU 2022, 34.
+83 Allegato modificato dal R 2.2.2022; in vigore dal 4.2.2022 - BU 2022, 34; precedenti modifiche: BU
+2015, 550; BU 2017, 93; BU 2019, 143; BU 2021, 114.
 81
 
 10
 
 857.110
+Allegato 284
 Comprensori di competenza degli Uffici regionali di collocamento (art. 2a cpv. 2).
 La competenza territoriale degli Uffici regionali di collocamento è stabilita come segue:
 Ufficio regionale di collocamento di Bellinzona
@@ -802,5 +802,10 @@ Monteggio
 Vico Morcote
 Croglio
 Morcote
+
+Allegato modificato dal R 12.4.2017; in vigore dal 1.5.2017 - BU 2017, 93; precedente modifica: BU
+2008, 37.
+
+84
 
 11
