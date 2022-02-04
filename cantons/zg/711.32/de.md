@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2020-11-07"
-source: "https://www.lexfind.ch/tolv/208873/de"
+version: "2022-02-05"
+source: "https://www.lexfind.ch/tolv/221299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -82,12 +82,10 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 29. Oktober 2020
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Oktober 2020
+Kantonsratsbeschlüsse bis: 27. Januar 2022
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 27. Januar 2022
 
 C
-
-(Ausnahme: das Genehmigungsverfahren für das Vorhaben E 11.2.1 Nr. 12 ist sistiert)
 
 D
 D
@@ -490,7 +488,7 @@ U
 
 Stand des Karteninhalts:
 
-1110: 2013 1111: 2013 1112: 2013
+1110: 2019 1111: 2019 1112: 2021
 1130: 2013 1131: 2013 1132: 2013
 1150: 2013 1151: 2013 1152: 2013
 
@@ -509,7 +507,7 @@ V
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 23. August 2021| wa
+© Amt für Raum und Verkehr | Druckdatum 07.09.2022| wa
 
 680000
 
