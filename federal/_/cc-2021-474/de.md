@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2022-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220129/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220129-de-xml-1.xml"
+version: "2022-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20220205/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20220205-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung <br>der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen
 
-vom 6. August 2021 (Stand am 29. Januar 2022)
+vom 6. August 2021 (Stand am 5. Februar 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -99,7 +99,7 @@ Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen nach Artikel 2 Absa
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
 |---|---|
-| Durchführungsverordnung (EU) 2021/605 | Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/65, ABl. L 11 vom 18.1.2022, S. 13. |
+| Durchführungsverordnung (EU) 2021/605 | Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/136, ABl. L 22 vom 1.2.2022, S. 5. |
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest in die folgenden drei Teile eingeteilt:
 
@@ -180,8 +180,8 @@ Es gibt keine Mitgliedstaaten der EU mit Sperrzonen nach der Delegierten Verordn
 [^1]: SR 916.40
 [^2]: SR 916.443.11
 [^3]: SR 817.190
-[^4]: Fassung gemäss Ziff. I der V des BLV vom 27. Jan. 2022, in Kraft seit 29. Jan. 2022 (AS 2022 46).
-[^5]: Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/65, ABl. L 11 vom 18.1.2022, S. 13.
+[^4]: Fassung gemäss Ziff. I der V des BLV vom 3. Febr. 2022, in Kraft seit 5. Febr. 2022 (AS 2022 67).
+[^5]: Durchführungsverordnung (EU) 2021/605 der Kommission vom 7. April 2021 mit besonderen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest, ABl. L 129 vom 15.4.2021, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2022/136, ABl. L 22 vom 1.2.2022, S. 5.
 [^6]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^7]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
 [^8]: Fassung gemäss Ziff. I der V des BLV vom 14. Jan. 2022, in Kraft seit 15. Jan. 2022 (AS 2022 9).
