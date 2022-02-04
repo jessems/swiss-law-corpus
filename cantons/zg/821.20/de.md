@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.20"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2021-12-27"
-source: "https://www.lexfind.ch/tolv/211231/de"
+version: "2022-02-05"
+source: "https://www.lexfind.ch/tolv/213706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33481"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über Massnahmen zur Bekämpfung der COVID-19Epidemie
 (COVID-19-Verordnung)
-Vom 1. Juni 2021 (Stand 27. Dezember 2021)
+Vom 1. Juni 2021 (Stand 5. Februar 2022)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
@@ -83,18 +83,21 @@ Keine Maskentragepflicht nach Abs. 1 gilt:
 a) für den Unterricht, wenn dieser sitzend am Pult erfolgt;
 b) für den Turn- und Sportunterricht;
 c) für den Unterricht mit Blasinstrumenten.
+3
+Die Gesundheitsdirektion kann Vorschriften betreffend die Durchführung
+von Tests erlassen. Sie kann die Teilnahme für die Lehrer- und die Schülerschaft sowie für weiteres während der Unterrichtszeiten tätiges Personal für
+obligatorisch erklären. *
 § 5*
-Massnahmen im Gesundheitsbereich
 1
-Spitäler sowie Alters- und Pflegeheime müssen den Zugang zu Innenbereichen für Besucherinnen und Besucher ab 16 Jahren auf Personen mit einem
-Zertifikat oder einem negativen Testnachweis beschränken. *
+…*
 2
-Das Personal von Spitälern, Alters- und Pflegeheimen muss über ein Zertifikat verfügen oder sich regelmässig testen lassen. Die Institutionen dürfen
-zur Kontrolle die Gültigkeitsdauer der Zertifikate sowie die Testdaten erfassen. Tests haben mindestens zweimal wöchentlich zu erfolgen; bei Arbeitseinsätzen an einem oder zwei Tagen pro Woche beziehungsweise an drei
-Tagen pro Woche, sofern diese aufeinanderfolgen, genügt eine wöchentliche Testung. Der Zeitpunkt der Tests ist so zu wählen, dass sich ihre Gültigkeitsdauer über einen möglichst grossen Teil der Arbeitszeit erstreckt. *
+…*
+
 7)
 
 2
+
+Massnahmen im Gesundheitsbereich
 
 SR 818.101
 
@@ -134,6 +137,9 @@ Beschluss
 21.12.2021
 21.12.2021
 21.12.2021
+01.02.2022
+01.02.2022
+01.02.2022
 
 4
 
@@ -151,6 +157,9 @@ Inkrafttreten
 24.12.2021
 27.12.2021
 27.12.2021
+05.02.2022
+05.02.2022
+05.02.2022
 
 Element
 Erlass
@@ -164,6 +173,9 @@ Ingress
 §3
 § 4 Abs. 1
 §5
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 4 Abs. 3
 § 5 Abs. 1
 § 5 Abs. 2
 
@@ -181,6 +193,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 2021/029
@@ -196,6 +211,9 @@ GS 2021/070
 GS 2021/076
 GS 2021/076
 GS 2021/076
+GS 2022/009
+GS 2022/009
+GS 2022/009
 
 821.20
 
@@ -211,8 +229,11 @@ Ingress
 §3
 §4
 § 4 Abs. 1
+§ 4 Abs. 3
 §5
 § 5 Abs. 1
+§ 5 Abs. 1
+§ 5 Abs. 2
 § 5 Abs. 2
 
 Beschluss
@@ -226,9 +247,12 @@ Beschluss
 07.12.2021
 30.11.2021
 07.12.2021
+01.02.2022
 21.12.2021
 21.12.2021
+01.02.2022
 21.12.2021
+01.02.2022
 
 Inkrafttreten
 01.06.2021
@@ -241,9 +265,12 @@ Inkrafttreten
 10.12.2021
 02.12.2021
 10.12.2021
+05.02.2022
 24.12.2021
 27.12.2021
+05.02.2022
 27.12.2021
+05.02.2022
 
 Änderung
 Erstfassung
@@ -259,6 +286,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 2021/029
@@ -271,8 +301,11 @@ GS 2021/063
 GS 2021/070
 GS 2021/063
 GS 2021/070
+GS 2022/009
 GS 2021/076
 GS 2021/076
+GS 2022/009
 GS 2021/076
+GS 2022/009
 
 5
