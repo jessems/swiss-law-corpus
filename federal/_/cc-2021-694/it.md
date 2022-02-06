@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Ordinanza dell’USAV dell'8 novembre 2021 concernente la protezione degli animali nella macellazione (OPAnMac)"
 short: "OPAnMac"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220101-it-xml-1.xml"
+version: "2022-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220207/it/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220207-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’USAV<br>concernente la protezione degli animali nella macellazi
 
 (OPAnMac)
 
-dell’8 novembre 2021 (Stato 1° gennaio 2022)
+dell’8 novembre 2021 (Stato 7 febbraio 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/694"
 title: "Verordnung des BLV vom 8. November 2021 über den Tierschutz beim Schlachten (VTSchS)"
 short: "VTSchS"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220101-de-xml-1.xml"
+version: "2022-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/694/20220207/de/xml/fedlex-data-admin-ch-eli-cc-2021-694-20220207-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLV<br>über den Tierschutz beim Schlachten
 
 (VTSchS)
 
-vom 8. November 2021 (Stand am 1. Januar 2022)
+vom 8. November 2021 (Stand am 7. Februar 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
