@@ -4,16 +4,16 @@ sr: "0.974.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/546"
 title: "Übereinkommen von Tampere vom 18. Juni 1998 über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfseinsätze"
 lang: "de"
-version: "2016-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20160818/de/xml/fedlex-data-admin-ch-eli-cc-2011-546-20160818-de-xml-1.xml"
+version: "2022-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20220207/de/xml/fedlex-data-admin-ch-eli-cc-2011-546-20220207-de-xml-5.xml"
 format: "akn"
 ---
 
 0.974.12
 
-AS **2011**3839
+<sup></sup>AS **2011**3839
 
-Übersetzung*[^1]*
+Übersetzung
 
 Übereinkommen von Tampere <br>über die Bereitstellung von Telekommunikationsmitteln für Katastrophenschutz und Katastrophenhilfseinsätze
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 24. April 2002
 
 Für die Schweiz in Kraft getreten am 8. Januar 2005
 
-(Stand am 18. August 2016)
+(Stand am 7. Februar 2022)
 
 Die Vertragsstaaten dieses Übereinkommens
 
@@ -353,9 +353,9 @@ Geschehen zu Tampere (Finnland), am 18 Juni 1998.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. August 2016
+Geltungsbereich am 7. Februar 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 3. September | 2014 B | 3. Oktober | 2014 |
 | Argentinien | 5. Juli | 2007 | 4. August | 2007 |
@@ -376,6 +376,7 @@ Geltungsbereich am 18. August 2016
 | Irland* | 16. August | 2007 B | 15. September | 2007 |
 | Island | 13. Mai | 2011 | 12. Juni | 2011 |
 | Kanada | 18. Mai | 2001 | 8. Januar | 2005 |
+| Kap Verde | 22. März | 2018 B | 21. April | 2018 |
 | Kenia | 12. Februar | 2003 | 8. Januar | 2005 |
 | Kolumbien* | 12. Juni | 2008 B | 12. Juli | 2008 |
 | Kuwait | 13. Juni | 2002 | 8. Januar | 2005 |
@@ -411,6 +412,4 @@ Geltungsbereich am 18. August 2016
 | Venezuela* | 13. Mai | 2005 | 12. Juni | 2005 |
 | Vereinigtes Königreich* | 18. Juni | 2003 U | 8. Januar | 2005 |
 | Zypern | 14. Juli | 2000 | 8. Januar | 2005 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-
-[^1]: Übersetzung des französischen Originaltextes.
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
