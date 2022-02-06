@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2022-01-24"
-source: "https://www.lexfind.ch/tolv/213540/fr"
+version: "2022-02-07"
+source: "https://www.lexfind.ch/tolv/213716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -129,7 +129,7 @@ de ces écoles ou établissements de formation sont tenus de porter un masque
 facial lors d’activités présentielles.
 2 Les personnes suivantes sont exemptées de l’obligation prévue à l’alinéa 1 :
 
-a) les élèves des degrés 1H à 4H;30)
+a) les élèves des degrés 1H à 8H;30)34)
 b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
 facial pour des raisons particulières, principalement médicales; l’article 5,
 alinéa 1, lettre b, 2ème phrase, de l’ordonnance COVID-19 situation
@@ -137,16 +137,7 @@ particulière2), s’applique à l’attestation médicale;
 c) les personnes exemptées de l’obligation de porter un masque facial en
 application de l’article 6, alinéa 2, lettre c, de l’ordonnance COVID-19
 situation particulière2).
-Dans les espaces clos des structures d’accueil extrafamilial, les enfants
-scolarisés à partir du degré 5H sont tenus de porter un masque facial, à
-l’exception du moment de la prise des repas et des collations. Les exemptions
-prévues à l’alinéa 2, lettres b et c, s’appliquent.31)
-
-bbis) Structures
-d’accueil
-extrafamilial
-
-3
+3 …35)
 
 c) Dépassement
 de l’horaire légal
@@ -154,7 +145,7 @@ durant la période
 de Carnaval
 
 Art. 831) Du mercredi 23 février 2022 au jeudi 3 mars 2022, en dérogation à
-l’article 66, alinéas 1 et 2, de la loi sur les auberges 32), les établissements
+l’article 66, alinéas 1 et 2, de la loi sur les auberges32), les établissements
 soumis à patente au sens de l’article 9 de la loi sur les auberges 32) ne peuvent
 pas déplacer l’heure de fermeture jusqu’à 3 heures et les établissements de
 divertissement au sens de l’article 9, lettre d, de la loi sur les auberges 32), ne
@@ -299,7 +290,7 @@ Art. 16 1 La présente ordonnance entre en vigueur le 22 décembre 2020.
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
 3 …25)
 4 Les articles 10 à 12 déploient leurs effets jusqu’au 31 mars 2022. 18)33)
-5 L’article 7 déploie ses effets jusqu’au 6 février 2022.21)33)
+5 L’article 7 déploie ses effets jusqu’au 18 février 2022.21)33)34)
 
 L’article 13, en vigueur depuis le 29 novembre 2021, déploie ses effets
 jusqu’au 31 mars 2022.31)
@@ -375,6 +366,10 @@ par le ch. I de l’ordonnance du 10 septembre 2021, en vigueur depuis le
 32) RSJU 935.11
 33) Nouvelle teneur selon ch. I de l’ordonnance du 20 janvier 2022, en vigueur depuis le
 24 janvier 2022
+34) Nouvelle teneur selon ch. I de l’ordonnance du 1er février 2022, en vigueur depuis le
+7 février 2022
+35) Abrogé par le ch. I de l’ordonnance du 1er février 2022, en vigueur depuis le
+7 février 2022
 20) Abrogé
 
 7
