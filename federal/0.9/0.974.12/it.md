@@ -4,16 +4,16 @@ sr: "0.974.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/546"
 title: "Convenzione di Tampere del 18 giugno 1998 sulla fornitura di risorse di telecomunicazione per l'attenuazione degli effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe"
 lang: "it"
-version: "2016-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20160818/it/xml/fedlex-data-admin-ch-eli-cc-2011-546-20160818-it-xml-1.xml"
+version: "2022-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/546/20220207/it/xml/fedlex-data-admin-ch-eli-cc-2011-546-20220207-it-xml-5.xml"
 format: "akn"
 ---
 
 0.974.12
 
-RU **2011** 3839
+<sup></sup>AS **2011** 3839
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione di Tampere<br>sulla fornitura di risorse di telecomunicazione per l’attenuazione degli effetti delle catastrofi e le operazioni di soccorso in caso di catastrofe
 
@@ -23,7 +23,7 @@ Strumento di ratifica depositato dalla Svizzera il 24 aprile 2002
 
 Entrata in vigore per la Svizzera l’8 gennaio 2005
 
-(Stato 18 agosto 2016)
+(Stato 7 febbraio 2022)
 
 Gli Stati parte della presente Convenzione,
 
@@ -353,9 +353,9 @@ Fatto a Tampere (Finlandia) il 18 giugno 1998.
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 agosto 2016
+Campo d’applicazione il 7 febbraio 2022
 
-| Stati parte | Ratifica Adesione (A) Firma senza riserva di ratifica (F) |  | Entrata in vigore |  |
+| Stati parte | Ratifica<br>Adesione (A)<br>Firma senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 3 settembre | 2014 A | 3 ottobre | 2014 |
 | Argentina | 5 luglio | 2007 | 4 agosto | 2007 |
@@ -365,6 +365,7 @@ Campo d’applicazione il 18 agosto 2016
 | Bulgaria | 20 giugno | 2000 | 8 gennaio | 2005 |
 | Burundi | 23 gennaio | 2013 | 22 febbraio | 2013 |
 | Canada | 18 maggio | 2001 | 8 gennaio | 2005 |
+| Capo Verde | 22 marzo | 2018 A | 21 aprile | 2018 |
 | Ceca, Repubblica | 17 giugno | 2003 | 8 gennaio | 2005 |
 | Cipro | 14 luglio | 2000 | 8 gennaio | 2005 |
 | Colombia* | 12 giugno | 2008 A | 12 luglio | 2008 |
@@ -411,6 +412,4 @@ Campo d’applicazione il 18 agosto 2016
 | Ungheria | 7 aprile | 2004 | 8 gennaio | 2005 |
 | Uruguay | 19 aprile | 2012 | 19 maggio | 2012 |
 | Venezuela* | 13 maggio | 2005 | 12 giugno | 2005 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-
-[^1]: Dal testo originale francese.
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
