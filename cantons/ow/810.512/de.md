@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.512"
 title: "Ausführungsbestimmungen über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-10"
-source: "https://www.lexfind.ch/tolv/211096/de"
+version: "2022-02-07"
+source: "https://www.lexfind.ch/tolv/213837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33649"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.512
 Ausführungsbestimmungen
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
-vom 23. November 2021 (Stand 10. Dezember 2021)
+vom 23. November 2021 (Stand 7. Februar 2022)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 40 des Epidemiengesetzes (EpG) vom 28. September 20211) und Artikel 2 und Artikel 23 der Covid-19-Verordnung besondere Lage vom 23. Juni 20212),
 gestützt auf Artikel 15 Buchstabe e des Gesundheitsgesetzes (GG) vom
@@ -100,40 +100,21 @@ Bildungseinrichtungen sind verpflichtet für Lernende ab der 1. Primarschule (au
 
 Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen
 freiwillig und kostenlos.
-Art. 4
-1
+Art. 4 *
 
-b. Maskenpflicht *
-
-Lernende ab der 5. Klasse der Primarschule müssen in Innenräumen
-von Bildungseinrichtungen eine Gesichtsmaske tragen. Auf die Maskenpflicht kann mit Zustimmung des Gesundheitsamts verzichtet werden, sofern mindestens 80 Prozent aller Lernenden und Lehrpersonen der entsprechenden Stufe am Schulstandort am repetitiven Testen teilnehmen. *
 2
+
+…*
 
 810.512
-2
-
-Ausgenommen sind Situationen, in denen das Tragen einer Maske den
-Unterricht wesentlich erschwert. Dies gilt insbesondere für Aktivitäten in
-den Bereichen Sport und Kultur. Die Bildungseinrichtung hat andere
-Massnahmen zu ergreifen, welche das Risiko zur Übertragung von Covid19 reduzieren. Insbesondere sind im Musik- und Instrumentalunterricht
-genügende Abstände einzuhalten. Im Sportunterricht sind Kontaktsportarten verboten.
-2a
-
-Sämtliche Erwachsenen sind verpflichtet in Innenräumen von Bildungseinrichtungen eine Gesichtsmaske zu tragen. *
-3
-
-Von der Pflicht nach Absatz 1 und 2a ausgenommen sind Personen, die
-nachweisen können, dass sie aus besonderen Gründen, insbesondere
-medizinischen, keine Gesichtsmaske tragen können; für den Nachweis
-medizinischer Gründe gilt Art. 5 Abs. 1 Bst. b der Covid-19-Verordnung
-besondere Lage. *
-
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2021, 40
 Ursprüngliches Inkrafttreten: 29. November 2021
 geändert durch:
 - Nachtrag vom 7. Dezember 2021, in Kraft seit 10. Dezember 2021
-(OGS 2021, ...)
+(OGS 2021, 51),
+- Nachtrag vom 4. Februar 2022, in Kraft seit 7. Februar 2022 (OGS
+2022, 3)
 
 3
 
@@ -157,6 +138,7 @@ Fundstelle
 07.12.2021
 07.12.2021
 07.12.2021
+04.02.2022
 
 29.11.2021
 10.12.2021
@@ -165,6 +147,7 @@ Fundstelle
 10.12.2021
 10.12.2021
 10.12.2021
+07.02.2022
 
 Erlass
 Ingress
@@ -173,6 +156,7 @@ Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 2a
 Art. 4 Abs. 3
+Art. 4
 
 Erstfassung
 geändert
@@ -181,14 +165,16 @@ Titel geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 
 OGS 2021, 40
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
+OGS 2021, 51
+OGS 2021, 51
+OGS 2021, 51
+OGS 2021, 51
+OGS 2021, 51
+OGS 2021, 51
+OGS 2022, 3
 
 4
 
@@ -209,6 +195,7 @@ Erlass
 Ingress
 Art. 3a
 Art. 4
+Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 2a
 Art. 4 Abs. 3
@@ -217,6 +204,7 @@ Art. 4 Abs. 3
 07.12.2021
 07.12.2021
 07.12.2021
+04.02.2022
 07.12.2021
 07.12.2021
 07.12.2021
@@ -225,6 +213,7 @@ Art. 4 Abs. 3
 10.12.2021
 10.12.2021
 10.12.2021
+07.02.2022
 10.12.2021
 10.12.2021
 10.12.2021
@@ -233,16 +222,18 @@ Erstfassung
 geändert
 eingefügt
 Titel geändert
+aufgehoben
 geändert
 eingefügt
 geändert
 
 OGS 2021, 40
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
-OGS 2021, ...
+OGS 2021, 51
+OGS 2021, 51
+OGS 2021, 51
+OGS 2022, 3
+OGS 2021, 51
+OGS 2021, 51
+OGS 2021, 51
 
 5
