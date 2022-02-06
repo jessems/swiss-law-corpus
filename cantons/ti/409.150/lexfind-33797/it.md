@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "409.150"
 title: "Decreto esecutivo sui provvedimenti in materia di contenimento del contagio da COVID-19 nelle scuole"
 lang: "it"
-version: "2022-01-10"
-source: "https://www.lexfind.ch/tolv/213156/it"
+version: "2022-02-07"
+source: "https://www.lexfind.ch/tolv/213709/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33797"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ a) principio
 Art. 2
 È decretato l’obbligo per gli allievi di portare una mascherina facciale all’interno degli
 istituti scolastici, nonché nel corso delle attività scolastiche svolte in immobili terzi esterni alla scuola:
-a) nelle classi delle scuole elementari e medie pubbliche e private parificate;
+a) nelle classi delle scuole medie pubbliche e private parificate;1
 b) nelle classi delle scuole private non parificate e in quelle delle scuole speciali pubbliche e
 private che accolgono allievi di pari età di quelli delle classi di cui alla lettera a);
 c) nelle classi delle scuole postobbligatorie pubbliche e private.
@@ -66,10 +66,13 @@ Entrata in vigore e durata
 Art. 6
 Il presente decreto esecutivo entra in vigore il 10 gennaio 2022 e resta in vigore fino al
 25 febbraio 2022.
+1
 
+Lett. modificata dal DE 2.2.2022; in vigore dal 7.2.2022 - BU 2022, 37.
 1
 
 409.150
+
 Pubblicato nel BU 2022, 1.
 
 2
