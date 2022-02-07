@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protocollo del 24 giugno 1998 della Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo ai metalli pesanti (con annessi)"
 lang: "it"
-version: "2017-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20170510/it/xml/fedlex-data-admin-ch-eli-cc-2004-141-20170510-it-xml-1.xml"
+version: "2022-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20220208/it/xml/fedlex-data-admin-ch-eli-cc-2004-141-20220208-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **2004** 1191; FF **2000** 2733
 
-Traduzione*[^1]*
+Traduzione
 
 Protocollo<br>della Convenzione del 1979 sull’inquinamento <br>atmosferico attraverso le frontiere a lunga distanza, <br>relativo ai metalli pesanti
 
-Concluso a Aarhus il 24 giugno 1998<br>Approvato dall’Assemblea federale il 19 settembre 2000<sup>[^2]</sup>
+Concluso a Aarhus il 24 giugno 1998<br>Approvato dall’Assemblea federale il 19 settembre 2000<sup>[^1]</sup>
 
 Strumento di ratifica depositato dalla Svizzera il 14 novembre 2000<br>Entrato in vigore per la Svizzera il 29 dicembre 2003
 
-(Stato 10 maggio 2017)
+(Stato 8 febbraio 2022)
 
 Le Parti,
 
-determinate ad applicare la Convenzione sull’inquinamento atmosferico attraverso le frontiere a lunga distanza[^3];
+determinate ad applicare la Convenzione sull’inquinamento atmosferico attraverso le frontiere a lunga distanza[^2];
 
 preoccupate per il fatto che le emissioni di alcuni metalli pesanti sono trasportate al di là delle frontiere nazionali e possano causare danni ai principali ecosistemi rilevanti per l’ambiente e l’economia, ed avere effetti nocivi per la salute;
 
@@ -41,7 +41,7 @@ consapevoli che i Paesi della regione della Commissione economica delle Nazioni 
 
 determinate a prendere provvedimenti per anticipare, prevenire o ridurre al minimo le emissioni di alcuni metalli pesanti e dei loro composti, tenendo conto dell’applicazione della procedura basata sul principio di precauzione, come definita nel Principio 15 della Dichiarazione di Rio sull’ambiente e lo sviluppo;
 
-ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite[^4] ed ai principi del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse secondo le loro politiche in materia d’ambiente e di sviluppo, ed il dovere di fare in modo che le attività esercitate nei limiti della loro giurisdizione o sotto il loro controllo non causino danni all’ambiente in altri Stati o in regioni che non dipendono dalla giurisdizione nazionale;
+ribadendo che gli Stati, in conformità allo Statuto delle Nazioni Unite[^3] ed ai principi del diritto internazionale, hanno il diritto sovrano di sfruttare le loro risorse secondo le loro politiche in materia d’ambiente e di sviluppo, ed il dovere di fare in modo che le attività esercitate nei limiti della loro giurisdizione o sotto il loro controllo non causino danni all’ambiente in altri Stati o in regioni che non dipendono dalla giurisdizione nazionale;
 
 consapevoli del fatto che le misure adottate per lottare contro le emissioni di metalli pesanti contribuirebbero altresì alla protezione dell’ambiente e della salute al di fuori della regione della CEE-ONU, ivi compreso nell’Artico e nelle acque internazionali;
 
@@ -59,7 +59,7 @@ hanno convenuto quanto segue:
 
 Ai fini del presente Protocollo:
 
-<sup>1.</sup> Per «Convenzione» s’intende la Convenzione sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, adottata a Ginevra il 13 novembre 1979[^5].
+<sup>1.</sup> Per «Convenzione» s’intende la Convenzione sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, adottata a Ginevra il 13 novembre 1979[^4].
 
 <sup>2.</sup> Per «EMEP» s’intende il Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa.
 
@@ -69,7 +69,7 @@ Ai fini del presente Protocollo:
 
 <sup>5.</sup> Per «Parti» salvo che il contesto si opponga a tale interpretazione, s’intendono le «Parti» al presente Protocollo.
 
-<sup>6.</sup> Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 1984[^6].
+<sup>6.</sup> Per «zona geografica delle attività dell’EMEP» s’intende la zona definita al paragrafo 4 dell’articolo primo del Protocollo alla Convenzione del 1979 sull’inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo al finanziamento a lungo termine del Programma concertato di sorveglianza continua e di valutazione del trasporto a lunga distanza degli inquinanti atmosferici in Europa (EMEP), adottato a Ginevra il 28 settembre 1984[^5].
 
 <sup>7.</sup> Per «metalli pesanti» s’intendono i metalli o, in alcuni casi, i metalloidi i quali sono stabili ed hanno una massa volumetrica superiore a 4,5 g/cm3 ed i loro composti.
 
@@ -77,14 +77,11 @@ Ai fini del presente Protocollo:
 
 <sup>9.</sup> Per «fonte fissa» s’intende ogni fabbricato, struttura, dispositivo, impianto o attrezzatura fissa che emette o può emettere direttamente o indirettamente nell’atmosfera uno dei metalli pesanti enumerati all’annesso I.
 
-<sup>10.</sup>
-
-Per «fonte fissa nuova», s’intende ogni fonte fissa che s’inizia a costruire o che s’intraprende di modificare sostanzialmente, allo scadere di un termine di due anni, decorrente dalla data d’entrata in vigore:
-
-- i) del presente Protocollo, oppure
-- ii) di un emendamento dell’annesso I o II, qualora la fonte fissa rientri nell’ambito delle disposizioni del presente Protocollo in forza unicamente di detto emendamento. Spetta alle autorità nazionali competenti determinare se una modifica è sostanziale o meno, in considerazione di fattori come i vantaggi che questa modifica presenta per l’ambiente.
+10.[^6] Per «fonte fissa nuova», s’intende ogni fonte fissa che s’inizia a costruire o che s’intraprende di modificare sostanzialmente, allo scadere di un termine di due anni, decorrente dalla data d’entrata in vigore per una Parte del presente Protocollo. Una Parte può decidere di non considerare come fonte fissa nuova qualsiasi fonte fissa per la quale l’autorità nazionale competente abbia già fornito la propria approvazione prima dell’entrata in vigore del Protocollo per la Parte medesima e a condizione che la costruzione o modifica sostanziale abbia avuto inizio entro cinque anni da tale data. Spetta alle autorità nazionali competenti determinare se una modifica è sostanziale o meno, in considerazione di fattori come i vantaggi che questa modifica presenta per l’ambiente.
 
 <sup>11.</sup> Per «categoria di grandi fonti fisse» s’intende ogni categoria di fonti fisse di cui all’annesso II, il cui contributo è di almeno l’uno per cento in totale delle emissioni di uno dei metalli pesanti enumerati all’annesso I provenienti dalle fonti fisse di una Parte, per l’anno di riferimento stabilito in conformità all’annesso I.
+
+12.[^7] Con i termini «questo Protocollo», «il Protocollo» e «il presente Protocollo» si intende il Protocollo del 1998 relativo ai metalli pesanti, con i successivi emendamenti.
 
 ###### Art. 2 Oggetto
 
@@ -96,22 +93,48 @@ Il presente Protocollo ha come oggetto di lottare contro le emissioni di metalli
 
 <sup>2.</sup>
 
-Ciascuna Parte applica, non oltre i termini specificati all’annesso IV:
+Fatti salvi i paragrafi 2<sup>bis</sup> e 2<sup>ter</sup>, ciascuna Parte applica, non oltre i termini specificati all’annesso IV:[^8]
 
-- a) le migliori tecnologie disponibili in considerazione dell’annesso III, per ciascuna fonte fissa che entra a far parte di una categoria di grandi fonti fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso III;
+- a)[^9] le migliori tecnologie disponibili in considerazione dell’annesso III, per ciascuna fonte fissa che entra a far parte di una categoria di grandi fonti fisse, per la quale le linee guida adottate dalle Parti in occasione di una sessione dell’Organo esecutivo indicano le migliori tecnologie disponibili;
 - b) i valori limite specificati all’annesso V per ogni nuova fonte fissa che entra a far parte di una categoria di grandi fonti fisse. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni che danno luogo complessivamente a livelli d’emissione equivalenti;
-- c) le migliori tecnologie disponibili, in considerazione dell’annesso III, per ogni fonte fissa esistente che entra a far parte di una categoria di grandi fonti fisse, per la quale le migliori tecnologie disponibili sono definite all’annesso III. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono nell’insieme equivalenti decurtazioni delle emissioni;
+- c)[^10] le migliori tecnologie disponibili, in considerazione dell’annesso III, per ogni fonte fissa esistente che entra a far parte di una categoria di grandi fonti fisse, per la quale le linee guida adottate dalle Parti in occasione di una sessione dell’Organo esecutivo indicano le migliori tecnologie disponibili. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono nell’insieme equivalenti decurtazioni delle emissioni;
 - d) i valori limite specificati all’annesso V per ogni nuova fonte fissa esistente che entra a far parte di una categoria di grandi fonti fisse, nella misura in cui ciò è tecnicamente ed economicamente possibile. Oppure, ogni Parte può applicare altre strategie di riduzione delle emissioni, che producono nell’insieme equivalenti decurtazioni delle emissioni.
+
+2<sup>bis</sup>. Una Parte che era già Parte contraente del presente Protocollo prima dell’entrata in vigore di una modifica che introduce nuove categorie di fonti può applicare i valori limite applicabili a una «fonte fissa esistente» a qualsiasi fonte in una nuova categoria la cui costruzione o modifica sostanziale sia iniziata prima della scadenza di due anni dalla data di entrata in vigore di tale modifica per la Parte in questione, a meno che o finché tale fonte sia sottoposta a una successiva modifica sostanziale.[^11]
+
+2<sup>ter</sup>. Una Parte che era già Parte contraente del presente Protocollo prima dell’entrata in vigore di una modifica che introduce nuovi valori limite applicabili a una «nuova fonte fissa» può continuare ad applicare i valori limite precedentemente applicabili a qualsiasi fonte la cui costruzione o modifica sostanziale sia iniziata prima della scadenza di due anni dalla data di entrata in vigore di tale modifica per la Parte in questione, a meno che e finché tale fonte sia sottoposta a una successiva modifica sostanziale.[^12]
 
 <sup>3.</sup> Ciascuna Parte applica, per quanto riguarda i prodotti, misure di regolamentazione conformi alle condizioni, e nei termini specificati all’annesso VI.
 
 <sup>4.</sup> Ciascuna Parte dovrebbe studiare la possibilità di applicare, per quanto riguarda i prodotti, misure di gestione supplementari, in considerazione dell’annesso VII.
 
-<sup>5.</sup> Ciascuna Parte compila ed aggiorna gli inventari delle emissioni di metalli pesanti enumerati all’annesso I, utilizzando come minimo i metodi specificati dall’Organo direttivo dell’EMEP, se detta parte è situata nella zona geografica delle attività dell’EMEP, oppure ispirandosi ai metodi elaborati nell’ambito del programma di lavoro dell’Organo esecutivo, se essa è situata di fuori di questa zona.
+<sup>5.</sup> Ciascuna Parte compila ed aggiorna gli inventari delle emissioni di metalli pesanti enumerati all’annesso I. Le Parti che rientrano nella zona geografica delle attività dell’EMEP utilizzano le metodologie specificate negli orientamenti elaborati dall’Organo direttivo dell’EMEP e adottate dalle parti in occasione di una delle sessioni dell’Organo esecutivo. Le Parti che non rientrano nella zona geografica delle attività dell’EMEP utilizzano come orientamento le metodologie sviluppate nell’ambito del piano di lavoro dell’Organo esecutivo.[^13]
 
 <sup>6.</sup> Ogni Parte che dopo aver applicato i paragrafi 2 e 3 di cui sopra non riesce ad adeguarsi alle disposizioni del paragrafo 1 di cui sopra per uno dei metalli pesanti enumerati all’annesso I, è esonerata dagli obblighi che ha contratto a titolo del paragrafo 1 di cui sopra per tale metallo pesante.
 
 <sup>7.</sup> Ogni Parte la cui superficie totale è superiore a 6 milioni di km<sup>2</sup> è esonerata dagli obblighi che ha stipulato a titolo dei capoversi b), c) e d) del paragrafo 2 di cui sopra, se può dimostrare che al massimo otto anni dopo la data di entrata in vigore del presente Protocollo, essa avrà ridotto il totale delle sue emissioni annuali di ciascun metallo pesante enumerato all’annesso I, proveniente dalle categorie di fonti specificate all’annesso II, di almeno il 50 per cento rispetto al livello delle emissioni provenienti da tali categorie nel corso dell’anno di riferimento fissato in conformità all’annesso I. Ogni Parte che intende avvalersi di questo paragrafo deve precisarlo nel momento in cui firma il presente Protocollo o vi aderisce.
+
+<sup>8.</sup> Ciascuna Parte partecipa attivamente ai programmi nel quadro della Conven-zione sugli effetti dell’inquinamento atmosferico sulla salute umana e sull’ambiente e ai programmi di sorveglianza e modellazione dell’atmosfera.[^14]
+
+###### Art. 3<sup>bis</sup>[^15] Disposizioni transitorie flessibili
+
+<sup>1.</sup> In deroga all’articolo 3 paragrafo 2 lettere c e d, una Parte della Convenzione che diventi Parte del presente Protocollo tra il 1° gennaio 2014 e il 31 dicembre 2019 può adottare, alle condizioni specificate nel presente articolo, disposizioni transitorie flessibili per l’applicazione delle migliori tecnologie disponibili e dei valori limite alle fonti fisse esistenti in determinate categorie di fonti fisse.
+
+<sup>2.</sup>
+
+Ciascuna Parte che sceglie di applicare le disposizioni transitorie flessibili di cui al presente articolo indica, nel rispettivo strumento di ratifica, accettazione o approvazione o di adesione al presente Protocollo, quanto elencato di seguito:
+
+- a) le specifiche categorie di fonti fisse elencate nell’annesso II per le quali la Parte può scegliere di adottare disposizioni transitorie flessibili, a condizione di non indicarne più di quattro;
+- b) le fonti fisse per le quali la costruzione o l’ultima modifica sostanziale abbia avuto inizio prima del 1990 o un altro anno del periodo dal 1995 al 1985 inclusi, che la Parte deve indicare all’atto della ratifica, dell’accettazione, dell’approvazione o dell’adesione, e che possono beneficiare delle disposizioni transitorie flessibili di cui al paragrafo 5; e
+- c) un piano di attuazione coerente con i paragrafi 3 e 4 che individui un calendario per la piena attuazione delle disposizioni specificate.
+
+<sup>3.</sup> Una Parte applica, come minimo, le migliori tecnologie disponibili per le fonti fisse esistenti nelle categorie 1, 2, 5 e 7 dell’annesso II entro otto anni dall’entrata in vigore del presente Protocollo per la Parte in questione, o entro il 31 dicembre 2022 se questa data è anteriore, salvo quanto disposto al paragrafo 5.
+
+<sup>4.</sup> In nessun caso una Parte può rinviare l’applicazione delle migliori tecnologie disponibili o dei valori limite per le fonti fisse esistenti oltre il 31 dicembre 2030.
+
+<sup>5.</sup> Per qualsiasi fonte o fonti indicate conformemente al paragrafo 2 lettera b, una Parte può decidere, entro otto anni dall’entrata in vigore del presente Protocollo per la Parte in questione o entro il 31 dicembre 2022 se questa data è anteriore, la chiusura della o delle fonti in questione. Un elenco di tali fonti compare all’interno della successiva relazione che la Parte fornisce conformemente al paragrafo 6. Gli obblighi di applicazione delle migliori tecnologie disponibili e dei valori limite non riguardano tale fonte o fonti, a condizione che essa o esse vengano chiuse entro il 31 dicembre 2030. A ciascuna fonte non chiusa entro il termine indicato la Parte deve applicare, successivamente a tale data, le migliori tecnologie disponibili e i valori limite applicabili alle nuove fonti nella categoria rilevante per le stesse.
+
+<sup>6.</sup> La Parte che sceglie di applicare le disposizioni transitorie flessibili di cui al presente articolo trasmette al Segretario esecutivo della Commissione relazioni triennali sui progressi nell’attuazione delle migliori tecnologie disponibili e dei valori limite nella categoria di fonti fisse individuate conformemente all’articolo stesso. Le relazioni triennali sono messe a disposizione dell’Organo esecutivo dal Segretario esecutivo della Commissione.
 
 ###### Art. 4 Scambio d’informazioni e di tecnologia
 
@@ -164,16 +187,21 @@ Le Parti, in primo luogo per i metalli pesanti enumerati all’annesso I, incora
 
 Fatte salve le proprie leggi volte a preservare il carattere confidenziale dell’informazione commerciale:
 
-- a) ciascuna Parte, per il tramite del Segretario esecutivo della Commissione, informa l’Organo esecutivo, ad intervalli regolari fissati dalle Parti riunite in seno all’Organo esecutivo, delle misure che ha preso per applicare il presente Protocollo;
-- b) ogni Parte ubicata nella zona geografica delle attività dell’EMEP, informa l’EMEP per il tramite del Segretario esecutivo della Commissione, ad intervalli regolari fissati dall’Organo direttivo dell’EEP ed approvati dalle Parti in una sessione dell’Organo esecutivo, circa i livelli d’emissione dei metalli pesanti enumerati all’annesso I, utilizzando a tal fine, come minimo, i metodi e la risoluzione spaziale e temporale specificate dall’Organo direttivo dell’EMEP. Le Parti ubicate fuori dalla zona geografica delle attività dell’EMEP mettono a disposizione dell’Organo Esecutivo informazioni analoghe su richiesta. Inoltre ciascuna Parte, a seconda di come convenga, raccoglie e comunica informazioni pertinenti sulle sue emissioni di altri metalli pesanti, in considerazione delle indicazioni fornite dall’Organo direttivo dell’EMEP e dall’Organo esecutivo per quanto concerne i metodi e la risoluzione temporale e spaziale.
+- a)[^16]
+  ciascuna Parte, per il tramite del Segretario esecutivo della Commissione, informa l’Organo esecutivo, ad intervalli regolari fissati dalle Parti riunite in seno all’Organo esecutivo, delle misure che ha preso per applicare il presente Protocollo. Inoltre:
+  - i) se una Parte applica strategie di riduzione delle emissioni diverse ai sensi dell’articolo 3 paragrafo 2 lettere b, c o d, è tenuta a documentare le strategie applicate e la conformità alle disposizioni dei suddetti paragrafi,
+  - ii) se una Parte ritiene che alcuni valori limite definiti ai sensi dell’articolo 3 paragrafo 2 lettera d non siano realizzabili sotto il profilo tecnico ed economico, lo riferisce e fornisce una giustificazione;
+- b)[^17] ciascuna Parte situata nella zona geografica delle attività dell’EMEP comunica all’EMEP, tramite il Segretario esecutivo della Commissione, le informazioni sui livelli delle emissione di metalli pesanti elencati nell’annesso I, utilizzando le metodologie specificate negli orientamenti elaborati dall’Organo direttivo dell’EMEP e adottate dalle Parti in occasione di una sessione dell’Organo esecutivo. Le Parti situate al di fuori della zona geografica delle attività dell’EMEP comunicano le informazioni disponibili sui livelli di emissione dei metalli pesanti elencati nell’annesso I. Ciascuna Parte fornisce inoltre informazioni sui livelli di emissione delle sostanze di cui all’annesso I per l’anno di riferimento specificato in tale annesso;
+- c)[^18] ciascuna Parte situata nella zona geografica delle attività dell’EMEP comunica le informazioni disponibili all’Organo esecutivo, tramite il Segretario esecutivo della Commissione, riguardo ai suoi programmi di studio degli effetti dell’inquinamento atmosferico sulla salute umana e sull’ambiente, nonché ai programmi di sorveglianza e modellazione dell’atmosfera nel quadro della Convenzione, in base agli orientamenti adottati dall’Organo esecutivo;
+- d)[^19] le Parti situate al di fuori della zona geografica delle attività dell’EMEP comunicano informazioni analoghe a quelle indicate alla lettera c, qualora l’Organo esecutivo ne faccia richiesta.
 
 <sup>2.</sup> Le informazioni da trasmettere ai sensi del capoverso a) del paragrafo 1 di cui sopra, saranno conformi ad una decisione sulla presentazione ed il tenore delle comunicazioni, che le Parti adotteranno in una sessione dell’Organo esecutivo. I termini di tale decisione saranno riveduti, a seconda di come convenga, per determinare qualsiasi elemento da aggiungere relativo alla presentazione o al tenore delle informazioni da comunicare.
 
-<sup>3.</sup> Prima di ogni sessione annuale dell’Organo esecutivo, l’EMEP fornirà tempestivamente informazioni sul trasporto a lunga distanza ed i depositi di metalli pesanti.
+<sup>3.</sup> Su richiesta dell’Organo esecutivo e in conformità del calendario da questi deciso, l’EMEP e altri organi sussidiari forniscono informazioni rilevanti sul trasporto a lunga distanza ed i depositi di metalli pesanti.[^20]
 
 ###### Art. 8 Calcoli
 
-Avvalendosi di modelli e di misurazioni appropriate, l’EMEP fornisce tempestivamente all’Organo esecutivo, prima di ogni sua sessione annuale, i calcoli dei flussi transfrontalieri e dei depositi di metalli pesanti all’interno della zona geografica delle sue attività. Al di fuori della zona geografica delle attività dell’EMEP, le Parti alla Convenzione utilizzeranno modelli adattati alla loro particolare situazione.
+Su richiesta e secondo il calendario stabilito dall’Organo esecutivo, usando opportuni modelli e metodi di misura l’EMEP fornisce, insieme ai suoi organismi e centri tecnici, i calcoli dei flussi transfrontalieri e dei depositi di metalli pesanti all’interno della zona geografica delle sue attività. Al di fuori della zona geografica delle attività dell’EMEP, le Parti alla Convenzione utilizzeranno modelli adattati alla loro particolare situazione.[^21]
 
 ###### Art. 9 Rispetto degli obblighi
 
@@ -197,7 +225,7 @@ Nelle sessioni dell’Organo esecutivo, le Parti esaminano in che misura gli obb
   - iii) di considerare se esiste una base soddisfacente per l’applicazione di un approccio fondato sugli effetti;
 - c) le modalità, i metodi ed il calendario di questi esami sono stabiliti dalle Parti ad una sessione dell’Organo esecutivo.
 
-<sup>4.</sup> Le Parti, in base alle conclusioni dell’esame di cui al paragrafo 3 qui sopra, elaborano il più presto possibile, dopo il completamento di detto esame, un piano di lavoro sui nuovi provvedimenti da prendere per ridurre le emissioni di metalli pesanti nell’atmosfera, di cui all’annesso I.
+<sup>4.</sup> Le Parti prendono in considerazione, in base alle conclusioni dell’esame di cui al paragrafo 3 qui sopra, di elaborare il più presto possibile, dopo il completamento di detto esame, un piano di lavoro sui nuovi provvedimenti da prendere.[^22]
 
 ###### Art. 11 Soluzione delle controversie
 
@@ -230,11 +258,21 @@ Gli annessi del presente Protocollo sono parte integrante del Protocollo. Gli an
 
 <sup>2.</sup> Le proposte di emendamenti sono sottoposte per iscritto al Segretario Esecutivo della Commissione che li comunica a tutte le Parti. Le Parti riunite in seno all’Organo esecutivo esaminano le proposte di emendamenti nella successiva sessione, purché il Segretario esecutivo le abbia trasmesse alle Parti con un anticipo di almeno 90 giorni.
 
-<sup>3.</sup> Gli emendamenti al presente Protocollo ed agli annessi I, II, IV, V e VI sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo ed entrano in vigore, nei confronti delle Parti che li hanno accettati, il novantesimo giorno successivo alla data in cui due terzi delle Parti hanno depositato il loro strumento di accettazione di tali emendamenti presso il Depositario. Gli emendamenti entrano in vigore per ogni altra Parte il novantesimo giorno successivo alla data in cui tale Parte ha depositato il proprio strumento di accettazione degli emendamenti.
+<sup>3.</sup> Gli emendamenti al presente Protocollo ad eccezione di quelli agli annessi III e VII, sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo ed entrano in vigore, nei confronti delle Parti che li hanno accettati, il novantesimo giorno successivo alla data in cui due terzi di coloro che erano Parti al momento della loro adozione hanno depositato il loro strumento di accettazione di tali emendamenti presso il Depositario. Gli emendamenti entrano in vigore per ogni altra Parte il novantesimo giorno successivo alla data in cui tale Parte ha depositato il proprio strumento di accettazione degli emendamenti.[^23]
 
-<sup>4.</sup> Gli emendamenti agli annessi III e VII, sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo. Allo scadere di un termine di 90 giorni a decorrere dalla data in cui il Segretario esecutivo della Commissione ne ha informato tutte le Parti, ogni emendamento all’uno o all’altro di tali annessi entra in vigore per le Parti che non hanno presentato notifiche al Depositario in conformità con le norme del paragrafo 5 di seguito, a condizione che almeno sedici Parti non abbiano sottoposto tale notifica.
+<sup>4.</sup> Gli emendamenti agli annessi III e VII, sono adottati mediante consenso dalle Parti presenti ad una sessione dell’Organo esecutivo. Allo scadere di un termine di 180 giorni a decorrere dalla data in cui il Segretario esecutivo della Commissione ne ha informato tutte le Parti, ogni emendamento all’uno o all’altro di tali annessi entra in vigore per le Parti che non hanno presentato notifiche al Depositario in conformità con le norme del paragrafo 5 di seguito, a condizione che almeno sedici Parti non abbiano sottoposto tale notifica.[^24]
 
-<sup>5.</sup> Ogni Parte che non è in grado di approvare un emendamento all’annesso III o VII, ne notifica il Depositario per iscritto entro un termine di 90 giorni a decorrere dalla data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario comunica senza indugio a tutte le Parti di aver ricevuto questa notifica. Una Parte può, in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica; dopo il deposito di uno strumento di accettazione presso il Depositario, l’emendamento a questo annesso avrà effetto nei confronti della Parte.
+<sup>5.</sup> Ogni Parte che non è in grado di approvare un emendamento all’annesso III o VII, ne notifica il Depositario per iscritto entro un termine di 180 giorni a decorrere dalla data in cui l’adozione dell’emendamento è stata comunicata. Il Depositario comunica senza indugio a tutte le Parti di aver ricevuto questa notifica. Una Parte può, in qualsiasi momento, sostituire con un’accettazione la sua precedente notifica; dopo il deposito di uno strumento di accettazione presso il Depositario, l’emendamento a questo annesso avrà effetto nei confronti della Parte.[^25]
+
+5<sup>bis</sup>. Per le Parti che hanno accettato l’emendamento, la procedura di cui al paragrafo 5<sup>ter</sup> sostituisce la procedura di cui al paragrafo 3 per quanto riguarda gli emendamenti agli annessi II, IV, V e VI.[^26]
+
+5<sup>ter</sup>. Gli emendamenti agli annessi II, IV, V e VI vengono adottati per consenso delle Parti rappresentate in una sessione dell’Organo esecutivo. Allo scadere di un anno dalla data in cui il Segretario esecutivo della Commissione ne dà comunicazione a tutte le Parti, ogni emendamento ai suddetti annessi entra in vigore per le Parti che non hanno fatto pervenire al Depositario una notifica secondo le disposizioni di cui alla lettera a:
+
+- a) Le Parti che non sono in grado di approvare un emendamento agli annessi II, IV, V e VI lo notificano per iscritto al Depositario entro un anno a decorrere dalla data di comunicazione della sua adozione. Il Depositario comunica immediatamente a tutte le Parti di aver ricevuto tale notifica. Una Parte può sostituire in qualsiasi momento una sua precedente notifica con un’accettazione e, dopo aver depositato lo strumento di accettazione presso il Depositario, l’emendamento ai suddetti annessi avrà effetto per tale parte.
+- b)
+  Qualsiasi emendamento degli annessi II, IV, V e VI non entra in vigore se un numero complessivo di sedici o più Parti:
+  - i) ha fatto pervenire una notifica secondo le disposizioni di cui alla lettera a; oppure
+  - ii) ha respinto la procedura di cui al presente paragrafo e non ha ancora depositato uno strumento di accettazione in conformità delle disposizioni del paragrafo 3.[^27]
 
 <sup>6.</sup>
 
@@ -256,6 +294,8 @@ Se la proposta è volta a modificare l’annesso I, VI o VII aggiungendo al pres
 <sup>1.</sup> Il presente Protocollo è sottoposto alla ratifica, accettazione o approvazione dei Firmatari.
 
 <sup>2.</sup> Il presente Protocollo è aperto all’adesione degli Stati e delle organizzazioni che soddisfano ai requisiti enunciati al paragrafo 1 dell’articolo 14 a decorrere dal 21 dicembre 1998.
+
+<sup>3.</sup> Uno Stato o un’organizzazione regionale d’integrazione economica dichiara, nel rispettivo strumento di ratifica, accettazione, approvazione o di adesione, se non intende essere vincolato dalle procedure di cui all’articolo 13 paragrafo 5<sup>ter</sup>, per quanto riguarda gli emendamenti agli annessi II, IV, V e VI.[^28]
 
 ###### Art. 16 Depositario
 
@@ -283,7 +323,7 @@ Fatto a Aarhus (Danimarca), il ventiquattro giugno millenovecento novantotto.
 
 Annesso 1
 
-# Metalli pesanti di cui al paragrafo 1 dell’articolo 3<br>e anno di riferimento per l’obbligo
+# Metalli pesanti di cui al paragrafo 1 dell’articolo 3 e anno di riferimento per l’obbligo
 
 | Metallo pesante | Anno di riferimento |
 |---|---|
@@ -309,8 +349,8 @@ II. Lista delle categorie
 | 2 | Impianti di arrostimento o di agglomeramento di minerali (compresi i<br>minerali solforati) o di concentrati, aventi una capacità superiore a<br>150 tonnellate/giorno di agglomerato per il minerale di ferro o il<br>concentrato, e 30 tonnellate/giorno di agglomerato in caso di arrostimento del rame, del piombo o dello zinco, o per ogni trattamento di minerali greggi d’oro e di mercurio. |
 | 3 | Fonderie e acciaierie (prima o seconda fusione, in particolare in forni ad arco), anche in colata continua, aventi una capacità di oltre<br>2,5 tonnellate/ora. |
 | 4 | Fonderie di metalli ferrosi aventi una capacità di produzione superiore a 20 tonnellate/giorno |
-| 5 | Impianti di produzione di rame, piombo e zinco ottenuti da minerali<br>greggi concentrati o da materie prime di ricupero mediante procedimenti metallurgici, aventi una capacità superiore a 30 tonnellate/giorno di<br>metallo nel caso d’impianti di produzione primaria, e 15 tonnellate/giorno nel caso d’impianti di produzione secondaria o di qualsiasi impianto di produzione primaria di mercurio. |
-| 6 | Impianti di fusione (affinatura, colate dei getti di fonderia) in particolare per le leghe di rame, di piombo e di zinco, compresi i prodotti di ricupero, aventi una capacità di oltre 4 tonnellate/giorno per il piombo o<br>20 tonnellate/giorno per il rame e lo zinco. |
+| 5 | Impianti di produzione di rame, piombo, zinco e leghe di ferro-manganese e silico-manganese ottenuti da minerali greggi concentrati o da materie prime di ricupero mediante procedimenti metallurgici, aventi una capacità superiore a 30 tonnellate/giorno di metallo nel caso d’impianti di produzione primaria, e 15 tonnellate/giorno nel caso d’impianti di produzione secondaria o di qualsiasi impianto di produzione primaria di mercurio. |
+| 6 | Impianti di fusione (affinatura, colate dei getti di fonderia) in particolare per le leghe di rame, di piombo e di zinco, compresi i prodotti di ricupero, aventi una capacità di oltre 4 tonnellate/giorno per il piombo o 20 tonnellate/giorno per il rame e lo zinco. |
 | 7 | Impianti di produzione di clinker di cemento in forni rotativi aventi una capacità di produzione superiore a 500 tonnellate/giorno o in altri forni con capacità di produzione superiore a 50 tonnellate/giorno. |
 | 8 | Fabbriche di vetro al piombo, anche di fibra di vetro con capacità di<br>fusione superiore a 20 tonnellate/giorno. |
 | 9 | Impianti di produzione di cloro e di soda caustica mediante elettrolisi<br>utilizzando il procedimento a catodo di mercurio. |
@@ -319,7 +359,7 @@ II. Lista delle categorie
 
 Annesso III
 
-# Migliori tecnologie disponibili per lottare contro le emissioni <br>di metalli pesanti e di loro composti provenienti da categorie di fonti enumerate all’annesso II
+# Migliori tecnologie disponibili per lottare contro le emissioni di metalli pesanti e di loro composti provenienti da categorie di fonti enumerate all’annesso II
 
 1. Il presente annesso intende fornire alle Parti indicazioni per determinare le migliori tecnologie disponibili applicabili alle fonti fisse al fine di consentire loro di adempiere gli obblighi derivanti dal protocollo. Una descrizione più dettagliata di queste migliori tecnologie disponibili e le relative raccomandazioni sono fornite in un documento di orientamento adottato dalle Parti durante una sessione dell’Organo esecutivo e potranno, se necessario, essere aggiornate per consenso dalle Parti riunite in seno all’Organo esecutivo.
 
@@ -350,115 +390,213 @@ Il concetto di MTD non intende stabilire una particolare tecnica o tecnologia, m
 
 Annesso IV
 
-# Termini per l’applicazione dei valori limite e delle migliori <br>tecnologie disponibili per le nuove fonti fisse e le fonti fisse <br>esistenti
+# Termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili per le nuove fonti fisse e le fonti fisse esistenti
 
-I termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili sono i seguenti:
+1. I termini per l’applicazione dei valori limite e delle migliori tecnologie disponibili sono i seguenti:
 
-- a) per le nuove fonti fisse: due anni dopo la data di entrata in vigore del presente Protocollo;
-- b) per le fonti fisse esistenti: otto anni dopo la data di entrata in vigore del presente Protocollo. Se del caso, questo termine potrà essere prorogato per particolari fonti fisse esistenti in conformità al termine di ammortamento previsto al riguardo dalla legislazione nazionale.
+- a) per le nuove fonti fisse: due anni dopo la data di entrata in vigore del presente Protocollo per una Parte;
+- b) per le fonti fisse esistenti: due anni dopo la data di entrata in vigore del presente Protocollo per una Parte, o il 31 dicembre 2020 a seconda di quale data sia posteriore.
+
+2. In deroga al paragrafo 1, ma fatto salvo il punto 3, una Parte della Convenzione che diventi Parte del presente Protocollo tra il 1° gennaio 2014 e il 31 dicembre 2019, può dichiarare, all’atto della ratifica, accettazione, approvazione o dell’adesione al presente Protocollo, che estenderà i tempi per l’applicazione dei valori limite di cui all’articolo 3 paragrafo 2 lettera d fino a un massimo di 15 anni a decorrere dalla data di entrata in vigore del presente Protocollo per la Parte in questione.
+
+3. Una Parte che ha operato una scelta ai sensi dell’articolo 3<sup>bis</sup> del presente Protocollo per quanto riguarda la categoria di una particolare fonte fissa non può fare anche una dichiarazione conforme al paragrafo 2 applicabile alla stessa categoria di fonte.
 
 Annesso V
 
-# Valori limiti ai fini della lotta contro le emissioni<br>provenienti da grandi fonti fisse
+# Valori limite per la limitazione delle emissioni provenienti da grandi fonti fisse
 
-I. Introduzione
+1. Ai fini della limitazione delle emissioni di metalli pesanti sono rilevanti due tipi di valori limite:
 
-1. Due tipi di valore limite sono rilevanti ai fini della lotta contro le emissioni di metalli pesanti:
+- a) i valori relativi a specifici metalli pesanti o gruppi di metalli pesanti; e
+- b) i valori relativi alle emissioni di particolato in generale.
 
-- * i valori applicabili ai metalli pesanti o a gruppi di particolari metalli pesanti;
-- * i valori applicabili alle emissioni di particelle in generale.
+2. In linea di massima, i valori limite per il particolato non possono sostituire i valori limite specifici per il cadmio, il piombo e il mercurio, poiché la quantità di metalli associati alle emissioni di particolato variano da un processo all’altro. Tuttavia, l’applicazione di tali limiti contribuisce notevolmente a ridurre le emissioni di metalli pesanti in generale. Inoltre, il monitoraggio delle emissioni di particolato è, in genere, meno costoso del monitoraggio di singole specie e il monitoraggio permanente di singoli metalli pesanti non è, in generale, realizzabile. Pertanto, i valori limite per il particolato rivestono una grande importanza pratica e sono quindi riportati nel presente annesso, nella maggior parte dei casi per integrare i valori limite specifici per il cadmio, il piombo o il mercurio.
 
-2. In linea di massima, i valori limite per le materie particolari non possono sostituire i valori limite specifici per il cadmio, il piombo ed il mercurio, poiché la quantità di metalli associati alle emissioni di particelle varia da un procedimento all’altro. Tuttavia il rispetto di questo limite contribuisce sensibilmente a ridurre le emissioni di metalli pesanti. Inoltre il monitoraggio delle emissioni di particelle è di solito meno costoso della sorveglianza di tale o tal’altra sostanza, e comunque non è possibile una sorveglianza continua dei vari metalli pesanti. Di conseguenza, i valori limite per le particelle presentano un forte interesse pratico e sono quindi enunciati nel presente annesso, il più delle volte per completare o sostituire i valori limite specifici applicabili al cadmio, al piombo o al mercurio.
+3. La parte A è applicabile alle Parti diverse dagli Stati Uniti d’America. La parte B è applicabile agli Stati Uniti d’America.
 
-3. I valori limite espressi in mg/m<sup>3</sup>, si riferiscono alle condizioni normali (volume a 273,15 K, 101,3 kPa, gas secchi) e sono calcolati sotto forma di valore medio delle misure rilevate ogni ora durante più ore di utilizzazione, ossia 24 ore in linea di massima. Il periodo che serve da base al calcolo delle medie può, se del caso, essere prorogato in modo che la sorveglianza fornisca risultati sufficientemente precisi. Per quanto riguarda il tenore di ossigeno degli scarichi di gas, si applicheranno i valori dati per alcune grandi fonti fisse. È vietata qualsiasi diluizione volta a diminuire le concentrazioni d’inquinanti nei gas rigettati. I valori limite per i metalli pesanti si applicano ai tre stati del metallo e dei suoi composti – solido, gas e vapore – espressi in massa di metallo. Quando si forniscono valori limite per le emissioni totali, espressi in g/unità di produzione o di capacità, essi corrispondono alla somma delle emissioni di gas di combustione e delle emissioni fugaci, calcolata in valore annuo.
+## A. Parti diverse dal Canada e dagli Stati Uniti d’America
 
-4. Nella misura in cui non si può escludere un superamento dei valori limite, occorre sorvegliare le emissioni oppure un parametro di prestazione, che indica se il dispositivo anti-inquinamento è funzionalmente utilizzato e soggetto a manutenzione. La sorveglianza delle emissioni o degli indicatori di prestazione dovrebbe essere continuativa quando lo scorrimento massico delle particelle emesse supera 10 kg/h. Nel sorvegliare le emissioni, le concentrazioni di inquinanti atmosferici negli effluenti canalizzati devono essere misurate in modo rappresentativo. Se le materie di particelle sono sorvegliate in modo discontinuo, le concentrazioni dovrebbero essere misurate ad intervalli regolari, con almeno tre rilevamenti indipendenti per ogni verifica. I metodi di prelievo e di analisi di campioni di tutti gli inquinanti, nonché i metodi per le misure di riferimento che servono a tarare i sistemi di misurazione automatizzati, devono essere conformi alle norme fissate dal Comitato europeo di normalizzazione (CEN) o dall’Organizzazione internazionale di normalizzazione (ISO). In attesa dell’elaborazione di norme CEN o ISO, conviene applicare le norme nazionali, che possono comunque essere applicate quando danno gli stessi risultati di quelle CEN o ISO.
+4. Unicamente nella presente sezione, con il termine «polveri» si intende la massa di particelle, di qualsiasi forma, struttura o densità, disperse in fase gassosa nelle condizioni presenti al punto di campionamento che possono essere raccolte, in condizioni specifiche, mediante filtrazione dopo un prelievo di campioni rappresentativi del gas da analizzare, e che restano a monte del filtro e sul filtro dopo l’essiccazione in condizioni specifiche.
 
-5. In caso di sorveglianza continua, i valori limite sono rispettati quando nessuno dei valori di concentrazione media delle emissioni calcolate nell’arco di 24 ore supera il valore limite, o se il valore medio calcolato nell’arco di 24 ore del parametro sorvegliato non supera il valore correlato di detto parametro, ottenuto durante una prova di funzionamento in cui il dispositivo anti-inquinamento era correttamente utilizzato e soggetto a manutenzione. In caso di sorveglianza discontinua delle emissioni, i valori limite sono rispettati se la media dei rilevamenti in ogni verifica non supera il valore limite. Ciascuno dei valori limite espressi dal totale delle emissioni per ogni unità di produzione, o il totale delle emissioni annue, è rispettato se il valore sorvegliato non viene superato, come indicato sopra.
+5. Ai fini della presente sezione, per «valore limite di emissione» o «valore limite» s’intende la quantità, che non deve essere superata, di polveri e metalli pesanti specifici nell’ambito del presente protocollo contenuta negli scarichi gassosi prodotti da un impianto. Se non diversamente specificato, tale valore è calcolato in termini di massa di inquinante per volume di scarico gassoso (espresso come mg/m<sup>3</sup>), in condizioni normali di temperatura e pressione del gas a secco (volume a 273,15 K, 101,3 kPa). Per quanto riguarda il tenore di ossigeno del gas di scarico, si applicano i valori indicati per categorie specifiche di grandi fonti fisse. Non è consentito procedere alla diluizione per abbassare la concentrazione degli inquinanti negli scarichi gassosi. Sono escluse le fasi di avvio, chiusura e manutenzione dell’impianto.
 
-II. Valori limite particolari per alcune grandi fonti fisse
+6. Le emissioni sono sorvegliate in tutti i casi mediante misurazioni o tramite calcoli che consentano almeno la stessa precisione. Il rispetto dei valori limite è verificato mediante misurazioni in continuo o discontinue, o qualsiasi altro metodo tecnicamente valido, inclusi metodi di calcolo verificati. Le misurazioni dei metalli pesanti rilevanti devono essere effettuate almeno una volta ogni tre anni per ciascuna fonte industriale. Occorre prendere in considerazione i documenti di orientamento sui metodi per le misurazioni e i calcoli adottati dalle Parti in occasione della sessione dell’Organo esecutivo. In caso di misurazioni in continuo, il valore limite è rispettato se l’emissione media mensile convalidata non supera tale valore. In caso di misurazioni discontinue o di ricorso ad altre procedure appropriate di calcolo o determinazione, i valori limite di emissione sono rispettati se il valore medio basato su un adeguato numero di misurazioni in condizioni rappresentative non supera tali valori limite. L’inesattezza dei metodi di misurazione può essere presa in considerazione ai fini della verifica. È inoltre possibile effettuare un monitoraggio indiretto delle sostanze mediante parametri globali o parametri cumulativi (p. es. le polveri come parametro globale per i metalli pesanti). In alcuni casi l’uso di una determinata tecnica per trattare le emissioni può assicurare che un valore/valore limite sia mantenuto o rispettato.
 
-Combustione di combustibili fossili (annesso II, categoria 1):
+7. La sorveglianza delle sostanze inquinanti pertinenti e le misurazioni dei parametri di processo, nonché l’assicurazione di qualità dei sistemi automatici di misurazione e i metodi di misurazione di riferimento per calibrare tali sistemi, sono effettuati conformemente alle norme CEN. Qualora non siano disponibili norme CEN, si applicano norme ISO, norme nazionali o norme internazionali in grado di assicurare la disponibilità di dati di qualità scientifica equivalente.
 
-6. I valori limiti corrispondono ad una concentrazione del 6 per cento di O<sub>2</sub> nei gas di combustione per i combustibili solidi e di 3 per cento di O<sub>2</sub> per i combustibili liquidi.
+Impianti di combustione (bruciatori e riscaldatori di processo) con una potenza termica nominale superiore a 50 Mwth**[^29]** (annesso II, categoria 1)
 
-7. Valore limite per le emissioni di particelle provenienti da combustibili solidi e liquidi: 50 mg/m<sup>3</sup>.
+8. Valori limite per le emissioni di polveri prodotte dai processi di combustione di combustibili solidi e liquidi, diversi da biomassa e torba[^30]:
 
-Officine di agglomeramento (annesso II, categoria 2):
+Tabella 1
 
-8. Valore limite per le emissioni di particelle: 50 mg/m<sup>3</sup>.
+| Tipo di combustibile | Potenza termica (MWth) | Valore limite di emissione per le polveri (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|---|
+| Combustibili solidi | 50–100 | Impianti nuovi: 20 (carbone, lignite e altri combustibili solidi) Impianti esistenti: 30 (carbone, lignite e altri combustibili solidi) |
+|  | 100–300 | Impianti nuovi: 20 (carbone, lignite e altri combustibili solidi) Impianti esistenti: 25 (carbone, lignite e altri combustibili solidi) |
+|  | >300 | Impianti nuovi: 10 (carbone, lignite e altri combustibili solidi) Impianti esistenti: 20 (carbone, lignite e altri combustibili solidi) |
+| Combustibili liquidi | 50–100 | Impianti nuovi: 20 Impianti esistenti: 30 (in generale) 50, per la combustione di residui di distillazione e di conversione nelle raffinerie che raffinano petrolio greggio per il loro proprio consumo negli impianti di combustione |
+|  | 100–300 | Impianti nuovi: 20 Impianti esistenti: 25 (in generale) 50, per la combustione di residui di distillazione e di conversione nelle raffinerie che raffinano petrolio greggio per il loro proprio consumo negli impianti di combustione |
+|  | >300 | Impianti nuovi: 10 Impianti esistenti: 20 (in generale) 50, per la combustione di residui di distillazione e di conversione nelle raffinerie che raffinano petrolio greggio per il loro proprio consumo negli impianti di combustione |
+| <sup>a</sup> I valori limite si riferiscono a un tenore di ossigeno del 6 % per i combustibili solidi, e del 3 % per i combustibili liquidi. |  |  |
 
-Officine per l’agglomeramento del carbone (annesso II, categoria 2):
+9. Disposizioni particolari per gli impianti di combustione di cui al paragrafo 8:
 
-9. Valore limite per le emissioni di particelle:
+- a)
+  Una Parte può derogare all’obbligo di rispettare i valori limite di emissione di cui al paragrafo 8 nei seguenti casi:
+  - i) per impianti di combustione che utilizzano abitualmente combustibile gassoso ma che devono ricorrere in via eccezionale all’utilizzo di altri combustibili per via di un’improvvisa interruzione della fornitura di gas e che per questo motivo dovrebbero essere dotati di un impianto di depurazione dei gas di scarico;
+  - ii) per impianti di combustione esistenti che non sono stati messi in funzione per più di 17 500 ore operative a partire dal 1° gennaio 2016 e non oltre il 31 dicembre 2023.
+- b) Qualora la capacità di un impianto di combustione venga aumentata di almeno 50 MWth, i valori limite di emissione per i nuovi impianti di cui al paragrafo 8 si applicano all’ampliamento interessato oggetto della modifica. Il valore limite di emissione è calcolato come una media ponderata in funzione della potenza termica effettiva di entrambe le parti, nuova ed esistente, dell’impianto.
+- c) Le Parti provvedono affinché vengano previste disposizioni relative alle procedure in caso di malfunzionamento o guasto degli impianti di abbattimento.
+- d) Nel caso di impianti di combustione multicombustibile che comportano l’impiego simultaneo di due o più combustibili, i valori limite di emissione sono determinati come media ponderata dei valori limite di emissione pertinenti per ciascuno dei combustibili, sulla base della potenza termica fornita da ciascun combustibile.
 
-- a) Frantumazione, essiccazione; 25 mg/m<sup>3</sup>; e
-- b) Agglomerati di carbone: 25 mg/m<sup>3</sup>; oppure
+Industria primaria e secondaria del ferro e dell’acciaio (annesso II, categorie 2 e 3)
 
-10. Valore limite per il totale delle emissioni di particelle: 40 g/Mg di ovoidi di carbone prodotti.
+10. Valore limite per le emissioni di polveri:
 
-Alti forni (annesso II, categoria 3):
+Tabella 2
 
-11. Valore limite per le emissioni di particelle: 50 mg/m<sup>3</sup>.
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>) |
+|---|---|
+| Impianto di sinterizzazione | 50 |
+| Impianto di pellettizzazione | 20, per frantumazione, macinazione ed essiccazione 15, per tutte le altre fasi |
+| Altiforni: Preriscaldatori | 10 |
+| Acciaieria a ossigeno e colata continua | 30 |
+| Produzione di acciaio con forni elettrici e colata | 15 (impianti esistenti) 5 (impianti nuovi) |
 
-Forni ad arco (annesso II, categoria 3):
+Fonderie di ferro (annesso II, categoria 4)
 
-12. Valore limite per le emissioni di particelle: 20 mg/m<sup>3</sup>.
+11. Valori limite per le emissioni di polveri da fonderie:
 
-Produzione di rame e di zinco, ivi compreso nei forni «Imperial Smelting»<br>(annesso II, categorie 5 e 6):
+Tabella 3
 
-13. Valore limite per le emissioni di particelle: 20 mg/m<sup>3</sup>.
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>) |
+|---|---|
+| Fonderie di ferro: tutti i forni (a cubilotto, a induzione, rotativi) tutti gli stampi (permanenti, a perdere) | 20 |
+| Laminati a caldo | 20 50, se la presenza di fumi umidi impedisce l’applicazione di un filtro a maniche |
 
-Produzione di piombo (annesso II, categorie 5 e 6):
+Produzione e trasformazione di rame, zinco e leghe di ferro-manganese e silico‑manganese, inclusi i forni Imperial Smelting (IS) (annesso II, categorie 5 e 6)
 
-14. Valore limite per le emissioni di particelle: 10 mg/m<sup>3</sup>.
+12. Valore limite per le emissioni di polveri per la produzione e la trasformazione di rame, zinco e leghe di ferromanganese e silico-manganese:
 
-Industria del cemento (annesso II, categoria 7):
+Tabella 4
 
-15. Valore limite per le emissioni di particelle: 50 mg/m<sup>3</sup>.
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>) |
+|---|---|
+| Produzione e trasformazione di metalli non ferrosi | 20 |
 
-Industria del vetro (annesso II, categoria 8):
+Produzione e trasformazione di piombo (annesso II, categorie 5 e 6)
 
-16. I valori limite corrispondono a concentrazioni di O<sub>2</sub> nei gas di combustione il cui valore varia a seconda del tipo di forno: forni a vasca: 8 per cento; forni a crogiolo e forni a marmitta: 13 per cento.
+13. Valore limite per le emissioni di polveri nella produzione e trasformazione del piombo:
 
-17. Valori limite per le emissioni di piombo: 5 mg/m<sup>3</sup>.
+Tabella 5
 
-Industria del cloro e della soda caustica (annesso II, categoria 9):
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>) |
+|---|---|
+| Produzione e trasformazione del piombo | 5 |
 
-18. I valori limite si riferiscono alla quantità totale di mercurio scaricata nell’atmosfera da un impianto, a prescindere dalla fonte di emissione, espressa in valore medio annuo.
+Industria del cemento (annesso II, categoria 7)
 
-19. I valori limite per gli impianti esistenti che producono cloro e soda caustica, saranno valutati dalle Parti riunite nell’ambito dell’Organo esecutivo non oltre due anni dopo la data di entrata in vigore del presente Protocollo.
+14. Valori limite per le emissioni di polveri dalla produzione di cemento:
 
-20. Valore limite per i nuovi impianti che producono cloro e soda caustica: 0,01 Hg/Mg di capacità produttiva di Cl<sub>2</sub>.
+Tabella 6
 
-Incenerimento dei rifiuti urbani, sanitari e dei rifiuti pericolosi (annesso II, categorie 10 e 11):
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|
+| Impianti per la produzione di cemento, forni, mulini di macinazione e impianti di raffreddamento del clinker | 20 |
+| Impianti per la produzione di cemento, forni, mulini di macinazione e impianti di raffreddamento del clinker che utilizzano il coincenerimento dei rifiuti | 20 |
+| <sup>a</sup> I valori limite si riferiscono a un tenore di ossigeno del 10 %. |  |
 
-21. I valori limite corrispondono ad una concentrazione dell’11 per cento di O<sub>2</sub>, nei gas di combustione.
+Industria del vetro (annesso II, categoria 8)
 
-22. Valore limite per le emissioni di particelle:
+15. Valori limite per le emissioni di polveri dalla produzione di vetro:
 
-- a) 10 mg/m<sup>3</sup> per l’incenerimento dei rifiuti pericolosi e dei rifiuti d’ospedale;
-- b) 25 mg/m<sup>3</sup> per l’incenerimento dei rifiuti urbani;
+Tabella 7
 
-23. Valore limite per le emissioni di mercurio:
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|
+| Impianti nuovi | 20 |
+| Impianti esistenti | 30 |
+| <sup>a</sup> I valori limite si riferiscono a un tenore di ossigeno dell’8 % per la fusione in continuo, e del 13 % per la fusione discontinua. |  |
 
-- a) 0,05 mg/m<sup>3</sup> per l’incenerimento dei rifiuti pericolosi;
-- b) 0,08 mg/m<sup>3</sup> per l’incenerimento dei rifiuti urbani;
-- c) I valori limite per le emissioni di mercurio provenienti dall’incenerimento dei rifiuti sanitari saranno valutati dalle Parti riunite nell’ambito dell’Organo esecutivo, non oltre due anni dopo la data di entrata in vigore del presente Protocollo.
+16. Valore limite per le emissioni di piombo dalla produzione di vetro: 5 mg/m<sup>3</sup>.
+
+Industria dei cloroalcali (annesso II, categoria 9)
+
+17. Gli impianti di produzione di cloroalcali esistenti che utilizzano la tecnica delle celle di mercurio devono convertirsi alla tecnologia senza mercurio oppure chiudere entro il 31 dicembre 2020; nel corso del periodo precedente alla conversione, si applicano i livelli di mercurio rilasciati nell’atmosfera da un impianto di produzione di cloro della capacità di 1 g per Mg[^31].
+
+18. I nuovi impianti di produzione di cloroalcali devono operare senza mercurio.
+
+Incenerimento dei rifiuti (annesso II, categorie 10 e 11):
+
+19. Valori limite per le emissioni di polveri dall’incenerimento dei rifiuti:
+
+Tabella 8
+
+| Attività | Valore limite di emissione per le polveri (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|
+| Incenerimento di rifiuti urbani, rifiuti non pericolosi, rifiuti pericolosi e rifiuti sanitari | 10 |
+| <sup>a</sup> I valori limite si riferiscono a un tenore di ossigeno dell’11 %. |  |
+
+20. Valori limite per le emissioni di mercurio dall’incenerimento dei rifiuti: 0,05 mg/m<sup>3</sup>.
+
+21. Valore limite per le emissioni di mercurio dal coincenerimento dei rifiuti nelle fonti di categoria 1 e 7: 0,05 mg/m<sup>3</sup>.
+
+## B. Stati Uniti d’America
+
+22. I valori limite per ridurre le emissioni di particolato e/o specifici metalli pesanti da fonti fisse appartenenti alle seguenti categorie di fonti fisse, e le fonti alle quali si applicano, sono indicati nei documenti elencati di seguito:
+
+- a) Steel Plants: Electric Arc Furnaces – 40 C.F.R., parte 60, sottoparti AA e AAa;
+- b) Small Municipal Waste Combustors – 40 C.F.R., parte 60, sottoparte AAAA;
+- c) Glass Manufacturing – 40 C.F.R., parte 60, sottoparte CC;
+- d) Electric Utility Steam Generating Units – 40 C.F.R., parte 60, sottoparti D e Da;
+- e) Industrial-Commercial-Institutional Steam Generating Units – 40 C.F.R., parte 60, sottoparti Db e Dc;
+- f) Municipal Waste Combustors – 40 C.F.R., parte 60, sottoparti E, Ea e Eb;
+- g) Hospital/Medical/Infectious Waste Incinerators – 40 C.F.R., parte 60, sottoparte Ec;
+- h) Portland Cement – 40 C.F.R., parte 60, sottoparte F;
+- i) Secondary Lead Smelters – 40 C.F.R., parte 60, sottoparte L;
+- j) Basic Oxygen Process Furnaces – 40 C.F.R., parte 60, sottoparte N;
+- k) Basic Process Steelmaking Facilities – 40 C.F.R., parte 60, sottoparte Na;
+- l) Primary Copper Smelters – 40 C.F.R., parte 60, sottoparte P;
+- m) Primary Zinc Smelters – 40 C.F.R., parte 60, sottoparte Q;
+- n) Primary Lead Smelters – 40 C.F.R., parte 60, sottoparte R;
+- o) Ferroalloy Production Facilities – 40 C.F.R., parte 60, sottoparte Z;
+- p) Other Solid Waste Incineration Units (dopo il 9 dicembre 2004) – 40 C.F.R., parte 60, sottoparte EEEE;
+- q) Secondary lead smelters – 40 C.F.R., parte 63, sottoparte X;
+- r) Hazardous waste combustors – 40 C.F.R., parte 63, sottoparte EEE;
+- s) Portland cement manufacturing – 40 C.F.R., parte 63, sottoparte LLL;
+- t) Primary copper – 40 C.F.R., parte 63, sottoparte QQQ;
+- u) Primary lead smelting – 40 C.F.R., parte 63, sottoparte TTT;
+- v) Iron and steel foundries – 40 C.F.R. parte 63, sottoparte EEEEE;
+- w) Integrated iron and steel manufacturing – 40 C.F.R., parte 63, sottoparte FFFFF;
+- x) Electric Arc Furnace Steelmaking Facilities – 40 C.F.R., parte 63, sottoparte YYYYY;
+- y) Iron and steel foundries – 40 C.F.R., parte 63, sottoparte ZZZZZ;
+- z) Primary Copper Smelting Area Sources – 40 C.F.R., parte 63, sottoparte EEEEEE;
+- aa) Secondary Copper Smelting Area Sources – 40 C.F.R., parte 63, sottoparte FFFFFF;
+- bb) Primary Nonferrous Metals Area Sources: Zinc, Cadmium, and Beryllium – 40 C.F.R., parte 63, sottoparte GGGGGG;
+- cc) Glass manufacturing (area sources) – 40 C.F.R., parte 63, sottoparte SSSSSS;
+- dd) Secondary Nonferrous Metal Smelter (Area Sources) – 40 C.F.R., parte 63, sottoparte TTTTTT;
+- ee) Ferroalloys Production (Area Sources) – 40 C.F.R., parte 63, sottoparte YYYYYY;
+- ff) Aluminum, Copper, and Nonferrous Foundries (Area Sources) – 40 C.F.R., parte 63, sottoparte ZZZZZZ;
+- gg) Coal Preparation Plants – 40 C.F.R., parte 60, sottoparte Y;
+- hh) Industrial, Commercial, Institutional and Process Heaters – 40 C.F.R. parte 63, sottoparte DDDDD;
+- ii) Industrial, Commercial and Institutional Boilers (Area Sources) – 40 C.F.R. parte 63, sottoparte JJJJJJ;
+- jj) Mercury Cell Chlor-Alkali Plants – 40 C.F.R. parte 63, sottoparte IIIII;
+- kk) Standards of Performance Commercial and Industrial Solid Waste Incineration Units for which Construction is Commenced after November 30, 1999, or for which Modification or Reconstruction is Commenced on or after 1 June 2001 – 40 C.F.R. parte 60, sottoparte CCCC.
 
 Annesso VI
 
 # Misure di regolamentazione dei prodotti
 
-1.Salvo disposizioni contrarie del presente Annesso, al massimo sei mesi dopo la data di entrata in vigore del presente Protocollo, il tenore di piombo della benzina commercializzata destinata ai veicoli stradali non dovrà superare 0,013 g/l. Le Parti che commercializzano benzina senza piombo, contenente meno di 0,013 g/l di questo metallo dovranno fare in modo di mantenere questo tenore o diminuirlo.
+1. Al più tardi alla data di entrata in vigore del presente Protocollo per una Parte, il tenore di piombo della benzina commercializzata destinata ai veicoli stradali non dovrà superare 0,013 g/l. Le Parti che commercializzano benzina senza piombo, contenente meno di 0,013 g/l di questo metallo dovranno fare in modo di mantenere questo tenore o diminuirlo.
 
-2.Ogni Parte dovrà provvedere affinché il passaggio a carburanti il cui tenore in piombo è quello specificato nel paragrafo 1 di cui sopra, risulti in una riduzione globale degli effetti nocivi per la salute e l’ambiente.
+2. Ogni Parte dovrà provvedere affinché il passaggio a carburanti il cui tenore in piombo è quello specificato nel paragrafo 1 di cui sopra, risulti in una riduzione globale degli effetti nocivi per la salute e l’ambiente.
 
-3.Qualora uno Stato constati che il fatto di limitare il tenore di piombo della benzina commercializzata in conformità al paragrafo 1 di cui sopra, gli arrecherebbe gravi problemi socioeconomici o tecnici o non avrebbe effetti benefici globali per l’ambiente o la salute, a causa per esempio della sua situazione climatica, esso potrà prorogare il termine stabilito nel presente paragrafo fino a dieci anni al massimo; in questo periodo potrà commercializzare benzina al piombo il cui tenore di piombo non supera 0,15 g/l. In tal caso, lo Stato dovrà indicare in una dichiarazione depositata contemporaneamente al suo strumento di ratifica, di accettazione, di approvazione o di adesione, che intende prorogare il termine e spiegare per iscritto all’Organo esecutivo le ragioni di tale proroga.
+3. ...
 
-4.Le Parti sono autorizzate a commercializzare piccole quantità di benzina al piombo, il cui tenore di piombo non superi 0.15 g/l, rimanendo inteso che tali quantitativi destinati ai veicoli stradali di vecchia data, non devono costituire più dello 0,5 per cento del totale delle loro vendite.
+4. Fatto salvo il paragrafo 1 lettera a, le Parti sono autorizzate a commercializzare piccole quantità di benzina al piombo, il cui tenore di piombo non superi 0.15 g/l, rimanendo inteso che tali quantitativi destinati ai veicoli stradali di vecchia data, non devono costituire più dello 0,5 per cento del totale delle loro vendite.
 
-5.Ciascuna Parte, al massimo cinque anni dopo l’entrata in vigore del presente Protocollo, o al massimo 10 anni dopo, per i Paesi in transizione a livello economico che avranno fatto sapere il loro intento di optare per un termine di 10 anni in una dichiarazione depositata contemporaneamente al loro strumento di ratifica, di accettazione, di approvazione o di adesione, deve aver raggiunto concentrazioni che non superino:
+5. Ciascuna Parte si adopera, al più tardi alla data di entrata in vigore del presente Protocollo per la Parte interessata, per raggiungere livelli di concentrazione che non superino:
 
 - a) 0,05 per cento in peso di mercurio nelle pile e batterie alcaline al manganese, destinate ad un uso prolungato in condizioni estreme (ad esempio temperatura inferiore a 0°C o superiore a 50°C, rischio di urti); e
 - b) 0,025 per cento in peso di mercurio in tutte le altre pile e batterie al manganese.
@@ -509,7 +647,7 @@ Campo d’applicazione il 10 maggio 2017
 | Liechtenstein<sup>*</sup> | 23 dicembre | 2003 | 22 marzo | 2004 |
 | Lituania | 28 ottobre | 2004 | 26 gennaio | 2005 |
 | Lussemburgo<sup>*</sup> | 1° maggio | 2000 | 29 dicembre | 2003 |
-| Macedonia | 1° novembre | 2010 A | 30 gennaio | 2011 |
+| Macedonia del Nord | 1° novembre | 2010 A | 30 gennaio | 2011 |
 | Moldova | 1° ottobre | 2002 | 29 dicembre | 2003 |
 | Monaco<sup>*</sup> | 13 novembre | 2003 A | 11 febbraio | 2004 |
 | Montenegro | 30 dicembre | 2011 A | 29 marzo | 2012 |
@@ -527,12 +665,45 @@ Campo d’applicazione il 10 maggio 2017
 | Svizzera | 14 novembre | 2000 | 29 dicembre | 2003 |
 | Ungheria | 19 aprile | 2005 | 18 luglio | 2005 |
 | Unione Europea | 3 maggio | 2001 | 29 dicembre | 2003 |
-| * | Riserve e dichiarazioni. Le riserve e dichiarazioni non sono pubblicate nella RU.<br>Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Per il Regno in Europa. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni , ad eccezione di quelle delal Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup>Per il Regno in Europa. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2004 1189
-[^3]: RS 0.814.32
-[^4]: RS 0.120
-[^5]: RS 0.814.32
-[^6]: RS 0.814.322
+# Dichiarazione
+
+## Svizzera
+
+La Svizzera formula la seguente dichiarazione in occasione dell’accettazione, conformemente all’articolo 13 paragrafo 3 del Protocollo:
+
+Conformemente all’articolo 15 paragrafo 3 del Protocollo nella versione emendata, la Svizzera dichiara che non intende essere vincolata dalla procedura di cui all’articolo 13 paragrafo 5<sup>ter</sup> per quanto riguarda gli emendamenti agli annessi II, IV, V e VI.
+
+[^1]: RU 2004 1189
+[^2]: RS 0.814.32
+[^3]: RS 0.120
+[^4]: RS 0.814.32
+[^5]: RS 0.814.322
+[^6]: Aggiornato dall’all. n. 1 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^7]: Introdotto dall’all. n. 2 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^8]: Aggiornato dall’all. n. 3 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^9]: Aggiornato dall’all. n. 4 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^10]: Aggiornato dall’all. n. 5 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^11]: Introdotto dall’all. n. 6 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^12]: Introdotto dall’all. n. 6 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^13]: Aggiornato dall’all. n. 7 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^14]: Introdotto dall’all. n. 8 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^15]: Introdotto dall’all. n. 9 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^16]: Aggiornato dall’all. n. 10 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^17]: Nuovo testo giusta l’all. n. 11 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^18]: Introdotta dall’all. n. 12 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^19]: Introdotta dall’all. n. 12 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^20]: Aggiornato dall’all. n. 13 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^21]: Aggiornato dall’all. n. 14 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^22]: Aggiornato dall’all. n. 15 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^23]: Aggiornato dall’all. n. 16 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^24]: Aggiornato dall’all. n. 17 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^25]: Aggiornato dall’all. n. 18 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^26]: Introdotto dall’all. n. 19 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^27]: Introdotto dall’all. n. 19 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^28]: Introdotto dall’all. n. 20 della Dec. 2012/5 del 13 dic. 2012, approvata dall’AF il 16 giu. 2017, in vigore per la Svizzera l’8 feb. 2022 (RU 2021 876, 875; FF 2016 7399).
+[^29]: La potenza termica nominale dell’impianto di combustione è calcolata come la somma della potenza di tutte le unità collegate a un camino comune. Le unità con potenza inferiore a 15 MWth non vengono prese in considerazione nel calcolo della potenza termica nominale totale.
+[^30]: I valori limite di emissione non sono applicabili, in particolare: – agli impianti che utilizzano biomassa e torba come fonti uniche di combustibile; – agli impianti in cui i prodotti della combustione sono utilizzati per riscaldamento diretto, essiccazione o qualsiasi altro trattamento di oggetti o materiali; – agli impianti di postcombustione destinati alla depurazione dello scarico gassoso mediante combustione, che non siano gestiti come impianti indipendenti di combustione; – agli impianti per la rigenerazione di catalizzatori per cracking catalitico; – ai dispositivi di conversione del solfuro di idrogeno in zolfo; – ai reattori utilizzati nell’industria chimica; – alle batterie di forni per il coke; – ai cowpers degli altiforni; – alle caldaie di recupero nelle installazioni per la produzione della pasta di legno; – agli inceneritori di rifiuti; – agli impianti alimentati da motori diesel, a benzina o a gas o da turbine a combustione, a prescindere dal combustibile utilizzato.
+[^31]: 1 Mg = 1 tonnellata
