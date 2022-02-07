@@ -4,8 +4,8 @@ sr: "0.814.326"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/141"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend Schwermetalle"
 lang: "de"
-version: "2017-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20170510/de/xml/fedlex-data-admin-ch-eli-cc-2004-141-20170510-de-xml-1.xml"
+version: "2022-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/141/20220208/de/xml/fedlex-data-admin-ch-eli-cc-2004-141-20220208-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 AS **2004**1191; BBl **2000** 3097
 
-Übersetzung*[^1]*
+Übersetzung
 
 Protokoll <br>zu dem Übereinkommen von 1979 über weiträumige <br>grenzüberschreitende Luftverunreinigung betreffend <br>Schwermetalle
 
-Abgeschlossen in Aarhus am 24. Juni 1998 <br>Von der Bundesversammlung genehmigt am 19. September 2000[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000 <br>In Kraft getreten für die Schweiz am 29. Dezember 2003
+Abgeschlossen in Aarhus am 24. Juni 1998 <br>Von der Bundesversammlung genehmigt am 19. September 2000[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. November 2000 <br>In Kraft getreten für die Schweiz am 29. Dezember 2003
 
-(Stand am 10. Mai 2017)
+(Stand am 8. Februar 2022)
 
 Die Vertragsparteien,
 
-entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung[^3] durchzuführen;
+entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung[^2] durchzuführen;
 
 besorgt darüber, dass Emissionen bestimmter Schwermetalle nationale Grenzen überschreiten und Schäden an Ökosystemen mit Bedeutung für Umwelt und Wirtschaft verursachen und sich schädlich auf die menschliche Gesundheit auswirken können;
 
@@ -39,7 +39,7 @@ im Bewusstsein, dass die wirtschaftlichen Bedingungen von Ländern im Zuständig
 
 entschlossen, Massnahmen zur Vorbeugung, Verhinderung oder Minimierung der Emissionen bestimmter Schwermetalle und ihrer entsprechenden Verbindungen unter Berücksichtigung des Vorsorgegrundsatzes gemäss Grundsatz 15 der Erklärung von Rio zu Umwelt und Entwicklung zu treffen;
 
-in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen[^4] und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Naturschätze gemäss ihrer eigenen Umwelt‑ und Entwicklungspolitik zu nutzen, sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die unter ihrer Hoheitsgewalt oder Aufsicht ausgeübt werden, der Umwelt in anderen Staaten oder Gebieten ausserhalb der Grenzen der staatlichen Hoheitsgewalt kein Schaden zugefügt wird;
+in Bekräftigung dessen, dass die Staaten nach der Charta der Vereinten Nationen[^3] und den Grundsätzen des Völkerrechts das souveräne Recht haben, ihre eigenen Naturschätze gemäss ihrer eigenen Umwelt‑ und Entwicklungspolitik zu nutzen, sowie die Pflicht, dafür zu sorgen, dass durch Tätigkeiten, die unter ihrer Hoheitsgewalt oder Aufsicht ausgeübt werden, der Umwelt in anderen Staaten oder Gebieten ausserhalb der Grenzen der staatlichen Hoheitsgewalt kein Schaden zugefügt wird;
 
 im Bewusstsein, dass Massnahmen zur Begrenzung der Emissionen von Schwermetallen auch zum Schutz der Umwelt und der menschlichen Gesundheit in Gebieten ausserhalb des Zuständigkeitsbereichs der UN-ECE einschliesslich der Arktis und internationaler Gewässer beitragen würden;
 
@@ -57,19 +57,18 @@ sind wie folgt übereingekommen:
 
 Im Sinne dieses Protokolls
 
-- 1. bedeutet «Übereinkommen» das am 13. November 1979[^5] in Genf geschlossene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
+- 1. bedeutet «Übereinkommen» das am 13. November 1979[^4] in Genf geschlossene Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung;
 - 2. bedeutet «EMEP» das Programm über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa;
 - 3. bedeutet «Exekutivorgan» das gemäss Artikel 10 Absatz 1 des Übereinkommens gebildete Exekutivorgan für das Übereinkommen;
 - 4. bedeutet «Kommission» die Wirtschaftskommission der Vereinten Nationen für Europa;
 - 5. bedeutet «Vertragsparteien» die Vertragsparteien dieses Protokolls, soweit der Zusammenhang nichts anderes erfordert;
-- 6. bedeutet «geografischer Anwendungsbereich des EMEP» das Gebiet, das in Artikel 1 Absatz 4 des am 28. September 1984 in Genf angenommenen Protokolls zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa[^6] (EMEP) festgelegt ist;
+- 6. bedeutet «geografischer Anwendungsbereich des EMEP» das Gebiet, das in Artikel 1 Absatz 4 des am 28. September 1984 in Genf angenommenen Protokolls zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung betreffend die langfristige Finanzierung des Programms über die Zusammenarbeit bei der Messung und Bewertung der weiträumigen Übertragung von Luft verunreinigenden Stoffen in Europa[^5] (EMEP) festgelegt ist;
 - 7. bedeutet «Schwermetalle» die Metalle bzw. in einigen Fällen Metalloide, die beständig sind und eine Dichte grösser als 4,5 g/cm<sup>3</sup> aufweisen, sowie ihre Verbindungen;
 - 8. bedeutet «Emission» die Freisetzung aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre;
 - 9. bedeutet «ortsfeste Quelle» jedes feste Gebäude oder Bauwerk, jede feste Einrichtung, Anlage oder Ausrüstung, das bzw. die ein in Anhang I aufgeführtes Schwermetall direkt oder indirekt in die Atmosphäre freisetzt oder freisetzen kann;
-- 10. bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten
-  - i) dieses Protokolls oder
-  - ii) einer Änderung von Anhang I oder II begonnen wurde, wobei die ortsfeste Quelle erst auf Grund dieser Änderung unter dieses Protokoll fällt. Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist;
-- 11. bedeutet «Kategorie grösserer ortsfester Quellen» jede Kategorie ortsfester Quellen, die in Anhang II aufgeführt ist und mindestens mit einem Prozent an den Gesamtemissionen eines in Anhang I aufgeführten Schwermetalls aus ortsfesten Quellen einer Vertragspartei für das gemäss Anhang I festgelegte Bezugsjahr beteiligt ist.
+- 10.[^6] bedeutet «neue ortsfeste Quelle» jede ortsfeste Quelle, deren Bau oder wesentliche Modifikation nach Ablauf von zwei Jahren nach dem Inkrafttreten für eine Partei des vorliegenden Protokolls begonnen wurde. Eine Vertragspartei kann beschliessen, eine ortsfeste Quelle, die zum Zeitpunkt des Inkrafttretens des Protokolls für diese Vertragspartei bereits von den zuständigen nationalen Behörden genehmigt wurde, nicht als neue ortsfeste Quelle zu betrachten, vorausgesetzt, mit dem Bau oder der wesentlichen Veränderung wird innerhalb von fünf Jahren ab diesem Zeitpunkt begonnen. Es ist Angelegenheit der zuständigen nationalen Behörden, unter Berücksichtigung solcher Faktoren wie des Umweltnutzens einer Modifikation zu entscheiden, ob diese wesentlich ist;
+- 11. bedeutet «Kategorie grösserer ortsfester Quellen» jede Kategorie ortsfester Quellen, die in Anhang II aufgeführt ist und mindestens mit einem Prozent an den Gesamtemissionen eines in Anhang I aufgeführten Schwermetalls aus ortsfesten Quellen einer Vertragspartei für das gemäss Anhang I festgelegte Bezugsjahr beteiligt ist;
+- [tab] 12.[^7] «dieses Protokoll», «das Protokoll» bzw. «das vorliegende Protokoll» das Protokoll von 1998 betreffend Schwermetalle in seiner jeweils geltenden Fassung.
 
 ###### Art. 2 Ziel
 
@@ -81,22 +80,48 @@ Ziel dieses Protokolls ist die Begrenzung von anthropogenen Schwermetallemission
 
 <sup>2.</sup>
 
-Jede Vertragspartei wendet spätestens nach Ablauf der in Anhang IV angegebenen Fristen Folgendes an:
+Vorbehaltlich Absätze 2<sup>bis</sup> und 2<sup>ter</sup> wendet jede Vertragspartei spätestens nach Ablauf der in Anhang IV angegebenen Fristen Folgendes an:[^8]
 
-- a) die unter Berücksichtigung von Anhang III besten verfügbaren Techniken für jede neue ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen, für die Anhang III beste verfügbare Techniken ausweist;
+- a)[^9] die unter Berücksichtigung von Anhang III besten verfügbaren Techniken für jede neue ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen, für die in Leitlinien, die die Vertragsparteien auf einer Tagung des Exekutivorgans angenommen haben, beste verfügbare Techniken ausgewiesen sind;
 - b) die in Anhang V festgelegten Grenzwerte für jede neue ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionen führen;
-- c) die unter Berücksichtigung von Anhang III besten verfügbaren Techniken für jede bestehende ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen, für die Anhang III beste verfügbare Techniken ausweist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen;
+- c)[^10] die unter Berücksichtigung von Anhang III besten verfügbaren Techniken für jede bestehende ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen, für die in Leitlinien, die die Vertragsparteien auf einer Tagung des Exekutivorgans angenommen haben, beste verfügbare Techniken ausgewiesen sind. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen;
 - d) die Grenzwerte, die in Anhang V für jede bestehende ortsfeste Quelle innerhalb einer Kategorie grösserer ortsfester Quellen festgelegt sind, sofern dies technisch und wirtschaftlich machbar ist. Als Alternative kann eine Vertragspartei andere Strategien zur Emissionsminderung anwenden, die zu äquivalenten Gesamtemissionsminderungen führen.
+
+2<sup>bis</sup>. Jede Vertragspartei, die bereits vor dem Inkrafttreten einer Änderung, mit der neue Quellenkategorien eingeführt werden, Vertragspartei des vorliegenden Protokolls war, kann die für eine «bestehende ortsfeste Quelle» geltenden Grenzwerte auf jede Quelle innerhalb einer solchen neuen Kategorie, mit deren Bau oder wesentlichen Veränderung vor Ablauf von zwei Jahren nach dem Tag des Inkrafttretens dieser Änderung für diese Vertragspartei begonnen wird, anwenden, es sei denn, diese Quelle wird zu einem späteren Zeitpunkt einer wesentlichen Veränderung unterzogen; in diesem Fall läuft diese Regelung an diesem Zeitpunkt ab.[^11]
+
+2<sup>ter</sup>. Jede Vertragspartei, die bereits vor dem Inkrafttreten einer Änderung, mit der neue Grenzwerte für eine «neue ortsfeste Quelle» eingeführt werden, Vertragspartei des vorliegenden Protokolls war, kann die bis dahin geltenden Grenzwerte auf jede Quelle, mit deren Bau oder wesentlichen Modifikation vor Ablauf von zwei Jahren nach dem Tag des Inkrafttretens dieser Änderung für diese Vertragspartei begonnen wird, anwenden, es sei denn, diese Quelle wird zu einem späteren Zeitpunkt einer wesentlichen Veränderung unterzogen; in diesem Fall läuft diese Regelung an diesem Zeitpunkt ab.[^12]
 
 <sup>3.</sup> Jede Vertragspartei wendet gemäss den in Anhang VI festgelegten Bedingungen und Fristen Produktkontrollmassnahmen an.
 
 <sup>4.</sup> Jede Vertragspartei erwägt unter Berücksichtigung von Anhang VII die Anwendung zusätzlicher Produktmanagementmassnahmen.
 
-<sup>5.</sup> Jede Vertragspartei erstellt und unterhält Emissionsverzeichnisse für die in Anhang I aufgeführten Schwermetalle, wobei für die Vertragsparteien im geografischen Anwendungsbereich des EMEP als Minimum die vom Lenkungsorgan des EMEP festgelegten Methoden zur Anwendung kommen und für die Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP als Richtschnur die im Arbeitsplan des Exekutivorgans entwickelten Methoden dienen.
+<sup>5.</sup> Jede Vertragspartei erstellt und unterhält Emissionsverzeichnisse für die in Anhang I aufgeführten Schwermetalle. Vertragsparteien im geografischen Anwendungsbereich des EMEP wenden die Methoden an, die in den vom Lenkungsorgan des EMEP erarbeiteten und von den Vertragsparteien auf einer Tagung des Exekutivorgans angenommenen Leitlinien festgelegt sind. Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP wenden als Leitlinien die im Rahmen des Arbeitsplans des Exekutivorgans entwickelten Methoden an.[^13]
 
 <sup>6.</sup> Eine Vertragspartei, die nach Anwendung von Absatz 2 und Absatz 3 den Anforderungen von Absatz 1 für ein in Anhang I aufgeführtes Schwermetall nicht entsprechen kann, wird für dieses Schwermetall von ihren Verpflichtungen in Absatz 1 befreit.
 
 <sup>7.</sup> Eine Vertragspartei, deren Gesamtfläche 6 000 000 km<sup>2</sup> überschreitet, wird von ihren Verpflichtungen gemäss Absatz 2 Buchstaben b, c und d befreit, wenn sie nachweisen kann, dass sie nicht später als acht Jahre nach dem Inkrafttreten dieses Protokolls ihre jährlichen Gesamtemissionen jedes der in Anhang I aufgeführten Schwermetalle aus den in Anhang II aufgeführten Kategorien von Quellen um mindestens 50 Prozent gegenüber dem Emissionsniveau dieser Kategorien in dem in Anhang I festgelegten Bezugsjahr verringert haben wird. Eine Vertragspartei, die diesen Absatz geltend machen möchte, gibt dies bei der Unterzeichnung oder beim Beitritt zu diesem Protokoll an.
+
+<sup>8.</sup> Jede Vertragspartei sollte aktiv an Programmen im Rahmen des Übereinkommens über die Auswirkungen der Luftverunreinigung auf die menschliche Gesundheit und die Umwelt sowie an Programmen zur Überwachung und Modellierung der Atmosphäre mitwirken.[^14]
+
+###### Art. 3<sup>bis</sup>[^15] Flexible Übergangsvorkehrungen
+
+<sup>1.</sup> Unbeschadet von Artikel 3 Absatz 2 Buchstaben c und d kann eine Vertragspartei des Übereinkommens, die zwischen dem 1. Januar 2014 und dem 31. Dezember 2019 Vertragspartei des vorliegenden Protokolls wird, unter den in diesem Artikel festgelegten Bedingungen für die Umsetzung der besten verfügbaren Techniken und der Grenzwerte für bestehende ortsfeste Quellen bestimmter Quellenkategorien flexible Übergangsvorkehrungen treffen.
+
+<sup>2.</sup>
+
+Jede Vertragspartei, die beschliesst, flexible Übergangsvorkehrungen gemäss diesem Artikel zu treffen, gibt in ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zum vorliegenden Protokoll Folgendes an:
+
+- a) die in Anhang II aufgelisteten spezifischen Kategorien ortsfester Quellen, für die die Vertragspartei beschliesst, flexible Übergangsvorkehrungen zu treffen, vorausgesetzt, es dürfen nicht mehr als vier derartige Kategorien aufgelistet werden;
+- b) ortsfeste Quellen, mit deren Bau oder letzter wesentlicher Veränderung vor 1990 oder einem von einer Vertragspartei zum Zeitpunkt der Ratifikation, der Annahme, der Genehmigung oder des Beitritts festgelegten alternativen Jahr zwischen 1985 und einschliesslich 1995 begonnen wurde und die für flexible Übergangsvorkehrungen gemäss Absatz 5 in Frage kommen; und
+- c) einen Umsetzungsplan in Einklang mit den Absätzen 3 und 4, einschliesslich eines Zeitplans für die vollständige Umsetzung der darin vorgesehenen Massnahmen.
+
+<sup>3.</sup> Eine Vertragspartei setzt die die besten verfügbaren Techniken für bestehende ortsfeste Quellen der in Anhang II genannten Kategorien 1, 2, 5 und 7 als Mindestmassnahme spätestens acht Jahre nach dem Inkrafttreten dieses Protokolls für die betreffende Partei um, oder spätestens am 31. Dezember 2022, je nachdem, welcher Termin früher eintritt, ausser in Fällen gemäss Absatz 5.
+
+<sup>4.</sup> In keinem Fall darf die Umsetzung der besten verfügbaren Techniken oder der Grenzwerte für bestehende ortsfeste Quellen von einer Vertragspartei über den 31. Dezember 2030 hinausgezögert werden.
+
+<sup>5.</sup> Für jede der Quellen gemäss Absatz 2 Buchstabe b kann eine Vertragspartei spätestens acht Jahre nach dem Inkrafttreten des vorliegenden Protokolls für die Partei oder bis spätestens 31. Dezember 2022, je nach dem welcher Termin früher eintritt, beschliessen, diese Quelle(n) zu schliessen. Eine Liste derartiger Quellen wird im Rahmen des nächsten Berichts der Vertragspartei gemäss Absatz 6 mitgeteilt. Die Auflagen für die Anwendung der besten verfügbaren Techniken und der Grenzwerte gelten für (eine) derartige Quelle(n) nicht, sofern sie spätestens am 31. Dezember 2030 geschlossen wird/werden. Ist/sind (eine) derartige Quellen(n) nach diesem Datum nicht geschlossen, so muss die betreffende Vertragspartei die für neue Quellen in der betreffenden Quellenkategorie geltenden besten verfügbaren Techniken und Grenzwerte anwenden.
+
+<sup>6.</sup> Eine Vertragspartei, die nach Massgabe dieses Artikels beschliesst, flexible Übergangsvorkehrungen zu treffen, übermittelt dem Exekutivsekretär der Kommission alle drei Jahre einen Bericht über ihre Fortschritte bei der Anwendung der besten verfügbaren Techniken und der Grenzwerte auf die ortsfesten Quellen in den gemäss diesem Artikel ermittelten Kategorien ortsfester Quellen. Der Exekutivsekretär der Kommission hält diese dreijährlichen Berichte dem Exekutivorgan zur Verfügung.
 
 ###### Art. 4 Informations‑ und Technologieaustausch
 
@@ -145,18 +170,25 @@ Die Vertragsparteien fördern mit Schwerpunkt auf die in Anhang I aufgeführten 
 
 ###### Art. 7 Berichterstattung
 
-<sup>1.</sup> In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit gewerblicher Informationen
+<sup>1.</sup>
 
-- a) übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen hat;
-- b) übermittelt jede Vertragspartei im geografischen Anwendungsbereich des EMEP diesem über den Exekutivsekretär der Kommission in regelmässigen, vom Lenkungsorgan des EMEP festzulegenden und von den Vertragsparteien auf einer Tagung des Exekutivorgans zu billigenden Abständen Informationen über das Niveau der Emissionen der in Anhang I aufgeführten Schwermetalle und hält sich dabei zumindest an die Methoden sowie die zeitliche und räumliche Auflösung, die vom Lenkungsorgan des EMEP festgelegt worden sind. Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP stellen dem Exekutivorgan auf Anforderung ähnliche Informationen zur Verfügung. Ausserdem sammelt jede Vertragspartei gegebenenfalls einschlägige Informationen über ihre Emissionen anderer Schwermetalle und berichtet darüber unter Berücksichtigung der Leitlinien zu den Methoden und zur zeitlichen und räumlichen Auflösung des Lenkungsgremiums des EMEP und des Exekutivorgans.
+In Übereinstimmung mit ihren Rechtsvorschriften über die Vertraulichkeit gewerblicher Informationen:
+
+- a)[^16]
+  übermittelt jede Vertragspartei dem Exekutivorgan über den Exekutivsekretär der Kommission in regelmässigen Abständen, die von den im Exekutivorgan zusammentretenden Vertragsparteien festgelegt werden, Informationen über Massnahmen, die sie zur Durchführung dieses Protokolls getroffen hat. Darüber hinaus gilt Folgendes:
+  - i) Wendet eine Vertragspartei gemäss Artikel 3 Absatz 2 Buchstaben b, c oder d andere Strategien zur Emissionsminderung an, so weist sie die angewandten Strategien und die Erfüllung der Anforderungen dieser Buchstaben dokumentarisch nach;
+  - ii) hält eine Vertragspartei die Anwendung bestimmter Grenzwerte nach Artikel 3 Absatz 2 Buchstabe d für technisch und wirtschaftlich nicht machbar, so erstattet sie unter Angabe von Gründen entsprechend Bericht;
+- b)[^17] übermittelt jede Vertragspartei im geografischen Anwendungsbereich des EMEP diesem über den Exekutivsekretär der Kommission Informationen über den Umfang der Emissionen der in Anhang I aufgeführten Schwermetalle und hält sich dabei an die Methoden, die in den vom Lenkungsorgan des EMEP ausgearbeiteten und von den Vertragsparteien auf einer Tagung des Exekutivorgans angenommenen Leitlinien vorgesehen sind. Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP teilen verfügbare Informationen über den Umfang der Emissionen der in Anhang I aufgeführten Schwermetalle mit. Jede Vertragspartei legt auch Informationen über den Umfang der Emissionen der in Anhang I genannten Stoffe für das in diesem Anhang genannte Bezugsjahr vor;
+- c)[^18] übermittelt jede Vertragspartei im geografischen Anwendungsbereich des EMEP dem Exekutivorgan über den Exekutivsekretär der Kommission verfügbare Informationen über ihre im Rahmen des Übereinkommens durchgeführten Programme zur Ermittlung der Auswirkungen der Luftverunreinigung auf die menschliche Gesundheit und die Umwelt und Programme zur Überwachung und Modellierung der Atmosphäre und hält sich dabei an die vom Exekutivorgan angenommenen Leitlinien;
+- d)[^19] stellen Vertragsparteien ausserhalb des geografischen Anwendungsbereichs des EMEP den Informationen gemäss Buchstabe c ähnliche Informationen zur Verfügung, wenn das Exekutivorgan dies verlangt.
 
 <sup>2.</sup> Form und Inhalt der gemäss Absatz 1 Buchstabe a vorzulegenden Informationen werden in einem Beschluss festgelegt, der von den Vertragsparteien auf einer Tagung des Exekutivorgans angenommen wird. Bei Ergänzungen bezüglich Format oder Inhalt der Informationen, die in die Berichte aufzunehmen sind, wird dieser Beschluss erforderlichenfalls überarbeitet.
 
-<sup>3.</sup> Rechtzeitig vor jeder Jahrestagung des Exekutivorgans legt das EMEP Informationen über den weiträumigen Transport und die Deposition von Schwermetallen vor.
+<sup>3.</sup> Auf Verlangen und innerhalb der zeitlichen Vorgaben des Exekutivorgans legen das EMEP und andere eingesetzte Nebenorgane relevante Informationen über den weiträumigen Transport und die Deposition von Schwermetallen vor.[^20]
 
 ###### Art. 8 Berechnungen
 
-Das EMEP stellt dem Exekutivorgan unter Verwendung geeigneter Modelle und Messungen und rechtzeitig vor jeder Jahrestagung des Exekutivorgans Berechnungen grenzüberschreitender Flüsse und Depositionen von Schwermetallen im geografischen Anwendungsbereich des EMEP zur Verfügung. Ausserhalb des geografischen Anwendungsbereichs des EMEP werden den besonderen Gegebenheiten der Vertragsparteien des Übereinkommens angemessene Modelle benutzt.
+Das EMEP und seine technischen Stellen und Zentren stellen dem Exekutivorgan auf dessen Verlangen und innerhalb dessen zeitlicher Vorgaben sowie unter Verwendung geeigneter Modelle und Messungen Berechnungen grenzüberschreitender Flüsse und Depositionen von Schwermetallen im geografischen Anwendungsbereich des EMEP zur Verfügung. Ausserhalb des geografischen Anwendungsbereichs des EMEP werden den besonderen Gegebenheiten der Vertragsparteien des Übereinkommens angemessene Modelle benutzt.[^21]
 
 ###### Art. 9 Einhaltung des Protokolls
 
@@ -177,7 +209,7 @@ Die Einhaltung der Verpflichtungen der Vertragsparteien im Rahmen dieses Protoko
   - iii) Berücksichtigt, in welchem Masse eine zufriedenstellende Grundlage für die Anwendung eines von den Auswirkungen ausgehenden Konzepts besteht;
 - c) Die Verfahren, die Methoden und der Zeitplan für diese Überprüfungen werden von den Vertragsparteien auf einer Tagung des Exekutivorgans festgelegt.
 
-<sup>4.</sup> Die Vertragsparteien erstellen anhand der Schlussfolgerungen aus den Überprüfungen gemäss Absatz 3 und so bald wie möglich nach Abschluss der Überprüfung einen Arbeitsplan über weitere Schritte zur Verringerung der Emissionen der in Anhang I aufgeführten Schwermetalle in die Atmosphäre.
+<sup>4.</sup> Die Vertragsparteien erwägen anhand der Schlussfolgerungen aus den Überprüfungen gemäss Absatz 3 und so bald wie möglich nach Abschluss der Überprüfung die Erstellung eines Arbeitsplans über weitere Schritte.[^22]
 
 ###### Art. 11 Beilegung von Streitigkeiten
 
@@ -210,11 +242,21 @@ Die Anhänge dieses Protokolls sind Bestandteil dieses Protokolls. Die Anhänge 
 
 <sup>2.</sup> Vorgeschlagene Änderungen werden schriftlich beim Exekutivsekretär der Kommission eingereicht, der sie allen Vertragsparteien übermittelt. Die im Exekutivorgan zusammenkommenden Vertragsparteien erörtern die vorgeschlagenen Änderungen auf ihrer folgenden Tagung, vorausgesetzt, die Vorschläge wurden vom Exekutivsekretär mindestens neunzig Tage vorher an die Vertragsparteien weitergeleitet.
 
-<sup>3.</sup> Änderungen des Protokolls und der Anhänge I, II bis IV, V und VI bedürfen der einvernehmlichen Annahme durch die auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien und treten für die Vertragsparteien, die sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt, zu dem zwei Drittel der Vertragsparteien ihre Annahmeurkunden beim Verwahrer hinterlegt haben, in Kraft. Für jede andere Vertragspartei treten Änderungen am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem die Vertragspartei ihre Urkunde über die Annahme derselben hinterlegt hat.
+<sup>3.</sup> Änderungen des Protokolls und der Anhänge, ausgenommen der Anhänge III und VII, bedürfen der einvernehmlichen Annahme durch die auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien und treten für die Vertragsparteien, die sie angenommen haben, am neunzigsten Tag nach dem Zeitpunkt, zu dem zwei Drittel der Vertragsparteien, die zum Zeitpunkt der Annahme der Änderungen Vertragsparteien waren, ihre Annahmeurkunden beim Verwahrer hinterlegt haben, in Kraft. Für jede andere Vertragspartei treten Änderungen am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu dem die Vertragspartei ihre Urkunde über die Annahme derselben hinterlegt hat.[^23]
 
-<sup>4.</sup> Änderungen der Anhänge III und VII bedürfen der einvernehmlichen Annahme durch die auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien. Eine Änderung einer dieser Anhänge wird nach Ablauf von neunzig Tagen nach dem Zeitpunkt, zu dem sie der Exekutivsekretär an alle Vertragsparteien weitergeleitet hat, für die Vertragsparteien wirksam, die dem Verwahrer keine Notifikation gemäss Absatz 5 vorgelegt haben, sofern mindestens sechzehn Vertragsparteien keine solche Notifikation eingereicht haben.
+<sup>4.</sup> Änderungen der Anhänge III und VII bedürfen der einvernehmlichen Annahme durch die auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien. Eine Änderung einer dieser Anhänge wird nach Ablauf von 180 Tagen nach dem Zeitpunkt, zu dem sie der Exekutivsekretär an alle Vertragsparteien weitergeleitet hat, für die Vertragsparteien wirksam, die dem Verwahrer keine Notifikation gemäss Absatz 5 vorgelegt haben, sofern mindestens sechzehn Vertragsparteien keine solche Notifikation eingereicht haben.[^24]
 
-<sup>5.</sup> Jede Vertragspartei, die eine Änderung von Anhang III oder Anhang VII nicht genehmigen kann, notifiziert dies dem Verwahrer schriftlich innerhalb von neunzig Tagen ab dem Zeitpunkt der Mitteilung ihrer Annahme. Der Verwahrer setzt unverzüglich alle Vertragsparteien über jede dieser eingegangenen Notifikationen in Kenntnis. Eine Vertragspartei kann jederzeit ihre frühere Notifikation durch eine Annahme ersetzen; mit Hinterlegung einer Annahmeurkunde beim Verwahrer wird die Änderung des betreffenden Anhangs für diese Vertragspartei wirksam.
+<sup>5.</sup> Jede Vertragspartei, die eine Änderung von Anhang III oder Anhang VII nicht genehmigen kann, notifiziert dies dem Verwahrer schriftlich innerhalb von 180 Tagen ab dem Zeitpunkt der Mitteilung ihrer Annahme. Der Verwahrer setzt unverzüglich alle Vertragsparteien über jede dieser eingegangenen Notifikationen in Kenntnis. Eine Vertragspartei kann jederzeit ihre frühere Notifikation durch eine Annahme ersetzen; mit Hinterlegung einer Annahmeurkunde beim Verwahrer wird die Änderung des betreffenden Anhangs für diese Vertragspartei wirksam.[^25]
+
+5<sup>bis</sup>. Für die Vertragsparteien, die die Änderung angenommen haben, ersetzt das Verfahren gemäss Absatz 5<sup>ter</sup> das Verfahren gemäss Absatz 3 im Falle von Änderungen der Anhänge II, IV, V und VI.[^26]
+
+5<sup>ter</sup>. Änderungen der Anhänge II, IV, V und VI werden von den auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien einvernehmlich angenommen. Eine Änderung eines dieser Anhänge tritt nach Ablauf eines Jahres ab dem Datum ihrer Weiterleitung durch den Exekutivsekretär der Kommission an die Vertragsparteien für diejenigen Vertragsparteien in Kraft, die dem Verwahrer keine Notifikation gemäss Buchstabe a vorgelegt haben:
+
+- a) Vertragsparteien, die eine Änderung der Anhänge II, IV, V und VI nicht genehmigen können, notifizieren dies dem Verwahrer schriftlich innerhalb eines Jahres ab dem Zeitpunkt der Mitteilung ihrer Annahme. Der Verwahrer setzt alle Vertragsparteien unverzüglich über jede dieser eingegangenen Notifikationen in Kenntnis. Eine Vertragspartei kann jederzeit ihre frühere Notifikation durch eine Annahme ersetzen; mit Hinterlegung einer Annahmeurkunde beim Verwahrer wird die Änderung des betreffenden Anhangs für diese Vertragspartei wirksam;
+- b)
+  Änderungen der Anhänge II, IV, V und VI treten nicht in Kraft, wenn mindestens sechzehn Vertragsparteien:
+  - i) eine Notifikation gemäss Buchstabe a eingereicht haben, oder
+  - ii) das in diesem Absatz vorgesehene Verfahren nicht angenommen und noch keine Annahmeurkunde gemäss Absatz 3 hinterlegt haben.[^27]
 
 <sup>6.</sup> Im Falle eines Vorschlags zur Änderung von Anhang I, VI oder VII durch Hinzufügen eines Schwermetalls, einer Produktkontrollmassnahme oder eines Produkts bzw. einer Produktkategorie zu diesem Protokoll
 
@@ -234,6 +276,8 @@ Die Anhänge dieses Protokolls sind Bestandteil dieses Protokolls. Die Anhänge 
 <sup>1.</sup> Dieses Protokoll bedarf der Ratifikation, Annahme oder Genehmigung durch die Unterzeichner.
 
 <sup>2.</sup> Dieses Protokoll steht ab dem 21. Dezember 1998 Staaten und Organisationen, die die Voraussetzungen des Artikels 14 Absatz 1 erfüllen, zum Beitritt offen.
+
+<sup>3.</sup> Die Staaten oder Organisationen für regionale Wirtschaftsintegration geben in ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde eine entsprechende Erklärung ab, falls sie beabsichtigen, die Verfahren gemäss Artikel 13 Absatz 5<sup>ter</sup> in Bezug auf die Änderungen der Anhänge II, IV, V und VI abzulehnen.[^28]
 
 ###### Art. 16 Verwahrer
 
@@ -287,7 +331,7 @@ Die im Folgenden angegebenen Schwellenwerte beziehen sich im Allgemeinen auf Pro
 | 2 | Anlagen zum Rösten oder Sintern von Metallerz (einschliesslich Sulfiderz) oder Konzentraten mit einer Kapazität über 150 Tonnen Sintergut pro Tag bei Eisenerz oder ‑konzentrat und 30 Tonnen Sintergut pro Tag beim <br>Rösten von Kupfer, Blei oder Zink oder bei der Gold‑ und Quecksilbererzaufbereitung. |
 | 3 | Anlagen für die Erzeugung von Roheisen oder Stahl (Primär‑ oder <br>Sekundärschmelzbetrieb, inklusive Elektrolichtbogenöfen) einschliesslich Stranggiessen mit einer Kapazität über 2,5 Tonnen je Stunde. |
 | 4 | Eisengiessereien mit einer Produktionskapazität über 20 Tonnen je Tag. |
-| 5 | Anlagen zur Erzeugung von Kupfer, Blei und Zink aus Erz, Konzentraten oder Sekundärrohstoffen durch metallurgische Verfahren mit einer <br>Kapazität über 30 Tonnen Metall je Tag im Primärbereich und 15 Tonnen Metall je Tag im Sekundärbereich oder zur Primärerzeugung von Quecksilber. |
+| 5 | Anlagen zur Erzeugung von Kupfer, Blei, Zink und Ferro-Silizium-Manganlegierungen aus Erz, Konzentraten oder Sekundärrohstoffen durch metallurgische Verfahren mit einer Kapazität über 30 Tonnen Metall je Tag im Primärbereich und 15 Tonnen Metall je Tag im Sekundärbereich oder zur Primärerzeugung von Quecksilber. |
 | 6 | Anlagen zum Schmelzen (Raffinieren, Giessen usw.), einschliesslich <br>Legieren, von Kupfer, Blei und Zink, einschliesslich rückgewonnener Einsatzstoffe, mit einer Schmelzkapazität über 4 Tonnen je Tag bei Blei bzw. 20 Tonnen je Tag bei Kupfer und Zink. |
 | 7 | Anlagen zur Herstellung von Zementklinker in Drehrohröfen mit einer Produktionskapazität über 500 Tonnen je Tag oder in anderen Öfen mit <br>einer Produktionskapazität über 50 Tonnen je Tag. |
 | 8 | Anlagen zur Herstellung von Glas nach dem Bleieinsatzverfahren mit einer Schmelzkapazität über 20 Tonnen je Tag. |
@@ -330,113 +374,211 @@ Anhang IV
 
 # Fristen bis zur Anwendung von Grenzwerten und besten <br>verfügbaren Techniken für neue und bestehende <br>ortsfeste Quellen
 
-Nach Ablauf folgender Fristen sind die Grenzwerte und besten verfügbaren Techniken anzwenden:
+1. Nach Ablauf folgender Fristen sind die Grenzwerte und besten verfügbaren Techniken anzwenden:
 
-- a) Neue ortsfeste Quellen: zwei Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls;
-- b) bestehende ortsfeste Quellen: acht Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen Abschreibungsfristen verlängert werden.
+- a) Neue ortsfeste Quellen: zwei Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls für eine Vertragspartei;
+- b) bestehende ortsfeste Quellen: zwei Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls für eine Vertragspartei oder am 31. Dezember 2020, je nachdem, welcher Zeitpunkt später eintritt. Im Bedarfsfall kann diese Frist für bestimmte ortsfeste Quellen entsprechend der im innerstaatlichen Recht vorgesehenen Abschreibungsfristen verlängert werden.
+
+2. Unbeschadet des Absatzes 1, jedoch vorbehaltlich von Absatz 3, kann eine Vertragspartei des Übereinkommens, die zwischen dem 1. Januar 2014 und dem 31. Dezember 2019 Vertragspartei des vorliegenden Protokolls wird, zum Zeitpunkt der Ratifikation, der Annahme, der Genehmigung oder des Beitritts zum Protokoll erklären, dass sie die Fristen für die Anwendung der in Artikel 3 Absatz 2 Buchstabe d) aufgeführten Grenzwerte bis zu 15 Jahren nach dem Tag des Inkrafttretens des Protokolls für die betreffende Vertragspartei verlängert.
+
+3. Fasst eine Vertragspartei in Bezug auf eine bestimmte Kategorie ortsfester Quellen einen Beschluss gemäss Artikel 3<sup>bis</sup> des vorliegenden Protokolls, so kann sie nicht zugleich eine Erklärung nach dem für dieselbe Quellenkategorie geltenden Absatz 2 abgeben.
 
 Anhang V
 
-# Grenzwerte für die Begrenzung der Emissionen aus grösseren <br>ortsfesten Quellen
+# Grenzwerte für die Begrenzung von Emissionen aus grösseren ortsfesten Quellen
 
-## I. Einleitung
+1. Für die Bekämpfung von Schwermetallemissionen sind zwei Arten von Grenzwerten von Belang:
 
-1. Für die Bekämpfung der Schwermetallemissionen sind zwei Arten von Grenzwerten von Belang:
+- a) Werte für spezifische Schwermetalle oder Kategorien von Schwermetallen; und
+- b) Werte für Partikelemissionen im Allgemeinen.
 
-- – Werte für spezifische Schwermetalle oder Kategorien von Schwermetallen und
-- – Werte für Partikelemissionen im Allgemeinen.
+2. Prinzipiell können Grenzwerte für Partikel nicht die spezifischen Grenzwerte für Cadmium, Blei und Quecksilber ersetzen, weil die Menge der mit Partikelemissionen assoziierten Metalle je nach Verfahren unterschiedlich ausfällt. Die Einhaltung dieser Grenzwerte trägt jedoch erheblich zur Reduzierung der Schwermetallemissionen im Allgemeinen bei. Zudem ist die Überwachung von Partikelemissionen in aller Regel preiswerter als die Überwachung einzelner Schadstoffe, und eine kontinuierliche Überwachung der einzelnen Schwermetalle ist im Allgemeinen nicht realisierbar. Daher sind die Grenzwerte für Partikel von grosser praktischer Bedeutung und werden in diesem Anhang in den meisten Fällen auch als Ergänzung für spezifische Grenzwerte für Cadmium, Blei oder Quecksilber angegeben.
 
-2. Prinzipiell können Grenzwerte für Partikel nicht die spezifischen Grenzwerte für Cadmium, Blei und Quecksilber ersetzen, weil die Menge der mit Partikelemissionen assoziierten Metalle je nach Verfahren unterschiedlich ausfällt. Die Einhaltung dieser Grenzwerte trägt jedoch erheblich zur Reduzierung der Schwermetallemissionen im Allgemeinen bei. Zudem ist die Überwachung von Partikelemissionen in aller Regel billiger als die Überwachung einzelner Schadstoffe, und eine kontinuierliche Überwachung der einzelnen Schwermetalle ist im Allgemeinen nicht realisierbar. Daher sind die Grenzwerte für Partikel von grosser praktischer Bedeutung und werden in diesem Anhang in den meisten Fällen auch als Ergänzung oder Ersatz für spezifische Grenzwerte für Cadmium, Blei oder Quecksilber angegeben.
+3. Abschnitt A gilt für alle Vertragsparteien mit Ausnahme der Vereinigten Staaten von Amerika. Abschnitt B gilt für die Vereinigten Staaten von Amerika.
 
-3. Grenzwerte, die in mg/m<sup>3</sup> ausgedrückt werden, beziehen sich auf Standardbedingungen (Volumen bei 273,15 K, 101,3 kPa, Trockengas) und werden als Durchschnittswert einstündiger Messungen, die sich über mehrere Betriebsstunden – in der Regel 24 Stunden – erstrecken, berechnet. Anfahr‑ und Abschaltzeiten sollten ausgeklammert werden. Die Mittelungszeit kann verlängert werden, falls dies zur Erzielung hinreichend genauer Überwachungsergebnisse erforderlich ist. Im Hinblick auf den Sauerstoffgehalt des Abgases gelten die für ausgewählte grosse ortsfeste Quellen angegebenen Werte. Jede Verdünnung zum Zwecke der Verringerung der Konzentrationen von Schadstoffen in Abgasen ist unzulässig. Grenzwerte für Schwermetalle beziehen sich auf den festen, den gasförmigen und den dampfförmigen Zustand des Metalls und seiner Verbindungen, angegeben als das Metall. Werden Grenzwerte für Gesamtemissionen (ausgedrückt als g/Einheit der Produktion bzw. Kapazität) angegeben, beziehen sie sich auf die Summe der als Jahreswert gefassten Abgas‑ und diffusen Emissionen.
+## A. Vertragsparteien mit Ausnahme der Vereinigten Staaten von Amerika
 
-4. Kann die Überschreitung angegebener Grenzwerte nicht ausgeschlossen werden, werden entweder die Emissionen oder ein Betriebsparameter, der angibt, ob eine Abgasreinigungsanlage ordnungsgemäss betrieben und gewartet wird, überwacht. Die Überwachung von Emissionen bzw. Betriebsindikatoren sollte kontinuierlich erfolgen, wenn der ausgestossene Massenfluss der Partikel grösser als 10 kg/h ist. Werden die Emissionen zur Überwachung herangezogen, müssen die Luftschadstoffkonzentrationen in Abgas führenden Kanälen auf repräsentative Weise gemessen werden. Bei diskontinuierlicher Überwachung der Partikelemissionen sollten die Konzentrationen in regelmässigen Abständen gemessen werden, mit mindestens drei unabhängigen Messungen je Überprüfung. Die Probenahme und Analyse aller Schadstoffe sowie Referenzmessungen zur Kalibrierung automatischer Messsysteme werden nach den vom Europäischen Komitee für Normung (Comité européen de normalisation, CEN) bzw. der Internationalen Organisation für Normung (ISO) festgelegten Normen durchgeführt. Nationale Normen gelten solange, bis CEN‑ und ISO-Normen vorliegen. Sie können auch zu Grunde gelegt werden, wenn sie Ergebnisse liefern, die den CEN‑ und ISO-Normen gleichwertig sind.
+4. Allein in diesem Abschnitt bedeutet «Staub» die Masse der Partikel beliebiger Form, Struktur oder Dichte, die unter den Bedingungen der Probenahmestellen in der Gasphase dispergiert sind, unter bestimmten Bedingungen nach repräsentativer Probenahme des zu analysierende Gases durch Filtration abgeschieden werden können und nach dem Trocknungsprozess unter bestimmten Bedingungen oberhalb des Filters und auf dem Filter verbleiben.
 
-5. Bei kontinuierlicher Überwachung ist von einer Einhaltung der Grenzwerte auszugehen, wenn keine der auf der Grundlage des 24-Stunden-Mittels errechneten Emissionskonzentrationen den Grenzwert überschreitet oder wenn das 24-Stunden-Mittel des überwachten Parameters nicht über dem korrelierten Wert des Parameters liegt, der bei ordnungsgemässem Betrieb und ordnungsgemässer Wartung der Abgasreinigungsanlage während einer Überprüfung aufgestellt wurde. Bei der diskontinuierlichen Emissionsüberwachung gelten die Bestimmungen als erfüllt, wenn der gemittelte Messwert je Überprüfung nicht den Grenzwert überschreitet. Eine Übereinstimmung mit jedem der Grenzwerte, ausgedrückt als Gesamtemissionen je Produktionseinheit oder jährliche Gesamtemissionen, liegt vor, wenn der ermittelte Wert – wie oben beschrieben – nicht überschritten wird.
+5. Für die Zwecke dieses Abschnitts bedeutet «Emissionsgrenzwert» (EGW) die Menge an Staub und bestimmten, unter dieses Protokoll fallenden Schwermetallen in den Abgasen einer Anlage, die nicht überschritten werden darf. Sofern nicht anders angegeben, wird er als Schadstoffmasse pro Abgasvolumen (in mg/m<sup>3</sup>), bezogen auf Standardbedingungen für Temperatur und Druck von Trockengas (Volumen bei 273,15 K, 101,3 kPa), ausgedrückt. Für den Sauerstoffgehalt im Abgas gelten die für ausgewählte Kategorien grösserer ortsfester Quellen angegebenen Werte. Ein Verdünnen der Abgase zur Verringerung der Schadstoffkonzentrationen ist nicht zulässig. Das An- und Abfahren und die Wartung von Anlagen sind ausgenommen.
 
-## II. Spezifische Grenzwerte für ausgewählte grössere ortsfeste Quellen
+6. Die Emissionen sind in allen Fällen durch Messungen oder Berechnungen, die mindestens die gleiche Genauigkeit erreichen, zu überwachen. Die Einhaltung der Grenzwerte ist durch kontinuierliche oder diskontinuierliche Messungen oder nach anderen technisch zweckmässigen Verfahren, einschliesslich geprüfter Berechnungsmethoden, zu überprüfen. Die relevanten Schwermetalle sind für jede Industriequelle mindestens einmal alle drei Jahre zu messen. Dabei sind die Leitfäden über die Methoden für Messungen und Berechnungen zu berücksichtigen, die von den Vertragsparteien auf der Tagung des Exekutivorgans angenommen wurden. Bei kontinuierlichen Messungen gelten die Grenzwerte als eingehalten, wenn der validierte Durchschnittswert der monatlichen Emissionen den EGW nicht überschreitet. Bei diskontinuierlichen Messungen oder anderen geeigneten Bestimmungs- oder Berechnungsverfahren gelten die EGW als eingehalten, wenn der anhand einer angemessenen Anzahl Messungen unter repräsentativen Bedingungen ermittelte Mittelwert den Wert der Emissionsnorm nicht überschreitet. Die Ungenauigkeit der Messverfahren kann für die Zwecke der Überprüfung berücksichtigt werden. Eine indirekte Schadstoffüberwachung anhand von Summenparametern/kumulativen Parametern (z.B. Staub als Summenparameter für Schwermetalle) ist ebenfalls möglich. In bestimmten Fällen kann eine bestimmte Technik der Emissionskontrolle gewährleisten, dass ein Wert/Grenzwert eingehalten oder erfüllt wird.
 
-Verbrennung fossiler Brennstoffe (Anhang II, Kategorie 1):
+7. Die Überwachung der relevanten Schadstoffe und die Messungen von Prozessparametern sowie die Qualitätssicherung von automatisierten Messsystemen und die Referenzmessungen zur Kalibrierung dieser Systeme erfolgen nach den CEN-Normen. Stehen CEN-Normen nicht zur Verfügung, so werden ISO-Normen, nationale Normen oder andere internationale Normen zugrunde gelegt, die gewährleisten, dass Daten von gleichwertiger wissenschaftlicher Qualität erhoben werden.
 
-6. Grenzwerte beziehen sich auf 6% O<sub>2</sub> in Abgas bei festen Brennstoffen und 3% O<sub>2</sub> bei flüssigen Brennstoffen.
+Feuerungsanlagen (Kessel und Prozessfeuerungen) mit einer berechneten Feuerungswärmeleistung von über 50 MWth**[^29]** (Anhang II Kategorie 1)
 
-7. Grenzwerte für Partikelemissionen bei festen und flüssigen Brennstoffen: 50 mg/m<sup>3</sup>.
+8. Grenzwerte für Staubmissionen aus der Verbrennung anderer fester und flüssiger Brennstoffe als Biomasse und Torf:[^30]
 
-Sinteranlagen (Anhang II, Kategorie 2):
+Tabelle 1
 
-8. Grenzwert für Partikelemissionen: 50 mg/m<sup>3</sup>.
+| Brennstoffart | Feuerungswärmeleistung (MWth) | EGW für Staub (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|---|
+| Feste Brennstoffe | 50–100 | Neue Anlagen: 20 (Steinkohle, Braunkohle und andere feste Brennstoffe) Bestehende Anlagen: 30 (Steinkohle, Braunkohle und andere feste Brennstoffe) |
+|  | 100–300 | Neue Anlagen: 20 (Steinkohle, Braunkohle und andere feste Brennstoffe) Bestehende Anlagen: 25 (Steinkohle, Braunkohle und andere feste Brennstoffe) |
+|  | >300 | Neue Anlagen: 10 (Steinkohle, Braunkohle und andere feste Brennstoffe) Bestehende Anlagen: 20 (Steinkohle, Braunkohle und andere feste Brennstoffe) |
+| Flüssige Brennstoffe | 50–100 | Neue Anlagen: 20 Bestehende Anlagen: 30 (allgemein) 50 (bei Verfeuerung von Destillations- oder Konversionsrückständen aus der Rohölraffinierung für den Eigenverbrauch in Feuerungsanlagen) |
+|  | 100–300 | Neue Anlagen: 20 Bestehende Anlagen: 25 (allgemein) 50 (bei Verfeuerung von Destillations- oder Konversionsrückständen aus der Rohölraffinierung für den Eigenverbrauch in Feuerungsanlagen) |
+|  | >300 | Neue Anlagen: 10 Bestehende Anlagen: 20 (allgemein) 50 (bei Verfeuerung von Destillations- oder Konversionsrückständen aus der Rohölraffinierung für den Eigenverbrauch in Feuerungsanlagen) |
+| <sup>a</sup> Grenzwerte bezogen auf einen Sauerstoffgehalt von 6 % (feste Brennstoffe) und von 3 % (flüssige Brennstoffe) |  |  |
 
-Pelletanlagen (Anhang II, Kategorie 2):
+9. Sondervorschriften für Feuerungsanlagen gemäss Nummer 8:
 
-9. Grenzwert für Partikelemissionen:
+- a)
+  Eine Vertragspartei kann in folgenden Fällen von der Verpflichtung zur Einhaltung der Emissionsgrenzwerte gemäss Nummer 8 abweichen:
+  - i) im Falle von Feuerungsanlagen, die normalerweise mit gasförmigen Brennstoffen betrieben werden, aber aufgrund einer plötzlichen Unterbrechung der Gasversorgung ausnahmsweise auf andere Brennstoffe ausweichen müssen und aus diesem Grund mit einer Abgasreinigungsanlage ausgestattet werden müssten;
+  - ii) im Falle bestehender Feuerungsanlagen, die im Zeitraum vom 1. Januar 2016 bis spätestens 31. Dezember 2023 nicht mehr als 17 500 Betriebsstunden in Betrieb sind.
+- b) Wird eine Feuerungsanlage um mindestens 50 MWth erweitert, so findet der EGW für neue Anlagen gemäss Nummer 8 auf den erweiterten Teil der Anlage Anwendung. Der EGW wird als gewogener Durchschnitt der tatsächlichen Wärmeleistung des bestehenden und des neuen Teils der Anlage berechnet.
+- c) Die Vertragsparteien tragen dafür Sorge, dass für den Fall einer Betriebsstörung oder des Ausfalls der Abgasreinigungsanlage Vorkehrungen getroffen werden.
+- d) Im Falle von Mehrstofffeuerungsanlagen, die gleichzeitig mit zwei oder mehr Brennstoffen beschickt werden, wird der EGW auf der Grundlage der Wärmeleistung der einzelnen Brennstoffe als gewogener Durchschnitt der EGW der jeweiligen Brennstoffe bestimmt.
 
-- a) Mahlen, Trocknen: 25 mg/m<sup>3</sup>; und
-- b) Pelletieren: 25 mg/m<sup>3</sup>; oder
+Primär- und Sekundäranlagen für die Erzeugung von Eisen und Stahl (Anhang II Kategorien 2 und 3)
 
-10. Grenzwert für Partikelgesamtemissionen: 40 g/Mg produzierte Pellets.
+10. Grenzwerte für Staubemissionen:
 
-Hochöfen (Anhang II, Kategorie 3):
+Tabelle 2
 
-11. Grenzwerte für Partikelemissionen: 50 mg/m<sup>3</sup>.
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>) |
+|---|---|
+| Sinteranlage | 50 |
+| Pelletieranlage | 20 für Zerkleinern, Mahlen und Trocknen 15 für alle anderen Verfahrensschritte |
+| Hochofen: Winderhitzer | 10 |
+| Stahlerzeugung und Giessen nach dem Sauerstoffaufblasverfahren | 30 |
+| Stahlerzeugung und Giessen nach dem Elektrolichtbogenverfahren | 15 (bestehende Anlagen) 5 (neue Anlagen) |
 
-Elektrolichtbogenöfen (Anhang II, Kategorie 3):
+Eisengiessereien (Anhang II Kategorie 4)
 
-12. Grenzwert für Partikelemissionen: 20 mg/m<sup>3</sup>.
+11. Grenzwerte für Staubemissionen aus Eisengiessereien:
 
-Gewinnung von Kupfer und Zink, einschliesslich Imperial-Smelting-Öfen <br>(Anhang II, Gruppen 5 und 6):
+Tabelle 3
 
-13. Grenzwert für Partikelemissionen: 20 mg/m<sup>3</sup>.
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>) |
+|---|---|
+| Eisengiessereien: sämtliche Ofentypen (Kupolöfen, Induktionsöfen, Drehrohröfen); alle Gussformen (Einwegformen, Dauerformen) | 20 |
+| Warmwalzen | 20 50, wenn Gewebefilter aufgrund eines hohen Feuchtegehalts im Abgas nicht eingesetzt werden können |
 
-Gewinnung von Blei (Anhang II, Kategorien 5 und 6):
+Anlagen zur Erzeugung und Verarbeitung von Kupfer, Zink und Ferro‑Silizium-Manganlegierungen, einschliesslich Imperial-Smelting-Öfen (Anhang II Kategorien 5 und 6)
 
-14. Grenzwert für Partikelemissionen: 10 mg/m<sup>3</sup>.
+12. Grenzwert für Staubemissionen aus der Erzeugung und Verarbeitung von Kupfer, Zink und Eisen-Silizium-Manganlegierungen:
 
-Zementindustrie (Anhang II, Kategorie 7):
+Tabelle 4
 
-15. Grenzwert für Partikelemissionen: 50 mg/m<sup>3</sup>.
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>) |
+|---|---|
+| Herstellung und Verarbeitung von Nichteisenmetallen | 20 |
 
-Glasindustrie (Anhang II, Kategorie 8):
+Herstellung und Verarbeitung von Blei (Anhang II Kategorien 5 und 6)
 
-16. Grenzwerte beziehen sich auf verschiedene O<sub>2</sub>-Konzentrationen im Abgas in Abhängigkeit von der Ofenart: Wannenöfen: 8 %; Hafenöfen und Tageswannen: 13 %.
+13. Grenzwert für Staubemissionen aus der Herstellung und Verarbeitung von Blei:
 
-17. Grenzwert für Bleiemissionen: 5 mg/m<sup>3</sup>.
+Tabelle 5
 
-Chloralkaliindustrie (Anhang II, Kategorie 9):
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>) |
+|---|---|
+| Herstellung und Verarbeitung von Blei | 5 |
 
-18. Grenzwerte beziehen sich auf die Gesamtmasse des von einer Anlage in die Luft freigesetzten Quecksilbers, und zwar unabhängig von der Emissionsquelle und ausgedrückt als Jahresmittelwert.
+Zementindustrie (Anhang II Kategorie 7)
 
-19. Grenzwerte bestehender Chloralkalianlagen werden von den im Exekutivorgan zusammentretenden Vertragsparteien spätestens zwei Jahre nach dem Zeitpunkt des Inkrafttretens dieses Protokolls neu bewertet.
+14. Grenzwerte für Staubemissionen aus der Zementherstellung:
 
-20. Grenzwert für neue Chloralkalianlagen: 0,01 g Hg/Mg Cl<sub>2</sub>-Produktionskapazität.
+Tabelle 6
 
-Siedlungsabfälle, medizinische Abfälle und gefährliche Abfälle<br>(Anhang II, Kategorien 10 und 11):
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|
+| Zementwerke, Brennöfen, Zementmühlen und Klinkerkühler | 20 |
+| Zementwerke, Brennöfen, Zementmühlen und Klinkerkühler, die Abfälle mitverbrennen | 20 |
+| <sup>a</sup> Grenzwerte bezogen auf einen Sauerstoffgehalt von 10 %. |  |
 
-21. Grenzwerte beziehen sich auf eine O<sub>2</sub>-Konzentration von 11 % im Abgas.
+Glasindustrie (Anhang II Kategorie 8)
 
-22. Grenzwert für Partikelemissionen:
+15. Grenzwerte für Staubemissionen aus der Glasherstellung:
 
-- a) 10 mg/m<sup>3</sup> bei der Verbrennung gefährlicher und medizinischer Abfälle;
-- b) 25 mg/m<sup>3</sup> bei der Verbrennung von Siedlungsabfällen.
+Tabelle 7
 
-23. Grenzwert für Quecksilberemissionen:
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|
+| Neue Anlagen | 20 |
+| Bestehende Anlagen | 30 |
+| <sup>a</sup> Grenzwerte bezogen auf einen Sauerstoffgehalt von 8 % (kontinuierliches Schmelzen) und von 13 % (diskontinuierliches Schmelzen). |  |
 
-- a) 0,05 mg/m<sup>3</sup> bei der Verbrennung gefährlicher Abfälle;
-- b) 0,08 mg/m<sup>3</sup> bei der Verbrennung von Siedlungsabfällen;
-- c) Grenzwerte für quecksilberhaltige Emissionen, die bei der Verbrennung von medizinischen Abfällen entstehen, werden von den im Exekutivorgan zusammentretenden Vertragsparteien spätestens zwei Jahre nach dem Datum des Inkrafttretens dieses Protokolls neu bewertet.
+16. Grenzwert für Bleiemissionen aus der Glasherstellung: 5 mg/m<sup>3</sup>.
+
+Chloralkali-Industrie (Anhang II Kategorie 9)
+
+17. Bestehende Chloralkali-Anlagen, die eine Quecksilberzelltechnik anwenden, müssen bis zum 31. Dezember 2020 auf quecksilberfreie Technologien umstellen oder schliessen; bis zur Umstellung gilt für den Quecksilberausstoss einer Anlage in die Luft ein Grenzwert von 1 g je Mg[^31] produziertes Chlor.
+
+18. Neue Chloralkali-Anlagen müssen quecksilberfrei betrieben werden.
+
+Abfallverbrennung (Anhang II Kategorien 10 und 11)
+
+19. Grenzwert für Staubemissionen aus der Abfallverbrennung:
+
+Tabelle 8
+
+| Tätigkeit | EGW für Staub (mg/m<sup>3</sup>)<sup>a</sup> |
+|---|---|
+| Verbrennungen von Siedlungsabfällen und nicht gefährlichen, gefährlichen und medizinischen Abfällen | 10 |
+| <sup>a</sup> Grenzwert bezogen auf einen Sauerstoffgehalt von 11 %. |  |
+
+20. Grenzwert für Quecksilberemissionen aus der Abfallverbrennung: 0,05 mg/m<sup>3</sup>.
+
+21. Grenzwert für Quecksilberemissionen für die Mitverbrennung von Abfällen der Quellenkategorien 1 und 7: 0,05 mg/m<sup>3</sup>.
+
+## B. Vereinigte Staaten von Amerika
+
+22. Die Grenzwerte zur Minderung der Emissionen partikelförmiger Stoffe und/oder bestimmter Schwermetalle aus ortsfesten Quellen der folgenden Quellenkategorien, und die Quellen, für die sie gelten, sind in folgenden Dokumenten festgelegt:
+
+- a) Stahlwerke: Elektrolichtbogenöfen – 40 C.F.R. Teil 60, Unterabschnitte AA und AAa;
+- b) Kleine kommunale Abfallverbrennungsanlagen – 40 C.F.R. Teil 60, Unterabschnitt AAAA;
+- c) Glasherstellung – 40 C.F.R. Teil 60, Unterabschnitt CC;
+- d) Dampferzeuger in E-Werken – 40 C.F.R. Teil 60 Unterabschnitte D und Da;
+- e) Anlagen zur Dampferzeugung in Industrie, Gewerbe, Institutionen – 40 C.F.R. Teil 60, Unterabschnitte Db und Dc;
+- f) Kommunale Abfallverbrennungsanlagen – 40 C.F.R. Teil 60, Unterabschnitte E, Ea und Eb;
+- g) Verbrennungsanlagen für Krankenhausabfälle/medizinische Abfälle und infektiöse Abfälle – 40 C.F.R. Teil 60. Unterabschnitt Ec;
+- h) Portland-Zement – 40 C.F.R. Teil 60, Unterabschnitt F;
+- i) Sekundäre Bleischmelzen – 40 C.F.R. Teil 60, Unterabschnitt L;
+- j) Sauerstoffblaskonverter – 40 C.F.R. Teil 60, Unterabschnitt N;
+- k) Sauerstoffblaskonverter und dazugehörige Anlagen (nach dem 20. Januar 1983) – 40 C.F.R. Teil 60, Unterabschnitt Na;
+- l) Primäre Kupferschmelzen – 40 C.F.R. Teil 60, Unterabschnitt P;
+- m) Primäre Zinkschmelzen – 40 C.F.R. Teil 60, Unterabschnitt Q;
+- n) Primäre Bleischmelzen – 40 C.F.R. Teil 60, Unterabschnitt R;
+- o) Eisenlegierungsanlagen – 40 C.F.R. Teil 60, Unterabschnitt Z;
+- p) Andere Einheiten für die Verbrennung fester Abfälle (nach dem 9. Dezember 2004) – 40 C.F.R. Teil 60, Unterabschnitt EEEE;
+- q) Sekundäre Bleischmelzen – 40 C.F.R. Teil 63, Unterabschnitt X;
+- r) Verbrennungsanlagen für gefährliche Abfälle – 40 C.F.R. Teil 63, Unterabschnitt EEE;
+- s) Herstellung von Portland-Zement – 40 C.F.R. Teil 63, Unterabschnitt LLL;
+- t) Primärkupfer – 40 C.F.R. Teil 63, Unterabschnitt QQQ;
+- u) primäres Bleischmelzen – 40 C.F.R. Teil 63, Unterabschnitt TTT;
+- v) Eisen- und Stahlgiessereien – 40 C.F.R. Teil 63, Unterabschnitt EEEEE;
+- w) Integrierte Eisen- und Stahlherstellung – 40 C.F.R. Teil 63, Unterabschnitt FFFFF;
+- x) Elektrostahlwerke – 40 C.F.R. Teil 63, Unterabschnitt YYYYY;
+- y) Eisen- und Stahlgiessereien – 40 C.F.R. Teil 63, Unterabschnitt ZZZZZ;
+- z) Primärkupferschmelzen – diffuse Quellen – 40 C.F.R. Teil 63, Unterabschnitt EEEEEE;
+- aa) Sekundärkupferschmelzen – diffuse Quellen – 40 C.F.R. Teil 63, Unterabschnitt EEEEEE;
+- bb) Primäre Nichteisenmetalle – Diffuse Quellen: Zink, Kadmium und Beryllium – 40 C.F.R. Beryllium GGGGGG;
+- cc) Glasherstellung (diffuse Quellen) – 40 C.F.R. Teil 63, Unterabschnitt SSSSSS;
+- dd) Schmelzen sekundäre Nichteisenmetalle (diffuse Quellen) – 40 C.F.R. Teil 63, Unterabschnitt TTTTTT;
+- ee) Herstellung von Eisenlegierungen (diffuse Quellen) – 40 C.F.R. Teil 63, Unterabschnitt YYYYYY;
+- ff) Schmelzen Aluminium-, Kupfer- und Nichteisenmetalle (diffuse Quellen) – 40 C.F.R. Teil 63, Unterabschnitt ZZZZZZ;
+- gg) Leistungsnormen für Kohleaufbereitungs- und -verarbeitungsanlagen – 40 C.F.R. Teil 60, Unterabschnitt Y;
+- hh) Erhitzer für Industrie, Gewerbe, Institutionen und Prozesse – 40 C.F.R. Teil 63, Unterabschnitt DDDDD;
+- ii) Kessel für Industrie, Gewerbe und Institutionen (diffuse Quellen) – 40 C.F.R. Teil 63, Unterabschnitt JJJJJJ;
+- jj) Quecksilberzell-Chloralkalianlagen – 40 C.F.R. Teil 63, Unterabschnitt IIIII;
+- kk) Leistungsnormen für gewerbliche und industrielle Einheiten zur Verbrennung fester Abfälle, mit deren Bau nach dem 30. November 1999 bzw. mit deren Umbau oder Neubau am oder nach dem 1. Juni 2001 begonnen wurde – 40 C.F.R. Teil 60, Unterabschnitt CCCC.»
 
 Anhang VI
 
 # Produktkontrollmassnahmen
 
-1. Sofern in diesem Anhang nichts anderes festgelegt ist und spätestens bis zum Ablauf von sechs Monaten nach dem Zeitpunkt des Inkrafttretens dieses Protokolls darf der Bleigehalt von Ottokraftstoff, der für Strassenfahrzeuge verkauft wird, 0,013 g/l nicht überschreiten. Vertragsparteien, die unverbleiten Ottokraftstoff mit einem Bleigehalt unter 0,013 g/l verkaufen, bemühen sich, diesen Wert zu halten oder zu senken.
+1. Spätestens am Tag des Inkrafttretens bis zum Ablauf dieses Protokolls für eine Vertragspartei darf der Bleigehalt von Ottokraftstoff, der für Strassenfahrzeuge verkauft wird, 0,013 g/l nicht überschreiten. Vertragsparteien, die unverbleiten Ottokraftstoff mit einem Bleigehalt unter 0,013 g/l verkaufen, bemühen sich, diesen Wert zu halten oder zu senken.
 
 2. Jede Vertragspartei ist bestrebt zu gewährleisten, dass sich aus der Umstellung auf Kraftstoffe mit einem Bleigehalt gemäss Absatz 1 eine Verringerung der gefährlichen Auswirkungen auf die menschliche Gesundheit und die Umwelt insgesamt ergibt.
 
-3. Gelangt ein Staat zu der Auffassung, dass für ihn die Begrenzung des Bleigehalts von auf dem Markt befindlichen Ottokraftstoff gemäss Absatz 1 schwerwiegende sozioökonomische oder technische Probleme zur Folge hätte bzw. unter anderem auf Grund seiner klimatischen Situation insgesamt keine Vorteile für Umwelt und Gesundheit mit sich bringen würde, so kann er den in dem genannten Absatz angegebenen Zeitraum auf maximal 10 Jahre verlängern und darf währenddessen Ottokraftstoff mit einem Bleigehalt von höchstens 0,15 g/l verkaufen. In einem solchen Fall gibt der Staat in einer zusammen mit seiner Ratifikations‑, Annahme‑, Genehmigungs‑ und Beitrittsurkunde zu hinterlegenden Erklärung an, dass er beabsichtigt, den Zeitraum zu verlängern, und legt dem Exekutivorgan schriftlich eine entsprechende Begründung vor.
+3. …
 
-4. Eine Vertragspartei ist berechtigt, kleine Mengen, d. h. bis zu 0,5 % ihres Gesamtabsatzes an Ottokraftstoff, von verbleitem Ottokraftstoff mit einem Bleigehalt von höchstens 0,15 g/l für alte Strassenfahrzeuge zu verkaufen.
+4. Unbeschadet von Nummer 1 ist eine Vertragspartei berechtigt, kleine Mengen, d. h. bis zu 0,5 % ihres Gesamtabsatzes an Ottokraftstoff, von verbleitem Ottokraftstoff mit einem Bleigehalt von höchstens 0,15 g/l für alte Strassenfahrzeuge zu verkaufen.
 
-5. Jede Vertragspartei erreicht bis spätestens fünf Jahre bzw. zehn Jahre im Falle von Ländern im Übergang zur Marktwirtschaft, die in einer mit ihrer Ratifikations‑, Annahme‑, Genehmigungs‑ und Beitrittsurkunde zu hinterlegenden Erklärung ihre Absicht zur Übernahme eines Zehnjahreszeitraums bekunden, nach dem Datum des Inkrafttretens dieses Protokolls Konzentrationen, die folgende Werte nicht überschreiten:
+5. Jede Vertragspartei erreicht spätestens am Tag des Inkrafttretens dieses Protokolls für die Vertragspartei Konzentrationen, die die folgenden Werte nicht überschreiten:
 
 - a) 0,05 Masseprozent Quecksilber in Alkali-Mangan-Batterien, die zur längeren Verwendung unter extremen Bedingungen (z. B. Temperatur unter 0°C oder über 50°C, Erschütterungen) vorgesehen sind, und
 - b) 0,025 Masseprozent Quecksilber in allen anderen Alkali-Mangan-Batterien.
@@ -485,17 +627,17 @@ Geltungsbereich am 10. Mai 2017
 | Liechtenstein* | 23. Dezember | 2003 | 22. März | 2004 |
 | Litauen | 28. Oktober | 2004 | 26. Januar | 2005 |
 | Luxemburg* | 1. Mai | 2000 | 29. Dezember | 2003 |
-| Mazedonien | 1. November | 2010 B | 30. Januar | 2011 |
 | Moldau | 1. Oktober | 2002 | 29. Dezember | 2003 |
 | Monaco* | 13. November | 2003 B | 11. Februar | 2004 |
 | Montenegro | 30. Dezember | 2011 B | 29. März | 2012 |
 | Niederlande* <sup>a</sup> | 23. Juni | 2000 | 29. Dezember | 2003 |
+| Nordmazedonien | 1. November | 2010 B | 30. Januar | 2011 |
 | Norwegen* | 16. Dezember | 1999 | 29. Dezember | 2003 |
 | Österreich* | 17. Dezember | 2003 | 16. März | 2004 |
 | Portugal | 4. Mai | 2017 | 2. August | 2017 |
 | Rumänien* | 5. September | 2003 | 29. Dezember | 2003 |
 | Schweden | 19. Januar | 2000 | 29. Dezember | 2003 |
-| Schweiz | 14. November | 2000 | 29. Dezember | 2003 |
+| Schweiz* | 14. November | 2000 | 29. Dezember | 2003 |
 | Serbien<sup>*</sup> | 26. März | 2012 B | 24. Juni | 2012 |
 | Slowakei* | 30. Dezember | 2002 | 29. Dezember | 2003 |
 | Slowenien | 9. Februar | 2004 | 9. Mai | 2004 |
@@ -506,12 +648,45 @@ Geltungsbereich am 10. Mai 2017
 | Vereinigtes Königreich | 6. Juli | 2005 | 4. Oktober | 2005 |
 | Zypern | 2. September | 2004 | 1. Dezember | 2004 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: AS 2004 1189
-[^3]: SR 0.814.32
-[^4]: SR 0.120
-[^5]: SR 0.814.32
-[^6]: SR 0.814.322
+# Erklärung
+
+## Schweiz
+
+Die Schweiz hat gestützt auf Artikel 13 Absatz 3 des Protokolls bei der Annahme folgende Erklärung angebracht:
+
+Gemäss Artikel 15 Absatz 3 des Protokolls in seiner geänderten Fassung erklärt die Schweiz, dass sie hinsichtlich der Änderung der Anhänge II, IV, V und VI nicht an das in Artikel 13 Absatz 5<sup>ter</sup> festgelegte Verfahren gebunden sein will.
+
+[^1]: AS 2004 1189
+[^2]: SR 0.814.32
+[^3]: SR 0.120
+[^4]: SR 0.814.32
+[^5]: SR 0.814.322
+[^6]: Bereinigt gemäss Anhang Ziff. 1 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^7]: Eingefügt durch Anhang Ziff. 2 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^8]: Bereinigt gemäss Anhang Ziff. 3 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^9]: Bereinigt gemäss Anhang Ziff. 4 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^10]: Bereinigt gemäss Anhang Ziff. 5 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^11]: Eingefügt durch Anhang Ziff. 6 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^12]: Eingefügt durch Anhang Ziff. 6 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^13]: Bereinigt gemäss Anhang Ziff. 7 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^14]: Eingefügt durch Anhang Ziff. 8 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^15]: Eingefügt durch Anhang Ziff. 9 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^16]: Bereinigt gemäss Anhang Ziff. 10 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^17]: Fassung gemäss Anhang Ziff. 11 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^18]: Eingefügt durch Anhang Ziff. 12 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^19]: Eingefügt durch Anhang Ziff. 12 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^20]: Bereinigt gemäss Anhang Ziff. 13 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^21]: Bereinigt gemäss Anhang Ziff. 14 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^22]: Bereinigt gemäss Anhang Ziff. 15 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^23]: Bereinigt gemäss Anhang Ziff. 16 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^24]: Bereinigt gemäss Anhang Ziff. 17 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^25]: Bereinigt gemäss Anhang Ziff. 18 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^26]: Eingefügt durch Anhang Ziff. 19 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^27]: Eingefügt durch Anhang Ziff. 19 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^28]: Eingefügt durch Anhang Ziff. 20 des Beschlusses 2012/5 vom 13. Dez. 2012, von der BVers genehmigt am 16. Juni 2017 und in Kraft getreten für die Schweiz am 8. Febr. 2022 (AS 2021 876, 875; BBl 2016 8285).
+[^29]: Die Feuerungswärmeleistung der Feuerungsanlage wird als die Summe der Wärmeleistungen aller Einheiten berechnet, die an einen gemeinsamen Schornstein angeschlossen sind. Einzelne Anlagen unter 15 MWth bleiben bei der Berechnung der Gesamtfeuerungswärmeleistung unberücksichtigt.
+[^30]: Insbesondere gelten die EGW nicht für: – Anlagen, die als einzige Brennstoffquelle Biomasse und Torf verwenden ; – Anlagen, in denen die Verbrennungsprodukte unmittelbar zum Erwärmen, zum Trocknen oder zu einer anderweitigen Behandlung von Gegenständen oder Materialien verwendet werden; – Nachverbrennungsanlagen, die dafür ausgelegt sind, die Abgase durch Verbrennung zu reinigen, und die nicht als unabhängige Feuerungsanlagen betrieben werden; – Anlagen zum Regenerieren von Katalysatoren für katalytisches Cracken; – Anlagen für die Umwandlung von Schwefelwasserstoff in Schwefel; – in der chemischen Industrie verwendete Reaktoren; – Koksofenunterfeuerung; – Winderhitzer (Cowper); – Ablaugekessel in Anlagen für die Zellstofferzeugung; – Abfallverbrennungsöfen; und – Anlagen, die von Diesel-, Benzin- oder Gasmotoren oder von Gasturbinen angetrieben werden, unabhängig vom verwendeten Brennstoff.
+[^31]: 1 Mg = 1 Tonne.
