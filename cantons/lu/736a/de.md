@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2021-12-14"
-source: "https://www.lexfind.ch/tolv/211234/de"
+version: "2022-02-08"
+source: "https://www.lexfind.ch/tolv/213748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 14. Dezember 2021)
+vom 4. Juli 2017 (Stand 8. Februar 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -92,6 +92,7 @@ Hochdorf *
 Nebikon *
 Buchrain *
 Römerswil *
+Ettiswil *
 
 4. März 2018
 9. März 2018
@@ -106,6 +107,7 @@ Römerswil *
 24. August 2020
 13. Juni 2021
 13. Juni 2021
+12. Oktober 2021
 
 3. Juli 2018
 19. März 2019
@@ -120,6 +122,7 @@ Römerswil *
 10. September 2021
 14. Dezember 2021
 14. Dezember 2021
+8. Februar 2022
 
 Nr. 736a
 
@@ -166,6 +169,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Buchrain"
 Ziff. 1 Abs. 1, Tabelle,
 "Römerswil"
+Ziff. 1 Abs. 1, Tabelle,
+"Ettiswil"
 
 21.11.2017
 
@@ -280,6 +285,14 @@ G 2021-091
 eingefügt
 
 G 2021-091
+
+08.02.2022
+
+08.02.2022
+
+eingefügt
+
+G 2022-010
 
 4
 
@@ -404,6 +417,14 @@ G 2021-091
 
 14.12.2021
 
+eingefügt
+
+G 2021-091
+
+08.02.2022
+
+08.02.2022
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -432,6 +453,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Buchrain"
 Ziff. 1 Abs. 1, Tabelle,
 "Römerswil"
+Ziff. 1 Abs. 1, Tabelle,
+"Ettiswil"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -439,4 +462,4 @@ G 2017-103
 
 eingefügt
 
-G 2021-091
+G 2022-010
