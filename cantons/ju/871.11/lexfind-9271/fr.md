@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "871.11"
 title: "Ordonnance sur la protection contre les incendies et les dangers naturels et sur le ramonage"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193569/fr"
+version: "2022-02-08"
+source: "https://www.lexfind.ch/tolv/214648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9271"
 format: "pdf"
 ---
@@ -55,12 +55,11 @@ a) si toutes les installations thermiques sont entretenues conformément aux
 prescriptions;
 b) si les matières combustibles sont entreposées à une distance suffisante
 des installations thermiques;
-
+c) si les cages d'escalier et toutes les voies d'évacuation ne sont pas
+encombrées;
 1
 
 871.11
-c) si les cages d'escalier et toutes les voies d'évacuation ne sont pas
-encombrées;
 d) si les installations et engins d'extinction exigés sont en état de fonctionner;
 e) si les carburants ou d'autres matières facilement inflammables sont
 entreposés conformément aux prescriptions;
@@ -321,17 +320,17 @@ seul déterminant pour le calcul de la taxe.
 3 La taxe de base, la taxe par objet, la taxe selon le temps effectif ainsi que le
 
 salaire horaire sont mentionnés dans l'annexe 3.
-
-6
-
-871.11
-
 Taxe de base
 
 Art. 26 1 La taxe de base englobe tous les frais découlant notamment du
 déplacement jusqu'au lieu de travail, de l'avis de nettoyage, de la préparation
 du travail, de l'équipement utilisé, de l'élimination des déchets ainsi que du
 travail administratif et de rétablissement.
+
+6
+
+871.11
+
 2
 
 Le temps de travail permettant de déterminer la taxe de base est fixé
@@ -372,7 +371,7 @@ ramoneur tient à la disposition des intéressés un exemplaire du tarif
 officiel.
 4 Le ramoneur qui présente une facture exagérée est passible des sanctions
 
-prévues à l'article 9 ci-dessus.
+prévues à l'article 10.10)
 Indemnités
 spéciales selon
 les conventions
@@ -384,10 +383,6 @@ de travailler à l'intérieur des chaudières, fixées par une convention collec
 de travail, peuvent être comptées en plus. Toutefois, elles n'entraînent aucune
 majoration de la taxe de base.
 
-7
-
-871.11
-
 Nettoyage
 chimique
 
@@ -395,6 +390,11 @@ chimique
 Art. 32
 consentement du propriétaire ou du locataire et moyennant communication de
 son coût prévisible.
+
+7
+
+871.11
+
 2 Dans des cas particuliers, un nettoyage chimique peut toutefois être ordonné
 
 par l'autorité compétente. La taxe selon le temps effectif est applicable.
@@ -485,16 +485,6 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider
 Le chancelier : Sigismond Jacquod
-
-1)
-2)
-3)
-4)
-
-RSJU 871.1
-RSJU 173.31
-RSJU 173.11
-RSJU 175.1
 
 9
 
@@ -684,91 +674,44 @@ Répertoire "Autres dispositions"
 AEAI
 
 40-15fr
+
 10
 
 871.11
 
-II. Protection contre les dangers naturels
+II.10) Protection contre les dangers naturels
 1. Actions sur les structures porteuses
 22
 
-L'ensemble des normes sur les structures
-porteuses
+L'ensemble des normes sur les structures porteuses
 
 SIA
 
 Normes 260
-à 269
-
-23
-
-Sécurité des ouvrages et des installations
-
-SIA
-
-Norme 465
-
-24
-
-Conservation des ouvrages
-
-SIA
-
-Norme 469
-
-25
-
-Vérification de la
-bâtiments existants
-
-SIA
-
-Norme 2018
-
-sécurité
-
-parasismique
-
-des
+à 269/8
 
 2. Autres recommandations
-26
-
-Recommandations "Protection des objets contre les
-dangers naturels gravitationnels"
-
-AEAI
-
-27
-
-Recommandations "Protection des objets contre les
-dangers naturels météorologiques"
-
-AEAI
-
-28
+23
 
 Répertoire suisse de la protection contre la grêle
 
-AEAI
-
-29
+24
 
 Evacuation des eaux des biens-fonds
 
+AEAI
 SN 592000
 
-3. Normes relatives aux produits de
-constructions
-30
+3. Normes relatives aux produits de constructions
+25
 
-Façades
+Façades rideaux
 
 SIA
 
 Norme 329
 
-31
+26
 
 Fenêtres et portes-fenêtres
 
@@ -776,15 +719,15 @@ SIA
 
 Norme 331
 
-32
+27
 
-Protection contre le soleil et les intempéries
+Protection des baies contre le soleil et les intempéries
 
 SIA
 
 Norme 342
 
-33
+28
 
 Portes
 
@@ -792,7 +735,7 @@ SIA
 
 Norme 343
 
-34
+29
 
 L'étanchéité des bâtiments
 
@@ -803,7 +746,7 @@ Norme 271
 AEAI : Association des établissements cantonaux d'assurance incendie
 SIA : Société suisse des ingénieurs et des architectes
 Les normes, directives et recommandations de l'AEAI peuvent être consultées sur le
-site http://bsvonline.vkf.ch ou auprès de l'ECA Jura.
+site http://bsvonline.ch ou auprès de l'ECA Jura.
 
 11
 
@@ -812,15 +755,11 @@ site http://bsvonline.vkf.ch ou auprès de l'ECA Jura.
 Annexe 2
 Installations thermiques soumises au ramonage et
 fréquences de nettoyage
-
-Les fréquences de nettoyage des installations thermiques sont fixées
-conformément à la "Recommandation concernant les délais de contrôle et de
-nettoyage des installations de chauffage" (Edition 2002)5), édictée par
-l'Association des établissements cantonaux d'assurance incendie (AEAI).
-Elle se fonde sur un fonctionnement non perturbé de l'installation de
-chauffage, avec un temps d'exploitation normal. En cas d'encrassement
-supérieur ou inférieur à la normale, il faut, d'entente avec le propriétaire ou
-l'exploitant de l'immeuble, s'écarter des intervalles de nettoyage usuels.
+Les fréquences de nettoyage des installations thermiques se fondent sur un
+fonctionnement non perturbé de l'installation de chauffage, avec un temps
+d'exploitation normal. En cas d'encrassement supérieur ou inférieur à la
+normale, il faut, d'entente avec le propriétaire ou l'exploitant de l'immeuble,
+s'écarter des intervalles de nettoyage usuels.10)
 Installations thermiques soumises au ramonage
 
 Fréquences
@@ -903,10 +842,10 @@ Installations avec brûleur à air pulsé > 70 kW
 Installations avec brûleur atmosphérique
 
 1 fois tous les 2 ans
+
 12
 
 871.11
-
 4.
 
 Installations de chauffage à plusieurs
@@ -941,7 +880,6 @@ de l'exploitation.
 Annexe 3
 Taxe de base, taxes par objet, taxe selon le temps effectif et
 salaire horaire
-
 I. Taxe de base
 La taxe de base correspond à dix-sept minutes selon le salaire horaire du
 maître ramoneur.
@@ -1048,15 +986,15 @@ Jusqu'à
 
 190
 
-14
-
-871.11
 450.1
 
 - 500
 
 200
 
+14
+
+871.11
 500.1
 
 - 600
@@ -1172,13 +1110,14 @@ Majoration pour chaque trou supplémentaire
 
 4
 
+Majoration pour chauffe-eau et bouilleur intégrés
+
+4
+
 15
 
 871.11
-Majoration pour chauffe-eau et bouilleur intégrés
 5.
-
-4
 
 Cuisinières à plaques
 
@@ -1268,16 +1207,15 @@ pénétrer pour procéder au nettoyage
 
 temps effectif
 
-16
-
-871.11
-
 8.3
-
-Brûlage
 
 temps effectif
 
+Brûlage
+
+16
+
+871.11
 8.4
 
 Tuyaux de raccordement excédant 1 m (pour les installations
@@ -1355,37 +1293,28 @@ Le présent salaire horaire est arrêté à l'indice des prix à la consommation
 Le Département indexe, par voie d'arrêté, le salaire horaire en fonction de
 l'indice des prix à la consommation chaque fois que celui-ci a varié de 3 %
 depuis la dernière adaptation.
+
 17
 
 871.11
 
 1)
-2)
-3)
-4)
-5)
-
-6)
-
-7)
-
-8)
-
-9)
 
 RSJU 871.1
 RSJU 173.31
-RSJU 173.11
-RSJU 175.1
-Cette recommandation peut être consultée ou commandée auprès de l'ECA Jura, à
+3) RSJU 173.11
+4) RSJU 175.1
+5) Cette recommandation peut être consultée ou commandée auprès de l'ECA Jura, à
 Saignelégier
-Nouvelle teneur selon le ch. XXIV de l'ordonnance du 29 mai 2012 modifiant les actes
+6) Nouvelle teneur selon le ch. XXIV de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
-Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 6 novembre 2012, en
+7) Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 6 novembre 2012, en
 vigueur depuis le 1er janvier 2013
-Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2012, en vigueur depuis le
+8) Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2012, en vigueur depuis le
 1er janvier 2013. Nouvelle teneur selon le ch. I de l'ordonnance du 8 décembre 2020, en
 vigueur depuis le 1er janvier 2021
-Nouvelle teneur selon le ch. I de l'ordonnance du 24 février 2015
+9) Nouvelle teneur selon le ch. I de l'ordonnance du 24 février 2015
+10) Nouvelle teneur selon le ch. I de l'ordonnance du 8 février 2022
+2)
 
 18
