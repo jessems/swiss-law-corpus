@@ -4,8 +4,8 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convention de Vienne du 24 avril 1963 sur les relations consulaires"
 lang: "fr"
-version: "2016-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20160616/fr/xml/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20160616-fr-xml-1.xml"
+version: "2022-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20220208/fr/xml/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20220208-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Convention de Vienne<br>sur les relations consulaires
 
-Conclue à Vienne le 24 avril 1963
+Conclue à Vienne le 24 avril 1963<br>Approuvée par l’Assemblée fédérale le 18 décembre 1964[^1]<br>Instrument de ratification déposé par la Suisse le 3 mai 1965<br>Entrée en vigueur pour la Suisse le 19 mars 1967
 
-Approuvée par l’Assemblée fédérale le 18 décembre 1964[^1]
-
-Instrument de ratification déposé par la Suisse le 3 mai 1965
-
-Entrée en vigueur pour la Suisse le 19 mars 1967
-
-(Etat le 16 juin 2016)
+(État le 8 février 2022)
 
 Les Etats parties à la présente Convention,
 
@@ -675,9 +669,9 @@ Fait à Vienne, le vingt‑quatre avril mil neuf cent soixante‑trois.
 
 (Suivent les signatures)
 
-Champ d’application le 16 juin 2016
+Champ d’application le 8 février 2022
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 21 août | 1989 A | 20 septembre | 1989 |
 | Albanie | 4 octobre | 1991 A | 3 novembre | 1991 |
@@ -732,6 +726,7 @@ Champ d’application le 16 juin 2016
 | Erythrée | 14 janvier | 1997 A | 13 février | 1997 |
 | Espagne | 3 février | 1970 A | 5 mars | 1970 |
 | Estonie | 21 octobre | 1991 A | 20 novembre | 1991 |
+| Eswatini | 8 mars | 2019 A | 7 avril | 2019 |
 | Etats-Unis* ** | 24 novembre | 1969 | 24 décembre | 1969 |
 | Fidji* | 28 avril | 1972 A | 28 mai | 1972 |
 | Finlande* ** | 2 juillet | 1980 | 1<sup>er</sup> août | 1980 |
@@ -773,7 +768,7 @@ Champ d’application le 16 juin 2016
 | Liechtenstein | 18 mai | 1966 | 19 mars | 1967 |
 | Lituanie | 15 janvier | 1992 A | 14 février | 1992 |
 | Luxembourg | 8 mars | 1972 | 7 avril | 1972 |
-| Macédoine | 18 août | 1993 S | 17 novembre | 1991 |
+| Macédoine du Nord | 18 août | 1993 S | 17 novembre | 1991 |
 | Madagascar | 17 février | 1967 A | 19 mars | 1967 |
 | Malaisie | 1<sup>er</sup> octobre | 1991 A | 31 octobre | 1991 |
 | Malawi | 29 avril | 1980 A | 29 mai | 1980 |
@@ -781,7 +776,7 @@ Champ d’application le 16 juin 2016
 | Mali | 28 mars | 1968 A | 27 avril | 1968 |
 | Malte* | 10 décembre | 1997 A | 9 janvier | 1998 |
 | Maroc* | 23 février | 1977 A | 25 mars | 1977 |
-| Marshall, Iles | 9 août | 1991 A | 8 septembre | 1991 |
+| Marshall, Îles | 9 août | 1991 A | 8 septembre | 1991 |
 | Maurice | 13 mai | 1970 A | 12 juin | 1970 |
 | Mauritanie | 21 juillet | 2000 A | 20 août | 2000 |
 | Mexique* | 16 juin | 1965 | 19 mars | 1967 |
@@ -801,6 +796,7 @@ Champ d’application le 16 juin 2016
 | Norvège* | 13 février | 1980 | 14 mars | 1980 |
 | Nouvelle-Zélande <sup>a</sup> | 10 septembre | 1974 A | 10 octobre | 1974 |
 | Oman | 31 mai | 1974 A | 30 juin | 1974 |
+| Ouganda | 10 novembre | 2021 A | 10 décembre | 2021 |
 | Ouzbékistan | 2 mars | 1992 A | 1<sup>er</sup> avril | 1992 |
 | Pakistan | 14 avril | 1969 A | 14 mai | 1969 |
 | Palestine | 2 avril | 2014 A | 2 mai | 2014 |
@@ -808,7 +804,6 @@ Champ d’application le 16 juin 2016
 | Papouasie-Nouvelle-Guinée | 4 décembre | 1975 S | 16 septembre | 1975 |
 | Paraguay | 23 décembre | 1969 A | 22 janvier | 1970 |
 | Pays-Bas* ** <sup>b</sup> | 17 décembre | 1985 A | 16 janvier | 1986 |
-| Antilles néerlandaises | 17 février | 1985 A | 16 janvier | 1986 |
 | Aruba | 17 décembre | 1985 A | 16 janvier | 1986 |
 | Curaçao | 17 décembre | 1985 A | 16 janvier | 1986 |
 | Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 17 décembre | 1985 A | 16 janvier | 1986 |
@@ -822,15 +817,13 @@ Champ d’application le 16 juin 2016
 | République tchèque* | 22 février | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 24 février | 1972 A | 25 mars | 1972 |
 | Royaume-Uni* | 9 mai | 1972 | 8 juin | 1972 |
-| Anguilla | 9 mai | 1972 | 8 juin | 1972 |
-| Saint-Christophe-et-Nevis (Saint‑Kitts et Nevis) | 9 mai | 1972 | 8 juin | 1972 |
-| Territoires sous la souveraineté territoriale du Royaume-Uni | 9 mai | 1972 | 8 juin | 1972 |
 | Russie | 15 mars | 1989 A | 14 avril | 1989 |
 | Rwanda | 31 mai | 1974 A | 30 juin | 1974 |
 | Saint-Kitts-et-Nevis | 6 juillet | 2010 A | 5 août | 2010 |
 | Saint-Siège | 8 octobre | 1970 | 7 novembre | 1970 |
 | [tab]Saint-Vincent-et-les Grenadines | 27 avril | 1999 S | 27 octobre | 1979 |
 | Sainte-Lucie | 27 août | 1986 S | 22 février | 1979 |
+| Salomon, Îles | 3 juin | 2021 A | 3 juillet | 2021 |
 | Samoa | 26 octobre | 1987 A | 25 novembre | 1987 |
 | Sao Tomé-et-Principe | 3 mai | 1983 A | 2 juin | 1983 |
 | Sénégal | 29 avril | 1966 A | 19 mars | 1967 |
@@ -866,9 +859,7 @@ Champ d’application le 16 juin 2016
 | Yémen* | 10 avril | 1986 A | 10 mai | 1986 |
 | Zambie | 18 mai | 2016 A | 17 juin | 2016 |
 | Zimbabwe | 13 mai | 1991 A | 12 juin | 1991 |
-| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>La Conv. ne s’applique pas aux Tokelau |  |  |  |  |
-| <sup>b</sup>Pour le Royaume en Europe |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.<sup>**</sup> Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Conv. ne s’applique pas aux Tokelau<sup>b</sup> Pour le Royaume en Europe |  |  |  |  |
 
 [^1]: RO 1968 925
 [^2]: RS 0.120

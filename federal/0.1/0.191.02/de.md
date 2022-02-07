@@ -4,20 +4,22 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen"
 lang: "de"
-version: "2016-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20160616/de/xml/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20160616-de-xml-1.xml"
+version: "2022-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20220208/de/xml/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20220208-de-xml-7.xml"
 format: "akn"
 ---
 
 0.191.02
 
-Übersetzung*[^1]*
+<sup></sup>AS **1968** 887; BBl **1964** II 457
+
+Übersetzung
 
 Wiener Übereinkommen <br>über konsularische Beziehungen
 
-Abgeschlossen in Wien am 24. April 1963 <br>Von der Bundesversammlung genehmigt am 18. Dezember 1964[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965 <br>In Kraft getreten für die Schweiz am 19. März 1967
+Abgeschlossen in Wien am 24. April 1963 <br>Von der Bundesversammlung genehmigt am 18. Dezember 1964[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965 <br>In Kraft getreten für die Schweiz am 19. März 1967
 
-(Stand am 16. Juni 2016)
+(Stand am 8. Februar 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -25,7 +27,7 @@ eingedenk dessen, dass zwischen den Völkern von alters her konsularische Bezieh
 
 in Anbetracht der in der Satzung der Vereinten Nationen verkündeten Ziele und Grundsätze in Bezug auf die souveräne Gleichheit der Staaten, die Wahrung des Weltfriedens und der internationalen Sicherheit sowie auf die Förderung freundschaftlicher Beziehungen zwischen den Nationen,
 
-in der Erwägung, dass die Konferenz der Vereinten Nationen über die diplomatischen Beziehungen und Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen[^3] angenommen hat, das am 18. April 1961 zur Unterzeichnung aufgelegt worden ist,
+in der Erwägung, dass die Konferenz der Vereinten Nationen über die diplomatischen Beziehungen und Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen angenommen hat, das am 18. April 1961[^2] zur Unterzeichnung aufgelegt worden ist,
 
 überzeugt, dass ein internationales Übereinkommen über konsularische Beziehungen, Vorrechte und Immunitäten ebenfalls geeignet ist, ungeachtet der unterschiedlichen Verfassungs- und Sozialordnungen der Nationen zur Entwicklung freundschaftlicher Beziehungen zwischen ihnen beizutragen,
 
@@ -101,7 +103,7 @@ Die konsularischen Aufgaben bestehen darin,
 - l. den unter Buchstabe k genannten Schiffen und Luftfahrzeugen sowie ihren Besatzungen Hilfe zu leisten, Erklärungen über die Reise dieser Schiffe entgegenzunehmen, Schiffspapiere zu prüfen und zu visieren, unbeschadet der Befugnisse der Behörden des Empfangsstaats Erhebungen über Vorfälle während der Reise durchzuführen und, soweit dies nach den Gesetzen und sonstigen Rechtsvorschriften des Entsendestaats zulässig ist, Streitigkeiten jeder Art zwischen Kapitän, Offizieren und Mannschaften beizulegen;
 - m. alle anderen dem konsularischen Posten vom Entsendestaat zugewiesenen Aufgaben wahrzunehmen, die nicht durch Gesetze und sonstige Rechtsvorschriften des Empfangsstaats verboten sind oder gegen die der Empfangsstaat keinen Einspruch erhebt oder die in den zwischen dem Entsendestaat und dem Empfangsstaat in Kraft befindlichen internationalen Übereinkünften erwähnt sind.
 
-###### Art. 6 Wahrnehmung konsularischer Aufgaben ausserhalb <br>des Konsularbezirks
+###### Art. 6 Wahrnehmung konsularischer Aufgaben ausserhalb des Konsularbezirks
 
 Unter besonderen Umständen kann ein Konsularbeamter mit Zustimmung des Empfangsstaats seine Aufgaben auch ausserhalb seines Konsularbezirks wahrnehmen.
 
@@ -156,7 +158,7 @@ Bis zur Erteilung des Exequaturs kann der Chef eines konsularischen Postens zur 
 
 Sobald der Chef eines konsularischen Postens – wenn auch nur vorläufig – zur Wahrnehmung seiner Aufgaben zugelassen ist, hat der Empfangsstaat sofort die zuständigen Behörden des Konsularbezirks zu unterrichten. Er hat ferner dafür zu sorgen, dass die erforderlichen Massnahmen getroffen werden, damit der Chef des konsularischen Postens seine dienstlichen Obliegenheiten wahrnehmen und die in diesem Übereinkommen vorgesehene Behandlung geniessen kann.
 
-###### Art. 15 Vorübergehende Wahrnehmung der Aufgaben des Chefs <br>eines konsularischen Postens
+###### Art. 15 Vorübergehende Wahrnehmung der Aufgaben des Chefs eines konsularischen Postens
 
 <sup>1.</sup> Ist der Chef eines konsularischen Postens ausserstande, seine Aufgaben wahrzunehmen, oder ist sein Posten unbesetzt, so kann ein Verweser vorübergehend als Chef des konsularischen Postens tätig sein.
 
@@ -186,7 +188,7 @@ Sobald der Chef eines konsularischen Postens – wenn auch nur vorläufig – zu
 
 <sup>2.</sup> Ein Konsularbeamter kann nach einer Notifikation an den Empfangsstaat den Entsendestaat bei jeder zwischenstaatlichen Organisation vertreten. Handelt er in dieser Eigenschaft, so hat er Anspruch auf alle Vorrechte und Immunitäten, die einem Vertreter bei einer zwischenstaatlichen Organisation auf Grund des Völkergewohnheitsrechts oder internationaler Übereinkünfte zustehen; soweit er jedoch konsularische Aufgaben wahrnimmt, hat er keinen Anspruch auf eine weitergehende Immunität von der Gerichtsbarkeit, als einem Konsularbeamten auf Grund dieses Übereinkommens zusteht.
 
-###### Art. 18 Ernennung derselben Person zum Konsularbeamten durch zwei <br>oder mehrere Staaten
+###### Art. 18 Ernennung derselben Person zum Konsularbeamten durch zwei oder mehrere Staaten
 
 Zwei oder mehrere Staaten können mit Zustimmung des Empfangsstaats dieselbe Person zum Konsularbeamten in diesem Staat ernennen.
 
@@ -226,7 +228,7 @@ Die Rangfolge der Konsularbeamten eines konsularischen Postens und jede Änderun
 
 <sup>4.</sup> In den Ziffern 1 und 3 genannten Fällen ist der Empfangsstaat nicht verpflichtet, dem Entsendestaat die Gründe für seine Entscheidung mitzuteilen.
 
-###### Art. 24 Notifizierung der Ernennungen, Ankünfte und Abreisen <br>an den Empfangsstaat
+###### Art. 24 Notifizierung der Ernennungen, Ankünfte und Abreisen an den Empfangsstaat
 
 <sup>1.</sup>
 
@@ -239,9 +241,9 @@ Dem Ministerium für Auswärtige Angelegenheiten des Empfangsstaats oder der von
 
 <sup>2.</sup> Die Ankunft und die endgültige Abreise sind nach Möglichkeit im Voraus zu notifizieren.
 
-# Abschnitt II. Beendigung der konsularischen Tätigkeit
+## Abschnitt II. Beendigung der konsularischen Tätigkeit
 
-###### Art. 25 Beendigung der dienstlichen Tätigkeit eines Mitglieds eines<br>konsularischen Postens
+###### Art. 25 Beendigung der dienstlichen Tätigkeit eines Mitglieds eines konsularischen Postens
 
 Die dienstliche Tätigkeit eines Mitglieds eines konsularischen Postens wird unter anderem dadurch beendet,
 
@@ -253,7 +255,7 @@ Die dienstliche Tätigkeit eines Mitglieds eines konsularischen Postens wird unt
 
 Der Empfangsstaat gewährt, auch im Fall eines bewaffneten Konflikts, den Mitgliedern des konsularischen Postens und den Mitgliedern des Privatpersonals, die nicht seine Staatsangehörigen sind, sowie den mit ihnen im gemeinsamen Haushalt lebenden Familienmitgliedern, ungeachtet ihrer Staatsangehörigkeit, die Zeit und die Erleichterungen, die erforderlich sind, damit sie ihre Abreise vorbereiten und sein Hoheitsgebiet so bald wie möglich nach Beendigung ihrer dienstlichen Tätigkeit verlassen können. Insbesondere stellt er ihnen im Bedarfsfall die benötigten Beförderungsmittel für sie selbst und ihre Vermögensgegenstände mit Ausnahme derjenigen zur Verfügung, die im Empfangsstaat erworben worden sind und deren Ausfuhr im Zeitpunkt der Abreise verboten ist.
 
-###### Art. 27 Schutz der konsularischen Räumlichkeiten und Archive <br>sowie der Interessen des Entsendestaats <br>unter aussergewöhnlichen Umständen
+###### Art. 27 Schutz der konsularischen Räumlichkeiten und Archive sowie der Interessen des Entsendestaats unter aussergewöhnlichen Umständen
 
 <sup>1.</sup> Werden die konsularischen Beziehungen zwischen zwei Staaten abgebrochen,
 
@@ -359,7 +361,7 @@ Bei der Wahrnehmung ihrer Aufgaben können sich die Konsularbeamten
 
 <sup>2.</sup> Die vereinnahmten Beträge der in Ziffer 1 genannten Gebühren und Kosten und die hierüber ausgestellten Quittungen sind im Empfangsstaat von allen Steuern und sonstigen Abgaben befreit.
 
-# Abschnitt II. Erleichterungen, Vorrechte und Immunitäten für <br>Berufs-Konsularbeamte und andere Mitglieder des <br>konsularischen Postens
+## Abschnitt II. Erleichterungen, Vorrechte und Immunitäten für <br>Berufs-Konsularbeamte und andere Mitglieder des <br>konsularischen Postens
 
 ###### Art. 40 Schutz der Konsularbeamten
 
@@ -373,7 +375,7 @@ Der Empfangsstaat behandelt die Konsularbeamten mit gebührender Achtung und tri
 
 <sup>3.</sup> Wird gegen einen Konsularbeamten ein Strafverfahren eingeleitet, so hat er vor den zuständigen Behörden zu erscheinen. Jedoch ist das Verfahren mit der ihm auf Grund seiner amtlichen Stellung gebührenden Rücksicht und, ausser in dem in Ziffer 1 vorgesehenen Fall, in einer Weise zu führen, welche die Wahrnehmung der konsularischen Aufgaben möglichst wenig behindert. Ist es unter den in Ziffer 1 genannten Umständen notwendig geworden, einen Konsularbeamten in Untersuchungshaft zu nehmen, so ist das Verfahren gegen ihn in kürzester Frist einzuleiten.
 
-###### Art. 42 Benachrichtigung über Festnahme, Untersuchungshaft oder<br>Strafverfolgung
+###### Art. 42 Benachrichtigung über Festnahme, Untersuchungshaft oder Strafverfolgung
 
 Wird ein Mitglied des konsularischen Personals festgenommen, in Untersuchungshaft genommen oder wird ein Strafverfahren gegen dieses Mitglied eingeleitet, so hat der Empfangsstaat sofort den Chef des konsularischen Postens zu benachrichtigen. Ist dieser selbst von einer der genannten Massnahmen betroffen, so hat der Empfangsstaat den Entsendestaat auf diplomatischem Wege zu benachrichtigen.
 
@@ -404,7 +406,7 @@ Wird ein Mitglied des konsularischen Personals festgenommen, in Untersuchungshaf
 
 <sup>4.</sup> Der Verzicht auf die Immunität von der Gerichtsbarkeit in einem Zivil- oder Verwaltungsgerichtsverfahren gilt nicht als Verzicht auf die Immunität von der Urteilsvollstreckung; hierfür ist ein besonderer Verzicht erforderlich.
 
-###### Art. 46 Befreiung von der Anmeldepflicht für Ausländer und<br>der Aufenthaltsbewilligung
+###### Art. 46 Befreiung von der Anmeldepflicht für Ausländer und der Aufenthaltsbewilligung
 
 <sup>1.</sup> Konsularbeamte und Konsularangestellte sowie die mit ihnen im gemeinsamen Haushalt lebenden Familienmitglieder sind von allen in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaates vorgesehenen Verpflichtungen in Bezug auf die Anmeldepflicht für Ausländer und die Aufenthaltsbewilligung befreit.
 
@@ -457,7 +459,7 @@ Nach Massgabe seiner geltenden Gesetze und sonstigen Rechtsvorschriften gestatte
 
 <sup>3.</sup> Konsularbeamte und die mit ihnen im gemeinsamen Haushalt lebenden Familienmitglieder geniessen Befreiung von der Zollkontrolle ihres mitgeführten persönlichen Gepäcks. Es darf nur kontrolliert werden, wenn triftige Gründe für die Vermutung vorliegen, dass es Gegenstände enthält, die in Ziffer 1 Buchstabe b nicht bezeichnet sind oder deren Ein- oder Ausfuhr nach den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats verboten ist oder die dessen Gesetzen und sonstigen Rechtsvorschriften über Quarantäne unterliegen. In solchen Fällen darf die Kontrolle nur in Anwesenheit des Konsularbeamten oder seines betreffenden Familienmitgliedes stattfinden.
 
-###### Art. 51 Nachlass eines Mitglieds des konsularischen Postens oder eines<br>seiner Familienangehörigen
+###### Art. 51 Nachlass eines Mitglieds des konsularischen Postens oder eines seiner Familienangehörigen
 
 Stirbt ein Mitglied des konsularischen Postens oder ein mit ihm im gemeinsamen Haushalt lebender Familienangehöriger, so ist der Empfangsstaat verpflichtet,
 
@@ -490,7 +492,7 @@ Der Empfangsstaat befreit die Mitglieder des konsularischen Postens und die mit 
 
 <sup>4.</sup> Die Verpflichtungen dritter Staaten auf Grund der Ziffern 1, 2 und 3 gelten gegenüber den in jenen Ziffern bezeichneten Personen sowie in Bezug auf amtliche Mitteilungen und das konsularische Kuriergepäck auch dann, wenn sie sich infolge höherer Gewalt im Hoheitsgebiet des dritten Staates befinden.
 
-###### Art. 55 Beachtung der Gesetze und sonstigen Rechtsvorschriften <br>des Empfangsstaates
+###### Art. 55 Beachtung der Gesetze und sonstigen Rechtsvorschriften des Empfangsstaates
 
 <sup>1.</sup> Alle Personen, die Vorrechte und Immunitäten geniessen, sind unbeschadet derselben verpflichtet, die Gesetze und sonstigen Rechtsvorschriften des Empfangsstaates zu beachten. Sie sind ferner verpflichtet, sich nicht in dessen innere Angelegenheiten einzumischen.
 
@@ -514,9 +516,9 @@ Die in diesem Kapitel vorgesehenen Vorrechte und Immunitäten werden folgenden P
 - b. Mitgliedern der Familie oder des Privatpersonals der unter Buchstabe a bezeichneten Personen;
 - c. Familienangehörigen eines Mitglieds eines konsularischen Postens, die im Empfangsstaat eine private Erwerbstätigkeit ausüben.
 
-# Kapitel III. Regelung für Honorar-Konsularbeamte und die von <br>ihnen geleiteten konsularischen Posten
+# Kapitel III. Regelung für Honorar-Konsularbeamte und die von ihnen geleiteten konsularischen Posten
 
-###### Art. 58 Allgemeine Bestimmungen über Erleichterungen, Vorrechte und <br>Immunitäten
+###### Art. 58 Allgemeine Bestimmungen über Erleichterungen, Vorrechte und Immunitäten
 
 <sup>1.</sup> Die Artikel 28, 29, 30, 34, 35, 36, 37, 38 und 39, Artikel 54 Ziffer 3 und Artikel 55 Ziffern 2 und 3 gelten für konsularische Posten, die von Honorar-Konsularbeamten geleitet werden. Ausserdem bestimmen sich die Erleichterungen, Vorrechte und Immunitäten dieser konsularischen Posten nach den Artikeln 59, 60, 61 und 62.
 
@@ -552,7 +554,7 @@ Wird gegen einen Honorar-Konsularbeamten ein Strafverfahren eingeleitet, so hat 
 
 Der Empfangsstaat ist verpflichtet, dem Honorar-Konsularbeamten den auf Grund seiner amtlichen Stellung allenfalls erforderlichen Schutz zu gewähren.
 
-###### Art. 65 Befreiung von der Anmeldepflicht für Ausländer und der <br>Aufenthaltsbewilligung
+###### Art. 65 Befreiung von der Anmeldepflicht für Ausländer und der Aufenthaltsbewilligung
 
 Honorar-Konsularbeamte mit Ausnahme jener, die im Empfangsstaat einen freien Beruf oder eine gewerbliche Tätigkeit ausüben, welche auf persönlichen Gewinn gerichtet sind, geniessen Befreiung von allen in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats vorgesehenen Verpflichtungen in Bezug auf die Anmeldepflicht für Ausländer und die Aufenthaltsbewilligung.
 
@@ -576,7 +578,7 @@ Jeder Staat kann nach freiem Ermessen entscheiden, ob er Honorar-Konsularbeamte 
 
 <sup>2.</sup> Die Bedingungen, unter denen Konsularagenturen im Sinne von Ziffer 1 ihre Tätigkeit ausüben können, und die Vorrechte und Immunitäten, welche die ihnen vorstehenden Konsularagenten geniessen sollen, werden im gegenseitigen Einvernehmen zwischen dem Entsendestaat und dem Empfangsstaat festgesetzt.
 
-###### Art. 70 Wahrnehmung konsularischer Aufgaben durch eine<br>diplomatische Mission
+###### Art. 70 Wahrnehmung konsularischer Aufgaben durch eine diplomatische Mission
 
 <sup>1.</sup> Dieses Übereinkommen gilt, soweit der Zusammenhang es erlaubt, auch für die Wahrnehmung konsularischer Aufgaben durch eine diplomatische Mission.
 
@@ -589,7 +591,7 @@ Jeder Staat kann nach freiem Ermessen entscheiden, ob er Honorar-Konsularbeamte 
 
 <sup>4.</sup> Die Vorrechte und Immunitäten der in Ziffer 2 bezeichneten Mitglieder der diplomatischen Mission richten sich auch weiterhin nach den Regeln des Völkerrechts über diplomatische Beziehungen.
 
-###### Art. 71 Angehörige des Empfangsstaats und Personen, <br>die dort ständig ansässig sind
+###### Art. 71 Angehörige des Empfangsstaats und Personen, die dort ständig ansässig sind
 
 <sup>1.</sup> Soweit der Empfangsstaat nicht zusätzliche Erleichterungen, Vorrechte und Immunitäten gewährt, geniessen Konsularbeamte, die Angehörige des Empfangsstaats oder dort ständig ansässig sind, lediglich Immunität von der Gerichtsbarkeit und persönliche Unverletzlichkeit in Bezug auf ihre in Wahrnehmung ihrer Aufgaben vorgenommenen Amtshandlungen sowie das in Artikel 44 Ziffer 3 vorgesehene Vorrecht. Hinsichtlich dieser Konsularbeamten ist der Empfangsstaat ferner durch die in Artikel 42 festgelegte Verpflichtung gebunden. Wird gegen einen solchen Konsularbeamten ein Strafverfahren eingeleitet, so ist dieses, ausser wenn der Betroffene festgenommen oder inhaftiert ist, in einer Weise zu führen, welche die Wahrnehmung der konsularischen Aufgaben möglichst wenig behindert.
 
@@ -604,7 +606,7 @@ Jeder Staat kann nach freiem Ermessen entscheiden, ob er Honorar-Konsularbeamte 
 - a. wenn der Empfangsstaat eine Bestimmung dieses Übereinkommens deshalb einschränkend anwendet, weil sie im Entsendestaat auf seine eigenen konsularischen Posten einschränkend angewandt wird;
 - b. wenn Staaten auf Grund von Gewohnheit oder Vereinbarung einander eine günstigere Behandlung gewähren, als es nach diesem Übereinkommen erforderlich ist.
 
-###### Art. 73 Verhältnis zwischen diesem Übereinkommen und<br>anderen internationalen Übereinkünften
+###### Art. 73 Verhältnis zwischen diesem Übereinkommen und anderen internationalen Übereinkünften
 
 <sup>1.</sup> Dieses Übereinkommen lässt andere internationale Übereinkünfte unberührt, die zwischen deren Vertragsstaaten in Kraft sind.
 
@@ -614,7 +616,7 @@ Jeder Staat kann nach freiem Ermessen entscheiden, ob er Honorar-Konsularbeamte 
 
 ###### Art. 74 Unterzeichnung
 
-Dieses Übereinkommen liegt für alle Mitgliedstaaten der Vereinten Nationen oder einer ihrer Spezialorganisationen, für Vertragsstaaten des Statuts des Internationalen Gerichtshofs[^4] und für jeden andern Staat, den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei des Übereinkommens zu werden, wie folgt zur Unterzeichnung auf: bis zum 31. Oktober 1963 im Bundesministerium für Auswärtige Angelegenheiten der Republik Österreich und danach bis zum 31. März 1964 am Sitz der Vereinten Nationen in New York.
+Dieses Übereinkommen liegt für alle Mitgliedstaaten der Vereinten Nationen oder einer ihrer Spezialorganisationen, für Vertragsstaaten des Statuts des Internationalen Gerichtshofs[^3] und für jeden andern Staat, den die Generalversammlung der Vereinten Nationen einlädt, Vertragspartei des Übereinkommens zu werden, wie folgt zur Unterzeichnung auf: bis zum 31. Oktober 1963 im Bundesministerium für Auswärtige Angelegenheiten der Republik Österreich und danach bis zum 31. März 1964 am Sitz der Vereinten Nationen in New York.
 
 ###### Art. 75 Ratifizierung
 
@@ -647,9 +649,9 @@ Geschehen zu Wien am vierundzwanzigsten April neunzehnhundertdreiundsechzig.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. Juni 2016
+Geltungsbereich am 8. Februar 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten<sup>*</sup> | 21. Juni | 1965 B | 19. März | 1967 |
 | Albanien | 4. Oktober | 1991 B | 3. November | 1991 |
@@ -690,6 +692,7 @@ Geltungsbereich am 16. Juni 2016
 | El Salvador | 19. Januar | 1973 B | 18. Februar | 1973 |
 | Eritrea | 14. Januar | 1997 B | 13. Februar | 1997 |
 | Estland | 21. Oktober | 1991 B | 20. November | 1991 |
+| Eswatini | 8. März | 2019 B | 7. April | 2019 |
 | Fidschi<sup>*</sup> | 28. April | 1972 B | 28. Mai | 1972 |
 | Finnland<sup>* **</sup> | 2. Juli | 1980 | 1. August | 1980 |
 | Frankreich<sup>**</sup> | 31. Dezember | 1970 | 30. Januar | 1971 |
@@ -751,7 +754,7 @@ Geltungsbereich am 16. Juni 2016
 | Marshallinseln | 9. August | 1991 B | 8. September | 1991 |
 | Mauretanien | 21. Juli | 2000 B | 20. August | 2000 |
 | Mauritius | 13. Mai | 1970 B | 12. Juni | 1970 |
-| Mazedonien | 18. August | 1993 N | 17. November | 1991 |
+| Nordmazedonien | 18. August | 1993 N | 17. November | 1991 |
 | Mexiko<sup>*</sup> | 16. Juni | 1965 | 19. März | 1967 |
 | Mikronesien | 29. April | 1991 B | 29. Mai | 1991 |
 | Moldau | 26. Januar | 1993 B | 25. Februar | 1993 |
@@ -787,6 +790,7 @@ Geltungsbereich am 16. Juni 2016
 | Ruanda | 31. Mai | 1974 B | 30. Juni | 1974 |
 | Rumänien | 24. Februar | 1972 B | 25. März | 1972 |
 | Russland | 15. März | 1989 B | 14. April | 1989 |
+| Salomoninseln | 3. Juni | 2021 B | 3. Juli | 2021 |
 | Sambia | 18. Mai | 2016 B | 17. Juni | 2016 |
 | Samoa | 26. Oktober | 1987 B | 25. November | 1987 |
 | São Tomé und Príncipe | 3. Mai | 1983 B | 2. Juni | 1983 |
@@ -823,6 +827,7 @@ Geltungsbereich am 16. Juni 2016
 | Türkei | 19. Februar | 1976 B | 20. März | 1976 |
 | Turkmenistan | 25. September | 1996 B | 25. Oktober | 1996 |
 | Tuvalu | 15. September | 1982 N | 23. Oktober | 1978 |
+| Uganda | 10. November | 2021 B | 10. Dezember | 2021 |
 | Ukraine | 27. April | 1989 B | 27. Mai | 1989 |
 | Ungarn | 19. Juni | 1987 B | 19. Juli | 1987 |
 | Uruguay | 10. März | 1970 | 9. April | 1970 |
@@ -834,9 +839,8 @@ Geltungsbereich am 16. Juni 2016
 | Vereinigtes Königreich<sup>*</sup> | 9. Mai | 1972 | 8. Juni | 1972 |
 | Vietnam<sup>*</sup> | 8. September | 1992 B | 8. Oktober | 1992 |
 | Zypern | 14. April | 1976 B | 14. Mai | 1976 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup>Die Änderung gilt nicht für Tokelau.<sup>b</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Die Änderung gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: AS 1968 887; BBl 1964 II 457 Übersetzung des französischen Originaltexts.
-[^2]: AS 1968 885
-[^3]: SR 0.191.01
-[^4]: SR 0.193.501
+[^1]: 1 AS 1968 885
+[^2]: 2 SR 0.191.01
+[^3]: SR 0.193.501

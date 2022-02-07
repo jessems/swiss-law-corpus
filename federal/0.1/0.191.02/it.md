@@ -4,36 +4,30 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convenzione di Vienna del 24 aprile 1963 sulle relazioni consolari"
 lang: "it"
-version: "2016-06-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20160616/it/xml/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20160616-it-xml-1.xml"
+version: "2022-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20220208/it/xml/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20220208-it-xml-7.xml"
 format: "akn"
 ---
 
 0.191.02
 
-RU **1968** 843; FF **1964** II 1849
+<sup></sup>RU **1968** 843; FF **1964** II 1849
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione di Vienna sulle relazioni consolari
 
-Conchiusa a Vienna il 24 aprile 1963
+Conchiusa a Vienna il 24 aprile 1963<br>Approvata dall’Assemblea federale il 18 dicembre 1964[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965<br>Entrata in vigore per la Svizzera il 19 marzo 1967
 
-Approvata dall’Assemblea federale il 18 dicembre 1964[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
-
-Entrata in vigore per la Svizzera il 19 marzo 1967
-
-(Stato 16 giugno 2016)
+(Stato 8 febbraio 2022)
 
 Gli Stati parti alla presente Convenzione,
 
 memori che, da un tempo remoto, si sono stabilite relazioni consolari tra i popoli;
 
-coscienti degli Scopi e dei Principi della Carta delle Nazioni Unite[^3] concernenti l’uguaglianza sovrana degli Stati, la conservazione della pace e della sicurezza internazionale e lo sviluppo delle relazioni amichevoli tra le nazioni;
+coscienti degli Scopi e dei Principi della Carta delle Nazioni Unite[^2] concernenti l’uguaglianza sovrana degli Stati, la conservazione della pace e della sicurezza internazionale e lo sviluppo delle relazioni amichevoli tra le nazioni;
 
-considerato che la Conferenza delle Nazioni Unite sulle relazioni e immunità diplomatiche[^4] ha approvato la Convenzione di Vienna sulle relazioni diplomatiche, aperta alla firma il 18 aprile 1961;
+considerato che la Conferenza delle Nazioni Unite sulle relazioni e immunità diplomatiche[^3] ha approvato la Convenzione di Vienna sulle relazioni diplomatiche, aperta alla firma il 18 aprile 1961;
 
 persuasi che una convenzione internazionale su le relazioni, i privilegi e le immunità consolari contribuirebbe del pari a favorire le relazioni amichevoli tra i paesi, quale che sia la diversità dei loro ordinamenti costituzionali e sociali;
 
@@ -638,7 +632,7 @@ Per altro, non saranno considerati discriminatori:
 
 ###### Art. 74 Firma
 
-La presente Convenzione rimane aperta alla firma di tutti gli Stati Membri dell’Organizzazione delle Nazioni Unite o di un’istituzione speciale, di tutti gli Stati che partecipano allo Statuto della Corte internazionale di Giustizia[^5] e di ogni altro Stato invitato dall’Assemblea generale dell’Organizzazione delle Nazioni Unite a partecipare alla Convenzione, nella maniera seguente: fino al 31 ottobre 1963, al Ministero federale degli Affari esteri della Repubblica d’Austria e, successivamente, fino al 31 marzo 1964, alla Sede dell’Organizzazione delle Nazioni Unite in Nuova York.
+La presente Convenzione rimane aperta alla firma di tutti gli Stati Membri dell’Organizzazione delle Nazioni Unite o di un’istituzione speciale, di tutti gli Stati che partecipano allo Statuto della Corte internazionale di Giustizia[^4] e di ogni altro Stato invitato dall’Assemblea generale dell’Organizzazione delle Nazioni Unite a partecipare alla Convenzione, nella maniera seguente: fino al 31 ottobre 1963, al Ministero federale degli Affari esteri della Repubblica d’Austria e, successivamente, fino al 31 marzo 1964, alla Sede dell’Organizzazione delle Nazioni Unite in Nuova York.
 
 ###### Art. 75 Ratificazione
 
@@ -671,9 +665,9 @@ Fatto a Vienna, il ventiquattro aprile milienovecentosessantatre.
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 giugno 2016
+Campo d’applicazione l’8 febbraio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 4 ottobre | 1991 A | 3 novembre | 1991 |
 | Algeria | 14 aprile | 1964 A | 19 marzo | 1967 |
@@ -725,6 +719,7 @@ Campo d’applicazione il 16 giugno 2016
 | Emirati Arabi Uniti | 24 febbraio | 1977 A | 26 marzo | 1977 |
 | Eritrea | 14 gennaio | 1997 A | 13 febbraio | 1997 |
 | Estonia | 21 ottobre | 1991 A | 20 novembre | 1991 |
+| Eswatini | 8 marzo | 2019 A | 7 aprile | 2019 |
 | Figi<sup>*</sup> | 28 aprile | 1972 A | 28 maggio | 1972 |
 | Filippine | 15 novembre | 1965 | 19 marzo | 1967 |
 | Finlandia<sup>* **</sup> | 2 luglio | 1980 | 1° agosto | 1980 |
@@ -768,7 +763,7 @@ Campo d’applicazione il 16 giugno 2016
 | Liechtenstein | 18 maggio | 1966 | 19 marzo | 1967 |
 | Lituania | 15 gennaio | 1992 A | 14 febbraio | 1992 |
 | Lussemburgo | 8 marzo | 1972 | 7 aprile | 1972 |
-| Macedonia | 18 agosto | 1993 S | 17 novembre | 1991 |
+| Macedonia del Nord | 18 agosto | 1993 S | 17 novembre | 1991 |
 | Madagascar | 17 febbraio | 1967 A | 19 marzo | 1967 |
 | Malawi | 29 aprile | 1980 A | 29 maggio | 1980 |
 | Malaysia | 1° ottobre | 1991 A | 31 ottobre | 1991 |
@@ -798,7 +793,7 @@ Campo d’applicazione il 16 giugno 2016
 | Paesi Bassi<sup>* **</sup> <sup>b</sup> | 17 dicembre | 1985 A | 16 gennaio | 1986 |
 | Aruba | 17 dicembre | 1985 A | 16 gennaio | 1986 |
 | Curaçao | 17 dicembre | 1985 A | 16 gennaio | 1986 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 17 dicembre | 1985 A | 16 gennaio | 1986 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 17 dicembre | 1985 A | 16 gennaio | 1986 |
 | Sint Maarten | 17 dicembre | 1985 A | 16 gennaio | 1986 |
 | Pakistan | 14 aprile | 1969 A | 14 maggio | 1969 |
 | Palestina | 2 aprile | 2014 A | 2 maggio | 2014 |
@@ -817,6 +812,7 @@ Campo d’applicazione il 16 giugno 2016
 | Saint Kitts e Nevis | 6 luglio | 2010 A | 5 agosto | 2010 |
 | Saint Lucia | 27 agosto | 1986 S | 22 febbraio | 1979 |
 | Saint Vincent e Grenadine | 27 aprile | 1999 S | 27 ottobre | 1979 |
+| Salomone, Isole | 3 giugno | 2021 A | 3 luglio | 2021 |
 | Samoa | 26 ottobre | 1987 A | 25 novembre | 1987 |
 | Santa Sede | 8 ottobre | 1970 | 7 novembre | 1970 |
 | São Tomé e Príncipe | 3 maggio | 1983 A | 2 giugno | 1983 |
@@ -849,6 +845,7 @@ Campo d’applicazione il 16 giugno 2016
 | Turkmenistan | 25 settembre | 1996 A | 25 ottobre | 1996 |
 | Tuvalu | 15 settembre | 1982 S | 23 ottobre | 1978 |
 | Ucraina | 27 aprile | 1989 A | 27 maggio | 1989 |
+| Uganda | 10 novembre | 2021 A | 10 dicembre | 2021 |
 | Ungheria | 19 giugno | 1987 A | 19 luglio | 1987 |
 | Uruguay | 10 marzo | 1970 | 9 aprile | 1970 |
 | Uzbekistan | 2 marzo | 1992 A | 1° aprile | 1992 |
@@ -858,12 +855,9 @@ Campo d’applicazione il 16 giugno 2016
 | Yemen<sup>*</sup> | 10 aprile | 1986 A | 10 maggio | 1986 |
 | Zambia | 18 maggio | 2016 A | 17 giugno | 2016 |
 | Zimbabwe | 13 maggio | 1991 A | 12 giugno | 1991 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
-| <sup>b</sup> Al Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica a Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: RU 1968 841
-[^3]: RS 0.120
-[^4]: RS 0.191.01
-[^5]: RS 0.193.501
+[^1]: RU 1968 841
+[^2]: RS 0.120
+[^3]: RS 0.191.01
+[^4]: RS 0.193.501
