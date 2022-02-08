@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 2 49.01"
 title: "Règlement d'exécution de la loi sur la prostitution"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/201541/fr"
+version: "2022-02-09"
+source: "https://www.lexfind.ch/tolv/220694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31853"
 format: "pdf"
 ---
 
 rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 
-Texte en vigueur
-Dernières modifications au 18 février 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 9 février 2022
 
 Règlement d'exécution de la loi
 sur la prostitution
@@ -24,7 +25,7 @@ du 14 avril 2010
 (Entrée en vigueur : 1er mai 2010)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 199 du code pénal suisse;
+vu l'article 199 du code pénal suisse, du 21 décembre 1937;
 vu l'article 27 de la loi sur la prostitution, du 17 décembre 2009 (ci-après : la loi),
 arrête :
 
@@ -33,9 +34,9 @@ Chapitre I
 Autorités compétentes
 
 Art. 1
-Département de la sécurité(11)
-1 Le département de la sécurité(11) (ci-après : département) est chargé de l'application de la loi et du présent
-règlement.
+Département chargé de la sécurité(14)
+1 Le département chargé de la sécurité (ci-après : département) est chargé de l'application de la loi et du présent
+règlement.(14)
 2 Il prend les mesures nécessaires pour atteindre les buts visés par la loi et assurer une application cohérente
 de cette dernière en coordonnant ses activités avec celles des autres autorités et des associations dont le but
 est de venir en aide aux personnes exerçant la prostitution.
@@ -67,16 +68,15 @@ b) recevoir de la police cantonale les annonces des personnes qui cessent toute 
 c) recevoir de la police cantonale les annonces des personnes responsables de salons et d'agences
 d'escorte.
 Art. 4
-Département de l’emploi et de la santé(11)
-1 Le département de l’emploi et de la santé(11), soit pour lui la direction générale de la santé ainsi que le médecin
-cantonal, est compétent pour :
-a) procéder à des contrôles dans les salons et les agences d'escorte;
-b) prendre les mesures sanitaires relevant de sa compétence.
-silgeneve, 1
+Département chargé de la santé(14)
+1 Le département chargé de la santé, soit pour lui la direction générale de la santé ainsi que la médecin
+cantonale ou le médecin cantonal, est compétent pour :(14)
+Source SILGENEVE PUBLIC, 1
 
 rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
+a) procéder à des contrôles dans les salons et les agences d'escorte;
+b) prendre les mesures sanitaires relevant de sa compétence.
 2 Il informe la brigade de lutte contre la traite des êtres humains et la prostitution illicite de ses contrôles et des
-
 mesures prises.(8)
 3 Si nécessaire, la brigade de lutte contre la traite des êtres humains et la prostitution illicite assiste aux
 contrôles.(8)
@@ -139,18 +139,18 @@ a) une copie d'une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats
 membres de l'Union européenne ou de l'Association européenne de libre-échange, et une copie du permis
 d'établissement pour les ressortissants d'autres Etats étrangers;
-c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant;(4)
+c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office cantonal des poursuites (13) et de
 l'office cantonal des faillites(13) datant de moins de 3 mois;
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec
 indication des montants encaissés pour le loyer, les frais de publicité, les fournitures diverses, et toute
 autre prestation, conformément à l'article 12, lettre a, de la loi;(5)
 f) la liste des personnes qui exercent la prostitution, avec leur identité complète.
-silgeneve, 2
-
-rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 3 La brigade de lutte contre la traite des êtres humains et la prostitution illicite contrôle les pièces produites et
-
 procède à une enquête afin de s'assurer que la personne responsable d'un salon répond aux conditions prévues
 à l'article 10, lettres c et e, de la loi. Elle sollicite le préavis du département du territoire (11), confirmant que les
 locaux utilisés peuvent être affectés à une activité commerciale ou qu'une dérogation a été accordée. (9)
@@ -171,14 +171,15 @@ humains et la prostitution illicite si elle constate des infractions dans le cad
 4 La personne responsable d'un salon est tenue d'afficher, dans un endroit visible et accessible aux personnes
 exerçant la prostitution et à leurs clients, un panneau d'information, élaboré par la brigade de lutte contre la
 traite des êtres humains et la prostitution illicite, sur proposition du service du médecin cantonal, concernant les
-pratiques présentant un risque de transmission d'infections sexuellement transmissibles. (9)
+pratiques présentant un risque de transmission d'infections sexuellement transmissibles.(9)
 Art. 11
 Contrôles
 1 La police cantonale peut en tout temps et au besoin par la contrainte procéder à des contrôles à l'intérieur des
 salons ou de leurs locaux annexes, et notamment contrôler l'identité des responsables et des personnes qui s'y
 trouvent.
-2 Les services chargés de l'hygiène, et notamment la direction générale de la santé ainsi que le médecin
-cantonal, peuvent également procéder à des contrôles dans le cadre de leurs attributions respectives.
+2 Les services chargés de l'hygiène, et notamment la direction générale de la santé ainsi que la médecin
+cantonale ou le médecin cantonal, peuvent également procéder à des contrôles dans le cadre de leurs
+attributions respectives.(14)
 
 Chapitre V
 
@@ -194,7 +195,7 @@ a) une copie d’une pièce d'identité;
 b) une copie de l'autorisation de séjour ou du permis d'établissement pour les ressortissants des Etats
 membres de l'Union européenne ou de l'Association européenne de libre-échange, et une copie du permis
 d'établissement pour les ressortissants d'autres Etats étrangers;
-c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant;(4)
+c) un certificat de capacité civile délivré par le Tribunal de protection de l'adulte et de l'enfant; (4)
 d) un extrait du casier judiciaire central ainsi qu'une attestation de l'office cantonal des poursuites (13) et de
 l'office cantonal des faillites(13) datant de moins de 3 mois;
 e) un modèle des quittances détaillées qui doivent être remises aux personnes qui se prostituent, avec
@@ -209,15 +210,15 @@ accordée.(9)
 4 Si la personne qui a effectué l'annonce remplit toutes les conditions personnelles et si le département du
 territoire(11) délivre le préavis prévu à l'alinéa 3, la brigade de lutte contre la traite des êtres humains et la
 prostitution illicite procède à son inscription au registre des personnes responsables d'une agence d'escorte.(9)
+Source SILGENEVE PUBLIC, 3
+
+rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 Art. 13
 
 Communications et informations à l'autorité, aux personnes exerçant la prostitution et à
 leurs clients(9)
 1 La personne responsable d'une agence d'escorte est tenue de communiquer immédiatement et par écrit à la
 brigade de lutte contre la traite des êtres humains et la prostitution illicite tout changement de personnes
-silgeneve, 3
-
-rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
 exerçant la prostitution par son intermédiaire et toute modification des conditions personnelles intervenue
 depuis l'annonce initiale.(8)
 2 Elle est également tenue d'alerter immédiatement et par écrit la brigade de lutte contre la traite des êtres
@@ -243,13 +244,11 @@ Art. 15
 Autorités compétentes et associations
 1 Le département veille à ce que les différentes autorités compétentes collaborent entre elles et avec les
 associations dont le but est de venir en aide aux personnes qui exercent la prostitution.
-2 Il organise une ou deux fois par année une réunion pluridisciplinaire sur la prostitution, à laquelle il associe les
-représentants de ses propres services concernés (secrétariat général, brigade de lutte contre la traite des êtres
-humains et la prostitution illicite et office cantonal de la population et des migrations), les représentants du
-département de l'emploi et de la santé(11) (office cantonal de l'inspection et des relations du travail, direction
-générale de la santé et médecin cantonal), les représentants du département de la cohésion sociale (11) (office
-de l’action, de l’insertion et de l’intégration sociales (13)), ainsi que les représentants des associations visées à
-l'alinéa 1.(8)
+2 Il organise une ou deux fois par année une réunion pluridisciplinaire sur la prostitution, à laquelle sont associés
+le secrétariat général du département, la brigade de lutte contre la traite des êtres humains et la prostitution
+illicite, l’office cantonal de la population et des migrations, l’office cantonal de l’inspection et des relations du
+travail, la direction générale de la santé, la médecin cantonale ou le médecin cantonal, l’office de l’action, de
+l’insertion et de l’intégration sociales, ainsi que les associations visées à l’alinéa 1.(14)
 3 Si nécessaire, il peut faire appel à d'autres services, voire à des personnes extérieures, pour l'étude de
 questions particulières.
 
@@ -280,9 +279,6 @@ Modifications :
 5. n. : 9/2e, 10/3, 12/2e, 13/3;
 n.t. : 2/2a, 5/1, 5/2
 6. n.t. : 8
-7. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1/1, 4 (note), 4/1 phr. 1, 5/2a,
-15/2)
 
 Date
 d'adoption
@@ -311,14 +307,15 @@ vigueur
 17.04.2013
 
 12.03.2014
-15.05.2014
 
 19.03.2014
-15.05.2014
 
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE I 2 49.01: Règlement d'exécution de la loi sur la prostitution (RProst)
+7. n.t. : rectification selon 7C/1, B 2 05
+(1 (note), 1/1, 4 (note), 4/1 phr. 1, 5/2a,
+15/2)
 8. n.t. : 2/2 phr. 1, 4/2, 4/3, 5/1, 5/2 phr. 1,
 6/1, 6/2 phr. 1, 9/1, 9/3, 9/4, 10/1, 10/2,
 12/1, 12/3, 12/4, 13/1, 13/2, 15/2
@@ -333,6 +330,12 @@ n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4,
 12. a. : 18
 13. n.t. : rectification selon 7C/1, B 2 05
 (9/2d, 12/2d, 15/2)
+14. n.t. : 1 (note), 1/1, 4 (note), 4/1 phr. 1,
+11/2, 15/2
+
+15.05.2014
+
+15.05.2014
 
 24.02.2016
 
@@ -356,4 +359,8 @@ n.t. : 9/3, 9/4, 10 (note), 12/3, 12/4,
 01.12.2018
 18.02.2019
 
-silgeneve, 5
+02.02.2022
+
+09.02.2022
+
+Source SILGENEVE PUBLIC, 5
