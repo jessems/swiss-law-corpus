@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5432/show_as_json"
+version: "2022-02-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5454/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 22. November 2021 (Stand 3. Januar 2022)
+Vom 22. November 2021 (Stand 9. Februar 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>5</sup> Ausgenommen von den Tests gemäss Abs. 4 sind Personen, die in den letzten 6 Monaten positiv auf eine Sars-Cov-2 Infektion getestet worden sind oder aus medizinischen Gründen an einer Teilnahme verhindert sind. \*
 
-<sup>6</sup> Bei Verweigerung der Teilnahme am individuellen Nachtest (Depooling) wird durch das zuständige Departement eine Quarantäne angeordnet. \*
+<sup>6</sup> … \*
 
 ###### § 2a \* Veranstaltungen sowie Fach- und Publikumsmessen
 
@@ -118,6 +118,7 @@ KB 24.11.2021
 | 21.12.2021 | 22.12.2021 | § 2b | aufgehoben | KB 22.12.2021 |
 | 21.12.2021 | 22.12.2021 | § 2c | aufgehoben | KB 22.12.2021 |
 | 21.12.2021 | 22.12.2021 | § 2d | aufgehoben | KB 22.12.2021 |
+| 08.02.2022 | 09.02.2022 | § 2 Abs. 6 | aufgehoben | KB 09.02.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -134,6 +135,7 @@ KB 24.11.2021
 | § 2 Abs. 4 | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
 | § 2 Abs. 5 | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
 | § 2 Abs. 6 | 21.12.2021 | 03.01.2022 | eingefügt | KB 22.12.2021 |
+| § 2 Abs. 6 | 08.02.2022 | 09.02.2022 | aufgehoben | KB 09.02.2022 |
 | § 2a | 30.11.2021 | 01.12.2021 | eingefügt | KB 01.12.2021 |
 | § 2a Abs. 1 | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
 | § 2a Abs. 2 | 21.12.2021 | 22.12.2021 | aufgehoben | KB 22.12.2021 |
