@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-03"
-source: "https://www.lexfind.ch/tolv/213518/de"
+version: "2022-02-09"
+source: "https://www.lexfind.ch/tolv/213740/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 22. November 2021 (Stand 3. Januar 2022)
+Vom 22. November 2021 (Stand 9. Februar 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 23 der Verordnung über
@@ -96,20 +96,22 @@ Ausgenommen von den Tests gemäss Abs. 4 sind Personen, die in den letzten 6 Mon
 eine Sars-Cov-2 Infektion getestet worden sind oder aus medizinischen Gründen an einer Teilnahme
 verhindert sind. 13)
 6
-Bei Verweigerung der Teilnahme am individuellen Nachtest (Depooling) wird durch das zuständige
-Departement eine Quarantäne angeordnet. 14)
+… 14)
 3
 
 § 2a 15)
 
 Veranstaltungen sowie Fach- und Publikumsmessen
 
-… 16)
+…
 … 17)
 3
 Für Veranstaltungen ab dem 6. Dezember 2021 sowie für Fach- und Publikumsmessen mit 300 bis
 1'000 Teilnehmenden gilt eine Meldepflicht an das zuständige Departement.
 1
+
+16)
+
 2
 
 § 2b 18)
@@ -143,6 +145,15 @@ b)
 Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.
 1
 
+§ 4
+
+Regelung für Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der
+Behindertenhilfe sowie der Spitex
+
+Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der Behindertenhilfe sowie der
+Spitex mit direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern müssen den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind sowie eine Gesichtsmaske tragen.
+1
+
 11)
 12)
 13)
@@ -157,7 +168,7 @@ Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere
 Fassung vom 2. Dezember 2021, in Kraft seit 6. Dezember 2021 (KB 04.12.2021)
 Eingefügt am 21. Dezember 2021, in Kraft seit 3. Januar 2022 (KB 22.12.2021)
 Eingefügt am 21. Dezember 2021, in Kraft seit 3. Januar 2022 (KB 22.12.2021)
-Eingefügt am 21. Dezember 2021, in Kraft seit 3. Januar 2022 (KB 22.12.2021)
+Aufgehoben am 8. Februar 2022, in Kraft seit 9. Februar 2022 (KB 09.02.2022)
 Eingefügt am 30. November 2021, in Kraft seit 1. Dezember 2021 und befristet bis 31. Januar 2022 (KB 01.12.2021)
 Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
 Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
@@ -169,18 +180,10 @@ Aufgehoben am 21. Dezember 2021, in Kraft seit 22. Dezember 2021 (KB 22.12.2021)
 
 Übertragbare Krankheiten
 
-§ 4
-
 321.331
 
-Regelung für Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der
-Behindertenhilfe sowie der Spitex
-
-Mitarbeitende von Spitälern, Alters- und Pflegeheimen, Institutionen der Behindertenhilfe sowie der
-Spitex mit direktem Kontakt zu Patientinnen und Patienten oder Bewohnerinnen und Bewohnern müssen den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind sowie eine Gesichtsmaske tragen.
-2
 Die Institutionen können unter Beachtung der notwendigen Schutzmassnahmen Ausnahmen vorsehen.
-1
+2
 
 § 5
 
