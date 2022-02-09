@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.200"
 title: "Reglement für die Institutionen und die Zentralen Dienste"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.200/versions/4242/show_as_json"
+version: "2022-02-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.200/versions/5455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5118"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.200
 
 Reglement für die Institutionen und die Zentralen Dienste
 
-Vom 24. Mai 2005 (Stand 1. Oktober 2017)
+Vom 24. Mai 2005 (Stand 10. Februar 2022)
 
 Der Bürgerrat der Stadt Basel
 
@@ -95,7 +95,8 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 8a und 9, § 21b Abs. 2 und § 21
 - 6. \* …
 - 7. \* entscheiden erstinstanzlich über Personalrekurse;
 - 8. \* entscheiden im Rahmen der Bestimmungen des Stifters über die der Institution bzw. den Zentralen Diensten gewidmeten unselbständigen Stiftungen und Fonds;
-- 9. \* legen das Revisionsmandat fest.
+- 9. \* legen das Revisionsmandat fest;
+- 10. \* genehmigen den Abschluss von Rahmenverträgen für grundpfandgesicherte Forderungen.
 
 ###### § 7 Direktionen
 
@@ -302,6 +303,7 @@ KB 24.12.2005
 | 27.06.2017 | 01.10.2017 | § 12 Abs. 3 | aufgehoben | KB 23.09.2017 |
 | 27.06.2017 | 01.10.2017 | § 13 | aufgehoben | KB 23.09.2017 |
 | 27.06.2017 | 01.10.2017 | § 16 Abs. 1, lit. 1. | geändert | KB 23.09.2017 |
+| 01.02.2022 | 10.02.2022 | § 6 Abs. 3, lit. 10. | eingefügt | KB 05.02.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -333,6 +335,7 @@ KB 24.12.2005
 | § 6 Abs. 3, lit. 7. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 6 Abs. 3, lit. 8. | 13.02.2007 | 11.03.2007 | eingefügt | - |
 | § 6 Abs. 3, lit. 9. | 27.06.2017 | 01.10.2017 | eingefügt | KB 23.09.2017 |
+| § 6 Abs. 3, lit. 10. | 01.02.2022 | 10.02.2022 | eingefügt | KB 05.02.2022 |
 | § 7 Abs. 2, lit. 7. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
 | § 7 Abs. 2, lit. 7a. | 13.02.2007 | 11.03.2007 | eingefügt | - |
 | § 7 Abs. 2, lit. 7a. | 27.06.2017 | 01.10.2017 | geändert | KB 23.09.2017 |
