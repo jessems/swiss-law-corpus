@@ -3,25 +3,24 @@ jurisdiction: "SZ"
 number: "571.212"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-12-24"
-source: "https://www.lexfind.ch/tolv/211219/de"
+version: "2022-02-11"
+source: "https://www.lexfind.ch/tolv/219119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33006"
 format: "pdf"
 ---
 
 571.212
 Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie 1
+
 (Vom 14. Oktober 2020)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
-Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG) 2
+Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG)2
 sowie Art. 2 und 8 der Verordnung über Massnahmen in der besonderen Lage zur
 Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung
-besondere Lage) 3,
-
-beschliesst 4:
-
+besondere Lage)3,
+beschliesst4:
 I.
 
 Allgemeines 5
@@ -30,101 +29,60 @@ Allgemeines 5
 
 Gegenstand und Zweck
 
-Diese Verordnung ordnet ergänzende Massnahmen gegenüber der Bevölkerung,
+1 Diese Verordnung ordnet ergänzende Massnahmen gegenüber der Bevölkerung,
+
 Organisationen und Institutionen zur Bekämpfung der Covid-19-Epidemie an.
-2
-Sie legt die Zuständigkeiten fest und regelt den Vollzug.
-3
-Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu
+2 Sie legt die Zuständigkeiten fest und regelt den Vollzug.
+3 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu
+
 verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Personen zu schützen.
-1
-
 II. Massnahmen 7
-§2
-
-Massnahmen in Alters- und Pflegeheimen sowie Spitälern
-a) Zertifikats- oder Testpflicht für Besucher
-
-Besucher ab 16 Jahren müssen in den Innenräumen und den zugehörigen Aussenbereichen von Alters- und Pflegeheimen sowie Spitälern ein gültiges Zertifikat
-oder einen negativen Test mittels molekularbiologischer Analyse (PCR-Test) oder
-immunologischer Analyse auf SARS-CoV-2-Antigene vorweisen.
-2
-Die Heime und Spitäler können Personen ohne Zertifikat den Zutritt ausnahmsweise gewähren, wenn besondere Umstände vorliegen und das Besuchsrecht nicht
-anders ausgeübt werden kann.
-1
-
-§3
-
-b) Zertifikats- oder Testpflicht für Mitarbeitende
-
-Mitarbeitende von Alters- und Pflegeheimen, Spitälern sowie Spitexorganisationen müssen dem Arbeitgeber ein gültiges Zertifikat vorweisen.
-2
-Stattdessen können sich die Mitarbeitenden mittels molekularbiologischer Analyse (PCR-Test) mindestens wöchentlich testen lassen.
-1
-
-SRSZ 1.2.2022
-
-1
-
-Die Arbeitgeber ermöglichen den Mitarbeitenden die kostenlose Teilnahme am
-repetitiven Testen.
-
-3
-
-§ 3a 8
-§ 3b 9
-§ 4 10
-
-Schulen
-
+§28
+§39
+§ 3a 10
+§ 3b 11
+§ 4 12		Schulen
 An den Schulen gelten die Vorgaben des Bildungsdepartementes.
-III. Zuständigkeiten 11
-§ 5 12
+III. Zuständigkeiten 13
+§ 5 14
 
 Kontrollen und Vollzugshilfe
 a) Kantonale Behörden
 
-Die Kantonspolizei und das Amt für Arbeit:
-a) kontrollieren die Einhaltung der gestützt auf die Epidemien- und Covid-19Gesetzgebung angeordneten Massnahmen in ihrem Zuständigkeitsbereich;
+1 Die Kantonspolizei und das Amt für Arbeit:
+
+a) kontrollieren die Einhaltung der gestützt auf die Epidemien- und Covid-19-Gesetzgebung angeordneten Massnahmen in ihrem Zuständigkeitsbereich;
+SRSZ 1.2.2023
+
+1
+
+571.212
 b) koordinieren ihre Kontrollmassnahmen und Vollzugstätigkeiten untereinander
 und in Absprache mit dem Departement des Innern;
 c) erlassen unter Vorbehalt anderer Zuständigkeiten die erforderlichen Verfügungen und Anordnungen.
-2
-Die Kantonspolizei ist insbesondere für die Kontrolle von Bar- und Clubbetrieben, Veranstaltungen sowie Kundgebungen zuständig.
-3
-Das Amt für Arbeit ist insbesondere für die Kontrolle von gewerblichen und industriellen Betrieben, Gastronomiebetrieben sowie von Skibetrieben und Wintersportorten zuständig.
-1
-
-§ 5a 13
+2 Die Kantonspolizei ist insbesondere für die Kontrolle von Bar- und Clubbetrieben, Veranstaltungen sowie Kundgebungen zuständig.
+3 Das Amt für Arbeit ist insbesondere für die Kontrolle von gewerblichen und industriellen Betrieben, Gastronomiebetrieben sowie von Skibetrieben und Wintersportorten zuständig.
+§ 5a 15
 
 b) Kommunale Behörden
 
-Die Bezirke und Gemeinden unterstützen die kantonalen Behörden bei der Kontrolle und beim Vollzug der Massnahmen zur Bekämpfung der Covid-19-Epidemie.
-2
-Sie setzen im Rahmen ihrer Zuständigkeiten, namentlich beim gesteigerten
-Gemeingebrauch, die Massnahmen zur Bekämpfung der Covid-19-Epidemie um.
-1
+1 Die Bezirke und Gemeinden unterstützen die kantonalen Behörden bei der Kon-
 
-§ 5b 14
+trolle und beim Vollzug der Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+2 Sie setzen im Rahmen ihrer Zuständigkeiten, namentlich beim gesteigerten Gemeingebrauch, die Massnahmen zur Bekämpfung der Covid-19-Epidemie um.
+§ 5b 16
 
 c) Apotheker
 
-Apotheker, die nach § 15 Abs. 3 der Gesundheitsverordnung vom 23. Dezember
-2003 (GesV) 15 über eine Bewilligung des Amtes für Gesundheit und Soziales verfügen, sind berechtigt, ohne ärztliche Verschreibung an gesunden Personen ab
+1 Apotheker, die nach § 15 Abs. 3 der Gesundheitsverordnung vom 23. Dezember
+
+2003 (GesV)17 über eine Bewilligung des Amtes für Gesundheit und Soziales verfügen, sind berechtigt, ohne ärztliche Verschreibung an gesunden Personen ab
 16 Jahren Impfungen gegen Covid-19 vorzunehmen.
-2
-Mit Bewilligung der Kantonsapothekerin dürfen sie den technischen Impfvorgang unter ihrer fachlichen Aufsicht an geschultes Personal im Sinne von § 25
-Abs. 2 des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG) 16 delegieren.
-1
-
-2
-
-571.212
-Die Kantonsapothekerin kann Weisungen über Covid-19-Impfungen in Apotheken erlassen.
-3
-
-IV. Schlussbestimmungen 17
-§ 6 18
+2 Mit Bewilligung der Kantonsapothekerin dürfen sie den technischen Impfvorgang unter ihrer fachlichen Aufsicht an geschultes Personal im Sinne von § 25
+Abs. 2 des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG)18 delegieren.
+3 Die Kantonsapothekerin kann Weisungen über Covid-19-Impfungen in Apotheken erlassen.
+IV. Schlussbestimmungen 19
+§ 6 20
 
 Strafbestimmungen
 
@@ -135,60 +93,48 @@ das Ordnungsbussenverfahren zur Anwendung gelangt.
 
 Inkrafttreten und Veröffentlichung
 
-Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 19
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1 Diese Verordnung tritt am 16. Oktober 2020 in Kraft.21
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
 
-1
+lung aufgenommen.
+
 2
 
-GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623), vom 30. Oktober 2020 (GS 26-24), vom 15. Dezember 2020 (GS 26-34), vom 2. Februar
+571.212
+1 GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 26-
+
+23), vom 30. Oktober 2020 (GS 26-24), vom 15. Dezember 2020 (GS 26-34), vom 2. Februar
 2021 (GS 26-41), vom 23. Februar 2021 (GS 26-43), vom 30. November 2021 (GS 26-58), vom
-7. Dezember 2021 (GS 26-61) und vom 21. Dezember 2021 (GS 26-64).
-2
-SR 818.101.
-3
-SR 818.101.26.
-4
-Ingress in der Fassung vom 30. Oktober 2020.
-5
-Haupttitel neu eingefügt am 2. Februar 2021.
-6
-Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 2. Februar 2021, bisheriger Abs. 2 wird
+7. Dezember 2021 (GS 26-61), vom 21. Dezember 2021 (GS 26-64) und vom 8. Februar 2022
+(GS 26-68).
+2 SR 818.101.
+3 SR 818.101.26.
+4 Ingress in der Fassung vom 30. Oktober 2020.
+5 Haupttitel neu eingefügt am 2. Februar 2021.
+6 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 2. Februar 2021, bisheriger Abs. 2 wird
 zu Abs. 3.
-7
-Haupttitel neu eingefügt am 2. Februar 2021.
-8
-Aufgehoben am 7. Dezember 2021.
-9
-Aufgehoben am 7. Dezember 2021.
-10
-Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
-11
-Haupttitel neu eingefügt am 2. Februar 2021.
-12
-Neu eingefügt am 2. Februar 2021.
-13
-Neu eingefügt am 2. Februar 2021.
-14
-Neu eingefügt am 23. Februar 2021.
-15
-SRSZ 571.111.
-16
-SRSZ 571.110.
-17
-Haupttitel neu eingefügt am 2. Februar 2021.
-18
-Fassung vom 2. Februar 2021.
-19
-Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
+7 Haupttitel neu eingefügt am 2. Februar 2021.
+8 Aufgehoben am 8. Februar 2021.
+9 Aufgehoben am 8. Februar 2021.
+10 Aufgehoben am 7. Dezember 2021.
+11 Aufgehoben am 7. Dezember 2021.
+12 Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
+13 Haupttitel neu eingefügt am 2. Februar 2021.
+14 Neu eingefügt am 2. Februar 2021.
+15 Neu eingefügt am 2. Februar 2021.
+16 Neu eingefügt am 23. Februar 2021.
+17 SRSZ 571.111.
+18 SRSZ 571.110.
+19 Haupttitel neu eingefügt am 2. Februar 2021.
+20 Fassung vom 2. Februar 2021.
+21 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
 2020 am 26. Oktober 2020 (Abl 2020 2674), vom 30. Oktober 2020 am 3. November 2020 (Abl
 2020 2722), vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154), vom 2. Februar
 2021 am 5. Februar 2021 (Abl 2021 291), vom 23. Februar 2021 am 15. März 2021 (Abl 2021
 661), vom 30. November 2021 am 2. Dezember 2021 (Abl 2021 3192), vom 7. Dezember 2021
-am 8. Dezember 2021 (Abl 2021 3251) und vom 21. Dezember 2021 am 24. Dezember 2021
-(Abl 2021 3396) in Kraft getreten.
-1
+am 8. Dezember 2021 (Abl 2021 3251), vom 21. Dezember 2021 am 24. Dezember 2021 (Abl
+2021 3396) und vom 8. Februar 2022 am 11. Februar 2022 (ABl 2022 338) in Kraft getreten.
 
-SRSZ 1.2.2022
+SRSZ 1.2.2023
 
 3
