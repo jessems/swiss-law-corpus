@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland"
 lang: "de"
-version: "2022-02-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220205/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220205-de-xml-1.xml"
+version: "2022-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220212/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220212-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland**[^1]**
 
-vom 15. Oktober 2021 (Stand am 5. Februar 2022)
+vom 15. Oktober 2021 (Stand am 12. Februar 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -56,7 +56,7 @@ Diese Verordnung tritt am 19. Oktober 2021 in Kraft.
 
 Anhang
 
-(Art. 1, 2 Abs. 1 sowie Art. 3–5)
+(Art. 1, 2 Abs. 1 und Art. 3–5)
 
 # Betroffene Gebiete und Sperrzonen
 
@@ -66,7 +66,7 @@ Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Sperrzonen un
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2022/106, ABl. L 18 vom 27.1.2022, S. 11 |
+| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2022/145, ABl. L 24 vom 3.2.2022, S. 6 |
 
 ## 2 Betroffene Mitgliedstaaten der EU und Nordirland
 
@@ -82,8 +82,6 @@ Deutschland
 
 Frankreich
 
-Irland
-
 Italien
 
 Kroatien
@@ -96,11 +94,7 @@ Portugal
 
 Rumänien
 
-Schweden
-
 Slowakei
-
-Slowenien
 
 Spanien
 
