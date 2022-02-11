@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-28"
-source: "https://www.lexfind.ch/tolv/213570/de"
+version: "2022-02-12"
+source: "https://www.lexfind.ch/tolv/213767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über zusätzliche Massnahmen des Kantons Aargau zur
 Bekämpfung der Covid-19-Epidemie (Covid-19-V AG)
-Vom 1. Dezember 2021 (Stand 28. Januar 2022)
+Vom 1. Dezember 2021 (Stand 12. Februar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1),
@@ -32,12 +32,11 @@ Massnahmen zur Bekämpfung der Covid-19-Epidemie.
 § 2
 
 Schulen und Angebote der familien- und schulergänzenden Kinderbetreuung sowie Lager
-1 Jede Person muss in den Innenräumen von Schulen der Primar- und Sekundarstufe
-I sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung eine
-Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht: *
-a)
-für noch nicht schulpflichtige Kinder;
-b) * für Schülerinnen und Schüler des Kindergartens;
+
+1…*
+2…*
+3…*
+4…*
 
 1)
 2)
@@ -53,46 +52,6 @@ SAR 320.112
 2021/14-01
 
 1
-
-320.114
-c)
-
-in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer
-Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, sofern der Mindestabstand eingehalten wird oder der Schutz durch andere Schutzmassnahmen gewährleistet wird; dazu gehören namentlich folgende
-Situationen:
-1.
-in den Unterrichtsräumen in Situationen, in denen das Tragen einer
-Maske den Unterricht wesentlich erschwert;
-2.
-für eine einzelne Schülerin beziehungsweise einen einzelnen Schüler im
-Unterricht (bei Vorträgen, Referaten oder Präsentationen), wenn die übrigen Personen eine Maske tragen;
-3
-im Sportunterricht oder bei sportlichen Aktivitäten der Schule, wobei
-Körperkontakt zu vermeiden und auf entsprechende Sportarten zu verzichten ist;
-4.
-für eine einzelne Schülerin beziehungsweise einen einzelnen Schüler im
-Musik- und Instrumentalunterricht, wenn die übrigen Schülerinnen und
-Schüler eine Maske tragen. Zudem kann auf das Tragen von Masken verzichtet werden, wenn grosse Räumlichkeiten das Einhalten der Abstandsvorgaben von mindestens 1,5 Metern ermöglichen oder wirksame
-Schutzvorrichtungen zwischen den Personen angebracht werden;
-5.
-in den Aufenthaltsräumen, sofern die Schülerinnen und Schüler Speisen
-oder Getränke konsumieren. Dabei sind die Mindestabstände, wenn möglich, einzuhalten;
-6.
-für Schülerinnen und Schüler, die ein ärztliches Attest vorweisen können,
-dass sie keine Gesichtsmaske tragen können;
-7.
-in Sonderschulen, wenn die Schulleitung eine Schülerin oder einen Schüler von der Maskentragpflicht befreit.
-2 Es wird dringend empfohlen, bis auf Weiteres auf Lager zu verzichten. Werden
-trotzdem Lager angeboten, müssen sämtliche Teilnehmende unmittelbar vor der Abreise ein gültiges Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCRTest oder Antigen-Schnelltest) vorweisen. *
-3 An Schulen der Primar- und Sekundarstufe I und II und in Angeboten der familienoder schulergänzenden Kinderbetreuung tätige Personen mit einem ärztlich bescheinigten Maskentragdispens sind verpflichtet, am wöchentlichen repetitiven Testen in
-der Schule teilzunehmen, wenn sie keinen Nachweis erbringen, dass sie über ein gültiges Covid-19-Impfzertifikat oder ein gültiges Covid-19-Genesungszertifikat verfügen. Bietet die Schule oder das Betreuungsangebot kein repetitives Testen an, sind sie
-verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu lassen
-(PCR-Test). Die Testkosten gehen dabei zulasten des Schulträgers oder des Trägers
-des Betreuungsangebots. *
-4 Die vorgesetzte Person kontrolliert die Einhaltung der Verpflichtung gemäss Absatz
-3. Sie kann das Testdatum oder die Gültigkeitsdauer eines vorgelegten Covid-19Impfzertifikats beziehungsweise eines Covid-19-Genesungszertifikats erfassen. *
-
-2
 
 320.114
 § 2a *
@@ -128,11 +87,11 @@ für die Institution unabdingbare Dienstleistungen erbringen, der Zugang ohne Co
 
 2)
 
+2
+
 SR 811.11 Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz,
 MedBG)
 SR 935.81 Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG)
-
-3
 
 320.114
 § 4
@@ -184,14 +143,12 @@ Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
 Kontaktquarantäne
 
-4
+3
 
 320.114
 2…*
-3 Zuständige Behörde zum Erlass von weiteren Massnahmen betreffend die Kontakt-
+3…*
 
-quarantäne gemäss Art. 7 Abs. 5 der Covid-19-Verordnung besondere Lage ist die
-Abteilung Gesundheit des Departements Gesundheit und Soziales. *
 § 8b * Repetitives Testen
 1…*
 § 9
@@ -210,7 +167,8 @@ Inkrafttreten und Geltungsdauer
 in Kraft. *
 1quater Die Änderung von § 2 tritt am 10. Januar 2022, 06.00 Uhr, in Kraft. *
 1quinquies § 2a tritt am 14. Dezember 2021, 06.00 Uhr, in Kraft. *
-1sexies Die Änderungen der §§ 2, 3a, 5, 6, 7 und 8 treten am 24. Dezember 2021,
+1sexies
+Die Änderungen der §§ 2, 3a, 5, 6, 7 und 8 treten am 24. Dezember 2021,
 06.00 Uhr in Kraft. *
 2 Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
 
@@ -222,7 +180,7 @@ ATTIGER
 Staatsschreiberin
 FILIPPI
 
-5
+4
 
 320.114
 Änderungstabelle - Nach Beschluss
@@ -275,8 +233,11 @@ Beschluss
 26.01.2022
 26.01.2022
 26.01.2022
-
-6
+07.02.2022
+07.02.2022
+07.02.2022
+07.02.2022
+07.02.2022
 
 Inkrafttreten
 04.12.2021
@@ -327,6 +288,11 @@ Inkrafttreten
 28.01.2022
 28.01.2022
 28.01.2022
+12.02.2022
+12.02.2022
+12.02.2022
+12.02.2022
+12.02.2022
 
 Element
 § 5 Abs. 3
@@ -377,6 +343,11 @@ Element
 § 8a Abs. 2
 § 8a Abs. 3
 § 8b Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 2 Abs. 4
+§ 8a Abs. 3
 
 Änderung
 eingefügt
@@ -426,6 +397,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 
 AGS Fundstelle
@@ -477,16 +453,27 @@ AGS Fundstelle
 2022/03-01
 2022/03-01
 2022/03-01
+2022/04-01
+2022/04-01
+2022/04-01
+2022/04-01
+2022/04-01
+
+5
 
 320.114
 Änderungstabelle - Nach Paragraph
 Element
 § 2 Abs. 1
+§ 2 Abs. 1
 § 2 Abs. 1, lit. b)
 § 2 Abs. 1, lit. b)
+§ 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 2
 § 2 Abs. 3
+§ 2 Abs. 3
+§ 2 Abs. 4
 § 2 Abs. 4
 § 2a
 § 2a Abs. 1
@@ -522,6 +509,7 @@ Element
 § 8a Abs. 1
 § 8a Abs. 2
 § 8a Abs. 3
+§ 8a Abs. 3
 § 8b
 § 8b Abs. 1
 § 11 Abs. 1bis
@@ -530,14 +518,20 @@ Element
 § 11 Abs. 1quinquies
 § 11 Abs. 1sexies
 
+6
+
 Beschluss
 22.12.2021
+07.02.2022
 08.12.2021
 10.12.2021
 22.12.2021
 04.01.2022
+07.02.2022
 22.12.2021
+07.02.2022
 22.12.2021
+07.02.2022
 10.12.2021
 26.01.2022
 22.12.2021
@@ -572,6 +566,7 @@ Beschluss
 26.01.2022
 26.01.2022
 26.01.2022
+07.02.2022
 04.01.2022
 26.01.2022
 03.12.2021
@@ -582,12 +577,16 @@ Beschluss
 
 Inkrafttreten
 24.12.2021
+12.02.2022
 11.12.2021
 14.12.2021
 24.12.2021
 10.01.2022
+12.02.2022
 24.12.2021
+12.02.2022
 24.12.2021
+12.02.2022
 14.12.2021
 28.01.2022
 24.12.2021
@@ -622,6 +621,7 @@ Inkrafttreten
 28.01.2022
 28.01.2022
 28.01.2022
+12.02.2022
 10.01.2022
 28.01.2022
 04.12.2021
@@ -632,12 +632,16 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -672,6 +676,7 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -682,12 +687,16 @@ eingefügt
 
 AGS Fundstelle
 2021/19-01
+2022/04-01
 2021/16-01
 2021/17-01
 2021/19-01
 2022/02-02
+2022/04-01
 2021/19-01
+2022/04-01
 2021/19-01
+2022/04-01
 2021/17-01
 2022/03-01
 2021/19-01
@@ -722,6 +731,7 @@ AGS Fundstelle
 2022/03-01
 2022/03-01
 2022/03-01
+2022/04-01
 2022/02-02
 2022/03-01
 2021/15-01
@@ -729,5 +739,3 @@ AGS Fundstelle
 2021/17-01
 2021/17-01
 2021/19-01
-
-7
