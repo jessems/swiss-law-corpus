@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-01-28"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.114/versions/3151/show_as_json"
+version: "2022-02-12"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.114/versions/3153/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung d
 
 (Covid-19-V AG)
 
-Vom 01.12.2021 (Stand 28.01.2022)
+Vom 01.12.2021 (Stand 12.02.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -31,24 +31,13 @@ beschliesst:
 
 ###### § 2 Schulen und Angebote der familien- und schulergänzenden Kinderbetreuung sowie Lager
 
-<sup>1</sup> Jede Person muss in den Innenräumen von Schulen der Primar- und Sekundarstufe I sowie von Angeboten der familien- und schulergänzenden Kinderbetreuung eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht: \*
+<sup>1</sup> … \*
 
-- a) für noch nicht schulpflichtige Kinder;
-- b) \* für Schülerinnen und Schüler des Kindergartens;
-- c) in Unterrichts-, Betreuungs- und Therapiesituationen, in denen das Tragen einer Gesichtsmaske den Unterricht, die Betreuung oder die Therapie wesentlich erschwert, sofern der Mindestabstand eingehalten wird oder der Schutz durch andere Schutzmassnahmen gewährleistet wird; dazu gehören namentlich folgende Situationen:
-  -  in den Unterrichtsräumen in Situationen, in denen das Tragen einer Maske den Unterricht wesentlich erschwert;
-  -  für eine einzelne Schülerin beziehungsweise einen einzelnen Schüler im Unterricht (bei Vorträgen, Referaten oder Präsentationen), wenn die übrigen Personen eine Maske tragen;
-  -  im Sportunterricht oder bei sportlichen Aktivitäten der Schule, wobei Körperkontakt zu vermeiden und auf entsprechende Sportarten zu verzichten ist;
-  -  für eine einzelne Schülerin beziehungsweise einen einzelnen Schüler im Musik- und Instrumentalunterricht, wenn die übrigen Schülerinnen und Schüler eine Maske tragen. Zudem kann auf das Tragen von Masken verzichtet werden, wenn grosse Räumlichkeiten das Einhalten der Abstandsvorgaben von mindestens 1,5 Metern ermöglichen oder wirksame Schutzvorrichtungen zwischen den Personen angebracht werden;
-  -  in den Aufenthaltsräumen, sofern die Schülerinnen und Schüler Speisen oder Getränke konsumieren. Dabei sind die Mindestabstände, wenn möglich, einzuhalten;
-  -  für Schülerinnen und Schüler, die ein ärztliches Attest vorweisen können, dass sie keine Gesichtsmaske tragen können;
-  -  in Sonderschulen, wenn die Schulleitung eine Schülerin oder einen Schüler von der Maskentragpflicht befreit.
+<sup>2</sup> … \*
 
-<sup>2</sup> Es wird dringend empfohlen, bis auf Weiteres auf Lager zu verzichten. Werden trotzdem Lager angeboten, müssen sämtliche Teilnehmende unmittelbar vor der Abreise ein gültiges Covid-19-Zertifikat oder ein aktuelles negatives Testergebnis (PCR-Test oder Antigen-Schnelltest) vorweisen. \*
+<sup>3</sup> … \*
 
-<sup>3</sup> An Schulen der Primar- und Sekundarstufe I und II und in Angeboten der familien- oder schulergänzenden Kinderbetreuung tätige Personen mit einem ärztlich bescheinigten Maskentragdispens sind verpflichtet, am wöchentlichen repetitiven Testen in der Schule teilzunehmen, wenn sie keinen Nachweis erbringen, dass sie über ein gültiges Covid-19-Impfzertifikat oder ein gültiges Covid-19-Genesungszertifikat verfügen. Bietet die Schule oder das Betreuungsangebot kein repetitives Testen an, sind sie verpflichtet, sich wöchentlich mittels molekularbiologischer Analyse testen zu lassen (PCR-Test). Die Testkosten gehen dabei zulasten des Schulträgers oder des Trägers des Betreuungsangebots. \*
-
-<sup>4</sup> Die vorgesetzte Person kontrolliert die Einhaltung der Verpflichtung gemäss Absatz 3. Sie kann das Testdatum oder die Gültigkeitsdauer eines vorgelegten Covid-19-Impfzertifikats beziehungsweise eines Covid-19-Genesungszertifikats erfassen. \*
+<sup>4</sup> … \*
 
 ###### § 2a \* Entfallen des Schulunterrichts in der Volksschule
 
@@ -115,7 +104,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Zuständige Behörde zum Erlass von weiteren Massnahmen betreffend die Kontaktquarantäne gemäss Art. 7 Abs. 5 der Covid-19-Verordnung besondere Lage ist die Abteilung Gesundheit des Departements Gesundheit und Soziales. \*
+<sup>3</sup> … \*
 
 ###### § 8b \* Repetitives Testen
 
@@ -212,6 +201,11 @@ Filippi
 | 26.01.2022 | 28.01.2022 | § 8a Abs. 2 | aufgehoben | 2022/03-01 |
 | 26.01.2022 | 28.01.2022 | § 8a Abs. 3 | geändert | 2022/03-01 |
 | 26.01.2022 | 28.01.2022 | § 8b Abs. 1 | aufgehoben | 2022/03-01 |
+| 07.02.2022 | 12.02.2022 | § 2 Abs. 1 | aufgehoben | 2022/04-01 |
+| 07.02.2022 | 12.02.2022 | § 2 Abs. 2 | aufgehoben | 2022/04-01 |
+| 07.02.2022 | 12.02.2022 | § 2 Abs. 3 | aufgehoben | 2022/04-01 |
+| 07.02.2022 | 12.02.2022 | § 2 Abs. 4 | aufgehoben | 2022/04-01 |
+| 07.02.2022 | 12.02.2022 | § 8a Abs. 3 | aufgehoben | 2022/04-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -219,12 +213,16 @@ Filippi
 |---|---|---|---|---|
 | Erlass | 01.12.2021 | 04.12.2021 | Erstfassung | 2021/14-01 |
 | § 2 Abs. 1 | 22.12.2021 | 24.12.2021 | geändert | 2021/19-01 |
+| § 2 Abs. 1 | 07.02.2022 | 12.02.2022 | aufgehoben | 2022/04-01 |
 | § 2 Abs. 1, lit. b) | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 2 Abs. 1, lit. b) | 10.12.2021 | 14.12.2021 | geändert | 2021/17-01 |
 | § 2 Abs. 2 | 22.12.2021 | 24.12.2021 | geändert | 2021/19-01 |
 | § 2 Abs. 2 | 04.01.2022 | 10.01.2022 | geändert | 2022/02-02 |
+| § 2 Abs. 2 | 07.02.2022 | 12.02.2022 | aufgehoben | 2022/04-01 |
 | § 2 Abs. 3 | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
+| § 2 Abs. 3 | 07.02.2022 | 12.02.2022 | aufgehoben | 2022/04-01 |
 | § 2 Abs. 4 | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
+| § 2 Abs. 4 | 07.02.2022 | 12.02.2022 | aufgehoben | 2022/04-01 |
 | § 2a | 10.12.2021 | 14.12.2021 | eingefügt | 2021/17-01 |
 | § 2a Abs. 1 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
 | § 3a | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
@@ -259,6 +257,7 @@ Filippi
 | § 8a Abs. 1 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
 | § 8a Abs. 2 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
 | § 8a Abs. 3 | 26.01.2022 | 28.01.2022 | geändert | 2022/03-01 |
+| § 8a Abs. 3 | 07.02.2022 | 12.02.2022 | aufgehoben | 2022/04-01 |
 | § 8b | 04.01.2022 | 10.01.2022 | eingefügt | 2022/02-02 |
 | § 8b Abs. 1 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
 | § 11 Abs. 1<sup>bis</sup> | 03.12.2021 | 04.12.2021 | eingefügt | 2021/15-01 |
