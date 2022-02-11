@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/210525/fr"
+version: "2022-02-12"
+source: "https://www.lexfind.ch/tolv/213830/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 12 février 2022
 
 Loi sur l’exercice des droits
 politiques
@@ -506,7 +506,7 @@ Bulletins électoraux
 a) par le service des votations et élections(34) pour les élections fédérales et cantonales;
 b) par les communes pour les élections communales, selon les instructions du service. (21)
 Armoiries publiques
-3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel. (46)
+3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.(46)
 
 Section 2
 
@@ -576,7 +576,7 @@ main, pour le vote à l'urne ou par correspondance,
 b) pour les élections avec bulletins des partis, associations ou groupements :
 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites,
 2° d’un bulletin officiel rempli à la main;(66)
-c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;(66)
+c) du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique; (66)
 d) du bulletin électronique spécifique aux élections pour le vote électronique. (72)
 Art. 57(38) Manière d’exprimer sa volonté
 1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin
@@ -642,7 +642,7 @@ les aspects techniques, de contrôle et de sécurité, ainsi que pour détermine
 voter par voie électronique.
 2 Le système de vote électronique utilisé par le canton doit être, dans sa conception, sa gestion et son
 exploitation, entièrement contrôlé par des collectivités publiques. Les applications permettant de faire
-fonctionner le vote électronique peuvent toutefois être des logiciels libres. (78)
+fonctionner le vote électronique peuvent toutefois être des logiciels libres.(78)
 3 Les électrices et électeurs doivent être inclus dans le processus de vote électronique, grâce à des mesures
 techniques, mais également de formation et de sensibilisation. Les étapes essentielles du vote électronique, y
 compris la détermination des résultats, doivent pouvoir être vérifiées de manière fiable par les électrices et
@@ -736,7 +736,7 @@ Art. 68(46) Dépouillement centralisé des élections
 1 Le dépouillement des élections s’effectue de manière centralisée.
 2 Le dépouillement des votes par correspondance peut se faire de manière anticipée le dimanche du scrutin,
 sous le contrôle de la commission électorale centrale.(66)
-3 Le Conseil d’Etat fixe par voie réglementaire la procédure et l’organisation du dépouillement. (66)
+3 Le Conseil d’Etat fixe par voie réglementaire la procédure et l’organisation du dépouillement.(66)
 Art. 69(46) Indemnités
 Source SILGENEVE PUBLIC, 12
 
@@ -950,7 +950,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Une loi contenant des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution
 
 de la République et canton de Genève, du 14 octobre 2012, est soumise dans son ensemble au référendum
-prévu par l'article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.(71)
+prévu par l'article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012. (71)
 3 En dérogation aux alinéas 1 et 2, s’il n’existe pas de lien intrinsèque entre les dispositions soumises à l’article
 67, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, et celles soumises
 à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, le Conseil
@@ -1002,7 +1002,7 @@ Les auteurs de l’initiative ou du référendum peuvent remettre des listes de 
 et élections(40) et aux mairies pour être tenues à la disposition des électeurs.
 Art. 89(53) Dépôt des listes
 1 Le dépôt des listes peut être effectué au service des votations et élections en trois fois pour les initiatives
-populaires et en deux fois pour les demandes de référendum, par le mandataire ou son remplaçant.(74)
+populaires et en deux fois pour les demandes de référendum, par le mandataire ou son remplaçant. (74)
 2 Le service des votations et élections procède à un comptage intermédiaire des signatures valides après le
 dépôt partiel. Il communique ensuite le résultat au mandataire ou à son remplaçant. (74)
 
@@ -1039,7 +1039,7 @@ l’initiative.
 Art. 91
 Contrôle des signatures
 1 Après le dépôt au service des votations et élections des référendums et initiatives, celui-ci fait vérifier sans
-frais la qualité d’électeur des signataires, dans le plus bref délai. (16)
+frais la qualité d’électeur des signataires, dans le plus bref délai.(16)
 2 Le service des votations et élections certifie que les listes ont été déposées dans les délais légaux. (16)
 3 Les inscriptions sur les listes sont annulées lorsque :
 a) elles proviennent d’électeurs non inscrits dans le canton ou la commune;
@@ -1124,8 +1124,8 @@ Art. 99(64) Egalité des suffrages
 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.
 Art. 100(64) Second tour
 1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le
-premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne permet pas l’organisation du scrutin
-dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour.
+premier tour. Si les circonstances le justifient et à titre exceptionnel, le second tour peut avoir lieu au plus tard
+dans les 5 semaines suivant le premier tour.(83)
 2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou
 groupements qui ont participé au premier tour.(65)
 Art. 100A(53) Vacance en cours de mandat
@@ -1151,7 +1151,7 @@ et canton de Genève, du 14 octobre 2012, le même jour que l’élection au Con
 Art. 102(53) Mode et date
 1 L’élection du Conseil d’Etat a lieu conformément aux articles 52, 55, 102, 103 et 104 de la constitution de la
 République et canton de Genève, du 14 octobre 2012.
-2 Le Conseil d’Etat entre en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.
+2 Le Conseil d’Etat entre en fonction le 1 er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.
 
 § 3 Conseillers administratifs, maires et adjoints
 Art. 103 Mode et date
@@ -1159,7 +1159,7 @@ Art. 103 Mode et date
 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. Les conseillers administratifs,
 maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1er juin.(53)
 2 Les candidats doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de
-la constitution de la République et canton de Genève, du 14 octobre 2012. (67)
+la constitution de la République et canton de Genève, du 14 octobre 2012.(67)
 3 Les magistrats sortants sont immédiatement rééligibles.
 Démission
 4 Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont
@@ -1173,7 +1173,7 @@ Art. 106 Incompatibilité pour cause de parenté
 maire et d’adjoint : des conjoints, des partenaires enregistrés, des parents en ligne directe, des frères et des
 sœurs, ainsi que des alliés au premier degré.(37)
 2 En cas d’incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
-3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
+3 En cas d’égalité de voix, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.(64)
 4 Le Conseil d’Etat déclare d’office démissionnaire le conseiller administratif, maire ou adjoint qui se trouve dans
 un cas d’inéligibilité ou d’incompatibilité et qui n’a pas de lui-même démissionné.(64)
 
@@ -1227,7 +1227,7 @@ Art. 119 Remplacement
 juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de titulaires les sièges vacants. (36)
 2 Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs
 cantonaux réunis en Conseil général, comme pour l’élection générale. (54)
-3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants.(30)
+3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30)
 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant
 l’élection générale.(30)
 Art. 119A(43) Candidatures pour une demi-charge
@@ -1438,9 +1438,9 @@ Election tacite
 2 Les candidats sont déclarés élus sans scrutin.
 Election complémentaire
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt dans les 3 mois qui suivent la
-demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu. (66)
+demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu.(66)
 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation
-proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire. (66)
+proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire.(66)
 5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection
 générale.(72)
 Art. 165 Ordre de remplacement
@@ -1463,7 +1463,7 @@ du 17 décembre 1976.
 § 2 Grand Conseil
 Art. 168(53) Mode et date
 L’élection des députés au Grand Conseil a lieu, conformément aux articles 54 et 81 de la constitution de la
-République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er mars au 30 avril.
+République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1 er mars au 30 avril.
 Art. 169(2)
 Art. 170 Inéligibilité
 Le Grand Conseil prononce d’office la démission d’un député qui se trouve dans un cas d’inéligibilité et qui ne
@@ -1491,7 +1491,7 @@ par des liens de parenté en ligne directe ascendante ou descendante, ni plus de
 Art. 176 Détermination du candidat élu en cas d’incompatibilité
 1 Si des candidats se trouvent dans un cas d’incompatibilité prévu à l’article 175, est élu celui qui obtient le plus
 grand nombre de suffrages nominatifs.
-2 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.(64)
+2 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
 3 Les candidats non élus prennent rang parmi les remplaçants éventuels. (64)
 4 Si un cas d’incompatibilité se présente en dehors d’une élection générale entre membres du Conseil municipal
 et un remplaçant éventuel, ce dernier ne peut pas être élu.(64)
@@ -1545,7 +1545,7 @@ Art. 183 Dispositions générales
 Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque :(38)
 a) concernant l’exercice du droit de vote :
 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur,
-2° biffe frauduleusement le nom d’un électeur sur les registres électoraux, (9)
+2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,(9)
 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces
 registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté,
 4° valide sans droit un bulletin électronique,(38)
@@ -2068,6 +2068,7 @@ n.t. : 89/1
 81. n. : 89A
 82. n.t. : rectification selon 7C/1, B 2 05
 (45/3)
+83. n.t. : 100/1 phr. 2
 
 01.03.2018
 
@@ -2098,5 +2099,9 @@ n.t. : 89/1
 19.12.2020
 26.06.2021
 31.08.2021
+
+09.12.2021
+
+12.02.2022
 
 Source SILGENEVE PUBLIC, 31
