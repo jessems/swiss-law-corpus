@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Constituziun federala da la Confederaziun svizra dals 18 d'avrigl 1999"
 short: "Cst."
 lang: "rm"
-version: "2021-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20211128/rm/xml/fedlex-data-admin-ch-eli-cc-1999-404-20211128-rm-xml-1.xml"
+version: "2022-02-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20220213/rm/xml/fedlex-data-admin-ch-eli-cc-1999-404-20220213-rm-xml-14.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Constituziun federala <br>da la Confederaziun svizra
 
-dals 18 d’avrigl 1999 (versiun dals 28 da november 2021)
+dals 18 d’avrigl 1999 (versiun dals 13 da favrer 2022)
 
 **Preambel**
 
@@ -34,7 +34,7 @@ conscients da las prestaziuns communablas e da la responsabladad envers las gene
 
 savend che liber è be quel che dovra sia libertad e che la fermezza dal pievel sa mesira vi dal bainstar dals flaivels,
 
-sa dattan la sequenta constituziun:*[^1]*
+sa dattan la sequenta constituziun:[^1]
 
 # 1. titel Disposiziuns generalas
 
@@ -224,13 +224,13 @@ La libertad da l’art è garantida.
 
 <sup>2</sup> Dispitas èn da reglar tenor pussaivladad sin via da tractativas u da mediaziun.
 
-<sup>3</sup> <sup></sup>Il dretg da chauma ed il dretg d’exclusiun èn admess, sch’els pertutgan las relaziuns da lavur e na s’opponan betg a las obligaziuns da mantegnair la pasch da la lavur u da manar tractativas da mediaziun.
+<sup>3<sup></sup></sup> Il dretg da chauma ed il dretg d’exclusiun èn admess, sch’els pertutgan las relaziuns da lavur e na s’opponan betg a las obligaziuns da mantegnair la pasch da la lavur u da manar tractativas da mediaziun.
 
 <sup>4</sup> La lescha po scumandar la chauma a tschertas categorias da persunas.
 
 ###### Art. 29 Garanzias generalas da procedura
 
-<sup>1</sup> Mintga persuna ha, en proceduras avant instanzas giudizialas ed administrativas, il dretg d’in tractament egual e gist sco er d’in giudicament entaifer in termin commensurà.
+<sup>1</sup> Mintga persuna ha, en proceduras davant instanzas giudizialas ed administrativas, il dretg d’in tractament egual e gist sco er d’in giudicament entaifer in termin commensurà.
 
 <sup>2</sup> Las partidas han il dretg d’attenziun giuridica.
 
@@ -250,7 +250,7 @@ En cas da dispitas giuridicas ha mintga persuna il dretg da vegnir giuditgada tr
 
 ###### Art. 31 Privaziun da la libertad
 
-<sup>1</sup> <sup></sup>Ina persuna dastga vegnir privada da la libertad sulettamain en ils cas previs da la lescha sezza e mo en la furma prescritta en quella.
+<sup>1<sup></sup></sup> Ina persuna dastga vegnir privada da la libertad sulettamain en ils cas previs da la lescha sezza e mo en la furma prescritta en quella.
 
 <sup>2</sup> Mintga persuna che vegn privada da la libertad ha il dretg da vegnir infurmada immediat ed en ina lingua chapaivla davart ils motivs da la privaziun da la libertad e davart ses dretgs. Ella sto avair la pussaivladad da far valair ses dretgs. Ella ha oravant tut il dretg da laschar orientar ses confamigliars pli stretgs.
 
@@ -347,7 +347,7 @@ Cumplettond la responsabladad persunala e l’iniziativa privata s’engaschan l
 - d. persunas ablas da lavurar possian segirar lur existenza tras ina lavur ch’ellas exequeschan sut cundiziuns commensuradas;
 - e. persunas che tschertgan abitaziuns possian chattar per els e per lur famiglia in’abitaziun adattada per cundiziuns acceptablas;
 - f. uffants e giuvenils sco er persunas en la vegliadetgna da lavur possian giudair ina scolaziun ed instrucziun sco er ina furmaziun supplementara tenor lur abilitads;
-- g. uffants e giuvenils vegnian promovids en lur svilup a persunas independentas e socialmain responsablas e vegnian sustegnids en lur integraziun sociala, culturala e politica.
+- g.[^7] uffants e giuvenils vegnian promovids en lur svilup a persunas independentas e socialmain responsablas e vegnian sustegnids en lur integraziun sociala, culturala e politica sco er per che lur sanadad vegnia promovida.
 
 <sup>2</sup> La Confederaziun ed ils chantuns s’engaschan che mintga persuna saja assicurada cunter las consequenzas economicas da vegliadetgna, invaliditad, malsogna, accident, dischoccupaziun, maternitad, dal daventar orfen, vaiv u vaiva.
 
@@ -365,13 +365,13 @@ Cumplettond la responsabladad persunala e l’iniziativa privata s’engaschan l
 
 <sup>1</sup> La Confederaziun ademplescha las incumbensas che la vegnan attribuidas da la Constituziun federala.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^8]
 
 ###### Art. 43 Incumbensas dals chantuns
 
 Ils chantuns determineschan tge incumbensas ch’els accumpleschan en il rom da lur cumpetenzas.
 
-###### Art. 43a[^8] Princips per attribuir ed ademplir incumbensas dal stadi
+###### Art. 43a[^9] Princips per attribuir ed ademplir incumbensas dal stadi
 
 <sup>1</sup> La Confederaziun surpiglia mo las incumbensas che surpassan las pussaivladads dals chantuns u che dovran ina regulaziun unitara tras la Confederaziun.
 
@@ -403,15 +403,15 @@ Ils chantuns determineschan tge incumbensas ch’els accumpleschan en il rom da 
 
 <sup>1</sup> Ils chantuns realiseschan il dretg federal en il rom da la Constituziun federala e da las leschas.
 
-<sup>2</sup> La Confederaziun ed ils chantuns pon fixar communablamain ch’ils chantuns cuntanschian tschertas finamiras tar la realisaziun dal dretg federal e ch’els exequeschian per quest intent programs che la Confederaziun sustegna finanzialmain.[^9]
+<sup>2</sup> La Confederaziun ed ils chantuns pon fixar communablamain ch’ils chantuns cuntanschian tschertas finamiras tar la realisaziun dal dretg federal e ch’els exequeschian per quest intent programs che la Confederaziun sustegna finanzialmain.[^10]
 
-<sup>3</sup> La Confederaziun lascha als chantuns ina libertad creativa uschè gronda sco pussaivel e tegna quint da lur particularitads chantunalas.[^10]
+<sup>3</sup> La Confederaziun lascha als chantuns ina libertad creativa uschè gronda sco pussaivel e tegna quint da lur particularitads chantunalas.[^11]
 
 ###### Art. 47 Autonomia dals chantuns
 
 <sup>1</sup> La Confederaziun protegia l’autonomia dals chantuns.
 
-<sup>2</sup> Ella lascha als chantuns suffizientamain atgnas incumbensas e respecta lur autonomia d’organisaziun. Ella als lascha funtaunas da finanziaziun suffizientas e contribuescha ch’els disponian dals meds finanzials necessaris per ademplir lur incumbensas.[^11]
+<sup>2</sup> Ella lascha als chantuns suffizientamain atgnas incumbensas e respecta lur autonomia d’organisaziun. Ella als lascha funtaunas da finanziaziun suffizientas e contribuescha ch’els disponian dals meds finanzials necessaris per ademplir lur incumbensas.[^12]
 
 ###### Art. 48 Contracts interchantunals
 
@@ -426,19 +426,19 @@ Ils chantuns determineschan tge incumbensas ch’els accumpleschan en il rom da 
 Tras in contract interchantunal pon ils chantuns autorisar organs interchantunals da decretar disposiziuns cun normas da dretg che realiseschan in contract interchantunal, premess ch’il contract:
 
 - a. saja vegnì approvà tenor la medema procedura che vala per la legislaziun;
-- b. fixeschia ils princips directivs da las disposiziuns.[^12]
+- b. fixeschia ils princips directivs da las disposiziuns.[^13]
 
-<sup>5</sup> Ils chantuns resguardan il dretg interchantunal.[^13]
+<sup>5</sup> Ils chantuns resguardan il dretg interchantunal.[^14]
 
-###### Art. 48a[^14] Decleraziun cun vigur lianta ed obligaziun da participaziun
+###### Art. 48a[^15] Decleraziun cun vigur lianta ed obligaziun da participaziun
 
 <sup>1</sup>
 
 Sin dumonda da chantuns interessads po la Confederaziun declerar contracts interchantunals sco generalmain liants u obligar tscherts chantuns da sa participar a contracts interchantunals en ils suandants champs d’incumbensas:
 
 - a. execuziun da chastis e da mesiras;
-- b.[^15] fatgs da scola areguard ils secturs numnads en l’artitgel 62 alinea 4;
-- c.[^16] scolas autas chantunalas;
+- b.[^16] fatgs da scola areguard ils secturs numnads en l’artitgel 62 alinea 4;
+- c.[^17] scolas autas chantunalas;
 - d. indrizs culturals d’impurtanza surregiunala;
 - e. economisaziun da rument;
 - f. sereneras;
@@ -532,7 +532,7 @@ Sin dumonda da chantuns interessads po la Confederaziun declerar contracts inter
 
 <sup>2</sup> L’armada serva per impedir guerras e gida a mantegnair la pasch; ella defenda il pajais e sia populaziun. Ella sustegna las autoritads civilas en cas da resistenza cunter grondas smanatschas da la segirezza interna ed en cas d’autras situaziuns extraordinarias. La lescha po prevair ulteriuras incumbensas.
 
-<sup>3</sup> Las acziuns da l’armada èn chaussa da la Confederaziun.[^17]
+<sup>3</sup> Las acziuns da l’armada èn chaussa da la Confederaziun.[^18]
 
 ###### Art. 59 Servetsch militar e servetsch da cumpensaziun
 
@@ -550,7 +550,7 @@ Sin dumonda da chantuns interessads po la Confederaziun declerar contracts inter
 
 <sup>1</sup> La legislaziun militara sco er l’organisaziun, l’instrucziun e l’equipament da l’armada suttastattan a la Confederaziun.
 
-<sup>2</sup> …[^18]
+<sup>2</sup> …[^19]
 
 <sup>3</sup> La Confederaziun po surpigliar indrizs militars dals chantuns cunter ina indemnisaziun commensurada.
 
@@ -568,35 +568,35 @@ Sin dumonda da chantuns interessads po la Confederaziun declerar contracts inter
 
 ### 3. partiziun Scolaziun, perscrutaziun e cultura
 
-###### Art. 61a[^19] Spazi da furmaziun svizzer
+###### Art. 61a[^20] Spazi da furmaziun svizzer
 
 <sup>1</sup> En il rom da lur cumpetenzas procuran la Confederaziun ed ils chantuns communablamain per in’auta qualitad e permeabilitad dal spazi da furmaziun svizzer.
 
 <sup>2</sup> La Confederaziun ed ils chantuns coordineschan lur sforzs e garanteschan lur collavuraziun tras organs communabels e tras autras mesiras.
 
-<sup>3</sup> Ademplind lur incumbensas[^20] s’engaschan la Confederaziun ed ils chantuns che las vias da furmaziun generala e da furmaziun professiunala chattian ina renconuschientscha equivalenta en la societad.
+<sup>3</sup> Ademplind lur incumbensas[^21] s’engaschan la Confederaziun ed ils chantuns che las vias da furmaziun generala e da furmaziun professiunala chattian ina renconuschientscha equivalenta en la societad.
 
-###### Art. 62 Fatgs da scola[^21]*
+###### Art. 62 Fatgs da scola[^22]*
 
 <sup>1</sup> Ils chantuns èn cumpetents per ils fatgs da scola.
 
-<sup>2</sup> Els procuran per ina instrucziun fundamentala suffizienta ch’è averta a tut ils uffants. L’instrucziun fundamentala è obligatorica ed è suttamessa a la direcziun u a la surveglianza dal stadi. L’instrucziun fundamentala a las scolas publicas è gratuita.[^22]
+<sup>2</sup> Els procuran per ina instrucziun fundamentala suffizienta ch’è averta a tut ils uffants. L’instrucziun fundamentala è obligatorica ed è suttamessa a la direcziun u a la surveglianza dal stadi. L’instrucziun fundamentala a las scolas publicas è gratuita.[^23]
 
-<sup>3</sup> Ils chantuns procuran per ina scolaziun speziala suffizienta da tut ils uffants e giuvenils impedids, maximalmain fin al 20avel anniversari.[^23]
+<sup>3</sup> Ils chantuns procuran per ina scolaziun speziala suffizienta da tut ils uffants e giuvenils impedids, maximalmain fin al 20avel anniversari.[^24]
 
-<sup>4</sup> Sch’i na dat nagina armonisaziun dals fatgs da scola en ils secturs da la vegliadetgna da cumenzar la scola, da l’obligaziun d’ir a scola, da la durada e da las finamiras dals stgalims da furmaziun, dals passadis d’in stgalim a l’auter sco er da la renconuschientscha da diploms, decretescha la Confederaziun las prescripziuns necessarias.[^24]
+<sup>4</sup> Sch’i na dat nagina armonisaziun dals fatgs da scola en ils secturs da la vegliadetgna da cumenzar la scola, da l’obligaziun d’ir a scola, da la durada e da las finamiras dals stgalims da furmaziun, dals passadis d’in stgalim a l’auter sco er da la renconuschientscha da diploms, decretescha la Confederaziun las prescripziuns necessarias.[^25]
 
-<sup>5</sup> La Confederaziun regla il cumenzament da l’onn da scola.[^25]
+<sup>5</sup> La Confederaziun regla il cumenzament da l’onn da scola.[^26]
 
-<sup>6</sup> Tar la preparaziun da decrets federals che concernan la cumpetenza dals chantuns vegn attribuì in pais spezial a la cooperaziun dals chantuns.[^26]
+<sup>6</sup> Tar la preparaziun da decrets federals che concernan la cumpetenza dals chantuns vegn attribuì in pais spezial a la cooperaziun dals chantuns.[^27]
 
-###### Art. 63[^27] Furmaziun professiunala
+###### Art. 63[^28] Furmaziun professiunala
 
 <sup>1</sup> La Confederaziun decretescha prescripziuns davart la furmaziun professiunala.
 
 <sup>2</sup> Ella promova la diversitad e la permeabilitad da la purschida en il sectur da la furmaziun professiunala.
 
-###### Art. 63a[^28] Scolas autas
+###### Art. 63a[^29] Scolas autas
 
 <sup>1</sup> La Confederaziun maina las scolas politecnicas federalas. Ella po stabilir, surpigliar u manar ulteriuras scolas autas ed autras instituziuns dal sectur da las scolas autas.
 
@@ -610,13 +610,13 @@ Sin dumonda da chantuns interessads po la Confederaziun declerar contracts inter
 
 ###### Art. 64 Perscrutaziun
 
-<sup>1</sup> La Confederaziun promova la perscrutaziun scientifica e l’innovaziun.[^29]
+<sup>1</sup> La Confederaziun promova la perscrutaziun scientifica e l’innovaziun.[^30]
 
-<sup>2</sup> Ella po far depender la promoziun particularmain da la cundiziun che la qualitad e la coordinaziun sajan garantidas.[^30]
+<sup>2</sup> Ella po far depender la promoziun particularmain da la cundiziun che la qualitad e la coordinaziun sajan garantidas.[^31]
 
 <sup>3</sup> Ella po fabritgar, surpigliar u manar centers da perscrutaziun.
 
-###### Art. 64a[^31] Furmaziun supplementara
+###### Art. 64a[^32] Furmaziun supplementara
 
 <sup>1</sup> La Confederaziun fixescha ils princips davart la furmaziun supplementara.
 
@@ -626,23 +626,23 @@ Sin dumonda da chantuns interessads po la Confederaziun declerar contracts inter
 
 ###### Art. 65 Statistica
 
-<sup>1</sup> La Confederaziun rimna las datas statisticas necessarias davart il stadi ed il svilup da la populaziun, da l’economia, da la societad, da la furmaziun, da la perscrutaziun, dal territori e da l’ambient en Svizra.[^32]
+<sup>1</sup> La Confederaziun rimna las datas statisticas necessarias davart il stadi ed il svilup da la populaziun, da l’economia, da la societad, da la furmaziun, da la perscrutaziun, dal territori e da l’ambient en Svizra.[^33]
 
 <sup>2</sup> Ella po decretar prescripziuns davart l’armonisaziun e la direcziun da registers uffizials per limitar ils sforzs per las retschertgas.
 
-###### Art. 66 Contribuziuns da furmaziun[^33]
+###### Art. 66 Contribuziuns da furmaziun[^34]
 
-<sup>1</sup> La Confederaziun po conceder als chantuns contribuziuns a lur custs per contribuziuns da scolaziun a studentas ed a students da scolas autas e d’autras instituziuns dal sectur da la furmaziun superiura. Ella po promover l’armonisaziun interchantunala da las contribuziuns da scolaziun e fixar princips per pajar talas.[^34]
+<sup>1</sup> La Confederaziun po conceder als chantuns contribuziuns a lur custs per contribuziuns da scolaziun a studentas ed a students da scolas autas e d’autras instituziuns dal sectur da la furmaziun superiura. Ella po promover l’armonisaziun interchantunala da las contribuziuns da scolaziun e fixar princips per pajar talas.[^35]
 
 <sup>2</sup> Ella po ultra da quai prender atgnas mesiras per promover la furmaziun; quai succeda sco cumplettaziun da las mesiras chantunalas e resguardond la suveranitad chantunala da scola.
 
-###### Art. 67 Promoziun d’uffants e da giuvenils[^35]
+###### Art. 67 Promoziun d’uffants e da giuvenils[^36]
 
 <sup>1</sup> Tar l’adempliment da lur incumbensas tegnan la Confederaziun ed ils chantuns quint dals basegns spezials da promoziun e protecziun dals uffants e giuvenils.
 
-<sup>2</sup> En cumplettaziun da mesiras chantunalas po la Confederaziun sustegnair la lavur cun uffants e cun giuvenils ordaifer la scola.[^36]
+<sup>2</sup> En cumplettaziun da mesiras chantunalas po la Confederaziun sustegnair la lavur cun uffants e cun giuvenils ordaifer la scola.[^37]
 
-###### Art. 67a[^37] Furmaziun musicala
+###### Art. 67a[^38] Furmaziun musicala
 
 <sup>1</sup> La Confederaziun ed ils chantuns promovan la furmaziun musicala, particularmain tar uffants e giuvenils.
 
@@ -690,7 +690,7 @@ Sin dumonda da chantuns interessads po la Confederaziun declerar contracts inter
 
 <sup>2</sup> La Confederaziun ed ils chantuns pon prender mesiras en il rom da lur cumpetenzas per mantegnair la pasch publica tranter ils commembers da las differentas cuminanzas religiusas.
 
-<sup>3</sup> Igl è scumandà da construir minarets.[^38]
+<sup>3</sup> Igl è scumandà da construir minarets.[^39]
 
 ### 4. partiziun Ambient e planisaziun dal territori
 
@@ -714,7 +714,7 @@ La Confederaziun ed ils chantuns han en mira ina relaziun equilibrada persistent
 
 <sup>3</sup> Ademplind lur incumbensas prendan la Confederaziun ed ils chantuns resguard dals basegns da la planisaziun dal territori.
 
-###### Art. 75a[^39] Mesiraziun
+###### Art. 75a[^40] Mesiraziun
 
 <sup>1</sup> La mesiraziun naziunala è chaussa da la Confederaziun.
 
@@ -722,7 +722,7 @@ La Confederaziun ed ils chantuns han en mira ina relaziun equilibrada persistent
 
 <sup>3</sup> Ella po decretar prescripziuns davart l’armonisaziun d’infurmaziuns uffizialas che concernan il funs ed il terren.
 
-###### Art. 75b[^40] Abitaziuns secundaras[^41]*
+###### Art. 75b[^41] Abitaziuns secundaras[^42]*
 
 <sup>1</sup> La quota d’abitaziuns secundaras è limitada a maximalmain 20 pertschient da l’effectiv total d’unitads d’abitar e da la surfatscha d’auzada brutta che vegn utilisada per intents d’abitar en ina vischnanca.
 
@@ -789,7 +789,7 @@ Ella regla particularmain:
 
 La Confederaziun po realisar e metter en funcziun ovras publicas u sustegnair lur realisaziun en l’interess da l’entir pajais u d’ina gronda part da quel.
 
-###### Art. 81a[^42] Traffic public
+###### Art. 81a[^43] Traffic public
 
 <sup>1</sup> La Confederaziun ed ils chantuns procuran per ina purschida suffizienta da traffic public sin via, sin l’aua, cun la viafier e cun telefericas en tut las regiuns dal pajais. En quest connex stoi vegnir tegnì quint en moda adequata dal transport da rauba cun la viafier.
 
@@ -803,13 +803,13 @@ La Confederaziun po realisar e metter en funcziun ovras publicas u sustegnair lu
 
 <sup>3</sup> Il diever da las vias publicas è gratuit. L’Assamblea federala po permetter excepziuns.
 
-###### Art. 83[^43] Infrastructura stradala
+###### Art. 83[^44] Infrastructura stradala
 
 <sup>1</sup> La Confederaziun ed ils chantuns procuran per ina infrastructura stradala suffizienta en tut las regiuns dal pajais.
 
 <sup>2</sup> La Confederaziun garantescha la realisaziun e l’utilisabladad d’ina rait da vias naziunalas. Ella construescha, maina e mantegna las vias naziunalas. Ella surpiglia ils custs respectivs. Ella po delegar questas incumbensas cumplettamain u parzialmain a purtaders publics, privats u maschadads.
 
-###### Art. 84 Transit da las Alps[^44]*
+###### Art. 84 Transit da las Alps[^45]*
 
 <sup>1</sup> La Confederaziun protegia il territori da las Alps da las consequenzas negativas dal traffic da transit. Ella limitescha las grevezzas tras il traffic da transit per ch’ellas na sajan betg nuschaivlas ni per ils umans, ni per ils animals, ni per las plantas e n’er betg per lur spazis da viver.
 
@@ -817,19 +817,19 @@ La Confederaziun po realisar e metter en funcziun ovras publicas u sustegnair lu
 
 <sup>3</sup> La capacitad da las vias da transit en il territori da las Alps na dastga betg vegnir augmentada. Questa restricziun na vala betg per vias da sviament che distgargian ils lieus dal traffic da transit.
 
-###### Art. 85 Taxa sin il traffic da camiuns pesants[^45]*
+###### Art. 85 Taxa sin il traffic da camiuns pesants[^46]*
 
 <sup>1</sup> La Confederaziun po incassar sin il traffic da camiuns pesants ina taxa dependenta da la prestaziun e dal consum da carburant, uschenavant ch’il traffic da camiuns pesants chaschuna custs a la generalitad che n’èn betg cuvrids d’autras prestaziuns u taxas.
 
-<sup>2</sup> Il retgav net che resulta da la taxa vegn duvrà per cuvrir ils custs che stattan en connex cun il traffic terrester.[^46]
+<sup>2</sup> Il retgav net che resulta da la taxa vegn duvrà per cuvrir ils custs che stattan en connex cun il traffic terrester.[^47]
 
 <sup>3</sup> Ils chantuns vegnan participads al retgav net. Tar la calculaziun da las parts èn da resguardar particularmain ils effects da la taxa sin las regiuns muntagnardas e periferas.
 
-###### Art. 85a[^47] Taxa per l’utilisaziun da las vias naziunalas
+###### Art. 85a[^48] Taxa per l’utilisaziun da las vias naziunalas
 
 La Confederaziun incassescha ina taxa per l’utilisaziun da las vias naziunalas cun vehichels a motor e cun chars annexs che n’èn betg suttamess a la taxa sin il traffic da camiuns pesants.
 
-###### Art. 86[^48] Impundaziun da taxas per incumbensas ed expensas en connex cun il traffic sin via[^49]*
+###### Art. 86[^49] Impundaziun da taxas per incumbensas ed expensas en connex cun il traffic sin via[^50]*
 
 <sup>1</sup> Las vias naziunalas sco er las contribuziuns a mesiras per meglierar l’infrastructura da traffic en citads ed aglomeraziuns en connex cun il traffic sin via vegnan finanziadas sur in fond.
 
@@ -862,11 +862,11 @@ Per las suandantas incumbensas ed expensas en connex cun il traffic sin via vegn
 
 <sup>5</sup> Sch’il basegn è cumprovà en la finanziaziun speziala e sch’i duai vegnir furmada ina retenziun adequata en la finanziaziun speziala, ston ils retgavs da la taglia da consum tenor l’artitgel 131 alinea 1 litera d vegnir assegnads a la finanziaziun speziala empè al fond.
 
-###### Art. 87 Viafiers ed ulteriurs meds da traffic[^50]*
+###### Art. 87 Viafiers ed ulteriurs meds da traffic[^51]*
 
 La legislaziun davart il traffic da viafier, las pendicularas, la navigaziun sco er davart l’aviatica e l’astronautica è chaussa da la Confederaziun.
 
-###### Art. 87a[^51] Infrastructura da viafier[^52]*
+###### Art. 87a[^52] Infrastructura da viafier[^53]*
 
 <sup>1</sup> La Confederaziun surpiglia la chargia principala da la finanziaziun da l’infrastructura da viafier.
 
@@ -883,7 +883,7 @@ L’infrastructura da viafier vegn finanziada sur in fond. Al fond vegnan attrib
 
 <sup>4</sup> La lescha po prevair ina finanziaziun cumplementara tras terzas persunas.
 
-###### Art. 87b[^53] Impundaziun da taxas per incumbensas ed expensas en connex cun il traffic aviatic
+###### Art. 87b[^54] Impundaziun da taxas per incumbensas ed expensas en connex cun il traffic aviatic
 
 La mesadad dal retgav net da la taglia da consum sin carburants d’aviatica ed il supplement sin la taglia da consum sin ils carburants d’aviatica vegnan utilisads per las suandantas incumbensas ed expensas en connex cun il traffic aviatic:
 
@@ -891,7 +891,7 @@ La mesadad dal retgav net da la taglia da consum sin carburants d’aviatica ed 
 - b. las contribuziuns a mesiras da segirezza per proteger il traffic aviatic cunter acts illegals, en spezial attentats terroristics e rapiments, uschenavant che questas mesiras n’èn betg chaussa d’autoritads statalas;
 - c. las contribuziuns a mesiras per promover in aut nivel da segirezza tecnica en il traffic aviatic.
 
-###### Art. 88[^54] Sendas, vias da viandar e vias da velo
+###### Art. 88[^55] Sendas, vias da viandar e vias da velo
 
 <sup>1</sup> La Confederaziun fixescha ils princips per raits da sendas, da vias da viandar e da vias da velo.
 
@@ -913,7 +913,7 @@ La mesadad dal retgav net da la taglia da consum sin carburants d’aviatica ed 
 
 <sup>5</sup> La Confederaziun tegna quint en sia politica d’energia da las stentas dals chantuns e da las vischnancas sco er da l’economia; ella resguarda las relaziuns en las singulas regiuns dal pajais e quai ch’è economicamain supportabel.
 
-###### Art. 90 Energia nucleara[^55]*
+###### Art. 90 Energia nucleara[^56]*
 
 La legislaziun sin il champ da l’energia nucleara è chaussa da la Confederaziun.
 
@@ -953,7 +953,7 @@ La legislaziun sin il champ da l’energia nucleara è chaussa da la Confederazi
 
 <sup>4</sup> Divergenzas dal princip da la libertad economica, surtut er mesiras che sa drizzan cunter la concurrenza, èn be admessas, sch’ellas èn previsas en la Constituziun federala u fundadas tras dretgs da regals chantunals.
 
-###### Art. 95 Activitad da gudogn en l’economia privata[^56]*
+###### Art. 95 Activitad da gudogn en l’economia privata[^57]*
 
 <sup>1</sup> La Confederaziun po decretar prescripziuns davart l’activitad da gudogn en l’economia privata.
 
@@ -966,7 +966,7 @@ Per proteger l’economia publica, la proprietad privata ed ils acziunaris ed er
 - a. La radunanza generala votescha mintga onn davart la summa totala da las remuneraziuns (daners e valur da las prestaziuns materialas) per il cussegl d’administraziun, per la direcziun generala e per il cussegl consultativ. Ella elegia mintga onn il president dal cussegl d’administraziun e mintga singul commember dal cussegl d’administraziun e da la cumissiun da remuneraziun sco er in represchentant independent da las persunas cun il dretg da votar. Las cassas da pensiun voteschan en l’interess da lur persunas assicuradas e rendan transparent co ch’ellas han votà. Ils acziunaris pon votar electronicamain sin distanza; els na pon betg vegnir represchentads d’in commember d’in organ da la societad u d’in depositari.
 - b. Ils commembers dals organs da la societad na survegnan naginas indemnisaziuns da partenza u autras indemnisaziuns, naginas remuneraziuns anticipadas, naginas premias per cumpras e venditas d’interpresas e nagins contracts supplementars da consulenza u da lavur cun societads da la medema gruppa. La gestiun da la societad na dastga betg vegnir delegada ad ina persuna giuridica.
 - c. Ils statuts regleschan l’import dals credits, emprests e rentas als commembers dals organs da la societad, sco er lur plans da reussida, ils plans da participaziun, il dumber permiss da mandats ordaifer il concern sco er la durada dals contracts da lavur dals commembers da la direcziun generala.
-- d. La violaziun da las disposiziuns tenor las literas a–c vegn sancziunada cun in chasti da detenziun fin a trais onns e cun in chasti pecuniar fin a sis remuneraziuns annualas.[^57]
+- d. La violaziun da las disposiziuns tenor las literas a–c vegn sancziunada cun in chasti da detenziun fin a trais onns e cun in chasti pecuniar fin a sis remuneraziuns annualas.[^58]
 
 ###### Art. 96 Politica da concurrenza
 
@@ -1025,13 +1025,13 @@ Ella prenda mesiras:
 
 <sup>2</sup> En cas spezials po ella prender mesiras per proteger l’economia indigena. Sch’i fa da basegn po ella divergiar dal princip da la libertad economica.
 
-###### Art. 102 Provediment dal pajais[^58]*
+###### Art. 102 Provediment dal pajais[^59]*
 
 <sup>1</sup> La Confederaziun segirescha il provediment dal pajais cun bains e servetschs necessaris per viver en cas da smanatschas da la politica da pussanza u da guerras sco er en situaziuns da grevas mancanzas che l’economia na po betg dumagnar be cun agens meds. Ella prenda las mesiras preventivas.
 
 <sup>2</sup> Sch’i fa da basegn po ella divergiar dal princip da la libertad economica.
 
-###### Art. 103 Politica da structura[^59]*
+###### Art. 103 Politica da structura[^60]*
 
 La Confederaziun po sustegnair regiuns dal pajais economicamain smanatschadas sco er promover branschas economicas e professiuns, sche mesiras raschunaivlas da l’agen agid na bastan betg per segirar lur existenza. Sch’i fa basegn po ella divergiar dal princip da la libertad economica.
 
@@ -1060,7 +1060,7 @@ Ella fixescha mesiras per che l’agricultura possia ademplir sias incumbensas m
 
 <sup>4</sup> Ella metta a disposiziun per quest intent meds finanzials liads a l’intent dal sectur agricul e meds generals da la Confederaziun.
 
-###### Art. 104a<sup>[^60]</sup> Segirezza alimentara
+###### Art. 104a<sup>[^61]</sup> Segirezza alimentara
 
 Per garantir il provediment da la populaziun cun victualias stgaffescha la Confederaziun premissas per:
 
@@ -1074,7 +1074,7 @@ Per garantir il provediment da la populaziun cun victualias stgaffescha la Confe
 
 La legislaziun davart la fabricaziun, l’import, la purificaziun e la vendita da vinars suttastat a la Confederaziun. Ella tegna particularmain quint dals effects nuschaivels dal consum d’alcohol.
 
-###### Art. 106[^61] Gieus per daners
+###### Art. 106[^62] Gieus per daners
 
 <sup>1</sup> La Confederaziun decretescha prescripziuns davart ils gieus per daners, tegnend quint dals interess dals chantuns.
 
@@ -1120,7 +1120,7 @@ Ils chantuns èn cumpetents per permetter e per survegliar:
 
 <sup>2</sup> Ella po decretar prescripziuns davart la decleraziun cun vigur lianta da contracts da fittanza generals. Tals contracts dastgan be vegnir declerads sco generalmain liants, sch’els tegnan quint a moda commensurada dals interess motivads da minoritads sco er da las differenzas regiunalas e sch’els na pregiuditgeschan betg l’egualitad da dretg.
 
-###### Art. 110 Lavur[^62]*
+###### Art. 110 Lavur[^63]*
 
 <sup>1</sup>
 
@@ -1139,7 +1139,7 @@ La Confederaziun po decretar prescripziuns davart:
 
 <sup>1</sup> La Confederaziun prenda mesiras per ina prevenziun suffizienta per vegls, survivents ed invalids. Quella sa basa sin trais pitgas, numnadamain sin l’assicuranza federala per vegls, survivents ed invalids, sin la prevenziun professiunala e sin la prevenziun individuala.
 
-<sup>2</sup> <sup></sup>La Confederaziun procura che l’assicuranza per vegls, survivents ed invalids sco er la prevenziun professiunala possian ademplir lur intents permanentamain.
+<sup>2<sup></sup></sup> La Confederaziun procura che l’assicuranza per vegls, survivents ed invalids sco er la prevenziun professiunala possian ademplir lur intents permanentamain.
 
 <sup>3</sup> Ella po obligar ils chantuns da liberar da la taglia las instituziuns da l’assicuranza federala per vegls, survivents ed invalids sco er da la prevenziun professiunala e conceder als assicurads ed a lur patrunas e patruns levgiaments da taglia sin contribuziuns e dretgs ch’els pon pretender.
 
@@ -1154,7 +1154,7 @@ La Confederaziun po decretar prescripziuns davart:
 Ella observa ils suandants princips:
 
 - a. L’assicuranza è obligatorica.
-- a<sup>bis</sup>.[^63] Ella conceda prestaziuns finanzialas e materialas.
+- a<sup>bis</sup>.[^64] Ella conceda prestaziuns finanzialas e materialas.
 - b. Las rentas han da cuvrir commensuradamain il basegn d’existenza.
 - c. La renta maximala correspunda sin il pli al dubel da la renta minimala.
 - d. Las rentas vegnan adattadas almain da tut al svilup dals pretschs.
@@ -1164,21 +1164,21 @@ Ella observa ils suandants princips:
 L’assicuranza vegn finanziada:
 
 - a. tras contribuziuns dals assicurads; latiers pajan las patrunas ed ils patruns la mesadad da las contribuziuns per lur lavurantas e lavurants;
-- b.[^64] tras prestaziuns da la Confederaziun.
+- b.[^65] tras prestaziuns da la Confederaziun.
 
-<sup>4</sup> Las prestaziuns da la Confederaziun muntan sin il pli la mesadad da las expensas.[^65]
+<sup>4</sup> Las prestaziuns da la Confederaziun muntan sin il pli la mesadad da las expensas.[^66]
 
 <sup>5</sup> Las prestaziuns da la Confederaziun vegnan cuvridas en emprima lingia ord il retgav net da la taglia sin tubac, da la taglia sin vinars e da la taxa sin bancas da gieus.
 
-<sup>6</sup> …[^66]
+<sup>6</sup> …[^67]
 
-###### Art. 112a[^67] Prestaziuns supplementaras
+###### Art. 112a[^68] Prestaziuns supplementaras
 
 <sup>1</sup> La Confederaziun ed ils chantuns pajan prestaziuns supplementaras a persunas, tar las qualas las prestaziuns da l’assicuranza per vegls, survivents ed invalids na cuvran betg il basegn d’existenza.
 
 <sup>2</sup> La lescha fixescha la dimensiun da las prestaziuns supplementaras sco er las incumbensas e las cumpetenzas da la Confederaziun e dals chantuns.
 
-###### Art. 112b[^68] Promoziun da l’integraziun d’invalids[^69]*
+###### Art. 112b[^69] Promoziun da l’integraziun d’invalids[^70]*
 
 <sup>1</sup> La Confederaziun promova l’integraziun d’invalids cun pajar prestaziuns finanzialas e materialas. Per quest intent po ella utilisar ils meds da l’assicuranza d’invalids.
 
@@ -1186,13 +1186,13 @@ L’assicuranza vegn finanziada:
 
 <sup>3</sup> La lescha fixescha las finamiras, ils princips ed ils criteris da l’integraziun.
 
-###### Art. 112c[^70] Agid als attempads ed als impedids[^71]*
+###### Art. 112c[^71] Agid als attempads ed als impedids[^72]*
 
 <sup>1</sup> Ils chantuns procuran per l’agid e per la tgira dals attempads e dals impedids a chasa.
 
 <sup>2</sup> La Confederaziun sustegna stentas per tut la Svizra en favur dals attempads e dals impedids a chasa. Per quest intent po ella impunder meds finanzials da l’assicuranza da vegls, survivents ed invalids.
 
-###### Art. 113 Prevenziun professiunala[^72]*
+###### Art. 113 Prevenziun professiunala[^73]*
 
 <sup>1</sup> La Confederaziun decretescha prescripziuns davart la prevenziun professiunala.
 
@@ -1244,11 +1244,11 @@ Persunas basegnusas vegnan sustegnidas da lur chantun da domicil. La Confederazi
 
 ###### Art. 117 Assicuranza da malsauns e cunter accidents
 
-<sup>1</sup> <sup></sup>La Confederaziun decretescha prescripziuns davart l’assicuranza da malsauns e cunter accidents.
+<sup>1<sup></sup></sup> La Confederaziun decretescha prescripziuns davart l’assicuranza da malsauns e cunter accidents.
 
 <sup>2</sup> Ella po declerar sco obligatorica l’assicuranza da malsauns e cunter accidents, saja quai generalmain u per singulas gruppas da la populaziun.
 
-###### Art. 117a[^73] Provediment medicinal da basa
+###### Art. 117a[^74] Provediment medicinal da basa
 
 <sup>1</sup> En il rom da lur cumpetenzas procuran la Confederaziun ed ils chantuns che tuts hajan access ad in provediment medicinal da basa suffizient e d’auta qualitad. Els renconuschan e promovan la medischina da famiglia sco cumponenta essenziala da quest provediment da basa.
 
@@ -1259,7 +1259,7 @@ La Confederaziun decretescha prescripziuns davart:
 - a. la scolaziun e la furmaziun supplementara per professiuns dal provediment medicinal da basa e las pretensiuns per pratitgar questas professiuns;
 - b. l’indemnisaziun adequata da las prestaziuns da la medischina da famiglia.
 
-###### Art. 117b[^74] Tgira[^75]*
+###### Art. 117b[^75] Tgira[^76]*
 
 <sup>1</sup> La Confederaziun ed ils chantuns renconuschan e promovan la tgira sco element impurtant dal provediment da la sanadad e procuran che tuts hajan access ad ina tgira suffizienta e d’auta qualitad.
 
@@ -1274,14 +1274,14 @@ La Confederaziun decretescha prescripziuns davart:
 Ella decretescha prescripziuns davart:
 
 - a. la manipulaziun da victualias sco er da medicaments, meds narcotics, organissems, chemicalias ed objects che pon periclitar la sanadad;
-- b. il cumbat cunter malsognas d’umans u d’animals transmissiblas e fitg derasadas u privlusas;
+- b.[^77] il cumbat cunter malsognas d’umans u d’animals transmissiblas e fitg derasadas u privlusas; ella scumonda particularmain reclama da tut gener per products da tubac, che cuntanscha uffants e giuvenils;[^78]*
 - c. la protecziun cunter radis ionisants.
 
-###### Art. 118a[^76] Medischina cumplementara
+###### Art. 118a[^79] Medischina cumplementara
 
 En il rom da lur cumpetenzas procuran la Confederaziun ed ils chantuns ch’i vegnia tegnì quint da la medischina cumplementara.
 
-###### Art. 118b[^77] Perscrutaziun vi da l’uman
+###### Art. 118b[^80] Perscrutaziun vi da l’uman
 
 <sup>1</sup> La Confederaziun decretescha prescripziuns davart la perscrutaziun vi da l’uman, uschenavant che la protecziun da sia dignitad e da sia persunalitad pretendan quai. En quest connex preserva ella la libertad da la perscrutaziun e tegna quint da l’impurtanza da la perscrutaziun per la sanadad e per la societad.
 
@@ -1304,13 +1304,13 @@ La Confederaziun decretescha prescripziuns davart il tractament da schermenza e 
 
 - a. Tuts geners da clonar ed intervenziuns en il patrimoni genetic da cellas sexualas e d’embrios èn scumandads.
 - b. Schermenzas e patrimonis genetics na umans na dastgan betg vegnir transferids en schermenzas umanas u vegnir unids cun quellas.
-- c.[^78] Las proceduras da reproducziun cun agid da la medischina dastgan be vegnir applitgadas, sche la sterilitad u il privel dal transferiment d’ina greva malsogna na po betg vegnir eliminà autramain, dentant betg per obtegnair tschertas qualitads tar l’uffant u per far perscrutaziuns; la fructificaziun da cellas d’ov umanas ordaifer il corp da la dunna è permessa be sut las cundiziuns fixadas da la lescha; ordaifer il corp da la dunna dastg’ins sviluppar mo tantas cellas d’ov umanas ad embrios sco quai ch’ins dovra per la reproducziun cun agid da la medischina.
+- c.[^81] Las proceduras da reproducziun cun agid da la medischina dastgan be vegnir applitgadas, sche la sterilitad u il privel dal transferiment d’ina greva malsogna na po betg vegnir eliminà autramain, dentant betg per obtegnair tschertas qualitads tar l’uffant u per far perscrutaziuns; la fructificaziun da cellas d’ov umanas ordaifer il corp da la dunna è permessa be sut las cundiziuns fixadas da la lescha; ordaifer il corp da la dunna dastg’ins sviluppar mo tantas cellas d’ov umanas ad embrios sco quai ch’ins dovra per la reproducziun cun agid da la medischina.
 - d. La donaziun d’embrios e tuts geners da maternitads fittadas èn scumandads.
 - e. Cun schermenzas umanas e cun products ord embrios na dastga betg vegnir fatg commerzi.
 - f. Il patrimoni genetic d’ina persuna dastga sulettamain vegnir analisà, registrà u palesà, sche la persuna pertutgada dat il consentiment u sche la lescha prescriva quai.
 - g. Mintga persuna ha access a las datas davart ses origin genetic.
 
-###### Art. 119a[^79] Medischina da transplantaziun
+###### Art. 119a[^82] Medischina da transplantaziun
 
 <sup>1</sup> La Confederaziun decretescha prescripziuns sin il sectur da la transplantaziun d’organs, tessids e cellas. Ella procura en quest connex per la protecziun da la dignitad umana, da la persunalitad e da la sanadad.
 
@@ -1318,7 +1318,7 @@ La Confederaziun decretescha prescripziuns davart il tractament da schermenza e 
 
 <sup>3</sup> La donaziun d’organs, da tessids e da cellas d’umans è gratuita. Il commerzi cun organs umans è scumandà.
 
-###### Art. 120 Tecnologia da gens en il sectur betg uman[^80]*
+###### Art. 120 Tecnologia da gens en il sectur betg uman[^83]*
 
 <sup>1</sup> L’uman e ses ambient èn protegids dal diever abusiv da la tecnologia da gens.
 
@@ -1326,7 +1326,7 @@ La Confederaziun decretescha prescripziuns davart il tractament da schermenza e 
 
 ### 9. partiziun Dimora e domicil da persunas estras
 
-###### Art. 121 Legislaziun en il sectur da las persunas estras e dals fatgs d’asil[^81]* [^82]
+###### Art. 121 Legislaziun en il sectur da las persunas estras e dals fatgs d’asil[^84]* [^85]
 
 <sup>1</sup> La legislaziun davart l’entrada, la partenza, la dimora ed il domicil da persunas estras sco er davart la concessiun d’asil suttastat a la Confederaziun.
 
@@ -1337,15 +1337,15 @@ La Confederaziun decretescha prescripziuns davart il tractament da schermenza e 
 Ellas perdan lur dretg da dimora sco er las pretensiuns da dretg che stattan en connex cun lur dimora en Svizra, independentamain da lur status tenor il dretg da persunas estras, sch’ellas:
 
 - a. èn vegnidas sentenziadas cun vigur legala pervia d’in delict da mazzament intenziunà, pervia d’ina violaziun u pervia d’in auter delict sexual grev, pervia d’in auter delict da violenza sco rapina, pervia da commerzi cun umans, pervia da commerzi cun drogas u pervia d’in delict d’infracziun; u
-- b. han retratg en moda abusiva prestaziuns da las assicuranzas socialas u da l’agid social.[^83]
+- b. han retratg en moda abusiva prestaziuns da las assicuranzas socialas u da l’agid social.[^86]
 
-<sup>4</sup> Il legislatur precisescha ils causals tenor l’alinea 3. El po cumplettar la glista cun ulteriurs causals.[^84]
+<sup>4</sup> Il legislatur precisescha ils causals tenor l’alinea 3. El po cumplettar la glista cun ulteriurs causals.[^87]
 
-<sup>5</sup> Las persunas estras che perdan – tenor ils alineas 3 e 4 – lur dretg da dimora sco er tut las pretensiuns da dretg che stattan en connex cun lur dimora en Svizra ston vegnir expulsadas da l’autoritad cumpetenta or da la Svizra e ston vegnir chastiadas cun in scumond d’entrar en Svizra da 5 fin 15 onns. En cas da repetiziun sto il scumond d’entrar en Svizra vegnir fixà a 20 onns.[^85]
+<sup>5</sup> Las persunas estras che perdan – tenor ils alineas 3 e 4 – lur dretg da dimora sco er tut las pretensiuns da dretg che stattan en connex cun lur dimora en Svizra ston vegnir expulsadas da l’autoritad cumpetenta or da la Svizra e ston vegnir chastiadas cun in scumond d’entrar en Svizra da 5 fin 15 onns. En cas da repetiziun sto il scumond d’entrar en Svizra vegnir fixà a 20 onns.[^88]
 
-<sup>6</sup> Tgi che violescha il scumond d’entrar en Svizra u tgi ch’entra en autra moda u maniera illegalmain en Svizra, è culpabel. Il legislatur decretescha las disposiziuns correspundentas.[^86]
+<sup>6</sup> Tgi che violescha il scumond d’entrar en Svizra u tgi ch’entra en autra moda u maniera illegalmain en Svizra, è culpabel. Il legislatur decretescha las disposiziuns correspundentas.[^89]
 
-###### Art. 121a[^87] Regulaziun da l’immigraziun[^88]*
+###### Art. 121a[^90] Regulaziun da l’immigraziun[^91]*
 
 <sup>1</sup> La Svizra regla en moda autonoma l’immigraziun da persunas estras.
 
@@ -1359,13 +1359,13 @@ Ellas perdan lur dretg da dimora sco er las pretensiuns da dretg che stattan en 
 
 ### 10. partiziun Dretg civil, dretg penal, metrologia
 
-###### Art. 122[^89] Dretg civil
+###### Art. 122[^92] Dretg civil
 
 <sup>1</sup> La legislaziun concernent il dretg civil ed il dretg da process civil suttastat a la Confederaziun.
 
 <sup>2</sup> Ils chantuns èn cumpetents per l’organisaziun da las dretgiras e la giurisdicziun en fatgs civils, uschenavant che la lescha na prevesa nagut auter.
 
-###### Art. 123[^90] Dretg penal
+###### Art. 123[^93] Dretg penal
 
 <sup>1</sup> La legislaziun concernent il dretg penal ed il dretg da process penal suttastat a la Confederaziun.
 
@@ -1377,9 +1377,9 @@ La Confederaziun po decretar prescripziuns davart l’execuziun da chastis e da 
 
 - a. la construcziun da stabiliments;
 - b. meglieraziuns da l’execuziun da chastis e da mesiras;
-- c. instituziuns ch’exequeschan mesiras educativas en favur d’uffants, giuvenils e giuvens creschids.[^91]
+- c. instituziuns ch’exequeschan mesiras educativas en favur d’uffants, giuvenils e giuvens creschids.[^94]
 
-###### Art. 123a[^92]
+###### Art. 123a[^95]
 
 <sup>1</sup> Sch’in delinquent sexual u violent vegn resguardà sco extremamain privlus e considerà sco indifferent a la terapia en las expertisas ch’èn necessarias per la sentenzia giudiziala, sto el vegnir internà a vita duranta, pervia da la gronda ristga da recidiva. Relaschada anticipada e congedi èn exclus.
 
@@ -1387,11 +1387,11 @@ La Confederaziun po decretar prescripziuns davart l’execuziun da chastis e da 
 
 <sup>3</sup> Tut las expertisas necessarias per giuditgar ils delinquents sexuals e violents ston vegnir fatgas duas spezialists independents vicendaivlamain e cun experientscha, e quai resguardond tut ils elements impurtants per il giudicament.
 
-###### Art. 123b[^93] Nunscadenza da la persecuziun penala e dal chasti tar delicts sexuals e pornografics vi d’uffants avant lur pubertad
+###### Art. 123b[^96] Nunscadenza da la persecuziun penala e dal chasti tar delicts sexuals e pornografics vi d’uffants avant lur pubertad
 
 La persecuziun da delicts sexuals u pornografics vi d’uffants che n’èn betg anc en la pubertad ed il chasti per tals delicts na scadan betg.
 
-###### Art. 123c[^94] Mesira suenter delicts sexuals cun uffants u cun persunas inablas da sa defender u da giuditgar
+###### Art. 123c[^97] Mesira suenter delicts sexuals cun uffants u cun persunas inablas da sa defender u da giuditgar
 
 Tgi ch’è vegnì sentenzià, perquai ch’el ha violà l’integritad sexuala d’in uffant u d’ina persuna dependenta, perda definitivamain il dretg da pratitgar in’activitad professiunala u onurara cun persunas minorennas u dependentas.
 
@@ -1405,7 +1405,7 @@ La legislaziun davart la metrologia è chaussa da la Confederaziun.
 
 ## 3. chapitel Urden da finanzas
 
-###### Art. 126[^95] Gestiun da las finanzas
+###### Art. 126[^98] Gestiun da las finanzas
 
 <sup>1</sup> La Confederaziun tegna en equiliber a lunga vista sias expensas ed entradas.
 
@@ -1425,21 +1425,21 @@ La legislaziun davart la metrologia è chaussa da la Confederaziun.
 
 <sup>3</sup> L’imposiziun dubla da taglia tranter ils chantuns è scumandada. La Confederaziun prenda las mesiras necessarias.
 
-###### Art. 128 Taglias directas[^96]*
+###### Art. 128 Taglias directas[^99]*
 
 <sup>1</sup>
 
 La Confederaziun po incassar ina taglia directa:
 
 - a. da maximalmain 11,5 pertschient sin l’entrada da persunas natiralas;
-- b.[^97] da maximalmain 8,5 pertschient sin il retgav net da las persunas giuridicas;
-- c.[^98] …
+- b.[^100] da maximalmain 8,5 pertschient sin il retgav net da las persunas giuridicas;
+- c.[^101] …
 
 <sup>2</sup> Fixond las tariffas resguarda la Confederaziun las grevezzas fiscalas da las taglias directas dals chantuns e da las vischnancas.
 
 <sup>3</sup> Tar la taglia sin l’entrada da las persunas natiralas vegnan gulivadas periodicamain las consequenzas da la progressiun fraida.
 
-<sup>4</sup> La taglia vegn fixada ed incassada dals chantuns. Dal retgav brut da taglia van almain 17 pertschient als chantuns. Questa procentuala po vegnir reducida fin a 15 pertschient, sch’ils effects da la gulivaziun da finanzas pretendan quai.[^99]
+<sup>4</sup> La taglia vegn fixada ed incassada dals chantuns. Dal retgav brut da taglia van almain 17 pertschient als chantuns. Questa procentuala po vegnir reducida fin a 15 pertschient, sch’ils effects da la gulivaziun da finanzas pretendan quai.[^102]
 
 ###### Art. 129 Armonisaziun da taglia
 
@@ -1449,19 +1449,19 @@ La Confederaziun po incassar ina taglia directa:
 
 <sup>3</sup> La Confederaziun po decretar prescripziuns cunter la concessiun d’avantatgs fiscals nungiustifitgads.
 
-###### Art. 130[^100] Taglia sin la plivalur[^101]*
+###### Art. 130[^103] Taglia sin la plivalur[^104]*
 
 <sup>1</sup> La Confederaziun po incassar ina taglia sin la plivalur cun ina taxa normala da maximalmain 6,5 pertschient ed ina taxa reducida d’almain 2,0 pertschient sin furniziuns d’objects e sin prestaziuns da servetsch inclusiv per agen diever sco er sin imports.
 
-<sup>2</sup> La lescha po fixar per la taxaziun da las prestaziuns dal sectur d’alloschament ina taxa tranter la taxa reducida e la taxa normala.[^102]
+<sup>2</sup> La lescha po fixar per la taxaziun da las prestaziuns dal sectur d’alloschament ina taxa tranter la taxa reducida e la taxa normala.[^105]
 
-<sup>3</sup> Sche la finanziaziun da l’assicuranza per vegls, survivents ed invalids n’è betg pli garantida pervia dal svilup da la structura da vegliadetgna, po la taxa normala vegnir auzada cun ina lescha federala per maximalmain 1 pertschient e la taxa reducida per maximal 0,3 pertschient.[^103]
+<sup>3</sup> Sche la finanziaziun da l’assicuranza per vegls, survivents ed invalids n’è betg pli garantida pervia dal svilup da la structura da vegliadetgna, po la taxa normala vegnir auzada cun ina lescha federala per maximalmain 1 pertschient e la taxa reducida per maximal 0,3 pertschient.[^106]
 
-<sup>3bis</sup> Per finanziar l’infrastructura da viafier vegnan augmentadas las tariffas per 0,1 puncts procentuals.[^104]
+<sup>3bis</sup> Per finanziar l’infrastructura da viafier vegnan augmentadas las tariffas per 0,1 puncts procentuals.[^107]
 
 <sup>4</sup> 5 pertschient dal retgav betg lià ad in intent vegn impundì per la reducziun da las premias en l’assicuranza da malsauns a favur da las classas d’entradas bassas, sch’i na vegn betg fixada tras la lescha in’autra utilisaziun per distgargiar las classas d’entradas bassas.
 
-###### Art. 131 Taglias spezialas da consum[^105]*
+###### Art. 131 Taglias spezialas da consum[^108]*
 
 <sup>1</sup>
 
@@ -1478,9 +1478,9 @@ La Confederaziun po incassar taglias spezialas da consum sin:
 Ultra da quai po ella incassar:
 
 - a. in supplement sin la taglia da consum sin tut ils carburants, cun excepziun dals carburants d’aviatica;
-- b. ina taxa, sch’i vegnan duvrads per il vehichel a motor auters meds da propulsiun ch’ils carburants tenor l’alinea 1 litera e.[^106]
+- b. ina taxa, sch’i vegnan duvrads per il vehichel a motor auters meds da propulsiun ch’ils carburants tenor l’alinea 1 litera e.[^109]
 
-<sup>2bis</sup> Sch’ils meds finanzials na bastan betg per ademplir las incumbensas en connex cun il traffic aviatic ch’èn previsas en l’artitgel 87*b*, incassescha la Confederaziun in supplement sin la taglia da consum sin ils carburants d’aviatica.[^107]
+<sup>2bis</sup> Sch’ils meds finanzials na bastan betg per ademplir las incumbensas en connex cun il traffic aviatic ch’èn previsas en l’artitgel 87*b*, incassescha la Confederaziun in supplement sin la taglia da consum sin ils carburants d’aviatica.[^110]
 
 <sup>3</sup> Ils chantuns obtegnan 10 pertschient dal retgav net or da l’imposiziun da taglia sin vinars. Quests meds èn d’applitgar per cumbatter ils motivs e las consequenzas dal consum da substanzas che chaschunan dependenza.
 
@@ -1488,7 +1488,7 @@ Ultra da quai po ella incassar:
 
 <sup>1</sup> La Confederaziun po incassar ina taglia da bul sin vaglias, quittanzas da premias d’assicuranza e sin auters documents dal traffic commerzial; exclus da la taglia èn documents en connex cun fatgs funsils u ipotecars.
 
-<sup>2</sup> La Confederaziun po incassar ina taglia anticipada sin il retgav da facultads moviblas da chapital, sin gudogns da lottaria sco er sin prestaziuns d’assicuranzas. 10 pertschient dal retgav da taglia van als chantuns.[^108]
+<sup>2</sup> La Confederaziun po incassar ina taglia anticipada sin il retgav da facultads moviblas da chapital, sin gudogns da lottaria sco er sin prestaziuns d’assicuranzas. 10 pertschient dal retgav da taglia van als chantuns.[^111]
 
 ###### Art. 133 Dazis
 
@@ -1498,7 +1498,7 @@ La legislaziun davart ils dazis ed autras taxas sin la martganzia che va suror i
 
 Quai che la legislaziun federala inditgescha sco object da la taglia sin la plivalur, da las taglias spezialas da consum, da la taglia da bul e da la taglia anticipada u quai ch’ella declera sco liber da taglias, na dastga betg vegnir engrevgià dals chantuns e da las vischnancas cun taglias sumegliantas.
 
-###### Art. 135[^109] Gulivaziun da finanzas e da grevezzas
+###### Art. 135[^112] Gulivaziun da finanzas e da grevezzas
 
 <sup>1</sup> La Confederaziun decretescha prescripziuns davart ina gulivaziun da finanzas e da grevezzas commensurada tranter la Confederaziun ed ils chantuns sco er tranter ils chantuns.
 
@@ -1532,11 +1532,11 @@ Las partidas politicas gidan a furmar l’opiniun e la voluntad dal pievel.
 
 ###### Art. 138 Iniziativa dal pievel per ina revisiun totala da la Constituziun federala
 
-<sup>1</sup> 100 000 votantas e votants pon proponer, aifer 18 mais dapi la publicaziun uffiziala da lur iniziativa, ina revisiun totala da la Constituziun federala.[^110]
+<sup>1</sup> 100 000 votantas e votants pon proponer, aifer 18 mais dapi la publicaziun uffiziala da lur iniziativa, ina revisiun totala da la Constituziun federala.[^113]
 
 <sup>2</sup> Questa proposta è da suttametter al pievel per la votaziun.
 
-###### Art. 139[^111] Iniziativa dal pievel per ina revisiun parziala da la Constituziun federala
+###### Art. 139[^114] Iniziativa dal pievel per ina revisiun parziala da la Constituziun federala
 
 <sup>1</sup> 100 000 votantas e votants pon pretender ina revisiun parziala da la Constituziun federala, e quai entaifer 18 mais dapi la communicaziun uffiziala da lur iniziativa.
 
@@ -1548,11 +1548,11 @@ Las partidas politicas gidan a furmar l’opiniun e la voluntad dal pievel.
 
 <sup>5</sup> Ina iniziativa en furma d’in sboz elavurà vegn suttamessa a la votaziun dal pievel e dals chantuns. L’Assamblea federala recumonda d’acceptar u da refusar l’iniziativa. Ella po confruntar l’iniziativa cun ina cuntraproposta.
 
-###### Art. 139a[^112]
+###### Art. 139a[^115]
 
-###### Art. 139b[^113] Procedura en cas da la votaziun davart ina iniziativa cun ina cuntraproposta
+###### Art. 139b[^116] Procedura en cas da la votaziun davart ina iniziativa cun ina cuntraproposta
 
-<sup>1</sup> Las votantas ed ils votants decidan il medem mument davart l’iniziativa e davart la cuntraproposta.[^114]
+<sup>1</sup> Las votantas ed ils votants decidan il medem mument davart l’iniziativa e davart la cuntraproposta.[^117]
 
 <sup>2</sup> Els pon acceptar domadus projects en votaziun. En la dumonda decisiva pon els inditgar, a qual project ch’els dessan la preferenza en il cas che domadus vegnan acceptads.
 
@@ -1573,15 +1573,15 @@ Al pievel ed als chantuns vegnan preschentadas per la votaziun:
 Al pievel vegnan suttamessas per la votaziun:
 
 - a. las iniziativas dal pievel per ina revisiun totala da la Constituziun federala;
-- a<sup>bis</sup>.[^115] …
-- b.[^116] las iniziativas dal pievel per ina revisiun parziala da la Constituziun federala en furma d’ina proposta generala, las qualas èn vegnidas refusadas da l’Assamblea federala;
+- a<sup>bis</sup>.[^118] …
+- b.[^119] las iniziativas dal pievel per ina revisiun parziala da la Constituziun federala en furma d’ina proposta generala, las qualas èn vegnidas refusadas da l’Assamblea federala;
 - c. la dumonda, sch’i saja da realisar ina revisiun totala da la Constituziun federala, en cas ch’ils dus cussegls n’èn betg da la medema opiniun.
 
 ###### Art. 141 Referendum facultativ
 
 <sup>1</sup>
 
-Sche 50 000 votantas e votants u otg chantuns pretendan aifer 100 dis dapi la publicaziun uffiziala in votaziun davart in decret, alura vegnan suttamess a la votaziun dal pievel:[^117]
+Sche 50 000 votantas e votants u otg chantuns pretendan aifer 100 dis dapi la publicaziun uffiziala in votaziun davart in decret, alura vegnan suttamess a la votaziun dal pievel:[^120]
 
 - a. leschas federalas;
 - b. leschas federalas decleradas sco urgentas cun ina durada da validitad che surpassa in onn;
@@ -1589,11 +1589,11 @@ Sche 50 000 votantas e votants u otg chantuns pretendan aifer 100 dis dapi la pu
 - d. contracts internaziunals che
   - 1. èn da durada illimitada e nunvisabels,
   - 2. prevesan la participaziun ad in’organisaziun internaziunala,
-  - 3.[^118] cuntegnan disposiziuns impurtantas che fixeschan normas da dretg u da las qualas la realisaziun pretenda il decret da leschas federalas.
+  - 3.[^121] cuntegnan disposiziuns impurtantas che fixeschan normas da dretg u da las qualas la realisaziun pretenda il decret da leschas federalas.
 
-<sup>2</sup> …[^119]
+<sup>2</sup> …[^122]
 
-###### Art. 141a[^120] Realisaziun da contracts internaziunals
+###### Art. 141a[^123] Realisaziun da contracts internaziunals
 
 <sup>1</sup> Sch’il conclus d’approvaziun d’in contract internaziunal è suttamess al referendum obligatoric, po l’Assamblea federala integrar en quel las midadas constituziunalas che servan a la realisaziun dal contract.
 
@@ -1706,9 +1706,9 @@ L’Assamblea federala dispona dals servetschs dal parlament. Ella po consultar 
 La lescha prevesa disposiziuns per garantir ch’i dettia – en cas da divergenzas tranter las duas chombras – cunvegnas davart:
 
 - a. la valaivladad u la nunvalaivladad parziala d’ina iniziativa dal pievel;
-- b.[^121] la realisaziun d’ina iniziativa dal pievel ch’è vegnida acceptada dal pievel en furma d’ina proposta generala;
-- c.[^122] la realisaziun d’in conclus federal ch’il pievel ha approvà per iniziar ina revisiun totala da la Constituziun federala;
-- d. il preventiv u in supplement a tal.[^123]
+- b.[^124] la realisaziun d’ina iniziativa dal pievel ch’è vegnida acceptada dal pievel en furma d’ina proposta generala;
+- c.[^125] la realisaziun d’in conclus federal ch’il pievel ha approvà per iniziar ina revisiun totala da la Constituziun federala;
+- d. il preventiv u in supplement a tal.[^126]
 
 ###### Art. 157 Deliberaziun communabla
 
@@ -1738,9 +1738,9 @@ Il consentiment da la maioritad dals commembers da mintgin dals dus cussegls dov
 
 - a. la decleraziun d’urgenza da leschas federalas;
 - b. las disposiziuns da subvenziun sco er credits impegnativs e limits da pajaments che han per consequenza novas expensas unicas da pli che 20 milliuns francs u novas expensas periodicas da pli che 2 milliuns francs;
-- c.[^124] l’augment da las expensas cumplessivas en cas d’in basegn extraordinari da pajaments tenor l’artitgel 126 alinea 3.
+- c.[^127] l’augment da las expensas cumplessivas en cas d’in basegn extraordinari da pajaments tenor l’artitgel 126 alinea 3.
 
-<sup>4</sup> Cun in’ordinaziun po l’Assamblea federala adattar a la chareschia ils imports tenor l’alinea 3 litera b.[^125]
+<sup>4</sup> Cun in’ordinaziun po l’Assamblea federala adattar a la chareschia ils imports tenor l’alinea 3 litera b.[^128]
 
 ###### Art. 160 Dretg d’iniziativa e dretg da proposta
 
@@ -1849,7 +1849,7 @@ L’Assamblea federala ha ultra da quai las sequentas incumbensas e cumpetenzas:
 - i. Ella decida en conflicts da cumpetenzas tranter las autoritads federalas supremas.
 - k. Ella decida en dumondas da grazia e davart l’amnestia.
 
-<sup>2</sup> <sup></sup>L’Assamblea federala tracta ultra da quai fatschentas che stattan en la cumpetenza da la Confederaziun e che n’èn betg attribuidas ad in’autra autoritad.
+<sup>2<sup></sup></sup> L’Assamblea federala tracta ultra da quai fatschentas che stattan en la cumpetenza da la Confederaziun e che n’èn betg attribuidas ad in’autra autoritad.
 
 <sup>3</sup> La lescha po attribuir ulteriuras incumbensas e cumpetenzas a l’Assamblea federala.
 
@@ -1867,9 +1867,9 @@ Il Cussegl federal è l’autoritad directiva ed executiva suprema da la Confede
 
 <sup>2</sup> Ils commembers dal Cussegl federal vegnan elegids da l’Assamblea federala suenter mintga renovaziun totala dal Cussegl naziunal.
 
-<sup>3</sup> Ils commembers dal Cussegl federal vegnan elegids da l’Assamblea federala or da tut ils burgais svizzers ch’èn elegibels sco commembers dal Cussegl naziunal per la durada da quatter onns.[^126]
+<sup>3</sup> Ils commembers dal Cussegl federal vegnan elegids da l’Assamblea federala or da tut ils burgais svizzers ch’èn elegibels sco commembers dal Cussegl naziunal per la durada da quatter onns.[^129]
 
-<sup>4</sup> Latiers sto vegnir procurà che las regiuns dal pajais e las regiuns linguisticas vegnian represchentadas adequatamain.[^127]
+<sup>4</sup> Latiers sto vegnir procurà che las regiuns dal pajais e las regiuns linguisticas vegnian represchentadas adequatamain.[^130]
 
 ###### Art. 176 Presidi
 
@@ -1964,7 +1964,7 @@ Il Cussegl federal ha ultra da quai las suandantas incumbensas e cumpetenzas:
 
 <sup>2</sup> La lescha po surdar al Cussegl federal ulteriuras incumbensas e cumpetenzas.
 
-## 4. chapitel[^128] Tribunal federal ed autras autoritads giudizialas
+## 4. chapitel[^131] Tribunal federal ed autras autoritads giudizialas
 
 ###### Art. 188 Status dal Tribunal federal
 
@@ -1985,9 +1985,9 @@ Il Tribunal federal giuditgescha dispitas pervia da violaziun:
 - c. dal dretg interchantunal;
 - d. da dretgs chantunals constituziunals;
 - e. da l’autonomia communala e d’autras garanzias dals chantuns en favur da corporaziuns da dretg public;
-- f . da disposiziuns federalas e chantunalas davart il dretgs politics.
+- f . da disposiziuns federalas e chantunalas davart ils dretgs politics.
 
-<sup>1bis</sup> …[^129]
+<sup>1bis</sup> …[^132]
 
 <sup>2</sup> El giuditgescha dispitas tranter la Confederaziun ed ils chantuns u tranter chantuns.
 
@@ -2009,7 +2009,7 @@ Leschas federalas ed il dretg internaziunal èn decisivs per il Tribunal federal
 
 <sup>4</sup> Per recurs evidentamain nunfundads po la lescha prevair ina procedura simplifitgada.
 
-###### Art. 191a[^130] Ulteriuras autoritads giudizialas da la Confederaziun
+###### Art. 191a[^133] Ulteriuras autoritads giudizialas da la Confederaziun
 
 <sup>1</sup> La Confederaziun instituescha in tribunal penal; quest giuditgescha en emprima instanza cas penals che la lescha attribuescha a la giurisdicziun da la Confederaziun. La lescha po motivar ulteriuras cumpetenzas dal Tribunal penal federal.
 
@@ -2061,7 +2061,7 @@ La Constituziun federala revedida entiramain u parzialmain va en vigur suenter c
 
 ## 2. chapitel Disposiziuns transitoricas
 
-###### Art. 196 Disposiziuns transitoricas da la Constituziun federala dals 18 da december 1998 davart ina nova Constituziun federala[^131]
+###### Art. 196 Disposiziuns transitoricas da la Constituziun federala dals 18 da december 1998 davart ina nova Constituziun federala[^134]
 
 #### Disposiziun transitorica tar l’art. 84 (Transit da las Alps)
 
@@ -2075,7 +2075,7 @@ Il transferiment dal transport da rauba da transit sin la viafier sto esser term
 
 |  | fr. |
 |---|---|
-| a. per camiuns e camiuns-tracturs | [tab] |
+| a. per camiuns e camiuns-tracturs |  |
 | – da pli che 3,5 fin 12 tonnas | 650 |
 | – da pli che 12 fin 18 tonnas | 2000 |
 | – da pli che 18 fin 26 tonnas | 3000 |
@@ -2088,7 +2088,7 @@ Il transferiment dal transport da rauba da transit sin la viafier sto esser term
 
 <sup>3</sup> Las tariffas da la taxa pon vegnir adattadas cun ina lescha federala, sch’ils custs dal traffic sin las vias giustifitgeschan quai.
 
-<sup>4</sup> Ultra da quai po il Cussegl federal adattar cun in’ordinaziun las categorias da tariffas a partir da 12 tonnas tenor l’alinea 2 a midadas eventualas da las categorias da paisa en la Lescha federala dals 19 da december 1958[^132] davart il traffic sin via.
+<sup>4</sup> Ultra da quai po il Cussegl federal adattar cun in’ordinaziun las categorias da tariffas a partir da 12 tonnas tenor l’alinea 2 a midadas eventualas da las categorias da paisa en la Lescha federala dals 19 da december 1958[^135] davart il traffic sin via.
 
 <sup>5</sup> Il Cussegl federal fixescha tariffas graduadas correspundentamain per vehichels che n’èn betg en circulaziun en Svizra durant l’entir onn; el resguarda las expensas per l’incassament.
 
@@ -2096,19 +2096,19 @@ Il transferiment dal transport da rauba da transit sin la viafier sto esser term
 
 <sup>7</sup> Da questa taxa po vegnir desistì entiramain u parzialmain cun disposiziuns legalas.
 
-<sup>8</sup> Questa disposiziun vala fin a l’entrada en vigur da la Lescha dals 19 da december 1997<sup>[^133]</sup> davart il traffic cun camiuns pesants.
+<sup>8</sup> Questa disposiziun vala fin a l’entrada en vigur da la Lescha dals 19 da december 1997<sup>[^136]</sup> davart il traffic cun camiuns pesants.
 
-#### Disposiziuns transitoricas tar l’art. 86 (Impundaziun da taxas per incumbensas ed expensas en connex cun il traffic sin via), tar l’art. 87 (Viafiers ed ulteriurs meds da traffic) e tar l’art. 87a (Infrastructura da viafier)[^134]
+#### Disposiziuns transitoricas tar l’art. 86 (Impundaziun da taxas per incumbensas ed expensas en connex cun il traffic sin via), tar l’art. 87 (Viafiers ed ulteriurs meds da traffic) e tar l’art. 87a (Infrastructura da viafier)[^137]
 
 <sup>1</sup> Ils gronds projects da viafier cumpiglian la nova viafier transversala da las Alps (NVTA), la VIAFIER 2000, la colliaziun da la Svizra da l’ost e dal vest a la rait da viafier europeica d’auta prestaziun sco er la meglieraziun da las mesiras da protecziun cunter la canera lung ils trajects da viafier cun mesiras activas e passivas.
 
-<sup>2</sup> Fin che la tschainsida e la restituziun dal pajament anticipà dal fond tenor l’artitgel 87*a* alinea 2 n’è betg terminada, vegnan ils meds finanzials tenor l’artitgel 86 alinea 2 litera e assegnads a la finanziaziun speziala dal traffic sin via tenor l’artitgel 86 alinea 4 empè al fond tenor l’artitgel 86 alinea 2.[^135]
+<sup>2</sup> Fin che la tschainsida e la restituziun dal pajament anticipà dal fond tenor l’artitgel 87*a* alinea 2 n’è betg terminada, vegnan ils meds finanzials tenor l’artitgel 86 alinea 2 litera e assegnads a la finanziaziun speziala dal traffic sin via tenor l’artitgel 86 alinea 4 empè al fond tenor l’artitgel 86 alinea 2.[^138]
 
-<sup>2bis</sup> Il Cussegl federal po utilisar ils meds finanzials tenor l’alinea 2 fin ils 31 da december 2018 per finanziar l’infrastructura da viafier e suenter per tschainsir e per restituir il pajament anticipà dal fond tenor l’artitgel 87*a* alinea 2. Ils meds finanzials vegnan calculads tenor l’artitgel 86 alinea 2 litera e.[^136]
+<sup>2bis</sup> Il Cussegl federal po utilisar ils meds finanzials tenor l’alinea 2 fin ils 31 da december 2018 per finanziar l’infrastructura da viafier e suenter per tschainsir e per restituir il pajament anticipà dal fond tenor l’artitgel 87*a* alinea 2. Ils meds finanzials vegnan calculads tenor l’artitgel 86 alinea 2 litera e.[^139]
 
-<sup>2ter</sup> La procentuala tenor l’artitgel 86 alinea 2 litera f vala suenter 2 onns dapi l’entrada en vigur da questa disposiziun. Avant importa ella 5 pertschient.[^137]
+<sup>2ter</sup> La procentuala tenor l’artitgel 86 alinea 2 litera f vala suenter 2 onns dapi l’entrada en vigur da questa disposiziun. Avant importa ella 5 pertschient.[^140]
 
-<sup>3</sup> Ils gronds projects da viafier tenor l’alinea 1 vegnan finanziads sur il fond tenor l’artitgel 87*a* alinea 2.[^138]
+<sup>3</sup> Ils gronds projects da viafier tenor l’alinea 1 vegnan finanziads sur il fond tenor l’artitgel 87*a* alinea 2.[^141]
 
 <sup>4</sup> Ils quatter gronds projects da viafier tenor l’alinea 1 vegnan decretads en furma da leschas federalas. Per mintga grond project cumplessiv èn da cumprovar il basegn e la realisabilitad. Tar il project da la NVTA furman las singulas fasas da construcziun ina part da la lescha federala. L’Assamblea federala conceda ils meds finanzials necessaris cun credits d’impegn. Il Cussegl federal approva las etappas da construcziun e fixescha il plan da termins.
 
@@ -2132,98 +2132,98 @@ Fin al decret d’ina legislaziun federala èn ils chantuns obligads da renconus
 
 Ils chantuns pon mantegnair durant maximalmain 10 onns a partir da l’entrada en vigur da la constituziun las reglamentaziuns existentas che fan dependenta l’avertura da manaschis dal basegn per garantir l’existenza da parts considerablas d’in tschert rom da hotellaria.
 
-#### 8.[^139] …
+#### 8.[^142] …
 
 #### Disposiziun transitorica tar l’art. 110 al. 3 (Di da la festa naziunala)
 
 <sup>1</sup> Il Cussegl federal regla ils detagls fin che la legislaziun federala midada va en vigur.
 
-<sup>2</sup> Il di da la festa naziunala na vegn betg quintà tar il dumber dals firads tenor l’artitgel 18 alinea 2 da la Lescha da lavur dals 13 da mars 1964<sup>[^140]</sup>.
+<sup>2</sup> Il di da la festa naziunala na vegn betg quintà tar il dumber dals firads tenor l’artitgel 18 alinea 2 da la Lescha da lavur dals 13 da mars 1964<sup>[^143]</sup>.
 
-#### 10.[^141] …
+#### 10.[^144] …
 
 #### Disposiziun transitorica tar l’art. 113 (Prevenziun professiunala)
 
 Assicurads ch’appartegnan a la generaziun d’entrada e na disponan per quest motiv betg dal temp da contribuziun cumplain, duain obtegnair la protecziun minimala prescritta da la lescha e quai mintgamai tenor l’autezza da lur entrada da gudogn entaifer 10 fin 20 onns suenter l’entrada en vigur da la lescha.
 
-#### 12.[^142] …
+#### 12.[^145] …
 
-#### 13.[^143] Disposiziun transitorica tar l’art. 128 (Durada da l’imposiziun da taglia)
+#### 13.[^146] Disposiziun transitorica tar l’art. 128 (Durada da l’imposiziun da taglia)
 
 La taglia federala directa po vegnir incassada fin la fin da l’onn 2035.
 
-#### 14.[^144] Disposiziun transitorica tar l’art. 130 (Taglia sin la plivalur)[^145]
+#### 14.[^147] Disposiziun transitorica tar l’art. 130 (Taglia sin la plivalur)[^148]
 
-<sup>1</sup> La taglia sin la plivalur po vegnir incassada fin la fin da l’onn 2035.[^146]
+<sup>1</sup> La taglia sin la plivalur po vegnir incassada fin la fin da l’onn 2035.[^149]
 
 <sup>2</sup> Per garantir la finanziaziun da l’assicuranza d’invaliditad auza il Cussegl federal las tariffas da la taglia sin la plivalur dal 1. da schaner 2011 fin ils 31 da december 2017 sco suonda: …
 
-<sup>3</sup> Il retgav che resulta da l’augment tenor l’alinea 2 vegn attribuì cumplainamain al fond da cumpensaziun da l’assicuranza d’invaliditad.[^147]
+<sup>3</sup> Il retgav che resulta da l’augment tenor l’alinea 2 vegn attribuì cumplainamain al fond da cumpensaziun da l’assicuranza d’invaliditad.[^150]
 
-<sup>4</sup> Per garantir la finanziaziun da l’infrastructura da viafier auza il Cussegl federal las tariffas da taglia tenor l’artitgel 25 da la Lescha federala dals 12 da zercladur 2009[^148] davart la taglia sin la plivalur a partir dal 1. da schaner 2018 per 0,1 puncts procentuals, sch’il termin tenor l’alinea 1 vegn prolungà fin maximalmain ils 31 da december 2030.[^149]
+<sup>4</sup> Per garantir la finanziaziun da l’infrastructura da viafier auza il Cussegl federal las tariffas da taglia tenor l’artitgel 25 da la Lescha federala dals 12 da zercladur 2009[^151] davart la taglia sin la plivalur a partir dal 1. da schaner 2018 per 0,1 puncts procentuals, sch’il termin tenor l’alinea 1 vegn prolungà fin maximalmain ils 31 da december 2030.[^152]
 
-<sup>5</sup> Il retgav che resulta da l’augment tenor l’alinea 4 vegn attribuì cumplainamain al fond tenor l’artitgel 87*a*.[^150]
+<sup>5</sup> Il retgav che resulta da l’augment tenor l’alinea 4 vegn attribuì cumplainamain al fond tenor l’artitgel 87*a*.[^153]
 
-#### 15.[^151] …
+#### 15.[^154] …
 
-#### 16.[^152] …
+#### 16.[^155] …
 
-###### Art. 197[^153] Disposiziuns transitoricas suenter l’acceptaziun da la Constituziun federala dals 18 d’avrigl 1999
+###### Art. 197[^156] Disposiziuns transitoricas suenter l’acceptaziun da la Constituziun federala dals 18 d’avrigl 1999
 
 #### Adesiun da la Svizra a l’ONU
 
 <sup>1</sup> La Svizra aderescha a l’Organisaziun da las Naziuns Unidas.
 
-<sup>2</sup> Il Cussegl federal vegn autorisà da drizzar al secretari general da l’Organisaziun da las Naziuns Unidas (ONU) ina dumonda da la Svizra da vegnir recepida en questa organisaziun ed in’explicaziun davart l’adempliment da las obligaziuns cuntegnidas en la Charta da las Naziuns Unidas[^154].
+<sup>2</sup> Il Cussegl federal vegn autorisà da drizzar al secretari general da l’Organisaziun da las Naziuns Unidas (ONU) ina dumonda da la Svizra da vegnir recepida en questa organisaziun ed in’explicaziun davart l’adempliment da las obligaziuns cuntegnidas en la Charta da las Naziuns Unidas[^157].
 
-#### 2.[^155] Disposiziun transitorica tar l’art. 62 (Fatgs da scola)
+#### 2.[^158] Disposiziun transitorica tar l’art. 62 (Fatgs da scola)
 
-A partir da l’entrada en vigur dal conclus federal dals 3 d’october 2003[^156] davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns surpiglian ils chantuns las prestaziuns da fin uss da l’assicuranza d’invalids vi da la scolaziun speziala (inclusiv l’educaziun prescolara pedagogic-curativa tenor l’artitgel 19 da la Lescha federala dals 19 da zercladur 1959[^157] davart l’assicuranza d’invalids), fin ch’els disponan da concepts da scolaziun speziala ch’èn approvads dal chantun, almain dentant durant trais onns.
+A partir da l’entrada en vigur dal conclus federal dals 3 d’october 2003[^159] davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns surpiglian ils chantuns las prestaziuns da fin uss da l’assicuranza d’invalids vi da la scolaziun speziala (inclusiv l’educaziun prescolara pedagogic-curativa tenor l’artitgel 19 da la Lescha federala dals 19 da zercladur 1959[^160] davart l’assicuranza d’invalids), fin ch’els disponan da concepts da scolaziun speziala ch’èn approvads dal chantun, almain dentant durant trais onns.
 
-#### 3.[^158] Disposiziun transitorica tar l’art. 83 (Vias naziunalas)
+#### 3.[^161] Disposiziun transitorica tar l’art. 83 (Vias naziunalas)
 
-Ils chantuns construeschan las vias naziunalas ch’èn enumeradas en il conclus federal dals 21 da zercladur 1960[^159] davart la rait da las vias naziunalas (stadi tar l’entrada en vigur dal conclus federal dals 3 d’october 2003[^160] davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns) tenor las prescripziuns e sut la surveglianza suprema da la Confederaziun. La Confederaziun ed ils chantuns portan communablamain ils custs. La part dals custs dals singuls chantuns sa drizza tenor la grevezza che las vias naziunalas muntan per els, tenor lur interess per talas vias e tenor lur capacitad finanziala.
+Ils chantuns construeschan las vias naziunalas ch’èn enumeradas en il conclus federal dals 21 da zercladur 1960[^162] davart la rait da las vias naziunalas (stadi tar l’entrada en vigur dal conclus federal dals 3 d’october 2003[^163] davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns) tenor las prescripziuns e sut la surveglianza suprema da la Confederaziun. La Confederaziun ed ils chantuns portan communablamain ils custs. La part dals custs dals singuls chantuns sa drizza tenor la grevezza che las vias naziunalas muntan per els, tenor lur interess per talas vias e tenor lur capacitad finanziala.
 
-#### 4.[^161] Disposiziun transitorica tar l’art. 112b (Promoziun da l’integraziun d’invalids)
+#### 4.[^164] Disposiziun transitorica tar l’art. 112b (Promoziun da l’integraziun d’invalids)
 
-A partir da l’entrada en vigur dal conclus federal dals 3 d’october 2003[^162] davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns surpiglian ils chantuns las prestaziuns da fin uss da l’assicuranza d’invalids vi da stabiliments, chasas da dimora e lavuratoris, fin ch’els disponan da concepts approvads dal chantun en favur dals invalids, che reglan la concessiun da contribuziuns vi da la construcziun e vi da la gestiun d’instituziuns che dattan accoglientscha a persunas extrachantunalas, almain dentant durant trais onns.
+A partir da l’entrada en vigur dal conclus federal dals 3 d’october 2003[^165] davart la refurma da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns surpiglian ils chantuns las prestaziuns da fin uss da l’assicuranza d’invalids vi da stabiliments, chasas da dimora e lavuratoris, fin ch’els disponan da concepts approvads dal chantun en favur dals invalids, che reglan la concessiun da contribuziuns vi da la construcziun e vi da la gestiun d’instituziuns che dattan accoglientscha a persunas extrachantunalas, almain dentant durant trais onns.
 
-#### 5.[^163] Disposiziuns transitoricas tar l’art. 112c (Agid als attempads ed als impedids)
+#### 5.[^166] Disposiziuns transitoricas tar l’art. 112c (Agid als attempads ed als impedids)
 
-Las prestaziuns da fin uss tenor l’artitgel 101<sup>bis</sup> da la Lescha federala dals 20 da december 1946[^164] davart l’assicuranza per vegls e survivents per l’agid e per la tgira dals attempads e dals impedids a chasa vegnan pajadas vinavant dals chantuns fin a l’entrada en vigur d’ina regulaziun chantunala da finanziaziun per l’agid e per la tgira a chasa.
+Las prestaziuns da fin uss tenor l’artitgel 101<sup>bis</sup> da la Lescha federala dals 20 da december 1946[^167] davart l’assicuranza per vegls e survivents per l’agid e per la tgira dals attempads e dals impedids a chasa vegnan pajadas vinavant dals chantuns fin a l’entrada en vigur d’ina regulaziun chantunala da finanziaziun per l’agid e per la tgira a chasa.
 
-#### 7.[^165] Disposiziun transitorica tar l’art. 120 (Tecnologia da gens en il sectur betg uman)
+#### 7.[^168] Disposiziun transitorica tar l’art. 120 (Tecnologia da gens en il sectur betg uman)
 
 L’agricultura svizra n’utilisescha nagins organissems modifitgads geneticamain durant tschintg onns suenter che questa disposiziun constituziunala è vegnida acceptada. En spezial na dastgan ni vegnir importads ni vegnir mess en circulaziun:
 
 - a. plantas, parts da plantas e semenza modifitgadas geneticamain ch’èn ablas da sa multiplitgar e ch’èn destinadas per vegnir utilisadas or en il liber tar l’agricultura, tar l’orticultura u tar la selvicultura;
 - b. animals modifitgads geneticamain ch’èn destinads per la producziun da victualias e d’auters products agriculs.
 
-#### 8.[^166] Disposiziun transitorica tar l’art. 121 (Dimora e domicil da persunas estras)
+#### 8.[^169] Disposiziun transitorica tar l’art. 121 (Dimora e domicil da persunas estras)
 
 Il legislatur sto definir ed agiuntar ils causals tenor artitgel 121 alinea 3 e decretar las prescripziuns penalas davart l’entrada illegala tenor artitgel 121 alinea 6 entaifer maximalmain 5 onns dapi l’acceptanza da l’artitgel 121 alineas 3–6 tras il pievel ed ils chantuns.
 
-#### 9.[^167] Disposiziun transitorica tar l’art. 75b (Abitaziuns secundaras)
+#### 9.[^170] Disposiziun transitorica tar l’art. 75b (Abitaziuns secundaras)
 
 <sup>1</sup> Sche la legislaziun correspundenta n’entra betg en vigur entaifer dus onns suenter che l’artitgel 75*b* è vegnì acceptà, decretescha il Cussegl federal in’ordinaziun cun las disposiziuns executivas necessarias davart la construcziun, davart la vendita e davart l’inscripziun en il register funsil.
 
 <sup>2</sup> Permissiuns da construcziun per abitaziuns secundaras, che vegnan concedidas tranter il 1. da schaner da l’onn che suonda l’acceptaziun da l’artitgel 75*b* e la data che las disposiziuns executivas entran en vigur, èn nunvalaivlas.
 
-#### 10.[^168] Disposiziun transitorica tar l’art. 95 al. 3
+#### 10.[^171] Disposiziun transitorica tar l’art. 95 al. 3
 
 Fin che las disposiziuns legalas entran en vigur, decretescha il Cussegl federal las disposiziuns executivas necessarias entaifer in onn suenter che l’alinea 3 da l’artitgel 95 è vegnì acceptà dal pievel e dals chantuns.
 
-#### 11.[^169] Disposiziun transitorica tar l’art. 121a (Regulaziun da l’immigraziun)
+#### 11.[^172] Disposiziun transitorica tar l’art. 121a (Regulaziun da l’immigraziun)
 
 <sup>1</sup> Contracts internaziunals che s’opponan a l’artitgel 121*a* ston vegnir tractads da nov ed adattads entaifer 3 onns suenter ch’el è vegnì acceptà tras il pievel ed ils chantuns.
 
 <sup>2</sup> Sche la legislaziun executiva n’è betg anc entrada en vigur 3 onns suenter che l’artitgel 121*a* è vegnì acceptà tras il pievel ed ils chantuns, decretescha il Cussegl federal per quest termin a maun d’ina ordinaziun las disposiziuns executivas transitoricas.
 
-#### 12.[^170] Disposiziun transitorica tar l’art 10a (Scumond da cuvrir l’atgna fatscha)
+#### 12.[^173] Disposiziun transitorica tar l’art 10a (Scumond da cuvrir l’atgna fatscha)
 
 La legislaziun executiva tar l’artitgel 10*a* sto vegnir elavurada entaifer 2 onns suenter che quel è vegnì acceptà dal pievel e dals chantuns.
 
-#### 13.[^171] Disposiziun transitorica tar l’art. 117b (Tgira)
+#### 13.[^174] Disposiziun transitorica tar l’art. 117b (Tgira)
 
 <sup>1</sup>
 
@@ -2239,21 +2239,25 @@ En il rom da sias cumpetenzas decretescha la Confederaziun disposiziuns executiv
 
 <sup>2</sup> L’Assamblea federala deliberescha las disposiziuns executivas legalas entaifer 4 onns suenter l’acceptaziun da l’artitgel 117*b* tras il pievel ed ils chantuns. Fin che las disposiziuns executivas legalas entran en vigur prenda il Cussegl federal – entaifer 18 mais suenter l’acceptaziun da l’artitgel 117*b* tras il pievel ed ils chantuns – mesiras efficazias per eliminar la mancanza da tgirunzas e tgirunzs diplomads.
 
-Data da l’entrada en vigur: 1. da schaner 2000[^172]
+#### 14.[^175] Disposiziun transitorica tar l’art. 118 al. 2 lit. b (Protecziun da la sanadad)
+
+L’Assamblea federala deliberescha las disposiziuns executivas legalas entaifer 3 onns suenter l’acceptaziun da l’artitgel 118 alinea 2 litera b tras il pievel ed ils chantuns.
+
+Data da l’entrada en vigur: 1. da schaner 2000[^176]
 
 # Disposiziuns finalas dal Conclus federal dals 18 da december 1998 davart ina nova Constituziun federala
 
 II
 
-<sup>1</sup> La Constituziun federala da la Confederaziun svizra dals 29 da matg 1874<sup>[^173]</sup> vegn abrogada.
+<sup>1</sup> La Constituziun federala da la Confederaziun svizra dals 29 da matg 1874<sup>[^177]</sup> vegn abrogada.
 
 <sup>2</sup> Las sequentas disposiziuns da la Constituziun federala ch’èn da transferir en il dretg legal valan vinavant fin al mument che las disposiziuns legalas correspundentas entran en vigur:
 
-a. Art. 32<sup>quater</sup> al. 6*[^174]*
+a. Art. 32<sup>quater</sup> al. 6[^178]
 
 Il commerzi ambulant cun bavrondas alcoholicas sco er la vendita ambulanta da talas èn scumandads.
 
-b. Art. 36<sup>quinquies</sup> al.1 emprima construcziun, 2 segunda–davosa construcziun e 4 segunda construcziun*<sup>[^175]</sup>*
+b. Art. 36<sup>quinquies</sup> al.1 emprima construcziun, 2 segunda–davosa construcziun e 4 segunda construcziun<sup>[^179]</sup>
 
 <sup>1</sup> La Confederaziun incassa sin vehichels e chars annexs svizzers cun ina paisa totala fin a mintgamai 3,5 tonnas ina taxa annuala da 40 francs per il diever da las vias naziunalas d’emprima e segunda classa. …
 
@@ -2261,7 +2265,7 @@ b. Art. 36<sup>quinquies</sup> al.1 emprima construcziun, 2 segunda–davosa con
 
 <sup>4</sup> … La lescha po extender la taxa sin ulteriuras categorias da vehichels che na suttastattan betg a la taxa per il traffic da camiuns pesants.
 
-c. Art. 121<sup>bis</sup> al. 1, 2 ed al. 3 emprima e segunda construcziun*<sup>[^176]</sup>*
+c. Art. 121<sup>bis</sup> al. 1, 2 ed al. 3 emprima e segunda construcziun<sup>[^180]</sup>
 
 <sup>1</sup> Decida l’Assamblea federala ina cuntraproposta, vegnan preschentads als votants sin il medem cedel da votar trais dumondas. Mintga votant po declerar senza restricziun:
 
@@ -2281,7 +2285,7 @@ IV
 
 <sup>1</sup> Quest conclus vegn suttamess a la votaziun dal pievel e dals chantuns.
 
-<sup>2</sup> L’Assamblea federala determinescha l’entrada en vigur.
+<sup>2</sup> L’Assamblea federala determinescha l’entrada en vigur..
 
 [^1]: Acceptà en la votaziun dal pievel dals 18 d’avr. 1999 (COF dals 18 da dec. 1998, COCF dals 11 d’avust 1999 – AS 1999 2556; BBl 1997 I 1, 1999 162 5986).
 [^2]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
@@ -2289,24 +2293,24 @@ IV
 [^4]: * Cun disposiziun transitorica.
 [^5]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. da schan. 2007 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 8 da mars 2005 –AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
 [^6]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi ils 12 da favr. 2017 (COF dals 30 da sett. 2016, COCF dals 13 d’avr. 2017 – AS 2017 2643; BBl 2015 769 1327, 2017 3387).
-[^7]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^8]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^7]: Acceptà en la votaziun dal pievel dals 13 da favr. 2022, en vigur dapi ils 13 da favr. 2022 (COF dal 1. d’oct. 2021, COCF dals 11 d’avr. 2022 – AS 2022 241; BBl 2019 6883, 2020 7049, 2021 2315, 2022 895).
+[^8]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^9]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^10]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^11]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^12]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^13]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^14]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^15]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^15]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^16]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^17]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^18]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^19]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^20]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
-[^21]: * Cun disposiziun transitorica.
-[^22]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^23]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^24]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^17]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^18]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^19]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^20]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^21]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^22]: * Cun disposiziun transitorica.
+[^23]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^24]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^25]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^26]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^27]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
@@ -2319,143 +2323,147 @@ IV
 [^34]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^35]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
 [^36]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
-[^37]: Acceptà en la votaziun dal pievel dals 23 da sett. 2012, en vigur dapi ils 23 da sett. 2012 (COF dals 15 da mars 2012, COCF dals 29 da schan. 2013 – AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135).
-[^38]: Acceptà en la votaziun dal pievel dals 29 da nov. 2009, en vigur dapi ils 29 da nov. 2009 (COF dals 12 da zer. 2009, COCF dals 5 da matg 2010 – AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437).
-[^39]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^40]: Acceptà en la votaziun dal pievel dals 11 da mars 2012, en vigur dapi ils 11 da mars 2012 (COF dals 17 da zer. 2011, COCF dals 20 da zer. 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^41]: * Cun disposiziun transitorica.
-[^42]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^43]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^44]: * Cun disposiziun transitorica.
+[^37]: Acceptà en la votaziun dal pievel dals 21 da matg 2006, en vigur dapi ils 21 da matg 2006 (COF dals 16 da dec. 2005, COCF dals 27 da fan. 2006 – AS 2006 3033; BBl 2005 5479 5547 7273, 2006 6725).
+[^38]: Acceptà en la votaziun dal pievel dals 23 da sett. 2012, en vigur dapi ils 23 da sett. 2012 (COF dals 15 da mars 2012, COCF dals 29 da schan. 2013 – AS 2013 435; BBl 2009 613, 2010 1, 2012 3443 6899, 2013 1135).
+[^39]: Acceptà en la votaziun dal pievel dals 29 da nov. 2009, en vigur dapi ils 29 da nov. 2009 (COF dals 12 da zer. 2009, COCF dals 5 da matg 2010 – AS 2010 2161; BBl 2008 6851 7603, 2009 4381, 2010 3437).
+[^40]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^41]: Acceptà en la votaziun dal pievel dals 11 da mars 2012, en vigur dapi ils 11 da mars 2012 (COF dals 17 da zer. 2011, COCF dals 20 da zer. 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^42]: * Cun disposiziun transitorica.
+[^43]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^44]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^45]: * Cun disposiziun transitorica.
-[^46]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^47]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^48]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018, al. 2 lit. g e 3 lit. g en vigur dapi il 1. da schan. 2020 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^49]: * Cun disposiziun transitorica.
+[^46]: * Cun disposiziun transitorica.
+[^47]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^48]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^49]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018, al. 2 lit. g e 3 lit. g en vigur dapi il 1. da schan. 2020 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
 [^50]: * Cun disposiziun transitorica.
-[^51]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^52]: * Cun disposiziun transitorica.
-[^53]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^54]: Acceptà en la votaziun dal pievel dals 23 da sett. 2018, en vigur dapi ils 23 da sett. 2018 (COF dals 13 da mars 2018, COCF dals 21 da schan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
-[^55]: * Cun disposiziun transitorica.
+[^51]: * Cun disposiziun transitorica.
+[^52]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^53]: * Cun disposiziun transitorica.
+[^54]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^55]: Acceptà en la votaziun dal pievel dals 23 da sett. 2018, en vigur dapi ils 23 da sett. 2018 (COF dals 13 da mars 2018, COCF dals 21 da schan. 2019 – AS 2019 525; BBl 2016 1791, 2017 5901, 2018 1859, 2019 1311).
 [^56]: * Cun disposiziun transitorica.
-[^57]: Acceptà en la votaziun dal pievel dals 3 da mars 2013, en vigur dapi ils 3 da mars 2013 (COF dals 15 da nov. 2012 e dals 30 d’avr. 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
-[^58]: * Cun disposiziun transitorica.
+[^57]: * Cun disposiziun transitorica.
+[^58]: Acceptà en la votaziun dal pievel dals 3 da mars 2013, en vigur dapi ils 3 da mars 2013 (COF dals 15 da nov. 2012 e dals 30 d’avr. 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
 [^59]: * Cun disposiziun transitorica.
-[^60]: Acceptà en la votaziun dal pievel dals 24 da sett. 2017, en vigur dapi ils 24 da sett. 2017 (COF dals 14 da mars 2017, COCF dals 30 da nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829).
-[^61]: Acceptà en la votaziun dal pievel dals 11 da mars 2012, en vigur dapi ils 11 da mars 2012 (COF dals 29 da sett. 2011, COCF dals 20 da zer. 2012 – AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
-[^62]: * Cun disposiziun transitorica.
-[^63]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^60]: * Cun disposiziun transitorica.
+[^61]: Acceptà en la votaziun dal pievel dals 24 da sett. 2017, en vigur dapi ils 24 da sett. 2017 (COF dals 14 da mars 2017, COCF dals 30 da nov. 2017 – AS 2017 6735; BBl 2014 6135, 2015 5753, 2017 2495 7829).
+[^62]: Acceptà en la votaziun dal pievel dals 11 da mars 2012, en vigur dapi ils 11 da mars 2012 (COF dals 29 da sett. 2011, COCF dals 20 da zer. 2012 – AS 2012 3629; BBl 2009 7019, 2010 7961, 2012 6623).
+[^63]: * Cun disposiziun transitorica.
 [^64]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^65]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^66]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^67]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^66]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^67]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^68]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^69]: * Cun disposiziun transitorica.
-[^70]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^71]: * Cun disposiziun transitorica.
+[^69]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^70]: * Cun disposiziun transitorica.
+[^71]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
 [^72]: * Cun disposiziun transitorica.
-[^73]: Acceptà en la votaziun dal pievel dals 18 da matg 2014, en vigur dapi ils 18 da matg 2014 (COF dals 19 da sett. 2013, COCF dals 18 d’avust 2014 – AS 2014 2769; BBl 2010 2939, 2011 4435, 2013 7347, 2014 6349).
-[^74]: Acceptà en la votaziun dal pievel dals 28 da nov. 2021, en vigur dapi ils 28 da nov. 2021 (COF dals 18 da zer. 2021, COCF dals 11 d’avr. 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
-[^75]: * Cun disposiziun transitorica.
-[^76]: Acceptà en la votaziun dal pievel dals 17 da matg 2009, en vigur dapi ils 17 da matg 2009 (COF dals 3 d’oct. 2008, COCF dals 21 d’oct. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
-[^77]: Acceptà en la votaziun dal pievel dals 7 da mars 2010, en vigur dapi ils 7 da mars 2010 (COF dals 25 da sett. 2009, COCF dals 15 d’avr. 2010 – AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
-[^78]: Acceptà en la votaziun dal pievel dals 14 da zer. 2015, en vigur dapi ils 14 da zer. 2015 (COF dals 12 da dec. 2014, COCF dals 21 d’avust 2015 – AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
-[^79]: Acceptà en la votaziun dal pievel dals 7 da favr. 1999, en vigur dapi il 1. da schan 2000 (COF dals 26 da zer. 1998, COCF dals 23 da mars 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
-[^80]: * Cun disposiziun transitorica.
-[^81]: * Cun disposiziun transitorica.
-[^82]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi ils 9 da favr. 2014 (COF dals 27 da sett. 2013, COCF dals 13 matg 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^83]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^84]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^85]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^73]: * Cun disposiziun transitorica.
+[^74]: Acceptà en la votaziun dal pievel dals 18 da matg 2014, en vigur dapi ils 18 da matg 2014 (COF dals 19 da sett. 2013, COCF dals 18 d’avust 2014 – AS 2014 2769; BBl 2010 2939, 2011 4435, 2013 7347, 2014 6349).
+[^75]: Acceptà en la votaziun dal pievel dals 28 da nov. 2021, en vigur dapi ils 28 da nov. 2021 (COF dals 18 da zer. 2021, COCF dals 11 d’avr. 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
+[^76]: * Cun disposiziun transitorica.
+[^77]: Acceptà en la votaziun dal pievel dals 13 da favr. 2022, en vigur dapi ils 13 da favr. 2022 (COF dal 1. d’oct. 2021, COCF dals 11 d’avr. 2022 – AS 2022 241; BBl 2019 6883, 2020 7049, 2021 2315, 2022 895).
+[^78]: * Cun disposiziun transitorica.
+[^79]: Acceptà en la votaziun dal pievel dals 17 da matg 2009, en vigur dapi ils 17 da matg 2009 (COF dals 3 d’oct. 2008, COCF dals 21 d’oct. 2009 – AS 2009 5325; BBl 2005 6001, 2006 7591, 2008 8229, 2009 7539).
+[^80]: Acceptà en la votaziun dal pievel dals 7 da mars 2010, en vigur dapi ils 7 da mars 2010 (COF dals 25 da sett. 2009, COCF dals 15 d’avr. 2010 – AS 2010 1569; BBl 2007 6713, 2009 6649, 2010 2625).
+[^81]: Acceptà en la votaziun dal pievel dals 14 da zer. 2015, en vigur dapi ils 14 da zer. 2015 (COF dals 12 da dec. 2014, COCF dals 21 d’avust 2015 – AS 2015 2887; BBl 2013 5853, 2014 9675, 2015 6313).
+[^82]: Acceptà en la votaziun dal pievel dals 7 da favr. 1999, en vigur dapi il 1. da schan 2000 (COF dals 26 da zer. 1998, COCF dals 23 da mars 1999 – AS 1999 1341; BBl 1997 III 653, 1998 3473, 1999 2912 8768).
+[^83]: * Cun disposiziun transitorica.
+[^84]: * Cun disposiziun transitorica.
+[^85]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi ils 9 da favr. 2014 (COF dals 27 da sett. 2013, COCF dals 13 matg 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
 [^86]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^87]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi ils 9 da favr. 2014 (COF dals 27 da sett. 2013, COCF dals 13 matg 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^88]: * Cun disposiziun transitorica.
-[^89]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. da schan. 2007 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 8 da mars 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^90]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. d’avr. 2003 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 24 da sett. 2002 – AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^91]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^92]: Acceptà en la votaziun dal pievel dals 8 da favr. 2004, en vigur dapi ils 8 da favr. 2004 (COF dals 20 da zer. 2003, COCF dals 21 d’avr. 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
-[^93]: Acceptà en la votaziun dal pievel dals 30 da nov. 2008, en vigur dapi ils 30 da nov. 2008 (COF dals 13 da zer. 2008, COCF dals 23 da schan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
-[^94]: Acceptà en la votaziun dal pievel dals 18 da matg 2014, en vigur dapi ils 18 da matg 2014 (COCF dals 20 da favr. 2014 – AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
-[^95]: Acceptà en la votaziun dal pievel dals 2 da dec. 2001, en vigur dapi ils 2 da dec. 2001 (COF dals 22 da zer. 2001, COCF dals 4 da favr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^96]: * Cun disposiziun transitorica.
-[^97]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^98]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^99]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^87]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^88]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^89]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^90]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi ils 9 da favr. 2014 (COF dals 27 da sett. 2013, COCF dals 13 matg 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^91]: * Cun disposiziun transitorica.
+[^92]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. da schan. 2007 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 8 da mars 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^93]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. d’avr. 2003 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 24 da sett. 2002 – AS 2002 3148; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^94]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^95]: Acceptà en la votaziun dal pievel dals 8 da favr. 2004, en vigur dapi ils 8 da favr. 2004 (COF dals 20 da zer. 2003, COCF dals 21 d’avr. 2004 – AS 2004 2341; BBl 2000 3336, 2001 3433, 2003 4434, 2004 2199).
+[^96]: Acceptà en la votaziun dal pievel dals 30 da nov. 2008, en vigur dapi ils 30 da nov. 2008 (COF dals 13 da zer. 2008, COCF dals 23 da schan. 2009 – AS 2009 471; BBl 2006 3657, 2007 5369, 2008 5245, 2009 605).
+[^97]: Acceptà en la votaziun dal pievel dals 18 da matg 2014, en vigur dapi ils 18 da matg 2014 (COCF dals 20 da favr. 2014 – AS 2014 2771; BBl 2009 7021, 2011 4435, 2012 8819, 2014 6349 1779).
+[^98]: Acceptà en la votaziun dal pievel dals 2 da dec. 2001, en vigur dapi ils 2 da dec. 2001 (COF dals 22 da zer. 2001, COCF dals 4 da favr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^99]: * Cun disposiziun transitorica.
 [^100]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^101]: * Cun disposiziun transitorica.
-[^102]: Dal 1. da schan. 2018 fin maximalmain ils 31 da dec. 2027 importa la taxa speziala per prestaziuns dal sectur d’alloschament 3,7 % (art. 25 al. 4 da la LF dals 12 da zer. 2009 davart la taglia sin la plivalur – SR 641.20).
-[^103]: Dal 1. da schan. 2018 fin maximalmain ils 31 da dec. 2030 importan las taxas da la taglia sin la plivalur 7,7 % (taxa normala) e 2,5 % (taxa reducida) (art. 25 al. 1 e 2 da la LF dals 12 da zer. 2009 davart la taglia sin la plivalur – SR 641.20).
-[^104]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^105]: * Cun disposiziun transitorica.
-[^106]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^107]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^108]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^109]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^110]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^111]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^112]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Abolì en la votaziun dal pievel dals 27 da sett. 2009, cun effect dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Quest art. n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
-[^113]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, entrada en vigur dals al. 2 e 3 il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). L’al. 1 n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
+[^101]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^102]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^103]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^104]: * Cun disposiziun transitorica.
+[^105]: Dal 1. da schan. 2018 fin maximalmain ils 31 da dec. 2027 importa la taxa speziala per prestaziuns dal sectur d’alloschament 3,7 % (art. 25 al. 4 da la LF dals 12 da zer. 2009 davart la taglia sin la plivalur – SR 641.20).
+[^106]: Dal 1. da schan. 2018 fin maximalmain ils 31 da dec. 2030 importan las taxas da la taglia sin la plivalur 7,7 % (taxa normala) e 2,5 % (taxa reducida) (art. 25 al. 1 e 2 da la LF dals 12 da zer. 2009 davart la taglia sin la plivalur – SR 641.20).
+[^107]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^108]: * Cun disposiziun transitorica.
+[^109]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^110]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^111]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^112]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^113]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
 [^114]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^115]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Abolì en la votaziun dal pievel dals 27 da sett. 2009, cun effect dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Questa lit. n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
-[^116]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^117]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^118]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^119]: Abolì en la votaziun dal pievel dals 9 da favr. 2003, cun effect dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^115]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Abolì en la votaziun dal pievel dals 27 da sett. 2009, cun effect dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Quest art. n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
+[^116]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, entrada en vigur dals al. 2 e 3 il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960). L’al. 1 n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
+[^117]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^118]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Abolì en la votaziun dal pievel dals 27 da sett. 2009, cun effect dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Questa lit. n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
+[^119]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
 [^120]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^121]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^122]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
-[^123]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, entrada en vigur da las lit. a e d il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
-[^124]: Acceptà en la votaziun dal pievel dals 2 da dec. 2001, en vigur dapi ils 2 da dec. 2001 (COF dals 22 da zer. 2001, COCF dals 4 da favr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^125]: Acceptà en la votaziun dal pievel dals 2 da dec. 2001 (COF dals 22 da zer. 2001, COCF dals 4 da favr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
-[^126]: Acceptà en la votaziun dal pievel dals 7 da favr. 1999, en vigur dapi il 1. da schan. 2000 (COF dals 9 d’oct. 1998, COCF dals 2 da mars 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^127]: Acceptà en la votaziun dal pievel dals 7 da favr. 1999, en vigur dapi il 1. da schan. 2000 (COF dals 9 d’oct. 1998, COCF dals 2 da mars 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
-[^128]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. da schan. 2007 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 8 da mars 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
-[^129]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Abolì en la votaziun dal pievel dals 27 da sett. 2009, cun effect dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Quest al. n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
-[^130]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, entrada en vigur da l’al. 1 il 1. d’avr. 2003, entrada en vigur dals al. 2 e 3 il 1. da sett. 2005 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 24 da sett. 2002 e dals 2 da mars 2005 – AS 2002 3148, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
-[^131]: Acceptà en la votaziun dal pievel dals 3 da mars 2002, en vigur dapi ils 3 da mars 2002 (COF dals 5 d’oct. 2001, COCF dals 26 d’avr. 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^132]: SR 741.01
-[^133]: SR 641.81
-[^134]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^135]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^136]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^121]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^122]: Abolì en la votaziun dal pievel dals 9 da favr. 2003, cun effect dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^123]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, en vigur dapi il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^124]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^125]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719).
+[^126]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003, entrada en vigur da las lit. a e d il 1. d’avust 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003, COF dals 19 da zer. 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111 3954 3960).
+[^127]: Acceptà en la votaziun dal pievel dals 2 da dec. 2001, en vigur dapi ils 2 da dec. 2001 (COF dals 22 da zer. 2001, COCF dals 4 da favr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^128]: Acceptà en la votaziun dal pievel dals 2 da dec. 2001 (COF dals 22 da zer. 2001, COCF dals 4 da favr. 2002 – AS 2002 241; BBl 2000 4653, 2001 2387 2878, 2002 1209).
+[^129]: Acceptà en la votaziun dal pievel dals 7 da favr. 1999, en vigur dapi il 1. da schan. 2000 (COF dals 9 d’oct. 1998, COCF dals 2 da mars 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^130]: Acceptà en la votaziun dal pievel dals 7 da favr. 1999, en vigur dapi il 1. da schan. 2000 (COF dals 9 d’oct. 1998, COCF dals 2 da mars 1999 – AS 1999 1239; BBl 1993 IV 554, 1994 III 1370, 1998 4800, 1999 2475 8768).
+[^131]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, en vigur dapi il 1. da schan. 2007 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 8 da mars 2005 – AS 2002 3148, 2006 1059; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202).
+[^132]: Acceptà en la votaziun dal pievel dals 9 da favr. 2003 (COF dals 4 d’oct. 2002, COCF dals 25 da mars 2003 – AS 2003 1949; BBl 2001 4803 6080, 2002 6485, 2003 3111). Abolì en la votaziun dal pievel dals 27 da sett. 2009, cun effect dapi ils 27 da sett. 2009 (COF dals 19 da dec. 2008, COCF dal 1. da dec. 2009 – AS 2009 6409; BBl 2008 2891 2907, 2009 13 8719). Quest al. n’è mai entrà en vigur en la versiun dal COF dals 4 d’oct. 2002.
+[^133]: Acceptà en la votaziun dal pievel dals 12 da mars 2000, entrada en vigur da l’al. 1 il 1. d’avr. 2003, entrada en vigur dals al. 2 e 3 il 1. da sett. 2005 (COF dals 8 d’oct. 1999, COCF dals 17 da matg 2000, COF dals 24 da sett. 2002 e dals 2 da mars 2005 – AS 2002 3148, 2005 1475; BBl 1997 I 1, 1999 8633, 2000 2990, 2001 4202, 2004 4787).
+[^134]: Acceptà en la votaziun dal pievel dals 3 da mars 2002, en vigur dapi ils 3 da mars 2002 (COF dals 5 d’oct. 2001, COCF dals 26 d’avr. 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^135]: SR 741.01
+[^136]: SR 641.81
 [^137]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
-[^138]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^139]: Dapi ils 11 da mars 2012 ha l’art. 106 ina nova versiun.
-[^140]: SR 822.11
-[^141]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^142]: Dapi ils 2 da dec. 2001 ha l’art. 126 ina nova versiun.
-[^143]: Acceptà en la votaziun dal pievel dals 4 da mars 2018, en vigur dapi il 1. da schan. 2021 (COF dals 16 da zer. 2017, COCF dals 13 da favr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^144]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
-[^145]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi il 1. da schan. 2011 (COF dals 13 da zer. 2008 e dals 12 da zer. 2009, COCF dals 7 da sett. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^138]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^139]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^140]: Acceptà en la votaziun dal pievel dals 12 da favr. 2017, en vigur dapi il 1. da schan. 2018 (COF dals 30 da sett. 2016, COCF dals 10 da nov. 2016 – AS 2017 6731; BBl 2015 2065, 2016 7587, 2017 3387).
+[^141]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^142]: Dapi ils 11 da mars 2012 ha l’art. 106 ina nova versiun.
+[^143]: SR 822.11
+[^144]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^145]: Dapi ils 2 da dec. 2001 ha l’art. 126 ina nova versiun.
 [^146]: Acceptà en la votaziun dal pievel dals 4 da mars 2018, en vigur dapi il 1. da schan. 2021 (COF dals 16 da zer. 2017, COCF dals 13 da favr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^147]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi il 1. da schan. 2011 (COF dals 13 da zer. 2008 e dals 12 da zer. 2009, COCF dals 7 da sett. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
-[^148]: SR 641.20
-[^149]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^150]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
-[^151]: Abolì en la votaziun dal pievel dals 4 da mars 2018, cun effect dapi il 1. da schan. 2021 (COF dals 16 da zer. 2017, COCF dals 13 da favr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
-[^152]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^153]: Acceptà en la votaziun dal pievel dals 3 da mars 2002, en vigur dapi ils 3 da mars 2002 (COF dals 5 d’oct. 2001, COCF dals 26 d’avr. 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
-[^154]: SR 0.120
-[^155]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^156]: AS 2007 5765
-[^157]: SR 831.20
-[^158]: L’art. 83 ha ussa ina nova versiun. Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^159]: SR 725.113.11
-[^160]: AS 2007 5765
-[^161]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^162]: AS 2007 5765
-[^163]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
-[^164]: SR 831.10
-[^165]: Acceptà en la votaziun dal pievel dals 27 da nov. 2005, en vigur dapi ils 27 da nov. 2005 (COF dals 17 da zer. 2005, COCF dals 19 da schan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
-[^166]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 da mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
-[^167]: Acceptà en la votaziun dal pievel dals 11 da mars 2012, en vigur dapi ils 11 da mars 2012 (COF dals 17 da zer. 2011, COCF dals 20 da zer. 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
-[^168]: Acceptà en la votaziun dal pievel dals 3 da mars 2013, en vigur dapi ils 3 da mars 2013 (COF dals 15 da nov. 2012 e dals 30 d’avr. 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
-[^169]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi ils 9 da favr. 2014 (COF dals 27 da sett. 2013, COCF dals 13 matg 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
-[^170]: Acceptà en la votaziun dal pievel dals 7 da mars 2021, en vigur dapi ils 7 da mars 2021 (COF dals 19 da zer. 2020, COCF dals 31 da matg 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).
-[^171]: Acceptà en la votaziun dal pievel dals 28 da nov. 2021, en vigur dapi ils 28 da nov. 2021 (COF dals 18 da zer. 2021, COCF dals 11 d’avr. 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
-[^172]: COF dals 28 da sett. 1999 (AS 1999 2555; BBl 1999 7922).
-[^173]: [BS 1 3; AS 1949 1511, 1951 606, 1957 1027, 1958 362 768 770, 1959 224 912, 1961 476, 1962 749 1637 1804, 1964 97, 1966 1672, 1969 1249, 1970 1649, 1971 325 905 907, 1972 1481 1484, 1973 429 1051 1455, 1974 721, 1975 1205, 1976 713 715 2003, 1977 807 1849 2228 2230, 1978 212 484 1578, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150, 151 658 659 1025 1026 1648, 1987 282 1125, 1988 352, 1991 246 247 1122, 1992 1578 1579, 1993 3040 3041, 1994 258 263 265 267 1096 1097 1099 1101, 1995 1455, 1996 1490 1491 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^174]: Art. 105
-[^175]: Art. 86 al. 2
-[^176]: Guardar ussa: art. 139b.
+[^147]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2007 (COF dals 19 da mars 2004, COCF dals 26 da schan. 2005, COCF dals 2 da favr. 2006 – AS 2006 1057; BBl 2003 1531, 2004 1363, 2005 951).
+[^148]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi il 1. da schan. 2011 (COF dals 13 da zer. 2008 e dals 12 da zer. 2009, COCF dals 7 da sett. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^149]: Acceptà en la votaziun dal pievel dals 4 da mars 2018, en vigur dapi il 1. da schan. 2021 (COF dals 16 da zer. 2017, COCF dals 13 da favr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^150]: Acceptà en la votaziun dal pievel dals 27 da sett. 2009, en vigur dapi il 1. da schan. 2011 (COF dals 13 da zer. 2008 e dals 12 da zer. 2009, COCF dals 7 da sett. 2010 – AS 2010 3821; BBl 2005 4623, 2008 5241, 2009 4371 4377 4379 8719).
+[^151]: SR 641.20
+[^152]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^153]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi il 1. da schan. 2016 (COF dals 20 da zer. 2013, COCF dals 13 da matg 2014, COCF dals 2 da zer. 2014, COCF dals 6 da zer. 2014 – AS 2015 645; BBl 2010 6637, 2012 1577, 2013 4725 6518, 2014 4113 4117).
+[^154]: Abolì en la votaziun dal pievel dals 4 da mars 2018, cun effect dapi il 1. da schan. 2021 (COF dals 16 da zer. 2017, COCF dals 13 da favr. 2019 – AS 2019 769; BBl 2016 6221, 2017 4205, 2018 2761).
+[^155]: Abolì en la votaziun dal pievel dals 28 da nov. 2004, cun effect dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^156]: Acceptà en la votaziun dal pievel dals 3 da mars 2002, en vigur dapi ils 3 da mars 2002 (COF dals 5 d’oct. 2001, COCF dals 26 d’avr. 2002 – AS 2002 885; BBl 2000 2453, 2001 1183 5731, 2002 3690).
+[^157]: SR 0.120
+[^158]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^159]: AS 2007 5765
+[^160]: SR 831.20
+[^161]: L’art. 83 ha ussa ina nova versiun. Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^162]: SR 725.113.11
+[^163]: AS 2007 5765
+[^164]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^165]: AS 2007 5765
+[^166]: Acceptà en la votaziun dal pievel dals 28 da nov. 2004, en vigur dapi il 1. da schan. 2008 (COF dals 3 d’oct. 2003, COCF dals 26 da schan. 2005, COCF dals 7 da nov. 2007 – AS 2007 5765; BBl 2002 2291, 2003 6591, 2005 951).
+[^167]: SR 831.10
+[^168]: Acceptà en la votaziun dal pievel dals 27 da nov. 2005, en vigur dapi ils 27 da nov. 2005 (COF dals 17 da zer. 2005, COCF dals 19 da schan. 2006 – AS 2006 89; BBl 2003 6903, 2004 4937, 2005 4039, 2006 1061).
+[^169]: Acceptà en la votaziun dal pievel dals 28 da nov. 2010, en vigur dapi ils 28 da nov. 2010 (COF dals 18 da zer. 2010, COCF dals 17 da mars 2011 – AS 2011 1199; BBl 2008 1927, 2009 5097, 2010 4241, 2011 2771).
+[^170]: Acceptà en la votaziun dal pievel dals 11 da mars 2012, en vigur dapi ils 11 da mars 2012 (COF dals 17 da zer. 2011, COCF dals 20 da zer. 2012 – AS 2012 3627; BBl 2008 1113 8757, 2011 4825, 2012 6623).
+[^171]: Acceptà en la votaziun dal pievel dals 3 da mars 2013, en vigur dapi ils 3 da mars 2013 (COF dals 15 da nov. 2012 e dals 30 d’avr. 2013 – AS 2013 1303; BBl 2006 8755, 2008 2577, 2009 299, 2012 9219, 2013 3129).
+[^172]: Acceptà en la votaziun dal pievel dals 9 da favr. 2014, en vigur dapi ils 9 da favr. 2014 (COF dals 27 da sett. 2013, COCF dals 13 matg 2014 – AS 2014 1391; BBl 2011 6269, 2012 3869, 2013 291 7351, 2014 4117).
+[^173]: Acceptà en la votaziun dal pievel dals 7 da mars 2021, en vigur dapi ils 7 da mars 2021 (COF dals 19 da zer. 2020, COCF dals 31 da matg 2021 – AS 2021 310; BBl 2017 6447; 2019 2913; 2020 5507; 2021 1185).
+[^174]: Acceptà en la votaziun dal pievel dals 28 da nov. 2021, en vigur dapi ils 28 da nov. 2021 (COF dals 18 da zer. 2021, COCF dals 11 d’avr. 2022 – AS 2022 240; BBl 2017 7724, 2018 7653, 2021 1488, 2022 894).
+[^175]: Acceptà en la votaziun dal pievel dals 13 da favr. 2022, en vigur dapi ils 13 da favr. 2022 (COF dal 1. d’oct. 2021, COCF dals 11 d’avr. 2022 – AS 2022 241; BBl 2019 6883, 2020 7049, 2021 2315, 2022 895).
+[^176]: COF dals 28 da sett. 1999 (AS 1999 2555; BBl 1999 7922).
+[^177]: [BS 1 3; AS 1949 1511; 1951 60; 1957 1027; 1958 362, 768, 770; 1959 224, 912; 1961 476; 1962 749, 1637, 1804; 1964 97; 1966 1672; 1969 1249; 1970 1649; 1971 325, 905, 907; 1972 1481, 1484; 1973 429, 1051, 1455; 1974 721; 1975 1205; 1976 713, 715, 2003; 1977 807, 1849, 2228, 2230; 1978 212, 484, 1578; 1979 678; 1980 380; 1981 1243, 1244; 1982 138; 1983 240, 444; 1984 290; 1985 150, 151, 658, 659, 1025, 1026, 1648; 1987 282, 1125; 1988 352; 1991 246, 247, 1122; 1992 1578, 1579; 1993 3040, 3041; 1994 258, 263, 265, 267, 1096, 1097, 1099, 1101; 1995 1455; 1996 1490, 1491, 1492, 2502; 1998 918, 2031; 1999 741, 743, 1239, 1341]
+[^178]: Art. 105
+[^179]: Art. 86 al. 2
+[^180]: Guardar ussa: art. 139b.
