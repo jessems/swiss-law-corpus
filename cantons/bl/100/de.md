@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2019-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/2342/show_as_json"
+version: "2022-02-14"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/3581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.04.2019)
+Vom 17.05.1984 (Stand 14.02.2022)
 
 Das Baselbieter Volk,
 
@@ -270,6 +270,8 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> 1500 Stimmberechtigte können das formulierte oder nichtformulierte Begehren auf Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen stellen.
 
+<sup>1<sup>bis</sup></sup> Die Frist zur Einreichung der Unterschriften beträgt 2 Jahre. \*
+
 <sup>2</sup> Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Es wird ausdrücklich als Verfassungs- oder Gesetzesinitiative eingereicht.
 
 <sup>3</sup> Mit dem nichtformulierten Begehren wird dem Landrat beantragt, eine Vorlage im Sinne des Begehrens auszuarbeiten.
@@ -282,9 +284,11 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Der Landrat erklärt unmögliche oder offensichtlich rechtswidrige Volksbegehren für ungültig.
 
-<sup>2</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten dem Volk zur Abstimmung vorgelegt. Das Gesetz regelt die Ausnahmen und Säumnisfolgen. \*
+<sup>2</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten dem Volk zur Abstimmung vorgelegt. \*
 
-<sup>3</sup> Nichtformulierte Begehren werden innert zweier Jahre dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert zweier Jahre eine entsprechende Vorlage zuhanden des Volkes aus. Er bestimmt die Stufe der Verfassung oder des Gesetzes.
+<sup>3</sup> Nichtformulierte Begehren werden innert 2 Jahren dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert 2 Jahren eine entsprechende Vorlage aus. Er bestimmt die Stufe der Verfassung oder des Gesetzes. \*
+
+<sup>3<sup>bis</sup></sup> Das Gesetz regelt die Ausnahmen und Säumnisfolgen der Behandlungsfristen von Volksbegehren. \*
 
 <sup>4</sup> Der Landrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
 
@@ -295,9 +299,9 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 <sup>1</sup> Der obligatorischen Volksabstimmung unterliegen:
 
 - a. Verfassungsänderungen und Staatsverträge mit verfassungsänderndem Inhalt;
-- b. Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt, die der Landrat mit weniger als vier Fünfteln der anwesenden Mitglieder beschliesst oder die er durch separaten Beschluss der obligatorischen Volksabstimmung unterstellt;
-- c. formulierte Initiativbegehren und gegenübergestellte Gegenvorschläge;
-- d. nichtformulierte Initiativbegehren, die der Landrat ablehnt, gegenübergestellte Gegenvorschläge sowie Vorlagen, die der Landrat aufgrund nichtformulierter Initiativbegehren ausarbeitet;
+- b. \* Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt sowie Vorlagen aufgrund von zurückgezogenen nichtformulierten Initiativbegehren, die der Landrat mit weniger als 4/5 der anwesenden Mitglieder beschliesst oder die er durch separaten Beschluss der obligatorischen Volksabstimmung unterstellt;
+- c. \* formulierte Initiativbegehren und gleichzeitig gegenübergestellte Gegenvorschläge;
+- d. \* nichtformulierte Initiativbegehren, die der Landrat ablehnt, und gleichzeitig gegenübergestellte Gegenvorschläge sowie Vorlagen aufgrund von nichtformulierten Initiativbegehren;
 - e. Beschlüsse der Gemeindeversammlung und des Einwohnerrates nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
 
 ###### § 31 Fakultative Abstimmungen
@@ -306,7 +310,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 - a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung,
 - b. \* Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als CHF 1 Million oder über neue jährlich wiederkehrende Ausgaben von mehr als CHF 200'000;
-- c. \* Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen;
+- c. \* Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt sowie Vorlagen aufgrund von zurückgezogenen nichtformulierten Initiativbegehren, die nicht der obligatorischen Volksabstimmung unterliegen;
 - d. \* als Ausnahme zu § 63 Absatz 3 die mittels Dekret beschlossene Festlegung des kantonalen Einkommenssteuerfusses für das folgende Steuerjahr bei einem anderen Wert als 100% der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
@@ -1405,7 +1409,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/5028)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10649)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1524,6 +1528,15 @@ GS 29.276
 | 25.11.2018 | 01.04.2019 | § 43 Abs. 2 | aufgehoben | GS 2018.069 |
 | 25.11.2018 | 01.04.2019 | § 43 Abs. 3 | geändert | GS 2018.069 |
 | 25.11.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
+| 13.02.2022 | 14.02.2022 | § 28 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 29 Abs. 2 | geändert | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 29 Abs. 3 | geändert | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 29 Abs. 3<sup>bis</sup> | eingefügt | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 30 Abs. 1, Bst. b. | geändert | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 30 Abs. 1, Bst. c. | geändert | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 30 Abs. 1, Bst. d. | geändert | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | § 31 Abs. 1, Bst. c. | geändert | GS 2022.029 |
+| 13.02.2022 | 14.02.2022 | Anhang 1 | Inhalt geändert | GS 2022.029 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1541,11 +1554,19 @@ GS 29.276
 | § 25 Abs. 1, Bst. c. | 25.11.2018 | 01.04.2019 | aufgehoben | GS 2018.069 |
 | § 25 Abs. 1, Bst. d. | 25.11.2018 | 01.04.2019 | geändert | GS 2018.069 |
 | § 26 Abs. 3 | 12.11.1998 | 01.09.2000 | geändert | GS 33.1308 |
+| § 28 Abs. 1<sup>bis</sup> | 13.02.2022 | 14.02.2022 | eingefügt | GS 2022.029 |
 | § 29 Abs. 2 | 21.06.2001 | 01.01.2002 | geändert | GS 34.404 |
+| § 29 Abs. 2 | 13.02.2022 | 14.02.2022 | geändert | GS 2022.029 |
+| § 29 Abs. 3 | 13.02.2022 | 14.02.2022 | geändert | GS 2022.029 |
+| § 29 Abs. 3<sup>bis</sup> | 13.02.2022 | 14.02.2022 | eingefügt | GS 2022.029 |
 | § 30 | 12.03.1998 | 01.01.2000 | totalrevidiert | GS 33.749 |
+| § 30 Abs. 1, Bst. b. | 13.02.2022 | 14.02.2022 | geändert | GS 2022.029 |
+| § 30 Abs. 1, Bst. c. | 13.02.2022 | 14.02.2022 | geändert | GS 2022.029 |
+| § 30 Abs. 1, Bst. d. | 13.02.2022 | 14.02.2022 | geändert | GS 2022.029 |
 | § 31 Abs. 1, Bst. b. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 31 Abs. 1, Bst. c. | 12.03.1998 | 01.01.2000 | eingefügt | GS 33.749 |
 | § 31 Abs. 1, Bst. c. | 24.09.2017 | 01.01.2018 | geändert | GS 2017.093 |
+| § 31 Abs. 1, Bst. c. | 13.02.2022 | 14.02.2022 | geändert | GS 2022.029 |
 | § 31 Abs. 1, Bst. d. | 24.09.2017 | 01.01.2018 | eingefügt | GS 2017.093 |
 | § 36 Abs. 2 | 24.09.2017 | 01.01.2018 | geändert | GS 2017.092 |
 | § 40 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.158 |
@@ -1642,6 +1663,7 @@ GS 29.276
 | Anhang 1 | 24.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.093 |
 | Anhang 1 | 04.03.2018 | 01.11.2018 | Inhalt geändert | GS 2018.063 |
 | Anhang 1 | 25.11.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
+| Anhang 1 | 13.02.2022 | 14.02.2022 | Inhalt geändert | GS 2022.029 |
 
 [^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 [^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
