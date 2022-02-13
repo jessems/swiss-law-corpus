@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "120"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2019-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/2345/show_as_json"
+version: "2022-02-14"
+source: "https://bl.clex.ch/api/de/texts_of_law/120/versions/3369/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die politischen Rechte
 
-Vom 07.09.1981 (Stand 01.04.2019)
+Vom 07.09.1981 (Stand 14.02.2022)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -496,7 +496,7 @@ beschliesst:[^2]
 - a. Wahlkreis Allschwil, umfassend die Einwohnergemeinden Allschwil und Schönenbuch;
 - b. Wahlkreis Binningen, umfassend die Einwohnergemeinden Binningen und Bottmingen;
 - c. Wahlkreis Oberwil, umfassend die Einwohnergemeinden Biel-Benken, Ettingen, Oberwil und Therwil;
-- d. Wahlkreis Reinach, umfassend die Einwohnergemeinden Aesch, Pfeff ingen und Reinach;
+- d. Wahlkreis Reinach, umfassend die Einwohnergemeinden Aesch, Pfeffingen und Reinach;
 - e. Wahlkreis Münchenstein, umfassend die Einwohnergemeinden Arlesheim und Münchenstein;
 - f. Wahlkreis Muttenz, umfassend die Einwohnergemeinden Birsfelden und Muttenz;
 - f.<sup>bis</sup> \* Wahlkreis Laufen, umfassend die Einwohnergemeinden Blauen, Brislach, Burg im Leimental, Dittingen, Duggingen, Grellingen, Laufen, Liesberg, Nenzlingen, Roggenburg, Röschenz, Wahlen und Zwingen;
@@ -676,7 +676,7 @@ beschliesst:[^2]
 
 ###### § 71 Einreichung
 
-<sup>1</sup> Die Unterschriftenlisten einer Volksinitiative sind der Landeskanzlei gesamthaft einzureichen.
+<sup>1</sup> Die Unterschriftenlisten einer Volksinitiative sind der Landeskanzlei gesamthaft und spätestens 2 Jahre seit der Veröffentlichung des Titels und Textes im Amtsblatt einzureichen. \*
 
 <sup>2</sup> Eingereichte Unterschriftenlisten werden nicht zurückgegeben und können nicht eingesehen werden.
 
@@ -699,8 +699,10 @@ beschliesst:[^2]
 
 <sup>2</sup> Der Rückzug ist nicht mehr zulässig:
 
-- a. \* wenn der Landrat beschlossen hat, einem nichtformulierten Begehren Folge zu geben;
+- a. \* …
 - b. wenn der Regierungsrat die Volksabstimmung über eine Volksinitiative festgesetzt hat.
+
+<sup>3</sup> Wird eine Initiative zurückgezogen, unterliegt ein formulierter Gegenvorschlag dem fakultativen Referendum, sofern der Landrat diesen mit mindestens 4/5 der anwesenden Mitglieder beschliesst und nicht durch separaten Beschluss der obligatorischen Volksabstimmung unterstellt. \*
 
 # 6.3 Gemeindeinitiative
 
@@ -718,23 +720,30 @@ beschliesst:[^2]
 
 <sup>2</sup> Der Landrat erklärt unmögliche oder offensichtlich rechtswidrige Volksbegehren für ungültig.
 
-<sup>3</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten dem Volk zur Abstimmung vorgelegt. \*
+<sup>3</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten seit der amtlichen Bekanntgabe des Zustandekommens dem Volk zur Abstimmung vorgelegt. \*
 
-<sup>4</sup> Nichtformulierte Begehren werden innert 2 Jahren dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert 2 Jahren eine entsprechende Vorlage zuhanden des Volkes aus. Der Landrat bestimmt die Stufe der Verfassung oder des Gesetzes.
+<sup>4</sup> Nichtformulierte Begehren werden innert 2 Jahren seit der amtlichen Bekanntgabe des Zustandekommens dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert 2 Jahren seit der Zustimmung eine entsprechende Vorlage aus. Der Landrat bestimmt die Stufe der Verfassung oder des Gesetzes. \*
 
 <sup>5</sup> Der Landrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
 
-###### § 78a \* Weitere Behandlungsfristen bei formulierten Initiativen
+###### § 78a \* Weitere Behandlungsfristen \*
 
-<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat innert 3 Monaten seit der amtlichen Bekanntgabe des Zustandekommens eine Vorlage zur Rechtsgültigkeit der formulierten Initiative.
+<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat innert 3 Monaten seit der amtlichen Bekanntgabe des Zustandekommens eine Vorlage zur Rechtsgültigkeit der Initiative. \*
 
-<sup>2</sup> Der Regierungsrat unterbreitet dem Landrat in der Regel innert 6 Monaten seit der amtlichen Bekanntgabe des Zustandekommens eine Vorlage, worin beantragt wird, der formulierten Initiative zuzustimmen oder sie abzulehnen. Im Falle eines Gegenvorschlages entfällt das Vernehmlassungsverfahren.
+<sup>2</sup> Der Regierungsrat beantragt dem Landrat die Zustimmung zur Initiative oder deren Ablehnung seit der amtlichen Bekanntgabe des Zustandekommens in der Regel innert: \*
 
-<sup>3</sup> Der Landrat kann im Einvernehmen mit dem Initiativkomitee eine Verlängerung oder Unterbrechung der Behandlungsfrist gemäss § 29 Absatz 2 der Kantonsverfassung anordnen. Der Beschluss des Landrates ist endgültig.
+- a. \* 6 Monaten bei formulierten Initiativen;
+- b. \* 12 Monaten bei nichtformulierten Initiativen.
+
+Bei Initiativen und gegenübergestellten Gegenvorschlägen entfällt das Vernehmlassungsverfahren.
+
+<sup>2<sup>bis</sup></sup> Hat das Volk oder der Landrat beschlossen, dem nichtformulierten Begehren Folge zu geben, unterbreitet der Regierungsrat dem Landrat in der Regel innert 12 Monaten seit der Zustimmung eine entsprechende Vorlage. \*
+
+<sup>3</sup> Der Landrat kann im Einvernehmen mit dem Initiativkomitee eine Verlängerung oder Unterbrechung der Behandlungsfristen gemäss § 29 Abs. 2 und 3 der Kantonsverfassung anordnen. Der Beschluss des Landrats ist endgültig. \*
 
 <sup>4</sup> Der Regierungsrat trifft geeignete Massnahmen zur Wahrung der Behandlungsfristen.
 
-<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Verfassungsgerichts auf Antrag des Initiativkomitees nach Anhören des Regierungsrates und des Landrates den Abstimmungstermin fest.
+<sup>5</sup> Im Falle eines Säumnisses legt das Präsidium des Kantonsgerichts (Abteilung Verfassungs- und Verwaltungsrecht) auf Antrag des Initiativkomitees nach Anhören des Regierungsrates und des Landrates den Abstimmungstermin fest. \*
 
 ###### § 79 \* Gegenvorschlag
 
@@ -746,7 +755,9 @@ beschliesst:[^2]
 
 ###### § 81 \* Abstimmung
 
-<sup>1</sup> Wird gleichzeitig mit der Initiative ein Gegenvorschlag des Landrates zur Abstimmung gebracht, ist nach § 20 zu verfahren.
+<sup>1</sup> Initiativen und gleichzeitig gegenübergestellte Gegenvorschläge sind den Stimmberechtigten gemeinsam zur Abstimmung vorzulegen. \*
+
+<sup>2</sup> Das Verfahren richtet sich nach § 20 dieses Gesetzes. \*
 
 # 7 Besondere Bestimmungen für Gemeindebegehren \*
 
@@ -780,7 +791,7 @@ beschliesst:[^2]
 
 ###### § 82 Anwendbare Bestimmungen
 
-<sup>1</sup> Die §§ 54–57, 59–63, 67–74, 78, 79, 81 und 91 gelten sinngemäss auch für Referendum und Volksinitiative in der Gemeinde. Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes vom 28. Mai 1970[^5]. \*
+<sup>1</sup> Die §§ 54–57, 59–63, 67–74, 78, 78a Abs. 3–5, 79, 81 und 91 gelten sinngemäss auch für Referendum und Volksinitiative in der Gemeinde. Vorbehalten bleiben die Bestimmungen des Gemeindegesetzes vom 28. Mai 1970[^5]. \*
 
 <sup>2</sup> Die Veröffentlichungen erfolgen im amtlichen Publikationsorgan der Gemeinde. \*
 
@@ -894,11 +905,17 @@ beschliesst:[^2]
 
 <sup>2</sup> Soweit es Ausführungsbestimmungen zum Bundesrecht enthält, bedarf es der Genehmigung durch den Bundesrat.[^20]
 
+###### § 100 \* Übergangsbestimmung zur Änderung vom 16. September 2021
+
+<sup>1</sup> Die Unterschriftenlisten einer im Amtsblatt bereits veröffentlichten Volksinitiative sind der Landeskanzlei gesamthaft und spätestens 2 Jahre seit Inkrafttreten der Änderung vom 16. September 2021 einzureichen.
+
+<sup>2</sup> Die Behandlungsfristen gemäss § 78a Abs. 1, 2 und 2<sup>bis</sup> sind nur auf nichtformulierte Initiativen anwendbar, die nach Inkrafttreten dieser Änderung vom 16. September 2021 zustande gekommen sind.
+
 GS 27.820
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/4107)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13612)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1043,6 +1060,24 @@ GS 27.820
 | 17.05.2018 | 01.04.2019 | § 27 Abs. 1, Bst. d. | geändert | GS 2018.069 |
 | 17.05.2018 | 01.04.2019 | § 30 Abs. 1 | geändert | GS 2018.069 |
 | 17.05.2018 | 01.04.2019 | Anhang 1 | Inhalt geändert | GS 2018.069 |
+| 16.09.2021 | 14.02.2022 | § 71 Abs. 1 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 74 Abs. 2, Bst. a. | aufgehoben | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 74 Abs. 3 | eingefügt | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78 Abs. 3 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78 Abs. 4 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a | Titel geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 1 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 2 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 2, Bst. a. | eingefügt | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 2, Bst. b. | eingefügt | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 2<sup>bis</sup> | eingefügt | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 3 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 78a Abs. 5 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 81 Abs. 1 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 81 Abs. 2 | eingefügt | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 82 Abs. 1 | geändert | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | § 100 | eingefügt | GS 2022.030 |
+| 16.09.2021 | 14.02.2022 | Anhang 1 | Inhalt geändert | GS 2022.030 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1153,21 +1188,37 @@ GS 27.820
 | § 66 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 68 Abs. 4 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 69 Abs. 1, Bst. d. | 10.12.1997 | 01.07.1998 | geändert | GS 33.87 |
+| § 71 Abs. 1 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
 | § 74 Abs. 2, Bst. a. | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
+| § 74 Abs. 2, Bst. a. | 16.09.2021 | 14.02.2022 | aufgehoben | GS 2022.030 |
+| § 74 Abs. 3 | 16.09.2021 | 14.02.2022 | eingefügt | GS 2022.030 |
 | § 75 | 23.05.1991 | 01.01.1992 | aufgehoben | GS 30.763 |
 | § 76 | 23.05.1991 | 01.01.1992 | aufgehoben | GS 30.763 |
 | § 77 | 23.05.1991 | 01.01.1992 | aufgehoben | GS 30.763 |
 | § 78 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 78 Abs. 3 | 21.06.2001 | 01.01.2002 | geändert | GS 34.402 |
+| § 78 Abs. 3 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
+| § 78 Abs. 4 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
 | § 78a | 21.06.2001 | 01.01.2002 | eingefügt | GS 34.402 |
+| § 78a | 16.09.2021 | 14.02.2022 | Titel geändert | GS 2022.030 |
+| § 78a Abs. 1 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
+| § 78a Abs. 2 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
+| § 78a Abs. 2, Bst. a. | 16.09.2021 | 14.02.2022 | eingefügt | GS 2022.030 |
+| § 78a Abs. 2, Bst. b. | 16.09.2021 | 14.02.2022 | eingefügt | GS 2022.030 |
+| § 78a Abs. 2<sup>bis</sup> | 16.09.2021 | 14.02.2022 | eingefügt | GS 2022.030 |
+| § 78a Abs. 3 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
+| § 78a Abs. 5 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
 | § 79 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 80 | 23.05.1991 | 01.01.1992 | aufgehoben | GS 30.763 |
 | § 81 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
+| § 81 Abs. 1 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
+| § 81 Abs. 2 | 16.09.2021 | 14.02.2022 | eingefügt | GS 2022.030 |
 | Titel 7 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 81a | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 81b | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 81c | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
 | § 82 Abs. 1 | 12.06.1995 | 01.01.1996 | geändert | GS 32.285 |
+| § 82 Abs. 1 | 16.09.2021 | 14.02.2022 | geändert | GS 2022.030 |
 | § 82 Abs. 2 | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 82 Abs. 2 | 01.06.2017 | 01.01.2018 | geändert | GS 2017.041 |
 | § 83 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
@@ -1183,16 +1234,18 @@ GS 27.820
 | § 91 Abs. 1, Bst. a. | 23.05.1991 | 01.01.1992 | geändert | GS 30.763 |
 | § 93 | 21.02.2008 | 01.09.2008 | aufgehoben | GS 36.690 |
 | § 98 | 23.05.1991 | 01.01.1992 | totalrevidiert | GS 30.763 |
+| § 100 | 16.09.2021 | 14.02.2022 | eingefügt | GS 2022.030 |
 | Anhang 1 | 05.03.2015 | 01.01.2016 | Name und Inhalt geändert | GS 2015.057 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.041 |
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
 | Anhang 1 | 17.05.2018 | 01.04.2019 | Inhalt geändert | GS 2018.069 |
+| Anhang 1 | 16.09.2021 | 14.02.2022 | Inhalt geändert | GS 2022.030 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 29. November 1981 angenommen.
 [^3]: SR 161.1
 [^4]: SR 431.02
-[^5]: GS 24.293, SGS 180
+[^5]: SGS 180
 [^6]: GS 29.677, SGS 175
 [^7]: GS 21.674
 [^8]: GS 18.1010
