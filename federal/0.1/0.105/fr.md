@@ -4,32 +4,26 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20200325/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20200325-fr-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20220215/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20220215-fr-xml-15.xml"
 format: "akn"
 ---
 
-[^1]AS AS
-
 0.105
+
+<sup></sup>RO **1987** 1307; FF **1985** III 273
 
 Texte original
 
 Convention<br>contre la torture et autres peines ou traitements cruels, inhumains ou dégradants
 
-Conclue à New York le 10 décembre 1984
+Conclue à New York le 10 décembre 1984<br>Approuvée par l’Assemblée fédérale le 6 octobre 1986[^1]<br>Instrument de ratification déposé par la Suisse le 2 décembre 1986<br>Entrée en vigueur pour la Suisse le 26 juin 1987
 
-Approuvée par l’Assemblée fédérale le 6 octobre 1986[^2]
-
-Instrument de ratification déposé par la Suisse le 2 décembre 1986
-
-Entrée en vigueur pour la Suisse le 26 juin 1987
-
-(Etat le 25 mars 2020)
+(État le 15 février 2022)
 
 Les États parties à la présente Convention,
 
-considérant que, conformément aux principes proclamés dans la Charte des Nations Unies[^3], la reconnaissance des droits égaux et inaliénables de tous les membres de la famille humaine est le fondement de la liberté, de la justice et de la paix dans le monde,
+considérant que, conformément aux principes proclamés dans la Charte des Nations Unies[^2], la reconnaissance des droits égaux et inaliénables de tous les membres de la famille humaine est le fondement de la liberté, de la justice et de la paix dans le monde,
 
 reconnaissant que ces droits procèdent de la dignité inhérente à la personne humaine,
 
@@ -323,9 +317,9 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 
 <sup>2.</sup> Le Secrétaire général de l’Organisation des Nations Unies fera tenir une copie certifiée conforme de la présente Convention à tous les États.
 
-Champ d’application le 25 mars 2020
+Champ d’application le 15 février 2022
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 1<sup>er</sup> avril | 1987 | 26 juin | 1987 |
 | Afrique du Sud* | 10 décembre | 1998 | 9 janvier | 1999 |
@@ -447,6 +441,7 @@ Champ d’application le 25 mars 2020
 | Nigéria | 28 juin | 2001 | 28 juillet | 2001 |
 | Norvège** | 9 juillet | 1986 | 26 juin | 1987 |
 | Nouvelle-Zélande* | 10 décembre | 1989 | 9 janvier | 1990 |
+| Oman* | 9 juin | 2020 A | 9 juillet | 2020 |
 | Ouganda | 3 novembre | 1986 A | 26 juin | 1987 |
 | Ouzbékistan | 28 septembre | 1995 A | 28 octobre | 1995 |
 | Pakistan* | 23 juin | 2010 | 23 juillet | 2010 |
@@ -480,9 +475,10 @@ Champ d’application le 25 mars 2020
 | Îles Vierges britanniques | 8 décembre | 1988 | 7 janvier | 1989 |
 | Jersey | 8 décembre | 1992 | 8 décembre | 1992 |
 | Montserrat | 8 décembre | 1988 | 7 janvier | 1989 |
-| Sainte-Hélène et dépendances (Ascension et Tristan <br> da Cunha) | 8 décembre | 1988 | 7 janvier | 1989 |
+| Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 8 décembre | 1988 | 7 janvier | 1989 |
 | Russie | 3 mars | 1987 | 26 juin | 1987 |
 | Rwanda | 15 décembre | 2008 A | 14 janvier | 2009 |
+| Saint-Kitts-et-Nevis | 21 septembre | 2020 A | 21 octobre | 2020 |
 | Saint-Marin | 27 novembre | 2006 | 27 décembre | 2006 |
 | Saint-Siège* | 26 juin | 2002 A | 26 juillet | 2002 |
 | Saint-Vincent-et-les Grenadines | 1<sup>er</sup> août | 2001 A | 31 août | 2001 |
@@ -495,10 +491,12 @@ Champ d’application le 25 mars 2020
 | Slovaquie** | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 16 juillet | 1993 A | 15 août | 1993 |
 | Somalie | 24 janvier | 1990 A | 23 février | 1990 |
+| Soudan* | 10 août | 2021 | 9 septembre | 2021 |
 | Soudan du Sud | 30 avril | 2015 A | 30 mai | 2015 |
 | Sri Lanka | 3 janvier | 1994 A | 2 février | 1994 |
 | Suède** | 8 janvier | 1986 | 26 juin | 1987 |
 | Suisse** | 2 décembre | 1986 | 26 juin | 1987 |
+| Suriname | 16 novembre | 2021 A | 16 décembre | 2021 |
 | Syrie* | 19 août | 2004 A | 18 septembre | 2004 |
 | Tadjikistan | 11 janvier | 1995 A | 10 février | 1995 |
 | Tchad | 9 juin | 1995 A | 9 juillet | 1995 |
@@ -515,7 +513,7 @@ Champ d’application le 25 mars 2020
 | Vietnam* | 5 février | 2015 | 7 mars | 2015 |
 | Yémen | 5 novembre | 1991 A | 5 décembre | 1991 |
 | Zambie | 7 octobre | 1998 A | 6 novembre | 1998 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup>Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: <br> http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 États ayant déclarés reconnaître la compétence du Comité contre la torture, conformément à l’art. 21 de la Convention
 
@@ -526,41 +524,43 @@ Champ d’application le 25 mars 2020
 | Andorre | Malte |
 | Argentine | Moldova |
 | Australie | Monaco |
-| Belgique | Monténégro |
-| Bolivie | Norvège |
-| Bulgarie | Nouvelle-Zélande |
-| Cameroun | Ouganda |
-| Canada | Paraguay |
-| Chili | Pays-Bas |
-| Chypre | Pérou |
-| Corée (Sud) | Pologne |
-| Costa Rica | Portugal |
-| Croatie | République tchèque |
-| Danemark | Royaume-Uni |
-| Équateur | Russie |
-| Espagne | Saint-Marin |
-| États-Unis | Sénégal |
-| Finlande | Serbie |
-| France | Slovaquie |
-| Géorgie | Slovénie |
-| Ghana | Suède |
-| Grèce | Suisse[^4] |
-| Guinée-Bissau | Togo |
-| Hongrie | Tunisie |
-| Irlande | Turquie |
-| Islande | Ukraine |
-| Italie | Uruguay |
-| Japon | Venezuela |
+| Autriche | Monténégro |
+| Belgique | Norvège |
+| Bolivie | Nouvelle-Zélande |
+| Bulgarie | Ouganda |
+| Cameroun | Paraguay |
+| Canada | Pays-Bas |
+| Chili | Pérou |
+| Chypre | Pologne |
+| Corée (Sud) | Portugal |
+| Costa Rica | République tchèque |
+| Croatie | Royaume-Uni |
+| Danemark | Russie |
+| Équateur | Saint-Marin |
+| Espagne | Sénégal |
+| États-Unis | Serbie |
+| Finlande | Slovaquie |
+| France | Slovénie |
+| Géorgie | Suède |
+| Ghana | Suisse[^3] |
+| Grèce | Togo |
+| Guinée-Bissau | Tunisie |
+| Hongrie | Turquie |
+| Irlande | Ukraine |
+| Islande | Uruguay |
+| Italie | Venezuela |
+| Japon |  |
 
 États ayant déclarés reconnaître la compétence du Comité contre la torture, conformément à l’art. 22 de la Convention
 
-| Afrique du Sud | Kazakhstan |
+| Afrique du Sud | Italie |
 |---|---|
-| Algérie | Liechtenstein |
-| Allemagne | Luxembourg |
-| Andorre | Malte |
-| Argentine | Maroc |
-| Australie | Mexique |
+| Algérie | Kazakhstan |
+| Allemagne | Liechtenstein |
+| Andorre | Luxembourg |
+| Argentine | Malte |
+| Australie | Maroc |
+| Autriche | Mexique |
 | Azerdaïdjan | Moldova |
 | Belgique | Monaco |
 | Bolivie | Monténégro |
@@ -581,17 +581,15 @@ Champ d’application le 25 mars 2020
 | Finlande | Slovénie |
 | France | Sri Lanka |
 | Géorgie | Suède |
-| Ghana | Suisse[^5] |
+| Ghana | Suisse[^4] |
 | Grèce | Togo |
 | Guatemala | Tunisie |
 | Guinée-Bissau | Turquie |
 | Hongrie | Ukraine |
 | Irlande | Uruguay |
 | Islande | Venezuela |
-| Italie |  |
 
-[^1]: RO 1987 1307; FF 1985 III 273
-[^2]: Art. 1 al. 1 de l’AF du 6 oct. 1986 (RO 1987 1306)
-[^3]: RS 0.120
+[^1]: Art. 1 al. 1 de l’AF du 6 oct. 1986 (RO 1987 1306)
+[^2]: RS 0.120
+[^3]: Art. 1, al. 2, de l’AF du 6 oct. 1986 (RO 1987 1306).
 [^4]: Art. 1, al. 2, de l’AF du 6 oct. 1986 (RO 1987 1306).
-[^5]: Art. 1, al. 2, de l’AF du 6 oct. 1986 (RO 1987 1306)
