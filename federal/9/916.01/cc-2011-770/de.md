@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220101-de-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220215/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220215-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Januar 2022)
+vom 26. Oktober 2011 (Stand am 15. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -2723,8 +2723,7 @@ Anhang 3
 | 07.2 | Milchpulver | **300** |
 | 07.3 | Verschiedene Milchprodukte | 210 |
 | 07.4 | Butter und andere Fettstoffe aus der Milch | 100 |
-| 07.4.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: ab 1. März bis 31. Dezember 2021 | 1500 |
-| 07.4.2 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: ab 1. Juli bis 31. Dezember 2021 | 1000 |
+| 07.4.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2022: ab 15. Februar bis 31. Dezember 2022 | 1000 |
 | 07.5 | «Fontalkontingent» | **2624** |
 |  |  | [4] |
 | 07.6 | Übrige Milchprodukte | **[5]** |
