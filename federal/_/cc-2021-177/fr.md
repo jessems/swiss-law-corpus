@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Règlement du 15 février 2021 de l’autorité de surveillance du Ministère public de la Confédération"
 lang: "fr"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20211001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20211001-fr-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20220215/fr/xml/fedlex-data-admin-ch-eli-cc-2021-177-20220215-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Règlement<br>de l’autorité de surveillance du Ministère <br>public de la Confédération
 
-du 15 février 2021 (Etat le 1<sup>er</sup> octobre 2021)
+du 15 février 2021 (État le 15 février 2022)
 
 L’autorité de surveillance du Ministère public de la Confédération <br>(autorité de surveillance),
 
@@ -185,6 +185,8 @@ Il est chargé notamment des tâches suivantes:
 
 <sup>4</sup> En cas d’égalité des voix, la voix du président est déterminante.
 
+<sup>5</sup> En cas de plaintes pénales vraisemblablement ou manifestement infondées, le président ou le vice-président peut nommer un procureur extraordinaire avec l’accord d’un autre membre.[^8]
+
 ###### Art. 18 Procès-verbal
 
 <sup>1</sup> Le secrétariat rédige un procès-verbal des débats de l’autorité de surveillance. Ce dernier est signé par le président et le préposé au procès-verbal après avoir été approuvé.
@@ -215,7 +217,7 @@ Il est chargé notamment des tâches suivantes:
 
 <sup>2</sup> Si une récusation est contestée, la décision est prise par l’autorité de surveillance en l’absence du membre concerné.
 
-<sup>3</sup> Pour le reste, les art. 56 à 60 du code de procédure pénale[^8] s’appliquent par analogie.
+<sup>3</sup> Pour le reste, les art. 56 à 60 du code de procédure pénale[^9] s’appliquent par analogie.
 
 # Section 6 Information
 
@@ -229,7 +231,7 @@ Il est chargé notamment des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-Le règlement du 4 novembre 2010 de l’autorité de surveillance du Ministère public de la Confédération[^9] est abrogé.
+Le règlement du 4 novembre 2010 de l’autorité de surveillance du Ministère public de la Confédération[^10] est abrogé.
 
 ###### Art. 24
 
@@ -242,5 +244,6 @@ Le présent règlement entre en vigueur le 15 avril 2021.
 [^5]: RS 172.021
 [^6]: RS 172.021
 [^7]: RS 172.220.1
-[^8]: RS 312.0
-[^9]: [RO 2010 5801]
+[^8]: Introduit par le ch. I de la D de l’autorité de surveillance du 22 nov. 2021, en vigueur depuis le 15 fév. 2022 (RO 2022 10).
+[^9]: RS 312.0
+[^10]: [RO 2010 5801]
