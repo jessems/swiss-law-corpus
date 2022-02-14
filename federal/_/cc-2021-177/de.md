@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Reglement vom 15. Februar 2021 der Aufsichtsbehörde über die Bundesanwaltschaft"
 lang: "de"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20211001/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20211001-de-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20220215/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20220215-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Reglement <br>der Aufsichtsbehörde <br>über die Bundesanwaltschaft
 
-vom 15. Februar 2021 (Stand am 1. Oktober 2021)
+vom 15. Februar 2021 (Stand am 15. Februar 2022)
 
 Die Aufsichtsbehörde über die Bundesanwaltschaft (Aufsichtsbehörde)
 
-gestützt auf Artikel 27 Absatz 1 des Strafbehördenorganisationsgesetzes <br>vom 19. März 2010[^1] (StBOG)<br>und auf Artikel 6 Absatz 2 der Verordnung der Bundesversammlung <br>vom 1. Oktober 2010[^2] über die Organisation und die Aufgaben <br>der Aufsichtsbehörde über die Bundesanwaltschaft,
+gestützt auf Artikel 27 Absatz 1 des Strafbehördenorganisationsgesetzes <br>vom 19. März 2010[^1] (StBOG) <br>und auf Artikel 6 Absatz 2 der Verordnung der Bundesversammlung <br>vom 1. Oktober 2010[^2] über die Organisation und die Aufgaben <br>der Aufsichtsbehörde über die Bundesanwaltschaft,
 
 beschliesst:
 
@@ -185,6 +185,8 @@ Es hat insbesondere folgende Aufgaben:
 
 <sup>4</sup> Bei Stimmengleichheit ist die Stimme des Präsidenten oder der Präsidentin ausschlaggebend.
 
+<sup>5</sup> Bei voraussichtlich oder offensichtlich unbegründeten Strafanzeigen kann der Präsident oder die Präsidentin oder der Vizepräsident oder die Vizepräsidentin mit Zustimmung eines weiteren Mitglieds einen ausserordentlichen Staatsanwalt oder eine ausserordentliche Staatsanwältin einsetzen.[^8]
+
 ###### Art. 18 Protokoll
 
 <sup>1</sup> Das Sekretariat verfasst über die Verhandlungen der Aufsichtsbehörde ein Protokoll. Dieses wird nach seiner Genehmigung von dem Vorsitzenden oder der Vorsitzenden und vom Protokollführer oder von der Protokollführerin unterzeichnet.
@@ -215,7 +217,7 @@ Es hat insbesondere folgende Aufgaben:
 
 <sup>2</sup> Wird ein Ausstandsgrund bestritten, so entscheidet die Aufsichtsbehörde unter Ausschluss des betroffenen Mitglieds.
 
-<sup>3</sup> Im Übrigen sind die Artikel 56–60 der Strafprozessordnung[^8] sinngemäss anwendbar.
+<sup>3</sup> Im Übrigen sind die Artikel 56–60 der Strafprozessordnung[^9] sinngemäss anwendbar.
 
 # 6. Abschnitt: Information
 
@@ -229,7 +231,7 @@ Es hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Das Reglement vom 4. November 2010[^9] der Aufsichtsbehörde über die Bundesanwaltschaft wird aufgehoben.
+Das Reglement vom 4. November 2010[^10] der Aufsichtsbehörde über die Bundesanwaltschaft wird aufgehoben.
 
 ###### Art. 24
 
@@ -242,5 +244,6 @@ Dieses Reglement tritt am 15. April 2021 in Kraft.
 [^5]: SR 172.021
 [^6]: SR 172.021
 [^7]: SR 172.220.1
-[^8]: SR 312.0
-[^9]: [AS 2010 5801]
+[^8]: Eingefügt durch Ziff. I des Beschlusses der Aufsichtsbehörde vom 22. Nov. 2021, in Kraft seit 15. Febr. 2022 (AS 2022 10).
+[^9]: SR 312.0
+[^10]: [AS 2010 5801]

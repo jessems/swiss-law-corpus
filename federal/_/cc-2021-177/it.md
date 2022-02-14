@@ -3,22 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Regolamento du 15 février 2021 dell’autorità di vigilanza sul Ministero pubblico della Confederazione"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20211001-it-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20220215/it/xml/fedlex-data-admin-ch-eli-cc-2021-177-20220215-it-xml-7.xml"
 format: "akn"
 ---
 
 173.712.243
 
-173.712.243
-
 Regolamento<br>dell’autorità di vigilanza sul Ministero pubblico<br>della Confederazione
 
-del 15 febbraio 2021 (Stato 1° ottobre 2021)
+del 15 febbraio 2021 (Stato 15 febbraio 2022)
 
 L’autorità di vigilanza sul Ministero pubblico della Confederazione <br>(autorità di vigilanza),
 
-visto l’articolo 27 capoverso 1 della legge del 19 marzo 2010[^1]<br>sull’organizzazione delle autorità penali (LOAP);<br>visto l’articolo 6 capoverso 2 dell’ordinanza dell’Assemblea federale<br>del 1° ottobre 2010[^2] sull’organizzazione e i compiti <br>dell’autorità di vigilanza sul Ministero pubblico della Confederazione,
+visto l’articolo 27 capoverso 1 della legge del 19 marzo 2010[^1] <br>sull’organizzazione delle autorità penali (LOAP); <br>visto l’articolo 6 capoverso 2 dell’ordinanza dell’Assemblea federale <br>del 1° ottobre 2010[^2] sull’organizzazione e i compiti <br>dell’autorità di vigilanza sul Ministero pubblico della Confederazione,
 
 decreta:
 
@@ -187,6 +185,8 @@ La segreteria adempie in particolare i seguenti compiti:
 
 <sup>4</sup> In caso di parità, è decisivo il voto del presidente.
 
+<sup>5</sup> Nel caso di denunce presumibilmente o manifestamente infondate, il presidente o il vicepresidente può, con l’assenso di un altro membro, nominare un procuratore straordinario.[^8]
+
 ###### Art. 18 Verbali
 
 <sup>1</sup> La segreteria redige un verbale dei dibattimenti dell’autorità di vigilanza. Esso viene firmato dal presidente e dal verbalizzante dopo essere stato approvato.
@@ -217,7 +217,7 @@ La segreteria adempie in particolare i seguenti compiti:
 
 <sup>2</sup> Se il motivo di ricusazione è contestato, la decisione è presa dall’autorità di vigilanza in assenza del membro interessato.
 
-<sup>3</sup> Per il rimanente sono applicabili per analogia gli articoli 56–60 del Codice di procedura penale[^8].
+<sup>3</sup> Per il rimanente sono applicabili per analogia gli articoli 56–60 del Codice di procedura penale[^9].
 
 # Sezione 6: Informazione
 
@@ -231,7 +231,7 @@ La segreteria adempie in particolare i seguenti compiti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-Il regolamento del 4 novembre 2010<sup>[^9]</sup> dell’autorità di vigilanza sul Ministero pubblico della Confederazione è abrogato.
+Il regolamento del 4 novembre 2010<sup>[^10]</sup> dell’autorità di vigilanza sul Ministero pubblico della Confederazione è abrogato.
 
 ###### Art. 24
 
@@ -239,10 +239,11 @@ Il presente regolamento entra in vigore il 15 aprile 2021.
 
 [^1]: RS 173.71
 [^2]: RS 173.712.24
-[^3]: Nuovo testo giusta il n. I della dec. dell’autorità di vigilanza sul Ministero pubblico della Confederazione del 1° set. 2021, in vigore dal 1° ott. 2021 (RU 2021 532).
+[^3]: Nuovo testo giusta il n. I della dec. dell’autorità di vigilanza del 1° set. 2021, in vigore dal 1° ott. 2021 (RU 2021 532).
 [^4]: RS 172.010.1
 [^5]: RS 172.021
 [^6]: RS 172.021
 [^7]: RS 172.220.1
-[^8]: RS 312.0
-[^9]: [RU 2010 5801]
+[^8]: Introdotto dal n. I della dec. dell’autorità di vigilanza del 22 nov. 2021, in vigore dal 15 feb. 2022 (RU 2022 10).
+[^9]: RS 312.0
+[^10]: [RU 2010 5801]
