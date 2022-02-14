@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20200325/it/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20200325-it-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20220215/it/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20220215-it-xml-15.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>contro la tortura ed altre pene <br>o trattamenti crudeli, inumani o degradanti
 
-Conclusa a Nuova York il 10 dicembre 1984
+Conclusa a Nuova York il 10 dicembre 1984<br>Approvata dall’Assemblea federale il 6 ottobre 1986[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986<br>Entrata in vigore per la Svizzera il 26 giugno 1987
 
-Approvata dall’Assemblea federale il 6 ottobre 1986[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
-
-Entrata in vigore per la Svizzera il 26 giugno 1987
-
-(Stato 25 marzo 2020)
+(Stato 15 febbraio 2022)
 
 Gli Stati Parte della presente Convenzione,
 
@@ -61,7 +55,7 @@ hanno convenuto quanto segue:
 
 ###### Art. 3
 
-l. Nessuno Stato Parte espelle, respinge né estrada una persona verso un altro Stato qualora vi siano serie ragioni di credere che in tale Stato essa rischia di essere sottoposta a tortura.
+<sup>1.</sup> Nessuno Stato Parte espelle, respinge né estrada una persona verso un altro Stato qualora vi siano serie ragioni di credere che in tale Stato essa rischia di essere sottoposta a tortura.
 
 <sup>2.</sup> Per determinare se tali ragioni esistono, le autorità competenti tengono conto di tutte le considerazioni pertinenti, compresa, se del caso, l’esistenza, nello Stato interessato, di un insieme di violazioni sistematiche, gravi, flagranti o massicce, dei diritti dell’uomo.
 
@@ -173,7 +167,7 @@ Ogni Stato Parte provvede affinché nessuna dichiarazione di cui sia stabilito c
 
 ###### Art. 18
 
-l. Il Comitato elegge il proprio Ufficio per un periodo di due anni. 1 membri di tale Ufficio sono rieleggibili.
+<sup>1.</sup> Il Comitato elegge il proprio Ufficio per un periodo di due anni. 1 membri di tale Ufficio sono rieleggibili.
 
 <sup>2.</sup>
 
@@ -324,9 +318,9 @@ Il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà a 
 
 <sup>2.</sup> Il Segretario generale dell’Organizzazione delle Nazioni Unite ne trasmetterà una copia certificata conforme a tutti gli Stati.
 
-Campo d’applicazione il 25 marzo 2020
+Campo d’applicazione il 15 febbraio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A)<br>Dichiarazione di successione (S) <br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 1° aprile | 1987 | 26 giugno | 1987 |
 | Albania | 11 maggio | 1994 A | 10 giugno | 1994 |
@@ -393,7 +387,7 @@ Campo d’applicazione il 25 marzo 2020
 | Gabon | 8 settembre | 2000 | 8 ottobre | 2000 |
 | Gambia | 28 settembre | 2018 | 28 ottobre | 2018 |
 | Georgia | 26 ottobre | 1994 A | 25 novembre | 1994 |
-| Germania<sup>* **</sup> | 1° ottobre | 1990 | 31 ottobre | 1990 |
+| Germania* ** | 1° ottobre | 1990 | 31 ottobre | 1990 |
 | Ghana* | 7 settembre | 2000 | 7 ottobre | 2000 |
 | Giappone | 29 giugno | 1999 A | 29 luglio | 1999 |
 | Gibuti | 5 novembre | 2002 A | 5 dicembre | 2002 |
@@ -449,6 +443,7 @@ Campo d’applicazione il 25 marzo 2020
 | Nigeria | 28 giugno | 2001 | 28 luglio | 2001 |
 | Norvegia** | 9 luglio | 1986 | 26 giugno | 1987 |
 | Nuova Zelanda* | 10 dicembre | 1989 | 9 gennaio | 1990 |
+| Oman* | 9 giugno | 2020 A | 9 luglio | 2020 |
 | Paesi Bassi* ** <sup>c</sup> | 21 dicembre | 1988 | 20 gennaio | 1989 |
 | Aruba | 21 dicembre | 1988 | 20 gennaio | 1989 |
 | Curaçao | 21 dicembre | 1988 | 20 gennaio | 1989 |
@@ -479,6 +474,7 @@ Campo d’applicazione il 25 marzo 2020
 | Romania** | 18 dicembre | 1990 A | 17 gennaio | 1991 |
 | Ruanda | 15 dicembre | 2008 A | 14 gennaio | 2009 |
 | Russia | 3 marzo | 1987 | 26 giugno | 1987 |
+| Saint Kitts e Nevis | 21 settembre | 2020 A | 21 ottobre | 2020 |
 | Saint Vincent e Grenadine | 1° agosto | 2001 A | 31 agosto | 2001 |
 | Samoa* | 28 marzo | 2019 A | 27 aprile | 2019 |
 | San Marino | 27 novembre | 2006 | 27 dicembre | 2006 |
@@ -497,6 +493,8 @@ Campo d’applicazione il 25 marzo 2020
 | Stati Uniti d’America* ** | 21 ottobre | 1994 | 20 novembre | 1994 |
 | Sudafrica* | 10 dicembre | 1998 | 9 gennaio | 1999 |
 | Sudan del Sud | 30 aprile | 2015 A | 30 maggio | 2015 |
+| Sudan* | 10 agosto | 2021 | 9 settembre | 2021 |
+| Suriname | 16 novembre | 2021 A | 16 dicembre | 2021 |
 | Svezia** | 8 gennaio | 1986 | 26 giugno | 1987 |
 | Svizzera** | 2 dicembre | 1986 | 26 giugno | 1987 |
 | Tagikistan | 11 gennaio | 1995 A | 10 febbraio | 1995 |
@@ -516,10 +514,7 @@ Campo d’applicazione il 25 marzo 2020
 | Vietnam* | 5 febbraio | 2015 | 7 marzo | 2015 |
 | Yemen | 5 novembre | 1991 A | 5 dicembre | 1991 |
 | Zambia | 7 ottobre | 1998 A | 6 novembre | 1998 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup> Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>c</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure richiesto alla Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> Al Regno in Europa. |  |  |  |  |
 
 Stato che ha dichiarato di riconoscere la competenza del Comitato contro la tortura, conformemente all’articolo 21 della Convenzione
 
@@ -528,41 +523,43 @@ Stato che ha dichiarato di riconoscere la competenza del Comitato contro la tort
 | Andorra | Moldova |
 | Argentina | Monaco |
 | Australia | Montenegro |
-| Belgio | Norvegia |
-| Bolivia | Nuova Zelanda |
-| Bulgaria | Paesi Bassi |
-| Camerun | Paraguay |
-| Canada | Perù |
-| Ceca, Repubblica | Polonia |
-| Cile | Portogallo |
-| Cipro | Regno Unito |
-| Corea del Sud | Russia |
-| Costa Rica | San Marino |
-| Croazia | Senegal |
-| Danimarca | Serbia |
-| Ecuador | Slovacchia |
-| Finlandia | Slovenia |
-| Francia | Spagna |
-| Georgia | Stati Uniti d’America |
-| Germania | Sudafrica |
-| Ghana | Svezia |
-| Giappone | Svizzera[^3] |
-| Grecia | Togo |
-| Guinea-Bissau | Tunisia |
-| Irlanda | Turchia |
-| Islanda | Ucraina |
-| Italia | Uganda |
-| Kazakistan | Ungheria |
-| Liechtenstein | Uruguay |
-| Lussemburgo | Venezuela |
+| Austria | Norvegia |
+| Belgio | Nuova Zelanda |
+| Bolivia | Paesi Bassi |
+| Bulgaria | Paraguay |
+| Camerun | Perù |
+| Canada | Polonia |
+| Ceca, Repubblica | Portogallo |
+| Cile | Regno Unito |
+| Cipro | Russia |
+| Corea del Sud | San Marino |
+| Costa Rica | Senegal |
+| Croazia | Serbia |
+| Danimarca | Slovacchia |
+| Ecuador | Slovenia |
+| Finlandia | Spagna |
+| Francia | Stati Uniti d’America |
+| Georgia | Sudafrica |
+| Germania | Svezia |
+| Ghana | Svizzera[^3] |
+| Giappone | Togo |
+| Grecia | Tunisia |
+| Guinea-Bissau | Turchia |
+| Irlanda | Ucraina |
+| Islanda | Uganda |
+| Italia | Ungheria |
+| Kazakistan | Uruguay |
+| Liechtenstein | Venezuela |
+| Lussemburgo |  |
 
 Stato che ha dichiarato di riconoscere la competenza del Comitato contro la tortura, conformemente all’articolo 22 della Convenzione
 
-| Algeria | Lussemburgo |
+| Algeria | Liechtenstein |
 |---|---|
-| Andorra | Malta |
-| Argentina | Marocco |
-| Australia | Messico |
+| Andorra | Lussemburgo |
+| Argentina | Malta |
+| Australia | Marocco |
+| Austria | Messico |
 | Azerbaigian | Moldova |
 | Belgio | Monaco |
 | Bolivia | Montenegro |
@@ -592,7 +589,6 @@ Stato che ha dichiarato di riconoscere la competenza del Comitato contro la tort
 | Islanda | Ungheria |
 | Italia | Uruguay |
 | Kazakistan | Venezuela |
-| Liechtenstein |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 6 ott. 1986 (RU 1987 1306).
 [^2]: RS 0.120
