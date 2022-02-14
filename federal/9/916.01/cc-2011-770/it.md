@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220101-it-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220215/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220215-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° gennaio 2022)
+del 26 ottobre 2011 (Stato 15 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -2705,7 +2705,7 @@ Allegato 3
 | 07.2 | Latte in polvere | **300** |
 | 07.3 | Latticini diversi | **210** |
 | 07.4 | Burro e altre materie grasse del latte | **100** |
-| 07.4.1 | Aumento temporaneo del contingente <br>doganale parziale per il 2021: <br>dal 1° marzo fino al 31 dicembre 2021 | <br>1500 |
+| 07.4.1 | Aumento temporaneo del contingente doganale parziale per il 2022: dal 15 febbraio fino al 31 dicembre 2022 | <br>1000 |
 | 07.4.2 | Aumento temporaneo del contingente doganale parziale per il 2021: dal 1° luglio fino al 31 dicembre 2021 | <br>1000 |
 | 07.5 | «Contingente Fontal» | **2624** |
 | 07.6 | Altri latticini | **[5]** |
