@@ -4,22 +4,22 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2020-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20200325/de/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20200325-de-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20220215/de/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20220215-de-xml-15.xml"
 format: "akn"
 ---
 
 0.105
 
-AS **1987** 1307; BBl **1985** III 285
+<sup></sup>AS **1987** 1307; BBl **1985** III 285
 
 Übersetzung
 
 Übereinkommen <br>gegen Folter und andere grausame, unmenschliche <br>oder erniedrigende Behandlung oder Strafe
 
-Abgeschlossen in New York am 10. Dezember 1984 <br>Von der Bundesversammlung genehmigt am 6. Oktober 1986[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986 <br>In Kraft getreten für die Schweiz am 26. Juni 1987
+Abgeschlossen in New York am 10. Dezember 1984<br>Von der Bundesversammlung genehmigt am 6. Oktober 1986[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986<br>In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 25. März 2020)
+(Stand am 15. Februar 2022)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -219,8 +219,7 @@ Ein Vertragsstaat kann aufgrund dieses Artikels jederzeit erklären, dass er die
   der Ausschuss legt innerhalb von zwölf Monaten nach Eingang der unter Buchstabe b vorgesehenen Mitteilung einen Bericht vor:
   - i) Wenn eine Regelung im Sinne des Buchstabens e zustandegekommen ist, beschränkt der Ausschuss seinen Bericht auf eine kurze Darstellung des Sachverhalts und der erzielten Regelung;
   - ii) wenn eine Regelung im Sinne des Buchstabens e nicht zustandegekommen ist, beschränkt der Ausschuss seinen Bericht auf eine kurze Darstellung des Sachverhalts; die schriftlichen Stellungnahmen und das Protokoll über die mündlichen Stellungnahmen der beteiligten Vertragsstaaten sind dem Bericht beizufügen.
-
-In jedem Fall wird der Bericht den beteiligten Vertragsstaaten übermittelt.
+- In jedem Fall wird der Bericht den beteiligten Vertragsstaaten übermittelt.
 
 <sup>2.</sup> Die Bestimmungen dieses Artikels treten in Kraft, wenn fünf Vertragsstaaten Erklärungen nach Absatz 1 abgegeben haben. Diese Erklärungen werden von den Vertragsstaaten beim Generalsekretär der Vereinten Nationen hinterlegt, der den anderen Vertragsstaaten Abschriften davon übermittelt. Eine Erklärung kann jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die Gegenstand einer aufgrund dieses Artikels bereits vorgenommenen Mitteilung ist; nach Eingang der Notifikation über die Zurücknahme der Erklärung beim Generalsekretär wird keine weitere Mitteilung eines Vertragsstaats aufgrund dieses Artikels entgegengenommen, es sei denn, dass der betroffene Vertragsstaat eine neue Erklärung abgegeben hat.
 
@@ -234,7 +233,9 @@ In jedem Fall wird der Bericht den beteiligten Vertragsstaaten übermittelt.
 
 <sup>4.</sup> Der Ausschuss prüft die ihm nach diesem Artikel zugegangenen Mitteilungen unter Berücksichtigung aller ihm von der Einzelperson oder in deren Namen und von dem betroffenen Vertragsstaat unterbreiteten Informationen.
 
-<sup>5.</sup> Der Ausschuss prüft Mitteilungen einer Einzelperson aufgrund dieses Artikels erst dann, wenn er sich Gewissheit verschafft hat,
+<sup>5.</sup>
+
+Der Ausschuss prüft Mitteilungen einer Einzelperson aufgrund dieses Artikels erst dann, wenn er sich Gewissheit verschafft hat:
 
 - a) dass dieselbe Sache nicht bereits in einem anderen internationalen Untersuchungs‑ oder Streitregelungsverfahren geprüft wurde oder wird;
 - b) dass die Einzelperson alle zur Verfügung stehenden innerstaatlichen Rechtsbehelfe erschöpft hat; dies gilt nicht, wenn das Verfahren bei der Anwendung der Rechtsbehelfe unangemessen lange gedauert hat oder für die Person, die das Opfer einer Verletzung dieses Übereinkommens geworden ist, keine wirksame Abhilfe erwarten lässt.
@@ -303,7 +304,7 @@ Dieses Übereinkommen steht allen Staaten zum Beitritt offen. Der Beitritt erfol
 
 ###### Art. 32
 
-Der Generalsekretär der Vereinten Nationen unterrichtet alle Mitgliedstaaten der Vereinten Nationen und alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
+Der Generalsekretär der Vereinten Nationen unterrichtet alle Mitgliedstaaten der Vereinten Nationen und alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind:
 
 - a) von den Unterzeichnungen, Ratifikationen und Beitritten nach den Artikeln 25 und 26;
 - b) vom Zeitpunkt des Inkrafttretens dieses Übereinkommens nach Artikel 27 und vom Zeitpunkt des Inkrafttretens von Änderungen nach Artikel 29;
@@ -315,9 +316,9 @@ Der Generalsekretär der Vereinten Nationen unterrichtet alle Mitgliedstaaten de
 
 <sup>2.</sup> Der Generalsekretär der Vereinten Nationen übermittelt allen Staaten beglaubigte Abschriften dieses Übereinkommens.
 
-Geltungsbereich am 25. März 2020
+Geltungsbereich am 15. Februar 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 1. April | 1987 | 26. Juni | 1987 |
 | Ägypten | 25. Juni | 1986 B | 26. Juni | 1987 |
@@ -440,6 +441,7 @@ Geltungsbereich am 25. März 2020
 | Nigeria | 28. Juni | 2001 | 28. Juli | 2001 |
 | Nordmazedonien | 12. Dezember | 1994 N | 17. November | 1991 |
 | Norwegen** | 9. Juli | 1986 | 26. Juni | 1987 |
+| Oman* | 9. Juni | 2020 B | 9. Juli | 2020 |
 | Österreich* ** | 29. Juli | 1987 | 28. August | 1987 |
 | Pakistan* | 23. Juni | 2010 | 23. Juli | 2010 |
 | Palästina | 2. April | 2014 B | 2. Mai | 2014 |
@@ -468,9 +470,12 @@ Geltungsbereich am 25. März 2020
 | Somalia | 24. Januar | 1990 B | 23. Februar | 1990 |
 | Spanien** | 21. Oktober | 1987 | 20. November | 1987 |
 | Sri Lanka | 3. Januar | 1994 B | 2. Februar | 1994 |
+| St. Kitts und Nevis | 21. September | 2020 B | 21. Oktober | 2020 |
 | St. Vincent und die Grenadinen | 1. August | 2001 B | 31. August | 2001 |
 | Südafrika* | 10. Dezember | 1998 | 9. Januar | 1999 |
+| Sudan* | 10. August | 2021 | 9. September | 2021 |
 | Südsudan | 30. April | 2015 B | 30. Mai | 2015 |
+| Suriname | 16. November | 2021 B | 16. Dezember | 2021 |
 | Syrien* | 19. August | 2004 B | 18. September | 2004 |
 | Tadschikistan | 11. Januar | 1995 B | 10. Februar | 1995 |
 | Thailand* | 2. Oktober | 2007 B | 1. November | 2007 |
@@ -501,63 +506,61 @@ Geltungsbereich am 25. März 2020
 | Jersey | 8. Dezember | 1992 | 8. Dezember | 1992 |
 | Kaimaninseln | 8. Dezember | 1988 | 7. Januar | 1989 |
 | Montserrat | 8. Dezember | 1988 | 7. Januar | 1989 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 8. Dezember | 1988 | 7. Januar | 1989 |
-| St. Helena und Nebengebiete (Ascension und Tristan da Cunha) | 8. Dezember | 1988 | 7. Januar | 1989 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 8. Dezember | 1988 | 7. Januar | 1989 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha) | 8. Dezember | 1988 | 7. Januar | 1989 |
 | Turks- und Caicosinseln* | 8. Dezember | 1988 | 7. Januar | 1989 |
 | Vietnam* | 5. Februar | 2015 | 7. März | 2015 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 11. Oktober | 2016 |
 | Zypern | 18. Juli | 1991 | 17. August | 1991 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>b</sup> Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 <br>bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
-| <sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 <br>bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Staaten, die nach Artikel 21 des Übereinkommens erklärt haben, die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
 
-| [tab]Algerien | [tab]Monaco |
+| Algerien | Montenegro |
 |---|---|
-| [tab]Andorra | [tab]Montenegro |
-| [tab]Argentinien | [tab]Neuseeland |
-| [tab]Australien | [tab]Niederlande |
-| [tab]Belgien | [tab]Norwegen |
-| [tab]Bolivien | [tab]Paraguay |
-| [tab]Bulgarien | [tab]Peru |
-| [tab]Chile | [tab]Polen |
-| [tab]Costa Rica | [tab]Portugal |
-| [tab]Deutschland | [tab]Russland |
-| [tab]Dänemark | [tab]San Marino |
-| [tab]Ecuador | [tab]Schweden |
-| [tab]Finnland | [tab]Schweiz[^4] |
-| [tab]Frankreich | [tab]Senegal |
-| [tab]Georgien | [tab]Serbien |
-| [tab]Ghana | [tab]Slowakei |
-| [tab]Griechenland | [tab]Slowenien |
-| [tab]Guinea-Bissau | [tab]Spanien |
-| [tab]Irland | [tab]Südafrika |
-| [tab]Island | [tab]Togo |
-| [tab]Italien | [tab]Tschechische Republik |
-| [tab]Japan | [tab]Tunesien |
-| [tab]Kamerun | [tab]Türkei |
-| [tab]Kanada | [tab]Uganda |
-| [tab]Kasachstan | [tab]Ukraine |
-| [tab]Korea (Süd-) | [tab]Ungarn |
-| [tab]Kroatien | [tab]Uruguay |
-| [tab]Liechtenstein | [tab]Venezuela |
-| [tab]Luxemburg | [tab]Vereinigte Staaten |
-| [tab]Malta | [tab]Vereinigtes Königreich |
-| [tab]Moldau | [tab]Zypern |
+| Andorra | Neuseeland |
+| Argentinien | Niederlande |
+| Australien | Norwegen |
+| Belgien | Österreich |
+| Bolivien | Paraguay |
+| Bulgarien | Peru |
+| Chile | Polen |
+| Costa Rica | Portugal |
+| Deutschland | Russland |
+| Dänemark | San Marino |
+| Ecuador | Schweden |
+| Finnland | Schweiz[^4] |
+| Frankreich | Senegal |
+| Georgien | Serbien |
+| Ghana | Slowakei |
+| Griechenland | Slowenien |
+| Guinea-Bissau | Spanien |
+| Irland | Südafrika |
+| Island | Togo |
+| Italien | Tschechische Republik |
+| Japan | Tunesien |
+| Kamerun | Türkei |
+| Kanada | Uganda |
+| Kasachstan | Ukraine |
+| Korea (Süd-) | Ungarn |
+| Kroatien | Uruguay |
+| Liechtenstein | Venezuela |
+| Luxemburg | Vereinigte Staaten |
+| Malta | Vereinigtes Königreich |
+| Moldau | Zypern |
+| Monaco |  |
 
 Staaten, die nach Artikel 22 des Übereinkommens erklärt haben, die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
 
-| Algerien | Marokko |
+| Algerien | Mexiko |
 |---|---|
-| Andorra | Mexiko |
-| Argentinien | Moldau |
-| Aserbaidschan | Monaco |
-| Australien | Montenegro |
-| Belgien | Neuseeland |
-| Bolivien | Niederlande |
-| Bosnien und Herzegowina | Norwegen |
+| Andorra | Moldau |
+| Argentinien | Monaco |
+| Aserbaidschan | Montenegro |
+| Australien | Neuseeland |
+| Belgien | Niederlande |
+| Bolivien | Norwegen |
+| Bosnien und Herzegowina | Österreich |
 | Brasilien | Paraguay |
 | Bulgarien | Peru |
 | Burundi | Polen |
@@ -584,6 +587,7 @@ Staaten, die nach Artikel 22 des Übereinkommens erklärt haben, die Zuständigk
 | Liechtenstein | Venezuela |
 | Luxemburg | Zypern |
 | Malta |  |
+| Marokko |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 6. Okt. 1986 (AS 1987 1306).
 [^2]: SR 0.120
