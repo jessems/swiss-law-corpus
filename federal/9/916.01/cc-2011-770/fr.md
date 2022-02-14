@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220101-fr-xml-1.xml"
+version: "2022-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20220215/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20220215-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> janvier 2022)
+du 26 octobre 2011 (Etat le 15 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -2693,8 +2693,8 @@ Annexe 3
 |  |  | (tonnes) |
 | 07.2 | Poudre de lait | **300** |
 | 07.3 | Divers produits laitiers | **210** |
-| 07.4 | Beurre et autres matières grasses du lait | **100** |
-| 07.4.1 | Augmentation temporaire du contingent tarifaire partiel pour 2021: dès le 1<sup>er</sup> mars et jusqu’au 31 décembre | <br>1500 |
+| 07.4 | Beurre et autres matières grasses du lait | 100 |
+| 07.4.1 | Augmentation temporaire du contingent tarifaire partiel pour 2022: à partir du 15 février et jusqu’au 31 décembre | <br>1000 |
 | 07.5 | «Contingent de fontal» | **2624<br>**[4] |
 | 07.6 | Autres produits laitiers | **[5]** |
 | 08 | Caséine | 697<br>**[5]** |
