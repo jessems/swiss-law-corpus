@@ -4,8 +4,8 @@ sr: "0.312.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/645"
 title: "Emendamenti allo Statuto di Roma del 10 giugno 2010 della Corte penale internazionale relativi ai crimini di guerra"
 lang: "it"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20200630/it/xml/fedlex-data-admin-ch-eli-cc-2015-645-20200630-it-xml-1.xml"
+version: "2022-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20220216/it/xml/fedlex-data-admin-ch-eli-cc-2015-645-20220216-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Emendamenti allo Statuto di Roma<br>della Corte penale internazionale relativi<br>ai crimini di guerra
 
-Adottati a Kampala il 10 giugno 2010[^1]
+Adottati a Kampala il 10 giugno 2010[^1]<br>Approvati dall’Assemblea federale il 20 marzo 2015[^2]<br>Strumenti di ratifica depositati dalla Svizzera il 10 settembre 2015<br>Entrati in vigore per la Svizzera il 10 settembre 2016
 
-Approvati dall’Assemblea federale il 20 marzo 2015[^2]
-
-Strumenti di ratifica depositati dalla Svizzera il 10 settembre 2015
-
-Entrati in vigore per la Svizzera il 10 settembre 2016
-
-(Stato 30 giugno 2020)
+(Stato 16 febbraio 2022)
 
 La Conferenza di revisione,
 
