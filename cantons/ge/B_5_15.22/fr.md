@@ -3,15 +3,16 @@ jurisdiction: "GE"
 number: "B 5 15.22"
 title: "Règlement relatif à l’allocation unique de vie chère"
 lang: "fr"
-version: "2021-02-17"
-source: "https://www.lexfind.ch/tolv/201134/fr"
+version: "2022-02-16"
+source: "https://www.lexfind.ch/tolv/213825/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31662"
 format: "pdf"
 ---
 
 rsGE B 5 15.22: Règlement relatif à l’allocation unique de vie chère (RAUVC)
 
-Texte en vigueur
+Source SILGENEVE PUBLIC
+
 Refonte
 
 Règlement relatif à l’allocation
@@ -20,8 +21,8 @@ unique de vie chère
 
 B 5 15.22
 
-du 10 février 2021
-(Entrée en vigueur : 17 février 2021)
+du 9 février 2022
+(Entrée en vigueur : 16 février 2022)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du
@@ -31,10 +32,10 @@ arrête :
 Art. 1
 Allocation unique de vie chère
 Le taux de l'allocation unique de vie chère, calculé au sens de l'article 14, alinéas 4 à 6, de la loi, s'élève pour
-l'année 2020 à 0,00%. En conséquence, aucune allocation n'est versée avec le traitement de janvier 2021.
+l'année 2021 à 0,00%. En conséquence, aucune allocation n'est versée avec le traitement de janvier 2022.
 Art. 2
 Clause abrogatoire
-Le règlement relatif à l'allocation unique de vie chère, du 5 février 2020, est abrogé.
+Le règlement relatif à l'allocation unique de vie chère, du 10 février 2021, est abrogé.
 Art. 3
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
@@ -53,8 +54,8 @@ d'adoption
 Entrée en
 vigueur
 
-10.02.2021
+09.02.2022
 
-17.02.2021
+16.02.2022
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
