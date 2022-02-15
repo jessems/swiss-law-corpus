@@ -4,8 +4,8 @@ sr: "0.312.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/645"
 title: "Amendements au Statut de Rome du 10 juin 2010 de la Cour pénale internationale relatifs aux crimes de guerre"
 lang: "fr"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20200630/fr/xml/fedlex-data-admin-ch-eli-cc-2015-645-20200630-fr-xml-1.xml"
+version: "2022-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/645/20220216/fr/xml/fedlex-data-admin-ch-eli-cc-2015-645-20220216-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 10 septembre 2015
 
 Entrés en vigueur pour la Suisse le 10 septembre 2016
 
-(Etat le 30 juin 2020)
+(Etat le 16 février 2022)
 
 La Conférence de révision,
 
