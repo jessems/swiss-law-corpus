@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "G 3 03.04"
 title: "Règlement sur l'organisation en cas de catastrophe et de situation exceptionnelle"
 lang: "fr"
-version: "2021-03-17"
-source: "https://www.lexfind.ch/tolv/201464/fr"
+version: "2022-02-16"
+source: "https://www.lexfind.ch/tolv/218571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32042"
 format: "pdf"
 ---
 
 rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 
-Texte en vigueur
-Dernières modifications au 17 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 16 février 2022
 
 Règlement sur l'organisation en
 cas de catastrophe et de
@@ -72,11 +73,12 @@ Sous-section 1 En situation normale
 Art. 4
 Délégation du Conseil d'Etat
 1 La délégation du Conseil d'Etat à la protection de la population veille à l'état de préparation du dispositif.
-2 Elle se compose :
-a) du conseiller d'Etat chargé de la sécurité, qui en assure la présidence;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
+2 Elle se compose :
+
+a) du conseiller d'Etat chargé de la sécurité, qui en assure la présidence;
 b) du président du Conseil d'Etat;
 c) du conseiller d'Etat chargé de la santé.
 
@@ -137,14 +139,13 @@ d) du chef de l’unité des urgences pré-hospitalières et de réanimation des
 conduite.
 4 Le comité de direction assure les tâches que la loi d’application des dispositions fédérales en matière de
 protection de la population, du 23 mai 2008, confie à la commission de la protection de la population.
-Art. 9
-
-Missions
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
-1 En situation normale, le comité de direction est responsable :
 
+Art. 9
+Missions
+1 En situation normale, le comité de direction est responsable :
 a) d’organiser une veille stratégique sur le développement des risques, intégrant le résultat de leur analyse;
 b) d'attribuer des mandats d'analyse de risques;
 c) de veiller à la planification d'exercices réguliers;
@@ -199,16 +200,15 @@ c) d'un médecin de l’unité des urgences pré-hospitalières et de réanimati
 Genève.
 3 Il se tient à disposition du chef état-major et se réunit à sa demande pour traiter les thématiques devant faire
 l'objet d'une planification opérationnelle.
+Source SILGENEVE PUBLIC, 3
+
+rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 
 Section 3
 
 Cellules spécialisées
 
 Sous-section 1 Dispositions communes
-silgeneve, 3
-
-rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
-
 Art. 15
 Représentation au sein de l'état-major cantonal de conduite et disponibilité
 1 Le dispositif est complété par les cellules, définies aux articles 18 à 28, chargées d'apporter un appui technique
@@ -265,16 +265,15 @@ b) exploiter une morgue pour :
 1° recueillir les personnes décédées,
 2° assurer le processus d'identification des personnes décédées.
 2 Elle est placée sous la responsabilité du commandant de la police.
+Source SILGENEVE PUBLIC, 4
+
+rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 Art. 21
 Cellule protection civile
 1 La cellule protection civile est responsable de coordonner, d'informer et d'engager toutes les organisations de
 protection civile internes ou externes au canton.
-silgeneve, 4
-
-rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 2 Elle assure l'aide à la conduite de l'état-major cantonal de conduite.
 3 Elle est placée sous la responsabilité du chef cantonal de la protection civile.
-
 Art. 22
 Cellule sapeurs-pompiers
 1 La cellule sapeurs-pompiers est responsable de coordonner, d'informer et d'engager toutes les organisations
@@ -329,18 +328,17 @@ radiologique, biologique et chimique;
 b) assurer la coordination avec les instances fédérales et intercantonales compétentes en matière nucléaire,
 radiologique, biologique et chimique.
 2 Elle est placée sous la responsabilité du directeur général de l'office cantonal.
+Source SILGENEVE PUBLIC, 5
+
+rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 
 Section 4
-Art. 29
 
 Partenaires
 
+Art. 29
 Autorités de poursuite pénale
-silgeneve, 5
-
-rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 1 Le Ministère public, en application du code de procédure pénale suisse, du 5 octobre 2007, est immédiatement
-
 informé par la police de tout événement susceptible de conduire à la mise sur pied du dispositif.
 2 Le Ministère public conduit les investigations pénales requises par les circonstances. Dans ce contexte, la
 police répond directement au Ministère public.
@@ -401,13 +399,14 @@ c) fournir à l'autorité politique exécutive les renseignements utiles à la p
 d) transmettre aux entités du dispositif les décisions de l'autorité politique exécutive et veiller à leur exécution;
 e) répondre, sous la forme la plus adaptée, aux besoins exprimés par le poste de commandement de
 l'intervention.
+Source SILGENEVE PUBLIC, 6
+
+rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 
 Section 6
 
 Poste de commandement de l'intervention (PCI)
-silgeneve, 6
 
-rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
 Art. 35
 Missions
 1 Le poste de commandement de l'intervention assure le commandement de l'ensemble des moyens
@@ -477,14 +476,16 @@ Le chef de l'état-major cantonal de conduite peut réunir le comité de directi
 membres ou de son propre chef, pour évaluer les conséquences potentielles d'un événement et examiner la
 nécessité de mettre en œuvre des mesures anticipatives.
 Art. 43
+
 Décision de mise sur pied
-1 Le dispositif peut être mis sur pied de manière planifiée en amont d'un événement ou soudaine en cas
-d'événement inattendu.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
-2 Le Conseil d'Etat décide de la mise sur pied du dispositif, cas échéant sur proposition du chef de l'état-major
+1 Le dispositif peut être
 
+mis sur pied de manière planifiée en amont d'un événement ou soudaine en cas
+d'événement inattendu.
+2 Le Conseil d'Etat décide de la mise sur pied du dispositif, cas échéant sur proposition du chef de l'état-major
 cantonal de conduite ou de son suppléant.
 3 Dans le cadre de la mise sur pied, le Conseil d’Etat fixe le périmètre des missions de l'état-major cantonal de
 conduite.
@@ -505,24 +506,21 @@ Section 3
 
 Communication
 
-Art. 46
-Communication
-Le responsable communication et information de la chancellerie d’Etat (2) élabore un concept de communication
-en cas de mise sur pied du dispositif, soumis à la validation périodique de la délégation du Conseil d'Etat à la
-protection de la population.
-Art. 47
-Compétences
-1 Le responsable communication et information de la chancellerie d’Etat(2) est responsable de la mise en œuvre
-du concept de communication.
-2 Il veille, en accord avec l'autorité politique exécutive et en coordination avec le chef de l'état-major cantonal
+Art. 46(5) Communication
+1 L'office cantonal élabore un concept de communication en cas de mise sur pied du dispositif, soumis à la
+validation périodique de la délégation du Conseil d'Etat à la protection de la population.
+2 Le concept de communication prévoit l'organisation d'une cellule communication.
+Art. 47(5) Compétences
+1 La cellule communication est responsable de la mise en œuvre du concept de communication, en cas de mise
+sur pied du dispositif.
+2 Elle veille, en accord avec l'autorité politique exécutive et en coordination avec le chef de l'état-major cantonal
 de conduite, à l'information des autorités communales concernées ainsi que, le cas échéant, de l'autorité
 fédérale, des autorités vaudoises, des autorités françaises, de la Mission permanente de la Suisse auprès de
 l'Office des Nations Unies et des autres organisations internationales à Genève, ainsi que de l'Aéroport
 international de Genève.
-Art. 48
-Engagement
-La mise sur pied du dispositif entraîne l'activation de la cellule communication coordonnée par le responsable
-communication et information de la chancellerie d’Etat(2) et placée sous l'autorité du Conseil d'Etat.
+Art. 48(5) Engagement
+La mise sur pied du dispositif entraîne l'activation de la cellule communication coordonnée par l'office cantonal
+et placée sous l'autorité du Conseil d'Etat.
 Art. 49
 Organisation
 1 L'organisation et le fonctionnement de la cellule communication sont pleinement intégrés dans le dispositif
@@ -547,10 +545,10 @@ spécifique de l’état-major cantonal de conduite rattaché à l’office cant
 3 Toutes les autres dépenses de fonctionnement et d'investissement résultant spécifiquement de l'exécution
 des tâches propres de l'état-major cantonal de conduite telles que mandats, formation et participation à des
 exercices de personnes non rattachées à des corps d'intervention, acquisition d'équipements ou services
-particuliers, sont imputées au budget spécifique de l'état-major cantonal de conduite rattaché à l'office cantonal
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE G 3 03.04: Règlement sur l'organisation en cas de catastrophe et de situation ...
+particuliers, sont imputées au budget spécifique de l'état-major cantonal de conduite rattaché à l'office cantonal
 et géré par lui. Le cas échéant, des facturations et des virements internes en provenance d’autres centres de
 responsabilité de l'administration cantonale sont effectués afin de répartir les coûts de la structure.
 
@@ -580,6 +578,7 @@ Modifications :
 (19/1b, 25/1, 25/4, 46, 47/1, 48)
 3. n.t. : 43/4
 4. n.t. : 9°cons.
+5. n.t. : 46, 47, 48
 
 Date
 d'adoption
@@ -601,8 +600,10 @@ vigueur
 
 14.10.2020
 10.03.2021
+09.02.2022
 
 17.10.2020
 17.03.2021
+16.02.2022
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
