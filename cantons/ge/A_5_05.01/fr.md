@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2021-11-17"
-source: "https://www.lexfind.ch/tolv/210510/fr"
+version: "2022-02-16"
+source: "https://www.lexfind.ch/tolv/218188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 novembre 2021
+Dernières modifications au 16 février 2022
 
 Règlement d’application de la loi
 sur l’exercice des droits
@@ -83,14 +83,14 @@ Art. 3C(13) Nombre de signatures pour une initiative populaire ou un référendu
 1 Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
 2 Lorsqu'une demande de référendum portant sur le même objet est déposée par plusieurs comités
 référendaires, toutes les signatures reconnues valables sont additionnées pour déterminer si le nombre de
-signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint. (23)
+signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint.(23)
 Art. 3D(20) Mandataire d'un comité d'initiative ou référendaire
 1 Seul le mandataire désigné conformément à l'article 86, alinéa 1, lettre b, de la loi peut agir au nom du comité
 d'initiative ou référendaire.
 2 En cas d'aboutissement du référendum déposé par plusieurs comités référendaires en application de l'article
 3C, alinéa 2, ceux-ci doivent désigner un mandataire commun et en informer le service.(23)
 3 A défaut d'entente, le mandataire reconnu par le service est celui du comité référendaire ayant déposé le plus
-grand nombre de signatures valables à l'appui de la demande de référendum. (23)
+grand nombre de signatures valables à l'appui de la demande de référendum.(23)
 
 Chapitre III
 
@@ -502,13 +502,13 @@ Isoloirs
 2 Des isoloirs sont à disposition des électeurs.(23)
 Carte de vote
 3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses
-bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata. (20)
+bulletins que contre remise de sa carte de vote dûment signée ou de son duplicata.(20)
 Contrôle de l’urne
-4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne.(20)
+4 Un juré électoral contrôle que l'électeur ne dépose qu'une enveloppe par élection ou votation dans l'urne. (20)
 Réclamations
 5 Les réclamations des électeurs sont consignées sur une formule spécialement réservée à cet usage.
 Dépôt d'un vote par un tiers
-6 Un électeur ne peut pas déposer le vote d'un tiers au local de vote. (20)
+6 Un électeur ne peut pas déposer le vote d'un tiers au local de vote.(20)
 
 Section 4(21)
 
@@ -736,7 +736,7 @@ Source SILGENEVE PUBLIC, 11
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 1° 1 500 francs par tranche pour la production du matériel électoral et l'affranchissement,
-2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement.(30)
+2° 500 francs par tranche pour le matériel de dépouillement et le dépouillement. (30)
 
 Chapitre XIII
 
@@ -762,13 +762,19 @@ ANNEXE 1
 
 (31)
 
+Modèle de bilan pour les partis politiques
+
 ANNEXE 2
 
 (31)
 
+Modèle de compte de fonctionnement pour les partis politiques
+
 ANNEXE 3
 
 (24)
+
+Modèle de compte de fonctionnement pour les groupements
 
 ANNEXE 4
 
@@ -793,12 +799,6 @@ Collonge-Bellerive
 Cologny
 Confignon
 Corsier
-Dardagny
-Ville de Genève
-Genthod
-Grand-Saconnex
-
-ANNEXE 5
 
 Gy
 Hermance
@@ -818,26 +818,32 @@ Soral
 Thônex
 Troinex
 Vandœuvres
+Source SILGENEVE PUBLIC, 12
+
+rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+Dardagny
+Ville de Genève
+Genthod
+Grand-Saconnex
+
+ANNEXE 5
+
 Vernier
 Versoix
 Veyrier
 
-(34)
-
-Source SILGENEVE PUBLIC, 12
-
-rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+(36)
 
 Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 1.
 
 Initiative populaire constitutionnelle cantonale
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2020 et le nombre de signatures pour
+Le nombre des électrices et électeurs au 31 décembre 2021 et le nombre de signatures pour
 l'aboutissement d'une initiative populaire constitutionnelle sont les suivants :
 Nombre
 d’électeurs
-269 940
+271 902
 
 2.
 
@@ -846,15 +852,15 @@ Pourcentage
 
 Nombre de
 signatures
-8 098
+8 157
 
 Initiative populaire législative cantonale
 (art. 57, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2020 et le nombre de signatures pour
+Le nombre des électrices et électeurs au 31 décembre 2021 et le nombre de signatures pour
 l'aboutissement d'une initiative populaire législative sont les suivants :
 Nombre
 d’électeurs
-269 940
+271 902
 
 3.
 
@@ -863,15 +869,15 @@ Pourcentage
 
 Nombre de
 signatures
-5 398
+5 438
 
 Référendum cantonal
 (art. 67, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
-Le nombre des électrices et électeurs au 31 décembre 2020 et le nombre de signatures pour
+Le nombre des électrices et électeurs au 31 décembre 2021 et le nombre de signatures pour
 l'aboutissement d'un référendum cantonal sont les suivants :
 Nombre
 d’électeurs
-269 940
+271 902
 
 4.
 
@@ -880,12 +886,12 @@ Pourcentage
 
 Nombre de
 signatures
-5 398
+5 438
 
 Initiative populaire communale ou référendum communal
 (art. 71, al. 1, et art. 77, al. 1, de la constitution de la République et canton de Genève, du 14 octobre
 2012)
-Le nombre des électrices et électeurs au 31 décembre 2020 et le nombre de signatures pour
+Le nombre des électrices et électeurs au 31 décembre 2021 et le nombre de signatures pour
 l'aboutissement d'une initiative populaire communale ou d'un référendum communal sont les suivants :
 
 Communes
@@ -899,37 +905,23 @@ Bernex
 
 Nombre
 d’électeurs
-853
-1 573
-1 282
-1 057
-1 739
-2 075
-7 420
+846
+1 618
+1 271
+1 059
+1 796
+2 125
+7 459
 
 Carouge
 
-15 443
+15 304
 
 Cartigny
 Céligny
-Chancy
-Chêne-Bougeries
 
-690
-523
-1 149
-8 402
-
-Chêne-Bourg
-
-6 011
-
-Choulex
-Collex-Bossy
-
-868
-1 087
+721
+533
 
 Pourcentage
 16%
@@ -944,35 +936,37 @@ minimum 800
 minimum 800
 16%
 16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-16%
-16%
 
 Nombre de
 signatures
-136
-251
-205
+135
+258
+203
 169
-278
-332
+287
+340
 800
-1 235
-110
-83
-183
-800
-800
-138
-173
+1 224
+115
+85
 Source SILGENEVE PUBLIC, 13
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
 Communes
+Chancy
+Chêne-Bougeries
+
+Nombre
+d’électeurs
+1 150
+8 679
+
+Chêne-Bourg
+
+6 019
+
+Choulex
+Collex-Bossy
 CollongeBellerive
 Cologny
 Confignon
@@ -980,20 +974,20 @@ Corsier
 Dardagny
 Genève
 
-Nombre
-d’électeurs
-5 772
-3 905
-3 365
-1 574
-1 313
-124 426
+870
+1 068
+5 834
+3 947
+3 377
+1 607
+1 334
+125 178
 
 Genthod
 Grand-Saconnex
 
-1 852
-7 322
+1 869
+7 358
 
 Gy
 Hermance
@@ -1001,27 +995,27 @@ Jussy
 Laconnex
 Lancy
 
-353
-731
-917
-548
-23 306
+350
+785
+896
+536
+23 710
 
 Meinier
 Meyrin
 
-1 538
-16 543
+1 529
+16 712
 
 Onex
 
-13 471
+13 488
 
 Perly-Certoux
 Plan-les-Ouates
 
-2 306
-7 655
+2 317
+8 381
 
 PregnyChambésy
 Presinge
@@ -1031,38 +1025,40 @@ Satigny
 Soral
 Thônex
 
-1 978
-515
-1 743
-382
-2 858
-700
-10 153
+1 993
+525
+1 760
+389
+2 936
+680
+10 315
 
 Troinex
 Vandœuvres
 Vernier
 
-1 832
-1 858
-23 586
+1 866
+1 905
+24 014
 
 Versoix
 
-8 253
+8 248
 
 Veyrier
 
-8 219
+8 212
 
 ANNEXE 6
 
 Pourcentage
-
-Nombre de
-signatures
-800
-
+16%
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+16%
+16%
 8%, mais au
 minimum 800
 16%
@@ -1091,52 +1087,58 @@ minimum 800
 8%, mais au
 minimum 800
 16%
+16%
+16%
+16%
+16%
+16%
+8%, mais au
+minimum 800
+16%
+16%
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
+8%, mais au
+minimum 800
 
-624
-538
-251
-210
+Nombre de
+signatures
+184
+800
+800
+139
+170
+800
+631
+540
+257
+213
 3 200
 
-296
+299
 800
 56
-116
-146
-87
-1 864
-246
-1 323
-1 077
-368
+125
+143
+85
+1 896
+244
+1 336
+1 079
+370
 800
-316
-
-16%
-16%
-16%
-16%
-16%
-8%, mais au
-minimum 800
-16%
-16%
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-8%, mais au
-minimum 800
-
-82
-278
-61
-457
-112
-812
-293
-297
-1 886
+318
+84
+281
+62
+469
+108
+825
+298
+304
+1 921
 800
 800
 
@@ -1144,27 +1146,6 @@ minimum 800
 
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
-Affichages
-modulés sur
-emplacements
-fixes
-Quantités Sous-total
-Quantités
-Affichages
-temporaires en
-grappes
-
-Communes
-Aire-la-Ville
-
-1 x 21
-
-21
-
-0
-
-Totaux
-21
 Source SILGENEVE PUBLIC, 14
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
@@ -1179,6 +1160,7 @@ temporaires en
 grappes
 
 Communes
+Aire-la-Ville
 Anières
 Avully
 Avusy
@@ -1236,6 +1218,7 @@ Totaux
 1 x 21
 1 x 21
 1 x 21
+1 x 21
 2 x 21
 2 x 21
 1 x 21
@@ -1252,12 +1235,14 @@ Totaux
 21
 21
 21
+21
 42
 42
 21
 21
 42
 
+0
 0
 0
 0
@@ -1274,6 +1259,7 @@ Totaux
 0
 0
 
+21
 21
 21
 21
@@ -1389,7 +1375,6 @@ Totaux
 84
 21
 21
-1 878
 
 0
 0
@@ -1402,7 +1387,6 @@ Totaux
 63
 0
 0
-1 161
 
 21
 21
@@ -1415,10 +1399,22 @@ Totaux
 147
 21
 21
-3 039
 Source SILGENEVE PUBLIC, 15
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+Affichages
+modulés sur
+emplacements
+fixes
+Quantités Sous-total
+Quantités
+Affichages
+temporaires en
+grappes
+
+Communes
+
+1 878
 
 RSG
 
@@ -1471,11 +1467,12 @@ a. : 30
 21. n.t. : section 2 du chap. VI, 14A, section
 4 du chap. IX, 24A
 22. n.t. : annexe 5
-23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4,
-21/3, 21/4, 25B;
-n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2,
-25 (note), 25/1, 25/3, 25/4, 25A,
-26B (note), 29/2, 32/1;
+
+Totaux
+
+1 161
+
+3 039
 
 Date
 d'adoption
@@ -1550,14 +1547,16 @@ vigueur
 24.12.2014
 
 04.02.2015
-24.06.2015
 
 11.02.2015
-01.07.2015
-
 Source SILGENEVE PUBLIC, 16
 
 rsGE A 5 05.01: Règlement d’application de la loi sur l’exercice des droits politiques ...
+23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4,
+21/3, 21/4, 25B;
+n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2,
+25 (note), 25/1, 25/3, 25/4, 25A,
+26B (note), 29/2, 32/1;
 a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d,
 4D/2e, 18, 28
 24. n.t. : annexe 3, annexe 4, annexe 5
@@ -1579,6 +1578,11 @@ n.t. : 26B, 26C/4
 33. n.t. : annexe 5
 34. n.t. : annexe 5
 35. n. : 17A, 17B; n.t. : 3°cons., 4°cons., 4
+36. n.t. : annexe 5
+
+24.06.2015
+
+01.07.2015
 
 10.02.2016
 08.02.2017
@@ -1610,9 +1614,11 @@ n.t. : 26B, 26C/4
 11.03.2020
 24.02.2021
 20.10.2021
+09.02.2022
 
 18.03.2020
 03.03.2021
 17.11.2021
+16.02.2022
 
 Source SILGENEVE PUBLIC, 17
