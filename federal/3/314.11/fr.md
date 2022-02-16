@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220125-fr-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220217-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 25 janvier 2022)
+du 16 janvier 2019 (Etat le 17 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -119,7 +119,7 @@ Annexe 1
 | a. de deux heures au plus | 40 |
 | b. de plus de deux heures, mais pas plus de quatre heures | 60 |
 | c. de plus de quatre heures, mais pas plus de dix heures | 100 |
-| 201. ... |  |
+| 201. … |  |
 | 202. Ne pas placer ou placer de manière peu visible |  |
 | 1. le disque de stationnement sur le véhicule<br>(art. 48*a*, al. 4, OSR) | 40 |
 | 2. le ticket de stationnement sur le véhicule (art. 48*b*, al. 2, OSR) | 40 |
@@ -158,7 +158,7 @@ Annexe 1
 | 218. 1. Stationner à moins de 10 m après un panneau indiquant un arrêt des transports publics (art. 18, al. 3 et art. 19, al. 2, let. a, OCR) jusqu’à 60 minutes | 120 |
 | 2. Gêner les transports publics en s’arrêtant à moins de 10 m après un panneau indiquant un arrêt des transports publics pour laisser monter ou descendre des passagers (art. 18, al. 3, OCR) | 80 |
 | 3. S’arrêter pour charger ou décharger des marchandises, à moins de 10 m après un panneau indiquant un arrêt des transports publics (art. 18, al. 3, OCR) | 80 |
-| 219. ... |  |
+| 219. … |  |
 | 220. 1. Stationner devant un local du service du feu ou un dépôt d’engins d’extinction (art. 18, al. 3, et art. 19, al. 2, let. a, OCR) jusqu’à 60 minutes | 120 |
 | 2. S’arrêter devant un local du service du feu ou un dépôt d’engins d’extinction, pour charger ou décharger des marchandises (art. 18, al. 3, OCR) | 80 |
 | 3. Gêner le service du feu en s’arrêtant devant un local du service du feu ou un dépôt d’engins d’extinction, pour laisser monter ou descendre des passagers (art. 18, al. 3, OCR) | 80 |
@@ -211,7 +211,7 @@ Annexe 1
 | a. jusqu’à deux heures | 40 |
 | b. pendant plus de deux heures, mais pas plus de quatre heures | 60 |
 | c. pendant plus de quatre heures, mais pas plus de dix heures | 100 |
-| 244. ... |  |
+| 244. … |  |
 | 245. Stationner à moins de 20 m d’un passage à niveau (art. 19, al. 2, let. e, OCR) |  |
 | a. jusqu’à deux heures | 40 |
 | b. pendant plus de deux heures, mais pas plus de quatre heures | 60 |
@@ -349,7 +349,7 @@ Annexe 1
 | 3. Utilisation abusive des feux clignotants sur le véhicule à l’arrêt (art. 23, al. 3, let. a, OCR) | 40 |
 | 4. Utilisation abusive des feux clignotants sur le véhicule en marche (art. 23, al. 3, let. b, OCR) | 40 |
 | 5. Ne pas placer de signal de panne à l’arrière d’un véhicule remorqué (art. 23, al. 6, OCR) | 40 |
-| 319. ... |  |
+| 319. … |  |
 | 320. 1. Faire des courses d’apprentissage avec un véhicule dépourvu de la plaque L (art. 27, al. 1, OCR) | 20 |
 | 2. Ne pas ôter la plaque L lorsqu’il ne s’agit pas d’une course d’apprentissage (art. 27, al. 1, OCR) | 20 |
 | 321. 1. Ne pas annoncer un changement de direction (art. 28, al. 1, OCR) | 100 |
@@ -436,7 +436,7 @@ Annexe 1
 | 507. Mettre en circulation un motocycle sans catadioptre fixé à demeure (art. 140, al. 1, let. b, et 148, al. 1, OETV) | 60 |
 | 6. Cyclistes, cyclomotoristes et conducteurs de vélos-taxis électriques; règles de la circulation |  |
 | 600. 1. Lâcher l’appareil de direction (art. 3, al. 3, OCR) | 20 |
-| 2. ... |  |
+| 2. … |  |
 | 601. Conducteurs de cyclomoteurs ne portant pas le casque (art. 3*b*, al. 1, OCR) | 30 |
 | 602. S’arrêter sur un passage pour piétons lorsque la circulation est arrêtée (art. 12, al. 3, OCR) | 20 |
 | 603. Faire tourner inutilement le moteur d’un cyclomoteur à l’arrêt (art. 22, al. 1, et art. 33, let. a, OCR) | 20 |
@@ -506,11 +506,11 @@ Annexe 1
 | 623. Ne pas accorder la priorité à un passage pour piétons (art. 33 LCR, art. 6, al. 1 et 2, OCR) | 40 |
 | 624. Utiliser un téléphone sans dispositif «mains libres» pendant la course (art. 3, al. 1, OCR) | 40 |
 | 7. Cyclistes, cyclomotoristes et conducteurs de vélos-taxis électriques; prescriptions sur la construction et l’équipement et dispositions administratives |  |
-| 700. 1. ... |  |
+| 700. 1. … |  |
 | 2. Utiliser un cyclomoteur ou un vélo-taxi électrique dépourvu de la plaque de contrôle ou d’une vignette valable, lorsqu’une assurance a été conclue (art. 90 et 94, al. 6, OAC; art. 176, al. 4, OETV) | 60 |
 | 3. Utiliser un cyclomoteur ou un vélo-taxi électrique sans le permis de circulation requis (art. 90 OAC; art. 96 LCR) | 80 |
 | 4. Utiliser un cyclomoteur qui n’est pas assuré (art. 90 OAC) | 120 |
-| 701. 1. ... |  |
+| 701. 1. … |  |
 | 2. Permettre à un tiers de faire usage d’un cyclomoteur ou d’un vélo-taxi électrique dépourvu de la plaque de contrôle ou d’une vignette valable, lorsqu’une assurance a été conclue (art. 90 OAC et art. 176, al. 4, OETV) | 60 |
 | 3. Permettre à un tiers de faire usage d’un cyclomoteur ou d’un vélo-taxi électrique sans le permis de circulation requis (art. 90 OAC; art. 96 LCR) | 80 |
 | 4. Permettre à un tiers de faire usage d’un cyclomoteur qui n’est pas assuré (art. 90 OAC) | 120 |
@@ -562,21 +562,21 @@ Annexe 2
 
 |  | Fr. |
 |---|---|
-| I. Loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)**[^15]** |  |
+| I**.****Loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)**[^15] |  |
 | 1001. Ne pas collaborer à l’obtention de documents de voyage (art. 120, al. 1, let. e, LEI) | 100 |
-| II. Loi du 26 juin 1998 sur l’asile (LAsi)**[^16]** |  |
+| **II.****Loi du 26 juin 1998 sur l’asile (LAsi)**[^16] |  |
 | 2001. Violer l’obligation d’informer en refusant de donner un renseignement (art. 116, let. a, LAsi) | 200 |
-| III. Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)**[^17]** |  |
+| **III.****Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)**[^17] |  |
 | 3001. Violer l’obligation d’indiquer les prix ou le prix unitaire (art. 24, al. 1, let. a, et al. 2, LCD) | 200 |
-| IV. Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)**[^18]** | [tab] |
+| **IV.****Loi fédérale du 1****<sup>er</sup>****juillet 1966 sur la protection de la nature et du paysage (LPN)**[^18] | [tab] |
 | 4001. Violer l’interdiction de cueillir, déterrer, arracher, emmener, mettre en vente, vendre, acheter ou détruire au maximum 5 plantes sauvages des espèces désignées à l’annexe 2 OPN[^19] (art. 24*a*, al. 1, let. b, LPN, art. 20, al. 1 et 5, OPN) | 100 |
-| V. Loi fédérale du 20 juin 1997 sur les armes (LArm)**[^20]** |  |
+| **V.****Loi fédérale du 20 juin 1997 sur les armes (LArm)**[^20] |  |
 | 5001. Omettre de conserver sur soi le permis de port d’armes (art. 34, al. 1, let. h, LArm) | 20 |
 | 5002. Transporter une arme à feu sans avoir séparé l’arme des munitions (art. 34, al. 1, let. n, LArm) | 300 |
-| VI. Loi fédérale du 19 mars 2010 sur la vignette autoroutière (LVA)**[^21]** |  |
+| **VI.****Loi fédérale du 19 mars 2010 sur la vignette autoroutière (LVA)**[^21] |  |
 | 6001. Emprunter une route nationale soumise à redevance sans avoir acheté la vignette nécessaire pour la période de taxation (art. 14, al. 1, en rel. avec les art. 7 et 8 LVA) | 200 |
 | 6002. Emprunter une route nationale soumise à redevance sans avoir collé la vignette nécessaire pour la période de taxation directement sur le véhicule ou à l’emplacement prescrit ou en ayant collé une vignette endommagée (art. 14, al. 1, en rel. avec les art. 7 et 8 LVA) | 200 |
-| VII. Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)**[^22]** |  |
+| **VII.****Loi fédérale du 3 octobre 1975 sur la navigation intérieure (LNI)**[^22] |  |
 | **1.****Dispositions administratives** | [tab] |
 | 7100. Ne pas être muni des documents exigés (art. 45 et 46 LNI, art. 8 ONI[^23], art. 1.06 RNC[^24]) |  |
 | 1. Ne pas être muni du permis de conduire exigé (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
@@ -654,17 +654,17 @@ Annexe 2
 | 7504. Plonger dans les voies navigables marquées (art. 40, al. 1, LNI, art. 11.04, al. 2, RNC) | 100 |
 | 7505. Ne pas observer le signal d’interdiction A14 figurant à l’annexe 4 ONI (art. 40, al. 1, LNI en rel. avec l’art. 36, al. 1, ONI) | 50 |
 | 7506. Utiliser sans droit un scooter de plongée (art. 40, al. 1, LNI, art. 54*a*, al. 1 et 2, ONI) | 100 |
-| VIII. Loi fédérale du 3 octobre 1951 sur les stupéfiants (LStup)**[^27]** |  |
+| **VIII.****Loi fédérale du 3 octobre 1951 sur les stupéfiants (LStup)**[^27] |  |
 | 8001. Consommer illicitement et intentionnellement des stupéfiants ayant des effets de type cannabique (art. 19*a*, ch. 1, LStup) | 100 |
-| IX. Loi du 7 octobre 1983 sur la protection de l’environnement (LPE)**[^28]** |  |
+| **IX.****Loi du 7 octobre 1983 sur la protection de l’environnement (LPE)**[^28] |  |
 | 9001. Utiliser un point de collecte des déchets public en dehors des horaires prescrits (art. 61, al. 1, let. a, art. 12, al. 1, let. c, LPE) | 50 |
 | 9002. Ne pas être muni du document de suivi lors du transport de déchets (art. 61, al. 1, let. k, LPE, art. 31, al. 4<sup>bis</sup> et 6, OMoD[^29]) | 100 |
-| X. Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif**[^30]** |  |
+| **X.****Loi fédérale du 3 octobre 2008 sur la protection contre le tabagisme passif**[^30] |  |
 | 10001. Fumer dans des espaces fermés accessibles au public (art. 2, al. 1, et art. 5, al. 1, let. a, de la loi sur la protection contre le tabagisme passif) | 80 |
 | **XI.****Loi du 4 octobre 1991 sur les forêts (LFo)**[^31] | [tab] |
 | 11001. Ne pas observer les limitations d’accès dans certaines zones forestières (art. 14, al. 2, let. a, et 43, al. 1, let. c, LFo) | 100 |
 | 11002. Circuler sans droit en forêt et sur des routes forestières avec des véhicules à moteur (art. 15 et 43, al. 1, let. d, LFo) | 100 |
-| XII. Loi du 20 juin 1986 sur la chasse (LChP)**[^32]** | [tab] |
+| **XII.****Loi du 20 juin 1986 sur la chasse (LChP)**[^32] | [tab] |
 | 12001. Pénétrer sans motif suffisant sur le territoire de chasse muni d’une arme de tir (art. 18, al. 1, let. b, et al. 3, LChP) | 200 |
 | 12002. Laisser chasser des chiens (art. 18, al. 1, let. d, et al. 3, LChP) | 150 |
 | 12003. Pénétrer ou circuler dans les zones de tranquillité pour la faune sauvage en dehors des chemins et itinéraires qu’il est autorisé d’y emprunter (art. 18, al. 1, let. e, et al. 3, LChP, art. 4<sup>ter</sup> OChP[^33]) | 150 |
@@ -684,17 +684,12 @@ Annexe 2
 | 14001. Pratiquer le commerce itinérant sans autorisation (art. 14, al. 1, let. b, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14002. Offrir des marchandises ou des services en violation des interdictions ou restrictions prévues (art. 14, al. 1, let. e, et al. 2 de la loi fédérale sur le commerce itinérant) | 200 |
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
-| **XV.****...** |  |
-| XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière**[^39]** | [tab] |
+| **XV.****…** |  |
+| **XVI.**Ordonnance COVID-19 du 16 février 2022 situation <br>**particulière**[^39] | [tab] |
 | 16001. … | [tab] |
-| 16002. Infractions à l’obligation de porter un masque facial dans les espaces clos des véhicules des transports publics, dans les espaces clos accessibles au public des installations et des établissements ou lors de manifestations (art. 28, let. e, en relation avec l’art. 5, al. 1, 6, al. 1, ou 15, al. 2, let. b, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16003. … | [tab] |
-| 16004. … | [tab] |
-| 16005. Accès non autorisé sans le certificat requis à un lieu ou à une manifestation pour lesquels les personnes de 16 ans et plus doivent disposer d’un certificat particulier (art. 28, let. h, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16006. Infractions à l’obligation de s’asseoir en tant que client d’un établissement de restauration ou d’un bar (art. 28, let. g, en relation avec l’art. 12, al. 1, let. a, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16007. Organisation d’une manifestation privée au-delà du nombre de personnes autorisé (art. 28, let. c, en relation avec les art. 14, al. 3, et 15, al. 3, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
+| 16002.[^40] Infractions à l’obligation de porter un masque facial dans les espaces clos des véhicules de transports publics ou dans les espaces intérieurs accessibles au public des hôpitaux, cliniques et établissements médico-sociaux (art. 9 en relation avec l’art. 3, al. 1, ou 4, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin 2021 transport international de voyageurs** | [tab] |
-| 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 ou à un test rapide SARS-CoV-2 avec application par un professionnel lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 8, al. 1 et 4, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
+| 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 ou à un test rapide SARS-CoV-2 avec application par un professionnel lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 8, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
 | 17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 100 |
 
 Annexe 3
@@ -705,7 +700,7 @@ Annexe 3
 
 Les actes suivants sont modifiés comme suit:
 
-...[^40]
+…[^41]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -746,4 +741,5 @@ Les actes suivants sont modifiés comme suit:
 [^37]: O du 24 novembre 1993 relative à la loi fédérale sur la pêche (RS 923.01)
 [^38]: RS 943.1
 [^39]: RS 818.101.26
-[^40]: Les mod. peuvent être consultées au RO 2019 529.
+[^40]: En vigueur jusqu’au 31 mars 2022 (RO 2022 97).
+[^41]: Les mod. peuvent être consultées au RO 2019 529.
