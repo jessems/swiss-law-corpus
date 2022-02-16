@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220125-de-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220217-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 25. Januar 2022)
+vom 16. Januar 2019 (Stand am 17. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -691,16 +691,11 @@ Anhang 2
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. … |  |
-| XVI. Covid-19-Verordnung besondere Lage vom 23. Juni 2021**<sup>[^39]</sup>** |  |
+| XVI. Covid-19-Verordnung besondere Lage vom 16. Februar 2022**<sup>[^39]</sup>** |  |
 | 16001. … | [tab] |
-| 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 15 Abs. 2 Bst. b Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16003. … | [tab] |
-| 16004. … | [tab] |
-| 16005. Unberechtigter Zutritt ohne das erforderliche Zertifikat zu einer Örtlichkeit oder Veranstaltung, für den für Personen ab 16 Jahren ein bestimmtes Zertifikat verlangt wird (Art. 28 Bst. h Covid-19-Verordnung besondere Lage) | 100 |
-| 16006. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 28 Bst. g i.V.m. Art. 12 Abs. 1 Bst. a Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16007. Durchführung einer privaten Veranstaltung mit mehr Personen, als zulässig sind (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 und 15 Abs. 3 Covid-19-Verordnung besondere Lage) | 200 |
-| **XVII.****Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^41] | [tab] |
-| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 und 4 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
+| 16002.[^40] Missachtung der Pflicht zum Tragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs oder in öffentlich zugänglichen Innenräumen von Spitälern, Kliniken, Alters- und Pflegeheimen (Art. 9 i.V.m. Art. 3 Abs. 1 oder Art. 4 Abs. 1 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| **XVII.****Epidemiengesetz vom 28. September 2012**[^41]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^42] | [tab] |
+| 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
 | 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 
 Anhang 3
@@ -711,7 +706,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^42]
+…[^43]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -752,6 +747,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^37]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
 [^38]: SR 943.1
 [^39]: SR 818.101.26
-[^40]: SR 818.101
-[^41]: SR 818.101.27
-[^42]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^40]: In Kraft bis 31. März 2022 (AS 2022 97).
+[^41]: SR 818.101
+[^42]: SR 818.101.27
+[^43]: Die Änderungen können unter AS 2019 529 konsultiert werden.
