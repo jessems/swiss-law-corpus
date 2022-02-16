@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/213737/de"
+version: "2022-02-17"
+source: "https://www.lexfind.ch/tolv/213813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 1. Februar 2022)
+vom 14. April 2020 (Stand 17. Februar 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -47,29 +47,17 @@ Art. 4 *
 
 …
 
+Art. 5 *
+
+…
+
 1
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 120.001
-Art. 5
-
-Kanton Appenzell Innerrhoden
-Verwaltung
-
-Das oberste Verwaltungsorgan kann den Zugang zur Verwaltung beschränken und gesetzlich oder reglementarisch vorgesehene Dienstleistungen der Verwaltung einschränken oder aussetzen, soweit dies wegen der
-Massnahmen des Bundes zur Bekämpfung der Corona-Pandemie notwendig ist.
-1
-
-2
-
-…*
-
-Gesetzlich oder reglementarisch vorgesehene Auflagen können elektronisch vorgenommen werden. Ist eine unmittelbare Einsicht aus sachlichen
-Gründen notwendig, ist diese unter Einhaltung der Hygiene- und Abstandsvorschriften des Bundes zu gewähren.
-3
-
 Art. 5a *
 
+Kanton Appenzell Innerrhoden
 Behörden
 
 Beschlüsse der Standeskommission, der Bezirks-, Schul- und Kirchenräte,
@@ -87,24 +75,8 @@ im Verhinderungsfall deren Stellvertretungen.
 
 Art. 5b *
 
-Schutzkonzepte und Bewilligungen gemäss COVID-19-Verordnung besondere Lage
+…
 
-Für die Prüfung von Schutzkonzepten im Wirkungsbereich des Arbeitsinspektorats ist das Arbeitsinspektorat zuständig, ansonsten das Gesundheitsund Sozialdepartement.
-1
-
-Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
-2
-
-3
-
-…*
-
-Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
-4
-
-2
-
-Kanton Appenzell Innerrhoden
 Art. 5c *
 
 *
@@ -120,8 +92,6 @@ Art. 7 *
 Art. 8
 
 Wirtschaft
-
-120.001
 
 Aus dem Fonds für die Wirtschaftsförderung können zinslose Darlehen
 ausgerichtet werden an strukturell gesunde Unternehmen mit Sitz im
@@ -141,7 +111,12 @@ des Bundes zur Bekämpfung der Corona-Pandemie finanzielle Schwierigkeiten haben
 festlegen, dass solchen Unternehmen für die Dauer der gewährten Steuerstundung die Leistung von Verzugs- und Ausgleichszinsen erlassen wird.
 4
 
+2
+
+Kanton Appenzell Innerrhoden
 Art. 9
+
+120.001
 
 Kultur
 
@@ -164,11 +139,6 @@ Die Leistungen richten sich nach den mit dem Bund abgeschlossenen Leistungsverei
 Art. 9a *
 
 …*
-3
-
-120.001
-
-Kanton Appenzell Innerrhoden
 
 Art. 9b *
 
@@ -190,118 +160,30 @@ Art. 10 *
 
 …
 
-Art. 10a * Maskenpflicht an Veranstaltungen
-Jede Person trägt während einer Veranstaltung, an Märkten sowie an
-Fach- und Publikumsmessen eine Gesichtsmaske. Diese Pflicht gilt auch
-dann, wenn eine Zertifikatspflicht (3G) besteht; ist der Zugang auf Personen
-mit einem Impf- oder Genesungszertifikat (2G) beschränkt, kann auf eine
-Maske verzichtet werden. *
-1
-
-Die Begriffe Veranstaltung, Märkte, Fach- und Publikumsmessen entsprechen jenen gemäss der COVID-19-Verordnung besondere Lage.
-2
+Art. 10a * …
+Art. 10b * …
+Art. 10c * …
+Art. 10d * …
 
 3
-
-Von der Pflicht nach Abs. 1 sind ausgenommen:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-Kinder vor ihrem 12. Geburtstag;
-Personen mit einem Nachweis, dass sie aus besonderen Gründen,
-insbesondere medizinischen, keine Gesichtsmaske tragen können;
-Auftretende Personen, namentlich Rednerinnen und Redner;
-Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20
-COVID-19-Verordnung besondere Lage ausüben;
-Gäste für die Zeit, während welcher sie Speisen und Getränke konsumieren;
-Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
-Personen an privaten Veranstaltungen.
-
-Art. 10b * Maskenpflicht im öffentlicher Verkehr und in Fussgängerbereichen
-In den Warte- und Zugangsbereichen des öffentlichen Verkehrs sowie in
-belebten Fussgängerbereichen von Dorfkernen gilt eine Maskenpflicht.
-1
-
-4
-
-Kanton Appenzell Innerrhoden
-2
 
 120.001
 
-Von der Pflicht nach Abs. 1 sind ausgenommen:
-
-a)
-b)
-
-Kinder vor ihrem 12. Geburtstag;
-Personen mit einem Nachweis, dass sie aus besonderen Gründen,
-insbesondere medizinischen, keine Gesichtsmaske tragen können.
-
-Art. 10c * Besuche von Gesundheits- und Sozialinstitutionen
-Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen
-ein gültiges Zertifikat gemäss Art. 3 der COVID-19-Verordnung besondere
-Lage:
-1
-
-a)
-b)
-c)
-d)
-
-Kantonales Gesundheitszentrum Appenzell;
-Klinik im Hof, Weissbad;
-Alters- und Pflegeheime;
-Wohnheime für Menschen mit Beeinträchtigung.
-
-Die Pflicht gilt im Innen- und Aussenbereich dieser Institutionen.
-2
-
-Die Institutionen sorgen für eine wirksame Kontrolle der Zertifikate.
-
-Die Institutionen können in Ausnahmefällen vom Erfordernis eines Zertifikats absehen oder Ersatzmassnahmen anordnen, namentlich in Krisensituationen oder wenn anders die notwendige Begleitung oder Betreuung eines
-Kindes oder einer besonders schutzbedürftigen Person nicht möglich ist.
-3
-
-Für Besucherinnen und Besucher der Institutionen gilt im Innen- und Aussenbereich eine Maskenpflicht, ausser während einer Konsumation von
-Speisen und Getränken; befreit von dieser Pflicht sind Kinder bis zum 12.
-Geburtstag und Personen mit einem Nachweis, dass sie aus besonderen
-Gründen keine Gesichtsmaske tragen können.
-4
-
-Art. 10d * Mitarbeitende von Gesundheits- und Sozialinstitutionen
-Mitarbeitende von Institutionen nach Art. 10c Abs. 1 sowie von SpitexOrganisationen müssen zur Ausübung ihrer beruflichen Tätigkeit den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind.
-1
-
-Der Testnachweis kann mittels gepoolter Speichel-PCR-Tests im Betrieb
-erbracht werden.
-2
-
-Bei beruflichen Tätigkeiten mit direktem Kontakt zu anderen Personen tragen die Mitarbeitenden eine Maske.
-3
+Kanton Appenzell Innerrhoden
 
 Art. 11 *
 
 …
-5
 
-120.001
 Art. 12
 
-Kanton Appenzell Innerrhoden
 Inkrafttreten
 
 Dieser Beschluss tritt am 14. April 2020 in Kraft; Art. 2 Abs. 4, Art. 5 und
 Art. 10 treten rückwirkend auf den 16. März 2020 in Kraft.
 1
 
-6
+4
 
 120.001
 
@@ -628,7 +510,7 @@ eingefügt
 
 2020-34
 
-7
+5
 
 120.001
 
@@ -844,7 +726,67 @@ geändert
 
 2022-4
 
-8
+15.02.2022
+
+17.02.2022
+
+Art. 5
+
+aufgehoben
+
+2022-11
+
+15.02.2022
+
+17.02.2022
+
+Art. 5b
+
+aufgehoben
+
+2022-11
+
+15.02.2022
+
+17.02.2022
+
+Art. 10a
+
+aufgehoben
+
+2022-11
+
+15.02.2022
+
+17.02.2022
+
+Art. 10b
+
+aufgehoben
+
+2022-11
+
+15.02.2022
+
+17.02.2022
+
+Art. 10c
+
+aufgehoben
+
+2022-11
+
+15.02.2022
+
+17.02.2022
+
+Art. 10d
+
+aufgehoben
+
+2022-11
+
+6
 
 120.001
 
@@ -951,6 +893,16 @@ aufgehoben
 
 2020-15
 
+Art. 5
+
+15.02.2022
+
+17.02.2022
+
+aufgehoben
+
+2022-11
+
 Art. 5 Abs. 2
 
 09.06.2020
@@ -980,6 +932,16 @@ Art. 5b
 eingefügt
 
 2020-48
+
+Art. 5b
+
+15.02.2022
+
+17.02.2022
+
+aufgehoben
+
+2022-11
 
 Art. 5b Abs. 3
 
@@ -1151,6 +1113,22 @@ geändert
 
 2020-34
 
+7
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 9a Abs. 2
 
 20.10.2020
@@ -1170,22 +1148,6 @@ Art. 9a Abs. 3
 aufgehoben
 
 2020-34
-
-9
-
-120.001
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 9a Abs. 4
 
@@ -1337,6 +1299,16 @@ eingefügt
 
 2021-39
 
+Art. 10a
+
+15.02.2022
+
+17.02.2022
+
+aufgehoben
+
+2022-11
+
 Art. 10a Abs. 1
 
 09.12.2021
@@ -1357,6 +1329,16 @@ eingefügt
 
 2021-39
 
+Art. 10b
+
+15.02.2022
+
+17.02.2022
+
+aufgehoben
+
+2022-11
+
 Art. 10c
 
 30.11.2021
@@ -1366,6 +1348,16 @@ Art. 10c
 eingefügt
 
 2021-39
+
+Art. 10c
+
+15.02.2022
+
+17.02.2022
+
+aufgehoben
+
+2022-11
 
 Art. 10d
 
@@ -1377,6 +1369,16 @@ eingefügt
 
 2021-39
 
+Art. 10d
+
+15.02.2022
+
+17.02.2022
+
+aufgehoben
+
+2022-11
+
 Art. 11
 
 09.06.2020
@@ -1387,4 +1389,4 @@ aufgehoben
 
 2020-15
 
-10
+8
