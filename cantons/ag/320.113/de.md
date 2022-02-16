@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209016/de"
+version: "2022-02-17"
+source: "https://www.lexfind.ch/tolv/213809/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Sonderverordnung 1 zur Begegnung von Störungen der
 öffentlichen Ordnung und Sicherheit sowie sozialen
 Notständen infolge des Coronavirus (SonderV 20-1)
-Vom 1. April 2020 (Stand 1. Oktober 2021)
+Vom 1. April 2020 (Stand 17. Februar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung,
@@ -56,10 +56,9 @@ Ermächtigung der Spitäler zur Behandlung ungeachtet des Spitallistenauftrags
 320.113
 2…*
 3…*
-4 Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen
-
-gilt eine Tagespauschale von Fr. 913.–.
+4…*
 5…*
+
 § 5*
 
 …
@@ -311,6 +310,7 @@ Beschluss
 29.09.2021
 29.09.2021
 29.09.2021
+16.02.2022
 
 Inkrafttreten
 16.04.2020
@@ -375,6 +375,7 @@ Inkrafttreten
 01.10.2021
 01.10.2021
 01.10.2021
+17.02.2022
 
 Element
 § 4 Abs. 3
@@ -439,6 +440,7 @@ Titel 6bis
 § 12a
 § 17
 § 19 Abs. 10
+§ 4a Abs. 4
 
 Änderung
 geändert
@@ -503,6 +505,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 2020/4-01
@@ -567,6 +570,7 @@ AGS 2021/02-08
 2021/11-01
 2021/11-01
 2021/11-01
+2022/05-07
 
 7
 
@@ -586,6 +590,7 @@ Element
 § 4a Abs. 1
 § 4a Abs. 2
 § 4a Abs. 3
+§ 4a Abs. 4
 § 4a Abs. 5
 §5
 Titel 4bis
@@ -652,6 +657,7 @@ Beschluss
 29.09.2021
 29.09.2021
 29.09.2021
+16.02.2022
 29.09.2021
 24.06.2020
 15.04.2020
@@ -716,6 +722,7 @@ Inkrafttreten
 01.10.2021
 01.10.2021
 01.10.2021
+17.02.2022
 01.10.2021
 25.06.2020
 16.04.2020
@@ -777,6 +784,7 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -844,6 +852,7 @@ AGS Fundstelle
 2021/11-01
 2021/11-01
 2021/11-01
+2022/05-07
 2021/11-01
 2020/10-01
 2020/4-01
