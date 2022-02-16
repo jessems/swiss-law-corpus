@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre la pandémie de COVID-19 dans le domaine du transport international de voyageurs (Ordonnance COVID-19 transport international de voyageurs)"
 lang: "fr"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220131/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220131-fr-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220217-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre la pandémie<br>de COV
 
 (Ordonnance COVID-19 transport international de voyageurs)**[^1]**
 
-du 23 juin 2021 (Etat le 31 janvier 2022)
+du 23 juin 2021 (Etat le 17 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -30,12 +30,13 @@ arrête:
 
 <sup>2</sup>
 
-Pour les personnes entrant en Suisse, elle règle les mesures suivantes:
+Pour les personnes entrant en Suisse en provenance d’un État ou d’une zone avec un variant préoccupant du virus, elle règle les mesures suivantes:
 
-- a. l’enregistrement des coordonnées et, si nécessaire, des données de santé;
-- b. l’obligation de test.
+- a. l’enregistrement des coordonnées au sens de l’art. 49 de l’ordonnance du 29 avril 2015 sur les épidémies[^5] (coordonnées) et, si nécessaire, des données de santé;
+- b. l’obligation de test et l’obligation de quarantaine;
+- c. l’exécution de la quarantaine.[^6]
 
-<sup>3</sup> Pour les personnes en provenance d’un État ou d’une zone avec un variant préoccupant du virus, elle règle en outre la quarantaine et l’exécution de la quarantaine.
+<sup>3</sup> …[^7]
 
 # Section 2 État ou zone avec un variant préoccupant du virus
 
@@ -46,24 +47,19 @@ Pour les personnes entrant en Suisse, elle règle les mesures suivantes:
 Est déterminante pour la classification d’un État ou d’une zone avec un variant préoccupant du virus la détection ou la présomption de la présence, dans cet État ou cette zone, d’un variant du virus:
 
 - a. présentant un risque d’infection plus important ou provoquant une évolution plus grave de la maladie que les variants du virus présents en Suisse, ou
-- b. qui échappe à la détection et à la défense par une immunité préexistante aux variants du virus présents en Suisse (résistants aux anticorps).[^5]
+- b. qui échappe à la détection et à la défense par une immunité préexistante aux variants du virus présents en Suisse (résistants aux anticorps).[^8]
 
 <sup>2</sup> La liste des États et des zones avec un variant préoccupant du virus résistant aux anticorps ou dont on ne sait pas encore s’il résiste aux anticorps figure à l’annexe 1, ch. 1.
 
 <sup>3</sup> La liste des États et des zones avec un variant préoccupant du virus qui n’est pas un variant résistant aux anticorps figure à l’annexe 1, ch. 2.
 
-<sup>4</sup> Les zones frontalières qui entretiennent des liens économiques, sociaux et culturels étroits avec la Suisse peuvent être exclues des listes visées aux al. 2 et 3, même si elles remplissent une des conditions mentionnées à l’al. 1. La liste des zones réputées frontalières figure à l’annexe 1*a*.[^6]
+<sup>4</sup> Les zones frontalières qui entretiennent des liens économiques, sociaux et culturels étroits avec la Suisse peuvent être exclues des listes visées aux al. 2 et 3, même si elles remplissent une des conditions mentionnées à l’al. 1. La liste des zones réputées frontalières figure à l’annexe 1*a*.[^9]
 
 # Section 3 Enregistrement des coordonnées
 
-###### Art. 3[^7] Personnes tenues d’enregistrer leurs coordonnées
+###### Art. 3[^10] Personnes tenues d’enregistrer leurs coordonnées
 
-<sup>1</sup>
-
-Sont tenues d’enregistrer leurs coordonnées au sens de l’art. 49 de l’ordonnance du 29 avril 2015 sur les épidémies[^8] (coordonnées) et, si nécessaire, leurs données de santé les personnes:
-
-- a. entrant en Suisse en provenance d’un État ou d’une zone figurant dans l’annexe 1;
-- b. entrant en Suisse avec une entreprise de transport par avion ou de transport par autobus proposant des voyages longue distance.
+<sup>1</sup> Les personnes entrant en Suisse en provenance d’un État ou d’une zone figurant dans l’annexe 1 sont tenues d’enregistrer leurs coordonnées et, si nécessaire, leurs données de santé.[^11]
 
 <sup>2</sup>
 
@@ -78,26 +74,26 @@ Sont exemptées de cette obligation les personnes:
 
 Les personnes visées à l’art. 3 doivent enregistrer leurs coordonnées comme suit avant l’entrée en Suisse:
 
-- a. sous forme électronique via la plateforme d’enregistrement des coordonnées des voyageurs mise à disposition par l’Office fédéral de la santé publique (OFSP)[^9], ou
-- b.[^10] sur papier sur les cartes de contact fournies par l’OFSP, en 2 exemplaires.
+- a. sous forme électronique via la plateforme d’enregistrement des coordonnées des voyageurs mise à disposition par l’Office fédéral de la santé publique (OFSP)[^12], ou
+- b.[^13] sur papier sur les cartes de contact fournies par l’OFSP, en 2 exemplaires.
 
-<sup>2</sup> Les personnes qui n’entrent pas en Suisse avec une entreprise de transport visée à l’art. 5 et qui enregistrent leurs coordonnées sur une carte de contact doivent conserver cette carte pendant 14 jours.[^11]
+<sup>2</sup> Les personnes qui n’entrent pas en Suisse avec une entreprise de transport visée à l’art. 5 et qui enregistrent leurs coordonnées sur une carte de contact doivent conserver cette carte pendant 14 jours.[^14]
 
 ###### Art. 5 Obligations des entreprises de transport de personnes
 
-<sup>1</sup> Les entreprises de transport par bus ou par avion qui transportent des personnes au sens de l’art. 3 dans le cadre du transport international veillent à ce que les personnes entrant dans le pays enregistrent leurs coordonnées conformément à l’art. 4, al. 1.[^12]
+<sup>1</sup> Les entreprises de transport par bus ou par avion qui transportent des personnes au sens de l’art. 3 dans le cadre du transport international veillent à ce que les personnes entrant dans le pays enregistrent leurs coordonnées conformément à l’art. 4, al. 1.[^15]
 
 <sup>2</sup> Elles mettent à la disposition de l’OFSP, sur demande et dans les 24 heures, les coordonnées visées à l’art. 4, al. 1, let. b.
 
 <sup>3</sup> Elles conservent ces coordonnées pendant 14 jours et les détruisent ensuite.
 
-<sup>4</sup> Sur demande, elles fournissent à l’OFSP, dans les 48 heures, les listes de tous les voyages transfrontaliers en bus ou en avion prévus pour le mois suivant.[^13]
+<sup>4</sup> Sur demande, elles fournissent à l’OFSP, dans les 48 heures, les listes de tous les voyages transfrontaliers en bus ou en avion prévus pour le mois suivant.[^16]
 
-<sup>5</sup> Elles transmettent les coordonnées visées à l’art. 4, al. 1, let. b, et les listes visées à l’al. 4 via la plateforme mise à leur disposition par l’OFSP [^14].
+<sup>5</sup> Elles transmettent les coordonnées visées à l’art. 4, al. 1, let. b, et les listes visées à l’al. 4 via la plateforme mise à leur disposition par l’OFSP [^17].
 
 ###### Art. 6 Tâches de l’OFSP et des cantons
 
-<sup>1</sup> L’OFSP veille à ce que les coordonnées pour l’exécution de la quarantaine au sens de l’art. 9 soient traitées et transmises sans délai aux cantons compétents pour les personnes entrant dans le pays.[^15]
+<sup>1</sup> L’OFSP veille à ce que les coordonnées pour l’exécution de la quarantaine au sens de l’art. 9 soient traitées et transmises sans délai aux cantons compétents pour les personnes entrant dans le pays.[^18]
 
 <sup>2</sup>
 
@@ -113,74 +109,54 @@ Dès qu’il a connaissance de l’entrée d’une personne infectée par le SAR
 
 <sup>5</sup> Les cantons détruisent les données un mois après les avoir reçues de l’OFSP ou de tiers.
 
-# Section 4[^16] Obligation de test avant le départ
+# Section 4 …
 
-###### Art. 7
-
-<sup>1</sup> Les entreprises de transport aérien et les entreprises de transport par autobus proposant des voyages longue distance doivent informer les passagers qu’ils sont tenus de se faire tester pour le SARS-CoV-2 avant le départ vers la Suisse et qu’ils ne sont autorisés à monter dans l’avion ou dans l’autobus que sur présentation d’un résultat de test négatif.[^17]
-
-<sup>2</sup> Avant le départ, elles doivent vérifier l’existence d’un résultat de test négatif. L’annexe 2*a* détermine les exigences applicables aux tests et aux résultats de test.[^18]
-
-<sup>3</sup> Les entreprises de transport aérien et les entreprises de transport par autobus doivent refuser l’accès à l’avion ou à l’autobus aux passagers qui ne présentent pas un résultat de test négatif.
-
-<sup>4</sup>
-
-Elles peuvent transporter les passagers suivants en l’absence d’un résultat de test négatif:
-
-- a. les personnes de moins de 16 ans;
-- b. les personnes munies d’une attestation médicale prouvant qu’elles doivent être transportées d’urgence en Suisse pour des raisons médicales;
-- c.[^19] les personnes en provenance d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, qui transitent par un aéroport suisse et ne le quittent pas avant de poursuivre leur voyage;
-- c<sup>bis</sup>.[^20] les personnes qui traversent la Suisse avec une compagnie de bus sans quitter le bus;
-- d.[^21] les personnes qui arrivent d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, et peuvent fournir la preuve qu’elles sont vaccinées contre le SARS-CoV-2; l’annexe 2 détermine les personnes considérées comme vaccinées, la durée pour laquelle la vaccination est valable et les types de preuves autorisés;
-- e.[^22] les personnes qui arrivent d’États ou de zones qui ne figurent pas l’annexe 1, ch. 1, et qui peuvent fournir la preuve qu’elles ont contracté le SARS-CoV-2 et qu’elles sont considérées comme guéries; l’annexe 2 détermine la durée de la dérogation et les types de preuves autorisés;
-- f. les personnes munies d’une attestation médicale prouvant que, pour des raisons médicales, elles ne peuvent pas se soumettre à un test SARS-CoV-2.
-
-<sup>5</sup> Lors de l’entrée depuis un État ou d’une zone au sens de l’annexe 1, ch. 1, les personnes dès 6 ans doivent également pouvoir présenter un résultat de test négatif.[^23]
+###### Art. 7[^19]
 
 # Section 5 Obligation de test, de quarantaine et de déclaration pour les personnes entrant en Suisse
 
-###### Art. 8[^24] Obligation de test
+###### Art. 8[^20] Obligation de test
 
-<sup>1</sup> Les personnes entrant en Suisse doivent pouvoir présenter un résultat de test négatif. L’annexe 2*a* détermine les exigences applicables aux tests et aux résultats de test.[^25]
+<sup>1</sup> Les personnes dès 6 ans en provenance d’un État ou d’une zone figurant dans l’annexe 1 doivent pouvoir présenter un résultat de test négatif. L’annexe 2*a* détermine les exigences applicables aux tests et aux résultats de test.[^21]
 
 <sup>2</sup>
 
-Les personnes qui ne peuvent pas présenter de résultat de test négatif au sens de l’al. 1 lorsqu’elles entrent en Suisse doivent se faire tester immédiatement après leur arrivée:[^26]
+Les personnes qui ne peuvent pas présenter de résultat de test négatif au sens de l’al. 1 lorsqu’elles entrent en Suisse doivent se faire tester immédiatement après leur arrivée:[^22]
 
 - a. par une analyse de biologie moléculaire pour le SARS-CoV-2, ou
-- b.[^27] par un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^28]</sup>, à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire, ou
-- c.[^29] par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats<sup>[^30]</sup>.
+- b.[^23] par un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^24]</sup>, à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire, ou
+- c.[^25] par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats<sup>[^26]</sup>.
 
-<sup>2bis</sup> ...[^31]
+<sup>2bis</sup> …[^27]
 
-<sup>3</sup> ...[^32]
+<sup>3</sup> …[^28]
 
-<sup>4</sup> Lors de l’entrée depuis un État ou une zone au sens de l’annexe 1, ch. 1, l’al. 1 s’applique également aux personnes dès 6 ans.[^33]
+<sup>4</sup> …[^29]
 
-###### Art. 9[^34] Obligation de quarantaine
+###### Art. 9[^30] Obligation de quarantaine
 
-<sup>1</sup> Les personnes qui ont séjourné dans un État ou une zone au sens de l’annexe 1 au cours des 10 jours précédant leur arrivée doivent se rendre sans délai et directement après être entrées en Suisse dans leur logement ou dans un autre hébergement adapté et y rester en permanence pendant 10 jours après leur entrée en Suisse (quarantaine-voyage).[^35]
+<sup>1</sup> Les personnes qui ont séjourné dans un État ou une zone au sens de l’annexe 1 au cours des 10 jours précédant leur arrivée doivent se rendre sans délai et directement après être entrées en Suisse dans leur logement ou dans un autre hébergement adapté et y rester en permanence pendant 10 jours après leur entrée en Suisse (quarantaine-voyage).[^31]
 
 <sup>2</sup> Si la personne est entrée en Suisse en passant par un État ou une zone sans variant préoccupant du virus, l’autorité cantonale compétente peut réduire la durée de la quarantaine-voyage de la durée du séjour dans cet État ou cette zone.
 
-<sup>3</sup> Les personnes en quarantaine-voyage qui arrivent d’un État ou d’une zone qui ne figure pas dans l’annexe 1, ch. 1, peuvent y mettre fin de manière anticipée si elles font faire une analyse de biologie moléculaire pour le SARS-CoV-2, un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^36]</sup> ou par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^37] et que le résultat de test est négatif. Le test peut être effectué au plus tôt le 7<sup>e</sup> jour de la quarantaine. L’autorité cantonale compétente peut, dans des cas justifiés, suspendre la levée anticipée de la quarantaine-voyage.[^38]
+<sup>3</sup> Les personnes en quarantaine-voyage qui arrivent d’un État ou d’une zone qui ne figure pas dans l’annexe 1, ch. 1, peuvent y mettre fin de manière anticipée si elles font faire une analyse de biologie moléculaire pour le SARS-CoV-2, un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^32]</sup> ou par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^33] et que le résultat de test est négatif. Le test peut être effectué au plus tôt le 7<sup>e</sup> jour de la quarantaine. L’autorité cantonale compétente peut, dans des cas justifiés, suspendre la levée anticipée de la quarantaine-voyage.[^34]
 
-<sup>3bis</sup> Les personnes visées à l’al. 3 peuvent interrompre la quarantaine pour se soumettre à un test. Elles doivent alors porter un masque facial et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.[^39]
+<sup>3bis</sup> Les personnes visées à l’al. 3 peuvent interrompre la quarantaine pour se soumettre à un test. Elles doivent alors porter un masque facial et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.[^35]
 
 <sup>4</sup> Les personnes qui mettent fin à la quarantaine-voyage de manière anticipée doivent, jusqu’au moment où celle-ci aurait dû normalement se terminer, porter un masque facial à l’extérieur de leur logement ou de leur lieu d’hébergement et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.
 
-###### Art. 9a[^40] Exemption de l’obligation de test et de l’obligation de quarantaine
+###### Art. 9a[^36] Exemption de l’obligation de test et de l’obligation de quarantaine
 
 <sup>1</sup>
 
 Sont exemptées de l’obligation de test prévue à l’art. 8 et de l’obligation de quarantaine prévue à l’art. 9 les personnes:
 
-- a.[^41] …
+- a.[^37] …
 - b. qui, dans le cadre de leur activité professionnelle, transportent des voyageurs ou des biens en traversant la frontière;
-- c.[^42] ...
+- c.[^38] …
 - d. qui traversent la Suisse sans faire de halte;
-- e.[^43] qui arrivent d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, et peuvent fournir la preuve qu’elles sont vaccinées contre le SARS-CoV-2; l’annexe 2 détermine les personnes considérées comme vaccinées, la durée pour laquelle la vaccination est valable et les types de preuves autorisés;
-- f.[^44] qui arrivent d’États ou de zones qui ne figurent pas l’annexe 1, ch. 1, et qui peuvent fournir la preuve qu’elles ont contracté le SARS-CoV-2 et qu’elles sont considérées comme guéries; l’annexe 2 détermine la durée de la dérogation et les types de preuves autorisés;
+- e.[^39] qui arrivent d’États ou de zones qui ne figurent pas dans l’annexe 1, ch. 1, et peuvent fournir la preuve qu’elles sont vaccinées contre le SARS-CoV-2; l’annexe 2 détermine les personnes considérées comme vaccinées, la durée pour laquelle la vaccination est valable et les types de preuves autorisés;
+- f.[^40] qui arrivent d’États ou de zones qui ne figurent pas l’annexe 1, ch. 1, et qui peuvent fournir la preuve qu’elles ont contracté le SARS-CoV-2 et qu’elles sont considérées comme guéries; l’annexe 2 détermine la durée de la dérogation et les types de preuves autorisés;
 - g. dont l’entrée en Suisse ne peut être différée pour des raisons médicales importantes;
 - h. qui entrent en tant que frontaliers.
 
@@ -188,13 +164,13 @@ Sont exemptées de l’obligation de test prévue à l’art. 8 et de l’obliga
 
 Sont en outre exemptées de l’obligation de test visée à l’art. 8:
 
-- a.[^45] les personnes de moins de 16 ans; sauf si elles arrivent d’un État ou d’une zone au sens de l’annexe 1, ch. 1;
+- a.[^41] …
 - b. les personnes munies d’une attestation médicale prouvant que, pour des raisons médicales, elles ne peuvent pas se soumettre à un test SARS-CoV-2;
-- c.[^46] les personnes en provenance de zones mentionnées à l’annexe 1*a*, pour autant que l’État ou la zone en question ne figure pas à l’annexe 1, ch. 1;
-- d.[^47] les personnes dont l’activité en Suisse est absolument nécessaire au maintien du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^48] et qui peuvent le prouver par une attestation du Département fédéral des affaires étrangères (DFAE);
-- e.[^49] les personnes dont l’activité en Suisse est absolument nécessaire au maintien des relations diplomatiques et consulaires de la Suisse et qui peuvent le prouver par une attestation du DFAE.
+- c.[^42] les personnes en provenance de zones mentionnées à l’annexe 1*a*, pour autant que l’État ou la zone en question ne figure pas à l’annexe 1, ch. 1;
+- d.[^43] les personnes dont l’activité en Suisse est absolument nécessaire au maintien du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^44] et qui peuvent le prouver par une attestation du Département fédéral des affaires étrangères (DFAE);
+- e.[^45] les personnes dont l’activité en Suisse est absolument nécessaire au maintien des relations diplomatiques et consulaires de la Suisse et qui peuvent le prouver par une attestation du DFAE.
 
-<sup>2bis</sup> ...[^50]
+<sup>2bis</sup> …[^46]
 
 <sup>2ter</sup>
 
@@ -209,38 +185,34 @@ Sont exemptées de l’obligation de quarantaine prévue à l’art. 9 les perso
 - b. qui ont séjourné dans un État ou une zone au sens de l’annexe 1 pendant moins de 24 heures en tant que passagers en transit;
 - c. qui reviennent en Suisse après avoir participé à une manifestation dans un État ou une zone au sens de l’annexe 1, ch. 1, si elles peuvent fournir la preuve que la participation et le séjour se sont déroulés dans le respect d’un plan de protection spécifique; la participation à titre professionnel à une compétition sportive, à une manifestation culturelle ou à un congrès spécialisé est considérée comme une participation à une manifestation;
 - d. qui arrivent en Suisse d’un État ou d’une zone au sens de l’annexe 1 pour participer à une manifestation en Suisse; la participation à titre professionnel à une compétition sportive, à une manifestation culturelle ou à un congrès spécialisé est considérée comme une participation à une manifestation;
-- e. et f.[^51] ... .[^52]
+- e. et f.[^47] … .[^48]
 
-<sup>3</sup> Les exemptions visées aux al. 1 à 2<sup>ter</sup> ne s’appliquent pas aux personnes qui présentent des symptômes du COVID‑19 à moins que celles-ci puissent prouver, attestation médicale à l’appui, que les symptômes peuvent être attribués à une autre cause.[^53]
+<sup>3</sup> Les exemptions visées aux al. 1 à 2<sup>ter</sup> ne s’appliquent pas aux personnes qui présentent des symptômes du COVID‑19 à moins que celles-ci puissent prouver, attestation médicale à l’appui, que les symptômes peuvent être attribués à une autre cause.[^49]
 
 <sup>4</sup> Dans des cas fondés, l’autorité cantonale compétente peut autoriser d’autres dérogations à l’obligation de test et de quarantaine ou accorder des allégements.
 
-###### Art. 10[^54] Obligation de déclaration
+###### Art. 10[^50] Obligation de déclaration
 
 Toute personne obligée de se mettre en quarantaine-voyage en vertu de l’art. 9 doit déclarer son entrée en Suisse à l’autorité cantonale compétente dans un délai de 2 jours et suivre ses instructions.
 
-# Section 6 Contrôles et signalements[^55]
+# Section 6 Contrôles et signalements[^51]
 
-###### Art. 11 Autorités chargées des contrôles à la frontière[^56]
+###### Art. 11 Autorités chargées des contrôles à la frontière[^52]
 
 <sup>1</sup>
 
-Les autorités chargées de contrôles à la frontière peuvent effectuer des contrôles basés sur les risques sur les personnes entrant dans le pays. Dans ce cas, elles vérifient:[^57]
+Les autorités chargées de contrôles à la frontière peuvent effectuer des contrôles basés sur les risques sur les personnes entrant dans le pays. Dans ce cas, elles vérifient:[^53]
 
-- a.[^58] l’existence d’un test négatif conformément à l’art. 8, al. 1 et 4;
+- a.[^54] l’existence d’un test négatif conformément à l’art. 8, al. 1;
 - b. l’enregistrement des coordonnées conformément à l’art. 4, al. 1.
 
 <sup>2</sup> Si la personne contrôlée n’est pas en mesure de fournir un résultat de test négatif ou de prouver qu’elle a enregistré ses coordonnées, l’autorité chargée des contrôles à la frontière la signale à l’autorité cantonale compétente. Le signalement comprend des informations concernant la personne entrée dans le pays, l’heure et le lieu du contrôle, le lieu de séjour prévu en Suisse et le résultat du contrôle.
 
 <sup>3</sup> Les autorités chargées des contrôles à la frontière peuvent percevoir des amendes d’ordre.
 
-###### Art. 11a[^59]
+###### Art. 11a[^55]
 
-###### Art. 11b[^60] Obligation de contrôle des particuliers
-
-<sup>1</sup> Toute personne qui accueille à titre professionnel des personnes qui séjournent en Suisse pour des raisons touristiques ou professionnelles doit vérifier l’existence d’un résultat de test négatif au sens de l’art. 8, al. 1 et 4.[^61]
-
-<sup>2</sup> Les personnes qui ne peuvent pas présenter un résultat de test négatif doivent être annoncées aux autorités cantonales compétentes.
+###### Art. 11b[^56]
 
 # Section 7 Actualisation des annexes
 
@@ -250,13 +222,13 @@ Les autorités chargées de contrôles à la frontière peuvent effectuer des co
 
 <sup>2</sup> Il actualise l’annexe 2 selon les connaissances scientifiques actuelles et après avoir consulté la Commission fédérale pour les vaccinations.
 
-<sup>3</sup> Il actualise l’annexe 2*a* selon les connaissances scientifiques actuelles.[^62]
+<sup>3</sup> Il actualise l’annexe 2*a* selon les connaissances scientifiques actuelles.[^57]
 
 # Section 8 Dispositions finales
 
 ###### Art. 13 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance COVID‑19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^63] est abrogée.
+<sup>1</sup> L’ordonnance COVID‑19 du 27 janvier 2021 mesures dans le domaine du transport international de voyageurs[^58] est abrogée.
 
 <sup>2</sup> La modification d’un autre acte est réglée dans l’annexe 3.
 
@@ -266,13 +238,13 @@ La présente ordonnance entre en vigueur le 26 juin 2021 à 0 h 00.
 
 Annexe 1
 
-(art. 2, al. 2 et 3, 3, al. 1, let. a, 7, al. 4, let. c, et 5, 8, al. 4, 9, al. 1 et 3, <br>9*a,* al. 2, let. a et c, et 2<sup>bis</sup>, let. b à f, et 12, al. 1)
+(art. 2, al. 2 et 3, 3, al. 1, 9, al. 1 et 3, 9*a*, al. 2, let. c, et 12, al. 1)
 
-# Liste des États et zones avec un variant préoccupant du virus[^64]
+# Liste des États et zones avec un variant préoccupant du virus[^59]
 
 ## 1. états ou zones avec un variant préoccupant du virus résistant aux anticorps ou dont on ne sait pas encore s’il résiste aux anticorps (art. 2, al. 1 et 2)
 
-*La liste ne contient actuellement aucune entrée.*
+La liste ne contient actuellement aucune entrée.
 
 ## 2. états ou zones avec un variant préoccupant du virus qui n’est pas résistant aux anticorps (art. 2, al. 1 et 3)
 
@@ -280,7 +252,7 @@ La liste ne contient actuellement aucune entrée.
 
 Annexe 1a
 
-(art. 2, al. 4, 3, al. 2, let. d, et 9*a,* al. 2, let. c)
+(art. 2, al. 4, et 9*a*, al. 2, let. c)
 
 # Zones frontalières de la Suisse
 
@@ -313,7 +285,7 @@ Zones au Liechtenstein:
 
 Annexe 2
 
-(art. 9*a*, al. 2<sup>bis</sup>, let. a et b, 2<sup>ter</sup>, let. e et f, et 12, al. 2)
+(art. 9*a*, al. 2<sup>ter</sup>, let. e et f, et 12, al. 2)
 
 # Personnes vaccinées et personnes guéries
 
@@ -326,7 +298,7 @@ Annexe 2
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée, ou
   - d. dont il peut être prouvé qu’il a la même composition qu’un vaccin autorisé au sens des let. a, b ou c, mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
 - 1.2 La durée de validité d’une vaccination est de 270 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 270 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
-- 1.3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^65] ou d’un certificat étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
+- 1.3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^60] ou d’un certificat étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
 - 1.4
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 1.3. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir les informations suivantes:
   - a. la date du vaccin;
@@ -337,7 +309,7 @@ Annexe 2
 - 2.1
   Une guérison est valable pendant la durée suivante:
   - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2: du 11<sup>e</sup> au 270<sup>e</sup> jour à compter de la confirmation de l’infection;
-  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2 au sens de l’art. 16, al. 3, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^66]: pendant la durée de validité du certificat correspondant.
+  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2: durant la validité du certificat correspondant (art. 34*a*, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^61]).
 - 2.2 La guérison peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 2, de l’ordonnance COVID-19 du 4 juin 2021 certificats ou d’un certificat étranger reconnu au sens de 7 de l’ordonnance COVID-19 certificats.
 - 2.3
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 2.2. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir une des informations suivantes:
@@ -346,7 +318,7 @@ Annexe 2
 
 Annexe 2a
 
-(art. 7, al. 2, 8, al. 1 et 2<sup>bis</sup>, et 12, al. 3)
+(art. 8, al. 1, et 12, al. 3)
 
 # Exigences applicables aux tests et aux résultats de test
 
@@ -367,72 +339,67 @@ Annexe 3
 
 # Modification d’un autre acte
 
-...[^67]
+…[^62]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
 [^2]: RS 818.101
 [^3]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^8]: RS 818.101.1
-[^9]: La plateforme d’enregistrement des coordonnées des voyageurs est accessible à l’adresse https://swissplf.admin.ch
-[^10]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^14]: La plateforme pour les entreprises de transport de personnes est accessible à l’adresse https://swissplf.admin.ch
+[^5]: RS 818.101.1
+[^6]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 98).
+[^7]: Abrogé par le ch. I de l’O du 16 fév. 2022, avec effet au 17 fév. 2022 (RO 2022 98).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 98).
+[^12]: La plateforme d’enregistrement des coordonnées des voyageurs est accessible à l’adresse https://swissplf.admin.ch
+[^13]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 20 déc. 2021 (RO 2021 883).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^20]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 20 déc. 2021 (RO 2021 883).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^27]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
-[^28]: RS 818.101.24
-[^29]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
-[^30]: RS 818.102.2
-[^31]: Introduit par le ch. I de l’O du 3 déc. 2021 (RO 2021 814). Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
-[^32]: Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
-[^33]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^36]: RS 818.101.24
-[^37]: RS 818.102.2
-[^38]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
-[^39]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^40]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^41]: Abrogée par le ch. I de l’O du 1er oct. 2021, avec effet au 4 oct. 2021 (RO 2021 591).
-[^42]: Abrogée par le ch. I de l’O du 3 déc. 2021, avec effet au 4 déc. 2021 (RO 2021 814).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^45]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^47]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^48]: RS 192.12
-[^49]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
-[^50]: Introduit par le ch. I de l’O du 17 déc. 2021 (RO 2021 883). Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
-[^51]: Abrogées par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
-[^52]: Anciennement al. 2bis. Introduit par le ch. I de l’O du 1er oct. 2021 (RO 2021 591). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 20 déc. 2021 (RO 2021 883).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^56]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 20 déc. 2021 (RO 2021 883).
-[^59]: Introduit par le ch. I de l’O du 17 sept. 2021 (RO 2021 563). Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
-[^60]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
-[^62]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
-[^63]: [RO 2021 61, 94, 276, 298, 352]
-[^64]: Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont concernés, même s’ils n’y sont pas nommés séparément.
-[^65]: RS 818.102.2
-[^66]: RS 818.102.2
-[^67]: La mod. peut être consultée au RO 2021 380.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
+[^17]: La plateforme pour les entreprises de transport de personnes est accessible à l’adresse https://swissplf.admin.ch
+[^18]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
+[^19]: Abrogé par le ch. I de l’O du 16 fév. 2022, avec effet au 17 fév. 2022 (RO 2022 98).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 98).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^23]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^24]: RS 818.101.24
+[^25]: Introduite par l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^26]: RS 818.102.2
+[^27]: Introduit par le ch. I de l’O du 3 déc. 2021 (RO 2021 814). Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
+[^28]: Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
+[^29]: Introduit par le ch. I de l’O du 3 déc. 2021 (RO 2021 814). Abrogé par le ch. I de l’O du 16 fév. 2022, avec effet au 17 fév. 2022 (RO 2022 98).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^32]: RS 818.101.24
+[^33]: RS 818.102.2
+[^34]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 17 déc. 2021, en vigueur depuis le 18 déc. 2021 (RO 2021 881).
+[^35]: Introduit par le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^36]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^37]: Abrogée par le ch. I de l’O du 1er oct. 2021, avec effet au 4 oct. 2021 (RO 2021 591).
+[^38]: Abrogée par le ch. I de l’O du 3 déc. 2021, avec effet au 4 déc. 2021 (RO 2021 814).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
+[^41]: Abrogée par le ch. I de l’O du 16 fév. 2022, avec effet au 17 fév. 2022 (RO 2022 98).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^43]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^44]: RS 192.12
+[^45]: Introduite par le ch. I de l’O du 1er oct. 2021, en vigueur depuis le 4 oct. 2021 (RO 2021 591).
+[^46]: Introduit par le ch. I de l’O du 17 déc. 2021 (RO 2021 883). Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
+[^47]: Abrogées par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
+[^48]: Anciennement al. 2bis. Introduit par le ch. I de l’O du 1er oct. 2021 (RO 2021 591). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 4 déc. 2021 (RO 2021 814).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2021, en vigueur depuis le 20 déc. 2021 (RO 2021 883).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022, en vigueur depuis le 22 janv. 2022 (RO 2022 19).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^52]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 98).
+[^55]: Introduit par le ch. I de l’O du 17 sept. 2021 (RO 2021 563). Abrogé par le ch. I de l’O du 19 janv. 2022, avec effet au 22 janv. 2022 (RO 2022 19).
+[^56]: Introduit par le ch. I de l’O du 3 déc. 2021 (RO 2021 814). Abrogé par le ch. I de l’O du 16 fév. 2022, avec effet au 17 fév. 2022 (RO 2022 98).
+[^57]: Introduit par le ch. I de l’O du 17 sept. 2021, en vigueur depuis le 20 sept. 2021 (RO 2021 563).
+[^58]: [RO 2021 61, 94, 276, 298, 352]
+[^59]: Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont concernés, même s’ils n’y sont pas nommés séparément.
+[^60]: RS 818.102.2
+[^61]: RS 818.102.2
+[^62]: La mod. peut être consultée au RO 2021 380.

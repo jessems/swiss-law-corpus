@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinance of 23 June 2021 on Measures to Combat the COVID-19 epidemic in International Travel (COVID-19 Ordinance on International Travel)"
 lang: "en"
-version: "2022-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220131/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220131-en-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220217/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220217-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Measures to Combat <br>the COVID-19 epidemic in <br>Internation
 
 (COVID-19 Ordinance on International Travel)**[^1]**
 
-of 23 June 2021 (Status as of 31 January 2022)
+of 23 June 2021 (Status as of 17 February 2022)
 
 The Swiss Federal Council,
 
@@ -32,12 +32,13 @@ ordains:
 
 <sup>2</sup>
 
-It regulates the following for persons entering Switzerland:
+It regulates the following for persons entering Switzerland from a country or region with a variant of the virus of concern:
 
-- a. the recording of contact data and any other health data required;
-- b. the test requirement.
+- a. the recording of contact data in accordance with Article 49 of the Epidemics Ordinance of 29 April 2015[^5] (contact data) and any other health data required;
+- b. the test and quarantine requirement;
+- c. the enforcement of quarantine.[^6]
 
-<sup>3</sup> It also regulates for persons who enter Switzerland from a country or region with a variant of the virus of concern, quarantine and its enforcement.
+<sup>3</sup> …[^7]
 
 # Section 2 Countries and Regions with a Variant of the Virus of Concern
 
@@ -48,24 +49,19 @@ It regulates the following for persons entering Switzerland:
 Categorisation as a country or region with a variant of the virus of concern requires proof or the presumption that in this country or region a variant of the virus is widespread:
 
 - a. that carries a higher risk of infection or causes a more severe form of the disease than the variants of the virus that are present in Switzerland; or
-- b. that escapes detection and for which there is no defence through pre-existing immunity to the variants of the virus present in Switzerland (immune evasive).[^5]
+- b. that escapes detection and for which there is no defence through pre-existing immunity to the variants of the virus present in Switzerland (immune evasive).[^8]
 
 <sup>2</sup> The list of countries and regions with a variant of the virus of concern that is immune evasive or the immune evasive status of which is unclear is provided in Annex 1 number 1.
 
 <sup>3</sup> The list of countries and regions with a variant of the virus of concern that is not immune evasive is provided in Annex 1 number 2.
 
-<sup>4</sup> Regions on the border with Switzerland which have close economic, social and cultural ties with Switzerland may be exempted from inclusion in the lists mentioned in paragraphs 2 and 3 even if they meet the requirements set out in paragraph 1. The regions deemed to be border regions are listed in Annex 1*a*.[^6]
+<sup>4</sup> Regions on the border with Switzerland which have close economic, social and cultural ties with Switzerland may be exempted from inclusion in the lists mentioned in paragraphs 2 and 3 even if they meet the requirements set out in paragraph 1. The regions deemed to be border regions are listed in Annex 1*a*.[^9]
 
 # Section 3 Recording Contact Data
 
-###### Art. 3[^7] Persons subject to the requirement
+###### Art. 3[^10] Persons subject to the requirement
 
-<sup>1</sup>
-
-The requirement to record contact data pursuant to Article 49 of the Epidemics Ordinance of 29 April 2015[^8] and where necessary to record health data applies to all persons entering Switzerland:
-
-- a. from a country or region listed in Annex 1;
-- b. with an airline or coach company that offers long-distance travel.
+<sup>1</sup> The requirement to record contact data pursuant and where necessary to record health data applies to all persons entering Switzerland from a country or region specified in Annex 1.[^11]
 
 <sup>2</sup>
 
@@ -80,26 +76,26 @@ An exemption to the requirement under paragraph 1 applies to persons who:
 
 The persons specified in Article 3 must record their contact data before entry as follows:
 
-- a. online by means of the platform for recording contact data for travellers[^9] provided by the Federal Office of Public Health (FOPH); or
-- b.[^10] on the paper passenger locator forms provided by the FOPH, in duplicate.
+- a. online by means of the platform for recording contact data for travellers[^12] provided by the Federal Office of Public Health (FOPH); or
+- b.[^13] on the paper passenger locator forms provided by the FOPH, in duplicate.
 
-<sup>2</sup> Persons who enter Switzerland but not as a passenger with a travel operator pursuant to Article 5 and who record their contact details on a passenger locator form must retain the form for 14 days.[^11]
+<sup>2</sup> Persons who enter Switzerland but not as a passenger with a travel operator pursuant to Article 5 and who record their contact details on a passenger locator form must retain the form for 14 days.[^14]
 
 ###### Art. 5 Obligations for travel operators
 
-<sup>1</sup> Coach or airline operators carrying passengers specified in Article 3 internationally shall ensure that passengers provide their contact data in accordance with Article 4 paragraph 1.[^12]
+<sup>1</sup> Coach or airline operators carrying passengers specified in Article 3 internationally shall ensure that passengers provide their contact data in accordance with Article 4 paragraph 1.[^15]
 
 <sup>2</sup> They shall send the contact data under Article 4 paragraph 1 letter b to the FOPH on request within 24 hours.
 
 <sup>3</sup> They shall retain the contact data for 14 days and thereafter destroy the data.
 
-<sup>4</sup> They shall send the FOPH on request within 48 hours lists of all cross-border coach journeys or flights that they have scheduled for the following month.[^13]
+<sup>4</sup> They shall send the FOPH on request within 48 hours lists of all cross-border coach journeys or flights that they have scheduled for the following month.[^16]
 
-<sup>5</sup> They shall send the contact data under Article 4 paragraph 1 letter b and the lists under paragraph 4 via the platform for travel operators[^14] provided by the FOPH.
+<sup>5</sup> They shall send the contact data under Article 4 paragraph 1 letter b and the lists under paragraph 4 via the platform for travel operators[^17] provided by the FOPH.
 
 ###### Art. 6 Duties of the FOPH and the cantons
 
-<sup>1</sup> The FOPH shall ensure that the contact data is available in order to enforce the provisions on the quarantine requirement under Article 9. It shall also ensure that the data is forwarded immediately to the cantons responsible for the persons entering Switzerland.[^15]
+<sup>1</sup> The FOPH shall ensure that the contact data is available in order to enforce the provisions on the quarantine requirement under Article 9. It shall also ensure that the data is forwarded immediately to the cantons responsible for the persons entering Switzerland.[^18]
 
 <sup>2</sup>
 
@@ -115,74 +111,54 @@ As soon as it is notified that a person infected with Sars-CoV-2 has entered Swi
 
 <sup>5</sup> The cantons shall destroy the data one month after they have received the same from the FOPH or from third parties.
 
-# Section 4[^16] Requirement to be tested before Departure
+# Section 4 …
 
-###### Art. 7
-
-<sup>1</sup> Airlines and coach companies offering long-distance journeys must inform their passengers that they must be tested for Sars-CoV-2 before departure for Switzerland and that they will only be permitted to board the aircraft or coach if they can provide a negative test result.[^17]
-
-<sup>2</sup> Airlines must verify before departure whether a negative test result is available. The requirements for the test and for proof of testing are regulated in Annex 2*a*.[^18]
-
-<sup>3</sup> Airlines and coach companies must not permit passengers who are unable to provide a negative test result to board the aircraft or coach.
-
-<sup>4</sup>
-
-They may carry the following passengers without these passengers being required to produce a negative test result:
-
-- a. persons under 16 years of age;
-- b. persons who can provide a medical certificate to prove that they must be transported to Switzerland as a matter of urgency on medical grounds;
-- c.[^19] persons who enter Switzerland from from countries or regions that are not specified in Annex 1 number 1 and are using a Swiss airport while in transit without leaving that airport before continuing their journey;
-- c<sup>bis</sup>.[^20] persons who travel through Switzerland with a coach company without leaving the coach;
-- d.[^21] persons who enter Switzerland from countries or regions that are not specified in Annex 1 number 1 and who provide proof that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated, the duration for which the vaccination is regarded as effective and the accepted forms of proof are regulated in Annex 2
-- e.[^22] persons who enter Switzerland from countries or regions that are not specified in Annex 1 number 1 and who provide proof that they have been infected with Sars-CoV-2 and have recovered; the duration of the exemption and the accepted forms of proof are regulated in Annex 2;
-- f. persons who provide proof in the form of a medical certificate that they are unable on medical grounds to take a Sars-CoV-2 test.
-
-<sup>5</sup> Persons aged six and over who enter Switzerland from a country or region specified in Annex 1 number 1 must be able to provide a negative test result in accordance with paragraph 2.[^23]
+###### Art. 7[^19]
 
 # Section 5 Requirement for Persons entering Switzerland to be tested, to quarantine and to report
 
-###### Art. 8[^24] Test requirement
+###### Art. 8[^20] Test requirement
 
-<sup>1</sup> Persons entering Switzerland must be able to show a negative test result. The requirements for tests and proof of testing are regulated in Annex 2*a*.[^25]
+<sup>1</sup> Persons aged 6 and over entering Switzerland from a country or region specified in Annex 1 must be able to show a negative test result. The requirements for tests and proof of testing are regulated in Annex 2*a*.[^21]
 
 <sup>2</sup>
 
-Persons who are unable to provide proof of a negative test under paragraph 1 on entering Switzerland must immediately undergo one of the following tests on entry:[^26]
+Persons who are unable to provide proof of a negative test under paragraph 1 on entering Switzerland must immediately undergo one of the following tests on entry:[^22]
 
 - a. a molecular-biological analysis for Sars-CoV-2; or
-- b.[^27] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID-19 Ordinance 3 of 19 June 2020[^28] unless it is based on a sample taken solely from the nasal cavity or on a saliva sample;
-- c.[^29] a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID-19 Certificates Ordinance of 4 June 2021[^30].
+- b.[^23] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID-19 Ordinance 3 of 19 June 2020[^24] unless it is based on a sample taken solely from the nasal cavity or on a saliva sample;
+- c.[^25] a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID-19 Certificates Ordinance of 4 June 2021[^26].
 
-<sup>2bis</sup> …[^31]
+<sup>2bis</sup> …[^27]
 
-<sup>3</sup> …[^32]
+<sup>3</sup> …[^28]
 
-<sup>4</sup> On entry into Switzerland from a country or region specified in Annex 1 number 1, paragraph 1 applies to all persons aged six or over.[^33]
+<sup>4</sup> …[^29]
 
-###### Art. 9[^34] Quarantine requirement
+###### Art. 9[^30] Quarantine requirement
 
-<sup>1</sup> On entering Switzerland, persons who in the ten days before entry have stayed in a country or region listed in Annex 1 must travel immediately and directly to their home or to other suitable accommodation. They must remain there without leaving at any time for 10 days following their entry (quarantine on entry).[^35]
+<sup>1</sup> On entering Switzerland, persons who in the ten days before entry have stayed in a country or region listed in Annex 1 must travel immediately and directly to their home or to other suitable accommodation. They must remain there without leaving at any time for 10 days following their entry (quarantine on entry).[^31]
 
 <sup>2</sup> Where a person has entered Switzerland from a country or region that does not have a variant of the virus of concern, the competent cantonal authority may take account of the duration of the person’s stay in that country or region when calculating the time to be spent in quarantine.
 
-<sup>3</sup> Persons required to quarantine on entry who have entered Switzerland from a country that is not specified in Annex 1 number 1 may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID-19 Ordinance 3 of 19 June 2020[^36] or a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID-19 Certificates Ordinance of 4 June 2021[^37] and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine. The competent cantonal authority may, in justified cases, suspend the early termination of quarantine.[^38]
+<sup>3</sup> Persons required to quarantine on entry who have entered Switzerland from a country that is not specified in Annex 1 number 1 may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID-19 Ordinance 3 of 19 June 2020[^32] or a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID-19 Certificates Ordinance of 4 June 2021[^33] and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine. The competent cantonal authority may, in justified cases, suspend the early termination of quarantine.[^34]
 
-<sup>3bis</sup> The persons mentioned in paragraph 3 may leave quarantine in order to be tested. When doing so, they must wear a face mask and maintain a distance of at least 1.5 metres from other persons.[^39]
+<sup>3bis</sup> The persons mentioned in paragraph 3 may leave quarantine in order to be tested. When doing so, they must wear a face mask and maintain a distance of at least 1.5 metres from other persons.[^35]
 
 <sup>4</sup> Persons who leave quarantine early pursuant to paragraph 5 must wear a face mask and maintain a distance of at least 1.5 metres from other persons when outside their home or accommodation until the point in time at which quarantine under paragraph 2 would have ended.
 
-###### Art. 9a[^40] Exemptions from the test and quarantine requirement
+###### Art. 9a[^36] Exemptions from the test and quarantine requirement
 
 <sup>1</sup>
 
 The following persons are exempt from the requirement to be tested under Article 8 and to quarantine from the requirement to under Article 9:
 
-- a. ... [^41]
+- a.[^37] ...
 - b. persons who in the course of their professional activities transport passengers or goods across borders;
-- c.[^42] …
+- c.[^38] …
 - d. persons who travel through Switzerland without stopping;
-- e.[^43] persons who enter Switzerland from countries or regions that are not specified in Annex 1 number 1 and who provide proof that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated, the duration for which the vaccination is regarded as effective and the accepted forms of proof are regulated in Annex 2;
-- f.[^44] persons who enter Switzerland from countries or regions that are not specified in Annex 1 number 1 and who provide proof that they have been infected with Sars-CoV-2 and have recovered; the duration of the exemption and the accepted forms of proof are regulated in Annex 2;
+- e.[^39] persons who enter Switzerland from countries or regions that are not specified in Annex 1 number 1 and who provide proof that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated, the duration for which the vaccination is regarded as effective and the accepted forms of proof are regulated in Annex 2;
+- f.[^40] persons who enter Switzerland from countries or regions that are not specified in Annex 1 number 1 and who provide proof that they have been infected with Sars-CoV-2 and have recovered; the duration of the exemption and the accepted forms of proof are regulated in Annex 2;
 - g. who enter Switzerland on important and immediate medical grounds;
 - h. who enter Switzerland as cross-border commuters.
 
@@ -190,13 +166,13 @@ The following persons are exempt from the requirement to be tested under Article
 
 The following persons are also exempt from the requirement to be tested in Article 8:
 
-- a.[^45] persons under the age of 16, unless they are entering Switzerland from a country or region specified in Annex 1 number 1;
-- b. persons who can prove that they are unable on medical grounds to take a Sars-CoV-2 test.
-- c.[^46] persons who enter Switzerland from a region listed in Annex 1*a*, provided the country or region concerned is not listed in Annex 1 number 1.
-- d.[^47] persons whose activity in Switzerland is essential to maintain the proper functioning of institutional beneficiaries in terms of Article 2 paragraph 1 of the Host State Act of 22 June 2007[^48] and who can prove this by providing confirmation from the Federal Department of Foreign Affairs (FDFA);
-- e.[^49] persons whose activity in Switzerland is essential to maintain Switzerland's diplomatic and consular relations and who can prove this by providing confirmation from the FDFA.
+- a.[^41] …
+- b. persons who can prove that they are unable on medical grounds to take a Sars-CoV-2 test;
+- c.[^42] persons who enter Switzerland from a region listed in Annex 1*a*, provided the country or region concerned is not listed in Annex 1 number 1;
+- d.[^43] persons whose activity in Switzerland is essential to maintain the proper functioning of institutional beneficiaries in terms of Article 2 paragraph 1 of the Host State Act of 22 June 2007[^44] and who can prove this by providing confirmation from the Federal Department of Foreign Affairs (FDFA);
+- e.[^45] persons whose activity in Switzerland is essential to maintain Switzerland's diplomatic and consular relations and who can prove this by providing confirmation from the FDFA.
 
-<sup>2bis</sup> …[^50]
+<sup>2bis</sup> …[^46]
 
 <sup>2ter</sup>
 
@@ -211,38 +187,34 @@ The quarantine requirement in accordance with Article 9 does not apply to the fo
 - b. persons who as transit passengers have spent less than 24 hours in a country or region specified in Annex 1;
 - c. persons who re-enter Switzerland after participating in an event in a country or region specified in Annex 1, provided they can prove that their participation and stay took place in compliance with a specific precautionary measures plan; participation in an event includes in particular participation on a professional basis in a sporting competition, cultural event or specialist conference;
 - d. persons who enter Switzerland from a country or region specified in Annex 1 in order to participate in an event in Switzerland; participation in an event includes in particular participation on a professional basis in a sporting competition, cultural event or specialist conference;
-- e. and f.[^51] …[^52]
+- e. and f.[^47] …[^48]
 
-<sup>3</sup> The exemptions under paragraphs 1–2<sup>ter</sup> do not apply to persons displaying symptoms of COVID-19, unless the person concerned can provide certified medical evidence that the symptoms have a different cause.[^53]
+<sup>3</sup> The exemptions under paragraphs 1–2<sup>ter</sup> do not apply to persons displaying symptoms of COVID-19, unless the person concerned can provide certified medical evidence that the symptoms have a different cause.[^49]
 
 <sup>4</sup> The competent cantonal authority may in justified cases permit further exemptions from the requirement to be tested and to quarantine or may relax certain conditions.
 
-###### Art. 10[^54] Requirement to report
+###### Art. 10[^50] Requirement to report
 
 Persons required to quarantine on entry under Article 9 must report to the competent cantonal authority within two days of their arrival in Switzerland and must follow the instructions given by the authority.
 
-# Section 6 Checks and Reports[^55]
+# Section 6 Checks and Reports[^51]
 
-###### Art. 11 Border control authorities[^56]
+###### Art. 11 Border control authorities[^52]
 
 <sup>1</sup>
 
-The border control authorities may conduct risk-based checks on persons entering Switzerland. In doing so, they shall verify:[^57]
+The border control authorities may conduct risk-based checks on persons entering Switzerland. In doing so, they shall verify:[^53]
 
-- a.[^58] that the person checked has tested negative in accordance with Article 8 paragraphs 1 and 4;
+- a.[^54] that the person checked has tested negative in accordance with Article 8 paragraph 1;
 - b. that the contact data of the person checked has been recorded in accordance with Article 4 paragraph 1.
 
 <sup>2</sup> If the person checked is unable to produce a negative test result or show that their contact data has been recorded, the border control authority shall report the matter to the competent cantonal authority. The report shall include the details of the person checked, the time and place of the check, the address the person has specified in Switzerland, and the outcome of the check.
 
 <sup>3</sup> The border control authorities may impose fixed penalty fines.
 
-###### Art. 11a[^59]
+###### Art. 11a[^55]
 
-###### Art. 11b[^60] Obligation on private individuals to conduct checks
-
-<sup>1</sup> Any person who provides accommodation on a commercial basis to persons staying in Switzerland for tourist or business purposes must check whether they can provide test results pursuant to Article 8 paragraphs 1 and 4.[^61]
-
-<sup>2</sup> Persons who are unable to provide a negative test result must be reported to the competent cantonal authority.
+###### Art. 11b[^56]
 
 # Section 7 Updating the Annexes
 
@@ -252,13 +224,13 @@ The border control authorities may conduct risk-based checks on persons entering
 
 <sup>2</sup> It shall update Annex 2 in accordance with the latest scientific knowledge and in consultation with the Federal Commission for Vaccination.
 
-<sup>3</sup> It shall update Annex 2*a* in accordance with the latest scientific knowledge.[^62]
+<sup>3</sup> It shall update Annex 2*a* in accordance with the latest scientific knowledge.[^57]
 
 # Section 8 Final Provisions
 
 ###### Art. 13 Repeal and amendment of other legislation
 
-<sup>1</sup> The COVID-19-Ordinance on International Passenger Transport of 27 January 2021[^63] is repealed.
+<sup>1</sup> The COVID-19-Ordinance on International Passenger Transport of 27 January 2021[^58] is repealed.
 
 <sup>2</sup> The amendment of other legislation is regulated in Annex 3.
 
@@ -268,9 +240,9 @@ This Ordinance comes into force on 26 June 2021 at 00.00.
 
 Annex 1
 
-(Art. 2 paras 2 and 3, 3 para. 1 let. a, 7 para. 4 let. c and 5, 8 para. 4, 9 paras 1 and 3, 9*a* para. 2 lets a and c and 2<sup>bis</sup> lets b–f, and 12 para. 1)
+(Art. 2 paras 2 and 3, 3 para. 1, 9 paras 1 and 3, 9*a* para. 2 let. c and 12 para. 1)
 
-# List of countries and regions with a variant of the virus of concern<sup>[^64]</sup>
+# List of countries and regions with a variant of the virus of concern<sup>[^59]</sup>
 
 ## 1. Countries and regions with a variant of the virus of concern that is immune evasive is or the immune evasive status of which is unclear (Art. 2 paras. 1 and 2)
 
@@ -282,7 +254,7 @@ There are no entries currently on this list
 
 Annex 1a
 
-(Art. 2 para. 4, 3 para. 2 let. d and 9*a* para. 2 let. c)
+(Art. 2 para. 4 and 9*a* para. 2 let. c)
 
 # Regions bordering Switzerland
 
@@ -315,7 +287,7 @@ Regions in Liechtenstein:
 
 Annex 2
 
-(Art. 9*a* para. 2<sup>bis</sup> lets a and b, 2<sup>ter</sup> lets e and f and 12 para. 2)
+(Art. 9*a* para. 2<sup>ter</sup> lets e and f and 12 para. 2)
 
 # Persons who have been vaccinated and who have recovered
 
@@ -328,7 +300,7 @@ Annex 2
   - c. is authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - d. has been shown to have the same composition as a vaccine licensed under letter a or b but marketed by a licence holder under a different name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
 - 1.2 The vaccination is regarded as being effective for 270 days from the date on which it was administered in full; the Janssen Ad26.COV2.S / Covid-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
-- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Certificates Ordinance of 4 June 2021[^65] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
+- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Certificates Ordinance of 4 June 2021[^60] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
 - 1.4
   Proof may also be provided in a different form from that in number 1.3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
@@ -339,7 +311,7 @@ Annex 2
 - 2.1
   Recovery is valid for the following duration:
   - a. when based on a molecular-biological analysis for Sars-CoV-2: from the eleventh to the 270th day after confirmation of infection;
-  - b. when based on an analysis for Sars-CoV-2 antibodies in accordance with Article 16 paragraph 3 of the COVID-19 Ordinance on Certificates of 4 June 2021[^66]: for the term of validity of the certificate concerned.
+  - b. when based on an analysis for Sars-CoV-2 antibodies: for the term of validity of the certificate concerned (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^61]).
 - 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 2 of the COVID-19 Certificates Ordinance of 4 June 2021 or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
 - 2.3
   Proof may also be provided in a different form from that in number 2.2. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
@@ -348,7 +320,7 @@ Annex 2
 
 Annex 2a
 
-(Art. 7 para. 2, 8 paras 1 and 2<sup>bis</sup> and 12 para. 3)
+(Art. 8 para. 1 and 12 para. 3)
 
 # Test and proof of testing requirements
 
@@ -369,72 +341,67 @@ Annex 3
 
 # Amendment of another enactment
 
-...[^67]
+...[^62]
 
 [^1]: RU 2021 380 Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
 [^2]: SR 818.101
 [^3]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
 [^4]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^5]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^6]: Amended by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
-[^7]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^8]: SR 818.101.1
-[^9]: The platform for recording contact data for travellers can be accessed at https://swissplf.admin.ch
-[^10]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^11]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^12]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^13]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^14]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch
+[^5]: SR 818.101.1
+[^6]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 98).
+[^7]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 98).
+[^8]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
+[^9]: Amended by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
+[^10]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
+[^11]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 98).
+[^12]: The platform for recording contact data for travellers can be accessed at https://swissplf.admin.ch
+[^13]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
+[^14]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
 [^15]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^16]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^17]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^18]: Amended by No I of the O of 17 Dec. 2021, in force since 20 Dec. 2021 (AS 2021 883).
-[^19]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^20]: Inserted by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
-[^21]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^22]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^23]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^24]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^25]: Amended by No I of the O of 17 Dec. 2021, in force since 20 Dec. 2021 (AS 2021 883).
-[^26]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^27]: Amended by Annex No 2 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^28]: SR 818.101.24
-[^29]: Inserted by Annex No 2 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^30]: SR 818.102.2
-[^31]: Inserted by No I of the O of 3 Dec. 2021 (AS 2021 814). Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
-[^32]: Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
-[^33]: Inserted by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^34]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^35]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^36]: SR 818.101.24
-[^37]: SR 818.102.2
-[^38]: Amended by Annex No 2 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^39]: Inserted by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^40]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^41]: Repealed by No I of the O of 1 Oct. 2021, with effect from 4 Oct. 2021 (AS 2021 591).
-[^42]: Repealed by No I of the O of 3 Dec. 2021, with effect from 4 Dec. 2021 (AS 2021 814).
-[^43]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^44]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^45]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^46]: Amended by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
-[^47]: Inserted by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
-[^48]: SR 192.12
-[^49]: Inserted by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
-[^50]: Inserted by No I of the O of 17 Dec. 2021 (AS 2021 883). Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
-[^51]: Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
-[^52]: Originally para. 2bis. Inserted by No I of the O of 1 Oct. 2021 (AS 2021 591). Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^53]: Amended by No I of the O of 17 Dec. 2021, in force since 20 Dec. 2021 (AS 2021 883).
-[^54]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^55]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^56]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^57]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^58]: Amended by No I of the O of 17 Dec. 2021, in force since 20 Dec. 2021 (AS 2021 883).
-[^59]: Inserted by No I of the O of 17 Sept. 2021 (AS 2021 563). Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
-[^60]: Inserted by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
-[^61]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^62]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
-[^63]: [AS 2021 61, 94, 276, 298, 352]
-[^64]: If a state is on the list, this includes all its areas, islands and overseas territories, even if these are not separately listed.
-[^65]: SR 818.102.2
-[^66]: SR 818.102.2
-[^67]: The amendments may be consulted under AS 2021 380.
+[^16]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
+[^17]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch
+[^18]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
+[^19]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 98).
+[^20]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^21]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 98).
+[^22]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
+[^23]: Amended by Annex No 2 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^24]: SR 818.101.24
+[^25]: Inserted by Annex No 2 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^26]: SR 818.102.2
+[^27]: Inserted by No I of the O of 3 Dec. 2021 (AS 2021 814). Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
+[^28]: Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
+[^29]: Inserted by No I of the O of 3 Dec. 2021 (AS 2021 814). Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 98).
+[^30]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^31]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
+[^32]: SR 818.101.24
+[^33]: SR 818.102.2
+[^34]: Amended by Annex No 2 of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^35]: Inserted by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
+[^36]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^37]: Repealed by No I of the O of 1 Oct. 2021, with effect from 4 Oct. 2021 (AS 2021 591).
+[^38]: Repealed by No I of the O of 3 Dec. 2021, with effect from 4 Dec. 2021 (AS 2021 814).
+[^39]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
+[^40]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
+[^41]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 98).
+[^42]: Amended by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
+[^43]: Inserted by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
+[^44]: SR 192.12
+[^45]: Inserted by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
+[^46]: Inserted by No I of the O of 17 Dec. 2021 (AS 2021 883). Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
+[^47]: Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
+[^48]: Originally para. 2bis. Inserted by No I of the O of 1 Oct. 2021 (AS 2021 591). Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
+[^49]: Amended by No I of the O of 17 Dec. 2021, in force since 20 Dec. 2021 (AS 2021 883).
+[^50]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
+[^51]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^52]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^53]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^54]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 98).
+[^55]: Inserted by No I of the O of 17 Sept. 2021 (AS 2021 563). Repealed by No I of the O of 19 Jan. 2022, with effect from 22 Jan. 2022 (AS 2022 19).
+[^56]: Inserted by No I of the O of 3 Dec. 2021 (AS 2021 814). Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 98).
+[^57]: Inserted by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
+[^58]: [AS 2021 61, 94, 276, 298, 352]
+[^59]: If a state is on the list, this includes all its areas, islands and overseas territories, even if these are not separately listed.
+[^60]: SR 818.102.2
+[^61]: SR 818.102.2
+[^62]: The amendments may be consulted under AS 2021 380.
