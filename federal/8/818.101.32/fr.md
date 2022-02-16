@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Ordonnance du 29 avril 2015 sur les laboratoires de microbiologie"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-299-20160101-fr-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2015-299-20220217-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur les laboratoires de microbiologie
 
-du 29 avril 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 29 avril 2015 (Etat le 17 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -144,7 +144,7 @@ La demande doit comprendre les indications suivantes:
 
 ###### Art. 13 Contrôle
 
-<sup>1</sup> L’Institut suisse des produits thérapeutiques contrôle périodiquement si le laboratoire respecte les dispositions de la présente ordonnance.
+<sup>1</sup> L’Institut suisse des produits thérapeutiques contrôle périodiquement si le laboratoire respecte les dispositions de la présente ordonnance. Sur plainte de l’autorité cantonale compétente, il contrôle que le laboratoire respecte la procédure de déclaration prévue à l’art. 12, al. 2, LEp.[^10]
 
 <sup>2</sup> Il peut à tout moment effectuer ou ordonner des inspections annoncées ou inopinées du laboratoire. Il peut déléguer l’inspection aux cantons ou à des tiers.
 
@@ -154,7 +154,7 @@ La demande doit comprendre les indications suivantes:
 
 ###### Art. 14 Laboratoires accrédités
 
-<sup>1</sup> Lorsqu’un laboratoire titulaire d’une autorisation au sens de la présente ordonnance est accrédité conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^10], l’Institut suisse des produits thérapeutiques décide si les contrôles du SAS se substituent dans le domaine accrédité aux inspections périodiques visées à l’art. 13.
+<sup>1</sup> Lorsqu’un laboratoire titulaire d’une autorisation au sens de la présente ordonnance est accrédité conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation[^11], l’Institut suisse des produits thérapeutiques décide si les contrôles du SAS se substituent dans le domaine accrédité aux inspections périodiques visées à l’art. 13.
 
 <sup>2</sup> Si le SAS procède au contrôle, il vérifie si le laboratoire respecte les dispositions légales et en informe l’Institut suisse des produits thérapeutiques. L’Institut suisse des produits thérapeutiques et l’autorité cantonale compétente peuvent prendre part aux contrôles.
 
@@ -168,11 +168,12 @@ L’Institut suisse des produits thérapeutiques peut retirer, suspendre ou rest
 
 - a. les conditions liées à l’autorisation ne sont plus remplies;
 - b. les obligations visées aux art. 16 à 20 et les exigences de l’art. 21 ne sont pas respectées;
-- c. les résultats du contrôle de qualité externe donnent lieu à des contestations répétées.
+- c. les résultats du contrôle de qualité externe donnent lieu à des contestations répétées;
+- d.[^12] le contrôle du respect des obligations de déclarer visées à l’art. 12, al. 2, LEp donne lieu à des contestations répétées de l’autorité cantonale compétente.
 
 # Section 4 Obligations du laboratoire
 
-###### Art. 16[^11] Bonnes pratiques
+###### Art. 16[^13] Bonnes pratiques
 
 Les laboratoires qui effectuent des analyses diagnostiques ou épidémiologiques et des analyses visant à exclure la présence d’une maladie transmissible doivent se conformer aux bonnes pratiques des laboratoires de microbiologie énoncées dans l’annexe 1.
 
@@ -238,7 +239,7 @@ Cette liste contient les indications suivantes:
 
 ###### Art. 24
 
-Les émoluments sont calculés selon l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^12].
+Les émoluments sont calculés selon l’ordonnance du 2 décembre 2011 sur les émoluments des produits thérapeutiques[^14].
 
 # Section 8 Modification des annexes
 
@@ -252,19 +253,19 @@ Les émoluments sont calculés selon l’ordonnance du 2 décembre 2011 sur les 
 
 ###### Art. 26 Abrogation d’un autre acte
 
-L’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie[^13] est abrogée.
+L’ordonnance du 26 juin 1996 sur les laboratoires de microbiologie et de sérologie[^15] est abrogée.
 
 ###### Art. 27 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^14]
+…[^16]
 
 ###### Art. 28 Dispositions transitoires
 
 <sup>1</sup> Les autorisations octroyées selon l’ancien droit restent valables jusqu’à l’échéance de leur validité.
 
-<sup>2</sup> Les reconnaissances visées à l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les épidémies[^15] restent valables jusqu’à l’échéance de leur validité ou, au plus tard, cinq ans après l’entrée en vigueur de la présente ordonnance.
+<sup>2</sup> Les reconnaissances visées à l’art. 5, al. 1, de la loi du 18 décembre 1970 sur les épidémies[^17] restent valables jusqu’à l’échéance de leur validité ou, au plus tard, cinq ans après l’entrée en vigueur de la présente ordonnance.
 
 <sup>3</sup> L’Institut suisse des produits thérapeutiques convertit les autorisations et les reconnaissances délivrées selon l’ancien droit en autorisations selon la présente ordonnance aussitôt qu’une modification lui est annoncée.
 
@@ -285,7 +286,7 @@ Annexe 1
 ## 1 Introduction
 
 - 1.1 Les bonnes pratiques de laboratoires de microbiologie permettent aux laboratoires de travailler selon des règles de base comparables et des normes mesurables.
-- 1.2 Les bonnes pratiques de laboratoires de microbiologie se fondent sur les normes européennes SN EN ISO/CEI 17025, 2005, «Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais» et SN EN ISO/CEI 15189, 2012, «Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la qualité et la compétence»[^16].
+- 1.2 Les bonnes pratiques de laboratoires de microbiologie se fondent sur les normes européennes SN EN ISO/CEI 17025, 2005, «Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais» et SN EN ISO/CEI 15189, 2012, «Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la qualité et la compétence»[^18].
 
 ## 2 Direction
 
@@ -418,7 +419,7 @@ Les résultats sont communiqués au prescripteur par écrit, avec les données s
 
 ### 5.8 Matériel
 
-- 5.8.1 Seuls peuvent être utilisés des trousses d’analyse, des appareils et des réactifs conformes à l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)[^17]. Cela comprend aussi les produits fabriqués dans le laboratoire.
+- 5.8.1 Seuls peuvent être utilisés des trousses d’analyse, des appareils et des réactifs conformes à l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim)[^19]. Cela comprend aussi les produits fabriqués dans le laboratoire.
 - 5.8.2 La qualité des réactifs et du matériel consommable doit être garantie.
 - 5.8.3 Les réactifs, les milieux de culture, les matériels de contrôle de qualité, les calibrateurs et le matériel consommable doivent être étiquetés avec les indications indispensables, la date de réception et la date de péremption, et conservés correctement. Un protocole de ces indications doit être tenu pour chaque système d’analyse.
 - 5.8.4 Les règles indiquées ci-après s’appliquent au contrôle des milieux de culture, réactifs, colorants et solutions, matériels auxiliaires et sérums diagnostiques, ainsi qu’au contrôle de l’efficacité des antibiotiques:
@@ -550,12 +551,12 @@ Annexe 2
 
 # Systèmes de gestion de la qualité dans les laboratoires
 
-1. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses diagnostiques ou épidémiologique et des analyses visant à exclure des maladies transmissibles tiennent compte des normes ISO[^18] suivantes:
+1. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses diagnostiques ou épidémiologique et des analyses visant à exclure des maladies transmissibles tiennent compte des normes ISO[^20] suivantes:
 
 - a. SN EN ISO/CEI 17025: 2005 (Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais);
 - b. SN EN ISO/CEI 15189: 2012 (Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la qualité et la compétence)
 
-2. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses d’échantillons prélevés dans l’environnement tiennent compte de la norme ISO[^19] suivante:
+2. Lorsqu’ils élaborent les systèmes de gestion de la qualité, les laboratoires qui effectuent des analyses d’échantillons prélevés dans l’environnement tiennent compte de la norme ISO[^21] suivante:
 
 - SN EN ISO/CEI 17025: 2005 (Exigences générales concernant la compétence des laboratoires d’étalonnage et d’essais).
 
@@ -568,13 +569,15 @@ Annexe 2
 [^7]: RS 412.10
 [^8]: RS 414.20
 [^9]: RS 811.11
-[^10]: RS 946.512
-[^11]: Erratum du 9 juin 2015 (RO 2015 1689).
-[^12]: RS 812.214.5
-[^13]: [RO 1996 2324, 2001 3294 ch. II 11, 2003 4835, 2004 4037 ch. II al. 1]
-[^14]: Les mod. peuvent être consultées au RO 2015 1497.
-[^15]: RO 1974 1071
-[^16]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 300 Berne 9 ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^17]: RS 812.213
-[^18]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 3000 Berne 9 ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
-[^19]: Cette norme peut être consultée auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 3000 Berne 9 ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^10]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 96).
+[^11]: RS 946.512
+[^12]: Introduite par l’annexe ch. 1 de l’O du 16 fév. 2022, en vigueur depuis le 17 fév. 2022 (RO 2022 96).
+[^13]: Erratum du 9 juin 2015 (RO 2015 1689).
+[^14]: RS 812.214.5
+[^15]: [RO 1996 2324, 2001 3294 ch. II 11, 2003 4835, 2004 4037 ch. II al. 1]
+[^16]: Les mod. peuvent être consultées au RO 2015 1497.
+[^17]: RO 1974 1071
+[^18]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 300 Berne 9 ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^19]: RS 812.213
+[^20]: Ces normes peuvent être consultées auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 3000 Berne 9 ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^21]: Cette norme peut être consultée auprès de l’Institut suisse des produits thérapeutiques (Swissmedic), Hallerstrasse 7, 3000 Berne 9 ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
