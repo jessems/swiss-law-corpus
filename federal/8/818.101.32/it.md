@@ -4,8 +4,8 @@ sr: "818.101.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/299"
 title: "Ordinanza del 29 aprile 2015 concernente i laboratori di microbiologia"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-299-20160101-it-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/299/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2015-299-20220217-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente i laboratori di microbiologia
 
-del 29 aprile 2015 (Stato 1° gennaio 2016)
+del 29 aprile 2015 (Stato 17 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -144,7 +144,7 @@ La domanda deve contenere:
 
 ###### Art. 13 Controllo
 
-<sup>1</sup> L’Istituto svizzero per gli agenti terapeutici controlla periodicamente se il laboratorio rispetta le disposizioni della presente ordinanza.
+<sup>1</sup> L’Istituto svizzero per gli agenti terapeutici controlla periodicamente se il laboratorio rispetta le disposizioni della presente ordinanza. Su segnalazione dell’autorità cantonale competente, controlla il disbrigo del processo di dichiarazione di cui all’articolo 12 capoverso 2 LEp da parte del laboratorio.[^10]
 
 <sup>2</sup> L’Istituto svizzero per gli agenti terapeutici può in ogni momento svolgere o disporre ispezioni con o senza preavviso. Può delegare l’ispezione ai Cantoni o a terzi.
 
@@ -154,7 +154,7 @@ La domanda deve contenere:
 
 ###### Art. 14 Laboratori accreditati
 
-<sup>1</sup> Qualora un laboratorio cui è stata rilasciata un’autorizzazione secondo la presente ordinanza disponga di un accreditamento conformemente all’ordinanza del 17 giugno 1996[^10] sull’accreditamento e sulla designazione, l’Istituto svizzero per gli agenti terapeutici decide se le ispezioni periodiche di cui all’articolo 13 possono essere sostituite nell’ambito dell’accreditamento dai controlli del SAS.
+<sup>1</sup> Qualora un laboratorio cui è stata rilasciata un’autorizzazione secondo la presente ordinanza disponga di un accreditamento conformemente all’ordinanza del 17 giugno 1996[^11] sull’accreditamento e sulla designazione, l’Istituto svizzero per gli agenti terapeutici decide se le ispezioni periodiche di cui all’articolo 13 possono essere sostituite nell’ambito dell’accreditamento dai controlli del SAS.
 
 <sup>2</sup> Se effettua il controllo, il SAS verifica che il laboratorio rispetti le disposizioni di legge e ne informa l’Istituto svizzero per gli agenti terapeutici. L’Istituto svizzero per gli agenti terapeutici e l’autorità cantonale competente possono prendere parte ai controlli.
 
@@ -168,11 +168,12 @@ L’Istituto svizzero per gli agenti terapeutici può revocare, sospendere o lim
 
 - a. le condizioni per l’autorizzazione non sono più soddisfatte;
 - b. gli obblighi di cui agli articoli 16–20 e le esigenze di cui all’articolo 21 non sono rispettati;
-- c. i risultati del controllo esterno di qualità danno adito a ripetute contestazioni.
+- c. i risultati del controllo esterno di qualità danno adito a ripetute contestazioni;
+- d.[^12] il controllo del rispetto degli obblighi di dichiarazione di cui all’articolo 12 capoverso 2 LEp ha dato adito a ripetute contestazioni da parte dell’autorità cantonale competente.
 
 # Sezione 4: Obblighi del laboratorio
 
-###### Art. 16[^11] Buona prassi
+###### Art. 16[^13] Buona prassi
 
 I laboratori che effettuano analisi diagnostiche o epidemiologiche e analisi per escludere la presenza di una malattia trasmissibile devono attenersi alla buona prassi nei laboratori di microbiologia definita nell’allegato 1.
 
@@ -238,7 +239,7 @@ L’elenco contiene i seguenti dati:
 
 ###### Art. 24
 
-Gli emolumenti sono calcolati conformemente all’ordinanza del 2 dicembre 2011[^12] sugli emolumenti per gli agenti terapeutici.
+Gli emolumenti sono calcolati conformemente all’ordinanza del 2 dicembre 2011[^14] sugli emolumenti per gli agenti terapeutici.
 
 # Sezione 8: Adeguamento degli allegati
 
@@ -252,19 +253,19 @@ Gli emolumenti sono calcolati conformemente all’ordinanza del 2 dicembre 2011[
 
 ###### Art. 26 Abrogazione di altri atti normativi
 
-L’ordinanza del 26 giugno 1996[^13] concernente i laboratori di microbiologia e sierologia è abrogata.
+L’ordinanza del 26 giugno 1996[^15] concernente i laboratori di microbiologia e sierologia è abrogata.
 
 ###### Art. 27 Modifica di altri atti normativi
 
 I seguenti atti normativi sono modificati come segue:
 
-…[^14]
+…[^16]
 
 ###### Art. 28 Disposizioni transitorie
 
 <sup>1</sup> Le autorizzazioni rilasciate secondo il diritto anteriore restano valide fino alla scadenza.
 
-<sup>2</sup> I riconoscimenti secondo all’articolo 5 capoverso 1 della legge del 18 dicembre 1970[^15] sulle epidemie restano validi fino alla scadenza della loro durata o al massimo per cinque anni dopo l’entrata in vigore della presente ordinanza.
+<sup>2</sup> I riconoscimenti secondo all’articolo 5 capoverso 1 della legge del 18 dicembre 1970[^17] sulle epidemie restano validi fino alla scadenza della loro durata o al massimo per cinque anni dopo l’entrata in vigore della presente ordinanza.
 
 <sup>3</sup> Non appena gli viene notificata una modifica, l’Istituto svizzero per gli agenti terapeutici converte le autorizzazioni e i riconoscimenti rilasciati secondo il diritto previgente in autorizzazioni secondo la presente ordinanza.
 
@@ -285,7 +286,7 @@ Allegato 1
 ## 1 Introduzione
 
 - 1.1 La buona prassi nei laboratori di microbiologia deve permettere ai laboratori di lavorare secondo regole fondamentali comparabili e norme misurabili.
-- 1.2 La buona prassi nei laboratori di microbiologia si basa sulle norme europee SN EN ISO/IEC 17025, 2005, «Requisiti generali per la competenza dei laboratori di prova e di taratura» e SN EN ISO/IEC 15189, 2012, «Laboratori medici – Requisiti riguardanti la qualità e la competenza»[^16].
+- 1.2 La buona prassi nei laboratori di microbiologia si basa sulle norme europee SN EN ISO/IEC 17025, 2005, «Requisiti generali per la competenza dei laboratori di prova e di taratura» e SN EN ISO/IEC 15189, 2012, «Laboratori medici – Requisiti riguardanti la qualità e la competenza»[^18].
 
 ## 2 Direzione
 
@@ -418,7 +419,7 @@ I risultati sono trasmessi per scritto al committente insieme ai dati specifici 
 
 ### 5.8 Materiale
 
-- 5.8.1 Possono essere utilizzati soltanto kit per analisi, apparecchi e reagenti conformi all’ordinanza del 17 ottobre 2001[^17] relativa ai dispositivi medici. Ciò comprende anche i prodotti fabbricati nei laboratori.
+- 5.8.1 Possono essere utilizzati soltanto kit per analisi, apparecchi e reagenti conformi all’ordinanza del 17 ottobre 2001[^19] relativa ai dispositivi medici. Ciò comprende anche i prodotti fabbricati nei laboratori.
 - 5.8.2 La qualità di reagenti e materiali di consumo deve essere garantita.
 - 5.8.3 Reagenti, mezzi colturali, materiali per controlli di qualità, strumenti di taratura e materiali di consumo devono essere muniti di etichette con i dati necessari, contrassegnati con l’indicazione della data d’arrivo e di quella di scadenza, ed essere immagazzinati a regola d’arte. Per ogni sistema di analisi deve essere tenuto un protocollo di questi dati.
 - 5.8.4 Le regole seguenti si applicano per il controllo di substrati nutritivi, reagenti, soluzioni coloranti e soluzioni ausiliarie, materiale ausiliario e sieri diagnostici, come pure per il controllo dell’efficacia di antibiotici:
@@ -550,12 +551,12 @@ Allegato 2
 
 # Sistemi di gestione della qualità nei laboratori
 
-1. I laboratori che effettuano analisi diagnostiche o epidemiologiche e analisi per escludere la presenza di malattie trasmissibili, nell’elaborazione dei sistemi di gestione della qualità rispettano le seguenti norme ISO[^18]:
+1. I laboratori che effettuano analisi diagnostiche o epidemiologiche e analisi per escludere la presenza di malattie trasmissibili, nell’elaborazione dei sistemi di gestione della qualità rispettano le seguenti norme ISO[^20]:
 
 - a. SN EN ISO/IEC 17025, 2005, (Requisiti generali per la competenza dei laboratori di prova e di taratura);
 - b. SN EN ISO/IEC 15189, 2012, (Laboratori medici – Requisiti particolari riguardanti la qualità e la competenza).
 
-2. I laboratori che effettuano analisi di campioni ambientali, nell’elaborazione dei sistemi di gestione della qualità, rispettano la seguente norma ISO[^19]:
+2. I laboratori che effettuano analisi di campioni ambientali, nell’elaborazione dei sistemi di gestione della qualità, rispettano la seguente norma ISO[^21]:
 
 - SN EN ISO/IEC 17025, 2005, (Requisiti generali per la competenza dei laboratori di prova e di taratura)
 
@@ -568,13 +569,15 @@ Allegato 2
 [^7]: RS 412.10
 [^8]: RS 414.20
 [^9]: RS 811.11
-[^10]: RS 946.512
-[^11]: Correzione del 9 giu. 2015 (RU 2015 1689).
-[^12]: RS 812.214.5
-[^13]: [RU 1996 2324, 2001 3294 n. II 11, 2003 4835, 2004 4037 n. II cpv. 1]
-[^14]: Le mod. possono essere consultate alla RU 2015 1497.
-[^15]: RU 1974 1071
-[^16]: Il testo delle presenti norme può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^17]: RS 812.213
+[^10]: Nuovo testo giusta l’all. n. 1 dell’O del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 96).
+[^11]: RS 946.512
+[^12]: Introdotta dall’all. n. 1 dell’O del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 96).
+[^13]: Correzione del 9 giu. 2015 (RU 2015 1689).
+[^14]: RS 812.214.5
+[^15]: [RU 1996 2324, 2001 3294 n. II 11, 2003 4835, 2004 4037 n. II cpv. 1]
+[^16]: Le mod. possono essere consultate alla RU 2015 1497.
+[^17]: RU 1974 1071
 [^18]: Il testo delle presenti norme può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^19]: Il testo della presente norma può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^19]: RS 812.213
+[^20]: Il testo delle presenti norme può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^21]: Il testo della presente norma può essere visionato presso l’Istituto svizzero per gli agenti terapeutici (Swissmedic), Hallerstrasse 7, 3000 Berna 9 od ottenuto a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
