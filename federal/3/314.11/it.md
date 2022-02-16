@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220125-it-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220217-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 25 gennaio 2022)
+del 16 gennaio 2019 (Stato 17 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -688,16 +688,11 @@ Allegato 2
 | 14002. Offerta di merci o servizi la cui vendita nell’ambito del commercio ambulante infrange limitazioni o divieti (art. 14 cpv. 1 lett. e e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |
 | XV. ... |  |
-| XVI. Ordinanza COVID-19 situazione particolare del <br>23 giugno 2021**[^39]** | [tab] |
+| XVI. Ordinanza COVID-19 situazione particolare del <br>16 febbraio 2022**[^39]** | [tab] |
 | 16001. *...* | [tab] |
-| 16002. Omissione di portare una mascherina facciale in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di strutture o a manifestazioni (art. 28 lett. e in combinato disposto con l’art. 5 cpv. 1, 6 cpv. 1 o 15 cpv. 2 lett. b dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
-| 16003. *...* | [tab] |
-| 16004. *...* | [tab] |
-| 16005. Accesso illecito senza il certificato obbligatorio a un luogo o una manifestazione per i quali l’accesso delle persone a partire dai 16 anni è limitato alle persone con un determinato certificato (art. 28 lett. h dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
-| 16006. Violazione, in qualità di ospite, dell’obbligo di stare seduti in strutture della ristorazione e bar (art. 28 lett. g in combinato disposto con l’art. 12 cpv. 1 lett. a dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
-| 16007. Svolgimento di una manifestazione privata con un numero di persone superiore a quello ammesso (art. 28 lett. c in combinato disposto con gli art. 14 cpv. 3 e 15 cpv. 3 dell’ordinanza COVID-19 situazione particolare) | [tab]200 |
-| **XVII.****Legge del 28 settembre 2012**[^40]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 traffico internazionale viaggiatori del 23 giugno 2021**[^41] | [tab] |
-| 17001. Mancata attestazione di un’analisi di biologia molecolare per il SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale con risultato negativo all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp in combinato disposto con l’art. 8 cpv. 1 e 4 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 200 |
+| 16002.[^40] Violazione dell’obbligo di portare una mascherina facciale in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di ospedali e cliniche nonché di case di cura e case per anziani (art. 9 in combinato disposto con l’art. 3 cpv. 1 o art. 4 cpv. 1 dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
+| **XVII.****Legge del 28 settembre 2012**[^41]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 traffico internazionale viaggiatori del 23 giugno 2021**[^42] | [tab] |
+| 17001. Mancata attestazione di un’analisi di biologia molecolare per il <br>SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale con risultato negativo all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp in combinato disposto con l’art. 8 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 200 |
 | 17002. Dati di contatto errati o mancanti all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp e art. 3 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 100 |
 
 Allegato 3
@@ -708,7 +703,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^42]
+...[^43]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -749,6 +744,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^37]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
 [^38]: RS 943.1
 [^39]: RS 818.101.26
-[^40]: RS 818.101
-[^41]: RS 818.101.27
-[^42]: Le mod. possono essere consultate alla RU 2019 529.
+[^40]: In vigore fino al 31 mar. 2022 (RU 2022 97).
+[^41]: RS 818.101
+[^42]: RS 818.101.27
+[^43]: Le mod. possono essere consultate alla RU 2019 529.
