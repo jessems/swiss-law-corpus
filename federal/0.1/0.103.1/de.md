@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Internationaler Pakt vom 16. Dezember 1966 über wirtschaftliche, soziale und kulturelle Rechte"
 lang: "de"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20190528/de/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20190528-de-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20220217/de/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20220217-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationaler Pakt über wirtschaftliche, <br>soziale und kulturelle Rechte
 
 Abgeschlossen in New York am 16. Dezember 1966 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1991[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992 <br>In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 28. Mai 2019)
+(Stand am 17. Februar 2022)
 
 Die Vertragsstaaten dieses Paktes
 
@@ -263,7 +263,7 @@ Unabhängig von den Notifikationen nach Artikel 26 Absatz 5 unterrichtet der Gen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. Mai 2019
+Geltungsbereich am 17. Februar 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -272,6 +272,7 @@ Geltungsbereich am 28. Mai 2019
 | Albanien | 4. Oktober | 1991 B | 4. Januar | 1992 |
 | Algerien* | 12. September | 1989 | 12. Dezember | 1989 |
 | Angola | 10. Januar | 1992 B | 10. April | 1992 |
+| Antigua und Barbuda | 3. Juli | 2019 B | 3. Oktober | 2019 |
 | Äquatorialguinea | 25. September | 1987 B | 25. Dezember | 1987 |
 | Argentinien | 8. August | 1986 | 8. November | 1986 |
 | Armenien | 13. September | 1993 B | 13. Dezember | 1993 |
@@ -387,6 +388,7 @@ Geltungsbereich am 28. Mai 2019
 | Nigeria | 29. Juli | 1993 B | 29. Oktober | 1993 |
 | Nordmazedonien | 18. Januar | 1994 N | 17. November | 1991 |
 | Norwegen* ** | 13. September | 1972 | 3. Januar | 1976 |
+| Oman* | 9. Juni | 2020 B | 9. September | 2020 |
 | Österreich** | 10. September | 1978 | 10. Dezember | 1978 |
 | Pakistan* ** | 17. April | 2008 | 17. Juli | 2008 |
 | Palästina | 2. April | 2014 B | 2. Juli | 2014 |
@@ -454,7 +456,7 @@ Geltungsbereich am 28. Mai 2019
 | Vietnam* | 24. September | 1982 B | 24. Dezember | 1982 |
 | Zentralafrikanische Republik | 8. Mai | 1981 B | 8. August | 1981 |
 | Zypern** | 2. April | 1969 | 3. Januar | 1976 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1993 724
 [^2]: SR 0.120

@@ -4,8 +4,8 @@ sr: "0.103.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/725_725_725"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti economici, sociali e culturali"
 lang: "it"
-version: "2019-05-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20190528/it/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20190528-it-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/725_725_725/20220217/it/xml/fedlex-data-admin-ch-eli-cc-1993-725_725_725-20220217-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,9 @@ Traduzione
 
 Patto internazionale relativo ai diritti economici, <br>sociali e culturali
 
-Concluso a Nuova York il 16 dicembre 1966
+Concluso a Nuova York il 16 dicembre 1966<br>Approvato dall’Assemblea federale il 13 dicembre 1991[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992<br>Entrato in vigore per la Svizzera il 18 settembre 1992
 
-Approvato dall’Assemblea federale il 13 dicembre 1991[^1]
-
-Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
-
-Entrato in vigore per la Svizzera il 18 settembre 1992
-
-(Stato 28 maggio 2019)
+(Stato 17 febbraio 2022)
 
 Gli Stati parti del presente Patto,
 
@@ -278,7 +272,7 @@ Indipendentemente dalle notifiche effettuate ai sensi del paragrafo 5 dell’art
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 maggio 2019
+Campo d’applicazione il 17 febbraio 2022
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -286,6 +280,7 @@ Campo d’applicazione il 28 maggio 2019
 | Albania | 4 ottobre | 1991 A | 4 gennaio | 1992 |
 | Algeria<sup>*</sup> | 12 settembre | 1989 | 12 dicembre | 1989 |
 | Angola | 10 gennaio | 1992 A | 10 aprile | 1992 |
+| Antigua e Barbuda | 3 luglio | 2019 A | 3 ottobre | 2019 |
 | Argentina | 8 agosto | 1986 | 8 novembre | 1986 |
 | Armenia | 13 settembre | 1993 A | 13 dicembre | 1993 |
 | Australia | 10 dicembre | 1975 | 10 marzo | 1976 |
@@ -350,9 +345,9 @@ Campo d’applicazione il 28 maggio 2019
 | Grecia<sup>**</sup> | 16 maggio | 1985 A | 16 agosto | 1985 |
 | Grenada | 6 settembre | 1991 A | 6 dicembre | 1991 |
 | Guatemala | 19 maggio | 1988 A | 19 agosto | 1988 |
-| Guinea equatoriale | 25 settembre | 1987 A | 25 dicembre | 1987 |
 | Guinea<sup>*</sup> | 24 gennaio | 1978 | 24 aprile | 1978 |
 | Guinea-Bissau | 2 luglio | 1992 A | 2 ottobre | 1992 |
+| Guinea equatoriale | 25 settembre | 1987 A | 25 dicembre | 1987 |
 | Guyana | 15 febbraio | 1977 | 15 maggio | 1977 |
 | Haiti | 8 ottobre | 2013 A | 8 gennaio | 2014 |
 | Honduras | 17 febbraio | 1981 | 17 maggio | 1981 |
@@ -400,6 +395,7 @@ Campo d’applicazione il 28 maggio 2019
 | Nigeria | 29 luglio | 1993 A | 29 ottobre | 1993 |
 | Norvegia<sup>* **</sup> | 13 settembre | 1972 | 3 gennaio | 1976 |
 | Nuova Zelanda<sup>*</sup> | 28 dicembre | 1978 | 28 marzo | 1979 |
+| Oman* | 9 giugno | 2020 A | 9 settembre | 2020 |
 | Paesi Bassi<sup>**</sup> | 11 dicembre | 1978 | 11 marzo | 1979 |
 | Aruba | 11 dicembre | 1978 | 11 marzo | 1979 |
 | Curaçao | 11 dicembre | 1978 | 11 marzo | 1979 |
@@ -469,7 +465,7 @@ Campo d’applicazione il 28 maggio 2019
 | Yemen<sup>*</sup> | 9 febbraio | 1987 A | 9 maggio | 1987 |
 | Zambia<sup>**</sup> | 10 aprile | 1984 A | 10 luglio | 1984 |
 | Zimbabwe | 13 maggio | 1991 A | 13 agosto | 1991 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell ’Organizzazione delle Nazioni Unite: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1993 725; FF 1991 I 925 RU 1993 724
 [^2]: RS 0.120
