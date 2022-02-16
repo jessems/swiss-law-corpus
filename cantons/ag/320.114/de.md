@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-02-12"
-source: "https://www.lexfind.ch/tolv/213767/de"
+version: "2022-02-17"
+source: "https://www.lexfind.ch/tolv/213811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über zusätzliche Massnahmen des Kantons Aargau zur
 Bekämpfung der Covid-19-Epidemie (Covid-19-V AG)
-Vom 1. Dezember 2021 (Stand 12. Februar 2022)
+Vom 1. Dezember 2021 (Stand 17. Februar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1),
@@ -62,12 +62,13 @@ Entfallen des Schulunterrichts in der Volksschule
 § 3
 
 Spitäler und Kliniken, Pflegeheime, Betreuungseinrichtungen: Besucherinnen und Besucher
-1 Der Zugang zu Innenräumen von Spitälern und Kliniken, Pflegeheimen sowie Betreuungseinrichtungen darf Besucherinnen und Besuchern ab 16 Jahren nur gewährt
-werden, wenn sie ein Covid-19-Zertifikat gemäss Art. 3 Covid-19-Verordnung besondere Lage oder eine vergleichbare Bescheinigung vorweisen.
-2 In Fällen zeitlicher Dringlichkeit wie anlässlich des Besuchs bei Sterbenden darf
-Besucherinnen und Besuchern ab 16 Jahren ohne Covid-19-Zertifikat beziehungsweise ohne vergleichbare Bescheinigung der Zugang gewährt werden.
-3 Besucherinnen und Besucher müssen in den Innenräumen von Betrieben und Einrichtungen gemäss Absatz 1 eine Gesichtsmaske tragen. Die Maskentragpflicht gilt
-nicht:
+
+1…*
+2…*
+3 Besucherinnen und Besucher müssen in den Innenräumen von Spitälern und Klini-
+
+ken, Pflegeheimen sowie Betreuungseinrichtungen eine Gesichtsmaske tragen. Die
+Maskentragpflicht gilt nicht: *
 a)
 für Kinder vor ihrem 12. Geburtstag;
 b)
@@ -80,20 +81,9 @@ befugt ist.
 
 Spitäler und Kliniken, Pflegeheime, Betreuungseinrichtungen: Wichtige
 Dienstleistungen
-1 Bei wichtigen Einsätzen oder in Fällen zeitlicher Dringlichkeit darf Personen, die
-für die Institution unabdingbare Dienstleistungen erbringen, der Zugang ohne Covid19-Zertifikat beziehungsweise ohne vergleichbare Bescheinigungen gewährt werden.
 
-1)
+1…*
 
-2)
-
-2
-
-SR 811.11 Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz,
-MedBG)
-SR 935.81 Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG)
-
-320.114
 § 4
 
 Spitäler und Kliniken, stationäre Pflegeeinrichtungen, Leistungserbringer
@@ -107,6 +97,24 @@ weniger als vier Monaten erhalten haben oder nicht seit weniger als vier Monaten
 genesen sind. Die genannten Betriebe und Einrichtungen sind verpflichtet, den Mitarbeitenden die kostenlose Teilnahme am repetitiven Testen zu ermöglichen. *
 1bis Stationären Einrichtungen wird empfohlen, Patientinnen und Patienten sowie Bewohnerinnen und Bewohner ebenfalls regelmässig auf eine Covid-19-Infektion zu testen, sofern die letzte Impfung oder die Genesung länger als vier Monate zurückliegt. *
 2…*
+
+1)
+
+2)
+
+2
+
+SR 811.11 Bundesgesetz über die universitären Medizinalberufe (Medizinalberufegesetz,
+MedBG)
+SR 935.81 Bundesgesetz über die Psychologieberufe (Psychologieberufegesetz, PsyG)
+
+320.114
+2bis Mitarbeitende von Einrichtungen und Organisationen gemäss Absatz 1 müssen
+
+eine Gesichtsmaske tragen, sofern sie nicht gemäss § 3 Abs. 3 lit. b von der Maskentragpflicht befreit sind. *
+§ 4a * Rekonvaleszenzpauschale für Rehabilitationskliniken
+1 Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen
+gilt rückwirkend per 1. Januar 2022 eine Tagespauschale von Fr. 951.–.
 § 5
 1…*
 2…*
@@ -118,10 +126,7 @@ Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
 
 Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
-1
-
-…*
-
+1…*
 2…*
 3…*
 
@@ -129,10 +134,10 @@ Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und S
 Veranstaltungen sowie Fach- und Publikumsmessen
 1…*
 2…*
-3…*
+3
+…*
 3bis … *
-4 Wer eine Veranstaltung, eine Fach- oder Publikumsmesse mit mehr als 300 Personen, seien es Besucherinnen und Besucher oder Teilnehmende, durchführen will,
-muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
+4…*
 § 8
 1…*
 
@@ -140,17 +145,17 @@ Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
 § 8a *
 1…*
+2…*
+3…*
 
 Kontaktquarantäne
+
+§ 8b * Repetitives Testen
+1…*
 
 3
 
 320.114
-2…*
-3…*
-
-§ 8b * Repetitives Testen
-1…*
 § 9
 Zwangsweise Durchsetzung
 1 Die Vollzugsorgane können zur Durchsetzung vorliegender Massnahmen nötigenfalls die Hilfe der Polizei beiziehen sowie Mahnungen aussprechen, Einrichtungen
@@ -167,8 +172,7 @@ Inkrafttreten und Geltungsdauer
 in Kraft. *
 1quater Die Änderung von § 2 tritt am 10. Januar 2022, 06.00 Uhr, in Kraft. *
 1quinquies § 2a tritt am 14. Dezember 2021, 06.00 Uhr, in Kraft. *
-1sexies
-Die Änderungen der §§ 2, 3a, 5, 6, 7 und 8 treten am 24. Dezember 2021,
+1sexies Die Änderungen der §§ 2, 3a, 5, 6, 7 und 8 treten am 24. Dezember 2021,
 06.00 Uhr in Kraft. *
 2 Der Regierungsrat hebt die Verordnung ganz oder teilweise auf, sobald die Massnahmen nicht mehr notwendig sind.
 
@@ -238,6 +242,13 @@ Beschluss
 07.02.2022
 07.02.2022
 07.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
+16.02.2022
 
 Inkrafttreten
 04.12.2021
@@ -293,6 +304,13 @@ Inkrafttreten
 12.02.2022
 12.02.2022
 12.02.2022
+17.02.2022
+17.02.2022
+17.02.2022
+17.02.2022
+17.02.2022
+17.02.2022
+17.02.2022
 
 Element
 § 5 Abs. 3
@@ -348,6 +366,13 @@ Element
 § 2 Abs. 3
 § 2 Abs. 4
 § 8a Abs. 3
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+§ 3a Abs. 1
+§ 4 Abs. 2bis
+§ 4a
+§ 7 Abs. 4
 
 Änderung
 eingefügt
@@ -402,6 +427,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 
 AGS Fundstelle
@@ -458,6 +490,13 @@ AGS Fundstelle
 2022/04-01
 2022/04-01
 2022/04-01
+2022/05-07
+2022/05-07
+2022/05-07
+2022/05-07
+2022/05-07
+2022/05-07
+2022/05-07
 
 5
 
@@ -477,12 +516,18 @@ Element
 § 2 Abs. 4
 § 2a
 § 2a Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
 § 3a
+§ 3a Abs. 1
 §4
 § 4 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 1bis
 § 4 Abs. 2
+§ 4 Abs. 2bis
+§ 4a
 § 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 2
@@ -503,6 +548,7 @@ Element
 § 7 Abs. 3
 § 7 Abs. 3bis
 § 7 Abs. 3bis
+§ 7 Abs. 4
 § 8 Abs. 1
 § 8 Abs. 1
 § 8a
@@ -534,12 +580,18 @@ Beschluss
 07.02.2022
 10.12.2021
 26.01.2022
+16.02.2022
+16.02.2022
+16.02.2022
 22.12.2021
+16.02.2022
 04.01.2022
 04.01.2022
 26.01.2022
 04.01.2022
 08.12.2021
+16.02.2022
+16.02.2022
 08.12.2021
 22.12.2021
 26.01.2022
@@ -560,6 +612,7 @@ Beschluss
 26.01.2022
 08.12.2021
 22.12.2021
+16.02.2022
 08.12.2021
 22.12.2021
 04.01.2022
@@ -589,12 +642,18 @@ Inkrafttreten
 12.02.2022
 14.12.2021
 28.01.2022
+17.02.2022
+17.02.2022
+17.02.2022
 24.12.2021
+17.02.2022
 10.01.2022
 10.01.2022
 28.01.2022
 10.01.2022
 11.12.2021
+17.02.2022
+17.02.2022
 11.12.2021
 24.12.2021
 28.01.2022
@@ -615,6 +674,7 @@ Inkrafttreten
 28.01.2022
 11.12.2021
 24.12.2021
+17.02.2022
 11.12.2021
 24.12.2021
 10.01.2022
@@ -644,12 +704,18 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+aufgehoben
+aufgehoben
+geändert
 eingefügt
+aufgehoben
 Titel geändert
 geändert
 geändert
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
 aufgehoben
 geändert
 aufgehoben
@@ -669,6 +735,7 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 aufgehoben
 geändert
 aufgehoben
@@ -699,12 +766,18 @@ AGS Fundstelle
 2022/04-01
 2021/17-01
 2022/03-01
+2022/05-07
+2022/05-07
+2022/05-07
 2021/19-01
+2022/05-07
 2022/02-02
 2022/02-02
 2022/03-01
 2022/02-02
 2021/16-01
+2022/05-07
+2022/05-07
 2021/16-01
 2021/19-01
 2022/03-01
@@ -725,6 +798,7 @@ AGS Fundstelle
 2022/03-01
 2021/16-01
 2021/19-01
+2022/05-07
 2021/16-01
 2021/19-01
 2022/02-02
