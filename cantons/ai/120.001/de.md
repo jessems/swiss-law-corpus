@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2022-02-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/2003/show_as_json"
+version: "2022-02-17"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/2014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona
 
 (StKB COVID-19)
 
-vom 14.04.2020 (Stand 01.02.2022)
+vom 14.04.2020 (Stand 17.02.2022)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -35,13 +35,7 @@ beschliesst:
 
 ###### Art. 4 \* …
 
-###### Art. 5 Verwaltung
-
-<sup>1</sup> Das oberste Verwaltungsorgan kann den Zugang zur Verwaltung beschränken und gesetzlich oder reglementarisch vorgesehene Dienstleistungen der Verwaltung einschränken oder aussetzen, soweit dies wegen der Massnahmen des Bundes zur Bekämpfung der Corona-Pandemie notwendig ist.
-
-<sup>2</sup> … \*
-
-<sup>3</sup> Gesetzlich oder reglementarisch vorgesehene Auflagen können elektronisch vorgenommen werden. Ist eine unmittelbare Einsicht aus sachlichen Gründen notwendig, ist diese unter Einhaltung der Hygiene- und Abstandsvorschriften des Bundes zu gewähren.
+###### Art. 5 \* …
 
 ###### Art. 5a \* Behörden
 
@@ -51,15 +45,7 @@ beschliesst:
 
 <sup>3</sup> Ist in einem solchen Geschäft ein Behördenentscheid nicht rechtzeitig möglich, entscheidet die Vorsitzende oder der Vorsitzende der Behörde und im Verhinderungsfall deren Stellvertretungen.
 
-###### Art. 5b \* Schutzkonzepte und Bewilligungen gemäss COVID-19-Verordnung besondere Lage
-
-<sup>1</sup> Für die Prüfung von Schutzkonzepten im Wirkungsbereich des Arbeitsinspektorats ist das Arbeitsinspektorat zuständig, ansonsten das Gesundheits- und Sozialdepartement.
-
-<sup>2</sup> Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
-
-<sup>3</sup> … \*
-
-<sup>4</sup> Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
+###### Art. 5b \* …
 
 ###### Art. 5c \* \*
 
@@ -103,55 +89,13 @@ beschliesst:
 
 ###### Art. 10 \* …
 
-###### Art. 10a \* Maskenpflicht an Veranstaltungen
+###### Art. 10a \* …
 
-<sup>1</sup> Jede Person trägt während einer Veranstaltung, an Märkten sowie an Fach- und Publikumsmessen eine Gesichtsmaske. Diese Pflicht gilt auch dann, wenn eine Zertifikatspflicht (3G) besteht; ist der Zugang auf Personen mit einem Impf- oder Genesungszertifikat (2G) beschränkt, kann auf eine Maske verzichtet werden. \*
+###### Art. 10b \* …
 
-<sup>2</sup> Die Begriffe Veranstaltung, Märkte, Fach- und Publikumsmessen entsprechen jenen gemäss der COVID-19-Verordnung besondere Lage.
+###### Art. 10c \* …
 
-<sup>3</sup> Von der Pflicht nach Abs. 1 sind ausgenommen:
-
-- a) Kinder vor ihrem 12. Geburtstag;
-- b) Personen mit einem Nachweis, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können;
-- c) Auftretende Personen, namentlich Rednerinnen und Redner;
-- d) Personen, die sportliche oder kulturelle Aktivitäten gemäss Art. 20 COVID-19-Verordnung besondere Lage ausüben;
-- e) Gäste für die Zeit, während welcher sie Speisen und Getränke konsumieren;
-- f) Mitarbeitende ohne Kontakt zu Gästen oder Besucherinnen und Besuchern;
-- g) Personen an privaten Veranstaltungen.
-
-###### Art. 10b \* Maskenpflicht im öffentlicher Verkehr und in Fussgängerbereichen
-
-<sup>1</sup> In den Warte- und Zugangsbereichen des öffentlichen Verkehrs sowie in belebten Fussgängerbereichen von Dorfkernen gilt eine Maskenpflicht.
-
-<sup>2</sup> Von der Pflicht nach Abs. 1 sind ausgenommen:
-
-- a) Kinder vor ihrem 12. Geburtstag;
-- b) Personen mit einem Nachweis, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
-
-###### Art. 10c \* Besuche von Gesundheits- und Sozialinstitutionen
-
-<sup>1</sup> Personen ab 16 Jahren benötigen für Besuche in folgenden Institutionen ein gültiges Zertifikat gemäss Art. 3 der COVID-19-Verordnung besondere Lage:
-
-- a) Kantonales Gesundheitszentrum Appenzell;
-- b) Klinik im Hof, Weissbad;
-- c) Alters- und Pflegeheime;
-- d) Wohnheime für Menschen mit Beeinträchtigung.
-
-Die Pflicht gilt im Innen- und Aussenbereich dieser Institutionen.
-
-<sup>2</sup> Die Institutionen sorgen für eine wirksame Kontrolle der Zertifikate.
-
-<sup>3</sup> Die Institutionen können in Ausnahmefällen vom Erfordernis eines Zertifikats absehen oder Ersatzmassnahmen anordnen, namentlich in Krisensituationen oder wenn anders die notwendige Begleitung oder Betreuung eines Kindes oder einer besonders schutzbedürftigen Person nicht möglich ist.
-
-<sup>4</sup> Für Besucherinnen und Besucher der Institutionen gilt im Innen- und Aussenbereich eine Maskenpflicht, ausser während einer Konsumation von Speisen und Getränken; befreit von dieser Pflicht sind Kinder bis zum 12. Geburtstag und Personen mit einem Nachweis, dass sie aus besonderen Gründen keine Gesichtsmaske tragen können.
-
-###### Art. 10d \* Mitarbeitende von Gesundheits- und Sozialinstitutionen
-
-<sup>1</sup> Mitarbeitende von Institutionen nach Art. 10c Abs. 1 sowie von Spitex-Organisationen müssen zur Ausübung ihrer beruflichen Tätigkeit den Nachweis erbringen, dass sie geimpft, genesen oder negativ getestet sind.
-
-<sup>2</sup> Der Testnachweis kann mittels gepoolter Speichel-PCR-Tests im Betrieb erbracht werden.
-
-<sup>3</sup> Bei beruflichen Tätigkeiten mit direktem Kontakt zu anderen Personen tragen die Mitarbeitenden eine Maske.
+###### Art. 10d \* …
 
 ###### Art. 11 \* …
 
@@ -216,6 +160,12 @@ cGS 2020-10
 | 18.01.2022 | 01.02.2022 | Art. 5c Abs. 2 | geändert | 2022-4 |
 | 18.01.2022 | 01.02.2022 | Art. 9 Abs. 1b | eingefügt | 2022-4 |
 | 18.01.2022 | 01.02.2022 | Art. 9 Abs. 2 | geändert | 2022-4 |
+| 15.02.2022 | 17.02.2022 | Art. 5 | aufgehoben | 2022-11 |
+| 15.02.2022 | 17.02.2022 | Art. 5b | aufgehoben | 2022-11 |
+| 15.02.2022 | 17.02.2022 | Art. 10a | aufgehoben | 2022-11 |
+| 15.02.2022 | 17.02.2022 | Art. 10b | aufgehoben | 2022-11 |
+| 15.02.2022 | 17.02.2022 | Art. 10c | aufgehoben | 2022-11 |
+| 15.02.2022 | 17.02.2022 | Art. 10d | aufgehoben | 2022-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -230,9 +180,11 @@ cGS 2020-10
 | Art. 3 Abs. 1 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-10 |
 | Art. 3 Abs. 2 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-10 |
 | Art. 4 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
+| Art. 5 | 15.02.2022 | 17.02.2022 | aufgehoben | 2022-11 |
 | Art. 5 Abs. 2 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 5a | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
 | Art. 5b | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
+| Art. 5b | 15.02.2022 | 17.02.2022 | aufgehoben | 2022-11 |
 | Art. 5b Abs. 3 | 30.11.2021 | 03.12.2021 | aufgehoben | 2021-39 |
 | Art. 5c | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
 | Art. 5c | 18.01.2022 | 01.02.2022 | Titel geändert | 2022-4 |
@@ -267,8 +219,12 @@ cGS 2020-10
 | Art. 9e | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 10 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 10a | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10a | 15.02.2022 | 17.02.2022 | aufgehoben | 2022-11 |
 | Art. 10a Abs. 1 | 09.12.2021 | 11.12.2021 | geändert | 2021-40 |
 | Art. 10b | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10b | 15.02.2022 | 17.02.2022 | aufgehoben | 2022-11 |
 | Art. 10c | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10c | 15.02.2022 | 17.02.2022 | aufgehoben | 2022-11 |
 | Art. 10d | 30.11.2021 | 03.12.2021 | eingefügt | 2021-39 |
+| Art. 10d | 15.02.2022 | 17.02.2022 | aufgehoben | 2022-11 |
 | Art. 11 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
