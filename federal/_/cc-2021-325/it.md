@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220203/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220203-it-xml-1.xml"
+version: "2022-02-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220217-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 3 febbraio 2022)
+del 4 giugno 2021 (Stato 17 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -33,7 +33,7 @@ La presente ordinanza disciplina:
   - 1. l’avvenuta vaccinazione anti-COVID-19 (certificato di vaccinazione COVID-19),
   - 2.[^3] la guarigione da un’infezione da SARS-CoV-2 (certificato di guarigione dalla COVID-19),
   - 3. un risultato negativo di un test per il rilevamento del SARS-CoV-2 (certificato di test COVID-19),
-  - 4.[^4] che il titolare, per motivi medici, non può farsi vaccinare né testare (certificato di deroga COVID-19);
+  - 4.[^4] ...
 - b. le direttive per la verifica di questi certificati;
 - c. il riconoscimento di certificati esteri equivalenti;
 - d. i sistemi d’informazione gestiti dalla Confederazione inerenti a questi certificati;
@@ -105,19 +105,24 @@ I Cantoni e il medico in capo dell’esercito effettuano una comunicazione all�
 
 <sup>1</sup>
 
-I Cantoni e il medico capo dell’esercito provvedono affinché, nei seguenti casi, le richieste di emissione di certificati di vaccinazione COVID-19 o di certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera a siano elaborate anche se a tal fine non è disponibile né una cartella clinica né documentazione primaria presso un emittente di cui all’articolo 6:
+I Cantoni e il medico capo dell’esercito provvedono affinché, nei seguenti casi, le richieste di emissione di certificati di vaccinazione COVID-19 o di certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 siano elaborate anche se a tal fine non è disponibile né una cartella clinica né documentazione primaria presso un emittente di cui all’articolo 6:[^8]
 
 - a. per una vaccinazione ricevuta in Svizzera o una guarigione avvenuta in Svizzera attestabile mediante un’analisi di biologia molecolare;
-- b.
+- b.[^9]
   per una vaccinazione ricevuta all’estero o una guarigione avvenuta all’estero attestabile mediante un’analisi di biologia molecolare per i gruppi di persone seguenti:
   - 1. cittadini svizzeri,
-  - 2. stranieri autorizzati a entrare in Svizzera secondo l’articolo 4 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^8] e che rendono verosimile che stanno pianificando di entrare in Svizzera o si trovano già in Svizzera.[^9]
+  - 2. stranieri titolari di un permesso di soggiorno di breve durata, di un permesso di dimora, di un permesso di domicilio o di un permesso per frontalieri secondo gli articoli 32–35 della legge federale del 16 dicembre 2005[^10] sugli stranieri e la loro integrazione (LStrI),
+  - 3. persone ammesse provvisoriamente secondo l’articolo 83 capoverso 1 LStrI,
+  - 4. persone bisognose di protezione secondo l’articolo 66 della legge del 26 giugno 1998[^11] sull’asilo,
+  - 5. persone richiedenti l’asilo titolari di una carta di soggiorno o di una conferma secondo l’articolo 30 dell’ordinanza 1 dell’11 agosto 1999[^12] sull’asilo,
+  - 6. persone titolari di una carta di legittimazione secondo l’articolo 17 dell’ordinanza del 7 dicembre 2007[^13] sullo Stato ospite (OSOsp),
+  - 7. persone titolari di un permesso Ci secondo l’articolo 22 capoverso 3 <br> OSOsp.[^14]
 
-<sup>1bis</sup> I Cantoni provvedono affinché siano elaborate le richieste di emissione di un certificato di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b per le persone che hanno ricevuto una decisione di isolamento sulla base di un test rapido per il SARS-CoV-2 per uso professionale di cui all’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19.[^10]
+<sup>1bis</sup> ...[^15]
 
 <sup>2</sup> Per l’elaborazione di tali richieste, designano almeno un emittente.
 
-<sup>3</sup> La richiesta di emissione di un certificato di vaccinazione COVID-19 o di un certificato di guarigione dalla COVID-19 di cui al capoverso 1, compresa la documentazione di cui agli articoli 13 capoverso 2 lettera c e 16, deve essere presentata in una lingua ufficiale del Cantone, in inglese o come traduzione autenticata ufficialmente in una di queste lingue.[^11]
+<sup>3</sup> La richiesta di emissione di un certificato di vaccinazione COVID-19 o di un certificato di guarigione dalla COVID-19 di cui al capoverso 1, compresa la documentazione di cui agli articoli 13 capoverso 2 lettera c e 16, deve essere presentata in una lingua ufficiale del Cantone, in inglese o come traduzione autenticata ufficialmente in una di queste lingue.[^16]
 
 <sup>4</sup>
 
@@ -128,11 +133,11 @@ Se sussistono dubbi sull’autenticità della documentazione presentata, l’emi
   - 1. comparire personalmente,
   - 2. presentare autenticazioni ufficiali della documentazione,
   - 3. presentare altre informazioni o altra documentazione necessaria per valutare la domanda;
-- b. chiedere altre informazioni a servizi esteri competenti, nel rispetto dell’articolo 62 della legge del 28 settembre 2012[^12] sulle epidemie.[^13]
+- b. chiedere altre informazioni a servizi esteri competenti, nel rispetto dell’articolo 62 della legge del 28 settembre 2012[^17] sulle epidemie.[^18]
 
-<sup>5</sup> Se nonostante i provvedimenti permangono dubbi sull’autenticità della documentazione, l’emittente può respingere la richiesta. In questo caso il richiedente non ha diritto ad alcun rimborso di un eventuale emolumento versato.[^14]
+<sup>5</sup> Se nonostante i provvedimenti permangono dubbi sull’autenticità della documentazione, l’emittente può respingere la richiesta. In questo caso il richiedente non ha diritto ad alcun rimborso di un eventuale emolumento versato.[^19]
 
-###### Art. 7a[^15] Emittenti di certificati di test COVID-19 in caso di test mirati e ripetuti
+###### Art. 7a[^20] Emittenti di certificati di test COVID-19 in caso di test mirati e ripetuti
 
 I Cantoni provvedono affinché siano elaborate richieste di emissione di un certificato di test COVID-19 nei casi seguenti:
 
@@ -145,7 +150,7 @@ I Cantoni provvedono affinché siano elaborate richieste di emissione di un cert
 
 ###### Art. 8 Procedura automatizzata per l’emissione di certificati di guarigione dalla COVID-19
 
-<sup>1</sup> Per emettere i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera a nell’ambito di una procedura automatizzata, i Cantoni possono permettere di consultare le informazioni sulla guarigione del richiedente nel sistema d’informazione di cui all’articolo 60 della legge del 28 settembre 2012[^16] sulle epidemie e di confrontarle con quelle contenute nella richiesta.[^17]
+<sup>1</sup> Per emettere i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 nell’ambito di una procedura automatizzata, i Cantoni possono permettere di consultare le informazioni sulla guarigione del richiedente nel sistema d’informazione di cui all’articolo 60 della legge del 28 settembre 2012[^21] sulle epidemie e di confrontarle con quelle contenute nella richiesta.[^22]
 
 <sup>2</sup> A tal fine, i Cantoni possono mettere a disposizione del richiedente un modulo di richiesta elettronico fornito dalla Confederazione.
 
@@ -194,18 +199,19 @@ Una richiesta di revoca deve contenere le seguenti indicazioni:
 Gli emittenti, le autorità cantonali competenti e l’UFIT documentano la revoca dei certificati con le seguenti informazioni:
 
 - a. identificativo univoco del certificato;
-- b. dati che garantiscono la trasparenza della decisione relativa alla revoca.[^18]
+- b. dati che garantiscono la trasparenza della decisione relativa alla revoca.[^23]
 
-###### Art. 11 Gratuità
+###### Art. 11[^24] Gratuità
 
-<sup>1</sup> L’emissione e la revoca di certificati COVID-19 sono gratuite per il richiedente, fatti salvi i casi di cui al capoverso 2 e all’articolo 26*a* capoverso 3.[^19]
+<sup>1</sup> L’emissione e la revoca di certificati COVID-19 sono gratuite per il richiedente, fatti salvi i casi di cui al capoverso 2.
 
 <sup>2</sup>
 
 I Cantoni possono prevedere la possibilità per gli emittenti di chiedere una partecipazione adeguata ai costi nei seguenti casi:
 
 - a. se un certificato deve essere emesso più volte perché è andato perso;
-- b. per le persone di cui all’articolo 7 capoverso 3 che non hanno un domicilio o, nel caso di Svizzeri all’estero, non hanno l’ultimo comune di domicilio o di attinenza nel Cantone interessato.[^20]
+- b. per le persone di cui all’articolo 7 capoverso 1 lettera b che non hanno un domicilio o una dimora abituale o, nel caso di Svizzeri all’estero, che non hanno l’ultimo Comune di domicilio o di attinenza nel Cantone interessato.
+- [tab] <sup>3</sup> Se il Cantone ha disposto un isolamento, il capoverso 2 lettera b non è applicabile.
 
 # Sezione 3: Contenuto generale di tutti i certificati COVID-19
 
@@ -217,14 +223,9 @@ Tutti i certificati COVID-19 contengono le seguenti informazioni di cui all’al
 
 - a. informazioni sull’identità del titolare;
 - b. informazioni sull’editore;
-- c.[^21] ...
+- c.[^25] ...
 
-<sup>2</sup>
-
-I certificati COVID-19 leggibili senza mezzi ausiliari contengono inoltre le seguenti informazioni:
-
-- a. un’indicazione generale sulla rilevanza del certificato secondo l’allegato 1 numero 3;
-- b.[^22] per i certificati di vaccinazione COVID-19 di cui all’articolo 15 capoverso 3, i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b o capoverso 3 o i certificati di deroga COVID-19 di cui all’articolo 21*a*: un’indicazione sulla validità temporale e locale limitata del certificato secondo l’allegato 1 numero 4.[^23]
+<sup>2</sup> I certificati COVID-19 leggibili senza mezzi ausiliari contengono un’indicazione generale sulla rilevanza del certificato secondo l’allegato 1 numero 3.[^26]
 
 # Sezione 4: Certificati di vaccinazione COVID-19
 
@@ -235,9 +236,9 @@ I certificati COVID-19 leggibili senza mezzi ausiliari contengono inoltre le seg
 Un certificato di vaccinazione COVID-19 è emesso soltanto per vaccini che:
 
 - a. dispongono di un’omologazione in Svizzera;
-- b. dispongono di un’autorizzazione dell’Agenzia europea per i medicinali conformemente al regolamento (CE) n. 726/2004[^24];
+- b. dispongono di un’autorizzazione dell’Agenzia europea per i medicinali conformemente al regolamento (CE) n. 726/2004[^27];
 - c. sono autorizzati conformemente all’elenco per l’uso di emergenza dell’OMS; o
-- d. presentano comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma sono immessi in commercio da un licenziatario con un altro nome (prodotto su licenza).[^25]
+- d. presentano comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma sono immessi in commercio da un licenziatario con un altro nome (prodotto su licenza).[^28]
 
 <sup>2</sup>
 
@@ -247,28 +248,18 @@ Un certificato di vaccinazione COVID-19 è emesso per ogni dose:
 - b. in un momento successivo alla vaccinazione, se la cartella clinica o la documentazione primaria riguardante il richiedente a disposizione dell’emittente indica che la vaccinazione è avvenuta e contiene le informazioni di cui all’articolo 14;
 - c.
   in un momento successivo alla vaccinazione, in assenza di una cartella clinica o una documentazione primaria e se uno dei giustificativi seguenti indica in modo affidabile che la vaccinazione è avvenuta e contiene le informazioni di cui all’articolo 14:
-  - 1. certificato internazionale di vaccinazione secondo il modello dell’allegato 6 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^26], con l’indicazione del vaccino somministrato e corredato della firma e del timbro del servizio responsabile,
+  - 1. certificato internazionale di vaccinazione secondo il modello dell’allegato 6 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^29], con l’indicazione del vaccino somministrato e corredato della firma e del timbro del servizio responsabile,
   - 2. attestazione dell’avvenuta vaccinazione, fornita da un centro di vaccinazione cantonale,
   - 3. certificato di vaccinazione con l’indicazione del vaccino somministrato e corredato della firma o del timbro del servizio responsabile in Svizzera,
   - 4. altri documenti svizzeri o esteri equivalenti a uno dei giustificativi menzionati nei numeri 1–3.
 
-<sup>2bis</sup> ...[^27]
+<sup>2bis</sup> ...[^30]
 
-<sup>2ter</sup>
+<sup>2ter</sup> Per i vaccini non omologati in Svizzera, né autorizzati nell’UE, ma autorizzati conformemente all’elenco per l’uso di emergenza dell’OMS, nonché per i loro prodotti su licenza viene emesso un certificato solo a condizione che la persona si presenti personalmente presso l’emittente.[^31]
 
-Per i vaccini non omologati in Svizzera, né autorizzati nell’UE, ma autorizzati conformemente all’elenco per l’uso di emergenza dell’OMS, nonché per i loro prodotti su licenza viene emesso un certificato per le persone appartenenti alle seguenti categorie, a condizione che si presentino personalmente presso l’emittente:
+<sup>3</sup> I certificati COVID-19 di cui al capoverso 2 lettera c possono essere emessi soltanto dagli emittenti di cui all’articolo 7 in caso di vaccinazione completa secondo l’allegato 2 numero 3.[^32]
 
-- a. cittadini svizzeri;
-- b. stranieri titolari di un permesso di soggiorno di breve durata, di un permesso di dimora, di un permesso di domicilio o di un permesso per frontalieri secondo gli articoli 32–35 della legge del 16 dicembre 2005[^28] sugli stranieri e la loro integrazione (LStrI);
-- c. persone ammesse provvisoriamente secondo l’articolo 83 capoverso 1 LStrI;
-- d. persone bisognose di protezione secondo l’articolo 66 della legge del 26 giugno 1998[^29] sull’asilo;
-- e. persone richiedenti l’asilo titolari di una carta di soggiorno o di una conferma secondo l’articolo 30 dell’ordinanza 1 dell’11 agosto 1999[^30] sull’asilo;
-- f. persone titolari di una carta di legittimazione secondo l’articolo 17 dell’ordinanza del 7 dicembre 2007[^31] sullo Stato ospite (OSOsp);
-- g. persone titolari di un «permesso Ci» secondo l’articolo 22 capoverso 3 OSOsp.[^32]
-
-<sup>3</sup> I certificati COVID-19 di cui al capoverso 2 lettera c possono essere emessi soltanto dagli emittenti di cui all’articolo 7 in caso di vaccinazione completa secondo l’allegato 2 numero 3.[^33]
-
-###### Art. 14[^34] Contenuto
+###### Art. 14[^33] Contenuto
 
 Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di vaccinazione COVID-19 contengono le informazioni di cui all’allegato 2 relative alla vaccinazione anti-COVID-19 effettuata, segnatamente l’indicazione se la stessa è avvenuta in modo completo.
 
@@ -276,61 +267,40 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di va
 
 <sup>1</sup> L’inizio e la fine della validità dei certificati di vaccinazione COVID-19 sono basati sull’allegato 2.
 
-<sup>2</sup> La validità inizia al più presto il giorno della somministrazione dell’ultima dose a condizione che la vaccinazione sia avvenuta in modo completo secondo i requisiti di cui all’allegato 2.[^35]
+<sup>2</sup> La validità inizia al più presto il giorno della somministrazione dell’ultima dose a condizione che la vaccinazione sia avvenuta in modo completo secondo i requisiti di cui all’allegato 2.[^34]
 
-<sup>3</sup> Per le persone non appartenenti a una delle categorie di cui all’articolo 13 capoverso 2<sup>ter</sup>, i certificati di vaccinazione COVID-19 per i vaccini non omologati in Svizzera, né autorizzati nell’UE, ma autorizzati conformemente all’elenco per l’uso di emergenza dell’OMS, nonché per i loro prodotti su licenza sono validi solo in Svizzera e al massimo 30 giorni dall’emissione; in ogni caso la validità cessa secondo le disposizioni di cui all’allegato 2 numero 1.2.[^36]
+<sup>3</sup> ...[^35]
 
 # Sezione 5: Certificati di guarigione dalla COVID-19
 
-###### Art. 16 Condizioni
+###### Art. 16[^36] Condizioni
 
-<sup>1</sup>
-
-Un certificato di guarigione dalla COVID-19 è emesso se una persona si è infettata con il SARS-CoV-2 ed è considerata guarita. L’attestazione che la persona si è infettata deve basarsi sul risultato positivo di una delle seguenti analisi:
-
-- a. un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2;
-- b.
-  un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^37] a condizione che:
-  - 1. non si basi su un campione prelevato soltanto dalla cavità nasale né su un campione di saliva, e
-  - 2. si basi su un campione prelevato in Svizzera dopo il 24 gennaio 2022 da una struttura secondo l’allegato 6 numero 1.4.3 lettera a dell’ordinanza 3 COVID-19.[^38]
+<sup>1</sup> Un certificato di guarigione dalla COVID-19 è emesso se una persona è stata contagiata dal SARS-CoV-2 ed è considerata guarita. L’attestazione che la persona si è infettata deve basarsi sul risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2.
 
 <sup>2</sup>
 
-Una richiesta di emissione di un certificato COVID-19 di cui al capoverso 1 lettera a per una guarigione avvenuta all’estero deve comprendere la seguente documentazione: [^39]
+Una richiesta di emissione di un certificato COVID-19 di cui al capoverso 1 per una guarigione avvenuta all’estero deve comprendere la seguente documentazione:
 
-- a.[^40]
+- a.
   attestazione di un risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2, contenente le seguenti indicazioni:
   - 1. cognome, nome e data di nascita del richiedente,
   - 2. data e ora del prelievo del campione,
   - 3. nome e indirizzo del centro di test o dell’istituzione che ha effettuato il test;
-- b. conferma della revoca dell’isolamento o conferma medica della guarigione rilasciata da un servizio competente che adempie compiti delle autorità, incluso il nome e l’indirizzo di questo servizio.[^41]
+- b. conferma della revoca dell’isolamento o conferma medica della guarigione rilasciata da un servizio competente che adempie compiti delle autorità, incluso il nome e l’indirizzo di questo servizio.
 
-<sup>3</sup>
+###### Art. 17[^37] Contenuto
 
-Un certificato di guarigione dalla COVID-19 è emesso in caso di test positivo per gli anticorpi contro il SARS-CoV-2 a condizione che:
-
-- a. il prelievo del campione sia stato effettuato in Svizzera da una delle strutture di cui all’allegato 6 numero 1.3.2 lettera a dell’ordinanza 3 COVID-19 del 19 giugno 2020[^42];
-- b. l’analisi sia stata effettuata in Svizzera da una delle strutture di cui all’allegato 6 numero 1.3.2 lettera b dell’ordinanza 3 COVID-19;
-- c. il prelievo del campione sia stato eseguito dopo il 15 novembre 2021;
-- d. l’analisi mediante un saggio immunologico certificato con la marcatura CE abbia rilevato una sierologia chiaramente positiva sotto forma di risultato quantificabile.[^43]
-
-<sup>4</sup> I certificati di guarigione dalla COVID-19 di cui al capoverso 3 possono essere emessi soltanto da una struttura di cui all’allegato 6 numero 1.3.2 lettera a dell’ordinanza 3 COVID-19 o da una struttura da essa incaricata dell’esecuzione dell’analisi secondo l’allegato 6 numero 1.3.2 lettera b dell’ordinanza 3 COVID-19.[^44]
-
-###### Art. 17[^45] Contenuto
-
-Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di guarigione dalla COVID-19 contengono l’indicazione che la persona è stata ammalata di COVID-19 o è risultata positiva al test per gli anticorpi contro il SARS-CoV-2 nonché le date del prelievo del campione e dell’analisi secondo l’allegato 3 numero 2.
+Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di guarigione dalla COVID-19 contengono l’indicazione che la persona è stata ammalata di COVID-19 nonché le date del prelievo del campione secondo l’allegato 3 numero 2.
 
 ###### Art. 18 Validità
 
 <sup>1</sup> L’inizio e la fine della validità dei certificati di guarigione dalla COVID-19 sono basati sull’allegato 3.
 
-<sup>2</sup> La validità dei certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 inizia al più presto l’11° giorno dopo il rilevamento del contagio.[^46]
+<sup>2</sup> La validità dei certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 inizia al più presto l’11° giorno dopo il rilevamento del contagio.[^38]
 
-<sup>3</sup> La validità dei certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3 inizia al più presto il giorno del prelievo del campione.[^47]
+<sup>3 e 4</sup> ...[^39]
 
-<sup>4</sup> I certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b e capoverso 3 sono validi solo in Svizzera.[^48]
-
-<sup>5</sup> I certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera a contengono una data di scadenza compatibile con i requisiti del regolamento (UE) 2021/953[^49]. Possono essere validi oltre la data iscritta secondo l’allegato 3 numero 1.2 lettera a.[^50]
+<sup>5</sup> I certificati di guarigione dalla COVID 19 di cui all’articolo 16 capoverso 1 contengono una data di scadenza compatibile con i requisiti del regolamento (UE) 2021/953[^40]. Possono essere validi oltre la data iscritta secondo l’allegato 3 numero 1.2 lettera a.[^41]
 
 # Sezione 6: Certificati di test COVID-19
 
@@ -341,17 +311,28 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di gu
 Un certificato di test COVID-19 è emesso in caso di risultato negativo di:
 
 - a. un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2;
-- b.[^51] un test rapido SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^52], a condizione che non si basi su un prelievo del campione solo dalla cavità nasale o su un campione di saliva;
-- c.[^53]
+- b.[^42] un test rapido SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^43], a condizione che non si basi su un prelievo del campione solo dalla cavità nasale o su un campione di saliva;
+- c.[^44]
   un’analisi immunologica di laboratorio degli antigeni SARS-CoV-2 a condizione che:
-  - 1. l’analisi sia stata eseguita da un laboratorio autorizzato secondo l’articolo 16 della legge del 28 settembre 2012[^54] sulle epidemie,
+  - 1. l’analisi sia stata eseguita da un laboratorio autorizzato secondo l’articolo 16 della legge del 28 settembre 2012[^45] sulle epidemie,
   - 2. il test sia ammesso nell’UE per l’emissione di un certificato COVID digitale dell’UE,
   - 3. il campione sia stato prelevato da una struttura secondo l’allegato 6 numero 1.4.3 lettera a dell’ordinanza 3 COVID-19, e
   - 4. il test non si basi né su un campione prelevato soltanto dalla cavità nasale né su un campione di saliva.
 
-<sup>1bis</sup> L’UFSP tiene un elenco aggiornato dei test rapidi SARS-CoV-2 secondo il capoverso 1 lettera b e delle analisi immunologiche di laboratorio degli antigeni SARS-CoV-2 secondo il capoverso 1 lettera c e lo pubblica sul proprio sito Internet.[^55]
+<sup>1bis</sup> L’UFSP tiene un elenco aggiornato dei test rapidi SARS-CoV-2 secondo il capoverso 1 lettera b e delle analisi immunologiche di laboratorio degli antigeni SARS-CoV-2 secondo il capoverso 1 lettera c e lo pubblica sul proprio sito Internet.[^46]
 
-<sup>1ter</sup> In deroga al capoverso 1, non può essere emesso il certificato per le analisi SARS-CoV-2 di cui la Confederazione assume le spese secondo l’allegato 6 numeri 1.1.1 lettere a–e, h, i numero 1 e j, 1.2.1, 1.4.1 lettere a–e, h numero 1, i e m, 2.1.1 lettera c, 2.2.1 lettera c, 3.1.1 lettera c nonché 3.2.1 lettera c dell’ordinanza 3 COVID-19.[^56]
+<sup>1ter</sup>
+
+Non possono essere emessi certificati di test COVID-19 per analisi per il SARS-CoV-2 nei casi seguenti:
+
+- a. per le persone che sono sintomatiche;
+- b.
+  per le persone che in una delle seguenti circostanze vivevano nella stessa economia domestica o hanno similmente avuto un contatto stretto e regolare con:
+  - 1. una persona il cui contagio con il SARS-CoV-2 è confermato o probabile e sintomatico: nelle 48 ore prima della comparsa dei sintomi e fino a cinque giorni dopo,
+  - 2. una persona il cui contagio con il SARS-CoV-2 è confermato e asintomatico: nelle 48 ore prima del prelievo del campione e fino all’isolamento della persona;
+- c. nell’ambito dello studio e del controllo di un focolaio su ordine di un medico;
+- d. per le persone informate dall’app SwissCovid di essere potenzialmente entrate in contatto stretto con una persona infettata dal SARS-CoV-2;
+- e. dopo il risultato positivo di un test antigenico rapido SARS-CoV-2 per uso professionale o di un test autodiagnostico per il SARS-CoV-2.[^47]
 
 <sup>2</sup> Le richieste per l’emissione di certificati di test possono essere presentate al più tardi al momento del prelievo del campione.
 
@@ -367,23 +348,9 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di te
 
 <sup>3</sup> La durata di validità massima è di 72 ore a partire dal prelievo del campione.
 
-# Sezione 6a:[^57] Certificato di deroga COVID-19
+# Sezione 6a: ...
 
-###### Art. 21a Condizioni
-
-Un certificato di deroga COVID-19 è emesso per le persone che, per motivi medici, non possono farsi vaccinare né testare. Tale impossibilità deve essere provata mediante un certificato rilasciato da un medico domiciliato in Svizzera autorizzato a esercitare sotto la propria responsabilità professionale secondo la legge del 23 giugno 2006[^58] sulle professioni mediche.
-
-###### Art. 21b[^59] Contenuto
-
-Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di deroga COVID-19 contengono le informazioni di cui all’allegato 4*a* numeri 2 e 3, segnatamente l’indicazione, in forma leggibile senza mezzi ausiliari, che per il titolare possono vigere misure di protezione alternative.
-
-###### Art. 21c Validità
-
-<sup>1</sup> L’inizio e la durata di validità dei certificati di deroga COVID-19 sono basati sull’allegato 4*a*numero 1.
-
-<sup>2</sup> La validità inizia al più presto il giorno in cui è stato rilasciato il certificato che prova che la persona non può farsi vaccinare né testare per motivi medici.
-
-<sup>3</sup> I certificati di deroga COVID-19 sono validi solo in Svizzera.
+###### Art. 21a a 21c[^48]
 
 # Sezione 7: Certificati esteri
 
@@ -391,25 +358,25 @@ Oltre al contenuto generale di tutti i certificati COVID-19, i certificati di de
 
 <sup>1</sup> I certificati riconosciuti attestanti l’avvenuta vaccinazione, la guarigione o l’esecuzione di test che sono stati emessi da uno Stato membro dell’Unione europea (UE) o dell’Associazione di libero scambio (AELS) figurano nell’allegato 5.
 
-<sup>2</sup> Previa consultazione del Dipartimento federale delle finanze (DFF) e del Dipartimento federale degli affari esteri (DFAE), il Dipartimento federale dell’interno (DFI) aggiorna costantemente l’allegato 5.[^60]
+<sup>2</sup> Previa consultazione del Dipartimento federale delle finanze (DFF) e del Dipartimento federale degli affari esteri (DFAE), il Dipartimento federale dell’interno (DFI) aggiorna costantemente l’allegato 5.[^49]
 
-<sup>3</sup> Il DFF inserisce nell’allegato i certificati emessi conformemente alle disposizioni applicabili nell’UE e i cui Stati di origine accordano la reciprocità. Può tuttavia rinunciare a inserirvi i certificati per i vaccini che non hanno ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali conformemente al Regolamento (CE) n. 726/2004[^61].
+<sup>3</sup> Il DFF inserisce nell’allegato i certificati emessi conformemente alle disposizioni applicabili nell’UE e i cui Stati di origine accordano la reciprocità. Può tuttavia rinunciare a inserirvi i certificati per i vaccini che non hanno ottenuto l’autorizzazione nell’UE dall’Agenzia europea per i medicinali conformemente al Regolamento (CE) n. 726/2004[^50].
 
 ###### Art. 23 Riconoscimento di altri certificati esteri
 
 <sup>1</sup> I certificati esteri riconosciuti attestanti l’avvenuta vaccinazione, la guarigione o l’esecuzione di test, che non sono stati emessi da uno Stato membro dell’UE o dell’AELS, figurano nell’allegato 5.
 
-<sup>2</sup> Non appena la Commissione europea riconosce l’equivalenza di uno o più certificati interoperabili di uno Stato o di una regione, il DFI aggiorna di conseguenza l’allegato 5. Tuttavia inserisce nell’allegato 5 soltanto i certificati di Stati e regioni che concedono alla Svizzera la reciprocità.[^62]
+<sup>2</sup> Non appena la Commissione europea riconosce l’equivalenza di uno o più certificati interoperabili di uno Stato o di una regione, il DFI aggiorna di conseguenza l’allegato 5. Tuttavia inserisce nell’allegato 5 soltanto i certificati di Stati e regioni che concedono alla Svizzera la reciprocità.[^51]
 
 <sup>3</sup>
 
-Il DFI può inserirvi i certificati di altri Stati e regioni se sono soddisfatte le seguenti condizioni:[^63]
+Il DFI può inserirvi i certificati di altri Stati e regioni se sono soddisfatte le seguenti condizioni:[^52]
 
 - a. il certificato estero contiene le informazioni di cui all’articolo 12 e all’articolo 14, 17 o 20 in combinato disposto con i pertinenti allegati;
 - b. l’autenticità, l’integrità e la validità delle informazioni di cui alla lettera a possono essere verificate elettronicamente;
 - c. le condizioni per l’emissione dei relativi certificati sono equivalenti a quelle stabilite nella presente ordinanza.
 
-<sup>4</sup> Il DFI cancella dall’elenco i certificati che non soddisfano più le condizioni.[^64]
+<sup>4</sup> Il DFI cancella dall’elenco i certificati che non soddisfano più le condizioni.[^53]
 
 ###### Art. 24 Importanza del riconoscimento
 
@@ -426,14 +393,7 @@ L’UFIT gestisce in un sistema d’informazione i certificati di firma utilizza
 - a. condividere i certificati di firma con i sistemi esteri, in particolare nell’ambito del «certificato digitale COVID dell’UE»;
 - b. metterli a disposizione delle applicazioni per la verifica e la conservazione dei certificati.
 
-<sup>2</sup>
-
-Per i seguenti certificati COVID-19 i certificati di firma utilizzati per la verifica non sono forniti a sistemi esteri:
-
-- a. certificati di vaccinazione COVID-19 di cui all’articolo 15 capoverso 3;
-- a<sup>bis</sup>.[^65] certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b;
-- b. certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3;
-- c. certificati di deroga COVID-19 di cui all’articolo 21*a* capoverso 1.[^66]
+<sup>2</sup> ...[^54]
 
 ###### Art. 26 Sistema per l’emissione di certificati COVID-19
 
@@ -443,18 +403,19 @@ Per i seguenti certificati COVID-19 i certificati di firma utilizzati per la ver
 
 <sup>3</sup> Al fine di individuare e prevenire gli abusi nonché di procedere successivamente a un’eventuale revoca dei certificati, il sistema registra quale emittente ha creato quali certificati e quando.
 
-###### Art. 26a[^67] Sistema per la richiesta di certificati COVID-19 per vaccinazioni somministrate o guarigioni avvenute all’estero
+###### Art. 26a[^55] Sistema per la richiesta di certificati COVID-19 per vaccinazioni somministrate o guarigioni avvenute all’estero
 
 <sup>1</sup> L’UFIT gestisce un sistema che può essere utilizzato per la presentazione delle richieste di cui all’articolo 7 capoverso 1 lettera b nonché per l’elaborazione e il disbrigo di tali richieste da parte degli emittenti.
 
 <sup>2</sup>
 
-Il sistema attribuisce le richieste come segue:
+Il sistema attribuisce le richieste di emissione di un certificato a una persona con domicilio o luogo di attinenza in Svizzera come segue:
 
-- a. richieste di emissione di un certificato a una persona con domicilio o luogo di attinenza in Svizzera: al Cantone di domicilio oppure, nel caso degli Svizzeri all’estero, all’ultimo Cantone di domicilio o, se la persona non è mai stata domiciliata in Svizzera, al Cantone del luogo di attinenza;
-- b. richieste di emissione di un certificato a una persona che non rientra nella lettera a: al Cantone nel quale la persona trascorre o pensa di trascorrere la sua prima notte in Svizzera.
+- a. nel caso di una persona con domicilio in Svizzera, al Cantone di domicilio;
+- b. nel caso degli Svizzeri all’estero, all’ultimo Cantone di domicilio o, se la persona non è mai stata domiciliata in Svizzera, al Cantone del luogo di attinenza;
+- c. in tutti gli altri casi, al Cantone nel quale la persona ha la propria dimora abituale.[^56]
 
-<sup>3</sup> Per l’elaborazione delle richieste di emissione di un certificato a una persona di cui al capoverso 2 lettera b, la Confederazione riscuote anticipatamente dal richiedente un emolumento di 30 franchi. Alla fine di ogni trimestre, versa i proventi di tale emolumento al Cantone. Le richieste per le quali l’emolumento non è stato versato possono essere respinte. Per il resto si applicano le disposizioni dell’ordinanza generale sugli emolumenti dell’8 settembre 2004[^68].
+<sup>3</sup> ...[^57]
 
 <sup>4</sup> Le richieste sono conservate per 30 giorni, unitamente alla documentazione presentata e all’identificativo univoco del certificato, e successivamente cancellate dal sistema.
 
@@ -464,7 +425,7 @@ Il sistema attribuisce le richieste come segue:
 
 <sup>2</sup> L’elenco degli identificativi dei certificati revocati è messo a disposizione delle applicazioni per la verifica e la conservazione dei certificati COVID-19.
 
-###### Art. 28 Applicazione per la conservazione: aspetti generali[^69]
+###### Art. 28 Applicazione per la conservazione: aspetti generali[^58]
 
 <sup>1</sup> L’UFIT mette a disposizione un software che i titolari di certificati COVID-19 possono installare sul proprio cellulare o su un dispositivo analogo e utilizzare per trasmettere in modo sicuro e conservare in forma elettronica i certificati.
 
@@ -476,7 +437,9 @@ Per il software si applicano i seguenti principi:
 - b. il contenuto dei certificati deve essere protetto attraverso misure adeguate da ogni accesso non autorizzato;
 - c. l’UFIT pubblica il codice sorgente e le specifiche tecniche dei software che mette a disposizione.
 
-###### Art. 28a[^70] Applicazione per la conservazione: creazione di certificati contenenti soltanto i dati strettamente necessari
+<sup>3</sup> Il software mostra al titolare a quali categorie di accesso di cui all’allegato 6 numeri 1–3 è conforme il suo certificato.[^59]
+
+###### Art. 28a[^60] Applicazione per la conservazione: creazione di certificati contenenti soltanto i dati strettamente necessari
 
 <sup>1</sup> L’applicazione per la conservazione permette di ricevere un certificato contenente soltanto i dati strettamente necessari utilizzabile in Svizzera.
 
@@ -494,7 +457,7 @@ Il certificato contenente soltanto i dati strettamente necessari comprende le se
 
 ###### Art. 29 Applicazione per la verifica
 
-<sup>1</sup> L’UFIT mette a disposizione uno o più software che possono essere installati su cellulari o dispositivi analoghi e utilizzati per la verifica elettronica dell’autenticità, dell’integrità e della validità dei certificati COVID-19, compresi i certificati contenenti soltanto i dati strettamente necessari, nonché dei certificati esteri riconosciuti.[^71]
+<sup>1</sup> L’UFIT mette a disposizione uno o più software che possono essere installati su cellulari o dispositivi analoghi e utilizzati per la verifica elettronica dell’autenticità, dell’integrità, della validità e della conformità alle categorie di accesso di cui all’allegato 6 dei certificati COVID-19, compresi i certificati contenenti soltanto i dati strettamente necessari, nonché dei certificati esteri riconosciuti.[^61]
 
 <sup>2</sup>
 
@@ -504,16 +467,17 @@ Per i software si applicano i seguenti principi:
 - b. essi verificano i certificati esteri secondo le regole applicabili ai certificati COVID-19;
 - c.
   essi forniscono il risultato della verifica esclusivamente nella forma seguente:
-  - 1. verifica riuscita (sfondo verde) o non riuscita (sfondo rosso) e, se del caso, informazioni sui motivi di una verifica non andata a buon fine,
-  - 2. informazioni secondo l’allegato 1 che permettono di attribuire il certificato COVID-19 al titolare;
+  - 1.[^62] indicazione di verifica riuscita (sfondo verde), non riuscita (sfondo rosso) o non possibile (sfondo arancione) e, se del caso, informazioni sui motivi di una verifica non andata a buon fine,
+  - 2. informazioni secondo l’allegato 1 che permettono di attribuire il certificato COVID-19 al titolare,
+  - 3.[^63] indicazione di conformità del certificato alle categorie di accesso di cui all’allegato 6;
 - d. essi possono verificare l’autenticità, l’integrità e la validità dei certificati COVID-19 senza una connessione Internet al momento della verifica; la verifica della validità presuppone tuttavia l’aggiornamento dell’elenco nel sistema per la comparazione con i certificati revocati, il quale richiede una connessione Internet;
 - e. l’UFIT pubblica il codice sorgente e le specifiche tecniche dei software che mette a disposizione.
 
-<sup>3</sup> Chi riceve un certificato ai fini della verifica non può conservare né il certificato né le informazioni ivi contenute né utilizzarli per uno scopo diverso da quello della verifica. È fatta salva la registrazione della durata di validità del certificato presso le strutture alle quali hanno accesso solo persone che dispongono di un’autorizzazione personale di accesso ripetuto. Le persone interessate devono preliminarmente essere informate adeguatamente sul tipo e sulla portata del trattamento dei dati e acconsentirvi espressamente.[^72]
+<sup>3</sup> Chi riceve un certificato ai fini della verifica non può conservare né il certificato né le informazioni ivi contenute né utilizzarli per uno scopo diverso da quello della verifica. È fatta salva la registrazione della durata di validità del certificato presso le strutture alle quali hanno accesso solo persone che dispongono di un’autorizzazione personale di accesso ripetuto. Le persone interessate devono preliminarmente essere informate adeguatamente sul tipo e sulla portata del trattamento dei dati e acconsentirvi espressamente.[^64]
 
 ###### Art. 30 Accesso ai sistemi per l’emissione di certificati COVID-19 e la comparazione con i certificati COVID-19 revocati
 
-<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^73] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
+<sup>1</sup> La registrazione nel sistema per l’emissione di certificati COVID-19 avviene mediante il sistema centrale di accesso e autorizzazione dell’Amministrazione federale per le applicazioni di rete. Sono applicabili le disposizioni dell’ordinanza del 19 ottobre 2016[^65] sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM).
 
 <sup>2</sup> L’UFIT può collegare ai sistemi IAM della Confederazione, oltre a quelli di cui all’articolo 21 OIAM, altri sistemi IAM esterni a condizione che questi ultimi permettano un’identificazione sicura.
 
@@ -526,7 +490,7 @@ L’UFIT è l’organo federale responsabile degli aspetti legali di protezione 
 - a. dell’attuazione delle misure tecniche e organizzative necessarie per i sistemi che esso gestisce;
 - b. delle applicazioni che esso mette a disposizione.
 
-###### Art. 32 Costi dei sistemi d’informazione e delle applicazioni [^74]
+###### Art. 32 Costi dei sistemi d’informazione e delle applicazioni [^66]
 
 <sup>1</sup> La Confederazione si assume i costi per l’acquisto e la gestione dei sistemi d’informazione nonché per la messa a disposizione delle applicazioni.
 
@@ -534,13 +498,30 @@ L’UFIT è l’organo federale responsabile degli aspetti legali di protezione 
 
 # Sezione 9: Disposizioni finali
 
-###### Art. 33[^75] Aggiornamento degli allegati 1–4
+###### Art. 33[^67] Aggiornamento degli allegati 1–4
 
 Previa consultazione del DFF e del DFAE, il DFI aggiorna gli allegati 1–4 secondo le norme armonizzate a livello internazionale al fine di ottenere l’interoperabilità con i certificati di un numero possibilmente elevato di Stati e regioni e il riconoscimento internazionale dei certificati emessi secondo la presente ordinanza.
 
 ###### Art. 34 Conclusione di trattati internazionali legati allo sviluppo e all’attuazione del «certificato digitale COVID dell’UE»
 
 Il DFI ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati e atti di esecuzione che la Commissione europea adotta ai fini dello sviluppo e dell’attuazione tecnica del «certificato digitale COVID dell’UE».
+
+###### Art. 34a[^68] Disposizione transitoria della modifica del 16 febbraio 2022
+
+<sup>1</sup>
+
+I seguenti certificati mantengono la loro precedente durata di validità:
+
+- a. certificati di vaccinazione COVID-19 di cui all’articolo 15 capoverso 3 nella versione del 3 novembre 2021[^69];
+- b. certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1 lettera b nella versione del 1° febbraio 2022[^70];
+- c. certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^71];
+- d. certificati di deroga COVID-19 di cui all’articolo 21*a* nella versione del <br> 3 novembre 2021[^72].
+
+<sup>2</sup> Per i certificati COVID-19 di cui al capoverso 1, non sono forniti certificati di firma a sistemi esteri secondo l’articolo 25 lettera a; essi contengono l’indicazione relativa alla corrispondente validità limitata.
+
+<sup>3</sup> Le richieste di emissione di un certificato COVID-19 secondo il capoverso 1 presentate secondo il diritto anteriore sono elaborate entro il 21 febbraio 2022 alle ore 00.00. È escluso il rimborso degli emolumenti per le richieste presentate mediante il sistema di cui all’articolo 26*a*.
+
+<sup>4</sup> Le disposizioni delle sezioni 2 e 8, fatti salvi gli articoli 2, 8 e 11, sono applicabili anche ai certificati COVID-19 secondo il capoverso 1.
 
 ###### Art. 35 Entrata in vigore
 
@@ -571,10 +552,6 @@ I certificati COVID-19 in forma leggibile senza mezzi ausiliari devono contenere
 I dati scientifici relativi alla vaccinazione, ai test e alla guarigione dalla COVID-19 continuano a evolvere, anche alla luce delle nuove varianti del virus che destano preoccupazione.
 
 Prima di mettersi in viaggio, verificare le misure sanitarie pubbliche applicabili e le relative restrizioni applicabili nel luogo di destinazione.»
-
-## 4 Indicazione destinata ai certificati la cui validitàè limitata alla Svizzera
-
-«Il presente certificato è valido solo in Svizzera.»
 
 Allegato 2
 
@@ -611,8 +588,8 @@ Allegato 2
   - a.
     l’attestazione del contagio deve basarsi su uno dei seguenti esami:
     - 1. risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV‑2,
-    - 2. risultato positivo di un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^76]</sup>,
-    - 3. risultato positivo di un’analisi per gli anticorpi contro il SARS-CoV-2 secondo l’articolo 16 capoverso 3;
+    - 2. risultato positivo di un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^73]</sup>,
+    - 3. risultato positivo di un’analisi per gli anticorpi contro il <br> SARS-CoV-2;
   - b. Nei casi indicati nella lettera a numeri 1 e 2, tra il prelievo del campione e la vaccinazione devono essere trascorsi almeno 28 giorni.
 - 3.1.3 Le dosi di vaccino sono parimenti equiparate a una vaccinazione di richiamo se sono state somministrate a persone immunosoppresse al di fuori degli schemi di vaccinazione secondo la presente ordinanza al fine di ottenere un’immunizzazione di base efficace.
 - 3.2 Vaccini che prevedono un’unica dose
@@ -691,35 +668,21 @@ La prova ai sensi dell’articolo 13 capoverso 1 lettera d è considerata fornit
 
 Allegato 3
 
-(art. 17, 18 cpv. 1 e 33)
+(art. 17, 18 cpv. 1 e 5 e 33)
 
 # Disposizioni particolari sui certificati di guarigione dalla COVID-19
 
-## 1 Inizio e durata massima della validità
+## 1 Inizio e durata della validità
 
-- 1.1
-  Inizio della validità:
-  - a. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1: l’11° giorno successivo a quello del primo risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2 o di un test rapido per il SARS-CoV-2 per uso professionale;
-  - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: il giorno del prelievo del campione per l’analisi per gli anticorpi contro il SARS-CoV-2.
-- 1.2
-  Durata di validità:
-  - a. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1: 270 giorni calcolati dal giorno del risultato positivo del test di cui al numero 1.1 lettera a;
-  - b. per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3: 90 giorni calcolati dal giorno del prelievo del campione per l’analisi di cui al numero 1.1 lettera b.
+- 1.1 Inizio della validità: l’11° giorno successivo a quello del primo risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2.
+- 1.2 Durata di validità: 270 giorni calcolati dal giorno del risultato positivo del test di cui al numero 1.1.
 
-## 2 Informazioni sulla malattia contratta e sul momento della guarigione
+## 2 Informazioni sulla malattia contratta e sul momento <br>della guarigione
 
-- 2.1
-  Per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 1:
-  - a. malattia contratta («COVID-19»);
-  - b. data del primo risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2 o di un test rapido per il SARS-CoV-2 per uso professionale;
-  - c. inizio della validità del certificato;
-  - d. fine della validità del certificato.
-- 2.2
-  Per i certificati di guarigione dalla COVID-19 di cui all’articolo 16 capoverso 3:
-  - a. malattia per la quale è stata effettuata l’analisi per il rilevamento di anticorpi («COVID-19»);
-  - b. data del prelievo del campione per l’analisi per gli anticorpi contro il SARS-CoV-2;
-  - c. risultato («rilevato»);
-  - d. struttura o istituzione responsabile dell’esecuzione dell’analisi per gli anticorpi.
+- 2.1 Malattia contratta («COVID-19»).
+- 2.2 Data del primo risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2.
+- 2.3 Inizio della validità del certificato.
+- 2.4 Fine della validità del certificato.
 
 Allegato 4
 
@@ -734,7 +697,7 @@ Allegato 4
 -
   La durata è calcolata a partire dal prelievo del campione ed è di:
   - a. 72 ore per il test PCR;
-  - b. 48 ore per il test rapido SARS-CoV-2 per uso professionale;
+  - b. 24 ore per il test rapido SARS-CoV-2 per uso professionale;
   - c. 24 ore per l’analisi immunologica di laboratorio degli antigeni SARS-CoV-2.
 
 ## 3 Informazioni sul test eseguito
@@ -749,22 +712,7 @@ Allegato 4
 
 Allegato 4a
 
-(art. 21*b*e 21*c*)
-
-# Disposizioni particolari sui certificati di deroga COVID-19
-
-## 1 Durata di validità
-
-- [tab] La durata di validità è di 365 giorni.
-
-## 2 Informazioni contenute nei certificati di deroga COVID-19
-
-- a. Inizio della validità
-- b. Servizio responsabile dell’emissione
-
-## 3 Indicazione sul rispetto di misure di protezione alternative
-
-- [tab] «Alle manifestazioni e nelle strutture per le quali vige l’obbligo del certificato, il titolare può essere tenuto a portare una mascherina facciale, conformemente al piano di protezione applicabile.»
+- [tab]
 
 Allegato 5
 
@@ -774,7 +722,7 @@ Allegato 5
 
 ## 1 Certificati riconosciuti emessi da uno Stato membro dell’UE o dell’AELS
 
-- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^77] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
+- 1.1. Sono riconosciuti i certificati di vaccinazione, di guarigione e di test emessi da uno Stato membro dell’UE o dell’AELS secondo il Regolamento (UE) 2021/953[^74] e gli atti giuridici dell’UE adottati sulla base di tale regolamento.
 - 1.2
   I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che:
   - a. ha ottenuto l’autorizzazione dell’Agenzia europea per i medicinali per l’UE;
@@ -820,80 +768,98 @@ Allegato 5
   - – Tunisia
 - 2.4 I certificati di vaccinazione sono riconosciuti soltanto se sono stati emessi per le vaccinazioni con un vaccino che soddisfa i requisiti di cui al numero 1.2.
 
+Allegato 6
+
+(art. 28 cpv. 3 e 29 cpv. 1 e 2 lett. c n. 3)
+
+# Categorie di accesso
+
+- 1. «3G»: accesso alle persone con un certificato di vaccinazione, di guarigione o di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^75].
+- 2. «2G»: accesso alle persone con un certificato di vaccinazione o di guarigione o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^76].
+- 3.
+  «2G+»: accesso alle persone che dispongono:
+  - a. sia di un certificato di vaccinazione o di guarigione, sia di un certificato di test;
+  - b. di un certificato di vaccinazione il cui inizio della durata di validità risale a non più di 120 giorni prima;
+  - c. di un certificato di guarigione il cui inizio della durata di validità risale a non più di 120 giorni prima e che non è stato emesso sulla base di un test per gli anticorpi di cui all’articolo 16 capoverso 3 nella versione del 3 novembre 2021[^77]; oppure
+  - d. di un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^78].
+- 4. «Certificato di test»: accesso alle persone con un certificato di test o con un certificato di deroga di cui all’articolo 1 lettera a numero 4 nella versione del 3 novembre 2021[^79].
+
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
 [^3]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^4]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 10 gen 2022 (RU 2021 653, 813).
+[^4]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Abrogato dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
 [^5]: Introdotta dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
 [^6]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
 [^7]: Nuovo testo giusta l’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 17 gen. 2022 (RU 2021 881).
-[^8]: RS 818.101.24
-[^9]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 3 feb. 2022 (RU 2022 60).
-[^10]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 3 feb. 2022 (RU 2022 60).
-[^11]: Introdotto dal n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
-[^12]: RS 818.101
-[^13]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
-[^14]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
-[^15]: Introdotto dall’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 17 gen. 2022 (RU 2021 881).
-[^16]: RS 818.101
-[^17]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 3 feb. 2022 (RU 2022 60).
-[^18]: Introdotto dal n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
-[^19]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
-[^20]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
-[^21]: Abrogata dal n. I dell’O del 3 nov. 2021, con effetto dal 16 nov. 2021 (RU 2021 653).
-[^22]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^23]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^24]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
-[^25]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
-[^26]: RS 0.818.103
-[^27]: Introdotto dal n. I dell’O del 17 set. 2021 (RU 2021 564). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 16 nov. 2021 (RU 2021 653).
-[^28]: RS 142.20
-[^29]: RS 142.31
-[^30]: RS 142.311
-[^31]: RS 192.121
-[^32]: Introdotto dal n. I dell’O del 17 set. 2021 (RU 2021 564). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^33]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
+[^8]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^9]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^10]: RS 142.20
+[^11]: RS 142.31
+[^12]: RS 142.311
+[^13]: RS 192.121
+[^14]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 3 feb. 2022 (RU 2022 60).
+[^15]: Introdotto dal n. I dell’O del 2 feb. 2022 (RU 2022 60). Abrogato dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
+[^16]: Introdotto dal n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
+[^17]: RS 818.101
+[^18]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
+[^19]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
+[^20]: Introdotto dall’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 17 gen. 2022 (RU 2021 881).
+[^21]: RS 818.101
+[^22]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^23]: Introdotto dal n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
+[^24]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^25]: Abrogata dal n. I dell’O del 3 nov. 2021, con effetto dal 16 nov. 2021 (RU 2021 653).
+[^26]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^27]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
+[^28]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 564).
+[^29]: RS 0.818.103
+[^30]: Introdotto dal n. I dell’O del 17 set. 2021 (RU 2021 564). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 16 nov. 2021 (RU 2021 653).
+[^31]: Introdotto dal n. I dell’O del 17 set. 2021 (RU 2021 564). Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^32]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
+[^33]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
 [^34]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
-[^35]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 3 lug. 2021 (RU 2021 410).
-[^36]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 30 nov. 2021 (RU 2021 653).
-[^37]: RS 818.101.24
+[^35]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Abrogato dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
+[^36]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^37]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
 [^38]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^39]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 3 feb. 2022 (RU 2022 60).
-[^40]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 3 feb. 2022 (RU 2022 60).
-[^41]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
-[^42]: RS 818.101.24
-[^43]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^44]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^45]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^46]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^47]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^48]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^49]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio del 14 giugno 2021 su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione GU L 211 del 15.6.2021, pag. 1.
-[^50]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^51]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^52]: RS 818.101.24
-[^53]: Introdotta dall’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
-[^54]: RS 818.101
-[^55]: Introdotto dal n. I dell’O del 30 giu. 2021 (RU 2021 410). Nuovo testo giusta l’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
-[^56]: Introdotto dal n. IV dell’O del 25 ago. 2021 (RU 2021 507). Nuovo testo giusta il n. III dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 594).
-[^57]: Introdotta dal n. I dell’O del 3 nov. 2021, in vigore dal 10 gen 2022 (RU 2021 653, 813).
-[^58]: RS 811.11
-[^59]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^60]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
-[^61]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
-[^62]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^63]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^64]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
-[^65]: Introdotta dal n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^66]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021, la lett. a il 30 nov. 2021, la lett. c il 10 gen. 2022 (RU 2021 653, 750, 813).
-[^67]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
-[^68]: RS 172.041.1
-[^69]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
-[^70]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
-[^71]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
-[^72]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^73]: RS 172.010.59
-[^74]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
-[^75]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
-[^76]: RS 818.101.24
-[^77]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
+[^39]: Introdotti dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Abrogati dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
+[^40]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione GU L 211 del 15.6.2021, pag. 1.
+[^41]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^42]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
+[^43]: RS 818.101.24
+[^44]: Introdotta dall’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
+[^45]: RS 818.101
+[^46]: Introdotto dal n. I dell’O del 30 giu. 2021 (RU 2021 410). Nuovo testo giusta l’all. n. 3 dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
+[^47]: Introdotto dal n. IV dell’O del 25 ago. 2021 (RU 2021 507). Nuovo testo giusta l’all. n. 2 dell’O del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 96).
+[^48]: Introdotti dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Abrogati dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
+[^49]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^50]: Regolamento (CE) n. 26/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.04.2004, pag. 1; modificato da ultimo dal regolamento (CE) n. 2019/5, GU L 4 del 7.1.2018, pag. 24.
+[^51]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
+[^52]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
+[^53]: Nuovo testo giusta il n. I dell’O del 1° set. 2021, in vigore dal 7 set. 2021 (RU 2021 522).
+[^54]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 653). Abrogato dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
+[^55]: Introdotto dal n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
+[^56]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^57]: Abrogato dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), con effetto dal 17 feb. 2022 (RU 2022 99).
+[^58]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^59]: Introdotto dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^60]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 12 lug. 2021 (RU 2021 410).
+[^61]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^62]: Nuovo testo giusta n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^63]: Introdotto dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^64]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
+[^65]: RS 172.010.59
+[^66]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 592).
+[^67]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022 (Certificati di guarigione dalla COVID-19 per i test antigenici rapidi), in vigore dal 24 gen. 2022 (RU 2022 20).
+[^68]: Introdotto dal n. I dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 (RU 2022 99).
+[^69]: RU 2021 653
+[^70]: RU 2022 20, 56
+[^71]: RU 2021 653
+[^72]: RU 2021 653, 813
+[^73]: RS 818.101.24
+[^74]: Regolamento (UE) 2021/953 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per agevolare la libera circolazione delle persone durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 1.
+[^75]: RU 2021 653, 813
+[^76]: RU 2021 653, 813
+[^77]: RU 2021 653
+[^78]: RU 2021 653, 813
+[^79]: RU 2021 653, 813
