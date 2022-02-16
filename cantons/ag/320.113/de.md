@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2021-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/3025/show_as_json"
+version: "2022-02-17"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/3162/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Si
 
 (SonderV 20-1)
 
-Vom 01.04.2020 (Stand 01.10.2021)
+Vom 01.04.2020 (Stand 17.02.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>4</sup> Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen gilt eine Tagespauschale von Fr. 913.–.
+<sup>4</sup> … \*
 
 <sup>5</sup> … \*
 
@@ -252,6 +252,7 @@ Trivigno
 | 29.09.2021 | 01.10.2021 | § 12a | aufgehoben | 2021/11-01 |
 | 29.09.2021 | 01.10.2021 | § 17 | aufgehoben | 2021/11-01 |
 | 29.09.2021 | 01.10.2021 | § 19 Abs. 10 | eingefügt | 2021/11-01 |
+| 16.02.2022 | 17.02.2022 | § 4a Abs. 4 | aufgehoben | 2022/05-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -271,6 +272,7 @@ Trivigno
 | § 4a Abs. 1 | 29.09.2021 | 01.10.2021 | aufgehoben | 2021/11-01 |
 | § 4a Abs. 2 | 29.09.2021 | 01.10.2021 | aufgehoben | 2021/11-01 |
 | § 4a Abs. 3 | 29.09.2021 | 01.10.2021 | aufgehoben | 2021/11-01 |
+| § 4a Abs. 4 | 16.02.2022 | 17.02.2022 | aufgehoben | 2022/05-07 |
 | § 4a Abs. 5 | 29.09.2021 | 01.10.2021 | aufgehoben | 2021/11-01 |
 | § 5 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | Titel 4<sup>bis</sup> | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
