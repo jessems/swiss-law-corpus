@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.114"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-02-12"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.114/versions/3153/show_as_json"
+version: "2022-02-17"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.114/versions/3161/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33662"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über zusätzliche Massnahmen des Kantons Aargau zur Bekämpfung d
 
 (Covid-19-V AG)
 
-Vom 01.12.2021 (Stand 12.02.2022)
+Vom 01.12.2021 (Stand 17.02.2022)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -45,18 +45,18 @@ beschliesst:
 
 ###### § 3 Spitäler und Kliniken, Pflegeheime, Betreuungseinrichtungen: Besucherinnen und Besucher
 
-<sup>1</sup> Der Zugang zu Innenräumen von Spitälern und Kliniken, Pflegeheimen sowie Betreuungseinrichtungen darf Besucherinnen und Besuchern ab 16 Jahren nur gewährt werden, wenn sie ein Covid-19-Zertifikat gemäss Art. 3 Covid-19-Verordnung besondere Lage oder eine vergleichbare Bescheinigung vorweisen.
+<sup>1</sup> … \*
 
-<sup>2</sup> In Fällen zeitlicher Dringlichkeit wie anlässlich des Besuchs bei Sterbenden darf Besucherinnen und Besuchern ab 16 Jahren ohne Covid-19-Zertifikat beziehungsweise ohne vergleichbare Bescheinigung der Zugang gewährt werden.
+<sup>2</sup> … \*
 
-<sup>3</sup> Besucherinnen und Besucher müssen in den Innenräumen von Betrieben und Einrichtungen gemäss Absatz 1 eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht:
+<sup>3</sup> Besucherinnen und Besucher müssen in den Innenräumen von Spitälern und Kliniken, Pflegeheimen sowie Betreuungseinrichtungen eine Gesichtsmaske tragen. Die Maskentragpflicht gilt nicht: \*
 
 - a) für Kinder vor ihrem 12. Geburtstag;
 - b) für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können; für den Nachweis medizinischer Gründe ist ein Attest einer Fachperson erforderlich, die nach dem Medizinalberufegesetz vom 23. Juni 2006[^5] oder dem Psychologieberufegesetz vom 18. März 2011[^6] zur Berufsausübung in eigener fachlicher Verantwortung befugt ist.
 
 ###### § 3a \* Spitäler und Kliniken, Pflegeheime, Betreuungseinrichtungen: Wichtige Dienstleistungen
 
-<sup>1</sup> Bei wichtigen Einsätzen oder in Fällen zeitlicher Dringlichkeit darf Personen, die für die Institution unabdingbare Dienstleistungen erbringen, der Zugang ohne Covid-19-Zertifikat beziehungsweise ohne vergleichbare Bescheinigungen gewährt werden.
+<sup>1</sup> … \*
 
 ###### § 4 Spitäler und Kliniken, stationäre Pflegeeinrichtungen, Leistungserbringer der Hilfe und Pflege zu Hause, Betreuungseinrichtungen: Mitarbeitende; Patientinnen und Patienten; Bewohnerinnen und Bewohner \*
 
@@ -65,6 +65,12 @@ beschliesst:
 <sup>1<sup>bis</sup></sup> Stationären Einrichtungen wird empfohlen, Patientinnen und Patienten sowie Bewohnerinnen und Bewohner ebenfalls regelmässig auf eine Covid-19-Infektion zu testen, sofern die letzte Impfung oder die Genesung länger als vier Monate zurückliegt. \*
 
 <sup>2</sup> … \*
+
+<sup>2<sup>bis</sup></sup> Mitarbeitende von Einrichtungen und Organisationen gemäss Absatz 1 müssen eine Gesichtsmaske tragen, sofern sie nicht gemäss § 3 Abs. 3 lit. b von der Maskentragpflicht befreit sind. \*
+
+###### § 4a \* Rekonvaleszenzpauschale für Rehabilitationskliniken
+
+<sup>1</sup> Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen gilt rückwirkend per 1. Januar 2022 eine Tagespauschale von Fr. 951.–.
 
 ###### § 5 Restaurations-, Bar- und Clubbetriebe sowie Diskotheken und Tanzlokale
 
@@ -92,7 +98,7 @@ beschliesst:
 
 <sup>3<sup>bis</sup></sup> … \*
 
-<sup>4</sup> Wer eine Veranstaltung, eine Fach- oder Publikumsmesse mit mehr als 300 Personen, seien es Besucherinnen und Besucher oder Teilnehmende, durchführen will, muss diese vor Durchführung der zuständigen kantonalen Behörde melden.
+<sup>4</sup> … \*
 
 ###### § 8 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
@@ -206,6 +212,13 @@ Filippi
 | 07.02.2022 | 12.02.2022 | § 2 Abs. 3 | aufgehoben | 2022/04-01 |
 | 07.02.2022 | 12.02.2022 | § 2 Abs. 4 | aufgehoben | 2022/04-01 |
 | 07.02.2022 | 12.02.2022 | § 8a Abs. 3 | aufgehoben | 2022/04-01 |
+| 16.02.2022 | 17.02.2022 | § 3 Abs. 1 | aufgehoben | 2022/05-07 |
+| 16.02.2022 | 17.02.2022 | § 3 Abs. 2 | aufgehoben | 2022/05-07 |
+| 16.02.2022 | 17.02.2022 | § 3 Abs. 3 | geändert | 2022/05-07 |
+| 16.02.2022 | 17.02.2022 | § 3a Abs. 1 | aufgehoben | 2022/05-07 |
+| 16.02.2022 | 17.02.2022 | § 4 Abs. 2<sup>bis</sup> | eingefügt | 2022/05-07 |
+| 16.02.2022 | 17.02.2022 | § 4a | eingefügt | 2022/05-07 |
+| 16.02.2022 | 17.02.2022 | § 7 Abs. 4 | aufgehoben | 2022/05-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -225,12 +238,18 @@ Filippi
 | § 2 Abs. 4 | 07.02.2022 | 12.02.2022 | aufgehoben | 2022/04-01 |
 | § 2a | 10.12.2021 | 14.12.2021 | eingefügt | 2021/17-01 |
 | § 2a Abs. 1 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
+| § 3 Abs. 1 | 16.02.2022 | 17.02.2022 | aufgehoben | 2022/05-07 |
+| § 3 Abs. 2 | 16.02.2022 | 17.02.2022 | aufgehoben | 2022/05-07 |
+| § 3 Abs. 3 | 16.02.2022 | 17.02.2022 | geändert | 2022/05-07 |
 | § 3a | 22.12.2021 | 24.12.2021 | eingefügt | 2021/19-01 |
+| § 3a Abs. 1 | 16.02.2022 | 17.02.2022 | aufgehoben | 2022/05-07 |
 | § 4 | 04.01.2022 | 10.01.2022 | Titel geändert | 2022/02-02 |
 | § 4 Abs. 1 | 04.01.2022 | 10.01.2022 | geändert | 2022/02-02 |
 | § 4 Abs. 1 | 26.01.2022 | 28.01.2022 | geändert | 2022/03-01 |
 | § 4 Abs. 1<sup>bis</sup> | 04.01.2022 | 10.01.2022 | eingefügt | 2022/02-02 |
 | § 4 Abs. 2 | 08.12.2021 | 11.12.2021 | aufgehoben | 2021/16-01 |
+| § 4 Abs. 2<sup>bis</sup> | 16.02.2022 | 17.02.2022 | eingefügt | 2022/05-07 |
+| § 4a | 16.02.2022 | 17.02.2022 | eingefügt | 2022/05-07 |
 | § 5 Abs. 1 | 08.12.2021 | 11.12.2021 | aufgehoben | 2021/16-01 |
 | § 5 Abs. 2 | 22.12.2021 | 24.12.2021 | geändert | 2021/19-01 |
 | § 5 Abs. 2 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
@@ -251,6 +270,7 @@ Filippi
 | § 7 Abs. 3 | 26.01.2022 | 28.01.2022 | aufgehoben | 2022/03-01 |
 | § 7 Abs. 3<sup>bis</sup> | 08.12.2021 | 11.12.2021 | eingefügt | 2021/16-01 |
 | § 7 Abs. 3<sup>bis</sup> | 22.12.2021 | 24.12.2021 | aufgehoben | 2021/19-01 |
+| § 7 Abs. 4 | 16.02.2022 | 17.02.2022 | aufgehoben | 2022/05-07 |
 | § 8 Abs. 1 | 08.12.2021 | 11.12.2021 | geändert | 2021/16-01 |
 | § 8 Abs. 1 | 22.12.2021 | 24.12.2021 | aufgehoben | 2021/19-01 |
 | § 8a | 04.01.2022 | 10.01.2022 | eingefügt | 2022/02-02 |
