@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211394/de"
+version: "2022-02-18"
+source: "https://www.lexfind.ch/tolv/213810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 1. Januar 2022)
+Vom 15. April 2020 (Stand 18. Februar 2022)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung, Art. 6 Abs. 1 der Verordnung über
@@ -117,8 +117,7 @@ Rahmen der Liquiditätsplanung angerechnet, wobei gesamthaft die Höchstgrenzen
 gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden
 dürfen. *
 3 Gesuche sind bis spätestens 30. September 2021 über das elektronische Behördenportal einzureichen. *
-3bis
-Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
+3bis Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
 im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der
 Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. Bereits
 gewährte nicht rückzahlbare Beiträge gemäss den §§ 7b–7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung nicht überschritten werden dürfen. *
@@ -229,7 +228,8 @@ oder Fremdkapitalgeber auf ihre Forderungen verzichten. *
 5…*
 6 Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
 7 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a–7c werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19Härtefallverordnung nicht überschritten werden dürfen. *
-8 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7d erhalten haben,
+8
+Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7d erhalten haben,
 können einen nicht rückzahlbaren Beitrag gemäss den §§ 7b und 7c sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die Voraussetzungen erfüllen.
 Die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen
 nicht überschritten werden. *
@@ -290,8 +290,9 @@ mit einem Jahresumsatz über 5 Millionen Franken, die bereits Beiträge gemäss
 mit einem branchenüblichen Anteil an den Fixkosten samt Abschreibungen.
 Die Höchstgrenzen gemäss Art. 8c Covid-19-Härtefallverordnung gelten nicht.
 Der ausbezahlte Anteil ist für alle Unternehmen gleich hoch und richtet sich
-nach den verfügbaren Mitteln der Bundesratsreserve. Gesuche sind bis 28. Februar 2022 über das elektronische Behördenportal einzureichen. Die Unternehmen müssen den Umsatzrückgang in den Monaten Juli bis Dezember 2021
-nachweisen.
+nach den verfügbaren Mitteln der Bundesratsreserve. Gesuche sind bis 15. April
+2022 über das elektronische Behördenportal einzureichen. Die Unternehmen
+müssen den Umsatzrückgang in den Monaten Juli bis Dezember 2021 nachweisen.
 § 7j *
 
 Umsatzrückgänge in den Monaten Juli bis Dezember 2021 für Unternehmen mit einem Jahresumsatz unter 5 Millionen Franken
@@ -301,18 +302,17 @@ nicht rückzahlbare Beiträge ausgerichtet.
 2021, multipliziert mit einem branchenüblichen Anteil an den Fixkosten samt Abschreibungen. Bei der Berechnung werden 90 % des Umsatzrückgangs berücksichtigt.
 Es werden Beiträge ab 500 Franken ausbezahlt.
 3 Es gelten die Höchstgrenzen gemäss den Art. 8a und 8d Covid-19-Härtefallverordnung. Bereits erhaltene Beiträge werden angerechnet.
-4
-Gesuche sind bis 28. Februar 2022 über das elektronische Behördenportal einzureichen. Die Unternehmen müssen den Umsatzrückgang in den Monaten Juli bis Dezember 2021 nachweisen.
+4 Gesuche sind bis 15. April 2022 über das elektronische Behördenportal einzureichen. Die Unternehmen müssen den Umsatzrückgang in den Monaten Juli bis Dezember 2021 nachweisen. *
 5 Unternehmen, die bereits Beiträge gemäss den §§ 7a bis 7d erhalten haben, müssen
 nur noch die zusätzlich notwendigen Nachweise zur Belegung des Umsatzrückgangs
 in den Monaten Juli bis Dezember 2021 einreichen.
 6 Unternehmen mit einem Umsatzrückgang im Jahr 2020 im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 von über 40 %, die bisher keine
-Härtefallmassnahme erhalten haben, können bis 28. Februar 2022 ein Gesuch um Härtefallmassnahmen gemäss § 7d einreichen. Bei Umsatzrückgängen in den Monaten
+Härtefallmassnahme erhalten haben, können bis 15. April 2022 ein Gesuch um Härtefallmassnahmen gemäss § 7d einreichen. Bei Umsatzrückgängen in den Monaten
 Januar 2021 bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz einer späteren Periode von
 12 Monaten verwenden. Ausgenommen sind Unternehmen, deren Gesuch gemäss
 § 7d abgelehnt wurde. Bei einer Gutheissung werden dabei sowohl die Ansprüche für
 den nachgewiesenen Umsatzrückgang bis Juni 2021 als auch für die Monate Juli bis
-Dezember 2021 geprüft.
+Dezember 2021 geprüft. *
 
 9
 
@@ -1137,6 +1137,9 @@ Beschluss
 22.12.2021
 22.12.2021
 22.12.2021
+16.02.2022
+16.02.2022
+16.02.2022
 
 16
 
@@ -1150,6 +1153,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+18.02.2022
+18.02.2022
+18.02.2022
 
 Element
 § 7h
@@ -1161,6 +1167,9 @@ Element
 § 7i Abs. 1, lit. d)
 § 7j
 § 13d
+§ 7i Abs. 1, lit. d)
+§ 7j Abs. 4
+§ 7j Abs. 6
 
 Änderung
 eingefügt
@@ -1172,6 +1181,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2021/08-02
@@ -1183,6 +1195,9 @@ AGS Fundstelle
 2021/19-02
 2021/19-02
 2021/19-02
+2022/05-08
+2022/05-08
+2022/05-08
 
 961.212
 Änderungstabelle - Nach Paragraph
@@ -1558,7 +1573,10 @@ Element
 § 7i
 § 7i Abs. 1, lit. c)
 § 7i Abs. 1, lit. d)
+§ 7i Abs. 1, lit. d)
 § 7j
+§ 7j Abs. 4
+§ 7j Abs. 6
 § 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1
@@ -1584,9 +1602,6 @@ Titel 3.
 Titel 3bis.
 Titel 3bis.
 § 13a
-§ 13a
-Titel 3ter.
-§ 13b
 
 18
 
@@ -1629,7 +1644,10 @@ Beschluss
 27.10.2021
 22.12.2021
 22.12.2021
+16.02.2022
 22.12.2021
+16.02.2022
+16.02.2022
 16.12.2020
 20.01.2021
 24.03.2021
@@ -1655,9 +1673,6 @@ Beschluss
 06.05.2020
 16.12.2020
 06.05.2020
-16.12.2020
-17.06.2020
-17.06.2020
 
 Inkrafttreten
 01.04.2021
@@ -1698,7 +1713,10 @@ Inkrafttreten
 01.11.2021
 01.01.2022
 01.01.2022
+18.02.2022
 01.01.2022
+18.02.2022
+18.02.2022
 01.12.2020
 14.01.2021
 01.04.2021
@@ -1724,9 +1742,6 @@ Inkrafttreten
 11.05.2020
 01.12.2020
 11.05.2020
-01.12.2020
-22.06.2020
-22.06.2020
 
 Änderung
 geändert
@@ -1767,7 +1782,10 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1793,9 +1811,6 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-eingefügt
-eingefügt
 
 AGS Fundstelle
 AGS 2021/03-01
@@ -1836,7 +1851,10 @@ AGS 2021/03-01
 2021/13-01
 2021/19-02
 2021/19-02
+2022/05-08
 2021/19-02
+2022/05-08
+2022/05-08
 2020/15-26
 AGS 2021/01-01
 AGS 2021/03-01
@@ -1862,12 +1880,12 @@ AGS 2021/03-01
 2020/7-01
 2020/15-26
 2020/7-01
-2020/15-26
-2020/9-14
-2020/9-14
 
 961.212
 Element
+§ 13a
+Titel 3ter.
+§ 13b
 Titel 3quater.
 § 13c
 Titel 3quinquies.
@@ -1880,6 +1898,9 @@ Anhang 01
 
 Beschluss
 16.12.2020
+17.06.2020
+17.06.2020
+16.12.2020
 16.12.2020
 16.12.2020
 16.12.2020
@@ -1891,6 +1912,9 @@ Beschluss
 
 Inkrafttreten
 01.12.2020
+22.06.2020
+22.06.2020
+01.12.2020
 01.12.2020
 01.12.2020
 01.12.2020
@@ -1901,6 +1925,9 @@ Inkrafttreten
 01.12.2020
 
 Änderung
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1912,6 +1939,9 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2020/15-26
+2020/9-14
+2020/9-14
 2020/15-26
 2020/15-26
 2020/15-26
