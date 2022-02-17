@@ -3,18 +3,16 @@ jurisdiction: "TI"
 number: "101.000"
 title: "Costituzione della Repubblica e Cantone Ticino"
 lang: "it"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208981/it"
+version: "2022-02-18"
+source: "https://www.lexfind.ch/tolv/213845/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20038"
 format: "pdf"
 ---
 
 101.000
-
 Costituzione
 della Repubblica e Cantone Ticino
 (del 14 dicembre 1997)
-
 PREAMBOLO
 Il popolo ticinese
 allo scopo di garantire la convivenza pacifica nel rispetto della dignità umana, delle libertà
@@ -54,26 +52,25 @@ sociali di chi vive sul suo territorio e nel pieno rispetto del criterio di reci
 2Gli interessi comuni sono perseguiti con la partecipazione di tutti.
 3Il Cantone promuove le pari opportunità per i cittadini.2
 4Lo Stato persegue i suoi scopi nel rispetto del principio della sussidiarietà.3
-
-Modifica dell’art. 4 cpv. 1 approvata con votazione popolare del 25.9.2016: voti favorevoli 56’416, voti
-contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
-2 Modifica dell’art. 4 cpv. 3 approvata con votazione popolare del 5.6.2011: voti favorevoli 40'027, voti
-contrari 13'386, in vigore dal 28.6.2011 - BU 2011, 345.
-3 Introduzione dell’art. 4 cpv. 4 approvata con votazione popolare del 9.2.2020: voti favorevoli 41’284, voti
-contrari 36’546, in vigore dal 28.2.2020 - BU 2020, 63.
-1
-
-1
-
-101.000
 Capitale
 Art. 5
 Stato.
 
 La capitale del Cantone è Bellinzona ove hanno sede il Gran Consiglio e il Consiglio di
 TITOLO II
-Diritti fondamentali e doveri
 
+Modifica dell’art. 4 cpv. 1 approvata con votazione popolare del 25.9.2016: voti favorevoli 56'416, voti
+contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
+2 Modifica dell’art. 4 cpv. 3 approvata con votazione popolare del 5.6.2011: voti favorevoli 40'027, voti
+contrari 13'386, in vigore dal 28.6.2011 - BU 2011, 345.
+3 Introduzione dell’art. 4 cpv. 4 approvata con votazione popolare del 9.2.2020: voti favorevoli 41'284, voti
+contrari 36'546, in vigore dal 28.2.2020 - BU 2020, 63.
+1
+
+1
+
+101.000
+Diritti fondamentali e doveri
 Tutela della dignità umana
 1Il diritto alla vita è inerente alla persona umana e dev’essere protetto.
 Art. 6
@@ -125,13 +122,6 @@ Art. 9a4 1Nessuno può dissimulare o nascondere il proprio viso nelle vie pubbli
 aperti al pubblico (ad eccezione dei luoghi di culto) o destinati ad offrire un servizio pubblico.
 2Nessuno può obbligare una persona a dissimulare il viso in ragione del suo sesso.
 3Le eccezioni al primo capoverso e le sanzioni sono stabilite dalla legge.
-
-4 Introduzione dell’art. 9a con votazione popolare del 22.9.2013: voti favorevoli 63’494, voti contrari 32’777,
-in vigore dal 1.7.2016 - BU 2016, 193.
-
-2
-
-101.000
 Protezione giuridica
 1Nessuno può essere sottratto al giudice stabilito dalla legge. I tribunali d’eccezione sono
 Art. 10
@@ -139,8 +129,17 @@ vietati.
 2Ognuno può agire in giudizio a tutela dei propri diritti; il diritto alla difesa è inviolabile.
 3Ognuno ha il diritto all’assistenza giudiziaria, gratuita per i meno abbienti, e di ottenere una
 decisione entro un termine ragionevole.
+Introduzione dell’art. 9a con votazione popolare del 22.9.2013: voti favorevoli 63'494, voti contrari 32'777,
+in vigore dal 1.7.2016 - BU 2016, 193.
+
+4
+
+2
+
+101.000
 4II Cantone risponde del danno materiale e morale derivante dall’ingiusta privazione della libertà
 personale.
+
 Cittadinanza
 1La cittadinanza comunale e quella cantonale sono conferite alle condizioni e nei modi
 Art. 11
@@ -187,24 +186,26 @@ sostituzione della manodopera indigena con quella straniera (effetto di sostituz
 debba accettare sensibili riduzioni di salario a causa dell’afflusso indiscriminato della
 manodopera estera (dumping salariale);
 k) sia promossa una sana complementarietà professionale tra lavoratori svizzeri e stranieri;
-Modifica dell’art. 13 cpv. 3 approvata con votazione popolare del 14.6.2015: voti favorevoli 50’419, voti
+l)
+ogni persona bisognosa di aiuto per ragioni di età, di infermità, di malattia o di handicap possa
+ricevere le cure necessarie e disporre di un sufficiente sostegno;
+m) l’ambiente naturale sia protetto dagli effetti nocivi e pregiudizievoli e preservato per le
+generazioni future.
+
+Modifica dell’art. 13 cpv. 3 approvata con votazione popolare del 14.6.2015: voti favorevoli 50'419, voti
 contrari 41'775, in vigore dal 1.9.2015 - BU 2015, 447.
-6 Modifica dell’art. 14 cpv. 1 approvata con votazione popolare del 25.9.2016: voti favorevoli 56’416, voti
+6 Modifica dell’art. 14 cpv. 1 approvata con votazione popolare del 25.9.2016: voti favorevoli 56'416, voti
 contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
-7 Modifica dell’art. 14 lett. a approvata con votazione popolare del 14.6.2015: voti favorevoli 50’419, voti
-contrari 41’775, in vigore dal 1.9.2015 - BU 2015, 447.
+7 Modifica dell’art. 14 lett. a approvata con votazione popolare del 14.6.2015: voti favorevoli 50'419, voti
+contrari 41'775, in vigore dal 1.9.2015 - BU 2015, 447.
 5
 
 3
 
 101.000
-l)
+n)
 
-ogni persona bisognosa di aiuto per ragioni di età, di infermità, di malattia o di handicap possa
-ricevere le cure necessarie e disporre di un sufficiente sostegno;
-m) l’ambiente naturale sia protetto dagli effetti nocivi e pregiudizievoli e preservato per le
-generazioni future;
-n) sia rispettato il principio della sovranità alimentare in quanto ad accessibilità agli alimenti per
+sia rispettato il principio della sovranità alimentare in quanto ad accessibilità agli alimenti per
 una dieta variata, alla destinazione d’uso sostenibile del territorio e al diritto dei cittadini di poter
 decidere del proprio sistema alimentare e produttivo.8
 2Il Cantone facilita l’informazione e ne assicura il pluralismo e promuove l’espressione artistica e la
@@ -251,7 +252,11 @@ interesse con statuto approvato dai Comuni e dal Consiglio di Stato.
 Fusione e divisione di Comuni
 Art. 2010 1I Comuni non possono fondersi con altri Comuni o dividersi senza il consenso dei loro
 cittadini e l’approvazione del Gran Consiglio.
-Modifica dell’art. 14 cpv.1 lett. n approvata con votazione cantonale del 13.6.2021: voti favorevoli 61'766,
+2Il Cantone favorisce la fusione dei Comuni.
+3Il Gran Consiglio può decidere la fusione e la separazione di Comuni, alle condizioni previste dalla
+legge.
+
+Modifica dell’art. 14 cpv. 1 lett. n approvata con votazione popolare del 13.6.2021: voti favorevoli 61'766,
 voti contrari 37'630, in vigore dal 1.10.2021 - BU 2021, 253.
 9 Modifica dell’art. 15 cpv. 3 approvata con votazione popolare del 24.9.2017: voti favorevoli 63'991, voti
 contrari 25'959, in vigore dal 1.11.2017 - BU 2017, 341.
@@ -262,10 +267,6 @@ voti contrari 18'688, in vigore dal 4.11.2005 - BU 2005, 363.
 4
 
 101.000
-2Il Cantone favorisce la fusione dei Comuni.
-3Il Gran Consiglio può decidere la fusione e la separazione di Comuni, alle condizioni previste dalla
-
-legge.
 4Le rettifiche di confine e le cessioni di territorio di piccola entità sono convenute direttamente dai
 
 Comuni fatta salva la ratifica del Consiglio di Stato.
@@ -295,8 +296,7 @@ Art. 25
 
 Il Cantone riconosce la funzione pubblica dei partiti politici e ne favorisce l’attività.
 
-Sindacati e organizzazioni economiche
-e professionali
+Sindacati e organizzazioni economiche e professionali
 Art. 26
 Il Cantone riconosce la funzione sociale dei sindacati e delle organizzazioni economiche
 e professionali e ne favorisce l’attività.
@@ -321,6 +321,7 @@ Art. 29
 3I motivi di esclusione sono stabiliti dalla legge.
 4La legge stabilisce entro quali termini l’eletto non domiciliato nel Cantone deve prendervi domicilio.
 4. ineleggibilità e destituzione
+
 11 Modifica dell’art. 28 cpv. 2 approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti
 contrari 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
 
@@ -350,22 +351,19 @@ Informazione e agevolazione del voto
 1Le autorità provvedono ad informare i cittadini sugli oggetti in votazione.
 Art. 34
 2L’esercizio del diritto di voto deve essere agevolato.
-TITOLO VBIS15
+TITOLO Vbis15
 Regime finanziario
 Principi generali
-1La gestione finanziaria dello Stato è retta dai principi della legalità, della parsimonia
-Art. 34bis16
-e dell’economicità; le finanze devono essere equilibrate a medio termine, tenuto conto
-dell’evoluzione economica.
+Art. 34bis16 1La gestione finanziaria dello Stato è retta dai principi della legalità, della parsimonia e
+dell’economicità; le finanze devono essere equilibrate a medio termine, tenuto conto dell’evoluzione
+economica.
 2Prima di assumere un nuovo compito, il Cantone ne esamina la sopportabilità finanziaria e le
 modalità di finanziamento.
 3Ogni compito deve essere valutato periodicamente al fine di verificare se è ancora necessario e
 utile e se il carico finanziario che comporta è sopportabile.
-Freno ai disavanzi:
-principi e misure di riequilibrio finanziario
-1Di principio, il preventivo e il consuntivo di gestione corrente devono essere
-Art. 34ter17
-presentati in equilibrio.
+Freno ai disavanzi: principi e misure di riequilibrio finanziario
+Art. 34ter17 1Di principio, il preventivo e il consuntivo di gestione corrente devono essere presentati
+in equilibrio.
 2Tenuto conto della situazione economica e di eventuali bisogni finanziari eccezionali, possono
 essere preventivati dei disavanzi entro i limiti definiti dalla legge.
 3I limiti definiti dalla legge vanno rispettati attraverso misure di contenimento della spesa, di aumento
@@ -373,31 +371,32 @@ dei ricavi o di adeguamento del coefficiente d’imposta cantonale.
 4Eventuali disavanzi del conto di gestione corrente a consuntivo sono compensati con avanzi
 precedentemente realizzati; se ciò non è possibile devono essere recuperati nei termini indicati dalla
 legge.
-
+5Il Cantone adotta tempestivamente le misure necessarie a garantire il rispetto del principio
+dell’equilibrio finanziario.
 Introduzione dell’art. 29a approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114, voti
 contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
-13 Modifica della nota marginale approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114,
-voti contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
-14 Modifica dell’art. 30 approvata con votazione popolare del 10.2.2019: voti favorevoli 50’231, voti contrari
-16’140; in vigore dal 15.3.2019 - BU 2019, 88.
-15 Introduzione del titolo approvata con votazione popolare del 18.5.2014: voti favorevoli 59’292, voti
-contrari 48'373, in vigore dal 1.7.2014 - BU 2014, 309.
-16 Introduzione degli art. 34bis e 34ter approvati con votazione popolare del 18.5.2014: voti favorevoli
-59’292, voti contrari 48'373, in vigore dal 1.7.2014 - BU 2014, 309.
-17 Introduzione degli art. 34bis e 34ter approvati con votazione popolare del 18.5.2014: voti favorevoli
-59’292, voti contrari 48'373, in vigore dal 1.7.2014 - BU 2014, 309.
+13 Modifica della nota marginale approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114, voti
+contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
+14 Modifica dell’art. 30 approvata con votazione popolare del 10.2.2019: voti favorevoli 50'231, voti contrari
+16'140; in vigore dal 15.3.2019 - BU 2019, 88.
+15 Introduzione del titolo approvata con votazione popolare del 18.5.2014: voti favorevoli 59'292, voti contrari
+48'373, in vigore dal 1.7.2014 - BU 2014, 309.
+16 Introduzione degli art. 34bis e 34ter approvati con votazione popolare del 18.5.2014: voti favorevoli 59'292,
+voti contrari 48'373, in vigore dal 1.7.2014 - BU 2014, 309.
+17 Introduzione degli art. 34bis e 34ter approvati con votazione popolare del 18.5.2014: voti favorevoli 59'292,
+voti contrari 48'373, in vigore dal 1.7.2014 - BU 2014, 309.
 12
 
 6
 
 101.000
-5Il Cantone adotta tempestivamente le misure necessarie a garantire il rispetto del principio
-dell’equilibrio finanziario.
-6Per decidere l’aumento del coefficiente d’imposta cantonale è necessaria la maggioranza
-qualificata di almeno 2/3 dei votanti in Gran Consiglio.
+6Per
 
+decidere l’aumento del coefficiente d’imposta cantonale è necessaria la maggioranza
+qualificata di almeno 2/3 dei votanti in Gran Consiglio.
 TITOLO VI
 Elezioni, iniziativa popolare, referendum e revoca18
+
 Elezioni popolari
 1Sono eletti dal popolo in un unico circondario costituito dall’intero Cantone:
 Art. 35
@@ -441,27 +440,28 @@ Se il numero di firme è raggiunto, il Gran Consiglio esamina preliminarmente la
 della domanda di iniziativa, verificandone la conformità al diritto superiore, l’unità della forma e della
 materia e l’attuabilità entro un anno dalla pubblicazione nel Foglio ufficiale del risultato della
 domanda.
-
-Modifica del sottotitolo approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti
-contrari 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
+3. forma della domanda
+1La domanda di iniziativa popolare può essere presentata in forma elaborata o generica.
+Art. 39
+Modifica del sottotitolo approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti contrari
+33'772, in vigore dal 4.2.2011 - BU 2011, 93.
 19 Modifica dell’art. 35 cpv. 2 approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114, voti
 contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
-20 Modifica dell’art. 36 cpv. 1 lett. h) approvata con votazione popolare del 25.9.2005: voti favorevoli
-59'745, voti contrari 14'775, in vigore dal 4.11.2005 - BU 2005, 363.
+20 Modifica dell’art. 36 cpv. 1 lett. h) approvata con votazione popolare del 25.9.2005: voti favorevoli 59'745,
+voti contrari 14'775, in vigore dal 4.11.2005 - BU 2005, 363.
 21 Modifica dell’art. 37 cpv. 3 approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti
-contrari 14’030; in vigore dal 15.3.2019 - BU 2019, 86.
+contrari 14'030; in vigore dal 15.3.2019 - BU 2019, 86.
 18
 
 7
 
 101.000
-3. forma della domanda
-1La domanda di iniziativa popolare può essere presentata in forma elaborata o generica.
-Art. 39
 2Nel secondo caso, il Gran Consiglio è tenuto a elaborare il progetto nel senso della domanda.22
 2bisIn entrambi i casi, se la domanda non è accolta dal Gran Consiglio, il progetto viene sottoposto
+
 al voto popolare.23
 3Il Gran Consiglio può sottoporre contemporaneamente un controprogetto sulla stessa materia. In
+
 ogni caso l’iniziativa può essere ritirata.
 4. procedura per il voto
 Art. 40
@@ -483,6 +483,12 @@ a) le leggi e i decreti legislativi di carattere obbligatorio generale;
 b) gli atti che comportano una spesa unica superiore a fr. 1’000’000.– o una spesa annua
 superiore a fr. 250’000.– per almeno quattro anni;
 c) gli atti di adesione a una convenzione di diritto pubblico di carattere legislativo.
+Referendum finanziario obbligatorio
+Art. 42a25 1Immediatamente dopo il voto finale su un atto comportante una spesa unica superiore
+a fr. 30’000’000.- o una spesa annua superiore a fr. 6’000’000.- per almeno quattro anni, il Gran
+Consiglio, con un terzo favorevole dei presenti e con un minimo di 25 deputati, vota la referendabilità
+obbligatoria della spesa.
+2La legge ne disciplina le modalità.
 Clausola d’urgenza
 1Le leggi e i decreti legislativi di carattere obbligatorio generale, giudicati di natura
 Art. 43
@@ -499,29 +505,30 @@ trascorsi tre anni dall’elezione integrale.
 3La raccolta delle firme deve avvenire entro sessanta giorni dalla data di pubblicazione sul Foglio
 ufficiale della domanda di revoca.
 Revoca del Municipio
-Art. 44a25 1I cittadini del Comune aventi diritto di voto possono presentare al Consiglio di Stato la
-domanda di revoca del Municipio.
-2La domanda di revoca non può essere depositata né nel primo né nell’ultimo anno della legislatura.
-3La domanda di revoca del Municipio deve raccogliere l’adesione di almeno il 30% dei cittadini
-aventi diritto di voto, nel termine di sessanta giorni dalla sua pubblicazione all’albo comunale.
-Norme di applicazione
+
 Modifica dell’art. 39 cpv. 2 approvata con votazione popolare del 10.2.2019: voti favorevoli 47'630, voti
 contrari 17'297; in vigore dal 1.4.2019 - BU 2019, 85.
-23 Introduzione dell’art. 39 cpv. 2bis approvata con votazione popolare del 10.2.2019: voti favorevoli
-47'630, voti contrari 17'297; in vigore dal 1.4.2019 - BU 2019, 85.
+23 Introduzione dell’art. 39 cpv. 2bis approvata con votazione popolare del 10.2.2019: voti favorevoli 47'630,
+voti contrari 17'297; in vigore dal 1.4.2019 - BU 2019, 85.
 24 Modifica dell’art. 42 approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti contrari
 14’030; in vigore dal 15.3.2019 - BU 2019, 86.
-25 Introduzione dell’art. 44a approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti
-contrari 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
+25 Introduzione dell’art. 42a approvata con votazione popolare del 26.9.2021: voti favorevoli 39’101, voti
+contrari 54’484, in vigore dal 18.2.2022 - BU 2022, 40.
 22
 
 8
 
 101.000
-Art. 4526 La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni, di
+Art. 44a26 1I cittadini del Comune aventi diritto di voto possono presentare al Consiglio di Stato la
+domanda di revoca del Municipio.
+2La domanda di revoca non può essere depositata né nel primo né nell’ultimo anno della legislatura.
+3La domanda di revoca del Municipio deve raccogliere l’adesione di almeno il 30% dei cittadini
+aventi diritto di voto, nel termine di sessanta giorni dalla sua pubblicazione all’albo comunale.
+Norme di applicazione
+Art. 4527 La legge stabilisce le norme di applicazione in materia di votazioni ed elezioni, di
 iniziativa, di referendum, di revoca del Consiglio di Stato e di revoca del Municipio.
 Votazione
-Art. 4627 1Le votazioni in materia di iniziativa, di referendum e di revoca del Consiglio di Stato
+Art. 4628 1Le votazioni in materia di iniziativa, di referendum e di revoca del Consiglio di Stato
 devono aver luogo entro sessanta giorni dalla pubblicazione nel Foglio ufficiale del risultato della
 domanda, rispettivamente dalla conclusione delle deliberazioni del Gran Consiglio.
 2La votazione popolare deve aver luogo in ogni caso al più tardi entro due anni dalla pubblicazione
@@ -540,46 +547,45 @@ Deputati al Consiglio degli Stati
 Art. 48
 deputati al Consiglio nazionale, con la maggioranza assoluta al primo turno.
 2È ineleggibile il cittadino condannato alla pena detentiva o alla pena pecuniaria per crimini o delitti
-contrari alla dignità della carica.28
-Cooperazione transfrontaliera e principio
-dello standard minimo29
+contrari alla dignità della carica.29
+Cooperazione transfrontaliera e principio dello standard minimo30
 1Il Cantone agevola e promuove la cooperazione transfrontaliera.
 Art. 49
 2Qualora lo Stato estero limiti con regolamenti interni o sistemi di attuazione disincentivanti
 l’esecuzione al suo interno dei trattati internazionali conclusi con la Confederazione, il Cantone
-applicherà i medesimi standard minimi nel rispetto del criterio di reciprocità nell’attuazione.30
-Mandato alle autorità e lotta contro
-il dumping salariale31
+applicherà i medesimi standard minimi nel rispetto del criterio di reciprocità nell’attuazione.31
+Mandato alle autorità e lotta contro il dumping salariale32
 1Nelle relazioni con la Confederazione, con gli altri Cantoni e con i Paesi limitrofi, le
 Art. 50
 autorità devono promuovere e tutelare l’identità, l’autonomia, gli obiettivi sociali e l’interesse
 economico del Cantone.
 2Nelle relazioni con i Paesi limitrofi le autorità modulano il mercato del lavoro in base alle necessità
 di chi vive sul territorio del Cantone, promuovendo la sana complementarietà professionale tra
-lavoratori svizzeri e stranieri, evitando la sostituzione della manodopera indigena con quella
-straniera (effetto di sostituzione) e la corsa al ribasso dei salari (dumping salariale).32
-TITOLO VIII
-Autorità
-A. Norme comuni
-Modifica dell’art. 45 approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti contrari
+
+Introduzione dell’art. 44a approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti
+contrari 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
+27 Modifica dell’art. 45 approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti contrari
 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
-27 Introduzione dell’art. 46 cpv. 3 approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602,
-voti contrari 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
-28 Introduzione dell’art. 48 cpv. 2 approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114,
+28 Introduzione dell’art. 46 cpv. 3 approvata con votazione popolare del 7.3.2010: voti favorevoli 47'602, voti
+contrari 33'772, in vigore dal 4.2.2011 - BU 2011, 93.
+29 Introduzione dell’art. 48 cpv. 2 approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114,
 voti contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
-29 Modifica della nota marginale approvata con votazione popolare del 25.9.2016: voti favorevoli 56’416,
-voti contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
-30 Modifica dell’art. 49 cpv. 2 approvata con votazione popolare del 25.9.2016: voti favorevoli 56’416, voti
-contrari 38’073, in vigore dal 1.4.2018 - BU 2018, 81.
-31 Modifica della nota marginale approvata con votazione popolare del 25.9.2016: voti favorevoli 56’416,
-voti contrari 38’073, in vigore dal 1.4.2018 - BU 2018, 81.
-32 Modifica dell’art. 50 cpv. 2 approvata con votazione popolare del 25.9.2016: voti favorevoli 56’416, voti
-contrari 38’073, in vigore dal 1.4.2018 - BU 2018, 81.
+30 Modifica della nota marginale approvata con votazione popolare del 25.9.2016: voti favorevoli 56'416, voti
+contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
+31 Modifica dell’art. 49 cpv. 2 approvata con votazione popolare del 25.9.2016: voti favorevoli 56'416, voti
+contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
+32 Modifica della nota marginale approvata con votazione popolare del 25.9.2016: voti favorevoli 56'416, voti
+contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
 26
 
 9
 
 101.000
+lavoratori svizzeri e stranieri, evitando la sostituzione della manodopera indigena con quella
+straniera (effetto di sostituzione) e la corsa al ribasso dei salari (dumping salariale).33
+TITOLO VIII
+Autorità
+A. Norme comuni
 Separazione dei poteri
 Art. 51
 L’autorità in quanto non riservata al popolo è esercitata dai tre poteri, tra loro distinti e
@@ -595,7 +601,7 @@ di Stato.
 Incompatibilità
 1Nessuno può essere contemporaneamente Consigliere di Stato, deputato al Gran
 Art. 54
-Consiglio, magistrato dell’ordine giudiziario cantonale o federale.33
+Consiglio, magistrato dell’ordine giudiziario cantonale o federale.34
 2I Consiglieri di Stato e i magistrati dell’ordine giudiziario non possono essere contemporaneamente
 membri del Consiglio degli Stati o del Consiglio nazionale, né membri di un Municipio. I Consiglieri
 di Stato non possono inoltre essere membri di un Consiglio comunale.
@@ -623,29 +629,34 @@ Art. 58
 ai partiti di garantire la rappresentanza regionale.
 2La legge ne disciplina le modalità.
 Competenze
-Art. 5934 1Il Gran Consiglio:
+Art. 5935 1Il Gran Consiglio:
 a) stabilisce la sua organizzazione e le modalità per le discussioni e le decisioni;
-b) verifica i poteri dei suoi membri;
-c) adotta, modifica o respinge i progetti di legge e di decreto legislativo;
-d) autorizza il prelevamento delle imposte e le spese;
-e) decide i programmi attribuitigli per legge, esamina quelli elaborati dal Consiglio di Stato e ne
-verifica l’attuazione;
-f) stabilisce, su proposta del Consiglio di Stato, il bilancio preventivo delle entrate e delle spese
-del Cantone;
-g) esamina ogni anno l’amministrazione e i conti del Cantone su rapporto del Consiglio di Stato e
-li approva;
-Modifica dell’art. 54 cpv. 1 approvata con votazione popolare del 23.9.2012: voti favorevoli 56’830, voti
+Modifica dell’art. 50 cpv. 2 approvata con votazione popolare del 25.9.2016: voti favorevoli 56'416, voti
+contrari 38'073, in vigore dal 1.4.2018 - BU 2018, 81.
+34 Modifica dell’art. 54 cpv. 1 approvata con votazione popolare del 23.9.2012: voti favorevoli 56'830, voti
 contrari 22'474, in vigore dal 1.1.2013 - BU 2012, 487.
-34 Modifica dell’art. 59 cpv. 1 lett. r) approvata con votazione popolare del 25.9.2005: voti favorevoli 58'456,
+35 Modifica dell’art. 59 cpv. 1 lett. r) approvata con votazione popolare del 25.9.2005: voti favorevoli 58'456,
 voti contrari 15'731, in vigore dal 4.11.2005 - BU 2005, 363.
 33
 
 10
 
 101.000
-h)
+b)
+c)
+d)
+e)
 
-si fa render conto dal Consiglio di Stato dell’esecuzione delle leggi, dei decreti e dei
+verifica i poteri dei suoi membri;
+adotta, modifica o respinge i progetti di legge e di decreto legislativo;
+autorizza il prelevamento delle imposte e le spese;
+decide i programmi attribuitigli per legge, esamina quelli elaborati dal Consiglio di Stato e ne
+verifica l’attuazione;
+f) stabilisce, su proposta del Consiglio di Stato, il bilancio preventivo delle entrate e delle spese
+del Cantone;
+g) esamina ogni anno l’amministrazione e i conti del Cantone su rapporto del Consiglio di Stato e
+li approva;
+h) si fa render conto dal Consiglio di Stato dell’esecuzione delle leggi, dei decreti e dei
 regolamenti;
 i)
 autorizza o ratifica l’alienazione e la concessione dei beni cantonali, in quanto la legge non le
@@ -654,7 +665,7 @@ l)
 fissa la retribuzione ai magistrati e ai dipendenti;
 m) procede alle nomine che gli sono attribuite dalla Costituzione e dalle leggi;
 n) destituisce dalla carica il membro del Gran Consiglio o del Consiglio di Stato che si trova in
-condizioni di ineleggibilità;35
+condizioni di ineleggibilità;36
 o) esercita il diritto di amnistia e di grazia;
 p) esercita i compiti giurisdizionali attribuitigli dalla legge;
 q) approva le convenzioni di diritto pubblico di carattere legislativo e quelle che comportano una
@@ -696,8 +707,18 @@ Art. 65
 2Esso dirige collegialmente gli affari cantonali in base alle competenze previste dalla Costituzione
 e dalle leggi.
 Elezione
-1Il Consiglio di Stato è eletto in un unico circondario con il sistema proporzionale.
 Art. 66
+
+1Il Consiglio di Stato è eletto in un unico circondario con il sistema proporzionale.
+
+Modifica dell’art. 59 cpv. 1 lett. n) approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114,
+voti contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
+
+36
+
+11
+
+101.000
 2La ripartizione dei seggi fra i gruppi si effettua in base al quoziente risultante dalla divisione della
 somma dei voti validi ottenuti dai singoli gruppi per il numero dei seggi da assegnare aumentato di
 uno.
@@ -706,20 +727,15 @@ voti.
 4I seggi restanti sono ripartiti dividendo il numero dei voti ottenuti da ogni gruppo per quello dei seggi
 già assegnatigli aumentato di uno, ritenuto:
 a) che al gruppo che ottiene il maggior quoziente è assegnato un ulteriore seggio;
-35 Modifica dell’art. 59 cpv. 1 lett. n) approvata con votazione popolare del 9.2.2014: voti favorevoli
-101'114, voti contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
-
-11
-
-101.000
 b) che l’operazione va ripetuta fino alla ripartizione di tutti i seggi.
 5La legge regola le modalità dell’elezione nel caso di una vacanza durante il periodo amministrativo,
 in particolare se un gruppo non propone il subentrante quando la lista dei candidati è esaurita.
+
 Art. 67
 Sedute
 Art. 68
 
-…36
+…37
 Le sedute del Consiglio di Stato non sono pubbliche, salvo i casi previsti dalla legge.
 
 Organizzazione
@@ -764,6 +780,13 @@ Gran Consiglio.
 Presenza in Gran Consiglio
 Art. 72
 Il Consiglio di Stato assiste al completo o per delegazione alle sedute del Gran Consiglio.
+
+37 Abrogazione dell’art. 67 approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114, voti
+contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
+
+12
+
+101.000
 D. Potere giudiziario
 Tribunali
 1I tribunali esercitano il potere giudiziario.
@@ -771,14 +794,6 @@ Art. 73
 2Essi decidono in modo indipendente e sono vincolati dalla legge; essi non possono applicare norme
 cantonali che fossero contrarie al diritto federale o alla Costituzione cantonale.
 Giurisdizione
-Abrogazione dell’art. 67 approvata con votazione popolare del 9.2.2014: voti favorevoli 101'114, voti
-contrari 11'775, in vigore dal 1.3.2015 - BU 2015, 555.
-
-36
-
-12
-
-101.000
 Art. 74
 I tribunali hanno giurisdizione in materia civile, penale e amministrativa. A un tribunale
 possono essere affidate più giurisdizioni.
@@ -806,7 +821,7 @@ a) dal Tribunale amministrativo;
 b) dal Tribunale delle assicurazioni;
 c) dal Tribunale fiscale;
 d) dal Tribunale delle espropriazioni;
-e) …37
+e) …38
 2Le decisioni di prima istanza possono essere affidate ad autorità amministrative.
 3La legge stabilisce l’autorità che decide i conflitti di competenza in materia di diritto amministrativo.
 Inchieste giudiziarie e pubblica accusa
@@ -824,31 +839,28 @@ Art. 80
 La legge stabilisce l’organizzazione giudiziaria, le competenze, le procedure, i requisiti
 di formazione professionale e l’età massima per i magistrati.
 Periodo di nomina ed elezione
-Art. 8138 1Il periodo di nomina dei magistrati è di dieci anni.
+Art. 8139 1Il periodo di nomina dei magistrati è di dieci anni.
 2I giudici di pace sono eletti con il sistema maggioritario nei circondari uninominali e con il sistema
 proporzionale negli altri casi.
-3La legge regola le nomine di competenza del Gran Consiglio.
-TITOLO IX
-Revisione della Costituzione
-Principio
-Art. 82
-
-1La Costituzione può essere modificata in ogni tempo totalmente o parzialmente.
-
-Abrogazione dell’art. 77 lett. e) approvata con votazione popolare del 25.9.2005: voti favorevoli 59’767,
+Abrogazione dell’art. 77 lett. e) approvata con votazione popolare del 25.9.2005: voti favorevoli 59'767,
 voti contrari 14'452, in vigore dal 14.7.2006 - BU 2006, 215.
-38 La norma transitoria relativa a questo articolo, approvata con votazione popolare del 1.6.2008: voti
-favorevoli 68’127, voti contrari 23'108, è decaduta il 1.1.2011 - BU 2008, 327.
-37
+39 La norma transitoria relativa a questo articolo, approvata con votazione popolare del 1.6.2008: voti
+favorevoli 68'127, voti contrari 23'108, è decaduta il 1.1.2011 - BU 2008, 327.
+38
 
 13
 
 101.000
+3La legge regola le nomine di competenza del Gran Consiglio.
+
+TITOLO IX
+Revisione della Costituzione
+Principio
+1La Costituzione può essere modificata in ogni tempo totalmente o parzialmente.
+Art. 82
 2I progetti di revisione totale proposti dal Consiglio di Stato e dal Gran Consiglio possono contenere
-
-su singoli oggetti al massimo due varianti.39
+su singoli oggetti al massimo due varianti.40
 3Ogni revisione della Costituzione deve essere approvata in votazione popolare.
-
 Revisione totale:
 1. Proposta
 1La revisione totale della Costituzione può essere proposta:
@@ -857,9 +869,9 @@ a) dal Consiglio di Stato;
 b) dal Gran Consiglio, con il voto della maggioranza dei suoi membri;
 c) da almeno diecimila cittadini aventi diritto di voto.
 2La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio
-ufficiale della domanda di iniziativa.40
+ufficiale della domanda di iniziativa.41
 2. Procedura
-Art. 8441 1Quando la proposta è di iniziativa popolare o del Gran Consiglio i cittadini aventi diritto
+Art. 8442 1Quando la proposta è di iniziativa popolare o del Gran Consiglio i cittadini aventi diritto
 di voto devono preliminarmente decidere, in un’unica votazione, se vogliono la revisione totale e se
 il progetto deve essere elaborato dal Gran Consiglio oppure dalla Costituente.
 2L’iniziativa popolare per la revisione totale può essere ritirata sino allo svolgimento della votazione
@@ -868,7 +880,7 @@ preliminare.
 uguale numero di deputati, e resta in carica al massimo cinque anni.
 4Consiglio di Stato e Gran Consiglio applicano la procedura prevista per la legislazione cantonale.
 Revisione parziale
-1. Proposta42
+1. Proposta43
 1La revisione parziale della Costituzione per iniziativa del Consiglio di Stato o del Gran
 Art. 85
 Consiglio avviene secondo la procedura prevista per la legislazione cantonale.
@@ -877,7 +889,7 @@ diritto di voto, secondo la procedura stabilita dalla legge.
 3La revisione parziale deve limitarsi ad un campo normativo unitario; può comprendere più
 disposizioni.
 4La raccolta delle firme deve avvenire entro cento giorni dalla data di pubblicazione nel Foglio
-ufficiale della domanda di iniziativa.43
+ufficiale della domanda di iniziativa.44
 3. Ricevibilità
 Art. 86
 Se il numero di firme è raggiunto, il Gran Consiglio esamina preliminarmente la ricevibilità
@@ -887,27 +899,30 @@ domanda.
 4. Forma della iniziativa popolare
 1La domanda di iniziativa popolare può essere presentata in forma elaborata o generica.
 Art. 87
-2Nel primo caso, la domanda viene sottoposta al voto popolare; il Gran Consiglio può sottoporre
-contemporaneamente un controprogetto sulla stessa materia.
-3Nel secondo caso, il Gran Consiglio è tenuto a elaborare, nel senso della domanda, il progetto da
-sottoporre al voto popolare; esso può sottoporre un controprogetto sulla stessa materia.
-4L’iniziativa per la revisione parziale può essere ritirata.
-5. Procedura con controprogetto
 
-39 Modifica dell’art. 82 cpv. 2 approvata con votazione popolare del 10.2.2019: voti favorevoli 57’531, voti
+40 Modifica dell’art. 82 cpv. 2 approvata con votazione popolare del 10.2.2019: voti favorevoli 57'531, voti
 contrari 8’145 in vigore dal 15.3.2019 - BU 2019, 87.
-40 Modifica dell’art. 83 cpv. 2 approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti
-contrari 14’030; in vigore dal 15.3.2019 - BU 2019, 86.
-41 Modifica dell’art. 84 cpv. 3 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'151, voti
+41 Modifica dell’art. 83 cpv. 2 approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti
+contrari 14'030; in vigore dal 15.3.2019 - BU 2019, 86.
+42 Modifica dell’art. 84 cpv. 3 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'151, voti
 contrari 14'847, in vigore dal 4.11.2005 - BU 2005, 363.
-42 Modifica della nota marginale approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722,
-voti contrari 14’030; in vigore dal 15.3.2019 - BU 2019, 86.
-43 Modifica dell’art. 85 cpv. 4 approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti
-contrari 14’030; in vigore dal 15.3.2019 - BU 2019, 86.
+43 Modifica della nota marginale approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti
+contrari 14'030; in vigore dal 15.3.2019 - BU 2019, 86.
+44 Modifica dell’art. 85 cpv. 4 approvata con votazione popolare del 10.2.2019: voti favorevoli 52'722, voti
+contrari 14'030; in vigore dal 15.3.2019 - BU 2019, 86.
 
 14
 
 101.000
+2Nel primo caso, la domanda viene sottoposta al voto popolare; il Gran Consiglio può sottoporre
+
+contemporaneamente un controprogetto sulla stessa materia.
+3Nel secondo caso, il Gran Consiglio è tenuto a elaborare, nel senso della domanda, il progetto da
+
+sottoporre al voto popolare; esso può sottoporre un controprogetto sulla stessa materia.
+4L’iniziativa per la revisione parziale può essere ritirata.
+
+5. Procedura con controprogetto
 Art. 88
 Se all’iniziativa popolare per la revisione parziale il Gran Consiglio contrappone un
 proprio progetto, i cittadini aventi diritto di voto devono decidere, in un’unica votazione, se
@@ -915,7 +930,7 @@ preferiscono l’iniziativa o il controprogetto rispetto al diritto vigente; han
 o respingere entrambe le proposte e di esprimere la loro preferenza nel caso in cui iniziativa e
 controprogetto vengano accettati.
 Termini
-Art. 8944 1Nel caso di revisione totale, l’autorità designata deve allestire il progetto entro cinque
+Art. 8945 1Nel caso di revisione totale, l’autorità designata deve allestire il progetto entro cinque
 anni dalla pubblicazione nel Foglio ufficiale dei risultati della votazione preliminare.
 2Nel caso di revisione parziale, il Gran Consiglio deve concludere le deliberazioni entro 18 mesi
 dalla pubblicazione nel Foglio ufficiale del risultato della domanda d’iniziativa popolare o dalla
@@ -933,7 +948,7 @@ Norme transitorie e finali
 Entrata in vigore
 1La Costituzione entra in vigore il primo gennaio dell’anno successivo a quello
 Art. 91
-dell’approvazione del popolo.45
+dell’approvazione del popolo.46
 2Da questa data la Costituzione della Repubblica e Cantone del Ticino del 4 luglio 1830, riordinata
 il 29 ottobre 1967, è abrogata.
 Validità del diritto attuale
@@ -949,36 +964,36 @@ dall’entrata in vigore.
 2Entro un anno dall’entrata in vigore della Costituzione il Consiglio di Stato informa il Gran Consiglio
 con un rapporto sulle necessarie modifiche legislative. Il Gran Consiglio lo discute.
 Iniziative popolari e referendum facoltativi
+
+Modifica dell’art. 89 cpv. 2 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'453, voti
+contrari 14'419, in vigore dal 4.11.2005 - BU 2005, 363.
+46 La Segreteria del Gran Consiglio, visto il regolamento sulle deleghe del 24 agosto 1994; visto l’esito della
+votazione popolare del 14 dicembre 1997,
+45
+
+ordina:
+il testo della nuova Costituzione cantonale è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
+del Cantone Ticino ed entra in vigore il 1° gennaio 1998.
+15
+
+101.000
 Art. 94
 Iniziative depositate e referendum promossi contro leggi e decreti legislativi approvati
 prima dell’entrata in vigore della Costituzione sono regolati dal vecchio diritto.
 Autorità e magistrati
-
-Modifica dell’art. 89 cpv. 2 approvata con votazione popolare del 25.9.2005: voti favorevoli 59'453,
-voti contrari 14'419, in vigore dal 4.11.2005 - BU 2005, 363.
-45 La Segreteria del Gran Consiglio, visto il regolamento sulle deleghe del 24 agosto 1994; visto l’esito
-della votazione popolare del 14 dicembre 1997,
-44
-
-ordina:
-il testo della nuova Costituzione cantonale è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra in vigore il 1° gennaio 1998.
-15
-
-101.000
-Art. 9546 Il vecchio diritto regola la durata in carica di autorità e magistrati nonché la loro
+Art. 9547 Il vecchio diritto regola la durata in carica di autorità e magistrati nonché la loro
 sostituzione fino alla scadenza del periodo di elezione o di nomina.
 Disposizione transitoria dell’art. 9a
-Art. 9647 L’art. 9a entra in vigore contemporaneamente alla nuova legge di applicazione.
+Art. 9648 L’art. 9a entra in vigore contemporaneamente alla nuova legge di applicazione.
 Approvata con votazione popolare cantonale del 14.12.1997: voti favorevoli 40'455, voti contrari
 10'984.
 Entrata in vigore: 1° gennaio 1998.
 Pubblicata nel BU 1997, 575.
 
 La norma transitoria relativa a questo articolo, approvata con votazione popolare del 1.6.2008: voti
-favorevoli 68’127, voti contrari 23'108, è decaduta il 1.1.2011 - BU 2008, 327.
-47 Introduzione dell’art. 96 con votazione popolare del 22.9.2013: voti favorevoli 63’494, voti contrari
-32’777, in vigore dal 1.7.2016 - BU 2016, 193.
-46
+favorevoli 68'127, voti contrari 23'108, è decaduta il 1.1.2011 - BU 2008, 327.
+48 Introduzione dell’art. 96 con votazione popolare del 22.9.2013: voti favorevoli 63'494, voti contrari 32'777,
+in vigore dal 1.7.2016 - BU 2016, 193.
+47
 
 16
