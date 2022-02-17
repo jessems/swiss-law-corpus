@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211315/it"
+version: "2022-02-18"
+source: "https://www.lexfind.ch/tolv/213842/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -1923,6 +1923,18 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+L
+
+561.100
+
+19 cpv, 2
+
+decisioni inerenti l’esclusione nella procedura di
+selezione, come pure di idoneità e di inidoneità, dei
+candidati alla Scuola di polizia del V circondario
+
+CdS
+
 R
 
 561.110
@@ -1933,6 +1945,12 @@ spese corsi di formazione, abbonamenti, pubblicazioni
 
 CdS
 
+Ufficiale Capo risorse della Polizia
+no
+cantonale, sentito il preavviso della
+Commissione per la selezione dei
+candidati alla Scuola di polizia del V
+circondario
 - fino a fr. 10’000: Ufficiale Capoarea no
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
@@ -1948,15 +1966,26 @@ abbigliamento personale, armi e munizioni
 
 CdS
 
+14
+
 - fino a fr. 10’000: Ufficiale Capoarea no
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
+
+172.220
+R
+
+561.110
 
 R
 
 561.110
 
-41
+R
+
+561.360
+
+L
 
 acquisto e manutenzione apparecchi radio, apparecchi
 e attrezzature, materiale diverso
@@ -1966,13 +1995,6 @@ CdS
 - fino a fr. 10’000: Ufficiale Capoarea no
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
-
-14
-
-172.220
-R
-
-561.110
 
 spese detenuti, rimpatrio stranieri e servizio di
 sorveglianza strade nazionali, indennità a interpreti,
@@ -1987,10 +2009,6 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
-R
-
-561.360
-
 2
 
 acquisto e manutenzione apparecchi tecnici
@@ -2000,8 +2018,6 @@ CdS
 - fino a fr. 10’000: Ufficiale Capoarea no
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
-
-L
 
 710.100
 
@@ -2070,13 +2086,14 @@ no
 
 DL
 
-DI
+41
 
-DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
+DI
 
 15
 
 172.220
+DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
 Atto N.
 
 Art.
@@ -6136,9 +6153,9 @@ DR
 no
 
 Pubblicato nel BU 2000, 167.
-Precedenti modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997,
-164; BU 1997, 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU
-1999, 65; BU 1999, 151; BU 1999, 271; BU 2000, 5; BU 2000, 9; BU 2000, 29; BU 2000, 67; BU 2000, 96.
+Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
+284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
+1999, 151; BU 1999, 271; BU 2000, 5; BU 2000, 9; BU 2000, 29; BU 2000, 67; BU 2000, 96.
 Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU 2001,
 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU
 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005, 45; BU
@@ -6151,6 +6168,6 @@ BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
-2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360.
+2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43.
 
 41
