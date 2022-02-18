@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2022-02-03"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3890/show_as_json"
+version: "2022-02-19"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3893/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 03.12.2021 (Stand 03.02.2022)
+vom 03.12.2021 (Stand 19.02.2022)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^1], Artikel 2 und 23 Absatz 1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^3],
+gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012[^1], Artikel 2 der Covid-19-Verordnung besondere Lage vom 16. Februar 2022[^2] und § 54 Absatz 1 des Gesundheitsgesetzes vom 13. September 2005[^3],
 
-auf Antrag des Gesundheits- und Sozialdepartementes,
+auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
 beschliesst:
 
@@ -35,53 +35,36 @@ beschliesst:
 
 # 2 Massnahmen betreffend Bildungseinrichtungen
 
-###### § 2 Schutzkonzept in Bildungseinrichtungen
+###### § 2 \* …
 
-<sup>1</sup> Die Bildungseinrichtungen der obligatorischen Schule und der Sekundarstufe II müssen ein Schutzkonzept gemäss Artikel 10 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^4] erarbeiten und umsetzen. Für die öffentlichen Schulen regelt das Bildungs- und Kulturdepartement das Nähere in einer Weisung.
+###### § 3 \* …
 
-###### § 3 Testen in Bildungseinrichtungen
-
-<sup>1</sup> Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2 durchzuführen.
-
-<sup>2</sup> Die kommunalen Primarschulen sind verpflichtet, für Lernende ab der 1. Klasse (ausgenommen Basisstufe) und für Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2 durchzuführen.
-
-<sup>3</sup> Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen freiwillig.
-
-<sup>4</sup> Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
-
-###### § 4 Maskenpflicht in Bildungseinrichtungen
-
-<sup>1</sup> Die Lernenden der Sekundarstufen I und II, die Lehrpersonen und die Fachpersonen der schulischen Dienste sowie Dritte müssen in den Innenräumen der Bildungseinrichtungen eine Gesichtsmaske tragen. \*
-
-<sup>2</sup> Von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe gilt Artikel 5 Absatz 1b Covid-19-Verordnung besondere Lage[^5].
+###### § 4 \* …
 
 # 3 Massnahmen betreffend Gesundheits- und Betreuungseinrichtungen
 
 ###### § 5 Besucherinnen und Besucher in Spitälern, Alters- und Pflegeheimen und Wohneinrichtungen für Personen mit Behinderungen
 
-<sup>1</sup> Der Zugang zu den Innenräumen von Spitälern, Alters- und Pflegeheimen und Wohneinrichtungen für Personen mit Behinderungen ist Besucherinnen und Besuchern ab 16 Jahren nur erlaubt, wenn sie ein Zertifikat gemäss Artikel 3 der Covid-19-Verordnung besondere Lage[^6] vorweisen können. Die Spitäler, die Alters- und Pflegeheime und die Wohneinrichtungen für Personen mit Behinderungen sind verpflichtet, das Vorliegen eines gültigen Zertifikats mindestens stichprobeweise zu kontrollieren.
+<sup>1</sup> Wenn dies zum Schutz der anwesenden Personen erforderlich ist, können Spitäler, Alters- und Pflegeheime und Wohneinrichtungen für Personen mit Behinderungen vorsehen, dass Besucherinnen und Besuchern ab 16 Jahren der Zugang zu Innenräumen nur erlaubt ist, wenn sie den Nachweis erbringen, dass sie geimpft, genesen oder negativ auf Sars-CoV-2 getestet sind. \*
 
-<sup>2</sup> Die Spitäler, die Alters- und Pflegeheime und die Wohneinrichtungen für Personen mit Behinderungen können Personen, welche kein Zertifikat gemäss Absatz 1 vorweisen können, den Zugang in ausserordentlichen Situationen ausnahmsweise gewähren.
+<sup>2</sup> … \*
 
-<sup>3</sup> In den Innenräumen von Spitälern, Alters- und Pflegeheimen und Wohneinrichtungen für Personen mit Behinderungen müssen Besucherinnen und Besucher eine Gesichtsmaske tragen. Davon ausgenommen sind
+<sup>3</sup> … \*
 
-- a. Kinder bis zum Alter von 12 Jahren,
-- b. Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können; für den Nachweis medizinischer Gründe gilt Artikel 5 Absatz 1b der Covid-19-Verordnung besondere Lage[^7].
-
-<sup>4</sup> Die Spitäler, die Alters- und Pflegeheime und die Wohneinrichtungen für Personen mit Behinderungen können unter Beachtung der notwendigen Schutzmassnahmen für Besucherinnen und Besucher in nicht öffentlich zugänglichen Bereichen weitere Ausnahmen von der Maskenpflicht gemäss Absatz 3 vorsehen.
+<sup>4</sup> … \*
 
 ###### § 6 Mitarbeitende von Spitälern, Alters- und Pflegeheimen und sozialen Einrichtungen für Personen mit Behinderungen
 
-<sup>1</sup> Die Mitarbeitenden von Spitälern, Alters- und Pflegeheimen und sozialen Einrichtungen für Personen mit Behinderungen müssen den Nachweis erbringen, dass sie geimpft, genesen oder negativ auf Sars-CoV-2 getestet sind.
+<sup>1</sup> Wenn dies zum Schutz der anwesenden Personen erforderlich ist, können Spitäler, Alters- und Pflegeheime und soziale Einrichtungen für Personen mit Behinderungen von Mitarbeitenden den Nachweis verlangen, dass sie geimpft, genesen oder negativ auf Sars-CoV-2 getestet sind. \*
 
-<sup>2</sup> Die Mitarbeitenden von Spitälern, Alters- und Pflegeheimen und sozialen Einrichtungen für Personen mit Behinderungen müssen in deren Innenräumen eine Gesichtsmaske tragen. Die Spitäler, Alters- und Pflegeheime und sozialen Einrichtungen für Personen mit Behinderungen können unter Beachtung der notwendigen Schutzmassnahmen für Mitarbeitende in nicht öffentlich zugänglichen Bereichen Ausnahmen von der Maskenpflicht vorsehen.
+<sup>2</sup> … \*
 
 ###### § 7 Mitarbeitende von Spitex-Organisationen
 
 <sup>1</sup> Die Mitarbeitenden von Spitex-Organisationen müssen bei direktem Kontakt mit den zu pflegenden oder zu betreuenden Personen
 
-- a. den Nachweis erbringen, dass sie geimpft, genesen oder negativ auf Sars-CoV-2 getestet sind,
-- b. eine Gesichtsmaske tragen; die Spitex-Organisationen können unter Beachtung der notwendigen Schutzmassnahmen für Mitarbeitende in nicht öffentlich zugänglichen Bereichen Ausnahmen von der Maskenpflicht vorsehen.
+- a. \* …
+- b. \* eine Gesichtsmaske tragen; die Spitex-Organisationen können unter Beachtung der notwendigen Schutzmassnahmen Ausnahmen von der Maskenpflicht für Mitarbeitende vorsehen.
 
 # 4 Schlussbestimmungen
 
@@ -100,7 +83,19 @@ G 2021-087
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 03.12.2021 | 06.12.2021 | Erstfassung | G 2021-087 |
+| Ingress | 18.02.2022 | 19.02.2022 | geändert | G 2022-012 |
+| § 2 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 3 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 4 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
 | § 4 Abs. 1 | 02.02.2022 | 03.02.2022 | geändert | G 2022-009 |
+| § 5 Abs. 1 | 18.02.2022 | 19.02.2022 | geändert | G 2022-012 |
+| § 5 Abs. 2 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 5 Abs. 3 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 5 Abs. 4 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 6 Abs. 1 | 18.02.2022 | 19.02.2022 | geändert | G 2022-012 |
+| § 6 Abs. 2 | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 7 Abs. 1, a. | 18.02.2022 | 19.02.2022 | aufgehoben | G 2022-012 |
+| § 7 Abs. 1, b. | 18.02.2022 | 19.02.2022 | geändert | G 2022-012 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -108,11 +103,19 @@ G 2021-087
 |---|---|---|---|---|
 | 03.12.2021 | 06.12.2021 | Erlass | Erstfassung | G 2021-087 |
 | 02.02.2022 | 03.02.2022 | § 4 Abs. 1 | geändert | G 2022-009 |
+| 18.02.2022 | 19.02.2022 | Ingress | geändert | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 2 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 3 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 4 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 5 Abs. 1 | geändert | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 5 Abs. 2 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 5 Abs. 3 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 5 Abs. 4 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 6 Abs. 1 | geändert | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 6 Abs. 2 | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 7 Abs. 1, a. | aufgehoben | G 2022-012 |
+| 18.02.2022 | 19.02.2022 | § 7 Abs. 1, b. | geändert | G 2022-012 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SRL Nr. 800
-[^4]: SR 818.101.26
-[^5]: SR 818.101.26
-[^6]: SR 818.101.26
-[^7]: SR 818.101.26
