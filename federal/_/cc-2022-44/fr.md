@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/44"
 title: "Convention du 29 juillet 1960 sur la responsabilité civile dans le domaine de l’énergie nucléaire, amendée par le protocole additionnel du 28 janvier 1964, par le protocole du 16 novembre 1982 et par le protocole du 12 février 2004"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/44/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-44-20220101-fr-xml-2.xml"
+version: "2022-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/44/20220221/fr/xml/fedlex-data-admin-ch-eli-cc-2022-44-20220221-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Convention du 29 juillet 1960<br>sur la responsabilité civile dans le domaine d
 
 Conclue à Paris le 29 juillet 1960<br>Approuvée par l’Assemblée fédérale le 13 juin 2008[^2]<br>Instrument de ratification déposé par la Suisse le 9 mars 2009<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2022
 
-(État le 1<sup>er</sup> janvier 2022)
+(État le 21 février 2022)
 
 *Texte original*
 
@@ -312,9 +312,10 @@ Entrées en vigueur pour la Suisse le 1<sup>er</sup> janvier 2022
 - – Exclusion des installations nucléaires en cours de déclassement du champ d’application de la Convention de Paris sur la responsabilité civile[^9]
 - – Possibilité d’exclusion des installations nucléaires de stockage de certaines catégories de déchets radioactifs de faible activité[^10]
 - – Exclusion de petites quantités de substances nucléaires en dehors d’une installation nucléaire du champ d’application de la Convention sur la responsabilité civile dans le domaine de l’énergie nucléaire[^11]
-- – Exclusion de certaines catégories de substances nucléaires[^12]<br>
 
-# Champs d’application du 11 janvier 2022[^13]:
+– Exclusion de certaines catégories de substances nucléaires[^12]
+
+# Champs d’application du 21 février 2022[^13]:
 
 ## Convention du 29 juillet 1960 et du Protocole additionnel <br>du 28 janvier 1964
 
@@ -347,9 +348,9 @@ Entrées en vigueur pour la Suisse le 1<sup>er</sup> janvier 2022
 | Slovénie* | 16 octobre | 2001 A | 16 octobre | 2001 |
 | Suisse* | 9 mars | 2009 | 1<sup>er</sup> janvier | 2022 |
 | Suède* | 1<sup>er</sup> avril | 1968 | 1<sup>er</sup> avril | 1968 |
-| Turquie | 10 octobre | 1961 | 1<sup>er</sup> avril | 1968 |
+| Turquie* | 10 octobre | 1961 | 1<sup>er</sup> avril | 1968 |
 | Turquie[^15] | 5 avril | 1968 | 5 avril | 1968 |
-| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et anglais pourront être consultés à l’adresse du site Internet de l’Agence pour l’énergie nucléaire de l’OCDE (AEN): www.oecd-nea.org Topics > Nuclear Law > Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention et le Protocole additionnel ne s’appliquent pas aux Îles Féroé.[tab] |  |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet <br>de l’Agence pour l’énergie nucléaire de l’OCDE (AEN):<br>www.oecd-nea.org Topics > Nuclear Law > Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention et le Protocole additionnel ne s’appliquent pas aux îles Féroé.[tab] |  |  |  |  |
 
 # Protocole du 16 novembre 1982 portant modification de la Convention du 29 juillet 1960
 
@@ -382,7 +383,7 @@ Entrées en vigueur pour la Suisse le 1<sup>er</sup> janvier 2022
 
 # Protocole du 12 février 2004 portant modification de la Convention du 29 juillet 1960
 
-| États parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne <sup>a</sup> | 1<sup>er</sup> janvier | 2022 | 1<sup>er</sup> janvier | 2022 |
 | Belgique <sup>a</sup> | 1<sup>er</sup> janvier | 2022 | 1<sup>er</sup> janvier | 2022 |
@@ -399,6 +400,7 @@ Entrées en vigueur pour la Suisse le 1<sup>er</sup> janvier 2022
 | Slovénie <sup>a</sup> | 1<sup>er</sup> janvier | 2022 | 1<sup>er</sup> janvier | 2022 |
 | Suisse <sup>a</sup> | 9 mars | 2009 | 1<sup>er</sup> janvier | 2022 |
 | Suède <sup>a</sup> | 1<sup>er</sup> janvier | 2022 | 1<sup>er</sup> janvier | 2022 |
+| Turquie | 4 janvier | 2022 A | 4 janvier | 2022 |
 | <sup>a</sup> En application de l’art. 20 de la Convention de Paris, et conformément à la demande des Parties contractantes à ce que le dépôt de leurs instruments de ratification, d’acceptation ou d’approbation soit enregistré le 1<sup>er</sup> janvier 2022, le Protocole de 2004 est entré en vigueur le 1<sup>er</sup> janvier 2022 pour toutes les Parties contractantes à la Convention de Paris qui ont ratifié, accepté ou approuvé le Protocole de 2004 jusqu’à cette date.[tab] |  |  |  |  |
 
 # Réserves
@@ -427,6 +429,6 @@ La Confédération suisse se réserve le droit de prévoir, en cas d’accident 
 [^10]: Décision et Recommandation portant sur l’application de la Convention de Paris sur la responsabilité civile dans le domaine de l’énergie nucléaire aux installations nucléaires de stockage de certaines catégories de déchets radioactifs de faible activité [NEA/NE(2016)7/FINAL] www.oecd-nea.org > Topics > Paris Convention on Third Party on Liability in the Field of Nuclear Energy > Resources.
 [^11]: Décision portant sur l’exclusion de petites quantités de substances nucléaires en dehors d’une installation nucléaire du champ d’application de la Convention sur la responsabilité civile dans le domaine de l’énergie nucléaire [NEA/NE(2016)8/FINAL] www.oecd‑nea.org > Topics > Paris Convention on Third Party on Liability in the Field of Nuclear Energy > Resources.
 [^12]: Convention de Paris sur la responsabilité civile dans le domaine de l’énergie nucléaire: exclusion de certaines catégories de substances nucléaires, ch. 4 [NE/M(77)2], www.oecd‑nea.org > Topics > Paris Convention on Third Party on Liability in the Field of Nuclear Energy > Resources.
-[^13]: Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty
+[^13]: RO 2022 44, 132. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty
 [^14]: L’Espagne a ratifié le 30 avril 1965 le Protocole additionnel du 28 janvier 1964.
 [^15]: La Turquie a ratifié le 5 avril 1968 le Protocole additionnel du 28 janvier 1964.

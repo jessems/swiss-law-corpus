@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/44"
 title: "Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung des Zusatzprotokolls vom 28. Januar 1964, des Protokolls vom 16. November 1982 und des Protokolls vom 12. Februar 2004"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/44/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2022-44-20220101-de-xml-2.xml"
+version: "2022-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/44/20220221/de/xml/fedlex-data-admin-ch-eli-cc-2022-44-20220221-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ AS **2022** 44; BBl **2007** 5397
 
 Abgeschlossen in Paris am 29. Juli 1960 <br>Von der Bundesversammlung genehmigt am 13. Juni 2008[^2] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 9. März 2009 <br>In Kraft getreten für die Schweiz am 1. Januar 2022
 
-(Stand am 1. Januar 2022)
+(Stand am 21. Februar 2022)
 
 *Originaltext*
 
@@ -322,7 +322,7 @@ In Kraft getreten für die Schweiz am 1. Januar 2022
 - – Ausschluss kleiner Mengen von Kernmaterialien ausserhalb einer Kernanlage von der Anwendung des Übereinkommens über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie[^11]
 - – Ausschluss bestimmter Arten von Kernmaterialien[^12]
 
-Geltungsbereiche vom 11. Januar 2022
+Geltungsbereiche am 21. Februar 2022
 
 :
 
@@ -347,7 +347,7 @@ Geltungsbereiche vom 11. Januar 2022
 | Slowenien* | 16. Oktober | 2001 B | 16. Oktober | 2001 |
 | Spanien* | 31. Oktober | 1961 | 1. April | 1968 |
 | Spanien[^13] | 30. April | 1965 | 1. April | 1968 |
-| Türkei | 10. Oktober | 1961 | 1. April | 1968 |
+| Türkei* | 10. Oktober | 1961 | 1. April | 1968 |
 | Türkei[^14] | 5. April | 1968 | 5. April | 1968 |
 | Vereinigtes Königreich | 23. Februar | 1966 | 1. April | 1968 |
 | Britische Jungferninseln | 29. März | 1973 | 29. März | 1973 |
@@ -359,11 +359,11 @@ Geltungsbereiche vom 11. Januar 2022
 | Kaimaninseln | 23. März | 1972 | 23. März | 1972 |
 | Montserrat | 23. März | 1972 | 23. März | 1972 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 19. April | 1972 | 19. April | 1972 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der OECD Nuclear Energy Agency (NEA): www.oecd-nea.org Topics > Nuclear Law > Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen und das Zusatzprotokoll gelten nicht für die Färöer.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der OECD Nuclear Energy Agency (NEA): www.oecd-nea.org Topics > Nuclear Law > Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen und das Zusatzprotokoll gelten nicht für die Färöer.[tab] |  |  |  |  |
 
 Protokoll vom 16. November 1982 zur Änderung des Übereinkommens vom 29. Juli 1960
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belgien | 19. September | 1985 | 7. Oktober | 1988 |
 | Deutschland | 25. September | 1985 | 7. Oktober | 1988 |
@@ -390,9 +390,11 @@ Protokoll vom 16. November 1982 zur Änderung des Übereinkommens vom 29. Juli 1
 | Montserrat | 19. August | 1985 | 7. Oktober | 1988 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 19. August | 1985 | 7. Oktober | 1988 |
 
-Protokoll vom 12. Februar 2004 zur Änderung des Übereinkommens vom 29. Juli 1960
+Geltungsbereich am 21. Februar 2022
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+des Protokolls vom 12. Februar 2004 zur Änderung des Übereinkommens vom 29. Juli 1960
+
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belgien <sup>a</sup> | 1. Januar | 2022 | 1. Januar | 2022 |
 | Deutschland <sup>a</sup> | 1. Januar | 2022 | 1. Januar | 2022 |
@@ -408,6 +410,7 @@ Protokoll vom 12. Februar 2004 zur Änderung des Übereinkommens vom 29. Juli 19
 | Schweiz <sup>a</sup> | 9. März | 2009 | 1. Januar | 2022 |
 | Slowenien <sup>a</sup> | 1. Januar | 2022 | 1. Januar | 2022 |
 | Spanien <sup>a</sup> | 1. Januar | 2022 | 1. Januar | 2022 |
+| Türkei | 4. Januar | 2022 B | 4. Januar | 2022 |
 | Vereinigtes Königreich <sup>a</sup> | 1. Januar | 2022 | 1. Januar | 2022 |
 | <sup>a</sup> Gemäss Artikel 20 des Pariser Übereinkommens und in Übereinstimmung mit dem Ersuchen der Vertragsparteien, die Hinterlegung ihrer Ratifikations-, Annahme- oder Genehmigungsurkunden am 1. Januar 2022 zu registrieren, ist das Protokoll von 2004 am <br>1. Januar 2022 für alle Vertragsparteien des Pariser Übereinkommens, die das Protokoll von 2004 bis zu diesem Zeitpunkt ratifiziert, angenommen oder genehmigt haben, in Kraft getreten.[tab] |  |  |  |  |
 
