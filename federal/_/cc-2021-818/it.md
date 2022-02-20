@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Convenzione del 9 settembre 2021 sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2021-818-20211101-it-xml-1.xml"
+version: "2022-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220221/it/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220221-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Convenzione<br>sul coordinamento della sicurezza sociale <br>tra il Regno Unito 
 
 Conclusa il 9 settembre 2021<br>Applicata provvisoriamente mediante scambio di note il 1° novembre 2021
 
-(Stato 1° novembre 2021)
+(Stato 21 febbraio 2022)
 
 La Confederazione Svizzera («Svizzera») <br>e <br>il Regno Unito di Gran Bretagna e Irlanda del Nord («Regno Unito»)<br>(insieme «gli Stati» e singolarmente «lo Stato»),
 
@@ -813,7 +813,7 @@ Gli allegati (incluse le appendici) costituiscono parte integrante della present
 
 # Titolo V: Disposizioni transitorie e finali
 
-###### Art. 72 Entrata in vigore
+###### Art. 72[^3] Entrata in vigore
 
 La presente convenzione entra in vigore il primo giorno del terzo mese successivo alla data di ricevimento dell’ultima delle notifiche scritte degli Stati secondo cui essi soddisfano tutti i requisiti legali e costituzionali per l’entrata in vigore della presente convenzione.
 
@@ -856,7 +856,7 @@ Per determinare il diritto a prestazioni ai sensi della presente convenzione, oc
 
 ###### Art. 77 Relazioni con la convenzione del 1968
 
-<sup>(1)</sup> La convenzione del 1968[^3] tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Svizzera («Convenzione del 1968») continua ad applicarsi all’Isola di Man, a Jersey, Guernsey, Alderney, Herm e Jethou.
+<sup>(1)</sup> La convenzione del 1968[^4] tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Svizzera («Convenzione del 1968») continua ad applicarsi all’Isola di Man, a Jersey, Guernsey, Alderney, Herm e Jethou.
 
 <sup>(2)</sup> Fatto salvo il paragrafo 3, la convenzione del 1968 cessa di applicarsi, dalla data di entrata in vigore della presente convenzione, all’Inghilterra, alla Scozia, al Galles e all’Irlanda del Nord.
 
@@ -1112,7 +1112,7 @@ Regno Unito
 
 Svizzera
 
-- (a) Le prestazioni complementari (legge federale del 6 ottobre 2006[^4] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità) e le prestazioni analoghe previste dalle legislazioni cantonali.
+- (a) Le prestazioni complementari (legge federale del 6 ottobre 2006[^5] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità) e le prestazioni analoghe previste dalle legislazioni cantonali.
 - (b) Le prestazioni non contributive di tipo misto in caso di disoccupazione, previste dalle legislazioni cantonali.
 
 ## Parte 2 Prestazioni per l’assistenza a lungo termine (art. 6 par. 4 lett. d)
@@ -1129,7 +1129,7 @@ Regno Unito
 
 Svizzera
 
-Gli assegni per grandi invalidi previsti dalla legge federale svizzera del 19 giugno 1959[^5] sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946[^6] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre 1999[^7].
+Gli assegni per grandi invalidi previsti dalla legge federale svizzera del 19 giugno 1959[^6] sull’assicurazione per l’invalidità (LAI) e dalla legge federale del 20 dicembre 1946[^7] sull’assicurazione per la vecchiaia e per i superstiti (LAVS), modificata l’8 ottobre 1999[^8].
 
 ## Parte 3 Pagamenti collegati a un settore di sicurezza sociale elencato all’articolo 6 paragrafo 1 che sono erogati per coprire le spese di riscaldamento durante la stagione fredda (art. 6 par. 4 lett. f)
 
@@ -1208,8 +1208,9 @@ I cittadini del Regno Unito hanno diritto, alle stesse condizioni dei cittadini 
 
 [^1]: RS 0.142.301
 [^2]: RS 0.142.40
-[^3]: RS 0.831.109.367.1
-[^4]: RS 831.30
-[^5]: RS 831.20
-[^6]: RS 831.10
-[^7]: RU 2002 701
+[^3]: La correzione del 21 feb. 2022 concerne soltanto il testo francese (RU 2022 108).
+[^4]: RS 0.831.109.367.1
+[^5]: RS 831.30
+[^6]: RS 831.20
+[^7]: RS 831.10
+[^8]: RU 2002 701
