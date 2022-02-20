@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.20"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2022-02-05"
-source: "https://www.lexfind.ch/tolv/213706/de"
+version: "2022-02-21"
+source: "https://www.lexfind.ch/tolv/213848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33481"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ Kanton Zug
 Verordnung
 über Massnahmen zur Bekämpfung der COVID-19Epidemie
 (COVID-19-Verordnung)
-Vom 1. Juni 2021 (Stand 5. Februar 2022)
+Vom 1. Juni 2021 (Stand 21. Februar 2022)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
 Krankheiten des Menschen vom 8. September 2012 (Epidemiengesetz,
-EpG)1), Art. 16, 17, 18 und 23 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020
+EpG)1), Art. 6a bis 6bquinquies der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020
 (Covid-19-Verordnung besondere Lage)2), § 56 Abs. 1 des Gesetzes über
 das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008 (Gesundheitsgesetz, GesG)3) und § 6 Abs. 1 des Gesetzes über die Organisation der
 Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)4), *
@@ -30,12 +30,11 @@ beschliesst:
 1
 Die Sicherheitsdirektion entscheidet über die Erteilung von Bewilligungen
 für
-a) * Grossveranstaltungen im Sinne von Art. 16 und 17 der Covid-19-Verordnung besondere Lage5),
+a) * Grossveranstaltungen im Sinne von Art. 6a bis Art. 6bter der Covid-19Verordnung besondere Lage5),
 b) * …
-c) * grosse Fach- und Publikumsmessen im Sinne von Art. 18 der Covid19-Verordnung besondere Lage6).
-2
-Sie kann die Bewilligungen bedingt oder mit Auflagen erteilen und in
-Wiedererwägung ziehen.
+b1) * Pilotversuche zur Durchführung von Grossveranstaltungen im Sinne
+von Art. 6bquater der COVID-19-Verordnung besondere Lage6) und
+
 1)
 2)
 3)
@@ -55,18 +54,25 @@ GS 2021/029
 1
 
 821.20
+c) * grosse Fach- und Publikumsmessen im Sinne von Art. 6bquinquies der
+Covid-19-Verordnung besondere Lage7).
+2
+Sie kann die Bewilligungen bedingt oder mit Auflagen erteilen und in
+Wiedererwägung ziehen.
 3
-4
-
 Der Widerruf von Bewilligungen bleibt dem Regierungsrat vorbehalten.
+4
 …*
-
+4a
+Über die Auswahl der Veranstaltungsgesuche, welche als Pilotversuche
+im Sinne von Art. 6bquater der Covid-19-Verordnung besondere Lage4) bewilligt werden sollen, entscheidet die Sicherheitsdirektion nach Rücksprache
+mit der Gesundheitsdirektion. *
 § 2
 1
 Der Kantonsarzt veröffentlicht mindestens zweimal wöchentlich eine
 Einschätzung
 a) zur epidemiologischen Lage im Kanton,
-b) zu dessen Kapazitäten zur Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Art. 33 EpG7) sowie
+b) zu dessen Kapazitäten zur Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Art. 33 EpG5) sowie
 c) zu dessen Kapazitäten in der Gesundheitsversorgung, um sowohl COVID-19-Patientinnen und -Patienten als auch andere Patientinnen und
 Patienten uneingeschränkt versorgen zu können, unter Einschluss der
 Durchführung medizinisch nicht dringender Eingriffe.
@@ -77,12 +83,9 @@ Durchführung medizinisch nicht dringender Eingriffe.
 § 4*
 Massnahmen in Schulen ab Primarstufe
 1
-In den Innenräumen der Schulen ab Primarstufe muss jede Person eine Gesichtsmaske tragen. *
+…*
 2
-Keine Maskentragepflicht nach Abs. 1 gilt:
-a) für den Unterricht, wenn dieser sitzend am Pult erfolgt;
-b) für den Turn- und Sportunterricht;
-c) für den Unterricht mit Blasinstrumenten.
+…*
 3
 Die Gesundheitsdirektion kann Vorschriften betreffend die Durchführung
 von Tests erlassen. Sie kann die Teilnahme für die Lehrer- und die Schülerschaft sowie für weiteres während der Unterrichtszeiten tätiges Personal für
@@ -92,13 +95,16 @@ obligatorisch erklären. *
 …*
 2
 …*
-
 7)
+4)
+5)
 
 2
 
 Massnahmen im Gesundheitsbereich
 
+SR 818.101.26
+SR 818.101.26
 SR 818.101
 
 821.20
@@ -132,6 +138,13 @@ Beschluss
 30.11.2021
 30.11.2021
 30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 07.12.2021
 07.12.2021
 21.12.2021
@@ -146,12 +159,19 @@ Beschluss
 Inkrafttreten
 01.06.2021
 02.12.2021
+21.02.2022
+02.12.2021
+21.02.2022
+02.12.2021
+21.02.2022
+02.12.2021
+21.02.2022
+02.12.2021
+21.02.2022
 02.12.2021
 02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
-02.12.2021
+21.02.2022
+21.02.2022
 10.12.2021
 10.12.2021
 24.12.2021
@@ -164,12 +184,19 @@ Inkrafttreten
 Element
 Erlass
 Ingress
+Ingress
+§ 1 Abs. 1, a)
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
+§ 1 Abs. 1, b1)
+§ 1 Abs. 1, c)
 § 1 Abs. 1, c)
 § 1 Abs. 4
+§ 1 Abs. 4a
 §3
 §4
+§ 4 Abs. 1
+§ 4 Abs. 2
 §3
 § 4 Abs. 1
 §5
@@ -183,11 +210,18 @@ Ingress
 Erstfassung
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 eingefügt
@@ -199,6 +233,13 @@ aufgehoben
 
 GS Fundstelle
 GS 2021/029
+GS 2021/063
+GS 2021/063
+GS 2021/063
+GS 2021/063
+GS 2021/063
+GS 2021/063
+GS 2021/063
 GS 2021/063
 GS 2021/063
 GS 2021/063
@@ -221,14 +262,21 @@ GS 2022/009
 Element
 Erlass
 Ingress
+Ingress
+§ 1 Abs. 1, a)
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
+§ 1 Abs. 1, b1)
+§ 1 Abs. 1, c)
 § 1 Abs. 1, c)
 § 1 Abs. 4
+§ 1 Abs. 4a
 §3
 §3
 §4
 § 4 Abs. 1
+§ 4 Abs. 1
+§ 4 Abs. 2
 § 4 Abs. 3
 §5
 § 5 Abs. 1
@@ -244,9 +292,16 @@ Beschluss
 30.11.2021
 30.11.2021
 30.11.2021
-07.12.2021
+30.11.2021
+30.11.2021
+30.11.2021
+30.11.2021
 30.11.2021
 07.12.2021
+30.11.2021
+30.11.2021
+07.12.2021
+30.11.2021
 01.02.2022
 21.12.2021
 21.12.2021
@@ -257,14 +312,21 @@ Beschluss
 Inkrafttreten
 01.06.2021
 02.12.2021
+21.02.2022
+21.02.2022
 02.12.2021
 02.12.2021
+21.02.2022
 02.12.2021
+21.02.2022
 02.12.2021
+21.02.2022
 02.12.2021
 10.12.2021
 02.12.2021
+21.02.2022
 10.12.2021
+21.02.2022
 05.02.2022
 24.12.2021
 27.12.2021
@@ -276,13 +338,20 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
-aufgehoben
+geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
 aufgehoben
 eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -298,9 +367,16 @@ GS 2021/063
 GS 2021/063
 GS 2021/063
 GS 2021/063
-GS 2021/070
+GS 2021/063
+GS 2021/063
+GS 2021/063
+GS 2021/063
 GS 2021/063
 GS 2021/070
+GS 2021/063
+GS 2021/063
+GS 2021/070
+GS 2021/063
 GS 2022/009
 GS 2021/076
 GS 2021/076
