@@ -3,20 +3,20 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/44"
 title: "Convenzione del 29 luglio 1960 sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Protocollo addizionale del 28 gennaio 1964, dal Protocollo del 16 novembre 1982 e dal Protocollo del 12 febbraio 2004"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/44/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2022-44-20220101-it-xml-2.xml"
+version: "2022-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/44/20220221/it/xml/fedlex-data-admin-ch-eli-cc-2022-44-20220221-it-xml-3.xml"
 format: "akn"
 ---
 
 0.732.44
 
-RU **2022** 44; FF **2007** 4957
+<sup></sup>RU **2022** 44; FF **2007** 4957
 
 Convenzione del 29 luglio 1960<br>sulla responsabilità civile nel campo dell’energia nucleare, emendata dal Protocollo addizionale del 28 gennaio 1964, dal Protocollo del 16 novembre 1982 e dal Protocollo del 12 febbraio 2004[^1]
 
 Conclusa a Parigi il 29 luglio 1960<br>Approvata dall’Assemblea federale il 13 giugno 2008[^2]<br>Strumento di ratifica depositato dalla Svizzera il 9 marzo 2009<br>Entrata in vigore per la Svizzera il 1° gennaio 2022
 
-(Stato 1° gennaio 2022)
+(Stato 21 febbraio 2022)
 
 *Testo originale*
 
@@ -320,7 +320,7 @@ Entrate in vigore per la Svizzera il 1° gennaio 2022
 - – Esclusione di piccole quantità di sostanze nucleari al di fuori di un impianto nucleare dal campo d’applicazione della Convenzione sulla responsabilità civile nel campo dell’energia nucleare[^11]
 - – Esclusione di determinate categorie di sostanze nucleari[^12]
 
-# Campi d’applicazione l’11 gennaio 2022[^13]:
+# Campi d’applicazione il 21 febbraio 2022[^13]:
 
 ## Convenzione del 29 luglio 1960 e Protocollo addizionale <br>del 28 gennaio 1964
 
@@ -353,9 +353,9 @@ Entrate in vigore per la Svizzera il 1° gennaio 2022
 | Spagna[^14] | 30 aprile | 1965 | 1° aprile | 1968 |
 | Svezia* | 1° aprile | 1968 | 1° aprile | 1968 |
 | Svizzera* | 9 marzo | 2009 | 1° gennaio | 2022 |
-| Turchia | 10 ottobre | 1961 | 1° aprile | 1968 |
+| Turchia* | 10 ottobre | 1961 | 1° aprile | 1968 |
 | Turchia[^15] | 5 aprile | 1968 | 5 aprile | 1968 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito internet dell’Agenzia per l’energia nucleare dell’OCSE (NEA): www.oecd-nea.org > Topics > Nuclear Law > <br>Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy > Resources o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> La Convenzione e il Protocollo addizionale non si applicano alle Isole Faeröer.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francesi e inglesi si possono consultare sul sito internet dell’Agenzia per l’energia nucleare dell’OCSE (NEA): www.oecd-nea.org > Topics > Nuclear Law > <br>Nuclear liability > the 1960 Paris Convention on Third Party Liability in the Field of Nuclear Energy > Resources o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 # Protocollo di modifica del 16 novembre 1982 della Convenzione del 29 luglio 1960
 
@@ -386,7 +386,7 @@ Entrate in vigore per la Svizzera il 1° gennaio 2022
 | Svizzera | 9 marzo | 2009 | 1° gennaio | 2022 |
 | Turchia | 21 gennaio | 1986 | 7 ottobre | 1988 |
 
-# Protocollo di modifica del 12 febbraio 2004 della Convenzione del 29 luglio 1960
+# rotocollo di modifica del 12 febbraio 2004 della Convenzione del 29 luglio 1960
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -405,6 +405,7 @@ Entrate in vigore per la Svizzera il 1° gennaio 2022
 | Spagna<sup>a</sup> | 1° gennaio | 2022 | 1° gennaio | 2022 |
 | Svezia <sup>a</sup> | 1° gennaio | 2022 | 1° gennaio | 2022 |
 | Svizzera <sup>a</sup> | 9 marzo | 2009 | 1° gennaio | 2022 |
+| Turchia | 4 gennaio | 2022 A | 4 gennaio | 2022 |
 | <sup>a</sup> Conformemente dell’art. 20 della Conv. di Parigi e alla richiesta delle Parti contraenti di registrare il deposito dei loro strumenti di ratifica, accettazione o approvazione il 1° gen. 2022, il Prot. del 2004 è entrato in vigore il 1° gen. 2022 per tutte le Parti contraenti della Conv. di Parigi che hanno ratificato, accettato o approvato il Prot. del 2004 fino a tale data.[tab] |  |  |  |  |
 
 # Riserve
