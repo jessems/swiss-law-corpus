@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Abkommen vom 9. September 2021 zur Koordinierung der sozialen Sicherheit zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland"
 lang: "de"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20211101/de/xml/fedlex-data-admin-ch-eli-cc-2021-818-20211101-de-xml-1.xml"
+version: "2022-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220221/de/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220221-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Abkommen <br>zur Koordinierung der sozialen Sicherheit zwischen der Schweizerisc
 
 Abgeschlossen am 9. September 2021 <br>Provisorisch angewendet durch Notenaustausch ab 1. November 2021
 
-(Stand am 1. November 2021)
+(Stand am 21. Februar 2022)
 
 Die Schweizerische Eidgenossenschaft («Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(«Vereinigtes Königreich») (zusammen «die Staaten» und einzeln «der Staat»)
 
@@ -807,7 +807,7 @@ Die Anhänge (Anlagen eingeschlossen) sind integrierende Bestandteile dieses Abk
 
 # Titel V: Übergangs- und Schlussbestimmungen
 
-###### Art. 72 Inkrafttreten
+###### Art. 72[^3] Inkrafttreten
 
 Dieses Abkommen tritt am ersten Tag des dritten Monats in Kraft, der auf den Eingang der schriftlichen Notifikation des letzten der beiden Staaten folgt, dass sie alle gesetzlichen und verfassungsrechtlichen Voraussetzungen für das Inkrafttreten dieses Abkommens erfüllen.
 
@@ -850,7 +850,7 @@ Für die Feststellung des Leistungsanspruchs nach diesem Abkommen wird auch Folg
 
 ###### Art. 77 Verhältnis zum Abkommen von 1968
 
-<sup>(1)</sup> Das Abkommen zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit aus dem Jahr 1968[^3] (Abkommen von 1968) gilt weiterhin für die Inseln Man, Jersey, Guernsey, Alderney, Herm und Jethou.
+<sup>(1)</sup> Das Abkommen zwischen der Schweiz und dem Vereinigten Königreich von Grossbritannien und Nordirland über Soziale Sicherheit aus dem Jahr 1968[^4] (Abkommen von 1968) gilt weiterhin für die Inseln Man, Jersey, Guernsey, Alderney, Herm und Jethou.
 
 <sup>(2)</sup> Ab dem Zeitpunkt des Inkrafttretens dieses Abkommens ist das Abkommen von 1968 für England, Schottland, Wales und Nordirland nicht mehr anzuwenden, vorbehaltlich des Absatzes 3.
 
@@ -1582,7 +1582,7 @@ Die ersuchte Partei ist nicht verpflichtet:
 Verjährungsfristen werden wie folgt geregelt:
 
 - a) nach dem geltenden Recht des Staates der ersuchenden Partei, soweit es die Forderung oder den Vollstreckungstitel betrifft; und
-- b) nach dem geltenden Recht des Staates der ersuchenden Partei, soweit es die Forderung oder den Vollstreckungstitel betrifft; und
+- b) nach dem geltenden Recht des Staates der ersuchten Partei, soweit es die Vollstreckungsmassnahmen betrifft.
 
 <sup>(2)</sup> Die Verjährungsfristen nach dem im Staat der ersuchten Partei geltenden Recht beginnen ab dem Zeitpunkt der unmittelbaren Anerkennung oder ab dem Zeitpunkt der Zustimmung, Anerkennung, Ergänzung oder Ersetzung nach Artikel 60 dieses Anhangs.
 
@@ -1649,7 +1649,7 @@ Vereinigtes Königreich
 
 Schweiz
 
-- a) Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006[^4] über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
+- a) Ergänzungsleistungen (Bundesgesetz vom 6. Oktober 2006[^5] über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
 - b) Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach kantonalen Rechtsvorschriften.
 
 ## Teil 2: Leistungen bei Pflegebedürftigkeit (Artikel 6 Absatz 4 Buchstabe d)
@@ -1666,7 +1666,7 @@ Vereinigtes Königreich
 
 Schweiz
 
-Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959[^5] über die Invalidenversicherung (IVG) und des Bundesgesetzes vom 20. Dezember 1946[^6] über die Alters- und Hinterlassenenversicherung (AHVG) in der geänderten Fassung vom 8. Oktober 1999[^7].
+Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959[^6] über die Invalidenversicherung (IVG) und des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung (AHVG) in der geänderten Fassung vom 8. Oktober 1999[^8].
 
 ## Teil 3: Zahlungen, die mit einem Zweig der sozialen Sicherheit verbunden sind, der in Artikel 6 Absatz 1 aufgeführt ist, und die zur Deckung der Heizkosten bei kaltem Wetter erbracht werden (Artikel 6 Absatz 4 Buchstabe f)
 
@@ -1745,8 +1745,9 @@ Staatsangehörige des Vereinigtes Königreichs haben unter denselben Voraussetzu
 
 [^1]: SR 0.142.301
 [^2]: SR 0.142.40
-[^3]: SR 0.831.109.367.1
-[^4]: SR 831.30
-[^5]: SR 831.20
-[^6]: SR 831.10
-[^7]: AS 2002 701
+[^3]: Die Berichtigung vom 21. Febr. 2022 betrifft nur den französischen Text (AS 2022 108).
+[^4]: SR 0.831.109.367.1
+[^5]: SR 831.30
+[^6]: SR 831.20
+[^7]: SR 831.10
+[^8]: AS 2002 701

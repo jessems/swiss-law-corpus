@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/818"
 title: "Convention du 9 septembre 2021 sur la coordination de la sécurité sociale entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord"
 lang: "fr"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-818-20211101-fr-xml-1.xml"
+version: "2022-02-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/818/20220221/fr/xml/fedlex-data-admin-ch-eli-cc-2021-818-20220221-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Convention <br>sur la coordination de la sécurité sociale <br>entre la Conféd
 
 Conclue le 9 septembre 2021<br>Appliquée provisoirement par échange de notes dès le 1<sup>er</sup> novembre 2021
 
-(Etat le 1<sup>er</sup> novembre 2021)
+(Etat le 21 février 2022)
 
 La Confédération suisse («Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord («Royaume-Uni») (ensemble «les États» et individuellement «l’État»)
 
@@ -810,9 +810,9 @@ Les annexes (y compris les appendices) font partie intégrante de la présente c
 
 # Titre V Dispositions transitoires et finales
 
-###### Art. 72 Entrée en vigueur
+###### Art. 72[^3] Entrée en vigueur
 
-Les autorités compétentes des États notifient au Comité administratif mixte toute modification de leur législation relative aux branches de la sécurité sociale visées à l’art. 6, par. 1, qui affecte ou est susceptible d’affecter la mise en œuvre de la présente convention.
+Le présent accord entre en vigueur le 1<sup>er</sup> jour du 3<sup>ème</sup> mois suivant la réception de la notification écrite par le dernier des deux États qu’ils ont rempli toutes les conditions légales et constitutionnelles requises pour l’entrée en vigueur du présent accord.
 
 ###### Art. 73 Application provisoire
 
@@ -853,7 +853,7 @@ Sont également pris en considération pour la détermination du droit aux prest
 
 ###### Art. 77 Relation avec la Convention de 1968
 
-<sup>(1)</sup> La Convention de 1968 entre la Suisse et le Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord (la Convention de 1968)[^3] continue à s’appliquer à l’Île de Man, Jersey, Guernesey, Alderney, Herm et Jethou.
+<sup>(1)</sup> La Convention de 1968 entre la Suisse et le Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord (la Convention de 1968)[^4] continue à s’appliquer à l’Île de Man, Jersey, Guernesey, Alderney, Herm et Jethou.
 
 <sup>(2)</sup> La Convention de 1968 cesse de s’appliquer à l’Angleterre, à l’Écosse, au Pays de Galles et à l’Irlande du Nord à partir de la date d’entrée en vigueur de la présente convention, sous réserve du par. 3.
 
@@ -1107,7 +1107,7 @@ Royaume-Uni
 
 Suisse
 
-- a) Les prestations complémentaires (loi fédérale sur les prestations complémentaires à l’AVS et à l’AI du 6 octobre 2006[^4]) et prestations similaires prévues par les législations cantonales.
+- a) Les prestations complémentaires (loi fédérale sur les prestations complémentaires à l’AVS et à l’AI du 6 octobre 2006[^5]) et prestations similaires prévues par les législations cantonales.
 - b) Les prestations non contributives de type mixte en cas de chômage prévues par les législations cantonales.
 
 ## Partie 2 Prestations pour des soins de longue durée (Art. 6, par. 4, let. d)
@@ -1124,7 +1124,7 @@ Royaume-Uni
 
 Suisse
 
-Les allocations pour impotents prévues par la loi fédérale sur l’assurance-invalidité du 19 juin 1959 (LAI)[^5] et par la loi fédérale sur l’assurance-vieillesse et survivants du 20 décembre 1946 (LAVS) [^6], dans leurs versions révisées du 8 octobre 1999[^7].
+Les allocations pour impotents prévues par la loi fédérale sur l’assurance-invalidité du 19 juin 1959 (LAI)[^6] et par la loi fédérale sur l’assurance-vieillesse et survivants du 20 décembre 1946 (LAVS) [^7], dans leurs versions révisées du 8 octobre 1999[^8].
 
 ## Partie 3 Paiements liés à une branche de la sécurité sociale visée à l’art. 6, par. 1, et versés pour couvrir les frais de chauffage par temps froid (Art. 6, par. 4, let. f))
 
@@ -1203,8 +1203,9 @@ Les ressortissants du Royaume-Uni ont droit, sous les mêmes conditions que les 
 
 [^1]: RS 0.142.301
 [^2]: RS 0.142.40
-[^3]: RS 0.831.109.367.1
-[^4]: RS 831.30
-[^5]: RS 831.20
-[^6]: RS 831.10
-[^7]: RU 2002 701
+[^3]: Erratum du 21 fév. 2022 (RO 2022 108).
+[^4]: RS 0.831.109.367.1
+[^5]: RS 831.30
+[^6]: RS 831.20
+[^7]: RS 831.10
+[^8]: RU 2002 701
