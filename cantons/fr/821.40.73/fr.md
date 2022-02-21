@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-11-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6991/show_as_json"
+version: "2022-02-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/7268/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 30.11.2021)
+du 10.11.2020 (version entrée en vigueur le 22.02.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -52,44 +52,13 @@ Arrête:
 - c) …
 - d) prévenir la propagation du coronavirus (COVID-19) et interrompre les chaînes de transmission.
 
-###### Art. 2 Rassemblements et manifestations
-
-<sup>1</sup> …
-
-<sup>1a</sup> …
-
-<sup>2</sup> …
-
-<sup>3</sup> Les événements et manifestations autorisés en vertu de l'article 6 de l'ordonnance fédérale COVID-19 situation particulière doivent avoir un plan de protection, qui prévoit un système d'information clair, la gestion des flux ainsi que la désinfection obligatoire des mains. L'organisateur doit garantir l'élaboration et la mise en œuvre du plan de protection, qui doit en tout temps être disponible pour les autorités. Il peut prévoir de collecter de manière électronique les coordonnées des participants et participantes, de les conserver durant quatorze jours, puis de les détruire.
-
-<sup>3a</sup> …
-
-<sup>4</sup> Dans des cas exceptionnels, une dérogation à l'interdiction des manifestations prévues par le droit fédéral peut être accordée par le préfet, en coordination avec le Service du médecin cantonal et la Police cantonale, notamment en cas d'impossibilité absolue de report et de réunion en non-présentiel et à la condition que la manifestation réponde à un intérêt prépondérant.
-
-<sup>5</sup> Le comité d'une association de communes peut, par décision notifiée par écrit ou sous forme électronique au plus tard quatre jours avant l'assemblée de délégué‑e‑s, quel que soit le nombre prévu de participants et participantes, sans respecter le délai de convocation et à la condition que l'objet s'y prête, imposer aux délégué‑e‑s d'exercer leurs droits exclusivement:
-
-- a) par écrit ou sous forme électronique, ou
-- b) par l'intermédiaire d'un ou d'une délégué‑e unique assurant la représentation des voix de la commune.
-
-<sup>6</sup> Lorsque, sur l'espace public et dans une situation de forte affluence, les mesures de prévention ne sont pas respectées, les communes peuvent définir des zones de forte affluence au sens de l'article 3c al. 2 de l'ordonnance fédérale COVID-19 situation particulière, dans lesquelles le port du masque facial est obligatoire en vertu de cette disposition. Elles fixent le périmètre ainsi que les horaires auxquels cette obligation s'applique, en coordination avec la Police cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
+###### Art. 2 …
 
 ###### Art. 2a …
 
 ###### Art. 3 …
 
-###### Art. 3a Etablissements publics
-
-<sup>1</sup> …
-
-<sup>2</sup> …
-
-<sup>3</sup> …
-
-<sup>4</sup> …
-
-<sup>5</sup> Les modalités de la mise en œuvre de la collecte des données peuvent être précisées par voie d'ordonnance de la Direction de la santé et des affaires sociales ou de la Direction de la sécurité et de la justice, conformément à l'article 5 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration.
-
-<sup>6</sup> Les indications qui se réfèrent aux établissements publics sont également valables pour les manifestations.
+###### Art. 3a …
 
 ###### Art. 3b …
 
@@ -101,49 +70,19 @@ Arrête:
 
 <sup>2</sup> Sont considérées comme institutions à risque au sens de la présente ordonnance les hôpitaux, les cliniques, la maison de naissance, les services d'ambulances, les établissements et foyers de jour pour personnes âgées, les services d'aide et de soins à domicile ainsi que les institutions spécialisées pour les personnes en situation de handicap et souffrant d'addiction.
 
-<sup>3</sup> Le certificat COVID-19 est obligatoire pour les visites dans les institutions à risque. Ces dernières doivent prévoir des exceptions, notamment pour les situations de fin de vie et les urgences.
+<sup>3</sup> …
 
-###### Art. 4a Institutions à risque – Personnel
+###### Art. 4a …
 
-<sup>1</sup> Le personnel en contact avec les personnes prises en charge dans les institutions à risque (ci-après: personnel concerné) doit prouver qu'il est titulaire d'un certificat COVID-19 valable au sens de la législation fédérale ou qu'il dispose d'un test négatif au COVID-19 réalisé dans le cadre du testing en entreprise.
+###### Art. 4b …
 
-<sup>2</sup> L'institution met en place une procédure de tests pour son personnel concerné qui ne dispose pas d'un certificat COVID-19 valable, dans le respect de la procédure cantonale relative aux tests répétitifs à large échelle.
+###### Art. 4c …
 
-<sup>3</sup> L'institution est responsable de contrôler les exigences prévues à l'alinéa 1.
+###### Art. 4d …
 
-<sup>4</sup> L'institution tient une liste du personnel vacciné ou guéri disposant d'un certificat COVID-19 en veillant à respecter la législation sur la protection des données. Elle communique régulièrement le nombre de personnes vaccinées ou guéries au Service du médecin cantonal.
+###### Art. 4e …
 
-<sup>5</sup> Les exigences prévues pour le personnel concerné s'appliquent par analogie aux intervenants et intervenantes extérieurs en contact avec les personnes prises en charge.
-
-###### Art. 4b Institutions à risque – Contrôle et sanctions
-
-<sup>1</sup> Le Service du médecin cantonal est compétent pour contrôler le respect des prescriptions de l'article 4a par des moyens appropriés, notamment une vérification sur place.
-
-<sup>2</sup> La violation des prescriptions de l'article 4a peut faire l'objet d'une sanction conformément à la LEp.
-
-###### Art. 4c Police cantonale – Personnel
-
-<sup>1</sup> Lorsque les circonstances et les missions l'exigent, tout ou partie du personnel de la Police cantonale peut, par analogie à l'article 4a, être astreint à prouver qu'il est titulaire d'un certificat COVID-19 valable au sens de la législation fédérale ou qu'il dispose d'un test négatif au COVID-19.
-
-<sup>2</sup> La Police cantonale tient une liste du personnel vacciné ou guéri disposant d'un certificat COVID-19 en veillant à respecter la législation sur la protection des données. Elle communique chaque mois le nombre de personnes vaccinées ou guéries à la Direction de la sécurité et de la justice.
-
-###### Art. 4d Police cantonale – Contrôle et sanctions
-
-<sup>1</sup> La Police cantonale est compétente pour contrôler le respect des prescriptions de l'article 4c par des moyens appropriés.
-
-<sup>2</sup> La violation des prescriptions de l'article 4c peut faire l'objet d'une sanction conformément à la LEp.
-
-###### Art. 4e Inspecteurs des autres services intervenant dans le cadre du Groupe de coordination contrôles COVID (G3C COVID-19)
-
-<sup>1</sup> Lorsque les circonstances ou les missions l'exigent et que le certificat COVID-19 est obligatoire pour accéder au lieu contrôlé, ce dernier peut être exigible pour les inspecteurs des autres services intervenant dans le cadre du G3C COVID-19.
-
-<sup>2</sup> Les chefs des services précités sont compétents pour contrôler le respect des prescriptions de l'alinéa 1 par des moyens appropriés.
-
-<sup>3</sup> La violation des prescriptions de l'alinéa 1 peut faire l'objet d'une sanction conformément à la LEp.
-
-###### Art. 5 Structures d'accueil extrafamilial de jour
-
-<sup>1</sup> Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un plan de protection.
+###### Art. 5 …
 
 ###### Art. 6 …
 
@@ -161,21 +100,15 @@ Arrête:
 
 ###### Art. 13 …
 
-###### Art. 13a Dérogations
-
-<sup>1</sup> Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par la Direction de la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de conduite et des Directions concernées.
-
-<sup>2</sup> Lorsque des intérêts prépondérants l'exigent, des dérogations aux mesures prévues par la présente ordonnance peuvent être octroyées par la Direction de la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de conduite et des Directions concernées.
+###### Art. 13a …
 
 ###### Art. 14 Durée de validité
 
 <sup>1</sup> Les présentes mesures portent effet jusqu'à leur abrogation. En fonction de la situation sanitaire, elles peuvent être adaptées. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
 
-<sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
+<sup>2</sup> …
 
-###### Art. 15 Disposition transitoire – Remboursement des tests sérologiques
-
-<sup>1</sup> Les tests sérologiques sont remboursés aux personnes qui se vaccinent dans un délai d'un mois après leur test sérologique, jusqu'au 31 décembre 2021.
+###### Art. 15 …
 
 2020_145
 
@@ -321,6 +254,18 @@ Arrête:
 | 24.08.2021 | Art. 4e | introduit | 01.09.2021 | 2021_097 |
 | 30.11.2021 | Art. 4 al. 3 | modifié | 30.11.2021 | 2021_156 |
 | 30.11.2021 | Art. 15 | introduit | 30.11.2021 | 2021_156 |
+| 22.02.2022 | Art. 2 | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 3a | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 4 al. 3 | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 4a | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 4b | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 4c | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 4d | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 4e | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 5 | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 13a | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 14 al. 2 | abrogé | 22.02.2022 | 2022_023 |
+| 22.02.2022 | Art. 15 | abrogé | 22.02.2022 | 2022_023 |
 
 # Tableau des modifications – Par article
 
@@ -330,6 +275,7 @@ Arrête:
 | Art. 1 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 1 al. 2, a) | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 1 al. 2, c) | abrogé | 01.06.2021 | 01.06.2021 | 2021_063 |
+| Art. 2 | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 2 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 1 | abrogé | 19.01.2021 | 19.01.2021 | 2021_006 |
@@ -352,6 +298,7 @@ Arrête:
 | Art. 2a | abrogé | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3 | abrogé | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3a | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 3a al. 1 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 3a al. 1 | abrogé | 01.06.2021 | 01.06.2021 | 2021_063 |
@@ -407,11 +354,18 @@ Arrête:
 | Art. 4 al. 2 | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 al. 3 | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
 | Art. 4 al. 3 | modifié | 30.11.2021 | 30.11.2021 | 2021_156 |
+| Art. 4 al. 3 | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 4a | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4a | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 4b | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4b | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 4c | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4c | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 4d | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4d | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 4e | introduit | 24.08.2021 | 01.09.2021 | 2021_097 |
+| Art. 4e | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
+| Art. 5 | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 6 | abrogé | 17.08.2021 | 17.08.2021 | 2021_090 |
 | Art. 6 al. 1 | modifié | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 7 | abrogé | 17.08.2021 | 17.08.2021 | 2021_090 |
@@ -451,6 +405,7 @@ Arrête:
 | Art. 13 al. 4 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13 al. 5 | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13a | introduit | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 13a | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 13a al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13a al. 2 | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 14 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
@@ -463,4 +418,6 @@ Arrête:
 | Art. 14 al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 14 al. 1 | modifié | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 14 al. 1 | modifié | 17.08.2021 | 17.08.2021 | 2021_090 |
+| Art. 14 al. 2 | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
 | Art. 15 | introduit | 30.11.2021 | 30.11.2021 | 2021_156 |
+| Art. 15 | abrogé | 22.02.2022 | 22.02.2022 | 2022_023 |
