@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.22"
 title: "Règlement relatif à l’allocation unique de vie chère"
 lang: "fr"
-version: "2022-02-16"
-source: "https://www.lexfind.ch/tolv/213825/fr"
+version: "2022-02-22"
+source: "https://www.lexfind.ch/tolv/226328/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31662"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ unique de vie chère
 
 B 5 15.22
 
-du 9 février 2022
-(Entrée en vigueur : 16 février 2022)
+du 15 février 2023
+(Entrée en vigueur : 22 février 2023)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du
@@ -32,11 +32,14 @@ arrête :
 Art. 1
 Allocation unique de vie chère
 Le taux de l'allocation unique de vie chère, calculé au sens de l'article 14, alinéas 4 à 6, de la loi, s'élève pour
-l'année 2021 à 0,00%. En conséquence, aucune allocation n'est versée avec le traitement de janvier 2022.
+l'année 2022 à 2,07%. En conséquence, l’allocation est versée avec le traitement de janvier 2023.
 Art. 2
-Clause abrogatoire
-Le règlement relatif à l'allocation unique de vie chère, du 10 février 2021, est abrogé.
+Indice de référence
+L’indice de référence est celui de fin octobre 2022, soit 104,0 (base décembre 2020).
 Art. 3
+Clause abrogatoire
+Le règlement relatif à l'allocation unique de vie chère, du 9 février 2022, est abrogé.
+Art. 4
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -54,8 +57,8 @@ d'adoption
 Entrée en
 vigueur
 
-09.02.2022
+15.02.2023
 
-16.02.2022
+22.02.2023
 
 Source SILGENEVE PUBLIC, 1
