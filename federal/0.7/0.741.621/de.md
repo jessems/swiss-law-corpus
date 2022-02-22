@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR)"
 short: "ADR"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20210101-de-xml-1.xml"
+version: "2022-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220223/de/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220223-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ AS **1972**1073; BBl **1969**II 1
 
 Übersetzung*[^1]*
 
-Europäisches Übereinkommen <br>über die internationale Beförderung gefährlicher <br>Güter auf der Strasse
+Übereinkommen <br>über die internationale Beförderung gefährlicher <br>Güter auf der Strasse**[^2]**
 
 (ADR)
 
-Abgeschlossen in Genf am 30. September 1957 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1969[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1972 <br>In Kraft getreten für die Schweiz am 20. Juli 1972 <br>Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970 <br>und 30. Dezember 1971
+Abgeschlossen in Genf am 30. September 1957 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1969[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Juni 1972 <br>In Kraft getreten für die Schweiz am 20. Juli 1972 <br>Anhänge A und B geändert am 29. Januar 1968, 26. Oktober 1970 <br>und 30. Dezember 1971
 
-(Stand am 1. Januar 2021)
+(Stand am 23. Februar 2022)
 
 Im Bestreben, die Sicherheit der Beförderungen im internationalen Strassenverkehr zu erhöhen,
 
@@ -138,7 +138,7 @@ Die Mitgliedstaaten der Wirtschaftskommission für Europa und die Staaten, die n
 Jede vorgeschlagene Änderung der Anlagen gilt als angenommen, wenn nicht innerhalb von drei Monaten nach dem Tag der Übermittlung durch den Generalsekretär wenigstens ein Drittel der Vertragsparteien – oder fünf von ihnen, wenn das Drittel grösser ist als diese Zahl – dem Generalsekretär schriftlich die Ablehnung des Änderungsvorschlages mitteilt. Gilt die Änderung als angenommen, so tritt sie – mit Ausnahme der nachstehend aufgeführten Fälle – für alle Vertragsparteien nach Ablauf einer weiteren Frist von drei Monaten in Kraft:
 
 - a) Wenn die in Absatz 1 erwähnten anderen internationalen Abkommen entsprechend geändert worden sind oder voraussichtlich geändert werden, tritt die Änderung nach Ablauf einer Frist in Kraft, die der Generalsekretär so festsetzt, dass die Änderung möglichst gleichzeitig mit den beschlossenen oder zu erwartenden Änderungen der anderen Übereinkommen in Kraft tritt; die Frist muss jedoch mindestens einen Monat betragen.
-- b) Die Vertragspartei, welche die vorgeschlagene Änderung vorlegt, kann in ihrem Vorschlag eine Frist von mehr als drei Monaten für das Inkrafttreten der Änderung vorsehen, falls diese angenommen wird.[^3]
+- b) Die Vertragspartei, welche die vorgeschlagene Änderung vorlegt, kann in ihrem Vorschlag eine Frist von mehr als drei Monaten für das Inkrafttreten der Änderung vorsehen, falls diese angenommen wird.[^4]
 
 <sup>4.</sup> Der Generalsekretär teilt so bald wie möglich allen Vertragsparteien und allen nach Artikel 6 Absatz 1 in Betracht kommenden Staaten jede Einwendung mit, die er von den Vertragsparteien gegen eine vorgeschlagene Änderung erhalten hat.
 
@@ -183,7 +183,7 @@ Der Generalsekretär der Vereinten Nationen wird gebeten, eine amtliche Überset
 
 Unterzeichnungsprotokoll
 
-Bei der Unterzeichnung des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR) haben die gehörig Bevollmächtigten
+Bei der Unterzeichnung des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR) haben die gehörig Bevollmächtigten:
 
 - 1. In der Erwägung, dass die Bedingungen für die Beförderung gefährlicher Güter zur See nach und von dem Vereinigten Königreich wesentlich von denen der Anlage A des ADR abweichen und dass es nicht möglich ist, sie in absehbarer Zeit dem ADR anzupassen,
 - In Anbetracht dessen, dass das Vereinigte Königreich sich verpflichtet hat, zur Ergänzung der Anlage A einen besonderen Anhang vorzulegen, der Sondervorschriften für die Beförderung gefährlicher Güter auf der Strasse und zur See zwischen dem Festland und dem Vereinigten Königreich enthält,
@@ -250,8 +250,9 @@ Geltungsbereich am 19. Juni 2019
 | Ungarn* | 19. Juli | 1979 B | 19. August | 1979 |
 | Vereinigtes Königreich | 29. Juni | 1968 | 29. Juli | 1968 |
 | Zypern | 19. April | 2004 B | 19. Mai | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Gemeinsame schweizerische, bundesdeutsche und österreichische Übersetzung.
-[^2]: AS 1972 1069
-[^3]: Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 816).
+[^2]: Berichtigung vom 23. Febr. 2022 (AS 2022 127).
+[^3]: AS 1972 1069
+[^4]: Fassung gemäss Prot. vom 21. Aug. 1975, in Kraft seit 19. April 1985 (AS 1985 816).
