@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249"
 title: "Accordo del 30 settembre 1957 relativo al trasporto internazionale su strada delle merci pericolose (ADR)"
 short: "ADR"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20210101-it-xml-1.xml"
+version: "2022-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/1073_1085_1249/20220223/it/xml/fedlex-data-admin-ch-eli-cc-1972-1073_1085_1249-20220223-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Traduzione
 
-Accordo europeo<br>relativo al trasporto internazionale su strada<br>delle merci pericolose
+Accordo<br>relativo al trasporto internazionale su strada <br>delle merci pericolose**[^1]**
 
 (ADR)
 
 Conchiuso a Ginevra, il 30 settembre 1957
 
-Approvato dall’Assemblea federale il 4 dicembre 1969[^1]
+Approvato dall’Assemblea federale il 4 dicembre 1969[^2]
 
 Istrumento di ratificazione depositato il 20 giugno 1972
 
@@ -28,7 +28,7 @@ Entrata in vigore per la Svizzera il 20 luglio 1972
 
 Allegati A e B emendati il 29 gennaio 1968, 26 ottobre 1970 e 30 dicembre 1971
 
-(Stato 1° gennaio 2021)
+(Stato 23 febbraio 2022)
 
 Le parti contraenti,
 
@@ -144,7 +144,7 @@ I Paesi membri della Commissione economica per l’Europa e i Paesi ammessi alla
 Qualsiasi progetto di emendamento degli allegati sarà ritenuto accettato a meno che, entro un termine di tre mesi a decorrere dalla data alla quale il Segretario generale lo avrà trasmesso, un terzo almeno delle Parti contraenti, o cinque di esse ove un terzo fosse superiore a questo numero, non abbiano notificato per scritto al Segretario generale la loro opposizione all’emendamento proposto. Se sarà ritenuto accettato, l’emendamento entrerà in vigore per tutte le Parti contraenti allo scadere di un nuovo termine di tre mesi, salvo nei casi qui di seguito:
 
 - a) ove emendamenti analoghi siano stati apportati o saranno presumibilmente apportati agli altri accordi internazionali di cui al paragrafo 1 del presente articolo, l’emendamento entrerà in vigore allo scadere di un termine che sarà stabilito dal Segretario generale in modo da permettere, nella misura del possibile, l’entrata in vigore simultanea del detto emendamento e di quelli che sono stati o saranno presumibilmente apportati a tali altri accordi; tuttavia il termine non sarà inferiore a un mese;
-- b) la Parte contraente che presenta il progetto di emendamento potrà specificare nella sua proposta un termine di durata superiore a tre mesi per l’entrata in vigore dell’emendamento accettato.[^2]
+- b) la Parte contraente che presenta il progetto di emendamento potrà specificare nella sua proposta un termine di durata superiore a tre mesi per l’entrata in vigore dell’emendamento accettato.[^3]
 
 <sup>4.</sup> Il Segretario generale comunicherà quanto prima possibile a tutte e Parti contraenti e a tutti i Paesi indicati al paragrafo 1 dell’articolo 6 le obiezioni ricevute dalle Parti contraenti contro una proposta di modifica.
 
@@ -259,5 +259,6 @@ Campo d’applicazione il 19 giugno 2019
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup>Al Regno in Europa. |  |  |  |  |
 
-[^1]: RU 1972 1249; FF 1969 II 1 RU 1972 1245
-[^2]: Nuovo testo giusta il Prot. d’emendamento, entrato in vigore il 19 apr. 1985 (RU 1985 816).
+[^1]: RU 1972 1249; FF 1969 II 1
+[^2]: 1 Correzione del 23 feb. 2022 (RU 2022 127). RU 1972 1245
+[^3]: Nuovo testo giusta il Prot. d’emendamento, entrato in vigore il 19 apr. 1985 (RU 1985 816).
