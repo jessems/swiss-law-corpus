@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220217-de-xml-1.xml"
+version: "2022-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220223/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220223-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 17. Februar 2022)
+vom 4. Juni 2021 (Stand am 23. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -734,6 +734,7 @@ Anhang 5
   - – Albanien
   - – Andorra
   - – Armenien
+  - – Benin
   - – Cabo Verde
   - – El Salvador
   - – Färöer-Inseln
@@ -762,6 +763,7 @@ Anhang 5
   - – Vereinigte Arabische Emirate
 - 2.3
   Anerkannt sind die Impfzertifikate, die in Übereinstimmung mit der Verordnung (EU) 2021/953 interoperabel sind und die von den folgenden Staaten und Regionen ausgestellt wurden:
+  - – Jordanien
   - – Libanon
   - – Tunesien
 - 2.4 Impfzertifikate sind nur anerkannt, wenn sie für Impfungen mit einem Impfstoff ausgestellt wurden, der die Anforderungen nach Ziffer 1.2 erfüllt.
@@ -848,7 +850,7 @@ Anhang 6
 [^64]: Fassung gemäss Ziff. I der V vom 19. Jan. 2022 (Covid-Genesungszertifikate für Antigen-Schnelltests), in Kraft seit 24. Jan. 2022 (AS 2022 20).
 [^65]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022 (Auslaufen der nur in der Schweiz gültigen Covid-19-Zertifikate), in Kraft seit 17. Febr. 2022 (AS 2022 99).
 [^66]: AS 2021 653
-[^67]: AS 2022 20, 56
+[^67]: AS 2022 20, 21, 60
 [^68]: AS 2021 653
 [^69]: AS 2021 653, 813
 [^70]: SR 818.101.24

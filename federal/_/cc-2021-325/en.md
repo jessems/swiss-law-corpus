@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220217/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220217-en-xml-1.xml"
+version: "2022-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220223/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220223-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 17 February 2022)
+of 4 June 2021 (Status as of 23 February 2022)
 
 The Swiss Federal Council,
 
@@ -737,6 +737,7 @@ Annex 5
 - – Albania
 - – Andorra
 - – Armenia
+- – Benin
 - – Cape Verde
 - – El Salvador
 - – Faroe Islands
@@ -766,6 +767,7 @@ Annex 5
   - – United Arab Emirates
 - 2.3
   Vaccination certificates that are interoperable in accordance with Regulation (EU) 2021/953 and have been issued by the following states and regions are recognised:
+  - – Jordan
   - – Lebanon
   - – Tunisia
 - 2.4 Vaccination certificates are only recognised if they have been issued for vaccinations with a vaccine that meets the requirements of number 1.2.
@@ -852,7 +854,7 @@ Annex 6
 [^64]: Amended by No I of the O of 19 Jan. 2022 (COVID Recovery Certificates for Rapid Antigen Tests), in force since 24 Jan. 2022 (AS 2022 20).
 [^65]: Inserted by No I of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force since 17 Feb. 2022 (AS 2022 99).
 [^66]: AS 2021 653
-[^67]: AS 2022 20, 56
+[^67]: AS 2022 20, 21, 60
 [^68]: AS 2021 653
 [^69]: AS 2021 653, 813
 [^70]: SR 818.101.24
