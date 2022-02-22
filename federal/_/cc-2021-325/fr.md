@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220217-fr-xml-1.xml"
+version: "2022-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220223/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220223-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 17 février 2022)
+du 4 juin 2021 (Etat le 23 février 2022)
 
 Le Conseil fédéral suisse,
 
@@ -741,6 +741,7 @@ Annexe 5
   - – Albanie
   - – Andorre
   - – Arménie
+  - – Bénin
   - – Cabo Verde
   - – El Salvador
   - – Géorgie
@@ -769,6 +770,7 @@ Annexe 5
   - – Émirats arabes unis
 - 2.3
   Sont reconnus les certificats de vaccination qui sont interopérables conformément au règlement (UE) 2021/953 et qui ont été établis par les États et les régions suivants:
+  - – Jordanie
   - – Liban
   - – Tunisie
 - 2.4 Les certificats de vaccination ne sont reconnus que s’ils ont été établis pour un vaccin conforme aux exigences du ch. 1.2.
@@ -855,7 +857,7 @@ Annexe 6
 [^64]: Nouvelle teneur selon le ch. I de l’O du 19 janv. 2022 (Certificat de guérison COVID-19 pour les tests rapides antigéniques), en vigueur depuis le 24 janv. 2022 (RO 2022 20).
 [^65]: Introduit par le ch. I de l’O du 16 fév. 2022 (Expiration des certificats dont la validité est limitée à la Suisse), en vigueur depuis le 17 fév. 2022 (RO 2022 99).
 [^66]: RO 2021 653
-[^67]: RO 2022 20, 56
+[^67]: RO 2022 20, 21, 60
 [^68]: RO 2021 653
 [^69]: RO 2021 653, 813
 [^70]: RS 818.101.24
