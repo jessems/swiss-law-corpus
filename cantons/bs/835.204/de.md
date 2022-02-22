@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.204"
 title: "Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung von Kulturschaffenden"
 lang: "de"
-version: "2021-11-10"
-source: "https://www.lexfind.ch/tolv/210254/de"
+version: "2022-02-23"
+source: "https://www.lexfind.ch/tolv/214429/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33347"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Existenzsicherung von Kulturschaffenden: Covid-19-Verordnung
 Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung
 von Kulturschaffenden
 (Covid-19-Verordnung Kulturschaffende)
-Vom 9. Februar 2021 (Stand 10. November 2021)
+Vom 9. Februar 2021 (Stand 23. Februar 2022)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 Abs. 1 lit. c und d des Gesetzes betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 1), unter Verweis auf seine Erläuterungen Nr. P200528,
 beschliesst:
@@ -35,15 +35,15 @@ Diese Verordnung regelt die Voraussetzungen für die Ausrichtung von Taggeldern 
 
 Finanzierung
 
-Die Finanzierung erfolgt über den Fonds zur Bekämpfung der Arbeitslosigkeit und ist auf
-Fr. 11.8 Mio. begrenzt. 2)
+Die Finanzierung erfolgt über den Fonds zur Bekämpfung der Arbeitslosigkeit und ist auf Fr. 14 Mio.
+begrenzt. 2)
 1
 
 § 3
 
 Kreis der Berechtigten
 
-Beitragsberechtigt sind professionelle Kulturschaffende, die per 1. Februar 2021 Wohn- oder Geschäftssitz im Kanton Basel-Stadt haben.
+Beitragsberechtigt sind professionelle Kulturschaffende, die seit mindestens sechs Monaten vor Beginn des jeweiligen Zeitraums gemäss § 5 Abs. 3 dieser Verordnung, für welchen um Taggelder ersucht wird, Wohn- oder Geschäftssitz im Kanton Basel-Stadt haben. 3)
 2
 Als professionelle Kulturschaffende gelten natürliche Personen, die hauptberuflich im Kulturbereich
 tätig sind; d.h. die mit ihrer kulturellen Tätigkeit mindestens die Hälfte ihres Lebensunterhalts finan zieren oder mindestens die Hälfte der Normalarbeitszeit einsetzen.
@@ -58,26 +58,26 @@ Ausgeschlossen vom Anwendungsbereich dieser Verordnung ist der Bildungsbereich i
 6
 Nicht beitragsberechtigt sind Kulturschaffende, welche Ausfallentschädigungen gemäss Art. 3 Abs. 1
 lit. a sowie Art. 4 ff. der Verordnung über Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
-(Covid-19-Kulturverordnung) vom 14. Oktober 2020 erhalten. 3)
+(Covid-19-Kulturverordnung) vom 14. Oktober 2020 erhalten. 4)
 1
 
 § 4
-
-Umfang und Berechnung
-
-Die Beitragsberechtigung beschränkt sich auf ein Taggeld von Fr. 98 für die Monate November 2020
-bis August 2021. 4)
 1
 
 1)
 2)
 3)
 4)
+5)
 
+Umfang und Berechnung
+
+Die Beitragsberechtigung beschränkt sich auf ein Taggeld von Fr. 98. 5)
 SG 835.200
-Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
 Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
-Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
 
 1
 
@@ -85,11 +85,11 @@ Existenzsicherung von Kulturschaffenden: Covid-19-Verordnung
 
 835.204
 
-Für den Zeitraum von November 2020 bis April 2021 werden Nettoeinkommen oder Ersatzeinkommen vom Taggeld vollumfänglich abgezogen. Kulturschaffende, welche gemeinsam in einem Haushalt mit unterhaltspflichtigen Kindern leben, erhalten einen Freibetrag von Fr. 1'250 pro unterhaltspflichtiges Kind und Monat, sofern dies für dessen Existenzsicherung notwendig ist. 5)
+Auf Nettoeinkommen wird ein Freibetrag von Fr. 1'000 pro Monat gewährt. Alle weiteren Nettoeinkommen oder Ersatzeinkommen werden vom Taggeld vollumfänglich abgezogen. 6)
 3
-Für den Zeitraum von Mai 2021 bis August 2021 wird auf Nettoeinkommen ein Freibetrag von
-Fr. 1'000 pro Monat gewährt. Alle weiteren Nettoeinkommen oder Ersatzeinkommen werden vom
-Taggeld vollumfänglich abgezogen. Kulturschaffende, welche gemeinsam in einem Haushalt mit ei nem unterhaltspflichtigen Kind leben, erhalten den Freibetrag gemäss Abs. 2. 6)
+Kulturschaffende, die Unterhalt an Kinder leisten, erhalten zusätzlich einen Freibetrag von Fr. 1'250
+pro Kind und Monat, sofern dies für dessen Existenzsicherung notwendig ist. Für das gleiche Kind
+wird nur ein Freibetrag derselben Art angerechnet. 7)
 2
 
 § 5
@@ -100,9 +100,8 @@ Das Präsidialdepartement ist für die Abwicklung und Prüfung der Gesuche zust�
 Die Kulturschaffenden reichen das Gesuch mit den notwendigen Unterlagen ein. Mit dem Gesuchsformular ermächtigen sie das Präsidialdepartement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- oder
 Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 3
-Gesuche für den Zeitraum November 2020 bis April 2021 sind bis am 31. Mai 2021 einzureichen.
-Gesuche für den Zeitraum Mai 2021 bis August 2021 sind bis am 30. September 2021 einzureichen.
-Gesuche für den Zeitraum September 2021 bis Dezember 2021 sind bis am 31. Januar 2022 einzurei chen. 7)
+Gesuche sind wie folgt einzureichen: für den Zeitraum 1. Januar 2022 bis 30. April 2022 bis am
+31. Mai 2022. 8)
 1
 2
 
@@ -110,9 +109,13 @@ Gesuche für den Zeitraum September 2021 bis Dezember 2021 sind bis am 31. Janua
 
 Prüfung der Gesuche
 
+Das Präsidialdepartement prüft die eingegangenen Gesuche auf Vollständigkeit. Bei unvollständigen
+Unterlagen setzt es eine Frist zur Nachreichung der fehlenden Angaben. Werden die Informationen innert Nachfrist nicht geliefert, wird auf das Gesuch nicht eingetreten. 9)
+2
 Über ordnungsgemäss und vollständig eingereichte Gesuche sowie die Modalitäten der Auszahlung
-entscheidet ein vom Regierungsrat eingesetztes Gremium von drei bis fünf Personen abschliessend.
-Mindestens drei Vertreterinnen oder Vertreter in diesem Gremium gehören der öffentlichen Verwaltung des Kantons Basel-Stadt an. Der Vorsitz wird von einer dieser drei Personen übernommen.
+entscheidet ein vom Regierungsrat eingesetztes Gremium von drei bis fünf Personen. Mindestens drei
+Vertretende in diesem Gremium gehören der öffentlichen Verwaltung des Kantons Basel-Stadt an. Der
+Vorsitz wird von einer dieser drei Personen übernommen. 10)
 1
 
 § 7
@@ -132,18 +135,31 @@ Taggelder, die auf der Grundlage falscher Angaben zugesprochen wurden, können z
 werden. Strafrechtliche Massnahmen bleiben vorbehalten.
 1
 
+§ 9 11)
+
+Übergangsbestimmung zur Revision vom 22. Februar 2022
+
+Auf Gesuche für den Zeitraum bis zum 31. Dezember 2021, welche noch nicht abschliessend beurteilt worden sind, wird das alte Recht angewendet. Auf Gesuche, die den Zeitraum ab dem 1. Januar 2022 betreffen, wird das neue Recht angewendet.
+1
+
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt rückwirkend am 1. November 2020 in Kraft und gilt bis
-zum 31. Dezember 2021. 8)
+zum 31. Dezember 2021. 12)
 
-5)
 6)
 7)
 8)
+9)
+10)
+11)
+12)
 
-Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
-Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
-Fassung vom 9. November 2021, in Kraft seit 10. November 2021 (KB 10.11.2021)
-Die Befristung der Verordnung wird neu bis 31. Mai 2022 festgelegt (RRB vom 9. 11. 2021, KB 10. 11. 2021).
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Fassung vom 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Eingefügt am 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Eingefügt am 22. Februar 2022, in Kraft seit 23. Februar 2022 (KB 26.02.2022)
+Die Befristung der Verordnung wird neu bis 31. Mai 2023 festgelegt (RRB vom 22. 2. 2022, KB 26. 02. 2022).
 
 2
