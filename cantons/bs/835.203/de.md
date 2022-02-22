@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.203"
 title: "Verordnung zur Umsetzung von Massnahmen im Kulturbereich gemäss Covid-19-Gesetz des Bundes"
 lang: "de"
-version: "2021-11-10"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.203/versions/5366/show_as_json"
+version: "2022-02-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/835.203/versions/5469/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33038"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Umsetzung von Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
 
 (Verordnung Kulturbereich gemäss Covid-19-Gesetz)
 
-Vom 10. November 2020 (Stand 10. November 2021)
+Vom 10. November 2020 (Stand 23. Februar 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -49,13 +49,13 @@ beschliesst:
 
 ###### § 5 Höchstbetrag
 
-<sup>1</sup> Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für Kulturunternehmen werden nur bis zu einem Höchstbetrag von Fr. 2'000'000 je Gesuchstellerin oder Gesuchsteller zugesprochen. \*
+<sup>1</sup> Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für Kulturunternehmen werden nur bis zu einem Höchstbetrag von Fr. 2'000'000 pro Kalenderjahr je Gesuchstellerin oder Gesuchsteller zugesprochen. \*
 
-<sup>2</sup> Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für Kulturschaffende werden nur bis zu einem Höchstbetrag von Fr. 200'000 je Gesuchstellerin oder Gesuchsteller zugesprochen. \*
+<sup>2</sup> Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für Kulturschaffende werden nur bis zu einem Höchstbetrag von Fr. 200'000 pro Kalenderjahr je Gesuchstellerin oder Gesuchsteller zugesprochen. \*
 
 ###### § 6 Abgrenzung
 
-<sup>1</sup> Unterstützungsleistungen gemäss dieser Verordnung schliessen die Ausrichtung von Unterstützungsleistungen gemäss Verordnung betreffend Härtefallprogramm für Unternehmen im Zusammenhang mit der Covid-19-Pandemie (Covid-19-Verordnung Härtefallprogramm) vom 20. April 2021 aus. Ausgenommen sind Unterstützungsleistungen für Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden. \*
+<sup>1</sup> Unterstützungsleistungen gemäss dieser Verordnung schliessen die Ausrichtung von Unterstützungsleistungen gemäss der Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020 des Bundes aus. Ausgenommen sind Unterstützungsleistungen für Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden. \*
 
 <sup>2</sup> Ausfallentschädigungen für Kulturschaffende gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung werden für den Schadenszeitraum ab Mai 2021 ausgerichtet. Entschädigungen für frühere Zeiträume sind gemäss der Covid-19-Verordnung Kulturschaffende geltend zu machen. \*
 
@@ -69,9 +69,13 @@ beschliesst:
 - b) Visuelle Kunst: Erfasst sind auch Vermittlungsprojekte und -veranstaltungen von Kunstgalerien;
 - c) Literatur: Erfasst sind auch Buchprojekte von Verlagen, wenn diese Buchprojekte den Kulturbereich betreffen, sowie Vermittlungsprojekte und -veranstaltungen von Buchhandlungen und Bibliotheken.
 
-###### § 8 \* Übergangsbestimmung zur Revision von § 5
+###### § 8 \* Übergangsbestimmung zur Revision von § 5 vom 9. November 2021 \*
 
 <sup>1</sup> Auf Gesuche, welche im Zeitpunkt des Inkrafttretens des neuen Rechts noch nicht abschliessend beurteilt worden sind, wird das für sie günstigere Recht angewendet.
+
+###### § 9 \* Übergangsbestimmung zur Revision von § 5 und § 6 vom 22. Februar 2022
+
+<sup>1</sup> Auf Gesuche für den Schadenszeitraum bis zum 31. Dezember 2021, welche noch nicht abschliessend beurteilt worden sind, wird das alte Recht angewendet. Auf Gesuche, die den Schadenszeitraum ab dem 1. Januar 2022 betreffen, wird das neue Recht angewendet.
 
 *Schlussbestimmung*
 
@@ -85,13 +89,15 @@ KB 14.11.2020
 |---|---|---|---|---|
 | 10.11.2020 | 26.09.2020 | Erlass | Erstfassung | KB 14.11.2020 |
 | 27.04.2021 | 28.04.2021 | § 3 Abs. 1 | geändert | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
-| 27.04.2021 | 28.04.2021 | § 6 Abs. 1 | geändert | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
 | 27.04.2021 | 28.04.2021 | § 6 Abs. 2 | eingefügt | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
 | 27.04.2021 | 28.04.2021 | § 6 Abs. 3 | eingefügt | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
 | 27.04.2021 | 28.04.2021 | § 7 | eingefügt | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
-| 09.11.2021 | 10.11.2021 | § 5 Abs. 1 | geändert | KB 10.11.2021 |
-| 09.11.2021 | 10.11.2021 | § 5 Abs. 2 | geändert | KB 10.11.2021 |
 | 09.11.2021 | 10.11.2021 | § 8 | eingefügt | KB 10.11.2021 |
+| 22.02.2022 | 23.02.2022 | § 5 Abs. 1 | geändert | KB 26.02.2022 |
+| 22.02.2022 | 23.02.2022 | § 5 Abs. 2 | geändert | KB 26.02.2022 |
+| 22.02.2022 | 23.02.2022 | § 6 Abs. 1 | geändert | KB 26.02.2022 |
+| 22.02.2022 | 23.02.2022 | § 8 | Titel geändert | KB 26.02.2022 |
+| 22.02.2022 | 23.02.2022 | § 9 | eingefügt | KB 26.02.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -99,13 +105,15 @@ KB 14.11.2020
 |---|---|---|---|---|
 | Erlass | 10.11.2020 | 26.09.2020 | Erstfassung | KB 14.11.2020 |
 | § 3 Abs. 1 | 27.04.2021 | 28.04.2021 | geändert | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
-| § 5 Abs. 1 | 09.11.2021 | 10.11.2021 | geändert | KB 10.11.2021 |
-| § 5 Abs. 2 | 09.11.2021 | 10.11.2021 | geändert | KB 10.11.2021 |
-| § 6 Abs. 1 | 27.04.2021 | 28.04.2021 | geändert | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
+| § 5 Abs. 1 | 22.02.2022 | 23.02.2022 | geändert | KB 26.02.2022 |
+| § 5 Abs. 2 | 22.02.2022 | 23.02.2022 | geändert | KB 26.02.2022 |
+| § 6 Abs. 1 | 22.02.2022 | 23.02.2022 | geändert | KB 26.02.2022 |
 | § 6 Abs. 2 | 27.04.2021 | 28.04.2021 | eingefügt | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
 | § 6 Abs. 3 | 27.04.2021 | 28.04.2021 | eingefügt | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
 | § 7 | 27.04.2021 | 28.04.2021 | eingefügt | Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates. KB 15.05.2021 |
 | § 8 | 09.11.2021 | 10.11.2021 | eingefügt | KB 10.11.2021 |
+| § 8 | 22.02.2022 | 23.02.2022 | Titel geändert | KB 26.02.2022 |
+| § 9 | 22.02.2022 | 23.02.2022 | eingefügt | KB 26.02.2022 |
 
 [^1]: SR 818.102
 [^2]: SR 442.15
