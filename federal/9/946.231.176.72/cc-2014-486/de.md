@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220114/de/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220114-de-xml-1.xml"
+version: "2022-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220225/de/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220225-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen zur Vermeidung der Umgehung <br>internationaler Sanktionen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 27. August 2014 (Stand am 14. Januar 2022)
+vom 27. August 2014 (Stand am 25. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
