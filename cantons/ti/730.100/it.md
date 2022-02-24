@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.100"
 title: "Legge sulle commesse pubbliche"
 lang: "it"
-version: "2021-04-30"
-source: "https://www.lexfind.ch/tolv/206338/it"
+version: "2022-02-25"
+source: "https://www.lexfind.ch/tolv/214063/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21793"
 format: "pdf"
 ---
@@ -17,14 +17,11 @@ sulle commesse pubbliche
 (del 20 febbraio 2001)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
-
 visto il messaggio 28 ottobre 1998 no. 4806 del Consiglio di Stato;
 visto il rapporto 19 gennaio 2001 no. 4806 R della Commissione della legislazione,
 decreta:
 CAPITOLO I
 Scopo1
-
 Scopo
 1La presente legge disciplina la procedura per l’assegnazione di commesse pubbliche e
 Art. 12
@@ -93,8 +90,8 @@ Eccezioni
 Art. 47
 a) alle commesse con un insieme di committenti che, in base ad una legge federale o al
 Concordato intercantonale, sono assoggettate ad altre norme;
-b) alle commesse assegnate ad istituti per portatori di handicap, istituti di beneficenza e istituti di
-pena.
+b) alle commesse aggiudicate a istituzioni per persone disabili, organizzazioni attive
+nell'integrazione professionale, istituti di beneficenza e penitenziari.8
 2Il committente non è tenuto a seguire le disposizioni della presente legge se:
 a) sono minacciati i buoni costumi, l’ordine pubblico e la sicurezza;
 b) lo esigono la protezione della salute e della vita dell’uomo, degli animali e dei vegetali;
@@ -104,9 +101,9 @@ nazionale soddisfa i criteri d’idoneità o è in grado di fornire il prodotto 
 4La presente legge si applica anche alle commesse superiori ai valori soglia di cui all’art. 3 cpv. 1,
 nella misura in cui il diritto a esse applicabile non lo impedisca.
 CAPITOLO III
-Procedure8
+Procedure9
 Principi procedurali
-Art. 59
+Art. 510
 Nelle procedure si devono garantire:
 a) l’adempimento degli obblighi verso le istituzioni sociali, il pagamento delle imposte, del
 riversamento delle imposte alla fonte, il rispetto delle disposizioni in materia di protezione dei
@@ -118,7 +115,7 @@ d) il rispetto degli obblighi di ricusa e del divieto di preimplicazione;
 e) la tutela dei dati confidenziali comunicati dall’offerente.
 Procedure
 1Sono definite:
-Art. 610
+Art. 611
 a) procedura di pubblico concorso, quando il committente mette pubblicamente a concorso la
 commessa prevista e tutti gli offerenti possono presentare un’offerta;
 b) procedura selettiva, quando il committente mette pubblicamente a concorso la commessa
@@ -131,22 +128,24 @@ c) procedura su invito, quando il committente stabilisce quali offerenti sono in
 un’offerta. Il committente deve richiedere, se possibile, almeno tre offerte;
 d) incarico diretto, quando il committente aggiudica una commessa direttamente e a un prezzo di
 mercato, senza bando di concorso.
-2Il committente che intenda acquisire una commessa in prestazioni parziali (lotti) può stabilire, nel
-bando o nell’invito, che un offerente riceva un numero limitato di lotti.
+
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-9 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+Lett. modificata dalla L 14.12.2021; in vigore dal 25.2.2022 - BU 2022, 47.
+9 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 10 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+11 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 7
 8
 
 2
 
 730.100
+2Il committente che intenda acquisire una commessa in prestazioni parziali (lotti) può stabilire, nel
 
+bando o nell’invito, che un offerente riceva un numero limitato di lotti.
 Scelta della procedura
 1Le procedure di pubblico concorso o selettiva sono la regola.
-Art. 711
+Art. 712
 2È ammessa la procedura su invito se il valore della commessa, senza computo dell’imposta sul
 valore aggiunto, è inferiore a:
 –
@@ -190,36 +189,31 @@ tre offerte.
 5Il Cantone e i Comuni pubblicano entro il mese di marzo di ogni anno, in forma elettronica, la lista
 delle commesse che superano fr. 5'000.-- aggiudicate su invito o incarico diretto l’anno precedente.
 La lista deve rimanere accessibile sino alla sua sostituzione con quella dell’anno successivo. Su
-richiesta, la documentazione è messa a disposizione anche in forma cartacea.12
+richiesta, la documentazione è messa a disposizione anche in forma cartacea.13
 6Il Consiglio di Stato può estendere gli obblighi di cui al cpv. 5 ad altri soggetti con un numero
-rilevante di commesse su invito o incarico diretto.13
-Art. 8-14 …14
+rilevante di commesse su invito o incarico diretto.14
+Art. 8-14 …15
 CAPITOLO IV
-Norme comuni di procedura15
-Elementi del bando
-Art. 15
-Gli elementi del bando sono:
-11 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2015,
+Norme comuni di procedura16
+
+12 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2015,
 89.
-12 Cpv. introdotto dalla L 18.9.2019; in vigore dal 1.1.2020 - BU 2019, 397.
 13 Cpv. introdotto dalla L 18.9.2019; in vigore dal 1.1.2020 - BU 2019, 397.
-14 Art. abrogati dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedenti modifiche: BU 2005,
+14 Cpv. introdotto dalla L 18.9.2019; in vigore dal 1.1.2020 - BU 2019, 397.
+15 Art. abrogati dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedenti modifiche: BU 2005,
 24 e 72.
-15 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+16 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 
 3
 
 730.100
-a)
-b)
-c)
-d)
-
-l’avviso di gara;
-le prescrizioni generali d’appalto;
-la descrizione dell’oggetto della gara, il luogo d’esecuzione e le eventuali prescrizioni speciali;
-il modulo d’offerta.
-
+Elementi del bando
+Art. 15
+Gli elementi del bando sono:
+a) l’avviso di gara;
+b) le prescrizioni generali d’appalto;
+c) la descrizione dell’oggetto della gara, il luogo d’esecuzione e le eventuali prescrizioni speciali;
+d) il modulo d’offerta.
 Premi e penalità
 Art. 16
 Nei documenti di gara e nel contratto il committente può prevedere premi o penalità.
@@ -234,11 +228,11 @@ Il committente fissa i termini per le domande di partecipazione o per la present
 delle offerte, in modo che tutti gli offerenti dispongano di sufficiente tempo per esaminare la
 documentazione ed elaborare la domanda o l’offerta.
 CAPITOLO V
-Offerente16
+Offerente17
 Sede o domicilio
-Art. 1917 L’offerente deve avere il proprio domicilio o la propria sede in Svizzera.
+Art. 1918 L’offerente deve avere il proprio domicilio o la propria sede in Svizzera.
 Requisiti degli offerenti
-Art. 2018 1Il committente esige dall’offerente la prova dell’idoneità finanziaria, economica e
+Art. 2019 1Il committente esige dall’offerente la prova dell’idoneità finanziaria, economica e
 tecnica.
 2Il committente ha diritto, in ogni tempo, di verificare, far verificare e ottenere dall’offerente
 l’adempimento di tutti i requisiti richiesti dalla legge, dal bando e dal contratto.
@@ -265,27 +259,28 @@ b) dichiarazione riguardante le capacità in personale e i mezzi tecnici che con
 svolgimento della commessa;
 c) l’elenco di lavori eseguiti negli anni precedenti l’appalto, corredato dai certificati di buona
 esecuzione dei lavori più importanti, indicanti l’importo, il periodo e il luogo d’esecuzione; il
-bando può prevedere adeguate condizioni di quantità e/o entità di lavori precedenti;19
+bando può prevedere adeguate condizioni di quantità e/o entità di lavori precedenti;20
 d) attestati sull’esistenza di un sistema riconosciuto di gestione della qualità;
-e) estratto del casellario giudiziario dei quadri dirigenziali e delle persone che sono responsabili
-dell’esecuzione della commessa;
 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-18 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-19 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-16
+19 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+20 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 17
+18
 
 4
 
 730.100
+e)
 f)
 
+estratto del casellario giudiziario dei quadri dirigenziali e delle persone che sono responsabili
+dell’esecuzione della commessa;
 l’importanza dei lavori che l’offerente intende subappaltare, come pure la comunicazione della
 ragione sociale e della sede dei subappaltatori che partecipano all’esecuzione delle commesse.
 
 Consorzio d’offerenti
-Art. 2320 1Il consorzio tra offerenti è di principio ammesso.
+Art. 2321 1Il consorzio tra offerenti è di principio ammesso.
 2Il committente può tuttavia limitare o escludere questa possibilità nel bando.
 3Ogni consorziato deve rispettare tutti i requisiti richiesti dalla presente legge e può partecipare, di
 regola, ad un unico consorzio, ad eccezione del caso in cui riveste ruolo manifestamente subalterno.
@@ -293,9 +288,9 @@ regola, ad un unico consorzio, ad eccezione del caso in cui riveste ruolo manife
 di ogni suo membro verso il committente per l’esecuzione della prestazione oggetto della commessa
 e per il rispetto dei requisiti di legge e di contratto.
 Subappalto
-Art. 2421 1È considerata subappalto ogni forma di esecuzione di parte della prestazione oggetto
+Art. 2422 1È considerata subappalto ogni forma di esecuzione di parte della prestazione oggetto
 di una commessa edile, di servizio o di fornitura, ivi compreso l’impiego di lavoratori indipendenti o
-autonomi.22
+autonomi.23
 2Il subappalto è di principio vietato.
 3Gli atti di gara possono ammettere il subappalto a un solo livello e alle seguenti condizioni minime:
 a) il subappaltatore deve rispettare tutti i requisiti di legge, in particolare di sede o domicilio;
@@ -310,50 +305,51 @@ iniziale;
 e) l’offerente deve allegare l’offerta del subappaltatore alla propria;
 f) l’offerente ha l’obbligo di rivolgersi agli URC nel caso di una necessità ulteriore di manodopera.
 Solo dopo che gli URC hanno attestato l’impossibilità di reperire manodopera presso i propri
-uffici, potrà rivolgersi alle agenzie interinali.23
-Esclusione e revoca24
+uffici, potrà rivolgersi alle agenzie interinali.24
+Esclusione e revoca25
 Art. 25
 Il committente esclude dalla procedura o revoca l’aggiudicazione e può sciogliere il
 contratto con gli offerenti o aggiudicatari che, segnatamente, nella gara o dopo l’aggiudicazione e
 sino al termine dell’esecuzione della prestazione contrattuale:
 a) non adempiono ai criteri di idoneità;
-b) hanno dato o danno al committente indicazioni false;25
-c) non rispettano i principi sanciti all’art. 5 lett. a) e b);26
+b) hanno dato o danno al committente indicazioni false;26
+c) non rispettano i principi sanciti all’art. 5 lett. a) e b);27
 d) hanno comportamenti tali da impedire un’effettiva e libera concorrenza o da ostacolarla in modo
 rilevante;
 e) sono oggetto di una procedura di concordato o di fallimento;
 f) hanno i medesimi titolari di offerenti che non adempiono ai principi dell’art. 5 o sono controllati
-dalle stesse persone;27
+dalle stesse persone;28
 g) hanno i medesimi titolari o sono controllati dalle stesse persone riferibili a offerenti già esclusi
-per sanzione.28
-CAPITOLO VI
+per sanzione.29
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211 e 377, BU 2021, 142.
-22 Cpv. modificato dalla sentenza del 17 marzo 2021 del Tribunale federale; in vigore dal 30.4.2021 - BU
+23 Cpv. modificato dalla sentenza del 17 marzo 2021 del Tribunale federale; in vigore dal 30.4.2021 - BU
 2019, 377 e BU 2021, 142.
-23 Cpv. la cui entrata in vigore è stata sospesa dal Tribunale federale fino al giudizio di merito; in vigore
+24 Cpv. la cui entrata in vigore è stata sospesa dal Tribunale federale fino al giudizio di merito; in vigore
 dal 30.4.2021 - BU 2019, 377 e BU 2021, 142.
-24 Nota marginale modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-25 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+25 Nota marginale modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 26 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-27 Lett. modificata dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
-28 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2011,
+27 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+28 Lett. modificata dalla L 19.10.2011; in vigore dal 13.12.2011 - BU 2011, 582.
+29 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2011,
 582.
-20
 21
+22
 
 5
 
 730.100
-Offerte29
+
+CAPITOLO VI
+Offerte30
 Offerta
-Art. 2630 1Gli offerenti devono inoltrare la loro offerta per iscritto, in modo completo e tempestivo
+Art. 2631 1Gli offerenti devono inoltrare la loro offerta per iscritto, in modo completo e tempestivo
 e utilizzando i documenti di gara ufficiali messi a disposizione dal committente.
 2Il committente esclude dalla procedura le offerte tardive o quelle che presentano lacune formali
 rilevanti.
 Art. 27
 
-…31
+…32
 
 Indennità
 1Gli offerenti non hanno diritto di principio ad alcuna indennità per l’elaborazione delle
@@ -366,7 +362,7 @@ Art. 29
 Offerte deroganti dai moduli e dai progetti, oppure varianti nei metodi e programmi di
 esecuzione sono ammesse unicamente nei casi contemplati nell’avviso di gara.
 Validità delle offerte
-Art. 3032 Le offerte sono vincolanti e non possono essere ritirate nei sei mesi a contare dalla data
+Art. 3033 Le offerte sono vincolanti e non possono essere ritirate nei sei mesi a contare dalla data
 fissata per la presentazione. Il bando può stabilire una durata di validità delle offerte inferiore.
 Apertura delle offerte
 1Le offerte sono aperte in seduta pubblica conformemente all’avviso di gara.
@@ -377,9 +373,9 @@ manifestatesi al momento dell’apertura.
 3Su richiesta è garantito a tutti gli offerenti e alle associazioni di categoria il diritto di prendere visione
 del verbale.
 CAPITOLO VII
-Aggiudicazione33
+Aggiudicazione34
 Aggiudicazione
-Art. 3234 1Il committente aggiudica la commessa a favore dell’offerta complessivamente più
+Art. 3235 1Il committente aggiudica la commessa a favore dell’offerta complessivamente più
 vantaggiosa determinata sulla scorta di diversi criteri, quali il termine, la qualità, il prezzo, la sua
 attendibilità, l’economicità, i costi di servizio, il servizio clientela, l’adeguatezza della prestazione,
 l’estetica, la compatibilità ambientale, la responsabilità sociale, la formazione e il perfezionamento
@@ -394,26 +390,25 @@ concorrenti.
 2Essa deve indicare succintamente i motivi che hanno condotto all’esclusione di determinati offerenti
 o offerte, i criteri di aggiudicazione adottati e i rimedi di diritto, con l’avvertenza che il ricorso non ha,
 per principio, effetto sospensivo.
-Annullamento e rinuncia
 
 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-31 Art. abrogato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-32 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-33 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-34 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-29
+32 Art. abrogato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+33 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+34 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+35 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 30
+31
 
 6
 
 730.100
+Annullamento e rinuncia
 1In presenza di importanti motivi, il committente non è tenuto ad aggiudicare la
 Art. 34
 commessa sulla base delle offerte ricevute.
 2Esso può indire una nuova gara, rinunciare totalmente o parzialmente alle prestazioni, escluso ogni
 obbligo di risarcimento.
-
 Conclusione del contratto
 1Il contratto con l’offerente può essere concluso dopo l’aggiudicazione, scaduto il termine
 Art. 35
@@ -421,11 +416,11 @@ di ricorso, a meno che l’istanza di ricorso abbia concesso l’effetto sospens
 2Se al ricorso non è stato accordato effetto sospensivo, il committente comunica tempestivamente
 all’istanza di ricorso la conclusione del contratto.
 CAPITOLO VIII
-Rimedi giuridici35
+Rimedi giuridici36
 Ricorso
-Art. 3636 1Contro le decisioni dei committenti è dato ricorso diretto al Tribunale cantonale
+Art. 3637 1Contro le decisioni dei committenti è dato ricorso diretto al Tribunale cantonale
 amministrativo nel termine di 10 giorni.
-2Non vi sono ferie giudiziarie.37
+2Non vi sono ferie giudiziarie.38
 Decisioni impugnabili
 Art. 37
 Sono considerate decisioni impugnabili singolarmente mediante ricorso al Tribunale
@@ -433,7 +428,7 @@ cantonale amministrativo:
 a) gli elementi del bando;
 b) l’esclusione dell’offerente;
 c) la decisione sulla scelta dei partecipanti nell’ambito della procedura selettiva;
-d) l’aggiudicazione, la revoca, l’interruzione o l’annullamento della procedura.38
+d) l’aggiudicazione, la revoca, l’interruzione o l’annullamento della procedura.39
 Motivi di ricorso
 1Il ricorso è proponibile contro:
 Art. 38
@@ -453,7 +448,7 @@ di una parte.
 2La concessione dell’effetto sospensivo può essere subordinata alla prestazione di un’adeguata
 garanzia.
 3In materia di misure provvisionali sono applicabili le disposizioni della legge sulla procedura
-amministrativa del 24 settembre 2013.39
+amministrativa del 24 settembre 2013.40
 Decisione
 1In caso di accoglimento del ricorso, il Tribunale amministrativo, di regola, rinvia la
 Art. 41
@@ -461,24 +456,25 @@ decisione al committente, con o senza condizioni vincolanti, affinché renda una
 Quando dispone degli elementi necessari, può decidere esso stesso nel merito.
 2In caso di accoglimento del ricorso, se la decisione di aggiudicazione ha già dato luogo alla
 stipulazione del contratto, l’autorità di ricorso si limita ad accertarne l’illiceità.
-Risarcimento dei danni
+
 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 Art. modificato dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24, 72 e 101.
-37 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
-38 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-39 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
-35
+38 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
+39 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+40 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
 36
+37
 
 7
 
 730.100
-Art. 4240 1Il risarcimento danni è limitato alle spese indispensabili assunte dall’offerente per la
+Risarcimento dei danni
+Art. 4241 1Il risarcimento danni è limitato alle spese indispensabili assunte dall’offerente per la
 partecipazione alla procedura di aggiudicazione e di ricorso.
 2La decisione è di competenza del Tribunale cantonale amministrativo; l’azione si prescrive in un
 anno dalla costatazione giudiziaria dell’illecita decisione.
 CAPITOLO IX
-Contratto e sue condizioni41
+Contratto e sue condizioni42
 Contratto
 1Operata l’aggiudicazione, viene stipulato un contratto scritto.
 Art. 43
@@ -492,7 +488,7 @@ autorizzata a terzi e di chiedere il risarcimento dei danni.
 contratto può essere ceduto, in tutto o in parte, a terzi, oppure è consentito associarsi con altre ditte,
 sempre che queste adempiano tutti i requisiti prescritti dalla presente legge.
 Archiviazione
-Art. 44a42 1Gli atti d’aggiudicazione sono da conservare per tre anni dopo la conclusione legale
+Art. 44a43 1Gli atti d’aggiudicazione sono da conservare per tre anni dopo la conclusione legale
 della procedura.
 2Sono da conservare:
 a) l’avviso di gara;
@@ -503,33 +499,32 @@ e) la tabella comparativa rettificata delle offerte e le decisioni nell’ambito
 d’aggiudicazione;
 f) l’offerta considerata.
 CAPITOLO X
-Sussidi, sanzioni e vigilanza43
+Sussidi, sanzioni e vigilanza44
 Committenti assoggettati per sussidio
-Art. 4544 1L’art. 14 della legge sui sussidi cantonali del 22 giugno 1994 si applica per i versamenti
+Art. 4545 1L’art. 14 della legge sui sussidi cantonali del 22 giugno 1994 si applica per i versamenti
 ai committenti che sono assoggettati alla presente legge quali beneficiari di sussidi. L’esigibilità del
 saldo del sussidio è subordinata alla prova del rispetto delle condizioni di legge, di gara e di contratto
 da parte degli aggiudicatari.
 2L’art. 16 della legge sui sussidi cantonali si applica quale conseguenza della violazione della
 presente legge da parte di committenti ad essa assoggettati quali beneficiari di sussidi.
 Sanzioni amministrative
-Art. 45a45 1In caso di gravi violazioni della presente legge, il Consiglio di Stato punisce il
+Art. 45a46 1In caso di gravi violazioni della presente legge, il Consiglio di Stato punisce il
 contravventore con una sanzione pecuniaria che può raggiungere al massimo il 20% del valore della
 commessa e/o lo esclude da ogni commessa soggetta alla presente legge per un periodo massimo
 di 5 anni.
 2Anche il committente e/o i membri dei suoi organi sono punibili con una sanzione pecuniaria di al
 massimo fr. 20’000.– se hanno commesso intenzionalmente una grave violazione di questa legge.
 3Sono considerate gravi violazioni, segnatamente:
-
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-42 Art. introdotto dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
-43 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-44 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2011,
-582.
+43 Art. introdotto dal DL 30.11.2004; in vigore dal 4.2.2005 - BU 2005, 24 e 72.
+44 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 45 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2011,
 582.
-40
+46 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2011,
+582.
 41
+42
 
 8
 
@@ -555,7 +550,7 @@ altri mezzi destinati al medesimo scopo.
 l’obbligo di segnalare i fatti che potrebbero determinare l’apertura di una procedura di sanzione ai
 sensi della presente legge.
 Sanzioni penali
-Art. 45b46 1È punito con la multa sino a fr. 50’000.– chiunque intenzionalmente:
+Art. 45b47 1È punito con la multa sino a fr. 50’000.– chiunque intenzionalmente:
 a) omette fraudolentemente di fornire indicazioni o documentazione;
 b) fornisce false indicazioni o informazioni richieste dalla legge, dal bando o dal committente su
 fatti determinanti allo scopo di legittimare la sua partecipazione o l’aggiudicazione di commesse
@@ -572,7 +567,7 @@ Art. 46
 
 Il Consiglio di Stato vigila sulla corretta applicazione della legge.
 CAPITOLO XI
-Disposizioni finali47
+Disposizioni finali48
 
 Disposizioni transitorie
 Art. 47
@@ -582,16 +577,16 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 48
 nel Bollettino delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.48
-Disposizione transitoria della modifica del 10 aprile 201749
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.49
+Disposizione transitoria della modifica del 10 aprile 201750
 La presente modifica di legge non si applica alle procedure di aggiudicazione già aperte al momento
 della sua entrata in vigore.
 Pubblicata nel BU 2001, 91.
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211; precedente modifica: BU 2011,
 582.
-47 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-48 Entrata in vigore: 1° maggio 2001 - BU 2001, 99.
-49 Disposizione transitoria introdotta dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-46
+48 Capitolo modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+49 Entrata in vigore: 1° maggio 2001 - BU 2001, 99.
+50 Disposizione transitoria introdotta dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
+47
 
 9
