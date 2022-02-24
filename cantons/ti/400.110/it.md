@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "400.110"
 title: "Regolamento della legge della scuola"
 lang: "it"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/208338/it"
+version: "2022-02-25"
+source: "https://www.lexfind.ch/tolv/214062/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21032"
 format: "pdf"
 ---
 
 400.110
-
 Regolamento
 della legge della scuola
 (RLSc)1
@@ -794,9 +793,8 @@ dei 3 rappresentanti comunali nel consiglio d’istituto è fatta dai rispettivi
 indipendentemente dal numero degli allievi che frequentano l’istituto, deve essere rappresentato da
 almeno un membro.
 2Quando un istituto accoglie allievi provenienti da più di tre comuni la designazione dei 3
-rappresentanti comunali nel consiglio d’istituto avviene per sorteggio fra i comuni che
-hanno posto la loro candidatura. In ogni caso il rappresentante del comune sede dell’istituto vi fa
-parte di diritto.
+rappresentanti comunali nel consiglio d’istituto avviene per sorteggio fra i comuni che hanno posto
+la loro candidatura. In ogni caso il rappresentante del comune sede dell’istituto vi fa parte di diritto.
 3Per la scuola media i rappresentanti comunali sono scelti dalla Commissione scolastica
 intercomunale fra i suoi membri.
 4I rappresentanti dei comuni sono designati entro le prime sei settimane di scuola, rimangono in
@@ -830,19 +828,20 @@ Regolamento degli istituti
 
 Regolamento interno
 (art. 24 cpv. 7 Lsc)
-
+Art. 7283 Entro un anno dalla sua costituzione, ogni istituto deve darsi un regolamento interno,
+preventivamente sottoposto in consultazione alle sue componenti, la cui approvazione spetta al
 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
 82 Art. abrogato dal R 22.1.2014; in vigore dal 24.1.2014 - BU 2014, 53; precedente modifica: BU 2003,
 369.
+83 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
+precedente modifica: BU 2003, 369.
 80
 81
 
 13
 
 400.110
-Art. 7283 Entro un anno dalla sua costituzione, ogni istituto deve darsi un regolamento interno,
-preventivamente sottoposto in consultazione alle sue componenti, la cui approvazione spetta al
 Dipartimento per le scuole cantonali e ai municipi, rispettivamente alle delegazioni scolastiche
 consortili, per le scuole comunali e consortili, su preavviso degli ispettorati.
 TITOLO III
@@ -889,26 +888,24 @@ Apertura ed esercizio di scuole private
 Art. 73b86 1L’autorizzazione all’apertura e all’esercizio di scuole private deve essere richiesta al
 Dipartimento presentando un’istanza motivata.
 2Per le scuole dell’obbligo l’istanza di cui al cpv. 1 deve contenere:
+a) la descrizione del progetto pedagogico, che deve essere congruente con quanto disposto dalla
+legge; per le scuole parificate il piano di studi, gli orari, l’organizzazione della scuola e il sistema
+di valutazione devono essere conformi a quanto previsto per le scuole pubbliche;
+b) un piano economico che attesti la sostenibilità finanziaria della scuola a medio termine;
 
-Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
-precedente modifica: BU 2003, 369.
-84 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
+Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
 369; BU 2005, 13; BU 2014, 340.
 85 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedenti modifiche: BU 2003,
 369; BU 2014, 340.
 86 Art. introdotto dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166.
-83
+84
 
 14
 
 400.110
-a)
+c)
 
-la descrizione del progetto pedagogico, che deve essere congruente con quanto disposto dalla
-legge; per le scuole parificate il piano di studi, gli orari, l’organizzazione della scuola e il sistema
-di valutazione devono essere conformi a quanto previsto per le scuole pubbliche;
-b) un piano economico che attesti la sostenibilità finanziaria della scuola a medio termine;
-c) un documento di identità, l’estratto per privati e l’estratto specifico per privati del casellario
+un documento di identità, l’estratto per privati e l’estratto specifico per privati del casellario
 giudiziale del direttore, dei membri della direzione e dei docenti;
 d) i titoli di idoneità alla professione del direttore, dei membri della direzione e dei docenti; per le
 scuole parificate i titoli d’idoneità dei docenti devono essere quelli richiesti per l’insegnamento
@@ -952,6 +949,7 @@ studio, alle valutazioni e ai criteri di promozione, alla durata e all’organiz
 4La presente disposizione si applica anche alle scuole speciali private.
 Vigilanza generale sulle scuole dell’infanzia, elementari e medie private non parificate94
 (art. 82 e 85 Lsc)
+
 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
 Cpv. introdotto dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124.
 89 Cpv. modificato dal R 8.4.2020; in vigore dal 1.6.2020 - BU 2020, 124; precedente modifica: BU 2019,
@@ -1048,13 +1046,14 @@ d) da 200 a 800 franchi per un’autorizzazione all’insegnamento presso le fam
 revoca o limitazione;
 e) da 100 a 200 franchi per la concessione di una deroga giusta l’art. 73a e per il suo rinnovo;
 f) da 200 a 1’000 franchi per un’ispezione straordinaria giustificata da concreti indizi di anomalie.
-2Le tasse di cui al cpv. 1 lett. a), b), d) ed e) vanno anticipate dall’istante; l’esame della pratica da
-parte delle autorità prende avvio con la ricezione del giustificativo del pagamento.
+2Per le tasse di cui al cpv. 1 lett. a), b), d) ed e) è possibile chiedere l’anticipo da parte dell’istante
+dell’importo minimo; in questo caso l’esame della pratica da parte delle autorità prende avvio con la
+ricezione del giustificativo del pagamento dell’anticipo.109
 TITOLO IV
-Banca dati scolastica109
+Banca dati scolastica110
 Competenze
 1Il Centro di competenze GAGI (di seguito centro GAGI) è l’organo responsabile
-Art. 81b110
+Art. 81b111
 della banca dati GAGI di cui agli art. 91a e segg. della legge. Esso decide le modalità di elaborazione
 dei dati, decide e gestisce i diritti di accesso tenendo conto in particolare delle necessità degli utenti
 per l’esecuzione di specifici compiti legali, assicura il controllo dell’uso da parte degli utenti
@@ -1062,7 +1061,7 @@ autorizzati e garantisce la sicurezza dei dati adottando le opportune misure tec
 2Il Dipartimento è l’autorità di vigilanza sull’attività del centro GAGI.
 Immissione e catalogo dei dati
 1Tutti gli istituti scolastici della scuola pubblica aggiornano costantemente i dati dei
-Art. 81c111
+Art. 81c112
 loro allievi nella banca dati GAGI.
 2Gli istituti privati possono chiedere di usare la banca dati GAGI presentando un’istanza al centro
 GAGI, che decide positivamente se sono garantiti gli standard validi per gli istituti della scuola
@@ -1086,20 +1085,21 @@ l)
 datore di lavoro e contratto se apprendista;
 m) numero fratelli/sorelle;
 n) paese e luogo di nascita se nato/a all’estero;
-o) data di entrata in Svizzera se straniero/a;
-p) permesso se straniero/a (tipo, data di rilascio, data scadenza);
 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
 precedente modifica: BU 2003, 369.
 108 Art. modificato dal R 12.5.2021; in vigore dal 1.6.2021 - BU 2021, 166; precedente modifica: BU 2020,
 124.
-109 Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-110 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+109 Cpv. modificato dal R 23.2.2022; in vigore dal 25.2.2022 - BU 2022, 53.
+110 Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
 111 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+112 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
 107
 
 17
 
 400.110
+o)
+p)
 q)
 r)
 s)
@@ -1107,6 +1107,8 @@ t)
 
 u)
 
+data di entrata in Svizzera se straniero/a;
+permesso se straniero/a (tipo, data di rilascio, data scadenza);
 identificativo per le statistiche federali della formazione;
 fotografia;
 codice SBT;
@@ -1116,7 +1118,7 @@ pagelle, promozioni, titoli, trasporti, sanzioni scolastiche, eventuali dati med
 scuole sanitarie;
 tutti i dati concernenti le attività inerenti al rispetto dell’obbligo formativo tra quelle previste
 dall’art. 2a cpv. 2 del regolamento della formazione professionale e continua del 1° luglio 2014.
-112
+113
 
 5Oltre ai dati elencati al cpv. 4, per l’adempimento dei loro compiti legali, gli istituti, il Servizio
 
@@ -1143,7 +1145,7 @@ m) scolarizzazione pregressa irregolare o insufficiente.
 l’adempimento di specifici compiti legali.
 Mancato rispetto dell’obbligo scolastico e formativo
 1La banca dati GAGI segnala al servizio designato dal Dipartimento se un allievo
-Art. 81cbis113
+Art. 81cbis114
 fino ai quindici anni di età non risulta iscritto ad una scuola.
 2Parimenti essa segnala se un minorenne tra i quindici anni e la maggiore età non sta frequentando
 una scuola postobbligatoria, a tempo pieno o per apprendisti, un pretirocinio, oppure un’attività
@@ -1151,7 +1153,7 @@ formativa tra quelle previste all’art. 2 lett. a e segg. del regolamento della
 e continua del 1° luglio 2014.
 Diritti di immissione e di richiamo
 1Il centro GAGI gestisce l’elenco delle persone che per funzione hanno un diritto
-Art. 81d114
+Art. 81d115
 personale all’immissione dei dati nella banca dati GAGI, dei dati che queste persone possono
 inserire o modificare, rispettivamente delle persone che hanno un diritto a richiamare dei dati e a
 vederli. L’autorità di vigilanza è regolarmente informata.
@@ -1166,22 +1168,21 @@ b) i dati richiesti;
 c) la prova dell’esistenza di una base legale o di un compito legale o di un interesse legittimo;
 d) lo scopo per il quale i dati vengono utilizzati.
 Diritto alle informazioni e agli estratti
-
 Lett. introdotta dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174.
 Art. introdotto dal R 26.5.2021; in vigore dal 1.9.2021 - BU 2021, 174.
-114 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-112
+115 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
 113
+114
 
 18
 
 400.110
-Art. 81e115
+Art. 81e116
 I genitori dell’allievo minorenne e l’allievo maggiorenne hanno il diritto di ottenere
 dall’autorità di vigilanza su semplice richiesta scritta qualsiasi informazione, dichiarazione o estratto
 che concerne i dati personali dell’allievo.
 TITOLO V
-Procedura di ricorso in materia di valutazioni scolastiche116
+Procedura di ricorso in materia di valutazioni scolastiche117
 Capitolo primo
 Generalità
 Ricorso contro le valutazioni scolastiche
@@ -1194,18 +1195,18 @@ applicano sia alle scuole pubbliche sia alle scuole parificate.
 b) autorità di ricorso
 (art. 11 e 27 Lsc)
 3Il ricorso è proponibile:
-a) all’ispettorato per le valutazioni nelle scuole dell’infanzia ed elementare;117
-b) alla direzione di istituto, in tutti gli altri casi;118
-c) al Consiglio di Stato contro le decisioni delle due precedenti istanze.119
+a) all’ispettorato per le valutazioni nelle scuole dell’infanzia ed elementare;118
+b) alla direzione di istituto, in tutti gli altri casi;119
+c) al Consiglio di Stato contro le decisioni delle due precedenti istanze.120
 Capitolo secondo
 Ricorsi in prima istanza
-Ricorsi all’ispettorato e alla direzione di istituto120
+Ricorsi all’ispettorato e alla direzione di istituto121
 (art. 96 cpv. 2 Lsc)
 1Hanno facoltà di ricorso gli allievi e le allieve personalmente interessate se hanno
 Art. 83
 compiuto il diciottesimo anno d’età, altrimenti i loro genitori o tutori, o i loro rappresentanti legali.
-2…121
-3…122
+2…122
+3…123
 Ricevibilità e irricevibilità
 (art. 92 Lsc)
 1I ricorsi che non adempiono ai requisiti di cui all’art. 83 sono rinviati al ricorrente per
@@ -1213,55 +1214,55 @@ Art. 84
 completazione sotto comminatoria di irricevibilità una volta trascorso il nuovo termine assegnato.
 2Ai ricorsi dichiarati irricevibili è applicabile quanto previsto dall’art. 92 Lsc.
 Evasione dei ricorsi
-Art. 85123 1I ricorsi sono trasmessi d’ufficio per decisione all’autorità competente secondo la legge
-(ispettorato o direzione di istituto).124
+Art. 85124 1I ricorsi sono trasmessi d’ufficio per decisione all’autorità competente secondo la legge
+(ispettorato o direzione di istituto).125
 2L’ispettorato o la direzione di istituto decidono dopo avere accertato i fatti rilevanti e avere dato la
-possibilità al ricorrente e ai docenti di essere sentiti, per iscritto od oralmente.125
+possibilità al ricorrente e ai docenti di essere sentiti, per iscritto od oralmente.126
 3Quando il ricorso concerne decisioni del consiglio di classe, ed esso non può riunirsi
 compatibilmente con l’urgenza di una decisione sul futuro scolastico dell’allievo, in sua vece può
 essere sentito il solo docente di classe.
 
 Art. introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
 Titolo modificato dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-117 Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2009,
+118 Lett. modificata dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 286; precedenti modifiche: BU 2009,
 309; BU 2012, 282; BU 2014, 340.
-118 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-119 Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
-120 Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
+119 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
+120 Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
+121 Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
 340.
-121 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
 122 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-123 Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-124 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
+123 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+124 Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
 125 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-115
+126 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
 116
+117
 
 19
 
 400.110
 4La decisione deve essere motivata, indicare il termine di ricorso al Consiglio di Stato ed essere
-comunicata al ricorrente per lettera raccomandata.126
+comunicata al ricorrente per lettera raccomandata.127
 
 Art. 86
 Art. 87
 
-...127
 ...128
+...129
 Capitolo terzo
 Ricorsi in seconda istanza
 
 Art. 88
 Art. 89
 
-…129
 …130
-TITOLO VI131
+…131
+TITOLO VI132
 Disposizioni transitorie e finali
 
 Art. 90
 
-…132
+…133
 
 Pubblicazione ed entrata in vigore
 1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
@@ -1283,13 +1284,13 @@ BU 2020, 124.
 
 Cpv. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
 Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-128 Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-129 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118; precedente modifica: BU 2009,
+129 Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
+130 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118; precedente modifica: BU 2009,
 309.
-130 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-131 Titolo introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
-132 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-126
+131 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
+132 Titolo introdotto dal R 5.9.2018; in vigore dal 1.9.2018 - BU 2018, 341.
+133 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
 127
+128
 
 20
