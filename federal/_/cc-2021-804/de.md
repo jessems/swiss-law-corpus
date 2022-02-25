@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Verordnung des BLV vom 3. Dezember 2021 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2022-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220129/de/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220129-de-xml-1.xml"
+version: "2022-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220226/de/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220226-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 3. Dezember 2021 (Stand am 29. Januar 2022)
+vom 3. Dezember 2021 (Stand am 26. Februar 2022)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -132,6 +132,8 @@ Anhang 2
 ## 1. Gewässer, deren Uferstreifen Kontroll- und Beobachtungsgebiete sind
 
 Aare, Ausfluss Bielersee bis Klingnau
+
+Aare, ab Einmündung Gürbe flussabwärts bis Zufluss Wohlensee
 
 Baldeggersee
 
