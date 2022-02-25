@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Ordonnance de l’OSAV du 3 décembre 2021 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2022-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220129/fr/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220129-fr-xml-1.xml"
+version: "2022-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220226/fr/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220226-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir <br>la propagation de l’influenza aviaire
 
-du 3 décembre 2021 (Etat le 29 janvier 2022)
+du 3 décembre 2021 (Etat le 26 février 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -132,6 +132,8 @@ Annexe 2
 ## 1. Eaux dont les rives sont des régions de contrôle et d’observation
 
 Aar, effluent du lac de Bienne jusqu’à Klingnau
+
+Aar, en aval du confluent de la Gürbe jusqu’à son embouchure dans le lac de Wohlen
 
 Lac de Baldegg
 
