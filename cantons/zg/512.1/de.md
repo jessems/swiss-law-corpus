@@ -3,21 +3,23 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2020-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/2130/show_as_json"
+version: "2022-02-26"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/2316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "lexwork"
 ---
 
 512.1
 
-Polizeigesetz
+Polizeigesetz \*
 
-Vom 30. November 2006 (Stand 1. September 2020)
+(PolG)
+
+Vom 30. November 2006 (Stand 26. Februar 2022)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b der Kantonsverfassung[^1], \*
+gestützt auf § 41 Abs.1 Bst. b der Kantonsverfassung[^1], \*
 
 beschliesst:
 
@@ -118,43 +120,62 @@ beschliesst:
 
 <sup>3</sup> Für die erfolgreiche Mitwirkung Privater bei der Personennachforschung kann die Polizei eine Belohnung aussetzen. Über den Betrag und dessen Verteilung entscheidet die Sicherheitsdirektion in Absprache mit der Finanzdirektion.
 
-###### § 10a \* Verdeckte Vorermittlung, verdeckte Registrierung
+###### § 10a \* Präventive verdeckte Ermittlung \*
 
-<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant kann zur Erkennung und Verhinderung von Straftaten an allgemein zugänglichen Orten, insbesondere auch in öffentlichen elektronischen Datennetzen (Internet), eine verdeckte Vorermittlung anordnen, wenn
+<sup>1</sup> Die Polizei kann zur Erkennung und Verhinderung von Straftaten eine präventive verdeckte Ermittlung anordnen, wenn \*
 
-- a) aufgrund hinreichender Anhaltspunkte anzunehmen ist, dass eine Straftat voraussichtlich begangen werden soll und
-- b) die besondere Schwere der in Betracht fallenden Straftat die verdeckte Vorermittlung rechtfertigt und
+- a) \* aufgrund hinreichender Anhaltspunkte anzunehmen ist, dass eine Straftat im Sinne von Art. 286 Abs. 2 der Schweizerischen Strafprozessordnung (StPO)[^2] begangen werden soll;
+- b) \* die besondere Schwere dieser Straftat die präventive verdeckte Ermittlung rechtfertigt; und
 - c) andere Massnahmen aussichtslos wären.
 
-<sup>2</sup> Als verdeckt Vorermittelnde können Angehörige eines schweizerischen oder ausländischen Polizeikorps eingesetzt werden oder Personen, die vorübergehend mit polizeilichen Aufgaben beauftragt werden.
+<sup>2</sup> Als präventiv verdeckt Ermittelnde können Angehörige eines schweizerischen oder ausländischen Polizeikorps oder Personen, die vorübergehend mit polizeilichen Aufgaben beauftragt werden, eingesetzt werden. \*
 
-<sup>3</sup> Die Polizei kann die verdeckt Vorermittelnden mit einer Legende ausstatten, die ihnen eine Identität verleiht, die von der wahren Identität abweicht. Sie kann ihnen im Falle der Befragung als Auskunftsperson oder Zeugin oder Zeuge im Strafverfahren Anonymität zusichern.
+<sup>3</sup> Die Polizei stattet die präventiv verdeckt Ermittelnden mit einer Legende aus, die ihnen eine Identität verleiht, die von der wahren Identität abweicht. Sie kann ihnen im Falle der Befragung als Auskunftsperson oder Zeugin oder Zeuge im Strafverfahren Anonymität zusichern. \*
 
-<sup>4</sup> Der Einsatz von verdeckt Vorermittelnden bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht.
+<sup>4</sup> Der Einsatz von präventiv verdeckt Ermittelnden bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht. \*
 
-<sup>5</sup> Im Übrigen gelten die Art. 287 bis Art. 295 und Art. 297 bis Art. 298 der Schweizerischen Strafprozessordnung (StPO)[^2] sinngemäss. Die Weiterverfolgung von Zufallsfunden bedarf der erneuten Genehmigung des Zwangsmassnahmengerichts.
+<sup>5</sup> Im Übrigen gelten Art. 287 bis Art. 295 sowie Art. 297 und Art. 298 StPO[^3] sinngemäss. Die Weiterverfolgung von Zufallsfunden bedarf der erneuten Genehmigung des Zwangsmassnahmengerichts. \*
 
-<sup>6</sup> Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container zur verdeckten Registrierung im Schengener Informationssystem ausschreiben lassen.
+<sup>6</sup> … \*
 
-###### § 10b \* Observation
+###### § 10b \* Präventive Observation \*
 
 <sup>1</sup> Die Polizei kann zur Informationsbeschaffung, zum Schutz von Personen, Tieren und Gegenständen sowie zur Verhinderung und Erkennung von Verbrechen oder Vergehen öffentliche und allgemein zugängliche Orte offen oder verdeckt überwachen, wenn andere Massnahmen weniger Erfolg versprechen oder erschwert wären.
 
 <sup>2</sup> Sie kann dabei Bild- und Tonaufzeichnungen machen, wenn aufgrund hinreichender Anhaltspunkte anzunehmen ist, dass Verbrechen oder Vergehen voraussichtlich begangen werden sollen oder es zur Abwehr drohender Gefahren geeignet und erforderlich ist.
 
-<sup>3</sup> Hat die Observation insgesamt dreissig Tage gedauert, bedarf deren Fortsetzung der vorgängigen Genehmigung durch die Staatsanwaltschaft.
+<sup>3</sup> Hat die präventive Observation insgesamt dreissig Tage gedauert, bedarf deren Fortsetzung der vorgängigen Genehmigung durch die Staatsanwaltschaft. \*
 
 ###### § 10c \* Überwachung ausserhalb von Strafverfahren
 
-<sup>1</sup> Die Polizei kann für eine Notsuche oder für eine Suche nach einer verurteilten Person eine Überwachung des Fernmeldeverkehrs gemäss den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^3] anordnen.
+<sup>1</sup> Die Polizei kann für eine Notsuche oder für eine Suche nach einer verurteilten Person eine Überwachung des Fernmeldeverkehrs gemäss den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^4] anordnen.
 
-<sup>2</sup> Überwachungsanordnungen der Polizei sind durch das Zwangsmassnahmengericht zu genehmigen. Im Übrigen gelten die Art. 269 ff. der Schweizerischen Strafprozessordnung[^4] sinngemäss.
+<sup>2</sup> Überwachungsanordnungen der Polizei sind durch das Zwangsmassnahmengericht zu genehmigen. Im Übrigen gelten die Art. 269 ff. der Schweizerischen Strafprozessordnung[^5] sinngemäss.
 
 <sup>3</sup> Gegen Überwachungsanordnungen sowie Kostenverfügungen kann beim Verwaltungsgericht Beschwerde eingereicht werden.
 
 ###### § 10d \* Vertrauliche Quellen
 
 <sup>1</sup> Zur Informationsbeschaffung kann die Polizei von Informantinnen und Informanten oder von Vertrauenspersonen unter Zusicherung der Vertraulichkeit einzelfallweise Hinweise entgegennehmen, die der polizeilichen Aufgabenerfüllung dienen.
+
+###### § 10e \* Präventive verdeckte Fahndung
+
+<sup>1</sup> Die Polizei kann zur Erkennung und Verhinderung von Straftaten eine präventive verdeckte Fahndung anordnen, wenn
+
+- a) aufgrund hinreichender Anhaltspunkte anzunehmen ist, dass ein Verbrechen oder Vergehen begangen werden soll; und
+- b) andere Massnahmen erfolglos geblieben sind, weniger Erfolg versprechen oder unverhältnismässig erschwert würden.
+
+<sup>2</sup> Präventive verdeckte Fahndung liegt vor, wenn Angehörige der Polizei im Rahmen kurzer Einsätze mit anderen Personen Kontakt aufnehmen, ohne ihre wahre Identität und Funktion bekannt zu geben, und dabei insbesondere Scheingeschäfte abschliessen oder den Willen zu deren Abschluss vortäuschen.
+
+<sup>3</sup> Präventive verdeckte Fahnderinnen und Fahnder werden nicht mit einer durch Urkunden abgesicherten Legende im Sinne von Art. 285a StPO[^6] ausgestattet. Ihre wahre Identität und Funktion wird in den Verfahrensakten und bei Einvernahmen offengelegt.
+
+<sup>4</sup> Hat eine präventive verdeckte Fahndung dreissig Tage gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das Zwangsmassnahmengericht.
+
+<sup>5</sup> Die Vorgaben gemäss Art. 298c und Art. 298d StPO[^7] gelten sinngemäss.
+
+###### § 10f \* Verdeckte Registrierung und gezielte Kontrolle
+
+<sup>1</sup> Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container zur verdeckten Registrierung oder gezielten Kontrolle im Schengener Informationssystem ausschreiben lassen.
 
 ###### § 11 Personenkontrolle
 
@@ -229,11 +250,11 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>1</sup> Die Polizei kann Personen, die Anlass zur Annahme geben, dass sie eine Straftat begehen könnten, auf ihr Verhalten ansprechen und sie über das gesetzeskonforme Verhalten sowie die Folgen der Missachtung informieren.
 
-<sup>2</sup> Die Präventivansprache kann entweder direkt, auf Vorladung hin oder schriftlich erfolgen. Die Vorladung kann mit der Strafdrohung von Art. 292 StGB[^5] verbunden werden.
+<sup>2</sup> Die Präventivansprache kann entweder direkt, auf Vorladung hin oder schriftlich erfolgen. Die Vorladung kann mit der Strafdrohung von Art. 292 StGB[^8] verbunden werden.
 
 ###### § 16b \* Bedrohungsmeldung an die Polizei
 
-<sup>1</sup> Organe im Sinne von § 2 Abs. 1 Bst. i Datenschutzgesetz[^6] dürfen der Polizei Personen melden, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine hohe, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist (Bedrohungsmeldung). Vorbehalten bleiben das Berufsgeheimnis nach Art. 321 StGB[^7] sowie besondere gesetzliche Schweigepflichten.
+<sup>1</sup> Organe im Sinne von § 2 Abs. 1 Bst. i Datenschutzgesetz[^9] dürfen der Polizei Personen melden, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine hohe, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist (Bedrohungsmeldung). Vorbehalten bleiben das Berufsgeheimnis nach Art. 321 StGB[^10] sowie besondere gesetzliche Schweigepflichten.
 
 <sup>2</sup> Vorgängig zu einer Meldung sind die Möglichkeiten der internen Deeskalation auszuschöpfen sowie der Einbezug der Ombudsstelle zu prüfen.
 
@@ -243,25 +264,33 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 ###### § 16c \* Daten von Personen mit hoher Gewaltbereitschaft
 
-<sup>1</sup> Die Polizei kann zur Abwehr von Gefahren oder Verhütung von Straftaten Personendaten sowie besonders schützenswerte Personendaten gemäss § 2 Abs. 1 Bst. a und b Datenschutzgesetz[^8] von Personen bearbeiten, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine hohe, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist. Die Bearbeitung erfolgt in einer Arbeitskartei, auf welche einzig die mit dem Gewaltschutz betrauten Polizeiangehörigen sowie die Einsatzleitzentrale Zugriff haben.
+<sup>1</sup> Die Polizei kann zur Abwehr von Gefahren oder Verhütung von Straftaten Personendaten sowie besonders schützenswerte Personendaten gemäss § 2 Abs. 1 Bst. a und b Datenschutzgesetz[^11] von Personen bearbeiten, bei denen aufgrund ihres Verhaltens oder ihrer Äusserungen eine hohe, gegen Dritte gerichtete Gewaltbereitschaft anzunehmen ist. Die Bearbeitung erfolgt in einer Arbeitskartei, auf welche einzig die mit dem Gewaltschutz betrauten Polizeiangehörigen sowie die Einsatzleitzentrale Zugriff haben.
 
-<sup>2</sup> Die Informationspflicht sowie das Auskunfts- und Einsichtsrecht richten sich nach § 37 ff. Polizeigesetz[^9].
+<sup>2</sup> Die Informationspflicht sowie das Auskunfts- und Einsichtsrecht richten sich nach § 37 ff. Polizeigesetz[^12].
 
 <sup>3</sup> Die Daten sind zu löschen, wenn feststeht, dass sie nicht mehr benötigt werden. Die Löschung erfolgt jedoch spätestens zehn Jahre nach Erfassung des letzten Datenzuwachses.
 
-<sup>4</sup> Die Polizei kann Personendaten sowie besonders schützenswerte Personendaten gemäss § 2 Abs. 1 Bst. a und b Datenschutzgesetz[^10] von Personen mit hoher Gewaltbereitschaft an gefährdete Personen sowie an weitere Personen und kantonale wie auch ausserkantonale Stellen weitergeben, wenn dies zur Abwehr einer ernsthaften Gefahr oder Verhütung eines Verbrechens oder Vergehens geeignet und erforderlich erscheint.
+<sup>4</sup> Die Polizei kann Personendaten sowie besonders schützenswerte Personendaten gemäss § 2 Abs. 1 Bst. a und b Datenschutzgesetz[^13] von Personen mit hoher Gewaltbereitschaft an gefährdete Personen sowie an weitere Personen und kantonale wie auch ausserkantonale Stellen weitergeben, wenn dies zur Abwehr einer ernsthaften Gefahr oder Verhütung eines Verbrechens oder Vergehens geeignet und erforderlich erscheint.
 
 <sup>5</sup> Eine Weitergabe von Daten nach Abs. 4 erfolgt in der Regel unter gleichzeitiger Information der gefährdenden Person. Die Mitteilung kann aufgeschoben oder unterlassen werden, wenn der Aufschub oder die Unterlassung zum Schutz überwiegender öffentlicher oder privater Interessen notwendig ist.
 
 ###### § 16d \* Zusammenarbeit zwischen Behörden und weiteren Stellen
 
-<sup>1</sup> Besteht eine ernsthafte Gefahr, dass die gefährdende Person ein Verbrechen oder Vergehen begeht, kann die Polizei bei Bedarf mit anderen kantonalen und ausserkantonalen Behörden und Stellen zusammenarbeiten. In der direkten Zusammenarbeit sind Personen vom Amtsgeheimnis entbunden; vorbehalten bleiben das Berufsgeheimnis nach Art. 321 StGB[^11] sowie besondere gesetzliche Schweigepflichten.
+<sup>1</sup> Besteht eine ernsthafte Gefahr, dass die gefährdende Person ein Verbrechen oder Vergehen begeht, kann die Polizei bei Bedarf mit anderen kantonalen und ausserkantonalen Behörden und Stellen zusammenarbeiten. In der direkten Zusammenarbeit sind Personen vom Amtsgeheimnis entbunden; vorbehalten bleiben das Berufsgeheimnis nach Art. 321 StGB[^14] sowie besondere gesetzliche Schweigepflichten.
+
+#### 2.2.1b. Ergänzende Bestimmung zur Verhinderung terroristischer Aktivitäten \*
+
+###### § 16e \* Antragstellung an das Bundesamt für Polizei (fedpol) und Datenbearbeitung
+
+<sup>1</sup> Die Polizei kann beim fedpol gestützt auf Art. 23i Abs. 1 des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)[^15] Massnahmen gegenüber terroristischen Gefährderinnen und Gefährdern nach Art. 23k bis Art. 23q BWIS beantragen.
+
+<sup>2</sup> Die Polizei kann gestützt auf Art. 23h Abs. 1 BWIS[^16] besonders schützenswerte Personendaten von terroristischen Gefährderinnen und Gefährdern sowie von Dritten bearbeiten. Die Bearbeitung erfolgt in einer Arbeitskartei, auf welche einzig die mit dem Gewaltschutz betrauten Polizeiangehörigen sowie die Einsatzleitzentrale Zugriff haben.
 
 ### 2.2.2. Ergänzende Bestimmungen zum Schutz vor häuslicher Gewalt
 
 ###### § 17 Massnahmen
 
-<sup>1</sup> Die Polizei ist Kriseninterventionsstelle gemäss Art. 28b Abs. 4 ZGB[^12]. \*
+<sup>1</sup> Die Polizei ist Kriseninterventionsstelle gemäss Art. 28b Abs. 4 ZGB[^17]. \*
 
 - a) \* …
 - b) \* …
@@ -314,8 +343,8 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>1</sup> Die Polizei vollzieht die Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-- a) \* gemäss den Art. 3a bis 9 des Konkordats vom 15. November 2007[^13] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen; sie bestimmt den Umfang des Rayons und erstattet dem zuständigen Bundesamt die vorgeschriebenen Meldungen;
-- b) gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit[^14]; insbesondere kann sie beim zuständigen Bundesamt Ausreisebeschränkungen beantragen.
+- a) \* gemäss den Art. 3a bis 9 des Konkordats vom 15. November 2007[^18] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen; sie bestimmt den Umfang des Rayons und erstattet dem zuständigen Bundesamt die vorgeschriebenen Meldungen;
+- b) gemäss dem Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit[^19]; insbesondere kann sie beim zuständigen Bundesamt Ausreisebeschränkungen beantragen.
 
 <sup>2</sup> Personen, gegen welche solche Massnahmen angeordnet wurden, werden nach Möglichkeit fotografisch erfasst.
 
@@ -349,7 +378,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 - a) im Einverständnis mit der zu durchsuchenden Person oder
 - b) falls dieses Einverständnis nicht vorliegt und die Durchsuchung keinen Aufschub duldet in Anwesenheit einer medizinischen Fachperson mit gleichem Geschlecht wie die zu durchsuchende Person.
 
-<sup>4</sup> Vorbehalten bleiben abweichende Bestimmungen des Konkordats vom 15. November 2007[^15] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen. \*
+<sup>4</sup> Vorbehalten bleiben abweichende Bestimmungen des Konkordats vom 15. November 2007[^20] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen. \*
 
 ### 2.2.4. Erkennungsdienstliche Erfassung \*
 
@@ -371,7 +400,7 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 - d) \* …
 - e) \* Schrift- und Sprachproben;
 - f) \* Messungen;
-- g) \* Abnahme und Auswertung (Erstellung von DNA-Profilen) von Haar- und Speichelproben sowie Wangenschleimhautabstrichen oder anderen geeigneten biologischen Materialien je im Rahmen der bundesrechtlichen Vorschriften[^16].
+- g) \* Abnahme und Auswertung (Erstellung von DNA-Profilen) von Haar- und Speichelproben sowie Wangenschleimhautabstrichen oder anderen geeigneten biologischen Materialien je im Rahmen der bundesrechtlichen Vorschriften[^21].
 
 <sup>2</sup> Der Regierungsrat kann weitere Mittel der erkennungsdienstlichen Erfassung für zulässig erklären, soweit es sich um eine neue Technik von grossem erkennungsdienstlichem Nutzen handelt. \*
 
@@ -600,6 +629,19 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 <sup>4</sup> Soweit es sich nicht um die Ausfällung von Ordnungsbussen handelt, rapportiert die Polizei ihre Amtshandlungen und Abklärungen zuhanden der zuständigen Organe.
 
+###### § 39a \* Elektronischer Datenaustausch
+
+<sup>1</sup> Die Polizei kann mit Polizeien anderer Kantone und des Bundes bei der Übermittlung von polizeilichen Daten im Einzelfall und zur Erkennung oder Bekämpfung von Verbrechen und Vergehen oder zur Suche nach vermissten oder entwichenen Personen auf elektronischem Weg zusammenarbeiten.
+
+<sup>2</sup> Sie kann, soweit zur Aufgabenerfüllung erforderlich,
+
+- a) Schnittstellen zwischen eigenen polizeilichen Datenbearbeitungssystemen und jenen anderer Kantone und des Bundes einrichten;
+- b) mit den Polizeien anderer Kantone und des Bundes gemeinsame Datenbearbeitungssysteme betreiben.
+
+<sup>3</sup> Zugriffsberechtigung, Beschränkungen und Einzelheiten unterstehen den kantonalen Bestimmungen zur Informationssicherheit und zum Datenschutz, soweit übergeordnetes Recht nichts Abweichendes vorsieht.
+
+<sup>4</sup> Die Einzelheiten des Datenaustausches sind in Vereinbarungen zu regeln.
+
 ###### § 40 Datenbearbeitungssysteme des Kantons
 
 <sup>1</sup> Die Polizei kann zur Erfüllung ihrer Aufgaben und zur Führung ihrer Geschäftskontrolle geeignete Datenbearbeitungssysteme betreiben.
@@ -634,9 +676,9 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 ###### § 43a \* Vernichtung von Aufzeichnungen
 
-<sup>1</sup> Die bei polizeilichen Spezialeinsätzen und bei Sportveranstaltungen erstellten Bild- und Tonaufnahmen vernichtet die Polizei ein Jahr nach deren Erstellung, sofern die Aufnahmen nicht zu Beweiszwecken in Straf-, Staatshaftungs- oder Verwaltungsverfahren oder anonymisiert zur polizeiinternen Schulung dienen.
+<sup>1</sup> Aufzeichnungen von Funk- und Telefongesprächen mit der Einsatzleitzentrale sowie die bei polizeilichen Spezialeinsätzen und bei Sportveranstaltungen erstellten Bild- und Tonaufnahmen vernichtet die Polizei ein Jahr nach deren Erstellung, sofern die Aufnahmen nicht zu Beweiszwecken in Straf-, Staatshaftungs- oder Verwaltungsverfahren oder anonymisiert zur polizeiinternen Schulung dienen. \*
 
-<sup>2</sup> Aufzeichnungsmaterial aus polizeilichen Observationen, verdeckten Vorermittlungen sowie Überwachungen ausserhalb von Strafverfahren vernichtet die Polizei spätestens nach 180 Tagen, sofern sie nicht in einem eingeleiteten Strafverfahren weiterverwendet werden.
+<sup>2</sup> Aufzeichnungsmaterial aus präventiven Observationen, präventiven verdeckten Fahndungen und präventiven verdeckten Ermittlungen sowie Überwachungen ausserhalb von Strafverfahren vernichtet die Polizei spätestens nach 180 Tagen, sofern sie nicht in einem eingeleiteten Strafverfahren weiterverwendet werden. \*
 
 ###### § 43b \* Verhinderung der Vernichtung von Daten im Interesse der betroffenen Person
 
@@ -665,17 +707,17 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 ###### § 45 Grundsatz \*
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^17].
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^22].
 
 <sup>2</sup> … \*
 
 ###### § 45a \* Besondere Beschwerden
 
-<sup>1</sup> Beschwerden gegen Verfügungen betreffend Wegweisung, Fernhaltung, Rückkehrverbot und Kontaktsperre (§§ 16 und 17), Verfügungen betreffend Sicherstellung (§ 27 Abs. 2) sowie Verfügungen in Anwendung von Art. 3a des Konkordats vom 15. November 2007[^18] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen haben keine aufschiebende Wirkung, soweit dies nicht durch die Präsidentin oder den Präsidenten der Beschwerdeinstanz von Amtes wegen oder auf Gesuch hin erteilt wird. \*
+<sup>1</sup> Beschwerden gegen Verfügungen betreffend Wegweisung, Fernhaltung, Rückkehrverbot und Kontaktsperre (§§ 16 und 17), Verfügungen betreffend Sicherstellung (§ 27 Abs. 2) sowie Verfügungen in Anwendung von Art. 3a des Konkordats vom 15. November 2007[^23] über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen haben keine aufschiebende Wirkung, soweit dies nicht durch die Präsidentin oder den Präsidenten der Beschwerdeinstanz von Amtes wegen oder auf Gesuch hin erteilt wird. \*
 
 ###### § 45b \* Verwaltungsgericht als einzige kantonale Instanz
 
-<sup>1</sup> Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über die Rechtmässigkeit des Rayonverbots (Art. 4 des Konkordats vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^19]), der Meldeauflage (Art. 6 Konkordat) und des Polizeigewahrsams (Art. 8 Konkordat).
+<sup>1</sup> Das Verwaltungsgericht entscheidet als einzige kantonale Instanz über die Rechtmässigkeit des Rayonverbots (Art. 4 des Konkordats vom 15. November 2007 über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen[^24]), der Meldeauflage (Art. 6 Konkordat) und des Polizeigewahrsams (Art. 8 Konkordat).
 
 <sup>2</sup> Diese Beschwerden sind dem Verwaltungsgericht innert zehn Tagen nach der Mitteilung der Verfügung schriftlich einzureichen.
 
@@ -691,13 +733,13 @@ Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der m
 
 ###### § 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich § 1 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^20] sowie das Gesetz über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Oktober 1988[^21].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich § 1 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^25] sowie das Gesetz über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Oktober 1988[^26].
 
-###### § 47 Änderung bisherigen Rechts[^22]
+###### § 47 Änderung bisherigen Rechts[^27]
 
 ###### § 48 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^23].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^28].
 
 GS 29, 11
 
@@ -819,23 +861,58 @@ GS 29, 11
 | 30.04.2020 | 01.09.2020 | Ingress | geändert | GS 2020/046 |
 | 30.04.2020 | 01.09.2020 | § 38a Abs. 3, a) | geändert | GS 2020/046 |
 | 30.04.2020 | 01.09.2020 | § 40 Abs. 2 | geändert | GS 2020/046 |
+| 16.12.2021 | 26.02.2022 | Erlasstitel | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | Ingress | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a | Titel geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 1 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 1, a) | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 1, b) | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 2 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 3 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 4 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 5 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10a Abs. 6 | aufgehoben | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10b | Titel geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10b Abs. 3 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10e | eingefügt | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 10f | eingefügt | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | Titel 2.2.1b. | eingefügt | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 16e | eingefügt | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 39a | eingefügt | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 43a Abs. 1 | geändert | GS 2022/012 |
+| 16.12.2021 | 26.02.2022 | § 43a Abs. 2 | geändert | GS 2022/012 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.11.2006 | 01.01.2008 | Erstfassung | GS 29, 11 |
+| Erlasstitel | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
 | Ingress | 25.01.2018 | 01.01.2019 | geändert | GS 2018/045 |
 | Ingress | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
+| Ingress | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
 | § 1 Abs. 3 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
 | § 1 Abs. 3, a) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 1 Abs. 3, a) | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 1 Abs. 3, b) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 6 Abs. 2 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
 | § 10a | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
+| § 10a | 16.12.2021 | 26.02.2022 | Titel geändert | GS 2022/012 |
+| § 10a Abs. 1 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 1, a) | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 1, b) | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 2 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 3 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 4 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 5 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 10a Abs. 6 | 16.12.2021 | 26.02.2022 | aufgehoben | GS 2022/012 |
 | § 10b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 10b | 16.12.2021 | 26.02.2022 | Titel geändert | GS 2022/012 |
+| § 10b Abs. 3 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
 | § 10c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
 | § 10d | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/016 |
+| § 10e | 16.12.2021 | 26.02.2022 | eingefügt | GS 2022/012 |
+| § 10f | 16.12.2021 | 26.02.2022 | eingefügt | GS 2022/012 |
 | § 11 Abs. 1, c) | 30.01.2014 | 03.05.2014 | geändert | GS 2014/016 |
 | § 16 Abs. 1 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
 | § 16 Abs. 1, a) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
@@ -851,6 +928,8 @@ GS 29, 11
 | § 16b | 25.01.2018 | 01.01.2019 | eingefügt | GS 2018/045 |
 | § 16c | 25.01.2018 | 01.01.2019 | eingefügt | GS 2018/045 |
 | § 16d | 25.01.2018 | 01.01.2019 | eingefügt | GS 2018/045 |
+| Titel 2.2.1b. | 16.12.2021 | 26.02.2022 | eingefügt | GS 2022/012 |
+| § 16e | 16.12.2021 | 26.02.2022 | eingefügt | GS 2022/012 |
 | § 17 Abs. 1 | 30.01.2014 | 03.05.2014 | geändert | GS 2014/017 |
 | § 17 Abs. 1, a) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/017 |
 | § 17 Abs. 1, b) | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/017 |
@@ -922,6 +1001,7 @@ GS 29, 11
 | § 38c | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 38d | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 38e | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 39a | 16.12.2021 | 26.02.2022 | eingefügt | GS 2022/012 |
 | § 40 Abs. 2 | 30.04.2020 | 01.09.2020 | geändert | GS 2020/046 |
 | § 40 Abs. 4 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
 | § 43 Abs. 2 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
@@ -930,6 +1010,8 @@ GS 29, 11
 | § 43 Abs. 4 | 30.01.2014 | 03.05.2014 | aufgehoben | GS 2014/015 |
 | § 43 Abs. 5 | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 43a | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
+| § 43a Abs. 1 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
+| § 43a Abs. 2 | 16.12.2021 | 26.02.2022 | geändert | GS 2022/012 |
 | § 43b | 30.01.2014 | 03.05.2014 | eingefügt | GS 2014/015 |
 | § 45 | 30.01.2014 | 03.05.2014 | Titel geändert | GS 2014/018 |
 | § 45 Abs. 2 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
@@ -941,24 +1023,29 @@ GS 29, 11
 
 [^1]: BGS 111.1
 [^2]: SR 312.0
-[^3]: SR 780.1
-[^4]: SR 312.0
-[^5]: SR 311.0
-[^6]: BGS 157.1
-[^7]: SR 311.0
-[^8]: BGS 157.1
-[^9]: BGS 512.1
-[^10]: BGS 157.1
-[^11]: SR 311.0
-[^12]: SR 210
-[^13]: BGS 511.3
-[^14]: SR 120
-[^15]: BGS 511.3
-[^16]: DNA-Profil-Gesetz (SR 363); DNA-Profil-Verordnung (SR 363.1)
-[^17]: BGS 162.1
+[^3]: SR 312.0
+[^4]: SR 780.1
+[^5]: SR 312.0
+[^6]: SR 312.0
+[^7]: SR 312.0
+[^8]: SR 311.0
+[^9]: BGS 157.1
+[^10]: SR 311.0
+[^11]: BGS 157.1
+[^12]: BGS 512.1
+[^13]: BGS 157.1
+[^14]: SR 311.0
+[^15]: SR 120
+[^16]: SR 120
+[^17]: SR 210
 [^18]: BGS 511.3
-[^19]: BGS 511.3
-[^20]: GS 19, 233
-[^21]: GS 23, 239
-[^22]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
-[^23]: Inkrafttreten am 1. Jan. 2008.
+[^19]: SR 120
+[^20]: BGS 511.3
+[^21]: DNA-Profil-Gesetz (SR 363); DNA-Profil-Verordnung (SR 363.1)
+[^22]: BGS 162.1
+[^23]: BGS 511.3
+[^24]: BGS 511.3
+[^25]: GS 19, 233
+[^26]: GS 23, 239
+[^27]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
+[^28]: Inkrafttreten am 1. Jan. 2008.
