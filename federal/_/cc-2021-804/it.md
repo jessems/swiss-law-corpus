@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Ordinanza dell’USAV del 3 dicembre 2021 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2022-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220129/it/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220129-it-xml-1.xml"
+version: "2022-02-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220226/it/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220226-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria
 
-del 3 dicembre 2021 (Stato 29 gennaio 2022) (Stato 29 gennaio 2022)
+del 3 dicembre 2021 (Stato 26 febbraio 2022) (Stato 26 febbraio 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -132,6 +132,8 @@ Allegato 2
 ## 1. Acque le cui aree rivierasche sono zone di controllo e di osservazione
 
 Aare, dal lago di Bienne a Klingnau
+
+Aare, dalla confluenza con la Gürbe verso valle fino al suo afflusso nel Lago di Wohlen
 
 Lago artificiale di Klingnau
 
