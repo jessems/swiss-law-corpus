@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Verordnung vom 25. Mai 2016 über die Sperrung von Vermögenswerten im Zusammenhang mit der Ukraine (Ukraine-Verordnung)"
 lang: "de"
-version: "2022-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220103/de/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220103-de-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220228/de/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220228-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Sperrung von Vermögenswerten<br>im Zusammenhang mit der
 
 (Ukraine-Verordnung)
 
-vom 25. Mai 2016 (Stand am 3. Januar 2022)
+vom 25. Mai 2016 (Stand am 28. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -53,6 +53,8 @@ Wenn der Vollzug der Sperrung Massnahmen bedarf wie etwa einer entsprechenden An
 
 <sup>6</sup> Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2022 verlängert.[^6]
 
+<sup>7</sup> Die Geltungsdauer dieser Verordnung wird bis zum 27. Februar 2023 verlängert.[^7]
+
 Anhang
 
 (Art. 1)
@@ -85,3 +87,4 @@ Anhang
 [^4]: Eingefügt durch Ziff. I der V vom 19. Dez. 2018, in Kraft seit 28. Febr. 2019 (AS 2019 13).
 [^5]: Eingefügt durch Ziff. I der V vom 13. Dez. 2019, in Kraft seit 28. Febr. 2020 (AS 2020 3).
 [^6]: Eingefügt durch Ziff. I der V vom 11. Dez. 2020, in Kraft seit 28. Febr. 2021 (AS 2021 19).
+[^7]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 28. Febr. 2022 (AS 2022 855).
