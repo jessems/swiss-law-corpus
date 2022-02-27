@@ -4,8 +4,8 @@ sr: "0.142.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148"
 title: "Protokoll vom 31. Januar 1967 über die Rechtsstellung der Flüchtlinge"
 lang: "de"
-version: "2012-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20120928/de/xml/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20120928-de-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20220228/de/xml/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20220228-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>über die Rechtsstellung der Flüchtlinge
 
 Abgeschlossen in New York am 31. Januar 1967 <br>Von der Bundesversammlung genehmigt am 4. März 1968[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Mai 1968 <br>In Kraft getreten für die Schweiz am 20. Mai 1968
 
-(Stand am 28. September 2012)
+(Stand am 28. Februar 2022)
 
 Die Vertragsparteien dieses Protokolls
 
@@ -103,9 +103,9 @@ Ein vom Präsidenten der Generalversammlung und vom Generalsekretär der Vereint
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. September 2012
+Geltungsbereich am 28. Februar 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 30. August | 2005 B | 30. August | 2005 |
 | Ägypten | 22. Mai | 1981 B | 22. Mai | 1981 |
@@ -117,7 +117,7 @@ Geltungsbereich am 28. September 2012
 | Argentinien | 6. Dezember | 1967 | 6. Dezember | 1967 |
 | Armenien | 6. Juli | 1993 B | 6. Juli | 1993 |
 | Aserbaidschan | 12. Februar | 1993 B | 12. Februar | 1993 |
-| Äthiopien* | 10. November | 1969 | 10. November | 1969 |
+| Äthiopien* ** | 10. November | 1969 | 10. November | 1969 |
 | Australien* | 13. Dezember | 1973 | 13. Dezember | 1973 |
 | Bahamas | 15. September | 1993 B | 15. September | 1993 |
 | Belarus | 23. August | 2001 B | 23. August | 2001 |
@@ -137,13 +137,14 @@ Geltungsbereich am 28. September 2012
 | Costa Rica | 28. März | 1978 | 28. März | 1978 |
 | Côte d’Ivoire | 16. Februar | 1970 | 16. Februar | 1970 |
 | Dänemark | 29. Januar | 1968 | 29. Januar | 1968 |
-| Deutschland* ** | 5. November | 1969 | 5. November | 1969 |
+| Deutschland** | 5. November | 1969 | 5. November | 1969 |
 | Dominica | 17. Februar | 1994 B | 17. Februar | 1994 |
 | Dominikanische Republik | 4. Januar | 1978 | 4. Januar | 1978 |
 | Dschibuti | 9. August | 1977 N | 27. Juni | 1977 |
 | Ecuador | 6. März | 1969 | 6. März | 1969 |
 | El Salvador* | 28. April | 1983 | 28. April | 1983 |
 | Estland | 10. April | 1997 B | 10. April | 1997 |
+| Eswatini* | 28. Januar | 1969 | 28. Januar | 1969 |
 | Fidschi | 12. Juni | 1972 N | 10. Oktober | 1970 |
 | Finnland* | 10. Oktober | 1968 | 10. Oktober | 1968 |
 | Frankreich** | 3. Februar | 1971 | 3. Februar | 1971 |
@@ -183,13 +184,12 @@ Geltungsbereich am 28. September 2012
 | Liberia | 27. Februar | 1980 | 27. Februar | 1980 |
 | Liechtenstein | 20. Mai | 1968 | 20. Mai | 1968 |
 | Litauen | 28. April | 1997 B | 28. April | 1997 |
-| Luxemburg** | 22. April | 1971 | 22. April | 1971 |
+| Luxemburg * ** | 22. April | 1971 | 22. April | 1971 |
 | Malawi* | 10. Dezember | 1987 B | 10. Dezember | 1987 |
 | Mali | 2. Februar | 1973 | 2. Februar | 1973 |
-| Malta | 15. September | 1971 | 15. September | 1971 |
+| Malta* | 15. September | 1971 | 15. September | 1971 |
 | Marokko | 20. April | 1971 | 20. April | 1971 |
 | Mauretanien | 5. Mai | 1987 B | 5. Mai | 1987 |
-| Mazedonien | 18. Januar | 1994 N | 17. November | 1991 |
 | Mexiko | 7. Juni | 2000 B | 7. Juni | 2000 |
 | Moldau | 31. Januar | 2002 B | 31. Januar | 2002 |
 | Monaco | 16. Juni | 2010 B | 16. Juni | 2010 |
@@ -199,16 +199,17 @@ Geltungsbereich am 28. September 2012
 | Neuseeland | 6. August | 1973 | 6. August | 1973 |
 | Nicaragua | 28. März | 1980 | 28. März | 1980 |
 | Niederlande* ** | 29. November | 1968 | 29. November | 1968 |
-| Aruba | 29. November | 1968 | 29. November | 1968 |
+| Aruba <sup>b</sup> | 29. November | 1968 | 29. November | 1968 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 22. Juni | 2011 | 22. Juni | 2011 |
 | Niger | 2. Februar | 1970 | 2. Februar | 1970 |
 | Nigeria | 2. Mai | 1968 | 2. Mai | 1968 |
+| Nordmazedonien | 18. Januar | 1994 N | 17. November | 1991 |
 | Norwegen | 28. November | 1967 | 28. November | 1967 |
 | Österreich | 5. September | 1973 | 5. September | 1973 |
 | Panama | 2. August | 1978 | 2. August | 1978 |
 | Papua-Neuguinea | 17. Juli | 1986 B | 17. Juli | 1986 |
 | Paraguay | 1. April | 1970 | 1. April | 1970 |
-| Peru | 15. September | 1983 B | 15. September | 1983 |
+| Peru* | 15. September | 1983 B | 15. September | 1983 |
 | Philippinen | 22. Juli | 1981 B | 22. Juli | 1981 |
 | Polen | 27. September | 1991 B | 27. September | 1991 |
 | Portugal* | 13. Juli | 1976 | 13. Juli | 1976 |
@@ -233,10 +234,10 @@ Geltungsbereich am 28. September 2012
 | Spanien | 14. August | 1978 | 14. August | 1978 |
 | Südafrika | 12. Januar | 1996 B | 12. Januar | 1996 |
 | Sudan | 23. Mai | 1974 | 23. Mai | 1974 |
+| Südsudan | 10. Dezember | 2018 B | 10. Dezember | 2018 |
 | Suriname | 29. November | 1978 N | 25. November | 1975 |
-| Swasiland* | 28. Januar | 1969 | 28. Januar | 1969 |
 | Tadschikistan | 7. Dezember | 1993 B | 7. Dezember | 1993 |
-| Tansania<sup>*</sup> | 4. September | 1968 | 4. September | 1968 |
+| Tansania* | 4. September | 1968 | 4. September | 1968 |
 | Timor-Leste* | 7. Mai | 2003 B | 7. Mai | 2003 |
 | Togo | 1. Dezember | 1969 | 1. Dezember | 1969 |
 | Trinidad und Tobago | 10. November | 2000 B | 10. November | 2000 |
@@ -256,9 +257,7 @@ Geltungsbereich am 28. September 2012
 | Jersey | 20. Februar | 1996 | 20. Mai | 1996 |
 | Zentralafrikanische Republik | 30. August | 1967 | 4. Oktober | 1967 |
 | Zypern | 9. Juli | 1968 | 9. Juli | 1968 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| ** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen sowie die Vorbehalte und Erklärungen, die anlässlich der Erweiterung der territorialen Geltung des Protokolls gemacht wurden, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Auf Grund einer Erklärung der Volksrepublik China vom 13. April 1987 ist das Prot. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen sowie die Vorbehalte und Erklärungen, die anlässlich der Erweiterung der territorialen Geltung des Protokolls gemacht wurden, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Auf Grund einer Erklärung der Volksrepublik China vom 13. April 1987 ist das Prot. seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.<sup>b</sup> Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande |  |  |  |  |
 
 [^1]: AS 1968 1188
 [^2]: SR 0.142.30

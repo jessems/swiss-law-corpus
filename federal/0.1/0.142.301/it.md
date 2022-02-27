@@ -4,22 +4,22 @@ sr: "0.142.301"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148"
 title: "Protocollo del 31 gennaio 1967 sullo statuto dei rifugiati"
 lang: "it"
-version: "2012-09-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20120928/it/xml/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20120928-it-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1189_1233_1148/20220228/it/xml/fedlex-data-admin-ch-eli-cc-1968-1189_1233_1148-20220228-it-xml-5.xml"
 format: "akn"
 ---
 
 0.142.301
 
-RU **1968** 1148; FF **1967** II 721
+<sup></sup>RU **1968** 1148; FF **1967** II 721
 
-Traduzione dai testi originali francese e inglese
+Traduzione
 
 Protocollo<br>sullo statuto dei rifugiati
 
 Conchiuso a Nuova York il 31 gennaio 1967 <br>Approvato dall’Assemblea federale il 4 marzo 1968[^1] <br>Istrumento d’adesione depositato dalla Svizzera il 20 maggio 1968 <br>Entrato in vigore per la Svizzera il 20 maggio 1968
 
-(Stato 28 settembre 2012)
+(Stato 28 febbraio 2022)
 
 Gli Stati partecipanti al presente Protocollo,
 
@@ -103,9 +103,9 @@ Un esemplare del presente Protocollo, i cui testi inglese, cinese, spagnolo, fra
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 settembre 2012
+Campo d’applicazione il 28 febbraio 2022
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 30 agosto | 2005 A | 30 agosto | 2005 |
 | Albania | 18 agosto | 1992 A | 18 agosto | 1992 |
@@ -154,6 +154,7 @@ Campo d’applicazione il 28 settembre 2012
 | Egitto | 22 maggio | 1981 A | 22 maggio | 1981 |
 | El Salvador* | 28 aprile | 1983 | 28 aprile | 1983 |
 | Estonia | 10 aprile | 1997 A | 10 aprile | 1997 |
+| Eswatini* | 28 gennaio | 1969 | 28 gennaio | 1969 |
 | Etiopia* ** | 10 novembre | 1969 | 10 novembre | 1969 |
 | Figi | 12 giugno | 1972 S | 10 ottobre | 1970 |
 | Filippine | 22 luglio | 1981 A | 22 luglio | 1981 |
@@ -188,7 +189,7 @@ Campo d’applicazione il 28 settembre 2012
 | Liechtenstein | 20 maggio | 1968 | 20 maggio | 1968 |
 | Lituania | 28 aprile | 1997 A | 28 aprile | 1997 |
 | Lussemburgo* ** | 22 aprile | 1971 | 22 aprile | 1971 |
-| Macedonia | 18 gennaio | 1994 S | 17 settembre | 1991 |
+| Macedonia del Nord | 18 gennaio | 1994 S | 17 settembre | 1991 |
 | Malawi* | 10 dicembre | 1987 A | 10 dicembre | 1987 |
 | Mali | 2 febbraio | 1973 | 2 febbraio | 1973 |
 | Malta* | 15 settembre | 1971 | 15 settembre | 1971 |
@@ -206,12 +207,12 @@ Campo d’applicazione il 28 settembre 2012
 | Norvegia | 28 novembre | 1967 | 28 novembre | 1967 |
 | Nuova Zelanda | 6 agosto | 1973 | 6 agosto | 1973 |
 | Paesi Bassi |  |  |  |  |
-| Aruba | 29 novembre | 1968 | 29 novembre | 1968 |
+| Aruba <sup>b</sup> | 29 novembre | 1968 | 29 novembre | 1968 |
 | Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 22 giugno | 2011 | 22 giugno | 2011 |
 | Panama | 2 agosto | 1978 | 2 agosto | 1978 |
 | Papua Nuova Guinea | 17 luglio | 1986 A | 17 luglio | 1986 |
 | Paraguay | 1° aprile | 1970 | 1° aprile | 1970 |
-| Perù | 15 settembre | 1983 A | 15 settembre | 1983 |
+| Perù* | 15 settembre | 1983 A | 15 settembre | 1983 |
 | Polonia | 27 settembre | 1991 A | 27 settembre | 1991 |
 | Portogallo* | 13 luglio | 1976 | 13 luglio | 1976 |
 | Regno Unito* | 4 settembre | 1968 | 4 settembre | 1968 |
@@ -235,10 +236,10 @@ Campo d’applicazione il 28 settembre 2012
 | Stati Uniti* | 1° novembre | 1968 | 1° novembre | 1968 |
 | Sudafrica | 12 gennaio | 1996 A | 12 gennaio | 1996 |
 | Sudan | 23 maggio | 1974 | 23 maggio | 1974 |
+| Sudan del Sud | 10 dicembre | 2018 A | 10 dicembre | 2018 |
 | Suriname | 29 novembre | 1978 S | 25 novembre | 1975 |
 | Svezia | 4 ottobre | 1967 | 4 ottobre | 1967 |
 | Svizzera | 20 maggio | 1968 | 20 maggio | 1968 |
-| Swaziland* | 28 gennaio | 1969 | 28 gennaio | 1969 |
 | Tagikistan | 7 dicembre | 1993 A | 7 dicembre | 1993 |
 | Tanzania* | 4 settembre | 1968 | 4 settembre | 1968 |
 | Timor-Leste<sup>*</sup> | 7 maggio | 2003 A | 7 maggio | 2003 |
@@ -256,10 +257,7 @@ Campo d’applicazione il 28 settembre 2012
 | Yemen | 18 gennaio | 1980 | 18 gennaio | 1980 |
 | Zambia | 24 settembre | 1969 | 24 settembre | 1969 |
 | Zimbabwe | 25 agosto | 1981 | 25 agosto | 1981 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>In base ad una dichiarazione della Repubblica Popolare Cinese del 13 apr. 1987, le Prot. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
-
-- [tab]
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> In base ad una dichiarazione della Repubblica Popolare Cinese del 13 apr. 1987, le Prot. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.<sup>b</sup> Il 1° gennaio 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l'autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno |  |  |  |  |
 
 [^1]: RU 1968 1147
 [^2]: RS 0.142.30
