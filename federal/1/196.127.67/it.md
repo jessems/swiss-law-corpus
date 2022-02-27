@@ -4,8 +4,8 @@ sr: "196.127.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/325"
 title: "Ordinanza del 25 maggio 2016 di blocco di valori patrimoniali nel contesto dell'Ucraina (O-Ucraina)"
 lang: "it"
-version: "2022-01-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220103/it/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220103-it-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/325/20220228/it/xml/fedlex-data-admin-ch-eli-cc-2016-325-20220228-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>di blocco di valori patrimoniali nel contesto dell’Ucraina
 
 (O-Ucraina)
 
-del 25 maggio 2016 (Stato 3 gennaio 2022) (Stato 3 gennaio 2022)
+del 25 maggio 2016 (Stato 28 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
@@ -53,6 +53,8 @@ Se l’attuazione del blocco richiede provvedimenti quali una corrispondente men
 
 <sup>6</sup> La validità della presente ordinanza è prorogata fino al 27 febbraio 2022.[^6]
 
+<sup>7</sup> La validità della presente ordinanza è prorogata fino al 27 febbraio 2023.[^7]
+
 Allegato
 
 (art. 1)
@@ -85,3 +87,4 @@ Allegato
 [^4]: Introdotto dal n. I dell’O del 19 dic. 2018, in vigore dal 28 feb. 2019 (RU 2019 13).
 [^5]: Introdotto dal n. I dell’O del 13 dic. 2019, in vigore dal 28 feb. 2020 (RU 2020 3).
 [^6]: Introdotto dal n. I dell’O dell’11 dic. 2020, in vigore dal 28 feb. 2021 (RU 2021 19).
+[^7]: Introdotto dal n. I dell’O del 10 dic. 2021, in vigore dal 28 feb. 2022 (RU 2021 855).
