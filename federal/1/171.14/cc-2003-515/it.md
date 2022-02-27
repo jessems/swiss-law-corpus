@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200907/it/xml/fedlex-data-admin-ch-eli-cc-2003-515-20200907-it-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/it/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Consiglio degli Stati
 
 (RCS)
 
-del 20 giugno 2003 (Stato 7 settembre 2020) (Stato 7 settembre 2020)
+del 20 giugno 2003 (Stato 28 febbraio 2022) (Stato 28 febbraio 2022)
 
 Il Consiglio degli Stati,
 
@@ -467,14 +467,7 @@ Prima della votazione, il presidente riepiloga brevemente le proposte e propone 
 
 <sup>3</sup> Il presidente comunica il risultato della votazione.
 
-<sup>4</sup>
-
-Il risultato è pubblicato sotto forma di elenco nominativo:
-
-- a. nelle votazioni sul complesso;
-- b. nelle votazioni finali;
-- c. nelle votazioni su disposizioni per la cui accettazione è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^18];
-- d. a richiesta di almeno dieci deputati.
+<sup>4</sup> Il risultato è pubblicato sotto forma di elenco nominativo.[^18]
 
 <sup>5</sup>
 
@@ -490,11 +483,11 @@ Sull’elenco nominativo si menziona per ogni deputato se:
 
 <sup>6bis</sup> Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua assenza per una parte della giornata a causa di un mandato conferitogli da un organo parlamentare è considerato scusato per quella parte della giornata.[^20]
 
-<sup>7</sup> L’Ufficio può autorizzare, su richiesta, un’analisi scientifica dei risultati della votazione non pubblicati.
+<sup>7</sup> ...[^21]
 
-###### Art. 45 Votazione per alzata di mano[^21]
+###### Art. 45 Votazione per alzata di mano[^22]
 
-<sup>1</sup> Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinunciare al conteggio dei voti qualora il risultato della votazione sia manifesto.[^22]
+<sup>1</sup> Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinunciare al conteggio dei voti qualora il risultato della votazione sia manifesto.[^23]
 
 <sup>2</sup>
 
@@ -502,9 +495,9 @@ I voti e le astensioni sono conteggiati in ogni caso:
 
 - a. nelle votazioni sul complesso;
 - b. nelle votazioni finali;
-- c. nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^23].
+- c. nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale[^24].
 
-###### Art. 46[^24] Votazione per appello nominale
+###### Art. 46[^25] Votazione per appello nominale
 
 <sup>1</sup> Nei casi di cui all’articolo 44 capoverso 2 la votazione si svolge per appello nominale se la mozione d’ordine presentata a tal fine è accolta da almeno dieci deputati.
 
@@ -555,7 +548,7 @@ Durante le sessioni hanno accesso all’aula della Camera e alle sale laterali:
 
 ###### Art. 49 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 1986[^25] è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 1986[^26] è abrogato.
 
 ###### Art. 50 Entrata in vigore
 
@@ -578,11 +571,12 @@ Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente al
 [^15]: RS 101
 [^16]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 [^17]: Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^18]: RS 101
+[^18]: Nuovo testo giusta il n. I del D del CS del 17 dic. 2021 (Elenco nominativo per ogni votazione), in vigore dal 28 feb. 2022 (RU 2022 107; FF 2021 2696).
 [^19]: Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
 [^20]: Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
-[^21]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^21]: Abrogato dal n. I del D del CS del 17 dic. 2021 (Elenco nominativo per ogni votazione), con effetto dal 28 feb. 2022 (RU 2022 107; FF 2021 2696).
 [^22]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^23]: RS 101
-[^24]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-[^25]: [RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 e 241]
+[^23]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^24]: RS 101
+[^25]: Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+[^26]: [RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 e 241]
