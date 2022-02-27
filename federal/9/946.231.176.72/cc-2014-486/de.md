@@ -4,30 +4,30 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Verordnung vom 27. August 2014 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220225/de/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220225-de-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220228/de/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220228-de-xml-1.xml"
 format: "akn"
 ---
 
 946.231.176.72
 
-Verordnung<br>über Massnahmen zur Vermeidung der Umgehung <br>internationaler Sanktionen im Zusammenhang <br>mit der Situation in der Ukraine
+Verordnung<br>über Massnahmen im Zusammenhang mit <br>der Situation in der Ukraine**[^1]**
 
-vom 27. August 2014 (Stand am 25. Februar 2022)
+vom 27. August 2014 (Stand am 28. Februar 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 184 Absatz 3 der Bundesverfassung[^1] <br>und auf Artikel 2 des Embargogesetzes vom 22. März 2002[^2] (EmbG),[^3]
+gestützt auf Artikel 184 Absatz 3 der Bundesverfassung[^2] <br>und auf Artikel 2 des Embargogesetzes vom 22. März 2002[^3] (EmbG),[^4]
 
 verordnet:
 
 # 1. Abschnitt: Beschränkungen des Handels
 
-###### Art. 1[^4] Auflagen bezüglich doppelt verwendbarer und besonderer militärischer Güter
+###### Art. 1[^5] Auflagen bezüglich doppelt verwendbarer und besonderer militärischer Güter
 
 <sup>1</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann Bewilligungen für die Ausfuhr von Gütern nach Anhang 2 Teil 2 und Anhang 3[^5] der Güterkontrollverordnung vom 3. Juni 2016[^6] (GKV)[^7] im Zusammenhang mit der Situation in der Ukraine verweigern, wenn die Güter:
+Das Staatssekretariat für Wirtschaft (SECO) kann Bewilligungen für die Ausfuhr von Gütern nach Anhang 2 Teil 2 und Anhang 3[^6] der Güterkontrollverordnung vom 3. Juni 2016[^7] (GKV)[^8] im Zusammenhang mit der Situation in der Ukraine verweigern, wenn die Güter:
 
 - a. ganz oder teilweise für militärische Zwecke bestimmt sind;
 - b. für einen militärischen Endverwender bestimmt sind.
@@ -38,18 +38,18 @@ Das Staatssekretariat für Wirtschaft (SECO) kann Bewilligungen für die Ausfuhr
 
 <sup>4</sup> Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Parteien sowie zu dessen Gegenstand und Wert enthalten.
 
-###### Art. 1a[^8] Verbot der Einfuhr von Feuerwaffen, Munition, Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver aus Russland und der Ukraine
+###### Art. 1a[^9] Verbot der Einfuhr von Feuerwaffen, Munition, Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver aus Russland und der Ukraine
 
 <sup>1</sup>
 
 Verboten ist die Einfuhr aus Russland und der Ukraine von:
 
-- a. Feuerwaffen nach Artikel 4 Absatz 1 Buchstabe a des Waffengesetzes vom 20. Juni 1997[^9], Bestandteilen und Zubehör davon sowie Munition und Munitionsbestandteilen;
-- b. Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver zu militärischen Zwecken nach den Artikeln 5–7*a* des Sprengstoffgesetzes vom 25. März 1977[^10].
+- a. Feuerwaffen nach Artikel 4 Absatz 1 Buchstabe a des Waffengesetzes vom 20. Juni 1997[^10], Bestandteilen und Zubehör davon sowie Munition und Munitionsbestandteilen;
+- b. Sprengmitteln, pyrotechnischen Gegenständen und Schiesspulver zu militärischen Zwecken nach den Artikeln 5–7*a* des Sprengstoffgesetzes vom 25. März 1977[^11].
 
 <sup>2</sup> Ausgenommen vom Verbot nach Absatz 1 Buchstabe a sind Jagd- und Sportwaffen nach Artikel 10 Absatz 1 Buchstaben a und b des Waffengesetzes vom 20. Juni 1997, die als solche eindeutig erkennbar und in derselben Ausführung nicht auch Kampfwaffen sind.
 
-###### Art. 2[^11] Meldepflicht für Güter der Ölindustrie
+###### Art. 2[^12] Meldepflicht für Güter der Ölindustrie
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 1 muss dem SECO unverzüglich gemeldet werden, falls die Güter zur Erdölexploration und -förderung unter Wasser in Tiefen von mehr als 150 Metern, in Offshore-Gebieten nördlich des Polarkreises oder im Rahmen von Ton- und Schieferölprojekten durch Hydrofracking in Russland eingesetzt werden.
 
@@ -64,89 +64,127 @@ Die folgenden Dienstleistungen müssen dem SECO unverzüglich gemeldet werden, f
 
 <sup>3</sup> Die Meldungen müssen detaillierte Angaben zu den am Geschäft beteiligten Parteien sowie zu dessen Gegenstand und Wert enthalten.
 
-###### Art. 3 Einfuhr von Gütern aus der Krim und Sewastopol
+###### Art. 3[^13] Einfuhr von Gütern aus den bezeichneten Gebieten
 
-<sup>1</sup> Güter mit Ursprung auf der Krim oder in Sewastopol dürfen nur eingeführt werden, wenn ein von den ukrainischen Behörden ausgestelltes Herkunftszertifikat vorliegt.
+<sup>1</sup> Güter mit Ursprung in den bezeichneten Gebieten dürfen nur eingeführt werden, wenn ein von den ukrainischen Behörden ausgestelltes Herkunftszertifikat vorliegt.
 
-<sup>2</sup> Es ist verboten, im Zusammenhang mit der Einfuhr von Gütern mit Ursprung auf der Krim oder in Sewastopol, für die kein von den ukrainischen Behörden ausgestelltes Herkunftszertifikat vorliegt, Finanzdienstleistungen zu erbringen sowie Versicherungen und Rückversicherungen abzuschliessen.
+<sup>2</sup> Es ist verboten, im Zusammenhang mit der Einfuhr von Gütern mit Ursprung in den bezeichneten Gebieten, für die kein von den ukrainischen Behörden ausgestelltes Herkunftszertifikat vorliegt, Finanzdienstleistungen zu erbringen sowie Versicherungen und Rückversicherungen abzuschliessen.
 
-###### Art. 4[^12] Ausfuhr von Gütern nach der Krim und Sewastopol
+###### Art. 4[^14] Ausfuhr von Gütern nach den bezeichneten Gebieten[^15]
 
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 1 an Personen, Unternehmen oder Organisationen auf der Krim und in Sewastopol ist untersagt.
+<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 1 an Personen, Unternehmen oder Organisationen in den bezeichneten Gebieten ist untersagt.[^16]
 
-<sup>2</sup> Die Erbringung technischer Hilfe, Vermittlungsdienste, Bau- oder Ingenieursdienstleistungen sowie die Bereitstellung von Finanzmitteln oder finanzieller Unterstützung im Zusammenhang mit Gütern nach Anhang 1 zugunsten von Personen, Unternehmen oder Organisationen auf der Krim und in Sewastopol sind untersagt.
+<sup>2</sup> Die Erbringung technischer Hilfe, Vermittlungsdienste, Bau- oder Ingenieursdienstleistungen sowie die Bereitstellung von Finanzmitteln oder finanzieller Unterstützung im Zusammenhang mit Gütern nach Anhang 1 zugunsten von Personen, Unternehmen oder Organisationen in den bezeichneten Gebieten sind untersagt.[^17]
 
-<sup>3</sup> Ausgenommen von den Verboten nach den Absätzen 1 und 2 sind Handlungen, die für die amtliche Tätigkeit konsularischer Vertretungen oder internationaler Organisationen sowie für Spitäler oder Bildungseinrichtungen mit Sitz auf der Krim und in Sewastopol erforderlich sind.
+<sup>3</sup> Ausgenommen von den Verboten nach den Absätzen 1 und 2 sind Handlungen, die für die amtliche Tätigkeit konsularischer Vertretungen oder internationaler Organisationen sowie für Spitäler oder Bildungseinrichtungen mit Sitz in den bezeichneten Gebieten erforderlich sind.[^18]
 
 <sup>4</sup> Das SECO kann nach Rücksprache mit dem Eidgenössischen Departement für auswärtige Angelegenheiten Ausnahmen von den Verboten nach den Absätzen 1 und 2 gewähren, sofern dies für die Abwendung oder Eindämmung eines Ereignisses erforderlich ist, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen, einschliesslich der Sicherheit vorhandener Infrastruktur, oder die Umwelt haben wird.
 
 # 2. Abschnitt: Finanzielle Beschränkungen
 
-###### Art. 5 Bewilligungspflicht für die Begebung von Finanzinstrumenten
+###### Art. 4a[^19] Begriffe
+
+In dieser Verordnung bedeuten:
+
+- a. *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel, Guthaben, Schulden und Schuldverpflichtungen, Wertpapieren und Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- b. *Sperrung von Geldern:* die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
+- c. *wirtschaftliche Ressourcen:* Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
+- d. *Sperrung wirtschaftlicher Ressourcen:* die Verhinderung der Verwendung wirtschaftlicher Ressourcen zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen;
+- e. *bezeichnete Gebiete*: die Krim, Sewastopol und die nicht von der ukrainischen Regierung kontrollierten Gebiete der ukrainischen Oblaste Donetsk und Luhansk.
+
+###### Art. 5 Verbot der Begebung von Finanzinstrumenten[^20]
 
 <sup>1</sup>
 
-Die Begebung von Finanzinstrumenten mit einer Laufzeit von mehr als 30 Tagen durch einen der folgenden Emittenten unterliegt der Bewilligungspflicht:
+Die Unterstützung bei der Begebung oder die Begebung von Finanzinstrumenten mit einer Laufzeit von mehr als 30 Tagen durch einen der folgenden Emittenten ist verboten:[^21]
 
 - a. Banken und andere Unternehmen mit Sitz in Russland nach Anhang 2;
 - b. Banken sowie andere Unternehmen und Organisationen mit Sitz ausserhalb der Schweiz, die von Banken oder Unternehmen nach Anhang 2 zu über 50 Prozent beherrscht werden;
-- c. Unternehmen und Organisationen, die im Namen oder auf Anweisung von Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.[^13]
+- c. Unternehmen und Organisationen, die im Namen oder auf Anweisung von Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.[^22]
 
-<sup>1bis</sup> ...[^14]
+<sup>1bis</sup>
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn durch die geplante Kapitalaufnahme der durchschnittliche nominelle Wert der innerhalb der letzten drei Jahre ausstehenden Finanzinstrumente des jeweiligen Gesuchstellers nicht überschritten wird. Temporäre Überschreitungen im Zusammenhang mit Refinanzierungen sind gestattet.[^15]
+Die Unterstützung bei der Begebung oder die Begebung von Finanzinstrumenten durch einen der folgenden Emittenten ist verboten:
+
+- a. die Russische Föderation und ihre Regierung oder die Zentralbank Russlands;
+- b. juristische Personen, Organisationen oder Einrichtungen, wenn sie im Namen oder auf Anweisung einer unter Buchstabe a genannten Organisation handeln.[^23]
+
+<sup>2</sup> Die Bewilligung wird erteilt, wenn durch die geplante Kapitalaufnahme der durchschnittliche nominelle Wert der innerhalb der letzten drei Jahre ausstehenden Finanzinstrumente des jeweiligen Gesuchstellers nicht überschritten wird. Temporäre Überschreitungen im Zusammenhang mit Refinanzierungen sind gestattet.[^24]
 
 <sup>3</sup> Das SECO erteilt die Bewilligung nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
 
-###### Art. 5a[^16] Bewilligungspflichten für die Gewährung von Darlehen
+###### Art. 5a[^25] Verbot der Gewährung von Darlehen[^26]
 
 <sup>1</sup>
 
-Die Gewährung von Darlehen mit einer Laufzeit von mehr als 30 Tagen an Empfänger nach Artikel 5 Absatz 1 Buchstaben a–c unterliegt der Bewilligungspflicht; ausgenommen ist die Gewährung von Darlehen zu folgenden Zwecken:
+Die direkte oder indirekte Gewährung von Darlehen mit einer Laufzeit von mehr als 30 Tagen an Empfänger nach Artikel 5 Absatz 1 Buchstaben a–c ist verboten; ausgenommen ist die Gewährung von Darlehen zu folgenden Zwecken:[^27]
 
 - a. zur Finanzierung des durch diese Verordnung nicht betroffenen Handels zwischen der Schweiz oder der Europäischen Union und Drittstaaten;
 - b. zur Finanzierung der für die Erfüllung eines Handelsvertrags nach Buchstabe a notwendigen Güterlieferungen und Dienstleistungen aus der Europäischen Union oder anderen Drittstaaten;
 - c. zur Sicherstellung der gesetzlich vorgeschriebenen Liquidität zugunsten von juristischen Personen mit Sitz in der Schweiz oder der Europäischen Union, die von Banken oder Unternehmen nach Anhang 2 zu über 50 Prozent beherrscht werden.
 
-<sup>2</sup> Die Bewilligung für die Gewährung von Darlehen wird erteilt, wenn der geplante Darlehensbetrag den durchschnittlichen Wert der innerhalb der letzten drei Jahre gewährten Darlehensbeträge des jeweiligen Darlehensgebers nicht überschreitet.
+<sup>1bis</sup>
+
+Die direkte oder indirekte Gewährung von Darlehen an Empfänger nach Artikel 5 Absatz 1<sup>bis</sup> Buchstaben a und b ist verboten; ausgenommen ist die Gewährung von Darlehen zu folgenden Zwecken:
+
+- a. zur Finanzierung des durch diese Verordnung nicht betroffenen Handels zwischen der Schweiz oder der Europäischen Union und Drittstaaten;
+- b. zur Finanzierung der für die Erfüllung eines Handelsvertrags nach Buchstabe a notwendigen Güterlieferungen und Dienstleistungen aus der Europäischen Union oder anderen Drittstaaten.[^28]
+
+<sup>2</sup>
+
+Das Verbot nach den Absätzen 1 und 1<sup>bis</sup> gilt nicht für Bezüge und Auszahlungen aufgrund eines vor dem 28. Februar 2022 abgeschlossenen Vertrags, wenn die folgenden Voraussetzungen erfüllt sind:
+
+- a.
+  Die Bedingungen für diese Bezüge oder Auszahlungen, einschliesslich von Bestimmungen über die Rückzahlungsfrist für jeden Bezug oder jede Auszahlung, des angewandten Zinssatzes oder der Berechnung dieses Zinssatzes sowie des Höchstbetrages, sind:
+  - 1. vor dem 28. Februar 2022 vereinbart worden; und
+  - 2. an oder nach diesem Datum nicht mehr geändert worden.
+- b. Es wurde vor dem 28. Februar 2022 vertraglich festgelegt, an welchem Datum die vollständige Rückzahlung aller zur Verfügung gestellten Mittel fällig wird und alle Verpflichtungen, Rechte und Pflichten erlöschen, die sich aus dem Vertrag ergeben.[^29]
 
 <sup>3</sup> Das SECO erteilt die Bewilligung nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departementes für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
 
-###### Art. 6[^17] Meldepflichten
+###### Art. 6[^30] Verbot des Handels mit Finanzinstrumenten
 
-<sup>1</sup> Der Handel mit Finanzinstrumenten mit einer Laufzeit von mehr als 90 Tagen, die von Banken, Unternehmen oder Organisationen nach Artikel 5 Absatz 1 Buchstaben a–c vom 27. August 2014 bis 12. November 2014 begeben wurden, sowie der Handel mit Finanzinstrumenten mit einer Laufzeit von mehr als 30 Tagen, die von Banken, Unternehmen oder Organisationen nach Artikel 5 Absatz 1 Buchstaben a–c nach dem 12. November 2014 begeben wurden, muss dem SECO gemeldet werden.
+<sup>1</sup> Der Handel mit Finanzinstrumenten mit einer Laufzeit von mehr als 90 Tagen, die von Banken, Unternehmen oder Organisationen nach Artikel 5 Absatz 1 Buchstaben a–c vom 27. August 2014 bis 14. März 2022 begeben wurden, ist verboten.
 
-<sup>2</sup> Der Handel mit Finanzinstrumenten, die in der Schweiz oder der Europäischen Union begeben wurden, muss dem SECO nicht gemeldet werden.
+<sup>2</sup> Der Handel mit Finanzinstrumenten, die von Organisationen nach Artikel 5 Absatz 1<sup>bis</sup> Buchstaben a und b nach dem 14. März 2022 begeben wurden, ist verboten.
 
-<sup>3</sup> Die Meldungen haben monatlich jeweils auf das Monatsende zu erfolgen.
+###### Art. 7[^31] Verbot von Finanzierungen, Beteiligungen und Dienstleistungen in den bezeichneten Gebieten[^32]
 
-<sup>4</sup> Die Meldungen nach Absatz 1 müssen detaillierte Angaben zu den begebenen oder gehandelten Finanzinstrumenten, den Zweck, den Umfang und den Wert der Transaktionen sowie gegebenenfalls die Mitglieder des Syndikats enthalten.[^18]
+<sup>1</sup> Die Gewährung von Darlehen und Krediten an Unternehmen und Organisationen in den bezeichneten Gebieten sowie die Beteiligung an der Vergabe solcher Darlehen und Kredite ist verboten.[^33]
 
-###### Art. 7[^19] Verbot von Finanzierungen, Beteiligungen und Dienstleistungen auf der Krim und in Sewastopol
-
-<sup>1</sup> Die Gewährung von Darlehen und Krediten an Unternehmen und Organisationen auf der Krim und in Sewastopol sowie die Beteiligung an der Vergabe solcher Darlehen und Kredite ist verboten.
-
-<sup>2</sup> Der Erwerb und die Ausweitung von Beteiligungen an Unternehmen und Immobilien auf der Krim und in Sewastopol sowie die Gründung von Jointventures zusammen mit Unternehmen oder Organisationen auf der Krim und in Sewastopol ist verboten.
+<sup>2</sup> Der Erwerb und die Ausweitung von Beteiligungen an Unternehmen und Immobilien in den bezeichneten Gebieten sowie die Gründung von Jointventures zusammen mit Unternehmen oder Organisationen in den bezeichneten Gebieten ist verboten.[^34]
 
 <sup>3</sup> Die Erbringung von Wertpapierdienstleistungen, die direkt mit den Tätigkeiten nach den Absätzen 1 und 2 zusammenhängen, ist verboten.
 
-<sup>4</sup> Die Erbringung von Dienstleistungen im Zusammenhang mit tourismusbezogenen Aktivitäten auf der Krim und in Sewastopol ist verboten.
+<sup>4</sup> Die Erbringung von Dienstleistungen im Zusammenhang mit tourismusbezogenen Aktivitäten in den bezeichneten Gebieten ist verboten.[^35]
 
-<sup>5</sup> Ausgenommen von den Verboten nach den Absätzen 1 und 2 sind Handlungen, die für die amtliche Tätigkeit konsularischer Vertretungen oder internationaler Organisationen sowie für Spitäler oder Bildungseinrichtungen mit Sitz auf der Krim und in Sewastopol erforderlich sind oder welche die Sicherheit der bestehenden Infrastruktur gewährleisten.
+<sup>5</sup> Ausgenommen von den Verboten nach den Absätzen 1–3 sind Handlungen, die für die amtliche Tätigkeit konsularischer Vertretungen oder internationaler Organisationen sowie für Spitäler oder Bildungseinrichtungen mit Sitz in den bezeichneten Gebieten erforderlich sind oder welche die Sicherheit der bestehenden Infrastruktur gewährleisten.[^36]
 
-###### Art. 8 Verbot der Eröffnung neuer Geschäftsbeziehungen
+###### Art. 8[^37] Sperrung von Geldern und wirtschaftlichen Ressourcen
 
-Finanzintermediären ist es verboten, neue Geschäftsbeziehungen zu eröffnen:
+<sup>1</sup> Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Anhang 3 befinden, sind gesperrt.
 
-- a. für natürliche Personen, Unternehmen und Organisationen nach Anhang 3;
-- b. für natürliche Personen, Unternehmen und Organisationen, die im Namen oder auf Anweisung der natürlichen Personen, Unternehmen und Organisationen nach Buchstabe a handeln;
-- c. für Unternehmen und Organisationen, die sich im Eigentum oder unter Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Buchstabe a oder b befinden.
+<sup>2</sup> Es ist verboten, natürlichen Personen, Unternehmen und Organisationen nach Absatz 1 Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
 
-###### Art. 9 Meldepflichten für bestehende Geschäftsbeziehungen
+<sup>3</sup>
 
-<sup>1</sup> Finanzintermediäre, die Geschäftsbeziehungen mit natürlichen Personen, Unternehmen oder Organisationen nach Artikel 8 Buchstaben a–c unterhalten, müssen diese dem SECO unverzüglich melden.
+In Ausnahmefällen kann das SECO Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der Geschäftsbeziehungen enthalten.
+- a. Vermeidung von Härtefällen;
+- b. Erfüllung bestehender Verträge;
+- c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind;
+- d. Erfüllung amtlicher Zwecke von russischen diplomatischen oder konsularischen Vertretungen; oder
+- e. Wahrung schweizerischer Interessen.
+
+<sup>4</sup> Das SECO kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum der in Anhang 3 unter den SSID-Nummern 175-48057, 175-48067 und 175-48076 genannten Organisationen befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für diese Organisationen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder wirtschaftlichen Ressourcen erforderlich sind, um mit diesen Organisationen vor dem 23. Februar 2022 abgeschlossene Geschäfte, Verträge oder sonstige Vereinbarungen einschliesslich der entsprechenden Bankbeziehungen spätestens am 24. August 2022 zu beenden.
+
+<sup>5</sup> Das SECO bewilligt Ausnahmen nach den Absätzen 3 und 4 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements.
+
+###### Art. 9[^38] Meldepflichten
+
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 8 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
+
+<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Angaben zur Art und zum Wert der betreffenden Gelder und wirtschaftlichen Ressourcen enthalten.
 
 # 3. Abschnitt: Vollzug und Strafbestimmungen
 
@@ -158,33 +196,33 @@ Finanzintermediären ist es verboten, neue Geschäftsbeziehungen zu eröffnen:
 
 ###### Art. 11 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1*a*, 3–5*a*, 7 oder 8 verstösst, wird nach Artikel 9 EmbG bestraft.[^20]
+<sup>1</sup> Wer gegen Artikel 1, 1*a*, 3, 4 oder 5–8 verstösst, wird nach Artikel 9 EmbG bestraft.[^39]
 
-<sup>2</sup> Wer gegen die Artikel 2, 6 oder 9 verstösst, wird nach Artikel 10 EmbG bestraft.
+<sup>2</sup> Wer gegen Artikel 2 oder 9 verstösst, wird nach Artikel 10 EmbG bestraft.[^40]
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 # 4. Abschnitt: Veröffentlichung und Schlussbestimmungen
 
-###### Art. 12[^21] Veröffentlichung
+###### Art. 12[^41] Veröffentlichung
 
 Die Inhalte der Anhänge 2–4 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 2. April 2014[^22] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
+Die Verordnung vom 2. April 2014[^42] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
 
-###### Art. 14[^23] Übergangsbestimmung
+###### Art. 14[^43] Übergangsbestimmung
 
 Artikel 1 Absatz 1 sowie die Artikel 3, 4 und 7 sind nicht auf Geschäfte anwendbar, die vor dem 27. August 2014 vertraglich vereinbart wurden.
 
-###### Art. 14a[^24] Übergangsbestimmung zur Änderung vom 12. November 2014
+###### Art. 14a[^44] Übergangsbestimmung zur Änderung vom 12. November 2014
 
 <sup>1</sup> Artikel 1 Absatz 2 ist nicht auf Geschäfte anwendbar, die vor dem 12. November 2014, 18:00 Uhr, vertraglich vereinbart wurden.
 
-<sup>2</sup> Artikel 5 Absätze 1 und 2 in der Fassung der Änderung vom 12. November 2014[^25] ist nicht auf Geschäfte anwendbar, die vor dem 12. November 2014, 18.00 Uhr, vertraglich vereinbart wurden.[^26]
+<sup>2</sup> Artikel 5 Absätze 1 und 2 in der Fassung der Änderung vom 12. November 2014[^45] ist nicht auf Geschäfte anwendbar, die vor dem 12. November 2014, 18.00 Uhr, vertraglich vereinbart wurden.[^46]
 
-###### Art. 14b[^27] Übergangsbestimmung zur Änderung vom 6. März 2015
+###### Art. 14b[^47] Übergangsbestimmung zur Änderung vom 6. März 2015
 
 <sup>1</sup> Das Verbot von Bau- und Ingenieursdienstleistungen (Ergänzung von Art. 4 Abs. 2) ist nicht auf Geschäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr, vertraglich vereinbart wurden.
 
@@ -194,11 +232,19 @@ Artikel 1 Absatz 1 sowie die Artikel 3, 4 und 7 sind nicht auf Geschäfte anwend
 
 <sup>4</sup> Das Verbot des Erwerbs und der Ausweitung von Beteiligungen an Immobilien sowie der Gründung von Jointventures zusammen mit Unternehmen oder Organisationen auf der Krim und in Sewastopol (Art. 7 Abs. 2) ist nicht auf Geschäfte anwendbar, die vor dem 6. März 2015, 18.00 Uhr, vertraglich vereinbart wurden.
 
-###### Art. 15 Inkrafttreten und Geltungsdauer[^28]
+###### Art. 14c[^48] Übergangsbestimmungen zur Änderung vom 28. Februar 2022
+
+<sup>1</sup> Die Artikel 3, 4 und 7 in der Fassung der Änderung vom 28. Februar 2022 sind, wenn sie in Verbindung mit den nicht von der ukrainischen Regierung kontrollierten Gebieten der ukrainischen Oblaste Donezk und Luhansk angewendet werden, nicht auf Geschäfte anwendbar, die vor dem 28. Februar 2022, 18.00 Uhr, vertraglich vereinbart wurden.
+
+<sup>2</sup> Artikel 5 Absatz 1 in der Fassung der Änderung vom 28. Februar 2022 und Absatz 1<sup>bis</sup> sind nicht auf Geschäfte anwendbar, die vor dem 28. Februar 2022, 18.00 Uhr, vertraglich vereinbart wurden.
+
+<sup>3</sup> Die Bewilligungspflicht nach Artikel 5*a*Absatz 1<sup>bis</sup> gilt nicht für Geschäfte, die vor dem 28. Februar 2022, 18.00 Uhr, vertraglich vereinbart wurden.
+
+###### Art. 15 Inkrafttreten und Geltungsdauer[^49]
 
 <sup>1</sup> Diese Verordnung tritt am 27. August 2014 um 18:00 Uhr in Kraft.
 
-<sup>2</sup> Die Geltungsdauer von Artikel 1*a* wird bis zum 30. Juni 2023 verlängert.[^29]
+<sup>2</sup> Die Geltungsdauer von Artikel 1*a* wird bis zum 30. Juni 2023 verlängert.[^50]
 
 Anhang 1
 
@@ -376,49 +422,70 @@ Anhang 2
 
 (Art. 5)
 
-# Banken und andere Unternehmen und Organisationen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^30]
+# Banken und andere Unternehmen und Organisationen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^51]
 
 Anhang 3
 
 (Art. 8)
 
-# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzmassnahmen richten[^31]
+# Natürliche Personen, Unternehmen und Organisationen, gegen die sich die Finanzmassnahmen richten[^52]
 
 Anhang 4
 
 (Art. 1)
 
-# Unternehmen und Organisationen, die Auflagen bezüglich <br>doppelt verwendbarer und besonderer militärischer Güter <br>unterliegen[^32]
+# Unternehmen und Organisationen, die Auflagen bezüglich <br>doppelt verwendbarer und besonderer militärischer Güter <br>unterliegen[^53]
 
-[^1]: SR 101
-[^2]: SR 946.231
-[^3]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2311).
-[^4]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^5]: Der Text der Anhänge 2 und 3 GKV wird weder in der AS noch in der SR veröffentlicht. Der Inhalt der Anhänge kann unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
-[^6]: SR 946.202.1
-[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^8]: Eingefügt gemäss Ziff. I der V vom 1. Juli 2015, in Kraft vom 1. Juli 2015 bis zum 30. Juni 2023 (AS 2015 2311, 2019 1953). Siehe auch Art. 15 Abs. 2 hiernach.
-[^9]: SR 514.54
-[^10]: SR 941.41
-[^11]: Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
+[^1]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^2]: SR 101
+[^3]: SR 946.231
+[^4]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2311).
+[^5]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
+[^6]: Der Text der Anhänge 2 und 3 GKV wird weder in der AS noch in der SR veröffentlicht. Der Inhalt der Anhänge kann unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten eingesehen werden.
+[^7]: SR 946.202.1
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^9]: Eingefügt gemäss Ziff. I der V vom 1. Juli 2015, in Kraft vom 1. Juli 2015 bis zum 30. Juni 2023 (AS 2015 2311, 2019 1953). Siehe auch Art. 15 Abs. 2 hiernach.
+[^10]: SR 514.54
+[^11]: SR 941.41
 [^12]: Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
-[^13]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^14]: Eingefügt durch Ziff. I der V vom 12. Nov. 2014 (AS 2014 4059). Aufgehoben durch Ziff. I der V vom 6. März 2015, mit Wirkung seit 6. März 2015 (AS 2015 809).
-[^15]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^16]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
-[^17]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^18]: Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
-[^19]: Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
-[^20]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2311).
-[^21]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^22]: [AS 2014 877 1003 1213 2479]
-[^23]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^24]: Eingefügt durch Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
-[^25]: AS 2014 4059
-[^26]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 12. Nov. 2014 (AS 2015 809).
-[^27]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
-[^28]: Fassung gemäss Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1953).
-[^29]: Eingefügt durch Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1953).
-[^30]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^31]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^32]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Expertkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^13]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^14]: Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
+[^15]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^16]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^17]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^18]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^19]: Eingefügt durch Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^20]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^21]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^22]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
+[^23]: Eingefügt durch Ziff. I der V vom 12. Nov. 2014 (AS 2014 4059). Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^24]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
+[^25]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
+[^26]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^27]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^28]: Eingefügt durch Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^29]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^30]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^31]: Fassung gemäss Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
+[^32]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^33]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^34]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^35]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^36]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^37]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^38]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^39]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^40]: Fassung gemäss Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^41]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
+[^42]: [AS 2014 877 1003 1213 2479]
+[^43]: Fassung gemäss Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
+[^44]: Eingefügt durch Ziff. I der V vom 12. Nov. 2014, in Kraft seit 12. Nov. 2014 (AS 2014 4059).
+[^45]: AS 2014 4059
+[^46]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 12. Nov. 2014 (AS 2015 809).
+[^47]: Eingefügt durch Ziff. I der V vom 6. März 2015, in Kraft seit 6. März 2015 (AS 2015 809).
+[^48]: Eingefügt durch Ziff. I der V vom 28. Febr. 2022, in Kraft seit 28. Febr. 2022 um 18.00 Uhr (AS 2022 143).
+[^49]: Fassung gemäss Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1953).
+[^50]: Eingefügt durch Ziff. I der V vom 26. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1953).
+[^51]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^52]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^53]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Expertkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.

@@ -4,30 +4,30 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220225/it/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220225-it-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220228/it/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220228-it-xml-1.xml"
 format: "akn"
 ---
 
 946.231.176.72
 
-Ordinanza <br>che istituisce provvedimenti per impedire <br>l’aggiramento delle sanzioni internazionali in relazione <br>alla situazione in Ucraina
+Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina**[^1]**
 
-del 27 agosto 2014 (Stato 25 febbraio 2022)
+del 27 agosto 2014 (Stato 28 febbraio 2022)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 184 capoverso 3 della Costituzione federale[^1]; <br>visto l’articolo 2 della legge del 22 marzo 2002[^2] sugli embarghi (LEmb),[^3]
+visto l’articolo 184 capoverso 3 della Costituzione federale[^2]; <br>visto l’articolo 2 della legge del 22 marzo 2002[^3] sugli embarghi (LEmb),[^4]
 
 ordina:
 
 # Sezione 1: Restrizioni commerciali
 
-###### Art. 1[^4] Vincoli relativi a beni a duplice impiego e beni militari speciali
+###### Art. 1[^5] Vincoli relativi a beni a duplice impiego e beni militari speciali
 
 <sup>1</sup>
 
-In relazione alla situazione in Ucraina, la Segreteria di Stato dell’economia (SECO) può negare autorizzazioni per l’esportazione di beni di cui all’allegato 2 parte 2 e all’allegato 3[^5] dell’ordinanza del 3 giugno 2016[^6] sul controllo dei beni a duplice impiego (OBDI)[^7] se tali beni:
+In relazione alla situazione in Ucraina, la Segreteria di Stato dell’economia (SECO) può negare autorizzazioni per l’esportazione di beni di cui all’allegato 2 parte 2 e all’allegato 3[^6] dell’ordinanza del 3 giugno 2016[^7] sul controllo dei beni a duplice impiego (OBDI)[^8] se tali beni:
 
 - a. sono in parte o interamente destinati a fini militari;
 - b. sono destinati a un utilizzatore finale militare.
@@ -38,18 +38,18 @@ In relazione alla situazione in Ucraina, la Segreteria di Stato dell’economia 
 
 <sup>4</sup> Le notifiche devono contenere indicazioni dettagliate sulle parti coinvolte nell’affare, nonché sull’oggetto e sul valore dello stesso.
 
-###### Art. 1a[^8] Importazione di armi da fuoco, munizioni, esplosivi, pezzi pirotecnici e polvere da fuoco dalla Russia e dall’Ucraina
+###### Art. 1a[^9] Importazione di armi da fuoco, munizioni, esplosivi, pezzi pirotecnici e polvere da fuoco dalla Russia e dall’Ucraina
 
 <sup>1</sup>
 
 È vietato importare dalla Russia e dall’Ucraina:
 
-- a. armi da fuoco, relative parti e accessori, munizioni o elementi di munizioni secondo l’articolo 4 capoverso 1 lettera a della legge federale del 20 giugno 1997[^9] sulle armi;
-- b. esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7*a* della legge federale del 25 marzo 1977[^10] sugli esplosivi.
+- a. armi da fuoco, relative parti e accessori, munizioni o elementi di munizioni secondo l’articolo 4 capoverso 1 lettera a della legge federale del 20 giugno 1997[^10] sulle armi;
+- b. esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7*a* della legge federale del 25 marzo 1977[^11] sugli esplosivi.
 
 <sup>2</sup> Sono escluse dal divieto di cui al capoverso 1 lettera a le armi da caccia e le armi da sport secondo l’articolo 10 capoverso 1 lettere a e b della legge federale del 20 giugno 1997 sulle armi che sono indubbiamente riconoscibili come tali e che nella stessa esecuzione non possono essere usate come armi da combattimento.
 
-###### Art. 2[^11] Obbligo di notifica per i beni dell’industria petrolifera
+###### Art. 2[^12] Obbligo di notifica per i beni dell’industria petrolifera
 
 <sup>1</sup> La vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 1 devono essere notificati senza indugio alla SECO se tali beni sono utilizzati per l’esplorazione o l’estrazione petrolifera in acque di profondità superiore a 150 metri, nelle zone in mare aperto a nord del circolo polare artico oppure nell’ambito di progetti relativi al petrolio ottenuto da formazioni di schisti mediante fratturazione idraulica in Russia.
 
@@ -64,89 +64,127 @@ I seguenti servizi devono essere notificati senza indugio alla SECO se sono forn
 
 <sup>3</sup> Le notifiche devono contenere indicazioni dettagliate sulle parti coinvolte nell’affare, nonché sull’oggetto e sul valore dello stesso.
 
-###### Art. 3 Importazione di beni dalla Crimea e da Sebastopoli
+###### Art. 3[^13] Importazione di beni dai territori designati
 
-<sup>1</sup> I beni originari della Crimea o di Sebastopoli possono essere importati solo se provvisti di un certificato d’origine rilasciato dalle autorità ucraine.
+<sup>1</sup> I beni originari dei territori designati possono essere importati solo se provvisti di un certificato d’origine rilasciato dalle autorità ucraine.
 
-<sup>2</sup> È vietato fornire servizi finanziari e concludere assicurazioni o riassicurazioni in relazione all’importazione di beni originari della Crimea o di Sebastopoli privi di un certificato d’origine rilasciato dalle autorità ucraine.
+<sup>2</sup> È vietato fornire servizi finanziari e concludere assicurazioni o riassicurazioni in relazione all’importazione di beni originari dei territori designati privi di un certificato d’origine rilasciato dalle autorità ucraine.
 
-###### Art. 4[^12] Esportazione di beni verso la Crimea e Sebastopoli
+###### Art. 4[^14] Esportazione di beni verso i territori designati [^15]
 
-<sup>1</sup> La vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 1 sono vietati se tali beni sono destinati a persone fisiche, imprese od organizzazioni in Crimea e a Sebastopoli.
+<sup>1</sup> La vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 1 sono vietati se tali beni sono destinati a persone fisiche, imprese od organizzazioni nei territori designati.[^16]
 
-<sup>2</sup> È vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo dell’edilizia e dell’ingegneria nonché mezzi finanziari o assistenza finanziaria in relazione a beni di cui all’allegato 1 a persone fisiche, imprese od organizzazioni in Crimea e a Sebastopoli.
+<sup>2</sup> È vietato fornire aiuto tecnico, servizi di intermediazione, servizi nel campo dell’edilizia e dell’ingegneria nonché mezzi finanziari o assistenza finanziaria in relazione a beni di cui all’allegato 1 a persone fisiche, imprese od organizzazioni nei territori designati.[^17]
 
-<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie a garantire l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni internazionali nonché il funzionamento di ospedali o strutture educative con sede in Crimea e a Sebastopoli.
+<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie a garantire l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni internazionali nonché il funzionamento di ospedali o strutture educative con sede nei territori designati.[^18]
 
 <sup>4</sup> Dopo aver consultato il Dipartimento federale degli affari esteri, la SECO può concedere deroghe ai divieti di cui ai capoversi 1 e 2 nella misura in cui ciò è necessario per prevenire o arginare un evento che potrebbe avere gravi e importanti ripercussioni sulla salute e sulla sicurezza dell’uomo, inclusa la sicurezza delle infrastrutture esistenti, oppure sull’ambiente.
 
 # Sezione 2: Restrizioni finanziarie
 
-###### Art. 5 Obbligo di autorizzazione per l’emissione di strumenti finanziari
+###### Art. 4a[^19] Definizioni
+
+Nella presente ordinanza si intende per:
+
+- a. *averi:* valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- b. *blocco degli averi:* l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni amministrative effettuate dagli istituti finanziari;
+- c. *risorse economiche:* i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+- d. *blocco delle risorse economiche:*l’impedimento a impiegare risorse economiche per acquisire averi, merci o servizi, comprese la vendita, la locazione o la costituzione in pegno delle risorse medesime;
+- e. *territori designati*: la Crimea, Sebastopoli e le zone nelle regioni ucraine di Donetsk e Luhansk non controllate dal governo ucraino.
+
+###### Art. 5 Divieto di emissione di strumenti finanziari[^20]
 
 <sup>1</sup>
 
-È soggetta all’obbligo di autorizzazione l’emissione di strumenti finanziari con scadenza superiore a 30 giorni da parte di:
+Sono vietati l’aiuto all’emissione o l’emissione di strumenti finanziari con scadenza superiore a 30 giorni da parte di:[^21]
 
 - a. banche e altre imprese con sede in Russia di cui all’allegato 2;
 - b. banche o altre imprese e organizzazioni con sede al di fuori della Svizzera controllate in misura superiore al 50 per cento da banche o imprese di cui all’allegato 2;
-- c. imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o organizzazioni di cui alle lettere a o b.[^13]
+- c. imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o organizzazioni di cui alle lettere a o b.[^22]
 
-<sup>1bis</sup> …[^14]
+<sup>1bis</sup>
 
-<sup>2</sup> L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.[^15]
+Sono vietati l’aiuto all’emissione o l’emissione o di strumenti finanziari da parte:
+
+- a. della Federazione Russa e del suo Governo o dalla Banca centrale russa;
+- b. di persone giuridiche, organizzazioni o organismi che agiscono in nome e per conto di un’organizzazione di cui alla lettera a. [^23]
+
+<sup>2</sup> L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.[^24]
 
 <sup>3</sup> La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 
-###### Art. 5a[^16] Obbligo di autorizzazione per la concessione di mutui
+###### Art. 5a[^25] Divieto di concessione di mutui[^26]
 
 <sup>1</sup>
 
-La concessione di mutui con scadenza superiore a 30 giorni a destinatari di cui all’articolo 5 capoverso 1 lettere a–c è soggetta ad autorizzazione. Non è soggetta ad autorizzazione la concessione di mutui per:
+La concessione diretta o indiretta di mutui con scadenza superiore a 30 giorni a destinatari di cui all’articolo 5 capoverso 1 lettere a–c è vietata; non è soggetta ad autorizzazione la concessione di mutui per:[^27]
 
 - a. finanziare scambi commerciali non oggetto della presente ordinanza tra la Svizzera o l’Unione europea e Paesi terzi;
 - b. finanziare la fornitura di beni e servizi, dall’Unione europea o altri Paesi terzi, in adempimento di un trattato commerciale di cui alla lettera a;
 - c. garantire la liquidità prescritta dalla legge a favore di persone giuridiche con sede in Svizzera o nell’Unione europea controllate per oltre il 50 per cento da banche o imprese di cui all’allegato 2.
 
-<sup>2</sup> L’autorizzazione per la concessione di mutui è rilasciata se l’importo previsto del mutuo non supera il valore medio dei mutui concessi dal mutuante negli ultimi tre anni.
+<sup>1bis</sup>
+
+La concessione diretta o indiretta di mutui a destinatari di cui all’articolo 5 capoverso 1<sup>bis</sup> lettera a o b è vietata; non è soggetta a divieto la concessione di mutui per:
+
+- a. finanziare scambi commerciali non oggetto della presente ordinanza tra la Svizzera o l’Unione europea e Paesi terzi;
+- b. finanziare la fornitura di beni e servizi, dall’Unione europea o altri Paesi terzi, in adempimento di un trattato commerciale di cui alla lettera a.[^28]
+
+<sup>2</sup>
+
+Il divieto di cui ai capoversi 1 e 1<sup>bis</sup> non riguarda i prelievi e i pagamenti effettuati in virtù di un contratto concluso prima del 28 febbraio 2022, purché siano soddisfatte le seguenti condizioni:
+
+- a.
+  le condizioni di questi prelievi o pagamenti, comprendenti disposizioni sulla durata del rimborso per ogni prelievo o pagamento, il tasso di interesse applicato e il modo di calcolo di questo tasso così come l’ammontare massimo:
+  - 1. sono state tutte convenute prima del 28 febbraio 2022, e
+  - 2. non sono state modificate né in questa data né posteriormente; e
+- b. prima del 28 febbraio 2022, una data di scadenza contrattuale è stata fissata per il rimborso integrale di tutti i fondi messi a disposizione e per l’annullamento dell’insieme degli impegni, diritti e obblighi derivanti dal contratto.[^29]
 
 <sup>3</sup> La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
 
-###### Art. 6[^17] Obblighi di notifica
+###### Art. 6[^30] Divieto di commercio di strumenti finanziari
 
-<sup>1</sup> Il commercio di strumenti finanziari con scadenza superiore a 90 giorni emessi da banche, imprese o organizzazioni di cui all’articolo 5 capoverso 1 lettere a–c tra il 27 agosto 2014 e il 12 novembre 2014, così come il commercio di strumenti finanziari con scadenza superiore a 30 giorni emessi da banche, imprese o organizzazioni di cui all’articolo 5 capoverso 1 lettere a–c dopo il 12 novembre 2014 devono essere notificati alla SECO.
+<sup>1</sup> Il commercio di strumenti finanziari con scadenza superiore a 90 giorni emessi da banche, imprese o organizzazioni di cui all’articolo 5 capoverso 1 lettere a–c tra il 27 agosto 2014 e il 14 marzo 2022 è vietato.
 
-<sup>2</sup> Il commercio di strumenti finanziari emessi in Svizzera o nell’Unione europea non deve essere notificato alla SECO.
+<sup>2</sup> Il commercio di strumenti finanziari emessi da organizzazioni di cui all’articolo 5 capoverso 1<sup>bis</sup> lettera a o b dopo il 14 marzo 2022 è vietato.
 
-<sup>3</sup> Le notifiche devono essere presentate alla fine di ogni mese.
+###### Art. 7[^31] Divieto di finanziamenti, partecipazioni<br>e servizi nei territori designati [^32]
 
-<sup>4</sup> Le notifiche di cui al capoverso 1 devono contenere indicazioni dettagliate sugli strumenti finanziari emessi o negoziati, sullo scopo, sul volume e sul valore delle transazioni ed eventualmente sui membri del consorzio creditizio.[^18]
+<sup>1</sup> È vietato concedere mutui e crediti a imprese e organizzazioni nei territori designati nonché partecipare alla concessione di simili mutui e crediti.[^33]
 
-###### Art. 7[^19] Divieto di finanziamenti, partecipazioni e servizi in Crimea e a Sebastopoli
-
-<sup>1</sup> È vietato concedere mutui e crediti a imprese e organizzazioni in Crimea e a Sebastopoli nonché partecipare alla concessione di simili mutui e crediti.
-
-<sup>2</sup> È vietato acquisire o aumentare partecipazioni a imprese e immobili in Crimea e a Sebastopoli nonché costituire joint venture con imprese od organizzazioni in Crimea e a Sebastopoli.
+<sup>2</sup> È vietato acquisire o aumentare partecipazioni a imprese e immobili nei territori designati nonché costituire joint venture con imprese od organizzazioni nei territori designati.[^34]
 
 <sup>3</sup> È vietato fornire servizi di investimento direttamente legati alle attività di cui ai capoversi 1 e 2.
 
-<sup>4</sup> È vietato fornire servizi in relazione ad attività turistiche in Crimea e a Sebastopoli.
+<sup>4</sup> È vietato fornire servizi in relazione ad attività turistiche nei territori designati.[^35]
 
-<sup>5</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle azioni necessarie ad assicurare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni internazionali nonché il funzionamento di ospedali o strutture educative con sede in Crimea o e Sebastopoli oppure che servono a garantire la sicurezza delle infrastrutture esistenti.
+<sup>5</sup> I divieti di cui ai capoversi 1–3 non si applicano alle azioni necessarie ad assicurare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni internazionali nonché il funzionamento di ospedali o strutture educative con sede nei territori designati oppure che servono a garantire la sicurezza delle infrastrutture esistenti. [^36]
 
-###### Art. 8 Divieto di apertura di nuove relazioni d’affari
+###### Art. 8[^37] Blocco degli averi e delle risorse economiche
 
-Agli intermediari finanziari è vietato aprire nuove relazioni d’affari:
+<sup>1</sup> Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, imprese e organizzazioni menzionate nell’allegato 3.
 
-- a. per le persone fisiche, imprese e organizzazioni di cui all’allegato 3;
-- b. per le persone fisiche, imprese e organizzazioni che agiscono in nome o per conto delle persone fisiche, imprese e organizzazioni di cui alla lettera a;
-- c. per le imprese e organizzazioni che sono di proprietà o sotto il controllo di persone fisiche, imprese e organizzazioni di cui alla lettera a o b.
+<sup>2</sup> È vietato fornire averi alle persone fisiche, alle imprese e alle organizzazioni di cui al capoverso 1 oppure mettere altrimenti a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 
-###### Art. 9 Obbligo di notifica per le relazioni d’affari esistenti
+<sup>3</sup>
 
-<sup>1</sup> Gli intermediari finanziari che intrattengono relazioni d’affari con persone fisiche, imprese o organizzazioni di cui all’articolo 8 lettere a–c devono notificarle senza indugio alla SECO.
+La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
 
-<sup>2</sup> La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazioni d’affari.
+- a. prevenire casi di rigore;
+- b. rispettare contratti esistenti;
+- c. soddisfare crediti in applicazione di una decisione giudiziaria, amministrativa o arbitrale;
+- d. adempiere gli scopi ufficiali di rappresentanze diplomatiche o consolari russe;
+- e. tutelare interessi svizzeri.
+
+<sup>4</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 3 ai numeri SSID 175-48057, SSID 175-48067 e SSID 175-48076, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 24 agosto 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 23 febbraio 2022.
+
+<sup>5</sup> D’intesa con i servizi competenti del Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 3 e 4.
+
+###### Art. 9[^38] Obbligo di notifica
+
+<sup>1</sup> Le persone fisiche e le istituzioni che detengono o amministrano averi, oppure sono a conoscenza di risorse economiche presumibilmente soggette al blocco di cui all’articolo 8 capoverso 1 devono notificarlo senza indugio alla SECO.
+
+<sup>2</sup> Le notifiche devono indicare i nomi dei beneficiari, nonché il genere e il valore degli averi e delle risorse economiche bloccati.
 
 # Sezione 3: Esecuzione e disposizioni penali
 
@@ -158,33 +196,33 @@ Agli intermediari finanziari è vietato aprire nuove relazioni d’affari:
 
 ###### Art. 11 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 3–5*a*, 7 o 8 è punito conformemente all’articolo 9 LEmb.[^20]
+<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 3, 4 e 5–8 è punito conformemente all’articolo 9 LEmb.[^39]
 
-<sup>2</sup> Chiunque viola l’articolo 2, 6 o 9 è punito conformemente all’articolo 10 LEmb.
+<sup>2</sup> Chiunque viola l’articolo 2 o 9 è punito conformemente all’articolo 10 LEmb.[^40]
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
 # Sezione 4: Pubblicazione e disposizioni finali
 
-###### Art. 12[^21] Pubblicazione
+###### Art. 12[^41] Pubblicazione
 
 I contenuti degli allegati 2–4 non sono pubblicati né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 13 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 aprile 2014[^22] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina è abrogata.
+L’ordinanza del 2 aprile 2014[^42] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina è abrogata.
 
-###### Art. 14[^23] Disposizione transitoria
+###### Art. 14[^43] Disposizione transitoria
 
 L’articolo 1 capoverso 1 così come gli articoli 3, 4 e 7 non si applicano agli affari concordati in via contrattuale prima del 27 agosto 2014.
 
-###### Art. 14a[^24] Disposizione transitoria della modifica del 12 novembre 2014
+###### Art. 14a[^44] Disposizione transitoria della modifica del 12 novembre 2014
 
 <sup>1</sup> L’articolo 1 capoverso 2 non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.
 
-<sup>2</sup> L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 2014*[^25]* non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.[^26]
+<sup>2</sup> L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 2014*[^45]* non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 12 novembre 2014.[^46]
 
-###### Art. 14b[^27] Disposizione transitoria della modifica del 6 marzo 2015
+###### Art. 14b[^47] Disposizione transitoria della modifica del 6 marzo 2015
 
 <sup>1</sup> Il divieto di fornire servizi nel campo dell’edilizia e dell’ingegneria (integrazione dell’art. 4 cpv. 2) non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 6 marzo 2015.
 
@@ -194,11 +232,19 @@ L’articolo 1 capoverso 1 così come gli articoli 3, 4 e 7 non si applicano agl
 
 <sup>4</sup> Il divieto di acquisire o aumentare partecipazioni a immobili e costituire joint venture con imprese od organizzazioni in Crimea e a Sebastopoli (art. 7 cpv. 2) non si applica agli affari concordati in via contrattuale prima delle 18.00 del 6 marzo 2015.
 
-###### Art. 15 Entrata in vigore e durata di validità[^28]
+###### Art. 14c[^48] Disposizioni transitorie della modifica del 28 febbraio 2022
+
+<sup>1</sup> Gli articoli 3, 4 e 7 nella versione della modifica del 28 febbraio 2022, applicati in riferimento alle zone delle regioni ucraine di Donetsk e Luhansk non controllate dal governo ucraino, non si applicano agli affari concordati in via contrattuale prima delle ore 18.00 del 28 febbraio 2022.
+
+<sup>2</sup> L’articolo 5 capoverso 1, nella versione della modifica del 28 febbraio 2022, e capoverso 1<sup>bis</sup> non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 28 febbraio 2022.
+
+<sup>3</sup> L’obbligo di autorizzazione di cui all’articolo 5*a* capoverso 1<sup>bis</sup> non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del 28 febbraio 2022.
+
+###### Art. 15 Entrata in vigore e durata di validità[^49]
 
 <sup>1</sup> La presente ordinanza entra in vigore il 27 agosto 2014 alle ore 18.00.
 
-<sup>2</sup> La durata di validità dell’articolo 1*a* è prorogata fino al 30 giugno 2023.[^29]
+<sup>2</sup> La durata di validità dell’articolo 1*a* è prorogata fino al 30 giugno 2023.[^50]
 
 Allegato 1
 
@@ -376,49 +422,70 @@ Allegato 2
 
 (art. 5)
 
-# Banche e altre imprese o organizzazioni soggette a restrizioni sui mercati monetari e finanziari[^30]
+# Banche e altre imprese o organizzazioni soggette a restrizioni sui mercati monetari e finanziari[^51]
 
 Allegato 3
 
 (art. 8)
 
-# Persone fisiche, imprese e organizzazioni soggette alle misure finanziarie[^31]
+# Persone fisiche, imprese e organizzazioni soggette alle misure finanziarie[^52]
 
 Allegato 4
 
 (art. 1)
 
-# Imprese e organizzazioni soggette a vincoli relativi a beni a duplice impiego e a beni militari speciali[^32]
+# Imprese e organizzazioni soggette a vincoli relativi a beni a duplice impiego e a beni militari speciali[^53]
 
-[^1]: RS 101
-[^2]: RS 946.231
-[^3]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2311).
-[^4]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^5]: Il contenuto degli all. 2 e 3 OBDI non è pubblicato nella RU. Può essere consultato sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^6]: RS 946.202.1
-[^7]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^8]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 fino al 30 giu. 2023 (RU 2015 2311, 2019 1953). Vedi anche l’art. 15 cpv. 2 qui appresso.
-[^9]: RS 514.54
-[^10]: RS 941.41
-[^11]: Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+[^1]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^2]: RS 101
+[^3]: RS 946.231
+[^4]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2311).
+[^5]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
+[^6]: Il contenuto degli all. 2 e 3 OBDI non è pubblicato nella RU. Può essere consultato sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^7]: RS 946.202.1
+[^8]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^9]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 fino al 30 giu. 2023 (RU 2015 2311, 2019 1953). Vedi anche l’art. 15 cpv. 2 qui appresso.
+[^10]: RS 514.54
+[^11]: RS 941.41
 [^12]: Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
-[^13]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^14]: Introdotto dal n. I dell’O del 12 nov. 2014 (RU 2014 4059). Abrogato dal n. I dell’O del 6 mar. 2015, con effetto dal 6 mar. 2015 (RU 2015 809).
-[^15]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^16]: Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
-[^17]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^18]: Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
-[^19]: Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
-[^20]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2311).
-[^21]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^22]: [RU 2014 877 1003 1213 2479]
-[^23]: Nuovo testo giusta il n. II dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^24]: Introdotto dal n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^25]: RU 2014 4059
-[^26]: Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 12 nov. 2014 (RU 2015 809).
-[^27]: Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
-[^28]: Nuovo testo giusta il n. I dell’O del 26 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1953).
-[^29]: Introdotto dal n. I dell’O del 26 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1953).
-[^30]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
-[^31]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
-[^32]: L’all. non è pubblicato nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
+[^13]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^14]: Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+[^15]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^16]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^17]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^18]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^19]: Introdotto dal n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^20]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^21]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^22]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
+[^23]: Introdotto dal n. I dell’O del 12 nov. 2014 (RU 2014 4059). Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^24]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
+[^25]: Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+[^26]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^27]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^28]: Introdotto dal n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^29]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^30]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^31]: Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+[^32]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^33]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^34]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^35]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^36]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^37]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^38]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^39]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^40]: Nuovo testo giusta il n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^41]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
+[^42]: [RU 2014 877 1003 1213 2479]
+[^43]: Nuovo testo giusta il n. II dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
+[^44]: Introdotto dal n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
+[^45]: RU 2014 4059
+[^46]: Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 12 nov. 2014 (RU 2015 809).
+[^47]: Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+[^48]: Introdotto dal n. I dell’O del 28 feb. 2022, in vigore dal 28 feb. 2022 alle ore 18.00 (RU 2022 143).
+[^49]: Nuovo testo giusta il n. I dell’O del 26 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1953).
+[^50]: Introdotto dal n. I dell’O del 26 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1953).
+[^51]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
+[^52]: L’all. non è pubblicato né nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^53]: L’all. non è pubblicato nella RU. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi.
