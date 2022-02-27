@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200907/de/xml/fedlex-data-admin-ch-eli-cc-2003-515-20200907-de-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/de/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement des Ständerates
 
 (GRS)
 
-vom 20. Juni 2003 (Stand am 7. September 2020)
+vom 20. Juni 2003 (Stand am 28. Februar 2022)
 
 Der Ständerat,
 
@@ -138,7 +138,7 @@ Es bestehen folgende ständige Kommissionen:
 - 9. Kommission für Wirtschaft und Abgaben (WAK);
 - 10. Staatspolitische Kommission (SPK);
 - 11. Kommission für Rechtsfragen (RK);
-- 12. ...[^3]
+- 12. …[^3]
 
 <sup>2</sup> Die ständigen Kommissionen haben 13 Mitglieder.[^4]
 
@@ -233,7 +233,7 @@ Die Beratungsgegenstände nach Artikel 71 ParlG werden von den zuständigen Komm
 
 <sup>3</sup> Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der Rat dies beschliesst.
 
-<sup>4</sup> ...[^5]
+<sup>4</sup> …[^5]
 
 ###### Art. 18 Zuweisung
 
@@ -287,7 +287,7 @@ Der Adressat eines Vorstosses beantwortet diesen schriftlich auf die nächste or
 
 <sup>1</sup> Eine parlamentarische Initiative oder ein Vorstoss kann von mehreren Ratsmitgliedern unterzeichnet werden. Als Urheberin oder Urheber gilt das erstunterzeichnende Ratsmitglied.
 
-<sup>1bis</sup> ...[^8]
+<sup>1bis</sup> …[^8]
 
 <sup>2</sup> Die Urheberin oder der Urheber kann die Initiative oder den Vorstoss ohne Zustimmung der Mitunterzeichnerinnen und Mitunterzeichner zurückziehen.
 
@@ -417,7 +417,7 @@ Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben; mit dieser d
 
 <sup>1</sup> Ein Antrag ist der Präsidentin oder dem Präsidenten schriftlich und in der Regel vor der Beratung des betreffenden Beratungsgegenstandes einzureichen.
 
-<sup>1bis</sup> ...[^14]
+<sup>1bis</sup> …[^14]
 
 <sup>2</sup> Sie oder er prüft die Anträge bei der Einreichung auf ihre formale Rechtmässigkeit.
 
@@ -467,14 +467,7 @@ Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersic
 
 <sup>3</sup> Die Präsidentin oder der Präsident gibt das Ergebnis bekannt.
 
-<sup>4</sup>
-
-Das Ergebnis wird in Form einer Namensliste veröffentlicht:
-
-- a. bei Gesamtabstimmungen;
-- b. bei Schlussabstimmungen;
-- c. bei Abstimmungen über Bestimmungen, für deren Annahme die Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^18] erforderlich ist;
-- d. wenn mindestens zehn Ratsmitglieder dies verlangen.
+<sup>4</sup> Das Ergebnis wird in Form einer Namensliste veröffentlicht.[^18]
 
 <sup>5</sup>
 
@@ -490,11 +483,11 @@ Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 
 <sup>6bis</sup> Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes abgemeldet hat.[^20]
 
-<sup>7</sup> Das Büro kann auf Gesuch hin eine wissenschaftliche Auswertung der nicht veröffentlichten Abstimmungsergebnisse bewilligen.
+<sup>7</sup> …[^21]
 
-###### Art. 45 Stimmabgabe durch Handerheben[^21]
+###### Art. 45 Stimmabgabe durch Handerheben[^22]
 
-<sup>1</sup> Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung offensichtlich ist.[^22]
+<sup>1</sup> Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung offensichtlich ist.[^23]
 
 <sup>2</sup>
 
@@ -502,9 +495,9 @@ Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
 
 - a. Gesamtabstimmungen;
 - b. Schlussabstimmungen;
-- c. Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^23] erforderlich ist.
+- c. Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159 Absatz 3 der Bundesverfassung[^24] erforderlich ist.
 
-###### Art. 46[^24] Namensaufruf
+###### Art. 46[^25] Namensaufruf
 
 <sup>1</sup> Die Stimmabgabe findet in den Fällen nach Artikel 44 Absatz 2 unter Namensaufruf statt, wenn einem entsprechenden Ordnungsantrag mindestens zehn Ratsmitglieder zustimmen.
 
@@ -555,7 +548,7 @@ Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
 
 ###### Art. 49 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 1986[^25] wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 1986[^26] wird aufgehoben.
 
 ###### Art. 50 Inkrafttreten
 
@@ -578,11 +571,12 @@ Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember 200
 [^15]: SR 101
 [^16]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 [^17]: Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^18]: SR 101
+[^18]: Fassung gemäss Ziff. I des Beschlusses vom 17. Dez. 2021 (Namensliste bei allen Abstimmungen), in Kraft seit 28. Febr. 2022 (AS 2022 107; BBl 2021 2696).
 [^19]: Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
 [^20]: Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
-[^21]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^21]: Aufgehoben durch Ziff. I des Beschlusses vom 17. Dez. 2021 (Namensliste bei allen Abstimmungen), mit Wirkung seit 28. Febr. 2022 (AS 2022 107; BBl 2021 2696).
 [^22]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^23]: SR 101
-[^24]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
-[^25]: [AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 und 241]
+[^23]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^24]: SR 101
+[^25]: Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
+[^26]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1, 241]

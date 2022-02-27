@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des Etats du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200907/fr/xml/fedlex-data-admin-ch-eli-cc-2003-515-20200907-fr-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/fr/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement du Conseil des États
 
 (RCE)
 
-du 20 juin 2003 (Etat le 7 septembre 2020)
+du 20 juin 2003 (Etat le 28 février 2022)
 
 Le Conseil des États,
 
@@ -287,7 +287,7 @@ Le destinataire d’une intervention y répond par écrit avant le début de la 
 
 <sup>1</sup> Une initiative parlementaire ou une intervention peut être signée par plusieurs députés. Le premier signataire en est considéré l’auteur.
 
-<sup>1bis</sup> ...[^8]
+<sup>1bis</sup> …[^8]
 
 <sup>2</sup> L’auteur d’une initiative ou d’une intervention peut la retirer sans le consentement des cosignataires.
 
@@ -417,7 +417,7 @@ Tout député peut faire une brève déclaration personnelle, afin de répondre 
 
 <sup>1</sup> Les propositions visant à amender un objet soumis à délibération sont à remettre au président par écrit et autant que possible avant le début des débats portant sur l’objet concerné.
 
-<sup>1bis</sup> ...[^14]
+<sup>1bis</sup> …[^14]
 
 <sup>2</sup> Dès qu’une proposition est déposée, le président vérifie qu’elle est recevable.
 
@@ -467,14 +467,7 @@ Avant le vote, le président présente un bref aperçu des propositions déposé
 
 <sup>3</sup> Le président communique le résultat du vote.
 
-<sup>4</sup>
-
-Le résultat du vote est publié sous la forme d’une liste nominative:
-
-- a. lorsqu’il s’agit d’un vote sur l’ensemble;
-- b. lorsqu’il s’agit d’un vote final;
-- c. lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^21];
-- d. lorsque dix députés au moins en font la demande.
+<sup>4</sup> Le résultat du vote est publié sous la forme d’une liste nominative.[^21]
 
 <sup>5</sup>
 
@@ -490,11 +483,11 @@ Pour chacun des députés, une des mentions suivantes figure sur la liste nomina
 
 <sup>6bis</sup> Le député qui, avant le début de la séance, a annoncé son absence pour une partie de la journée en raison d’un mandat qui lui a été confié par un organe parlementaire est considéré comme excusé pour cette partie de la journée.[^23]
 
-<sup>7</sup> Le bureau peut autoriser, sur demande, l’exploitation scientifique des résultats des votes non publiés.
+<sup>7</sup> …[^24]
 
-###### Art. 45 Vote à main levée[^24]
+###### Art. 45 Vote à main levée[^25]
 
-<sup>1</sup> Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est évident, le comptage des voix est facultatif.[^25]
+<sup>1</sup> Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est évident, le comptage des voix est facultatif.[^26]
 
 <sup>2</sup>
 
@@ -502,9 +495,9 @@ Les voix et les abstentions sont toujours comptées:
 
 - a. lorsqu’il s’agit d’un vote sur l’ensemble;
 - b. lorsqu’il s’agit d’un vote final;
-- c. lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^26].
+- c. lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de la Constitution[^27].
 
-###### Art. 46[^27] Vote par appel nominal
+###### Art. 46[^28] Vote par appel nominal
 
 <sup>1</sup> Le vote a lieu par appel nominal selon l’art. 44, al. 2, si la demande en est faite au moyen d’une motion d’ordre approuvée par dix députés au moins.
 
@@ -555,7 +548,7 @@ Pendant les sessions, l’accès à la salle du conseil et aux salles adjacentes
 
 ###### Art. 49 Abrogation du droit en vigueur
 
-Le règlement du Conseil des États du 24 septembre 1986[^28] est abrogé.
+Le règlement du Conseil des États du 24 septembre 1986[^29] est abrogé.
 
 ###### Art. 50 Entrée en vigueur
 
@@ -581,11 +574,12 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> décembre 2003 en mêm
 [^18]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
 [^19]: Nouvelle teneur selon le ch. II de l’A du CE du 2 juin 2020 (Délibérations ayant lieu ailleurs que dans le Palais du Parlement [II]), en vigueur depuis le 2 juin 2020 (RO 2020 2119; FF 2020 4641).
 [^20]: Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^21]: RS 101
+[^21]: Nouvelle teneur selon le ch. I de la D du CE du 17 déc. 2021 (Liste nominative pour chaque vote), en vigueur depuis le 28 fév. 2022 (RO 2022 107; FF 2021 2696).
 [^22]: Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
 [^23]: Introduit par le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
-[^24]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^25]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733)..
-[^26]: RS 101
-[^27]: Nouvelle teneur selon le ch. I de l’A du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-[^28]: [RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 241]
+[^24]: Abrogé par le ch. I de la D du CE du 17 déc. 2021 (Liste nominative pour chaque vote), avec effet au 28 fév. 2022 (RO 2022 107; FF 2021 2696).
+[^25]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^26]: Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^27]: RS 101
+[^28]: Nouvelle teneur selon le ch. I de l’A du CE du 22 mars 2013 (Système de vote électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+[^29]: [RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 241]
