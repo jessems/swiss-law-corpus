@@ -4,30 +4,30 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2022-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220225/fr/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220225-fr-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20220228/fr/xml/fedlex-data-admin-ch-eli-cc-2014-486-20220228-fr-xml-1.xml"
 format: "akn"
 ---
 
 946.231.176.72
 
-Ordonnance<br>instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine
+Ordonnance<br>instituant des mesures en lien<br>avec la situation en Ukraine**[^1]**
 
-du 27 août 2014 (Etat le 25 février 2022)
+du 27 août 2014 (Etat le 28 février 2022)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 184, al. 3, de la Constitution[^1],<br>vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^2],[^3]
+vu l’art. 184, al. 3, de la Constitution[^2],<br>vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^3],[^4]
 
 arrête:
 
 # Section 1 Restrictions commerciales
 
-###### Art. 1[^4] Charges portant sur les biens à double usage et les biens militaires spécifiques
+###### Art. 1[^5] Charges portant sur les biens à double usage et les biens militaires spécifiques
 
 <sup>1</sup>
 
-En lien avec la situation en Ukraine, le Secrétariat d’État à l’économie (SECO) peut refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2, partie 2, ou à l’annexe 3<sup>[^5]</sup> de l’ordonnance du 3 juin 2016[^6] sur le contrôle des biens (OCB)<sup>[^7]</sup> lorsque:
+En lien avec la situation en Ukraine, le Secrétariat d’État à l’économie (SECO) peut refuser d’octroyer un permis pour l’exportation de biens visés à l’annexe 2, partie 2, ou à l’annexe 3<sup>[^6]</sup> de l’ordonnance du 3 juin 2016[^7] sur le contrôle des biens (OCB)<sup>[^8]</sup> lorsque:
 
 - a. la totalité ou une partie des biens sont destinés à un usage militaire;
 - b. les biens sont destinés à un utilisateur final militaire.
@@ -38,18 +38,18 @@ En lien avec la situation en Ukraine, le Secrétariat d’État à l’économie
 
 <sup>4</sup> Les déclarations doivent contenir des indications détaillées sur les parties à l’opération, son objet et sa valeur.
 
-###### Art. 1a[^8] Importation d’armes à feu, de munition, de matières explosives, d’engins pyrotechniques et de poudre de guerre en provenance de Russie ou d’Ukraine
+###### Art. 1a[^9] Importation d’armes à feu, de munition, de matières explosives, d’engins pyrotechniques et de poudre de guerre en provenance de Russie ou d’Ukraine
 
 <sup>1</sup>
 
 Il est interdit d’importer de Russie ou d’Ukraine:
 
-- a. des armes à feu au sens de l’art. 4, al. 1, let. a, de la loi du 20 juin 1997 sur les armes[^9], leurs composants et accessoires, ainsi que des munitions ou des éléments de munitions;
-- b. des matières explosives, des engins pyrotechniques ou de la poudre de guerre à un usage militaire au sens des art. 5 à 7*a* de la loi du 25 mars 1977 sur les explosifs[^10].
+- a. des armes à feu au sens de l’art. 4, al. 1, let. a, de la loi du 20 juin 1997 sur les armes[^10], leurs composants et accessoires, ainsi que des munitions ou des éléments de munitions;
+- b. des matières explosives, des engins pyrotechniques ou de la poudre de guerre à un usage militaire au sens des art. 5 à 7*a* de la loi du 25 mars 1977 sur les explosifs[^11].
 
 <sup>2</sup> L’interdiction prévue à l’al. 1, let. a, ne s’applique pas aux armes de chasse et aux armes de sport visées à l’art. 10, al. 1, let. a et b, de la loi du 20 juin 1997 sur les armes qui sont incontestablement reconnaissables comme telles et qui, dans la même exécution, ne sont pas également des armes de combat.
 
-###### Art. 2[^11] Déclaration obligatoire pour les biens de l’industrie pétrolière
+###### Art. 2[^12] Déclaration obligatoire pour les biens de l’industrie pétrolière
 
 <sup>1</sup> La vente, la fourniture, l’exportation et le transit des biens visés à l’annexe 1 doivent être déclarés au SECO dans les meilleurs délais si les biens sont destinés à être employés pour l’exploration ou l’extraction pétrolière dans les eaux d’une profondeur supérieure à 150 m, dans la zone située au nord du cercle arctique ou dans le cadre de projets liés à la production de pétrole à partir de ressources situées dans des formations de schiste par fracturation hydraulique en Russie.
 
@@ -64,89 +64,127 @@ Les services suivants doivent être déclarés sans délai au SECO s’ils sont 
 
 <sup>3</sup> Les déclarations doivent contenir des indications détaillées sur les parties à l’opération, son objet et sa valeur.
 
-###### Art. 3 Importation de biens en provenance de Crimée et de Sébastopol
+###### Art. 3[^13] Importation de biens en provenance des territoires désignés
 
-<sup>1</sup> L’importation de biens originaires de Crimée ou de Sébastopol est autorisée uniquement s’ils sont assortis d’un certificat d’origine établi par les autorités ukrainiennes.
+<sup>1</sup> L’importation de biens originaires des territoires désignés est autorisée uniquement s’ils sont assortis d’un certificat d’origine établi par les autorités ukrainiennes.
 
-<sup>2</sup> Il est interdit de fournir des services financiers et de conclure des conventions d’assurance ou de réassurance en lien avec l’importation de biens originaires de Crimée ou de Sébastopol en l’absence d’un certificat d’origine établi par les autorités ukrainiennes.
+<sup>2</sup> Il est interdit de fournir des services financiers et de conclure des conventions d’assurance ou de réassurance en lien avec l’importation de biens originaires des territoires désignés en l’absence d’un certificat d’origine établi par les autorités ukrainiennes.
 
-###### Art. 4[^12] Exportation de biens à destination de la Crimée ou de Sébastopol
+###### Art. 4[^14] Exportation de biens à destination des territoires désignés[^15]
 
-<sup>1</sup> La vente, la fourniture, l’exportation et le transit des biens visés à l’annexe 1 sont interdits si ces biens sont destinés à des personnes, à des entreprises ou à des entités en Crimée ou à Sébastopol.
+<sup>1</sup> La vente, la fourniture, l’exportation et le transit des biens visés à l’annexe 1 sont interdits si ces biens sont destinés à des personnes, à des entreprises ou à des entités dans les territoires désignés.[^16]
 
-<sup>2</sup> Il est interdit de fournir une assistance technique, des services d’intermédiation et des services de construction et d’ingénierie ainsi qu’un financement ou une aide financière en lien avec les biens visés à l’annexe 1 à des personnes, à des entreprises ou à des entités en Crimée ou à Sébastopol.
+<sup>2</sup> Il est interdit de fournir une assistance technique, des services d’intermédiation et des services de construction et d’ingénierie ainsi qu’un financement ou une aide financière en lien avec les biens visés à l’annexe 1 à des personnes, à des entreprises ou à des entités dans les territoires désignés.[^17]
 
-<sup>3</sup> Les activités menées pour les besoins officiels de missions consulaires ou d’organisations internationales ainsi que pour le soutien d’hôpitaux ou d’établissements scolaires ayant leur siège en Crimée ou à Sébastopol ne sont pas soumises aux interdictions prévues aux al. 1 et 2.
+<sup>3</sup> Les activités menées pour les besoins officiels de missions consulaires ou d’organisations internationales ainsi que pour le soutien d’hôpitaux ou d’établissements scolaires ayant leur siège dans les territoires désignés ne sont pas soumises aux interdictions prévues aux al. 1 et 2.[^18]
 
 <sup>4</sup> Le SECO peut, après avoir consulté le Département fédéral des affaires étrangères (DFAE), accorder des dérogations aux interdictions prévues aux al. 1 et 2 dans la mesure où cela est nécessaire pour prévenir ou atténuer un événement susceptible d’avoir des effets graves et importants sur la santé et la sécurité humaines, la sécurité des infrastructures existantes comprise, ou sur l’environnement.
 
 # Section 2 Restrictions financières
 
-###### Art. 5 Obligation d’obtenir une autorisation pour l’émission d’instruments financiers
+###### Art. 4a[^19] Définitions
+
+Au sens de la présente ordonnance, on entend par:
+
+- a. *avoirs:* les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les dettes et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+- b. *gel des avoirs:* le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
+- c. *ressources économiques:* les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+- d. *gel des ressources économiques:* toute action visant à empêcher l’utilisation de ressources économiques afin d’obtenir des avoirs, des biens ou des services, y compris par leur vente, leur location ou leur hypothèque;
+- e. *territoires désignés*: la Crimée, Sébastopol et les zones des oblasts ukrainiens de Donetsk et Louhansk non contrôlées par le gouvernement ukrainien.
+
+###### Art. 5 Interdiction d’émission d’instruments financiers[^20]
 
 <sup>1</sup>
 
-L’émission d’instruments financiers dont l’échéance est supérieure à 30 jours est soumise à autorisation lorsque l’émetteur est:
+L’aide à l’émission ou l’émission d’instruments financiers dont l’échéance est supérieure à 30 jours est interdite lorsque l’émetteur est: [^21]
 
 - a. une banque ou une autre entreprise sise en Russie visée à l’annexe 2;
 - b. une banque, une entreprise ou une entité sise en dehors de la Suisse et contrôlée à plus de 50 % par des banques ou des entreprises visées à l’annexe 2;
-- c. une entreprise ou une entité agissant pour le compte ou selon les instructions d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.[^13]
+- c. une entreprise ou une entité agissant pour le compte ou selon les instructions d’une banque, d’une entreprise ou d’une entité visée aux let. a ou b.[^22]
 
-<sup>1bis</sup> ...[^14]
+<sup>1bis</sup>
 
-<sup>2</sup> L’autorisation est accordée lorsque la levée de fonds prévue ne causera pas de dépassement de la valeur nominale moyenne des instruments financiers détenus par le requérant au cours des trois années précédentes. Des dépassements temporaires liés à des refinancements sont permis.[^15]
+L’aide à l’émission ou l’émission d’instruments financiers est interdite lorsque l’émetteur est:
+
+- a. la Fédération de Russie et son gouvernement, ou la Banque centrale de Russie;
+- b. une personne morale, une entité ou un organisme agissant pour le compte ou selon les instructions d’une entité visée à la let. a. [^23]
+
+<sup>2</sup> L’autorisation est accordée lorsque la levée de fonds prévue ne causera pas de dépassement de la valeur nominale moyenne des instruments financiers détenus par le requérant au cours des trois années précédentes. Des dépassements temporaires liés à des refinancements sont permis.[^24]
 
 <sup>3</sup> Le SECO octroie l’autorisation après avoir consulté les offices compétents du Département fédéral des affaires étrangères (DFAE) et du Département fédéral des finances (DFF).
 
-###### Art. 5a[^16] Obligation d’obtenir une autorisation pour l’octroi de prêts
+###### Art. 5a[^25] Interdiction d’octroi de prêts [^26]
 
 <sup>1</sup>
 
-L’octroi de prêts dont l’échéance est supérieure à 30 jours est soumis à autorisation lorsque le bénéficiaire est visé à l’art. 5, al. 1, let. a à c; fait exception l’octroi de prêts servant:
+L’octroi direct ou indirect de prêts dont l’échéance est supérieure à 30 jours est interdit lorsque le bénéficiaire est visé à l’art. 5, al. 1, let. a à c; fait exception l’octroi de prêts servant:[^27]
 
 - a. à financer le commerce entre la Suisse ou l’Union européenne et des États tiers auquel l’ordonnance ne s’applique pas;
 - b. à financer les livraisons de biens et les services nécessaires à l’exécution d’un contrat commercial dans le cadre évoqué à la let. a en provenance d’États membres de l’Union européenne ou d’autres États tiers;
 - c. à garantir la liquidité prescrite par la loi en faveur de personnes morales ayant leur siège en Suisse ou dans l’Union européenne qui sont contrôlées à plus de 50 % par des banques ou des entreprises visées à l’annexe 2.
 
-<sup>2</sup> L’autorisation d’octroyer un prêt est accordée lorsque le montant prévu n’excède pas la valeur moyenne des prêts versés par le bailleur de fonds au cours des trois années précédentes.
+<sup>1bis</sup>
+
+L’octroi direct ou indirect de prêts est interdit lorsque le bénéficiaire est visé à l’art. 5, al. 1<sup>bis</sup>, let. a ou b; fait exception l’octroi de prêts servant:
+
+- a. à financer le commerce entre la Suisse ou l’Union européenne et des États tiers auquel l’ordonnance ne s’applique pas;
+- b. à financer les livraisons de biens et les services nécessaires à l’exécution d’un contrat commercial dans le cadre évoqué à la let. a en provenance d’États membres de l’Union européenne ou d’autres États tiers.[^28]
+
+<sup>2</sup>
+
+L’interdiction visée aux al. 1 et 1<sup>bis</sup> ne concerne pas les tirages ou décaissements effectués en vertu d’un contrat conclu avant le 28 février 2022, si les conditions suivantes sont remplies:
+
+- a.
+  les conditions de ces tirages ou décaissements, qui incluent des dispositions concernant la durée du remboursement pour chaque tirage ou décaissement, le taux d’intérêt appliqué ou le mode de calcul de ce taux, ainsi que le montant maximum:
+  - 1. ont toutes été convenues avant le 28 février 2022, et
+  - 2. n’ont plus été modifiées à cette date ou postérieurement à celle-ci, et que
+- b. avant le 28 février 2022, une date d’échéance contractuelle a été fixée pour le remboursement intégral de tous les fonds mis à disposition et pour l’annulation de l’ensemble des engagements, droits et obligations découlant du contrat.[^29]
 
 <sup>3</sup> Le SECO accorde l’autorisation après avoir consulté les services compétents du DFAE et du Département fédéral des finances.
 
-###### Art. 6[^17] Déclaration obligatoire
+###### Art. 6[^30] Interdiction de négoce d’instruments financiers
 
-<sup>1</sup> Le négoce d’instruments financiers dont l’échéance est supérieure à 90 jours doit être déclaré au SECO lorsque ces instruments financiers ont été émis du 27 août 2014 au 12 novembre 2014 par une banque, une entreprise ou une entité visée à l’art. 5, al. 1, let. a à c; le négoce d’instruments financiers dont l’échéance est supérieure à 30 jours doit être déclaré au SECO lorsque ces instruments financiers ont été émis après le 12 novembre 2014 par une banque, une entreprise ou une entité visée à l’art. 5, al. 1, let. a à c.
+<sup>1</sup> Le négoce d’instruments financiers dont l’échéance est supérieure à 90 jours est interdit lorsque ces instruments financiers ont été émis du 27 août 2014 au 14 mars 2022 par une banque, une entreprise ou une entité visée à l’art. 5, al. 1, let. a à c.
 
-<sup>2</sup> Le négoce d’instruments financiers émis en Suisse ou dans l’Union européenne n’est pas soumis à déclaration au SECO.
+<sup>2</sup> Le négoce d’instruments financiers est interdit lorsque ces instruments financiers ont été émis après le 14 mars 2022 par une entité visée à l’art. 5, al. 1<sup>bis</sup>, let. a ou b.
 
-<sup>3</sup> Les déclarations sont effectuées à la fin de chaque mois.
+###### Art. 7[^31] Interdiction de financements, de participations et de services <br>dans les territoires désignés [^32]
 
-<sup>4</sup> Les déclarations visées à l’al. 1 doivent contenir des indications détaillées sur les instruments financiers émis ou négociés, l’objet, le volume et la valeur des transactions ainsi que, le cas échéant, sur les membres du consortium.[^18]
+<sup>1</sup> Il est interdit d’accorder des prêts ou des crédits à des entreprises ou à des entités dans les territoires désignés ou de participer à de telles opérations.[^33]
 
-###### Art. 7[^19] Interdiction de financements, de participations et de services en Crimée et à Sébastopol
-
-<sup>1</sup> Il est interdit d’accorder des prêts ou des crédits à des entreprises ou à des entités en Crimée ou à Sébastopol, ou de participer à de telles opérations.
-
-<sup>2</sup> Il est interdit d’acquérir ou d’augmenter des participations dans des entreprises ou des biens immobiliers en Crimée et à Sébastopol et de créer des entreprises conjointes avec des entreprises ou des entités en Crimée ou à Sébastopol.
+<sup>2</sup> Il est interdit d’acquérir ou d’augmenter des participations dans des entreprises ou des biens immobiliers dans les territoires désignés et de créer des entreprises conjointes avec des entreprises ou des entités dans les territoires désignés.[^34]
 
 <sup>3</sup> Il est interdit de fournir des services d’investissement directement liés aux activités visées aux al. 1 et 2.
 
-<sup>4</sup> Il est interdit de fournir des services liés aux activités touristiques en Crimée ou à Sébastopol.
+<sup>4</sup> Il est interdit de fournir des services liés aux activités touristiques dans les territoires désignés.[^35]
 
-<sup>5</sup> Les activités menées pour les besoins officiels de missions consulaires ou d’organisations internationales ainsi que pour le soutien d’hôpitaux ou d’établissements scolaires ayant leur siège en Crimée ou à Sébastopol, ou qui garantissent la sécurité des infrastructures existantes ne sont pas soumises aux interdictions prévues aux al. 1 et 2.
+<sup>5</sup> Les activités menées pour les besoins officiels de missions consulaires ou d’organisations internationales ainsi que pour le soutien d’hôpitaux ou d’établissements scolaires ayant leur siège dans les territoires désignés, ou qui garantissent la sécurité des infrastructures existantes ne sont pas soumises aux interdictions prévues aux al. 1 à 3. [^36]
 
-###### Art. 8 Interdiction d’établir de nouvelles relations d’affaires
+###### Art. 8[^37] Gel des avoirs et des ressources économiques
 
-Il est interdit aux intermédiaires financiers d’établir de nouvelles relations d’affaires:
+<sup>1</sup> Les avoirs et les ressources économiques appartenant à ou sous contrôle des personnes physiques, entreprises et entités citées à l’annexe 3 sont gelés.
 
-- a. avec les personnes physiques, les entreprises et les organisations mentionées dans l’annexe 3;
-- b. avec les personnes physiques, les entreprises et les organisations oeuvrant au nom ou pour le compte des personnes physiques, des entreprises et des organisations visées à la let. a;
-- c. avec les entreprises et organisations détenues ou contrôlées par des personnes physiques, des entreprises et des organisations visées à la let. a ou b.
+<sup>2</sup> Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités visées à l’al. 1 ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
 
-###### Art. 9 Déclaration obligatoire des relations d’affaires existantes
+<sup>3</sup>
 
-<sup>1</sup> Les intermédiaires financiers qui entretiennent des relations d’affaires avec des personnes physiques, des entreprises ou des entités visées à l’art. 8, let. a à c, sont tenus de les déclarer sans délai au SECO.
+Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
 
-<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur de la relation d’affaires.
+- a. d’éviter des cas de rigueur;
+- b. d’honorer des contrats existants;
+- c. d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale;
+- d. de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires russes, ou
+- e. de sauvegarder des intérêts suisses.
+
+<sup>4</sup> Le SECO peut, exceptionnellement, autoriser le déblocage de certains avoirs ou ressources économiques gelés appartenant aux entités citées à l’annexe 3 sous les numéros SSID 175-48057, SSID 175-48067 et SSID 175-48076, ou la mise de certains avoirs ou ressources économiques à la disposition de ces entités, après avoir établi que ces avoirs ou ressources économiques sont nécessaires pour mettre fin, au plus tard le 24 août 2022 aux opérations, contrats ou autres accords, y compris les relations bancaires correspondantes, conclus avec ces entités avant le 23 février 2022.
+
+<sup>5</sup> Le SECO autorise les dérogations prévues aux al. 3 et 4 après avoir consulté les services compétents du DFAE et du DFF.
+
+###### Art. 9[^38] Déclaration obligatoire
+
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le coup du gel des avoirs prévu à l’art. 8, al. 1, doivent le déclarer sans délai au SECO.
+
+<sup>2</sup> La déclaration doit mentionner le nom du bénéficiaire ainsi que la nature et la valeur des avoirs et des ressources économiques concernés.
 
 # Section 3 Exécution et dispositions pénales
 
@@ -158,33 +196,33 @@ Il est interdit aux intermédiaires financiers d’établir de nouvelles relatio
 
 ###### Art. 11 Dispositions pénales
 
-<sup>1</sup> Quiconque enfreint les dispositions des art. 1, 1*a*, 3 à 5*a*, 7 ou 8 est puni conformément à l’art. 9 LEmb.[^20]
+<sup>1</sup> Quiconque enfreint les dispositions des art. 1, 1*a*, 3, 4 et 5 à 8 est puni conformément à l’art. 9 LEmb.[^39]
 
-<sup>2</sup> Quiconque enfreint les dispositions des art. 2, 6 ou 9 est puni conformément à l’art. 10 LEmb.
+<sup>2</sup> Quiconque enfreint les dispositions de l’art. 2 ou 9 est puni conformément à l’art. 10 LEmb.[^40]
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
 # Section 4 Publication et dispositions finales
 
-###### Art. 12[^21] Publication
+###### Art. 12[^41] Publication
 
 Le texte des annexes 2 à 4 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS).
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine[^22] est abrogée.
+L’ordonnance du 2 avril 2014 instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine[^42] est abrogée.
 
-###### Art. 14[^23] Disposition transitoire
+###### Art. 14[^43] Disposition transitoire
 
 Les art. 1, al. 1, de même que les art. 3, 4 et 7 ne s’appliquent pas aux opérations régies par un contrat antérieur au 27 août 2014.
 
-###### Art. 14a[^24] Disposition transitoire de la modification du 12 novembre 2014
+###### Art. 14a[^44] Disposition transitoire de la modification du 12 novembre 2014
 
 <sup>1</sup> L’art. 1, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au 12 novembre 2014, 18 heures.
 
-<sup>2</sup> L’art. 5, al. 1 et 2 dans la version modifiée du 12 novembre 2014[^25] ne s’applique pas aux opérations régies par un contrat antérieur au 12 novembre 2014, 18 heures.[^26]
+<sup>2</sup> L’art. 5, al. 1 et 2 dans la version modifiée du 12 novembre 2014[^45] ne s’applique pas aux opérations régies par un contrat antérieur au 12 novembre 2014, 18 heures.[^46]
 
-###### Art. 14b[^27] Disposition transitoire de la modification du 6 mars 2015
+###### Art. 14b[^47] Disposition transitoire de la modification du 6 mars 2015
 
 <sup>1</sup> L’interdiction de fournir des services de construction et d’ingénierie visant à compléter l’art. 4, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au 6 mars 2015, 18 heures.
 
@@ -194,11 +232,19 @@ Les art. 1, al. 1, de même que les art. 3, 4 et 7 ne s’appliquent pas aux op�
 
 <sup>4</sup> L’interdiction d’acquérir ou d’augmenter des participations dans des entreprises ou des biens immobiliers en Crimée et à Sébastopol et de créer des entreprises conjointes avec des entreprises ou des entités en Crimée ou à Sébastopol prévue à l’art. 7, al. 2, ne s’applique pas aux opérations régies par un contrat antérieur au 6 mars 2015, 18 heures.
 
-###### Art. 15 Entrée en vigueur et durée de validité[^28]
+###### Art. 14c[^48] Dispositions transitoires de la modification du 28 février 2022
+
+<sup>1</sup> Les art. 3, 4 et 7, dans la version modifiée du 28 février 2022, lorsqu’ils sont appliqués en lien avec les zones des oblasts ukrainiens de Donetsk et Louhansk non contrôlées par le gouvernement ukrainien, ne s’appliquent pas aux opérations régies par un contrat antérieur au 28 février 2022, 18 heures.
+
+<sup>2</sup> L’art. 5, al. 1, dans la version modifiée du 28 février 2022, et 1<sup>bis</sup> ne s’applique pas aux opérations régies par un contrat antérieur au 28 février 2022, 18 heures.
+
+<sup>3</sup> L’obligation d’obtenir une autorisation prévue à l’art. 5*a,*al. 1<sup>bis</sup>, ne s’applique pas aux opérations régies par un contrat antérieur au 28 février 2022, 18 heures.
+
+###### Art. 15 Entrée en vigueur et durée de validité[^49]
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 27 août 2014 à 18 heures.
 
-<sup>2</sup> La durée de validité de l’art. 1*a* est prolongée jusqu’au 30 juin 2023.[^29]
+<sup>2</sup> La durée de validité de l’art. 1*a* est prolongée jusqu’au 30 juin 2023.[^50]
 
 Annexe 1
 
@@ -376,49 +422,70 @@ Annexe 2
 
 (art. 5)
 
-# Banques et autres entreprises ou entités soumises à des restrictions sur les marchés monétaire et financier[^30]
+# Banques et autres entreprises ou entités soumises à des restrictions sur les marchés monétaire et financier[^51]
 
 Annexe 3
 
 (art. 8)
 
-# Personnes physiques, entreprises et organisations visées par les mesures financières[^31]
+# Personnes physiques, entreprises et organisations visées par les mesures financières[^52]
 
 Annexe 4
 
 (art. 1)
 
-# Entreprises et entités soumises à des charges portant sur les biens à double usage et les biens militaires spécifiques[^32]
+# Entreprises et entités soumises à des charges portant sur les biens à double usage et les biens militaires spécifiques[^53]
 
-[^1]: RS 101
-[^2]: RS 946.231
-[^3]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 2311).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^5]: Les annexes 2 et 3 OCB ne sont publiées ni au RO, ni au RS. Elles peuvent être consultées sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^6]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^7]: RS 946.202.1
-[^8]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur du 1er juil. 2015 au 30 juin 2023, (RO 2015 2311; 2019 1953). Voir aussi l’art. 15 al. 2 ci-après.
-[^9]: RS 514.54
-[^10]: RS 941.41
-[^11]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
+[^1]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^2]: RS 101
+[^3]: RS 946.231
+[^4]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 2311).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
+[^6]: Les annexes 2 et 3 OCB ne sont publiées ni au RO, ni au RS. Elles peuvent être consultées sur le site du SECO: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^7]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^8]: RS 946.202.1
+[^9]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur du 1er juil. 2015 au 30 juin 2023, (RO 2015 2311; 2019 1953). Voir aussi l’art. 15 al. 2 ci-après.
+[^10]: RS 514.54
+[^11]: RS 941.41
 [^12]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^14]: Introduit par le ch. I de l’O du 12 nov. 2014 (RO 2014 4059). Abrogé par le ch. I de l’O du 6 mars 2015, avec effet au 6 mars 2015 (RO 2015 809).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^16]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
-[^20]: Nouvelle teneur le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 2311).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^22]: [RO 2014 877 1003 1213 2479]
-[^23]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^24]: Introduit par le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
-[^25]: RO 2014 4059
-[^26]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 12 nov. 2014 (RO 2015 809).
-[^27]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1953).
-[^29]: Introduit par le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1953).
-[^30]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
-[^31]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
-[^32]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+[^13]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^19]: Introduit par le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
+[^23]: Introduit par le ch. I de l’O du 12 nov. 2014 (RO 2014 4059). Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
+[^25]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^28]: Introduit par le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
+[^42]: [RO 2014 877 1003 1213 2479]
+[^43]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
+[^44]: Introduit par le ch. I de l’O du 12 nov. 2014, en vigueur depuis le 12 nov. 2014 (RO 2014 4059).
+[^45]: RO 2014 4059
+[^46]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 12 nov. 2014 (RO 2015 809).
+[^47]: Introduit par le ch. I de l’O du 6 mars 2015, en vigueur depuis le 6 mars 2015 (RO 2015 809).
+[^48]: Introduit par le ch. I de l’O du 28 fév. 2022, en vigueur depuis le 28 fév. 2022 à 18 heures (RO 2022 143).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1953).
+[^50]: Introduit par le ch. I de l’O du 26 juin 2019, en vigueur depuis le 1er juil. 2019 (RO 2019 1953).
+[^51]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
+[^52]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Relations économiques > Contrôles à l’exportation et sanction > Sanctions/Embargos > Sanctions de la Suisse.
+[^53]: Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos.
