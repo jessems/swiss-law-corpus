@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Standing Orders of the Council of States of 20 June 2003 (SO-CS)"
 short: "SO-CS"
 lang: "en"
-version: "2020-09-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20200907/en/xml/fedlex-data-admin-ch-eli-cc-2003-515-20200907-en-xml-1.xml"
+version: "2022-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20220228/en/xml/fedlex-data-admin-ch-eli-cc-2003-515-20220228-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Standing Orders of the Council of States
 
 (SO-CS)
 
-of 20 June 2003 (Status as of 7 September)
+of 20 June 2003 (Status as of 28 February 2022)
 
 The Council of States,
 
@@ -469,14 +469,7 @@ Before the vote, the President shall provide a brief summary of the proposed ame
 
 <sup>3</sup> The President announces the result.
 
-<sup>4</sup>
-
-The result is published in the form of a list of names:
-
-- a. in the case of votes on entire bills;
-- b. in the case of final votes;
-- c. in the case of votes on provisions that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^18] in order to be accepted;
-- d. if at least ten members of the Council so request.
+<sup>4</sup> The result is published in the form of a list of names.[^18]
 
 <sup>5</sup>
 
@@ -492,11 +485,11 @@ On the list of names, for each member it is indicated whether he or she:
 
 <sup>6bis</sup> A person is regarded as partially excused if he or she gives notice of being unable to attend part of a day's sitting at the latest by the start of the sitting due to an assignment from a parliamentary body.[^20]
 
-<sup>7</sup> The office may on request authorise a scientific evaluation of unpublished voting results.
+<sup>7</sup> …[^21]
 
-###### Art. 45 Voting by a show of hands[^21]
+###### Art. 45 Voting by a show of hands[^22]
 
-<sup>1</sup> When voting by a show of hands in accordance with Article 44 paragraph 2, the votes need not be counted if the result of the vote is obvious.[^22]
+<sup>1</sup> When voting by a show of hands in accordance with Article 44 paragraph 2, the votes need not be counted if the result of the vote is obvious.[^23]
 
 <sup>2</sup>
 
@@ -504,9 +497,9 @@ The number of votes cast and the number of abstentions must be counted in every 
 
 - a. votes on entire bills;
 - b. final votes;
-- c. votes that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^23] in order to be accepted.
+- c. votes that require the approval of a majority of the members of the Council in accordance with Article 159 paragraph 3 of the Federal Constitution[^24] in order to be accepted.
 
-###### Art. 46[^24] Roll call voting
+###### Art. 46[^25] Roll call voting
 
 <sup>1</sup> Voting takes place in the cases under Article 44 paragraph 2 by calling the roll if this is requested by at least 10 members of the Council.
 
@@ -557,7 +550,7 @@ The following persons are allowed access to the Chamber and its anterooms (the L
 
 ###### Art. 49 Repeal of current legislation
 
-The Standing Orders of the Council of States of 24 September 1986[^25] are repealed.
+The Standing Orders of the Council of States of 24 September 1986[^26] are repealed.
 
 ###### Art. 50 Commencement
 
@@ -580,11 +573,12 @@ These Standing Orders come into force together with the Parliament Act on 1 Dece
 [^15]: SR 101
 [^16]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
 [^17]: Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^18]: SR 101
+[^18]: Amended by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), in force since 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
 [^19]: Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
 [^20]: Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
-[^21]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^21]: Repealed by No I of the Decree of 17 Dec. 2021 (List of Names for All Votes), with effect from 28 Feb. 2022 (AS 2022 107; BBl 2021 2696).
 [^22]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^23]: SR 101
-[^24]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-[^25]: [AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614, 2000 1 and 241]
+[^23]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^24]: SR 101
+[^25]: Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+[^26]: [AS 1987 2; 1991 2340; 1994 2151; 1995 4360; 1997 1475; 1998 785; 1999 2614; 2000 1 and 241]
