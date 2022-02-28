@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4d9c17a0-034e-44ad-b173-d3a7f846b64d/html"
+version: "2022-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ec1f9e15-7676-465f-8407-b08ac77a98fe/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "portal-html"
 ---
@@ -13,7 +13,7 @@ LOI
 
 forestière
 
-(LVLFO)
+(LVLFo)
 
 du 8 mai 2012
 
@@ -604,7 +604,7 @@ décrète
 
 <sup>1</sup> En principe, une ouverture d'au moins 50 centimètres doit être maintenue de part et d'autre de la limite de deux fonds boisés.
 
-## Section III Prévention et réparation des dégâts aux forets
+## Section III Prévention et réparation des dégâts aux forêts
 
 ###### Art. 67 Généralités
 
@@ -696,7 +696,9 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat édicte les dispositions d'exécution nécessaires à la promotion d'une économie forestière durable et à l'encouragement de l'utilisation du bois en tant que matériau de construction écologique et source d'énergie renouvelable.
 
-<sup>2</sup> Lors de la planification de bâtiments cantonaux ou subventionnés par l'Etat à raison d'au moins dix pour cent, la construction en bois indigène doit être privilégiée, sous réserve des règles sur les marchés publics.
+<sup>2</sup> Lors de la planification de bâtiments cantonaux ou subventionnés par l'Etat, la construction en bois indigène doit être privilégiée.
+
+<sup>2bis</sup> Le Conseil d'Etat et les communes encouragent le recours au bois issu des forêts vaudoises dans les constructions.
 
 <sup>3</sup> Le Conseil d'Etat encourage également la formation professionnelle et sa promotion dans le domaine de l'économie forestière et du bois.
 
