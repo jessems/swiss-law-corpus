@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "102.111"
-title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
+title: "Verordnung über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207283/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/253829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23135"
 format: "pdf"
 ---
@@ -15,35 +15,32 @@ format: "pdf"
 
 Verordnung
 über das Sonderstatut des Berner Juras und über die
-französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
+französischsprachige Minderheit des Verwaltungskreises Biel/Bienne *
 (Sonderstatutsverordnung, SStV)
-vom 02.11.2005 (Stand 01.07.2021)
+vom 02.11.2005 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 31 Buchstaben f und g, Artikel 33 Absatz 3 und Artikel 68
-des Gesetzes vom 3. September 2004 über das Sonderstatut des Berner Juras
-und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks
-Biel (Sonderstatutsgesetz, SStG)1),
-auf Antrag der Staatskanzlei,
+gestützt auf Artikel 31 Absatz 1 Buchstaben g und h, Artikel 33 Absatz 3 und
+Artikel 68 des Gesetzes vom 3. September 2004 über das Sonderstatut des
+Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne (Sonderstatutsgesetz, SStG)1),
+auf Antrag der Staatskanzlei, *
 beschliesst:
 
 1 Bernjurassischer Rat (BJR)
-Art. 1
-Sitz
+Art. 1 Sitz
 1
 Der Bernjurassische Rat (BJR) legt in seinem Organisationsreglement den
 Sitz seines Generalsekretariats fest.
-Art. 2
-Amtsperiode des Büros
+Art. 2 Amtsperiode des Büros
 1
 Die Amtsdauer des Büros beginnt am 1. Juni und endet am 31. Mai des folgenden Jahres.
 2
 
-Vakanzen während der Amtsdauer werden für die verbleibende Dauer neu besetzt.
-Art. 3
-Budget
+Vakanzen während der Amtsdauer werden für die verbleibende Dauer neu
+besetzt.
+Art. 3 Budget
 1
-Der BJR kann der Staatskanzlei jedes Jahr einen Budgetantrag unterbreiten.
+Der BJR kann der Staatskanzlei jedes Jahr einen Budgetantrag unterbreiten. *
 
 1)
 
@@ -56,34 +53,37 @@ BSG 102.1
 2
 
 2 Rat für französischsprachige Angelegenheiten des
-zweisprachigen Amtsbezirks Biel (RFB)
-Art. 4
-Budget
+Verwaltungskreises Biel/Bienne (RFB) *
+Art. 4 Budget
 1
-Der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel (RFB) kann der Staatskanzlei jedes Jahr einen Budgetantrag unterbreiten.
-Art. 5
-
-Zuweisung von Gemeindeaufgaben an den RFB und Gemeindebeitrag
+Der Rat für französischsprachige Angelegenheiten des Verwaltungskreises
+Biel/Bienne (RFB) kann der Staatskanzlei jedes Jahr einen Budgetantrag unterbreiten. *
+Art. 5 Zuweisung von Gemeindeaufgaben an den RFB und Gemeindebeitrag
 1
 Die Einwohnergemeinden des Verwaltungskreises Biel/Bienne informieren die
 Staatskanzlei, wenn sie die Absicht haben, dem RFB Gemeindeaufgaben zuzuweisen. *
 2
 
-Die Ausübung der politischen Mitwirkung auf Gemeindeebene (Art. 7 der Versuchsverordnung vom 21. Juni 2017 über die Erweiterung des Wirkungskreises
-des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel auf den Verwaltungskreis Biel/Bienne [RFB VV] 1)) ist eine Gemeindeaufgabe im Sinne von Absatz 1, deren Kosten zu Lasten der betreffenden
-Gemeinde gehen. *
+Die Ausübung der politischen Mitwirkung auf Gemeindeebene (Art. 47 SStG)
+ist eine Gemeindeaufgabe im Sinne von Absatz 1, deren Kosten zu Lasten der
+betreffenden Gemeinde gehen. *
 3
 
-Der Gemeindebeitrag deckt die Kosten, die dem RFB für die Stellungnahmen,
-die er im Rahmen kommunaler Vernehmlassungen verfasst, entstehen. *
+Der Gemeindebeitrag gemäss Artikel 44 Absatz 1 SStG deckt die Kosten, die
+dem RFB für die Stellungnahmen, die er im Rahmen kommunaler Vernehmlassungen verfasst, entstehen. *
 4
 
 Die Staatskanzlei berechnet einmal pro Jahr den Gemeindebeitrag jeder
 Gemeinde und stellt ihn ihnen in Rechnung.
+Art. 5a * Kantonsbeitrag an den Verein seeland.biel/bienne
+1
+Der Kantonsbeitrag gemäss Artikel 35 Absatz 4 SStG an den Verein seeland.biel/bienne beträgt 4000 Franken.
+2
+
+Er wird am Ende der ersten Halbjahres des Wahljahres überwiesen.
 
 3 Staatsbeiträge aus dem Lotteriefonds oder aus dem Sportfonds *
-Art. 6
-Einreichung der Gesuche und Geschäftsverwaltung
+Art. 6 Einreichung der Gesuche und Geschäftsverwaltung
 1
 Die aus dem Berner Jura stammenden Gesuche um Beiträge aus dem Lotterie- und dem Sportfonds sind beim Generalsekretariat der Sicherheitsdirektion
 einzureichen. *
@@ -91,43 +91,37 @@ einzureichen. *
 
 Das Generalsekretariat der Sicherheitsdirektion registriert und verwaltet die
 Gesuche und überweist sie an den BJR. *
-Art. 7
-Befugnisse des BJR
-1
-Der BJR führt das Verfahren in Zusammenarbeit mit dem Generalsekretariat
-der Sicherheitsdirektion, das Anträge stellen kann, durch. *
-1)
-
-BSG 102.111.20
 
 3
 
 102.111
 
+Art. 7 Befugnisse des BJR *
+1
+Der BJR führt das Verfahren in Zusammenarbeit mit dem Generalsekretariat
+der Sicherheitsdirektion, das Anträge stellen kann, durch. *
 2
 
 Übersteigt die Höhe des in Aussicht gestellten Beitrags die Ausgabenbefugnis
-des BJR, leitet er das Geschäft mit einem allfälligen Antrag an das Generalse kretariat der Sicherheitsdirektion weiter. Das Generalsekretariat der Sicherheitsdirektion erstellt die entsprechende Vorlage für die Sicherheitsdirektion zu
-Händen der zuständigen Behörde und nimmt zum Antrag des BJR Stellung. *
+des BJR, leitet er das Geschäft mit einem Antrag an das Generalsekretariat der
+Sicherheitsdirektion weiter. Das Generalsekretariat der Sicherheitsdirektion erstellt die entsprechende Vorlage für die Sicherheitsdirektion zu Händen der zuständigen Behörde und nimmt zum Antrag des BJR Stellung. *
 3
 
 Die Ablehnung von Beitragsgesuchen aus dem Berner Jura wird vom BJR
-verfügt und begründet.
-Art. 8
-Finanzielle Verwaltung
+verfügt und begründet. *
+Art. 8 Finanzielle Verwaltung
 1
 Das Generalsekretariat der Sicherheitsdirektion zahlt die Beiträge aus. *
 2
 
 Die Summen der vom BJR und vom Regierungsrat gesprochenen Beiträge
-werden in den Fondsrechnungen separat ausgewiesen.
+werden in den Fondsrechnungen separat ausgewiesen. *
 3
 
-Wird der Finanzrahmen gemäss Artikel 20 SStG 1) in einem Jahr nicht ausgeschöpft, kann der Restbetrag in den folgenden Jahren verwendet werden.
+Wird der Finanzrahmen gemäss Artikel 20 SStG2) in einem Jahr nicht ausgeschöpft, kann der Restbetrag in den folgenden Jahren verwendet werden.
 
 4 Staatsbeiträge aus dem Kulturförderungsfonds *
-Art. 9 *
-Einreichung der Gesuche und Geschäftsverwaltung
+Art. 9 * Einreichung der Gesuche und Geschäftsverwaltung
 1
 Die Gesuche um Staatsbeiträge aus dem Kulturförderungsfonds an kulturelle
 Tätigkeiten im Berner Jura oder mit besonderem Bezug zum Berner Jura sind
@@ -138,14 +132,12 @@ Der BJR bestätigt den Empfang und leitet das Gesuch weiter an das Amt für
 Kultur. *
 2
 
-Das Amt für Kultur registriert und verwaltet die Gesuche und überweist sie gegebenenfalls mit einem Antrag der französischsprachigen Kommission für allgemeine kulturelle Fragen an den BJR.
-Art. 10
-Befugnisse des BJR
+Das Amt für Kultur registriert und verwaltet die Gesuche und überweist sie gegebenenfalls mit einem Antrag der französischsprachigen Kommission für allgemeine kulturelle Fragen an den BJR. *
+Art. 10 Befugnisse des BJR *
 1
 Der BJR führt das Verfahren in Zusammenarbeit mit dem Amt für Kultur, das
 Anträge stellen kann, durch. *
-
-1)
+2)
 
 BSG 102.1
 
@@ -156,47 +148,43 @@ BSG 102.1
 2
 
 Übersteigt die Höhe des in Aussicht gestellten Beitrags die Ausgabenbefugnis
-des BJR, leitet er das Geschäft mit einem allfälligen Antrag an das Amt für Kultur weiter. Das Amt für Kultur erstellt die entsprechende Vorlage für die Bildungs- und Kulturdirektion zu Händen der zuständigen Behörde und nimmt
-zum Antrag des BJR Stellung. *
+des BJR, leitet er das Geschäft mit einem Antrag an das Amt für Kultur weiter.
+Das Amt für Kultur erstellt die entsprechende Vorlage für die Bildungs- und Kulturdirektion zu Händen der zuständigen Behörde und nimmt zum Antrag des
+BJR Stellung. *
 3
 
 Die Ablehnung von Beitragsgesuchen aus dem Berner Jura wird vom BJR
-verfügt und begründet.
-Art. 11
-Finanzielle Verwaltung
+verfügt und begründet. *
+Art. 11 Finanzielle Verwaltung
 1
 Das Amt für Kultur zahlt die Beiträge aus.
 2
 
 Die Summe der vom BJR und vom Regierungsrat gesprochenen Beiträge
-wird in der Fondsrechnung separat ausgewiesen.
+wird in der Fondsrechnung separat ausgewiesen. *
 3
 
-Wird der Finanzrahmen gemäss Artikel 17 SStG 1) in einem Jahr nicht ausgeschöpft, kann der Restbetrag in den folgenden Jahren verwendet werden.
+Wird der Finanzrahmen gemäss Artikel 17 SStG3) in einem Jahr nicht ausgeschöpft, kann der Restbetrag in den folgenden Jahren verwendet werden.
 
 5…*
-Art. 12 *
-
-…
+Art. 12 * …
 
 6 Kulturpolitisches Konzept
-Art. 13
-Ausarbeitung durch den BJR
+Art. 13 Ausarbeitung durch den BJR *
 1
 Der BJR erarbeitet sein Konzept der allgemeinen Kulturpolitik in Zusammenarbeit mit dem Amt für Kultur und der französischsprachigen Kommission für
-allgemeine kulturelle Fragen.
+allgemeine kulturelle Fragen. *
 2
 
-Er trägt dabei der für den gesamten Kanton festgelegten Kulturpolitik Rechnung und konsultiert den RFB.
-Art. 14
-
-Französischsprachige Kommission für allgemeine kulturelle Fragen und FRAKO
+Er trägt dabei der für den gesamten Kanton festgelegten Kulturpolitik Rechnung und konsultiert den RFB. *
+Art. 14 Französischsprachige Kommission für allgemeine kulturelle Fragen
+und FRAKO
 1
 Die französischsprachige Kommission für allgemeine kulturelle Fragen ist beratendes Organ für den BJR. Sie nimmt in dieser Eigenschaft die in den Artikeln 25 und 26 der Kantonalen Kulturförderungsverordnung vom 13. November
-2013 (KKFV) 2) genannten Aufgaben wahr. *
+2013 (KKFV) 4) genannten Aufgaben wahr. *
 
-1)
-2)
+3)
+4)
 
 BSG 102.1
 BSG 423.411.1
@@ -213,31 +201,26 @@ sich an der administrativen Verwaltung der Geschäfte.
 
 7 Schulkoordination mit der französischsprachigen Schweiz und
 dem Kanton Jura
-Art. 15
-Aufgaben der FRAKO
+Art. 15 Aufgaben der FRAKO
 1
-Die FRAKO ist für die Behandlung der Geschäfte gemäss Artikel 24 SStG 1)
-Ansprechpartnerin des BJR und des RFB.
+Die FRAKO ist für die Behandlung der Geschäfte gemäss Artikel 24 SStG 5)
+Ansprechpartnerin des BJR und des RFB. *
 2
 
 Sie koordiniert die Beziehungen zwischen den beiden Räten und den zuständigen Stellen der Bildungs- und Kulturdirektion und beteiligt sich an der
 administrativen Verwaltung der Geschäfte. *
-Art. 16
-
-Interkantonale Beziehungen
+Art. 16 Interkantonale Beziehungen
 1. Im Allgemeinen
 1
 Der BJR und der RFB üben ihre Kompetenzen gemäss Artikel 23 Absatz 1
-und Artikel 45 Absatz 1 SStG2) in Zusammenarbeit mit der FRAKO aus.
+und Artikel 45 Absatz 1 SStG6) in Zusammenarbeit mit der FRAKO aus. *
 2
 
 Sie bestimmen aus ihrer Mitte je eine oder mehrere Delegationen, die sie bei
 Geschäften im Zusammenhang mit interkantonalen Beziehungen vertreten. Die
 Delegationen des RFB setzen sich ausschliesslich aus Mitgliedern aus den
 Einwohnergemeinden Biel und Leubringen zusammen. *
-Art. 17
-
-2. Innerhalb der Konferenzen und ständigen Kommissionen der
+Art. 17 2. Innerhalb der Konferenzen und ständigen Kommissionen der
 EDK/SR+TI
 1
 Die Mitglieder der FRAKO vertreten den Kanton innerhalb der Konferenzen
@@ -246,10 +229,10 @@ und ständigen Kommissionen der Interkantonalen Erziehungsdirektorenkonferenz de
 
 Sie nehmen im Hinblick auf die Vor- und Nachbereitung der Sitzungen der
 Konferenzen und ständigen Kommissionen regelmässig Rücksprache mit den
-Delegationen des BJR und des RFB.
+Delegationen des BJR und des RFB. *
 
-1)
-2)
+5)
+6)
 
 BSG 102.1
 BSG 102.1
@@ -258,21 +241,17 @@ BSG 102.1
 
 6
 
-Art. 18
-
-3. Innerhalb der nicht ständigen Kommissionen und der interkantonalen Arbeitsgruppen der EDK/SR+TI
+Art. 18 3. Innerhalb der nicht ständigen Kommissionen und der interkantonalen Arbeitsgruppen der EDK/SR+TI
 1
 Die durch den BJR und den RFB bezeichneten Delegationen oder einzelne
-Mitglieder dieser Delegationen bilden zusammen mit den Mitgliedern der FRAKO die Delegation des französischsprachigen Kantonsteils in den nicht ständigen Kommissionen sowie in den interkantonalen Arbeitsgruppen der
-EDK/SR+TI.
+Mitglieder dieser Delegationen bilden zusammen mit den Mitgliedern der FRAKO die Delegation des französischsprachigen Kantonsteils in den nicht ständigen Kommissionen sowie in den interkantonalen Arbeitsgruppen der EDK/
+SR+TI. *
 
 8 Politische Mitwirkung
-Art. 19
-
-Gegenstände gemäss Artikel 31 Absatz 1 Buchstaben g und h
+Art. 19 Gegenstände gemäss Artikel 31 Absatz 1 Buchstaben g und h
 SStG *
 1
-Die in Artikel 31 Absatz 1 Buchstabe g SStG 1) vorgesehene politische Mitwirkung betrifft folgende Geschäfte aus den Direktionen und der Staatskanzlei: *
+Die in Artikel 31 Absatz 1 Buchstabe g SStG 7) vorgesehene politische Mitwirkung betrifft folgende Geschäfte aus den Direktionen und der Staatskanzlei: *
 a
 
 Entscheidungen, die den Berner Jura besonders betreffen und die für ihn
@@ -285,34 +264,25 @@ Entscheidungen im Zusammenhang mit den gemeinsamen Institutionen
 gemäss Artikel 27 und 28 SStG.
 2
 Die in Artikel 31 Absatz 1 Buchstabe h SStG vorgesehene politische Mitwirkung betrifft die Ernennungsverfügungen für folgende Funktionen: *
-a*
-b*
-
-c*
-d*
-e*
-f*
-
-1)
-
-französischsprachige Vizestaatsschreiberin oder französischsprachiger
+a * französischsprachige Vizestaatsschreiberin oder französischsprachiger
 Vizestaatsschreiber,
-französischsprachige Generalsekretärin oder französischsprachiger Generalsekretär sowie französischsprachige stellvertretende Generalsekretärin oder französischsprachiger stellvertretender Generalsekretär der Bildungs- und Kulturdirektion,
-Grundbuchverwalterin oder Grundbuchverwalter der Verwaltungsregion
+b * französischsprachige Generalsekretärin oder französischsprachiger Generalsekretär sowie französischsprachige stellvertretende Generalsekretärin oder französischsprachiger stellvertretender Generalsekretär der Bildungs- und Kulturdirektion,
+c * Grundbuchverwalterin oder Grundbuchverwalter der Verwaltungsregion
 Berner Jura,
-…
-Vorsteherin oder Vorsteher sowie stellvertretende Vorsteherin oder stellvertretender Vorsteher des regionalen Betreibungs- und Konkursamts
+d* …
+e * Vorsteherin oder Vorsteher sowie stellvertretende Vorsteherin oder stellvertretender Vorsteher des regionalen Betreibungs- und Konkursamts
 Berner Jura,
-…
+f* …
+
+7)
 
 BSG 102.1
 
 7
-g*
 
 102.111
 
-Oberingenieurin oder Oberingenieur der Dienststelle Berner Jura des
+g * Oberingenieurin oder Oberingenieur der Dienststelle Berner Jura des
 Oberingenieurkreises III,
 g1 * Chefin oder Chef der Regionalpolizei Seeland-Berner Jura,
 h * Chefin oder Chef der stationierten und der mobilen Polizei des Berner Juras,
@@ -322,6 +292,8 @@ k * Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
 Berner Jura (KESB Berner Jura),
 l * Leiterin oder Leiter der Geschäftsstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
 l1 * stellvertretende Kreiskommandantin oder stellvertretender Kreiskommandant des Kantons Bern,
+l2 * Leiterin oder Leiter des Verkehrsprüfzentrums Seeland/Berner Jura des
+Strassenverkehrs- und Schifffahrtsamts (SVSA),
 m * Beauftragte oder Beauftragter für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur (AK) sowie Kulturbeauftragte
 oder Kulturbeauftragter des BJR,
 n * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
@@ -332,8 +304,7 @@ q * Schulinspektorinnen und Schulinspektoren des regionalen Schulinspektorats We
 r * Regionalleiterin oder Regionalleiter sowie stellvertretende Regionalleiterin
 oder stellvertretender Regionalleiter des Berufsberatungs- und Informationszentrums der Region Französischsprachiger Kantonsteil (BIZ der Region Französischsprachiger Kantonsteil),
 s * stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Berner Jura,
-t * Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
-Pfarrkreis Jura-Bienne,
+t* …
 u * stellvertretende Vorsteherin oder stellvertretender Vorsteher des Amts für
 Kommunikation (KomBE), die oder der für die Kommunikation auf Französisch zuständig ist,
 v * Leiterin oder Leiter der Waldabteilung Berner Jura.
@@ -342,24 +313,18 @@ v * Leiterin oder Leiter der Waldabteilung Berner Jura.
 
 8
 
-Art. 20
-Gegenstände gemäss Artikel 6 Absatz 1 RFB VV *
+Art. 20 Gegenstände gemäss Artikel 46 Absatz 1 SStG *
 1
-Die in Artikel 6 Absatz 1 RFB VV vorgesehene politische Mitwirkung betrifft
-folgende Geschäfte aus den Direktionen und der Staatskanzlei: *
-a*
-
-Entscheidungen, welche die französischsprachige Bevölkerung des zweisprachigen Amtsbezirks Biel besonders betreffen und die für sie von allgemeiner Tragweite sind oder denen grosse politische Bedeutung zukommt;
+Die in Artikel 46 Absatz 1 SStG vorgesehene politische Mitwirkung betrifft folgende Geschäfte aus den Direktionen und der Staatskanzlei: *
+a * Entscheidungen, welche die französischsprachige Bevölkerung des Verwaltungskreises Biel/Bienne besonders betreffen und die für sie von allgemeiner Tragweite sind oder denen grosse politische Bedeutung zukommt;
 b
 Entscheidungen, die das französischsprachige Personal der Kantonsverwaltung besonders und insgesamt betreffen.
 2
-Die in Artikel 6 Absatz 1 Buchstabe b RFB VV vorgesehene politische Mitwirkung betrifft die Staatsbeitragsgesuche für kulturelle Tätigkeiten aus dem Verwaltungskreis Biel/Bienne. *
+Die in Artikel 46 Absatz 1 Buchstabe b SStG vorgesehene politische Mitwirkung betrifft die Staatsbeitragsgesuche für kulturelle Tätigkeiten aus dem Verwaltungskreis Biel/Bienne. *
 3
 
-Die in Artikel 6 Absatz 1 Buchstabe d RFB VV vorgesehene politische Mitwirkung betrifft die Ernennungsverfügungen für folgende Funktionen: *
-a*
-
-französischsprachige Vizestaatsschreiberin oder französischsprachiger
+Die in Artikel 46 Absatz 1 Buchstabe d SStG vorgesehene politische Mitwirkung betrifft die Ernennungsverfügungen für folgende Funktionen: *
+a * französischsprachige Vizestaatsschreiberin oder französischsprachiger
 Vizestaatsschreiber,
 b * französischsprachige Generalsekretärin oder französischsprachiger Generalsekretär sowie französischsprachige stellvertretende Generalsekretärin oder französischsprachiger stellvertretender Generalsekretär der Bildungs- und Kulturdirektion,
 c * Grundbuchverwalterin oder Grundbuchverwalter des Grundbuchkreises II,
@@ -373,14 +338,18 @@ h * Präsidentin oder Präsident der Kindes- und Erwachsenenschutzbehörde
 Biel/Bienne (KESB Biel/Bienne),
 i * Leiterin oder Leiter der Geschäftsstelle Berner Jura des Amts für Bevölkerungsschutz, Sport und Militär (BSM),
 i1 * stellvertretende Kreiskommandantin oder stellvertretender Kreiskommandant des Kantons Bern,
+i2 * Leiterin oder Leiter des Verkehrsprüfzentrums Seeland/Berner Jura des
+Strassenverkehrs- und Schifffahrtsamts (SVSA),
 k * Beauftragte oder Beauftragter für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur (AK) sowie Kulturbeauftragte
 oder Kulturbeauftragter des BJR,
-l * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
 
 9
 
 102.111
 
+l*
+
+Leiterin oder Leiter der französischsprachigen Abteilung des Amts für Kindergarten, Volksschule und Beratung (AKVB),
 m * Leiterin oder Leiter der französischsprachigen Abteilung des Mittelschulund Berufsbildungsamts (MBA),
 n * Leiterin oder Leiter der französischsprachigen Abteilung des Amts für
 Hochschulen (AH),
@@ -388,15 +357,15 @@ o * Schulinspektorinnen und Schulinspektoren des regionalen Schulinspektorats We
 p * Regionalleiterin oder Regionalleiter sowie stellvertretende Regionalleiterin
 oder stellvertretender Regionalleiter des Berufsberatungs- und Informationszentrums der Region Französischsprachiger Kantonsteil (BIZ der Region Französischsprachiger Kantonsteil),
 q * stellvertretende Regierungsstatthalterin oder stellvertretender Regierungsstatthalter des Verwaltungskreises Biel/Bienne, sofern die Regierungsstatthalterin oder der Regierungsstatthalter deutschsprachig ist,
-r * Regionalpfarrerin oder Regionalpfarrer für den evangelisch-reformierten
-Pfarrkreis Jura-Bienne,
+r* …
 s * Chefin oder Chef der Regionalpolizei Seeland-Berner Jura,
 t * stellvertretende Vorsteherin oder stellvertretender Vorsteher des Amts für
 Kommunikation (KomBE), die oder der für die Kommunikation auf Französisch zuständig ist.
-Art. 21
-Verfahren
+4
+Die in Artikel 46 Absatz 1 Buchstabe f SStG vorgesehene politische Mitwirkung umfasst auch die Entgegennahme und Prüfung von Gesuchen um finanzielle Unterstützung, die Gesuchstellerinnen und Gesuchsteller aus dem Verwaltungskreis Biel/Bienne an den RFB richten. *
+Art. 21 Verfahren
 1
-Die Direktionen und die Staatskanzlei hören den BJR und den RFB zu Geschäften an, die die politische Mitwirkung betreffen, und zwar
+Die Direktionen und die Staatskanzlei hören den BJR und den RFB zu Geschäften an, welche die politische Mitwirkung betreffen, und zwar *
 a
 
 bei Vernehmlassungsverfahren gleichzeitig mit den Behörden, Organisationen und interessierten Kreisen und
@@ -407,95 +376,95 @@ zum Beschluss vorgelegt wird.
 Betrifft das Geschäft einen Ernennungsbeschluss im Zusammenhang mit einer Funktion gemäss Artikel 19 Absatz 2 oder Artikel 20 Absatz 3, üben der
 BJR und der RFB ihre politischen Mitwirkungsrechte wie folgt aus: *
 a
-b
 
 über die Teilnahme je eines Mitglieds an den Vorstellungsgesprächen
 oder
-mit einer Stellungnahme zum Ernennungsantrag bevor dieser der zuständigen Behörde zum Entscheid vorgelegt wird, wobei der Persönlichkeitsschutz der Kandidatinnen und Kandidaten zu gewährleisten ist.
 
 102.111
 
 10
 
-2
+b
 
-Beruht das Geschäft auf einer parlamentarischen Initiative, schickt die zuständige Kommission ihren Entwurf während des in Artikel 70 Absatz 3 der Geschäftsordnung des Grossen Rates vom 4. Juni 2013 (GO) 1) vorgesehenen
+mit einer Stellungnahme zum Ernennungsantrag bevor dieser der zuständigen Behörde zum Entscheid vorgelegt wird, wobei der Persönlichkeitsschutz der Kandidatinnen und Kandidaten zu gewährleisten ist.
+2
+Beruht das Geschäft auf einer parlamentarischen Initiative, schickt die zuständige Kommission ihren Entwurf während des in Artikel 70 Absatz 3 der Geschäftsordnung des Grossen Rates vom 4. Juni 2013 (GO) 8) vorgesehenen
 Vernehmlassungsverfahrens an den BJR sowie an den RFB. *
 3
 
 Der BJR und der RFB verfügen über dieselbe Beantwortungsfrist wie die
 anderen Vernehmlassungsteilnehmerinnen und Vernehmlassungsteilnehmer.
 Findet kein Vernehmlassungsverfahren statt, steht ihnen, ausser in dringlichen
-Fällen, eine Beantwortungsfrist von mindestens drei Wochen zu.
+Fällen, eine Beantwortungsfrist von mindestens drei Wochen zu. *
 
 9 Übergangs- und Schlussbestimmungen
-Art. 22
-Übergangsbestimmungen
+Art. 22 Übergangsbestimmungen
 1
-Artikel 15 und 19 SStG2) gelten nicht für Beitragsgesuche, die vor der vollständigen Einsetzung des Bernjurassischen Rats eingereicht worden sind.
+Artikel 15 und 19 SStG9) gelten nicht für Beitragsgesuche, die vor der vollständigen Einsetzung des Bernjurassischen Rats eingereicht worden sind.
 2
 
 Die Finanzrahmen, die dem BJR für das Jahr 2006 zur Verfügung stehen (Art.
 17 und 20 SStG), werden um den Betrag der Beiträge reduziert, die vor der
 vollständigen Einsetzung des BJR bewilligt worden sind.
-Art. 23
-Änderung von Erlassen
+Art. 23 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
 3.
 4.
-5.
-6.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
 8)
 
-Verordnung vom 10. Dezember 1980 über die politischen Rechte (VPR) 3):
-Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA) 4):
+Verordnung vom 10. Dezember 1980 über die politischen Rechte
+(VPR)10):
+Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Staatskanzlei (Organisationsverordnung STA, OrV STA)11):
 Verordnung vom 27. November 1995 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
-ERZ)5):
+ERZ)12):
 Verordnung vom 7. Oktober 1998 über die kulturellen Kommissionen
-(VKK)6):
-Sportfondsverordnung vom 29. Oktober 20037):
-Lotterieverordnung (LV) vom 20. Oktober 20048):
+(VKK)13):
 
 BSG 151.211
 BSG 102.1
 Aufgehoben durch V vom 4. 9. 2013 über die politischen Rechte, BSG 141.112
+11)
 BSG 152.211
+12)
 BSG 152.221.181
+13)
 Aufgehoben, jetzt Kantonale Kulturförderungsverordnung vom 13. 11. 2013; BSG 423.411.1
-Aufgehoben durch Sportfondsverordnung vom 24. 3. 2010; BSG 437.63
-BSG 935.520
+9)
+
+10)
 
 11
+5.
+6.
 
 102.111
+Sportfondsverordnung vom 29. Oktober 200314):
+Lotterieverordnung (LV) vom 20. Oktober 200415):
 
-Art. 24
-Aufhebung eines Erlasses
+Art. 24 Aufhebung eines Erlasses
 1
 Die Verordnung vom 25. Mai 1994 über die Verstärkung der politischen Mitwirkung des Berner Juras und der französischsprachigen Bevölkerung des
 Amtsbezirks Biel (Verordnung über die politische Mitwirkung, MBJV) (BSG
 104.111) wird aufgehoben.
-Art. 25
-Inkrafttreten
+Art. 25 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Bern, 2. November 2005
 
+14)
+15)
+
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
+
+Aufgehoben durch Sportfondsverordnung vom 24. 3. 2010; BSG 437.63
+BSG 935.520
 
 102.111
 
@@ -976,6 +945,36 @@ Beschluss
 07.04.2021
 07.04.2021
 07.04.2021
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 14
 Inkrafttreten
@@ -994,6 +993,36 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Element
 Art. 10 Abs. 1
@@ -1011,6 +1040,36 @@ Art. 20 Abs. 3, b
 Art. 20 Abs. 3, l
 Art. 20 Abs. 3, m
 Art. 20 Abs. 3, t
+Erlasstitel
+Ingress
+Art. 3 Abs. 1
+Titel 2
+Art. 4 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 5a
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Art. 9 Abs. 1a
+Art. 9 Abs. 2
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 2
+Art. 18 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2, l2
 
 Änderung
 geändert
@@ -1028,6 +1087,36 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 21-033
@@ -1045,37 +1134,362 @@ BAG-Fundstelle
 21-033
 21-033
 21-033
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
 
 15
+Beschluss
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 102.111
+Inkrafttreten
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+
+Element
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, t
+Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
+Art. 20 Abs. 2
+Art. 20 Abs. 3
+Art. 20 Abs. 3, i2
+Art. 20 Abs. 3, k
+Art. 20 Abs. 3, r
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Art. 21 Abs. 1a
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+
+Änderung
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+22-010
+
+102.111
+
+16
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 3 Abs. 1
+Titel 2
+Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 2
+Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 5 Abs. 3
+Art. 5a
 Titel 3
 Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 7
+Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 2
+Art. 7 Abs. 3
 Art. 8 Abs. 1
+Art. 8 Abs. 2
 Titel 4
 Art. 9
 Art. 9 Abs. 1
+Art. 9 Abs. 1
 Art. 9 Abs. 1a
+Art. 9 Abs. 1a
+Art. 9 Abs. 2
+Art. 10
+Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 2
 Titel 5
 Art. 12
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+
+Beschluss
+02.11.2005
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+21.06.2017
+21.06.2017
+02.02.2022
+21.06.2017
+02.02.2022
+02.02.2022
+02.12.2020
+02.12.2020
+02.12.2020
+02.02.2022
+07.04.2021
+02.02.2022
+07.04.2021
+02.02.2022
+02.02.2022
+07.04.2021
+02.02.2022
+07.11.2012
+07.11.2012
+21.12.2016
+02.02.2022
+21.12.2016
+02.02.2022
+02.02.2022
+02.02.2022
+07.04.2021
+02.02.2022
+07.04.2021
+02.02.2022
+02.02.2022
+02.02.2022
+07.11.2012
+07.11.2012
+02.02.2022
+02.02.2022
+02.02.2022
+
+Inkrafttreten
+01.01.2006
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.08.2017
+01.08.2017
+01.03.2022
+01.08.2017
+01.03.2022
+01.03.2022
+01.01.2021
+01.01.2021
+01.01.2021
+01.03.2022
+01.07.2021
+01.03.2022
+01.07.2021
+01.03.2022
+01.03.2022
+01.07.2021
+01.03.2022
+01.01.2013
+01.01.2013
+01.01.2017
+01.03.2022
+01.01.2017
+01.03.2022
+01.03.2022
+01.03.2022
+01.07.2021
+01.03.2022
+01.07.2021
+01.03.2022
+01.03.2022
+01.03.2022
+01.01.2013
+01.01.2013
+01.03.2022
+01.03.2022
+01.03.2022
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+05-130
+22-010
+22-010
+22-010
+22-010
+22-010
+17-031
+17-031
+22-010
+17-031
+22-010
+22-010
+20-133
+20-133
+20-133
+22-010
+21-033
+22-010
+21-033
+22-010
+22-010
+21-033
+22-010
+12-105
+12-105
+17-002
+22-010
+17-002
+22-010
+22-010
+22-010
+21-033
+22-010
+21-033
+22-010
+22-010
+22-010
+12-105
+12-105
+22-010
+22-010
+22-010
+
+17
+Element
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 2
+Art. 16 Abs. 1
 Art. 16 Abs. 2
+Art. 17 Abs. 2
+Art. 18 Abs. 1
 Art. 19
 Art. 19
+Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 1
 Art. 19 Abs. 2
@@ -1094,34 +1508,38 @@ Art. 19 Abs. 2, f
 Art. 19 Abs. 2, g
 Art. 19 Abs. 2, g1
 Art. 19 Abs. 2, h
+Art. 19 Abs. 2, i
+Art. 19 Abs. 2, k
+Art. 19 Abs. 2, l
+Art. 19 Abs. 2, l
+Art. 19 Abs. 2, l1
+Art. 19 Abs. 2, l2
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, m
+Art. 19 Abs. 2, n
+Art. 19 Abs. 2, n
+Art. 19 Abs. 2, o
+Art. 19 Abs. 2, o
+Art. 19 Abs. 2, p
+Art. 19 Abs. 2, q
 
+102.111
 Beschluss
-02.11.2005
-21.06.2017
-21.06.2017
-21.06.2017
-02.12.2020
-02.12.2020
-02.12.2020
-07.04.2021
-07.04.2021
-07.04.2021
-07.11.2012
-07.11.2012
-21.12.2016
-21.12.2016
-07.04.2021
-07.04.2021
-07.11.2012
-07.11.2012
 07.11.2012
 27.11.2019
+02.02.2022
 07.04.2021
+02.02.2022
 21.06.2017
+02.02.2022
+02.02.2022
 21.12.2016
 07.04.2021
 21.12.2016
 07.04.2021
+02.02.2022
 03.07.2013
 21.12.2016
 07.04.2021
@@ -1138,34 +1556,37 @@ Beschluss
 27.11.2019
 23.05.2018
 23.05.2018
+03.07.2013
+03.07.2013
+03.07.2013
+23.05.2018
+23.05.2018
+02.02.2022
+03.07.2013
+21.12.2016
+27.11.2019
+02.02.2022
+03.07.2013
+07.04.2021
+03.07.2013
+07.04.2021
+03.07.2013
+03.07.2013
 
 Inkrafttreten
-01.01.2006
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.01.2013
-01.01.2013
-01.01.2017
-01.01.2017
-01.07.2021
-01.07.2021
-01.01.2013
-01.01.2013
 01.01.2013
 01.04.2020
+01.03.2022
 01.07.2021
+01.03.2022
 01.08.2017
+01.03.2022
+01.03.2022
 01.01.2017
 01.07.2021
 01.01.2017
 01.07.2021
+01.03.2022
 01.09.2013
 01.01.2017
 01.07.2021
@@ -1182,32 +1603,35 @@ Inkrafttreten
 01.04.2020
 01.07.2018
 01.07.2018
+01.09.2013
+01.09.2013
+01.09.2013
+01.07.2018
+01.07.2018
+01.03.2022
+01.09.2013
+01.01.2017
+01.04.2020
+01.03.2022
+01.09.2013
+01.07.2021
+01.09.2013
+01.07.2021
+01.09.2013
+01.09.2013
 
 Änderung
-Erstfassung
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 geändert
 Titel geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1226,34 +1650,37 @@ aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
-05-130
-17-031
-17-031
-17-031
-20-133
-20-133
-20-133
-21-033
-21-033
-21-033
-12-105
-12-105
-17-002
-17-002
-21-033
-21-033
-12-105
-12-105
 12-105
 20-001
+22-010
 21-033
+22-010
 17-031
+22-010
+22-010
 17-002
 21-033
 17-002
 21-033
+22-010
 13-62
 17-002
 21-033
@@ -1270,36 +1697,44 @@ BAG-Fundstelle
 20-001
 18-043
 18-043
+13-62
+13-62
+13-62
+18-043
+18-043
+22-010
+13-62
+17-002
+20-001
+22-010
+13-62
+21-033
+13-62
+21-033
+13-62
+13-62
 
 102.111
 Element
-Art. 19 Abs. 2, i
-Art. 19 Abs. 2, k
-Art. 19 Abs. 2, l
-Art. 19 Abs. 2, l
-Art. 19 Abs. 2, l1
-Art. 19 Abs. 2, m
-Art. 19 Abs. 2, m
-Art. 19 Abs. 2, m
-Art. 19 Abs. 2, n
-Art. 19 Abs. 2, n
-Art. 19 Abs. 2, o
-Art. 19 Abs. 2, o
-Art. 19 Abs. 2, p
-Art. 19 Abs. 2, q
 Art. 19 Abs. 2, r
 Art. 19 Abs. 2, r
 Art. 19 Abs. 2, s
+Art. 19 Abs. 2, t
 Art. 19 Abs. 2, t
 Art. 19 Abs. 2, t
 Art. 19 Abs. 2, u
 Art. 19 Abs. 2, u
 Art. 19 Abs. 2, v
 Art. 20
+Art. 20
 Art. 20 Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 1, a
 Art. 20 Abs. 1, a
 Art. 20 Abs. 2
 Art. 20 Abs. 2
+Art. 20 Abs. 2
+Art. 20 Abs. 3
 Art. 20 Abs. 3
 Art. 20 Abs. 3
 Art. 20 Abs. 3, a
@@ -1314,42 +1749,42 @@ Art. 20 Abs. 3, h
 Art. 20 Abs. 3, i
 Art. 20 Abs. 3, i
 Art. 20 Abs. 3, i1
+Art. 20 Abs. 3, i2
+Art. 20 Abs. 3, k
 Art. 20 Abs. 3, k
 Art. 20 Abs. 3, k
 Art. 20 Abs. 3, k
 Art. 20 Abs. 3, l
+Art. 20 Abs. 3, l
+Art. 20 Abs. 3, m
+Art. 20 Abs. 3, m
+Art. 20 Abs. 3, n
+Art. 20 Abs. 3, o
+Art. 20 Abs. 3, p
 
-16
+18
 Beschluss
 03.07.2013
-03.07.2013
-03.07.2013
-23.05.2018
-23.05.2018
-03.07.2013
-21.12.2016
-27.11.2019
-03.07.2013
-07.04.2021
-03.07.2013
-07.04.2021
-03.07.2013
-03.07.2013
-03.07.2013
 23.05.2018
 03.07.2013
 03.07.2013
 23.05.2018
+02.02.2022
 23.05.2018
 07.04.2021
 23.05.2018
 21.06.2017
+02.02.2022
 21.06.2017
+02.02.2022
 07.04.2021
+02.02.2022
 07.11.2012
 21.06.2017
+02.02.2022
 21.12.2016
 21.06.2017
+02.02.2022
 27.11.2019
 27.11.2019
 07.04.2021
@@ -1362,41 +1797,41 @@ Beschluss
 03.07.2013
 23.05.2018
 23.05.2018
+02.02.2022
 03.07.2013
 21.12.2016
 27.11.2019
+02.02.2022
+03.07.2013
+07.04.2021
+03.07.2013
+07.04.2021
+03.07.2013
+03.07.2013
 03.07.2013
 
 Inkrafttreten
 01.09.2013
-01.09.2013
-01.09.2013
-01.07.2018
-01.07.2018
-01.09.2013
-01.01.2017
-01.04.2020
-01.09.2013
-01.07.2021
-01.09.2013
-01.07.2021
-01.09.2013
-01.09.2013
-01.09.2013
 01.07.2018
 01.09.2013
 01.09.2013
 01.07.2018
+01.03.2022
 01.07.2018
 01.07.2021
 01.07.2018
 01.08.2017
+01.03.2022
 01.08.2017
+01.03.2022
 01.07.2021
+01.03.2022
 01.01.2013
 01.08.2017
+01.03.2022
 01.01.2017
 01.08.2017
+01.03.2022
 01.04.2020
 01.04.2020
 01.07.2021
@@ -1409,34 +1844,30 @@ Inkrafttreten
 01.09.2013
 01.07.2018
 01.07.2018
+01.03.2022
 01.09.2013
 01.01.2017
 01.04.2020
+01.03.2022
+01.09.2013
+01.07.2021
+01.09.2013
+01.07.2021
+01.09.2013
+01.09.2013
 01.09.2013
 
 Änderung
 eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
-geändert
+aufgehoben
 eingefügt
 geändert
 eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
+Titel geändert
 Titel geändert
 geändert
 geändert
@@ -1448,6 +1879,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1457,40 +1892,40 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 BAG-Fundstelle
 13-62
-13-62
-13-62
-18-043
-18-043
-13-62
-17-002
-20-001
-13-62
-21-033
-13-62
-21-033
-13-62
-13-62
-13-62
 18-043
 13-62
 13-62
 18-043
+22-010
 18-043
 21-033
 18-043
 17-031
+22-010
 17-031
+22-010
 21-033
+22-010
 12-105
 17-031
+22-010
 17-002
 17-031
+22-010
 20-001
 20-001
 21-033
@@ -1503,94 +1938,102 @@ BAG-Fundstelle
 13-62
 18-043
 18-043
+22-010
 13-62
 17-002
 20-001
+22-010
+13-62
+21-033
+13-62
+21-033
+13-62
+13-62
 13-62
 
-17
+19
 Element
-Art. 20 Abs. 3, l
-Art. 20 Abs. 3, m
-Art. 20 Abs. 3, m
-Art. 20 Abs. 3, n
-Art. 20 Abs. 3, o
-Art. 20 Abs. 3, p
 Art. 20 Abs. 3, p
 Art. 20 Abs. 3, q
+Art. 20 Abs. 3, r
 Art. 20 Abs. 3, r
 Art. 20 Abs. 3, r
 Art. 20 Abs. 3, s
 Art. 20 Abs. 3, t
 Art. 20 Abs. 3, t
+Art. 20 Abs. 4
+Art. 21 Abs. 1
+Art. 21 Abs. 1a
 Art. 21 Abs. 1a
 Art. 21 Abs. 2
+Art. 21 Abs. 2
+Art. 21 Abs. 3
 
 102.111
 Beschluss
-07.04.2021
-03.07.2013
-07.04.2021
-03.07.2013
-03.07.2013
-03.07.2013
 23.05.2018
 03.07.2013
 03.07.2013
 23.05.2018
+02.02.2022
 23.05.2018
 23.05.2018
 07.04.2021
+02.02.2022
+02.02.2022
 23.05.2018
+02.02.2022
 23.05.2018
+02.02.2022
+02.02.2022
 
 Inkrafttreten
-01.07.2021
-01.09.2013
-01.07.2021
-01.09.2013
-01.09.2013
-01.09.2013
 01.07.2018
 01.09.2013
 01.09.2013
 01.07.2018
+01.03.2022
 01.07.2018
 01.07.2018
 01.07.2021
+01.03.2022
+01.03.2022
 01.07.2018
+01.03.2022
 01.07.2018
+01.03.2022
+01.03.2022
 
 Änderung
 geändert
 eingefügt
-geändert
-eingefügt
-eingefügt
 eingefügt
 geändert
-eingefügt
-eingefügt
-geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
-21-033
-13-62
-21-033
-13-62
-13-62
-13-62
 18-043
 13-62
 13-62
 18-043
+22-010
 18-043
 18-043
 21-033
+22-010
+22-010
 18-043
+22-010
 18-043
+22-010
+22-010
