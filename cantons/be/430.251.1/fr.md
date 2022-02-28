@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/202065/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/219201/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance de Direction
 sur le statut du corps enseignant (ODSE)
-du 15.06.2007 (état au 01.08.2020)
+du 15.06.2007 (état au 01.03.2022)
 
 La Direction de l'instruction publique du canton de Berne,
 vu l'article 27, alinéa 3 de la loi du 20 janvier 1993 sur le statut du corps enseignant (LSE)1), l'article 11a, l'article 18, alinéa 4, l'article 29, alinéa 5, l'article 39,
@@ -169,8 +169,8 @@ Résiliation
 1
 Au cours du premier mois, l'engagement d'intervenants ou d'intervenantes externes peut être résilié par l'intervenant ou l'intervenante externe ou la direction
 d'école du jour au lendemain. A partir du deuxième mois, le délai de préavis est
-de sept jours. A partir du sixième mois, l'engagement peut être résilié pour la fin
-d'un mois avec un préavis d'un mois.
+de sept jours. A partir du sixième mois, l'engagement peut être résilié pour la
+fin d'un mois avec un préavis d'un mois.
 
 1.2b Engagement d'auxiliaires de classe *
 Art. 9f *
@@ -347,11 +347,8 @@ Art. 14
 1
 La collectivité ou l'institution responsable de l'école réglemente et prend à sa
 charge *
-a*
-b*
-
-les frais qui ne sont pas cités à l'article 11;
-les indemnités éventuellement versées pour des prestations fournies en
+a * les frais qui ne sont pas cités à l'article 11;
+b * les indemnités éventuellement versées pour des prestations fournies en
 dehors du mandat du corps enseignant et du temps de travail annuel.
 
 3 Temps de travail et degré d'occupation
@@ -760,6 +757,7 @@ Décision
 03.07.2020
 03.07.2020
 03.07.2020
+30.05.2022
 
 430.251.1
 Entrée en vigueur
@@ -793,6 +791,7 @@ Entrée en vigueur
 01.08.2020
 01.08.2020
 01.08.2020
+01.03.2022
 
 Elément
 
@@ -830,6 +829,7 @@ Art. 9l al. 1
 Art. 10a al. 3
 Art. 11 al. 5
 Annexe 1
+Annexe 1
 
 introduit
 introduit
@@ -860,6 +860,7 @@ modifié
 modifié
 modifié
 modifié
+Contenu modifié
 Contenu modifié
 
 14-46
@@ -892,6 +893,7 @@ Contenu modifié
 20-067
 20-067
 20-067
+22-046
 
 430.251.1
 
@@ -1155,6 +1157,7 @@ Art. A1-1
 Art. A1-1 al. 1
 Annexe 1
 Annexe 1
+Annexe 1
 
 28.04.2014
 03.07.2020
@@ -1186,6 +1189,7 @@ Annexe 1
 02.05.2018
 02.05.2018
 03.07.2020
+30.05.2022
 
 Entrée en vigueur
 01.08.2015
@@ -1218,6 +1222,7 @@ Entrée en vigueur
 01.08.2018
 01.08.2018
 01.08.2020
+01.03.2022
 
 Modification
 
@@ -1253,6 +1258,7 @@ modifié
 abrogé
 introduit
 Contenu modifié
+Contenu modifié
 
 14-46
 20-067
@@ -1284,49 +1290,11 @@ Contenu modifié
 18-038
 18-038
 20-067
-
-Remplacements: tarif A2)
-
-71
-
-79
-
-86
-
-64
-
-115
-
-99
-
-106
+22-046
 
 120
 
 106
-
-Ecoles
-
-Ecole enfantine, cycle élémentaire, Basisstufe, degré primaire
-
-Degré secondaire I,
-classe spéciale, enseignement spécialisé (soutien pédagogique ambulatoire, logopédie, psychomotricité), école spécialisée
-
-Année scolaire de
-préparation professionnelle, préapprentissage
-
-Ateliers, école de métiers (enseignement
-pratique)6)
-
-Gymnase, enseignement de maturité professionnelle, école de
-culture générale
-
-Ecole professionnelle
-(enseign. CT 13)
-
-Ecole supérieure de
-commerce, école professionnelle commerciale (EDC, langues,
-sciences expérimentales, histoire)
 
 Ecole supérieure,
 EPG
@@ -1342,17 +1310,57 @@ formation continue
 
 80
 
+99
+
+106
+
 92
+
+115
 
 51
 
+64
+
+Ecole supérieure de
+commerce, école professionnelle commerciale (EDC, langues,
+sciences expérimentales, histoire)
+
+Gymnase, enseignement de maturité professionnelle, école de
+culture générale
+Ecole professionnelle
+(enseign. CT 13)
+
 69
+
+86
 
 64
 
+79
+
+Degré secondaire I,
+classe spéciale,
+école spécialisée
+cantonale
+Année scolaire de
+préparation professionnelle, préapprentissage
+Ateliers, école de métiers (enseignement
+pratique)6)
+
 57
 
+71
+
+Ecole enfantine, cycle élémentaire, Basisstufe, degré primaire
+Degré secondaire I,
+classe spéciale, enseignement spécialisé (soutien pédagogique ambulatoire, logopédie, psychomotricité), école spécialisée cantonale
+
 Remplacements: tarif B3)
+
+Remplacements: tarif A2)
+
+Ecoles
 
 85
 
@@ -1370,10 +1378,9 @@ Remplacements: tarif B3)
 
 64
 
-57
-
 Intervenant-es externes4):
 tarif minimal
+57
 
 167
 
@@ -1391,10 +1398,12 @@ tarif minimal
 
 125
 
-111
-
 Intervenant-es externes4):
 tarif maximal 5)
+111
+
+30
+
 30
 
 Auxiliaires de
@@ -1405,7 +1414,7 @@ classe 6)
 
 Annexe 1 aux articles 5, alinéa 1, 9d, alinéa 1 et 9i
 
-(état au 01.08.2020)
+(état au 01.03.2022)
 
 Tarif des leçons ponctuelles
 
