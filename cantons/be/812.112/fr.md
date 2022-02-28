@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211470/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les soins hospitaliers (OSH)
-du 23.10.2013 (état au 01.01.2022)
+du 23.10.2013 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4 et 5, l’article 39, alinéa 2, l’article 51a, alinéa 4, l’article 54, alinéa 3, l’article 55, alinéa 2, l’article 55a, alinéa 4, l’article 72, alinéa 2, les articles 75 et 89, l’article 100, alinéa 6, l’article 103, alinéa 3, l’article 105, alinéa
@@ -34,9 +34,7 @@ Le Conseil-exécutif nomme le président ou la présidente de chaque commission,
 l'intégration nomme les autres membres. *
 1a
 
-Le Conseil du Jura bernois et le Conseil des affaires francophones du district
-bilingue de Bienne sont consultés préalablement sur les candidatures issues
-du Jura bernois ou de l'arrondissement administratif de Biel/Bienne. *
+Le Conseil du Jura bernois et le Conseil des affaires francophones de l'arrondissement de Biel/Bienne sont consultés préalablement sur les candidatures issues du Jura bernois ou de l'arrondissement administratif de Biel/Bienne. *
 2
 
 Le mandat est de quatre ans. Il peut être reconduit.
@@ -2370,6 +2368,8 @@ Décision
 17.11.2021
 17.11.2021
 17.11.2021
+02.02.2022
+02.02.2022
 
 812.112
 Entrée en vigueur
@@ -2394,6 +2394,8 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2022
+01.03.2022
 
 Elément
 
@@ -2422,6 +2424,8 @@ Annexe 3
 Annexe 4
 Annexe 5
 Annexe 6
+Art. 1 al. 1
+Art. 1 al. 1a
 
 modifié
 titre modifié
@@ -2444,6 +2448,8 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
+modifié
 
 21-107
 21-107
@@ -2466,6 +2472,8 @@ abrogé
 21-107
 21-107
 21-107
+22-010
+22-010
 
 812.112
 
@@ -2479,6 +2487,8 @@ Décision
 Texte législatif
 Préambule
 Art. 1 al. 1
+Art. 1 al. 1
+Art. 1 al. 1a
 Art. 1 al. 1a
 Art. 2 al. 1
 Art. 3 al. 2
@@ -2515,13 +2525,13 @@ Art. 15 al. 9
 Art. 15a
 Art. 15a
 Art. 15a al. 1
-Art. 15a al. 1, a
-Art. 15a al. 1, a
 
 23.10.2013
 17.11.2021
 18.11.2020
+02.02.2022
 23.05.2018
+02.02.2022
 30.06.2021
 18.11.2020
 18.11.2020
@@ -2557,14 +2567,14 @@ Art. 15a al. 1, a
 16.09.2015
 18.11.2020
 18.11.2020
-18.11.2020
-30.06.2021
 
 Entrée en vigueur
 01.01.2014
 01.01.2022
 01.01.2021
+01.03.2022
 01.07.2018
+01.03.2022
 01.08.2021
 01.01.2021
 01.01.2021
@@ -2600,8 +2610,6 @@ Entrée en vigueur
 01.12.2015
 01.01.2021
 01.01.2021
-01.01.2021
-01.08.2021
 
 Modification
 
@@ -2610,7 +2618,9 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 titre modifié
@@ -2645,14 +2655,14 @@ introduit
 introduit
 introduit
 titre modifié
-modifié
-introduit
 modifié
 
 13-91
 21-107
 20-126
+22-010
 18-043
+22-010
 21-057
 20-126
 20-126
@@ -2688,8 +2698,6 @@ modifié
 15-69
 20-126
 20-126
-20-126
-21-057
 
 31
 
@@ -2699,6 +2707,8 @@ Elément
 
 Décision
 
+Art. 15a al. 1, a
+Art. 15a al. 1, a
 Art. 15a al. 1, b
 Art. 15a al. 1, b
 Art. 15a al. 2
@@ -2741,9 +2751,9 @@ Art. 18a
 Art. 18a al. 1
 Art. 18a al. 1, a
 Art. 18a al. 1, b
-Art. 18a al. 1, c
-Art. 18a al. 2
 
+18.11.2020
+30.06.2021
 18.11.2020
 30.06.2021
 18.11.2020
@@ -2786,10 +2796,10 @@ Art. 18a al. 2
 17.11.2021
 17.11.2021
 17.11.2021
-17.11.2021
-17.11.2021
 
 Entrée en vigueur
+01.01.2021
+01.08.2021
 01.01.2021
 01.08.2021
 01.01.2021
@@ -2832,8 +2842,6 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
 
 Modification
 
@@ -2841,6 +2849,8 @@ Référence ROB
 
 introduit
 modifié
+introduit
+modifié
 modifié
 introduit
 introduit
@@ -2881,9 +2891,9 @@ titre modifié
 modifié
 introduit
 introduit
-introduit
-abrogé
 
+20-126
+21-057
 20-126
 21-057
 20-126
@@ -2926,8 +2936,6 @@ abrogé
 21-107
 21-107
 21-107
-21-107
-21-107
 
 812.112
 
@@ -2937,6 +2945,8 @@ Elément
 
 Décision
 
+Art. 18a al. 1, c
+Art. 18a al. 2
 Art. 18a al. 3
 Art. 18a al. 4
 Art. 18a al. 4
@@ -2979,9 +2989,9 @@ Art. 20d
 Art. 20d
 Art. 20e
 Art. 20e
-Art. 20f
-Art. 20f
 
+17.11.2021
+17.11.2021
 17.11.2021
 18.11.2020
 17.11.2021
@@ -3024,10 +3034,10 @@ Art. 20f
 17.11.2021
 09.11.2016
 17.11.2021
-09.11.2016
-17.11.2021
 
 Entrée en vigueur
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2021
 01.01.2022
@@ -3070,13 +3080,13 @@ Entrée en vigueur
 01.01.2022
 01.01.2017
 01.01.2022
-01.01.2017
-01.01.2022
 
 Modification
 
 Référence ROB
 
+introduit
+abrogé
 abrogé
 modifié
 abrogé
@@ -3113,8 +3123,6 @@ introduit
 introduit
 introduit
 introduit
-introduit
-abrogé
 introduit
 abrogé
 introduit
@@ -3122,6 +3130,8 @@ abrogé
 introduit
 abrogé
 
+21-107
+21-107
 21-107
 20-126
 21-107
@@ -3164,8 +3174,6 @@ abrogé
 21-107
 16-077
 21-107
-16-077
-21-107
 
 33
 
@@ -3175,6 +3183,8 @@ Elément
 
 Décision
 
+Art. 20f
+Art. 20f
 Art. 20g
 Art. 20g
 Titre 3.6.3
@@ -3217,9 +3227,9 @@ Art. 31 al. 1
 Art. 31 al. 2, b
 Titre 5.2
 Art. 32
-Art. 32 al. 1
-Art. 33 al. 3
 
+09.11.2016
+17.11.2021
 09.11.2016
 17.11.2021
 09.11.2016
@@ -3262,10 +3272,10 @@ Art. 33 al. 3
 16.09.2015
 17.11.2021
 17.11.2021
-17.11.2021
-17.11.2021
 
 Entrée en vigueur
+01.01.2017
+01.01.2022
 01.01.2017
 01.01.2022
 01.01.2017
@@ -3308,8 +3318,6 @@ Entrée en vigueur
 01.12.2015
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
 
 Modification
 
@@ -3321,6 +3329,8 @@ introduit
 abrogé
 introduit
 abrogé
+introduit
+abrogé
 modifié
 introduit
 titre modifié
@@ -3357,9 +3367,9 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
-modifié
 
+16-077
+21-107
 16-077
 21-107
 16-077
@@ -3402,8 +3412,6 @@ modifié
 15-69
 21-107
 21-107
-21-107
-21-107
 
 812.112
 
@@ -3413,6 +3421,8 @@ Elément
 
 Décision
 
+Art. 32 al. 1
+Art. 33 al. 3
 Art. 34 al. 2
 Art. 35 al. 3
 Art. 36 al. 1
@@ -3455,10 +3465,11 @@ Art. 50a
 Art. 53
 Annexe 1
 Annexe 1
-Annexe 1
 
 17.11.2021
 17.11.2021
+17.11.2021
+17.11.2021
 30.06.2021
 17.11.2021
 18.11.2020
@@ -3499,11 +3510,12 @@ Annexe 1
 26.10.2016
 16.09.2015
 09.11.2016
-17.11.2021
 
 Entrée en vigueur
 01.01.2022
 01.01.2022
+01.01.2022
+01.01.2022
 01.08.2021
 01.01.2022
 01.01.2021
@@ -3544,7 +3556,6 @@ Entrée en vigueur
 01.01.2017
 01.12.2015
 01.01.2017
-01.01.2022
 
 Modification
 
@@ -3553,6 +3564,8 @@ Référence ROB
 modifié
 modifié
 modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -3592,10 +3605,11 @@ introduit
 abrogé
 Contenu modifié
 Contenu modifié
-abrogé
 
 21-107
 21-107
+21-107
+21-107
 21-057
 21-107
 20-126
@@ -3636,7 +3650,6 @@ abrogé
 16-070
 15-69
 16-077
-21-107
 
 35
 
@@ -3646,11 +3659,14 @@ Elément
 
 Décision
 
+Annexe 1
 Annexe 2
 
+17.11.2021
 16.09.2015
 
 Entrée en vigueur
+01.01.2022
 01.12.2015
 
 Annexe 2
@@ -3720,6 +3736,7 @@ Modification
 
 Référence ROB
 
+abrogé
 Titre et contenu
 modifiés
 Contenu modifié
@@ -3743,6 +3760,7 @@ Contenu modifié
 Contenu modifié
 abrogé
 
+21-107
 15-69
 16-077
 21-107
