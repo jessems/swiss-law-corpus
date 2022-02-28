@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211673/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/215298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Jagdverordnung (JaV)
-vom 06.06.2016 (Fassung in Kraft getreten am 01.01.2022)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.03.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -356,29 +356,40 @@ Patentpreise
 Es gelten folgende Patentpreise:
 a) Grundpatent:
 1.
-obligatorische Grundtaxe: Fr. 200
+obligatorische Grundtaxe:
+Fr. 200
 2.
-obligatorische Grundtaxe ohne Waffe: Fr. 50
+obligatorische Grundtaxe ohne Waffe:
+Fr. 50
 b) Patent A (Gämse):
 1.
-Gämse: Fr. 150 bis 300 pro Tier
+Gämse:
+Fr. 150 bis 300 pro Tier
 c) Patent B (Reh):
 1.
-Reh von weniger als 13 kg: Fr. 80 pro Tier
+Reh von weniger als 13 kg:
+Fr. 80 pro Tier
 2.
-Reh von 13 kg oder mehr: Fr. 160 pro Tier
+Reh von 13 kg oder mehr:
+Fr. 160 pro Tier
 3.
 …
 4.
 …
-d) Patent C (Hirsch): Fr. 200 pro Tier
-e) Patent D (Wildschwein): Fr. 100
+d) Patent C (Hirsch):
+Fr. 200 pro Tier
+e) Patent D (Wildschwein):
+Fr. 100
 f)
-Patent E (Federwild): Fr. 100
-g) Patent F (Neuenburgersee): Fr. 150
-h) Patent G (Murtensee): Fr. 150
+Patent E (Federwild):
+Fr. 100
+g) Patent F (Neuenburgersee):
+Fr. 150
+h) Patent G (Murtensee):
+Fr. 150
 i)
-Patent H: unentgeltlich
+Patent H:
+unentgeltlich
 2
 Die Kategorien und Anzahl Tiere, die mit den Patenten A, B und C erlegt
 werden dürfen, werden in der jährlichen Verordnung über die Planung der
@@ -725,13 +736,13 @@ Fuchs und den Dachs.
 Art. 40
 Waffenproben
 1
-Jagdwaffen dürfen nur auf den von der eidgenössischen Schiessoffizierin
-oder vom eidgenössischen Schiessoffizier anerkannten Schiessplätzen und
-unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und der
-Grundeigentümerinnen und -eigentümer erprobt werden.
+Jagdwaffen dürfen nur auf den von der kantonalen Schiessanlagenexpertin
+oder vom kantonalen Schiessanlagenexperten anerkannten Schiessplätzen
+und unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und
+der Grundeigentümerinnen und -eigentümer erprobt werden.
 2
-Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der eidgenössischen Schiessoffizierin oder
-des eidgenössischen Schiessoffiziers ein.
+Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der kantonalen Schiessanlagenexpertin
+oder des kantonalen Schiessanlagenexperten ein.
 4.6
 
 Jagdhunde und Schweisshunde
@@ -2262,6 +2273,8 @@ Beschluss
 23.11.2021
 23.11.2021
 23.11.2021
+22.02.2022
+22.02.2022
 
 Berührtes Element
 Art. 67 Abs. 3
@@ -2300,6 +2313,8 @@ Art. 57 Abs. 2
 Art. 85 Abs. 2
 Art. 86 Abs. 1
 Art. 87
+Art. 40 Abs. 1
+Art. 40 Abs. 2
 
 Änderungstyp
 aufgehoben
@@ -2338,6 +2353,8 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 Inkrafttreten
 01.07.2021
@@ -2376,6 +2393,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2022
+01.03.2022
 
 Quelle (ASF seit 2002)
 2021_059
@@ -2414,6 +2433,8 @@ Quelle (ASF seit 2002)
 2021_148
 2021_148
 2021_148
+2022_021
+2022_021
 
 Inkrafttreten
 01.07.2016
@@ -2423,8 +2444,6 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
-01.09.2020
-01.09.2020
 
 Quelle (ASF seit 2002)
 2016_085
@@ -2434,8 +2453,6 @@ Quelle (ASF seit 2002)
 2021_059
 2021_059
 2021_059
-2020_092
-2020_092
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -2446,8 +2463,6 @@ Art. 3 Abs. 1
 Art. 10 Abs. 7
 Art. 12 Abs. 2
 Art. 12 Abs. 9
-Art. 13 Abs. 2, j)
-Art. 13 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -2457,8 +2472,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 Beschluss
 06.06.2016
@@ -2468,8 +2481,6 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
-17.08.2020
-17.08.2020
 
 39
 
@@ -2477,6 +2488,8 @@ Beschluss
 
 Jagdverordnung
 Berührtes Element
+Art. 13 Abs. 2, j)
+Art. 13 Abs. 3
 Abschnitt 3.6
 Abschnitt 3.6
 Art. 15
@@ -2527,10 +2540,10 @@ Art. 35 Abs. 4
 Art. 36 Abs. 4
 Art. 39 Abs. 1, b)
 Art. 39 Abs. 1, c)
-Art. 40 Abs. 2
-Art. 43 Abs. 1
 
 Änderungstyp
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2579,12 +2592,12 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 
 Beschluss
+17.08.2020
+17.08.2020
 19.06.2017
 26.05.2021
 19.06.2017
@@ -2634,13 +2647,13 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-17.08.2020
 26.05.2021
 
 40
 
 Inkrafttreten
+01.09.2020
+01.09.2020
 01.07.2017
 01.07.2021
 01.07.2017
@@ -2690,11 +2703,11 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.09.2020
 01.07.2021
 
 Quelle (ASF seit 2002)
+2020_092
+2020_092
 2017_051
 2021_059
 2017_051
@@ -2744,14 +2757,16 @@ Quelle (ASF seit 2002)
 2021_059
 2021_059
 2021_059
-2021_059
-2020_092
 2021_059
 
 922.11
 
 Jagdverordnung
 Berührtes Element
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 40 Abs. 2
+Art. 43 Abs. 1
 Art. 43 Abs. 2
 Art. 43 Abs. 3
 Art. 47 Abs. 1
@@ -2800,13 +2815,38 @@ Art. 69 Abs. 1
 Art. 69 Abs. 2
 Art. 70
 Art. 70 Abs. 3
-Art. 70 Abs. 3bis
-Art. 70 Abs. 4
-Art. 72 Abs. 1
-Art. 73 Abs. 2
 
 Änderungstyp
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
@@ -2819,31 +2859,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2852,14 +2867,14 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 
 Beschluss
+22.02.2022
+17.08.2020
+22.02.2022
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2908,14 +2923,14 @@ Beschluss
 17.08.2020
 19.06.2017
 26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
 
 41
 
 Inkrafttreten
+01.03.2022
+01.09.2020
+01.03.2022
+01.07.2021
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2964,12 +2979,12 @@ Inkrafttreten
 01.09.2020
 01.07.2017
 01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
 
 Quelle (ASF seit 2002)
+2022_021
+2020_092
+2022_021
+2021_059
 2021_059
 2021_059
 2021_059
@@ -3018,15 +3033,15 @@ Quelle (ASF seit 2002)
 2020_092
 2017_051
 2021_059
-2021_059
-2021_059
-2021_059
-2021_059
 
 922.11
 
 Jagdverordnung
 Berührtes Element
+Art. 70 Abs. 3bis
+Art. 70 Abs. 4
+Art. 72 Abs. 1
+Art. 73 Abs. 2
 Art. 78 Abs. 3
 Art. 79 Abs. 3
 Art. 80 Abs. 1
@@ -3054,6 +3069,10 @@ Art. 86 Abs. 1
 Art. 87
 
 Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3081,6 +3100,10 @@ aufgehoben
 aufgehoben
 
 Beschluss
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3132,11 +3155,19 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.01.2022
 01.01.2022
 01.01.2022
 
 Quelle (ASF seit 2002)
+2021_059
+2021_059
+2021_059
+2021_059
 2021_059
 2021_059
 2021_059

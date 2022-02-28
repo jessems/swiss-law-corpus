@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211673/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/215298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
 
 922.11
 Ordonnance concernant la chasse (OCha)
-du 06.06.2016 (version entrée en vigueur le 01.01.2022)
+du 06.06.2016 (version entrée en vigueur le 01.03.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages ainsi que son ordonnance du 29 février 1988 (ordonnance fédérale sur la chasse);
@@ -359,29 +359,40 @@ Prix des permis
 Les prix des permis sont les suivants:
 a) Permis de base:
 1.
-taxe de base obligatoire: Fr. 200
+taxe de base obligatoire:
+Fr. 200
 2.
-taxe de base obligatoire sans arme: Fr. 50
+taxe de base obligatoire sans arme:
+Fr. 50
 b) Permis A (chamois):
 1.
-chamois: Fr. 150 à 300 par individu
+chamois:
+Fr. 150 à 300 par individu
 c) Permis B (chevreuil):
 1.
-chevreuil de moins de 13 kilogrammes: Fr. 80 par individu
+chevreuil de moins de 13 kilogrammes:
+Fr. 80 par individu
 2.
-chevreuil de 13 kilogrammes ou plus: Fr. 160 par individu
+chevreuil de 13 kilogrammes ou plus:
+Fr. 160 par individu
 3.
 …
 4.
 …
-d) Permis C (cerf): Fr. 200 par individu
-e) Permis D (sanglier): Fr. 100
+d) Permis C (cerf): Fr.
+200 par individu
+e) Permis D (sanglier):
+Fr. 100
 f)
-Permis E (gibier à plumes): Fr. 100
-g) Permis F (lac de Neuchâtel): Fr. 150
-h) Permis G (lac de Morat): Fr. 150
+Permis E (gibier à plumes):
+Fr. 100
+g) Permis F (lac de Neuchâtel):
+Fr. 150
+h) Permis G (lac de Morat):
+Fr. 150
 i)
-Permis H: gratuit
+Permis H:
+gratuit
 2
 Les catégories et le nombre d'individus pouvant être tirés avec les permis A,
 B et C sont définis dans l'ordonnance annuelle concernant la planification de
@@ -754,11 +765,12 @@ Chasse – O
 Art. 40
 Essais d'armes
 1
-Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconnues par l'officier ou l'officière fédéral-e de tir et sous réserve de l'accord
-des responsables desdites places et des propriétaires des terrains.
+Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconnues par l'expert ou l'experte cantonal-e des installations de tir sportif et
+sous réserve de l'accord des responsables desdites places et des propriétaires
+des terrains.
 2
-L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'officier ou de l'officière fédéral -e
-de tir.
+L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des
+installations de tir sportif.
 4.6
 
 Chiens de chasse et chiens de rouge
@@ -2288,6 +2300,8 @@ Elément touché
 23.11.2021
 23.11.2021
 23.11.2021
+22.02.2022
+22.02.2022
 
 Art. 67 al. 2, c)
 Art. 67 al. 2, d)
@@ -2327,6 +2341,8 @@ Art. 57 al. 2
 Art. 85 al. 2
 Art. 86 al. 1
 Art. 87
+Art. 40 al. 1
+Art. 40 al. 2
 
 Type de
 modification
@@ -2368,6 +2384,8 @@ modifié
 introduit
 abrogé
 abrogé
+modifié
+modifié
 
 Entrée en
 vigueur
@@ -2409,6 +2427,8 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2022
+01.03.2022
 
 Source (ROF depuis 2002)
 
@@ -2417,8 +2437,6 @@ vigueur
 01.07.2016
 01.04.2019
 01.04.2019
-01.04.2019
-01.07.2021
 
 Source (ROF depuis 2002)
 
@@ -2460,42 +2478,38 @@ Source (ROF depuis 2002)
 2021_148
 2021_148
 2021_148
+2022_021
+2022_021
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 2 al. 1
 Art. 3
-Art. 3 al. 1
-Art. 10 al. 7
 
 Type de
 modification
 acte de base
 modifié
 titre modifié
-modifié
-modifié
 
 Adoption
 06.06.2016
 02.04.2019
 02.04.2019
-02.04.2019
-26.05.2021
 
 38
 
 2016_085
 2019_023
 2019_023
-2019_023
-2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 3 al. 1
+Art. 10 al. 7
 Art. 12 al. 2
 Art. 12 al. 9
 Art. 13 al. 2, j)
@@ -2545,13 +2559,13 @@ Art. 32 al. 1
 Art. 32 al. 2
 Art. 33
 Art. 34 al. 2
-Art. 35 al. 3
-Art. 35 al. 4
 
 Type de
 modification
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 modifié
@@ -2591,8 +2605,6 @@ abrogé
 abrogé
 abrogé
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2603,37 +2615,25 @@ modifié
 modifié
 
 Adoption
-26.05.2021
-26.05.2021
-17.08.2020
-17.08.2020
-19.06.2017
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-19.06.2017
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
-26.05.2021
+02.04.2019
 26.05.2021
 26.05.2021
 26.05.2021
 17.08.2020
+17.08.2020
+19.06.2017
+26.05.2021
+19.06.2017
+26.05.2021
+26.05.2021
+19.06.2017
 26.05.2021
 26.05.2021
 26.05.2021
+19.06.2017
+26.05.2021
+26.05.2021
+19.06.2017
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2646,50 +2646,50 @@ Adoption
 26.05.2021
 17.08.2020
 26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+26.05.2021
+17.08.2020
+26.05.2021
 17.08.2020
 26.05.2021
 26.05.2021
 26.05.2021
 19.06.2017
-26.05.2021
-26.05.2021
 26.05.2021
 
 39
 
 Entrée en
 vigueur
-01.07.2021
-01.07.2021
-01.09.2020
-01.09.2020
-01.07.2017
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2017
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
+01.04.2019
 01.07.2021
 01.07.2021
 01.07.2021
 01.09.2020
+01.09.2020
+01.07.2017
+01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2017
+01.07.2021
+01.07.2021
+01.07.2017
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2702,47 +2702,47 @@ vigueur
 01.07.2021
 01.09.2020
 01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.09.2020
+01.07.2021
 01.09.2020
 01.07.2021
 01.07.2021
 01.07.2021
 01.07.2017
-01.07.2021
-01.07.2021
 01.07.2021
 
 Source (ROF depuis 2002)
-2021_059
-2021_059
-2020_092
-2020_092
-2017_051
-2021_059
-2017_051
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2017_051
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
-2021_059
+2019_023
 2021_059
 2021_059
 2021_059
 2020_092
+2020_092
+2017_051
+2021_059
+2017_051
+2021_059
+2021_059
+2017_051
 2021_059
 2021_059
 2021_059
+2017_051
+2021_059
+2021_059
+2017_051
 2021_059
 2021_059
 2021_059
@@ -2755,22 +2755,38 @@ Source (ROF depuis 2002)
 2021_059
 2020_092
 2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2021_059
+2020_092
+2021_059
 2020_092
 2021_059
 2021_059
 2021_059
 2017_051
-2021_059
-2021_059
 2021_059
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 35 al. 3
+Art. 35 al. 4
 Art. 36 al. 4
 Art. 39 al. 1, b)
 Art. 39 al. 1, c)
+Art. 40 al. 1
+Art. 40 al. 2
 Art. 40 al. 2
 Art. 43 al. 1
 Art. 43 al. 2
@@ -2815,43 +2831,18 @@ Art. 67 al. 2, d)
 Art. 67 al. 3
 Art. 67 al. 4
 Art. 67 al. 5
-Art. 68 al. 1
-Art. 68 al. 2
-Art. 69 al. 1
-Art. 69 al. 2
 
 Type de
 modification
-abrogé
-modifié
-modifié
-modifié
 modifié
 modifié
 abrogé
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
 modifié
 abrogé
 modifié
@@ -2865,20 +2856,45 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-abrogé
-abrogé
-abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 modifié
 introduit
 modifié
 introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
 
 Adoption
 26.05.2021
 26.05.2021
 26.05.2021
+26.05.2021
+26.05.2021
+22.02.2022
 17.08.2020
+22.02.2022
 26.05.2021
 26.05.2021
 26.05.2021
@@ -2922,10 +2938,6 @@ Adoption
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-17.08.2020
-26.05.2021
-17.08.2020
 
 40
 
@@ -2934,7 +2946,11 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
+01.03.2022
 01.09.2020
+01.03.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2978,16 +2994,16 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.09.2020
-01.07.2021
-01.09.2020
 
 Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
+2021_059
+2021_059
+2022_021
 2020_092
+2022_021
 2021_059
 2021_059
 2021_059
@@ -3031,15 +3047,15 @@ Source (ROF depuis 2002)
 2021_059
 2021_059
 2021_059
-2021_059
-2020_092
-2021_059
-2020_092
 
 922.11
 
 Chasse – O
 Elément touché
+Art. 68 al. 1
+Art. 68 al. 2
+Art. 69 al. 1
+Art. 69 al. 2
 Art. 70
 Art. 70 al. 3
 Art. 70 al. 3bis
@@ -3075,6 +3091,10 @@ Art. 87
 Type de
 modification
 modifié
+introduit
+modifié
+introduit
+modifié
 modifié
 abrogé
 abrogé
@@ -3107,6 +3127,10 @@ abrogé
 abrogé
 
 Adoption
+26.05.2021
+17.08.2020
+26.05.2021
+17.08.2020
 19.06.2017
 26.05.2021
 26.05.2021
@@ -3143,6 +3167,10 @@ Adoption
 
 Entrée en
 vigueur
+01.07.2021
+01.09.2020
+01.07.2021
+01.09.2020
 01.07.2017
 01.07.2021
 01.07.2021
@@ -3176,6 +3204,10 @@ vigueur
 01.01.2022
 
 Source (ROF depuis 2002)
+2021_059
+2020_092
+2021_059
+2020_092
 2017_051
 2021_059
 2021_059
