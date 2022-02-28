@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.01"
 title: "Règlement concernant l’évaluation des professeur-e-s ordinaires, des professeur-e-s assistant-e-s et des chargé-e-s de cours"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/210244/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10946"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l’évaluation des professeur-e-s ordinaires, des
 professeur-e-s assistant-e-s et des chargé-e-s de cours
 
 État au
-1er janvier 2020
+1er mars 2022
 
 Le rectorat,
 vu l’article 48, alinéa 3 de la loi sur l’Université (LUNE), du 2 novembre 20161) ;
@@ -420,7 +420,7 @@ Procédure d’évaluation périodique des professeur-e-s ordinaires
 Calendrier et
 délais
 
-Art. 29 1Six ans après la confirmation de leur engagement ou après leur
+Art. 294) 1Six ans après la confirmation de leur engagement ou après leur
 dernière évaluation périodique, les professeur-e-s ordinaires sont invité-e-s à
 soumettre un rapport d’activités au décanat de leur Faculté, portant sur leurs
 activités de ces six années.
@@ -436,6 +436,15 @@ Le rectorat peut, sur demande, reporter l’évaluation périodique si une longu
 absence (maladie, accident ou maternité) est survenue durant la période
 considérée.
 4
+
+Lorsqu’un membre du corps professoral est également membre du rectorat
+ou d’un décanat au moment où son évaluation périodique est planifiée, celle-ci
+est reportée après la fin de sa fonction au sein de l’organe où il siège. Les
+rapports d’activité et d’évaluation porteront ainsi exceptionnellement sur une
+période d’activité plus longue mais tiendront compte de la prépondérance du
+mandat de membre du rectorat ou du décanat sur les autres activités
+universitaires durant la période considérée.
+4bis
 
 Il sera en principe renoncé à procéder à l’évaluation périodique des professeure-s ordinaires dans les deux années qui précèdent leur mise à la retraite.
 5
@@ -457,8 +466,17 @@ fait part d’éventuelles recommandations.
 
 En cas de résultats jugés insuffisants, un renvoi peut être prononcé au sens
 des articles 45 et suivants de la loi sur le statut de la fonction publique (LSt), du
-28 juin 19954).
+28 juin 19955).
 
+4)
+5)
+
+6
+
+Teneur selon A du 14 février 2022 (FO 2022 N° 7) avec effet au 1er mars 2022
+RSN 152.510
+
+416.101.01
 CHAPITRE 7
 Dispositions finales
 Dispositions
@@ -469,14 +487,6 @@ facultés proposent au rectorat, dans un délai de six mois à compter de l’en
 en vigueur du présent règlement, une planification des évaluations périodiques
 de toutes les professeures et de tous les professeurs ordinaires nommé-e-s
 avant l’entrée en vigueur de la LUNE pour une période indéterminée.
-
-4)
-
-6
-
-RSN 152.510
-
-416.101.01
 Les professeur-e-s ordinaires nommé-e-s après l’entrée en vigueur de la LUNE
 pour une durée indéterminée font l’objet d’une première évaluation périodique
 selon le calendrier prévu à l’article 29.
@@ -505,11 +515,11 @@ Le présent règlement abroge et remplace les règlements suivants du
 rectorat :
 a) règlement concernant la procédure de confirmation de l’engagement des
 professeurs ordinaires, extraordinaires et des directeurs de recherche, du 30
-juin 20085) ;
+juin 20086) ;
 b) règlement concernant le renouvellement de l’engagement des professeurs
-assistants et des professeures assistantes, du 30 novembre 20096) ;
+assistants et des professeures assistantes, du 30 novembre 20097) ;
 c) règlement concernant la procédure de confirmation de l'engagement des
-professeurs et professeures ILCF, du 2 mai 20117).
+professeurs et professeures ILCF, du 2 mai 20118).
 
 Entrée en vigueur
 approbation et
@@ -530,9 +540,9 @@ approuvé le présent règlement lors de sa séance du 15 juin 2018.
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-5)
 6)
 7)
+8)
 
 RSN 2008 N° 40
 RSN 2009 N° 50
