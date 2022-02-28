@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6981/show_as_json"
+version: "2022-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance concernant la chasse
 
 (OCha)
 
-du 06.06.2016 (version entrée en vigueur le 01.01.2022)
+du 06.06.2016 (version entrée en vigueur le 01.03.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -224,21 +224,21 @@ Arrête:
 <sup>1</sup> Les prix des permis sont les suivants:
 
 - a) Permis de base:
-  -  taxe de base obligatoire: Fr. 200
-  -  taxe de base obligatoire sans arme: Fr. 50
+  -  taxe de base obligatoire:
+  -  taxe de base obligatoire sans arme:
 - b) Permis A (chamois):
-  -  chamois: Fr. 150 à 300 par individu
+  -  chamois:
 - c) Permis B (chevreuil):
-  -  chevreuil de moins de 13 kilogrammes: Fr. 80 par individu
-  -  chevreuil de 13 kilogrammes ou plus: Fr. 160 par individu
+  -  chevreuil de moins de 13 kilogrammes:
+  -  chevreuil de 13 kilogrammes ou plus:
   -  …
   -  …
-- d) Permis C (cerf): Fr. 200 par individu
-- e) Permis D (sanglier): Fr. 100
-- f) Permis E (gibier à plumes): Fr. 100
-- g) Permis F (lac de Neuchâtel): Fr. 150
-- h) Permis G (lac de Morat): Fr. 150
-- i) Permis H: gratuit
+- d) Permis C (cerf): Fr.
+- e) Permis D (sanglier):
+- f) Permis E (gibier à plumes):
+- g) Permis F (lac de Neuchâtel):
+- h) Permis G (lac de Morat):
+- i) Permis H:
 
 <sup>2</sup> Les catégories et le nombre d'individus pouvant être tirés avec les permis A, B et C sont définis dans l'ordonnance annuelle concernant la planification de la chasse (art. 56).
 
@@ -460,9 +460,9 @@ Arrête:
 
 ###### Art. 40 Essais d'armes
 
-<sup>1</sup> Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconnues par l'officier ou l'officière fédéral-e de tir et sous réserve de l'accord des responsables desdites places et des propriétaires des terrains.
+<sup>1</sup> Les essais d'armes de chasse ne sont autorisés que sur les places de tir reconnues par l'expert ou l'experte cantonal-e des installations de tir sportif et sous réserve de l'accord des responsables desdites places et des propriétaires des terrains.
 
-<sup>2</sup> L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'officier ou de l'officière fédéral‑e de tir.
+<sup>2</sup> L'organisation d'un tir de chasse hors d'un stand de tir permanent est soumise à l'autorisation du Service de la protection de la population et des affaires militaires; celui-ci requiert l'avis de l'expert ou l'experte cantonal-e des installations de tir sportif.
 
 ## 4.6 Chiens de chasse et chiens de rouge
 
@@ -1155,6 +1155,8 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | 23.11.2021 | Art. 85 al. 2 | introduit | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 86 al. 1 | abrogé | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 87 | abrogé | 01.01.2022 | 2021_148 |
+| 22.02.2022 | Art. 40 al. 1 | modifié | 01.03.2022 | 2022_021 |
+| 22.02.2022 | Art. 40 al. 2 | modifié | 01.03.2022 | 2022_021 |
 
 # Tableau des modifications – Par article
 
@@ -1219,7 +1221,9 @@ En cas de nombre impair de cors, le montant plus élevé est dû.
 | Art. 36 al. 4 | abrogé | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 39 al. 1, b) | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 39 al. 1, c) | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 40 al. 1 | modifié | 22.02.2022 | 01.03.2022 | 2022_021 |
 | Art. 40 al. 2 | modifié | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 40 al. 2 | modifié | 22.02.2022 | 01.03.2022 | 2022_021 |
 | Art. 43 al. 1 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 al. 2 | modifié | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 al. 3 | abrogé | 26.05.2021 | 01.07.2021 | 2021_059 |

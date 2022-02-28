@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Jagdverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/6981/show_as_json"
+version: "2022-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.11/versions/7449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jagdverordnung
 
 (JaV)
 
-vom 06.06.2016 (Fassung in Kraft getreten am 01.01.2022)
+vom 06.06.2016 (Fassung in Kraft getreten am 01.03.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -224,21 +224,21 @@ beschliesst:
 <sup>1</sup> Es gelten folgende Patentpreise:
 
 - a) Grundpatent:
-  -  obligatorische Grundtaxe: Fr. 200
-  -  obligatorische Grundtaxe ohne Waffe: Fr. 50
+  -  obligatorische Grundtaxe:
+  -  obligatorische Grundtaxe ohne Waffe:
 - b) Patent A (Gämse):
-  -  Gämse: Fr. 150 bis 300 pro Tier
+  -  Gämse:
 - c) Patent B (Reh):
-  -  Reh von weniger als 13 kg: Fr. 80 pro Tier
-  -  Reh von 13 kg oder mehr: Fr. 160 pro Tier
+  -  Reh von weniger als 13 kg:
+  -  Reh von 13 kg oder mehr:
   -  …
   -  …
-- d) Patent C (Hirsch): Fr. 200 pro Tier
-- e) Patent D (Wildschwein): Fr. 100
-- f) Patent E (Federwild): Fr. 100
-- g) Patent F (Neuenburgersee): Fr. 150
-- h) Patent G (Murtensee): Fr. 150
-- i) Patent H: unentgeltlich
+- d) Patent C (Hirsch):
+- e) Patent D (Wildschwein):
+- f) Patent E (Federwild):
+- g) Patent F (Neuenburgersee):
+- h) Patent G (Murtensee):
+- i) Patent H:
 
 <sup>2</sup> Die Kategorien und Anzahl Tiere, die mit den Patenten A, B und C erlegt werden dürfen, werden in der jährlichen Verordnung über die Planung der Jagd festgelegt (Art. 56).
 
@@ -460,9 +460,9 @@ beschliesst:
 
 ###### Art. 40 Waffenproben
 
-<sup>1</sup> Jagdwaffen dürfen nur auf den von der eidgenössischen Schiessoffizierin oder vom eidgenössischen Schiessoffizier anerkannten Schiessplätzen und unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und der Grundeigentümerinnen und -eigentümer erprobt werden.
+<sup>1</sup> Jagdwaffen dürfen nur auf den von der kantonalen Schiessanlagenexpertin oder vom kantonalen Schiessanlagenexperten anerkannten Schiessplätzen und unter Vorbehalt der Zustimmung der Verantwortlichen dieser Plätze und der Grundeigentümerinnen und ‑eigentümer erprobt werden.
 
-<sup>2</sup> Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der eidgenössischen Schiessoffizierin oder des eidgenössischen Schiessoffiziers ein.
+<sup>2</sup> Die Durchführung eines Jagdschiessens ausserhalb eines ständigen Schiessstandes bedarf der Bewilligung des Amts für Bevölkerungsschutz und Militär; dieses holt die Stellungnahme der kantonalen Schiessanlagenexpertin oder des kantonalen Schiessanlagenexperten ein.
 
 ## 4.6 Jagdhunde und Schweisshunde
 
@@ -1155,6 +1155,8 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | 23.11.2021 | Art. 85 Abs. 2 | eingefügt | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 86 Abs. 1 | aufgehoben | 01.01.2022 | 2021_148 |
 | 23.11.2021 | Art. 87 | aufgehoben | 01.01.2022 | 2021_148 |
+| 22.02.2022 | Art. 40 Abs. 1 | geändert | 01.03.2022 | 2022_021 |
+| 22.02.2022 | Art. 40 Abs. 2 | geändert | 01.03.2022 | 2022_021 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1219,7 +1221,9 @@ Bei einer ungeraden Anzahl Sprossen wird der höhere Betrag geschuldet.
 | Art. 36 Abs. 4 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 39 Abs. 1, b) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 39 Abs. 1, c) | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
+| Art. 40 Abs. 1 | geändert | 22.02.2022 | 01.03.2022 | 2022_021 |
 | Art. 40 Abs. 2 | geändert | 17.08.2020 | 01.09.2020 | 2020_092 |
+| Art. 40 Abs. 2 | geändert | 22.02.2022 | 01.03.2022 | 2022_021 |
 | Art. 43 Abs. 1 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 Abs. 2 | geändert | 26.05.2021 | 01.07.2021 | 2021_059 |
 | Art. 43 Abs. 3 | aufgehoben | 26.05.2021 | 01.07.2021 | 2021_059 |
