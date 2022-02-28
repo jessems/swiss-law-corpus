@@ -4,24 +4,24 @@ sr: "412.106.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/445"
 title: "Ordinanza del Consiglio della SUFFP del 22 giugno 2010 sulle offerte di formazione e i titoli della SUFFP e sull’ammissione alle offerte di formazione (Ordinanza sugli studi SUFFP)"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2010-445-20210801-it-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/445/20220301/it/xml/fedlex-data-admin-ch-eli-cc-2010-445-20220301-it-xml-7.xml"
 format: "akn"
 ---
 
 412.106.12
 
-Ordinanza del Consiglio della SUFFP<br>sulle offerte di formazione e i titoli della Scuola universitaria federale per la formazione professionale e sull’ammissione alle offerte di formazione
+Ordinanza del Consiglio della SUFFP<br>sulle offerte di formazione e i titoli della SUFFP <br>e sull’ammissione alle offerte di formazione
 
-(Ordinanza sugli studi SUFFP)**[^1]**
+(Ordinanza sugli studi SUFFP)[^1]
 
-del 22 giugno 2010 (Stato 1° agosto 2021)
+del 22 giugno 2010 (Stato 1° marzo 2022)
 
 Il Consiglio della Scuola universitaria federale per la formazione professionale (Consiglio della SUFFP),
 
 visti gli articoli 6 capoverso 3 e 7 capoverso 6 della legge del 25 settembre 2020[^2] <br>sulla SUFFP,
 
-emana *[^3]*
+emana [^3]
 
 # Sezione 1: Offerta di formazione
 
@@ -34,14 +34,15 @@ La Scuola universitaria federale per la formazione professionale (SUFFP) offre l
 - c. cicli di studio con diploma per docenti di scuola professionale che insegnano materie di cultura generale (art. 46 cpv. 3 lett. a e c OFPr);
 - c<sup>bis</sup>.[^6] ciclo di studio con diploma per insegnanti attivi nella preparazione alla maturità professionale (art. 46 cpv. 3 lett. c OFPr);
 - d. cicli di studio con certificato per docenti con abilitazione all’insegnamento liceale (art. 46 cpv. 3 lett. b OFPr);
-- d<sup>bis</sup>.[^7] cicli di studio con certificato per docenti di educazione fisica nella formazione professionale di base (art. 46 cpv. 3 lett. a e b OFPr);
-- e. cicli di studio con diploma e con certificato per docenti di scuola specializzata superiore a titolo principale e a titolo accessorio (art. 12 cpv. 1 lett. b dell’O del DEFR[^8] dell’11 mar. 2005[^9] concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori);
+- d<sup>bis</sup>.[^7] cicli di studio con diploma e con certificato per docenti di educazione fisica nella formazione professionale di base (art. 46 cpv. 3 OFPr);
+- e.[^8] cicli di studio con diploma e con certificato per docenti di scuola specializzata superiore a titolo principale e a titolo accessorio (art. 13 cpv. 1 lett. b dell’ordinanza del DEFR dell’11 settembre 2017[^9] concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori [OERic-SSS]);
 - f.[^10] ciclo di studio bachelor (BSc) in formazione professionale;
 - g.[^11] ciclo di studio master (MSc) in formazione professionale.
 
 ###### Art. 2 Formazioni continue
 
-- [tab] La SUFFP offre le seguenti formazioni continue:[^12]
+La SUFFP offre le seguenti formazioni continue:[^12]
+
 - a. cicli di formazione continua con certificato (Certificate of Advanced Studies CAS), diploma (Diploma of Advanced Studies DAS) o master (Master of Advanced Studies MAS);
 - b. cicli di formazione continua nel campo della formazione dei formatori, segnatamente i cicli che portano al conseguimento del certificato della Federazione svizzera per la formazione continua (certificato FSEA) o dell’attestato federale di formatore;
 - c.[^13] moduli di formazione continua con assegnazione di punti di credito secondo il sistema europeo per il trasferimento dei crediti (crediti ECTS) impostati sotto forma di offerte di formazione continua autonome che possono essere computate sui cicli di formazione continua secondo le lettere a e b;
@@ -63,40 +64,45 @@ Coloro che si qualificano con successo sono autorizzati a portare il titolo corr
 
 - a. «Insegnante diplomato di scuola professionale», se ha superato la procedura di qualificazione del ciclo di studio con diploma per insegnanti di scuola professionale che insegnano conoscenze professionali e del ciclo di studio con diploma per l’insegnamento della cultura generale;
 - b. «Insegnante diplomato per l’insegnamento volto all’ottenimento della maturità professionale nelle scuole professionali», se ha superato la procedura di qualificazione del ciclo di studio con diploma per docenti attivi nella preparazione alla maturità professionale;
+- b<sup>bis</sup>.[^18] «docente diplomato di educazione fisica nella formazione professionale di base» se ha superato la procedura di qualificazione del ciclo di studio con diploma per docenti di educazione fisica nella formazione professionale di base;
 - c. «Insegnante diplomato di scuola specializzata superiore», se ha superato la procedura di qualificazione del ciclo di studio con diploma per docenti di conoscenze professionali nelle scuole specializzate superiori;
 - d. «Bachelor of Science in formazione professionale», se ha superato la procedura di qualificazione del ciclo di studio bachelor;
-- e. «Master of Science in formazione professionale», se ha superato la procedura di qualificazione del ciclo di studio master.[^18]
+- e. «Master of Science in formazione professionale», se ha superato la procedura di qualificazione del ciclo di studio master.[^19]
 
-<sup>2</sup> Per i titoli di bachelor, master e altri diplomi è rilasciato un supplemento al diploma («Diploma Supplement»), per i titoli di certificato è rilasciato un supplemento al certificato («Certificate Supplement»).[^19]
+<sup>2</sup> Per i titoli di bachelor, master e altri diplomi è rilasciato un supplemento al diploma («Diploma Supplement»), per i titoli di certificato è rilasciato un supplemento al certificato («Certificate Supplement»).[^20]
 
-###### Art. 5 Garanzia della qualità
+###### Art. 5[^21] Garanzia della qualità
 
-Sulla base di un metodo standard, il direttore della SUFFP provvede a una valutazione sistematica e periodica dei moduli di tutte le offerte di formazione svolti. I risultati confluiscono nell’ulteriore sviluppo delle offerte.
+Sulla base di un metodo standard, il direttore della SUFFP provvede a una garanzia della qualità sistematica e periodica di tutte le offerte di formazione.
 
 # Sezione 2: Ammissione, durata degli studi e numero di punti di credito
 
 ###### Art. 6 Condizioni d’ammissione
 
-<sup>1</sup> ...[^20]
+<sup>1</sup> ...[^22]
 
-<sup>2</sup> Per l’ammissione ai cicli di studio con diploma per docenti di scuola professionale a titolo principale nonché per docenti di scuola specializzata superiore a titolo principale sono inoltre necessari un titolo di maturità (maturità professionale o maturità liceale) oppure la prova di una qualifica equivalente, eventualmente completata con una qualificazione complementare.
+<sup>2</sup> Per l’ammissione ai cicli di studio con diploma sono necessari un titolo di maturità professionale, maturità specializzata o maturità liceale oppure la prova di una qualifica equivalente.[^23]
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> ...[^24]
 
-<sup>4</sup> Per quanto riguarda i cicli di formazione, il Consiglio della SUFFP istituisce una commissione d’ammissione. I compiti di tale commissione sono disciplinati mediante direttive emanate dal direttore della SUFFP.[^22]
+<sup>4</sup> Per quanto riguarda i cicli di formazione, il Consiglio della SUFFP istituisce una commissione d’ammissione. I compiti di tale commissione sono disciplinati mediante direttive emanate dal direttore della SUFFP.[^25]
 
 <sup>5</sup> Le condizioni d’ammissione per i cicli di formazione continua sono disciplinate nei piani di studio.
 
-###### Art. 7 Durata dei cicli di formazione e punti di credito[^23]
+###### Art. 7[^26] Durata dei cicli di formazione e punti di credito
 
 <sup>1</sup>
 
-La durata dei cicli di formazione secondo l’articolo 1 lettere a–e è retta dalle disposizioni seguenti:
+La durata dei cicli di formazione secondo l’articolo 1 lettere a-e è stabilita sulla base delle seguenti disposizioni:
 
-- a. articolo 45 e seguenti OFPr[^24];
-- b. articolo 12 capoverso 1 lettera b dell’ordinanza del DEFR dell’11 marzo 2005[^25] concernente le esigenze minime per il riconoscimento dei cicli di formazione e degli studi postdiploma delle scuole specializzate superiori.
+- a. articoli 45–47 OFPr;
+- b. articolo 13 capoverso 1 lettera b OERic-SSS[^27].
 
-<sup>2</sup> Il ciclo di studio bachelor BSc comprende 180 punti di credito ECTS e il ciclo di studio master MSc 120 punti di credito ECTS.[^26]
+<sup>2</sup> Il ciclo di studio bachelor BSc prevede 180 crediti ETCS, il ciclo di studio master MSc 120 crediti ETCS.
+
+<sup>3</sup> La durata regolamentare degli studi ammonta a otto semestri per il ciclo di studio bachelor BSc e a sei semestri per il ciclo di studio master MSc. La durata regolamentare degli studi può essere superata di sei semestri al massimo.
+
+<sup>4</sup> In presenza di motivi gravi il responsabile nazionale di dipartimento della SUFFP può, su richiesta dello studente, autorizzare una proroga della durata degli studi oltre la durata massima secondo il capoverso 3.
 
 ###### Art. 8 Numero di punti di credito relativi ai cicli di formazione continua
 
@@ -108,15 +114,15 @@ I cicli di formazione continua equivalgono ai seguenti punti di credito ECTS:
 
 # Sezione 3: Date dei semestri, immatricolazione, exmatricolazione
 
-###### Art. 9 Date dei semestri
+###### Art. 9[^28] Date dei semestri
 
-Il direttore della SUFFP stabilisce annualmente le date dei semestri della SUFFP d’intesa con le scuole universitarie svizzere.
+Il direttore della SUFFP stabilisce le date dei semestri della SUFFP. A riguardo, prende in considerazione le date dei semestri delle altre scuole universitarie svizzere.
 
 ###### Art. 10 Immatricolazione e iscrizione
 
 <sup>1</sup>
 
-Gli studenti dei cicli di studio con diploma, del ciclo di studio bachelor BSc, del ciclo di studio master MSc e del ciclo di formazione continua MAS sono immatricolati alla SUFFP se:[^27]
+Gli studenti dei cicli di studio con diploma, del ciclo di studio bachelor BSc, del ciclo di studio master MSc e del ciclo di formazione continua MAS sono immatricolati alla SUFFP se:[^29]
 
 - a. sono ammessi alla rispettiva formazione o formazione continua; e
 - b. hanno pagato le tasse d’iscrizione e le tasse di frequenza entro i termini stabiliti.
@@ -141,11 +147,12 @@ L’exmatricolazione o la revoca dell’iscrizione avviene:
 
 <sup>2</sup>
 
-La SUFFP decide l’exmatricolazione o la revoca dell’iscrizione di una persona se quest’ultima:
+La SUFFP decide l’ex-matricolazione o la revoca dell’iscrizione di una persona se quest’ultima:
 
 - a. è stata immatricolata o iscritta per errore oppure sulla base di dati non veritieri;
-- b. non ha rispettato i termini per la proroga dell’immatricolazione o dell’iscrizione, senza motivi gravi; oppure
-- c. è stata esclusa da lezioni, corsi o procedure d’esame per motivi disciplinari.
+- b. non ha superato l’esame di modulo o il lavoro finale nemmeno alla seconda ripetizione;
+- c. ha raggiunto la durata massima degli studi oppure non ha presentato o ha presentato in ritardo la richiesta di proroga degli studi o se quest’ultima è stata respinta; oppure
+- d. è stata esclusa da lezioni, corsi o procedure d’esame per motivi disciplinari.[^30]
 
 # Sezione 4: Impostazione delle offerte formative, svolgimento e computo delle prestazioni di studio
 
@@ -165,11 +172,11 @@ Ogni ciclo di formazione e ogni ciclo di formazione continua è disciplinato in 
 - h. le attestazioni di formazione e il titolo di studio finale;
 - i. l’entrata in vigore.
 
-<sup>2</sup> I piani di studio emanati dal Consiglio della SUFFP sono pubblicati sul sito web della SUFFP.[^28]
+<sup>2</sup> I piani di studio emanati dal Consiglio della SUFFP sono pubblicati sul sito web della SUFFP.[^31]
 
 ###### Art. 13 Moduli
 
-<sup>1</sup> Ogni ciclo di formazione e ciclo di formazione continua è composto da uno o più moduli.[^29] Un punto di credito ECTS equivale a un carico di lavoro di 30 ore di studio.
+<sup>1</sup> Ogni ciclo di formazione e ciclo di formazione continua è composto da uno o più moduli.[^32]
 
 <sup>2</sup>
 
@@ -178,7 +185,7 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 - a. nome del modulo;
 - b. livello del modulo;
 - c. tipo di modulo;
-- d. corsi o campi tematici previsti;
+- d.[^33] offerte di formazione previste o campi tematici previsti;
 - e. numero di punti di credito ECTS con quote delle ore di studio in presenza, studio assistito, studio individuale e procedura d’esame;
 - f. obiettivi didattici e competenze;
 - g. procedura d’esame;
@@ -193,15 +200,13 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 
 <sup>2</sup> I programmi dei corsi sono approvati dal responsabile nazionale del Dipartimento formazione continua della SUFFP.
 
-###### Art. 15 Presenza
+###### Art. 15[^34] Obbligo di presenza
 
-<sup>1</sup> L’insegnamento che comporta una presenza dev’essere seguito integralmente.
+<sup>1</sup> Il direttore stabilisce un eventuale obbligo di presenza alle lezioni nelle descrizioni dei moduli.
 
-<sup>2</sup> I motivi delle assenze dovute a forza maggiore devono essere documentati e comunicati alla direzione degli studi.
+<sup>2</sup> Se uno studente non adempie l’obbligo di presenza per motivi gravi, può compensare le lezioni non frequentate. Sono considerati motivi gravi in particolare l’infortunio, la malattia oppure il decesso di un famigliare stretto.
 
-<sup>3</sup> Il direttore della SUFFP emana direttive in merito alla gestione delle assenze.
-
-<sup>4</sup> I docenti tengono un controllo delle presenze.
+<sup>3</sup> Se le lezioni non vengono compensate o in assenza di motivi gravi, il rispettivo modulo deve essere ripetuto alla prossima scadenza possibile.
 
 ###### Art. 16 Computo di prestazioni di studio regolamentate
 
@@ -211,7 +216,7 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 
 ###### Art. 17 Computo di competenze acquisite al di fuori dei cicli di studio regolamentati
 
-<sup>1</sup> Il responsabile nazionale del dipartimento della SUFFP può computare ai cicli di studio con diploma le competenze acquisite al di fuori di cicli di studio regolamentati.[^30]
+<sup>1</sup> Il responsabile nazionale del dipartimento della SUFFP può computare ai cicli di studio con diploma le competenze acquisite al di fuori di cicli di studio regolamentati.[^35]
 
 <sup>2</sup> Il Consiglio della SUFFP emana direttive sulla procedura inerente al computo di tali competenze.
 
@@ -225,7 +230,7 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 
 <sup>2</sup> Per conseguire l’attestato finale di modulo occorre aver frequentato le lezioni e i corsi del rispettivo modulo.
 
-<sup>3</sup> Per i cicli di formazione con titolo di bachelor, master o diploma è richiesto un lavoro finale. Anche per i cicli di formazione continua possono essere previsti lavori finali.[^31]
+<sup>3</sup> Per i cicli di formazione con titolo di bachelor, master o diploma è richiesto un lavoro finale. Anche per i cicli di formazione continua possono essere previsti lavori finali.[^36]
 
 <sup>4</sup> I punti di credito ECTS possono essere utilizzati per conseguire il titolo finale fino a sei anni al massimo dopo la conclusione del semestre in cui sono stati acquisiti. Il responsabile nazionale del dipartimento della SUFFP può concedere una proroga per motivi validi.
 
@@ -239,7 +244,7 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 
 <sup>2</sup> La valutazione delle prestazioni si basa su criteri e indicatori che sono comunicati agli studenti prima degli esami.
 
-<sup>3</sup> L’esame di modulo deve essere svolto entro un semestre dalla conclusione del modulo.
+<sup>3</sup> La ripetizione di un esame di modulo deve avvenire alla prossima data d’esame ordinaria.[^37]
 
 <sup>4</sup> I lavori scritti sono valutati da un esaminatore. L’esaminatore formula per scritto la motivazione relativa alla valutazione del lavoro. In caso di dubbio nonché di valutazione FX o F, l’esaminatore chiede il parere di un secondo esperto.
 
@@ -251,7 +256,7 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 
 ###### Art. 20 Lavori finali
 
-<sup>1</sup> Il lavoro finale, segnatamente il lavoro di bachelor, di master e il lavoro di diploma, si riferisce alle competenze acquisite nell’ambito dei moduli. Contiene elementi pratici e teorici.[^32]
+<sup>1</sup> Il lavoro finale, segnatamente il lavoro di bachelor, di master e il lavoro di diploma, si riferisce alle competenze acquisite nell’ambito dei moduli. Contiene elementi pratici e teorici.[^38]
 
 <sup>2</sup> Il lavoro finale è valutato da un esaminatore che attribuisce una nota globale. In caso di dubbio nonché di valutazione FX o F, l’esaminatore chiede il parere di un secondo esperto.
 
@@ -264,16 +269,16 @@ La descrizione dei moduli contiene le indicazioni seguenti:
 I singoli esami di modulo e il lavoro finale sono valutati con una nota in base alla seguente scala:
 
 - A = eccellente
-- B = molto buono
+- B = ottimo
 - C = buono
 - D = soddisfacente
 - E = sufficiente
-- FX = non superato – sono necessari miglioramenti
-- F = non superato – sono necessari miglioramenti sostanziali
+- FX = non superato
+- F = non superato, con carenze sostanziali. [^39]
 
 <sup>2</sup> La procedura di qualificazione è superata se tutti gli esami di modulo nonché l’eventuale lavoro finale sono valutati almeno con la nota E.
 
-<sup>3</sup> I risultati sono comunicati allo studente per scritto entro un mese dall’esame. Segnatamente in caso di valutazione FX o F, la comunicazione scritta contiene indicazioni riguardo ai miglioramenti da apportare o alla nuova impostazione da dare.
+<sup>3</sup> I risultati sono comunicati allo studente per scritto entro un mese dall’esame.[^40]
 
 ###### Art. 22 Notifica di assenza, assenze ingiustificate e inosservanza delle scadenze nell’ambito della procedura di qualificazione
 
@@ -283,51 +288,29 @@ I singoli esami di modulo e il lavoro finale sono valutati con una nota in base 
 
 <sup>3</sup> Se, in assenza di motivi gravi, un candidato non notifica la sua assenza tempestivamente, non si presenta a un appuntamento stabilito o concordato oppure non consegna il lavoro scritto o il lavoro finale entro il termine concordato, il responsabile del ciclo di studio attribuisce la nota F nella procedura d’esame.
 
-###### Art. 23 Inganno nella procedura di qualificazione
-
-<sup>1</sup> Se il candidato tenta di influenzare il risultato di un esame di modulo tramite l’inganno o l’uso di mezzi ausiliari non autorizzati, l’esaminatore competente attribuisce la nota F nella procedura d’esame.
-
-<sup>2</sup> Se nel lavoro finale lunghi passaggi sono ripresi da altri documenti senza che ne sia indicata la fonte, l’esaminatore attribuisce al lavoro finale la nota F.
-
-<sup>3</sup> L’inganno nell’ambito di una procedura di qualificazione comporta le misure disciplinari secondo l’articolo 31 della legge del 25 settembre 2020 sulla SUFFP.[^33]
+###### Art. 23[^41]
 
 ###### Art. 24 Conservazione degli atti e pubblicazione dei lavori
 
 <sup>1</sup> Gli atti d’esame sono conservati finché tutte le decisioni inerenti alla rispettiva sessione d’esami sono passate in giudicato, ma almeno per tre anni.
 
-<sup>2</sup> Le pagelle e le decisioni della commissione d’esame sono conservate per dieci anni.
+<sup>2</sup> Le pagelle e le decisioni d’esame sono conservate per dieci anni.[^42]
 
 <sup>3</sup> La SUFFP può pubblicare i lavori finali o renderli accessibili in altra forma. Può archiviarli a tempo indeterminato. Sono salve le disposizioni sui diritti d’autore e la protezione dei dati.
 
-# Sezione 6: Opposizione e ricorso
+# Sezione 6: ...
 
-###### Art. 25 Opposizione
-
-<sup>1</sup> Contro le decisioni dei responsabili nazionali dei dipartimenti della SUFFP può essere fatta opposizione.
-
-<sup>2</sup> Le note delle procedure d’esame superate non possono essere oggetto di opposizione.
-
-###### Art. 26 Termine, requisiti formali e contenuto dell’opposizione
-
-<sup>1</sup> L’opposizione dev’essere presentata entro 30 giorni dalla comunicazione della decisione. Questo termine non è prorogabile.
-
-<sup>2</sup> L’opposizione dev’essere presentata per scritto al direttore della SUFFP (Kirchlindachstrasse 79, Casella postale, CH-3052 Zollikofen).
-
-<sup>3</sup> L’opposizione deve contenere una richiesta e una motivazione.
-
-###### Art. 27 Ricorso
-
-Le decisioni su opposizione rese dal direttore della SUFFP possono essere impugnate, per scritto e con indicazione delle relative motivazioni, davanti al Tribunale amministrativo federale entro 30 giorni dalla comunicazione della decisione.
+###### Art. 25 a 27[^43]
 
 # Sezione 7: ...
 
-###### Art. 28[^34]
+###### Art. 28[^44]
 
 # Sezione 8: Disposizioni finali
 
 ###### Art. 29 Diritto previgente: abrogazione
 
-Il regolamento degli studi SUFFP del 22 settembre 2006[^35] è abrogato.
+Il regolamento degli studi SUFFP del 22 settembre 2006[^45] è abrogato.
 
 ###### Art. 30 Disposizioni transitorie
 
@@ -337,17 +320,17 @@ Il regolamento degli studi SUFFP del 22 settembre 2006[^35] è abrogato.
 
 ###### Art. 31 Entrata in vigore
 
-La presente ordinanza[^36] entra in vigore il 1° agosto 2010.
+La presente ordinanza[^46] entra in vigore il 1° agosto 2010.
 
-[^1]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
+[^1]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
 [^2]: RS 412.106
 [^3]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
 [^4]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
 [^5]: RS 412.101
 [^6]: Introdotta dal n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^7]: Introdotta dal n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
-[^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^9]: [RU 2005 1389, 2010 4555, 2014 59 4575. RU 2017 5261 art. 23]. Vedi ora l’art. 13 cpv. 1 lett. b. dell’O del DEFR dell’11 set. 2017 (RS 412.101.61).
+[^7]: Introdotta dal n. I dell’O del Consiglio della SUFFP del 17 giu. 2021 (RU 2021 459). Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^8]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^9]: RS 412.101.61
 [^10]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
 [^11]: Introdotta dal n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019 (RU 2019 2059). Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
 [^12]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
@@ -356,22 +339,32 @@ La presente ordinanza[^36] entra in vigore il 1° agosto 2010.
 [^15]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
 [^16]: Nuova espr. giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459). Di detta mod. é tenuto conto in tutto il presente testo.
 [^17]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^18]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
-[^19]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^20]: Abrogato dal n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, con effetto dal 1° ago. 2021 (RU 2021 459).
-[^21]: Abrogato dal n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, con effetto dal 1° ago. 2019 (RU 2019 2059).
-[^22]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^23]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^24]: RS 412.101
-[^25]: [[RU 2005 1389, 2010 4555, 2014 59 4575. RU 2017 5261 art. 23]. Vedi ora l’art. 13 cpv. 1 lett. b. dell’O del DEFR dell’11 set. 2017 (RS 412.101.61).
-[^26]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
-[^27]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^28]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
+[^18]: Introdotta dal n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^19]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
+[^20]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
+[^21]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^22]: Abrogato dal n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, con effetto dal 1° ago. 2021 (RU 2021 459).
+[^23]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^24]: Abrogato dal n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, con effetto dal 1° ago. 2019 (RU 2019 2059).
+[^25]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
+[^26]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^27]: RS 412.101.61
+[^28]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
 [^29]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^30]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
-[^31]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^32]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
-[^33]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
-[^34]: Abrogato dal n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, con effetto dal 1° ago. 2021 (RU 2021 459).
-[^35]: [RU 2006 4261]
-[^36]: Nuova espr. giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
+[^30]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^31]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
+[^32]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^33]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^34]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^35]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 459).
+[^36]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
+[^37]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^38]: Nuovo testo giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
+[^39]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^40]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^41]: Abrogato dal n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, con effetto dal 1° mar. 2022 (RU 2022 82).
+[^42]: Nuovo testo giusta il n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, in vigore dal 1° mar. 2022 (RU 2022 82).
+[^43]: Abrogati dal n. I dell’O del Consiglio della SUFFP del 18 nov. 2021, con effetto dal 1° mar. 2022 (RU 2022 82).
+[^44]: Abrogato dal n. I dell’O del Consiglio della SUFFP del 17 giu. 2021, con effetto dal 1° ago. 2021 (RU 2021 459).
+[^45]: [RU 2006 4261]
+[^46]: Nuova espr. giusta il n. I dell’O del Consiglio dello IUFFP del 20 mag. 2019, in vigore dal 1° ago. 2019 (RU 2019 2059).
