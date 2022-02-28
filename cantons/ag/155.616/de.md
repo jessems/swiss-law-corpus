@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.616"
 title: "Reglement der Justizleitung über die Information der Öffentlichkeit und die Publikation von Entscheiden"
 lang: "de"
-version: "2017-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.616/versions/2417/show_as_json"
+version: "2022-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.616/versions/3581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1728"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>der Justizleitung über die Information der Öffentlichkeit und die
 
 (Informationsreglement)
 
-Vom 19.02.2016 (Stand 01.07.2017)
+Vom 19.02.2016 (Stand 01.03.2022)
 
 Die Justizleitung des Kanton Aargau,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### § 6 Publikation von Entscheiden
 
-<sup>1</sup> Wegleitende Entscheide werden in der Sammlung der Aargauischen Gerichts- und Verwaltungsentscheide (AGVE) veröffentlicht.
+<sup>1</sup> Wegleitende sowie weitere Entscheide werden in der Sammlung der Aargauischen Gerichts- und Verwaltungsentscheide (AGVE) veröffentlicht. \*
 
 ###### § 7 Anonymisierung
 
@@ -118,7 +118,7 @@ beschliesst:
 
 ###### § 13 Bild- und Tonaufnahmen
 
-<sup>1</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen sowie im Gerichtsgebäude und bei dessen Zugängen sind ohne Bewilligung des Gerichts untersagt (§ 8 Abs. 3 GOG).
+<sup>1</sup> Bild- und Tonaufnahmen von Gerichtsverhandlungen sowie im Gerichtsgebäude sind ohne Bewilligung des Gerichts untersagt (§ 8 Abs. 3 GOG). \*
 
 <sup>2</sup> In Strafverfahren gilt Art. 71 der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^4].
 
@@ -154,13 +154,17 @@ Urs Hodel
 |---|---|---|---|---|
 | 19.02.2016 | 01.07.2016 | Erlass | Erstfassung | 2016/3-18 |
 | 28.04.2017 | 01.07.2017 | § 9 Abs. 1, lit. b) | geändert | 2017/5-19 |
+| 13.12.2021 | 01.03.2022 | § 6 Abs. 1 | geändert | 2022/05-02 |
+| 13.12.2021 | 01.03.2022 | § 13 Abs. 1 | geändert | 2022/05-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.02.2016 | 01.07.2016 | Erstfassung | 2016/3-18 |
+| § 6 Abs. 1 | 13.12.2021 | 01.03.2022 | geändert | 2022/05-02 |
 | § 9 Abs. 1, lit. b) | 28.04.2017 | 01.07.2017 | geändert | 2017/5-19 |
+| § 13 Abs. 1 | 13.12.2021 | 01.03.2022 | geändert | 2022/05-02 |
 
 [^1]: SAR 155.200
 [^2]: SAR 150.700
