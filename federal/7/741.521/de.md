@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/437"
 title: "Verordnung vom 15. Juni 2007 über die Zulassung von Fahrzeugführern und Fahrzeugführerinnen zum Personen- und Gütertransport auf der Strasse (Chauffeurzulassungsverordnung, CZV)"
 short: "CZV"
 lang: "de"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20090901/de/xml/fedlex-data-admin-ch-eli-cc-2007-437-20090901-de-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über die Zulassung von Fahrzeugführern und<br>Fahrzeugführerinn
 
 (Chauffeurzulassungsverordnung, CZV)
 
-vom 15. Juni 2007 (Stand am 1. September 2009)
+vom 15. Juni 2007 (Stand am 1. März 2022)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 15 Absätze 4 und 5, 25 Absatz 2 Buchstaben b und d,<br>103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes<br>vom 19. Dezember 1958[^1],
+gestützt auf die Artikel 15 Absätze 4 und 5, 25 Absatz 2 Buchstaben b und d, <br>103 Absatz 1 und 106 Absatz 1 des Strassenverkehrsgesetzes<br>vom 19. Dezember 1958[^1],
 
 verordnet:
 
@@ -36,33 +36,51 @@ Diese Verordnung regelt die Zulassung von Fahrzeugführern und Fahrzeugführerin
 
 <sup>2</sup> Wer mit Motorwagen der Kategorie C oder der Unterkategorie C1 Gütertransporte durchführen will, benötigt den Fähigkeitsausweis für den Gütertransport.
 
-<sup>3</sup> Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz im Ausland benötigen einen schweizerischen Fähigkeitsausweis, wenn sie von einem in der Schweiz niedergelassenen Unternehmen beschäftigt werden.
+<sup>3</sup> Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz ausserhalb eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation benötigen einen schweizerischen Fähigkeitsausweis, wenn sie von einem in der Schweiz niedergelassenen Unternehmen beschäftigt werden.[^2]
 
 ###### Art. 3 Ausnahmen
 
 Keinen Fähigkeitsausweis benötigen Führer und Führerinnen von Motorfahrzeugen:
 
-- a. die zu Personen- oder Gütertransporten für private Zwecke verwendet werden;
+- a.[^3]
+  die zu nicht gewerblichen Personen- oder Gütertransporten verwendet werden; als nicht gewerblicher Transport gilt jeder Transport im Strassenverkehr:
+  - 1. der weder direkt noch indirekt entlohnt wird,
+  - 2. durch den weder direkt noch indirekt ein Einkommen für den Führer oder die Führerin des Fahrzeugs oder für Dritte erzielt wird, und
+  - 3. der nicht im Zusammenhang mit einer beruflichen oder gewerblichen Tätigkeit steht;
 - b. mit einer zulässigen Höchstgeschwindigkeit bis 45 km/h;
-- c. die vom Militär, der Polizei, der Feuerwehr, der Zollverwaltung, vom Zivilschutz oder im Auftrag dieser Stellen verwendet werden;
-- d.[^2] mit denen zum Zwecke der technischen Entwicklung oder bei Reparatur- oder Wartungsarbeiten Probe- oder Überführungsfahrten durchgeführt werden;
-- d<sup>bis</sup>.[^3] die neu oder umgebaut noch nicht in Verkehr stehen;
-- e. die in Notfällen oder für Rettungsmassnahmen eingesetzt werden;
-- f. die auf Lern-, Übungs- oder Prüfungsfahrten, auf der Fahrt zur amtlichen Fahrzeugprüfung oder im Rahmen der amtlichen Fahrzeugprüfung eingesetzt werden;
-- g. zum Transport von Material oder Ausrüstung, die der Fahrzeugführer oder die Fahrzeugführerin zur Berufsausübung verwendet, sofern das Führen des Fahrzeugs im Durchschnitt einer Woche höchstens die Hälfte der Arbeitszeit in Anspruch nimmt;
-- h. die ausschliesslich im werkinternen Verkehr eingesetzt werden und auf öffentlichen Strassen nur mit behördlicher Bewilligung benützt werden dürfen.
+- c.[^4] die vom Militär, von der Polizei, der Feuerwehr, des Bundesamts für Zoll und Grenzsicherheit[^5], vom Zivilschutz, von Kranken- und Verletztentransportdienstleistern oder im Auftrag dieser Stellen verwendet werden;
+- d.[^6] mit denen zum Zwecke der technischen Entwicklung oder bei Reparatur- oder Wartungsarbeiten Probe- oder Überführungsfahrten durchgeführt werden;
+- d<sup>bis</sup>.[^7] die neu oder umgebaut noch nicht in Verkehr stehen;
+- e.[^8] die in Notfällen, für Rettungsmassnahmen oder für nicht gewerbliche Transporte nach Buchstabe a für humanitäre Hilfe eingesetzt werden;
+- f.[^9] die auf Lern- oder Prüfungsfahrten für gewerbliche Gütertransporte verwendet werden, sofern die Begleitperson im Besitz eines gültigen Fähigkeitsausweises oder einer gültigen Fahrlehrerbewilligung der entsprechenden Kategorie ist;
+- f<sup>bis</sup>.[^10] die auf der Fahrt zur amtlichen Fahrzeugprüfung oder im Rahmen der amtlichen Fahrzeugprüfung für gewerbliche Personen- oder Gütertransporte verwendet werden;
+- g.[^11] zum Transport von Material, Ausrüstung oder Maschinen, die der Fahrzeugführer oder die Fahrzeugführerin zur Berufsausübung verwendet, sofern das Führen des Fahrzeugs im Durchschnitt einer Woche höchstens die Hälfte seiner oder ihrer Arbeitszeit in Anspruch nimmt;
+- h. die ausschliesslich im werkinternen Verkehr eingesetzt werden und auf öffentlichen Strassen nur mit behördlicher Bewilligung benützt werden dürfen;
+- i.[^12]
+  die von Land- oder Forstwirtschaftsbetrieben und ihnen gemäss Artikel 86 Absatz 2 der Verkehrsregelnverordnung vom 13. November 1962[^13] (VRV) gleichgestellten Betrieben zum Gütertransport verwendet werden, sofern:
+  - 1. es sich um eine Fahrt im Zusammenhang mit der Bewirtschaftung ihres Betriebs nach Artikel 87 Absätze 1 und 2 VRV handelt,
+  - 2. die Fahrt innerhalb eines Umkreises von 20 km um den Standort des Betriebs stattfindet, und
+  - 3. das Führen des Fahrzeugs im Durchschnitt einer Woche höchstens die Hälfte der Arbeitszeit des Fahrzeugführers oder der Fahrzeugführerin in Anspruch nimmt.
 
 ###### Art. 4 Fahrten während der Berufsausbildung
 
-<sup>1</sup> Im Binnenverkehr dürfen während höchstens eines Jahres Personen- oder Gütertransporte ohne Fähigkeitsausweis durchgeführt werden, wenn der Fahrzeugführer oder die Fahrzeugführerin den Führerausweis für das verwendete Fahrzeug besitzt und sich in dieser Zeit im Rahmen einer Berufsausbildung die Kenntnisse und Fähigkeiten nach dem Anhang aneignet. Personen, die sich in der Lastwagenführerlehre befinden, können Gütertransporte während der gesamten Ausbildungszeit ohne Fähigkeitsausweis durchführen.[^4]
+<sup>1</sup> Im Binnenverkehr dürfen während höchstens eines Jahres Personen- oder Gütertransporte ohne Fähigkeitsausweis durchgeführt werden, wenn der Fahrzeugführer oder die Fahrzeugführerin den Führerausweis für das verwendete Fahrzeug besitzt und sich in dieser Zeit im Rahmen einer Berufsausbildung die Handlungskompetenzen, Kenntnisse und Fähigkeiten nach dem Anhang aneignet. Personen, die sich in der beruflichen Grundbildung «Strassentransportfachfrau/Strassentransportfachmann EFZ» befinden, können Gütertransporte während der gesamten Ausbildungszeit ohne Fähigkeitsausweis durchführen.[^14]
 
 <sup>2</sup> Ausbildungsprogramme, die nicht eidgenössisch anerkannt sind, sind durch den Standortkanton genehmigen zu lassen.
 
-<sup>3</sup> Auf den Fahrten ist eine Kopie des Lehrvertrages oder eines anderen Dokuments mitzuführen, mit dem der Arbeitgeber bestätigt, dass sich die betreffende Person in einer Berufsausbildung nach Absatz 1 befindet.
+<sup>3</sup>
 
-###### Art. 5 Fahrzeugführer und Fahrzeugführerinnen aus der EG und der EFTA
+Auf den Fahrten ist mitzuführen:
 
-Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft oder der Europäischen Freihandelsassoziation und Fahrzeugführer und Fahrzeugführerinnen, die von einem in der Europäischen Gemeinschaft oder der Europäischen Freihandelsassoziation niedergelassenen Unternehmen beschäftigt werden, benötigen den Befähigungsnachweis nach der Richtlinie 2003/59/EG[^5].
+- a. von Fahrzeugführern oder Fahrzeugführerinnen in der beruflichen Grundbildung «Strassentransportfachfrau/Strassentransportfachmann EFZ»: eine Kopie des Lehrvertrags;
+- b. von Fahrzeugführern und Fahrzeugführerinnen, die ein Ausbildungsprogramm nach Absatz 2 absolvieren: eine Bestätigung der Ausbildungsstätte.[^15]
+
+###### Art. 5[^16] Fahrzeugführer und Fahrzeugführerinnen aus der Europäischen Union und der Europäischen Freihandelsassoziation
+
+Den Befähigungsnachweis nach der Richtlinie 2003/59/EG[^17] benötigen:
+
+- a. Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz in einem Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelsassoziation;
+- b. Fahrzeugführer und Fahrzeugführerinnen, die von einem in der Europäischen Union oder der Europäischen Freihandelsassoziation niedergelassenen Unternehmen beschäftigt werden.
 
 # 2. Abschnitt: Fähigkeitsausweise
 
@@ -74,19 +92,23 @@ Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz in einem Mitgliedstaat der
 
 Der Fähigkeitsausweis für den Gütertransport wird Personen erteilt, die:
 
-- a. das Eidgenössische Fähigkeitszeugnis «Lastwagenführer/Lastwagenführerin» besitzen; oder
+- a.[^18] das Eidgenössische Fähigkeitszeugnis «Lastwagenführer/Lastwagenführerin» oder «Strassentransportfachfrau/Strassentransportfachmann EFZ» besitzen; oder
 - b. den Führerausweis der Kategorie C oder der Unterkategorie C1 besitzen und die Theorieprüfung und die praktische Prüfung nach den Artikeln 10–15 bestanden haben.
 
 <sup>3</sup> Bei Inhabern und Inhaberinnen eines Führerausweises der Unterkategorie D1, die den Fähigkeitsausweis für den Personentransport besitzen, gilt nach bestandener Führerprüfung für die Kategorie D der Fähigkeitsausweis ohne weitere Prüfung auch für diese Kategorie.
 
 <sup>4</sup> Bei Inhabern und Inhaberinnen eines Führerausweises der Unterkategorie C1, die den Fähigkeitsausweis für den Gütertransport besitzen, gilt nach bestandener Führerprüfung für die Kategorie C der Fähigkeitsausweis ohne weitere Prüfung auch für diese Kategorie.
 
-###### Art. 7 Fahrzeugführer und Fahrzeugführerinnen aus dem Ausland
+###### Art. 7[^19] Fahrzeugführer und Fahrzeugführerinnen aus dem Ausland
 
-Fahrzeugführern und Fahrzeugführerinnen aus dem Ausland, die in der Schweiz Wohnsitz nehmen oder von einem in der Schweiz niedergelassenen Unternehmen beschäftigt werden, wird der jeweilige Fähigkeitsausweis ohne Prüfung erteilt, wenn:
+<sup>1</sup>
 
-- a. eine entsprechende Berechtigung im ausländischen Führerausweis eingetragen oder mit dem Fahrerqualifizierungsnachweis nach Anhang II der Richtlinie 2003/59/EG dokumentiert ist; oder
+Fahrzeugführern und Fahrzeugführerinnen aus dem Ausland, die in der Schweiz Wohnsitz nehmen, wird der Fähigkeitsausweis ohne Prüfung erteilt, wenn:
+
+- a. eine entsprechende Berechtigung im ausländischen Führerausweis eingetragen oder mit dem Fahrerqualifizierungsnachweis nach Anhang II der Richtlinie 2003/59/EG[^20] dokumentiert ist; oder
 - b. sie eine nationale Bescheinigung besitzen, die das Bundesamt für Strassen (ASTRA) als gleichwertig anerkennt.
+
+<sup>2</sup> Fahrzeugführer und Fahrzeugführerinnen mit Wohnsitz ausserhalb eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation, die von einem in der Schweiz niedergelassenen Unternehmen beschäftigt werden, wird der Fähigkeitsausweis ohne Prüfung erteilt, wenn sie die Voraussetzungen nach Absatz 1 Buchstabe a oder b erfüllen.
 
 ###### Art. 8 Zuständige Behörde
 
@@ -95,20 +117,22 @@ Die Fähigkeitsausweise werden erteilt:
 - a. vom Wohnsitzkanton;
 - b. bei Personen mit Wohnsitz im Ausland vom Kanton, in dem das Unternehmen niedergelassen ist, das die Personen beschäftigt.
 
-###### Art. 9 Gültigkeitsdauer und Erteilung[^6]
+###### Art. 9 Gültigkeitsdauer und Erteilung[^21]
 
 <sup>1</sup> Der Fähigkeitsausweis ist fünf Jahre gültig.
 
 <sup>2</sup> Er wird um jeweils fünf Jahre verlängert, wenn der Inhaber oder die Inhaberin den Besuch der Weiterbildung nach den Artikeln 16–20 nachweist.
 
+<sup>2bis</sup> Personen, die bereits im Besitz des Fähigkeitsausweises für den Personentransport oder des Fähigkeitsausweises für den Gütertransport sind und die zweite Kategorie mittels einer Prüfung nach Artikel 13 Absatz 1 oder 2 erwerben, wird ein Fähigkeitsausweis für den Personen- und den Gütertransport erteilt. Dieser ist ab dem Prüfungsdatum des Erwerbs der zweiten Kategorie fünf Jahre gültig. Weiterbildungskurse, die vor diesem Prüfungsdatum besucht worden sind, dürfen nicht an diese Weiterbildungsperiode angerechnet werden.[^22]
+
 <sup>3</sup>
 
 Die Erteilung des Fähigkeitsausweises erfolgt unter Angabe der Gültigkeitsdauer mittels:
 
-- a. Eintrag als Zusatzangabe im Führerausweis (Art. 24*c* Bst. e der Verkehrszulassungsverordnung vom 27. Okt. 1976[^7], VZV); oder
-- b. Ausstellung einer separaten Karte nach dem Modell des Fahrerqualifizierungsnachweises nach Anhang II der Richtlinie 2003/59/EG[^8].[^9]
+- a. Eintrag als Zusatzangabe im Führerausweis (Art. 24*c* Bst. e der Verkehrszulassungsverordnung vom 27. Okt. 1976[^23], VZV); oder
+- b.[^24] Ausstellung einer separaten Karte nach dem Modell des Fahrerqualifizierungsnachweises nach Anhang II der Richtlinie 2003/59/EG[^25].[^26]
 
-<sup>4</sup> Die Angaben auf der separaten Karte müssen mit denjenigen auf dem zugrunde liegenden Führerausweis übereinstimmen. Bei einem allfälligen Ersatz des Führerausweises muss eine neue Karte beantragt werden.[^10]
+<sup>4</sup> Die Angaben auf der separaten Karte müssen mit denjenigen auf dem zugrunde liegenden Führerausweis übereinstimmen. Bei einem allfälligen Ersatz des Führerausweises muss eine neue Karte beantragt werden.[^27]
 
 # 3. Abschnitt: Prüfungen
 
@@ -118,11 +142,11 @@ An der Theorieprüfung und an der praktischen Prüfung haben die Kandidaten und 
 
 ###### Art. 11 Zulassung zur Prüfung
 
-<sup>1</sup> Zur Theorieprüfung wird zugelassen, wer den Lernfahrausweis der entsprechenden Kategorie oder Unterkategorie besitzt. Die Inhaber und Inhaberinnen eines Führerausweises der Kategorie C oder der Unterkategorie C1, die den Fähigkeitsausweis für den Personentransport erwerben wollen, werden zur Theorieprüfung zugelassen, wenn sie das Mindestalter für den Erwerb eines Führerausweises der Kategorie D oder der Unterkategorie D1 (Art. 6 Abs. 1 Bst. e VZV[^11]) erreicht haben.
+<sup>1</sup> Zur Theorieprüfung wird zugelassen, wer den Lernfahrausweis der entsprechenden Kategorie oder Unterkategorie besitzt. Die Inhaber und Inhaberinnen eines Führerausweises der Kategorie C oder der Unterkategorie C1, die den Fähigkeitsausweis für den Personentransport erwerben wollen, werden zur Theorieprüfung zugelassen, wenn sie das Mindestalter für den Erwerb eines Führerausweises der Kategorie D oder der Unterkategorie D1 (Art. 6 Abs. 1 Bst. e VZV[^28]) erreicht haben.
 
 <sup>2</sup> Zum allgemeinen Teil der praktischen Prüfung (Art. 14 Abs. 2) wird zugelassen, wer die Theorieprüfung nach Artikel 12 bestanden hat und den Lernfahrausweis oder den Führerausweis für das verwendete Fahrzeug besitzt. Die Zulassung zur Prüfungsfahrt nach Artikel 14 Absatz 3 richtet sich nach Anhang 12 Ziffer I VZV.
 
-<sup>3</sup> Zu einer kombinierten Prüfung (Art. 14<sup>bis</sup>) wird zugelassen, wer die Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe a bestanden hat und den Lernfahrausweis oder den Führerausweis für das verwendete Fahrzeug besitzt. Die Zulassung zur Prüfungsfahrt nach Artikel 14 Absatz 3 richtet sich nach Anhang 12 Ziffer I VZV.[^12]
+<sup>3</sup> Zu einer kombinierten Prüfung (Art. 14<sup>bis</sup>) wird zugelassen, wer die Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe a bestanden hat und den Lernfahrausweis oder den Führerausweis für das verwendete Fahrzeug besitzt. Die Zulassung zur Prüfungsfahrt nach Artikel 14 Absatz 3 richtet sich nach Anhang 12 Ziffer I VZV.[^29]
 
 ###### Art. 12 Theorieprüfung
 
@@ -133,7 +157,7 @@ Die Theorieprüfung beinhaltet:
 - a. Multiple-choice-Fragen, Fragen mit direkter Antwort oder eine Kombination beider Systeme; und
 - b. eine Erörterung von Praxissituationen.
 
-<sup>2</sup> Die Bewerber und Bewerberinnen um einen Fähigkeitsausweis für den Personentransport oder einen Fähigkeitsausweis für den Gütertransport müssen mindestens eine Frage zu jedem der nach dem Anhang für alle Kategorien und Unterkategorien erforderlichen Kenntnisbereiche beantworten, ausgenommen Ziffer 1.3.
+<sup>2</sup> Die Bewerber und Bewerberinnen um einen Fähigkeitsausweis für den Personentransport oder einen Fähigkeitsausweis für den Gütertransport müssen mindestens eine Frage zu jedem der nach dem Anhang für alle Kategorien und Unterkategorien erforderlichen Kenntnisbereiche beantworten, ausgenommen Ziffer 2.113.[^30]
 
 <sup>3</sup> Die Bewerber und Bewerberinnen um den Fähigkeitsausweis für den Personentransport müssen zusätzlich mindestens eine Frage zu jedem der nach dem Anhang für die Kategorie D und die Unterkategorie D1 erforderlichen Kenntnisbereiche beantworten.
 
@@ -147,25 +171,25 @@ Die Theorieprüfung beinhaltet:
 
 <sup>2</sup> Die Inhaber und Inhaberinnen des Fähigkeitsausweises für den Gütertransport, die den Fähigkeitsausweis für den Personentransport erwerben wollen, müssen ausschliesslich die Prüfungsfragen nach Artikel 12 Absatz 3 beantworten.
 
-<sup>3</sup> Die Inhaber und Inhaberinnen eines Fachausweises nach dem dritten Abschnitt der Verordnung vom 1. November 2000[^13] über die Zulassung als Strassentransport-unternehmung im Personen- und Güterverkehr sind von jenen Prüfungsteilen befreit, für die sie bereits qualifiziert sind.
+<sup>3</sup> Die Inhaber und Inhaberinnen eines Fachausweises nach dem dritten Abschnitt der Verordnung vom 1. November 2000[^31] über die Zulassung als Strassentransport-unternehmung im Personen- und Güterverkehr sind von jenen Prüfungsteilen befreit, für die sie bereits qualifiziert sind.
 
 ###### Art. 14 Praktische Prüfung
 
 <sup>1</sup> Die praktische Prüfung besteht aus einem allgemeinen Teil und einer Prüfungsfahrt.
 
-<sup>2</sup> Der allgemeine Teil muss von allen Bewerbern und Bewerberinnen um einen Fähigkeitsausweis absolviert werden. Er muss sich mindestens auf die Ziffern 1.4, 1.5, 1.6, 3.2, 3.3 und 3.5 des Anhangs erstrecken und dauert mindestens 30 Minuten. Es ist ein Fahrzeug der Kategorie oder Unterkategorie, mit der die Personen- oder Gütertransporte durchgeführt werden sollen, zu verwenden.
+<sup>2</sup> Der allgemeine Teil muss von allen Bewerbern und Bewerberinnen um einen Fähigkeitsausweis absolviert werden. Er muss sich mindestens auf die Ziffern 2.121, 2.141, 2.142, 2.312, 2.313 und 2.315 des Anhangs erstrecken und dauert mindestens 30 Minuten. Es ist ein Fahrzeug der Kategorie oder Unterkategorie, mit der die Personen- oder Gütertransporte durchgeführt werden sollen, zu verwenden.[^32]
 
-<sup>3</sup> Die Prüfungsfahrt muss von Inhabern und Inhaberinnen des Führerausweises der Unterkategorie C1 oder D1 absolviert werden. Auf der Prüfungsfahrt wird festgestellt, ob sie sowohl zu einer rücksichtsvollen und sicherheitsbewussten als auch zu einer umweltschonenden und energieeffizienten Fahrweise fähig sind. Die Prüfungsfahrt muss mindestens 30 Minuten dauern. Es ist ein Motorfahrzeug zu verwenden, das die Anforderungen an ein Prüfungsfahrzeug der entsprechenden Unterkategorie (Anhang 12 Ziff. V VZV[^14]) erfüllt.
+<sup>3</sup> Die Prüfungsfahrt muss von Inhabern und Inhaberinnen des Führerausweises der Unterkategorie C1 oder D1 absolviert werden. Auf der Prüfungsfahrt wird festgestellt, ob sie sowohl zu einer rücksichtsvollen und sicherheitsbewussten als auch zu einer umweltschonenden und energieeffizienten Fahrweise fähig sind. Die Prüfungsfahrt muss mindestens 30 Minuten dauern. Es ist ein Motorfahrzeug zu verwenden, das die Anforderungen an ein Prüfungsfahrzeug der entsprechenden Unterkategorie (Anhang 12 Ziff. V VZV[^33]) erfüllt.
 
-###### Art. 14<sup>bis</sup>[^15] Kombinierte Prüfung
+###### Art. 14<sup>bis</sup>[^34] Kombinierte Prüfung
 
 Der Teil der Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe b und der allgemeine Teil der praktischen Prüfung nach Artikel 14 Absatz 2 können zu einer kombinierten Prüfung verknüpft werden.
 
 ###### Art. 15 Wiederholung
 
-<sup>1</sup> Wer die Theorieprüfung oder den allgemeinen Teil der praktischen Prüfung (Art. 14 Abs. 2) nicht besteht, kann die nicht bestandenen Teile zweimal wiederholen.
+<sup>1</sup> Wer die Theorieprüfung oder den allgemeinen Teil der praktischen Prüfung (Art. 14 Abs. 2) nicht besteht, kann die nicht bestandenen Teile beliebig oft wiederholen. [^35]
 
-<sup>2</sup> Die Wiederholung der Prüfungsfahrt (Art. 14 Abs. 3) richtet sich nach Artikel 23 VZV[^16].
+<sup>2</sup> Die Wiederholung der Prüfungsfahrt (Art. 14 Abs. 3) richtet sich nach Artikel 23 VZV[^36].
 
 # 4. Abschnitt: Weiterbildung
 
@@ -177,18 +201,13 @@ Der Teil der Theorieprüfung nach Artikel 12 Absatz 1 Buchstabe b und der allgem
 
 <sup>3</sup> Den Inhabern und Inhaberinnen eines Fähigkeitsausweises für den Personentransport oder eines Fähigkeitsausweises für den Gütertransport, dessen Gültigkeit abgelaufen ist, ist die Verlängerung einzutragen, wenn sie eine vollständige Weiterbildung absolviert haben. Weiterbildungskurse, die in den vorangegangenen fünf Jahren besucht wurden, sind an die 35 Stunden anzurechnen.
 
-###### Art. 17 Ziel und Inhalt
+###### Art. 17[^37] Ziel und Durchführung
 
-<sup>1</sup> Mit dem Besuch der Weiterbildung sollen die zur Durchführung von Personen- oder Gütertransporten erforderlichen Kenntnisse und Fähigkeiten nach dem Anhang auf dem neuesten Stand gehalten werden.
+<sup>1</sup> Mit dem Besuch der Weiterbildung sollen die zur Durchführung von Personen- oder Gütertransporten erforderlichen Kenntnisse und Fähigkeiten nach dem Anhang Ziffer 2 auf dem neuesten Stand gehalten und damit die Handlungskompetenzen nach dem Anhang Ziffer 1 optimiert werden.
 
-<sup>2</sup>
+<sup>2</sup> Die Durchführung der Weiterbildung ist im Anhang Ziffer 3 geregelt.
 
-Die Weiterbildung hat aus theoretischen und praktischen Lerninhalten zu bestehen. Zu vermitteln sind Themen, die:
-
-- a. für alle Fahrer und Fahrerinnen gelten, wobei verkehrssicherheitsrelevante Themen und Strategien für eine umweltverträgliche und energieeffiziente Verwendung des Fahrzeugs vorrangig zu vermitteln sind; und
-- b. auf das Branchenprofil des betreffenden Fahrers oder der betreffenden Fahrerin zugeschnitten sind.
-
-###### Art. 18 Dauer
+###### Art. 18 Dauer und Aufbau[^38]
 
 <sup>1</sup> Wer den Fähigkeitsausweis für den Personentransport oder den Fähigkeitsausweis für den Gütertransport oder beide besitzt, muss für deren Verlängerung den Besuch von 35 Stunden Weiterbildung nachweisen.
 
@@ -203,7 +222,7 @@ Die Weiterbildungsstätten haben den Teilnehmern und Teilnehmerinnen den Kursbes
 Ausländische Bescheinigungen über den Besuch einer Weiterbildung werden als gleichwertig anerkannt, wenn:
 
 - a. die Weiterbildung ganz oder teilweise während der Beschäftigung bei einem im Ausland niedergelassenen Unternehmen besucht wurde; und
-- b. die Kursveranstalterin in einem Mitgliedstaat der Europäischen Gemeinschaft oder der Europäischen Freihandelsassoziation als Anbieterin von Weiterbildungskursen nach Anhang I Abschnitt 5 der Richtlinie 2003/59/EG zugelassen ist.
+- b.[^39] die Kursveranstalterin in einem Mitgliedstaat der Europäischen Union oder der Europäischen Freihandelsassoziation als Anbieterin von Weiterbildungskursen nach Anhang I Abschnitt 5 der Richtlinie 2003/59/EG[^40] zugelassen ist.
 
 # 5. Abschnitt: Weiterbildungsstätten
 
@@ -241,13 +260,11 @@ Die Bewilligung wird erteilt, wenn der Gesuchsteller oder die Gesuchstellerin:
 - b. während mindestens drei Jahren in einem Beruf tätig war, der in die Lage versetzt, die erforderlichen Kenntnisse und Fähigkeiten zu vermitteln;
 - c. nach dem bisherigen Verhalten Gewähr für eine einwandfreie Berufsausübung bietet.
 
-<sup>5</sup> Wer praktische Weiterbildungskurse erteilen will, muss zusätzlich Inhaber oder Inhaberin einer Fahrlehrerbewilligung sein, die zur Erteilung von Fahrunterricht mit einem Motorfahrzeug oder einer Fahrzeugkombination der Kategorien C, D, CE und DE sowie der Unterkategorien C1, D1, C1E und D1E berechtigt, oder die Ausbildungsbewilligung nach Artikel 20 Absatz 2 VZV[^17] besitzen beziehungsweise den Besuch eines gleichwertigen Kurses nachweisen.[^18]
+<sup>5</sup> Wer praktische Weiterbildungskurse erteilen will, muss zusätzlich Inhaber oder Inhaberin einer Fahrlehrerbewilligung sein, die zur Erteilung von Fahrunterricht mit einem Motorfahrzeug oder einer Fahrzeugkombination der Kategorien C, D, CE und DE sowie der Unterkategorien C1, D1, C1E und D1E berechtigt, oder die Ausbildungsbewilligung nach Artikel 20 Absatz 2 VZV[^41] besitzen beziehungsweise den Besuch eines gleichwertigen Kurses nachweisen.[^42]
 
 <sup>6</sup> Die Bewilligung kann entzogen werden, wenn der Inhaber oder die Inhaberin die Voraussetzungen nach Absatz 4 Buchstaben a und c oder Absatz 5 nicht mehr erfüllt.
 
-###### Art. 24 Verwendung von Fahrsimulatoren
-
-Ein Teil der Weiterbildung kann in Fahrsimulatoren vermittelt werden, wenn diese die Anforderungen der Fahrlehrerverordnung vom 28. September 2007[^19] erfüllen.
+###### Art. 24[^43]
 
 # 6. Abschnitt: Strafbestimmung
 
@@ -273,37 +290,21 @@ Die Kantone:
 
 <sup>2</sup> Sie können die Erfüllung dieser Aufgaben Dritten übertragen.
 
-<sup>3</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Zur Vermeidung von Härtefällen kann es Ausnahmen von einzelnen Bestimmungen bewilligen.
+<sup>3</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Zur Vermeidung von Härtefällen kann es generelle, abstrakte Ausnahmen von einzelnen Bestimmungen bewilligen.[^44]
 
-###### Art. 27 Übergangsbestimmungen
+###### Art. 27[^45]
 
-<sup>1</sup> und <sup>2</sup> …[^20]
+###### Art. 27a[^46] Übergangsbestimmungen zur Änderung vom 22. Oktober 2008
 
-<sup>3</sup> Personen, die vor dem 1. September 2009 im Besitz des Führerausweises der Kategorie C oder D oder der Unterkategorie C1 oder D1 sind, können sich die berufsbezogenen Weiterbildungskurse, die sie ab dem 1. Januar 2007 besucht haben, an die Weiterbildung nach den Artikeln 16–20 anrechnen lassen, wenn sie schriftlich dokumentieren können, dass die besuchte Weiterbildung Themen nach dem Anhang beinhaltet.
+<sup>1</sup> Personen, die den Führerausweis der Kategorie C oder der Unterkategorie C1 <br>vor dem 1. September 2009 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Gütertransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^47]
 
-<sup>4</sup> Die Zulassungsbehörden können Unternehmen, die als Weiterbildungsstätte anerkannt werden wollen, eine provisorische Bewilligung zur Durchführung von Weiterbildungskursen erteilen, wenn sie bisher im Rahmen der Mindestausbildung zum Erwerb eines Führerausweises der Kategorie C oder D als Kursveranstalterinnen anerkannt sind (Art. 6 Abs. 3<sup>bis</sup> und Art. 8 Abs. 2<sup>bis</sup> VZV[^21]) und glaubhaft machen, dass sie die Voraussetzungen von Artikel 21 erfüllen. Die provisorische Bewilligung gilt bis zur ordentlichen Anerkennung als Weiterbildungsstätte, längstens aber für zwei Jahre. Ab dem 1. September 2011 dürfen keine provisorischen Bewilligungen mehr erteilt werden.
+<sup>2</sup> ...[^48]
 
-###### Art. 27a[^22] Übergangsbestimmungen zur Änderung vom 22. Oktober 2008
-
-<sup>1</sup>
-
-Personen, die den Führerausweis der Kategorie C oder der Unterkategorie C1 vor dem 1. September 2009 erworben haben, benötigen den Fähigkeitsausweis für den Gütertransport erst ab dem 1. September 2014. Ist die Weiterbildung nach den Artikeln 16–20 nachgewiesen, so wird der Fähigkeitsausweis auf Gesuch hin ohne weitere Prüfung erteilt:
-
-- a. bei Gesuchen vor dem 1. September 2014 mit einer Befristung bis zum 31. August 2019;
-- b. bei Gesuchen ab dem 1. September 2014 mit fünfjähriger Befristung.
-
-<sup>2</sup> Personen, die das Gesuch um den Lernfahrausweis oder Führerausweis der Kategorie C oder der Unterkategorie C1 vor dem 1. September 2009 gestellt haben, legen die Führerprüfung nach dem bisherigen Recht ab. Nach bestandener Führerprüfung wird der Fähigkeitsausweis ohne weitere Prüfung mit fünfjähriger Befristung erteilt.
-
-<sup>3</sup>
-
-Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 vor dem 1. September 2008 erworben haben, benötigen den Fähigkeitsausweis für den Personentransport erst ab dem 1. September 2013. Ist die Weiterbildung nach den Artikeln 16–20 nachgewiesen, so wird der Fähigkeitsausweis auf Gesuch hin ohne weitere Prüfung erteilt:
-
-- a. bei Gesuchen vor dem 1. September 2013 mit Befristung bis zum 31. August 2018;
-- b. bei Gesuchen ab dem 1. September 2013 mit fünfjähriger Befristung.
+<sup>3</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 <br>vor dem 1. September 2008 erworben haben und die Weiterbildung nach den Artikeln 16‒20 nachweisen, wird der Fähigkeitsausweis für den Personentransport auf Gesuch hin ohne weitere Prüfung mit fünfjähriger Befristung erteilt.[^49]
 
 <sup>4</sup> Personen, die den Führerausweis der Kategorie D oder der Unterkategorie D1 in der Zeit vom 1. September 2008 bis zum 31. August 2009 erworben haben, wird der Fähigkeitsausweis für den Personentransport ohne weitere Prüfung mit fünfjähriger Befristung erteilt.
 
-<sup>5</sup> Personen, die das Gesuch um den Lernfahrausweis oder Führerausweis der Kategorie D oder der Unterkategorie D1 vor dem 1. September 2009 gestellt haben, legen die Führerprüfung nach dem bisherigen Recht ab. Nach bestandener Führerprüfung wird der Fähigkeitsausweis ohne weitere Prüfung mit fünfjähriger Befristung erteilt.
+<sup>5</sup> ...[^50]
 
 ###### Art. 28 Inkrafttreten
 
@@ -393,7 +394,7 @@ Kategorien C und CE sowie Unterkategorien C1 und C1E
   - – Verpflichtungen im Rahmen von Musterverträgen
   - – Erstellen von Beförderungsdokumenten
   - – Genehmigungen im internationalen Verkehr
-  - – Verpflichtungen im Rahmen des Übereinkommens vom 19. Mai 1956[^23] über den Beförderungsvertrag im internationalen Strassengüterverkehr
+  - – Verpflichtungen im Rahmen des Übereinkommens vom 19. Mai 1956[^51] über den Beförderungsvertrag im internationalen Strassengüterverkehr
   - – Erstellen des internationalen Frachtbriefs
   - – Internationaler Güterverkehr
   - – Besondere Begleitdokumente
@@ -468,25 +469,53 @@ Kategorien D und DE sowie Unterkategorien D1 und D1E
   - – Organisation der wichtigsten Arten von Personentransportunternehmen
 
 [^1]: SR 741.01
-[^2]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^3]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^4]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^5]: Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15. Juli 2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. L 226 vom 10.9.2003, S. 4, zuletzt geändert durch die Richtlinie 2006/103/EG (ABl. L 363 vom 20.12.2006, S. 344).
+[^2]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^3]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^4]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^6]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^7]: SR 741.51
-[^8]: Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15. Juli 2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates (ABl. L 226 vom 10.9.2003, S. 4)
-[^9]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^10]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^11]: SR 741.51
-[^12]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^13]: SR 744.103
-[^14]: SR 741.51
-[^15]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^16]: SR 741.51
-[^17]: SR 741.51
-[^18]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^19]: SR 741.522
-[^20]: Aufgehoben durch Ziff. I der V vom 22. Okt. 2008, mit Wirkung seit 1. Sept. 2009 (AS 2008 5571).
-[^21]: SR 741.51
-[^22]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
-[^23]: SR 0.741.611
+[^7]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^8]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^9]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^10]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^11]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^12]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^13]: SR 741.11
+[^14]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^15]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^16]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^17]: Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15. Juli 2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. L 226 vom 10.9.2003, S. 4; zuletzt geändert durch Richtlinie (EU) 2018/645, ABl. L 112 vom 2.5.2018, S. 29.
+[^18]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^19]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^20]: Siehe Fussnote zu Art. 5.
+[^21]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^22]: Eingefügt durch Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^23]: SR 741.51
+[^24]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^25]: Siehe Fussnote zu Art. 5.
+[^26]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^27]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^28]: SR 741.51
+[^29]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^30]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^31]: SR 744.103
+[^32]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^33]: SR 741.51
+[^34]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^35]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^36]: SR 741.51
+[^37]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^38]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^39]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^40]: Siehe Fussnote zu Art. 5.
+[^41]: SR 741.51
+[^42]: Fassung gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^43]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^44]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^45]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^46]: Eingefügt gemäss Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Sept. 2009 (AS 2008 5571).
+[^47]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^48]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^49]: Fassung gemäss Ziff. I der V vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 893).
+[^50]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 893).
+[^51]: SR 0.741.611
