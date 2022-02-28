@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "725.1"
 title: "Dekret über das Baubewilligungsverfahren"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/202020/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20365"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD)
-vom 22.03.1994 (Stand 01.08.2020)
+vom 22.03.1994 (Stand 01.03.2022)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 143 Absatz 1 Buchstabe b des Baugesetzes vom 9. Juni
@@ -28,8 +28,8 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1
-Das Dekret regelt das Baubewilligungsverfahren für Bauten, Anlagen und Vorkehren auf und unter der Erdoberfläche und in Gewässern (Kurzbezeichnung:
-Bauvorhaben).
+Das Dekret regelt das Baubewilligungsverfahren für Bauten, Anlagen und
+Vorkehren auf und unter der Erdoberfläche und in Gewässern (Kurzbezeichnung: Bauvorhaben).
 2
 
 Soweit das Dekret nichts anderes bestimmt, gilt das Gesetz über die Verwaltungsrechtspflege.
@@ -40,8 +40,8 @@ Bedarf ein Bauvorhaben neben der Baubewilligung weiterer behördlicher Entscheid
 Art. 2
 Baubeginn
 1
-Mit der Ausführung von Bauvorhaben, die eine Baubewilligung benötigen, darf
-erst begonnen werden, wenn sie rechtskräftig bewilligt sind oder der Baubeginn vorzeitig gestattet ist.
+Mit der Ausführung von Bauvorhaben, die eine Baubewilligung benötigen,
+darf erst begonnen werden, wenn sie rechtskräftig bewilligt sind oder der Baubeginn vorzeitig gestattet ist.
 2
 
 Ein Bauvorhaben gilt als begonnen
@@ -97,17 +97,12 @@ Art. 6 *
 2. Einzelne Bauvorhaben
 1
 Keiner Baubewilligung bedürfen unter Vorbehalt von Artikel 7
-a*
-
-b
-
-unbeheizte Bauten mit einer Grundfläche von höchstens zehn Quadratmetern und einer Höhe von höchstens 2,50 Metern, die weder bewohnt
+a * unbeheizte Bauten mit einer Grundfläche von höchstens zehn Quadratmetern und einer Höhe von höchstens 2,50 Metern, die weder bewohnt
 sind noch gewerblich genutzt werden und die funktionell zu einer Hauptbaute gehören;
+b
 kleine Nebenanlagen wie mobile Einfriedungen, kurze Sichtschutzwände
 bis zu zwei Metern Höhe, Unterstände bei Haltestellen des öffentlichen
-Verkehrs, Feuerstellen, auf zwei Seiten offene, ungedeckte Gartensitzplätze, unbeheizte Schwimmbecken bis zu 15 Quadratmeter Fläche, beheizte
-Schwimmbecken bis zu acht Kubikmeter Inhalt, Pergolen, Gartencheminées, Brunnen, Teiche, künstlerische Plastiken, Sandkästen für Kinder,
-Gehege oder kleine Ställe für einzelne Kleintiere;
+Verkehrs, Feuerstellen, auf zwei Seiten offene, ungedeckte Gartensitzplätze, unbeheizte Schwimmbecken bis zu 15 Quadratmeter Fläche, beheizte Schwimmbecken bis zu acht Kubikmeter Inhalt, Pergolen, Gartencheminées, Brunnen, Teiche, künstlerische Plastiken, Sandkästen für Kinder, Gehege oder kleine Ställe für einzelne Kleintiere;
 
 3
 
@@ -139,7 +134,8 @@ das Aufstellen von Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen
 sowie das Lagern von Material während einer Dauer von bis zu drei Monaten pro Kalenderjahr;
 das Aufstellen während der Nichtbetriebszeit von einzelnen Mobilheimen,
 Wohnwagen oder Booten auf bestehenden Abstellflächen;
-das Aufstellen einer kleinen Fahrnisbaute wie eine Verpflegungs- und Verkaufsstätte, eine Servicestation für Sport- und Freizeitgeräte oder ein
+das Aufstellen einer kleinen Fahrnisbaute wie eine Verpflegungs- und
+Verkaufsstätte, eine Servicestation für Sport- und Freizeitgeräte oder ein
 Kleinskilift während einer Dauer von bis zu sechs Monaten pro Kalenderjahr;
 das Abstellen von Fahrzeugen von Fahrenden während einer Dauer von
 bis zu sechs Monaten pro Kalenderjahr an Standorten, welche die
@@ -202,9 +198,11 @@ Geschäftsöffnungszeiten aufgestellt sind,
 g
 bis zu insgesamt 1,2 Quadratmetern grosse Werbeanlagen für den Verkauf oder für Dienstleistungen auf landwirtschaftlichen Produktionsbetrieben,
 h
-innerorts auf Baugrundstücken Unternehmerreklamen sowie Vermietungsund Verkaufsreklamen bis zu insgesamt zwölf Quadratmetern ab Baubeginn bis sechs Monate nach Bauabnahme,
+innerorts auf Baugrundstücken Unternehmerreklamen sowie Vermietungs- und Verkaufsreklamen bis zu insgesamt zwölf Quadratmetern ab
+Baubeginn bis sechs Monate nach Bauabnahme,
 i
-innerorts Reklamen für Veranstaltungen, Wahlen und Abstimmungen während höchstens sechs Wochen vor und bis fünf Tage nach der Veranstaltung.
+innerorts Reklamen für Veranstaltungen, Wahlen und Abstimmungen
+während höchstens sechs Wochen vor und bis fünf Tage nach der Veranstaltung.
 2
 Baubewilligungsfrei sind auch alle Vorhaben, die von gleicher oder geringerer
 Bedeutung sind als die in Absatz 1 genannten Vorhaben.
@@ -230,7 +228,8 @@ Anlagen zur Gewinnung erneuerbarer Energie nach Artikel 6 Absatz 1 Buchstabe f a
 Art. 7a *
 Meldepflicht für Solaranlagen
 1
-Die Bauherrschaft meldet der Baupolizeibehörde Bauvorhaben für baubewilligungsfreie Solaranlagen spätestens sieben Arbeitstage vor Baubeginn.
+Die Bauherrschaft meldet der Baupolizeibehörde Bauvorhaben für baubewilligungsfreie Solaranlagen spätestens sieben Arbeitstage vor Baubeginn im
+kantonalen Übermittlungssystem. *
 2
 
 Die Meldung muss folgende Angaben enthalten:
@@ -246,7 +245,7 @@ Grösse der Anlage.
 Es ist ein Plan mit Angabe des Massstabs und der Nordrichtung beizulegen.
 4
 
-Es ist das amtliche Formular zu verwenden.
+…*
 
 3 Zuständigkeit
 Art. 8
@@ -290,12 +289,12 @@ e * die Haustechnik,
 f * den energietechnischen Massnahmennachweis,
 g * die Prüfung der technischen Belange der Feuerpolizei und des Zivilschutzes,
 h * die Ausnahmebewilligung für das Bauen ausserhalb der Bauzone nach
-dem Bundesgesetze vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)2),
+dem Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)2),
 i * den Entscheid über die Zonenkonformität einer Baute ausserhalb der
 Bauzone,
 k * die Ausnahme nach Artikel 26 oder 28 BauG, nach Artikel 81 des
 Strassengesetzes vom 4. Juni 2008 (SG) 3) oder nach Artikel 62 Absatz 3
-des Kantonalen Energiegesetzes vom 15. Mai 2011 (KEnG)4) oder
+des Kantonalen Energiegesetzes vom 15. Mai 2011 (KEnG) 4) oder
 l * die Genehmigung des Bundesamts für Strassen (ASTRA) zu Reklamestandorten im Nationalstrassenbereich nach Artikel 99 Absatz 1 SSV.
 2
 Die Baubewilligungskompetenz der kleinen Gemeinden entfällt und die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig, wenn das Vorhaben eine Umweltverträglichkeitsprüfung erfordert oder die Baukosten eine
@@ -303,10 +302,10 @@ Million Franken übersteigen. Die Direktion für Inneres und Justiz kann diesen
 Betrag dem Baukostenindex anpassen. *
 3
 
-Ist sie nicht offensichtlich selbst zuständig, stellt die kleine Gemeinde der Regierungsstatthalterin oder dem Regierungsstatthalter innert sieben Arbeitstagen
-nach Eingang eine Kopie des Baugesuchs und des Situationsplans zu. Ist die
-kleine Gemeinde nicht zuständig, erklärt sich die Regierungsstatthalterin oder
-der Regierungsstatthalter innert sieben Arbeitstagen für zuständig.
+Ist sie nicht offensichtlich selbst zuständig, meldet die kleine Gemeinde der
+Regierungsstatthalterin oder dem Regierungsstatthalter innert sieben Arbeitstagen den Eingang des Baugesuchs. Ist die kleine Gemeinde nicht zuständig,
+erklärt sich die Regierungsstatthalterin oder der Regierungsstatthalter innert
+sieben Arbeitstagen für zuständig. *
 1)
 2)
 3)
@@ -332,45 +331,40 @@ Art. 10
 Baugesuch
 1. Form
 1
-Das Baugesuch ist der Gemeindeverwaltung einzureichen.
+Das Baugesuch ist im kantonalen Übermittlungssystem auszufüllen und zu
+übermitteln. *
 2
 
-Es ist das amtliche Formular zu verwenden, das von der Bauherrschaft, von
-den Projektverfassenden und bei Bauten auf fremdem Boden ausserdem von
-der Grundeigentümerin oder vom Grundeigentümer zu unterzeichnen ist.
+Es ist von der Bauherrschaft, von den Projektverfasserinnen und Projektverfassern und bei Bauten auf fremdem Boden ausserdem von der Grundeigentümerin oder vom Grundeigentümer zu unterzeichnen. *
 3
 
-Dem Baugesuch sind der Situationsplan (Art. 12 und 13), die Projektpläne
-(Art. 14) und die allenfalls erforderlichen weiteren Unterlagen (Art. 15) beizulegen. Alle Pläne sind zu datieren und von den Gesuchstellenden sowie von den
-Projektverfassenden zu unterzeichnen.
+Mit dem Baugesuch sind der Situationsplan (Art. 12 und 13), die Projektpläne
+(Art. 14) und die allenfalls erforderlichen weiteren Unterlagen (Art. 15) einzugeben. *
 3a
 
-Bei allen Bauvorhaben ist das Formular Erdbebensicherheit mit den darin geforderten Beilagen einzureichen. *
+Bei allen Bauvorhaben sind die Angaben zur Erdbebensicherheit mit den erforderlichen Beilagen einzugeben. *
 4
 
 Setzt die Bewilligung des Bauvorhabens die Erteilung einer Ausnahme voraus, so ist in der Baueingabe darum nachzusuchen. Das Ausnahmebegehren
 ist zu begründen.
 5
 
-Bei Bauvorhaben, die der Energie- oder Umweltschutzgesetzgebung unterstehen, sind die dort verlangten Unterlagen beizulegen.
+Bei Bauvorhaben, die der Energie- oder Umweltschutzgesetzgebung unterstehen, sind die dort verlangten Unterlagen einzugeben. *
 6
 
-Alle Gesuchsunterlagen sind in der nötigen Anzahl, mindestens aber in zweifacher Ausfertigung, einzureichen. Die Baubewilligungsbehörde kann weitere
-Doppel verlangen.
+Die Gesuchsunterlagen mit den Plänen sind in zweifacher Papierausfertigung, datiert und unterzeichnet bei der Gemeinde einzureichen. Diese sind
+rechtlich massgebend. Die Baubewilligungsbehörde kann weitere Doppel verlangen. *
 Art. 11
 2. Inhalt
 1
 Im Baugesuch sind zu bezeichnen
-a*
-
-b
-c
-
-Name und Adresse der Grundeigentümerin oder des Grundeigentümers,
+a * Name und Adresse der Grundeigentümerin oder des Grundeigentümers,
 der Bauherrschaft (allenfalls der Vertreterin oder des Vertreters), der
 Projektverfassenden sowie der für die baupolizeiliche Selbstdeklaration
 verantwortlichen Person,
+b
 die Bauparzelle mit der genauen Lage oder den Koordinaten und die Nutzungszone,
+c
 der Zweck, für den das Bauvorhaben bestimmt ist,
 
 725.1
@@ -409,14 +403,15 @@ Art. 12
 Situationsplan
 1. Form
 1
-Der Situationsplan ist im vermessenen Kantonsgebiet auf einer von der Nachführungsgeometerin oder vom Nachführungsgeometer unterzeichneten Kopie
-des Plans für das Grundbuch zu erstellen. Wo die amtliche Vermessung noch
-fehlt, zeichnen die Projektverfasserinnen und Projektverfasser den Situationsplan mit den Eintragungen, wie sie einem Plan für das Grundbuch entsprechen. *
-2
+Der Situationsplan ist im vermessenen Kantonsgebiet auf der Grundlage
+von aktuellen Daten der amtlichen Vermessung zu erstellen. Die Nachführungsgeometerin oder der Nachführungsgeometer bestätigt die Richtigkeit und
+die Aktualität des Situationsplans. *
+1a
 
-Die Projektverfasserinnen und Projektverfasser haben im Situationsplan die
-nach Artikel 13 verlangten baupolizeilichen Angaben einzutragen. Diese sind
-durch die Verwendung einer besonderen Farbe deutlich von den von der Nachführungsgeometerin oder vom Nachführungsgeometer bescheinigten Eintragungen zu unterscheiden. *
+Wo die amtliche Vermessung noch fehlt, zeichnen die Projektverfasserinnen
+und Projektverfasser den Situationsplan mit den Eintragungen, wie sie einem
+Plan für das Grundbuch entsprechen. *
+
 1)
 
 BSG 721.0
@@ -425,48 +420,46 @@ BSG 721.0
 
 725.1
 
+2
+
+Die Projektverfasserinnen und Projektverfasser haben im Situationsplan die
+nach Artikel 13 verlangten baupolizeilichen Angaben einzutragen. Diese sind
+durch die Verwendung einer besonderen Farbe deutlich von den von der Nachführungsgeometerin oder vom Nachführungsgeometer bescheinigten Eintragungen zu unterscheiden. *
 3
 
-Das zuständige Gemeindeorgan bestätigt auf dem Plan die Richtigkeit und
-die Vollständigkeit der baupolizeilichen Eintragungen, im nicht vermessenen
-Kantonsgebiet die Richtigkeit des gesamten Situationsplans.
+Das zuständige Gemeindeorgan bestätigt die Richtigkeit und die Vollständigkeit der baupolizeilichen Eintragungen, im nicht vermessenen Kantonsgebiet
+die Richtigkeit des gesamten Situationsplans. *
 Art. 13
 2. Inhalt
 1
 Der Situationsplan soll namentlich Aufschluss geben über
 a
-b*
-c
-d
-e*
-f*
-
-g
-h*
-i*
-
-1)
-2)
 
 Grenzen und Nummern der Bauparzelle und der Nachbarparzellen, die
 Namen ihrer Eigentümerinnen oder ihrer Eigentümer und die auf diesen
 Parzellen bereits vorhandenen oder bewilligten Bauten und Anlagen,
-die Nutzungszone, in welcher das Baugrundstück liegt, das Gefahrengebiet, das Schutzgebiet, den Gewässerraum, das Immissionsgebiet oder
+b * die Nutzungszone, in welcher das Baugrundstück liegt, das Gefahrengebiet, das Schutzgebiet, den Gewässerraum, das Immissionsgebiet oder
 den Übergangsbereich (Art. 6, 86, 87 BauG und Art. 4a WBG) 1),
+c
 den Massstab und die Nordrichtung sowie die Strassen- und Lokalnamen,
+d
 die Waldbaulinien, bei ihrem Fehlen die Waldränder nach effektivem Verlauf, sofern sie weniger als 30 m von den geplanten Bauten und Anlagen
 entfernt sind,
-die auf der Bauparzelle und den Nachbarparzellen vorhandenen Baudenkmäler, archäologischen Objekte oder anderen Objekte des besonderen Landschaftsschutzes,
-Lage und Grundfläche des Bauvorhabens und in Zahlen seine Abstände
+e * die auf der Bauparzelle und den Nachbarparzellen vorhandenen Baudenkmäler, archäologischen Objekte oder anderen Objekte des besonderen Landschaftsschutzes,
+f * Lage und Grundfläche des Bauvorhabens und in Zahlen seine Abstände
 von den Strassen, den Grenzen benachbarter Grundstücke und Gebäude,
 die Aussenmasse des Gebäudegrundrisses, die Lage des Fixpunkts sowie bei Anwendung der Gesamthöhe die Lage des Messpunkts,
+g
 die Zufahrt, die Abstellplätze für Fahrzeuge und, wo vorgeschrieben (Art.
 22 Abs. 2 und 23 BauG2)), den rollstuhlgängigen Zugang,
-die in den bestehenden oder öffentlich aufgelegten Überbauungs- oder
+h * die in den bestehenden oder öffentlich aufgelegten Überbauungs- oder
 Strassenplänen eingezeichneten Bau- und Strassenlinien, Baubereiche,
 Höhenkoten und öffentlichen Leitungen,
-die Gewässer, die Abstandslinie und das Überflutungsgebiet (Art. 7 Abs. 2
+i * die Gewässer, die Abstandslinie und das Überflutungsgebiet (Art. 7 Abs. 2
 WBG).
+
+1)
+2)
 
 BSG 751.11
 BSG 721.0
@@ -493,7 +486,7 @@ im Situationsplan einzutragenden Fixpunkt). Die Lage der Schnitte ist im
 Situationsplan oder im Erdgeschossgrundriss einzutragen;
 c * die Pläne sämtlicher Fassaden mit Markierung der Höhenlage von oberkant Erdgeschossboden und Eintragung der Fassaden- bzw. Gesamthöhe. Bei geschlossener Bauweise sind, soweit nötig, die Fassaden der anschliessenden Gebäude aufzuzeichnen;
 d * ein Umgebungsgestaltungsplan, wenn besondere Vorschriften über die
-Umgebungsgestaltung bestehen (Art. 14 BauG) 1), wenn das Bauvorhaben
+Umgebungsgestaltung bestehen (Art. 14 BauG) 2), wenn das Bauvorhaben
 die Anlage von Kinderspielplätzen, grösseren Spielflächen oder von Aufenthaltsbereichen erfordert (Art. 15 BauG) oder wenn das Bauvorhaben
 ein Baudenkmal, ein archäologisches Objekt oder ein anderes Objekt des
 besonderen Landschaftsschutzes betrifft (Art. 9a bis 10b BauG).
@@ -510,7 +503,7 @@ Bei Änderungen wie An-, Um- und Erweiterungsbauten muss aus den Plänen
 hervorgehen, welche Gebäudeteile bestehen bleiben, welche abgebrochen und
 welche neu erstellt werden sollen.
 
-1)
+2)
 
 BAG 721.0
 
@@ -544,7 +537,7 @@ Vorhaben den im Baubewilligungsverfahren zu prüfenden Vorschriften entspricht. 
 a
 b
 
-die Behörde, welche eine Überbauungsordnung genehmigt, die als Baubewilligung gilt (Art. 88 Abs. 6 BauG1)), oder
+die Behörde, welche eine Überbauungsordnung genehmigt, die als Baubewilligung gilt (Art. 88 Abs. 6 BauG2)), oder
 die Baubewilligungsbehörde mit Zustimmung des Amtes für Gemeinden
 und Raumordnung.
 
@@ -560,7 +553,7 @@ Die Profile sind stehenzulassen, bis über das Bauvorhaben endgültig entschiede
 
 Die Baubewilligungsbehörde kann für die Profilierung besondere Anordnungen treffen oder Erleichterungen gestatten, wenn wichtige Gründe dies erfordern. Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss
 aber gewährleistet sein.
-1)
+2)
 
 BSG 721.0
 
@@ -710,34 +703,31 @@ Veröffentlichung
 Die Baubewilligungsbehörde macht das Gesuch durch Veröffentlichung bekannt. Artikel 27 bleibt vorbehalten.
 2
 
-Die Veröffentlichung erfolgt in zwei aufeinanderfolgenden Nummern des amtlichen Anzeigers. Vorbehalten bleibt die Veröffentlichung im Amtsblatt, wenn die
-Gesetzgebung dies vorsieht. *
+Die Veröffentlichung erfolgt in zwei aufeinanderfolgenden Nummern des amtlichen Anzeigers. Vorbehalten bleibt die Veröffentlichung im Amtsblatt, wenn
+die Gesetzgebung dies vorsieht. *
 3
-
-Die Veröffentlichung enthält
 
 a
 b
-c
-d*
-e
-f
-g
-h*
-i*
+
+Die Veröffentlichung enthält
 
 die Namen der Gesuchstellenden und der Projektverfassenden,
 die Parzelle mit Angabe der genauen Lage oder der Koordinaten sowie
 die allgemeine Umschreibung des Bauvorhabens,
+c
 die Nutzungszone und eine allenfalls bestehende Überbauungsordnung,
-die betroffenen Schutzzonen, die Schutzgebiete und die in der Nutzungsordnung oder in Inventaren oder in Verzeichnissen bezeichneten Schutzobjekte,
+d * die betroffenen Schutzzonen, die Schutzgebiete und die in der Nutzungsordnung oder in Inventaren oder in Verzeichnissen bezeichneten Schutzobjekte,
+e
 die für das Bauvorhaben beanspruchten Ausnahmen,
+f
 die Bekanntgabe von Ort und Zeit der Auflage der Gesuchsakten, der Einsprachemöglichkeit, der Einsprachestelle und der Einsprachefrist,
+g
 die Androhung der Verwirkung von Lastenausgleichsansprüchen, die der
 Gemeindebehörde nicht innert der Einsprachefrist angemeldet werden
 (Art. 31 Abs. 4 Bst. a BauG),
-den Hinweis, dass Kollektiveinsprachen und vervielfältigte oder weitgehend identische Einsprachen anzugeben haben, wer befugt ist, die Einsprechergruppe rechtsverbindlich zu vertreten,
-den Hinweis, dass Verfügungen und Entscheide im amtlichen Anzeiger
+h * den Hinweis, dass Kollektiveinsprachen und vervielfältigte oder weitgehend identische Einsprachen anzugeben haben, wer befugt ist, die Einsprechergruppe rechtsverbindlich zu vertreten,
+i * den Hinweis, dass Verfügungen und Entscheide im amtlichen Anzeiger
 oder im Amtsblatt veröffentlicht werden können, wenn die Postzustellung
 wegen der grossen Zahl der Einsprachen mit unverhältnismässigem Aufwand verbunden wäre.
 
@@ -772,7 +762,7 @@ die Denkmalpflege (Denkmalpflegegesetz, DPG1)).
 3
 
 Die Mitteilung an die Nachbarinnen und Nachbarn sowie an die privaten Organisationen erfolgt mit eingeschriebenem Brief und enthält die in Artikel 26
-Absatz 3 genannten Angaben. Die Mitteilung an die kantonale Fachstelle erfolgt mit gewöhnlicher Post und unter Beilage einer Kopie der Gesuchsunterlagen.
+Absatz 3 genannten Angaben. Die Mitteilung an die kantonale Fachstelle erfolgt in elektronischer Form. *
 4
 
 Die Mitteilung kann unterbleiben, wenn die betroffenen Nachbarinnen und
@@ -806,8 +796,15 @@ Art. 28
 Auflage
 1
 Das Gesuch, die zugehörigen Pläne und die weiteren Unterlagen sind bis
-zum Ablauf der Einsprachefrist nach Artikel 31 bei der Gemeindeverwaltung zur
-Einsichtnahme aufzulegen.
+zum Ablauf der Einsprachefrist nach Artikel 31 bei der Gemeindeverwaltung in
+physischer und in elektronischer Form zur Einsichtnahme aufzulegen. *
+2
+
+Die Gemeinde gewährleistet die Einsichtnahme auf elektronischem Weg. Sie
+trifft Massnahmen zur Wahrung der Informationssicherheit und des Datenschutzes nach Massgabe der Datenschutzgesetzgebung. *
+3
+
+Massgebend sind die physischen Unterlagen. *
 
 8 Einsprache, Rechtsverwahrung
 Art. 29–30 *
@@ -844,14 +841,7 @@ Instruktion
 1
 Innert sieben Arbeitstagen seit Ablauf der Einsprachefrist stellt die Baubewilligungsbehörde je ein Doppel der Einsprachen und der Rechtsverwahrungen
 den Gesuchstellenden und den betroffenen Behörden zu.
-2
 
-Diese erhalten Gelegenheit zur schriftlichen Stellungnahme binnen zehn Tagen, längstens bis zur Einigungsverhandlung, wenn eine solche durchgeführt
-wird.
-3
-
-Bei offensichtlich unzulässigen oder unbegründeten Einsprachen kann die
-Baubewilligungsbehörde darauf verzichten, Stellungnahmen einzuholen.
 1)
 
 BSG 721.0
@@ -860,6 +850,14 @@ BSG 721.0
 
 18
 
+2
+
+Diese erhalten Gelegenheit zur schriftlichen Stellungnahme binnen zehn Tagen, längstens bis zur Einigungsverhandlung, wenn eine solche durchgeführt
+wird.
+3
+
+Bei offensichtlich unzulässigen oder unbegründeten Einsprachen kann die
+Baubewilligungsbehörde darauf verzichten, Stellungnahmen einzuholen.
 Art. 34
 2. Einigungsverhandlung
 1
@@ -895,32 +893,30 @@ Art. 36
 1
 Der Bauentscheid besteht aus der Begründung, dem Dispositiv und der
 Rechtsmittelbelehrung.
-2
-
-a
-b
-c
-
 1)
 2)
 3)
-
-Die Begründung enthält
-die Gründe für die Bedingungen und Auflagen der Baubewilligung,
-die Gründe für den Bauabschlag und
-die Stellungnahme zu den Einsprachen.
 
 BSG 721.0
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 
 19
-3
+2
 
 725.1
 
-Das Dispositiv enthält
+Die Begründung enthält
 
+a
+b
+c
+
+die Gründe für die Bedingungen und Auflagen der Baubewilligung,
+die Gründe für den Bauabschlag und
+die Stellungnahme zu den Einsprachen.
+3
+Das Dispositiv enthält
 a
 
 die Erteilung oder die Verweigerung der verlangten Ausnahmebewilligungen,
@@ -930,7 +926,7 @@ c
 die Bedingungen und Auflagen der Baubewilligung,
 d
 die weiteren Bewilligungen, die vor Baubeginn noch beigebracht werden
-müssen (Art. 2a BauG1)),
+müssen (Art. 2a BauG4)),
 e
 im Fall der Teilbaubewilligung die Gegenstände, die noch einer Bewilligung bedürfen,
 f
@@ -963,13 +959,7 @@ Die Baubewilligungsbehörde stellt der Nachführungsgeometerin oder dem
 Nachführungsgeometer Kopien der Baubewilligungen unter Beilage einer Situationsplankopie zu. Ausgenommen sind Baubewilligungen für Vorkehren im
 Innern von bestehenden Bauten und Anlagen.
 
-10 Geltung und Befristung der Baubewilligung
-Art. 38
-Bedeutung; Geltung
-1
-Die Baubewilligung berechtigt zur Ausführung des bewilligten Vorhabens, sobald sie und die weiteren erforderlichen Bewilligungen unanfechtbar geworden
-sind.
-1)
+4)
 
 BSG 721.0
 
@@ -977,6 +967,12 @@ BSG 721.0
 
 20
 
+10 Geltung und Befristung der Baubewilligung
+Art. 38
+Bedeutung; Geltung
+1
+Die Baubewilligung berechtigt zur Ausführung des bewilligten Vorhabens, sobald sie und die weiteren erforderlichen Bewilligungen unanfechtbar geworden
+sind.
 2
 
 Die Baubewilligung gilt für die Gesuchstellenden und die Eigentümerinnen
@@ -1019,15 +1015,15 @@ die Bauherrschaft die zumutbaren Schritte zur Beseitigung der Hinderung unternim
 
 Nach Wegfall der Hinderung läuft die Frist noch mindestens ein Jahr.
 
+21
+
+725.1
+
 Art. 41
 1
 …*
 
 2. Verlängerung der Geltungsdauer
-
-21
-
-725.1
 
 2
 
@@ -1070,7 +1066,6 @@ Projektänderungen während des Verfahrens und während der
 Bauausführung
 1
 Eine Projektänderung im Sinne dieser Bestimmung liegt vor, wenn das Bauvorhaben in seinen Grundzügen gleich bleibt.
-
 1)
 
 BSG 721.0
@@ -1082,7 +1077,7 @@ BSG 721.0
 2
 
 Die Baubewilligungsbehörde kann nach Anhörung der Beteiligten und der von
-der Projektänderung berührten Dritten das Verfahren ohne erneute Veröffentlichung fortsetzen bzw. die Änderung des bewilligten Projekts ohne neues Baugesuchsverfahren gestatten, wenn öffentliche oder wesentliche nachbarliche
+der Projektänderung berührten Dritten das Verfahren ohne erneute Veröffentlichung fortsetzen bzw. die Änderung des bewilligten Projekts ohne neues Bau gesuchsverfahren gestatten, wenn öffentliche oder wesentliche nachbarliche
 Interessen nicht zusätzlich betroffen sind.
 3
 
@@ -1192,9 +1187,9 @@ Abs. 2 BauG).
 Art. 47a * Baupolizeiliche Selbstdeklaration
 1
 Die für die baupolizeiliche Selbstdeklaration verantwortliche Person gibt der
-Gemeindebaupolizeibehörde unter Verwendung der amtlichen Formulare vor
-Beginn und nach Vollendung der Bauarbeiten Erklärungen über die Einhaltung
-der Baubewilligung und der darin enthaltenen Bedingungen und Auflagen ab.
+Gemeindebaupolizeibehörde unter Verwendung des kantonalen Übermittlungssystems vor Beginn und nach Vollendung der Bauarbeiten Erklärungen über
+die Einhaltung der Baubewilligung und der darin enthaltenen Bedingungen und
+Auflagen ab. *
 2
 
 Sie meldet der Gemeindebaupolizeibehörde den Zeitpunkt für die durchzuführenden Pflichtkontrollen und sorgt dafür, dass der Baufortschritt die ordnungsgemässe Abwicklung dieser Kontrollen nicht verhindert oder erschwert.
@@ -1247,9 +1242,7 @@ Widerhandlungen
 1
 Widerhandlungen gegen die Bestimmungen dieses Dekrets und der gestützt
 darauf erlassenen Verordnungen und Einzelverfügungen werden nach den
-Strafbestimmungen des Artikels 50 des Baugesetzes 2) geahndet (Busse bis zu
-40'000 Franken, in schweren Fällen Busse bis zu 100'000 Franken, in leichten
-Fällen Busse bis zu 1000 Franken). *
+Strafbestimmungen von Artikel 50 des Baugesetzes2) geahndet. *
 
 13 Kosten
 Art. 51
@@ -1272,8 +1265,7 @@ BSG 721.0
 2
 
 Auslagen sind namentlich Reiseentschädigungen, Zeugengelder, Kosten für
-technische Untersuchungen, Expertenhonorare, Post-, Telefon- und Telegrafengebühren, Insertionskosten, nicht aber Kosten für Verrichtungen nach Artikel
-33a Absatz 2 des Baugesetzes1).
+technische Untersuchungen, Expertenhonorare, Post-, Telefon- und Telegrafengebühren, Insertionskosten, nicht aber Kosten für Verrichtungen nach Artikel 33a Absatz 2 des Baugesetzes3).
 3
 
 Die Gemeinde erlässt einen Gebührentarif.
@@ -1317,7 +1309,7 @@ Art. 56
 Aufhebung eines Erlasses
 1
 Das Baubewilligungsdekret vom 10. Februar 1970 wird aufgehoben.
-1)
+3)
 
 BSG 721.0
 
@@ -1328,7 +1320,7 @@ BSG 721.0
 Art. 57
 Anpassung von Vorschriften
 1
-Das Dekret vom 4. Februar 1987 über die Staatsleistungen an die Energieversorgung2) wird wie folgt geändert:
+Das Dekret vom 4. Februar 1987 über die Staatsleistungen an die Energieversorgung1) wird wie folgt geändert:
 Art. 58
 Inkrafttreten
 1
@@ -1366,7 +1358,7 @@ hat der Regierungsrat das Dekret zu diesem Zeitpunkt bereits in Kraft gesetzt,
 so treten die Artikel 6 und 57 am Tag nach der Volksabstimmung in Kraft.
 Andernfalls setzt der Regierungsrat sie mit dem Dekret in Kraft.
 
-2)
+1)
 
 Aufgehoben durch Kantonales Energiegesetz vom 15. 5. 2011, BSG 741.1
 
@@ -1856,6 +1848,26 @@ Beschluss
 24.06.2020
 24.06.2020
 24.06.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
 
 725.1
 Inkrafttreten
@@ -1870,6 +1882,26 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Element
 Art. 22 Abs. 3
@@ -1883,6 +1915,26 @@ Art. 19 Abs. 1
 Art. 22 Abs. 1
 Art. 39 Abs. 3
 Art. 49 Abs. 1
+Art. 7a Abs. 1
+Art. 7a Abs. 4
+Art. 9 Abs. 1, h
+Art. 9 Abs. 3
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 3a
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 12 Abs. 1
+Art. 12 Abs. 1a
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 27 Abs. 3
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 47a Abs. 1
+Art. 50 Abs. 1
 
 Änderung
 geändert
@@ -1894,6 +1946,26 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 
@@ -1909,6 +1981,26 @@ BAG-Fundstelle
 20-065
 20-065
 20-065
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
+21-082
 
 725.1
 
@@ -1932,6 +2024,8 @@ Art. 7
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7a
+Art. 7a Abs. 1
+Art. 7a Abs. 4
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 2
@@ -1947,17 +2041,15 @@ Art. 9 Abs. 1, f
 Art. 9 Abs. 1, g
 Art. 9 Abs. 1, h
 Art. 9 Abs. 1, h
+Art. 9 Abs. 1, h
 Art. 9 Abs. 1, i
 Art. 9 Abs. 1, i
 Art. 9 Abs. 1, k
 Art. 9 Abs. 1, k
 Art. 9 Abs. 1, l
 Art. 9 Abs. 2
-Art. 10 Abs. 3a
-Art. 11 Abs. 1, a
-Art. 11 Abs. 1, l
-Art. 11 Abs. 2
-Art. 12 Abs. 1
+Art. 9 Abs. 3
+Art. 10 Abs. 1
 
 Beschluss
 22.03.1994
@@ -1976,6 +2068,8 @@ Beschluss
 09.06.2016
 09.06.2016
 09.06.2016
+03.12.2020
+03.12.2020
 28.03.2006
 29.04.1996
 09.06.2016
@@ -1991,17 +2085,15 @@ Beschluss
 29.04.1996
 25.11.2004
 09.06.2016
+03.12.2020
 25.11.2004
 09.06.2016
 04.06.2008
 09.06.2016
 09.06.2016
 24.06.2020
-09.06.2016
-28.01.2009
-09.06.2016
-06.09.2000
-28.01.2009
+03.12.2020
+03.12.2020
 
 Inkrafttreten
 01.01.1995
@@ -2020,6 +2112,8 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.03.2022
+01.03.2022
 01.01.2010
 01.07.1996
 01.04.2017
@@ -2035,17 +2129,15 @@ Inkrafttreten
 01.07.1996
 01.08.2005
 01.04.2017
+01.03.2022
 01.08.2005
 01.04.2017
 01.01.2009
 01.04.2017
 01.04.2017
 01.08.2020
-01.04.2017
-01.09.2009
-01.04.2017
-01.01.2001
-01.09.2009
+01.03.2022
+01.03.2022
 
 Änderung
 Erstfassung
@@ -2065,19 +2157,14 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
+aufgehoben
 geändert
 geändert
 geändert
 eingefügt
-geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2085,8 +2172,13 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2108,6 +2200,8 @@ BAG-Fundstelle
 17-009
 17-009
 17-009
+21-082
+21-082
 08-135
 96-40
 17-009
@@ -2123,21 +2217,33 @@ BAG-Fundstelle
 96-40
 05-50
 17-009
+21-082
 05-50
 17-009
 08-132
 17-009
 17-009
 20-065
-17-009
-09-65
-17-009
-00-128
-09-65
+21-082
+21-082
 
 33
 Element
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 3a
+Art. 10 Abs. 3a
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, l
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 1a
 Art. 12 Abs. 2
+Art. 12 Abs. 2
+Art. 12 Abs. 3
 Art. 13 Abs. 1, b
 Art. 13 Abs. 1, b
 Art. 13 Abs. 1, e
@@ -2168,24 +2274,24 @@ Art. 26 Abs. 3, d
 Art. 26 Abs. 3, h
 Art. 26 Abs. 3, i
 Art. 26 Abs. 3, i
-Art. 27
-Art. 27 Abs. 1
-Art. 27 Abs. 1, a
-Art. 29
-Art. 30
-Art. 31 Abs. 3
-Art. 35 Abs. 2
-Art. 39 Abs. 1
-Art. 39 Abs. 3
-Art. 39 Abs. 3
-Art. 40
-Art. 40 Abs. 1
-Art. 40 Abs. 2
-Art. 41 Abs. 1
 
 725.1
 Beschluss
+03.12.2020
+03.12.2020
+09.06.2016
+03.12.2020
+03.12.2020
+03.12.2020
 28.01.2009
+09.06.2016
+06.09.2000
+28.01.2009
+03.12.2020
+03.12.2020
+28.01.2009
+03.12.2020
+03.12.2020
 28.01.2009
 09.06.2016
 06.09.2000
@@ -2216,23 +2322,23 @@ Beschluss
 28.01.2009
 28.01.2009
 26.01.2010
-28.01.2009
-09.06.2016
-09.06.2016
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
-29.10.1997
-24.06.2020
-28.01.2009
-28.01.2009
-28.01.2009
-28.01.2009
 
 Inkrafttreten
+01.03.2022
+01.03.2022
+01.04.2017
+01.03.2022
+01.03.2022
+01.03.2022
 01.09.2009
+01.04.2017
+01.01.2001
+01.09.2009
+01.03.2022
+01.03.2022
+01.09.2009
+01.03.2022
+01.03.2022
 01.09.2009
 01.04.2017
 01.01.2001
@@ -2263,24 +2369,24 @@ Inkrafttreten
 01.09.2009
 01.09.2009
 01.01.2011
-01.09.2009
-01.04.2017
-01.04.2017
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
-01.01.1998
-01.08.2020
-01.09.2009
-01.09.2009
-01.09.2009
-01.09.2009
 
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2310,23 +2416,23 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
 
 BAG-Fundstelle
+21-082
+21-082
+17-009
+21-082
+21-082
+21-082
 09-65
+17-009
+00-128
+09-65
+21-082
+21-082
+09-65
+21-082
+21-082
 09-65
 17-009
 00-128
@@ -2357,9 +2463,149 @@ BAG-Fundstelle
 09-65
 09-65
 10-84
+
+725.1
+Element
+Art. 27
+Art. 27 Abs. 1
+Art. 27 Abs. 1, a
+Art. 27 Abs. 3
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 29
+Art. 30
+Art. 31 Abs. 3
+Art. 35 Abs. 2
+Art. 39 Abs. 1
+Art. 39 Abs. 3
+Art. 39 Abs. 3
+Art. 40
+Art. 40 Abs. 1
+Art. 40 Abs. 2
+Art. 41 Abs. 1
+Art. 42 Abs. 1
+Art. 44 Abs. 1
+Art. 47
+Art. 47a
+Art. 47a Abs. 1
+Art. 48
+Art. 48 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 1
+Art. 50 Abs. 1
+
+34
+Beschluss
+28.01.2009
+09.06.2016
+09.06.2016
+03.12.2020
+03.12.2020
+03.12.2020
+03.12.2020
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+29.10.1997
+24.06.2020
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+28.01.2009
+29.04.1996
+28.01.2009
+28.01.2009
+03.12.2020
+25.11.2004
+25.11.2004
+25.11.2004
+09.06.2016
+24.06.2020
+25.11.2004
+14.12.2004
+03.12.2020
+
+Inkrafttreten
+01.09.2009
+01.04.2017
+01.04.2017
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.01.1998
+01.08.2020
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.09.2009
+01.07.1996
+01.09.2009
+01.09.2009
+01.03.2022
+01.08.2005
+01.08.2005
+01.08.2005
+01.04.2017
+01.08.2020
+01.08.2005
+01.01.2007
+01.03.2022
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 09-65
 17-009
 17-009
+21-082
+21-082
+21-082
+21-082
 09-65
 09-65
 09-65
@@ -2371,66 +2617,11 @@ BAG-Fundstelle
 09-65
 09-65
 09-65
-
-725.1
-Element
-Art. 42 Abs. 1
-Art. 44 Abs. 1
-Art. 47
-Art. 47a
-Art. 48
-Art. 48 Abs. 3
-Art. 49
-Art. 49 Abs. 1
-Art. 49 Abs. 1
-Art. 50 Abs. 1
-Art. 50 Abs. 1
-
-34
-Beschluss
-28.01.2009
-29.04.1996
-28.01.2009
-28.01.2009
-25.11.2004
-25.11.2004
-25.11.2004
-09.06.2016
-24.06.2020
-25.11.2004
-14.12.2004
-
-Inkrafttreten
-01.09.2009
-01.07.1996
-01.09.2009
-01.09.2009
-01.08.2005
-01.08.2005
-01.08.2005
-01.04.2017
-01.08.2020
-01.08.2005
-01.01.2007
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
 09-65
 96-40
 09-65
 09-65
+21-082
 05-50
 05-50
 05-50
@@ -2438,3 +2629,4 @@ BAG-Fundstelle
 20-065
 05-50
 06-81 | 06-89
+21-082
