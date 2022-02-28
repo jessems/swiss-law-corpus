@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/395"
 title: "Verordnung des VBS vom 5. Juni 2008 über die Landesvermessung (LVV-VBS)"
 short: "LVV-VBS"
 lang: "de"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/395/20170801/de/xml/fedlex-data-admin-ch-eli-cc-2008-395-20170801-de-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/395/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2008-395-20220301-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS<br>über die Landesvermessung
 
 (LVV-VBS)
 
-vom 5. Juni 2008 (Stand am 1. August 2017)
+vom 5. Juni 2008 (Stand am 1. März 2022)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 
@@ -43,9 +43,9 @@ Global gelagerte geodätische Bezugssysteme werden definiert durch:
 
 Die Lagefixpunkte der Kategorie 1 (LFP1) bilden den Bezugsrahmen der Landesvermessung für die Lage. Sie umfassen:
 
-- a. die Punkte der Landestriangulation 1. und 2. Ordnung sowie eine Auswahl von Punkten der Triangulation 3. Ordnung mit historischer oder besonderer Bedeutung für die Landesvermessung;
+- a.[^2] die Permanentstationen des amtlichen Global-Navigation-Satellite-System-Netzes (GNSS-Netz) der Schweiz;
 - b. die Referenzpunkte des Landesnetzes LV95;
-- c. die Permanentstationen des amtlichen Global-Navigation-Satellite-System-Netzes (GNSS-Netz) der Schweiz.
+- c.[^3] die Punkte der Landestriangulation 1. und 2. Ordnung sowie eine Auswahl von Punkten der Triangulation 3. Ordnung mit historischer oder besonderer Bedeutung für die Landesvermessung.
 
 <sup>3</sup> Für die Referenzpunkte des Landesnetzes LV95 und die Permanentstationen des GNSS-Netzes der Schweiz werden dreidimensionale Koordinaten, orthometrische Höhen und Schwerewerte bestimmt oder durch Interpolation berechnet.
 
@@ -98,8 +98,9 @@ Das Bundesamt für Landestopografie erbringt folgende amtliche Leistungen der ge
 - e. Koordinaten der Landesgrenze in einem globalen Bezugsrahmen;
 - f. Schwerewerte der Schwerestationen des Landesschwerenetzes;
 - g. Geoidundulationen und Lotabweichungen, berechnet aus dem Geoidmodell der Schweiz;
-- h. Messdaten des GNSS-Netzes über die Positionierungsdienste nach Artikel 3 Absatz 3;
-- i. geodätische Software, die insbesondere die Eigenheiten der schweizerischen Bezugssysteme und -rahmen berücksichtigt.
+- h.[^4] Deklination, Inklination und Feldstärke des Geomagnetfeldes;
+- i.[^5] Messdaten des GNSS-Netzes über die Positionierungsdienste nach Artikel 3 Absatz 3;
+- j.[^6] geodätische Software, die insbesondere die Eigenheiten der schweizerischen Bezugssysteme und -rahmen berücksichtigt.
 
 ###### Art. 8 Amtliche Leistungen der topografischen Landesvermessung
 
@@ -114,7 +115,7 @@ Das Bundesamt für Landestopografie erbringt ausgehend von den topografischen In
 - e. Daten der Hoheitsgrenzen;
 - f. geografische Namen.
 
-<sup>2</sup> Als amtliche Leistungen gelten die Ergebnisse und Zwischenergebnisse der Arbeiten, die im Rahmen des gesetzlichen Auftrags zum Erheben, Nachführen und Verwalten der topografischen Informationen für nationale Landschaftsmodelle (Art. 22 Abs. 2 Bst. c des Geoinformationsgesetzes vom 5. Okt. 2007[^2]) ausgeführt werden.
+<sup>2</sup> Als amtliche Leistungen gelten die Ergebnisse und Zwischenergebnisse der Arbeiten, die im Rahmen des gesetzlichen Auftrags zum Erheben, Nachführen und Verwalten der topografischen Informationen für nationale Landschaftsmodelle (Art. 22 Abs. 2 Bst. c des Geoinformationsgesetzes vom 5. Okt. 2007[^7]) ausgeführt werden.
 
 ###### Art. 9 Amtliche Leistungen der kartografischen Landesvermessung
 
@@ -129,29 +130,40 @@ Das Bundesamt für Landestopografie bietet folgende topografische Landeskarten a
 - e. Landeskarte 1:300 000;
 - f. Landeskarte 1:500 000;
 - g. Landeskarte 1:1 000 000;
-- h.[^3] Landeskarte 1:10 000.
+- h.[^8] Landeskarte 1:10 000.
 
-<sup>2</sup> Von den Landeskarten werden bei Bedarf Ableitungen erstellt. Diese können bei dem Blattschnitt, dem Inhalt, der Darstellung und dem Massstab von der Normalausgabe abweichen.[^4]
+<sup>2</sup> Von den Landeskarten werden bei Bedarf Ableitungen erstellt. Diese können bei dem Blattschnitt, dem Inhalt, der Darstellung und dem Massstab von der Normalausgabe abweichen.[^9]
 
 <sup>3</sup> Für militärische Zwecke werden von den Landeskarten in Absprache mit der Gruppe Verteidigung Spezialanfertigungen erstellt.
+
+<sup>4</sup> Das Bundesamt für Landestopografie erstellt in digitaler Form Landeskarten, die massstabsunabhängig sind und mit weiteren Informationen verknüpft werden können.[^10]
 
 ###### Art. 10 Besondere amtliche Leistungen
 
 Das Bundesamt für Landestopografie erbringt folgende besondere amtliche Leistungen:
 
-- a. Gemeindekarte der Schweiz;
+- a.[^11] …
 - b. Karten gemäss Luftfahrtrecht;
 - c. historische Karten;
 - d. geologische Karten;
 - e. Software zum Landeskartenwerk;
-- f.[^5] Landeskarten mit Schneesport-Thematik.
+- f.[^12] Landeskarten mit Schneesport-Thematik;
+- g.[^13] Landeskarten mit Wander- und Velo-Thematik.
 
 ###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
 [^1]: SR 510.626
-[^2]: SR 510.62
-[^3]: Eingefügt durch Ziff. I der V des VBS vom 9. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3685).
-[^4]: Fassung gemäss Ziff. I der V des VBS vom 9. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3685).
-[^5]: Eingefügt durch Ziff. I der V des VBS vom 9. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3685).
+[^2]: Fassung gemäss Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
+[^3]: Fassung gemäss Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
+[^4]: Fassung gemäss Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
+[^5]: Fassung gemäss Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
+[^6]: Eingefügt durch Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
+[^7]: SR 510.62
+[^8]: Eingefügt durch Ziff. I der V des VBS vom 9. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3685).
+[^9]: Fassung gemäss Ziff. I der V des VBS vom 9. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3685).
+[^10]: Eingefügt durch Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
+[^11]: Aufgehoben durch Ziff. I der V des VBS vom 10. Dez. 2021, mit Wirkung seit 1. März 2022 (AS 2021 914).
+[^12]: Eingefügt durch Ziff. I der V des VBS vom 9. Juni 2017, in Kraft seit 1. Aug. 2017 (AS 2017 3685).
+[^13]: Eingefügt durch Ziff. I der V des VBS vom 10. Dez. 2021, in Kraft seit 1. März 2022 (AS 2021 914).
