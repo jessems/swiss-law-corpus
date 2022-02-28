@@ -3,246 +3,120 @@ jurisdiction: "VS"
 number: "811.200"
 title: "Verordnung über die vom Staat delegierten Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/99250/de"
+version: "2022-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.200/versions/3007/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19418"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.200
 
-Verordnung
-über die vom Staat delegierten Tätigkeiten im
-Gesundheitswesen
-vom 01.10.2014 (Stand 01.01.2015)
+Verordnung<br>über die vom Staat delegierten Tätigkeiten im Gesundheitswesen
+
+vom 12.01.2022 (Stand 01.03.2022)
 
 Der Staatsrat des Kantons Wallis
-eingesehen die Bestimmungen des Gesetzes über die Krankenanstalten
-und -institutionen vom 13. März 2014 (GKAI), insbesondere die Artikel 19,
-22, 23 und 25;
-eingesehen die Bestimmungen des Gesundheitsgesetzes vom 14. Februar
-2008 (GG), insbesondere die Artikel 5 bis 8 und 125;
-eingesehen die Bestimmungen des Gesetzes über die Langzeitpflege vom
-14. September 2011 (Langzeitpflegegesetz), insbesondere Artikel 36;
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+
+eingesehen das Gesundheitsgesetz vom 12. März 2020 (GG), insbesondere die Artikel 7 bis 10 und 129;
+
+eingesehen das Gesetz über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI), insbesondere die Artikel 19, 22, 23 und 25;
+
+eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011 (GLP), insbesondere Artikel 36;
+
+auf Antrag des für die Gesundheit zuständigen Departements,
+
 verordnet:
-Art. 1
 
-Gegenstand, Zweck und Geltungsbereich
+###### Art. 1 Gegenstand
 
-Die vorliegende Verordnung hat die Delegierung von medizinischen Tätigkeiten oder Tätigkeiten im Bereich des Gesundheitswesens an öffentliche
-oder private Einrichtungen oder Institutionen durch den Staat zum Gegenstand.
-1
+<sup>1</sup> Die vorliegende Verordnung bezieht sich auf die Delegierung von medizinischen Tätigkeiten oder Tätigkeiten im Bereich des Gesundheitswesens an öffentliche oder private Einrichtungen oder Institutionen durch den Staat, insbesondere an die kantonale Einheit für übertragbare Krankheiten, an die Sozial-Medizinische Koordinationsstelle (SOMEKO) und an die Abteilung für den schulärztlichen Dienst.
 
-Sie präzisiert insbesondere den Auftrag oder die Umstände der Delegierung, die delegierten spezifischen Aufgaben, die Zuständigkeiten und Verantwortlichkeiten, die Organisation und die Funktionsweise sowie die Finanzierung durch den Staat.
-2
+###### Art. 2 Grundsatz
 
-Art. 2
+<sup>1</sup> Der Staatsrat kann im Rahmen der Gesundheitsplanung die Ausübung bestimmter offizieller medizinischer Tätigkeiten oder Tätigkeiten im Bereich des Gesundheitswesens, die insbesondere auf spezifischen gesetzlichen Bestimmungen beruhen, vorübergehend oder dauerhaft an Spitäler, an diesen angegliederte medizinisch-technische Institute oder an andere öffentliche oder private spezialisierte Anstalten oder Institutionen delegieren.
 
-Grundsatz
+###### Art. 3 Zuständigkeiten und Verantwortlichkeiten
 
-Der Staatsrat kann im Rahmen der Gesundheitsplanung die Ausführung
-bestimmter offizieller medizinischer Tätigkeiten oder Tätigkeiten im Bereich
-des Gesundheitswesens, die insbesondere auf spezifischen gesetzlichen
-Bestimmungen beruhen, vorübergehend oder dauernd an Spitäler, an ihnen
-angegliederte medizinisch-technische Institute oder an sonstige öffentliche
-oder private spezialisierte Anstalten oder Institutionen delegieren.
-1
+<sup>1</sup> Die delegierten Tätigkeiten werden unter der Aufsicht und Verantwortung des Staates ausgeübt, notfalls mit der Unterstützung von Experten oder Universitätsinstituten, die vom Gesundheitsdepartement (nachfolgend: das Departement) beauftragt werden.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Das Departement ist dafür zuständig, die Modalitäten der Delegierung offizieller medizinischer Tätigkeiten oder Tätigkeiten im Bereich des Gesundheitswesens im Rahmen der sachbezogenen Bestimmungen und der Bestimmungen der vorliegenden Verordnung auf dem Vereinbarungs- oder Reglementsweg zu regeln.
 
-1
+<sup>3</sup> Diese Modalitäten umfassen insbesondere:
 
-811.200
-Art. 3
+- a) die Zuständigkeiten;
+- b) die Bezeichnung der Kaderpersonen und der Verantwortlichen;
+- c) die Finanzierung durch den Staat;
+- d) die Tätigkeitsberichte und die Publikationen;
+- e) den Schutz der Personendaten sowie die Einhaltung des Berufs- und Amtsgeheimnisses.
 
-Zuständigkeiten und Verantwortlichkeiten
+###### Art. 4 Betriebs- und Investitionsausgaben für die delegierten Tätigkeiten
 
-Die delegierten Tätigkeiten werden unter der Aufsicht und Verantwortung
-des Staates ausgeübt, notfalls mit der Unterstützung von Experten oder
-Universitätsinstituten, die vom Gesundheitsdepartement (nachfolgend: das
-Departement) beauftragt werden.
-1
+<sup>1</sup> Die berücksichtigten Betriebsergebnisse aus den delegierten Tätigkeiten werden vom Kanton übernommen.
 
-Das Departement ist dafür zuständig, die Modalitäten der Delegierung offizieller medizinischer Tätigkeiten oder Tätigkeiten im Bereich des Gesundheitswesens im Rahmen der sachbezogenen Bestimmungen und der Bestimmungen der vorliegenden Verordnung auf dem Vereinbarungsweg zu
-regeln.
-2
+<sup>2</sup> Die berücksichtigten Investitionsausgaben für die delegierten Tätigkeiten werden vom Kanton übernommen.
 
-3
+<sup>3</sup> Das Departement legt den Betrag der Kostenübernahme durch den Kanton aufgrund des Budgets, des Rechnungsabschlusses und des jährlichen Tätigkeitsberichtes fest.
 
-Diese Modalitäten umfassen insbesondere:
+###### Art. 5 Kantonale Einheit für übertragbare Krankheiten
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+<sup>1</sup> Die kantonale Einheit für übertragbare Krankheiten ist eine selbstständige Verwaltungseinheit, die in die Abteilung für Infektionskrankheiten des Zentralinstituts der Spitäler (nachfolgend: ZIS) integriert ist, um vom medizinischen und wissenschaftlichen Umfeld dieses Instituts profitieren zu können.
 
-die Zuständigkeiten und Verantwortlichkeiten;
-die zu erbringenden Leistungen, deren Qualität und deren Angemessenheit;
-die Bezeichnung der Kaderpersonen und der Verantwortlichen;
-die Bereitstellung des Personals;
-die Bereitstellung der Infrastrukturen und Einrichtungen;
-die Finanzierung durch den Staat;
-die Kommunikation, die Tätigkeitsberichte und die Publikationen;
-den Schutz der Personendaten sowie die Einhaltung des Berufs- und
-Amtsgeheimnisses.
+<sup>2</sup> Der verantwortliche Arzt der kantonalen Einheit für übertragbare Krankheiten ist der Kantonsarzt. Die Ausübung der Aufgaben, die an diese Einheit delegiert werden, untersteht seiner Aufsicht und Verantwortung.
 
-Art. 4
+<sup>3</sup> Der Chefarzt wird nach der Genehmigung durch das Departement vom ZIS ernannt. Er organisiert und verwaltet die kantonale Einheit für übertragbare Krankheiten im Einvernehmen mit dem Kantonsarzt und legt das Pflichtenheft seiner Mitarbeiter fest.
 
-Betriebs- und Investitionsausgaben für die delegierten Tätigkeiten
+<sup>4</sup> Der Staatsrat bezeichnet unter den vom ZIS angestellten Ärzten, welche die nötigen Ausbildungsanforderungen erfüllen, einen oder mehrere Kaderärzte der kantonalen Einheit für übertragbare Krankheiten als Stellvertreter des Kantonsarztes.
 
-Die berücksichtigten Betriebsergebnisse aus den delegierten Tätigkeiten
-werden vom Kanton übernommen.
-1
+###### Art. 6 Delegierung an die kantonale Einheit für übertragbare Krankheiten
 
-Die berücksichtigten Investitionsausgaben für die delegierten Tätigkeiten
-werden vom Kanton übernommen.
-2
+<sup>1</sup> Die Tätigkeiten, die vom Staat an die kantonale Einheit für übertragbare Krankheiten delegiert werden, sind durch die Umsetzung der Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten auf kantonaler Ebene vorgegeben.
 
-Das Departement legt den Betrag der Kostenübernahme durch den
-Kanton aufgrund des Budgets, des Rechnungsabschlusses und des jährlichen Tätigkeitsberichtes fest.
-3
+<sup>2</sup> Das Departement delegiert auf dem Vereinbarungsweg nach Artikel 3 die spezifischen operativen Aufgaben, die den kantonalen Gesundheitsbehörden, insbesondere dem Kantonsarzt, zufallen und die in den vorgenannten Gesetzesbestimmungen, insbesondere in Artikel 129 GG, definiert sind, an die kantonale Einheit für übertragbare Krankheiten.
 
-2
+<sup>3</sup> Der Kanton kann der kantonalen Einheit für übertragbare Krankheiten sonstige Aufgaben übertragen, zum Beispiel epidemiologischen Studien und Präventionsmassnahmen im Bereich der ansteckenden Krankheiten.
 
-811.200
-Art. 5
+###### Art. 7 Sozial-Medizinische Koordinationsstelle (SOMEKO)
 
-Delegierung an die kantonale Einheit für übertragbare Krankheiten
+<sup>1</sup> Die SOMEKO hat insbesondere den Auftrag, die Information und Begleitung von Patienten zwischen den Pflegeeinrichtungen sicherzustellen, damit die Pflegekontinuität gewährleistet wird, sowie das Vorgehen beim Eintritt in die verschiedenen Gesundheitsinstitutionen nach Spitalaufenthalten zu vereinheitlichen.
 
-Die Tätigkeiten, die vom Staat an die kantonale Einheit für übertragbare
-Krankheiten delegiert werden, sind durch die Umsetzung der Bundesgesetzgebung über die Bekämpfung von übertragbaren Krankheiten auf der
-Ebene des Kantons vorgezeichnet.
-1
+<sup>2</sup> Sie wird von einem Vorstand geleitet, der auf Antrag der Mitgliedsinstitutionen vom Departement ernannt wird.
 
-Das Departement delegiert auf dem Vereinbarungsweg nach Artikel 4 an
-die kantonale Einheit für übertragbare Krankheiten die spezifischen operativen Aufgaben, die den kantonalen Gesundheitsbehörden, insbesondere
-dem Kantonsarzt, zufallen und die in den vorgenannten Gesetzesbestimmungen, insbesondere in Artikel 125 GG, definiert sind.
-2
+<sup>3</sup> Der Kantonsarzt präsidiert den Vorstand.
 
-Das Departement kann der kantonalen Einheit für übertragbare Krankheiten sonstigen Aufgaben übertragen, zum Beispiel epidemiologischen Studien und Präventionsmassnahmen im Bereich der ansteckenden Krankheiten
-wie beispielsweise die anonyme Erkennung der HIV-Infektion und die Impfung gewisser Risikogruppen. Überdies kann die kantonale Einheit für übertragbare Krankheiten mit der Zustimmung des Departements sonstige Aufgaben für das Spital Wallis sowie für andere Partner wahrnehmen.
-3
+<sup>4</sup> Die SOMEKO ist administrativ dem ZIS angegliedert.
 
-Die kantonale Einheit für übertragbare Krankheiten ist eine selbständige
-Verwaltungseinheit, die in der Abteilung für Infektionskrankheiten des
-Zentralinstituts der Walliser Spitäler (ZIWS) eingegliedert ist, um vom medizinischen und wissenschaftlichen Umfeld dieses Instituts zu profitieren.
-4
+###### Art. 8 Delegierung an die Sozial-Medizinische Koordinationsstelle (SOMEKO)
 
-Der verantwortliche Arzt der kantonalen Einheit für übertragbare Krankheiten ist der vom Staatsrat ernannte Kantonsarzt. Die Erfüllung der Aufgaben, die an diese Einheit delegiert werden, untersteht der Aufsicht und Verantwortlichkeit des Kantonsarztes.
-5
+<sup>1</sup> Das Departement legt die strategische Ausrichtung der SOMEKO auf Vorschlag des Vorstands, der für die Umsetzung zuständig ist, fest.
 
-Der Staatsrat bezeichnet aus der Mitte der beim ZIWS angestellten Ärzte,
-welche die nötigen Ausbildungsanforderungen erfüllen, einen oder mehrere
-Kaderärzte der kantonalen Einheit für übertragbare Krankheiten als stellvertretende verantwortliche Ärzte des Kantonsarztes.
-6
+<sup>2</sup> Die Aufgaben sowie die Organisations- und Finanzierungsmodalitäten werden in einem Betriebsreglement festgehalten, das dem Departement zur Genehmigung unterbreitet wird.
 
-Art. 6
+<sup>3</sup> Das Departement erlässt auf Vorschlag des Vorstands das Budget und die finanzielle Beteiligung des Kantons.
 
-Kantonale Koordinationsstelle
+###### Art. 9 Abteilung für den schulärztlichen Dienst
 
-Die kantonale Koordinationsstelle gemäss Artikel 23 GKAI und Artikel 36
-des Langzeitpflegegesetzes ist insbesondere dafür zuständig, die Information und Begleitung der Patientinnen und Patienten zwischen den Gesundheitseinrichtungen sicherzustellen, damit die Pflegekontinuität gewährleistet
-wird und das Vorgehen beim Eintritt in die verschiedenen Heime oder Gesundheitseinrichtungen nach Spitalaufenthalten harmonisiert wird.
-1
+<sup>1</sup> Die Abteilung für den schulärztlichen Dienst wird von Gesundheitsförderung Wallis organisiert und verwaltet und ist für die Überwachung des Gesundheitszustands der Schüler, die Vorsorgeuntersuchungen sowie die Aufrechterhaltung und Förderung der Gesundheit der Schüler zuständig.
 
-3
+<sup>2</sup> Die Delegierung von Aufgaben an die Abteilung für den schulärztlichen Dienst wird in einer spezifischen Verordnung geregelt.
 
-811.200
-Sie wird von einem Vorstand geleitet, der auf Antrag der Mitgliedsinstitutionen vom Staatsrat ernannt wird.
-2
+###### Art. 10 Andere delegierte Tätigkeiten
 
-3
+<sup>1</sup> Das Departement kann andere Aufgaben aus den Bereichen Medizin oder Gesundheitswesen delegieren, namentlich, über Vereinbarungen mit den betroffenen Berufsverbänden, die Aufgaben in Bezug auf die Kontrolle der Medizinprodukte der im Kanton tätigen Ärzte, Zahnärzte und ambulanten Ärztezentren.
 
-Der Kantonsarzt präsidiert den Vorstand.
+###### Art. 11 Schlussbestimmung
 
-Die Koordinationsstelle wird administrativ dem Zentralinstitut der Walliser
-Spitäler (ZIWS) angegliedert.
-4
+<sup>1</sup> Das Departement wird mit dem Vollzug der vorliegenden Verordnung beauftragt.
 
-Das Departement legt die Strategie der Koordinationsstelle auf Antrag des
-Vorstands fest, der mit dem Vollzug beauftragt wird.
-5
+CSW RO/AGS 2022-004
 
-Das Departement beschliesst das Budget und die finanzielle Beteiligung
-des Kantons auf Antrag des Vorstands.
-6
+# Änderungstabelle - Nach Beschluss
 
-Die Aufgaben sowie die Organisations- und Finanzierungsmodalitäten
-werden in einem Organisationsreglement festgehalten, das der Genehmigung durch das Departement untersteht.
-7
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 12.01.2022 | 01.03.2022 | Erlass | Erstfassung | RO/AGS 2022-004 |
 
-Art. 7
+# Änderungstabelle - Nach Artikel
 
-Sonstige delegierte Tätigkeiten
-
-Die medizinisch-ethische Kommission des Kantons Wallis gehört zu den
-delegierten Tätigkeiten.
-1
-
-Das Departement regelt auf dem Beschlusswege die Fragen zu sonstigen
-delegierten Tätigkeiten, sofern sie nicht den Bestimmungen der vorliegenden Verordnung zuwiderlaufen.
-2
-
-Art. 8
-
-Schlussbestimmungen
-
-Alle dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, insbesondere die Verordnung über die vom Staat delegierten Tätigkeiten im Gesundheitswesen vom 4. März 2009.
-1
-
-Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
-2
-
-Diese wird im Amtsblatt veröffentlicht und tritt gleichzeitig mit dem Gesetz
-über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI) in
-Kraft.
-3
-
-4
-
-811.200
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-01.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 39/2014,
-41/2014
-
-5
-
-811.200
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-6
-
-Beschluss
-01.10.2014
-
-Inkrafttreten
-01.01.2015
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 39/2014,
-41/2014
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 12.01.2022 | 01.03.2022 | Erstfassung | RO/AGS 2022-004 |
