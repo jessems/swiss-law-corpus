@@ -3,18 +3,18 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/212376/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/223583/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2020 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.03.2022 jusqu'au 31.12.2022 (Actuelle)
+Document généré le : 21.12.2022
 
 LOI
 forestière
-(LVLFO)
+(LVLFo)
 
 921.01
 
@@ -1227,7 +1227,7 @@ limite de deux fonds boisés.
 Section III
 Art. 67
 
-Prévention et réparation des dégâts aux forets
+Prévention et réparation des dégâts aux forêts
 Généralités
 
 1 Lorsque les conditions locales empêchent la réalisation des mesures indispensables à satisfaire les
@@ -1408,19 +1408,26 @@ Promotion de l'économie forestière et du bois
 
 Art. 77
 
-Promotion de l'économie forestière et du bois
+Promotion de l'économie forestière et du bois 3
 
 1 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires à la promotion d'une économie
 
 forestière durable et à l'encouragement de l'utilisation du bois en tant que matériau de construction
 écologique et source d'énergie renouvelable.
-2 Lors de la planification de bâtiments cantonaux ou subventionnés par l'Etat à raison d'au moins dix
+2 Lors de la planification de bâtiments cantonaux ou subventionnés par l'Etat, la construction en bois
 
-pour cent, la construction en bois indigène doit être privilégiée, sous réserve des règles sur les marchés
-publics.
+indigène doit être privilégiée.
+
+2bis Le Conseil d'Etat et les communes encouragent le recours au bois issu des forêts vaudoises dans
+
+les constructions.
+
 3 Le Conseil d'Etat encourage également la formation professionnelle et sa promotion dans le domaine
 
 de l'économie forestière et du bois.
+3
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
 
 20
 
