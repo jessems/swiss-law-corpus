@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "945.220"
 title: "Decreto esecutivo concernente la designazione delle località turistiche e di confine, i comuni di frontiera e le strade principali con traffico intenso di viaggiatori"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/132063/it"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/215362/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23516"
 format: "pdf"
 ---
 
 945.220
-
 Decreto esecutivo
-concernente la designazione delle località turistiche e di confine,
-i comuni di frontiera e le strade principali con traffico intenso di viaggiatori
+concernente la designazione delle località turistiche e di confine, i comuni
+di frontiera e le strade principali con traffico intenso di viaggiatori
 (del 18 dicembre 2019)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -37,15 +36,15 @@ Dalpe, Faido (limitatamente alla vecchia Faido, comprensorio antecedente l’agg
 ottobre 2005 e alle frazioni di Campello e Sobrio), Prato Leventina, Quinto e Serravalle
 (limitatamente alla frazione di Malvaglia).
 Nella Regione Lago Maggiore e Valli
-Ascona, Avegno Gordevio (limitatamente alla frazione di Gordevio), Bosco Gurin, Brione Verzasca,
-Brione sopra Minusio, Brissago, Campo Vallemaggia, Centovalli, Cerentino, Cevio, Cugnasco
-Gerra, Frasco, Gambarogno (limitatamente alle frazioni di Caviano, Gerra, Indemini, Magadino,
-Piazzogna, San Nazzaro, Sant’Abbondio e Vira), Gordola, Lavertezzo, Lavizzara (limitatamente alle
-frazioni di Brontallo, Fusio e Peccia), Locarno, Losone, Maggia (limitatamente alla vecchia Maggia
-comprensorio antecedente all’aggregazione dell’8 ottobre 2003 e alle frazioni di Aurigeno e Someo),
-Mergoscia, Minusio, Muralto, Onsernone (limitatamente alle frazioni di Comologno, Gresso e
-Isorno), Orselina, Ronco sopra Ascona, Sonogno, Tenero-Contra, Terre di Pedemonte
-(limitatamente alle frazioni di Cavigliano e Tegna) e Vogorno.
+Ascona, Avegno Gordevio, Bosco Gurin, Brione Verzasca, Brione sopra Minusio, Brissago, Campo
+Vallemaggia, Centovalli, Cerentino, Cevio, Cugnasco Gerra, Frasco, Gambarogno (limitatamente
+alle frazioni di Caviano, Gerra, Indemini, Magadino, Piazzogna, San Nazzaro, Sant’Abbondio e
+Vira), Gordola, Lavertezzo, Lavizzara (limitatamente alle frazioni di Brontallo, Fusio e Peccia),
+Locarno, Losone, Maggia (limitatamente alla vecchia Maggia comprensorio antecedente
+all’aggregazione dell’8 ottobre 2003 e alle frazioni di Aurigeno e Someo), Mergoscia, Minusio,
+Muralto, Onsernone (limitatamente alle frazioni di Comologno, Gresso e Isorno), Orselina, Ronco
+sopra Ascona, Sonogno, Tenero-Contra, Terre di Pedemonte (limitatamente alle frazioni di
+Cavigliano e Tegna) e Vogorno.1
 Nella Regione Luganese
 Agno, Alto Malcantone (limitatamente alla frazione di Arosio), Astano, Cademario, Caslano, Collina
 d’Oro (limitatamente alla frazione di Montagnola), Lugano (limitatamente ai quartieri di Molino
@@ -61,12 +60,15 @@ Nella Regione Bellinzona e Valli
 Acquarossa (limitatamente alla frazione di Leontica), Airolo, Bedretto, Bellinzona (limitatamente alla
 vecchia Bellinzona, comprensorio antecedente l’aggregazione del 2 aprile 2017), Blenio
 (limitatamente alle frazioni di Aquila, Campo Blenio e Olivone), Dalpe, Faido (limitatamente alla
-1
-
-945.210
 vecchia Faido, comprensorio antecedente l’aggregazione 12 ottobre 2005 e alla frazione di
 Campello), Prato Leventina, Quinto, Serravalle (limitatamente alla frazione di Malvaglia).
 Nella Regione Lago Maggiore e Valli
+1
+
+Elenco modificato dal DE 9.2.2022; in vigore dal 1.3.2022 - BU 2022, 38.
+1
+
+945.220
 Ascona, Bosco Gurin, Gambarogno (limitatamente alla frazione di Vira), Locarno, Minusio, Muralto,
 Tenero-Contra.
 Nella Regione Luganese
@@ -114,17 +116,16 @@ Mendrisio / Chiasso
 – da Via Mola a partire dall’incrocio con Via Maspoli / Via S. Gottardo fino alla rotatoria del centro
 Breggia e da Via S. Gottardo fino alla rotatoria per Via Como
 Art. 5
-2
-
 Sono strade principali di collegamento fra Stati:
-
-945.220
 Airolo
 – dall’uscita A2 in direzione del Passo del S. Gottardo e del Passo della Novena
 Biasca
 – dall’uscita A2 in direzione del Passo del Lucomagno
 Brissago (valico Madonna di Ponte)
 – dall’uscita della galleria di Ascona fino a Brissago
+2
+
+945.220
 Centovalli (Quartiere di Borgnone - valico di Camedo)
 – all’uscita di Ascona (T21) direzione Losone / Via Locarno Via Vigizzi / Via Valle Maggia fino a
 Ponte Brolla
@@ -144,7 +145,6 @@ Ponte Tresa (valico di Ponte Tresa)
 Art. 6
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
 vigore il 1° gennaio 2020.
-
 Pubblicato nel BU 2019, 437.
 
 3
