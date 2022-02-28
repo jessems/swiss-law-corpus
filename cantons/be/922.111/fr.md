@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200806/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la chasse (OCh)
-du 26.02.2003 (état au 01.04.2021)
+du 26.02.2003 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 7, alinéa 4 et l'article 34 de la loi du 25 mars 2002 sur la chasse et la
@@ -170,18 +170,16 @@ Mesures de défense personnelle interdites
 1
 Il est interdit
 a
-b*
-c
-
-d
 
 de pratiquer la défense personnelle dans des zones caractérisées par une
 interdiction de chasser et dans les forêts,
-de tirer des tourterelles turques, des étourneaux et des merles pendant la
+b * de tirer des tourterelles turques, des étourneaux et des merles pendant la
 période du 1er mars au 15 juin,
+c
 de tirer des renards, des blaireaux, des fouines et des martres ainsi que
 des ratons laveurs hors d'un rayon de 100 mètres autour des bâtiments
 habités, et de les capturer à l'extérieur des bâtiments et loin des avanttoits,
+d
 d'utiliser des chiens et des appâts, à l'exception de l'emploi d'appâts dans
 des chatières.
 
@@ -290,9 +288,7 @@ Art. 15
 Restrictions de lieu
 1
 La chasse est interdite
-a*
-
-dans les zones de protection de la faune sauvage ou dans les réserves
+a * dans les zones de protection de la faune sauvage ou dans les réserves
 naturelles caractérisées par une interdiction de chasser, désignées de
 manière particulière dans l'ordonnance du 26 février 2003 sur la protection de la faune sauvage (OPFS)2),
 b * dans les zones désignées par la Direction de l’économie, de l’énergie et
@@ -369,9 +365,7 @@ sûreté du tir des types d'armes qu'il ou elle utilise pour la chasse. *
 
 Le programme de tir suivant doit avoir été rempli : *
 
-a*
-
-effectuer des tirs à balle à 100 mètres de distance au moins
+a * effectuer des tirs à balle à 100 mètres de distance au moins
 1. * sur une cible graduée jusqu'à dix, sachant que quatre coups consécutifs doivent avoir touché au moins la zone huit, ou
 2. * sur une cible saint-galloise, sachant que quatre coups consécutifs
 doivent avoir touché le champ prévu à cet effet (Trefferfeld);
@@ -707,7 +701,7 @@ sport et du tourisme soient aussi représentés.
 2a
 
 La Direction de l’économie, de l’énergie et de l’environnement octroie au
-Conseil du Jura bernois et au Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
+Conseil du Jura bernois et au Conseil des affaires francophones de l'arrondissement de Biel/Bienne le droit de proposer en priorité un candidat ou une candidate. *
 3
 
 La CCPFS est l'organe d'expertise et de consultation de la Direction de l’économie, de l’énergie et de l’environnement dans les domaines de la chasse, de
@@ -1228,8 +1222,28 @@ modifié
 21-017
 
 922.111
+Décision
+02.02.2022
 
 18
+Entrée en vigueur
+01.03.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 34 al. 2a
+
+modifié
+
+22-010
+
+19
+
+922.111
 
 Tableau des modifications par disposition
 Elément
@@ -1446,9 +1460,9 @@ renommé
 08-43
 16-049
 
-19
-
 922.111
+
+20
 
 Elément
 
@@ -1487,6 +1501,7 @@ Art. 33 al. 2
 Art. 34 al. 1
 Art. 34 al. 2a
 Art. 34 al. 2a
+Art. 34 al. 2a
 Art. 34 al. 3
 Art. 34 al. 3
 Art. 34 al. 3
@@ -1494,7 +1509,6 @@ Art. 35 al. 1
 Art. 36 al. 1
 Annexe 1
 Annexe 1
-Annexe 2
 
 renommé
 
@@ -1552,6 +1566,7 @@ introduit
 17.02.2021
 23.05.2018
 17.02.2021
+02.02.2022
 22.10.2003
 29.06.2016
 17.02.2021
@@ -1559,7 +1574,6 @@ introduit
 17.02.2021
 09.04.2008
 20.02.2013
-28.06.2006
 
 01.06.2013
 01.09.2011
@@ -1573,6 +1587,7 @@ introduit
 01.04.2021
 01.07.2018
 01.04.2021
+01.03.2022
 01.01.2004
 01.05.2017
 01.04.2021
@@ -1580,7 +1595,6 @@ introduit
 01.04.2021
 01.06.2008
 01.06.2013
-01.09.2006
 
 introduit
 introduit
@@ -1599,7 +1613,7 @@ modifié
 modifié
 modifié
 modifié
-Contenu modifié
+modifié
 Contenu modifié
 Contenu modifié
 
@@ -1615,6 +1629,7 @@ Contenu modifié
 21-017
 18-043
 21-017
+22-010
 03-97
 16-049
 21-017
@@ -1622,21 +1637,23 @@ Contenu modifié
 21-017
 08-43
 13-31
-06-79
+
+21
 
 922.111
-
-20
 
 Elément
 
 Décision
 
 Annexe 2
+Annexe 2
 
+28.06.2006
 13.04.2011
 
 Entrée en vigueur
+01.09.2006
 01.04.2012
 
 Modification
@@ -1644,7 +1661,9 @@ Modification
 Référence ROB
 
 Contenu modifié
+Contenu modifié
 
+06-79
 11-46
 
 1

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200806/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 922.111
 
 Jagdverordnung (JaV)
-vom 26.02.2003 (Stand 01.04.2021)
+vom 26.02.2003 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 4 und Artikel 34 des Gesetzes vom 25. März 2002
@@ -131,8 +131,10 @@ richtet.
 Art. 8
 Zulässige Selbsthilfemassnahmen
 1
-Eine handlungsfähige Person, die durch Fuchs, Dachs, Stein- und Baummarder, Waschbär, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Türkentaube, Star,
-Amsel und verwilderte Haustaube einen Schaden an ihren Haustieren, landwirtschaftlichen Kulturen oder selber genutzten Liegenschaften erleidet, ist berechtigt, die Schaden verursachenden Tiere zu vergrämen oder soweit notwendig zu erlegen oder einzufangen und zu töten. *
+Eine handlungsfähige Person, die durch Fuchs, Dachs, Stein- und Baummarder, Waschbär, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Türkentaube,
+Star, Amsel und verwilderte Haustaube einen Schaden an ihren Haustieren,
+landwirtschaftlichen Kulturen oder selber genutzten Liegenschaften erleidet, ist
+berechtigt, die Schaden verursachenden Tiere zu vergrämen oder soweit notwendig zu erlegen oder einzufangen und zu töten. *
 2
 
 Sie wendet alle Sorgfalt an, um dem Tier unnötige Qualen zu ersparen und
@@ -155,16 +157,14 @@ Verbotene Selbsthilfemassnahmen
 1
 Verboten ist
 a
-b*
-c
-d
-
 die Ausübung der Selbsthilfe in Gebieten mit Jagdverbot und im Walde,
-bei Türkentauben, Staren und Amseln das Erlegen während der Zeit vom
+b * bei Türkentauben, Staren und Amseln das Erlegen während der Zeit vom
 1. März bis 15. Juni,
+c
 bei Fuchs, Dachs, Stein- und Baummarder sowie Waschbär das Erlegen
 ausserhalb des Umkreises von 100 Metern um bewohnte Gebäude und
 das Einfangen ausserhalb von Gebäuden und Vordächern,
+d
 der Einsatz von Hunden und Lockmitteln mit Ausnahme der Verwendung
 von Ködern in Kastenfallen.
 
@@ -193,7 +193,8 @@ Milch tragende Gämsgeissen und Hirschkühe dürfen nicht erlegt werden.
 2
 
 Wird eine Milch tragende Gämsgeiss oder Hirschkuh trotz sorgfältigem Ansprechen nicht erkannt und erlegt, muss die Erlegerin oder der Erleger das Tier
-in die Abschusskontrolle eintragen und die in Anhang 2 festgelegte Gebühr entrichten.
+in die Abschusskontrolle eintragen und die in Anhang 2 festgelegte Gebühr
+entrichten.
 3
 
 Gestützt auf die Ziele und Massnahmen der Jagdplanung und nach Anhörung
@@ -255,9 +256,7 @@ Art. 15
 Örtliche Beschränkungen
 1
 Die Jagd ist verboten
-a*
-
-in den in der Verordnung vom 26. Februar 2003 über den Wildtierschutz
+a * in den in der Verordnung vom 26. Februar 2003 über den Wildtierschutz
 (WTSchV)2) besonders bezeichneten Wildschutz- oder Naturschutzgebieten mit Jagdverboten,
 b * in den von der Wirtschafts-, Energie- und Umweltdirektion gestützt auf Artikel 36 bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für die Wildquerung,
 c * unter Vorbehalt von Absatz 4 im Umkreis von 100 Metern von ständig bewohnten Gebäuden, soweit sich nicht Wald, eine waldähnliche Bestockung oder eine sichtbehindernde Hecke zwischen dem Gebäude und der
@@ -339,9 +338,7 @@ die von ihr oder von ihm auf der Jagd verwendeten Waffenarten nachzuweisen. *
 
 Es ist folgendes Schiessprogramm zu erfüllen: *
 
-a*
-
-mit der Kugelwaffe auf eine Distanz von mindestens 100 Metern entweder
+a * mit der Kugelwaffe auf eine Distanz von mindestens 100 Metern entweder
 1. * auf eine Scheibe mit Zehnerwertung, wobei vier Schüsse nacheinander mindestens den 8er-Ring anreissen müssen, oder
 2. * auf eine St. Galler-Scheibe, wobei vier Schüsse nacheinander im
 Trefferfeld liegen müssen;
@@ -353,8 +350,8 @@ muss und das Doppelieren erlaubt ist.
 Das Schiessprogramm kann bis zur Erfüllung wiederholt werden. *
 4
 
-Zeit und Ort des Treffsicherheitsnachweises sind vor der ersten Aufnahme der
-Jagd mit der entsprechenden Jagdwaffe im Abschusskontrollheft einzutragen. *
+Zeit und Ort des Treffsicherheitsnachweises sind vor der ersten Aufnahme
+der Jagd mit der entsprechenden Jagdwaffe im Abschusskontrollheft einzutragen. *
 5
 
 Auf Verlangen ist der Nachweis der Treffsicherheit mit einer Bestätigung des
@@ -526,9 +523,9 @@ dem Finder überlassen werden, soweit es nicht für kantonale Zwecke verwendet w
 Art. 24
 Errichtung und Vermögensanlage
 1
-Die Stelle, die vom LANAT mit der Verwaltung der Hegekasse beauftragt wird,
-errichtet für den Zahlungsverkehr bei einem Bankinstitut ihrer Wahl ein Konto
-mit dem Namen «Hegekasse des Kantons Bern». *
+Die Stelle, die vom LANAT mit der Verwaltung der Hegekasse beauftragt
+wird, errichtet für den Zahlungsverkehr bei einem Bankinstitut ihrer Wahl ein
+Konto mit dem Namen «Hegekasse des Kantons Bern». *
 2
 
 Sie legt das Vermögen so an, dass Sicherheit, marktkonformer Ertrag, eine
@@ -539,9 +536,8 @@ Sie räumt dem Kanton beim Bankinstitut angemessene Interventionsmöglichkeiten 
 Art. 25
 Festlegung des Hegezuschlags und des Kassenvermögens
 1
-Die Wirtschafts-, Energie- und Umweltdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermögen der
-Hegekasse am Ende des Geschäftsjahrs mindestens 100'000 und höchstens
-500'000 Franken beträgt. *
+Die Wirtschafts-, Energie- und Umweltdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermögen
+der Hegekasse am Ende des Geschäftsjahrs mindestens 100'000 und höchstens 500'000 Franken beträgt. *
 Art. 26
 
 Beitragsberechtigte Massnahmen, Empfängerinnen und Empfänger
@@ -646,7 +642,7 @@ Die Mitglieder der KJW sind so auszuwählen, dass auch die Interessen des
 Sports und des Tourismus vertreten werden.
 2a
 
-Die Wirtschafts-, Energie- und Umweltdirektion gewährt dem Bernjurassischen Rat und dem Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel das Recht, vorgängig eine Kandidatin oder einen
+Die Wirtschafts-, Energie- und Umweltdirektion gewährt dem Bernjurassischen Rat und dem Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne das Recht, vorgängig eine Kandidatin oder einen
 Kandidaten vorzuschlagen. *
 3
 
@@ -1034,6 +1030,7 @@ Inkrafttreten
 17.02.2021
 17.02.2021
 17.02.2021
+02.02.2022
 
 01.05.2017
 01.07.2018
@@ -1053,20 +1050,30 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.03.2022
 
 Element
-Art. 21 Abs. 1, Tabelle, "August"
-Art. 21 Abs. 1, Tabelle, "September"
-Art. 21 Abs. 1, Tabelle, "September" / "Abend"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit" / "Nachmittag"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit" / "Abend"
-Art. 21 Abs. 1, Tabelle, "Ende der
-Sommerzeit – 15.
-November"
+Art. 21 Abs. 1,
+Tabelle, "August"
+Art. 21 Abs. 1,
+Tabelle, "September"
+Art. 21 Abs. 1,
+Tabelle, "September" / "Abend"
+Art. 21 Abs. 1,
+Tabelle, "1. Oktober – Ende der
+Sommerzeit"
+Art. 21 Abs. 1,
+Tabelle, "1. Oktober – Ende der
+Sommerzeit" /
+"Nachmittag"
+Art. 21 Abs. 1,
+Tabelle, "1. Oktober – Ende der
+Sommerzeit" /
+"Abend"
+Art. 21 Abs. 1,
+Tabelle, "Ende
+der Sommerzeit –
+15. November"
 Art. 34 Abs. 3
 Art. 34 Abs. 2a
 Art. 1 Abs. 2
@@ -1085,6 +1092,7 @@ Art. 34 Abs. 1
 Art. 34 Abs. 2a
 Art. 34 Abs. 3
 Art. 36 Abs. 1
+Art. 34 Abs. 2a
 
 Änderung
 umbenannt
@@ -1134,6 +1142,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 16-049
 18-043
@@ -1153,6 +1162,7 @@ geändert
 21-017
 21-017
 21-017
+22-010
 
 17
 
@@ -1199,7 +1209,8 @@ Art. 17a Abs. 3
 Art. 17a Abs. 4
 Art. 17a Abs. 5
 Art. 19
-Art. 21 Abs. 1, Tabelle, "August"
+Art. 21 Abs. 1,
+Tabelle, "August"
 
 Beschluss
 26.02.2003
@@ -1371,17 +1382,25 @@ umbenannt
 
 922.111
 Element
-Art. 21 Abs. 1, Tabelle, "September"
-Art. 21 Abs. 1, Tabelle, "September" / "Abend"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit" / "Nachmittag"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit" / "Abend"
-Art. 21 Abs. 1, Tabelle, "Ende der
-Sommerzeit – 15.
-November"
+Art. 21 Abs. 1,
+Tabelle, "September"
+Art. 21 Abs. 1,
+Tabelle, "September" / "Abend"
+Art. 21 Abs. 1,
+Tabelle, "1. Oktober – Ende der
+Sommerzeit"
+Art. 21 Abs. 1,
+Tabelle, "1. Oktober – Ende der
+Sommerzeit" /
+"Nachmittag"
+Art. 21 Abs. 1,
+Tabelle, "1. Oktober – Ende der
+Sommerzeit" /
+"Abend"
+Art. 21 Abs. 1,
+Tabelle, "Ende
+der Sommerzeit –
+15. November"
 Art. 22 Abs. 3
 Titel 3.6
 Art. 22a
@@ -1392,6 +1411,7 @@ Art. 25 Abs. 1
 Art. 30 Abs. 1
 Art. 33 Abs. 2
 Art. 34 Abs. 1
+Art. 34 Abs. 2a
 Art. 34 Abs. 2a
 Art. 34 Abs. 2a
 Art. 34 Abs. 3
@@ -1469,6 +1489,7 @@ eingefügt
 17.02.2021
 23.05.2018
 17.02.2021
+02.02.2022
 22.10.2003
 29.06.2016
 17.02.2021
@@ -1491,6 +1512,7 @@ eingefügt
 01.04.2021
 01.07.2018
 01.04.2021
+01.03.2022
 01.01.2004
 01.05.2017
 01.04.2021
@@ -1518,6 +1540,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1535,6 +1558,7 @@ Inhalt geändert
 21-017
 18-043
 21-017
+22-010
 03-97
 16-049
 21-017
@@ -1544,6 +1568,10 @@ Inhalt geändert
 13-31
 06-79
 11-46
+
+19
+
+922.111
 
 1
 Anhang 1 zu Artikel 10
