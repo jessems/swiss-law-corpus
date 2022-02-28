@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220101-de-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220301/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3<br>über die Bearbeitung von Personendaten
 
 (Asylverordnung 3, AsylV 3)
 
-vom 11. August 1999 (Stand am 1. Januar 2022)
+vom 11. August 1999 (Stand am 1. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -150,9 +150,10 @@ Die folgenden Personen haben ausschliesslich Zugriff auf ihre eigenen Einsatzpl�
 Die Datenbank DOPO weist die folgenden Schnittstellen auf:
 
 - a. zum System ZEMIS, um die Daten der Asylsuchenden, die zur Planung der Anhörung notwendig sind, abzurufen, insbesondere die Referenznummern, die Nationalität, die Sprache sowie Datum und Ort der Gesuchseinreichung;
-- b. zum Personalinformationssystem BV PLUS, um die für die Entlöhnung nach Absatz 1 Buchstabe c relevanten Daten zu übernehmen.
+- b. zum Personalinformationssystem BV PLUS, um die für die Entlöhnung nach Absatz 1 Buchstabe c relevanten Daten zu übernehmen;
+- c.[^36] zum Standardprodukt GEVER Bund, um die elektronische Personaldossierverwaltung und Verbesserungen im Prozessmanagement zu gewährleisten.
 
-###### Art. 1k[^36] FM-Tool
+###### Art. 1k[^37] FM-Tool
 
 <sup>1</sup> Das FM-Tool verfügt über Schnittstellen zu den Systemen ZEMIS, MIDES und DOPO, damit die massgebenden Daten, die für das Asylverfahren erforderlich sind, zentral eingesehen werden können.
 
@@ -164,7 +165,7 @@ Die Datenbank DOPO weist die folgenden Schnittstellen auf:
 
 <sup>5</sup> Das SEM legt in einem Bearbeitungsreglement insbesondere die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten fest und regelt die automatische Protokollierung der Datenbearbeitung und die Datensicherheit.
 
-###### Art. 2[^37] Verbot der Datenbekanntgabe (Art. 97 Abs. 1 und 2 AsylG)
+###### Art. 2[^38] Verbot der Datenbekanntgabe (Art. 97 Abs. 1 und 2 AsylG)
 
 Behörden des Bundes und der Kantone, die Daten von sich in der Schweiz befindenden Asylsuchenden, anerkannten Flüchtlingen und Schutzbedürftigen an deren Heimat- oder Herkunftsstaat bekannt zu geben beabsichtigen, haben sich vorgängig beim SEM zu vergewissern, dass in erster Instanz das Asylgesuch abgelehnt oder ein Nichteintretensentscheid verfügt wurde oder dass durch die Bekanntgabe weder die betroffene Person noch deren Angehörige gefährdet werden.
 
@@ -172,11 +173,11 @@ Behörden des Bundes und der Kantone, die Daten von sich in der Schweiz befinden
 
 Ist es für den Vollzug einer Wegweisung notwendig, dem Heimat- oder Herkunftsstaat die Fingerabdrücke der betroffenen Person weiterzugeben, so darf aus dieser Weitergabe nicht erkenntlich sein, dass die betroffene Person in der Schweiz ein Asylgesuch eingereicht hat.
 
-###### Art. 4[^38] Zusammenarbeit mit Strafverfolgungsbehörden (Art. 98a AsylG)
+###### Art. 4[^39] Zusammenarbeit mit Strafverfolgungsbehörden (Art. 98a AsylG)
 
-Das SEM übermittelt den zuständigen Strafverfolgungsbehörden Informationen und Beweismittel, wenn ernsthafte Gründe für den Verdacht auf ein Verbrechen nach Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 1951<sup>[^39]</sup> über die Rechtsstellung der Flüchtlinge bestehen.
+Das SEM übermittelt den zuständigen Strafverfolgungsbehörden Informationen und Beweismittel, wenn ernsthafte Gründe für den Verdacht auf ein Verbrechen nach Artikel 1 Abschnitt F Buchstaben a und c des Abkommens vom 28. Juli 1951<sup>[^40]</sup> über die Rechtsstellung der Flüchtlinge bestehen.
 
-###### Art. 5[^40] Biometrische Daten (Art. 98b AsylG)
+###### Art. 5[^41] Biometrische Daten (Art. 98b AsylG)
 
 <sup>1</sup>
 
@@ -185,9 +186,9 @@ Zur Feststellung der Identität von Asylsuchenden und Schutzbedürftigen können
 - a. Fingerabdrücke;
 - b. Fotos.
 
-<sup>2</sup> Der Zugriff auf die Daten nach Absatz 1 ist in Anhang 1 der Verordnung vom 12. April 2006[^41] über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses enthält keine Angaben zur Person der Betroffenen.
+<sup>2</sup> Der Zugriff auf die Daten nach Absatz 1 ist in Anhang 1 der Verordnung vom 12. April 2006[^42] über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung) geregelt. Die biometrischen Daten sind im AFIS-System gespeichert. Dieses enthält keine Angaben zur Person der Betroffenen.
 
-###### Art. 6[^42] Abnahme und Auswertung von biometrischen Daten (Art. 99 AsylG und Art. 13 Abs. 2 BGIAA<sup>[^43]</sup>)
+###### Art. 6[^43] Abnahme und Auswertung von biometrischen Daten (Art. 99 AsylG und Art. 13 Abs. 2 BGIAA<sup>[^44]</sup>)
 
 <sup>1</sup> Von Kindern unter 14 Jahren in Begleitung eines Elternteils werden keine biometrischen Daten erhoben.
 
@@ -203,7 +204,7 @@ Zur Feststellung der Identität von Asylsuchenden und Schutzbedürftigen können
 
 <sup>7</sup> Stimmen die biometrischen Daten ausländischer Polizeistellen (INTERPOL) mit denjenigen des SEM überein, so entscheidet dieses nach Artikel 97 Absatz 1 des AsylG, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig ist.
 
-###### Art. 6a[^44] Bekanntgabe von Personendaten an einen Staat, der durch <br>keines der Dublin-Assoziierungsabkommen gebunden ist (Art. 102c Abs. 3 und 4 AsylG)
+###### Art. 6a[^45] Bekanntgabe von Personendaten an einen Staat, der durch <br>keines der Dublin-Assoziierungsabkommen gebunden ist (Art. 102c Abs. 3 und 4 AsylG)
 
 Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102*c* Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer Bearbeitung Folgendes gewährleisten:
 
@@ -219,20 +220,20 @@ Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102*c* Absat
 - j. Die Datensicherheit ist gewährleistet.
 - k. Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen, wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
 
-###### Art. 6b[^45] Bekanntgabe von Daten an einen Dublin-Staat
+###### Art. 6b[^46] Bekanntgabe von Daten an einen Dublin-Staat
 
 <sup>1</sup>
 
-Das SEM hat im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^46] vor der Überstellung einer asylsuchenden Person in den zuständigen Staat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist (Dublin-Staat), die folgenden Daten zu übermitteln:
+Das SEM hat im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^47] vor der Überstellung einer asylsuchenden Person in den zuständigen Staat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist (Dublin-Staat), die folgenden Daten zu übermitteln:
 
-- a. die Personendaten gemäss Anhang VI der Verordnung (EG) Nr. 1560/ 2003[^47]; und
+- a. die Personendaten gemäss Anhang VI der Verordnung (EG) Nr. 1560/ 2003[^48]; und
 - b. die Informationen über den körperlichen und geistigen Gesundheitszustand der betroffenen Person gemäss Anhang IX der Verordnung (EG) Nr. 1560/ 2003, wenn diese Informationen für die medizinische Versorgung oder Behandlung erforderlich sind.
 
 <sup>2</sup> Die Informationen gemäss Absatz 1 Buchstabe b dürfen nur zwischen Angehörigen der Gesundheitsberufe oder Personen, die einem entsprechenden Berufsgeheimnis unterliegen, und nur mit ausdrücklicher Einwilligung der betroffenen Person oder ihres Vertreters oder ihrer Vertreterin übermittelt werden. Ist die betroffene Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung zu geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der betroffenen Person oder einer Drittperson erfordert.
 
-<sup>3</sup> Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der Verordnung (EU) Nr. 604/2013[^48] und nach den Artikeln 8 Absatz 3 und 15*a* der Verordnung (EG) Nr. 1560/2003.
+<sup>3</sup> Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der Verordnung (EU) Nr. 604/2013[^49] und nach den Artikeln 8 Absatz 3 und 15*a* der Verordnung (EG) Nr. 1560/2003.
 
-###### Art. 7 und 8[^49]
+###### Art. 7 und 8[^50]
 
 ###### Art. 9 Bekanntgabe im Einzelfall
 
@@ -246,7 +247,7 @@ Das SEM hat im Rahmen der Anwendung der Dublin-Assoziierungsabkommen[^46] vor de
 
 <sup>2</sup> Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-###### Art. 11[^50] Fingerabdruckspezialistinnen und -spezialisten (Art. 102a<sup>ter</sup> AsylG)
+###### Art. 11[^51] Fingerabdruckspezialistinnen und -spezialisten (Art. 102a<sup>ter</sup> AsylG)
 
 <sup>1</sup> Für die Überprüfung von Treffern bei Eurodac-Abfragen werden Fingerabdruckspezialinnen und -spezialisten der AFIS/DNA-Services des Bundesamtes für Polizei (fedpol) eingesetzt.
 
@@ -263,7 +264,7 @@ Die AFIS/DNA-Services müssen die Fingerabdrücke ebenfalls überprüfen, wenn:
 - a. nach der Gewährung internationalen Schutzes durch einen Dublin-Staat und die entsprechende Markierung der Daten im Eurodac das SEM informiert wird, dass es die Daten dieser Person bereits erfasst hat und die Fingerabdrücke vom Zentralsystem zur Markierung erhält; oder
 - b. bei der vorzeitigen Löschung der Daten einer Person im Eurodac das SEM informiert wird, dass es die Daten dieser Person bereits erfasst hat und die Fingerabdrücke der Zentraleinheit zur Löschung erhält.
 
-###### Art. 11a[^51] Recht auf Auskunft und Recht auf Berichtigung oder Löschung <br>von Daten im Eurodac
+###### Art. 11a[^52] Recht auf Auskunft und Recht auf Berichtigung oder Löschung <br>von Daten im Eurodac
 
 <sup>1</sup> Macht eine Person ihr Recht auf Auskunft oder ihr Recht auf Berichtigung oder Löschung von Daten im Eurodac geltend, so muss sie die zu ihrer Identifizierung erforderlichen Angaben einschliesslich der Fingerabdrücke und ein schriftliches Gesuch beim SEM einreichen.
 
@@ -279,23 +280,23 @@ Die AFIS/DNA-Services müssen die Fingerabdrücke ebenfalls überprüfen, wenn:
 
 <sup>7</sup> Die zur Identifizierung erforderlichen Angaben einschliesslich der Fingerabdrücke gemäss Absatz 1 werden nach der Bearbeitung des Gesuchs unverzüglich gelöscht.
 
-###### Art. 11b[^52] Haftung in Zusammenhang mit dem Betrieb des Eurodac
+###### Art. 11b[^53] Haftung in Zusammenhang mit dem Betrieb des Eurodac
 
-Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^53], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^54], insbesondere nach dessen Artikeln 19*a*–19*c*, die sinngemäss anwendbar sind.
 
-###### Art. 11c[^54] Aufsicht über die Bearbeitung von Daten im Eurodac
+###### Art. 11c[^55] Aufsicht über die Bearbeitung von Daten im Eurodac
 
 <sup>1</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
 
-<sup>2</sup> Der EDÖB ist die nationale Behörde nach den Artikeln 29 Absätze 11–13 und 30 der Verordnung (EU) Nr. 603/2013[^55]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
+<sup>2</sup> Der EDÖB ist die nationale Behörde nach den Artikeln 29 Absätze 11–13 und 30 der Verordnung (EU) Nr. 603/2013[^56]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
 
-###### Art. 12[^56] Datensicherheit
+###### Art. 12[^57] Datensicherheit
 
 Die Datensicherheit richtet sich nach:
 
-- a. der Verordnung vom 14. Juni 1993[^57] zum Bundesgesetz über den Datenschutz;
-- b.[^58] der Cyberrisikenverordnung vom 27. Mai 2020[^59];
-- c.[^60] …
+- a. der Verordnung vom 14. Juni 1993[^58] zum Bundesgesetz über den Datenschutz;
+- b.[^59] der Cyberrisikenverordnung vom 27. Mai 2020[^60];
+- c.[^61] …
 
 ###### Art. 13 Archivierung
 
@@ -303,7 +304,7 @@ Daten, die nicht mehr benötigt werden, müssen archiviert oder vernichtet werde
 
 ###### Art. 14 Statistik, Planung und Forschung
 
-<sup>1</sup> …[^61]
+<sup>1</sup> …[^62]
 
 <sup>2</sup> Das SEM kann Personendaten zu Forschungs- oder Planungszwecken Behörden, Universitäten und deren Instituten sowie privaten Organisationen bekannt geben. Die Daten müssen anonymisiert werden, soweit der Zweck des Bearbeitens es erlaubt. Die Ergebnisse sind so zu veröffentlichen, dass die betroffenen Personen nicht bestimmbar sind. Die Weiterleitung dieser Daten ist nur mit Zustimmung des SEM zulässig.
 
@@ -317,7 +318,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-…[^62]
+…[^63]
 
 Anhang 4
 
@@ -327,10 +328,10 @@ Anhang 4
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^63] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^64] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^65] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^66] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^64] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^65] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^66] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^67] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 5
 
@@ -342,113 +343,119 @@ Anhang 5
 
 Zugriffsstufen:
 
-- A: Online-Abfrage
+- A: Anfrage online
 - B: Bearbeiten
 - Leer: Kein Zugriff
 
 Organisationseinheiten:
 
-- AFIS: Externe Mitarbeitende, die mit AFIS-Lifescan arbeiten
 - Betreuung: Externe Mitarbeitende Bereich Betreuung
 - Flupo: Flughafenpolizei
+- Kanton: Mitarbeitende in kantonalen und kommunalen Zentren nach Artikel 24*d* AsylG
 - SEM: Staatssekretariat für Migration
 - – I: Superuser
 - – II: Sekretariat
-- – III: Leitung Empfangs- und Verfahrenszentren (EVZ)
-- – IV: Verteilbüro
-- – V: Zentrale EVZ
-- – VI: Sachbearbeiter/innen Asylbereich
-- – VII: Bereich Datenaustausch und Identifikation
+- – III: Leitung der Zentren des Bundes
+- – IV: Unterbringung und Verteilung (Zentrale)
+- – V: Steuerung und Controlling (Zentrale)
+- – VI: Sachbearbeiter/innen im Asylbereich
+- – VII: Bereich Identifikation
 - – VIII: Bereich Sachdatenerfassung und Datenpflege
 - – IX: Bereich Sprachanalysen
 - Sicherheit: Externe Mitarbeitende Bereich Sicherheit
 - [tab]
+- [tab]
 
 ## Datenkatalog MIDES
 
-| MIDES-Datenfelder | SEM |  |  |  |  |  |  |  |  | SEM-Partner |  |  |  |
+| MIDES-Datenfelder | SEM | SEM-Partner |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | I | II | III | IV | V | VI | VII | VIII | IX | Flupo | Sicherheit | Betreuung | AFIS |
+|  | I | II | III | IV | V | VI | VII | VIII | IX | Flupo | Sicherheit | Betreuung | Kanton |
 | 1. Stammdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Name | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Vorname | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Datum und Uhrzeit der Einreichung des Asylgesuchs | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| ZEMIS-Nr. | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| MIDES-Personennummer | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| Asyl-Dossiernummer | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| Asylkategorie – Status | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Persönliche Kontrollnummer (PCN) | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| Versicherungspolicenummer | B | B | B | B | B | B |  | A |  | A |  | A |  |
-| Krankenversicherung – Status | B | B | B | B | B | B |  | A |  | A |  | A |  |
-| Identifikation | B | B | A | A | A | B |  | A |  | B | A | A | A |
-| Dublin-Code | B | B | A | A | A | B |  | A |  | A | A | A | A |
-| Geburtsdatum | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Geschlecht | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Staatsangehörigkeit | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Sprache | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Zweite Sprache | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Zivilstand | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Rechtsvertreter/in | B | B | A | A | A | A |  | A |  | A | A | A | A |
-| Vertrauensperson | B | B | A | A | A | A |  | A |  | A | A | A | A |
-| Personenart (Hauptperson/Nebenperson) | B | B | A | A | A | A |  | A |  | A | B | A | A |
-| Beziehungsart | B | B | A | A | A | A |  | A |  | A | B | A | A |
-| Personenstatus | B | B | A | A | A | A |  | A |  | A | A | A | A |
-| Status Daktyloskopierung | B | B | A | A | A | A |  | A |  | A | B | A | B |
-| Status grenzsanitarische Massnahmen | B | B | A | A | A | A |  | A |  | A | B | B | A |
-| 2. Unterbringung |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Voreintritt |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Voreintrittsdatum | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Rückmeldedatum bei Voreintritt | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Name | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Vorname | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Datum und Uhrzeit der Einreichung des Asylgesuchs | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| ZEMIS-Nummer | A | A | A | A | A | A | A | A |  | A | A | A | A |
+| MIDES-Personennummer | A | A | A | A | A | A | A | A |  | A | A | A | A |
+| Asyl-Dossiernummer | A | A | A | A | A | A | A | A |  | A | A | A | A |
+| Asylkategorie – Status | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Versicherungspolicenummer | B | B | A | B | B | A | A | A |  | A |  | A | A |
+| Krankenversicherung – Status | B | B | A | B | B | A | A | A |  | A |  | A | A |
+| Identifikationsart | B | B | A | A | A | B | B | A |  | B | A | A | A |
+| Gesuchsteller in Dublin-Prozess | B | B | A | A | A | B | B | A |  | A | A | A | A |
+| Geburtsdatum | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Geschlecht | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Nationalität | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Muttersprache | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Zweite Sprache | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Zivilstand | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Rechtsvertreter/in | B | B | A | A | A | A | A | A |  | A | A | A | A |
+| Vertrauensperson | B | B | A | A | A | A | A | A |  | A | A | A | A |
+| Personenart (Hauptperson/Nebenperson) | B | B | A | A | A | A | B | A |  | A | B | A | A |
+| Beziehungsart | B | B | A | A | A | A | B | A |  | A | B | A | A |
+| Personenstatus | B | B | A | A | A | A | B | A |  | A | A | A | A |
+| Status der Daktyloskopierung | B | B | A | A | A | A | B | A |  | A | B | A | B |
+| Status sanitarische Massnahmen | B | B | A | A | A | A | A | A |  | A | B | B | A |
+| Fotografie | B | B | A |  |  | A | B |  |  | B | B | A | A |
+| Fingerabdrücke (Persönliche Kontrollnummer PCN) | B | B | A | A | A | A | B |  |  | B | B |  |  |
+| 2. Unterbringung Voreintritt |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Voreintrittsdatum | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Rückmeldedatum bei Voreintritt | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Provisorische Ersterfassung |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Medizinalfall (Flag) | B | B | B | A | A | B | A |  |  | B | B | A | B |
+| Familienverband | B | B | B | A | A | B | A |  |  | B | B | A | B |
 | Eintritt |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Eintrittsdatum EVZ | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Datum des Asylgesuchs (Eröffnung Verfahren) | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Provisorischer Eintritt | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Eintrittsdatum im Zentrum des Bundes | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Datum des Asylgesuchs (Eröffnung Verfahren) | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Provisorischer Eintritt | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Unterkunftsart | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Unterkunftsadresse | B | B | A |  | A | A | A |  |  | A | B | A | A |
 | Transfer |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Vorgesehen für Transfer | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Transfer erfolgt | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Standort vor Transfer | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Transferdatum | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Ankunftsdatum Transfer | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Bemerkung Transfer | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Vorgesehen für Transfer | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Transfer erfolgt | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Standort vor Transfer | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Transferdatum | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Ankunftsdatum Transfer | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Bemerkung Transfer | B | B | A |  | A | A | A |  |  | A | B | A | B |
 | Verschwinden |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum des Verschwindens | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Datum des Verschwindens | B | B | A |  | A | A | A |  |  | A | B | A | B |
 | Austritt |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Austrittsdatum | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Bemerkung an Kanton | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Austrittskanton | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Ankunftszeit Kanton | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Austrittsdatum | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Bemerkung an Kanton | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Austrittskanton | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Ankunftszeit Kanton | B | B | A |  | A | A | A |  |  | A | B | A | B |
 | 3. Geschäfte |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Erfassende/r Sachbearbeiter/in (Angabe Identifikationsnummer/Kürzel) | B | B | A |  | A | A |  |  |  | A | A | A |  |
-| Zuständige/r Sachbearbeiter/in | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Geschäftsart | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Datum Eröffnung des Geschäfts | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Statistik-Datum des Geschäfts | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Synchronisierung ZEMIS | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Mögliches ZEMIS-Geschäft | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Ereignisdatum (Interview) | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Erledigungsart | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Erledigungsdatum | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Aufhebungsart | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Aufhebungsdatum | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Inaktivierung der Aufhebung | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Inaktivierungsdatum | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Bemerkungstext zu Geschäft | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Bemerkungsdatum | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Bemerkungstitel | B | B | A |  | A | A |  |  |  | A |  |  |  |
+| Erfassende/r Sachbearbeiter/in (Angabe Identifikationsnummer/Kürzel) | B | B | A |  | A | A | A |  |  | A | A | A | A |
+| Zuständige/r Sachbearbeiter/in | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Geschäftsart | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Datum Eröffnung des Geschäfts | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Statistik-Datum des Geschäfts | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Synchronisierung ZEMIS | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Mögliches ZEMIS-Geschäft | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Ereignisdatum (Interview) | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Erledigungsart | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Erledigungsdatum | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Aufhebungsart | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Aufhebungsdatum | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Inaktivierung der Aufhebung | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Inaktivierungsdatum | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Bemerkungstext zu Geschäft | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Bemerkungsdatum | B | B | A |  | A | A | A |  |  | A |  |  | A |
+| Bemerkungstitel | B | B | A |  | A | A | A |  |  | A |  |  | A |
 | 4. Referenzdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Referenzdaten | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | 5. Ausgangsverwaltung |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ausgangshistory | B | B | A |  |  | B |  | B |  | B | B | B |  |
-| Ausgangssperre | B | B | A |  |  | B |  | B |  | B | B | B |  |
-| Sonderausgang | B | B | A |  |  | B |  | B |  | B | B | B |  |
-| 6. Nichteintretensentscheide/Fristenverwaltung |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Eröffnungsdatum Nichteintretensentscheid | B | B | A |  | A | A |  |  |  | A |  |  |  |
+| Ausgangshistory | B | B | A | A | A | B | A | B |  | B | B | B | B |
+| Ausgangssperre | B | B | A | A | A | B | A | B |  | B | B | B | B |
+| Sonderausgang | B | B | A | A | A | B | A | B |  | B | B | B | B |
+| 6. Entscheide/Fristenverwaltung |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Eröffnungsdatum Entscheid | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Letzter Beschwerdetermin | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Datum des Verschwindens | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Beschwerdeeingang beim Bundesverwaltungsgericht (BVGer) | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Termin für Urteil BVGer | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Rechtskraft Urteil BVGer | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| 7. Protokoll Befragung zur Person |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 7. Protokolle |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Befrager/in | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Datum der Befragung | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Sprache der Befragung | B | A | A |  | A | B |  |  |  | B |  |  |  |
@@ -456,59 +463,59 @@ Organisationseinheiten:
 | Angaben zur Rechtsvertretung | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Angaben zur Dolmetscherin oder zum Dolmetscher | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | 1. Identität |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Sippe/Stamm/Kaste | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Ledigname | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Geburtsort | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Ethnie | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Zweite Staatsangehörigkeit | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Staatsangehörigkeit bei Geburt | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Herkunftscode | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Zivilstand seit: | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Angaben zur Partnerin oder zum Partner | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Religion | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Nebenidentität | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Angaben zum Vater | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Angaben zur Mutter | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Weitere Sprachen genügend für die Anhörung | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Übrige Sprachkenntnisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Sprachen des Vaters | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Sprachen der Mutter | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Schul-/Ausbildung, Beruf | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Letzte ausgeübte Tätigkeit | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Vorhandene Mittel in Schweizer Franken | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Vorhandene Mittel in ausländischen Währungen | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Sippe/Stamm/Kaste | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Ledigname | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Geburtsort | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Ethnie | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Zweite Staatsangehörigkeit | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Staatsangehörigkeit bei Geburt | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Herkunftscode | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Zivilstand seit: | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Angaben zur Partnerin oder zum Partner | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Religion | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Nebenidentität | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Angaben zum Vater | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Angaben zur Mutter | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Weitere Sprachen genügend für die Anhörung | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Übrige Sprachkenntnisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Sprachen des Vaters | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Sprachen der Mutter | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Schul-/Ausbildung, Beruf | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Letzte ausgeübte Tätigkeit | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Vorhandene Mittel in Schweizer Franken | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Vorhandene Mittel in ausländischen Währungen | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 2. Aufenthalte |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Letzter Wohnort im Heimatstaat | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Letzte offizielle Adresse im Heimatstaat | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Früherer Aufenthalt in der Schweiz | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Früherer Aufenthalt im Ausland (ausser Schweiz) | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Früheres Asylgesuch in Drittstaat/Vertretung Drittstaat | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Früheres Asylgesuch in der Schweiz/Schweizer Vertretung | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Letzter Wohnort im Heimatstaat | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Letzte offizielle Adresse im Heimatstaat | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Früherer Aufenthalt in der Schweiz | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Früherer Aufenthalt im Ausland (ausser Schweiz) | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Früheres Asylgesuch in Drittstaat/Vertretung Drittstaat | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Früheres Asylgesuch in der Schweiz/Schweizer Vertretung | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 3. Beziehungen |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Im Heimatstaat | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| In der Schweiz | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Angaben zu Beziehungen in der Schweiz | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Beziehungen in Drittstaaten | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Angaben zu minderjährigen Kindern, die in das Asylgesuch eingeschlossen sind | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Angaben zu den Nebenidentitäten der Kinder | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Ausweispapiere der Kinder | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Im Heimatstaat | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| In der Schweiz | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Angaben zu Beziehungen in der Schweiz | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Beziehungen in Drittstaaten | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Angaben zu minderjährigen Kindern, die in das Asylgesuch eingeschlossen sind | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Angaben zu den Nebenidentitäten der Kinder | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Ausweispapiere der Kinder | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 4. Reiseweg |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Datum der Ausreise aus dem Heimatstaat | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Reise vom Heimatstaat bis in die Schweiz | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Datum der Einreise in die Schweiz | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Einreiseart | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Ort der Einreichung des Gesuchs | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Herkunfts- und Länderfragen | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Datum der Ausreise aus dem Heimatstaat | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Reise vom Heimatstaat bis in die Schweiz | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Datum der Einreise in die Schweiz | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Einreiseart | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Ort der Einreichung des Gesuchs | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Herkunfts- und Länderfragen | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 5. Gesuchsgründe |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ausreise-/Gesuchsgründe | B | A | A |  | A | B |  |  | a | B |  |  |  |
-| Beweismittel | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Weitere Unterlagen | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Ausreise-/Gesuchsgründe | B | A | A |  | A | B | A |  | a | B |  |  |  |
+| Beweismittel | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Weitere Unterlagen | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 6. Weitere Fragen |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Zusatzbemerkungen der Gesuchstellerin oder des Gesuchstellers | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Dolmetscher/in | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Dauer der Befragung | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Identitätskategorie | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Rückübersetzung des Protokolls, Sprache der Befragung | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Zusatzbemerkungen der Gesuchstellerin oder des Gesuchstellers | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Dolmetscher/in | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Dauer der Befragung | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Identitätskategorie | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Rückübersetzung des Protokolls, Sprache der Befragung | B | A | A |  | A | B | A |  |  | B |  |  |  |
 
 Anhang 6
 
@@ -622,34 +629,35 @@ Anhang 6
 [^33]: Eingefügt durch Ziff. I der V vom 18. Sept. 2015, in Kraft seit 15. Okt. 2015 (AS 2015 3729).
 [^34]: Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017 (AS 2017 2175).
 [^35]: Eingefügt durch Ziff. I der V vom 22. März 2017, in Kraft seit 15. April 2017 (AS 2017 2175).
-[^36]: Eingefügt durch Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1437).
-[^37]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
+[^36]: Eingefügt durch Ziff. I der V vom 2. Febr. 2022, in Kraft seit 1. März 2022 (AS 2022 72).
+[^37]: Eingefügt durch Ziff. I der V vom 1. Mai 2019, in Kraft seit 1. Juni 2019 (AS 2019 1437).
 [^38]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
-[^39]: SR 0.142.30
-[^40]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
-[^41]: SR 142.513
-[^42]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
-[^43]: SR 142.51
-[^44]: Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^45]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
-[^46]: Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
-[^47]: Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist, ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Verordnung (EU) Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
-[^48]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
-[^49]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-[^50]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
-[^51]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+[^39]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
+[^40]: SR 0.142.30
+[^41]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
+[^42]: SR 142.513
+[^43]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5611).
+[^44]: SR 142.51
+[^45]: Eingefügt durch Ziff. I 5 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^46]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
+[^47]: Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
+[^48]: Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist, ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Verordnung (EU) Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
+[^49]: Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+[^50]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+[^51]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
 [^52]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-[^53]: SR 170.32
-[^54]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
-[^55]: Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU) Nr. 1077/2011 zur Einreichung einer Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 1.
-[^56]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
-[^57]: SR 235.11
-[^58]: Fassung gemäss Anhang Ziff. 3 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
-[^59]: SR 120.73
-[^60]: Aufgehoben durch Anhang Ziff. 3 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^61]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-[^62]: Die Änderung kann unter AS 1999 2351 konsultiert werden.
-[^63]: SR 0.142.392.68
-[^64]: SR 0.362.32
-[^65]: SR 0.142.393.141
-[^66]: SR 0.142.395.141
+[^53]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+[^54]: SR 170.32
+[^55]: Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+[^56]: Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU) Nr. 1077/2011 zur Einreichung einer Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 1.
+[^57]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
+[^58]: SR 235.11
+[^59]: Fassung gemäss Anhang Ziff. 3 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^60]: SR 120.73
+[^61]: Aufgehoben durch Anhang Ziff. 3 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^62]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+[^63]: Die Änderung kann unter AS 1999 2351 konsultiert werden.
+[^64]: SR 0.142.392.68
+[^65]: SR 0.362.32
+[^66]: SR 0.142.393.141
+[^67]: SR 0.142.395.141
