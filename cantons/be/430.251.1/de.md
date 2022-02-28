@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.1"
 title: "Direktionsverordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/202065/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/219201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21249"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ format: "pdf"
 
 Direktionsverordnung
 über die Anstellung der Lehrkräfte (LADV)
-vom 15.06.2007 (Stand 01.08.2020)
+vom 15.06.2007 (Stand 01.03.2022)
 
 Die Erziehungsdirektion des Kantons Bern,
 gestützt auf Artikel 27 Absatz 3 des Gesetzes vom 20. Januar 1993 über die
-Anstellung der Lehrkräfte (LAG)1), Artikel 11a, Artikel 18 Absatz 4, Artikel 29 Absatz 5, Artikel 39, Artikel 42 Absatz 3, Artikel 43 Absatz 6, Artikel 45a Absatz 3,
-Artikel 47 Absatz 2, Artikel 48 Absatz 5 und Artikel 51 Absatz 3 der Verordnung
-vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV)2), *
+Anstellung der Lehrkräfte (LAG)1), Artikel 11a, Artikel 18 Absatz 4, Artikel 29
+Absatz 5, Artikel 39, Artikel 42 Absatz 3, Artikel 43 Absatz 6, Artikel 45a Absatz
+3, Artikel 47 Absatz 2, Artikel 48 Absatz 5 und Artikel 51 Absatz 3 der Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV) 2), *
 beschliesst:
 
 1 Anstellungsverhältnis
@@ -63,9 +63,12 @@ BSG 430.251.0
 Art. 5
 Entschädigung und Gehalt *
 1
-Stellvertreterinnen und Stellvertreter, deren Anstellungsverhältnis für bis zu einem Monat eingegangen wird, werden im Einzellektionenansatz gemäss den
+Stellvertreterinnen und Stellvertreter, deren Anstellungsverhältnis für bis zu
+einem Monat eingegangen wird, werden im Einzellektionenansatz gemäss den
 Ansätzen im Anhang 1 entschädigt. In den Ansätzen sind die Ferien- und Feiertagsentschädigung sowie das 13. Monatsgehalt anteilsmässig enthalten. Es
-besteht kein Anspruch auf Betreuungszulagen und Gehaltsausrichtung bei Mutterschaft, während des Militär-, Zivilschutz- und Zivildienstes sowie bei Krankheit und Unfall. *
+besteht kein Anspruch auf Betreuungszulagen und Gehaltsausrichtung bei
+Mutterschaft, während des Militär-, Zivilschutz- und Zivildienstes sowie bei
+Krankheit und Unfall. *
 2
 
 Stellvertreterinnen und Stellvertreter, deren Anstellungsverhältnis für mehr als
@@ -184,7 +187,8 @@ Bei Anstellungen von Klassenhilfen gibt es keine Probezeit.
 Art. 9i *
 Entschädigung
 1
-Klassenhilfen werden im Einzellektionenansatz gemäss dem Ansatz im Anhang 1 entschädigt. Im Ansatz sind die Ferien- und Feiertagsentschädigung sowie das 13. Monatsgehalt anteilsmässig enthalten. Es besteht kein Anspruch
+Klassenhilfen werden im Einzellektionenansatz gemäss dem Ansatz im Anhang 1 entschädigt. Im Ansatz sind die Ferien- und Feiertagsentschädigung
+sowie das 13. Monatsgehalt anteilsmässig enthalten. Es besteht kein Anspruch
 auf Betreuungszulagen und Gehaltsausrichtung bei Mutterschaft, während des
 Militär-, Zivilschutz- und Zivildienstes sowie bei Krankheit und Unfall.
 Art. 9k *
@@ -254,7 +258,8 @@ BSG 153.011.1
 
 Art. 10b *
 1
-Unterrichten Lehrkräfte der Volksschule mit einem Diplom einer höher eingereihten Schulstufe auf einer tiefer eingereihten, wird auf den Abzug vom Grundgehalt gemäss Artikel 29 Absatz 2 LAV verzichtet, wenn damit der Unterricht sichergestellt wird.
+Unterrichten Lehrkräfte der Volksschule mit einem Diplom einer höher eingereihten Schulstufe auf einer tiefer eingereihten, wird auf den Abzug vom Grundgehalt gemäss Artikel 29 Absatz 2 LAV verzichtet, wenn damit der Unterricht
+sichergestellt wird.
 
 2 Besondere Leistungen
 2.1 Fahrkosten
@@ -308,11 +313,8 @@ Auf Antrag der Lehrkraft können die Schulinspektorinnen und Schulinspektoren so
 Art. 14
 1
 Vom Schulträger geregelt und zu seinen Lasten gehen *
-a*
-b*
-
-andere Spesen, als die im Artikel 11 genannten,
-allfällige Entschädigungen für Leistungen ausserhalb des Berufsauftrages
+a * andere Spesen, als die im Artikel 11 genannten,
+b * allfällige Entschädigungen für Leistungen ausserhalb des Berufsauftrages
 und der Jahresarbeitszeit.
 
 3 Arbeitszeit und Beschäftigungsgrad
@@ -353,7 +355,9 @@ der teilweisen oder vollständigen Integration einer Schülerin bzw. eines
 Schülers mit einer Behinderung in eine Regelklasse oder in eine besondere Klasse,
 b * schwierigen Klassenzusammensetzungen,
 c * der Koordination, Organisation, Durchführung und Auswertung des Unterrichts in den Intensivkursen Deutsch bzw. Französisch als Zweitsprache
-nach Artikel 7 der Direktionsverordnung vom 30. August 2008 über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMDV) 1).
+nach Artikel 7 der Direktionsverordnung vom 30. August 2008 über die
+besonderen Massnahmen im Kindergarten und in der Volksschule
+(BMDV)1).
 2
 In Fällen gemäss Absatz 1 können die Lehrkräfte mit einer Lektion pro Woche
 entlastet werden.
@@ -364,32 +368,35 @@ Behinderung können die Lehrkräfte mit höchstens zwei Lektionen pro Woche
 entlastet werden.
 4
 
-Bei Stellenteilungen können die Entlastungslektionen nach Absatz 2 und 3 auf
-die Lehrkräfte aufgeteilt werden.
+Bei Stellenteilungen können die Entlastungslektionen nach Absatz 2 und 3
+auf die Lehrkräfte aufgeteilt werden.
 5
 
 Von der Entlastung ausgenommen sind Lehrkräfte, die Spezialunterricht nach
 Artikel 6 und 7 der Verordnung vom 19. September 2007 über die besonderen
 Massnahmen in der Volksschule (BMV)2) erteilen. *
+
+1)
+2)
+
+BSG 432.271.11
+BSG 432.271.1
+
+9
+
+430.251.1
+
 Art. 16b * Entlastung für Lehrkräfte wegen Anfahrtszeiten
 1
 Lehrkräfte der Volksschule und des Kindergartens nach Artikel 45a LAV, die
 durch Anfahrtszeiten zwischen den verschiedenen Schulorten im Rahmen einer Anstellung ausserordentlich belastet sind, werden für die zurückgelegte
 Wegstrecke entlastet mit
 a
-1)
-2)
-
-einer halben Lektion für 500 bis 1500 Kilometer pro Semester,
-BSG 432.271.11
-BSG 432.271.1
-
-9
 b
 c
 d
 
-430.251.1
+einer halben Lektion für 500 bis 1500 Kilometer pro Semester,
 einer Lektion für 1501 bis 2500 Kilometer pro Semester,
 eineinhalb Lektionen für 2501 bis 3500 Kilometer pro Semester,
 zwei Lektionen ab 3501 Kilometern pro Semester.
@@ -424,6 +431,10 @@ Art. 20 *
 
 …
 
+430.251.1
+
+10
+
 5 Schlussbestimmungen
 Art. 21
 Aufhebung von Erlassen
@@ -431,17 +442,12 @@ Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1.
 2.
-
-Direktionsverordnung vom 1. März 2000 über die Anstellung der Lehrkräfte (BSG 430.251.1),
-Weisungen vom 10. Mai 2001 über die Entschädigung von Einzellektionen,
-
-430.251.1
 3.
 4.
 5.
 
-10
-
+Direktionsverordnung vom 1. März 2000 über die Anstellung der Lehrkräfte (BSG 430.251.1),
+Weisungen vom 10. Mai 2001 über die Entschädigung von Einzellektionen,
 Weisungen vom 5. August 1998 über die Anstellung von Lehrkräften, die
 im Nebenamt einen Lehrauftrag an der Universität ausüben,
 Weisungen vom 31. März 1998 über die Voraussetzungen für die unbefristete Anstellung als Lehrkraft,
@@ -716,6 +722,7 @@ Beschluss
 03.07.2020
 03.07.2020
 03.07.2020
+30.05.2022
 
 12
 Inkrafttreten
@@ -748,6 +755,7 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.03.2022
 
 Element
 Art. 9h
@@ -778,6 +786,7 @@ Titel 1.2c
 Art. 9l Abs. 1
 Art. 10a Abs. 3
 Art. 11 Abs. 5
+Anhang 1
 Anhang 1
 
 Änderung
@@ -810,6 +819,7 @@ geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 14-46
@@ -841,6 +851,7 @@ BAG-Fundstelle
 20-067
 20-067
 20-067
+22-046
 
 13
 
@@ -1098,6 +1109,7 @@ Art. A1-1
 Art. A1-1 Abs. 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 14
 Beschluss
@@ -1130,6 +1142,7 @@ Beschluss
 02.05.2018
 02.05.2018
 03.07.2020
+30.05.2022
 
 Inkrafttreten
 01.08.2020
@@ -1161,6 +1174,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2020
+01.03.2022
 
 Änderung
 geändert
@@ -1191,6 +1205,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
@@ -1223,15 +1238,11 @@ BAG-Fundstelle
 18-038
 18-038
 20-067
-
-Stellvertretungen:
-Ansatz A2)
-
-71
+22-046
 
 79
 
-86
+Sekundarstufe I, Besondere Klasse, Spezialunterricht (Integrative Förderung, Logopädie, Psychomotorik), kantonale Sonderschule
 
 64
 
@@ -1244,15 +1255,6 @@ Ansatz A2)
 120
 
 106
-
-Stufe
-
-Kindergarten, Basisstufe, Cycle élémentaire, Primarstufe
-
-Sekundarstufe I, Besondere Klasse, Spezialunterricht (Integrative Förderung, Logopädie, Psychomotorik), Sonderschule
-
-Berufsvorbereitendes
-Schuljahr, Vorlehre
 
 Atelier, Lehrwerkstatt
 (praktischer Unterricht)6)
@@ -1271,6 +1273,21 @@ NDS
 
 Vorbereitende Kurse,
 Weiterbildung
+
+86
+
+71
+
+Kindergarten, Basisstufe, Cycle élémentaire, Primarstufe
+
+Sekundarstufe I, Besondere Klasse, kantonale Sonderschule
+Berufsvorbereitendes
+Schuljahr, Vorlehre
+
+Stellvertretungen:
+Ansatz A2)
+
+Stufe
 
 85
 
@@ -1333,6 +1350,9 @@ Fachreferenten4): Mindestansatz
 111
 
 Fachreferentinnen undFachreferenten4): Maximalansatz5)
+
+30
+
 30
 
 Klassenhilfen6)
@@ -1342,7 +1362,7 @@ Klassenhilfen6)
 
 Anhang 1 zu den Artikeln 5 Absatz 1, 9d Absatz 1 und 9i
 
-(Stand 01.08.2020)
+(Stand 01.03.2022)
 
 Einzellektionenansätze
 
