@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.51"
 title: "Verordnung über die Organisation des Obergerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/212.51-089.html"
+version: "2022-03-01"
+source: "https://zh.odat.ch/cc/212.51-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23010"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -98,9 +98,18 @@ Das Gesamtgericht ist sodann zuständig für folgende Geschäfte und Aufgaben:
 - k. Stellungnahme gegenüber dem Kantonsrat zur Festlegung der Stellenprozente der voll- und teilamtlichen Mitglieder des Obergerichts sowie zur Teilentlassung von Mitgliedern des Obergerichts,
 - l. Genehmigung des Reglements der Verwaltungskommission über die Delegation von Kompetenzen und die Verfügung über bewilligte Kredite.
 
-###### § 9
+###### § 9[^7]
 
-Das Gesamtgericht hält so oft Sitzungen ab, als die Geschäfte es erfordern. Den Vorsitz führt der Obergerichtspräsident oder die Obergerichtspräsidentin, bei Verhinderung der erste Vizepräsident oder die erste Vizepräsidentin und bei deren Verhinderung die Mitglieder der Verwaltungskommission und die übrigen Vizepräsidenten oder Vizepräsidentinnen je nach ihrem Amtsalter.
+<sup>1</sup> Das Gesamtgericht hält so oft Sitzungen ab, als die Geschäfte es erfordern. Den Vorsitz führt der Obergerichtspräsident oder die Obergerichtspräsidentin, bei Verhinderung der erste Vizepräsident oder die erste Vizepräsidentin und bei deren Verhinderung die Mitglieder der Verwaltungskommission und die übrigen Vizepräsidenten oder Vizepräsidentinnen je nach ihrem Amtsalter.
+
+<sup>2</sup> Wahlen erfolgen geheim, wenn die Zahl der Vorgeschlagenen diejenige der zu besetzenden Ämter übersteigt.
+
+<sup>3</sup> Abstimmungen erfolgen offen. Ein Viertel der anwesenden Mitglieder kann eine geheime Abstimmung verlangen.
+
+<sup>4</sup> Bei Stimmengleichheit
+
+- a. entscheidet im Falle der geheimen Wahl nach dem letzten Wahlgang das Los,
+- b. ist bei geheimer Abstimmung das Geschäft abgelehnt.
 
 # C. Die Zivil- und Strafkammern
 
@@ -169,16 +178,16 @@ Zu den Sitzungen der Verwaltungskommission können weitere Mitglieder des Oberge
   - 1. über die Bezirksgerichte,
   - 2. über das Notariatswesen,
   - 3. über das Betreibungswesen,
-  - 4. über die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz[^7];
+  - 4. über die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz[^8];
 - l. die Wahl:
   - 1. der Mitglieder der Prüfungskommission für die Betreibungsbeamten und Betreibungsbeamtinnen,
-  - 2. des oder der Vorsitzenden und der Stellvertretung sowie der weiteren Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz[^7],
+  - 2. des oder der Vorsitzenden und der Stellvertretung sowie der weiteren Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz[^8],
   - 3. des oder der Vorsitzenden der Fachgruppe Dolmetscherwesen,
   - 4. der Mitglieder der Fachkommission für psychiatrische und psychologische Begutachtung gemäss § 3 Abs. 1 lit. a, f, h und i PPGV sowie (nötigenfalls) des oder der Vorsitzenden;
-- m. die Entscheide gemäss §§ 2, 3 Abs. 2, 7 und 8 Anwaltsgesetz[^8],
-- n. die Entscheide gemäss §§ 7 Abs. 3, 8 und 9 Notariatsgesetz[^3] in Verbindung mit §§ 32 Abs. 1, 33 und 34 Notariatsprüfungsverordnung[^9],
-- o. die Entscheide gemäss §§ 9 Satz 2, 10, 11, 30, 32 Abs. 2 und 35 Notariatsprüfungsverordnung[^9],
-- p. die Entscheide, die ihr gemäss der Notariatsverwaltungsverordnung[^10] zugewiesen sind,
+- m. die Entscheide gemäss §§ 2, 3 Abs. 2, 7 und 8 Anwaltsgesetz[^9],
+- n. die Entscheide gemäss §§ 7 Abs. 3, 8 und 9 Notariatsgesetz[^3] in Verbindung mit §§ 32 Abs. 1, 33 und 34 Notariatsprüfungsverordnung[^10],
+- o. die Entscheide gemäss §§ 9 Satz 2, 10, 11, 30, 32 Abs. 2 und 35 Notariatsprüfungsverordnung[^10],
+- p. die Entscheide, die ihr gemäss der Notariatsverwaltungsverordnung[^11] zugewiesen sind,
 - q. die Entscheide über nachträgliche Gesuche um Stundung und Erlass von Verfahrenskosten,
 - r. die Antragstellung an den Kantonsrat über die Zahl der Beisitzenden der Arbeitsgerichte und Mietgerichte,
 - s. weitere Geschäfte, die ihr vom Obergerichtspräsidenten oder von der Obergerichtspräsidentin zur Erledigung überwiesen werden.
@@ -245,7 +254,7 @@ Die Leitenden Gerichtsschreiber und die Leitenden Gerichtsschreiberinnen sowie d
 
 <sup>1</sup> Zur Ausübung der Aufsicht über die Notariate, Grundbuch- und Konkursämter sowie über das Schiffsregisteramt und zur Besorgung der Verwaltungsgeschäfte im Notariatswesen ist der Verwaltungskommission das Notariatsinspektorat mit der erweiterten Geschäftsleitung, in welcher auch die Notare und Notarinnen vertreten sind, beigegeben. Dem Notariatsinspektorat obliegt die unmittelbare Aufsicht über die Notariate sowie, teilweise in Zusammenarbeit mit der erweiterten Geschäftsleitung, die Verwaltung des Notariatswesens, soweit diese nicht dem Gesamtgericht oder der Verwaltungskommission vorbehalten bleibt.
 
-<sup>2</sup> Das Weitere regelt die Verordnung des Obergerichts des Kantons Zürich über die Notariatsverwaltung (Notariatsverwaltungsverordnung)[^10].
+<sup>2</sup> Das Weitere regelt die Verordnung des Obergerichts des Kantons Zürich über die Notariatsverwaltung (Notariatsverwaltungsverordnung)[^11].
 
 # K. Betreibungsinspektorat
 
@@ -253,7 +262,7 @@ Die Leitenden Gerichtsschreiber und die Leitenden Gerichtsschreiberinnen sowie d
 
 <sup>1</sup> Zur Ausübung der Aufsicht über die Betreibungs-, Gemeindeammann- und Viehverschreibungsämter ist der Verwaltungskommission des Obergerichts das Betreibungsinspektorat beigegeben; ihm obliegt die unmittelbare Aufsicht über die Betreibungs- und Gemeindeammannämter, insbesondere durch regelmässige Vornahme von Inspektionen, die Organisation der Amtsübergaben, die Vornahme von Hilfeleistungen in der Erledigung von Amtsgeschäften, die Erteilung von Auskünften an Beamte und Amtsstellen.
 
-<sup>2</sup> Das Weitere regelt die Verordnung über die Betreibungs- und Gemeindeammannämter (VBG)[^11].
+<sup>2</sup> Das Weitere regelt die Verordnung über die Betreibungs- und Gemeindeammannämter (VBG)[^12].
 
 # L. Die Bibliothekkommission
 
@@ -296,9 +305,9 @@ Die Vorsitzenden der Kammern und des Handelsgerichts bestimmen die Besetzung des
 
 ###### § 32
 
-Die Verwaltungskommission entscheidet über streitige Ausstandsbegehren gemäss Art. 50 ZPO[^12] in Verbindung mit § 127 lit. b und d GOG[^2]:
+Die Verwaltungskommission entscheidet über streitige Ausstandsbegehren gemäss Art. 50 ZPO[^13] in Verbindung mit § 127 lit. b und d GOG[^2]:
 
-- a. wenn Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz[^7] betroffen sind,
+- a. wenn Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz[^8] betroffen sind,
 - b. wenn Mitglieder oder Ersatzmitglieder der dem Obergericht angegliederten Kommissionen betroffen sind.
 
 # P. Übergangsbestimmung
@@ -307,7 +316,7 @@ Die Verwaltungskommission entscheidet über streitige Ausstandsbegehren gemäss 
 
 Die Zuständigkeit der
 
-- III. Zivilkammer bleibt im Sinne der Art. 404 und 405 ZPO[^12] und die des Geschworenengerichts im Sinne der Art. 449 und 450 StPO[^13] und § 210 GOG[^2] bestehen.
+- III. Zivilkammer bleibt im Sinne der Art. 404 und 405 ZPO[^13] und die des Geschworenengerichts im Sinne der Art. 449 und 450 StPO[^14] und § 210 GOG[^2] bestehen.
 
 # Q. Schlussbestimmung
 
@@ -321,10 +330,11 @@ Diese Verordnung wird auf den 1. Januar 2011 in Kraft gesetzt. Die Verordnung ü
 [^4]: LS 211.21.
 [^5]: LS 175.2.
 [^6]: Obsolet durch die Verselbstständigung der BVK.
-[^7]: SR 151.1.
-[^8]: LS 215.1.
-[^9]: LS 242.1.
-[^10]: LS 242.25.
-[^11]: LS 281.1.
-[^12]: SR 272.
-[^13]: SR 312.0.
+[^7]: Fassung gemäss B vom 27. Oktober 2021 (OS 77, 84; ABl 2021-11-05). In Kraft seit 1. März 2022.
+[^8]: SR 151.1.
+[^9]: LS 215.1.
+[^10]: LS 242.1.
+[^11]: LS 242.25.
+[^12]: LS 281.1.
+[^13]: SR 272.
+[^14]: SR 312.0.
