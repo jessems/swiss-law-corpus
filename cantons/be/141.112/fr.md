@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/128964/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/242705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les droits politiques (ODP)
-du 04.09.2013 (état au 01.07.2019)
+du 04.09.2013 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 2, 27, alinéa 5, 35, alinéa 4, 38, alinéa 2, 47, alinéa 1,
@@ -36,7 +36,7 @@ La tenue du registre électoral est régie par l’ordonnance du 10 décembre
 1980 concernant le registre des électeurs3) et les dispositions du droit fédéral.
 3
 
-Le vote électronique des Suisses et Suissesses de l’étranger est régi par l’ordonnance du 27 octobre 2010 sur le vote électronique des électeurs et élec trices suisses de l’étranger (OVEESE)4).
+Le vote électronique des Suisses et Suissesses de l’étranger est régi par l’ordonnance du 27 octobre 2010 sur le vote électronique des électeurs et électrices suisses de l’étranger (OVEESE)4).
 
 1)
 
@@ -82,15 +82,13 @@ avec une enveloppe de vote séparée.
 2
 
 L’enveloppe-réponse ou la carte de légitimation présente les indications suivantes:
-a*
-
-la marche à suivre pour le vote par correspondance au sens des articles 4
+a * la marche à suivre pour le vote par correspondance au sens des articles 4
 et 7;
 b
 la mention selon laquelle l’électeur lui-même ou l’électrice elle-même doit
 apposer sa signature sur la carte de légitimation;
 c * les renvois
-1. * à l’article 282, chiffre 1 du Code pénal (CP) 1), au terme duquel quiconque,
+1. * à l’article 282, chiffre 1 du Code pénal (CP)5), au terme duquel quiconque,
 sans en avoir le droit, aura pris part à une élection ou à une votation sera
 puni d'une peine privative de liberté de trois ans au plus ou d’une peine
 pécuniaire et
@@ -98,7 +96,7 @@ pécuniaire et
 bulletins ainsi remplis ou modifiés sera puni d’une amende;
 d * lorsque la commune ne prend pas les frais de port à sa charge, la mention indiquant que les enveloppes-réponses doivent être affranchies;
 e * les heures d’ouverture du local de vote le jour du scrutin et
-1)
+5)
 
 RS 311.0
 
@@ -179,12 +177,10 @@ Art. 9
 Votations
 1
 Lors de votations, le bureau électoral détermine, dans sa circonscription,
-a*
+a * le nombre de cartes de légitimation valables;
 b
-c
-
-le nombre de cartes de légitimation valables;
 le nombre total de bulletins rentrés;
+c
 le nombre de bulletins n’entrant pas en ligne de compte (bulletins blancs
 et bulletins nuls);
 d
@@ -207,15 +203,13 @@ Elections selon le mode proportionnel
 1
 Lors d’élections selon le mode proportionnel, le bureau électoral détermine,
 dans sa circonscription,
-a*
+a * le nombre de cartes de légitimation valables;
 b
-c
-d
-
-le nombre de cartes de légitimation valables;
 le nombre total de bulletins rentrés;
+c
 le nombre de bulletins n’entrant pas en ligne de compte (bulletins blancs
 et bulletins nuls);
+d
 le nombre de bulletins entrant en ligne de compte (bulletins valables);
 
 5
@@ -251,12 +245,10 @@ Elections selon le mode majoritaire
 1
 Lors d’élections selon le mode majoritaire, le bureau électoral détermine,
 dans sa circonscription,
-a*
+a * le nombre de cartes de légitimation valables;
 b
-c
-
-le nombre de cartes de légitimation valables;
 le nombre total de bulletins rentrés;
+c
 le nombre de bulletins n’entrant pas en ligne de compte (bulletins blancs
 et bulletins nuls);
 d
@@ -317,7 +309,7 @@ changement au texte des bulletins ne peut être apporté par le bureau électora
 Art. 16
 L’évaluation de la validité des bulletins
 1
-Le bureau électoral au complet ou un groupe préalablement désigné à cet effet apprécie la validité d’un bulletin et tout cas douteux tel qu’un nom difficile ment lisible ou mal orthographié.
+Le bureau électoral au complet ou un groupe préalablement désigné à cet effet apprécie la validité d’un bulletin et tout cas douteux tel qu’un nom difficilement lisible ou mal orthographié.
 Art. 17
 Inscription des résultats et transmission du procès-verbal
 1
@@ -485,7 +477,7 @@ Art. 29
 Communication des résultats des votations et élections fédérales
 1
 Le Conseil-exécutif communique à la Chancellerie fédérale les résultats provisoires et les résultats définitifs des votations et des élections fédérales au sens
-des articles 14 et 52 de la loi fédérale du 17 décembre 1976 sur les droits politiques1).
+des articles 14 et 52 de la loi fédérale du 17 décembre 1976 sur les droits politiques6).
 
 3 Organisation des votations et des élections
 3.1 Autorités
@@ -521,7 +513,7 @@ Au vu de la mise au point des procès-verbaux et de leur récapitulation, elle
 présente au Conseil-exécutif un rapport sur les résultats de la votation ou de
 l’élection cantonale.
 
-1)
+6)
 
 RS 161.1
 
@@ -640,7 +632,7 @@ La demande de dispense doit être adressée par écrit au conseil communal
 dans les dix jours à compter de la réception de l’avis de nomination ou du moment où le motif de dispense est apparu.
 3
 
-La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)1).
+La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administrative (LPJA)7).
 Art. 40
 Instruction *
 1
@@ -672,7 +664,7 @@ Le vote est interdit après la fermeture du local. Seules les personnes arrivée
 avant la fermeture sont encore admises à voter après la fermeture du local de
 vote.
 
-1)
+7)
 
 RSB 155.21
 
@@ -812,11 +804,10 @@ Envoi groupé de matériel de propagande électorale *
 1
 L’envoi groupé est réalisé dans les mêmes conditions pour tous les participants. Le préfet compétent ou la préfète compétente définit les conditions de
 participation à l’envoi du matériel de propagande électorale et les publie dans
-les feuilles officielles cantonales au plus tard cinq semaines avant le délai de
-dépôt des candidatures.
+la Feuille officielle au plus tard cinq semaines avant le délai de dépôt des candidatures. *
 2
 
-Les partis ou les groupes qui ont déposé une liste de candidatures sont répu tés annoncés pour l’envoi groupé. S’ils souhaitent renoncer à la participation
+Les partis ou les groupes qui ont déposé une liste de candidatures sont réputés annoncés pour l’envoi groupé. S’ils souhaitent renoncer à la participation
 dans un ou plusieurs cercles électoraux, ils doivent en informer la préfecture
 compétente dans le délai imparti.
 3
@@ -1078,9 +1069,9 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 10 décembre 1980 concernant le registre des électeurs
-(ORE)1)
+(ORE)8)
 Ordonnance du 27 octobre 2010 sur le vote électronique des électeurs et
-électrices suisses de l’étranger (OVEESE)2)
+électrices suisses de l’étranger (OVEESE)9)
 
 Art. 73
 Abrogation d’un acte législatif
@@ -1103,8 +1094,8 @@ Art. T1-1 *
 Les communes disposent d'un délai transitoire courant jusqu'au 30 juin 2020
 pour adapter les renvois figurant sur l’enveloppe-réponse ou la carte de légitimation conformément à l'article 3, alinéa 2, lettre c.
 
-1)
-2)
+8)
+9)
 
 RSB 141.113
 RSB 141.114
@@ -1347,12 +1338,14 @@ Décision
 24.04.2019
 24.04.2019
 24.04.2019
+02.02.2022
 
 24
 Entrée en vigueur
 01.07.2019
 01.07.2019
 01.07.2019
+01.03.2022
 
 Elément
 
@@ -1363,14 +1356,17 @@ Référence ROB
 Art. 69a
 Titre T1
 Art. T1-1
+Art. 51 al. 1
 
 introduit
 introduit
 introduit
+modifié
 
 19-029
 19-029
 19-029
+22-010
 
 25
 
@@ -1419,9 +1415,9 @@ Art. 48 al. 1
 Art. 48 al. 3
 Art. 50 al. 2
 Art. 51
+Art. 51 al. 1
 Art. 52
 Art. 60 al. 1
-Art. 60 al. 2
 
 04.09.2013
 24.04.2019
@@ -1461,7 +1457,7 @@ Art. 60 al. 2
 06.12.2017
 24.04.2019
 24.04.2019
-24.04.2019
+02.02.2022
 24.04.2019
 24.04.2019
 
@@ -1504,7 +1500,7 @@ Entrée en vigueur
 01.04.2018
 01.07.2019
 01.07.2019
-01.07.2019
+01.03.2022
 01.07.2019
 01.07.2019
 
@@ -1550,9 +1546,9 @@ modifié
 introduit
 modifié
 titre modifié
+modifié
 abrogé
 modifié
-introduit
 
 13-71
 19-029
@@ -1592,7 +1588,7 @@ introduit
 18-007
 19-029
 19-029
-19-029
+22-010
 19-029
 19-029
 
@@ -1604,6 +1600,7 @@ Elément
 
 Décision
 
+Art. 60 al. 2
 Art. 69a
 Titre T1
 Art. T1-1
@@ -1611,8 +1608,10 @@ Art. T1-1
 24.04.2019
 24.04.2019
 24.04.2019
+24.04.2019
 
 Entrée en vigueur
+01.07.2019
 01.07.2019
 01.07.2019
 01.07.2019
@@ -1624,7 +1623,9 @@ Référence ROB
 introduit
 introduit
 introduit
+introduit
 
+19-029
 19-029
 19-029
 19-029
