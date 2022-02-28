@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191792/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214403/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 704.111
 
 See- und Flussuferverordnung * (SFV)
-vom 29.06.1983 (Stand 01.11.2020)
+vom 29.06.1983 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 1 des Gesetzes vom 6. Juni 1982 über See- und
@@ -82,7 +82,7 @@ Art. 3
 Gegenstand
 1
 Der Richtplan zeigt die Grundzüge der für die Verwirklichung des Zwecks des
-Gesetzes über See- und Flussufer1) und für die Koordination unter den
+Gesetzes über See- und Flussufer2) und für die Koordination unter den
 Gemeinden wesentlichen Massnahmen.
 Art. 4
 
@@ -94,12 +94,8 @@ oder in ihrem Auftrag und nach ihren Vorgaben und Weisungen von der Region
 oder von Dritten mit den Gemeinden erarbeitet. Dabei sind die Grundlagen zuständiger Fachstellen des Kantons zu berücksichtigen, die Richtpläne der
 Gemeinden und Regionen zu beachten und die Natur- und Uferschutzorganisationen anzuhören. Weitere interessierte Stellen und Organisationen können
 beigezogen werden. *
-2
 
-Der Entwurf wird in den von ihm berührten Gemeinden und beim Amt für
-Gemeinden und Raumordnung während 30 Tagen öffentlich aufgelegt. Die Auflage wird im Amtsblatt und im amtlichen Anzeiger bekannt gemacht. Während
-der Auflagefrist kann jedermann bei der Gemeinde oder beim Amt für Gemeinden und Raumordnung schriftlich Einwände und Anregungen vorbringen. *
-1)
+2)
 
 BSG 704.1
 
@@ -107,6 +103,12 @@ BSG 704.1
 
 704.111
 
+2
+
+Der Entwurf wird in den von ihm berührten Gemeinden und beim Amt für
+Gemeinden und Raumordnung während 30 Tagen öffentlich aufgelegt. Die
+Auflage wird im Amtsblatt und im amtlichen Anzeiger bekannt gemacht. Während der Auflagefrist kann jedermann bei der Gemeinde oder beim Amt für
+Gemeinden und Raumordnung schriftlich Einwände und Anregungen vorbringen. *
 3
 
 Die Gemeinde nimmt zu den ihr Gebiet betreffenden Einwänden und Anregungen und zum Richtplanentwurf Stellung. Die Direktion für Inneres und Justiz erstellt den Mitwirkungsbericht. *
@@ -137,11 +139,6 @@ Einsprache vom Richtplan abgewichen werden, ist er durch die Direktion für Inne
 2
 
 Der Uferschutzplan besteht aus dem Überbauungsplan und den Sonderbauvorschriften im Sinne der Baugesetzgebung und aus dem Realisierungsprogramm. Er scheidet das mit Hochbauten tatsächlich überbaute Gebiet vom unüberbauten Gebiet nach den in der Ortsplanung für die Bildung von Zonen üblichen Grundsätzen. Er erfasst das Uferland, das für den Schutz der Uferlandschaft und für den Zugang zum Ufer erheblich ist.
-3
-
-Die Gemeinde erstellt im Rahmen ihrer Finanzplanung das Realisierungsprogramm, das zeigt, in welcher zeitlichen Folge und mit welchen Mitteln sie die
-Massnahmen des Uferschutzplanes zu verwirklichen gedenkt. Es hat die Wirkung eines kommunalen Richtplanes.
-
 1)
 
 BSG 704.1
@@ -150,6 +147,10 @@ BSG 704.1
 
 4
 
+3
+
+Die Gemeinde erstellt im Rahmen ihrer Finanzplanung das Realisierungsprogramm, das zeigt, in welcher zeitlichen Folge und mit welchen Mitteln sie die
+Massnahmen des Uferschutzplanes zu verwirklichen gedenkt. Es hat die Wirkung eines kommunalen Richtplanes.
 4
 
 Gleichzeitig mit dem Uferschutzplan kann die Gemeinde einen Rahmenkredit
@@ -167,8 +168,7 @@ Gesetz über See- und Flussufer verfolgten Interessen befassen.
 3
 
 Die Gemeinde führt Einspracheverhandlungen durch und stellt den Anerkennungsantrag mit den unerledigten Einsprachen dem Regierungsstatthalter zu,
-der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung
-weiterleitet, das sich in seiner Anerkennungsverfügung auch mit den unerledigten Einsprachen auseinandersetzt. *
+der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung weiterleitet, das sich in seiner Anerkennungsverfügung auch mit den unerledigten Einsprachen auseinandersetzt. *
 4
 
 Gemeinde und Einsprecher können die Anerkennungsverfügung mit Beschwerde bei der Direktion für Inneres und Justiz anfechten. *
@@ -188,10 +188,6 @@ Uferschutzplanung
 1
 Die Höhe der Beiträge des Kantons an die Kosten des Uferschutzplanes richtet sich nach der Verordnung vom 10. Juni 1998 über die Leistungen des
 Kantons an Massnahmen und Entschädigungen im Interesse der Raumplanung (Planungsfinanzierungsverordnung; PFV)2). *
-2
-
-Die Kosten einer Planung, die eine Gemeinde aus besonderen Gründen unzumutbar belasten, können ausnahmsweise vollständig vom Kanton getragen
-werden. *
 1)
 2)
 
@@ -202,6 +198,10 @@ BSG 706.111
 
 704.111
 
+2
+
+Die Kosten einer Planung, die eine Gemeinde aus besonderen Gründen unzumutbar belasten, können ausnahmsweise vollständig vom Kanton getragen
+werden. *
 Art. 11 *
 2 Realisierung
 1
@@ -247,23 +247,19 @@ berechtigt sie zu keinem Beitrag.
 
 An eine Massnahme, die in den Richtlinien nicht enthalten ist, wird aus dem
 Uferschutzfonds kein Beitrag geleistet.
-Art. 13
-4 Unterhalt
-1
-Der Kanton leistet der Gemeinde jährlich und nachschüssig aus dem Uferschutzfonds an die Kosten des Unterhalts *
-a*
-b*
-
-von unentgeltlich benützbaren Freiflächen für Erholung und Sport 25
-Franken pro Are,
-von Uferwegen 250 Franken pro Kilometer.
 
 704.111
 
 6
 
+Art. 13
+4 Unterhalt
+1
+Der Kanton leistet der Gemeinde jährlich und nachschüssig aus dem Uferschutzfonds an die Kosten des Unterhalts *
+a * von unentgeltlich benützbaren Freiflächen für Erholung und Sport 25
+Franken pro Are,
+b * von Uferwegen 250 Franken pro Kilometer.
 1a
-
 Er leistet den Gemeinden keine Beiträge an die Kosten des Unterhalts von
 Parkplätzen und Parkhäusern. *
 2
@@ -283,8 +279,7 @@ Verfahren
 1
 Projekte für Massnahmen, an die ein Beitrag verlangt wird, sind vor ihrer Ausführung der Bau- und Verkehrsdirektion zur Beitragszusicherung einzureichen.
 Für die Beiträge an den Unterhalt stellen die Gemeinden der Bau- und Verkehrsdirektion jährlich Rechnung. Die Bau- und Verkehrsdirektion kann von der
-Gemeinde einen Bericht über den Zustand der Anlagen sowie über ausgeführte
-und künftige Unterhaltsarbeiten verlangen. *
+Gemeinde einen Bericht über den Zustand der Anlagen sowie über ausgeführte und künftige Unterhaltsarbeiten verlangen. *
 2
 
 Die Bau- und Verkehrsdirektion koordiniert die Beiträge aus dem Uferschutzfonds mit allfälligen andern Beiträgen, beispielsweise der Fremdenverkehrsförderung oder der SEVA. *
@@ -293,26 +288,25 @@ Die Bau- und Verkehrsdirektion koordiniert die Beiträge aus dem Uferschutzfonds
 Die Fälligkeit des Beitragsanspruches setzt voraus
 
 a
-b*
-
 dass die zu unterstützende Leistung der Gemeinde erbracht ist und
-dass der Fonds nicht erschöpft ist, wobei Artikel 11 Absatz 6 vorbehalten
+b * dass der Fonds nicht erschöpft ist, wobei Artikel 11 Absatz 6 vorbehalten
 bleibt.
 4
 …*
 5
 
-Die Bau- und Verkehrsdirektion kann angemessene Abschlagszahlungen ausrichten, wenn der Stand des Uferschutzfonds dies erlaubt. *
-Art. 15 *
-Aufsicht *
-1
-Die Aufsicht über Planung führt das Amt für Gemeinden und Raumordnung,
-diejenige über Projektierung, Bau und Unterhalt das Tiefbauamt.
+Die Bau- und Verkehrsdirektion kann angemessene Abschlagszahlungen
+ausrichten, wenn der Stand des Uferschutzfonds dies erlaubt. *
 
 7
 
 704.111
 
+Art. 15 *
+Aufsicht *
+1
+Die Aufsicht über Planung führt das Amt für Gemeinden und Raumordnung,
+diejenige über Projektierung, Bau und Unterhalt das Tiefbauamt.
 Art. 16
 Investitionsprogramm
 1
@@ -347,11 +341,6 @@ Seine Verfügung bindet die Baubewilligungsbehörde. Sie kann mit dem Bauentsche
 
 Für Ausnahmen von kommunalen und kantonalen Bauvorschriften und vom
 Bundesgesetz vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz, RPG)2) bleiben die einschlägigen Bestimmungen vorbehalten. *
-5
-
-Bei Bauten und Anlagen, die in einem bundesrechtlich geordneten Verfahren
-bewilligt werden, beurteilt die Direktion für Inneres und Justiz die Zulässigkeit
-des Vorhabens im Vernehmlassungsverfahren zuhanden der Bundesbehörde. *
 
 1)
 2)
@@ -363,6 +352,11 @@ SR 700
 
 8
 
+5
+
+Bei Bauten und Anlagen, die in einem bundesrechtlich geordneten Verfahren
+bewilligt werden, beurteilt die Direktion für Inneres und Justiz die Zulässigkeit
+des Vorhabens im Vernehmlassungsverfahren zuhanden der Bundesbehörde. *
 Art. 18
 Geringfügige Bauvorhaben
 1
@@ -403,6 +397,15 @@ der Gemeinde. *
 
 Für das Verfahren des ersatzweisen Erlasses von Uferschutzplänen gelten
 die Vorschriften über den kantonalen Überbauungsplan.
+
+1)
+
+BSG 704.1
+
+9
+
+704.111
+
 Art. 21
 Kosten
 1
@@ -410,15 +413,7 @@ Die für die Ersatzvornahme zuständige Stelle erhebt bei der betroffenen
 Gemeinde die Kosten der Ersatzvornahme einschliesslich der Verwaltungskosten der kantonalen Organe. Sie zieht die Beiträge nach Abschnitt IV ab. *
 2
 
-1)
-
 …*
-
-BSG 704.1
-
-9
-
-704.111
 
 3
 
@@ -448,37 +443,34 @@ Ausdehnung und Reduktion des Bauverbotsstreifens
 1
 Anträge des Gemeinderates oder von Natur- und Uferschutzorganisationen
 auf Reduktion oder Ausdehnung des Bauverbotsstreifens werden, nach Rücksprache mit dem Amt für Gemeinden und Raumordnung, wie Uferschutzpläne
-publiziert und aufgelegt. Die Auflage zeitigt die in Artikel 55 Absatz 2 Buchstaben a und c Baugesetz4) genannten Wirkungen. *
-2
-
-Wer ein schutzwürdiges eigenes Interesse dartut, kann innert 30 Tagen seit
-der Publikation mit schriftlicher und begründeter Einsprache geltend machen,
-die Reduktion des Bauverbotsstreifens beeinträchtige die Erfüllung des Zwecks
-des Gesetzes über See- und Flussufer5) oder die Ausdehnung sei dafür unnötig. Das gleiche Recht haben die Organisationen, die sich dauernd mit der
-Wahrung der vom Gesetz über See- und Flussufer verfolgten Interessen befassen.
+publiziert und aufgelegt. Die Auflage zeitigt die in Artikel 55 Absatz 2 Buchsta ben a und c Baugesetz4) genannten Wirkungen. *
 
 1)
 2)
 3)
 4)
-5)
 
 SR 281.1
 Entspricht dem bisherigen Absatz 2
 BSG 704.1
 Aufgehoben durch BauG vom 9. 6. 1985, BSG 721.0
-BSG 704.1
 
 704.111
 
 10
 
+2
+
+Wer ein schutzwürdiges eigenes Interesse dartut, kann innert 30 Tagen seit
+der Publikation mit schriftlicher und begründeter Einsprache geltend machen,
+die Reduktion des Bauverbotsstreifens beeinträchtige die Erfüllung des Zwecks
+des Gesetzes über See- und Flussufer 1) oder die Ausdehnung sei dafür unnötig. Das gleiche Recht haben die Organisationen, die sich dauernd mit der
+Wahrung der vom Gesetz über See- und Flussufer verfolgten Interessen befassen.
 3
 
 Die Gemeinde führt Einspracheverhandlungen durch und stellt den Antrag mit
 sechs Plänen und den unerledigten Einsprachen dem Regierungsstatthalter zu,
-der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung
-weiterleitet. *
+der die Akten mit seinem Bericht an das Amt für Gemeinden und Raumordnung weiterleitet. *
 4
 
 Das Amt für Gemeinden und Raumordnung entscheidet über die Ausdehnung
@@ -494,8 +486,9 @@ bekannt gemacht. *
 Art. 24
 Bauvorhaben im Bauverbotsstreifen
 1
-Das Gesuch um Zustimmung zum Bauen im Bauverbotsstreifen nach Artikel 8
-Absatz 2 des Gesetzes über See- und Flussufer 1) wird mit der Baueingabe gestellt und publiziert.
+Das Gesuch um Zustimmung zum Bauen im Bauverbotsstreifen nach Artikel
+8 Absatz 2 des Gesetzes über See- und Flussufer 2) wird mit der Baueingabe
+gestellt und publiziert.
 2
 
 Nach Durchführung der Einspracheverhandlungen stellt die Gemeinde die Akten dem Regierungsstatthalter zu, der sie mit seinem Bericht an das Amt für
@@ -507,26 +500,35 @@ Bauvorhaben weder die Uferschutzplanung noch die Verwirklichung der Uferschutzge
 4
 
 Seine Verfügung bindet die Baubewilligungsbehörde. Sie kann mit dem Bauentscheid nach den Vorschriften der Baugesetzgebung angefochten werden. *
-Art. 25
-Inkrafttreten
-1
-Diese Verordnung tritt mit ihrer Publikation im Amtsblatt in Kraft 2).
-
-Bern, 29. Juni 1983
 
 1)
 2)
 
 BSG 704.1
+BSG 704.1
+
+11
+
+704.111
+
+Art. 25
+Inkrafttreten
+1
+Diese Verordnung tritt mit ihrer Publikation im Amtsblatt in Kraft 3).
+
+Bern, 29. Juni 1983
+
+3)
+
 3.9.1983
 
 Im Namen des Regierungsrates
 Der Vizepräsident: Krähenbühl
 Der Staatsschreiber: Josi
 
-11
-
 704.111
+
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -749,7 +751,7 @@ BAG-Fundstelle
 10-68
 14-64
 
-704.111
+13
 Beschluss
 18.06.2014
 18.06.2014
@@ -793,8 +795,10 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+02.02.2022
+02.02.2022
 
-12
+704.111
 Inkrafttreten
 01.01.2015
 01.01.2015
@@ -838,6 +842,8 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.03.2022
+01.03.2022
 
 Element
 Art. 10 Abs. 1
@@ -882,6 +888,8 @@ Art. 17 Abs. 4
 Art. 17 Abs. 5
 Art. 18 Abs. 1
 Art. 19 Abs. 2
+Art. 4 Abs. 2
+Art. 8 Abs. 1
 
 Änderung
 geändert
@@ -926,6 +934,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-64
@@ -970,10 +980,12 @@ BAG-Fundstelle
 20-089
 20-089
 20-089
-
-13
+22-010
+22-010
 
 704.111
+
+14
 
 Änderungstabelle - nach Artikel
 Element
@@ -985,6 +997,7 @@ Art. 2a
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 4 Abs. 2
 Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
@@ -992,6 +1005,7 @@ Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 1
 Art. 8 Abs. 3
 Art. 8 Abs. 4
@@ -1017,8 +1031,6 @@ Art. 13 Abs. 1, b
 Art. 13 Abs. 1a
 Art. 13 Abs. 2
 Art. 13 Abs. 2
-Art. 13 Abs. 3
-Art. 13 Abs. 3
 
 Beschluss
 29.06.1983
@@ -1029,6 +1041,7 @@ Beschluss
 10.11.1993
 02.09.2020
 25.08.2010
+02.02.2022
 10.11.1993
 26.10.1994
 02.09.2020
@@ -1037,6 +1050,7 @@ Beschluss
 10.11.1993
 02.09.2020
 25.08.2010
+02.02.2022
 10.11.1993
 29.10.2008
 02.09.2020
@@ -1061,8 +1075,6 @@ Beschluss
 06.12.2017
 24.03.1993
 18.06.2014
-13.09.1995
-02.09.2020
 
 Inkrafttreten
 03.09.1983
@@ -1073,6 +1085,7 @@ Inkrafttreten
 01.01.1994
 01.11.2020
 01.11.2010
+01.03.2022
 01.01.1994
 01.01.1995
 01.11.2020
@@ -1081,6 +1094,7 @@ Inkrafttreten
 01.01.1994
 01.11.2020
 01.11.2010
+01.03.2022
 01.01.1994
 01.01.2009
 01.11.2020
@@ -1105,8 +1119,6 @@ Inkrafttreten
 01.01.2018
 01.01.1933
 01.01.2015
-01.01.1996
-01.11.2020
 
 Änderung
 Erstfassung
@@ -1114,6 +1126,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1149,8 +1163,6 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
 
 BAG-Fundstelle
 1983 d 198 | f 204
@@ -1161,6 +1173,7 @@ BAG-Fundstelle
 1993 d 682 | f 725
 20-089
 10-68
+22-010
 1993 d 682 | f 725
 94-126
 20-089
@@ -1169,6 +1182,7 @@ BAG-Fundstelle
 1993 d 682 | f 725
 20-089
 10-68
+22-010
 1993 d 682 | f 725
 08-122
 20-089
@@ -1193,11 +1207,11 @@ BAG-Fundstelle
 17-065
 1993 d 254 | f 268
 14-64
-95-61
-20-089
 
-704.111
+15
 Element
+Art. 13 Abs. 3
+Art. 13 Abs. 3
 Art. 13 Abs. 4
 Art. 13 Abs. 4
 Art. 14 Abs. 1
@@ -1241,8 +1255,10 @@ Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 24 Abs. 4
 
-14
+704.111
 Beschluss
+13.09.1995
+02.09.2020
 13.09.1995
 02.09.2020
 13.09.1995
@@ -1287,6 +1303,8 @@ Beschluss
 13.11.1985
 
 Inkrafttreten
+01.01.1996
+01.11.2020
 01.01.1996
 01.11.2020
 01.01.1996
@@ -1338,6 +1356,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1375,6 +1395,8 @@ geändert
 geändert
 
 BAG-Fundstelle
+95-61
+20-089
 95-61
 20-089
 95-61
