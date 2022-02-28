@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200808/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.111
 
 Naturschutzverordnung (NSchV)
-vom 10.11.1993 (Stand 01.04.2021)
+vom 10.11.1993 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992 1) und
@@ -216,8 +216,7 @@ im Internet auf der Homepage der ANF. *
 Art. 10
 Verzeichnis der Naturschutzgebiete und -objekte
 1
-Die ANF führt ein öffentlich zugängliches Verzeichnis der geschützten Gebiete
-von nationaler, regionaler und lokaler Bedeutung sowie der Objekte von nationaler und regionaler Bedeutung. *
+Die ANF führt ein öffentlich zugängliches Verzeichnis der geschützten Gebiete von nationaler, regionaler und lokaler Bedeutung sowie der Objekte von nationaler und regionaler Bedeutung. *
 2
 
 Die Gemeinden melden ihre Unterschutzstellungen der ANF und stellen ihr
@@ -413,17 +412,13 @@ Inhalt des Schutzes
 1
 Es ist verboten, geschützte Tiere absichtlich
 a
-b*
-c
-d*
-
 zu fangen, zu verletzen oder zu töten;
-ihre Eier, Larven, Puppen sowie ihre Nester zu beschädigen oder wegzunehmen;
+b * ihre Eier, Larven, Puppen sowie ihre Nester zu beschädigen oder wegzunehmen;
+c
 ihre Brutstätten oder bevorzugten Aufenthaltsorte zu stören oder zu beschädigen;
-lebend oder tot mitzuführen, zu versenden, anzubieten, auszuführen,
+d * lebend oder tot mitzuführen, zu versenden, anzubieten, auszuführen,
 anderen zu überlassen, zu erwerben, in Gewahrsam zu nehmen oder bei
 solchen Handlungen mitzuwirken; dies gilt auch für die Eier, Larven, Puppen und Nester dieser Tiere.
-
 Art. 27
 Ausnahmebewilligung
 1
@@ -570,7 +565,7 @@ und bezeichnet die Präsidentin oder den Präsidenten. Die Kommission besteht
 aus verwaltungsexternen Fachleuten, die sich mit Fragen der Biodiversität befassen. *
 1a
 
-Die Wirtschafts-, Energie- und Umweltdirektion gewährt dem Bernjurassischen Rat und dem Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel das Recht, vorgängig eine Kandidatin oder einen
+Die Wirtschafts-, Energie- und Umweltdirektion gewährt dem Bernjurassischen Rat und dem Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne das Recht, vorgängig eine Kandidatin oder einen
 Kandidaten vorzuschlagen. *
 2
 
@@ -621,7 +616,7 @@ Museum der Burgergemeinde Bern zur Dokumentation vorzuweisen. Der endgültige En
 2
 
 Die angemessene Vergütung im Sinne von Artikel 724 des Schweizerischen
-Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) 1) ist bei Meteoriten insbesondere abhängig von der Masse des Fundstücks und kann im gegenseitigen Einvernehmen in der Überlassung eines Teils der Fundmasse bestehen.
+Zivilgesetzbuchs vom 10. Dezember 1907 (ZGB) 2) ist bei Meteoriten insbesondere abhängig von der Masse des Fundstücks und kann im gegenseitigen Einvernehmen in der Überlassung eines Teils der Fundmasse bestehen.
 Art. 37
 Dauerwirkung und Erfolgskontrolle
 1
@@ -645,7 +640,7 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
 Bern, 10. November 1993
 
-1)
+2)
 
 SR 210
 
@@ -899,6 +894,7 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+02.02.2022
 
 14
 Inkrafttreten
@@ -921,6 +917,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.03.2022
 
 Element
 Titel 3.4
@@ -942,6 +939,7 @@ Art. 26 Abs. 1, b
 Art. 26 Abs. 1, d
 Art. 35 Abs. 1
 Art. 35 Abs. 1a
+Art. 35 Abs. 1a
 
 Änderung
 eingefügt
@@ -956,6 +954,7 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -984,6 +983,7 @@ BAG-Fundstelle
 21-016
 21-016
 21-016
+22-010
 
 15
 
@@ -1221,6 +1221,7 @@ Art. 35 Abs. 1
 Art. 35 Abs. 1
 Art. 35 Abs. 1a
 Art. 35 Abs. 1a
+Art. 35 Abs. 1a
 Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 35 Abs. 3
@@ -1243,6 +1244,7 @@ Beschluss
 17.02.2021
 23.05.2018
 17.02.2021
+02.02.2022
 11.11.2015
 06.06.2012
 11.11.2015
@@ -1264,6 +1266,7 @@ Inkrafttreten
 01.04.2021
 01.07.2018
 01.04.2021
+01.03.2022
 01.01.2016
 01.07.2012
 01.01.2016
@@ -1291,6 +1294,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
@@ -1306,6 +1310,7 @@ BAG-Fundstelle
 21-016
 18-043
 21-016
+22-010
 15-97
 12-50
 15-97
