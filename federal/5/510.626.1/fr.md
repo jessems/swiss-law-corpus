@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/395"
 title: "Ordonnance du DDPS du 5 juin 2008 sur la mensuration nationale (OMN-DDPS)"
 short: "OMN-DDPS"
 lang: "fr"
-version: "2017-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/395/20170801/fr/xml/fedlex-data-admin-ch-eli-cc-2008-395-20170801-fr-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/395/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2008-395-20220301-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DDPS <br>sur la mensuration nationale
 
 (OMN-DDPS)
 
-du 5 juin 2008 (Etat le 1<sup>er</sup> août 2017)
+du 5 juin 2008 (État le 1<sup>er</sup> mars 2022)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
 
@@ -43,9 +43,9 @@ Les systèmes de référence géodésiques globaux sont définis par:
 
 Les points fixes planimétriques de catégorie 1 (PFP1) forment le cadre de référence planimétrique de la mensuration nationale. Ils comprennent:
 
-- a. les points de la triangulation nationale du 1<sup>er</sup> et du 2<sup>e</sup> ordre de même qu’une sélection de points de la triangulation de 3<sup>e</sup> ordre d’importance historique ou particulière pour la mensuration nationale;
+- a.[^2] les stations permanentes du réseau GNSS (Global Navigation Satellite System) officiel de la Suisse;
 - b. les points de référence du réseau national MN95;
-- c. les stations permanentes du réseau GNSS (Global Navigation Satellite System) officiel de la Suisse.
+- c.[^3] les points de la triangulation nationale du 1<sup>er</sup> et du 2<sup>e</sup> ordre de même qu’une sélection de points de la triangulation de 3<sup>e</sup> ordre d’importance historique ou particulière pour la mensuration nationale.
 
 <sup>3</sup> Des coordonnées tridimensionnelles, des altitudes orthométriques et des valeurs gravimétriques sont déterminées ou calculées par interpolation pour les points de référence du réseau national MN95 et les stations permanentes du réseau GNSS de la Suisse.
 
@@ -98,10 +98,13 @@ L’Office fédéral de topographie fournit les prestations officielles suivante
 - e. les coordonnées de la frontière nationale dans un cadre de référence global;
 - f. les valeurs gravimétriques des stations du réseau gravimétrique national;
 - g. les cotes du géoïde et les composantes de la déviation de la verticale calculées à partir du modèle du géoïde de la Suisse;
-- h. les mesures du réseau GNSS via les services de positionnement selon l’art. 3, al. 3;
-- i. un logiciel géodésique tenant notamment compte des propriétés des systèmes et cadres de référence suisses.
+- h.[^4] déclinaison, inclinaison et intensité du champ géomagnétique;
+- i.[^5] les mesures du réseau GNSS via les services de positionnement selon l’art. 3, al. 3;
+- j.[^6] un logiciel géodésique tenant notamment compte des propriétés des systèmes et cadres de référence suisses.
 
 ###### Art. 8 Prestations officielles de la mensuration nationale topographique
+
+<sup>1</sup>
 
 L’Office fédéral de topographie fournit les prestations officielles suivantes sur la base des informations topographiques de la mensuration nationale visées à l’art. 7 OMN:
 
@@ -112,7 +115,7 @@ L’Office fédéral de topographie fournit les prestations officielles suivante
 - e. des données de limites territoriales;
 - f. des noms géographiques.
 
-<sup>2</sup> Les résultats finaux et intermédiaires de travaux entrepris dans le cadre de tâches prévues à l’art. 22, al. 2, let. c de la loi du 5 octobre 2007 sur la géoinformation[^2] en vue de la saisie, de la mise à jour et de la gestion d’informations topographiques destinées au modèle du paysage sont considérées comme des prestations officielles.
+<sup>2</sup> Les résultats finaux et intermédiaires de travaux entrepris dans le cadre de tâches prévues à l’art. 22, al. 2, let. c de la loi du 5 octobre 2007 sur la géoinformation[^7] en vue de la saisie, de la mise à jour et de la gestion d’informations topographiques destinées au modèle du paysage sont considérées comme des prestations officielles.
 
 ###### Art. 9 Prestations officielles de la mensuration nationale cartographique
 
@@ -127,29 +130,40 @@ L’Office fédéral de topographie propose les cartes topographiques nationales
 - e. la carte nationale au 1:300 000;
 - f. la carte nationale au 1:500 000;
 - g. la carte nationale au 1:1 000 000;
-- h.[^3] la carte nationale au 1:10 000;
+- h.[^8] la carte nationale au 1:10 000;
 
-<sup>2</sup> Des versions dérivées des cartes nationales sont produites au besoin. Elles peuvent s’écarter du découpage en feuilles, du contenu, de la représentation et de l’échelle de l’édition normale.[^4]
+<sup>2</sup> Des versions dérivées des cartes nationales sont produites au besoin. Elles peuvent s’écarter du découpage en feuilles, du contenu, de la représentation et de l’échelle de l’édition normale.[^9]
 
 <sup>3</sup> Des versions spécifiques des cartes nationales peuvent être produites pour répondre à des besoins militaires, d’entente avec le Groupement Défense.
+
+<sup>4</sup> L’Office fédéral de topographie produit des cartes nationales au format numérique, qui sont indépendantes de l’échelle et qui peuvent être liées à d’autres informations.[^10]
 
 ###### Art. 10 Prestations officielles spéciales
 
 L’Office fédéral de topographie fournit les prestations officielles spéciales suivantes:
 
-- a. la carte des communes de la Suisse;
+- a.[^11] …
 - b. des cartes conformes au droit de la navigation aérienne;
 - c. des cartes historiques;
 - d. des cartes géologiques;
 - e. des logiciels relatifs aux cartes nationales;
-- f.[^5] des cartes nationales avec activités sportives de neige.
+- f.[^12] des cartes nationales avec activités sportives de neige;
+- g.[^13] des cartes nationales avec activités de randonnées et cyclistes.
 
 ###### Art. 11 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2008.
 
 [^1]: RS 510.626
-[^2]: RS 510.62
-[^3]: Introduite par le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
-[^4]: Nouvelle teneur selon le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
-[^5]: Introduite par le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
+[^2]: Nouvelle teneur selon le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
+[^6]: Introduite par le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
+[^7]: RS 510.62
+[^8]: Introduite par le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
+[^10]: Introduit par le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
+[^11]: Abrogée par le ch. I de l’O du DDPS du 10 déc. 2021, avec effet au 1er mars 2022 (RO 2021 914).
+[^12]: Introduite par le ch. I de l’O du DDPS du 9 juin 2017, en vigueur depuis le 1er août 2017 (RO 2017 3685).
+[^13]: Introduite par le ch. I de l’O du DDPS du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 914).
