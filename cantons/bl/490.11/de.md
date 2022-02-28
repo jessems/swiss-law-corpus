@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2021-10-08"
-source: "https://www.lexfind.ch/tolv/209134/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/227212/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2339"
 format: "pdf"
 ---
@@ -14,14 +14,12 @@ format: "pdf"
 490.11
 
 Energieverordnung (EnV BL)
-Vom 20. Dezember 2016 (Stand 8. Oktober 2021)
-
+Vom 20. Dezember 2016 (Stand 1. März 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und in Anwendung des kantonalen Energiegesetzes vom
 16. Juni 20162),
 beschliesst:
-
 1 Allgemeine Bestimmungen
 § 1
 Anwendungsbereich
@@ -73,8 +71,9 @@ neue Gebäude sowie Anbauten und Aufstockungen;
 c. «Umbauten»
 jede bauliche Veränderung von Gebäuden oder Gebäudeteilen, wenn dadurch die Energienutzung beeinflusst wird;
 d. «Umnutzung»
-jede Änderung der Standardnutzung gemäss Norm SIA 380/1 «Thermische Energie im
-Hochbau», sofern diese zu einer Erhöhung der Standardraumtemperatur oder zu einer Veränderung des Raumklimas gegenüber dem Ausgangszustand führt;
+jede Änderung der Standardnutzung gemäss Norm SIA 380/1 «Heizwärmebedarf», sofern
+diese zu einer Erhöhung der Standardraumtemperatur oder zu einer Veränderung des
+Raumklimas gegenüber dem Ausgangszustand führt; *
 e. «Haustechnische Anlagen» Anlagen, die Wärme, Kälte, Warmwasser und Raumluft aufbereiten und verteilen;
 f.
 «Elektroheizung»
@@ -110,10 +109,10 @@ erstattet dem Landrat Bericht.
 Grossverbraucher
 1
 Grossverbraucher müssen innerhalb von 5 Jahren nach Inkrafttreten dieser
-Verordnung die Bestimmungen gemäss § 5 des Energiegesetzes1) umgesetzt
+Verordnung die Bestimmungen gemäss § 5 des Energiegesetzes3) umgesetzt
 haben.
 
-1) SGS 490
+3) SGS 490
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -153,8 +152,7 @@ Anforderungen an den winterlichen Wärmeschutz
 Für den Nachweis des ausreichenden Wärmeschutzes müssen entweder die
 Einzelanforderungen oder die Systemanforderungen gemäss dieser Verordnung eingehalten werden.
 2
-Für Anbauten, Aufstockungen, neubauartige Umbauten wie Auskernungen
-und dergleichen gelten die Anforderungen für Neubauten.
+Für Anbauten, Aufstockungen, neubauartige Umbauten gelten die Anforderungen für Neubauten. *
 3
 Bei einer Umnutzung gelten die Anforderungen für Umbauten.
 4
@@ -167,7 +165,7 @@ gemäss
 Standardnutzung
 nach
 der
-Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009.
+Norm SIA 380/1 «Heizwärmebedarf», Ausgabe 2016. *
 § 11
 Einzelanforderungen an den Wärmeschutz
 1
@@ -181,14 +179,14 @@ GS 2016.085
 
 490.11
 
-2
-
 Werden Bauteile der thermischen Gebäudehülle neu aufgebaut, gelten die
 Einzelanforderungen für Neubauten.
+2
+
 § 12
 Systemanforderungen an den Wärmeschutz
 1
-Die Berechnung des jährlichen Heizwärmebedarfs (Qh,li) hat nach dem Verfahren gemäss Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2009 zu erfolgen.
+Die Berechnung des jährlichen Heizwärmebedarfs (Qh,li) hat nach dem Verfahren gemäss Norm SIA 380/1 «Heizwärmebedarf», Ausgabe 2016, zu erfolgen. *
 2
 Es sind die Daten der Klimastation Basel-Binningen zu verwenden.
 3
@@ -304,10 +302,10 @@ Absicherungstemperatur von weniger als 110° C müssen die Kondensationswärme a
 2
 Die Anforderung gemäss Abs. 1 gilt auch beim Ersatz einer Wärmeerzeugungsanlage, sofern dies technisch möglich und wirtschaftlich zumutbar ist.
 § 19
-Brauchwarmwasser
+Warmwasser *
 1
-Brauchwarmwassererwärmer müssen für eine Betriebstemperatur von höchstens 60° C ausgelegt werden. Ausgenommen sind solche, deren Temperatur
-aus betrieblichen oder aus hygienischen Gründen höher sein muss.
+Wassererwärmer müssen für eine Betriebstemperatur von höchstens 60° C
+ausgelegt werden. Ausgenommen sind solche, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss. *
 § 20
 Wärmekraftkopplungsanlagen bei grossen Heizungsanlagen
 1
@@ -405,8 +403,8 @@ Lüftungstechnische Anlagen
 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad
 nach dem Stand der Technik aufweist.
 2
-Einfache Abluftanlagen von beheizten Räumen sind entweder mit einer
-kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom grösser als 1'000 m³/Stunde und die Betriebsdauer mehr als 500 Stunden/Jahr beträgt.
+Einfache Abluftanlagen von beheizten Räumen sind nur bis zu einem Abluftvolumenstrom von bis 1'000 m³/Stunde und einer Betriebsdauer bis 500 Stunden/Jahr erlaubt. Lüftungsanlagen mit höherem Volumenstrom und längerer
+Betriebsdauer müssen mit einer Wärmerückgewinnungs- oder Abwärme-Nutzungsanlage ausgestattet sein. *
 3
 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche,
 2,0 m/s und im massgebenden Strangen der Kanäle folgende Werte nicht
@@ -451,10 +449,10 @@ GS 2016.085
 
 490.11
 
-2
-
 In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen Hülle sowie bei Platzproblemen bei Erneuerungen und Sanierungen können die
 Dämmstärken reduziert werden.
+2
+
 § 27
 Messung, Steuerung und Regelung
 1
@@ -486,15 +484,14 @@ Bei der Neuinstallation oder dem Ersatz einer Wärmeerzeugung mit Gasoder Ölbre
 Elektrizität bei Beleuchtungsanlagen in Hochbauten
 1
 Für Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche
-(EBF) von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen Elektrizitätsbedarf gemäss Norm SIA 380/4 «Elektrische Energie im
-Hochbau», Ausgabe 2006, für Beleuchtung (E'Li) nachgewiesen werden.
+(EBF) von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen spezifischen Elektrizitätsbedarf (E'Li) und die spezifische Leistung (pLi)
+nach Norm SIA 387/4 nachgewiesen werden. *
 2
 Die Pflicht, den jährlichen Elektrizitätsbedarf nachzuweisen, besteht nicht bei:
 a.
 der Wohnnutzung;
 b.
 Beleuchtungsanlagen, wenn der Nachweis erbracht wird, dass der Zielwert der spezifischen Leistung für die Beleuchtung (pLi) eingehalten wird.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
@@ -562,20 +559,19 @@ GS 2016.085
 
 490.11
 
-2
-
 Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste
 vorhanden ist.
 3
 Bei Bädern, die auch im Winter beheizt werden, darf der mittlere U-Wert des
 Beckens inkl. Abdeckung höchstens 0,6 Watt/m²xK betragen.
+2
 
 5 Verteilung von Elektrizität
 § 34
 Übernahme und Abgeltung von Elektrizität
 1
 Für fossil betriebene Wärmekraftkopplungsanlagen, welche bei Inkrafttreten
-des Energiegesetzes vom 16. Juni 20161) in Betrieb waren, gilt Besitzstand für
+des Energiegesetzes vom 16. Juni 20164) in Betrieb waren, gilt Besitzstand für
 die Vergütung der produzierten Elektrizität, welche in das Netz der Netzbetreiberin eingespiesen wird.
 2
 Der Besitzstand gilt so lange, bis die Anlage komplett ersetzt werden muss,
@@ -605,7 +601,7 @@ Die Einhaltung der energierechtlichen Bestimmungen ist im Bewilligungsverfahren 
 2
 Die zuständige Behörde kann weitere Nachweise oder Gutachten verlangen,
 wenn solche für die Beurteilung der Sachlage und die Erteilung einer Bewilligung erforderlich sind.
-1) SGS 490
+4) SGS 490
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -716,6 +712,106 @@ geändert
 
 GS 2021.083
 
+25.01.2022
+
+01.03.2022
+
+§ 3 Abs. 1, Tabelle, "d." / "Definition"
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 10 Abs. 2
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 10 Abs. 5
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 19
+
+Titel geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 25 Abs. 2
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.018
+
+25.01.2022
+
+01.03.2022
+
+Anhang 2
+
+Inhalt geändert
+
+GS 2022.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
@@ -744,6 +840,86 @@ Erlass
 Erstfassung
 
 GS 2016.085
+
+§ 3 Abs. 1, Tabelle, "d." / "Definition"
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
+
+§ 10 Abs. 2
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
+
+§ 10 Abs. 5
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
+
+§ 12 Abs. 1
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
+
+§ 19
+
+25.01.2022
+
+01.03.2022
+
+Titel geändert
+
+GS 2022.018
+
+§ 19 Abs. 1
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
+
+§ 25 Abs. 2
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
+
+§ 29 Abs. 1
+
+25.01.2022
+
+01.03.2022
+
+geändert
+
+GS 2022.018
 
 § 32 Abs. 2
 
@@ -775,9 +951,33 @@ geändert
 
 GS 2021.083
 
+Anhang 1
+
+25.01.2022
+
+01.03.2022
+
+Inhalt geändert
+
+GS 2022.018
+
+Anhang 2
+
+25.01.2022
+
+01.03.2022
+
+Inhalt geändert
+
+GS 2022.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
+
+1
+
+SGS 490.11 – Anhang 1
 
 Anhang 1
 Grenzwerte für Wärmedurchgangskoeffizienten von flächigen Einzelbauteilen bei 20 °C
@@ -794,24 +994,14 @@ Neubau
 Umnutzung
 Neubau
 Umnutzung
-Dach, Decke1)
-0,18
-0,23
-0,23
-0,25
-Wand1)
-0,18
+Dach, Decke, Wand, Boden1)
+0,17
+0,21
 0,23
 0,25
-0,27
-Boden
-0,18
-0,23
-0,25
-0,27
 Bauteile mit Flächenheizung
-0,18
-0,23
+0,17
+0,21
 0,23
 0,25
 Rolladenkasten, Rahmenverbreiterung
@@ -822,18 +1012,13 @@ Rolladenkasten, Rahmenverbreiterung
 Fenster, Fenstertüren2) 3)
 1,0
 1,3
-1,6
-1,6
-Fenster mit vorgelagerten Heizkörpern
-1,0
-1,0
 1,3
 1,3
 Türen
-1,3
-1,3
-1,6
-1,6
+1,2
+1,2
+1,5
+1,5
 Tore3) (Türen grösser als 4 m2)
 1,6
 1,6
@@ -841,12 +1026,11 @@ Tore3) (Türen grösser als 4 m2)
 2,0
 Bei Gebäuden oder Gebäudeteilen, deren Standardnutzungen Raumtemperaturen über oder unter
 20 °C vorsehen, werden die Grenzwerte für Einzelbauteile um 5% pro Kelvin Temperaturabweichung reduziert bzw. erhöht.
-1)
-
-Bei Giebelgauben oder Schleppgauben gilt der Wert für Umbau/Umnutzung.
-Für grossflächige Verglasungen (z.B. Schaufenster) gilt der Wert für Umbau/Umnutzung.
+Bei Giebelgauben oder Schleppgauben gelten die Werte für Umbau/Umnutzung.
+Für grossflächige Verglasungen (z.B. Schaufenster) gelten die Werte für Umbau/Umnutzung.
 3)
 Nichteinhaltung der Anforderungswerte für Sektionaltore, Verglasungen mit Metallrahmen, Lichtkuppeln und dergleichen sind nachvollziehbar zu begründen.
+1)
 2)
 
 Grenzwerte für lineare Wärmebrücken
@@ -874,13 +1058,30 @@ Grenzwert W/(m.K)
 
 0,20
 0,10
-
 Grenzwert W/K
 0,30
+
+1
+
+SGS 490.11 – Anhang 2
 
 Anhang 2
 Grenzwerte für den Heizwärmebedarf
 Grenzwerte für Neubau
+Qh,li0
+kWh/m2
+13
+16
+13
+14
+7
+16
+18
+18
+10
+14
+16
+15
 
 Gebäudekategorie
 I
@@ -908,48 +1109,47 @@ Sportbauten
 XII
 Hallenbäder
 
-Qh,li0
-MJ/m2
-55
-65
-65
-70
-50
-95
-95
-80
-60
-60
-75
-70
-
 ΔQh,li
-MJ/m2
-65
-65
-85
-70
-65
-75
-75
-80
-70
-70
-70
-90
+kWh/m2
+15
+15
+15
+15
+14
+15
+15
+17
+14
+14
+14
+18
 
 Grenzwerte für Umbau/Umnutzung
 Qh,li
-MJ/m2
+kWh/m2
 
 1,25 * Qh,li BL
 
+𝐴𝐴
+𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 = �𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙0 + ∆𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 � 𝑡𝑡ℎ�𝐴𝐴 �� ∗ 𝑓𝑓𝑐𝑐𝑐𝑐𝑐𝑐
+𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 𝐵𝐵𝐵𝐵 = 𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 ∗ 0.9
+
+𝐸𝐸
+
+𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 =Basisgrenzwert gemäss sia 380/1 2016
+𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 𝐵𝐵𝐵𝐵 =Grenzwert BL für Neubauten
+𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 0 =Basiswert für Heizwärmebedarf
+∆𝑄𝑄𝐻𝐻,𝑙𝑙𝑙𝑙 =Steigungsfaktor Heizwärmebedarf
+
+𝐴𝐴𝑡𝑡ℎ =thermische Gebäudehülle
+𝐴𝐴𝐸𝐸 =Energiebezugsfläche
+
 Die mit den Tabellenwerten errechneten Grenzwerte gelten für eine Jahresmitteltemperatur von
-8,5 °C. Sie werden um 8% pro K höhere oder tiefere Jahresmitteltemperatur reduziert bzw. erhöht.
-Bei der Berechnung des Grenzwertes Basel-Landschaft (Qh,li BL) ist die Jahresmitteltemperatur
-der Klimastation Basel-Binningen zu verwenden.
-Qh,li0 =Basiswert für Heizwärmebedarf
-ΔQh,li = Steigungsfaktor Heizwärmebedarf
+9,4 °C. Sie werden um 6% pro K höhere oder tiefere Jahresmitteltemperatur reduziert bzw. erhöht. Bei der Berechnung des Grenzwertes Basel-Landschaft (Qh,li BL) ist die Jahresmitteltemperatur der Klimastation Basel-Binningen zu verwenden.
+𝑓𝑓𝑐𝑐𝑐𝑐𝑐𝑐 = 1 + [9,4 °𝐶𝐶 − 𝜃𝜃𝑒𝑒,𝑎𝑎𝑎𝑎𝑎𝑎 ) ∗ 0.06 𝐾𝐾 −1 ]
+
+fcor = Temperaturkorrektur
+𝜃𝜃𝑒𝑒,𝑎𝑎𝑎𝑎𝑎𝑎 =Jahresmitteltemperatur in °C
 
 Anhang 3
 Minimale Dämmstärken von Wassererwärmer, Warmwasser- und Wärmespeicher sowie
