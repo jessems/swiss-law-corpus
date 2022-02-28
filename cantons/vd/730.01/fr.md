@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/209403/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/248061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2021 (Actuelle)
-Document généré le : 05.10.2021
+Entrée en vigueur dès le 01.03.2022 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 10.12.2024
 
 LOI
 sur l'énergie
@@ -134,7 +134,7 @@ Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
 Art. 10
 
-Exemplarité des autorités 1, 3
+Exemplarité des autorités 1, 3, 6
 
 1 Dans leurs activités, l'Etat et les communes exploitent l'énergie de façon rationnelle, économe et
 
@@ -154,6 +154,15 @@ financièrement à la construction, à la rénovation ou à l'exploitation.
 pour lequel il participe financièrement, le Conseil d'Etat propose au Grand Conseil en règle générale de
 mettre en place des dispositifs de production d'énergie renouvelable, notamment des panneaux
 photovoltaïques.
+5 Lors d'une construction ou d'une rénovation des toitures et façades d'un bâtiment dont l'Etat est
+
+propriétaire ou pour lequel il participe financièrement, le Conseil d'Etat propose au Grand Conseil en
+règle générale de maximiser le recours à l'énergie solaire, dans le but d'atteindre d'ici 2035 l'autonomie
+électrique.
+6 Dans le cadre du budget annuel, le Conseil d'Etat présente un rapport sur l'état d'avancement du
+
+recours à l'énergie solaire sur les toitures et façades des bâtiments dont l'Etat est propriétaire ou pour
+lequel il participe financièrement.
 
 Art. 11
 
@@ -179,6 +188,18 @@ leur territoire.
 
 des milieux politiques et des autres collectivités publiques.
 
+1
+3
+6
+5
+
+Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
+Modifié par la loi du 19.06.2018 entrée en vigueur le 01.10.2018
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
+
+3
+
 3 Les autorités communales et cantonales s'assurent de la concordance des dispositions et décisions
 
 qu'elles prennent en application de la loi sur l'aménagement du territoire et des constructions (LATC)[F]
@@ -187,16 +208,6 @@ et de son règlement (RLATC)[G], avec les objectifs poursuivis par la présente 
 [G] Règlement d'application du 19.09.1986 de la loi du 04.12.1985 sur l'aménagement du territoire
 
 et les constructions (BLV 700.11.1)
-
-1
-3
-5
-
-Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
-Modifié par la loi du 19.06.2018 entrée en vigueur le 01.10.2018
-Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
-
-3
 
 Art. 13
 
@@ -260,14 +271,6 @@ de l'efficacité énergétique 1
 des capteurs solaires et de l'isolation thermique dans les bâtiments, en particulier lorsque ceux-ci
 concernent des biens culturels ou des sites naturels sensibles ou protégés.
 
-2 La commission est à disposition des communes pour les aider dans le cadre de la pesée des intérêts
-
-lors de la délivrance des permis de construire relatifs aux capteurs solaires et à l'isolation thermique.
-3 Elle a un rôle de conseil.
-4 Les communes ont l'obligation de solliciter son avis avant de refuser une installation solaire ou un
-
-assainissement énergétique.
-
 5
 1
 
@@ -275,6 +278,14 @@ Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 
 4
+
+2 La commission est à disposition des communes pour les aider dans le cadre de la pesée des intérêts
+
+lors de la délivrance des permis de construire relatifs aux capteurs solaires et à l'isolation thermique.
+3 Elle a un rôle de conseil.
+4 Les communes ont l'obligation de solliciter son avis avant de refuser une installation solaire ou un
+
+assainissement énergétique.
 
 5 Elle est constituée de sept membres désignés par le Conseil d'Etat, sur proposition du département en
 
@@ -333,14 +344,14 @@ b.
 donner son préavis sur les options énergétiques importantes dans lesquelles l'Etat est impliqué en
 tant que détenteur de la puissance publique, propriétaire ou partenaire financier ;
 
-c.
-
-donner son préavis au Conseil d'Etat sur des projets d'une certaine importance.
-
 Modifié par la loi du 29.10.2013 entrée en vigueur le 01.07.2014
 Modifié par la loi du 04.05.2021 entrée en vigueur le 01.09.2021
 
 5
+
+c.
+
+donner son préavis au Conseil d'Etat sur des projets d'une certaine importance.
 
 Titre IIbis
 
