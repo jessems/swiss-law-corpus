@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/188792/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Raumplanungs- und Baugesetz (RBV)
-Vom 27. Oktober 1998 (Stand 1. Januar 2019)
+Vom 27. Oktober 1998 (Stand 1. März 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
@@ -108,6 +108,14 @@ GS 33.0340
 
 400.11
 
+§ 3abis
+
+Laufende und geplante Änderungen öffentlich-rechtlicher
+Eigentumsbeschränkungen
+1
+Das Amt für Raumplanung integriert die eingereichten Geobasisdaten gemäss § 3a Abs. 6 als laufende oder geplante Änderungen der öffentlich-rechtlichen Eigentumsbeschränkungen in die kantonale Geodatenbank und informiert
+das Amt für Geoinformation, dass es sich um Zusatzinformationen gemäss
+Art. 8b Abs. 1 Bst. a. der Verordnung des Bundes über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) 1) handelt.
 § 3b *
 Genehmigungsnachführung, Archivierung und Publikation
 1
@@ -119,10 +127,8 @@ Reglement eingearbeitet. *
 Die Datenverwaltungsstelle: *
 a. * gibt die nachgeführten digitalen Geobasisdaten und Reglemente innerhalb von 10 Arbeitstagen nachdem der Genehmigungsentscheid in
 Rechtskraft erwachsen ist, an das Amt für Raumplanung ab;
-*
-b.
-bestätigt dem Amt für Raumplanung, dass die Daten die Anforderungen
-erfüllen, die in Art. 5 Abs. 2 der Verordnung des Bundes über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) 1) beschrieben sind.
+b. * bestätigt dem Amt für Raumplanung, dass die Daten die Anforderungen
+erfüllen, die in Art. 5 Abs. 2 der Verordnung des Bundes über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREBKV) 2) beschrieben sind.
 3
 Die genehmigten und nachgeführten Geobasisdaten und Pläne werden von
 der Datenverwaltungsstelle im Auftrag der Gemeinde archiviert.
@@ -133,9 +139,22 @@ Das Amt für Raumplanung integriert innert 5 Arbeitstagen die von der
 Gemeinde und deren Datenverwaltungsstelle erhaltenen verbindlichen Geobasisdaten und Reglemente in die kantonale Geodatenbank und leitet dem Amt
 für Geoinformation die Bestätigung weiter, dass die Daten die in Art. 5 Abs. 2
 der Verordnung des Bundes über den Kataster der öffentlich-rechtlichen
-Eigentumsbeschränkungen (ÖREBKV) 2) beschriebenen Anforderungen erfüllen. *
+Eigentumsbeschränkungen (ÖREBKV) 3) beschriebenen Anforderungen erfüllen. *
 6
 Das Amt für Geoinformation veröffentlicht diese über die kantonalen Geodienste und im ÖREB-Kataster. *
+
+1) SR 510.622.4
+2) SR 510.622.4
+3) SR 510.622.4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+4
+
+400.11
+
 § 3c *
 Verfahren betreffend Interpretation von Zonengrenzen
 1
@@ -147,18 +166,6 @@ Die Datenverwaltungsstelle der Gemeinde protokolliert das Einigungsergebnis und 
 zur Verfügung.
 3
 Kann keine Einigung erzielt werden, erlässt die Gemeinde eine Verfügung.
-
-1) SR 510.622.4
-2) SR 510.622.4
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-4
-
-400.11
-
 § 3d *
 
 Technische Anpassung an die Daten der amtlichen Vermessung
@@ -184,6 +191,15 @@ c.
 Verkehr,
 d.
 Versorgung und Entsorgung, weitere Raumnutzungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+5
+
+400.11
+
 2.3 Kantonale Nutzungsplanung
 § 5
 Subsidiäre kommunale Baulinien
@@ -204,14 +220,6 @@ Sind während des Auflageverfahrens gegen einen kantonalen Nutzungsplan
 keine Einsprachen eingegangen oder wurden eingegangene Einsprachen
 rechtskräftig erledigt, stellt die Bau- und Umweltschutzdirektion eine
 Rechtskraftbescheinigung aus.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-5
-
-400.11
-
 2.4 Kommunale Nutzungsplanung
 2.4.1 Zonenvorschriften
 § 7
@@ -233,27 +241,6 @@ Landschaftsschutzes ermöglicht wird;
 e.
 wenn damit in weitgehend überbauten Wohnquartieren bei bestehenden
 Bauten der Einbau zusätzlicher Wohnungen ermöglicht wird;
-f.
-wenn ein optimaler Lärmschutz nur durch entsprechende bauliche Massnahmen erreicht werden kann;
-g.
-wenn schutzwürdige Interessen der Archäologie berührt sind oder die Erhaltung von Bodendenkmälern erreicht werden kann;
-h.
-wenn der für die Bemessung der Sockelgeschosshöhe massgebende natürliche Terrainverlauf infolge Strassenbauten wesentlich verändert wurde;
-i.
-bei der Aufschüttung grösserer Geländewannen oder aus kanalisationstechnischen Gründen;
-j.
-bei der Sockelgeschosshöhe, wenn besondere topographische Verhältnisse vorliegen und die Gebäudehöhe eingehalten wird;
-k.
-für ausgesprochene Härtefälle.
-§ 8
-Gewachsenes Terrain # *
-1
-Als gewachsenes Terrain gilt:
-a.
-der natürliche, ursprüngliche Geländeverlauf des Baugrundstückes oder
-b.
-der Geländeverlauf, wie er seit mindestens 30 Jahren vor der Baueingabe
-besteht.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -263,8 +250,32 @@ GS 33.0340
 
 400.11
 
-2
+f.
 
+wenn ein optimaler Lärmschutz nur durch entsprechende bauliche Massnahmen erreicht werden kann;
+wenn schutzwürdige Interessen der Archäologie berührt sind oder die Erhaltung von Bodendenkmälern erreicht werden kann;
+wenn der für die Bemessung der Sockelgeschosshöhe massgebende natürliche Terrainverlauf infolge Strassenbauten wesentlich verändert wurde;
+bei der Aufschüttung grösserer Geländewannen oder aus kanalisationstechnischen Gründen;
+bei der Sockelgeschosshöhe, wenn besondere topographische Verhältnisse vorliegen und die Gebäudehöhe eingehalten wird;
+für ausgesprochene Härtefälle.
+
+g.
+h.
+
+i.
+j.
+k.
+
+§ 8
+Gewachsenes Terrain # *
+1
+Als gewachsenes Terrain gilt:
+a.
+der natürliche, ursprüngliche Geländeverlauf des Baugrundstückes oder
+b.
+der Geländeverlauf, wie er seit mindestens 30 Jahren vor der Baueingabe
+besteht.
+2
 Wurde das Terrain innert den letzten 30 Jahren verändert und ist eine genaue
 Bestimmung des gewachsenen Terrains aufgrund von künstlichen Terrainveränderungen (Bauten und Anlagen) auch nach Einsicht in die früheren Baubewilligungsakten nicht mehr oder nur mit unverhältnismässigem Aufwand möglich, wird der für das Bauvorhaben massgebende Geländeverlauf nach Anhörung der Gemeinde von der Baubewilligungsbehörde festgelegt.
 § 9
@@ -283,6 +294,14 @@ die Erhaltung seltener und gefährdeter Tier- und Pflanzenarten, sowie die
 Sicherung ihrer Lebensräume.
 2
 Naturschutzzonen können sowohl als Nutzungszone als auch als überlagernde Zone ausgewiesen werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+7
+
+400.11
+
 § 11
 Landschaftsschutzzonen
 1
@@ -297,15 +316,6 @@ Uferschutzzonen
 1
 Uferschutzzonen bezwecken den Schutz der Uferbereiche als Lebensräume
 für Pflanzen und Tiere.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-7
-
-400.11
-
 § 14
 Grundwasser- und Quellschutzzonen
 1
@@ -337,6 +347,15 @@ Denkmalschutzeinzelobjekte sind kantonal geschützte Kulturdenkmäler.
 Die Schutzbestimmungen eines Denkmalschutzeinzelobjektes umfassen das
 geschützte Kulturdenkmal sowie die Umgebung. Als Umgebung gilt der nähere
 Sichtbereich des Kulturdenkmals.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+8
+
+400.11
+
 § 19
 Archäologische Schutzzonen
 1
@@ -350,15 +369,6 @@ Herstellung der Baureife der Grundstücke in den ausgeschiedenen Bauzonen
 notwendig sind sowie einen Zeitplan.
 2
 Der Zeitplan zeigt auf, wann die Gemeinde den Bau der Erschliessungsanlagen rechtlich und finanziell sicherstellen will.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-8
-
-400.11
-
 2.4.4 Gebiete für neue Verkaufseinheiten
 § 21
 Begriff und Anforderungen
@@ -387,19 +397,6 @@ einer Fusswegdistanz zwischen der Verkaufseinheit und der Haltestelle von bis
 zu 350 m eine Kursfolge von mindestens 10 Minuten als Grundangebot vorgesehen ist.
 2
 Mehrere Anbindungen an den öffentlichen Verkehr sind kumuliert zu beurteilen.
-3
-Für die Spitzenzeiten ist das Angebot nachfragegerecht zu verdichten.
-4
-Erfolgt die Anbindung an den öffentlichen Verkehr mittels Ortsbus, so ist der
-Fahrplan auf die übergeordneten Verbindungen des öffentlichen Verkehrs
-abzustimmen.
-§ 23
-Verfahren bei Erweiterungen
-1
-Erweiterungen von Verkaufseinheiten, die im Rahmen eines Quartierplanverfahrens erstellt wurden, setzen eine entsprechende Änderung des Quartierplanes voraus.
-2
-Bestehende Verkaufseinheiten, die neu der Quartierplanpflicht unterstehen
-würden, können insgesamt um 20 %, jedoch maximal um 500 m² Nettoladenfläche erweitert werden, ohne dass hierfür ein Quartierplanverfahren erforderlich ist.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -408,6 +405,21 @@ GS 33.0340
 
 400.11
 
+3
+
+Für die Spitzenzeiten ist das Angebot nachfragegerecht zu verdichten.
+Erfolgt die Anbindung an den öffentlichen Verkehr mittels Ortsbus, so ist der
+Fahrplan auf die übergeordneten Verbindungen des öffentlichen Verkehrs
+abzustimmen.
+4
+
+§ 23
+Verfahren bei Erweiterungen
+1
+Erweiterungen von Verkaufseinheiten, die im Rahmen eines Quartierplanverfahrens erstellt wurden, setzen eine entsprechende Änderung des Quartierplanes voraus.
+2
+Bestehende Verkaufseinheiten, die neu der Quartierplanpflicht unterstehen
+würden, können insgesamt um 20 %, jedoch maximal um 500 m² Nettoladenfläche erweitert werden, ohne dass hierfür ein Quartierplanverfahren erforderlich ist.
 § 24
 Berechnung der Nettoladenfläche
 1
@@ -435,7 +447,16 @@ Der Umlegungsperimeter grenzt als Umlegungsfläche diejenige Bodenfläche
 ab, für die die Bestimmungen über die Baulandumlegung zur Anwendung kommen.
 2
 Soweit es sich als sinnvoll erweist, sind Perimetermutationen bei Grundstücken durchzuführen, welche vom Umlegungsperimeter durchschnitten werden.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+10
+
+400.11
+
 3
+
 Liegen am Rand des Umlegungsgebietes Strassen oder Gewässer, bilden
 ihre Achsen den Umlegungsperimeter.
 § 27 *
@@ -447,16 +468,7 @@ Beschluss über die Baulandumlegung
 1
 Je nach Zuständigkeit stellt der Gemeinderat oder der Regierungsrat gegenüber der Volkswirtschafts- und Gesundheitsdirektion und den betroffenen
 Grundeigentümerinnen und Grundeigentümern fest, dass die Baulandumlegung beschlossen ist.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-10
-
-400.11
-
 2
-
 In der Folge erlässt die Volkswirtschafts- und Gesundheitsdirektion den Ausführungsbeschluss zuhanden der an der Baulandumlegung interessierten Behörden und Dienststellen.
 § 29
 Anmeldung für Anmerkung im Grundbuch
@@ -485,7 +497,17 @@ Erlass des Strassennetzplanes und der Bau- und Strassenlinienpläne
 1
 Der Strassennetzplan muss für den Umlegungsperimeter vor Inangriffnahme
 der Neuzuteilungsarbeiten rechtskräftig sein.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+11
+
+400.11
+
 2
+
 Bau- und Strassenlinienpläne müssen vor der Auflage des Neuzuteilungsplanes rechtskräftig sein.
 § 33
 Reduktion für Flächen des Gemeinbedarfs
@@ -497,15 +519,6 @@ Neue Verkehrsanlagen
 1
 Die entschädigungslos an das Gemeinwesen abzutretende Fläche darf in der
 Regel nicht mehr als 12 % der Umlegungsfläche betragen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-11
-
-400.11
-
 § 35
 Bestehende Verkehrsanlagen
 1
@@ -536,6 +549,15 @@ des Neuzuteilungsplans verzichtet werden.
 3
 Auf begründeten Antrag der Vollzugskommission hin kann die Volkswirtschafts- und Gesundheitsdirektion die Neuzuteilung im Anschluss an das Auflageverfahren für einzelne Grundstücke als vollzogen erklären, wenn diese
 nicht durch Einsprachen betroffen sind. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+12
+
+400.11
+
 § 38
 Entscheide der Schätzungskommission
 1
@@ -551,15 +573,6 @@ d.
 die Wertfestsetzungen bei der Umlegung nach Werten und
 e.
 die Reduktion für Flächen für den Gemeinbedarf.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-12
-
-400.11
-
 § 39
 Genehmigung des Neuzuteilungsplanes
 1
@@ -585,7 +598,17 @@ Eine Baulandumlegung kann von Anfang an oder ab dem Ausführungsbeschluss privat
 2
 Es sind die öffentlichrechtlichen Vorschriften über das Vorprüfungsverfahren,
 über die Erstellung des Neuzuteilungsplans, über die Ausscheidung der Flächen für den Gemeinbedarf, über die Bereinigung der Rechte und Lasten sowie über eine rechtskräftige Nutzungsplanung einzuhalten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+13
+
+400.11
+
 3
+
 Kommt die privatrechtliche Vereinbarung nicht zum Abschluss, so wird das
 Verfahren auf Antrag eines oder mehrerer Grundeigentümer durch Beschluss
 der Volkswirtschafts- und Gesundheitsdirektion in das öffentlich-rechtliche Verfahren umgewandelt. Das Verfahren beginnt entweder neu oder es setzt beim
@@ -599,23 +622,11 @@ a.
 Grenzmutationen an überbauten Grundstücken;
 b.
 Grenzmutationen an unüberbauten Grundstücken, die an eine Kantonsstrasse angrenzen;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-13
-
-400.11
-
 c.
-
 Grenzmutationen an Grundstücken ausserhalb von Bauzonen oder an
 Grundstücken, die sowohl innerhalb als auch ausserhalb einer Bauzone
 liegen;
-*
-d.
-Grenzmutationen an Grundstücken, sofern das neue Grundstück nicht an
+d. * Grenzmutationen an Grundstücken, sofern das neue Grundstück nicht an
 einen öffentlichen Fahrweg anstösst;
 e.
 Grenzmutationen an Grundstücken, die sich über eine Gemeindegrenze
@@ -627,9 +638,7 @@ Rechten (z. B. Baurechten), die sich nicht über ein ganzes Stammgrundstück ers
 h.
 Grenzmutationen an Grundstücken, welche von einem beabsichtigten
 oder laufenden Baugesuch betroffen sind;
-*
-i.
-privatrechtlich vereinbarte Baulandumlegungen;
+i. * privatrechtlich vereinbarte Baulandumlegungen;
 j. * Grenzmutationen an Grundstücken mit einem belasteten Standort (Art. 5
 AltlV).
 2
@@ -644,6 +653,14 @@ Bewilligungspflichtige Mutationsbegehren sind beim Vermessungs- und Meliorations
 Das Amt lädt die Gemeinde und die betroffenen Dienststellen unter Fristansetzung zur Vernehmlassung ein.
 3
 Das Amt trifft sowohl zustimmende als auch ablehnende Entscheide.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+14
+
+400.11
+
 § 44
 Auflagen
 1
@@ -656,16 +673,7 @@ veranlasst haben, überwachen den Vollzug und beantragen die Löschung.
 Mindestbreite von Anmerkungsgrundstücken
 1
 Wo Parzellen über Anmerkungsgrundstücke erschlossen werden, haben diese eine Breite von mindestens 3 m aufzuweisen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-14
-
-400.11
-
 2
-
 Bei besonderen Verhältnissen kann die Bewilligungsbehörde Ausnahmen gestatten.
 4.2 Nutzung der Grundstücke
 § 46
@@ -690,6 +698,16 @@ Parzellenfläche überbaut werden darf. Für die Berechnung gilt der äussere
 Umriss der Bauten über dem gewachsenen Terrain.
 2
 Die Zonenvorschriften legen fest, welche Bauten oder Bauteile nicht zur überbauten Fläche gerechnet werden.
+1) ORL: Institut für Orts-, Regional- und Landesplanung der ETH Zürich.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+15
+
+400.11
+
 § 48
 Berechnung der Nutzungsziffer # *
 1
@@ -702,19 +720,7 @@ Berechnung der Ausnützungsziffer # *
 1
 Die Ausnützungsziffer ist die Verhältniszahl zwischen der anrechenbaren
 Bruttogeschossfläche der Gebäude und der anrechenbaren Parzellenfläche.
-
-1) ORL: Institut für Orts-, Regional- und Landesplanung der ETH Zürich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-15
-
-400.11
-
 2
-
 Als anrechenbare Bruttogeschossfläche gilt die Summe aller dem Wohnen,
 dem Arbeiten und dem Gewerbe dienenden und hierfür verwendbaren oberund unterirdischen Geschossflächen. Die Mauer- und Wandquerschnitte werden mitgerechnet.
 3
@@ -738,13 +744,6 @@ hat die Bewilligungsbehörde dafür besorgt zu sein, dass für diese im Grundbuc
 Sofern im Rahmen der Zonenvorschriften die bauliche Nutzung erhöht wird,
 hat der Gemeinderat auf Antrag des Grundeigentümers oder der Grundeigentümerin im Einvernehmen mit der Baubewilligungsbehörde zu überprüfen, ob
 die Baubeschränkungen aufzuheben sind.
-4.3 Abstände und Baulinien
-4.3.1 Oberirdische Bauten (Bauten und Bauteile, die über dem
-gewachsenen Terrain liegen)
-§ 52
-Hauptbauten # *
-1
-Der Grenzabstand wird bestimmt durch das mit Hilfe aller Grenzabstände gebildete Polygon.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -753,8 +752,15 @@ GS 33.0340
 400.11
 
 16
-2
+4.3 Abstände und Baulinien
+4.3.1 Oberirdische Bauten (Bauten und Bauteile, die über dem
+gewachsenen Terrain liegen)
 
+§ 52
+Hauptbauten # *
+1
+Der Grenzabstand wird bestimmt durch das mit Hilfe aller Grenzabstände gebildete Polygon.
+2
 Massgebend für die Berechnung des Grenzabstandes sind die Fassadenlängen und die Geschosszahlen. Unabhängig von den in den Zonenvorschriften
 der Gemeinde festgelegten Gebäudeprofilen gilt für die Bemessung des
 Grenzabstandes eine Fassadenhöhe bis 4,5 m als eingeschossig. Für weitere
@@ -808,19 +814,42 @@ dem Schnittpunkt der Fassade mit dem tiefsten Punkt des gewachsenen Terrains bis
 a. * Giebeldreiecke von mehr als 6 m Höhe (Schnittpunkt der Fassade mit der
 Oberkante Sparren bis First Oberkante Sparren) werden um ihre halbe
 Höhe zur Fassadenhöhe hinzugerechnet. 2)
-b. * Beträgt die Dachneigung traufseits mehr als 60°, wird die Fassade bei
+*
+b.
+Beträgt die Dachneigung traufseits mehr als 60°, wird die Fassade bei
 Satteldächern bis zum First und bei Mansardendächern bis zum Mittelfirst
 voll gerechnet.3)
-*
-c.
-Fassadeneinschnitte werden nicht berücksichtigt, wenn der Einschnitt
+c. * Fassadeneinschnitte werden nicht berücksichtigt, wenn der Einschnitt
 nicht mindestens 4,00 m lang ist oder 1/4 der Fassadenlänge beträgt. 4)
 4
 Ist der Baukörper
 a. * in der Höhe gestaffelt und/oder in der Tiefe abgesetzt, 5) oder
 b. * in der Bauflucht mindestens 20° geknickt, 6)
 sind für jeden derart begrenzten Teil des Baukörpers die Grenzabstände gesondert zu berechnen. Die Messweise ergibt sich aus den Anhängen.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+Vgl. Anhang 1, S. 1.
+Vgl. Anhang 1, S. 1.
+Vgl. Anhang 1, S. 2.
+Vgl. Anhang 1, S. 3.
+Vgl. Anhang 1, S. 4.
+Vgl. Anhang 1, S. 5.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+400.11
+
+17
 5
+
 Bei runden Bauten oder runden Fassadenteilen bemisst sich der Grenzabstand analog der Tabelle gemäss Abs. 2. Anstelle der Fassadenlänge gilt die
 Sehnenlänge (vgl. Anhänge).7) *
 6
@@ -832,43 +861,18 @@ Bauteile, welche die Fassade überragen
 Über Fassaden, die den minimalen Grenzabstand gegenüber Nachbarparzellen einhalten, dürfen folgende Bauteile ragen:
 a.
 Haupt- und Vordächer bis 1 m,
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-Vgl. Anhang 1, S. 1.
-Vgl. Anhang 1, S. 1.
-Vgl. Anhang 1, S. 2.
-Vgl. Anhang 1, S. 3.
-Vgl. Anhang 1, S. 4.
-Vgl. Anhang 1, S. 5.
-Vgl. Anhang 1, S. 6.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-17
-
-400.11
-
 b.
-
 offene Balkone, sofern sie weniger als 1/3 der Fassadenlänge ausmachen, bis 1,00 m,
-c. * andere Bauteile bis 0,50 m.2)
+c. * andere Bauteile bis 0,50 m.3)
 2
 Über Baulinien und gesetzliche Abstände dürfen bis 1,50 m hervorragen:
 Hauptdächer, Vordächer und offene, durchgehende Balkone. Andere Bauteile
-dürfen die Fassade nur bis 0,50 m überragen. 3) *
+dürfen die Fassade nur bis 0,50 m überragen. 4) *
 3
 Fallen Bau- und Strassenlinie zusammen, bedürfen Hauptdächer, Vordächer
 und Balkone einer lichten Höhe von 2,50 m über der Trottoirebene und eines
 Abstandes von mindestens 0,50 m vom Trottoirrand. Andere Bauteile dürfen
-die Fassade nur bis 0,20 m überragen.4) *
+die Fassade nur bis 0,20 m überragen.5) *
 4
 Fallen Bau- und Strassenlinie zusammen und ist kein Trottoir vorhanden, haben sämtliche Bauteile, welche die Fassade überragen, eine lichte Höhe von
 4,50 m einzuhalten.
@@ -888,6 +892,25 @@ e.
 Pergolen.
 2
 In den Kernzonen sind nur Anlagen der Energie- und Wasserversorgung sowie der Telekommunikation zugelassen.
+
+7)
+3)
+4)
+5)
+
+Vgl. Anhang 1, S. 6.
+Vgl. Anhang 1, S. 7.
+Vgl. Anhang 1, S. 8.
+Vgl. Anhang 1, S. 9.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+18
+
+400.11
+
 § 55
 Bauten und Anlagen auf einer Verkehrsfläche
 1
@@ -899,20 +922,7 @@ Duldung öffentlicher Einrichtungen
 Die Eigentümerinnen und Eigentümer von Liegenschaften haben das Anbringen von Strassentafeln, Einrichtungen für öffentliche Beleuchtungen, Hydranten- und Schiebertafeln, Hydranten, Befestigungen für öffentliche Leitungen,
 Fixpunkten für Vermessungszwecke und ähnliche im öffentlichen Interesse
 notwendigen Einrichtungen zu dulden.
-2) Vgl. Anhang 1, S. 7.
-3) Vgl. Anhang 1, S. 8.
-4) Vgl. Anhang 1, S. 9.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-18
-
-400.11
-
 2
-
 Auf die öffentlichen Einrichtungen finden die Vorschriften über die gesetzlichen Abstände und Baulinien keine Anwendung.
 § 57
 Nebenbauten # *
@@ -944,7 +954,16 @@ Bauten über einer Verkehrsfläche
 1
 Die Baubewilligungsbehörde kann mit Zustimmung der Strassen- oder Bahneigentümerin bzw. des Strassen- oder Bahneigentümers die Bewilligung für
 Bauten über einer Verkehrsfläche erteilen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+19
+
+400.11
+
 2
+
 Überführungen, Übergänge, Transportanlagen etc. haben über der Fahrbahn
 eine lichte Höhe von mindestens 4,50 m freizuhalten.
 § 59
@@ -959,20 +978,10 @@ c.
 das Ortsbild nicht verunstalten und
 d.
 die Strassen- oder Bahneigentümerin bzw. der Strassen- oder Bahneigentümer zustimmt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-19
-
-400.11
-
 2
-
 Die Abstandsvorschriften zwischen Nachbargrundstücken sind einzuhalten.
-Die Strassen- oder Bahneigentümerin bzw. der Strassen- oder Bahneigentümer kann verlangen, dass die Lärmschutzwände begrünt werden.
 3
-
+Die Strassen- oder Bahneigentümerin bzw. der Strassen- oder Bahneigentümer kann verlangen, dass die Lärmschutzwände begrünt werden.
 § 60
 Lärmschutzbaulinien
 1
@@ -1004,15 +1013,6 @@ Bauabstand zu eingedolten öffentlichen Gewässern
 Wo das eingedolte Gewässer als Parzelle ausgeschieden ist oder wo eine
 Parzellengrenze mit der Gewässerachse identisch ist, kommt der ordentliche
 Grenzabstand zur Anwendung.
-2
-In jedem Fall ist ein minimaler Bauabstand von 3 m ab äusserstem Rand der
-Eindolung einzuhalten.
-§ 64
-Durchtrennte Parzellen
-1
-Verläuft eine Bauzonengrenze durch eine Parzelle, haben Bauten gegenüber
-der Bauzonengrenze einen Abstand von mindestens 2 m einzuhalten.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -1021,6 +1021,15 @@ GS 33.0340
 
 400.11
 
+2
+
+In jedem Fall ist ein minimaler Bauabstand von 3 m ab äusserstem Rand der
+Eindolung einzuhalten.
+§ 64
+Durchtrennte Parzellen
+1
+Verläuft eine Bauzonengrenze durch eine Parzelle, haben Bauten gegenüber
+der Bauzonengrenze einen Abstand von mindestens 2 m einzuhalten.
 4.3.2 Unterirdische Bauten (Bauten und Bauteile, die unterhalb des
 gewachsenen Terrains liegen)
 § 65
@@ -1052,11 +1061,6 @@ spezielle Kellerräume anzulegen (Tankräume, Einstellhallen etc.), wenn die
 entsprechende Strassenführung endgültigen Charakter hat und genügend
 Platz für Werkleitungen vorhanden ist. Diese Bauten dürfen nach aussen nicht
 in Erscheinung treten.
-§ 68
-Bauten unterhalb einer Verkehrsfläche
-1
-Die Baubewilligungsbehörde kann mit Zustimmung der Strassen- oder Bahneigentümerin bzw. des Strassen- oder Bahneigentümers die Bewilligung für
-Bauten unter der Verkehrsfläche erteilen.
 
 1) Vgl. Anhang 1, S. 7.
 2) Vgl. Anhang 1, S. 10.
@@ -1070,6 +1074,11 @@ GS 33.0340
 
 400.11
 
+§ 68
+Bauten unterhalb einer Verkehrsfläche
+1
+Die Baubewilligungsbehörde kann mit Zustimmung der Strassen- oder Bahneigentümerin bzw. des Strassen- oder Bahneigentümers die Bewilligung für
+Bauten unter der Verkehrsfläche erteilen.
 § 69
 Bauteile im Wald- und Gewässerbereich
 1
@@ -1086,8 +1095,7 @@ Gemeinderates die Zahl der vorgeschriebenen Plätze herabsetzen.
 Im Rahmen von ordentlichen Quartierplänen kann die Gemeinde aufgrund
 eines Verkehrs- und Mobilitätsgutachtens für Wohneinheiten die Mindestzahl
 der Abstellplätze für Motorfahrzeuge unabhängig von Anhang 1/S. 12 herabsetzen oder Höchstwerte festlegen. Dabei gelten folgende Kriterien: *
-a.
-Die Abstellplätze für Besucher dürfen nicht reduziert werden.
+a. * …
 b.
 Eine gute Erreichbarkeit mit dem öffentlichen Verkehr muss gegeben
 sein.
@@ -3110,6 +3118,26 @@ Inhalt geändert
 
 GS 2018.073
 
+18.01.2022
+
+01.03.2022
+
+§ 70 Abs. 2bis, lit. a.
+
+aufgehoben
+
+GS 2022.014
+
+18.01.2022
+
+01.03.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.014
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -3746,6 +3774,16 @@ eingefügt
 
 GS 2018.073
 
+§ 70 Abs. 2bis, lit. a.
+
+18.01.2022
+
+01.03.2022
+
+aufgehoben
+
+GS 2022.014
+
 § 70 Abs. 4
 
 01.07.2008
@@ -3926,16 +3964,6 @@ geändert
 
 GS 2014.106
 
-§ 8 IVHB
-
-02.12.2014
-
-01.01.2015
-
-eingefügt
-
-GS 2014.106
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -3952,6 +3980,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 8 IVHB
+
+02.12.2014
+
+01.01.2015
+
+eingefügt
+
+GS 2014.106
 
 § 46 IVHB
 
@@ -4223,6 +4261,16 @@ Inhalt geändert
 
 GS 2018.073
 
+Anhang 1
+
+18.01.2022
+
+01.03.2022
+
+Inhalt geändert
+
+GS 2022.014
+
 Anhang 2
 
 02.12.2014
@@ -4237,69 +4285,106 @@ GS 2014.106
 
 GS 33.0340
 
-Anhang 1
-(§ 52 Absätze 2 und 3 Buchstabe a)
+1
+
+400.11-A1
+
+Anhang 1: Skizzen RBV bisher
+(Stand 01.03.2022)
+(§ 52 Abs. 2 und 3 Bst. a)
 Berechnung der Fassadenhöhe für den Grenzabstand (giebelseitig)
 
-Anhang 2
-(§ 52 Absatz 3 Buchstabe b)
-Berechnung der Fassadenhöhe bei Dachneigung > 60/ (traufseitig)
+2
 
-Anhang 3
-(§ 52 Absatz 3 Buchstabe c)
+400.11-A1
+
+(§ 52 Abs. 3 Bst. b)
+Berechnung der Fassadenhöhe bei Dachneigung > 60° (traufseitig)
+
+3
+(§ 52 Abs. 3 Bst. c)
 Polygon bei Fassadeneinschnitten
 
-Anhang 4
-(§ 52 Absatz 4 Buchstabe a)
+400.11-A1
+
+4
+(§ 52 Abs. 4 Bst. a)
 Polygon bei abgesetzten und / oder gestaffelten Bauten
 
-Anhang 5
-(§ 52 Absatz 4 Buchstabe b)
-Grenzabstand bei Baufluchten, die um mehr als 20/ geknickt sind
+400.11-A1
 
-Anhang 6
-(§ 52 Absatz 5)
+5
+
+400.11-A1
+
+(§ 52 Abs. 4 Bst. b)
+Grenzabstand bei Baufluchten, die um mehr als 20° geknickt sind
+
+6
+(§ 52 Abs. 5)
 Grenzabstand bei runden Bauten / Bauteilen
 
-Anhang 7
-(§ 53 Absatz 1 und § 65)
+400.11-A1
+
+7
+
+400.11-A1
+
+(§ 53 Abs. 1 und § 65)
 Bauteile, welche die Fassade bei minimalem Grenzabstand überragen dürfen
 
-Anhang 8
-(§ 53 Absatz 2 und § 69)
-Bauteile, die gesetzliche Abstände unterschreiten bzw. Baulinien überschreiten dürfen
-(ausgenommen Strassenbereich)
+8
 
-Anhang 9
-(§ 53 Absatz 3 und § 67)
+400.11-A1
+
+(§ 53 Abs. 2 und § 69)
+Bauteile, die gesetzliche Abstände unterschreiten bzw. Baulinien überschreiten dürfen (ausgenommen Strassenbereich)
+
+9
+(§ 53 Abs. 3 und § 67)
 Bauteile vor der Strassenlinie
 
-Anhang 10
+400.11-A1
+
+10
+
+400.11-A1
+
 (§ 66)
-Bauteile zwischen Bau- und Strassenlinie, bzw. innerhalb des gesetzlichen Abstandes
+Bauteile zwischen Bau- und Strassenlinie, bzw. innerhalb des gesetzlichen
+Abstandes
 
-Grundwerte für Berechnung des Grundbedarfes für Autoparkplätze
-Nutzungsart
+11
 
+400.11-A1
+
+Grundwerte für die Berechnung des Grundbedarfs für Autoparkplätze
 Schätzwerte1
-zur Ermittlung der
-Anzahl Arbeitsplätze
-Sitzplätze
+zur Ermittlung der Anzahl ArbeitsplätzeSitzplätze
 
-Grundbedarf
-Autoparkplätze
+Grundbedarf Autoparkplätze
 
 Auf der Basis der BGF
 
 Stammplatz2 GS
 
-Besucher3
-autoparkplatz GB
+Besucherautoparkplatz3 GB
+
+Wohnbauten
+EFH / D-EFH / R-EFH / MFH
+(Alterswohnungen, Quartier-planungen sowie von der
+öffentlichen Hand realisierter
+Wohnungsbau fallweise)
+Dienstleistungen
+Schalterbetriebe
+1 Arbeitsplatz pro
+30 m2 BGF
+Übrige
 
 AP/Wohnung
 1
 
-AP/Wohnung
+AP/Wohnung4
 0.3
 
 AP/Arbeitsplatz
@@ -4307,31 +4392,13 @@ AP/Arbeitsplatz
 
 AP/Arbeitsplatz
 0.3
-
-Wohnbauten
-EFH / D-EFH / R-EFH / MFH
-(Alterswohnungen, Quartierplanungen sowie von der
-öffentlichen Hand realisierter
-Wohnungsbau fallweise)
-Dienstleistungen
-Schalterbetriebe
-
-1 Arbeitsplatz pro
-30 m2 BGF
-
-Autoparkplatz (AP) pro
-
-4
-
-Übrige
 
 0.4
 
 0.2
 
 Industrie / Gewerbe
-5
-Klein- und Mittelbetriebe
+Klein- und Mittelbetriebe5
 
 AP/Arbeitsplatz
 0.4
@@ -4339,12 +4406,43 @@ AP/Arbeitsplatz
 AP/Arbeitsplatz
 0.1
 
+Verkehrsgutachten
+AP/Arbeitsplatz
+0.4
+
+Verkehrsgutachten
+AP/m2 VF
+0.03
+
+VF = 0.7 x BGF
+VF = 0.7 x BGF
+
+0.4
+0.4
+
+0.06
+0.08
+
+VF = 0.7 x BGF
+
+Verkehrsgutachten
+
+Verkehrsgutachten
+
+1 Arbeitsplatz pro
+50 m2 BGF
+1 Sitzplatz pro
+2 - 4 m2 BGF
+Literatur
+
+AP/Arbeitsplatz
+0.4
+
+AP/Sitzplatz
+
+Nutzungsart
+
 Grossbetriebe
-
-Verkehrsgutachten
-
-Verkehrsgutachten
-
 Verkaufsgeschäfte
 Wenig kundenintensive
 (Buchhandlung, Bijouterie
@@ -4353,54 +4451,15 @@ Kundenintensiv
 Laden bis 500 m2
 Supermarkt bis 1000 m2
 Einkaufszentren über
-1000 m2VF
-
-AP/Arbeitsplatz
-0.4
-
-AP/m2 VF
-0.03
-
-0.4
-0.4
-
-0.06
-0.08
-
-1 Arbeitsplatz pro
-60-200 m2 BGF
-
-1 Arbeitsplatz pro
-50 m2 BGF
-
-VF = 0.7xBGF
-VF = 0.7xBGF
-VF = 0.7xBGF
-
-Verkehrsgutachten
-
-Verkehrsgutachten
-
+1000 m2 VF
 Restaurant
-
-1 Arbeitsplatz pro
-50 m2 BGF
-1 Sitzplatz pro
-2
-2-4 m BGF
-
-AP/Arbeitsplatz
-0.4
-
-AP/Sitzplatz
 
 Andere
 
-Literatur
-
-Verkehrsgutachten
-
-Verkehrsgutachten
+1 Arbeitsplatz pro
+60-200 m2 BGF
+1 Arbeitsplatz pro
+50 m2 BGF
 
 BGF = Bruttogeschossfläche
 GB = Grundbedarf Besucherplätze
@@ -4408,8 +4467,16 @@ GS = Grundbedarf Stammplätze
 AP = Autoparkplätze
 VF = Verkaufsfläche
 
+Autoparkplatz (AP) pro
+
+Verkehrsgutachten
+
 0.3
-Für betriebseigene Fahrzeuge sind 100 % Autoparkplätze (unreduziert) bereitzustellen
+Verkehrsgutachten
+
+Für betriebseigene Fahrzeuge sind
+100 % Autoparkplätze (unreduziert)
+bereitzustellen
 
 1 Ist die Zahl der Arbeitsplätze nicht bekannt, so sind die Schätzwerte massgebend
 2 Jeder Pflicht-Autoparkplatz muss unabhängig benutzbar sein
@@ -4417,55 +4484,102 @@ Für betriebseigene Fahrzeuge sind 100 % Autoparkplätze (unreduziert) bereitzus
 4 Jeder angefangene Autoparkplatz zählt voll
 5 Niedriger Wert Produktion / Hoher Wert Lager
 
+12
+
+400.11-A1
+
 Nutzungsart
 
 Reduktion für Autoparkplätze am Zielort
-Reduktion infolge ÖV-Erschliessung
-R1
 
 Wohnbauten
 
-Keine,
+Güteklasse1 des öffentlichen Verkehrs
+A
 
-Übrige Reduktion
-R2
+B
 
-mit Ausnahme in Ortskernzonen
+C
+
+D
 
 keine
 
-auf begründeten Antrag des Gemeinderates
+0.6
+
+0.7
+
+0.8
+
+0.9
+
+1
+
+Weitergehende Reduktionen sind in Ortskernen auf begründeten Antrag des Gemeinderats
+möglich.
+Reduktion infolge ÖV-Erschliessung
+R1
 Dienstleistungen
 Schalterbetriebe
 Übrige
+Industrie / Gewerbe
+Klein- und Mittelbetriebe
+Grossbetriebe
+Verkaufsgeschäfte
+Wenig kundenintensiv
+(Buchhandlung, Bijouterie
+etc.)
+Kundenintensiv
+Laden
+bis 500 m2 VF
+Supermarkt bis 1'000 m2 VF
+Einkaufszentr. ≥ 1'000 m2 VF
+Restaurant
+Andere
+
+1
+
+https://www.geoview.bl.ch/
 
 Kursfolge in Min. während
 Spitzenstunden
 
-Fusswege zur nächsten Haltestelle
-
-Für folgende Kriterien können
-Reduktionen geltend gemacht
-werden:
-
+Fusswege zur nächsten
+Haltestelle
 weniger als
 350 m
 
-mehr als 350 m
-
-1. Umweltvorbelastung
+mehr als
+350 m
 
 Mehr als 20 Minuten
 
 0.8
 
+13 – 20 Minuten
+
+Übrige Reduktion
+R2
+
+Für folgende Kriterien können
+Reduktionen geltend gemacht
+werden:
+1.
+
+Umweltvorbelastung
+
 1.0
 
-13 – 20 Minuten
+2.
+
+Politische und planerische
+Leitbilder
 
 0.7
 
 0.9
+
+3.
 
 7 – 12 Minuten
 
@@ -4473,42 +4587,25 @@ Mehr als 20 Minuten
 
 0.8
 
+Vorhandene öffentliche
+Autoparkplätze in akzeptabler Nähe
+
+4.
+
+Mehrfachnutzung
+
 6 Minuten und weniger
 
 0.5
 
 0.7
 
-Industrie / Gewerbe
-Klein- und Mittelbetriebe
-Grossbetriebe
+5.
 
-2. Politische und planerische
-Leitbilder
-
-Verkaufsgeschäfte
-Wenig kundenintensiv
-(Buchhandlung,
-Bijouterie
-etc.)
-
-3. Vorhandene öffentliche
-Autoparkplätze in akzeptabler
-Nähe
-4. Mehrfachnutzung
-
-Kundenintensiv
-Laden
-bis 500 m2 VF
-Supermarkt bis 1'000 m2 VF
-Einkaufszentr. ≥ 1'000 m2 VF
-
-5. Gebäudenutzung, die einen
+Gebäudenutzung, die einen
 hohen Veloanteil erwarten
 lässt
 
-Restaurant
-Andere
 Der maximale Reduktionsfaktor
 für alle Kriterien beträgt 0.6.
 
