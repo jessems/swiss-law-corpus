@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/2"
 title: "Reglement über den Bildungsgang Gymnasium der Kantonsschule Glarus"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/194032/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/242997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32776"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ IV B/4/2
 Reglement über den Bildungsgang Gymnasium der
 Kantonsschule Glarus
 (Reglement Gymnasium, RGym)
-Vom 12. Juni 2020 (Stand 1. August 2020)
+Vom 12. Juni 2020 (Stand 1. März 2022)
 
 Der Kantonsschulrat,
-gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV) 1),
+gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)1),
 erlässt:
 
 1. Allgemeines
@@ -159,7 +159,7 @@ Art. 10
 
 Notengebung
 
-Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeu tung bewertet:
+Die Leistungen werden in ganzen oder halben Noten mit folgender Bedeutung bewertet:
 a.
 Note 6: sehr gut;
 b.
@@ -229,7 +229,7 @@ Promotionsbedingungen
 Voraussetzung für die Promotion ist das Erfüllen der Lernziele im Rahmen
 einer ganzheitlichen Beurteilung.
 2
-Für die Promotion sind alle massgebenden Fächer wirksam, die in der ent sprechenden Periode unterrichtet wurden, wobei:
+Für die Promotion sind alle massgebenden Fächer wirksam, die in der entsprechenden Periode unterrichtet wurden, wobei:
 a.
 die doppelte Summe aller Notenabweichungen von 4 nach unten
 nicht grösser sein darf als die Summe aller Notenabweichungen
@@ -271,7 +271,7 @@ Stufe in die dritte Klasse übertreten, können dieses Schuljahr nicht wiederhol
 5
 Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 6
-Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisheri ge Wahlangebot nicht durchgeführt, so muss ein neues Fach gewählt und
+Wird bei der Repetition einer Klasse der Mittel- oder Oberstufe das bisherige Wahlangebot nicht durchgeführt, so muss ein neues Fach gewählt und
 nachgearbeitet werden.
 1
 
@@ -293,7 +293,7 @@ Aufgrund der Gesamtbeurteilung oder bei Vorliegen besonderer Umstände
 kann die Schulleitung von den Vorschriften in Artikel 12 abweichen.
 1
 
-5. Wahlangebot
+5. Unterricht *
 Art. 16
 
 Grundlagenfach
@@ -321,6 +321,18 @@ Ergänzungs- und Integrationsfach können nur infolge eines Klassenwechsels neu 
 Fach nicht angeboten wird.
 1
 
+Art. 18a * Aufenthalt im französischen Sprachraum
+Während der dritten oder vierten Klasse absolvieren die Lernenden einen
+zweiwöchigen Aufenthalt im französischen Sprachraum; in der Regel in der
+Schweiz.
+2
+Wird eine französischsprachige Mittelschule besucht, kann der Aufenthalt
+während des Semesters absolviert werden. Andernfalls findet er in den Ferien statt. Die Organisation liegt bei den Erziehungsberechtigten.
+1
+
+5
+
+IV B/4/2
 6. Matura
 Art. 19
 
@@ -337,17 +349,13 @@ Zulassung
 
 Zur Maturitätsprüfung werden Lernende zugelassen, welche den Unterricht
 an der Kantonsschule mindestens während des vollen letzten Jahres regelmässig besucht haben.
-1
-
-5
-
-IV B/4/2
+2
 Werden Lernende aus andern Schultypen in den gymnasialen Lehrgang
 aufgenommen, so haben sie den Unterricht der beiden letzten Jahre vor der
 Maturität zu besuchen.
 3
 Über Ausnahmen bezüglich der Zulassung entscheidet die Schulleitung.
-2
+1
 
 Art. 21
 
@@ -357,3 +365,73 @@ Die Schulleitung der Kantonsschule erlässt die zum Vollzug dieses Reglements no
 1
 
 6
+
+IV B/4/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+15.02.2022
+
+01.03.2022
+
+Titel 5.
+
+geändert
+
+SBE 2022 08
+
+15.02.2022
+
+01.03.2022
+
+Art. 18a
+
+eingefügt
+
+SBE 2022 08
+
+7
+
+IV B/4/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Titel 5.
+
+15.02.2022
+
+01.03.2022
+
+geändert
+
+SBE 2022 08
+
+Art. 18a
+
+15.02.2022
+
+01.03.2022
+
+eingefügt
+
+SBE 2022 08
+
+8
