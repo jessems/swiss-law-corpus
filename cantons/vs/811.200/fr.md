@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.200"
 title: "Verordnung über die vom Staat delegierten Tätigkeiten im Gesundheitswesen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.200/versions/1103/show_as_json"
+version: "2022-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.200/versions/3007/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19418"
 format: "lexwork"
 ---
@@ -13,46 +13,39 @@ format: "lexwork"
 
 Ordonnance<br>sur les activités de santé publique déléguées par l'Etat
 
-du 01.10.2014 (état 01.01.2015)
+du 12.01.2022 (état 01.03.2022)
 
 Le Conseil d'Etat du canton du Valais
 
-vu les dispositions de la loi sur les établissements et institutions sanitaires du 13 mars 2014 (LEIS), en particulier les articles 19, 22, 23 et 25;
+vu les dispositions de la loi sur la santé du 12 mars 2020 (LS), en particulier les articles 7 à 10 et 129; vu les dispositions de la loi sur les établissements et institutions sanitaires du 13 mars 2014 (LEIS), en particulier les articles 19, 22, 23 et 25;
 
-vu les dispositions de la loi sur la santé du 14 février 2008 (LS), en particulier les articles 5 à 8 et 125;
+vu les dispositions de la loi sur les soins de longue durée du 14 septembre 2011 (LSLD), en particulier l’article 36;
 
-vu les dispositions de la loi sur les soins de longue durée du 14 septembre 2011 (LSLD), en particulier son article 36;
-
-sur la proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé,
 
 ordonne:
 
-###### Art. 1 Objet, but et champ d'application
+###### Art. 1 Objet
 
-<sup>1</sup> La présente ordonnance porte sur la délégation, par l'Etat, d'activités médicales ou de santé publique à des établissements et institutions publics ou privés.
-
-<sup>2</sup> Elle précise notamment la mission ou le contexte de la délégation, les tâches spécifiques déléguées, les compétences et les responsabilités, l'organisation et le fonctionnement ainsi que le financement par l'Etat.
+<sup>1</sup> La présente ordonnance porte sur la délégation, par l'Etat, d'activités médicales ou de santé publique à des établissements et institutions publics ou privés, notamment à l’Unité cantonale des maladies transmissibles, à l’Organe cantonal de coordination (SECOSS) et à l’Unité de santé scolaire.
 
 ###### Art. 2 Principe
 
-<sup>1</sup> Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut déléguer, de façon temporaire ou permanente, l'exécution de certaines activités médicales ou de santé publique officielles, fondées notamment sur des dispositions légales spécifiques, à des hôpitaux, des instituts médicotechniques liés aux hôpitaux ainsi qu'à d'autres établissements et institutions spécialisés, publics ou privés.
+<sup>1</sup> Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut déléguer, de façon temporaire ou permanente, l'exécution de certaines activités médicales ou de santé publique officielles, fondées notamment sur des dispositions légales spécifiques, à des hôpitaux, des instituts médico-techniques liés aux hôpitaux ainsi qu'à d'autres établissements et institutions spécialisés, publics ou privés.
 
 ###### Art. 3 Compétences et responsabilités
 
 <sup>1</sup> Les activités déléguées sont exercées sous l'autorité et la responsabilité de l'Etat avec, au besoin, le soutien d'experts ou d'instituts universitaires mandatés par le département dont relève la santé (ci-après: le département).
 
-<sup>2</sup> Dans le cadre des dispositions légales pertinentes et de la présente ordonnance, le département est compétent pour régler, par voie de convention, les modalités de la délégation d'activités médicales ou de santé publique officielles.
+<sup>2</sup> Dans le cadre des dispositions légales pertinentes et de la présente ordonnance, le département est compétent pour régler, par voie de convention ou de règlement, les modalités de la délégation d'activités médicales ou de santé publique officielles.
 
 <sup>3</sup> Ces modalités portent notamment sur:
 
-- a) les compétences et les responsabilités;
-- b) les prestations à effectuer, leur qualité et leur adéquation;
-- c) la désignation des cadres et des responsables;
-- d) la mise à disposition du personnel;
-- e) la mise à disposition des infrastructures et des équipements;
-- f) le financement par l'Etat;
-- g) la communication, les rapports d'activités et les publications;
-- h) la protection des données personnelles, le respect du secret professionnel et de fonction.
+- a) les compétences;
+- b) la désignation des cadres et des responsables;
+- c) le financement par l'Etat;
+- d) les rapports d'activités et les publications;
+- e) la protection des données personnelles, le respect du secret professionnel et de fonction.
 
 ###### Art. 4 Dépenses d'exploitation et d'investissement des activités déléguées
 
@@ -62,60 +55,66 @@ ordonne:
 
 <sup>3</sup> Le département fixe le montant de la prise en charge par le canton sur la base du budget, des comptes et du rapport annuel d'activités.
 
-###### Art. 5 Délégation à l'Unité cantonale des maladies transmissibles
+###### Art. 5 Unité cantonale des maladies transmissibles
 
-<sup>1</sup> Les missions déléguées par l'Etat à l'Unité cantonale des maladies transmissibles sont dictées par la mise en oeuvre, au niveau du canton, de la législation fédérale sur la lutte contre les maladies transmissibles.
+<sup>1</sup> L'Unité cantonale des maladies transmissibles est une unité de gestion autonome intégrée au sein du service des maladies infectieuses de l'Institut Central des Hôpitaux (ci-après: ICH) afin de bénéficier de l'environnement médical et scientifique de cet institut.
 
-<sup>2</sup> Le département délègue, par voie de convention selon l'article 3, à l'Unité cantonale des maladies transmissibles les tâches opérationnelles spécifiques incombant aux autorités sanitaires cantonales, notamment au médecin cantonal, telles que définies dans les dispositions légales précitées, en particulier à l'article 125 LS.
+<sup>2</sup> Le médecin responsable de l'Unité cantonale des maladies transmissibles est le médecin cantonal. L'exécution des tâches déléguées à cette unité est placée sous son autorité et sous sa responsabilité.
 
-<sup>3</sup> Le département peut confier d'autres tâches à l'Unité cantonale des maladies transmissibles concernant, par exemple, des études épidémiologiques et des mesures préventives en matière de maladies transmissibles telles que le dépistage anonyme de l'infection VIH et la vaccination de certains groupes exposés. Par ailleurs, l'Unité cantonale des maladies transmissibles peut effectuer, avec l'accord du département, d'autres tâches pour l'Hôpital du Valais ainsi que pour d'autres partenaires.
+<sup>3</sup> Le médecin-chef est nommé par l’ICH, après approbation du département. Il organise et gère l’Unité cantonale des maladies transmissibles en accord avec le médecin cantonal et définit le cahier des charges de ses collaborateurs.
 
-<sup>4</sup> L'Unité cantonale des maladies transmissibles est une unité de gestion autonome intégrée au sein du service des maladies infectieuses de l'Institut Central des Hôpitaux Valaisans (ICHV) afin de bénéficier de l'environnement médical et scientifique de cet institut.
+<sup>4</sup> Le Conseil d'Etat désigne en outre, parmi les médecins engagés par l'ICH qui remplissent les exigences de formation requises, un ou plusieurs médecins-cadres de l'Unité cantonale des maladies transmissibles comme médecins remplaçants du médecin cantonal.
 
-<sup>5</sup> Le médecin responsable de l'Unité cantonale des maladies transmissibles est le médecin cantonal nommé par le Conseil d'Etat. L'exécution des tâches déléguées à cette unité est placée sous son autorité et sous sa responsabilité.
+###### Art. 6 Délégation à l'Unité cantonale des maladies transmissibles
 
-<sup>6</sup> Le Conseil d'Etat désigne en outre, parmi les médecins engagés par l'ICHV qui remplissent les exigences de formation requises, un ou plusieurs médecins-cadres de l'Unité cantonale des maladies transmissibles comme médecins responsables suppléants du médecin cantonal.
+<sup>1</sup> Les missions déléguées par l'Etat à l'Unité cantonale des maladies transmissibles sont dictées par la mise en œuvre, au niveau du canton, de la législation fédérale sur la lutte contre les maladies transmissibles.
 
-###### Art. 6 Organe cantonal de coordination
+<sup>2</sup> Le département délègue, par voie de convention selon l'article 3, à l'Unité cantonale des maladies transmissibles les tâches opérationnelles spécifiques incombant aux autorités sanitaires cantonales, notamment au médecin cantonal, telles que définies dans les dispositions légales précitées, en particulier à l'article 129 LS.
 
-<sup>1</sup> L'organe cantonal de coordination défini à l'article 23 LEIS et 36 LSLD a notamment pour missions d'assurer l'information et l'accompagnement des patients entre les institutions de soins, en garantissant la continuité de la prise en charge, et d'harmoniser les pratiques de placements à la sortie de l'hôpital dans les différentes institutions sanitaires.
+<sup>3</sup> Le canton peut confier d'autres tâches à l'Unité cantonale des maladies transmissibles concernant, par exemple des études épidémiologiques et des mesures préventives en matière de maladies transmissibles.
+
+###### Art. 7 Service de coordination socio-sanitaire (SECOSS)
+
+<sup>1</sup> Le SECOSS a notamment pour missions d'assurer l'information et l'accompagnement des patients entre les institutions de soins, en garantissant la continuité de la prise en charge, et d'harmoniser les pratiques de placements à la sortie de l'hôpital dans les différentes institutions sanitaires.
 
 <sup>2</sup> Il est placé sous la conduite d'un comité nommé par le département, sur proposition des institutions membres.
 
 <sup>3</sup> Le comité est présidé par le médecin cantonal.
 
-<sup>4</sup> L'organe de coordination est rattaché administrativement à l'Institut central des hôpitaux valaisans (ICHV).
+<sup>4</sup> Le SECOSS est rattaché administrativement à l'ICH.
 
-<sup>5</sup> Le département définit les orientations stratégiques de l'organe cantonal de coordination, sur proposition du comité qui est chargé de leur mise en oeuvre.
+###### Art. 8 Délégation au Service de coordination socio-sanitaire (SECOSS)
 
-<sup>6</sup> Le département arrête le budget et la participation financière du canton sur proposition du comité.
+<sup>1</sup> Le département définit les orientations stratégiques du SECOSS, sur proposition du comité qui est chargé de leur mise en œuvre.
 
-<sup>7</sup> Les missions, ainsi que les modalités d'organisation et de financement sont précisées dans un règlement de fonctionnement soumis à l'approbation du département.
+<sup>2</sup> Les missions, ainsi que les modalités d'organisation et de financement sont précisées dans un règlement de fonctionnement soumis à l'approbation du département.
 
-###### Art. 7 Autres activités déléguées
+<sup>3</sup> Le département arrête le budget et la participation financière du canton sur proposition du comité.
 
-<sup>1</sup> La Commission Cantonale Valaisanne d'Ethique Médicale (CCVEM) constitue une activité déléguée.
+###### Art. 9 Unité de santé scolaire
 
-<sup>2</sup> Le département règle, par voie de décision, les questions relatives à d'autres activités déléguées dans la mesure où elles ne sont pas contraires aux dispositions de la présente ordonnance.
+<sup>1</sup> L’Unité de santé scolaire est une unité organisée et gérée par Promotion Santé Valais, chargée de conduire les activités de surveillance, de dépistage, de maintien et de promotion de la santé des élèves.
 
-###### Art. 8 Dispositions finales
+<sup>2</sup> La délégation de tâches à l’Unité de santé scolaire est traitée dans une ordonnance spécifique.
 
-<sup>1</sup> Sont abrogées toutes les dispositions contraires à la présente ordonnance, en particulier l'ordonnance sur les activités de santé publique déléguées par l'Etat du 4 mars 2009.
+###### Art. 10 Autres activités déléguées
 
-<sup>2</sup> Le département est chargé de l'application de la présente ordonnance.
+<sup>1</sup> Le département peut déléguer d’autres tâches médicales ou de santé publique, notamment, par voie de conventions avec les associations professionnelles concernées, les tâches relatives au contrôle des dispositifs médicaux des médecins, des médecins dentistes et des centres ambulatoires actifs dans le canton.
 
-<sup>3</sup> Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même temps que la loi sur les établissements et institutions sanitaires du 13 mars 2014 (LEIS).
+###### Art. 11 Disposition finale
 
-RCV BO/Abl. 39/2014, 41/2014
+<sup>1</sup> Le département est chargé de l'application de la présente ordonnance.
+
+RCV RO/AGS 2022-004
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 01.10.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 39/2014, 41/2014 |
+| 12.01.2022 | 01.03.2022 | Acte législatif | première version | RO/AGS 2022-004 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 01.10.2014 | 01.01.2015 | première version | BO/Abl. 39/2014, 41/2014 |
+| Acte législatif | 12.01.2022 | 01.03.2022 | première version | RO/AGS 2022-004 |
