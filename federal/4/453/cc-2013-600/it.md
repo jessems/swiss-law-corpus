@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Legge federale del 16 marzo 2012 sulla circolazione delle specie di fauna e di flora protette (LF-CITES)"
 short: "LF-CITES"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220101-it-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220301/it/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220301-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla circolazione delle specie di fauna <br>e di flora protet
 
 (LF-CITES)
 
-del 16 marzo 2012 (Stato 1° gennaio 2022)
+del 16 marzo 2012 (Stato 1° marzo 2022) (Stato 1° marzo 2022)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -111,14 +111,14 @@ Il Consiglio federale può prevedere deroghe all’obbligo di dichiarazione e di
 
 <sup>1</sup>
 
-Il Consiglio federale può vietare l’importazione di esemplari di cui all’articolo 1 capoverso 2 lettera b se dispone di informazioni affidabili secondo cui essi:
+Il Consiglio federale può vietare l’importazione di esemplari di cui all’articolo 1 capoverso 2 lettere b e c se dispone di informazioni affidabili secondo cui essi:[^6]
 
 - a. sono prelevati illegalmente dall’ambiente naturale o sono oggetto di commercio illegale;
 - b. sono prelevati dall’ambiente naturale o sono oggetto di commercio in una quantità tale da minacciare di estinzione la specie.
 
 <sup>2</sup>
 
-In caso di comprovata violazione della CITES e su raccomandazione degli organi della CITES in cui è rappresentata la Svizzera, il DFI può vietare temporaneamente l’importazione di:
+In caso di comprovata violazione della CITES e su raccomandazione degli organi della CITES in cui è rappresentata la Svizzera, l’USAV può vietare temporaneamente l’importazione di:[^7]
 
 - a. esemplari di determinate specie di cui agli allegati I–III CITES provenienti da determinati Paesi;
 - b. esemplari di tutte le specie di cui agli allegati I–III CITES provenienti da determinati Paesi;
@@ -132,13 +132,21 @@ In caso di comprovata violazione della CITES e su raccomandazione degli organi d
 
 <sup>3</sup> Il DFI disciplina i dettagli. Può prevedere deroghe all’obbligo della prova per determinate specie di cui agli allegati II e III CITES, qualora gli esemplari siano stati acquistati in Svizzera. Non sono ammesse deroghe per le specie i cui esemplari sono prelevati dall’ambiente naturale o sono oggetto di commercio in una quantità tale da compromettere un utilizzo sostenibile degli effettivi naturali.
 
-###### Art. 11 Obblighi delle aziende commerciali
+###### Art. 11 Obblighi delle aziende commerciali e delle aziende di allevamento[^8]
 
-<sup>1</sup> Chiunque commerci a titolo professionale esemplari delle specie di cui agli allegati I–III CITES deve tenere un registro di controllo degli effettivi.
+<sup>1</sup> Chiunque, a titolo professionale, commerci o allevi esemplari delle specie di cui agli allegati I–III CITES deve tenere un registro di controllo degli effettivi.[^9]
 
 <sup>2</sup> Il DFI disciplina i dettagli. Può prevedere deroghe all’obbligo di tenere un registro di controllo degli effettivi per il materiale vegetale riprodotto artificialmente.
 
-<sup>3</sup> Il DFI può prevedere un obbligo di registrazione per le persone che commerciano a titolo professionale esemplari di determinate specie di cui agli allegati I–III CITES.
+<sup>3</sup> Può prevedere un obbligo di registrazione per le persone che, a titolo professionale, commerciano o allevano esemplari di determinate specie di cui agli allegati I–III CITES.[^10]
+
+###### Art. 11a[^11] Obbligo di informazione in caso di vendita di esemplari di specie protette
+
+<sup>1</sup> Le persone che offrono in vendita al pubblico esemplari di specie protette devono fornire informazioni su sé stesse e sugli esemplari offerti.
+
+<sup>2</sup> Il Consiglio federale stabilisce quali informazioni devono essere fornite.
+
+<sup>3</sup> I gestori di piattaforme Internet e gli editori della carta stampata provvedono alla completezza dei dati.
 
 # Sezione 3: Esecuzione
 
@@ -164,12 +172,16 @@ In caso di comprovata violazione della CITES e su raccomandazione degli organi d
 
 ###### Art. 14 Misure
 
+<sup>1</sup>
+
 Se riscontrano irregolarità, gli organi di controllo dispongono una delle seguenti misure:
 
 - a. rilascio con riserva;
 - b. respingimento;
 - c. sequestro;
 - d. confisca.
+
+<sup>2</sup> Possono rinunciare a una misura se per un esemplare è stata già disposta una misura in virtù della legislazione sulle epizoozie o sulle derrate alimentari.[^12]
 
 ###### Art. 15 Sequestro
 
@@ -180,22 +192,28 @@ Gli organi di controllo sequestrano gli esemplari di specie protette se:
 - a. in presenza di irregolarità, il rilascio degli esemplari con riserva o il respingimento non è possibile;
 - b. in presenza di irregolarità, un respingimento non è ragionevolmente sostenibile per motivi inerenti alla protezione degli animali;
 - c. vi è motivo di sospettare che determinati esemplari si trovino illegalmente in circolazione;
-- d. all’atto dell’importazione, del transito o dell’esportazione mancano le autorizzazioni o i certificati prescritti;
+- d.[^13] all’atto dell’importazione, del transito o dell’esportazione mancano le autorizzazioni o i certificati prescritti e non è stato disposto un respingimento;
 - e. gli esemplari dichiarati non sono loro esibiti; oppure
 - f. al momento del controllo all’interno del Paese mancano documenti validi o non è comprovata la legalità della circolazione.
 
-<sup>2</sup> Il Consiglio federale disciplina l’immagazzinamento di esemplari sequestrati nonché la custodia di piante e animali vivi sequestrati.
+<sup>2</sup> Il Consiglio federale disciplina l’immagazzinamento di esemplari sequestrati nonché la custodia di piante e animali vivi sequestrati. Determina quali informazioni concernenti la custodia degli esemplari vivi sequestrati devono essere trasmesse alle persone responsabili e a terzi.[^14]
 
 ###### Art. 16 Confisca
 
 <sup>1</sup>
 
-Gli organi di controllo confiscano gli esemplari sequestrati se:
+Gli organi di controllo confiscano gli esemplari di specie protette sequestrati se:
 
-- a. non possono essere rilasciati autorizzazioni o certificati per l’importazione, il transito o l’esportazione di tali esemplari;
-- b. i documenti o le prove mancanti non sono esibiti entro il termine impartito;
-- c. gli esemplari dichiarati non sono loro esibiti entro il termine impartito; oppure
-- d. sono un bene senza padrone.
+- a. i documenti o le prove mancanti non sono loro esibiti entro il termine impartito; oppure
+- b. gli esemplari dichiarati non sono loro esibiti entro il termine impartito.[^15]
+
+<sup>1bis</sup>
+
+Possono confiscare esemplari di specie protette senza sequestro preliminare se:
+
+- a. per l’importazione, il transito o l’esportazione di tali esemplari non possono essere rilasciati autorizzazioni o certificati;
+- b. gli esemplari sono stati importati senza autorizzazione nonostante la persona responsabile fosse palesemente a conoscenza dell’obbligo di autorizzazione; oppure
+- c. sono un bene senza padrone.[^16]
 
 <sup>2</sup> Gli esemplari confiscati sono rispediti al Paese d’esportazione oppure conservati, eliminati o alienati. Il Consiglio federale disciplina i dettagli.
 
@@ -257,6 +275,10 @@ L’USAV e gli altri organi di controllo si trasmettono i dati necessari all’a
 
 <sup>2</sup> I dati possono essere comunicati mediante procedura di richiamo se la legislazione estera corrispondente garantisce un’adeguata tutela della personalità delle persone interessate. Il Consiglio federale designa gli Stati nonché le organizzazioni sovranazionali e internazionali che garantiscono tale tutela.
 
+<sup>3</sup> Il termine di opposizione è di 30 giorni.[^17]
+
+<sup>4</sup> La procedura di opposizione è gratuita, salvo se si tratta di un’opposizione temeraria.[^18]
+
 # Sezione 6: Rimedi giuridici
 
 ###### Art. 24 Opposizione
@@ -265,7 +287,9 @@ L’USAV e gli altri organi di controllo si trasmettono i dati necessari all’a
 
 <sup>2</sup> L’effetto sospensivo di un’opposizione può essere revocato.
 
-<sup>3</sup> Il termine di opposizione è di dieci giorni.
+<sup>3</sup> Il termine di opposizione è di 30 giorni.[^19]
+
+<sup>4</sup> La procedura di opposizione è gratuita, salvo se si tratta di un’opposizione temeraria.[^20]
 
 ###### Art. 25 Ricorso
 
@@ -275,33 +299,35 @@ L’USAV e gli altri organi di controllo si trasmettono i dati necessari all’a
 
 # Sezione 7: Disposizioni penali
 
-###### Art. 26 Contravvenzioni e delitti
+###### Art. 26[^21] Infrazioni
 
 <sup>1</sup>
 
-È punito con la multa sino a 40 000 franchi chiunque intenzionalmente viola:
+È punito con una pena detentiva sino a un anno o con una pena pecuniaria chiunque intenzionalmente:
 
-- a. le disposizioni degli articoli 6 capoverso 1, 7 capoverso 1 e 11 capoverso 1;
-- b. le prescrizioni emanate dal Consiglio federale o dal DFI in virtù degli articoli 7 capoverso 2, 9 e 11 capoverso 3 e la cui inosservanza è stata dichiarata punibile.
+- a. viola l’articolo 6 capoverso 1 (obbligo di dichiarazione), 7 capoverso 1 (obbligo di autorizzazione) o 11 capoverso 1 (obbligo delle aziende commerciali e delle aziende di allevamento di tenere un registro di controllo degli effettivi);
+- b. viola le prescrizioni emanate dal Consiglio federale, dal DFI o dall’USAV in virtù dell’articolo 7 capoverso 2 (obbligo di autorizzazione), 9 (divieti d’importazione) o 11 capoverso 3 (obbligo di registrazione delle aziende commerciali e delle aziende di allevamento);
+- c. possiede, offre in vendita o aliena a terzi a titolo oneroso o gratuito esemplari importati senza l’autorizzazione secondo l’articolo 7 capoverso 1.
 
 <sup>2</sup>
 
-Nei casi gravi, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. Vi è caso grave segnatamente se:
+La pena è una pena detentiva sino a cinque anni o una pena pecuniaria se l’infrazione:
 
-- a. l’infrazione riguarda una quantità tale di esemplari di una delle specie di cui all’allegato I CITES da minacciare di estinzione detta specie;
-- b. l’infrazione è commessa per mestiere o per abitudine.
+- a. all’articolo 6 capoverso 1, 7 capoversi 1 o 2 o 9 oppure secondo il capoverso 1 lettera c riguarda un gran numero di esemplari di specie di cui agli allegati I e II CITES;
+- b. è stata commessa per mestiere;
+- c. è stata commessa dall’autore come membro di una banda costituitasi per contravvenire sistematicamente alla presente legge.
 
-<sup>3</sup> Il tentativo, la complicità e l’istigazione sono punibili.
+<sup>3</sup> Se l’autore ha agito per negligenza la pena è della multa sino a 20 000 franchi.
 
-<sup>4</sup> Se l’autore ha agito per negligenza, la pena è della multa sino a 20 000 franchi.
+<sup>4</sup> Nei casi di lieve entità secondo i capoversi 1 e 3 la pena è della multa.
 
-<sup>5</sup> È punito con la multa chiunque viola altre prescrizioni d’esecuzione del Consiglio federale o del DFI la cui inosservanza è stata dichiarata punibile.
+<sup>5</sup> È punito con la multa chiunque viola intenzionalmente o per negligenza prescrizioni d’esecuzione del Consiglio federale o del DFI la cui violazione è dichiarata punibile sotto comminatoria della pena prevista dal presente capoverso.
 
 ###### Art. 27 Azione penale
 
-<sup>1</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 26. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^6] sulle dogane o alla legge del 12 giugno 2009[^7] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini. La procedura è retta dalla legge federale del 22 marzo 1974[^8] sul diritto penale amministrativo.[^9]
+<sup>1</sup> L’USAV persegue e giudica le infrazioni di cui all’articolo 26. Se vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^22] sulle dogane o alla legge del 12 giugno 2009[^23] sull’IVA, le infrazioni sono perseguite e giudicate dall’Ufficio federale della dogana e della sicurezza dei confini. La procedura è retta dalla legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo.[^25]
 
-<sup>2</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1 e un’infrazione alla legge federale del 16 dicembre 2005[^10] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^11] sulle derrate alimentari, alla legge del 29 aprile 1998[^12] sull’agricoltura, alla legge del 1° luglio 1966[^13] sulle epizoozie, alla legge del 20 giugno 1986[^14] sulla caccia o alla legge federale del 21 giugno 1991[^15] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^16]
+<sup>2</sup> Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1 e un’infrazione alla legge federale del 16 dicembre 2005[^26] sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno 2009 sull’IVA, alla legge del 20 giugno 2014[^27] sulle derrate alimentari, alla legge del 29 aprile 1998[^28] sull’agricoltura, alla legge del 1° luglio 1966[^29] sulle epizoozie, alla legge del 20 giugno 1986[^30] sulla caccia o alla legge federale del 21 giugno 1991[^31] sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.[^32]
 
 <sup>3</sup> L’azione penale per le contravvenzioni si prescrive in cinque anni; la pena per una contravvenzione in quattro anni.
 
@@ -321,7 +347,7 @@ Il coordinamento di disposizioni di altri atti normativi con la presente legge �
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^17] 1° ottobre 2013
+Data dell’entrata in vigore:[^33] 1° ottobre 2013
 
 Allegato 1
 
@@ -331,33 +357,49 @@ Allegato 1
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^18]
+...[^34]
 
 Allegato 2
 
 (art. 29)
 
-# Coordinamento con la legge del 1° luglio 1966<sup>[^19]</sup> sulle epizoozie (LFE)
+# Coordinamento con la legge del 1° luglio 1966<sup>[^35]</sup> sulle epizoozie (LFE)
 
-...[^20]
+...[^36]
 
 [^1]: RS 101
 [^2]: RS 0.453
 [^3]: RS 0.922.74
 [^4]: FF 2011 6219
 [^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^6]: RS 631.0
-[^7]: RS 641.20
-[^8]: RS 313.0
-[^9]: Nuovo testo giusta il n. I 10 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^10]: RS 455
-[^11]: RS 817.0
-[^12]: RS 910.1
-[^13]: RS 916.40
-[^14]: RS 922.0
-[^15]: RS 923.0
-[^16]: Nuovo testo giusta il n. II 1 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^17]: DCF del 4 set. 2013.
-[^18]: Le mod. possono essere consultate alla RU 2013 3095.
-[^19]: RS 916.40
-[^20]: La mod. può essere consultata alla RU 2013 3095.
+[^6]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^7]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^8]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^9]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^10]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^11]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^12]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^13]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^14]: Per. introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^15]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^16]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^17]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^18]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^19]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^20]: Introdotto dal n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^21]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° mar. 2022 (RU 2022 128; FF 2020 6987).
+[^22]: RS 631.0
+[^23]: RS 641.20
+[^24]: RS 313.0
+[^25]: Nuovo testo giusta il n. I 10 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^26]: RS 455
+[^27]: RS 817.0
+[^28]: RS 910.1
+[^29]: RS 916.40
+[^30]: RS 922.0
+[^31]: RS 923.0
+[^32]: Nuovo testo giusta il n. II 1 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^33]: DCF del 4 set. 2013.
+[^34]: Le mod. possono essere consultate alla RU 2013 3095.
+[^35]: RS 916.40
+[^36]: La mod. può essere consultata alla RU 2013 3095.

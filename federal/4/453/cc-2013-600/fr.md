@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220101-fr-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur la circulation des espèces de faune et de flore protég
 
 (Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 mars 2012 (Etat le 1<sup>er</sup> mars 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -111,14 +111,14 @@ Le Conseil fédéral peut prévoir des exceptions aux régimes de déclaration e
 
 <sup>1</sup>
 
-Le Conseil fédéral peut interdire l’importation de spécimens visés à l’art. 1, al. 2, let. b, s’il dispose d’informations fiables selon lesquelles:
+Le Conseil fédéral peut interdire l’importation de spécimens visés à l’art. 1, al. 2, let. b et c, s’il dispose d’informations fiables selon lesquelles:[^6]
 
 - a. ils sont prélevés dans la nature de manière illicite ou font l’objet d’un commerce illicite;
 - b. ils sont prélevés dans la nature en des quantités telles ou font l’objet d’un commerce tel que l’espèce est menacée d’extinction.
 
 <sup>2</sup>
 
-En cas d’infraction prouvée à la CITES et sur recommandation des organes de la CITES dans lesquels la Suisse est représentée, le DFI peut interdire temporairement l’importation des spécimens suivants:
+En cas d’infraction prouvée à la CITES et sur recommandation des organes de la CITES dans lesquels la Suisse est représentée, l’OSAV peut interdire temporairement l’importation des spécimens suivants:[^7]
 
 - a. les spécimens de certaines espèces inscrites dans les annexes I à III CITES en provenance de certains pays;
 - b. les spécimens de toutes les espèces inscrites dans les annexes I à III CITES en provenance de certains pays;
@@ -132,13 +132,21 @@ En cas d’infraction prouvée à la CITES et sur recommandation des organes de 
 
 <sup>3</sup> Le DFI règle les modalités. Il peut prévoir des exceptions pour certaines espèces inscrites dans les annexes II et III CITES si les spécimens ont été acquis en Suisse. Les espèces dont les spécimens sont prélevés dans la nature en des quantités telles ou qui font l’objet d’un commerce tel que l’exploitation durable de leurs populations naturelles pourrait être menacée ne peuvent faire l’objet de telles exceptions.
 
-###### Art. 11 Obligations des entreprises commerciales
+###### Art. 11 Obligations des entreprises commerciales et des établissements <br>d’élevage[^8]
 
-<sup>1</sup> Quiconque fait le commerce à titre professionnel de spécimens d’espèces inscrites dans les annexes I à III CITES doit tenir un registre de ces spécimens.
+<sup>1</sup> Quiconque fait, à titre professionnel, le commerce ou l’élevage de spécimens d’espèces inscrites aux annexes I à III CITES doit tenir un registre de ces spécimens.[^9]
 
 <sup>2</sup> Le DFI règle les modalités. Il peut prévoir des exceptions pour les matières végétales reproduites artificiellement.
 
-<sup>3</sup> Il peut prévoir que les personnes qui font le commerce à titre professionnel de spécimens de certaines espèces inscrites aux annexes I à III CITES ont l’obligation de s’enregistrer.
+<sup>3</sup> Il peut prévoir que les personnes qui font, à titre professionnel, le commerce ou l’élevage de spécimens de certaines espèces inscrites aux annexes I à III CITES ont l’obligation de s’enregistrer.[^10]
+
+###### Art. 11a[^11] Obligation d’informer en cas de vente de spécimens d’espèces protégées
+
+<sup>1</sup> Les personnes qui proposent publiquement à la vente des spécimens d’espèces protégées doivent fournir des informations sur elles-mêmes et sur les spécimens concernés.
+
+<sup>2</sup> Le Conseil fédéral détermine les informations qui doivent être fournies.
+
+<sup>3</sup> Les exploitants de plateformes internet et les éditeurs de publications de la presse écrite veillent à ce que les données fournies soient complètes.
 
 # Section 3 Exécution
 
@@ -164,12 +172,16 @@ En cas d’infraction prouvée à la CITES et sur recommandation des organes de 
 
 ###### Art. 14 Mesures
 
+<sup>1</sup>
+
 En cas de contestation, les organes de contrôle prennent une des mesures suivantes:
 
 - a. libération sous réserve;
 - b. refoulement;
 - c. séquestre;
 - d. confiscation.
+
+<sup>2</sup> Ils peuvent renoncer à prendre une mesure lorsqu’un spécimen fait déjà l’objet d’une mesure prise en vertu de la législation sur les épizooties ou sur les denrées alimentaires.[^12]
 
 ###### Art. 15 Séquestre
 
@@ -180,22 +192,28 @@ Les organes de contrôle séquestrent les spécimens d’espèces protégées da
 - a. les spécimens font l’objet d’une contestation et leur libération sous réserve ou leur refoulement n’est pas possible;
 - b. les spécimens font l’objet d’une contestation et leur refoulement n’est pas conciliable avec la protection des animaux;
 - c. les organes de contrôle ont des raisons fondées de soupçonner que les spécimens ont été mis en circulation de manière illicite;
-- d. les spécimens destinés à l’importation, au transit ou à l’exportation ne sont pas accompagnés des autorisations ou certificats nécessaires;
+- d.[^13] les spécimens destinés à l’importation, au transit ou à l’exportation ne sont pas accompagnés des autorisations ou certificats nécessaires et ne font pas l’objet d’une décision de refoulement;
 - e. les spécimens déclarés ne leur sont pas présentés;
 - f. les spécimens contrôlés à l’intérieur du pays ne sont pas accompagnés des documents valables ou de la preuve qu’ils ont été mis en circulation légalement.
 
-<sup>2</sup> Le Conseil fédéral règle l’entreposage ou l’hébergement des spécimens séquestrés.
+<sup>2</sup> Le Conseil fédéral règle l’entreposage ou l’hébergement des spécimens séquestrés. Il détermine les informations qui doivent être communiquées aux personnes responsables et aux tiers sur l’entreposage ou l’hébergement des spécimens vivants séquestrés.[^14]
 
 ###### Art. 16 Confiscation
 
 <sup>1</sup>
 
-Les spécimens séquestrés sont confisqués par les organes de contrôle dans les cas suivants:
+Les spécimens d’espèces protégées séquestrés sont confisqués par les organes de contrôle dans les cas suivants:
+
+- a. les documents ou les preuves manquants ne leur sont pas présentés dans le délai imparti;
+- b. les spécimens déclarés ne leur sont pas présentés dans le délai imparti.[^15]
+
+<sup>1bis</sup>
+
+Les organes de contrôle peuvent confisquer des spécimens d’espèces protégées sans les avoir séquestrés au préalable dans les cas suivants:
 
 - a. aucune autorisation ni certificat ne peut être délivré pour l’importation, le transit ou l’exportation de ces spécimens;
-- b. les documents manquants ne sont pas remis ou les preuves manquantes ne sont pas présentées dans le délai imparti;
-- c. les spécimens déclarés ne leur sont pas présentés dans le délai imparti;
-- d. les spécimens sont sans maître.
+- b. les spécimens ont été importés sans autorisation alors que la personne responsable savait manifestement qu’une autorisation était nécessaire;
+- c. les spécimens sont sans maître.[^16]
 
 <sup>2</sup> Les spécimens confisqués peuvent être renvoyés dans le pays exportateur, conservés, détruits ou aliénés. Le Conseil fédéral règle les modalités.
 
@@ -265,7 +283,9 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 <sup>2</sup> L’effet suspensif de l’opposition peut être retiré.
 
-<sup>3</sup> Le délai d’opposition est de 10 jours.
+<sup>3</sup> Le délai d’opposition est de 30 jours.[^17]
+
+<sup>4</sup> La procédure d’opposition est gratuite, sauf en cas d’opposition téméraire.[^18]
 
 ###### Art. 25 Recours
 
@@ -275,33 +295,35 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 # Section 7 Dispositions pénales
 
-###### Art. 26 Contraventions et délits
+###### Art. 26[^19] Infractions
 
 <sup>1</sup>
 
-Est puni d’une amende de 40 000 francs au plus quiconque enfreint intentionnellement:
+Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-- a. les art. 6, al. 1, 7, al. 1, ou 11, al. 1;
-- b. les dispositions édictées par le Conseil fédéral ou le DFI en application des art. 7, al. 2, 9 ou 11, al. 3, et dont la violation est déclarée punissable.
+- a. enfreint les art. 6, al. 1 (déclaration), 7, al. 1 (autorisation), ou 11, al. 1 (obligation des entreprises commerciales et des établissements d’élevage de tenir un registre des spécimens);
+- b. enfreint les dispositions édictées par le Conseil fédéral, le DFI ou l’OSAV en application des art. 7, al. 2 (autorisation), 9 (interdiction d’importer) ou 11, al. 3 (obligation pour les entreprises commerciales et les établissements d’élevage de s’enregistrer);
+- c. possède, propose à la vente ou cède, à titre gratuit ou onéreux, des spécimens importés sans l’autorisation prévue à l’art. 7, al. 1.
 
 <sup>2</sup>
 
-Dans les cas graves, la peine est une peine privative de liberté de trois ans au plus ou une peine pécuniaire. Le cas est grave notamment dans les cas suivants:
+La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire:
 
-- a. l’infraction porte sur une quantité telle de spécimens d’espèces inscrites dans l’annexe I CITES que l’espèce est menacée d’extinction;
-- b. l’infraction est commise par métier ou de manière répétée.
+- a. si l’infraction aux art. 6, al. 1, 7, al. 1 ou 2, et 9, ou celle visée à l’al. 1, let. c, porte sur un grand nombre de spécimens d’espèces inscrites aux annexes I et II CITES;
+- b. si l’infraction est commise par métier;
+- c. si l’auteur agit en qualité d’affilié à une bande formée pour commettre de façon systématique des infractions à la présente loi.
 
-<sup>3</sup> La tentative, la complicité et l’instigation sont punissables.
+<sup>3</sup> Si l’auteur agit par négligence, la peine est une amende de 20 000 francs au plus.
 
-<sup>4</sup> Si l’auteur agit par négligence, la peine est une amende de 20 000 francs au plus.
+<sup>4</sup> Dans les cas de peu de gravité au sens des al. 1 et 3, la peine est l’amende.
 
-<sup>5</sup> Est puni d’une amende quiconque enfreint d’autres dispositions d’exécution édictées par le Conseil fédéral ou le DFI dont la violation est déclarée punissable.
+<sup>5</sup> Est puni d’une amende quiconque enfreint intentionnellement ou par négligence une disposition d’exécution du Conseil fédéral ou du DFI assortie de la menace de la peine prévue au présent alinéa.
 
 ###### Art. 27 Poursuite pénale
 
-<sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^6] ou à la loi du 12 juin 2009 sur la TVA[^7], l’Office fédéral de la douane et de la sécurité des frontières poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^8].[^9]
+<sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^20] ou à la loi du 12 juin 2009 sur la TVA[^21], l’Office fédéral de la douane et de la sécurité des frontières poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].[^23]
 
-<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^10], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^11], à la loi du 29 avril 1998 sur l’agriculture[^12], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^13], à la loi du 20 juin 1986 sur la chasse[^14] ou à la loi fédérale du 21 juin 1991 sur la pêche[^15] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^16]
+<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^24], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^25], à la loi du 29 avril 1998 sur l’agriculture[^26], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^27], à la loi du 20 juin 1986 sur la chasse[^28] ou à la loi fédérale du 21 juin 1991 sur la pêche[^29] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^30]
 
 <sup>3</sup> La poursuite pénale d’une contravention se prescrit par cinq ans, la peine pour une contravention, par quatre ans.
 
@@ -321,7 +343,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^17]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^31]
 
 Annexe 1
 
@@ -331,33 +353,47 @@ Annexe 1
 
 Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-...[^18]
+...[^32]
 
 Annexe 2
 
 (art. 29)
 
-# Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^19]
+# Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^33]
 
-...[^20]
+...[^34]
 
 [^1]: RS 101
 [^2]: RS 0.453
 [^3]: RS 0.922.74
 [^4]: FF 2011 6439
 [^5]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^6]: RS 631.0
-[^7]: RS 641.20
-[^8]: RS 313.0
-[^9]: Nouvelle teneur selon le ch. I 10 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^10]: RS 455
-[^11]: RS 817.0
-[^12]: RS 910.1
-[^13]: RS 916.40
-[^14]: RS 922.0
-[^15]: RS 923.0
-[^16]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^17]: ACF du 4 sept. 2013
-[^18]: Les mod. peuvent être consultées au RO 2013 3095.
-[^19]: RS 916.40
-[^20]: La mod. peut être consultée au RO 2013 3095.
+[^6]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^10]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^11]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^12]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^13]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^14]: Phrase introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^15]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^16]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^17]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^18]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er mars 2022 (RO 2022 128; FF 2020 7703).
+[^20]: RS 631.0
+[^21]: RS 641.20
+[^22]: RS 313.0
+[^23]: Nouvelle teneur selon le ch. I 10 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^24]: RS 455
+[^25]: RS 817.0
+[^26]: RS 910.1
+[^27]: RS 916.40
+[^28]: RS 922.0
+[^29]: RS 923.0
+[^30]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^31]: ACF du 4 sept. 2013
+[^32]: Les mod. peuvent être consultées au RO 2013 3095.
+[^33]: RS 916.40
+[^34]: La mod. peut être consultée au RO 2013 3095.
