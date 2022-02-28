@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/873"
 title: "Ordinanza del 23 ottobre 2013 concernente i contributi per singole colture nella produzione vegetale e il supplemento per i cereali (Ordinanza sui contributi per singole colture, OCSC)"
 short: "OCSC"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2013-873-20220101-it-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/873/20220301/it/xml/fedlex-data-admin-ch-eli-cc-2013-873-20220301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i contributi per singole colture nella produzione veget
 
 (Ordinanza sui contributi per singole colture, OCSC)**[^1]**
 
-del 23 ottobre 2013 (Stato 1° gennaio 2022)
+del 23 ottobre 2013 (Stato 1° marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -40,6 +40,13 @@ I contributi per singole colture sono versati per superfici con le seguenti colt
 
 <sup>2</sup> I contributi per singole colture sono versati anche per le superfici coltivate per tradizione familiare nella zona di confine estera ai sensi dell’articolo 17 capoverso 2 dell’ordinanza del 7 dicembre 1998[^5] sulla terminologia agricola (OTerm).
 
+<sup>2bis</sup>
+
+Il contributo supplementare per barbabietole da zucchero per la produzione di zucchero è versato se è versato anche uno dei seguenti contributi:
+
+- a. contributo per l’agricoltura biologica secondo l’articolo 66 dell’ordinanza del 23 ottobre 2013[^6] sui pagamenti diretti (OPD);
+- b. contributo per la rinuncia a fungicidi e insetticidi secondo l’allegato 6*a* numero 3.2 OPD.[^7]
+
 <sup>3</sup>
 
 Non sono versati contributi per:
@@ -48,7 +55,7 @@ Non sono versati contributi per:
 - b. particelle o parti di particelle caratterizzate da un’elevata presenza di piante problematiche, in particolare romice, stoppione («cardo dei campi»), agropiro («gramigna»), avena selvatica, erba di San Giacomo e neofite invasive;
 - c. superfici con colza, girasoli, zucche per l’estrazione di olio, lino per l’estrazione di olio, papavero, cartamo, soia, favette, piselli proteici e lupini, raccolti prima della loro maturazione o non per l’estrazione dei granelli;
 - d. superfici con zucche per l’estrazione di olio che non sono trebbiate sul campo;
-- e. fasce di colture estensive in campicoltura ai sensi dell’articolo 55 capoverso 1 lettera j dell’ordinanza del 23 ottobre 2013[^6] sui pagamenti diretti (OPD).
+- e.[^8] fasce di colture estensive in campicoltura secondo l’articolo 55 capoverso 1 lettera j OPD.
 
 ###### Art. 2 Importo dei contributi
 
@@ -61,21 +68,22 @@ Per ettaro e anno il contributo per singole colture ammonta a:
 | c. sementi di graminacee da foraggio e leguminose da foraggio | 1000 |
 | d. soia | 1000 |
 | e. favette, piselli proteici e lupini a scopo foraggero, nonché miscele ai sensi dell’articolo 6*b* capoverso 2 | 1000 |
-| f. barbabietole da zucchero per la produzione di zucchero | 1800 |
+| f.[^9] barbabietole da zucchero per la produzione di zucchero | 2100 |
+| g.[^10] contributo supplementare per le barbabietole da zucchero per la produzione di zucchero | 200 |
 
 ###### Art. 3 Coordinamento con i pagamenti diretti dell’Unione europea
 
-<sup>1</sup> Se i pagamenti diretti che l’Unione europea (UE) versa a un gestore per le superfici coltivate per tradizione familiare nella zona di confine estera non possono essere dedotti dai pagamenti diretti conformemente all’articolo 54 capoverso 1 OPD[^7], essi sono dedotti dai contributi per singole colture.
+<sup>1</sup> Se i pagamenti diretti che l’Unione europea (UE) versa a un gestore per le superfici coltivate per tradizione familiare nella zona di confine estera non possono essere dedotti dai pagamenti diretti conformemente all’articolo 54 capoverso 1 OPD[^11], essi sono dedotti dai contributi per singole colture.
 
 <sup>2</sup> Ai fini del calcolo delle deduzioni sono determinanti i pagamenti diretti dell’UE versati per l’anno precedente.
 
-# Sezione 2:[^8] Supplemento per i cereali
+# Sezione 2:[^12] Supplemento per i cereali
 
 ###### Art. 4 Superfici che danno diritto al supplemento
 
 <sup>1</sup> Il supplemento per i cereali è versato per le superfici con le colture frumento, spelta, segale, farro, piccola spelta, orzo, avena, triticale, riso, miglio, sorgo nonché miscele di queste specie di cereali.
 
-<sup>2</sup> È versato anche per le superfici coltivate per tradizione familiare nella zona di confine estera ai sensi dell’articolo 17 capoverso 2 OTerm[^9].
+<sup>2</sup> È versato anche per le superfici coltivate per tradizione familiare nella zona di confine estera ai sensi dell’articolo 17 capoverso 2 OTerm[^13].
 
 <sup>3</sup>
 
@@ -85,15 +93,15 @@ Non è versato alcun supplemento per:
 - b. particelle o parti di particelle caratterizzate da un’elevata presenza di piante problematiche, in particolare romice, stoppione («cardo dei campi»), agropiro («gramigna»), avena selvatica, erba di San Giacomo e neofite invasive;
 - c. cereali raccolti prima della loro maturazione o non per l’estrazione dei granelli;
 - d. cereali in miscele ai sensi dell’articolo 6*b* capoverso 2;
-- e. fasce di colture estensive in campicoltura ai sensi dell’articolo 55 capoverso 1 lettera j OPD[^10].
+- e. fasce di colture estensive in campicoltura ai sensi dell’articolo 55 capoverso 1 lettera j OPD[^14].
 
 ###### Art. 5 Importo del supplemento per i cereali
 
 Il supplemento per i cereali per ettaro e anno è calcolato in base ai fondi approvati per il supplemento e alla superficie cerealicola che dà diritto al supplemento. Il risultato è arrotondato per difetto al franco intero.
 
-# Sezione 2a: Condizioni[^11]
+# Sezione 2a: Condizioni[^15]
 
-###### Art. 6[^12] Gestori aventi diritto ai contributi
+###### Art. 6[^16] Gestori aventi diritto ai contributi
 
 <sup>1</sup>
 
@@ -106,21 +114,21 @@ Il gestore di un’azienda ha diritto ai contributi o al supplemento, se:
 
 <sup>3</sup> Nel caso di società di persone, hanno diritto ai contributi o al supplemento soltanto le persone che prima del 1° gennaio dell’anno di contribuzione non hanno ancora compiuto 65 anni. I contributi e il supplemento sono versati proporzionalmente alle persone aventi diritto ai contributi.
 
-###### Art. 6a[^13] Condizioni generali
+###### Art. 6a[^17] Condizioni generali
 
 <sup>1</sup>
 
 I contributi per singole colture e il supplemento per i cereali sono versati se:
 
-- a. il gestore fornisce la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD[^14];
-- b. nell’azienda sussiste un volume di lavoro di almeno 0,20 unità standard di manodopera secondo l’articolo 3 capoverso 2 OTerm[^15]; e
+- a. il gestore fornisce la prova che le esigenze ecologiche sono rispettate secondo gli articoli 11–25 OPD[^18];
+- b. nell’azienda sussiste un volume di lavoro di almeno 0,20 unità standard di manodopera secondo l’articolo 3 capoverso 2 OTerm[^19]; e
 - c. almeno il 50 per cento dei lavori necessari alla gestione dell’azienda è svolto con manodopera propria dell’azienda.
 
-<sup>2</sup> Il carico di lavoro di cui al capoverso 1 lettera c è calcolato in base al «Preventivo di lavoro ART 2009» di Agroscope, versione 2013[^16].
+<sup>2</sup> Il carico di lavoro di cui al capoverso 1 lettera c è calcolato in base al «Preventivo di lavoro ART 2009» di Agroscope, versione 2013[^20].
 
-###### Art. 6b[^17] Condizioni particolari per i contributi per singole colture
+###### Art. 6b[^21] Condizioni particolari per i contributi per singole colture
 
-<sup>1</sup> Il contributo per sementi di patate, mais, graminacee da foraggio e leguminose da foraggio è concesso soltanto se il gestore ha stabilito per scritto una determinata superficie con un’organizzazione di moltiplicazione delle sementi autorizzata. La superficie deve soddisfare le esigenze stabilite in virtù dell’articolo 23 capoverso 1 dell’ordinanza del DEFR del 7 dicembre 1998[^18] sulle sementi e i tuberi-seme.
+<sup>1</sup> Il contributo per sementi di patate, mais, graminacee da foraggio e leguminose da foraggio è concesso soltanto se il gestore ha stabilito per scritto una determinata superficie con un’organizzazione di moltiplicazione delle sementi autorizzata. La superficie deve soddisfare le esigenze stabilite in virtù dell’articolo 23 capoverso 1 dell’ordinanza del DEFR del 7 dicembre 1998[^22] sulle sementi e i tuberi-seme.
 
 <sup>2</sup> Il contributo per miscele di favette, piselli proteici e lupini a scopo foraggero con cereali è concesso soltanto se la proporzione in peso delle colture che danno diritto a contributi nel raccolto è di almeno il 30 per cento.
 
@@ -130,16 +138,16 @@ I contributi per singole colture e il supplemento per i cereali sono versati se:
 
 ###### Art. 7 Domande
 
-<sup>1</sup> I contributi per singole colture e il supplemento per i cereali sono versati solo su richiesta.[^19]
+<sup>1</sup> I contributi per singole colture e il supplemento per i cereali sono versati solo su richiesta.[^23]
 
-<sup>2</sup> La domanda deve essere inoltrata dal gestore di un’azienda di cui all’articolo 6 OTerm[^20] o di una comunità aziendale di cui all’articolo 10 OTerm che gestisce l’azienda il 31 gennaio all’autorità designata dal Cantone di domicilio o, nel caso di persone giuridiche, all’autorità designata dal Cantone dove ha sede.
+<sup>2</sup> La domanda deve essere inoltrata dal gestore di un’azienda di cui all’articolo 6 OTerm[^24] o di una comunità aziendale di cui all’articolo 10 OTerm che gestisce l’azienda il 31 gennaio all’autorità designata dal Cantone di domicilio o, nel caso di persone giuridiche, all’autorità designata dal Cantone dove ha sede.
 
 <sup>3</sup>
 
 La domanda deve contenere in particolare i seguenti dati:
 
-- a.[^21] le colture secondo l’articolo 1 o 4 per le quali sono richiesti i contributi o il supplemento;
-- b. i dati aziendali e strutturali presumibili al 1° maggio conformemente all’ordinanza del 23 ottobre 2013[^22] sui sistemi d’informazione nel campo dell’agricoltura;
+- a.[^25] le colture secondo l’articolo 1 o 4 per le quali sono richiesti i contributi o il supplemento;
+- b. i dati aziendali e strutturali presumibili al 1° maggio conformemente all’ordinanza del 23 ottobre 2013[^26] sui sistemi d’informazione nel campo dell’agricoltura;
 - c. le variazioni di superficie e gli indirizzi delle aziende interessate, con indicazione del vecchio e del nuovo gestore;
 - d. i pagamenti diretti dell’UE ricevuti l’anno precedente per le superfici nella zona di confine estera coltivate per tradizione familiare.
 
@@ -152,19 +160,19 @@ La domanda deve contenere in particolare i seguenti dati:
 Il Cantone stabilisce:
 
 - a. se la domanda deve essere inoltrata in forma cartacea o elettronicamente;
-- b.[^23] se le domande presentate elettronicamente possono essere munite di firma elettronica qualificata secondo l’articolo 2 lettera e della legge del 18 marzo 2016[^24] sulla firma elettronica.
+- b.[^27] se le domande presentate elettronicamente possono essere munite di firma elettronica qualificata secondo l’articolo 2 lettera e della legge del 18 marzo 2016[^28] sulla firma elettronica.
 
-###### Art. 8[^25] Termini di domanda e scadenze
+###### Art. 8[^29] Termini di domanda e scadenze
 
-<sup>1</sup> La domanda in vista di ottenere contributi per singole colture e il supplemento per i cereali va inoltrata all’autorità designata dal Cantone competente tra il 15 gennaio e il 15 marzo. Il Cantone può prorogare il termine fino al 1° maggio in caso di adeguamenti dei sistemi informatici o in altre situazioni particolari.[^26]
+<sup>1</sup> La domanda in vista di ottenere contributi per singole colture e il supplemento per i cereali va inoltrata all’autorità designata dal Cantone competente tra il 15 gennaio e il 15 marzo. Il Cantone può prorogare il termine fino al 1° maggio in caso di adeguamenti dei sistemi informatici o in altre situazioni particolari.[^30]
 
 <sup>2</sup> Il Cantone può fissare un termine di domanda entro il termine di cui al capoverso 1.
 
-###### Art. 9 Modifiche della domanda[^27]
+###### Art. 9 Modifiche della domanda[^31]
 
 <sup>1</sup> Se, dopo la presentazione della domanda, i dati della domanda devono essere modificati, il gestore deve darne notifica per scritto all’autorità designata dal Cantone di domicilio. La notifica deve avvenire prima di procedere ad adeguamenti nella gestione.
 
-<sup>1bis</sup> ...[^28]
+<sup>1bis</sup> ...[^32]
 
 <sup>2</sup> Variazioni successive delle superfici e delle colture principali nonché i cambi di gestore vanno notificati entro il 1° maggio.
 
@@ -173,15 +181,15 @@ Il Cantone stabilisce:
 Se il gestore non può adempiere le esigenze relative ai contributi per singole colture e al supplemento per i cereali che ha richiesto nella domanda, deve darne notifica immediatamente al servizio cantonale competente. La notifica è presa in considerazione se avviene entro:
 
 - a. il giorno prima della ricezione di un preavviso di controllo;
-- b. il giorno prima del controllo se questo è eseguito senza preavviso.[^29]
+- b. il giorno prima del controllo se questo è eseguito senza preavviso.[^33]
 
 ###### Art. 10 Determinazione dei contributi
 
-<sup>1</sup> Il Cantone verifica il diritto ai contributi o al supplemento e determina i contributi o il supplemento in base ai dati rilevati.[^30]
+<sup>1</sup> Il Cantone verifica il diritto ai contributi o al supplemento e determina i contributi o il supplemento in base ai dati rilevati.[^34]
 
 <sup>2</sup> Il Cantone registra i dati concernenti l’azienda, il gestore, le superfici e le colture tra il 15 gennaio e il 28 febbraio. I Cantoni registrano le variazioni entro il 1° maggio.
 
-###### Art. 11[^31] Versamento dei contributi e del supplemento ai gestori
+###### Art. 11[^35] Versamento dei contributi e del supplemento ai gestori
 
 <sup>1</sup>
 
@@ -192,7 +200,7 @@ Il Cantone versa i contributi e i supplementi nella maniera seguente:
 
 <sup>2</sup> I contributi e i supplementi che non possono essere attribuiti decadono dopo cinque anni. Il Cantone deve restituirli all’Ufficio federale dell’agricoltura (UFAG).
 
-###### Art. 12[^32] Erogazione dei contributi e del supplemento al Cantone
+###### Art. 12[^36] Erogazione dei contributi e del supplemento al Cantone
 
 <sup>1</sup> Il Cantone trasmette all’UFAG le superfici che danno diritto al supplemento entro il 15 ottobre.
 
@@ -228,11 +236,11 @@ Richiede il rispettivo importo totale all’UFAG:
 
 <sup>1</sup> Il servizio di controllo verifica i dati forniti dai gestori, controlla il tipo di gestione e valuta, prima del raccolto, lo stato delle colture.
 
-<sup>2</sup> La frequenza e il coordinamento dei controlli sono retti dall’ordinanza del 31 ottobre 2018[^33] sul coordinamento dei controlli delle aziende agricole.[^34]
+<sup>2</sup> La frequenza e il coordinamento dei controlli sono retti dall’ordinanza del 31 ottobre 2018[^37] sul coordinamento dei controlli delle aziende agricole.[^38]
 
 <sup>3</sup> I controlli sono in parte eseguiti senza preavviso.
 
-###### Art. 15[^35] Ricorso a terzi
+###### Art. 15[^39] Ricorso a terzi
 
 Il Cantone può delegare i lavori necessari giusta l’articolo 14. Disciplina l’indennizzo dei lavori delegati e vigila sull’attività di controllo eseguendo verifiche per campionatura.
 
@@ -240,23 +248,23 @@ Il Cantone può delegare i lavori necessari giusta l’articolo 14. Disciplina l
 
 <sup>1</sup> Se durante il controllo constata indicazioni non veritiere relative alle superfici, uno stato insoddisfacente delle colture oppure l’inosservanza del tipo di gestione o di utilizzazione notificato, o se gli acquirenti gli segnalano tali fattispecie, il servizio di controllo lo comunica senza indugio al gestore.
 
-<sup>2</sup> e <sup>3</sup> ...[^36]
+<sup>2</sup> e <sup>3</sup> ...[^40]
 
 ###### Art. 17 Registrazione e rapporto
 
 <sup>1</sup> Le competenti autorità cantonali provvedono affinché i dati relativi ai controlli vengano registrati o trasferiti nel sistema d’informazione centrale ai sensi dell’articolo 165*d* della legge del 29 aprile 1998 sull’agricoltura.
 
-<sup>2</sup> Su indicazione dell’UFAG, il Cantone redige ogni anno un rapporto sulla sua attività di vigilanza giusta l’articolo 15.[^37]
+<sup>2</sup> Su indicazione dell’UFAG, il Cantone redige ogni anno un rapporto sulla sua attività di vigilanza giusta l’articolo 15.[^41]
 
 # Sezione 5: Sanzioni amministrative
 
-###### Art. 18[^38] Riduzione e diniego dei contributi o del supplemento
+###### Art. 18[^42] Riduzione e diniego dei contributi o del supplemento
 
 <sup>1</sup> I Cantoni riducono o negano i contributi o il supplemento conformemente all’allegato.
 
 <sup>2</sup> Redigono ogni anno un rapporto sulle riduzioni e sui dinieghi di contributi o di supplementi da loro decisi. La registrazione completa nel sistema d’informazione centrale per i dati sui controlli di cui all’articolo 165*d* della legge del 29 aprile 1998 sull’agricoltura è considerata un rapporto.
 
-###### Art. 19[^39] Forza maggiore
+###### Art. 19[^43] Forza maggiore
 
 <sup>1</sup> Se le condizioni inerenti alla prova che le esigenze ecologiche sono rispettate non sono adempiute o la domanda è inoltrata tardivamente per cause di forza maggiore, il Cantone può rinunciare alla riduzione o al diniego dei contributi per singole colture.
 
@@ -272,7 +280,7 @@ Sono considerati casi di forza maggiore, in particolare:
 
 <sup>4</sup> I Cantoni disciplinano la procedura.
 
-###### Art. 20 a 24[^40]
+###### Art. 20 a 24[^44]
 
 # Sezione 6: Disposizioni finali
 
@@ -284,11 +292,11 @@ Sono considerati casi di forza maggiore, in particolare:
 
 ###### Art. 26 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 1998[^41] sui contributi nella campicoltura è abrogata.
+L’ordinanza del 7 dicembre 1998[^45] sui contributi nella campicoltura è abrogata.
 
 ###### Art. 27 Disposizioni transitorie
 
-<sup>1</sup> Per i termini della rilevazione dei dati e i giorni di riferimento nel 2014 si applicano le disposizioni dell’ordinanza del 7 dicembre 1998[^42] sui contributi nella campicoltura.
+<sup>1</sup> Per i termini della rilevazione dei dati e i giorni di riferimento nel 2014 si applicano le disposizioni dell’ordinanza del 7 dicembre 1998[^46] sui contributi nella campicoltura.
 
 <sup>2</sup> Per le società di persone che nel 2013 hanno ricevuto contributi secondo l’ordinanza del 7 dicembre 1998 sui contributi nella campicoltura, fino alla fine del 2015 è determinante l’età del gestore più giovane.
 
@@ -317,7 +325,7 @@ Allegato
 
 ## 2 Riduzioni dei contributi e del supplemento
 
-- 2.1 Le disposizioni di cui all’allegato 8 numeri 2.2.1–2.2.6 OPD[^43] sono applicabili nei casi in cui le riduzioni non possono essere effettuate o possono essere effettuate solo parzialmente nell’ambito dei pagamenti diretti. Se i punti in caso di recidiva di cui all’allegato 8 numero 2.2 o 2.3 OPD sono uguali o superiori a 110, nell’anno di contribuzione non sono versati contributi per singole colture né alcun supplemento per i cereali.
+- 2.1 Le disposizioni di cui all’allegato 8 numeri 2.2.1–2.2.6 OPD[^47] sono applicabili nei casi in cui le riduzioni non possono essere effettuate o possono essere effettuate solo parzialmente nell’ambito dei pagamenti diretti. Se i punti in caso di recidiva di cui all’allegato 8 numero 2.2 o 2.3 OPD sono uguali o superiori a 110, nell’anno di contribuzione non sono versati contributi per singole colture né alcun supplemento per i cereali.
 - 2.2 Sono applicabili le disposizioni di cui all’allegato 8 numeri 2.11.1, 2.11.2 e 2.11.4 OPD. La riduzione ammonta a 500 franchi alla prima infrazione. A partire dalla prima recidiva ammonta al 25 per cento del totale dei contributi per singole colture e dei supplementi, tuttavia al massimo a 3000 franchi.
 - 2.3 Le riduzioni di cui ai numeri 2.4–2.8 avvengono mediante la detrazione di importi forfettari, importi per unità, una percentuale dei contributi per singole colture o del supplemento per i cereali in questione o una percentuale di tutti i contributi per singole colture e i supplementi. In caso di correzione delle indicazioni di cui ai numeri 2.5, 2.6 e 2.8, il versamento dei contributi o del supplemento è effettuato in base alle indicazioni corrette.
 - 2.4 Inoltro della domanda
@@ -353,7 +361,7 @@ Allegato
 
 | Lacuna per punto di controllo |  | Riduzione |
 |---|---|---|
-| a. Superficie non gestita dall’azienda. L’azienda non gestisce la superficie per proprio conto e a proprio rischio e pericolo (art. 16 OTerm[^44]) | L’azienda ha messo la superficie a disposizione di un altro gestore (a titolo oneroso o gratuito) | Correzione tenendo conto dell’indicazione esatta e, in più, riduzione di 500 fr./ha della superficie in questione |
+| a. Superficie non gestita dall’azienda. L’azienda non gestisce la superficie per proprio conto e a proprio rischio e pericolo (art. 16 OTerm[^48]) | L’azienda ha messo la superficie a disposizione di un altro gestore (a titolo oneroso o gratuito) | Correzione tenendo conto dell’indicazione esatta e, in più, riduzione di 500 fr./ha della superficie in questione |
 | b. Superfici gestite in modo inadeguato (art. 16 OTerm) | La superficie non è gestita, è infestata da malerbe o è abbandonata | Esclusione della superficie dalla SAU, nessun contributo o nessun supplemento su tale superficie |
 
 [^1]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
@@ -362,41 +370,45 @@ Allegato
 [^4]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
 [^5]: RS 910.91
 [^6]: RS 910.13
-[^7]: RS 910.13
-[^8]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^9]: RS 910.91
-[^10]: RS 910.13
-[^11]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^7]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 al 31 dic. 2026 (RU 2022 86).
+[^8]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 al 31 dic. 2026 (RU 2022 86).
+[^9]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 al 31 dic. 2026 (RU 2022 86).
+[^10]: Introdotta dal n. I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 al 31 dic. 2026 (RU 2022 86).
+[^11]: RS 910.13
 [^12]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^13]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^13]: RS 910.91
 [^14]: RS 910.13
-[^15]: RS 910.91
-[^16]: Il software per la pianificazione aziendale agricola «Preventivo di lavoro ART» è disponibile sul sito Internet www.arbeitsvoranschlag.ch.
+[^15]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^16]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
 [^17]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^18]: RS 916.151.1
-[^19]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^20]: RS 910.91
-[^21]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^22]: RS 919.117.71
-[^23]: Nuovo testo giusta il n. II 10 dell’all all’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
-[^24]: RS 943.03
-[^25]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
-[^26]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^27]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
-[^28]: Introdotto dal n. I dell’O del 29 ott. 2014 (RU 2014 3963). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
-[^29]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6079). Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^18]: RS 910.13
+[^19]: RS 910.91
+[^20]: Il software per la pianificazione aziendale agricola «Preventivo di lavoro ART» è disponibile sul sito Internet www.arbeitsvoranschlag.ch.
+[^21]: Introdotto dal n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^22]: RS 916.151.1
+[^23]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^24]: RS 910.91
+[^25]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^26]: RS 919.117.71
+[^27]: Nuovo testo giusta l’all n. II 10 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^28]: RS 943.03
+[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
 [^30]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^31]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^32]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^33]: RS 910.15
-[^34]: Nuovo testo giusta il n. 3 dell’all. 2 all’O del 31 ott. 2018 sul coordinamento dei controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
-[^35]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
-[^36]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
-[^37]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
-[^38]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
-[^39]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3963).
-[^40]: Abrogati dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3963).
-[^41]: [RU 1999 393, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175, 2008 3809 5821, 2009 2575 n. II 2, 2010 5855 n. II 2, 2011 5297 all. 2 n. 5]
-[^42]: [RU 1999 393, 2001 250 2507, 2003 5345, 2006 885 4829, 2007 6175, 2008 3809 5821, 2009 2575 n. II 2, 2010 5855 n. II 2, 2011 5297 all. 2 n. 5]
-[^43]: RS 910.13
-[^44]: RS 910.91
+[^31]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
+[^32]: Introdotto dal n. I dell’O del 29 ott. 2014 (RU 2014 3963). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
+[^33]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6079). Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^34]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^35]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^36]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^37]: RS 910.15
+[^38]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 31 ott. 2018 sul coordinamento dei controlli delle aziende agricole, in vigore dal 1° gen. 2020 (RU 2018 4171).
+[^39]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
+[^40]: Abrogati dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6079).
+[^41]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6079).
+[^42]: Nuovo testo giusta il n. I dell’O del 21 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3943).
+[^43]: Nuovo testo giusta il n. I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3963).
+[^44]: Abrogati dal n. I dell’O del 29 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3963).
+[^45]: [RU 1999 393; 2001 250, 2507; 2003 5345; 2006 885, 4829; 2007 6175; 2008 3809, 5821; 2009 2575 n. II 2; 2010 5855 n. II 2; 2011 5297 all. 2 n. 5]
+[^46]: [RU 1999 393; 2001 250, 2507; 2003 5345; 2006 885, 4829; 2007 6175; 2008 3809, 5821; 2009 2575 n. II 2; 2010 5855 n. II 2; 2011 5297 all. 2 n. 5]
+[^47]: RS 910.13
+[^48]: RS 910.91
