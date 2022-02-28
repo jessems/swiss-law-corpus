@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "453.7"
 title: "Verordnung über die Gebühren zur Bundesgesetzgebung über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.7/versions/825/show_as_json"
+version: "2022-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/453.7/versions/3330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15847"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Verordnung<br>über die Gebühren zur Bundesgesetzgebung über die Ausländerinnen und Ausländer
 
-vom 18.12.2007 (Stand 16.08.2011)
+vom 18.12.2007 (Stand 01.03.2022)
 
 Die Regierung des Kantons St.Gallen
 
 erlässt
 
-in Ausführung von Art. 123 des Bundesgesetzes über die Ausländerinnen und Ausländer vom 16. Dezember 2005[^1] und der eidgenössischen Verordnung über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer vom 24. Oktober 2007[^2],
+in Ausführung von Art. 123 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005[^1] und der eidgenössischen Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz vom 24. Oktober 2007[^2],
 
-in Anwendung von Art. 100 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^3],
+in Anwendung von Art. 100 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^3],\*
 
 als Verordnung:[^4]
 
@@ -29,7 +29,7 @@ als Verordnung:[^4]
 
 <sup>1</sup> In Verfahren aufgrund der Ausländergesetzgebung werden folgende Gebühren erhoben:
 
-- 1. Verfügungen und Amtshandlungen, für die das Bundesrecht[^5] Höchstgebühren vorsieht: Höchstgebühr nach Bundesrecht, soweit nachfolgend nichts anderes vorgesehen
+- 1.\* Verfügungen und Amtshandlungen, für die das Bundesrecht[^5] Höchstgebühren vorsieht: Höchstgebühr nach Bundesrecht, soweit nachfolgend nichts anderes vorgesehen
 - 2. Provisorische Bewilligung: Fr. 65.– bis 95.–
 - 3. Verwarnung: Fr. 100.– bis 500.–
 - 4. Erstreckung einer Ausreisefrist: Fr. 50.–
@@ -53,7 +53,7 @@ als Verordnung:[^4]
 
 <sup>1</sup> Die politische Gemeinde, in der sich die Ausländerin oder der Ausländer aufhält oder niederlässt, erhält:
 
-- a) einen Viertel der Gebühr für die Aufenthaltsbewilligung oder deren Verlängerung sowie für die Eintragung einer An- oder Abmeldung, Zivilstands- oder Adressänderung;
+- a)\* einen Viertel der Gebühr für die Neuerteilung der Aufenthalts- oder der Niederlassungsbewilligung sowie für die Eintragung einer An- oder Abmeldung, Zivilstands- oder Adressänderung;
 - b) die Hälfte der Gebühr für die Bearbeitung einer Verpflichtungserklärung.
 
 ###### Art. 4 b) eidgenössische Zollverwaltung
@@ -75,8 +75,11 @@ nGS 43–22
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 43–22 | 18.12.2007 | 01.01.2008 |
+| Ingress | geändert | 2022-017 | 22.02.2022 | 01.03.2022 |
 | Art. 1 | geändert | 46-96 | 16.08.2011 | *keine Angabe* |
+| Art. 1, Abs. 1, 1. | geändert | 2022-017 | 22.02.2022 | 01.03.2022 |
 | Art. 3 | geändert | 46-96 | 16.08.2011 | *keine Angabe* |
+| Art. 3, Abs. 1, a) | geändert | 2022-017 | 22.02.2022 | 01.03.2022 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -85,11 +88,14 @@ nGS 43–22
 | 18.12.2007 | 01.01.2008 | Erlass | Grunderlass | 43–22 |
 | 16.08.2011 | *keine Angabe* | Art. 1 | geändert | 46-96 |
 | 16.08.2011 | *keine Angabe* | Art. 3 | geändert | 46-96 |
+| 22.02.2022 | 01.03.2022 | Ingress | geändert | 2022-017 |
+| 22.02.2022 | 01.03.2022 | Art. 1, Abs. 1, 1. | geändert | 2022-017 |
+| 22.02.2022 | 01.03.2022 | Art. 3, Abs. 1, a) | geändert | 2022-017 |
 
 [^1]: SR 142.20.
 [^2]: SR 142.209.
 [^3]: sGS 951.1.
 [^4]: Im Amtsblatt veröffentlicht am 7. Januar 2008, ABl 2008, 39 f.; in Vollzug ab 1. Januar 2008.
-[^5]: Art. 8 der eidgV über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer vom 24. Oktober 2007, SR 142.209.
+[^5]: Art. 8 der eidgV über die Gebühren zum Ausländer- und Integrationsgesetz vom 24. Oktober 2007, SR 142.209.
 [^6]: sGS 821.5.
 [^7]: nGS 37–62 (sGS 453.7).
