@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2019-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2f5fdd72-3704-408c-8d97-7e6fc1cb0cf4/html"
+version: "2022-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0b557741-e565-44cc-8e12-79497fb8c4cf/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "portal-html"
 ---
@@ -94,7 +94,7 @@ décrète
 
 <sup>1</sup> Sont de la compétence du président du tribunal d'arrondissement les décisions et mesures prévues ci-après :
 
-- 1. les décisions de protection de la personnalité contre la violence, les menaces et le harcèlement (art. 28b CC[^1] ), sous réserve de la compétence des tribunaux spécialisés ;
+- 1. les décisions de protection de la personnalité contre la violence, les menaces et le harcèlement (art. 28b et 28c CC), sous réserve de la compétence des tribunaux spécialisés ;
 - 2. les décisions relatives au droit de réponse (art. 28l CC) ;
 - 3. les décisions relatives au droit d'accès aux données personnelles (art. 8 ss de la loi sur la protection des données personnelles, LPD[^9] ) ;
 - 4. l'action en fourniture de renseignements lorsqu'une telle obligation est prévue par la loi matérielle (art. 170, al. 2, 275a, 607, al. 3 et 610, al. 2 CC ; art. 16 de la loi sur le partenariat, LPart[^10] ; art. 400, 541 et 600, al. 3 CO[^2] ) ou la jurisprudence (droit au renseignement de l'héritier réservataire évincé) et que la demande de renseignements n'est pas déduite devant une autre autorité judiciaire (art. 158 et 160 ss du Code de procédure civile suisse, ci-après : CPC[^11] ) ;
@@ -589,11 +589,19 @@ décrète
 
 <sup>3</sup> Sous réserve de ce qui précède, le président statue selon les formes de la procédure sommaire de l'article 109 de la présente loi.
 
-###### Art. 51a Dispositif de surveillance électronique[^50]
+###### Art. 51a Dispositif de surveillance électronique en cas de violence, menaces ou harcèlement (art. 28c CC)[^50]
 
-<sup>1</sup> Lorsqu'une expulsion du domicile est prononcée, le président du tribunal d'arrondissement peut, sous réserve du droit fédéral, astreindre l'auteur de violence domestique à une surveillance électronique.
+<sup>1</sup> Lorsqu'une interdiction d'approche ou de périmètre ou une expulsion de domicile est prononcée, le président du tribunal d'arrondissement peut, si la partie demanderesse le requiert, astreindre l'auteur de violence, menace ou harcèlement à une surveillance électronique.
 
-<sup>2</sup> En cas de décision d'interdiction d'approche ou de périmètre, la durée de la surveillance électronique peut être prolongée pour la durée de cette interdiction.
+<sup>2</sup> Le président du tribunal d'arrondissement est le juge de l'exécution.
+
+<sup>3</sup> Si l'auteur refuse de manière injustifiée de porter un dispositif de surveillance, notamment en ne se présentant pas aux convocations de l'autorité chargée de l'exécution, les sanctions prévues à l'article 343, alinéa 1, lettres a à d CPC sont applicables.
+
+<sup>4</sup> Le Service pénitentiaire est chargé de l'exécution de la surveillance électronique. Il peut déléguer cette tâche à une entité publique ou à l'entité chargée de la probation. Un règlement d'application du Conseil d'Etat en définit les modalités.
+
+<sup>5</sup> Les données enregistrées relatives aux personnes concernées ne doivent être utilisées que pour l'exécution de l'interdiction. Elles sont effacées au plus tard douze mois après la fin de la mesure (art. 28c, al. 3 CC).
+
+<sup>6</sup> Les coûts de la mesure peuvent être mis à la charge de la personne concernée (art. 28c, al. 4 CC). Le tribunal cantonal est compétent pour édicter un tarif.
 
 ###### Art. 52 Etat civil[^51]
 
@@ -1458,6 +1466,10 @@ décrète
 
 <sup>2</sup> Les dispositions du code de procédure civile vaudois du 14 décembre 1966 touchant à la protection de l'enfant, à l'interdiction et à la main levée de cette mesure, ainsi qu'à la procédure de privation de liberté à des fins d'assistance (art. 379 à 408, 605 et 617 de ce code), comme toutes autres dispositions utiles de cette loi à l'application des dispositions citées à l'alinéa 1, restent en vigueur jusqu'au même terme.
 
+###### Art. 174a Disposition transitoire de la modification du 14 décembre 2021[^64]
+
+<sup>1</sup> Le dispositif de surveillance électronique (art. 51a) peut s'appliquer rétroactivement aux procédures ouvertes avant l'entrée en vigueur de la présente loi.
+
 ###### Art. 175 Exécution
 
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
@@ -1469,7 +1481,7 @@ décrète
 [^5]: Modification du 11 décembre 2009 - Cédule hypothécaire du registre et autre modifications - FF n°51 p. 7943 ss
 [^6]: Disposition introduite par la révision du Code civil suisse - protection de l'adulte, droit des personnes et droit de la filiation dont l'entrée en vigueur n'a pas encore été fixée
 [^7]: Loi du 27.12.1911 sur la procédure à suivre en matière de garantie dans le commerce de bétail (BLV 916.311)
-[^8]: Historique: Modif. 7 du 14.12.2021 (Modification Al. 1, 1; entrée en vigueur au 01.03.2022; Introduction Art. 51a, Al. 3-6; entrée en vigueur au 01.03.2022; Introduction Art. 174a; entrée en vigueur au 01.03.2022)
+[^8]: Historique: Modif. 7 du 14.12.2021 (Modification Al. 1, 1; entrée en vigueur au 01.03.2022)
 [^9]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 [^10]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
 [^11]: Code de procédure civile suisse du 19.12.2008 (RS 272)
@@ -1511,7 +1523,7 @@ décrète
 [^47]: Historique: Modif. 4 du 26.09.2017 (Modification Al. 1,5; entrée en vigueur au 01.11.2018)
 [^48]: Code pénal suisse du 21.12.1937, RS 311.0
 [^49]: Historique: Modif. 4 du 26.09.2017 (Modification Al. t,1; entrée en vigueur au 01.11.2018)
-[^50]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 51a; entrée en vigueur au 01.11.2018) / Modif. 7 du 14.12.2021 (Modification tArt; entrée en vigueur au 01.03.2022; Modification Al. 1-2; entrée en vigueur au 01.03.2022; Introduction Al. 3-6; entrée en vigueur au 01.03.2022; Introduction Art. 174a; entrée en vigueur au 01.03.2022)
+[^50]: Historique: Modif. 4 du 26.09.2017 (Introduction Art. 51a; entrée en vigueur au 01.11.2018) / Modif. 7 du 14.12.2021 (Modification tArt; entrée en vigueur au 01.03.2022; Modification Al. 1-2; entrée en vigueur au 01.03.2022; Introduction Al. 3-6; entrée en vigueur au 01.03.2022)
 [^51]: Historique: Modif. 8 du 07.11.2023 (Modification Al. 1; entrée en vigueur au 01.02.2024)
 [^52]: Historique: Modif. 2 du 14.06.2011 (Modification Al. 1; entrée en vigueur au 01.08.2011)
 [^53]: Historique: Modif. 2 du 14.06.2011 (Abrogation Art. 54; entrée en vigueur au 01.08.2011)
@@ -1525,12 +1537,13 @@ décrète
 [^61]: Loi du 15.06.1999 sur le registre du commerce (BLV 221.41)
 [^62]: Feuille fédérale n°51 du 22.12.2009 p. 7943 ss
 [^63]: Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
-[^64]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
-[^65]: Loi du 10.12.1956 sur le notariat (RSV 178.11)
-[^66]: Voir la section RSV 922 et 923
-[^67]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^68]: Pas encore adopté par le Conseil d'Etat
-[^69]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
-[^70]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^71]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-[^72]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
+[^64]: Historique: Modif. 7 du 14.12.2021 (Introduction Art. 174a; entrée en vigueur au 01.03.2022)
+[^65]: Loi du 23.05.1972 sur le registre foncier, le cadastre et le système de l'information sur le territoire (BLV 216.61)
+[^66]: Loi du 10.12.1956 sur le notariat (RSV 178.11)
+[^67]: Voir la section RSV 922 et 923
+[^68]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^69]: Pas encore adopté par le Conseil d'Etat
+[^70]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
+[^71]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^72]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^73]: Règlement du 08.01.2001 fixant les émoluments en matière administrative (BLV 172.55.1)
