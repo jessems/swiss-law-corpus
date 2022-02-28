@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2021-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6c5fa4de-be32-4036-90cd-c8a01aec5fcc/html"
+version: "2022-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/574e09ac-b240-43eb-8c49-40b6bc6c6615/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "portal-html"
 ---
@@ -90,6 +90,10 @@ décrète
 <sup>3</sup> Le Conseil d'Etat peut imposer des normes de construction ou de rénovation énergétiquement plus exigeantes à l'égard de bâtiments dont l'Etat est propriétaire ou pour lesquels il participe financièrement à la construction, à la rénovation ou à l'exploitation.
 
 <sup>4</sup> Lors d'une construction ou d'une rénovation importante d'un bâtiment dont l'Etat est propriétaire ou pour lequel il participe financièrement, le Conseil d'Etat propose au Grand Conseil en règle générale de mettre en place des dispositifs de production d'énergie renouvelable, notamment des panneaux photovoltaïques.
+
+<sup>5</sup> Lors d'une construction ou d'une rénovation des toitures et façades d'un bâtiment dont l'Etat est propriétaire ou pour lequel il participe financièrement, le Conseil d'Etat propose au Grand Conseil en règle générale de maximiser le recours à l'énergie solaire, dans le but d'atteindre d'ici 2035 l'autonomie électrique.
+
+<sup>6</sup> Dans le cadre du budget annuel, le Conseil d'Etat présente un rapport sur l'état d'avancement du recours à l'énergie solaire sur les toitures et façades des bâtiments dont l'Etat est propriétaire ou pour lequel il participe financièrement.
 
 ###### Art. 11 Renseignements et confidentialité[^10]
 
