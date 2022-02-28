@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "732.181"
 title: "Verordnung über den Vollzug des Bundesgesetzes über die Nationalstrassen im Kanton Bern vom 8. März 1960"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189543/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20312"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Vollzug des Bundesgesetzes über die Nationalstrassen im
 Kanton Bern vom 8. März 1960
-vom 03.03.1961 (Stand 01.08.2020)
+vom 03.03.1961 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 61 des Bundesgesetzes vom 8. März 1960 über die Nationalstrassen1) (BG),
@@ -113,7 +113,7 @@ Bau- und Verkehrsdirektion die Projektierungszonenpläne bei den zuständigen
 Gemeindeverwaltungen während zehn Tagen öffentlich auflegen, innerhalb
 welcher dort schriftliche und gestempelte Stellungnahmen eingereicht werden
 können. Die Bekanntgabe der Auflage hat im Amtsblatt und im amtlichen Anzeiger stattzufinden unter genauer Bezeichnung der Eingabefrist. Artikel 36 des
-Gesetzes über die Bauvorschriften1) ist sinngemäss anwendbar. *
+Gesetzes über die Bauvorschriften2) ist sinngemäss anwendbar. *
 5
 
 Innert zehn Tagen nach Ablauf der Auflagefrist schickt der Gemeinderat die
@@ -128,7 +128,7 @@ oder tatsächliche Verfügungen über das Grundeigentum werden wie ordentliche B
 7
 
 Zur Sicherung der Linienführung von Nationalstrassen können auch Strassenoder Baulinienpläne nach kantonalem Recht aufgelegt werden (Art. 14 Abs. 2
-BG und Art. 36 Gesetz über die Bauvorschriften 2)).
+BG und Art. 36 Gesetz über die Bauvorschriften3)).
 Art. 7
 Die generellen Projekte
 1
@@ -139,8 +139,8 @@ Die Bau- und Verkehrsdirektion legt die generellen Projekte in den Gemeinden öf
 
 Einwände gegen die Linienführung sind bei der Auflage der generellen
 Projekte einzureichen. *
-1)
 2)
+3)
 
 Aufgehoben, jetzt Baugesetz vom 9. 6. 1985; BSG 721.0
 Aufgehoben, jetzt Baugesetz vom 9. 6. 1985; BSG 721.0
@@ -297,7 +297,7 @@ Art. 13
 Enteignung
 1
 Die zum Bau der Nationalstrassen notwendigen Enteignungen werden unter
-Vorbehalt der nachstehenden Vorschriften nach den Bestimmungen des Bundesgesetzes über die Enteignung1) durchgeführt (Art. 39 Abs. 1 BG).
+Vorbehalt der nachstehenden Vorschriften nach den Bestimmungen des Bundesgesetzes über die Enteignung2) durchgeführt (Art. 39 Abs. 1 BG).
 2
 
 Die Bau- und Verkehrsdirektion erstellt nach Gemeinden getrennte Enteignungspläne und Grunderwerbstabellen und übermittelt sie zusammen mit den
@@ -332,7 +332,7 @@ Sie sorgt für die Wiederherstellung des rechtmässigen Zustandes (Art. 15, 23
 und 44 BG) sowie für den Unterhalt und den Betrieb der Nationalstrassen und
 ihrer technischen Einrichtungen (Art. 6 BG), soweit es sich nicht um Obliegenheiten der Strassenpolizei handelt. *
 
-1)
+2)
 2)
 
 SR 711
@@ -370,15 +370,15 @@ Art. 17
 Verbot verkehrsgefährlicher Anlagen zwischen den Baulinien
 1
 Innerhalb der Baulinien sind Anlagen, wie Bepflanzungen, Einfriedigungen
-und Materialanhäufungen, welche infolge Sichtbehinderung die Verkehrssicherheit gefährden, untersagt und, soweit sie bereits bestehen, auf Verlangen des
-Strasseneigentümers zu beseitigen (Art. 51 Abs. 1 BG).
+und Materialanhäufungen, welche infolge Sichtbehinderung die Verkehrssicherheit gefährden, untersagt und, soweit sie bereits bestehen, auf Verlangen
+des Strasseneigentümers zu beseitigen (Art. 51 Abs. 1 BG).
 Art. 18
 Vorübergehende Schutzeinrichtungen
 1
 Vorübergehende Einrichtungen zum Schutze der Strassen vor nachteiligen
-Einwirkungen der Natur ausserhalb des Strassengebietes werden von der zuständigen Stelle der Bau- und Verkehrsdirektion angebracht, gegebenenfalls im
-Verfahren nach Artikel 66 des kantonalen Strassenbaugesetzes 1) und sind vom
-Grundeigentümer zu dulden (Art. 52 Abs. 1 BG). *
+Einwirkungen der Natur ausserhalb des Strassengebietes werden von der zuständigen Stelle der Bau- und Verkehrsdirektion angebracht, gegebenenfalls
+im Verfahren nach Artikel 66 des kantonalen Strassenbaugesetzes 1) und sind
+vom Grundeigentümer zu dulden (Art. 52 Abs. 1 BG). *
 1)
 
 Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11
@@ -390,8 +390,7 @@ Aufgehoben durch Strassengesetz vom 4. 6. 2008, BSG 732.11
 Art. 19
 Entschädigung
 1
-Ansprüche auf Entschädigung wegen der in den Artikeln 17 und 18 erwähnten
-Eigentumsbeschränkungen sind schriftlich und begründet bei der Bau- und
+Ansprüche auf Entschädigung wegen der in den Artikeln 17 und 18 erwähnten Eigentumsbeschränkungen sind schriftlich und begründet bei der Bau- und
 Verkehrsdirektion, im Falle städtischer Nationalstrassen beim Gemeinderat anzumelden. *
 2
 
@@ -402,10 +401,8 @@ Aussen- und Strassenreklame
 Innerhalb der Baulinien von Nationalstrassen sind Reklamen und Auskündigungen untersagt.
 2
 
-Auf Reklamen und Auskündigungen im Bereiche der Nationalstrassen ausserhalb der Baulinien finden das Bundesgesetz über den Strassenverkehr 1) (Art.
-53 BG) und, vorbehältlich der Ausführungsbestimmungen des Bundesrates, die
-Verordnung vom 30. Juni 1939 betreffend die Aussen- und Strassenreklame im
-Kanton Bern2) Anwendung.
+Auf Reklamen und Auskündigungen im Bereiche der Nationalstrassen ausserhalb der Baulinien finden das Bundesgesetz über den Strassenverkehr 2)
+(Art. 53 BG) und, vorbehältlich der Ausführungsbestimmungen des Bundesrates, die Verordnung vom 30. Juni 1939 betreffend die Aussen- und Strassenreklame im Kanton Bern3) Anwendung.
 3
 
 …*
@@ -423,8 +420,8 @@ Die Koordination der Sicherheitsdienste auf Nationalstrassen obliegt der Sicherh
 
 Im übrigen gelten die allgemeinen Bestimmungen über die einzelnen Sicherheitsdienste.
 
-1)
 2)
+3)
 
 SR 741.01
 Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BSG 725.1
@@ -433,7 +430,7 @@ Aufgehoben per 31. 12. 2009; jetzt Dekret über das Baubewilligungsverfahren, BS
 
 10
 
-6 Schlussbestimmungen1) *
+6 Schlussbestimmungen3) *
 Art. 21
 Vorbehalt des kantonalen Rechtes
 1
@@ -455,7 +452,7 @@ Der Staatsschreiber: Schneider
 
 Vom Bundesrat genehmigt am 8. April 1961
 
-1)
+3)
 
 Entspricht dem bisherigen Titel V.
 
@@ -501,6 +498,10 @@ Beschluss
 24.06.2020
 24.06.2020
 24.06.2020
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 Inkrafttreten
 08.04.1961
@@ -539,6 +540,10 @@ Inkrafttreten
 01.08.2020
 01.08.2020
 01.08.2020
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Element
 Erlass
@@ -577,6 +582,10 @@ Art. 14 Abs. 3
 Art. 18 Abs. 1
 Art. 19 Abs. 1
 Art. 20a Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 4
+Art. 8 Abs. 1
+Art. 8 Abs. 7
 
 Änderung
 Erstfassung
@@ -594,6 +603,10 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -653,6 +666,10 @@ BAG-Fundstelle
 20-065
 20-065
 20-065
+22-010
+22-010
+22-010
+22-010
 
 732.181
 
@@ -665,6 +682,8 @@ Art. 3
 Art. 3 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
+Art. 6 Abs. 4
 Art. 6 Abs. 4
 Art. 6 Abs. 4
 Art. 6 Abs. 5
@@ -672,7 +691,9 @@ Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 8 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 3
+Art. 8 Abs. 7
 Art. 8 Abs. 7
 Art. 8 Abs. 7
 Art. 10 Abs. 1
@@ -703,16 +724,20 @@ Beschluss
 24.06.2020
 25.08.2010
 24.06.2020
+02.02.2022
 25.08.2010
 24.06.2020
+02.02.2022
 24.06.2020
 24.06.2020
 02.12.1992
 02.12.1992
 25.08.2010
+02.02.2022
 24.06.2020
 25.08.2010
 24.06.2020
+02.02.2022
 24.06.2020
 24.06.2020
 24.06.2020
@@ -741,16 +766,20 @@ Inkrafttreten
 01.08.2020
 01.11.2010
 01.08.2020
+01.03.2022
 01.11.2010
 01.08.2020
+01.03.2022
 01.08.2020
 01.08.2020
 31.12.1992
 31.12.1992
 01.11.2010
+01.03.2022
 01.08.2020
 01.11.2010
 01.08.2020
+01.03.2022
 01.08.2020
 01.08.2020
 01.08.2020
@@ -805,6 +834,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -817,16 +850,20 @@ BAG-Fundstelle
 20-065
 10-68
 20-065
+22-010
 10-68
 20-065
+22-010
 20-065
 20-065
 1992 d 440 | f 461
 1992 d 440 | f 461
 10-68
+22-010
 20-065
 10-68
 20-065
+22-010
 20-065
 20-065
 20-065
