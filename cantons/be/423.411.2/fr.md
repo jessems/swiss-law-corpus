@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.2"
 title: "Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im Kulturbereich"
 lang: "fr"
-version: "2021-10-28"
-source: "https://www.lexfind.ch/tolv/210255/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214402/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33095"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de la législation fédérale relative au COVID-19 dans
 le domaine de la culture (Oi COVID-19 culture)
-du 25.11.2020 (état au 28.10.2021)
+du 25.11.2020 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l’article 11, alinéa 3 de la loi fédérale du 25 septembre 2020
@@ -105,8 +105,7 @@ d’un montant supérieur à 50'000 francs et inférieur ou égal à
 500'000 francs.
 4
 La compétence du Conseil du Jura bernois visée à l'article 15, alinéa 1 de la
-loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
-LStP)1) ne s'applique pas aux mesures de la présente ordonnance.
+loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne (loi sur le statut particulier, LStP)1) ne s'applique pas aux mesures de la présente ordonnance. *
 
 1)
 
@@ -228,6 +227,7 @@ Décision
 27.10.2021
 27.10.2021
 27.10.2021
+02.02.2022
 
 Entrée en vigueur
 01.12.2020
@@ -247,6 +247,7 @@ Entrée en vigueur
 28.10.2021
 28.10.2021
 28.10.2021
+01.03.2022
 
 Elément
 
@@ -271,6 +272,7 @@ Art. 3 al. 2, a
 Art. 3 al. 2, b
 Titre T1
 Art. T1-1
+Art. 4 al. 4
 
 première version
 modifié
@@ -289,6 +291,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 20-124
 21-009
@@ -307,6 +310,7 @@ introduit
 21-091
 21-091
 21-091
+22-010
 
 423.411.2
 
@@ -329,6 +333,7 @@ Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 2, a
 Art. 3 al. 2, b
+Art. 4 al. 4
 Art. 4a
 Art. 8 al. 2
 Art. 8 al. 3
@@ -347,6 +352,7 @@ Art. T1-1
 27.10.2021
 27.10.2021
 27.10.2021
+02.02.2022
 03.02.2021
 03.02.2021
 03.02.2021
@@ -366,6 +372,7 @@ Entrée en vigueur
 28.10.2021
 28.10.2021
 28.10.2021
+01.03.2022
 03.02.2021
 03.02.2021
 03.02.2021
@@ -388,6 +395,7 @@ introduit
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 introduit
@@ -406,6 +414,7 @@ introduit
 21-091
 21-091
 21-091
+22-010
 21-009
 21-009
 21-009
