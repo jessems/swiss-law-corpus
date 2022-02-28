@@ -3,22 +3,19 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2021-08-06"
-source: "https://www.lexfind.ch/tolv/207987/it"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214455/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
 
 177.100
-
 Legge
 sull’organizzazione giudiziaria
 (LOG)1
 (del 10 maggio 2006)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
-
 visto il messaggio 5 luglio 2005 n. 5675 del Consiglio di Stato;
 visto il messaggio 23 novembre 2005 n. 5732 del Consiglio di Stato;
 visto il rapporto 29 marzo 2006 no. 5675 R Parz. 1 / 5732 R della Commissione della legislazione;
@@ -28,7 +25,6 @@ TITOLO I
 Disposizioni generali
 Capitolo I
 Campo d’applicazione
-
 Principio
 1La presente legge disciplina l’organizzazione e il funzionamento delle autorità giudiziarie.
 Art. 1
@@ -61,6 +57,7 @@ Partecipazione al concorso
 1Le candidature e la documentazione richieste devono essere presentate dai concorrenti
 Art. 4
 entro il termine previsto dal bando.
+
 Titolo modificato dalla L 16.9.2019; in vigore dal 1.1.2020 - BU 2019, 395.
 Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 333; precedenti modifiche: BU 2007,
 5; BU 2010, 245.
@@ -271,9 +268,9 @@ Art. 2723 1Le autorità giudiziarie procedono alla pubblicazione delle loro sent
 giudicato. La pubblicazione avviene per principio in forma anonimizzata.
 2Il Consiglio di Stato ne stabilisce le modalità.
 Obbligo di denuncia
-Art. 27a24 Ogni magistrato che, nell’esercizio delle sue funzioni, ha notizia di un reato di azione
-pubblica, è tenuto a farne immediato rapporto al Ministero pubblico e a trasmettergli i verbali e gli atti
-relativi.
+Art. 27a24 1Il magistrato è tenuto a denunciare alle autorità di perseguimento penale i crimini e i
+delitti perseguibili d’ufficio che constata o gli sono segnalati nell’esercizio della sua funzione.
+2Sono fatti salvi gli obblighi di denuncia previsti da altre leggi.
 TITOLO II
 Autorità giudiziarie
 Capitolo I
@@ -309,16 +306,15 @@ d) decide sull’istanza di divieto giudiziale secondo gli articoli 258-260 CPC 
 a) le servitù e le iscrizioni di ipoteche legali;27
 b) le controversie in materia di locazione e affitto di abitazioni e di locali commerciali;
 c) le controversie secondo la legge federale del 24 marzo 1995 sulla parità dei sessi.
-
-Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
+22 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
 2010, 245.
 23 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
-24 Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+24 Art. modificato dalla L 13.12.2021; in vigore dal 1.3.2022 - BU 2022, 49; precedente modifica: BU 2010,
+245.
 25 Cpv. modificato dalla L 26.1.2009; in vigore dal 1.1.2009 - BU 2009, 159.
 26 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314; precedente modifica: BU 2010,
 245.
 27 Lett. modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
-22
 
 5
 
