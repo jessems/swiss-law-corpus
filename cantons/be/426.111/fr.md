@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200808/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214414/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de la nature (OPN)
-du 10.11.1993 (état au 01.04.2021)
+du 10.11.1993 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 62 de la loi du 15 septembre 1992 sur la protection de la nature 1) et
@@ -414,19 +414,16 @@ Dispositions de protection
 1
 Il est interdit
 a
-b*
-c
-d*
 
 de capturer, de blesser ou de tuer intentionnellement des animaux protégés;
-d'endommager intentionnellement ou d'emporter leurs œufs, leurs larves,
+b * d'endommager intentionnellement ou d'emporter leurs œufs, leurs larves,
 leurs pupes ainsi que leurs nids;
+c
 de déranger ou d'endommager intentionnellement leurs lieux d'incubation
 ou leurs aires de repos préférées;
-d'emporter, d'expédier, d'offrir, d'exporter, de remettre à des tiers, d'acquérir, de prendre en garde ces animaux, qu'ils soient morts ou vifs, ou de
+d * d'emporter, d'expédier, d'offrir, d'exporter, de remettre à des tiers, d'acquérir, de prendre en garde ces animaux, qu'ils soient morts ou vifs, ou de
 participer à de tels actes; les présentes dispositions sont aussi valables
 pour les œufs, les larves, les pupes et les nids de ces animaux.
-
 Art. 27
 Dérogation
 1
@@ -495,9 +492,7 @@ Art. 30
 Surveillance de la protection de la nature
 1
 La surveillance de la protection de la nature est exercée par
-a*
-
-les surveillants et les surveillantes volontaires de la protection de la nature,
+a * les surveillants et les surveillantes volontaires de la protection de la nature,
 b
 les gardes-faune et
 c
@@ -577,7 +572,7 @@ traitent de questions ayant trait à la biodiversité. *
 1a
 
 La Direction de l’économie, de l’énergie et de l’environnement octroie au
-Conseil du Jura bernois et au Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
+Conseil du Jura bernois et au Conseil des affaires francophones de l'arrondissement de Biel/Bienne le droit de proposer en priorité un candidat ou une candidate. *
 2
 
 La Commission spécialisée de la biodiversité, en sa qualité d’experte, prend
@@ -635,7 +630,7 @@ d’être documentés. La décision définitive quant au traitement de ces objet
 2
 
 Dans le cas de météorites, une indemnité équitable au sens de l’article 724
-du Code civil suisse du 10 décembre 1907 (CC) 1) dépend en particulier de la
+du Code civil suisse du 10 décembre 1907 (CC) 2) dépend en particulier de la
 grandeur de l’objet découvert et peut consister, en cas d’entente, en la remise
 d’une partie de l’objet à la personne qui l’a trouvé.
 Art. 37
@@ -652,7 +647,7 @@ Art. 38
 Abrogation d'un texte législatif
 1
 L'ordonnance du 8 février 1972 sur la protection de la nature est abrogée.
-1)
+2)
 
 RS 210
 
@@ -916,6 +911,7 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+02.02.2022
 
 426.111
 Entrée en vigueur
@@ -939,6 +935,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.03.2022
 
 Elément
 
@@ -966,6 +963,7 @@ Art. 26 al. 1, b
 Art. 26 al. 1, d
 Art. 35 al. 1
 Art. 35 al. 1a
+Art. 35 al. 1a
 
 modifié
 introduit
@@ -980,6 +978,7 @@ introduit
 Contenu modifié
 Contenu modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1008,6 +1007,7 @@ modifié
 21-016
 21-016
 21-016
+22-010
 
 426.111
 
@@ -1251,6 +1251,7 @@ Art. 35 al. 1
 Art. 35 al. 1
 Art. 35 al. 1a
 Art. 35 al. 1a
+Art. 35 al. 1a
 Art. 35 al. 2
 Art. 35 al. 3
 Art. 35 al. 3
@@ -1272,6 +1273,7 @@ Annexe 2
 17.02.2021
 23.05.2018
 17.02.2021
+02.02.2022
 11.11.2015
 06.06.2012
 11.11.2015
@@ -1294,6 +1296,7 @@ Entrée en vigueur
 01.04.2021
 01.07.2018
 01.04.2021
+01.03.2022
 01.01.2016
 01.07.2012
 01.01.2016
@@ -1325,6 +1328,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 Contenu modifié
 Contenu modifié
@@ -1340,6 +1344,7 @@ Contenu modifié
 21-016
 18-043
 21-016
+22-010
 15-97
 12-50
 15-97
