@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/128304/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214410/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)
-vom 26.06.1996 (Stand 01.02.2015)
+vom 26.06.1996 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41 sowie Artikel 50 Buchstaben c und d des Gesetzes vom
@@ -42,9 +42,9 @@ Die Vorschriften der Grossratsgesetzgebung für die Durchführung von Vernehmlas
 Art. 2
 Politische Mitwirkung
 1
-Die Bestimmungen über die politische Mitwirkung des Berner Jura und der
-französischsprachigen Bevölkerung des Amtsbezirks Biel finden in jedem Fall
-Anwendung.
+Die Bestimmungen über die politische Mitwirkung des Berner Juras und der
+französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne finden
+in jedem Fall Anwendung. *
 Art. 3 *
 Begleitende Rechtsetzung
 1
@@ -209,8 +209,7 @@ Art. 12
 Veröffentlichung
 1
 Die Staatskanzlei gibt die Einleitung eines Vernehmlassungsverfahrens durch
-Veröffentlichung im Amtsblatt des Kantons Bern, im Feuille officielle du Jura
-bernois sowie auf dem kantonalen Internetportal bekannt. *
+Veröffentlichung im Amtsblatt sowie auf dem kantonalen Internetportal bekannt. *
 2
 
 a
@@ -224,15 +223,9 @@ die Frist zur Stellungnahme,
 
 152.025
 
-c*
-d*
-
-die für die Bearbeitung und für Rückfragen zuständige Dienststelle,
-die elektronische Fundstelle bzw. Internetadresse der Vernehmlassungsunterlagen,
-einen Hinweis auf die Möglichkeit der Teilnahme (Art. 16 und 17a).
-
-e*
-
+c * die für die Bearbeitung und für Rückfragen zuständige Dienststelle,
+d * die elektronische Fundstelle bzw. Internetadresse der Vernehmlassungsunterlagen,
+e * einen Hinweis auf die Möglichkeit der Teilnahme (Art. 16 und 17a).
 Art. 13 *
 
 …
@@ -267,40 +260,32 @@ Adressatenliste
 1
 Die Staatskanzlei führt eine Liste der Adressaten, die in jedem Vernehmlassungsverfahren anzuhören sind. In diese Liste werden aufgenommen *
 a
-b*
-c
-d*
-e
-f*
-
 die Direktionen und die Staatskanzlei,
-der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
+b * der Dienst für begleitende Rechtsetzung, jurassische Angelegenheiten
 und Zweisprachigkeit der Staatskanzlei,
+c
 die Fachkommission für Gleichstellungsfragen,
-die Justizleitung,
+d * die Justizleitung,
+e
 das Verwaltungsgericht,
-…
+f* …
 
 152.025
 
 6
 
 g
-h
-i
-k
-l
-m*
-n*
-
 die Landeskirchen,
+h
 die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern,
+i
 die Interessenverbände bernischer Gemeinden,
+k
 die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern,
+l
 die Regionalkonferenzen,
-der Bernjurassische Rat,
-der Rat für französischsprachige Angelegenheiten des zweisprachigen
-Amtsbezirks Biel (RFB),
+m * der Bernjurassische Rat,
+n * der Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne,
 o
 der Verein bernischer Regierungsstatthalter,
 p
@@ -318,8 +303,9 @@ Fachgebieten zusätzlich anzuhörenden Behörden und Organisationen ergänzen.
 Art. 17
 Aufnahmegesuche
 1
-Gesuche um Aufnahme in die Adressatenliste für sämtliche Vernehmlassungsverfahren (Art. 16 Abs. 1) sind an die Staatskanzlei zu richten. Über diese Gesuche verfügt die Staatskanzlei. Die Abweisung des Gesuches kann
-nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 1) angefochten werden.
+Gesuche um Aufnahme in die Adressatenliste für sämtliche Vernehmlassungsverfahren (Art. 16 Abs. 1) sind an die Staatskanzlei zu richten. Über die se Gesuche verfügt die Staatskanzlei. Die Abweisung des Gesuches kann
+nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 1)
+angefochten werden.
 2
 
 Gesuche um Aufnahme in die ergänzenden Listen der Direktionen und der
@@ -355,7 +341,7 @@ Art. 19 *
 Abgabe gegen Entgelt
 1
 Gegen Entrichtung einer Gebühr (Art. 25 der Verordnung vom 22. Februar
-1995 über die Gebühren der Kantonsverwaltung, GebV 1)) können die Vernehmlassungsunterlagen bei der zuständigen Dienststelle in Papierform bezogen
+1995 über die Gebühren der Kantonsverwaltung, GebV 2)) können die Vernehmlassungsunterlagen bei der zuständigen Dienststelle in Papierform bezogen
 werden.
 Art. 20 *
 Einsichtnahme
@@ -381,7 +367,7 @@ Grundsatz
 1
 Das Mitberichtsverfahren dient der Meinungsbildung und der Differenzbereinigung auf Stufe Regierungsrat.
 
-1)
+2)
 
 BSG 154.21
 
@@ -398,10 +384,10 @@ zu Erlassen, Grundsatzbeschlüssen des Grossen Rates, Initiativen und
 Berichten des Regierungsrates an den Grossen Rat, bei den Direktionen
 und der Staatskanzlei,
 b
-zu Antworten zu parlamentarischen Vorstössen, gemäss Zuweisung durch
-den Regierungsrat,
+zu Antworten zu parlamentarischen Vorstössen, gemäss Zuweisung
+durch den Regierungsrat,
 c
-in den übrigen Fällen von Artikel 36 OrG 1) und wenn es die besondere Gesetzgebung verlangt, bei den jeweils betroffenen Direktionen oder bei der
+in den übrigen Fällen von Artikel 36 OrG 2) und wenn es die besondere Gesetzgebung verlangt, bei den jeweils betroffenen Direktionen oder bei der
 Staatskanzlei,
 d
 bei Anordnung durch den Regierungsrat gemäss dessen Beschluss,
@@ -437,7 +423,7 @@ Ergebnis
 1
 Der Regierungsrat ist in einem Begleitschreiben zur Traktandierung der Vorlage über das Ergebnis des Mitberichtsverfahrens zu unterrichten. Es sind ihm
 die Änderungen der Vorlage aufgrund des Mitberichtsverfahrens sowie abweichende Meinungen aufzuzeigen.
-1)
+2)
 
 BSG 152.01
 
@@ -730,19 +716,34 @@ BAG-Fundstelle
 152.025
 Beschluss
 26.11.2014
+02.02.2022
+02.02.2022
+02.02.2022
 
 12
 Inkrafttreten
 01.02.2015
+01.03.2022
+01.03.2022
+01.03.2022
 
 Element
 Art. 25a Abs. 1
+Art. 2 Abs. 1
+Art. 12 Abs. 1
+Art. 16 Abs. 1, n
 
 Änderung
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 15-2
+22-010
+22-010
+22-010
 
 13
 
@@ -751,6 +752,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
 Art. 3
 Art. 3a
 Art. 3b
@@ -760,6 +762,7 @@ Art. 6 Abs. 3
 Art. 7 Abs. 2
 Art. 10 Abs. 1
 Art. 11
+Art. 12 Abs. 1
 Art. 12 Abs. 1
 Art. 12 Abs. 2, c
 Art. 12 Abs. 2, d
@@ -777,6 +780,7 @@ Art. 16 Abs. 1, d
 Art. 16 Abs. 1, f
 Art. 16 Abs. 1, m
 Art. 16 Abs. 1, n
+Art. 16 Abs. 1, n
 Art. 16 Abs. 2
 Art. 17a
 Art. 17b
@@ -789,12 +793,10 @@ Art. 25
 Art. 25a
 Art. 25a Abs. 1
 Art. 26
-Art. 26 Abs. 3
-Titel 4a
-Art. 26a
 
 Beschluss
 26.06.1996
+02.02.2022
 19.02.2014
 22.10.2008
 26.11.2014
@@ -805,6 +807,7 @@ Beschluss
 17.05.2006
 02.12.2009
 17.05.2006
+02.02.2022
 17.05.2006
 17.05.2006
 17.05.2006
@@ -821,6 +824,7 @@ Beschluss
 19.02.2014
 19.02.2014
 19.02.2014
+02.02.2022
 17.05.2006
 17.05.2006
 17.05.2006
@@ -833,12 +837,10 @@ Beschluss
 13.03.2013
 26.11.2014
 17.05.2006
-17.05.2006
-17.05.2006
-17.05.2006
 
 Inkrafttreten
 01.08.1996
+01.03.2022
 01.03.2014
 01.01.2009
 01.02.2015
@@ -849,6 +851,7 @@ Inkrafttreten
 01.08.2006
 01.02.2010
 01.08.2006
+01.03.2022
 01.08.2006
 01.08.2006
 01.08.2006
@@ -865,6 +868,7 @@ Inkrafttreten
 01.03.2014
 01.03.2014
 01.03.2014
+01.03.2022
 01.08.2006
 01.08.2006
 01.08.2006
@@ -877,13 +881,11 @@ Inkrafttreten
 01.10.2013
 01.02.2015
 01.08.2006
-01.08.2006
-01.08.2006
-01.08.2006
 
 Änderung
 Erstfassung
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -895,6 +897,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -907,6 +910,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -921,12 +925,10 @@ geändert
 geändert
 geändert
 Titel geändert
-aufgehoben
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 96-49
+22-010
 14-28
 08-119
 15-2
@@ -937,6 +939,7 @@ BAG-Fundstelle
 06-63
 10-1
 06-63
+22-010
 06-63
 06-63
 06-63
@@ -953,6 +956,7 @@ BAG-Fundstelle
 14-28
 14-28
 14-28
+22-010
 06-63
 06-63
 06-63
@@ -965,23 +969,35 @@ BAG-Fundstelle
 13-19
 15-2
 06-63
-06-63
-06-63
-06-63
 
 152.025
 Element
+Art. 26 Abs. 3
+Titel 4a
+Art. 26a
 Titel A1
 
 14
 Beschluss
 17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
 
 Inkrafttreten
+01.08.2006
+01.08.2006
+01.08.2006
 01.08.2006
 
 Änderung
 aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
+06-63
+06-63
+06-63
 06-63
