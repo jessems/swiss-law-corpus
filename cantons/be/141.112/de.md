@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/128964/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/242705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 
 Verordnung
 über die politischen Rechte (PRV)
-vom 04.09.2013 (Stand 01.07.2019)
+vom 04.09.2013 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, Artikel 27 Absatz 5, Artikel 35 Absatz 4, Artikel
-38 Absatz 2, Artikel 47 Absatz 1, Artikel 48 Absatz 5, Artikel 53 Absatz 2, Artikel
-104 Absatz 2 und Artikel 168 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1),
+38 Absatz 2, Artikel 47 Absatz 1, Artikel 48 Absatz 5, Artikel 53 Absatz 2, Artikel 104 Absatz 2 und Artikel 168 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)1),
 auf Antrag der Staatskanzlei,
 beschliesst:
 
@@ -84,13 +83,11 @@ Stimmcouvert ausgestaltet.
 2
 
 Das Antwortcouvert oder der Stimmrechtsausweis enthält die folgenden Angaben:
-a*
+a * eine Anleitung zur brieflichen Stimmabgabe gemäss den Artikeln 4 und 7,
 b
-
-eine Anleitung zur brieflichen Stimmabgabe gemäss den Artikeln 4 und 7,
 den Hinweis, dass die Unterschrift eigenhändig auf den Stimmrechtsausweis gesetzt werden muss,
 c * die Hinweise
-1. * auf Artikel 282 Ziffer 1 des Strafgesetzbuchs (StGB)1), wonach mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft wird, wer unbefugt
+1. * auf Artikel 282 Ziffer 1 des Strafgesetzbuchs (StGB)5), wonach mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft wird, wer unbefugt
 an einer Wahl oder Abstimmung teilnimmt, sowie
 2. * auf Artikel 282bis StGB, wonach mit Busse bestraft wird, wer Wahl- oder
 Stimmzettel planmässig einsammelt, ausfüllt oder ändert oder wer derartige Wahl- oder Stimmzettel verteilt,
@@ -98,7 +95,7 @@ d * soweit die Gemeinde das Porto nicht übernimmt, den Hinweis, dass das
 Antwortcouvert zu frankieren ist,
 e * Angaben zu den Öffnungszeiten des Abstimmungsraums am Wahl- und
 Abstimmungstag,
-1)
+5)
 
 SR 311.0
 
@@ -179,12 +176,10 @@ Art. 9
 Abstimmungen
 1
 Bei Abstimmungen ermitteln die Stimmausschüsse in ihren Stimmkreisen
-a*
+a * die Zahl der gültigen Stimmrechtsausweise,
 b
-c
-
-die Zahl der gültigen Stimmrechtsausweise,
 die Gesamtzahl der eingelangten Stimmzettel,
+c
 die Zahl der ausser Betracht fallenden Stimmzettel (leere und ungültige
 Stimmzettel),
 d
@@ -203,10 +198,8 @@ Art. 10
 Verhältniswahlen
 1
 Bei Verhältniswahlen ermitteln die Stimmausschüsse in ihren Stimmkreisen
-a*
+a * die Zahl der gültigen Stimmrechtsausweise,
 b
-
-die Zahl der gültigen Stimmrechtsausweise,
 die Gesamtzahl der eingelangten Wahlzettel,
 
 5
@@ -243,12 +236,10 @@ Art. 11
 Mehrheitswahlen
 1
 Bei Mehrheitswahlen ermitteln die Stimmausschüsse in ihren Stimmkreisen
-a*
+a * die Zahl der gültigen Stimmrechtsausweise,
 b
-c
-
-die Zahl der gültigen Stimmrechtsausweise,
 die Gesamtzahl der eingelangten Wahlzettel,
+c
 die Zahl der ausser Betracht fallenden Wahlzettel (leere und ungültige
 Wahlzettel),
 d
@@ -281,8 +272,7 @@ Der Stimmausschuss versammelt sich zur Auszählung gemäss den Artikeln 9
 bis 11 unmittelbar nach Schliessung des Abstimmungsraums in einer dazu geeigneten Örtlichkeit des Stimmkreises.
 2
 
-Er führt die Auszählung so rasch wie möglich und ohne Unterbrechung zu
-Ende.
+Er führt die Auszählung so rasch wie möglich und ohne Unterbrechung zu Ende.
 3
 
 Vorbehalten bleiben die Bestimmungen zur vorzeitigen Auszählung.
@@ -433,8 +423,10 @@ weitere Nachzählung gemäss den Artikeln 20 bis 22 ausgeschlossen.
 Art. 24
 Bei Verdacht auf Unregelmässigkeiten
 1
-Ordnet der Regierungsrat eine amtliche Untersuchung gemäss Artikel 159 Absatz 2 PRG wegen möglicher Unregelmässigkeiten oder Mängeln einer Wahl
-oder Abstimmung an, so kann er, im ganzen Kanton oder in einzelnen Stimmkreisen, eine Nachzählung durchführen lassen.
+Ordnet der Regierungsrat eine amtliche Untersuchung gemäss Artikel 159
+Absatz 2 PRG wegen möglicher Unregelmässigkeiten oder Mängeln einer
+Wahl oder Abstimmung an, so kann er, im ganzen Kanton oder in einzelnen
+Stimmkreisen, eine Nachzählung durchführen lassen.
 2
 
 Er entscheidet über den Umfang der Nachzählung und über das Verfahren.
@@ -481,7 +473,7 @@ Mitteilungspflicht in eidgenössischen Wahl- und Abstimmungssachen
 1
 Der Regierungsrat teilt der Bundeskanzlei die provisorischen und die bereinigten Ergebnisse eidgenössischer Wahlen und Abstimmungen gemäss Artikel
 14 und 52 des Bundesgesetzes vom 17. Dezember 1976 über die politischen
-Rechte (BPR)1) mit.
+Rechte (BPR)6) mit.
 
 3 Organisation der Wahlen und Abstimmungen
 3.1 Behörden
@@ -515,7 +507,7 @@ Sie kann mangelhafte Protokolle selbst berichtigen oder diese zur Berichtigung u
 Gestützt auf die Bereinigung und Zusammenstellung der Protokolle erstattet
 sie dem Regierungsrat Bericht über die kantonalen Wahl- und Abstimmungsergebnisse.
 
-1)
+6)
 
 SR 161.1
 
@@ -626,11 +618,10 @@ Pflicht zur Mitwirkung im Stimmausschuss ausnehmen.
 
 2
 
-Das Gesuch um Dispensation ist innert zehn Tagen seit Empfang der Wahlanzeige oder seit dem nachträglichen Eintritt des Dispensationsgrundes schriftlich
-an den Gemeinderat zu richten.
+Das Gesuch um Dispensation ist innert zehn Tagen seit Empfang der Wahlanzeige oder seit dem nachträglichen Eintritt des Dispensationsgrundes schriftlich an den Gemeinderat zu richten.
 3
 
-Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
+Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)7).
 Art. 40
 Instruktion *
 1
@@ -660,7 +651,7 @@ schliessen.
 
 Eine Stimmabgabe nach Schliessung des Abstimmungsraums ist grundsätzlich nicht gestattet. Zur Stimmabgabe nach Schliessung des Abstimmungsraums ist nur zugelassen, wer vor der Schliessung zur Stimmabgabe eingetroffen ist.
 
-1)
+7)
 
 BSG 155.21
 
@@ -693,8 +684,7 @@ die Unterstützung gemäss Artikel 2. *
 Art. 46
 6. Benützung der Urnen vom Vortag
 1
-In Abstimmungsräumen, in denen schon am Vortag die Stimmabgabe möglich
-war, können am Wahl- oder Abstimmungstag dieselben Urnen benützt werden.
+In Abstimmungsräumen, in denen schon am Vortag die Stimmabgabe möglich war, können am Wahl- oder Abstimmungstag dieselben Urnen benützt werden.
 2
 
 In der Zwischenzeit sind die Urnen versiegelt oder plombiert und sicher aufzubewahren. Sie dürfen erst unmittelbar vor Beginn der Abstimmung wieder bereitgestellt werden.
@@ -708,24 +698,23 @@ Stimmrechtsausweis
 1
 Der Stimmrechtsausweis enthält mindestens die folgenden Angaben:
 a
-b
 
 Name, Vorname(n), Geschlecht, Geburtsjahr, Adresse der oder des
 Stimmberechtigten,
-Auskunft darüber, bei welchen Wahlen oder Abstimmungen die oder der
-betreffende Stimmberechtigte teilnehmen darf,
 
 15
 
 141.112
 
-c
+b
 
+Auskunft darüber, bei welchen Wahlen oder Abstimmungen die oder der
+betreffende Stimmberechtigte teilnehmen darf,
+c
 Datum der Wahl oder Abstimmung.
+2
 Die Stimmrechtsausweise der Auslandschweizerinnen und Auslandschweizer
 enthalten keine Angaben zum Geburtsjahr.
-2
-
 3
 
 Stimmberechtigte, die im Stimmregister eingetragen sind und keinen Stimmrechtsausweis erhalten oder diesen verloren haben, können von der stimmregisterführenden Stelle ein Doppel verlangen. Das Begehren muss spätestens
@@ -787,12 +776,13 @@ Gemeinsamer Versand von Werbematerial *
 1
 Der gemeinsame Versand wird für alle Beteiligten zu den gleichen Bedingungen durchgeführt. Die zuständige Regierungsstatthalterin oder der zuständige
 Regierungsstatthalter legt die Bedingungen zur Teilnahme am Versand des
-Werbematerials fest und veröffentlicht sie spätestens fünf Wochen vor dem Termin für die Einreichung der Wahlvorschläge in den kantonalen Amtsblättern.
+Werbematerials fest und veröffentlicht sie spätestens fünf Wochen vor dem
+Termin für die Einreichung der Wahlvorschläge im Amtsblatt. *
 2
 
-Parteien oder Gruppen, die einen Wahlvorschlag eingereicht haben, gelten für
-den gemeinsamen Versand als angemeldet. Falls sie in einem oder mehreren
-Wahlkreisen auf die Teilnahme verzichten möchten, ist eine fristgerechte Abmeldung beim zuständigen Regierungsstatthalteramt erforderlich.
+Parteien oder Gruppen, die einen Wahlvorschlag eingereicht haben, gelten
+für den gemeinsamen Versand als angemeldet. Falls sie in einem oder mehreren Wahlkreisen auf die Teilnahme verzichten möchten, ist eine fristgerechte
+Abmeldung beim zuständigen Regierungsstatthalteramt erforderlich.
 3
 
 Beteiligte werden durch die zuständige Regierungsstatthalterin oder den zuständigen Regierungsstatthalter vom gemeinsamen Versand ausgeschlossen,
@@ -812,8 +802,8 @@ Art. 52 *
 Art. 53
 Auslandschweizerinnen und Auslandschweizer
 1
-Die Gemeinden können den Versand des Werbematerials an Stimmberechtigte mit Wohnsitz im Ausland auf diejenigen Personen beschränken, welche das
-Werbematerial schriftlich angefordert haben.
+Die Gemeinden können den Versand des Werbematerials an Stimmberechtigte mit Wohnsitz im Ausland auf diejenigen Personen beschränken, welche
+das Werbematerial schriftlich angefordert haben.
 2
 
 Gemeinden, welche die Zustellung einschränken wollen, stellen den Auslandschweizerinnen und Auslandschweizern rechtzeitig eine entsprechende Bestellkarte zu.
@@ -920,9 +910,9 @@ Bei am gleichen Tag eingegangenen Wahlvorschlägen entscheidet das Los
 5
 
 Listen von politischen Gruppierungen, die sowohl an der Wahl des Grossen
-Rates als auch an der Wahl des Bernjurassischen Rates teilnehmen, tragen die
-gleiche Ordnungsnummer, wenn sie für die beiden Wahlen die gleiche Bezeichnung tragen. Massgebend ist die Ordnungsnummer bei der Wahl des Grossen
-Rates.
+Rates als auch an der Wahl des Bernjurassischen Rates teilnehmen, tragen
+die gleiche Ordnungsnummer, wenn sie für die beiden Wahlen die gleiche Bezeichnung tragen. Massgebend ist die Ordnungsnummer bei der Wahl des
+Grossen Rates.
 6
 
 Listen, die nur an der Wahl des Bernjurassischen Rates teilnehmen, werden
@@ -1041,9 +1031,9 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 10. Dezember 1980 über das Stimmregister 1):
+Verordnung vom 10. Dezember 1980 über das Stimmregister8):
 Verordnung vom 27. Oktober 2010 über die elektronische Stimmabgabe
-von Auslandschweizerinnen und Auslandschweizern (ESASV)2):
+von Auslandschweizerinnen und Auslandschweizern (ESASV)9):
 
 Art. 73
 Aufhebung eines Erlasses
@@ -1063,10 +1053,9 @@ Die übrigen Artikel treten am 1. Januar 2014 in Kraft.
 T1 Übergangsbestimmung der Änderung vom 24.04.2019 *
 Art. T1-1 *
 1
-Für die Anpassung des Hinweises auf dem Antwortcouvert oder dem Stimmrechtsausweis gemäss Artikel 3 Absatz 2 Buchstabe c wird den Gemeinden
-eine Übergangsfrist bis am 30. Juni 2020 gewährt.
-1)
-2)
+Für die Anpassung des Hinweises auf dem Antwortcouvert oder dem Stimmrechtsausweis gemäss Artikel 3 Absatz 2 Buchstabe c wird den Gemeinden eine Übergangsfrist bis am 30. Juni 2020 gewährt.
+8)
+9)
 
 BSG 141.113
 BSG 141.114
@@ -1311,23 +1300,28 @@ BAG-Fundstelle
 Beschluss
 24.04.2019
 24.04.2019
+02.02.2022
 
 24
 Inkrafttreten
 01.07.2019
 01.07.2019
+01.03.2022
 
 Element
 Titel T1
 Art. T1-1
+Art. 51 Abs. 1
 
 Änderung
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 19-029
 19-029
+22-010
 
 25
 
@@ -1373,10 +1367,10 @@ Art. 48 Abs. 1
 Art. 48 Abs. 3
 Art. 50 Abs. 2
 Art. 51
+Art. 51 Abs. 1
 Art. 52
 Art. 60 Abs. 1
 Art. 60 Abs. 2
-Art. 69a
 
 Beschluss
 04.09.2013
@@ -1417,7 +1411,7 @@ Beschluss
 06.12.2017
 24.04.2019
 24.04.2019
-24.04.2019
+02.02.2022
 24.04.2019
 24.04.2019
 24.04.2019
@@ -1461,7 +1455,7 @@ Inkrafttreten
 01.04.2018
 01.07.2019
 01.07.2019
-01.07.2019
+01.03.2022
 01.07.2019
 01.07.2019
 01.07.2019
@@ -1505,9 +1499,9 @@ geändert
 eingefügt
 geändert
 Titel geändert
+geändert
 aufgehoben
 geändert
-eingefügt
 eingefügt
 
 BAG-Fundstelle
@@ -1549,13 +1543,14 @@ BAG-Fundstelle
 18-007
 19-029
 19-029
-19-029
+22-010
 19-029
 19-029
 19-029
 
 141.112
 Element
+Art. 69a
 Titel T1
 Art. T1-1
 
@@ -1563,15 +1558,19 @@ Art. T1-1
 Beschluss
 24.04.2019
 24.04.2019
+24.04.2019
 
 Inkrafttreten
+01.07.2019
 01.07.2019
 01.07.2019
 
 Änderung
 eingefügt
 eingefügt
+eingefügt
 
 BAG-Fundstelle
+19-029
 19-029
 19-029
