@@ -1,10 +1,10 @@
 ---
 jurisdiction: "AI"
 number: "923.013"
-title: "Standeskommissionsbeschluss über die Fischerei 2021"
+title: "Standeskommissionsbeschluss über die Fischerei"
 lang: "de"
-version: "2021-03-10"
-source: "https://www.lexfind.ch/tolv/200515/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/227137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32237"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Kanton Appenzell Innerrhoden
 923.013
 
 Standeskommissionsbeschluss über die
-Fischerei 2021 *
+Fischerei *
 (StKB Fischerei)
-vom 4. Februar 2020 (Stand 10. März 2021)
+vom 4. Februar 2020 (Stand 1. März 2022)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
 (FischV), *
@@ -27,13 +27,13 @@ Art. 1
 
 Fangzeiten
 
-In Fliessgewässern kann vom 10. April bis am 11. September gefischt werden. *
+In Fliessgewässern kann vom 9. April bis am 10. September gefischt werden. *
 1
 
-In den Bergseen kann vom 10. April bis am 25. September gefischt werden. *
+In den Bergseen kann vom 9. April bis am 24. September gefischt werden. *
 2
 
-Mit Wochen- und Tagespatenten kann vom 1. Mai bis am 11. September
+Mit Wochen- und Tagespatenten kann vom 2. Mai bis am 10. September
 gefischt werden. *
 3
 
@@ -46,7 +46,7 @@ Mindestmasse
 Die Mindestmasse für Fische betragen:
 
 a)
-b)
+b) *
 c)
 d)
 e)
@@ -57,14 +57,14 @@ Sämtisersee
 Seealpsee
 Befischbare Zuflüsse Bergseen
 
+* vgl. Änderungstabelle am Schluss des Erlasses
+
 26cm
-30cm
+28cm
 28cm
 24cm
 24cm
 1
-
-* vgl. Änderungstabelle am Schluss des Erlasses
 
 923.013
 f)
@@ -133,8 +133,8 @@ Als Schongewässer, in denen jeder Fischfang verboten ist, gelten:
 
 a. *
 b.
-c.
-d.
+c. *
+d. *
 e.
 f.
 Art. 7
@@ -142,15 +142,16 @@ Art. 7
 die Schwarz bis zur Bahnbrücke beim Neffenmoos mit sämtlichen
 Nebengewässern;
 der Mühlelibach im Unterrain bis zur Einmündung in die Sitter;
-das Rosenbächli bis zur Einmündung in den Kaubach;
-die Sitter zwischen dem Brauereiwuhr und dem Mettlenwuhr;
+…
+…
 der Schwendebach zwischen dem Wasserfall Chobel und Brücke
 Blüemlisalp (Wasserauen hinter dem Berggasthaus Alpenrose);
 die Zuflüsse zum Sämtisersee.
 Fliegenstrecke
 
-Als Fliegenstrecke gilt der Schwendebach zwischen der Brücke Blüemlisalp (Wasserauen hinter dem Berggasthaus Alpenrose) und der Brücke in
-Schwende (Strasse zur Kirche).
+Als Fliegenstrecke gilt der Schwendebach ab der Brücke Blüemlisalp
+(Wasserauen hinter dem Gasthaus Alpenrose) bis und mit der Sitter bei der
+signalisierten Stelle bei der Abwasserreinigungsanlage Appenzell. *
 1
 
 V. Vollzugsbestimmungen
@@ -231,7 +232,7 @@ Erlasstitel
 
 geändert
 
-2021-5
+2021-6
 
 02.03.2021
 
@@ -241,7 +242,7 @@ Ingress
 
 geändert
 
-2021-5
+2021-6
 
 02.03.2021
 
@@ -251,7 +252,7 @@ Art. 1 Abs. 1
 
 geändert
 
-2021-5
+2021-6
 
 02.03.2021
 
@@ -261,7 +262,7 @@ Art. 1 Abs. 2
 
 geändert
 
-2021-5
+2021-6
 
 02.03.2021
 
@@ -271,7 +272,7 @@ Art. 1 Abs. 3
 
 geändert
 
-2021-5
+2021-6
 
 02.03.2021
 
@@ -281,7 +282,97 @@ Art. 6 Abs. 1, a.
 
 geändert
 
-2021-5
+2021-6
+
+01.03.2022
+
+01.03.2022
+
+Erlasstitel
+
+geändert
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 1 Abs. 1
+
+geändert
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 1 Abs. 2
+
+geändert
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 1 Abs. 3
+
+geändert
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 2 Abs. 1, b)
+
+geändert
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 6 Abs. 1, c.
+
+aufgehoben
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 6 Abs. 1, d.
+
+aufgehoben
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Art. 7 Abs. 1
+
+geändert
+
+2022-12
+
+01.03.2022
+
+01.03.2022
+
+Anhang Anhang
+
+Inhalt geändert
+
+2022-12
 
 5
 
@@ -318,7 +409,17 @@ Erlasstitel
 
 geändert
 
-2021-5
+2021-6
+
+Erlasstitel
+
+01.03.2022
+
+01.03.2022
+
+geändert
+
+2022-12
 
 Ingress
 
@@ -328,7 +429,7 @@ Ingress
 
 geändert
 
-2021-5
+2021-6
 
 Art. 1 Abs. 1
 
@@ -338,7 +439,17 @@ Art. 1 Abs. 1
 
 geändert
 
-2021-5
+2021-6
+
+Art. 1 Abs. 1
+
+01.03.2022
+
+01.03.2022
+
+geändert
+
+2022-12
 
 Art. 1 Abs. 2
 
@@ -348,7 +459,17 @@ Art. 1 Abs. 2
 
 geändert
 
-2021-5
+2021-6
+
+Art. 1 Abs. 2
+
+01.03.2022
+
+01.03.2022
+
+geändert
+
+2022-12
 
 Art. 1 Abs. 3
 
@@ -358,7 +479,27 @@ Art. 1 Abs. 3
 
 geändert
 
-2021-5
+2021-6
+
+Art. 1 Abs. 3
+
+01.03.2022
+
+01.03.2022
+
+geändert
+
+2022-12
+
+Art. 2 Abs. 1, b)
+
+01.03.2022
+
+01.03.2022
+
+geändert
+
+2022-12
 
 Art. 6 Abs. 1, a.
 
@@ -368,7 +509,47 @@ Art. 6 Abs. 1, a.
 
 geändert
 
-2021-5
+2021-6
+
+Art. 6 Abs. 1, c.
+
+01.03.2022
+
+01.03.2022
+
+aufgehoben
+
+2022-12
+
+Art. 6 Abs. 1, d.
+
+01.03.2022
+
+01.03.2022
+
+aufgehoben
+
+2022-12
+
+Art. 7 Abs. 1
+
+01.03.2022
+
+01.03.2022
+
+geändert
+
+2022-12
+
+Anhang Anhang
+
+01.03.2022
+
+01.03.2022
+
+Inhalt geändert
+
+2022-12
 
 6
 
@@ -388,7 +569,7 @@ Sämtisersee
 
 3
 
-Fälensee
+Fählensee
 
 4
 
@@ -404,7 +585,7 @@ Steinegger Wuhr bis Brauereiwuhr
 
 7
 
-Mettlenwuhr bis Lankerbrücke
+Brauereiwuhr bis Lankerbrücke
 
 8
 
