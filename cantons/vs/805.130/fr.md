@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2993/show_as_json"
+version: "2022-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/3036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les organisations de soins à domicile et les infirmières et infirmiers indépendants
 
-du 01.12.2021 (état 01.01.2022)
+du 01.12.2021 (état 01.03.2022)
 
 Le Conseil d’Etat du canton du Valais
 
@@ -56,6 +56,10 @@ arrête:
 | Examens et traitements | 23.10 | 9.90 |
 | Soins de base | 15.00 | 6.40 |
 
+<sup>2</sup> Pour les organisations de soins et d'aide à domicile qui emploient et rémunèrent des membres de la famille (proches aidants), aucune contribution résiduelle des pouvoirs publics n'est accordée pour les prestations effectuées par les membres de la famille. \*
+
+<sup>3</sup> Aucune contribution résiduelle n’est versée par les pouvoirs publics dans le cas particulier où un établissement médico-social (EMS) dispense des prestations dans des appartements à encadrement médico-social situés dans la même infrastructure que celle de l’EMS. \*
+
 ###### Art. 4 Forfait pour le service universel pour les organisations de droit public avec un mandat de prestations cantonal
 
 <sup>1</sup> Pour les organisations avec mandat de prestations du canton, un forfait pour le service universel est attribué à hauteur de 4 francs par heure facturée.
@@ -71,9 +75,13 @@ RCV RO/AGS 2021-165
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 01.12.2021 | 01.01.2022 | Acte législatif | première version | RO/AGS 2021-165 |
+| 18.05.2022 | 01.03.2022 | Art. 3 al. 2 | introduit | RO/AGS 2022-037 |
+| 18.05.2022 | 01.03.2022 | Art. 3 al. 3 | introduit | RO/AGS 2022-037 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 01.12.2021 | 01.01.2022 | première version | RO/AGS 2021-165 |
+| Art. 3 al. 2 | 18.05.2022 | 01.03.2022 | introduit | RO/AGS 2022-037 |
+| Art. 3 al. 3 | 18.05.2022 | 01.03.2022 | introduit | RO/AGS 2022-037 |

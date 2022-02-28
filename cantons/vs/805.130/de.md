@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.130"
 title: "Beschluss betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen"
 lang: "de"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/2993/show_as_json"
+version: "2022-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/3036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen für Krankenpflege zu Hause und die selbstständigen Pflegefachpersonen
 
-vom 01.12.2021 (Stand 01.01.2022)
+vom 01.12.2021 (Stand 01.03.2022)
 
 Der Staatsrat des Kantons Wallis
 
@@ -56,6 +56,10 @@ beschliesst:
 | Untersuchung und Behandlung | 23.10 | 9.90 |
 | Grundpflege | 15.00 | 6.40 |
 
+<sup>2</sup> Für die Organisationen für Krankenpflege zu Hause, die Familienangehörige (pflegende Angehörige) beschäftigen und entlohnen, wird kein Restbeitrag der öffentlichen Hand für die von den Familienangehörigen erbrachten Leistungen gewährt. \*
+
+<sup>3</sup> Kein Restbeitrag der öffentlichen Hand wird in dem besonderen Fall gewährt, dass ein Alters- und Pflegeheim (APH) Leistungen in Wohnungen mit sozialmedizinischer Betreuung erbringt, die sich in derselben Infrastruktur wie das APH befinden. \*
+
 ###### Art. 4 Entschädigung für die Grundversorgung für öffentliche-rechtliche Organisationen mit kantonalem Leistungsauftrag
 
 <sup>1</sup> Für die Organisationen mit einem kantonalen Leistungsauftrag wird eine Entschädigung von 4 Franken für die Grundversorgung pro fakturierter Stunde entrichtet.
@@ -71,9 +75,13 @@ CSW RO/AGS 2021-165
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 01.12.2021 | 01.01.2022 | Erlass | Erstfassung | RO/AGS 2021-165 |
+| 18.05.2022 | 01.03.2022 | Art. 3 Abs. 2 | eingefügt | RO/AGS 2022-037 |
+| 18.05.2022 | 01.03.2022 | Art. 3 Abs. 3 | eingefügt | RO/AGS 2022-037 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 01.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-165 |
+| Art. 3 Abs. 2 | 18.05.2022 | 01.03.2022 | eingefügt | RO/AGS 2022-037 |
+| Art. 3 Abs. 3 | 18.05.2022 | 01.03.2022 | eingefügt | RO/AGS 2022-037 |
