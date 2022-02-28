@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.2"
 title: "Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im Kulturbereich"
 lang: "de"
-version: "2021-10-28"
-source: "https://www.lexfind.ch/tolv/210255/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33095"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsverordnung zur eidgenössischen Covid-19-Gesetzgebung im
 Kulturbereich (EV Covid-19 Kultur)
-vom 25.11.2020 (Stand 28.10.2021)
+vom 25.11.2020 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung von Artikel 11 Absatz 3 des Bundesgesetzes vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates
@@ -95,8 +95,8 @@ c
 für Beiträge über 50'000 bis 500'000 Franken die Bildungs- und Kulturdirektion.
 4
 Die Befugnis des Bernjurassischen Rats nach Artikel 15 Absatz 1 des Gesetzes vom 13. September 2004 über das Sonderstatut des Berner Juras und
-über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
-(Sonderstatutsgesetz, SStG)1) gilt nicht für die Massnahmen nach dieser Verordnung.
+über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne (Sonderstatutsgesetz, SStG)1) gilt nicht für die Massnahmen nach dieser
+Verordnung. *
 Art. 4a *
 Datenbearbeitung
 1
@@ -212,6 +212,7 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
+02.02.2022
 
 Inkrafttreten
 01.12.2020
@@ -231,6 +232,7 @@ Inkrafttreten
 28.10.2021
 28.10.2021
 28.10.2021
+01.03.2022
 
 Element
 Erlass
@@ -250,6 +252,7 @@ Art. 3 Abs. 2, a
 Art. 3 Abs. 2, b
 Titel T1
 Art. T1-1
+Art. 4 Abs. 4
 
 Änderung
 Erstfassung
@@ -269,6 +272,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 20-124
@@ -288,6 +292,7 @@ BAG-Fundstelle
 21-091
 21-091
 21-091
+22-010
 
 423.411.2
 
@@ -307,6 +312,7 @@ Art. 3 Abs. 2
 Art. 3 Abs. 2
 Art. 3 Abs. 2, a
 Art. 3 Abs. 2, b
+Art. 4 Abs. 4
 Art. 4a
 Art. 8 Abs. 2
 Art. 8 Abs. 3
@@ -326,6 +332,7 @@ Beschluss
 27.10.2021
 27.10.2021
 27.10.2021
+02.02.2022
 03.02.2021
 03.02.2021
 03.02.2021
@@ -345,6 +352,7 @@ Inkrafttreten
 28.10.2021
 28.10.2021
 28.10.2021
+01.03.2022
 03.02.2021
 03.02.2021
 03.02.2021
@@ -361,6 +369,7 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -383,6 +392,7 @@ BAG-Fundstelle
 21-091
 21-091
 21-091
+22-010
 21-009
 21-009
 21-009
