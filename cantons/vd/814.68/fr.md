@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "814.68"
 title: "LOI sur l'assainissement des sites pollués"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/209726/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214807/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24003"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.11.2012 (Actuelle)
-Document généré le : 14.10.2021
+Entrée en vigueur dès le 01.03.2022 (Actuelle)
+Document généré le : 15.03.2022
 
 LOI
 sur l'assainissement des sites pollués
@@ -33,7 +33,7 @@ Chapitre I
 Art. 1
 
 Dispositions générales
-Buts
+Buts 4
 
 1 La présente loi règle l'application de l'ordonnance fédérale sur l'assainissement des sites pollués
 
@@ -51,7 +51,17 @@ l'assainissement ne peuvent pas être retrouvées ou sont insolvables (sites orp
 
 Canton ou dont la responsabilité incombe à celui-ci.
 
+5 Elle règle le financement des mesures d'investigation, de surveillance et d'assainissement des buttes
+
+de tir communales.
+
 [B] Ordonnance du 26.08.1998 sur l’assainissement des sites pollués (RS 814.680)
+
+4
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+1
 
 Art. 2
 
@@ -60,8 +70,6 @@ Autorité compétente
 1 Le Département en charge de l'environnement (ci-après : le département)[D] est l'autorité d'application
 
 de l'OSITES.
-
-1
 
 2 Il édicte les directives d'application et assume les tâches assignées aux cantons par l'OSITES et par la
 
@@ -117,6 +125,12 @@ pour dettes et la faillite [E] .
 
 [E] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
+1
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+
+2
+
 Art. 5
 
 Hypothèque légale 2
@@ -125,14 +139,6 @@ Hypothèque légale 2
 
 l'exécution des décisions par substitution, sont garantis par une hypothèque légale privilégiée,
 conformément au code de droit privé judiciaire vaudois [F] .
-
-1
-2
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-2
 
 2 L'hypothèque d'un montant supérieur à Fr. 1'000.- est inscrite au Registre foncier sur réquisition du
 
@@ -181,47 +187,56 @@ Art. 10
 
 Financement
 
-Crédit d'investissement 3
+Crédit d'investissement 3, 4
 
 1 Un crédit d'investissement assure le financement des aides à l'assainissement des anciennes
 
-décharges communales, le financement de l'assainissement des sites pollués orphelins et des sites
-pollués dont la responsabilité incombe à l'Etat, selon les articles 18 à 30.
+décharges communales et des buttes de tir communales, ainsi que le financement de l'assainissement
+des sites pollués orphelins et des sites pollués dont la responsabilité incombe à l'Etat, selon les articles
+18 à 30.
 2 Le crédit d'investissement peut être exploité pour financer des opérations ou des études, destinées
 
 notamment à prévenir, limiter ou supprimer une pollution.
 
-Art. 11
+2
+3
+4
 
-Taxe sur le stockage de déchets et de matériaux de comblement
-
-1 L'Etat perçoit des détenteurs de décharges et de sites de comblement situés dans le Canton une taxe
-
-sur le stockage de déchets et de matériaux de comblement qui se monte à :
+Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
 
 3
 
+Art. 11
+
+Taxe sur le stockage de déchets et de matériaux de comblement 4
+
+1 L'Etat perçoit des détenteurs de décharges, de sites d'extraction en comblement ou de parcelles
+
+faisant l'objet d'un aménagement de parcelles situés dans le canton, une taxe maximale sur le
+stockage de déchets et de matériaux de comblement qui se monte à:
 a.
 
-8 francs par tonne de déchets déposés en décharge bioactive;
+20 francs par tonne de déchets déposés en décharges de type D et E;
 
 b.
 
-8 francs par tonne de déchets déposés en décharge pour résidus stabilisés;
+15 francs par tonne de déchets déposés en décharge de type C;
 
 c.
 
-2 francs par tonne de déchets déposés en décharge pour matériaux inertes;
-
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-
-3
+8 francs par tonne de déchets déposés en décharge de type B;
 
 d.
 
-20 centimes par m³ de matériaux terreux ou pierreux déposés dans tout site de stockage définitif
-d'une capacité de plus de 200 m³ (dépôts d'excavations, gravières en comblement, aménagements
-de parcelles, etc).
+1 franc par m3 de matériaux terreux ou pierreux déposés (matériaux non pollués) en décharge de
+type A et en aménagement de parcelles hors zone à bâtir pour une capacité de plus de 200 m3;
+
+e.
+
+1 franc par m3 de matériaux terreux ou pierreux déposés (matériaux non pollués) dans des sites
+d'extraction en comblement (gravières/carrières) pour une capacité de plus de 200 m3.
 
 2 Le Conseil d'Etat peut indexer les montants des taxes à l'indice suisse du prix à la consommation.
 3 Le produit de la taxe est destiné à financer les charges liées à l'assainissement des sites pollués
@@ -230,11 +245,13 @@ conformément à l'article 10.
 
 Art. 12
 
-Adaptation
+Adaptation 4
 
-1 Le Conseil d'Etat peut, en sus de l'indexation, augmenter ou réduire les montants des taxes définies à
+1 La compétence tarifaire est déléguée au Conseil d'Etat qui fixe les taux des différentes taxes dans le
 
-l'article 11 à concurrence de 20 %.
+respect des valeurs maximales définies à l'art. 11, alinéa 1.
+
+2 Le tarif ainsi fixé par le Conseil d'Etat est publié dans la FAO.
 
 Art. 13
 
@@ -265,6 +282,12 @@ Destination
 
 1 Le produit de la taxe est porté au budget de fonctionnement de l'Etat.
 
+4
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+4
+
 Art. 17
 
 Fin du régime de la taxe
@@ -272,8 +295,6 @@ Fin du régime de la taxe
 1 Le Conseil d'Etat supprime la taxe instituée à l'article 11, lorsque les charges d'amortissement et
 
 d'intérêt des crédits-cadres prévus à l'article 10 seront contrebalancées en capital et intérêts.
-
-4
 
 Chapitre III
 Art. 18
@@ -337,6 +358,12 @@ Obligation de renseigner 3
 conformément à l'article 19 de la loi sur les subventions [G] .
 [G] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
+3
+
+Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+
+5
+
 Art. 19
 
 Taux 3
@@ -344,12 +371,6 @@ Taux 3
 1 Le Canton peut allouer une aide aux communes correspondant à 80 % des coûts imputables aux
 
 mesures prises en considération.
-
-3
-
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-
-5
 
 2 On entend par coûts imputables les coûts d'une exécution économique des mesures.
 
@@ -405,6 +426,12 @@ Evaluation 3
 
 1 Le service évalue la demande d'aide.
 
+3
+
+Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+
+6
+
 Art. 24
 
 Décision d'octroi 3
@@ -417,12 +444,6 @@ peut être renouvelée.
 2 Le service requiert le préavis de la Confédération sur l'octroi d'une indemnité en application de
 
 l'ordonnance relative à la taxe pour l'assainissement des sites contaminés (OTAS) [H] .
-
-3
-
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-
-6
 
 [H] Ordonnance du 05.04.2000 relative à la taxe pour l’assainissement des sites contaminés (RS
 
@@ -461,6 +482,110 @@ d'investissement du département et restent acquis au Canton.
 
 814.681)
 
+Chapitre IIIbis Aide financière à l'assainissement des buttes de tir
+communales 4
+Art. 27a
+
+Principe 4
+
+1 Lorsque l'assainissement d'une butte de tir communale est nécessaire pour la protection des eaux ou
+
+du sol, le service octroie une subvention aux communes et aux groupements de communes, à titre
+d'aide financière, sous forme de prestations pécuniaires, afin de participer au financement des
+opérations liées à l'investigation, à la surveillance et à l'assainissement.
+
+3
+1
+4
+
+Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+7
+
+2 Sont exclus des buttes de tirs les stands de tir à but essentiellement commercial.
+3 Les articles 18a, 18b, 20, alinéa 2 et 22 sont applicables par analogie.
+
+Art. 27b
+
+Modalités de calcul 4
+
+1 Le service alloue une aide aux communes ou aux groupements de communes qui s'élève à:
+
+a.
+
+un forfait de 6'000 francs par cible dans le cas d'installations de tir à 300 mètres;
+
+b.
+
+30% des coûts imputables dans le cas des autres installations de tir.
+
+2 Cette aide s'additionne aux indemnités versées par la Confédération dans le cadre de l'ordonnance
+
+relative à la taxe pour l'assainissement des sites contaminés (OTAS), mais ne peut pas dépasser les
+coûts effectifs d'investigation, de surveillance et d'assainissement.
+
+Art. 27c
+
+Décision d'octroi 4
+
+1 L'aide est octroyée par une décision ou une convention qui en arrête le montant maximum.
+2 La décision ou la convention détermine les activités concernées ainsi que les conditions et les
+
+charges auxquelles la subvention est subordonnée.
+
+Art. 27d
+
+Conditions 4
+
+1 Les conditions suivantes doivent être remplies pour qu'une commune ou un groupement de
+
+communes puisse bénéficier de l'aide du canton:
+
+4
+
+a.
+
+la nécessité d'assainir doit avoir fait l'objet d'une décision préalable d'assainissement de l'autorité
+compétente;
+
+b.
+
+pour les buttes de tir communales situées en zone de protection des eaux souterraines,
+l'assainissement doit être terminé avant le 31 décembre 2025. Pour les autres buttes devant être
+assainies, l'assainissement doit être terminé dans un délai de 5 ans dès réception de la décision
+d'assainissement;
+
+c.
+
+pour les buttes de tir communales situées en zone de protection des eaux souterraines, aucune balle
+ne doit plus avoir été tirée dans le sol après le 31 décembre 2012. Pour les autres buttes, aucune
+balle ne doit plus avoir été tirée dans le sol après le 31 décembre 2020;
+
+d.
+
+une investigation technique et un cahier des charges du projet d'assainissement doivent avoir été
+approuvés par l'autorité compétente avant la réalisation des travaux;
+
+e.
+
+les travaux d'assainissement doivent avoir débuté après le 1er octobre 2009;
+
+f.
+
+sur demande du bénéficiaire, la subvention cantonale peut être versée rétroactivement pour les
+installations ayant été assainies avant 2021 et ayant été au bénéfice d'indemnités OTAS;
+
+g.
+
+l'autorité compétente requiert le préavis de la Confédération sur l'octroi d'une indemnité en
+application de l'ordonnance relative à la taxe pour l'assainissement des sites contaminés (OTAS).
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+8
+
 Chapitre IV
 
 Art. 28
@@ -484,14 +609,6 @@ Anciennes décharges privées
 1 Le Canton assure et finance l'assainissement des anciennes décharges privées dans la mesure où les
 
 responsables ne peuvent être retrouvés ou sont insolvables.
-
-3
-1
-
-Modifié par la loi du 28.08.2012 entrée en vigueur le 01.11.2012
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-
-7
 
 Art. 30
 
@@ -540,4 +657,4 @@ en vigueur.
 
 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
 
-8
+9
