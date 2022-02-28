@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/601"
 title: "Ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées (OCITES)"
 short: "OCITES"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220101-fr-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/601/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2013-601-20220301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la circulation des espèces de faune et de flore protégées
 
 (OCITES)
 
-du 4 septembre 2013 (Etat le 1<sup>er</sup> janvier 2022)
+du 4 septembre 2013 (Etat le 1<sup>er</sup> mars 2022)
 
 Le Conseil fédéral suisse,
 
@@ -57,6 +57,8 @@ Les spécimens des espèces inscrites aux annexes I à III de la CITES[^5] ne pe
 
 <sup>2</sup> L’autorisation ou le certificat doit prouver entièrement l’origine des spécimens couverts inscrits aux annexes I à III CITES. L’original ou une traduction de celui-ci légalisée par une autorité officielle doit être libellé soit dans l’une des langues officielles de la Suisse, soit en anglais ou en espagnol.
 
+<sup>3</sup> Les autorisations et certificats peuvent être présentés sous forme papier ou électronique.[^6]
+
 ###### Art. 4 Personne responsable des documents
 
 Quiconque importe, fait transiter ou exporte des spécimens visés à l’art. 1, al. 1, veille à fournir tous les documents requis.
@@ -65,9 +67,9 @@ Quiconque importe, fait transiter ou exporte des spécimens visés à l’art. 1
 
 <sup>1</sup> Le Département fédéral de l’intérieur (DFI) définit dans une ordonnance les spécimens visés à l’art. 1, al. 1, let. a et b, qui doivent être déclarés au moment de leur importation, de leur transit et de leur exportation. S’il s’agit d’animaux pouvant être chassés au sens de la LChP et destinés au lâcher, seule leur importation doit être déclarée.
 
-<sup>2</sup> Les spécimens doivent être déclarés à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^6] au moyen de la déclaration prescrite par la législation douanière. Si les spécimens sont importés dans une enclave douanière suisse, transitent par une telle enclave ou sont exportés depuis une telle enclave, la déclaration doit être effectuée à l’un des postes de contrôle désignés par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^7].
+<sup>2</sup> Les spécimens doivent être déclarés à l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^7] au moyen de la déclaration prescrite par la législation douanière. Si les spécimens sont importés dans une enclave douanière suisse, transitent par une telle enclave ou sont exportés depuis une telle enclave, la déclaration doit être effectuée à l’un des postes de contrôle désignés par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^8].
 
-<sup>3</sup> Les autorisations requises par la LCITES et la LChP ainsi que les autorisations et certificats visés à l’art. 3 doivent être joints à la déclaration destinée à l’OFDF ou au poste de contrôle désigné par l’OSAV.
+<sup>3</sup> Les autorisations requises par la LCITES et la LChP ainsi que les autorisations et certificats visés à l’art. 3 doivent être joints à la déclaration et présentés à l’OFDF ou au poste de contrôle désigné par l’OSAV. Les autorisations et certificats peuvent être présentés sous forme papier ou électronique.[^9]
 
 ###### Art. 6 Personnes assujetties à l’obligation de déclarer
 
@@ -75,7 +77,7 @@ Quiconque importe, fait transiter ou exporte des spécimens visés à l’art. 1
 
 Sont assujetties à l’obligation de déclarer:
 
-- a. les personnes visées à l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^8];
+- a. les personnes visées à l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^10];
 - b.
   les personnes:
   - 1. qui importent des spécimens dans une enclave douanière suisse;
@@ -94,7 +96,21 @@ Les personnes assujetties à l’obligation de déclarer doivent:
 
 ###### Art. 7 Saisie dans le système d’information des données relatives aux importations
 
-Quiconque importe à titre professionnel des spécimens d’espèces inscrites aux annexes I à III CITES[^9] qui seront réexportés, doit saisir les informations relatives à ces importations dans le système d’information visé à l’art. 21 LCITES et gérer ces informations.
+Quiconque importe à titre professionnel des spécimens d’espèces inscrites aux annexes I à III CITES[^11] qui seront réexportés, doit saisir les informations relatives à ces importations dans le système d’information visé à l’art. 21 LCITES et gérer ces informations.
+
+# Chapitre 2a[^12] Obligations relatives aux propositions à la vente de spécimens d’espèces protégées auprès du public
+
+###### Art. 7a
+
+Quiconque propose publiquement à la vente des spécimens d’espèces protégées doit fournir par écrit les informations suivantes:
+
+- a. les données permettant d’avoir un contact avec la personne qui propose les spécimens à la vente;
+- b. le nom scientifique des spécimens proposés à la vente;
+- c.
+  une mention précisant si le spécimen:
+  - 1. de faune a été prélevé dans la nature ou est issu d’un élevage,
+  - 2. de flore a été prélevé dans la nature ou reproduit artificiellement;
+- d. s’il s’agit de spécimens mentionnés dans l’une des annexes I à III CITES[^13], l’indication de l’annexe concernée.
 
 # Chapitre 3 Autorisations
 
@@ -102,19 +118,19 @@ Quiconque importe à titre professionnel des spécimens d’espèces inscrites a
 
 ###### Art. 8 Conditions générales d’octroi des autorisations
 
-<sup>1</sup> Une autorisation d’importation, de transit ou d’exportation de spécimens d’espèces inscrites aux annexes I à III CITES[^10] n’est délivrée que si les conditions fixées aux art. III à VI CITES sont remplies. Les autorités compétentes sont définies aux art. 40, al. 1, et 42.
+<sup>1</sup> Une autorisation d’importation, de transit ou d’exportation de spécimens d’espèces inscrites aux annexes I à III CITES[^14] n’est délivrée que si les conditions fixées aux art. III à VI CITES sont remplies. Les autorités compétentes sont définies aux art. 40, al. 1, et 42.
 
 <sup>2</sup> Les conditions d’octroi des autorisations applicables aux spécimens d’une espèce animale inscrite à l’annexe I CITES qui sont élevés en captivité à des fins commerciales et aux spécimens d’une espèce végétale inscrite à l’annexe I CITES qui sont reproduits artificiellement à des fins commerciales, sont fixées à l’art. IV CITES et s’appliquent en vertu de l’art. VII, al. 4, CITES.
 
-<sup>3</sup> Les conditions d’octroi des autorisations pour les espèces animales inscrites à l’annexe I CITES dont la survie dépend essentiellement de leur détention en captivité, sont fixées à l’art. III CITES. Ces conditions doivent être remplies même si les animaux sont élevés en captivité. Le DFI définit par voie d’ordonnance les espèces animales concernées.
+<sup>3</sup> ...[^15]
 
 <sup>4</sup> Pour les espèces inscrites aux annexes I à III CITES qui sont particulièrement menacées ou qui font fréquemment l’objet d’un commerce illégal, l’OSAV peut exiger la présentation de documents et d’informations supplémentaires prouvant la légalité de la circulation des spécimens.
 
 ###### Art. 9 Conditions supplémentaires d’octroi des autorisations d’importation
 
-L’autorisation d’importer des spécimens d’espèces inscrites aux annexes I à III CITES[^11] n’est délivrée que si, en plus de celles qui sont fixées à l’art. 8, sont remplies les conditions suivantes:
+L’autorisation d’importer des spécimens d’espèces inscrites aux annexes I à III CITES[^16] n’est délivrée que si, en plus de celles qui sont fixées à l’art. 8, sont remplies les conditions suivantes:
 
-- a. pour pouvoir importer des animaux vivants dont la détention est soumise à autorisation conformément à l’art. 7, al. 3, de la loi du 16 décembre 2005 sur la protection des animaux (LPA)[^12] ou à l’art. 10 LChP: obligation de disposer d’une autorisation de détenir ces animaux;
+- a. pour pouvoir importer des animaux vivants dont la détention est soumise à autorisation conformément à l’art. 7, al. 3, de la loi du 16 décembre 2005 sur la protection des animaux (LPA)[^17] ou à l’art. 10 LChP: obligation de disposer d’une autorisation de détenir ces animaux;
 - b. pour pouvoir importer des animaux vivants d’espèces inscrites dans l’annexe I CITES prélevés dans la nature: les installations d’hébergement de ces animaux chez le destinataire doivent être conformes aux recommandations émises par le comité d’experts (art. 42);
 - c. pour pouvoir importer du caviar: obligation de prouver que son exportation du pays d’origine ne remonte pas à plus de 18 mois.
 
@@ -122,7 +138,7 @@ L’autorisation d’importer des spécimens d’espèces inscrites aux annexes 
 
 <sup>1</sup>
 
-L’autorisation d’exporter des spécimens d’espèces inscrites aux annexes I à III CITES[^13] n’est délivrée que si, en plus des conditions fixées à l’art. 8, la preuve est apportée que:
+L’autorisation d’exporter des spécimens d’espèces inscrites aux annexes I à III CITES[^18] n’est délivrée que si, en plus des conditions fixées à l’art. 8, la preuve est apportée que:
 
 - a. les spécimens ont été acquis légalement;
 - b. les spécimens sont des descendants de spécimens qui circulent ou qui circulaient légalement.
@@ -133,7 +149,7 @@ L’autorisation d’exporter des spécimens d’espèces inscrites aux annexes 
 
 ###### Art. 11 Spécimens pré-convention
 
-<sup>1</sup> L’autorisation d’importer des spécimens d’espèces inscrites aux annexes I à III CITES[^14] qui ont été acquis avant que la CITES ne leur soit applicable (spécimens dits pré-convention), n’est délivrée que sur présentation d’un certificat de l’autorité de gestion de la CITES du pays de provenance attestant qu’il s’agit d’un spécimen pré-convention.
+<sup>1</sup> L’autorisation d’importer des spécimens d’espèces inscrites aux annexes I à III CITES[^19] qui ont été acquis avant que la CITES ne leur soit applicable (spécimens dits pré-convention), n’est délivrée que sur présentation d’un certificat de l’autorité de gestion de la CITES du pays de provenance attestant qu’il s’agit d’un spécimen pré-convention.
 
 <sup>2</sup> L’autorisation de réexporter de tels spécimens n’est délivrée que si le requérant apporte la preuve qu’un certificat de l’autorité de gestion de la CITES du pays de provenance attestant qu’il s’agit d’un spécimen pré-convention a été présenté au moment de l’importation.
 
@@ -156,7 +172,7 @@ L’OSAV délivre l’autorisation d’importation de longue durée si le requé
 
 L’OSAV délivre des certificats permettant plusieurs franchissements de la frontière:
 
-- a. qui attestent que le requérant est le propriétaire des animaux vivants concernés, inscrits aux annexes I à III CITES[^15] (certificat de propriété), si les animaux vivent dans son ménage et sont identifiés individuellement;
+- a. qui attestent que le requérant est le propriétaire des animaux vivants concernés, inscrits aux annexes I à III CITES[^20] (certificat de propriété), si les animaux vivent dans son ménage et sont identifiés individuellement;
 - b.
   pour des animaux vivants inscrits aux annexes I à III CITES appartenant à un cirque, si les animaux sont identifiés individuellement et:
   - 1. s’ils ont été acquis avant que la convention ne leur soit applicable, ou
@@ -180,11 +196,11 @@ L’OSAV délivre des certificats permettant plusieurs franchissements de la fro
 
 ###### Art. 14 Certificats délivrés par des organes de gestion CITES étrangers et pour plusieurs franchissements de la frontière
 
-Les certificats délivrés par un organe de gestion CITES étranger pour plusieurs franchissements de frontière équivalent à des autorisations d’importation, de transit ou d’exportation de spécimens d’espèces inscrites aux annexes I à III CITES[^16].
+Les certificats délivrés par un organe de gestion CITES étranger pour plusieurs franchissements de frontière équivalent à des autorisations d’importation, de transit ou d’exportation de spécimens d’espèces inscrites aux annexes I à III CITES[^21].
 
 ###### Art. 15 Procédure d’autorisation simplifiée pour l’exportation et la réexportation
 
-L’OSAV peut prévoir une procédure d’autorisation simplifiée[^17] pour l’exportation ou la réexportation de spécimens d’espèces inscrites aux annexes I à III CITES:
+L’OSAV peut prévoir une procédure d’autorisation simplifiée[^22] pour l’exportation ou la réexportation de spécimens d’espèces inscrites aux annexes I à III CITES:
 
 - a. si la circulation de ces spécimens n’a pas de conséquences négatives ou n’a que des conséquences négatives négligeables sur la préservation de l’espèce concernée, et
 - b. si le requérant est enregistré à l’OSAV.
@@ -193,7 +209,7 @@ L’OSAV peut prévoir une procédure d’autorisation simplifiée[^17] pour l�
 
 ###### Art. 16
 
-L’autorisation visée à l’art. 7, al. 1, let. b, requise pour pouvoir importer des spécimens vivants d’espèces non domestiquées de mammifères, d’oiseaux, de reptiles et d’amphibiens dont la détention est soumise à autorisation conformément à l’art. 7, al. 3, LPA[^18] ou à l’art. 10 LChP, n’est délivrée que si le requérant dispose d’une autorisation de détenir ces animaux.
+L’autorisation visée à l’art. 7, al. 1, let. b, requise pour pouvoir importer des spécimens vivants d’espèces non domestiquées de mammifères, d’oiseaux, de reptiles et d’amphibiens dont la détention est soumise à autorisation conformément à l’art. 7, al. 3, LPA[^23] ou à l’art. 10 LChP, n’est délivrée que si le requérant dispose d’une autorisation de détenir ces animaux.
 
 ## Section 3 Autorisations d’importation, de transit et d’exportation prescrites par la LChP et la LFSP
 
@@ -205,9 +221,9 @@ Les demandes visant à obtenir une autorisation au sens des art. 9, al. 1, let. 
 
 <sup>1</sup> Les autorisations d’importation, de transit et d’exportation d’animaux indigènes d’espèces protégées par la LChP, de parties de ces animaux ou de produits tirés de ces animaux (art. 9, al. 1, let. a, LChP) ne sont délivrées que si un certificat de l’autorité de la chasse et de la protection de la nature du pays d’origine atteste que les animaux ont été acquis légalement.
 
-<sup>2</sup> Pour pouvoir importer des animaux vivants destinés à l’élevage dont la détention requiert une autorisation visée à l’art. 7, al. 3, LPA[^19] ou à l’art. 10 LChP, le requérant doit disposer, non seulement du certificat visé à l’al. 1, mais aussi d’une autorisation de les détenir.
+<sup>2</sup> Pour pouvoir importer des animaux vivants destinés à l’élevage dont la détention requiert une autorisation visée à l’art. 7, al. 3, LPA[^24] ou à l’art. 10 LChP, le requérant doit disposer, non seulement du certificat visé à l’al. 1, mais aussi d’une autorisation de les détenir.
 
-<sup>3</sup> Pour pouvoir importer des animaux vivants destinés au lâcher, le requérant doit disposer, non seulement du certificat visé à l’al. 1, mais aussi d’une attestation de l’Office fédéral de l’environnement (OFEV) confirmant que sont remplies les conditions applicables au lâcher fixées à l’art. 8, al. 1, de l’ordonnance du 29 février 1988 sur la chasse[^20].
+<sup>3</sup> Pour pouvoir importer des animaux vivants destinés au lâcher, le requérant doit disposer, non seulement du certificat visé à l’al. 1, mais aussi d’une attestation de l’Office fédéral de l’environnement (OFEV) confirmant que sont remplies les conditions applicables au lâcher fixées à l’art. 8, al. 1, de l’ordonnance du 29 février 1988 sur la chasse[^25].
 
 ###### Art. 19 Autorisations d’importer des animaux d’espèces pouvant être chassées au sens de la LChP
 
@@ -221,7 +237,7 @@ En ce qui concerne les animaux indigènes destinés au lâcher et appartenant à
 
 ###### Art. 20 Autorisations d’importer des poissons et écrevisses étrangers au pays, y compris leurs œufs
 
-Les poissons et les écrevisses, y compris leurs œufs, qui sont réputés étrangers au pays conformément à l’art. 6, al. 1, de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[^21] et qui ne bénéficient pas de l’exemption d’autorisation visée à l’art. 8, al. 1, OLFP, peuvent être importés si l’OFEV confirme que les conditions fixées à l’art. 6, al. 2, LFSP sont remplies.
+Les poissons et les écrevisses, y compris leurs œufs, qui sont réputés étrangers au pays conformément à l’art. 6, al. 1, de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)[^26] et qui ne bénéficient pas de l’exemption d’autorisation visée à l’art. 8, al. 1, OLFP, peuvent être importés si l’OFEV confirme que les conditions fixées à l’art. 6, al. 2, LFSP sont remplies.
 
 ## Section 4 Retrait des autorisations et des certificats
 
@@ -247,7 +263,7 @@ L’OSAV peut retirer une autorisation, une autorisation de longue durée ou un 
 
 La dérogation prévue à l’al. 1 n’est pas applicable:
 
-- a. aux spécimens d’espèces inscrites à l’annexe I CITES[^22] s’ils ont été acquis par leur propriétaire hors de son pays de résidence habituelle et s’ils sont importés dans ce pays;
+- a. aux spécimens d’espèces inscrites à l’annexe I CITES[^27] s’ils ont été acquis par leur propriétaire hors de son pays de résidence habituelle et s’ils sont importés dans ce pays;
 - b.
   aux spécimens d’espèces inscrites à l’annexe II CITES:
   - 1. s’ils ont été acquis par leur propriétaire hors de son pays de résidence habituelle,
@@ -257,13 +273,34 @@ La dérogation prévue à l’al. 1 n’est pas applicable:
 
 <sup>5</sup> L’al. 4 n’est pas applicable aux spécimens pré-convention.
 
-<sup>6</sup> Sur recommandation de la conférence des Parties visée à l’art. XI CITES, le DFI peut définir des quantités maximales admises pour certains spécimens non vivants d’espèces inscrites aux annexes I à III CITES qui entrent dans le cadre des exceptions prévues à l’al. 1.
+<sup>6</sup> ...[^28]
+
+###### Art. 22a[^29] Souvenirs
+
+<sup>1</sup>
+
+Ni les autorisations visées à l’art. 7 LCITES, ni les autorisations ou certificats visés à l’art. 3, ni la déclaration visée à l’art. 5 ne sont requis pour importer des souvenirs si ceux-ci remplissent les conditions suivantes:
+
+- a. ils ont été fabriqués à partir de spécimens d’espèces inscrites à l’annexe II ou III CITES[^30];
+- b. ils sont d’origine légale.
+
+<sup>2</sup>
+
+Est réputé «souvenir» tout spécimen non vivant d’une espèce protégée dont la personne qui l’importe remplit les conditions suivantes:
+
+- a. avoir acquis le spécimen pour elle-même ou un tiers à des fins non commerciales;
+- b. avoir acquis le spécimen dans le pays où il a été prélevé dans la nature;
+- c. porter le spécimen sur elle ou l’emporter dans ses bagages dans le trafic voyageurs.
+
+<sup>3</sup> Le DFI détermine, sur recommandation de la Conférence des Parties visée à l’article XI CITES, quels spécimens de quelles espèces doivent être considérés comme des souvenirs et fixe des quantités maximales.
+
+<sup>4</sup> Le devoir de déclaration prescrit par la législation douanière demeure réservé.
 
 ###### Art. 23 Échanges entre institutions scientifiques
 
 <sup>1</sup>
 
-Les autorisations visées à l’art. 7, al. 1, let. a, LCITES, les autorisations et certificats visés à l’art. 3 et les déclarations visées à l’art. 5 ne sont pas requis pour les prêts, donations ou échanges de spécimens d’animaux ou de plantes conservés et de spécimens de plantes vivantes inscrites aux annexes I à III CITES[^23], lorsque ces échanges sont faits à des fins non commerciales entre institutions scientifiques conformément à l’art. VII, al. 6, CITES et pour autant:
+Les autorisations visées à l’art. 7, al. 1, let. a, LCITES, les autorisations et certificats visés à l’art. 3 et les déclarations visées à l’art. 5 ne sont pas requis pour les prêts, donations ou échanges de spécimens d’animaux ou de plantes conservés et de spécimens de plantes vivantes inscrites aux annexes I à III CITES[^31], lorsque ces échanges sont faits à des fins non commerciales entre institutions scientifiques conformément à l’art. VII, al. 6, CITES et pour autant:
 
 - a. que les institutions scientifiques concernées soient agréées par l’OSAV, et
 - b. que les spécimens soient munis d’une étiquette délivrée par l’organe de gestion CITES compétent.
@@ -284,7 +321,7 @@ L’OSAV agrée comme institutions scientifiques:
 
 Pour être agréées, les institutions doivent remplir les conditions suivantes:
 
-- a. elles doivent disposer d’une collection permanente de spécimens d’animaux ou de plantes inscrits aux annexes I à III CITES[^24];
+- a. elles doivent disposer d’une collection permanente de spécimens d’animaux ou de plantes inscrits aux annexes I à III CITES[^32];
 - b. cette collection doit être utilisée principalement à des fins de recherche ou d’enseignement et être publiquement accessible à ces fins;
 - c. la légalité de la circulation des spécimens d’espèces inscrites aux annexes I à III CITES doit être attestée par les étiquettes, les catalogues ou d’autres relevés. Si de tels spécimens sont cédés pour une durée déterminée ou indéterminée, l’institution doit tenir un registre de ces cessions.
 
@@ -300,23 +337,46 @@ Pour être agréées, les institutions doivent remplir les conditions suivantes:
 
 <sup>1</sup> Les institutions scientifiques étrangères enregistrées auprès de l’organe de gestion CITES de leur pays sont réputées agréées.
 
-<sup>2</sup> Les institutions établies dans des États non Parties à la CITES[^25] peuvent être agréées par l’OSAV après consultation du Secrétariat de la convention.
+<sup>2</sup> Les institutions établies dans des États non Parties à la CITES[^33] peuvent être agréées par l’OSAV après consultation du Secrétariat de la convention.
 
 ###### Art. 27 Dérogations au régime d’autorisation pour certaines espèces inscrites aux annexes II et III CITES
 
-Le DFI peut prévoir des dérogations au régime d’autorisation applicable à l’importation et au transit de spécimens d’espèces inscrites aux annexes II et III CITES[^26], si les conditions prévues à l’art. 8, al. 2, LCITES sont remplies.
+Le DFI peut prévoir des dérogations au régime d’autorisation applicable à l’importation et au transit de spécimens d’espèces inscrites aux annexes II et III CITES[^34], si les conditions prévues à l’art. 8, al. 2, LCITES sont remplies.
+
+# Chapitre 4a[^35] Interdictions d’importer
+
+###### Art. 27a
+
+<sup>1</sup>
+
+L’importation de spécimens d’espèces protégées est interdite si les conditions suivantes sont réunies:
+
+- a. le spécimen a été prélevé dans la nature;
+- b.
+  l’espèce concernée:
+  - 1. est considérée comme en danger ou en danger critique d’extinction par l’Union internationale pour la conservation de la nature ou menacée sur la base d’autres preuves scientifiques, et
+  - 2. est menacée par le commerce international;
+- c. la législation du pays de provenance protège le biotope de l’espèce concernée et interdit de prélever des spécimens de cette espèce dans la nature.
+
+<sup>2</sup> L’interdiction d’importer ne frappe pas les spécimens vivants dont l’importation est requise pour des programmes d’élevage enregistrés.
 
 # Chapitre 5 Exécution
 
 ## Section 1 Contrôles et mesures en Suisse
 
-###### Art. 28
+###### Art. 28[^36] Séquestre
 
-<sup>1</sup> Si les organes de contrôle constatent l’absence de documents valables ou que la preuve de la légalité de la circulation des spécimens fait défaut, ils séquestrent les spécimens. Ils peuvent accorder à la personne responsable un délai approprié pour lui permettre de présenter les documents requis ou d’apporter la preuve que la circulation des spécimens est légale.
+Si les organes de contrôle constatent que les documents valables ou la preuve de la légalité de la circulation des spécimens font défaut, ils séquestrent les spécimens. Ils peuvent accorder à la personne responsable un délai approprié pour lui permettre de présenter les documents requis ou d’apporter la preuve que la circulation des spécimens est légale.
 
-<sup>2</sup> Si, au terme du délai qui a été accordé, les documents requis n’ont pas été présentés ou que la preuve de la légalité de la circulation n’ait pas été apportée, l’OSAV confisque les spécimens.
+###### Art. 28a[^37] Confiscation
 
-<sup>3</sup> Si les organes de contrôle constatent que le registre des spécimens fait défaut, ils peuvent ordonner l’établissement d’un registre en bonne et due forme et accorder à cet effet un délai approprié.
+<sup>1</sup> Si les documents requis n’ont pas été présentés ou si la preuve de la légalité de la circulation n’a pas été apportée dans le délai imparti, l’OSAV confisque les spécimens.
+
+<sup>2</sup> Il peut confisquer les spécimens sans séquestre préalable si les conditions de l’art. 16, al. 1<sup>bis</sup>, LCITES sont remplies.
+
+###### Art. 28b[^38] Mesures en cas d’absence de registre des spécimens
+
+Si les organes de contrôle constatent que le registre des spécimens fait défaut, ils peuvent ordonner l’établissement d’un registre en bonne et due forme en fixant un délai approprié.
 
 ## Section 2 Contrôles et mesures lors de l’importation, du transit et de l’exportation
 
@@ -337,15 +397,13 @@ Si l’importation, le transit ou l’exportation sont effectués via une enclav
 - b. prend les mesures visées aux art. 34 à 36, et
 - c. veille à ce que les émoluments soient payés.
 
-###### Art. 30 Contrôle des lots destinés à l’importation
+###### Art. 30[^39] Contrôle des lots destinés à l’importation
 
-<sup>1</sup> Le DFI définit dans une ordonnance, d’une part, les spécimens à déclarer qui doivent faire l’objet d’un contrôle documentaire au moment de leur importation, et d’autre part, en précisant dans quels cas, les spécimens qui doivent en outre faire l’objet d’un contrôle d’identité et d’un contrôle physique.
+<sup>1</sup> Le DFI définit dans une ordonnance pour quels spécimens à déclarer un contrôle documentaire doit être effectué au moment de l’importation et pour quels spécimens et dans quels cas un contrôle d’identité et un contrôle physique sont en outre obligatoires.
 
-<sup>2</sup> Les lots qui ne sont pas contrôlés à l’emplacement officiel doivent être présentés à l’organe de contrôle compétent dans un délai de deux jours ouvrables à compter de leur déclaration, si l’OSAV l’a ordonné. Un lot peut être modifié avant le contrôle uniquement dans la mesure où cette modification est nécessaire pour assurer le bien-être des animaux ou des plantes.
+<sup>2</sup> Les spécimens pour lesquels un contrôle d’identité et un contrôle physique sont prévus doivent être présentés à l’organe de contrôle compétent dans les deux jours ouvrables après la déclaration. Les lots concernés ne peuvent être modifiés avant l’exécution du contrôle que dans la mesure où ces modifications sont nécessaires au bien-être d’animaux vivants ou à la prospérité de plantes vivantes.
 
-<sup>3</sup> L’OSAV peut convenir avec les destinataires agréés visés à l’art. 101 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^27] et avec les entreposeurs visés à l’art. 52, al. 1, LD[^28] des contrôles à effectuer et du lieu où ces contrôles seront effectués. La convention doit définir les modalités qui régissent l’entreposage des spécimens jusqu’au moment du contrôle ainsi que les informations à enregistrer.
-
-<sup>4</sup> En accord avec l’OFDF, l’OSAV peut déléguer aux organes des douanes le contrôle des documents et des lots.
+<sup>3</sup> En accord avec l’OFDF, l’OSAV peut déléguer le contrôle des documents et des lots aux personnes chargées du contrôle des marchandises.
 
 ###### Art. 31 Contrôle des lots en transit
 
@@ -377,9 +435,9 @@ Les lots non réglementaires font l’objet d’une contestation par les organes
 - b. les lots pour lesquels il existe un soupçon fondé qu’ils contiennent des spécimens visés à l’art. 1, al. 1, let a ou b, qui sont illégalement en circulation, ou
 - c. les lots qui n’ont pas été déclarés ou qui n’ont pas été présentés aux organes de contrôle.
 
-###### Art. 35 Refoulement, libération sous réserve
+###### Art. 35[^40] Refoulement et libération sous réserve
 
-Exceptionnellement, les organes de contrôle peuvent ordonner le refoulement du lot ou sa libération sous réserve, si le lot ou les documents qui l’accompagnent ne s’écartent que de manière marginale de leur état réglementaire.
+Les organes de contrôle peuvent ordonner le refoulement du lot ou sa libération sous réserve si le lot ou les documents qui l’accompagnent ne s’écartent que de manière marginale de leur état réglementaire.
 
 ###### Art. 36 Séquestre
 
@@ -388,9 +446,10 @@ Exceptionnellement, les organes de contrôle peuvent ordonner le refoulement du 
 Les organes de contrôle séquestrent les spécimens:
 
 - a. dans les cas visés à l’art. 15, al. 1, let. a à e, LCITES;
-- b. lorsque l’autorisation requise par la LChP fait défaut et qu’un refoulement ne soit pas défendable pour des raisons de protection des animaux, ou si les spécimens n’ont pas été déclarés ou qu’ils n’ont pas été présentés aux organes de contrôle.
+- b.[^41] si l’autorisation requise par la LChP fait défaut, ou
+- c.[^42] si les spécimens n’ont pas été déclarés ou s’ils n’ont pas été présentés aux organes de contrôle.
 
-<sup>2</sup> Ils séquestrent les spécimens inscrits à l’annexe I CITES[^29] et les animaux vivants qui transitent par des aéroports nationaux si ces spécimens ou ces animaux font l’objet d’une contestation.
+<sup>2</sup> Ils séquestrent les spécimens inscrits à l’annexe I CITES[^43] et les animaux vivants qui transitent par des aéroports nationaux si ces spécimens ou ces animaux font l’objet d’une contestation.
 
 <sup>3</sup> Ils peuvent accorder à la personne responsable un délai approprié pour lui permettre de remédier à l’irrégularité qui a entraîné la contestation.
 
@@ -402,7 +461,7 @@ L’OSAV libère le lot séquestré lorsqu’il a été remédié à l’irrégu
 
 L’OSAV confisque les spécimens:
 
-- a. dans les cas visés à l’art. 16, al. 1, LCITES;
+- a.[^44] dans les cas visés à l’art. 16, al. 1 et 1<sup>bis</sup>, LCITES;
 - b. lorsque l’autorisation exigée par la LChP n’a pas été présentée dans le délai prescrit ou que les spécimens n’ont pas été présentés aux organes de contrôle.
 
 ## Section 3 Spécimens séquestrés et spécimens confisqués
@@ -411,6 +470,8 @@ L’OSAV confisque les spécimens:
 
 <sup>1</sup> Les spécimens séquestrés sont entreposés ou hébergés temporairement par les organes de contrôle dans une structure désignée par l’OSAV ou dans un autre lieu approprié.
 
+<sup>1bis</sup> L’OSAV n’est tenu de fournir des informations sur les spécimens séquestrés aux personnes responsables ou à des tiers que si ces informations concernent le bien-être ou la prospérité de spécimens vivants.[^45]
+
 <sup>2</sup> Les spécimens vivants séquestrés qui meurent sont utilisés à l’une des fins prévues dans un tel cas par l’OSAV ou sont détruits, pour autant que leur propriétaire ait rempli une déclaration de renonciation.
 
 <sup>3</sup>
@@ -418,19 +479,19 @@ L’OSAV confisque les spécimens:
 Les spécimens confisqués:
 
 - a. sont renvoyés par l’OSAV dans l’État d’exportation après consultation et aux frais de cet État;
-- b. sont transportés par l’OSAV dans une structure désignée par lui ou dans un autre lieu approprié et compatible avec les buts de la CITES[^30];
+- b. sont transportés par l’OSAV dans une structure désignée par lui ou dans un autre lieu approprié et compatible avec les buts de la CITES[^46];
 - c. sont aliénés, dans la mesure où cela est autorisé par la CITES, ou
 - d. sont détruits, s’il est impossible de les renvoyer dans l’État d’exportation ou de les aliéner et qu’il soit impossible ou peu judicieux de les entreposer ou de les héberger.
 
 <sup>4</sup> Si les spécimens confisqués sont aliénés, le produit sera utilisé pour soutenir des projets de recherche ou des projets de mise en œuvre conformes aux buts de la CITES, si possible dans le pays d’origine des spécimens en question.
 
-<sup>5</sup> Si les spécimens séquestrés ou confisqués doivent être détruits, leur destruction doit respecter les dispositions de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux[^31].
+<sup>5</sup> Si les spécimens séquestrés ou confisqués doivent être détruits, leur destruction doit respecter les dispositions de l’ordonnance du 25 mai 2011 sur l’élimination des sous-produits animaux[^47].
 
 ## Section 4 Organisation de l’exécution
 
 ###### Art. 40 OSAV
 
-<sup>1</sup> L’OSAV est l’organe de gestion au sens de l’art. IX, al. 1, let. a, CITES[^32].
+<sup>1</sup> L’OSAV est l’organe de gestion au sens de l’art. IX, al. 1, let. a, CITES[^48].
 
 <sup>2</sup>
 
@@ -450,7 +511,7 @@ L’OSAV:
 - f. informe le public sur la mise en œuvre de la CITES et favorise par ses informations la prise de conscience des enjeux de la protection des espèces dans les échanges internationaux, et
 - g. peut désigner des experts auxquels les organes de contrôle peuvent faire appel au besoin.
 
-<sup>3</sup> Après avoir consulté l’Office fédéral de l’agriculture, l’OSAV édicte des instructions à l’attention du Service phytosanitaire fédéral visé à l’art. 102 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux[^33].[^34]
+<sup>3</sup> Après avoir consulté l’Office fédéral de l’agriculture, l’OSAV édicte des instructions à l’attention du Service phytosanitaire fédéral visé à l’art. 102 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux[^49].[^50]
 
 ###### Art. 41 Organes de contrôle
 
@@ -463,19 +524,29 @@ Les organes de contrôle sont:
 - c. l’OFDF;
 - d. les services vétérinaires cantonaux, les vétérinaires, les organisations et les personnes de droit public ou de droit privé auxquels le DFI a confié des tâches d’exécution.
 
-<sup>2</sup> L’OFDF peut faire appel aux autres organes de contrôle visés à l’al. 1 pour l’exécution de la présente ordonnance.
+<sup>2</sup> L’OSAV et l’OFDF peuvent faire appel aux autres organes de contrôle pour l’exécution de la présente ordonnance.[^51]
 
-###### Art. 42 Comité d’experts
+###### Art. 42[^52] Comité d’experts
 
 <sup>1</sup> Le comité d’experts visé à l’art. 19 LCITES est la Commission fédérale pour les affaires relatives à la convention sur la conservation des espèces.
 
-<sup>2</sup> La commission comprend neuf membres au maximum; elle se compose d’experts en zoologie, en botanique, en détention des animaux sauvages et en protection des espèces de faune et de flore. Le Conseil fédéral désigne le président.
+<sup>2</sup>
+
+La commission comprend neuf membres au maximum et se compose d’experts dans les domaines suivants:
+
+- a. zoologie et botanique;
+- b. détention des animaux sauvages;
+- c. protection des espèces de faune et de flore;
+- d. droit de l’environnement;
+- e. sciences économiques.
+
+<sup>3</sup> Le Conseil fédéral désigne le président de la commission.
 
 # Chapitre 6 Émoluments et coûts
 
 ###### Art. 43 Émoluments
 
-Les émoluments sont fixés dans l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’OSAV[^35].
+Les émoluments sont fixés dans l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’OSAV[^53].
 
 ###### Art. 44 Coûts liés aux mesures prises suite à une contestation
 
@@ -523,7 +594,7 @@ Les données contenues dans le système d’information sont saisies:
 - a. par l’OSAV;
 - b. par le Service phytosanitaire fédéral;
 - c. par les organisations et les personnes de droit public ou de droit privé auxquelles des tâches d’exécution ont été confiées;
-- d. par les personnes et les entreprises qui importent à titre professionnel des spécimens d’espèces inscrites aux annexes I à III CITES[^36] qui seront réexportés;
+- d. par les personnes et les entreprises qui importent à titre professionnel des spécimens d’espèces inscrites aux annexes I à III CITES[^54] qui seront réexportés;
 - e. par les personnes et les entreprises qui déposent des demandes d’autorisation de réexportation par l’intermédiaire du système d’information.
 
 ###### Art. 49 Données relatives à l’importation et au transit
@@ -548,7 +619,7 @@ Le système d’information contient les données suivantes relatives à l’imp
 
 <sup>3</sup> Les collaborateurs du Service phytosanitaire fédéral chargés de l’exécution de la LCITES ainsi que les organisations et les personnes de droit public ou de droit privé auxquelles des tâches d’exécution de la LCITES ont été confiées peuvent consulter en ligne les données visées à l’al. 1, let. b, dans la mesure où ils en ont besoin pour accomplir leurs tâches. Ils peuvent saisir dans le système d’information les décisions émises dans le cadre du contrôle des lots destinés à l’importation ou au transit et consulter ces décisions en ligne.
 
-<sup>4</sup> Les personnes et les entreprises qui importent à titre professionnel des spécimens inscrits aux annexes I à III CITES[^37] qui seront réexportés peuvent consulter en ligne les données visées à l’al. 1, let. e, qu’elles ont elles-mêmes saisies.
+<sup>4</sup> Les personnes et les entreprises qui importent à titre professionnel des spécimens inscrits aux annexes I à III CITES[^55] qui seront réexportés peuvent consulter en ligne les données visées à l’al. 1, let. e, qu’elles ont elles-mêmes saisies.
 
 ###### Art. 50 Données relatives aux exportations et aux réexportations
 
@@ -606,7 +677,7 @@ L’OSAV veille à ce que les dispositions relatives à la protection des donné
 
 ###### Art. 54 Droits des personnes concernées
 
-<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information, notamment les droits d’accès, de rectification et de suppression, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^38].
+<sup>1</sup> Les droits des personnes dont les données sont traitées dans le système d’information, notamment les droits d’accès, de rectification et de suppression, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^56].
 
 <sup>2</sup> Si la personne concernée veut faire valoir ses droits, elle doit produire une pièce d’identité et adresser une demande écrite à l’OSAV.
 
@@ -616,19 +687,19 @@ La rectification des données erronées incombe à la personne qui les a saisies
 
 ###### Art. 56 Sécurité informatique
 
-Les mesures destinées à garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^39].
+Les mesures destinées à garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^57].
 
 ###### Art. 57 Archivage et suppression des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^40].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^58].
 
 <sup>2</sup> Les données relatives aux autorisations délivrées et aux spécimens confisqués ne sont pas supprimées. Les données relatives aux demandes d’autorisation rejetées et aux décisions administratives sont conservées 30 ans avant d’être supprimées.
 
 # Chapitre 8 Dispositions pénales
 
-###### Art. 58
+###### Art. 58[^59]
 
-Les infractions aux art. 3, al. 1, et 30, al. 2, sont punissables conformément à l’art. 26, al. 5, LCITES.
+Les infractions aux art. 3, al. 1, 7*a* et 30, al. 2, sont punissables conformément à l’art. 26, al. 5, LCITES.
 
 # Chapitre 9 Dispositions finales
 
@@ -648,53 +719,72 @@ Annexe
 
 I
 
-L’ordonnance du 18 avril 2007 sur la conservation des espèces[^41] est abrogée.
+L’ordonnance du 18 avril 2007 sur la conservation des espèces[^60] est abrogée.
 
 II
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^42]
+…[^61]
 
 [^1]: RS 453
 [^2]: RS 922.0
 [^3]: RS 923.0
 [^4]: RS 0.453
 [^5]: RS 0.453
-[^6]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: RS 631.0
-[^9]: RS 0.453
-[^10]: RS 0.453
+[^6]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^7]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^10]: RS 631.0
 [^11]: RS 0.453
-[^12]: RS 455
+[^12]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
 [^13]: RS 0.453
 [^14]: RS 0.453
-[^15]: RS 0.453
+[^15]: Abrogé par le ch. I de l’O du 26 janv. 2022, avec effet au 1er mars 2022 (RO 2022 129).
 [^16]: RS 0.453
-[^17]: RS 0.453
-[^18]: RS 455
-[^19]: RS 455
-[^20]: RS 922.01
-[^21]: RS 923.01
+[^17]: RS 455
+[^18]: RS 0.453
+[^19]: RS 0.453
+[^20]: RS 0.453
+[^21]: RS 0.453
 [^22]: RS 0.453
-[^23]: RS 0.453
-[^24]: RS 0.453
-[^25]: RS 0.453
-[^26]: RS 0.453
-[^27]: RS 631.01
-[^28]: RS 631.0
-[^29]: RS 0.453
+[^23]: RS 455
+[^24]: RS 455
+[^25]: RS 922.01
+[^26]: RS 923.01
+[^27]: RS 0.453
+[^28]: Abrogé par le ch. I de l’O du 26 janv. 2022, avec effet au 1er mars 2022 (RO 2022 129).
+[^29]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
 [^30]: RS 0.453
-[^31]: RS 916.441.22
+[^31]: RS 0.453
 [^32]: RS 0.453
-[^33]: RS 916.20
-[^34]: Nouvelle teneur selon l’annexe 8 ch. 1 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
-[^35]: RS 916.472
-[^36]: RS 0.453
-[^37]: RS 0.453
-[^38]: RS 235.1
-[^39]: RS 172.010.58
-[^40]: RS 152.1
-[^41]: [RO 2007 2661, 2008 4619, 2011 553]
-[^42]: Les mod. peuvent être consultées au RO 2013 3111.
+[^33]: RS 0.453
+[^34]: RS 0.453
+[^35]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^37]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^38]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^42]: Introduite par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^43]: RS 0.453
+[^44]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^45]: Introduit par le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^46]: RS 0.453
+[^47]: RS 916.441.22
+[^48]: RS 0.453
+[^49]: RS 916.20
+[^50]: Nouvelle teneur selon l’annexe 8 ch. 1 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^53]: RS 916.472
+[^54]: RS 0.453
+[^55]: RS 0.453
+[^56]: RS 235.1
+[^57]: RS 172.010.58
+[^58]: RS 152.1
+[^59]: Nouvelle teneur selon le ch. I de l’O du 26 janv. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 129).
+[^60]: [RO 2007 2661, 2008 4619, 2011 553]
+[^61]: Les mod. peuvent être consultées au RO 2013 3111.
