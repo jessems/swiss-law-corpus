@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.2"
 title: "Geschäftsordnung der Regierung"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.2/versions/3102/show_as_json"
+version: "2022-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.2/versions/3328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14185"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung der Regierung
 
 (GeschO)
 
-vom 05.05.1997 (Stand 01.02.2021)
+vom 05.05.1997 (Stand 01.03.2022)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -46,6 +46,8 @@ als Verordnung:[^2]
 - d)\* bedeutende Themen im Zusammenhang mit Organisationen mit kantonaler Beteiligung.
 
 <sup>2</sup> Über Orientierungen erfolgt keine Beschlussfassung.\*
+
+<sup>3</sup> Die Staatskanzlei dokumentiert die Orientierungen schriftlich und bewahrt sie während zehn Jahren auf.\*
 
 ###### Art. 3 b) Offenlegung von Interessenbindungen
 
@@ -195,7 +197,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Staatskanzlei erstellt schriftliche Aufzeichnungen über die Beschlussfassung der Regierung. Die Aufzeichnungen dienen insbesondere der mit den Beratungen übereinstimmenden Ausfertigung der Beschlüsse.
 
-<sup>2</sup> Die Aufzeichnungen werden längstens sechs Monate aufbewahrt.
+<sup>2</sup> Die Aufzeichnungen werden während zehn Jahren aufbewahrt.\*
 
 ## (2.3.) 3. Nachbereitung
 
@@ -300,6 +302,7 @@ nGS 32–38
 | Art. 2, Abs. 1, c) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 2, Abs. 1, d) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 2, Abs. 2 | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 2, Abs. 3 | eingefügt | 2022-011 | 25.01.2022 | 01.03.2022 |
 | Art. 5, Abs. 3 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 5, Abs. 3, a) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 5, Abs. 3, b) | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
@@ -308,6 +311,7 @@ nGS 32–38
 | Art. 12, Abs. 1, a) | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 12, Abs. 3 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 20a | eingefügt | 2014-052 | 01.07.2014 | 01.10.2014 |
+| Art. 20a, Abs. 2 | geändert | 2022-011 | 25.01.2022 | 01.03.2022 |
 | Art. 21, Abs. 1 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 21, Abs. 2 | geändert | 2014-052 | 01.07.2014 | 01.10.2014 |
 | Art. 21, Abs. 3 | aufgehoben | 2014-052 | 01.07.2014 | 01.10.2014 |
@@ -347,6 +351,8 @@ nGS 32–38
 | 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 1, b) | geändert | 2021-003 |
 | 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 1, c) | geändert | 2021-003 |
 | 12.01.2021 | 01.02.2021 | Art. 27a, Abs. 2 | eingefügt | 2021-003 |
+| 25.01.2022 | 01.03.2022 | Art. 2, Abs. 3 | eingefügt | 2022-011 |
+| 25.01.2022 | 01.03.2022 | Art. 20a, Abs. 2 | geändert | 2022-011 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt GeschO. In Vollzug ab 1. Juli 1997.
