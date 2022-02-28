@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.10"
 title: "Energieförderverordnung"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/188799/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2341"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 490.10
 
 Energieförderverordnung * (EnFV BL)
-Vom 15. Dezember 2009 (Stand 1. Mai 2020)
+Vom 15. Dezember 2009 (Stand 1. März 2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -357,6 +357,16 @@ Inhalt geändert
 
 GS 2020.061
 
+25.01.2022
+
+01.03.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.019
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
@@ -556,21 +566,37 @@ Inhalt geändert
 
 GS 2020.061
 
+Anhang 1
+
+25.01.2022
+
+01.03.2022
+
+Inhalt geändert
+
+GS 2022.019
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1293
 
+1
+
+SGS 490.10 – Anhang 1
+
 Anhang 1
-Beitragssätze Fördergegenstände ab 1. Mai 2020
+Beitragssätze Fördergegenstände ab 1. Januar 2022
 Gebäudehülle
 
 Holzenergie
 
-Wärmedämmung Gebäudehülle1)
+Wärmedämmung Gebäudehülle
  Dachfläche ≤300 m2: CHF 70/m2
- Dachfläche >300 m2: CHF 70/m2
-bis 300 m2 + CHF 40/m2 über
-300 m2
+ Dachfläche >300 m2:
+CHF 70/m2
+bis 300 m2
+CHF 40/m2
++ über 300 m2
  Fassade, Wand und Boden
 gegen Erdreich
 CHF 80/m2
@@ -581,17 +607,10 @@ pauschal CHF 3'000
  Erstinstallation Wärmeverteilsystem
 pauschal CHF 2'000
 
-Bonus Gebäudehülleneffizienz2)
+Bonus Gebäudehülleneffizienz
  Gebäudehülleneff.
 CHF 20/m2
-
-Automatische Holzfeuerung > 70 kWFL ≤ 250 kWFL
- Ersatz Öl-, Gas-, Elektroheizung4)5)
-CHF 300 pro kW
- Erstinstallation Wärmeverteilsystem
-CHF 4'000 + CHF 100 pro kW
-
-Gesamtsanierung3)
+Gesamtsanierung
  Minergie-Zertifikat
  EFH
 CHF 120/m2
@@ -606,94 +625,90 @@ CHF 110/m2
  Nicht-Wohnbau CHF 85/m2
  Zusatz Eco
 CHF 10/m2
-1)Der Förderbeitrag muss mindestens CHF 500 betragen.
-2)Erhöhung des Beitrags Dach und
-Fassade, sofern 90 % dieser Fläche gleichzeitig erneuert wird.
-3)Beitrag pro Quadratmeter Energiebezugsfläche (EBF).
 
 Automatische Holzfeuerung ≤ 70 kWFL
- Ersatz Öl-, Gas-, Elektroheizung4)5)
- Erstinstallation Wärmeverteilsystem
-
-Automatische Holzfeuerung > 250 kWFL
- Ersatz Öl-, Gas-, Elektroheizung4)5)
+ Ersatz Öl-, Gas-, Elektroheizung
  Erstinstallation Wärmeverteilsystem
 
 CHF 6'000 + CHF 100 pro kW
 CHF 4'000 + CHF 100 pro kW
 
-fallweise Beurteilung
-fallweise Beurteilung
-
-Anschluss an ein Wärmenetz (Erneuerbar/Abwärme)
- Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW 4) CHF 7'000 + CHF 100 pro kW
- Ersatz Öl-, Gas-, Elektroheizung > 250 kW 4)
-fallweise Beurteilung
+Automatische Holzfeuerung > 70 kWFL ≤ 250 kWFL
+ Ersatz Öl-, Gas-, Elektroheizung
+CHF 300 pro kW
  Erstinstallation Wärmeverteilsystem
 CHF 4'000 + CHF 100 pro kW
 
-Beratung
-
 Wärmepumpe
-
-GEAK Plus
- Ein-/Zweifamilienhaus
-pauschal
-CHF 1‘000
- Mehrfamilienhaus
-pauschal
-CHF 1'500
- Andere Objekte
-fallweise Beurteilung
-
-Sole/Wasser und Wasser/Wasser4)
+Sole/Wasser und Wasser/Wasser
  Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW CHF 10'000 + CHF 200 pro kW
  Erstinstallation Wärmeverteilsystem
 CHF 4'000 + CHF 100 pro kW
- Ersatz Öl-, Gas-, Elektroheizung > 250 kW
-fallweise Beurteilung
- Erstinstallation Wärmeverteilsystem
-fallweise Beurteilung
-
-Impulsberatung erneuerb. heizen
- Pro Beratung für EFH und MFH
-bis 6 Wohnungen
-pauschal CHF 350
- Beratung für andere Objekte gemäss Bedingungen AUE
-
-Luft/Wasser4)
+Luft/Wasser
  Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW CHF 7'000 + CHF 100 pro kW
  Erstinstallation Wärmeverteilsystem
 CHF 4'000 + CHF 100 pro kW
- Ersatz Öl-, Gas-, Elektroheizung > 250 kW
-fallweise Beurteilung
- Erstinstallation Wärmeverteilsystem
-fallweise Beurteilung
+Wärmepumpen-System-Modul (WPSM)
 
 Neubau/Ersatzneubau
 
-Thermische Solaranlage ≥ 2 kW6)
+ Zertifizierungskosten einer geförderten Anlage
 
-Minergie-P / Minergie-A (mit Primäranforderung Minergie-P)
+ Minergie-P / Minergie-A
  EFH
 CHF 100/m2
  MFH
 CHF 70/m2
- Nicht Wohnen
-CHF 50/m2
+ Nicht Wohnen CHF 50/m2
  Zusatz Eco
 CHF 5/m2
 
- Installation auf bestehendes Haus
+Anschluss an ein Wärmenetz (Erneuerbar/Abwärme)
 
-CHF 3'000 + CHF 600/kW
+Thermische Solaranlage
 
-4) Maximal anrechenbare Leistung von 50 W
+Neubau/Erweiterung grosse Wärmeerzeugungsanlage mit
+Wärmenetz
 
-th pro Quadratmeter Energiebezugsfläche.
-5) Beim gleichzeitigen Einbau einer Rauchgaswärmerückgewinnung wird der
-Beitrag fallweise erhöht.
-6) Minimal notwendige zugebaute Leistung.
+ Anlage auf bestehendem Haus
+CHF 3'000 + CHF 600 pro kW
 
-Projekte mit einem Beitrag über CHF 100‘000 werden fallweise beurteilt.
-Nicht standardisierte Fördergegenstände gemäss diesem Anhang werden fallweise beurteilt.
+ Fallweise Beurteilung
+
+CHF 380.- + MWST
+
+ Ersatz Öl-, Gas-, Elektroheizung ≤ 250 kW CHF 7'000 + CHF 100 pro kW
+ Erstinstallation Wärmeverteilsystem
+CHF 4'000 + CHF 100 pro kW
+
+Beratung
+GEAK Plus
+ Ein-/Zweifamilienhaus
+ Mehrfamilienhaus
+ Andere Objekte
+
+pauschal CHF 1‘000
+pauschal CHF 1'500
+fallweise Beurteilung
+
+Impulsberatung erneuerbar heizen
+ EFH (bis 6 Wohnungen)
+pauschal CHF 350
+ MFH (ab 6 Wohnungen)
+pauschal CHF 1’250
+
+Machbarkeitsstudien und Kommunikationsaktivitäten von Gemeinden
+Machbarkeitsstudien für Wärmenetze
+
+ maximal 50 % der Kosten
+
+Folgende Projekte werden fallweise beurteilt:
+ Förderbeitrag über CHF 100‘000
+ Gebäudetechnik-Anlagen > 250 kW Leistung
+
+Kommunikationsmassnahmen zur Verminderung von
+CO2-Emissionen bei Gebäuden
+ Messen/Ausstellungen
+ maximal 50 % der Kosten für Standzubehör, Standmiete und eingekauftes Personal
+ Veranstaltungen
+ Maximal 50 % der Kosten für Raummiete, Verpflegung und eingekauftes Personal
