@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.81"
 title: "Ordonnance concernant l'orientation scolaire et professionnelle et la psychologie scolaire"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/50641/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9570"
 format: "pdf"
 ---
@@ -281,56 +281,43 @@ avec d'autres partenaires.
 SECTION 4 : Commission d'orientation scolaire et professionnelle
 Mission
 
-Art. 23 1 La commission d'orientation scolaire et professionnelle est un
-organe consultatif du Centre.
-2 Elle favorise la concertation entre services de l'Etat et avec les milieux
+Art. 236) 1 La commission d'orientation scolaire et professionnelle a pour
+tâches :
+a) de veiller à la cohérence des mesures d'orientation destinées aux élèves
+de l'école secondaire dans le cadre de la transition de la scolarité
+obligatoire vers une formation générale ou une formation professionnelle
+initiale;
+b) d'accompagner et de superviser la mise en œuvre des mesures
+d'orientation;
+c) de chercher à développer et actualiser les mesures d'orientation.
 
-professionnels, économiques, éducatifs
-l'orientation des jeunes et des adultes.
-
-et
-
-sociaux
-
-concernés
-
-par
-
-3 Elle cherche à développer et à actualiser les prestations de l'orientation et
-
-établit des propositions à l'intention du Centre et du Département.
 Composition
 
-Art. 24 1 La commission d'orientation scolaire et professionnelle est
-composée du chef du Centre et de treize membres nommés par le
-Gouvernement, répartis de la manière suivante :
- quatre membres des organisations du monde du travail, dont deux issus
-des milieux patronaux et deux des milieux syndicaux;
- un membre de la Fédération jurassienne des parents d'élèves;
- un représentant du Syndicat des enseignants jurassiens;
- un représentant d'un service public ou privé de l'action sociale;
- deux personnes suivant une formation de niveau secondaire II;
- un représentant du Service de l'enseignement de la préscolarité et de la
-scolarité obligatoire;
- un représentant du Service de la formation des niveaux secondaire II et
-tertiaire;
- un représentant du Service des arts et métiers et du travail;
- un représentant du Bureau de l'égalité entre femmes et hommes.
-2 Elle est présidée par le chef du Centre.
+Art. 246) 1 La commission d'orientation scolaire et professionnelle est
+composée de treize membres nommés par le Gouvernement, répartis de la
+manière suivante :
+ deux membres du Centre;
+ deux membres du Service de l'enseignement;
+ quatre membres du Service de la formation postobligatoire, dont deux
+issus des directions des divisions;
+ la personne déléguée à l'égalité;
+ un membre du groupement interprofessionnel ju/be;
+ deux directeurs d'école secondaire;
+ le coordinateur de l'enseignement de la branche EGS.
+2 Elle est présidée conjointement par un des représentants du Centre et un
 
+des représentants du Service de l'enseignement.
 Période de
 fonction
 
-Art. 25 1 La personne suivant une formation professionnelle initiale et
-l'étudiant sont nommés pour une période de deux ans, les autres membres
-pour une période de cinq ans.5)
+Art. 256) 1 Les membres de la commission d'orientation scolaire et
+professionnelle sont nommés pour la législature.
+2 Ils sont rééligibles.
 
 6
 
 410.81
-2 Les membres de la commission d'orientation scolaire et professionnelle
 
-sont rééligibles.
 Secrétariat
 
 Art. 26 Le Centre assume le secrétariat de la commission d'orientation
@@ -379,11 +366,15 @@ Le chancelier : Sigismond Jacquod
 4)
 5)
 
+6)
+
 RS 412.10
 RS 412.101
 RSJU 410.11
 RSJU 410.111
 Nouvelle teneur selon le ch. VI de l'ordonnance du 29 mai 2012 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er juillet 2012
+Nouvelle teneur selon le ch. I de l'ordonnance du 25 janvier 2022, en vigueur depuis le
+1er mars 2022
 
 8
