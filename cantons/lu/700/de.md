@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/184776/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/237076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ Nr. 700
 Einführungsgesetz
 zum Bundesgesetz über den Umweltschutz
 (EGUSG)
-vom 30. März 1998 (Stand 1. Februar 2018)
+vom 30. März 1998 (Stand 1. März 2022)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz
 (Umweltschutzgesetz) vom 7. Oktober 19831,
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Juni 1997 2,
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Juni 19972,
 beschliesst:
 
 1 Allgemeine Zuständigkeitsordnung
@@ -207,8 +207,7 @@ sorgt für die Weiterbildung der Kontrollpersonen,
 c.
 überwacht die Kontrolltätigkeit in den Gemeinden,
 d.
-führt und veröffentlicht ein Verzeichnis mit den im Kanton zur Feuerungskontrolle
-berechtigten Firmen und Personen.
+führt und veröffentlicht ein Verzeichnis mit den im Kanton zur Feuerungskontrolle berechtigten Firmen und Personen.
 
 § 12
 1
@@ -255,8 +254,8 @@ im Massnahmenplan festgelegten Emissionsfrachten liegen, zur Reduktion des Schad
 
 Emissionsverbund
 Hat die zuständige kantonale Behörde die Emissionsbegrenzungen verschärft, können
-die Inhaberinnen oder Inhaber von Emissionsquellen, die von der Verschärfung betroffen
-sind, mit Zustimmung der zuständigen kantonalen Behörde einen Emissionsverbund bilden.
+die Inhaberinnen oder Inhaber von Emissionsquellen, die von der Verschärfung betroffen sind, mit Zustimmung der zuständigen kantonalen Behörde einen Emissionsverbund
+bilden.
 1
 
 2
@@ -286,7 +285,7 @@ mehr gegeben sind.
 § 16
 
 Aufgaben der Gemeinden
-Die Gemeinden ergreifen die notwendigen Massnahmen gegen schädlichen oder lästigen Lärm, soweit dieser nicht von Anlagen im Sinn des Umweltschutzgesetzes 3 ausgeht.
+Die Gemeinden ergreifen die notwendigen Massnahmen gegen schädlichen oder lästigen Lärm, soweit dieser nicht von Anlagen im Sinn des Umweltschutzgesetzes3 ausgeht.
 1
 
 2
@@ -361,6 +360,7 @@ Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davo
 Die Erarbeitung und Bewilligung der Projekte zur Sanierung von Strassen oder
 Strassenabschnitten richtet sich nach der für den Strassenbau und -unterhalt geltenden
 Zuständigkeitsordnung.
+
 4
 
 SRL Nr. 755
@@ -419,6 +419,7 @@ zuzuführen.
 
 Kann die Inhaberin oder der Inhaber von Abfällen nicht ermittelt werden oder ist sie
 oder er zahlungsunfähig, tragen die Gemeinden die Entsorgungskosten.
+
 5
 
 SRL Nr. 755
@@ -444,7 +445,7 @@ Massnahmen im Bereich der Sonderabfälle.
 Projektbewilligung für Deponien und Abfallanlagen
 Projekte von Deponien und Anlagen zur thermischen Behandlung von Abfällen bedürfen einer Bewilligung des Regierungsrates. Mit dieser Bewilligung werden zugleich alle
 erforderlichen Bewilligungen kantonaler Behörden, wie des Raumplanungs-, des Forst-,
-des Verkehrs-, des Wasser-, des Strassen- und des Gewässerschutzrechts, sowie das Enteignungsrecht nach dem kantonalen Enteignungsgesetz vom 29. Juni 1970 6 erteilt.
+des Verkehrs-, des Wasser-, des Strassen- und des Gewässerschutzrechts, sowie das Enteignungsrecht nach dem kantonalen Enteignungsgesetz vom 29. Juni 19706 erteilt.
 1
 
 2
@@ -457,8 +458,8 @@ Erfordern andere Abfallanlagen eine Projektbewilligung, wird diese durch die Gem
 
 § 26
 
-Baubewilligung für Deponien und Anlagen zur thermischen Behandlung
-von Abfällen
+Baubewilligung für Deponien und Anlagen zur thermischen Behandlung von
+Abfällen
 1
 Für die Erteilung von Baubewilligungen für Deponien und Anlagen zur thermischen
 Behandlung von Abfällen sind die Gemeinden zuständig.
@@ -553,7 +554,8 @@ Nr. 700
 § 32a *
 
 Ausfallkosten
-Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
+Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie
+zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
 1
 
 2
@@ -561,7 +563,7 @@ Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind si
 Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als
 Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe
 richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe
-wird auf fünf Jahre befristet.
+wird bis Ende Dezember 2026 befristet. *
 3
 
 Der Regierungsrat regelt das Nähere in der Verordnung.
@@ -680,7 +682,8 @@ Der Regierungsrat regelt den Vollzug bundesrechtlich festgelegter Lenkungsabgabe
 § 41
 
 Vollzugsinstrumente
-Im Vollzug können die Behörden mittels Verfügung, Vertrag, Branchenabkommen, Anerkennung einer Zertifizierung und ähnlicher Instrumente handeln.
+Im Vollzug können die Behörden mittels Verfügung, Vertrag, Branchenabkommen,
+Anerkennung einer Zertifizierung und ähnlicher Instrumente handeln.
 1
 
 § 42
@@ -692,8 +695,8 @@ und kommunalen Behörden zur Bearbeitung von Gesuchen, Anfragen und Eingaben sow
 
 2
 
-Er regelt in der Verordnung die Sanktionen für den Fall, dass die Bearbeitungszeit nicht
-eingehalten wird. Mögliche Sanktionen sind insbesondere:
+Er regelt in der Verordnung die Sanktionen für den Fall, dass die Bearbeitungszeit
+nicht eingehalten wird. Mögliche Sanktionen sind insbesondere:
 a.
 organisatorische Massnahmen,
 b.
@@ -737,10 +740,9 @@ besondere Dienstleistungen nach dem Umweltrecht. Die Ansätze sind in einer Geb�
 § 44a *
 
 Abgabe für Deponien und Materialentnahmestellen
-Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material.
-Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten die
-Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem Kanton
-eine Abgabe von maximal 50 Rappen pro Tonne Material.
+Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material. Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten
+die Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem
+Kanton eine Abgabe von maximal 50 Rappen pro Tonne Material.
 1
 
 2
@@ -767,8 +769,7 @@ Auflagen kann die Bewilligungsbehörde eine angemessene Kaution (z.B. Abschluss 
 9
 
 SRL Nr. 735
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch
 «Kantonsgericht» ersetzt.
 SR 210
 
@@ -800,7 +801,8 @@ Versuch und Gehilfenschaft sind strafbar.
 
 3
 
-Bei Widerhandlungen, die im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen werden, sind die handelnden Organe oder Gesellschafterinnen und Gesellschafter zu bestrafen.
+Bei Widerhandlungen, die im Geschäftsbetrieb einer juristischen Person oder einer
+Personengesellschaft begangen werden, sind die handelnden Organe oder Gesellschafterinnen und Gesellschafter zu bestrafen.
 4
 
 Vorbehalten bleiben die Strafbestimmungen des Bundes.
@@ -815,7 +817,7 @@ auch die Ermessenskontrolle zu.
 
 2
 
-Bei allen anderen Entscheiden richtet sich das Beschwerdeverfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 11.
+Bei allen anderen Entscheiden richtet sich das Beschwerdeverfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege11.
 
 11 Schlussbestimmungen
 § 49
@@ -851,7 +853,7 @@ Der Regierungsrat bestimmt das Inkrafttreten13.
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum 14.
+Das Gesetz unterliegt dem fakultativen Referendum14.
 
 12
 13
@@ -881,6 +883,7 @@ Erlass
 § 27 Abs. 2
 § 32 Abs. 1, b.
 § 32a
+§ 32a Abs. 2
 § 36 Abs. 2
 § 37 Abs. 1
 § 37 Abs. 1, a.
@@ -909,6 +912,7 @@ Beschlussdatum
 30.10.2017
 12.12.2016
 12.12.2016
+06.12.2021
 30.10.2017
 30.10.2017
 30.10.2017
@@ -937,6 +941,7 @@ Inkrafttreten
 01.02.2018
 01.03.2017
 01.03.2017
+01.03.2022
 01.02.2018
 01.02.2018
 01.02.2018
@@ -967,6 +972,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -993,6 +999,7 @@ G 2018-005
 G 2018-005
 G 2017-018
 G 2017-018
+G 2022-011
 G 2018-005
 G 2018-005
 G 2018-005
@@ -1040,6 +1047,7 @@ Beschlussdatum
 30.10.2017
 30.10.2017
 30.10.2017
+06.12.2021
 
 Inkrafttreten
 01.01.1999
@@ -1068,6 +1076,7 @@ Inkrafttreten
 01.02.2018
 01.02.2018
 01.02.2018
+01.03.2022
 
 Element
 Erlass
@@ -1096,6 +1105,7 @@ Erlass
 § 38 Abs. 1
 § 39 Abs. 1
 § 39 Abs. 3
+§ 32a Abs. 2
 
 Änderung
 Erstfassung
@@ -1120,6 +1130,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1152,3 +1163,4 @@ G 2018-005
 G 2018-005
 G 2018-005
 G 2018-005
+G 2022-011
