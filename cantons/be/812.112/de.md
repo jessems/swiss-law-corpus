@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211470/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 812.112
 
 Spitalversorgungsverordnung (SpVV)
-vom 23.10.2013 (Stand 01.01.2022)
+vom 23.10.2013 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4, Artikel 5, Artikel 39 Absatz 2, Artikel 51a Absatz 4, Artikel
@@ -30,11 +30,11 @@ beschliesst:
 Art. 1
 Wahl
 1
-Der Regierungsrat wählt auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion die Präsidentinnen oder Präsidenten der Kommissionen. Die Direktorin oder der Direktor der Gesundheits-, Sozial- und Integrationsdirektion
-wählt die weiteren Mitglieder. *
+Der Regierungsrat wählt auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion die Präsidentinnen und Präsidenten der Kommissionen. Die Direktorin oder der Direktor der Gesundheits-, Sozial- und Integrationsdirektion wählt
+die weiteren Mitglieder. *
 1a
 
-Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel werden vorgängig zu den Mitgliedern
+Der Bernjurassische Rat und der Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne werden vorgängig zu den Mitgliedern
 aus dem Berner Jura oder aus dem Verwaltungskreis Biel/Bienne konsultiert. *
 2
 
@@ -2318,6 +2318,8 @@ Beschluss
 17.11.2021
 17.11.2021
 17.11.2021
+02.02.2022
+02.02.2022
 
 812.112
 Inkrafttreten
@@ -2337,6 +2339,8 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2022
+01.03.2022
 
 Element
 Art. 35 Abs. 3
@@ -2355,6 +2359,8 @@ Anhang 3
 Anhang 4
 Anhang 5
 Anhang 6
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
 
 Änderung
 geändert
@@ -2373,6 +2379,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 21-107
@@ -2391,6 +2399,8 @@ BAG-Fundstelle
 21-107
 21-107
 21-107
+22-010
+22-010
 
 812.112
 
@@ -2401,6 +2411,8 @@ Element
 Erlass
 Ingress
 Art. 1 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 1a
 Art. 1 Abs. 1a
 Art. 2 Abs. 1
 Art. 3 Abs. 2
@@ -2438,14 +2450,14 @@ Art. 15a
 Art. 15a
 Art. 15a Abs. 1
 Art. 15a Abs. 1, a
-Art. 15a Abs. 1, a
-Art. 15a Abs. 1, b
 
 Beschluss
 23.10.2013
 17.11.2021
 18.11.2020
+02.02.2022
 23.05.2018
+02.02.2022
 30.06.2021
 18.11.2020
 18.11.2020
@@ -2481,15 +2493,15 @@ Beschluss
 16.09.2015
 18.11.2020
 18.11.2020
-18.11.2020
-30.06.2021
 18.11.2020
 
 Inkrafttreten
 01.01.2014
 01.01.2022
 01.01.2021
+01.03.2022
 01.07.2018
+01.03.2022
 01.08.2021
 01.01.2021
 01.01.2021
@@ -2525,15 +2537,15 @@ Inkrafttreten
 01.12.2015
 01.01.2021
 01.01.2021
-01.01.2021
-01.08.2021
 01.01.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 Titel geändert
@@ -2568,8 +2580,6 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
-geändert
-eingefügt
 geändert
 eingefügt
 
@@ -2577,7 +2587,9 @@ BAG-Fundstelle
 13-91
 21-107
 20-126
+22-010
 18-043
+22-010
 21-057
 20-126
 20-126
@@ -2613,12 +2625,12 @@ BAG-Fundstelle
 15-69
 20-126
 20-126
-20-126
-21-057
 20-126
 
 31
 Element
+Art. 15a Abs. 1, a
+Art. 15a Abs. 1, b
 Art. 15a Abs. 1, b
 Art. 15a Abs. 2
 Art. 15a Abs. 2, a
@@ -2662,11 +2674,11 @@ Art. 18a Abs. 1, a
 Art. 18a Abs. 1, b
 Art. 18a Abs. 1, c
 Art. 18a Abs. 2
-Art. 18a Abs. 3
-Art. 18a Abs. 4
 
 812.112
 Beschluss
+30.06.2021
+18.11.2020
 30.06.2021
 18.11.2020
 18.11.2020
@@ -2710,10 +2722,10 @@ Beschluss
 17.11.2021
 17.11.2021
 17.11.2021
-17.11.2021
-18.11.2020
 
 Inkrafttreten
+01.08.2021
+01.01.2021
 01.08.2021
 01.01.2021
 01.01.2021
@@ -2757,11 +2769,11 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2021
 
 Änderung
 geändert
+eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -2804,10 +2816,10 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-geändert
 
 BAG-Fundstelle
+21-057
+20-126
 21-057
 20-126
 20-126
@@ -2851,11 +2863,11 @@ BAG-Fundstelle
 21-107
 21-107
 21-107
-21-107
-20-126
 
 812.112
 Element
+Art. 18a Abs. 3
+Art. 18a Abs. 4
 Art. 18a Abs. 4
 Art. 18a Abs. 5
 Art. 18a Abs. 5
@@ -2899,11 +2911,11 @@ Art. 20e
 Art. 20f
 Art. 20f
 Art. 20g
-Art. 20g
-Titel 3.6.3
 
 32
 Beschluss
+17.11.2021
+18.11.2020
 17.11.2021
 30.06.2021
 17.11.2021
@@ -2947,10 +2959,10 @@ Beschluss
 09.11.2016
 17.11.2021
 09.11.2016
-17.11.2021
-09.11.2016
 
 Inkrafttreten
+01.01.2022
+01.01.2021
 01.01.2022
 01.08.2021
 01.01.2022
@@ -2994,13 +3006,13 @@ Inkrafttreten
 01.01.2017
 01.01.2022
 01.01.2017
-01.01.2022
-01.01.2017
 
 Änderung
 aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
 Titel geändert
 Titel geändert
 geändert
@@ -3032,8 +3044,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -3045,6 +3055,8 @@ aufgehoben
 eingefügt
 
 BAG-Fundstelle
+21-107
+20-126
 21-107
 21-057
 21-107
@@ -3088,11 +3100,11 @@ BAG-Fundstelle
 16-077
 21-107
 16-077
-21-107
-16-077
 
 33
 Element
+Art. 20g
+Titel 3.6.3
 Titel 3.6.3
 Art. 20h
 Art. 20h
@@ -3136,11 +3148,11 @@ Art. 32 Abs. 1
 Art. 33 Abs. 3
 Art. 34 Abs. 2
 Art. 35 Abs. 3
-Art. 36 Abs. 1
-Art. 39
 
 812.112
 Beschluss
+17.11.2021
+09.11.2016
 17.11.2021
 09.11.2016
 17.11.2021
@@ -3184,10 +3196,10 @@ Beschluss
 17.11.2021
 17.11.2021
 17.11.2021
-30.06.2021
-17.11.2021
 
 Inkrafttreten
+01.01.2022
+01.01.2017
 01.01.2022
 01.01.2017
 01.01.2022
@@ -3231,13 +3243,13 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.08.2021
-01.01.2022
 
 Änderung
 aufgehoben
 eingefügt
 aufgehoben
+eingefügt
+aufgehoben
 geändert
 eingefügt
 Titel geändert
@@ -3278,10 +3290,10 @@ geändert
 geändert
 geändert
 geändert
-geändert
-Titel geändert
 
 BAG-Fundstelle
+21-107
+16-077
 21-107
 16-077
 21-107
@@ -3325,14 +3337,14 @@ BAG-Fundstelle
 21-107
 21-107
 21-107
-21-057
-21-107
 
 812.112
 
 34
 
 Element
+Art. 36 Abs. 1
+Art. 39
 Art. 39 Abs. 1
 Art. 39 Abs. 1
 Art. 39 Abs. 1
@@ -3375,6 +3387,8 @@ Anhang 1
 Anhang 2
 
 Beschluss
+30.06.2021
+17.11.2021
 18.11.2020
 30.06.2021
 17.11.2021
@@ -3417,6 +3431,8 @@ Beschluss
 16.09.2015
 
 Inkrafttreten
+01.08.2021
+01.01.2022
 01.01.2021
 01.08.2021
 01.01.2022
@@ -3460,17 +3476,16 @@ Inkrafttreten
 
 Anhang 2
 Anhang 2
-Anhang 3
 
 09.11.2016
 17.11.2021
-16.09.2015
 
 01.01.2017
 01.01.2022
-01.12.2015
 
 Änderung
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -3514,10 +3529,10 @@ Name und Inhalt
 geändert
 Inhalt geändert
 aufgehoben
-Name und Inhalt
-geändert
 
 BAG-Fundstelle
+21-057
+21-107
 20-126
 21-057
 21-107
@@ -3560,7 +3575,6 @@ BAG-Fundstelle
 15-69
 16-077
 21-107
-15-69
 
 35
 
@@ -3568,15 +3582,21 @@ BAG-Fundstelle
 
 Element
 Anhang 3
+
+Beschluss
+16.09.2015
+
+Inkrafttreten
+01.12.2015
+
+Anhang 3
 Anhang 3
 Anhang 4
 
-Beschluss
 09.11.2016
 17.11.2021
 16.09.2015
 
-Inkrafttreten
 01.01.2017
 01.01.2022
 01.12.2015
@@ -3621,6 +3641,8 @@ Anhang 6
 01.01.2022
 
 Änderung
+Name und Inhalt
+geändert
 Inhalt geändert
 aufgehoben
 Name und Inhalt
@@ -3639,6 +3661,7 @@ Inhalt geändert
 aufgehoben
 
 BAG-Fundstelle
+15-69
 16-077
 21-107
 15-69
