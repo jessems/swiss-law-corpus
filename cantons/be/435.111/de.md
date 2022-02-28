@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211444/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV)
-vom 09.11.2005 (Stand 01.01.2022)
+vom 09.11.2005 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 des Gesetzes vom 14. Juni 2005 über die Berufsbildung,
@@ -80,8 +80,8 @@ Den Organisationen der Arbeitswelt steht für ihre Vertreterinnen und Vertreter
 ein Vorschlagsrecht zu. Die Vertreterinnen und Vertreter des Berner Juras oder
 der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne
 werden auf gemeinsamen Vorschlag des Bernjurassischen Rats und des Rats
-für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
-Biel ernannt. *
+für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne
+ernannt. *
 3
 
 Im Berufsbildungsrat sind die Geschlechter ausgewogen vertreten.
@@ -617,7 +617,8 @@ Arbeitswelt und die Standortgemeinden haben ein Vorschlagsrecht. *
 2a
 
 Der Bernjurassische Rat hat das Recht, vorgängig ein Mitglied vorzuschlagen, wenn es sich um eine bernjurassische Schule handelt; dasselbe gilt für
-den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel, wenn es sich um eine Bieler Schule mit französischsprachigen Bildungsangeboten handelt. *
+den Rat für französischsprachige Angelegenheiten des Verwaltungskreises
+Biel/Bienne, wenn es sich um eine Bieler Schule mit französischsprachigen Bildungsangeboten handelt. *
 3
 
 Der Schulrat konstituiert sich selbst. Er bestimmt das Präsidium und das Vizepräsidium. *
@@ -1115,7 +1116,7 @@ Kantonale Berufsmaturitätskommission (KBMK)
 1
 Die kantonale Berufsmaturitätskommission besteht aus dreizehn Mitgliedern.
 Die Bildungs- und Kulturdirektion ernennt sie auf Vorschlag der betroffenen Organisationen und bestimmt die Präsidentin oder den Präsidenten. Die Vertreterinnen und Vertreter des Berner Juras und der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne werden auf gemeinsamen Vorschlag
-des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel ernannt. *
+des Bernjurassischen Rats und des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne ernannt. *
 2
 
 Die KBMK setzt sich wie folgt zusammen:
@@ -1621,7 +1622,7 @@ Weiterbildung zusammen.
 
 Bei der Zusammensetzung ist auf eine angemessene Vertretung der Sprachregionen und der Geschlechter zu achten. Die Vertreterinnen und Vertreter des
 Berner Juras und der französischsprachigen Bevölkerung des Verwaltungskreises Biel/Bienne werden auf gemeinsamen Vorschlag des Bernjurassischen
-Rats und des Rats für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel ernannt. *
+Rats und des Rats für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne ernannt. *
 3
 
 Mitarbeiterinnen und Mitarbeiter der Bildungs- und Kulturdirektion, der
@@ -2099,7 +2100,8 @@ Art. 130
 Andere Qualifikationsverfahren gemäss Artikel 32 BBV *
 1
 Die anderen Qualifikationsverfahren zum EFZ gemäss Artikel 32 BBV sind für
-Personen mit zivilrechtlichem Wohnsitz im Kanton Bern unentgeltlich. Die Materialkosten werden in Rechnung gestellt. *
+Personen ohne EFZ oder Mittelschulabschluss mit zivilrechtlichem Wohnsitz im
+Kanton Bern unentgeltlich. Die Materialkosten werden in Rechnung gestellt. 1) *
 2
 
 Die übrigen Kandidatinnen und Kandidaten übernehmen höchstens 60 Prozent der Kosten.
@@ -2115,6 +2117,10 @@ Absolventen von vorbereitenden Kursen wird ausgerichtet, wenn diese nachweisen, 
 a * ein Bundesbeitrag ausgerichtet wird und
 b * ihr stipendienrechtlicher Wohnsitz zum Zeitpunkt der Absolvierung der
 eidgenössischen Prüfung im Kanton Bern liegt.
+
+1)
+
+Berichtigt am 23.02.2022 gemäss BAG 22-016
 
 435.111
 
@@ -4497,10 +4503,18 @@ Inkrafttreten
 24.11.2021
 24.11.2021
 24.11.2021
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Element
 Art. 128 Abs. 3
@@ -4521,6 +4535,10 @@ b
 Art. 130a Abs. 3a
 Titel T5
 Art. T5-1
+Art. 4 Abs. 2
+Art. 40 Abs. 2a
+Art. 69 Abs. 1
+Art. 102 Abs. 2
 
 Änderung
 geändert
@@ -4557,10 +4575,18 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 21-116
 21-116
 21-116
+22-010
+22-010
+22-010
+22-010
 
 435.111
 
@@ -4574,6 +4600,7 @@ Art. 4 Abs. 1
 Art. 4 Abs. 1, a
 Art. 4 Abs. 1, b
 Art. 4 Abs. 1, f
+Art. 4 Abs. 2
 Art. 4 Abs. 2
 Art. 4 Abs. 4
 Art. 4 Abs. 4
@@ -4609,7 +4636,6 @@ Art. 14 Abs. 3, a
 Art. 14 Abs. 3, a
 Art. 14 Abs. 3, b
 Art. 16
-Art. 16 Abs. 1
 
 Beschluss
 09.11.2005
@@ -4619,6 +4645,7 @@ Beschluss
 23.05.2018
 29.10.2014
 23.05.2018
+02.02.2022
 23.05.2018
 16.09.2020
 16.09.2020
@@ -4653,7 +4680,6 @@ Beschluss
 16.09.2020
 22.08.2018
 29.10.2014
-16.09.2020
 
 Inkrafttreten
 01.01.2006
@@ -4663,6 +4689,7 @@ Inkrafttreten
 01.07.2018
 01.01.2015
 01.07.2018
+01.03.2022
 01.07.2018
 01.11.2020
 01.11.2020
@@ -4697,10 +4724,10 @@ Inkrafttreten
 01.11.2020
 01.10.2018
 01.01.2015
-01.11.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -4741,7 +4768,6 @@ eingefügt
 geändert
 eingefügt
 geändert
-geändert
 
 BAG-Fundstelle
 05-136
@@ -4751,6 +4777,7 @@ BAG-Fundstelle
 18-043
 14-104
 18-043
+22-010
 18-043
 20-098
 20-098
@@ -4785,10 +4812,10 @@ BAG-Fundstelle
 20-098
 18-059
 14-104
-20-098
 
 61
 Element
+Art. 16 Abs. 1
 Art. 17
 Art. 18
 Art. 18a
@@ -4828,15 +4855,15 @@ Art. 40
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 40 Abs. 2a
+Art. 40 Abs. 2a
 Art. 40 Abs. 3
 Art. 40 Abs. 4
 Art. 40 Abs. 5
 Art. 41 Abs. 1, b
-Art. 41 Abs. 1, b
-Art. 43 Abs. 1
 
 435.111
 Beschluss
+16.09.2020
 29.10.2014
 29.10.2014
 08.04.2009
@@ -4876,14 +4903,14 @@ Beschluss
 16.09.2020
 16.09.2020
 23.05.2018
+02.02.2022
 23.05.2018
 08.04.2009
 08.04.2009
 28.03.2007
-16.09.2020
-28.03.2007
 
 Inkrafttreten
+01.11.2020
 01.01.2015
 01.01.2015
 01.07.2009
@@ -4923,14 +4950,14 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.07.2018
+01.03.2022
 01.07.2018
 01.07.2009
 01.07.2009
 01.08.2007
-01.11.2020
-01.08.2007
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 eingefügt
@@ -4972,12 +4999,12 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
+20-098
 14-104
 14-104
 09-46
@@ -5017,15 +5044,16 @@ BAG-Fundstelle
 20-098
 20-098
 18-043
+22-010
 18-043
 09-46
 09-46
 07-57
-20-098
-07-57
 
 435.111
 Element
+Art. 41 Abs. 1, b
+Art. 43 Abs. 1
 Art. 43 Abs. 5
 Art. 44
 Art. 45 Abs. 1
@@ -5069,11 +5097,11 @@ Art. 54 Abs. 4
 Art. 57 Abs. 1
 Art. 58 Abs. 1
 Art. 58 Abs. 1
-Art. 58 Abs. 1, a
-Art. 58 Abs. 1, b
 
 62
 Beschluss
+16.09.2020
+28.03.2007
 16.09.2020
 20.06.2012
 20.06.2012
@@ -5117,10 +5145,10 @@ Beschluss
 16.09.2020
 03.07.2019
 16.09.2020
-03.07.2019
-03.07.2019
 
 Inkrafttreten
+01.11.2020
+01.08.2007
 01.11.2020
 01.09.2012
 01.09.2012
@@ -5164,11 +5192,11 @@ Inkrafttreten
 01.11.2020
 01.08.2019
 01.11.2020
-01.08.2019
-01.08.2019
 
 Änderung
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -5211,10 +5239,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+20-098
+07-57
 20-098
 12-56
 12-56
@@ -5258,11 +5286,11 @@ BAG-Fundstelle
 20-098
 19-044
 20-098
-19-044
-19-044
 
 63
 Element
+Art. 58 Abs. 1, a
+Art. 58 Abs. 1, b
 Art. 58 Abs. 1, c
 Art. 58 Abs. 2
 Art. 59 Abs. 1
@@ -5292,6 +5320,7 @@ Art. 68b Abs. 2
 Art. 68b Abs. 2
 Art. 69 Abs. 1
 Art. 69 Abs. 1
+Art. 69 Abs. 1
 Art. 69 Abs. 2, a
 Art. 69 Abs. 2, b
 Art. 69 Abs. 2, c
@@ -5305,12 +5334,11 @@ Art. 71 Abs. 3
 Art. 72
 Art. 73 Abs. 1
 Art. 74 Abs. 1
-Art. 75 Abs. 1
-Art. 75 Abs. 4
-Art. 75 Abs. 4
 
 435.111
 Beschluss
+03.07.2019
+03.07.2019
 03.07.2019
 03.07.2019
 16.09.2020
@@ -5340,6 +5368,7 @@ Beschluss
 16.09.2020
 23.05.2018
 16.09.2020
+02.02.2022
 23.05.2018
 23.05.2018
 23.05.2018
@@ -5352,12 +5381,11 @@ Beschluss
 16.09.2020
 29.10.2014
 16.09.2020
-16.09.2020
-16.09.2020
-29.10.2014
 16.09.2020
 
 Inkrafttreten
+01.08.2019
+01.08.2019
 01.08.2019
 01.08.2019
 01.11.2020
@@ -5387,6 +5415,7 @@ Inkrafttreten
 01.11.2020
 01.07.2018
 01.11.2020
+01.03.2022
 01.07.2018
 01.07.2018
 01.07.2018
@@ -5399,12 +5428,11 @@ Inkrafttreten
 01.11.2020
 01.01.2015
 01.11.2020
-01.11.2020
-01.11.2020
-01.01.2015
 01.11.2020
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -5448,10 +5476,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
+19-044
+19-044
 19-044
 19-044
 20-098
@@ -5481,6 +5509,7 @@ BAG-Fundstelle
 20-098
 18-043
 20-098
+22-010
 18-043
 18-043
 18-043
@@ -5493,13 +5522,13 @@ BAG-Fundstelle
 20-098
 14-104
 20-098
-20-098
-20-098
-14-104
 20-098
 
 435.111
 Element
+Art. 75 Abs. 1
+Art. 75 Abs. 4
+Art. 75 Abs. 4
 Art. 76 Abs. 1
 Art. 77
 Art. 77 Abs. 1
@@ -5542,13 +5571,13 @@ Art. 91a
 Art. 91a Abs. 1
 Art. 91a Abs. 1, a
 Art. 91a Abs. 1, b
-Art. 91a Abs. 2
-Art. 91a Abs. 2, a
-Art. 91a Abs. 2, b
 
 64
 Beschluss
 16.09.2020
+29.10.2014
+16.09.2020
+16.09.2020
 20.06.2012
 20.06.2012
 05.07.2017
@@ -5586,9 +5615,6 @@ Beschluss
 29.10.2014
 05.07.2017
 29.10.2014
-05.07.2017
-05.07.2017
-05.07.2017
 05.07.2017
 05.07.2017
 05.07.2017
@@ -5596,6 +5622,9 @@ Beschluss
 
 Inkrafttreten
 01.11.2020
+01.01.2015
+01.11.2020
+01.11.2020
 01.09.2012
 01.09.2012
 01.08.2017
@@ -5633,9 +5662,6 @@ Inkrafttreten
 01.01.2015
 01.08.2017
 01.01.2015
-01.08.2017
-01.08.2017
-01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -5643,6 +5669,9 @@ Inkrafttreten
 
 Änderung
 geändert
+eingefügt
+geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -5684,12 +5713,12 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 20-098
+14-104
+20-098
+20-098
 12-56
 12-56
 17-036
@@ -5727,9 +5756,6 @@ BAG-Fundstelle
 14-104
 17-036
 14-104
-17-036
-17-036
-17-036
 17-036
 17-036
 17-036
@@ -5737,6 +5763,9 @@ BAG-Fundstelle
 
 65
 Element
+Art. 91a Abs. 2
+Art. 91a Abs. 2, a
+Art. 91a Abs. 2, b
 Art. 91a Abs. 2, c
 Art. 91a Abs. 3
 Art. 91a Abs. 4
@@ -5765,6 +5794,7 @@ Art. 100 Abs. 1
 Art. 101 Abs. 1
 Art. 101 Abs. 1
 Art. 102 Abs. 2
+Art. 102 Abs. 2
 Art. 102 Abs. 3
 Art. 103 Abs. 1
 Art. 104 Abs. 1
@@ -5778,13 +5808,12 @@ Titel 5
 Art. 106 Abs. 1
 Art. 106 Abs. 3
 Art. 107 Abs. 1
-Art. 107 Abs. 1
-Art. 107 Abs. 2
-Art. 108
-Art. 109
 
 435.111
 Beschluss
+05.07.2017
+05.07.2017
+05.07.2017
 05.07.2017
 05.07.2017
 05.07.2017
@@ -5813,6 +5842,7 @@ Beschluss
 03.07.2019
 16.09.2020
 23.05.2018
+02.02.2022
 16.09.2020
 16.09.2020
 16.09.2020
@@ -5826,12 +5856,11 @@ Beschluss
 08.04.2009
 08.04.2009
 08.04.2009
-10.01.2013
-10.01.2013
-08.04.2009
-08.04.2009
 
 Inkrafttreten
+01.08.2017
+01.08.2017
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -5860,6 +5889,7 @@ Inkrafttreten
 01.08.2019
 01.11.2020
 01.07.2018
+01.03.2022
 01.11.2020
 01.11.2020
 01.11.2020
@@ -5873,12 +5903,11 @@ Inkrafttreten
 01.07.2009
 01.07.2009
 01.07.2009
-01.08.2013
-01.08.2013
-01.07.2009
-01.07.2009
 
 Änderung
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -5915,17 +5944,17 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+17-036
+17-036
+17-036
 17-036
 17-036
 17-036
@@ -5954,6 +5983,7 @@ BAG-Fundstelle
 19-044
 20-098
 18-043
+22-010
 20-098
 20-098
 20-098
@@ -5967,13 +5997,13 @@ BAG-Fundstelle
 09-46
 09-46
 09-46
-13-9
-13-9
-09-46
-09-46
 
 435.111
 Element
+Art. 107 Abs. 1
+Art. 107 Abs. 2
+Art. 108
+Art. 109
 Art. 110
 Art. 111 Abs. 1
 Art. 111 Abs. 2
@@ -6015,202 +6045,202 @@ Art. 128 Abs. 1
 Art. 128 Abs. 3
 Art. 128 Abs. 3
 Art. 130
+
+66
+Beschluss
+10.01.2013
+10.01.2013
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+08.04.2009
+16.09.2020
+16.09.2020
+20.01.2010
+20.01.2010
+16.09.2020
+16.09.2020
+20.01.2010
+29.10.2014
+29.10.2014
+29.10.2014
+16.09.2020
+29.10.2014
+29.10.2014
+16.09.2020
+16.09.2020
+29.10.2014
+20.01.2010
+16.09.2020
+16.09.2020
+16.09.2020
+05.07.2017
+16.09.2020
+05.07.2017
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+08.04.2009
+29.10.2014
+16.09.2020
+16.09.2020
+20.01.2010
+29.10.2014
+16.09.2020
+08.04.2009
+08.04.2009
+16.09.2020
+20.06.2012
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.11.2020
+01.11.2020
+01.01.2010
+01.01.2010
+01.11.2020
+01.11.2020
+01.01.2010
+01.01.2015
+01.01.2015
+01.01.2015
+01.11.2020
+01.01.2015
+01.01.2015
+01.11.2020
+01.11.2020
+01.01.2015
+01.01.2010
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2009
+01.01.2015
+01.11.2020
+01.11.2020
+01.01.2010
+01.01.2015
+01.11.2020
+01.07.2009
+01.07.2009
+01.11.2020
+01.09.2012
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+
+BAG-Fundstelle
+13-9
+13-9
+09-46
+09-46
+09-46
+09-46
+09-46
+20-098
+20-098
+10-20
+10-20
+20-098
+20-098
+10-20
+14-104
+14-104
+14-104
+20-098
+14-104
+14-104
+20-098
+20-098
+14-104
+10-20
+20-098
+20-098
+20-098
+17-036
+20-098
+17-036
+14-104
+14-104
+14-104
+14-104
+09-46
+14-104
+20-098
+20-098
+10-20
+14-104
+20-098
+09-46
+09-46
+20-098
+12-56
+
+67
+Element
 Art. 130 Abs. 1
 Art. 130 Abs. 1
 Art. 130 Abs. 1
 Art. 130a
-
-66
-Beschluss
-08.04.2009
-08.04.2009
-08.04.2009
-16.09.2020
-16.09.2020
-20.01.2010
-20.01.2010
-16.09.2020
-16.09.2020
-20.01.2010
-29.10.2014
-29.10.2014
-29.10.2014
-16.09.2020
-29.10.2014
-29.10.2014
-16.09.2020
-16.09.2020
-29.10.2014
-20.01.2010
-16.09.2020
-16.09.2020
-16.09.2020
-05.07.2017
-16.09.2020
-05.07.2017
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
-08.04.2009
-29.10.2014
-16.09.2020
-16.09.2020
-20.01.2010
-29.10.2014
-16.09.2020
-08.04.2009
-08.04.2009
-16.09.2020
-20.06.2012
-20.06.2012
-29.10.2014
-24.11.2021
-29.10.2014
-
-Inkrafttreten
-01.07.2009
-01.07.2009
-01.07.2009
-01.11.2020
-01.11.2020
-01.01.2010
-01.01.2010
-01.11.2020
-01.11.2020
-01.01.2010
-01.01.2015
-01.01.2015
-01.01.2015
-01.11.2020
-01.01.2015
-01.01.2015
-01.11.2020
-01.11.2020
-01.01.2015
-01.01.2010
-01.11.2020
-01.11.2020
-01.11.2020
-01.08.2017
-01.11.2020
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.07.2009
-01.01.2015
-01.11.2020
-01.11.2020
-01.01.2010
-01.01.2015
-01.11.2020
-01.07.2009
-01.07.2009
-01.11.2020
-01.09.2012
-01.09.2012
-01.01.2015
-01.01.2022
-01.01.2015
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-
-BAG-Fundstelle
-09-46
-09-46
-09-46
-20-098
-20-098
-10-20
-10-20
-20-098
-20-098
-10-20
-14-104
-14-104
-14-104
-20-098
-14-104
-14-104
-20-098
-20-098
-14-104
-10-20
-20-098
-20-098
-20-098
-17-036
-20-098
-17-036
-14-104
-14-104
-14-104
-14-104
-09-46
-14-104
-20-098
-20-098
-10-20
-14-104
-20-098
-09-46
-09-46
-20-098
-12-56
-12-56
-14-104
-21-116
-14-104
-
-67
-Element
 Art. 130a Abs. 1
 Art. 130a Abs. 1,
 a
@@ -6253,25 +6283,37 @@ Art. 141 Abs. 1
 Art. 141 Abs. 1, e
 Art. 141 Abs. 1, g
 Art. 141 Abs. 1, l
-Art. 141 Abs. 1, m
-Art. 141 Abs. 1, o
-Art. 141 Abs. 1, p
-Art. 143
 
 435.111
 Beschluss
+20.06.2012
+29.10.2014
+24.11.2021
+29.10.2014
 05.07.2017
 05.07.2017
 
 Inkrafttreten
+01.09.2012
+01.01.2015
+01.01.2022
+01.01.2015
 01.08.2017
 01.08.2017
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 
 BAG-Fundstelle
+12-56
+14-104
+21-116
+14-104
 17-036
 17-036
 
@@ -6353,10 +6395,6 @@ aufgehoben
 05.07.2017
 05.07.2017
 08.04.2009
-29.10.2014
-29.10.2014
-29.10.2014
-29.10.2014
 
 01.08.2017
 01.01.2022
@@ -6384,10 +6422,6 @@ aufgehoben
 01.08.2017
 01.08.2017
 01.07.2009
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 aufgehoben
 eingefügt
@@ -6415,10 +6449,6 @@ geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
-geändert
-eingefügt
-aufgehoben
 
 17-036
 21-116
@@ -6446,13 +6476,13 @@ aufgehoben
 17-036
 17-036
 09-46
-14-104
-14-104
-14-104
-14-104
 
 435.111
 Element
+Art. 141 Abs. 1, m
+Art. 141 Abs. 1, o
+Art. 141 Abs. 1, p
+Art. 143
 Art. 144 Abs. 1
 Titel T1
 Art. T1-1
@@ -6474,6 +6504,10 @@ Art. A1-4
 68
 Beschluss
 29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
+29.10.2014
 08.04.2009
 08.04.2009
 20.01.2010
@@ -6488,6 +6522,10 @@ Beschluss
 08.04.2009
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2014
 01.07.2009
 01.07.2009
@@ -6503,6 +6541,10 @@ Inkrafttreten
 01.07.2009
 
 Änderung
+aufgehoben
+geändert
+eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -6518,6 +6560,10 @@ aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+14-104
+14-104
+14-104
+14-104
 14-104
 09-46
 09-46

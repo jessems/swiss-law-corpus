@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211444/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214839/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (OFOP)
-du 09.11.2005 (état au 01.01.2022)
+du 09.11.2005 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59 de la loi du 14 juin 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (LFOP)1),
@@ -88,7 +88,7 @@ Les organisations du monde du travail ont un droit de proposition pour leurs
 représentants ou représentantes. Les représentants et les représentantes du
 Jura bernois ou des Francophones de l'arrondissement administratif de Biel/
 Bienne sont nommés sur proposition commune du Conseil du Jura bernois et
-du Conseil des affaires francophones du district bilingue de Bienne. *
+du Conseil des affaires francophones de l'arrondissement de Biel/Bienne. *
 3
 
 La représentation des hommes et des femmes au sein du Conseil pour la formation professionnelle est équilibrée.
@@ -668,8 +668,8 @@ représentation des hommes et des femmes doit être équilibrée. Les organisati
 2a
 
 Le Conseil du Jura bernois a le droit de proposer en priorité un membre s'il
-s'agit d'une école ayant son siège dans le Jura bernois et le Conseil des affaires francophones du district bilingue de Bienne de même s'il s'agit d'une
-école proposant des filières pour les élèves francophones à Bienne. *
+s'agit d'une école ayant son siège dans le Jura bernois et le Conseil des affaires francophones de l'arrondissement de Biel/Bienne de même s'il s'agit
+d'une école proposant des filières pour les élèves francophones à Bienne. *
 3
 
 Le conseil se constitue lui-même. Il désigne le président ou la présidente ainsi
@@ -1215,7 +1215,7 @@ Commission cantonale de maturité professionnelle (CCMP)
 1
 La Commission cantonale de maturité professionnelle est constituée de treize
 membres. La Direction de l’instruction publique et de la culture les nomme sur
-proposition des organisations concernées et désigne le président ou la présidente. Les représentants et les représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne sont nommés sur proposition commune du Conseil du Jura bernois et du Conseil des affaires francophones du district bilingue de Bienne. *
+proposition des organisations concernées et désigne le président ou la présidente. Les représentants et les représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne sont nommés sur proposition commune du Conseil du Jura bernois et du Conseil des affaires francophones de l'arrondissement de Biel/Bienne. *
 2
 
 La CCMP se compose de:
@@ -1730,7 +1730,7 @@ Le Conseil de la formation continue se compose de huit spécialistes de la forma
 
 Les régions linguistiques et les deux sexes sont représentés de manière appropriée. Les représentants et les représentantes du Jura bernois ou des Francophones de l'arrondissement administratif de Biel/Bienne sont nommés sur
 proposition commune du Conseil du Jura bernois et du Conseil des affaires
-francophones du district bilingue de Bienne. *
+francophones de l'arrondissement de Biel/Bienne. *
 3
 
 Des collaborateurs et des collaboratrices de la Direction de l’instruction publique et de la culture, de la Direction de l’économie, de l’énergie et de l’environnement et de la Direction de la santé, des affaires sociales et de l’intégration siègent au Conseil de la formation continue avec voix consultative. *
@@ -2232,8 +2232,9 @@ Autre procédure de qualification conformément à l’article 32
 OFPr *
 1
 Les autres procédure de qualification sanctionnées par un CFC au sens de
-l'article 32 OFPr sont gratuites pour les personnes qui ont leur domicile civil
-dans le canton de Berne. Les frais de matériel sont facturés. *
+l'article 32 OFPr sont gratuites pour les personnes qui n'ont pas de CFC ni de
+diplôme d'école moyenne et qui ont leur domicile civil dans le canton de Berne.
+Les frais de matériel sont facturés.1) *
 2
 
 Les autres candidats et candidates prennent à leur charge au plus 60 pour
@@ -2250,6 +2251,9 @@ La subvention cantonale visée à l’article 91a, alinéa 2 est versée aux per
 a * qu’une subvention fédérale leur est versée et
 b * que leur domicile légal en matière de subsides de formation se trouve
 dans le canton de Berne au moment où elles se présentent à l'examen fé déral.
+1)
+
+Rectifié le 23.02.2022 par le ROB 22-016
 
 435.111
 
@@ -4606,6 +4610,10 @@ Décision
 24.11.2021
 24.11.2021
 24.11.2021
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 435.111
 Entrée en vigueur
@@ -4628,6 +4636,10 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Elément
 
@@ -4654,6 +4666,10 @@ Art. 130a al. 1, b
 Art. 130a al. 3a
 Titre T5
 Art. T5-1
+Art. 4 al. 2
+Art. 40 al. 2a
+Art. 69 al. 1
+Art. 102 al. 2
 
 modifié
 modifié
@@ -4674,6 +4690,10 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 
 20-098
 20-098
@@ -4694,6 +4714,10 @@ introduit
 21-116
 21-116
 21-116
+22-010
+22-010
+22-010
+22-010
 
 435.111
 
@@ -4710,6 +4734,7 @@ Art. 4 al. 1
 Art. 4 al. 1, a
 Art. 4 al. 1, b
 Art. 4 al. 1, f
+Art. 4 al. 2
 Art. 4 al. 2
 Art. 4 al. 4
 Art. 4 al. 4
@@ -4744,7 +4769,6 @@ Art. 14 al. 3
 Art. 14 al. 3, a
 Art. 14 al. 3, a
 Art. 14 al. 3, b
-Art. 16
 
 09.11.2005
 29.10.2014
@@ -4753,6 +4777,7 @@ Art. 16
 23.05.2018
 29.10.2014
 23.05.2018
+02.02.2022
 23.05.2018
 16.09.2020
 16.09.2020
@@ -4786,7 +4811,6 @@ Art. 16
 22.08.2018
 16.09.2020
 22.08.2018
-29.10.2014
 
 Entrée en vigueur
 01.01.2006
@@ -4796,6 +4820,7 @@ Entrée en vigueur
 01.07.2018
 01.01.2015
 01.07.2018
+01.03.2022
 01.07.2018
 01.11.2020
 01.11.2020
@@ -4829,13 +4854,13 @@ Entrée en vigueur
 01.10.2018
 01.11.2020
 01.10.2018
-01.01.2015
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -4875,7 +4900,6 @@ modifié
 introduit
 modifié
 introduit
-modifié
 
 05-136
 14-104
@@ -4884,6 +4908,7 @@ modifié
 18-043
 14-104
 18-043
+22-010
 18-043
 20-098
 20-098
@@ -4917,7 +4942,6 @@ modifié
 18-059
 20-098
 18-059
-14-104
 
 63
 
@@ -4927,6 +4951,7 @@ Elément
 
 Décision
 
+Art. 16
 Art. 16 al. 1
 Art. 17
 Art. 18
@@ -4967,11 +4992,11 @@ Art. 40
 Art. 40 al. 1
 Art. 40 al. 2
 Art. 40 al. 2a
+Art. 40 al. 2a
 Art. 40 al. 3
 Art. 40 al. 4
-Art. 40 al. 5
-Art. 41 al. 1, b
 
+29.10.2014
 16.09.2020
 29.10.2014
 29.10.2014
@@ -5012,12 +5037,12 @@ Art. 41 al. 1, b
 16.09.2020
 16.09.2020
 23.05.2018
+02.02.2022
 23.05.2018
 08.04.2009
-08.04.2009
-28.03.2007
 
 Entrée en vigueur
+01.01.2015
 01.11.2020
 01.01.2015
 01.01.2015
@@ -5058,15 +5083,15 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.07.2018
+01.03.2022
 01.07.2018
 01.07.2009
-01.07.2009
-01.08.2007
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 abrogé
 abrogé
@@ -5109,9 +5134,9 @@ modifié
 introduit
 modifié
 modifié
-introduit
 modifié
 
+14-104
 20-098
 14-104
 14-104
@@ -5152,10 +5177,9 @@ modifié
 20-098
 20-098
 18-043
+22-010
 18-043
 09-46
-09-46
-07-57
 
 435.111
 
@@ -5165,6 +5189,8 @@ Elément
 
 Décision
 
+Art. 40 al. 5
+Art. 41 al. 1, b
 Art. 41 al. 1, b
 Art. 43 al. 1
 Art. 43 al. 5
@@ -5207,9 +5233,9 @@ Art. 51 al. 5
 Art. 52 al. 2
 Art. 54 al. 1
 Art. 54 al. 4
-Art. 57 al. 1
-Art. 58 al. 1
 
+08.04.2009
+28.03.2007
 16.09.2020
 28.03.2007
 16.09.2020
@@ -5252,10 +5278,10 @@ Art. 58 al. 1
 29.10.2014
 16.09.2020
 08.04.2009
-16.09.2020
-03.07.2019
 
 Entrée en vigueur
+01.07.2009
+01.08.2007
 01.11.2020
 01.08.2007
 01.11.2020
@@ -5298,13 +5324,13 @@ Entrée en vigueur
 01.01.2015
 01.11.2020
 01.07.2009
-01.11.2020
-01.08.2019
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -5344,12 +5370,12 @@ modifié
 introduit
 abrogé
 introduit
-modifié
-modifié
 modifié
 modifié
 modifié
 
+09-46
+07-57
 20-098
 07-57
 20-098
@@ -5392,8 +5418,6 @@ modifié
 14-104
 20-098
 09-46
-20-098
-19-044
 
 65
 
@@ -5403,6 +5427,8 @@ Elément
 
 Décision
 
+Art. 57 al. 1
+Art. 58 al. 1
 Art. 58 al. 1
 Art. 58 al. 1, a
 Art. 58 al. 1, b
@@ -5435,6 +5461,7 @@ Art. 68b al. 2
 Art. 68b al. 2
 Art. 69 al. 1
 Art. 69 al. 1
+Art. 69 al. 1
 Art. 69 al. 2, a
 Art. 69 al. 2, b
 Art. 69 al. 2, c
@@ -5444,10 +5471,9 @@ Art. 70 al. 2
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 2
-Art. 71 al. 3
-Art. 72
-Art. 73 al. 1
 
+16.09.2020
+03.07.2019
 16.09.2020
 03.07.2019
 03.07.2019
@@ -5480,6 +5506,7 @@ Art. 73 al. 1
 16.09.2020
 23.05.2018
 16.09.2020
+02.02.2022
 23.05.2018
 23.05.2018
 23.05.2018
@@ -5487,13 +5514,12 @@ Art. 73 al. 1
 16.09.2020
 16.09.2020
 29.10.2014
-29.10.2014
-16.09.2020
-16.09.2020
 29.10.2014
 16.09.2020
 
 Entrée en vigueur
+01.11.2020
+01.08.2019
 01.11.2020
 01.08.2019
 01.08.2019
@@ -5526,6 +5552,7 @@ Entrée en vigueur
 01.11.2020
 01.07.2018
 01.11.2020
+01.03.2022
 01.07.2018
 01.07.2018
 01.07.2018
@@ -5533,9 +5560,6 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.01.2015
-01.01.2015
-01.11.2020
-01.11.2020
 01.01.2015
 01.11.2020
 
@@ -5543,6 +5567,8 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -5585,9 +5611,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+20-098
+19-044
 20-098
 19-044
 19-044
@@ -5620,6 +5646,7 @@ modifié
 20-098
 18-043
 20-098
+22-010
 18-043
 18-043
 18-043
@@ -5627,9 +5654,6 @@ modifié
 20-098
 20-098
 14-104
-14-104
-20-098
-20-098
 14-104
 20-098
 
@@ -5641,6 +5665,9 @@ Elément
 
 Décision
 
+Art. 71 al. 3
+Art. 72
+Art. 73 al. 1
 Art. 74 al. 1
 Art. 75 al. 1
 Art. 75 al. 4
@@ -5682,11 +5709,11 @@ Art. 90
 Titre 3.2
 Art. 91
 Art. 91 al. 1
-Art. 91a
-Art. 91a
-Art. 91a al. 1
 
 16.09.2020
+29.10.2014
+16.09.2020
+16.09.2020
 16.09.2020
 29.10.2014
 16.09.2020
@@ -5726,13 +5753,13 @@ Art. 91a al. 1
 29.10.2014
 05.07.2017
 29.10.2014
-05.07.2017
-29.10.2014
-05.07.2017
 05.07.2017
 
 Entrée en vigueur
 01.11.2020
+01.01.2015
+01.11.2020
+01.11.2020
 01.11.2020
 01.01.2015
 01.11.2020
@@ -5772,9 +5799,6 @@ Entrée en vigueur
 01.01.2015
 01.08.2017
 01.01.2015
-01.08.2017
-01.01.2015
-01.08.2017
 01.08.2017
 
 Modification
@@ -5783,6 +5807,9 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -5821,12 +5848,12 @@ abrogé
 abrogé
 modifié
 modifié
-modifié
-introduit
-titre modifié
 modifié
 
 20-098
+14-104
+20-098
+20-098
 20-098
 14-104
 20-098
@@ -5866,9 +5893,6 @@ modifié
 14-104
 17-036
 14-104
-17-036
-14-104
-17-036
 17-036
 
 67
@@ -5879,6 +5903,9 @@ Elément
 
 Décision
 
+Art. 91a
+Art. 91a
+Art. 91a al. 1
 Art. 91a al. 1, a
 Art. 91a al. 1, b
 Art. 91a al. 2
@@ -5912,6 +5939,7 @@ Art. 100 al. 1
 Art. 101 al. 1
 Art. 101 al. 1
 Art. 102 al. 2
+Art. 102 al. 2
 Art. 102 al. 3
 Art. 103 al. 1
 Art. 104 al. 1
@@ -5919,11 +5947,10 @@ Art. 104 al. 1, f
 Art. 104 al. 2
 Titre 4.3
 Art. 105 al. 1
-Art. 105 al. 1
-Art. 105 al. 3
-Titre 5
-Art. 106 al. 1
 
+29.10.2014
+05.07.2017
+05.07.2017
 05.07.2017
 05.07.2017
 05.07.2017
@@ -5957,6 +5984,7 @@ Art. 106 al. 1
 03.07.2019
 16.09.2020
 23.05.2018
+02.02.2022
 16.09.2020
 16.09.2020
 16.09.2020
@@ -5964,12 +5992,11 @@ Art. 106 al. 1
 29.10.2014
 29.10.2014
 03.07.2019
-16.09.2020
-08.04.2009
-08.04.2009
-08.04.2009
 
 Entrée en vigueur
+01.01.2015
+01.08.2017
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -6003,6 +6030,7 @@ Entrée en vigueur
 01.08.2019
 01.11.2020
 01.07.2018
+01.03.2022
 01.11.2020
 01.11.2020
 01.11.2020
@@ -6010,15 +6038,14 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.08.2019
-01.11.2020
-01.07.2009
-01.07.2009
-01.07.2009
 
 Modification
 
 Référence ROB
 
+introduit
+titre modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -6058,12 +6085,12 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-abrogé
 modifié
 modifié
 
+14-104
+17-036
+17-036
 17-036
 17-036
 17-036
@@ -6097,6 +6124,7 @@ modifié
 19-044
 20-098
 18-043
+22-010
 20-098
 20-098
 20-098
@@ -6104,10 +6132,6 @@ modifié
 14-104
 14-104
 19-044
-20-098
-09-46
-09-46
-09-46
 
 435.111
 
@@ -6117,6 +6141,10 @@ Elément
 
 Décision
 
+Art. 105 al. 1
+Art. 105 al. 3
+Titre 5
+Art. 106 al. 1
 Art. 106 al. 3
 Art. 107 al. 1
 Art. 107 al. 1
@@ -6157,11 +6185,11 @@ Art. 121 al. 2
 Art. 121 al. 3
 Art. 122 al. 1
 Art. 122 al. 2
-Art. 122 al. 3
-Art. 123
-Art. 125 al. 1
-Art. 128 al. 1
 
+16.09.2020
+08.04.2009
+08.04.2009
+08.04.2009
 08.04.2009
 08.04.2009
 10.01.2013
@@ -6202,12 +6230,12 @@ Art. 128 al. 1
 29.10.2014
 16.09.2020
 16.09.2020
-20.01.2010
-29.10.2014
-16.09.2020
-08.04.2009
 
 Entrée en vigueur
+01.11.2020
+01.07.2009
+01.07.2009
+01.07.2009
 01.07.2009
 01.07.2009
 01.08.2013
@@ -6248,16 +6276,16 @@ Entrée en vigueur
 01.01.2015
 01.11.2020
 01.11.2020
-01.01.2010
-01.01.2015
-01.11.2020
-01.07.2009
 
 Modification
 
 Référence ROB
 
 modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -6294,14 +6322,14 @@ modifié
 titre modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
 
+20-098
+09-46
+09-46
+09-46
 09-46
 09-46
 13-9
@@ -6342,10 +6370,6 @@ modifié
 14-104
 20-098
 20-098
-10-20
-14-104
-20-098
-09-46
 
 69
 
@@ -6355,6 +6379,10 @@ Elément
 
 Décision
 
+Art. 122 al. 3
+Art. 123
+Art. 125 al. 1
+Art. 128 al. 1
 Art. 128 al. 3
 Art. 128 al. 3
 Art. 130
@@ -6395,11 +6423,11 @@ Titre 7.5
 Art. 139a
 Art. 139a al. 1
 Art. 141 al. 1
-Art. 141 al. 1, e
-Art. 141 al. 1, g
-Art. 141 al. 1, l
-Art. 141 al. 1, m
 
+20.01.2010
+29.10.2014
+16.09.2020
+08.04.2009
 08.04.2009
 16.09.2020
 20.06.2012
@@ -6440,12 +6468,12 @@ Art. 141 al. 1, m
 20.01.2010
 16.09.2020
 16.09.2020
-05.07.2017
-05.07.2017
-08.04.2009
-29.10.2014
 
 Entrée en vigueur
+01.01.2010
+01.01.2015
+01.11.2020
+01.07.2009
 01.07.2009
 01.11.2020
 01.09.2012
@@ -6486,15 +6514,15 @@ Entrée en vigueur
 01.01.2010
 01.11.2020
 01.11.2020
-01.08.2017
-01.08.2017
-01.07.2009
-01.01.2015
 
 Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 titre modifié
@@ -6535,11 +6563,11 @@ introduit
 introduit
 modifié
 modifié
-abrogé
-modifié
-modifié
-abrogé
 
+10-20
+14-104
+20-098
+09-46
 09-46
 20-098
 12-56
@@ -6580,10 +6608,6 @@ abrogé
 10-20
 20-098
 20-098
-17-036
-17-036
-09-46
-14-104
 
 435.111
 
@@ -6593,6 +6617,10 @@ Elément
 
 Décision
 
+Art. 141 al. 1, e
+Art. 141 al. 1, g
+Art. 141 al. 1, l
+Art. 141 al. 1, m
 Art. 141 al. 1, o
 Art. 141 al. 1, p
 Art. 143
@@ -6613,6 +6641,10 @@ Art. A1-2
 Art. A1-3
 Art. A1-4
 
+05.07.2017
+05.07.2017
+08.04.2009
+29.10.2014
 29.10.2014
 29.10.2014
 29.10.2014
@@ -6634,6 +6666,10 @@ Art. A1-4
 29.10.2014
 
 Entrée en vigueur
+01.08.2017
+01.08.2017
+01.07.2009
+01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -6658,6 +6694,10 @@ Modification
 
 Référence ROB
 
+abrogé
+modifié
+modifié
+abrogé
 modifié
 introduit
 abrogé
@@ -6678,6 +6718,10 @@ abrogé
 abrogé
 abrogé
 
+17-036
+17-036
+09-46
+14-104
 14-104
 14-104
 14-104
