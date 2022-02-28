@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191190/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/225149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgergemeinderat: Geschäftsordnung
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Oktober 2020)
+Vom 9. September 1986 (Stand 1. März 2022)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung:
@@ -30,6 +30,10 @@ nach Möglichkeit geeignete Plätze zur Verfügung gestellt.
 2
 Ton- und Bildaufnahmen sind nur mit der Zustimmung des Präsidenten/der Präsidentin gestattet.
 1
+
+§ 1a 2)
+
+…
 
 § 2
 
@@ -69,34 +73,33 @@ aus dem Saal weisen lassen.
 § 4
 1
 
-Über die Verhandlungen wird ein Protokoll geführt, das der Öffentlichkeit zugänglich ist. 2)
-
-§ 5
-1
-
 1)
 2)
 3)
 
 Protokoll
 
-Publikationen
-
-Gesetze, Beschlüsse und Wahlen des Bürgergemeinderates werden im Kantonsblatt publiziert. 3)
+Über die Verhandlungen wird ein Protokoll geführt, das der Öffentlichkeit zugänglich ist. 3)
 BaB 111.100.
-Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
+Eingefügt am 7. Dezember 2021, in Kraft seit 1. März 2022, befristet bis 31.12.2022 (KB 22.12.2021)
 Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
 
 1
 
 Bürgergemeinderat: Geschäftsordnung
 
+§ 5
+
 BaB 152.100
 
+Publikationen
+
+Gesetze, Beschlüsse und Wahlen des Bürgergemeinderates werden im Kantonsblatt publiziert. 4)
 Die Publikationen tragen die Unterschriften des Präsidenten/der Präsidentin und des Bürgerratsschreibers/der Bürgerratsschreiberin.
 3
 Bei Beschlüssen, die dem Referendum unterliegen, ist das Datum des Ablaufs der Referendumsfrist
 anzugeben.
+1
 2
 
 § 6
@@ -113,7 +116,7 @@ Sitzungsgeld
 Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als Präsident/
 Präsidentin, Protokollführer und Mitglied.
 2
-Der Bürgergemeinderat kann im Sinne einer Spesenpauschale zusätzlich einen angemessenen Grundbetrag festlegen. 4)
+Der Bürgergemeinderat kann im Sinne einer Spesenpauschale zusätzlich einen angemessenen Grundbetrag festlegen. 5)
 1
 
 § 8
@@ -158,7 +161,19 @@ Rückzug von Vorlagen
 Der Bürgerrat kann seine Vorlagen und Berichte, nachdem sie den Mitgliedern des Bürgergemeinderates zugestellt worden sind, ohne Zustimmung des Bürgergemeinderates nicht zurückziehen.
 1
 
-§ 13 5)
+4)
+5)
+
+Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
+§ 7 Abs. 2 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
+
+2
+
+Bürgergemeinderat: Geschäftsordnung
+
+§ 13 6)
+
+BaB 152.100
 
 Budget
 
@@ -166,19 +181,7 @@ Die Produktesummenbudgets für das folgende Jahr müssen spätestens am 1. Novem
 Aufsichtskommission sein. Sie werden spätestens im Dezember vom Bürgergemeinderat behandelt.
 1
 
-4)
-5)
-
-§ 7 Abs. 2 beigefügt durch BGB vom 11. 12. 2012 (wirksam seit 15. 1. 2013).
-§ 13 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
-
-2
-
-Bürgergemeinderat: Geschäftsordnung
-
-§ 14 6)
-
-BaB 152.100
+§ 14 7)
 
 Rechnung
 
@@ -186,7 +189,7 @@ Die Produktesummenrechnungen für das verflossene Jahr müssen spätestens am 15
 der Aufsichtskommission sein. Diese hat bis spätestens 1. Juni ihren schriftlichen Bericht zu erstatten.
 1
 
-§ 15 7)
+§ 15 8)
 
 Verwaltungsbericht
 
@@ -246,7 +249,9 @@ oben bezeichneten Verwandten desselben an der Beratung über diese Vorfrage zur 
 
 6)
 7)
+8)
 
+§ 13 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
 § 14 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
 § 15 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
 
@@ -356,7 +361,7 @@ Stiftungen und Korporationen betreffen.
 Der Bürgerrat beantwortet Interpellationen mündlich in der Sitzung, für welche die Interpellation eingereicht wurde.
 1
 
-§ 28 8)
+§ 28 9)
 
 Auftrag
 
@@ -387,10 +392,10 @@ Kleine Anfrage
 In der Form einer Kleinen Anfrage kann jedes Mitglied des Bürgergemeinderates den Bürgerrat um
 Auskunft über den in § 27 erwähnten Sachbereich ersuchen.
 2
-Kleine Anfragen sind innerhalb von sechs Monaten seit Eingabe zu beantworten. 9)
+Kleine Anfragen sind innerhalb von sechs Monaten seit Eingabe zu beantworten. 10)
 1
 
-§ 30 10)
+§ 30 11)
 
 Antragsrecht
 
@@ -401,9 +406,9 @@ stattfinden, wenn von seiten des Bürgerrates keine Einsprache erhoben wird. Wir
 Antrag zu stellen hat.
 1
 
-8)
 9)
 10)
+11)
 
 § 28 samt Titel in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Betr. Übergangsbestimmung, siehe Anhang.
 Fassung vom 16. Juni 2020, in Kraft seit 1. Oktober 2020 (KB 27.06.2020)
@@ -423,9 +428,9 @@ Jedes Mitglied ist berechtigt, eine Stellungnahme des Bürgergemeinderates in de
 gefasst werden.
 1
 
-§ 32 11)
+§ 32 12)
 
-Initiative
+…
 
 § 33
 
@@ -435,7 +440,7 @@ Eine Petition ist dem Bürgergemeinderat schriftlich einzureichen und wird seine
 1
 
 IV. Kommissionen
-§ 34 12)
+§ 34 13)
 1
 
 Ständige Kommissionen
@@ -454,20 +459,20 @@ Wahlprüfungskommission
 
 Die Wahlprüfungskommission besteht aus fünf Mitgliedern des Bürgergemeinderates. Sie hat die
 Gültigkeit der Wahlen in den Bürgergemeinderat sowie die Gültigkeit von Abstimmungen zu prüfen
-und dem Bürgergemeinderat darüber zu berichten. 13)
+und dem Bürgergemeinderat darüber zu berichten. 14)
 2
 Die Prüfung der Gültigkeit der Wahlen in den Bürgergemeinderat wird durch die im Zeitpunkt der
 Wahlen amtierende Wahlprüfungskommission vorgenommen. Zu diesem Zweck sind ihr alle Wahlakten sofort nach Eingang zur Verfügung zu stellen. Ihren Bericht erstattet sie an der konstituierenden
 Sitzung der Legislaturperiode.
 1
 
-§ 36 14)
+§ 36 15)
 
-Prüfungskommission
+…
 
-§ 37 15)
+§ 37 16)
 
-Finanzkommission
+…
 
 § 38
 
@@ -490,11 +495,11 @@ Legislaturperiode, die spätestens innert Monatsfrist nach Konstituierung des B�
 hat, vom Bürgergemeinderat für die Dauer der Legislaturperiode gewählt.
 1
 
-11)
 12)
 13)
 14)
 15)
+16)
 
 § 32 aufgehoben durch § 87 der O betreffend die politischen Rechte in der Bürgergemeinde der Stadt Basel vom 8. 12. 1992 (wirksam seit 13. 2.
 1993).
@@ -510,18 +515,18 @@ Bürgergemeinderat: Geschäftsordnung
 
 BaB 152.100
 
-In der gleichen Sitzung werden die vom Bürgergemeinderat zu bestimmenden Mitglieder der Einbürgerungskommission für die Dauer der Legislaturperiode gewählt. 16)
+In der gleichen Sitzung werden die vom Bürgergemeinderat zu bestimmenden Mitglieder der Einbürgerungskommission für die Dauer der Legislaturperiode gewählt. 17)
 3
-… 17)
+… 18)
 4
-Ersatzwahlen sind sobald als möglich von der gleichen Instanz vorzunehmen, welche die Kommission gewählt hat. 18)
+Ersatzwahlen sind sobald als möglich von der gleichen Instanz vorzunehmen, welche die Kommission gewählt hat. 19)
 2
 
-§ 39a 19)
+§ 39a 20)
 
 Fraktionsanspruch
 
-Bei der Bestellung der ständigen Kommissionen haben die Fraktionen des Bürgergemeinderates Anspruch auf eine Vertretung, die ihrer Mitgliederzahl entspricht. 20)
+Bei der Bestellung der ständigen Kommissionen haben die Fraktionen des Bürgergemeinderates Anspruch auf eine Vertretung, die ihrer Mitgliederzahl entspricht. 21)
 2
 Der Anspruch einer Fraktion auf Vertretung in einer Kommission kann auch dadurch erfüllt werden,
 dass eine von der Fraktion vorgeschlagene wählbare Person gewählt wird, die der Fraktion selbst nicht
@@ -538,7 +543,7 @@ Gewählter nach dem zweiten oder dritten Wahlgang die Wahl ab, so entfällt der 
 den nächsten Wahlgang. § 22 Abs. 3 dieser Geschäftsordnung ist in diesem Fall nicht anwendbar.
 1
 
-§ 39b 21)
+§ 39b 22)
 
 Stellvertretung
 
@@ -558,12 +563,11 @@ Behandlung der Geschäfte
 Sofern diese Geschäftsordnung und ihre Ausführungsbestimmungen keine Vorschriften für die Be handlung der Geschäfte enthalten, gelten diejenigen in den §§ 24–29 der Geschäftsordnung des Bürgerrates sinngemäss.
 2
 Die Kanzleigeschäfte der Kommissionen werden mit Ausnahme der Sachkommissionen durch die
-Zentralen Dienste geführt. 22)
+Zentralen Dienste geführt. 23)
 3
-… 23)
+… 24)
 1
 
-16)
 17)
 18)
 19)
@@ -571,6 +575,7 @@ Zentralen Dienste geführt. 22)
 21)
 22)
 23)
+24)
 
 § 39 Abs. 2 in der Fassung des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
 § 39 Abs. 3 aufgehoben durch den BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005). Bezüglich der Übergangsbestimmung: Siehe Anhang.
@@ -589,38 +594,40 @@ Bürgergemeinderat: Geschäftsordnung
 
 BaB 152.100
 
-Vertraulichkeit und Geheimhaltung 24)
+Vertraulichkeit und Geheimhaltung 25)
 
-Die Verhandlungen der Kommissionen sind nicht öffentlich und unterliegen der Vertraulichkeit. 25)
-Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren. Diese Informationen unterstehen eben falls der Vertraulichkeit. 26)
+Die Verhandlungen der Kommissionen sind nicht öffentlich und unterliegen der Vertraulichkeit. 26)
+Die Kommissionsmitglieder sind berechtigt, ihre Fraktion über den Gang der Verhandlungen im Allgemeinen und die Beschlüsse der Kommission zu orientieren. Diese Informationen unterstehen eben falls der Vertraulichkeit. 27)
 3
 Die Kommissionen sind berechtigt, für einzelne Geschäfte Geheimhaltung zu beschliessen. Diese ist
-zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfällt. Nach einem solchen Beschluss dürfen über die Verhandlungen der Kommission keinerlei Informationen an andere Ratsmitglieder oder an Dritte weitergegeben werden. 27)
+zu befristen, wenn voraussehbar ist, wann die Schutzwürdigkeit dahinfällt. Nach einem solchen Beschluss dürfen über die Verhandlungen der Kommission keinerlei Informationen an andere Ratsmitglieder oder an Dritte weitergegeben werden. 28)
 4
 Bei Verletzung der Vertraulichkeit oder der Geheimhaltung kann der Präsident bzw. die Präsidentin
 des Bürgergemeinderates nach Abklärung des Sachverhalts durch das Büro den Bürgergemeinderat
-orientieren und allfällige Anträge stellen. Dem fehlbaren Mitglied kann ein Verweis erteilt werden. 28)
+orientieren und allfällige Anträge stellen. Dem fehlbaren Mitglied kann ein Verweis erteilt werden. 29)
 1
 2
 
-V. Beiräte 29)
-§ 41a 30)
+V. Beiräte 30)
+§ 41a 31)
 
-VI. Verwaltungsrat der Sozialhilfe der Stadt Basel 31)
-§ 41b 32)
+…
 
-Wahl
+VI. Verwaltungsrat der Sozialhilfe der Stadt Basel 32)
+§ 41b 33)
 
-VII. Beratungsausschuss der Sozialhilfe der Stadt Basel 33)
-§ 41c 34)
+…
 
-Wahl
+VII. Beratungsausschuss der Sozialhilfe der Stadt Basel 34)
+§ 41c 35)
 
-§ 41d 35)
+…
 
-Berichterstattung
+§ 41d 36)
 
-VIII. Schlussbestimmungen 36)
+…
+
+VIII. Schlussbestimmungen 37)
 § 42
 
 Ausführungsbestimmungen
@@ -635,9 +642,8 @@ Aufhebung bisherigen Rechts
 
 Durch diese Geschäftsordnung wird diejenige vom 13. Dezember 1977 aufgehoben.
 
-§ 43a 37)
+§ 43a 38)
 
-24)
 25)
 26)
 27)
@@ -651,6 +657,9 @@ Durch diese Geschäftsordnung wird diejenige vom 13. Dezember 1977 aufgehoben.
 35)
 36)
 37)
+38)
+
+…
 
 Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
 Fassung vom 20. Juni 2017, in Kraft seit 1. Januar 2018 (KB 28.10.2017)
@@ -674,10 +683,11 @@ Bürgergemeinderat: Geschäftsordnung
 
 BaB 152.100
 
+Schlussbestimmung
 Diese Geschäftsordnung ist zu publizieren; sie unterliegt dem Referendum.
-Der Bürgergemeinderat bestimmt den Zeitpunkt der Wirksamkeit. 38)
+Der Bürgergemeinderat bestimmt den Zeitpunkt der Wirksamkeit. 39)
 
-38)
+39)
 
 Wirksam seit 12. 11. 1986.
 
@@ -685,40 +695,30 @@ Wirksam seit 12. 11. 1986.
 
 Bürgergemeinderat: Geschäftsordnung
 
-Anhang
-
-BaB 152.100
+Anhang BaB 152.100
 
 Anhang
+Übergangsbestimmung aus Abschn. II des BGB vom 2. 11. 2004 (wirksam seit 6. 9. 2005),
+betr. §§ 13, 14, 15, 28 samt Titel, 30 samt Titel 34, 36, 37, § 39 Abs. 2 und 3, § 39a Abs. 1, § 40 Abs. 2
+und 3, § 41a, § 41c und § 41d
+1 Das für das Jahr 2005 beschlossene Budget gilt bis Ende Jahr.
+2 Jahresrechnung und Verwaltungsbericht des Jahres 2005 werden nach altem Recht abgelegt und von
 
-Übergangsbestimmung aus Abschn. II des BGB vom 2. 11. 2004
-(wirksam seit 6. 9. 2005),
-betr. §§ 13, 14, 15, 28 samt Titel, 30 samt Titel 34, 36, 37, § 39 Abs.
-2 und 3, § 39a Abs. 1, § 40 Abs. 2 und 3, § 41a, § 41c und § 41d
-Das für das Jahr 2005 beschlossene Budget gilt bis Ende Jahr.
-Jahresrechnung und Verwaltungsbericht des Jahres 2005 werden
-nach altem Recht abgelegt und von den zuständigen Organen beschlossen.
-3
-Die Geschäfte ab 1. Januar 2006 werden im Rahmen der neuen Führungsstrukturen und der neuen Steuerung vorbereitet und beschlossen. Somit werden die neuen Vorschriften soweit nötig nach Erlass
+den zuständigen Organen beschlossen.
+3 Die Geschäfte ab 1. Januar 2006 werden im Rahmen der neuen Führungsstrukturen und der neuen
+
+Steuerung vorbereitet und beschlossen. Somit werden die neuen Vorschriften soweit nötig nach Erlass
 sofort wirksam.
-4
-Die Vorbereitung der Geschäfte obliegt bis zum 6. September 2005
-den folgenden Kommissionen:
-1.
-die Geschäfte der Aufsichtskommission (namentlich die Leistungsaufträge Christoph Merian Stiftung und Zentrale Dienste) einem siebenköpfigen Gremium, welches das Büro des
-Bürgergemeinderats aus der Mitte der Mitglieder der Finanzkommission und der Prüfungskommission wählt;
-2.
-die Geschäfte der Sachkommission Bürgerspital der Kommission des Bürgerspitals, jedoch ohne die Mitglieder des Bürgerrats;
-3.
-die Geschäfte der Sachkommission Sozialhilfe dem Beratungsausschuss der Sozialhilfe der Stadt Basel, jedoch ohne
-die Mitglieder des Bürgerrats;
-4.
-die Geschäfte der Sachkommission Waisenhaus dem Beirat
-für das Waisenhaus, jedoch ohne die Mitglieder des Bürgerrats.
-5
-Die Präsidien der Kommissionen gemäss Abs. 4 werden durch das
-Büro gewählt.
-1
-2
+4 Die Vorbereitung der Geschäfte obliegt bis zum 6. September 2005 den folgenden Kommissionen:
+
+1. die Geschäfte der Aufsichtskommission (namentlich die Leistungsaufträge Christoph Merian
+Stiftung und Zentrale Dienste) einem siebenköpfigen Gremium, welches das Büro des Bürgergemeinderats aus der Mitte der Mitglieder der Finanzkommission und der Prüfungskommission wählt;
+2. die Geschäfte der Sachkommission Bürgerspital der Kommission des Bürgerspitals, jedoch
+ohne die Mitglieder des Bürgerrats;
+3. die Geschäfte der Sachkommission Sozialhilfe dem Beratungsausschuss der Sozialhilfe der
+Stadt Basel, jedoch ohne die Mitglieder des Bürgerrats;
+4. die Geschäfte der Sachkommission Waisenhaus dem Beirat für das Waisenhaus, jedoch ohne
+die Mitglieder des Bürgerrats.
+5 Die Präsidien der Kommissionen gemäss Abs. 4 werden durch das Büro gewählt.
 
 1
