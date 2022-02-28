@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.112"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206744/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/242747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22156"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 169.112
 
 Notariatsverordnung (NV)
-vom 26.04.2006 (Stand 01.06.2021)
+vom 26.04.2006 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 3 Absatz 5, Artikel 4a Absatz 2, Artikel 6 Absatz 2, Artikel 7
@@ -39,24 +39,19 @@ Inhalt
 1
 Das Notariatsregister enthält
 a
-b*
-c*
-d
-e
-f*
-
-1)
-
 die Registernummer,
-die Unternehmens-Identifikationsnummer gemäss dem Bundesgesetz
+b * die Unternehmens-Identifikationsnummer gemäss dem Bundesgesetz
 vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer
 (UIDG)2),
-Name und Vornamen gemäss Pass oder Identitätskarte, das Geburtsdatum und den Heimatort oder die Staatsangehörigkeit der Notarin oder des
+c * Name und Vornamen gemäss Pass oder Identitätskarte, das Geburtsdatum und den Heimatort oder die Staatsangehörigkeit der Notarin oder des
 Notars,
+d
 das Datum der Patentierung,
+e
 das Datum der Eintragung und das Datum der Löschung,
-den Namen, die Adresse und die Rechtsform des Notariatsbüros sowie
+f * den Namen, die Adresse und die Rechtsform des Notariatsbüros sowie
 die Adresse des oder der Zweigbüros,
+1)
 
 BSG 169.11
 SR 431.03
@@ -65,15 +60,15 @@ SR 431.03
 2)
 
 169.112
+
+2
+
 g*
 h
 i
 k
 l
 m
-n*
-
-2
 
 Angaben über die Berufshaftpflichtversicherung,
 die Anzahl der abgegebenen Siegel,
@@ -82,8 +77,7 @@ das Datum, die Dauer und den Grund einer Suspendierung,
 die Mutationen,
 den Aufbewahrungsort der Urschriften- und Testamentensammlung sowie
 des Urschriften- und Testamentenregisters nach der Löschung des Eintrags.
-Name und Adresse des Revisorats.
-
+n * Name und Adresse des Revisorats.
 Art. 3
 Gesuch um Eintragung
 1
@@ -153,8 +147,7 @@ f
 Aktien und Partizipationsscheine müssen auf den Namen lauten und können nur mit Zustimmung des Verwaltungsrats übertragen werden. Stammanteile dürfen nur mit Zustimmung der Gesellschafterversammlung
 übertragen werden.
 g
-Bestimmung in den Statuten oder im Organisationsreglement, wonach
-eine Notarin oder ein Notar fachlich keiner Person ohne Eintrag im Notariatsregister unterstellt ist,
+Bestimmung in den Statuten oder im Organisationsreglement, wonach eine Notarin oder ein Notar fachlich keiner Person ohne Eintrag im Notariatsregister unterstellt ist,
 h
 Statutenbestimmung, wonach nur aktiv in der Gesellschaft tätige Personen zum Kreis der Aktionärinnen und Aktionäre oder Gesellschafterinnen
 und Gesellschafter gehören. Vorbehalten bleibt einzig die zu befristende
@@ -201,8 +194,9 @@ Absatz 1 Buchstaben c, d, e und h verletzt,
 b
 Verweigerungspflicht des obersten Leitungsorgans bzw. der Gesellschafterversammlung eines Erwerbs durch Personen, die keine Erklärung abgeben, wonach sie die Gesellschaftsanteile auf eigenen Namen und eigene Rechnung erwerben,
 c
-Pflicht des obersten Leitungsorgans bzw. der Gesellschafterversammlung,
-die Zustimmung zum Erwerb zu verweigern und die Übernahme zum wirklichen Wert oder vertraglich vereinbarten Wert anzubieten, sofern Personen ohne Eintrag im Notariatsregister Gesellschaftsanteile durch Erbgang, Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erwerben und deswegen die Voraussetzungen gemäss Artikel 3a Absatz 1
+Pflicht des obersten Leitungsorgans bzw. der Gesellschafterversammlung, die Zustimmung zum Erwerb zu verweigern und die Übernahme
+zum wirklichen Wert oder vertraglich vereinbarten Wert anzubieten, sofern
+Personen ohne Eintrag im Notariatsregister Gesellschaftsanteile durch Erbgang, Erbteilung, eheliches Güterrecht oder Zwangsvollstreckung erwerben und deswegen die Voraussetzungen gemäss Artikel 3a Absatz 1
 Buchstaben c, d, e oder h nicht mehr erfüllt wären,
 d
 Ausschluss der Nutzniessung an Gesellschaftsanteilen.
@@ -235,8 +229,7 @@ Ausweise anderer Kantone
 1
 Die Aufsichtsbehörde anerkennt anstelle des bernischen Notariatspatents
 Ausweise eines anderen Kantons über die Befähigung von Urkundspersonen
-als Voraussetzung für die Eintragung in das Notariatsregister, sofern die Ausbildung und die Prüfungen gleichwertig sind und der andere Kanton Gegenrecht
-hält. *
+als Voraussetzung für die Eintragung in das Notariatsregister, sofern die Ausbildung und die Prüfungen gleichwertig sind und der andere Kanton Gegenrecht hält. *
 Art. 5
 Unterschrift
 1
@@ -253,8 +246,7 @@ Art. 6
 Veröffentlichung
 1
 Eintragung und Löschung der Notarin oder des Notars im Notariatsregister
-werden im Amtsblatt des Kantons Bern und im Feuille officielle du Jura bernois
-veröffentlicht.
+werden im Amtsblatt veröffentlicht. *
 2
 
 Die Namen und die Geschäftsadressen der eingetragenen Notarinnen und
@@ -313,7 +305,8 @@ Mit dem Notariatsberuf ist nur eine gelegentlich ausgeübte Liegenschaftsvermitt
 2
 
 Eine gelegentliche Ausübung der Liegenschaftsvermittlung liegt in der Regel
-vor, wenn zwischen Auftragsgeberin oder Auftraggeber und der Person mit Eintrag im Notariatsregister bereits ein anderes Klientenverhältnis bestand.
+vor, wenn zwischen Auftragsgeberin oder Auftraggeber und der Person mit
+Eintrag im Notariatsregister bereits ein anderes Klientenverhältnis bestand.
 
 7
 
@@ -332,9 +325,7 @@ Art. 11
 1
 Die Berufshaftpflichtversicherung ist bei einer Versicherungsgesellschaft mit
 Sitz in der Schweiz abzuschliessen und muss folgende Anforderungen erfüllen:
-a*
-
-Die Versicherungssumme für die Haftung aus haupt- und nebenberuflicher Tätigkeit beträgt für Vermögensschäden mindestens zwei Millionen
+a * Die Versicherungssumme für die Haftung aus haupt- und nebenberuflicher Tätigkeit beträgt für Vermögensschäden mindestens zwei Millionen
 Franken pro Jahr und pro zu versichernde Person mit Eintrag im Notariatsregister, wobei sich die Versicherungssumme um eine Million Franken
 pro Jahr und pro zusätzlicher Person erhöht, wenn in einem Notariat mehr
 als zwei Personen mit Eintrag im Notariatsregister zu versichern sind,
@@ -353,7 +344,8 @@ Art. 12
 1
 Das Berufssiegel enthält das Kantonswappen, eingerahmt vom Text «N. N.
 Notarin des Kantons Bern» oder «N. N. Notar des Kantons Bern» sowie die
-Registernummer der Notarin oder des Notars und die Siegelnummer. Im Übrigen bestimmt die Aufsichtsbehörde die Form, Art und zulässige Anzahl der Siegel. Sie gibt die Berufssiegel zum Selbstkostenpreis ab. *
+Registernummer der Notarin oder des Notars und die Siegelnummer. Im Übrigen bestimmt die Aufsichtsbehörde die Form, Art und zulässige Anzahl der
+Siegel. Sie gibt die Berufssiegel zum Selbstkostenpreis ab. *
 2
 
 Es dürfen keine anderen Siegel verwendet werden.
@@ -374,8 +366,8 @@ zu hinterlegen. Bei der Löschung des Eintrags im Notariatsregister sind sie der
 Aufsichtsbehörde umgehend abzuliefern. *
 5
 
-Die Aufsichtsbehörde meldet die Suspendierung und Löschung eines Eintrags
-im Notariatsregister soweit notwendig dem Schweizerischen Register der Urkundspersonen (UPREG). *
+Die Aufsichtsbehörde meldet die Suspendierung und Löschung eines Eintrags im Notariatsregister soweit notwendig dem Schweizerischen Register der
+Urkundspersonen (UPREG). *
 
 1.5 Notariatsbüro
 Art. 13
@@ -431,8 +423,7 @@ Die Aufsichtsbehörde trifft, wenn nötig, Anordnungen zur Sicherstellung der
 Urschriften- und Testamentensammlung, des Urschriften- und Testamentenregisters, der Buchhaltung, der zusätzlich zu führenden Kontrollen sowie der anvertrauten Vermögenswerte. *
 4
 
-Führt eine andere Notarin oder ein anderer Notar die Geschäfte oder das
-Büro weiter, können ihr oder ihm diese Akten und Vermögenswerte in ihre oder
+Führt eine andere Notarin oder ein anderer Notar die Geschäfte oder das Büro weiter, können ihr oder ihm diese Akten und Vermögenswerte in ihre oder
 seine Verantwortung übergeben werden. Es ist ein Übergabeprotokoll zu erstellen.
 5
 
@@ -517,8 +508,8 @@ Art. 17c *
 
 Formen der Führung der Testamentensammlung und des Testamentenregisters
 1
-Die Testamentensammlung und das Testamentenregister können für jede Notarin oder jeden Notar einzeln oder gesamthaft für das gesamte Notariatsbüro
-geführt werden. Mischlösungen sind nicht zulässig.
+Die Testamentensammlung und das Testamentenregister können für jede
+Notarin oder jeden Notar einzeln oder gesamthaft für das gesamte Notariatsbüro geführt werden. Mischlösungen sind nicht zulässig.
 2
 
 Werden die Testamentensammlung und das Testamentenregister gesamthaft
@@ -553,8 +544,8 @@ ein nach Namen alphabetisch geführtes Inhaltsverzeichnis.
 
 2
 
-Für Ausfertigungen von Eheverträgen sowie für Vorsorgeaufträge gilt Absatz 1
-sinngemäss.
+Für Ausfertigungen von Eheverträgen sowie für Vorsorgeaufträge gilt Absatz
+1 sinngemäss.
 
 2 Aufsicht
 2.1 Revision
@@ -574,7 +565,7 @@ Für die Eignungsanerkennung muss eine Person oder eine Organisation folgende Vo
 a
 
 Zulassung als Revisorin oder Revisor gemäss Artikel 5 des Bundesgesetzes vom 16. Dezember 2005 über die Zulassung und Beaufsichtigung der
-Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG)1)),
+Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG)3)),
 b
 Ausweis über Spezialkenntnisse des Notariatsrechts.
 3a
@@ -594,7 +585,7 @@ die ordnungsgemässe Durchführung der Revisionen der Notariatsbüros.
 2
 
 a
-1)
+3)
 
 Der ständige Revisionsausschuss
 sichtet die Revisionsberichte der Revisorinnen und Revisoren und
@@ -648,11 +639,9 @@ Gegenstand
 1
 Die Revisorinnen und Revisoren prüfen die Einhaltung der gesetzlichen Vorschriften. Sie prüfen insbesondere *
 a
-b*
-c
-
 die Räume und die Infrastruktur des Notariatsbüros,
-das Bestehen der Berufshaftpflichtversicherung,
+b * das Bestehen der Berufshaftpflichtversicherung,
+c
 die Testamentensammlung und das Testamentenregister,
 
 169.112
@@ -736,9 +725,7 @@ Art. 24
 Kontrollen
 1
 Zusätzlich zur Buchhaltung sind folgende Kontrollen zu führen:
-a*
-
-eine nach Geschäften geführte Leistungserfassung über Gebühren,
+a * eine nach Geschäften geführte Leistungserfassung über Gebühren,
 Honorare und Auslagen,
 b * eine chronologisch mit durchlaufender Nummerierung geführte Wertschriftenkontrolle mit separatem alphabetischem Register,
 c
@@ -777,7 +764,8 @@ die Zahlungsbereitschaft sind alle drei Monate, spätestens dreissig Tage nach
 dem jeweiligen Quartalsende, zu erstellen. *
 2a
 
-Die Dokumente gemäss Absatz 2 sind von der Notarin oder vom Notar zu datieren und zu unterzeichnen. Umfasst eine Buchhaltung mehrere Notarinnen
+Die Dokumente gemäss Absatz 2 sind von der Notarin oder vom Notar zu
+datieren und zu unterzeichnen. Umfasst eine Buchhaltung mehrere Notarinnen
 oder Notare, müssen die Dokumente mindestens von zwei Notarinnen oder
 Notaren unterzeichnet und datiert werden. *
 3
@@ -937,7 +925,7 @@ In der Urkunde ist auf Ausweise von Vertreterinnen und Vertretern sowie auf
 alle anderen Beilagen zu verweisen.
 5
 
-Urkunden, die sich auf ein Grundstück beziehen, müssen dieses genau bezeichnen und bei dessen rechtsgeschäftlicher Übertragung die ganze grundbuchliche Beschreibung enthalten. Bei Vermögensübertragungen gemäss Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG1)) und Erbgangsurkunden genügt
+Urkunden, die sich auf ein Grundstück beziehen, müssen dieses genau bezeichnen und bei dessen rechtsgeschäftlicher Übertragung die ganze grundbuchliche Beschreibung enthalten. Bei Vermögensübertragungen gemäss Bundesgesetz vom 3. Oktober 2003 über Fusion, Spaltung, Umwandlung und Vermögensübertragung (Fusionsgesetz, FusG4)) und Erbgangsurkunden genügt
 die genaue Bezeichnung. *
 6
 
@@ -956,7 +944,7 @@ entsprechenden Text zulässig.
 Es dürfen keine Abkürzungen verwendet werden, die nicht allgemein bekannt
 sind.
 
-1)
+4)
 
 SR 221.301
 
@@ -999,8 +987,7 @@ Format DIN A4 zu verwenden.
 
 3
 
-Die Aufsichtsbehörde kann Weisungen über die Qualität des Urkundenpapiers
-erlassen. *
+Die Aufsichtsbehörde kann Weisungen über die Qualität des Urkundenpapiers erlassen. *
 Art. 38
 Unselbstständige Urkunden *
 1
@@ -1012,14 +999,14 @@ c
 d
 e*
 
-1)
+5)
 
 Beglaubigungen,
 Bescheinigungen,
 Bürgschaftsurkunden,
 Wechselproteste,
 eidesstattliche Erklärungen, Gelübde und andere Urkunden gemäss Artikel 11 Absatz 3 des Bundesgesetzes vom 18. Dezember 1987 über das
-Internationale Privatrecht (IPRG)1) zur Rechtswahrung im Ausland.
+Internationale Privatrecht (IPRG)5) zur Rechtswahrung im Ausland.
 
 SR 291
 
@@ -1095,7 +1082,7 @@ Auf Verlangen der Berechtigten hat die Notarin oder der Notar eine Kopie der
 ausgehändigten Urschrift in der Urschriftensammlung aufzubewahren.
 5
 
-Die Urschriften von Verfügungen von Todes wegen und von Vorsorgeaufträgen gemäss Artikel 360 des Schweizerischen Zivilgesetzbuches (ZGB) 1) sind
+Die Urschriften von Verfügungen von Todes wegen und von Vorsorgeaufträgen gemäss Artikel 360 des Schweizerischen Zivilgesetzbuches (ZGB) 6) sind
 auf Verlangen der Testatorin oder dem Testator oder den Vertragsparteien beziehungsweise der auftraggebenden Person zum Zweck der Vernichtung auszuhändigen. Die Notarin oder der Notar nimmt hierüber ein Verbal auf, das sie
 oder er anstelle der ausgehändigten Urschrift der Urschriftensammlung beifügt.
 Werden solche Urschriften nach Schliessung des Büros nicht von einer Büronachfolgerin oder einem Büronachfolger aufbewahrt, gilt diese Bestimmung
@@ -1114,10 +1101,10 @@ einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungs
 beruht.
 4
 
-Für die technischen Anforderungen und das Verfahren gelten die Bestimmungen der Verordnung des Bundesrates vom 23. September 2011 über die elektronische öffentliche Beurkundung (EÖBV)2).
+Für die technischen Anforderungen und das Verfahren gelten die Bestimmungen der Verordnung des Bundesrates vom 23. September 2011 über die elektronische öffentliche Beurkundung (EÖBV)7).
 
-1)
-2)
+6)
+7)
 
 SR 210
 SR 943.033
@@ -1168,10 +1155,10 @@ sie Willenserklärungen enthält. Grundstückbeschreibungen in öffentlichen Urk
 
 Bei Bürgschaften, Bürgschaftsversprechen und den besondern Vollmachten
 zur Eingehung einer Bürgschaft (Art. 493 Abs. 2 und 6 des Obligationenrechts
-[OR]1)) kann die Notarin oder der Notar anstelle der Vorlesung die Urkunde der
+[OR]8)) kann die Notarin oder der Notar anstelle der Vorlesung die Urkunde der
 Urkundspartei zum Lesen geben. Die Urkundspartei hat die Urkunde in Gegenwart der Notarin oder des Notars zu lesen, welche oder welcher sich davon
 überzeugt, dass die Urkundspartei die Urkunde liest. *
-1)
+8)
 
 SR 220
 
@@ -1187,9 +1174,8 @@ Art. 47
 Ausserordentliche Verfahren
 1
 Versteht eine Urkundspartei die Urkundssprache nicht hinreichend, ist ihr die
-Urkunde durch die Notarin, den Notar, eine Übersetzerin oder einen Übersetzer
-in eine ihr bekannte Sprache genau zu übersetzen. Die Übersetzerin oder der
-Übersetzer hat der Notarin oder dem Notar zu bestätigen, dass die Urkundspartei durch die Übersetzung genaue Kenntnis vom Inhalt der Urkunde erhalten hat und ihr zustimmt.
+Urkunde durch die Notarin, den Notar, eine Übersetzerin oder einen Übersetzer in eine ihr bekannte Sprache genau zu übersetzen. Die Übersetzerin oder
+der Übersetzer hat der Notarin oder dem Notar zu bestätigen, dass die Urkundspartei durch die Übersetzung genaue Kenntnis vom Inhalt der Urkunde erhalten hat und ihr zustimmt.
 2
 
 Kann eine Urkundspartei nicht hören, gibt ihr die Notarin oder der Notar die
@@ -1343,15 +1329,7 @@ kann sie oder er die Schätzung selber vornehmen, sofern nicht eine Urkundsparte
 3
 
 Die Vorschriften der Verordnung vom 18. Oktober 2000 über die Errichtung
-des Inventars1) bleiben vorbehalten.
-
-1)
-
-BSG 214.431.1
-
-169.112
-
-28
+des Inventars9) bleiben vorbehalten.
 
 3.3.4 Eröffnung von Verfügungen von Todes wegen
 Art. 56
@@ -1364,22 +1342,32 @@ Art. 57
 Eröffnung letztwilliger Verfügungen
 1
 Die Eröffnung letztwilliger Verfügungen und das Ausstellen von Erbenscheinen für testamentarisch eingesetzte Erben durch die Notarin oder den Notar
-richtet sich nach den Bestimmungen der Artikel 557 bis 559 ZGB 1). Die Eröffnung erfolgt schriftlich. *
+richtet sich nach den Bestimmungen der Artikel 557 bis 559 ZGB 10). Die Eröffnung erfolgt schriftlich. *
 2
 
 Ist bei der Gemeinde keine letztwillige Verfügung hinterlegt und wird ihr eine
 solche auch nicht eingeliefert, lässt sich die Notarin oder der Notar diesen Umstand bescheinigen und eröffnet die sich bei ihr oder ihm befindliche letztwillige
 Verfügung. *
+
+9)
+10)
+
+BSG 214.431.1
+SR 210
+
+169.112
+
+28
+
 3
 
 Ist eine letztwillige Verfügung bei der Gemeinde hinterlegt oder wird sie dieser
-eingeliefert, kann der Gemeinderat oder die von der Gemeinde dafür bezeichnete Behörde die Eröffnung der Notarin oder dem Notar übertragen. Erfolgt keine Übertragung, hat die Notarin oder der Notar eine sich bei ihr oder ihm be findliche letztwillige Verfügung dem Gemeinderat oder der von der Gemeinde
+eingeliefert, kann der Gemeinderat oder die von der Gemeinde dafür bezeichnete Behörde die Eröffnung der Notarin oder dem Notar übertragen. Erfolgt keine Übertragung, hat die Notarin oder der Notar eine sich bei ihr oder ihm befindliche letztwillige Verfügung dem Gemeinderat oder der von der Gemeinde
 dafür bezeichneten Behörde zur Eröffnung zuzustellen. *
 3a
 
 Bei Delegation der Eröffnung an eine Notarin oder einen Notar, haben diese
-dem Gemeinderat oder der von der Gemeinde dafür bezeichneten Behörde
-eine Kopie des Eröffnungsschreibens zuzustellen. *
+dem Gemeinderat oder der von der Gemeinde dafür bezeichneten Behörde eine Kopie des Eröffnungsschreibens zuzustellen. *
 4
 
 Sind letztwillige Verfügungen bei mehreren Notarinnen oder Notaren hinterlegt oder werden diesen eingeliefert, bestimmt der Gemeinderat oder die von
@@ -1388,15 +1376,6 @@ Art. 58
 Eröffnung von Erbverträgen
 1
 Erbverträge sind durch die Notarin oder den Notar zu eröffnen.
-
-1)
-
-SR 210
-
-29
-
-169.112
-
 2
 
 Sind Erbverträge bei mehreren Notarinnen oder Notaren hinterlegt oder werden diesen eingeliefert, bestimmt der Gemeinderat oder die von der Gemeinde
@@ -1415,40 +1394,37 @@ Vorbereitung
 1
 Die Notarin oder der Notar setzt die schriftlichen, von der Versteigerin oder
 vom Versteigerer zu unterzeichnenden Steigerungsbedingungen für die freiwillige öffentliche Versteigerung auf und veranlasst die gesetzlich vorgeschriebene Bekanntmachung.
+
+29
+
+169.112
+
 Art. 60
 Verfahren
 1
-Zu Beginn der Versteigerung stellt die Notarin oder der Notar die Anwesenheit
-der amtlich mitwirkenden Personen sowie der Versteigerin oder des Versteigerers oder ihrer Vertreterinnen oder Vertreter fest und verliest die Steigerungsbedingungen, die während des ganzen Verfahrens zur freien Einsicht öffentlich
-aufgelegt bleiben. Danach lässt sie oder er den Ausruf vornehmen.
+Zu Beginn der Versteigerung stellt die Notarin oder der Notar die Anwesenheit der amtlich mitwirkenden Personen sowie der Versteigerin oder des Versteigerers oder ihrer Vertreterinnen oder Vertreter fest und verliest die Steigerungsbedingungen, die während des ganzen Verfahrens zur freien Einsicht öffentlich aufgelegt bleiben. Danach lässt sie oder er den Ausruf vornehmen.
 2
 
 Über den Verlauf der Versteigerung führt die Notarin oder der Notar ein Protokoll. Diese öffentliche Urkunde hat namentlich zu enthalten
 a
 b
 c
-d
-e
-f
-g
 
 das Datum und den Ort der Versteigerung sowie ihren Gegenstand,
 die Art und den Zeitpunkt der öffentlichen Bekanntmachung,
 die Feststellung, dass die in Absatz 1 genannten Personen während des
 ganzen Verfahrens anwesend gewesen sind,
+d
 die Feststellung, dass die Notarin oder der Notar die Steigerungsbedingungen verlesen hat und dass diese danach öffentlich aufgelegt worden
 sind,
+e
 die Tageszeit der Eröffnung der Versteigerung und des Zuschlages sowie
 allfälliger Unterbrechungen der Versteigerung,
+f
 den Betrag der Angebote, die den allenfalls in den Steigerungsbedingungen genannten Mindestbetrag erreichen oder übersteigen,
+g
 die Feststellung, zu welchem Betrag und an wen der Zuschlag erfolgt ist,
-
-169.112
-
-30
-
 h
-
 die für die Urkundsparteien vorgeschriebenen Angaben der Erwerberin
 oder des Erwerbers.
 3
@@ -1468,6 +1444,10 @@ Bei der Versteigerung von Fahrnis muss die Versteigerin oder der Versteigerer we
 Das Protokoll wird von der Notarin oder vom Notar und von der Ausruferin
 oder vom Ausrufer unterzeichnet und braucht nur die Angebote zu enthalten,
 zu welchen der Zuschlag erfolgt ist.
+
+169.112
+
+30
 
 3.3.6 Beglaubigungen
 Art. 62
@@ -1491,15 +1471,11 @@ Kopie
 Die Beglaubigung einer Kopie besteht in der Bescheinigung der Notarin oder
 des Notars, dass diese ein ihr oder ihm vorgewiesenes Dokument vollständig
 und unverändert wiedergibt. Enthält die Kopie nur einen Auszug, ist dieser Umstand zu vermerken.
-
-31
-
-169.112
-
 2
 
-In der Bescheinigung ist anzugeben, ob das der Notarin oder dem Notar vorgewiesene Dokument eine Originalurkunde, eine beglaubigte oder unbeglaubigte Kopie gewesen ist, wenn dies aus der Kopie nicht ersichtlich ist. Weiter ist
-in der Bescheinigung anzugeben, ob das zu beglaubigende Dokument der Notarin oder dem Notar elektronisch oder auf Papier vorgelegt worden ist. *
+In der Bescheinigung ist anzugeben, ob das der Notarin oder dem Notar vorgewiesene Dokument eine Originalurkunde, eine beglaubigte oder unbeglaubigte Kopie gewesen ist, wenn dies aus der Kopie nicht ersichtlich ist. Weiter
+ist in der Bescheinigung anzugeben, ob das zu beglaubigende Dokument der
+Notarin oder dem Notar elektronisch oder auf Papier vorgelegt worden ist. *
 3
 
 Bei Abschriften sind die im vorgewiesenen Dokument enthaltenen Beisätze,
@@ -1515,6 +1491,11 @@ Datum
 Die Beglaubigung eines Datums besteht in der Bescheinigung der Notarin
 oder des Notars, wann und durch wen ihr oder ihm eine Urkunde vorgelegt
 worden ist.
+
+31
+
+169.112
+
 2
 
 Bei Beglaubigung eines Datums eines elektronischen Dokuments sind Artikel
@@ -1525,8 +1506,7 @@ Art. 65
 Erste Ausfertigung
 1
 Die Notarin oder der Notar erstellt von Urschriften, welche in ihrer oder seiner
-Verwahrung bleiben, auf Verlangen für jede Beteiligte oder jeden Beteiligten
-eine Ausfertigung als Beweismittel.
+Verwahrung bleiben, auf Verlangen für jede Beteiligte oder jeden Beteiligten eine Ausfertigung als Beweismittel.
 2
 
 Soll die Urkunde zur Eintragung in einem öffentlichen Register angemeldet
@@ -1538,14 +1518,9 @@ welcher Form sie oder er Ausfertigungen erstellt hat. *
 Art. 66
 Weitere Ausfertigungen
 1
-Weitere Ausfertigungen darf die Notarin oder der Notar nur erstellen, wenn ein
-schutzwürdiges Interesse glaubhaft gemacht wird und ein Missbrauch nicht zu
-befürchten ist.
-
-169.112
-
-32
-
+Weitere Ausfertigungen darf die Notarin oder der Notar nur erstellen, wenn
+ein schutzwürdiges Interesse glaubhaft gemacht wird und ein Missbrauch nicht
+zu befürchten ist.
 Art. 67
 Neuausfertigung
 1
@@ -1558,12 +1533,16 @@ Die Ausfertigung ist eine wortgetreue Wiedergabe des Textes der bereinigten
 Urschrift.
 2
 
-Gibt eine Ausfertigung im Hinblick auf ihre Zweckbestimmung die Urschrift nur
-teilweise wieder, ist ausdrücklich zu erwähnen, dass es sich um eine Teilausfertigung handelt.
+Gibt eine Ausfertigung im Hinblick auf ihre Zweckbestimmung die Urschrift
+nur teilweise wieder, ist ausdrücklich zu erwähnen, dass es sich um eine Teilausfertigung handelt.
 3
 
 Beilagen zur Urschrift sind der Ausfertigung in beglaubigten Kopien oder Auszügen nachzutragen oder beizufügen, soweit es für den Zweck der Ausfertigung erforderlich oder durch andere Erlasse vorgeschrieben ist.
+
+169.112
 4
+
+32
 
 Die Ausfertigung hat ferner zu enthalten
 
@@ -1593,10 +1572,6 @@ Wird eine Urschrift elektronisch ausgefertigt, muss diese die Angaben gemäss Ar
 Die qualifizierte elektronische Signatur gilt als Unterschrift der Notarin oder
 des Notars gemäss Artikel 68 Absatz 4 Buchstabe f.
 
-33
-
-169.112
-
 3.5 Urschriftenregister
 Art. 69
 Eintragung
@@ -1611,13 +1586,17 @@ Führung
 Sofern das Urschriftenregister nicht in elektronischer Form geführt
 wird, kann es als gebundenes Buch oder im Loseblattsystem geführt werden. *
 2
+3
 
 …*
 
-3
-
 Die Aufsichtsbehörde kann Weisungen über die Führung und Aufbewahrung
 des Registers erlassen. *
+
+33
+
+169.112
+
 Art. 71
 Inhalt
 1
@@ -1652,11 +1631,6 @@ Die bis zum Inkrafttreten dieser Verordnung abgegebenen Berufssiegel dürfen wei
 
 Verlangt die Notarin oder der Notar ein zusätzliches Berufssiegel, wird dieses
 in der neuen Form abgegeben.
-
-169.112
-
-34
-
 Art. 74
 Aufhebung von Erlassen
 1
@@ -1672,12 +1646,21 @@ Beschluss des Regierungsrates vom 15. Mai 1942 betreffend die Gebühren für die
 Art. 75
 Inkrafttreten
 1
-Diese Verordnung tritt zusammen mit dem Notariatsgesetz vom 22. November 2005 (NG1)) in Kraft.
+Diese Verordnung tritt zusammen mit dem Notariatsgesetz vom 22. November 2005 (NG11)) in Kraft.
+
+11)
+
+BSG 169.11
+
+169.112
+
+34
 
 T1 Übergangsbestimmungen der Änderung vom 19.09.2012 *
 Art. T1-1 *
 1
-Notarinnen und Notare, die bei Inkrafttreten dieser Änderung im Notariatsregister eingetragen sind und deren Berufshaftpflichtversicherung die Anforderungen von Artikel 11 Buchstaben a und c noch nicht erfüllt, haben innerhalb eines Jahres seit dem Zeitpunkt des Inkrafttretens der Justiz-, Gemeinde- und
+Notarinnen und Notare, die bei Inkrafttreten dieser Änderung im Notariatsregister eingetragen sind und deren Berufshaftpflichtversicherung die Anforderungen von Artikel 11 Buchstaben a und c noch nicht erfüllt, haben innerhalb
+eines Jahres seit dem Zeitpunkt des Inkrafttretens der Justiz-, Gemeinde- und
 Kirchendirektion den Nachweis einzureichen, dass diese Anforderungen erfüllt
 sind.
 2
@@ -1695,14 +1678,8 @@ auf eine Leistungsvereinbarung durch den Verband bernischer Notare (VbN).
 Die Revisionskommission des Verbands bernischer Notare übernimmt bis am
 31. Dezember 2022 die Funktion des ständigen Revisionsausschusses gemäss Artikel 18a.
 
-1)
-
-BSG 169.11
-
-35
 Bern, 26. April 2006
 
-169.112
 Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
@@ -1710,9 +1687,9 @@ Der Staatsschreiber: Nuspliger
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 18. Mai
 2006
 
-169.112
+35
 
-36
+169.112
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1935,7 +1912,7 @@ BAG-Fundstelle
 20-091
 20-091
 
-37
+169.112
 Beschluss
 02.09.2020
 02.09.2020
@@ -1983,7 +1960,7 @@ Beschluss
 28.04.2021
 28.04.2021
 
-169.112
+36
 Inkrafttreten
 01.11.2020
 01.11.2020
@@ -2172,7 +2149,7 @@ BAG-Fundstelle
 21-040
 21-040
 
-169.112
+37
 Beschluss
 28.04.2021
 28.04.2021
@@ -2220,7 +2197,7 @@ Beschluss
 28.04.2021
 28.04.2021
 
-38
+169.112
 Inkrafttreten
 01.06.2021
 01.06.2021
@@ -2409,7 +2386,7 @@ BAG-Fundstelle
 21-040
 21-040
 
-39
+169.112
 Beschluss
 28.04.2021
 28.04.2021
@@ -2444,8 +2421,9 @@ Beschluss
 28.04.2021
 28.04.2021
 28.04.2021
+02.02.2022
 
-169.112
+38
 Inkrafttreten
 01.06.2021
 01.06.2021
@@ -2480,6 +2458,7 @@ Inkrafttreten
 01.06.2021
 01.06.2021
 01.06.2021
+01.03.2022
 
 Element
 Art. 28 Abs. 6
@@ -2515,6 +2494,7 @@ Art. 70 Abs. 3
 Art. 72 Abs. 1
 Titel T2
 Art. T2-1
+Art. 6 Abs. 1
 
 Änderung
 geändert
@@ -2550,6 +2530,7 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
 
 BAG-Fundstelle
 21-040
@@ -2585,10 +2566,11 @@ BAG-Fundstelle
 21-040
 21-040
 21-040
+22-010
+
+39
 
 169.112
-
-40
 
 Änderungstabelle - nach Artikel
 Element
@@ -2619,6 +2601,7 @@ Art. 5 Abs. 2
 Art. 5 Abs. 2
 Art. 5 Abs. 3
 Art. 5 Abs. 3
+Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 2
 Titel 1.2
@@ -2633,7 +2616,6 @@ Art. 10b
 Art. 10c
 Art. 11 Abs. 1, a
 Art. 11 Abs. 1, a
-Art. 11 Abs. 1, c
 
 Beschluss
 26.04.2006
@@ -2663,6 +2645,7 @@ Beschluss
 28.04.2021
 02.09.2020
 28.04.2021
+02.02.2022
 02.09.2020
 28.04.2021
 28.04.2021
@@ -2677,7 +2660,6 @@ Beschluss
 28.04.2021
 19.09.2012
 28.04.2021
-19.09.2012
 
 Inkrafttreten
 01.07.2006
@@ -2707,6 +2689,7 @@ Inkrafttreten
 01.06.2021
 01.11.2020
 01.06.2021
+01.03.2022
 01.11.2020
 01.06.2021
 01.06.2021
@@ -2721,7 +2704,6 @@ Inkrafttreten
 01.06.2021
 01.01.2013
 01.06.2021
-01.01.2013
 
 Änderung
 Erstfassung
@@ -2753,6 +2735,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -2765,7 +2748,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 06-59
@@ -2795,6 +2777,7 @@ BAG-Fundstelle
 21-040
 20-091
 21-040
+22-010
 20-091
 21-040
 21-040
@@ -2809,10 +2792,10 @@ BAG-Fundstelle
 21-040
 12-77
 21-040
-12-77
 
-41
+169.112
 Element
+Art. 11 Abs. 1, c
 Art. 11 Abs. 1, c
 Art. 11 Abs. 1, c
 Art. 11 Abs. 2
@@ -2857,10 +2840,10 @@ Art. 18 Abs. 3
 Art. 18 Abs. 3a
 Art. 18 Abs. 4
 Art. 18 Abs. 5
-Art. 18a
 
-169.112
+40
 Beschluss
+19.09.2012
 02.09.2020
 28.04.2021
 28.04.2021
@@ -2899,7 +2882,6 @@ Beschluss
 28.04.2021
 28.04.2021
 02.09.2020
-28.04.2021
 28.04.2021
 28.04.2021
 28.04.2021
@@ -2908,6 +2890,7 @@ Beschluss
 28.04.2021
 
 Inkrafttreten
+01.01.2013
 01.11.2020
 01.06.2021
 01.06.2021
@@ -2946,7 +2929,6 @@ Inkrafttreten
 01.06.2021
 01.06.2021
 01.11.2020
-01.06.2021
 01.06.2021
 01.06.2021
 01.06.2021
@@ -2955,6 +2937,7 @@ Inkrafttreten
 01.06.2021
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2994,7 +2977,6 @@ eingefügt
 Titel geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3002,6 +2984,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-77
 20-091
 21-040
 21-040
@@ -3040,7 +3023,6 @@ BAG-Fundstelle
 21-040
 21-040
 20-091
-21-040
 21-040
 21-040
 21-040
@@ -3048,8 +3030,9 @@ BAG-Fundstelle
 21-040
 21-040
 
-169.112
+41
 Element
+Art. 18a
 Art. 19 Abs. 1a
 Art. 19 Abs. 2
 Art. 19 Abs. 3
@@ -3094,12 +3077,12 @@ Art. 41 Abs. 1
 Art. 42 Abs. 1
 Art. 42 Abs. 5
 Art. 42 Abs. 5
-Art. 42a
 
-42
+169.112
 Beschluss
 28.04.2021
 28.04.2021
+28.04.2021
 02.09.2020
 28.04.2021
 28.04.2021
@@ -3142,11 +3125,11 @@ Beschluss
 28.04.2021
 19.09.2012
 28.04.2021
-19.09.2012
 
 Inkrafttreten
 01.06.2021
 01.06.2021
+01.06.2021
 01.11.2020
 01.06.2021
 01.06.2021
@@ -3189,10 +3172,10 @@ Inkrafttreten
 01.06.2021
 01.01.2013
 01.06.2021
-01.01.2013
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -3236,11 +3219,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 21-040
 21-040
+21-040
 20-091
 21-040
 21-040
@@ -3283,10 +3266,10 @@ BAG-Fundstelle
 21-040
 12-77
 21-040
-12-77
 
-43
+169.112
 Element
+Art. 42a
 Art. 42a Abs. 2
 Art. 46 Abs. 1
 Art. 46 Abs. 2
@@ -3321,8 +3304,9 @@ Art. T1-1
 Titel T2
 Art. T2-1
 
-169.112
+42
 Beschluss
+19.09.2012
 28.04.2021
 28.04.2021
 28.04.2021
@@ -3358,6 +3342,7 @@ Beschluss
 28.04.2021
 
 Inkrafttreten
+01.01.2013
 01.06.2021
 01.06.2021
 01.06.2021
@@ -3393,6 +3378,7 @@ Inkrafttreten
 01.06.2021
 
 Änderung
+eingefügt
 geändert
 geändert
 geändert
@@ -3428,6 +3414,7 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+12-77
 21-040
 21-040
 21-040

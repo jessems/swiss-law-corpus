@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.112"
 title: "Notariatsverordnung"
 lang: "fr"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206744/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/242747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22156"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le notariat (ON)
-du 26.04.2006 (état au 01.06.2021)
+du 26.04.2006 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 3, alinéa 5, 4a, alinéa 2, 6, alinéa 2, 7, alinéa 2, 9, alinéa 2, 14,
@@ -39,24 +39,19 @@ Contenu
 1
 Le registre des notaires contient
 a
-b*
-c*
-d
-e
-f*
-
-1)
-
 le numéro d’enregistrement,
-le numéro d’identification des entreprises conformément à la loi fédérale
-du 18 juin 2010 sur le numéro d’identification des entreprises (LIDE) 2),
-le nom et les prénoms tels qu’ils figurent sur le passeport ou la carte
+b * le numéro d’identification des entreprises conformément à la loi fédérale
+du 18 juin 2010 sur le numéro d’identification des entreprises (LIDE)2),
+c * le nom et les prénoms tels qu’ils figurent sur le passeport ou la carte
 d’identité, la date de naissance, le lieu d’origine ou la nationalité du ou de
 la notaire,
+d
 la date de l’obtention du brevet,
+e
 la date de l’inscription et celle de la radiation,
-le nom, l’adresse et la forme juridique de l’étude de notaire ainsi que
+f * le nom, l’adresse et la forme juridique de l’étude de notaire ainsi que
 l’adresse de son étude annexe ou de ses études annexes,
+1)
 
 RSB 169.11
 RS 431.03
@@ -65,15 +60,15 @@ RS 431.03
 2)
 
 169.112
+
+2
+
 g*
 h
 i
 k
 l
 m
-n*
-
-2
 
 les informations sur l’assurance responsabilité civile professionnelle,
 le nombre de sceaux délivrés,
@@ -83,8 +78,7 @@ les mutations,
 le lieu de conservation des recueils des minutes et des testaments ainsi
 que des répertoires des minutes et des testaments après la radiation de
 l’inscription.
-le nom et l’adresse du réviseur ou de la réviseuse.
-
+n * le nom et l’adresse du réviseur ou de la réviseuse.
 Art. 3
 Demande d’inscription
 1
@@ -222,7 +216,7 @@ de déclaration précisant qu’elles acquièrent les parts sociales en leur
 propre nom et pour leur propre compte;
 l’obligation, pour l’organe de direction suprême ou pour l’assemblée des
 associés, de refuser le consentement à l’acquisition et d’offrir la reprise à
-la valeur réelle ou à celle dont il a été convenu par contrat, dans la me sure où les personnes non inscrites au registre des notaires acquièrent
+la valeur réelle ou à celle dont il a été convenu par contrat, dans la mesure où les personnes non inscrites au registre des notaires acquièrent
 des parts sociales par succession, par partage successoral, en vertu du
 régime matrimonial ou dans une procédure d’exécution forcée, raison
 pour laquelle les conditions de l’article 3a, alinéa 1, lettres c, d, e ou h ne
@@ -279,8 +273,7 @@ Art. 6
 Publication
 1
 L’inscription d’un ou d’une notaire au registre des notaires et sa radiation sont
-publiées dans l’Amtsblatt des Kantons Bern et dans la Feuille officielle du Jura
-bernois.
+publiées dans la Feuille officielle. *
 
 169.112
 
@@ -366,9 +359,7 @@ Art. 11
 L’assurance responsabilité civile professionnelle doit être conclue auprès
 d’une compagnie d’assurances qui a son siège en Suisse et doit satisfaire aux
 conditions suivantes:
-a*
-
-le montant assuré pour la responsabilité dans l’exercice des activités principale et accessoire est d’au moins deux millions de francs pour les dommages patrimoniaux par an et par personne à assurer, inscrite au registre
+a * le montant assuré pour la responsabilité dans l’exercice des activités principale et accessoire est d’au moins deux millions de francs pour les dommages patrimoniaux par an et par personne à assurer, inscrite au registre
 des notaires, le montant assuré augmentant d’un million de francs par an
 et par personne supplémentaire si, dans une étude de notaire, plus de
 deux personnes inscrites au registre des notaires doivent être assurées;
@@ -623,13 +614,13 @@ une organisation doit disposer *
 a
 
 d’un agrément en qualité de réviseur ou de réviseuse conformément à
-l’article 5 de la loi fédérale du 16 décembre 2005 sur l’agrément et la surveillance des réviseurs (loi sur la surveillance de la révision, LSR 1)),
+l’article 5 de la loi fédérale du 16 décembre 2005 sur l’agrément et la surveillance des réviseurs (loi sur la surveillance de la révision, LSR3)),
 b
 d’une attestation relative aux connaissances particulières du droit notarial.
 3a
 L’autorité de surveillance peut édicter des instructions sur la procédure de reconnaissance de la qualification et sur le contenu du registre des réviseurs et
 réviseuses. *
-1)
+3)
 
 RS 221.302
 
@@ -738,7 +729,7 @@ Annonce
 Art. 22
 Emoluments *
 1
-Les émoluments perçus pour le travail des réviseurs et des réviseuses se situent entre 240 et 350 francs de l’heure, tous les coûts liés à l’inspection, à sa voir les travaux préparatoires, accessoires et faisant suite à l’inspection ainsi
+Les émoluments perçus pour le travail des réviseurs et des réviseuses se situent entre 240 et 350 francs de l’heure, tous les coûts liés à l’inspection, à savoir les travaux préparatoires, accessoires et faisant suite à l’inspection ainsi
 que les frais de déplacement et les débours étant compris. *
 
 15
@@ -789,12 +780,9 @@ Contrôle
 1
 D’autres contrôles que celui concernant la comptabilité doivent également
 être menés, à savoir
-a*
-b*
-
-un relevé des prestations établi en fonction des affaires, mentionnant les
+a * un relevé des prestations établi en fonction des affaires, mentionnant les
 émoluments, les honoraires et les débours,
-un état des papiers-valeurs établi sur la base d’une numérotation chronologique continue, comportant un répertoire alphabétique séparé,
+b * un état des papiers-valeurs établi sur la base d’une numérotation chronologique continue, comportant un répertoire alphabétique séparé,
 
 169.112
 
@@ -824,7 +812,8 @@ organes d’inspection doivent comprendre aisément comment le transfert de la
 responsabilité a été effectué. *
 3
 
-L’autorité de surveillance peut édicter des instructions sur la forme et le contenu de l’état des papiers-valeurs et du contrôle des fonds des clients. *
+L’autorité de surveillance peut édicter des instructions sur la forme et le
+contenu de l’état des papiers-valeurs et du contrôle des fonds des clients. *
 Art. 25
 Tenue à jour
 1
@@ -880,8 +869,7 @@ Opérations de fonds
 1
 Le ou la notaire a l’obligation de conserver séparément de ses propres fonds
 non inscrits au bilan les fonds et les biens qui lui ont été confiés. Il ne peut en
-aucune circonstance, même à titre passager, les utiliser à des fins personnelles
-ou les mélanger à ses biens propres.
+aucune circonstance, même à titre passager, les utiliser à des fins personnelles ou les mélanger à ses biens propres.
 2
 
 Le ou la notaire place dans une banque suisse, en francs suisses, les fonds
@@ -1020,7 +1008,7 @@ doivent être mentionnées dans l’acte.
 
 Les actes portant sur un immeuble doivent contenir une désignation exacte
 de celui-ci et, pour son transfert sur la base d'un acte juridique, toutes les indications mentionnées dans le registre foncier. En cas de transfert de patrimoine
-au sens de la loi fédérale du 3 octobre 2003 sur la fusion, la scission, la trans formation et le transfert de patrimoine (loi sur la fusion, LFus 1)) et pour les actes
+au sens de la loi fédérale du 3 octobre 2003 sur la fusion, la scission, la transformation et le transfert de patrimoine (loi sur la fusion, LFus4)) et pour les actes
 de succession, une description précise suffit. *
 6
 
@@ -1065,7 +1053,7 @@ une signature, ne sont pas réputées valables.
 
 Au terme de la procédure d’identification des actes, des modifications, quelle
 qu’en soit la nature, peuvent uniquement prendre la forme d’une authentification a posteriori. *
-1)
+4)
 
 RS 221.301
 
@@ -1103,7 +1091,7 @@ les actes de cautionnement,
 les actes de protêt pour effet de change,
 les déclarations sous serment, les affirmations solennelles et les autres
 actes au sens de l’article 11, alinéa 3 de la loi fédérale du 18 décembre
-1987 sur le droit international privé (LDIP) 1) servant à garantir un droit à
+1987 sur le droit international privé (LDIP) 5) servant à garantir un droit à
 l’étranger.
 2
 L’authentification doit être portée sur le document auquel elle se rapporte. Si
@@ -1123,7 +1111,7 @@ Les pièces justificatives de représentants et toutes les autres annexes doiven
 Les annexes doivent être numérotées et accompagnées d’une attestation du
 ou de la notaire certifiant qu’elles font partie de la minute en question.
 
-1)
+5)
 
 RS 291
 
@@ -1183,7 +1171,7 @@ des minutes une copie de la minute remise.
 5
 
 Les minutes de dispositions pour cause de mort et de mandats pour cause
-d’inaptitude prévus par l’article 360 du Code civil suisse (CC) 1) doivent être remises, sur demande, au testateur ou à la testatrice, aux parties contractantes
+d’inaptitude prévus par l’article 360 du Code civil suisse (CC) 6) doivent être remises, sur demande, au testateur ou à la testatrice, aux parties contractantes
 ou au mandant ou à la mandante pour être détruites. Le ou la notaire dresse
 procès-verbal de ce fait, qu’il ou elle joint à son recueil des minutes à la place
 de la minute qui a été remise à la partie concernée. Si ces minutes ne restent
@@ -1206,7 +1194,7 @@ la législation sur la signature électronique.
 4
 
 Les exigences techniques et la procédure sont régies par les dispositions de
-l’ordonnance fédérale du 23 septembre 2011 sur l’acte authentique électronique (OAAE)2).
+l’ordonnance fédérale du 23 septembre 2011 sur l’acte authentique électronique (OAAE)7).
 
 3.2 Authentification de déclarations de volonté
 3.2.1 Généralités
@@ -1226,8 +1214,8 @@ Si le ou la notaire ne connaît pas une partie à l’acte, il en établit l’i
 Le ou la notaire établit l’identité et contrôle la compétence de participation de
 tout autre assistant ou assistante.
 
-1)
-2)
+6)
+7)
 
 RS 210
 RS 943.033
@@ -1239,7 +1227,7 @@ RS 943.033
 Art. 44
 Unité de l’authentification
 1
-Les parties à l’acte, le ou la notaire et, si nécessaire, les personnes qui l’as sistent doivent être présents pendant toute la procédure principale dans le local
+Les parties à l’acte, le ou la notaire et, si nécessaire, les personnes qui l’assistent doivent être présents pendant toute la procédure principale dans le local
 où l’authentification a lieu.
 2
 
@@ -1265,7 +1253,7 @@ descriptions des immeubles inscrites dans les actes authentiques. *
 2
 
 Pour les cautionnements, les promesses de cautionnement et les procurations spéciales pour engagement par cautionnement (art. 493, al. 2 et 6 du
-Code des obligations [CO]1)), le ou la notaire, au lieu de donner personnellement lecture de l’acte, le remet à la partie à l’acte pour qu’elle le lise en sa pré sence, et s’assure qu’elle le lit. *
+Code des obligations [CO]8)), le ou la notaire, au lieu de donner personnellement lecture de l’acte, le remet à la partie à l’acte pour qu’elle le lise en sa présence, et s’assure qu’elle le lit. *
 3
 
 Une fois mis au point, l’acte est signé par les parties et le ou la notaire. En signant, les parties attestent qu’elles trouvent l’acte conforme à leur volonté.
@@ -1273,14 +1261,14 @@ Art. 47
 Procédure extraordinaire
 1
 Si une partie à l’acte ne comprend pas suffisamment la langue dans laquelle
-l’acte est rédigé, le ou la notaire ou un ou une interprète doit le lui traduire fidè lement dans une langue qu’elle comprend. L’interprète certifie au ou à la notaire qu’il ou elle a fidèlement donné connaissance de la teneur de l’acte à la
+l’acte est rédigé, le ou la notaire ou un ou une interprète doit le lui traduire fidèlement dans une langue qu’elle comprend. L’interprète certifie au ou à la notaire qu’il ou elle a fidèlement donné connaissance de la teneur de l’acte à la
 partie et que celle-ci l’approuve.
 2
 
 Si une partie à l’acte ne peut entendre, le ou la notaire lui remet l’acte pour
 qu’elle le lise en sa présence, et s’assure que celle-ci le lit.
 
-1)
+8)
 
 RS 220
 
@@ -1325,13 +1313,11 @@ Procédures spéciales
 Une procédure simplifiée est admise dans les cas suivants:
 a
 
-b*
-
 mutations en raison de la nouvelle mensuration, de l’établissement ou de
 la modification de routes, chemins abornés, canaux, lits de cours d’eau,
 etc. lorsque l’établissement ou la modification a lieu dans l’intérêt public
 ou que la mutation est connexe à des améliorations foncières;
-mutations visant à réunir des parcelles ou à simplifier des limites, ou destinées à permettre des constructions, des améliorations d’exploitation, etc.
+b * mutations visant à réunir des parcelles ou à simplifier des limites, ou destinées à permettre des constructions, des améliorations d’exploitation, etc.
 lorsque, pour chaque immeuble ou portion d’immeuble, le prix convenu et
 la valeur officielle ne dépassent pas 10'000 francs et que la surface faisant l’objet de la mutation est de 500 mètres carrés au plus par portion
 d’immeuble.
@@ -1437,7 +1423,7 @@ autre experteestimatrice.
 
 3
 
-Les dispositions de l’ordonnance du 18 octobre 2000 sur l’établissement d’inventaires1) sont réservées.
+Les dispositions de l’ordonnance du 18 octobre 2000 sur l’établissement d’inventaires9) sont réservées.
 
 3.3.4 Ouverture de dispositions pour cause de mort
 Art. 56
@@ -1449,7 +1435,7 @@ Art. 57
 Ouverture de testaments
 1
 L’ouverture de testaments et la délivrance par le ou la notaire de certificats
-d’héritiers pour les héritiers institués par testament sont régies par les dispositions des articles 557 à 559 du Code civil suisse (CC) 2). La notification a lieu
+d’héritiers pour les héritiers institués par testament sont régies par les dispositions des articles 557 à 559 du Code civil suisse (CC)10). La notification a lieu
 par écrit. *
 2
 
@@ -1478,8 +1464,8 @@ Art. 58
 Ouverture de pactes successoraux
 1
 Il incombe au ou à la notaire de procéder à l’ouverture de pactes successoraux.
-1)
-2)
+9)
+10)
 
 RSB 214.431.1
 RS 210
@@ -1697,7 +1683,7 @@ Inscription
 Les minutes sont inscrites dans le répertoire ad hoc dès qu’elles sont établies.
 2
 
-Les minutes au sens de l’article 38, alinéa 1, lettre a ne doivent pas être ins crites dans le répertoire.
+Les minutes au sens de l’article 38, alinéa 1, lettre a ne doivent pas être inscrites dans le répertoire.
 Art. 70
 Tenue
 1
@@ -1765,9 +1751,9 @@ Art. 75
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur en même temps que la loi du 22
-novembre 2005 sur le notariat (LN)1).
+novembre 2005 sur le notariat (LN)11).
 
-1)
+11)
 
 RSB 169.11
 
@@ -2533,6 +2519,7 @@ Décision
 28.04.2021
 28.04.2021
 28.04.2021
+02.02.2022
 
 38
 Entrée en vigueur
@@ -2572,6 +2559,7 @@ Entrée en vigueur
 01.06.2021
 01.06.2021
 01.06.2021
+01.03.2022
 
 Elément
 
@@ -2615,6 +2603,7 @@ Art. 70 al. 3
 Art. 72 al. 1
 Titre T2
 Art. T2-1
+Art. 6 al. 1
 
 modifié
 modifié
@@ -2652,6 +2641,7 @@ modifié
 abrogé
 introduit
 introduit
+modifié
 
 21-040
 21-040
@@ -2689,6 +2679,7 @@ introduit
 21-040
 21-040
 21-040
+22-010
 
 39
 
@@ -2726,6 +2717,7 @@ Art. 5 al. 2
 Art. 5 al. 2
 Art. 5 al. 3
 Art. 5 al. 3
+Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 2
 Titre 1.2
@@ -2738,7 +2730,6 @@ Titre 1.2a
 Art. 10a
 Art. 10b
 Art. 10c
-Art. 11 al. 1, a
 Art. 11 al. 1, a
 
 26.04.2006
@@ -2768,6 +2759,7 @@ Art. 11 al. 1, a
 28.04.2021
 02.09.2020
 28.04.2021
+02.02.2022
 02.09.2020
 28.04.2021
 28.04.2021
@@ -2781,7 +2773,6 @@ Art. 11 al. 1, a
 28.04.2021
 28.04.2021
 19.09.2012
-28.04.2021
 
 Entrée en vigueur
 01.07.2006
@@ -2811,6 +2802,7 @@ Entrée en vigueur
 01.06.2021
 01.11.2020
 01.06.2021
+01.03.2022
 01.11.2020
 01.06.2021
 01.06.2021
@@ -2824,7 +2816,6 @@ Entrée en vigueur
 01.06.2021
 01.06.2021
 01.01.2013
-01.06.2021
 
 Modification
 
@@ -2859,6 +2850,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -2869,7 +2861,6 @@ introduit
 introduit
 introduit
 introduit
-modifié
 modifié
 
 06-59
@@ -2899,6 +2890,7 @@ modifié
 21-040
 20-091
 21-040
+22-010
 20-091
 21-040
 21-040
@@ -2912,7 +2904,6 @@ modifié
 21-040
 21-040
 12-77
-21-040
 
 169.112
 
@@ -2922,6 +2913,7 @@ Elément
 
 Décision
 
+Art. 11 al. 1, a
 Art. 11 al. 1, c
 Art. 11 al. 1, c
 Art. 11 al. 1, c
@@ -2965,8 +2957,8 @@ Art. 18 al. 1
 Art. 18 al. 2
 Art. 18 al. 3
 Art. 18 al. 3a
-Art. 18 al. 4
 
+28.04.2021
 19.09.2012
 02.09.2020
 28.04.2021
@@ -3010,9 +3002,9 @@ Art. 18 al. 4
 28.04.2021
 28.04.2021
 28.04.2021
-28.04.2021
 
 Entrée en vigueur
+01.06.2021
 01.01.2013
 01.11.2020
 01.06.2021
@@ -3056,12 +3048,12 @@ Entrée en vigueur
 01.06.2021
 01.06.2021
 01.06.2021
-01.06.2021
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 modifié
 modifié
@@ -3102,11 +3094,11 @@ introduit
 titre modifié
 modifié
 modifié
-introduit
 introduit
 introduit
 introduit
 
+21-040
 12-77
 20-091
 21-040
@@ -3150,7 +3142,6 @@ introduit
 21-040
 21-040
 21-040
-21-040
 
 41
 
@@ -3160,6 +3151,7 @@ Elément
 
 Décision
 
+Art. 18 al. 4
 Art. 18 al. 5
 Art. 18a
 Art. 19 al. 1a
@@ -3203,12 +3195,12 @@ Art. 38 al. 1, e
 Art. 38 al. 3
 Art. 41 al. 1
 Art. 41 al. 1
-Art. 42 al. 1
 
 28.04.2021
 28.04.2021
 28.04.2021
 28.04.2021
+28.04.2021
 02.09.2020
 28.04.2021
 28.04.2021
@@ -3247,7 +3239,6 @@ Art. 42 al. 1
 28.04.2021
 28.04.2021
 02.09.2020
-28.04.2021
 28.04.2021
 
 Entrée en vigueur
@@ -3255,6 +3246,7 @@ Entrée en vigueur
 01.06.2021
 01.06.2021
 01.06.2021
+01.06.2021
 01.11.2020
 01.06.2021
 01.06.2021
@@ -3293,7 +3285,6 @@ Entrée en vigueur
 01.06.2021
 01.06.2021
 01.11.2020
-01.06.2021
 01.06.2021
 
 Modification
@@ -3303,6 +3294,7 @@ Référence ROB
 introduit
 introduit
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -3339,7 +3331,6 @@ abrogé
 modifié
 modifié
 titre modifié
-modifié
 modifié
 modifié
 modifié
@@ -3349,6 +3340,7 @@ modifié
 21-040
 21-040
 21-040
+21-040
 20-091
 21-040
 21-040
@@ -3387,7 +3379,6 @@ modifié
 21-040
 21-040
 20-091
-21-040
 21-040
 
 169.112
@@ -3398,6 +3389,7 @@ Elément
 
 Décision
 
+Art. 42 al. 1
 Art. 42 al. 5
 Art. 42 al. 5
 Art. 42a
@@ -3435,6 +3427,7 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+28.04.2021
 19.09.2012
 28.04.2021
 19.09.2012
@@ -3473,6 +3466,7 @@ Art. T2-1
 28.04.2021
 
 Entrée en vigueur
+01.06.2021
 01.01.2013
 01.06.2021
 01.01.2013
@@ -3516,6 +3510,7 @@ Référence ROB
 
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -3551,6 +3546,7 @@ introduit
 introduit
 introduit
 
+21-040
 12-77
 21-040
 12-77
