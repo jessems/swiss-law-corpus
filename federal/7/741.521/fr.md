@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/437"
 title: "Ordonnance du 15 juin 2007 réglant l'admission des conducteurs au transport de personnes et de marchandises par route (Ordonnance réglant l'admission des chauffeurs, OACP)"
 short: "OACP"
 lang: "fr"
-version: "2009-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20090901/fr/xml/fedlex-data-admin-ch-eli-cc-2007-437-20090901-fr-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/437/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-437-20220301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant l’admission des conducteurs au transport de personnes e
 
 (Ordonnance réglant l’admission des chauffeurs, OACP)
 
-du 15 juin 2007 (Etat le 1<sup>er</sup> septembre 2009)
+du 15 juin 2007 (État le 1<sup>er</sup> mars 2022)
 
 Le Conseil fédéral suisse,
 
@@ -36,33 +36,51 @@ La présente ordonnance règle l’admission des conducteurs au transport de per
 
 <sup>2</sup> La personne qui veut transporter des marchandises avec des véhicules automobiles de la catégorie C ou de la sous-catégorie C1 doit être titulaire du certificat de capacité pour le transport de marchandises.
 
-<sup>3</sup> Les conducteurs domiciliés à l’étranger doivent être titulaires d’un certificat de capacité suisse pour travailler dans une entreprise établie en Suisse.
+<sup>3</sup> Les conducteurs qui ne sont pas domiciliés dans un État membre de l’Union européenne ou de l’Association européenne de libre-échange doivent être titulaires d’un certificat de capacité suisse pour travailler dans une entreprise établie en Suisse.[^2]
 
 ###### Art. 3 Exceptions
 
 Le certificat de capacité n’est pas exigé des conducteurs de véhicules:
 
-- a. qui sont utilisés pour le transport de personnes ou de marchandises à des fins privées;
+- a.[^3]
+  qui sont utilisés pour des transports non commerciaux de personnes ou de marchandises; est réputé non commercial tout transport routier qui:
+  - 1. n’est pas directement ou indirectement rémunéré,
+  - 2. ne génère directement ou indirectement aucun revenu pour le conducteur du véhicule ou pour des tiers, et
+  - 3. n’est lié à aucune activité professionnelle ou commerciale;
 - b. dont la vitesse maximale autorisée n’excède pas 45 km/h;
-- c. qui sont affectés aux services de l’armée, de la police, des pompiers, de l’Administration des douanes ou de la protection civile, ou encore utilisés sur mandat desdits services;
-- d.[^2] qui sont utilisés pour des tests sur route ou pour des transferts servant à des fins d’amélioration technique, de réparation ou d’entretien;
-- d<sup>bis</sup>.[^3] qui, neufs ou transformés, ne sont pas encore en circulation;
-- e. qui sont utilisés dans des situations d’urgence ou pour des missions de sauvetage;
-- f. qui sont utilisés pour les courses d’apprentissage, d’exercice ou d’examen, pour se rendre au contrôle officiel auquel ils vont être soumis ou dans le cadre de ce contrôle officiel;
-- g. qui servent à transporter du matériel ou de l’équipement que le conducteur utilise dans l’exercice de son métier, à condition que la conduite du véhicule absorbe au maximum la moitié du temps de travail en moyenne hebdomadaire;
-- h. qui sont affectés exclusivement à l’intérieur d’une entreprise et qui ne peuve emprunter la voie publique qu’avec une autorisation officielle.
+- c.[^4] qui sont affectés aux services de l’armée, de la police, des pompiers, de l’Office fédéral de la douane et de la sécurité des frontières[^5], de la protection civile ou à des services de transport de personnes malades ou blessées, ou encore utilisés sur mandat desdits services;
+- d.[^6] qui sont utilisés pour des tests sur route ou pour des transferts servant à des fins d’amélioration technique, de réparation ou d’entretien;
+- d<sup>bis</sup>.[^7] qui, neufs ou transformés, ne sont pas encore en circulation;
+- e.[^8] qui sont utilisés pour des interventions urgentes, des missions de sauvetage ou des transports non commerciaux au sens de la let. a effectués à titre d’aide humanitaire;
+- f.[^9] qui sont utilisés lors de courses d’apprentissage ou d’examen pour des transports commerciaux de marchandises, si l’accompagnateur est titulaire d’un certificat de capacité valable ou d’une autorisation d’enseigner la conduite valable pour la catégorie correspondante;
+- f<sup>bis</sup>.[^10] qui sont utilisés lors de la course pour se rendre au contrôle officiel des véhicules ou dans le cadre de ce dernier pour des transports commerciaux de personnes ou de marchandises;
+- g.[^11] qui servent à transporter du matériel, de l’équipement ou des machines que le conducteur utilise dans l’exercice de son métier, à condition que la conduite du véhicule absorbe au maximum la moitié de son temps de travail en moyenne hebdomadaire;
+- h. qui sont affectés exclusivement à l’intérieur d’une entreprise et qui ne peuve emprunter la voie publique qu’avec une autorisation officielle;
+- i.[^12]
+  qui sont utilisés pour le transport de marchandises par des exploitations agricoles ou forestières, ou par des exploitations assimilées à celles-ci conformément à l’art. 86, al. 2, de l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)[^13], si:
+  - 1. la course effectuée est liée aux besoins de l’exploitation conformément à l’art. 87, al. 1 et 2, de l’OCR,
+  - 2. la course est effectuée dans un rayon de 20 km autour du lieu d’établissement de l’exploitation, et que
+  - 3. la conduite du véhicule absorbe au maximum la moitié du temps de travail du conducteur en moyenne hebdomadaire.
 
 ###### Art. 4 Courses pendant la formation professionnelle
 
-<sup>1</sup> En Suisse uniquement, un conducteur peut effectuer des transports de personnes ou de marchandises sans être titulaire du certificat de capacité pendant un an au maximum s’il est titulaire du permis de conduire pour le véhicule utilisé et s’il acquiert pendant ce temps les connaissances et les aptitudes mentionnées à l’annexe dans le cadre d’une formation professionnelle. Les personnes faisant un apprentissage de conducteur de camion peuvent effectuer des transports de marchandises sans être titulaires du certificat de capacité pendant toute la durée de leur formation. [^4]
+<sup>1</sup> En Suisse uniquement, un conducteur peut effectuer des transports de personnes ou de marchandises sans être titulaire du certificat de capacité pendant un an au maximum s’il est titulaire du permis de conduire pour le véhicule utilisé et s’il acquiert pendant ce temps les compétences, les connaissances et les aptitudes mentionnées à l’annexe dans le cadre d’une formation professionnelle. Les personnes qui suivent la formation professionnelle initiale de conducteur de véhicules lourds avec certificat fédéral de capacité (CFC) peuvent effectuer des transports de marchandises sans être titulaires du certificat de capacité pendant toute la durée de leur formation.[^14]
 
 <sup>2</sup> Le canton où l’entreprise a son siège doit avoir approuvé les programmes de formation non reconnus au plan fédéral.
 
-<sup>3</sup> Pour les courses, le conducteur doit emporter une copie du contrat d’apprentissage ou d’un autre document par lequel son employeur atteste qu’il suit une formation professionnelle conformément à l’al. 1.
+<sup>3</sup>
 
-###### Art. 5 Conducteurs domiciliés dans un Etat membre de la CE et de l’AELE
+Pour les courses, le conducteur doit emporter:
 
-Les conducteurs domiciliés dans un Etat membre de la Communauté européenne ou de l’Association européenne de libre-échange et les conducteurs employés par une entreprise établie dans un Etat de la Communauté européenne ou de l’Association européenne de libre-échange doivent être titulaires du certificat d’aptitude conformément à la directive 2003/59/CE[^5].
+- a. s’il suit la formation professionnelle initiale de conducteur de véhicules lourds avec CFC, une copie du contrat d’apprentissage;
+- b. s’il participe à un programme de formation au sens de l’al. 2, une attestation du centre de formation.[^15]
+
+###### Art. 5[^16] Conducteurs domiciliés dans un État membre de l’Union européenne ou de l’Association européenne de libre-échange
+
+Doivent être titulaires du certificat d’aptitude conformément à la directive 2003/59/CE[^17] les conducteurs:
+
+- a. domiciliés dans un État membre de l’Union européenne ou de l’Association européenne de libre-échange;
+- b. employés par une entreprise établie dans un État membre de l’Union européenne ou de l’Association européenne de libre-échange.
 
 # Section 2 Certificats de capacité
 
@@ -74,19 +92,23 @@ Les conducteurs domiciliés dans un Etat membre de la Communauté européenne ou
 
 Le certificat de capacité pour le transport de marchandises est délivré aux titulaires:
 
-- a. du certificat fédéral de capacité de «conducteur de camions», ou
+- a.[^18] du certificat fédéral de capacité de conducteur de camions ou de conducteur de véhicules lourds, ou
 - b. du permis de conduire de la catégorie C ou de la sous-catégorie C1 qui ont réussi les examens théorique et pratique prévus par les art. 10 à 15.
 
 <sup>3</sup> Le certificat de capacité des titulaires d’un permis de conduire de la sous-catégorie D1 et du certificat de capacité pour le transport de personnes, une fois qu’ils ont réussi l’examen de conducteur pour la catégorie D, est également valable pour cette catégorie sans examen supplémentaire.
 
 <sup>4</sup> Le certificat de capacité des titulaires d’un permis de conduire de la sous-catégorie C1 et du certificat de capacité pour le transport de marchandises, une fois qu’ils ont réussi l’examen de conducteur pour la catégorie C, est également valable pour cette catégorie sans examen supplémentaire.
 
-###### Art. 7 Conducteurs venant s’établir en Suisse
+###### Art. 7[^19] Conducteurs venant s’établir en Suisse
 
-Aux conducteurs venant s’établir en Suisse ou employés par une entreprise établie en Suisse, le certificat de capacité respectif est délivré sans examen:
+<sup>1</sup>
 
-- a. si une autorisation correspondante est inscrite dans leur permis de conduire étranger ou attestée par la carte de qualification de conducteur prévue à l’annexe II de la directive 2003/59/CE; ou
+Le certificat de capacité est délivré sans examen aux conducteurs venant s’établir en Suisse:
+
+- a. si une autorisation correspondante est inscrite dans leur permis de conduire étranger ou attestée par la carte de qualification du conducteur prévue à l’annexe II de la directive 2003/59/CE[^20], ou
 - b. s’ils sont titulaires d’un certificat national que l’Office fédéral des routes (OFROU) reconnaît équivalent.
+
+<sup>2</sup> Le certificat de capacité est délivré sans examen aux conducteurs qui ne sont pas domiciliés dans un État membre de l’Union européenne ou de l’Association européenne de libre-échange et qui sont employés par une entreprise établie en Suisse, s’ils satisfont les conditions visées à l’al. 1, let. a ou b.
 
 ###### Art. 8 Autorité compétente
 
@@ -95,20 +117,22 @@ Les certificats de capacité sont délivrés:
 - a. par le canton de domicile;
 - b. aux personnes domiciliées à l’étranger, par le canton où l’entreprise qui les emploie est établie.
 
-###### Art. 9 Durée de validité et délivrance[^6]
+###### Art. 9 Durée de validité et délivrance[^21]
 
 <sup>1</sup> Le certificat de capacité est valable cinq ans.
 
 <sup>2</sup> Il est renouvelé de cinq ans en cinq ans, lorsque son titulaire justifie de la fréquentation de la formation continue conformément aux art. 16 à 20.
 
+<sup>2bis</sup> Les personnes qui sont déjà titulaires du certificat de capacité pour le transport de personnes ou du certificat de capacité pour le transport de marchandises et qui obtiennent la seconde catégorie en passant un examen au sens de l’art. 13, al. 1 ou 2, reçoivent un certificat de capacité pour le transport de personnes et pour le transport de marchandises. Celui-ci est valable cinq ans à compter de la date de l’examen pour l’obtention de la seconde catégorie. Il n’est pas permis de tenir compte des cours de formation continue suivis avant cette date d’examen pour cette période de formation continue.[^22]
+
 <sup>3</sup>
 
 Le certificat de capacité est délivré avec indication de la durée de validité, de la manière suivante:
 
-- a. inscription dans le permis de conduire à titre d’indication complémentaire (art. 24*c*, let. e, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière, OAC[^7]), ou
-- b. établissement d’une carte séparée sur le modèle de la carte de qualification du conducteur visée à l’annexe II de la directive 2003/59/CE[^8].[^9]
+- a. inscription dans le permis de conduire à titre d’indication complémentaire (art. 24*c*, let. e, de l’ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière, OAC[^23]), ou
+- b.[^24] établissement d’une carte séparée sur le modèle de la carte de qualification du conducteur visée à l’annexe II de la directive 2003/59/CE[^25].[^26]
 
-<sup>4</sup> Les données de la carte séparée doivent concorder avec celles du permis de conduire sur la base duquel elle a été établie. Si le permis de conduire doit être remplacé, une nouvelle carte devra être demandée.[^10]
+<sup>4</sup> Les données de la carte séparée doivent concorder avec celles du permis de conduire sur la base duquel elle a été établie. Si le permis de conduire doit être remplacé, une nouvelle carte devra être demandée.[^27]
 
 # Section 3 Examens
 
@@ -118,11 +142,11 @@ Lors des examens théorique et pratique, les candidats doivent démontrer qu’i
 
 ###### Art. 11 Admission à l’examen
 
-<sup>1</sup> Pour être admis à l’examen théorique, le candidat doit être titulaire du permis d’élève conducteur de la catégorie ou de la sous-catégorie correspondante. Les titulaires d’un permis de conduire de la catégorie C ou de la sous-catégorie C1 qui veulent obtenir le certificat de capacité pour le transport de personnes sont admis à l’examen théorique s’ils ont atteint l’âge minimal pour l’obtention d’un permis de conduire de la sous-catégorie D1 ou de la catégorie D (art. 6, al. 1, let. e, OAC[^11]).
+<sup>1</sup> Pour être admis à l’examen théorique, le candidat doit être titulaire du permis d’élève conducteur de la catégorie ou de la sous-catégorie correspondante. Les titulaires d’un permis de conduire de la catégorie C ou de la sous-catégorie C1 qui veulent obtenir le certificat de capacité pour le transport de personnes sont admis à l’examen théorique s’ils ont atteint l’âge minimal pour l’obtention d’un permis de conduire de la sous-catégorie D1 ou de la catégorie D (art. 6, al. 1, let. e, OAC[^28]).
 
 <sup>2</sup> Pour être admis à la partie générale de l’examen pratique prévu à l’art. 14, al. 2, le candidat doit avoir réussi l’examen théorique prévu à l’art. 12 et être titulaire du permis d’élève conducteur ou du permis de conduire pour le véhicule utilisé. L’admission à la course d’examen prévue à l’art. 14, al. 3, est régie par l’annexe 12, ch. I, OAC.
 
-<sup>3</sup> Pour être admis à l’examen combiné (art. 14<sup>bis</sup>), le candidat doit avoir réussi l’examen théorique prévu à l’art. 12, al. 1, let. a, et être titulaire du permis d’élève conducteur ou du permis de conduire pour le véhicule utilisé. L’admission à la course d’examen prévue à l’art. 14, al. 3, est régie par l’annexe 12, ch. I, OAC. [^12]
+<sup>3</sup> Pour être admis à l’examen combiné (art. 14<sup>bis</sup>), le candidat doit avoir réussi l’examen théorique prévu à l’art. 12, al. 1, let. a, et être titulaire du permis d’élève conducteur ou du permis de conduire pour le véhicule utilisé. L’admission à la course d’examen prévue à l’art. 14, al. 3, est régie par l’annexe 12, ch. I, OAC. [^29]
 
 ###### Art. 12 Examen théorique
 
@@ -133,7 +157,7 @@ L’examen théorique comprend:
 - a. des questions à choix multiple, des questions à réponse directe ou une combinaison des deux systèmes; et
 - b. des études de cas.
 
-<sup>2</sup> Les candidats au certificat de capacité pour le transport de personnes ou pour le transport de marchandises doivent répondre à une question au minimum par matière requise par l’annexe pour toutes les catégories et sous-catégories, exception faite du ch. 1.3.
+<sup>2</sup> Les candidats au certificat de capacité pour le transport de personnes ou pour le transport de marchandises doivent répondre à une question au minimum par matière requise par l’annexe pour toutes les catégories et sous-catégories, exception faite du ch. 2.113.[^30]
 
 <sup>3</sup> Les candidats au certificat de capacité pour le transport de personnes doivent en outre répondre à une question au minimum par matière requise par l’annexe pour la catégorie D et la sous-catégorie D1.
 
@@ -147,25 +171,25 @@ L’examen théorique comprend:
 
 <sup>2</sup> Les titulaires du certificat de capacité pour le transport de marchandises qui veulent obtenir le certificat de capacité pour le transport de personnes doivent répondre exclusivement aux questions à l’art. 12, al. 3.
 
-<sup>3</sup> Les titulaires d’un certificat de capacité conforme à la troisième section de l’ordonnance du 1<sup>er</sup> novembre 2000 sur l’admission des transporteurs de voyageurs et de marchandises par route[^13] sont dispensés des parties de l’examen pour lesquelles ils sont déjà qualifiés.
+<sup>3</sup> Les titulaires d’un certificat de capacité conforme à la troisième section de l’ordonnance du 1<sup>er</sup> novembre 2000 sur l’admission des transporteurs de voyageurs et de marchandises par route[^31] sont dispensés des parties de l’examen pour lesquelles ils sont déjà qualifiés.
 
 ###### Art. 14 Examen pratique
 
 <sup>1</sup> L’examen pratique comprend une partie générale et une course d’examen.
 
-<sup>2</sup> La partie générale doit être effectuée par tout candidat à un certificat de capacité. Elle doit porter au minimum sur les ch. 1.4, 1.5, 1.6, 3.2, 3.3 et 3.5 de l’annexe et sa durée minimale est de 30 minutes. Il est obligatoire d’utiliser un véhicule de la catégorie ou de la sous-catégorie avec laquelle le candidat souhaite effectuer les transports de personnes ou de marchandises.
+<sup>2</sup> La partie générale doit être effectuée par tout candidat à un certificat de capacité. Elle doit porter au minimum sur les ch. 2.121, 2.141, 2.142, 2.312, 2.313 et 2.315 de l’annexe et sa durée minimale est de 30 minutes. Il est obligatoire d’utiliser un véhicule de la catégorie ou de la sous-catégorie avec laquelle le candidat souhaite effectuer les transports de personnes ou de marchandises.[^32]
 
-<sup>3</sup> La course d’examen doit être effectuée par tout titulaire du permis de conduire de la sous-catégorie C1 ou D1. Elle permet de constater s’il est capable de faire preuve d’une conduite aussi bien respectueuse des autres usagers et soucieuse de sécurité que respectueuse de l’environnement et efficiente au plan énergétique. La durée minimale de cette course est de 30 minutes. Il est obligatoire d’utiliser un véhicule automobile qui satisfait aux exigences pour un véhicule d’examen de la sous-catégorie concernée (annexe 12, ch. V, OAC[^14]).
+<sup>3</sup> La course d’examen doit être effectuée par tout titulaire du permis de conduire de la sous-catégorie C1 ou D1. Elle permet de constater s’il est capable de faire preuve d’une conduite aussi bien respectueuse des autres usagers et soucieuse de sécurité que respectueuse de l’environnement et efficiente au plan énergétique. La durée minimale de cette course est de 30 minutes. Il est obligatoire d’utiliser un véhicule automobile qui satisfait aux exigences pour un véhicule d’examen de la sous-catégorie concernée (annexe 12, ch. V, OAC[^33]).
 
-###### Art. 14<sup>bis</sup>[^15] Examen combiné
+###### Art. 14<sup>bis</sup>[^34] Examen combiné
 
 L’examen théorique prévu à l’art. 12, al. 1, let. b, et la partie générale de l’examen pratique prévu à l’art. 14, al. 2, peuvent être combinés en un seul examen.
 
 ###### Art. 15 Répétition
 
-<sup>1</sup> La personne qui échoue à l’examen théorique ou à la partie générale de l’examen pratique prévu à l’art. 14, al. 2, peut répéter deux fois les parties qu’elle n’a pas réussies.
+<sup>1</sup> La personne qui échoue à l’examen théorique ou à la partie générale de l’examen pratique prévue à l’art. 14, al. 2, peut répéter les parties qu’elle n’a pas réussies autant de fois qu’elle le souhaite.[^35]
 
-<sup>2</sup> La répétition de la course d’examen prévue à l’art. 14, al. 3, est régie par l’art. 23 OAC[^16].
+<sup>2</sup> La répétition de la course d’examen prévue à l’art. 14, al. 3, est régie par l’art. 23 OAC[^36].
 
 # Section 4 Formation continue
 
@@ -177,18 +201,13 @@ L’examen théorique prévu à l’art. 12, al. 1, let. b, et la partie génér
 
 <sup>3</sup> La prolongation d’un certificat de capacité pour le transport de personnes ou pour le transport de marchandises dont la validité a expiré doit être inscrite lorsque son titulaire a suivi une formation continue complète. Les cours de formation continue suivis au cours des cinq années précédentes seront comptés dans les 35 heures.
 
-###### Art. 17 But et contenu
+###### Art. 17[^37] But et organisation
 
-<sup>1</sup> La fréquentation de la formation continue a pour objet de maintenir à jour les connaissances et les aptitudes nécessaires aux conducteurs pour effectuer des transports de personnes et de marchandises, conformément à l’annexe.
+<sup>1</sup> La fréquentation de la formation continue a pour objet de maintenir à jour les connaissances et les aptitudes requises pour les transports de personnes ou de marchandises conformément au ch. 2 de l’annexe et, partant, d’optimiser les compétences visées au ch. 1 de l’annexe.
 
-<sup>2</sup>
+<sup>2</sup> L’organisation de la formation continue est réglée au ch. 3 de l’annexe.
 
-La formation continue doit inclure des matières théoriques et pratiques. Elle doit aborder des thèmes:
-
-- a. valables pour tous les conducteurs, la priorité étant donnée aux thèmes utiles à la sécurité routière et aux stratégies pour une utilisation du véhicule respectueuse de l’environnement et efficiente au plan énergétique; et
-- b. adaptés au profil professionnel du conducteur concerné.
-
-###### Art. 18 Durée
+###### Art. 18 Durée et structure[^38]
 
 <sup>1</sup> Le titulaire du certificat de capacité pour le transport de personnes ou du certificat pour le transport de marchandises, voire des deux, doit justifier de la fréquentation de 35 heures de formation continue pour en obtenir la prolongation.
 
@@ -203,7 +222,7 @@ Les centres de formation continue doivent délivrer une attestation de cours aux
 Les attestations étrangères de fréquentation d’une formation continue sont reconnues équivalentes:
 
 - a. si la formation continue a été suivie entièrement ou en partie en cours d’emploi auprès d’une entreprise établie à l’étranger;
-- b. si l’organisatrice du cours est agréée comme fournisseur de cours de formation continue dans un Etat membre de la Communauté européenne ou de l’Association européenne de libre-échange conformément à l’annexe I, section 5, de la directive 2003/59/CE.
+- b.[^39] si l’organisateur du cours est agréé comme prestataire de cours de formation continue dans un État membre de l’Union européenne ou de l’Association européenne de libre-échange conformément à l’annexe I, section 5, de la directive 2003/59/CE[^40].
 
 # Section 5 Centres de formation continue
 
@@ -241,13 +260,11 @@ L’autorisation est délivrée:
 - b. s’il a exercé pendant trois ans au minimum une profession qui le qualifie pour enseigner les connaissances et les aptitudes nécessaires;
 - c. s’il a un passé garantissant un exercice irréprochable de la profession.
 
-<sup>5</sup> La personne qui désire donner des cours pratiques de formation continue doit en outre être titulaire d’une autorisation d’enseigner la conduite avec un véhicule automobile ou avec un ensemble de véhicules des catégories C, D, CE et DE ainsi que des sous-catégories C1, D1, C1E et D1E, ou encore être titulaire de l’autorisation de former des apprentis conducteurs prévue à l’art. 20, al. 2, OAC[^17] ou prouver qu’elle a suivi un cours équivalent. [^18]
+<sup>5</sup> La personne qui désire donner des cours pratiques de formation continue doit en outre être titulaire d’une autorisation d’enseigner la conduite avec un véhicule automobile ou avec un ensemble de véhicules des catégories C, D, CE et DE ainsi que des sous-catégories C1, D1, C1E et D1E, ou encore être titulaire de l’autorisation de former des apprentis conducteurs prévue à l’art. 20, al. 2, OAC[^41] ou prouver qu’elle a suivi un cours équivalent. [^42]
 
 <sup>6</sup> L’autorisation peut être retirée au titulaire qui ne remplit plus les conditions de l’al. 4, let. a et c, ou de l’al. 5.
 
-###### Art. 24 Utilisation de simulateurs de conduite
-
-Une partie de la formation continue peut être donnée dans des simulateurs de conduite si ces derniers remplissent les exigences de l’ordonnance du 28 septembre 2007 sur les moniteurs de conduite[^19].
+###### Art. 24[^43]
 
 # Section 6 Disposition pénale
 
@@ -273,37 +290,21 @@ Les cantons:
 
 <sup>2</sup> Ils peuvent déléguer l’exécution de ces tâches à des tiers.
 
-<sup>3</sup> L’OFROU peut établir des instructions sur l’exécution de la présente ordonnance. Il peut autoriser des dérogations à certaines dispositions pour prévenir les cas de rigueur.
+<sup>3</sup> L’OFROU peut établir des instructions sur l’exécution de la présente ordonnance. Il peut autoriser des dérogations générales et abstraites à certaines dispositions pour prévenir les cas de rigueur.[^44]
 
-###### Art. 27 Dispositions transitoires
+###### Art. 27[^45]
 
-<sup>1</sup> et <sup>2</sup> … [^20]
+###### Art. 27a[^46] Dispositions transitoires relatives à la modification du 22 octobre 2008
 
-<sup>3</sup> Les personnes qui sont titulaires du permis de conduire de la catégorie C ou D ou de la sous-catégorie C1 ou D1 avant le 1<sup>er</sup> septembre 2009 peuvent faire valoir les cours professionnels de formation continue qu’ils ont suivis à compter du 1<sup>er</sup> janvier 2007 au titre de la formation continue prévue aux art. 16 à 20 si elles peuvent prouver par écrit que la formation continue suivie comprend des thèmes conformes à l’annexe.
+<sup>1</sup> Les personnes ayant obtenu le permis de conduire de la catégorie C ou de la sous-catégorie C1 avant le 1<sup>er</sup> septembre 2009 et justifiant de la formation continue prévue aux art. 16 à 20 obtiendront, sur demande, le certificat de capacité pour le transport de marchandises sans autre examen, pour une durée de cinq ans.[^47]
 
-<sup>4</sup> Les autorités d’admission peuvent délivrer aux entreprises qui désirent être agréées comme centre de formation continue l’autorisation provisoire d’organiser des cours de formation continue si elles sont reconnues à ce jour comme organisatrices de cours dans le cadre de la formation minimale pour l’obtention d’un permis de conduire de la catégorie C ou D (art. 6, al. 3<sup>bis</sup> et art. 8, al. 2<sup>bis</sup>, OAC[^21]) et peuvent montrer de façon plausible qu’elles remplissent les conditions de l’art. 21. L’autorisation provisoire est valable jusqu’à l’agrément ordinaire en qualité de centre de formation continue, mais pour deux ans au maximum. Plus aucune autorisation provisoire ne sera délivrée à compter du 1<sup>er</sup> septembre 2011.
+<sup>2</sup> ...[^48]
 
-###### Art. 27a[^22] Dispositions transitoires relatives à la modification du 22 octobre 2008
-
-<sup>1</sup>
-
-Les personnes ayant obtenu le permis de conduire de la catégorie C ou de la sous-catégorie C1 avant le 1<sup>er</sup> septembre 2009 n’auront besoin du certificat de capacité pour le transport de marchandises qu’à partir du 1<sup>er</sup> septembre 2014. S’il est prouvé que le requérant a suivi la formation continue prévue aux art. 16 à 20, le certificat de capacité lui sera délivré sans autre examen:
-
-- a. pour une période allant jusqu’au 31 août 2019 dans le cas où il dépose sa demande avant le 1<sup>er</sup> septembre 2014;
-- b. pour une durée de cinq ans dans le cas où il dépose sa demande à partir du 1<sup>er</sup> septembre 2014.
-
-<sup>2</sup> Les personnes qui ont déposé leur demande de permis d’élève conducteur ou de permis de conduire de la catégorie C ou de la sous-catégorie C1 avant le 1<sup>er</sup> septembre 2009 passent l’examen de conduite en vertu de l’ancien droit. Une fois qu’elles ont réussi l’examen de conduite, le certificat de capacité leur est délivré sans autre examen pour une durée de cinq ans.
-
-<sup>3</sup>
-
-Les personnes ayant obtenu le permis de conduire de la catégorie D ou de la sous-catégorie D1 avant le 1<sup>er</sup> septembre 2008 n’auront besoin du certificat de capacité pour le transport de personnes qu’à partir du 1<sup>er</sup><sup></sup>septembre 2013. S’il est prouvé que le requérant a suivi la formation continue prévue aux art. 16 à 20, le certificat de capacité lui sera délivré sans autre examen:
-
-- a. pour une période allant jusqu’au 31 août 2018 dans le cas où il dépose sa demande avant le 1<sup>er</sup> septembre 2013;
-- b. pour une durée de cinq ans dans le cas où il dépose sa demande à partir du 1<sup>er</sup> septembre 2013.
+<sup>3</sup> Les personnes ayant obtenu le permis de conduire de la catégorie D ou de la sous-catégorie D1 avant le 1<sup>er</sup> septembre 2008 et justifiant de la formation continue prévue aux art. 16 à 20 obtiendront, sur demande, le certificat de capacité pour le transport de personnes sans autre examen, pour une durée de cinq ans.[^49]
 
 <sup>4</sup> Les personnes ayant obtenu le permis de conduire de la catégorie D ou de la sous-catégorie D1 entre le 1<sup>er</sup> septembre 2008 et le 31 août 2009 obtiendront un certificat de capacité pour le transport de personnes sans autre examen pour une durée de cinq ans.
 
-<sup>5</sup> Les personnes qui ont déposé leur demande de permis d’élève conducteur ou de permis de conduire de la catégorie D ou de la sous-catégorie D1 avant le 1<sup>er</sup> septembre 2009 passent l’examen de conduite en vertu de l’ancien droit. Une fois qu’elles ont réussi l’examen de conduite, le certificat de capacité leur est délivré sans autre examen pour une durée de cinq ans.
+<sup>5</sup> ...[^50]
 
 ###### Art. 28 Entrée en vigueur
 
@@ -393,7 +394,7 @@ Annexe
   - – Obligations résultant des contrats types
   - – Rédaction des documents matérialisant le contrat de transport
   - – Autorisations de transport international
-  - – Obligations résultant de la Convention du 19 mai 1956 relative au contrat de transport international de marchandises par route[^23]
+  - – Obligations résultant de la Convention du 19 mai 1956 relative au contrat de transport international de marchandises par route[^51]
   - – Rédaction de la lettre de voiture internationale
   - – Transports internationaux de marchandises
   - – Documents particuliers d’accompagnement
@@ -468,25 +469,53 @@ Annexe
   - – Organisation des principaux types d’entreprises de transport de voyageurs
 
 [^1]: RS 741.01
-[^2]: Nouvelle teneur selon le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^3]: Introduite par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^4]: Nouvelle teneur selon le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^5]: Directive 2003/59/CE du Parlement européen et du Conseil du 15 juillet 2003 relative à la qualification initiale et à la formation continue des conducteurs de certains véhicules routiers affectés aux transports de marchandises ou de voyageurs, modifiant le règlement (CEE) no 3820/85 du Conseil ainsi que la directive 91/439/CEE du Conseil et abrogeant la directive 76/914/CEE du Conseil, JO L 226 du 10.9.2003, p. 4, modifiée en dernier lieu par la directive 2006/103/CE (JO L 363 du 20.12.2006, p. 344)
-[^6]: Nouvelle teneur selon le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^7]: RS 741.51
-[^8]: Directive 2003/59/CE du Parlement européen et du Conseil du 15 juillet 2003 relative à la qualification initiale et à la formation continue des conducteurs de certains véhicules routiers affectés aux transports de marchandises ou de voyageurs, modifiant le règlement (CEE) no 3820/85 du Conseil ainsi que la directive 91/439/CEE du Conseil et abrogeant la directive 76/914/CEE du Conseil (JO L 226 du 10.09.2003, p. 4)
-[^9]: Nouvelle teneur selon le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^10]: Introduit par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^11]: RS 741.51
-[^12]: Introduit par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^13]: RS 744.103
-[^14]: RS 741.51
-[^15]: Introduit par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^16]: RS 741.51
-[^17]: RS 741.51
-[^18]: Nouvelle teneur selon le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^19]: RS 741.522
-[^20]: Abrogés par le ch. I de l'O du 22 oct. 2008, avec effet au 1er sept. 2009 (RO 2008 5571).
-[^21]: RS 741.51
-[^22]: Introduit par le ch. I de l'O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
-[^23]: RS 0.741.611
+[^2]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^5]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^7]: Introduite par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^10]: Introduite par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^12]: Introduite par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^13]: RS 741.11
+[^14]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^17]: Directive 2003/59/CE du Parlement européen et du Conseil du 15 juillet 2003 relative à la qualification initiale et à la formation continue des conducteurs de certains véhicules routiers affectés aux transports de marchandises ou de voyageurs, modifiant le règlement (CEE) no 3820/85 du Conseil ainsi que la directive 91/439/CEE du Conseil et abrogeant la directive 76/914/CEE du Conseil, JO L 226 du 10.9.2003, p. 4; modifiée en dernier lieu par la directive (UE) 2018/645, JO L 112 du 2.5.2018, p. 29.
+[^18]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^20]: Voir la note de bas de page relative à l’art. 5.
+[^21]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^22]: Introduit par le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^23]: RS 741.51
+[^24]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^25]: Voir la note de bas de page relative à l’art. 5.
+[^26]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^27]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^28]: RS 741.51
+[^29]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^31]: RS 744.103
+[^32]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^33]: RS 741.51
+[^34]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^36]: RS 741.51
+[^37]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^40]: Voir la note de bas de page relative à l’art. 5.
+[^41]: RS 741.51
+[^42]: Nouvelle teneur selon le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^43]: Abrogé par le ch. I de l’O du 10 déc. 2021, avec effet au 1er mars 2022 (RO 2021 893).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^45]: Abrogé par le ch. I de l’O du 10 déc. 2021, avec effet au 1er mars 2022 (RO 2021 893).
+[^46]: Introduit par le ch. I de l’O du 22 oct. 2008, en vigueur depuis le 1er sept. 2009 (RO 2008 5571).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^48]: Abrogé par le ch. I de l’O du 10 déc. 2021, avec effet au 1er mars 2022 (RO 2021 893).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2021, en vigueur depuis le 1er mars 2022 (RO 2021 893).
+[^50]: Abrogé par le ch. I de l’O du 10 déc. 2021, avec effet au 1er mars 2022 (RO 2021 893).
+[^51]: RS 0.741.611
