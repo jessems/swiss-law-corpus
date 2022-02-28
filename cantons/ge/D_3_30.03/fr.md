@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201295/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/226482/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
 
-rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les droits ...
+rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement ...
 
-Texte en vigueur
-Dernières modifications au 1er mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er mars 2023
 
 Règlement d’application de
 l'article 8A de la loi sur les droits
@@ -37,18 +38,18 @@ Art. 1
 Indexation des montants légaux
 Indice déterminant
 1 Les montants fixés à l'article 8A, alinéa 1, de la loi sont adaptés à l'évolution annuelle de l'indice genevois des
-prix de la construction (octobre 2015 = 100), indice agrégé « bâtiment », du mois d'octobre de l'année
-précédente.(14)
-2 Le niveau de l'indice pour l'année de référence 2004 est celui d'octobre 2003, qui s'élève à 84,4 points. (14)
+prix de la construction (octobre 2020 = 100), indice agrégé « bâtiment », du mois d'octobre de l'année
+précédente.(19)
+2 Le niveau de l'indice pour l'année de référence 2004 est celui d'octobre 2003, qui s'élève à 82,8 points.(19)
 Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les
 actes instrumentés et les opérations effectuées dès le 1er mars de chaque année.
-Adaptation au 1er mars 2021
-5 Pour l’adaptation en 2021, le niveau de l’indice s’élève à 101,9 points. (18)
+Adaptation au 1er mars 2023
+5 Pour l’adaptation en 2023, le niveau de l’indice s’élève à 110,6 points. (20)
 6 Les montants indexés s’élèvent à :
-a) valeur maximale des opérations : 1 207 346 francs;
-b) réduction du droit de vente : 18 110 francs.(18)
+a) valeur maximale des opérations : 1 335 749 francs;
+b) réduction du droit de vente : 20 036 francs.(20)
 
 Chapitre II
 
@@ -73,12 +74,12 @@ Octroi de la réduction
 1 La réduction des droits est accordée lors de l'enregistrement de l'acte d'acquisition de l'immeuble destiné à
 servir de résidence principale à l'acquéreur, à condition que ce dernier démontre cette affectation et occupe
 l'immeuble dont il est propriétaire conformément à la loi pendant une période minimum de 3 ans.
+Source SILGENEVE PUBLIC, 1
+
+rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement ...
 2 Si ces conditions ne sont pas respectées, le bénéficiaire de la réduction des droits doit en acquitter le montant,
+
 qui fait l'objet d'une reprise par l'administration; l'article 6 est applicable.
-silgeneve, 1
-
-rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les droits ...
-
 Art. 4
 Bénéficiaire de la réduction des droits
 Lorsque l'immeuble est acquis par plusieurs personnes, en copropriété ou en propriété commune, la réduction
@@ -148,7 +149,6 @@ d'enregistrement
 Modifications :
 1. n. : 1/5, 1/6
 2. n.t. : 1/5, 1/6
-3. n.t. : 1/5, 1/6
 
 Date
 d'adoption
@@ -162,14 +162,13 @@ vigueur
 
 16.02.2005
 15.02.2006
-21.02.2007
 
 01.03.2005
 01.03.2006
-01.03.2007
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
-rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les droits ...
+rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement ...
+3. n.t. : 1/5, 1/6
 4. n.t. : 1/5, 1/6
 5. n.t. : 1/5, 1/6
 6. n.t. : 1/5, 1/6
@@ -185,7 +184,10 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 16. n.t. : 1/5, 1/6
 17. n.t. : 1/5, 1/6
 18. n.t. : 1/5, 1/6
+19. n.t. : 1/1, 1/2, 1/5, 1/6
+20. n.t. : 1/5, 1/6
 
+21.02.2007
 20.02.2008
 18.02.2009
 17.02.2010
@@ -201,7 +203,10 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 06.02.2019
 29.01.2020
 10.02.2021
+09.02.2022
+15.02.2023
 
+01.03.2007
 01.03.2008
 01.03.2009
 01.03.2010
@@ -217,5 +222,7 @@ rsGE D 3 30.03: Règlement d’application de l'article 8A de la loi sur les dro
 01.03.2019
 01.03.2020
 01.03.2021
+01.03.2022
+01.03.2023
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
