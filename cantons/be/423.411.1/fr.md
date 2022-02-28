@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "fr"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209997/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/215106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’encouragement des activités culturelles (OEAC)
-du 13.11.2013 (état au 01.11.2021)
+du 13.11.2013 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 38 de la loi du 12 juin 2012 sur l’encouragement des activités culturelles (LEAC)1),
@@ -149,7 +149,7 @@ d’exploitation annuelles.
 Art. 9
 Communes tenues de verser des subventions
 1
-Les périmètres des régions sont définis en annexe 1 à l’ordonnancedu 24 octobre 2007 sur les conférences régionales (OCR) 2).
+Les périmètres des régions sont définis en annexe 1 à l’ordonnance du 24 octobre 2007 sur les conférences régionales (OCR) 2).
 2
 
 Une institution culturelle est soutenue par l’ensemble des communes de la région ou dans le cadre de sous-régions.
@@ -284,12 +284,11 @@ francs.
 2a
 Le délégué ou la déléguée aux affaires francophones et bilingues de l’Office
 de la culture octroie, à la place de la section compétente, les subventions d'un
-montant inférieur ou égal à 10'000 francs concernant le district bilingue de
-Bienne. *
+montant inférieur ou égal à 10'000 francs concernant l'arrondissement administratif de Biel/Bienne. *
 3
 
-Pour le reste, la législation sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne doit être prise en compte
-s’agissant de la compétence en matière d’octroi de subventions.
+Pour le reste, la législation sur le statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne doit être
+prise en compte s’agissant de la compétence en matière d’octroi de subventions. *
 4
 
 La décision concernant l’octroi des subventions d’un montant supérieur à
@@ -312,19 +311,19 @@ Ils mettent en place une forme de concertation adaptée et se communiquent
 3
 
 a
-b
 
 Ils s’informent mutuellement de manière suivie
 des demandes de subvention à prélever sur le Fonds d’encouragement
 des activités culturelles ou sur le Fonds de loterie;
-des subventions accordées;
 
 7
 
 423.411.1
 
+b
 c
 
+des subventions accordées;
 des projets importants pouvant concerner le Fonds d’encouragement des
 activités culturelles ou le Fonds de loterie.
 
@@ -526,7 +525,7 @@ Art. 29
 Tâches particulières de la commission des arts visuels
 1
 La commission des arts visuels conseille les services compétents du canton
-en ce qui concerne l’achat d’oeuvres d’art et la réalisation d’oeuvres d’art dans
+en ce qui concerne l’achat d’œuvres d’art et la réalisation d’œuvres d’art dans
 l’espace public ou pour des bâtiments et des installations publics.
 2
 
@@ -655,16 +654,16 @@ des membres de la commission des arts visuels. *
 3
 
 La Direction de l’instruction publique et de la culture consulte le Conseil des
-affaires francophones du district bilingue de Bienne avant la désignation des
-membres de la commission francophone chargée des affaires culturelles générales, issus de l'arrondissement administratif de Biel/Bienne. *
+affaires francophones de l'arrondissement de Biel/Bienne avant la désignation
+des membres de la commission francophone chargée des affaires culturelles
+générales, issus de l'arrondissement administratif de Biel/Bienne. *
 4
 
 La Direction de l'instruction publique et de la culture consulte *
 
 a * le Conseil du Jura bernois avant la nomination des membres de la Commission des bibliothèques issus du Jura bernois,
-b
-le Conseil des affaires francophones du district bilingue de Bienne avant
-la nomination des membres de cette commission issus de l'arrondissement administratif de Biel/Bienne.
+b * le Conseil des affaires francophones de l'arrondissement de Biel/Bienne
+avant la nomination des membres de cette commission issus de l'arrondissement administratif de Biel/Bienne.
 Art. 39
 Quorum, décisions
 1
@@ -726,7 +725,7 @@ Art. 44
 Subventions individuelles
 1
 Pendant leur mandat, les membres des commissions culturelles ne peuvent
-demander ni accepter aucune subvention individuelle ni obtenir des avantage
+demander ni accepter aucune subvention individuelle ni obtenir des avantages
 d’une autre nature liés à l’activité de la commission.
 Art. 45
 Indemnités journalières et remboursement des frais
@@ -1386,6 +1385,11 @@ Décision
 01.09.2021
 01.09.2021
 01.09.2021
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 423.411.1
 Entrée en vigueur
@@ -1406,6 +1410,11 @@ Entrée en vigueur
 01.11.2021
 01.11.2021
 01.11.2021
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Elément
 
@@ -1430,7 +1439,17 @@ Art. 38 al. 4
 Art. 38 al. 4, a
 Art. 41 al. 2
 Art. 43 al. 2
+Art. 16 al. 2, a
+Art. 16 al. 2a
+Art. 16 al. 3
+Art. 38 al. 3
+Art. 38 al. 4, b
 
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1466,6 +1485,11 @@ modifié
 21-067
 21-067
 21-067
+22-010
+22-010
+22-010
+22-010
+22-010
 
 423.411.1
 
@@ -1480,10 +1504,13 @@ Texte législatif
 Art. 3 al. 1, c
 Art. 3 al. 1, e
 Art. 16 al. 2, a
+Art. 16 al. 2, a
 Art. 16 al. 2, b
 Art. 16 al. 2, c
 Art. 16 al. 2, c
 Art. 16 al. 2a
+Art. 16 al. 2a
+Art. 16 al. 3
 Art. 16 al. 4
 Art. 17 al. 1
 Art. 18 al. 1
@@ -1497,9 +1524,11 @@ Art. 38 al. 1
 Art. 38 al. 2
 Art. 38 al. 3
 Art. 38 al. 3
+Art. 38 al. 3
 Art. 38 al. 4
 Art. 38 al. 4
 Art. 38 al. 4, a
+Art. 38 al. 4, b
 Art. 41 al. 2
 Art. 43 al. 2
 Titre T1
@@ -1512,20 +1541,18 @@ Art. A1-1
 Art. A1-1
 Art. A1-1 al. 2
 Art. A1-1 al. 3
-Art. A1-1 al. 4
-Art. A1-1 al. 4, b
-Art. A1-1 al. 4, e
-Art. A1-1 al. 4, f
-Art. A1-1 al. 4, g
 
 13.11.2013
 27.11.2019
 27.11.2019
 06.12.2017
+02.02.2022
 06.12.2017
 06.12.2017
 01.09.2021
 21.12.2016
+02.02.2022
+02.02.2022
 01.09.2021
 02.12.2020
 01.09.2021
@@ -1539,9 +1566,11 @@ Art. A1-1 al. 4, g
 01.09.2021
 23.05.2018
 01.09.2021
+02.02.2022
 23.05.2018
 01.09.2021
 01.09.2021
+02.02.2022
 01.09.2021
 01.09.2021
 23.05.2018
@@ -1554,21 +1583,19 @@ Art. A1-1 al. 4, g
 09.09.2015
 28.10.2015
 12.11.2014
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
-27.11.2019
 
 Entrée en vigueur
 01.01.2014
 01.04.2020
 01.04.2020
 01.03.2018
+01.03.2022
 01.03.2018
 01.03.2018
 01.11.2021
 01.01.2017
+01.03.2022
+01.03.2022
 01.11.2021
 01.01.2021
 01.11.2021
@@ -1582,9 +1609,11 @@ Entrée en vigueur
 01.11.2021
 01.07.2018
 01.11.2021
+01.03.2022
 01.07.2018
 01.11.2021
 01.11.2021
+01.03.2022
 01.11.2021
 01.11.2021
 01.07.2018
@@ -1597,11 +1626,6 @@ Entrée en vigueur
 01.11.2015
 01.01.2016
 01.01.2015
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
-01.04.2020
 
 Modification
 
@@ -1614,30 +1638,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 introduit
 modifié
@@ -1645,6 +1645,30 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -1653,10 +1677,13 @@ modifié
 20-001
 20-001
 18-003
+22-010
 18-003
 18-003
 21-067
 17-002
+22-010
+22-010
 21-067
 20-133
 21-067
@@ -1670,9 +1697,11 @@ modifié
 21-067
 18-043
 21-067
+22-010
 18-043
 21-067
 21-067
+22-010
 21-067
 21-067
 18-041
@@ -1685,11 +1714,6 @@ modifié
 15-63
 15-89
 14-111
-20-001
-20-001
-20-001
-20-001
-20-001
 
 25
 
@@ -1699,6 +1723,11 @@ Elément
 
 Décision
 
+Art. A1-1 al. 4
+Art. A1-1 al. 4, b
+Art. A1-1 al. 4, e
+Art. A1-1 al. 4, f
+Art. A1-1 al. 4, g
 Art. A1-2
 Art. A1-3
 Art. A1-3 al. 2, c
@@ -1717,6 +1746,11 @@ Art. A1-6
 Art. A1-6 al. 2, d
 Art. A1-6 al. 2, e
 
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
+27.11.2019
 09.09.2015
 09.09.2015
 27.11.2019
@@ -1736,6 +1770,11 @@ Art. A1-6 al. 2, e
 27.11.2019
 
 Entrée en vigueur
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
+01.04.2020
 01.11.2015
 01.11.2015
 01.04.2020
@@ -1762,6 +1801,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -1776,6 +1820,11 @@ modifié
 modifié
 introduit
 
+20-001
+20-001
+20-001
+20-001
+20-001
 15-63
 15-63
 20-001
