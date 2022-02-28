@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2022-01-20"
-source: "https://www.lexfind.ch/tolv/213357/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/219555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über die
 Krankenversicherung
-vom 12. Dezember 1995 (Stand 20. Januar 2022)
+vom 12. Dezember 1995 (Stand 1. März 2022)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -178,11 +178,10 @@ a) Personen mit Wohnsitz oder Aufenthaltsberechtigung im Kanton*
 
 Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen mit zivilrechtlichem Wohnsitz oder einer fremdenpolizeilichen Bewilligung
 zum Jahresaufenthalt (Ausweis B) im Kanton sowie für erwerbstätige vorläufig
-aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N)
-und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer
-von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse einer
-Person am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht
-wird.*
+aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis
+N), erwerbstätige Schutzbedürftige (Ausweis S) und Kurzaufenthalter (Ausweis L)
+mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse einer Person am 1. Januar
+des Jahres, für das die Prämienverbilligung beansprucht wird.*
 1
 
 2
@@ -566,9 +565,7 @@ Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis
 1
 
 Kein vorausgefülltes Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen
-Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach
-Art. 177 des Steuergesetzes vom 9. April 199829 nach Ermessen veranlagt werden
-sowie Personen mit Einkommen und Vermögen Null.*
+Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 199829 nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.*
 2
 
 Personen, die kein vorausgefülltes Anmeldeformular erhalten haben, können ein
@@ -964,6 +961,7 @@ Art. 6
 Art. 9
 Art. 9
 Art. 9, Abs. 1
+Art. 9, Abs. 1
 Art. 9, Abs. 2
 Art. 9, Abs. 3
 Art. 9, Abs. 3
@@ -985,7 +983,6 @@ Art. 12, Abs. 2, 5ter
 Art. 12, Abs. 2, 5quater.
 Art. 12, Abs. 2, 5quater.
 Art. 12, Abs. 2, 5quinquies.
-Art. 12, Abs. 2, 5sexies.
 
 Änderungstyp
 Grunderlass
@@ -1003,6 +1000,7 @@ geändert
 geändert
 Artikeltitel geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1023,7 +1021,6 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -1075,6 +1072,7 @@ keine Angabe
 01.01.2014
 
 2015-033
+2022-026
 2014-014
 2014-014
 2015-033
@@ -1084,6 +1082,7 @@ keine Angabe
 2014-014
 
 16.12.2014
+26.04.2022
 02.07.2013
 02.07.2013
 16.12.2014
@@ -1093,6 +1092,7 @@ keine Angabe
 02.07.2013
 
 01.01.2015
+01.03.2022
 01.01.2014
 01.01.2014
 01.01.2015
@@ -1134,7 +1134,6 @@ keine Angabe
 2014-015
 2017-062
 2014-015
-2021-015
 
 02.07.2013
 10.12.2013
@@ -1142,7 +1141,6 @@ keine Angabe
 01.10.2013
 20.06.2017
 01.10.2013
-26.01.2021
 
 01.01.2014
 01.01.2014
@@ -1150,12 +1148,12 @@ keine Angabe
 01.01.2014
 01.01.2018
 01.01.2014
-01.01.2022
 
 17
 
 331.111
 Bestimmung
+Art. 12, Abs. 2, 5sexies.
 Art. 12, Abs. 2, 5septies.
 Art. 12, Abs. 4
 Art. 12, Abs. 5
@@ -1196,12 +1194,12 @@ Art. 14, Abs. 4
 Art. 14, Abs. 4
 Art. 15
 Art. 16
-Art. 17
 
 18
 
 Änderungstyp
 eingefügt
+eingefügt
 aufgehoben
 geändert
 eingefügt
@@ -1241,9 +1239,9 @@ geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
 
 nGS-Fundstelle
+2021-015
 2021-015
 2014-014
 2014-014
@@ -1252,12 +1250,14 @@ nGS-Fundstelle
 
 Erlassdatum
 26.01.2021
+26.01.2021
 02.07.2013
 02.07.2013
 11.12.2007
 02.07.2013
 
 Vollzugsbeginn
+01.01.2022
 01.01.2022
 01.01.2014
 01.01.2014
@@ -1337,7 +1337,6 @@ keine Angabe
 2019-007
 41-9
 37-8
-41-9
 
 11.08.2015
 02.07.2013
@@ -1358,7 +1357,6 @@ keine Angabe
 11.12.2018
 13.12.2005
 04.12.2001
-13.12.2005
 
 01.01.2016
 01.01.2014
@@ -1379,10 +1377,10 @@ keine Angabe
 01.01.2019
 keine Angabe
 keine Angabe
-keine Angabe
 
 331.111
 Bestimmung
+Art. 17
 Art. 17
 Art. 17bis
 Art. 17bis, Abs. 1
@@ -1398,6 +1396,7 @@ Art. 22
 Art. 22
 Art. 22, Abs. 1
 Art. 22, Abs. 1
+Art. 22, Abs. 2
 Art. 22, Abs. 2
 Art. 22, Abs. 2
 Art. 22, Abs. 2
@@ -1424,10 +1423,9 @@ Art. 29
 Art. 29
 Art. 30
 Art. 30
-Art. 30bis
-Art. 31
 
 Änderungstyp
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1455,6 +1453,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1469,10 +1468,9 @@ geändert
 aufgehoben
 geändert
 aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+41-9
 2014-014
 37-8
 2014-014
@@ -1488,6 +1486,7 @@ nGS-Fundstelle
 2015-033
 
 Erlassdatum
+13.12.2005
 02.07.2013
 04.12.2001
 02.07.2013
@@ -1503,6 +1502,7 @@ Erlassdatum
 16.12.2014
 
 Vollzugsbeginn
+keine Angabe
 01.01.2014
 keine Angabe
 01.01.2014
@@ -1522,6 +1522,7 @@ keine Angabe
 2014-014
 2015-033
 2015-083
+2022-026
 2015-033
 2014-014
 2015-033
@@ -1545,14 +1546,13 @@ keine Angabe
 2014-014
 37-8
 2014-014
-43–10
-43-10
 
 02.07.2013
 16.12.2014
 02.07.2013
 16.12.2014
 11.08.2015
+26.04.2022
 16.12.2014
 02.07.2013
 16.12.2014
@@ -1576,14 +1576,13 @@ keine Angabe
 02.07.2013
 04.12.2001
 02.07.2013
-11.12.2007
-11.12.2007
 
 01.01.2014
 01.01.2015
 01.01.2014
 01.01.2015
 01.01.2016
+01.03.2022
 01.01.2015
 01.01.2014
 01.01.2015
@@ -1607,13 +1606,13 @@ keine Angabe
 01.01.2014
 keine Angabe
 01.01.2014
-keine Angabe
-keine Angabe
 
 19
 
 331.111
 Bestimmung
+Art. 30bis
+Art. 31
 Art. 31
 Art. 31, Abs. 1
 Art. 31, Abs. 1
@@ -1635,6 +1634,8 @@ Art. 38ter
 Art. 38quater
 
 Änderungstyp
+geändert
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1656,10 +1657,18 @@ geändert
 eingefügt
 
 nGS-Fundstelle
+43–10
+43-10
 2014-014
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
+11.12.2007
+11.12.2007
 02.07.2013
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
 01.01.2014
 
 2014-014
@@ -1737,8 +1746,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
 
 nGS-Fundstelle
 31–8
@@ -1758,8 +1765,6 @@ nGS-Fundstelle
 37-8
 37-8
 39–15
-39–80
-39–80
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1780,15 +1785,11 @@ Erlassdatum
 04.12.2001
 04.12.2001
 09.12.2003
-15.06.2004
-15.06.2004
 
 20
 
 Vollzugsbeginn
 01.01.1996
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1824,11 +1825,11 @@ Art. 32
 Art. 36
 Art. 37
 Art. 10
-Art. 9
-Art. 23
 
 331.111
 Erlassdatum
+15.06.2004
+15.06.2004
 06.12.2004
 13.12.2005
 13.12.2005
@@ -1879,12 +1880,16 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2014
 01.01.2014
 01.01.2014
 
 Bestimmung
+Art. 9
+Art. 23
 Art. 12bis
 Art. 15
 Art. 17
@@ -1957,17 +1962,10 @@ Art. 12, Abs. 4
 Art. 12, Abs. 5
 Art. 12a
 
-02.07.2013
-02.07.2013
-
-01.01.2014
-01.01.2014
-
-Art. 12a, Abs. 2
-Art. 12b
-
 Änderungstyp
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2006,10 +2004,10 @@ eingefügt
 aufgehoben
 geändert
 Artikeltitel geändert
-aufgehoben
-eingefügt
 
 nGS-Fundstelle
+39–80
+39–80
 40-9
 41-9
 41-9
@@ -2049,8 +2047,6 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
-2014-014
-2014-014
 
 21
 
@@ -2059,13 +2055,19 @@ Erlassdatum
 02.07.2013
 02.07.2013
 02.07.2013
+02.07.2013
+02.07.2013
 
 Vollzugsbeginn
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2014
+01.01.2014
 
 Bestimmung
+Art. 12a, Abs. 2
+Art. 12b
 Art. 12c
 Art. 12bis, Abs. 2
 Art. 12ter
@@ -2160,11 +2162,7 @@ Art. 31
 01.10.2013
 10.12.2013
 10.12.2013
-10.12.2013
-10.12.2013
 
-01.01.2014
-01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2190,12 +2188,12 @@ Art. 14, Abs. 1
 Art. 14, Abs. 4
 Art. 12, Abs. 2, 1.
 Art. 12c, Abs. 1
-Art. 12c, Abs. 2
-Art. 14, Abs. 1
 
 22
 
 Änderungstyp
+aufgehoben
+eingefügt
 eingefügt
 geändert
 Artikeltitel geändert
@@ -2232,8 +2230,6 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2274,17 +2270,19 @@ nGS-Fundstelle
 2014-014
 2014-014
 2014-014
+2014-014
+2014-014
 2014-015
 2014-015
 2014-015
 2014-015
-2014-027
-2014-027
 2014-027
 2014-027
 
 331.111
 Erlassdatum
+10.12.2013
+10.12.2013
 10.12.2013
 16.12.2014
 16.12.2014
@@ -2295,6 +2293,8 @@ Erlassdatum
 
 Vollzugsbeginn
 01.01.2014
+01.01.2014
+01.01.2014
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2303,6 +2303,8 @@ Vollzugsbeginn
 01.01.2015
 
 Bestimmung
+Art. 12c, Abs. 2
+Art. 14, Abs. 1
 Art. 14, Abs. 4
 Art. 9, Abs. 1
 Art. 9, Abs. 3
@@ -2372,6 +2374,7 @@ Art. 12bis
 18.01.2022
 18.01.2022
 18.01.2022
+26.04.2022
 
 01.01.2016
 01.01.2016
@@ -2392,6 +2395,7 @@ Art. 12bis
 20.01.2022
 20.01.2022
 20.01.2022
+01.03.2022
 
 Art. 12bis, Abs. 5
 Art. 12ter
@@ -2412,11 +2416,14 @@ Art. 19, Abs. 2
 Art. 1, Abs. 2, c)
 Art. 1, Abs. 2, d)
 Art. 2a
+Art. 9, Abs. 1
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -2452,8 +2459,11 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
 nGS-Fundstelle
+2014-027
+2014-027
 2014-027
 2015-033
 2015-033
@@ -2492,5 +2502,20 @@ nGS-Fundstelle
 2022-005
 2022-005
 2022-005
+2022-026
 
 23
+
+331.111
+Erlassdatum Vollzugsbeginn Bestimmung
+26.04.2022
+01.03.2022
+Art. 22, Abs. 2
+
+24
+
+Änderungstyp
+geändert
+
+nGS-Fundstelle
+2022-026
