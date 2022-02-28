@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "211.02"
 title: "CODE de droit privé judiciaire vaudois"
 lang: "fr"
-version: "2019-03-01"
-source: "https://www.lexfind.ch/tolv/212777/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214899/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24246"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2019 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.03.2022 (Actuelle)
+Document généré le : 22.03.2022
 
 CODE
 de droit privé judiciaire vaudois
@@ -268,15 +268,18 @@ personnes et droit de la filiation dont l'entrée en vigueur n'a pas encore ét�
 
 Art. 6
 
-b) Président du tribunal d'arrondissement
+b) Président du tribunal d'arrondissement 7
 
 1 Sont de la compétence du président du tribunal d'arrondissement les décisions et mesures prévues
 
 ci-après :
+
+7
+
 1.
 
 les décisions de protection de la personnalité contre la violence, les menaces et le harcèlement
-(art. 28b CC [A] ), sous réserve de la compétence des tribunaux spécialisés ;
+(art. 28b et 28c CC), sous réserve de la compétence des tribunaux spécialisés ;
 
 2.
 
@@ -310,13 +313,15 @@ ecclésiastique (art. 87, al. 2 CC) ;
 les décisions relatives à la fourniture de sûretés et à l'avis aux débiteurs en cas d'inexécution de
 l'obligation d'entretien après divorce (art. 132 CC) ;
 
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+4
+
 8.
 
 les actions en divorce et en séparation de corps sur requête commune (art. 111 CC), selon les
 articles 285 et 293 CPC ainsi que les actions en modification de jugement de divorce lorsqu'elles ne
 portent que sur les contributions d'entretien ;
-
-4
 
 9.
 
@@ -405,13 +410,13 @@ l'obligation alimentaire (art. 328 et 329 CC) ;
 alternativement à la juridiction ordinaire, la fixation de la créance de l'enfant majeur
 (art. 334 et 334bis CC) ;
 
+5
+
 26.
 
 la dissolution pour justes motifs de l'indivision de famille (art. 343, ch.5 et 348, al. 1 CC),
 l'indemnisation des participants de l'indivision en participation (art. 348, al. 2 CC) et le partage de
 l'indivision (art. 346 et 348, al. 3 CC) ;
-
-5
 
 27.
 
@@ -502,12 +507,12 @@ ordinaire (art. 649b et 649c CC) ;
 les décisions statuant sur l'opposition exercée en matière de propriété par étages (art. 712c,
 al. 2 et 3 CC) ;
 
+6
+
 45.
 
 la nomination et la révocation judiciaire de l'administrateur de la propriété par étages (art. 712q
 et 712r, al. 2 et 3 CC) ;
-
-6
 
 46.
 
@@ -599,12 +604,12 @@ la désignation et la révocation du réviseur ou des organes manquants d'une so
 anonyme (art. 731b CO), d'une association qui y est contrainte (art. 69b, al. 3 CC), d'une société à
 responsabilité limitée (art. 818 CO) ou d'une société coopérative (art. 906 CO) ;
 
+7
+
 64.
 
 le mode d'aliénation des immeubles ou l'opposition à la vente en bloc en cas de liquidation d'une
 société en nom collectif (art. 585, al. 3 CO) ou en commandite (art. 619, al. 1 CO) ;
-
-7
 
 65.
 
@@ -690,7 +695,6 @@ obligations (art. 1165, al. 3 CO).
 
 8
 
-[A] Code civil suisse du 10 décembre 1907, RS 210
 [B] Code des obligations du 30 mars 1911, RS 220
 [E] Modification du 11 décembre 2009 - Cédule hypothécaire du registre et autre modifications - FF
 
@@ -762,8 +766,6 @@ d) Chambre patrimoniale cantonale
 
 1 Sont de la compétence de la Chambre patrimoniale cantonale les actions suivantes :
 
-9
-
 1.
 
 le recours de l'administration ou d'un sociétaire contre une décision de l'assemblée générale d'une
@@ -771,6 +773,8 @@ société anonyme, d'une société en commandite par actions, d'une société à
 d'une société coopérative (art. 689e, al. 2, 691, al. 3, 706, 706a, 706b, 764, al. 2, 808c, 816 et 891 CO [B]
 ), y compris le recours de l'administration commune contre une décision prise isolément par la
 société affiliée (art. 924, al. 2 CO) ;
+
+9
 
 2.
 
@@ -827,17 +831,17 @@ lorsque, du fait de la récusation de plusieurs de ses membres, elle ne peut plu
 Tribunal cantonal désigne une cour ad hoc en son sein.
 3 Lorsqu'une telle cour ne peut pas être désignée, le Tribunal neutre instruit et juge la cause.
 
-1
-
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
-
-10
-
 4 Lorsque la demande de récusation d'une juridiction de première instance est admise, ou que, du fait
 
 de la récusation de plusieurs de ses membres, elle ne peut plus être constituée, le Tribunal cantonal
 délègue la cause à une autre juridiction ayant les mêmes compétences. Cette règle s'applique à
 l'autorité de conciliation.
+
+1
+
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2011
+
+10
 
 Section III
 Art. 9
@@ -903,9 +907,9 @@ Art. 12
 
 pas de la Confédération.
 
-11
-
 [M] Voir l'organigramme de l'Etat de Vaud
+
+11
 
 Art. 13
 
@@ -950,8 +954,6 @@ de la compétence du département en charge de la politique familiale[M] .
 Art. 16
 1 Sont de la compétence du département en charge de l'économie[M] :
 
-3
-
 1.
 
 l'autorisation d'établissement de crédit ou de sociétés coopératives de pratiquer le prêt sur
@@ -967,13 +969,15 @@ conformément à la loi sur l'exercice des activités économiques [R] ;
 l'autorisation donnée à un entrepositaire de marchandises d'émettre des papiers-valeurs les
 représentant (art. 482 et 1155 CO [B] ).
 
-Modifié par la loi du 09.10.2012 entrée en vigueur le 01.01.2013
-
-12
-
 2 La loi sur l'exercice des activités économiques est applicable par analogie s'agissant des conditions
 
 générales d'autorisation et de surveillance.
+
+3
+
+Modifié par la loi du 09.10.2012 entrée en vigueur le 01.01.2013
+
+12
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 [B] Code des obligations du 30 mars 1911, RS 220
@@ -1038,6 +1042,7 @@ loi fédérale sur la poursuite pour dettes et la faillite (LVLP) [T] .
 [T] Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
 
 poursuite pour dettes et la faillite (BLV 280.05)
+
 13
 
 Art. 19
@@ -1707,23 +1712,37 @@ de besoin, ensemble.
 
 l'article 109 de la présente loi.
 
-Art. 51a
-
-Dispositif de surveillance électronique 4
-
-1 Lorsqu'une expulsion du domicile est prononcée, le président du tribunal d'arrondissement peut, sous
-
-réserve du droit fédéral, astreindre l'auteur de violence domestique à une surveillance électronique.
-
-2 En cas de décision d'interdiction d'approche ou de périmètre, la durée de la surveillance électronique
-
-peut être prolongée pour la durée de cette interdiction.
-
 4
 
 Modifié par la loi du 26.09.2017 entrée en vigueur le 01.11.2018
 
 23
+
+Art. 51a
+
+Dispositif de surveillance électronique en cas de violence, menaces ou
+harcèlement (art. 28c CC) 4, 7
+
+1 Lorsqu'une interdiction d'approche ou de périmètre ou une expulsion de domicile est prononcée, le
+
+président du tribunal d'arrondissement peut, si la partie demanderesse le requiert, astreindre l'auteur de
+violence, menace ou harcèlement à une surveillance électronique.
+2 Le président du tribunal d'arrondissement est le juge de l'exécution.
+3 Si l'auteur refuse de manière injustifiée de porter un dispositif de surveillance, notamment en ne se
+
+présentant pas aux convocations de l'autorité chargée de l'exécution, les sanctions prévues à l'article
+343, alinéa 1, lettres a à d CPC sont applicables.
+4 Le Service pénitentiaire est chargé de l'exécution de la surveillance électronique. Il peut déléguer cette
+
+tâche à une entité publique ou à l'entité chargée de la probation. Un règlement d'application du Conseil
+d'Etat en définit les modalités.
+5 Les données enregistrées relatives aux personnes concernées ne doivent être utilisées que pour
+
+l'exécution de l'interdiction. Elles sont effacées au plus tard douze mois après la fin de la mesure (art.
+28c, al. 3 CC).
+6 Les coûts de la mesure peuvent être mis à la charge de la personne concernée (art. 28c, al. 4 CC). Le
+
+tribunal cantonal est compétent pour édicter un tarif.
 
 Art. 52
 
@@ -1758,6 +1777,16 @@ Collectes
 1 Le département en charge de l'économie exerce les prérogatives que confère l'article 89b CC [A] .
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
+
+4
+7
+2
+
+Modifié par la loi du 26.09.2017 entrée en vigueur le 01.11.2018
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+Modifié par la loi du 14.06.2011 entrée en vigueur le 01.08.2011
+
+24
 
 Art. 57
 
@@ -1795,12 +1824,6 @@ Indivision de famille
 
 exploitation agricole.
 
-2
-
-Modifié par la loi du 14.06.2011 entrée en vigueur le 01.08.2011
-
-24
-
 Art. 60
 
 Corporation publique héritière
@@ -1829,6 +1852,8 @@ a) Objets mobiliers
 1 L'acquisition d'une propriété civile sur des animaux sauvages sans maître, vivants ou morts, est
 
 soumise à la législation sur la chasse et sur la pêche .
+
+25
 
 Art. 62
 
@@ -1873,8 +1898,6 @@ les régions impropres à la culture, rochers, éboulis, névés, glaciers et le
 
 l'espace aérien et le sous-sol au-delà de la propriété privée.
 
-25
-
 2 Le domaine public est insaisissable et imprescriptible ; il n'est aliénable que dans les
 
 formes instituées par des dispositions spéciales. Les contestations relatives à l'étendue du domaine
@@ -1909,6 +1932,8 @@ les eaux de sources, dès qu'elles ont abandonné le fonds sur lequel elles jail
 
 les eaux de sources débordant ou traversant la frontière du canton ;
 
+26
+
 5.
 
 les eaux souterraines dans les limites de la loi sur l'occupation et l'exploitation des eaux
@@ -1940,8 +1965,6 @@ d) Canton et communes
 2 Toutefois les communes administrent seules le domaine public artificiel qui n'est pas affecté aux
 
 routes cantonales.
-
-26
 
 Art. 67
 
@@ -1977,6 +2000,8 @@ propriétaires des fonds nouvellement occupés prennent, à titre d'indemnité, 
 chacun dans la proportion du terrain qui lui a été enlevé.
 3 Les îles nées par alluvions dans un cours d'eau appartiennent au domaine public.
 
+27
+
 Art. 70
 
 d) Alluvions le long des lacs
@@ -2005,8 +2030,6 @@ e) Régions impropres à la culture
 1 L'article 66 est applicable par analogie au retrait des régions impropres à la culture dépendant du
 
 domaine public.
-
-27
 
 Art. 72
 
@@ -2041,6 +2064,8 @@ prescriptions édictées par le Conseil d'Etat.
 
 [M] Voir l'organigramme de l'Etat de Vaud
 
+28
+
 Art. 74
 
 c) Fixation par remaniement parcellaire
@@ -2067,8 +2092,6 @@ ruisseaux qui sont restés propriété privée.
 [A] Code civil suisse du 10 décembre 1907, RS 210
 [D] Code rural et foncier du 08.12.1987 (BLV 211.41)
 [AH] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-
-28
 
 Art. 76
 
@@ -2105,6 +2128,8 @@ expectative de propriété (art. 722, al. 1 CC).
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
+29
+
 Art. 78
 
 c) Recherche
@@ -2135,9 +2160,6 @@ procédure civile suisse.
 
 l'article 74 le demeure, les frais supplémentaires de dépôt étant à charge de la partie qui a soulevé à
 tort la contestation.
-
-29
-
 [J] Code de procédure civile suisse du 19.12.2008 (RS 272)
 
 Art. 80
@@ -2176,6 +2198,8 @@ voitures.
 monoplaces permettant à des personnes handicapées de se déplacer. Les cycles n'y sont présumés
 autorisés que non montés.
 
+30
+
 Art. 83
 
 b) Largeurs
@@ -2208,8 +2232,6 @@ teneur du code rural et foncier [D] .
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 [D] Code rural et foncier du 08.12.1987 (BLV 211.41)
-
-30
 
 Art. 85
 
@@ -2251,6 +2273,8 @@ personne qu'il désigne, avec le concours d'un notaire qui en dresse le procès-
 
 en force.
 
+31
+
 6 Le prix payé par l'adjudicataire ou par le propriétaire est consigné sous l'autorité du juge de paix selon
 
 l'article 165 de la présente loi.
@@ -2269,8 +2293,6 @@ constatant que la répartition est effectuée ou que le prix en a été consign�
 [A] Code civil suisse du 10 décembre 1907, RS 210
 [K] Loi fédérale du 04.10.1991 sur le droit foncier rural (RS 211.412.11)
 [AD] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-
-31
 
 Art. 87
 
@@ -2311,6 +2333,8 @@ de l'inscription.
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
+32
+
 Art. 89
 
 c) Effets de l'hypothèque
@@ -2336,8 +2360,6 @@ alinéa 1 de la loi fédérale sur la poursuite pour dettes et la faillite [AD] 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
 [AD] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-
-32
 
 Art. 90
 
@@ -2373,6 +2395,9 @@ Prêt sur gage
 
 sont assimilées (art. 914 CC [A] ) sont contenues dans la loi sur l'exercice des activités économiques [R]
 et dans la loi d'application de la loi fédérale sur la poursuite pour dettes et la faillite[T] .
+
+33
+
 [A] Code civil suisse du 10 décembre 1907, RS 210
 [R] Loi du 31.05.2005 sur l'exercice des activités économiques (BLV 930.01)
 [T] Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
@@ -2405,8 +2430,6 @@ immeubles, saisie par une majorité des propriétaires concernés.
 transmet le dossier au département en charge du registre foncier[M] ; ce faisant, elle préavise sur
 l'intérêt général à procéder à l'épuration.
 
-33
-
 3 Le département instruit le dossier, en règle générale avec le concours d'un ingénieur géomètre breveté
 
 inscrit au registre suisse des géomètres. Après avoir entendu les titulaires des droits litigieux, il statue
@@ -2435,6 +2458,8 @@ Dettes d'auberge
 d'une exception en justice si le consommateur était mineur.
 
 2 La compensation ou la novation d'une telle créance est nulle.
+
+34
 
 Art. 96
 
@@ -2468,8 +2493,6 @@ c) Vente pour une personne privée
 1 Les ventes aux enchères publiques volontaires pour le compte d'une personne privée se font, s'il s'agit
 
 d'immeubles, par le ministère d'un notaire.
-
-34
 
 2 Les ventes aux enchères publiques volontaires d'objets mobiliers ou de droits peuvent être confiées à
 
@@ -2507,6 +2530,8 @@ vente demeure conditionnelle et n'est inscrite au registre foncier qu'après sa 
 
 au notaire qui a dressé le procès-verbal des enchères.
 
+35
+
 3 Le notaire annexe cet extrait à la minute du procès-verbal et si la vente est ratifiée, il en transcrit la
 
 teneur sur la copie qu'il présente au bureau du registre foncier.
@@ -2538,9 +2563,6 @@ Emprunts par obligations
 applicables à titre supplétif aux emprunts par obligations des communes et autres corporations et
 établissements de droit public cantonal, mais non à ceux émis par l'Etat (art. 1157, al. 3 CO).
 2 L'Etat peut toutefois s'y soumettre volontairement lors d'une souscription.
-
-35
-
 3 Lorsque les articles 1157 et suivants CO trouvent application à titre de droit cantonal, les tribunaux
 
 compétents statuent selon les articles 103 et suivants de la présente loi.
@@ -2577,6 +2599,8 @@ procédure civile suisse [J] est applicable supplétivement aux affaires de droi
 juridiction civile.
 [J] Code de procédure civile suisse du 19.12.2008 (RS 272)
 
+36
+
 Art. 105
 
 Application du droit
@@ -2610,7 +2634,6 @@ cantonale ; à défaut d'objet, le for est au domicile du requérant.
 
 délivrance du certificat d'héritier, le bénéfice d'inventaire, la liquidation officielle et les autres mesures
 gracieuses touchant à la dévolution de la succession sont portés au for du dernier domicile du défunt.
-36
 
 Art. 108
 
@@ -2651,6 +2674,8 @@ Arbitrage du droit public
 
 arbitrage. Le siège du tribunal arbitral doit être fixé dans le canton.
 
+37
+
 2 Les dispositions du Code de procédure civile suisse [J] sur l'arbitrage sont applicables supplétivement,
 
 nonobstant le caractère international du litige pouvant toucher au domicile ou à la résidence habituelle
@@ -2681,8 +2706,6 @@ a) Forme
 2 Chaque objet est désigné spécialement dans l'inventaire avec un numéro d'ordre, au fur et à mesure
 
 des inscriptions, et indication de sa valeur en chiffres s'il y a lieu à estimation.
-
-37
 
 3 Les collections ou les assortiments qui ne peuvent être avantageusement vendus par parties sont
 
@@ -2718,6 +2741,8 @@ réclamation est portée en marge de l'article.
 autres personnes de la maison sont considérés comme leur propriété et ne sont pas portés dans
 l'inventaire.
 
+38
+
 Art. 115
 
 d) Procès-verbal
@@ -2752,8 +2777,6 @@ ressources ou si, compte tenu des dégrèvements légaux, l'actif de la successi
 lieu à perception de l'impôt sur les successions.
 4 Les articles 111 et suivants sont au surplus applicables.
 
-38
-
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 118
@@ -2786,6 +2809,7 @@ L'article 113 est au surplus applicable.
 
 du lieu de situation peut ordonner l'apposition des scellés d'urgence, mais en avise dès que possible le
 juge de paix du dernier domicile.
+39
 
 Art. 120
 
@@ -2812,8 +2836,6 @@ c) Levée
 2 S'il constate une rupture de sceau ou des indices de fraude, il dresse procès-verbal de ses
 
 constations.
-
-39
 
 Art. 122
 
@@ -2860,6 +2882,8 @@ Administration d'office, exécution testamentaire
 
 sont arrêtés par le juge de paix, sans égard à la valeur litigieuse.
 
+40
+
 2 L'exécuteur testamentaire est surveillé et, cas échéant, révoqué par le juge de paix. La juridiction civile
 
 ordinaire statue sur les contestations relatives à ses honoraires.
@@ -2878,8 +2902,6 @@ dans l'année.
 fois à un mois d'intervalle dans la Feuille des avis officiels. Le juge peut ordonner de plus amples
 publications hors du canton.
 [A] Code civil suisse du 10 décembre 1907, RS 210
-
-40
 
 Art. 127
 
@@ -2922,6 +2944,8 @@ classés à l'onglet des testaments.
 
 sont pas transcrits au registre, mais simplement paraphés par le juge et déposés à l'onglet.
 
+41
+
 Art. 130
 
 c) Procès-verbal
@@ -2945,8 +2969,6 @@ de l'acte le concernant, le tout au frais de la succession.
 2 Le juge de paix veille à ce que ces communications soient faites au plus tôt après l'ouverture du
 
 testament.
-
-41
 
 3 La sommation aux intéressés sans domicile connu prévue par l'article 558, alinéa 2 CC est faite en
 
@@ -2990,6 +3012,8 @@ dispositions plus anciennes.
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
+42
+
 Art. 134
 
 b) En cas d'opposition
@@ -3005,8 +3029,6 @@ informés par le juge de paix.
 qualité (certificat d'héritier) qu'autant que les contestations auront été retirées, que les opposants y
 auront renoncé ou qu'elles auront été déclarées mal fondées par jugement.
 [A] Code civil suisse du 10 décembre 1907, RS 210
-
-42
 
 Art. 135
 
@@ -3060,6 +3082,8 @@ après.
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
+43
+
 Art. 139
 
 e) Prolongation ou restitution du délai
@@ -3075,9 +3099,6 @@ Art. 140
 f) Avis aux appelés
 
 1 Le juge avise les héritiers légaux de la répudiation d'un héritier institué.
-
-43
-
 2 Lorsque la succession est répudiée par les descendants ou lorsque les héritiers légaux qui répudient
 
 demandent que les héritiers en rang subséquent soient mis en demeure de se prononcer, le juge en
@@ -3126,6 +3147,8 @@ aux débiteurs du défunt de déclarer, dans le même délai, leurs dettes au gr
 
 créanciers.
 
+44
+
 3 L'ordonnance renferme l'avertissement que les créanciers qui ne figureront pas à l'inventaire pour
 
 avoir négligé de produire en temps utile ne pourront rechercher les héritiers ni personnellement ni sur
@@ -3144,8 +3167,6 @@ des avis officiels.
 2 Le juge de paix peut lui donner une publicité plus étendue s'il est à présumer que le défunt laisse des
 
 créanciers hors du canton.
-
-44
 
 Art. 145
 
@@ -3190,6 +3211,8 @@ pièces, à ses frais.
 
 conforme par le greffe.
 
+45
+
 Art. 148
 
 h) Passifs
@@ -3210,8 +3233,6 @@ i) Clôture
 
 mois, lui rappelant que son silence équivaut à l'acceptation de la succession sous bénéfice
 d'inventaire.
-
-45
 
 2 L'inventaire complet, comprenant l'état de l'actif et celui du passif, reste déposé pendant ce délai au
 
@@ -3259,6 +3280,8 @@ a) Demande
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
 
+46
+
 Art. 153
 
 b) Décision
@@ -3283,8 +3306,6 @@ officielle, qui porte sommation :
 
 aux créanciers du défunt de produire leurs créances au greffe de la justice de paix dans un délai qui
 ne peut être inférieur à un mois à compter de la première publication ;
-
-46
 
 2.
 
@@ -3332,6 +3353,9 @@ f) Vente d'immeuble
 
 publicités sont arrêtées d'un commun accord par l'administrateur et les héritiers ; en cas de désaccord,
 le juge de paix décide.
+
+47
+
 2 Les ventes aux enchères de meubles ou d'immeubles ont lieu sous l'autorité de l'administrateur, qui
 
 préside aux opérations, avec le concours d'un notaire s'il s'agit d'immeubles.
@@ -3354,8 +3378,6 @@ cours de liquidation que le produit de la réalisation des biens ne suffit pas �
 l'actif de la succession ne couvre pas le passif.
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
-
-47
 
 Art. 159
 
@@ -3399,6 +3421,8 @@ analogique de l'article 50, alinéa 2 de LNo [W] .
 [M] Voir l'organigramme de l'Etat de Vaud
 [W] Loi du 29.06.2004 sur le notariat (BLV 178.11)
 
+48
+
 Art. 162
 
 b) En cas de procès en partage
@@ -3421,11 +3445,9 @@ suivant par analogie les règles du Code de procédure civile suisse [J] .
 
 exclusivement de la législation cantonale sur l'utilisation des lacs et cours d'eau dépendant du
 domaine public [AJ] .
-
-48
-
 [A] Code civil suisse du 10 décembre 1907, RS 210
 [J] Code de procédure civile suisse du 19.12.2008 (RS 272)
+
 [AJ] Loi du 05.09.1944 sur l'utilisation des lacs et cours d'eau dépendant du domaine public (BLV
 
 731.01)
@@ -3456,6 +3478,8 @@ b) Judiciaire
 
 Il en informe le créancier par lettre recommandée ou, si celui-ci n'a pas de résidence connue par
 publication dans la Feuille des avis officiels.
+
+49
 
 Titre IV
 
@@ -3491,8 +3515,6 @@ Registre des régimes matrimoniaux
 
 régimes matrimoniaux.
 
-49
-
 2 En tant qu'elle ne relève pas de l'ancien droit fédéral, la procédure, la juridiction administrative et la
 
 surveillance relèvent de la loi sur le registre du commerce[AL] .
@@ -3527,6 +3549,8 @@ local contraire n'est pas établi.
 
 respect de la forme authentique.
 
+50
+
 Art. 171
 
 Autorisations administratives et mises à ban
@@ -3549,8 +3573,6 @@ mention de son caractère exécutoire (art. 35 et 44 du Concordat). L'interprét
 du Code de procédure civile suisse [J] .
 [J] Code de procédure civile suisse du 19.12.2008 (RS 272)
 [AN] Concordat du 27.08.1969 sur l'arbitrage (BLV 278.91)
-
-50
 
 Chapitre II
 Art. 173
@@ -3602,6 +3624,8 @@ les banques et les caisses d'épargne ;
 la loi du 4 mars 1968 d'introduction dans le Canton de Vaud de la loi fédérale sur les fonds de
 placement.
 
+51
+
 Art. 174
 
 Maintien transitoire
@@ -3621,6 +3645,14 @@ jusqu'au même terme.
 
 personnes et droit de la filiation dont l'entrée en vigueur n'a pas encore été fixée
 
+Art. 174a
+
+Disposition transitoire de la modification du 14 décembre 2021 7
+
+1 Le dispositif de surveillance électronique (art. 51a) peut s'appliquer rétroactivement aux procédures
+
+ouvertes avant l'entrée en vigueur de la présente loi.
+
 Art. 175
 
 Exécution
@@ -3630,4 +3662,8 @@ Exécution
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-51
+7
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+52
