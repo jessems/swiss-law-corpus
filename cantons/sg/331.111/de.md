@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.111"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung"
 lang: "de"
-version: "2022-01-20"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3312/show_as_json"
+version: "2022-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/331.111/versions/3343/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14324"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung
 
-vom 12.12.1995 (Stand 20.01.2022)
+vom 12.12.1995 (Stand 01.03.2022)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -93,7 +93,7 @@ als Verordnung:[^2]
 
 ###### Art. 9\* Anspruchsberechtigung a) Personen mit Wohnsitz oder Aufenthaltsberechtigung im Kanton\*
 
-<sup>1</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen mit zivilrechtlichem Wohnsitz oder einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton sowie für erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N) und Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse einer Person am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.\*
+<sup>1</sup> Massgebend für die Anspruchsberechtigung auf Prämienverbilligung für Personen mit zivilrechtlichem Wohnsitz oder einer fremdenpolizeilichen Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton sowie für erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S) und Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen sind die persönlichen und familiären Verhältnisse einer Person am 1. Januar des Jahres, für das die Prämienverbilligung beansprucht wird.\*
 
 <sup>2</sup> …\*
 
@@ -257,7 +257,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Sozialversicherungsanstalt stellt der voraussichtlich anspruchsberechtigten Person, die am 1. Januar des Jahres der Prämienverbilligung ihren zivilrechtlichen Wohnsitz oder eine fremdenpolizeiliche Bewilligung zum Jahresaufenthalt (Ausweis B) im Kanton hat, bis 31. Januar ein vorausgefülltes Anmeldeformular zu.\*
 
-<sup>2</sup> Kein vorausgefülltes Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), Kurzaufenthalter (Ausweis L) mit einer ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^29] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
+<sup>2</sup> Kein vorausgefülltes Anmeldeformular erhalten versicherungspflichtige Grenzgänger mit zivilrechtlichem Wohnsitz in einem Mitgliedstaat der Europäischen Union, erwerbstätige vorläufig aufgenommene Ausländer (Ausweis F), erwerbstätige Asylsuchende (Ausweis N), erwerbstätige Schutzbedürftige (Ausweis S), Kurzaufenthalter (Ausweis L) mit einer bewilligten ununterbrochenen Aufenthaltsdauer von wenigstens 365 Tagen und Personen, die nach Art. 177 des Steuergesetzes vom 9. April 1998[^29] nach Ermessen veranlagt werden sowie Personen mit Einkommen und Vermögen Null.\*
 
 <sup>3</sup> Personen, die kein vorausgefülltes Anmeldeformular erhalten haben, können ein Anmeldeformular bei der Sozialversicherungsanstalt beziehen.\*
 
@@ -456,6 +456,7 @@ nGS 31–8
 | Art. 9 | geändert | 39–80 | 15.06.2004 | *keine Angabe* |
 | Art. 9 | Artikeltitel geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9, Abs. 1 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
+| Art. 9, Abs. 1 | geändert | 2022-026 | 26.04.2022 | 01.03.2022 |
 | Art. 9, Abs. 2 | aufgehoben | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9, Abs. 3 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 9, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
@@ -537,6 +538,7 @@ nGS 31–8
 | Art. 22, Abs. 2 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22, Abs. 2 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 2 | geändert | 2015-083 | 11.08.2015 | 01.01.2016 |
+| Art. 22, Abs. 2 | geändert | 2022-026 | 26.04.2022 | 01.03.2022 |
 | Art. 22, Abs. 3 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
 | Art. 22, Abs. 4 | geändert | 2014-014 | 02.07.2013 | 01.01.2014 |
 | Art. 22, Abs. 4 | geändert | 2015-033 | 16.12.2014 | 01.01.2015 |
@@ -726,6 +728,8 @@ nGS 31–8
 | 18.01.2022 | 20.01.2022 | Art. 1, Abs. 2, c) | geändert | 2022-005 |
 | 18.01.2022 | 20.01.2022 | Art. 1, Abs. 2, d) | eingefügt | 2022-005 |
 | 18.01.2022 | 20.01.2022 | Art. 2a | eingefügt | 2022-005 |
+| 26.04.2022 | 01.03.2022 | Art. 9, Abs. 1 | geändert | 2022-026 |
+| 26.04.2022 | 01.03.2022 | Art. 22, Abs. 2 | geändert | 2022-026 |
 
 [^1]: sGS 331.11.
 [^2]: nGS 31–8; nGS 34–28; nGS 37–28; nGS 40–43; nGS 42–68. Im Amtsblatt veröffentlicht am 27. Dezember 1995, ABl 1995, 3083; in Vollzug ab 1. Januar 1996.
