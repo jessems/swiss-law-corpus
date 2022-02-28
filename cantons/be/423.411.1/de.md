@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.411.1"
 title: "Kantonale Kulturförderungsverordnung"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/209997/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/215106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21392"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 423.411.1
 
 Kantonale Kulturförderungsverordnung (KKFV)
-vom 13.11.2013 (Stand 01.11.2021)
+vom 13.11.2013 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Kantonalen Kulturförderungsgesetzes vom 12. Juni
@@ -265,7 +265,7 @@ Beitragsgesuchen richtet sich nach dem beantragten Beitrag.
 
 Zuständig ist
 
-a * für Beiträge bis 10'000 Franken die zuständige Abteilung des Amtes für
+a * für Beiträge bis 10'000 Franken die zuständige Abteilung des Amts für
 Kultur,
 b * für Beiträge über 10'000 bis 50'000 Franken das Amt für Kultur,
 c * für Beiträge über 50'000 bis 200'000 Franken die Bildungs- und Kulturdirektion.
@@ -276,13 +276,11 @@ c * für Beiträge über 50'000 bis 200'000 Franken die Bildungs- und Kulturdire
 
 2a
 
-Für Beiträge bis 10'000 Franken, die den zweisprachigen Amtsbezirk Biel
-betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amtes für Kultur anstelle der Abteilung zuständig. *
+Für Beiträge bis 10'000 Franken, die den Verwaltungskreis Biel/Bienne betreffen, ist die oder der Beauftragte für französischsprachige und zweisprachige Angelegenheiten des Amts für Kultur anstelle der Abteilung zuständig. *
 3
 
 Im Übrigen ist die Gesetzgebung über das Sonderstatut des Berner Juras und
-über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel
-bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten.
+über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne bei der Zuständigkeit für die Gewährung von Beiträgen zu beachten. *
 4
 
 Über die Gewährung von Beiträgen von mehr als 200'000 Franken entscheidet das Organ, das über die entsprechenden verfassungsmässigen Ausgabenbefugnisse verfügt. Die Bildungs- und Kulturdirektion entscheidet über die Ablehnung des Gesuchs oder leitet dieses an das für die Gewährung des Beitrags
@@ -316,15 +314,15 @@ bedeutende Vorhaben, die den Kulturförderungsfonds oder den Lotteriefonds betre
 Art. 19
 1
 Die zuständige Stelle der zuständigen Direktion kann für die Vorbereitung bestimmter Geschäfte nicht ständige Gremien einsetzen.
-2
-
-Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
-und der Beurteilung der eingereichten Arbeiten beauftragen.
 
 7
 
 423.411.1
 
+2
+
+Sie kann insbesondere eine Jury mit der Durchführung eines Wettbewerbs
+und der Beurteilung der eingereichten Arbeiten beauftragen.
 3
 
 Für nicht ständige Gremien gelten die Artikel 39 bis 45 und 47 sinngemäss,
@@ -363,13 +361,6 @@ Personen können den Kanton auch nach Erreichen der Altersgrenze nach
 dieser Verordnung vertreten, wenn eine laufende Amtszeit beendet werden soll
 oder wenn dies aus anderen Gründen angezeigt erscheint.
 
-4.4 Massnahmen zugunsten der Fahrenden
-Art. 22
-Zuständigkeiten
-1
-Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
-zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
-Geschäft fällt.
 1)
 
 BSG 153.15
@@ -378,6 +369,13 @@ BSG 153.15
 
 8
 
+4.4 Massnahmen zugunsten der Fahrenden
+Art. 22
+Zuständigkeiten
+1
+Massnahmen zugunsten besonderer Bedürfnisse der Fahrenden obliegen der
+zuständigen Stelle der Direktion, in deren Aufgabenbereich das betreffende
+Geschäft fällt.
 2
 
 Die Zuständigkeit für die Gewährung von Beiträgen aus dem Kulturförderungsfonds richtet sich nach Artikel 16.
@@ -422,19 +420,19 @@ die Fachkommissionen für einzelne Kultursparten.
 Fachkommissionen sind
 a
 b
+
+die deutschsprachige Literaturkommission,
+die deutschsprachige Kommission für Theater und Tanz,
+
+9
 c
 d
 e
 
-die deutschsprachige Literaturkommission,
-die deutschsprachige Kommission für Theater und Tanz,
+423.411.1
 die Kunstkommission,
 die Musikkommission,
 die Filmkommission.
-
-9
-
-423.411.1
 
 5.2 Aufgaben
 Art. 25
@@ -484,21 +482,21 @@ Kulturdirektion im Hinblick auf die Unterstützung der Bibliotheken. *
 2
 
 a
-b
-c
 
 Sie erarbeitet insbesondere Vorschläge und Anträge betreffend
 die Voraussetzungen für die Unterstützung von Bibliotheken und die Anforderungen an deren Angebot,
-Rahmenbedingungen für die Grund- und Aufbaukurse für das Personal
-der Schul- und Gemeindebibliotheken,
-die Information über die Bibliotheken.
 
 423.411.1
 
 10
 
-3
+b
 
+Rahmenbedingungen für die Grund- und Aufbaukurse für das Personal
+der Schul- und Gemeindebibliotheken,
+c
+die Information über die Bibliotheken.
+3
 Die zuständigen Stellen hören die Bibliothekskommission vor Beschlüssen zu
 Gegenständen nach Absatz 2 an.
 Art. 28
@@ -624,14 +622,13 @@ Kunstkommission mit. *
 
 Vor der Ernennung von Mitgliedern der französischsprachigen Kommission
 für allgemeine kulturelle Fragen aus dem Verwaltungskreis Biel/Bienne hört die
-Bildungs- und Kulturdirektion den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an. *
+Bildungs- und Kulturdirektion den Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne an. *
 4
 
 Die Bildungs- und Kulturdirektion hört *
 
 a * vor der Ernennung von Bibliothekskommissionsmitgliedern aus dem Berner Jura den Bernjurassischen Rat an,
-b
-vor der Ernennung von Bibliothekskommissionmitgliedern aus dem Verwaltungskreis Biel/Bienne den Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel an.
+b * vor der Ernennung von Bibliothekskommissionsmitgliedern aus dem Verwaltungskreis Biel/Bienne den Rat für französischsprachige Angelegenheiten des Verwaltungskreises Biel/Bienne an.
 Art. 39
 Beschlussfähigkeit, Beschlüsse
 1
@@ -1366,6 +1363,11 @@ Inkrafttreten
 01.09.2021
 01.09.2021
 01.09.2021
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
+02.02.2022
 
 01.01.2021
 01.11.2021
@@ -1384,6 +1386,11 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.11.2021
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
+01.03.2022
 
 Element
 Art. A1-3 Abs. 2,
@@ -1413,6 +1420,11 @@ Art. 38 Abs. 4
 Art. 38 Abs. 4, a
 Art. 41 Abs. 2
 Art. 43 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2a
+Art. 16 Abs. 3
+Art. 38 Abs. 3
+Art. 38 Abs. 4, b
 
 Änderung
 geändert
@@ -1453,6 +1465,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 20-133
 21-067
@@ -1471,6 +1488,11 @@ geändert
 21-067
 21-067
 21-067
+22-010
+22-010
+22-010
+22-010
+22-010
 
 23
 
@@ -1482,10 +1504,13 @@ Erlass
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, e
 Art. 16 Abs. 2, a
+Art. 16 Abs. 2, a
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2a
+Art. 16 Abs. 2a
+Art. 16 Abs. 3
 Art. 16 Abs. 4
 Art. 17 Abs. 1
 Art. 18 Abs. 1
@@ -1499,9 +1524,11 @@ Art. 38 Abs. 1
 Art. 38 Abs. 2
 Art. 38 Abs. 3
 Art. 38 Abs. 3
+Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 38 Abs. 4
 Art. 38 Abs. 4, a
+Art. 38 Abs. 4, b
 Art. 41 Abs. 2
 Art. 43 Abs. 2
 Titel T1
@@ -1515,21 +1542,19 @@ Art. A1-1
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 3
 Art. A1-1 Abs. 4
-Art. A1-1 Abs. 4,
-b
-Art. A1-1 Abs. 4,
-e
-Art. A1-1 Abs. 4, f
 
 Beschluss
 13.11.2013
 27.11.2019
 27.11.2019
 06.12.2017
+02.02.2022
 06.12.2017
 06.12.2017
 01.09.2021
 21.12.2016
+02.02.2022
+02.02.2022
 01.09.2021
 02.12.2020
 01.09.2021
@@ -1543,9 +1568,11 @@ Beschluss
 01.09.2021
 23.05.2018
 01.09.2021
+02.02.2022
 23.05.2018
 01.09.2021
 01.09.2021
+02.02.2022
 01.09.2021
 01.09.2021
 23.05.2018
@@ -1559,17 +1586,19 @@ Beschluss
 28.10.2015
 12.11.2014
 27.11.2019
-27.11.2019
 
 Inkrafttreten
 01.01.2014
 01.04.2020
 01.04.2020
 01.03.2018
+01.03.2022
 01.03.2018
 01.03.2018
 01.11.2021
 01.01.2017
+01.03.2022
+01.03.2022
 01.11.2021
 01.01.2021
 01.11.2021
@@ -1583,9 +1612,11 @@ Inkrafttreten
 01.11.2021
 01.07.2018
 01.11.2021
+01.03.2022
 01.07.2018
 01.11.2021
 01.11.2021
+01.03.2022
 01.11.2021
 01.11.2021
 01.07.2018
@@ -1599,7 +1630,6 @@ Inkrafttreten
 01.01.2016
 01.01.2015
 01.04.2020
-01.04.2020
 
 Änderung
 Erstfassung
@@ -1609,25 +1639,30 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1635,7 +1670,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 geändert
@@ -1646,10 +1680,13 @@ BAG-Fundstelle
 20-001
 20-001
 18-003
+22-010
 18-003
 18-003
 21-067
 17-002
+22-010
+22-010
 21-067
 20-133
 21-067
@@ -1663,9 +1700,11 @@ BAG-Fundstelle
 21-067
 18-043
 21-067
+22-010
 18-043
 21-067
 21-067
+22-010
 21-067
 21-067
 18-041
@@ -1679,26 +1718,14 @@ BAG-Fundstelle
 15-89
 14-111
 20-001
-20-001
-
-27.11.2019
-
-01.04.2020
-
-geändert
-
-20-001
-
-27.11.2019
-
-01.04.2020
-
-geändert
-
-20-001
 
 423.411.1
 Element
+Art. A1-1 Abs. 4,
+b
+Art. A1-1 Abs. 4,
+e
+Art. A1-1 Abs. 4, f
 Art. A1-1 Abs. 4,
 g
 Art. A1-2
@@ -1738,6 +1765,26 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
+20-001
+
+27.11.2019
+
+01.04.2020
+
+geändert
+
+20-001
+
+27.11.2019
+27.11.2019
+
+01.04.2020
+01.04.2020
+
+geändert
+geändert
+
+20-001
 20-001
 
 09.09.2015
