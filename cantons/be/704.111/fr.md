@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "704.111"
 title: "See- und Flussuferverordnung"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191792/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214403/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20462"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les rives des lacs et des rivières * (ORL)
-du 29.06.1983 (état au 01.11.2020)
+du 29.06.1983 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 9, alinéa 1 de la loi du 6 juin 1982 sur les rives des lacs et des rivières (LRLR)1),
@@ -114,10 +114,10 @@ bases fournies par les services spécialisés du canton, ainsi que des plans dir
 2
 
 Le projet est mis pendant 30 jours à l’enquête publique auprès des communes concernées et de l’Office des affaires communales et de l’organisation
-du territoire. L’enquête publique doit être annoncée dans la Feuille officielle du
-Jura bernois et la feuille officielle d’avis. Durant l’enquête publique, chacun
-peut formuler par écrit ses objections et propositions auprès des communes ou
-de l’Office des affaires communales et de l’organisation du territoire. *
+du territoire. L’enquête publique doit être annoncée dans la Feuille officielle et
+dans la feuille officielle d’avis. Durant l’enquête publique, chacun peut formuler
+par écrit ses objections et propositions auprès des communes ou de l’Office
+des affaires communales et de l’organisation du territoire. *
 3
 
 La commune prend position au sujet des objections et propositions qui
@@ -176,7 +176,7 @@ Reconnaissance des plans existants
 1
 La proposition du conseil communal en vue de la reconnaissance d’un plan
 d’affectation existant au titre de plan de protection des rives doit être annoncée
-dans la Feuille officielle du Jura bernois et la feuille officielle d’avis. *
+dans la Feuille officielle et dans la feuille officielle d’avis. *
 2
 
 Quiconque justifiant d'un intérêt propre et digne de protection, peut faire valoir
@@ -218,7 +218,7 @@ Le montant des subventions versées par le canton pour les frais d’élaboratio
 du plan de protection des rives est régi par l’ordonnance du 10 juin 1998 sur
 l’aide financière du canton aux mesures prises et aux indemnités versées dans
 le cadre de l’aménagement du territoire (ordonnance sur le financement de
-l’aménagement; OFA)1). *
+l’aménagement; OFA)2). *
 2
 
 Si pour des motifs particuliers, les frais d'élaboration ne peuvent être assumés par une commune, ils peuvent à titre exceptionnel être financés en totalité
@@ -243,7 +243,7 @@ que moyennant rémunération.
 
 La subvention de base s’élève à 60 pour cent des frais de réalisation du plan
 de protection des rives. *
-1)
+2)
 
 RSB 706.111
 
@@ -285,9 +285,7 @@ Art. 13
 1
 Le canton verse chaque année à la commune des subventions aux frais d’entretien pour l’année écoulée; ces subventions sont prélevées sur le fonds de
 protection des rives et s’élèvent à1) *
-a*
-
-25 francs par are pour l’entretien des espaces destinés à la détente et au
+a * 25 francs par are pour l’entretien des espaces destinés à la détente et au
 sport mis gratuitement à la disposition de la collectivité,
 b * 250 francs par kilomètre pour l’entretien des chemins de rive.
 1a
@@ -427,7 +425,7 @@ b
 
 lorsqu'il se fonde sur un plan cantonal de lotissement, ou
 qu'il agit à la place de la commune conformément à l'article 6, 2e alinéa
-ou à l'article 8, 3e alinéa de la loi sur les rives des lacs et des rivières 1).
+ou à l'article 8, 3e alinéa de la loi sur les rives des lacs et des rivières 2).
 2
 Il est représenté lors de la procédure par la Direction des travaux publics et
 des transports. *
@@ -459,7 +457,7 @@ Frais
 Le service compétent pour l’exécution par substitution perçoit auprès de la
 commune concernée les frais engendrés par l'exécution par substitution, les
 frais administratifs des organes cantonaux y compris. Elle déduit les subventions au sens du chapitre IV. *
-1)
+2)
 
 RSB 704.1
 
@@ -578,12 +576,12 @@ contestée conformément aux dispositions de la législation sur les constructio
 Art. 25
 Entrée en vigueur
 1
-La présente ordonnance entre en vigueur 1) lors de sa publication dans la
+La présente ordonnance entre en vigueur 2) lors de sa publication dans la
 Feuille officielle.
 
 Berne, le 29 juin 1983
 
-1)
+2)
 
 3.9.1983
 
@@ -1049,8 +1047,33 @@ modifié
 20-089
 
 15
+Décision
+02.02.2022
+02.02.2022
 
 704.111
+Entrée en vigueur
+01.03.2022
+01.03.2022
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 4 al. 2
+Art. 8 al. 1
+
+modifié
+modifié
+
+22-010
+22-010
+
+704.111
+
+16
 
 Tableau des modifications par disposition
 Elément
@@ -1076,6 +1099,7 @@ Art. 2a
 Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 2
+Art. 4 al. 2
 Art. 4 al. 3
 Art. 4 al. 3
 Art. 4 al. 3
@@ -1083,6 +1107,7 @@ Art. 5 al. 1
 Art. 5 al. 1
 Art. 7 al. 1
 Art. 7 al. 1
+Art. 8 al. 1
 Art. 8 al. 1
 Art. 8 al. 3
 Art. 8 al. 4
@@ -1106,8 +1131,6 @@ Art. 13 al. 1
 Art. 13 al. 1, a
 Art. 13 al. 1, b
 Art. 13 al. 1a
-Art. 13 al. 2
-Art. 13 al. 2
 
 première version
 modifié
@@ -1121,6 +1144,7 @@ modifié
 10.11.1993
 02.09.2020
 25.08.2010
+02.02.2022
 10.11.1993
 26.10.1994
 02.09.2020
@@ -1129,6 +1153,7 @@ modifié
 10.11.1993
 02.09.2020
 25.08.2010
+02.02.2022
 10.11.1993
 29.10.2008
 02.09.2020
@@ -1151,8 +1176,6 @@ modifié
 06.12.2017
 06.12.2017
 06.12.2017
-24.03.1993
-18.06.2014
 
 01.01.1998
 01.05.2001
@@ -1160,6 +1183,7 @@ modifié
 01.01.1994
 01.11.2020
 01.11.2010
+01.03.2022
 01.01.1994
 01.01.1995
 01.11.2020
@@ -1168,6 +1192,7 @@ modifié
 01.01.1994
 01.11.2020
 01.11.2010
+01.03.2022
 01.01.1994
 01.01.2009
 01.11.2020
@@ -1190,12 +1215,12 @@ modifié
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.1933
-01.01.2015
 
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1229,8 +1254,6 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
 
 97-96
 01-23
@@ -1238,6 +1261,7 @@ modifié
 1993 d 682 | f 725
 20-089
 10-68
+22-010
 1993 d 682 | f 725
 94-126
 20-089
@@ -1246,6 +1270,7 @@ modifié
 1993 d 682 | f 725
 20-089
 10-68
+22-010
 1993 d 682 | f 725
 08-122
 20-089
@@ -1268,17 +1293,17 @@ modifié
 17-065
 17-065
 17-065
-1993 d 254 | f 268
-14-64
+
+17
 
 704.111
-
-16
 
 Elément
 
 Décision
 
+Art. 13 al. 2
+Art. 13 al. 2
 Art. 13 al. 3
 Art. 13 al. 3
 Art. 13 al. 4
@@ -1321,9 +1346,9 @@ Art. 23 al. 4
 Art. 23 al. 4
 Art. 23 al. 5
 Art. 24 al. 2
-Art. 24 al. 3
-Art. 24 al. 4
 
+24.03.1993
+18.06.2014
 13.09.1995
 02.09.2020
 13.09.1995
@@ -1366,10 +1391,10 @@ Art. 24 al. 4
 29.10.2008
 10.11.1993
 10.11.1993
-10.11.1993
-13.11.1985
 
 Entrée en vigueur
+01.01.1933
+01.01.2015
 01.01.1996
 01.11.2020
 01.01.1996
@@ -1412,13 +1437,13 @@ Entrée en vigueur
 01.01.2009
 01.01.1994
 01.01.1994
-01.01.1994
-01.01.1986
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1461,9 +1486,9 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
+1993 d 254 | f 268
+14-64
 95-61
 20-089
 95-61
@@ -1506,9 +1531,31 @@ modifié
 08-122
 1993 d 682 | f 725
 1993 d 682 | f 725
-1993 d 682 | f 725
-1993 d 382 | f 398
-
-17
 
 704.111
+
+18
+
+Elément
+
+Décision
+
+Art. 24 al. 3
+Art. 24 al. 4
+
+10.11.1993
+13.11.1985
+
+Entrée en vigueur
+01.01.1994
+01.01.1986
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+
+1993 d 682 | f 725
+1993 d 382 | f 398
