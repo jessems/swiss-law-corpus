@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "421.14"
 title: "Verordnung über den Feuerschutz in den Tankanlagen der Rheinhäfen des Kantons Basel-Landschaft"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/421.14/versions/1898/show_as_json"
+version: "2022-03-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/421.14/versions/3234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2462"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Feuerschutz in den Tankanlagen der Rheinhäfen des Kantons Basel-Landschaft
 
-Vom 25.06.1996 (Stand 01.01.2018)
+Vom 25.06.1996 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -59,9 +59,11 @@ beschliesst:
 
 - a. die jeweils gültigen Richtlinien für Tankanlagen der Schweizerischen Zentralstelle für die Einfuhr flüssiger Treib- und Brennstoffe, CARBURA (CARBURA-Richtlinien); vorbehalten bleiben die abweichenden Bestimmungen dieser Verordnung, die den besonderen Verhältnissen (Abstände der Tanks) Rechnung tragen;
 - b. die Weisungen des Eidgenössischen Starkstrominspektorates für Schutzmassnahmen gegen die gefährliche Wirkung des elektrischen Stromes in autonomen Tankanlagen für die Lagerung von flüssigen Brenn- und Treibstoffen (Grosstankanlagen) sowie allen Tankanlagen mit Bahnanschluss;
-- c. die zusätzlichen Blitzschutzmassnahmen bei der Einführung von elektrischen Leitungen in oberirdische Behälter mit Lagergut, dessen Flammpunkt unter 55° C liegt.
+- c. \* die zusätzlichen Blitzschutzmassnahmen bei der Einführung von elektrischen Leitungen in oberirdische Behälter, in denen entzündbare Flüssigkeiten mit der GHS-Klassierung «Entz. Fl. 1», «Entz. Fl. 2» oder «Entz. Fl. 3» gelagert werden.[^3]
 
 <sup>2</sup> Für die Definition der Klassierung der Stoffe sind die jeweils gültigen Normen der VKF verbindlich.
+
+<sup>3</sup> Diesel und Heizöl werden für die Zwecke dieser Verordnung wie Stoffe der GHS-Klassierung «Brennbar, ohne Klassierung» behandelt. \*
 
 ###### § 6 Tankhöhe
 
@@ -69,7 +71,7 @@ beschliesst:
 
 ###### § 7 Tankbelüftung
 
-<sup>1</sup> Tanks, in denen Produkte der Gefahrenklassen F1 und F2 gelagert werden, dürfen nicht frei belüftet sein. Sie sind mit einer flammendurchschlagssicheren Belüftungseinrichtung auszurüsten.
+<sup>1</sup> Tanks, in denen entzündbare Flüssigkeiten mit der GHS-Klassierung «Entz. Fl. 1», «Entz. Fl. 2» oder «Entz. Fl. 3» gelagert werden, dürfen nicht frei belüftet sein. Sie sind mit einer flammendurchschlagssicheren Belüftungseinrichtung auszurüsten. \*
 
 <sup>2</sup> Die freie Belüftung ist auch bei Tanks mit innenliegender Membrane unzulässig.
 
@@ -85,7 +87,7 @@ beschliesst:
 
 <sup>1</sup> Alle Tankbassins sind mit Leckerkennungseinrichtungen auszurüsten. Beim Erreichen einer bestimmten Niveauhöhe von Produkten im Bassinsumpf ist automatisch das Betriebspersonal zu alarmieren.
 
-<sup>2</sup> Bassins mit Produkten F1 und F2 sind mit einer Branddetektion (Brandmeldeanlage) und Alarmübermittlung an die Einsatzzentrale auszurüsten.
+<sup>2</sup> Bassins mit Produkten der GHS-Klassierung «Entz. Fl. 1», «Entz. Fl. 2» oder «Entz. Fl. 3» sind mit einer Branddetektion (Brandmeldeanlage) und Alarmübermittlung an die Einsatzzentrale auszurüsten. \*
 
 <sup>3</sup> Es sind 2-Melderabhängigkeiten vorzusehen. Das Ansprechen von 2 Meldegruppen oder -systemen hat unverzüglich die automatische Beschäumung der betroffenen Bassins, die Alarmierung der zuständigen Feuerwehr und des Betriebspersonals respektive der anlagekundigen Pikettperson auszulösen.
 
@@ -104,7 +106,7 @@ beschliesst:
 - a. Berieselung
 - b. Tankbeschäumung:
   -  Festdachtank
-  -  Tanks mit Schwimmdach oder innenliegender Schwimm-Memrane
+  -  Tanks mit Schwimmdach oder innenliegender Schwimm-Membrane
 - c. Bassinbeschäumung
 
 <sup>2</sup> Der Fliessdruck muss dem notwendigen Wasserdruck der Schaumerzeuger, unter Berücksichtigung der Druckverluste in den Rohrleitungen und Armaturen, entsprechen.
@@ -130,7 +132,13 @@ beschliesst:
 <sup>3</sup> Die Umschlagsanlagen sind wie folgt auszurüsten:
 
 - a. mit einem Alarmierungssystem auf die Einsatzzentrale;
-- b. mit mindestens 2 stationären Wasserwerfern, die an ein einsatzbereites Wassernetz angeschlossen sind, oder mit einer Sprühflutanlage mit filmschichtbildendem Schaummittel, falls F1- und F2-Produkte umgeschlagen werden; die Leistung hat 10 Liter/Minute x m² Bodenfläche während einer Einsatzdauer von 30 Minuten zu betragen;
+- b. \* mit mindestens 2 stationären Wasserwerfern, die an ein einsatzbereites Wassernetz angeschlossen sind, oder mit einer Sprühflutanlage mit filmschichtbildendem Schaummittel, falls Produkte der GHS-Klassierung «Entz. Fl. 1», «Entz. Fl. 2» oder «Entz. Fl. 3» umgeschlagen werden; die Leistung hat 10 Liter/Minute x m² Bodenfläche während einer Einsatzdauer von 30 Minuten zu betragen;
+- c. mit einem Anschluss für Löschwasser und Löschschaum.
+
+<sup>3<sup>bis</sup></sup> Kesselwagenentladestellen mit Unten-Entladung, bei welchen die Kesselwagen mit Sicherheitstrennkupplungen (STK) oder Abreisskupplungen an die Entladesammelleitungen angeschlossen werden, sind wie folgt auszurüsten: \*
+
+- a. mit einem Alarmierungssystem auf die Einsatzzentrale;
+- b. mit mindestens 2 stationären Wasserwerfern, die an ein einsatzbereites Wassernetz angeschlossen sind, oder mit automatischer Bodenbeschäumung mit filmschichtbildendem Schaummittel, falls Produkte der GHS-Klassierung «Entz. Fl. 1», «Entz. Fl. 2» oder «Entz. Fl. 3» umgeschlagen werden; die Leistung hat mindestens 3 Liter/Minute x m² Bodenfläche während einer Einsatzdauer von 30 Minuten zu betragen;
 - c. mit einem Anschluss für Löschwasser und Löschschaum.
 
 <sup>4</sup> Die BGV kann weitere Feuerschutzmassnahmen anordnen.
@@ -169,7 +177,7 @@ beschliesst:
 
 ###### § 20 Aufhebung des bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 29. Oktober 1991[^3] über den Feuerschutz in den Rheinhäfen des Kantons Basel-Landschaft wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 29. Oktober 1991[^4] über den Feuerschutz in den Rheinhäfen des Kantons Basel-Landschaft wird aufgehoben.
 
 ###### § 21 Inkrafttreten
 
@@ -195,6 +203,13 @@ GS 32.481
 | 29.08.2017 | 01.01.2018 | § 16 | Titel geändert | GS 2017.045 |
 | 29.08.2017 | 01.01.2018 | § 16 Abs. 1 | geändert | GS 2017.045 |
 | 29.08.2017 | 01.01.2018 | § 16 Abs. 2 | geändert | GS 2017.045 |
+| 01.02.2022 | 01.03.2022 | § 5 Abs. 1, Bst. c. | geändert | GS 2022.022 |
+| 01.02.2022 | 01.03.2022 | § 5 Abs. 3 | eingefügt | GS 2022.022 |
+| 01.02.2022 | 01.03.2022 | § 7 Abs. 1 | geändert | GS 2022.022 |
+| 01.02.2022 | 01.03.2022 | § 9 Abs. 2 | geändert | GS 2022.022 |
+| 01.02.2022 | 01.03.2022 | § 11 Abs. 1, Bst. b., 2. | geändert | GS 2022.022 |
+| 01.02.2022 | 01.03.2022 | § 13 Abs. 3, Bst. b. | geändert | GS 2022.022 |
+| 01.02.2022 | 01.03.2022 | § 13 Abs. 3<sup>bis</sup> | eingefügt | GS 2022.022 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -203,6 +218,13 @@ GS 32.481
 | Erlass | 25.06.1996 | 01.08.1996 | Erstfassung | GS 32.481 |
 | Ingress | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
 | § 5 Abs. 1 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
+| § 5 Abs. 1, Bst. c. | 01.02.2022 | 01.03.2022 | geändert | GS 2022.022 |
+| § 5 Abs. 3 | 01.02.2022 | 01.03.2022 | eingefügt | GS 2022.022 |
+| § 7 Abs. 1 | 01.02.2022 | 01.03.2022 | geändert | GS 2022.022 |
+| § 9 Abs. 2 | 01.02.2022 | 01.03.2022 | geändert | GS 2022.022 |
+| § 11 Abs. 1, Bst. b., 2. | 01.02.2022 | 01.03.2022 | geändert | GS 2022.022 |
+| § 13 Abs. 3, Bst. b. | 01.02.2022 | 01.03.2022 | geändert | GS 2022.022 |
+| § 13 Abs. 3<sup>bis</sup> | 01.02.2022 | 01.03.2022 | eingefügt | GS 2022.022 |
 | Titel 3 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
 | § 15 | 29.08.2017 | 01.01.2018 | Titel geändert | GS 2017.045 |
 | § 15 Abs. 1 | 29.08.2017 | 01.01.2018 | geändert | GS 2017.045 |
@@ -217,4 +239,5 @@ GS 32.481
 
 [^1]: GS 2017.043, SGS 761
 [^2]: GS 31.323, SGS 421
-[^3]: GS 30.689, SGS 421.14
+[^3]: SR 813.11
+[^4]: GS 30.689, SGS 421.14
