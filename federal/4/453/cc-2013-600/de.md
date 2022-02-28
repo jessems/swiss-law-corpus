@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
 title: "Bundesgesetz vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten (BGCITES)"
 short: "BGCITES"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220101-de-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/600/20220301/de/xml/fedlex-data-admin-ch-eli-cc-2013-600-20220301-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Verkehr mit Tieren und Pflanzen <br>geschützter Arten
 
 (BGCITES)
 
-vom 16. März 2012 (Stand am 1. Januar 2022)
+vom 16. März 2012 (Stand am 1. März 2022)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -47,7 +47,7 @@ Das Eidgenössische Departement des Innern (EDI) bestimmt in einer Verordnung, w
 In diesem Gesetz bedeuten:
 
 - a. *Exemplare geschützter Arten:* lebende und tote Tiere und Pflanzen geschützter Arten, ohne Weiteres erkennbare Teile von solchen Tieren und Pflanzen und daraus hergestellte Erzeugnisse sowie Teile oder Erzeugnisse, bei denen aus einem Beleg, der Verpackung, einem Warenzeichen oder einer Aufschrift hervorgeht, dass es sich um Teile oder Erzeugnisse von Tieren oder Pflanzen geschützter Arten handelt;
-- b. *Verkehr:* das entgeltliche und unentgeltliche Veräussern und Annehmen, das Ein-, Durch- und Ausführen, das Anbieten, das Ausstellen und der Besitz von Exemplaren;
+- b.[^5] *Verkehr:* das entgeltliche und unentgeltliche Weitergeben und Annehmen, das Ein-, Durch- und Ausführen, das Anbieten, das Ausstellen und der Besitz von Exemplaren;
 - c.
   *verantwortliche Personen:*
   - 1. die Personen, die bei der Ein-, Durch- und Ausfuhr von Exemplaren geschützter Arten der Anmelde- oder der Bewilligungspflicht unterstehen, und
@@ -60,7 +60,7 @@ In diesem Gesetz bedeuten:
 
 <sup>1</sup> Der Bundesrat kann völkerrechtliche Verträge über die Kontrolle des Verkehrs mit Tieren und Pflanzen abschliessen, deren Arten in ihrem Bestand gefährdet sind.
 
-<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^5] kann der Änderung von Anhängen des CITES zustimmen sowie entsprechende Vorbehalte erklären oder zurückziehen. Es kann in diesem Zusammenhang notwendige Änderungen in der Liste nach Artikel 2 selbstständig nachführen.
+<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)[^6] kann der Änderung von Anhängen des CITES zustimmen sowie entsprechende Vorbehalte erklären oder zurückziehen. Es kann in diesem Zusammenhang notwendige Änderungen in der Liste nach Artikel 2 selbstständig nachführen.
 
 <sup>3</sup> Es kann über Änderungen des Anhangs des Internationalen Übereinkommens vom 2. Dezember 1946 zur Regelung des Walfangs sowie über die Einreichung und den Rückzug von Einsprüchen zu den Änderungen entscheiden.
 
@@ -111,14 +111,14 @@ Der Bundesrat kann Ausnahmen von der Anmelde- und der Bewilligungspflicht vorseh
 
 <sup>1</sup>
 
-Der Bundesrat kann die Einfuhr von Exemplaren nach Artikel 1 Absatz 2 Buchstabe b verbieten, wenn zuverlässige Angaben vorliegen, dass sie:
+Der Bundesrat kann die Einfuhr von Exemplaren nach Artikel 1 Absatz 2 Buchstaben b und c verbieten, wenn zuverlässige Angaben vorliegen, dass sie:[^7]
 
 - a. rechtswidrig der Natur entnommen werden oder rechtswidrig mit ihnen gehandelt wird;
 - b. in einem Mass der Natur entnommen werden oder in einem Mass mit ihnen gehandelt wird, das die Art in ihrem Bestand gefährdet.
 
 <sup>2</sup>
 
-Das EDI kann bei nachgewiesener Verletzung des CITES auf Empfehlung der Organe des CITES, in denen die Schweiz vertreten ist, vorübergehend die Einfuhr verbieten:
+Das BLV kann bei nachgewiesener Verletzung des CITES auf Empfehlung der Organe des CITES, in denen die Schweiz vertreten ist, vorübergehend die Einfuhr verbieten:[^8]
 
 - a. von Exemplaren bestimmter Arten nach den Anhängen I–III CITES aus bestimmten Ländern;
 - b. der Exemplare aller Arten nach den Anhängen I–III CITES aus bestimmten Ländern;
@@ -132,13 +132,21 @@ Das EDI kann bei nachgewiesener Verletzung des CITES auf Empfehlung der Organe d
 
 <sup>3</sup> Das EDI regelt die Einzelheiten. Es kann für bestimmte Arten nach den Anhängen II und III CITES Ausnahmen von der Nachweispflicht vorsehen, wenn die Exemplare in der Schweiz erworben wurden. Nicht zulässig sind Ausnahmen für Arten, deren Exemplare in einem Mass der Natur entnommen werden oder mit deren Exemplaren in einem Mass gehandelt wird, das eine nachhaltige Nutzung der natürlichen Bestände gefährden könnte.
 
-###### Art. 11 Pflichten von Handelsbetrieben
+###### Art. 11 Pflichten von Handels- und Zuchtbetrieben[^9]
 
-<sup>1</sup> Wer mit Exemplaren von Arten nach den Anhängen I–III CITES gewerbsmässig handelt, muss eine Bestandeskontrolle führen.
+<sup>1</sup> Wer mit Exemplaren von Arten nach den Anhängen I–III CITES gewerbsmässig handelt oder diese gewerbsmässig züchtet, muss eine Bestandeskontrolle führen.[^10]
 
 <sup>2</sup> Das EDI regelt die Einzelheiten. Es kann für künstlich vermehrtes Pflanzenmaterial Ausnahmen von der Pflicht zur Führung einer Bestandeskontrolle vorsehen.
 
-<sup>3</sup> Es kann eine Registrierungspflicht vorsehen für Personen, die mit Exemplaren bestimmter Arten nach den Anhängen I–III CITES gewerbsmässig handeln.
+<sup>3</sup> Es kann eine Registrierungspflicht vorsehen für Personen, die mit Exemplaren bestimmter Arten nach den Anhängen I–III CITES gewerbsmässig handeln oder diese gewerbsmässig züchten.[^11]
+
+###### Art. 11a[^12] Informationspflicht beim Verkauf von Exemplaren geschützter Arten
+
+<sup>1</sup> Personen, die Exemplare geschützter Arten öffentlich anbieten, müssen über sich und die angebotenen Exemplare informieren.
+
+<sup>2</sup> Der Bundesrat legt fest, welche Informationen anzugeben sind.
+
+<sup>3</sup> Die Betreiberinnen und Betreiber von Internetplattformen und die Verlegerinnen und Verleger von Presseerzeugnissen sorgen für die Vollständigkeit der Angaben.
 
 # 3. Abschnitt: Vollzug
 
@@ -164,12 +172,16 @@ Das EDI kann bei nachgewiesener Verletzung des CITES auf Empfehlung der Organe d
 
 ###### Art. 14 Massnahmen
 
+<sup>1</sup>
+
 Bei Beanstandungen verfügen die Kontrollorgane eine der folgenden Massnahmen:
 
 - a. Freigabe unter Vorbehalt;
 - b. Rückweisung;
 - c. Beschlagnahme;
 - d. Einziehung.
+
+<sup>2</sup> Sie können auf eine Massnahme verzichten, wenn für ein Exemplar bereits gestützt auf die Tierseuchen- oder die Lebensmittelgesetzgebung eine Massnahme verfügt wird.[^13]
 
 ###### Art. 15 Beschlagnahme
 
@@ -180,22 +192,28 @@ Die Kontrollorgane beschlagnahmen Exemplare geschützter Arten, wenn:
 - a. bei einer Beanstandung die Freigabe der Exemplare unter Vorbehalt oder die Rückweisung nicht möglich ist;
 - b. bei einer Beanstandung die Rückweisung aus Gründen des Tierschutzes nicht vertretbar ist;
 - c. ein begründeter Verdacht besteht, dass Exemplare rechtswidrig im Verkehr sind;
-- d. bei der Ein-, Durch- oder Ausfuhr die vorgeschriebenen Bewilligungen oder Bescheinigungen fehlen;
+- d.[^14] bei der Ein-, Durch- oder Ausfuhr die vorgeschriebenen Bewilligungen oder Bescheinigungen fehlen und keine Rückweisung verfügt wird;
 - e. angemeldete Exemplare den Kontrollorganen nicht vorgelegt werden; oder
 - f. bei einer Kontrolle im Inland keine gültigen Dokumente vorliegen oder ein Nachweis des rechtmässigen Verkehrs fehlt.
 
-<sup>2</sup> Der Bundesrat regelt die Lagerung beschlagnahmter Exemplare und die Unterbringung beschlagnahmter lebender Tiere und Pflanzen.
+<sup>2</sup> Der Bundesrat regelt die Lagerung beschlagnahmter Exemplare und die Unterbringung beschlagnahmter lebender Tiere und Pflanzen. Er bestimmt, welche Informationen den verantwortlichen Personen sowie Dritten über die Unterbringung der beschlagnahmten lebenden Exemplare weitergegeben werden müssen.[^15]
 
 ###### Art. 16 Einziehung
 
 <sup>1</sup>
 
-Die Kontrollorgane ziehen beschlagnahmte Exemplare ein, wenn:
+Die Kontrollorgane ziehen beschlagnahmte Exemplare geschützter Arten ein, wenn ihnen:
+
+- a. fehlende Dokumente oder Nachweise nicht innert der gesetzten Frist vorgelegt werden; oder
+- b. angemeldete Exemplare nicht innert der gesetzten Frist vorgelegt werden.[^16]
+
+<sup>1bis</sup>
+
+Sie können Exemplare geschützter Arten ohne vorgängige Beschlagnahme einziehen, wenn:
 
 - a. für die Ein-, Durch- oder Ausfuhr dieser Exemplare keine Bewilligungen oder Bescheinigungen ausgestellt werden dürfen;
-- b. fehlende Dokumente oder Nachweise nicht innert der gesetzten Frist vorgelegt werden;
-- c. angemeldete Exemplare den Kontrollorganen nicht innert der gesetzten Frist vorgelegt werden; oder
-- d. es sich um herrenloses Gut handelt.
+- b. die Exemplare ohne Bewilligung eingeführt wurden, obwohl die verantwortliche Person die Bewilligungspflicht offenkundig kannte; oder
+- c. es sich um herrenloses Gut handelt.[^17]
 
 <sup>2</sup> Eingezogene Exemplare werden entweder an den Ausfuhrstaat zurückgesandt oder verwahrt, entsorgt oder veräussert. Der Bundesrat regelt die Einzelheiten.
 
@@ -265,7 +283,9 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 <sup>2</sup> Der Einsprache kann die aufschiebende Wirkung entzogen werden.
 
-<sup>3</sup> Die Einsprachefrist beträgt 10 Tage.
+<sup>3</sup> Die Einsprachefrist beträgt 30 Tage.[^18]
+
+<sup>4</sup> Das Einspracheverfahren ist kostenlos, sofern es sich nicht um eine mutwillige Einsprache handelt.[^19]
 
 ###### Art. 25 Beschwerde
 
@@ -275,33 +295,35 @@ Das BLV und die weiteren Kontrollorgane geben einander die Daten weiter, die fü
 
 # 7. Abschnitt: Strafbestimmungen
 
-###### Art. 26 Übertretungen und Vergehen
+###### Art. 26[^20] Widerhandlungen
 
 <sup>1</sup>
 
-Mit Busse bis zu 40 000 Franken wird bestraft, wer vorsätzlich zuwiderhandelt:
+Mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-- a. den Bestimmungen der Artikel 6 Absatz 1, 7 Absatz 1 und 11 Absatz 1;
-- b. den Vorschriften, die der Bundesrat oder das EDI gestützt auf die Artikel 7 Absatz 2, 9 und 11 Absatz 3 erlässt und deren Missachtung für strafbar erklärt worden ist.
+- a. Artikel 6 Absatz 1 (Anmeldepflicht), 7 Absatz 1 (Bewilligungspflicht) oder 11 Absatz 1 (Pflicht von Handels- und Zuchtbetrieben zur Führung einer Bestandeskontrolle) zuwiderhandelt;
+- b. Vorschriften zuwiderhandelt, die der Bundesrat, das EDI oder das BLV gestützt auf Artikel 7 Absatz 2 (Bewilligungspflicht), 9 (Einfuhrverbote) oder 11 Absatz 3 (Registrierungspflicht von Handels- und Zuchtbetrieben) erlassen;
+- c. Exemplare, die ohne Bewilligung nach Artikel 7 Absatz 1 eingeführt worden sind, besitzt, anbietet oder entgeltlich oder unentgeltlich weitergibt.
 
 <sup>2</sup>
 
-In schweren Fällen ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. Ein schwerer Fall liegt insbesondere vor, wenn:
+Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, wenn die Widerhandlung:
 
-- a. die Widerhandlung eine bestandesgefährdende Menge Exemplare von Arten nach Anhang I CITES betrifft;
-- b. Vorschriften gewerbs- oder gewohnheitsmässig verletzt werden.
+- a. gegen Artikel 6 Absatz 1, 7 Absatz 1 oder 2 oder 9 oder die Widerhandlung nach Absatz 1 Buchstabe c eine grosse Anzahl von Exemplaren von Arten nach den Anhängen I und II CITES betrifft;
+- b. gewerbsmässig begangen wird;
+- c. von der Täterin oder dem Täter als Mitglied einer Bande begangen wird, die sich zur fortgesetzten Ausübung von Widerhandlungen gegen dieses Gesetz zusammengefunden hat.
 
-<sup>3</sup> Versuch, Gehilfenschaft und Anstiftung sind strafbar.
+<sup>3</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis zu 20 000 Franken.
 
-<sup>4</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis zu 20 000 Franken.
+<sup>4</sup> In leichten Fällen nach den Absätzen 1 und 3 ist die Strafe Busse.
 
-<sup>5</sup> Mit Busse wird bestraft, wer gegen weitere Ausführungsvorschriften des Bundesrats oder des EDI verstösst, deren Missachtung für strafbar erklärt worden ist.
+<sup>5</sup> Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig gegen Ausführungsvorschriften des Bundesrats oder des EDI verstösst, deren Übertretung unter Hinweis auf die Strafdrohung dieses Absatzes für strafbar erklärt worden ist.
 
 ###### Art. 27 Strafverfolgung
 
-<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^6] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^7] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^8] über das Verwaltungsstrafrecht.[^9]
+<sup>1</sup> Das BLV verfolgt und beurteilt Widerhandlungen nach Artikel 26. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^21] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^22] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen. Das Verfahren richtet sich nach dem Bundesgesetz vom 22. März 1974[^23] über das Verwaltungsstrafrecht.[^24]
 
-<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^10], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^11], das Landwirtschaftsgesetz vom 29. April 1998[^12], das Tierseuchengesetz vom 1. Juli 1966[^13], das Jagdgesetz vom 20. Juni 1986[^14] oder das Bundesgesetz vom 21. Juni 1991[^15] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^16]
+<sup>2</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 2005[^25], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^26], das Landwirtschaftsgesetz vom 29. April 1998[^27], das Tierseuchengesetz vom 1. Juli 1966[^28], das Jagdgesetz vom 20. Juni 1986[^29] oder das Bundesgesetz vom 21. Juni 1991[^30] über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^31]
 
 <sup>3</sup> Die Strafverfolgung von Übertretungen verjährt in fünf Jahren, die Strafe für eine Übertretung in vier Jahren.
 
@@ -321,7 +343,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz ist in Anhan
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 2013[^17]
+Datum des Inkrafttretens: 1. Oktober 2013[^32]
 
 Anhang 1
 
@@ -331,33 +353,48 @@ Anhang 1
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^18]
+…[^33]
 
 Anhang 2
 
 (Art. 29)
 
-# Koordination mit dem Tierseuchengesetz vom 1. Juli 1966<sup>[^19]</sup> (TSG)
+# Koordination mit dem Tierseuchengesetz vom 1. Juli 1966<sup>[^34]</sup> (TSG)
 
-...[^20]
+…[^35]
 
 [^1]: SR 101
 [^2]: SR 0.453
 [^3]: SR 0.922.74
 [^4]: BBl 2011 6985
-[^5]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^6]: SR 631.0
-[^7]: SR 641.20
-[^8]: SR 313.0
-[^9]: Fassung gemäss Ziff. I 10 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^10]: SR 455
-[^11]: SR 817.0
-[^12]: SR 910.1
-[^13]: SR 916.40
-[^14]: SR 922.0
-[^15]: SR 923.0
-[^16]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^17]: BRB vom 4. Sept. 2013
-[^18]: Die Änd. können unter AS 2013 3095 konsultiert werden.
-[^19]: SR 916.40
-[^20]: Die Änd. kann unter AS 2013 3095 konsultiert werden.
+[^5]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^7]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^8]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^9]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^10]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^11]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^12]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^13]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^14]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^15]: Zweiter Satz eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^16]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^17]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^18]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^19]: Eingefügt durch Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^20]: Fassung gemäss Ziff. I des BG vom 19. März 2021, in Kraft seit 1. März 2022 (AS 2022 128; BBl 2020 7965).
+[^21]: SR 631.0
+[^22]: SR 641.20
+[^23]: SR 313.0
+[^24]: Fassung gemäss Ziff. I 10 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^25]: SR 455
+[^26]: SR 817.0
+[^27]: SR 910.1
+[^28]: SR 916.40
+[^29]: SR 922.0
+[^30]: SR 923.0
+[^31]: Fassung gemäss Anhang Ziff. II 1 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^32]: BRB vom 4. Sept. 2013
+[^33]: Die Änd. können unter AS 2013 3095 konsultiert werden.
+[^34]: SR 916.40
+[^35]: Die Änd. kann unter AS 2013 3095 konsultiert werden.
