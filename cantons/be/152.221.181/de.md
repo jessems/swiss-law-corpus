@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211453/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bildungs- und
 Kulturdirektion * (Organisationsverordnung BKD, OrV BKD)
-vom 27.11.2002 (Stand 01.01.2022)
+vom 27.11.2002 (Stand 01.03.2022)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, 25 Absatz 2a, 25a Absatz 2 und 50 Absatz 1
@@ -84,9 +84,9 @@ Französischsprachige Koordinationskonferenz
 Die Französischsprachige Koordinationskonferenz ist das beratende Organ
 für alle wichtigen Geschäfte, die vorwiegend den französischsprachigen
 Kantonsteil betreffen. Sie ist die französischsprachige Organisationseinheit im
-Sinne von Artikel 48 Absatz 2 des Gesetzes vom 13. September 2004 über das
-Sonderstatut des Berner Juras und über die französischsprachige Minderheit
-des zweisprachigen Amtsbezirks Biel (Sonderstatutsgesetz, SStG)1). *
+Sinne von Artikel 48 Absatz 1 Buchstabe b des Gesetzes vom 13. September
+2004 über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des Verwaltungskreises Biel/Bienne (Sonderstatutsgesetz,
+SStG)1). *
 2
 
 Sie setzt sich zusammen aus Vertretungen des Generalsekretariats und der
@@ -102,8 +102,6 @@ durch die Gesetzgebung dem Generalsekretariat, einem Amt oder einer anderen Orga
 
 Sie oder er regelt die Organisation und die Führung der Direktion im Einzelnen, insbesondere *
 a * die Geschäftsleitung,
-b
-die französischsprachige Koordinationskonferenz,
 1)
 
 BSG 102.1
@@ -112,8 +110,10 @@ BSG 102.1
 
 152.221.181
 
+b
 c*
 
+die französischsprachige Koordinationskonferenz,
 die Gliederung des Generalsekretariats und der Ämter in Stäbe, Abteilungen und weitere Organisationseinheiten,
 d
 die Aufgaben und Zuständigkeiten der beratenden Organe,
@@ -591,8 +591,8 @@ Inkrafttreten
 01.06.2011
 01.06.2011
 01.06.2011
-01.06.2011
 31.07.2015
+01.06.2011
 
 Element
 Erlass
@@ -679,8 +679,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 03-5
@@ -981,6 +981,7 @@ Beschluss
 23.10.2019
 23.10.2019
 10.11.2021
+02.02.2022
 
 152.221.181
 Inkrafttreten
@@ -1000,6 +1001,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2022
+01.03.2022
 
 Element
 Art. 10 Abs. 1, d
@@ -1018,6 +1020,7 @@ Art. 15 Abs. 1, g
 Art. 15 Abs. 1, h
 Anhang 1
 Art. 10 Abs. 1, g
+Art. 5 Abs. 1
 
 Änderung
 geändert
@@ -1036,6 +1039,7 @@ geändert
 eingefügt
 Inhalt geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 19-056
@@ -1054,6 +1058,7 @@ BAG-Fundstelle
 19-056
 19-056
 21-112
+22-010
 
 152.221.181
 
@@ -1077,6 +1082,7 @@ Art. 2 Abs. 2
 Art. 4 Abs. 1
 Art. 4 Abs. 1
 Art. 4 Abs. 2
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 2
@@ -1102,7 +1108,6 @@ Art. 9 Abs. 1, l
 Art. 9 Abs. 1, l
 Art. 9 Abs. 1, n
 Art. 9 Abs. 1, o
-Art. 9 Abs. 1, q
 
 Beschluss
 27.11.2002
@@ -1122,6 +1127,7 @@ Beschluss
 23.10.2019
 23.10.2019
 02.11.2005
+02.02.2022
 30.06.2004
 30.06.2004
 25.05.2011
@@ -1146,7 +1152,6 @@ Beschluss
 23.10.2019
 25.05.2011
 25.05.2011
-30.06.2004
 
 Inkrafttreten
 01.01.2003
@@ -1166,6 +1171,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2006
+01.03.2022
 01.09.2004
 01.09.2004
 01.06.2011
@@ -1190,7 +1196,6 @@ Inkrafttreten
 01.01.2020
 01.06.2011
 01.06.2011
-01.09.2004
 
 Änderung
 Erstfassung
@@ -1220,6 +1225,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1234,7 +1240,6 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-geändert
 
 BAG-Fundstelle
 03-5
@@ -1254,6 +1259,7 @@ BAG-Fundstelle
 19-056
 19-056
 05-130
+22-010
 04-55
 04-55
 11-53
@@ -1278,10 +1284,10 @@ BAG-Fundstelle
 19-056
 11-53
 11-53
-04-55
 
 15
 Element
+Art. 9 Abs. 1, q
 Art. 9 Abs. 1, q
 Art. 9 Abs. 1, r
 Art. 9 Abs. 1, r
@@ -1326,10 +1332,10 @@ Art. 12 Abs. 1, a
 Art. 12 Abs. 1, b
 Art. 12 Abs. 1, c
 Art. 12 Abs. 1, d
-Art. 12 Abs. 1, e
 
 152.221.181
 Beschluss
+30.06.2004
 23.10.2019
 30.06.2004
 23.10.2019
@@ -1374,9 +1380,9 @@ Beschluss
 05.03.2008
 23.10.2019
 05.03.2008
-05.03.2008
 
 Inkrafttreten
+01.09.2004
 01.01.2020
 01.09.2004
 01.01.2020
@@ -1421,9 +1427,9 @@ Inkrafttreten
 01.05.2008
 01.01.2020
 01.05.2008
-01.05.2008
 
 Änderung
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -1467,10 +1473,10 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 aufgehoben
 
 BAG-Fundstelle
+04-55
 19-056
 04-55
 19-056
@@ -1515,10 +1521,10 @@ BAG-Fundstelle
 08-32
 19-056
 08-32
-08-32
 
 152.221.181
 Element
+Art. 12 Abs. 1, e
 Art. 12 Abs. 2
 Art. 13
 Art. 13 Abs. 1, a
@@ -1539,6 +1545,7 @@ Anhang 1
 16
 Beschluss
 05.03.2008
+05.03.2008
 25.05.2011
 23.10.2019
 17.09.2003
@@ -1557,6 +1564,7 @@ Beschluss
 
 Inkrafttreten
 01.05.2008
+01.05.2008
 01.06.2011
 01.01.2020
 01.01.2004
@@ -1574,6 +1582,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -1592,6 +1601,7 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+08-32
 08-32
 11-53
 19-056
