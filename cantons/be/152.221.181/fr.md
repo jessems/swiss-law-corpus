@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Bildungs- und Kulturdirektion"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211453/fr"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/214412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'instruction publique et
 de la culture * (Ordonnance d'organisation INC, OO INC)
-du 27.11.2002 (état au 01.01.2022)
+du 27.11.2002 (état au 01.03.2022)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2, et 50, alinéa 1, lettre
@@ -94,10 +94,10 @@ Art. 5
 Conférence de coordination francophone
 1
 La Conférence de coordination francophone est l’organe consultatif pour
-toutes les affaires qui concernent principalement la partie francophone du canton. Elle est l’unité administrative francophone au sens de l’article 48, alinéa 2
-de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
-minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
-LStP)1). *
+toutes les affaires qui concernent principalement la partie francophone du canton. Elle est l’unité administrative francophone au sens de l’article 48, alinéa 1,
+lettre b de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois
+et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne
+(loi sur le statut particulier, LStP)1). *
 2
 
 Elle se compose de représentants et de représentantes du Secrétariat général et des offices.
@@ -624,7 +624,7 @@ Entrée en vigueur
 01.06.2011
 01.06.2011
 01.06.2011
-01.06.2011
+31.07.2015
 
 Elément
 
@@ -714,7 +714,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
+abrogé
 
 03-5
 03-88
@@ -786,7 +786,7 @@ Décision
 23.10.2019
 
 Entrée en vigueur
-31.07.2015
+01.06.2011
 01.06.2011
 01.06.2011
 01.06.2011
@@ -904,7 +904,7 @@ Art. 9 al. 1, r
 Art. 9 al. 1, s
 Art. 9 al. 1, t
 
-abrogé
+modifié
 modifié
 abrogé
 abrogé
@@ -1015,6 +1015,7 @@ Décision
 23.10.2019
 23.10.2019
 10.11.2021
+02.02.2022
 
 14
 Entrée en vigueur
@@ -1037,6 +1038,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2022
+01.03.2022
 
 Elément
 
@@ -1063,6 +1065,7 @@ Art. 15 al. 1, g
 Art. 15 al. 1, h
 Annexe 1
 Art. 10 al. 1, g
+Art. 5 al. 1
 
 titre modifié
 modifié
@@ -1083,6 +1086,7 @@ modifié
 introduit
 Contenu modifié
 abrogé
+modifié
 
 19-056
 19-056
@@ -1103,6 +1107,7 @@ abrogé
 19-056
 19-056
 21-112
+22-010
 
 15
 
@@ -1141,6 +1146,7 @@ Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 2
 Art. 5 al. 1
+Art. 5 al. 1
 Art. 6 al. 1
 Art. 6 al. 2
 Art. 6 al. 2, a
@@ -1163,7 +1169,6 @@ Art. 9 al. 1, i
 Art. 9 al. 1, i
 Art. 9 al. 1, l
 Art. 9 al. 1, l
-Art. 9 al. 1, n
 
 première version
 modifié
@@ -1186,6 +1191,7 @@ modifié
 23.10.2019
 23.10.2019
 02.11.2005
+02.02.2022
 30.06.2004
 30.06.2004
 25.05.2011
@@ -1208,7 +1214,6 @@ modifié
 23.10.2019
 25.05.2011
 23.10.2019
-25.05.2011
 
 01.01.2020
 01.01.2020
@@ -1225,6 +1230,7 @@ modifié
 01.01.2020
 01.01.2020
 01.01.2006
+01.03.2022
 01.09.2004
 01.09.2004
 01.06.2011
@@ -1247,7 +1253,6 @@ modifié
 01.01.2020
 01.06.2011
 01.01.2020
-01.06.2011
 
 modifié
 modifié
@@ -1258,6 +1263,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -1286,7 +1292,6 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
 
 19-056
 19-056
@@ -1303,6 +1308,7 @@ abrogé
 19-056
 19-056
 05-130
+22-010
 04-55
 04-55
 11-53
@@ -1325,7 +1331,6 @@ abrogé
 19-056
 11-53
 19-056
-11-53
 
 152.221.181
 
@@ -1335,6 +1340,7 @@ Elément
 
 Décision
 
+Art. 9 al. 1, n
 Art. 9 al. 1, o
 Art. 9 al. 1, q
 Art. 9 al. 1, q
@@ -1378,8 +1384,8 @@ Art. 11 al. 2
 Art. 11 al. 3
 Art. 12 al. 1, a
 Art. 12 al. 1, a
-Art. 12 al. 1, b
 
+25.05.2011
 25.05.2011
 30.06.2004
 23.10.2019
@@ -1423,9 +1429,9 @@ Art. 12 al. 1, b
 30.06.2004
 05.03.2008
 23.10.2019
-05.03.2008
 
 Entrée en vigueur
+01.06.2011
 01.06.2011
 01.09.2004
 01.01.2020
@@ -1469,13 +1475,13 @@ Entrée en vigueur
 01.09.2004
 01.05.2008
 01.01.2020
-01.05.2008
 
 Modification
 
 Référence ROB
 
 abrogé
+abrogé
 modifié
 abrogé
 modifié
@@ -1516,10 +1522,10 @@ abrogé
 modifié
 modifié
 abrogé
-modifié
 modifié
 modifié
 
+11-53
 11-53
 04-55
 19-056
@@ -1563,7 +1569,6 @@ modifié
 04-55
 08-32
 19-056
-08-32
 
 17
 
@@ -1573,6 +1578,7 @@ Elément
 
 Décision
 
+Art. 12 al. 1, b
 Art. 12 al. 1, c
 Art. 12 al. 1, d
 Art. 12 al. 1, e
@@ -1593,6 +1599,7 @@ Annexe 1
 Annexe 1
 Annexe 1
 
+05.03.2008
 23.10.2019
 05.03.2008
 05.03.2008
@@ -1614,6 +1621,7 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.05.2008
 01.01.2020
 01.05.2008
 01.05.2008
@@ -1639,6 +1647,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 abrogé
 abrogé
 modifié
@@ -1658,6 +1667,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+08-32
 19-056
 08-32
 08-32
