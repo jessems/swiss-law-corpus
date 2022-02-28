@@ -3,177 +3,112 @@ jurisdiction: "GR"
 number: "535.250"
 title: "Normalarbeitsvertrag für das Alp- und Hirtschaftspersonal"
 lang: "de"
-version: "1998-12-01"
-source: "https://www.lexfind.ch/tolv/45001/de"
+version: "2022-03-01"
+source: "https://www.lexfind.ch/tolv/263124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8378"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-535.250
+Normalarbeitsvertrag für das Alp- und Hirtschaftspersonal (NAV Alp)
 
-Normalarbeitsvertrag für das Alp- und Hirtschaftspersonal
-Vom 27. Oktober 1998 (Stand 1. Dezember 1998)
+Vom 1. Februar 2022 (Stand 1. März 2022)
 
-Gestützt auf Art. 359, 359a und 360 des schweizerischen Obligationenrechtes (OR) 1)
-und Art. 11 der grossrätlichen Verordnung2) dazu
-von der Regierung erlassen am 27. Oktober 1998
-Art. 1
-Geltungsbereich
-1
-Der vorliegende NAV ist anwendbar auf sämtliche Angestellten auf einer Alp oder
-Heimhirtschaft.
-2
-Anstellungsverträge und Vereinbarungen zwischen den Parteien dürfen keine Bestimmungen enthalten, die dem NAV zuwiderlaufen.
-3
-Ausgenommen sind die durch ein öffentlich-rechtliches Anstellungsverhältnis verpflichteten Angestellten.
-4
-Für Personen, die in einem Lehrverhältnis stehen, gelten die nachfolgenden Bestimmungen nur soweit, als der Lehrvertrag oder das Berufsbildungsrecht keine abweichenden Regelungen vorsehen.
-Art. 2
-Normale Arbeitszeit
-1
-Die tägliche Arbeitszeit richtet sich nach den Anforderungen des Betriebes.
-2
-Im ersten Alpmonat sollen 14 Stunden, später 11 Stunden nach Möglichkeit nicht
-überschritten werden.
-3
-Für Jugendliche gilt:
-Alter
+Gestützt auf Art. 359, Art. 359a und Art. 360 des Schweizerischen Obligationenrechts[^1] und Art. 10 des Einführungsgesetzes zum Schweizerischen Obligationenrecht[^2]
 
-Höchstarbeitszeit
+von der Regierung erlassen am 1. Februar 2022
 
-Minimale zusammenhängende Ruhezeit
+###### Art. 1 Geltungsbereich
 
-17-19 Jahre
+<sup>1</sup> Im Kanton Graubünden gilt für das Arbeitsverhältnis zwischen Arbeitnehmenden, die auf einer Alp oder Heimhirtschaft beschäftigt sind, und ihren Arbeitgebenden dieser Normalarbeitsvertrag.
 
-10 Stunden
+<sup>2</sup> Ausgenommen vom Geltungsbereich sind folgende Arbeitsverhältnisse:
 
-10 Stunden
+- a) zwischen Ehegatten oder Personen in eingetragener Partnerschaft;
+- b) mit Verwandten in auf- und absteigender Linie sowie deren Ehegattinnen beziehungsweise Ehegatten oder deren eingetragenen Partnerinnen beziehungsweise Partnern;
+- c) mit Schwiegertöchtern oder -söhnen, sofern diese den Betrieb zur Selbstbewirtschaftung übernehmen wollen.
 
-13-16 Jahre
+<sup>3</sup> Ausgenommen sind Arbeitsverhältnisse und Sachverhalte, auf die ein allgemein verbindlich erklärter Gesamtarbeitsvertrag oder ein anderer Normalarbeitsvertrag anwendbar ist.
 
-8 Stunden
+###### Art. 2 Abweichende Abreden und subsidiäres Recht
 
-12 Stunden
+<sup>1</sup> Von diesem Normalarbeitsvertrag abweichende Abreden bedürfen zu ihrer Gültigkeit der schriftlichen Form.
 
-1)
-2)
+<sup>2</sup> Soweit dieser Normalarbeitsvertrag oder davon abweichende schriftliche Abreden keine Vorschriften enthalten, gelten ergänzend die Bestimmungen des Schweizerischen Obligationenrechts[^3].
 
-SR 220
-BR 210.200
+###### Art. 3 Normale Arbeitszeit
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Arbeitszeit richtet sich nach den Anforderungen des Betriebs. Im ersten Alpmonat sollen pro Tag 14 Stunden, später 11 Stunden nach Möglichkeit nicht überschritten werden.
 
-1
+<sup>2</sup> Für Jugendliche gelten folgende tägliche Arbeits- und Ruhezeiten:
 
-535.250
-Art. 3
-Überstundenarbeit
-1
-Arbeitnehmer unter 19 Jahren dürfen nur in nicht voraussehbaren Notfällen Überstundenarbeit leisten.
-Art. 4
-Kompetenzen
-1
-Der Arbeitgeber ist verpflichtet, dem Arbeitnehmer die Personen zu nennen, die ihn
-vertreten und die allein befugt sind, Befehle zu erteilen und Vorschriften betreffend
-Aufgaben und Arbeiten zu machen.
-2
-Die Unterstellungs- und Verantwortlichkeitsverhältnisse innerhalb einer Arbeitnehmergruppe sind klar festzulegen.
-Art. 5
-Lohn
-1
-Die Vereinbarung über den Lohn ist spätestens bei Arbeitsantritt im Anhang zu diesem Normalarbeitsvertrag schriftlich zu bestätigen.
-2
-Der Lohn wird üblicherweise am Ende der Alpzeit oder der Hirtschaft ausbezahlt,
-spätestens jedoch 14 Tage danach. Hingegen hat der Arbeitgeber dem Arbeitnehmer
-auf dessen Wunsch am Ende eines jeden Monats einen Vorschuss zu gewähren, der
-bis drei Viertel des Monatstreffnisses betragen darf.
-Art. 6
-Lohn bei Arbeitsverhinderung
-1
-Der Arbeitnehmer hat in den gesetzlich vorgesehenen Fällen der unverschuldeten
-Verhinderung an der Arbeitsleistung wie folgt Anspruch auf Lohnfortzahlung:
-a)
-im ersten und zweiten Alp- oder Hirtschaftssommer: 3 Wochen
-b)
-vom dritten bis fünften Alp- oder Hirtschaftssommer: 4 Wochen
-c)
-vom sechsten bis zehnten Alp- oder Hirtschaftssommer: 5 Wochen
-d)
-ab elftem Alp- oder Hirtschaftssommer: 6 Wochen
-2
-Der Arbeitnehmer hat dem Arbeitgeber allfällige Dienstpflichten wie Militär, Zivil schutz, Feuerwehr, politische Ämter u.ä., die in die Zeit des Arbeitsverhältnisses fallen, vor Abschluss des Arbeitsverhältnisses bekanntzugeben.
-Art. 7
-Dauer des Arbeitsverhältnisses
-1
-Die Dauer des Arbeitsverhältnisses ist in der Regel nicht genau voraussehbar und
-bestimmbar. Sie erstreckt sich vom Spätfrühling bis in den Frühherbst; normalerweise dauert das Arbeitsverhältnis weniger als 100 Tage, höchstens jedoch 130 Tage.
-Art. 8
-Krankenversicherung
-1
-Der Arbeitgeber ist verpflichtet, sich über den Abschluss eines Krankenversicherungsvertrages des Arbeitnehmers zu vergewissern. Nötigenfalls hat er für den
-Arbeitnehmer einen solchen abzuschliessen.
+| Alter | Höchstarbeitszeit | Minimale zusammenhängende Ruhezeit |
+|---|---|---|
+| 16-18 Jahre | 10 Stunden | 10 Stunden |
+| 13-15 Jahre | 8 Stunden | 12 Stunden |
 
-2
+###### Art. 4 Überstundenarbeit
 
-535.250
-2
+<sup>1</sup> Wird die Leistung von Überstunden nötig, so sind die Arbeitnehmenden dazu soweit verpflichtet, als sie dazu in der Lage sind und es ihnen nach Treu und Glauben zugemutet werden kann.
 
-Die Versicherung umfasst die Kosten für die Krankenpflege (Arzt, Arznei und
-Spitalkosten) sowie ein Krankentaggeld in der Höhe von 80 Prozent des bei Versicherungsbeginn vereinbarten Bar- und Naturallohnes ab 31. Krankheitstag.
-3
-Die Prämien für die Grundversicherung trägt der Arbeitnehmer, jene für die Taggeldversicherung gehen je zur Hälfte zu Lasten des Arbeitgebers und des Arbeitnehmers.
-4
-Im Krankheitsfall des Arbeitnehmers ist der Arbeitgeber berechtigt, das von der
-Versicherung bezahlte Krankengeld vom geschuldeten Lohn abzuziehen.
-Art. 9
-Inkrafttreten, Aufhebung bisherigen Rechts
-1
-Dieser Normalarbeitsvertrag tritt auf 1. Dezember 1998 in Kraft.
-2
-Auf diesen Zeitpunkt wird der gleichnamige Vertrag vom 7. September 1987 1) aufgehoben.
+<sup>2</sup> Jugendliche unter 18 Jahren dürfen nur in dringenden Ausnahmefällen Überstunden leisten.
 
-1)
+###### Art. 5 Ferien, Freizeit und Feiertage
 
-AGS 1987, 1856
+<sup>1</sup> Die Arbeitnehmenden haben Anspruch auf Ferien, Freizeit und auf arbeitsfreie gesetzliche Feiertage. Dieser Anspruch ist durch Zuschläge auf den Lohn abzugelten, sofern der Bezug aus betrieblichen Gründen nicht möglich ist.
 
-3
+###### Art. 6 Kompetenzen
 
-535.250
+<sup>1</sup> Die Arbeitgebenden sind verpflichtet, den Arbeitnehmenden schriftlich die Personen bekanntzugeben, die sie vertreten und die allein befugt sind, Anordnungen zu treffen und Vorschriften betreffend Aufgaben und Arbeiten zu machen.
+
+<sup>2</sup> Die Arbeitgebenden legen die Verantwortlichkeiten der Arbeitnehmenden schriftlich fest. Zudem sind die Unterstellungs- und Verantwortlichkeitsverhältnisse innerhalb einer Arbeitnehmendengruppe unmissverständlich zu regeln.
+
+###### Art. 7 Lohn
+
+<sup>1</sup> Der Lohn wird am Ende der Alpzeit oder der Hirtschaft ausbezahlt, spätestens jedoch 14 Tage danach. Die Arbeitnehmenden können jeweils per Ende Monat eine Teilzahlung verlangen.
+
+<sup>2</sup> Zu Beginn des Arbeitsverhältnisses haben die Arbeitgebenden den Arbeitnehmenden eine schriftliche Bestätigung über den Lohn oder den allfälligen schriftlichen Arbeitsvertrag sowie ein Exemplar dieses Normalarbeitsvertrags auszuhändigen.
+
+###### Art. 8 Lohn bei Arbeitsverhinderung
+
+<sup>1</sup> Die Arbeitnehmenden haben in den gesetzlich vorgesehenen Fällen der unverschuldeten Verhinderung an der Arbeitsleistung wie folgt Anspruch auf Lohnfortzahlung:
+
+- a) vom ersten bis zum fünften Alp- oder Hirtschaftssommer: 4 Wochen
+- b) vom sechsten bis zum zehnten Alp- oder Hirtschaftssommer: 5 Wochen
+- c) ab dem elften Alp- oder Hirtschaftssommer: 6 Wochen
+
+<sup>2</sup> Mit dem Ende des Arbeitsverhältnisses endet auch die Lohnfortzahlung.
+
+<sup>3</sup> Die Arbeitnehmenden haben den Arbeitgebenden allfällige Dienstpflichten wie Militär, Zivilschutz, Feuerwehr, politische Ämter etc., die in die Zeit des Arbeitsverhältnisses fallen, vor Abschluss des Arbeitsverhältnisses bekanntzugeben.
+
+###### Art. 9 Dauer des Arbeitsverhältnisses
+
+<sup>1</sup> Das Arbeitsverhältnis in der Alpwirtschaft ist befristet. Die Dauer richtet sich nach dem Alpsommer und umfasst auch die Zeit für Vorbereitungs- und Abschlussarbeiten.
+
+###### Art. 10 Unterkunft
+
+<sup>1</sup> Die Arbeitnehmenden haben Anspruch auf eine quantitativ und qualitativ hinreichende Unterkunft.
+
+###### Art. 11 Kranken- und Unfallversicherung
+
+<sup>1</sup> Die Arbeitgebenden haben sich zu vergewissern, dass die Arbeitnehmenden über eine obligatorische Krankenpflegeversicherung verfügen. Nötigenfalls haben sie für die Arbeitnehmenden eine solche abzuschliessen. Die Prämien gehen zulasten der Arbeitnehmenden.
+
+<sup>2</sup> Die Arbeitgebenden haben zugunsten der Arbeitnehmenden eine Krankentaggeldversicherung in der Höhe von 80 Prozent des Lohns mit einer Leistungsdauer von mindestens 720 Tagen abzuschliessen. Eine Leistungseinschränkung für befristete Arbeitsverhältnisse darf nicht erfolgen. Die Prämien gehen je zur Hälfte zulasten der Arbeitgebenden und der Arbeitnehmenden.
+
+<sup>3</sup> Die Arbeitgebenden haben die Arbeitnehmenden gemäss dem Bundesgesetz über die Unfallversicherung[^4] gegen Berufsunfälle zu versichern. Gegen Nichtberufsunfälle sind nur Arbeitnehmende zu versichern, die durchschnittlich mindestens acht Stunden Arbeitszeit pro Woche leisten. Die Prämien für die Versicherung der Berufsunfälle tragen die Arbeitgebenden, jene für die Nichtberufsunfallversicherung die Arbeitnehmenden.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-27.10.1998
 
-4
-
-Inkrafttreten
-01.12.1998
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
--
-
-535.250
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 01.02.2022 | 01.03.2022 | Erlass | Erstfassung | 2022-007 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
 
-Beschluss
-27.10.1998
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.02.2022 | 01.03.2022 | Erstfassung | 2022-007 |
 
-Inkrafttreten
-01.12.1998
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
--
-
-5
+[^1]: SR 220
+[^2]: BR 210.200
+[^3]: SR 220
+[^4]: SR 832.20
