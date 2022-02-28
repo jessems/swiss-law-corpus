@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220101-fr-xml-1.xml"
+version: "2022-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220301-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 3 sur l’asile *<br>*relative au traitement de données personnelles
 
 (Ordonnance 3 sur l’asile, OA 3)
 
-du 11 août 1999 (Etat le 1<sup>er</sup> janvier 2022)
+du 11 août 1999 (Etat le 1<sup>er</sup> mars 2022)
 
 Le Conseil fédéral suisse,
 
@@ -150,9 +150,10 @@ Les personnes suivantes peuvent accéder uniquement à leurs propres plans d’i
 La banque de données DOPO dispose d’interfaces avec les systèmes suivants:
 
 - a. SYMIC pour consulter les données des requérants d’asile qui sont nécessaires pour planifier les auditions, en particulier le numéro de référence, la nationalité, la langue, de même que la date et le lieu du dépôt de la demande;
-- b. le système d’information concernant le personnel de l’administration fédérale BV PLUS pour prélever les données nécessaires au versement des rémunérations conformément à l’al. 1, let. c.
+- b. le système d’information concernant le personnel de l’administration fédérale BV PLUS pour prélever les données nécessaires au versement des rémunérations conformément à l’al. 1, let. c;
+- c.[^35] le produit standardisé GEVER Confédération, pour assurer la gestion électronique des dossiers du personnel et l’amélioration de la gestion des processus.
 
-###### Art. 1k[^35] FM-Tool
+###### Art. 1k[^36] FM-Tool
 
 <sup>1</sup> FM-Tool dispose d’interfaces avec les systèmes SYMIC, MIDES et DOPO pour le visionnage centralisé des données pertinentes indispensables à la procédure d’asile.
 
@@ -164,7 +165,7 @@ La banque de données DOPO dispose d’interfaces avec les systèmes suivants:
 
 <sup>5</sup> Le SEM fixe dans un règlement de traitement en particulier les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et règle la journalisation automatique du traitement des données et la sécurité des données.
 
-###### Art. 2[^36] Interdiction de communiquer des données (art. 97, al. 1 et 2 LAsi)
+###### Art. 2[^37] Interdiction de communiquer des données (art. 97, al. 1 et 2 LAsi)
 
 Les autorités fédérales et cantonales qui envisagent de communiquer à l’État d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse doivent au préalable s’assurer auprès du SEM que la demande d’asile a été rejetée en première instance ou qu’une décision de non-entrée en matière a été rendue ou encore que la communication de ces données ne met en danger ni l’intéressé ni ses proches.
 
@@ -172,11 +173,11 @@ Les autorités fédérales et cantonales qui envisagent de communiquer à l’É
 
 S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son État d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
 
-###### Art. 4[^37] Collaboration avec des autorités de poursuite pénale (art. 98a LAsi)
+###### Art. 4[^38] Collaboration avec des autorités de poursuite pénale (art. 98a LAsi)
 
-Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1, par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés[^38], le SEM transmet aux autorités de poursuite pénale compétentes les informations et les moyens de preuve dont il dispose.
+Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1, par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés[^39], le SEM transmet aux autorités de poursuite pénale compétentes les informations et les moyens de preuve dont il dispose.
 
-###### Art. 5[^39] Données biométriques (art. 98b LAsi)
+###### Art. 5[^40] Données biométriques (art. 98b LAsi)
 
 <sup>1</sup>
 
@@ -185,9 +186,9 @@ Afin d’établir l’identité de requérants d’asile et de personnes à prot
 - a. empreintes digitales;
 - b. photographies.
 
-<sup>2</sup> L’accès aux données énumérées à l’al. 1 est réglementé à l’annexe 1 de l’ordonnance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)[^40]. Les données biométriques sont enregistrées dans le Système automatique d’identification des empreintes digitales (AFIS), lequel ne contient aucune donnée sur la personne.
+<sup>2</sup> L’accès aux données énumérées à l’al. 1 est réglementé à l’annexe 1 de l’ordonnance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)[^41]. Les données biométriques sont enregistrées dans le Système automatique d’identification des empreintes digitales (AFIS), lequel ne contient aucune donnée sur la personne.
 
-###### Art. 6[^41] Relevé et traitement des données biométriques (art. 99 LAsi et art. 13, al. 2, LDEA<sup>[^42]</sup>)
+###### Art. 6[^42] Relevé et traitement des données biométriques (art. 99 LAsi et art. 13, al. 2, LDEA<sup>[^43]</sup>)
 
 <sup>1</sup> Aucune donnée biométrique concernant des enfants de moins de 14 ans accompagnés de l’un de leurs parents ne sera relevée.
 
@@ -197,13 +198,13 @@ Afin d’établir l’identité de requérants d’asile et de personnes à prot
 
 <sup>4</sup> Lorsque la requête émane d’un détenu, le SEM demande à l’Office fédéral de la police (fedpol) le formulaire dactyloscopique établi par la police. Il y appose un numéro de contrôle de la procédure d’asile avant de le renvoyer à fedpol en vue d’un enregistrement séparé comme formulaire d’asile.
 
-<sup>5</sup> Le SEM peut charger des entreprises privées de relever et de traiter des données biométriques dans les centres d’enregistrement et de procédure[^43] et dans les aéroports, dans la mesure où ces entreprises peuvent garantir qu’elles respecteront les dispositions relatives à la protection des données.
+<sup>5</sup> Le SEM peut charger des entreprises privées de relever et de traiter des données biométriques dans les centres d’enregistrement et de procédure[^44] et dans les aéroports, dans la mesure où ces entreprises peuvent garantir qu’elles respecteront les dispositions relatives à la protection des données.
 
 <sup>6</sup> Le SEM met à la disposition des services de police chargés d’une enquête les données biométriques dont il dispose, si cela s’avère nécessaire pour élucider des délits. Les services de police ne sont habilités à transmettre ces données à des autorités étrangères qu’avec l’accord du SEM.
 
 <sup>7</sup> Lorsque les données biométriques relevées par des services de police étrangers (INTERPOL) concordent avec celles enregistrées par le SEM, ce dernier décide, en vertu de l’art. 97, al. 1, LAsi, s’il est licite de transmettre les résultats à des autorités étrangères.
 
-###### Art. 6a[^44] Communication de données personnelles à un État non lié par un des accords d’association à Dublin (art. 102c, al. 3 et 4, LAsi)
+###### Art. 6a[^45] Communication de données personnelles à un État non lié par un des accords d’association à Dublin (art. 102c, al. 3 et 4, LAsi)
 
 Il y a protection adéquate de la personne concernée au sens de l’art. 102*c*, al. 3, LAsi lorsque des garanties suffisantes résultant notamment de clauses contractuelles et portant sur les données transmises et leur traitement sont fournies sur les points suivants:
 
@@ -219,20 +220,20 @@ Il y a protection adéquate de la personne concernée au sens de l’art. 102*c*
 - j. la sécurité des données est garantie;
 - k. la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
 
-###### Art. 6b[^45] Communication de données à un État Dublin
+###### Art. 6b[^46] Communication de données à un État Dublin
 
 <sup>1</sup>
 
-Dans le cadre de l’application des accords d’association à Dublin[^46], avant de transférer un requérant d’asile vers l’État responsable lié par un de ces accords (État Dublin), le SEM doit transmettre à cet État les données suivantes:
+Dans le cadre de l’application des accords d’association à Dublin[^47], avant de transférer un requérant d’asile vers l’État responsable lié par un de ces accords (État Dublin), le SEM doit transmettre à cet État les données suivantes:
 
-- a. les données personnelles mentionnées à l’annexe VI du règlement (CE) n° 1560/2003[^47], et
+- a. les données personnelles mentionnées à l’annexe VI du règlement (CE) n° 1560/2003[^48], et
 - b. pour les personnes qui nécessitent des soins médicaux ou un traitement, les informations concernant leur état de santé physique et psychique conformément à l’annexe IX du règlement (CE) n° 1560/2003.
 
 <sup>2</sup> Les informations de l’al. 1, let. b, peuvent être transmises uniquement entre professionnels de la santé ou personnes soumises à un secret professionnel équivalent et seulement avec le consentement exprès de la personne concernée ou de son représentant. Si la personne concernée n’est pas en mesure de donner son consentement pour des raisons physiques ou légales, des données la concernant peuvent exceptionnellement être transmises sans son consentement exprès si la protection de ses intérêts vitaux ou de ceux d’un tiers l’exige.
 
-<sup>3</sup> La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/2013[^48] et les art. 8, par. 3, et 15*a* du règlement (CE) n° 1560/2003.
+<sup>3</sup> La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/2013[^49] et les art. 8, par. 3, et 15*a* du règlement (CE) n° 1560/2003.
 
-###### Art. 7 et 8[^49]
+###### Art. 7 et 8[^50]
 
 ###### Art. 9 Communication dans des cas particuliers
 
@@ -246,7 +247,7 @@ Dans le cadre de l’application des accords d’association à Dublin[^46], ava
 
 <sup>2</sup> La communication de listes comportant des données personnelles à des particuliers n’est pas autorisée.
 
-###### Art. 11[^50] Expert en empreintes digitales (art. 102a<sup>ter</sup> LAsi)
+###### Art. 11[^51] Expert en empreintes digitales (art. 102a<sup>ter</sup> LAsi)
 
 <sup>1</sup> Un expert en empreintes digitales des Services AFIS ADN de l’Office fédéral de la police (fedpol) est chargé de vérifier les résultats obtenus lors de la consultation de la banque de données Eurodac.
 
@@ -263,7 +264,7 @@ Les Services AFIS ADN vérifient également les empreintes digitales:
 - a. lorsque, à la suite de l’octroi de la protection internationale à une personne par un État Dublin et du marquage consécutif des données dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur marquage, ou
 - b. lorsque, lors de l’effacement anticipé des données d’une personne dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur effacement.
 
-###### Art. 11a[^51] Droit d’accès et droit à la rectification ou à l’effacement des données Eurodac
+###### Art. 11a[^52] Droit d’accès et droit à la rectification ou à l’effacement des données Eurodac
 
 <sup>1</sup> Si une personne fait valoir son droit d’accès, son droit à la rectification ou son droit à l’effacement de données Eurodac, elle doit fournir les indications nécessaires à son identification, empreintes digitales comprises, et présenter une demande écrite au SEM.
 
@@ -279,23 +280,23 @@ Les Services AFIS ADN vérifient également les empreintes digitales:
 
 <sup>7</sup> Les indications nécessaires à l’identification de la personne visées à l’al. 1, empreintes digitales comprises, sont effacées immédiatement après le traitement de la demande.
 
-###### Art. 11b[^52] Responsabilité en lien avec l’exploitation d’Eurodac
+###### Art. 11b[^53] Responsabilité en lien avec l’exploitation d’Eurodac
 
-La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la loi du 14 mars 1958 sur la responsabilité[^53], notamment par ses art. 19*a* à 19*c*, qui s’appliquent par analogie.
+La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la loi du 14 mars 1958 sur la responsabilité[^54], notamment par ses art. 19*a* à 19*c*, qui s’appliquent par analogie.
 
-###### Art. 11c[^54] Surveillance du traitement des données Eurodac
+###### Art. 11c[^55] Surveillance du traitement des données Eurodac
 
 <sup>1</sup> Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de la protection des données; il est le point de contact national de ce dernier.
 
-<sup>2</sup> Le PFPDT est l’autorité nationale au sens des art. 29, par. 11 à 13, et 30 du règlement (UE) n° 603/2013[^55]. Il est chargé de remplir les tâches définies dans ces articles.
+<sup>2</sup> Le PFPDT est l’autorité nationale au sens des art. 29, par. 11 à 13, et 30 du règlement (UE) n° 603/2013[^56]. Il est chargé de remplir les tâches définies dans ces articles.
 
-###### Art. 12[^56] Sécurité des données
+###### Art. 12[^57] Sécurité des données
 
 La sécurité des données est régie par:
 
-- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^57];
-- b.[^58] l’ordonnance du 27 mai 2020 sur les cyberrisques[^59];
-- c.[^60] ...
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^58];
+- b.[^59] l’ordonnance du 27 mai 2020 sur les cyberrisques[^60];
+- c.[^61] ...
 
 ###### Art. 13 Archivage
 
@@ -303,7 +304,7 @@ Les données qui ne sont plus utilisées sont archivées ou détruites. Elles so
 
 ###### Art. 14 Statistiques, planification et recherche
 
-<sup>1</sup> ...[^61]
+<sup>1</sup> ...[^62]
 
 <sup>2</sup> Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi qu’à des organisations privées des données personnelles à des fins relevant de la recherche et de la planification. Le nom des personnes concernées ne doit pas être fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment du SEM.
 
@@ -317,7 +318,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-...[^62]
+...[^63]
 
 Annexe 4
 
@@ -327,14 +328,14 @@ Annexe 4
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^63];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^64];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^65];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^66].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^64];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^65];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^66];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^67].
 
 Annexe 5
 
-(art. 1*i*al. 2)
+(art. 1*i*, al. 2)
 
 # Niveaux d’accès et autorisations de traitement des données dans le système d’information MIDES
 
@@ -348,167 +349,172 @@ Niveaux d’accès:
 
 Unités organisationnelles:
 
-- AFIS: Collaborateurs externes qui travaillent avec AFIS-Lifescan
+- Canton: Collaborateurs des centres cantonaux ou communaux visés à l’art. 24*d* LAsi
 - Encadrement: Collaborateurs externes du domaine Encadrement
 - Flupo: Police aéroportuaire
 - Sécurité: Collaborateurs externes du domaine Sécurité
 - SEM: Secrétariat d’État aux migrations
 - – I: Superutilisateurs
 - – II: Secrétariat
-- – III: Direction Centre d’enregistrement et de procédure (CEP)
-- – IV: Bureau de répartition
-- – V: Centrale CEP
+- – III: Direction des centres de la Confédération
+- – IV: Hébergement et répartition (centrale)
+- – V: Pilotage et controlling (centrale)
 - – VI: Collaborateurs spécialisés du domaine de l’asile
-- – VII: Domaine Échange de données et identification
+- – VII: Domaine Identification
 - – VIII: Domaine Saisie et mise à jour des données
 - – IX: Domaine Analyses linguistiques
 - [tab]
 
 ## Catalogue des données MIDES
 
-| Champs de données MIDES | SEM |  |  |  |  |  |  |  |  | Partenaires du SEM |  |  |  |
+| Champs de données MIDES | SEM | Partenaires du SEM |  |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|  | I | II | III | IV | V | VI | VII | VIII | IX | Flupo | Sécurité | Encadrement | AFIS |
+|  | I | II | III | IV | V | VI | VII | VIII | IX | Flupo | Sécurité | Encadrement | Canton |
 | 1. Données de base |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Nom | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Prénom | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Date et heure du dépôt de la demande d’asile | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| No SYMIC | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| No personnel MIDES | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| No de dossier Asile | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| Catégorie d’asile – statut | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| No de contrôle personnel (PCN) | A | A | A | A | A | A |  | A |  | A | A | A | A |
-| No de police d’assurance | B | B | B | B | B | B |  | A |  | A |  | A |  |
-| Assurance maladie – statut | B | B | B | B | B | B |  | A |  | A |  | A |  |
-| Identification | B | B | A | A | A | B |  | A |  | B | A | A | A |
-| Code Dublin | B | B | A | A | A | B |  | A |  | A | A | A | A |
-| Date de naissance | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Sexe | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Nationalité | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Langue | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Deuxième langue | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| État civil | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Représentant légal | B | B | A | A | A | A |  | A |  | A | A | A | A |
-| Personne de confiance | B | B | A | A | A | A |  | A |  | A | A | A | A |
-| Type de personne (personne principale/personne secondaire) | B | B | A | A | A | A |  | A |  | A | B | A | A |
-| Type de relation | B | B | A | A | A | A |  | A |  | A | B | A | A |
-| Statut de la personne | B | B | A | A | A | A |  | A |  | A | A | A | A |
-| Statut de la dactyloscopie | B | B | A | A | A | A |  | A |  | A | B | A | B |
-| Statut mesures sanitaires à la frontière | B | B | A | A | A | A |  | A |  | A | B | B | A |
-| 2. Hébergement |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Pré-enregistrement |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date du pré-enregistrement | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Date de confirmation du pré-enregistrement | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Nom | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Prénom | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Date et heure du dépôt de la demande d’asile | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| N<sup>o</sup> SYMIC | A | A | A | A | A | A | A | A |  | A | A | A | A |
+| N<sup>o</sup> personnel MIDES | A | A | A | A | A | A | A | A |  | A | A | A | A |
+| N<sup>o</sup> de dossier Asile | A | A | A | A | A | A | A | A |  | A | A | A | A |
+| Catégorie d’asile – statut | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| N<sup>o</sup> de police d’assurance | B | B | A | B | B | A | A | A |  | A |  | A | A |
+| Assurance maladie – statut | B | B | A | B | B | A | A | A |  | A |  | A | A |
+| Type d’identification | B | B | A | A | A | B | B | A |  | B | A | A | A |
+| Requérant dans le processus Dublin | B | B | A | A | A | B | B | A |  | A | A | A | A |
+| Date de naissance | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Sexe | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Nationalité | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Langue maternelle | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Deuxième langue | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| État civil | B | B | A | A | A | B | B | A |  | B | B | A | A |
+| Représentant juridique | B | B | A | A | A | A | A | A |  | A | A | A | A |
+| Personne de confiance | B | B | A | A | A | A | A | A |  | A | A | A | A |
+| Type de personne (personne principale/personne secondaire) | B | B | A | A | A | A | B | A |  | A | B | A | A |
+| Type de relation | B | B | A | A | A | A | B | A |  | A | B | A | A |
+| Statut de la personne | B | B | A | A | A | A | B | A |  | A | A | A | A |
+| Statut de la dactyloscopie | B | B | A | A | A | A | B | A |  | A | B | A | B |
+| Statut des mesures médicales | B | B | A | A | A | A | A | A |  | A | B | B | A |
+| Photographie | B | B | A |  |  | A | B |  |  | B | B | A | A |
+| Empreintes digitales (n° de contrôle personnel) | B | B | A | A | A | A | B |  |  | B | B |  |  |
+| 2. Hébergement Pré-enregistrement |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date du pré-enregistrement | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Date de confirmation du pré-enregistrement | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| *Enregistrement provisoire* |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cas médical (Flag) | B | B | B | A | B | B | A |  |  | B | B | A | B |
+| Organisation familiale | B | B | B | A | B | B | A |  |  | B | B | A | B |
 | Entrée |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date d’entrée CEP | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Date de la demande d’asile (ouverture procédure) | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Entrée provisoire | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Date d’entrée dans le centre de la Confédération | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Date de la demande d’asile (ouverture procédure) | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Entrée provisoire | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Type d’hébergement | B | B | A |  | A | A | A |  |  | A | B | A | A |
+| Adresse de l’hébergement | B | B | A |  | A | A | A |  |  | A | B | A | A |
 | Transfert |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date prévue pour le transfert | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Transfert effectué | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Lieu avant transfert | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Date du transfert | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Date d’arrivée du transfert | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Remarque transfert | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Date prévue pour le transfert | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Transfert effectué | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Lieu avant transfert | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Date du transfert | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Date d’arrivée du transfert | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Remarque transfert | B | B | A |  | A | A | A |  |  | A | B | A | B |
 | Disparition |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de la disparition | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Date de la disparition | B | B | A |  | A | A | A |  |  | A | B | A | B |
 | Départ |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de départ | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Remarque au canton | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Canton de départ | B | B | A |  | A | A |  |  |  | A | B | A |  |
-| Heure d’arrivée dans le canton | B | B | A |  | A | A |  |  |  | A | B | A |  |
+| Date de départ | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Remarque au canton | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Canton de départ | B | B | A |  | A | A | A |  |  | A | B | A | B |
+| Heure d’arrivée dans le canton | B | B | A |  | A | A | A |  |  | A | B | A | B |
 | 3. Affaires |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Collaborateur chargé de la saisie (indication numéro d’identification/sigle) | B | B | A |  | A | A |  |  |  | A | A | A |  |
-| Collaborateur responsable | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Genre d’affaire | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date d’enregistrement de l’affaire | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date statistique de l’affaire | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Synchronisation SYMIC | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Possible affaire SYMIC | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date de l’événement (audition) | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Genre de règlement | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date du règlement | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Type d’annulation | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date de l’annulation | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Désactivation de l’annulation | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date de la désactivation | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Remarque sur l’affaire | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Date de la remarque | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| Titre de la remarque | B | B | A |  | A | A |  |  |  | A |  |  |  |
+| Collaborateur chargé de la saisie (indication numéro d’identification/sigle) | B | B | A |  | A | A | A |  |  | A | A | A | B |
+| Collaborateur responsable | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Genre d’affaire | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date d’enregistrement de l’affaire | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date statistique de l’affaire | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Synchronisation SYMIC | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Possible affaire SYMIC | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date de l’événement (audition) | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Genre de règlement | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date du règlement | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Type d’annulation | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date de l’annulation | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Désactivation de l’annulation | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date de la désactivation | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Remarque sur l’affaire | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Date de la remarque | B | B | A |  | A | A | A |  |  | A |  |  | B |
+| Titre de la remarque | B | B | A |  | A | A | A |  |  | A |  |  | B |
 | 4. Données de référence |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Données de référence | B | A |  |  |  |  |  |  |  |  |  |  |  |
 | 5. Gestion des sorties |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Historique des sorties | B | B | A |  |  | B |  | B |  | B | B | B |  |
-| Interdiction de sortie | B | B | A |  |  | B |  | B |  | B | B | B |  |
-| Sortie extraordinaire | B | B | A |  |  | B |  | B |  | B | B | B |  |
-| 6. Décisions de non-entrée en matière/Gestion des délais |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de notification NEM | B | B | A |  | A | A |  |  |  | A |  |  |  |
+| Historique des sorties | B | B | A | A | A | B | A | B |  | B | B | B | B |
+| Interdiction de sortie | B | B | A | A | A | B | A | B |  | B | B | B | B |
+| Sortie extraordinaire | B | B | A | A | A | B | A | B |  | B | B | B | B |
+| 6. Décisions/Gestion des délais |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Date de notification de la décision | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Ultime délai de recours | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Date de la disparition | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Date d’entrée du recours au Tribunal administratif fédéral (TAF) | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Date pour l’arrêt du TAF | B | B | A |  | A | A |  |  |  | A |  |  |  |
 | Entrée en force de l’arrêt du TAF | B | B | A |  | A | A |  |  |  | A |  |  |  |
-| 7. Procès-verbal de l’audition sur la personne |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 7. Procès-verbaux |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Chargé d’audition | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Date de l’audition | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Langue de l’audition | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Indications sur la feuille d’information | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur la représentation légale | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Indications sur la représentation juridique | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Indications sur l’interprète | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | 1. Identité |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Clan/tribu/caste | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Nom de jeune fille | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Lieu de naissance | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Ethnie | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Deuxième nationalité | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Nationalité à la naissance | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Code de provenance | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| État civil depuis: | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur le partenaire | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Religion | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Identité secondaire | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur le père | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur la mère | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Autres langues suffisamment connues pour l’audition | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Autres connaissances linguistiques | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Langues du père | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Langues de la mère | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Niveau scolaire/formation, métier | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Dernière activité exercée | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Moyens à disposition en francs suisses | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Moyens à disposition en devises étrangères | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Clan/tribu/caste | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Nom de célibataire | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Lieu de naissance | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Ethnie | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Deuxième nationalité | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Nationalité à la naissance | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Code de provenance | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| État civil depuis: | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Indications sur le partenaire | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Religion | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Identité secondaire | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Indications sur le père | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Indications sur la mère | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Autres langues suffisamment connues pour l’audition | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Autres connaissances linguistiques | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Langues du père | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Langues de la mère | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Niveau scolaire/formation, métier | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Dernière activité exercée | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Moyens à disposition en francs suisses | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Moyens à disposition en devises étrangères | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 2. Séjours |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dernier lieu de domicile dans le pays d’origine | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Dernière adresse officielle dans le pays d’origine | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Séjour antérieur en Suisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Séjour antérieur à l’étranger (hors Suisse) | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Demande d’asile antérieure dans un pays tiers/ représentation pays tiers | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Demande d’asile antérieure en Suisse/représentation suisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Dernier lieu de domicile dans le pays d’origine | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Dernière adresse officielle dans le pays d’origine | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Séjour antérieur en Suisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Séjour antérieur à l’étranger (hors Suisse) | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Demande d’asile antérieure dans un pays tiers/ représentation pays tiers | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Demande d’asile antérieure en Suisse/représentation suisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 3. Relations |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Dans le pays d’origine | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| En Suisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur les relations en Suisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Relations dans des pays tiers | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur les mineurs inclus dans la demande d’asile | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Indications sur les identités secondaires des enfants | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Documents d’identité des enfants | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Dans le pays d’origine | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| En Suisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Indications sur les relations en Suisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Relations dans des pays tiers | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Indications sur les mineurs inclus dans la demande d’asile | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Indications sur les identités secondaires des enfants | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Documents d’identité des enfants | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 4. Itinéraire de voyage |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Date de départ du pays d’origine | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Voyage du pays d’origine jusqu’en Suisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Date d’entrée en Suisse | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Type d’entrée | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Lieu de dépôt de la demande | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Questions relatives au pays de provenance | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Date de départ du pays d’origine | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Voyage du pays d’origine jusqu’en Suisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Date d’entrée en Suisse | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Type d’entrée | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Lieu de dépôt de la demande | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Questions relatives au pays de provenance | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 5. Motifs de la demande d’asile |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Départ/motifs de la demande d’asile | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Moyens de preuve | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Autres documents | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Motifs du départ / de la demande d’asile | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Moyens de preuve | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Autres documents | B | A | A |  | A | B | A |  |  | B |  |  |  |
 | 6. Autres questions |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Remarques complémentaires du requérant | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Interprète | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Durée de l’audition | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Catégorie d’identité | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Retraduction du procès-verbal, langue de l’audition | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| Remarques complémentaires du requérant | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Interprète | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Durée de l’audition | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Catégorie d’identité | B | A | A |  | A | B | A |  |  | B |  |  |  |
+| Retraduction du procès-verbal, langue de l’audition | B | A | A |  | A | B | A |  |  | B |  |  |  |
 
 Annexe 6
 
@@ -621,35 +627,36 @@ Annexe 6
 [^32]: Introduite par le ch. I de l’O du 18 sept. 2015, en vigueur depuis le 15 oct. 2015 (RO 2015 3729).
 [^33]: Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017 (RO 2017 2175).
 [^34]: Introduite par le ch. I de l’O du 22 mars 2017, en vigueur depuis le 15 avr. 2017 (RO 2017 2175).
-[^35]: Introduit par le ch. I de l’O du 1er mai 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1437).
-[^36]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
+[^35]: Introduite par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er mars 2022 (RO 2022 72).
+[^36]: Introduit par le ch. I de l’O du 1er mai 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1437).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
-[^38]: RS 0.142.30
-[^39]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
-[^40]: RS 142.513
-[^41]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
-[^42]: RS 142.51
-[^43]: La désignation de l’unité administrative a été adaptée au 1er fév. 2014 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989).
-[^44]: Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
-[^45]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015 (RO 2015 1849).
-[^46]: Les accords d’association à Dublin sont mentionnés à l’annexe 4.
-[^47]: R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers, JO L 222 du 5.9.2003, p. 3; R modifié en dernier lieu par le R (UE) n° 118/2014, JO L 39 du 8.2.2014, p. 1.
-[^48]: R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
-[^49]: Abrogés par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-[^50]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
-[^51]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
+[^39]: RS 0.142.30
+[^40]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
+[^41]: RS 142.513
+[^42]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5611).
+[^43]: RS 142.51
+[^44]: La désignation de l’unité administrative a été adaptée au 1er fév. 2014 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989).
+[^45]: Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
+[^46]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015 (RO 2015 1849).
+[^47]: Les accords d’association à Dublin sont mentionnés à l’annexe 4.
+[^48]: R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers, JO L 222 du 5.9.2003, p. 3; R modifié en dernier lieu par le R (UE) n° 118/2014, JO L 39 du 8.2.2014, p. 1.
+[^49]: R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
+[^50]: Abrogés par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+[^51]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
 [^52]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
-[^53]: RS 170.32
-[^54]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
-[^55]: Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) n° 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des Etats membres et Europol à des fins répressives, et modifiant le règlement (UE) n° 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (refonte), version du JO L 180 du 29.6.2013, p. 1.
-[^56]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
-[^57]: RS 235.11
-[^58]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
-[^59]: RS 120.73
-[^60]: Abrogée par l’annexe ch. 3 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^61]: Abrogé par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-[^62]: Les mod. peuvent être consultées au RO 1999 2351.
-[^63]: RS 0.142.392.68
-[^64]: RS 0.362.32
-[^65]: RS 0.142.393.141
-[^66]: RS 0.142.395.141
+[^53]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
+[^54]: RS 170.32
+[^55]: Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien (RO 2015 2237).
+[^56]: Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) n° 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des Etats membres et Europol à des fins répressives, et modifiant le règlement (UE) n° 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (refonte), version du JO L 180 du 29.6.2013, p. 1.
+[^57]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
+[^58]: RS 235.11
+[^59]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^60]: RS 120.73
+[^61]: Abrogée par l’annexe ch. 3 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^62]: Abrogé par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+[^63]: Les mod. peuvent être consultées au RO 1999 2351.
+[^64]: RS 0.142.392.68
+[^65]: RS 0.362.32
+[^66]: RS 0.142.393.141
+[^67]: RS 0.142.395.141
