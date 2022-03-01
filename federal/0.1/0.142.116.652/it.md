@@ -4,8 +4,8 @@ sr: "0.142.116.652"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/75"
 title: "Accordo del 21 settembre 2009 tra il Consiglio federale della Confederazione Svizzera e il Governo della Federazione russa di facilitazione del rilascio di visti ai cittadini della Federazione russa e della Confederazione Svizzera"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/75/20110201/it/xml/fedlex-data-admin-ch-eli-cc-2011-75-20110201-it-xml-1.xml"
+version: "2022-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/75/20220302/it/xml/fedlex-data-admin-ch-eli-cc-2011-75-20220302-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **2011**513
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra il Consiglio federale della Confederazione Svizzera<br>e il Governo della Federazione russa di facilitazione del rilascio di visti ai cittadini della Federazione russa e della Confederazione Svizzera
 
 Concluso il 21 settembre 2009<br>Entrato in vigore mediante scambio di note il 1° febbraio 2011
 
-(Stato 1° febbraio 2011)
+(Stato 2 marzo 2022)
 
 Il Consiglio federale della Confederazione Svizzera<br>e<br>il Governo della Federazione russa
 
@@ -31,7 +31,7 @@ ribadendo l’intenzione di istituire tra la Confederazione Svizzera e la Federa
 
 riconoscendo che tale facilitazione non deve agevolare la migrazione clandestina e prestando particolare attenzione alla sicurezza e alla riammissione;
 
-tenendo conto dell’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen, firmato il 26 ottobre 2004[^2];
+tenendo conto dell’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen, firmato il 26 ottobre 2004[^1];
 
 tenendo conto dell’Accordo tra la Federazione russa la Federazione russa e la Comunità europea di facilitazione del rilascio dei visti ai cittadini dell’Unione europea e della Federazione russa firmato il 25 maggio 2006,
 
@@ -80,10 +80,10 @@ dalla data dell’applicazione integrale dell’acquis di Schengen da parte dell
 
 Per le seguenti categorie di cittadini della Confederazione Svizzera e della Federazione russa, i documenti di seguito indicati sono sufficienti per giustificare lo scopo del viaggio nel territorio della Federazione russa o della Confederazione Svizzera:
 
-- a)
+- a)[^2]
   membri di delegazioni ufficiali che, su invito ufficiale rivolto alla Confederazione Svizzera o alla Federazione russa, partecipano a riunioni, consultazioni, negoziati o programmi di scambio, o a eventi organizzati nel territorio della Federazione russa o della Confederazione Svizzera da organizzazioni intergovernative:
   - – una lettera emessa da un’autorità competente della Confederazione Svizzera o della Federazione russa attestante che il richiedente è membro della delegazione in viaggio nel territorio della Federazione russa o della Confederazione Svizzera per partecipare ai suddetti eventi, corredata di una copia dell’invito ufficiale;
-- b)
+- b)[^3]
   imprenditori e rappresentanti delle organizzazioni di categoria:
   - – una richiesta scritta della persona giuridica, della società o dell’organizzazione ospitante, di un suo ufficio o di una sua filiale, delle autorità statali o locali della Federazione russa o della Confederazione Svizzera o dei comitati organizzatori di fiere commerciali e industriali, conferenze e convegni che si svolgono nel territorio della Federazione russa o della Confederazione Svizzera;
 - c)
@@ -133,15 +133,15 @@ La richiesta scritta di cui al paragrafo 1 del presente articolo deve indicare:
 
 Le missioni diplomatiche e gli uffici consolari della Confederazione Svizzera e della Federazione russa rilasciano visti per più entrate validi fino a cinque anni alle seguenti categorie di cittadini:
 
-- a) membri di governi e parlamenti nazionali e regionali, di corti costituzionali e di corti supreme, che non siano esonerati dall’obbligo del visto in virtù del presente Accordo, nell’esercizio delle loro funzioni, con validità limitata alla durata dell’incarico, se inferiore a cinque anni;
+- a)[^4] membri di governi e parlamenti nazionali e regionali, di corti costituzionali e di corti supreme, che non siano esonerati dall’obbligo del visto in virtù del presente Accordo, nell’esercizio delle loro funzioni, con validità limitata alla durata dell’incarico, se inferiore a cinque anni;
 - b) coniugi e figli (inclusi i figli adottivi) di età inferiore a 21 anni o figli a carico, in visita a cittadini della Confederazione Svizzera o della Federazione russa che soggiornano legalmente nel territorio della Federazione russa o della Confederazione Svizzera, con validità limitata alla validità dell’autorizzazione di soggiorno legale di tali cittadini.
 
 <sup>2.</sup>
 
 Le missioni diplomatiche e gli uffici consolari della Confederazione Svizzera e della Federazione russa rilasciano visti per più entrate validi fino a un anno alle seguenti categorie di cittadini, a condizione che nell’anno precedente tali persone abbiano ottenuto almeno un visto e l’abbiano usato conformemente alle disposizioni in materia di entrata e soggiorno vigenti nello Stato visitato e che sussistano motivi per richiedere un visto per più entrate:
 
-- a) membri di delegazioni ufficiali che, su invito ufficiale rivolto alla Confederazione Svizzera o alla Federazione russa, partecipano a riunioni ufficiali, consultazioni, negoziati o programmi di scambio, o a eventi organizzati nel territorio della Federazione russa o della Confederazione Svizzera da organizzazioni intergovernative;
-- b) imprenditori e rappresentanti delle organizzazioni di categoria che si recano regolarmente nella Confederazione Svizzera o nella Federazione russa;
+- a)[^5] membri di delegazioni ufficiali che, su invito ufficiale rivolto alla Confederazione Svizzera o alla Federazione russa, partecipano a riunioni ufficiali, consultazioni, negoziati o programmi di scambio, o a eventi organizzati nel territorio della Federazione russa o della Confederazione Svizzera da organizzazioni intergovernative;
+- b)[^6] imprenditori e rappresentanti delle organizzazioni di categoria che si recano regolarmente nella Confederazione Svizzera o nella Federazione russa;
 - c) autotrasportatori che effettuano servizi di trasporto internazionale di passeggeri o di merci tra i territori della Confederazione Svizzera e della Federazione russa con veicoli immatricolati nella Confederazione Svizzera o nella Federazione russa;
 - d) personale di treni, vagoni frigoriferi e locomotive su treni internazionali che viaggiano tra i territori della Confederazione Svizzera e della Federazione russa;
 - e) persone partecipanti ad attività scientifiche, culturali e artistiche, inclusi i programmi di scambi universitari o di altro tipo, le quali si recano regolarmente nel territorio della Confederazione Svizzera o della Federazione russa;
@@ -149,7 +149,7 @@ Le missioni diplomatiche e gli uffici consolari della Confederazione Svizzera e 
 - g) giornalisti;
 - h) partecipanti a programmi di scambio ufficiali organizzati da città gemellate.
 
-<sup>3.</sup> Le missioni diplomatiche e gli uffici consolari della Confederazione Svizzera e della Federazione russa rilasciano visti per più entrate validi da un minimo di due a un massimo di cinque anni alle categorie di cittadini di cui al paragrafo 2 del presente articolo, a condizione che nei due anni precedenti tali persone abbiano utilizzato un visto per più entrate valido per un anno conformemente alle disposizioni in materia di entrata e soggiorno vigenti nello Stato visitato, e che sussistano i motivi per richiedere un visto per più entrate.
+<sup>3.</sup> Le missioni diplomatiche e gli uffici consolari della Confederazione Svizzera e della Federazione russa rilasciano visti per più entrate validi da un minimo di due a un massimo di cinque anni alle categorie di cittadini di cui al paragrafo 2 del presente articolo, a condizione che nei due anni precedenti tali persone abbiano utilizzato un visto per più entrate valido per un anno conformemente alle disposizioni in materia di entrata e soggiorno vigenti nello Stato visitato, e che sussistano i motivi per richiedere un visto per più entrate.[^7]
 
 <sup>4.</sup> La durata totale del soggiorno nel territorio della Confederazione Svizzera o della Federazione russa delle persone di cui ai paragrafi 1‒3 non può essere superiore a 90 giorni per periodi di 180 giorni.
 
@@ -175,7 +175,7 @@ Sono esenti dagli emolumenti per il trattamento delle domande di visto le seguen
 - f) le persone che hanno documentato la necessità del viaggio per motivi umanitari, per esempio allo scopo di sottoporsi a trattamenti medici urgenti (nel qual caso l’esonero è esteso agli accompagnatori) o di partecipare al funerale di un parente stretto o di visitare un parente stretto gravemente malato;
 - g) i partecipanti a eventi sportivi giovanili internazionali, compresi gli accompagnatori;
 - h) i partecipanti ad attività scientifiche, culturali ed artistiche, inclusi i programmi di scambi universitari o di altro tipo;
-- i) i partecipanti a programmi di scambio ufficiali organizzati da città gemellate.
+- i) i partecipanti a programmi di scambio ufficiali organizzati da città gemellate.[^8]
 
 ###### Art. 7 Termini per il trattamento delle domande di visto
 
@@ -195,7 +195,7 @@ Qualora, per motivi di forza maggiore, i cittadini della Confederazione Svizzera
 
 ###### Art. 10 Passaporti diplomatici
 
-<sup>1.</sup> I cittadini della Confederazione Svizzera e della Federazione russa titolari di un passaporto diplomatico valido possono entrare, uscire e transitare nei territori della Federazione russa o della Confederazione Svizzera senza visto.
+<sup>1.</sup> I cittadini della Confederazione Svizzera e della Federazione russa titolari di un passaporto diplomatico valido possono entrare, uscire e transitare nei territori della Federazione russa o della Confederazione Svizzera senza visto.[^9]
 
 <sup>2.</sup> I cittadini di cui al paragrafo 1 del presente articolo possono soggiornare nel territorio della Federazione russa o della Confederazione Svizzera per 90 giorni al massimo durante periodi di 180 giorni.
 
@@ -235,5 +235,12 @@ Fatto a Berna il 21 settembre 2009, in due esemplari originali in lingua tedesca
 |---|---|
 | Eveline Widmer-Schlumpf | Sergej Lawrow |
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RS 0.362.31
+[^1]: RS 0.362.31
+[^2]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^3]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^4]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^5]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^6]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^7]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^8]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
+[^9]: Applicazione sospesa giusta la nota diplomatica del CF del 28 feb. 2022, in vigore dal 2 mar. 2022 alle ore 18.45 (RU 2022 145).
