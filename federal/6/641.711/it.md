@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinanza del 30 novembre 2012 sulla riduzione delle emissioni di CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220101-it-xml-1.xml"
+version: "2022-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220304/it/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220304-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla riduzione delle emissioni di CO<sub>2</sub>
 
 (Ordinanza sul CO<sub>2</sub>)
 
-del 30 novembre 2012 (Stato 1° gennaio 2022)
+del 30 novembre 2012 (Stato 4 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -3584,7 +3584,7 @@ La verifica dei rapporti di monitoraggio prevede le fasi seguenti:
 [^93]: Introdotto dal n. I dell’O del 4 mag. 2022, in vigore dal 1° gen. 2022 (RU 2022 311).
 [^94]: RS 725.13
 [^95]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° grn. 2020 (RU 2019 4335).
-[^96]: Nuova espr. giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335). Di detta mod. é tenuto conto in tutto il presente testo.
+[^96]: Nuova espr. giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335). Di detta mod. é tenuto conto in tutto il presente testo. La correzione del 4 mar. 2022 concerne soltanto il testo francese (RU 2022 150).
 [^97]: Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).
 [^98]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6081).
 [^99]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
@@ -3812,7 +3812,7 @@ La verifica dei rapporti di monitoraggio prevede le fasi seguenti:
 [^321]: [RU 2007 2915; 2009 5945; 2010 953, 2167; 2011 17 art. 6, 1945, 3331 all. 3 n. 15; 2012 355 art. 29]
 [^322]: [RU 2007 4531, 2011 6205]
 [^323]: [RU 2011 17]
-[^324]: [RU 2012 355, 1817]
+[^324]: [RU 2012 355 1817]
 [^325]: La mod. può essere consultata alla RU 2012 7005.
 [^326]: Nuovo testo giusta il n. I dell’O del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4335).
 [^327]: Nuovo testo giusta il n. I dell’O dell’8 ott. 2014, in vigore dal 1° dic. 2014 (RU 2014 3293).

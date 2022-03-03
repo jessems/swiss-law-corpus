@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Verordnung vom 30. November 2012 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220101-de-xml-1.xml"
+version: "2022-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220304/de/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220304-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Reduktion der CO<sub>2</sub>-Emissionen
 
 (CO<sub>2</sub>-Verordnung)
 
-vom 30. November 2012 (Stand am 1. Januar 2022)
+vom 30. November 2012 (Stand am 4. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -2150,7 +2150,7 @@ Vorläufig rückerstattete Beträge, einschliesslich Zinsen, müssen zurückzahl
 
 ## 2d. Abschnitt:[^341] Übergangsbestimmungen zur Änderung vom 24. November 2021
 
-**Art. 146**k
+###### Art. 146k
 
 Das BAFU kann die Frist nach Artikel 55 Absatz 3 für die Abgabe von Emissionsrechten des Jahres 2021 auf einen Termin nach dem 30. April 2022 verschieben, wenn sich die Berechnung der Menge der Emissionsrechte, die kostenlos zugeteilt werden, verzögert.
 
@@ -3596,7 +3596,7 @@ Die Verifizierung der Monitoringberichte erfolgt in folgenden Schritten:
 [^93]: Eingefügt durch Ziff. I der V vom 4. Mai 2022, in Kraft seit 1. Jan. 2022 (AS 2022 311).
 [^94]: SR 725.13
 [^95]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
-[^96]: Ausdruck gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^96]: Ausdruck gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335). Diese Änd. wurde im ganzen Erlass berücksichtigt. Die Berichtigung vom 4. März 2022 betrifft nur den französischen Text (AS 2022 150).
 [^97]: Fassung gemäss Ziff. I der V vom 8. Okt. 2014, in Kraft seit 1. Dez. 2014 (AS 2014 3293).
 [^98]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6081).
 [^99]: Fassung gemäss Ziff. I der V vom 13. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4335).
