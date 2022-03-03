@@ -4,8 +4,8 @@ sr: "0.632.401.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/727"
 title: "Décision no 2/2021 du comité mixte UE-Suisse du 12 août 2021 portant modification de l’accord entre la Communauté économique européenne et la Confédération suisse par le remplacement de son protocole no 3 relatif à la définition de la notion de «produits originaires» et aux méthodes de coopération administrative"
 lang: "fr"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/727/20210901/fr/xml/fedlex-data-admin-ch-eli-cc-2021-727-20210901-fr-xml-1.xml"
+version: "2022-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/727/20220304/fr/xml/fedlex-data-admin-ch-eli-cc-2021-727-20220304-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,15 @@ RO **2021** 727
 
 Décision n<sup>o</sup> 2/2021 <br>du comité mixte UE-Suisse du 12 août 2021<br>portant modification de l’accord entre la Communauté économique européenne et la Confédération suisse par le remplacement <br>de son protocole n<sup>o</sup> 3 relatif à la définition de la notion de «produits originaires» et aux méthodes de coopération administrative
 
-Adoptée le 12 août 2021<br>Entrée en vigueur le 31 août 2021 avec application à partir du 1<sup>er</sup> septembre 2021
+Adoptée le 12 août 2021<br>Entrée en vigueur le 12 août 2021 avec application à partir du 1<sup>er</sup> septembre 2021[^1]
 
-(Etat le 1<sup>er</sup> septembre 2021)
+(Etat le 4 mars 2022)
 
 Texte original
 
 Le comité mixte UE-Suisse,
 
-vu l’accord entre la Communauté économique européenne et la Confédération suisse[^1], du 22 juillet 1972, et notamment l’art. 3 de son protocole n° 3 relatif à la définition de la notion de «produits originaires» et aux méthodes de coopération administrative[^2],
+vu l’accord entre la Communauté économique européenne et la Confédération suisse[^2], du 22 juillet 1972, et notamment l’art. 3 de son protocole n° 3 relatif à la définition de la notion de «produits originaires» et aux méthodes de coopération administrative[^3],
 
 considérant ce qui suit:
 
@@ -31,7 +31,7 @@ considérant ce qui suit:
 
 (2) L’art. 3 du protocole n° 3 dispose que le comité mixte institué par l’art. 29 de l’accord peut décider de modifier les dispositions dudit protocole.
 
-(3) La convention régionale sur les règles d’origine préférentielles paneuro-méditerranéennes[^3] (ci-après dénommée «convention»), vise à transposer dans un cadre multilatéral les systèmes bilatéraux existants concemant les règles d’origine établis dans les accords bilatéraux de libre-échange conclus entre les parties contractantes à la convention, sans préjudice des principes énonces dans lesdits accords bilatéraux.
+(3) La convention régionale sur les règles d’origine préférentielles paneuro-méditerranéennes[^4] (ci-après dénommée «convention»), vise à transposer dans un cadre multilatéral les systèmes bilatéraux existants concemant les règles d’origine établis dans les accords bilatéraux de libre-échange conclus entre les parties contractantes à la convention, sans préjudice des principes énonces dans lesdits accords bilatéraux.
 
 (4) L’Union et la Suisse ont signé la convention le 15 juin 2011.
 
@@ -64,7 +64,7 @@ Annexe
 
 ###### Art. 1 Règles d’origine applicables
 
-<sup>1.</sup> Aux fins de la mise en œuvre de l’accord, l’appendice I et les dispositions pertinentes de l’appendice II de la convention régionale sur les règles d’origine préférentielles paneuro-méditerranéennes[^4] (ci-après dénommée «convention»), tels qu’ils ont été modifiés en dernier lieu et publiés au Journal officiel de l’Union européenne, s’appliquent.
+<sup>1.</sup> Aux fins de la mise en œuvre de l’accord, l’appendice I et les dispositions pertinentes de l’appendice II de la convention régionale sur les règles d’origine préférentielles paneuro-méditerranéennes[^5] (ci-après dénommée «convention»), tels qu’ils ont été modifiés en dernier lieu et publiés au Journal officiel de l’Union européenne, s’appliquent.
 
 <sup>2.</sup> Toutes les références à l’«accord pertinent» figurant dans l’appendice I et dans les dispositions pertinentes de l’appendice II de la convention s’entendent comme références à l’accord.
 
@@ -94,10 +94,11 @@ Le comité mixte peut décider de modifier le présent protocole.
 
 Appendice A
 
-# Règles d’origine applicables de substitution[^5]
+# Règles d’origine applicables de substitution[^6]
 
-[^1]: RS 0.632.401
-[^2]: RS 0.632.401.3
-[^3]: RS 0.946.31
+[^1]: Erratum du 4 mars 2022 (RO 2022 149).
+[^2]: RS 0.632.401
+[^3]: RS 0.632.401.3
 [^4]: RS 0.946.31
-[^5]: L’appendice A de l’annexe de la Décision no 2/2021, disponible en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse suivante: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Une traduction française des règles d’origine de substitution est publiée à la FF 2021 346.
+[^5]: RS 0.946.31
+[^6]: L’appendice A de l’annexe de la Décision no 2/2021, disponible en anglais, peut être consultée sur le site Internet de l’AELE, à l’adresse suivante: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Une traduction française des règles d’origine de substitution est publiée à la FF 2021 346.
