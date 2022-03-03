@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordinance of 30 November 2012 for the Reduction of CO<sub>2</sub> Emissions (CO<sub>2</sub> Ordinance)"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220101-en-xml-1.xml"
+version: "2022-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20220304/en/xml/fedlex-data-admin-ch-eli-cc-2012-856-20220304-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on the Reduction of CO<sub>2</sub>Emissions
 
 (CO<sub>2</sub>Ordinance)
 
-of 30 November 2012 (Status as of 1 January 2022)
+of 30 November 2012 (Status as of 4 March 2022)
 
 The Swiss Federal Council,
 
@@ -2143,6 +2143,59 @@ The following operators must repay provisionally refunded amounts, including int
 
 The FOEN may postpone the deadline under Article 55 paragraph 3 for the surrender of 2021 emission allowances to a date after 30 April 2022 if the calculation of the quantity of emission allowances to be allocated free of charge is delayed.
 
+## Section 2e[^337] Transitional Provisions to the Amendment of 4 May 2022
+
+###### Art. 146l Counting emission reductions for projects outside Switzerland up to 2021
+
+Emission reductions achieved outside Switzerland up to 2021 may be counted if:
+
+- a. they are attested to by an emission-reduction certificate under the United Nations Framework Convention on Climate Change (UNFCCC) of 9 May 1992[^338]; and
+- b. Annex 2 does not preclude their being counted.
+
+###### Art. 146m
+
+###### Art. 146n Provisional refund of the 2022 CO<sub>2</sub> levy
+
+<sup>1</sup> The FOCBS may provisionally refund the CO<sub>2</sub> levy to installation operators with a reduction obligation that have submitted an application in accordance with Article 31 paragraph 1<sup>ter</sup> of the CO<sub>2</sub> Act for an extension of the reduction obligation.
+
+<sup>2</sup> The operators must repay provisionally refunded amounts, including interest, if they do not meet their reduction obligation.
+
+###### Art. 146o Emissions and measures target in the event of an extension of the reduction obligation in accordance with Article 31 paragraph 1<sup>ter</sup> of the CO<sub>2</sub> Act
+
+<sup>1</sup> The emissions target for a reduction obligation that has been extended to the end of 2024 includes the total volume of greenhouse gases that the operator may emit by the end of 2024.
+
+<sup>2</sup> The reduction course in accordance with Article 67 shall be continued until 2024 in the event of an extension of the reduction obligation. The starting point is the interim target for 2021. The annual reduction amounts to 2 per cent.
+
+<sup>3</sup> The measures target for a reduction obligation that is extended to the end of 2024 shall include the total volume reduction of greenhouse gases that the operator must achieve by the end of 2024 by means of measures. This shall be calculated by multiplying the current measures target by 2.
+
+<sup>4</sup> To achieve the measures target, the installation operator may adopt new monitoring measures in accordance with Article 72 that are approved by the FOEN.
+
+<sup>5</sup> A reduction obligation that is extended in accordance with paragraphs 1 or 3 includes the greenhouse gas emissions of all installations currently involved in the reduction obligation. Operators of installations in accordance with Article 66 paragraph 3 may be exempted provided their installations do not cause more than 5 per cent of joint greenhouse gas emissions in 2021.
+
+###### Art. 146p Emissions and measures target for a reduction obligation from 2022
+
+For installation operators that undertake in accordance with Article 31 paragraph 1<sup>quater</sup> to reduce their greenhouse gas emissions by 2024, the provisions of Chapter 5 apply mutatis mutandis.
+
+###### Art. 146q Application for a reduction obligation in 2022
+
+Installation operators that extend their reduction obligation in accordance with Article 31 paragraph 1<sup>ter</sup> of the CO<sub>2</sub> Act or wish to enter into a reduction obligation for the first time from 2022 in accordance with Article 31 paragraph 1<sup>quater</sup> of the CO<sub>2</sub> Act must submit their application by 31 July 2022. In the case of applications for new reduction obligations, in derogation from Article 69 paragraph 2 letter b, details must be provided of the greenhouse gas emissions in 2019 and 2020.
+
+###### Art. 146r Attestations and adjustment of the emission and measures target in 2021
+
+<sup>1</sup> Installation operators that were not entitled in 2019 or 2020 to attestations in accordance with Article 12 and that have failed to maintain the reduction course in 2021 by more than 30 per cent shall not receive any attestations in accordance with Article 12 for 2021. The foregoing does not apply to cases in which the operator proves that failure to maintain the reduction course was due to implementing measures to reduce greenhouse gas emissions.
+
+<sup>2</sup> The FOEN shall adjust the emissions target in accordance with Article 67 and the measures target in accordance with Article 68 for 2021 in the event of a failure to maintain the reduction course only if it is due to the procurement of heating or cooling from a third party or the closure of an installation.
+
+###### Art. 146s Adjustment of the emission and measures target for the 2022 to 2024 period
+
+<sup>1</sup> The FOEN shall adjust the emissions target in accordance with Article 146*o* paragraph 2 in the event of a failure to maintain the reduction course if the requirements mentioned in Article 73 paragraph 1 are met in the period from 2022 to 2024. In derogation from Article 73 paragraph 2, the adjustment is made at the earliest retrospectively to 2022.
+
+<sup>2</sup> The FOEN shall adjust the measures target in accordance with Article 146*o* paragraph 3 if the requirements in Article 74 are met in the period from 2022 to 2024.
+
+###### Art. 146t Counting emission allowances
+
+An installation operator that fails to achieve its emissions or measures target and has not been issued with any attestations in accordance with Article 12 may count emission allowances amounting to 4.5 per cent of the greenhouse gas emissions in the 2022–2024 period towards meeting its reduction obligation for the 2022–2024 period.
+
 ## Section 3 Commencement
 
 ###### Art. 147
@@ -2215,7 +2268,7 @@ Annex 2
 
 3. Number 1 letter a does not apply to:
 
-- a. emission reduction certificates from projects that have been registered before 1 January 2013 in accordance with Article 12 of the Kyoto Protocol of 11 December 1997[^337];
+- a. emission reduction certificates from projects that have been registered before 1 January 2013 in accordance with Article 12 of the Kyoto Protocol of 11 December 1997[^339];
 - b. emission reduction certificates for emission reductions achieved before 1 January 2013 from projects in accordance with Article 6 of the Kyoto Protocol of 11 December 1997.
 
 Annex 3
@@ -2230,7 +2283,7 @@ No attestations are issued for a domestic emission-reduction project or programm
 - b. the use of biological or geological CO<sub>2</sub> sequestration; exempted is the biological CO<sub>2</sub>sequestration in wood products;
 - b<sup>bis</sup>. the re-waterlogging of moors and wetlands;
 - c. research and development or information and consultation;
-- d. the use of biogenic thermal and motor fuels that do not meet the requirements for biogenic fuels under Article 12*b* paragraphs 1 and 3 of the Mineral Oil Tax Act of 21 June 1996[^338] and associated implementing regulations;
+- d. the use of biogenic thermal and motor fuels that do not meet the requirements for biogenic fuels under Article 12*b* paragraphs 1 and 3 of the Mineral Oil Tax Act of 21 June 1996[^340] and associated implementing regulations;
 - e. a motor fuel changeover from petrol or diesel vehicles to natural gas vehicles; excluded is the change of entire vehicle fleets;
 - f. the replacement of fossil-fuelled heating boilers with fossil-fuelled heating boilers.
 
@@ -2295,8 +2348,8 @@ in which:
 - RE<sub>existing,y</sub> are the reference scenario emissions from existing consumers in year y [tCO<sub>2</sub>eq] see equation (3)
 - F<sub>CRF</sub> is the allowance factor for the feed-in remuneration at cost (CRF); this parameter must be set at 1.
 - If the heat source for the local heating network is used to produce electricity and if this is compensated for by feed-in remuneration at cost, the parameter to be used is determined as follows:
-- 1. for CRF projects before the 1 January 2018, Annex 1.5 of the Energy Ordinance of 7 December 1998[^339] (EnO) stipulates that the minimum requirement for heat utilisation must be set in relation to the total heat utilisation of the plant; or
-- 2. for CRF-projects from 1 January 2018, Annex 1.5 of the Ordinance of 1 November 2017[^340] on the Promotion of Electricity Production from Renewable Energies (EnPO) stipulates that the minimum requirement for heat utilisation must be set in relation to the total heat utilisation of the plant.
+- 1. for CRF projects before the 1 January 2018, Annex 1.5 of the Energy Ordinance of 7 December 1998[^341] (EnO) stipulates that the minimum requirement for heat utilisation must be set in relation to the total heat utilisation of the plant; or
+- 2. for CRF-projects from 1 January 2018, Annex 1.5 of the Ordinance of 1 November 2017[^342] on the Promotion of Electricity Production from Renewable Energies (EnPO) stipulates that the minimum requirement for heat utilisation must be set in relation to the total heat utilisation of the plant.
 
 The individual terms are calculated as follows:
 
@@ -2398,7 +2451,7 @@ When measuring the heat supplied (W<sub>neu,1,y</sub>) (W<sub>existing,l,y</sub>
 - b. a heat meter must be used as the data source;
 - c. the measurement must be recorded in megawatt hours (MWh);
 - d. the measurement must be made continuously;
-- e. quality assurance must meet the requirements of the Measuring Instruments Ordinance of 15 February 2006[^341] (MIO) and the related implementing provisions issued by the Federal Department of Justice and Police (FDJP); and
+- e. quality assurance must meet the requirements of the Measuring Instruments Ordinance of 15 February 2006[^343] (MIO) and the related implementing provisions issued by the Federal Department of Justice and Police (FDJP); and
 - f. the point of transfer from the local heating network to the consumer must be used as the measuring point.
 
 ### 4.3 Age of the replaced boiler
@@ -2741,7 +2794,7 @@ Annex 6
 
 An installation operator that engages in at least one of the following activities must participate in the ETS:
 
-- 1. combustion of fossil-fuel or partial fossil-fuel fuels with a total rated thermal input of over 20 MW; excluded is the combustion of fossil-fuel or partial fossil-fuel fuels in installations whose main function is the disposal of municipal waste in accordance with Article 3 letter a of the ADWO[^342];
+- 1. combustion of fossil-fuel or partial fossil-fuel fuels with a total rated thermal input of over 20 MW; excluded is the combustion of fossil-fuel or partial fossil-fuel fuels in installations whose main function is the disposal of municipal waste in accordance with Article 3 letter a of the ADWO[^344];
 - 2. refining of mineral oil;
 - 3. production of coke;
 - 4. roasting or sintering, including palletisation, of metal ore, including sulphide ore;
@@ -2807,7 +2860,7 @@ Annex 8
 
 The maximum total quantity of emission allowances available each year to all Installation operators participating in the ETS as a whole is calculated as follows:
 
-*Cap**<sub>i</sub>**= [∑ ØFZ + ∑ Øemissions] * [0.826 – (i-2020) * 0.022]*
+*Cap**<sub>i</sub>* *= [∑ ØFZ + ∑ Øemissions] * [0.826 – (i-2020) * 0.022]*
 
 - Cap<sub>i</sub> Maximum available quantity of Swiss emission allowances for installation operators for the year i
 - ∑ ØFZ: Sum of the average emission allowances allocated annually in the 2008–12 period to installations that were already taken into account in the ETS in the 2008–12 period and have again been taken into account in the ETS starting in 2013
@@ -2915,7 +2968,7 @@ Annex 9
 ## 3 Adaptation factors
 
 - 3.1
-  For sectors and subsectors that are not listed in the Annex to Decision 2019/708/EU[^343], the quantities calculated in accordance with numbers 2 and 4 are multiplied by the following adaptation factors:
+  For sectors and subsectors that are not listed in the Annex to Decision 2019/708/EU[^345], the quantities calculated in accordance with numbers 2 and 4 are multiplied by the following adaptation factors:
   - 3.1.1 for 2021: 0.3
   - 3.1.2 for 2022: 0.3
   - 3.1.3 for 2023: 0.3
@@ -2930,7 +2983,7 @@ Annex 9
 3.2 If an installation operator delivers heat to a third party, then the customer’s adaptation factor is decisive.
 
 - 3.3 The adaptation factor for measurable heat amounts to 0.3 if it is distributed via a network and used for heating water, space heating or space cooling in buildings or at locations whose operator does not participate in the ETS,; the foregoing does not apply to measurable heat that is directly or indirectly used to manufacture products or generate electricity.
-- 3.4 For the manufacture of niacin and installations whose main purpose is the disposal of special waste as defined in Article 3 letter c ADWO[^344], the adaptation factor amounts to 1.
+- 3.4 For the manufacture of niacin and installations whose main purpose is the disposal of special waste as defined in Article 3 letter c ADWO[^346], the adaptation factor amounts to 1.
 
 ## 4 Special adaptation factors for thermal fuels and electricity operated production processes
 
@@ -2994,7 +3047,7 @@ Annex 10
 
 # Motor fuels for which CO<sub>2</sub>emissions must be compensated
 
-| Customs tariff number<sup>[^345]</sup> | Description | Emission factor t CO<sub>2</sub> per 1000 kg | Emission factor t CO<sub>2</sub>per TJ | Emission factor t CO<sub>2</sub> per m<sup>3</sup> |
+| Customs tariff number<sup>[^347]</sup> | Description | Emission factor t CO<sub>2</sub> per 1000 kg | Emission factor t CO<sub>2</sub>per TJ | Emission factor t CO<sub>2</sub> per m<sup>3</sup> |
 |---|---|---|---|---|
 | 2710.1211 | Petroleum spirit and fractions thereof, and mineral oil content in mixtures of this number, not including aviation fuel | 3.15 | 73.80 at a calorific value (Hu) of 42.6 MJ/kg | 2.32 with a density* of 737 kg/m<sup>3</sup> |
 | ex 2710.1211 | Aviation fuel | 3.17 | 72.50 at a calorific value (Hu) of 43.7 MJ/kg | 2. 27 with a density* of 715 kg/m<sup>3</sup> |
@@ -3024,7 +3077,7 @@ The CO<sub>2</sub> levy amounts to CHF 120 per tonne of CO<sub>2</sub>
 
 The following tax rates apply to the following fuels:
 
-| Customs tariff number[^346] | Description | Levy<br>in CHF |
+| Customs tariff number[^348] | Description | Levy<br>in CHF |
 |---|---|---|
 |  |  | per 1000 kg |
 | [tab]2701. | Coal; briquettes, ovoids and similar solid fuels manufactured from coal: |  |
@@ -3227,7 +3280,7 @@ Annex 12
 ## 5 Geodata
 
 - 5.1 The applicant shall make the respective geodata available free of charge to swisstopo and to the canton where the prospecting and development is taking place in accordance with the technical specifications of swisstopo no later than six months after the data was collected.
-- 5.2 swisstopo may use and process these geodata in accordance with the objectives of the Geoinformation Act of 5 October 2007[^347] and the Geological Survey Ordinance of 21 May 2008[^348]; the cantons with prospecting and development sites may do so in accordance with their respective regulations.
+- 5.2 swisstopo may use and process these geodata in accordance with the objectives of the Geoinformation Act of 5 October 2007[^349] and the Geological Survey Ordinance of 21 May 2008[^350]; the cantons with prospecting and development sites may do so in accordance with their respective regulations.
 - 5.3 It shall make the primary and the processed primary geodata available to the public within 24 months after completion of prospecting and within 12 months after completion of development.
 
 Annex 13
@@ -3245,7 +3298,7 @@ Annex 13
   - a. flights performed exclusively for the transport on official mission of a reigning monarch and his/her immediate family, heads of state, heads of government and government ministers, where this is substantiated by an appropriate status indicator in the flight plan;
   - b. military, customs and police flights;
   - c. flights relating to search and rescue, fire-fighting flights, humanitarian flights and emergency medical service flights;
-  - d. flights performed exclusively under visual flight rules as defined in Annex 2 of the Convention of 7 December 1944[^349] on International Civil Aviation;
+  - d. flights performed exclusively under visual flight rules as defined in Annex 2 of the Convention of 7 December 1944[^351] on International Civil Aviation;
   - e. flights terminating at the aerodrome from which the aircraft has taken off and during which no planned intermediate landing has been made;
   - f. training flights performed exclusively in order to acquire or maintain a licence, or a rating in the case of cockpit flight crew, where this is substantiated by an appropriate remark in the flight plan provided that the flights are not for the transport of passengers and/or cargo or for the positioning or ferrying of aircraft;
   - g. flights performed exclusively for the purpose of scientific research;
@@ -3279,7 +3332,7 @@ For installation operators participating in the ETS, the FOEN is the competent a
 
 ## 2 Aircraft operators
 
-2.1 For aircraft operators obliged to participate in the ETS, the state competent for their administration is determined in accordance with the Ordinance (EC) No 748/2009[^350].
+2.1 For aircraft operators obliged to participate in the ETS, the state competent for their administration is determined in accordance with the Ordinance (EC) No 748/2009[^352].
 
 2.2 Decisive for the administration of aircraft operators is:
 
@@ -3373,7 +3426,7 @@ Annex 16
 - Kerosene (jet A-1 or jet A): 3.15
 - Jet B: 3.10
 - Aviation gasoline (AvGas): 3.10
-- 3.3 The emission factor of biomass fuels is zero provided the biomass used meets the sustainability criteria in accordance with Article 17 of the Directive 2009/28/EC<sup>[^351]</sup>.
+- 3.3 The emission factor of biomass fuels is zero provided the biomass used meets the sustainability criteria in accordance with Article 17 of the Directive 2009/28/EC<sup>[^353]</sup>.
 - [tab]
 
 Annex 17
@@ -3409,7 +3462,7 @@ Annex 17
 - h. in the event of data gaps, a description of the reasons for the data gaps, the method used to estimate the substitute data and the emissions calculated on the basis of it;
 - i. for each aerodrome pair, the ICAO aerodrome designation and the number of flights for which the data have to be recorded and the respective annual emissions.
 
-2.2 Small emitters under Article 54 paragraph 1 of Regulation (EU) No 601/2012[^352] may estimate their fuel consumption using an instrument for small emitters in accordance with Article 54 paragraph 2 of Regulation (EU) No 601/2012.
+2.2 Small emitters under Article 54 paragraph 1 of Regulation (EU) No 601/2012[^354] may estimate their fuel consumption using an instrument for small emitters in accordance with Article 54 paragraph 2 of Regulation (EU) No 601/2012.
 
 - [tab]
 
@@ -3446,8 +3499,8 @@ The verification of monitoring reports shall be carried out as follows:
 
 - 4.1
   The verifier must be accredited for the mandated verification activity in accordance with:
-  - a. the Accreditation and Designation Ordinance of 17 June 1996;<sup>[^353]</sup> or
-  - b. Ordinance (EC) No 765/2008<sup>[^354]</sup> and Implementing Regulation (EU) 2018/2067<sup>[^355]</sup>.
+  - a. the Accreditation and Designation Ordinance of 17 June 1996;<sup>[^355]</sup> or
+  - b. Ordinance (EC) No 765/2008<sup>[^356]</sup> and Implementing Regulation (EU) 2018/2067<sup>[^357]</sup>.
 - 4.2 The verifier must be independent of the aircraft operator and perform its duties professionally and objectively.
 - 4.3 The verifier must be able to demonstrate that it possesses the required competence to verify CO<sub>2</sub> emission data in the civil aviation sector and is familiar with the way in which all information for the monitoring report is produced, in particular with respect to the acquisition, calculation and transmission of data.
 - 4.4 The verifier must be familiar with all the relevant provisions and applicable legal and administrative regulations.
@@ -3543,7 +3596,7 @@ The verification of monitoring reports shall be carried out as follows:
 [^89]: Amended by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
 [^90]: SR 725.13
 [^91]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
-[^92]: Term in accordance with No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335). This amendment has been made throughout the text.
+[^92]: Term in accordance with No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335). This amendment has been made throughout the text. The correction of 4 May 2022 concerns the French text only (AS 2022 150).
 [^93]: Amended by No I of the O of 8 Oct. 2014, in force since 1 Dec. 2014 (AS 2014 3293).
 [^94]: Amended by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
 [^95]: Amended by No I of the O of 13 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4335).
@@ -3788,22 +3841,24 @@ The verification of monitoring reports shall be carried out as follows:
 [^334]: Inserted by No I of the O of 1 Nov. 2017, in force since 1 Dec. 2017 (AS 2017 6753).
 [^335]: Inserted by No I of the O of 25 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6081).
 [^336]: Inserted by No I of the O of 24 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 859).
-[^337]: SR 0.814.011
-[^338]: SR 641.61
-[^339]: SR 730.01
-[^340]: SR 730.03
-[^341]: SR 941.210
-[^342]: SR 814.600
-[^343]: Commission Delegated Decision (EU) 2019/708 of 15 February 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council concerning the determination of sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030, Amended by OJ L 120 of 8.5.2019, p. 20.
+[^337]: Inserted by No I of the O of 4 May 2022, in force since 1 Jan. 2022, Art. 146m since 1 June 2022 (AS 2022 311).
+[^338]: SR 0.814.01
+[^339]: SR 0.814.011
+[^340]: SR 641.61
+[^341]: SR 730.01
+[^342]: SR 730.03
+[^343]: SR 941.210
 [^344]: SR 814.600
-[^345]: SR 632.10 Annex
-[^346]: SR 632.10 Annex
-[^347]: SR 510.62
-[^348]: SR 510.624
-[^349]: SR 0.748.0
-[^350]: See footnote to Art. 135 let. f.
-[^351]: Directive 2009/28/EC of the European Parliament and of the Council of 23 April 2009 on the promotion of the use of energy from renewable sources and amending and subsequently repealing Directives 2001/77/EC and 2003/30/EC, OJ L 140 of 5.6.2009, p. 16; last amended by Directive (EU) 2015/1513, OJ L 239 of 15.9.2015, p. 1.
-[^352]: See footnote on Art. 52 para. 5.
-[^353]: SR 946.512
-[^354]: Ordinance (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Ordinance (EEC) No 339/93 of the Council, OJ L 218 of 13.8.2008, p. 30.
-[^355]: Commission Implementing Ordinance (EU) 2018/2067 of 19 December 2018 on the verification of data and on the accreditation of verifiers pursuant to Directive 2003/87/EC of the European Parliament and of the Council, OJ L 334 of 31.12.2018, p. 94.
+[^345]: Commission Delegated Decision (EU) 2019/708 of 15 February 2019 supplementing Directive 2003/87/EC of the European Parliament and of the Council concerning the determination of sectors and subsectors deemed at risk of carbon leakage for the period 2021 to 2030, Amended by OJ L 120 of 8.5.2019, p. 20.
+[^346]: SR 814.600
+[^347]: SR 632.10 Annex
+[^348]: SR 632.10 Annex
+[^349]: SR 510.62
+[^350]: SR 510.624
+[^351]: SR 0.748.0
+[^352]: See footnote to Art. 135 let. f.
+[^353]: Directive 2009/28/EC of the European Parliament and of the Council of 23 April 2009 on the promotion of the use of energy from renewable sources and amending and subsequently repealing Directives 2001/77/EC and 2003/30/EC, OJ L 140 of 5.6.2009, p. 16; last amended by Directive (EU) 2015/1513, OJ L 239 of 15.9.2015, p. 1.
+[^354]: See footnote on Art. 52 para. 5.
+[^355]: SR 946.512
+[^356]: Ordinance (EC) No 765/2008 of the European Parliament and of the Council of 9 July 2008 setting out the requirements for accreditation and market surveillance relating to the marketing of products and repealing Ordinance (EEC) No 339/93 of the Council, OJ L 218 of 13.8.2008, p. 30.
+[^357]: Commission Implementing Ordinance (EU) 2018/2067 of 19 December 2018 on the verification of data and on the accreditation of verifiers pursuant to Directive 2003/87/EC of the European Parliament and of the Council, OJ L 334 of 31.12.2018, p. 94.
