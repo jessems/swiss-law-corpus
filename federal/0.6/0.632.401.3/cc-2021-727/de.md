@@ -4,8 +4,8 @@ sr: "0.632.401.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/727"
 title: "Beschluss Nr. 2/2021 des Gemischten Ausschusses EU-Schweiz vom 12. August 2021 zur Änderung des Abkommens zwischen der Europäischen Wirtschaftsgemeinschaft und der Schweizerischen Eidgenossenschaft durch die Ersetzung des Protokolls Nr. 3 über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen"
 lang: "de"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/727/20210901/de/xml/fedlex-data-admin-ch-eli-cc-2021-727-20210901-de-xml-1.xml"
+version: "2022-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/727/20220304/de/xml/fedlex-data-admin-ch-eli-cc-2021-727-20220304-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,15 @@ Beschluss Nr. 2/2021 <br>des Gemischten Ausschusses EU-Schweiz <br>vom 12. Augus
 
 zur Änderung des Abkommens zwischen der Europäischen Wirtschaftsgemeinschaft und der Schweizerischen Eidgenossenschaft durch die Ersetzung des Protokolls Nr. 3 über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen
 
-Angenommen am 12. August 2021 <br>In Kraft getreten am 31. August 2021 mit Wirkung ab 1. September 2021
+Angenommen am 12. August 2021 <br>In Kraft getreten am 12. August 2021 mit Wirkung ab 1. September 2021[^1]
 
-(Stand am 1. September 2021)
+(Stand am 4. März 2022)
 
 Originaltext
 
 Der Gemischte Ausschuss EU-Schweiz,
 
-gestützt auf das Abkommen zwischen der Europäischen Wirtschaftsgemeinschaft und der Schweizerischen Eidgenossenschaft vom 22. Juli 1972[^1], insbesondere auf Artikel 3 seines Protokolls Nr. 3 über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen[^2],
+gestützt auf das Abkommen zwischen der Europäischen Wirtschaftsgemeinschaft und der Schweizerischen Eidgenossenschaft vom 22. Juli 1972[^2], insbesondere auf Artikel 3 seines Protokolls Nr. 3 über die Bestimmung des Begriffs «Erzeugnisse mit Ursprung in» oder «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der Verwaltungen[^3],
 
 in Erwägung nachstehender Gründe:
 
@@ -33,7 +33,7 @@ in Erwägung nachstehender Gründe:
 
 (2) Nach Artikel 3 des Protokolls Nr. 3 kann der mit Artikel 29 des Abkommens eingesetzte Gemischte Ausschuss beschliessen, die Bestimmungen des Protokolls Nr. 3 zu ändern.
 
-(3) Das Regionale Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln[^3] (im Folgenden «Übereinkommen») zielt darauf ab, die in den zwischen den Vertragsparteien des Übereinkommens abgeschlossenen bilateralen Freihandelsabkommen eingerichteten bilateralen Systeme von Ursprungsregeln unbeschadet der in diesen bilateralen Abkommen festgelegten Grundsätze in einen multilateralen Rahmen umzuwandeln.
+(3) Das Regionale Übereinkommen über Pan-Europa-Mittelmeer-Präferenzursprungsregeln[^4] (im Folgenden «Übereinkommen») zielt darauf ab, die in den zwischen den Vertragsparteien des Übereinkommens abgeschlossenen bilateralen Freihandelsabkommen eingerichteten bilateralen Systeme von Ursprungsregeln unbeschadet der in diesen bilateralen Abkommen festgelegten Grundsätze in einen multilateralen Rahmen umzuwandeln.
 
 (4) Die Union und die Schweiz haben das Übereinkommen am 15. Juni 2011 unterzeichnet.
 
@@ -66,7 +66,7 @@ Anhang
 
 ###### Art.1 Geltende Ursprungsregeln
 
-<sup>(1)</sup> Für die Zwecke des Abkommens sind Anlage I und die einschlägigen Bestimmungen der Anlage II zum Regionalen Übereinkommen über Pan-Europa-Mittelmeer- Präferenzursprungsregeln[^4](im Folgenden «Übereinkommen») in ihrer neuesten und im Amtsblatt der Europäischen Union veröffentlichten Fassung anwendbar.
+<sup>(1)</sup> Für die Zwecke des Abkommens sind Anlage I und die einschlägigen Bestimmungen der Anlage II zum Regionalen Übereinkommen über Pan-Europa-Mittelmeer- Präferenzursprungsregeln[^5](im Folgenden «Übereinkommen») in ihrer neuesten und im Amtsblatt der Europäischen Union veröffentlichten Fassung anwendbar.
 
 <sup>(2)</sup> Alle Bezugnahmen auf das «jeweilige Abkommen» in Anlage I und in den einschlägigen Bestimmungen der Anlage II zum Übereinkommen sind als Bezugnahmen auf das Abkommen zu verstehen.
 
@@ -96,10 +96,11 @@ Der Gemischte Ausschuss kann beschliessen, die Bestimmungen dieses Protokolls zu
 
 Anlage A
 
-# Alternativ geltende Ursprungsregeln[^5]
+# Alternativ geltende Ursprungsregeln[^6]
 
-[^1]: SR 0.632.401
-[^2]: SR 0.632.401.3
-[^3]: SR 0.946.31
+[^1]: Berichtigung vom 4. März 2022 (AS 2022 149).
+[^2]: SR 0.632.401
+[^3]: SR 0.632.401.3
 [^4]: SR 0.946.31
-[^5]: Anlage A zum Anhang des Beschlusses Nr. 2/2021 in englischer Originalsprache kann eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Eine deutsche Übersetzung der alternativen Ursprungsregeln ist in BBl 2021 346 veröffentlicht.
+[^5]: SR 0.946.31
+[^6]: Anlage A zum Anhang des Beschlusses Nr. 2/2021 in englischer Originalsprache kann eingesehen werden auf der Internetseite der EFTA unter folgender Adresse: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Eine deutsche Übersetzung der alternativen Ursprungsregeln ist in BBl 2021 346 veröffentlicht.
