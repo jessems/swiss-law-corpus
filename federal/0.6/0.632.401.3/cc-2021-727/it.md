@@ -4,8 +4,8 @@ sr: "0.632.401.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/727"
 title: "Decisione n. 2/2021 del Comitato misto UE-Svizzera del 12 agosto 2021 che modifica l’Accordo tra la Confederazione Svizzera e la Comunità economica europea, sostituendo il suo protocollo n. 3 relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa"
 lang: "it"
-version: "2021-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/727/20210901/it/xml/fedlex-data-admin-ch-eli-cc-2021-727-20210901-it-xml-1.xml"
+version: "2022-03-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/727/20220304/it/xml/fedlex-data-admin-ch-eli-cc-2021-727-20220304-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,15 @@ RU **2021** 727
 
 Decisione n. 2/2021<br>del Comitato misto UE-Svizzera del 12 agosto 2021<br>che modifica l’Accordo tra la Confederazione Svizzera e la Comunità economica europea, sostituendo il suo protocollo n. 3 relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa
 
-Adottata il 12 agosto 2021<br>Entrata in vigore il 31 agosto 2021 con effetto dal 1° settembre 2021
+Adottata il 12 agosto 2021<br>Entrata in vigore il 12 agosto 2021 con effetto dal 1° settembre 2021[^1]
 
-(Stato 1° settembre 2021)
+(Stato 4 marzo 2022)
 
 Testo originale
 
 Il Comitato misto UE-Svizzera,
 
-visto l’Accordo tra la Confederazione Svizzera e la Comunità economica europea, del 22 luglio 1972[^1], in particolare l’articolo 3 del suo protocollo n. 3, relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa[^2],
+visto l’Accordo tra la Confederazione Svizzera e la Comunità economica europea, del 22 luglio 1972[^2], in particolare l’articolo 3 del suo protocollo n. 3, relativo alla definizione della nozione di «prodotti originari» e ai metodi di cooperazione amministrativa[^3],
 
 considerando quanto segue:
 
@@ -31,7 +31,7 @@ considerando quanto segue:
 
 (2) L’articolo 3 del protocollo n. 3 prevede che il Comitato misto istituito dall’articolo 29 dell’Accordo possa decidere di modificare le disposizioni del protocollo n. 3.
 
-(3) La Convenzione regionale sulle norme di origine preferenziali paneuromediterranee[^3] («Convenzione») mira a trasporre i sistemi bilaterali vigenti sulle norme di origine stabilite in accordi bilaterali di libero scambio conclusi tra le parti contraenti della Convenzione in un quadro multilaterale, fatti salvi i principi stabiliti in tali accordi bilaterali.
+(3) La Convenzione regionale sulle norme di origine preferenziali paneuromediterranee[^4] («Convenzione») mira a trasporre i sistemi bilaterali vigenti sulle norme di origine stabilite in accordi bilaterali di libero scambio conclusi tra le parti contraenti della Convenzione in un quadro multilaterale, fatti salvi i principi stabiliti in tali accordi bilaterali.
 
 (4) L’Unione e la Svizzera hanno firmato la Convenzione il 15 giugno 2011.
 
@@ -64,7 +64,7 @@ Allegato
 
 ###### Art. 1 Norme di origine applicabili
 
-<sup>1.</sup> Ai fini dell’applicazione dell’Accordo, si applicano l’appendice I e le disposizioni pertinenti dell’appendice II della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee[^4] («Convenzione»), da ultimo modificata e pubblicata nella Gazzetta ufficiale dell’Unione europea.
+<sup>1.</sup> Ai fini dell’applicazione dell’Accordo, si applicano l’appendice I e le disposizioni pertinenti dell’appendice II della Convenzione regionale sulle norme di origine preferenziali paneuromediterranee[^5] («Convenzione»), da ultimo modificata e pubblicata nella Gazzetta ufficiale dell’Unione europea.
 
 <sup>2.</sup> Tutti i riferimenti all’«accordo pertinente» nell’appendice I e nelle pertinenti disposizioni dell’appendice II della Convenzione s’intendono come riferimenti all’Accordo.
 
@@ -94,10 +94,11 @@ Il Comitato misto può decidere di modificare le disposizioni del presente proto
 
 Appendice A
 
-# Norme di origine alternative applicabili[^5]
+# Norme di origine alternative applicabili[^6]
 
-[^1]: RS 0.632.401
-[^2]: RS 0.632.401.3
-[^3]: RS 0.946.31
+[^1]: Correzione del 4 mar. 2022 (RU 2022 149).
+[^2]: RS 0.632.401
+[^3]: RS 0.632.401.3
 [^4]: RS 0.946.31
-[^5]: La versione originale inglese dell’appendice A del allegato della Decisione n. 2/2021 può essere consultata sul sito Internet della Segreteria dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Una traduzione italiana delle norme alternative di origine è pubblicata nel FF 2021 346.
+[^5]: RS 0.946.31
+[^6]: La versione originale inglese dell’appendice A del allegato della Decisione n. 2/2021 può essere consultata sul sito Internet della Segreteria dell’AELS: www.efta.int > Legal Texts > EFTA Convention > Annexes and Protocols. Una traduzione italiana delle norme alternative di origine è pubblicata nel FF 2021 346.
