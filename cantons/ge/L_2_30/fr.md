@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 2 30"
 title: "Loi sur l’énergie"
 lang: "fr"
-version: "2020-07-04"
-source: "https://www.lexfind.ch/tolv/201775/fr"
+version: "2022-03-05"
+source: "https://www.lexfind.ch/tolv/220732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31615"
 format: "pdf"
 ---
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
 
-Texte en vigueur
-Dernières modifications au 4 juillet 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 5 mars 2022
 
 Loi sur l’énergie
 (LEn)
@@ -70,13 +71,12 @@ de biomasse.
 Energies de réseau
 2 Par énergies de réseau, on entend l’énergie amenée à l’usager par les réseaux de transport de gaz,
 d’électricité ou d'énergie thermique des Services industriels ou d'un autre gestionnaire de réseau.
-Energie finale
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
-3 Par énergie finale, on entend l'énergie destinée à la consommation finale
+Energie finale
+3 Par énergie finale, on entend l'énergie destinée à la consommation finale après transformation, telle que
 
-après transformation, telle que
 l'essence à la pompe, les énergies de réseau, le mazout et les pellets de bois.
 Exergie
 4 On entend par exergie la quantité maximale de travail, c'est-à-dire d'énergie fournie par l'action d'une force,
@@ -134,7 +134,7 @@ c) développer des infrastructures et des équipements efficaces pour la product
 l'énergie;
 d) utiliser le potentiel énergétique local renouvelable et les rejets thermiques.
 Installation de climatisation
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
 13 On entend par installation de climatisation une installation utilisée pour évacuer des charges thermiques
@@ -158,7 +158,7 @@ Art. 6A(7) Procédure d’autorisation énergétique
 1 L’article 3 de la loi sur les constructions et les installations diverses, du 14 avril 1988, s’applique par analogie
 à la procédure en vue d’une décision prévue par la présente loi.
 2 Lorsqu'une autorisation énergétique est liée à une demande d'autorisation de construire, l'article 3A de la loi
-sur les constructions et les installations diverses, du 14 avril 1988, s'applique.(12)
+sur les constructions et les installations diverses, du 14 avril 1988, s'applique. (12)
 
 Chapitre II
 
@@ -180,7 +180,7 @@ Art. 9(8)
 Protection des informations
 Les personnes dont l’autorité compétente s’assure la collaboration doivent observer le secret sur les
 renseignements dont elles acquièrent la connaissance en fournissant cette collaboration dans la mesure où la
-loi sur l’information du public, l’accès aux documents et la protection des données personnelles (11), du 5 octobre
+loi sur l’information du public, l’accès aux documents et la protection des données personnelles(11), du 5 octobre
 2001, s’oppose à leur communication.
 Art. 10(4)
 
@@ -200,7 +200,7 @@ Conseil qui se prononce sous forme de résolution dans un délai de 6 mois.
 Adaptation
 4 Au moins une fois par législature, la conception générale en matière d’énergie fait l’objet d’un examen et est
 au besoin adaptée.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
 5 A cet effet, le Conseil d’Etat présente au Grand Conseil un rapport qui comprend notamment :
@@ -263,11 +263,13 @@ les économies d'énergie, du 20 novembre 1998.
 6 Les propriétaires de bâtiments ou d'installations visés à l'alinéa 3 ainsi que les grands consommateurs visés
 à l'alinéa 4 sont dispensés de réaliser les mesures prévues s'ils justifient être dans l'incapacité d'établir un plan
 de leur financement. Cette dispense fait l'objet d'une réévaluation périodique.
-7 L'alinéa 4 ne s'applique pas aux grands consommateurs qui s'engagent, de façon individuelle ou au sein d'un
-groupe, à atteindre un objectif d'évolution spécifique de leur consommation agréé par l’autorité compétente.
-silgeneve, 4
+
+Source SILGENEVE PUBLIC, 4
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
+7 L'alinéa 4 ne s'applique pas aux grands consommateurs qui s'engagent, de façon individuelle ou au sein d'un
+
+groupe, à atteindre un objectif d'évolution spécifique de leur consommation agréé par l’autorité compétente.
 Cette dernière peut les dispenser du strict respect de certaines exigences prévues par la présente loi et le
 règlement, dont la liste figure dans ledit règlement.
 8 Les grands consommateurs concluent des contrats à la performance pour l'entretien des installations
@@ -323,15 +325,13 @@ b) un montant correspondant à la contribution énergétique du locataire, qui n
 par pièce, par mois.
 13 Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse
 mentionnée ci-dessus n'excédera pas la baisse prévisible des charges énergétiques du locataire, à laquelle
-peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne
-pourra pas dépasser 10 francs par pièce, par mois.
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
-14 Le
-
-Conseil d’Etat détermine une fois l’an le prix moyen du kilojoule, par agent énergétique, utile à la
+peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne
+pourra pas dépasser 10 francs par pièce, par mois.
+14 Le Conseil d’Etat détermine une fois l’an le prix moyen du kilojoule, par agent énergétique, utile à la
 détermination du montant de la baisse prévisible des charges énergétiques dont la méthode de calcul est
 précisée par voie réglementaire.
 Art. 15A(10) Bonus conjoncturel à l'énergie
@@ -385,11 +385,12 @@ bâtiments d'habitation, le renouvellement ou la modification d'une installation
 production d'eau chaude sanitaire respectent les prescriptions spécifiques à ce type d'installation fixées par le
 règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi. Le règlement peut prévoir des
 exceptions ou des délais de mise en conformité.
-8 Le propriétaire d'une telle installation remet à l'autorité compétente avant le début des travaux une déclaration
-attestant sa conformité auxdites prescriptions.
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
+8 Le propriétaire d'une telle installation remet à l'autorité compétente avant le début des travaux une déclaration
+
+attestant sa conformité auxdites prescriptions.
 Art. 15C(10) Indice de dépense d'énergie et certificats énergétiques
 Chaleur
 1 Le calcul annuel de l'indice de dépense de chaleur est obligatoire pour tous les bâtiments chauffés.
@@ -446,13 +447,13 @@ a) l'installation présente un haut degré d'efficacité énergétique, et
 b) la majeure partie des rejets de chaleur est valorisée.
 4 Le règlement peut prévoir des cas de dispense d'autorisation pour les installations alimentées en combustibles
 d'origine renouvelable.
-5 L'alinéa 1 n'est pas applicable aux installations de secours et aux installations non raccordées au réseau dont
-la durée de fonctionnement ou d'essais est inférieure à 50 heures par an.
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
-6 Lorsque l'alinéa 1 n'est pas applicable, le propriétaire de l'installation remet à l'autorité compétente avant le
+5 L'alinéa 1 n'est pas applicable aux installations de secours et aux installations non raccordées au réseau dont
 
+la durée de fonctionnement ou d'essais est inférieure à 50 heures par an.
+6 Lorsque l'alinéa 1 n'est pas applicable, le propriétaire de l'installation remet à l'autorité compétente avant le
 début des travaux une déclaration attestant sa conformité aux prescriptions fixées par le règlement dans les
 domaines régis par l'article 14, alinéa 1, de la présente loi.
 Art. 16(10) Bâtiments et installations des collectivités publiques et des établissements et fondations de
@@ -467,7 +468,7 @@ réglementaire pour les bâtiments à propos desquels ces exigences sont disprop
 2 La rénovation des bâtiments des entités mentionnées à l’alinéa 1 respecte le standard de haute performance
 énergétique, tel que fixé dans le règlement. Les matériaux de construction utilisés respectent les prescriptions
 édictées par la Confédération suisse. Des dérogations peuvent être accordées par voie réglementaire pour les
-bâtiments à propos desquels ces exigences sont disproportionnées.(14)
+bâtiments à propos desquels ces exigences sont disproportionnées. (14)
 3 Les constructions nouvelles et les rénovations de bâtiments desdites entités font l'objet d'un concept
 énergétique et respectent les prescriptions fixées par la présente loi et le règlement pour les bâtiments
 d'importance. Le calcul de la rentabilité intègre le coût externe de l'énergie. (14)
@@ -489,6 +490,33 @@ f) des travaux d'assainissement des installations de chauffage les plus polluant
 g) un remplacement selon échéancier des véhicules lourds et de toutes les machines sans filtre à particules. (14)
 7 Le présent article est applicable aux constructions bénéficiant de lois de subventionnement votées par le
 Grand Conseil.(14)
+Art. 16A(15) Enseignes lumineuses extérieures
+1 L’utilisation d’enseignes lumineuses extérieures est limitée durant la nuit dans le but de diminuer la
+consommation électrique globale du canton.
+2 On entend par enseignes lumineuses extérieures les objets ou panneaux en toiture ou sur des façades qui
+comportent une inscription à laquelle participe une source lumineuse.
+3 Les enseignes lumineuses extérieures sont éteintes entre 1 heure et 6 heures du matin si l’activité du bâtiment
+a cessé.
+4 Lorsque les activités du bâtiment se poursuivent au-delà de 1 heure du matin, l’enseigne est éteinte au plus
+tard une heure après l’arrêt de l’activité.
+5 Le Conseil d’Etat peut prévoir des exceptions, notamment pour les établissements médicaux d’urgence, les
+services du feu et les lieux éminemment touristiques. Elles sont listées dans le règlement.
+Art. 16B(15) Eclairage nocturne des bâtiments non résidentiels
+1 L’éclairage nocturne des bâtiments non résidentiels est limité dans le but de diminuer la consommation
+électrique globale du canton.
+2 On entend par éclairage nocturne des bâtiments non résidentiels, l’éclairage électrique visible de l’extérieur
+et utilisé la nuit par les bâtiments ne contenant pas de logements, tels que les bureaux, établissements publics,
+hôpitaux, entreprises ou dépôts.
+Source SILGENEVE PUBLIC, 8
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
+3 L’éclairage des bâtiments non résidentiels est éteint entre 1 heure et 6 heures du matin si l’activité du bâtiment
+
+a cessé.
+4 Lorsque les activités du bâtiment se poursuivent au-delà de 1 heure du matin, l’éclairage est éteint au plus
+tard une heure après l’arrêt de l’activité.
+5 Le Conseil d’Etat peut prévoir des exceptions, notamment pour les établissements médicaux d’urgence, les
+services du feu et les lieux éminemment touristiques. Elles sont listées dans le règlement.
 Art. 17
 Récupération et recyclage
 Le canton et les communes favorisent ou organisent la récupération et le recyclage des déchets en vue
@@ -507,12 +535,9 @@ renouvelables et indigènes.
 Art. 20
 Participation financière de l’Etat
 1 En collaboration avec les communes, le canton peut favoriser, par des subventions, des dégrèvements fiscaux
-ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie renouvelable. (10)
+ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie renouvelable.(10)
 2 La participation financière de l’Etat n’est accordée que si ces mesures ont été approuvées par les organes
 compétents selon des critères de qualité portant notamment sur les économies réalisables.
-silgeneve, 8
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 Art. 21(10) Installation productrice de chaleur
 1 Afin d'éviter le gaspillage d'énergie lors de la production de chaleur,
 
@@ -546,6 +571,9 @@ Art. 22
 
 Réseaux énergétiques et raccordement(10)
 
+Source SILGENEVE PUBLIC, 9
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 1 Le Conseil d’Etat peut prescrire, conformément au plan directeur des énergies de réseau et aux concepts
 
 énergétiques territoriaux issus de la coordination des planifications cantonales, la création d'un réseau de
@@ -575,9 +603,6 @@ Autorisation
 autorisation de l'autorité compétente.
 2 L'autorisation peut être accordée si les conditions suivantes sont réunies :
 a) le besoin de climatisation est démontré conformément à l'alinéa 3 ci-dessous;
-silgeneve, 9
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 b) une partie des rejets de chaleur est valorisée conformément à l'article 22C de la présente loi;
 c) l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable;
 d) l'installation respecte les prescriptions énergétiques définies par le règlement dans les domaines régis par
@@ -613,6 +638,9 @@ Art. 22D(7) Décompte individuel des frais de chauffage
 Principe
 Dans les bâtiments où il existe au moins 5 utilisateurs d’une installation de chauffage central, des dispositifs
 permettant de déterminer la consommation effective d’énergie pour le chauffage et sa répartition entre les
+Source SILGENEVE PUBLIC, 10
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 utilisateurs doivent être mis en place, afin de permettre l’établissement du décompte individuel des frais de
 chauffage.
 Art. 22E(7) Bâtiments neufs
@@ -641,12 +669,8 @@ Dérogations
 3 Des dérogations à l’alinéa 1 peuvent être consenties par l’autorité compétente lorsqu’il s’agit de bâtiments
 voués à une démolition prochaine ou lorsque l’installation des dispositifs prévus à l’alinéa 1 heurterait des
 objectifs de protection du patrimoine.
-silgeneve, 10
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 Application facultative
 4 L'alinéa 1 n'est pas applicable lorsqu'il en résulterait des coûts disproportionnés par rapport au résultat obtenu,
-
 notamment lorsque l'indice de dépense de chaleur pour le chauffage et l'eau chaude sanitaire des bâtiments
 concernés est inférieur à celui fixé par le règlement.(10) A cette fin, l'autorité compétente calcule, conformément
 à l'article 15C de la présente loi et au règlement, l'indice de dépense de chaleur pour tous les bâtiments visés
@@ -658,7 +682,7 @@ Assujettissement
 moyenne des indices de dépense de chaleur pour le chauffage et l'eau chaude sanitaire des deux dernières
 années est supérieure à celle fixée dans le règlement. Le propriétaire du bâtiment assujetti dispose d'un délai
 de 2 ans pour installer les dispositifs prévus à l'alinéa 1 et pour introduire le décompte individuel des frais de
-chauffage ou ramener l'indice de dépense de chaleur à une valeur inférieure à celle fixée par le règlement. (10)
+chauffage ou ramener l'indice de dépense de chaleur à une valeur inférieure à celle fixée par le règlement.(10)
 6 L’autorité compétente peut prolonger les délais prévus à l’alinéa 5 lorsque les circonstances le justifient.
 7 Le propriétaire fournit à l’autorité compétente les données nécessaires à la détermination de l’indice de
 dépense de chaleur dans les délais fixés par le règlement d’application.
@@ -675,6 +699,9 @@ Dans les bâtiments où il existe au moins 5 utilisateurs, des installations per
 consommation effective d’eau chaude sanitaire et sa répartition entre chaque utilisateur doivent être mises en
 place, afin de permettre l’établissement de décomptes individuels des frais d’eau chaude sanitaire.
 Art. 22I(7) Bâtiments neufs
+Source SILGENEVE PUBLIC, 11
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 Les bâtiments neufs doivent être équipés de compteurs individuels d’eau chaude permettant de déterminer la
 consommation effective de chaque utilisateur.
 Art. 22J(7) Bâtiments antérieurs à 1993
@@ -706,12 +733,7 @@ Sanctions administratives
 a) à la présente loi;
 b) aux règlements et arrêtés en vertu de la présente loi.
 2 Il est tenu compte, dans la fixation du montant de l’amende, du degré de gravité de l’infraction.
-
-silgeneve, 11
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 3 Le montant maximum de l’amende est de 20 000 francs lorsqu’une installation ou tout autre ouvrage a été
-
 entrepris sans autorisation, mais que les travaux sont conformes aux prescriptions légales.
 4 L’autorité compétente peut faire modifier les installations non conformes à la présente loi. La loi sur les
 constructions et les installations diverses est réservée.
@@ -745,8 +767,22 @@ RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
 L 2 30
+
 L sur l’énergie
+
+18.09.1986
+
+07.11.1987
+Source SILGENEVE PUBLIC, 12
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 Modifications :
 1. n.t. : 27 (concrétisation partielle de l’IN 5)
 2. n.t. : 4/2
@@ -774,16 +810,7 @@ a. : 6A/3, 6A/4, 22I/2
 13. n.t. : 1/2, 5, 14/2, 16/4, 19
 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2;
 n.t. : 16 (note), 16/1, 16/6 phr. 1
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-18.09.1986
-
-07.11.1987
+15. n. : 16A, 16B
 
 19.12.1986
 14.04.1988
@@ -820,8 +847,9 @@ vigueur
 04.02.2015
 21.03.2015
 04.07.2020
-silgeneve, 12
 
-rsGE L 2 30: Loi sur l’énergie (LEn)
+11.11.2021
 
-silgeneve, 13
+05.03.2022
+
+Source SILGENEVE PUBLIC, 13
