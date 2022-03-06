@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.001"
 title: "Directive complémentaire du procureur général sur les dénonciations au service de la justice en matière d’infractions aux règles relatives à l’épidémie de COVID-19"
 lang: "fr"
-version: "2021-12-20"
-source: "https://www.lexfind.ch/tolv/213432/fr"
+version: "2022-03-07"
+source: "https://www.lexfind.ch/tolv/214830/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33042"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ d’infractions aux règles relatives à l’épidémie de
 COVID-191)
 
 État au
-20 décembre 2021
+7 mars 2022
 
 Le procureur général de la République et Canton de Neuchâtel,
 vu l’article 5 de la loi d’introduction du code de procédure pénale suisse (LI-CPP)
@@ -86,140 +86,63 @@ COVID-19.01.
 
 Bases légales
 
-Exploitant d’installations et d’établissements Art. 10, 15 al. 2, 18,
-accessibles au public ou organisateur de 28 let. a OCovid-19
-manifestation n’ayant pas élaboré ou mis en
-œuvre un plan de protection au sens de l’annexe
-1 de l’ordonnance
+Tarif
+
+Bases légales
 
 Tarif
-150.00
 
+Bases légales
+
+Tarif
+
+Bases légales
+
+Tarif
+
+Bases légales
+
+Tarif
+
+Bases légales
+
+Tarif
+
+Bases légales
+
+Tarif
+
+Bases légales
+
+Tarif
+
+Abrogé
 COVID-19.02.
-Exploitant de restaurant, de bar ou de boîte de
-nuit n’intervenant pas lorsqu’un client ne
-respecte pas l’obligation de consommer assis
-ou de maintenir la distance requise
-
-Bases légales
-
-Tarif
-
-Art. 12, 28 let. a
-OCovid-19
-
-100.00
-
-Pour rappel, client ne respectant pas l’obligation
-de consommer assis
-
-AO 16006
-
-100.00
-
-Bases légales
-
-Tarif
-
-COVID-19.03.1
-
-Bases légales
-
-Tarif
-
-Exploitant de discothèque ou de salle de danse
-ne collectant pas les coordonnées des clients
-
-Art. 13, 28 let. a
-OCovid-19
-
-100.00
-
-COVID-19.04.
-
-Bases légales
-
-Tarif
-
-Exploitant ou organisateur omettant de détruire
-des données personnelles après le délai fixé
-
-Art. 11, 28 let. b
-OCovid-19
-
-100.00
-
-COVID-19.05.
-
-Bases légales
-
-Tarif
-
-Exploitant ou organisateur utilisant à d’autres fins
-des données personnelles
-
-Art. 11, 28 let. b
-OCovid-19
-
-500.00
-
-COVID-19.06.
-Exploitant d’un établissement public, d’une
-installation accessible au public ou organisateur
-d’une manifestation ne respectant pas les
-règles y relatives (exigence d’un certificat,
-respect de la capacité d’accueil et du nombre de
-personnes, danse et consommation interdites)
-
-Bases légales
-Tarif
-Art. 12, 13, 14,
-500.00
-15, 18, 28, let. a et
-c OCovid-19
-
+Abrogé
 COVID-19.03.
 Abrogé
-
-Pour rappel, organisation d’une manifestation
-privée
+COVID-19.03.1
+Abrogé
+COVID-19.04.
+Abrogé
+COVID-19.05.
+Abrogé
+COVID-19.06.
+Abrogé
 COVID-19.07.
-
-7)
-
-Art. 4i et 6 ACECovid-19
-AO 16007
-
-200.00
-
-Bases légales
-
-Tarif
-
-Teneur selon A du 13 septembre 2021 (FO 2021 N° 37) avec effet immédiat et A du 20
-décembre 2021 (FO 2021 N° 52) avec effet immédiat
-
-3
-
-322.001
-Violation des mesures de protection définies par
-le Département de la formation, de la digitalisation
-et des sports
+Abrogé
 COVID-19.08.
-
-Art. 2, 6 ACECovid-19
 
 Bases légales
 
 Violation des mesures visant à prévenir la Art. 35, 83/1 let.
 contamination :
-h LEp
+h LEp,
 a) se soustraire à une quarantaine
+7 OCovid-19
 b) se soustraire à une mesure d’isolement
 COVID-19.09.
 
-Dénonciation
-MP
 Tarif
 
 a)
@@ -233,53 +156,36 @@ Bases légales
 Tarif
 
 COVID-19.10.
-Organiser des activités sportives ou
-culturelles sans respecter les dispositions
-particulières
-(exigence d’un certificat,
-éventuelle limitation du nombre de
-participants, élaboration d’un plan de
-protection si les conditions sont remplies,
-collecte des données,et aération suffisante)
+Abrogé
 
 Bases légales
-art. 20, 28 let. a
-OCovid-19
 
 Tarif
-500.00
 
 COVID-19.11.
 
 Bases légales
 
+Abrogé
+
 Tarif
 
-art. 4f, 6 ACECovid-19
+Abrogé
 
-100.00
+7)
 
+Teneur selon A du 13 septembre 2021 (FO 2021 N° 37) avec effet immédiat, A du 20 décembre
+2021 (FO 2021 N° 52) avec effet immédiat et directive du 7 mars 2022 (FO 2022 N° 10) avec
+effet immédiat
+
+3
+
+322.001
 COVID-19.12.
+Abrogé
+
+4
 
 Bases légales
 
 Tarif
-
-Ne pas respecter l’obligation de présenter un
-certificat à l’entrée d’une institution de soins
-
-art. 4b, 6 ACECovid-19
-
-Abrogé
-
-Infraction à l’obligation de porter un masque
-facial dans les endroits désignés par le Conseil
-d’État
-
-Pour l’exploitant
-Pour le visiteur ou le prestataire externe
-
-4
-
-500.00
-100.00
