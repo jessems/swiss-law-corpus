@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2022-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220114/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220114-fr-xml-3.xml"
+version: "2022-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20220307/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20220307-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Syrie
 
-du 8 juin 2012 (État le 14 janvier 2022)
+du 8 juin 2012 (État le 7 mars 2022)
 
 Le Conseil fédéral suisse,
 
