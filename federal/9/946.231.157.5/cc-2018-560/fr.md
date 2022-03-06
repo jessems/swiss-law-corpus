@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20220101-fr-xml-2.xml"
+version: "2022-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20220307/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20220307-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Myanmar
 
-du 17 octobre 2018 (État le 1<sup>er</sup> janvier 2022)
+du 17 octobre 2018 (État le 7 mars 2022)
 
 Le Conseil fédéral suisse,
 

@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20220101-it-xml-2.xml"
+version: "2022-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20220307/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20220307-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 1° gennaio 2022)
+del 17 ottobre 2018 (Stato 7 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -274,6 +274,6 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^9]: RU 2006 2759; 2008 4549; 2012 2885
 [^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^11]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
-[^12]: È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera
+[^12]: È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
 [^13]: RS 514.511
 [^14]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
