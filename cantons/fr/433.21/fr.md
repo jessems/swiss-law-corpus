@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.21"
 title: "Studien- und Prüfungsreglement für die Grundausbildung an der Pädagogischen Hochschule Freiburg"
 lang: "fr"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.21/versions/5220/show_as_json"
+version: "2022-03-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.21/versions/7327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6677"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement d'études et d'examens de la formation initiale de la Haute Ecole pédagogique Fribourg
 
-du 28.11.2017 (version entrée en vigueur le 01.08.2017)
+du 28.11.2017 (version entrée en vigueur le 08.03.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -252,9 +252,9 @@ Arrête:
 
 ###### Art. 23 Deuxième échec
 
-<sup>1</sup> Si, au cours d'une année de formation, l'étudiant ou l'étudiante échoue pour la deuxième fois à deux évaluations certificatives en cours d'études ou plus, un échec définitif lui est signifié.
+<sup>1</sup> …
 
-<sup>2</sup> En cas de deuxième échec à une seule évaluation certificative en cours d'études, l'étudiant ou l'étudiante peut se présenter une troisième fois sans devoir répéter le cours qui y est lié. Une prolongation des études en résulte.
+<sup>2</sup> En cas de deuxième échec à une évaluation certificative en cours d'études, l'étudiant ou l'étudiante peut se présenter une troisième fois sans devoir répéter le cours qui y est lié. Une prolongation des études en résulte.
 
 <sup>3</sup> Toutefois, seules deux tentatives sont possibles pour la validation des stages (art. 17 al. 1 let. d). Sur la durée totale de la formation, seuls deux stages non consécutifs peuvent être répétés, sous peine d'échec définitif.
 
@@ -282,7 +282,7 @@ Arrête:
 
 <sup>2</sup> Il ou elle peut alors se présenter à la session prévue à cet effet.
 
-<sup>3</sup> En cas de premier échec à la tâche complexe didactique (art. 17 al. 2 let. b) ou à l'examen pratique (art. 17 al. 2 let. c), l'étudiant ou l'étudiante doit effectuer un nouveau stage.
+<sup>3</sup> En cas de premier échec à la tâche complexe didactique (art. 17 al. 2 let. b) ou à l'examen pratique (art. 17 al. 2 let. c), l'étudiant ou l'étudiante effectue la seconde tentative dans une classe du cycle I ou II.
 
 <sup>4</sup> Un second échec entraîne un échec définitif.
 
@@ -386,9 +386,15 @@ F: insuffisant (non acquis)
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 28.11.2017 | Acte | acte de base | 01.08.2017 | 2017_103 |
+| 08.03.2022 | Art. 23 al. 1 | abrogé | 08.03.2022 | 2022_027 |
+| 08.03.2022 | Art. 23 al. 2 | modifié | 08.03.2022 | 2022_027 |
+| 08.03.2022 | Art. 26 al. 3 | modifié | 08.03.2022 | 2022_027 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.11.2017 | 01.08.2017 | 2017_103 |
+| Art. 23 al. 1 | abrogé | 08.03.2022 | 08.03.2022 | 2022_027 |
+| Art. 23 al. 2 | modifié | 08.03.2022 | 08.03.2022 | 2022_027 |
+| Art. 26 al. 3 | modifié | 08.03.2022 | 08.03.2022 | 2022_027 |
