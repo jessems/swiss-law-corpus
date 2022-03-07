@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.21"
 title: "Studien- und Prüfungsreglement für die Grundausbildung an der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/32592/de"
+version: "2022-03-08"
+source: "https://www.lexfind.ch/tolv/220566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6677"
 format: "pdf"
 ---
@@ -12,15 +12,16 @@ format: "pdf"
 433.21
 Studien- und Prüfungsreglement für die Grundausbildung
 an der Pädagogischen Hochschule Freiburg
-vom 28.11.2017 (Fassung in Kraft getreten am 01.08.2017)
+vom 28.11.2017 (Fassung in Kraft getreten am 08.03.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 30. September 2011 über die Förderung
 der Hochschulen und die Koordination im schweizerischen Hochschulbereich;
-gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule Freiburg;
+gestützt auf das Gesetz vom 21. Mai 2015 über die Pädagogische Hochschule
+Freiburg;
 gestützt auf das Reglement der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni
-1999;
+Erziehungsdirektoren (EDK) über die Anerkennung von Hochschuldiplomen
+für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999;
 auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
@@ -31,27 +32,24 @@ Allgemeine Bestimmungen
 Art. 1
 Anwendungsbereich
 1
-Im Rahmen der Ausführungsbestimmungen zum Gesetz über die
-Pädagogische Hochschule Freiburg (PHFG) enthält dieses Reglement die
-Bestimmungen zur Grundausbildung künftiger Lehrpersonen auf der Primarstufe an der Pädagogischen Hochschule Freiburg (HEP-PH FR).
+Im Rahmen der Ausführungsbestimmungen zum Gesetz über die Pädagogische Hochschule Freiburg (PHFG) enthält dieses Reglement die Bestimmungen zur Grundausbildung künftiger Lehrpersonen auf der Primarstufe an der
+Pädagogischen Hochschule Freiburg (HEP-PH FR).
 Art. 2
 Allgemeine Studienziele (Art. 26 Abs. 1 PHFG)
 1
 Die Ausbildung führt zur Lehrbefähigung in allen Fachbereichen für sämtliche Klassen der Primarstufe (1H–8H).
 2
-Ziel der Ausbildung ist es, den Studierenden die erforderlichen Kompetenzen für die Bildung und Erziehung von Schülerinnen und Schülern der Pri marstufe zu vermitteln.
+Ziel der Ausbildung ist es, den Studierenden die erforderlichen Kompetenzen für die Bildung und Erziehung von Schülerinnen und Schülern der Primarstufe zu vermitteln.
 3
 Die Ausbildung verbindet Theorie und Praxis sowie Lehre und Forschung.
-
+4
+Die Ausbildung basiert auf beruflichen Kompetenzen, die vom Direktionsrat der HEP-PH FR festgelegt werden.
 1
 
 Pädagogische Hochschule, Studien und Prüfungen – R
 
 433.21
 
-4
-
-Die Ausbildung basiert auf beruflichen Kompetenzen, die vom Direktionsrat der HEP-PH FR festgelegt werden.
 Art. 3
 Besondere Studienziele
 1
@@ -88,27 +86,30 @@ Art. 6
 Endgültiges Nichtbestehen
 1
 Ein endgültiges Nichtbestehen führt zur Exmatrikulation von Amtes wegen.
-
-2
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
 Art. 7
 Studienplan
 1
 Der Studienplan wird von der Abteilungsleiterin oder vom Abteilungsleiter
-der Grundausbildung erarbeitet und dem Direktionsrat zur Genehmigung
-unterbreitet.
+der Grundausbildung erarbeitet und dem Direktionsrat zur Genehmigung unterbreitet.
 2
 Der Studienplan:
-a) legt für jeden Ausbildungsbereich die Pflichtveranstaltungen, die
-Wahlpflichtveranstaltungen und die Wahlveranstaltungen fest;
-b) bestimmt den Inhalt dieser Lehrveranstaltungen;
-c) regelt die Anzahl ECTS-Kreditpunkte («European Credit Transfer System») pro Ausbildungsbereich und Lehrveranstaltung;
-d) regelt die Ausbildungsinhalte, die in der Partnersprache besucht werden;
-e) benennt die Leistungsnachweise für jede Lehrveranstaltung.
+a) legt für jeden Ausbildungsbereich die Pflichtveranstaltungen, die Wahlpflichtveranstaltungen und die Wahlveranstaltungen fest;
+2
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+b)
+c)
+d)
+e)
+
+433.21
+
+bestimmt den Inhalt dieser Lehrveranstaltungen;
+regelt die Anzahl ECTS-Kreditpunkte («European Credit Transfer System») pro Ausbildungsbereich und Lehrveranstaltung;
+regelt die Ausbildungsinhalte, die in der Partnersprache besucht werden;
+benennt die Leistungsnachweise für jede Lehrveranstaltung.
+
 Art. 8
 Unterrichtssprache
 1
@@ -117,10 +118,12 @@ angeboten.
 2
 Es wird auch eine zweisprachige Ausbildung angeboten, die mit dem Prädikat «zweisprachig» abgeschlossen wird.
 3
-Auch die Studierenden der einsprachigen Ausbildung absolvieren einen
-Teil ihrer Ausbildung in der Partnersprache.
+Auch die Studierenden der einsprachigen Ausbildung absolvieren einen Teil
+ihrer Ausbildung in der Partnersprache.
 4
-Der Direktionsrat definiert die Bedingungen der zweisprachigen Ausbildung und der Ausbildung in der Partnersprache im Rahmen des Studien plans der Grundausbildung.
+Der Direktionsrat definiert die Bedingungen der zweisprachigen Ausbildung
+und der Ausbildung in der Partnersprache im Rahmen des Studienplans der
+Grundausbildung.
 3
 
 Aufbau des Studiums
@@ -135,18 +138,8 @@ c) Spezialwochen.
 2
 Als Ausbildungszeit gelten auch Arbeitsphasen, in denen alleine oder in
 Gruppen gearbeitet wird.
-
 3
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
-3
-
-Während der Ausbildungszeit wird jede Studentin und jeder Student von
-einer Mentorin oder einem Mentor begleitet. Der Direktionsrat erlässt die
-entsprechenden Weisungen.
+Während der Ausbildungszeit wird jede Studentin und jeder Student von einer Mentorin oder einem Mentor begleitet. Der Direktionsrat erlässt die entsprechenden Weisungen.
 Art. 10
 Studienumfang
 1
@@ -155,10 +148,17 @@ Die Ausbildung ist nach dem europäischen Kreditpunktesystem ECTS (European Cred
 Ein ECTS-Kreditpunkt entspricht einem Arbeitsaufwand von 25 bis 30
 Stunden.
 3
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 Die gesamte Ausbildung umfasst 180 ECTS-Kreditpunkte, aufgeteilt in
 60 ECTS-Kreditpunkte pro Studienjahr.
 4
 In besonderen Fällen, namentlich bei der zweisprachigen Ausbildung, können zusätzliche Studienleistungen verlangt werden.
+3
+
 Art. 11
 Ausbildungsbereiche
 1
@@ -183,13 +183,6 @@ Mit der Bachelorarbeit zeigen die Studierenden, dass sie eine berufsfeldbezogene
 vertiefen können.
 3
 Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
-
-4
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
 Art. 13
 Praktische Ausbildung (Art. 15 Abs. 3 PHFG)
 1
@@ -199,15 +192,21 @@ im Studienplan festgelegt und liegt zwischen 36 und 54 ECTS-Kreditpunkten.
 Zur praktischen Ausbildung gehören die eigentlichen Praktika, die entsprechende Vor- und Nachbereitungszeit, die integrativen Lehrveranstaltungen,
 Ateliertage und gewisse Spezialwochen.
 3
-Die Dauer der Praktika kann variieren, von einem Tag bis zu mehreren
-aufeinanderfolgenden Wochen.
+Die Dauer der Praktika kann variieren, von einem Tag bis zu mehreren aufeinanderfolgenden Wochen.
+
 4
-Die praktische Ausbildung beinhaltet mindestens ein Praktikum in der
-Partnersprache.
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
+Die praktische Ausbildung beinhaltet mindestens ein Praktikum in der Partnersprache.
 5
 Während des Praktikums werden die Studierenden von einer Praktikumslehrperson begleitet.
 6
 Der Direktionsrat erlässt die entsprechenden Weisungen.
+4
+
 Art. 14
 Vertiefung
 1
@@ -223,11 +222,10 @@ Art. 15
 Wechsel der Sprachabteilung
 1
 Ein Wechsel der Sprachabteilung im Verlauf der Ausbildung ist ab Ende
-des ersten Studienjahres möglich. Der Wechsel kann jedoch eine Verlänge rung des Studiums zur Folge haben.
+des ersten Studienjahres möglich. Der Wechsel kann jedoch eine Verlängerung des Studiums zur Folge haben.
 2
 Die Anforderungen der jeweiligen Sprachabteilung müssen erfüllt sein.
-Vorbehalten bleibt die hochschulinterne Mobilität innerhalb der HEP-PH
-FR.
+Vorbehalten bleibt die hochschulinterne Mobilität innerhalb der HEP-PH FR.
 3
 Der Direktionsrat erlässt die entsprechenden Weisungen.
 Art. 16
@@ -236,20 +234,18 @@ Anwesenheit und aktive Teilnahme
 Von den Studierenden wird die Anwesenheit und aktive Teilnahme an allen
 Lehrveranstaltungen erwartet.
 2
-Die Kontrolle der Anwesenheit und aktiven Teilnahme sowie eine allfällige Kompensation obliegt der zuständigen Lehrperson der jeweiligen Lehrveranstaltung.
+Die Kontrolle der Anwesenheit und aktiven Teilnahme sowie eine allfällige
+Kompensation obliegt der zuständigen Lehrperson der jeweiligen Lehrveranstaltung.
+3
+Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
+
 5
 
 Pädagogische Hochschule, Studien und Prüfungen – R
-3
 
 433.21
 
-Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
-
-4
-
-Zertifizierende Beurteilungen
-
+4 Zertifizierende Beurteilungen
 4.1
 
 Allgemeine Bestimmungen
@@ -271,69 +267,61 @@ c) Praktische Prüfung;
 d) Bachelorarbeit (Art. 12);
 e) Abschlusspraktikum.
 Art. 18
+
 Organisation
-1
-Die Organisation jeder zertifizierenden Beurteilung ist Sache der verantwortlichen Lehrperson. Sie wird der Abteilungsleiterin oder dem Abteilungsleiter der Grundausbildung zur Stellungnahme und dem Direktionsrat
-zur Genehmigung vorgelegt.
+
+Die Organisation jeder zertifizierenden Beurteilung ist Sache der verantwortlichen Lehrperson. Sie wird der Abteilungsleiterin oder dem Abteilungsleiter der Grundausbildung zur Stellungnahme und dem Direktionsrat zur Genehmigung vorgelegt.
 2
 Die Kenntnisse und Kompetenzen der Studierenden werden in der Regel in
 der Unterrichtssprache geprüft.
 3
-Die Studierenden der HEP-PH FR werden über die Organisation der zerti fizierenden Beurteilungen in Kenntnis gesetzt.
+Die Studierenden der HEP-PH FR werden über die Organisation der zertifizierenden Beurteilungen in Kenntnis gesetzt.
 4
 Die Termine der zertifizierenden Beurteilungen werden veröffentlicht.
-
-6
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
+1
 
 Art. 19
 Einschreibung, Absenzen und Gebühren
 1
 Die Einschreibung für die zertifizierenden Beurteilungen ist obligatorisch;
-ausgenommen davon sind interne Leistungsnachweise im Rahmen von
-Lehrveranstaltungen sowie von Praktika (Art. 17 Abs. 1 Bst. c und d).
-2
-Die Einschreibung für die abschliessende Prüfungssession ist nur zulässig,
-wenn die Studentin oder der Student alle im Studienplan vorgesehenen
-ECTS-Kreditpunkte der ersten fünf Semester erhalten und alle zertifizieren den Beurteilungen bestanden hat.
-3
-Die Studentin oder der Student, die oder der sich in der Verlängerung des
-Studiums befindet und eine Bachelorarbeit zu zweit erarbeitet hat, muss
-zum selben Abgabe- und Präsentationstermin wie die Partnerin oder der
-Partner eingeschrieben sein (Art. 12 und Art. 17 Abs. 2 Bst. d).
-4
-Studierende können ihre Prüfungseinschreibung innerhalb der veröffentlichten Fristen zurückziehen. Vorbehalten sind Fälle von höherer Gewalt
-(insbesondere Krankheit, Unfall, Todesfall einer oder eines Angehörigen).
-Eine entsprechende Bestätigung ist spätestens drei Tage nach der zertifizierenden Beurteilung vorzuweisen.
-5
-Zertifizierende Beurteilungen, für welche die Studierenden eingeschrieben
-sind, zu denen sie aber nicht erscheinen, werden als nicht bestanden bewer tet. Vorbehalten sind Fälle von höherer Gewalt (insbesondere Krankheit,
-Unfall, Todesfall einer oder eines Angehörigen). Eine entsprechende Bestätigung ist spätestens drei Tage nach der zertifizierenden Beurteilung vorzu weisen.
-6
-Der Staatsrat legt die Gebühren für die zertifizierenden Beurteilungen fest.
-Art. 20
-Validierung des Studienjahres und Ausbildungsunterbruch
-1
-Um in das folgende Ausbildungsjahr übertreten zu können, müssen die
-Studierenden alle jährlichen ECTS-Kreditpunkte erworben und alle im
-betreffenden Studienjahr vorgesehenen zertifizierenden Beurteilungen bestanden haben. Andernfalls wird die Dauer des Studiums verlängert.
-2
-Hat eine Studentin oder ein Student die ECTS-Kreditpunkte eines Prakti kums oder einer komplexen Aufgabe im Zusammenhang mit einem Praktikum nicht erworben, so kann sie oder er die Ausbildung trotzdem fortsetzen.
-Daraus kann eine Verlängerung des Studiums resultieren.
+ausgenommen davon sind interne Leistungsnachweise im Rahmen von Lehrveranstaltungen sowie von Praktika (Art. 17 Abs. 1 Bst. c und d).
 
-7
+6
 
 Pädagogische Hochschule, Studien und Prüfungen – R
 
-4.2
-
 433.21
 
-Zertifizierende Beurteilungen während des Studiums
+Die Einschreibung für die abschliessende Prüfungssession ist nur zulässig,
+wenn die Studentin oder der Student alle im Studienplan vorgesehenen
+ECTS-Kreditpunkte der ersten fünf Semester erhalten und alle zertifizierenden Beurteilungen bestanden hat.
+3
+Die Studentin oder der Student, die oder der sich in der Verlängerung des
+Studiums befindet und eine Bachelorarbeit zu zweit erarbeitet hat, muss zum
+selben Abgabe- und Präsentationstermin wie die Partnerin oder der Partner
+eingeschrieben sein (Art. 12 und Art. 17 Abs. 2 Bst. d).
+4
+Studierende können ihre Prüfungseinschreibung innerhalb der veröffentlichten Fristen zurückziehen. Vorbehalten sind Fälle von höherer Gewalt (insbesondere Krankheit, Unfall, Todesfall einer oder eines Angehörigen). Eine
+entsprechende Bestätigung ist spätestens drei Tage nach der zertifizierenden
+Beurteilung vorzuweisen.
+5
+Zertifizierende Beurteilungen, für welche die Studierenden eingeschrieben
+sind, zu denen sie aber nicht erscheinen, werden als nicht bestanden bewertet.
+Vorbehalten sind Fälle von höherer Gewalt (insbesondere Krankheit, Unfall,
+Todesfall einer oder eines Angehörigen). Eine entsprechende Bestätigung ist
+spätestens drei Tage nach der zertifizierenden Beurteilung vorzuweisen.
+6
+Der Staatsrat legt die Gebühren für die zertifizierenden Beurteilungen fest.
+2
 
+Art. 20
+Validierung des Studienjahres und Ausbildungsunterbruch
+1
+Um in das folgende Ausbildungsjahr übertreten zu können, müssen die Studierenden alle jährlichen ECTS-Kreditpunkte erworben und alle im betreffenden Studienjahr vorgesehenen zertifizierenden Beurteilungen bestanden haben. Andernfalls wird die Dauer des Studiums verlängert.
+2
+Hat eine Studentin oder ein Student die ECTS-Kreditpunkte eines Praktikums oder einer komplexen Aufgabe im Zusammenhang mit einem Praktikum nicht erworben, so kann sie oder er die Ausbildung trotzdem fortsetzen.
+Daraus kann eine Verlängerung des Studiums resultieren.
+4.2 Zertifizierende Beurteilungen während des Studiums
 Art. 21
 Ablauf
 1
@@ -341,14 +329,21 @@ Die zertifizierenden Beurteilungen werden in der Regel von Lehrpersonen
 durchgeführt. Eine Ausnahme bildet die Validierung der Praktika (Art. 17
 Abs. 1 Bst. d). Die Praktika werden von der zuständigen Praktikumslehrperson bewertet.
 2
-Beim ersten Durchgang einer mündlichen zertifizierenden Beurteilung
-kann sich das Lehrpersonal von einer Beisitzerin oder einem Beisitzer unterstützen lassen.
-3
+Beim ersten Durchgang einer mündlichen zertifizierenden Beurteilung kann
+sich das Lehrpersonal von einer Beisitzerin oder einem Beisitzer unterstützen
+lassen.
+7
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 Eine Beisitzerin oder ein Beisitzer beteiligt sich an den nachfolgenden
-Durchgängen. Ihre oder seine Funktion kann auch von einer Expertin oder
-einem Experten erfüllt werden.
+Durchgängen. Ihre oder seine Funktion kann auch von einer Expertin oder einem Experten erfüllt werden.
 4
 Der Direktionsrat erlässt die entsprechenden Weisungen.
+3
+
 Art. 22
 Erstes Nichtbestehen
 1
@@ -360,80 +355,68 @@ müssen.
 Art. 23
 Zweites Nichtbestehen
 1
-Bei einem zweiten Misserfolg in zwei oder mehr zertifizierenden Beurtei lungen im Laufe des Studiums wird der Studentin oder dem Studenten ein
-endgültiges Nichtbestehen mitgeteilt.
+…
 2
-Im Falle eines zweiten Misserfolgs in einer einzigen zertifizierenden Beur teilung im Laufe des Studiums kann die Studentin oder der Student diese
-ein drittes Mal ablegen, ohne die dazugehörige Lehrveranstaltung wiederholen zu müssen. Dies hat jedoch eine Verlängerung des Studiums zur Folge.
+Im Falle eines zweiten Misserfolgs in einer zertifizierenden Beurteilung im
+Laufe des Studiums kann die Studentin oder der Student diese ein drittes Mal
+ablegen, ohne die dazugehörige Lehrveranstaltung wiederholen zu müssen.
+Dies hat jedoch eine Verlängerung des Studiums zur Folge.
 3
 Für die Validierung der Praktika sind jedoch nur zwei Versuche möglich
 (Art. 17 Abs. 1 Bst. d). Während der gesamten Dauer der Ausbildung dürfen
 nur zwei nicht aufeinanderfolgende Praktika wiederholt werden. Ansonsten
 wird ein endgültiges Nichtbestehen mitgeteilt.
-
-8
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
 4
-
-Wer eine Überprüfung der Grundkenntnisse der Partnersprache zum zweiten Mal nicht besteht, muss die Ausbildung während zwei Semestern unter brechen und ein extern erworbenes, von der HEP-PH FR anerkanntes Zertifikat C1 (mündliches und schriftliches Verständnis sowie mündlicher und
+Wer eine Überprüfung der Grundkenntnisse der Partnersprache zum zweiten Mal nicht besteht, muss die Ausbildung während zwei Semestern unterbrechen und ein extern erworbenes, von der HEP-PH FR anerkanntes Zertifikat C1 (mündliches und schriftliches Verständnis sowie mündlicher und
 schriftlicher Ausdruck) vorweisen. Dies hat eine Verlängerung des Studiums
 zur Folge.
 Art. 24
 Drittes Nichtbestehen
 1
 Ein drittes Nichtbestehen hat ein endgültiges Nichtbestehen zur Folge.
-4.3
-
-Zertifizierende Abschlussbeurteilungen
-
+4.3 Zertifizierende Abschlussbeurteilungen
 Art. 25
 Ablauf
 1
-Die zertifizierenden Abschlussbeurteilungen werden in der Regel von
-Lehrpersonen durchgeführt. Eine Ausnahme bildet die Validierung der Praktika (Art. 17 Abs. 2 Bst. e). Die Praktika werden von der zuständigen Praktikumslehrperson bewertet.
-2
-Für die mündlichen zertifizierenden Abschlussbeurteilungen werden Expertinnen oder Experten beigezogen. Eine Beisitzerin oder ein Beisitzer
-kann ebenfalls anwesend sein. Die Expertin oder der Experte kann jedoch
-auch die Funktion der Beisitzerin oder des Beisitzers übernehmen.
+Die zertifizierenden Abschlussbeurteilungen werden in der Regel von Lehrpersonen durchgeführt. Eine Ausnahme bildet die Validierung der Praktika
+(Art. 17 Abs. 2 Bst. e). Die Praktika werden von der zuständigen Praktikumslehrperson bewertet.
+8
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
+Für die mündlichen zertifizierenden Abschlussbeurteilungen werden Expertinnen oder Experten beigezogen. Eine Beisitzerin oder ein Beisitzer kann
+ebenfalls anwesend sein. Die Expertin oder der Experte kann jedoch auch die
+Funktion der Beisitzerin oder des Beisitzers übernehmen.
 3
 Die HEP-PH FR kann externe Expertinnen und Experten beiziehen.
 4
 Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
+2
+
 Art. 26
 Nichtbestehen
 1
 Besteht eine Studentin oder ein Student eine oder mehrere zertifizierende
-Abschlussbeurteilungen beim ersten Mal nicht, so kann sie oder er diese
-wiederholen.
+Abschlussbeurteilungen beim ersten Mal nicht, so kann sie oder er diese wiederholen.
 2
 Die Studentin oder der Student kann zur dazu vorgesehenen Prüfungssession erscheinen.
 3
 Im Falle eines Misserfolgs in der komplexen Aufgabe Didaktik (Art. 17
-Abs. 2 Bst. b) oder in der praktischen Prüfung (Art. 17 Abs. 2 Bst. c) muss
-die Studentin oder der Student erneut ein Praktikum absolvieren.
+Abs. 2 Bst. b) oder in der praktischen Prüfung (Art. 17 Abs. 2 Bst. c) macht
+die Studentin oder der Student den zweiten Versuch in einer Klasse des 1.
+oder 2. Zyklus.
 4
 Ein zweiter Misserfolg hat ein endgültiges Nichtbestehen zur Folge.
-
-9
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-4.4
-
-433.21
-
-Ergebnis
-
+4.4 Ergebnis
 Art. 27
 Validierung
 1
 Die Abteilungsleiterin oder der Abteilungsleiter der Grundausbildung validiert die Ergebnisse der zertifizierenden Beurteilungen.
 2
-Sie oder er entscheidet über die Anerkennung von zertifizierenden Beurteilungen und Lehrveranstaltungen, die an einer anderen Hochschule absolviert wurden.
+Sie oder er entscheidet über die Anerkennung von zertifizierenden Beurteilungen und Lehrveranstaltungen, die an einer anderen Hochschule absolviert
+wurden.
 Art. 28
 Ergebnisse und Bewertungen
 1
@@ -446,10 +429,16 @@ B: sehr gut
 C: gut
 D: befriedigend
 E: genügend
+9
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 F: ungenügend (nicht erfüllt).
 3
-Eine zertifizierende Beurteilung, die an einer anderen Hochschule absolviert wurde, wird von der Abteilungsleiterin oder vom Abteilungsleiter der
-Grundausbildung mit dem Ergebnis «anerkannt» oder «nicht anerkannt» bewertet.
+Eine zertifizierende Beurteilung, die an einer anderen Hochschule absolviert
+wurde, wird von der Abteilungsleiterin oder vom Abteilungsleiter der Grundausbildung mit dem Ergebnis «anerkannt» oder «nicht anerkannt» bewertet.
 Art. 29
 Mitteilung der Ergebnisse
 1
@@ -457,25 +446,15 @@ Die Abteilungsleiterin oder der Abteilungsleiter der Grundausbildung teilt
 den Studierenden die Ergebnisse der zertifizierenden Beurteilungen mit.
 2
 Sie oder er teilt den Studierenden ihr Nichtbestehen in Form eines Entscheids mit.
-4.5
-
-Beurteilungsbericht
-
+4.5 Beurteilungsbericht
 Art. 30
 Einsicht in den Beurteilungsbericht
 1
 Bei einem Misserfolg in einer Prüfung (Art. 17 Abs. 1 Bst. a) oder einer
 Überprüfung der Grundkenntnisse (Art. 17 Abs. 1 Bst. e) kann die Studentin
-oder der Student im Beisein einer Aufsichtsperson Einsicht in die Unterlagen nehmen und sich Notizen machen.
-
-10
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
-433.21
-
+oder der Student im Beisein einer Aufsichtsperson Einsicht in die Unterlagen
+nehmen und sich Notizen machen.
 2
-
 Im Falle eines Misserfolgs bei einer komplexen Aufgabe (Art. 17 Abs. 1
 Bst. b und Abs. 2 Bst. a und b), bei der Bachelorarbeit (Art. 12 und Art. 17
 Abs. 2 Bst. d) oder bei einer Validierung der Praktika (Art. 17 Abs. 1 Bst. d
@@ -500,63 +479,61 @@ fünfzig Jahren im Archiv der HEP-PH FR aufbewahrt werden. Nach Ablauf
 der fünfzigjährigen Frist werden die Angaben zur Identität und zum Ausbildungsgang im Staatsarchiv Freiburg aufbewahrt.
 4
 Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
-5
 
-Erlangung der Diplome
+10
 
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
+5 Erlangung der Diplome
 Art. 32
 Voraussetzungen für die Erlangung der Diplome
 1
 Um den Bachelorabschluss und die Lehrbefähigung für die Primarstufe
-(Art. 26 Abs. 1 PHFG) zu erlangen, müssen die Studierenden die 180 erfor derlichen ECTS-Kreditpunkte erworben und die zertifizierenden Abschlussprüfungen bestanden haben.
+(Art. 26 Abs. 1 PHFG) zu erlangen, müssen die Studierenden die 180 erforderlichen ECTS-Kreditpunkte erworben und die zertifizierenden Abschlussprüfungen bestanden haben.
 Art. 33
 Prädikat «zweisprachig»
 1
 Um das Prädikat «zweisprachig» zu erhalten, müssen die Studierenden folgende zusätzliche Anforderungen erfüllen:
-a) Sie müssen einen Teil der Ausbildung im Umfang von 60 bis 90
-ECTS-Kreditpunkten in der Partnersprache absolviert haben (Lehrveranstaltungen, Praktika, zertifizierende Beurteilungen).
+a) Sie müssen einen Teil der Ausbildung im Umfang von 60 bis 90 ECTSKreditpunkten in der Partnersprache absolviert haben (Lehrveranstaltungen, Praktika, zertifizierende Beurteilungen).
 b) Sie müssen die im Studienplan vorgesehenen zusätzlichen Lehrveranstaltungen absolviert haben.
 2
 Die Kommission der HEP-PH FR erlässt die entsprechenden Richtlinien.
-
-11
-
-Pädagogische Hochschule, Studien und Prüfungen – R
-
 6
-
-433.21
 
 Disziplinarmassnahmen
 
 Art. 34
 Betrug oder Betrugsversuch
 1
-Studierende, die bei einer zertifizierenden Beurteilung zum eigenen Nutzen oder zum Nutzen anderer namentlich unerlaubte Hilfsmittel verwenden,
-sich unerlaubterweise die Prüfungsfragen beschaffen, diese unerlaubt und
-mit Hilfe einer dritten Person beantworten oder von dieser abschreiben oder
-in irgendeiner Weise die Prüfungsrichtlinien verletzen, erhalten für diese
-Beurteilung die Bewertung F.
+Studierende, die bei einer zertifizierenden Beurteilung zum eigenen Nutzen
+oder zum Nutzen anderer namentlich unerlaubte Hilfsmittel verwenden, sich
+unerlaubterweise die Prüfungsfragen beschaffen, diese unerlaubt und mit Hilfe einer dritten Person beantworten oder von dieser abschreiben oder in irgendeiner Weise die Prüfungsrichtlinien verletzen, erhalten für diese Beurteilung die Bewertung F.
 2
 Studierende, die in einer schriftlichen Arbeit die Arbeiten und Kenntnisse
-einer anderen Person in ihrem eigenen Namen veröffentlichen oder als eige ne ausgeben oder eine ganz oder teilweise von einer dritten Person verfasste
+einer anderen Person in ihrem eigenen Namen veröffentlichen oder als eigene
+ausgeben oder eine ganz oder teilweise von einer dritten Person verfasste
 Arbeit einreichen, erhalten für diese schriftliche Arbeit die Bewertung F.
 3
-Der Direktionsrat kann schärfere Disziplinarmassnahmen verhängen, die
-bis hin zum Ausschluss aus der Grundausbildung der HEP-PH FR reichen.
-7
-
-Schlussbestimmungen
-
+Der Direktionsrat kann schärfere Disziplinarmassnahmen verhängen, die bis
+hin zum Ausschluss aus der Grundausbildung der HEP-PH FR reichen.
+7 Schlussbestimmungen
 Art. 35
 Aufhebung bisherigen Rechts
 1
 Das Studienreglement vom 28. August 2003 der Grundausbildung der
 Pädagogischen Hochschule Freiburg wird aufgehoben.
+11
+
+Pädagogische Hochschule, Studien und Prüfungen – R
+
+433.21
+
 Art. 36
 Übergangsbestimmung
 1
-Abweichend von Artikel 26 Abs. 4 werden Studierende, die bis zur Herbst session 2018 einen ersten Versuch für die zertifizierenden Abschlussbeurtei lungen unternehmen, zu drei Versuchen zugelassen, sofern sie nur bei einer
+Abweichend von Artikel 26 Abs. 4 werden Studierende, die bis zur Herbstsession 2018 einen ersten Versuch für die zertifizierenden Abschlussbeurteilungen unternehmen, zu drei Versuchen zugelassen, sofern sie nur bei einer
 der fünf zertifizierenden Abschlussbeurteilungen ausser dem Abschlusspraktikum einen Misserfolg verzeichnen. Dies hat eine Verlängerung des Studiums zur Folge.
 Art. 37
 Inkrafttreten
@@ -565,36 +542,69 @@ Dieses Reglement wird rückwirkend auf 1. August 2017 in Kraft gesetzt.
 
 12
 
-Pädagogische Hochschule, Studien und Prüfungen – R
-
 433.21
 
+Pädagogische Hochschule, Studien und Prüfungen – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 28.11.2017
+08.03.2022
+08.03.2022
+08.03.2022
 
 Berührtes Element
 Erlass
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 26 Abs. 3
 
 Änderungstyp
 Grunderlass
+aufgehoben
+geändert
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.08.2017
+08.03.2022
+08.03.2022
+08.03.2022
+
+Quelle (ASF seit 2002)
 2017_103
+2022_027
+2022_027
+2022_027
+
+Inkrafttreten
+01.08.2017
+08.03.2022
+08.03.2022
+08.03.2022
+
+Quelle (ASF seit 2002)
+2017_103
+2022_027
+2022_027
+2022_027
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 23 Abs. 1
+Art. 23 Abs. 2
+Art. 26 Abs. 3
 
 Änderungstyp
 Grunderlass
+aufgehoben
+geändert
+geändert
 
 Beschluss
 28.11.2017
+08.03.2022
+08.03.2022
+08.03.2022
 
 13
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.08.2017
-2017_103
