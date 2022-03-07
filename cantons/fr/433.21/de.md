@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "433.21"
 title: "Studien- und Prüfungsreglement für die Grundausbildung an der Pädagogischen Hochschule Freiburg"
 lang: "de"
-version: "2017-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.21/versions/5220/show_as_json"
+version: "2022-03-08"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/433.21/versions/7327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6677"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Studien- und Prüfungsreglement für die Grundausbildung an der Pädagogischen Hochschule Freiburg
 
-vom 28.11.2017 (Fassung in Kraft getreten am 01.08.2017)
+vom 28.11.2017 (Fassung in Kraft getreten am 08.03.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -252,9 +252,9 @@ beschliesst:
 
 ###### Art. 23 Zweites Nichtbestehen
 
-<sup>1</sup> Bei einem zweiten Misserfolg in zwei oder mehr zertifizierenden Beurteilungen im Laufe des Studiums wird der Studentin oder dem Studenten ein endgültiges Nichtbestehen mitgeteilt.
+<sup>1</sup> …
 
-<sup>2</sup> Im Falle eines zweiten Misserfolgs in einer einzigen zertifizierenden Beurteilung im Laufe des Studiums kann die Studentin oder der Student diese ein drittes Mal ablegen, ohne die dazugehörige Lehrveranstaltung wiederholen zu müssen. Dies hat jedoch eine Verlängerung des Studiums zur Folge.
+<sup>2</sup> Im Falle eines zweiten Misserfolgs in einer zertifizierenden Beurteilung im Laufe des Studiums kann die Studentin oder der Student diese ein drittes Mal ablegen, ohne die dazugehörige Lehrveranstaltung wiederholen zu müssen. Dies hat jedoch eine Verlängerung des Studiums zur Folge.
 
 <sup>3</sup> Für die Validierung der Praktika sind jedoch nur zwei Versuche möglich (Art. 17 Abs. 1 Bst. d). Während der gesamten Dauer der Ausbildung dürfen nur zwei nicht aufeinanderfolgende Praktika wiederholt werden. Ansonsten wird ein endgültiges Nichtbestehen mitgeteilt.
 
@@ -282,7 +282,7 @@ beschliesst:
 
 <sup>2</sup> Die Studentin oder der Student kann zur dazu vorgesehenen Prüfungssession erscheinen.
 
-<sup>3</sup> Im Falle eines Misserfolgs in der komplexen Aufgabe Didaktik (Art. 17 Abs. 2 Bst. b) oder in der praktischen Prüfung (Art. 17 Abs. 2 Bst. c) muss die Studentin oder der Student erneut ein Praktikum absolvieren.
+<sup>3</sup> Im Falle eines Misserfolgs in der komplexen Aufgabe Didaktik (Art. 17 Abs. 2 Bst. b) oder in der praktischen Prüfung (Art. 17 Abs. 2 Bst. c) macht die Studentin oder der Student den zweiten Versuch in einer Klasse des 1. oder 2. Zyklus.
 
 <sup>4</sup> Ein zweiter Misserfolg hat ein endgültiges Nichtbestehen zur Folge.
 
@@ -386,9 +386,15 @@ F: ungenügend (nicht erfüllt).
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.11.2017 | Erlass | Grunderlass | 01.08.2017 | 2017_103 |
+| 08.03.2022 | Art. 23 Abs. 1 | aufgehoben | 08.03.2022 | 2022_027 |
+| 08.03.2022 | Art. 23 Abs. 2 | geändert | 08.03.2022 | 2022_027 |
+| 08.03.2022 | Art. 26 Abs. 3 | geändert | 08.03.2022 | 2022_027 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.11.2017 | 01.08.2017 | 2017_103 |
+| Art. 23 Abs. 1 | aufgehoben | 08.03.2022 | 08.03.2022 | 2022_027 |
+| Art. 23 Abs. 2 | geändert | 08.03.2022 | 08.03.2022 | 2022_027 |
+| Art. 26 Abs. 3 | geändert | 08.03.2022 | 08.03.2022 | 2022_027 |
