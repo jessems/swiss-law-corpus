@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordonnance 1 du 10 mai 2000 relative à la loi sur le travail (OLT 1)"
 short: "OLT 1"
 lang: "fr"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20211101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20211101-fr-xml-1.xml"
+version: "2022-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220310/fr/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220310-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1<br>relative à la loi sur le travail
 
 (OLT 1)
 
-du 10 mai 2000 (Etat le 1<sup>er</sup> novembre 2021)
+du 10 mai 2000 (Etat le 10 mars 2022)
 
 <sup>Le Conseil fédéral suisse,</sup>
 

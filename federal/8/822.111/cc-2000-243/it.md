@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/243"
 title: "Ordinanza 1 del 10 maggio 2000 concernente la legge sul lavoro (OLL 1)"
 short: "OLL 1"
 lang: "it"
-version: "2021-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20211101/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20211101-it-xml-1.xml"
+version: "2022-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/243/20220310/it/xml/fedlex-data-admin-ch-eli-cc-2000-243-20220310-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>concernente la legge sul lavoro
 
 (OLL 1)
 
-del 10 maggio 2000 (Stato 1° novembre 2021) (Stato 1° novembre 2021)
+del 10 maggio 2000 (Stato 10 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -1081,6 +1081,8 @@ lavoro notturno per la produzione.
 ## 5. Fabbricazione della birra:
 
 lavoro notturno e domenicale per la masteria e per il processo di fermentazione.
+
+Lavoro notturno per il processo di cottura.
 
 ## 6. Fabbricazione di carta, di cartone e di cellulosa:
 
