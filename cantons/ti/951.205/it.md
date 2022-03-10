@@ -3,140 +3,213 @@ jurisdiction: "TI"
 number: "951.205"
 title: "Statuto dell’Ordine degli avvocati del Cantone Ticino"
 lang: "it"
-version: "2017-06-08"
-source: "https://www.lexfind.ch/tolv/102440/it"
+version: "2022-03-11"
+source: "https://www.lexfind.ch/tolv/214659/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19848"
 format: "pdf"
 ---
 
 951.205
-
 Statuto
-dell’Ordine degli avvocati del Cantone Ticino
-(dell’8 giugno 2017)
-
-I. NORME GENERALI
+dell’Ordine degli avvocati del Canton Ticino
+(del 17 maggio 2018)
+I Denominazione, scopo, sede
 Generalità
-1L’Ordine degli avvocati del Cantone Ticino è una corporazione di diritto pubblico, a
+1L'Ordine degli avvocati del Cantone Ticino è una corporazione di diritto pubblico, a
 Art. 1
-norma dell’art. 3 della Legge sull’avvocatura (LAvv).
+norma dell'art. 3 della legge sull'avvocatura del 13 febbraio 2012 (LAvv).
 2L’Ordine è riconosciuto dalla Federazione svizzera degli avvocati (FSA).
 Sede, recapito
-1L’Ordine ha sede a Lugano, presso il Tribunale d’appello.
+1L'Ordine ha sede a Lugano, presso il Tribunale d'appello.
 Art. 2
 2Il suo recapito è presso il segretariato permanente.
 Scopo
 Art. 3
-L’Ordine promuove la dignità e l’esercizio corretto della professione, tutela gli interessi
+L'Ordine promuove la dignità e l'esercizio corretto della professione, tutela gli interessi
 della corporazione e dei suoi membri, veglia all’osservanza della collegialità fra gli avvocati, presta
 concorso all’autorità per questioni generali e particolari dell’avvocatura e della giustizia.
 Compiti
-1L’Ordine viene coinvolto dallo Stato, in particolare, per discutere i problemi generali
+1L’Ordine viene coinvolto dallo Stato, in particolare per discutere i problemi generali
 Art. 4
 dell’avvocatura e dell’amministrazione della giustizia, per preparare atti legislativi nel settore
 dell’amministrazione della giustizia, per organizzare gli esami di avvocatura e la formazione degli
 avvocati e dei praticanti, per garantire l’intervento di un avvocato in caso di necessità, come
-nell’assistenza giudiziaria e nei picchetti penali e per l’emanazione di norme deontologiche che
+nell’assistenza giudiziaria e nei picchetti penali per l’emanazione di norme deontologiche che
 servano all’interpretazione delle regole professionali previste dalla legge federale.
 2L’Ordine è inoltre competente per proporre i nominativi degli avvocati nelle diverse commissioni
 per l’avvocatura, esaminatrice e di disciplina, previste dalla legge.
-3L’Ordine ha il compito di organizzare i corsi di formazione e di aggiornamento professionali
-previsti dalla legge.
-Membri, tassa annuale
-1Possono far parte dell’Ordine gli avvocati iscritti nel registro cantonale degli avvocati e
+II Adesione
+Membri attivi
 Art. 5
-all’albo pubblico degli avvocati degli Stati membri dell’UE o dell’AELS, anche se iscritti in un altro
+Possono far parte dell'Ordine gli avvocati iscritti nel registro cantonale degli avvocati e
+all'albo pubblico degli avvocati degli Stati membri dell'UE o dell'AELS, anche se iscritti in un altro
 registro cantonale, purché abbiano un indirizzo professionale nel Cantone.
-2I membri devono alla cassa una tassa annuale, il cui mancato pagamento comporta la
-sospensione di ogni prestazione legata all’Ordine e, in caso di recidiva, l’esclusione dall’Ordine.
-II. ORGANIZZAZIONE
-Organi
+Membri passivi
+1Possono essere eletti membri passivi gli avvocati che hanno cessato di esercitare la
 Art. 6
-Organi dell’Ordine sono:
-–
-l’assemblea,
-–
-il consiglio,
-–
-la commissione di revisione.
-III. ASSEMBLEA
-Competenze
-1L’assemblea è l’organo superiore dell’Ordine.
+professione di avvocato. Essi devono aver esercitato nel Cantone almeno per un anno.
+2La richiesta deve pervenire al Consiglio dell’Ordine il quale deciderà.
+3I membri passivi non hanno diritto di voto.
+4Essi pagano la metà della tassa annuale.
+Membri onorari
+1Il Consiglio dell’Ordine può proporre all’Assemblea la nomina di membro Onorario di
 Art. 7
-2Adotta lo statuto, propone le norme deontologiche, nomina gli organi statutari, il presidente e il
-vice presidente, fissa la tassa annuale, delibera sul rapporto morale, su quello finanziario e sulla
-gestione, dà scarico ai membri del consiglio.
-Convocazione
+quelle persone che si sono contraddistinte in modo particolare per la tutela degli interessi
+dell’Ordine.
+2Il membro Onorario non paga nessuna tassa ma ha il diritto di esercitare tutti i diritti derivanti dalla
+qualità di membro attivo.
+Iscrizione all’Ordine
+1La domanda di ammissione all’Ordine va presentata per iscritto al segretariato
+Art. 8
+dell’Ordine.
+2Essa comporta l’adesione senza riserva alcuna allo statuto dell’Ordine e l’impegno a rispettare le
+decisioni dell’Assemblea generale, del Consiglio dell’Ordine, oltre che l’obbligo di conformarsi a tutte
+le regole etiche, deontologiche e legali regolanti la professione.
+Tassa annuale
+1I membri attivi e passivi devono all’Ordine una tassa annuale proposta dal Consiglio
+Art. 9
+dell’Ordine e approvata dall’Assemblea generale.
 1
 
 951.205
-1L’assemblea è convocata in via ordinaria almeno una volta all’anno e in via
-Art. 8
-straordinaria quando il consiglio lo ritenga opportuno, oppure su richiesta di un quinto dei membri
-dell’Ordine.
-2È convocata dal consiglio, con l’indicazione delle trattande.
+2Qualora l’adesione intervenga dopo il 30 giugno per il primo anno la tassa è ridotta della metà.
 
-Deliberazioni
-Art. 9
-L’assemblea delibera validamente sugli oggetti all’ordine del giorno a maggioranza
-semplice, qualunque sia il numero dei presenti, salvo per le elezioni degli organi statutari per le
-quali fa stato, al primo scrutinio, la maggioranza assoluta dei presenti.
-IV. CONSIGLIO
-Composizione e organizzazione
-1Il consiglio è l’organo esecutivo dell’Ordine.
+Perdita della qualità di membro
 Art. 10
-2È composto di un presidente, di un vice presidente e di cinque membri.
-3Per il resto si organizza in modo autonomo.
-Carica
-1I membri del consiglio rimangono in carica due anni e sono al massimo rieleggibili per
+L’avvocato perde la qualità di membro:
+–
+se non paga la tassa annuale malgrado richiamo scritto;
+–
+se viene radiato dal registro cantonale degli avvocati;
+–
+se viene radiato dall’albo UE / AELS;
+–
+se viene escluso dall’Ordine;
+–
+in caso di morte.
+Motivi di esclusione
+1Sono motivi di esclusione:
 Art. 11
-due periodi di mandato.
-2Il presidente può essere nominato oltre questo limite, per un ulteriore periodo.
-3In caso di vacanza per dimissioni o altro il subentrante rimane in carica sino al termine del
-periodo corrente. Il subentrante è nominato dai membri del Consiglio rimasti in carica.
-Competenze
-1Il consiglio ha tutte le competenze non attribuite dalla legge o dal presente statuto ad
+–
+la violazione grave o ripetuta delle regole legali, statutarie deontologiche e/o etiche che
+regolano la professione d’avvocato;
+–
+qualsiasi agire che crei pregiudizio tangibile all’Ordine.
+2L’esclusione dei membri (attivi, passivi o onorari) viene pronunciata dal Consiglio dell’Ordine.
+Patrimonio sociale
+1Il patrimonio sociale dell’Ordine è costituito dalle tasse sociali, da eventuali
 Art. 12
-altri organi o autorità.
-2Il consiglio può escludere dall’Ordine, o richiamare, membri oggetto di violazioni a regole
-professionali o deontologiche incompatibili con gli scopi della corporazione.
-3La procedura è quella della LPamm. Le decisioni sono definitive.
-Convocazioni e deliberazioni
-1Il consiglio è convocato dal presidente e delibera a maggioranza semplice, purché
+sponsorizzazioni, cosi come da donazioni da parte di terzi.
+2Per gli impegni assunti dall’Ordine risponde unicamente il patrimonio sociale. È esclusa ogni e
+qualsiasi responsabilità personale dei membri.
+3Non esiste alcuna responsabilità personale dei membri per gli impegni finanziari contratti
+dall’Ordine.
+III Organizzazione
+Organi
 Art. 13
-siano presenti almeno quattro membri.
-2Può deliberare anche per corrispondenza o per teleconferenza, a condizione che nessun
-membro si opponga.
-Rappresentanza
+Organi dell'Ordine sono:
+–
+l'Assemblea generale;
+–
+il Consiglio dell’Ordine;
+–
+la Commissione di revisione.
+IV Assemblea generale
+Competenze
+1L'Assemblea è l'organo superiore dell'Ordine.
 Art. 14
-L’Ordine è rappresentato dalla firma collettiva a due del presidente, del vicepresidente
-o del segretario.
-Commissione di revisione
-1La commissione di revisione è composta di tre membri, esclusi i membri del consiglio.
+2Adotta lo statuto, propone le norme deontologiche, nomina gli organi statutari, il Presidente e il vice
+Presidente, fissa la tassa annuale, delibera sul rapporto morale, su quello finanziario e sulla
+gestione, dà scarico ai membri del Consiglio.
+Assemblea generale ordinaria
 Art. 15
-2Esamina e controlla la gestione annuale e propone all’assemblea la delibera sugli argomenti di
-sua competenza.
-V. NORME GENERALI E FINALI
-Indennità
-1Per ogni seduta i membri del consiglio e delle commissioni speciali percepiscono, oltre
+L'Assemblea generale ordinaria è convocata almeno una volta all'anno entro il 30 giugno.
+Assemblea generale straordinaria
 Art. 16
-al rimborso delle spese vive e di trasferta, un’indennità di presenza analoga all’indennità semplice
-corrisposta ai giudici supplenti del Tribunale d’appello.
-2Il consiglio fissa annualmente l’indennità forfettaria per i membri del Consiglio.
-Diritto suppletorio
+L'assemblea straordinaria è convocata quando il Consiglio dell’Ordine lo ritenga
+opportuno, oppure su richiesta di almeno un quinto dei membri dell’Ordine.
+Convocazione
 Art. 17
-Per quanto non previsto dai presenti statuti valgono le norme degli art. 60 e seg. CC.
-Disposizione finale
-
+Le convocazioni sono inviate a tutti i membri con l’Ordine del giorno e devono pervenire
+almeno 20 giorni prima dell’Assemblea.
+Deliberazioni
+Art. 18
+L'assemblea delibera validamente sugli oggetti all'Ordine del giorno a maggioranza
+semplice, qualunque sia il numero dei presenti, salvo per le elezioni degli organi statutari per le quali
+fa stato, al primo scrutinio, la maggioranza assoluta dei presenti.
+V Consiglio dell’Ordine
+Composizione e organizzazione
+1Il Consiglio dell’Ordine è l'organo esecutivo dell’Ordine.
+Art. 19
 2
 
 951.205
-Art. 18
-Il presente statuto, adottato dall’assemblea dell’8 giugno 2017 entra immediatamente in
-vigore1, abrogando quello del 21 maggio 2014.
-Pubblicato nel BU 2017, 214.
+2E’ composto da 7 avvocati membri di cui un Presidente, un vice Presidente, ed un tesoriere, eletti
+
+dall’Assemblea generale.
+3Per il resto si organizza in modo autonomo.
+
+Carica
+1I membri del Consiglio rimangono in carica due anni e sono al massimo rieleggibili per
+Art. 20
+due periodi di mandato.
+2Il Presidente può essere nominato oltre questo limite, per un ulteriore periodo.
+3In caso di vacanza per dimissioni o altro il subentrante rimane in carica sino al termine del periodo
+corrente. Il subentrante è nominato dai membri del Consiglio rimasti in carica.
+Competenze
+1Il Consiglio ha tutte le competenze non attribuite dalla legge o dal presente statuto ad
+Art. 21
+altri organi o autorità. Esso dirige amministra e rappresenta l’Ordine.
+2E competente per decidere le spese straordinarie fino a 20'000 franchi.
+3Il Consiglio può escludere dall'Ordine, o richiamare, membri oggetto di violazioni a regole
+professionali o deontologiche incompatibili con gli scopi della corporazione.
+4La procedura è quella della LPAmm. Le decisioni sono definitive.
+Convocazioni e deliberazioni
+1Il Consiglio è convocato dal Presidente e delibera a maggioranza semplice, purché
+Art. 22
+siano presenti almeno quattro membri.
+2Può deliberare anche per corrispondenza o per teleconferenza, a condizione che nessun membro
+si opponga.
+Tesoriere
+Art. 23
+Il tesoriere è membro del Consiglio ed ha quale compito la supervisione sulla situazione
+finanziaria dell’Ordine degli avvocati, convoca i revisori e tiene aggiornato il Consiglio sulla
+situazione finanziaria.
+Rappresentanza
+Art. 24
+L'Ordine è rappresentato dalla firma collettiva a due del Presidente, del vice Presidente
+o del tesoriere.
+Segretario generale
+Art. 25
+Il Consiglio dell’Ordine è coadiuvato da un segretario generale, che assiste il Presidente
+e i membri del Consiglio nell’organizzazione e nell’esecuzione dei loro compiti, e supervisiona il
+segretariato, secondo un mansionario redatto dal Consiglio dell’Ordine.
+Commissione di revisione
+1La Commissione di revisione è composta di tre membri, esclusi i membri del Consiglio.
+Art. 26
+2Esamina e controlla la gestione annuale e propone all'assemblea la delibera sugli argomenti di sua
+competenza.
+VI Norme generali e finali
+Indennità
+1Per ogni seduta i membri di Consiglio e delle Commissioni speciali percepiscono, oltre
+Art. 27
+al rimborso delle spese vive e di trasferta, un'indennità di presenza analoga all'indennità semplice
+corrisposta ai giudici supplenti del Tribunale d’appello.
+2Il Consiglio fissa annualmente l'indennità forfettaria per i membri del Consiglio.
+Diritto suppletorio
+Art. 28
+Per quanto non previsto dai presenti statuti valgono le norme degli art. 60 e seg. CC.
+Disposizione finale
+Art. 29
+Il presente statuto, adottato dall'assemblea del 17 maggio 2018 entra immediatamente
+in vigore1, abrogando quello dell’8 giugno 2017.
 
 1
 
-Entrata in vigore: 14 luglio 2017, BU 2017, 214.
+Entrata in vigore: 11 marzo 2022 - BU 2022, 62.
 3
+
+951.205
+Pubblicato nel BU 2022, 62.
+
+4
