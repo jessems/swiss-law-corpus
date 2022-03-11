@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2021-12-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2285/show_as_json"
+version: "2022-03-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 18. Mai 2020 (Stand 11. Dezember 2021)
+Vom 18. Mai 2020 (Stand 12. März 2022)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### § 4 Gesuchseingabe
 
-<sup>1</sup> Gesuche um Soforthilfe können bis zum 31. Dezember 2021 eingereicht werden. Sie sind elektronisch mittels Formular, das auf der Website des Amtes für Sport und Gesundheitsförderung aufgeschaltet ist, einzureichen. \*
+<sup>1</sup> Gesuche um Soforthilfe können bis zum 31. Dezember 2022 eingereicht werden. Sie sind elektronisch mittels Formular, das auf der Website des Amtes für Sport und Gesundheitsförderung aufgeschaltet ist, einzureichen. \*
 
 ###### § 5 Inhalt des Gesuchs
 
@@ -111,6 +111,7 @@ GS 2020/026
 | 01.04.2021 | 10.04.2021 | § 7 Abs. 1, b) | geändert | GS 2021/016 |
 | 01.04.2021 | 10.04.2021 | § 7 Abs. 1, c) | aufgehoben | GS 2021/016 |
 | 24.11.2021 | 11.12.2021 | § 6 Abs. 2 | geändert | GS 2021/067 |
+| 04.03.2022 | 12.03.2022 | § 4 Abs. 1 | geändert | GS 2022/015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -119,6 +120,7 @@ GS 2020/026
 | Erlass | 18.05.2020 | 19.05.2020 | Erstfassung | GS 2020/026 |
 | § 4 Abs. 1 | 01.02.2021 | 06.02.2021 | geändert | GS 2021/008 |
 | § 4 Abs. 1 | 01.04.2021 | 10.04.2021 | geändert | GS 2021/016 |
+| § 4 Abs. 1 | 04.03.2022 | 12.03.2022 | geändert | GS 2022/015 |
 | § 5 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 2 | 24.11.2021 | 11.12.2021 | geändert | GS 2021/067 |
