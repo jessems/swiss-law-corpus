@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordinanza dell’USAV del 15 ottobre 2021 che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall'Irlanda nel Nord"
 lang: "it"
-version: "2022-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220219/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220219-it-xml-1.xml"
+version: "2022-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220312/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220312-it-xml-1.xml"
 format: "akn"
 ---
 
 916.443.102.1
 
-Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea**[^1]**
+Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea dell’Unione europea e dall’Irlanda del Nord**[^1]**
 
-del 15 ottobre 2021 (Stato 19 febbraio 2022)
+del 15 ottobre 2021 (Stato 12 marzo 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -60,21 +60,21 @@ Allegato
 
 # Territori interessati e zone soggette a restrizioni
 
-## 1 Zone soggette a restrizioni negli Stati membri dell’UE interessati
+# Territori interessati e zone soggette a restrizioni
 
-Gli Stati membri dell’UE interessati nonché le zone soggette a restrizioni nellʼUE sono stabiliti nella decisione di esecuzione seguente:
+## 1 Zone soggette a restrizioni negli Stati membri dell’UE interessati e in Irlanda del Nord
+
+Gli Stati membri dell’UE interessati nonché le zone soggette a restrizioni nellʼUE e in Irlanda del Nord sono stabiliti nella decisione di esecuzione seguente:
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2022/198, GU L 31 del 14.2.2022, pag. 56. |
+| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20 aprile 2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2022/349, GU L 64 del 2.3.2022, pag. 60. |
 
-## 2 Stati membri dell’UE interessati
+## 2 Stati membri dell’UE interessati e Irlanda del Nord
 
-Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
+In Irlanda del Nord e nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
 
 Bulgaria
-
-Croazia
 
 Danimarca
 
@@ -98,7 +98,7 @@ Spagna
 
 Ungheria
 
-[^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 17 feb. 2022, in vigore dal 19 feb. 2022 (RU 2022 102).
+[^1]: Nuovo testo giusta il n. I dell’O dell’USAV del 10 mar. 2022, in vigore dal 12 mar. 2022 (RU 2022 169).
 [^2]: RS 916.40
 [^3]: RS 916.443.11
 [^4]: Regolamento delegato (UE) 2020/687 della Commissione, del 17 dicembre 2019, che integra il regolamento (UE) 2016/429 del Parlamento europeo e del Consiglio per quanto riguarda le norme relative alla prevenzione e al controllo di determinate malattie elencate, GU L 174 del 3.6.2020, pag. 64; modificato dal regolamento delegato (UE) 2021/1140, GU L 247 del 13.7.2021, pag. 50.
