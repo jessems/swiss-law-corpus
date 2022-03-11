@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/713"
 title: "Verordnung vom 14. November 2012 über die Ausstellung von Reisedokumenten für ausländische Personen (RDV)"
 short: "RDV"
 lang: "de"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20200401/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20200401-de-xml-1.xml"
+version: "2022-03-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/713/20220312/de/xml/fedlex-data-admin-ch-eli-cc-2012-713-20220312-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausstellung von Reisedokumenten <br>für ausländische 
 
 (RDV)
 
-vom 14. November 2012 (Stand am 1. April 2020)
+vom 14. November 2012 (Stand am 12. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -93,7 +93,7 @@ Einer ausländischen Person kann für den Vollzug der Weg- oder Ausweisung oder 
 
 ###### Art. 7[^21] Rückreisevisum
 
-<sup>1</sup> Schutzbedürftigen und vorläufig aufgenommenen Personen, die ein gültiges und von der Schweiz anerkanntes Reisedokument ihres Heimat- oder Herkunftsstaates besitzen, muss für Auslandreisen ein Rückreisevisum ausgestellt werden.
+<sup>1</sup> Schutzbedürftigen und vorläufig aufgenommenen Personen, die ein gültiges und von der Schweiz anerkanntes Reisedokument ihres Heimat- oder Herkunftsstaates besitzen, muss für Auslandreisen ein Rückreisevisum ausgestellt werden. Hiervon ausgenommen sind schutzbedürftige Personen nach Artikel 9 Absatz 8.[^22]
 
 <sup>2</sup> Das SEM stellt ein Rückreisevisum unter den Voraussetzungen nach Artikel 9 Absätze 1, 3<sup>bis</sup> und 4 aus.
 
@@ -101,7 +101,7 @@ Einer ausländischen Person kann für den Vollzug der Weg- oder Ausweisung oder 
 
 ###### Art. 8 Reiseerleichterungen für Schülerinnen und Schüler
 
-Schülerinnen und Schüler, die an einer Klassenfahrt im Schengenraum teilnehmen, benötigen weder ein Reisedokument noch ein Rückreisevisum, wenn sie sich in die Liste gemäss Anhang zum Beschluss 94/795/JI,[^22] die als Reisedokument gilt, eintragen.
+Schülerinnen und Schüler, die an einer Klassenfahrt im Schengenraum teilnehmen, benötigen weder ein Reisedokument noch ein Rückreisevisum, wenn sie sich in die Liste gemäss Anhang zum Beschluss 94/795/JI,[^23] die als Reisedokument gilt, eintragen.
 
 ###### Art. 9 Reisegründe
 
@@ -118,7 +118,7 @@ Asylsuchende und vorläufig aufgenommene Personen können vom SEM ein Reisedokum
 
 <sup>3</sup> Als Familienangehörige im Sinne von Absatz 1 Buchstabe a gelten Eltern, Grosseltern, Geschwister, Ehegatten, Kinder und Grosskinder der gesuchstellenden Person oder ihres Ehepartners. Den Ehegatten gleichgestellt sind die eingetragenen Partnerinnen und Partner sowie die in dauernder eheähnlicher Gemeinschaft zusammenlebenden Personen.
 
-<sup>3bis</sup> Asylsuchende oder vorläufig aufgenommene Pflegekinder können vom SEM zum Zweck von Reisen ins Ausland ein Reisedokument oder ein Rückreisevisum erhalten, wenn sie in Begleitung reisen. Das SEM entscheidet über die Dauer der Reise.[^23]
+<sup>3bis</sup> Asylsuchende oder vorläufig aufgenommene Pflegekinder können vom SEM zum Zweck von Reisen ins Ausland ein Reisedokument oder ein Rückreisevisum erhalten, wenn sie in Begleitung reisen. Das SEM entscheidet über die Dauer der Reise.[^24]
 
 <sup>4</sup>
 
@@ -133,7 +133,9 @@ Eine vorläufig aufgenommene Person kann ein Reisedokument oder ein Rückreisevi
 
 <sup>7</sup> Für schutzbedürftige Personen gelten die Absätze 1–6 sinngemäss.
 
-###### Art. 9a[^24] Reisebewilligung für Flüchtlinge (Art. 59c Abs. 2 AIG)
+<sup>8</sup> Schutzbedürftige Personen gemäss der Allgemeinverfügung des Bundesrates vom 11. März 2022[^25] zur Gewährung des vorübergehenden Schutzes im Zusammenhang mit der Situation in der Ukraine können ohne Reisebewilligung ins Ausland reisen und in die Schweiz zurückkehren.[^26]
+
+###### Art. 9a[^27] Reisebewilligung für Flüchtlinge (Art. 59c Abs. 2 AIG)
 
 <sup>1</sup> Das SEM kann Flüchtlingen die Reise in einen Staat, für den für die Flüchtlinge ein Reiseverbot nach Artikel 59*c* Absatz 1 zweiter Satz AIG besteht, bewilligen, wenn ein Familienangehöriger oder eine Familienangehörige schwer erkrankt ist, einen schweren Unfall erlitten hat oder gestorben ist.
 
@@ -172,9 +174,9 @@ Als schriftenlos im Sinne dieser Verordnung gilt eine ausländische Person, die 
 
 <sup>2</sup> Wer einen Reiseausweis für Flüchtlinge oder einen Pass für eine ausländische Person besitzt, ist während der Gültigkeitsdauer des Reisedokuments zur Rückkehr in die Schweiz berechtigt, sofern die vor Reiseantritt bestehende Aufenthaltsbewilligung bzw. vorläufige Aufnahme nicht zwischenzeitlich erloschen ist.
 
-<sup>3</sup> Der Reiseausweis für Flüchtlinge berechtigt nicht zur Reise in den Heimat- oder Herkunftsstaat sowie in Staaten, für die für die Flüchtlinge ein Reiseverbot ausgesprochen wurde.[^25]
+<sup>3</sup> Der Reiseausweis für Flüchtlinge berechtigt nicht zur Reise in den Heimat- oder Herkunftsstaat sowie in Staaten, für die für die Flüchtlinge ein Reiseverbot ausgesprochen wurde.[^28]
 
-<sup>4</sup> …[^26]
+<sup>4</sup> …[^29]
 
 ###### Art. 13 Gültigkeitsdauer
 
@@ -186,7 +188,7 @@ Die Reisedokumente sind gültig:
 - b. Pass für eine ausländische Person für Personen nach Artikel 4 Absätze 1 und 2 Buchstabe a: fünf Jahre;
 - c. Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 2 Buchstabe b: zehn Monate; dieser Pass verliert seine Gültigkeit nach Abschluss der erlaubten Reise nach Artikel 9;
 - d. Pass für eine ausländische Person für Personen nach Artikel 4 Absatz 2 Buchstabe c: dieser Pass verliert seine Gültigkeit nach erfolgter Einreise in den Zielstaat;
-- e. Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.[^27]
+- e. Reiseersatzdokument: für eine einmalige Aus-, Rück- oder Einreise.[^30]
 
 <sup>2</sup> Das Rückreisevisum wird für die Gültigkeitsdauer von höchstens zehn Monaten ausgestellt.
 
@@ -194,7 +196,7 @@ Die Reisedokumente sind gültig:
 
 <sup>4</sup> Die Gültigkeitsdauer eines Reisedokuments kann nicht verlängert werden.
 
-<sup>5</sup> …[^28]
+<sup>5</sup> …[^31]
 
 ###### Art. 14 Verfahren für die Ausstellung eines Reisedokuments
 
@@ -222,17 +224,17 @@ Die Reisedokumente sind gültig:
 
 <sup>3</sup> Artikel 14 Absätze 3 und 4 ist sinngemäss anwendbar.
 
-<sup>4</sup> Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die gesuchstellende Person darüber.[^29]
+<sup>4</sup> Das SEM entscheidet über die Erteilung eines Rückreisevisums und informiert die gesuchstellende Person darüber.[^32]
 
-<sup>5</sup> Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^30] erfassen zu lassen.[^31]
+<sup>5</sup> Nach Entrichtung der Gebühr muss die gesuchstellende Person bei der für ihren Wohnort zuständigen Behörde vorsprechen, um ihre Fotografie und Fingerabdrücke gemäss Artikel 6 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^33] erfassen zu lassen.[^34]
 
-<sup>6</sup> Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreisevisum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der gesuchstellenden Person zu.[^32]
+<sup>6</sup> Das SEM wird über die Erfassung der Daten unterrichtet und stellt das Rückreisevisum aus. Es stellt das mit dem Rückreisevisum versehene Reisedokument der gesuchstellenden Person zu.[^35]
 
-<sup>7</sup> Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung entstanden ist, entschädigt.[^33]
+<sup>7</sup> Der Kanton wird für den Aufwand, der ihm bei der biometrischen Erfassung entstanden ist, entschädigt.[^36]
 
-###### Art. 16 Erfassung von Fotografie und Fingerabdrücken für die Reisedokumente[^34]
+###### Art. 16 Erfassung von Fotografie und Fingerabdrücken für die Reisedokumente[^37]
 
-<sup>1</sup> Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine digitale Fotografie.[^35]
+<sup>1</sup> Die zuständige kantonale Behörde erstellt von der gesuchstellenden Person eine digitale Fotografie.[^38]
 
 <sup>2</sup> Sie erfasst zwei Fingerabdrücke der gesuchstellenden Person in Form des flachen Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen eines Zeigefingers, ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe wird ersatzweise der flache Abdruck des Mittelfingers, des Ringfingers oder des Daumens erfasst.
 
@@ -240,7 +242,7 @@ Die Reisedokumente sind gültig:
 
 <sup>4</sup> Können Fingerabdrücke aus medizinischen Gründen, die nur vorübergehender Art sind, nicht erfasst werden, wird ein Reisedokument ausgestellt, dessen Gültigkeitsdauer maximal zwölf Monate beträgt. Eine verkürzte Gültigkeitsdauer hat keinen Einfluss auf die Höhe der Gebühren.
 
-###### Art. 17[^36] Unbrauchbarmachung und Vernichtung von Reisedokumenten
+###### Art. 17[^39] Unbrauchbarmachung und Vernichtung von Reisedokumenten
 
 <sup>1</sup> Zurückgegebene Reisedokumente werden vom SEM unbrauchbar gemacht und anschliessend vernichtet.
 
@@ -260,7 +262,7 @@ Das SEM verweigert die Ausstellung eines Reisedokuments oder eines Rückreisevis
 - b. die Ausstellung eines Reisedokuments oder eines Rückreisevisums einer Verfügung widersprechen würde, die von einer schweizerischen Behörde gestützt auf Bundesrecht oder kantonales Recht ergangen ist;
 - c. die zuständige Behörde des Bundes oder des Kantons dies beantragt, weil die ausländische Person in der Schweiz wegen eines Verbrechens oder Vergehens strafrechtlich verfolgt wird;
 - d. die zuständige Behörde des Bundes oder des Kantons dies beantragt, weil die ausländische Person von einem schweizerischen Gericht rechtskräftig verurteilt worden und die Strafe oder Massnahme weder verjährt noch verbüsst ist;
-- d<sup>bis</sup>.[^37] die ausländische Person mit einer rechtskräftigen Landesverweisung belegt ist;
+- d<sup>bis</sup>.[^40] die ausländische Person mit einer rechtskräftigen Landesverweisung belegt ist;
 - e. die ausländische Person wegen eines Verbrechens oder Vergehens im automatisierten Polizeifahndungssystem (RIPOL) zur Verhaftung ausgeschrieben oder im Schengener Informationssystem (SIS) aufgeführt ist;
 - f. die dem bisherigen Aufenthaltsstatus der ausländischen Person zugrunde liegende vorläufige Aufnahme, Aufenthalts- oder Niederlassungsbewilligung nicht mehr gültig ist.
 
@@ -320,7 +322,7 @@ Findet Artikel 19 Absatz 2 Anwendung, so kann das SEM für die erfolgten notwend
 
 ###### Art. 25 Abklärungen im Ausland
 
-Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 2006[^38] über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
+Umfangreiche Abklärungen im Ausland werden vom SEM nach Aufwand in Rechnung gestellt. Es gelten die Ansätze der Verordnung vom 29. November 2006[^41] über die Gebühren der diplomatischen und konsularischen Vertretungen der Schweiz.
 
 ###### Art. 26 Inkasso
 
@@ -328,9 +330,9 @@ Mit Ausnahme der vom Kanton erhobenen Gebühr für die Entgegennahme des Gesuchs
 
 ###### Art. 27 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^39].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^42].
 
-###### Art. 28 Informationssysteme für Reisedokumente[^40]
+###### Art. 28 Informationssysteme für Reisedokumente[^43]
 
 Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 111 AIG sind im Anhang 1 geregelt.
 
@@ -346,7 +348,7 @@ Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 
 
 <sup>2</sup> Die Auskunft erfolgt schriftlich und ist kostenlos. Sie enthält sämtliche im ISR gespeicherten Daten über die Auskunft verlangende Person.
 
-<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^41] über den Datenschutz.
+<sup>3</sup> Für die Verweigerung, die Einschränkung oder das Aufschieben der Auskunft gilt Artikel 9 des Bundesgesetzes vom 19. Juni 1992[^44] über den Datenschutz.
 
 <sup>4</sup> Jede Person kann verlangen, dass unrichtige Daten über sie berichtigt werden.
 
@@ -354,7 +356,7 @@ Die Berechtigung zur Abfrage und zur Bearbeitung von Daten des ISR nach Artikel 
 
 ###### Art. 31 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 20. Januar 2010[^42] über die Ausstellung von Reisedokumenten für ausländische Personen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 20. Januar 2010[^45] über die Ausstellung von Reisedokumenten für ausländische Personen wird aufgehoben.
 
 <sup>2</sup> Die Änderung bisherigen Rechts wird in Anhang 4 geregelt.
 
@@ -455,7 +457,7 @@ Anhang 2
 
 |  | EUR |
 |---|---|
-| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^43]) | gebührenfrei |
+| 2.1 für Kinder unter 6 Jahren (Art. 13 der Gebührenverordnung AIG vom 24. Okt. 2007[^46]) | gebührenfrei |
 | 2.2 für Personen zwischen 6 und 12 Jahren | 40.– |
 | 2.3 für Personen ab 13 Jahren | 80.– |
 
@@ -468,7 +470,7 @@ Anhang 2
 |  | CHF |
 |---|---|
 | 4.1 Gebühr für die Entgegennahme des Gesuchs | 25.– |
-| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^44]) | 150.– |
+| 4.2 Gebühr für die Zustellung einer Ablehnungsverfügung (Art. 2 der Allgemeinen Gebührenverordnung vom 8. Sept. 2004[^47]) | 150.– |
 
 Anhang 3
 
@@ -489,8 +491,8 @@ Anhang 3
 | Personen ab 13 Jahren |  | EUR 80.– | CHF 25.– | – |
 | Rückreisevisa mit biometrischen Daten |  |  |  |  |
 | Kinder unter 6 Jahren |  | – | – | – |
-| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^45] | – | CHF 20.– |
-| Personen ab 13 Jahren |  | Restbetrag<sup>[^46]</sup> | CHF 25.– | CHF 20.– |
+| Personen zwischen 6 und 12 Jahren |  | Restbetrag[^48] | – | CHF 20.– |
+| Personen ab 13 Jahren |  | Restbetrag<sup>[^49]</sup> | CHF 25.– | CHF 20.– |
 
 Anhang 4
 
@@ -500,7 +502,7 @@ Anhang 4
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^47]
+…[^50]
 
 [^1]: SR 142.20
 [^2]: SR 142.31
@@ -523,29 +525,32 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^19]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
 [^20]: Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^21]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^22]: Beschluss 94/795/JI des Rates vom 30. Nov. 1994 über die vom Rat aufgrund von Artikel K.3 Abs. 2 Bst. b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in einem Mitgliedstaat, ABI. L 327 vom 19.12.1994, S. 1.
-[^23]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^24]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
-[^25]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
-[^26]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
-[^27]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^28]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
-[^29]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^30]: SR 142.512
-[^31]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^32]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^33]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^34]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
-[^35]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
-[^36]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
-[^37]: Eingefügt durch Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^38]: [AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom 7. Okt. 2015 (SR 191.11).
-[^39]: SR 172.041.1
-[^40]: Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^41]: SR 235.1
-[^42]: [AS 2010 621]
-[^43]: SR 142.209
-[^44]: SR 172.041.1
-[^45]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^46]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
-[^47]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
+[^22]: Fassung gemäss Ziff. I der V vom 11. März 2022, in Kraft seit 12. März 2022 (AS 2022 168).
+[^23]: Beschluss 94/795/JI des Rates vom 30. Nov. 1994 über die vom Rat aufgrund von Artikel K.3 Abs. 2 Bst. b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in einem Mitgliedstaat, ABI. L 327 vom 19.12.1994, S. 1.
+[^24]: Eingefügt durch Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
+[^25]: BBl 2022 586
+[^26]: Eingefügt durch Ziff. I der V vom 11. März 2022, in Kraft seit 12. März 2022 (AS 2022 168).
+[^27]: Eingefügt durch Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
+[^28]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
+[^29]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
+[^30]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
+[^31]: Aufgehoben durch Ziff. I der V vom 15. Aug. 2018, mit Wirkung seit 15. Sept. 2018 (AS 2018 3129).
+[^32]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^33]: SR 142.512
+[^34]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^35]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^36]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^37]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 20. Nov. 2015 (AS 2015 4237).
+[^38]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3129).
+[^39]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 955).
+[^40]: Eingefügt durch Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Lan-desverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^41]: [AS 2006 5321. AS 2015 3849 Art. 17]. Siehe heute: die Gebührenverordnung vom 7. Okt. 2015 (SR 191.11).
+[^42]: SR 172.041.1
+[^43]: Fassung gemäss Ziff. I 8 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^44]: SR 235.1
+[^45]: [AS 2010 621]
+[^46]: SR 142.209
+[^47]: SR 172.041.1
+[^48]: 40 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^49]: 80 Euro für das Visum abzüglich der 20 Franken für den Kanton.
+[^50]: Die Änderungen können unter AS 2012 6049 konsultiert werden.
