@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale (ORDOA)"
 short: "ORDOA"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2017-154-20191201-it-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2017-154-20220315-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente i limiti massimi per i residui di sostanze farm
 
 (ORDOA)**[^1]**
 
-del 16 dicembre 2016 (Stato 1° dicembre 2019) (Stato 1° dicembre 2019)
+del 16 dicembre 2016 (Stato 15 marzo 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -96,6 +96,10 @@ I residui delle sostanze attive che finora erano elencate nelle liste a e b dell
 
 I residui delle sostanze attive non conformi alla modifica del 23 ottobre 2019 non possono più essere presenti nelle derrate alimentari di origine animale dal 1° gennaio 2021.
 
+###### Art. 7b[^8] Disposizione transitoria della modifica del 14 febbraio 2022
+
+I residui delle sostanze attive non conformi alla modifica dell’allegato elenco 1 del 14 febbraio 2022 non possono più essere presenti nelle derrate alimentari di origine animale dal 14 marzo 2023.
+
 ###### Art. 8 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
@@ -110,7 +114,7 @@ Allegato
 
 | Sostanza farmacologicamente attiva | Residuo marcatore | Specie animale | Limite massimo di residuo | Tessuto campione | Altre norme | Classificazione terapeutica |
 |---|---|---|---|---|---|---|
-| 1-Metil-2-pirrolidone | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR[^8] non richiesto. | NESSUNA |
+| 1-Metil-2-pirrolidone | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR[^9] non richiesto. | NESSUNA |
 | 2-Amminoetanolo | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | 2-Metil-2-fenossipropanoato di sodio | NON PERTINENTE | Bovini |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | 2-Metil-2-fenossipropanoato di sodio | NON PERTINENTE | Caprini |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
@@ -318,6 +322,7 @@ Allegato
 | Bacitracina | Somma di bacitracina A, bacitracina B e bacitracina C | Conigli | 150 µg/kg | Fegato | NESSUNA | Agenti antinfettivi/Antibiotici |
 | Bacitracina | Somma di bacitracina A, bacitracina B e bacitracina C | Conigli | 150 µg/kg | Rene | NESSUNA | Agenti antinfettivi/Antibiotici |
 | Balsamum peruvianum | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Esclusivamente ad uso topico. | NESSUNA |
+| Bambermicina | NON PERTINENTE | Conigli |  | NON PERTINENTE | LMR non richiesto. Esclusivamente ad uso orale. | Agenti antinfettivi/Antibiotici |
 | Beclometasone dipropionato | NON PERTINENTE | Equidi |  | NON PERTINENTE | LMR non richiesto. Da utilizzare esclusivamente per inalazione. | NESSUNA |
 | Bellis perennis | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Da usare esclusivamente nei medicinali veterinari omeopatici preparati secondo la farmacopea omeopatica, a concentrazioni corrispondenti alla tintura madre e alle sue diluizioni. | NESSUNA |
 | Benzalconio cloruro | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Esclusivamente usato come eccipiente a concentrazioni non superiori allo 0,05 %. | NESSUNA |
@@ -353,6 +358,8 @@ Allegato
 | Bromuro, sale sodico | NON PERTINENTE | Tutti i mammiferi da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Esclusivamente ad uso topico. | NESSUNA |
 | Bronopol | NON PERTINENTE | Pesce |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Brotizolam | NON PERTINENTE | Bovini |  | NON PERTINENTE | LMR non richiesto. Unicamente ad uso terapeutico. | NESSUNA |
+| Bupivacaina | NON PERTINENTE | Suini |  | NON PERTINENTE | LMR non richiesto. Da utilizzare esclusivamente su lattonzoli fino a 7 giorni di età. Esclusivamente per uso cutaneo e per uso epilesionale. | Anestetico locale |
+| Bupivacaina | NON PERTINENTE | Bovini |  | NON PERTINENTE | LMR non richiesto. Da utilizzare esclusivamente <br>su vitelli fino a 2 mesi di età. Esclusivamente per uso cutaneo e per uso epilesionale. | Anestetico locale |
 | Buserelina | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Butafosfan | NON PERTINENTE | Tutti i mammiferi da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | Tubo digerente e metabolismo/integratori minerali |
 | Butil 4-idrossibenzoato di sodio | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
@@ -456,6 +463,7 @@ Allegato
 | Cialotrina | Cialotrina (somma degli isomeri) | Bovini | 500 µg/kg | Grasso | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Cialotrina | Cialotrina (somma degli isomeri) | Bovini | 50 µg/kg | Rene | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Cialotrina | Cialotrina (somma degli isomeri) | Bovini | 50 µg/kg | Latte | Per il latte devono essere osservate le ulteriori disposizioni della direttiva 94/29/CE. | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
+| Ciclesonide | Somma di ciclesonide e desisobutiril-ciclesonide misurati come desisobutiril-ciclesonide dopo idrolisi di ciclesonide in desisobutiril-ciclesonide. | Equidi | 0.6 µg/kg 4 µg/kg 0.6 µg/kg 0.6 µg/kg | Muscolo Grasso Fegato Rene | Da non utilizzare in animali che producono latte destinato al consumo umano. | Corticoidi/Glucocorticoidi |
 | Ciflutrina | Ciflutrina (somma degli isomeri) | Bovini | 10 µg/kg | Muscolo | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Ciflutrina | Ciflutrina (somma degli isomeri) | Bovini | 50 µg/kg | Grasso | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Ciflutrina | Ciflutrina (somma degli isomeri) | Bovini | 10 µg/kg | Fegato | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
@@ -691,7 +699,7 @@ Allegato
 | Diflossacina | Diflossacina | Tutte le altre specie da produzione alimentare | 100 µg/kg | Grasso | NESSUNA | Agenti antinfettivi/Antibiotici |
 | Diflossacina | Diflossacina | Tutte le altre specie da produzione alimentare | 800 µg/kg | Fegato | NESSUNA | Agenti antinfettivi/Antibiotici |
 | Diflossacina | Diflossacina | Tutte le altre specie da produzione alimentare | 600 µg/kg | Rene | NESSUNA | Agenti antinfettivi/Antibiotici |
-| Diflubenzurone | Diflubenzurone | Salmonidi | 1000 µg/kg | Muscolo e pelle in proporzioni naturali | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
+| Diflubenzurone | Diflubenzurone | Salmonidi | 10 µg/kg | Muscolo e pelle in proporzioni naturali | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Diidrogenofosfato di 2-amminoetile | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Diidrostreptomicina | Diidrostreptomicina | Conigli | 500 µg/kg | Muscolo | NESSUNA | Agenti antinfettivi/Antibiotici |
 | Diidrostreptomicina | Diidrostreptomicina | Conigli | 500 µg/kg | Grasso | NESSUNA | Agenti antinfettivi/Antibiotici |
@@ -794,7 +802,7 @@ Allegato
 | Esperidina | NON PERTINENTE | Equidi |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Esperidina metil calcone | NON PERTINENTE | Equidi |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | 17β-estradiolo | NON PERTINENTE | Tutti i mammiferi da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Esclusivamente per scopi terapeutici e zootecnici. | Agenti antinfettivi/Antibiotici |
-| Estratto purificato semisolido di *Humulus**lupulus*L. contenente approssimativamente il 48 % di acidi beta (come sali di potassio) | NON PERTINENTE | Api |  | Miele | LMR non richiesto. | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
+| Estratto purificato semisolido di *Humulus lupulus*L. contenente approssimativamente il 48 % di acidi beta (come sali di potassio) | NON PERTINENTE | Api |  | Miele | LMR non richiesto. | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Etamifillina camsilato | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Etamsilato | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Etanolo | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Usato come eccipiente. | NESSUNA |
@@ -1034,6 +1042,7 @@ Allegato
 | Gomma adragante | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Gonadotropina sierica di cavalla gravida | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Gonadotropina corionica umana | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
+| 15-idrossistearato di polietilenglicole | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Usato come eccipiente. | NESSUNA |
 | Gonadotropina corionica umana (HCG naturale e analoghi sintetici) | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Gonadotropina urinaria menopausale umana | NON PERTINENTE | Bovini |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Guanosina e derivati 5'-monofosfati, 5'-bifosfati e 5'-trifosfati | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
@@ -1053,7 +1062,7 @@ Allegato
 | Idrossido di calcio | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Idrossido di magnesio | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
 | Idrossi-etil-salicilato | NON PERTINENTE | Tutte le specie da produzione alimentare tranne i pesci |  | NON PERTINENTE | LMR non richiesto. Esclusivamente ad uso topico. | NESSUNA |
-| 15-idrossistearato di polietilenglicole | NON PERTINENTE | Tutte le specie da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. Usato come eccipiente. | NESSUNA |
+| Imidacloprid | Imidacloprid | Pesce | 600 µg/kg | Muscolo e pelle <br>in proporzioni naturali | NON PERTINENTE | Agenti antiparassitari/Agenti attivi contro gli ectoparassiti |
 | Imidocarb | Imidocarb | Bovini | 300 µg/kg | Muscolo | NESSUNA | Agenti antiparassitari/Agenti attivi contro i protozoi |
 | Imidocarb | Imidocarb | Bovini | 50 µg/kg | Grasso | NESSUNA | Agenti antiparassitari/Agenti attivi contro i protozoi |
 | Imidocarb | Imidocarb | Bovini | 2000 µg/kg | Fegato | NESSUNA | Agenti antiparassitari/Agenti attivi contro i protozoi |
@@ -1129,7 +1138,9 @@ Allegato
 | Levamisolo | Levamisolo | Suini | 10 µg/kg | Rene | NESSUNA | Agenti antiparassitari/Agenti attivi contro gli endoparassiti |
 | Levometadone | NON PERTINENTE | Equidi |  | NON PERTINENTE | LMR non richiesto. Esclusivamente per via endovenosa. | NESSUNA |
 | Levotiroxina | NON PERTINENTE | Tutti i mammiferi da produzione alimentare |  | NON PERTINENTE | LMR non richiesto. | NESSUNA |
-| Lidocaina | NON PERTINENTE | Equidi |  | NON PERTINENTE | LMR non richiesto. Esclusivamente per anestesia loco-regionale. | NESSUNA |
+| Lidocaina | NON PERTINENTE | Equidi |  | NON PERTINENTE | LMR non richiesto. Esclusivamente per anestesia loco-regionale. | Anestetico locale |
+| Lidocaina | NON PERTINENTE | Suini |  | NON PERTINENTE | Da utilizzare esclusivamente su lattonzoli fino a 7 giorni di età. Esclusivamente per uso cutaneo e per uso epilesionale. | Anestetico locale |
+| Lidocaina | Lidocaina | Bovini | 150 µg/kg 200 µg/kg 1 µg/kg 200 µg/kg 30 µg/kg | Muscolo Grasso Fegato Rene Latte | NON PERTINENTE | Anestetico locale |
 | Lincomicina | Lincomicina | Tutte le specie da produzione alimentare | 100 µg/kg | Muscolo | Per il pesce l’LMR del muscolo si riferisce a «muscolo e pelle in proporzioni naturali». | Agenti antinfettivi/Antibiotici |
 | Lincomicina | Lincomicina | Tutte le specie da produzione alimentare | 50 µg/kg | Grasso | L’LMR non si applica al pesce. Per suini e pollame l’LMR si riferisce a «pelle e grasso in proporzioni naturali». | Agenti antinfettivi/Antibiotici |
 | Lincomicina | Lincomicina | Tutte le specie da produzione alimentare | 500 µg/kg | Fegato | L’LMR non si applica al pesce. | Agenti antinfettivi/Antibiotici |
@@ -1813,9 +1824,9 @@ Allegato
 
 Campo di applicazione
 
-- 2.1.1 C = coccidiostatici di cui all’articolo 25 capoverso 1 lettera e OsAIA[^9]. Autorizzazione secondo l’articolo 22 capoverso 7[^10] OsAIA.
-- 2.1.2 O = additivi organolettici di cui all’articolo 25 capoverso 1 lettera b OsAIA. Autorizzazione secondo l’articolo 20 OsAIA in combinato disposto con l’elenco dell’allegato 2 dell’ordinanza del 26 ottobre 2011[^11] sul libro dei prodotti destinati all’alimentazione animale (OLAIA).
-- 2.1.3 Z = additivi zootecnici di cui all’articolo 25 capoverso 1 lettera d OsAIA. Autorizzazione secondo l’articolo 22 capoverso 7[^12] OsAIA.
+- 2.1.1 C = coccidiostatici di cui all’articolo 25 capoverso 1 lettera e OsAIA[^10]. Autorizzazione secondo l’articolo 22 capoverso 7[^11] OsAIA.
+- 2.1.2 O = additivi organolettici di cui all’articolo 25 capoverso 1 lettera b OsAIA. Autorizzazione secondo l’articolo 20 OsAIA in combinato disposto con l’elenco dell’allegato 2 dell’ordinanza del 26 ottobre 2011[^12] sul libro dei prodotti destinati all’alimentazione animale (OLAIA).
+- 2.1.3 Z = additivi zootecnici di cui all’articolo 25 capoverso 1 lettera d OsAIA. Autorizzazione secondo l’articolo 22 capoverso 7[^13] OsAIA.
 
 2.2 Elenco
 
@@ -1949,8 +1960,9 @@ Campo di applicazione
 [^5]: RS 916.307
 [^6]: RS 812.212.27
 [^7]: Introdotto dal n. I dell’O del USAV del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3359).
-[^8]: LMR = limite massimo di residuo
-[^9]: RS 916.307
-[^10]: Pubblicato come all. 2.5 nel sito www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali > Controllo degli alimenti per animali > Basi legali
-[^11]: RS 916.307.1
-[^12]: Pubblicato come all. 2.4d nel sito www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali> Controllo degli alimenti per animali > Basi legali
+[^8]: Introdotto dal n. I dell’O del USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 123).
+[^9]: LMR = limite massimo di residuo
+[^10]: RS 916.307
+[^11]: Pubblicato come all. 2.5 nel sito www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali > Controllo degli alimenti per animali > Basi legali
+[^12]: RS 916.307.1
+[^13]: Pubblicato come all. 2.4d nel sito www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali> Controllo degli alimenti per animali > Basi legali
