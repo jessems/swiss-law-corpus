@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft (VRLtH)"
 short: "VRLtH"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20191201/de/xml/fedlex-data-admin-ch-eli-cc-2017-154-20191201-de-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2017-154-20220315-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Höchstgehalte für Rückstände von pharmakolog
 
 (VRLtH)
 
-vom 16. Dezember 2016 (Stand am 1. Dezember 2019)
+vom 16. Dezember 2016 (Stand am 15. März 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -96,6 +96,10 @@ Rückstände von Wirkstoffen, die bisher in den Listen a und b von Anhang 2 der 
 
 Rückstände von Wirkstoffen, die der Änderung vom 23. Oktober 2019 nicht entsprechen, dürfen ab dem 1. Januar 2021 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
 
+###### Art. 7b[^8] Übergangsbestimmung zur Änderung vom 14. Februar 2022
+
+Rückstände von Wirkstoffen, die der Änderung des Anhangs Liste 1 vom 14. Februar 2022 nicht entsprechen, dürfen ab dem 14. März 2023 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
+
 ###### Art. 8 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -110,11 +114,11 @@ Anhang
 
 | Pharmakologisch wirksamer Stoff | Markerrückstand | Tierart | Rückstands-höchstgehalt | Zielgewebe | Sonstige Vorschriften | Therapeutische Einstufung |
 |---|---|---|---|---|---|---|
-| 1-Methyl-2-pyrrolidon | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL[^8] erforderlich. | KEIN EINTRAG |
+| 1-Methyl-2-pyrrolidon | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL[^9] erforderlich. | KEIN EINTRAG |
 | 2-(Aminoethyl) dihydrogenphosphat | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | 2-Aminoethanol | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | 2-Aminoethanol-glucuronat | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
-| 2-Pyrrolidon | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. In parenteralen Dosen bis zu 40 mg/kg KGW[^9]. | KEIN EINTRAG |
+| 2-Pyrrolidon | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. In parenteralen Dosen bis zu 40 mg/kg KGW[^10]. | KEIN EINTRAG |
 | 3,5-Diiodo-L-tyrosin | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Säugetierarten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | 8-Hydroxychinolin | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Säugetierarten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur topischen Anwendung bei neugeborenen Tieren. | KEIN EINTRAG |
 | Abamectin | Avermectin B1a | Rinder | 10 µg/kg | Fett | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Endo- und Ektoparasiten |
@@ -282,6 +286,7 @@ Anhang
 | Bacitracin | Summe von Bacitracin A, Bacitracin B und Bacitracin C | Rinder | 100 µg/kg | Milch | KEIN EINTRAG | Mittel gegen Infektionen/Antibiotika |
 | Bacitracin | NICHT ZUTREFFEND | Rinder |  | NICHT ZUTREFFEND | Für alle Gewebe ausser Milch keine MRL erforderlich. Nur zur intramammären Anwendung bei milchgebenden Kühen. | Mittel gegen Infektionen/Antibiotika |
 | Balsamum peruvianum | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur topischen Anwendung. | KEIN EINTRAG |
+| Bambermycin | NICHT ZUTREFFEND | Kaninchen |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur oralen Anwendung. | Mittel gegen Infektionen/Antibiotika |
 | Baquiloprim | Baquiloprim | Rinder | 10 µg/kg | Fett | KEIN EINTRAG | Mittel gegen Infektionen/Chemotherapeutika |
 | Baquiloprim | Baquiloprim | Rinder | 300 µg/kg | Leber | KEIN EINTRAG | Mittel gegen Infektionen/Chemotherapeutika |
 | Baquiloprim | Baquiloprim | Rinder | 150 µg/kg | Nieren | KEIN EINTRAG | Mittel gegen Infektionen/Chemotherapeutika |
@@ -330,6 +335,8 @@ Anhang
 | Bromid, Natriumsalz | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Säugetierarten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur topischen Anwendung. | KEIN EINTRAG |
 | Bronopol | NICHT ZUTREFFEND | Fisch |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | Brotizolam | NICHT ZUTREFFEND | Rinder |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur für therapeutische Zwecke. | KEIN EINTRAG |
+| Bupivacain | NICHT ZUTREFFEND | Schweine |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur Verwendung bei bis zu 7 Tage alten Ferkeln. Nur zur Anwendung auf der Haut und zur epiläsionalen Anwendung. | Lokalanästhetikum |
+| Bupivacain | NICHT ZUTREFFEND | Rinder |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur Verwendung bei bis zu 2 Monate alten Kälbern. Nur zur Anwendung auf der Haut und zur epiläsionalen Anwendung. | Lokalanästhetikum |
 | Buserelin | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | Butafosfan | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Säugetierarten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | Verdauungstrakt und Stoffwechsel/Mineralzusätze |
 | Butorphanoltartrat | NICHT ZUTREFFEND | Equiden |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur intravenösen Anwendung. | KEIN EINTRAG |
@@ -453,6 +460,7 @@ Anhang
 | Cholin | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | Chrysanthemi cinerariifolii flos | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur topischen Anwendung. | KEIN EINTRAG |
 | Chymotrypsin | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
+| Ciclesonid | Summe von Ciclesonid und Desisobutyryl-Ciclesonid gemessen als Desisobutyryl-Ciclesonid nach Hydrolyse von Ciclesonid zu Desisobutyryl-<br>Ciclesonid | Equiden | 0.6 µg/kg 4 µg/kg 0.6 µg/kg 0.6 µg/kg | Muskel Fett Leber Nieren | Nicht zur Anwendung bei Tieren, deren Milch für den menschlichen Verzehr bestimmt ist. | Kortikoide/Glukokortikoide |
 | Cimicifugae racemosae rhizoma | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nicht zur Anwendung bei Tieren, deren Milch für den menschlichen Verzehr bestimmt ist. | KEIN EINTRAG |
 | Cinchonae cortex, standardisierte Extrakte und Zubereitungen daraus | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
 | Cinnamomi cassiae aetheroleum | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
@@ -675,7 +683,7 @@ Anhang
 | Difloxacin | Difloxacin | Ziegen | 100 µg/kg | Fett | Nicht zur Anwendung bei Tieren, deren Milch für den menschlichen Verzehr bestimmt ist. | Mittel gegen Infektionen/Antibiotika |
 | Difloxacin | Difloxacin | Ziegen | 1400 µg/kg | Leber | Nicht zur Anwendung bei Tieren, deren Milch für den menschlichen Verzehr bestimmt ist. | Mittel gegen Infektionen/Antibiotika |
 | Difloxacin | Difloxacin | Ziegen | 800 µg/kg | Nieren | Nicht zur Anwendung bei Tieren, deren Milch für den menschlichen Verzehr bestimmt ist. | Mittel gegen Infektionen/Antibiotika |
-| Diflubenzuron | Diflubenzuron | Salmoniden | 1000 µg/kg | Muskel und Haut in natürlichen Verhältnissen | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Ektoparasiten |
+| Diflubenzuron | Diflubenzuron | Salmoniden | 10 µg/kg | Muskel und Haut in natürlichen Verhältnissen | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Ektoparasiten |
 | Dihydrostreptomycin | Dihydrostreptomycin | Alle Wiederkäuer | 500 µg/kg | Muskel | KEIN EINTRAG | Mittel gegen Infektionen/Antibiotika |
 | Dihydrostreptomycin | Dihydrostreptomycin | Alle Wiederkäuer | 500 µg/kg | Fett | KEIN EINTRAG | Mittel gegen Infektionen/Antibiotika |
 | Dihydrostreptomycin | Dihydrostreptomycin | Alle Wiederkäuer | 500 µg/kg | Leber | KEIN EINTRAG | Mittel gegen Infektionen/Antibiotika |
@@ -996,6 +1004,7 @@ Anhang
 | Hydroxyethyl-salicylat | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten ausser Fisch |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur topischen Anwendung. | KEIN EINTRAG |
 | Hyperici oleum | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur topischen Anwendung. | KEIN EINTRAG |
 | Hypericum perforatum | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Arten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur Verwendung in homöopathischen Tierarzneimitteln, die im Einklang mit homöopathischen Arzneibüchern zubereitet wurden, in Konzentrationen, die der Urtinktur und Verdünnungen davon entsprechen. | KEIN EINTRAG |
+| Imidacloprid | Imidacloprid | Fisch | 600 µg/kg | Muskel und Haut in natürlichen Verhältnissen | NICHT ZUTREFFEND | Mittel gegen Parasiten/Mittel gegen Ektoparasiten |
 | Imidocarb | Imidocarb | Rinder | 300 µg/kg | Muskel | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Protozoen |
 | Imidocarb | Imidocarb | Rinder | 50 µg/kg | Fett | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Protozoen |
 | Imidocarb | Imidocarb | Rinder | 2000 µg/kg | Leber | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Protozoen |
@@ -1092,7 +1101,9 @@ Anhang
 | Levamisol | Levamisol | Schweine | 10 µg/kg | Nieren | KEIN EINTRAG | Mittel gegen Parasiten/Mittel gegen Endoparasiten |
 | Levomethadon | NICHT ZUTREFFEND | Equiden |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur zur intravenösen Anwendung. | KEIN EINTRAG |
 | Levothyroxin | NICHT ZUTREFFEND | Alle zur Lebensmittelerzeugung genutzten Säugetierarten |  | NICHT ZUTREFFEND | Keine MRL erforderlich. | KEIN EINTRAG |
-| Lidocain | NICHT ZUTREFFEND | Equiden |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur für Lokal- und Regionalanästhesie. | KEIN EINTRAG |
+| Lidocain | NICHT ZUTREFFEND | Equiden |  | NICHT ZUTREFFEND | Keine MRL erforderlich. Nur für Lokal- und Regionalanästhesie. | Lokalanästhetikum |
+| Lidocain | NICHT ZUTREFFEND | Schweine |  | NICHT ZUTREFFEND | Nur zur Anwendung bei bis zu 7 Tage alten Ferkeln. Nur zur Anwendung auf der Haut und zur epiläsionalen Anwendung. | Lokalanästhetikum |
+| Lidocain | Lidocain | Rinder | 150 µg/kg 200 µg/kg 1 µg/kg 200 µg/kg 30 µg/kg | Muskel Fett Leber Nieren Milch | NICHT ZUTREFFEND | Lokalanästhetikum |
 | Lincomycin | Lincomycin | Alle zur Lebensmittelerzeugung genutzten Arten | 100 µg/kg | Muskel | Für Fisch betrifft der Muskel-MRL «Muskel und Haut in natürlichen Verhältnissen». | Mittel gegen Infektionen/Antibiotika |
 | Lincomycin | Lincomycin | Alle zur Lebensmittelerzeugung genutzten Arten | 50 µg/kg | Fett | Der MRL gilt nicht für Fisch. Für Schweine und Geflügel betrifft der Fett-MRL «Haut und Fett in natürlichen Verhältnissen». | Mittel gegen Infektionen/Antibiotika |
 | Lincomycin | Lincomycin | Alle zur Lebensmittelerzeugung genutzten Arten | 500 µg/kg | Leber | Der MRL gilt nicht für Fisch. | Mittel gegen Infektionen/Antibiotika |
@@ -1812,9 +1823,9 @@ Anhang
 
 Anwendungszweck:
 
-- 2.1.1 K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e der FMV[^10]. Zulassung nach Artikel 22 Absatz 7[^11] FMV.
-- 2.1.2 F = Sensorische Futtermittelzusatzstoffe nach Artikel 25 Absatz 1 Buchstabe b FMV. Zulassung nach Artikel 20 FMV in Verbindung mit der Liste im Anhang 2 der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^12].
-- 2.1.3 Z = Zootechnische Zusatzstoffe nach Artikel 25 Absatz 1 Buchstabe d der Futtermittel-Verordnung FMV. Zulassung nach Artikel 22 Absatz 7[^13] FMV.
+- 2.1.1 K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e der FMV[^11]. Zulassung nach Artikel 22 Absatz 7[^12] FMV.
+- 2.1.2 F = Sensorische Futtermittelzusatzstoffe nach Artikel 25 Absatz 1 Buchstabe b FMV. Zulassung nach Artikel 20 FMV in Verbindung mit der Liste im Anhang 2 der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^13].
+- 2.1.3 Z = Zootechnische Zusatzstoffe nach Artikel 25 Absatz 1 Buchstabe d der Futtermittel-Verordnung FMV. Zulassung nach Artikel 22 Absatz 7[^14] FMV.
 
 2.2 Liste
 
@@ -1948,9 +1959,10 @@ Anwendungszweck:
 [^5]: SR 916.307
 [^6]: SR 812.212.27
 [^7]: Eingefügt durch Ziff. I der V des BLV vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3359).
-[^8]: MRL = Maximum Residue Limit
-[^9]: KGW = Körpergewicht
-[^10]: SR 916.307
-[^11]: Veröffentlichung als Anhang 2.5 auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > >Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
-[^12]: SR 916.307.1
-[^13]: Veröffentlichung als Anhang 2.4d auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
+[^8]: Eingefügt durch Ziff. I der V des BLV vom 14. Febr. 2022, in Kraft seit 15. März 2022 (AS 2022 123).
+[^9]: MRL = Maximum Residue Limit
+[^10]: KGW = Körpergewicht
+[^11]: SR 916.307
+[^12]: Veröffentlichung als Anhang 2.5 auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > >Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
+[^13]: SR 916.307.1
+[^14]: Veröffentlichung als Anhang 2.4d auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
