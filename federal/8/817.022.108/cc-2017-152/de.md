@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel tierischer Herkunft (VLtH)"
 short: "VLtH"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-152-20200701-de-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2017-152-20220315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Lebensmittel tierischer Herkunft
 
 (VLtH)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 15. März 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -255,8 +255,8 @@ Bei den folgenden Lebensmitteln ist auf der Verpackung und der Umhüllung darauf
 
 Bei Hackfleisch sind auf der Verpackung und der Umhüllung nach Anhang 1 zusätzlich folgende Angaben anzubringen:
 
-- a. «Fettgehalt weniger als ... %»;
-- b. «Verhältnis zwischen Bindegewebe- und Fleischeiweiss weniger als ... %».
+- a. «Fettgehalt weniger als … %»;
+- b. «Verhältnis zwischen Bindegewebe- und Fleischeiweiss weniger als … %».
 
 <sup>8</sup> Bei Fleisch von Hausschweinen nach Artikel 31 Absatz 2 Buchstabe b der Verordnung vom 23. November 2005[^10] über das Schlachten und die Fleischkontrolle, das keiner Trichinellenuntersuchung unterzogen wurde, sowie daraus hergestellten Fleischzubereitungen und Fleischerzeugnissen muss mit geeigneten Massnahmen sichergestellt werden, dass sie nur für den nationalen Markt bestimmt sind. Sie müssen bei der Abgabe an die Konsumentinnen und Konsumenten auf der Verpackung oder der Umhüllung mit einem quadratischen Kennzeichen, das die Angabe «nur CH» enthält, versehen sein. Bei Fleischerzeugnissen, die offen zur Selbstbedienung angeboten werden, ist das Kennzeichen schriftlich anzubringen.
 
@@ -267,7 +267,7 @@ Auf der Verpackung oder der Umhüllung von frischem Geflügelfleisch und von Gef
 - a. wie Konsumentinnen und Konsumenten mit frischem Geflügelfleisch im Privathaushalt hygienisch umgehen sollen;
 - b. dass die Erzeugnisse vor dem Verzehr vollständig durcherhitzt werden müssen.
 
-<sup>10</sup> ...[^11]
+<sup>10</sup> …[^11]
 
 # 4. Kapitel: Fleischprodukte
 
@@ -430,7 +430,7 @@ Die Sachbezeichnung für Fischereierzeugnisse setzt sich zusammen aus:
 
 Die Etikettierung von Erzeugnissen nach Anhang I Buchstaben a−c der Verordnung (EU) Nr. 1379/2013[^16] muss zusätzlich zu den Angaben nach Artikel 3 LIV[^17] folgende Angaben enthalten:[^18]
 
-- a. die Produktionsmethode, insbesondere mit folgenden Worten «gefangen in ...», «aus Binnenfischerei» oder «in Aquakultur gewonnen»;
+- a. die Produktionsmethode, insbesondere mit folgenden Worten «gefangen in …», «aus Binnenfischerei» oder «in Aquakultur gewonnen»;
 - b.[^19] die Kategorie des für den Fang von Erzeugnissen aus der Meeres- und der Binnenfischerei eingesetzten Gerätes nach Anhang 3.
 
 <sup>2</sup> Absatz 1 gilt nicht für kleine Mengen von Fischereierzeugnissen, die von Fischerinnen und Fischern oder Aquakulturerzeugerinnen und -erzeugern unmittelbar zum Konsum abgegeben werden.
@@ -454,7 +454,7 @@ Frische, zubereitete, tiefgefrorene oder verarbeitete Fischereierzeugnisse der F
 - b. ein Hinweis, dass die Erzeugnisse möglicherweise Stoffe enthalten, die Magen-Darm-Störungen hervorrufen können;
 - c. neben der Sachbezeichnung der wissenschaftliche Name.
 
-<sup>7</sup> ...[^21]
+<sup>7</sup> …[^21]
 
 ###### Art. 20 Einschränkungen
 
@@ -1557,7 +1557,8 @@ Zum Färben von Eierschalen dürfen verwendet werden:
 - 1.9 Rotholz *(Caesalpinia echinata)*;
 - 1.10 Sandelholz gelb *(Santalum album)* und rot *(Pterocarpus santalinus)*;
 - 1.11 Walnuss-Schale *(Juglans regia)*;
-- 1.12 Kaliumaluminiumsilicat (E555).
+- 1.12 Kaliumaluminiumsilicat (E555);
+- 1.13 Titandioxid (E 171).
 
 ## 2. Stempeln von Eiern
 
@@ -1660,7 +1661,7 @@ Honig besteht im Wesentlichen aus verschiedenen Zuckerarten, insbesondere aus Fr
 [^43]: SR 817.022.16
 [^44]: SR 817.024.1
 [^45]: SR 910.12
-[^46]: [AS 2005 6043, 2006 4949, 2008 1009 6037, 2009 2019, 2010 4637, 2013 4969]
+[^46]: [AS 2005 6043; 2006 4949; 2008 1009, 6037; 2009 2019; 2010 4637; 2013 4969]
 [^47]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2281).
 [^48]: Als Kollagengehalt beziehungsweise Bindegewebeeiweissgehalt gilt der mit dem Faktor 8 vervielfältigte Gehalt an Hydroxyprolin.
 [^49]: Als Fleischeiweiss gilt der mit dem Faktor 6,25 vervielfältigte Gehalt an Gesamtstickstoff.

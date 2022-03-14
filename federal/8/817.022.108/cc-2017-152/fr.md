@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d'origine animale (ODAlAn)"
 short: "ODAlAn"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-152-20200701-fr-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2017-152-20220315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur les denrées alimentaires d’origine animale
 
 (ODAlAn)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (Etat le 15 mars 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1556,7 +1556,8 @@ Les colorants suivants peuvent être utilisés pour colorer les coquilles d’œ
 - 1.9 le bois rouge (*Caesalpinia echinata*);
 - 1.10 le bois de santal jaune (*Santalum album*) et rouge (*Pterocarpus santalinus*);
 - 1.11 le péricarpe de noyer (*Juglans regia*);
-- 1.12 le silicate alumino-potassique (E555).
+- 1.12 le silicate alumino-potassique (E555);
+- 1.13 Dioxyde de titane (E171).
 
 ## 2. Estampillage des œufs
 
