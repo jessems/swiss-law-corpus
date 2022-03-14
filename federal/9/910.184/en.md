@@ -4,8 +4,8 @@ sr: "910.184"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/954"
 title: "FOAG Ordinance of 11 November 2020 on Organic Farming"
 lang: "en"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/954/20210601/en/xml/fedlex-data-admin-ch-eli-cc-2020-954-20210601-en-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/954/20220315/en/xml/fedlex-data-admin-ch-eli-cc-2020-954-20220315-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 FOAG Ordinance <br>on Organic Farming
 
-of 11 November 2020 (Status as of 1 June 2021)
+of 11 November 2020 (Status as of 15 March 2022)
 
 The Federal Office for Agriculture (FOAG),
 
@@ -277,15 +277,11 @@ Agricultural and Processed Food Products Export Development Authority (APEDA), w
 | IN-ORG-001 | Aditi Organic Certifications Pvt. Ltd. | www.aditicert.net |
 | IN-ORG-002 | APOF Organic Certification Agency (AOCA) | www.aoca.in |
 | IN-ORG-003 | Bureau Veritas Certification India Pvt. Ltd. | www.bureauveritas.co.in |
-| IN-ORG-004 | Control Union Certifications | www.controlunion.com |
-| IN-ORG-005 | ECOCERT India Pvt. Ltd. | www.ecocert.in |
 | IN-ORG-006 | Food Cert India Pvt. Ltd. | www.foodcert.in |
 | IN-ORG-007 | IMO Control Private Limited | www.imocontrol.in |
-| IN-ORG-008 | Indian Organic Certification Agency <br>(Indocert) | www.indocert.org |
+|  | Indian Organic Certification Agency <br>(Indocert) | www.indocert.org |
 | IN-ORG-009 | ISCOP (Indian Society for Certification of Organic Products) | www.iscoporganiccertification.org |
-| IN-ORG-010 | Lacon Quality Certification Pvt. Ltd. | www.laconindia.com |
 | IN-ORG-011 | Natural Organic Certification Agro Pvt. Ltd. | www.nocaagro.com |
-| IN-ORG-012 | OneCert Asia Agri Certification Pvt. Ltd. | www.onecertasia.in |
 | IN-ORG-013 | SGS India Pvt. Ltd. | www.sgsgroup.in |
 | IN-ORG-014 | Uttarakhand State Organic Certification Agency (USOCA) | www.organicuttarakhand.org/<br>certification.html |
 | IN-ORG-015 | Vedic Organic Certification Agency | www.vediccertification.com |
@@ -298,6 +294,14 @@ Agricultural and Processed Food Products Export Development Authority (APEDA), w
 | IN-ORG-024 | Odisha State Organic Certification Agency | www.ossopca.nic.in |
 | IN-ORG-025 | Gujarat Organic Products Certification Agency | www.gopca.in |
 | IN-ORG-026 | Uttar Pradesh State Organic Certification Agency | www.upsoca.org |
+| IN-ORG-027 | Karnataka State Organic Certification Agency | www.kssooca.org |
+| IN-ORG-028 | Sikkim State Organic Certification Agency (SSOCA) | www.ssoca.in |
+| IN-ORG-029 | Global Certification Society | www.glocert.org |
+| IN-ORG-030 | GreenCert Biosolutions Pvt. Ltd | www.greencertindia.in |
+| IN-ORG-031 | Telangana State Organic Certification Authority | www.tsoca.telangana.gov.in |
+| IN-ORG-032 | Bihar State and Organic Certification Agency (BSSOCA) | www.bssca.co.in |
+| IN-ORG-033 | Reliable Organic Certification Organization | https://rococert.com |
+| IN-ORG-034 | Bhumaatha Organic Certification Bureau (BOCB) | www.agricertbocb.in |
 
 6. Body issuing certificate of inspection: as specified in Number 5.
 
@@ -373,12 +377,12 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 | Code number | Name | Internet address |
 |---|---|---|
 | JP-BIO-001 | Hyogo prefectural Organic Agriculture Society, HOAS | www.hyoyuken.org |
-| JP-BIO-002 | AFAS Certification Center Co., Ltd. | www.afasseq.com |
+| JP-BIO-002 | AFAS Certification Center Co. Ltd. | www.afasseq.com |
 | JP-BIO-003 | NPO Kagoshima Organic Agriculture Association | www.koaa.or.jp |
 | JP-BIO-004 | Center of Japan Organic Farmers Group | www.yu-ki.or.jp |
 | JP-BIO-005 | Japan Organic & Natural Foods Association | http://jona-japan.org/english/ |
 | JP-BIO-006 | Ecocert Japan Ltd. | http://ecocert.co.jp |
-| JP-BIO-007 | Bureau Veritas Japan Co., Ltd.. | http://certification.<br>bureauveritas.jp/cer-business/ jas/ nintei_list.html |
+| JP-BIO-007 | Bureau Veritas Japan Co. Ltd. | http://certification.<br>bureauveritas.jp/cer-business/ jas/ nintei_list.html |
 | JP-BIO-008 | OCIA Japan | www.ocia-jp.com |
 | JP-BIO-009 | Overseas Merchandise Inspection Co. Ltd. | www.omicnet.com/<br>omicnet/services-en/organic-certification-en.html |
 | JP-BIO-010 | Organic Farming Promotion Association | http://yusuikyo.web.fc2.com/ |
@@ -391,12 +395,11 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 | JP-BIO-017 | Center for Eco-design Certification Co. Ltd. | www.eco-de.co.jp/ list.html |
 | JP-BIO-018 | Organic Certification Association | http://yuukinin.org/index.html |
 | JP-BIO-020 | Hiroshima Environment and Health Association | www.kanhokyo.or.jp/jigyo/ jigyo_05A.html |
-| JP-BIO-021 | Assistant Center of Certification and Inspection for Sustainability | www.accis.jp |
+| JP-BIO-021 | ACCIS Inc. | www.accis.jp |
 | JP-BIO-022 | Organic Certification Organization Co. Ltd. | www.oco45.net |
 | JP-BIO-023 | Rice Research Organic Food Institute | http://inasaku.or.tv |
 | JP-BIO-024 | Aya town miyazaki, Japan | www.town.aya. miyazaki.jp/ ayatown/ organicfarming/ index.html |
 | JP-BIO-025 | Tokushima Organic Certified Association | www.tokukaigi.or.jp/ yuuki/ |
-| JP-BIO-026 | Association of Certified Organic Hokkaido | www.acohorg.org/ |
 | JP-BIO-027 | NPO Kumamoto Organic Agriculture Association | www.kumayuken.org/jas/ certification/index.html |
 | JP-BIO-028 | Hokkaido Organic Promoters Association | www.hosk.jp/CCP.html |
 | JP-BIO-029 | Association of organic agriculture certification Kochi corporation NPO | www8.ocn.ne.jp/~koaa/jisseki.html |
@@ -408,8 +411,10 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 | JP-BIO-036 | Japan Food Research Laboratories | www.jfrl.or.jp/jas.html |
 | JP-BIO-037 | Leafearth Company | www.leafearth.jp/ |
 | JP-BIO-038 | Akatonbo | www.akatonbo.or.jp/ |
-| JP-BIO-039 | Japan Agricultural Standard Certification <br>Alliance | http://jascert.or.jp/ |
-| JP-BIO-040 | Agriculture and Forestry Research Foundation of Nagano Prefecture | www.iijan.or.jp/nourin/<br>authorization/index.php |
+| JP-BIO-039 | Japan Grain Inspection Association | www.kokken.or.jp |
+| JP-BIO-040 | Okayama Agriculture Devlopment Institute | www.nokaiken.or.jp |
+| JP-BIO-041 | Japan Agricultural Standard Certification <br>Alliance | http://jascert.or.hp/ |
+| JP-BIO-042 | Agriculture and Forestry Research Foundation of Nagano Prefecture | www.iijan.or.jp/nourin/<br>authorization/index.php |
 
 6. Body issuing certificate of inspection: as specified in Number 5.
 
