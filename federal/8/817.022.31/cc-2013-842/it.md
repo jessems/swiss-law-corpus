@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/842"
 title: "Ordinanza del DFI del 25 novembre 2013 sugli additivi ammessi nelle derrate alimentari (Ordinanza sugli additivi, OAdd)"
 short: "OAdd"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2013-842-20200701-it-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2013-842-20220315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli additivi ammessi nelle derrate alimentari
 
 (Ordinanza sugli additivi, OAdd)
 
-del 25 novembre 2013 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 25 novembre 2013 (Stato 15 marzo 2022) (Stato 15 marzo 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -237,6 +237,10 @@ L’ordinanza del 22 giugno 2007[^29] sugli additivi è abrogata.
 
 Le derrate alimentari non conformi alla modifica del 27 maggio 2020 possono essere importate e fabbricate secondo il diritto anteriore sino al 30 giugno 2021 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
+###### Art. 13c[^32] Disposizione transitoria della modifica del 14 febbraio 2022
+
+Le derrate alimentari non conformi alla modifica del 14 febbraio 2022 possono essere importate e fabbricate secondo il diritto anteriore sino al 14 settembre 2022 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 14 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
@@ -323,7 +327,6 @@ Allegato 1a
 | 162 | Rosso di barbabietola | betanina |
 | 163 | Antociani | se la lista d’applicazione fissa un livello massimo per l’alluminio proveniente da pigmenti di alluminio, sono pure ammessi i pigmenti di alluminio preparati con questi coloranti |
 | 170 | Carbonato di calcio |  |
-| 171 | Biossido di titanio |  |
 | 172 | Ossidi e idrossidi di ferro |  |
 | 173 | Alluminio | non deve essere consegnato direttamente al consumatore |
 | 174 | Argento |  |
@@ -785,7 +788,6 @@ Allegato 2
 | 162 | Rosso di barbabietola |
 | 163 | Antociani |
 | 170 | Carbonato di calcio |
-| 171 | Biossido di titanio |
 | 172 | Ossidi e idrossidi di ferro |
 
 ## Gruppo III: Coloranti alimentari con limite massimo combinato
@@ -935,7 +937,7 @@ Allegato 2
 | 340 | Fosfati di potassio |
 | 341 | Fosfati di calcio |
 | 343 | Fosfati di magnesio |
-| 450 | Difosfati[^32] |
+| 450 | Difosfati[^33] |
 | 451 | Trifosfati |
 | 452 | Polifosfati |
 
@@ -2659,9 +2661,6 @@ Fatte salve disposizioni divergenti, i livelli massimi di coloranti si applicano
 |  | E 163 | Antociani | BPF |  | Solo crostacei precotti |
 |  | E 163 | Antociani | BPF | (37) Livello massimo per la singola sostanza o per la combinazione di E 100, E 102, E 120, E 151, ed E 160e. | Solo pesce affumicato. |
 |  | E 170 | Carbonato di calcio | BPF |  | Solo pasta di pesce e crostacei |
-|  | E 171 | Biossido di titanio | BPF |  | Solo pasta di pesce e crostacei |
-|  | E 171 | Biossido di titanio | BPF |  | Solo crostacei precotti |
-|  | E 171 | Biossido di titanio | BPF |  | Solo pesce affumicato |
 |  | E 172 | Ossidi e idrossidi di ferro | BPF |  | Solo pasta di pesce e crostacei |
 |  | E 172 | Ossidi e idrossidi di ferro | BPF |  | Solo pesce affumicato |
 |  | E 200 - E 202 | acido sorbico – sorbato di potassio | 1000 | (1) Gli additivi possono essere aggiunti singolarmente o in combinazione.; (2) Il livello massimo è applicabile alla somma e i livelli sono espressi come acido libero. | Aspic. |
@@ -3018,7 +3017,7 @@ Fatte salve disposizioni divergenti, i livelli massimi di coloranti si applicano
 | 13.1 Alimenti per lattanti e bambini nella prima infanzia |  |  |  |  |  |
 |  | PARTE INTRODUTTIVA, SI APPLICA A TUTTE LE SOTTOCATEGORIE |  |  |  |  |
 |  | I livelli massimi indicati si riferiscono alle derrate alimentari pronte al consumo preparate secondo le istruzioni del fabbricante. |  |  |  |  |
-|  | E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E472c ed E 1450 sono impiegati in conformità ai limiti stabiliti negli allegati 2, 3, 5 e 6 dell’ordinanza del 16 dicembre 2016[^33] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali. |  |  |  |  |
+|  | E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E472c ed E 1450 sono impiegati in conformità ai limiti stabiliti negli allegati 2, 3, 5 e 6 dell’ordinanza del 16 dicembre 2016[^34] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali. |  |  |  |  |
 | 13.1.1 Alimenti per lattanti |  |  |  |  |  |
 |  | Nota: per la produzione di latte acidificato si possono usare colture produttrici di acido L(+)-lattico non patogene. |  |  |  |  |
 |  | E 270 | Acido lattico | BPF |  | Solo forma L(+) |
@@ -3816,7 +3815,7 @@ Allegato 4
 
 # Criteri di purezza specifici per gli additivi
 
-Gli additivi devono soddisfare i criteri di purezza specifici stabiliti nel regolamento (UE) n. 231/2012**[^34]**.
+Gli additivi devono soddisfare i criteri di purezza specifici stabiliti nel regolamento (UE) n. 231/2012**[^35]**.
 
 Allegato 5
 
@@ -3886,7 +3885,7 @@ Allegato 5
 | 551 | Biossido di silicio | BPF | Emulsionanti e coloranti |
 | 552 | Silicato di calcio | BPF | Emulsionanti e coloranti |
 | 553b | Talco | 50 mg/kg nella preparazione di coloranti | Coloranti |
-| 555 | Silicato di potassio e alluminio | 90% in rapporto al pigmento | E 171 (biossido di titanio) ed E 172 (ossidi di ferro e idrossidi di ferro) |
+| 555 | Silicato di potassio <br>e alluminio | 90 % in rap porto al pigmento | In E 172, Ossidi e idrossidi di ferro |
 | 570 | Acidi grassi | BPF | Agenti di rivestimento per frutta |
 | 577 | Gluconato di potassio | BPF | Tutti gli additivi alimentari |
 | 640 | Glicina e il suo sale di sodio | BPF | Tutti gli additivi alimentari |
@@ -4354,7 +4353,7 @@ Allegato 6
 
 ## 1. Lista delle derrate alimentari nelle quali non è ammesso il trasferimento di un additivo
 
-- – Derrate alimentari non lavorate, tranne i preparati di carne ai sensi dell’articolo 3 capoverso 3 dell’ordinanza del DFI del 23 novembre 2005[^35] sulle derrate alimentari di origine animale
+- – Derrate alimentari non lavorate, tranne i preparati di carne ai sensi dell’articolo 3 capoverso 3 dell’ordinanza del DFI del 23 novembre 2005[^36] sulle derrate alimentari di origine animale
 - – Miele
 - – Oli e grassi di origine animale o vegetale, non emulsionati
 - – Burro
@@ -4437,7 +4436,8 @@ Allegato 7
 [^29]: [RU 2007 2977, 20081291,20092047]
 [^30]: Introdotto dal n. I dell’O dell’USAV del 14 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3409).
 [^31]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2365).
-[^32]: E 450 (ix) non è compreso
-[^33]: RS 817.022.104
-[^34]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012 , che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) 2018/1481, GU L 251 del 5.10.2018, pag. 13.
-[^35]: RS 817.022.108
+[^32]: Introdotto dal n. I dell’O dell’USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 124).
+[^33]: E 450 (ix) non è compreso
+[^34]: RS 817.022.104
+[^35]: Regolamento (UE) n. 231/2012 della Commissione, del 9 marzo 2012 , che stabilisce le specifiche degli additivi alimentari elencati negli allegati II e III del regolamento (CE) n. 1333/2008 del Parlamento europeo e del Consiglio, GU L 83 del 22.3.2012, pag. 1; modificato da ultimo dal regolamento (UE) 2018/1481, GU L 251 del 5.10.2018, pag. 13.
+[^36]: RS 817.022.108
