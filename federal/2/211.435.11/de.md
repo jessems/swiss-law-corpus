@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/30"
 title: "Verordnung des EJPD vom 8. Dezember 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV-EJPD)"
 short: "EÖBV-EJPD"
 lang: "de"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/30/20180201/de/xml/fedlex-data-admin-ch-eli-cc-2018-30-20180201-de-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/30/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2018-30-20220315-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Erstellung elektronischer öffentlicher Urkunde
 
 (EÖBV-EJPD)
 
-vom 8. Dezember 2017 (Stand am 1. Februar 2018)
+vom 8. Dezember 2017 (Stand am 15. März 2022)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -172,9 +172,7 @@ Das Validatorsystem prüft folgende technische Eigenschaften elektronischer öff
 
 # 10. Abschnitt: Schlussbestimmungen
 
-###### Art. 18 Übergangsbestimmung für Dritte
-
-Urkundspersonen, die Zulassungsbestätigungen über einen Dritten abrufen (Art. 9 Abs. 1), können sich bis zum 31. Dezember 2022 statt gegenüber dem UPReg (Art. 11 Bst. b) gegenüber dem Dritten identifizieren.
+###### Art. 18[^4]
 
 ###### Art. 19 Übergangsbestimmung für die Überprüfung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen ohne elektronische Zulassungsbestätigung (Art. 26 EÖBV)
 
@@ -191,7 +189,7 @@ Zusätzlich prüfen sie visuell, ob:
 
 ###### Art. 20 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EJPD vom 25. Juni 2013[^4] über die elektronische öffentliche Beurkundung wird aufgehoben.
+Die Verordnung des EJPD vom 25. Juni 2013[^5] über die elektronische öffentliche Beurkundung wird aufgehoben.
 
 ###### Art. 21 Inkrafttreten
 
@@ -201,9 +199,7 @@ Anhang 1
 
 (Art. 2)
 
-# Technische Anforderungen an Schnittstellen, über die dem UPReg Daten über Urkundspersonen aus anderen Systemen geliefert werden
-
-***Version 1***
+# Technische Anforderungen an Schnittstellen, über die dem UPReg Daten über Urkundspersonen aus anderen Systemen geliefert werden (Version 2)[^6]
 
 Anhang 2
 
@@ -211,7 +207,7 @@ Anhang 2
 
 # Anerkannte elektronische Dateiformate
 
-| Bezeichnung des Dateiformats | Zugrunde liegende technische Norm[^5] |
+| Bezeichnung des Dateiformats | Zugrunde liegende technische Norm[^7] |
 |---|---|
 | PDF/A-1 | SN EN ISO 19005-1, 2005, Dokumentenmanagement – Elektronisches Dokumentendateiformat für Langzeitarchivierung – Teil 1: Verwendung von PDF 1.4 (PDF/A-1) |
 | PDF/A-2 | SN EN ISO 19005-2, 2011, Dokumenten-Management – Elektronisches Dokumenten-Dateiformat für die Langzeitarchivierung – Teil 2: Anwendung der ISO 32000-1 (PDF/A-2) |
@@ -220,12 +216,13 @@ Anhang 3
 
 (Art. 10 Abs. 1)
 
-# Technische Anforderungen zur Vermittlung des Zugriffs auf das UPReg
-
-***Version 1***
+# Technische Anforderungen zur Vermittlung des Zugriffs auf das UPReg (Version 2)[^8]
 
 [^1]: SR 211.435.1
 [^2]: SR 943.03
 [^3]: SR 943.03
-[^4]: [AS 2013 2347]
-[^5]: Die technischen Normen kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder eingesehen werden beim Bundesamt für Justiz, Bundesrain 20, 3003 Bern.
+[^4]: Aufgehoben durch Ziff. I der V des EJPD vom 14. Febr. 2022, mit Wirkung seit 15. März 2022 (AS 2022 154).
+[^5]: [AS 2013 2347]
+[^6]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Wirtschaft > Digitalisierung im Beurkundungsrecht > Geltendes Recht konsultiert werden.
+[^7]: Die technischen Normen kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder eingesehen werden beim Bundesamt für Justiz, Bundesrain 20, 3003 Bern.
+[^8]: Der Text dieses Anhangs wird weder in der AS noch in der SR veröffentlicht. Die Verordnung einschliesslich des Anhangs kann via Internet unter www.bj.admin.ch > Wirtschaft > Digitalisierung im Beurkundungsrecht > Geltendes Recht konsultiert konsultiert werden.
