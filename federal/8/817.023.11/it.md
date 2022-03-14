@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordinanza del DFI del 15 agosto 2012 concernente la sicurezza dei giocattoli (Ordinanza sui giocattoli, OSG)"
 short: "OSG"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2012-573-20210801-it-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2012-573-20220315-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente la sicurezza dei giocattoli
 
 (Ordinanza sui giocattoli, OSG)
 
-del 15 agosto 2012 (Stato 1° agosto 2021)
+del 15 agosto 2012 (Stato 15 marzo 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -59,7 +59,9 @@ Nella presente ordinanza s’intende per:
 |  | Espressione nella direttiva 2009/48/CE | Espressione nella presente ordinanza |
 |---|---|---|
 | a. | Espressioni in tedesco: |  |
-|  | *Bereitstellung auf dem Markt / auf dem Markt bereitstellen* *Inverkehrbringen*<br> *Einführer* | *Inverkehrbringen / in Verkehr bringen* *Erstmaliges Inverkehrbringen / erstmalig in Verkehr bringen* *Importeur* |
+|  | *Bereitstellung auf dem Markt / auf dem Markt bereitstellen* | *Inverkehrbringen / in Verkehr**bringen* |
+|  | *Inverkehrbringen* | *Erstmaliges Inverkehrbringen /**erstmalig**in Verkehr bringen* |
+|  | *Einführer* | *Importeur* |
 |  | *Gemisch* | *Zubereitung* |
 | b. | Espressioni in francese: |  |
 |  | *mise à dispostion sur le marché* | *mise sur le marché* |
@@ -341,7 +343,8 @@ L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) aggiorna
 
 - a. gli allegati 1–3, 5 e 6 conformemente alla direttiva 2009/48/CE[^19] nella versione in vigore nell’Unione europea;
 - b. l’allegato 4 conformemente alle norme armonizzate a livello internazionale.
-- [tab] <sup>2</sup> Può definire disposizioni transitorie in relazione all’aggiornamento.
+
+<sup>2</sup> Può definire disposizioni transitorie in relazione all’aggiornamento.
 
 # Sezione 11: Disposizioni finali
 
@@ -384,6 +387,10 @@ I giocattoli che non corrispondono alla modifica del 12 marzo 2018 della present
 ###### Art. 25f[^26] Disposizione transitoria della modifica del 30 giugno 2021 relativa all’allegato 2
 
 I giocattoli non conformi alla modifica del 30 giugno 2021 relativa all’allegato 2 della presente ordinanza possono essere importati e fabbricati secondo il diritto anteriore sino al 31 luglio 2022. Essi possono essere forniti ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 25g[^27] Disposizione transitoria della modifica del 14 febbraio 2022
+
+I giocattoli che non sono conformi alla modifica del 14 febbraio 2022 relativa all’allegato 2 possono essere importati e fabbricati secondo il diritto anteriore fino al 14 marzo 2023. Possono essere consegnati ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 26 Entrata in vigore
 
@@ -478,7 +485,7 @@ Allegato 2
   - b. non sono facilmente infiammabili (la fiamma si spegne non appena è rimossa la causa di incendio);
   - c. qualora prendano fuoco, bruciano lentamente, di modo che il fuoco può propagarsi solo lentamente;
   - d. indipendentemente dalla composizione chimica del giocattolo, sono progettati in modo da ritardare meccanicamente il processo di combustione.
-- 2. I giocattoli che, per ragioni indispensabili al loro funzionamento, contengono sostanze o preparati rispondenti ai criteri di classificazione di cui al numero 1 dell’appendice B della direttiva 2009/48/CE[^27] non possono contenere sostanze o preparati che possono divenire infiammabili in seguito alla perdita di componenti volatili non infiammabili. Tali sostanze o preparati indispensabili al loro funzionamento possono essere contenute in particolare in materiali e attrezzature per esperimenti chimici, modellistica, modellamento di plastilina o argilla, smaltatura, fotografia o per altre attività analoghe.
+- 2. I giocattoli che, per ragioni indispensabili al loro funzionamento, contengono sostanze o preparati rispondenti ai criteri di classificazione di cui al numero 1 dell’appendice B della direttiva 2009/48/CE[^28] non possono contenere sostanze o preparati che possono divenire infiammabili in seguito alla perdita di componenti volatili non infiammabili. Tali sostanze o preparati indispensabili al loro funzionamento possono essere contenute in particolare in materiali e attrezzature per esperimenti chimici, modellistica, modellamento di plastilina o argilla, smaltatura, fotografia o per altre attività analoghe.
 - 3. I giocattoli diversi dalle capsule a percussione per giocattoli non devono essere esplosivi né contenere elementi o sostanze che possano esplodere in caso di uso conformemente alla loro destinazione o prevedibile in considerazione del comportamento abituale dei bambini.
 - 4.
   I giocattoli non devono contenere sostanze o preparati che:
@@ -489,20 +496,20 @@ Allegato 2
 ## 3. Proprietà chimiche
 
 - 1. I giocattoli non devono presentare il rischio di compromettere la salute umana a causa dell’esposizione alle sostanze o ai preparati chimici di cui sono costituiti o in essi contenuti.
-- 2. I giocattoli che sono essi stessi sostanze o preparati devono inoltre essere conformi alle disposizioni dell’ordinanza del 5 giugno 2015[^28] sui prodotti chimici (OPChim) relative alla classificazione, all’imballaggio e all’etichettatura, sempre che siano applicabili.
+- 2. I giocattoli che sono essi stessi sostanze o preparati devono inoltre essere conformi alle disposizioni dell’ordinanza del 5 giugno 2015[^29] sui prodotti chimici (OPChim) relative alla classificazione, all’imballaggio e all’etichettatura, sempre che siano applicabili.
 - 3. Le sostanze classificate come cancerogene, mutagene o tossiche per la riproduzione (CMR) delle categorie 1A, 1B o 2 conformemente alla versione del regolamento (CE) n. 1272/2008 di cui all’allegato 2 numero 1 OPChim non possono essere utilizzate in nessuna parte dei giocattoli.
-- 4. Si può derogare al numero 3 nel quadro delle disposizioni dell’allegato II numeri III.4 e III.5 della direttiva 2009/48/CE[^29].
-- 5. I numeri 3 e 4 non si applicano ai giocattoli e alle loro parti contenenti nichel nell’acciaio inossidabile nonché alle parti con nichel destinate a condurre la corrente elettrica. Ai giocattoli con parti nichelate che vengono direttamente a contatto con la pelle per periodi prolungati si applicano i capoversi 1 e 2 dell’articolo 2 dell’ordinanza del 23 novembre 2005[^30] sugli oggetti che vengono a contatto con il corpo umano.
-- 6. I numeri 3 e 4 non si applicano ai materiali che rientrano nel campo di applicazione delle disposizioni del regolamento (CE) n. 1935/2004[^31] e sono conformi ai requisiti corrispondenti.
+- 4. Si può derogare al numero 3 nel quadro delle disposizioni dell’allegato II numeri III.4 e III.5 della direttiva 2009/48/CE[^30].
+- 5. I numeri 3 e 4 non si applicano ai giocattoli e alle loro parti contenenti nichel nell’acciaio inossidabile nonché alle parti con nichel destinate a condurre la corrente elettrica. Ai giocattoli con parti nichelate che vengono direttamente a contatto con la pelle per periodi prolungati si applicano i capoversi 1 e 2 dell’articolo 2 dell’ordinanza del 23 novembre 2005[^31] sugli oggetti che vengono a contatto con il corpo umano.
+- 6. I numeri 3 e 4 non si applicano ai materiali che rientrano nel campo di applicazione delle disposizioni del regolamento (CE) n. 1935/2004[^32] e sono conformi ai requisiti corrispondenti.
 - 7.
   Fatta salva l’applicazione dei numeri 3 e 4, per le nitrosammine e le sostanze nitrosabili nei giocattoli destinati ai bambini di età inferiore a 36 mesi o in giocattoli destinati ad essere portati alla bocca si applicano i seguenti valori limite nella prova di migrazione:
   - a. nitrosammine: 0,05 mg/kg
   - b. sostanze nitrosabili: 1 mg/kg
-- 8. I giocattoli cosmetici, come i cosmetici per le bambole, devono rispettare anche le prescrizioni dell’ordinanza del DFI del 16 dicembre 2016[^32] sui cosmetici (OCos).
+- 8. I giocattoli cosmetici, come i cosmetici per le bambole, devono rispettare anche le prescrizioni dell’ordinanza del DFI del 16 dicembre 2016[^33] sui cosmetici (OCos).
 - 9. Fragranze allergizzanti
   - a. I giocattoli non devono contenere le seguenti fragranze allergizzanti. La presenza di tracce di queste fragranze è consentita purché tecnicamente inevitabile in base alle norme di «buona fabbricazione» e non superi i 100 mg/kg:
 
-| Numero | Fragranze allergizzanti | Numero CAS[^33] |
+| Numero | Fragranze allergizzanti | Numero CAS[^34] |
 |---|---|---|
 | (1) | Olio di radice di enula (Inula helenium) | 97676-35-2 |
 | (2) | Allil isotiocianato | 57-06-7 |
@@ -513,7 +520,7 @@ Allegato 2
 | (7) | Maleato di dietile | 141-05-9 |
 | (8) | Diidrocumarina | 119-84-6 |
 | (9) | 2,4-diidrossi-3-metil-benzaldeide | 6248-20-0 |
-| (10) | ... |  |
+| (10) | 3,7-dimetil-2-octen-1-olo (6,7-diidrogeraniolo) | 40607-48-5 |
 | (11) | 4,6-dimetil-8-terz-butil-cumarina | 17874-34-9 |
 | (12) | Citraconato di dimetile | 617-54-9 |
 | (13) | 7,11-dimetil-4,6,10-dodecatrien-3-one | 26651-96-7 |
@@ -576,7 +583,7 @@ Allegato 2
 | (7) | Liliale | 80-54-6 |
 | (8) | d-limonene | 5989-27-5 |
 | (9) | Linaiolo | 78-70-6 |
-| (10) | Metileptin carbonato | 111-12-6 |
+| (10) | ... |  |
 | (11) | 3-metil-4-(2,6,6-trimetil-2-cicloesen-1-il)-3-buten-2-one | 127-51-5 |
 | (12) | Acetilcedrene | 32388-55-9 |
 | (13) | Salicilato di amile | 2050-08-0 |
@@ -644,7 +651,7 @@ Allegato 2
   - a.
     Le fragranze di cui al numero 9 lettera a numeri 41−55 e al numero 9 lettera b numeri 1−11 possono essere usate nei giochi olfattivi da tavolo, nei kit cosmetici e nei giochi gustativi, a condizione che:
     - 1. tali fragranze siano chiaramente indicate sull’imballaggio e l’imballaggio sia munito dell’avvertenza di cui all’allegato 3 parte B numero 10;
-    - 2. i prodotti che il bambino può realizzare in base alle istruzioni per l’uso siano conformi ai requisiti dell’OCos[^34]; e
+    - 2. i prodotti che il bambino può realizzare in base alle istruzioni per l’uso siano conformi ai requisiti dell’OCos[^35]; e
     - 3. tali fragranze siano conformi alle disposizioni concernenti gli aromi nei prodotti alimentari.
   - b. I giochi olfattivi da tavolo, i kit cosmetici e i giochi gustativi non devono essere usati da bambini di età inferiore ai 36 mesi. Questi giocattoli devono essere muniti dell’avvertenza di cui all’allegato 3 parte B numero 1.
 - 11.
@@ -675,9 +682,9 @@ Allegato 2
 
 - b. Questi valori limite non si applicano ai giocattoli e ai loro componenti per i quali – in ragione della loro accessibilità, della loro funzione, del loro volume o della loro massa – è escluso chiaramente qualsiasi pericolo dovuto alle azioni di succhiare, leccare, ingerire o al contatto prolungato con la cute in caso di uso conformemente alla loro destinazione o prevedibile in considerazione del comportamento abituale dei bambini.
 
-- 12. Fatta salva l’applicazione dei numeri 1–3, i giocattoli non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di bis(2-etilesile) (DEHP[^35]), ftalato di dibutile (DBP[^36]), ftalato di diisobutil (DIBP[^37]) e ftalato di butilbenzile (BBP[^38]). I giocattoli che possono essere messi in bocca dai bambini non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP[^39]), ftalato di diisodecile (DIDP[^40]) e ftalato di diottile (DNOP[^41]).
+- 12. Fatta salva l’applicazione dei numeri 1–3, i giocattoli non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di bis(2-etilesile) (DEHP[^36]), ftalato di dibutile (DBP[^37]), ftalato di diisobutil (DIBP[^38]) e ftalato di butilbenzile (BBP[^39]). I giocattoli che possono essere messi in bocca dai bambini non devono contenere più dello 0,1 per cento in massa (valore limite addizionato) dei seguenti esteri dell’acido ftalico: ftalato di diisononile (DINP[^40]), ftalato di diisodecile (DIDP[^41]) e ftalato di diottile (DNOP[^42]).
 - 13. I giocattoli e i loro componenti non devono contenere più di 5 mg/kg di benzolo biodisponibile.
-- 14. I giocattoli, inclusi i giochi di attività, non possono essere immessi in commercio se uno dei loro componenti di gomma o di materia plastica che – in condizioni d’uso normali o ragionevolmente prevedibili – entra in contatto diretto e prolungato oppure ripetuto e a breve termine con la pelle umana o con la cavità orale contiene oltre 0,5 mg/kg di uno degli idrocarburi policiclici aromatici (IPA) elencati nell’allegato 2.9 numero 2 capoverso 1 lettera d dell’ordinanza del 18 maggio 2005[^42] sulla riduzione dei rischi inerenti ai prodotti chimici.
+- 14. I giocattoli, inclusi i giochi di attività, non possono essere immessi in commercio se uno dei loro componenti di gomma o di materia plastica che – in condizioni d’uso normali o ragionevolmente prevedibili – entra in contatto diretto e prolungato oppure ripetuto e a breve termine con la pelle umana o con la cavità orale contiene oltre 0,5 mg/kg di uno degli idrocarburi policiclici aromatici (IPA) elencati nell’allegato 2.9 numero 2 capoverso 1 lettera d dell’ordinanza del 18 maggio 2005[^43] sulla riduzione dei rischi inerenti ai prodotti chimici.
 - 15. Per le sostanze chimiche utilizzate nei giocattoli destinati a bambini di età inferiore ai 36 mesi o in altri giocattoli destinati a essere messi in bocca si applicano i seguenti specifici valori limite:
 
 | Sostanza | Numero CAS | Valore limite |
@@ -685,7 +692,7 @@ Allegato 2
 | TCEP | 115-96-8 | 5 mg/kg (valore limite per il contenuto) |
 | TCPP | 13674-84-5 | 5 mg/kg (valore limite per il contenuto) |
 | TDCP | 13674-87-8 | 5 mg/kg (valore limite per il contenuto) |
-| Bisfenolo A | 80-05-7 | 0,04 mg/l (valore limite di migrazione) <br>secondo le procedure conformi alle norme EN 71-10:2005 e EN 71-11:2005[^43] |
+| Bisfenolo A | 80-05-7 | 0,04 mg/l (valore limite di migrazione) <br>secondo le procedure conformi alle norme EN 71-10:2005 e EN 71-11:2005[^44] |
 | 1,2-benzisotiazol-3(2H)-one | 2634-33-5 | 5 mg/kg (tenore limite) in materiali a base acquosa per giocattoli, conformemente ai metodi di cui alle norme EN 71-10:2005 e EN 71-11:2005 |
 | Massa di reazione di: 5-cloro-2-metil-4-isotiazolin-3-one (n. CE 247-500-7) e 2‑metil-2H-isotiazol-3- one (n. CE 220-239-6) (3:1) | 55965-84-9 | 1 mg/kg (tenore limite) in materiali a base acquosa |
 | 5-cloro-2-metilisotiazolin-3(2H)‑one | 26172-55-4 | 0,75 mg/kg (tenore limite) in materiali a base acquosa |
@@ -693,6 +700,7 @@ Allegato 2
 | Fenolo | 108-95-2 | 5 mg/l (limite di migrazione) nei materiali polimerici conformemente ai metodi indicati nelle norme EN 71-10:2005 ed EN 71-11:2005. 10 mg/kg (tenore limite) come conservante conformemente ai metodi indicati nelle norme EN 71-10:2005 ed EN 71-11:2005 |
 | Formammide | 75-12-7 | 20 μg/m<sup>3</sup> (valore limite di emissione) dopo un massimo di 28 giorni dall’inizio della prova di emissione dei materiali per giocattoli in schiuma contenenti oltre 200 mg/kg (valore soglia riferita al contenuto). |
 | Formaldeide | 50-00-0 | 1,5 mg/l (limite di migrazione) nei materiali polimerici per giocattoli 0,1 ml/m<sup>3</sup> (limite di emissione) nei materiali composti a base di legno per giocattoli 30 mg/kg (tenore limite) nei materiali tessili per giocattoli 30 mg/kg (tenore limite) nei cuoi e nelle pelli per giocattoli 30 mg/kg (tenore limite) nei materiali cartacei per giocattoli 10 mg/kg (tenore limite) nei materiali a base acquosa per giocattoli (valore soglia riferita al contenuto) |
+| Anilina | 62-53-3 | 30 mg/kg dopo il taglio riduttivo nei materiali tessili per giocattoli e nei cuoi e nelle pelli per giocattoli 10 mg/kg come anilina libera nelle pitture a dito 30 mg/kg dopo il taglio riduttivo nelle pitture a dito |
 
 ## 4. Proprietà elettriche
 
@@ -716,7 +724,7 @@ Allegato 2
 ## 6. Radioattività
 
 - 1. I giocattoli non devono contenere nuclidi o sostanze radioattivi in forme o proporzioni che possono nuocere alla salute del bambino.
-- 2. Per il resto sono applicabili le disposizioni dell’ordinanza del 22 giugno 1994[^44] sulla radioprotezione.
+- 2. Per il resto sono applicabili le disposizioni dell’ordinanza del 22 giugno 1994[^45] sulla radioprotezione.
 
 Allegato 3
 
@@ -766,9 +774,9 @@ Se necessario per l’uso sicuro, le avvertenze devono contenere le opportune re
 
 - 4.1 Un giocattolo chimico è un giocattolo destinato alla manipolazione diretta di sostanze e preparati chimici e destinato a essere utilizzato da bambini di uno specifico gruppo di età sotto la sorveglianza di un adulto.
 - 4.2 L’imballaggio dei giocattoli chimici deve recare la seguente avvertenza:
-- «Avvertenza. Non adatto a bambini di età inferiore a … anni[^45]. Da usare sotto la sorveglianza di un adulto.»
+- «Avvertenza. Non adatto a bambini di età inferiore a … anni[^46]. Da usare sotto la sorveglianza di un adulto.»
 - 4.3 Le istruzioni per l’uso dei giocattoli contenenti sostanze o preparati pericolosi devono attirare l’attenzione sulla natura pericolosa di tali sostanze o preparati. Esse devono contenere una descrizione delle misure precauzionali che l’utilizzatore deve adottare durante l’uso. Esse devono segnalare i pericoli a cui si espone l’utilizzatore in caso di mancato rispetto di tali misure. Questi pericoli devono essere descritti brevemente. Devono essere indicate le misure di pronto soccorso necessarie in caso di incidenti gravi che possono verificarsi durante l’uso di questo tipo di giocattoli. Va altresì indicato che il giocattolo deve essere tenuto fuori dalla portata dei bambini al di sotto di una certa età. Tale età è stabilita dal fabbricante.
-- 4.4 Sono fatte salve le disposizioni dell’OPChim[^46] concernenti la classificazione, l’imballaggio e la caratterizzazione delle sostanze e dei preparati.
+- 4.4 Sono fatte salve le disposizioni dell’OPChim[^47] concernenti la classificazione, l’imballaggio e la caratterizzazione delle sostanze e dei preparati.
 - 4.5 Sono considerati giocattoli chimici in particolare i set di inclusione, i laboratori in miniatura di ceramica, di smaltatura o fotografia e i giocattoli analoghi che durante l’uso danno luogo a reazioni chimiche o ad analoghe trasformazioni della sostanza.
 
 ### 5. Pattini, pattini a rotelle, pattini in linea, skateboard, monopattini e biciclette giocattolo destinati ai bambini
@@ -811,21 +819,24 @@ Allegato 4
 
 (art. 8)
 
-# Norme tecniche per la sicurezza dei giocattoli[^47]
+# Norme tecniche per la sicurezza dei giocattoli<sup>[^48]</sup>
 
-| Numero | Titolo |
-|---|---|
-| SN EN 71-1:2015 + A1:2018 | Sicurezza dei giocattoli – Parte 1: Proprietà meccaniche e fisiche |
-| SN EN 71-2:2011 con corrigendum A1:2014 | Sicurezza dei giocattoli – Parte 2: Infiammabilità |
-| SN EN 71-3:2019 | Sicurezza dei giocattoli – Parte 3: Migrazione di alcuni elementi |
-| SN EN 71-4:2013 | Sicurezza dei giocattoli – Parte 4: Set sperimentali per chimica e attività connesse |
-| SN EN 71-5:2016 | Sicurezza dei giocattoli – Parte 5: Giochi chimici (set), esclusi i set sperimentali per chimica |
-| SN EN 71-7:2014 + A2:2018 | Sicurezza dei giocattoli – Parte 7: Pitture a dito – Requisiti e metodi di prova |
-| SN EN 71-8:2018 | Sicurezza dei giocattoli – Parte 8: Altalene, scivoli e giocattoli di attività simili ad uso domestico per interno ed esterno |
-| SN EN 71-12:2013 | Sicurezza dei giocattoli – Parte 12: Nitrosammine e sostanze nitrosabili |
-| SN EN 71-13:2014 | Sicurezza dei giocattoli – Parte 13: Giochi olfattivi da tavolo, kit cosmetici e giochi gustativi |
-| SN EN 71-14:2018 | Sicurezza dei giocattoli – Parte 14: Trampolini per uso domestico |
-| SN EN 62115:2005 con emendamento A2:2011 e corrigendum AC:2011 con emendamento A11:2012 e corrigendum AC:2013 con emendamento A12:2015 | Giocattoli elettrici – sicurezza |
+| Numero | Titolo |  |
+|---|---|---|
+| SN EN 71-1 + A1:2018 | Sicurezza dei giocattoli – Parte 1: Proprietà meccaniche e fisiche |  |
+| SN EN 71-2:2021 | Sicurezza dei giocattoli – Parte 2: Infiammabilità |  |
+| SN EN 71-3+A1:2021 | Sicurezza dei giocattoli – Parte 3: Migrazione di alcuni elementi |  |
+| SN EN 71-4:2021 | Sicurezza dei giocattoli – Parte 4: Set sperimentali per chimica e attività connesse |  |
+| SN EN 71-5:2016 | Sicurezza dei giocattoli – Parte 5: Giochi chimici (set), esclusi i set sperimentali per chimica |  |
+| SN EN 71-7+ A3: 2020 | Sicurezza dei giocattoli – Parte 7: Pitture a dito – Requisiti e metodi di prova |  |
+| SN EN 71-8:2018 | Sicurezza dei giocattoli – Parte 8: giocattoli di attività ad uso domestico |  |
+| SN EN 71-12:2017 | Sicurezza dei giocattoli – Parte 12: Nitrosammine e sostanze <br>N-nitrosabili Nota informativa: i valori limite della clausola 4.2, tabella 2, lettera a della norma «SN EN 71-12, 2017, Sicurezza dei giocattoli – Parte 12: Nitrosammine e sostanze N-nitrosabili» sono inferiori ai valori limite da rispettare indicati nell’allegato 2 capitolo 3 numero 7 OSG. In particolare, i valori interessati sono i seguenti: SostanzaNorma SN EN 71-12:2017OSGN-nitrosamine0,01 mg/kg0,05 mg/kgSostanze<br>N-nitrosabili0,1 mg/kg1 mg/kg |  |
+| Sostanza | Norma SN EN 71-12:2017 | OSG |
+| N-nitrosamine | 0,01 mg/kg | 0,05 mg/kg |
+| Sostanze<br>N-nitrosabili | 0,1 mg/kg | 1 mg/kg |
+| SN EN 71-13:2021 | Sicurezza dei giocattoli – Parte 13: Giochi olfattivi da tavolo, kit cosmetici e giochi gustativi |  |
+| SN EN 71-14:2019 | Sicurezza dei giocattoli – Parte 14: Trampolini per uso domestico |  |
+| SN EN 62115:2005:2020 con emendamento A2:2011 | Giocattoli elettrici – sicurezza |  |
 
 Allegato 5
 
@@ -850,7 +861,7 @@ Allegato 6
 
 # Dichiarazione di conformità
 
-La dichiarazione di conformità deve contenere almeno gli elementi indicati nei moduli applicabili di cui all’allegato II della decisione n. 768/2008/CE[^48] nonché i seguenti elementi:
+La dichiarazione di conformità deve contenere almeno gli elementi indicati nei moduli applicabili di cui all’allegato II della decisione n. 768/2008/CE[^49] nonché i seguenti elementi:
 
 - 1. n. … (numero d’identificazione del giocattolo);
 - 2. nome ed indirizzo del fabbricante o del suo rappresentante autorizzato;
@@ -883,32 +894,33 @@ La dichiarazione di conformità deve contenere almeno gli elementi indicati nei 
 [^17]: RS 946.51
 [^18]: Nuovo testo giusta il n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1525).
 [^19]: Direttiva 2009/48/CE del Parlamento europeo e del Consiglio, del 18 giugno 2009, sulla sicurezza dei giocattoli, GU L 170 del 30.06.2009, pag. 1.
-[^20]: [RU 2002 1082, 2003 3733, 2005 3389 n. II 4 6585, 2006 5157, 2008 4647, 2009 3575, 2011 303]
+[^20]: [RU 2002 1082; 2003 3733; 2005 3389 n. II 4, 6585; 2006 5157; 2008 4647; 2009 3575; 2011 303]
 [^21]: Introdotto dal n. I dell’O dell’UFSP del 25 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 5297).
 [^22]: Introdotto dal n. I dell’O dell’USAV del 14 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3459).
 [^23]: Introdotto dal n. I dell’O del DFI del 16 dic. 2016, in vigore dal 1° mag. 2017 (RU 2017 1525).
 [^24]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1575).
 [^25]: Introdotto dal n. I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3367).
 [^26]: Introdotto dal n. I dell’O dell’USAV del 30 giu. 2021, in vigore dal 1° ago. 2021 (RU 2021 425).
-[^27]: Cfr. nota all’art. 13 cpv. 1 lett. a.
-[^28]: RS 813.11
-[^29]: Cfr. nota all’art. 13 cpv. 1 lett. a.
-[^30]: RS 817.023.41
-[^31]: Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio, del 27 ott. 2004, riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE. Versione GU L 338 del 13.11.2004, pag. 4.
-[^32]: RS 817.032.31
-[^33]: Chemical Abstract Service (CAS)
-[^34]: RS 817.023.31
-[^35]: N. CAS 117-81-7; n. EINECS (European Inventory of Existing Commercial Chemical Substances) 204-211-0
-[^36]: N. CAS 84-74-2; n. EINECS 201-557-4
-[^37]: N. CAS 84-69-5; n. EINECS 201-553-2
-[^38]: N. CAS 85-68-7; n. EINECS 201-622-7
-[^39]: N. CAS 28553-12-0 e 68515-48-0; n. EINECS 249-079-5 e 271-090-9
-[^40]: N. CAS 26761-40-0 e 68515-49-1; n. EINECS 247-977-1 e 271-091-4
-[^41]: N. CAS 117-84-0; n. EINECS 204-214-7
-[^42]: RS 814.81
-[^43]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^44]: [RU 1994 1947, 1995 4959 n. II 2, 1996 2129, 2000 107 934 2894, 2001 3294 n. II 7, 2005 601 all. 7 n. 3 2885 all. n. 7, 2007 1469 all. 4 n. 44 5651, 2008 3153 art. 10 n. 2 5747 all. n. 22, 2010 5191 art. 20 n. 4 5395 all. 2 n. II 3, 2011 5227 n. I 2.7, 2012 7065 n. I 5 7157, 2013 3041 n. I 5 3407 all. 6 n. 3; RU 2017 4261 art. 200]. Vedi ora l’O del 26 apr. 2017 (RS 814.501).
-[^45]: L’età è stabilita dal fabbricante.
-[^46]: RS 813.11
-[^47]: Le norme possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
-[^48]: Cfr. nota all’art. 11 cpv. 1 lett. a.
+[^27]: Introdotto dal n. I dell’O dell’USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 125).
+[^28]: Cfr. nota all’art. 13 cpv. 1 lett. a.
+[^29]: RS 813.11
+[^30]: Cfr. nota all’art. 13 cpv. 1 lett. a.
+[^31]: RS 817.023.41
+[^32]: Regolamento (CE) n. 1935/2004 del Parlamento europeo e del Consiglio, del 27 ott. 2004, riguardante i materiali e gli oggetti destinati a venire a contatto con i prodotti alimentari e che abroga le direttive 80/590/CEE e 89/109/CEE. Versione GU L 338 del 13.11.2004, pag. 4.
+[^33]: RS 817.032.31
+[^34]: Chemical Abstract Service (CAS)
+[^35]: RS 817.023.31
+[^36]: N. CAS 117-81-7; n. EINECS (European Inventory of Existing Commercial Chemical Substances) 204-211-0
+[^37]: N. CAS 84-74-2; n. EINECS 201-557-4
+[^38]: N. CAS 84-69-5; n. EINECS 201-553-2
+[^39]: N. CAS 85-68-7; n. EINECS 201-622-7
+[^40]: N. CAS 28553-12-0 e 68515-48-0; n. EINECS 249-079-5 e 271-090-9
+[^41]: N. CAS 26761-40-0 e 68515-49-1; n. EINECS 247-977-1 e 271-091-4
+[^42]: N. CAS 117-84-0; n. EINECS 204-214-7
+[^43]: RS 814.81
+[^44]: I testi delle norme menzionate possono essere consultati gratuitamente od ottenuti a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
+[^45]: [RU 1994 1947; 1995 4959 n. II 2; 1996 2129; 2000 107, 934, 2894; 2001 3294 n. II 7; 2005 601 all. 7 n. 3, 2885 all. n. 7; 2007 1469 all. 4 n. 44, 5651; 2008 3153 art. 10 n. 2, 5747 all. n. 22; 2010 5191 art. 20 n. 4, 5395 all. 2 n. II 3; 2011 5227 n. I 2.7; 2012 7065 n. I 5, 7157; 2013 3041 n. I 5, 3407 all. 6 n. 3. RU 2017 4261 art. 200]. Vedi ora l’O del 26 apr. 2017 (RS 814.501).
+[^46]: L’età è stabilita dal fabbricante.
+[^47]: RS 813.11
+[^48]: Le norme citate possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normazione (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^49]: Cfr. nota all’art. 11 cpv. 1 lett. a.
