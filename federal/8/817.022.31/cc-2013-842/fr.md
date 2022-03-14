@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/842"
 title: "Ordonnance du DFI du 25 novembre 2013 sur les additifs admis dans les denrées alimentaires (Ordonnance sur les additifs, OAdd)"
 short: "OAdd"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2013-842-20200701-fr-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2013-842-20220315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les additifs admis dans les denrées alimentaires
 
 (Ordonnance sur les additifs, OAdd)
 
-du 25 novembre 2013 (Etat le 1<sup>er</sup> juillet 2020)
+du 25 novembre 2013 (Etat le 15 mars 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -237,6 +237,10 @@ L’ordonnance du 22 juin 2007 sur les additifs[^28] est abrogée.
 
 Les denrées alimentaires non conformes à la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2021 et remises au consommateur jusqu’à épuisement des stocks.
 
+###### Art. 13c[^31] Disposition transitoire relative à la modification du 14 février 2022
+
+Les denrées alimentaires non conformes à la modification du 14 février 2022 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 14 septembre 2022 et remises au consommateur jusqu’à épuisement des stocks.
+
 ###### Art. 14 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
@@ -323,7 +327,6 @@ Annexe 1a
 | 162 | Rouge de betterave | Bétanine |
 | 163 | Anthocyanes | Si une quantité maximale autorisée d’aluminium provenant de laques aluminiques est définie dans la liste des applications, les laques aluminiques formées à partir de ce colorant sont également autorisées. |
 | 170 | Carbonate de calcium |  |
-| 171 | Dioxyde de titane |  |
 | 172 | Oxyde et hydroxyde de fer |  |
 | 173 | Aluminium | ne doit pas être remis directement au consommateur |
 | 174 | Argent |  |
@@ -786,7 +789,6 @@ Annexe 2
 | 162 | Rouge de betterave |
 | 163 | Anthocyanes |
 | 170 | Carbonate de calcium |
-| 171 | Dioxyde de titane |
 | 172 | Oxyde et hydroxyde de fer |
 
 ## Groupe III:colorants alimentaires avec limite maximale combinée
@@ -2550,7 +2552,7 @@ Sauf disposition contraire, les quantités maximales de colorants sont celles qu
 |  | E 251–E 252 | Nitrates | 250 | (7) Quantité maximale qui peut être ajoutée lors de la fabrication, exprimée en NaNO2 ou NaNO3; (40) Sans nitrites ajoutés.; (49) Les quantités maximales d’utilisation sont dérivées des quantités maximales d’utilisation de ses constituants, l’aspartame (E 951) et l’acésulfame-K (E 950). | Uniquement bacon, filet de bacon et produits similaires: le produit est immergé dans la saumure pendant 4 à 5 jours à une température de 5 à 7 °C, il est soumis habituellement à une maturation pendant 24 à 40 heures à une température de 22 °C, il est éventuellement fumé pendant 24 heures à une température de 20 à 25 °C puis entreposé pendant 3 à 6 semaines à une température de 12 à 14 °C. |
 |  | E 251–E 252 | Nitrates | 250 | (39) Quantité maximale, quantité à la fin du processus de production, exprimée en NaNO2ou NaNO3 | Uniquement jambon cru, saumuré par immersion et produits similaires; La durée de saumurage dépend de la forme et du poids des morceaux de viande: elle est approximativement de 2 jours/kg; vient ensuite la stabilisation/maturation. |
 |  | E 251–E 252 | Nitrates | 10 | (39) Quantité maximale, quantité à la fin du processus de production, exprimée en NaNO2ou NaNO3; (59) Des nitrates peuvent être présents dans certains produits à base de viande traités thermiquement, en raison de la conversion naturelle des nitrites en nitrates dans un milieu de faible acidité. | Uniquement cured tongue: immersion dans la saumure durant au moins 4 jours et précuisson |
-| 08.3.4.2 Produits traditionnels traités en salaison sèche. (Le processus de salaison à sec consiste en l’application d’une saumure sèche contenant des nitrites et/ou des nitrates, du sel et d’autres composants à la surface de la viande, puis en une période de stabilisation/maturation.) | E 249–E 250 |  |  |  |  |
+| 08.3.4.2 Produits traditionnels traités en salaison sèche. (Le processus de salaison à sec consiste en l’application d’une saumure sèche contenant des nitrites et/ou des nitrates, du sel et d’autres composants à la surface de la viande, puis en une période de stabilisation/maturation.) |  |  |  |  |  |
 |  | E 249–E 250 | Nitrites | 50 | (39) Quantité maximale, quantité à la fin du processus de production, exprimée en NaNO2ou NaNO3 | Uniquement jambon cru, saumuré à sec et produits similaires: la durée de salaison dépend de la forme et du poids des morceaux de viande et est approximativement de 10 à 14 jours; vient ensuite la stabilisation/maturation. |
 |  | E 249–E 250 | Nitrites | 175 | (39) Quantité maximale, quantité à la fin du processus de production, exprimée en NaNO2ou NaNO3 | Uniquement dry cured bacon et produits similaires: salaison à sec suivie d’une maturation pendant au moins 4 jours. |
 |  | E 249–E 250 | Nitrites | 100 | (39) Quantité maximale, quantité à la fin du processus de production, exprimée en NaNO2ou NaNO3 | Uniquement dry cured ham et produits similaires: salaison à sec suivie d’une maturation pendant au moins 4 jours. |
@@ -2656,9 +2658,6 @@ Sauf disposition contraire, les quantités maximales de colorants sont celles qu
 |  | E 163 | Anthocyanes | BPF |  | Uniquement crustacés précuits |
 |  | E 163 | Anthocyanes | BPF | (37) Maximum employés seuls ou pour le mélange de E 100, E 102, E 120, E 151, E 160e. | Uniquement poisson fumé |
 |  | E 170 | Carbonate de calcium | BPF |  | Uniquement pâtes de poisson et de crustacés |
-|  | E 171 | Dioxyde de titane | BPF |  | Uniquement pâtes de poisson et de crustacés |
-|  | E 171 | Dioxyde de titane | BPF |  | Uniquement crustacés précuits |
-|  | E 171 | Dioxyde de titane | BPF |  | Uniquement poisson fumé |
 |  | E 172 | Oxyde et hydroxyde de fer | BPF |  | Uniquement pâtes de poisson et de crustacés |
 |  | E 172 | Oxyde et hydroxyde de fer | BPF |  | Uniquement poisson fumé |
 |  | E 200–E 202 | Acide sorbique – <br>sorbate de potassium | 1000 | (1) Les additifs peuvent être ajoutés seuls ou en mélange.; (2) La quantité maximale s’applique à la somme et les quantités sont exprimées en acide libre. | Aspic |
@@ -3014,7 +3013,7 @@ Sauf disposition contraire, les quantités maximales de colorants sont celles qu
 | 13.1 Aliments pour nourrissons et enfants en bas âge |  |  |  |  |  |
 |  | PARTIE INTRODUCTIVE, S’APPLIQUE À TOUTES LES SOUS-CATEGORIES. |  |  |  |  |
 |  | Les quantités maximales d’utilisation indiquées se rapportent aux denrées alimentaires prêtes à la consommation, préparées conformément aux instructions du fabricant. |  |  |  |  |
-|  | Les additifs E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E472c et E 1450 doivent être utilisés conformément aux limites prévues dans les annexes 2, 3, 5 ou 6 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^31]. |  |  |  |  |
+|  | Les additifs E 307, E 325, E 330, E 331, E 332, E 333, E 338, E 340, E 410, E472c et E 1450 doivent être utilisés conformément aux limites prévues dans les annexes 2, 3, 5 ou 6 de l’ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers[^32]. |  |  |  |  |
 | 13.1.1 Préparations pour nourrissons |  |  |  |  |  |
 |  | Note: l’utilisation de souches non pathogènes productrices d’acide lactique L(+) est autorisée dans la fabrication de laits acidifiés |  |  |  |  |
 |  | E 270 | Acide lactique | BPF |  | Uniquement forme L(+) |
@@ -3803,7 +3802,7 @@ Annexe 4
 
 # Critères de pureté spécifiques pour les additifs
 
-Les additifs doivent satisfaire aux critères de pureté spécifiques fixés dans le règlement (UE) n° 231/2012[^32].
+Les additifs doivent satisfaire aux critères de pureté spécifiques fixés dans le règlement (UE) n° 231/2012[^33].
 
 Annexe 5
 
@@ -3873,7 +3872,7 @@ Annexe 5
 | E 551 | Dioxyde de silicium | BPF | Émulsifiants et colorants |
 | E 552 | Silicate de calcium | BPF | Tous les additifs alimentaires |
 | E 553b | Talc | 50 mg/kg dans la préparation de colorants | Colorants |
-| E 555 | Silicate alumino-potassique | 90 % par rapport au pigment | E 171 (dioxyde de titane) et E 172 (oxyde et hydroxyde de fer) |
+| E 555 | Silicate alumino-potassique | 90 %, par rapport au pigment | E 172 (oxyde et hydroxyde de fer) |
 | E 570 | Acides gras | BPF | Tous les additifs alimentaires |
 | E 577 | Gluconate de potassium | BPF | Tous les additifs alimentaires |
 | E 640 | Glycine et son sel de sodium | BPF | Tous les additifs alimentaires |
@@ -4312,7 +4311,7 @@ Partie A: Additifs dans les substances essentielles ou physiologiquement utiles,
 | E 1442 | Phosphate de diamidon hydroxypropylé | BPF | Tous les nutriments | Oui |
 | E 1450 | Octényle succinate d’amidon sodique | BPF | Tous les nutriments | Oui |
 | E 1451 | Amidon oxydé acétylé | BPF | Tous les nutriments | Oui |
-| E 1452 | Octényl succinate d’amidon d’aluminium | 35 000 mg/kg dans la denrée alimentaire finale | Compléments alimentaires au sens de la directive 2002/46/CE<sup>[^33]</sup>, en raison de son utilisation dans les préparations de vitamines à des fins d’encapsulation uniquement | Oui |
+| E 1452 | Octényl succinate d’amidon d’aluminium | 35 000 mg/kg dans la denrée alimentaire finale | Compléments alimentaires au sens de la directive 2002/46/CE<sup>[^34]</sup>, en raison de son utilisation dans les préparations de vitamines à des fins d’encapsulation uniquement | Oui |
 | E 1518 | Triacétate de glycéryle (triacétine) | (voir la note*) | Tous les nutriments | Oui, uniquement comme support |
 | E 1520* | Propanediol-1,2 (propylène glycol) | 1 000 mg/kg dans la denrée alimentaire finale (après transfert) | Tous les nutriments | Oui, uniquement comme support |
 | E 170 | Carbonate de calcium | BPF | Tous les nutriments | Oui |
@@ -4361,7 +4360,7 @@ Annexe 6
 
 ## 1. Listes des denrées alimentaires dans lesquelles le transfert d’un additif n’est pas autorisé
 
-- – Aliments non transformés, sauf préparations de viandes visées à l’art. 3, al. 3 de l’ordonnance du DFI du 23 novembre 2005<sup>[^34]</sup> sur les denrées alimentaires d’origine animale
+- – Aliments non transformés, sauf préparations de viandes visées à l’art. 3, al. 3 de l’ordonnance du DFI du 23 novembre 2005<sup>[^35]</sup> sur les denrées alimentaires d’origine animale
 - – Miel
 - – Huiles et graisses d’origine animale ou végétale non émulsionnées
 - – Beurre
@@ -4442,7 +4441,8 @@ Annexe 7
 [^28]: [RO 2007 2977, 20081291,20092047]
 [^29]: Introduit par le ch. I de l’O de l’OSAV du 14 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3409).
 [^30]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2365).
-[^31]: RS 817.022.104
-[^32]: Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1481, JO L 251 du 5.10.2018, p. 13.
-[^33]: JO L 183 du 12.7.2002, p. 51.
-[^34]: RS 817.022.108
+[^31]: Introduit par le ch. I de l’O de l’OSAV du 14 fév. 2022, en vigueur depuis le 15 mars 2022 (RO 2022 124).
+[^32]: RS 817.022.104
+[^33]: Règlement (UE) n° 231/2012 de la Commission du 9 mars 2012 établissant les spécifications des additifs alimentaires énumérés aux annexes II et III du règlement (CE) n° 1333/2008 du Parlement européen et du Conseil, JO L 83 du 22.3.2012, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1481, JO L 251 du 5.10.2018, p. 13.
+[^34]: JO L 183 du 12.7.2002, p. 51.
+[^35]: RS 817.022.108
