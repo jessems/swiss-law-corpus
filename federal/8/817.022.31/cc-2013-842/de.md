@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/842"
 title: "Verordnung des EDI vom 25. November 2013 über die zulässigen Zusatzstoffe in Lebensmitteln (Zusatzstoffverordnung, ZuV)"
 short: "ZuV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2013-842-20200701-de-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/842/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2013-842-20220315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die zulässigen Zusatzstoffe in Lebensmitteln**[^1]*
 
 (Zusatzstoffverordnung, ZuV)
 
-vom 25. November 2013 (Stand am 1. Juli 2020)
+vom 25. November 2013 (Stand am 15. März 2022)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -174,7 +174,7 @@ Werden Zusatzstoffe oder Zusatzstoffpräparate als solche an Konsumentinnen oder
 
 ###### Art. 9a[^19] Süssungsmittelpräparate, die als solche an Konsumentinnen <br>und Konsumenten abgegeben werden
 
-<sup>1</sup> Werden Süssungsmittelpräparate als solche an Konsumentinnen und Konsumenten abgegeben, so lautet die Sachbezeichnung nach Artikel 3 Absatz 1 Buchstabe a LIV<sup>[^20]</sup> «Süssungsmittel auf Grundlage von ...», gefolgt von der Einzelbezeichnung, wie «Saccharin». Anstelle von «Süssungsmittel» kann «Süssstoff», «Tafelsüssstoff» oder «Tafelsüsse» verwendet werden.
+<sup>1</sup> Werden Süssungsmittelpräparate als solche an Konsumentinnen und Konsumenten abgegeben, so lautet die Sachbezeichnung nach Artikel 3 Absatz 1 Buchstabe a LIV<sup>[^20]</sup> «Süssungsmittel auf Grundlage von …», gefolgt von der Einzelbezeichnung, wie «Saccharin». Anstelle von «Süssungsmittel» kann «Süssstoff», «Tafelsüssstoff» oder «Tafelsüsse» verwendet werden.
 
 <sup>2</sup>
 
@@ -198,7 +198,7 @@ Werden Zusatzstoffe oder Zusatzstoffpräparate nicht als solche an Konsumentinne
 
 # 4. Abschnitt: Informationspflicht[^24]
 
-###### Art. 10 ...[^25]
+###### Art. 10 …[^25]
 
 Hersteller und Verwender von Zusatzstoffen sind verpflichtet:
 
@@ -207,7 +207,7 @@ Hersteller und Verwender von Zusatzstoffen sind verpflichtet:
 
 # 5. Abschnitt: Nachführung der Anhänge[^26]
 
-###### Art. 11 ...[^27]
+###### Art. 11 …[^27]
 
 <sup>1</sup> Das BLV passt die Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 
@@ -236,6 +236,10 @@ Die Zusatzstoffverordnung vom 22. Juni 2007[^30] wird aufgehoben.
 ###### Art. 13b[^32] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 Lebensmittel, die der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 13c[^33] Übergangsbestimmung zur Änderung vom 14. Februar 2022
+
+Lebensmittel, die der Änderung vom 14. Februar 2022 nicht entsprechen, dürfen noch bis zum 14. September 2022 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 14 Inkrafttreten
 
@@ -323,7 +327,6 @@ Anhang 1a
 | 162 | Betanin | Betenrot |
 | 163 | Anthocyane | ist in der Anwendungsliste eine Höchstmenge für Aluminium aus Aluminiumlacken definiert, sind ebenfalls die Aluminiumlacke aus diesen Farbstoffen zugelassen |
 | 170 | Calciumcarbonat |  |
-| 171 | Titandioxid |  |
 | 172 | Eisenoxide und Eisenhydroxide |  |
 | 173 | Aluminium | darf nicht direkt an die Konsumentin oder den Konsumenten abgegeben werden |
 | 174 | Silber |  |
@@ -786,7 +789,6 @@ Anhang 2
 | 162 | Beetenrot |
 | 163 | Anthocyane |
 | 170 | Calciumcarbonat |
-| 171 | Titandioxid |
 | 172 | Eisenoxide und Eisenhydroxide |
 
 ## Gruppe III: Farbstoffe mit kombinierter Höchstmengenbeschränkung
@@ -937,7 +939,7 @@ Anhang 2
 | 340 | Kaliumphosphate |
 | 341 | Calciumphosphate |
 | 343 | Magnesiumphosphate |
-| 450 | Diphosphate[^33] |
+| 450 | Diphosphate[^34] |
 | 451 | Triphosphate |
 | 452 | Polyphosphate |
 
@@ -2659,9 +2661,6 @@ Unter Vorbehalt einer abweichenden Regelung gelten die Höchstmengen von Farbsto
 |  | E 163 | Anthocyane | GHP |  | Nur vorgekochte Krebstiere |
 |  | E 163 | Anthocyane | GHP | (37) Höchstmenge für den Zusatzstoff allein oder Kombinationen von E 100, E 102, E 120, E 151, E 160e. | Nur Räucherfisch |
 |  | E 170 | Calciumcarbonat | GHP |  | Nur Fisch- oder Krebstierpaste |
-|  | E 171 | Titandioxid | GHP |  | Nur Fisch- oder Krebstierpaste |
-|  | E 171 | Titandioxid | GHP |  | Nur vorgekochte Krebstiere |
-|  | E 171 | Titandioxid | GHP |  | Nur Räucherfisch |
 |  | E 172 | Eisenoxide und -hydroxide | GHP |  | Nur Fisch- oder Krebstierpaste |
 |  | E 172 | Eisenoxide und -hydroxide | GHP |  | Nur Räucherfisch |
 |  | E 200–E 202 | Sorbinsäure - Kaliumsorbat | 1000 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Aspik |
@@ -3288,9 +3287,9 @@ Unter Vorbehalt einer abweichenden Regelung gelten die Höchstmengen von Farbsto
 | 14.1.2 Fruchtsäfte und Gemüsesäfte |  |  |  |  |  |
 |  | Gruppe I | Zusatzstoffe |  |  | Nur Gemüsesäfte |
 |  | E 170 | Calciumcarbonat | GHP |  | Nur Traubensaft |
-|  | E 200–E 202 | Sorbinsäure - Kaliumsorbat | 500 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Nur sød ... saft oder sødet ... saft |
+|  | E 200–E 202 | Sorbinsäure - Kaliumsorbat | 500 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Nur sød … saft oder sødet … saft |
 |  | E 200–E 213 | Sorbinsäure - Kaliumsorbat; Benzoesäure - Benzoate | 2000 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Nur Traubensaft, unvergoren, für sakramentale Verwendung |
-|  | E 210–E 213 | Benzoesäure - Benzoate (BA) | 200 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Nur sød ... saft oder sødet ... saft |
+|  | E 210–E 213 | Benzoesäure - Benzoate (BA) | 200 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Nur sød … saft oder sødet … saft |
 |  | E 220–E 228 | Schwefeldioxid - Sulfite | 70 | (3) Die Höchstmengen werden berechnet als SO2 und beziehen sich auf die Gesamtmenge, aus allen Quellen; ein SO2-Gehalt von nicht mehr als 10 mg/kg bzw. 10 mg/l gilt als nicht vorhanden. | Nur Traubensaft, unvergoren, für sakramentale Verwendung |
 |  | E 220–E 228 | Schwefeldioxid - Sulfite | 50 | (3) Die Höchstmengen werden berechnet als SO2 und beziehen sich auf die Gesamtmenge, aus allen Quellen; ein SO2-Gehalt von nicht mehr als 10 mg/kg bzw. 10 mg/l gilt als nicht vorhanden. | Nur Orangen-, Grapefruit-, Apfel- oder Ananassaft für die Abgabe aus Grossbehältern in Einrichtungen zur Gemeinschaftsverpflegung |
 |  | E 220–E 228 | Schwefeldioxid - Sulfite | 350 | (3) Die Höchstmengen werden berechnet als SO2 und beziehen sich auf die Gesamtmenge, aus allen Quellen; ein SO2-Gehalt von nicht mehr als 10 mg/kg bzw. 10 mg/l gilt als nicht vorhanden. | Nur Limonen- oder Zitronensaft |
@@ -3300,7 +3299,7 @@ Unter Vorbehalt einer abweichenden Regelung gelten die Höchstmengen von Farbsto
 |  | E 330 | Citronensäure | 3000 |  |  |
 |  | E 336 | Kaliumtartrate | GHP |  | Nur Traubensaft |
 |  | E 440 | Pektine | 3000 |  | Nur Ananas- und Passionsfruchtsaft |
-|  | E 900 | Dimethylpolysiloxan | 10 |  | Nur Ananassaft und sød ... saft oder sødet ... saft |
+|  | E 900 | Dimethylpolysiloxan | 10 |  | Nur Ananassaft und sød … saft oder sødet … saft |
 | 14.1.3 Fruchtnektare und Gemüsenektare und gleichartige Produkte |  |  |  |  |  |
 |  | Gruppe I | Zusatzstoffe |  |  | Nur Gemüsenektare; E 420, E 421, E 953, E 965, E 966, E 967 und E 968 sind nicht zulässig |
 |  | E 200–E 202 | Sorbinsäure - Kaliumsorbat | 300 | (1) Die Zusatzstoffe können einzeln oder in Kombination verwendet werden.; (2) Die Höchstmenge gilt für die Summe, die Mengen werden berechnet als freie Säure. | Nur Obstsirupe nach schwedischer bzw. finnischer Tradition |
@@ -3803,7 +3802,7 @@ Anhang 4
 
 # Spezifische Reinheitskriterien für Zusatzstoffe
 
-Zusatzstoffe haben den spezifischen Reinheitskriterien zu entsprechen, die in den Verordnungen (EU) Nr. 231/2012[^34] festgelegt sind.
+Zusatzstoffe haben den spezifischen Reinheitskriterien zu entsprechen, die in den Verordnungen (EU) Nr. 231/2012[^35] festgelegt sind.
 
 Anhang 5
 
@@ -3867,7 +3866,7 @@ Anhang 5
 | 551 | Siliciumdioxid | GHP | Emulgatoren und Farbstoffe |
 | 552 | Calciumsilicat | GHP | Emulgatoren und Farbstoffe |
 | 553b | Talkum | 50 mg/kg in der Farbstoffzubereitung | Farbstoffe |
-| 555 | Kaliumaluminium-silicat | 90 %, bezogen auf das Pigment | In E 171, Titandioxid, und E 172, Eisenoxide und Eisenhydroxide |
+| E 555 | Kaliumaluminiumsilicat | 90 %, bezogen auf das Pigment | In E 172, Eisenoxide und <br>Eisenhydroxide |
 | 570 | Speisefettsäuren | GHP | Überzugmittel für Obst |
 | 577 | Kaliumgluconat | GHP | Alle Lebensmittelzusatzstoffe |
 | 640 | Glycin und sein <br>Natriumsalz | GHP | Alle Lebensmittelzusatzstoffe |
@@ -4346,7 +4345,7 @@ Anhang 6
 
 ## 1. Liste der Lebensmittel, in denen die Übertragung eines Zusatzstoffes nicht zulässig ist
 
-- – Unverarbeitete Lebensmittel, ausgenommen Fleischzubereitungen nach Artikel 3 Absatz 3 der Verordnung des EDI vom 23. November 2005[^35] über Lebensmittel tierischer Herkunft
+- – Unverarbeitete Lebensmittel, ausgenommen Fleischzubereitungen nach Artikel 3 Absatz 3 der Verordnung des EDI vom 23. November 2005[^36] über Lebensmittel tierischer Herkunft
 - – Honig
 - – Nicht emulgierte Öle und Fette tierischen oder pflanzlichen Ursprungs
 - – Butter
@@ -4429,6 +4428,7 @@ Anhang 7
 [^30]: [AS 2007 2977, 20081291,20092047]
 [^31]: Eingefügt durch Ziff. I der V des BLV vom 14. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3409).
 [^32]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2365).
-[^33]: E 450 (ix) nicht eingeschlossen
-[^34]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, ABl. L 83 vom 22.3.2012, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1481, ABl. L 251 vom 5.10.2018, S. 13.
-[^35]: SR 817.022.108
+[^33]: Eingefügt durch Ziff. I der V des BLV vom 14. Febr. 2022, in Kraft seit 15. März 2022 (AS 2022 124).
+[^34]: E 450 (ix) nicht eingeschlossen
+[^35]: Verordnung (EU) Nr. 231/2012 der Kommission vom 9. März 2012 mit Spezifikationen für die in den Anhängen II und III der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates aufgeführten Lebensmittelzusatzstoffe, ABl. L 83 vom 22.3.2012, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1481, ABl. L 251 vom 5.10.2018, S. 13.
+[^36]: SR 817.022.108
