@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/30"
 title: "Ordinanza del DFGP dell' 8 dicembre 2017 sulla realizzazione di atti pubblici e autenticazioni in forma elettronica (OAPuE-DFGP)"
 short: "OAPuE-DFGP"
 lang: "it"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/30/20180201/it/xml/fedlex-data-admin-ch-eli-cc-2018-30-20180201-it-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/30/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2018-30-20220315-it-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFGP<br>sulla realizzazione di atti pubblici e <br>autenticazioni 
 
 (OAPuE-DFGP)
 
-dell’8 dicembre 2017 (Stato 1° febbraio 2018)
+dell’8 dicembre 2017 (Stato 15 marzo 2022)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -172,9 +172,7 @@ Il sistema di validazione verifica le seguenti caratteristiche tecniche di atti 
 
 # Sezione 10: Disposizioni finali
 
-###### Art. 18 Disposizione transitoria per i terzi
-
-Fino al 31 dicembre 2022 i pubblici ufficiali che ottengono le conferme di ammissione mediante una procedura di richiamo effettuata da terzi (art. 9 cpv. 1) possono identificarsi presso i terzi invece che presso l’UpReg (art. 11 lett. b).
+###### Art. 18[^4]
 
 ###### Art. 19 Disposizione transitoria per la verifica di atti pubblici e autenticazioni in forma elettronica senza conferma di ammissione elettronica (art. 26 OAPuE)
 
@@ -191,7 +189,7 @@ Esaminano inoltre visivamente se:
 
 ###### Art. 20 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFGP del 25 giugno 2013[^4] sugli atti pubblici in forma elettronica è abrogata.
+L’ordinanza del DFGP del 25 giugno 2013[^5] sugli atti pubblici in forma elettronica è abrogata.
 
 ###### Art. 21 Entrata in vigore
 
@@ -201,9 +199,7 @@ Allegato 1
 
 (art. 2)
 
-# Requisiti tecnici delle interfacce attraverso le quali i dati sui pubblici ufficiali sono trasmessi da altri sistemi al RegPU
-
-Versione 1
+# Requisiti tecnici delle interfacce attraverso le quali i dati sui pubblici ufficiali sono trasmessi da altri sistemi al RegPU (Versione 2)[^6]
 
 Allegato 2
 
@@ -211,7 +207,7 @@ Allegato 2
 
 # Formati elettronici riconosciuti
 
-| Indicazione del formato dei dati | Norma tecnica di base<sup>[^5]</sup> |
+| Indicazione del formato dei dati | Norma tecnica di base<sup>[^7]</sup> |
 |---|---|
 | PDF/A-1 | SN EN ISO 19005-1, 2005, Document management – Electronic document file format for long-term preservation –Parte 1: uso di PDF 1.4 (PDF/A-1) |
 | PDF/A-2 | SN EN ISO 19005-2, 2011, Document management – Electronic document file format for long-term preservation – Parte 2: uso di ISO 32000-1 (PDF/A-2) |
@@ -220,12 +216,13 @@ Allegato 3
 
 (art. 10 cpv. 1)
 
-# Requisiti tecnici per la trasmissione dell’accesso al RegPU
-
-Versione 1
+# Requisiti tecnici per la trasmissione dell’accesso al RegPU (Versione 2)[^8]
 
 [^1]: RS 211.435.1
 [^2]: RS 943.03
 [^3]: RS 943.03
-[^4]: [RU 2013 2347]
-[^5]: Le norme tecniche possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch o possono essere consultate presso l’Ufficio federale di giustizia, Bundesrain 20, 3003 Berna.
+[^4]: Abrogato dal n. I dell’O del DFGP del 14 feb. 2022, con effetto dal 15 mar. 2022 (RU 2022 154).
+[^5]: [RU 2013 2347]
+[^6]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Digitalizzazione degli atti pubblici > Legge applicabile.
+[^7]: Le norme tecniche possono essere consultate gratuitamente od ottenute a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch o possono essere consultate presso l’Ufficio federale di giustizia, Bundesrain 20, 3003 Berna.
+[^8]: Il testo del presente all. non è pubblicato né nella RU né nella RS. L’O con l’all. può essere consultata in Internet sul sito www.bj.admin.ch > Economia > Digitalizzazione degli atti pubblici > Legge applicabile.
