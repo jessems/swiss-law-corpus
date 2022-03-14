@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/30"
 title: "Ordonnance du DFJP du 8 décembre 2017 sur l'établissement d'actes authentiques électroniques et la légalisation électronique (OAAE-DFJP)"
 short: "OAAE-DFJP"
 lang: "fr"
-version: "2018-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/30/20180201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-30-20180201-fr-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/30/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2018-30-20220315-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFJP<br>sur l’établissement d’actes authentiques électroniqu
 
 (OAAE-DFJP)
 
-du 8 décembre 2017 (Etat le 1<sup>er</sup> février 2018)
+du 8 décembre 2017 (État le 15 mars 2022)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -53,7 +53,7 @@ Les exigences techniques imposées aux interfaces par l’intermédiaire desquel
 
 La demande d’autorisation pour livrer les données doit contenir la preuve que les exigences techniques prévues à l’art. 2 sont remplies.
 
-# Section 3 Etablissement de documents électroniques et formules de verbalisation
+# Section 3 Établissement de documents électroniques et formules de verbalisation
 
 ###### Art. 4 Numérisation d’un document sur papier (art. 11, al. 2, let. a, 12, let. a, 13, let. a, et 15, let. a, OAAE)
 
@@ -172,9 +172,7 @@ Le système de validation vérifie les propriétés techniques suivantes des act
 
 # Section 10 Dispositions finales
 
-###### Art. 18 Disposition transitoire pour les tiers
-
-Les officiers publics qui obtiennent en ligne les confirmations d’admission par l’intermédiaire de tiers (art. 9, al. 1) peuvent s’identifier auprès de ce tiers (art. 11, let. b) en lieu et place du RegOP jusqu’au 31 décembre 2022.
+###### Art. 18[^4]
 
 ###### Art. 19 Disposition transitoire concernant la vérification des actes authentiques électroniques et des légalisations électroniques sans confirmation électronique d’admission (art. 26 OAAE)
 
@@ -191,7 +189,7 @@ En outre, ils vérifient visuellement si:
 
 ###### Art. 20 Abrogation d’un autre acte
 
-L’ordonnance du DFJP du 25 juin 2013 sur l’acte authentique électronique[^4] est abrogée.
+L’ordonnance du DFJP du 25 juin 2013 sur l’acte authentique électronique[^5] est abrogée.
 
 ###### Art. 21 Entrée en vigueur
 
@@ -201,9 +199,7 @@ Annexe 1
 
 (art. 2)
 
-# Exigences techniques imposées aux interfaces par l’intermédiaire desquelles les données relatives aux officiers publics provenant d’autres systèmes sont livrées au RegOP
-
-**Version 1**
+# Exigences techniques imposées aux interfaces par l’intermédiaire desquelles les données relatives aux officiers publics provenant d’autres systèmes sont livrées au RegOP (Version 2)<sup>[^6]</sup>
 
 Annexe 2
 
@@ -211,7 +207,7 @@ Annexe 2
 
 # Formats de fichiers électroniques reconnus
 
-| Désignation du format de fichier | Norme technique de base[^5] |
+| Désignation du format de fichier | Norme technique de base[^7] |
 |---|---|
 | PDF/A-1 | SN EN ISO 19005-1, 2005, Gestion de documents – Format de fichier des documents électroniques pour une conservation à long terme – Partie 1: Utilisation du PDF 1.4 (PDF/A-1) |
 | PDF/A-2 | SN EN ISO 19005-2, 2011, Gestion de documents – Format de fichier des documents électroniques pour une conservation à long terme – Partie 2: Utilisation de l’ISO 32000-1 (PDF/A-2) |
@@ -220,12 +216,13 @@ Annexe 3
 
 (art. 10, al. 1)
 
-# Exigences techniques pour la transmission des requêtes en ligne au RegOP
-
-**Version 1**
+# Exigences techniques pour la transmission des requêtes en ligne au RegOP (Version 2)<sup>[^8]</sup>
 
 [^1]: RS 211.435.1
 [^2]: RS 943.03
 [^3]: RS 943.03
-[^4]: [RO 2013 2347]
-[^5]: Les normes techniques peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch ou consultées auprès de l’Office fédéral de la justice, Bundesrain 20, 3003 Berne.
+[^4]: Abrogé par le ch. I de l’O du DFJP du 14 fév. 2022, avec effet au 15 mars 2022 (RO 2022 154).
+[^5]: [RO 2013 2347]
+[^6]: Le texte de cette annexe n’est pas publié au RO. Il peut être consulté à l’adresse: www.bj.admin.ch > Economie > Digitalisation des actes authentiques > Droit actuel.
+[^7]: Les normes techniques peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch ou consultées auprès de l’Office fédéral de la justice, Bundesrain 20, 3003 Berne.
+[^8]: Le texte de cette annexe n’est pas publié au RO. Il peut être consulté à l’adresse: www.bj.admin.ch > Economie > Digitalisation des actes authentiques > Droit actuel.
