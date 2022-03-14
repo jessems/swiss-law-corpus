@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/152"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine animale (ODOA)"
 short: "ODOA"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-152-20200701-it-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/152/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2017-152-20220315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulle derrate alimentari di origine animale
 
 (ODOA)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 15 marzo 2022) (Stato 15 marzo 2022)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1556,7 +1556,8 @@ Per colorare i gusci delle uova possono essere utilizzati:
 - 1.9 Legno rosso (*Caesalpinia echinata*);
 - 1.10 Legno di sandalo giallo (*Santalum album*) o rosso (*Pterocarpus santalinus*);
 - 1.11 Guscio di noce (*Juglans regia*);
-- 1.12 Silicato di potassio e alluminio (E555).
+- 1.12 Silicato di potassio e alluminio (E555);
+- 1.13 Biossido di titanio (E 171).
 
 ## 2. Stampigliatura delle uova
 
