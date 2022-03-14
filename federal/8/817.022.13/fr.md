@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de substances pharmacologiquement actives et d'additifs pour l'alimentation animale dans les denrées alimentaires d'origine animale (ORésDAlan)"
 short: "ORésDAlan"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20191201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-154-20191201-fr-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20220315/fr/xml/fedlex-data-admin-ch-eli-cc-2017-154-20220315-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de subst
 
 (ORésDAlan)**[^1]**
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> décembre 2019)
+du 16 décembre 2016 (Etat le 15 mars 2022)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -96,6 +96,10 @@ Les résidus de substances actives qui figuraient jusqu’à présent dans les l
 
 Les résidus de substances actives non conformes à la modification du 23 octobre 2019 ne doivent plus être présents dans les denrées alimentaires d’origine animale à partir du 1<sup>er</sup> janvier 2021.
 
+###### Art. 7b[^8] Disposition transitoire relative à la modification du 14 février 2022
+
+Les résidus de substances actives non conformes à la modification du 14 février 2022 relative à la liste 1 de l’annexe ne doivent plus être présents dans les denrées alimentaires d’origine animale à partir du 14 mars 2023.
+
 ###### Art. 8 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -110,12 +114,12 @@ Annexe
 
 | Substance pharmacologiquement active | Résidu marqueur | Espèce animale | Limite maximale admise de résidus | Tissu cible | Autres dispositions | Classification thérapeutique |
 |---|---|---|---|---|---|---|
-| 1-Méthyl-2-pyrrolidone | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR[^8] requise. | NÉANT |
+| 1-Méthyl-2-pyrrolidone | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR[^9] requise. | NÉANT |
 | 2-Méthyle-2-phénoxy-propanoate de sodium | NON APPLICABLE | Bovins |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | 2-Méthyle-2-phénoxy-propanoate de sodium | NON APPLICABLE | Caprins |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | 2-Méthyle-2-phénoxy-propanoate de sodium | NON APPLICABLE | Équidés |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | 2-Méthyle-2-phénoxy-propanoate de sodium | NON APPLICABLE | Porcins |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
-| 2-Pyrrolidone | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Jusqu’à 40 mg/kg p.c.[^9] par voie parentéral seulement. | NÉANT |
+| 2-Pyrrolidone | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Jusqu’à 40 mg/kg p.c.[^10] par voie parentéral seulement. | NÉANT |
 | 3,5-Diiodo-L-tyrosine | NON APPLICABLE | Toutes les espèces de mammifères productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | 4-Hydroxybenzoate de propyle et son sel de sodium | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Uniquement comme conservateur | NÉANT |
 | 8-Hydroxyquinoline | NON APPLICABLE | Toutes les espèces de mammifères productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Uniquement à usage topique sur les animaux nouveaux-nés. | NÉANT |
@@ -309,6 +313,7 @@ Annexe
 | Bacitracine | Somme de Bacitracine A, Bacitracine B et Bacitracine C | Lapins | 150 µg/kg | Foie | NÉANT | Agents anti-infectieux/antibiotiques |
 | Bacitracine | Somme de Bacitracine A, Bacitracine B et Bacitracine C | Lapins | 150 µg/kg | Reins | NÉANT | Agents anti-infectieux/antibiotiques |
 | Balsamum peruvianum | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Pour usage topique uniquement. | NÉANT |
+| Bambermycine | NON APPLICABLE | Lapins |  | NON APPLICABLE | Aucune LMR requise. Uniquement à usage oral. | Agents anti-infectieux/antibiotiques |
 | Baquiloprim | Baquiloprim | Bovins | 10 µg/kg | Graisse | NÉANT | Agents anti-infectieux/agents chimiothérapiques |
 | Baquiloprim | Baquiloprim | Bovins | 300 µg/kg | Foie | NÉANT | Agents anti-infectieux/agents chimiothérapiques |
 | Baquiloprim | Baquiloprim | Bovins | 150 µg/kg | Reins | NÉANT | Agents anti-infectieux/agents chimiothérapiques |
@@ -357,6 +362,8 @@ Annexe
 | Bromure, sel de sodium | NON APPLICABLE | Toutes les espèces de mammifères productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Pour usage topique uniquement. | NÉANT |
 | Bronopol | NON APPLICABLE | Poissons |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Brotizolam | NON APPLICABLE | Bovins |  | NON APPLICABLE | Aucune LMR requise. Pour usage thérapeutique uniquement. | NÉANT |
+| Bupivacaïne | NON APPLICABLE | Porcs |  | NON APPLICABLE | Aucune LMR requise. À utiliser uniquement chez les porcelets jusqu’à l’âge de 7 jours. À usage cutané et épilésionnel uniquement. | Anesthésique local |
+| Bupivacaïne | NON APPLICABLE | Bovins |  | NON APPLICABLE | Aucune LMR requise. À utiliser uniquement chez les veaux jusqu’à l’âge de 2 mois. À usage cutané et épilésionnel uniquement. | Anesthésique local |
 | Buséréline | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Butafosfan | NON APPLICABLE | Toutes les espèces de mammifères productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | Voies digestives et métabolisme/suppléments minéraux |
 | Butyl 4-hydroxybenzoate | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
@@ -479,6 +486,7 @@ Annexe
 | Choline | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Chrysanthemi cinerariifolii flos | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Pour usage topique uniquement. | NÉANT |
 | Chymotrypsine | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
+| Ciclésonide | La somme du ciclésonide et du désisobutyryl-ciclésonide, mesurée en tant que désisobutyryl-ciclésonide après l’hydrolyse du ciclésonide en désisobutyryl-ciclésonide. | Équidés | 0,6 µg/kg 4 µg/kg 0,6 µg/kg 0,6 µg/kg | Muscles Graisse Foie Reins | Ne pas utiliser chez les animaux produisant du lait destiné à la consommation humaine. | Corticoïdes/glucocorticoïdes |
 | Cimicifugae racemosae rhizoma | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. Ne pas utiliser chez les animaux produisant du lait destiné à la consommation humaine. | NÉANT |
 | Cinchonae cortex, extraits standardisés et préparations dérivées | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Cinnamomi cassiae aetheroleum | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
@@ -693,7 +701,7 @@ Annexe
 | Difloxacine | Difloxacine | Volailles | 400 µg/kg | Peau | La LMR concerne «peau et graisse». Ne pas utiliser chez les animaux produisant des œufs destinés à la consommation humaine. | Agents anti-infectieux/antibiotiques |
 | Difloxacine | Difloxacine | Volailles | 1900 µg/kg | Foie | Ne pas utiliser chez les animaux produisant des œufs destinés à la consommation humaine. | Agents anti-infectieux/antibiotiques |
 | Difloxacine | Difloxacine | Volailles | 600 µg/kg | Reins | Ne pas utiliser chez les animaux produisant des œufs destinés à la consommation humaine. | Agents anti-infectieux/antibiotiques |
-| Diflubenzuron | Diflubenzuron | Salmonidés | 1000 µg/kg | Muscle et peau dans des proportions naturelles | NÉANT | Agents antiparasitaires/médicaments agissant sur les ectoparasites |
+| Diflubenzuron | Diflubenzuron | Salmonidés | 10 µg/kg | Muscle et peau <br>dans des proportions naturelles | NÉANT | Agents antiparasitaires/médicaments agissant sur les ectoparasites |
 | Dihydrochlorure de pipérazine | NON APPLICABLE | Poulets |  | NON APPLICABLE | Pas de LMR requises pour toutes les denrées à l’exception des œufs. | NÉANT |
 | Dihydrogéno-phosphate de 2-aminoéthyle | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Dihydro-streptomycine | Dihydro-streptomycine | Lapins | 500 µg/kg | Muscle | NÉANT | Agents anti-infectieux/antibiotiques |
@@ -1031,6 +1039,7 @@ Annexe
 | Hypophosphite de calcium | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Hypophosphite de magnésium | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
 | Hypophosphite de sodium | NON APPLICABLE | Toutes les espèces productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
+| Imidaclopride | Imidaclopride | Poissons | 600 µg/kg | Muscle et peau dans des proportions naturelles | NON APPLICABLE | Agents antiparasitaires/médicaments agissant sur les ectoparasites |
 | Imidocarbe | Imidocarbe | Bovins | 300 µg/kg | Muscle | NÉANT | Agents antiparasitaires/médica-ments agissant sur les protozoaires |
 | Imidocarbe | Imidocarbe | Bovins | 50 µg/kg | Graisse | NÉANT | Agents antiparasitaires/médica-ments agissant sur les protozoaires |
 | Imidocarbe | Imidocarbe | Bovins | 2000 µg/kg | Foie | NÉANT | Agents antiparasitaires/médica-ments agissant sur les protozoaires |
@@ -1108,7 +1117,9 @@ Annexe
 | Lévamisole | Lévamisole | Volailles | 10 µg/kg | Reins | Ne pas utiliser chez les animaux produisant des œufs destinés à la consommation humaine. | Agents antiparasitaires/médicaments agissant sur les endoparasites |
 | Lévométhadone | NON APPLICABLE | Équidés |  | NON APPLICABLE | Aucune LMR requise. Uniquement à usage intraveineux. | NÉANT |
 | Lévothyroxine | NON APPLICABLE | Toutes les espèces de mammifères productrices d’aliments |  | NON APPLICABLE | Aucune LMR requise. | NÉANT |
-| Lidocaïne | NON APPLICABLE | Équidés |  | NON APPLICABLE | Aucune LMR requise. Pour anesthésie locale et régionale uniquement. | NÉANT |
+| Lidocaïne | NON APPLICABLE | Équidés |  | NON APPLICABLE | Aucune LMR requise. Pour anesthésie locale et régionale uniquement. | Anesthésique local |
+| Lidocaïne | NON APPLICABLE | Porcs |  | NON APPLICABLE | À utiliser uniquement chez les porcelets jusqu’à l’âge de 7 jours. À usage cutané et épilésionnel uniquement. | Anesthésique local |
+| Lidocaïne | Lidocaïne | Bovins | 150 µg/kg 200 µg/kg 1 µg/kg 200 µg/kg 30 µg/kg | Muscles Graisse Foie Reins Lait | NON APPLICABLE | Anesthésique local |
 | Lincomycine | Lincomycine | Toutes les espèces productrices d’aliments | 100 µg/kg | Muscle | Pour les poissons, la LMR muscle concerne «muscle et peau dans des proportions naturelles». | Agents anti-infectieux/antibiotiques |
 | Lincomycine | Lincomycine | Toutes les espèces productrices d’aliments | 50 µg/kg | Graisse | La LMR ne s’applique pas aux poissons. Pour les porcins et les volailles, la LMR graisse concerne «peau et graisse dans des proportions naturelles». | Agents anti-infectieux/antibiotiques |
 | Lincomycine | Lincomycine | Toutes les espèces productrices d’aliments | 500 µg/kg | Foie | La LMR ne s’applique pas aux poissons. | Agents anti-infectieux/antibiotiques |
@@ -1812,9 +1823,9 @@ Annexe
 
 Champ d’application
 
-- 2.1.1 C = coccidiostatiques au sens de l’art. 25, al. 1, let. e, OSALA[^10]. Additifs autorisés selon l’art. 22, al. 7[^11], OSALA.
-- 2.1.2 S = additifs sensoriels au sens de l’art. 25, al. 1, let. b, OSALA. Additifs autorisés selon l’art. 20 OSALA en relation avec la liste de l’annexe 2 de l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux[^12].
-- 2.1.3 Z = additifs zootechniques au sens de l’art. 25, al. 1, let. d, de l’ordonnance sur les aliments pour animaux OSALA. Additifs autorisés selon l’art. 22, al. 7[^13], OSALA.
+- 2.1.1 C = coccidiostatiques au sens de l’art. 25, al. 1, let. e, OSALA[^11]. Additifs autorisés selon l’art. 22, al. 7[^12], OSALA.
+- 2.1.2 S = additifs sensoriels au sens de l’art. 25, al. 1, let. b, OSALA. Additifs autorisés selon l’art. 20 OSALA en relation avec la liste de l’annexe 2 de l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux[^13].
+- 2.1.3 Z = additifs zootechniques au sens de l’art. 25, al. 1, let. d, de l’ordonnance sur les aliments pour animaux OSALA. Additifs autorisés selon l’art. 22, al. 7[^14], OSALA.
 
 2.2 Liste
 
@@ -1948,9 +1959,10 @@ Champ d’application
 [^5]: RS 916.307
 [^6]: RS 812.212.27
 [^7]: Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3359).
-[^8]: LMR = limite maximale de résidus
-[^9]: p. c. = poids corporel
-[^10]: RS 916.307
-[^11]: Publié comme annexe 2.5 sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Nutrition animale > Contrôle des aliments pour animaux > Bases légales
-[^12]: RS 916.307.1
-[^13]: Publié comme annexe 2.4d sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Nutrition animale > Contrôle des aliments pour animaux > Bases légales
+[^8]: Introduit par le ch. I de l’O de l’OSAV du 14 fév. 2022, en vigueur depuis le 15 mars 2022 (RO 2022 123).
+[^9]: LMR = limite maximale de résidus
+[^10]: p. c. = poids corporel
+[^11]: RS 916.307
+[^12]: Publié comme annexe 2.5 sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Nutrition animale > Contrôle des aliments pour animaux > Bases légales
+[^13]: RS 916.307.1
+[^14]: Publié comme annexe 2.4d sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Nutrition animale > Contrôle des aliments pour animaux > Bases légales
