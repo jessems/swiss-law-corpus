@@ -4,8 +4,8 @@ sr: "943.032.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/754"
 title: "Verordnung des BAKOM vom 23. November 2016 über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/754/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2016-754-20170101-de-xml-1.xml"
+version: "2022-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/754/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2016-754-20220315-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM<br>über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate
 
-vom 23. November 2016 (Stand am 1. Januar 2017)
+vom 23. November 2016 (Stand am 15. März 2022)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -35,7 +35,7 @@ Diese Verordnung tritt am 1. Januar 2017 in Kraft.
 
 Anhang
 
-# Technische und administrative Vorschriften über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Ausgabe 1)<sup>[^3]</sup>
+# Technische und administrative Vorschriften über Zertifizierungsdienste im Bereich der elektronischen Signatur und anderer Anwendungen digitaler Zertifikate (Ausgabe 2)[^3]
 
 [^1]: SR 943.032
 [^2]: [AS 2004 5107, 2006 4557, 2011 3459]
