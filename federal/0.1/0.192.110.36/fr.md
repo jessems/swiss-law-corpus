@@ -4,14 +4,14 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sixième prot. add. du 5 mars 1996 à l'Accord général sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2015-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20150422/fr/xml/fedlex-data-admin-ch-eli-cc-2000-248-20150422-fr-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-2000-248-20220316-fr-xml-13.xml"
 format: "akn"
 ---
 
 0.192.110.36
 
-RO **2000** 1650
+<sup></sup>RO **2000** 1650
 
 Texte original
 
@@ -19,9 +19,9 @@ Sixième Protocole additionnel à l’Accord général<br>sur les privilèges et
 
 Conclu à Strasbourg le 5 mars 1996<br>Signé par la Suisse le 27 août 1998[^1] <br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 1998
 
-(Etat le 22 avril 2015)
+(État le 16 mars 2022)
 
-Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
+Les États membres du Conseil de l’Europe, signataires du présent Protocole,
 
 vu la Convention de sauvegarde des droits de l’homme et des libertés fondamentales[^2], signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»),
 
@@ -41,7 +41,7 @@ Outre les privilèges et immunités prévus à l’art. 18 de l’Accord génér
 
 ###### Art. 2
 
-Aux fins d’application du présent Protocole, le terme «juges» désigne indifféremment les juges élus conformément à l’art. 22 de la Convention et tout juge *ad hoc* désigné par un Etat intéressé en vertu de l’art. 27, par. 2, de la Convention.
+Aux fins d’application du présent Protocole, le terme «juges» désigne indifféremment les juges élus conformément à l’art. 22 de la Convention et tout juge *ad hoc* désigné par un État intéressé en vertu de l’art. 27, par. 2, de la Convention.
 
 ###### Art. 3
 
@@ -53,7 +53,7 @@ Les privilèges et immunités sont accordés aux juges non pour leur bénéfice 
 
 ###### Art. 5
 
-<sup>1.</sup> Les dispositions des art. 1, 3 et 4 du présent Protocole s’appliquent au greffier de la Cour et à un greffier adjoint lorsqu’il fait fonction de greffier et que cela aura été notifié formellement aux Etats parties à la Convention.
+<sup>1.</sup> Les dispositions des art. 1, 3 et 4 du présent Protocole s’appliquent au greffier de la Cour et à un greffier adjoint lorsqu’il fait fonction de greffier et que cela aura été notifié formellement aux États parties à la Convention.
 
 <sup>2.</sup> Les dispositions de l’art. 3 du présent Protocole et de l’art. 18 de l’Accord général s’appliquent à un greffier adjoint de la Cour.
 
@@ -69,9 +69,9 @@ Les privilèges et immunités sont accordés aux juges non pour leur bénéfice 
 
 ###### Art. 7
 
-Le présent Protocole est ouvert à la signature des Etats membres du Conseil de l’Europe signataires de l’Accord général, qui peuvent exprimer leur consentement à être liés par:
+Le présent Protocole est ouvert à la signature des États membres du Conseil de l’Europe signataires de l’Accord général, qui peuvent exprimer leur consentement à être liés par:
 
-- a. signature sans réserve de ratification, d’acceptation ou d’approbation; ou
+- a. signature sans réserve de ratification, d’acceptation ou d’approbation, ou
 - b. signature sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation.
 
 Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire général du Conseil de l’Europe.
@@ -80,11 +80,11 @@ Les instruments de ratification, d’acceptation ou d’approbation seront dépo
 
 <sup>1.</sup> Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période d’un mois après la date à laquelle trois Parties à l’Accord général auront exprimé leur consentement à être liées par le Protocole conformément aux dispositions de l’art. 7, si à cette date le Protocole n<sup>o</sup> 11 à la Convention est entré en vigueur, ou à la date d’entrée en vigueur du Protocole n<sup>o</sup> 11 à la Convention dans le cas contraire.
 
-<sup>2.</sup> Pour tout Etat partie à l’Accord général qui signera ce Protocole ultérieurement sans réserve de ratification, d’acceptation ou d’approbation ou le ratifiera, l’acceptera ou l’approuvera, le présent Protocole entrera en vigueur un mois après la date de la signature ou de dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
+<sup>2.</sup> Pour tout État partie à l’Accord général qui signera ce Protocole ultérieurement sans réserve de ratification, d’acceptation ou d’approbation ou le ratifiera, l’acceptera ou l’approuvera, le présent Protocole entrera en vigueur un mois après la date de la signature ou de dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 9
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature sans réserve de ratification, de la ratification ou à tout autre moment par la suite, déclarer, par notification adressée au Secrétaire général du Conseil de l’Europe, que le présent Protocole s’appliquera à tous les territoires ou à l’un quelconque des territoires dont il assure les relations internationales et où la Convention et ses Protocoles s’appliquent.
+<sup>1.</sup> Tout État peut, au moment de la signature sans réserve de ratification, de la ratification ou à tout autre moment par la suite, déclarer, par notification adressée au Secrétaire général du Conseil de l’Europe, que le présent Protocole s’appliquera à tous les territoires ou à l’un quelconque des territoires dont il assure les relations internationales et où la Convention et ses Protocoles s’appliquent.
 
 <sup>2.</sup> Le Protocole s’appliquera au territoire ou aux territoires désignés dans la notification à partir du trentième jour qui suivra la date à laquelle le Secrétaire général du Conseil de l’Europe aura reçu cette notification.
 
@@ -92,7 +92,7 @@ Les instruments de ratification, d’acceptation ou d’approbation seront dépo
 
 ###### Art. 10
 
-Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil:
+Le Secrétaire général du Conseil de l’Europe notifiera aux États membres du Conseil:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
@@ -101,13 +101,13 @@ Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 
-Fait à Strasbourg, le 5 mars 1996, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
+Fait à Strasbourg, le 5 mars 1996, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe.
 
 (Suivent les signatures)
 
-Champ d’application le 22 avril 2015
+Champ d’application le 16 mars 2022
 
-| Etats parties | Ratification Signature sans réserve de<br>ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 4 juin | 1998 Si | 1<sup>er</sup> novembre | 1998 |
 | Allemagne | 2 octobre | 2001 | 3 novembre | 2001 |
@@ -135,29 +135,32 @@ Champ d’application le 22 avril 2015
 | Liechtenstein | 24 juin | 1998 | 1<sup>er</sup> décembre | 1999 |
 | Lituanie | 22 juin | 1999 | 1<sup>er</sup> octobre | 1999 |
 | Luxembourg | 5 août | 1998 | 1<sup>er</sup> novembre | 1998 |
-| Macédoine | 29 novembre | 2002 | 30 décembre | 2002 |
+| Macédoine du Nord | 29 novembre | 2002 | 30 décembre | 2002 |
 | Malte | 3 juillet | 2002 | 4 août | 2002 |
 | Moldova* | 27 juin | 2001 | 28 juillet | 2001 |
 | Monaco | 30 novembre | 2005 | 31 décembre | 2005 |
 | Monténégro | 17 septembre | 2008 Si | 18 octobre | 2008 |
-| Norvège | 22 mai | 1998 | 1<sup>er</sup> décembre | 1999 |
-| Pays-Bas Aruba Curaçao Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) Sint Maarten | 21 janvier 21 janvier 21 janvier 21 janvier | 1997 1997 1997 1997 | 1<sup>er</sup> novembre 1<sup>er</sup> novembre 1<sup>er</sup> novembre 1<sup>er</sup> novembre | 1998 1998 1998 1998 |
+| Norvège | 22 mai | 1998 Si | 1<sup>er</sup> décembre | 1999 |
+| Pays-Bas | 2 mai | 1996 | 1<sup>er</sup> novembre | 1998 |
+| Aruba | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| Curaçao | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| Sint Maarten | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
 | Pologne | 24 janvier | 2003 | 25 février | 2003 |
 | Portugal | 13 avril | 2015 | 14 mai | 2015 |
 | République tchèque | 24 juin | 1998 | 1<sup>er</sup> novembre | 1998 |
 | Roumanie | 9 avril | 1999 | 10 mai | 1999 |
 | Royaume-Uni | 9 novembre | 2001 | 10 décembre | 2001 |
-| [tab]Ile de Man | 2 octobre | 2003 | 1<sup>er</sup> novembre | 2003 |
-| Russie | 10 mai | 2001 | 11 juin | 2001 |
+| [tab]Île de Man | 2 octobre | 2003 | 1<sup>er</sup> novembre | 2003 |
 | Saint-Marin | 19 septembre | 2014 | 20 octobre | 2014 |
 | Serbie | 26 avril | 2005 | 27 mai | 2005 |
 | Slovaquie | 24 novembre | 1999 | 25 décembre | 1999 |
 | Slovénie | 29 novembre | 2001 | 30 décembre | 2001 |
 | Suède | 2 juillet | 1998 | 1<sup>er</sup> novembre | 1998 |
-| Suisse | 14 mai | 1998 | 1<sup>er</sup> décembre | 1999 |
+| Suisse | 14 mai | 1998 Si | 1<sup>er</sup> décembre | 1999 |
 | Turquie | 17 septembre | 2003 | 18 octobre | 2003 |
 | Ukraine | 17 septembre | 2003 | 18 octobre | 2003 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Bureau des traités > Liste complète ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Sans réserve de ratification.
 [^2]: RS 0.101

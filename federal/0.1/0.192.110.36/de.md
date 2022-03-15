@@ -4,8 +4,8 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sechstes Zusatzprotokoll vom 5. März 1996 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2015-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20150422/de/xml/fedlex-data-admin-ch-eli-cc-2000-248-20150422-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2000-248-20220316-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -13,23 +13,23 @@ format: "akn"
 
 AS **2000** 1650
 
-Übersetzung*[^1]*
+Übersetzung
 
 Sechstes Zusatzprotokoll <br>zum Allgemeinen Abkommen über die Vorrechte <br>und Immunitäten des Europarates
 
-Abgeschlossen in Strassburg am 5. März 1996 <br>Von der Schweiz unterzeichnet am 27. August 1998[^2] <br>In Kraft getreten für die Schweiz am 1. November 1998
+Abgeschlossen in Strassburg am 5. März 1996 <br>Von der Schweiz unterzeichnet am 27. August 1998[^1] <br>In Kraft getreten für die Schweiz am 1. November 1998
 
-(Stand am 22. April 2015)
+(Stand am 16. März 2022)
 
 *Die Mitgliedstaaten des Europarats, die dieses Protokoll unter**zeichnen,*
 
-im Hinblick auf die am 4. November 1950[^3] in Rom unterzeichnete Konvention zum Schutze der Menschenrechte und Grundfreiheiten (im Folgenden als «Konvention» bezeichnet);
+im Hinblick auf die am 4. November 1950[^2] in Rom unterzeichnete Konvention zum Schutze der Menschenrechte und Grundfreiheiten (im Folgenden als «Konvention» bezeichnet);
 
-im Hinblick auf das am 11. Mai 1994[^4] in Strassburg unterzeichnete Protokoll Nr. 11 zur Konvention über die Umgestaltung des durch die Konvention eingeführten Kontrollmechanismus (im Folgenden als «Protokoll Nr. 11 zur Konvention» bezeichnet), mit dem ein ständiger Europäischer Gerichtshof für Menschenrechte (im Folgenden, als «Gerichtshof» bezeichnet) errichtet wird, der die Europäische Kommission und den Europäischen Gerichtshof für Menschenrechte ersetzt;
+im Hinblick auf das am 11. Mai 1994[^3] in Strassburg unterzeichnete Protokoll Nr. 11 zur Konvention über die Umgestaltung des durch die Konvention eingeführten Kontrollmechanismus (im Folgenden als «Protokoll Nr. 11 zur Konvention» bezeichnet), mit dem ein ständiger Europäischer Gerichtshof für Menschenrechte (im Folgenden, als «Gerichtshof» bezeichnet) errichtet wird, der die Europäische Kommission und den Europäischen Gerichtshof für Menschenrechte ersetzt;
 
 ferner im Hinblick auf Artikel 51 der Konvention, der vorsieht, dass die Richter bei der Ausübung ihres Amtes die Vorrechte und Immunitäten geniessen, die in Artikel 40 der Satzung des Europarats und den auf Grund jenes Artikels geschlossenen Übereinkünften vorgesehen sind;
 
-eingedenk des am 2. September 1949 in Paris unterzeichneten Allgemeinen Abkommens über die Vorrechte und Immunitäten des Europarates[^5] (im Folgenden als «Allgemeines Abkommen» bezeichnet) und des Zweiten[^6], Vierten[^7] und Fünften[^8] Protokolls dazu;
+eingedenk des am 2. September 1949 in Paris unterzeichneten Allgemeinen Abkommens über die Vorrechte und Immunitäten des Europarates[^4] (im Folgenden als «Allgemeines Abkommen» bezeichnet) und des Zweiten[^5], Vierten[^6] und Fünften[^7] Protokolls dazu;
 
 in der Erwägung, dass ein neues Protokoll zum Allgemeinen Abkommen angebracht ist, um den Richtern des Gerichtshofs Vorrechte und Immunitäten zu gewähren,
 
@@ -105,7 +105,7 @@ Geschehen zu Strassburg am 5. März 1996 in englischer und französischer Sprach
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 22. April 2015
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation <br>Unterschrift ohne <br>Ratifikationsvorbehalt (U) | Inkrafttreten |  |  |
 |---|---|---|---|---|
@@ -132,21 +132,20 @@ Geltungsbereich am 22. April 2015
 | Litauen | 22. Juni | 1999 | 1. Oktober | 1999 |
 | Luxemburg | 5. August | 1998 | 1. November | 1998 |
 | Malta | 3. Juli | 2002 | 4. August | 2002 |
-| Mazedonien | 29. November | 2002 | 30. Dezember | 2002 |
 | Moldau* | 27. Juni | 2001 | 28. Juli | 2001 |
 | Monaco | 30. November | 2005 | 31. Dezember | 2005 |
 | Montenegro | 17. September | 2008 U | 18. Oktober | 2008 |
-| Niederlande* | 21. Januar | 1997 | 1. November | 1998 |
-| [tab]Aruba | 21. Januar | 1997 | 1. November | 1998 |
-| [tab]Curaçao | 21. Januar | 1997 | 1. November | 1998 |
-| [tab]Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 21. Januar | 1997 | 1. November | 1998 |
-| [tab]Sint Maarten | 21. Januar | 1997 | 1. November | 1998 |
-| Norwegen | 30. Oktober | 1998 | 1. November | 1998 |
+| Niederlande* | 2. Mai | 1996 | 1. November | 1998 |
+| Aruba | 21. Januar | 1997 | 1. November | 1998 |
+| Curaçao | 21. Januar | 1997 | 1. November | 1998 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 21. Januar | 1997 | 1. November | 1998 |
+| Sint Maarten | 21. Januar | 1997 | 1. November | 1998 |
+| Nordmazedonien | 29. November | 2002 | 30. Dezember | 2002 |
+| Norwegen | 30. Oktober | 1998 U | 1. November | 1998 |
 | Österreich | 15. Juli | 1998 | 1. November | 1998 |
 | Polen | 24. Januar | 2003 | 25. Februar | 2003 |
 | Portugal | 13. April | 2015 | 14. Mai | 2015 |
 | Rumänien | 9. April | 1999 | 10. Mai | 1999 |
-| Russland | 10. Mai | 2001 | 11. Juni | 2001 |
 | San Marino | 19. September | 2014 | 20. Oktober | 2014 |
 | Schweden | 2. Juli | 1998 | 1. November | 1998 |
 | Schweiz | 27. August | 1998 U | 1. November | 1998 |
@@ -161,13 +160,12 @@ Geltungsbereich am 22. April 2015
 | Vereinigtes Königreich | 9. November | 2001 | 10. Dezember | 2001 |
 | [tab]Insel Man | 2. Oktober | 2003 | 1. November | 2003 |
 | Zypern | 9. Februar | 2000 | 10. März | 2000 |
-| * | Vorbehalte und Erklärungen <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden |  |  |  |  |
 
-[^1]: Übersetzung des französischen Originaltexts.
-[^2]: Ohne Ratifikationsvorbehalt.
-[^3]: SR 0.101
-[^4]: SR 0.101.09
-[^5]: SR 0.192.110.3
-[^6]: SR 0.192.110.32
-[^7]: SR 0.192.110.34
-[^8]: SR 0.192.110.35
+[^1]: Ohne Ratifikationsvorbehalt.
+[^2]: SR 0.101
+[^3]: SR 0.101.09
+[^4]: SR 0.192.110.3
+[^5]: SR 0.192.110.32
+[^6]: SR 0.192.110.34
+[^7]: SR 0.192.110.35
