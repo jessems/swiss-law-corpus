@@ -4,28 +4,22 @@ sr: "0.192.030"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/772_769_797"
 title: "Satzung des Europarates vom 5. Mai 1949"
 lang: "de"
-version: "2007-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20070511/de/xml/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20070511-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20220316-de-xml-6.xml"
 format: "akn"
 ---
 
 0.192.030
 
-AS **1963** 772; BBl **1963** I 113
+<sup></sup>AS **1963** 772; BBl **1963** I 113
 
 Übersetzung
 
 Satzung des Europarates
 
-Angenommen in London am 5. Mai 1949
+Angenommen in London am 5. Mai 1949<br>Von der Bundesversammlung genehmigt am 19. März 1963[^1]<br>Schweizerische Beitrittsurkunde hinterlegt am 6. Mai 1963<br>In Kraft getreten für die Schweiz am 6. Mai 1963
 
-Von der Bundesversammlung genehmigt am 19. März 1963[^1]
-
-Schweizerische Beitrittsurkunde hinterlegt am 6. Mai 1963
-
-In Kraft getreten für die Schweiz am 6. Mai 1963
-
-(Stand am 11. Mai 2007)
+(Stand am 16. März 2022)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark,<br>der Französischen Republik, der Republik Irland, der Italienischen Republik,<br>des Grossherzogtums Luxemburg, des Königreichs der Niederlande,<br>des Königreichs Norwegen, des Königreichs Schweden und<br>des Vereinigten Königreichs von Grossbritannien und Nordirland haben,
 
@@ -217,7 +211,7 @@ Die Mitglieder haben Anrecht auf die nachstehend angegebene Zahl von Sitzen:
 | Bulgarien | 6 | Polen | 12 |
 | Deutschland | 18 | Portugal | 7 |
 | Dänemark | 5 | Rumänien | 10 |
-| Estland | 3 | Russland | 18 |
+| Estland | 3 | Russland[^5] |  |
 | Finnland | 5 | Serbien | 7 |
 | Frankreich | 18 | San Marino | 2 |
 | Georgien | 5 | Slowakei | 5 |
@@ -234,7 +228,7 @@ Die Mitglieder haben Anrecht auf die nachstehend angegebene Zahl von Sitzen:
 | «Ehemalige jugoslawische |  | Zypern | 3 |
 | Republik Mazedonien» | 3 |  |  |
 
-###### Art. 27[^5]
+###### Art. 27[^6]
 
 Die Bedingungen, unter denen das Ministerkomitee insgesamt bei den Aussprachen der Beratenden Versammlung vertreten sein kann, und diejenigen, unter denen die Vertreter im Komitee und ihre Beauftragten einzeln das Wort vor der Versammlung ergreifen können, unterliegen den einschlägigen Bestimmungen der Geschäftsordnung, die nach Anhörung der Versammlung vom Komitee beschlossen werden können.
 
@@ -277,7 +271,7 @@ Die Beratende Versammlung tritt alljährlich zu einer ordentlichen Sitzungsperio
 
 Die ordentlichen Sitzungsperioden der Beratenden Versammlung finden am Sitze des Rates statt, es sei denn, dass die Versammlung und das Ministerkomitee in beiderseitigem Einvernehmen anders entscheiden.
 
-###### Art. 34[^6]
+###### Art. 34[^7]
 
 Die Beratende Versammlung kann auf Vorschlag des Ministerkomitees oder des Präsidenten der Versammlung nach einem zwischen ihnen erzielten diesbezüglichen Einvernehmen, das sich auch auf den Zeitpunkt und den Ort bezieht, zu einer ausserordentlichen Sitzungsperiode einberufen werden.
 
@@ -321,7 +315,7 @@ Der Beitrag eines jeden assoziierten Mitglieds wird vom Komitee festgesetzt.
 
 (d) Der Generalsekretär unterbreitet dem Ministerkomitee die Anforderungen der Versammlung, die geeignet sind, Ausgaben zu verursachen, welche den Betrag der im Haushalt für die Versammlung und ihre Arbeiten bereits bewilligten Kredite überschreiten.
 
-(e)[^7] Der Generalsekretär unterbreitet dem Ministerkomitee ferner einen Voranschlag der Ausgaben, die mit der Durchführung jeder der dem Komitee vorgelegten Empfehlungen verbunden sind. Ein Beschluss, dessen Durchführung zusätzliche Ausgaben verursacht, gilt erst dann als vom Ministerkomitee angenommen, wenn dieses die daraus bezüglichen zusätzlichen Kostenvoranschläge genehmigt hat.
+(e)[^8] Der Generalsekretär unterbreitet dem Ministerkomitee ferner einen Voranschlag der Ausgaben, die mit der Durchführung jeder der dem Komitee vorgelegten Empfehlungen verbunden sind. Ein Beschluss, dessen Durchführung zusätzliche Ausgaben verursacht, gilt erst dann als vom Ministerkomitee angenommen, wenn dieses die daraus bezüglichen zusätzlichen Kostenvoranschläge genehmigt hat.
 
 ###### Art. 39
 
@@ -363,9 +357,9 @@ Geschehen zu London am 5. Mai 1949 in französischer und englischer Sprache, wob
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Juni 2007
+Geltungsbereich am 16. März 2022
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 13. Juli | 1995 B | 13. Juli | 1995 |
 | Andorra | 10. November | 1994 B | 10. November | 1994 |
@@ -390,17 +384,16 @@ Geltungsbereich am 5. Juni 2007
 | Litauen | 14. Mai | 1993 B | 14. Mai | 1993 |
 | Luxemburg | 3. August | 1949 | 3. August | 1949 |
 | Malta | 29. April | 1965 B | 29. April | 1965 |
-| Mazedonien | 9. November | 1995 B | 9. November | 1995 |
 | Moldau | 13. Juli | 1995 B | 13. Juli | 1995 |
 | Monaco | 5. Oktober | 2004 B | 5. Oktober | 2004 |
 | Montenegro | 11. Mai | 2007 B | 11. Mai | 2007 |
 | Niederlande | 5. August | 1949 | 5. August | 1949 |
+| Nordmazedonien | 9. November | 1995 B | 9. November | 1995 |
 | Norwegen | 30. Juli | 1949 | 3. August | 1949 |
 | Österreich | 16. April | 1956 B | 16. April | 1956 |
 | Polen | 26. November | 1991 B | 26. November | 1991 |
 | Portugal | 22. September | 1976 B | 22. September | 1976 |
 | Rumänien | 7. Oktober | 1993 B | 7. Oktober | 1993 |
-| Russland | 28. Februar | 1996 B | 28. Februar | 1996 |
 | San Marino | 16. November | 1988 B | 16. November | 1988 |
 | Schweden | 20. Juli | 1949 | 3. August | 1949 |
 | Schweiz | 6. Mai | 1963 B | 6. Mai | 1963 |
@@ -419,6 +412,7 @@ Geltungsbereich am 5. Juni 2007
 [^2]: Fassung vom Mai 1951.
 [^3]: Fassung genehmigt vom Ministerkomitee und der Beratenden Versammlung am 18. Sept. 1970, für die Schweiz in Kraft seit 14. Okt. 1970 (AS 1971 63).
 [^4]: Fassung genehmigt vom Ministerkomitee am 9. Mai 2007 und von der Parlamentarischen Versammlung am 17. April 2007 (AS 2007 3729).
-[^5]: Fassung vom Mai 1951.
+[^5]: Mit Wirkung ab dem 16. März 2022 ist die Russische Föderation nicht länger Vertragspart (siehe AS 2022 248 Ziff. 1).
 [^6]: Fassung vom Mai 1951.
-[^7]: Eingefügt im Mai 1951.
+[^7]: Fassung vom Mai 1951.
+[^8]: Eingefügt im Mai 1951.

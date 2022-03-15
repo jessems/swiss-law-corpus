@@ -4,26 +4,22 @@ sr: "0.192.030"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/772_769_797"
 title: "Statuto del Consiglio d'Europa del 5 maggio 1949"
 lang: "it"
-version: "2007-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20070511/it/xml/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20070511-it-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20220316-it-xml-6.xml"
 format: "akn"
 ---
 
-(Stato 5 giugno 2007)0.192.030Nicht löschen bitte "[^1] " !!
-
 0.192.030
+
+<sup></sup>RU **1963** 797; FF **1963** I 113 ediz. ted. 109 ediz. franc.
 
 Traduzione
 
 Statuto del Consiglio d’Europa
 
-Approvato dall’Assemblea federale il 19 marzo 1963[^2]
+Conchiuso a Londra il 5 maggio 1949<br>Approvato dall’Assemblea federale il 19 marzo 1963[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 6 maggio 1963<br>Entrato in vigore per la Svizzera il 6 maggio 1963
 
-Istrumento d’adesione depositato dalla Svizzera il 6 maggio 1963
-
-Entrato in vigore per la Svizzera il 6 maggio 1963
-
-(Stato 5 giugno 2007)
+(Stato 16 marzo 2022)
 
 I Governi del Regno del Belgio, del Regno di Danimarca, della Repubblica<br>Francese, della Repubblica Irlandese, della Repubblica Italiana, del Gran Ducato di Lussemburgo, del Regno dei Paesi Bassi, del Regno di Norvegia, del Regno di Svezia e del Regno Unito di Gran Bretagna e d’Irlanda del Nord;
 
@@ -177,7 +173,7 @@ Per ogni sessione dell’Assemblea Consultiva, il Comitato dei Ministri presenta
 
 L’Assemblea Consultiva è l’organo deliberante del Consiglio d’Europa. Essa discute le questioni di sua competenza, quale è definita nel presente Statuto, e trasmette le sue conclusioni, in forma di raccomandazioni, al Comitato dei Ministri.
 
-###### Art. 23[^3]
+###### Art. 23[^2]
 
 (a) L’Assemblea Consultiva può deliberare e fare raccomandazioni su ogni questione conforme allo scopo e di competenza del Consiglio d’Europa, quali sono definiti nel capo I; essa delibera e può fare raccomandazioni su ogni questione che le è sottoposta per parere dal Comitato dei Ministri.
 
@@ -191,7 +187,7 @@ L’Assemblea Consultiva può, tenendo conto delle disposizioni dell’articolo 
 
 ###### Art. 25
 
-(a) L’Assemblea Consultiva si compone di Rappresentanti di ciascun Membro, eletti dal suo Parlamento o designati secondo una procedura da questo stabilita, riservata la facoltà del governo di ciascun Membro di fare nomine completive quando il Parlamento non segga o non abbia stabilito la procedura per tale caso. Ogni rappresentante dev’essere cittadino del Membro che rappresenta. Egli non può essere nello stesso tempo membro del Comitato dei Ministri.[^4]
+(a) L’Assemblea Consultiva si compone di Rappresentanti di ciascun Membro, eletti dal suo Parlamento o designati secondo una procedura da questo stabilita, riservata la facoltà del governo di ciascun Membro di fare nomine completive quando il Parlamento non segga o non abbia stabilito la procedura per tale caso. Ogni rappresentante dev’essere cittadino del Membro che rappresenta. Egli non può essere nello stesso tempo membro del Comitato dei Ministri.[^3]
 
 Il mandato dei rappresentanti in tale modo designati incomincia all’apertura della sessione ordinaria successiva alla loro designazione e cessa soltanto all’apertura della sessione ordinaria seguente o d’una sessione ordinaria successiva, salvo il diritto dei Membri di fare nuove designazioni in seguito a elezioni parlamentari.
 
@@ -201,7 +197,7 @@ Il mandato dei nuovi rappresentanti designati in luogo di rappresentanti morti o
 
 (c) Ciascun rappresentante può avere un supplente autorizzato a sedere, parlare e votare in suo luogo. Le disposizioni del paragrafo (a) si applicano parimente alla designazione dei supplenti.
 
-###### Art. 26[^5]
+###### Art. 26[^4]
 
 I Membri hanno diritto al seguente numero di seggi:
 
@@ -219,7 +215,7 @@ I Membri hanno diritto al seguente numero di seggi:
 | Croazia | 5 | Regno Unito di Gran Bretagna |  |
 | Danimarca | 5 | e d’Irlanda del Nord | 18 |
 | Estonia | 3 | Romania | 10 |
-| Finlandia | 5 | Russia | 18 |
+| Finlandia | 5 | Russia[^5] |  |
 | Francia | 18 | San Marino | 2 |
 | Georgia | 5 | Serbia | 7 |
 | Germania | 18 | Slovacchia | 5 |
@@ -361,9 +357,9 @@ Fatto a Londra, il 5 maggio 1949, in francese ed inglese, i due testi facendo ug
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 giugno 2007
+Campo d’applicazione il 16 marzo 2022
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 13 luglio | 1995 A | 13 luglio | 1995 |
 | Andorra | 10 novembre | 1994 A | 10 novembre | 1994 |
@@ -390,7 +386,7 @@ Campo d’applicazione il 5 giugno 2007
 | Liechtenstein | 23 novembre | 1978 A | 23 novembre | 1978 |
 | Lituania | 14 maggio | 1993 A | 14 maggio | 1993 |
 | Lussemburgo | 3 agosto | 1949 | 3 agosto | 1949 |
-| Macedonia | 9 novembre | 1995 A | 9 novembre | 1995 |
+| Macedonia del Nord | 9 novembre | 1995 A | 9 novembre | 1995 |
 | Malta | 29 aprile | 1965 A | 29 aprile | 1965 |
 | Moldova | 13 luglio | 1995 A | 13 luglio | 1995 |
 | Monaco | 5 ottobre | 2004 A | 5 ottobre | 2004 |
@@ -401,7 +397,6 @@ Campo d’applicazione il 5 giugno 2007
 | Portogallo | 22 settembre | 1976 A | 22 settembre | 1976 |
 | Regno Unito | 26 luglio | 1949 | 3 agosto | 1949 |
 | Romania | 7 ottobre | 1993 A | 7 ottobre | 1993 |
-| Russia | 28 febbraio | 1996 A | 28 febbraio | 1996 |
 | San Marino | 16 novembre | 1988 A | 16 novembre | 1988 |
 | Serbia | 3 aprile | 2003 A | 3 aprile | 2003 |
 | Slovacchia | 30 giugno | 1993 A | 30 giugno | 1993 |
@@ -413,11 +408,11 @@ Campo d’applicazione il 5 giugno 2007
 | Ucraina | 9 novembre | 1995 A | 9 novembre | 1995 |
 | Ungheria | 6 novembre | 1990 A | 6 novembre | 1990 |
 
-[^1]: RU 1963 797; FF 1963 I 113 ediz. ted. 109 ediz. franc.
-[^2]: RU 1963 795
-[^3]: Nuovo testo del mag. 1951.
-[^4]: Nuovo testo approvato dal Comitato dei Ministri e dall’Assemblea consultiva il 18 set. 1970, in vigore per la Svizzera il 14 ott. 1970 (RU 1971 67).
-[^5]: Nuovo testo, approvato dal Comitato dei Ministri il 9 mag. 2007, e dall’Assemblea parlamentare il 17 apr. 2007 (RU 2007 3729).
+[^1]: RU 1963 795
+[^2]: Nuovo testo del mag. 1951.
+[^3]: Nuovo testo approvato dal Comitato dei Ministri e dall’Assemblea consultiva il 18 set. 1970, in vigore per la Svizzera il 14 ott. 1970 (RU 1971 67).
+[^4]: Nuovo testo, approvato dal Comitato dei Ministri il 9 mag. 2007, e dall’Assemblea parlamentare il 17 apr. 2007 (RU 2007 3729).
+[^5]: Dal 16 mar. 2022 la Federazione russa ha cessato di essere Parte contraente dello Statuto.
 [^6]: Nuovo testo del mag. 1951.
 [^7]: Nuovo testo del mag. 1951.
 [^8]: Introdotta nel mag. 1951.
