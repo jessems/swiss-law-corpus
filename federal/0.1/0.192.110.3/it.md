@@ -4,8 +4,8 @@ sr: "0.192.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/779_805_797"
 title: "Accordo generale del 2 settembre 1949 concernente i privilegi e le immunità del Consiglio d'Europa"
 lang: "it"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20120810/it/xml/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20120810-it-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20220316-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,9 @@ Traduzione
 
 Accordo generale<br>concernente i privilegi e<br>le immunità del Consiglio d’Europa
 
-Conchiuso a Parigi il 2 settembre 1949
+Conchiuso a Parigi il 2 settembre 1949<br>Approvato dall’Assemblea federale il 20 settembre 1965[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 novembre 1965<br>Entrato in vigore per la Svizzera il 29 novembre 1965
 
-Approvato dall’Assemblea federale il 20 settembre 1965[^1]
-
-Istrumento d’adesione depositato dalla Svizzera il 29 novembre 1965
-
-Entrato in vigore per la Svizzera il 29 novembre 1965
-
-(Stato 10 agosto 2012)
+(Stato 16 marzo 2022)
 
 I Governi del Regno di Belgio, del Regno di Danimarca, della Repubblica Francese, del Regno di Grecia, della Repubblica Irlandese, della Repubblica Italiana, del Granducato di Lussemburgo, del Regno dei Paesi Bassi, del Regno di Norvegia, del Regno di Svezia, della Repubblica Turca e del Regno Unito di Gran Bretagna e d’Irlanda del Nord;
 
@@ -187,7 +181,7 @@ Fatto a Parigi, il 2 settembre 1949, nelle lingue francese e inglese, i cui test
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 agosto 2012
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -216,7 +210,7 @@ Campo d’applicazione il 10 agosto 2012
 | Liechtenstein | 16 maggio | 1979 A | 16 maggio | 1979 |
 | Lituania | 22 luglio | 1998 A | 22 luglio | 1998 |
 | Lussemburgo | 10 settembre | 1952 | 10 settembre | 1952 |
-| Macedonia | 10 aprile | 1997 A | 10 aprile | 1997 |
+| Macedonia del Nord | 10 aprile | 1997 A | 10 aprile | 1997 |
 | Malta | 22 gennaio | 1969 A | 22 gennaio | 1969 |
 | Moldova | 2 ottobre | 1997 A | 2 ottobre | 1997 |
 | Monaco | 30 novembre | 2005 A | 30 novembre | 2005 |
@@ -227,7 +221,6 @@ Campo d’applicazione il 10 agosto 2012
 | Portogallo | 6 luglio | 1982 A | 6 luglio | 1982 |
 | Regno Unito | 25 settembre | 1950 | 10 settembre | 1952 |
 | Romania | 4 ottobre | 1994 A | 4 ottobre | 1994 |
-| Russia | 28 febbraio | 1996 A | 28 febbraio | 1996 |
 | San Marino | 22 marzo | 1989 A | 22 marzo | 1989 |
 | Serbia | 26 aprile | 2005 A | 26 aprile | 2005 |
 | Slovacchia | 5 dicembre | 1996 A | 5 dicembre | 1996 |

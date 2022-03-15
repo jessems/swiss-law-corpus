@@ -4,8 +4,8 @@ sr: "0.192.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/779_805_797"
 title: "Allgemeines Abkommen vom 2. September 1949 über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20120810/de/xml/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20120810-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Allgemeines Abkommen <br>über die Vorrechte <br>und Immunitäten des Europarate
 
 Abgeschlossen in Paris am 2. September 1949 <br>Von der Bundesversammlung genehmigt am 20. September 1965[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 29. November 1965 <br>In Kraft getreten für die Schweiz am 29. November 1965
 
-(Stand am 10. August 2012)
+(Stand am 16. März 2022)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark, der Französischen Republik, des Königreichs Griechenland, der Irischen Republik, der Italienischen Republik, des Grossherzogtums Luxemburg, des Königreichs der Niederlande, des Königreichs Norwegen, des Königreichs Schweden, der Türkischen Republik und des Vereinigten Königreichs Grossbritannien und Nordirland;
 
@@ -183,7 +183,7 @@ Geschehen zu Paris am 2. September 1949 in französischer und englischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. August 2012
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -210,17 +210,16 @@ Geltungsbereich am 10. August 2012
 | Litauen | 22. Juli | 1998 B | 22. Juli | 1998 |
 | Luxemburg | 10. September | 1952 | 10. September | 1952 |
 | Malta | 22. Januar | 1969 B | 22. Januar | 1969 |
-| Mazedonien | 10. April | 1997 B | 10. April | 1997 |
 | Moldau | 2. Oktober | 1997 B | 2. Oktober | 1997 |
 | Monaco | 30. November | 2005 B | 30. November | 2005 |
 | Montenegro | 11. Juli | 2008 B | 11. Juli | 2008 |
 | Niederlande | 18. März | 1950 | 10. September | 1952 |
+| Nordmazedonien | 10. April | 1997 B | 10. April | 1997 |
 | Norwegen | 1. Dezember | 1949 | 10. September | 1952 |
 | Österreich | 9. Mai | 1957 B | 9. Mai | 1957 |
 | Polen | 16. März | 1993 B | 16. März | 1993 |
 | Portugal | 6. Juli | 1982 B | 6. Juli | 1982 |
 | Rumänien | 4. Oktober | 1994 B | 4. Oktober | 1994 |
-| Russland | 28. Februar | 1996 B | 28. Februar | 1996 |
 | San Marino | 22. März | 1989 B | 22. März | 1989 |
 | Schweden | 25. September | 1950 | 10. September | 1952 |
 | Schweiz | 29. November | 1965 B | 29. November | 1965 |
