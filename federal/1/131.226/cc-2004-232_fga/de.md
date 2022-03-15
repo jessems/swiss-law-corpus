@@ -4,8 +4,8 @@ sr: "131.226"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/232_fga"
 title: "Verfassung des Kantons Graubünden, vom 14. September 2003"
 lang: "de"
-version: "2016-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20160927/de/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20160927-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/232_fga/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2004-232_fga-20220316-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Graubünden
 
-vom 18. Mai 2003/14. September 2003 (Stand am 27. September 2016)[^1]
+vom 18. Mai 2003/14. September 2003 (Stand am 16. März 2022)[^1]
 
 Wir, das Volk des Kantons Graubünden,
 
@@ -306,9 +306,9 @@ Behörden und Gerichte informieren die Öffentlichkeit regelmässig über ihre T
 
 <sup>1</sup> Der Grosse Rat besteht aus 120 Mitgliedern.
 
-<sup>2</sup> Die Wahl erfolgt nach dem Mehrheitswahlverfahren.
+<sup>2</sup> Die Wahl erfolgt nach dem Verhältniswahlverfahren. Das Gesetz kann Mindestquoren und eine Majorzbedingung vorsehen.[^13]
 
-<sup>3</sup> Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise.[^13]
+<sup>3</sup> Der Kanton ist in höchstens 39 Wahlkreise eingeteilt. Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Wahlkreisen sowie die Auswirkungen von Gemeindezusammenschlüssen auf die Anzahl der Wahlkreise.[^14]
 
 <sup>4</sup> Die Sitze werden entsprechend der schweizerischen Wohnbevölkerung auf die Wahlkreise verteilt.
 
@@ -389,7 +389,7 @@ Wichtige Bestimmungen sind insbesondere jene, für welche die Verfassung das Ges
 
 ###### Art. 35
 
-<sup>1</sup> Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das Budget fest und genehmigt die Staatsrechnung. Das Gesetz kann Ausnahmen vorsehen.[^14]
+<sup>1</sup> Der Grosse Rat setzt unter Berücksichtigung des Finanzplans das Budget fest und genehmigt die Staatsrechnung. Das Gesetz kann Ausnahmen vorsehen.[^15]
 
 <sup>2</sup> Er bestimmt die Höhe der Steuern nach Massgabe der Steuergesetzgebung.
 
@@ -532,7 +532,7 @@ Weitere Aufgaben der Regierung sind insbesondere:
 
 <sup>2</sup> Die Aufsicht durch die Regierung, eine angemessene Mitwirkung des Grossen Rates und der Rechtsschutz müssen sichergestellt sein.
 
-<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können selbstständige Anstalten des kantonalen öffentlichen Rechts Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.[^15]
+<sup>3</sup> Soweit nicht die Form des Gesetzes vorgeschrieben ist, können selbstständige Anstalten des kantonalen öffentlichen Rechts Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.[^16]
 
 ## 4. Gerichte
 
@@ -550,7 +550,7 @@ Weitere Aufgaben der Regierung sind insbesondere:
 
 ### Finanzen, Mitwirkung im Grossen Rat und <br>Rechtsetzung
 
-###### Art. 51a[^16]
+###### Art. 51a[^17]
 
 <sup>1</sup> Das Kantons- und das Verwaltungsgericht unterbreiten dem Grossen Rat den Entwurf für ihr Budget sowie die Rechnung und den Jahresbericht zur Genehmigung.
 
@@ -581,8 +581,8 @@ Die Parteiverhandlungen vor Gericht sind unter Vorbehalt gesetzlicher Ausnahmen 
 Die Zivil- und die Strafgerichtsbarkeit werden ausgeübt durch:
 
 - 1. das Kantonsgericht;
-- 2.[^17] die Regionalgerichte als untere kantonale Gerichte;
-- 3.[^18] …
+- 2.[^18] die Regionalgerichte als untere kantonale Gerichte;
+- 3.[^19] …
 
 ### Verfassungs- und Verwaltungsgerichtsbarkeit
 
@@ -595,7 +595,7 @@ Die Zivil- und die Strafgerichtsbarkeit werden ausgeübt durch:
 Das Verwaltungsgericht beurteilt als Verfassungsgericht:
 
 - 1. Beschwerden wegen Verletzung von verfassungsmässigen und politischen Rechten sowie des Grundsatzes des Vorrangs von übergeordnetem Recht;
-- 2.[^19] Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie der Landeskirchen.[^20]
+- 2.[^20] Beschwerden wegen Verletzung der Autonomie der Gemeinden und anderer öffentlich-rechtlicher Körperschaften sowie der Landeskirchen.[^21]
 
 <sup>3</sup> Im verfassungsgerichtlichen Verfahren können Gesetze und Verordnungen sowohl unmittelbar angefochten als auch im Anwendungsfall überprüft werden.
 
@@ -707,13 +707,13 @@ Die obligatorischen Organe der politischen Gemeinden sind:
 
 <sup>3</sup> Bei schwerwiegenden Missständen kann eine Gemeinde unter Kuratel gestellt werden.
 
-## 2. Regionen[^21]
+## 2. Regionen[^22]
 
 ### A. Einteilung des Kantonsgebietes
 
 #### Regionen
 
-###### Art. 68[^22]
+###### Art. 68[^23]
 
 <sup>1</sup>
 
@@ -733,15 +733,15 @@ Der Kanton ist in folgende Regionen gegliedert:
 
 <sup>2</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Regionen.
 
-###### Art. 69[^23]
+###### Art. 69[^24]
 
 ### B. Rechtsstellung und Aufgaben
 
-###### Art. 70[^24]
+###### Art. 70[^25]
 
 #### Regionen
 
-###### Art. 71[^25]
+###### Art. 71[^26]
 
 <sup>1</sup> Die Regionen sind Körperschaften des kantonalen öffentlichen Rechts und erfüllen ausschliesslich die Aufgaben, die ihnen durch den Kanton oder die Gemeinden übertragen werden.
 
@@ -749,15 +749,15 @@ Der Kanton ist in folgende Regionen gegliedert:
 
 <sup>3</sup> Die Regionen bilden die Gerichtssprengel für die Regionalgerichte.
 
-###### Art. 72[^26]
+###### Art. 72[^27]
 
 ### C. Organisation und Aufsicht
 
-###### Art. 73[^27]
+###### Art. 73[^28]
 
 #### Aufsicht
 
-###### Art. 74[^28]
+###### Art. 74[^29]
 
 <sup>1</sup> Die Regierung übt im Rahmen des kantonalen Rechts die Aufsicht über die Regionen aus. Davon ausgenommen ist die Justizaufsicht.
 
@@ -785,7 +785,7 @@ Der Kanton ist in folgende Regionen gegliedert:
 
 <sup>1</sup> Kanton und Gemeinden erfüllen Aufgaben, die im öffentlichen Interesse liegen, soweit das private Angebot nicht ausreicht. Die Aufgaben richten sich nach Verfassung und Gesetz.
 
-<sup>2</sup> Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben.[^29]
+<sup>2</sup> Kanton, Regionen und Gemeinden wirken bei der Erfüllung öffentlicher Aufgaben zusammen. Die Zusammenarbeit mit Privaten ist soweit als möglich anzustreben.[^30]
 
 ### Dezentrale <br>Aufgabenerfüllung
 
@@ -849,7 +849,7 @@ Kanton und Gemeinden streben eine zweckmässige, haushälterische, koordinierte 
 
 ### Beteiligungen <br>an Kohlekraftwerken
 
-###### Art. 83a[^30]
+###### Art. 83a[^31]
 
 Der Kanton beteiligt sich nicht an Unternehmen, welche Investitionen in Kohlekraftwerke tätigen. Im Rahmen seiner rechtlichen und politischen Möglichkeiten sorgt er dafür, dass Unternehmen mit Beteiligung des Kantons auf Investitionen in Kohlekraftwerke verzichten.
 
@@ -865,7 +865,7 @@ Der Kanton beteiligt sich nicht an Unternehmen, welche Investitionen in Kohlekra
 
 <sup>3</sup> Sie unterstützen Massnahmen zur beruflichen Umschulung, Weiterbildung und Wiedereingliederung sowie zur Vereinbarkeit von Beruf und Familie.
 
-<sup>4</sup> Sie treffen Massnahmen, um die Regelungsdichte und administrative Belastung für Unternehmen, insbesondere für kleine und mittlere Unternehmen (KMU), so gering wie möglich zu halten.[^31]
+<sup>4</sup> Sie treffen Massnahmen, um die Regelungsdichte und administrative Belastung für Unternehmen, insbesondere für kleine und mittlere Unternehmen (KMU), so gering wie möglich zu halten.[^32]
 
 ### Regale und Monopole
 
@@ -1104,7 +1104,7 @@ Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt der folgenden 
 
 <sup>2</sup> Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
 
-<sup>3</sup> Vollamtliche Mitglieder einer richterlichen Behörde bedürfen bis zum Erlass entsprechender gesetzlicher Bestimmungen der Bewilligung der Justizkommission des Grossen Rates für jegliches Ausüben einer Nebenbeschäftigung. Diese Tätigkeiten dürfen die uneingeschränkte Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine angemessene Reduktion des Arbeitsumfanges oder eine Abgabepflicht der für die Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche Mitglieder einer richterlichen Behörde bleiben anwendbar.
+<sup>3</sup> Vollamtliche Mitglieder einer richterlichen Behörde bedürfen bis zum Erlass entsprechender gesetzlicher Bestimmungen der Bewilligung der Justizkommission des Grossen Rates für jegliches Ausüben einer <br>Nebenbeschäftigung. Diese Tätigkeiten dürfen die uneingeschränkte Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigen. Die Justizkommission kann eine angemessene Reduktion des Arbeitsumfanges oder eine Abgabepflicht der für die Ausübung der Nebenbeschäftigung bezogenen Entschädigung festlegen. Die Bestimmungen für vollamtliche Mitglieder einer richterlichen Behörde bleiben anwendbar.
 
 <sup>4</sup> Für das verfassungsgerichtliche Verfahren sind bis zum Erlass entsprechender gesetzlicher Bestimmungen die Vorschriften über das Verwaltungsgerichtsverfahren sinngemäss anwendbar.
 
@@ -1128,7 +1128,7 @@ Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt der folgenden 
 
 ## Kreise, Bezirke, Regionalverbände
 
-###### Art. 108[^32]
+###### Art. 108[^33]
 
 <sup>1</sup> Kreise, welche von Gemeinden delegierte Aufgaben wahrnehmen, bestehen bis zwei Jahre nach Inkrafttreten der Einteilung des Kantons in Regionen als Körperschaften des kantonalen öffentlichen Rechts weiter. Die Amtsdauer der Präsidentinnen und Präsidenten sowie deren Stellvertreterinnen und Stellvertreter der übrigen Kreise verlängert sich bis zum Aufhebungszeitpunkt.
 
@@ -1142,7 +1142,7 @@ Die Mitglieder der Behörden und Gerichte bleiben unter Vorbehalt der folgenden 
 
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 
-**<sup>Abstimmungen</sup>**<sup>s. Volksabsti</sup><sup>m</sup><sup>mungen</sup>
+**<sup>Abstimmungen</sup>**<sup>s. Volksabstimmungen</sup>
 
 Alter
 
@@ -1449,7 +1449,7 @@ Gerichte
 - – Aufsicht 83
 - – Versorgung 82
 
-**Gleichste****l****lung**
+**Gleichstellung**
 
 - – Benachteiligte wegen einer Behinderung oder einer Krankheit 86
 - – Chancengleichheit 75
@@ -1489,7 +1489,7 @@ Gerichte
 - – Unvereinbarkeiten 22
 - – Verteilung der Sitze 27
 - – Wahl des Grossen Rates 11
-- – Wahl durch Grossen Rat 36, 40
+- – Wahl durch den Grossen Rat 36, 40
 - – Wählbarkeit 21
 - – Zusammensetzung 27
 
@@ -1607,6 +1607,8 @@ Kultur 89, 90
 - – der Regierung 39
 - – der Ständeräte 57
 - – des Grossen Rates 27
+
+Mindestquoren 27<sup>2</sup>
 
 Monopole 85
 
@@ -1828,9 +1830,13 @@ Verfassung
 - – Verfassungsgerichtsbarkeit 55<sup>2</sup>
 - – Volksinitiative 12
 
+**Verhältniswahl**
+
+- – des Grossen Rates 27
+
 Verkehr. Öffentlicher 82
 
-**Verordnungen oder Beschlü****s****se ohne gesetzliche Grundlage**48
+**Verordnungen oder Beschlüsse ohne gesetzliche Grundlage**48
 
 Verträge
 
@@ -1898,34 +1904,35 @@ Wahlen
 - – national 2
 
 [^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleis-tungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^2]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^2]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
 [^3]: SR 101
 [^4]: SR 101
-[^5]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4, 2012 195).
-[^6]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^7]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^8]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^9]: Aufgehoben in der Volksabstimmung vom 3. März 2013, mit Wirkung seit 1. Mai 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 6 3723).
-[^10]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-[^11]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-[^12]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^13]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^14]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 5 2891)
-[^15]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-[^16]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-[^17]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^18]: Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 5 2153).
-[^19]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^20]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8, 2007 7663).
-[^21]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^22]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^23]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^24]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^25]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^26]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^27]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^28]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^29]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
-[^30]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Nov. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 3 3705).
-[^31]: Angenommen in der Volksabstimmung vom 29. Jan. 2012, in Kraft seit 29. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4, 2012 195).
-[^32]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. März 2014, Abs. 2–4 seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
+[^5]: Angenommen in der Volksabstimmung vom 11. März 2012, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4; 2012 195).
+[^6]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^7]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^8]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^9]: Aufgehoben in der Volksabstimmung vom 3. März 2013, mit Wirkung seit 1. Mai 2013. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 6, 3723).
+[^10]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^11]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^12]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^13]: Angenommen in der Volksabstimmung vom 13. Juni 2021, in Kraft seit 1. Okt. 2021. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 2; 2021 2904).
+[^14]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^15]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 5, 2891)
+[^16]: Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^17]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^18]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^19]: Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 5, 2153).
+[^20]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^21]: Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 8; 2007 7663).
+[^22]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^23]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^24]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^25]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^26]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^27]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^28]: Aufgehoben durch die Volksabstimmung vom 23. Sept. 2012, mit Wirkung seit 1. Jan. 2017. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^29]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^30]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4, 3931).
+[^31]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Nov. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 3, 3705).
+[^32]: Angenommen in der Volksabstimmung vom 29. Jan. 2012, in Kraft seit 29. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 4; 2012 195).
+[^33]: Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. März 2014, Abs. 2–4 seit 1. Jan. 2015. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 4 3931).
