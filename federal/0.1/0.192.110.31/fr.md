@@ -4,8 +4,8 @@ sr: "0.192.110.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/786_812_803"
 title: "Protocole additionnel du 6 novembre 1952 à l'accord général sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2006-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/786_812_803/20060622/fr/xml/fedlex-data-admin-ch-eli-cc-1966-786_812_803-20060622-fr-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/786_812_803/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1966-786_812_803-20220316-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,13 +19,13 @@ Protocole additionnel<br>à l’accord général sur les privilèges et immunit�
 
 Conclu à Strasbourg le 6 novembre 1952<br>Approuvé par l’Assemblée fédérale le 20 septembre 1965[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 novembre 1965<br>Entré en vigueur pour la Suisse le 29 novembre 1965
 
-(Etat le 22 juin 2006)
+(Etat le 16 mars 2022)
 
 Les Gouvernements signataires de l’Accord Général sur les Privilèges et Immunités du Conseil de l’Europe, signé à Paris le 2 septembre 1949[^2] (ci-dessous dénommé «l’Accord»),
 
-Désireux de compléter les dispositions de l’Accord,
+désireux de compléter les dispositions de l’Accord,
 
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 ###### Art. 1
 
@@ -68,7 +68,7 @@ Fait à Strasbourg, le 6 novembre 1952, en français et en anglais, les deux tex
 
 (Suivent les signatures)
 
-Champ d’application le 22 juin 2006
+Champ d’application le 16 mars 2022
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -88,8 +88,8 @@ Champ d’application le 22 juin 2006
 | Estonie | 11 janvier | 1995 A | 11 janvier | 1995 |
 | Finlande | 16 novembre | 1989 A | 16 novembre | 1989 |
 | France | 10 mars | 1978 | 10 mars | 1978 |
-| Grèce | 17 novembre | 1953 | 11 juillet | 1956 |
 | Géorgie | 25 mai | 2000 A | 25 mai | 2000 |
+| Grèce | 17 novembre | 1953 | 11 juillet | 1956 |
 | Hongrie | 6 novembre | 1990 A | 6 novembre | 1990 |
 | Irlande | 21 septembre | 1967 | 21 septembre | 1967 |
 | Islande | 11 mars | 1955 A | 11 juillet | 1956 |
@@ -98,7 +98,7 @@ Champ d’application le 22 juin 2006
 | Liechtenstein | 16 mai | 1979 A | 16 mai | 1979 |
 | Lituanie | 22 juillet | 1998 A | 22 juillet | 1998 |
 | Luxembourg | 29 juin | 1953 | 11 juillet | 1956 |
-| Macédoine | 10 avril | 1997 A | 10 avril | 1997 |
+| Macédoine du Nord | 10 avril | 1997 A | 10 avril | 1997 |
 | Malte | 22 janvier | 1969 A | 22 janvier | 1969 |
 | Moldova | 2 octobre | 1997 A | 2 octobre | 1997 |
 | Monaco | 30 novembre | 2005 A | 30 novembre | 2005 |
@@ -109,7 +109,6 @@ Champ d’application le 22 juin 2006
 | République tchèque | 28 avril | 1995 A | 28 avril | 1995 |
 | Roumanie | 4 octobre | 1994 A | 4 octobre | 1994 |
 | Royaume-Uni | 19 novembre | 1954 | 11 juillet | 1956 |
-| Russie | 28 février | 1996 A | 28 février | 1996 |
 | Saint-Marin | 22 mars | 1989 A | 22 mars | 1989 |
 | Serbie | 26 avril | 2005 A | 26 avril | 2005 |
 | Slovaquie | 5 décembre | 1996 A | 5 décembre | 1996 |

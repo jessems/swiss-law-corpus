@@ -4,8 +4,8 @@ sr: "0.192.110.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/786_812_803"
 title: "Protocollo addizionale del 6 novembre 1952 all'accordo generale sui privilegi e le immunità del Consiglio d'Europa"
 lang: "it"
-version: "2006-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/786_812_803/20060622/it/xml/fedlex-data-admin-ch-eli-cc-1966-786_812_803-20060622-it-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/786_812_803/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1966-786_812_803-20220316-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo addizionale<br>all’accordo generale sui privilegi e le immunità<br>del Consiglio d’Europa
 
-Conchiuso a Strasburgo il 6 novembre 1952
+Conchiuso a Strasburgo il 6 novembre 1952<br>Approvato dall’Assemblea federale il 20 settembre 1965[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 novembre 1965<br>Entrato in vigore per la Svizzera il 29 novembre 1965
 
-Approvato dall’Assemblea federale il 20 settembre 1965[^1]
-
-Istrumento d’adesione depositato dalla Svizzera il 29 novembre 1965
-
-Entrato in vigore per la Svizzera il 29 novembre 1965
-
-(Stato 22 giugno 2006)
+(Stato 16 marzo 2022)
 
 I Governi firmatari dell’Accordo Generale su i Privilegi e le Immunità del Consiglio d’Europa,
 
@@ -76,7 +70,7 @@ Fatto a Strasburgo, il 6 novembre 1952, nelle lingue francese e inglese, i cui t
 
 (Seguono le firme)
 
-Campo d’applicazione il 22 giugno 2006
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -104,7 +98,7 @@ Campo d’applicazione il 22 giugno 2006
 | Liechtenstein | 16 maggio | 1979 A | 16 maggio | 1979 |
 | Lituania | 22 luglio | 1998 A | 22 luglio | 1998 |
 | Lussemburgo | 29 giugno | 1953 | 11 luglio | 1956 |
-| Macedonia | 10 aprile | 1997 A | 10 aprile | 1997 |
+| Macedonia del Nord | 10 aprile | 1997 A | 10 aprile | 1997 |
 | Malta | 22 gennaio | 1969 A | 22 gennaio | 1969 |
 | Moldova | 2 ottobre | 1997 A | 2 ottobre | 1997 |
 | Monaco | 30 novembre | 2005 A | 30 novembre | 2005 |
@@ -115,7 +109,6 @@ Campo d’applicazione il 22 giugno 2006
 | Regno Unito | 19 novembre | 1954 | 11 luglio | 1956 |
 | Repubblica Ceca | 28 aprile | 1995 A | 28 aprile | 1995 |
 | Romania | 4 ottobre | 1994 A | 4 ottobre | 1994 |
-| Russia | 28 febbraio | 1996 A | 28 febbraio | 1996 |
 | San Marino | 22 marzo | 1989 A | 22 marzo | 1989 |
 | Serbia | 26 aprile | 2005 A | 26 aprile | 2005 |
 | Slovacchia | 5 dicembre | 1996 A | 5 dicembre | 1996 |
