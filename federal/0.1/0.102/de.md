@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Europäische Charta der kommunalen Selbstverwaltung vom 15. Oktober 1985"
 lang: "de"
-version: "2016-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20160428/de/xml/fedlex-data-admin-ch-eli-cc-2005-412-20160428-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2005-412-20220316-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **2005**2393; BBl **2004**79
 
-Übersetzung*[^1]*
+Übersetzung
 
 Europäische Charta <br>der kommunalen Selbstverwaltung
 
 Abgeschlossen in Strassburg am 15. Oktober 1985
 
-Von der Bundesversammlung genehmigt am 15. Dezember 2004[^2]
+Von der Bundesversammlung genehmigt am 15. Dezember 2004[^1]
 
 Ratifikationsurkunde von der Schweiz hinterlegt am 17. Februar 2005
 
 In Kraft getreten für die Schweiz am 1. Juni 2005
 
-(Stand am 28. April 2016)
+(Stand am 16. März 2022)
 
 *Präambel*
 
@@ -206,7 +206,7 @@ Geschehen zu Strassburg, am 15. Oktober 1985 in französischer und englischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 28. April 2016
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -220,7 +220,7 @@ Geltungsbereich am 28. April 2016
 | Dänemark* <sup>a</sup> | 3. Februar | 1988 | 1. September | 1988 |
 | Deutschland* | 17. Mai | 1988 | 1. September | 1988 |
 | Estland* | 16. Dezember | 1994 | 1. April | 1995 |
-| Finnland | 3. Juni | 1991 | 1. Oktober | 1991 |
+| Finnland* | 3. Juni | 1991 | 1. Oktober | 1991 |
 | Frankreich* | 17. Januar | 2007 | 1. Mai | 2007 |
 | Georgien* | 8. Dezember | 2004 | 1. April | 2005 |
 | Griechenland* | 6. September | 1989 | 1. Januar | 1990 |
@@ -233,17 +233,16 @@ Geltungsbereich am 28. April 2016
 | Litauen | 22. Juni | 1999 | 1. Oktober | 1999 |
 | Luxemburg | 15. Mai | 1987 | 1. September | 1988 |
 | Malta* | 6. September | 1993 | 1. Januar | 1994 |
-| Mazedonien | 6. Juni | 1997 | 1. Oktober | 1997 |
 | Moldau | 2. Oktober | 1997 | 1. Februar | 1998 |
 | Monaco* | 10. Januar | 2013 | 1. Mai | 2013 |
 | Montenegro | 12. September | 2008 | 1. Januar | 2009 |
 | Niederlande* <sup>b</sup> | 20. März | 1991 | 1. Juli | 1991 |
+| Nordmazedonien | 6. Juni | 1997 | 1. Oktober | 1997 |
 | Norwegen | 26. Mai | 1989 | 1. September | 1989 |
 | Österreich* | 23. September | 1987 | 1. September | 1988 |
 | Polen | 22. November | 1993 | 1. März | 1994 |
 | Portugal | 18. Dezember | 1990 | 1. April | 1991 |
 | Rumänien* | 28. Januar | 1998 | 1. Mai | 1998 |
-| Russland | 5. Mai | 1998 | 1. September | 1998 |
 | San Marino* | 29. Oktober | 2013 | 1. Februar | 2014 |
 | Schweden* | 29. August | 1989 | 1. Dezember | 1989 |
 | Schweiz* | 17. Februar | 2005 | 1. Juni | 2005 |
@@ -257,11 +256,11 @@ Geltungsbereich am 28. April 2016
 | Ungarn | 21. März | 1994 | 1. Juli | 1994 |
 | Vereinigtes Königreich* | 24. April | 1998 | 1. August | 1998 |
 | Zypern* | 16. Mai | 1988 | 1. September | 1988 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Charta findet keine Anwendung auf Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Charta findet keine Anwendung auf Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärungen
 
-**Schweiz**[^3]
+**Schweiz**[^2]
 
 Gemäss Artikel 12 Absatz 2 der Europäischen Charta der kommunalen Selbstverwaltung erklärt die Schweiz, dass sie die folgenden Artikel und Absätze für sich als bindend ansieht:
 
@@ -278,6 +277,5 @@ Gemäss Artikel 12 Absatz 2 der Europäischen Charta der kommunalen Selbstverwal
 
 Gemäss Artikel 13 der Charta gilt diese in der Schweiz für die Einwohnergemeinden (‹communes politiques›/‹comuni politici›).
 
-[^1]: Übersetzung des französischen Originaltexts.
-[^2]: AS 2005 2391
-[^3]: Art. 1 Abs. 2 des BB vom 15. Dez. 2004 (AS 2005 2391).
+[^1]: AS 2005 2391
+[^2]: Art. 1 Abs. 2 des BB vom 15. Dez. 2004 (AS 2005 2391).

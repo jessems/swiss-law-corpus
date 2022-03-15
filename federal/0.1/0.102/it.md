@@ -4,24 +4,20 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Carta europea dell'autonomia locale del 15 ottobre 1985"
 lang: "it"
-version: "2016-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20160428/it/xml/fedlex-data-admin-ch-eli-cc-2005-412-20160428-it-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2005-412-20220316-it-xml-5.xml"
 format: "akn"
 ---
 
 0.102
 
-Traduzione*[^1]*
+Traduzione
 
 Carta europea<br>dell’autonomia locale
 
-Conclusa a Strasburgo il 15 ottobre 1985
+Conclusa a Strasburgo il 15 ottobre 1985<br>Approvata dall’Assemblea federale il 15 dicembre 2004<sup>[^1]</sup><br>Strumento di ratifica depositato dalla Svizzera il 17 febbraio 2005
 
-Approvata dall’Assemblea federale il 15 dicembre 2004<sup>[^2]</sup>
-
-Strumento di ratifica depositato dalla Svizzera il 17 febbraio 2005
-
-(Stato 28 aprile 2016)
+(Stato 16 marzo 2022)
 
 *Preambolo*
 
@@ -202,7 +198,7 @@ Fatto a Strasburgo il 15 ottobre 1985 in francese e in inglese, i due testi face
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 aprile 2016
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -219,7 +215,7 @@ Campo d’applicazione il 28 aprile 2016
 | Croazia<sup>*</sup> | 11 ottobre | 1997 | 1° febbraio | 1998 |
 | Danimarca<sup>*</sup> <sup>a</sup> | 3 febbraio | 1988 | 1° settembre | 1988 |
 | Estonia<sup>*</sup> | 16 dicembre | 1994 | 1° aprile | 1995 |
-| Finlandia | 3 giugno | 1991 | 1° ottobre | 1991 |
+| Finlandia<sup>*</sup> | 3 giugno | 1991 | 1° ottobre | 1991 |
 | Francia<sup>*</sup> | 17 gennaio | 2007 | 1° maggio | 2007 |
 | Georgia<sup>*</sup> | 8 dicembre | 2004 | 1° aprile | 2005 |
 | Germania<sup>*</sup> | 17 maggio | 1988 | 1° settembre | 1988 |
@@ -231,7 +227,7 @@ Campo d’applicazione il 28 aprile 2016
 | Liechtenstein<sup>*</sup> | 11 maggio | 1988 | 1° settembre | 1988 |
 | Lituania | 22 giugno | 1999 | 1° ottobre | 1999 |
 | Lussemburgo | 15 maggio | 1987 | 1° settembre | 1988 |
-| Macedonia | 6 giugno | 1997 | 1° ottobre | 1997 |
+| Macedonia del Nord | 6 giugno | 1997 | 1° ottobre | 1997 |
 | Malta<sup>*</sup> | 6 settembre | 1993 | 1° gennaio | 1994 |
 | Moldova | 2 ottobre | 1997 | 1° febbraio | 1998 |
 | Monaco<sup>*</sup> | 10 gennaio | 2013 | 1° maggio | 2013 |
@@ -242,7 +238,6 @@ Campo d’applicazione il 28 aprile 2016
 | Portogallo | 18 dicembre | 1990 | 1° aprile | 1991 |
 | Regno Unito<sup>*</sup> | 24 aprile | 1998 | 1° agosto | 1998 |
 | Romania<sup>*</sup> | 28 gennaio | 1998 | 1° maggio | 1998 |
-| Russia | 5 maggio | 1998 | 1° settembre | 1998 |
 | San Marino<sup>*</sup> | 29 ottobre | 2013 | 1° febbraio | 2014 |
 | Serbia<sup>*</sup> | 6 settembre | 2007 | 1° gennaio | 2008 |
 | Slovacchia<sup>*</sup> | 1° febbraio | 2000 | 1° giugno | 2000 |
@@ -253,13 +248,13 @@ Campo d’applicazione il 28 aprile 2016
 | Turchia<sup>*</sup> | 9 dicembre | 1992 | 1° aprile | 1993 |
 | Ucraina | 11 settembre | 1997 | 1° gennaio | 1998 |
 | Ungheria | 21 marzo | 1994 | 1° luglio | 1994 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Carta non s’applica né alla Groenlandia né alle isole Faeröer. |  |  |  |  |
-| <sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.. |  |  |  |  |
+| <sup>a</sup> La Carta non s’applica né alla Groenlandia né alle isole Faeröer. |  |  |  |  |
+| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 Dichiarazioni
 
-**Svizzera**[^3]
+**Svizzera**[^2]
 
 Conformemente all’articolo 12 paragrafo 2 della Carta europea dell’autonomia locale, la Svizzera dichiara che s’impegna a considerarsi vincolata dalle seguenti disposizioni:
 
@@ -276,6 +271,5 @@ Conformemente all’articolo 12 paragrafo 2 della Carta europea dell’autonomia
 
 In Svizzera la Carta, secondo il suo articolo 13, si applica ai Comuni politici (‹Einwohnergemeinde›/‹communes politiques›).
 
-[^1]: RU 2005 2393; FF 2004 67 Dal testo originale francese.
-[^2]: RU 2005 2391
-[^3]: Art. 1 cpv. 2 del DF del 15 dic. 2004 (RU 2005 2391).
+[^1]: RU 2005 2393; FF 2004 67 RU 2005 2391
+[^2]: Art. 1 cpv. 2 del DF del 15 dic. 2004 (RU 2005 2391).
