@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Europäisches Übereinkommen vom 27. Januar 1977 zur Bekämpfung des Terrorismus"
 lang: "de"
-version: "2019-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20190614/de/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20190614-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Europäisches Übereinkommen <br>zur Bekämpfung des Terrorismus
 
 Abgeschlossen in Strassburg am 27. Januar 1977 <br>Von der Bundesversammlung genehmigt am 14. Dezember 1982[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 19. Mai 1983 <br>In Kraft getreten für die Schweiz am 20. August 1983
 
-(Stand am 14. Juni 2019)
+(Stand am 16. März 2022)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 
@@ -151,7 +151,7 @@ Geschehen zu Strassburg am 27. Januar 1977 in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. Juni 2019
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -189,7 +189,6 @@ Geltungsbereich am 14. Juni 2019
 | Polen | 30. Januar | 1996 | 1. Mai | 1996 |
 | Portugal* | 14. Dezember | 1981 | 15. März | 1982 |
 | Rumänien | 2. Mai | 1997 | 3. August | 1997 |
-| Russland* | 4. November | 2000 | 5. Februar | 2001 |
 | San Marino* | 17. April | 2002 | 18. Juli | 2002 |
 | Schweden* | 15. September | 1977 | 4. August | 1978 |
 | Schweiz | 19. Mai | 1983 | 20. August | 1983 |
@@ -197,7 +196,7 @@ Geltungsbereich am 14. Juni 2019
 | Slowakei <sup>a</sup> | 15. April | 1992 | 1. Januar | 1993 |
 | Slowenien | 29. November | 2000 | 1. März | 2001 |
 | Spanien | 20. Mai | 1980 | 21. August | 1980 |
-| Tschechische Republik<sup>a</sup> | 15. April | 1992 | 1. Januar | 1993 |
+| Tschechische Republik <sup>a</sup> | 15. April | 1992 | 1. Januar | 1993 |
 | Türkei | 19. Mai | 1981 | 20. August | 1981 |
 | Ukraine* | 13. März | 2002 | 14. Juni | 2002 |
 | Ungarn* | 6. Mai | 1997 | 7. August | 1997 |
