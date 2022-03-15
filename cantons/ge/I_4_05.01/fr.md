@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201553/fr"
+version: "2022-03-16"
+source: "https://www.lexfind.ch/tolv/214781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
 
 rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 
-Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 16 mars 2022
 
 Règlement d’exécution de la loi
 générale sur le logement et la
@@ -65,8 +66,6 @@ Surface nette minimum
 Nombre minimum de
 pièces habitables
 distinctes
-Nombre d'occupants
-moyen
 
 1,5
 
@@ -138,6 +137,12 @@ moyen
 
 5
 
+Source SILGENEVE PUBLIC, 1
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+Nombre d'occupants
+moyen
+
 3
 
 4
@@ -147,9 +152,6 @@ moyen
 5
 
 5
-silgeneve, 1
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 
 6 Pour les logements de plus de 6 pièces, la surface minimum de 69 m 2 est augmentée de 10 m 2 par pièce
 
@@ -225,22 +227,34 @@ d'une cuisinière, d'un réfrigérateur et d'un lave-vaisselle;
 c) en matière d'espaces de rangement, des surfaces de rangement fermées (armoire, réduit) minima,
 conformes aux équipements de base du système fédéral d'évaluation de logements (SEL) en vigueur pour
 le nombre de pièces du logement, cuisine déduite.
-Art. 2A(36) Dérogations
+Art. 2A(39) Logements satellites
+1 Un nombre défini des logements visés à l'article 1, alinéa 2, peut regrouper au moins deux unités
+indépendantes d'habitation, composées chacune en principe d'un nombre différent de pièces et partageant tant
+des surfaces que des équipements communs, en vue de promouvoir une forme spécifique de vie
+communautaire favorisant l'échange et le vivre-ensemble.
+2 Les conditions des articles 1 et 2 doivent également être observées par chacune des unités indépendantes
+d'habitation, sous réserve des dérogations suivantes :
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+a) la surface nette de l'espace commun du logement satellite qui relie les unités indépendantes d'habitation
+peut être répartie entre celles-ci en supplément de leurs propres espaces communs privatifs, dans une
+proportion garantissant le respect des standards d'habitation usuels ainsi qu'un usage confortable pour
+chacune des unités indépendantes d'habitation;
+b) en matière d'espaces de rangement, cuisine comprise, le volume exigé à l'article 2, alinéa 2, lettre b, et les
+surfaces attendues, telles que prévues à l’article 2, alinéa 2, lettre c, peuvent être répartis entre les unités
+indépendantes d'habitation et leurs espaces communs respectifs, pour autant qu'une telle répartition
+permette le respect des standards d'habitation usuels ainsi qu'un usage confortable desdites unités du
+logement satellite.
+Art. 2B(39) Dérogations
 1 Le département chargé du logement (ci-après : département) peut déroger aux articles 1 et 2 pour des
 immeubles existants transformés ou rénovés.
 2 Le département peut déroger aux dispositions de l'article 2 pour des constructions nouvelles, dans les cas où
 la solution proposée apporte tant une qualité d'usage équivalente qu'une qualité spatiale supplémentaire ou
 innovante.
 3 Le département statue après consultation de la commission d'architecture.
-Art. 3(12)
-
-Entretien
-silgeneve, 2
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
-1 Les mesures nécessaires doivent être prises pour garantir le bon état général des
-
-immeubles et de leur
+Art. 3(12) Entretien
+1 Les mesures nécessaires doivent être prises pour garantir le bon état général des immeubles et de leur
 équipement, ainsi que pour éviter, en particulier, toute dégradation anormale des constructions et assurer la
 sécurité du public.
 2 Lorsqu’il constate une insuffisance dans l’entretien des immeubles, le service compétent en informe le
@@ -279,7 +293,12 @@ Surface de vente
 8 Par surface de vente, on entend la surface totale des locaux calculée selon le cahier de répartition établi par
 un géomètre officiel (surface PPE).
 Cube SIA
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 9 Le cube SIA moyen brut par pièce se calcule en divisant le cube total hors sol, auquel on ajoute le cube du
+
 premier sous-sol sous assiette, déduction faite des locaux commerciaux dessous ou pénétrant dans l’immeuble,
 par le nombre total de pièces de l’immeuble.
 
@@ -306,11 +325,7 @@ Interdiction de sous-louer
 3 Toute sous-location quelconque, complète ou partielle, est interdite et entraîne la résiliation du bail,
 conformément à l’article 31B de la loi.
 Loyers et prestations accessoires
-silgeneve, 3
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 4 Les loyers tiennent compte des conditions d’exploitation de l’immeuble et des frais qui en découlent, dans la
-
 mesure où ces frais sont admis par le service compétent tant dans leur genre que dans leur quotité, à l’exception
 du chauffage et de l’eau chaude qui sont fournis au prix coûtant selon pièces justificatives tenues à la disposition
 des locataires à la fin de chaque période annuelle de chauffage. Le bailleur ne peut exiger d’un locataire une
@@ -329,7 +344,7 @@ c) avoir leur domicile fiscal dans le canton;
 d) être assujetties à l’impôt sur le revenu à Genève;
 e) ne pas bénéficier d’exonérations fiscales sur le produit du travail. Si l’un des occupants du logement ne
 remplit pas cette condition, il peut y être dérogé, pour autant que la majorité du revenu du groupe de
-personnes occupant le logement donne lieu à taxation fiscale. (14)
+personnes occupant le logement donne lieu à taxation fiscale.(14)
 Choix des locataires
 2 Le choix des locataires est réservé au service compétent pour un cinquième au moins du nombre
 d’appartements et de pièces de chaque immeuble dans les différentes catégories de logements. Toutefois, le
@@ -342,7 +357,7 @@ en totalité du choix des locataires.
 Prise en compte de la subvention personnalisée ou de l’allocation
 4 Lors de l’attribution d’un logement, le bailleur doit tenir compte du montant de la subvention personnalisée ou
 de l’allocation de logement auquel le candidat-locataire pourrait prétendre lorsque le revenu des personnes
-occupant le logement est insuffisant pour supporter le loyer.(14)
+occupant le logement est insuffisant pour supporter le loyer. (14)
 Etat locatif nominatif
 5 Les noms des candidats-locataires, avec indication du revenu, du groupe de personnes occupant le logement
 et du loyer, doivent être communiqués par le bailleur au service compétent et soumis à son agrément,
@@ -350,7 +365,9 @@ préalablement à la conclusion du bail; il en est de même de toutes modificati
 Art. 7
 
 Occupation des logements
+Source SILGENEVE PUBLIC, 4
 
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 1 (14)
 
 Taux d’occupation
@@ -358,7 +375,7 @@ Taux d’occupation
 
 personnes qui occupent le logement. Le service compétent peut autoriser, à titre exceptionnel, une dérogation
 soit à défaut de candidatures conformes au taux d’occupation, soit dans le cadre du regroupement familial
-appliqué en vertu des dispositions fédérales et cantonales en la matière. (14)
+appliqué en vertu des dispositions fédérales et cantonales en la matière.(14)
 Sur-occupation
 3 En règle générale, le nombre de personnes occupant le logement ne doit pas excéder le nombre de pièces
 du logement.
@@ -372,11 +389,7 @@ Changement de situation
 conclusion du bail. Le locataire doit aviser sans délai le service compétent de toute modification dans la
 composition du groupe de personnes occupant le logement. (14)
 Domicile principal
-silgeneve, 4
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 6 Le locataire et toute autre personne occupant le logement ne doivent être titulaires d’aucun bail pour un
-
 logement situé dans le canton autre que celui de leur domicile principal. (14)
 Art. 8
 Tableau des taux d’effort
@@ -484,7 +497,11 @@ Art. 9(15) Période de calcul du revenu déterminant
 2 Il appartient au locataire de justifier sans délai au service compétent toute modification significative de revenu
 ainsi que tout changement dans la composition du groupe de personnes occupant le logement, survenant en
 cours de bail.
+Source SILGENEVE PUBLIC, 5
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 3 En cours de bail, à défaut d'annonce de modification de situation par le locataire, le service compétent peut
+
 tenir compte des revenus pris en considération pour l'impôt des années précédentes.
 4 (31)
 
@@ -504,9 +521,6 @@ taxation effectuée par ce service l'année précédente.
 Art. 9B(33) Prise en compte du revenu
 Sont pris en considération, dans le revenu déterminant défini à l'article 31C, alinéa 1, lettre a, de la loi, le revenu
 déterminant du titulaire du bail additionné à celui des autres personnes majeures occupant le logement, dont à
-silgeneve, 5
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 déduire une somme de 10 000 francs pour la première personne, de 7 500 francs pour la deuxième personne
 et de 5 000 francs par personne dès la troisième personne occupant le logement.
 Art. 10
@@ -548,6 +562,10 @@ période où il a occupé les locaux.
 Art. 13(14) Limitation de surtaxe
 Pour les locataires visés à l’article 20, alinéa 1, la surtaxe ajoutée au loyer effectif ne peut dépasser 5 000 francs
 la pièce par an.
+Source SILGENEVE PUBLIC, 6
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+
 Art. 14
 Réclamation et recours concernant la surtaxe
 1 Le locataire qui conteste son assujettissement à la surtaxe ou le montant de celle-ci doit, dans le délai de 30
@@ -570,10 +588,6 @@ Art. 17
 Information en cas de demande de résiliation de bail
 Lorsque le service compétent requiert du bailleur la résiliation du bail dans les cas visés à l’article 31B de la loi,
 il en avise le locataire.
-silgeneve, 6
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
-
 Art. 18
 Réclamation et recours en cas de résiliation du bail
 Le locataire qui conteste la dénonciation de son bail, survenue en application de l’article 31B de la loi, doit, dans
@@ -613,8 +627,11 @@ Art. 20B(10) Montant de la subvention personnalisée
 Art. 20C(10) Décision
 Le service compétent vérifie les indications contenues dans le dossier du candidat-locataire et lui notifie sa
 décision concernant la subvention personnalisée dans les 30 jours suivant la réception du dossier complet.
+Source SILGENEVE PUBLIC, 7
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Art. 20D(10) Période d’application et versement
-1 La période d’application de la subvention personnalisée s’étend du 1 er avril de chaque année au 31 mars de
+1 La période d’application de la subvention personnalisée s’étend du 1er avril de chaque année au 31 mars de
 l’année suivante.
 2 La période de versement correspond à la période d’application.
 3 La subvention personnalisée est versée au locataire par mois d’avance. Elle prend effet le premier jour du
@@ -630,9 +647,6 @@ subvention.
 2 La décision du service compétent prend effet au plus tôt le premier jour du mois suivant la date de modification
 de la situation du locataire.
 Art. 20F(10) Justificatifs
-silgeneve, 7
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Le locataire percevant une subvention personnalisée doit fournir à première réquisition tous les documents
 justifiant son droit à la subvention personnalisée; lorsque après en avoir été dûment requis il refuse ou omet de
 fournir les justificatifs demandés, il est réputé renoncer avec effet immédiat à la subvention personnalisée.
@@ -674,6 +688,10 @@ lettre a
 c) pour une occupation inférieure à celle fixée à la
 29,9%
 lettre a, sans qu’il y ait sous-occupation
+Source SILGENEVE PUBLIC, 8
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+
 Tableau des taux d’effort pour l’allocation
 2 En application de l’alinéa 1, les taux d’effort sont les suivants :
 Nombre de
@@ -696,6 +714,13 @@ Nombre de
 personnes
 occupant le
 logement
+
+1 pers.
+2 pers.
+3 pers.
+4 pers.
+5 pers.
+etc.
 
 2
 27,3%
@@ -733,33 +758,23 @@ Grandeur du logement en nombre de pièces
 
 7
 
+29,9%
+27,3%
+24,7%
+
+29,9%
+24,7%
+
+29,9%
+27,3%
+
+29,9%
+
+29,9%
+
 7,5
 
 etc.
-
-1 pers.
-silgeneve, 8
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
-2 pers.
-3 pers.
-4 pers.
-5 pers.
-etc.
-
-29,9%
-27,3%
-24,7%
-
-29,9%
-24,7%
-
-29,9%
-27,3%
-
-29,9%
-
-29,9%
 
 Art. 21A(15) Limite de fortune
 L'allocation de logement ne peut être accordée lorsque l'un au moins des membres du groupe de personnes
@@ -794,10 +809,15 @@ Art. 23
 
 Dérogation
 Sous-occupation consécutive à un décès
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 1 Le bénéficiaire d’une allocation de logement, en sous-occupation, au sens de la loi, à la suite du décès d’un
+
 occupant du logement, conserve son droit à l’allocation jusqu’au terme de la période d’application suivant le
 décès.
-2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 37,7%. (35)
+2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 37,7%.(35)
 Art. 24(15) Montant de l’allocation
 1 Le montant de l'allocation correspond à la différence entre le loyer effectif et le loyer théorique pour l'allocation,
 selon les dispositions de l'article 21.
@@ -814,11 +834,7 @@ Art. 26
 Décision
 1 Le service compétent vérifie les indications contenues dans la requête et notifie sa décision dans les 30 jours
 suivant la réception du dossier complet.
-silgeneve, 9
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 2 En cas de refus, le service compétent doit rendre une décision motivée.
-
 Art. 27
 Attestation
 Sur demande, le service compétent établit une attestation indiquant le montant de l’allocation auquel le
@@ -854,6 +870,9 @@ informe le locataire de sa décision.
 de la mise en demeure et de la réquisition de poursuite.
 3 Si le locataire forme réclamation contre la décision du service compétent, le versement de l’allocation de
 logement est alors suspendu jusqu’à droit jugé.
+Source SILGENEVE PUBLIC, 10
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Art. 32
 Prestation indûment touchée
 Le locataire ayant reçu indûment une allocation doit la restituer dans les 30 jours dès la notification de la
@@ -878,12 +897,7 @@ personnalisée), il lui adresse un premier rappel. Lorsque le retard dépasse 30
 le locataire en demeure, par courrier recommandé, de s’exécuter dans un nouveau délai de 10 jours. Les frais
 de mise en demeure sont à la charge du locataire.
 Responsabilité solidaire
-silgeneve, 10
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
-2 Le
-
-droit de l’Etat de poursuivre le recouvrement des surtaxes impayées ou la restitution de prestation
+2 Le droit de l’Etat de poursuivre le recouvrement des surtaxes impayées ou la restitution de prestation
 indûment touchées (allocation de logement ou subvention personnalisée) est réservé. Les personnes majeures
 occupant le logement sont solidairement responsables du paiement de la surtaxe ou de la prestation indûment
 touchée.
@@ -925,6 +939,11 @@ personnes
 occupant le
 logement
 
+Grandeur du logement en nombre de pièces
+Source SILGENEVE PUBLIC, 11
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+
 1 pers.
 2 pers.
 3 pers.
@@ -932,7 +951,6 @@ logement
 5 pers.
 etc.
 
-Grandeur du logement en nombre de pièces
 1,5
 24,7%
 
@@ -1003,10 +1021,6 @@ Grandeur du logement en nombre de pièces
 etc.
 
 Art. 34E(15) Limite de fortune
-
-silgeneve, 11
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Un prêt à terme ne peut être accordé par l'Etat à un candidat locataire d'une coopérative d'habitation lorsque
 l'un au moins des membres du groupe de personnes désirant occuper le logement dispose d'une fortune au
 sens de l'article 9A.
@@ -1046,8 +1060,13 @@ Principe
 Conformément à l’article 39A de la loi, la section 4 du chapitre II est applicable aux locataires d’un immeuble
 non soumis à la loi, sous réserve des dispositions qui suivent.
 Art. 36
+
 Procédure de demande d’homologation des logements(13)
+Source SILGENEVE PUBLIC, 12
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 1 Le locataire d’un immeuble non soumis à la loi doit joindre à sa demande d’allocation :
+
 a) une copie du bail et de ses annexes;
 b) tous documents indiquant le montant du loyer actuel;
 c) un descriptif sommaire du logement, comportant notamment le nombre de pièces et la surface de celui-ci;
@@ -1067,9 +1086,6 @@ Chapitre IV
 
 (13)
 
-silgeneve, 12
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 [Art. 40, 41, 42, 43, 44](13)
 
 Chapitre V
@@ -1113,6 +1129,9 @@ registre foncier lorsqu'il s'agit d'une cédule hypothécaire au porteur; lorsqu
 doit être le même pour toutes les cédules; sa constitution, sa révocation et le choix de sa personne sont
 subordonnés à l'accord de l'Etat; lorsque il y a indication du porteur au registre foncier, le débiteur doit
 aviser l'Etat de tout changement du porteur;
+Source SILGENEVE PUBLIC, 13
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 h) l'élection de domicile ferme, définitive et irrévocable, attributive de for judiciaire, du débiteur hypothécaire
 dans le canton, avec indication d'une adresse;
 i) dans le cadre de prêts à terme consentis aux coopératives d'habitation, le débiteur a en tout temps
@@ -1136,9 +1155,6 @@ c) les intérêts moratoires et frais de poursuite éventuels, jusqu’à concur
 Art. 49
 Clauses obligatoires
 Il doit être stipulé dans la convention de cautionnement :
-silgeneve, 13
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 a) que le créancier doit veiller à la sauvegarde des intérêts de l’Etat, caution simple, comme s’il s’agissait de
 ses propres intérêts;
 b) que le créancier s’engage à aviser l’Etat de tout retard dans le paiement par le débiteur des intérêts et de
@@ -1164,7 +1180,7 @@ Subventions
 Art. 50
 Début et fin
 1 La subvention est allouée, en principe, dès la date d’entrée moyenne des locataires.
-2 Elle est versée pendant la durée et selon les modalités fixées par le département.(25)
+2 Elle est versée pendant la durée et selon les modalités fixées par le département. (25)
 Art. 51(23)
 Art. 52
 Versement
@@ -1181,6 +1197,9 @@ le débiteur sont diminués d’autant.
 Art. 54
 Nature
 Le droit à la subvention est personnel et incessible.
+Source SILGENEVE PUBLIC, 14
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Art. 55
 Réduction-suppression
 L’Etat peut réduire, voire supprimer la subvention fixée conformément à l’article 51, notamment dans l’un des
@@ -1196,16 +1215,13 @@ Exonération fiscale
 Art. 56
 Début et fin
 1 L’exonération fiscale de l’impôt immobilier complémentaire et le taux d’imposition réduit débutent en principe
-6 mois au minimum après la date d’entrée moyenne des locataires, mais toujours un 1er janvier.(13)
+6 mois au minimum après la date d’entrée moyenne des locataires, mais toujours un 1 er janvier.(13)
 2 Elle s'applique pendant la durée et selon les modalités fixées par le département. (25)
 Art. 57(25) Quotité
 Le département détermine, dans chaque cas, les conditions auxquelles l'exonération fiscale de l'impôt
 immobilier complémentaire et le taux d'imposition réduit sont accordés dans le cadre des articles 24 et 24A de
 la loi, et en fixe la quotité.
 Art. 58(21) Taxation
-silgeneve, 14
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Lorsqu'il est constaté que les conditions de l'exonération fiscale n'étaient pas réunies ou ne le sont plus et qu'il
 y a lieu à taxation, le département des finances et des ressources humaines (37) applique, à l'égard de toutes les
 personnes sans exception ayant bénéficié de l'exonération, la procédure prévue par les dispositions de la loi
@@ -1247,8 +1263,13 @@ Modification des statuts
 f) la défense faite à la personne morale, propriétaire d’un immeuble soumis à la loi, de modifier ses statuts
 sans le consentement du service compétent.
 Art. 62
+
 Durée
+Source SILGENEVE PUBLIC, 15
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 1 Les restrictions de droit public déploient leurs effets aussi longtemps que subsiste l’une quelconque des
+
 prestations de l’Etat, mais au minimum pour la durée prévue pour celles-ci.
 2 Elles sont opposables pendant cette période à tout propriétaire de l’immeuble grevé, même lorsqu’il ne
 bénéficie pas ou plus des prestations de l’Etat.
@@ -1268,9 +1289,6 @@ Radiation
 Chapitre X
 
 Procédure
-silgeneve, 15
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 
 Section 1
 
@@ -1313,8 +1331,13 @@ des documents produits.
 conditions d’octroi prévues.
 3 L’acceptation par le requérant desdites conditions emporte la mise au bénéfice provisoire de la loi.
 Art. 69
+
 Durée
+Source SILGENEVE PUBLIC, 16
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 1 Le service compétent fixe la durée de validité de l’accord de principe, qu’il peut prolonger à son échéance sur
+
 demande du bénéficiaire sous réserve d’un réexamen de ses conditions.
 2 L’accord de principe peut être suspendu ou annulé en cas d’interruption des travaux de construction.
 Caducité
@@ -1334,9 +1357,6 @@ Cautionnement des crédits de construction – Naissance
 2 Cette convention devient de plein droit et sans avertissement caduque, avec effet rétroactif au jour de sa
 conclusion, si l’immeuble locatif n’est pas entièrement édifié et équipé à dire d’expert, et prêt à être occupé
 dans les 2 ans dès l’ouverture du chantier ainsi qu’en cas de caducité de l’accord de principe.
-silgeneve, 16
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Art. 73
 Mise en location provisoire
 1 Aucun bail ne peut être conclu avant que le service compétent n'ait approuvé l'état locatif détaillé que le
@@ -1380,6 +1400,10 @@ g) un état locatif nominatif détaillé, daté et signé, indiquant la date d�
 d’entrée moyenne de ceux-ci et mentionnant les logements pour lesquels le choix des locataires est
 réservé au service compétent, selon l’article 6, alinéa 2;
 h) le cas échéant, la liste des locataires bénéficiant de l’article 20.
+Source SILGENEVE PUBLIC, 17
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+
 Art. 77
 Contrôle
 1 Le service compétent, lorsque la demande définitive est recevable, procède à l’examen des pièces produites.
@@ -1400,12 +1424,7 @@ décision au requérant en son domicile élu.(25)
 Nature
 3 Les prestations accordées sont strictement personnelles et incessibles.
 Modification
-silgeneve, 17
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
-4 Toutes
-
-modifications des conditions fixées dans la décision définitive, notamment le changement de
+4 Toutes modifications des conditions fixées dans la décision définitive, notamment le changement de
 propriétaire, de ses statuts s’il s’agit d’une personne morale, ou du financement, doivent être préalablement
 agréées par l’autorité compétente. Reste réservée la modification de l’état locatif visée à l’article 42 de la loi.
 Art. 79
@@ -1416,7 +1435,7 @@ prennent naissance dans les termes et délais fixés par la décision définitiv
 3 Le cautionnement de l’Etat devient effectif dès la signature de la convention de cautionnement.
 4 Les actes de prêts hypothécaires fournis ou cautionnés par l'Etat, y compris les conventions de
 cautionnement, doivent être présentés à sa signature dans les 6 mois dès la décision définitive du département.
-A défaut, le requérant est réputé renoncer définitivement à ces prestations. (25)
+A défaut, le requérant est réputé renoncer définitivement à ces prestations.(25)
 
 Section 3
 
@@ -1450,7 +1469,11 @@ font l’objet d’un émolument complémentaire de 1 000 francs par dossier.
 3 Toute demande de prolongation des prestations de l'Etat, de transfert desdites prestations à un nouveau
 propriétaire ou de modification du financement admis par le département, doit être accompagnée du versement
 d'un émolument de 1 500 francs par dossier.(25)
+Source SILGENEVE PUBLIC, 18
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 4 Toute demande de modification de l'état locatif agréé ou des conditions d'exploitation doit être accompagnée
+
 du versement d'un émolument correspondant à 2,5‰ de l'état locatif. Cet émolument ne peut toutefois pas être
 inférieur à 1 000 francs ou supérieur à 5 000 francs. Le même émolument est dû lors d'un examen d'office du
 service compétent, au sens de l'article 42 de la loi.(28)
@@ -1469,9 +1492,6 @@ compétent la documentation nécessaire, rapports, comptes et pièces à l’app
 les conditions d’application de la loi et du présent règlement sont réunies. Cette documentation doit être
 identique à celle qu’il a remise au département des finances et des ressources humaines(37) à l’appui de sa
 déclaration fiscale.
-silgeneve, 18
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 Art. 83A(25) Compétences
 Le Conseil d'Etat délègue au département les compétences suivantes :
 a) la détermination de la nature et de la mesure de l'encouragement à la construction de logements d'utilité
@@ -1519,6 +1539,9 @@ relatives aux locataires
 articles 13 et 20, alinéa 1, lettre b, les surtaxes introduites ou augmentées consécutivement au présent
 règlement ou à la loi du 17 novembre 2000 modifiant la loi générale sur le logement et la protection des
 locataires s’appliquent par trois paliers :
+Source SILGENEVE PUBLIC, 19
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 a) du 1er avril 2001 au 31 mars 2002, la surtaxe équivaut au montant calculé selon le règlement en vigueur
 avant les présentes modifications, auquel sont ajoutés 33% de la majoration de la surtaxe calculée selon
 le présent règlement;
@@ -1539,11 +1562,7 @@ avant les présentes modifications, auquel sont ajoutés 66% de la majoration de
 le présent règlement;
 c) dès le 1er avril 2003, la surtaxe calculée selon le présent règlement est applicable intégralement pour tous
 les locataires.
-silgeneve, 19
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 3 Pour les locataires des logements situés dans les immeubles de la catégorie 4 (HM) dont le bail est entré en
-
 vigueur avant le 1er avril 2001, les subventions personnalisées réduites consécutivement au présent règlement
 ou à la loi du 17 novembre 2000 modifiant la loi générale sur le logement et la protection des locataires
 s’appliquent par trois paliers :
@@ -1583,6 +1602,10 @@ réglementaires et par les dispositions particulières fixées par le Conseil d'
 définitives portant sur chaque immeuble concerné.
 2 Restent réservées les transformations et rénovations de ces immeubles postérieures à l'entrée en vigueur de
 la modification du 21 février 2018, lesquelles sont régies par cette dernière.
+Source SILGENEVE PUBLIC, 20
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+
 Annexes :
 Annexe 1 Règles et usages locatifs du canton de Genève
 applicables aux immeubles soumis à la LGL ou la LGZD
@@ -1599,15 +1622,6 @@ RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-silgeneve, 20
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
 I 4 05.01 R d’exécution de la loi générale
 sur le logement et la protection
 des locataires
@@ -1648,23 +1662,12 @@ n.t. : 9, 21A, 24, 37, 46, 67
 20. n.t. : rectification selon 7C/1, B 2 05 (9/5)
 21. n.t. : 58
 22. n.t. : 9A/1
-23. n.t. : 76; a. : 51
-24. n.t. : 21B/3, 63, 67/g, 67/h, 73/1, 74/a,
-76/b
-25. n. : 2°cons., 83A;
-n.t. : 50/2, 55/a, 56/2, 57, 61/e, 78/1,
-78/2, 79/1, 79/4, 80/3, 81/1, 82/3
-26. a. : 34B/3
-27. n. : 2A
-28. n.t. : 82/4
-29. n.t. : 20B/2
-30. n.t. : 22/1c
-31. n.t. : 8/1, 21, 23/2, 34D;
-a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
-32. n. : 91
-33. n. : 9B
-34. n.t. : 9/1
-35. n.t. : 8/1, 21, 23/2, 34D
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 24.08.1992
 
@@ -1719,8 +1722,6 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 11.11.2008
 01.12.2008
 13.01.2010
-10.02.2010
-03.03.2010
 
 01.12.2004
 24.02.2005
@@ -1729,6 +1730,35 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 11.11.2008
 01.01.2009
 21.01.2010
+Source SILGENEVE PUBLIC, 21
+
+rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
+23. n.t. : 76; a. : 51
+24. n.t. : 21B/3, 63, 67/g, 67/h, 73/1, 74/a,
+76/b
+25. n. : 2°cons., 83A;
+n.t. : 50/2, 55/a, 56/2, 57, 61/e, 78/1,
+78/2, 79/1, 79/4, 80/3, 81/1, 82/3
+26. a. : 34B/3
+27. n. : 2A
+28. n.t. : 82/4
+29. n.t. : 20B/2
+30. n.t. : 22/1c
+31. n.t. : 8/1, 21, 23/2, 34D;
+a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
+32. n. : 91
+33. n. : 9B
+34. n.t. : 9/1
+35. n.t. : 8/1, 21, 23/2, 34D
+36. n. : 92; n.t. : 1, 2, 2A, 4
+37. n.t. : rectification selon 7C/1, B 2 05 (58,
+83)
+38. n.t. : 20/1
+39. n. : (d. : 2A >> 2B) 2A
+
+10.02.2010
+03.03.2010
+
 18.02.2010
 11.03.2010
 
@@ -1754,27 +1784,20 @@ a. : 9/4, 9/6, 22/1c, 22/1d, 22/1f
 05.03.2014
 27.08.2014
 02.03.2016
+21.02.2018
+04.09.2018
 
 01.04.2013
 01.04.2014
 06.09.2014
 01.04.2016
-silgeneve, 21
-
-rsGE I 4 05.01: Règlement d’exécution de la loi générale sur le logement et la protection ...
-36. n. : 92; n.t. : 1, 2, 2A, 4
-37. n.t. : rectification selon 7C/1, B 2 05 (58,
-83)
-38. n.t. : 20/1
-
-21.02.2018
-04.09.2018
-
 28.02.2018
 04.09.2018
 
 26.08.2020
+09.03.2022
 
 02.09.2020
+16.03.2022
 
-silgeneve, 22
+Source SILGENEVE PUBLIC, 22
