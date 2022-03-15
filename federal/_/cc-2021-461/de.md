@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/461"
 title: "Protokoll Nr. 15 vom 24. Juni 2013 über die Änderung der Konvention zum Schutze der Menschenrechte und Grundfreiheiten"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/461/20210801/de/xml/fedlex-data-admin-ch-eli-cc-2021-461-20210801-de-xml-3.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/461/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2021-461-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protokoll Nr. 15 <br>über die Änderung der Konvention zum Schutze <br>der Mens
 
 Abgeschlossen am 24. Juni 2013 <br>Von der Bundesversammlung genehmigt am 18. März 2016[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 8. Juli 2016 <br>In Kraft getreten für die Schweiz am 1. August 2021
 
-(Stand am 1. August 2021)
+(Stand am 16. März 2022)
 
 *Präambel*
 
@@ -100,7 +100,7 @@ Geschehen zu Strassburg am 24. Juni 2013 in englischer und französischer Sprach
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. Juli 2021
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -140,7 +140,6 @@ Geltungsbereich am 22. Juli 2021
 | Polen | 10. September | 2015 | 1. August | 2021 |
 | Portugal | 16. Januar | 2017 | 1. August | 2021 |
 | Rumänien | 28. Mai | 2015 | 1. August | 2021 |
-| Russland | 25. September | 2017 | 1. August | 2021 |
 | San Marino | 6. November | 2013 | 1. August | 2021 |
 | Schweden | 29. März | 2016 | 1. August | 2021 |
 | Schweiz | 15. Juli | 2016 | 1. August | 2021 |
@@ -154,7 +153,7 @@ Geltungsbereich am 22. Juli 2021
 | Ungarn | 30. November | 2015 | 1. August | 2021 |
 | Vereinigtes Königreich | 10. April | 2015 | 1. August | 2021 |
 | Zypern | 16. Juni | 2015 | 1. August | 2021 |
-| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
+| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.[tab] |  |  |  |  |
 
 [^1]: AS 2021 460
 [^2]: SR 0.101

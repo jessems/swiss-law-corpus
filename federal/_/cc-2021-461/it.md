@@ -3,14 +3,14 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/461"
 title: "Protocollo n. 15 del 24 giugno 2013 recante emendamento alla Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/461/20210801/it/xml/fedlex-data-admin-ch-eli-cc-2021-461-20210801-it-xml-3.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/461/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2021-461-20220316-it-xml-2.xml"
 format: "akn"
 ---
 
 0.101.095
 
-RO **2021** 461; FF **2015** 1935
+RU **2021** 461; FF **2015** 1935
 
 Traduzione
 
@@ -24,7 +24,7 @@ Strumento di ratifica depositato dalla Svizzera l’8 luglio 2016
 
 Entrato in vigore per la Svizzera il 1° agosto 2021
 
-(Stato 1° agosto 2021)
+(Stato 16 marzo 2022)
 
 *Preambolo*
 
@@ -106,7 +106,7 @@ Fatto a Strasburgo, il 24 giugno 2013, in francese e in inglese, i due testi fac
 
 (Seguono le firme)
 
-Campo d’applicazione il 22 luglio 2021
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -149,7 +149,6 @@ Campo d’applicazione il 22 luglio 2021
 | Regno Unito | 10 aprile | 2015 | 1° agosto | 2021 |
 | Repubblica Ceca | 18 marzo | 2015 | 1° agosto | 2021 |
 | Romania | 28 maggio | 2015 | 1° agosto | 2021 |
-| Russia | 25 settembre | 2017 | 1° agosto | 2021 |
 | San Marino | 6 novembre | 2013 | 1° agosto | 2021 |
 | Serbia | 29 maggio | 2015 | 1° agosto | 2021 |
 | Slovacchia | 7 febbraio | 2014 | 1° agosto | 2021 |
