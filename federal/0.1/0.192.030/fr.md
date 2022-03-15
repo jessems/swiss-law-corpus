@@ -4,34 +4,34 @@ sr: "0.192.030"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/772_769_797"
 title: "Statut du Conseil de l'Europe du 5 mai 1949"
 lang: "fr"
-version: "2007-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20070511/fr/xml/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20070511-fr-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20220316-fr-xml-6.xml"
 format: "akn"
 ---
 
-(Etat le 5 juin 2007)0.192.030Nicht löschen bitte "[^1] " !!
-
 0.192.030
+
+<sup></sup>RO **1963** 769; FF **1963** I 109
 
 Texte original
 
 Statut du Conseil de l’Europe
 
-Adopté à Londres le 5 mai 1949<br>Approuvé par l’Assemblée fédérale le 19 mars 1963[^2]<br>Instrument d’adhésion déposé par la Suisse le 6 mai 1963<br>Entré en vigueur pour la Suisse le 6 mai 1963
+Adopté à Londres le 5 mai 1949<br>Approuvé par l’Assemblée fédérale le 19 mars 1963[^1]<br>Instrument d’adhésion déposé par la Suisse le 6 mai 1963<br>Entré en vigueur pour la Suisse le 6 mai 1963
 
-(Etat le 5 juin 2007)
+(État le 16 mars 2022)
 
 Les Gouvernements du Royaume de Belgique, du Royaume de Danemark,<br>de la République française, de la République irlandaise, de la République italienne, du Grand-Duché de Luxembourg, du Royaume des Pays-Bas, du Royaume de<br>Norvège, du Royaume de Suède et du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,
 
-Persuadés que la consolidation de la paix fondée sur la justice et la coopération internationale est d’un intérêt vital pour la préservation de la société humaine et de la civilisation;
+persuadés que la consolidation de la paix fondée sur la justice et la coopération internationale est d’un intérêt vital pour la préservation de la société humaine et de la civilisation,
 
-Inébranlablement attachés aux valeurs spirituelles et morales qui sont le patrimoine commun de leurs peuples et qui sont à l’origine des principes de liberté individuelle, de liberté politique et de prééminence du Droit, sur lesquels se fonde toute démocratie véritable;
+inébranlablement attachés aux valeurs spirituelles et morales qui sont le patrimoine commun de leurs peuples et qui sont à l’origine des principes de liberté individuelle, de liberté politique et de prééminence du Droit, sur lesquels se fonde toute démocratie véritable,
 
-Convaincus qu’afin de sauvegarder et de faire triompher progressivement cet idéal et de favoriser le progrès social et économique, une union plus étroite s’impose entre les pays européens qu’animent les mêmes sentiments;
+convaincus qu’afin de sauvegarder et de faire triompher progressivement cet idéal et de favoriser le progrès social et économique, une union plus étroite s’impose entre les pays européens qu’animent les mêmes sentiments,
 
-Considérant qu’il importe dès maintenant, en vue de répondre à cette nécessité et aux aspirations manifestes de leurs peuples, de créer une organisation groupant les Etats européens dans une association plus étroite,
+considérant qu’il importe dès maintenant, en vue de répondre à cette nécessité et aux aspirations manifestes de leurs peuples, de créer une organisation groupant les États européens dans une association plus étroite,
 
-Ont en conséquence décidé de constituer un Conseil de l’Europe comprenant un Comité de représentants des Gouvernements et une Assemblée Consultative, et, à cette fin,
+ont en conséquence décidé de constituer un Conseil de l’Europe comprenant un Comité de représentants des Gouvernements et une Assemblée Consultative, et, à cette fin,
 
 ont adopté le présent Statut.
 
@@ -59,7 +59,7 @@ Tout Membre du Conseil de l’Europe reconnaît le principe de la prééminence 
 
 ###### Art. 4
 
-Tout Etat européen considéré capable de se conformer aux dispositions de l’art. 3 et comme en ayant la volonté peut être invité par le Comité des Ministres à devenir Membre du Conseil de l’Europe. Tout Etat ainsi invité aura la qualité de Membre dès qu’un instrument d’adhésion au présent Statut aura été remis en son nom au Secrétaire Général.
+Tout État européen considéré capable de se conformer aux dispositions de l’art. 3 et comme en ayant la volonté peut être invité par le Comité des Ministres à devenir Membre du Conseil de l’Europe. Tout État ainsi invité aura la qualité de Membre dès qu’un instrument d’adhésion au présent Statut aura été remis en son nom au Secrétaire Général.
 
 ###### Art. 5
 
@@ -110,7 +110,7 @@ Le Comité des Ministres est l’organe compétent pour agir au nom du Conseil d
 
 ###### Art. 14
 
-Chaque Membre a un représentant au Comité des Ministres et chaque représentant dispose d’une voix. Les représentants au Comité sont les Ministres des Affaires Etrangères. Lorsqu’un Ministre des Affaires Etrangères n’est pas en mesure de siéger, ou si d’autres circonstances le recommandent, un suppléant peut être désigné pour agir à sa place. Celui-ci sera, dans toute la mesure du possible, un membre du Gouvernement de son pays.
+Chaque Membre a un représentant au Comité des Ministres et chaque représentant dispose d’une voix. Les représentants au Comité sont les Ministres des Affaires Étrangères. Lorsqu’un Ministre des Affaires Étrangères n’est pas en mesure de siéger, ou si d’autres circonstances le recommandent, un suppléant peut être désigné pour agir à sa place. Celui-ci sera, dans toute la mesure du possible, un membre du Gouvernement de son pays.
 
 ###### Art. 15
 
@@ -132,7 +132,7 @@ Le Comité des Ministres adopte son règlement intérieur qui détermine notamme
 
 - (i) le quorum;
 - (ii) le mode de désignation du Président et la durée de ses fonctions;
-- (iii) la procédure à suivre pour l’établissement de l’ordre du jour ainsi que pour le dépôt des propositions aux fins de résolutions; et
+- (iii) la procédure à suivre pour l’établissement de l’ordre du jour ainsi que pour le dépôt des propositions aux fins de résolutions, et
 - (iv) les conditions dans lesquelles est notifiée la désignation des suppléants, effectuée conformément à l’art. 14.
 
 ###### Art. 19
@@ -147,7 +147,7 @@ Lors de chacune des sessions de l’Assemblée Consultative, le Comité des Mini
 - (ii) les questions relevant de l’art. 19;
 - (iii) les questions relevant de l’art. 21 (a) (i) et (b);
 - (iv) les questions relevant de l’art. 33;
-- (v) les recommandations concernant des amendements aux art. 1 (d), 7, 15, 20 et 22; et
+- (v) les recommandations concernant des amendements aux art. 1 (d), 7, 15, 20 et 22, et
 - (vi) toute autre question qu’en raison de son importance le Comité déciderait, par une résolution prise dans les conditions prévues au paragraphe (d) ci-dessous, de soumettre à la règle de l’unanimité.
 
 (b) Les questions relevant du règlement intérieur ou des règlements financier et administratif peuvent faire l’objet d’une décision à la majorité simple des représentants ayant le droit de siéger au Comité.
@@ -173,7 +173,7 @@ Lors de chacune des sessions de l’Assemblée Consultative, le Comité des Mini
 
 L’Assemblée Consultative est l’organe délibérant du Conseil de l’Europe. Elle discute des questions relevant de sa compétence telle qu’elle est définie dans le présent Statut et transmet ses conclusions au Comité des Ministres sous forme de recommandations.
 
-###### Art. 23[^3]
+###### Art. 23[^2]
 
 (a) L’Assemblée Consultative peut délibérer et formuler des recommandations sur toute question répondant au but et rentrant dans la compétence du Conseil de l’Europe, tels qu’ils sont définis au chap. I; elle délibère et peut formuler des recommandations sur toute question qui lui est soumise pour avis par le Comité des Ministres.
 
@@ -187,7 +187,7 @@ L’Assemblée Consultative peut, en tenant compte des dispositions de l’art. 
 
 ###### Art. 25
 
-(a) L’Assemblée Consultative est composée de Représentants de chaque Membre, élus par son Parlement ou désignés selon une procédure fixée par celui-ci, sous réserve toutefois que le gouvernement de tout Membre puisse procéder à des nominations complémentaires quand le Parlement n’est pas en session et n’a pas établi la procédure à suivre dans ce cas. Tout représentant doit avoir la nationalité du Membre qu’il représente. Il ne peut être en même temps membre du Comité des Ministres.[^4]
+(a) L’Assemblée Consultative est composée de Représentants de chaque Membre, élus par son Parlement ou désignés selon une procédure fixée par celui-ci, sous réserve toutefois que le gouvernement de tout Membre puisse procéder à des nominations complémentaires quand le Parlement n’est pas en session et n’a pas établi la procédure à suivre dans ce cas. Tout représentant doit avoir la nationalité du Membre qu’il représente. Il ne peut être en même temps membre du Comité des Ministres.[^3]
 
 Le mandat des représentants ainsi désignés prend effet à l’ouverture de la session ordinaire suivant leur désignation; il n’expire qu’à l’ouverture de la session ordinaire suivante ou d’une session ordinaire ultérieure, sauf le droit des Membres de procéder à de nouvelles désignations à la suite d’élections parlementaires.
 
@@ -197,36 +197,36 @@ Si un Membre pourvoit aux sièges devenus vacants par suite de décès ou de dé
 
 (c) Chaque représentant peut avoir un suppléant qui, en son absence, aura qualité pour siéger, prendre la parole et voter à sa place. Les dispositions du par. (a) ci-dessus s’appliquent également à la désignation des suppléants.
 
-###### Art. 26[^5]
+###### Art. 26[^4]
 
 Les membres ont droit au nombre de sièges suivants:
 
-| Albanie | 4 |  | Malte | 3 |
-|---|---|---|---|---|
-| Allemagne | 18 |  | Moldova | 5 |
-| Andorre | 2 |  | Monaco | 2 |
-| Arménie | 4 |  | Monténégro | 3 |
-| Autriche | 6 |  | Norvège | 5 |
-| Azerbaïdjan | 6 |  | Pays-Bas | 7 |
-| Belgique | 7 |  | Pologne | 12 |
-| Bosnie et Herzégovine | 5 |  | Portugal | 7 |
-| Bulgarie | 6 |  | République tchèque | 7 |
-| Croatie | 5 |  | Roumanie | 10 |
-| Chypre | 3 |  | Russie | 18 |
-| Danemark | 5 |  | Serbie | 7 |
-| Estonie | 3 |  | Saint-Marin | 2 |
-| Finlande | 5 |  | République slovaque | 5 |
-| France | 18 |  | Slovénie | 3 |
-| Géorgie | 5 |  | Espagne | 12 |
-| Grèce | 7 |  | Suède | 6 |
-| Hongrie | 7 |  | Suisse | 6 |
-| Irlande | 4 |  | «l’ex-République yougoslave |  |
-| Islande | 3 |  | de Macédoine» | 3 |
-| Italie | 18 |  | [tab]Turquie | 12 |
-| Lettonie | 3 |  | Ukraine | 12 |
-| Liechtenstein | 2 |  | Royaume-Uni de Grande- |  |
-| Lituanie | 4 |  | Bretagne et d’Irlande du Nord | 18 |
-| Luxembourg | 3 |  | [tab] |  |
+| Albanie | 4 | Malte | 3 |
+|---|---|---|---|
+| Allemagne | 18 | Moldova | 5 |
+| Andorre | 2 | Monaco | 2 |
+| Arménie | 4 | Monténégro | 3 |
+| Autriche | 6 | Norvège | 5 |
+| Azerbaïdjan | 6 | Pays-Bas | 7 |
+| Belgique | 7 | Pologne | 12 |
+| Bosnie et Herzégovine | 5 | Portugal | 7 |
+| Bulgarie | 6 | République tchèque | 7 |
+| Croatie | 5 | Roumanie | 10 |
+| Chypre | 3 | Russie[^5] |  |
+| Danemark | 5 | Serbie | 7 |
+| Estonie | 3 | Saint-Marin | 2 |
+| Finlande | 5 | République slovaque | 5 |
+| France | 18 | Slovénie | 3 |
+| Géorgie | 5 | Espagne | 12 |
+| Grèce | 7 | Suède | 6 |
+| Hongrie | 7 | Suisse | 6 |
+| Irlande | 4 | «l’ex-République yougoslave |  |
+| Islande | 3 | de Macédoine» | 3 |
+| Italie | 18 | [tab]Turquie | 12 |
+| Lettonie | 3 | Ukraine | 12 |
+| Liechtenstein | 2 | Royaume-Uni de Grande- |  |
+| Lituanie | 4 | Bretagne et d’Irlande du Nord | 18 |
+| Luxembourg | 3 | [tab] |  |
 
 ###### Art. 27[^6]
 
@@ -242,7 +242,7 @@ Les conditions dans lesquelles le Comité des Ministres peut être représenté 
 
 - (i) le quorum;
 - (ii) la procédure d’élection et la durée des fonctions du Président et des autres membres du Bureau;
-- (iii) la procédure d’établissement de l’ordre du jour et de sa communication aux représentants; et
+- (iii) la procédure d’établissement de l’ordre du jour et de sa communication aux représentants, et
 - (iv) la date et le mode de notification des noms des représentants et de leurs suppléants.
 
 ###### Art. 29
@@ -327,7 +327,7 @@ Le Secrétaire Général notifie chaque année aux Gouvernements des Membres le 
 
 (a) Le Conseil de l’Europe, les représentants des Membres et le Secrétariat jouissent, sur les territoires des Membres, des immunités et privilèges nécessaires à l’exercice de leurs fonctions. En vertu de ces immunités, les Représentants à l’Assemblée Consultative ne peuvent notamment être ni arrêtés ni poursuivis sur les territoires de tous les Membres en raison des opinions ou des votes émis au cours des débats de l’Assemblée, de ses comités ou commissions.
 
-(b) Les Membres s’engagent à conclure aussitôt que possible un Accord en vue de donner plein effet aux dispositions du par. (a) ci-dessus. A cette fin, le Comité des Ministres recommandera aux Gouvernements des Membres la conclusion d’un Accord définissant les privilèges et immunités reconnus sur leurs territoires. En outre, un Accord particulier sera conclu avec le Gouvernement de la République française qui définira les privilèges et immunités dont jouira le Conseil à son siège.
+(b) Les Membres s’engagent à conclure aussitôt que possible un Accord en vue de donner plein effet aux dispositions du par. (a) ci-dessus. À cette fin, le Comité des Ministres recommandera aux Gouvernements des Membres la conclusion d’un Accord définissant les privilèges et immunités reconnus sur leurs territoires. En outre, un Accord particulier sera conclu avec le Gouvernement de la République française qui définira les privilèges et immunités dont jouira le Conseil à son siège.
 
 # Chapitre IX Amendements
 
@@ -357,9 +357,9 @@ Fait à Londres, le 5 mai 1949, en français et en anglais, les deux textes fais
 
 (Suivent les signatures)
 
-Champ d’application le 5 juin 2007
+Champ d’application le 16 mars 2022
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 13 juillet | 1995 A | 13 juillet | 1995 |
 | Allemagne | 13 juillet | 1950 A | 13 juillet | 1950 |
@@ -387,7 +387,7 @@ Champ d’application le 5 juin 2007
 | Liechtenstein | 23 novembre | 1978 A | 23 novembre | 1978 |
 | Lituanie | 14 mai | 1993 A | 14 mai | 1993 |
 | Luxembourg | 3 août | 1949 | 3 août | 1949 |
-| Macédoine | 9 novembre | 1995 A | 9 novembre | 1995 |
+| Macédoine du Nord | 9 novembre | 1995 A | 9 novembre | 1995 |
 | Malte | 29 avril | 1965 A | 29 avril | 1965 |
 | Moldova | 13 juillet | 1995 A | 13 juillet | 1995 |
 | Monaco | 5 octobre | 2004 A | 5 octobre | 2004 |
@@ -399,7 +399,6 @@ Champ d’application le 5 juin 2007
 | République tchèque | 30 juin | 1993 A | 30 juin | 1993 |
 | Roumanie | 7 octobre | 1993 A | 7 octobre | 1993 |
 | Royaume-Uni | 26 juillet | 1949 | 3 août | 1949 |
-| Russie | 28 février | 1996 A | 28 février | 1996 |
 | Saint-Marin | 16 novembre | 1988 A | 16 novembre | 1988 |
 | Serbie | 3 avril | 2003 A | 3 avril | 2003 |
 | Slovaquie | 30 juin | 1993 A | 30 juin | 1993 |
@@ -409,11 +408,11 @@ Champ d’application le 5 juin 2007
 | Turquie | 13 avril | 1950 A | 13 avril | 1950 |
 | Ukraine | 9 novembre | 1995 A | 9 novembre | 1995 |
 
-[^1]: RO 1963 769; FF 1963 I 109
-[^2]: RO 1963 767
-[^3]: Article amendé en mai 1951.
-[^4]: Nouvelle teneur approuvée par le Comité des Ministres et l’Assemblée consultative le 18 sept. 1970, en vigueur pour la Suisse depuis le 14 oct. 1970 (RO 1971 67).
-[^5]: Nouvelle teneur approuvée par le Comité des Ministres le 9 mai 2007 et par l’Assemblée parlementaire le 17 avril 2007 (RO 2007 3729).
+[^1]: RO 1963 767
+[^2]: Article amendé en mai 1951.
+[^3]: Nouvelle teneur approuvée par le Comité des Ministres et l’Assemblée consultative le 18 sept. 1970, en vigueur pour la Suisse depuis le 14 oct. 1970 (RO 1971 67).
+[^4]: Nouvelle teneur approuvée par le Comité des Ministres le 9 mai 2007 et par l’Assemblée parlementaire le 17 avril 2007 (RO 2007 3729).
+[^5]: À partir du 16 mars 2022, la Fédération de Russie a cessé d’être Partie contractante au Statut du Conseil de l’Europe (RO 2022 248).
 [^6]: Article amendé en mai 1951.
 [^7]: Article amendé en mai 1951.
 [^8]: Introduite en mai 1951.
