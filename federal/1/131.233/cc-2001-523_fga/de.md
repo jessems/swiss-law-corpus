@@ -4,18 +4,18 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000"
 lang: "de"
-version: "2018-09-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20180917/de/xml/fedlex-data-admin-ch-eli-cc-2001-523_fga-20180917-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2001-523_fga-20220316-de-xml-1.xml"
 format: "akn"
 ---
 
 131.233
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Verfassung <br>von Republik und Kanton Neuenburg
 
-vom 24. September 2000 (Stand am 17. September 2018)[^2]
+vom 24. September 2000 (Stand am 16. März 2022)[^2]
 
 Das Volk des Kantons Neuenburg,
 
@@ -80,7 +80,7 @@ Im Rahmen ihrer Zuständigkeiten und in Ergänzung zur Initiative und Verantwort
 - i. Wohnungspolitik;
 - j. Schutz und Gesunderhaltung der Umwelt sowie Landschafts- und Heimatschutz;
 - k. Raumplanung, Stadtplanung und Baupolizei;
-- l. Wasser- und Energieversorgung, haushälterischer Umgang mit den nicht erneuerbaren Ressourcen sowie Förderung der Nutzung erneuerbarer Ressourcen;
+- l.[^4] ausreichende, breit gefächerte, sichere und wirtschaftliche Wasser- und Energieversorgung, haushälterischer Umgang mit den nicht erneuerbaren Ressourcen unter Bevorzugung des Energiesparens sowie Förderung der Nutzung einheimischer und erneuerbarer Ressourcen;
 - m. Verkehrs- und Kommunikationspolitik, insbesondere Förderung des öffentlichen Verkehrs;
 - n. Förderung von Kunst und Kultur;
 - o. Unterstützung von Wissenschaft und Forschung;
@@ -88,6 +88,24 @@ Im Rahmen ihrer Zuständigkeiten und in Ergänzung zur Initiative und Verantwort
 - q. interkantonale und internationale Zusammenarbeit.
 
 <sup>2</sup> Bei der Erfüllung ihrer Aufgaben und im Fall von Interessenkonflikten geben Staat und Gemeinden den Interessen der künftigen Generationen den Vorrang. Sie schenken der nachhaltigen Entwicklung sowie der Erhaltung der biologischen Vielfalt besondere Aufmerksamkeit.
+
+## Windenergie
+
+###### Art. 5a[^5]
+
+<sup>1</sup> Die Errichtung von Windkraftanlagen ist an höchstens fünf Standorten zulässig.
+
+<sup>2</sup> Das Gesetz umschreibt die Standorte und bestimmt die Höchstzahl von Windkraftanlagen pro Standort.
+
+## Transporte
+
+###### Art. 5b[^6]
+
+<sup>1</sup> Der Unterhalt und der Ausbau der Transportinfrastrukturen werden durch eine langfristige und umfassende Mobilitätspolitik bestimmt.
+
+<sup>2</sup> Diese bevorzugt die Komplementarität von Transportarten, den Anschluss aller Regionen des Kantons und die Verbindungen nach ausserhalb.
+
+<sup>3</sup> Das Gesetz umschreibt die Modalitäten zur Umsetzung der umfassenden Mobilitätspolitik.
 
 ## Haftung der Gemeinwesen
 
@@ -338,7 +356,7 @@ Im Rahmen ihrer Zuständigkeiten und in Ergänzung zur Initiative und Verantwort
 
 ### Mindestlohn
 
-###### Art. 34a[^4]
+###### Art. 34a[^7]
 
 Der Staat führt in allen Bereichen wirtschaftlichen Handelns einen kantonalen Mindestlohn ein. Er trägt dabei den verschiedenen Wirtschaftsbereichen sowie den in den Gesamtarbeitsverträgen festgelegten Löhnen Rechnung, damit jede Person, die eine entlöhnte Tätigkeit ausübt, über einen Lohn verfügt, der ihr eine würdige Lebensführung garantiert.
 
@@ -382,17 +400,17 @@ Die Stimmberechtigten wählen die Mitglieder des Grossen Rates und die Mitgliede
 
 <sup>1</sup> Die Stimmberechtigten wählen die Deputation des Kantons im Ständerat.
 
-<sup>2</sup> Das Kantonsgebiet bildet einen einzigen Wahlkreis. Die Wahl wird nach dem Proporzwahlsystem durchgeführt. Wählbar sind die stimmberechtigten Schweizerinnen und Schweizer.[^5]
+<sup>2</sup> Das Kantonsgebiet bildet einen einzigen Wahlkreis. Die Wahl wird nach dem Proporzwahlsystem durchgeführt. Wählbar sind die stimmberechtigten Schweizerinnen und Schweizer.[^8]
 
-<sup>3</sup> Die Wahl findet gleichzeitig mit derjenigen für die Deputation im Nationalrat statt.[^6]
+<sup>3</sup> Die Wahl findet gleichzeitig mit derjenigen für die Deputation im Nationalrat statt.[^9]
 
-<sup>4</sup> Das Gesetz regelt das Wahlverfahren.[^7]
+<sup>4</sup> Das Gesetz regelt das Wahlverfahren.[^10]
 
 ## Volksinitiative
 
 ###### Art. 40
 
-- [tab] <sup>1</sup> 4500 Stimmberechtigte können eine Volksinitiative ergreifen; ihre Unterschriften müssen innert sechs Monaten gesammelt werden.[^8]
+- [tab] <sup>1</sup> 4500 Stimmberechtigte können eine Volksinitiative ergreifen; ihre Unterschriften müssen innert sechs Monaten gesammelt werden.[^11]
 
 <sup>2</sup> Die Initiative richtet sich an den Grossen Rat. Sie kann die Annahme, die Änderung oder die Aufhebung eines Grossratsbeschlusses verlangen, der nach Artikel 42 Absatz 3 Buchstaben a−c dem fakultativen Referendum untersteht.
 
@@ -410,9 +428,9 @@ Die Stimmberechtigten wählen die Mitglieder des Grossen Rates und die Mitgliede
 
 ###### Art. 42
 
-<sup>1</sup> 4500 Stimmberechtigte können eine Volksabstimmung verlangen; ihre Unterschriften müssen innert neunzig Tagen seit Publikation des bekämpften Beschlusses gesammelt werden.[^9]
+<sup>1</sup> 4500 Stimmberechtigte können eine Volksabstimmung verlangen; ihre Unterschriften müssen innert neunzig Tagen seit Publikation des bekämpften Beschlusses gesammelt werden.[^12]
 
-<sup>2</sup> Das Begehren einer Volksabstimmung ist innert zwanzig Tagen seit Publikation des bekämpften Beschlusses anzukündigen; das Gesetz regelt das Verfahren der Ankündigung.[^10]
+<sup>2</sup> Das Begehren einer Volksabstimmung ist innert zwanzig Tagen seit Publikation des bekämpften Beschlusses anzukündigen; das Gesetz regelt das Verfahren der Ankündigung.[^13]
 
 <sup>3</sup>
 
@@ -424,9 +442,9 @@ Die Volksabstimmung kann für einen der folgenden Beschlüsse des Grossen Rates 
 - d. Stellungnahmen des Grossen Rates zuhanden der Bundesbehörden betreffend die Errichtung einer Atomanlage;
 - e. Genehmigungsbeschlüsse für internationale oder interkantonale Verträge, deren Inhalt einem der in den Buchstaben a und b erwähnten Beschlüsse gleichkommt;
 - f. Genehmigungsbeschlüsse für Konkordate mit den Kirchen oder anderen anerkannten Religionsgemeinschaften;
-- g.[^11] weitere Beschlüsse des Grossen Rates, wenn 30 seiner Mitglieder es verlangen.[^12]
+- g.[^14] weitere Beschlüsse des Grossen Rates, wenn 30 seiner Mitglieder es verlangen.[^15]
 
-<sup>4</sup> Nicht dem Referendum unterstehen der Voranschlag, die Staatsrechnung, Wahlen, Amnestien, Begnadigungen, Beschlüsse richterlicher Natur und Verfahrensbeschlüsse.[^13]
+<sup>4</sup> Nicht dem Referendum unterstehen der Voranschlag, die Staatsrechnung, Wahlen, Amnestien, Begnadigungen, Beschlüsse richterlicher Natur und Verfahrensbeschlüsse.[^16]
 
 ## Dringlichkeitsklausel
 
@@ -500,6 +518,12 @@ In die kantonalen Behörden können die stimmberechtigten Schweizerinnen und Sch
 
 <sup>2</sup> Das Gesetz kann zudem besondere Bestimmungen über die strafrechtliche Verfolgung der Mitglieder des Staatsrates und der höheren Gerichte vorsehen.
 
+### Amtsenthebung
+
+###### Art. 50a[^17]
+
+Das Gesetz kann die Amtsenthebung von Mitglieder des Staatsrates und der richterlichen Behörden vorsehen, ebenso wie die Abberufung des Staatsrates. Es regelt das Verfahren und die Voraussetzungen.
+
 ### Informationspflicht
 
 ###### Art. 51
@@ -514,9 +538,9 @@ Die kantonalen Behörden müssen die Öffentlichkeit ausreichend über ihre Tät
 
 ###### Art. 52
 
-<sup>1</sup> Die gesetzgebende Gewalt ist einem aus 100 Mitgliedern bestehenden Grossen Rat übertragen.[^14]
+<sup>1</sup> Die gesetzgebende Gewalt ist einem aus 100 Mitgliedern bestehenden Grossen Rat übertragen.[^18]
 
-<sup>2</sup> Der Grosse Rat wird vom Volk nach dem Verhältniswahlverfahren gewählt. Wahlkreis ist der Kanton. Das Gesetz sorgt für eine ausgewogene Vertretung der verschiedenen Regionen des Kantons.[^15]
+<sup>2</sup> Der Grosse Rat wird vom Volk nach dem Verhältniswahlverfahren gewählt. Wahlkreis ist der Kanton. Das Gesetz sorgt für eine ausgewogene Vertretung der verschiedenen Regionen des Kantons.[^19]
 
 <sup>3</sup> Das Gesetz kann die Vertretung verhinderter Ratsmitglieder regeln.
 
@@ -555,11 +579,11 @@ Der Grosse Rat erlässt die Gesetze.
 
 <sup>2</sup> Er beschliesst über Ausgaben und bewilligt den Kauf oder den Verkauf öffentlicher Grundstücke; ausgenommen sind Fälle, die in die ausschliessliche Zuständigkeit des Staatsrates fallen.
 
-<sup>3</sup> Gesetze und Dekrete, die neue bedeutende Ausgaben für den Kanton oder eine bedeutende Verringerung oder Erhöhung der Steuereinnahmen nach sich ziehen, müssen mit einer Mehrheit von drei Fünfteln der Mitglieder des Grossen Rates beschlossen werden. Das Gesetz umschreibt die Begriffe «neue bedeutende Ausgabe» sowie «bedeutende Verringerung und Erhöhung der Steuereinnahmen».[^16]
+<sup>3</sup> Gesetze und Dekrete, die neue bedeutende Ausgaben für den Kanton oder eine bedeutende Verringerung oder Erhöhung der Steuereinnahmen nach sich ziehen, müssen mit einer Mehrheit von drei Fünfteln der Mitglieder des Grossen Rates beschlossen werden. Das Gesetz umschreibt die Begriffe «neue bedeutende Ausgabe» sowie «bedeutende Verringerung und Erhöhung der Steuereinnahmen».[^20]
 
-<sup>3bis</sup> Ebenfalls mit einer Mehrheit von drei Fünfteln der Mitglieder des Grossen Rates beschlossen werden müssen Gesetze und Dekrete, die bedeutende Einsparungen für den Kanton zur Folge haben, wenn sie im Hinblick auf die Einhaltung der gesetzlichen Bestimmungen über die Begrenzung der Verschuldung angenommen werden. Das Gesetz umschreibt den Begriff der «bedeutenden Einsparung».[^17]
+<sup>3bis</sup> Ebenfalls mit einer Mehrheit von drei Fünfteln der Mitglieder des Grossen Rates beschlossen werden müssen Gesetze und Dekrete, die bedeutende Einsparungen für den Kanton zur Folge haben, wenn sie im Hinblick auf die Einhaltung der gesetzlichen Bestimmungen über die Begrenzung der Verschuldung angenommen werden. Das Gesetz umschreibt den Begriff der «bedeutenden Einsparung».[^21]
 
-<sup>4</sup> Die gleiche Mehrheit ist notwendig für die Annahme eines jährlichen Budgets, das den gesetzlichen Bestimmungen über die Begrenzung der Verschuldung widerspricht.[^18]
+<sup>4</sup> Die gleiche Mehrheit ist notwendig für die Annahme eines jährlichen Budgets, das den gesetzlichen Bestimmungen über die Begrenzung der Verschuldung widerspricht.[^22]
 
 #### Planung
 
@@ -569,7 +593,7 @@ Der Grosse Rat übt die Planungsbefugnisse aus, die das Gesetz ihm überträgt.
 
 #### Oberaufsicht
 
-###### Art. 59[^19]
+###### Art. 59[^23]
 
 <sup>1</sup> Der Grosse Rat übt die Oberaufsicht über die Tätigkeit des Staatsrates und der Verwaltung aus.
 
@@ -608,7 +632,7 @@ Der Grosse Rat:
 
 <sup>1</sup> Der Grosse Rat versammelt sich von Rechts wegen viermal jährlich. Das Gesetz kann weitere Sessionen vorsehen.
 
-<sup>2</sup> Der Grosse Rat versammelt sich auch auf Antrag von 30 Grossratsmitgliedern oder auf Einladung des Staatsrates.[^20]
+<sup>2</sup> Der Grosse Rat versammelt sich auch auf Antrag von 30 Grossratsmitgliedern oder auf Einladung des Staatsrates.[^24]
 
 #### Organe
 
@@ -772,7 +796,7 @@ Die Staatskanzlei unterstützt den Staatsrat bei der Erfüllung seiner Aufgaben.
 
 <sup>1</sup> Mit einer Motion kann der Grosse Rat den Staatsrat beauftragen, ihm einen Bericht oder einen Entwurf zu unterbreiten.
 
-<sup>2</sup> Mit einer Empfehlung kann der Grosse Rat den Staatsrat auffordern, eine Massnahme zu ergreifen, die in dessen Rechtsetzungskompetenz fällt. Der Antrag für eine Empfehlung muss von 17 Mitgliedern des Grossen Rates unterschrieben sein.[^21]
+<sup>2</sup> Mit einer Empfehlung kann der Grosse Rat den Staatsrat auffordern, eine Massnahme zu ergreifen, die in dessen Rechtsetzungskompetenz fällt. Der Antrag für eine Empfehlung muss von 17 Mitgliedern des Grossen Rates unterschrieben sein.[^25]
 
 ### Teilnahme des Staatsrates an Sitzungen des Grossen Rates und seiner Kommissionen
 
@@ -790,7 +814,7 @@ Die Mitglieder des Staatsrates können an den Sitzungen des Grossen Rates und an
 
 <sup>2</sup> Zivil-, straf- und verwaltungsrechtliche Streitigkeiten werden von Gerichten entschieden.
 
-<sup>3</sup> Das Gesetz regelt die Aufsicht über die richterlichen Behörden.[^22]
+<sup>3</sup> Das Gesetz regelt die Aufsicht über die richterlichen Behörden.[^26]
 
 ### Mitglieder der richterlichen <br>Behörden
 
@@ -812,9 +836,9 @@ Die Gerichtsverhandlungen sind öffentlich. Die Urteile sind schriftlich zu begr
 
 Die Gerichte wenden das Bundesrecht und das kantonale Recht an. Sie wenden Gesetzes- oder Verordnungsbestimmungen, die gegen übergeordnetes Recht verstossen, nicht an. Die bundesrechtlichen Regelungen über die Anwendung der Bundesgesetze bleiben vorbehalten.
 
-# Fünfter Titel: Gemeinden[^23]
+# Fünfter Titel: Gemeinden[^27]
 
-###### Art. 87 und 88[^24]
+###### Art. 87 und 88[^28]
 
 ## Aufgaben
 
@@ -881,6 +905,8 @@ Die Autonomie der Gemeinden ist im Rahmen der kantonalen Gesetzgebung gewährlei
 <sup>4</sup> Die Gemeinde entscheidet, ob der Gemeinderat vom Volk oder vom Generalrat gewählt wird, und legt das Wahlverfahren fest.
 
 <sup>5</sup> Das Gesetz bestimmt, wer in Gemeindeangelegenheiten stimmberechtigt ist, und regelt das Wahlverfahren sowie die Volksinitiative und das Referendum.
+
+<sup>6</sup> Das Gesetz kann die Amtsenthebung von Mitgliedern des Gemeinderats vorsehen. Es regelt das Verfahren und die Voraussetzungen.[^29]
 
 ## Aufsicht <br>des Staates
 
@@ -1001,15 +1027,25 @@ Es werden aufgehoben:
 
 <sup>1</sup> Diese Verfassung wird dem Volk zur Abstimmung unterbreitet.
 
-<sup>2</sup> Der Grosse Rat bestimmt das Inkrafttreten.[^25]
+<sup>2</sup> Der Grosse Rat bestimmt das Inkrafttreten.[^30]
 
-# Übergangsbestimmung zur Änderung vom <br>26. September 2010[^26]
+# Übergangsbestimmung zur Änderung vom <br>26. September 2010[^31]
 
 Die Wahl der Deputation des Kantons im schweizerischen Ständerat gemäss dem Proporzwahlsystem findet gleichzeitig mit der nächsten Wahl in den Nationalrat statt.
 
-# Übergangsbestimmung zur Änderung vom 27. März 2017[^27]
+# Übergangsbestimmung zur Änderung vom 27. März 2017[^32]
 
 Die Änderungen vom 27. März 2017 finden das erste Mal Anwendung auf die Gesamterneuerungswahl des Grossen Rates im Jahr 2021.
+
+# Übergangsbestimmungen zur Änderung vom <br>3. Dezember 2015[^33]
+
+<sup>1</sup> Um im Gesamtrahmen des Projekts «RER neuchâtelois» unverzüglich eine direkte Eisenbahnverbindung zwischen Neuenburg und La Chaux-de-Fonds zu realisieren, im Falle eines positiven Bescheids des Bundes über die finanzielle Beteiligung an dieser Infrastruktur, ist der Kanton Neuenburg oder eine von ihm beauftrage Finanzierungsgesellschaft befugt, einen Kredit aufzunehmen und die Schuldzinsen zu übernehmen.
+
+<sup>2</sup> Das Gesetz umschreibt die Finanzierungsmodalitäten und die entsprechenden Fälligkeiten.
+
+<sup>3</sup> Die vorliegenden Übergangsbestimmungen sind anwendbar, bis die mit der direkten Eisenbahnverbindung verbundenen Schuldzinsen abschliessend bezahlt sind.
+
+<sup>4</sup> Der Grosse Rat stellt den Zeitpunkt des Abschlusses per Dekret fest, dessen Verkündung die Aufhebung der vorliegenden Übergangsbestimmung bewirkt.
 
 # Sachregister
 
@@ -1028,6 +1064,8 @@ Alter
 – Stimmberechtigte 37
 
 **Amnestie** 42<sup>4</sup>, 61<sup>1</sup>
+
+**Amtsenthebung** 50*a*, 95<sup>6</sup>
 
 Anleihen
 
@@ -1450,6 +1488,8 @@ Minderheiten
 
 Mindestlohn 34*a*
 
+Mobilität 5*b*
+
 Motion
 
 – Volksmotion 41
@@ -1472,7 +1512,7 @@ Oberaufsicht
 
 – der kommunalen Behörden 96
 
-öffentlichen Verkehr
+Öffentlicher Verkehr
 
 – Aufgabe des Staats 5<sup>1</sup>
 
@@ -1596,6 +1636,12 @@ Religion
 
 – Grundsätze 97–99
 
+RER neuchâtelois UeB 3.12.2015
+
+Ressourcen
+
+– erneuerbare 5<sup>1</sup>
+
 Revision
 
 – der Verfassung 100–104
@@ -1694,7 +1740,7 @@ Staatsrechnung
 
 – Vorlage durch den Staatsrat 71<sup>1</sup>
 
-**St****änderat** 39, UeBest 26.9.2010
+**Ständerat** 39, UeBest 26.9.2010
 
 Steuereinnahmen 57<sup>3</sup>
 
@@ -1715,6 +1761,8 @@ Stimmberechtigte 37
 Streik
 
 – Recht auf Streik 27<sup>3</sup>
+
+Transport 5*b*
 
 Umwelt
 
@@ -1898,6 +1946,8 @@ Wahlen, Ernennungen
 
 Wappen 3
 
+Windenergie 5*a*
+
 Wissenschaft und Forschung
 
 – Aufgabe des Staats 5<sup>1</sup>
@@ -1922,28 +1972,34 @@ Zensur
 
 [^1]: Der Text in der französischen Originalsprache findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 [^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleis-tungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^3]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^4]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 6, 2012 8513).
-[^5]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
-[^6]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
-[^7]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
-[^8]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-[^9]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-[^10]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-[^11]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^12]: Ursprünglich: Abs. 2
-[^13]: Ursprünglich: Abs. 3
-[^14]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^15]: Zweiter und dritter Satz angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^16]: Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
-[^17]: Angenommen in der Volksabstimmung vom 17. Juni 2012, in Kraft seit 1. Sept. 2012. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 6 3931).
-[^18]: Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
-[^19]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417)
-[^20]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^21]: Zweiter Satz angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^22]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-[^23]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^24]: Aufgehoben in der Volksabstimmung vom 24. Sept. 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
-[^25]: Sie tritt am 1. Jan. 2002 in Kraft (Dekret des Grossen Rats vom 19. Juni 2001).
-[^26]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8 4467).
-[^27]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5 3725).
+[^3]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^4]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 3 Abs. 1; 2021 2904).
+[^5]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2014. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 3 Abs. 1; 2021 2904).
+[^6]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 1. März 2016. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 3 Abs. 3; 2021 2904).
+[^7]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 6; 2012 8513).
+[^8]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8, 4467).
+[^9]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8, 4467).
+[^10]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8, 4467).
+[^11]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4, 1417).
+[^12]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4, 1417).
+[^13]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 15. Aug. 2007. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4, 1417).
+[^14]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^15]: Ursprünglich: Abs. 2
+[^16]: Ursprünglich: Abs. 3
+[^17]: Angenommen in der Volksabstimmung vom 30. Nov. 2014, in Kraft seit 30. Nov. 2014. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 3 Abs. 2; 2021 2904).
+[^18]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^19]: Zweiter und dritter Satz angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^20]: Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6, 2813).
+[^21]: Angenommen in der Volksabstimmung vom 17. Juni 2012, in Kraft seit 1. Sept. 2012. Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 6, 3931).
+[^22]: Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005. Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6, 2813).
+[^23]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4, 1417)
+[^24]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^25]: Zweiter Satz angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^26]: Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4, 1417).
+[^27]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^28]: Aufgehoben in der Volksabstimmung vom 24. Sept. 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^29]: Angenommen in der Volksabstimmung vom 30. Nov. 2014, in Kraft seit 30. Nov. 2014. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 3 Abs. 2; 2021 2904).
+[^30]: Sie tritt am 1. Jan. 2002 in Kraft (Dekret des Grossen Rats vom 19. Juni 2001).
+[^31]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 8, 4467).
+[^32]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 5, 3725).
+[^33]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 1. März 2016. Gewährleistungsbeschluss vom 16. März 2022 (BBl 2022 780 Art. 3 Abs. 3; 2021 2904).
