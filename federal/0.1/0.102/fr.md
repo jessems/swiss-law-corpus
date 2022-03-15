@@ -4,8 +4,8 @@ sr: "0.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/412"
 title: "Charte européenne de l'autonomie locale du 15 octobre 1985"
 lang: "fr"
-version: "2016-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20160428/fr/xml/fedlex-data-admin-ch-eli-cc-2005-412-20160428-fr-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/412/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-2005-412-20220316-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,25 +25,25 @@ Instrument de ratification déposé par la Suisse le 17 février 2005
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 2005
 
-(Etat le 28 avril 2016)
+(État le 16 mars 2022)
 
 *Préambule*
 
-Les Etats membres du Conseil de l’Europe, signataires de la présente Charte,
+Les États membres du Conseil de l’Europe, signataires de la présente Charte,
 
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun;
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun,
 
-considérant qu’un des moyens par lesquels ce but sera réalisé est la conclusion d’accords dans le domaine administratif;
+considérant qu’un des moyens par lesquels ce but sera réalisé est la conclusion d’accords dans le domaine administratif,
 
-considérant que les collectivités locales sont l’un des principaux fondements de tout régime démocratique;
+considérant que les collectivités locales sont l’un des principaux fondements de tout régime démocratique,
 
-considérant que le droit des citoyens de participer à la gestion des affaires publiques fait partie des principes démocratiques communs à tous les Etats membres du Conseil de l’Europe;
+considérant que le droit des citoyens de participer à la gestion des affaires publiques fait partie des principes démocratiques communs à tous les États membres du Conseil de l’Europe,
 
-convaincus que c’est au niveau local que ce droit peut être exercé le plus directement;
+convaincus que c’est au niveau local que ce droit peut être exercé le plus directement,
 
-convaincus que l’existence de collectivités locales investies de responsabilités effectives permet une administration à la fois efficace et proche du citoyen;
+convaincus que l’existence de collectivités locales investies de responsabilités effectives permet une administration à la fois efficace et proche du citoyen,
 
-conscients du fait que la défense et le renforcement de l’autonomie locale dans les différents pays d’Europe représentent une contribution importante à la construction d’une Europe fondée sur les principes de la démocratie et de la décentralisation du pouvoir;
+conscients du fait que la défense et le renforcement de l’autonomie locale dans les différents pays d’Europe représentent une contribution importante à la construction d’une Europe fondée sur les principes de la démocratie et de la décentralisation du pouvoir,
 
 affirmant que cela suppose l’existence de collectivités locales dotées d’organes de décision démocratiquement constitués et bénéficiant d’une large autonomie quant aux compétences, aux modalités d’exercice de ces dernières et aux moyens nécessaires à l’accomplissement de leur mission,
 
@@ -85,7 +85,7 @@ Pour toute modification des limites territoriales locales, les collectivités lo
 
 ###### Art. 6 Adéquation des structures et des moyens administratifs aux missions des collectivités locales
 
-1. Sans préjudice de dispositions plus générales créées par la loi, les collectivités locales doivent pouvoir définir elles‑mêmes les structures administratives internes dont elles entendent se doter, en vue de les adapter à leurs besoins spécifiques et afin de permettre une gestion efficace.
+<sup>1.</sup> Sans préjudice de dispositions plus générales créées par la loi, les collectivités locales doivent pouvoir définir elles‑mêmes les structures administratives internes dont elles entendent se doter, en vue de les adapter à leurs besoins spécifiques et afin de permettre une gestion efficace.
 
 <sup>2.</sup> Le statut du personnel des collectivités locales doit permettre un recrutement de qualité, fondé sur les principes du mérite et de la compétence; à cette fin, il doit réunir des conditions adéquates de formation, de rémunération et de perspectives de carrière.
 
@@ -127,9 +127,9 @@ Pour toute modification des limites territoriales locales, les collectivités lo
 
 <sup>1.</sup> Les collectivités locales ont le droit, dans l’exercice de leurs compétences, de coopérer et, dans le cadre de la loi, de s’associer avec d’autres collectivités locales pour la réalisation de tâches d’intérêt commun.
 
-<sup>2.</sup> Le droit des collectivités locales d’adhérer à une association pour la protection et la promotion de leurs intérêts communs et celui d’adhérer à une association internationale de collectivités locales doivent être reconnus dans chaque Etat.
+<sup>2.</sup> Le droit des collectivités locales d’adhérer à une association pour la protection et la promotion de leurs intérêts communs et celui d’adhérer à une association internationale de collectivités locales doivent être reconnus dans chaque État.
 
-<sup>3.</sup> Les collectivités locales peuvent, dans des conditions éventuellement prévues par la loi, coopérer avec les collectivités d’autres Etats.
+<sup>3.</sup> Les collectivités locales peuvent, dans des conditions éventuellement prévues par la loi, coopérer avec les collectivités d’autres États.
 
 ###### Art. 11 Protection légale de l’autonomie locale
 
@@ -153,7 +153,7 @@ Toute Partie s’engage à se considérer comme liée par vingt au moins des par
 - – art. 10, par. 1,
 - – art. 11.
 
-<sup>2.</sup> Chaque Etat contractant, au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, notifie au Secrétaire Général du Conseil de l’Europe les paragraphes choisis conformément à la disposition du par. 1 du présent article.
+<sup>2.</sup> Chaque État contractant, au moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, notifie au Secrétaire Général du Conseil de l’Europe les paragraphes choisis conformément à la disposition du par. 1 du présent article.
 
 <sup>3.</sup> Toute Partie peut, à tout moment ultérieur, notifier au Secrétaire Général qu’elle se considère comme liée par tout autre paragraphe de la présente Charte, qu’elle n’avait pas encore accepté conformément aux dispositions du par. 1 du présent article. Ces engagements ultérieurs seront réputés partie intégrante de la ratification, de l’acceptation ou de l’approbation de la Partie faisant la notification et porteront les mêmes effets dès le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la notification par le Secrétaire Général.
 
@@ -169,17 +169,17 @@ Chaque Partie transmet au Secrétaire Général du Conseil de l’Europe toute i
 
 ###### Art. 15 Signature, ratification, entrée en vigueur
 
-<sup>1.</sup> La présente Charte est ouverte à la signature des Etats membres du Conseil de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+<sup>1.</sup> La présente Charte est ouverte à la signature des États membres du Conseil de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>2.</sup> La présente Charte entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle quatre Etats membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Charte, conformément aux dispositions du paragraphe précédent.
+<sup>2.</sup> La présente Charte entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date à laquelle quatre États membres du Conseil de l’Europe auront exprimé leur consentement à être liés par la Charte, conformément aux dispositions du paragraphe précédent.
 
-<sup>3.</sup> Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié par la Charte, celle‑ci entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
+<sup>3.</sup> Pour tout État membre qui exprimera ultérieurement son consentement à être lié par la Charte, celle‑ci entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
 
 ###### Art. 16 Clause territoriale
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Charte.
+<sup>1.</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera la présente Charte.
 
-<sup>2.</sup> Tout Etat peut, à tout autre moment par la suite, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Charte à tout autre territoire désigné dans la déclaration. La Charte entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
+<sup>2.</sup> Tout État peut, à tout autre moment par la suite, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Charte à tout autre territoire désigné dans la déclaration. La Charte entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 
 <sup>3.</sup> Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
 
@@ -191,7 +191,7 @@ Chaque Partie transmet au Secrétaire Général du Conseil de l’Europe toute i
 
 ###### Art. 18 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifie aux Etats membres du Conseil:
+Le Secrétaire Général du Conseil de l’Europe notifie aux États membres du Conseil:
 
 - a. toute signature;
 - b. le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
@@ -202,13 +202,13 @@ Le Secrétaire Général du Conseil de l’Europe notifie aux Etats membres du C
 
 *En foi de quoi,* les soussignés, dûment autorisés à cet effet, ont signé la présente Charte.
 
-Fait à Strasbourg, le 15 octobre 1985, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
+Fait à Strasbourg, le 15 octobre 1985, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe.
 
 (Suivent les signatures)
 
-Champ d’application le 28 avril 2016
+Champ d’application le 16 mars 2022
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 4 avril | 2000 | 1<sup>er</sup> août | 2000 |
 | Allemagne* | 17 mai | 1988 | 1<sup>er</sup> septembre | 1988 |
@@ -224,7 +224,7 @@ Champ d’application le 28 avril 2016
 | Danemark* <sup>a</sup> | 3 février | 1988 | 1<sup>er</sup> septembre | 1988 |
 | Espagne* | 8 novembre | 1988 | 1<sup>er</sup> mars | 1989 |
 | Estonie* | 16 décembre | 1994 | 1<sup>er</sup> avril | 1995 |
-| Finlande | 3 juin | 1991 | 1<sup>er</sup> octobre | 1991 |
+| Finlande* | 3 juin | 1991 | 1<sup>er</sup> octobre | 1991 |
 | France* | 17 janvier | 2007 | 1<sup>er</sup> mai | 2007 |
 | Géorgie* | 8 décembre | 2004 | 1<sup>er</sup> avril | 2005 |
 | Grèce* | 6 septembre | 1989 | 1<sup>er</sup> janvier | 1990 |
@@ -236,7 +236,7 @@ Champ d’application le 28 avril 2016
 | Liechtenstein* | 11 mai | 1988 | 1<sup>er</sup> septembre | 1988 |
 | Lituanie | 22 juin | 1999 | 1<sup>er</sup> octobre | 1999 |
 | Luxembourg | 15 mai | 1987 | 1<sup>er</sup> septembre | 1988 |
-| Macédoine | 6 juin | 1997 | 1<sup>er</sup> octobre | 1997 |
+| Macédoine du Nord | 6 juin | 1997 | 1<sup>er</sup> octobre | 1997 |
 | Malte* | 6 septembre | 1993 | 1<sup>er</sup> janvier | 1994 |
 | Moldova | 2 octobre | 1997 | 1<sup>er</sup> février | 1998 |
 | Monaco* | 10 janvier | 2013 | 1<sup>er</sup> mai | 2013 |
@@ -248,7 +248,6 @@ Champ d’application le 28 avril 2016
 | République tchèque* | 7 mai | 1999 | 1<sup>er</sup> septembre | 1999 |
 | Roumanie* | 28 janvier | 1998 | 1<sup>er</sup> mai | 1998 |
 | Royaume-Uni* | 24 avril | 1998 | 1<sup>er</sup> août | 1998 |
-| Russie | 5 mai | 1998 | 1<sup>er</sup> septembre | 1998 |
 | Saint-Marin<sup>*</sup> | 29 octobre | 2013 | 1<sup>er</sup> février | 2014 |
 | Serbie* | 6 septembre | 2007 | 1<sup>er</sup> janvier | 2008 |
 | Slovaquie* | 1<sup>er</sup> février | 2000 | 1<sup>er</sup> juin | 2000 |
@@ -257,9 +256,7 @@ Champ d’application le 28 avril 2016
 | Suisse* | 17 février | 2005 | 1<sup>er</sup> juin | 2005 |
 | Turquie* | 9 décembre | 1992 | 1<sup>er</sup> avril | 1993 |
 | Ukraine | 11 septembre | 1997 | 1<sup>er</sup> janvier | 1998 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>La Charte ne s’applique pas au Groenland et aux Iles Féroé. |  |  |  |  |
-| <sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Charte ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Déclarations
 
