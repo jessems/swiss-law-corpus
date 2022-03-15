@@ -4,14 +4,14 @@ sr: "0.192.110.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/789_814_805"
 title: "Deuxième protocole additionnel du 15 décembre 1956 à l'accord général sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2004-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/789_814_805/20040317/fr/xml/fedlex-data-admin-ch-eli-cc-1966-789_814_805-20040317-fr-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/789_814_805/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1966-789_814_805-20220316-fr-xml-3.xml"
 format: "akn"
 ---
 
-(Etat le 20 juillet 2004)0.192.110.32Nicht löschen bitte "[^1] " !!
-
 0.192.110.32
+
+RO **1966** 814; FF **1965** I 445
 
 Texte original
 
@@ -19,17 +19,17 @@ Deuxième protocole additionnel<br>à l’accord général sur les privilèges e
 
 Dispositions relatives aux membres de la Commission européenne <br>des Droits de l’Homme
 
-Conclu à Paris le 15 décembre 1956<br>Approuvé par lAssemblée fédérale le 20 septembre 1965[^2]<br>Instrument de ratification déposé par la Suisse le 29 novembre 1965<br>Entré en vigueur pour la Suisse le 29 novembre 1965
+Conclu à Paris le 15 décembre 1956<br>Approuvé par lAssemblée fédérale le 20 septembre 1965[^1]<br>Instrument de ratification déposé par la Suisse le 29 novembre 1965<br>Entré en vigueur pour la Suisse le 29 novembre 1965
 
-(Etat le 20 juillet 2004)
+(État le 16 mars 2022)
 
 Les Gouvernements signataires, Membres du Conseils de l’Europe,
 
-Considérant qu’aux termes de l’article 59 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, signée à Rome le 4 novembre 1950[^3], les membres de la Commission Européenne des Droits de l’Homme (ci‑dessous dénommée «la Commission») jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’article 40 du Statut du Conseil de l’Europe[^4] et dans les Accords conclus en vertu de cet article;
+considérant qu’aux termes de l’article 59 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, signée à Rome le 4 novembre 1950[^2], les membres de la Commission Européenne des Droits de l’Homme (ci‑dessous dénommée «la Commission») jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’article 40 du Statut du Conseil de l’Europe[^3] et dans les Accords conclus en vertu de cet article,
 
-Considérant qu’il importe de définir et préciser lesdits privilèges et immunités au moyen d’un Protocole additionnel à l’Accord Général sur les Privilèges et Immunités du Conseil de l’Europe, signé à Paris le 2 septembre 1949[^5],
+considérant qu’il importe de définir et préciser lesdits privilèges et immunités au moyen d’un Protocole additionnel à l’Accord Général sur les Privilèges et Immunités du Conseil de l’Europe, signé à Paris le 2 septembre 1949[^4],
 
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 ###### Art. 1
 
@@ -83,9 +83,9 @@ Fait à Paris, le 15 décembre 1956, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-# Champ d’application du deuxième protocole additionnel <br>le 17 mars 2004
+Champ d’application le 16 mars 2022
 
-| Etats parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 4 juin | 1998 Si | 4 juin | 1998 |
 | Allemagne | 7 juillet | 1960 | 7 juillet | 1960 |
@@ -113,24 +113,15 @@ Fait à Paris, le 15 décembre 1956, en français et en anglais, les deux textes
 | République tchèque | 30 mai | 1995 | 30 mai | 1995 |
 | Roumanie | 4 octobre | 1994 Si | 4 octobre | 1994 |
 | Royaume-Uni | 8 juillet | 1958 | 8 juillet | 1958 |
-| Russie | 28 février | 1996 Si | 28 février | 1996 |
 | Saint-Marin | 22 mars | 1989 | 22 mars | 1989 |
 | Slovaquie | 15 juillet | 1997 | 15 juillet | 1997 |
 | Slovénie | 8 novembre | 1994 | 8 novembre | 1994 |
 | Suède | 15 décembre | 1956 Si | 15 décembre | 1956 |
 | Suisse | 29 novembre | 1965 | 29 novembre | 1965 |
 | Turquie | 7 janvier | 1960 | 7 janvier | 1960 |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
-- <sup>*</sup> Déclarations, voir ci-après.
-
-Déclaration
-
-Pays‑Bas
-
-«En signant le Deuxième Protocole Additionnel à l’Accord Général sur les Privilèges et Immunités du Conseil de l’Europe, Protocole couvert à la signature à Paris le 15 décembre 1965, je déclare au nom du Gouvernement du Royaume des Pays‑Bas que ma signature ne sera valable que pour les parties du Royaume auxquelles est ou sera appliquée la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, signée à Rome le 4 novembre 1950 et le Protocole additionnel, signé à Paris le 20 mars 1952.»
-
-[^1]: RO 1966 814; FF 1965 I 445
-[^2]: RO 1966 803
-[^3]: RS 0.101
-[^4]: RS 0.192.030
-[^5]: RS 0.192.110.3
+[^1]: RO 1966 803
+[^2]: RS 0.101
+[^3]: RS 0.192.030
+[^4]: RS 0.192.110.3
