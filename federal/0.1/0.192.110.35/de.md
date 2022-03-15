@@ -4,8 +4,8 @@ sr: "0.192.110.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/718_718_718"
 title: "Fünftes Zusatzprotokoll vom 18. Juni 1990 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2001-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/718_718_718/20010910/de/xml/fedlex-data-admin-ch-eli-cc-1994-718_718_718-20010910-de-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/718_718_718/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1994-718_718_718-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,13 @@ AS **1994**718
 
 Fünftes Zusatzprotokoll<br>zum Allgemeinen Abkommen über die<br>Vorrechte und Immunitäten des Europarates
 
-Abgeschlossen in Strassburg am 18. Juni 1990<br>Von der Schweiz unterzeichnet am 15. Dezember 1993[^1]<br>In Kraft getreten für die Schweiz am 1. April 1994
+Abgeschlossen in Strassburg am 18. Juni 1990
 
-(Stand am 10. September 2001)
+Von der Schweiz unterzeichnet am 15. Dezember 1993[^1]
+
+In Kraft getreten für die Schweiz am 1. April 1994
+
+(Stand am 16. März 2022)
 
 Die Mitgliedstaaten des Europarates, die dieses Protokoll unterzeichnen –
 
@@ -73,7 +77,7 @@ Geschehen zu Strassburg am 18. Juni 1990 in englischer und französischer Sprach
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Zusatzprotokolls am 10. September 2001
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inlrafttreten |  |
 |---|---|---|---|---|
@@ -92,7 +96,6 @@ Geltungsbereich des Zusatzprotokolls am 10. September 2001
 | Polen | 22. April | 1993 | 1. August | 1993 |
 | Portugal | 12. Februar | 1996 U | 1. Juni | 1996 |
 | Rumänien | 4. Oktober | 1994 U | 1. Februar | 1995 |
-| Russland | 28. Februar | 1996 U | 1. Juni | 1996 |
 | Schweiz | 15. Dezember | 1993 U | 1. April | 1994 |
 | Slowakei | 15. Juli | 1997 | 1. November | 1997 |
 | Slowenien | 8. November | 1994 | 1. März | 1995 |
