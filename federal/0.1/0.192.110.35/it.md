@@ -4,8 +4,8 @@ sr: "0.192.110.35"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/718_718_718"
 title: "Quinto Protocollo addizionale del 18 giugno 1990 all'Accordo generale su i Privilegi e le Immunità del Consiglio d'Europa"
 lang: "it"
-version: "2001-09-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/718_718_718/20010910/it/xml/fedlex-data-admin-ch-eli-cc-1994-718_718_718-20010910-it-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/718_718_718/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1994-718_718_718-20220316-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Firmato dalla Svizzera il 15 dicembre 1993[^1]
 
 Entrato in vigore per la Svizzera il 1° aprile 1994
 
-(Stato 10 settembre 2001)
+(Stato 16 marzo 2022)
 
 Gli Stati firmatari, membri del Consiglio d’Europa,
 
@@ -79,9 +79,7 @@ Fatto a Strasburgo il 18 giugno 1990 in francese e in inglese, i due testi facen
 
 (Seguono le firme)
 
-Campo d’applicazione del Quinto Protocollo addizionale
-
-il 10 settembre 2001
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratificazione Firma senza riserva<br>di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -102,7 +100,6 @@ il 10 settembre 2001
 | Polonia | 22 aprile | 1993 | 1° agosto | 1993 |
 | Portogallo | 12 febbraio | 1996 F | 1° giugno | 1996 |
 | Romania | 4 ottobre | 1994 F | 1° febbraio | 1995 |
-| Russia | 28 febbraio | 1996 F | 1° giugno | 1996 |
 | Slovacchia | 15 luglio | 1997 | 1° novembre | 1997 |
 | Slovenia | 8 novembre | 1994 | 1° marzo | 1995 |
 | Svizzera | 15 dicembre | 1993 F | 1° aprile | 1994 |
