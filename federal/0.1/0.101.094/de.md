@@ -4,8 +4,8 @@ sr: "0.101.094"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/377"
 title: "Protokoll Nr. 14 vom 13. Mai 2004 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die Änderung des Kontrollsystems der Konvention"
 lang: "de"
-version: "2012-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/377/20120223/de/xml/fedlex-data-admin-ch-eli-cc-2009-377-20120223-de-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/377/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2009-377-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll Nr. 14 <br>zur Konvention zum Schutz der Menschenrechte und Grundfreih
 
 Abgeschlossen in Strassburg am 13. Mai 2004 <br>Von der Bundesversammlung genehmigt am 16. Dezember 2005[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. April 2006 <br>Teilweise provisorisch angewendet ab 1. Juni 2009 <br>In Kraft getreten für die Schweiz am 1. Juni 2010[^2]
 
-(Stand am 23. Februar 2012)
+(Stand am 16. März 2022)
 
 *Präambel*
 
@@ -269,7 +269,7 @@ Geschehen zu Strassburg am 13. Mai 2004 in englischer und französischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2012
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -310,7 +310,6 @@ Geltungsbereich am 23. Februar 2012
 | Polen* | 12. Oktober | 2006 | 1. Juni | 2010 |
 | Portugal | 19. Mai | 2006 | 1. Juni | 2010 |
 | Rumänien | 16. Mai | 2005 | 1. Juni | 2010 |
-| Russland* | 18. Februar | 2010 | 1. Juni | 2010 |
 | San Marino | 2. Februar | 2006 | 1. Juni | 2010 |
 | Schweden | 17. November | 2005 | 1. Juni | 2010 |
 | Schweiz | 25. April | 2006 | 1. Juni | 2010 |
@@ -324,7 +323,7 @@ Geltungsbereich am 23. Februar 2012
 | Ungarn | 21. Dezember | 2005 | 1. Juni | 2010 |
 | Vereinigtes Königreich* | 28. Januar | 2005 | 1. Juni | 2010 |
 | Zypern | 17. November | 2005 | 1. Juni | 2010 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2009 3065
