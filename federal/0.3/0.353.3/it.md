@@ -4,8 +4,8 @@ sr: "0.353.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041"
 title: "Convenzione europea del 27 gennaio 1977 per la repressione del terrorismo"
 lang: "it"
-version: "2019-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20190614/it/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20190614-it-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1041_1041_1041/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1983-1041_1041_1041-20220316-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione europea<br>per la repressione del terrorismo
 
-Conclusa a Strasburgo il 27 gennaio 1977
+Conclusa a Strasburgo il 27 gennaio 1977<br>Approvata dall’Assemblea federale il 14 dicembre 1982[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1983<br>Entrata in vigore per la Svizzera il 20 agosto 1983
 
-Approvata dall’Assemblea federale il 14 dicembre 1982[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 19 maggio 1983
-
-Entrata in vigore per la Svizzera il 20 agosto 1983
-
-(Stato 14 giugno 2019)
+(Stato 16 marzo 2022)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 
@@ -159,7 +153,7 @@ Fatto a Strasburgo, questo 27° giorno di gennaio 1977, nelle lingue inglese e f
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 14 giugno 2019
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -204,7 +198,6 @@ Campo d’applicazione il 14 giugno 2019
 | Isola di Man | 24 luglio | 1978 | 25 ottobre | 1978 |
 | Jersey | 24 luglio | 1978 | 25 ottobre | 1978 |
 | Romania | 2 maggio | 1997 | 3 agosto | 1997 |
-| Russia<sup>*</sup> | 4 novembre | 2000 | 5 febbraio | 2001 |
 | San Marino<sup>*</sup> | 17 aprile | 2002 | 18 luglio | 2002 |
 | Serbia<sup>*</sup> | 15 maggio | 2003 | 16 agosto | 2003 |
 | Slovacchia <sup>a</sup> | 15 aprile | 1992 | 1° gennaio | 1993 |
@@ -215,7 +208,7 @@ Campo d’applicazione il 14 giugno 2019
 | Turchia | 19 maggio | 1981 | 20 agosto | 1981 |
 | Ucraina | 13 marzo | 2002 | 14 giugno | 2002 |
 | Ucraina* | 13 marzo | 2002 | 14 giugno | 2002 |
-| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup>Data del deposito dello strumento di ratificazione della Repubblica federativa ceca e slovacca. |  |  |  |  |
 | [tab] |  |  |  |  |
 
