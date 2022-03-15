@@ -4,8 +4,8 @@ sr: "0.192.110.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/786_812_803"
 title: "Zusatzprotokoll vom 6. November 1952 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2006-06-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/786_812_803/20060622/de/xml/fedlex-data-admin-ch-eli-cc-1966-786_812_803-20060622-de-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/786_812_803/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1966-786_812_803-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1966** 786; BBl **1965**I 437
 
 Übersetzung
 
-Zusatzprotokoll<br>zum Allgemeinen Abkommen<br>über die Vorrechte und Immunitäten des Europarates
+Zusatzprotokoll <br>zum Allgemeinen Abkommen <br>über die Vorrechte und Immunitäten des Europarates
 
-Abgeschlossen in Strassburg am 6. November 1952<br>Von der Bundesversammlung genehmigt am 20. September 1965[^1]<br>Schweizerische Beitrittsurkunde hinterlegt am 29. November 1965<br>In Kraft getreten für die Schweiz am 29. November 1965
+Abgeschlossen in Strassburg am 6. November 1952 <br>Von der Bundesversammlung genehmigt am 20. September 1965[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 29. November 1965 <br>In Kraft getreten für die Schweiz am 29. November 1965
 
-(Stand am 22. Juni 2006)
+(Stand am 16. März 2022)
 
 Die Unterzeichnerregierungen des am 2. September 1949[^2] in Paris unterzeichneten Allgemeinen Abkommens über die Vorrechte und Immunitäten des Europarates (nachstehend «Abkommen» genannt),
 
@@ -65,7 +65,7 @@ Geschehen zu Strassburg am 6. November 1952 in französischer und englischer Spr
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. Juni 2006
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -92,16 +92,15 @@ Geltungsbereich am 22. Juni 2006
 | Litauen | 22. Juli | 1998 B | 22. Juli | 1998 |
 | Luxemburg | 29. Juni | 1953 | 11. Juli | 1956 |
 | Malta | 22. Januar | 1969 B | 22. Januar | 1969 |
-| Mazedonien | 10. April | 1997 B | 10. April | 1997 |
 | Moldau | 2. Oktober | 1997 B | 2. Oktober | 1997 |
 | Monaco | 30. November | 2005 B | 30. November | 2005 |
 | Niederlande | 19. Juni | 1953 | 11. Juli | 1956 |
+| Nordmazedonien | 10. April | 1997 B | 10. April | 1997 |
 | Norwegen | 24. April | 1953 | 11. Juli | 1956 |
 | Österreich | 9. Mai | 1957 B | 9. Mai | 1957 |
 | Polen | 16. März | 1993 B | 16. März | 1993 |
 | Portugal | 6. Juli | 1982 B | 6. Juli | 1982 |
 | Rumänien | 4. Oktober | 1994 B | 4. Oktober | 1994 |
-| Russland | 28. Februar | 1996 B | 28. Februar | 1996 |
 | San Marino | 22. März | 1989 B | 22. März | 1989 |
 | Schweden | 30. April | 1953 | 11. Juli | 1956 |
 | Schweiz | 29. November | 1965 B | 29. November | 1965 |
