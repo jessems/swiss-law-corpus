@@ -4,26 +4,26 @@ sr: "0.101.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993"
 title: "Protokoll Nr. 11 vom 11. Mai 1994 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Umgestaltung des durch die Konvention eingeführten Kontrollmechanismus"
 lang: "de"
-version: "2016-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993/20160527/de/xml/fedlex-data-admin-ch-eli-cc-1998-2993_2993_2993-20160527-de-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1998-2993_2993_2993-20220316-de-xml-8.xml"
 format: "akn"
 ---
 
 0.101.09
 
-[^1]SR
+<sup></sup>AS **1998** 2993; BBl **1995** I 999
 
-Übersetzung*[^2]*
+Übersetzung
 
 Protokoll Nr. 11<br>zur Konvention zum Schutze der Menschenrechte<br>und Grundfreiheiten über die Umgestaltung des<br>durch die Konvention eingeführten Kontrollmechanismus
 
-Abgeschlossen in Strassburg am 11. Mai 1994<br>Von der Bundesversammlung genehmigt am 12. Juni 1995[^3]
+Abgeschlossen in Strassburg am 11. Mai 1994<br>Von der Bundesversammlung genehmigt am 12. Juni 1995[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 13. Juli 1995<br>In Kraft getreten für die Schweiz am 1. November 1998
 
-(Stand am 27. Mai 2016)
+(Stand am 16. März 2022)
 
-Die Mitgliedstaaten des Europarats, die dieses Protokoll zu der am 4. November 1950 in Rom unterzeichneten Konvention zum Schutze der Menschenrechte und Grundfreiheiten[^4] (im folgenden als «Konvention» bezeichnet) unterzeichnen –
+Die Mitgliedstaaten des Europarats, die dieses Protokoll zu der am 4. November 1950 in Rom unterzeichneten Konvention zum Schutze der Menschenrechte und Grundfreiheiten[^2] (im folgenden als «Konvention» bezeichnet) unterzeichnen –
 
 in der Erwägung, dass es dringend erforderlich ist, den durch die Konvention eingeführten Kontrollmechanismus umzugestalten, um die Wirksamkeit des Schutzes der Menschenrechte und Grundfreiheiten durch die Konvention insbesondere in Anbetracht der Zunahme der Beschwerden und der wachsenden Zahl der Europaratsmitglieder zu wahren und zu verbessern,
 
@@ -39,7 +39,7 @@ haben folgendes vereinbart:
 
 ###### Art. 1
 
-Der bisherige Wortlaut der Abschnitte II bis IV der Konvention[^5] (Artikel 19 bis 56) und das Protokoll Nr. 2, durch das dem Europäischen Gerichtshof für Menschenrechte die Zuständigkeit zur Erstattung von Gutachten übertragen wird, werden durch den folgenden Abschnitt II der Konvention (Artikel 19 bis 51) ersetzt.
+Der bisherige Wortlaut der Abschnitte II bis IV der Konvention[^3] (Artikel 19 bis 56) und das Protokoll Nr. 2, durch das dem Europäischen Gerichtshof für Menschenrechte die Zuständigkeit zur Erstattung von Gutachten übertragen wird, werden durch den folgenden Abschnitt II der Konvention (Artikel 19 bis 51) ersetzt.
 
 ## Abschnitt II
 
@@ -59,14 +59,14 @@ Der bisherige Wortlaut der Abschnitte II bis IV der Konvention[^5] (Artikel 19 b
 
 <sup>(4)</sup>
 
-Das Zusatzprotokoll[^6] zur Konvention wird wie folgt geändert:
+Das Zusatzprotokoll[^4] zur Konvention wird wie folgt geändert:
 
 - a) Die Artikel erhalten die im Anhang zu diesem Protokoll aufgeführten Überschriften, und
 - b) in Artikel 4 Absatz 3) werden die Worte «gemäss Artikel 63» durch die Worte «gemäss Artikel 56» ersetzt.
 
 <sup>(5)</sup>
 
-Protokoll Nr. 4[^7] wird wie folgt geändert:
+Protokoll Nr. 4[^5] wird wie folgt geändert:
 
 - a) die Artikel erhalten die im Anhang zu diesem Protokoll aufgeführten Überschriften;
 - b) in Artikel 5 Absatz 3) werden die Worte «des Artikels 63» durch die Worte «des Artikels 56» ersetzt; es wird folgender neuer Absatz 5) angefügt:
@@ -75,25 +75,27 @@ Protokoll Nr. 4[^7] wird wie folgt geändert:
 
 <sup>(6)</sup>
 
-Protokoll Nr. 6[^8] wird wie folgt geändert:
+Protokoll Nr. 6[^6] wird wie folgt geändert:
 
 - a) Die Artikel erhalten die im Anhang zu diesem Protokoll aufgeführten Überschriften, und
 - b) in Artikel 4 werden die Worte «nach Artikel 64» durch die Worte ... ersetzt.
 
 <sup>(7)</sup>
 
-Protokoll Nr. 7[^9] wird wie folgt geändert:
+Protokoll Nr. 7[^7] wird wie folgt geändert:
 
 - a) Die Artikel erhalten die im Anhang zu diesem Protokoll aufgeführten Überschriften;
 - b) in Artikel 6 Absatz 4) werden die Worte «des Artikels 63» durch die Worte ... ersetzt; es wird folgender neuer Absatz 6) angefügt:
 - ...
 - c) Artikel 7 Absatz 2) wird gestrichen.
 
-<sup>(8)</sup> Protokoll Nr. 9[^10] wird aufgehoben.
+<sup>(8)</sup> Protokoll Nr. 9[^8] wird aufgehoben.
 
 ###### Art. 3
 
-<sup>(1)</sup> Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konvention unterzeichnet haben, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken,
+<sup>(1)</sup>
+
+Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konvention unterzeichnet haben, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken:
 
 - a) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen oder
 - b) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen.
@@ -112,7 +114,7 @@ Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabsc
 
 <sup>(3)</sup> Beschwerden, die bis zum Tag des Inkrafttretens dieses Protokolls für zulässig erklärt worden sind, werden innerhalb eines Jahres von den Mitgliedern der Kommission weiter bearbeitet. Beschwerden, deren Prüfung von der Kommission innerhalb des genannten Zeitraums nicht abgeschlossen worden ist, werden dem Gerichtshof zugeleitet; dieser prüft sie nach Massgabe dieses Protokolls als zulässige Beschwerden.
 
-<sup>(4)</sup> Bei Beschwerden, zu denen die Kommission nach Inkrafttreten dieses Protokolls nach dem bisherigen Artikel 31 der Konvention einen Bericht angenommen hat, wird der Bericht den Parteien übermittelt, die nicht das Recht haben, ihn zu veröffentlichen. Die Rechtssache kann nach den vor Inkrafttreten dieses Protokolls geltenden Bestimmungen dem Gerichtshof vorgelegt werden. Der Ausschuss der Grossen Kammer bestimmt, ob einer der Kammern oder die Grosse Kammer die Sache entscheidet. Wird die Sache von einer Kammer entschieden, so ist ihre Entscheidung endgültig. Sachen, die nicht dem Gerichtshof vorgelegt werden, behandelt das Ministerkomitee nach dem bisherigen Artikel 32 der Konvention[^11].
+<sup>(4)</sup> Bei Beschwerden, zu denen die Kommission nach Inkrafttreten dieses Protokolls nach dem bisherigen Artikel 31 der Konvention einen Bericht angenommen hat, wird der Bericht den Parteien übermittelt, die nicht das Recht haben, ihn zu veröffentlichen. Die Rechtssache kann nach den vor Inkrafttreten dieses Protokolls geltenden Bestimmungen dem Gerichtshof vorgelegt werden. Der Ausschuss der Grossen Kammer bestimmt, ob einer der Kammern oder die Grosse Kammer die Sache entscheidet. Wird die Sache von einer Kammer entschieden, so ist ihre Entscheidung endgültig. Sachen, die nicht dem Gerichtshof vorgelegt werden, behandelt das Ministerkomitee nach dem bisherigen Artikel 32 der Konvention[^9].
 
 <sup>(5)</sup> Beim Gerichtshof anhängige Rechtssachen, die bis zum Tag des Inkrafttretens dieses Protokolls noch nicht entschieden sind, werden der Grossen Kammer des Gerichtshofs vorgelegt; diese prüft sie nach Massgabe dieses Protokolls.
 
@@ -120,11 +122,11 @@ Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabsc
 
 ###### Art. 6
 
-Hat ein Hoher Vertragschliessender Teil eine Erklärung abgegeben, mit der er nach den bisherigen Artikeln 25 oder 46 der Konvention[^12] die Zuständigkeit der Kommission oder die Gerichtsbarkeit des Gerichtshofs nur für Angelegenheiten anerkennt, die sich nach dieser Erklärung ergeben oder auf Sachverhalten beruhen, die nach dieser Erklärung eintreten, so bleibt diese Beschränkung für die Gerichtsbarkeit des Gerichtshofs nach diesem Protokoll gültig.
+Hat ein Hoher Vertragschliessender Teil eine Erklärung abgegeben, mit der er nach den bisherigen Artikeln 25 oder 46 der Konvention[^10] die Zuständigkeit der Kommission oder die Gerichtsbarkeit des Gerichtshofs nur für Angelegenheiten anerkennt, die sich nach dieser Erklärung ergeben oder auf Sachverhalten beruhen, die nach dieser Erklärung eintreten, so bleibt diese Beschränkung für die Gerichtsbarkeit des Gerichtshofs nach diesem Protokoll gültig.
 
 ###### Art. 7
 
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates:
 
 - a) jede Unterzeichnung;
 - b) jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
@@ -139,9 +141,7 @@ Geschehen zu Strassburg am 11. Mai 1994 in französischer und englischer Sprache
 
 Anhang
 
-# Artikelüberschriften, die in die Konvention zum Schutze <br>der Menschenrechte und Grundfreiheiten und die Protokolle[^13]<br>dazu einzufügen sind
-
-...
+# Artikelüberschriften, die in die Konvention zum Schutze der Menschenrechte und Grundfreiheiten und die Protokolle[^11]<br>dazu einzufügen sind
 
 Artikel 1 Verpflichtung zur Achtung der Menschenrechte
 
@@ -249,7 +249,7 @@ Artikel 9 Aufgaben des Verwahrers
 
 Protokoll Nr. 7
 
-Artikel 1 Verfahrensrechtliche Schutzvorschriften in Bezug auf die<br>Ausweisung ausländischer Personen
+Artikel 1 Verfahrensrechtliche Schutzvorschriften in Bezug auf die Auswei sung ausländischer Personen
 
 Artikel 2 Rechtsmittel in Strafsachen
 
@@ -269,7 +269,7 @@ Artikel 9 Inkrafttreten
 
 Artikel 10 Aufgaben der Verwahrers
 
-Geltungsbereich am 27. Mai 2016
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -296,7 +296,6 @@ Geltungsbereich am 27. Mai 2016
 | Litauen | 20. Juni | 1995 | 1. November | 1998 |
 | Luxemburg | 10. September | 1996 | 1. November | 1998 |
 | Malta | 11. Mai | 1995 | 1. November | 1998 |
-| Mazedonien | 10. April | 1997 | 1. November | 1998 |
 | Moldau | 12. September | 1997 | 1. November | 1998 |
 | Monaco | 30. November | 2005 | 30. November | 2005 |
 | Niederlande | 21. Januar | 1997 | 1. November | 1998 |
@@ -304,12 +303,12 @@ Geltungsbereich am 27. Mai 2016
 | Curaçao | 21. Januar | 1997 | 1. November | 1998 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 21. Januar | 1997 | 1. November | 1998 |
 | Sint Maarten | 21. Januar | 1997 | 1. November | 1998 |
+| Nordmazedonien | 10. April | 1997 | 1. November | 1998 |
 | Norwegen | 24. Juli | 1995 | 1. November | 1998 |
 | Österreich | 3. August | 1995 | 1. November | 1998 |
 | Polen | 20. Mai | 1997 | 1. November | 1998 |
 | Portugal | 14. Mai | 1997 | 1. November | 1998 |
 | Rumänien | 11. August | 1995 | 1. November | 1998 |
-| Russland | 5. Mai | 1998 | 1. November | 1998 |
 | San Marino | 5. Dezember | 1996 | 1. November | 1998 |
 | Schweden | 21. April | 1995 | 1. November | 1998 |
 | Schweiz | 13. Juli | 1995 | 1. November | 1998 |
@@ -327,18 +326,14 @@ Geltungsbereich am 27. Mai 2016
 | [tab]Jersey | 9. Dezember | 1994 | 1. November | 1998 |
 | Zypern | 28. Juni | 1995 | 1. November | 1998 |
 
-- [tab]
-
-[^1]: AS 1998 2993; BBl 1995 I 999
-[^2]: Übersetzung des französischen Originaltexts.
-[^3]: AS 1998 2992
-[^4]: SR 0.101
-[^5]: Die hiernach aufgeführten Änd. sind eingefügt in der genannte Konvention.
-[^6]: Von der Schweiz nicht ratifiziert.
-[^7]: Von der Schweiz nicht ratifiziert.
-[^8]: SR 0.101.06. Die hiernach aufgeführten Änd. sind eingefügt im genannten Prot.
-[^9]: SR 0.101.07. Die hiernach aufgeführten Änd. sind eingefügt im genannten Prot.
-[^10]: AS 1995 3950
-[^11]: AS 1974 2151
-[^12]: AS 1974 2151
-[^13]: Die Überschriften der neuen Art. 19 bis 51 der Konvention sind in diesem Prot. bereits enthalten.
+[^1]: AS 1998 2992
+[^2]: SR 0.101
+[^3]: Die hiernach aufgeführten Änd. sind eingefügt in der genannte Konvention.
+[^4]: Von der Schweiz nicht ratifiziert.
+[^5]: Von der Schweiz nicht ratifiziert.
+[^6]: SR 0.101.06. Die hiernach aufgeführten Änd. sind eingefügt im genannten Prot.
+[^7]: SR 0.101.07. Die hiernach aufgeführten Änd. sind eingefügt im genannten Prot.
+[^8]: AS 1995 3950
+[^9]: AS 1974 2151
+[^10]: AS 1974 2151
+[^11]: Die Überschriften der neuen Art. 19 bis 51 der Konvention sind in diesem Prot. bereits enthalten.

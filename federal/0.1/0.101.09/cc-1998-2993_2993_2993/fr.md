@@ -4,14 +4,14 @@ sr: "0.101.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993"
 title: "Protocole n<sup>o</sup> 11 du 11 mai 1994 à la convention de sauvegarde des Droits de l'Homme et des Libertés fondamentales portant restructuration du mécanisme de contrôle établie par la Convention"
 lang: "fr"
-version: "2016-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993/20160527/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2993_2993_2993-20160527-fr-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2993_2993_2993-20220316-fr-xml-9.xml"
 format: "akn"
 ---
 
-0.101.09 (Etat le 27 mai 2016)**[^1]ro**
-
 0.101.09
+
+<sup></sup>RO **1998** 2993; FF **1995** I 987
 
 Texte original
 
@@ -19,15 +19,15 @@ Protocole n<sup>o</sup> 11<br>à la Convention de sauvegarde des Droits de l’H
 
 Conclu à Strasbourg le 11 mai 1994
 
-Approuvé par l’Assemblée fédérale le 12 juin 1995[^2]
+Approuvé par l’Assemblée fédérale le 12 juin 1995[^1]
 
 Instrument de ratification déposé par la Suisse le 13 juillet 1995
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 1998
 
-(Etat le 27 mai 2016)
+(État le 16 mars 2022)
 
-Les Etats membres du Conseil de l’Europe, signataires du présent Protocole à la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales[^3], signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»),
+Les États membres du Conseil de l’Europe, signataires du présent Protocole à la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales[^2], signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»),
 
 considérant qu’il est nécessaire et urgent de restructurer le mécanisme de contrôle établi par la Convention afin de maintenir et de renforcer l’efficacité de la protection des droits de l’homme et des libertés fondamentales prévue par la Convention, en raison principalement de l’augmentation des requêtes et du nombre croissant des membres du Conseil de l’Europe,
 
@@ -37,21 +37,21 @@ vu la Résolution n<sup>o</sup> 1 adoptée lors de la Conférence ministérielle
 
 vu la Recommandation 1194 (1992), adoptée par l’Assemblée parlementaire du Conseil de l’Europe le 6 octobre 1992,
 
-vu la décision prise sur la réforme du mécanisme de contrôle de la Convention par les Chefs d’Etat et de Gouvernement des Etats membres du Conseil de l’Europe dans la Déclaration de Vienne du 9 octobre 1993,
+vu la décision prise sur la réforme du mécanisme de contrôle de la Convention par les Chefs d’État et de Gouvernement des États membres du Conseil de l’Europe dans la Déclaration de Vienne du 9 octobre 1993,
 
 sont convenus de ce qui suit:
 
 ###### Art. 1
 
-Le texte des titres II à IV de la Convention[^4] (art. 19 à 56) et le Protocole n<sup>o</sup> 2 attribuant à la Cour européenne des Droits de l’Homme la compétence de donner des avis consultatifs[^5] sont remplacés par le titre II suivant de la Convention (art. 19 à 51):
+Le texte des titres II à IV de la Convention[^3] (art. 19 à 56) et le Protocole n<sup>o</sup> 2 attribuant à la Cour européenne des Droits de l’Homme la compétence de donner des avis consultatifs[^4] sont remplacés par le titre II suivant de la Convention (art. 19 à 51):
 
 ## Titre II
 
-...
+…
 
 ## Art. 19 à 51
 
-...
+…
 
 ###### Art. 2
 
@@ -63,43 +63,45 @@ Le texte des titres II à IV de la Convention[^4] (art. 19 à 56) et le Protocol
 
 <sup>4.</sup>
 
-Le Protocole additionnel[^6] à la Convention est amendé comme suit:
+Le Protocole additionnel[^5] à la Convention est amendé comme suit:
 
-- a) les articles sont présentés avec les intitulés énumérés à l’annexe du présent Protocole; et
+- a) les articles sont présentés avec les intitulés énumérés à l’annexe du présent Protocole, et
 - b) à l’art. 4, dernière phrase, les mots «*de l’art. 63*» sont remplacés par les mots «*de l’art. 56*».
 
 <sup>5.</sup>
 
-Le Protocole n<sup>o</sup> 4[^7] est amendé comme suit:
+Le Protocole n<sup>o</sup> 4[^6] est amendé comme suit:
 
 - a) les articles sont présentés avec les intitulés énumérés à l’annexe du présent Protocole;
 - b) à l’art. 5, par. 3, les mots «*de l’art. 63*» sont remplacés par les mots «*de l’art. 56*»; un nouveau par. 5 s’ajoute et se lit comme suit:
-- «Tout Etat qui a fait une déclaration conformément au par. 1 ou 2 du présent article peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention, au titre des art. 1 à 4 du présent Protocole ou de certains d’entre eux.»; et
+- «Tout État qui a fait une déclaration conformément au par. 1 ou 2 du présent article peut, à tout moment par la suite, déclarer relativement à un ou plusieurs des territoires visés dans cette déclaration qu’il accepte la compétence de la Cour pour connaître des requêtes de personnes physiques, d’organisations non gouvernementales ou de groupes de particuliers, comme le prévoit l’art. 34 de la Convention, au titre des art. 1 à 4 du présent Protocole ou de certains d’entre eux.», et
 - c) le par. 2 de l’art. 6 est supprimé.
 
 <sup>6.</sup>
 
-Le Protocole n<sup>o</sup> 6[^8] est amendé comme suit:
+Le Protocole n<sup>o</sup> 6[^7] est amendé comme suit:
 
-- a) les articles sont présentés avec les intitulés énumérés à l’annexe du présent Protocole; et
+- a) les articles sont présentés avec les intitulés énumérés à l’annexe du présent Protocole, et
 - b) à l’art. 4, les mots «*en vertu de l’art. 64*» sont remplacés par les mots «*en vertu de l’art. 57*».
 
 <sup>7.</sup>
 
-Le Protocole n<sup>o</sup> 7[^9] est amendé comme suit:
+Le Protocole n<sup>o</sup> 7[^8] est amendé comme suit:
 
 - a) les articles sont présentés avec les intitulés énumérés à l’annexe du présent Protocole;
-- b) à l’art. 6, par. 4, les mots «*de l’art. 63*» sont remplacés par les mots «*de l’art. 56*»; un nouveau par. 6 s’ajoute et se lit comme suit:
-- ...
+- b) à l’art. 6, par. 4, les mots «*de l’art. 63*» sont remplacés par les mots «*de l’art.* *56*»; un nouveau par. 6 s’ajoute et se lit comme suit:
+- …
 - c) le par. 2 de l’art. 7 est supprimé.
 
-<sup>8.</sup> Le Protocole n<sup>o</sup> 9[^10] est abrogé.
+<sup>8.</sup> Le Protocole n<sup>o</sup> 9[^9] est abrogé.
 
 ###### Art. 3
 
-<sup>1.</sup> Le présent Protocole est ouvert à la signature des Etats membres du Conseil de l’Europe signataires de la Convention, qui peuvent exprimer leur consentement à être liés par
+<sup>1.</sup>
 
-- a) signature sans réserve de ratification, d’acceptation ou d’approbation; ou
+Le présent Protocole est ouvert à la signature des États membres du Conseil de l’Europe signataires de la Convention, qui peuvent exprimer leur consentement à être liés par:
+
+- a) signature sans réserve de ratification, d’acceptation ou d’approbation, ou
 - b) signature sous réserve de ratification, d’acceptation ou d’approbation, suivie de ratification, d’acceptation ou d’approbation.
 
 <sup>2.</sup> Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
@@ -116,7 +118,7 @@ Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’ex
 
 <sup>3.</sup> Les requêtes déclarées recevables à la date d’entrée en vigueur du présent Protocole continuent d’être traitées par les membres de la Commission dans l’année qui suit. Toutes les affaires dont l’examen n’est pas terminé durant cette période sont transmises à la Cour qui les examine, en tant que requêtes recevables, conformément aux dispositions du présent Protocole.
 
-<sup>4.</sup> Pour les requêtes pour lesquelles la Commission, après l’entrée en vigueur du présent Protocole, a adopté un rapport conformément à l’ancien art. 31 de la Convention, le rapport est transmis aux parties qui n’ont pas la faculté de le publier. Conformément aux dispositions applicables avant l’entrée en vigueur du présent Protocole, une affaire peut être déférée à la Cour. Le collège de la Grande Chambre détermine si l’une des Chambres ou la Grande Chambre doit se prononcer sur l’affaire. Si une Chambre se prononce sur l’affaire, sa décision est définitive. Les affaires non déférées à la Cour sont examinées par le Comité des Ministres agissant conformément aux dispositions de l’ancien art. 32 de la Convention[^11].
+<sup>4.</sup> Pour les requêtes pour lesquelles la Commission, après l’entrée en vigueur du présent Protocole, a adopté un rapport conformément à l’ancien art. 31 de la Convention, le rapport est transmis aux parties qui n’ont pas la faculté de le publier. Conformément aux dispositions applicables avant l’entrée en vigueur du présent Protocole, une affaire peut être déférée à la Cour. Le collège de la Grande Chambre détermine si l’une des Chambres ou la Grande Chambre doit se prononcer sur l’affaire. Si une Chambre se prononce sur l’affaire, sa décision est définitive. Les affaires non déférées à la Cour sont examinées par le Comité des Ministres agissant conformément aux dispositions de l’ancien art. 32 de la Convention[^10].
 
 <sup>5.</sup> Les affaires pendantes devant la Cour dont l’examen n’est pas encore achevé à la date d’entrée en vigueur du présent Protocole sont transmises à la Grande Chambre de la Cour, qui se prononce sur l’affaire conformément aux dispositions de ce Protocole.
 
@@ -124,102 +126,156 @@ Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’ex
 
 ###### Art. 6
 
-Dès lors qu’une Haute Partie contractante a reconnu la compétence de la Commission ou la juridiction de la Cour par la déclaration prévue à l’ancien art. 25 ou à l’ancien art. 46 de la Convention[^12], uniquement pour les affaires postérieures, ou fondées sur des faits postérieurs, à ladite déclaration, cette restriction continuera à s’appliquer à la juridiction de la Cour aux termes du présent Protocole.
+Dès lors qu’une Haute Partie contractante a reconnu la compétence de la Commission ou la juridiction de la Cour par la déclaration prévue à l’ancien art. 25 ou à l’ancien art. 46 de la Convention[^11], uniquement pour les affaires postérieures, ou fondées sur des faits postérieurs, à ladite déclaration, cette restriction continuera à s’appliquer à la juridiction de la Cour aux termes du présent Protocole.
 
 ###### Art. 7
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil:
 
 - a) toute signature;
 - b) le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
-- c) la date d’entrée en vigueur du présent Protocole ou de certaines de ses dispositions conformément à l’art. 4; et
+- c) la date d’entrée en vigueur du présent Protocole ou de certaines de ses dispositions conformément à l’art. 4, et
 - d) tout autre acte, notification ou communication ayant trait au présent Protocole.
 
 *En foi de quoi*, les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 
-Fait à Strasbourg, le 11 mai 1994, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
+Fait à Strasbourg, le 11 mai 1994, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe.
 
 (Suivent les signatures)
 
 Annexe
 
-# Intitulés des articles à insérer dans le texte de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales et de ses Protocoles[^13]
+# Intitulés des articles à insérer dans le texte de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales et de ses Protocoles[^12]
 
-- Art. 1 Obligation de respecter les droits de l’homme
-- Art. 2 Droit à la vie
-- Art. 3 Interdiction de la torture
-- Art. 4 Interdiction de l’esclavage et du travail forcé
-- Art. 5 Droit à la liberté et à la sûreté
-- Art. 6 Droit à un procès équitable
-- Art. 7 Pas de peine sans loi
-- Art. 8 Droit au respect de la vie privée et familiale
-- Art. 9 Liberté de pensée, de conscience et de religion
-- Art. 10 Liberté d’expression
-- Art. 11 Liberté de réunion et d’association
-- Art. 12 Droit au mariage
-- Art. 13 Droit à un recours effectif
-- Art. 14 Interdiction de discrimination
-- Art. 15 Dérogation en cas d’état d’urgence
-- Art. 16 Restrictions à l’activité politique des étrangers
-- Art. 17 Interdiction de l’abus de droit
-- Art. 18 Limitation de l’usage des restrictions aux droits
-- [...]
-- Art. 52 Enquêtes du Secrétaire Général
-- Art. 53 Sauvegarde des droits de l’homme reconnus
-- Art. 54 Pouvoirs du Comité des Ministres
-- Art. 55 Renonciation à d’autres modes de règlement des différends
-- Art. 56 Application territoriale
-- Art. 57 Réserves
-- Art. 58 Dénonciation
-- Art. 59 Signature et ratification
+Art. 1 Obligation de respecter les droits de l’homme
+
+Art. 2 Droit à la vie
+
+Art. 3 Interdiction de la torture
+
+Art. 4 Interdiction de l’esclavage et du travail forcé
+
+Art. 5 Droit à la liberté et à la sûreté
+
+Art. 6 Droit à un procès équitable
+
+Art. 7 Pas de peine sans loi
+
+Art. 8 Droit au respect de la vie privée et familiale
+
+Art. 9 Liberté de pensée, de conscience et de religion
+
+Art. 10 Liberté d’expression
+
+Art. 11 Liberté de réunion et d’association
+
+Art. 12 Droit au mariage
+
+Art. 13 Droit à un recours effectif
+
+Art. 14 Interdiction de discrimination
+
+Art. 15 Dérogation en cas d’état d’urgence
+
+Art. 16 Restrictions à l’activité politique des étrangers
+
+Art. 17 Interdiction de l’abus de droit
+
+Art. 18 Limitation de l’usage des restrictions aux droits
+
+[…]
+
+Art. 52 Enquêtes du Secrétaire Général
+
+Art. 53 Sauvegarde des droits de l’homme reconnus
+
+Art. 54 Pouvoirs du Comité des Ministres
+
+Art. 55 Renonciation à d’autres modes de règlement des différends
+
+Art. 56 Application territoriale
+
+Art. 57 Réserves
+
+Art. 58 Dénonciation
+
+Art. 59 Signature et ratification
 
 Protocole additionnel
 
-- Art. 1 Protection de la propriété
-- Art. 2 Droit à l’instruction
-- Art. 3 Droit à des élections libres
-- Art. 4 Application territoriale
-- Art. 5 Relations avec la Convention
-- Art. 6 Signature et ratification
+Art. 1 Protection de la propriété
+
+Art. 2 Droit à l’instruction
+
+Art. 3 Droit à des élections libres
+
+Art. 4 Application territoriale
+
+Art. 5 Relations avec la Convention
+
+Art. 6 Signature et ratification
 
 Protocole n<sup>o</sup> 4
 
-- Art. 1 Interdiction de l’emprisonnement pour dette
-- Art. 2 Liberté de circulation
-- Art. 3 Interdiction de l’expulsion des nationaux
-- Art. 4 Interdiction des expulsions collectives d’étrangers
-- Art. 5 Application territoriale
-- Art. 6 Relations avec la Convention
-- Art. 7 Signature et ratification
+Art. 1 Interdiction de l’emprisonnement pour dette
+
+Art. 2 Liberté de circulation
+
+Art. 3 Interdiction de l’expulsion des nationaux
+
+Art. 4 Interdiction des expulsions collectives d’étrangers
+
+Art. 5 Application territoriale
+
+Art. 6 Relations avec la Convention
+
+Art. 7 Signature et ratification
 
 Protocole n<sup>o</sup> 6
 
-- Art. 1 Abolition de la peine de mort
-- Art. 2 Peine de mort en temps de guerre
-- Art. 3 Interdiction de dérogations
-- Art. 4 Interdiction de réserves
-- Art. 5 Application territoriale
-- Art. 6 Relations avec la Convention
-- Art. 7 Signature et ratification
-- Art. 8 Entrée en vigueur
-- Art. 9 Fonctions du dépositaire
+Art. 1 Abolition de la peine de mort
+
+Art. 2 Peine de mort en temps de guerre
+
+Art. 3 Interdiction de dérogations
+
+Art. 4 Interdiction de réserves
+
+Art. 5 Application territoriale
+
+Art. 6 Relations avec la Convention
+
+Art. 7 Signature et ratification
+
+Art. 8 Entrée en vigueur
+
+Art. 9 Fonctions du dépositaire
 
 Protocole n<sup>o</sup> 7
 
-- Art. 1 Garanties procédurales en cas d’expulsion d’étrangers
-- Art. 2 Droit à un double degré de juridiction en matière pénale
-- Art. 3 Droit d’indemnisation en cas d’erreur judiciaire
-- Art. 4 Droit à ne pas être jugé ou puni deux fois
-- Art. 5 Egalité entre époux
-- Art. 6 Application territoriale
-- Art. 7 Relations avec la Convention
-- Art. 8 Signature et ratification
-- Art. 9 Entrée en vigueur
-- Art. 10 Fonctions du dépositaire
+Art. 1 Garanties procédurales en cas d’expulsion d’étrangers
 
-Champ d’application le 27 mai 2016
+Art. 2 Droit à un double degré de juridiction en matière pénale
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+Art. 3 Droit d’indemnisation en cas d’erreur judiciaire
+
+Art. 4 Droit à ne pas être jugé ou puni deux fois
+
+Art. 5 Égalité entre époux
+
+Art. 6 Application territoriale
+
+Art. 7 Relations avec la Convention
+
+Art. 8 Signature et ratification
+
+Art. 9 Entrée en vigueur
+
+Art. 10 Fonctions du dépositaire
+
+Champ d’application le 16 mars 2022
+
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 2 octobre | 1996 | 1<sup>er</sup> novembre | 1998 |
 | Allemagne | 2 octobre | 1995 | 1<sup>er</sup> novembre | 1998 |
@@ -247,25 +303,24 @@ Champ d’application le 27 mai 2016
 | Liechtenstein | 14 novembre | 1995 | 1<sup>er</sup> novembre | 1998 |
 | Lituanie | 20 juin | 1995 | 1<sup>er</sup> novembre | 1998 |
 | Luxembourg | 10 septembre | 1996 | 1<sup>er</sup> novembre | 1998 |
-| Macédoine | 10 avril | 1997 | 1<sup>er</sup> novembre | 1998 |
+| Macédoine du Nord | 10 avril | 1997 | 1<sup>er</sup> novembre | 1998 |
 | Malte | 11 mai | 1995 | 1<sup>er</sup> novembre | 1998 |
 | Moldova | 12 septembre | 1997 | 1<sup>er</sup> novembre | 1998 |
 | Monaco | 30 novembre | 2005 | 30 novembre | 2005 |
 | Norvège | 24 juillet | 1995 | 1<sup>er</sup> novembre | 1998 |
 | Pays-Bas | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
-| Aruba | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
-| Curaçao | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
-| Sint Maarten | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| [tab] Aruba | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| [tab] Curaçao | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| [tab] Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
+| [tab] Sint Maarten | 21 janvier | 1997 | 1<sup>er</sup> novembre | 1998 |
 | Pologne | 20 mai | 1997 | 1<sup>er</sup> novembre | 1998 |
 | Portugal | 14 mai | 1997 | 1<sup>er</sup> novembre | 1998 |
 | République tchèque | 28 avril | 1995 | 1<sup>er</sup> novembre | 1998 |
 | Roumanie | 11 août | 1995 | 1<sup>er</sup> novembre | 1998 |
 | Royaume-Uni | 9 décembre | 1994 | 1<sup>er</sup> novembre | 1998 |
 | [tab] Guernesey | 9 décembre | 1994 | 1<sup>er</sup> novembre | 1998 |
-| [tab] Ile de Man | 9 décembre | 1994 | 1<sup>er</sup> novembre | 1998 |
+| [tab] Île de Man | 9 décembre | 1994 | 1<sup>er</sup> novembre | 1998 |
 | [tab] Jersey | 9 décembre | 1994 | 1<sup>er</sup> novembre | 1998 |
-| Russie | 5 mai | 1998 | 1<sup>er</sup> novembre | 1998 |
 | Saint-Marin | 5 décembre | 1996 | 1<sup>er</sup> novembre | 1998 |
 | Serbie | 3 mars | 2004 | 3 mars | 2004 |
 | Slovaquie | 28 septembre | 1994 | 1<sup>er</sup> novembre | 1998 |
@@ -275,16 +330,15 @@ Champ d’application le 27 mai 2016
 | Turquie | 11 juillet | 1997 | 1<sup>er</sup> novembre | 1998 |
 | Ukraine | 11 septembre | 1997 | 1<sup>er</sup> novembre | 1998 |
 
-[^1]: RO 1998 2993; FF 1995 I 987
-[^2]: RO 1998 2992
-[^3]: RS 0.101
-[^4]: Les mod. mentionnées ci-dessous sont insérées dans ladite Conv.
-[^5]: [RO 1974 2175]
+[^1]: RO 1998 2992
+[^2]: RS 0.101
+[^3]: Les mod. mentionnées ci-dessous sont insérées dans ladite Conv.
+[^4]: [RO 1974 2175]
+[^5]: La Suisse n’a pas adhéré à ce Prot.
 [^6]: La Suisse n’a pas adhéré à ce Prot.
-[^7]: La Suisse n’a pas adhéré à ce Prot.
-[^8]: RS 0.101.06. Les mod. mentionnées ci-dessous sont insérées dans ladite Conv.
-[^9]: RS 0.101.07. Les mod. mentionnées ci-dessous sont insérées dans ledit Prot.
-[^10]: [RO 1995 3950]
+[^7]: RS 0.101.06. Les mod. mentionnées ci-dessous sont insérées dans ladite Conv.
+[^8]: RS 0.101.07. Les mod. mentionnées ci-dessous sont insérées dans ledit Prot.
+[^9]: [RO 1995 3950]
+[^10]: RO 1974 2151
 [^11]: RO 1974 2151
-[^12]: RO 1974 2151
-[^13]: Les intitulés des nouveaux art. 19 à 51 de la Conv. figurent déjà dans le présent Prot.
+[^12]: Les intitulés des nouveaux art. 19 à 51 de la Conv. figurent déjà dans le présent Prot.
