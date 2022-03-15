@@ -4,32 +4,32 @@ sr: "0.192.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/779_805_797"
 title: "Accord général du 2 septembre 1949 sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2012-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20120810/fr/xml/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20120810-fr-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20220316-fr-xml-2.xml"
 format: "akn"
 ---
 
-**Nicht löschen bitte "****[^1]****" !!**
-
 0.192.110.3
+
+RO **1966** 805; FF **1965** I 445
 
 Texte original
 
 Accord général<br>sur les privilèges et immunités du Conseil de l’Europe
 
-Conclu à Paris le 2 septembre 1949<br>Approuvé par l’Assemblée fédérale le 20 septembre 1965[^2]<br>Instrument d’adhésion déposé par la Suisse le 29 novembre 1965<br>Entré en vigueur pour la Suisse le 29 novembre 1965
+Conclu à Paris le 2 septembre 1949<br>Approuvé par l’Assemblée fédérale le 20 septembre 1965[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 novembre 1965<br>Entré en vigueur pour la Suisse le 29 novembre 1965
 
-(Etat le 10 août 2012)
+(Etat le 16 mars 2022)
 
-Les Gouvernements du Royaume de Belgique, du Royaume de Danemark, de la République Française, du Royaume de Grèce, de la République Irlandaise, de la République Italienne, du Grand‑Duché de Luxembourg, du Royaume des Pays‑Bas, du Royaume de Norvège, du Royaume de Suède, de la République Turque et du Royaume Uni de Grande‑Bretagne et d’Irlande du Nord;
+Les Gouvernements du Royaume de Belgique, du Royaume de Danemark, de la République Française, du Royaume de Grèce, de la République Irlandaise, de la République Italienne, du Grand‑Duché de Luxembourg, du Royaume des Pays‑Bas, du Royaume de Norvège, du Royaume de Suède, de la République Turque et du Royaume Uni de Grande‑Bretagne et d’Irlande du Nord,
 
-Considérant qu’aux termes de l’art. 40, par. a du Statut du Conseil de l’Europe[^3] le Conseil de l’Europe, les représentants des Membres et le Secrétariat jouissent sur les territoires des Membres des immunités et privilèges nécessaires à l’exercice de leurs fonctions;
+considérant qu’aux termes de l’art. 40, par. a du Statut du Conseil de l’Europe[^2] le Conseil de l’Europe, les représentants des Membres et le Secrétariat jouissent sur les territoires des Membres des immunités et privilèges nécessaires à l’exercice de leurs fonctions,
 
-Considérant qu’aux termes du par. b de l’article précité, les Membres du Conseil se sont engagés à conclure un Accord en vue de donner plein effet aux dispositions dudit paragraphe;
+considérant qu’aux termes du par. b de l’article précité, les Membres du Conseil se sont engagés à conclure un Accord en vue de donner plein effet aux dispositions dudit paragraphe,
 
-Considérant que le Comité des Ministres a décidé de recommander aux gouvernements des Membres l’adoption des dispositions ci‑dessous;
+considérant que le Comité des Ministres a décidé de recommander aux gouvernements des Membres l’adoption des dispositions ci‑dessous,
 
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 # Titre I Personnalité – capacité
 
@@ -104,7 +104,7 @@ Les privilèges et immunités sont accordés aux représentants des Membres, non
 
 ###### Art. 12
 
-a. Les dispositions des art. 9, 10 et 11 ci‑dessus ne sont pas opposables aux autorités de l’Etat dont la personne est ressortissante ou dont elle est ou a été le représentant;
+a. Les dispositions des art. 9, 10 et 11 ci‑dessus ne sont pas opposables aux autorités de l’État dont la personne est ressortissante ou dont elle est ou a été le représentant;
 
 b. Au sens des art. 9, 10, Il et 12a ci‑dessus 1 le terme «représentant» est considéré comme comprenant tous les représentants, délégués adjoints, conseillers, experts techniques et secrétaires de délégation.
 
@@ -128,7 +128,7 @@ Les représentants à l’Assemblée Consultative et leurs suppléants ne peuven
 Pendant la durée des sessions de l’Assemblée Consultative, les représentants à l’Assemblée et leurs suppléants, qu’ils soient parlementaires ou non, bénéficient:
 
 - a. Sur leur territoire national, des immunités reconnues aux membres du Parlement de leurs pays;
-- b. Sur le territoire de tout autre Etat membre, de l’exemption de toutes mesures de détention et de toute poursuite judiciaire.
+- b. Sur le territoire de tout autre État membre, de l’exemption de toutes mesures de détention et de toute poursuite judiciaire.
 
 L’immunité les couvre également lorsqu’ils se rendent au lieu de réunion de l’Assemblée Consultative ou en reviennent. Elle ne peut être invoquée dans le cas de flagrant délit et ne peut non plus mettre obstacle au droit de l’Assemblée de lever l’immunité d’un représentant ou d’un suppléant.
 
@@ -155,7 +155,7 @@ Les agents du Conseil de l’Europe:
 
 ###### Art. 19
 
-Les privilèges, immunités et facilités sont accordés aux agents dans l’intérêt du Conseil et non à leur avantage personnel. Le Secrétaire Général peut et doit lever l’immunité accordée à un agent dans tous les cas où, à son avis, cette immunité empêcherait l’exercice normal d’une action de justice et pourrait être levée sans que cette mesure portât préjudice aux intérêts du Conseil. A l’égard du Secrétaire Général et du Secrétaire Général adjoint, le Comité des Ministres a qualité pour prononcer la levée des immunités.
+Les privilèges, immunités et facilités sont accordés aux agents dans l’intérêt du Conseil et non à leur avantage personnel. Le Secrétaire Général peut et doit lever l’immunité accordée à un agent dans tous les cas où, à son avis, cette immunité empêcherait l’exercice normal d’une action de justice et pourrait être levée sans que cette mesure portât préjudice aux intérêts du Conseil. À l’égard du Secrétaire Général et du Secrétaire Général adjoint, le Comité des Ministres a qualité pour prononcer la levée des immunités.
 
 # Titre VII Accords complémentaires
 
@@ -183,9 +183,9 @@ Fait à Paris, le 2 septembre 1949, en français et en anglais, les deux textes 
 
 (Suivent les signatures)
 
-Champ d’application le 10 août 2012
+Champ d’application le 16 mars 2022
 
-| Etats parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 4 juin | 1998 A | 4 juin | 1998 |
 | Allemagne | 10 septembre | 1954 A | 11 juillet | 1956 |
@@ -203,8 +203,8 @@ Champ d’application le 10 août 2012
 | Estonie | 11 janvier | 1995 A | 11 janvier | 1995 |
 | Finlande | 16 novembre | 1989 A | 16 novembre | 1989 |
 | France | 10 mars | 1978 | 10 mars | 1978 |
-| Grèce | 17 novembre | 1953 | 17 novembre | 1953 |
 | Géorgie | 25 mai | 2000 A | 25 mai | 2000 |
+| Grèce | 17 novembre | 1953 | 17 novembre | 1953 |
 | Hongrie | 6 novembre | 1990 A | 6 novembre | 1990 |
 | Irlande | 21 septembre | 1967 | 21 septembre | 1967 |
 | Islande | 11 mars | 1955 A | 11 juillet | 1956 |
@@ -213,7 +213,7 @@ Champ d’application le 10 août 2012
 | Liechtenstein | 16 mai | 1979 A | 16 mai | 1979 |
 | Lituanie | 22 juillet | 1998 A | 22 juillet | 1998 |
 | Luxembourg | 10 septembre | 1952 | 10 septembre | 1952 |
-| Macédoine | 10 avril | 1997 A | 10 avril | 1997 |
+| Macédoine du Nord | 10 avril | 1997 A | 10 avril | 1997 |
 | Malte | 22 janvier | 1969 A | 22 janvier | 1969 |
 | Moldova | 2 octobre | 1997 A | 2 octobre | 1997 |
 | Monaco | 30 novembre | 2005 A | 30 novembre | 2005 |
@@ -225,7 +225,6 @@ Champ d’application le 10 août 2012
 | République tchèque | 28 avril | 1995 A | 28 avril | 1995 |
 | Roumanie | 4 octobre | 1994 A | 4 octobre | 1994 |
 | Royaume-Uni | 25 septembre | 1950 | 10 septembre | 1952 |
-| Russie | 28 février | 1996 A | 28 février | 1996 |
 | Saint-Marin | 22 mars | 1989 A | 22 mars | 1989 |
 | Serbie | 26 avril | 2005 A | 26 avril | 2005 |
 | Slovaquie | 5 décembre | 1996 A | 5 décembre | 1996 |
@@ -235,6 +234,5 @@ Champ d’application le 10 août 2012
 | Turquie | 7 janvier | 1960 | 7 janvier | 1960 |
 | Ukraine | 6 novembre | 1996 A | 6 novembre | 1996 |
 
-[^1]: RO 1966 805; FF 1965 I 445
-[^2]: RO 1966 803
-[^3]: RS 0.192.030
+[^1]: RO 1966 803
+[^2]: RS 0.192.030
