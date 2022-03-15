@@ -4,8 +4,8 @@ sr: "0.192.110.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/789_814_805"
 title: "Secondo protocollo addizionale del 15 dicembre 1956 all'accordo generale su i privilegi e le immunità del Consiglio d'Europa"
 lang: "it"
-version: "2004-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/789_814_805/20040317/it/xml/fedlex-data-admin-ch-eli-cc-1966-789_814_805-20040317-it-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/789_814_805/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1966-789_814_805-20220316-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 29 novembre 1975
 
 Entrato in vigore per la Svizzera il 29 novembre 1965
 
-(Stato 20 luglio 2004)
+(Stato 16 marzo 2022)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 
@@ -89,7 +89,7 @@ Fatto a Parigi, il 15 dicembre 1956, nelle lingue francese e inglese, i cui test
 
 (Seguono le firme)
 
-Campo di applicazione del protocollo il 17 marzo 2004
+Campo di applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -117,7 +117,6 @@ Campo di applicazione del protocollo il 17 marzo 2004
 | Portogallo | 6 luglio | 1982 | 6 luglio | 1982 |
 | Regno Unito | 8 luglio | 1958 | 8 luglio | 1958 |
 | Romania | 4 ottobre | 1994 F | 4 ottobre | 1994 |
-| Russia | 28 febbraio | 1996 F | 28 febbraio | 1996 |
 | San Marino | 22 marzo | 1989 | 22 marzo | 1989 |
 | Slovacchia | 15 luglio | 1997 | 15 luglio | 1997 |
 | Slovenia | 8 novembre | 1994 | 8 novembre | 1994 |
@@ -126,13 +125,7 @@ Campo di applicazione del protocollo il 17 marzo 2004
 | Svizzera | 29 novembre | 1965 | 29 novembre | 1965 |
 | Turchia | 7 gennaio | 1960 | 7 gennaio | 1960 |
 | Ungheria | 12 gennaio | 1996 | 12 gennaio | 1996 |
-| * Dichiarazione, vedi qui appresso. |  |  |  |  |
-
-# Dichiarazione
-
-Paesi Bassi
-
-«Firmando il Secondo Protocollo Addizionale all’Accordo Generale su i Privilegi e le Immunità del Consiglio d’Europa, aperto alla firma in Parigi il 15 dicembre 1956, dichiaro, a nome del Governo dei Paesi Bassi, che la mia firma à valida soltanto per le parti del Regno cui è o sarà applicata la Convenzione per la salvaguardia dei Diritti dell’Uomo e delle Libertà fondamentali, firmata a Roma il 4 novembre 1950, col Protocollo aggiuntivo firmato a Parigi il 20 marzo 1952».
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1966 795
 [^2]: RS 0.101

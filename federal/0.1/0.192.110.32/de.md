@@ -4,14 +4,14 @@ sr: "0.192.110.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/789_814_805"
 title: "Zweites Zusatzprotokoll vom 15. Dezember 1956 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2004-03-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/789_814_805/20040317/de/xml/fedlex-data-admin-ch-eli-cc-1966-789_814_805-20040317-de-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/789_814_805/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1966-789_814_805-20220316-de-xml-3.xml"
 format: "akn"
 ---
 
-0.192.110.32 (Stand am 20. Juli 2004)Nicht löschen bitte "[^1] " !!
-
 0.192.110.32
+
+<sup></sup>AS **1966** 789; BBl **1965** I 437
 
 Übersetzung
 
@@ -19,15 +19,15 @@ Zweites Zusatzprotokoll<br>zum Allgemeinen Abkommen<br>über die Vorrechte und I
 
 Bestimmungen für die Mitglieder der Europäischen Kommission<br>für Menschenrechte
 
-Abgeschlossen in Paris am 15. Dezember 1956<br>Von der Bundesversammlung genehmigt am 20. September 1965[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 29. November 1965<br>In Kraft getreten für die Schweiz am 29. November 1965
+Abgeschlossen in Paris am 15. Dezember 1956<br>Von der Bundesversammlung genehmigt am 20. September 1965[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 29. November 1965<br>In Kraft getreten für die Schweiz am 29. November 1965
 
-(Stand am 20. Juli 2004)
+(Stand am 16. März 2022)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarates,
 
-in der Erwägung, dass gemäss Artikel 59 der am 4. November 1950[^3] in Rom unterzeichneten Konvention zum Schutze der Menschenrechte und Grundfreiheiten die Mitglieder der Europäischen Kommission für Menschenrechte (nachstehend als «Kommission» bezeichnet) bei der Wahrnehmung ihrer Aufgaben die in Artikel 40 der Satzung des Europarates[^4] und in den auf Grund dieses Artikels abgeschlossenen Abkommen vorgesehenen Vorrechte und Immunitäten geniessen;
+in der Erwägung, dass gemäss Artikel 59 der am 4. November 1950[^2] in Rom unterzeichneten Konvention zum Schutze der Menschenrechte und Grundfreiheiten die Mitglieder der Europäischen Kommission für Menschenrechte (nachstehend als «Kommission» bezeichnet) bei der Wahrnehmung ihrer Aufgaben die in Artikel 40 der Satzung des Europarates[^3] und in den auf Grund dieses Artikels abgeschlossenen Abkommen vorgesehenen Vorrechte und Immunitäten geniessen;
 
-in der Erwägung, dass es erforderlich ist, diese Vorrechte und Immunitäten in einem Zusatzprotokoll zu dem am 2. September 1949[^5] in Paris unterzeichneten Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates zu bestimmen und näher zu umschreiben,
+in der Erwägung, dass es erforderlich ist, diese Vorrechte und Immunitäten in einem Zusatzprotokoll zu dem am 2. September 1949[^4] in Paris unterzeichneten Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates zu bestimmen und näher zu umschreiben,
 
 sind wie folgt übereingekommen:
 
@@ -83,7 +83,7 @@ Geschehen zu Paris am 15. Dezember 1956 in französischer und englischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Zweiten Zusatzprotokolls am 17. März 2004
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -108,7 +108,6 @@ Geltungsbereich des Zweiten Zusatzprotokolls am 17. März 2004
 | Polen | 22. April | 1993 | 22. April | 1993 |
 | Portugal | 6. Juli | 1982 | 6. Juli | 1982 |
 | Rumänien | 4. Oktober | 1994 U | 4. Oktober | 1994 |
-| Russland | 28. Februar | 1996 U | 28. Februar | 1996 |
 | San Marino | 22. März | 1989 | 22. März | 1989 |
 | Schweden | 15. Dezember | 1956 U | 15. Dezember | 1956 |
 | Schweiz | 29. November | 1965 | 29. November | 1965 |
@@ -120,10 +119,9 @@ Geltungsbereich des Zweiten Zusatzprotokolls am 17. März 2004
 | Ungarn | 12. Januar | 1996 | 12. Januar | 1996 |
 | Vereinigtes Königreich | 8. Juli | 1958 | 8. Juli | 1958 |
 | Zypern | 30. November | 1967 | 30. November | 1967 |
-| * Erklärung siehe hiernach.Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. |  |  |  |  |
+| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.. |  |  |  |  |
 
-[^1]: AS 1966 789; BBl 1965 I 437
-[^2]: AS 1966 777
-[^3]: SR 0.101
-[^4]: SR 0.192.030
-[^5]: SR 0.192.110.3
+[^1]: AS 1966 777
+[^2]: SR 0.101
+[^3]: SR 0.192.030
+[^4]: SR 0.192.110.3
