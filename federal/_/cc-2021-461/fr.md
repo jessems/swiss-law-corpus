@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/461"
 title: "Protocole n° 15 du 24 juin 2013 portant amendement à la Convention de sauvegarde des droits de l’homme et des libertés fondamentales"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/461/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-2021-461-20210801-fr-xml-3.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/461/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-2021-461-20220316-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Protocole n<sup>o</sup> 15 <br>portant amendement à la Convention de sauvegarde
 
 Conclu le 24 juin 2013 <br>Approuvée par l’Assemblée fédérale le 18 mars 2016[^1] <br>Instrument de ratification déposé par la Suisse le 8 juillet 2016 <br>Entré en vigueur pour la Suisse le 1<sup>er</sup> août 2021
 
-(État le 1<sup>er</sup> août 2021)
+(État le 16 mars 2022)
 
 *Préambule*
 
@@ -100,7 +100,7 @@ Fait à Strasbourg, le 24 juin 2013, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-Champ d’application le 22 juillet 2021
+Champ d’application le 16 mars 2022
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -144,7 +144,6 @@ Champ d’application le 22 juillet 2021
 | Portugal | 16 janvier | 2017 | 1<sup>er</sup> août | 2021 |
 | Roumanie | 28 mai | 2015 | 1<sup>er</sup> août | 2021 |
 | Royaume-Uni | 10 avril | 2015 | 1<sup>er</sup> août | 2021 |
-| Russie | 25 septembre | 2017 | 1<sup>er</sup> août | 2021 |
 | République tchèque | 18 mars | 2015 | 1<sup>er</sup> août | 2021 |
 | Saint-Marin | 6 novembre | 2013 | 1<sup>er</sup> août | 2021 |
 | Serbie | 29 mai | 2015 | 1<sup>er</sup> août | 2021 |
