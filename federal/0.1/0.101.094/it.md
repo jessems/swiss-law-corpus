@@ -4,8 +4,8 @@ sr: "0.101.094"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/377"
 title: "Protocollo n. 14 del 13 maggio 2004 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali, il quale emenda il sistema di controllo della Convenzione"
 lang: "it"
-version: "2012-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/377/20120223/it/xml/fedlex-data-admin-ch-eli-cc-2009-377-20120223-it-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/377/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2009-377-20220316-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -27,11 +27,11 @@ Applicato parzialmente e provvisoriamente dal 1° giugno 2009
 
 In vigore per la Svizzera dal 1° giugno 2010[^2]
 
-(Stato 23 febbraio 2012)
+(Stato 16 marzo 2022)
 
-*Preambolo*
+Preambolo
 
-Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, firmata a Roma il 4 novembre 1950*[^3]* (qui di seguito denominata «la Convenzione»),
+*Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondame**n**tali, firmata a Roma il 4 novembre 1950*[^3]*(qui di seguito denominata «la Convenzi**o**ne»),*
 
 viste la Risoluzione n. 1 e la Dichiarazione adottate in occasione della Conferenza ministeriale europea sui diritti dell’uomo, tenutasi a Roma il 3 e 4 novembre 2000,
 
@@ -275,7 +275,7 @@ Fatto a Strasburgo, il 13 maggio 2004, in lingua francese e inglese, entrambi i 
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2012
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -304,7 +304,7 @@ Campo d’applicazione il 23 febbraio 2012
 | Liechtenstein | 7 settembre | 2005 | 1° giugno | 2010 |
 | Lituania | 1° luglio | 2005 | 1° giugno | 2010 |
 | Lussemburgo | 21 marzo | 2006 | 1° giugno | 2010 |
-| Macedonia del Norte | 15 giugno | 2005 | 1° giugno | 2010 |
+| Macedonia del Nord | 15 giugno | 2005 | 1° giugno | 2010 |
 | Malta | 4 ottobre | 2004 | 1° giugno | 2010 |
 | Moldova* | 22 agosto | 2005 | 1° giugno | 2010 |
 | Monaco | 10 marzo | 2006 | 1° giugno | 2010 |
@@ -313,13 +313,12 @@ Campo d’applicazione il 23 febbraio 2012
 | Paesi Bassi <sup>a</sup> | 2 febbraio | 2006 | 1° giugno | 2010 |
 | Aruba | 2 febbraio | 2006 | 1° giugno | 2010 |
 | Curaçao | 2 febbraio | 2006 | 1° giugno | 2010 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 2 febbraio | 2006 | 1° giugno | 2010 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 2 febbraio | 2006 | 1° giugno | 2010 |
 | Sint Maarten | 2 febbraio | 2006 | 1° giugno | 2010 |
 | Polonia* | 12 ottobre | 2006 | 1° giugno | 2010 |
 | Portogallo | 19 maggio | 2006 | 1° giugno | 2010 |
 | Romania | 16 maggio | 2005 | 1° giugno | 2010 |
 | Regno Unito* | 28 gennaio | 2005 | 1° giugno | 2010 |
-| Russia* | 18 febbraio | 2010 | 1° giugno | 2010 |
 | San Marino | 2 febbraio | 2006 | 1° giugno | 2010 |
 | Serbia | 6 settembre | 2005 | 1° giugno | 2010 |
 | Slovacchia | 16 maggio | 2005 | 1° giugno | 2010 |
