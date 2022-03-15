@@ -4,22 +4,24 @@ sr: "0.101.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993"
 title: "Protocollo n. 11 dell' 11 maggio 1994 alla Convenzione europea per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali, che ristruttura il meccanismo di controllo istituito dalla Convenzione"
 lang: "it"
-version: "2016-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993/20160527/it/xml/fedlex-data-admin-ch-eli-cc-1998-2993_2993_2993-20160527-it-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2993_2993_2993/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1998-2993_2993_2993-20220316-it-xml-9.xml"
 format: "akn"
 ---
 
 0.101.09
 
-[^1]ru Traduzione*[^2]*
+RU **1998** 2993; FF **1995** I 835
+
+Traduzione
 
 Protocollo n. 11 <br>alla Convenzione europea per la salvaguardia dei diritti <br>dell’uomo e delle libertà fondamentali, che ristruttura il <br>meccanismo di controllo istituito dalla Convenzione
 
-Concluso a Strasburgo l’11 maggio 1994 <br>Approvato dall’Assemblea federale il 12 giugno 1995[^3] <br>Ratificato dalla Svizzera con strumento depositato il 13 luglio 1995 <br>Entrato in vigore per la Svizzera il 1° novembre 1998
+Concluso a Strasburgo l’11 maggio 1994 <br>Approvato dall’Assemblea federale il 12 giugno 1995[^1] <br>Ratificato dalla Svizzera con strumento depositato il 13 luglio 1995 <br>Entrato in vigore per la Svizzera il 1° novembre 1998
 
-(Stato 27 maggio 2016)
+(Stato 16 marzo 2022)
 
-Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, firmata a Roma il 4 novembre 1950[^4] (dappresso denominata «la Convenzione»),
+Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo alla Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, firmata a Roma il 4 novembre 1950[^2] (dappresso denominata «la Convenzione»),
 
 in considerazione della necessità impellente di ristrutturare il meccanismo di controllo istituito dalla Convenzione al fine di conservare e migliorare l’efficacia della salvaguardia dei diritti dell’uomo e delle libertà fondamentali previsti dalla Convenzione, in primo luogo a seguito dell’aumento dei ricorsi e del numero crescente dei membri del Consiglio d’Europa;
 
@@ -35,13 +37,13 @@ hanno convenuto quanto segue:
 
 ###### Art. 1
 
-Il testo dei titoli da II a IV della Convenzione[^5] (art. da 19 a 56) ed il Protocollo n. 2 che conferisce alla Corte europea dei diritti dell’uomo la competenza di dare pareri consultivi vengono sostituiti dal seguente titolo II della Convenzione (art. da 19 a 51):
+Il testo dei titoli da II a IV della Convenzione[^3] (art. da 19 a 56) ed il Protocollo n. 2 che conferisce alla Corte europea dei diritti dell’uomo la competenza di dare pareri consultivi vengono sostituiti dal seguente titolo II della Convenzione (art. da 19 a 51):
 
 ## Titolo II:
 
 ...
 
-Art. 19 a 51
+## Art. 19 a 51
 
 ...
 
@@ -55,14 +57,14 @@ Art. 19 a 51
 
 <sup>4.</sup>
 
-Il Protocollo addizionale[^6] alla Convenzione è emendato nel seguente modo:
+Il Protocollo addizionale[^4] alla Convenzione è emendato nel seguente modo:
 
 - a) gli articoli vengono presentati con le rubriche elencate nell’allegato al presente Protocollo; e
 - b) all’articolo 4, ultima frase, le parole «dell’art. 63» sono sostituite con le parole «dell’art. 56».
 
 <sup>5.</sup>
 
-Il Protocollo n. 4[^7] è emendato nel seguente modo:
+Il Protocollo n. 4[^5] è emendato nel seguente modo:
 
 - a) gli articoli sono presentati con le rubriche elencate nell’allegato al presente Protocollo;
 - b) all’articolo 5 paragrafo 3, le parole «dell’art. 64» sono sostituite dalle parole «dell’art. 56»; un nuovo paragrafo 5 viene aggiunto e si legge come segue:
@@ -71,21 +73,21 @@ Il Protocollo n. 4[^7] è emendato nel seguente modo:
 
 <sup>6.</sup>
 
-Il Protocollo n. 6[^8] è emendato nel seguente modo:
+Il Protocollo n. 6[^6] è emendato nel seguente modo:
 
 - a) gli articoli vengono presentati con le rubriche elencate nell’allegato al presente Protocollo; e
 - b) all’articolo 4, le parole «in virtù dell’art. 64» sono sostituite dalle ...
 
 <sup>7.</sup>
 
-Il Protocollo n. 7[^9] è emendato nel seguente modo:
+Il Protocollo n. 7[^7] è emendato nel seguente modo:
 
 - a) gli articoli vengono presentati con le rubriche elencate nell’allegato al presente Protocollo;
 - b) all’articolo 6 paragrafo 4, le parole «dell’art. 63» sono sostituite dalle parole ...; un nuovo paragrafo 6 viene aggiunto e si legge come segue:
 - ...
 - c) il paragrafo 2 dell’articolo 7 viene soppresso.
 
-<sup>8.</sup> Il Protocollo n. 9[^10] è abrogato.
+<sup>8.</sup> Il Protocollo n. 9[^8] è abrogato.
 
 ###### Art. 3
 
@@ -110,7 +112,7 @@ Il Protocollo entra in vigore il primo giorno del mese successivo allo scadere d
 
 <sup>3.</sup> I ricorsi dichiarati ricevibili alla data di entrata in vigore del presente Protocollo continuano ad essere esaminati dai membri della Commissione nell’arco dell’anno successivo. Tutti i ricorsi il cui esame non è stato terminato nel periodo soprammenzionato vengono trasmessi alla Corte che provvederà ad esaminarli, quali ricorsi ricevibili conformemente alle disposizioni del presente Protocollo.
 
-<sup>4.</sup> Per i ricorsi per i quali la Commissione, successivamente all’entrata in vigore del presente Protocollo, ha adottato un rapporto conformemente al vecchio articolo 31 della Convenzione, il rapporto viene trasmesso alle Parti, che non hanno la facoltà di pubblicarlo. Conformemente alle disposizioni applicabili prima dell’entrata in vigore del presente Protocollo, una causa può essere rimessa alla Corte. Il collegio della sezione allargata stabilisce se una delle sezioni o la sezione allargata deve pronunciarsi sulla causa. Se una sezione si pronuncia sulla causa, la sua decisione è definitiva. Le cause che non sono rimesse alla Corte vengono esaminate dal Comitato dei Ministri che agisce conformemente alle disposizioni del vecchio articolo 32 della Convenzione[^11].
+<sup>4.</sup> Per i ricorsi per i quali la Commissione, successivamente all’entrata in vigore del presente Protocollo, ha adottato un rapporto conformemente al vecchio articolo 31 della Convenzione, il rapporto viene trasmesso alle Parti, che non hanno la facoltà di pubblicarlo. Conformemente alle disposizioni applicabili prima dell’entrata in vigore del presente Protocollo, una causa può essere rimessa alla Corte. Il collegio della sezione allargata stabilisce se una delle sezioni o la sezione allargata deve pronunciarsi sulla causa. Se una sezione si pronuncia sulla causa, la sua decisione è definitiva. Le cause che non sono rimesse alla Corte vengono esaminate dal Comitato dei Ministri che agisce conformemente alle disposizioni del vecchio articolo 32 della Convenzione[^9].
 
 <sup>5.</sup> Le cause pendenti davanti alla Corte non ancora decise alla data di entrata in vigore del presente Protocollo vengono trasmesse alla sezione allargata della Corte che le esamina conformemente alle disposizioni del presente Protocollo.
 
@@ -118,7 +120,7 @@ Il Protocollo entra in vigore il primo giorno del mese successivo allo scadere d
 
 ###### Art. 6
 
-Nel caso in cui un’Alta Parte contraente abbia riconosciuto la competenza della Commissione o la giurisdizione della Corte mediante la dichiarazione prevista dai vecchi articoli 25 o 46 della Convenzione[^12] limitatamente alle questioni sorte successivamente o basate su fatti che si sono verificati dopo una tale dichiarazione, tale restrizione rimane valida per la giurisdizione della Corte ai sensi del presente Protocollo.
+Nel caso in cui un’Alta Parte contraente abbia riconosciuto la competenza della Commissione o la giurisdizione della Corte mediante la dichiarazione prevista dai vecchi articoli 25 o 46 della Convenzione[^10] limitatamente alle questioni sorte successivamente o basate su fatti che si sono verificati dopo una tale dichiarazione, tale restrizione rimane valida per la giurisdizione della Corte ai sensi del presente Protocollo.
 
 ###### Art. 7
 
@@ -137,81 +139,135 @@ Fatto a Strasburgo, l’11 maggio 1994, in inglese e francese, i due testi facen
 
 Allegato
 
-# Rubriche degli articoli da inserire nel testo della Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali e dei suoi protocolli<sup>[^13]</sup>
+# Rubriche degli articoli da inserire nel testo della Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali e dei suoi protocolli<sup>[^11]</sup>
 
-- Articolo 1 Obbligo di rispettare i diritti dell’uomo
-- Articolo 2 Diritto alla vita
-- Articolo 3 Divieto di tortura
-- Articolo 4 Divieto di schiavitù e lavori forzati
-- Articolo 5 Diritto alla libertà e alla sicurezza
-- Articolo 6 Diritto ad un processo equo
-- Articolo 7 Nessuna pena senza legge
-- Articolo 8 Diritto al rispetto della vita privata e familiare
-- Articolo 9 Libertà di pensiero, di coscienza e di religione
-- Articolo 10 Libertà di espressione
-- Articolo 11 Libertà di riunione ed associazione
-- Articolo 12 Diritto al matrimonio
-- Articolo 13 Diritto ad un ricorso effettivo
-- Articolo 14 Divieto di discriminazione
-- Articolo 15 Deroga in caso di emergenze
-- Articolo 16 Restrizione all’attività politica degli stranieri
-- Articolo 17 Divieto dell’abuso di diritto
-- Articolo 18 Limitazioni dell’uso di restrizioni ai diritti
-- [tab] [...]
-- Articolo 52 Richieste del Segretario generale
-- Articolo 53 Salvaguardia dei diritti dell’uomo riconosciuti
-- Articolo 54 Poteri del Comitato dei Ministri
-- Articolo 55 Rinuncia ad altri mezzi di risoluzione delle controversie
-- Articolo 56 Applicazione territoriale
-- Articolo 57 Riserve
-- Articolo 58 Denuncia
-- Articolo 59 Firma e ratifica
+Articolo 1 Obbligo di rispettare i diritti dell’uomo
 
-*Protocollo addizionale*
+Articolo 2 Diritto alla vita
 
-- Articolo 1 Tutela della proprietà
-- Articolo 2 Diritto all’educazione
-- Articolo 3 Diritto a libere elezioni
-- Articolo 4 Applicazione territoriale
-- Articolo 5 Rapporti con la Convenzione
-- Articolo 6 Firma e ratifica
+Articolo 3 Divieto di tortura
 
-*Protocollo n. 4*
+Articolo 4 Divieto di schiavitù e lavori forzati
 
-- Articolo 1 Divieto di pena detentiva per inadempimento di obbligazioni<br> contrattuali
-- Articolo 2 Libertà di circolazione
-- Articolo 3 Divieto di espulsione di cittadini
-- Articolo 4 Divieto di espulsione collettiva di stranieri
-- Articolo 5 Applicazione territoriale
-- Articolo 6 Rapporti con la Convenzione
-- Articolo 7 Firma e ratifica
+Articolo 5 Diritto alla libertà e alla sicurezza
 
-*Protocollo n. 6*
+Articolo 6 Diritto ad un processo equo
 
-- Articolo 1 Abolizione della pena di morte
-- Articolo 2 Pena di morte in tempo di guerra
-- Articolo 3 Divieto di deroghe
-- Articolo 4 Divieto di riserve
-- Articolo 5 Applicazione territoriale
-- Articolo 6 Rapporti con la Convenzione
-- Articolo 7 Firma e ratifica
-- Articolo 8 Entrata in vigore
-- Articolo 9 Funzioni del depositario
+Articolo 7 Nessuna pena senza legge
 
-*Protocollo n. 7*
+Articolo 8 Diritto al rispetto della vita privata e familiare
 
-- Articolo 1 Garanzie processuali in ordine all’espulsione di stranieri
-- Articolo 2 Diritto di ricorso in materia penale
-- Articolo 3 Indennizzo per detenzione iniqua
-- Articolo 4 *Ne bis in idem*
-- Articolo 5 Eguaglianza tra coniugi
-- Articolo 6 Applicazione territoriale
-- Articolo 7 Rapporti con la Convenzione
-- Articolo 8 Firma e ratifica
-- Articolo 9 Entrata in vigore
-- Articolo 10 Funzioni del depositario
+Articolo 9 Libertà di pensiero, di coscienza e di religione
 
-Campo d’applicazione il 27 maggio 2016
+Articolo 10 Libertà di espressione
+
+Articolo 11 Libertà di riunione ed associazione
+
+Articolo 12 Diritto al matrimonio
+
+Articolo 13 Diritto ad un ricorso effettivo
+
+Articolo 14 Divieto di discriminazione
+
+Articolo 15 Deroga in caso di emergenze
+
+Articolo 16 Restrizione all’attività politica degli stranieri
+
+Articolo 17 Divieto dell’abuso di diritto
+
+Articolo 18 Limitazioni dell’uso di restrizioni ai diritti
+
+[...]
+
+Articolo 52 Richieste del Segretario generale
+
+Articolo 53 Salvaguardia dei diritti dell’uomo riconosciuti
+
+Articolo 54 Poteri del Comitato dei Ministri
+
+Articolo 55 Rinuncia ad altri mezzi di risoluzione delle controversie
+
+Articolo 56 Applicazione territoriale
+
+Articolo 57 Riserve
+
+Articolo 58 Denuncia
+
+Articolo 59 Firma e ratifica
+
+Protocollo addizionale
+
+Articolo 1 Tutela della proprietà
+
+Articolo 2 Diritto all’educazione
+
+Articolo 3 Diritto a libere elezioni
+
+Articolo 4 Applicazione territoriale
+
+Articolo 5 Rapporti con la Convenzione
+
+Articolo 6 Firma e ratifica
+
+Protocollo n. 4
+
+Articolo 1 Divieto di pena detentiva per inadempimento di obbligazioni con trattuali
+
+Articolo 2 Libertà di circolazione
+
+Articolo 3 Divieto di espulsione di cittadini
+
+Articolo 4 Divieto di espulsione collettiva di stranieri
+
+Articolo 5 Applicazione territoriale
+
+Articolo 6 Rapporti con la Convenzione
+
+Articolo 7 Firma e ratifica
+
+Protocollo n. 6
+
+Articolo 1 Abolizione della pena di morte
+
+Articolo 2 Pena di morte in tempo di guerra
+
+Articolo 3 Divieto di deroghe
+
+Articolo 4 Divieto di riserve
+
+Articolo 5 Applicazione territoriale
+
+Articolo 6 Rapporti con la Convenzione
+
+Articolo 7 Firma e ratifica
+
+Articolo 8 Entrata in vigore
+
+Articolo 9 Funzioni del depositario
+
+Protocollo n. 7
+
+Articolo 1 Garanzie processuali in ordine all’espulsione di stranieri
+
+Articolo 2 Diritto di ricorso in materia penale
+
+Articolo 3 Indennizzo per detenzione iniqua
+
+Articolo 4 *Ne bis in idem*
+
+Articolo 5 Eguaglianza tra coniugi
+
+Articolo 6 Applicazione territoriale
+
+Articolo 7 Rapporti con la Convenzione
+
+Articolo 8 Firma e ratifica
+
+Articolo 9 Entrata in vigore
+
+Articolo 10 Funzioni del depositario
+
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -239,7 +295,7 @@ Campo d’applicazione il 27 maggio 2016
 | Liechtenstein | 14 novembre | 1995 | 1° novembre | 1998 |
 | Lituania | 20 giugno | 1995 | 1° novembre | 1998 |
 | Lussemburgo | 10 settembre | 1996 | 1° novembre | 1998 |
-| Macedonia | 10 aprile | 1997 | 1° novembre | 1998 |
+| Macedonia del Nord | 10 aprile | 1997 | 1° novembre | 1998 |
 | Malta | 11 maggio | 1995 | 1° novembre | 1998 |
 | Moldova | 12 settembre | 1997 | 1° novembre | 1998 |
 | Monaco | 30 novembre | 2005 | 30 novembre | 2005 |
@@ -257,7 +313,6 @@ Campo d’applicazione il 27 maggio 2016
 | Jersey | 9 dicembre | 1994 | 1° novembre | 1998 |
 | Repubblica Ceca | 28 aprile | 1995 | 1° novembre | 1998 |
 | Romania | 11 agosto | 1995 | 1° novembre | 1998 |
-| Russia | 5 maggio | 1998 | 1° novembre | 1998 |
 | San Marino | 5 dicembre | 1996 | 1° novembre | 1998 |
 | Serbia | 3 marzo | 2004 | 3 marzo | 2004 |
 | Slovacchia | 28 settembre | 1994 | 1° novembre | 1998 |
@@ -269,18 +324,14 @@ Campo d’applicazione il 27 maggio 2016
 | Ucraina | 11 settembre | 1997 | 1° novembre | 1998 |
 | Ungheria | 26 aprile | 1995 | 1° novembre | 1998 |
 
-- [tab]
-
-[^1]: RU 1998 2993; FF 1995 I 835
-[^2]: Dal testo originale francese.
-[^3]: RU 1998 2992
-[^4]: RS 0.101
-[^5]: Le mod. qui appresso sono inserite nella Conv. menzionata.
-[^6]: Prot. non ratificato dalla Svizzera.
-[^7]: Prot. non ratificato dalla Svizzera.
-[^8]: RS 0.101.06. Le mod. qui appresso sono inserite nel Prot. menzionato.
-[^9]: RS 0.101.07. Le mod. qui appresso sono inserite nel Prot. menzionato.
-[^10]: [RU 1995 3950]
-[^11]: RU 1974 2151
-[^12]: RU 1974 2151
-[^13]: Le rubriche dei nuovi art. da 19 a 51 della Conv. figurano già nel presente Prot.
+[^1]: RU 1998 2992
+[^2]: RS 0.101
+[^3]: Le mod. qui appresso sono inserite nella Conv. menzionata.
+[^4]: Prot. non ratificato dalla Svizzera.
+[^5]: Prot. non ratificato dalla Svizzera.
+[^6]: RS 0.101.06. Le mod. qui appresso sono inserite nel Prot. menzionato.
+[^7]: RS 0.101.07. Le mod. qui appresso sono inserite nel Prot. menzionato.
+[^8]: [RU 1995 3950]
+[^9]: RU 1974 2151
+[^10]: RU 1974 2151
+[^11]: Le rubriche dei nuovi art. da 19 a 51 della Conv. figurano già nel presente Prot.
