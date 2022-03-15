@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/804"
 title: "Ordinanza dell’USAV del 3 dicembre 2021 che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2022-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220226/it/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220226-it-xml-1.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/804/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2021-804-20220316-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare lʼulteriore diffusione dell’influenza aviaria
 
-del 3 dicembre 2021 (Stato 26 febbraio 2022) (Stato 26 febbraio 2022)
+del 3 dicembre 2021 (Stato 16 marzo 2022) (Stato 16 marzo 2022)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -115,6 +115,8 @@ L’ordinanza dell’USAV del 26 novembre 2021[^6] che istituisce misure destina
 
 <sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 15 marzo 2022.[^7]
 
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 marzo 2022.[^8]
+
 Allegato 1
 
 (art. 2)
@@ -188,3 +190,4 @@ Cantone di Ginevra: oltre alle zone di cui al numero 1, il restante territorio c
 [^5]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2020/1720, GU L 386 del 18.11.20, pag. 6.
 [^6]: [RU 2021 777]
 [^7]: Introdotto dal n. I dell’O dell’USAV del 27 gen. 2022, in vigore dal 29 gen. 2022 (RU 2022 47).
+[^8]: Introdotto dal n. I dell’O dell’USAV del 15 mar. 2022, in vigore dal 16 mar. 2022 (RU 2022 170).
