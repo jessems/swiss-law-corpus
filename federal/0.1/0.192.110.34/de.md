@@ -4,8 +4,8 @@ sr: "0.192.110.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/792_817_807"
 title: "Viertes Zusatzprotokoll vom 16. Dezember 1961 zum Allgemeinen Abkommen über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2004-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/792_817_807/20040316/de/xml/fedlex-data-admin-ch-eli-cc-1966-792_817_807-20040316-de-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/792_817_807/20220316/de/xml/fedlex-data-admin-ch-eli-cc-1966-792_817_807-20220316-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Bestimmungen betreffend den Europäischen Gerichtshof<br>für Menschenrechte
 
 Abgeschlossen in Paris am 16. Dezember 1961<br>Von der Bundesversammlung genehmigt am 20. September 1965[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 29. November 1965<br>In Kraft getreten für die Schweiz am 29. November 1965
 
-(Stand am 16. März 2004)
+(Stand am 16. März 2022)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarates,
 
@@ -103,7 +103,7 @@ Geschehen zu Paris am 16. Dezember 1961 in französischer und englischer Sprache
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich des Vierten Zusatzprotokolls am 16. März 2004
+Geltungsbereich am 16. März 2022
 
 | Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -128,7 +128,6 @@ Geltungsbereich des Vierten Zusatzprotokolls am 16. März 2004
 | Polen | 22. April | 1993 | 22. April | 1993 |
 | Portugal | 6. Juli | 1982 | 6. Juli | 1982 |
 | Rumänien | 4. Oktober | 1994 U | 4. Oktober | 1994 |
-| Russland | 28. Februar | 1996 U | 28. Februar | 1996 |
 | San Marino | 22. März | 1989 | 22. März | 1989 |
 | Schweden | 18. September | 1962 | 18. September | 1962 |
 | Schweiz | 29. November | 1965 | 29. November | 1965 |

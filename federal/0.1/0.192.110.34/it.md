@@ -4,8 +4,8 @@ sr: "0.192.110.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/792_817_807"
 title: "Quarto Protocollo addizionale del 16 dicembre 1961 dell'Accordo Generale su i Privilegi e le Immunità del Consiglio d'Europa"
 lang: "it"
-version: "2004-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/792_817_807/20040316/it/xml/fedlex-data-admin-ch-eli-cc-1966-792_817_807-20040316-it-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/792_817_807/20220316/it/xml/fedlex-data-admin-ch-eli-cc-1966-792_817_807-20220316-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 29 novembre 1965
 
 Entrato in vigore per la Svizzera il 29 novembre 1965
 
-(Stato 16 marzo 2004)
+(Stato 16 marzo 2022)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 
@@ -111,7 +111,7 @@ Fatto a Parigi, il 16 dicembre 1961, nelle lingue francese e inglese, i cui test
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 marzo 2004
+Campo d’applicazione il 16 marzo 2022
 
 | Stati partecipanti | Ratifica Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -142,7 +142,6 @@ Campo d’applicazione il 16 marzo 2004
 | Jersey |  |  | 19 novembre | 1971 |
 | Repubblica Ceca | 30 maggio | 1995 | 30 maggio | 1995 |
 | Romania | 4 ottobre | 1994 F | 4 ottobre | 1994 |
-| Russia | 28 febbraio | 1996 F | 28 febbraio | 1996 |
 | San Marino | 22 marzo | 1989 | 22 marzo | 1989 |
 | Slovacchia | 15 luglio | 1997 | 15 luglio | 1997 |
 | Slovenia | 8 novembre | 1994 | 8 novembre | 1994 |

@@ -4,38 +4,42 @@ sr: "0.192.110.34"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/792_817_807"
 title: "Quatrième protocole additionnel du 16 décembre 1961 à l'accord général sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2004-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/792_817_807/20040316/fr/xml/fedlex-data-admin-ch-eli-cc-1966-792_817_807-20040316-fr-xml-2.xml"
+version: "2022-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/792_817_807/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-1966-792_817_807-20220316-fr-xml-2.xml"
 format: "akn"
 ---
 
-(Etat le 22 juin 2004)
-
-0.192.110.34Nicht löschen bitte "[^1] " !!
-
 0.192.110.34
+
+RO **1966** 817; FF **1965** I 445
 
 Texte original
 
-Quatrième<br>protocole additionnel à l’accord général sur les privilèges<br>et immunités du Conseil de l’Europe
+Quatrième protocole additionnel<br>à l’accord général sur les privilèges et immunités <br>du Conseil de l’Europe
 
 Dispositions relatives à la Cour européenne des Droits de l’Homme
 
-Conclu à Paris le 16 décembre 1961<br>Approuvé par l’Assemblée fédérale le 20 septembre 1965[^2]<br>Instrument de ratification déposé par la Suisse le 29 novembre 1965<br>Entré en vigueur pour la Suisse le 29 novembre 1965
+Conclu à Paris le 16 décembre 1961
 
-(Etat le 22 juin 2004)
+Approuvé par l’Assemblée fédérale le 20 septembre 1965[^1]
+
+Instrument de ratification déposé par la Suisse le 29 novembre 1965
+
+Entré en vigueur pour la Suisse le 29 novembre 1965
+
+(État le 16 mars 2022)
 
 Les Gouvernements signataires, Membres du Conseil de l’Europe,
 
-Considérant qu’aux termes de l’art. 59 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, signée à Rome le 4 novembre 1950[^3] (ci‑après dénommée «la Convention»), les membres de la Cour européenne des Droits de l’Homme (ci‑après dénommée «la Cour») jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe[^4] et dans les Accords conclus en vertu de cet article;
+considérant qu’aux termes de l’art. 59 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, signée à Rome le 4 novembre 1950[^2] (ci‑après dénommée «la Convention»), les membres de la Cour européenne des Droits de l’Homme (ci‑après dénommée «la Cour») jouissent, pendant l’exercice de leurs fonctions, des privilèges et immunités prévus à l’art. 40 du Statut du Conseil de l’Europe[^3] et dans les Accords conclus en vertu de cet article,
 
-Considérant qu’il importe de définir et préciser lesdits privilèges et immunités au moyen d’un Protocole additionnel à l’Accord Général sur les Privilèges et Immunités du Conseil de l’Europe, signé à Paris le 2 septembre 1949[^5],
+considérant qu’il importe de définir et préciser lesdits privilèges et immunités au moyen d’un Protocole additionnel à l’Accord Général sur les Privilèges et Immunités du Conseil de l’Europe, signé à Paris le 2 septembre 1949[^4],
 
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 ###### Art. 1
 
-Aux fins d’application du présent Protocole, le terme «juges» désigne indifféremment les juges élus conformément à l’art. 39 de la Convention et tout juge ad hoc désigné par un Etat intéressé en vertu de l’art. 43 de la Convention.
+Aux fins d’application du présent Protocole, le terme «juges» désigne indifféremment les juges élus conformément à l’art. 39 de la Convention et tout juge ad hoc désigné par un État intéressé en vertu de l’art. 43 de la Convention.
 
 ###### Art. 2
 
@@ -75,7 +79,7 @@ Les privilèges et immunités sont accordés aux juges non pour leur bénéfice 
 
 ###### Art. 8
 
-<sup>1.</sup> Tout Etat peut, au moment de la signature sans réserve de ratification, de la ratification ou à tout autre moment par la suite, déclarer, par notification adressée au Secrétaire Général du Conseil de l’Europe, que le présent Protocole s’appliquera à tous les territoires ou à l’un quelconque des territoires dont il assure les relations internationales et où, conformément à l’art. 63 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, cette Convention s’applique.
+<sup>1.</sup> Tout État peut, au moment de la signature sans réserve de ratification, de la ratification ou à tout autre moment par la suite, déclarer, par notification adressée au Secrétaire Général du Conseil de l’Europe, que le présent Protocole s’appliquera à tous les territoires ou à l’un quelconque des territoires dont il assure les relations internationales et où, conformément à l’art. 63 de la Convention de sauvegarde des Droits de l’Homme et des Libertés fondamentales, cette Convention s’applique.
 
 <sup>2.</sup> Le Protocole s’appliquera au territoire ou aux territoires désignés dans la notification à partir du trentième jour qui suivra la date à laquelle le Secrétaire Général du Conseil de l’Europe aura reçu cette notification.
 
@@ -107,9 +111,9 @@ Fait à Paris, le 16 décembre 1961, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-# Champ d’application du protocole additionnel le 16 mars 2004
+Champ d’application le 16 mars 2022
 
-| Etats parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 4 juin | 1998 Si | 4 juin | 1998 |
 | Allemagne | 10 décembre | 1963 | 10 décembre | 1963 |
@@ -134,13 +138,12 @@ Fait à Paris, le 16 décembre 1961, en français et en anglais, les deux textes
 | Pays-Bas | 16 décembre | 1961 Si | 16 décembre | 1961 |
 | Pologne | 22 avril | 1993 | 22 avril | 1993 |
 | Portugal | 6 juillet | 1982 | 6 juillet | 1982 |
+| République tchèque | 30 mai | 1995 | 30 mai | 1995 |
 | Roumanie | 4 octobre | 1994 Si | 4 octobre | 1994 |
 | Royaume-Uni | 24 février | 1971 | 24 février | 1971 |
-| [tab]Guernesey |  |  | 19 novembre | 1971 |
-| [tab]Ile de Man |  |  | 19 novembre | 1971 |
-| [tab]Jersey |  |  | 19 novembre | 1971 |
-| Russie | 28 février | 1996 Si | 28 février | 1996 |
-| République tchèque | 30 mai | 1995 | 30 mai | 1995 |
+| [tab] Guernesey |  |  | 19 novembre | 1971 |
+| [tab] Île de Man |  |  | 19 novembre | 1971 |
+| [tab] Jersey |  |  | 19 novembre | 1971 |
 | Saint-Marin | 22 mars | 1989 | 22 mars | 1989 |
 | Slovaquie | 15 juillet | 1997 | 15 juillet | 1997 |
 | Slovénie | 8 novembre | 1994 | 8 novembre | 1994 |
@@ -148,8 +151,7 @@ Fait à Paris, le 16 décembre 1961, en français et en anglais, les deux textes
 | Suisse | 29 novembre | 1965 | 29 novembre | 1965 |
 | Turquie | 1<sup>er</sup> juin | 1962 Si | 1<sup>er</sup> mars | 1965 |
 
-[^1]: RO 1966 817; FF 1965 I 445
-[^2]: RO 1966 803
-[^3]: RS 0.101
-[^4]: RS 0.192.030
-[^5]: RS 0.192.110.3
+[^1]: RO 1966 803
+[^2]: RS 0.101
+[^3]: RS 0.192.030
+[^4]: RS 0.192.110.3
