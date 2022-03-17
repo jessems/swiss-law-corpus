@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.11"
 title: "Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214933/fr"
+version: "2022-03-18"
+source: "https://www.lexfind.ch/tolv/220455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5814"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 732.1.11
 Règlement sur l'assurance immobilière, la prévention et les
 secours en matière de feu et d'éléments naturels (RECAB)
-du 18.06.2018 (version entrée en vigueur le 01.02.2022)
+du 18.06.2018 (version entrée en vigueur le 18.03.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 21 de la loi du 9 septembre 2016 sur l'assurance immobilière, la
@@ -94,7 +94,6 @@ L'Etablissement peut percevoir pour ses prestations des émoluments et frais
 conformément aux dispositions du code de procédure et de juridiction administrative.
 2
 Le tarif des émoluments et frais est fixé par le conseil d'administration.
-
 2
 
 Assurance immobilière, prévention et secours en matière de feu – R
@@ -174,7 +173,7 @@ Art. 19
 Contributions directes
 1
 Hormis les mesures spécifiques prévues dans les sections 3 et 4 ci-après
-consacrés à la prévention et aux secours, l'Etablissement organise:
+consacrées à la prévention et aux secours, l'Etablissement organise:
 a) un centre de compétence et de conseils dans le domaine de la sécurité
 des bâtiments liée au feu et aux éléments naturels;
 b) des formations dans ces domaines;
@@ -1961,9 +1960,7 @@ e) l'arrêté du 10 décembre 1996 concernant le tarif de ramonage (RSF
 Assurance immobilière, prévention et secours en matière de feu – R
 
 f)
-
 g)
-
 h)
 i)
 
@@ -2015,6 +2012,7 @@ Elément touché
 21.06.2021
 21.06.2021
 18.03.2022
+18.03.2022
 
 Acte
 Art. 15 al. 1
@@ -2038,6 +2036,7 @@ Art. 122 al. 3, a)
 Art. 122 al. 3, b)
 Art. 153a
 Art. 1 al. 1
+Art. 19 al. 1
 
 Type de
 modification
@@ -2063,6 +2062,7 @@ modifié
 modifié
 introduit
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -2088,6 +2088,7 @@ vigueur
 01.07.2021
 01.07.2021
 01.02.2022
+18.03.2022
 
 Source (ROF depuis 2002)
 
@@ -2098,8 +2099,7 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
+18.03.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2137,6 +2137,7 @@ Source (ROF depuis 2002)
 2021_073
 2021_073
 2022_032
+2022_032
 
 Tableau des modifications – Par article
 Elément touché
@@ -2145,6 +2146,7 @@ Art. 1 al. 1
 Art. 15 al. 1
 Section 2.2
 Art. 17 al. 1
+Art. 19 al. 1
 Art. 40 al. 1
 Art. 40 al. 2
 Art. 41 al. 1, b)
@@ -2157,8 +2159,6 @@ Art. 46 al. 2, c)
 Art. 46 al. 2a
 Art. 46 al. 2b
 Art. 46 al. 3
-Art. 116 al. 1
-Art. 122 al. 2
 
 Type de
 modification
@@ -2169,6 +2169,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2178,8 +2179,6 @@ modifié
 abrogé
 introduit
 introduit
-modifié
-modifié
 modifié
 
 Adoption
@@ -2188,8 +2187,7 @@ Adoption
 21.06.2021
 21.06.2021
 21.06.2021
-21.06.2021
-21.06.2021
+18.03.2022
 21.06.2021
 21.06.2021
 21.06.2021
@@ -2210,8 +2208,7 @@ Adoption
 2021_073
 2021_073
 2021_073
-2021_073
-2021_073
+2022_032
 2021_073
 2021_073
 2021_073
@@ -2229,6 +2226,8 @@ Adoption
 
 Assurance immobilière, prévention et secours en matière de feu – R
 Elément touché
+Art. 116 al. 1
+Art. 122 al. 2
 Art. 122 al. 3, a)
 Art. 122 al. 3, b)
 Art. 153a
@@ -2237,9 +2236,13 @@ Type de
 modification
 modifié
 modifié
+modifié
+modifié
 introduit
 
 Adoption
+21.06.2021
+21.06.2021
 21.06.2021
 21.06.2021
 21.06.2021
@@ -2251,8 +2254,12 @@ vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2021
+01.07.2021
 
 Source (ROF depuis 2002)
+2021_073
+2021_073
 2021_073
 2021_073
 2021_073

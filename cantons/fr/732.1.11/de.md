@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.11"
 title: "Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214933/de"
+version: "2022-03-18"
+source: "https://www.lexfind.ch/tolv/220455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5814"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement über die Gebäudeversicherung, die Prävention
 und die Hilfeleistungen bei Brand und Elementarschäden
 (KGVR)
-vom 18.06.2018 (Fassung in Kraft getreten am 01.02.2022)
+vom 18.06.2018 (Fassung in Kraft getreten am 18.03.2022)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 21 des Gesetzes vom 9. September 2016 über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden (das Gesetz);
@@ -687,7 +687,6 @@ Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 b)
 c)
 d)
-
 e)
 
 732.1.11
@@ -826,7 +825,6 @@ oder er kann einer ärztlichen Untersuchung unterzogen werden.
 2
 Die Atemschutzgeräteträgerinnen und -träger werden vorgängig ärztlich untersucht. Diese Untersuchungen werden periodisch wiederholt und können
 Leistungstests umfassen.
-
 17
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
@@ -1964,11 +1962,8 @@ e) der Beschluss vom 10. Dezember 1996 über den Kaminfegertarif (SGF
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 
 f)
-
 g)
-
 h)
-
 i)
 
 732.1.11
@@ -2016,6 +2011,7 @@ Beschluss
 21.06.2021
 21.06.2021
 18.03.2022
+18.03.2022
 
 Berührtes Element
 Erlass
@@ -2040,6 +2036,7 @@ Art. 122 Abs. 3, a)
 Art. 122 Abs. 3, b)
 Art. 153a
 Art. 1 Abs. 1
+Art. 19 Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -2064,6 +2061,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 
 Inkrafttreten
 01.07.2018
@@ -2088,6 +2086,7 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.02.2022
+18.03.2022
 
 Quelle (ASF seit 2002)
 2018_041
@@ -2111,6 +2110,7 @@ Quelle (ASF seit 2002)
 2021_073
 2021_073
 2021_073
+2022_032
 2022_032
 
 Inkrafttreten
@@ -2119,8 +2119,7 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
+18.03.2022
 01.07.2021
 01.07.2021
 01.07.2021
@@ -2142,8 +2141,7 @@ Quelle (ASF seit 2002)
 2021_073
 2021_073
 2021_073
-2021_073
-2021_073
+2022_032
 2021_073
 2021_073
 2021_073
@@ -2166,6 +2164,7 @@ Art. 1 Abs. 1
 Art. 15 Abs. 1
 Abschnitt 2.2
 Art. 17 Abs. 1
+Art. 19 Abs. 1
 Art. 40 Abs. 1
 Art. 40 Abs. 2
 Art. 41 Abs. 1, b)
@@ -2180,8 +2179,6 @@ Art. 46 Abs. 2b
 Art. 46 Abs. 3
 Art. 116 Abs. 1
 Art. 122 Abs. 2
-Art. 122 Abs. 3, a)
-Art. 122 Abs. 3, b)
 
 Änderungstyp
 Grunderlass
@@ -2191,6 +2188,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2200,8 +2198,6 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2212,8 +2208,7 @@ Beschluss
 21.06.2021
 21.06.2021
 21.06.2021
-21.06.2021
-21.06.2021
+18.03.2022
 21.06.2021
 21.06.2021
 21.06.2021
@@ -2233,18 +2228,29 @@ Beschluss
 
 Gebäudeversicherung, Prävention und Hilfeleistungen bei Brand – R
 Berührtes Element
+Art. 122 Abs. 3, a)
+Art. 122 Abs. 3, b)
 Art. 153a
 
 Änderungstyp
+geändert
+geändert
 eingefügt
 
 Beschluss
 21.06.2021
+21.06.2021
+21.06.2021
 
 45
 
-732.1.11
-
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.07.2021
+01.07.2021
+01.07.2021
+
+732.1.11
+Quelle (ASF seit 2002)
+2021_073
+2021_073
 2021_073
