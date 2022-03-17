@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.11"
 title: "Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.11/versions/7348/show_as_json"
+version: "2022-03-18"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.11/versions/7437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'assurance immobilière, la prévention et les secours en matiè
 
 (RECAB)
 
-du 18.06.2018 (version entrée en vigueur le 01.02.2022)
+du 18.06.2018 (version entrée en vigueur le 18.03.2022)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -134,7 +134,7 @@ Arrête:
 
 ###### Art. 19 Contributions directes
 
-<sup>1</sup> Hormis les mesures spécifiques prévues dans les sections 3 et 4 ci-après consacrés à la prévention et aux secours, l'Etablissement organise:
+<sup>1</sup> Hormis les mesures spécifiques prévues dans les sections 3 et 4 ci-après consacrées à la prévention et aux secours, l'Etablissement organise:
 
 - a) un centre de compétence et de conseils dans le domaine de la sécurité des bâtiments liée au feu et aux éléments naturels;
 - b) des formations dans ces domaines;
@@ -1310,6 +1310,7 @@ Arrête:
 | 21.06.2021 | Art. 122 al. 3, b) | modifié | 01.07.2021 | 2021_073 |
 | 21.06.2021 | Art. 153a | introduit | 01.07.2021 | 2021_073 |
 | 18.03.2022 | Art. 1 al. 1 | modifié | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 19 al. 1 | modifié | 18.03.2022 | 2022_032 |
 
 # Tableau des modifications – Par article
 
@@ -1320,6 +1321,7 @@ Arrête:
 | Art. 15 al. 1 | modifié | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Section 2.2 | modifié | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Art. 17 al. 1 | modifié | 21.06.2021 | 01.07.2021 | 2021_073 |
+| Art. 19 al. 1 | modifié | 18.03.2022 | 18.03.2022 | 2022_032 |
 | Art. 40 al. 1 | modifié | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Art. 40 al. 2 | modifié | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Art. 41 al. 1, b) | abrogé | 21.06.2021 | 01.07.2021 | 2021_073 |

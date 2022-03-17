@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "732.1.11"
 title: "Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistungen bei Brand und Elementarschäden"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.11/versions/7348/show_as_json"
+version: "2022-03-18"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/732.1.11/versions/7437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Gebäudeversicherung, die Prävention und die Hilfeleistunge
 
 (KGVR)
 
-vom 18.06.2018 (Fassung in Kraft getreten am 01.02.2022)
+vom 18.06.2018 (Fassung in Kraft getreten am 18.03.2022)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -1310,6 +1310,7 @@ beschliesst:
 | 21.06.2021 | Art. 122 Abs. 3, b) | geändert | 01.07.2021 | 2021_073 |
 | 21.06.2021 | Art. 153a | eingefügt | 01.07.2021 | 2021_073 |
 | 18.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_032 |
+| 18.03.2022 | Art. 19 Abs. 1 | geändert | 18.03.2022 | 2022_032 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1320,6 +1321,7 @@ beschliesst:
 | Art. 15 Abs. 1 | geändert | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Abschnitt 2.2 | geändert | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Art. 17 Abs. 1 | geändert | 21.06.2021 | 01.07.2021 | 2021_073 |
+| Art. 19 Abs. 1 | geändert | 18.03.2022 | 18.03.2022 | 2022_032 |
 | Art. 40 Abs. 1 | geändert | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Art. 40 Abs. 2 | geändert | 21.06.2021 | 01.07.2021 | 2021_073 |
 | Art. 41 Abs. 1, b) | aufgehoben | 21.06.2021 | 01.07.2021 | 2021_073 |
