@@ -3,18 +3,18 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinanza del 23 giugno 2021 sui provvedimenti per combattere l'epidemia di COVID-19 nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 traffico internazionale viaggiatori)"
 lang: "it"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220217-it-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220321/it/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220321-it-xml-6.xml"
 format: "akn"
 ---
 
 818.101.27
 
-Ordinanza <br>sui provvedimenti per combattere <br>lʼepidemia di COVID-19 nel settore del traffico internazionale viaggiatori
+Ordinanza <br>sui provvedimenti per combattere lʼepidemia di COVID‑19 nel settore del traffico internazionale viaggiatori
 
-(Ordinanza COVID-19 traffico internazionale viaggiatori)**[^1]**
+(Ordinanza COVID-19 traffico internazionale viaggiatori)[^1]
 
-del 23 giugno 2021 (Stato 17 febbraio 2022)
+del 23 giugno 2021 (Stato 21 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -36,7 +36,7 @@ Disciplina per le persone che entrano in Svizzera da uno Stato o una regione con
 - b. l’obbligo di quarantena e di test;
 - c. l’esecuzione della quarantena.[^6]
 
-<sup>3</sup> ... [^7]
+<sup>3</sup> …[^7]
 
 # Sezione 2: Stato o regione con una variante preoccupante del virus
 
@@ -109,7 +109,7 @@ Non appena viene a conoscenza dell’entrata di una persona contagiata dal SARS-
 
 <sup>5</sup> I Cantoni distruggono i dati un mese dopo averli ricevuti dall’UFSP o da terzi.
 
-# Sezione 4: ...
+# Sezione 4: …
 
 ###### Art. 7[^19]
 
@@ -124,14 +124,14 @@ Non appena viene a conoscenza dell’entrata di una persona contagiata dal SARS-
 Le persone che all’entrata in Svizzera non possono presentare un test con risultato negativo secondo il capoverso 1 devono, immediatamente dopo l’entrata in Svizzera, sottoporsi:[^22]
 
 - a. a un’analisi di biologia molecolare per il SARS-CoV-2;
-- b.[^23] a un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^24]</sup>, sempreché il test non sia basato solo sul prelievo di un campione dalla cavità nasale o su un campione salivare; oppure
+- b.[^23] a un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^24], sempreché il test non sia basato solo sul prelievo di un campione dalla cavità nasale o su un campione salivare; oppure
 - c.[^25] a un’analisi immunologica di laboratorio degli antigeni SARS-CoV-2 secondo l’articolo 19 capoverso 1 lettera c dell’ordinanza del 4 giugno 2021<sup>[^26]</sup> sui certificati COVID-19.
 
-<sup>2bis</sup> ...[^27]
+<sup>2bis</sup> …[^27]
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> …[^28]
 
-<sup>4</sup> ...[^29]
+<sup>4</sup> …[^29]
 
 ###### Art. 9[^30] Obbligo di quarantena
 
@@ -139,7 +139,7 @@ Le persone che all’entrata in Svizzera non possono presentare un test con risu
 
 <sup>2</sup> Se la persona è entrata in Svizzera passando da uno Stato o una regione senza varianti preoccupanti del virus, l’autorità cantonale competente può considerare la durata del soggiorno in questo Stato o in questa regione nel calcolo della durata della quarantena per le persone in entrata.
 
-<sup>3</sup> Le persone sottoposte alla quarantena per le persone in entrata che sono entrate in Svizzera da uno Stato o una regione che non figurano nell’allegato 1 numero 1 possono concluderla anticipatamente se si sottopongono a un’analisi di biologia molecolare, a un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020<sup>[^32]</sup> o a un’analisi immunologica di laboratorio degli antigeni SARS-CoV-2 secondo l’articolo 19 capoverso 1 lettera c dell’ordinanza del 4 giugno 2021<sup>[^33]</sup> sui certificati COVID-19 e se il risultato del test è negativo. Il test può essere effettuato non prima del settimo giorno di quarantena. In casi motivati l’autorità cantonale competente può escludere la conclusione anticipata della quarantena per le persone in entrata.[^34]
+<sup>3</sup> Le persone sottoposte alla quarantena per le persone in entrata che sono entrate in Svizzera da uno Stato o una regione che non figurano nell’allegato 1 numero 1 possono concluderla anticipatamente se si sottopongono a un’analisi di biologia molecolare, a un test rapido per il SARS-CoV-2 per uso professionale secondo l’articolo 24*a* capoverso 1 dell’ordinanza 3 COVID-19 del 19 giugno 2020[^32] o a un’analisi immunologica di laboratorio degli antigeni SARS-CoV-2 secondo l’articolo 19 capoverso 1 lettera c dell’ordinanza del 4 giugno 2021[^33] sui certificati COVID-19 e se il risultato del test è negativo. Il test può essere effettuato non prima del settimo giorno di quarantena. In casi motivati l’autorità cantonale competente può escludere la conclusione anticipata della quarantena per le persone in entrata.[^34]
 
 <sup>3bis</sup> Le persone di cui al capoverso 3 possono lasciare la quarantena per sottoporsi al test. Nel fare ciò, devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone.[^35]
 
@@ -164,13 +164,13 @@ Sono esentate dall’obbligo di test di cui allʼarticolo 8 e dallʼobbligo di q
 
 Sono inoltre esentate dall’obbligo di test di cui all’articolo 8:
 
-- a.[^41] ...
+- a.[^41] …
 - b. le persone che possono attestare mediante un certificato medico che, per motivi medici, non possono sottoporsi al test per il SARS-CoV-2.;
 - c.[^42] le persone che entrano in Svizzera da regioni di cui all’allegato 1*a*, sempreché il corrispondente Stato o la corrispondente regione non figuri nell’allegato 1 numero 1;
 - d.[^43] le persone che svolgono un’attività assolutamente necessaria in Svizzera per mantenere il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^44] sullo Stato ospite e che possono attestarlo con un certificato del Dipartimento federale degli affari esteri (DFAE);
 - e.[^45] le persone che svolgono un’attività assolutamente necessaria in Svizzera per mantenere le relazioni diplomatiche e consolari della Svizzera e che possono attestarlo con un certificato del DFAE.
 
-<sup>2bis</sup> ...[^46]
+<sup>2bis</sup> …[^46]
 
 <sup>2ter</sup>
 
@@ -185,7 +185,7 @@ Sono esentate dallʼobbligo di quarantena di cui allʼarticolo 9 le persone che:
 - b. hanno soggiornato in uno Stato o in una regione di cui all’allegato 1 per meno di 24 ore come passeggeri in transito;
 - c. rientrano in Svizzera dopo aver partecipato a una manifestazione in uno Stato o in una regione di cui all’allegato 1 numero 1, se viene fornita la prova che la partecipazione e il soggiorno sono avvenuti nel rispetto di un piano di protezione specifico; per partecipazione a una manifestazione s’intende segnatamente la partecipazione, di norma professionale, a una gara sportiva, un evento culturale o un congresso specialistico per professionisti;
 - d. entrano in Svizzera da uno Stato o una regione di cui all’allegato 1 numero 1 per partecipare a una manifestazione. Per partecipazione a una manifestazione s’intende segnatamente la partecipazione, di norma professionale, a una gara sportiva, un evento culturale o un congresso specialistico per professionisti;
-- [tab] e. e f.[^47] ... .[^48]
+- [tab] e. e f.[^47] … .[^48]
 
 <sup>3</sup> Le deroghe di cui ai capoversi 1–2<sup>ter</sup> non si applicano alle persone che presentano sintomi di COVID-19, a meno che la persona interessata non possa attestare mediante un certificato medico che i sintomi sono riconducibili ad altra causa.[^49]
 
@@ -285,7 +285,7 @@ Regioni in Liechtenstein:
 
 Allegato 2
 
-(art. 9*a* cpv. 2<sup>ter</sup> lett. e e f, nonché 12 cpv. 2)
+(art. 9*a* cpv. 1 lett. e e f nonché 12 cpv. 2)
 
 # Persone vaccinate e guarite
 
@@ -297,7 +297,7 @@ Allegato 2
   - b. è stato approvato dall’Agenzia europea per i medicinali per l’Unione europea ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - c. è stato approvato secondo la Lista per l’uso di emergenza dell’OMS ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata.
-- 1.2 La durata di validità della vaccinazione è di 270 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione.
+- 1.2 La durata di validità della vaccinazione è di 270 giorni a partire dalla vaccinazione completa o dopo una vaccinazione di richiamo dopo una vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione.
 - 1.3 La vaccinazione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 1 dell’ordinanza del 4 giugno 2021[^60] sui certificati COVID-19o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
 - 1.4
   Sono ammesse anche attestazioni diverse da quelle di cui al numero 1.3, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere le seguenti informazioni:
@@ -308,8 +308,9 @@ Allegato 2
 
 - 2.1
   Una guarigione è valida durante il seguente lasso di tempo:
-  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: dal 11° al 270° giorno dalla conferma del contagio;
-  - b. nel caso di un test degli anticorpi contro la SARS-CoV-2: durante la validità del relativo certificato (art. 34*a* cpv. 1 lett. c dell’ordinanza COVID-19 del 4 giugno 2021[^61]).
+  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: dal 11° al 180° giorno dalla conferma del contagio;
+  - b. nel caso di un test rapido Sars-CoV-2 per uso professionale o di un’analisi immunologica di laboratorio per il Sars-CoV-2, a meno che non si basi su un prelievo solo dalla cavità nasale o su un campione di saliva: dall’11° al 180° giorno dopo la conferma del contagio;
+  - c. nel caso di un test degli anticorpi contro il SARS-CoV-2: durante la validità del relativo certificato (art. 34*a* cpv. 1 lett. c dell’ordinanza COVID-19 del 4 giugno 2021[^61]).
 - 2.2 La guarigione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 2 dell’ordinanza sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
 - 2.3
   Sono ammesse anche attestazioni diverse da quelle di cui al numero 2.2, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere una delle seguenti informazioni:
@@ -332,7 +333,6 @@ Allegato 2a
   - b. la data e l’ora del prelievo dei campioni;
   - c. il tipo di test eseguito di cui al numero 1 lettera a o b;
   - d. il risultato del test.
-  - [tab]
 
 Allegato 3
 
@@ -340,7 +340,7 @@ Allegato 3
 
 # Modifica di un altro atto normativo
 
-...[^62]
+…[^62]
 
 [^1]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 563).
 [^2]: RS 818.101.1
@@ -353,7 +353,7 @@ Allegato 3
 [^9]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dal 4 ott. 2021 (RU 2021 591).
 [^10]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022, in vigore dal 22 gen. 2022 (RU 2022 19).
 [^11]: Nuovo testo giusta il n. I dell’O del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 98).
-[^12]: La piattaforma per la registrazione dei dati di contatto delle persone in entrata è accessibile all’indirizzo https://swissplf.admin.ch
+[^12]: La piattaforma per la registrazione dei dati di contatto delle persone in entrata è accessibile all’indirizzo https://swissplf.admin.ch.
 [^13]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 4 dic. 2021 (RU 2021 814).
 [^14]: Nuovo testo giusta il n. I dell’O del 17 set. 2021, in vigore dal 20 set. 2021 (RU 2021 563).
 [^15]: Nuovo testo giusta il n. I dell’O del 19 gen. 2022, in vigore dal 22 gen. 2022 (RU 2022 19).
