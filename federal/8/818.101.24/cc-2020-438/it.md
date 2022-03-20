@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220315/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220315-it-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220321/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220321-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 15 marzo 2022)
+del 19 giugno 2020 (Stato 21 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -72,26 +72,28 @@ Per Paesi o regioni a rischio si intendono Paesi o regioni in cui è stato rilev
 
 Sono escluse dal presente divieto d’entrata le persone che:
 
-- a. attestano che sono state vaccinate contro il SARS-CoV-2; le persone considerate vaccinate sono disciplinate nell’allegato 1*a*; o
-- b. rendono verosimile di trovarsi in una situazione di assoluta necessità.[^13]
+- a.[^13] attestano che sono state vaccinate contro il SARS-CoV-2; le persone considerate vaccinate, la durata di validità della vaccinazione e le attestazioni riconosciute sono disciplinate nell’allegato 1*a* numero 1;
+- a.<sup>bis</sup>[^14] attestano che sono state contagiate con il SARS-CoV-2 e che sono considerate guarite; la durata della deroga e le attestazioni riconosciute sono disciplinate nell’allegato 1*a* numero 2;
+- b. rendono verosimile di trovarsi in una situazione di assoluta necessità;
+- c.[^15] non hanno ancora compiuto i 18 anni.[^16]
 
-<sup>2bis</sup> I bambini sotto i 18 anni che entrano accompagnati da adulti secondo il capoverso 2 lettera a non devono presentare una vaccinazione.[^14]
+<sup>2bis</sup> ...[^17]
 
-<sup>2ter</sup> La deroga di cui al capoverso 2 lettera a non si applica alle persone provenienti da un Paese o da una regione di cui all’allegato 1 numero 2 che intendono entrare in Svizzera.[^15]
+<sup>2ter</sup> Le deroghe di cui al capoverso 2 lettere a, a<sup>bis</sup> e c non si applicano alle persone provenienti da un Paese o da una regione di cui all’allegato 1 numero 2 che intendono entrare in Svizzera.[^18]
 
-<sup>2quater</sup> La Segreteria di Stato della migrazione (SEM) emana le necessarie istruzioni per le deroghe al divieto d’entrata.[^16]
+<sup>2quater</sup> La Segreteria di Stato della migrazione (SEM) emana le necessarie istruzioni per le deroghe al divieto d’entrata.[^19]
 
 <sup>3</sup> Le decisioni delle autorità competenti possono essere eseguite immediatamente. Si applica per analogia l’articolo 65 LStrI. La decisione su opposizione della SEM può essere impugnata entro 30 giorni dalla notificazione. Il ricorso non ha effetto sospensivo.
 
 <sup>4</sup> Si applicano per analogia le disposizioni penali dell’articolo 115 LStrI. In caso di violazione delle disposizioni in materia d’entrata può inoltre essere pronunciato un divieto d’entrata.
 
-###### Art. 5[^17] Aggiornamento degli allegati
+###### Art. 5[^20] Aggiornamento degli allegati
 
 Il Dipartimento federale di giustizia e polizia (DFGP), sentiti il Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli affari esteri (DFAE), aggiorna costantemente gli allegati 1 e *1a*.
 
-###### Art. 6 e 7[^18]
+###### Art. 6 e 7[^21]
 
-###### Art. 8[^19]
+###### Art. 8[^22]
 
 ###### Art. 9 Disposizioni sul traffico transfrontaliero delle persone e delle merci
 
@@ -101,13 +103,13 @@ Il Dipartimento federale di giustizia e polizia (DFGP), sentiti il Dipartimento 
 
 <sup>3</sup> Le restrizioni del traffico transfrontaliero delle persone sono elencate nell’allegato 3.
 
-###### Art. 10[^20] Rilascio di visti
+###### Art. 10[^23] Rilascio dei visti
 
-Agli stranieri provenienti da un Paese o da una regione a rischio che intendono entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC[^21] o dell’accordo AELS[^22] è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte salve le domande delle persone di cui all’articolo 4 capoversi 2 e 2<sup>bis</sup>.
+Agli stranieri provenienti da un Paese o da una regione a rischio che intendono entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC[^24] o dell’accordo AELS[^25] è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte salve le domande delle persone di cui all’articolo 4 capoverso 2.
 
-###### Art. 10a[^23] Estensione dei termini
+###### Art. 10a[^26] Estensione dei termini
 
-<sup>1</sup> Gli stranieri che a causa di provvedimenti legati al coronavirus sono stati impossibilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI[^24] possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
+<sup>1</sup> Gli stranieri che a causa di provvedimenti legati al coronavirus sono stati impossibilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI[^27] possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
 
 <sup>2</sup> Il compimento dell’atto omesso reintegra la situazione che sarebbe risultata dal compimento tempestivo dell’atto.
 
@@ -119,11 +121,11 @@ Agli stranieri provenienti da un Paese o da una regione a rischio che intendono 
 
 <sup>1</sup> Sono considerati materiale medico importante i medicamenti, i dispositivi medici e i dispositivi di protezione importanti e urgentemente necessari per prevenire e combattere il coronavirus elencati nell’allegato 4.
 
-<sup>2</sup> Il Dipartimento federale dell’interno (DFI) è responsabile dell’elenco e, sentito il Gruppo di lavoro interdipartimentale materiale medico di cui all’articolo 12 e il Laboratorio Spiez, lo aggiorna costantemente.[^25]
+<sup>2</sup> Il Dipartimento federale dell’interno (DFI) è responsabile dell’elenco e, sentito il Gruppo di lavoro interdipartimentale materiale medico di cui all’articolo 12 e il Laboratorio Spiez, lo aggiorna costantemente.[^28]
 
 <sup>3</sup>
 
-L’Ufficio federale della sanità pubblica (UFSP) definisce il fabbisogno e l’impiego del materiale da acquistare. Sulla base di queste prescrizioni, stabilisce le quantità necessarie di volta in volta coinvolgendo:[^26]
+L’Ufficio federale della sanità pubblica (UFSP) definisce il fabbisogno e l’impiego del materiale da acquistare. Sulla base di queste prescrizioni, stabilisce le quantità necessarie di volta in volta coinvolgendo:[^29]
 
 - a. il Gruppo di lavoro interdipartimentale materiale medico: per i principi attivi e i medicamenti, i dispositivi medici, i dispositivi di protezione personale o altri dispositivi;
 - b. il Laboratorio Spiez: per i test della COVID-19 e i relativi reagenti.
@@ -142,7 +144,7 @@ Il Gruppo di lavoro interdipartimentale materiale medico è costituito da rappre
 - f. Farmacia dell’esercito;
 - g. Servizio sanitario coordinato (SSC).
 
-<sup>2</sup> Il gruppo di lavoro è diretto dall’incaricato del Consiglio federale per il SSC.[^27]
+<sup>2</sup> Il gruppo di lavoro è diretto dall’incaricato del Consiglio federale per il SSC.[^30]
 
 ###### Art. 13 Obbligo di notifica
 
@@ -162,13 +164,13 @@ Il Gruppo di lavoro interdipartimentale materiale medico è costituito da rappre
 
 <sup>4</sup> Le autorità competenti possono incaricare terzi dell’acquisto di materiale medico importante.
 
-<sup>5</sup> Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assumere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7 ottobre 2005[^28] sulle finanze della Confederazione per quanto riguarda i rischi, concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
+<sup>5</sup> Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assumere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7 ottobre 2005[^31] sulle finanze della Confederazione per quanto riguarda i rischi, concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
 
 <sup>6</sup> La Farmacia dell’esercito gestisce, su incarico del Gruppo di lavoro interdipartimentale materiale medico, il materiale medico importante acquistato.
 
 ###### Art. 15 Attribuzione di materiale medico importante
 
-<sup>1</sup> Se necessario, i Cantoni presentano una domanda di attribuzione alla ResMaB.[^29]
+<sup>1</sup> Se necessario, i Cantoni presentano una domanda di attribuzione alla ResMaB.[^32]
 
 <sup>2</sup> L’attribuzione è continua ed è determinata in base alla situazione di approvvigionamento e al numero di casi aggiornato nei singoli Cantoni.
 
@@ -198,7 +200,7 @@ La Confederazione può distribuire il materiale medico importante contro pagamen
 
 <sup>4</sup> I Cantoni assumono le spese per l’ulteriore distribuzione sul loro territorio del materiale medico importante.
 
-<sup>5</sup> Se il materiale acquistato è di nuovo liberamente disponibile sul mercato, la Confederazione può cedere le sue scorte a prezzi di mercato.[^30]
+<sup>5</sup> Se il materiale acquistato è di nuovo liberamente disponibile sul mercato, la Confederazione può cedere le sue scorte a prezzi di mercato.[^33]
 
 ###### Art. 19 Confisca
 
@@ -216,29 +218,29 @@ La Confederazione può distribuire il materiale medico importante contro pagamen
 
 <sup>1</sup> I medicamenti contenenti i principi attivi elencati nell’allegato 5 fabbricati per il trattamento dei pazienti affetti da COVID-19 possono, dopo che è stata presentata una domanda di omologazione per un medicamento contenente uno di questi principi attivi, essere immessi in commercio senza omologazione finché Swissmedic non ha emanato una decisione in merito al rilascio dell’omologazione. Nel quadro dell’esame delle domande di omologazione, sulla base di un’analisi dei rischi e dei benefici Swissmedic può, per questi medicamenti, autorizzare deroghe alle vigenti disposizioni del diritto in materia di agenti terapeutici.
 
-<sup>2</sup> Le modifiche all’omologazione di un medicamento omologato in Svizzera contenente un principio attivo elencato nell’allegato 4 numero 1, in virtù del quale il medicamento può essere impiegato in Svizzera per il trattamento dei pazienti affetti da COVID-19, possono essere attuate immediatamente dopo che è stata presentata una corrispondente domanda, in attesa della decisione di Swissmedic. Per le modifiche all’omologazione di medicamenti contenenti un principio attivo elencato nell’allegato 4 numero 1, Swissmedic può, sulla base di un’analisi dei rischi e dei benefici, autorizzare deroghe alle vigenti disposizioni del diritto in materia di agenti terapeutici.[^31]
+<sup>2</sup> Le modifiche all’omologazione di un medicamento omologato in Svizzera contenente un principio attivo elencato nell’allegato 4 numero 1, in virtù del quale il medicamento può essere impiegato in Svizzera per il trattamento dei pazienti affetti da COVID-19, possono essere attuate immediatamente dopo che è stata presentata una corrispondente domanda, in attesa della decisione di Swissmedic. Per le modifiche all’omologazione di medicamenti contenenti un principio attivo elencato nell’allegato 4 numero 1, Swissmedic può, sulla base di un’analisi dei rischi e dei benefici, autorizzare deroghe alle vigenti disposizioni del diritto in materia di agenti terapeutici.[^34]
 
-<sup>3</sup> Il DFI aggiorna costantemente l’elenco di cui all’allegato 5.[^32]
+<sup>3</sup> Il DFI aggiorna costantemente l’elenco di cui all’allegato 5.[^35]
 
 <sup>4</sup> Sulla base di un’analisi dei rischi e dei benefici Swissmedic può, per i medicamenti impiegati in Svizzera per prevenire e combattere il coronavirus, autorizzare deroghe al processo di fabbricazione approvato nel quadro del rilascio dell’omologazione. Fissa i criteri in base ai quali il responsabile tecnico può emanare la decisione di liberazione sul mercato anticipata dei medicamenti impiegati in Svizzera per prevenire e combattere il coronavirus.
 
-<sup>5</sup> In deroga allʼarticolo 9*a* capoverso 1 lettera c della legge del 15 dicembre 2000 sugli agenti terapeutici, possono essere rilasciate omologazioni temporanee, anche se in Svizzera è disponibile un medicamento alternativo equivalente omologato, a condizione che le omologazioni servano a garantire lʼapprovvigionamento di medicamenti destinati a prevenire e a combattere il coronavirus in Svizzera.[^33]
+<sup>5</sup> In deroga allʼarticolo 9*a* capoverso 1 lettera c della legge del 15 dicembre 2000 sugli agenti terapeutici, possono essere rilasciate omologazioni temporanee, anche se in Svizzera è disponibile un medicamento alternativo equivalente omologato, a condizione che le omologazioni servano a garantire lʼapprovvigionamento di medicamenti destinati a prevenire e a combattere il coronavirus in Svizzera.[^36]
 
 ###### Art. 22 Deroghe alle disposizioni sull’importazione di medicamenti
 
-<sup>1</sup> Dopo la presentazione di una domanda di omologazione per un medicamento contenente principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19, il richiedente può già importare il medicamento prima dell’omologazione o conferire l’incarico di importarlo a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^34]
+<sup>1</sup> Dopo la presentazione di una domanda di omologazione per un medicamento contenente principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19, il richiedente può già importare il medicamento prima dell’omologazione o conferire l’incarico di importarlo a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^37]
 
-<sup>1bis</sup> I farmacisti a cui incombe la responsabilità farmaceutica di una farmacia ospedaliera possono importare medicamenti non omologati contenenti i principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19. L’incarico di importare tali medicamenti può essere conferito a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^35]
+<sup>1bis</sup> I farmacisti a cui incombe la responsabilità farmaceutica di una farmacia ospedaliera possono importare medicamenti non omologati contenenti i principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19. L’incarico di importare tali medicamenti può essere conferito a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^38]
 
-<sup>2</sup> Ogni importazione secondo il capoverso 1<sup>bis</sup> deve essere notificata a Swissmedic entro 10 giorni dalla ricezione delle merci.[^36]
+<sup>2</sup> Ogni importazione secondo il capoverso 1<sup>bis</sup> deve essere notificata a Swissmedic entro 10 giorni dalla ricezione delle merci.[^39]
 
 <sup>3</sup> Per prevenire e combattere il coronavirus in Svizzera Swissmedic può autorizzare, per un periodo limitato, l’immissione in commercio di un medicamento per supplire a una temporanea indisponibilità di un medicamento identico omologato in Svizzera, a condizione che in Svizzera non sia disponibile e omologato nessun medicamento sostanzialmente equivalente.
 
-<sup>4</sup> Dopo la presentazione di una domanda di omologazione per un vaccino contro il COVID-19 e di una domanda per il rilascio di un’autorizzazione d’esercizio secondo l’articolo 10 capoverso 1 lettera b della legge del 15 dicembre 2000 sugli agenti terapeutici, il richiedente può incaricare un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione di importare il vaccino contro il COVID-19 prima ancora che sia stato omologato e di stoccarlo sino alla sua omologazione. L’azienda incaricata deve rispettare le norme internazionali della Buona prassi di distribuzione conformemente all’allegato 4 dell’ordinanza del 14 novembre 2018[^37] sull’autorizzazione dei medicamenti.[^38]
+<sup>4</sup> Dopo la presentazione di una domanda di omologazione per un vaccino contro il COVID-19 e di una domanda per il rilascio di un’autorizzazione d’esercizio secondo l’articolo 10 capoverso 1 lettera b della legge del 15 dicembre 2000 sugli agenti terapeutici, il richiedente può incaricare un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione di importare il vaccino contro il COVID-19 prima ancora che sia stato omologato e di stoccarlo sino alla sua omologazione. L’azienda incaricata deve rispettare le norme internazionali della Buona prassi di distribuzione conformemente all’allegato 4 dell’ordinanza del 14 novembre 2018[^40] sull’autorizzazione dei medicamenti.[^41]
 
-###### Art. 23 Deroghe per i dispositivi medici[^39]
+###### Art. 23 Deroghe per i dispositivi medici[^42]
 
-<sup>1</sup> Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in esercizio di dispositivi medici non sottoposti a una procedura di valutazione della conformità secondo l’articolo 23 dell’ordinanza del 1° luglio 2020[^40] relativa ai dispositivi medici (ODmed)[^41] se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché l’efficacia e la prestazione.
+<sup>1</sup> Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in esercizio di dispositivi medici non sottoposti a una procedura di valutazione della conformità secondo l’articolo 23 dell’ordinanza del 1° luglio 2020[^43] relativa ai dispositivi medici (ODmed)[^44] se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché l’efficacia e la prestazione.
 
 <sup>2</sup> Nel quadro della ponderazione dei rischi secondo il capoverso 1, Swissmedic tiene conto in particolare del fabbisogno d’acquisto stabilito dall’UFSP per prevenire e combattere il coronavirus in Svizzera.
 
@@ -253,15 +255,15 @@ Le mascherine facciali che non sono state sottoposte a una procedura di valutazi
 
 <sup>5</sup> Le mascherine facciali immesse in commercio secondo il capoverso 4 non devono essere usate negli ospedali o negli studi medici per il contatto diretto con i pazienti.
 
-<sup>5bis</sup> L’app SwissCovid secondo l’ordinanza del 24 giugno 2020[^42] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e secondo l’ordinanza del 30 giugno 2021[^43] su un sistema di segnalazione di un possibile di contagio da coronavirus SARS-CoV-2 durante una manifestazione non sottostà alle disposizioni sulla valutazione della conformità di dispositivi medici.[^44]
+<sup>5bis</sup> L’app SwissCovid secondo l’ordinanza del 24 giugno 2020[^45] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2 e secondo l’ordinanza del 30 giugno 2021[^46] su un sistema di segnalazione di un possibile di contagio da coronavirus SARS-CoV-2 durante una manifestazione non sottostà alle disposizioni sulla valutazione della conformità di dispositivi medici.[^47]
 
 <sup>6</sup> Restano in vigore gli obblighi di sorveglianza sui dispositivi secondo l’ODmed, in particolare gli obblighi di raccolta e di notifica degli eventi gravi.
 
-###### Art. 23a[^45]
+###### Art. 23a[^48]
 
-###### Art. 23b[^46] Deroga per le mascherine di protezione delle vie respiratorie
+###### Art. 23b[^49] Deroga per le mascherine di protezione delle vie respiratorie
 
-<sup>1</sup> Le mascherine di protezione delle vie respiratorie che non corrispondono ai principi e alle procedure per la valutazione della conformità di cui all’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 2017[^47] sui DPI (ODPI) e la cui deroga a questi principi e procedure non è stata autorizzata in base all’articolo 24 capoverso 3 nella versione del 22 giugno 2020[^48] non possono essere messe a disposizione sul mercato.
+<sup>1</sup> Le mascherine di protezione delle vie respiratorie che non corrispondono ai principi e alle procedure per la valutazione della conformità di cui all’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 2017[^50] sui DPI (ODPI) e la cui deroga a questi principi e procedure non è stata autorizzata in base all’articolo 24 capoverso 3 nella versione del 22 giugno 2020[^51] non possono essere messe a disposizione sul mercato.
 
 <sup>2</sup>
 
@@ -272,54 +274,54 @@ Le mascherine di protezione delle vie respiratorie di cui al capoverso 1 present
 
 <sup>3</sup> L’informazione sui dispositivi deve essere disponibile al momento della distribuzione e redatta almeno in una lingua ufficiale o in inglese. Deve essere garantito che gli utilizzatori siano in possesso dei presupposti necessari per utilizzare il dispositivo conformemente alle prescrizioni.
 
-###### Art. 24[^49] Esecuzione di test rapidi SARS-CoV-2 per uso professionale nonché dispensazione e impiego di test autodiagnostici SARS-CoV-2[^50]
+###### Art. 24[^52] Esecuzione di test rapidi SARS-CoV-2 per uso professionale nonché dispensazione e impiego di test autodiagnostici SARS-CoV-2[^53]
 
 <sup>1</sup>
 
-I test rapidi non automatizzati per il rilevamento diretto del SARS-CoV-2 sul singolo paziente (test rapidi SARS-CoV-2) per uso professionale possono essere eseguiti unicamente nelle seguenti strutture:[^51]
+I test rapidi non automatizzati per il rilevamento diretto del SARS-CoV-2 sul singolo paziente (test rapidi SARS-CoV-2) per uso professionale possono essere eseguiti unicamente nelle seguenti strutture:[^54]
 
-- a. laboratori autorizzati secondo l’articolo 16 della legge del 28 settembre 2012[^52] sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
-- b.[^53] studi medici, farmacie e ospedali, case di riposo e di cura, istituti medico-sociali, nonché centri di test gestiti dal Cantone o su suo incarico.
+- a. laboratori autorizzati secondo l’articolo 16 della legge del 28 settembre 2012[^55] sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
+- b.[^56] studi medici, farmacie e ospedali, case di riposo e di cura, istituti medico-sociali, nonché centri di test gestiti dal Cantone o su suo incarico.
 
-<sup>1bis</sup> Possono essere eseguiti anche in e da organizzazioni di cure e d’aiuto a domicilio nonché da assistenti secondo la legge federale del 19 giugno 1959[^54] su l’assicurazione per l’invalidità (LAI).[^55]
+<sup>1bis</sup> Possono essere eseguiti anche in e da organizzazioni di cure e d’aiuto a domicilio nonché da assistenti secondo la legge federale del 19 giugno 1959[^57] su l’assicurazione per l’invalidità (LAI).[^58]
 
-<sup>2</sup> I test rapidi SARS-CoV-2 possono essere eseguiti anche al di fuori della sede delle strutture di cui al capoverso 1, a condizione che un dirigente di laboratorio, un medico o un farmacista si assuma la responsabilità del rispetto dei requisiti di cui al presente articolo e agli articoli 24–24*b*.[^56]
+<sup>2</sup> I test rapidi SARS-CoV-2 possono essere eseguiti anche al di fuori della sede delle strutture di cui al capoverso 1, a condizione che un dirigente di laboratorio, un medico o un farmacista si assuma la responsabilità del rispetto dei requisiti di cui al presente articolo e agli articoli 24–24*b*.[^59]
 
-<sup>3</sup> Se le strutture di cui al capoverso 1 lettera a offrono test rapidi SARS-CoV-2 al di fuori della loro sede, devono notificare queste offerte al Cantone.[^57]
+<sup>3</sup> Se le strutture di cui al capoverso 1 lettera a offrono test rapidi SARS-CoV-2 al di fuori della loro sede, devono notificare queste offerte al Cantone.[^60]
 
 <sup>4</sup>
 
-Le strutture di cui ai capoversi 1 lettera b e 1<sup>bis</sup> possono eseguire test rapidi SARS-CoV-2 per uso professionale senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi se soddisfano i requisiti seguenti:[^58]
+Le strutture di cui ai capoversi 1 lettera b e 1<sup>bis</sup> possono eseguire test rapidi SARS-CoV-2 per uso professionale senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi se soddisfano i requisiti seguenti:[^61]
 
 - a. sono previsti e rispettati provvedimenti di sicurezza e piani di protezione adeguati per la protezione delle persone, degli animali, dell’ambiente e della diversità biologica;
-- b.[^59] i test sono eseguiti soltanto da persone appositamente formate e secondo le istruzioni del fabbricante del test;
+- b.[^62] i test sono eseguiti soltanto da persone appositamente formate e secondo le istruzioni del fabbricante del test;
 - c. i risultati dei test sono interpretati sotto la sorveglianza di persone con le conoscenze tecniche specifiche necessarie; a tal fine è anche possibile rivolgersi a specialisti esterni;
 - d. le strutture tengono una documentazione che dimostri la tracciabilità e la qualità dei sistemi di test impiegati. La documentazione deve essere conservata;
 - e. le strutture sono autorizzate dal Cantone a eseguire i test.
 
-<sup>4bis</sup> I test rapidi SARS-CoV-2 destinati a essere utilizzati dal pubblico per l’autodiagnosi (test autodiagnostici SARS-CoV-2) possono essere dispensati e impiegati se sono destinati, secondo le indicazioni del fabbricante, a essere utilizzati per l’autodiagnosi e certificati di conseguenza.[^60]
+<sup>4bis</sup> I test rapidi SARS-CoV-2 destinati a essere utilizzati dal pubblico per l’autodiagnosi (test autodiagnostici SARS-CoV-2) possono essere dispensati e impiegati se sono destinati, secondo le indicazioni del fabbricante, a essere utilizzati per l’autodiagnosi e certificati di conseguenza.[^63]
 
-<sup>5</sup> Sono considerati test rapidi SARS-CoV-2 i metodi che permettono di rilevare direttamente la presenza degli antigeni del SARS-CoV-2. I test non sono automatizzati e richiedono uno strumentario minimo; è automatizzata tutt’al più la lettura dei risultati.[^61]
+<sup>5</sup> Sono considerati test rapidi SARS-CoV-2 i metodi che permettono di rilevare direttamente la presenza degli antigeni del SARS-CoV-2. I test non sono automatizzati e richiedono uno strumentario minimo; è automatizzata tutt’al più la lettura dei risultati.[^64]
 
-###### Art. 24a[^62] Test rapidi SARS-CoV-2 ammessi per uso professionale
+###### Art. 24a[^65] Test rapidi SARS-CoV-2 ammessi per uso professionale
 
 <sup>1</sup> Per i test rapidi per il SARS-CoV-2 per uso professionale possono essere impiegati soltanto sistemi di test ammessi nell’UE per l’emissione del certificato COVID digitale dell’UE.
 
 <sup>2</sup> In deroga al capoverso 1, possono essere impiegati anche altri sistemi di test a condizione che i test rapidi SARS-CoV-2 siano eseguiti da laboratori autorizzati secondo l’articolo 16 LEp e da centri di prelievo di campioni da essi gestiti.
 
-###### Art. 24b[^63] Comunicazione del risultato positivo del test al Cantone in assenza di un test diagnostico di conferma
+###### Art. 24b[^66] Comunicazione del risultato positivo del test al Cantone in assenza di un test diagnostico di conferma
 
-Se dopo il risultato positivo di un test rapido SARS-CoV-2 non è eseguito un test diagnostico di conferma e il DFI non ha stabilito la dichiarazione dei risultati dei test rapidi SARS-CoV-2 secondo l’articolo 19 dell’ordinanza del 29 aprile 2015[^64] sulle epidemie, la struttura o la persona responsabile dell’esecuzione del test deve comunicare il risultato positivo al servizio cantonale competente in materia di tracciamento dei contatti.
+Se dopo il risultato positivo di un test rapido SARS-CoV-2 non è eseguito un test diagnostico di conferma e il DFI non ha stabilito la dichiarazione dei risultati dei test rapidi SARS-CoV-2 secondo l’articolo 19 dell’ordinanza del 29 aprile 2015[^67] sulle epidemie, la struttura o la persona responsabile dell’esecuzione del test deve comunicare il risultato positivo al servizio cantonale competente in materia di tracciamento dei contatti.
 
-###### Art. 24c[^65] Elenco dei test rapidi SARS-CoV-2
+###### Art. 24c[^68] Elenco dei test rapidi SARS-CoV-2
 
 <sup>1</sup> L’UFSP tiene aggiornati e pubblica sul proprio sito Internet elenchi dei test rapidi SARS-CoV-2 per uso professionale secondo l’articolo 24*a* e dei test autodiagnostici per il SARS-CoV-2 secondo l’articolo 24 capoverso 4<sup>bis</sup>.
 
-###### Art. 24d[^66] Competenza dei Cantoni nell’esecuzione dei test rapidi per il SARS-CoV-2
+###### Art. 24d[^69] Competenza dei Cantoni nell’esecuzione dei test rapidi per il SARS-CoV-2
 
 I Cantoni sono competenti per i controlli del rispetto e l’applicazione dei requisiti di cui agli articoli 24–24*b* in relazione ai test rapidi per il SARS-CoV-2 non eseguiti nelle strutture di cui all’articolo 24 capoverso 1 lettera a.
 
-###### Art. 24e[^67] Prelievo di campioni per le analisi di biologia molecolare per il SARS-CoV-2
+###### Art. 24e[^70] Prelievo di campioni per le analisi di biologia molecolare per il SARS-CoV-2
 
 <sup>1</sup>
 
@@ -338,15 +340,15 @@ Il prelievo del campione può essere anche effettuato autonomamente dalla person
 - a. in una struttura, purché quest’ultima verifichi l’identità della persona da testare e il prelievo del campione sia effettuato sul posto e sotto sorveglianza; oppure
 - b. al di fuori della struttura, purché quest’ultima verifichi l’identità della persona da testare e garantisca l’attribuzione sicura del campione alla persona da testare mediante opportune precauzioni, segnatamente la videosorveglianza.
 
-###### Art. 24f[^68] Competenza per il controllo del prelievo di campioni per analisi di biologia molecolare per il SARS-CoV-2
+###### Art. 24f[^71] Competenza per il controllo del prelievo di campioni per analisi di biologia molecolare per il SARS-CoV-2
 
 Swissmedic è competente per il controllo del rispetto dei requisiti di cui all’articolo 24*e* da parte dei laboratori autorizzati secondo l’articolo 16 LEp, anche per i prelievi di campioni effettuati da strutture di cui all’articolo 24*e* capoverso 1 lettera c sotto la sorveglianza di questi laboratori, mentre i Cantoni sono competenti per il controllo nelle strutture secondo l’articolo 24*e* capoverso 1 lettera b nonché per la vigilanza dei centri di cui all’articolo 24*e* capoverso 1 lettera c.
 
-###### Art. 24f<sup>bis</sup>[^69] Esecuzione di analisi di biologia molecolareper il SARS-CoV-2 all’estero
+###### Art. 24f<sup>bis</sup>[^72] Esecuzione di analisi di biologia molecolareper il SARS-CoV-2 all’estero
 
 Solo i laboratori titolari di un’autorizzazione secondo l’articolo 16 LEp possono incaricare un laboratorio estero di eseguire analisi di biologia molecolare per il SARS-CoV-2. Restano soggetti all’obbligo di dichiarazione di cui all’articolo 12 LEp.
 
-###### Art. 24g[^70] Comunicazione di dati
+###### Art. 24g[^73] Comunicazione di dati
 
 Swissmedic può comunicare alle unità amministrative di cui all’articolo 12 capoverso 1 dati su materiale medico importante, nella misura in cui ciò sia necessario per l’esecuzione della presente ordinanza. Questi dati non possono contenere dati personali degni di particolare protezione.
 
@@ -365,7 +367,7 @@ Possono a tal fine obbligare gli ospedali e le cliniche a:
 
 <sup>3</sup> Gli ospedali e le cliniche devono provvedere affinché nei settori ambulatoriale e stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti affetti da COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.
 
-###### Art. 25a[^71] Obbligo dei Cantoni di notificare le capacità nell’assistenza sanitaria
+###### Art. 25a[^74] Obbligo dei Cantoni di notificare le capacità nell’assistenza sanitaria
 
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato quanto segue:
 
@@ -376,48 +378,48 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 - e. la disponibilità di personale medico e infermieristico negli ospedali;
 - f. le capacità massime, segnatamente il numero totale di pazienti e il numero totale di pazienti affetti da COVID-19 che possono essere trattati nei loro ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
-###### Art. 26[^72] Assunzione delle spese per le analisi per il SARS-CoV-2
+###### Art. 26[^75] Assunzione delle spese per le analisi per il SARS-CoV-2
 
-<sup>1</sup> La Confederazione assume le spese effettive per le analisi per il SARS-CoV-2 alle condizioni di cui all’allegato 6 e fino agli importi massimi fissati nell’allegato 6.[^73]
+<sup>1</sup> La Confederazione assume le spese effettive per le analisi per il SARS-CoV-2 alle condizioni di cui all’allegato 6 e fino agli importi massimi fissati nell’allegato 6.[^76]
 
 <sup>2</sup> Settimanalmente l’UFSP pubblica sul suo sito Internet il numero di analisi di biologia molecolare per il SARS-CoV-2 secondo l’allegato 6 numero 1 eseguite in Svizzera e in Liechtenstein durante una settimana civile. Il DFI può adeguare gli importi massimi all’evoluzione dei costi effettivi.
 
 <sup>3</sup> Per le analisi per il SARS-CoV-2 secondo l’allegato 6, sul mandato indirizzato al laboratorio devono figurare i dati necessari per la fatturazione elettronica, in particolare il numero di assicurato o di cliente dell’assicuratore della persona testata.
 
-<sup>4</sup> Per le prestazioni secondo l’allegato 6 non è dovuta nessuna partecipazione ai costi secondo l’articolo 64 della legge federale del 18 marzo 1994[^74] sull’assicurazione malattie (LAMal).
+<sup>4</sup> Per le prestazioni secondo l’allegato 6 non è dovuta nessuna partecipazione ai costi secondo l’articolo 64 della legge federale del 18 marzo 1994[^77] sull’assicurazione malattie (LAMal).
 
 <sup>5</sup> Nel quadro delle prestazioni secondo l’allegato 6, i fornitori di prestazioni non possono fatturare ulteriori spese alle persone sottoposte al test. Devono inoltre far usufruire al debitore della rimunerazione gli sconti diretti o indiretti sugli importi secondo l’allegato 6.
 
-<sup>6</sup> Se il fornitore di prestazioni offre prestazioni di cui all’allegato 6 che sono a carico della persona sottoposta a test, prima del test deve informare quest’ultima sulla possibilità dell’assunzione delle spese secondo l’articolo 26*b*.[^75]
+<sup>6</sup> Se il fornitore di prestazioni offre prestazioni di cui all’allegato 6 che sono a carico della persona sottoposta a test, prima del test deve informare quest’ultima sulla possibilità dell’assunzione delle spese secondo l’articolo 26*b*.[^78]
 
-###### Art. 26a[^76] Debitori della rimunerazione delle prestazioni
+###### Art. 26a[^79] Debitori della rimunerazione delle prestazioni
 
 <sup>1</sup>
 
-Se la prestazione nell’ambito di un’analisi per il SARS-CoV-2 secondo l’allegato 6 numero 1 è eseguita da un fornitore di prestazioni in possesso di un numero di registro dei codici creditori (numero RCC), sono debitori della rimunerazione delle prestazioni secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal<sup>[^77]</sup> i seguenti assicuratori:[^78]
+Se la prestazione nell’ambito di un’analisi per il SARS-CoV-2 secondo l’allegato 6 numero 1 è eseguita da un fornitore di prestazioni in possesso di un numero di registro dei codici creditori (numero RCC), sono debitori della rimunerazione delle prestazioni secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal<sup>[^80]</sup> i seguenti assicuratori:[^81]
 
-- a. per le persone che dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal: la cassa malati secondo l’articolo 2 della legge del 26 settembre 2014[^79] sulla vigilanza sull’assicurazione malattie presso la quale è assicurata la persona testata;
+- a. per le persone che dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal: la cassa malati secondo l’articolo 2 della legge del 26 settembre 2014[^82] sulla vigilanza sull’assicurazione malattie presso la quale è assicurata la persona testata;
 - b. per le persone coperte contro malattia dall’assicurazione militare: l’assicurazione militare;
-- c.[^80] per le persone che non dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal e per le persone decedute: l’istituzione comune di cui all’articolo 18 LAMal.
+- c.[^83] per le persone che non dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal e per le persone decedute: l’istituzione comune di cui all’articolo 18 LAMal.
 
 <sup>2</sup> Se la prestazione nell’ambito di un’analisi per il SARS-CoV-2 secondo l’allegato 6 numero 1 è eseguita da un fornitore di prestazioni non in possesso di un numero RCC, è debitore della rimunerazione delle prestazioni il Cantone in cui è eseguito il prelievo del campione.
 
 <sup>3</sup>
 
-Per le analisi per il SARS-CoV-2 secondo l’allegato 6 numeri 1.1 e 1.4 eseguite dopo il risultato positivo di un’analisi di biologia molecolare aggregata o nell’ambito dello studio di un focolaio su ordine di un medico nonché per le analisi secondo l’allegato 6 numeri 3.1.1 lettera a e 3.2.1 lettera a, i fornitori di prestazioni possono scegliere quale debitore della rimunerazione delle prestazioni:[^81]
+Per le analisi per il SARS-CoV-2 secondo l’allegato 6 numeri 1.1 e 1.4 eseguite dopo il risultato positivo di un’analisi di biologia molecolare aggregata o nell’ambito dello studio di un focolaio su ordine di un medico nonché per le analisi secondo l’allegato 6 numeri 3.1.1 lettera a e 3.2.1 lettera a, i fornitori di prestazioni possono scegliere quale debitore della rimunerazione delle prestazioni:[^84]
 
 - a. l’assicuratore di cui al capoverso 1 che è debitore della rimunerazione delle prestazioni secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal; o
 - b. il Cantone in cui è eseguito il prelievo del campione per il SARS-CoV-2.
 
-<sup>4</sup> Se l’analisi per il SARS-CoV-2 è eseguita secondo l’allegato 6 numeri 2, 3.1.1 lettere b–d e 3.2.1 lettere b e c, è debitore della rimunerazione delle prestazioni il Cantone in cui è eseguito il prelievo del campione per il SARS-CoV-2.[^82]
+<sup>4</sup> Se l’analisi per il SARS-CoV-2 è eseguita secondo l’allegato 6 numeri 2, 3.1.1 lettere b–d e 3.2.1 lettere b e c, è debitore della rimunerazione delle prestazioni il Cantone in cui è eseguito il prelievo del campione per il SARS-CoV-2.[^85]
 
-###### Art. 26b[^83] Procedura se le prestazioni sono a carico dell’assicuratore
+###### Art. 26b[^86] Procedura se le prestazioni sono a carico dell’assicuratore
 
 <sup>1</sup> Se secondo l’articolo 26*a*capoversi 1 e 3 lettera a il debitore della rimunerazione delle prestazioni è l’assicuratore, i fornitori di prestazioni inviano all’assicuratore competente la fattura per le prestazioni secondo l’allegato 6 per persona testata di volta in volta o cumulando le prestazioni trimestralmente, al più tardi nove mesi dopo la fornitura delle prestazioni. La fattura può comprendere soltanto le prestazioni di cui all’allegato 6. L’invio avviene preferibilmente per via elettronica.
 
-<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando le posizioni 3186.00, 3188.00 e 3189.00 dell’allegato 3 dell’ordinanza del 29 settembre 1995<sup>[^84]</sup> sulle prestazioni (OPre).[^85]
+<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando le posizioni 3186.00, 3188.00 e 3189.00 dell’allegato 3 dell’ordinanza del 29 settembre 1995<sup>[^87]</sup> sulle prestazioni (OPre).[^88]
 
-<sup>3</sup> Gli assicuratori controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni secondo l’allegato 6. Nell’elaborazione dei dati osservano gli articoli 84–84*b* LAMal[^86].
+<sup>3</sup> Gli assicuratori controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni secondo l’allegato 6. Nell’elaborazione dei dati osservano gli articoli 84–84*b* LAMal[^89].
 
 <sup>4</sup> All’inizio di gennaio, aprile, luglio e ottobre comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di prestazioni e l’importo rimunerato. Annualmente, gli uffici esterni di revisione degli assicuratori esaminano le dichiarazioni e l’esistenza di opportuni controlli ai sensi del capoverso 3 e fanno rapporto all’UFSP. L’UFSP può esigere dagli assicuratori informazioni supplementari sugli importi rimunerati per fornitore di prestazioni.
 
@@ -425,17 +427,17 @@ Per le analisi per il SARS-CoV-2 secondo l’allegato 6 numeri 1.1 e 1.4 eseguit
 
 <sup>6</sup> Se la prestazione è stata fatturata indebitamente dal fornitore di prestazioni, l’assicuratore può esigere la restituzione delle rimunerazioni già versate. Con il pagamento della prestazione da parte della Confederazione secondo il capoverso 5, un eventuale diritto alla restituzione passa alla Confederazione. Gli assicuratori comunicano alla Confederazione i dati necessari per esercitare il diritto alla restituzione. I dati non possono contenere dati personali degni di particolare protezione.
 
-<sup>6bis</sup> e<sup>6ter</sup> ...[^87]
+<sup>6bis</sup> e<sup>6ter</sup> ...[^90]
 
 <sup>7</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative per la sua attività di assicuratore secondo l’articolo 26*a* capoversi 1 lettera c e 3 lettera a secondo l’onere. La tariffa oraria ammonta a 95 franchi e comprende le spese salariali, i contributi sociali e le spese infrastrutturali. Per le spese non incluse nelle spese amministrative per eventuali revisioni, adattamenti dei sistemi e interessi negativi sono rimunerati i costi effettivi.
 
 <sup>8</sup> Le fatture relative alle analisi per il SARS-CoV-2 che non soddisfano le condizioni di cui all’allegato 6 devono recare la menzione «Analisi per il SARS-CoV-2 su persone che non soddisfano i criteri di prelievo di campioni».
 
-###### Art. 26c[^88] Procedura se le prestazioni sono a carico del Cantone
+###### Art. 26c[^91] Procedura se le prestazioni sono a carico del Cantone
 
 <sup>1</sup> Se secondo l’articolo 26*a*capoversi 2, 3 lettera b e 4 il debitore della rimunerazione delle prestazioni è il Cantone, i fornitori di prestazioni inviano al Cantone competente la fattura cumulando le prestazioni trimestralmente, al più tardi nove mesi dopo la fornitura delle prestazioni. La fattura può comprendere soltanto le prestazioni di cui all’allegato 6. L’invio avviene preferibilmente per via elettronica.
 
-<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando la posizione 3186.00 dell’allegato 3 OPre[^89].
+<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando la posizione 3186.00 dell’allegato 3 OPre[^92].
 
 <sup>3</sup> I Cantoni controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni secondo l’allegato 6. Devono rispettare le disposizioni cantonali sulla protezione dei dati.
 
@@ -456,13 +458,13 @@ In caso di assemblee di società, l’organizzatore può disporre, a prescindere
 - a. per scritto o in forma elettronica; o
 - b. mediante un rappresentante indipendente designato dall’organizzatore.
 
-<sup>2</sup> La disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al più tardi quattro giorni prima della manifestazione.[^90]
+<sup>2</sup> La disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al più tardi quattro giorni prima della manifestazione.[^93]
 
-# Capitolo 4a:[^91] Provvedimenti per proteggere i lavoratori particolarmente a rischio
+# Capitolo 4a:[^94] Provvedimenti per proteggere i lavoratori particolarmente a rischio
 
 ###### Art. 27a
 
-<sup>1</sup> Il datore di lavoro permette ai lavoratori particolarmente a rischio di adempiere da casa i loro obblighi lavorativi. Adotta provvedimenti organizzativi e tecnici idonei a tal fine.[^92]
+<sup>1</sup> Il datore di lavoro permette ai lavoratori particolarmente a rischio di adempiere da casa i loro obblighi lavorativi. Adotta provvedimenti organizzativi e tecnici idonei a tal fine.[^95]
 
 <sup>2</sup> Se non è possibile adempiere da casa gli obblighi lavorativi abituali, il datore di lavoro assegna al lavoratore interessato, in deroga al contratto di lavoro e senza modifica della retribuzione, un lavoro alternativo equivalente che può essere svolto da casa.
 
@@ -483,7 +485,7 @@ Se, per motivi aziendali, è indispensabile la totale o parziale presenza sul po
 
 <sup>8</sup> I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
 
-<sup>9</sup> Al diritto all’indennità per perdita di guadagno per il coronavirus si applica l’articolo 2 capoverso 3<sup>quater</sup> dell’ordinanza COVID-19 perdita di guadagno del 20 marzo 2020<sup>[^93]</sup>.
+<sup>9</sup> Al diritto all’indennità per perdita di guadagno per il coronavirus si applica l’articolo 2 capoverso 3<sup>quater</sup> dell’ordinanza COVID-19 perdita di guadagno del 20 marzo 2020<sup>[^96]</sup>.
 
 <sup>10</sup>
 
@@ -499,50 +501,50 @@ Non sono considerate particolarmente a rischio:
 - a. le donne incinte vaccinate contro il COVID-19, durante 270 giorni a partire dalla vaccinazione completa;
 - b.
   le persone di cui al capoverso 10 che sono state contagiate dal SARS-CoV-2 e sono considerate guarite:
-  - 1. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: per 270 giorni a partire dall’11° giorno dopo la conferma del contagio,
-  - 2.[^94] in caso di analisi per gli anticorpi contro il SARS-CoV-2: per la durata di validità del relativo certificato (art. 34*a* cpv. 1 lett. c dell’ordinanza del 4 giugno 2021[^95] sui certificati COVID-19).[^96]
+  - 1.[^97] in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: per 180 giorni a partire dall’11° giorno dopo la conferma del contagio,
+  - 2.[^98] in caso di analisi per gli anticorpi contro il SARS-CoV-2: per la durata di validità del relativo certificato (art. 34*a* cpv. 1 lett. c dell’ordinanza del 4 giugno 2021[^99] sui certificati COVID-19).[^100]
 
 <sup>12</sup> Le patologie e anomalie genetiche di cui al capoverso 10 lettera b sono precisate nell’allegato 7 in base a criteri medici. L’elenco di questi criteri non è esaustivo. È fatta salva una valutazione clinica del rischio nel singolo caso, che può portare a classificare anche persone di cui al capoverso 11 tra quelle particolarmente a rischio.
 
 <sup>13</sup> Il DFI aggiorna costantemente l’allegato 7 in base allo stato delle conoscenze scientifiche.
 
-<sup>14</sup> ...[^97]
+<sup>14</sup> ...[^101]
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 2020[^98] è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 2020[^102] è abrogata.
 
-###### Art. 28a[^99] Disposizione transitoria della modifica dell’11 settembre 2020
+###### Art. 28a[^103] Disposizione transitoria della modifica dell’11 settembre 2020
 
 I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24 del diritto anteriore possono continuare a essere immessi in commercio fino al 30 giugno 2021.
 
-###### Art. 28b[^100] Disposizioni transitorie della modifica del 23 giugno 2021
+###### Art. 28b[^104] Disposizioni transitorie della modifica del 23 giugno 2021
 
-<sup>1</sup> ...[^101]
+<sup>1</sup> ...[^105]
 
 <sup>2</sup> I test autodiagnostici SARS-CoV-2 autorizzati in virtù dell’articolo 23*a* del diritto anteriore possono continuare a essere dispensati dalle farmacie, a condizione che siano soddisfatti i requisiti di cui all’articolo 24 capoverso 4<sup>bis</sup>lettera b.
 
-<sup>3</sup> ...[^102]
+<sup>3</sup> ...[^106]
 
-###### Art. 28c[^103]
+###### Art. 28c[^107]
 
 ###### Art. 29 Entrata in vigore e durata di validità
 
 <sup>1</sup> La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
 
-<sup>2</sup> Si applica fino al 13 settembre 2020.[^104]
+<sup>2</sup> Si applica fino al 13 settembre 2020.[^108]
 
-<sup>3</sup> ...[^105]
+<sup>3</sup> ...[^109]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021, fatto salvo il capoverso 5. [^106]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021, fatto salvo il capoverso 5. [^110]
 
-<sup>5</sup> L’articolo 27 ha effetto sino all’entrata in vigore delle disposizioni sullo svolgimento dell’assemblea generale di cui alla modifica del 19 giugno 2020[^107] del Codice delle obbligazioni[^108] (Diritto della società anonima), ma al massimo sino al 31 dicembre 2023. [^109]
+<sup>5</sup> L’articolo 27 ha effetto sino all’entrata in vigore delle disposizioni sullo svolgimento dell’assemblea generale di cui alla modifica del 19 giugno 2020[^111] del Codice delle obbligazioni[^112] (Diritto della società anonima), ma al massimo sino al 31 dicembre 2023. [^113]
 
-<sup>6</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2022, fatti salvi i capoversi 5 e 7.[^110]
+<sup>6</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2022, fatti salvi i capoversi 5 e 7.[^114]
 
-<sup>7</sup> L’articolo 27*a* e l’allegato 7 hanno effetto sino al 31 marzo 2022.[^111]
+<sup>7</sup> L’articolo 27*a* e l’allegato 7 hanno effetto sino al 31 marzo 2022.[^115]
 
 Allegato 1
 
@@ -586,22 +588,37 @@ Tutti gli Stati e regioni al di fuori dello spazio Schengen, tranne:
 
 Allegato 1a
 
-(art. 4 cpv. 2 lett. a e art. 5)
+(art. 4 cpv. 2 lett. a e a<sup>bis</sup>, nonché art. 5)
 
-# Persone vaccinate
+# Persone vaccinate e guarite
 
-- 1
+## 1 Persone vaccinate
+
+- 1.1
   Sono considerate vaccinate le persone che sono state vaccinate con un vaccino che:
   - a. è stato omologato in Svizzera ed è stato somministrato completamente secondo le raccomandazioni dell’UFSP;
   - b. è stato approvato dall’Agenzia europea per i medicinali per l’Unione europea ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - c. è stato approvato secondo la Lista per l’uso di emergenza dell’OMS ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
   - d. presenta comprovatamente la stessa composizione di un vaccino autorizzato secondo le lettere a, b o c, ma è immesso in commercio da un licenziatario con un altro nome, a condizione che la vaccinazione sia avvenuta in modo completo conformemente ai requisiti o alle raccomandazioni dello Stato in cui è stata effettuata.
-- 2 Il periodo durante il quale le persone vaccinate sono escluse dal divieto d’entrata di cui all’articolo 4 capoverso 1 è di 270 giorni a partire dalla vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione completa.
-- 3 La vaccinazione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 1 dell’ordinanza del 4 giugno 2021[^112] sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
-- 4
-  Sono ammesse anche attestazioni diverse da quelle di cui al numero 3, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere le seguenti informazioni:
+- 1.2 La durata di validità della vaccinazione è di 270 giorni a partire dalla vaccinazione completa o dopo una vaccinazione di richiamo dopo una vaccinazione completa; per il vaccino Ad26.COV2.S / Covid-19 Vaccine Janssen, la durata è di 270 giorni a partire dal 22° giorno dalla vaccinazione.
+- 1.3 La vaccinazione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 1 dell’ordinanza del 4 giugno 2021[^116] sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
+- 1.4
+  Sono ammesse anche attestazioni diverse da quelle di cui al numero 1.3, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere le seguenti informazioni:
   - a. la data della vaccinazione;
   - b. il vaccino somministrato.
+
+## 2 Persone guarite
+
+- 2.1
+  Una guarigione è valida durante il seguente lasso di tempo:
+  - a. in caso di analisi di biologia molecolare per il rilevamento del SARS-CoV-2: dall’11° al 180° giorno dalla conferma del contagio;
+  - b. nel caso di un test rapido Sars-CoV-2 per uso professionale o di un’analisi immunologica di laboratorio per il Sars-CoV-2, a meno che non si basi su un prelievo solo dalla cavità nasale o su un campione di saliva: dall’11° al 180° giorno dopo la conferma del contagio;
+  - c. nel caso di un test degli anticorpi contro il SARS-CoV-2: durante la validità del relativo certificato (art. 34*a* cpv. 1 lett. c dell’ordinanza sui certificati COVID-19).
+- 2.2 La guarigione può essere attestata mediante un certificato COVID-19 secondo l’articolo 1 lettera a numero 2 dell’ordinanza sui certificati COVID-19 o un certificato estero riconosciuto secondo la sezione 7 dell’ordinanza sui certificati COVID-19.
+- 2.3
+  Sono ammesse anche attestazioni diverse da quelle di cui al numero 2.2, purché corrispondano a una forma di attestazione attualmente consueta. Oltre al cognome, al nome e alla data di nascita del titolare, l’attestazione deve contenere una delle seguenti informazioni:
+  - a. la conferma del contagio, compresi il nome e l’indirizzo del servizio che ha rilasciato la conferma (centro di test, medico, farmacia, ospedale);
+  - b. la conferma della revoca dell’isolamento o la conferma della guarigione da parte di un medico.
 
 Allegato 2
 
@@ -671,7 +688,7 @@ Allegato 4
 - 48. Soluzioni per infusioni
 - 49. Sotrovimab
 
-## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^113]relativa ai dispositivi medici
+## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^117]relativa ai dispositivi medici
 
 - 1. Respiratori
 - 2. Apparecchi di monitoraggio per la medicina intensiva
@@ -686,7 +703,7 @@ Allegato 4
 
 ## 3. Dispositivi di protezione individuale e altri dispositivi
 
-### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanzadel 25 ottobre 2017[^114] sui DPI
+### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanzadel 25 ottobre 2017[^118] sui DPI
 
 - 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 - 2. Camici protettivi
@@ -746,16 +763,16 @@ Allegato 6
   - a.
     per il prelievo del campione:
     - 1.
-      dai seguenti fornitori di prestazioni secondo la LAMal[^115]:
+      dai seguenti fornitori di prestazioni secondo la LAMal[^119]:
       - – medici
       - – farmacisti
       - – ospedali
-      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^116] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
+      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^120] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
       - – case di cura
       - – organizzazioni di cure e d’aiuto a domicilio,
     - 2. da centri di test gestiti dal Cantone o su suo incarico,
     - 3. da istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale,
-    - 4. da assistenti secondo la LAI[^117];
+    - 4. da assistenti secondo la LAI[^121];
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 1.1.3
   Per le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo 153.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
@@ -1147,7 +1164,7 @@ Allegato 6
 | – per l’esecuzione di un’aggregazione centralizzata nei casi di cui al numero 3.2.1, per ogni campione aggregato | 18.50 fr. |
 | Per l’emissione del certificato di test COVID-19 | 2.50 fr. |
 
-### 3.3[^118] ...
+### 3.3[^122] ...
 
 ## 4 Limitazioni
 
@@ -1276,109 +1293,113 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^10]: RS 0.632.31
 [^11]: Abrogate dall’all. 2 n. 2 dell’O COVID-19 del 27 gen. 2021 sui provvedimenti nel settore del traffico internazionale viaggiatori, con effetto dal 8 feb. 2021 (RU 2021 61).
 [^12]: Nuovo testo giusta il n. I dell’O del 21 dic. 2020, in vigore dalle ore 13.00 del 21 dic. 2020 (RU 2020 6395).
-[^13]: Nuovo testo giusta l’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
-[^14]: Introdotto dall’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
-[^15]: Introdotto dall’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
-[^16]: Introdotto dall’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
-[^17]: Nuovo testo giusta l’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
-[^18]: Abrogati dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere, dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), con effetto dal 6 lug. 2020 (RU 2020 2611).
-[^19]: Abrogato dall’art. 6 n. 1 dell’O del 2 lug. 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, con effetto dal 6 lug. 2020 (RU 2020 2737).
+[^13]: Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 (RU 2022 182).
+[^14]: Introdotta dal n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 (RU 2022 182).
+[^15]: Introdotta dal n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 (RU 2022 182).
+[^16]: Nuovo testo giusta l’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
+[^17]: Introdotto dall’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (RU 2021 380). Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 (RU 2022 182).
+[^18]: Introdotto dall’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (RU 2021 380). Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 (RU 2022 182).
+[^19]: Introdotto dall’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
 [^20]: Nuovo testo giusta l’all. 3 dell’O del 23 giu. 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, in vigore dal 26 giu. 2021 (RU 2021 380).
-[^21]: RS 0.142.112.681
-[^22]: RS 0.632.31
-[^23]: Introdotto dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere, dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug. 2020 (RU 2020 2611).
-[^24]: RS 142.20
-[^25]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^26]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^27]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
-[^28]: RS 611.0
-[^29]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
-[^30]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
-[^31]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
-[^32]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^33]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
-[^34]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
-[^35]: Originario cpv. 1.
-[^36]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
-[^37]: RS 812.212.1
-[^38]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^39]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^40]: RS 812.213
-[^41]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 26 mag. 2021. Di detta modifica è tenuto conto in tutto il presente testo.
-[^42]: RS 818.101.25
-[^43]: RS 818.102.4
-[^44]: Introdotto dall’art. 18 dell’O del 30 giu. 2021 su un sistema di segnalazione di un possibile di contagio da coronavirus SARS-CoV-2 durante una manifestazione, in vigore dal 1° lug. 2021 al 30 giu. 2022 (RU 2021 411).
-[^45]: Introdotto dal n. I dell’O del 12 mar. 2021 (RU 2021 145). Abrogato dal n. I dell’O del 23 giu. 2021, con effetto dal 26 giu. 2021 (RU 2021 378).
-[^46]: Originario art. 23a. Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^47]: RS 930.115
-[^48]: RU 2020 2195
-[^49]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^50]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^51]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
-[^52]: RS 818.101
-[^53]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^54]: RS 831.20
-[^55]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^56]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^57]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^58]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^59]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^60]: Introdotto dal n. I dell’O del 12 mar. 2021 (RU 2021 145). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^61]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^62]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^63]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^64]: RS 818.101.1
-[^65]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) 21 dic. 2020 (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^66]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^67]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 507).
-[^68]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 507).
-[^69]: Introdotto dal n. I dell’O del 16 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 96).
-[^70]: Originario: art. 24e. Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^71]: Introdotto dall’all. n. 2 dell’O COVID-19 situazione particolare del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 97).
-[^72]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^73]: Nuovo testo giusta l’all. n. 1 dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
-[^74]: RS 832.10
-[^75]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
-[^76]: Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^21]: Abrogati dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere, dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), con effetto dal 6 lug. 2020 (RU 2020 2611).
+[^22]: Abrogato dall’art. 6 n. 1 dell’O del 2 lug. 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori, con effetto dal 6 lug. 2020 (RU 2020 2737).
+[^23]: Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 (RU 2022 182).
+[^24]: RS 0.142.112.681
+[^25]: RS 0.632.31
+[^26]: Introdotto dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere, dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug. 2020 (RU 2020 2611).
+[^27]: RS 142.20
+[^28]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^29]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^30]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^31]: RS 611.0
+[^32]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^33]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^34]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^36]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
+[^37]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
+[^38]: Originario cpv. 1.
+[^39]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
+[^40]: RS 812.212.1
+[^41]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^42]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^43]: RS 812.213
+[^44]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 26 mag. 2021. Di detta modifica è tenuto conto in tutto il presente testo.
+[^45]: RS 818.101.25
+[^46]: RS 818.102.4
+[^47]: Introdotto dall’art. 18 dell’O del 30 giu. 2021 su un sistema di segnalazione di un possibile di contagio da coronavirus SARS-CoV-2 durante una manifestazione, in vigore dal 1° lug. 2021 al 30 giu. 2022 (RU 2021 411).
+[^48]: Introdotto dal n. I dell’O del 12 mar. 2021 (RU 2021 145). Abrogato dal n. I dell’O del 23 giu. 2021, con effetto dal 26 giu. 2021 (RU 2021 378).
+[^49]: Originario art. 23a. Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^50]: RS 930.115
+[^51]: RU 2020 2195
+[^52]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^53]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^54]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
+[^55]: RS 818.101
+[^56]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^57]: RS 831.20
+[^58]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^59]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^60]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^61]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^62]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^63]: Introdotto dal n. I dell’O del 12 mar. 2021 (RU 2021 145). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^64]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^65]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^66]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^67]: RS 818.101.1
+[^68]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) 21 dic. 2020 (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^69]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^70]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 507).
+[^71]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 507).
+[^72]: Introdotto dal n. I dell’O del 16 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 96).
+[^73]: Originario: art. 24e. Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^74]: Introdotto dall’all. n. 2 dell’O COVID-19 situazione particolare del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 97).
+[^75]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^76]: Nuovo testo giusta l’all. n. 1 dell’O del 3 nov. 2021, in vigore dal 16 nov. 2021 (RU 2021 653).
 [^77]: RS 832.10
-[^78]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 507).
-[^79]: RS 832.12
-[^80]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 594).
-[^81]: Nuovo testo giusta il n. I dell’O del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 96).
-[^82]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
-[^83]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^84]: RS 832.112.31
-[^85]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
-[^86]: RS 832.10
-[^87]: Introdotti dal n. I dell’O del 12 mag. 2021 (RU 2021 274). Abrogati dal n. I dell’O del 25 ago. 2021, con effetto dal 1° ott. 2021 (RU 2021 507).
-[^88]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^89]: RS 832.112.31
-[^90]: Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
-[^91]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio) (RU 2021 5). Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 al 31 mar. 2022 (RU 2021 881; art. 29 cpv. 7).
-[^92]: Nuovo testo giusta l’all. n. 2 dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
-[^93]: RS 830.31
-[^94]: Nuovo testo giusta il n. III dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 al 31 mar. 2022 (RU 2022 99).
-[^95]: RS 818.102.2
-[^96]: Nuovo testo giusta l’all. n. 2 dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 31 gen. 2022 al 31 mar. 2022 (RU 2022 21).
-[^97]: Abrogato dall’all. n. 2 dell’O COVID-19 situazione particolare del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 97).
-[^98]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
-[^99]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
-[^100]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
-[^101]: Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).
-[^102]: Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).
-[^103]: Introdotto dal n. I dell’O del 25 ago. 2021 (RU 2021 507). Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).
-[^104]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
-[^105]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^106]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test) (RU 2020 3695). Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
-[^107]: RU 2020 4005
-[^108]: RS 220
-[^109]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
-[^110]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
-[^111]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
-[^112]: RS 818.102.2
-[^113]: RS 812.213
-[^114]: RS 930.115
-[^115]: RS 832.10
-[^116]: RS 832.102
-[^117]: RS 831.20
-[^118]: In vigore fino al 30 set. 2021 (RU 2021 507).
+[^78]: Introdotto dal n. I dell’O del 25 ago. 2021, in vigore dal 30 ago. 2021 (RU 2021 507).
+[^79]: Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^80]: RS 832.10
+[^81]: Nuovo testo giusta il n. I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 507).
+[^82]: RS 832.12
+[^83]: Nuovo testo giusta il n. I dell’O del 1° ott. 2021, in vigore dall’11 ott. 2021 (RU 2021 594).
+[^84]: Nuovo testo giusta il n. I dell’O del 16 feb. 2022, in vigore dal 17 feb. 2022 (RU 2022 96).
+[^85]: Nuovo testo giusta il n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
+[^86]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^87]: RS 832.112.31
+[^88]: Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 18 dic. 2021 (RU 2021 881).
+[^89]: RS 832.10
+[^90]: Introdotti dal n. I dell’O del 12 mag. 2021 (RU 2021 274). Abrogati dal n. I dell’O del 25 ago. 2021, con effetto dal 1° ott. 2021 (RU 2021 507).
+[^91]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^92]: RS 832.112.31
+[^93]: Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
+[^94]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio) (RU 2021 5). Nuovo testo giusta il n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 al 31 mar. 2022 (RU 2021 881; art. 29 cpv. 7).
+[^95]: Nuovo testo giusta l’all. n. 2 dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 25 gen. 2022 al 31 mar. 2022 (RU 2022 21).
+[^96]: RS 830.31
+[^97]: Nuovo testo giusta il n. I dell’O del 18 mar. 2022, in vigore dal 21 mar. 2022 al 31 mar. 2022 (RU 2022 182).
+[^98]: Nuovo testo giusta il n. III dell’O del 16 feb. 2022 (Scadenza dei certificati COVID-19 validi solo in Svizzera), in vigore dal 17 feb. 2022 al 31 mar. 2022 (RU 2022 99).
+[^99]: RS 818.102.2
+[^100]: Nuovo testo giusta l’all. n. 2 dell’O del 19 gen. 2022 (Proroga dei provvedimenti, abbreviazione della durata di validità dei certificati di vaccinazione e di guarigione, rinuncia alla registrazione dei dati di contatto, deroghe all’obbligo del certificato per membri di delegazioni internazionali, disposizioni particolari per gli esami federali di maturità e di maturità professionale), in vigore dal 31 gen. 2022 al 31 mar. 2022 (RU 2022 21).
+[^101]: Abrogato dall’all. n. 2 dell’O COVID-19 situazione particolare del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 97).
+[^102]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+[^103]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
+[^104]: Introdotto dal n. I dell’O del 23 giu. 2021, in vigore dal 26 giu. 2021 (RU 2021 378).
+[^105]: Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).
+[^106]: Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).
+[^107]: Introdotto dal n. I dell’O del 25 ago. 2021 (RU 2021 507). Abrogato dal n. I dell’O del 16 feb. 2022, con effetto dal 17 feb. 2022 (RU 2022 96).
+[^108]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
+[^109]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^110]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test) (RU 2020 3695). Nuovo testo giusta il n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
+[^111]: RU 2020 4005
+[^112]: RS 220
+[^113]: Introdotto dal n. I dell’O del 27 ott. 2021, in vigore dal 28 ott. 2021 (RU 2021 634).
+[^114]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
+[^115]: Introdotto dal n. I dell’O del 17 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 881).
+[^116]: RS 818.102.2
+[^117]: RS 812.213
+[^118]: RS 930.115
+[^119]: RS 832.10
+[^120]: RS 832.102
+[^121]: RS 831.20
+[^122]: In vigore fino al 30 set. 2021 (RU 2021 507).
