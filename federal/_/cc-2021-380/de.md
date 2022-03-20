@@ -3,18 +3,18 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Verordnung vom 23. Juni 2021 über Massnahmen zur Bekämpfung der Covid-19-Epidemie im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung internationaler Personenverkehr)"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220217-de-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220321/de/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220321-de-xml-6.xml"
 format: "akn"
 ---
 
 818.101.27
 
-Verordnung <br>über Massnahmen zur <br>Bekämpfung der Covid-19-Epidemie <br>im Bereich des internationalen Personenverkehrs
+Verordnung <br>über Massnahmen zur Bekämpfung der Covid‑19‑Epidemie im Bereich des internationalen Personenverkehrs
 
-(Covid-19-Verordnung internationaler Personenverkehr)**[^1]**
+(Covid-19-Verordnung internationaler Personenverkehr)[^1]
 
-vom 23. Juni 2021 (Stand am 17. Februar 2022)
+vom 23. Juni 2021 (Stand am 21. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -59,7 +59,7 @@ Massgebend für die Einstufung als Staat oder Gebiet mit einer besorgniserregend
 
 ###### Art. 3[^10] Verpflichtete Personen
 
-<sup>1</sup> Zur Erfassung von Kontaktdaten und soweit erforderlich von Gesundheitsdaten verpflichtet sind Personen, die aus einem Staat oder Gebiet nach Anhang 1 einreisen. [^11]
+<sup>1</sup> Zur Erfassung von Kontaktdaten und soweit erforderlich von Gesundheitsdaten verpflichtet sind Personen, die aus einem Staat oder Gebiet nach Anhang 1 einreisen.[^11]
 
 <sup>2</sup>
 
@@ -117,7 +117,7 @@ Sobald es Kenntnis von der Einreise einer mit Sars-CoV-2 infizierten Person erh�
 
 ###### Art. 8[^20] Testpflicht
 
-<sup>1</sup> Personen ab sechs Jahren, die aus einem Staat oder Gebiet nach Anhang 1 einreisen, müssen ein negatives Testergebnis vorweisen können. Die Anforderungen an die Tests sowie die Testnachweise werden in Anhang 2*a* geregelt. [^21]
+<sup>1</sup> Personen ab sechs Jahren, die aus einem Staat oder Gebiet nach Anhang 1 einreisen, müssen ein negatives Testergebnis vorweisen können. Die Anforderungen an die Tests sowie die Testnachweise werden in Anhang 2*a* geregelt.[^21]
 
 <sup>2</sup>
 
@@ -285,7 +285,7 @@ Gebiete in Liechtenstein:
 
 Anhang 2
 
-(Art. 9*a* Abs. 2<sup>ter</sup> Bst. e und f sowie 12 Abs. 2)
+(Art. 9*a* Abs. 1 Bst. e und f sowie 12 Abs. 2)
 
 # Geimpfte und genesene Personen
 
@@ -297,7 +297,7 @@ Anhang 2
   - b. über eine Zulassung der Europäischen Arzneimittelagentur für die Europäische Union verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde; oder
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
-- 1.2 Die Dauer der Gültigkeit einer Impfung beträgt 270 Tage ab der vollständig erfolgten Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 270 Tage ab dem 22. Tag nach erfolgter Impfung.
+- 1.2 Die Dauer der Gültigkeit einer Impfung beträgt 270 Tage ab der vollständig erfolgten Impfung oder nach einer Auffrischimpfung nach einer vollständigen Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 270 Tage ab dem 22. Tag nach erfolgter Impfung.
 - 1.3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^60] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
 - 1.4
   Der Nachweis kann auch anders als gemäss Ziffer 1.3 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
@@ -308,8 +308,9 @@ Anhang 2
 
 - 2.1
   Eine Genesung ist für die folgende Zeitdauer gültig:
-  - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2: vom 11. bis zum 270. Tag nach der Bestätigung der Ansteckung;
-  - b. im Falle einer Analyse auf Sars-CoV-2-Antikörper: während der Dauer der Gültigkeit des entsprechenden Zertifikats (Art. 34*a* Abs. 1 Bst. c der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^61]).
+  - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2: vom 11. bis zum 180. Tag nach der Bestätigung der Ansteckung;
+  - b. im Falle eines Sars-CoV-2-Schnelltests zur Fachanwendung oder einer laborbasierten immunologischen Analyse auf Sars-CoV-2, mit Ausnahme von Tests und Analysen, die auf einer Probenentnahme nur aus dem Nasenraum oder auf einer Speichelprobe basieren: vom 11. bis zum 180. Tag nach der Bestätigung der Ansteckung;
+  - c. im Falle einer Analyse auf Sars-CoV-2-Antikörper: während der Dauer der Gültigkeit des entsprechenden Zertifikats (Art. 34*a* Abs. 1 Bst. c der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^61]).
 - 2.2 Der Nachweis für Genesung kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 2 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021 oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
 - 2.3
   Der Nachweis kann auch anders als gemäss Ziffer 2.2 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person eine der folgenden Angaben enthalten:

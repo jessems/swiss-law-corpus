@@ -3,22 +3,22 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordonnance du 23 juin 2021 sur les mesures destinées à lutter contre la pandémie de COVID-19 dans le domaine du transport international de voyageurs (Ordonnance COVID-19 transport international de voyageurs)"
 lang: "fr"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220217/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220217-fr-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220321/fr/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220321-fr-xml-6.xml"
 format: "akn"
 ---
 
 818.101.27
 
-Ordonnance<br>sur les mesures destinées à lutter contre la pandémie<br>de COVID-19 dans le domaine du transport international<br>de voyageurs
+Ordonnance <br>sur les mesures destinées à lutter contre la pandémie de COVID‑19 dans le domaine du transport international de voyageurs
 
-(Ordonnance COVID-19 transport international de voyageurs)**[^1]**
+(Ordonnance COVID-19 transport international de voyageurs)[^1]
 
-du 23 juin 2021 (Etat le 17 février 2022)
+du 23 juin 2021 (État le 21 mars 2022)
 
 Le Conseil fédéral suisse,
 
-vu les art. 41, al. 1 et 3, et 79, al. 1, de la loi du 28 septembre 2012 sur les épidémies (LEp)[^2],[^3]
+vu les art. 41, al. 1 et 3, et 79, al. 1, de la loi du 28 septembre 2012 sur les épidémies (LEp)[^2]<sup>,</sup>[^3]
 
 arrête:
 
@@ -124,8 +124,8 @@ Dès qu’il a connaissance de l’entrée d’une personne infectée par le SAR
 Les personnes qui ne peuvent pas présenter de résultat de test négatif au sens de l’al. 1 lorsqu’elles entrent en Suisse doivent se faire tester immédiatement après leur arrivée:[^22]
 
 - a. par une analyse de biologie moléculaire pour le SARS-CoV-2, ou
-- b.[^23] par un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020<sup>[^24]</sup>, à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire, ou
-- c.[^25] par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats<sup>[^26]</sup>.
+- b.[^23] par un test rapide SARS-CoV-2 avec application par un professionnel visé à l’art. 24*a*, al. 1, de l’ordonnance 3 COVID-19 du 19 juin 2020[^24], à moins qu’il se base sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire, ou
+- c.[^25] par une analyse immunologique en laboratoire des antigènes du SARS-CoV-2 visée à l’art. 19, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^26].
 
 <sup>2bis</sup> …[^27]
 
@@ -285,7 +285,7 @@ Zones au Liechtenstein:
 
 Annexe 2
 
-(art. 9*a*, al. 2<sup>ter</sup>, let. e et f, et 12, al. 2)
+(art. 9*a*, al. 1, let. e et f, et 12, al. 2)
 
 # Personnes vaccinées et personnes guéries
 
@@ -297,7 +297,7 @@ Annexe 2
   - b. autorisé par l’Agence européenne des médicaments pour l’Union européenne et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée;
   - c. autorisé selon la liste des situations d’urgences de l’OMS et complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée, ou
   - d. dont il peut être prouvé qu’il a la même composition qu’un vaccin autorisé au sens des let. a, b ou c, mais qui est mis en circulation par un preneur de licence sous un autre nom et qui a été complètement administré, conformément aux prescriptions ou aux recommandations de l’État dans lequel la vaccination a été effectuée.
-- 1.2 La durée de validité d’une vaccination est de 270 jours à compter de la vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 270 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
+- 1.2 La durée de validité d’une vaccination est de 270 jours à compter de la vaccination complète ou de la vaccination de rappel suite à une vaccination complète; pour le vaccin Ad26.COV2.S / Covid-19 Vaccine Janssen, la durée est de 270 jours à compter du 22<sup>e</sup> jour suivant la vaccination.
 - 1.3 La vaccination peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 1, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^60] ou d’un certificat étranger reconnu au sens de la section 7 de l’ordonnance COVID-19 certificats.
 - 1.4
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 1.3. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir les informations suivantes:
@@ -308,8 +308,9 @@ Annexe 2
 
 - 2.1
   Une guérison est valable pendant la durée suivante:
-  - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2: du 11<sup>e</sup> au 270<sup>e</sup> jour à compter de la confirmation de l’infection;
-  - b. dans le cas d’une analyse des anticorps contre le SARS-CoV-2: durant la validité du certificat correspondant (art. 34*a*, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^61]).
+  - a. dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2: du 11<sup>e</sup> au 180<sup>e</sup> jour à compter de la confirmation de l’infection;
+  - b. dans le cas d’un test rapide SARS-CoV-2 avec application par un professionnel ou d’une analyse immunologique en laboratoire des antigènes du SARS-CoV-2, à moins qu’ils se basent sur un prélèvement d’échantillon provenant uniquement de la cavité nasale ou d’un test salivaire: du 11<sup>e</sup> au 180<sup>e</sup> jour à compter de la confirmation de l’infection;
+  - c. dans le cas d’une analyse des anticorps contre le SARS-CoV-2: durant la validité du certificat correspondant (art. 34*a*, al. 1, let. c, de l’ordonnance COVID-19 du 4 juin 2021 certificats[^61]).
 - 2.2 La guérison peut être prouvée au moyen du certificat COVID-19 au sens de l’art. 1, let. a, ch. 2, de l’ordonnance COVID-19 du 4 juin 2021 certificats ou d’un certificat étranger reconnu au sens de 7 de l’ordonnance COVID-19 certificats.
 - 2.3
   La preuve peut aussi être fournie d’une autre manière que selon le ch. 2.2. Elle doit correspondre à une forme actuellement usuelle. Outre le nom, le prénom et la date de naissance de la personne concernée, elle doit contenir une des informations suivantes:
