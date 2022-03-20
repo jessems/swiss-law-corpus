@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinance of 4 June 2021 on Certificates to Prove COVID-19 Vaccination, COVID-19 Recovery or a COVID-19 Test Result (COVID-19 Certificates Ordinance)"
 lang: "en"
-version: "2022-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220223/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220223-en-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220321/en/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220321-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinance <br>on Certificates to Prove COVID-19 Vaccination, <br>COVID-19 Recove
 
 (COVID-19 Certificates Ordinance)
 
-of 4 June 2021 (Status as of 23 February 2022)
+of 4 June 2021 (Status as of 21 March 2022)
 
 The Swiss Federal Council,
 
@@ -677,13 +677,13 @@ Annex 3
 
 ## 1 Start of validity and duration
 
-- 1.1 Start of validity: on the eleventh day after the positive result of a molecular biological analysis for Sars-CoV-2.
-- 1.2 Period of validity: 270 days from the date of the positive result referred to in number 1.1.
+- 1.1 Start of validity: on the 11th day after the first positive result.
+- 1.2 Period of validity: 180 days from the date of the positive result referred to in number 1.1.
 
 ## 2 Details on the disease and the date of recovery
 
-- 2.1 Disease from which the holder has recovered (COVID-19)
-- 2.2 Date of the first positive result of a molecular-biological analysis for Sars-CoV-2.
+- 2.1 Disease from which the holder has recovered (COVID-19).
+- 2.2 Date of the first positive result.
 - 2.3 Start of validity.
 - 2.4 End of validity.
 
