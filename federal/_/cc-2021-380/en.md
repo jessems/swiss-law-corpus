@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/380"
 title: "Ordinance of 23 June 2021 on Measures to Combat the COVID-19 epidemic in International Travel (COVID-19 Ordinance on International Travel)"
 lang: "en"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220217/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220217-en-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/380/20220321/en/xml/fedlex-data-admin-ch-eli-cc-2021-380-20220321-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -12,15 +12,15 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Ordinance <br>on Measures to Combat <br>the COVID-19 epidemic in <br>International Travel
+Ordinance <br>on Measures to Combat the COVID-19 epidemic in International Travel
 
-(COVID-19 Ordinance on International Travel)**[^1]**
+(COVID-19 Ordinance on International Travel)[^1]
 
-of 23 June 2021 (Status as of 17 February 2022)
+of 23 June 2021 (Status as of 21 March 2022)
 
 The Swiss Federal Council,
 
-on the basis of Articles 41 paragraphs 1 and 3 and 79 paragraph 1 of the <br>Epidemics Act of 28 September 2012[^2] (EpidA),[^3]
+on the basis of Articles 41 paragraphs 1 and 3 and 79 paragraph 1 of the Epidemics Act of 28 September 2012[^2] (EpidA),[^3]
 
 ordains:
 
@@ -126,8 +126,8 @@ As soon as it is notified that a person infected with Sars-CoV-2 has entered Swi
 Persons who are unable to provide proof of a negative test under paragraph 1 on entering Switzerland must immediately undergo one of the following tests on entry:[^22]
 
 - a. a molecular-biological analysis for Sars-CoV-2; or
-- b.[^23] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID-19 Ordinance 3 of 19 June 2020[^24] unless it is based on a sample taken solely from the nasal cavity or on a saliva sample;
-- c.[^25] a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID-19 Certificates Ordinance of 4 June 2021[^26].
+- b.[^23] a Sars-CoV-2 rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID‑19 Ordinance 3 of 19 June 2020[^24] unless it is based on a sample taken solely from the nasal cavity or on a saliva sample;
+- c.[^25] a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID‑19 Certificates Ordinance of 4 June 2021[^26].
 
 <sup>2bis</sup> …[^27]
 
@@ -141,7 +141,7 @@ Persons who are unable to provide proof of a negative test under paragraph 1 on 
 
 <sup>2</sup> Where a person has entered Switzerland from a country or region that does not have a variant of the virus of concern, the competent cantonal authority may take account of the duration of the person’s stay in that country or region when calculating the time to be spent in quarantine.
 
-<sup>3</sup> Persons required to quarantine on entry who have entered Switzerland from a country that is not specified in Annex 1 number 1 may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use in accordance with Article 24*a*paragraph 1 of COVID-19 Ordinance 3 of 19 June 2020[^32] or a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID-19 Certificates Ordinance of 4 June 2021[^33] and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine. The competent cantonal authority may, in justified cases, suspend the early termination of quarantine.[^34]
+<sup>3</sup> Persons required to quarantine on entry who have entered Switzerland from a country that is not specified in Annex 1 number 1 may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2, a Sars-CoV-2-rapid test for specialist use in accordance with Article 24*a* paragraph 1 of COVID‑19 Ordinance 3 of 19 June 2020[^32] or a laboratory immunological analysis for Sars-CoV-2 antigens in accordance with Article 19 paragraph 1 letter c of the COVID‑19 Certificates Ordinance of 4 June 2021[^33] and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine. The competent cantonal authority may, in justified cases, suspend the early termination of quarantine.[^34]
 
 <sup>3bis</sup> The persons mentioned in paragraph 3 may leave quarantine in order to be tested. When doing so, they must wear a face mask and maintain a distance of at least 1.5 metres from other persons.[^35]
 
@@ -153,7 +153,7 @@ Persons who are unable to provide proof of a negative test under paragraph 1 on 
 
 The following persons are exempt from the requirement to be tested under Article 8 and to quarantine from the requirement to under Article 9:
 
-- a.[^37] ...
+- a.[^37] …
 - b. persons who in the course of their professional activities transport passengers or goods across borders;
 - c.[^38] …
 - d. persons who travel through Switzerland without stopping;
@@ -170,7 +170,7 @@ The following persons are also exempt from the requirement to be tested in Artic
 - b. persons who can prove that they are unable on medical grounds to take a Sars-CoV-2 test;
 - c.[^42] persons who enter Switzerland from a region listed in Annex 1*a*, provided the country or region concerned is not listed in Annex 1 number 1;
 - d.[^43] persons whose activity in Switzerland is essential to maintain the proper functioning of institutional beneficiaries in terms of Article 2 paragraph 1 of the Host State Act of 22 June 2007[^44] and who can prove this by providing confirmation from the Federal Department of Foreign Affairs (FDFA);
-- e.[^45] persons whose activity in Switzerland is essential to maintain Switzerland's diplomatic and consular relations and who can prove this by providing confirmation from the FDFA.
+- e.[^45] persons whose activity in Switzerland is essential to maintain Switzerland’s diplomatic and consular relations and who can prove this by providing confirmation from the FDFA.
 
 <sup>2bis</sup> …[^46]
 
@@ -183,13 +183,13 @@ The quarantine requirement in accordance with Article 9 does not apply to the fo
   - 1. the proper functioning of the health service,
   - 2. public security and order,
   - 3. the proper functioning of institutional beneficiaries in terms of Article 2 paragraph 1 of the Host State Act,
-  - 4. Switzerland's diplomatic and consular relations;
+  - 4. Switzerland’s diplomatic and consular relations;
 - b. persons who as transit passengers have spent less than 24 hours in a country or region specified in Annex 1;
 - c. persons who re-enter Switzerland after participating in an event in a country or region specified in Annex 1, provided they can prove that their participation and stay took place in compliance with a specific precautionary measures plan; participation in an event includes in particular participation on a professional basis in a sporting competition, cultural event or specialist conference;
 - d. persons who enter Switzerland from a country or region specified in Annex 1 in order to participate in an event in Switzerland; participation in an event includes in particular participation on a professional basis in a sporting competition, cultural event or specialist conference;
 - e. and f.[^47] …[^48]
 
-<sup>3</sup> The exemptions under paragraphs 1–2<sup>ter</sup> do not apply to persons displaying symptoms of COVID-19, unless the person concerned can provide certified medical evidence that the symptoms have a different cause.[^49]
+<sup>3</sup> The exemptions under paragraphs 1–2<sup>ter</sup> do not apply to persons displaying symptoms of COVID‑19, unless the person concerned can provide certified medical evidence that the symptoms have a different cause.[^49]
 
 <sup>4</sup> The competent cantonal authority may in justified cases permit further exemptions from the requirement to be tested and to quarantine or may relax certain conditions.
 
@@ -287,7 +287,7 @@ Regions in Liechtenstein:
 
 Annex 2
 
-(Art. 9*a* para. 2<sup>ter</sup> lets e and f and 12 para. 2)
+(Art. 9*a* para. 1 lets e and f and 12 para. 2)
 
 # Persons who have been vaccinated and who have recovered
 
@@ -299,8 +299,8 @@ Annex 2
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - c. is authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - d. has been shown to have the same composition as a vaccine licensed under letter a or b but marketed by a licence holder under a different name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
-- 1.2 The vaccination is regarded as being effective for 270 days from the date on which it was administered in full; the Janssen Ad26.COV2.S / Covid-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
-- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Certificates Ordinance of 4 June 2021[^60] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
+- 1.2 The vaccination is regarded as being effective for 270 days from the date on which it was administered in full or from the date of a booster vaccination following vaccination in full; the Janssen Ad26.COV2.S / Covid‑19 vaccine is regarded as being effective for 270 days from the 22<sup>nd</sup> day after it was administered in full.
+- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID‑19 Certificates Ordinance of 4 June 2021[^60] or a recognised foreign certificate in accordance with Section 7 of the COVID‑19 Certificates Ordinance.
 - 1.4
   Proof may also be provided in a different form from that in number 1.3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
@@ -310,9 +310,10 @@ Annex 2
 
 - 2.1
   Recovery is valid for the following duration:
-  - a. when based on a molecular-biological analysis for Sars-CoV-2: from the eleventh to the 270th day after confirmation of infection;
-  - b. when based on an analysis for Sars-CoV-2 antibodies: for the term of validity of the certificate concerned (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^61]).
-- 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 2 of the COVID-19 Certificates Ordinance of 4 June 2021 or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Certificates Ordinance.
+  - a. when based on a molecular-biological analysis for Sars-CoV-2: from the eleventh to the 280<sup>th</sup> day after confirmation of infection;
+  - b. in the case of a Sars-CoV-2 rapid test for specialist use or a laboratory-based immunological analysis for Sars-CoV-2, with the exception of tests and analyses based on a sample taken solely from the nasal cavity or on a saliva sample: from the 11<sup>th</sup> to the 180<sup>th</sup> day following confirmation of the infection;
+  - c. when based on an analysis for Sars-CoV-2 antibodies: for the term of validity of the certificate concerned (Art. 34*a* para. 1 let. c of the COVID‑19 Ordinance on Certificates of 4 June 2021[^61]).
+- 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 2 of the COVID‑19 Certificates Ordinance of 4 June 2021 or a recognised foreign certificate in accordance with Section 7 of the COVID‑19 Certificates Ordinance.
 - 2.3
   Proof may also be provided in a different form from that in number 2.2. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. confirmation of the infection including the name and address of the confirming body (test centre, doctor, pharmacy, hospital);
@@ -341,7 +342,7 @@ Annex 3
 
 # Amendment of another enactment
 
-...[^62]
+…[^62]
 
 [^1]: RU 2021 380 Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
 [^2]: SR 818.101
@@ -354,12 +355,12 @@ Annex 3
 [^9]: Amended by No I of the O of 1 Oct. 2021, in force since 4 Oct. 2021 (AS 2021 591).
 [^10]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
 [^11]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 98).
-[^12]: The platform for recording contact data for travellers can be accessed at https://swissplf.admin.ch
+[^12]: The platform for recording contact data for travellers can be accessed at https://swissplf.admin.ch.
 [^13]: Amended by No I of the O of 3 Dec. 2021, in force since 4 Dec. 2021 (AS 2021 814).
 [^14]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
 [^15]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
 [^16]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
-[^17]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch
+[^17]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch.
 [^18]: Amended by No I of the O of 19 Jan. 2022, in force since 22 Jan. 2022 (AS 2022 19).
 [^19]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 98).
 [^20]: Amended by No I of the O of 17 Sept. 2021, in force since 20 Sept. 2021 (AS 2021 563).
