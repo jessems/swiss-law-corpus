@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220315/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220315-en-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220321/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220321-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 15 March 2022)
+of 19 June 2020 (Status as of 21 March 2022)
 
 The Swiss Federal Council,
 
@@ -74,26 +74,28 @@ The following persons shall be refused entry for a period of stay of up to three
 
 The following persons are exempt from this ban on entry:
 
-- a. persons who prove that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated is regulated in Annex 1*a*; or
-- b. persons who provide credible evidence that they are in a situation of special necessity.[^13]
+- [tab] a.[^13] persons who prove that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated, the period for which the vaccination is valid, and the accepted forms of proof are regulated in Annex 1*a*number 1;
+- a<sup>bis</sup>.[^14] persons who prove that they have been infected with Sars-CoV-2 and have recovered; the period for which exemption is valid and the accepted forms of proof are regulated in Annex 1*a* number 2;
+- b. persons who provide credible evidence that they are in a situation of special necessity;
+- c.[^15] persons under the age of 18.[^16]
 
-<sup>2bis</sup> Children under the age of 18 who enter Switzerland accompanied by an adult who meets the requirements of paragraph 2 letter a are not required to prove that they have been vaccinated.[^14]
+<sup>2bis</sup> ...[^17]
 
-<sup>2ter</sup> The exception in paragraph 2 letter a does not apply to persons who wish to enter Switzerland from a country or region listed in Annex 1 number 2.[^15]
+<sup>2ter</sup> The exemptions under paragraph 2 letters a, a<sup>bis</sup> and c do not apply to persons who wish to enter Switzerland from a country or region listed in Annex 1 number 2.[^18]
 
-<sup>2quater</sup> The State Secretariat for Migration (SEM) shall issue the required directives on exceptions to the ban on entry.[^16]
+<sup>2quater</sup> The State Secretariat for Migration (SEM) shall issue the required directives on exceptions to the ban on entry.[^19]
 
 <sup>3</sup> Decisions taken by the competent authorities may be enforced immediately. Article 65 of the FNIA applies *mutatis mutandis*. An appeal may be filed against the SEM decision within 30 days of notification. The appeal does not have suspensive effect.
 
 <sup>4</sup> The criminal provisions of Article 115 FNIA apply *mutatis mutandis*. In the event of any violation of the provision on entry, a ban on entry may also be imposed.
 
-###### Art. 5[^17] Updating the annexes
+###### Art. 5[^20] Updating the annexes
 
 The Federal Department of Justice and Police (FDJP) shall update Annexes 1 and 1*a* continuously in consultation with the Federal Department of Home Affairs (FDHA) and the Federal Department of Foreign Affairs (FDFA).
 
-###### Art. 6 and 7[^18]
+###### Art. 6 and 7[^21]
 
-###### Art. 8[^19]
+###### Art. 8[^22]
 
 ###### Art. 9 Provisions on cross-border movements of persons and goods
 
@@ -103,13 +105,13 @@ The Federal Department of Justice and Police (FDJP) shall update Annexes 1 and 1
 
 <sup>3</sup> Restrictions on cross-border movements of persons are set out in Annex 2.
 
-###### Art. 10[^20] Granting of visas
+###### Art. 10[^23] Granting of visas
 
-Foreign nationals who wish to enter Switzerland from a high-risk country or from a high-risk region and who do not fall within the scope of the AFMP[^21] or the EFTA Convention[^22] shall not be granted a Schengen visa for periods of stay of up to three months that do not require a permit and do not involve gainful employment. Exempted from the foregoing are applications from persons under Article 4 paragraphs 2 and 2<sup>bis</sup>.
+Foreign nationals who wish to enter Switzerland from a high-risk country or from a high-risk region and who do not fall within the scope of the AFMP[^24] or the EFTA Convention[^25] shall not be granted a Schengen visa for periods of stay of up to three months that do not require a permit and do not involve gainful employment. Exempted from the foregoing are applications from persons under Article 4 paragraph 2.
 
-###### Art. 10a[^23] Extension of deadlines
+###### Art. 10a[^26] Extension of deadlines
 
-<sup>1</sup> Foreign nationals who have been prevented from acting within the deadlines laid down in Articles 47 or 61 FNIA[^24] because of measures in connection with the coronavirus may carry out the act required at any time while this Ordinance remains in force.
+<sup>1</sup> Foreign nationals who have been prevented from acting within the deadlines laid down in Articles 47 or 61 FNIA[^27] because of measures in connection with the coronavirus may carry out the act required at any time while this Ordinance remains in force.
 
 <sup>2</sup> By carrying out the required act, they shall achieve the position that would have been achieved had they acted within the prescribed deadline.
 
@@ -121,11 +123,11 @@ Foreign nationals who wish to enter Switzerland from a high-risk country or from
 
 <sup>1</sup> Medicinal products, medical devices and protective equipment (essential medical goods) that are important and urgently needed to prevent and combat the coronavirus (COVID-19) are the goods listed in Annex 4.
 
-<sup>2</sup> The Federal Department of Home Affairs (FDHA) is responsible for the list and shall update the same regularly in consultation with the Interdepartmental Working Group on Medical Goods in accordance with Article 12 and the Spiez Laboratory.[^25]
+<sup>2</sup> The Federal Department of Home Affairs (FDHA) is responsible for the list and shall update the same regularly in consultation with the Interdepartmental Working Group on Medical Goods in accordance with Article 12 and the Spiez Laboratory.[^28]
 
 <sup>3</sup>
 
-The Federal Office of Public Health (FOPH) shall define the goods that need to be procured and how they should be used. Based on these terms of reference, the FOPH shall determine the quantities required in consultation with:[^26]
+The Federal Office of Public Health (FOPH) shall define the goods that need to be procured and how they should be used. Based on these terms of reference, the FOPH shall determine the quantities required in consultation with:[^29]
 
 - a. the Interdepartmental Working Group on Medical Goods: for active substances and drugs, medical devices, personal protective equipment and other equipment;
 - b. the Spiez Laboratory: for COVID-19 tests and associated reagents.
@@ -144,7 +146,7 @@ The Interdepartmental Working Group on Medical Goods shall comprise as a minimum
 - f. the Armed Forces Pharmacy;
 - g. the Coordinated Medical Services (CMS).
 
-<sup>2</sup> The Federal Council CMS delegate chairs the working group.[^27]
+<sup>2</sup> The Federal Council CMS delegate chairs the working group.[^30]
 
 ###### Art. 13 Duty to report
 
@@ -164,13 +166,13 @@ The Interdepartmental Working Group on Medical Goods shall comprise as a minimum
 
 <sup>4</sup> The responsible authorities may delegate the procurement of essential medical goods to third parties.
 
-<sup>5</sup> When procuring essential medical goods, the Armed Forces Pharmacy may take calculated risks and diverge from the provisions of existing directives and the Financial Budget Act of 7 October 2005[^28] in relation to risks, such as prepayment without security or currency hedging.
+<sup>5</sup> When procuring essential medical goods, the Armed Forces Pharmacy may take calculated risks and diverge from the provisions of existing directives and the Financial Budget Act of 7 October 2005[^31] in relation to risks, such as prepayment without security or currency hedging.
 
 <sup>6</sup> The Armed Forces Pharmacy manages the procured essential medical goods as instructed by the Interdepartmental Working Group on Medical Goods.
 
 ###### Art. 15 Allocation of essential medical goods
 
-<sup>1</sup> The cantons shall submit requests for allocation to the ResMaB as required.[^29]
+<sup>1</sup> The cantons shall submit requests for allocation to the ResMaB as required.[^32]
 
 <sup>2</sup> Allocation shall be made continuously based on the supply situation and the current number of cases in each canton.
 
@@ -200,7 +202,7 @@ The Confederation may sell the essential medical goods on the market in return f
 
 <sup>4</sup> The cantons shall bear the costs of distributing these essential medical goods within the canton.
 
-<sup>5</sup> If the procured goods become freely available in the market again, the Confederation may sell its stocks at market prices.[^30]
+<sup>5</sup> If the procured goods become freely available in the market again, the Confederation may sell its stocks at market prices.[^33]
 
 ###### Art. 19 Requisitioning
 
@@ -218,29 +220,29 @@ The Confederation may sell the essential medical goods on the market in return f
 
 <sup>1</sup> Medicinal products that are manufactured with active substances under Annex 5 for the treatment of COVID-19 patients may, provided an application for authorisation of a medicinal product containing one of these active substances has been filed, be placed on the market without authorisation pending Swissmedic’s decision on authorisation. When examining applications for authorisation, Swissmedic may permit a relaxation of the relevant requirements for such medicinal products under the law on therapeutic products on the basis of a risk-benefit analysis.
 
-<sup>2</sup> Amendments to the authorisation for a medicinal product authorised in Switzerland containing an active substance under Annex 4 number 1 on the basis of which the medicinal product can be used to treat COVID-19 patients in Switzerland may be made immediately after filing a corresponding amendment application and pending Swissmedic’s decision on authorisation. Swissmedic may, on the basis of a risk-benefit analysis, permit a relaxation of the relevant requirements under the law on therapeutic products for amendments to the authorisation of medicinal products containing an active substance listed in Annex 4 number 1.[^31]
+<sup>2</sup> Amendments to the authorisation for a medicinal product authorised in Switzerland containing an active substance under Annex 4 number 1 on the basis of which the medicinal product can be used to treat COVID-19 patients in Switzerland may be made immediately after filing a corresponding amendment application and pending Swissmedic’s decision on authorisation. Swissmedic may, on the basis of a risk-benefit analysis, permit a relaxation of the relevant requirements under the law on therapeutic products for amendments to the authorisation of medicinal products containing an active substance listed in Annex 4 number 1.[^34]
 
-<sup>3</sup> The FDHA shall regularly update the list in Annex 5.[^32]
+<sup>3</sup> The FDHA shall regularly update the list in Annex 5.[^35]
 
 <sup>4</sup> Swissmedic may on the basis of a risk-benefit analysis permit changes to the manufacturing process approved within the framework of the authorisation of medicinal products used to prevent and treat COVID-19 in Switzerland. It shall specify criteria according to which the person responsible for technical matters may grant an early market release for medicinal products used to prevent and treat COVID-19 in Switzerland.
 
-<sup>5</sup> In derogation from Article 9*a* paragraph 1 letter c of the Therapeutic Products Act of 15 December 2000, temporary authorisations may be issued even if an authorised equivalent medicinal product that can be used as an alternative is available in Switzerland, provided the authorisations serve to guarantee the supply of medicinal products to prevent and combat the coronavirus in Switzerland.[^33]
+<sup>5</sup> In derogation from Article 9*a* paragraph 1 letter c of the Therapeutic Products Act of 15 December 2000, temporary authorisations may be issued even if an authorised equivalent medicinal product that can be used as an alternative is available in Switzerland, provided the authorisations serve to guarantee the supply of medicinal products to prevent and combat the coronavirus in Switzerland.[^36]
 
 ###### Art. 22 Exceptions to the provisions on the import of medicinal products
 
-<sup>1</sup> Following the submission of a authorisation application for a medicinal product containing active substances listed in Annex 5 for the treatment of Covid 19 patients, the applicant may import the medicinal product prior to its authorisation or entrust the import of the medicinal product to a company with a wholesale or import licence.[^34]
+<sup>1</sup> Following the submission of a authorisation application for a medicinal product containing active substances listed in Annex 5 for the treatment of Covid 19 patients, the applicant may import the medicinal product prior to its authorisation or entrust the import of the medicinal product to a company with a wholesale or import licence.[^37]
 
-<sup>1bis</sup> Pharmacists that have pharmaceutical responsibility in a hospital pharmacy may import non-authorised medicinal products with active substances under Annex 5 for the treatment of COVID-19 patients. A company with a wholesale or import licence may be instructed to import such medicinal products.[^35]
+<sup>1bis</sup> Pharmacists that have pharmaceutical responsibility in a hospital pharmacy may import non-authorised medicinal products with active substances under Annex 5 for the treatment of COVID-19 patients. A company with a wholesale or import licence may be instructed to import such medicinal products.[^38]
 
-<sup>2</sup> Notice of each import under paragraph 1<sup>bis</sup> must be given to Swissmedic within 10 days of the arrival of goods.[^36]
+<sup>2</sup> Notice of each import under paragraph 1<sup>bis</sup> must be given to Swissmedic within 10 days of the arrival of goods.[^39]
 
 <sup>3</sup> In order to prevent and treat COVID-19 in Switzerland, Swissmedic may allow the temporary placing on the market of a medicinal product as a short-term solution for the temporary non-availability of an identical medicinal product authorised in Switzerland, provided no essentially identical medicinal product is authorised and available in Switzerland.
 
-<sup>4</sup> After submitting its application for authorisation for a COVID-19 vaccine and for an operating licence under Article 10 paragraph 1 letter b of the Therapeutic Products Act of 15 December 2000, the applicant may instruct a company with a wholesale or import licence to import the COVID-19 vaccine before its authorisation and to store the vaccine until authorisation is granted. The company instructed must comply with the international rules on good distribution practice in accordance with Annex 4 of the Medicinal Products Licensing Ordinance of 14 November 2018[^37].[^38]
+<sup>4</sup> After submitting its application for authorisation for a COVID-19 vaccine and for an operating licence under Article 10 paragraph 1 letter b of the Therapeutic Products Act of 15 December 2000, the applicant may instruct a company with a wholesale or import licence to import the COVID-19 vaccine before its authorisation and to store the vaccine until authorisation is granted. The company instructed must comply with the international rules on good distribution practice in accordance with Annex 4 of the Medicinal Products Licensing Ordinance of 14 November 2018[^40].[^41]
 
-###### Art. 23 Exceptions for medical devices[^39]
+###### Art. 23 Exceptions for medical devices[^42]
 
-<sup>1</sup> In response to an application, Swissmedic may authorise the placing on the market and use of medical devices that have not undergone a conformity assessment procedure in accordance with Article 23 the Medical Devices Ordinance of 1 July 2020[^40][^41] (MedDO), provided their use for preventing and combating the coronavirus in Switzerland is in the interests of public health or patient safety or health and provided, taking account of their intended purpose, their fulfilment of the essential requirements and their effectiveness and performance are adequately proven.
+<sup>1</sup> In response to an application, Swissmedic may authorise the placing on the market and use of medical devices that have not undergone a conformity assessment procedure in accordance with Article 23 the Medical Devices Ordinance of 1 July 2020[^43][^44] (MedDO), provided their use for preventing and combating the coronavirus in Switzerland is in the interests of public health or patient safety or health and provided, taking account of their intended purpose, their fulfilment of the essential requirements and their effectiveness and performance are adequately proven.
 
 <sup>2</sup> When assessing the risks under paragraph 1, Swissmedic shall in particular take account of the procurement needs identified by the FOPH for preventing and combating the coronavirus in Switzerland.
 
@@ -255,15 +257,15 @@ Facemasks which have not undergone a conformity assessment procedure under Artic
 
 <sup>5</sup> Facemasks placed on the market in accordance with paragraph 3<sup>bis</sup> may not be used in hospitals or medical practices by persons in direct contact with patients.
 
-<sup>5bis</sup> The SwissCovid app as specified in the Ordinance of 24 June 2020[^42] on the Proximity Tracing System for the Coronavirus Sars-CoV-2 and as specified in the Ordinance of 30 June 2021[^43] on a Notification System for possible Infection with the Coronavirus Sars-CoV-2 at Events is not subject to the provisions on the conformity assessment of medical devices.[^44]
+<sup>5bis</sup> The SwissCovid app as specified in the Ordinance of 24 June 2020[^45] on the Proximity Tracing System for the Coronavirus Sars-CoV-2 and as specified in the Ordinance of 30 June 2021[^46] on a Notification System for possible Infection with the Coronavirus Sars-CoV-2 at Events is not subject to the provisions on the conformity assessment of medical devices.[^47]
 
 <sup>6</sup> The obligations in relation to product surveillance under the MedDO, in particular to collecting reports of incidents, continue to apply.
 
-###### Art. 23a[^45]
+###### Art. 23a[^48]
 
-###### Art. 23b[^46] Exception for FFP masks
+###### Art. 23b[^49] Exception for FFP masks
 
-<sup>1</sup> FFP masks that do not comply with the principles and procedures for conformity assessment under Article 3 paragraph 2 of the PPE Ordinance of 25 October 2017[^47] (PPEO) and whose non-compliance with these principles and procedure has not been approved based on Article 24 paragraph 3 in its version of 22 June 2020<sup>[^48]</sup> may not be placed on the market.
+<sup>1</sup> FFP masks that do not comply with the principles and procedures for conformity assessment under Article 3 paragraph 2 of the PPE Ordinance of 25 October 2017[^50] (PPEO) and whose non-compliance with these principles and procedure has not been approved based on Article 24 paragraph 3 in its version of 22 June 2020<sup>[^51]</sup> may not be placed on the market.
 
 <sup>2</sup>
 
@@ -274,54 +276,54 @@ FFP masks under paragraph 1 held in federal and cantonal stocks may be supplied 
 
 <sup>3</sup> Product information in at least one official language or in English must be available when the masks are supplied. It must be ensured that the user is able to use the product in accordance with the relevant provisions.
 
-###### Art. 24[^49] Sars-CoV-2 rapid tests for specialist use and the supply and use of Sars-CoV-2 self-tests[^50]
+###### Art. 24[^52] Sars-CoV-2 rapid tests for specialist use and the supply and use of Sars-CoV-2 self-tests[^53]
 
 <sup>1</sup>
 
-Non-automated single-patient rapid tests for direct detection of Sars-CoV-2 (Sars-CoV-2 rapid tests) for specialist use may only be carried out in the following facilities:[^51]
+Non-automated single-patient rapid tests for direct detection of Sars-CoV-2 (Sars-CoV-2 rapid tests) for specialist use may only be carried out in the following facilities:[^54]
 
-- a. laboratories licensed under Article 16 of the Epidemics Act of 28 September 2012[^52] (EpidA) and sample collection stations that they operate;
-- b.[^53] medical practices, pharmacies and hospitals, homes for the elderly and care homes and socio-medical institutions, and test centres operated by or on behalf of the canton.
+- a. laboratories licensed under Article 16 of the Epidemics Act of 28 September 2012[^55] (EpidA) and sample collection stations that they operate;
+- b.[^56] medical practices, pharmacies and hospitals, homes for the elderly and care homes and socio-medical institutions, and test centres operated by or on behalf of the canton.
 
-<sup>1bis</sup> They may also be carried out in and by organisations that provide nursing services and other assistance at home as well as by assistants as defined in the Federal Act of 19 June 1959[^54] on Invalidity Insurance (InvIA).[^55]
+<sup>1bis</sup> They may also be carried out in and by organisations that provide nursing services and other assistance at home as well as by assistants as defined in the Federal Act of 19 June 1959[^57] on Invalidity Insurance (InvIA).[^58]
 
-<sup>2</sup> Sars-CoV-2 rapid tests may also be carried out at a location outside the facilities mentioned in paragraph 1 provided a laboratory manager, a doctor or a pharmacist accepts responsibility for complying with the requirements of this article and Articles 24*a* and 24*b*.[^56]
+<sup>2</sup> Sars-CoV-2 rapid tests may also be carried out at a location outside the facilities mentioned in paragraph 1 provided a laboratory manager, a doctor or a pharmacist accepts responsibility for complying with the requirements of this article and Articles 24*a* and 24*b*.[^59]
 
-<sup>3</sup> If facilities under paragraph 1 letter a offer Sars-CoV-2 rapid tests at a location outside the facilities, they must notify the canton of their offer.[^57]
+<sup>3</sup> If facilities under paragraph 1 letter a offer Sars-CoV-2 rapid tests at a location outside the facilities, they must notify the canton of their offer.[^60]
 
 <sup>4</sup>
 
-Facilities under paragraphs 1 letter b and 1<sup>bis</sup> may carry out Sars-CoV-2 rapid tests for specialist use without a licence under Article 16 EpidA and outside closed systems provided they comply with the following conditions:[^58]
+Facilities under paragraphs 1 letter b and 1<sup>bis</sup> may carry out Sars-CoV-2 rapid tests for specialist use without a licence under Article 16 EpidA and outside closed systems provided they comply with the following conditions:[^61]
 
 - a. Suitable safety measures and precautionary measures plans to protect persons, animals, the environment and biological diversity have been prepared and implemented.
-- b.[^59] The tests are only carried out by persons specifically trained for this purpose according to the instructions provided by the test manufacturer.
+- b.[^62] The tests are only carried out by persons specifically trained for this purpose according to the instructions provided by the test manufacturer.
 - c. The test results are interpreted under the supervision of persons with the required expertise; external experts may also be consulted.
 - d. The facilities keep records that permit the traceability and prove the quality of the test systems used. The records must be preserved.
 - e. The facilities are authorised by the canton to carry out such tests.
 
-<sup>4bis</sup> Sars-CoV-2 rapid tests for self-testing by the public (Sars-CoV-2 self-tests) may be supplied and used if they are intended for self-testing by the manufacturer and certified accordingly.[^60]
+<sup>4bis</sup> Sars-CoV-2 rapid tests for self-testing by the public (Sars-CoV-2 self-tests) may be supplied and used if they are intended for self-testing by the manufacturer and certified accordingly.[^63]
 
-<sup>5</sup> Sars-CoV-2 rapid tests are direct detection methods that detect the antigens to Sars-CoV-2. The tests are not automated and are carried out with the minimum of instruments; only the reading of the test result may be automated.[^61]
+<sup>5</sup> Sars-CoV-2 rapid tests are direct detection methods that detect the antigens to Sars-CoV-2. The tests are not automated and are carried out with the minimum of instruments; only the reading of the test result may be automated.[^64]
 
-###### Art. 24a[^62] Permitted Sars-CoV-2 rapid tests for specialist use
+###### Art. 24a[^65] Permitted Sars-CoV-2 rapid tests for specialist use
 
 <sup>1</sup> The only test systems that may be used for Sars-CoV-2 rapid tests for specialist use are those authorised in the EU for issuing the EU’s digital COVID certificate.
 
 <sup>2</sup> In derogation from paragraph 1, other test systems may also be used provided the Sars-CoV-2 rapid tests are carried out by laboratories licensed under Article 16 EpidA and the sample collection stations that they operate.
 
-###### Art. 24b[^63] Notifying the canton of a positives test result in the absence of a confirmatory diagnosis
+###### Art. 24b[^66] Notifying the canton of a positives test result in the absence of a confirmatory diagnosis
 
-If no confirmatory diagnosis is made following a positive result for a Sars-CoV-2 rapid test and if the FDHA has not required a report on the result of Sars-CoV-2 rapid tests on the basis of Article 19 of the Epidemics Ordinance of 29 April 2015[^64], the facility or person responsible for conducting the tests must notify the cantonal authority or organisation responsible for contact tracing of the positive test result.
+If no confirmatory diagnosis is made following a positive result for a Sars-CoV-2 rapid test and if the FDHA has not required a report on the result of Sars-CoV-2 rapid tests on the basis of Article 19 of the Epidemics Ordinance of 29 April 2015[^67], the facility or person responsible for conducting the tests must notify the cantonal authority or organisation responsible for contact tracing of the positive test result.
 
-###### Art. 24c[^65] Lists of Sars-CoV-2 rapid tests
+###### Art. 24c[^68] Lists of Sars-CoV-2 rapid tests
 
 The FOPH shall maintain continuously updated lists of Sars-CoV-2 rapid tests for specialist use in accordance with Article 24*a*and the Sars-CoV-2 self-tests in accordance with Article 24 paragraph 4<sup>bis</sup> and shall publish the lists on its website.
 
-###### Art. 24d[^66] Responsibility of the cantons for carrying out Sars-CoV-2 rapid tests
+###### Art. 24d[^69] Responsibility of the cantons for carrying out Sars-CoV-2 rapid tests
 
 The cantons are responsible for monitoring and enforcing compliance with the conditions in Articles 24–24*b* for Sars-CoV-2 rapid tests that are not carried out at the facilities referred to in Article 24 paragraph 1 letter a.
 
-###### Art. 24e[^67] Collecting samples for molecular-biological analyses for Sars-CoV-2
+###### Art. 24e[^70] Collecting samples for molecular-biological analyses for Sars-CoV-2
 
 <sup>1</sup>
 
@@ -340,15 +342,15 @@ The sample may also be collected by the person being tested themselves:
 - a. in the facility, provided the facility verifies the identity of the person being tested and supervises the collection of the sample as it is being done; or
 - b. outside the facility, provided the facility verifies the identity of the person being tested and guarantees that the sample is correctly assigned to the person being tested by taking suitable precautions, in particular by the video monitoring of the process.
 
-###### Art. 24f[^68] Responsibility for monitoring the collection of samples for molecular-biological analyses for Sars-CoV-2
+###### Art. 24f[^71] Responsibility for monitoring the collection of samples for molecular-biological analyses for Sars-CoV-2
 
 Swissmedic is responsible for monitoring compliance with the requirements set out in Article 24*e* by laboratories licensed under Article 16 EpidA, including the collection of samples carried out under the supervision of such laboratories by facilities in accordance with Article 24*e* paragraph 1 letter c, and the cantons are responsible for monitoring in the facilities in accordance with Article 24*e* paragraph 1 letter b and for the supervision of collection stations in accordance with Article 24*e* paragraph 1 letter c.
 
-###### Art. 24f<sup>bis</sup>[^69] Conducting molecular-biological analyses for Sars-CoV-2 abroad
+###### Art. 24f<sup>bis</sup>[^72] Conducting molecular-biological analyses for <br>Sars-CoV-2 abroad
 
 Only laboratories with a licence under Article 16 EpidA may commission a foreign laboratory to conduct molecular-biological analyses for Sars-CoV-2. They remain subject to the requirement to report under Article 12 EpidA.
 
-###### Art. 24g[^70] Disclosure of data
+###### Art. 24g[^73] Disclosure of data
 
 Swissmedic may disclose data on essential medical goods to the federal offices and organisations mentioned in Article 12 paragraph 1, provided this is required in order to implement this Ordinance. The data must not include sensitive personal data.
 
@@ -367,7 +369,7 @@ For this purpose, they may require hospitals and clinics:
 
 <sup>3</sup> The hospitals and clinics must ensure that supplies of medicinal products for COVID-19 patients and for other urgently required medical examinations and treatments is guaranteed in their outpatient and inpatient departments.
 
-###### Art. 25a[^71] Duty of the cantons to report healthcare capacities
+###### Art. 25a[^74] Duty of the cantons to report healthcare capacities
 
 The cantons shall be required to report the following regularly to the Coordinated Medical Services:
 
@@ -378,48 +380,48 @@ The cantons shall be required to report the following regularly to the Coordinat
 - e. the availability of medical and nursing staff in hospitals;
 - f. the maximum capacities, i.e. the total number of patients and of COVID-19 patients that can be treated in their hospitals taking into consideration the numbers of available beds and of available staff.
 
-###### Art. 26[^72] Payment of costs for analyses for Sars-CoV-2
+###### Art. 26[^75] Payment of costs for analyses for Sars-CoV-2
 
-<sup>1</sup> The Confederation shall pay the effective costs of analyses for Sars-CoV-2 subject to the requirements and maximum amounts set out in Annex 6*.*[^73]
+<sup>1</sup> The Confederation shall pay the effective costs of analyses for Sars-CoV-2 subject to the requirements and maximum amounts set out in Annex 6*.*[^76]
 
 <sup>2</sup> Every week, the FOPH shall publish on its website the number of molecular-biological analyses for Sars-CoV-2 in accordance with Annex 6 number 1 that were conducted in the previous calendar week in Switzerland and in Liechtenstein. The FDHA may adjust the maximum amounts paid in line with the effective costs.
 
 <sup>3</sup> For analyses for Sars-CoV-2 under Annex 6, the order to the laboratory must include the information required for electronic invoicing, in particular the tested person’s health insurance number or client number.
 
-<sup>4</sup> Persons tested as specified in Annex 6 shall not be required to pay a share of the costs in accordance with Article 64 of the Federal Act of 18 March 1994[^74] on Health Insurance (HIA).
+<sup>4</sup> Persons tested as specified in Annex 6 shall not be required to pay a share of the costs in accordance with Article 64 of the Federal Act of 18 March 1994[^77] on Health Insurance (HIA).
 
 <sup>5</sup> Service providers shall not charge persons tested as specified in Annex 6 any additional costs. They must pass on any sums that directly or indirectly cover any part of the cost shares in accordance with Annex 6 to the reimbursement debtor.
 
-<sup>6</sup> If the service provider offers services in accordance with Annex 6 that must be paid for by the person tested, it must inform the person concerned before carrying out the test that the costs may be covered under Article 26*b*.[^75]
+<sup>6</sup> If the service provider offers services in accordance with Annex 6 that must be paid for by the person tested, it must inform the person concerned before carrying out the test that the costs may be covered under Article 26*b*.[^78]
 
-###### Art. 26a[^76] Persons liable to pay for the services
+###### Art. 26a[^79] Persons liable to pay for the services
 
 <sup>1</sup>
 
-Where a service involving an analysis for Sars-CoV-2 under Annex 6 number 1 is carried out by a service provider that has a paying agent register number (ZSR number), payment for the service shall be made under the *tiers payant*system in Article 42 paragraph 2 HIA[^77] by the following insurers:[^78]
+Where a service involving an analysis for Sars-CoV-2 under Annex 6 number 1 is carried out by a service provider that has a paying agent register number (ZSR number), payment for the service shall be made under the *tiers payant*system in Article 42 paragraph 2 HIA[^80] by the following insurers:[^81]
 
-- a. in the case of persons who have mandatory health insurance under the HIA, by the health insurance company under Article 2 of the Health Insurance Oversight Act of 26 September 2014[^79] with which the person tested is insured;
+- a. in the case of persons who have mandatory health insurance under the HIA, by the health insurance company under Article 2 of the Health Insurance Oversight Act of 26 September 2014[^82] with which the person tested is insured;
 - b. in the case of persons who have military insurance against illness, by the military insurance;
-- c.[^80] in the case of persons who do not have mandatory health insurance under the HIA, and in the case of persons who have died, by the Joint Institution under Article 18 HIA.
+- c.[^83] in the case of persons who do not have mandatory health insurance under the HIA, and in the case of persons who have died, by the Joint Institution under Article 18 HIA.
 
 <sup>2</sup> Where a service involving an analysis for Sars-CoV-2 under Annex 6 number 1 is carried out by a service provider that does not have a ZSR number, the canton in which the sample is taken shall pay for the services.
 
 <sup>3</sup>
 
-In the case of analyses for Sars-CoV-2 in accordance with Annex 6 numbers 1.1 and 1.4 following a positive result from a pooled molecular-biological analysis or based on an outbreak investigation ordered by a doctor and in the case of analyses in accordance with Annex 6 numbers 3.1.1 letter a and 3.2.1 letter a, the service providers may choose as the person liable to pay for the service:[^81]
+In the case of analyses for Sars-CoV-2 in accordance with Annex 6 numbers 1.1 and 1.4 following a positive result from a pooled molecular-biological analysis or based on an outbreak investigation ordered by a doctor and in the case of analyses in accordance with Annex 6 numbers 3.1.1 letter a and 3.2.1 letter a, the service providers may choose as the person liable to pay for the service:[^84]
 
 - a. the insurer under paragraph 1 that is liable to pay for the services under the *tiers payant* system in terms of Article 42 paragraph 2 HIA; or
 - b. the canton in which the sample for Sars-CoV-2 is taken.
 
-<sup>4</sup> Where the analysis for Sars-CoV-2 under Annex 6 Sections 2, 3.1.1 letters b–d and 3.2.1 letters b and c is conducted, the canton in which the sample for Sars-CoV-2 is taken shall pay for the services.[^82]
+<sup>4</sup> Where the analysis for Sars-CoV-2 under Annex 6 Sections 2, 3.1.1 letters b–d and 3.2.1 letters b and c is conducted, the canton in which the sample for Sars-CoV-2 is taken shall pay for the services.[^85]
 
-###### Art. 26b[^83] Procedure where the insurer is liable to pay for the service
+###### Art. 26b[^86] Procedure where the insurer is liable to pay for the service
 
 <sup>1</sup> Where an insurer is liable to pay for the service under Article 26*a*paragraphs 1 and 3 letter a, the service providers under Article 26 paragraph 2 shall send an invoice for services under Annex 6 for each person tested to the insurer concerned on a case-by-case basis or collectively every quarter at the latest nine months after providing the services. The invoice may only cover services under Annex 6. The invoice shall preferably be sent electronically.
 
-<sup>2</sup> Service providers shall not charge for services under Annex 6 as Positions 3186.00, 3188.00 and 3189.00 of Annex 3 to the Health Insurance Benefits Ordinance of 29 September 1995[^84] (HIBO).[^85]
+<sup>2</sup> Service providers shall not charge for services under Annex 6 as Positions 3186.00, 3188.00 and 3189.00 of Annex 3 to the Health Insurance Benefits Ordinance of 29 September 1995[^87] (HIBO).[^88]
 
-<sup>3</sup> The insurers shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with Articles 84–84*b* HIA[^86] in processing the data.
+<sup>3</sup> The insurers shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with Articles 84–84*b* HIA[^89] in processing the data.
 
 <sup>4</sup> At the start of January, April, July and October, they shall notify the FOPH of the number of analyses for which they have paid the service providers, and of the amount paid in each case. The external auditors for the insurers shall each year review the figures and confirm that suitable checks in accordance with paragraph 3 are being made and submit a report to the FOPH. The FOPH may request additional information from the insurers on the amounts paid to each service provider.
 
@@ -427,17 +429,17 @@ In the case of analyses for Sars-CoV-2 in accordance with Annex 6 numbers 1.1 an
 
 <sup>6</sup> If the invoice for the service sent by the service provider is incorrect, the insurer may claim back any payments already made. Once the Confederation has paid for the service in accordance with paragraph 5, the right to reimbursement passes to the Confederation. The insurers shall provide the Confederation with the data required to exercise its right to reimbursement. The data may not include any sensitive personal data.
 
-<sup>6bis</sup> and<sup>6ter</sup> ...[^87]
+<sup>6bis</sup> and<sup>6ter</sup> ...[^90]
 
 <sup>7</sup> The joint institution shall invoice the FOPH every quarter on a time and material basis for the administrative costs of its activities as an insurer under Article 26*a* paragraphs 1 letter c and 3 letter a. The hourly rate shall be 95 francs and includes salary costs, social insurance payments and infrastructure costs. The actual costs of any expenditure on audits, system modifications and negative interest not included in the administrative costs shall be reimbursed.
 
 <sup>8</sup> Invoices for analyses for Sars-CoV-2 that meet the requirements of Annex 6 must be marked «Analysis for Sars-CoV-2 without meeting the testing criteria».
 
-###### Art. 26c[^88] Procedure where the canton is liable to pay for the service
+###### Art. 26c[^91] Procedure where the canton is liable to pay for the service
 
 <sup>1</sup> Where the canton is liable to pay for the service under Article 26*a* paragraphs 2, 3 letter b and 4, the service providers shall send a collective invoice on a quarterly basis to the canton concerned no later than nine months after the services were provided. The invoice may only cover services under Annex 6. The invoice shall preferably be sent electronically.
 
-<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 HIBO[^89].
+<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 HIBO[^92].
 
 <sup>3</sup> The cantons shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with the relevant cantonal data protection provisions.
 
@@ -458,13 +460,13 @@ In the case of company meetings, the organiser may, regardless of the probable n
 - a. in writing or online; or
 - b. through an independent proxy appointed by the organiser.
 
-<sup>2</sup> Notification of the order must be given in writing or published online no later than four days before the event.[^90]
+<sup>2</sup> Notification of the order must be given in writing or published online no later than four days before the event.[^93]
 
-# Chapter 4a[^91] Measures to protect Employees at High Risk
+# Chapter 4a[^94] Measures to protect Employees at High Risk
 
 ###### Art. 27a
 
-<sup>1</sup> Employers shall enable their employees at high risk to carry out their working duties from home. They shall take the appropriate organisational and technical measures to achieve this.[^92]
+<sup>1</sup> Employers shall enable their employees at high risk to carry out their working duties from home. They shall take the appropriate organisational and technical measures to achieve this.[^95]
 
 <sup>2</sup> Where it is not possible for employees to carry out their regular working duties from home, employers shall, in derogation from the contract of employment and for the same pay, assign the employees concerned equivalent alternative work that can be performed from home.
 
@@ -485,7 +487,7 @@ Where for operational reasons the presence of employees at high risk in the work
 
 <sup>8</sup> Employees shall give notice that they are at high risk by making a personal declaration. The employer may request a medical certificate.
 
-<sup>9</sup> Article 2 paragraph 3<sup>quater</sup> of the COVID-19 Loss of Earnings Ordinance of 20 March 2020[^93] governs claims for compensation for loss of earnings related to the corona pandemic.
+<sup>9</sup> Article 2 paragraph 3<sup>quater</sup> of the COVID-19 Loss of Earnings Ordinance of 20 March 2020[^96] governs claims for compensation for loss of earnings related to the corona pandemic.
 
 <sup>10</sup>
 
@@ -501,50 +503,50 @@ The following persons are not regarded as being at high risk:
 - a. pregnant women who have been vaccinated against COVID-19, for 270 days from the date on which the vaccination is administered in full;
 - b.
   persons specified in paragraph 10 who have been infected with Sars-CoV-2 and have recovered:
-  - 1. when based on a molecular-biological analysis for Sars-CoV-2: for 270 days from the eleventh day after confirmation of infection,
-  - 2.[^94] when based on an analysis for Sars-CoV-2 antibodies: for the period of validity of the related certificate (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^95]).[^96]
+  - [tab] 1.[^97] when based on a molecular-biological analysis for Sars-CoV-2: for 180 days from the eleventh day after confirmation of infection,
+  - 2.[^98] when based on an analysis for Sars-CoV-2 antibodies: for the period of validity of the related certificate (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^99]).[^100]
 
 <sup>12</sup> The diseases and genetic anomalies referred to in paragraph 10 are defined in Annex 7 on the basis of medical criteria. The list of these criteria is not exhaustive. A clinical assessment of the risk in specific cases remains reserved and may lead to persons being classed as being at high risk under paragraph 10<sup>bis</sup>.
 
 <sup>13</sup> The FDHA shall continually update Annex 7 based on the state of science.
 
-<sup>14</sup> …[^97]
+<sup>14</sup> …[^101]
 
 # Chapter 5 Final Provisions
 
 ###### Art. 28 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 2020[^98] is repealed.
+The COVID-19 Ordinance 2 of 13 March 2020[^102] is repealed.
 
-###### Art. 28a[^99] Transitional provision to the Amendment of 11 September 2020
+###### Art. 28a[^103] Transitional provision to the Amendment of 11 September 2020
 
 Personal protective equipment that was permitted under Article 24 of the previous law may continue to be placed on the market until 30 June 2021.
 
-###### Art. 28b[^100] Transitional provisions to the Amendment of 23 June 2021
+###### Art. 28b[^104] Transitional provisions to the Amendment of 23 June 2021
 
-<sup>1</sup> …[^101]
+<sup>1</sup> …[^105]
 
 <sup>2</sup> Pharmacies may continue to supply Sars-CoV-2 self-tests licensed under Article 23*a*of the previous law provided the requirements of Article 24 paragraph 4<sup>bis</sup> letter b are met.
 
-<sup>3</sup> …[^102]
+<sup>3</sup> …[^106]
 
-###### Art. 28c[^103]
+###### Art. 28c[^107]
 
 ###### Art. 29 Commencement and term
 
 <sup>1</sup> This Ordinance comes into force on 22 June 2020 at 00.00.
 
-<sup>2</sup> It applies until 13 September 2020.[^104]
+<sup>2</sup> It applies until 13 September 2020.[^108]
 
-<sup>3</sup> ...[^105]
+<sup>3</sup> ...[^109]
 
-<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021, subject to paragraph 5.[^106]
+<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021, subject to paragraph 5.[^110]
 
-<sup>5</sup> Article 27 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020[^107] to the Swiss Code of Obligations[^108] (Company Law) comes into force, but at the latest until 31 December 2023.[^109]
+<sup>5</sup> Article 27 applies until the provisions on the conduct of general meetings in the Amendment of 19 June 2020[^111] to the Swiss Code of Obligations[^112] (Company Law) comes into force, but at the latest until 31 December 2023.[^113]
 
-<sup>6</sup> The term of application of this Ordinance shall be extended to 31 December 2022, subject to paragraphs 5 and 7.[^110]
+<sup>6</sup> The term of application of this Ordinance shall be extended to 31 December 2022, subject to paragraphs 5 and 7.[^114]
 
-<sup>7</sup> Article 27*a* and Annex 7 apply until 31 March 2022.[^111]
+<sup>7</sup> Article 27*a* and Annex 7 apply until 31 March 2022.[^115]
 
 Annex 1
 
@@ -588,22 +590,37 @@ All countries and regions outside the Schengen area, with the exception of:
 
 Annex 1a
 
-(Art. 4 para. 2 let. a and Art. 5)
+(Art. 4 para. 2 let. a and a<sup>bis</sup> and Art. 5)
 
-# Persons who have been vaccinated
+# Persons who have been vaccinated and who have recovered
 
-- 1
+## 1 Persons who have been vaccinated
+
+- 1.1
   Persons who have been vaccinated are persons who have been vaccinated with a vaccine that:
   - a. is authorised in Switzerland and which has been administered in full in accordance with the FOPH recommendations;
   - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
   - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered; or
   - d. has been shown to have the same composition as a vaccine licensed under letters a, b or c, but marketed by the licence holder under another name, and which has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was carried out.
-- 2 The period during which persons who have been vaccinated are exempt from the ban on entry under Article 4 paragraph 1 amounts to 270 days from the date of vaccination in full; the Janssen Ad26.COV2.S / Covid-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
-- 3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^112] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
-- 4
+- 1.2 A vaccination is valid for 270 days from the date of vaccination in full or from the date of a booster vaccination following vaccination in full; the Janssen Ad26.COV2.S / COVID-19 vaccine is regarded as being effective for 270 days from the 22nd day after it was administered in full.
+- 1.3 Proof of vaccination may be provided in the form of a COVID-19 certificate in accordance with Article 1 letter a number 1 of the COVID-19 Ordinance on Certificates of 4 June 2021[^116] or a recognised foreign certificate in accordance with Section 7 of the COVID-19 Ordinance on Certificates.
+- 1.4
   Proof may also be provided in a different form from that in number 3. It must be a form of proof that is customary at the time. In addition to the surname, forename and date of birth of the person concerned, it must include the following information:
   - a. the date of vaccination;
   - b. the vaccine used.
+
+## 2 Persons who have recovered
+
+- 2.1
+  Proof of recovery is valid for the following periods:
+  - a. in the case of a molecular-biological analysis for Sars-CoV-2: from the 11th to the 180th day following confirmation of the infection;
+  - b. in the case of a Sars-CoV-2 rapid test for specialist use or a laboratory-based immunological analysis for Sars-CoV-2, with the exception of tests and analyses based on a sample taken solely from the nasal cavity or on a saliva sample: from the 11th to the 180th day following confirmation of the infection;
+  - c. in the case of an analysis for Sars-CoV-2 antibodies: for the period of validity of the related certificate (Art. 34*a* para. 1 let. c of the COVID-19 Ordinance on Certificates of 4 June 2021[^117]);
+- 2.2 Proof of recovery may be provided in the form of a COVID-19 certificate under Article 1 letter a number 2 of the COVID-19 Ordinance on Certificates or a recognised foreign certificate under Section 7 of the COVID-19-Ordinance of Certificates.
+- 2.3
+  Proof may also be provided in forms other than in Number 2.2. It must be a form of proof that currently commonly accepted. It must, in addition to the surname, first name(s) and date of birth of the person concerned contain either of the following:
+  - a. confirmation of the infection, including the name and address of the confirming body (test centre, doctor, pharmacy, hospital);
+  - b. confirmation of the termination of isolation or a doctor’s confirmation of recovery.
 
 Annex 2
 
@@ -721,7 +738,7 @@ Annex 4
 
 49. Sotrovimab
 
-## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^113]
+## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^118]
 
 1. Ventilators
 
@@ -745,7 +762,7 @@ Annex 4
 
 ## 3. Personal protective equipment and other equipment
 
-### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^114]
+### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^119]
 
 1. Respirators (FFP2 and FFP3)
 
@@ -812,16 +829,16 @@ Annex 6
   - a.
     when collecting a sample, by:
     - 1.
-      the following service providers under the HIA<sup>[^115]</sup>:
+      the following service providers under the HIA<sup>[^120]</sup>:
       - – doctors
       - – pharmacists
       - – hospitals
-      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^116] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
+      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^121] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
       - – care homes
       - – organisations that provide nursing services and other assistance at home,
     - 2. test centres operated by or on behalf of a canton,
     - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
-    - 4. assistants as defined in the InvIA[^117];
+    - 4. assistants as defined in the InvIA[^122];
   - b. when an analysis is conducted, by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 1.1.3
   It shall pay a maximum of 153.50 francs of the cost of molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
@@ -1206,7 +1223,7 @@ Annex 6
 | – surcharge for additional sampling up to a maximum pool size of 25– for conducting a centralised pool in cases under number 3.2.1 letters b and c for the creation of each pool | 8 Fr. 18.50 Fr. |
 | For issuing the COVID-19 test certificate | 2.50 Fr. |
 
-### 3.3[^118] ...
+### 3.3[^123] ...
 
 ## 4 Limitations
 
@@ -1335,109 +1352,114 @@ According to the current state of science, a high risk can only be assumed for c
 [^10]: SR 0.632.31
 [^11]: Repealed by Annex 2 No 2 of the COVID-19 Ordinance on International Travel Measures of 27 Jan. 2021, with effect from 8 Feb. 2021 (AS 2021 61).
 [^12]: Amended by No I of the O of 21 Dec. 2020, in force since 21 Dec. 2020 at 1pm (AS 2020 6395).
-[^13]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^14]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^15]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^16]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^17]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^18]: Repealed by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), with effect from 6 July 2020 (AS 2020 2611).
-[^19]: Repealed by Art. 6 No 1 of the COVID-19 Ordinance on International Travel Measures of 2 July 2020, with effect from 6 July 2020 (AS 2020 2737).
+[^13]: Amended by No I of the O of 18 March 2022, in force since 21 March 2022 (AS 2022 182).
+[^14]: Inserted by No I of the O of 18 March 2022, in force since 21 March 2022 (AS 2022 182).
+[^15]: Inserted by No I of the O of 18 March 2022, in force since 21 March 2022 (AS 2022 182).
+[^16]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
+[^17]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021 (AS 2021 380). Repealed by No I of the O of 18 March 2022, with effect from 21 March 2022 (AS 2022 182).
+[^18]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021 (AS 2021 380). Amended by No I of the O of 18 March 2022, in force since 21 March 2022 (AS 2022 182).
+[^19]: Inserted by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
 [^20]: Amended by Annex 3 of the COVID-19 Ordinance on International Travel Measures of 23 June 2021, in force since 26 June 2021 (AS 2021 380).
-[^21]: SR 0.142.112.681
-[^22]: SR 0.632.31
-[^23]: Inserted by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), in force since 6 July 2020 (AS 2020 2611).
-[^24]: SR 142.20
-[^25]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^26]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^27]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
-[^28]: SR 611.0
-[^29]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
-[^30]: Inserted by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
-[^31]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
-[^32]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^33]: Inserted by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^34]: Inserted by No I of the O of 12 May 2021, in force since 26 April 2021 (AS 2021 274).
-[^35]: Originally para. 1.
-[^36]: Amended by No I of the O of 12 May 2021, in force since 26 April 2021 (AS 2021 274).
-[^37]: SR 812.212.1
-[^38]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^39]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^40]: SR 812.213
-[^41]: The reference was amended on 26 May 2021 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The amendment has been made throughout the text.
-[^42]: SR 818.101.25
-[^43]: SR 818.102.4
-[^44]: Inserted by Art. 18 of the O of 30 June 2021 on a Notification System for possible Infection with the Coronavirus Sars-CoV-2 at Events, in force from 1 July 2021 until 30 June 2022 (AS 2021 411).
-[^45]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Repealed by No I of the O of 23 June 2021, with effect from 26 June 2021 (AS 2021 378).
-[^46]: Originally Art. 23a. Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^47]: SR 930.115
-[^48]: AS 2020 2195
-[^49]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^50]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^51]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^52]: SR 818.101
-[^53]: Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^54]: SR 831.20
-[^55]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^56]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^57]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^58]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^59]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^60]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^61]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^62]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^63]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^64]: SR 818.101.1
+[^21]: Repealed by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), with effect from 6 July 2020 (AS 2020 2611).
+[^22]: Repealed by Art. 6 No 1 of the COVID-19 Ordinance on International Travel Measures of 2 July 2020, with effect from 6 July 2020 (AS 2020 2737).
+[^23]: Amended by No I of the O of 18 March 2022, in force since 21 March 2022 (AS 2022 182).
+[^24]: SR 0.142.112.681
+[^25]: SR 0.632.31
+[^26]: Inserted by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), in force since 6 July 2020 (AS 2020 2611).
+[^27]: SR 142.20
+[^28]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^29]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^30]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
+[^31]: SR 611.0
+[^32]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
+[^33]: Inserted by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
+[^34]: Amended by No I of the O of 12 May 2021, in force since 17 May 2021 (AS 2021 274).
+[^35]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^36]: Inserted by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^37]: Inserted by No I of the O of 12 May 2021, in force since 26 April 2021 (AS 2021 274).
+[^38]: Originally para. 1.
+[^39]: Amended by No I of the O of 12 May 2021, in force since 26 April 2021 (AS 2021 274).
+[^40]: SR 812.212.1
+[^41]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^42]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^43]: SR 812.213
+[^44]: The reference was amended on 26 May 2021 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The amendment has been made throughout the text.
+[^45]: SR 818.101.25
+[^46]: SR 818.102.4
+[^47]: Inserted by Art. 18 of the O of 30 June 2021 on a Notification System for possible Infection with the Coronavirus Sars-CoV-2 at Events, in force from 1 July 2021 until 30 June 2022 (AS 2021 411).
+[^48]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Repealed by No I of the O of 23 June 2021, with effect from 26 June 2021 (AS 2021 378).
+[^49]: Originally Art. 23a. Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
+[^50]: SR 930.115
+[^51]: AS 2020 2195
+[^52]: Amended by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^53]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^54]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
+[^55]: SR 818.101
+[^56]: Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
+[^57]: SR 831.20
+[^58]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^59]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^60]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^61]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^62]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^63]: Inserted by No I of the O of 12 March 2021 (AS 2021 145). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^64]: Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
 [^65]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^66]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
-[^67]: Inserted by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
-[^68]: Inserted by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
-[^69]: Inserted by No I of the O of 16 Feb. 2022, in force since 15 March 2022 (AS 2022 96).
-[^70]: Originally Art. 24e. Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
-[^71]: Inserted by Annex No 2 of the COVID-19 Special Situation Ordinance of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 97).
-[^72]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^73]: Amended by Annex No 1 of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
-[^74]: SR 832.10
-[^75]: Inserted by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
-[^76]: Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^66]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^67]: SR 818.101.1
+[^68]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^69]: Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests) (AS 2020 5801). Amended by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks), in force since 28 Jan. 2021 (AS 2021 54).
+[^70]: Inserted by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
+[^71]: Inserted by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
+[^72]: Inserted by No I of the O of 16 Feb. 2022, in force since 15 March 2022 (AS 2022 96).
+[^73]: Originally Art. 24e. Inserted by No I of the O of 18 Dec. 2020 (Sars-CoV-2 Rapid Tests), in force since 21 Dec. 2020 (AS 2020 5801).
+[^74]: Inserted by Annex No 2 of the COVID-19 Special Situation Ordinance of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 97).
+[^75]: Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^76]: Amended by Annex No 1 of the O of 3 Nov. 2021, in force since 16 Nov. 2021 (AS 2021 653).
 [^77]: SR 832.10
-[^78]: Amended by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
-[^79]: SR 832.12
-[^80]: Amended by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 594).
-[^81]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 96).
-[^82]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^83]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^84]: SR 832.112.31
-[^85]: Amended by No I of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
-[^86]: SR 832.10
-[^87]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Repealed by No I of the O of 25 Aug. 2021, with effect from 1 Oct. 2021 (AS 2021 507).
-[^88]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^89]: SR 832.112.31
-[^90]: Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^91]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk) (AS 2021 5). Amended by No I of the O of 17 Dec. 2021, in force from 1 Jan. 2022 until 31 March 2022 (AS 2021 881; Art. 29 para. 7).
-[^92]: Amended by Annex No 2 of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
-[^93]: SR 830.31
-[^94]: Amended by No III of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force from 17 Feb. 2022 to 31 March 2022 (AS 2022 99).
-[^95]: SR 818.102.2
-[^96]: Amended by Annex No 2 of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 31 Jan. 2022 to 31 March 2022 (AS 2022 21).
-[^97]: Repealed by Annex No 2 of the COVID-19 Special Situation Ordinance of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 97).
-[^98]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
-[^99]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
-[^100]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
-[^101]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
-[^102]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
-[^103]: Inserted by No I of the O of 25. Aug. 2021 (AS 2021 507). Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
-[^104]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
-[^105]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
-[^106]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs) (AS 2020 3695). Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^107]: AS 2020 4005
-[^108]: SR 220
-[^109]: Inserted by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
-[^110]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
-[^111]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
-[^112]: SR 818.102.2
-[^113]: SR 812.213
-[^114]: SR 930.115
-[^115]: SR 832.10
-[^116]: SR 832.102
-[^117]: SR 831.20
-[^118]: In force until 30 Sept. 2021 (AS 2021 507).
+[^78]: Inserted by No I of the O of 25 Aug. 2021, in force since 30 Aug. 2021 (AS 2021 507).
+[^79]: Inserted by No I of the O of 24 June 2020 (AS 2020 2549). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^80]: SR 832.10
+[^81]: Amended by No I of the O of 25 Aug. 2021, in force since 1 Oct. 2021 (AS 2021 507).
+[^82]: SR 832.12
+[^83]: Amended by No I of the O of 1 Oct. 2021, in force since 11 Oct. 2021 (AS 2021 594).
+[^84]: Amended by No I of the O of 16 Feb. 2022, in force since 17 Feb. 2022 (AS 2022 96).
+[^85]: Amended by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
+[^86]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^87]: SR 832.112.31
+[^88]: Amended by No I of the O of 17 Dec. 2021, in force since 18 Dec. 2021 (AS 2021 881).
+[^89]: SR 832.10
+[^90]: Inserted by No I of the O of 12 May 2021 (AS 2021 274). Repealed by No I of the O of 25 Aug. 2021, with effect from 1 Oct. 2021 (AS 2021 507).
+[^91]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^92]: SR 832.112.31
+[^93]: Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^94]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk) (AS 2021 5). Amended by No I of the O of 17 Dec. 2021, in force from 1 Jan. 2022 until 31 March 2022 (AS 2021 881; Art. 29 para. 7).
+[^95]: Amended by Annex No 2 of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 25 Jan. 2022 to 31 March 2022 (AS 2022 21).
+[^96]: SR 830.31
+[^97]: Amended by No I of the O of 18 March 2022, in force from 21 March 2022 until 31 March 2022 (AS 2022 182).
+[^98]: Amended by No III of the O of 16 Feb. 2022 (Expiry of COVID-19 Certificates only valid in Switzerland), in force from 17 Feb. 2022 to 31 March 2022 (AS 2022 99).
+[^99]: SR 818.102.2
+[^100]: Amended by Annex No 2 of the O of 19 Jan. 2022 (Extension of Measures, Reduction in the Period of Validity of Vaccination and Recovery Certificates, Waiving the Collection of Contact Data, Exemption from the Certificate Requirements for International Delegations, Provisions on the Federal Baccalaureate and Professional Baccalaureate Examinations), in force from 31 Jan. 2022 to 31 March 2022 (AS 2022 21).
+[^101]: Repealed by Annex No 2 of the COVID-19 Special Situation Ordinance of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 97).
+[^102]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
+[^103]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
+[^104]: Inserted by No I of the O of 23 June 2021, in force since 26 June 2021 (AS 2021 378).
+[^105]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
+[^106]: Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
+[^107]: Inserted by No I of the O of 25. Aug. 2021 (AS 2021 507). Repealed by No I of the O of 16 Feb. 2022, with effect from 17 Feb. 2022 (AS 2022 96).
+[^108]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+[^109]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+[^110]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs) (AS 2020 3695). Amended by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^111]: AS 2020 4005
+[^112]: SR 220
+[^113]: Inserted by No I of the O of 27 Oct. 2021, in force since 28 Oct. 2021 (AS 2021 634).
+[^114]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
+[^115]: Inserted by No I of the O of 17 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 881).
+[^116]: SR 818.102.2
+[^117]: SR 818.102.2
+[^118]: SR 812.213
+[^119]: SR 930.115
+[^120]: SR 832.10
+[^121]: SR 832.102
+[^122]: SR 831.20
+[^123]: In force until 30 Sept. 2021 (AS 2021 507).

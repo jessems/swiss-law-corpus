@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2022-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220315/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220315-de-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220321/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220321-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 15. März 2022)
+vom 19. Juni 2020 (Stand am 21. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -72,26 +72,28 @@ Die Einreise für einen bewilligungsfreien Aufenthalt ohne Erwerbstätigkeit bis
 
 Von diesem Einreiseverbot ausgenommen sind Personen, die:
 
-- a. den Nachweis erbringen, dass sie gegen Sars-CoV-2 geimpft sind; welche Personen als geimpft gelten, wird in Anhang 1*a* geregelt; oder
-- b. glaubhaft machen, dass sie sich in einer Situation der äussersten Notwendigkeit befinden.[^13]
+- a.[^13] den Nachweis erbringen, dass sie gegen Sars-CoV-2 geimpft sind; welche Personen als geimpft gelten, die Dauer, für welche die Impfung gilt, sowie die zugelassenen Nachweisarten werden in Anhang 1*a* Ziffer 1 geregelt;
+- a<sup>bis</sup>.[^14] den Nachweis erbringen, dass sie sich mit Sars-CoV-2 angesteckt haben und als genesen gelten; die Dauer der Ausnahme sowie die zugelassenen Nachweisarten werden in Anhang 1*a* Ziffer 2 geregelt;
+- b. glaubhaft machen, dass sie sich in einer Situation der äussersten Notwendigkeit befinden;
+- c.[^15] das 18. Altersjahr noch nicht vollendet haben.[^16]
 
-<sup>2bis</sup> Kinder unter 18 Jahren, die in Begleitung von erwachsenen Personen nach Absatz 2 Buchstabe a einreisen, müssen keine Impfung nachweisen.[^14]
+<sup>2bis</sup> ...[^17]
 
-<sup>2ter</sup> Die Ausnahme nach Absatz 2 Buchstabe a gilt nicht für Personen, die aus einem Land oder einer Region nach Anhang 1 Ziffer 2 in die Schweiz einreisen wollen.[^15]
+<sup>2ter</sup> Die Ausnahmen nach Absatz 2 Buchstaben a, a<sup>bis</sup> und c gelten nicht für Personen, die aus einem Land oder einer Region nach Anhang 1 Ziffer 2 in die Schweiz einreisen wollen.[^18]
 
-<sup>2quater</sup> Das Staatssekretariat für Migration (SEM) erlässt für die Ausnahmen vom Einreiseverbot die notwendigen Weisungen.[^16]
+<sup>2quater</sup> Das Staatssekretariat für Migration (SEM) erlässt für die Ausnahmen vom Einreiseverbot die notwendigen Weisungen.[^19]
 
 <sup>3</sup> Entscheide der zuständigen Behörden können sofort vollstreckt werden. Artikel 65 AIG gilt sinngemäss. Gegen den Einspracheentscheid des SEM kann innerhalb von 30 Tagen nach der Eröffnung Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung.
 
 <sup>4</sup> Die Strafbestimmungen von Artikel 115 AIG gelten sinngemäss. Bei Verletzung der Einreisebestimmungen kann zudem ein Einreiseverbot ausgesprochen werden.
 
-###### Art. 5[^17] Nachführung der Anhänge
+###### Art. 5[^20] Nachführung der Anhänge
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) führt die Anhänge 1 und *1a* nach Rücksprache mit dem Eidgenössischen Departement des Inneren (EDI) und dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) laufend nach.
 
-###### Art. 6 und 7[^18]
+###### Art. 6 und 7[^21]
 
-###### Art. 8[^19]
+###### Art. 8[^22]
 
 ###### Art. 9 Bestimmungen zum grenzüberschreitenden Personen- <br>und Warenverkehr
 
@@ -101,13 +103,13 @@ Das Eidgenössische Justiz- und Polizeidepartement (EJPD) führt die Anhänge 1 
 
 <sup>3</sup> Einschränkungen des grenzüberschreitenden Personenverkehrs werden in Anhang 3 aufgeführt.
 
-###### Art. 10[^20] Erteilung von Visa
+###### Art. 10[^23] Erteilung von Visa
 
-Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und die nicht vom FZA[^21] oder vom EFTA-Übereinkommen[^22] erfasst werden, wird die Erteilung von Schengen-Visa für bewilligungsfreie Aufenthalte ohne Erwerbstätigkeit bis zu drei Monaten verweigert. Ausgenommen davon sind Gesuche von Personen gemäss Artikel 4 Absätze 2 und 2<sup>bis</sup>.
+Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und die nicht vom FZA[^24] oder vom EFTA-Übereinkommen[^25] erfasst werden, wird die Erteilung von Schengen-Visa für bewilligungsfreie Aufenthalte ohne Erwerbstätigkeit bis zu drei Monaten verweigert. Ausgenommen davon sind Gesuche von Personen gemäss Artikel 4 Absatz 2.
 
-###### Art. 10a[^23] Erstreckung der Fristen
+###### Art. 10a[^26] Erstreckung der Fristen
 
-<sup>1</sup> Ausländerinnen und Ausländer, die wegen Massnahmen im Zusammenhang mit dem Coronavirus abgehalten worden sind, fristgerecht nach Artikel 47 oder 61 AIG[^24] zu handeln, können bis zum Ende der Geltungsdauer dieser Verordnung die versäumte Handlung nachholen.
+<sup>1</sup> Ausländerinnen und Ausländer, die wegen Massnahmen im Zusammenhang mit dem Coronavirus abgehalten worden sind, fristgerecht nach Artikel 47 oder 61 AIG[^27] zu handeln, können bis zum Ende der Geltungsdauer dieser Verordnung die versäumte Handlung nachholen.
 
 <sup>2</sup> Mit der Nachholung der versäumten Handlung wird der Zustand hergestellt, der bei rechtzeitiger Handlung eingetreten wäre.
 
@@ -119,11 +121,11 @@ Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikor
 
 <sup>1</sup> Als wichtige und zur Verhütung und Bekämpfung des Coronavirus dringend benötigte Arzneimittel, Medizinprodukte und Schutzausrüstungen (wichtige medizinische Güter) gelten die Güter, die in den Listen in Anhang 4 aufgeführt sind.
 
-<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) verantwortet die Liste und führt diese nach Rücksprache mit der Interdepartementalen Arbeitsgruppe medizinische Güter nach Artikel 12 und dem Labor Spiez laufend nach.[^25]
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) verantwortet die Liste und führt diese nach Rücksprache mit der Interdepartementalen Arbeitsgruppe medizinische Güter nach Artikel 12 und dem Labor Spiez laufend nach.[^28]
 
 <sup>3</sup>
 
-Das Bundesamt für Gesundheit (BAG) definiert den Bedarf und den Einsatz der zu beschaffenden Güter. Basierend auf diesen Vorgaben bestimmt das BAG die jeweils benötigten Mengen unter Einbezug:[^26]
+Das Bundesamt für Gesundheit (BAG) definiert den Bedarf und den Einsatz der zu beschaffenden Güter. Basierend auf diesen Vorgaben bestimmt das BAG die jeweils benötigten Mengen unter Einbezug:[^29]
 
 - a. der Interdepartementalen Arbeitsgruppe medizinische Güter: für Wirkstoffe und Arzneimittel, Medizinprodukte, persönliche Schutzausrüstungen und weitere Ausrüstungen;
 - b. des Labors Spiez: für Covid-19-Tests und zugehörige Reagenzien.
@@ -142,7 +144,7 @@ Die Interdepartementale Arbeitsgruppe medizinische Güter besteht mindestens aus
 - f. Armeeapotheke;
 - g. Koordinierter Sanitätsdienst (KSD).
 
-<sup>2</sup> Der oder die Beauftragte des Bundesrates für den KSD leitet die Arbeitsgruppe.[^27]
+<sup>2</sup> Der oder die Beauftragte des Bundesrates für den KSD leitet die Arbeitsgruppe.[^30]
 
 ###### Art. 13 Meldepflicht
 
@@ -162,13 +164,13 @@ Die Interdepartementale Arbeitsgruppe medizinische Güter besteht mindestens aus
 
 <sup>4</sup> Die zuständigen Behörden können Dritte mit der Beschaffung von wichtigen medizinischen Gütern beauftragen.
 
-<sup>5</sup> Bei der Beschaffung von wichtigen medizinischen Gütern kann die Armeeapotheke kalkulierbare Risiken eingehen und von den bestehenden Weisungen und dem Finanzhaushaltgesetz vom 7. Oktober 2005[^28] in Bezug auf Risiken, wie zum Beispiel Anzahlungen ohne Sicherheiten oder Währungsabsicherungen, abweichen.
+<sup>5</sup> Bei der Beschaffung von wichtigen medizinischen Gütern kann die Armeeapotheke kalkulierbare Risiken eingehen und von den bestehenden Weisungen und dem Finanzhaushaltgesetz vom 7. Oktober 2005[^31] in Bezug auf Risiken, wie zum Beispiel Anzahlungen ohne Sicherheiten oder Währungsabsicherungen, abweichen.
 
 <sup>6</sup> Die Armeeapotheke bewirtschaftet die beschafften wichtigen medizinischen Güter im Auftrag der interdepartementalen Arbeitsgruppe medizinische Güter.
 
 ###### Art. 15 Zuteilung von wichtigen medizinischen Gütern
 
-<sup>1</sup> Die Kantone stellen bei Bedarf Zuteilungsgesuche an das ResMaB.[^29]
+<sup>1</sup> Die Kantone stellen bei Bedarf Zuteilungsgesuche an das ResMaB.[^32]
 
 <sup>2</sup> Die Zuteilung erfolgt laufend aufgrund der Versorgungslage und der aktuellen Fallzahlen in den jeweiligen Kantonen.
 
@@ -198,7 +200,7 @@ Der Bund kann wichtige medizinische Güter gegen Bezahlung im Markt selber oder 
 
 <sup>4</sup> Die Kantone tragen die Kosten für die Weiterverteilung dieser wichtigen medizinischen Güter innerhalb des Kantons.
 
-<sup>5</sup> Sind die beschafften Güter auf dem Markt wieder frei erhältlich, so kann der Bund seine Bestände zu Marktpreisen abgeben.[^30]
+<sup>5</sup> Sind die beschafften Güter auf dem Markt wieder frei erhältlich, so kann der Bund seine Bestände zu Marktpreisen abgeben.[^33]
 
 ###### Art. 19 Einziehung
 
@@ -216,29 +218,29 @@ Der Bund kann wichtige medizinische Güter gegen Bezahlung im Markt selber oder 
 
 <sup>1</sup> Arzneimittel, die mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten hergestellt werden, dürfen nach Einreichung eines Zulassungsgesuchs für ein Arzneimittel mit einem dieser Wirkstoffe bis zum Zulassungsentscheid der Swissmedic ohne Zulassung in Verkehr gebracht werden. Die Swissmedic kann im Rahmen der Prüfung von Zulassungsgesuchen auf der Grundlage einer Nutzen-/Risiko-Analyse bei diesen Arzneimitteln Abweichungen von den geltenden heilmittelrechtlichen Vorgaben bewilligen.
 
-<sup>2</sup> Änderungen der Zulassung eines in der Schweiz zugelassenen Arzneimittels mit einem Wirkstoff nach Anhang 4 Ziffer 1, aufgrund deren das Arzneimittel für die Behandlung von Covid-19-Patientinnen und -Patienten in der Schweiz eingesetzt werden kann, dürfen nach Einreichung eines entsprechenden Änderungsgesuchs bis zum Entscheid der Swissmedic sofort umgesetzt werden. Die Swissmedic kann auf der Grundlage einer Nutzen-/Risiko-Analyse bei Änderungen der Zulassung von Arzneimitteln mit einem Wirkstoff nach Anhang 4 Ziffer 1 Abweichungen von den geltenden heilmittelrechtlichen Vorgaben bewilligen.[^31]
+<sup>2</sup> Änderungen der Zulassung eines in der Schweiz zugelassenen Arzneimittels mit einem Wirkstoff nach Anhang 4 Ziffer 1, aufgrund deren das Arzneimittel für die Behandlung von Covid-19-Patientinnen und -Patienten in der Schweiz eingesetzt werden kann, dürfen nach Einreichung eines entsprechenden Änderungsgesuchs bis zum Entscheid der Swissmedic sofort umgesetzt werden. Die Swissmedic kann auf der Grundlage einer Nutzen-/Risiko-Analyse bei Änderungen der Zulassung von Arzneimitteln mit einem Wirkstoff nach Anhang 4 Ziffer 1 Abweichungen von den geltenden heilmittelrechtlichen Vorgaben bewilligen.[^34]
 
-<sup>3</sup> Das EDI führt die Liste in Anhang 5 laufend nach.[^32]
+<sup>3</sup> Das EDI führt die Liste in Anhang 5 laufend nach.[^35]
 
 <sup>4</sup> Die Swissmedic kann auf der Grundlage einer Nutzen-/Risiko-Analyse bei Arzneimitteln zur Verhütung und Bekämpfung des Coronavirus in der Schweiz Abweichungen von dem im Rahmen der Zulassung genehmigten Herstellungsprozess bewilligen. Sie legt Kriterien fest, unter denen die fachtechnisch verantwortliche Person eine vorzeitige Marktfreigabe für Arzneimittel zur Verhütung und Bekämpfung des Coronavirus in der Schweiz erteilen kann.
 
-<sup>5</sup> In Abweichung von Artikel 9*a* Absatz 1 Buchstabe c des Heilmittelgesetzes vom 15. Dezember 2000 können befristete Zulassungen erteilt werden, auch wenn in der Schweiz ein zugelassenes, alternativ anwendbares und gleichwertiges Arzneimittel verfügbar ist, sofern die Zulassungen der Sicherstellung der Versorgung mit Arzneimitteln zur Verhütung und Bekämpfung des Coronavirus in der Schweiz dienen.[^33]
+<sup>5</sup> In Abweichung von Artikel 9*a* Absatz 1 Buchstabe c des Heilmittelgesetzes vom 15. Dezember 2000 können befristete Zulassungen erteilt werden, auch wenn in der Schweiz ein zugelassenes, alternativ anwendbares und gleichwertiges Arzneimittel verfügbar ist, sofern die Zulassungen der Sicherstellung der Versorgung mit Arzneimitteln zur Verhütung und Bekämpfung des Coronavirus in der Schweiz dienen.[^36]
 
 ###### Art. 22 Ausnahmen von den Bestimmungen über die Einfuhr von Arzneimitteln
 
-<sup>1</sup> Nach Einreichung eines Zulassungsgesuchs für ein Arzneimittel mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten darf die Gesuchstellerin das Arzneimittel bereits vor dessen Zulassung einführen oder einen Betrieb mit Grosshandels- oder Einfuhrbewilligung mit der Einfuhr des Arzneimittels beauftragen.[^34]
+<sup>1</sup> Nach Einreichung eines Zulassungsgesuchs für ein Arzneimittel mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten darf die Gesuchstellerin das Arzneimittel bereits vor dessen Zulassung einführen oder einen Betrieb mit Grosshandels- oder Einfuhrbewilligung mit der Einfuhr des Arzneimittels beauftragen.[^37]
 
-<sup>1bis</sup> Apothekerinnen und Apotheker, die in einer Spitalapotheke die pharmazeutische Verantwortung innehaben, dürfen nicht zugelassene Arzneimittel mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten einführen. Mit der Einfuhr solcher Arzneimittel kann ein Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragt werden.[^35]
+<sup>1bis</sup> Apothekerinnen und Apotheker, die in einer Spitalapotheke die pharmazeutische Verantwortung innehaben, dürfen nicht zugelassene Arzneimittel mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten einführen. Mit der Einfuhr solcher Arzneimittel kann ein Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragt werden.[^38]
 
-<sup>2</sup> Jede Einfuhr nach Absatz 1<sup>bis</sup> ist der Swissmedic innerhalb von 10 Tagen nach Wareneingang zu melden.[^36]
+<sup>2</sup> Jede Einfuhr nach Absatz 1<sup>bis</sup> ist der Swissmedic innerhalb von 10 Tagen nach Wareneingang zu melden.[^39]
 
 <sup>3</sup> Zur Verhütung und Bekämpfung des Coronavirus in der Schweiz kann die Swissmedic das zeitlich begrenzte Inverkehrbringen eines Arzneimittels als Überbrückung einer temporären Nichtverfügbarkeit eines identischen, in der Schweiz zugelassenen Arzneimittels bewilligen, sofern in der Schweiz kein im Wesentlichen gleiches Arzneimittel zugelassen und verfügbar ist.
 
-<sup>4</sup> Nach Einreichung eines Zulassungsgesuchs für einen Covid-19-Impfstoff und eines Gesuchs um Erteilung einer Betriebsbewilligung nach Artikel 10 Absatz 1 Buchstabe b des Heilmittelgesetzes vom 15. Dezember 2000 kann die Gesuchstellerin einen Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragen, den Covid-19-Impfstoff bereits vor dessen Zulassung einzuführen und bis zur Zulassung einzulagern. Der beauftragte Betrieb muss die internationalen Regeln der Guten Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^37] einhalten.[^38]
+<sup>4</sup> Nach Einreichung eines Zulassungsgesuchs für einen Covid-19-Impfstoff und eines Gesuchs um Erteilung einer Betriebsbewilligung nach Artikel 10 Absatz 1 Buchstabe b des Heilmittelgesetzes vom 15. Dezember 2000 kann die Gesuchstellerin einen Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragen, den Covid-19-Impfstoff bereits vor dessen Zulassung einzuführen und bis zur Zulassung einzulagern. Der beauftragte Betrieb muss die internationalen Regeln der Guten Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^40] einhalten.[^41]
 
-###### Art. 23 Ausnahmen für Medizinprodukte[^39]
+###### Art. 23 Ausnahmen für Medizinprodukte[^42]
 
-<sup>1</sup> Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnahme von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach Artikel 23 der Medizinprodukteverordnung vom 1. Juli 2020[^40] (MepV)[^41] durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die Wirksamkeit und Leistung ausreichend nachgewiesen werden.
+<sup>1</sup> Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnahme von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach Artikel 23 der Medizinprodukteverordnung vom 1. Juli 2020[^43] (MepV)[^44] durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die Wirksamkeit und Leistung ausreichend nachgewiesen werden.
 
 <sup>2</sup> Im Rahmen der Risikoabwägung nach Absatz 1 berücksichtigt die Swissmedic insbesondere den durch das BAG ausgewiesenen Beschaffungsbedarf zur Verhütung und Bekämpfung des Coronavirus in der Schweiz.
 
@@ -253,15 +255,15 @@ Gesichtsmasken, für die kein Konformitätsbewertungsverfahren nach Artikel 23 M
 
 <sup>5</sup> Gesichtsmasken, die nach Absatz 4 in Verkehr gebracht werden, dürfen nicht in Spitälern oder Arztpraxen für den direkten Kontakt mit Patientinnen und Patienten angewendet werden.
 
-<sup>5bis</sup> Die SwissCovid-App gemäss der Verordnung vom 24. Juni 2020[^42] über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2 und gemäss der Verordnung vom 30. Juni 2021[^43] über ein System zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen ist von den Bestimmungen über die Konformitätsbewertung von Medizinprodukten ausgenommen.[^44]
+<sup>5bis</sup> Die SwissCovid-App gemäss der Verordnung vom 24. Juni 2020[^45] über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2 und gemäss der Verordnung vom 30. Juni 2021[^46] über ein System zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen ist von den Bestimmungen über die Konformitätsbewertung von Medizinprodukten ausgenommen.[^47]
 
 <sup>6</sup> Die Pflichten zur Produktebeobachtung nach der MepV, insbesondere die Sammel- und Meldepflichten betreffend schwerwiegende Vorkommnisse, gelten weiterhin.
 
-###### Art. 23a[^45]
+###### Art. 23a[^48]
 
-###### Art. 23b[^46] Ausnahme für Atemschutzmasken
+###### Art. 23b[^49] Ausnahme für Atemschutzmasken
 
-<sup>1</sup> Atemschutzmasken, die nicht den Grundsätzen und Verfahren für die Konformitätsbewertung nach Artikel 3 Absatz 2 der PSA-Verordnung vom 25. Oktober 2017[^47] (PSAV) entsprechen und deren Abweichung von diesen Grundsätzen und Verfahren nicht gestützt auf Artikel 24 Absatz 3 in der Fassung vom 22. Juni 2020<sup>[^48]</sup> genehmigt wurde, dürfen nicht auf dem Markt bereitgestellt werden.
+<sup>1</sup> Atemschutzmasken, die nicht den Grundsätzen und Verfahren für die Konformitätsbewertung nach Artikel 3 Absatz 2 der PSA-Verordnung vom 25. Oktober 2017[^50] (PSAV) entsprechen und deren Abweichung von diesen Grundsätzen und Verfahren nicht gestützt auf Artikel 24 Absatz 3 in der Fassung vom 22. Juni 2020<sup>[^51]</sup> genehmigt wurde, dürfen nicht auf dem Markt bereitgestellt werden.
 
 <sup>2</sup>
 
@@ -272,54 +274,54 @@ Atemschutzmasken nach Absatz 1, die sich in Lagerbeständen von Bund und Kantone
 
 <sup>3</sup> Die Produktinformation muss bei der Abgabe verfügbar und mindestens in einer Amtssprache oder in Englisch abgefasst sein. Es muss sichergestellt sein, dass die Anwenderin oder der Anwender die notwendigen Voraussetzungen mitbringt, um das Produkt bestimmungsgemäss zu verwenden.
 
-###### Art. 24[^49] Durchführung von Sars-CoV-2-Schnelltests zur Fachanwendung <br>sowie Abgabe und Verwendung von Sars-CoV-2-Selbsttests[^50]
+###### Art. 24[^52] Durchführung von Sars-CoV-2-Schnelltests zur Fachanwendung <br>sowie Abgabe und Verwendung von Sars-CoV-2-Selbsttests[^53]
 
 <sup>1</sup>
 
-Nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 (Sars-CoV-2-Schnelltests) zur Fachanwendung dürfen nur in den folgenden Einrichtungen durchgeführt werden:[^51]
+Nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 (Sars-CoV-2-Schnelltests) zur Fachanwendung dürfen nur in den folgenden Einrichtungen durchgeführt werden:[^54]
 
-- a. in nach Artikel 16 des Epidemiengesetzes vom 28. September 2012[^52] (EpG) bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
-- b.[^53] in Arztpraxen, Apotheken, Spitälern, Alters- und Pflegeheimen und sozialmedizinischen Institutionen sowie in Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
+- a. in nach Artikel 16 des Epidemiengesetzes vom 28. September 2012[^55] (EpG) bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
+- b.[^56] in Arztpraxen, Apotheken, Spitälern, Alters- und Pflegeheimen und sozialmedizinischen Institutionen sowie in Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
 
-<sup>1bis</sup> Sie dürfen auch in und durch Organisationen der Krankenpflege und Hilfe zu Hause sowie durch Assistenzpersonen nach dem Bundesgesetz vom 19. Juni 1959[^54] über die Invalidenversicherung (IVG) durchgeführt werden.[^55]
+<sup>1bis</sup> Sie dürfen auch in und durch Organisationen der Krankenpflege und Hilfe zu Hause sowie durch Assistenzpersonen nach dem Bundesgesetz vom 19. Juni 1959[^57] über die Invalidenversicherung (IVG) durchgeführt werden.[^58]
 
-<sup>2</sup> Sars-CoV-2-Schnelltests dürfen auch ausserhalb des Standortes der in Absatz 1 erwähnten Einrichtungen durchgeführt werden, sofern eine Laborleiterin oder ein Laborleiter, eine Ärztin oder ein Arzt oder eine Apothekerin oder ein Apotheker die Verantwortung für die Einhaltung der Anforderungen dieses Artikels und der Artikel 24*a* und 24*b* übernimmt.[^56]
+<sup>2</sup> Sars-CoV-2-Schnelltests dürfen auch ausserhalb des Standortes der in Absatz 1 erwähnten Einrichtungen durchgeführt werden, sofern eine Laborleiterin oder ein Laborleiter, eine Ärztin oder ein Arzt oder eine Apothekerin oder ein Apotheker die Verantwortung für die Einhaltung der Anforderungen dieses Artikels und der Artikel 24*a* und 24*b* übernimmt.[^59]
 
-<sup>3</sup> Bieten Einrichtungen nach Absatz 1 Buchstabe a Sars-CoV-2-Schnelltests ausserhalb ihres Standortes an, so müssen sie diese Angebote dem Kanton melden.[^57]
+<sup>3</sup> Bieten Einrichtungen nach Absatz 1 Buchstabe a Sars-CoV-2-Schnelltests ausserhalb ihres Standortes an, so müssen sie diese Angebote dem Kanton melden.[^60]
 
 <sup>4</sup>
 
-Einrichtungen nach den Absätzen 1 Buchstabe b und 1<sup>bis</sup> dürfen Sars-CoV-2-Schnelltests zur Fachanwendung ohne Bewilligung nach Artikel 16 EpG und ausserhalb von geschlossenen Systemen durchführen, wenn sie die folgenden Anforderungen erfüllen:[^58]
+Einrichtungen nach den Absätzen 1 Buchstabe b und 1<sup>bis</sup> dürfen Sars-CoV-2-Schnelltests zur Fachanwendung ohne Bewilligung nach Artikel 16 EpG und ausserhalb von geschlossenen Systemen durchführen, wenn sie die folgenden Anforderungen erfüllen:[^61]
 
 - a. Geeignete Sicherheitsmassnahmen und Schutzkonzepte zum Schutz der Menschen, der Tiere, der Umwelt und der biologischen Vielfalt sind vorgesehen und werden eingehalten.
-- b.[^59] Die Tests werden nur durch dafür spezifisch geschulte Personen und gemäss den Anweisungen der Testhersteller durchgeführt.
+- b.[^62] Die Tests werden nur durch dafür spezifisch geschulte Personen und gemäss den Anweisungen der Testhersteller durchgeführt.
 - c. Die Testergebnisse werden unter Aufsicht von Personen mit der notwendigen spezifischen Fachexpertise interpretiert; dazu können auch externe Fachpersonen beigezogen werden.
 - d. Die Einrichtungen führen eine Dokumentation, mit der die Rückverfolgbarkeit und die Qualität der eingesetzten Testsysteme nachgewiesen wird. Die Dokumentation ist aufzubewahren.
 - e. Die Einrichtungen sind vom Kanton ermächtigt, solche Tests durchzuführen.
 
-<sup>4bis</sup> Sars-CoV-2-Schnelltests für die Eigenanwendung durch das Publikum (Sars-CoV-2-Selbsttests) dürfen abgegeben und verwendet werden, wenn sie gemäss Angaben des Herstellers zur Eigenanwendung vorgesehen und entsprechend zertifiziert sind.[^60]
+<sup>4bis</sup> Sars-CoV-2-Schnelltests für die Eigenanwendung durch das Publikum (Sars-CoV-2-Selbsttests) dürfen abgegeben und verwendet werden, wenn sie gemäss Angaben des Herstellers zur Eigenanwendung vorgesehen und entsprechend zertifiziert sind.[^63]
 
-<sup>5</sup> Als Sars-CoV-2-Schnelltests gelten direkte Nachweismethoden, die die Antigene von Sars-CoV-2 nachweisen. Die Tests erfolgen nicht automatisiert und mit minimalem Instrumentarium; automatisiert erfolgt höchstens das Ablesen des Testresultats.[^61]
+<sup>5</sup> Als Sars-CoV-2-Schnelltests gelten direkte Nachweismethoden, die die Antigene von Sars-CoV-2 nachweisen. Die Tests erfolgen nicht automatisiert und mit minimalem Instrumentarium; automatisiert erfolgt höchstens das Ablesen des Testresultats.[^64]
 
-###### Art. 24a[^62] Zulässige Sars-CoV-2-Schnelltests zur Fachanwendung
+###### Art. 24a[^65] Zulässige Sars-CoV-2-Schnelltests zur Fachanwendung
 
 <sup>1</sup> Für Sars-CoV-2-Schnelltests zur Fachanwendung dürfen nur Testsysteme verwendet werden, die in der EU für die Ausstellung des digitalen COVID-Zertifikats der EU zugelassen sind.
 
 <sup>2</sup> In Abweichung von Absatz 1 dürfen auch andere Testsysteme verwendet werden, sofern die Sars-CoV-2-Schnelltests durch nach Artikel 16 EpG bewilligte Laboratorien und von ihnen betriebene Probenentnahmestellen durchgeführt werden.
 
-###### Art. 24b[^63] Information des Kantons über ein positives Testergebnis bei fehlender Bestätigungsdiagnostik
+###### Art. 24b[^66] Information des Kantons über ein positives Testergebnis bei fehlender Bestätigungsdiagnostik
 
-Erfolgt nach einem positiven Ergebnis eines Sars-CoV-2-Schnelltests keine Bestätigungsdiagnostik und hat das EDI nicht gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 2015[^64] eine Meldung der Befunde des Sars-CoV-2-Schnelltests festgelegt, so muss die für die Durchführung des Tests verantwortliche Einrichtung oder Person die für das Contact-Tracing zuständige kantonale Stelle über das positive Testergebnis informieren.
+Erfolgt nach einem positiven Ergebnis eines Sars-CoV-2-Schnelltests keine Bestätigungsdiagnostik und hat das EDI nicht gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 2015[^67] eine Meldung der Befunde des Sars-CoV-2-Schnelltests festgelegt, so muss die für die Durchführung des Tests verantwortliche Einrichtung oder Person die für das Contact-Tracing zuständige kantonale Stelle über das positive Testergebnis informieren.
 
-###### Art. 24c[^65] Listen der Sars-CoV-2-Schnelltests
+###### Art. 24c[^68] Listen der Sars-CoV-2-Schnelltests
 
 Das BAG führt aktualisierte Listen der Sars-CoV-2-Schnelltests zur Fachanwendung nach Artikel 24*a*und der Sars-CoV-2-Selbsttests nach Artikel 24 Absatz 4<sup>bis</sup> und veröffentlicht die Listen auf seiner Webseite.
 
-###### Art. 24d[^66] Zuständigkeit der Kantone bei der Durchführung <br>von Sars-CoV-2-Schnelltests
+###### Art. 24d[^69] Zuständigkeit der Kantone bei der Durchführung <br>von Sars-CoV-2-Schnelltests
 
 Die Kantone sind zuständig für die Kontrollen der Einhaltung und die Durchsetzung der Anforderungen der Artikel 24–24*b* bei Sars-CoV-2-Schnelltests, die nicht in Einrichtungen nach Artikel 24 Absatz 1 Buchstabe a durchgeführt werden.
 
-###### Art. 24e[^67] Probenentnahme für molekularbiologische Analysen auf Sars-CoV-2
+###### Art. 24e[^70] Probenentnahme für molekularbiologische Analysen auf Sars-CoV-2
 
 <sup>1</sup>
 
@@ -338,15 +340,15 @@ Die Probenentnahme kann auch von der zu testenden Person selber durchgeführt we
 - a. in der Einrichtung, sofern diese die Identität der zu testenden Person prüft und die Probenentnahme vor Ort überwacht; oder
 - b. ausserhalb der Einrichtung, sofern diese die Identität der zu testenden Person prüft und die sichere Zuordnung der Probe zur zu testenden Person durch geeignete Vorkehrungen, namentlich durch Videoüberwachung, sicherstellt.
 
-###### Art. 24f[^68] Zuständigkeit für die Kontrolle der Probenentnahme bei molekularbiologischen Analysen auf Sars-CoV-2
+###### Art. 24f[^71] Zuständigkeit für die Kontrolle der Probenentnahme bei molekularbiologischen Analysen auf Sars-CoV-2
 
 Die Swissmedic ist zuständig für die Kontrolle der Einhaltung der Anforderungen nach Artikel 24*e* durch nach Artikel 16 EpG bewilligte Laboratorien, einschliesslich der unter der Aufsicht solcher Laboratorien durchgeführten Probenentnahmen durch Einrichtungen nach Artikel 24*e* Absatz 1 Buchstabe c, die Kantone für die Kontrolle in den Einrichtungen nach Artikel 24*e* Absatz 1 Buchstabe b sowie für die Aufsicht über die Stellen nach Artikel 24*e* Absatz 1 Buchstabe c.
 
-###### Art. 24f<sup>bis</sup>[^69] Durchführung molekularbiologischer Analysen <br>auf Sars-CoV-2 im Ausland
+###### Art. 24f<sup>bis</sup>[^72] Durchführung molekularbiologischer Analysen <br>auf Sars-CoV-2 im Ausland
 
 Nur Laboratorien mit einer Bewilligung nach Artikel 16 EpG dürfen molekularbiologische Analysen auf Sars-CoV-2 einem ausländischen Laboratorium in Auftrag geben. Sie bleiben meldepflichtig nach Artikel 12 EpG.
 
-###### Art. 24g[^70] Bekanntgabe von Daten
+###### Art. 24g[^73] Bekanntgabe von Daten
 
 Die Swissmedic kann den in Artikel 12 Absatz 1 genannten Bundesstellen Daten zu wichtigen medizinischen Gütern bekanntgeben, soweit dies für den Vollzug dieser Verordnung erforderlich ist. Diese Daten dürfen keine besonders schützenswerten Personendaten enthalten.
 
@@ -365,7 +367,7 @@ Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
 
 <sup>3</sup> Die Spitäler und Kliniken müssen dafür sorgen, dass im ambulanten und im stationären Bereich die Versorgung mit Arzneimitteln für Covid-19-Patientinnen und ‑Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen gewährleistet ist.
 
-###### Art. 25a[^71] Meldepflicht der Kantone betreffend die Kapazitäten in der Gesundheitsversorgung
+###### Art. 25a[^74] Meldepflicht der Kantone betreffend die Kapazitäten in der Gesundheitsversorgung
 
 Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Folgendes zu melden:
 
@@ -376,48 +378,48 @@ Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Fo
 - e. die Verfügbarkeit von Medizinal- und Pflegepersonal in den Spitälern;
 - f. die maximalen Kapazitäten, namentlich die Gesamtzahlen der Patientinnen und Patienten und der Covid-19-Patientinnen und -Patienten, die in ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
 
-###### Art. 26[^72] Übernahme der Kosten für Analysen auf Sars-CoV-2
+###### Art. 26[^75] Übernahme der Kosten für Analysen auf Sars-CoV-2
 
-<sup>1</sup> Der Bund übernimmt die effektiven Kosten von Analysen auf Sars-CoV-2 unter den Voraussetzungen nach Anhang 6 und bis zu den Höchstbeträgen, die in Anhang 6 festgelegt sind.[^73]
+<sup>1</sup> Der Bund übernimmt die effektiven Kosten von Analysen auf Sars-CoV-2 unter den Voraussetzungen nach Anhang 6 und bis zu den Höchstbeträgen, die in Anhang 6 festgelegt sind.[^76]
 
 <sup>2</sup> Das BAG veröffentlicht wöchentlich auf seiner Webseite die Anzahl molekularbiologischer Analysen auf Sars-CoV-2 nach Anhang 6 Ziffer 1, die während einer Kalenderwoche in der Schweiz und in Liechtenstein durchgeführt worden sind. Das EDI kann die Höchstbeträge der Entwicklung der effektiven Kosten anpassen.
 
 <sup>3</sup> Für Analysen auf Sars-CoV-2 nach Anhang 6 müssen auf dem Auftrag an das Laboratorium die notwendigen Angaben für die elektronische Abrechnung, insbesondere die Versicherten- oder Kundennummer des Versicherers der getesteten Person vermerkt werden.
 
-<sup>4</sup> Für die Leistungen nach Anhang 6 wird keine Kostenbeteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^74] über die Krankenversicherung (KVG) erhoben.
+<sup>4</sup> Für die Leistungen nach Anhang 6 wird keine Kostenbeteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^77] über die Krankenversicherung (KVG) erhoben.
 
 <sup>5</sup> Die Leistungserbringer dürfen den getesteten Personen im Rahmen der Leistungen nach Anhang 6 keine weiteren Kosten verrechnen. Sie müssen dem Schuldner der Vergütung zudem direkte oder indirekte Vergünstigungen auf den Kostenanteilen nach Anhang 6 weitergeben.
 
-<sup>6</sup> Bietet der Leistungserbringer Leistungen nach Anhang 6 an, die von der getesteten Person selber zu bezahlen sind, so muss er diese vor der Durchführung des Tests darüber informieren, dass eine Kostenübernahme nach Artikel 26*b* möglich wäre.[^75]
+<sup>6</sup> Bietet der Leistungserbringer Leistungen nach Anhang 6 an, die von der getesteten Person selber zu bezahlen sind, so muss er diese vor der Durchführung des Tests darüber informieren, dass eine Kostenübernahme nach Artikel 26*b* möglich wäre.[^78]
 
-###### Art. 26a[^76] Schuldner der Vergütungen der Leistungen
+###### Art. 26a[^79] Schuldner der Vergütungen der Leistungen
 
 <sup>1</sup>
 
-Wird die Leistung im Rahmen einer Analyse auf Sars-CoV-2 nach Anhang 6 Ziffer 1 von einem Leistungserbringer durchgeführt, der über eine Zahlstellenregisternummer (ZSR-Nummer) verfügt, so wird die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG<sup>[^77]</sup> von folgenden Versicherern geschuldet:[^78]
+Wird die Leistung im Rahmen einer Analyse auf Sars-CoV-2 nach Anhang 6 Ziffer 1 von einem Leistungserbringer durchgeführt, der über eine Zahlstellenregisternummer (ZSR-Nummer) verfügt, so wird die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG<sup>[^80]</sup> von folgenden Versicherern geschuldet:[^81]
 
-- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^79]</sup>, bei der die getestete Person versichert ist;
+- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^82]</sup>, bei der die getestete Person versichert ist;
 - b. bei Personen, die bei der Militärversicherung gegen Krankheit versichert sind, von der Militärversicherung;
-- c.[^80] bei Personen, die nicht über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, und bei verstorbenen Personen von der gemeinsamen Einrichtung nach Artikel 18 KVG.
+- c.[^83] bei Personen, die nicht über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, und bei verstorbenen Personen von der gemeinsamen Einrichtung nach Artikel 18 KVG.
 
 <sup>2</sup> Wird die Leistung im Rahmen einer Analyse auf Sars-CoV-2 nach Anhang 6 Ziffer 1 von einem Leistungserbringer durchgeführt, der über keine ZSR-Nummer verfügt, so schuldet der Kanton, in dem die Probenentnahme durchgeführt wird, die Vergütung der Leistungen.
 
 <sup>3</sup>
 
-Bei Analysen auf Sars-CoV-2 nach Anhang 6 Ziffern 1.1 und 1.4 nach einem positiven Ergebnis einer gepoolten molekularbiologischen Analyse oder aufgrund ärztlich angeordneter Ausbruchsuntersuchung sowie bei Analysen nach Anhang 6 Ziffern 3.1.1 Buchstabe a und 3.2.1 Buchstabe a können die Leistungserbringer als Schuldner der Vergütung der Leistung wählen:[^81]
+Bei Analysen auf Sars-CoV-2 nach Anhang 6 Ziffern 1.1 und 1.4 nach einem positiven Ergebnis einer gepoolten molekularbiologischen Analyse oder aufgrund ärztlich angeordneter Ausbruchsuntersuchung sowie bei Analysen nach Anhang 6 Ziffern 3.1.1 Buchstabe a und 3.2.1 Buchstabe a können die Leistungserbringer als Schuldner der Vergütung der Leistung wählen:[^84]
 
 - a. den Versicherer nach Absatz 1, der die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG schuldet; oder
 - b. den Kanton, in dem die Probenentnahme auf Sars-CoV-2 durchgeführt wird.
 
-<sup>4</sup> Wird die Analyse auf Sars-CoV-2 nach Anhang 6 Ziffern 2, 3.1.1 Buchstaben b–d und 3.2.1 Buchstaben b und c durchgeführt, so schuldet der Kanton, in dem die Probenentnahme auf Sars-CoV-2 durchgeführt wird, die Vergütung der Leistungen.[^82]
+<sup>4</sup> Wird die Analyse auf Sars-CoV-2 nach Anhang 6 Ziffern 2, 3.1.1 Buchstaben b–d und 3.2.1 Buchstaben b und c durchgeführt, so schuldet der Kanton, in dem die Probenentnahme auf Sars-CoV-2 durchgeführt wird, die Vergütung der Leistungen.[^85]
 
-###### Art. 26b[^83] Verfahren, wenn der Versicherer Schuldner der Vergütung der Leistung ist
+###### Art. 26b[^86] Verfahren, wenn der Versicherer Schuldner der Vergütung der Leistung ist
 
 <sup>1</sup> Ist nach Artikel 26*a*Absätze 1 und 3 Buchstabe a ein Versicherer Schuldner der Vergütung der Leistung, so senden die Leistungserbringer die Rechnung über Leistungen nach Anhang 6 pro getestete Person einzelfallweise oder quartalsweise gesammelt spätestens neun Monate nach Erbringung der Leistungen dem zuständigen Versicherer. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 
-<sup>2</sup> Die Leistungserbringer dürfen Leistungen nach Anhang 6 nicht nach den Positionen 3186.00, 3188.00 und 3189.00 von Anhang 3 der Krankenpflege-Leistungsverordnung vom 29. September 1995[^84] (KLV) verrechnen.[^85]
+<sup>2</sup> Die Leistungserbringer dürfen Leistungen nach Anhang 6 nicht nach den Positionen 3186.00, 3188.00 und 3189.00 von Anhang 3 der Krankenpflege-Leistungsverordnung vom 29. September 1995[^87] (KLV) verrechnen.[^88]
 
-<sup>3</sup> Die Versicherer kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen nach Anhang 6 korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG<sup>[^86]</sup>.
+<sup>3</sup> Die Versicherer kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen nach Anhang 6 korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG<sup>[^89]</sup>.
 
 <sup>4</sup> Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer prüfen jährlich die Meldungen und die Existenz geeigneter Kontrollen im Sinne von Absatz 3 und erstatten dem BAG Bericht. Das BAG kann von den Versicherern zusätzliche Informationen zu den vergüteten Beträgen je Leistungserbringer verlangen.
 
@@ -425,17 +427,17 @@ Bei Analysen auf Sars-CoV-2 nach Anhang 6 Ziffern 1.1 und 1.4 nach einem positiv
 
 <sup>6</sup> Wurde die Leistung vom Leistungserbringer zu Unrecht in Rechnung gestellt, so kann der Versicherer bereits geleistete Vergütungen zurückfordern. Mit der Bezahlung der Leistung durch den Bund nach Absatz 5 geht ein allfälliger Rückforderungsanspruch auf den Bund über. Die Versicherer geben dem Bund die Daten bekannt, die für die Wahrnehmung des Rückforderungsanspruchs erforderlich sind. Die Daten dürfen keine besonders schützenswerten Personendaten enthalten.
 
-<sup>6bis</sup> und<sup>6ter</sup> …[^87]
+<sup>6bis</sup> und<sup>6ter</sup> …[^90]
 
 <sup>7</sup> Die gemeinsame Einrichtung stellt dem BAG quartalsweise ihre Verwaltungskosten für ihre Tätigkeit als Versicherer nach Artikel 26*a* Absätze 1 Buchstabe c und 3 Buchstabe a nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
 <sup>8</sup> Rechnungen für Analysen auf Sars-CoV-2, welche die Voraussetzungen von Anhang 6 nicht erfüllen, müssen mit dem Vermerk «Analyse auf Sars-CoV-2 ohne Erfüllung der Beprobungskriterien» versehen sein.
 
-###### Art. 26c[^88] Verfahren, wenn der Kanton Schuldner der Vergütung der Leistung ist
+###### Art. 26c[^91] Verfahren, wenn der Kanton Schuldner der Vergütung der Leistung ist
 
 <sup>1</sup> Ist nach Artikel 26*a* Absätze 2, 3 Buchstabe b und 4 der Kanton Schuldner der Vergütung der Leistung, so senden die Leistungserbringer die Rechnung dem zuständigen Kanton spätestens neun Monate nach Erbringung der Leistungen quartalsweise gesammelt. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 
-<sup>2</sup> Die Leistungserbringer dürfen Leistungen nach Anhang 6 nicht nach der Position 3186.00 von Anhang 3 der KLV<sup>[^89]</sup> verrechnen.
+<sup>2</sup> Die Leistungserbringer dürfen Leistungen nach Anhang 6 nicht nach der Position 3186.00 von Anhang 3 der KLV<sup>[^92]</sup> verrechnen.
 
 <sup>3</sup> Die Kantone kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen nach Anhang 6 korrekt abgerechnet hat. Sie haben die jeweiligen kantonalen Datenschutzbestimmungen zu beachten.
 
@@ -456,13 +458,13 @@ Bei Versammlungen von Gesellschaften kann der Veranstalter ungeachtet der voraus
 - a. auf schriftlichem Weg oder in elektronischer Form; oder
 - b. durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 
-<sup>2</sup> Die Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt oder elektronisch veröffentlicht werden.[^90]
+<sup>2</sup> Die Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt oder elektronisch veröffentlicht werden.[^93]
 
-# 4a. Kapitel:[^91] Massnahmen zum Schutz von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern
+# 4a. Kapitel:[^94] Massnahmen zum Schutz von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern
 
 ###### Art. 27a
 
-<sup>1</sup> Der Arbeitgeber ermöglicht seinen besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern, ihre Arbeitsverpflichtungen von zu Hause aus zu erfüllen. Er trifft zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen.[^92]
+<sup>1</sup> Der Arbeitgeber ermöglicht seinen besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern, ihre Arbeitsverpflichtungen von zu Hause aus zu erfüllen. Er trifft zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen.[^95]
 
 <sup>2</sup> Ist es nicht möglich, die angestammte Arbeitsverpflichtung von zu Hause aus zu erfüllen, so weist der Arbeitgeber der betroffenen Arbeitnehmerin oder dem betroffenen Arbeitnehmer in Abweichung vom Arbeitsvertrag bei gleicher Entlöhnung eine gleichwertige Ersatzarbeit zu, die von zu Hause aus erledigt werden kann.
 
@@ -483,7 +485,7 @@ Ist aus betrieblichen Gründen die Präsenz besonders gefährdeter Arbeitnehmeri
 
 <sup>8</sup> Arbeitnehmerinnen und Arbeitnehmer machen ihre besondere Gefährdung durch eine persönliche Erklärung geltend. Der Arbeitgeber kann ein ärztliches Attest verlangen.
 
-<sup>9</sup> Für die Geltendmachung des Anspruchs auf Corona-Erwerbsersatz gilt Artikel 2 Absatz 3<sup>quater</sup> der Covid-19-Verordnung Erwerbsausfall vom 20. März 2020<sup>[^93]</sup>.
+<sup>9</sup> Für die Geltendmachung des Anspruchs auf Corona-Erwerbsersatz gilt Artikel 2 Absatz 3<sup>quater</sup> der Covid-19-Verordnung Erwerbsausfall vom 20. März 2020<sup>[^96]</sup>.
 
 <sup>10</sup>
 
@@ -499,50 +501,50 @@ Nicht als besonders gefährdet gelten:
 - a. schwangere Frauen, die gegen Covid-19 geimpft sind, während 270 Tagen ab vollständig erfolgter Impfung;
 - b.
   Personen nach Absatz 10, die sich mit Sars-CoV-2 angesteckt haben und als genesen gelten:
-  - 1. aufgrund einer molekularbiologischen Analyse auf Sars-CoV-2: während 270 Tagen ab dem elften Tag nach der Bestätigung der Ansteckung,
-  - 2.[^94] aufgrund einer Analyse auf Sars-CoV-2-Antikörper: während der Dauer der Gültigkeit des entsprechenden Zertifikats (Art. 34*a* Abs. 1 Bst. c der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^95]).[^96]
+  - 1.[^97] aufgrund einer molekularbiologischen Analyse auf Sars-CoV-2: während 180 Tagen ab dem elften Tag nach der Bestätigung der Ansteckung,
+  - 2.[^98] aufgrund einer Analyse auf Sars-CoV-2-Antikörper: während der Dauer der Gültigkeit des entsprechenden Zertifikats (Art. 34*a* Abs. 1 Bst. c der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^99]).[^100]
 
 <sup>12</sup> Die Erkrankungen und genetischen Anomalien nach Absatz 10 Buchstabe b werden in Anhang 7 anhand medizinischer Kriterien präzisiert. Die Liste dieser Kriterien ist nicht abschliessend. Eine klinische Beurteilung der Gefährdung im Einzelfall bleibt vorbehalten und kann dazu führen, dass auch Personen nach Absatz 11 als besonders gefährdet eingestuft werden.
 
 <sup>13</sup> Das EDI führt Anhang 7 gestützt auf den Stand der Wissenschaften laufend nach.
 
-<sup>14</sup> …[^97]
+<sup>14</sup> …[^101]
 
 # 5. Kapitel: Schlussbestimmungen
 
 ###### Art. 28 Aufhebung eines anderen Erlasses
 
-Die COVID-19-Verordnung 2 vom 13. März 2020[^98] wird aufgehoben.
+Die COVID-19-Verordnung 2 vom 13. März 2020[^102] wird aufgehoben.
 
-###### Art. 28a[^99] Übergangsbestimmung zur Änderung vom 11. September 2020
+###### Art. 28a[^103] Übergangsbestimmung zur Änderung vom 11. September 2020
 
 Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Rechts zugelassen wurden, dürfen noch bis zum 30. Juni 2021 in Verkehr gebracht werden.
 
-###### Art. 28b[^100] Übergangsbestimmungen zur Änderung vom 23. Juni 2021
+###### Art. 28b[^104] Übergangsbestimmungen zur Änderung vom 23. Juni 2021
 
-<sup>1</sup> …[^101]
+<sup>1</sup> …[^105]
 
 <sup>2</sup> Gestützt auf Artikel 23*a*des bisherigen Rechts bewilligte Sars-CoV-2-Selbsttests können weiterhin durch Apotheken abgegeben werden, sofern die Anforderungen nach Artikel 24 Absatz 4<sup>bis</sup> Buchstabe b erfüllt sind.
 
-<sup>3</sup> …[^102]
+<sup>3</sup> …[^106]
 
-###### Art. 28c[^103]
+###### Art. 28c[^107]
 
 ###### Art. 29 Inkrafttreten und Geltungsdauer
 
 <sup>1</sup> Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
 
-<sup>2</sup> Sie gilt bis zum 13. September 2020.[^104]
+<sup>2</sup> Sie gilt bis zum 13. September 2020.[^108]
 
-<sup>3</sup> …[^105]
+<sup>3</sup> …[^109]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 5 bis zum 31. Dezember 2021 verlängert.[^106]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 5 bis zum 31. Dezember 2021 verlängert.[^110]
 
-<sup>5</sup> Artikel 27 gilt bis zur Inkraftsetzung der Bestimmungen über die Durchführung der Generalversammlung der Änderung vom 19. Juni 2020[^107] des Obligationenrechts[^108] (Aktienrecht), längstens aber bis zum 31. Dezember 2023.[^109]
+<sup>5</sup> Artikel 27 gilt bis zur Inkraftsetzung der Bestimmungen über die Durchführung der Generalversammlung der Änderung vom 19. Juni 2020[^111] des Obligationenrechts[^112] (Aktienrecht), längstens aber bis zum 31. Dezember 2023.[^113]
 
-<sup>6</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt der Absätze 5 und 7 bis zum 31. Dezember 2022 verlängert.[^110]
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt der Absätze 5 und 7 bis zum 31. Dezember 2022 verlängert.[^114]
 
-<sup>7</sup> Artikel 27*a* und Anhang 7 gelten bis zum 31. März 2022.[^111]
+<sup>7</sup> Artikel 27*a* und Anhang 7 gelten bis zum 31. März 2022.[^115]
 
 Anhang 1
 
@@ -588,22 +590,37 @@ Alle Staaten und Regionen ausserhalb des Schengen-Raums, mit Ausnahme von:
 
 Anhang 1a
 
-(Art. 4 Abs. 2 Bst. a und Art. 5)
+(Art. 4 Abs. 2 Bst. a und a<sup>bis</sup> sowie Art. 5)
 
-# Geimpfte Personen
+# Geimpfte und genesene Personen
 
-- 1
+## 1 Geimpfte Personen
+
+- 1.1
   Als geimpfte Personen gelten Personen, die mit einem Impfstoff geimpft wurden, der:
   - a. über eine Zulassung in der Schweiz verfügt und gemäss den Empfehlungen des BAG vollständig verimpft wurde;
   - b. über eine Zulassung der Europäischen Arzneimittelagentur für die Europäische Union verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde;
   - c. gemäss dem «WHO Emergency use listing» zugelassen ist und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde; oder
   - d. nachweislich dieselbe Zusammensetzung wie ein Impfstoff aufweist, der nach Buchstabe a, b oder c zugelassen ist, jedoch von einem Lizenznehmer unter anderem Namen in Verkehr gebracht wird, und der gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
-- 2 Die Dauer, während der geimpfte Personen vom Einreiseverbot nach Artikel 4 Absatz 1 ausgenommen sind, beträgt 270 Tage ab der vollständig erfolgten Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 270 Tage ab dem 22. Tag nach erfolgter Impfung.
-- 3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^112] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
-- 4
-  Der Nachweis kann auch anders als gemäss Ziffer 3 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
+- 1.2 Die Dauer der Gültigkeit einer Impfung beträgt 270 Tage ab der vollständig erfolgten Impfung oder nach einer Auffrischimpfung nach einer vollständigen Impfung; beim Impfstoff Ad26.COV2.S / Covid-19 Vaccine Janssen beträgt die Dauer 270 Tage ab dem 22. Tag nach erfolgter Impfung.
+- 1.3 Der Nachweis für Geimpfte kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 1 der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^116] oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
+- 1.4
+  Der Nachweis kann auch anders als gemäss Ziffer 1.3 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
   - a. Datum der Impfung;
   - b. verwendeter Impfstoff.
+
+## 2 Genesene Personen
+
+- 2.1
+  Eine Genesung ist für die folgende Zeitdauer gültig:
+  - a. im Falle einer molekularbiologischen Analyse auf Sars-CoV-2: vom 11. bis zum 180. Tag nach der Bestätigung der Ansteckung;
+  - b. im Falle eines Sars-CoV-2-Schnelltests zur Fachanwendung oder einer laborbasierten immunologischen Analyse auf Sars-CoV-2, mit Ausnahme von Tests und Analysen, die auf einer Probenentnahme nur aus dem Nasenraum oder auf einer Speichelprobe basieren: vom 11. bis zum 180. Tag nach der Bestätigung der Ansteckung;
+  - c. im Falle einer Analyse auf Sars-CoV-2-Antikörper: während der Dauer der Gültigkeit des entsprechenden Zertifikats (Art. 34*a* Abs. 1 Bst. c der Covid-19-Verordnung Zertifikate vom 4. Juni 2021[^117]);
+- 2.2 Der Nachweis für Genesung kann mit einem Covid-19-Zertifikat nach Artikel 1 Buchstabe a Ziffer 2 der Covid-19-Verordnung Zertifikate oder einem anerkannten ausländischen Zertifikat nach dem 7. Abschnitt der Covid-19-Verordnung Zertifikate erbracht werden.
+- 2.3
+  Der Nachweis kann auch anders als gemäss Ziffer 2.2 erbracht werden. Er muss einer aktuell üblichen Nachweisform entsprechen. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person eine der folgenden Angaben enthalten:
+  - a. Bestätigung der Ansteckung einschliesslich Name und Adresse der bestätigenden Stelle (Teststelle, Ärztin oder Arzt, Apotheke, Spital);
+  - b. Bestätigung der Aufhebung der Absonderung oder ärztliche Bestätigung der Genesung.
 
 Anhang 2
 
@@ -673,7 +690,7 @@ Anhang 4
 - 48. Infusionslösungen
 - 49. Sotrovimab
 
-## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^113]
+## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^118]
 
 - 1. Beatmungsgeräte
 - 2. Überwachungsgeräte in der Intensivmedizin
@@ -688,7 +705,7 @@ Anhang 4
 
 ## 3. Persönliche Schutzausrüstungen und weitere Ausrüstung
 
-### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^114]
+### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^119]
 
 - 1. Atemschutzmasken (FFP2 und FFP3)
 - 2. Überschürzen
@@ -750,16 +767,16 @@ Anhang 6
   - a.
     bei der Probenentnahme durch:
     - 1.
-      folgende Leistungserbringer nach dem KVG<sup>[^115]</sup>:
+      folgende Leistungserbringer nach dem KVG<sup>[^120]</sup>:
       - – Ärztinnen und Ärzte
       - – Apothekerinnen und Apotheker
       - – Spitäler
-      - – Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^116] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^121] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
       - – Pflegeheime
       - – Organisationen der Krankenpflege und Hilfe zu Hause,
     - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
     - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
-    - 4. Assistenzpersonen nach dem IVG[^117];
+    - 4. Assistenzpersonen nach dem IVG[^122];
   - b. bei der Analyse durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallabo-ratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
 - 1.1.3
   Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens 153.50 Franken. In diesem Betrag sind folgende Leistungen und Kostenanteile enthalten:
@@ -1148,7 +1165,7 @@ Anhang 6
 | – für die Durchführung eines zentralisierten Poolings in Fällen nach Ziffer 3.2.1 pro Poolerstellung | [tab] 18.50 Fr. |
 | Für die Ausstellung des Covid-19-Testzertifikats | 2.50 Fr. |
 
-### 3.3[^118] …
+### 3.3[^123] …
 
 ## 4 Limitationen
 
@@ -1277,109 +1294,114 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^10]: SR 0.632.31
 [^11]: Aufgehoben durch Anhang 2 Ziff. 2 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Jan. 2021, mit Wirkung seit 8. Febr. 2021 (AS 2021 61).
 [^12]: Fassung gemäss Ziff. I der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um 13.00 Uhr (AS 2020 6395).
-[^13]: Fassung gemäss Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
-[^14]: Eingefügt durch Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
-[^15]: Eingefügt durch Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
-[^16]: Eingefügt durch Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
-[^17]: Fassung gemäss Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
-[^18]: Aufgehoben durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), mit Wirkung seit 6. Juli 2020 (AS 2020 2611).
-[^19]: Aufgehoben durch Art. 6 Ziff. 1 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020, mit Wirkung seit 6. Juli 2020 (AS 2020 2737).
+[^13]: Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft seit 21. März 2022 (AS 2022 182).
+[^14]: Eingefügt durch Ziff. I der V vom 18. März 2022, in Kraft seit 21. März 2022 (AS 2022 182).
+[^15]: Eingefügt durch Ziff. I der V vom 18. März 2022, in Kraft seit 21. März 2022 (AS 2022 182).
+[^16]: Fassung gemäss Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
+[^17]: Eingefügt durch Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021 (AS 2021 380). Aufgehoben durch Ziff. I der V vom 18. März 2022, mit Wirkung seit 21. März 2022 (AS 2022 182).
+[^18]: Eingefügt durch Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021 (AS 2021 380). Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft seit 21. März 2022 (AS 2022 182).
+[^19]: Eingefügt durch Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
 [^20]: Fassung gemäss Anhang 3 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 380).
-[^21]: SR 0.142.112.681
-[^22]: SR 0.632.31
-[^23]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
-[^24]: SR 142.20
-[^25]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^26]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^27]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
-[^28]: SR 611.0
-[^29]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
-[^30]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
-[^31]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
-[^32]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^33]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^34]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 26. April 2021 (AS 2021 274).
-[^35]: Ursprünglich Abs. 1.
-[^36]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 26. April 2021 (AS 2021 274).
-[^37]: SR 812.212.1
-[^38]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^39]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^40]: SR 812.213
-[^41]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 26. Mai 2021 angepasst. Die Anpassung wurde im ganhzen Text vorgenommen.
-[^42]: SR 818.101.25
-[^43]: SR 818.102.4
-[^44]: Eingefügt durch Art. 18 der V vom 30. Juni 2021 über ein System zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, in Kraft vom 1. Juli 2021 bis zum 30. Juni 2022 (AS 2021 411).
-[^45]: Eingefügt durch Ziff. I der V vom 12. März 2021 (AS 2021 145). Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 26. Juni 2021 (AS 2021 378).
-[^46]: Ursprünglich: Art. 23a. Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^47]: SR 930.115
-[^48]: AS 2020 2195
-[^49]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^50]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^51]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
-[^52]: SR 818.101
-[^53]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^54]: SR 831.20
-[^55]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^56]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^57]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^58]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^59]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^60]: Eingefügt durch Ziff. I der V vom 12. März 2021 (AS 2021 145). Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^61]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^62]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^63]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^64]: SR 818.101.1
+[^21]: Aufgehoben durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), mit Wirkung seit 6. Juli 2020 (AS 2020 2611).
+[^22]: Aufgehoben durch Art. 6 Ziff. 1 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020, mit Wirkung seit 6. Juli 2020 (AS 2020 2737).
+[^23]: Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft seit 21. März 2022 (AS 2022 182).
+[^24]: SR 0.142.112.681
+[^25]: SR 0.632.31
+[^26]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
+[^27]: SR 142.20
+[^28]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^29]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^30]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
+[^31]: SR 611.0
+[^32]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
+[^33]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
+[^34]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 17. Mai 2021 (AS 2021 274).
+[^35]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^36]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
+[^37]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 26. April 2021 (AS 2021 274).
+[^38]: Ursprünglich Abs. 1.
+[^39]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 26. April 2021 (AS 2021 274).
+[^40]: SR 812.212.1
+[^41]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^42]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^43]: SR 812.213
+[^44]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 26. Mai 2021 angepasst. Die Anpassung wurde im ganhzen Text vorgenommen.
+[^45]: SR 818.101.25
+[^46]: SR 818.102.4
+[^47]: Eingefügt durch Art. 18 der V vom 30. Juni 2021 über ein System zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, in Kraft vom 1. Juli 2021 bis zum 30. Juni 2022 (AS 2021 411).
+[^48]: Eingefügt durch Ziff. I der V vom 12. März 2021 (AS 2021 145). Aufgehoben durch Ziff. I der V vom 23. Juni 2021, mit Wirkung seit 26. Juni 2021 (AS 2021 378).
+[^49]: Ursprünglich: Art. 23a. Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^50]: SR 930.115
+[^51]: AS 2020 2195
+[^52]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^53]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^54]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
+[^55]: SR 818.101
+[^56]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^57]: SR 831.20
+[^58]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^59]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^60]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^61]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^62]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^63]: Eingefügt durch Ziff. I der V vom 12. März 2021 (AS 2021 145). Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^64]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
 [^65]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^66]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^67]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
-[^68]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
-[^69]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 15. März 2022 (AS 2022 96).
-[^70]: Ursprünglich Art. 24e. Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^71]: Eingefügt durch Anhang Ziff. 2 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
-[^72]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^73]: Fassung gemäss Anhang Ziff. 1 der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
-[^74]: SR 832.10
-[^75]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
-[^76]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^66]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^67]: SR 818.101.1
+[^68]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^69]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^70]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
+[^71]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
+[^72]: Eingefügt durch Ziff. I der V vom 16. Febr. 2022, in Kraft seit 15. März 2022 (AS 2022 96).
+[^73]: Ursprünglich Art. 24e. Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^74]: Eingefügt durch Anhang Ziff. 2 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 97).
+[^75]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^76]: Fassung gemäss Anhang Ziff. 1 der V vom 3. Nov. 2021, in Kraft seit 16. Nov. 2021 (AS 2021 653).
 [^77]: SR 832.10
-[^78]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
-[^79]: SR 832.12
-[^80]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 594).
-[^81]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 96).
-[^82]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
-[^83]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^84]: SR 832.112.31
-[^85]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 881).
-[^86]: SR 832.10
-[^87]: Eingefügt durch Ziff. I der V vom 12. Mai 2021 (AS 2021 274). Aufgehoben durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
-[^88]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
-[^89]: SR 832.112.31
-[^90]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^91]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 881; Art. 29 Abs. 7).
-[^92]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
-[^93]: SR 830.31
-[^94]: Fassung gemäss Ziff. III der V vom 16. Febr. 2022 (Auslaufen der nur in der Schweiz gültigen Covid-19-Zertifikate), in Kraft vom 17. Febr. 2022 bis zum 31. März 2022 (AS 2022 99).
-[^95]: SR 818.102.2
-[^96]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
-[^97]: Aufgehoben durch Anhang Ziff. 2 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
-[^98]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 Art. 14 Ziff. 2]
-[^99]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
-[^100]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
-[^101]: Aufgehoben durch Ziff. I der V vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 96).
-[^102]: Aufgehoben durch Ziff. I der V vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 96).
-[^103]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021 (AS 2021 507). Aufgehoben durch Ziff. I der V vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 96).
-[^104]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
-[^105]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
-[^106]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten) (AS 2020 3695). Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^107]: AS 2020 4005
-[^108]: SR 220
-[^109]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
-[^110]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 881).
-[^111]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 881).
-[^112]: SR 818.102.2
-[^113]: SR 812.213
-[^114]: SR 930.115
-[^115]: SR 832.10
-[^116]: SR 832.102
-[^117]: SR 831.20
-[^118]: In Kraft bis zum 30. Sept. 2021 (AS 2021 507).
+[^78]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 30. Aug. 2021 (AS 2021 507).
+[^79]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^80]: SR 832.10
+[^81]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
+[^82]: SR 832.12
+[^83]: Fassung gemäss Ziff. I der V vom 1. Okt. 2021, in Kraft seit 11. Okt. 2021 (AS 2021 594).
+[^84]: Fassung gemäss Ziff. I der V vom 16. Febr. 2022, in Kraft seit 17. Febr. 2022 (AS 2022 96).
+[^85]: Fassung gemäss Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
+[^86]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^87]: SR 832.112.31
+[^88]: Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft seit 18. Dez. 2021 (AS 2021 881).
+[^89]: SR 832.10
+[^90]: Eingefügt durch Ziff. I der V vom 12. Mai 2021 (AS 2021 274). Aufgehoben durch Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 507).
+[^91]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^92]: SR 832.112.31
+[^93]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
+[^94]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer) (AS 2021 5). Fassung gemäss Ziff. I der V vom 17. Dez. 2021, in Kraft vom 1. Jan. 2022 bis zum 31. März 2022 (AS 2021 881; Art. 29 Abs. 7).
+[^95]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^96]: SR 830.31
+[^97]: Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft vom 21. März 2022 bis zum 31. März 2022 (AS 2022 182).
+[^98]: Fassung gemäss Ziff. III der V vom 16. Febr. 2022 (Auslaufen der nur in der Schweiz gültigen Covid-19-Zertifikate), in Kraft vom 17. Febr. 2022 bis zum 31. März 2022 (AS 2022 99).
+[^99]: SR 818.102.2
+[^100]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Jan. 2022 (Verlängerung der Massnahmen, Verkürzung der Gültigkeitsdauer von Impf- und Genesungszertifikaten, Verzicht auf die Erhebung von Kontaktdaten, Ausnahmen von der Zertifikatspflicht für internationale Delegationen, Bestimmungen für eidgenössische Maturitäts- und Berufsmaturitätsprüfungen), in Kraft vom 25. Jan. 2022 bis zum 31. März 2022 (AS 2022 21).
+[^101]: Aufgehoben durch Anhang Ziff. 2 der Covid-19-Verordnung besondere Lage vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 97).
+[^102]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 Art. 14 Ziff. 2]
+[^103]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
+[^104]: Eingefügt durch Ziff. I der V vom 23. Juni 2021, in Kraft seit 26. Juni 2021 (AS 2021 378).
+[^105]: Aufgehoben durch Ziff. I der V vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 96).
+[^106]: Aufgehoben durch Ziff. I der V vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 96).
+[^107]: Eingefügt durch Ziff. I der V vom 25. Aug. 2021 (AS 2021 507). Aufgehoben durch Ziff. I der V vom 16. Febr. 2022, mit Wirkung seit 17. Febr. 2022 (AS 2022 96).
+[^108]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
+[^109]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+[^110]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten) (AS 2020 3695). Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
+[^111]: AS 2020 4005
+[^112]: SR 220
+[^113]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 28. Okt. 2021 (AS 2021 634).
+[^114]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 881).
+[^115]: Eingefügt durch Ziff. I der V vom 17. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 881).
+[^116]: SR 818.102.2
+[^117]: SR 818.102.2
+[^118]: SR 812.213
+[^119]: SR 930.115
+[^120]: SR 832.10
+[^121]: SR 832.102
+[^122]: SR 831.20
+[^123]: In Kraft bis zum 30. Sept. 2021 (AS 2021 507).
