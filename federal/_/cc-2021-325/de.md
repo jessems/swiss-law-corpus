@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2022-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220223/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220223-de-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220321/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220321-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 23. Februar 2022)
+vom 4. Juni 2021 (Stand am 21. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -673,13 +673,13 @@ Anhang 3
 
 ## 1 Beginn und Dauer der Gültigkeit
 
-- 1.1 Beginn der Gültigkeit: am elften Tag nach dem ersten positiven Ergebnis einer molekularbiologischen Analyse auf Sars-CoV-2.
-- 1.2 Gültigkeitsdauer: 270 Tage, berechnet ab dem Tag des positiven Ergebnisses nach Ziffer 1.1.
+- 1.1 Beginn der Gültigkeit: am 11. Tag nach dem ersten positiven Ergebnis.
+- 1.2 Gültigkeitsdauer: 180 Tage, berechnet ab dem Tag des positiven Ergebnisses nach Ziffer 1.1.
 
 ## 2 Angaben zur durchgemachten Krankheit und zum Zeitpunkt der Genesung
 
-- 2.1 Durchgemachte Krankheit («Covid-19»)-
-- 2.2 Datum des ersten positiven Ergebnisses einer molekularbiologischen Analyse auf Sars-CoV-2.
+- 2.1 Durchgemachte Krankheit («Covid-19»).
+- 2.2 Datum des ersten positiven Ergebnisses.
 - 2.3 Beginn der Gültigkeit.
 - 2.4 Ende der Gültigkeit.
   - [tab]
