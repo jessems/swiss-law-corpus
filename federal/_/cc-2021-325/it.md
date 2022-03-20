@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2022-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220223/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220223-it-xml-1.xml"
+version: "2022-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20220321/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20220321-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 23 febbraio 2022)
+del 4 giugno 2021 (Stato 21 marzo 2022) (Stato 21 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -674,13 +674,13 @@ Allegato 3
 
 ## 1 Inizio e durata della validità
 
-- 1.1 Inizio della validità: l’11° giorno successivo a quello del primo risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2.
-- 1.2 Durata di validità: 270 giorni calcolati dal giorno del risultato positivo del test di cui al numero 1.1.
+- 1.1 Inizio della validità: l’11° giorno dopo il primo risultato positivo.
+- 1.2 Durata di validità: 180 giorni, calcolati dal giorno del risultato positivo secondo il numero 1.1.
 
 ## 2 Informazioni sulla malattia contratta e sul momento <br>della guarigione
 
 - 2.1 Malattia contratta («COVID-19»).
-- 2.2 Data del primo risultato positivo di un’analisi di biologia molecolare per il rilevamento del SARS-CoV-2.
+- 2.2 Data del primo risultato positivo.
 - 2.3 Inizio della validità del certificato.
 - 2.4 Fine della validità del certificato.
 
