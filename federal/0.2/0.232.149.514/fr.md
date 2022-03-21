@@ -4,12 +4,14 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Traité du 22 décembre 1978 entre la Confédération suisse et la Principauté de Liechtenstein sur la protection conférée par les brevets d'invention (Traité sur les brevets) (avec annexes)"
 lang: "fr"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20211005/fr/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20211005-fr-xml-2.xml"
+version: "2022-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20220322/fr/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20220322-fr-xml-1.xml"
 format: "akn"
 ---
 
 0.232.149.514
+
+RO **1980** 285; FF **1979** II 265
 
 Traduction
 
@@ -19,7 +21,7 @@ Traité entre la Confédération suisse <br>et la Principauté de Liechtenstein 
 
 Conclu le 22 décembre 1978<br>Approuvé par l’Assemblée fédérale le 4 décembre 1979[^1]<br>Instruments de ratification échangés le 24 janvier 1980<br>Entré en vigueur le 1<sup>er</sup> avril 1980
 
-(État le 5 octobre 2021)
+(Etat le 22 mars 2022)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse sérénissime le Prince régnant de Liechtenstein,
 
@@ -135,9 +137,7 @@ Les autorités judiciaires et administratives des États contractants peuvent tr
 
 <sup>1</sup> Une commission mixte composée de représentants des États contractants sera créée en vue de faciliter l’exécution du présent traité.
 
-<sup>2</sup>
-
-La commission mixte a en particulier pour tâche:
+<sup>2</sup> La commission mixte a en particulier pour tâche
 
 - a) d’échanger des informations et de discuter les questions en rapport avec les brevets,
 - b) de traiter les questions relatives à l’interprétation ou à l’application du traité.
