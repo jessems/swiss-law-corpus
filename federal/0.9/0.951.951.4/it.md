@@ -4,8 +4,8 @@ sr: "0.951.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715"
 title: "Accordo monetario del 19 giugno 1980 tra la Confederazione Svizzera e il Principato del Liechtenstein (con All. e scambio di note)"
 lang: "it"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20211005/it/xml/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20211005-it-xml-1.xml"
+version: "2022-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20220322/it/xml/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20220322-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo monetario<br>tra la Confederazione Svizzera e il Principato del Liechtenstein
 
-Conchiuso il 19 giugno 1980
+Conchiuso il 19 giugno 1980<br>Approvato dall’Assemblea federale il 16 giugno 1981[^1]<br>Ratificato con strumenti scambiati il 26 ottobre 1981<br>Entrato in vigore il 25 novembre 1981
 
-Approvato dall’Assemblea federale il 16 giugno 1981[^1]
-
-Ratificato con strumenti scambiati il 26 ottobre 1981
-
-Entrato in vigore il 25 novembre 1981
-
-(Stato 5 ottobre 2021)
+(Stato 22 marzo 2022)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza serenissima il Principe regnante del Liechtenstein,
 

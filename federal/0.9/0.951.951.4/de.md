@@ -4,8 +4,8 @@ sr: "0.951.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715"
 title: "Währungsvertrag vom 19. Juni 1980 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein (mit Anlage und Briefwechsel)"
 lang: "de"
-version: "2021-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20211005/de/xml/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20211005-de-xml-1.xml"
+version: "2022-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20220322/de/xml/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20220322-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunden ausgetauscht am 26. Oktober 1981
 
 In Kraft getreten am 25. November 1981
 
-(Stand am 5. Oktober 2021)
+(Stand am 22. März 2022)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein
 
@@ -182,7 +182,7 @@ Diez
 
 Anlage
 
-| Anlage I | – Liste der bundesrechtlichen Erlasse, die im Fürstentum <br>Liechtenstein anwendbar sind |
+| Anlage I | – Liste der bundesrechtlichen Erlasse, die im Fürstentum Liechtenstein anwendbar sind |
 |---|---|
 
 [^1]: AS 1981 1714
