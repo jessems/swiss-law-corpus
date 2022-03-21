@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.01"
 title: "Règlement sur le protocole"
 lang: "fr"
-version: "2020-05-21"
-source: "https://www.lexfind.ch/tolv/218199/fr"
+version: "2022-03-22"
+source: "https://www.lexfind.ch/tolv/227575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31898"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 1 25.01: Règlement sur le protocole (RProt)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 mai 2020
+Dernières modifications au 22 mars 2023
 
 Règlement sur le protocole
 (RProt)
@@ -70,10 +70,10 @@ Manifestations organisées avec le Grand Conseil ou le pouvoir judiciaire
 Sont des manifestations organisées avec le Grand Conseil ou le pouvoir judiciaire au sens de l’article 4, lettre
 c, de la loi :
 a) la prestation de serment du Conseil d’Etat;
+b) la prestation de serment du pouvoir judiciaire;
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 1 25.01: Règlement sur le protocole (RProt)
-b) la prestation de serment du pouvoir judiciaire;
 c) la prestation de serment des juges prud'hommes.
 
 Chapitre II
@@ -107,10 +107,12 @@ de la fonction est présent, sauf :
 a) si le président du Conseil d'Etat délègue le vice-président ou le doyen;
 b) si le président du Grand Conseil délègue un vice-président;
 c) si le procureur général délègue un premier procureur.
-Art. 8
+Art. 8(6)
 Conseil d’Etat
-La préséance entre les conseillers d’Etat est fixée, en premier lieu, par la fonction (président, vice-président),
-ensuite par la date initiale d’élection et, subsidiairement, par l’âge.
+La préséance entre les membres du Conseil d’Etat est fixée, en premier lieu, par la fonction (présidente ou
+président, vice-présidente ou vice-président), ensuite par l’ordre d’ancienneté dans la fonction, subsidiairement
+par l’âge, au sens de l’article 27, alinéa 4, du règlement pour l’organisation du Conseil d’Etat de la République
+et canton de Genève, du 15 mars 2023.
 Art. 9
 Autorités communales
 Les autorités communales prennent rang dans l’ordre suivant :
@@ -142,10 +144,10 @@ f) les magistrats de la Cour des comptes;
 g) les conseillers administratifs, maires et adjoints;
 h) les secrétaires généraux des départements;
 i) l’état-major de la police;
-j) les autorités diplomatiques, universitaires, ecclésiastiques et militaires.
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 1 25.01: Règlement sur le protocole (RProt)
+j) les autorités diplomatiques, universitaires, ecclésiastiques et militaires.
 4 Le Conseil d’Etat et la présidence du Grand Conseil peuvent inviter d’autres personnes.
 5 La cérémonie est publique.
 6 La cérémonie comprend notamment les étapes ci-dessous, dans l’ordre suivant :
@@ -206,10 +208,10 @@ i) les autorités diplomatiques, universitaires, ecclésiastiques et militaires.
 6 La cérémonie comprend notamment les étapes ci-dessous, dans l’ordre suivant :
 a) ouverture de la cérémonie;
 b) prestation de serment des conseillers administratifs, maires et adjoints;
-c) discours du conseiller d’Etat chargé des communes;
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 1 25.01: Règlement sur le protocole (RProt)
+c) discours du conseiller d’Etat chargé des communes;
 d) clôture de la cérémonie.
 Art. 15
 Prestation de serment des juges prud’hommes
@@ -252,7 +254,7 @@ c) discours d’un membre du Conseil d’Etat;
 d) clôture de la cérémonie.
 Art. 17
 Prestation de serment des notaires
-1 La prestation de serment des notaires est organisée par la chancellerie d'Etat (3).
+1 La prestation de serment des notaires est organisée par la chancellerie d'Etat(3).
 2 La présence des membres du Conseil d’Etat et des notaires prêtant serment est obligatoire.
 3 Le Conseil d’Etat peut inviter d’autres personnes.
 4 La cérémonie est publique.
@@ -271,11 +273,11 @@ Cas de cortège
 Il y a un cortège au sens des articles 10 à 12 de la loi dans les situations suivantes :
 a) lors de la prestation de serment du Conseil d’Etat, entre le temple de Saint-Pierre et l’Hôtel de Ville;
 b) lors de la prestation de serment du pouvoir judiciaire, entre le temple de Saint-Pierre et l’Hôtel de Ville;(5)
-c) lors de la prestation de serment des magistrats communaux, entre le temple de Saint-Pierre et l’Hôtel de
-Ville;
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 1 25.01: Règlement sur le protocole (RProt)
+c) lors de la prestation de serment des magistrats communaux, entre le temple de Saint-Pierre et l’Hôtel de
+Ville;
 d) lors de la cérémonie de l'hommage aux victimes, entre l'Hôtel de Ville et le temple de Saint-Gervais.
 Art. 19
 Organisation du cortège
@@ -340,7 +342,6 @@ Art. 27
 Officiers généraux et supérieurs
 Le Conseil d’Etat invite, dans la règle, tous les 2 ans, les anciens et nouveaux officiers généraux et supérieurs
 qui exercent ou ont exercé un commandement ou une fonction intéressant le canton de Genève.
-
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 1 25.01: Règlement sur le protocole (RProt)
@@ -361,7 +362,7 @@ accompagné d’un huissier.
 lieu le dimanche.
 Art. 29
 Manifestations patriotiques
-1 Le Conseil d’Etat participe aux cérémonies du 1er juin, du 1er août, à la mémoire des soldats de Genève morts
+1 Le Conseil d’Etat participe aux cérémonies du 1 er juin, du 1er août, à la mémoire des soldats de Genève morts
 au service de la patrie, de l’Escalade et de la Restauration. Les corps constitués y sont représentés.
 2 Dans la règle, le président du Conseil d’Etat prononce le discours de circonstance le 1 er juin au Port-Noir.
 Art. 30
@@ -592,17 +593,18 @@ Le règlement concernant le protocole, du 8 décembre 1970, est abrogé.
 Art. 53
 Entrée en vigueur
 Le présent règlement entre en vigueur le 8 novembre 2011.
+Art. 54(4)
+
 Prestations de serment 2020 – COVID-19
 Conseillers administratifs, maires et adjoints
 1 L’article 14, alinéas 3 – sauf pour ce qui concerne le président du Grand Conseil et le procureur général –, 4
 et 5, ainsi que l’article 18, lettre c, ne sont pas applicables aux cérémonies de prestation de serment des
-conseillers administratifs, maires et adjoints devant entrer en fonction au 1 er juin 2020.
+conseillers administratifs, maires et adjoints devant entrer en fonction au 1er juin 2020.
 Magistrats du pouvoir judiciaire
 2 L’article 13, alinéas 2 et 3 – sauf pour ce qui concerne la représentation du Grand Conseil, les magistrats du
 pouvoir judiciaire, les délégations du Conseil d’Etat et de l’état-major de la police –, 4 et 5, ainsi que l’article 18,
 lettre b, ne sont pas applicables aux cérémonies de prestation de serment des magistrats du pouvoir judiciaire
 devant entrer en fonction au 1er juin 2020.(5)
-Art. 54(4)
 
 Annexe – Ordre général de préséance
 Rang
@@ -747,12 +749,14 @@ de corps
 
 10. Députés au Grand
 Conseil
+
 11.
 
 Chancelier d’Etat
 
 12. Sautier du Grand
 Conseil
+
 13.
 
 Maire de la Ville de
@@ -958,6 +962,7 @@ présidentiel » : 11/1, 13/1, 14/1, 15/1,
 36/1)
 4. n. : 54
 5. n. : 54/2; n.t. : 13/6b, 13/6c, 13/6d, 18/b
+6. n.t. : 8
 
 Membres du
 rectorat et
@@ -991,8 +996,10 @@ vigueur
 
 27.04.2020
 18.05.2020
+15.03.2023
 
 29.04.2020
 21.05.2020
+22.03.2023
 
 Source SILGENEVE PUBLIC, 12
