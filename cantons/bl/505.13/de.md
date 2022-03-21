@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "505.13"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19 im Jahr 2022"
 lang: "de"
-version: "2022-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/505.13/versions/3262/show_as_json"
+version: "2022-03-22"
+source: "https://bl.clex.ch/api/de/texts_of_law/505.13/versions/3288/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33855"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Co
 
 (Härtefallverordnung 2022 BL)
 
-Vom 22.02.2022 (Stand 01.03.2022)
+Vom 22.02.2022 (Stand 22.03.2022)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -62,9 +62,11 @@ beschliesst:
 
 <sup>1</sup> Als Sitz gemäss Art. 12 Abs. 1 der Covid-19-Härtefallverordnung 2022 des Bundes gilt der Unternehmenssitz gemäss Handelsregister.
 
-###### § 6 Wesentlichkeitsgrenze für Beiträge
+###### § 6 Ober- und Wesentlichkeitsgrenzen für Beiträge \*
 
-<sup>1</sup> Es werden keine Beiträge ausbezahlt, die pro Bemessungszeitraum weniger als 1 % des Jahresumsatzes gemäss Art. 5 Abs. 8 der Covid-19-Härtefallverordnung 2022 des Bundes oder weniger als CHF 3'000.– betragen.
+<sup>1</sup> Es werden keine Beiträge ausbezahlt, die pro Monat weniger als 1 % des Jahresumsatzes gemäss Art. 5 Abs. 8 der Covid-19-Härtefallverordnung 2022 des Bundes oder weniger als CHF 1'000.– betragen. \*
+
+<sup>2</sup> Für Beiträge gemäss § 4 Abs. 1 gilt eine Obergrenze von 1,5 % des Jahresumsatzes gemäss Art. 5 Abs. 8 der Covid-19-Härtefallverordnung 2022 des Bundes. \*
 
 ###### § 7 Vermögens- und Kapitalsituation
 
@@ -165,12 +167,18 @@ GS 2022.034
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 22.02.2022 | 01.03.2022 | Erlass | Erstfassung | GS 2022.034 |
+| 22.03.2022 | 22.03.2022 | § 6 | Titel geändert | GS 2022.040 |
+| 22.03.2022 | 22.03.2022 | § 6 Abs. 1 | geändert | GS 2022.040 |
+| 22.03.2022 | 22.03.2022 | § 6 Abs. 2 | eingefügt | GS 2022.040 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 22.02.2022 | 01.03.2022 | Erstfassung | GS 2022.034 |
+| § 6 | 22.03.2022 | 22.03.2022 | Titel geändert | GS 2022.040 |
+| § 6 Abs. 1 | 22.03.2022 | 22.03.2022 | geändert | GS 2022.040 |
+| § 6 Abs. 2 | 22.03.2022 | 22.03.2022 | eingefügt | GS 2022.040 |
 
 [^1]: SGS 100
 [^2]: SR 818.102
