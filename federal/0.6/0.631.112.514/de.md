@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Vertrag vom 29. März 1923 zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (mit Schlussprotokoll und Anhängen)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20220101/de/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20220101-de-xml-1.xml"
+version: "2022-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20220322/de/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20220322-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag <br>zwischen der Schweiz und Liechtenstein <br>über den Anschluss des F
 
 Abgeschlossen am 29. März 1923 <br>Von der Bundesversammlung genehmigt am 21. Dezember 1923[^1] <br>Ratifikationsurkunden ausgetauscht am 28. Dezember 1923 <br>In Kraft getreten am 1. Januar 1924
 
-(Stand am 1. Januar 2022) (Stand am 1. Januar 2022)
+(Stand am 22. März 2022) (Stand am 22. März 2022)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der regierende Fürst von Liechtenstein,
 
