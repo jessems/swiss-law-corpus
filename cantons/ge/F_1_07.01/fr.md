@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2021-02-10"
-source: "https://www.lexfind.ch/tolv/218510/fr"
+version: "2022-03-22"
+source: "https://www.lexfind.ch/tolv/227576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 10 février 2021
+Dernières modifications au 22 mars 2023
 
 Règlement sur les agents de la
 police municipale
@@ -67,16 +67,14 @@ Le département fixe les conditions requises pour accéder à la fonction de con
 stationnement.
 
 Chapitre II
-Art. 4(11)
 
 Grades, habillement et équipement
 
-Grades
+Art. 4(11) Grades
+1 Les grades suivants peuvent être conférés aux agents de la police municipale, selon leurs responsabilités :
 Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
-1 Les grades suivants peuvent être conférés aux agents de la police municipale, selon leurs responsabilités :
-
 a) agent en fonction depuis 3 ans au moins, sur proposition de sa hiérarchie : appointé;
 b) sous-officier, chef de groupe : caporal;
 c) sous-officier, remplaçant du chef de poste : sergent;
@@ -120,7 +118,7 @@ Art. 8
 Droit cantonal
 Les agents de la police municipale sont habilités à faire appliquer les dispositions suivantes de droit cantonal :
 a) loi pénale genevoise, du 17 novembre 2006, articles 11A à 11F;(13)
-b) règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017;(13)
+b) règlement sur la salubrité et la tranquillité publiques, du 20 décembre 2017; (13)
 c) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'application; (13)
 d) règlement sur les bains publics, du 12 avril 1929;(13)
 e) loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, et son règlement
@@ -142,10 +140,10 @@ p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 j
 fourrière cantonale, du 2 mai 1990;(13)
 q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les
 chenilles processionnaires;(13)
+r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019.(15)
 Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 07.01: Règlement sur les agents de la police municipale (RAPM)
-r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019.(15)
 Art. 9(7)
 Droit fédéral
 1 Les agents de la police municipale sont habilités à traiter les délits et contraventions :
@@ -154,7 +152,8 @@ b) aux articles 19a et 19b de la loi fédérale sur les stupéfiants et les subs
 1951;
 c) à la loi fédérale sur les armes, les accessoires d'armes et les munitions, du 20 juin 1997;
 d) aux articles 115 à 120 de la loi fédérale sur les étrangers, du 16 décembre 2005, qui parviennent à leur
-connaissance dans l'exercice de leurs autres compétences matérielles.
+connaissance dans l'exercice de leurs autres compétences matérielles;
+e) à la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008.(19)
 2 Les agents de la police municipale sont habilités à infliger les amendes d'ordre instaurées par la loi fédérale
 sur les amendes d'ordre, du 24 juin 1970 (art. 4, al. 1) et par la loi fédérale sur les stupéfiants et les substances
 psychotropes, du 3 octobre 1951.
@@ -274,6 +273,7 @@ Modifications :
 16. n.t. : 8/f
 17. n.t. : 8/o
 18. n.t. : 8/i
+19. n. : 9/1e
 
 Date
 d'adoption
@@ -310,6 +310,7 @@ vigueur
 06.11.2019
 11.11.2020
 03.02.2021
+15.03.2023
 
 23.04.2014
 01.09.2015
@@ -324,5 +325,6 @@ vigueur
 15.01.2020
 18.11.2020
 10.02.2021
+22.03.2023
 
 Source SILGENEVE PUBLIC, 4
