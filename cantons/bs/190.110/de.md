@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "190.110"
 title: "Verordnung zum Kirchengesetz"
 lang: "de"
-version: "1995-02-05"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/190.110/versions/3286/show_as_json"
+version: "2022-03-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/190.110/versions/5490/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4273"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Kirchengesetz
 
-Vom 13. Dezember 1994 (Stand 5. Februar 1995)
+Vom 13. Dezember 1994 (Stand 24. März 2022)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -46,8 +46,6 @@ a) Kirchen der Evangelisch-reformierten Kirche:
 – Martinskirche
 
 – Matthäuskirche
-
-– Oekolampad
 
 – Pauluskirche
 
@@ -83,7 +81,7 @@ d) Gebäude der Israelitischen Gemeinde:
 
 – Synagoge
 
-– Kleine Synagoge
+– Kleine Synagoge \*
 
 ###### § 2
 
@@ -100,12 +98,14 @@ KB 04.02.1995
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.12.1994 | 05.02.1995 | Erlass | Erstfassung | KB 04.02.1995 |
+| 15.03.2022 | 24.03.2022 | § 1 Abs. 1 | geändert | KB 19.03.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.12.1994 | 05.02.1995 | Erstfassung | KB 04.02.1995 |
+| § 1 Abs. 1 | 15.03.2022 | 24.03.2022 | geändert | KB 19.03.2022 |
 
 [^1]: SG 190.100.
 [^2]: SG 497.100.
