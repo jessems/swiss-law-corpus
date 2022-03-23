@@ -3,441 +3,334 @@ jurisdiction: "BS"
 number: "212.250"
 title: "Verordnung über die Aufnahme, Betreuung und Förderung von Kindern und Jugendlichen in Heimen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/187210/de"
+version: "2022-03-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.250/versions/5489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3838"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kinder und Jugendliche in Heimen: Verordnung
-
 212.250
 
-Verordnung über die Aufnahme, Betreuung und Förderung von Kindern
-und Jugendlichen in Heimen
+Verordnung über die Aufnahme, Betreuung und Förderung von Kindern und Jugendlichen in Heimen
+
 (Kinder- und Jugendheimverordnung, KJHVO)
-Vom 6. Dezember 2016 (Stand 1. Januar 2017)
+
+Vom 6. Dezember 2016 (Stand 24. März 2022)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung,
-PAVO) vom 19. Oktober 1977 1), die Interkantonale Vereinbarung für Soziale Einrichtungen (IVSE)
-vom 13. Dezember 2002 2) sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und
-Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014 3), unter Verweis auf seine Erläuterungen Nr. P161905,
+
+gestützt auf die Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^1], die Interkantonale Vereinbarung für Soziale Einrichtungen (IVSE) vom 13. Dezember 2002[^2] sowie auf das Gesetz betreffend Förder- und Hilfeleistungen für Kinder und Jugendliche (Kinder- und Jugendgesetz, KJG) vom 10. Dezember 2014[^3], unter Verweis auf seine Erläuterungen Nr. P161905,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§ 1
-
-Gegenstand und Zweck
-
-Diese Verordnung regelt die Aufnahme, die Betreuung und die Förderung von Kindern und Jugendlichen in Heimpflege.
-2
-Sie dient dem Schutz und der Förderung von Kindern und Jugendlichen, die in Heimen betreut werden.
-1
-
-§ 2
+# I. Allgemeine Bestimmungen
 
-Definition
-
-Als Heime gelten private und staatliche Einrichtungen sowie private Haushalte, die vier oder mehr
-Plätze für eine entgeltliche oder unentgeltliche Erziehung, Betreuung, Ausbildung oder Beobachtung
-von Kindern und Jugendlichen in der Regel tags- und nachtsüber anbieten (Heimpflege).
-2
-Nicht als Heime gelten Einrichtungen oder private Haushalte, die Kinder und Jugendliche in Tagespflege aufnehmen.
-1
+###### § 1 Gegenstand und Zweck
 
-§ 3
+<sup>1</sup> Diese Verordnung regelt die Aufnahme, die Betreuung und die Förderung von Kindern und Jugendlichen in Heimpflege.
 
-Ziele der Heimpflege
+<sup>2</sup> Sie dient dem Schutz und der Förderung von Kindern und Jugendlichen, die in Heimen betreut werden.
 
-Heime betreuen und fördern Kinder und Jugendliche unter Berücksichtigung der individuellen Fähigkeiten und Entwicklung.
-2
-Sie bereiten die Kinder und Jugendlichen auf eine eigenverantwortliche und selbstständige Lebensführung unter besonderer Berücksichtigung der Schul- und Ausbildungsziele vor.
-3
-Die Herkunftsfamilie und andere wichtige Bezugspersonen werden nach Möglichkeit in die Betreu ung und Förderung einbezogen.
-4
-Unterbringungen von kurzer Aufenthaltsdauer dienen der Stabilisierung der persönlichen Situation
-und der Abklärung des Hilfebedarfs. Sie bezwecken die Reintegration in die Herkunftsfamilie oder
-den Eintritt in eine geeignete Nachfolgeeinrichtung.
-1
+###### § 2 Definition
 
-§ 4
+<sup>1</sup> Als Heime gelten private und staatliche Einrichtungen sowie private Haushalte, die vier oder mehr Plätze für eine entgeltliche oder unentgeltliche Erziehung, Betreuung, Ausbildung oder Beobachtung von Kindern und Jugendlichen in der Regel tags- und nachtsüber anbieten (Heimpflege).
 
-Zuständiges Departement
+<sup>2</sup> Nicht als Heime gelten Einrichtungen oder private Haushalte, die Kinder und Jugendliche in Tagespflege aufnehmen.
 
-Das Erziehungsdepartement ist für die Heimpflege zuständig.
-Das zuständige Departement kann in Ausführung dieser Verordnung ergänzende Richtlinien und
-Weisungen erlassen.
-1
-2
+###### § 3 Ziele der Heimpflege
 
-1)
-2)
-3)
+<sup>1</sup> Heime betreuen und fördern Kinder und Jugendliche unter Berücksichtigung der individuellen Fähigkeiten und Entwicklung.
 
-SR 211.222.338
-SG 869.100
-SG 415.100
+<sup>2</sup> Sie bereiten die Kinder und Jugendlichen auf eine eigenverantwortliche und selbstständige Lebensführung unter besonderer Berücksichtigung der Schul- und Ausbildungsziele vor.
 
-1
+<sup>3</sup> Die Herkunftsfamilie und andere wichtige Bezugspersonen werden nach Möglichkeit in die Betreuung und Förderung einbezogen.
 
-Kinder und Jugendliche in Heimen: Verordnung
+<sup>4</sup> Unterbringungen von kurzer Aufenthaltsdauer dienen der Stabilisierung der persönlichen Situation und der Abklärung des Hilfebedarfs. Sie bezwecken die Reintegration in die Herkunftsfamilie oder den Eintritt in eine geeignete Nachfolgeeinrichtung.
 
-§ 5
+###### § 4 Zuständiges Departement
 
-212.250
+<sup>1</sup> Das Erziehungsdepartement ist für die Heimpflege zuständig.
 
-Pflicht zur Zusammenarbeit und Verschwiegenheit
+<sup>2</sup> Das zuständige Departement kann in Ausführung dieser Verordnung ergänzende Richtlinien und Weisungen erlassen.
 
-Die an einer Unterbringung und Förderung in einem Heim beteiligten und mitbeteiligten Behörden,
-Institutionen, Schulen, Mitarbeitenden sowie beteiligte und mitbeteiligte Private arbeiten zum Wohl
-des Kindes zusammen.
-2
-Sie sind zur Verschwiegenheit über alle ihnen aus dieser Tätigkeit bekannt gewordenen Informatio nen verpflichtet.
-3
-Sie sind verpflichtet, dem zuständigen Departement die erforderlichen Auskünfte zu erteilen.
-4
-Heime haben dem zuständigen Departement alle wichtigen Änderungen der Verhältnisse, insbesondere Änderungen der Bewilligungs-, Anerkennungs- und Beitragsvoraussetzungen, innert Monatsfrist
-zu melden. Ausserordentliche Ereignisse melden sie unverzüglich.
-1
+###### § 5 Pflicht zur Zusammenarbeit und Verschwiegenheit
 
-§ 6
+<sup>1</sup> Die an einer Unterbringung und Förderung in einem Heim beteiligten und mitbeteiligten Behörden, Institutionen, Schulen, Mitarbeitenden sowie beteiligte und mitbeteiligte Private arbeiten zum Wohl des Kindes zusammen.
 
-Rechte und Pflichten der Heime
+<sup>2</sup> Sie sind zur Verschwiegenheit über alle ihnen aus dieser Tätigkeit bekannt gewordenen Informationen verpflichtet.
 
-Heime klären Kinder und Jugendliche beim Eintritt entsprechend ihrem Alter und ihrer Entwicklung
-über ihre Rechte auf und beteiligen sie an allen Entscheidungen, die ihren Alltag betreffen.
-2
-Sie informieren weiter über die Pflichten, die zuständige Ansprechperson und die Leitung des Heimes sowie über die Anschrift der zuständigen Aufsichts- sowie Kindes- und Erwachsenenschutzbehörde (KESB).
-3
-Sie schützen die anvertrauten Kinder und Jugendlichen vor jeglicher Form von körperlicher oder
-psychischer Gewalt und achten deren persönliche Integrität.
-4
-Sie sind vor wichtigen Entscheiden anderer Behörden, die Auswirkungen auf den Heimaufenthalt
-und die weitere Entwicklung des Kindes oder Jugendlichen haben, anzuhören.
-1
+<sup>3</sup> Sie sind verpflichtet, dem zuständigen Departement die erforderlichen Auskünfte zu erteilen.
 
-II. Bewilligung und Aufsicht
-§ 7
+<sup>4</sup> Heime haben dem zuständigen Departement alle wichtigen Änderungen der Verhältnisse, insbesondere Änderungen der Bewilligungs-, Anerkennungs- und Beitragsvoraussetzungen, innert Monatsfrist zu melden. Ausserordentliche Ereignisse melden sie unverzüglich.
 
-Bewilligungspflicht
+###### § 6 Rechte und Pflichten der Heime
 
-Heime bedürfen einer Bewilligung des zuständigen Departements.
-Das Bewilligungsgesuch ist gemäss Art. 14 PAVO rechtzeitig vor Betriebsaufnahme einzureichen.
-Das zuständige Departement stellt Formulare zur Verfügung, welche die notwendigen Angaben festlegen.
-3
-Der Betrieb des Heims darf erst aufgenommen werden, wenn die Bewilligung erteilt worden ist.
-4
-Wechselt die für die Heimleitung verantwortliche Person oder ändern andere Bewilligungsgrundlagen, so ist eine neue Bewilligung einzuholen.
-1
-2
+<sup>1</sup> Heime klären Kinder und Jugendliche beim Eintritt entsprechend ihrem Alter und ihrer Entwicklung über ihre Rechte auf und beteiligen sie an allen Entscheidungen, die ihren Alltag betreffen.
 
-§ 8
+<sup>2</sup> Sie informieren weiter über die Pflichten, die zuständige Ansprechperson und die Leitung des Heimes sowie über die Anschrift der zuständigen Aufsichts- sowie Kindes- und Erwachsenenschutzbehörde (KESB).
 
-Bewilligungsvoraussetzung
+<sup>3</sup> Sie schützen die anvertrauten Kinder und Jugendlichen vor jeglicher Form von körperlicher oder psychischer Gewalt und achten deren persönliche Integrität.
 
-Die Bewilligung darf nur erteilt werden, wenn die Voraussetzungen gemäss Art. 15 PAVO erfüllt
-sind.
-1
+<sup>4</sup> Sie sind vor wichtigen Entscheiden anderer Behörden, die Auswirkungen auf den Heimaufenthalt und die weitere Entwicklung des Kindes oder Jugendlichen haben, anzuhören.
 
-§ 9
+# II. Bewilligung und Aufsicht
 
-Inhalt der Bewilligung
+###### § 7 Bewilligungspflicht
 
-Die Bewilligung wird vom zuständigen Departement der für die Heimleitung verantwortlichen Person erteilt.
-2
-Sie legt fest, wie viele Plätze bewilligt werden sowie welche Kinder und Jugendliche aufgenommen
-werden dürfen.
-3
-Sie kann mit Auflagen oder Bedingungen verbunden werden.
-1
+<sup>1</sup> Heime bedürfen einer Bewilligung des zuständigen Departements.
 
-§ 10
+<sup>2</sup> Das Bewilligungsgesuch ist gemäss Art. 14 PAVO rechtzeitig vor Betriebsaufnahme einzureichen. Das zuständige Departement stellt Formulare zur Verfügung, welche die notwendigen Angaben festlegen.
 
-Überprüfung der Bewilligung
+<sup>3</sup> Der Betrieb des Heims darf erst aufgenommen werden, wenn die Bewilligung erteilt worden ist.
 
-Die Bewilligung wird vom zuständigen Departement nach spätestens vier Jahren überprüft.
-Sie kann abgeändert oder entzogen werden, wenn die Voraussetzungen für die Erteilung nicht mehr
-erfüllt sind oder Auflagen und Bedingungen nicht befolgt werden.
-1
-2
+<sup>4</sup> Wechselt die für die Heimleitung verantwortliche Person oder ändern andere Bewilligungsgrundlagen, so ist eine neue Bewilligung einzuholen.
 
-2
+###### § 8 Bewilligungsvoraussetzung
 
-Kinder und Jugendliche in Heimen: Verordnung
+<sup>1</sup> Die Bewilligung darf nur erteilt werden, wenn die Voraussetzungen gemäss Art. 15 PAVO erfüllt sind.
 
-§ 11
+###### § 9 Inhalt der Bewilligung
 
-212.250
+<sup>1</sup> Die Bewilligung wird vom zuständigen Departement der für die Heimleitung verantwortlichen Person erteilt.
 
-Änderung der Verhältnisse
+<sup>2</sup> Sie legt fest, wie viele Plätze bewilligt werden sowie welche Kinder und Jugendliche aufgenommen werden dürfen.
 
-Die Heimleitung oder die Trägerschaft des Heims melden der Bewilligungsbehörde wichtige Veränderungen unverzüglich.
-1
+<sup>3</sup> Sie kann mit Auflagen oder Bedingungen verbunden werden.
 
-§ 12
+###### § 10 Überprüfung der Bewilligung
 
-Aufsicht
+<sup>1</sup> Die Bewilligung wird vom zuständigen Departement nach spätestens vier Jahren überprüft.
 
-Das zuständige Departement ist Aufsichtsbehörde im Sinne von Art. 19 PAVO.
-Der Aufsichtsbehörde sind auf Verlangen jederzeit Zutritt zu den Räumlichkeiten zu gewähren, die
-erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
-1
-2
+<sup>2</sup> Sie kann abgeändert oder entzogen werden, wenn die Voraussetzungen für die Erteilung nicht mehr erfüllt sind oder Auflagen und Bedingungen nicht befolgt werden.
 
-§ 13
+###### § 11 Änderung der Verhältnisse
 
-Amtshilfe
+<sup>1</sup> Die Heimleitung oder die Trägerschaft des Heims melden der Bewilligungsbehörde wichtige Veränderungen unverzüglich.
 
-Kantonale Behörden und Amtsstellen leisten der Bewilligungs- und Aufsichtsbehörde Amtshilfe.
-Das zuständige Departement ist berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten, bei den Bevölkerungsdiensten und dem Migrationsamt, beim Kinder- und Jugenddienst, bei
-den Universitätskliniken und Universitätspolikliniken, bei den Strafbehörden, bei den psycho-sozialen
-Diensten der Kantonspolizei und bei der Kindes- und Erwachsenenschutzbehörde (KESB) Auskünfte
-über die Leitung und Mitarbeitenden in Heimen bzw. zur Leitung und Mitarbeit vorgesehenen Personen einzuholen.
-1
-2
+###### § 12 Aufsicht
 
-§ 14
+<sup>1</sup> Das zuständige Departement ist Aufsichtsbehörde im Sinne von Art. 19 PAVO.
 
-Kantonale Einrichtungen
+<sup>2</sup> Der Aufsichtsbehörde sind auf Verlangen jederzeit Zutritt zu den Räumlichkeiten zu gewähren, die erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
 
-Das zuständige Departement betreibt die kantonalen Schulheime und erteilt diesen einen Leistungs auftrag.
-2
-Es legt den Standort und die Organisation fest und bestimmt die verantwortliche Person für die Leitung.
-1
+###### § 13 Amtshilfe
 
-III. Anerkennung
-§ 15
+<sup>1</sup> Kantonale Behörden und Amtsstellen leisten der Bewilligungs- und Aufsichtsbehörde Amtshilfe.
 
-Anerkennung
+<sup>2</sup> Das zuständige Departement ist berechtigt, zum Wohl des Kindes insbesondere bei den Gesundheitsdiensten, bei den Bevölkerungsdiensten und dem Migrationsamt, beim Kinder- und Jugenddienst, bei den Universitätskliniken und Universitätspolikliniken, bei den Strafbehörden, bei den psycho-sozialen Diensten der Kantonspolizei und bei der Kindes- und Erwachsenenschutzbehörde (KESB) Auskünfte über die Leitung und Mitarbeitenden in Heimen bzw. zur Leitung und Mitarbeit vorgesehenen Personen einzuholen.
 
-Ein Heim kann vom zuständigen Departement beitragsrechtlich anerkannt werden.
-Die Anerkennung kann befristet, für einzelne Leistungsangebote sowie mit Bedingungen und Auflagen erteilt werden.
-1
-2
+###### § 14 Kantonale Einrichtungen
 
-§ 16
-1
+<sup>1</sup> Das zuständige Departement betreibt die kantonalen Schulheime und erteilt diesen einen Leistungsauftrag.
 
-Anerkennungsvoraussetzungen und -verfahren
+<sup>2</sup> Es legt den Standort und die Organisation fest und bestimmt die verantwortliche Person für die Leitung.
 
-Ein Heim kann auf Antrag anerkannt werden, wenn es:
-a)
-im Besitz einer Heimbewilligung ist;
-b) seine Betriebsrechnung offen legt, eine Kostenrechnung führt sowie einen wirtschaftlichen
-Betrieb gewährleistet und
-c)
-einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und der Region entspricht.
+# III. Anerkennung
 
-Das zuständige Departement kann die «Kommission ergänzende Hilfe zur Erziehung» der Kantone
-Basel-Stadt und Basel-Landschaft um eine Stellungnahme zum Bedarf ersuchen. Es informiert die
-Kommission über erfolgte Anerkennungen.
-3
-Das zuständige Departement kann anerkannte Heime den zuständigen Organen der IVSE melden, damit sie der IVSE unterstellt werden.
-2
+###### § 15 Anerkennung
 
-§ 17
+<sup>1</sup> Ein Heim kann vom zuständigen Departement beitragsrechtlich anerkannt werden.
 
-Vertrag
+<sup>2</sup> Die Anerkennung kann befristet, für einzelne Leistungsangebote sowie mit Bedingungen und Auflagen erteilt werden.
 
-Das zuständige Departement und die anerkannten Heime mit Sitz oder Wohnsitz im Kanton BaselStadt regeln ihre gegenseitigen Leistungen in einem öffentlich-rechtlichen Vertrag.
-1
+###### § 16 Anerkennungsvoraussetzungen und -verfahren
 
-3
+<sup>1</sup> Ein Heim kann auf Antrag anerkannt werden, wenn es:
 
-Kinder und Jugendliche in Heimen: Verordnung
+- a) im Besitz einer Heimbewilligung ist;
+- b) seine Betriebsrechnung offen legt, eine Kostenrechnung führt sowie einen wirtschaftlichen Betrieb gewährleistet und
+- c) einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons und der Region entspricht.
 
-§ 18
-1
+<sup>2</sup> Das zuständige Departement kann die «Kommission ergänzende Hilfe zur Erziehung» der Kantone Basel-Stadt und Basel-Landschaft um eine Stellungnahme zum Bedarf ersuchen. Es informiert die Kommission über erfolgte Anerkennungen.
 
-212.250
+<sup>3</sup> Das zuständige Departement kann anerkannte Heime den zuständigen Organen der IVSE melden, damit sie der IVSE unterstellt werden.
 
-Anerkennung ausserkantonaler Heime
+###### § 17 Vertrag
 
-Ausserkantonale Heime können auf Antrag anerkannt werden, wenn sie
-a)
-über eine Betriebsbewilligung des Standortkantons verfügen;
-b) ihr Angebot einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons BaselStadt entspricht und
-c)
-ihre Betriebsrechnungen und Bilanzen offen legen und einen wirtschaftlichen Betrieb
-gewährleisten.
+<sup>1</sup> Das zuständige Departement und die anerkannten Heime mit Sitz oder Wohnsitz im Kanton Basel-Stadt regeln ihre gegenseitigen Leistungen in einem öffentlich-rechtlichen Vertrag.
 
-Vorbehalten ist die Anerkennung gemäss der IVSE oder gemäss der Bundesgesetzgebung über Leis tungen für den Straf- und Massnahmenvollzug.
-2
+###### § 18 Anerkennung ausserkantonaler Heime
 
-§ 19
-1
+<sup>1</sup> Ausserkantonale Heime können auf Antrag anerkannt werden, wenn sie
 
-Anerkennung im Einzelfall
+- a) über eine Betriebsbewilligung des Standortkantons verfügen;
+- b) ihr Angebot einem ausgewiesenen qualitativen und quantitativen Bedarf des Kantons Basel-Stadt entspricht und
+- c) ihre Betriebsrechnungen und Bilanzen offen legen und einen wirtschaftlichen Betrieb gewährleisten.
 
-Ein Heim kann ausnahmsweise für die Betreuung eines einzelnen Kindes anerkannt werden.
+<sup>2</sup> Vorbehalten ist die Anerkennung gemäss der IVSE oder gemäss der Bundesgesetzgebung über Leistungen für den Straf- und Massnahmenvollzug.
 
-§ 20
+###### § 19 Anerkennung im Einzelfall
 
-Verfahren, Entscheid und Widerruf
+<sup>1</sup> Ein Heim kann ausnahmsweise für die Betreuung eines einzelnen Kindes anerkannt werden.
 
-Das zuständige Departement klärt ab, ob die Anerkennungsvoraussetzungen erfüllt sind. Es kann
-dazu Fachpersonen und Fachberichte beiziehen.
-2
-Es entscheidet über die Beitragsberechtigung. Der Entscheid legt fest, für welche Leistungsangebote
-Beiträge ausgerichtet werden.
-3
-Sind die Anerkennungsvoraussetzungen nicht mehr gegeben oder kommt das Heim der Aufforderung
-zur Behebung beanstandeter Mängel nicht nach, so kann das zuständige Departement die Anerkennung widerrufen.
-1
+###### § 20 Verfahren, Entscheid und Widerruf
 
-IV. Beiträge des Kantons
-§ 21
+<sup>1</sup> Das zuständige Departement klärt ab, ob die Anerkennungsvoraussetzungen erfüllt sind. Es kann dazu Fachpersonen und Fachberichte beiziehen.
 
-Grundsätze und Voraussetzungen
+<sup>2</sup> Es entscheidet über die Beitragsberechtigung. Der Entscheid legt fest, für welche Leistungsangebote Beiträge ausgerichtet werden.
 
-Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in Heimen werden
-ausgerichtet, wenn:
-a)
-das Kind seinen Unterstützungswohnsitz im Kanton Basel-Stadt hat;
-b) der Aufenthalt in einem Heim fachlich indiziert ist;
-c)
-der Aufenthalt angeordnet wurde oder die Sorgeberechtigten den Aufenthalt beantragt haben;
-der Aufenthalt muss von einer anerkannten Fachstelle begleitet werden;
-d) das Heim über eine Anerkennung gemäss Kapitel III. verfügt.
-1
+<sup>3</sup> Sind die Anerkennungsvoraussetzungen nicht mehr gegeben oder kommt das Heim der Aufforderung zur Behebung beanstandeter Mängel nicht nach, so kann das zuständige Departement die Anerkennung widerrufen.
 
-Anerkannte Fachstellen, welche Indikationen im Sinne von Abs. 1 lit. b) stellen können, sind folgende Behörden des Kantons Basel-Stadt:
-a)
-die Kindes- und Erwachsenenschutzbehörde (KESB);
-b) der Kinder- und Jugenddienst;
-c)
-die Jugendanwaltschaft oder
-d) die psycho-sozialen Dienste der Kantonspolizei.
-2
+# III<sup>bis</sup>. Besondere Bestimmungen für Jugendheime mit geschlossenen Abteilungen \*
 
-Liegen wichtige Gründe vor, so kann auf Antrag einer anerkannten Fachstelle ein Beitrag für den
-Aufenthalt und die Betreuung von jungen Erwachsenen über das vollendete 18. Lebensjahr bis maximal zum vollendeten 25. Lebensjahr gewährt werden, sofern der Aufenthalt und die Betreuung vor
-dem vollendeten 18. Lebensjahr begonnen haben.
-3
+###### § 20a \* Disziplinarmassnahmen
 
-§ 22
+<sup>1</sup> Die Heimleitung kann gegenüber Jugendlichen, die in schuldhafter Weise gegen die Heimordnung oder gegen Weisungen und Anordnungen der Heimleitung oder des Heimpersonals verstossen, angemessene Disziplinarmassnahmen anordnen.
 
-Verfahren
+<sup>2</sup> Als schuldhafter Verstoss gelten insbesondere:
 
-Die anerkannte Fachstelle reicht rechtzeitig vor der Platzierung dem zuständigen Departement das
-Gesuch für die Kostengutsprache samt Indikationsnachweis ein.
-2
-Bei einer dringenden, kurzfristigen Platzierung reicht die anerkannte Fachstelle das Gesuch für die
-Kostengutsprache unmittelbar nach Platzierung beim zuständigen Departement ein.
-1
+- a) Gewalt, Drohung und Beschimpfung gegenüber der Heimleitung, dem Heimpersonal, anderen Jugendlichen oder anwesenden Dritten;
+- b) Flucht und Vorbereitungshandlungen dazu;
+- c) Urlaubsmissbrauch;
+- d) Störung des Schul-, Arbeits- oder Wohnbetriebs;
+- e) Besitz und Konsum von sowie Handel mit Alkohol und Betäubungsmitteln sowie Missbrauch von Arzneimitteln;
+- f) Besitz von und Handel mit unerlaubten Gegenständen;
+- g) Widersetzung gegen sowie Vereitelung, Umgehung oder Verfälschung von Kontrollen;
+- h) Beschädigung und Aneignung fremden Eigentums;
+- i) Missbräuchliche Verwendung von Geräten zur elektronischen Kommunikation.
 
-4
+<sup>3</sup> Versuch, Anstiftung und Gehilfenschaft zur Begehung von schuldhaften Verstössen können ebenfalls disziplinarisch geahndet werden.
 
-Kinder und Jugendliche in Heimen: Verordnung
+<sup>4</sup> Als Disziplinarmassnahmen können angeordnet werden:
 
-212.250
+- a) Schriftliche Verwarnung;
+- b) Einschränkung von Sport- und Freizeitaktivitäten bis zu einem Monat;
+- c) Einschränkung des Besuchs- und Urlaubsrechts bis zu einem Monat;
+- d) Entzug oder Einschränkung von Vergünstigungen bis zu zwei Monaten;
+- e) Einschliessung im Zimmer bis zu fünf Tagen;
+- f) Time-out-Platzierung bis zu zwei Wochen;
+- g) Einschliessung im Arrestzimmer bis zu sieben Tagen.
 
-Für kurzfristige Notfallplatzierungen bis zu maximal drei Nächte ist kein Gesuch nötig. Das Heim
-meldet die Platzierung dem zuständigen Departement.
-3
+###### § 20b \* Sicherheits- und Zwangsmassnahmen
 
-§ 23
+<sup>1</sup> Bei Verdacht auf Verbergen unerlaubter Gegenstände oder auf Konsum und Besitz von Alkohol oder Betäubungsmitteln und Missbrauch von Arzneimitteln kann die Heimleitung folgende Kontrollen und Durchsuchungen anordnen:
 
-Beitragsentscheid
+- a) Kontrolle der persönlichen Gegenstände und der Unterkunft;
+- b) Leibesvisitation;
+- c) Atemluft-, Urin-, Blut- und Haarkontrollen.
 
-Das zuständige Departement entscheidet über die Gewährung von Beiträgen. Es teilt seinen Ent scheid der Heimleitung sowie der anerkannten Fachstelle mit.
-2
-Bei einer kurzfristigen Notfallplatzierung erfolgt der Beitragsentscheid aufgrund der Meldung des
-Heimes.
-3
-Die Gewährung von Beiträgen ist zu befristen und kann mit Auflagen verbunden werden.
-1
+<sup>2</sup> Bestehen bei einem oder einer Jugendlichen konkrete Anzeichen für eine Flucht, die Gefahr von Fremd- oder Selbstgefährdung oder die Gefahr einer erheblichen Sachbeschädigung, kann die Heimleitung folgende Sicherheitsmassnahmen anordnen:
 
-§ 24
+- a) Entzug von Gegenständen, deren missbräuchliche Verwendung zu befürchten ist;
+- b) Trennung von anderen Jugendlichen;
+- c) Entzug des Aufenthaltsrechts in den Gemeinschaftsräumen;
+- d) Vorübergehende Beschränkung des Kontakts zur Aussenwelt;
+- e) Unterbringung in einem besonders gesicherten Raum oder in einem Arrestzimmer.
 
-Beitragsausrichtung
+<sup>3</sup> Bei unmittelbarer Gefahr für Dritte oder Sachen, unmittelbarer Selbstgefährdung oder zur Verhinderung einer Flucht kann die Heimleitung oder von ihr bezeichnetes Heimpersonal Zwangsmittel anwenden, sofern keine andere Möglichkeit besteht, die Gefährdung abzuwenden.
 
-Der gemäss Beitragsentscheid festgesetzte Betrag wird dem Heim vom zuständigen Departement
-ausgerichtet.
-1
+# IV. Beiträge des Kantons
 
-§ 25
+###### § 21 Grundsätze und Voraussetzungen
 
-Kostentragung bei Unterbringung in Heimen im Rahmen des Jugendstrafvollzugs
+<sup>1</sup> Beiträge an die Aufenthalts- und Betreuungskosten von Kindern und Jugendlichen in Heimen werden ausgerichtet, wenn:
 
-Für die Kostentragung bei der Unterbringung in Heimen im Rahmen des Jugendstrafvollzugs gelten
-die Bestimmungen der Jugendstrafvollzugsgesetzgebung und der Bundesgesetzgebung über die Leistungen für den Straf- und Massnahmenvollzug.
-1
+- a) das Kind seinen Unterstützungswohnsitz im Kanton Basel-Stadt hat;
+- b) der Aufenthalt in einem Heim fachlich indiziert ist;
+- c) der Aufenthalt angeordnet wurde oder die Sorgeberechtigten den Aufenthalt beantragt haben; der Aufenthalt muss von einer anerkannten Fachstelle begleitet werden;
+- d) das Heim über eine Anerkennung gemäss Kapitel III. verfügt.
 
-V. Planung und Datenbearbeitung
-§ 26
+<sup>2</sup> Anerkannte Fachstellen, welche Indikationen im Sinne von Abs. 1 lit. b) stellen können, sind folgende Behörden des Kantons Basel-Stadt:
 
-Planung
+- a) die Kindes- und Erwachsenenschutzbehörde (KESB);
+- b) der Kinder- und Jugenddienst;
+- c) die Jugendanwaltschaft oder
+- d) die psycho-sozialen Dienste der Kantonspolizei.
 
-Alle Heime, die über eine Bewilligung verfügen, stellen dem zuständigen Departement auf Anfrage
-die für die Planung notwendigen Daten zur Verfügung.
-1
+<sup>3</sup> Liegen wichtige Gründe vor, so kann auf Antrag einer anerkannten Fachstelle ein Beitrag für den Aufenthalt und die Betreuung von jungen Erwachsenen über das vollendete 18. Lebensjahr bis maximal zum vollendeten 25. Lebensjahr gewährt werden, sofern der Aufenthalt und die Betreuung vor dem vollendeten 18. Lebensjahr begonnen haben.
 
-§ 27
-1
+###### § 22 Verfahren
 
-Verzeichnis der Unmündigen
+<sup>1</sup> Die anerkannte Fachstelle reicht rechtzeitig vor der Platzierung dem zuständigen Departement das Gesuch für die Kostengutsprache samt Indikationsnachweis ein.
 
-Die Heime führen das gemäss Art. 17 PAVO verlangte Verzeichnis der Unmündigen.
+<sup>2</sup> Bei einer dringenden, kurzfristigen Platzierung reicht die anerkannte Fachstelle das Gesuch für die Kostengutsprache unmittelbar nach Platzierung beim zuständigen Departement ein.
 
-§ 28
+<sup>3</sup> Für kurzfristige Notfallplatzierungen bis zu maximal drei Nächte ist kein Gesuch nötig. Das Heim meldet die Platzierung dem zuständigen Departement.
 
-Bericht zur Entwicklung
+###### § 23 Beitragsentscheid
 
-Das zuständige Departement berichtet periodisch über die inhaltlichen, zahlenmässigen und finanzi ellen Entwicklungen. Es berücksichtigt die Erkenntnisse der «Kommission ergänzende Hilfe zur Erziehung» der Kantone Basel-Stadt und Basel-Landschaft für seinen Bericht.
-1
+<sup>1</sup> Das zuständige Departement entscheidet über die Gewährung von Beiträgen. Es teilt seinen Entscheid der Heimleitung sowie der anerkannten Fachstelle mit.
 
-VI. Gebühren
-§ 29
+<sup>2</sup> Bei einer kurzfristigen Notfallplatzierung erfolgt der Beitragsentscheid aufgrund der Meldung des Heimes.
 
-Gebühren
+<sup>3</sup> Die Gewährung von Beiträgen ist zu befristen und kann mit Auflagen verbunden werden.
 
-Die Tätigkeit der Bewilligungs- und Aufsichtsbehörden erfolgt grundsätzlich unentgeltlich.
-Gibt ein Heim zu schwerwiegenden Beanstandungen Anlass und sind deswegen wiederholt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand
-eine Gebühr bis zu Fr. 1'000 erhoben werden.
-3
-Für nicht rechtzeitig bezahlte Gebühren und Auslagen können Mahngebühren erhoben werden. Allfällige Mahngebühren richten sich nach § 14b der Verordnung zum Gesetz über die Verwaltungsge bühren vom 20. Juni 1972.
-1
-2
+###### § 24 Beitragsausrichtung
 
-VII. Sanktionen
-§ 30
+<sup>1</sup> Der gemäss Beitragsentscheid festgesetzte Betrag wird dem Heim vom zuständigen Departement ausgerichtet.
 
-Pflichtverletzungen
+###### § 25 Kostentragung bei Unterbringung in Heimen im Rahmen des Jugendstrafvollzugs
 
-Wer Pflichten, die sich aus dieser Verordnung und aus darauf gestützten behördlichen Anordnungen
-ergeben, verletzt, kann vom zuständigen Departement mit einer Busse bis Fr. 1'000 belegt werden.
-1
+<sup>1</sup> Für die Kostentragung bei der Unterbringung in Heimen im Rahmen des Jugendstrafvollzugs gelten die Bestimmungen der Jugendstrafvollzugsgesetzgebung und der Bundesgesetzgebung über die Leistungen für den Straf- und Massnahmenvollzug.
 
-5
+# V. Planung und Datenbearbeitung
 
-Kinder und Jugendliche in Heimen: Verordnung
+###### § 26 Planung
 
-212.250
+<sup>1</sup> Alle Heime, die über eine Bewilligung verfügen, stellen dem zuständigen Departement auf Anfrage die für die Planung notwendigen Daten zur Verfügung.
 
-VIII. Rechtsmittel
-§ 31
+###### § 27 Verzeichnis der Unmündigen
 
-Rechtsmittel
+<sup>1</sup> Die Heime führen das gemäss Art. 17 PAVO verlangte Verzeichnis der Unmündigen.
 
-Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes
-betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden.
-1
+###### § 28 Bericht zur Entwicklung
 
-IX. Übergangs- und Schlussbestimmungen
-§ 32
+<sup>1</sup> Das zuständige Departement berichtet periodisch über die inhaltlichen, zahlenmässigen und finanziellen Entwicklungen. Es berücksichtigt die Erkenntnisse der «Kommission ergänzende Hilfe zur Erziehung» der Kantone Basel-Stadt und Basel-Landschaft für seinen Bericht.
 
-Übergangsbestimmungen
+# VI. Gebühren
 
-Im Zeitpunkt des Wirksamwerdens dieser Verordnung bei der zuständigen Behörde hängige Gesuche
-werden nach dem neuen Recht beurteilt.
-2
-Bei Wirksamwerden dieser Verordnung bestehende Bewilligungen für Heime und Beitragsentscheide
-werden, soweit sie nicht befristet sind, innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung überprüft und nach neuem Recht neu beurteilt.
-1
+###### § 29 Gebühren
+
+<sup>1</sup> Die Tätigkeit der Bewilligungs- und Aufsichtsbehörden erfolgt grundsätzlich unentgeltlich.
+
+<sup>2</sup> Gibt ein Heim zu schwerwiegenden Beanstandungen Anlass und sind deswegen wiederholt ausserordentliche Kontrollen vorzunehmen, kann pro durchgeführter Kontrolle für den entstandenen Aufwand eine Gebühr bis zu Fr. 1'000 erhoben werden.
+
+<sup>3</sup> Für nicht rechtzeitig bezahlte Gebühren und Auslagen können Mahngebühren erhoben werden. Allfällige Mahngebühren richten sich nach § 14b der Verordnung zum Gesetz über die Verwaltungsgebühren vom 20. Juni 1972.
+
+# VII. Sanktionen
+
+###### § 30 Pflichtverletzungen
+
+<sup>1</sup> Wer Pflichten, die sich aus dieser Verordnung und aus darauf gestützten behördlichen Anordnungen ergeben, verletzt, kann vom zuständigen Departement mit einer Busse bis Fr. 1'000 belegt werden.
+
+# VIII. Rechtsmittel
+
+###### § 31 Rechtsmittel
+
+<sup>1</sup> Gestützt auf diese Verordnung erlassene Verfügungen können nach den Bestimmungen des Gesetzes betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April 1976 bei der zuständigen Departementsvorsteherin bzw. dem zuständigen Departementsvorsteher angefochten werden.
+
+# IX. Übergangs- und Schlussbestimmungen
+
+###### § 32 Übergangsbestimmungen
+
+<sup>1</sup> Im Zeitpunkt des Wirksamwerdens dieser Verordnung bei der zuständigen Behörde hängige Gesuche werden nach dem neuen Recht beurteilt.
+
+<sup>2</sup> Bei Wirksamwerden dieser Verordnung bestehende Bewilligungen für Heime und Beitragsentscheide werden, soweit sie nicht befristet sind, innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung überprüft und nach neuem Recht neu beurteilt.
 
 Schlussbestimmung
-Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2017 wirksam. Auf den gleichen Zeit punkt wird die Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien vom 9.
-September 1997 (Stand 1. Januar 2014) aufgehoben.
 
-6
+Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2017 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über die Aufnahme von Kindern in Heimen und Pflegefamilien vom 9. September 1997 (Stand 1. Januar 2014) aufgehoben.
+
+KB 10.12.2016
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 06.12.2016 | 01.01.2017 | Erlass | Erstfassung | KB 10.12.2016 |
+| 15.03.2022 | 24.03.2022 | Titel III<sup>bis</sup>. | eingefügt | KB 19.03.2022 |
+| 15.03.2022 | 24.03.2022 | § 20a | eingefügt | KB 19.03.2022 |
+| 15.03.2022 | 24.03.2022 | § 20b | eingefügt | KB 19.03.2022 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.12.2016 | 01.01.2017 | Erstfassung | KB 10.12.2016 |
+| Titel III<sup>bis</sup>. | 15.03.2022 | 24.03.2022 | eingefügt | KB 19.03.2022 |
+| § 20a | 15.03.2022 | 24.03.2022 | eingefügt | KB 19.03.2022 |
+| § 20b | 15.03.2022 | 24.03.2022 | eingefügt | KB 19.03.2022 |
+
+[^1]: SR 211.222.338
+[^2]: SG 869.100
+[^3]: SG 415.100
