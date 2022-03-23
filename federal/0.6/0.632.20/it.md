@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20210101-it-xml-1.xml"
+version: "2022-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20220324/it/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20220324-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Accordo<br>che istituisce l’Organizzazione mondiale del commercio
 
-Concluso a Marrakech il 15 aprile 1994
+Concluso a Marrakech il 15 aprile 1994<br>Approvato dall’Assemblea federale il 16 dicembre 1994[^1]<br>Ratificato dalla Svizzera con strumenti depositati il 1° giugno 1995<br>Entrato in vigore per la Svizzera il 1° luglio 1995
 
-Approvato dall’Assemblea federale il 16 dicembre 1994[^1]
-
-Ratificato dalla Svizzera con strumenti depositati il 1° giugno 1995
-
-Entrato in vigore per la Svizzera il 1° luglio 1995
-
-(Stato 1° gennaio 2021)
+(Stato 24 marzo 2022)
 
 Le Parti del presente Accordo
 
@@ -303,7 +297,7 @@ Allegato 1A.1
 - d) Un Membro a giudizio del quale la presente esenzione operi in modo tale da giustificare una limitazione reciproca e proporzionale dell’uso, della vendita, del noleggio o della riparazione di natanti costruiti nel territorio del Membro che invoca l’esenzione è libero di introdurre tale limitazione, previa notifica alla Conferenza dei Ministri.
 - e) La presente esenzione non pregiudica le soluzioni relative a specifici aspetti degli atti legislativi contemplati dalla presente esenzione negoziate in accordi settoriali o in altra sede.
 
-Allegato 1.A.1.a
+Allegato 1A.1.a
 
 # Intesa<br>sull’interpretazione dell’articolo II, paragrafo 1, lettera b), dell’Accordo generale sulle tariffe doganali e sul commercio 1994
 
@@ -800,17 +794,19 @@ Approvata dall’Assemblea federale il 19 marzo 2021[^29]
 
 Applicata provvisoriamente dalla Svizzera dal 1° gennaio 2021
 
+In vigore per la Svizzera dal 24 marzo 2022[^30]
+
 Allegato 1A.2
 
 # Protocollo di Marrakech<br>dell’Accordo generale sulle tariffe doganali<br>e sul commercio 1994
 
 I Membri,
 
-avendo condotto negoziati nell’ambito del GATT 1947[^30], conformemente alla Dichiarazione dei Ministri sull’Uruguay Round,
+avendo condotto negoziati nell’ambito del GATT 1947[^31], conformemente alla Dichiarazione dei Ministri sull’Uruguay Round,
 
 concordano quanto segue:
 
-1. L’elenco relativo a un Membro allegato al presente Protocollo diventa l’Elenco del GATT 1994 relativo a quel Membro il giorno in cui l’Accordo OMC entra in vigore per quel Membro[^31]. Gli elenchi presentati in conformità della Decisione dei Ministri sulle misure a favore dei paesi meno avanzati si considerano allegati al presente protocollo.
+1. L’elenco relativo a un Membro allegato al presente Protocollo diventa l’Elenco del GATT 1994 relativo a quel Membro il giorno in cui l’Accordo OMC entra in vigore per quel Membro[^32]. Gli elenchi presentati in conformità della Decisione dei Ministri sulle misure a favore dei paesi meno avanzati si considerano allegati al presente protocollo.
 
 2. Salvo diverse indicazioni nell’Elenco di un Membro, le riduzioni tariffarie concordate da ciascun Membro sono introdotte attraverso cinque riduzioni identiche delle aliquote, la prima delle quali diviene applicabile alla data di entrata in vigore dell’Accordo OMS. Ogni riduzione successiva diventa applicabile il 1° gennaio di ciascuno degli anni seguenti, e l’aliquota finale diventa applicabile entro quattro anni dalla data di entrata in vigore dell’Accordo OMC, salvo diverse indicazioni nell’Elenco di quel Membro. Salvo diverse indicazioni nel suo Elenco, un Membro che accetta l’Accordo OMC successivamente alla sua entrata in vigore rende applicabili, alla data in cui l’Accordo entra in vigore per quel Membro, tutte le riduzioni di aliquota già avvenute nonché le riduzioni che ai sensi della frase precedente esso sarebbe stato tenuto a rendere applicabili il 1° gennaio seguente, e rende applicabili tutte le riduzioni di aliquota rimanenti secondo il calendario specificato nella frase precedente. In ogni fase, l’aliquota ridotta dovrebbe essere arrotondata alla prima cifra decimale. Per i prodotti agricoli, definiti ai sensi dell’articolo 2 dell’Accordo sull’agricoltura, l’introduzione progressiva delle riduzioni avviene come specificato nelle relative parti degli elenchi.
 
@@ -831,7 +827,7 @@ concordano quanto segue:
 
 Allegato 1A.3
 
-# Accordo sull’agricoltura[^32]
+# Accordo sull’agricoltura[^33]
 
 I Membri,
 
@@ -894,7 +890,7 @@ Il presente Accordo si applica ai prodotti elencati nel suo allegato 1, in segui
 
 <sup>1.</sup> Le concessioni in materia di accesso al mercato contenute negli Elenchi riguardano consolidamenti e riduzioni delle tariffe, nonché altri impegni in materia di accesso al mercato ivi specificati.
 
-<sup>2.</sup> I Membri non mantengono, adottano, né ripristinano nessuna misura del tipo di quelle di cui sia stata disposta la trasformazione in dazi doganali ordinari[^33], salvo diversa disposizione dell’articolo 5 e dell’allegato 5.
+<sup>2.</sup> I Membri non mantengono, adottano, né ripristinano nessuna misura del tipo di quelle di cui sia stata disposta la trasformazione in dazi doganali ordinari[^34], salvo diversa disposizione dell’articolo 5 e dell’allegato 5.
 
 ###### Art. 5 Clausola di salvaguardia speciale
 
@@ -903,7 +899,7 @@ Il presente Accordo si applica ai prodotti elencati nel suo allegato 1, in segui
 In deroga alle disposizioni dell’articolo II, paragrafo 1, lettera b) del GATT 1994, qualsiasi Membro può avvalersi delle disposizioni dei paragrafi 4 e 5 del presente articolo in relazione all’importazione di un prodotto agricolo, per il quale misure ai sensi dell’articolo 4, paragrafo 2 del presente Accordo siano state trasformate in un dazio doganale ordinario e che sia designato nel suo Elenco con il simbolo «SGS» come oggetto di una concessione per la quale possono essere invocate le disposizioni del presente articolo, se:
 
 - a) il volume delle importazioni del prodotto in questione nel territorio doganale del Membro che accorda la concessione durante un qualsiasi anno supera un livello limite connesso alla possibilità di accesso al mercato esistente come stabilito al paragrafo 4; oppure, ma non simultaneamente;
-- b) il prezzo al quale le importazioni del prodotto in questione possono penetrare nel territorio doganale del Membro contraente che accorda la concessione, quale determinato in base al prezzo all’importazione cif della spedizione interessata espresso in moneta nazionale, è inferiore ad un prezzo limite pari al prezzo medio di riferimento nel periodo dal 1986 al 1988[^34] per il prodotto in questione.
+- b) il prezzo al quale le importazioni del prodotto in questione possono penetrare nel territorio doganale del Membro contraente che accorda la concessione, quale determinato in base al prezzo all’importazione cif della spedizione interessata espresso in moneta nazionale, è inferiore ad un prezzo limite pari al prezzo medio di riferimento nel periodo dal 1986 al 1988[^35] per il prodotto in questione.
 
 <sup>2.</sup> Le importazioni oggetto di impegni in materia di accesso corrente e minimo stabiliti come parte di una concessione di cui al paragrafo 1 sono contabilizzate ai fini della determinazione del volume di importazioni necessario per invocare le disposizioni del paragrafo 1, lettera a) e del paragrafo 4, ma non sono colpite da alcun dazio addizionale imposto in virtù del paragrafo 1, lettera a) e del paragrafo 4 o del paragrafo 1, lettera b) e del paragrafo 5.
 
@@ -911,7 +907,7 @@ In deroga alle disposizioni dell’articolo II, paragrafo 1, lettera b) del GATT
 
 <sup>4.</sup>
 
-Il dazio addizionale imposto in virtù del paragrafo 1, lettera a) può essere mantenuto soltanto fino alla fine dell’anno in cui è stato imposto e può essere riscosso soltanto ad un livello non superiore ad un terzo del livello del dazio doganale ordinario in vigore nell’anno in cui la misura è stata presa. Il livello limite viene stabilito secondo il seguente schema basato sulle possibilità di accesso al mercato definite come le importazioni quali percentuale del corrispondente consumo interno[^35] nei tre anni precedenti per i quali sono disponibili dati:
+Il dazio addizionale imposto in virtù del paragrafo 1, lettera a) può essere mantenuto soltanto fino alla fine dell’anno in cui è stato imposto e può essere riscosso soltanto ad un livello non superiore ad un terzo del livello del dazio doganale ordinario in vigore nell’anno in cui la misura è stata presa. Il livello limite viene stabilito secondo il seguente schema basato sulle possibilità di accesso al mercato definite come le importazioni quali percentuale del corrispondente consumo interno[^36] nei tre anni precedenti per i quali sono disponibili dati:
 
 - a) se le possibilità di accesso al mercato per un prodotto sono inferiori o pari al 10 per cento, il livello limite di base è pari al 125 per cento;
 - b) se le possibilità di accesso al mercato per un prodotto sono superiori al 10 per cento ma inferiori o pari al 30 per cento, il livello limite di base è pari al 110 per cento;
@@ -1013,7 +1009,7 @@ I Membri che forniscono aiuti alimentari internazionali garantiscono che:
 
 - a) la fornitura degli aiuti alimentari internazionali non sia connessa direttamente o indirettamente a esportazioni commerciali di prodotti agricoli verso i paesi beneficiari;
 - b) le transazioni relative agli aiuti alimentari internazionali, compresi gli aiuti alimentari bilaterali monetizzati, siano effettuate conformemente ai «Principi in materia di smaltimento delle eccedenze e obblighi consultivi» della FAO, ivi compreso, ove opportuno, il sistema delle importazioni commerciali abituali; e
-- c) gli aiuti siano forniti per quanto possibile a titolo di dono o a condizioni non meno agevolate di quelle di cui all’articolo IV della convenzione relativa all’aiuto alimentare del 1986[^36].
+- c) gli aiuti siano forniti per quanto possibile a titolo di dono o a condizioni non meno agevolate di quelle di cui all’articolo IV della convenzione relativa all’aiuto alimentare del 1986[^37].
 
 ###### Art. 11 Prodotti incorporati
 
@@ -1040,7 +1036,7 @@ Durante il periodo di attuazione, in deroga alle disposizioni del GATT 1994 e de
 
 - a)
   le misure interne di sostegno interamente conformi alle disposizioni dell’allegato 2 del presente Accordo sono:
-  - i) sovvenzioni che non danno diritto ad azione legale agli effetti dell’applicazione dei dazi compensativi[^37];
+  - i) sovvenzioni che non danno diritto ad azione legale agli effetti dell’applicazione dei dazi compensativi[^38];
   - ii) non soggette ad azione basata sull’articolo XVI del GATT 1994 e sulla Parte III dell’Accordo sulle sovvenzioni; e
   - iii) non soggette ad azione basata sull’annullamento o sulla riduzione in assenza di violazione dei vantaggi delle concessioni tariffarie derivanti ad un altro Membro dall’articolo II del GATT 1994, ai sensi dell’articolo XXIII, paragrafo 1, lettera b) del GATT 1994;
 - b)
@@ -1126,7 +1122,7 @@ Prodotti contemplati dall’Accordo
 
 1. Il presente Accordo si applica ai seguenti prodotti:
 
-- i) Capitoli SA 1-24, salvo pesci e pesci preparati, più[^38]
+- i) Capitoli SA 1-24, salvo pesci e pesci preparati, più[^39]
 
 | ii) Codice SA | 2905.43 | (mannitolo) |
 |---|---|---|
@@ -1171,13 +1167,13 @@ Le politiche di questa categoria implicano spese (o agevolazioni) per programmi 
 - f) servizi di marketing e promozione, ivi comprese informazioni di mercato, consulenza e promozione per particolari prodotti, ma escluse le spese a fini non precisati che potrebbero essere utilizzate dai venditori per ridurre il loro prezzo di vendita o conferire un vantaggio economico diretto agli acquirenti; e
 - g) servizi infrastrutturali comprendenti: reti elettriche, strade e altri mezzi di trasporto, strutture commerciali e portuali, approvvigionamento idrico, dighe e reti fognarie e lavori infrastrutturali connessi a programmi ambientali. In ogni caso la spesa deve essere destinata unicamente alla fornitura o costruzione di opere permanenti, e non deve comprendere la fornitura sovvenzionata di installazioni nelle aziende tranne per l’erogazione dei pubblici servizi normalmente disponibili. Non deve comprendere inoltre sovvenzioni per fattori di produzione o costi d’esercizio, né prezzi di utenza preferenziali.
 
-3. Stoccaggio pubblico a fini di sicurezza alimentare[^39] [^40]
+3. Stoccaggio pubblico a fini di sicurezza alimentare[^40] [^41]
 
 Spese (o agevolazioni) relative alla costituzione e conservazione di scorte di prodotti nel quadro di un programma di sicurezza alimentare previsto dalla legislazione nazionale. Può anche trattarsi di un aiuto statale allo stoccaggio privato di prodotti nel quadro di un tale programma.
 
 Il volume e la costituzione delle scorte corrispondono ad obiettivi prefissati connessi unicamente alla sicurezza alimentare. Il processo di costituzione e smaltimento deve essere finanziariamente trasparente. L’acquisto delle derrate da parte dello Stato deve essere effettuato ai prezzi correnti di mercato e il prezzo di vendita dei prodotti stoccati non deve essere inferiore al prezzo corrente del prodotto e della qualità in questione sul mercato interno.
 
-4. Aiuto alimentare interno[^41]
+4. Aiuto alimentare interno[^42]
 
 Spese (o agevolazioni) per la fornitura di aiuti alimentari interni alle fasce bisognose della popolazione.
 
@@ -1353,7 +1349,7 @@ speciale in relazione all’articolo 4, paragrafo 2
 
 7. Qualora si proceda ad un adeguamento del livello di un equivalente tariffario risultato dall’applicazione di quanto sopra, il Membro interessato offre, su richiesta, ampie opportunità di consultazione al fine di negoziare soluzioni appropriate.
 
-# Decisione ministeriale: <br>Memorandum d’intesa sulle disposizioni relative all’amministrazione dei contingenti tariffari per i prodotti agricoli come stabilito nell’articolo 2 dell’Accordo sull’agricoltura[^42]
+# Decisione ministeriale: <br>Memorandum d’intesa sulle disposizioni relative all’amministrazione dei contingenti tariffari per i prodotti agricoli come stabilito nell’articolo 2 dell’Accordo sull’agricoltura[^43]
 
 Adottata il 7 dicembre 2013
 
@@ -1365,7 +1361,7 @@ visto il paragrafo 1 dell’articolo IX dell’Accordo di Marrakech che istituis
 
 decide quanto segue:
 
-Senza pregiudicare la conclusione globale dei negoziati del ciclo di Doha basati sul principio dell’impegno unico e sul proseguimento del processo di riforma previsto dall’articolo 20 dell’Accordo sull’agricoltura e dal Programma di Doha sullo sviluppo per quanto concerne i negoziati sull’agricoltura[^43], i Membri concordano quanto segue:
+Senza pregiudicare la conclusione globale dei negoziati del ciclo di Doha basati sul principio dell’impegno unico e sul proseguimento del processo di riforma previsto dall’articolo 20 dell’Accordo sull’agricoltura e dal Programma di Doha sullo sviluppo per quanto concerne i negoziati sull’agricoltura[^44], i Membri concordano quanto segue:
 
 1. L’amministrazione dei contingenti tariffari iscritti negli elenchi sarà considerata un caso di «licenza d’importazione» ai sensi dell’Accordo relativo alle procedure in materia di licenze d’importazione del Ciclo dell’Uruguay, per cui tale Accordo si applicherà interamente, fatte salve le disposizioni dell’Accordo sull’agricoltura e i seguenti obblighi supplementari più specifici.
 
@@ -1391,7 +1387,7 @@ Senza pregiudicare la conclusione globale dei negoziati del ciclo di Doha basati
 
 12. I Membri prevedono un meccanismo di riallocazione efficace conformemente alle procedure enunciate nell’Allegato A.
 
-13. Entro quattro anni dall’adozione della presente decisione, il suo funzionamento sarà sottoposto a un esame che terrà debitamente conto dell’esperienza maturata fino a quel momento. L’obiettivo di tale esame sarà di promuovere un processo di miglioramento continuo dell’utilizzo dei contingenti tariffari. Nell’ambito di questo esame il Consiglio generale formulerà raccomandazioni all’attenzione della dodicesima Conferenza ministeriale[^44], precisando se e (in caso affermativo) come riaffermare o modificare il paragrafo 4 dell’Allegato A ai fini del suo funzionamento futuro.
+13. Entro quattro anni dall’adozione della presente decisione, il suo funzionamento sarà sottoposto a un esame che terrà debitamente conto dell’esperienza maturata fino a quel momento. L’obiettivo di tale esame sarà di promuovere un processo di miglioramento continuo dell’utilizzo dei contingenti tariffari. Nell’ambito di questo esame il Consiglio generale formulerà raccomandazioni all’attenzione della dodicesima Conferenza ministeriale[^45], precisando se e (in caso affermativo) come riaffermare o modificare il paragrafo 4 dell’Allegato A ai fini del suo funzionamento futuro.
 
 14. Le raccomandazioni del Consiglio generale in merito al paragrafo 4 prevedono disposizioni relative al trattamento speciale e differenziato. Salvo che la dodicesima Conferenza ministeriale decida di prolungare l’applicazione del paragrafo 4 dell’Allegato A nella sua forma attuale o modificata, tale paragrafo non si applicherà più, fatto salvo il paragrafo 15.
 
@@ -1399,9 +1395,9 @@ Senza pregiudicare la conclusione globale dei negoziati del ciclo di Doha basati
 
 Allegato A
 
-1. Se un Membro importatore non notifica il tasso di utilizzo nel primo anno di monitoraggio o se questo tasso risulta inferiore al 65 per cento, un altro Membro potrà sollevare in seno al Comitato dell’agricoltura una questione specifica concernente un impegno in materia di contingenti tariffari, facendolo iscrivere in un registro di tracciabilità tenuto dalla Segreteria. Il Membro importatore discuterà dell’amministrazione del contingente tariffario con tutti i Membri interessati al fine di capire le questioni che sono state sollevate e di consentire ai Membri di meglio comprendere qual è la situazione di mercato[^45], come viene gestito il contingente tariffario e se determinati aspetti amministrativi concorrono a causarne il sottoutilizzo. Ciò avviene attraverso la fornitura di dati oggettivi e pertinenti riguardanti la questione specifica e, in particolare, la situazione di mercato. I Membri interessati esamineranno in dettaglio tutta la documentazione messa a loro disposizione dal Membro importatore[^46]. Quest’ultimo trasmetterà per iscritto al Comitato dell’agricoltura un sommario di tutti i documenti trasmessi ai Membri interessati. Questi ultimi comunicheranno al Comitato dell’agricoltura se la questione può essere considerata risolta. Se rimane irrisolta, i Membri interessati sottoporranno al Comitato dell’agricoltura una dichiarazione chiara dei motivi per cui ritengono che la questione debba essere considerata più a fondo, basandosi sulle discussioni intercorse e sui documenti presentati. Tali informazioni e documenti potranno essere trasmessi allo stesso modo nella seconda e terza tappa del meccanismo previsto in caso di sottoutilizzo al fine di tener conto delle preoccupazioni dei Membri e di rispondervi.
+1. Se un Membro importatore non notifica il tasso di utilizzo nel primo anno di monitoraggio o se questo tasso risulta inferiore al 65 per cento, un altro Membro potrà sollevare in seno al Comitato dell’agricoltura una questione specifica concernente un impegno in materia di contingenti tariffari, facendolo iscrivere in un registro di tracciabilità tenuto dalla Segreteria. Il Membro importatore discuterà dell’amministrazione del contingente tariffario con tutti i Membri interessati al fine di capire le questioni che sono state sollevate e di consentire ai Membri di meglio comprendere qual è la situazione di mercato[^46], come viene gestito il contingente tariffario e se determinati aspetti amministrativi concorrono a causarne il sottoutilizzo. Ciò avviene attraverso la fornitura di dati oggettivi e pertinenti riguardanti la questione specifica e, in particolare, la situazione di mercato. I Membri interessati esamineranno in dettaglio tutta la documentazione messa a loro disposizione dal Membro importatore[^47]. Quest’ultimo trasmetterà per iscritto al Comitato dell’agricoltura un sommario di tutti i documenti trasmessi ai Membri interessati. Questi ultimi comunicheranno al Comitato dell’agricoltura se la questione può essere considerata risolta. Se rimane irrisolta, i Membri interessati sottoporranno al Comitato dell’agricoltura una dichiarazione chiara dei motivi per cui ritengono che la questione debba essere considerata più a fondo, basandosi sulle discussioni intercorse e sui documenti presentati. Tali informazioni e documenti potranno essere trasmessi allo stesso modo nella seconda e terza tappa del meccanismo previsto in caso di sottoutilizzo al fine di tener conto delle preoccupazioni dei Membri e di rispondervi.
 
-2. Se dopo l’avvio del meccanismo previsto in caso di sottoutilizzo il tasso di utilizzo rimane inferiore al 65 per cento per due anni consecutivi o se in questo periodo non viene presentata alcuna notifica, un Membro potrà chiedere attraverso il Comitato dell’agricoltura che il Membro importatore adotti almeno una misura specifica[^47] volta a modificare l’amministrazione del contingente tariffario in questione. Il Membro importatore adotterà la misura o le misure specifiche richieste o, sulla base delle discussioni avute precedentemente con i Membri interessati, la misura o le misure che ritiene più adatte a migliorare effettivamente il tasso di utilizzo del contingente tariffario. Se la misura o le misure adottate dal Membro importatore fanno salire il tasso di utilizzo al di sopra del 65 per cento o se, dopo le discussioni fondate che avranno avuto luogo, i Membri interessati giungono alla conclusione che alla luce della situazione di mercato i tassi di utilizzo inferiori al 65 per cento sono effettivamente imputabili alla situazione del mercato, questo fatto sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «risolta», per cui non sarà più oggetto di monitoraggio (salvo che in un momento futuro il processo sia rilanciato, nel qual caso si tratterebbe però di un nuovo ciclo di tre anni). Se il tasso di utilizzo permane al di sotto del 65 per cento un Membro potrà continuare a chiedere che l’amministrazione del contingente tariffario sia oggetto di ulteriori modifiche.
+2. Se dopo l’avvio del meccanismo previsto in caso di sottoutilizzo il tasso di utilizzo rimane inferiore al 65 per cento per due anni consecutivi o se in questo periodo non viene presentata alcuna notifica, un Membro potrà chiedere attraverso il Comitato dell’agricoltura che il Membro importatore adotti almeno una misura specifica[^48] volta a modificare l’amministrazione del contingente tariffario in questione. Il Membro importatore adotterà la misura o le misure specifiche richieste o, sulla base delle discussioni avute precedentemente con i Membri interessati, la misura o le misure che ritiene più adatte a migliorare effettivamente il tasso di utilizzo del contingente tariffario. Se la misura o le misure adottate dal Membro importatore fanno salire il tasso di utilizzo al di sopra del 65 per cento o se, dopo le discussioni fondate che avranno avuto luogo, i Membri interessati giungono alla conclusione che alla luce della situazione di mercato i tassi di utilizzo inferiori al 65 per cento sono effettivamente imputabili alla situazione del mercato, questo fatto sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «risolta», per cui non sarà più oggetto di monitoraggio (salvo che in un momento futuro il processo sia rilanciato, nel qual caso si tratterebbe però di un nuovo ciclo di tre anni). Se il tasso di utilizzo permane al di sotto del 65 per cento un Membro potrà continuare a chiedere che l’amministrazione del contingente tariffario sia oggetto di ulteriori modifiche.
 
 3. Nel terzo anno di monitoraggio e negli anni seguenti, nel caso in cui:
 
@@ -1409,11 +1405,11 @@ Allegato A
 - b.
   se in ciascuno dei tre anni il tasso di utilizzo non abbia fatto registrare aumenti annui:
   - i. di almeno 8 punti percentuali in presenza di un tasso di utilizzo superiore al 40 per cento,
-  - ii. di almeno 12 punti percentuali in presenza di un tasso di utilizzo uguale o inferiore al 40 per cento[^48]; e
+  - ii. di almeno 12 punti percentuali in presenza di un tasso di utilizzo uguale o inferiore al 40 per cento[^49]; e
 - c. le discussioni fondate su dati concernenti la situazione di mercato non abbiano indotto tutte le parti interessate a riconoscere che tale situazione di mercato è effettivamente la causa del sottoutilizzo; e
 - d. un Membro interessato dichiari al Comitato dell’agricoltura di voler avviare l’ultima fase del meccanismo previsto in caso di sottoutilizzo.
 
-4. Il Membro importatore accorderà allora senza indugio un accesso privo di ostacoli attraverso uno dei seguenti metodi di amministrazione dei contingenti tariffari[^49]: Il principio unico del «primo arrivato, primo servito» (alla frontiera) o un sistema di licenze automatiche e incondizionate rilasciate su richiesta nei limiti del contingente tariffario. Per decidere quale delle due opzioni adottare il Membro consulterà i Membri esportatori interessati. Il metodo prescelto sarà attuato dal Membro importatore per almeno due anni, dopodiché – se le notifiche per i due anni saranno state presentate – questo fatto sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «chiusa». I Membri dei Paesi in via di sviluppo possono scegliere un metodo di amministrazione dei contingenti alternativo o mantenere il metodo in uso. La scelta di un metodo di amministrazione alternativo sarà notificata al Comitato dell’agricoltura secondo le disposizioni di questo meccanismo. Il metodo scelto sarà attuato dal Membro importatore per almeno due anni, dopodiché, se il tasso di utilizzo sarà aumentato di due terzi rispetto agli aumenti annuali di cui al paragrafo 3 b), sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «chiusa».
+4. Il Membro importatore accorderà allora senza indugio un accesso privo di ostacoli attraverso uno dei seguenti metodi di amministrazione dei contingenti tariffari[^50]: Il principio unico del «primo arrivato, primo servito» (alla frontiera) o un sistema di licenze automatiche e incondizionate rilasciate su richiesta nei limiti del contingente tariffario. Per decidere quale delle due opzioni adottare il Membro consulterà i Membri esportatori interessati. Il metodo prescelto sarà attuato dal Membro importatore per almeno due anni, dopodiché – se le notifiche per i due anni saranno state presentate – questo fatto sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «chiusa». I Membri dei Paesi in via di sviluppo possono scegliere un metodo di amministrazione dei contingenti alternativo o mantenere il metodo in uso. La scelta di un metodo di amministrazione alternativo sarà notificata al Comitato dell’agricoltura secondo le disposizioni di questo meccanismo. Il metodo scelto sarà attuato dal Membro importatore per almeno due anni, dopodiché, se il tasso di utilizzo sarà aumentato di due terzi rispetto agli aumenti annuali di cui al paragrafo 3 b), sarà annotato nel registro di tracciabilità della Segreteria e la questione contrassegnata con la dicitura «chiusa».
 
 5. La disponibilità di questo meccanismo e il ricorso ad esso da parte di qualsiasi Membro non pregiudicano i diritti e gli obblighi dei Membri derivanti dagli accordi contemplati relativamente a ogni questione trattata da tale meccanismo e, in caso di conflitto, le disposizioni di tali accordi prevalgono.
 
@@ -1429,7 +1425,7 @@ Repubblica Dominicana
 
 Stati Uniti d’America
 
-# Decisione ministeriale: <br>Stoccaggio pubblico ai fini della sicurezza alimentare[^50]
+# Decisione ministeriale: <br>Stoccaggio pubblico ai fini della sicurezza alimentare[^51]
 
 Adottata il 7 dicembre 2013
 
@@ -1441,9 +1437,9 @@ visto il paragrafo 1 dell’articolo IX dell’Accordo di Marrakech che istituis
 
 decide quanto segue:
 
-1. I Membri convengono di istituire un meccanismo provvisorio, come definito qui di seguito, e di negoziare un accordo per una soluzione permanente[^51] circa la questione dello stoccaggio pubblico ai fini della sicurezza alimentare per adozione da parte dell’undicesima Conferenza ministeriale.
+1. I Membri convengono di istituire un meccanismo provvisorio, come definito qui di seguito, e di negoziare un accordo per una soluzione permanente[^52] circa la questione dello stoccaggio pubblico ai fini della sicurezza alimentare per adozione da parte dell’undicesima Conferenza ministeriale.
 
-2. Durante il periodo provvisorio, ossia prima che sia trovata una soluzione permanente, e premesso che le condizioni enunciate qui di seguito siano soddisfatte, i Membri si astengono dal contestare attraverso il meccanismo di composizione delle controversie dell’OMC il mancato rispetto da parte di un paese in via di sviluppo Membro degli obblighi stabiliti dagli articoli 6:3 e 7:2 b) dell’Accordo sull’agricoltura[^52] relativamente al sostegno accordato alle tradizionali colture alimentari di base[^53] nell’intento di portare avanti i programmi di stoccaggio pubblico ai fini della sicurezza alimentare esistenti alla data della presente decisione e compatibili con i criteri di cui al paragrafo 3, nota a piè di pagina 5 e note a piè di pagina 5 e 6 dell’Allegato 2 dell’Accordo sull’agricoltura, purché il paese in via di sviluppo Membro rispetti quanto disposto nella presente decisione[^54].
+2. Durante il periodo provvisorio, ossia prima che sia trovata una soluzione permanente, e premesso che le condizioni enunciate qui di seguito siano soddisfatte, i Membri si astengono dal contestare attraverso il meccanismo di composizione delle controversie dell’OMC il mancato rispetto da parte di un paese in via di sviluppo Membro degli obblighi stabiliti dagli articoli 6:3 e 7:2 b) dell’Accordo sull’agricoltura[^53] relativamente al sostegno accordato alle tradizionali colture alimentari di base[^54] nell’intento di portare avanti i programmi di stoccaggio pubblico ai fini della sicurezza alimentare esistenti alla data della presente decisione e compatibili con i criteri di cui al paragrafo 3, nota a piè di pagina 5 e note a piè di pagina 5 e 6 dell’Allegato 2 dell’Accordo sull’agricoltura, purché il paese in via di sviluppo Membro rispetti quanto disposto nella presente decisione[^55].
 
 ## Notifica e trasparenza
 
@@ -1502,7 +1498,7 @@ decide quanto segue:
 - 5. Informazioni statistiche (secondo l’appendice statistica seguente).
 - 6. Qualsiasi informazione ritenuta rilevante, compresi i riferimenti a siti internet.
 
-**Appendice statistica (*****per coltura*****) <br>(dati degli ultimi tre anni)**
+**Appendice statistica (*****per coltura*****)****<br>(dati degli ultimi tre anni)**
 
 |  | Unità | [1° anno] | [2° anno] | [3° anno] |
 |---|---|---|---|---|
@@ -1527,11 +1523,11 @@ decide quanto segue:
 | o. Totale esportazioni (valore) |  |  |  |  |
 | p. Totale esportazioni (quantità) |  |  |  |  |
 
-# Decisione ministeriale:[^55]<br>Concorrenza all’esportazione
+# Decisione ministeriale:[^56]<br>Concorrenza all’esportazione
 
 Adottata il 19 dicembre 2015
 
-Approvata dall’Assemblea federale il 15 dicembre 2017[^56]
+Approvata dall’Assemblea federale il 15 dicembre 2017[^57]
 
 Entrata retroattivamente in vigore per la Svizzera il 19 dicembre 2015
 
@@ -1543,11 +1539,11 @@ decide quanto segue:
 
 ## Considerazioni generali
 
-1. I membri riaffermano il loro impegno, assunto attraverso la Dichiarazione ministeriale di Bali del 2013 sulla concorrenza all’esportazione[^57], di usare la massima moderazione nell’adottare qualsiasi forma di sovvenzione all’esportazione o misura d’esportazione di effetto equivalente.
+1. I membri riaffermano il loro impegno, assunto attraverso la Dichiarazione ministeriale di Bali del 2013 sulla concorrenza all’esportazione[^58], di usare la massima moderazione nell’adottare qualsiasi forma di sovvenzione all’esportazione o misura d’esportazione di effetto equivalente.
 
 2. Nessuna disposizione della presente Decisione può essere interpretata in modo da conferire a un membro il diritto di accordare, direttamente o indirettamente, sovvenzioni all’esportazione che eccedano quanto specificato negli elenchi di impegni specifici dei membri o da derogare in altro modo agli obblighi stabiliti all’articolo 8 dell’Accordo sull’agricoltura. Inoltre, nessuna disposizione può essere interpretata in modo da implicare una qualsiasi modifica degli obblighi e dei diritti derivanti dall’articolo 10.1 dell’Accordo sull’agricoltura né da ridurre in un qualsiasi modo altri obblighi derivanti dall’Accordo sull’agricoltura o da altri accordi dell’OMC.
 
-3. Inoltre, nessuna disposizione della presente Decisione può essere interpretata in modo da ridurre gli impegni vigenti derivanti dalla Decisione ministeriale di Marrakech dell’aprile 1994 sulle misure relative ai possibili effetti negativi del programma di riforma sui Paesi meno avanzati e sui Paesi in via di sviluppo importatori netti di prodotti alimentari e dalla Decisione del 14 novembre 2001[^58] sulle questioni e le problematiche connesse all’attuazione concernente, tra l’altro, i livelli d’impegno in materia di aiuti alimentari, la fornitura di aiuti alimentari da parte dei donatori, l’assistenza tecnica e finanziaria nel contesto dei programmi d’aiuto volti a migliorare la produttività e l’infrastruttura agricole, e il finanziamento dei normali livelli d’importazione commerciale di prodotti alimentari di base. Né può essere interpretata in modo da modificare il riesame periodico di queste decisioni da parte della Conferenza ministeriale e il monitoraggio da parte del Comitato per l’agricoltura.
+3. Inoltre, nessuna disposizione della presente Decisione può essere interpretata in modo da ridurre gli impegni vigenti derivanti dalla Decisione ministeriale di Marrakech dell’aprile 1994 sulle misure relative ai possibili effetti negativi del programma di riforma sui Paesi meno avanzati e sui Paesi in via di sviluppo importatori netti di prodotti alimentari e dalla Decisione del 14 novembre 2001[^59] sulle questioni e le problematiche connesse all’attuazione concernente, tra l’altro, i livelli d’impegno in materia di aiuti alimentari, la fornitura di aiuti alimentari da parte dei donatori, l’assistenza tecnica e finanziaria nel contesto dei programmi d’aiuto volti a migliorare la produttività e l’infrastruttura agricole, e il finanziamento dei normali livelli d’importazione commerciale di prodotti alimentari di base. Né può essere interpretata in modo da modificare il riesame periodico di queste decisioni da parte della Conferenza ministeriale e il monitoraggio da parte del Comitato per l’agricoltura.
 
 4. Il Comitato per l’agricoltura sorveglia l’attuazione della presente Decisione da parte dei membri conformemente alle prescrizioni vigenti in materia di notifica previste dall’Accordo sull’agricoltura, integrate dalle disposizioni enunciate nell’allegato della presente Decisione.
 
@@ -1555,9 +1551,9 @@ decide quanto segue:
 
 ## Sovvenzioni all’esportazione
 
-6. A partire dalla data di adozione della presente Decisione i Paesi membri sviluppati eliminano senza indugio le loro rimanenti possibilità di concedere sovvenzioni all’esportazione riportate negli elenchi.[^59] [^60]
+6. A partire dalla data di adozione della presente Decisione i Paesi membri sviluppati eliminano senza indugio le loro rimanenti possibilità di concedere sovvenzioni all’esportazione riportate negli elenchi.[^60] [^61]
 
-7. I Paesi membri in via di sviluppo eliminano le loro possibilità di concedere sovvenzioni all’esportazione entro la fine del 2018.[^61]
+7. I Paesi membri in via di sviluppo eliminano le loro possibilità di concedere sovvenzioni all’esportazione entro la fine del 2018.[^62]
 
 8. I Paesi membri in via di sviluppo continuano a beneficiare delle disposizioni dell’articolo 9.4 dell’Accordo sull’agricoltura fino alla fine del 2023, vale a dire fino a cinque anni dopo la data finale prevista per l’eliminazione di ogni forma di sovvenzione all’esportazione. I Paesi meno avanzati e i Paesi in via di sviluppo importatori netti di prodotti alimentari elencati nel documento G/AG/5/Rev.10 continuano a beneficiare delle disposizioni dell’articolo 9.4 dell’Accordo sull’agricoltura fino alla fine del 2030.
 
@@ -1575,7 +1571,7 @@ decide quanto segue:
 
 ## Definizione
 
-13. Oltre a rispettare qualsiasi altro obbligo in materia di sovvenzioni all’esportazione derivante dall’Accordo sull’agricoltura o da ogni altro accordo preso in considerazione[^62], i membri si impegnano a non concedere crediti all’esportazione[^63], garanzie del credito all’esportazione o programmi di assicurazione per l’esportazione dei prodotti elencati nell’allegato 1 dell’Accordo sull’agricoltura (di seguito «prodotti agricoli»), se non in conformità con la presente Decisione. I crediti all’esportazione, le garanzie del credito all’esportazione e i programmi di assicurazione (di seguito «supporto al finanziamento delle esportazioni») comprendono:
+13. Oltre a rispettare qualsiasi altro obbligo in materia di sovvenzioni all’esportazione derivante dall’Accordo sull’agricoltura o da ogni altro accordo preso in considerazione[^63], i membri si impegnano a non concedere crediti all’esportazione[^64], garanzie del credito all’esportazione o programmi di assicurazione per l’esportazione dei prodotti elencati nell’allegato 1 dell’Accordo sull’agricoltura (di seguito «prodotti agricoli»), se non in conformità con la presente Decisione. I crediti all’esportazione, le garanzie del credito all’esportazione e i programmi di assicurazione (di seguito «supporto al finanziamento delle esportazioni») comprendono:
 
 - a) il sostegno finanziario diretto, compresi i crediti/finanziamenti diretti, i rifinanziamenti e gli interventi sui tassi d’interesse;
 - b) la copertura dei rischi, comprese le assicurazioni, le riassicurazioni o le garanzie dei crediti all’esportazione;
@@ -1588,14 +1584,14 @@ decide quanto segue:
 
 15. Il supporto al finanziamento delle esportazioni è concesso conformemente alle modalità e condizioni seguenti:
 
-- a) *Termine di rimborso massimo:* ai sensi della presente Decisione, il termine di rimborso massimo per il supporto al finanziamento delle esportazioni – vale a dire il periodo che decorre dal punto di partenza del credito[^64] fino alla data dell’ultimo pagamento convenuta per contratto – non deve superare i 18 mesi. Per i Paesi membri sviluppati questa disposizione si applica a partire dall’ultimo giorno del 2017. I contratti già esistenti che sono stati conclusi prima dell’adozione della presente Decisione per un periodo superiore a 18 mesi restano validi fino alla loro scadenza contrattuale, purché siano stati notificati al Comitato per l’agricoltura e rimangano immutati.
+- a) *Termine di rimborso massimo:* ai sensi della presente Decisione, il termine di rimborso massimo per il supporto al finanziamento delle esportazioni – vale a dire il periodo che decorre dal punto di partenza del credito[^65] fino alla data dell’ultimo pagamento convenuta per contratto – non deve superare i 18 mesi. Per i Paesi membri sviluppati questa disposizione si applica a partire dall’ultimo giorno del 2017. I contratti già esistenti che sono stati conclusi prima dell’adozione della presente Decisione per un periodo superiore a 18 mesi restano validi fino alla loro scadenza contrattuale, purché siano stati notificati al Comitato per l’agricoltura e rimangano immutati.
 - b) *Autofinanziamento:* i programmi di garanzia del credito all’esportazione, di assicurazione e riassicurazione nonché gli altri programmi di copertura dei rischi di cui al paragrafo 13 lettere (b), (c) e (d) devono essere autofinanziati e coprire sul lungo periodo i costi e le perdite di gestione di un programma ai sensi della lettera (j) dell’elenco illustrativo dell’allegato I dell’Accordo sulle sovvenzioni e sulle misure compensative.
 
 ## Trattamento speciale e differenziato
 
 16. I Paesi membri in via di sviluppo fornitori di supporto al finanziamento delle esportazioni possono beneficiare dei seguenti trattamenti:
 
-*Termine di rimborso massimo:* i Paesi membri in via di sviluppo beneficiano di un periodo di applicazione progressivo di 4 anni a decorrere dal primo giorno del periodo di attuazione[^65], al termine del quale attuano pienamente il termine di rimborso massimo di 18 mesi. Questo obiettivo è raggiunto nel modo seguente:
+*Termine di rimborso massimo:* i Paesi membri in via di sviluppo beneficiano di un periodo di applicazione progressivo di 4 anni a decorrere dal primo giorno del periodo di attuazione[^66], al termine del quale attuano pienamente il termine di rimborso massimo di 18 mesi. Questo obiettivo è raggiunto nel modo seguente:
 
 - a) il primo giorno di attuazione il termine di rimborso massimo per ogni nuovo supporto accordato è di 36 mesi;
 - b) due anni dopo l’attuazione il termine di rimborso massimo per ogni nuovo supporto accordato è di 27 mesi;
@@ -1603,13 +1599,13 @@ decide quanto segue:
 
 Resta inteso che, dopo ciascuna delle date rilevanti, gli eventuali accordi di supporto preesistenti conclusi entro i limiti stabiliti alle lettere (a)–(c) si applicano fino alla scadenza inizialmente prevista.
 
-17. In deroga alle modalità e alle condizioni enunciate ai capoversi 15 lettera (a) e 16, i Paesi meno avanzati e i Paesi in via di sviluppo importatori netti di prodotti alimentari elencati nel documento G/AG/5/Rev.10 beneficiano di un trattamento differenziato e più favorevole comprendente la possibilità, per quanto li riguarda, di un termine di rimborso di 36–54 mesi per l’acquisto di prodotti alimentari di base.[^66] Un Paese membro può beneficiare di una proroga del periodo in questione se circostanze eccezionali gli impediscono di finanziare l’importazione di prodotti alimentari a livelli normali e/o di ottenere prestiti da istituti finanziari multilaterali e/o regionali entro tali periodi. In questi casi si applicano le disposizioni standard sul monitoraggio e la sorveglianza risultanti dalla presente Decisione.[^67]
+17. In deroga alle modalità e alle condizioni enunciate ai capoversi 15 lettera (a) e 16, i Paesi meno avanzati e i Paesi in via di sviluppo importatori netti di prodotti alimentari elencati nel documento G/AG/5/Rev.10 beneficiano di un trattamento differenziato e più favorevole comprendente la possibilità, per quanto li riguarda, di un termine di rimborso di 36–54 mesi per l’acquisto di prodotti alimentari di base.[^67] Un Paese membro può beneficiare di una proroga del periodo in questione se circostanze eccezionali gli impediscono di finanziare l’importazione di prodotti alimentari a livelli normali e/o di ottenere prestiti da istituti finanziari multilaterali e/o regionali entro tali periodi. In questi casi si applicano le disposizioni standard sul monitoraggio e la sorveglianza risultanti dalla presente Decisione.[^68]
 
 ## Imprese commerciali di Stato esportatrici di prodotti agricoli
 
 18. I membri provvedono affinché le imprese commerciali di Stato esportatrici di prodotti agricoli siano gestite conformemente alle disposizioni specificate ai paragrafi 20 e 21 e conformemente all’articolo XVII, all’Intesa sull’interpretazione dell’articolo XVII e alle altre disposizioni pertinenti del GATT 1994, dell’Accordo sull’agricoltura e di altri accordi dell’OMC.
 
-19. Ai fini delle seguenti disposizioni della presente Decisione, un’impresa commerciale di Stato esportatrice di prodotti agricoli è un’impresa ai sensi della definizione pratica dell’Intesa sull’interpretazione dell’articolo XVII del GATT 1994, attiva nell’esportazione dei prodotti elencati nell’allegato 1 dell’Accordo sull’agricoltura.[^68]
+19. Ai fini delle seguenti disposizioni della presente Decisione, un’impresa commerciale di Stato esportatrice di prodotti agricoli è un’impresa ai sensi della definizione pratica dell’Intesa sull’interpretazione dell’articolo XVII del GATT 1994, attiva nell’esportazione dei prodotti elencati nell’allegato 1 dell’Accordo sull’agricoltura.[^69]
 
 20. I membri provvedono affinché le imprese commerciali di Stato esportatrici di prodotti agricoli non operino in maniera da eludere altre disposizioni enunciate dalla presente Decisione.
 
@@ -1628,17 +1624,17 @@ Resta inteso che, dopo ciascuna delle date rilevanti, gli eventuali accordi di s
 - e affinché
 - e) i prodotti agricoli forniti a titolo di aiuti alimentari internazionali non siano riesportati in nessuna forma, salvo nel caso in cui venga negata loro l’importazione nel Paese destinatario oppure se sono giudicati inadeguati o non più necessari allo scopo per il quale sono stati ricevuti nel Paese destinatario o se sotto il profilo logistico la riesportazione è necessaria per accelerare la fornitura di aiuti alimentari a un altro Paese che versa in una situazione di emergenza. Ogni riesportazione conforme al presente paragrafo va effettuata in modo da non compromettere i tradizionali mercati commerciali ben funzionanti di prodotti agricoli del Paese in cui gli alimenti sono riesportati.
 
-24. Nel fornire aiuti alimentari i membri tengono conto delle condizioni vigenti sul mercato locale dei medesimi prodotti o dei prodotti sostitutivi. I membri si astengono dal fornire aiuti alimentari internazionali in natura in situazioni in cui è facilmente prevedibile che causerebbero un effetto avverso sulla produzione locale[^69] o regionale dei medesimi prodotti o dei prodotti sostitutivi. I membri si adoperano, inoltre, affinché gli aiuti alimentari internazionali non compromettano i tradizionali mercati commerciali ben funzionanti di prodotti agricoli.
+24. Nel fornire aiuti alimentari i membri tengono conto delle condizioni vigenti sul mercato locale dei medesimi prodotti o dei prodotti sostitutivi. I membri si astengono dal fornire aiuti alimentari internazionali in natura in situazioni in cui è facilmente prevedibile che causerebbero un effetto avverso sulla produzione locale[^70] o regionale dei medesimi prodotti o dei prodotti sostitutivi. I membri si adoperano, inoltre, affinché gli aiuti alimentari internazionali non compromettano i tradizionali mercati commerciali ben funzionanti di prodotti agricoli.
 
-25. I membri che forniscono esclusivamente aiuti alimentari in contanti sono incoraggiati a continuare a farlo. Anche gli altri membri sono incoraggiati a fornire aiuti alimentari internazionali in contanti o in natura in situazioni di emergenza, di crisi prolungate (come definite dalla FAO[^70]) o in situazioni di aiuto alimentare non urgente per lo sviluppo/il potenziamento delle capacità, in cui i Paesi destinatari o gli organismi di aiuto umanitario riconosciuti o di aiuto alimentare internazionale, come l’Organizzazione delle Nazioni Unite, hanno richiesto un tale aiuto.
+25. I membri che forniscono esclusivamente aiuti alimentari in contanti sono incoraggiati a continuare a farlo. Anche gli altri membri sono incoraggiati a fornire aiuti alimentari internazionali in contanti o in natura in situazioni di emergenza, di crisi prolungate (come definite dalla FAO[^71]) o in situazioni di aiuto alimentare non urgente per lo sviluppo/il potenziamento delle capacità, in cui i Paesi destinatari o gli organismi di aiuto umanitario riconosciuti o di aiuto alimentare internazionale, come l’Organizzazione delle Nazioni Unite, hanno richiesto un tale aiuto.
 
 26. I membri sono anche incoraggiati a procurarsi in misura crescente aiuti alimentari internazionali da fonti locali o regionali, nei limiti del possibile e a condizione che la disponibilità e i prezzi degli alimenti di base su questi mercati non ne risultino compromessi.
 
-27. I membri monetizzano gli aiuti alimentari internazionali soltanto dove sussiste una necessità di monetizzazione comprovata ai fini del trasporto e della fornitura degli aiuti alimentari o quando la monetizzazione dell’aiuto alimentare internazionale è finalizzata a rimediare a una penuria alimentare a corto e/o a lungo termine o a situazioni di insufficienza della produzione agricola che provocano fame cronica e malnutrizione nei Paesi meno avanzati e nei Paesi in via di sviluppo importatori netti di prodotti alimentari.[^71]
+27. I membri monetizzano gli aiuti alimentari internazionali soltanto dove sussiste una necessità di monetizzazione comprovata ai fini del trasporto e della fornitura degli aiuti alimentari o quando la monetizzazione dell’aiuto alimentare internazionale è finalizzata a rimediare a una penuria alimentare a corto e/o a lungo termine o a situazioni di insufficienza della produzione agricola che provocano fame cronica e malnutrizione nei Paesi meno avanzati e nei Paesi in via di sviluppo importatori netti di prodotti alimentari.[^72]
 
 28. Prima di ogni monetizzazione viene effettuata un’analisi del mercato locale o regionale per tutti gli aiuti alimentari internazionali da monetizzare che comprenda la valutazione delle necessità alimentari del Paese destinatario, dei dati sul mercato degli organismi locali delle Nazioni Unite e dei normali livelli d’importazione e consumo del prodotto da monetizzare e che sia compatibile con i rapporti previsti dalla Convenzione sull’assistenza alimentare. Organismi terzi commerciali o non-profit indipendenti saranno impiegati per monetizzare gli aiuti alimentari internazionali in natura al fine di garantire che gli aiuti alimentari internazionali in natura siano venduti in regime di libera concorrenza di mercato.
 
-29. Nel ricorrere a organismi terzi commerciali o non-profit indipendenti ai fini del capoverso precedente, i membri provvedono affinché al momento di monetizzare l’aiuto alimentare internazionale gli eventuali effetti distorsivi sui mercati locali o regionali, tra cui gli impatti sulla produzione, siano minimizzati o eliminati. Garantiscono inoltre che la vendita dei prodotti a scopi di assistenza alimentare si svolga nell’ambito di un processo trasparente, competitivo e aperto e tramite gara d’appalto pubblica.[^72]
+29. Nel ricorrere a organismi terzi commerciali o non-profit indipendenti ai fini del capoverso precedente, i membri provvedono affinché al momento di monetizzare l’aiuto alimentare internazionale gli eventuali effetti distorsivi sui mercati locali o regionali, tra cui gli impatti sulla produzione, siano minimizzati o eliminati. Garantiscono inoltre che la vendita dei prodotti a scopi di assistenza alimentare si svolga nell’ambito di un processo trasparente, competitivo e aperto e tramite gara d’appalto pubblica.[^73]
 
 30. I membri si impegnano a garantire la massima flessibilità per consentire ogni tipo di aiuto alimentare internazionale volto a mantenere i livelli necessari, pur sforzandosi di orientarsi verso forme di aiuti alimentari svincolati in contanti conformemente alla Convenzione sull’assistenza alimentare.
 
@@ -1646,11 +1642,11 @@ Resta inteso che, dopo ciascuna delle date rilevanti, gli eventuali accordi di s
 
 32. I membri convengono di riesaminare le disposizioni sugli aiuti alimentari internazionali di cui ai capoversi precedenti nell’ambito del regolare Comitato per l’agricoltura che vigila sull’attuazione della Decisione ministeriale di Marrakech dell’aprile 1994 sulle misure relative ai possibili effetti negativi del programma di riforma sui Paesi meno avanzati e sui Paesi importatori netti di prodotti alimentari.
 
-## Allegato[^73]
+## Allegato[^74]
 
 ### Sovvenzioni all’esportazione
 
-In conformità con la Decisione ministeriale di Bali sulla concorrenza all’esportazione[^74] e in aggiunta agli obblighi annuali di notifica stabiliti dalle disposizioni pertinenti dell’Accordo sull’agricoltura e dalle relative decisioni, i membri continuano a fornire informazioni sulle sovvenzioni all’esportazione nel contesto di un processo d’esame annuale, secondo la seguente struttura:
+In conformità con la Decisione ministeriale di Bali sulla concorrenza all’esportazione[^75] e in aggiunta agli obblighi annuali di notifica stabiliti dalle disposizioni pertinenti dell’Accordo sull’agricoltura e dalle relative decisioni, i membri continuano a fornire informazioni sulle sovvenzioni all’esportazione nel contesto di un processo d’esame annuale, secondo la seguente struttura:
 
 - 1. fornire informazioni su modifiche operazionali delle misure.
 
@@ -1718,7 +1714,7 @@ desiderosi di promuovere l’applicazione di misure sanitarie e fitosanitarie ar
 
 riconoscendo che i paesi in via di sviluppo Membri possono incontrare particolari difficoltà nel conformarsi alle misure sanitarie o fitosanitarie degli importatori Membri, e di conseguenza nell’accesso ai mercati, nonché nell’elaborazione e nell’applicazione delle misure sanitarie o fitosanitarie nel loro territorio, e desiderosi di sostenere tali paesi nelle loro iniziative al riguardo;
 
-desiderosi quindi di elaborare regole per l’applicazione delle disposizioni del GATT 1994 relative all’applicazione delle misure sanitarie o fitosanitarie, in particolare le disposizioni dell’articolo XX, lettera b)[^75],
+desiderosi quindi di elaborare regole per l’applicazione delle disposizioni del GATT 1994 relative all’applicazione delle misure sanitarie o fitosanitarie, in particolare le disposizioni dell’articolo XX, lettera b)[^76],
 
 hanno convenuto quanto segue:
 
@@ -1730,7 +1726,7 @@ hanno convenuto quanto segue:
 
 <sup>3.</sup> Gli allegati costituiscono parte integrante del presente Accordo.
 
-<sup>4.</sup> Nessuna disposizione del presente Accordo compromette i diritti dei Membri ai sensi dell’Accordo relativo agli ostacoli tecnici al commercio[^76] in relazione alle misure non contemplate dal presente Accordo.
+<sup>4.</sup> Nessuna disposizione del presente Accordo compromette i diritti dei Membri ai sensi dell’Accordo relativo agli ostacoli tecnici al commercio[^77] in relazione alle misure non contemplate dal presente Accordo.
 
 ###### Art. 2 Diritti e obblighi fondamentali
 
@@ -1748,7 +1744,7 @@ hanno convenuto quanto segue:
 
 <sup>2.</sup> Le misure sanitarie o fitosanitarie conformi alle norme, direttive o raccomandazioni internazionali si ritengono necessarie per assicurare la tutela della vita o della salute dell’uomo, degli animali o dei vegetali e si presumono compatibili con le pertinenti disposizioni del presente Accordo e del GATT 1994.
 
-<sup>3.</sup> I Membri possono introdurre o mantenere misure sanitarie o fitosanitarie che comportino un livello di protezione sanitaria o fitosanitaria più elevato di quello che si otterrebbe con misure basate sulle pertinenti norme, direttive o raccomandazioni internazionali, qualora esista una giustificazione scientifica o in funzione del livello di protezione sanitaria o fitosanitaria che essi considerano appropriato conformemente alle pertinenti disposizioni dell’articolo 5, paragrafi da 1 a 8[^77]. In deroga a quanto precede, tutte le misure che comportino un livello di protezione sanitaria o fitosanitaria diverso da quello che si otterrebbe con misure basate sulle norme, direttive o raccomandazioni internazionali non possono essere incompatibili con nessun’altra disposizione del presente Accordo.
+<sup>3.</sup> I Membri possono introdurre o mantenere misure sanitarie o fitosanitarie che comportino un livello di protezione sanitaria o fitosanitaria più elevato di quello che si otterrebbe con misure basate sulle pertinenti norme, direttive o raccomandazioni internazionali, qualora esista una giustificazione scientifica o in funzione del livello di protezione sanitaria o fitosanitaria che essi considerano appropriato conformemente alle pertinenti disposizioni dell’articolo 5, paragrafi da 1 a 8[^78]. In deroga a quanto precede, tutte le misure che comportino un livello di protezione sanitaria o fitosanitaria diverso da quello che si otterrebbe con misure basate sulle norme, direttive o raccomandazioni internazionali non possono essere incompatibili con nessun’altra disposizione del presente Accordo.
 
 <sup>4.</sup> I Membri prendono parte a tutti gli effetti, entro i limiti delle loro risorse, all’attività delle competenti organizzazioni internazionali e degli organismi ad esse collegati, in particolare la Commissione del Codex Alimentarius e l’Ufficio internazionale delle epizoozie, nonché delle organizzazioni internazionali e regionali operanti nel quadro della Convenzione internazionale per la difesa dei vegetali, per promuovere all’interno di tali organizzazioni l’elaborazione e la periodica revisione delle norme, direttive e raccomandazioni relativamente a tutti gli aspetti delle misure sanitarie e fitosanitarie.
 
@@ -1772,7 +1768,7 @@ hanno convenuto quanto segue:
 
 <sup>5.</sup> A fini di coerenza nell’applicazione del concetto di livello adeguato di protezione sanitaria o fitosanitaria contro i rischi per la vita o la salute dell’uomo, o per la vita o la salute degli animali e dei vegetali, i Membri evitano distinzioni arbitrarie o ingiustificate nei livelli che ritengono appropriati in situazioni diverse, qualora tali distinzioni abbiano per effetto una discriminazione o una restrizione dissimulata del commercio internazionale. I Membri procedono in seno al Comitato, conformemente all’articolo 12, paragrafi 1, 2 e 3, all’elaborazione di orientamenti per promuovere l’attuazione pratica della presente disposizione. Nell’elaborare tali orientamenti il Comitato tiene conto di tutti i fattori pertinenti, ivi compreso il carattere particolare dei rischi per la salute umana cui le persone si espongono volontariamente.
 
-<sup>6.</sup> Fatto salvo l’articolo 3, paragrafo 2, nell’istituire o mantenere misure sanitarie o fitosanitarie al fine di raggiungere il livello di protezione sanitaria o fitosanitaria adeguato, i Membri fanno in modo che dette misure non siano più restrittive degli scambi di quanto non sia necessario per il conseguimento di tale livello, tenuto conto della fattibilità tecnica ed economica[^78].
+<sup>6.</sup> Fatto salvo l’articolo 3, paragrafo 2, nell’istituire o mantenere misure sanitarie o fitosanitarie al fine di raggiungere il livello di protezione sanitaria o fitosanitaria adeguato, i Membri fanno in modo che dette misure non siano più restrittive degli scambi di quanto non sia necessario per il conseguimento di tale livello, tenuto conto della fattibilità tecnica ed economica[^79].
 
 <sup>7.</sup> Nei casi in cui le pertinenti prove scientifiche non siano sufficienti un Membro può temporaneamente adottare misure sanitarie o fitosanitarie sulla base delle informazioni pertinenti disponibili, comprese quelle provenienti dalle competenti organizzazioni internazionali nonché dalle misure sanitarie o fitosanitarie applicate da altri Membri. In tali casi, i Membri cercano di ottenere le informazioni supplementari necessarie per una valutazione dei rischi più obiettiva e procedono quindi ad una revisione della misura sanitaria o fitosanitaria entro un termine ragionevole.
 
@@ -1882,7 +1878,7 @@ Trasparenza dei regolamenti sanitari e fitosanitari
 
 # Pubblicazione dei regolamenti
 
-1. I Membri provvedono che tutti i regolamenti sanitari e fitosanitari[^79] adottati vengano pubblicati senza indugio in modo che i Membri interessati possano prenderne conoscenza.
+1. I Membri provvedono che tutti i regolamenti sanitari e fitosanitari[^80] adottati vengano pubblicati senza indugio in modo che i Membri interessati possano prenderne conoscenza.
 
 2. Tranne in circostanze urgenti, i Membri concedono un ragionevole periodo di tempo tra la pubblicazione di un regolamento sanitario o fitosanitario e la sua entrata in vigore per consentire ai produttori dei Membri esportatori, e in particolare dei paesi in via di sviluppo Membri, di adattare i loro prodotti e metodi di produzione ai requisiti del Membro importatore.
 
@@ -1895,7 +1891,7 @@ Trasparenza dei regolamenti sanitari e fitosanitari
 - c) le procedure di valutazione dei rischi, i fattori presi in considerazione e la determinazione del livello di protezione sanitaria o fitosanitaria adeguato;
 - d) l’adesione e la partecipazione del Membro in questione, o dei competenti organismi operanti nel suo territorio, alle organizzazioni e ai sistemi sanitari e fitosanitari regionali e internazionali, nonché agli accordi e alle intese bilaterali e multilaterali che rientrano nell’ambito del presente Accordo, e il testo di tali accordi e intese.
 
-4. I Membri assicurano che la documentazione eventualmente richiesta da un Membro interessato venga a questo fornita, qualora non sia gratuita, allo stesso prezzo, al netto delle spese di spedizione, praticato nei confronti dei loro cittadini[^80].
+4. I Membri assicurano che la documentazione eventualmente richiesta da un Membro interessato venga a questo fornita, qualora non sia gratuita, allo stesso prezzo, al netto delle spese di spedizione, praticato nei confronti dei loro cittadini[^81].
 
 # Procedure di notifica
 
@@ -1975,7 +1971,7 @@ convengono quanto segue:
 - b) ai prodotti tessili da tempo in commercio, già oggetto di scambi internazionali in quantitativi commercialmente rilevanti prima del 1982, quali ad esempio sacchi, trame per tappeti, cordami, bagagli e tappeti solitamente fabbricati con fibre di iuta, *coco, sisal, abaca, cantala e henequen;*
 - c) ai prodotti di pura seta.
 
-Per questi prodotti, si applicano le disposizioni dell’articolo XIX del GATT del 1994, quali le interpreta l’Accordo sulle misure di salvaguardia.[^81]
+Per questi prodotti, si applicano le disposizioni dell’articolo XIX del GATT del 1994, quali le interpreta l’Accordo sulle misure di salvaguardia.[^82]
 
 ### Prodotti figuranti alla Sezione XI (Materie tessili e loro manufatti) della Nomenclatura del Sistema armonizzato di designazione e codificazione delle merci (SA)
 
@@ -2983,7 +2979,7 @@ Riguardo agli enti pubblici locali rientranti nella loro giurisdizione territori
 - 10.3.2 procedure di valutazione della conformità, esistenti o previste, applicate nell’ambito della loro giurisdizione territoriale da organismi non governativi o da organismi regionali di cui i primi siano membri o alla cui attività partecipino; e
 - 10.3.3 l’appartenenza e la partecipazione di organismi non governativi competenti nel suo territorio a organismi internazionali e regionali di normalizzazione e a sistemi internazionali e regionali di valutazione della conformità, nonché ad accordi bilaterali e multilaterali rientranti nell’ambito di applicazione del presente Accordo, con indicazioni sommarie sulle disposizioni di tali sistemi e accordi.
 
-10.4 I Membri adotteranno ogni ragionevole misura in loro potere per fare in modo che, in caso di richiesta di copie di documenti da parte di altri Membri o di parti interessate all’interno di altri Membri, conformemente al presente accordo, tali copie vengano fornite ai richiedenti (ove non siano gratuite) ad un prezzo equo che sia lo stesso, maggiorato dei soli costi effettivi di spedizione, riservato ai cittadini[^82] del Membro interessato o di qualsiasi altro Membro.
+10.4 I Membri adotteranno ogni ragionevole misura in loro potere per fare in modo che, in caso di richiesta di copie di documenti da parte di altri Membri o di parti interessate all’interno di altri Membri, conformemente al presente accordo, tali copie vengano fornite ai richiedenti (ove non siano gratuite) ad un prezzo equo che sia lo stesso, maggiorato dei soli costi effettivi di spedizione, riservato ai cittadini[^83] del Membro interessato o di qualsiasi altro Membro.
 
 10.5 Su richiesta di altri Membri, i paesi sviluppati Membri forniranno la traduzione – in inglese, francese o spagnolo – dei documenti oggetto di una determinata notifica ovvero, in caso di documenti voluminosi, della sintesi degli stessi.
 
@@ -3058,7 +3054,7 @@ Riguardo agli enti pubblici locali rientranti nella loro giurisdizione territori
 
 ###### Art. 14 Consultazione e risoluzione delle controversie
 
-14.1 Le consultazioni e la risoluzione di controversie relativamente a questioni attinenti all’applicazione del presente Accordo avverranno sotto gli auspici dell’organismo preposto alla risoluzione delle controversie, conformemente, mutatis mutandis, alle disposizioni degli articoli XXII e XXIII del GATT 1994, elaborate e applicate dall’intesa sulla risoluzione delle controversie.[^83]
+14.1 Le consultazioni e la risoluzione di controversie relativamente a questioni attinenti all’applicazione del presente Accordo avverranno sotto gli auspici dell’organismo preposto alla risoluzione delle controversie, conformemente, mutatis mutandis, alle disposizioni degli articoli XXII e XXIII del GATT 1994, elaborate e applicate dall’intesa sulla risoluzione delle controversie.[^84]
 
 14.2 Su richiesta di una delle parti in causa, o di propria iniziativa, un gruppo speciale potrà istituire un gruppo di esperti perché intervenga in questioni di ordine tecnico che richiedano la valutazione di esperti.
 
@@ -3245,17 +3241,17 @@ I Membri concordano quanto segue:
 
 ###### Art. 1 Principi
 
-Una misura antidumping si applica soltanto nei casi previsti dall’articolo VI del GATT 1994 e a seguito di inchieste aperte[^84] e condotte in conformità con il presente Accordo. Le disposizioni che seguono disciplinano l’applicazione dell’articolo VI del GATT 1994 per provvedimenti presi ai sensi della legislazione o dei regolamenti antidumping.
+Una misura antidumping si applica soltanto nei casi previsti dall’articolo VI del GATT 1994 e a seguito di inchieste aperte[^85] e condotte in conformità con il presente Accordo. Le disposizioni che seguono disciplinano l’applicazione dell’articolo VI del GATT 1994 per provvedimenti presi ai sensi della legislazione o dei regolamenti antidumping.
 
 ###### Art. 2 Determinazione del dumping
 
 2.1 Ai fini del presente Accordo, un prodotto è da considerarsi oggetto di dumping, cioè immesso in commercio da un paese in un altro a prezzo inferiore al suo valore normale, se il prezzo di esportazione di tale prodotto, esportato da un paese all’altro, è inferiore a quello comparabile, praticato nell’ambito di normali operazioni commerciali, per un prodotto simile destinato al consumo nel paese di esportazione.
 
-2.2 Se nel corso delle normali operazioni commerciali sul mercato interno del paese esportatore non avvengono vendite di un prodotto simile, o se, a causa della particolare situazione di mercato o del basso volume di vendite su tale mercato interno[^85], tali vendite non permettono un valido confronto, il margine di dumping è determinato in rapporto al prezzo comparabile del prodotto simile esportato in un paese terzo, sempreché tale prezzo sia rappresentativo, ovvero in rapporto al costo di produzione nel paese di origine, maggiorato di un equo importo per spese di vendita, amministrative e altre e per gli utili.
+2.2 Se nel corso delle normali operazioni commerciali sul mercato interno del paese esportatore non avvengono vendite di un prodotto simile, o se, a causa della particolare situazione di mercato o del basso volume di vendite su tale mercato interno[^86], tali vendite non permettono un valido confronto, il margine di dumping è determinato in rapporto al prezzo comparabile del prodotto simile esportato in un paese terzo, sempreché tale prezzo sia rappresentativo, ovvero in rapporto al costo di produzione nel paese di origine, maggiorato di un equo importo per spese di vendita, amministrative e altre e per gli utili.
 
-2.2.1 Le vendite del prodotto simile sul mercato interno del paese esportatore o a un paese terzo a prezzi inferiori ai costi unitari (fissi e variabili) di produzione, maggiorati delle spese di vendita, amministrative e generali possono essere trattate come non rientranti nell’ambito di normali operazioni commerciali e quindi non considerate ai fini della determinazione del valore normale soltanto se le autorità[^86] accertano che si sono verificate nell’arco di un periodo prolungato[^87], in quantitativi consistenti[^88] e a prezzi che non consentono il rientro di tutti i costi entro un congruo periodo di tempo. Si riterrà che i prezzi inferiori ai costi unitari all’epoca della vendita consentano il rientro dei costi entro un termine congruo se sono comunque superiori alla media ponderata dei costi unitari nel periodo dell’inchiesta.
+2.2.1 Le vendite del prodotto simile sul mercato interno del paese esportatore o a un paese terzo a prezzi inferiori ai costi unitari (fissi e variabili) di produzione, maggiorati delle spese di vendita, amministrative e generali possono essere trattate come non rientranti nell’ambito di normali operazioni commerciali e quindi non considerate ai fini della determinazione del valore normale soltanto se le autorità[^87] accertano che si sono verificate nell’arco di un periodo prolungato[^88], in quantitativi consistenti[^89] e a prezzi che non consentono il rientro di tutti i costi entro un congruo periodo di tempo. Si riterrà che i prezzi inferiori ai costi unitari all’epoca della vendita consentano il rientro dei costi entro un termine congruo se sono comunque superiori alla media ponderata dei costi unitari nel periodo dell’inchiesta.
 
-2.2.1.1 Ai fini del paragrafo 2, i costi sono di norma calcolati sulla base delle scritture tenute dall’esportatore o dal produttore oggetto dell’inchiesta, fermo restando che tali scritture devono essere conformi ai principi contabili generalmente accettati nel paese esportatore e devono dare una visione corretta dei costi di produzione e delle spese di vendita del prodotto in esame. Le autorità devono prendere in esame tutti i dati disponibili sulla corretta imputazione dei costi, compresi quelli forniti dall’esportatore o dal produttore nel corso dell’inchiesta, a condizione che l’esportatore o il produttore abbiano sempre utilizzato tali imputazioni, in particolare per decidere i periodi e le quote di ammortamento delle spese in conto capitale e di altri costi di sviluppo. Se tale adeguamento non è già contemplato nel meccanismo di imputazione di cui al presente comma, i costi devono essere adeguatamente rettificati per tener conto delle voci di spesa una tantum attinenti alla produzione futura e/o attuale, o di situazioni in cui sui costi del periodo oggetto d’inchiesta incidono operazioni di avviamento.[^89]
+2.2.1.1 Ai fini del paragrafo 2, i costi sono di norma calcolati sulla base delle scritture tenute dall’esportatore o dal produttore oggetto dell’inchiesta, fermo restando che tali scritture devono essere conformi ai principi contabili generalmente accettati nel paese esportatore e devono dare una visione corretta dei costi di produzione e delle spese di vendita del prodotto in esame. Le autorità devono prendere in esame tutti i dati disponibili sulla corretta imputazione dei costi, compresi quelli forniti dall’esportatore o dal produttore nel corso dell’inchiesta, a condizione che l’esportatore o il produttore abbiano sempre utilizzato tali imputazioni, in particolare per decidere i periodi e le quote di ammortamento delle spese in conto capitale e di altri costi di sviluppo. Se tale adeguamento non è già contemplato nel meccanismo di imputazione di cui al presente comma, i costi devono essere adeguatamente rettificati per tener conto delle voci di spesa una tantum attinenti alla produzione futura e/o attuale, o di situazioni in cui sui costi del periodo oggetto d’inchiesta incidono operazioni di avviamento.[^90]
 
 2.2.2 Ai fini del paragrafo 2, l’importo delle spese di vendita, amministrative e generali e del margine di profitto deve basarsi su dati effettivi attinenti alla produzione e alla vendita, nell’ambito di normali operazioni commerciali, del prodotto simile da parte dell’esportatore o produttore sottoposto a inchiesta. Se non è possibile determinare tale importo come sopra indicato, la determinazione può avvenire con riferimento:
 
@@ -3265,9 +3261,9 @@ Una misura antidumping si applica soltanto nei casi previsti dall’articolo VI 
 
 2.3 Se non esiste un prezzo all’esportazione, o se le autorità ritengono che il prezzo all’esportazione non sia attendibile a causa dell’esistenza di un rapporto di associazione o di un accordo di compensazione fra l’esportatore e l’importatore o una parte terza, il prezzo all’esportazione può essere definito sulla base del prezzo al quale il prodotto importato è rivenduto per la prima volta ad un acquirente indipendente, oppure, se il prodotto non viene rivenduto ad un acquirente indipendente o non viene rivenduto nello stato in cui è avvenuta la sua importazione, sulla base dei criteri che le autorità ritengano opportuni.
 
-2.4 Tra il prezzo all’esportazione e il valore normale deve essere effettuato un confronto equo, con riferimento allo stesso stadio commerciale che di solito è quello del prodotto franco fabbrica, e per vendite effettuate a date il più possibile ravvicinate. Nel merito, si tengono nel debito conto le differenze in materia di condizioni di vendita, tassazione, stadio commerciale, quantitativi, caratteristiche fisiche e quant’altro risulti influire sulla comparabilità dei prezzi[^90]. Nei casi di cui al paragrafo 3, si deve inoltre tener conto delle spese, tra cui dazi e imposte, sostenute tra il momento dell’importazione e la successiva rivendita, nonché del profitto conseguito. Qualora, nei casi citati, la comparabilità dei prezzi ne abbia risentito, le autorità determinano il valore normale con riferimento ad uno stadio commerciale equivalente a quello del prezzo presunto all’esportazione, o tenendo conto delle voci specificate nel presente paragrafo. Spetta alle autorità indicare alle parti interessate le informazioni che devono fornire per consentire un equo confronto, senza imporre alle stesse un eccessivo onere di prova.
+2.4 Tra il prezzo all’esportazione e il valore normale deve essere effettuato un confronto equo, con riferimento allo stesso stadio commerciale che di solito è quello del prodotto franco fabbrica, e per vendite effettuate a date il più possibile ravvicinate. Nel merito, si tengono nel debito conto le differenze in materia di condizioni di vendita, tassazione, stadio commerciale, quantitativi, caratteristiche fisiche e quant’altro risulti influire sulla comparabilità dei prezzi[^91]. Nei casi di cui al paragrafo 3, si deve inoltre tener conto delle spese, tra cui dazi e imposte, sostenute tra il momento dell’importazione e la successiva rivendita, nonché del profitto conseguito. Qualora, nei casi citati, la comparabilità dei prezzi ne abbia risentito, le autorità determinano il valore normale con riferimento ad uno stadio commerciale equivalente a quello del prezzo presunto all’esportazione, o tenendo conto delle voci specificate nel presente paragrafo. Spetta alle autorità indicare alle parti interessate le informazioni che devono fornire per consentire un equo confronto, senza imporre alle stesse un eccessivo onere di prova.
 
-2.4.1 Se il confronto di cui al paragrafo 4 richiede una conversione di valute, il tasso di cambio deve essere quello della data di vendita[^91], salvo quando la vendita di valuta straniera sui mercati a termine sia direttamente collegata all’esportazione in questione, nel qual caso il tasso da utilizzare è quello della vendita a termine. Non si deve tener conto delle oscillazioni dei cambi; in caso di inchiesta, le autorità danno agli esportatori un termine di almeno 60 giorni per rettificare i prezzi all’esportazione in modo tale da tener conto di sensibili variazioni dei cambi nel periodo dell’inchiesta.
+2.4.1 Se il confronto di cui al paragrafo 4 richiede una conversione di valute, il tasso di cambio deve essere quello della data di vendita[^92], salvo quando la vendita di valuta straniera sui mercati a termine sia direttamente collegata all’esportazione in questione, nel qual caso il tasso da utilizzare è quello della vendita a termine. Non si deve tener conto delle oscillazioni dei cambi; in caso di inchiesta, le autorità danno agli esportatori un termine di almeno 60 giorni per rettificare i prezzi all’esportazione in modo tale da tener conto di sensibili variazioni dei cambi nel periodo dell’inchiesta.
 
 2.4.2 Ferme restando le disposizioni del paragrafo 4 relative all’equo confronto, l’esistenza di margini di dumping nel corso dell’inchiesta è di norma accertata sulla base di un confronto fra la media ponderata dei valori normali e la media ponderata dei prezzi di tutte le operazioni di esportazione comparabili, ovvero sulla base di un confronto fra il valore normale e il prezzo all’esportazione effettuato per ogni singola operazione. Il valore normale determinato sulla base di una media ponderata può essere confrontato con i prezzi di singole operazioni di esportazione ove le autorità rilevino andamenti dei prezzi all’esportazione sensibilmente diversi in relazione a differenti acquirenti, regioni o periodi e sia fornito il motivo per il quale non sia possibile tener conto adeguatamente di tali differenze attraverso il confronto fra singole medie ponderate o fra singole operazioni.
 
@@ -3277,7 +3273,7 @@ Una misura antidumping si applica soltanto nei casi previsti dall’articolo VI 
 
 2.7 Il presente articolo lascia impregiudicata la seconda disposizione supplementare relativa all’articolo VI, paragrafo 1 dell’allegato I del GATT 1994.
 
-###### Art. 3 Determinazione del pregiudizio[^92]
+###### Art. 3 Determinazione del pregiudizio[^93]
 
 3.1 La determinazione di un pregiudizio ai fini dell’articolo VI del GATT 1994 deve basarsi su elementi di prova diretti e comportare un esame obiettivo a) del volume delle importazioni oggetto di dumping e del loro effetto sui prezzi dei prodotti simili sul mercato interno e b) dell’incidenza di tali importazioni sui produttori nazionali di tali prodotti.
 
@@ -3291,7 +3287,7 @@ Una misura antidumping si applica soltanto nei casi previsti dall’articolo VI 
 
 3.6 L’effetto delle importazioni oggetto di dumping deve essere accertato in relazione alla produzione nazionale del prodotto simile ove i dati disponibili permettano di individuare separatamente tale produzione sulla base di criteri quali i processi di produzione, i risultati di vendita e il profitto dei produttori. Se non è possibile individuare separatamente tale produzione, gli effetti delle importazioni oggetto di dumping sono da accertare esaminando la produzione del gruppo o la gamma di prodotti più ristretta possibile, comprendente anche il prodotto simile, per la quale possono essere forniti i dati necessari.
 
-3.7 Il rischio di un pregiudizio grave deve essere determinato sulla base di fatti e non su semplici presunzioni, congetture o remote possibilità. Un mutamento di circostanze atto a creare una situazione nella quale il dumping causerebbe un pregiudizio deve essere oggetto di una chiara previsione e deve configurarsi come imminente[^93]. Nel decidere se sussista un pericolo di grave pregiudizio, le autorità debbono verificare, tra gli altri, i seguenti fattori:
+3.7 Il rischio di un pregiudizio grave deve essere determinato sulla base di fatti e non su semplici presunzioni, congetture o remote possibilità. Un mutamento di circostanze atto a creare una situazione nella quale il dumping causerebbe un pregiudizio deve essere oggetto di una chiara previsione e deve configurarsi come imminente[^94]. Nel decidere se sussista un pericolo di grave pregiudizio, le autorità debbono verificare, tra gli altri, i seguenti fattori:
 
 - i) un notevole incremento, sul mercato interno, di prodotti importati a prezzi di dumping, indice del probabile sostanziale incremento delle importazioni;
 - ii) una sufficiente disponibilità di capacità da parte dell’esportatore, ovvero l’imminente e sensibile aumento della medesima, ad indicare il probabile sensibile incremento di prodotti importati a prezzi di dumping nel mercato dell’importatore Membro, tenuto conto della disponibilità di altri mercati di esportazione con capacità residua di assorbimento;
@@ -3306,10 +3302,10 @@ Nessuno dei predetti fattori costituisce, in sé, una base di giudizio determina
 
 4.1 Ai fini del presente Accordo, l’espressione «industria nazionale» intende indicare l’insieme dei produttori nazionali di prodotti simili, o quelli tra essi la cui produzione complessiva rappresenta una quota preponderante della produzione nazionale totale di tali prodotti, fermo restando che:
 
-- i) ove i produttori siano collegati[^94] agli esportatori o agli importatori, oppure siano essi stessi importatori del prodotto presuntamente oggetto di dumping, l’espressione «industria nazionale» può intendersi come indicante il resto dei produttori;
+- i) ove i produttori siano collegati[^95] agli esportatori o agli importatori, oppure siano essi stessi importatori del prodotto presuntamente oggetto di dumping, l’espressione «industria nazionale» può intendersi come indicante il resto dei produttori;
 - ii) in casi eccezionali, il territorio di un Membro può essere suddiviso, per la produzione in questione, in due o più mercati in concorrenza tra loro, e in tal caso i produttori all’interno di ciascuno di tali mercati possono essere considerati un’industria separata se: a) i produttori che operano all’interno di tale mercato vendono la totalità o quasi della loro produzione del prodotto in questione in quello stesso mercato, e b) la domanda di quel mercato non è soddisfatta in misura determinante dai produttori del prodotto in questione con sede in altra parte del territorio. Nei casi suddetti il pregiudizio può ritenersi sussistente anche se gran parte dell’industria nazionale complessiva non ne sia stata interessata, a condizione che vi sia una concentrazione di importazioni a prezzi di dumping in quel singolo mercato e che inoltre tali importazioni causino pregiudizio ai produttori della totalità o quasi della produzione di quel mercato.
 
-4.2 Nei casi in cui per industria nazionale s’intendono i produttori di una determinata zona, e cioè di un mercato secondo la definizione del paragrafo 1, lettera ii), la riscossione[^95] dei dazi antidumping riguarda soltanto i prodotti in questione inviati in tale zona per il consumo finale. Se il diritto costituzionale dell’importatore Membro non consente la riscossione dei dazi antidumping sulla base di tale criterio, l’importatore può riscuotere i dazi antidumping senza limitazione solo nei seguenti casi: a) se è stata data agli esportatori la possibilità di cessare l’esportazione a prezzi di dumping nella zona interessata, ovvero di dare garanzie a norma dell’articolo 8, senza che siano state date tempestivamente adeguate garanzie in tal senso, e b) se l’impossibilità di riscuotere tali dazi riguarda soltanto i prodotti di determinati produttori che riforniscono la zona in questione.
+4.2 Nei casi in cui per industria nazionale s’intendono i produttori di una determinata zona, e cioè di un mercato secondo la definizione del paragrafo 1, lettera ii), la riscossione[^96] dei dazi antidumping riguarda soltanto i prodotti in questione inviati in tale zona per il consumo finale. Se il diritto costituzionale dell’importatore Membro non consente la riscossione dei dazi antidumping sulla base di tale criterio, l’importatore può riscuotere i dazi antidumping senza limitazione solo nei seguenti casi: a) se è stata data agli esportatori la possibilità di cessare l’esportazione a prezzi di dumping nella zona interessata, ovvero di dare garanzie a norma dell’articolo 8, senza che siano state date tempestivamente adeguate garanzie in tal senso, e b) se l’impossibilità di riscuotere tali dazi riguarda soltanto i prodotti di determinati produttori che riforniscono la zona in questione.
 
 4.3 Qualora due o più paesi abbiano raggiunto, ai sensi del paragrafo 8, lettera a) dell’articolo XXIV del GATT 1994 un grado d’integrazione tale da presentare le caratteristiche di un unico mercato unificato, è da considerarsi industria nazionale ai sensi del paragrafo 1 quella dell’intera zona di integrazione.
 
@@ -3328,7 +3324,7 @@ Nessuno dei predetti fattori costituisce, in sé, una base di giudizio determina
 
 5.3 Spetta alle autorità esaminare l’esattezza e l’adeguatezza degli elementi di prova addotti nella domanda per determinare se siano sufficienti a giustificare l’apertura di un’inchiesta.
 
-5.4 Un’inchiesta a norma del paragrafo 1 può essere aperta solo se le autorità hanno accertato, dopo aver esaminato il grado di sostegno o di opposizione alla domanda espresso[^96] dai produttori nazionali del prodotto simile, che la domanda stessa è presentata dall’industria nazionale[^97] o per suo conto. La domanda s’intende presentata «dall’industria nazionale o per suo conto» se riceve il sostegno di quei produttori nazionali il cui prodotto complessivo costituisce oltre il 50 per cento della produzione totale del prodotto simile facente capo a quella parte di industria nazionale che ha espresso sostegno od opposizione alla domanda. Tuttavia, l’inchiesta non può essere aperta qualora i produttori nazionali che hanno espresso un deciso sostegno alla domanda rappresentino meno del 25 per cento della produzione totale del prodotto simile facente capo all’industria nazionale.
+5.4 Un’inchiesta a norma del paragrafo 1 può essere aperta solo se le autorità hanno accertato, dopo aver esaminato il grado di sostegno o di opposizione alla domanda espresso[^97] dai produttori nazionali del prodotto simile, che la domanda stessa è presentata dall’industria nazionale[^98] o per suo conto. La domanda s’intende presentata «dall’industria nazionale o per suo conto» se riceve il sostegno di quei produttori nazionali il cui prodotto complessivo costituisce oltre il 50 per cento della produzione totale del prodotto simile facente capo a quella parte di industria nazionale che ha espresso sostegno od opposizione alla domanda. Tuttavia, l’inchiesta non può essere aperta qualora i produttori nazionali che hanno espresso un deciso sostegno alla domanda rappresentino meno del 25 per cento della produzione totale del prodotto simile facente capo all’industria nazionale.
 
 5.5 Salvo nel caso in cui sia stata presa la decisione di avviare l’inchiesta, le autorità devono astenersi dal pubblicizzare la relativa domanda. Tuttavia, dopo aver ricevuto una domanda adeguatamente documentata e prima di procedere all’apertura dell’inchiesta, le autorità devono darne notifica al governo dell’esportatore Membro interessato.
 
@@ -3346,11 +3342,11 @@ Nessuno dei predetti fattori costituisce, in sé, una base di giudizio determina
 
 6.1 A tutte le parti interessate da un’inchiesta antidumping viene data notifica delle informazioni richieste dalle autorità e ampie possibilità di presentare in forma scritta tutti gli elementi di prova che esse ritengano pertinenti rispetto all’inchiesta in questione.
 
-6.1.1 Gli esportatori o i produttori stranieri che ricevono il questionario relativo ad un’inchiesta antidumping hanno un termine di almeno 30 giorni per la risposta[^98]. L’eventuale richiesta di proroga del termine di 30 giorni riceve la debita attenzione e, se adeguatamente motivata, darà luogo alla concessione della proroga nei limiti del possibile.
+6.1.1 Gli esportatori o i produttori stranieri che ricevono il questionario relativo ad un’inchiesta antidumping hanno un termine di almeno 30 giorni per la risposta[^99]. L’eventuale richiesta di proroga del termine di 30 giorni riceve la debita attenzione e, se adeguatamente motivata, darà luogo alla concessione della proroga nei limiti del possibile.
 
 6.1.2 Ferma restando l’esigenza di tutelare le informazioni riservate, gli elementi di prova presentati in forma scritta da una delle parti interessate sono tempestivamente trasmessi alle altre parti coinvolte nell’inchiesta.
 
-6.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale della domanda scritta ricevuta a norma dell’articolo 5, paragrafo 1 agli esportatori noti[^99] e alle autorità dell’esportatore Membro, mettendolo, su richiesta, a disposizione anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate è tenuta nel debito conto, come previsto dal paragrafo 5.
+6.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale della domanda scritta ricevuta a norma dell’articolo 5, paragrafo 1 agli esportatori noti[^100] e alle autorità dell’esportatore Membro, mettendolo, su richiesta, a disposizione anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate è tenuta nel debito conto, come previsto dal paragrafo 5.
 
 6.2 Per tutta la durata dell’inchiesta antidumping, le parti interessate hanno ampie possibilità di difendere i propri interessi. A tal fine, le autorità daranno, su richiesta, a tutte le parti interessate la possibilità di incontrarsi con le parti avverse, in modo che possano essere presentati i diversi punti di vista e le argomentazioni contrarie. Nel concedere tale possibilità si deve tener conto delle esigenze delle parti e della necessità di tutelare la riservatezza. Non sussiste per le parti alcun obbligo di partecipare a un incontro, né la mancata partecipazione può pregiudicare la posizione di quella parte nella vertenza. Le parti interessate possono inoltre presentare altre informazioni oralmente, giustificandone il motivo.
 
@@ -3358,11 +3354,11 @@ Nessuno dei predetti fattori costituisce, in sé, una base di giudizio determina
 
 6.4 Nei limiti del possibile, le autorità danno tempestivamente a tutte le parti interessate la possibilità di prendere visione di tutte le informazioni che non siano di natura riservata secondo la definizione del paragrafo 5, che siano pertinenti per la preparazione delle loro argomentazioni e utilizzate dalle autorità nell’ambito di un’inchiesta antidumping, consentendo alle parti di predisporre le loro argomentazioni sulla base di tali informazioni.
 
-6.5 Tutti i dati che per loro stessa natura sono riservati (ad es. perché la loro divulgazione garantirebbe un notevole vantaggio competitivo a un concorrente o, al contrario, pregiudicherebbe gravemente il soggetto che ha fornito l’informazione o la persona dalla quale l’ha ottenuta), o che sono stati forniti in via riservata dalle parti interessate dall’inchiesta devono, previa presentazione di fondati motivi, essere trattati come riservati dalle autorità, né devono essere divulgati senza l’espresso consenso della parte che li ha forniti[^100].
+6.5 Tutti i dati che per loro stessa natura sono riservati (ad es. perché la loro divulgazione garantirebbe un notevole vantaggio competitivo a un concorrente o, al contrario, pregiudicherebbe gravemente il soggetto che ha fornito l’informazione o la persona dalla quale l’ha ottenuta), o che sono stati forniti in via riservata dalle parti interessate dall’inchiesta devono, previa presentazione di fondati motivi, essere trattati come riservati dalle autorità, né devono essere divulgati senza l’espresso consenso della parte che li ha forniti[^101].
 
 6.5.1 Le autorità chiedono alle parti che hanno fornito informazioni di natura riservata di farne un compendio non riservato, sufficientemente dettagliato da consentire un’adeguata comprensione del merito delle informazioni fornite in via riservata. In casi eccezionali, le parti possono specificare che le informazioni in questione non si prestano ad essere riassunte, fornendo al tempo stesso i motivi che giustificano tale impossibilità.
 
-6.5.2 Nei casi in cui le autorità ritengano che la richiesta di riservatezza non sia giustificata e la parte che ha fornito le informazioni non sia disposta a renderle pubbliche o ad autorizzarne la divulgazione in forma generalizzata o sintetica, esse possono non tener conto di tali informazioni, salvo dimostrazione convincente, da parte di fonti attendibili, dell’esattezza delle stesse[^101].
+6.5.2 Nei casi in cui le autorità ritengano che la richiesta di riservatezza non sia giustificata e la parte che ha fornito le informazioni non sia disposta a renderle pubbliche o ad autorizzarne la divulgazione in forma generalizzata o sintetica, esse possono non tener conto di tali informazioni, salvo dimostrazione convincente, da parte di fonti attendibili, dell’esattezza delle stesse[^102].
 
 6.6 Salvo nei casi di cui al paragrafo 8, le autorità devono accertarsi, nel corso di un’inchiesta, dell’esattezza delle informazioni fornite dalle parti interessate e sulle quali basano le proprie conclusioni.
 
@@ -3410,7 +3406,7 @@ Il succitato elenco non impedisce ai Membri di includere in tale elenco come par
 
 ###### Art. 8 Impegni relativi ai prezzi
 
-8.1 La procedura può[^102] essere sospesa o chiusa senza l’applicazione di misure provvisorie o di dazi antidumping se l’esportatore assume volontariamente un soddisfacente impegno a rivedere i suoi prezzi o a cessare le esportazioni a prezzi di dumping nella zona in questione, in modo tale che le autorità giungano alla conclusione che non sussiste più l’effetto pregiudizievole del dumping. Gli aumenti di prezzo conseguenti all’assunzione di tale impegno non devono essere più elevati di quanto sia necessario per eliminare il margine di dumping. Ove tali aumenti siano sufficienti ad eliminare il pregiudizio a carico dell’industria nazionale, è auspicabile che essi siano inferiori al margine di dumping.
+8.1 La procedura può[^103] essere sospesa o chiusa senza l’applicazione di misure provvisorie o di dazi antidumping se l’esportatore assume volontariamente un soddisfacente impegno a rivedere i suoi prezzi o a cessare le esportazioni a prezzi di dumping nella zona in questione, in modo tale che le autorità giungano alla conclusione che non sussiste più l’effetto pregiudizievole del dumping. Gli aumenti di prezzo conseguenti all’assunzione di tale impegno non devono essere più elevati di quanto sia necessario per eliminare il margine di dumping. Ove tali aumenti siano sufficienti ad eliminare il pregiudizio a carico dell’industria nazionale, è auspicabile che essi siano inferiori al margine di dumping.
 
 8.2 Non sono richiesti agli esportatori impegni in materia di prezzi, né sono accettati quelli da loro offerti se non nel caso in cui le autorità dell’importatore Membro abbiano accertato in via preliminare l’esistenza del dumping e del pregiudizio conseguente.
 
@@ -3430,7 +3426,7 @@ Il succitato elenco non impedisce ai Membri di includere in tale elenco come par
 
 9.3 L’importo del dazio antidumping non può superare il margine di dumping fissato a norma dell’articolo 2.
 
-9.3.1 Nei casi in cui il dazio antidumping è applicato retroattivamente, la determinazione dell’obbligo tassativo di pagamento deve avvenire al più presto, di norma entro 12 mesi e comunque non oltre i 18 mesi dalla data dell’accertamento definitivo dell’importo del dazio antidumping da applicare[^103]. Eventuali rimborsi devono essere effettuati con tempestività, di norma non oltre 90 giorni dalla determinazione dell’obbligo tassativo di pagamento effettuata a norma del presente comma. Ove il rimborso non avvenga entro 90 giorni, le autorità devono comunque fornire, su richiesta, una spiegazione.
+9.3.1 Nei casi in cui il dazio antidumping è applicato retroattivamente, la determinazione dell’obbligo tassativo di pagamento deve avvenire al più presto, di norma entro 12 mesi e comunque non oltre i 18 mesi dalla data dell’accertamento definitivo dell’importo del dazio antidumping da applicare[^104]. Eventuali rimborsi devono essere effettuati con tempestività, di norma non oltre 90 giorni dalla determinazione dell’obbligo tassativo di pagamento effettuata a norma del presente comma. Ove il rimborso non avvenga entro 90 giorni, le autorità devono comunque fornire, su richiesta, una spiegazione.
 
 9.3.2 Nei casi in cui il dazio antidumping è applicato in forma non retroattiva, si deve prevedere il tempestivo rimborso, su richiesta, dell’eventuale maggior importo pagato rispetto al margine di dumping. Il rimborso di tale maggior importo corrisposto deve di norma avvenire entro 12 mesi e comunque non oltre i 18 mesi dalla data della richiesta di rimborso, debitamente documentata, presentata da un importatore del prodotto soggetto al dazio antidumping. Il rimborso autorizzato deve di norma avvenire entro 90 giorni dalla suddetta decisione.
 
@@ -3468,9 +3464,9 @@ Il succitato elenco non impedisce ai Membri di includere in tale elenco come par
 
 11.1 Un dazio antidumping resta in vigore per il tempo e nella misura necessari a neutralizzare il dumping che è causa del pregiudizio.
 
-11.2 Qualora vi siano motivi per farlo, le autorità riesaminano la necessità di tenere in essere il dazio agendo di propria iniziativa ovvero, trascorso un congruo periodo di tempo dall’imposizione del dazio antidumping definitivo, su richiesta di una parte interessata che motivi la necessità di tale riesame con dati precisi[^104]. Le parti interessate hanno il diritto di richiedere alle autorità di esaminare se sia necessario mantenere il dazio per neutralizzare il dumping, se sussista la probabilità che il pregiudizio continui o si ripeta una volta revocato il dazio, o entrambe le ipotesi. Qualora, a seguito del riesame a norma del presente paragrafo, le autorità accertino che il dazio antidumping non è più giustificato, esso viene soppresso immediatamente.
+11.2 Qualora vi siano motivi per farlo, le autorità riesaminano la necessità di tenere in essere il dazio agendo di propria iniziativa ovvero, trascorso un congruo periodo di tempo dall’imposizione del dazio antidumping definitivo, su richiesta di una parte interessata che motivi la necessità di tale riesame con dati precisi[^105]. Le parti interessate hanno il diritto di richiedere alle autorità di esaminare se sia necessario mantenere il dazio per neutralizzare il dumping, se sussista la probabilità che il pregiudizio continui o si ripeta una volta revocato il dazio, o entrambe le ipotesi. Qualora, a seguito del riesame a norma del presente paragrafo, le autorità accertino che il dazio antidumping non è più giustificato, esso viene soppresso immediatamente.
 
-11.3 In deroga alle disposizioni dei paragrafi 1 e 2, gli eventuali dazi antidumping devono essere revocati entro e non oltre cinque anni dalla loro imposizione (o dalla data del più recente riesame a norma del paragrafo 2, ove il riesame abbia riguardato sia il dumping che il pregiudizio, oppure a norma del presente paragrafo) salvo accertamento da parte delle autorità, nel corso di un riesame avviato prima di tale data, di propria iniziativa o su richiesta debitamente motivata presentata, con un congruo anticipo rispetto a tale data, dall’industria nazionale o per conto della stessa, che l’eliminazione del dazio possa portare alla prosecuzione o alla reiterazione del dumping e del pregiudizio[^105]. Il dazio può rimanere in vigore in attesa dell’esito del riesame.
+11.3 In deroga alle disposizioni dei paragrafi 1 e 2, gli eventuali dazi antidumping devono essere revocati entro e non oltre cinque anni dalla loro imposizione (o dalla data del più recente riesame a norma del paragrafo 2, ove il riesame abbia riguardato sia il dumping che il pregiudizio, oppure a norma del presente paragrafo) salvo accertamento da parte delle autorità, nel corso di un riesame avviato prima di tale data, di propria iniziativa o su richiesta debitamente motivata presentata, con un congruo anticipo rispetto a tale data, dall’industria nazionale o per conto della stessa, che l’eliminazione del dazio possa portare alla prosecuzione o alla reiterazione del dumping e del pregiudizio[^106]. Il dazio può rimanere in vigore in attesa dell’esito del riesame.
 
 11.4 All’eventuale riesame effettuato ai sensi del presente articolo si applicano le disposizioni dell’articolo 6 relative agli elementi di prova e alla procedura. Il riesame deve avvenire in tempi rapidi e concludersi di norma entro 12 mesi dalla data di inizio.
 
@@ -3480,7 +3476,7 @@ Il succitato elenco non impedisce ai Membri di includere in tale elenco come par
 
 12.1 Le autorità, ove siano convinte che gli elementi di prova addotti siano sufficienti a giustificare l’apertura di un’inchiesta antidumping a norma dell’articolo 5, ne danno notifica pubblica, oltre ad informarne il Membro o i Membri i cui prodotti sono oggetto dell’inchiesta, nonché le altre parti che, secondo quanto risulta alle autorità inquirenti, sono interessate all’inchiesta.
 
-12.1.1 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque rendere note con rapporto separato[^106], informazioni adeguate su quanto segue:
+12.1.1 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque rendere note con rapporto separato[^107], informazioni adeguate su quanto segue:
 
 - i) nome del paese o paesi esportatori e del prodotto interessato;
 - ii) data di apertura dell’inchiesta;
@@ -3798,7 +3794,7 @@ Nulla di quanto contenuto nel presente Accordo sarà interpretato come inteso a 
 
 ###### Art. 19 Consultazioni e risoluzione delle controversie
 
-<sup>1.</sup> Salvo quanto diversamente disposto nel presente articolo, alle consultazioni e alla composizione delle controversie a norma del presente Accordo si applica l’Intesa sulla risoluzione delle controversie.[^107]
+<sup>1.</sup> Salvo quanto diversamente disposto nel presente articolo, alle consultazioni e alla composizione delle controversie a norma del presente Accordo si applica l’Intesa sulla risoluzione delle controversie.[^108]
 
 <sup>2.</sup> Nel caso in cui un Membro ritenga che un vantaggio ad esso derivante, direttamente o indirettamente, dal presente Accordo, risulti annullato o compromesso, ovvero che la realizzazione di uno degli obiettivi di detto Accordo risulti compromessa in conseguenza di azioni di un altro o di altri Membri, la parte in questione ha facoltà di richiedere che siano avviate consultazioni con l’altro o gli altri Membri, allo scopo di giungere ad una soluzione di reciproca soddisfazione. Ciascun Membro esamina con comprensione ogni richiesta di consultazioni formulata da un altro Membro.
 
@@ -3812,7 +3808,7 @@ Nulla di quanto contenuto nel presente Accordo sarà interpretato come inteso a 
 
 ###### Art. 20
 
-<sup>1.</sup> I paesi in via di sviluppo Membri che non sono parti contraenti dell’Accordo sull’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul commercio stipulato il 12 aprile 1979[^108], possono differire l’applicazione delle disposizioni del presente Accordo per un periodo non superiore a cinque anni a decorrere dalla data di entrata in vigore dell’Accordo OMC nei loro confronti. I paesi in via di sviluppo Membri che opteranno per l’applicazione differita del presente accordo dovranno effettuare una notifica in tal senso al Direttore generale dell’OMC.
+<sup>1.</sup> I paesi in via di sviluppo Membri che non sono parti contraenti dell’Accordo sull’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul commercio stipulato il 12 aprile 1979[^109], possono differire l’applicazione delle disposizioni del presente Accordo per un periodo non superiore a cinque anni a decorrere dalla data di entrata in vigore dell’Accordo OMC nei loro confronti. I paesi in via di sviluppo Membri che opteranno per l’applicazione differita del presente accordo dovranno effettuare una notifica in tal senso al Direttore generale dell’OMC.
 
 <sup>2.</sup> Oltre a quanto disposto dal paragrafo 1, i paesi in via di sviluppo Membri che non sono parti contraenti dell’Accordo sull’applicazione dell’articolo VII dell’Accordo generale sulle tariffe doganali e sul commercio stipulato il 12 aprile 1979, possono differire l’applicazione dell’articolo 1, paragrafo 2, lettera b), punto iii) e dell’articolo 6, per un periodo non superiore a tre anni, successivamente all’applicazione di tutte le altre disposizioni contenute nell’Accordo. I paesi in via di sviluppo Membri che opteranno per l’applicazione differita delle disposizioni di cui al presente paragrafo, dovranno effettuare una notifica in tal senso al direttore generale dell’OMC.
 
@@ -3948,7 +3944,7 @@ Poiché questi elementi possono variare da un caso all’altro, sarebbe impossib
 
 # Nota relativa all’articolo 5
 
-1. Con l’espressione «prezzo unitario corrispondente alle vendite... nel quantitativo complessivo maggiore» s’intende il prezzo al quale viene venduto il maggior numero di unità in occasione di vendite a soggetti non collegati alle persone da cui acquistano le merci in questione, al primo livello commerciale successivo all’importazione al quale si effettuano tali vendite.
+1. Con l’espressione «prezzo unitario corrispondente alle vendite … nel quantitativo complessivo maggiore» s’intende il prezzo al quale viene venduto il maggior numero di unità in occasione di vendite a soggetti non collegati alle persone da cui acquistano le merci in questione, al primo livello commerciale successivo all’importazione al quale si effettuano tali vendite.
 
 2. Per fare un esempio, alcune merci sono vendute sulla base di un listino prezzi che prevede prezzi unitari favorevoli per acquisti in quantità piuttosto elevate.
 
@@ -4177,13 +4173,13 @@ Allegato III
 
 3. I paesi in via di sviluppo, per i quali l’inversione dell’ordine di applicazione su richiesta dell’importatore, di cui all’articolo 4 dell’Accordo potrebbe creare reali difficoltà, hanno facoltà di formulare una riserva nei confronti dell’articolo 4, nei seguenti termini:
 
-«Il governo di ..... si riserva il diritto di decidere che la disposizione dell’articolo 4 dell’Accordo in materia si applichi soltanto quando le autorità doganali acconsentano alla richiesta di invertire l’ordine degli articoli 5 e 6».
+«Il governo di … si riserva il diritto di decidere che la disposizione dell’articolo 4 dell’Accordo in materia si applichi soltanto quando le autorità doganali acconsentano alla richiesta di invertire l’ordine degli articoli 5 e 6».
 
 Ove i paesi in via di sviluppo formulino tale riserva, i Membri vi consentiranno a norma dell’articolo 21 dell’Accordo.
 
 4. I paesi in via di sviluppo potrebbero chiedere di formulare una riserva in relazione all’articolo 5, paragrafo 2 dell’Accordo nei seguenti termini:
 
-«Il governo di ..... si riserva il diritto di decidere che l’articolo 5, paragrafo 2 dell’Accordo sia applicato, che l’importatore lo richieda o meno, in conformità con le disposizioni della nota corrispondente.»
+«Il governo di … si riserva il diritto di decidere che l’articolo 5, paragrafo 2 dell’Accordo sia applicato, che l’importatore lo richieda o meno, in conformità con le disposizioni della nota corrispondente.»
 
 Se i paesi in via di sviluppo formulano tale riserva, i Membri vi consentiranno a norma dell’articolo 21 dell’Accordo.
 
@@ -4227,7 +4223,7 @@ hanno concordato quanto segue:
 
 <sup>3.</sup> Per attività di ispezione pre-imbarco si intendono tutte le attività relative alla verifica di qualità, quantità e prezzo, ivi compresi tasso di cambio e condizioni finanziarie, e/o la classificazione delle merci da esportare nel territorio del Membro utilizzatore.
 
-<sup>4.</sup> Per «ente per le ispezioni pre-imbarco» si intende qualsiasi ente al quale un Membro appalta o comunque affida l’incarico di effettuare ispezioni pre-imbarco[^109].
+<sup>4.</sup> Per «ente per le ispezioni pre-imbarco» si intende qualsiasi ente al quale un Membro appalta o comunque affida l’incarico di effettuare ispezioni pre-imbarco[^110].
 
 ###### Art. 2 Obblighi dei Membri utilizzatori
 
@@ -4245,7 +4241,7 @@ hanno concordato quanto segue:
 
 ### Norme
 
-<sup>4.</sup> I Membri utilizzatori devono altresì garantire che le ispezioni sulla quantità e la qualità siano effettuate in conformità delle norme definite da venditore e compratore nel contratto di acquisto e che, in assenza di tali norme, si applichino le norme internazionali pertinenti[^110].
+<sup>4.</sup> I Membri utilizzatori devono altresì garantire che le ispezioni sulla quantità e la qualità siano effettuate in conformità delle norme definite da venditore e compratore nel contratto di acquisto e che, in assenza di tali norme, si applichino le norme internazionali pertinenti[^111].
 
 ### Trasparenza
 
@@ -4289,7 +4285,7 @@ I Membri utilizzatori assicurano che gli enti per le ispezioni pre-imbarco, tene
 
 ### Ritardi
 
-<sup>15.</sup> I Membri utilizzatori garantiscono che gli enti per le ispezioni pre-imbarco evitino inutili ritardi nell’ispezione delle spedizioni. I Membri utilizzatori assicurano inoltre che una volta concordata con l’esportatore la data dell’ispezione, l’ente per l’ispezione provveda ad effettuare l’ispezione in tale data, salvo che la stessa venga modificata di comune accordo da esportatore ed ente per le ispezioni pre-imbarco, o che a quest’ultimo venga impedito di procedere dall’esportatore o per cause di forza maggiore[^111].
+<sup>15.</sup> I Membri utilizzatori garantiscono che gli enti per le ispezioni pre-imbarco evitino inutili ritardi nell’ispezione delle spedizioni. I Membri utilizzatori assicurano inoltre che una volta concordata con l’esportatore la data dell’ispezione, l’ente per l’ispezione provveda ad effettuare l’ispezione in tale data, salvo che la stessa venga modificata di comune accordo da esportatore ed ente per le ispezioni pre-imbarco, o che a quest’ultimo venga impedito di procedere dall’esportatore o per cause di forza maggiore[^112].
 
 <sup>16.</sup> I Membri utilizzatori assicurano che, successivamente al ricevimento dei documenti finali e al completamento dell’ispezione, gli enti per le ispezioni pre-imbarco provvedano, entro cinque giorni lavorativi, ad emettere una relazione fattuale che consenta il nullaosta all’imbarco, o una nota esplicativa scritta che specifichi in dettaglio i motivi della mancata emissione. I Membri utilizzatori garantiscono altresì che, in quest’ultimo caso, gli enti per le ispezioni pre-imbarco diano agli esportatori l’opportunità di presentare in forma scritta i propri punti di vista nonché, su richiesta degli esportatori, provvedano ad effettuare una nuova ispezione alla data più vicina gradita ad entrambe le parti.
 
@@ -4303,7 +4299,7 @@ I Membri utilizzatori assicurano che gli enti per le ispezioni pre-imbarco, tene
 
 <sup>20.</sup>
 
-I Membri utilizzatori garantiscono che, al fine di impedire casi di fatturazioni al di sotto o al di sopra del prezzo effettivo e frodi, gli enti per le ispezioni pre-imbarco provvedano ad effettuare verifiche dei prezzi[^112] in base alle seguenti indicazioni:
+I Membri utilizzatori garantiscono che, al fine di impedire casi di fatturazioni al di sotto o al di sopra del prezzo effettivo e frodi, gli enti per le ispezioni pre-imbarco provvedano ad effettuare verifiche dei prezzi[^113] in base alle seguenti indicazioni:
 
 - a) gli enti per le ispezioni pre-imbarco potranno respingere un prezzo concordato in un contratto stipulato tra un esportatore e un importatore soltanto qualora siano in grado di dimostrare che il prezzo può essere ritenuto insoddisfacente sulla base di un processo di verifica conforme ai criteri esposti ai commi da b) a e);
 - b)
@@ -4347,7 +4343,7 @@ I Membri utilizzatori garantiscono che gli enti per le ispezioni pre-imbarco pro
 
 ### Assistenza tecnica
 
-<sup>3.</sup> I Membri esportatori propongono di fornire ai Membri utilizzatori, su richiesta, la necessaria assistenza tecnica ai fini della realizzazione degli obiettivi del presente Accordo, a condizioni reciprocamente concordate[^113].
+<sup>3.</sup> I Membri esportatori propongono di fornire ai Membri utilizzatori, su richiesta, la necessaria assistenza tecnica ai fini della realizzazione degli obiettivi del presente Accordo, a condizioni reciprocamente concordate[^114].
 
 ###### Art. 4 Procedure per l’esame indipendente
 
@@ -4377,11 +4373,11 @@ Al termine del secondo anno dalla data di entrata in vigore dell’Accordo OMC, 
 
 ###### Art. 7 Consultazioni
 
-I Membri si consultano reciprocamente, su richiesta, in merito a questioni concernenti il funzionamento dell’Accordo. In tali casi, si applicano al presente Accordo le disposizioni dell’articolo XXII del GATT 1994, così come formulate ed applicate nel quadro dell’Intesa sulla risoluzione delle controversie.[^114]
+I Membri si consultano reciprocamente, su richiesta, in merito a questioni concernenti il funzionamento dell’Accordo. In tali casi, si applicano al presente Accordo le disposizioni dell’articolo XXII del GATT 1994, così come formulate ed applicate nel quadro dell’Intesa sulla risoluzione delle controversie.[^115]
 
 ###### Art. 8 Risoluzione delle controversie
 
-Eventuali controversie che insorgano tra i Membri relativamente al funzionamento del presente Accordo sono soggette alle disposizioni dell’articolo XXIII del GATT 1994, così come formulate ed applicate nel quadro dell’Intesa sulla risoluzione delle controversie[^115].
+Eventuali controversie che insorgano tra i Membri relativamente al funzionamento del presente Accordo sono soggette alle disposizioni dell’articolo XXIII del GATT 1994, così come formulate ed applicate nel quadro dell’Intesa sulla risoluzione delle controversie[^116].
 
 ###### Art. 9 Disposizioni finali
 
@@ -4421,7 +4417,7 @@ hanno concordato quanto segue:
 
 <sup>1.</sup> Ai fini delle parti dalla I alla IV del presente Accordo, con l’espressione «regole in materia di origine» si intendono le leggi, i regolamenti e le norme amministrative di ambito generale applicate dai Membri per determinare il paese di origine delle merci, purché tali regole in materia di origine non siano connesse a disposizioni contrattuali o regimi commerciali autonomi che comportano la concessione di tariffe preferenziali al di là dell’applicazione dell’articolo 1, paragrafo 1 del GATT 1994.
 
-<sup>2.</sup> Le regole in materia di origine di cui al paragrafo 1 comprendono tutte le norme relative a tale materia utilizzate in strumenti non preferenziali di politica commerciale, ad esempio nell’applicazione di quanto segue: trattamento della nazione più favorita, ai sensi degli articoli I, II, III, XI e XIII del GATT 1994; dazi antidumping e dazi compensativi ai sensi dell’articolo VI del GATT 1994; misure di salvaguardia, ai sensi dell’articolo XIX del GATT 1994; obblighi in materia di marchi d’origine, ai sensi dell’articolo IX del GATT 1994; restrizioni quantitative o contingenti tariffari discriminatori. Esse comprendono inoltre le regole in materia di origine utilizzate per gli appalti pubblici e le statistiche commerciali.[^116]
+<sup>2.</sup> Le regole in materia di origine di cui al paragrafo 1 comprendono tutte le norme relative a tale materia utilizzate in strumenti non preferenziali di politica commerciale, ad esempio nell’applicazione di quanto segue: trattamento della nazione più favorita, ai sensi degli articoli I, II, III, XI e XIII del GATT 1994; dazi antidumping e dazi compensativi ai sensi dell’articolo VI del GATT 1994; misure di salvaguardia, ai sensi dell’articolo XIX del GATT 1994; obblighi in materia di marchi d’origine, ai sensi dell’articolo IX del GATT 1994; restrizioni quantitative o contingenti tariffari discriminatori. Esse comprendono inoltre le regole in materia di origine utilizzate per gli appalti pubblici e le statistiche commerciali.[^117]
 
 ## Parte II Disciplina di applicazione delle regole in materia d’origine
 
@@ -4436,11 +4432,11 @@ Fino al completamento del programma di lavoro per l’armonizzazione delle regol
   - iii) nei casi in cui si applica il criterio dei processi di fabbricazione o lavorazione, è necessario indicare con precisione il processo che conferisce l’origine alle merci in questione;
 - b) in deroga alla misura o allo strumento di politica commerciale al quale sono collegate, le loro regole in materia di origine non sono utilizzate come strumenti per perseguire direttamente o indirettamente determinati obiettivi di natura commerciale;
 - c) le regole in materia di origine non danno origine di per sé stesse ad effetti di restrizione, di distorsione o di grave disturbo degli scambi internazionali e non impongono requisiti eccessivamente severi, né richiedono l’osservanza di determinate condizioni non connesse alla produzione o alla lavorazione, a titolo di requisito essenziale per la determinazione del paese d’origine. Tuttavia, i costi non direttamente connessi alla fabbricazione o lavorazione possono essere inclusi ai fini dell’applicazione del criterio della percentuale ad valorem compatibilmente con quanto definito al comma a);
-- d) le regole in materia di origine applicate alle importazioni e alle esportazioni non sono più severe delle regole applicate al fine di stabilire se una merce si possa ritenere nazionale e non sono discriminatorie nei confronti di altri Membri, a prescindere dai rapporti di affiliazione dei produttori delle merci in questione;[^117]
+- d) le regole in materia di origine applicate alle importazioni e alle esportazioni non sono più severe delle regole applicate al fine di stabilire se una merce si possa ritenere nazionale e non sono discriminatorie nei confronti di altri Membri, a prescindere dai rapporti di affiliazione dei produttori delle merci in questione;[^118]
 - e) le loro regole in materia di origine sono gestite in maniera coerente, uniforme, imparziale e ragionevole;
 - f) le loro regole in materia di origine si basano su norme positive. Le regole che stabiliscono che cosa non conferisce l’origine (norma negativa) sono ammesse a scopo di chiarimento di una norma positiva o, in singoli casi, ove non sia necessaria una determinazione positiva dell’origine;
 - g) le loro disposizioni legislative e regolamentari, decisioni giudiziarie e amministrative di applicazione generale concernenti le regole in materia di origine sono pubblicate come se fossero soggette all’articolo X, paragrafo 1 del GATT 1994 e in conformità di quanto disposto dallo stesso;
-- h) su richiesta di un esportatore, di un importatore o di qualsivoglia persona con un fondato motivo, gli accertamenti dell’origine accordati a una merce sono emessi al più presto e comunque non oltre 150 giorni[^118] dalla richiesta in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste di accertamento saranno accettate prima che venga avviato il commercio delle merci in questione e successivamente potranno essere accettate in qualsiasi momento. Gli accertamenti restano validi per tre anni, purché i fatti e le condizioni, ivi comprese le regole in materia di origine, in base ai quali sono stati effettuati non subiscano variazioni di rilievo. Purché le parti interessate vengano informate in anticipo, tali accertamenti non s’intendono più validi qualora venga presa una decisione contraria all’accertamento in occasione di una revisione come indicato al comma j). Tali accertamenti saranno resi disponibili al pubblico, con riserva di quanto disposto dal comma k);
+- h) su richiesta di un esportatore, di un importatore o di qualsivoglia persona con un fondato motivo, gli accertamenti dell’origine accordati a una merce sono emessi al più presto e comunque non oltre 150 giorni[^119] dalla richiesta in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste di accertamento saranno accettate prima che venga avviato il commercio delle merci in questione e successivamente potranno essere accettate in qualsiasi momento. Gli accertamenti restano validi per tre anni, purché i fatti e le condizioni, ivi comprese le regole in materia di origine, in base ai quali sono stati effettuati non subiscano variazioni di rilievo. Purché le parti interessate vengano informate in anticipo, tali accertamenti non s’intendono più validi qualora venga presa una decisione contraria all’accertamento in occasione di una revisione come indicato al comma j). Tali accertamenti saranno resi disponibili al pubblico, con riserva di quanto disposto dal comma k);
 - i) in caso di modifiche alle regole in materia di origine, ovvero di introduzione di nuove regole, tali modifiche non sono applicate con effetto retroattivo, come definito nelle leggi o regolamenti dei Membri, che restano impregiudicati;
 - j) qualsiasi azione di tipo amministrativo intrapresa in relazione alla determinazione dell’origine è prontamente assoggettabile a una revisione da parte di tribunali, o nell’ambito di procedimenti giudiziari, arbitrali o amministrativi indipendenti dall’autorità che ha effettuato la determinazione, che potrà dare luogo alla modifica o all’annullamento della determinazione;
 - k) tutte le informazioni di natura confidenziale o che siano fornite a titolo confidenziale ai fini dell’applicazione delle regole in materia di origine sono trattate come strettamente riservate dalle autorità interessate, che si asterranno dal divulgarle senza l’espressa autorizzazione della persona o del governo che le ha fornite, salvo nella misura in cui si renda necessario divulgarle nell’ambito di un procedimento giudiziario.
@@ -4459,7 +4455,7 @@ In considerazione dell’obiettivo di tutti Membri di ottenere, come risultato d
 - h) qualsiasi azione di tipo amministrativo intrapresa in relazione alla determinazione dell’origine sia prontamente assoggettabile a una revisione da parte di tribunali, o nell’ambito di procedimenti giudiziari, arbitrali o amministrativi indipendenti dall’autorità che ha effettuato la determinazione, che potrà dare luogo alla modifica o all’annullamento della determinazione;
 - i) tutte le informazioni di natura confidenziale o che siano fornite a titolo confidenziale ai fini dell’applicazione delle regole in materia di origine siano trattate come strettamente riservate dalle autorità interessate, che si asterranno dal divulgarle senza l’espressa autorizzazione della persona o del governo che le ha fornite, salvo nella misura in cui si renda necessario divulgarle nell’ambito di un procedimento giudiziario.
 
-## Parte III <br>Procedure in materia di notifiche, esami, consultazioni e composizione delle controversie
+## Parte III Procedure in materia di notifiche, esami, consultazioni e composizione delle controversie
 
 ###### Art. 4 Istituzioni
 
@@ -4483,13 +4479,13 @@ In considerazione dell’obiettivo di tutti Membri di ottenere, come risultato d
 
 ###### Art. 7 Consultazioni
 
-Al presente Accordo si applicano le disposizioni dell’articolo XXII del GATT 1994, quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie[^119].
+Al presente Accordo si applicano le disposizioni dell’articolo XXII del GATT 1994, quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie[^120].
 
 ###### Art. 8 Risoluzione delle controversie
 
-Al presente Accordo si applicano le disposizioni dell’articolo XXIII del GATT 1994, quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie[^120].
+Al presente Accordo si applicano le disposizioni dell’articolo XXIII del GATT 1994, quali elaborate ed applicate dall’Intesa sulla risoluzione delle controversie[^121].
 
-## Parte IV <br>Armonizzazione delle regola in materia di origine
+## Parte IV Armonizzazione delle regola in materia di origine
 
 ###### Art. 9 Obiettivi e principi
 
@@ -4520,7 +4516,7 @@ Nell’intento di armonizzare le regole in materia di origine e, tra l’altro, 
     - – il Comitato tecnico suddividerà il lavoro in base al prodotto, tenendo conto dei capitoli o sezioni della nomenclatura SA, in modo tale da presentare al Comitato i risultati del lavoro almeno su base trimestrale. Il Comitato tecnico completerà il lavoro entro un anno e tre mesi dal ricevimento della richiesta del Comitato.
   - iii) *Trasformazione sostanziale – Criteri aggiuntivi*
     - Al termine del lavoro di cui al comma ii) per ciascun settore di prodotti o per le singole categorie di prodotto dove l’uso esclusivo della nomenclatura SA non consente di esprimere la trasformazione sostanziale, il Comitato tecnico:
-    - – prenderà in considerazione e studierà, sulla base del criterio della trasformazione sostanziale, l’uso a titolo aggiuntivo o esclusivo di altri requisiti, ivi comprese le percentuali ad valorem[^121] e/o processi di fabbricazione o lavorazione[^122], nella formulazione delle regole in materia di origine per particolari prodotti o per un settore di prodotti;
+    - – prenderà in considerazione e studierà, sulla base del criterio della trasformazione sostanziale, l’uso a titolo aggiuntivo o esclusivo di altri requisiti, ivi comprese le percentuali ad valorem[^122] e/o processi di fabbricazione o lavorazione[^123], nella formulazione delle regole in materia di origine per particolari prodotti o per un settore di prodotti;
     - – fornirà spiegazioni in merito alle sue proposte;
     - – suddividerà il lavoro in base al prodotto, tenendo conto dei capitoli o sezioni della nomenclatura SA, in modo da presentare al Comitato i risultati del lavoro almeno su base trimestrale. Il Comitato tecnico completerà il lavoro entro due anni e tre mesi dal ricevimento della richiesta dal Comitato.
 
@@ -4535,7 +4531,7 @@ Sulla base dei principi elencati al paragrafo 1:
 
 #### Risultati del lavoro di armonizzazione e interventi successivi
 
-<sup>4.</sup> La Conferenza dei Ministri definirà i risultati del lavoro di armonizzazione in un allegato che formerà parte integrante del presente Accordo[^123], e stabilirà i tempi per l’entrata in vigore di tale allegato.
+<sup>4.</sup> La Conferenza dei Ministri definirà i risultati del lavoro di armonizzazione in un allegato che formerà parte integrante del presente Accordo[^124], e stabilirà i tempi per l’entrata in vigore di tale allegato.
 
 Allegato I
 
@@ -4589,7 +4585,7 @@ Dichiarazione congiunta concernente le regole preferenziali in materia di origin
   - iii) nei casi in cui è previsto il criterio dei processi di fabbricazione o lavorazione, è necessario indicare con precisione il processo che conferisce l’origine preferenziale alle merci in questione;
 - b) le loro regole preferenziali in materia di origine si basino su criteri positivi. Le regole preferenziali che stabiliscono che cosa non conferisce l’origine preferenziale (criterio negativo) sono ammesse a scopo di chiarimento di un criterio positivo o in singoli casi dove non sia necessaria la determinazione positiva dell’origine preferenziale;
 - c) le loro disposizioni legislative e regolamentari, decisioni giudiziali e amministrative di ambito generale concernenti le regole preferenziali in materia di origine siano pubblicate come se fossero soggette al paragrafo 1 dell’articolo X del GATT 1994 e in conformità di quanto disposto dallo stesso;
-- d) su richiesta di un esportatore, di un importatore o di qualsivoglia persona con un fondato motivo, gli accertamenti dell’origine preferenziale accordati a una merce siano emessi quanto prima possibile e comunque non oltre 150 giorni[^124] dalla richiesta in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste di accertamento saranno accettate prima che venga avviato il commercio delle merci in questione e successivamente potranno essere accettate in qualsiasi momento. Gli accertamenti restano validi per tre anni, purché i fatti e le condizioni, ivi comprese le regole preferenziali in materia di origine, in base ai quali sono stati effettuati non subiscano variazioni di rilievo. Purché le parti interessate vengano informate in anticipo, tali accertamenti non s’intendono più validi qualora venga presa una decisione contraria all’accertamento in occasione di una revisione come indicato al comma f). Gli accertamenti saranno resi disponibili al pubblico, con riserva di quanto disposto dal comma g);
+- d) su richiesta di un esportatore, di un importatore o di qualsivoglia persona con un fondato motivo, gli accertamenti dell’origine preferenziale accordati a una merce siano emessi quanto prima possibile e comunque non oltre 150 giorni[^125] dalla richiesta in tal senso purché siano stati forniti tutti gli elementi necessari. Le richieste di accertamento saranno accettate prima che venga avviato il commercio delle merci in questione e successivamente potranno essere accettate in qualsiasi momento. Gli accertamenti restano validi per tre anni, purché i fatti e le condizioni, ivi comprese le regole preferenziali in materia di origine, in base ai quali sono stati effettuati non subiscano variazioni di rilievo. Purché le parti interessate vengano informate in anticipo, tali accertamenti non s’intendono più validi qualora venga presa una decisione contraria all’accertamento in occasione di una revisione come indicato al comma f). Gli accertamenti saranno resi disponibili al pubblico, con riserva di quanto disposto dal comma g);
 - e) in caso di modifiche alle regole preferenziali in materia di origine, ovvero di introduzione di nuove regole, tali modifiche non siano applicate con effetto retroattivo, come definito nelle rispettive leggi o regolamenti, che restano impregiudicati;
 - f) qualsiasi azione di tipo amministrativo da essi intrapresa in relazione alla determinazione di un’origine preferenziale sia prontamente assoggettabile a una revisione da parte di tribunali, o nell’ambito di procedimenti, giudiziari, arbitrali o amministrativi, indipendenti dall’autorità che ha effettuato la determinazione, revisione che potrà dare luogo alla modifica o all’annullamento della determinazione;
 - g) tutte le informazioni di natura confidenziale o che siano fornite a titolo confidenziale ai fini dell’applicazione delle regole preferenziali in materia di origine siano trattate come strettamente riservate dalle autorità interessate, che si asterranno dal divulgarle senza l’espressa autorizzazione della persona o del governo che le ha fornite, salvo nella misura in cui si renda necessario divulgarle nell’ambito di un procedimento giudiziario.
@@ -4630,13 +4626,13 @@ hanno concordato quanto segue:
 
 ###### Art. 1 Disposizioni generali
 
-<sup>1.</sup> Ai fini del presente Accordo, per licenze d’importazione si intendono le procedure amministrative[^125] usate per la messa in atto di regimi di licenze di importazione che richiedono, come condizione preliminare all’importazione sul territorio doganale del Membro importatore, la presentazione di una domanda o di altri documenti (diversi dai documenti necessari ai fini doganali) all’organo amministrativo competente.
+<sup>1.</sup> Ai fini del presente Accordo, per licenze d’importazione si intendono le procedure amministrative[^126] usate per la messa in atto di regimi di licenze di importazione che richiedono, come condizione preliminare all’importazione sul territorio doganale del Membro importatore, la presentazione di una domanda o di altri documenti (diversi dai documenti necessari ai fini doganali) all’organo amministrativo competente.
 
-<sup>2.</sup> I Membri garantiscono che le procedure amministrative usate per mettere in atto regimi di licenze d’importazione siano conformi alle relative disposizioni del GATT 1994, nonché dei suoi allegati e protocolli, così come sono interpretate dal presente Accordo, al fine di impedire distorsioni nei flussi commerciali che potrebbero derivare da un’inadeguata attuazione di queste procedure, tenendo conto degli obiettivi di sviluppo economico e delle esigenze finanziarie e commerciali dei paesi in via di sviluppo Membri.[^126]
+<sup>2.</sup> I Membri garantiscono che le procedure amministrative usate per mettere in atto regimi di licenze d’importazione siano conformi alle relative disposizioni del GATT 1994, nonché dei suoi allegati e protocolli, così come sono interpretate dal presente Accordo, al fine di impedire distorsioni nei flussi commerciali che potrebbero derivare da un’inadeguata attuazione di queste procedure, tenendo conto degli obiettivi di sviluppo economico e delle esigenze finanziarie e commerciali dei paesi in via di sviluppo Membri.[^127]
 
 <sup>3.</sup> Le norme che regolano le procedure in materia di licenze di importazione devono essere neutre nella loro applicazione ed essere gestite in modo giusto ed equo.
 
-- 4. a) Le norme e tutte le informazioni concernenti le procedure per la presentazione delle domande, comprese le condizioni di ammissibilità di persone fisiche, società o istituzioni a presentare domanda, gli organi amministrativi ai quali rivolgersi, e gli elenchi dei prodotti soggetti al dispositivo della licenza, sono pubblicate nelle fonti notificate al Comitato per le licenze d’importazione previsto all’articolo 4 (nel presente Accordo denominato «il Comitato») in modo da permettere ai governi[^127] e agli operatori commerciali di prenderne conoscenza. La pubblicazione avviene, se possibile, 21 giorni prima della data di entrata in vigore del dispositivo, e in ogni caso non oltre tale data. Eventuali eccezioni, deroghe o modifiche alle norme concernenti le procedure per le licenze o gli elenchi dei prodotti soggetti a licenza di importazione sono ugualmente pubblicate secondo le medesime modalità ed entro i termini sopra specificati. Copie di tali pubblicazioni devono essere tenute a disposizione anche del Segretariato.
+- 4. a) Le norme e tutte le informazioni concernenti le procedure per la presentazione delle domande, comprese le condizioni di ammissibilità di persone fisiche, società o istituzioni a presentare domanda, gli organi amministrativi ai quali rivolgersi, e gli elenchi dei prodotti soggetti al dispositivo della licenza, sono pubblicate nelle fonti notificate al Comitato per le licenze d’importazione previsto all’articolo 4 (nel presente Accordo denominato «il Comitato») in modo da permettere ai governi[^128] e agli operatori commerciali di prenderne conoscenza. La pubblicazione avviene, se possibile, 21 giorni prima della data di entrata in vigore del dispositivo, e in ogni caso non oltre tale data. Eventuali eccezioni, deroghe o modifiche alle norme concernenti le procedure per le licenze o gli elenchi dei prodotti soggetti a licenza di importazione sono ugualmente pubblicate secondo le medesime modalità ed entro i termini sopra specificati. Copie di tali pubblicazioni devono essere tenute a disposizione anche del Segretariato.
 - b) Ai Membri che intendano presentare commenti in forma scritta è offerta la possibilità di discuterne, su richiesta. Il Membro interessato tiene nella dovuta considerazione tali commenti e i risultati della discussione.
 
 <sup>5.</sup> I formulari per le domande e, se del caso, i formulari per i rinnovi sono i più semplici possibile. I documenti e le informazioni considerati strettamente necessari al buon funzionamento del regime di licenze possono essere richiesti al momento della presentazione della domanda.
@@ -4653,13 +4649,13 @@ hanno concordato quanto segue:
 
 <sup>11.</sup> Le disposizioni del presente Accordo non obbligano i Membri a rivelare informazioni confidenziali la cui divulgazione possa ostacolare l’applicazione delle leggi, o comunque essere contraria all’interesse pubblico o pregiudicare i legittimi interessi commerciali di imprese pubbliche e private.
 
-###### Art. 2 Licenze automatiche di importazione[^128]
+###### Art. 2 Licenze automatiche di importazione[^129]
 
 <sup>1.</sup> Con il termine «licenze automatiche di importazione» si intendono le licenze di importazione per le quali l’approvazione della domanda è accordata in tutti i casi, e che sono conformi alle disposizioni del paragrafo 2, lettera a).
 
 <sup>2.</sup>
 
-Oltre a quanto disposto nei paragrafi da 1 a 11 dell’articolo 1, e nel paragrafo 1 del presente articolo, alle licenze automatiche di importazione si applicano le seguenti disposizioni[^129]:
+Oltre a quanto disposto nei paragrafi da 1 a 11 dell’articolo 1, e nel paragrafo 1 del presente articolo, alle licenze automatiche di importazione si applicano le seguenti disposizioni[^130]:
 
 - a)
   le procedure di licenza automatica di importazione non devono essere amministrate in modo da esercitare effetti restrittivi sulle importazioni soggette a tali licenze. Le procedure di licenza automatica s’intendono avere effetti restrittivi sul commercio, a meno che, inter alia:
@@ -4693,7 +4689,7 @@ Oltre a quanto disposto nei paragrafi da 1 a 11 dell’articolo 1, e nel paragra
 - h) nell’amministrare i contingenti, i Membri non impediscono che le importazioni vengano effettuate conformemente alle licenze di importazione rilasciate, né scoraggiano la completa utilizzazione dei contingenti;
 - i) nel rilascio delle licenze di importazione, i Membri valuteranno l’opportunità di rilasciare licenze per quantità di prodotti economicamente significative;
 - j) nell’assegnazione delle licenze, i Membri dovrebbero considerare le importazioni precedentemente effettuate dal richiedente, verificando se le licenze di importazione rilasciate in passato siano state integralmente utilizzate nel corso di un recente periodo di riferimento. Laddove risulti che le licenze non sono state completamente utilizzate, i Membri ne valutano i motivi e ne tengono conto in sede di assegnazione di nuove licenze. È inoltre necessario assicurare, in misura ragionevole, l’assegnazione di licenze a nuovi importatori, sempre tenendo conto dell’opportunità di rilasciare licenze di importazione per quantità di prodotti economicamente significative. Al riguardo, dovrebbe essere riservata una particolare attenzione agli importatori di prodotti provenienti da paesi in via di sviluppo Membri e, in particolare, da quelli meno avanzati;
-- k) nel caso di contingenti gestiti per mezzo di licenze e non suddivisi tra i paesi fornitori, i detentori di licenze[^130] sono liberi di scegliere le fonti di importazione. Nel caso di contingenti suddivisi tra i paesi fornitori, la licenza deve indicare chiaramente il paese o i paesi fornitori;
+- k) nel caso di contingenti gestiti per mezzo di licenze e non suddivisi tra i paesi fornitori, i detentori di licenze[^131] sono liberi di scegliere le fonti di importazione. Nel caso di contingenti suddivisi tra i paesi fornitori, la licenza deve indicare chiaramente il paese o i paesi fornitori;
 - l) nell’applicazione dell’articolo 1, paragrafo 8, sarà possibile effettuare aggiustamenti nella futura attribuzione delle licenze, onde compensare casi di importazioni superiori al livello previsto da una licenza precedente.
 
 ###### Art. 4 Istituzioni
@@ -4731,7 +4727,7 @@ Le consultazioni e la risoluzione delle controversie relative a qualsiasi questi
 
 <sup>1.</sup> Il Comitato procede, ogniqualvolta sia necessario ed almeno ogni due anni, all’esame dell’attuazione e del funzionamento del presente Accordo, alla luce dei suoi obiettivi, nonché dei diritti e degli obblighi in esso contenuti.
 
-<sup>2.</sup> Come riferimento per l’esame del Comitato, il Segretariato prepara un rapporto fattuale, sulla base delle informazioni fornite ai sensi dell’articolo 5, delle risposte al questionario annuale sulle procedure in materia di licenze di importazione[^131] e di altre informazioni pertinenti ed attendibili a sua disposizione. Il rapporto fornisce un riassunto delle informazioni sopra citate, indicando in particolare eventuali cambiamenti o sviluppi intervenuti nel corso del periodo in esame, e includendo altre informazioni concordate dal Comitato.
+<sup>2.</sup> Come riferimento per l’esame del Comitato, il Segretariato prepara un rapporto fattuale, sulla base delle informazioni fornite ai sensi dell’articolo 5, delle risposte al questionario annuale sulle procedure in materia di licenze di importazione[^132] e di altre informazioni pertinenti ed attendibili a sua disposizione. Il rapporto fornisce un riassunto delle informazioni sopra citate, indicando in particolare eventuali cambiamenti o sviluppi intervenuti nel corso del periodo in esame, e includendo altre informazioni concordate dal Comitato.
 
 <sup>3.</sup> I Membri si impegnano a compilare sollecitamente e integralmente il questionario annuale sulle procedure in materia di licenze di importazione.
 
@@ -4763,7 +4759,7 @@ I Membri concordano quanto segue:
 - a) 1)
   un governo o un organismo pubblico nel territorio di un Membro (in appresso, nel presente Accordo, denominato «governo») accordi un contributo finanziario, ossia nei casi in cui:
   - i) una prassi governativa implichi il trasferimento diretto di fondi (ad es. sussidi, prestiti, iniezioni di capitale), potenziali trasferimenti diretti di fondi o obbligazioni (ad es. garanzie su prestiti);
-  - ii) un governo rinunci o non proceda alla riscossione di entrate altrimenti dovute (ad es. con incentivi fiscali quali crediti d’imposta)[^132];
+  - ii) un governo rinunci o non proceda alla riscossione di entrate altrimenti dovute (ad es. con incentivi fiscali quali crediti d’imposta)[^133];
   - iii) un governo fornisca merci o servizi diversi da infrastrutture generali ovvero proceda all’acquisto di merci;
   - iv) un governo effettui dei versamenti ad un meccanismo di finanziamento, o incarichi o dia ordine ad un organismo privato di svolgere una o più funzioni tra quelle illustrate ai punti da i) a iii) che precedono, che di norma spetterebbero al governo e la prassi seguita non differisca per nessun aspetto dalle prassi normalmente adottate dai governi; o
 - a) 2) venga posta in essere una qualsivoglia forma di sostegno al reddito o ai prezzi ai sensi dell’articolo XVI del GATT 1994;
@@ -4777,8 +4773,8 @@ I Membri concordano quanto segue:
 2.1 Al fine di determinare se una sovvenzione, quale definita al paragrafo 1 dell’articolo 1, sia specifica per un’impresa o industria, ovvero per un gruppo di imprese o industrie, (in appresso denominate «certe imprese») nell’ambito della giurisdizione dell’autorità concedente, si applicano i seguenti principi:
 
 - a) Ove l’autorità concedente, ovvero la legislazione ai sensi della quale la stessa opera, limiti esplicitamente l’accesso ad una sovvenzione a certe imprese, tale sovvenzione s’intende specifica.
-- b) Ove l’autorità concedente, ovvero la legislazione ai sensi della quale la stessa opera, stabilisca criteri o condizioni oggettivi[^133] che disciplinano l’idoneità a ricevere una sovvenzione e l’ammontare della stessa non sussiste il requisito della specificità, purché l’idoneità sia automatica e tali criteri e condizioni siano rigidamente osservati. I criteri o le condizioni devono essere esposti chiaramente in leggi, regolamenti o altri documenti ufficiali, in modo da essere suscettibili di verifica.
-- c) Ove, in deroga all’apparente constatazione di non specificità risultante dall’applicazione dei principi esposti ai commi a) e b), esistano motivi di ritenere che si tratti in realtà di una sovvenzione specifica, potranno essere presi in considerazione altri fattori, quali l’utilizzo di un programma di sovvenzioni da parte di un numero limitato di imprese, l’uso predominante da parte di certe imprese, la concessione di sovvenzioni sproporzionatamente elevate a certe imprese, e il modo in cui l’autorità concedente ha esercitato il proprio potere discrezionale nella decisione di concedere una sovvenzione[^134]. Nell’applicazione del presente comma, si terrà presente il grado di diversificazione delle attività economiche nella giurisdizione dell’autorità concedente, nonché da quanto tempo è in atto il programma di sovvenzione.
+- b) Ove l’autorità concedente, ovvero la legislazione ai sensi della quale la stessa opera, stabilisca criteri o condizioni oggettivi[^134] che disciplinano l’idoneità a ricevere una sovvenzione e l’ammontare della stessa non sussiste il requisito della specificità, purché l’idoneità sia automatica e tali criteri e condizioni siano rigidamente osservati. I criteri o le condizioni devono essere esposti chiaramente in leggi, regolamenti o altri documenti ufficiali, in modo da essere suscettibili di verifica.
+- c) Ove, in deroga all’apparente constatazione di non specificità risultante dall’applicazione dei principi esposti ai commi a) e b), esistano motivi di ritenere che si tratti in realtà di una sovvenzione specifica, potranno essere presi in considerazione altri fattori, quali l’utilizzo di un programma di sovvenzioni da parte di un numero limitato di imprese, l’uso predominante da parte di certe imprese, la concessione di sovvenzioni sproporzionatamente elevate a certe imprese, e il modo in cui l’autorità concedente ha esercitato il proprio potere discrezionale nella decisione di concedere una sovvenzione[^135]. Nell’applicazione del presente comma, si terrà presente il grado di diversificazione delle attività economiche nella giurisdizione dell’autorità concedente, nonché da quanto tempo è in atto il programma di sovvenzione.
 
 2.2 S’intende specifica una sovvenzione limitata a certe imprese ubicate in una determinata area geografica nell’ambito della giurisdizione dell’autorità concedente. Resta inteso che la definizione o la modifica di aliquote d’imposta di applicazione generale, introdotta da qualsiasi livello governativo che abbia titolo a farlo, non sarà da ritenersi una sovvenzione specifica ai fini del presente Accordo.
 
@@ -4792,7 +4788,7 @@ I Membri concordano quanto segue:
 
 3.1 Salvo per quanto disposto dall’Accordo sull’agricoltura, sono vietate le seguenti sovvenzioni, ai sensi dell’articolo 1:
 
-- a) sovvenzioni condizionate, di diritto o di fatto[^135], singolarmente o nel quadro di altre condizioni generali, ai risultati di esportazione, ivi comprese quelle illustrate nell’allegato I[^136];
+- a) sovvenzioni condizionate, di diritto o di fatto[^136], singolarmente o nel quadro di altre condizioni generali, ai risultati di esportazione, ivi comprese quelle illustrate nell’allegato I[^137];
 - b) sovvenzioni condizionate, singolarmente o nel quadro di altre condizioni generali, all’uso preferenziale di merci nazionali rispetto a prodotti importati.
 
 3.2 Ai Membri è fatto divieto di concedere o tenere in essere sovvenzioni di cui al paragrafo 1.
@@ -4805,9 +4801,9 @@ I Membri concordano quanto segue:
 
 4.3 A seguito di una richiesta di consultazioni ai sensi del paragrafo 1, il Membro sospettato di accordare o tenere in essere la sovvenzione in questione deve avviare le consultazioni nel più breve tempo possibile. Lo scopo delle consultazioni sarà quello di chiarire la situazione e di pervenire ad una soluzione definita di comune accordo.
 
-4.4 Ove entro 30 giorni[^137] dalla richiesta di procedere a consultazioni non sia stata raggiunta una soluzione di comune gradimento, i Membri che sono parti interessate alle consultazioni hanno facoltà di deferire la questione all’Organo di conciliazione («DSB») per l’immediata costituzione di un gruppo speciale, salvo che tale Organo non stabilisca per accordo unanime di non costituirlo.
+4.4 Ove entro 30 giorni[^138] dalla richiesta di procedere a consultazioni non sia stata raggiunta una soluzione di comune gradimento, i Membri che sono parti interessate alle consultazioni hanno facoltà di deferire la questione all’Organo di conciliazione («DSB») per l’immediata costituzione di un gruppo speciale, salvo che tale Organo non stabilisca per accordo unanime di non costituirlo.
 
-4.5 All’atto della sua costituzione, il gruppo speciale può richiedere l’assistenza del gruppo permanente di esperti[^138] (nel presente Accordo denominato «GPE») allo scopo di verificare se la misura in questione sia una sovvenzione vietata. Su richiesta, il GPE procede immediatamente all’esame degli elementi di prova relativi all’esistenza e alla natura della misura in questione, fornendo al Membro che la applica o la tiene in essere l’opportunità di dimostrare che non si tratta di una sovvenzione vietata. Il GPE comunica le sue conclusioni al gruppo speciale entro un termine stabilito dallo stesso. Le conclusioni raggiunte dal GPE in merito al fatto che la misura in questione sia o meno una sovvenzione vietata, sono accettate integralmente dal gruppo speciale.
+4.5 All’atto della sua costituzione, il gruppo speciale può richiedere l’assistenza del gruppo permanente di esperti[^139] (nel presente Accordo denominato «GPE») allo scopo di verificare se la misura in questione sia una sovvenzione vietata. Su richiesta, il GPE procede immediatamente all’esame degli elementi di prova relativi all’esistenza e alla natura della misura in questione, fornendo al Membro che la applica o la tiene in essere l’opportunità di dimostrare che non si tratta di una sovvenzione vietata. Il GPE comunica le sue conclusioni al gruppo speciale entro un termine stabilito dallo stesso. Le conclusioni raggiunte dal GPE in merito al fatto che la misura in questione sia o meno una sovvenzione vietata, sono accettate integralmente dal gruppo speciale.
 
 4.6 Il gruppo speciale sottopone la sua relazione finale alle parti interessate. Tale relazione sarà diffusa a tutti i Membri entro 90 giorni dalla data della composizione e dalla definizione delle attribuzioni concesse al gruppo speciale.
 
@@ -4815,11 +4811,11 @@ I Membri concordano quanto segue:
 
 4.8 Entro 30 giorni dalla sua distribuzione a tutti i Membri, la relazione del gruppo speciale sarà adottata dall’Organo di conciliazione («DSB»), salvo che una delle parti interessate nella controversia non notifichi formalmente a tale Organo la sua intenzione di interporre appello, ovvero che lo stesso decida per accordo unanime di non adottare la relazione.
 
-4.9 In caso di appello contro la relazione del gruppo speciale, l’organismo di appello emette la sua decisione entro 30 giorni dalla data alla quale la parte in causa notifica formalmente la sua intenzione di interporre appello. Ove l’organismo di appello consideri di non essere in grado di fornire la sua relazione entro tale termine di 30 giorni, esso provvederà a comunicare all’Organo di conciliazione in forma scritta i motivi del ritardo, unitamente ad una previsione del termine entro il quale presenterà la relazione. In nessun caso il procedimento può superare i 60 giorni. La relazione d’appello è adottata dall’Organo di conciliazione e accettata senza riserve dalle parti interessate nella controversia, salvo che il DSB non decida per accordo unanime di non adottare la relazione entro 20 giorni dalla sua diffusione ai Membri[^139].
+4.9 In caso di appello contro la relazione del gruppo speciale, l’organismo di appello emette la sua decisione entro 30 giorni dalla data alla quale la parte in causa notifica formalmente la sua intenzione di interporre appello. Ove l’organismo di appello consideri di non essere in grado di fornire la sua relazione entro tale termine di 30 giorni, esso provvederà a comunicare all’Organo di conciliazione in forma scritta i motivi del ritardo, unitamente ad una previsione del termine entro il quale presenterà la relazione. In nessun caso il procedimento può superare i 60 giorni. La relazione d’appello è adottata dall’Organo di conciliazione e accettata senza riserve dalle parti interessate nella controversia, salvo che il DSB non decida per accordo unanime di non adottare la relazione entro 20 giorni dalla sua diffusione ai Membri[^140].
 
-4.10 Qualora la raccomandazione del DSB di conciliazione non venga osservata entro il termine specificato dal gruppo speciale, con decorrenza dalla data di adozione della relazione del gruppo speciale o dell’organismo d’appello, il DSB concede al Membro che si ritiene danneggiato l’autorizzazione a prendere contromisure adeguate[^140], salvo che lo stesso Organo non decida per accordo unanime di respingere la richiesta.
+4.10 Qualora la raccomandazione del DSB di conciliazione non venga osservata entro il termine specificato dal gruppo speciale, con decorrenza dalla data di adozione della relazione del gruppo speciale o dell’organismo d’appello, il DSB concede al Membro che si ritiene danneggiato l’autorizzazione a prendere contromisure adeguate[^141], salvo che lo stesso Organo non decida per accordo unanime di respingere la richiesta.
 
-4.11 Qualora una parte interessata alla controversia faccia richiesta di arbitrato ai sensi dell’articolo 22, paragrafo 6 dell’Intesa sulla risoluzione delle controversie («DSU»)[^141], sarà l’arbitro a determinare se le contromisure sono adeguate[^142].
+4.11 Qualora una parte interessata alla controversia faccia richiesta di arbitrato ai sensi dell’articolo 22, paragrafo 6 dell’Intesa sulla risoluzione delle controversie («DSU»)[^142], sarà l’arbitro a determinare se le contromisure sono adeguate[^143].
 
 4.12 Ai fini delle vertenze condotte ai sensi del presente articolo, eccezion fatta per le scadenze specificamente indicate nello stesso, i termini applicabili a norma della DSU per la condotta di tali vertenze corrispondono alla metà dei termini previsti nella stessa Intesa.
 
@@ -4829,20 +4825,20 @@ I Membri concordano quanto segue:
 
 Il ricorso, da parte dei Membri, a sovvenzioni di cui ai paragrafi 1 e 2 dell’articolo 1 non deve provocare effetti pregiudizievoli per gli interessi di altri Membri, quali:
 
-- a) danno all’industria nazionale di un altro Membro[^143];
-- b) annullamento o compromissione di vantaggi derivanti, direttamente o indirettamente, ad altri Membri ai sensi del GATT 1994, in particolare i vantaggi di concessioni vincolate a norma dell’articolo II del GATT 1994[^144];
-- c) grave pregiudizio agli interessi di un altro Membro[^145].
+- a) danno all’industria nazionale di un altro Membro[^144];
+- b) annullamento o compromissione di vantaggi derivanti, direttamente o indirettamente, ad altri Membri ai sensi del GATT 1994, in particolare i vantaggi di concessioni vincolate a norma dell’articolo II del GATT 1994[^145];
+- c) grave pregiudizio agli interessi di un altro Membro[^146].
 
-Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli, come previsto all’articolo 13 dell’Accordo sull’agricoltura[^146].
+Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli, come previsto all’articolo 13 dell’Accordo sull’agricoltura[^147].
 
 ###### Art. 6 Grave pregiudizio
 
 6.1 Esiste un grave pregiudizio ai sensi dell’articolo 5, lettera c) nel caso di:
 
-- a) sovvenzionamento totale *ad valorem*[^147] di un prodotto che superi il 5 per cento[^148];
+- a) sovvenzionamento totale *ad valorem*[^148] di un prodotto che superi il 5 per cento[^149];
 - b) sovvenzioni finalizzate a coprire le perdite di gestione sostenute da un’industria;
 - c) sovvenzioni finalizzate a coprire perdite di gestione sostenute da un’impresa, diverse da misure *una tantum,*che non sono periodiche né possono essere ripetute per la medesima impresa e vengono adottate esclusivamente in attesa della formulazione di soluzioni a lungo termine e per evitare gravi problemi sociali;
-- d) remissione diretta di debiti, ossia remissione di debiti verso lo Stato, nonché sussidi a copertura del rimborso di debiti[^149].
+- d) remissione diretta di debiti, ossia remissione di debiti verso lo Stato, nonché sussidi a copertura del rimborso di debiti[^150].
 
 6.2 In deroga alle disposizioni del paragrafo 1, non sussiste grave pregiudizio ove il Membro sovvenzionante dimostri che la sovvenzione in questione non abbia causato nessuno degli effetti elencati al paragrafo 3.
 
@@ -4851,7 +4847,7 @@ Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli,
 - a) la sovvenzione ha l’effetto di dirottare o impedire le importazioni di un prodotto simile di un altro Membro nel mercato del Membro sovvenzionante;
 - b) la sovvenzione ha l’effetto di dirottare o impedire le esportazioni di un prodotto simile di un altro Membro dal mercato di un paese terzo;
 - c) la sovvenzione ha come effetto la vendita dei prodotti sovvenzionati a prezzi sensibilmente inferiori rispetto a prodotti simili di un altro Membro nello stesso mercato, ovvero un effetto di compressione o depressione dei prezzi o di riduzione delle vendite nello stesso mercato;
-- d) la sovvenzione ha come effetto l’aumento della quota di mercato mondiale del Membro sovvenzionante per quanto concerne un particolare prodotto di base o una materia prima[^150] sovvenzionati, rispetto alla quota media detenuta nel triennio precedente, e tale incremento segue un andamento costante nell’arco di tempo durante il quale sono state accordate sovvenzioni.
+- d) la sovvenzione ha come effetto l’aumento della quota di mercato mondiale del Membro sovvenzionante per quanto concerne un particolare prodotto di base o una materia prima[^151] sovvenzionati, rispetto alla quota media detenuta nel triennio precedente, e tale incremento segue un andamento costante nell’arco di tempo durante il quale sono state accordate sovvenzioni.
 
 6.4 Ai fini del paragrafo 3, lettera b), l’espressione «dirottare o ostacolare le esportazioni» si riferisce ai casi in cui, ferme le disposizioni del paragrafo 7, sia stato dimostrato un cambiamento nelle quote di mercato relative, a svantaggio del prodotto simile non sovvenzionato (nell’arco di un periodo di tempo adeguatamente rappresentativo, sufficiente a dimostrare chiare tendenze nello sviluppo del mercato per il prodotto interessato, che normalmente equivale almeno ad un anno). Con l’espressione «cambiamenti nelle quote di mercato relative» si intendono , tra l’altro, le seguenti situazioni: a) la quota di mercato del prodotto sovvenzionato registra un incremento; b) la quota di mercato del prodotto sovvenzionato rimane costante in circostanze nelle quali, in assenza della sovvenzione, sarebbe diminuita; c) la quota di mercato del prodotto sovvenzionato diminuisce, ma ad un ritmo più lento di come sarebbe stato in mancanza della sovvenzione.
 
@@ -4859,7 +4855,7 @@ Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli,
 
 6.6 Ciascun Membro, nel cui mercato sia presuntamente intervenuto un grave pregiudizio, provvederà, ferme le disposizioni del paragrafo 3 dell’allegato V, a rendere disponibili alle parti di una controversia insorta ai sensi dell’articolo 7, e al gruppo speciale costituito ai sensi dell’articolo 7, paragrafo 4, tutte le informazioni pertinenti che si possono ottenere in merito ai cambiamenti nelle quote di mercato delle parti in causa, nonché riguardo ai prezzi dei prodotti interessati.
 
-6.7 Non si riscontreranno casi di «dirottamento o impedimento» risultanti in un grave pregiudizio ai sensi del paragrafo 3, ove sussista[^151] una delle seguenti circostanze nell’arco del periodo in questione:
+6.7 Non si riscontreranno casi di «dirottamento o impedimento» risultanti in un grave pregiudizio ai sensi del paragrafo 3, ove sussista[^152] una delle seguenti circostanze nell’arco del periodo in questione:
 
 - a) divieto o restrizione delle esportazioni del prodotto simile dal Membro che si ritiene danneggiato, ovvero delle importazioni provenienti da tale Membro destinate al mercato di un paese terzo interessato;
 - b) decisione da parte di un governo importatore che detiene il monopolio commerciale o pratica il commercio di Stato del prodotto interessato di spostare, per motivi non commerciali, la fonte delle importazioni dal Membro che si ritiene danneggiato ad un altro paese o paesi;
@@ -4870,35 +4866,35 @@ Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli,
 
 6.8 In assenza delle circostanze citate al paragrafo 7, l’esistenza di un grave pregiudizio dovrebbe essere determinata sulla base delle informazioni presentate al gruppo speciale o ottenute dallo stesso, ivi comprese le informazioni fornite conformemente alle disposizioni dell’allegato V.
 
-6.9 Il presente articolo non si applica alle sovvenzioni mantenute per i prodotti agricoli, come previsto dall’articolo 13 dell’Accordo sull’agricoltura[^152].
+6.9 Il presente articolo non si applica alle sovvenzioni mantenute per i prodotti agricoli, come previsto dall’articolo 13 dell’Accordo sull’agricoltura[^153].
 
 ###### Art. 7 Mezzi di tutela
 
 7.1 Salvo per quanto previsto dall’articolo 13 dell’Accordo sull’agricoltura, ogniqualvolta un Membro abbia ragione di ritenere che una sovvenzione di cui all’articolo 1, accordata o tenuta in essere da un altro Membro, provochi un danno alla sua industria nazionale, nonché annulli o comprometta un vantaggio, ovvero causi grave pregiudizio, esso ha facoltà di chiedere che si proceda a consultazioni con tale altro Membro.
 
-7.2 Ogni richiesta di consultazioni ai sensi del paragrafo 1 dovrà includere una relazione sugli elementi di prova disponibili in merito a) all’esistenza e alla natura della sovvenzione in questione e b) al danno causato all’industria nazionale, ovvero all’annullamento o compromissione, o al grave pregiudizio[^153] causato agli interessi del Membro che richiede di procedere a consultazioni.
+7.2 Ogni richiesta di consultazioni ai sensi del paragrafo 1 dovrà includere una relazione sugli elementi di prova disponibili in merito a) all’esistenza e alla natura della sovvenzione in questione e b) al danno causato all’industria nazionale, ovvero all’annullamento o compromissione, o al grave pregiudizio[^154] causato agli interessi del Membro che richiede di procedere a consultazioni.
 
 7.3 A seguito di una richiesta di consultazioni ai sensi del paragrafo 1, il Membro sospettato di accordare o tenere in essere la sovvenzione in questione deve avviare le consultazioni nel più breve tempo possibile. Lo scopo delle consultazioni sarà quello di chiarire la situazione e di pervenire ad una soluzione stabilita di comune accordo.
 
-7.4 Ove entro 60 giorni[^154] le consultazioni non sfocino in una soluzione di comune gradimento, i Membri che sono parti interessate alle consultazioni hanno facoltà di deferire la questione all’Organo di conciliazione (DSB) per l’immediata costituzione di un gruppo speciale, salvo che lo stesso DSB non decida per accordo unanime di non costituirlo. La composizione del gruppo speciale e le sue attribuzioni saranno fissate entro quindici giorni dalla data della sua costituzione.
+7.4 Ove entro 60 giorni[^155] le consultazioni non sfocino in una soluzione di comune gradimento, i Membri che sono parti interessate alle consultazioni hanno facoltà di deferire la questione all’Organo di conciliazione (DSB) per l’immediata costituzione di un gruppo speciale, salvo che lo stesso DSB non decida per accordo unanime di non costituirlo. La composizione del gruppo speciale e le sue attribuzioni saranno fissate entro quindici giorni dalla data della sua costituzione.
 
 7.5 Il gruppo speciale procede all’esame della questione e presenta una relazione finale alle parti interessate nella controversia. La relazione è diffusa a tutti i Membri entro 120 giorni dalla data della composizione e della definizione delle attribuzioni concesse al gruppo speciale.
 
-7.6 Entro 30 giorni dalla sua distribuzione a tutti i Membri, la relazione del gruppo speciale è adottata dal DSB[^155], a meno che una delle parti implicate nella controversia non notifichi formalmente allo stesso la sua decisione di interporre appello, ovvero che il DSB decida per accordo unanime di non adottare la relazione.
+7.6 Entro 30 giorni dalla sua distribuzione a tutti i Membri, la relazione del gruppo speciale è adottata dal DSB[^156], a meno che una delle parti implicate nella controversia non notifichi formalmente allo stesso la sua decisione di interporre appello, ovvero che il DSB decida per accordo unanime di non adottare la relazione.
 
-7.7 In caso di appello contro la relazione del gruppo speciale, l’organismo di appello emette la sua decisione entro 60 giorni dalla data alla quale la parte in causa notifica formalmente la sua intenzione di interporre appello. Ove l’organismo di appello consideri di non essere in grado di fornire la sua relazione entro tale termine di 60 giorni, esso provvede a comunicare al DSB in forma scritta i motivi del ritardo, unitamente ad una previsione del termine entro il quale presenterà la relazione. In nessun caso il procedimento potrà superare i 90 giorni. La relazione d’appello è adottata dal DSB e accettata senza riserve dalle parti implicate nella controversia, salvo che il DSB non decida per accordo unanime di non adottare tale relazione entro 20 giorni dalla sua diffusione ai Membri[^156].
+7.7 In caso di appello contro la relazione del gruppo speciale, l’organismo di appello emette la sua decisione entro 60 giorni dalla data alla quale la parte in causa notifica formalmente la sua intenzione di interporre appello. Ove l’organismo di appello consideri di non essere in grado di fornire la sua relazione entro tale termine di 60 giorni, esso provvede a comunicare al DSB in forma scritta i motivi del ritardo, unitamente ad una previsione del termine entro il quale presenterà la relazione. In nessun caso il procedimento potrà superare i 90 giorni. La relazione d’appello è adottata dal DSB e accettata senza riserve dalle parti implicate nella controversia, salvo che il DSB non decida per accordo unanime di non adottare tale relazione entro 20 giorni dalla sua diffusione ai Membri[^157].
 
 7.8 Qualora venga adottata la relazione del gruppo speciale o dell’organismo di appello, nella quale si specifichi che una sovvenzione abbia causato effetti pregiudizievoli per gli interessi di un altro Membro ai sensi dell’articolo 5, il Membro che accorda o mantiene tale sovvenzione prende misure adeguate per eliminare tali effetti pregiudizievoli o provvede a revocare la sovvenzione.
 
 7.9 Qualora il Membro in questione non abbia preso misure adeguate per eliminare gli effetti pregiudizievoli della sovvenzione o per revocarla entro sei mesi dalla data alla quale l’Organo di conciliazione adotta la relazione del gruppo speciale o dell’organismo d’appello, e in assenza di un accordo di compensazione, l’Organo di conciliazione conferisce al Membro che si ritiene danneggiato l’autorizzazione a prendere adeguate contromisure, commisurate al grado e alla natura degli effetti pregiudizievoli di cui si sia accertata l’esistenza, a meno che lo stesso Organo di conciliazione non stabilisca per accordo unanime di respingere la richiesta.
 
-7.10 Qualora una parte implicata nella controversia faccia richiesta di arbitrato ai sensi dell’articolo 22, paragrafo 6, dell’Intesa sulla risoluzione delle controversie[^157], sarà l’arbitro a determinare se le contromisure sono commisurate al grado e alla natura degli effetti pregiudizievoli di cui si sia accertata l’esistenza.
+7.10 Qualora una parte implicata nella controversia faccia richiesta di arbitrato ai sensi dell’articolo 22, paragrafo 6, dell’Intesa sulla risoluzione delle controversie[^158], sarà l’arbitro a determinare se le contromisure sono commisurate al grado e alla natura degli effetti pregiudizievoli di cui si sia accertata l’esistenza.
 
 ## Parte IV Sovvenzioni non passibili di azione legale
 
 ###### Art. 8 Definizione di sovvenzioni non passibili di azione legale
 
-8.1 Sono da considerarsi non passibili di azione legale le seguenti sovvenzioni[^158]:
+8.1 Sono da considerarsi non passibili di azione legale le seguenti sovvenzioni[^159]:
 
 - a) sovvenzioni che non siano specifiche ai sensi dell’articolo 2;
 - b) sovvenzioni specifiche ai sensi dell’articolo 2, ma che soddisfino le condizioni previste al paragrafo 2, lettere a), b) o c) che seguono.
@@ -4906,34 +4902,34 @@ Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli,
 8.2 In deroga alle disposizioni delle Parti III e V, non sono passibili di azione legale le seguenti sovvenzioni:
 
 - a)
-  assistenza per attività di ricerca svolte da imprese o da istituti di formazione di istruzione superiore o di ricerca sulla base di contratti stipulati con imprese, ove[^159] [^160] [^161] l’assistenza non rappresenti[^162] più del 75 per cento dei costi di ricerca industriale[^163], ovvero il 50 per cento dei costi dell’attività di sviluppo precompetitiva[^164] [^165]; e purché tale assistenza sia limitata esclusivamente a quanto segue:
+  assistenza per attività di ricerca svolte da imprese o da istituti di formazione di istruzione superiore o di ricerca sulla base di contratti stipulati con imprese, ove[^160] [^161] [^162] l’assistenza non rappresenti[^163] più del 75 per cento dei costi di ricerca industriale[^164], ovvero il 50 per cento dei costi dell’attività di sviluppo precompetitiva[^165] [^166]; e purché tale assistenza sia limitata esclusivamente a quanto segue:
   - i) costo del personale (ricercatori, tecnici e altro personale di supporto, impiegato esclusivamente nell’attività di ricerca);
   - ii) costo di strumenti, attrezzature, terreni ed edifici utilizzati in forma esclusiva e permanente (salvo quando alienati su base commerciale) per l’attività di ricerca;
   - iii) costi di consulenza e servizi equivalenti utilizzati esclusivamente per l’attività di ricerca, ivi compresa l’acquisizione di dati di ricerche, conoscenze tecniche, brevetti, ecc.;
   - iv) spese generali aggiuntive sostenute in conseguenza diretta dell’attività di ricerca;
   - v) altri costi di gestione (ad es. per materiali, forniture e simili) sostenute in conseguenza diretta dell’attività di ricerca;
 - b)
-  assistenza a favore di regioni svantaggiate nel territorio di un Membro, fornita nell’ambito di un quadro generale di sviluppo regionale[^166], di carattere non specifico (ai sensi dell’Art. 2) e limitata a regioni in possesso dei requisiti, fermo restando che:
+  assistenza a favore di regioni svantaggiate nel territorio di un Membro, fornita nell’ambito di un quadro generale di sviluppo regionale[^167], di carattere non specifico (ai sensi dell’Art. 2) e limitata a regioni in possesso dei requisiti, fermo restando che:
   - i) ciascuna regione svantaggiata dev’essere un’area geografica continua chiaramente delimitata con un’identità amministrativa ed economica ben definibile;
-  - ii) la regione è considerata svantaggiata sulla base di criteri neutri e oggettivi[^167], dai quali risulta evidente che le difficoltà dell’area non derivano da circostanze temporanee; i criteri devono essere enunciati chiaramente in leggi, regolamenti o altri documenti ufficiali, in modo da poter essere verificati;
+  - ii) la regione è considerata svantaggiata sulla base di criteri neutri e oggettivi[^168], dai quali risulta evidente che le difficoltà dell’area non derivano da circostanze temporanee; i criteri devono essere enunciati chiaramente in leggi, regolamenti o altri documenti ufficiali, in modo da poter essere verificati;
   - iii)
     i criteri devono includere una valutazione dello sviluppo economico, basata almeno su uno dei seguenti fattori:
     - – reddito pro capite, o reddito familiare pro capite, o PNL pro capite, che non dev’essere superiore all’85 per cento della media del territorio interessato;
     - – tasso di disoccupazione, che dev’essere pari almeno al 110 per cento della media del territorio interessato;
 - la valutazione deve riguardare un periodo di tre anni e può comunque essere composita ed includere altri fattori;
 - c)
-  assistenza finalizzata a promuovere l’adeguamento degli impianti esistenti[^168] ai nuovi obblighi in materia ambientale imposti da leggi e/o regolamenti e che risultano in maggiori vincoli e oneri finanziari per le imprese, purché tale assistenza:
+  assistenza finalizzata a promuovere l’adeguamento degli impianti esistenti[^169] ai nuovi obblighi in materia ambientale imposti da leggi e/o regolamenti e che risultano in maggiori vincoli e oneri finanziari per le imprese, purché tale assistenza:
   - i) sia una misura una tantum e non ricorrente; e
   - ii) sia limitata al 20 per cento del costo dell’adattamento; e
   - iii) non copra il costo di sostituzione e di gestione dell’investimento assistito, che dev’essere totalmente a carico delle imprese; e
   - iv) sia direttamente collegata e proporzionata alla riduzione delle nocività e dell’inquinamento pianificata dall’impresa, e non si riferisca a eventuali risparmi ottenibili nei costi di produzione;
   - v) sia disponibile per tutte le imprese che possono adottare le nuove attrezzature e/o i nuovi processi di produzione.
 
-8.3 Un programma di sovvenzioni per il quale si invochino le disposizioni del paragrafo 2 deve essere notificato al Comitato prima della sua attuazione, conformemente alle disposizioni della Parte VII. La notifica deve essere sufficientemente dettagliata, al fine di consentire agli altri Membri di valutare la conformità del programma con le condizioni e i criteri esposti nelle disposizioni pertinenti del paragrafo 2. I Membri inoltre provvedono a fornire al Comitato aggiornamenti annuali di tali notifiche, in particolare fornendo informazioni in merito alla spesa globale per ciascun programma e a eventuali modifiche apportate al programma. Gli altri Membri hanno il diritto di chiedere informazioni su singoli casi di sovvenzioni concesse a norma di un programma oggetto di notifica[^169].
+8.3 Un programma di sovvenzioni per il quale si invochino le disposizioni del paragrafo 2 deve essere notificato al Comitato prima della sua attuazione, conformemente alle disposizioni della Parte VII. La notifica deve essere sufficientemente dettagliata, al fine di consentire agli altri Membri di valutare la conformità del programma con le condizioni e i criteri esposti nelle disposizioni pertinenti del paragrafo 2. I Membri inoltre provvedono a fornire al Comitato aggiornamenti annuali di tali notifiche, in particolare fornendo informazioni in merito alla spesa globale per ciascun programma e a eventuali modifiche apportate al programma. Gli altri Membri hanno il diritto di chiedere informazioni su singoli casi di sovvenzioni concesse a norma di un programma oggetto di notifica[^170].
 
 8.4 Su richiesta di un Membro, il Segretariato procede all’esame di una notifica effettuata ai sensi del paragrafo 3 e, ove necessario, chiede ulteriori informazioni al Membro sovvenzionante in merito al programma notificato oggetto di esame, provvedendo in seguito a comunicare le proprie conclusioni al Comitato. Quest’ultimo, su richiesta, esamina prontamente le conclusioni del Segretariato (o, se non è stata richiesta una verifica da parte del Segretariato, la notifica stessa) nell’intento di accertare se siano stati soddisfatti i criteri e le condizioni di cui al paragrafo 2. La procedura prevista nel presente paragrafo è completata al più tardi alla prima riunione regolare del Comitato successiva alla notifica di un programma di sovvenzioni, purché sia trascorso un intervallo di almeno due mesi tra la notifica e la riunione del Comitato. La procedura di verifica descritta nel presente paragrafo si applica inoltre, su richiesta, a eventuali modifiche sostanziali di un programma notificate negli aggiornamenti annuali di cui al paragrafo 3.
 
-8.5 Su richiesta di un Membro, l’accertamento effettuato dal comitato, di cui al paragrafo 4, ovvero il mancato accertamento da parte dello stesso, nonché la violazione, in singoli casi, delle condizioni esposte in un programma oggetto di notifica sono sottoposti a procedura vincolante di arbitrato. Il collegio arbitrale presenta le sue conclusioni ai Membri entro 120 giorni dalla data in cui la questione è stata sottoposta ad arbitrato. Salvo per quanto diversamente disposto nel presente paragrafo, le procedure di arbitrato che si tengono a norma dello stesso sono soggette all’Intesa sulla risoluzione delle controversie[^170].
+8.5 Su richiesta di un Membro, l’accertamento effettuato dal comitato, di cui al paragrafo 4, ovvero il mancato accertamento da parte dello stesso, nonché la violazione, in singoli casi, delle condizioni esposte in un programma oggetto di notifica sono sottoposti a procedura vincolante di arbitrato. Il collegio arbitrale presenta le sue conclusioni ai Membri entro 120 giorni dalla data in cui la questione è stata sottoposta ad arbitrato. Salvo per quanto diversamente disposto nel presente paragrafo, le procedure di arbitrato che si tengono a norma dello stesso sono soggette all’Intesa sulla risoluzione delle controversie[^171].
 
 ###### Art. 9 Consultazioni e mezzi di tutela autorizzati
 
@@ -4947,9 +4943,9 @@ Il presente articolo non si applica a sovvenzioni riguardanti prodotti agricoli,
 
 ## Parte V Misure compensative
 
-###### Art. 10 Applicazione dell’articolo VI del GATT 1994[^171]
+###### Art. 10 Applicazione dell’articolo VI del GATT 1994[^172]
 
-I Membri prendono tutte le misure necessarie per garantire che l’imposizione di un dazio compensativo[^172] su qualsivoglia prodotto del territorio di un Membro, importato nel territorio di un altro Membro, sia conforme alle disposizioni dell’articolo VI del GATT 1994 e ai termini del presente Accordo. Si potranno istituire dazi compensativi esclusivamente a seguito di inchieste aperte[^173] e condotte conformemente alle disposizioni del presente Accordo e dell’Accordo sull’agricoltura[^174].
+I Membri prendono tutte le misure necessarie per garantire che l’imposizione di un dazio compensativo[^173] su qualsivoglia prodotto del territorio di un Membro, importato nel territorio di un altro Membro, sia conforme alle disposizioni dell’articolo VI del GATT 1994 e ai termini del presente Accordo. Si potranno istituire dazi compensativi esclusivamente a seguito di inchieste aperte[^174] e condotte conformemente alle disposizioni del presente Accordo e dell’Accordo sull’agricoltura[^175].
 
 ###### Art. 11 Inizio della procedura e successiva inchiesta
 
@@ -4964,7 +4960,7 @@ I Membri prendono tutte le misure necessarie per garantire che l’imposizione d
 
 11.3 Spetta alle autorità esaminare l’esattezza e l’adeguatezza degli elementi di prova addotti nella domanda per determinare se siano sufficienti a giustificare l’apertura di un’inchiesta.
 
-11.4 Un’inchiesta a norma del paragrafo 1 può essere aperta solo se le autorità hanno accertato, dopo aver esaminato il grado di sostegno o di opposizione alla domanda espresso[^175] dai produttori nazionali del prodotto simile, che la domanda stessa è presentata dall’industria nazionale o per suo conto[^176]. La domanda s’intende presentata «dall’industria nazionale o per suo conto» se riceve il sostegno di quei produttori nazionali il cui prodotto complessivo costituisce oltre il 50 per cento della produzione totale del prodotto simile facente capo a quella parte di industria nazionale che ha espresso sostegno o opposizione alla domanda. Tuttavia, l’inchiesta non può essere aperta qualora i produttori nazionali che sostengono espressamente la domanda rappresentino meno del 25 per cento della produzione totale del prodotto simile facente capo all’industria nazionale.
+11.4 Un’inchiesta a norma del paragrafo 1 può essere aperta solo se le autorità hanno accertato, dopo aver esaminato il grado di sostegno o di opposizione alla domanda espresso[^176] dai produttori nazionali del prodotto simile, che la domanda stessa è presentata dall’industria nazionale o per suo conto[^177]. La domanda s’intende presentata «dall’industria nazionale o per suo conto» se riceve il sostegno di quei produttori nazionali il cui prodotto complessivo costituisce oltre il 50 per cento della produzione totale del prodotto simile facente capo a quella parte di industria nazionale che ha espresso sostegno o opposizione alla domanda. Tuttavia, l’inchiesta non può essere aperta qualora i produttori nazionali che sostengono espressamente la domanda rappresentino meno del 25 per cento della produzione totale del prodotto simile facente capo all’industria nazionale.
 
 11.5 Salvo nel caso in cui sia stata presa la decisione di avviare l’inchiesta, le autorità devono astenersi dal pubblicizzare la domanda di avvio dell’inchiesta.
 
@@ -4984,21 +4980,21 @@ I Membri prendono tutte le misure necessarie per garantire che l’imposizione d
 
 12.1 Ai Membri e a tutte le parti interessate da un’inchiesta in merito a dazi compensativi è data notifica delle informazioni richieste dalle autorità e ampia possibilità di presentare in forma scritta tutti gli elementi di prova che esse ritengano pertinenti rispetto all’inchiesta in questione.
 
-12.1.1 Gli esportatori, i produttori stranieri o i Membri interessati che riceveranno il questionario relativo ad un’inchiesta in merito a dazi compensativi avranno un termine di almeno 30 giorni per la risposta[^177]. L’eventuale richiesta di proroga del termine di 30 giorni riceverà la debita attenzione e, se adeguatamente motivata, darà luogo alla concessione della proroga nei limiti del possibile.
+12.1.1 Gli esportatori, i produttori stranieri o i Membri interessati che riceveranno il questionario relativo ad un’inchiesta in merito a dazi compensativi avranno un termine di almeno 30 giorni per la risposta[^178]. L’eventuale richiesta di proroga del termine di 30 giorni riceverà la debita attenzione e, se adeguatamente motivata, darà luogo alla concessione della proroga nei limiti del possibile.
 
 12.1.2 Fermo restando l’obbligo di tutelare le informazioni riservate, gli elementi di prova presentati in forma scritta da uno dei Membri o da una delle parti interessate sono tempestivamente trasmessi agli altri Membri o parti coinvolti nell’inchiesta.
 
-12.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale della domanda scritta ricevuta a norma dell’articolo 11, paragrafo 1 agli esportatori noti[^178] e alle autorità del Membro esportatore, mettendolo, su richiesta, a disposizione anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate sarà tenuta nel debito conto, come previsto dal paragrafo 4.
+12.1.3 Non appena avviata un’inchiesta, le autorità trasmettono il testo integrale della domanda scritta ricevuta a norma dell’articolo 11, paragrafo 1 agli esportatori noti[^179] e alle autorità del Membro esportatore, mettendolo, su richiesta, a disposizione anche delle altre parti interessate. L’esigenza di tutelare le informazioni riservate sarà tenuta nel debito conto, come previsto dal paragrafo 4.
 
 12.2 I Membri interessati e le parti interessate hanno inoltre il diritto, giustificandone il motivo, di presentare le informazioni oralmente. In tal caso, a tali Membri e parti interessati sarà richiesto in seguito di trasporre in forma scritta le rispettive dichiarazioni. La decisione delle autorità inquirenti si potrà basare esclusivamente su informazioni ed argomenti contenuti nelle registrazioni scritte dell’autorità fornite ai Membri interessati e alle parti interessate coinvolti nell’inchiesta, tenendo in debito conto l’esigenza di tutelare le informazioni confidenziali.
 
 12.3 Nei limiti del possibile, le autorità danno tempestivamente a tutti i Membri interessati e alle parti interessate la possibilità di prendere visione di tutte le informazioni che non siano di natura riservata secondo la definizione del paragrafo 4, che siano pertinenti per la preparazione delle loro argomentazioni e utilizzate dalle autorità nell’ambito di un’inchiesta in materia di dazi compensativi, consentendo alle parti di predisporre le loro difese sulla base di tali informazioni.
 
-12.4 Tutti i dati che per loro stessa natura sono riservati (ad es. perché la loro divulgazione garantirebbe un notevole vantaggio competitivo a un concorrente o, al contrario, pregiudicherebbe gravemente il soggetto che ha fornito l’informazione o la persona dalla quale l’ha ottenuta), o che sono stati forniti in via riservata dalle parti interessate dall’inchiesta, previa presentazione di fondati motivi devono essere trattati come tali dalle autorità, e non dovranno essere divulgati senza l’espresso consenso della parte che li ha forniti[^179].
+12.4 Tutti i dati che per loro stessa natura sono riservati (ad es. perché la loro divulgazione garantirebbe un notevole vantaggio competitivo a un concorrente o, al contrario, pregiudicherebbe gravemente il soggetto che ha fornito l’informazione o la persona dalla quale l’ha ottenuta), o che sono stati forniti in via riservata dalle parti interessate dall’inchiesta, previa presentazione di fondati motivi devono essere trattati come tali dalle autorità, e non dovranno essere divulgati senza l’espresso consenso della parte che li ha forniti[^180].
 
 12.4.1 Le autorità chiedono ai Membri o alle parti interessate che hanno fornito informazioni di natura riservata di farne un compendio non riservato, sufficientemente dettagliato da consentire un’adeguata comprensione della sostanza delle informazioni fornite in via riservata. In casi eccezionali, tali Membri o parti possono specificare che le informazioni in questione non si prestano ad essere riassunte, e dovranno allora fornire i motivi che giustificano tale impossibilità.
 
-12.4.2 Ove le autorità ritengano che la richiesta di riservatezza non sia giustificata e la parte che ha fornito le informazioni non sia disposta a renderle pubbliche o ad autorizzarne la divulgazione in forma generalizzata o sintetica, esse possono non tener conto di tali informazioni, salvo dimostrazione convincente, da parte di fonti attendibili, dell’esattezza delle stesse[^180].
+12.4.2 Ove le autorità ritengano che la richiesta di riservatezza non sia giustificata e la parte che ha fornito le informazioni non sia disposta a renderle pubbliche o ad autorizzarne la divulgazione in forma generalizzata o sintetica, esse possono non tener conto di tali informazioni, salvo dimostrazione convincente, da parte di fonti attendibili, dell’esattezza delle stesse[^181].
 
 12.5 Salvo nei casi di cui al paragrafo 7, le autorità devono accertarsi, nel corso di un’inchiesta, dell’esattezza delle informazioni fornite dai Membri interessati o dalle parti interessate e sulle quali basano le proprie conclusioni.
 
@@ -5025,7 +5021,7 @@ L’elenco che precede non impedisce ai Membri di consentire che in tale elenco 
 
 13.1 Non appena possibile, successivamente all’accettazione di una domanda a norma dell’articolo 11, e in ogni caso prima dell’apertura dell’inchiesta, i Membri i cui prodotti possano essere oggetto di tale inchiesta saranno invitati a procedere a consultazioni, nell’intento di chiarire la situazione in ordine alle questioni di cui all’articolo 11, paragrafo 2, e di pervenire ad una soluzione definita di comune accordo.
 
-13.2 Inoltre, per tutta la durata dell’inchiesta, ai Membri i cui prodotti ne siano oggetto è offerta un’adeguata possibilità di proseguire le consultazioni, al fine di chiarire la situazione di fatto e di pervenire ad una soluzione concordata[^181].
+13.2 Inoltre, per tutta la durata dell’inchiesta, ai Membri i cui prodotti ne siano oggetto è offerta un’adeguata possibilità di proseguire le consultazioni, al fine di chiarire la situazione di fatto e di pervenire ad una soluzione concordata[^182].
 
 13.3 Salvo restando l’obbligo di concedere una ragionevole opportunità di procedere a consultazioni, le presenti disposizioni in materia non sono intese a impedire alle autorità di un Membro di procedere con celerità all’apertura di un’inchiesta, di giungere a decisioni preliminari o definitive, di segno positivo o negativo, o di applicare misure provvisorie o definitive, in conformità delle disposizioni del presente Accordo.
 
@@ -5040,9 +5036,9 @@ Ai fini della Parte V, qualsiasi metodo utilizzato dall’autorità inquirente p
 - c) una garanzia su prestiti da parte di un governo non s’intende conferire un vantaggio, a meno che non si riscontri una differenza tra l’importo di interessi versato dall’azienda beneficiaria su un prestito garantito dal governo e l’importo che la stessa avrebbe versato su un prestito commerciale comparabile in mancanza di una garanzia del governo. In questo caso il vantaggio corrisponderà alla differenza tra i due importi, rettificata in base a eventuali differenze nelle commissioni;
 - d) la fornitura di merci o servizi ovvero l’acquisto di merci da parte di un governo non s’intende conferire un vantaggio a meno che tale fornitura venga effettuata a fronte di un compenso inferiore all’importo che sarebbe adeguato, ovvero che l’acquisto venga effettuato a fronte di un compenso superiore all’importo che sarebbe adeguato. L’adeguatezza del compenso sarà determinata in relazione alle condizioni di mercato vigenti relativamente alla merce o al servizio in questione nel paese in cui ha luogo la fornitura o l’acquisto (ivi compresi prezzo, qualità, disponibilità, commerciabilità, trasporto e altre condizioni di acquisto o di vendita).
 
-###### Art. 15 Determinazione del danno[^182]
+###### Art. 15 Determinazione del danno[^183]
 
-15.1 La determinazione di un danno ai fini dell’articolo VI del GATT 1994 deve basarsi su elementi di prova diretti e comportare un esame obiettivo a) del volume delle importazioni sovvenzionate e del loro effetto sui prezzi dei prodotti simili[^183] sul mercato interno e b) della conseguente incidenza di tali importazioni sui produttori nazionali di tali prodotti.
+15.1 La determinazione di un danno ai fini dell’articolo VI del GATT 1994 deve basarsi su elementi di prova diretti e comportare un esame obiettivo a) del volume delle importazioni sovvenzionate e del loro effetto sui prezzi dei prodotti simili[^184] sul mercato interno e b) della conseguente incidenza di tali importazioni sui produttori nazionali di tali prodotti.
 
 15.2 Per quanto riguarda il volume delle importazioni sovvenzionate, le autorità incaricate dell’inchiesta esaminano se c’è stato un considerevole aumento di tali importazioni, sia in termini assoluti che in rapporto alla produzione o al consumo dell’importatore Membro. Quanto all’effetto delle importazioni sovvenzionate sui prezzi, le autorità inquirenti esaminano se tali importazioni sono avvenute a prezzi sensibilmente inferiori rispetto a quelli di un prodotto simile dell’importatore Membro, oppure se tali importazioni hanno comunque l’effetto di far scendere notevolmente i prezzi o di impedirne sensibili aumenti che altrimenti si sarebbero verificati. Uno solo, o diversi criteri tra quelli citati non costituiscono necessariamente una base di giudizio determinante.
 
@@ -5050,7 +5046,7 @@ Ai fini della Parte V, qualsiasi metodo utilizzato dall’autorità inquirente p
 
 15.4 L’esame dell’incidenza delle importazioni sovvenzionate sull’industria nazionale interessata deve comportare una valutazione di tutti i fattori e indici economici pertinenti che influiscono sul suo andamento, come la diminuzione reale o potenziale della produzione, delle vendite, della quota di mercato, dei profitti, della produttività, della redditività degli investimenti o dell’utilizzazione della capacità; dei fattori che incidono sui prezzi interni; degli effetti negativi, reali e potenziali, sul flusso di cassa, sulle scorte, sull’occupazione, sui salari, sulla crescita, sulla reperibilità di capitali o investimenti e, nel caso dell’agricoltura, di un possibile aumento dell’onere sui programmi di sostegno governativi. Questo elenco non è esauriente, né i criteri citati, singolarmente o combinati, costituiscono necessariamente una base di giudizio determinante.
 
-15.5 Il fatto che le importazioni sovvenzionate siano causa, per gli effetti[^184] delle sovvenzioni stesse, di un danno nel senso indicato nel presente Accordo, deve essere dimostrato. La dimostrazione del nesso causale tra le importazioni sovvenzionate e il danno arrecato all’industria nazionale deve basarsi sull’esame di tutti i pertinenti elementi di prova presentati alle autorità, le quali dovranno esaminare, oltre alle importazioni sovvenzionate, anche eventuali altri fattori noti che a loro volta arrecano danno all’industria nazionale; il danno causato da questi ultimi non deve essere imputato alle importazioni sovvenzionate. Tra questi fattori possono rientrare, tra l’altro: il volume e i prezzi di importazioni non sovvenzionate del prodotto in questione, una contrazione della domanda o mutamenti nell’andamento dei consumi, pratiche restrittive degli scambi messe in atto da produttori nazionali e stranieri e concorrenza fra gli stessi, sviluppi tecnologici nonché le prestazioni dell’industria nazionale in materia di esportazioni e produttività.
+15.5 Il fatto che le importazioni sovvenzionate siano causa, per gli effetti[^185] delle sovvenzioni stesse, di un danno nel senso indicato nel presente Accordo, deve essere dimostrato. La dimostrazione del nesso causale tra le importazioni sovvenzionate e il danno arrecato all’industria nazionale deve basarsi sull’esame di tutti i pertinenti elementi di prova presentati alle autorità, le quali dovranno esaminare, oltre alle importazioni sovvenzionate, anche eventuali altri fattori noti che a loro volta arrecano danno all’industria nazionale; il danno causato da questi ultimi non deve essere imputato alle importazioni sovvenzionate. Tra questi fattori possono rientrare, tra l’altro: il volume e i prezzi di importazioni non sovvenzionate del prodotto in questione, una contrazione della domanda o mutamenti nell’andamento dei consumi, pratiche restrittive degli scambi messe in atto da produttori nazionali e stranieri e concorrenza fra gli stessi, sviluppi tecnologici nonché le prestazioni dell’industria nazionale in materia di esportazioni e produttività.
 
 15.6 L’effetto delle importazioni sovvenzionate deve essere accertato in relazione alla produzione nazionale del prodotto simile, ove i dati disponibili permettano di individuare separatamente tale produzione sulla base di criteri quali i processi di produzione e i risultati di vendita e profitto dei produttori. Se non è possibile individuare separatamente tale produzione, gli effetti delle importazioni sovvenzionate sono da accertare esaminando la produzione del gruppo o della gamma di prodotti più ristretta possibile, comprendente anche il prodotto simile, per la quale possono essere forniti i dati necessari.
 
@@ -5068,7 +5064,7 @@ Nessuno dei predetti fattori costituisce, singolarmente, una base di giudizio de
 
 ###### Art. 16 Definizione di industria nazionale
 
-16.1 Ai fini del presente Accordo, l’espressione «industria nazionale» intende indicare, salvo per quanto disposto dal paragrafo 2 che segue, l’insieme dei produttori nazionali di prodotti simili, o quelli tra essi la cui produzione complessiva rappresenta una quota preponderante della produzione nazionale totale di tali prodotti, fermo restando che ove i produttori siano collegati[^185] agli esportatori o agli importatori, ovvero siano essi stessi importatori del prodotto presuntamente sovvenzionato, l’espressione «industria nazionale» può intendersi come indicante il resto dei produttori.
+16.1 Ai fini del presente Accordo, l’espressione «industria nazionale» intende indicare, salvo per quanto disposto dal paragrafo 2 che segue, l’insieme dei produttori nazionali di prodotti simili, o quelli tra essi la cui produzione complessiva rappresenta una quota preponderante della produzione nazionale totale di tali prodotti, fermo restando che ove i produttori siano collegati[^186] agli esportatori o agli importatori, ovvero siano essi stessi importatori del prodotto presuntamente sovvenzionato, l’espressione «industria nazionale» può intendersi come indicante il resto dei produttori.
 
 16.2 In casi eccezionali, il territorio di un Membro può essere suddiviso, per la produzione in questione, in due o più mercati in concorrenza tra loro, e in tal caso i produttori all’interno di ciascuno di tali mercati possono essere considerati un’industria separata se: a) i produttori che operano all’interno di tale mercato vendono la totalità o quasi della loro produzione del prodotto in questione in quello stesso mercato, e b) la domanda di quel mercato non è soddisfatta in misura determinante dai produttori del prodotto in questione con sede in altra parte del territorio. Nei casi suddetti il danno potrà ritenersi sussistente anche se gran parte dell’industria nazionale complessiva non ne sia stata interessata, a condizione che vi sia una concentrazione di importazioni sovvenzionate in quel singolo mercato e che inoltre tali importazioni causino danno ai produttori della totalità o quasi della produzione di quel mercato.
 
@@ -5096,7 +5092,7 @@ Nessuno dei predetti fattori costituisce, singolarmente, una base di giudizio de
 
 ###### Art. 18 Impegni
 
-18.1 La procedura potrà[^186] essere sospesa o chiusa senza l’applicazione di misure provvisorie o di dazi compensativi all’atto dell’assunzione volontaria di impegni soddisfacenti in base ai quali:
+18.1 La procedura potrà[^187] essere sospesa o chiusa senza l’applicazione di misure provvisorie o di dazi compensativi all’atto dell’assunzione volontaria di impegni soddisfacenti in base ai quali:
 
 - a) il governo dell’esportatore Membro accetti di sopprimere o limitare la sovvenzione o di prendere altre misure in merito ai suoi effetti; o
 - b) l’esportatore accetti di rivedere i suoi prezzi, in modo tale che le autorità inquirenti giungano alla conclusione che non sussiste più l’effetto dannoso della sovvenzione. Gli aumenti di prezzo conseguenti all’assunzione di tale impegno non dovranno essere più elevati di quanto sia necessario per eliminare l’importo della sovvenzione. Ove tali aumenti siano sufficienti ad eliminare il danno a carico dell’industria nazionale, è auspicabile che essi siano inferiori all’importo della sovvenzione.
@@ -5115,11 +5111,11 @@ Nessuno dei predetti fattori costituisce, singolarmente, una base di giudizio de
 
 19.1 Ove, dopo che si siano compiuti ragionevoli sforzi per portare a termine le consultazioni, un Membro stabilisca in via definitiva l’esistenza e l’importo della sovvenzione e concluda che, per effetto della stessa, le importazioni sovvenzionate causano un danno, lo stesso Membro può imporre un dazio compensativo conformemente alle disposizioni del presente articolo, salvo revoca della sovvenzione o delle sovvenzioni.
 
-19.2 La decisione di imporre o meno un dazio compensativo nei casi in cui sussistano tutti i presupposti, così come la decisione di applicare un dazio compensativo pari o inferiore all’importo della sovvenzione, spetta alle autorità dell’importatore Membro. È opportuno che l’applicazione sia facoltativa nella giurisdizione territoriale di tutti i Membri e che l’importo del dazio sia inferiore all’importo totale della sovvenzione, se tale minor importo è comunque sufficiente ad eliminare il pregiudizio per l’industria nazionale, e che si adottino procedure che consentano alle autorità interessate di tenere in debito conto le dichiarazioni delle parti nazionali interessate[^187] i cui interessi possano risentire negativamente dell’imposizione di un dazio compensativo.
+19.2 La decisione di imporre o meno un dazio compensativo nei casi in cui sussistano tutti i presupposti, così come la decisione di applicare un dazio compensativo pari o inferiore all’importo della sovvenzione, spetta alle autorità dell’importatore Membro. È opportuno che l’applicazione sia facoltativa nella giurisdizione territoriale di tutti i Membri e che l’importo del dazio sia inferiore all’importo totale della sovvenzione, se tale minor importo è comunque sufficiente ad eliminare il pregiudizio per l’industria nazionale, e che si adottino procedure che consentano alle autorità interessate di tenere in debito conto le dichiarazioni delle parti nazionali interessate[^188] i cui interessi possano risentire negativamente dell’imposizione di un dazio compensativo.
 
 19.3 Una volta applicato ad un qualsiasi prodotto, il dazio compensativo verrà riscosso, per l’importo adeguato al caso e senza discriminazione, su tutte le importazioni di quel prodotto che sono risultate sovvenzionate e causa di danno, qualunque ne sia la provenienza, salvo per quelle provenienti da soggetti che abbiano rinunciato alle sovvenzioni in questione e dei quali sia stata accettata l’assunzione di impegni in materia di prezzi ai sensi del presente Accordo. Un esportatore le cui esportazioni siano soggette ad un dazio compensativo definitivo ma che non sia stato effettivamente sottoposto ad inchiesta per motivi diversi da un rifiuto a collaborare, avrà diritto ad un rapido esame affinché le autorità inquirenti stabiliscano prontamente un’aliquota individuale per il dazio compensativo da applicare a tale esportatore.
 
-19.4 L’importo del dazio compensativo riscosso[^188] su un prodotto importato non potrà superare l’importo della sovvenzione di cui si sia constatata l’esistenza, calcolato in termini di sovvenzione per unità di prodotto sovvenzionato ed esportato.
+19.4 L’importo del dazio compensativo riscosso[^189] su un prodotto importato non potrà superare l’importo della sovvenzione di cui si sia constatata l’esistenza, calcolato in termini di sovvenzione per unità di prodotto sovvenzionato ed esportato.
 
 ###### Art. 20 Retroattività
 
@@ -5141,7 +5137,7 @@ Nessuno dei predetti fattori costituisce, singolarmente, una base di giudizio de
 
 21.2 Qualora vi siano motivi per farlo, le autorità riesaminano la necessità di tenere in essere il dazio agendo di propria iniziativa ovvero, trascorso un congruo periodo di tempo dall’imposizione del dazio compensativo definitivo, su richiesta di una parte interessata che motivi la necessità di tale riesame con dati precisi. Le parti interessate hanno inoltre il diritto di richiedere alle autorità di esaminare se sia necessario tenere in essere il dazio per neutralizzare la sovvenzione, se sussista la probabilità che il danno continui o si ripeta una volta revocato o modificato il diritto, o entrambe le ipotesi. Qualora, a seguito del riesame a norma del presente paragrafo, le autorità accertino che il dazio compensativo non è più giustificato, esso sarà soppresso immediatamente.
 
-21.3 In deroga alle disposizioni dei paragrafi 1 e 2, gli eventuali dazi compensativi sono da revocare non oltre cinque anni dalla loro imposizione (o dalla data del più recente riesame a norma del paragrafo 2, ove il riesame abbia riguardato sia la sovvenzione che il danno, ovvero a norma del presente paragrafo) salvo accertamento da parte delle autorità, nel corso di una revisione avviata prima di tale data, di propria iniziativa o su richiesta debitamente motivata presentata con un congruo anticipo rispetto a tale data dall’industria nazionale o per conto della stessa, che la rimozione del dazio possa portare alla prosecuzione o alla reiterazione della sovvenzione e del danno[^189]. Il dazio può restare in essere in attesa dell’esito del riesame.
+21.3 In deroga alle disposizioni dei paragrafi 1 e 2, gli eventuali dazi compensativi sono da revocare non oltre cinque anni dalla loro imposizione (o dalla data del più recente riesame a norma del paragrafo 2, ove il riesame abbia riguardato sia la sovvenzione che il danno, ovvero a norma del presente paragrafo) salvo accertamento da parte delle autorità, nel corso di una revisione avviata prima di tale data, di propria iniziativa o su richiesta debitamente motivata presentata con un congruo anticipo rispetto a tale data dall’industria nazionale o per conto della stessa, che la rimozione del dazio possa portare alla prosecuzione o alla reiterazione della sovvenzione e del danno[^190]. Il dazio può restare in essere in attesa dell’esito del riesame.
 
 21.4 All’eventuale riesame effettuato ai sensi del presente articolo si applicano le disposizioni dell’articolo 12 relative agli elementi di prova e alla procedura. Il riesame deve avvenire in tempi rapidi e concludersi di norma entro dodici mesi dalla data del suo inizio.
 
@@ -5151,7 +5147,7 @@ Nessuno dei predetti fattori costituisce, singolarmente, una base di giudizio de
 
 22.1 Ove le autorità siano convinte che gli elementi di prova addotti sono sufficienti a giustificare l’apertura di un’inchiesta a norma dell’articolo 11, ne danno notifica pubblica, oltre a darne notifica al Membro o ai Membri i cui prodotti sono oggetto dell’inchiesta, nonché alle altre parti che, secondo quanto risulta alle autorità inquirenti, sono interessate all’inchiesta.
 
-22.2 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque rendere note con rapporto separato[^190], informazioni adeguate su quanto segue:
+22.2 La notifica pubblica dell’apertura di un’inchiesta deve contenere, o comunque rendere note con rapporto separato[^191], informazioni adeguate su quanto segue:
 
 - i) nome del paese o paesi esportatori e del prodotto interessato;
 - ii) data di apertura dell’inchiesta;
@@ -5202,7 +5198,7 @@ Ogni Membro la cui legislazione nazionale contenga disposizioni in materia di mi
 
 25.2 I Membri provvederanno a notificare l’esistenza di una sovvenzione, quale definita all’articolo 1, paragrafo 1, e specifica ai sensi dell’articolo 2, concessa o tenuta in essere nell’ambito dei rispettivi territori.
 
-25.3 Il contenuto delle notifiche dovrebbe essere sufficientemente specifico in modo da consentire agli altri Membri di valutare gli effetti commerciali e di comprendere il funzionamento dei programmi di sovvenzione notificati. A questo proposito, e salvo restando il contenuto e la forma del questionario sulle sovvenzioni[^191], i Membri garantiranno che le rispettive notifiche contengano le seguenti informazioni:
+25.3 Il contenuto delle notifiche dovrebbe essere sufficientemente specifico in modo da consentire agli altri Membri di valutare gli effetti commerciali e di comprendere il funzionamento dei programmi di sovvenzione notificati. A questo proposito, e salvo restando il contenuto e la forma del questionario sulle sovvenzioni[^192], i Membri garantiranno che le rispettive notifiche contengano le seguenti informazioni:
 
 - i) forma della sovvenzione (sussidio, prestito, agevolazione fiscale, ecc.);
 - ii) importo unitario della sovvenzione o, nei casi dove non sia possibile, importo totale o importo annuale preventivato per la sovvenzione (indicando, ove possibile, la sovvenzione media unitaria nell’anno precedente);
@@ -5247,7 +5243,7 @@ Ogni Membro la cui legislazione nazionale contenga disposizioni in materia di mi
 
 27.3 Il divieto di cui all’articolo 3, paragrafo 1, lettera b), non si applica ai paesi in via di sviluppo Membri per un periodo di cinque anni, né si applica ai paesi meno avanzati Membri per un periodo di otto anni dalla data di entrata in vigore dell’Accordo OMC.
 
-27.4 I paesi in via di sviluppo Membri, di cui al paragrafo 2, lettera b, provvedono ad eliminare gradualmente le rispettive sovvenzioni alle esportazioni nell’arco del periodo di otto anni, preferibilmente in maniera progressiva. Fermo restando, tuttavia, che tali paesi in via di sviluppo Membri si asterranno dall’aumentare il livello delle rispettive sovvenzioni all’esportazione[^192], e provvederanno ad eliminarle entro un termine più breve rispetto a quello previsto nel presente paragrafo, ove il ricorso a tali sovvenzioni all’esportazione sia incompatibile con le loro esigenze di sviluppo. Qualora un paese in via di sviluppo Membro ritenga necessario mantenere tali sovvenzioni oltre il termine di 8 anni, al più tardi un anno prima della scadenza di tale termine esso deve avviare consultazioni con il Comitato, che stabilirà se la concessione di una proroga è giustificata, dopo aver esaminato le esigenze economiche, finanziarie e di sviluppo del Membro in questione. Se il Comitato stabilisce che la proroga è giustificata, il Membro interessato procede a consultazioni annuali con il comitato al fine di verificare la necessità di mantenere le sovvenzioni. Ove il Comitato non riscontri tale necessità, il Membro in questione provvede ad eliminare gradualmente le restanti sovvenzioni all’esportazione, entro due anni dalla scadenza dell’ultimo termine autorizzato.
+27.4 I paesi in via di sviluppo Membri, di cui al paragrafo 2, lettera b, provvedono ad eliminare gradualmente le rispettive sovvenzioni alle esportazioni nell’arco del periodo di otto anni, preferibilmente in maniera progressiva. Fermo restando, tuttavia, che tali paesi in via di sviluppo Membri si asterranno dall’aumentare il livello delle rispettive sovvenzioni all’esportazione[^193], e provvederanno ad eliminarle entro un termine più breve rispetto a quello previsto nel presente paragrafo, ove il ricorso a tali sovvenzioni all’esportazione sia incompatibile con le loro esigenze di sviluppo. Qualora un paese in via di sviluppo Membro ritenga necessario mantenere tali sovvenzioni oltre il termine di 8 anni, al più tardi un anno prima della scadenza di tale termine esso deve avviare consultazioni con il Comitato, che stabilirà se la concessione di una proroga è giustificata, dopo aver esaminato le esigenze economiche, finanziarie e di sviluppo del Membro in questione. Se il Comitato stabilisce che la proroga è giustificata, il Membro interessato procede a consultazioni annuali con il comitato al fine di verificare la necessità di mantenere le sovvenzioni. Ove il Comitato non riscontri tale necessità, il Membro in questione provvede ad eliminare gradualmente le restanti sovvenzioni all’esportazione, entro due anni dalla scadenza dell’ultimo termine autorizzato.
 
 27.5 I paesi in via di sviluppo Membri che siano divenuti competitivi nelle esportazioni di un determinato prodotto eliminano gradualmente le sovvenzioni all’esportazione relativamente a tale prodotto nell’arco di un periodo di due anni. Tuttavia, nel caso dei paesi in via di sviluppo Membri indicati nell’allegato VII che siano divenuti competitivi nelle esportazioni di uno o più prodotti, le sovvenzioni all’esportazione relativamente a tali prodotti saranno soppresse gradualmente nell’arco di un periodo di 8 anni.
 
@@ -5312,7 +5308,7 @@ Le disposizioni dell’articolo 6, paragrafo 1, e degli articoli 8 e 9 si applic
 
 ###### Art. 32 Altre disposizioni finali
 
-32.1 Contro una sovvenzione di un altro Membro non possono essere presi provvedimenti specifici che non siano conformi alle disposizioni del GATT 1994, come interpretato dal presente Accordo[^193].
+32.1 Contro una sovvenzione di un altro Membro non possono essere presi provvedimenti specifici che non siano conformi alle disposizioni del GATT 1994, come interpretato dal presente Accordo[^194].
 
 32.2 Non si possono formulare riserve nei confronti delle disposizioni del presente Accordo senza il consenso degli altri Membri.
 
@@ -5402,11 +5398,11 @@ Calcolo della sovvenzione totale ad valorem (art. 6, par. 1, lett. a)
 
 1. Il calcolo dell’importo di una sovvenzione ai fini dell’articolo 6, paragrafo 1, lettera a) sarà effettuato in termini di costi per il governo concedente.
 
-2. Salvo per quanto disposto ai paragrafi da 3 a 5, per determinare se la quota globale della sovvenzione supera il 5 per cento del valore del prodotto, quest’ultimo sarà calcolato in termini di valore totale del fatturato dell’azienda beneficiaria[^194] nei dodici mesi più recenti per i quali sono disponibili dati sulle vendite, precedenti il periodo nel quale viene accordata la sovvenzione[^195].
+2. Salvo per quanto disposto ai paragrafi da 3 a 5, per determinare se la quota globale della sovvenzione supera il 5 per cento del valore del prodotto, quest’ultimo sarà calcolato in termini di valore totale del fatturato dell’azienda beneficiaria[^195] nei dodici mesi più recenti per i quali sono disponibili dati sulle vendite, precedenti il periodo nel quale viene accordata la sovvenzione[^196].
 
 3. Ove la sovvenzione sia vincolata alla produzione o alla vendita di un dato prodotto, il valore dello stesso sarà calcolato in termini di valore totale delle vendite di tale prodotto, effettuate dall’azienda beneficiaria nei dodici mesi più recenti per i quali sono disponibili dati sulle vendite e che precedono il periodo in cui viene accordata la sovvenzione.
 
-4. Ove l’azienda beneficiaria sia in fase di avviamento, s’intende sussistere un grave danno se la quota globale della sovvenzione supera il 15 per cento del totale dei fondi investiti. Ai fini del presente paragrafo, il periodo di avviamento non si estenderà oltre il primo anno di produzione[^196].
+4. Ove l’azienda beneficiaria sia in fase di avviamento, s’intende sussistere un grave danno se la quota globale della sovvenzione supera il 15 per cento del totale dei fondi investiti. Ai fini del presente paragrafo, il periodo di avviamento non si estenderà oltre il primo anno di produzione[^197].
 
 5. Ove l’azienda beneficiaria sia ubicata in un paese con una economia a tendenza inflazionistica, il valore del prodotto sarà calcolato in termini di fatturato totale dell’azienda beneficiaria (ovvero di vendite del prodotto di pertinenza, se la sovvenzione è vincolata) nell’anno civile precedente indicizzato in base al tasso di inflazione registrato nei dodici mesi precedenti quello in cui dev’essere accordata la sovvenzione.
 
@@ -5422,7 +5418,7 @@ Procedure per la raccolta di informazioni concernenti il grave danno
 
 1. Ciascun Membro è tenuto a collaborare nella raccolta di elementi di prova da sottoporre all’esame di un gruppo speciale nell’ambito delle procedure indicate all’articolo 7, paragrafi da 4 a 6. Le parti di una controversia ed eventuali paesi terzi interessati Membri provvederanno a notificare all’Organo di conciliazione DSB, non appena siano state invocate le disposizioni dell’articolo 7, paragrafo 4, l’autorità responsabile per l’amministrazione di tali situazioni nei rispettivi territori e le procedure da seguire per ottemperare a richieste di informazioni.
 
-2. Nei casi in cui le questioni vengono deferite al DSB, ai sensi dell’articolo 7 paragrafo 4, quest’ultimo provvederà, su richiesta, ad avviare la procedura per ottenere dal governo del Membro sovvenzionante le informazioni necessarie per determinare l’esistenza e l’importo della sovvenzione, il valore del fatturato totale delle aziende sovvenzionate, nonché le informazioni necessarie per analizzare gli effetti negativi causati dal prodotto sovvenzionato[^197]. Nel corso di tale procedura, ove necessario, saranno poste domande al governo del Membro sovvenzionante e al governo del Membro che ha richiesto l’apertura dell’inchiesta, per raccogliere informazioni e per chiarire e approfondire i dati disponibili alle parti interessate nella controversia, attraverso le procedure di notifica illustrate nella Parte VII[^198]
+2. Nei casi in cui le questioni vengono deferite al DSB, ai sensi dell’articolo 7 paragrafo 4, quest’ultimo provvederà, su richiesta, ad avviare la procedura per ottenere dal governo del Membro sovvenzionante le informazioni necessarie per determinare l’esistenza e l’importo della sovvenzione, il valore del fatturato totale delle aziende sovvenzionate, nonché le informazioni necessarie per analizzare gli effetti negativi causati dal prodotto sovvenzionato[^198]. Nel corso di tale procedura, ove necessario, saranno poste domande al governo del Membro sovvenzionante e al governo del Membro che ha richiesto l’apertura dell’inchiesta, per raccogliere informazioni e per chiarire e approfondire i dati disponibili alle parti interessate nella controversia, attraverso le procedure di notifica illustrate nella Parte VII[^199]
 
 3. In caso di effetti sui mercati di paesi terzi, una parte interessata nella controversia potrà raccogliere, anche ponendo domande al governo del paese terzo, informazioni necessarie per analizzare gli effetti pregiudizievoli, che altrimenti non sarebbero ragionevolmente ottenibili dal Membro che ha richiesto l’apertura dell’inchiesta o da quello sovvenzionante. Questa possibilità andrebbe amministrata in modo tale da non imporre un onere eccessivo al paese terzo. In particolare, tale Membro non sarà tenuto ad effettuare un’analisi di mercato o dei prezzi specificamente a tal fine. Le informazioni da fornire saranno quelle già disponibili o facilmente ottenibili dal Membro in questione (ad esempio i dati più recenti già raccolti da istituti di statistica pertinenti, ma non ancora pubblicati, dati doganali concernenti le importazioni e i valori dichiarati dei prodotti interessati, ecc.). Tuttavia, ove una parte interessata nella controversia effettui a proprie spese un’analisi di mercato dettagliata, il compito della persona o dell’azienda incaricata di svolgere tale analisi sarà facilitato dalle autorità del paese terzo e tale persona o azienda avrà accesso a tutte le informazioni che normalmente non sono mantenute riservate dal governo.
 
@@ -5467,7 +5463,7 @@ Paesi in via di sviluppo Membri ai quali si fa riferimento nell’articolo 27, p
 I paesi in via di sviluppo Membri non soggetti alle disposizioni dell’articolo 3, paragrafo 1, lettera a), a norma dell’articolo 27, paragrafo 2, lettera a) sono i seguenti:
 
 - a) paesi meno avanzati indicati come tali dalle Nazioni Unite e che siano Membri dell’OMC;
-- b) ciascuno dei seguenti paesi in via di sviluppo Membri dell’OMC s’intenderà soggetto alle disposizioni applicabili ad altri paesi in via di sviluppo Membri ai sensi dell’articolo 27, paragrafo 2, lettera b), quando il PNL pro capite abbia raggiunto 1.000 USD annui[^199]: Bolivia, Camerun, Congo, Costa d’Avorio, Repubblica Dominicana, Egitto, Ghana, Guatemala, Guyana, India, Indonesia, Kenya, Marocco, Nicaragua, Nigeria, Pakistan, Filippine, Senegal, Sri Lanka e Zimbabwe.
+- b) ciascuno dei seguenti paesi in via di sviluppo Membri dell’OMC s’intenderà soggetto alle disposizioni applicabili ad altri paesi in via di sviluppo Membri ai sensi dell’articolo 27, paragrafo 2, lettera b), quando il PNL pro capite abbia raggiunto 1.000 USD annui[^200]: Bolivia, Camerun, Congo, Costa d’Avorio, Repubblica Dominicana, Egitto, Ghana, Guatemala, Guyana, India, Indonesia, Kenya, Marocco, Nicaragua, Nigeria, Pakistan, Filippine, Senegal, Sri Lanka e Zimbabwe.
 
 Allegato 1A.14
 
@@ -5497,27 +5493,11 @@ Allegato 1A.15
 
 Concluso a Ginevra il 27 novembre 2014
 
-Approvato dall’Assemblea federale il 20 marzo 2015<sup>[^200]</sup>
+Approvato dall’Assemblea federale il 20 marzo 2015<sup>[^201]</sup>
 
 Ratificato dalla Svizzera con strumento depositato il 2 settembre 2015
 
 Entrato in vigore per la Svizzera il 22 febbraio 2017
-
-## Preambolo
-
-I Paesi membri,
-
-*tenuto conto* dei negoziati avviati in seguito alla Dichiarazione ministeriale di Doha;
-
-*richiamando* e riaffermando il mandato e i principi sanciti nel paragrafo 27 della Dichiarazione ministeriale di Doha (WT/MIN(01)/DEC/1), nell’allegato D della Decisione sul programma di lavoro di Doha adottata dal Consiglio generale il 1° agosto 2004 (WT/L/579) e nel paragrafo 33 dell’allegato E della Dichiarazione ministeriale di Hong Kong (WT/MIN(05)/DEC);
-
-*animati* dal desiderio di chiarire e migliorare aspetti rilevanti degli articoli V, VIII e X del GATT 1994 e nell’intento di accelerare ulteriormente la circolazione, lo svincolo e lo sdoganamento delle merci, comprese le merci in transito;
-
-*riconoscendo* le particolari esigenze dei Paesi membri in sviluppo e soprattutto dei Paesi membri meno avanzati e animati dal desiderio di accrescere l’assistenza e il sostegno per il rafforzamento delle capacità (*capacity building*) in quest’ambito;
-
-*riconoscendo* la necessità di un’effettiva cooperazione tra i Paesi membri sulle questioni inerenti l’agevolazione degli scambi e il rispetto delle esigenze in materia doganale,
-
-convengono quanto segue:
 
 ## Sezione I
 
@@ -5544,7 +5524,7 @@ convengono quanto segue:
 
 2.1 Ogni Paese membro mette a disposizione su Internet e aggiorna, per quanto possibile e se opportuno, le informazioni seguenti:
 
-- (a) una descrizione[^201] delle sue procedure d’importazione, esportazione e transito, comprese le procedure di ricorso o di riesame, che informi i Governi, i commercianti e altre parti interessate sulle formalità pratiche necessarie ai fini dell’importazione, dell’esportazione e del transito;
+- (a) una descrizione[^202] delle sue procedure d’importazione, esportazione e transito, comprese le procedure di ricorso o di riesame, che informi i Governi, i commercianti e altre parti interessate sulle formalità pratiche necessarie ai fini dell’importazione, dell’esportazione e del transito;
 - (b) i moduli e i documenti richiesti per l’importazione verso o l’esportazione dal suo territorio o per il transito attraverso il suo territorio;
 - (c) le coordinate del suo punto o dei suoi punti d’informazione.
 
@@ -5609,7 +5589,7 @@ Ogni Paese membro pubblica almeno:
 - (b) il termine entro il quale pronuncerà una decisione anticipata; e
 - (c) la durata di validità della decisione anticipata.
 
-<sup>7.</sup> Ogni Paese membro provvede affinché, su domanda scritta di un richiedente, si proceda a un riesame della decisione anticipata o della decisione di annullarla, modificarla o invalidarla.[^202]
+<sup>7.</sup> Ogni Paese membro provvede affinché, su domanda scritta di un richiedente, si proceda a un riesame della decisione anticipata o della decisione di annullarla, modificarla o invalidarla.[^203]
 
 <sup>8.</sup> Ogni Paese membro si sforza di rendere pubblicamente accessibili tutte le informazioni sulle decisioni anticipate che ritiene possano risultare di particolare interesse anche per le altre parti coinvolte, tenendo conto della necessità di tutelare le informazioni commerciali confidenziali.
 
@@ -5618,7 +5598,7 @@ Ogni Paese membro pubblica almeno:
 - (a)
   Con l’espressione «decisione anticipata» s’intende una decisione scritta comunicata da un Paese membro al richiedente prima dell’importazione di una merce a cui si riferisce la richiesta, che stabilisce il trattamento accordato dal Paese membro alla merce al momento dell’importazione per quanto riguarda:
   - (i) la classificazione tariffaria della merce; e
-  - (ii) l’origine della merce.[^203]
+  - (ii) l’origine della merce.[^204]
 - (b)
   Oltre alle decisioni anticipate definite alla lettera (a), i Paesi membri sono invitati a pronunciare decisioni anticipate per quanto riguarda:
   - (i) il metodo o i criteri adeguati da utilizzare per determinare il valore doganale in base a un insieme particolare di fatti, e la loro applicazione;
@@ -5632,7 +5612,7 @@ Ogni Paese membro pubblica almeno:
 
 <sup>1.</sup>
 
-Ogni Paese membro prevede che qualsiasi persona oggetto di una decisione amministrativa[^204] pronunciata dalle dogane abbia diritto, sul suo territorio:
+Ogni Paese membro prevede che qualsiasi persona oggetto di una decisione amministrativa[^205] pronunciata dalle dogane abbia diritto, sul suo territorio:
 
 - a) a presentare ricorso o a richiedere un riesame amministrativo presso un’autorità amministrativa superiore al funzionario o al servizio che ha pronunciato la decisione, o indipendente da questi ultimi;
 - e/o
@@ -5649,7 +5629,7 @@ Ogni Paese membro garantisce che, nel caso in cui la decisione sul ricorso o sul
 - (a) entro i termini prefissati specificati nelle sue leggi o regolamenti; o
 - (b) senza indebito ritardo,
 
-il richiedente abbia il diritto di presentare un altro ricorso o di richiedere un altro riesame presso l’autorità amministrativa o l’autorità giudiziaria, o di adire in altro modo l’autorità giudiziaria.[^205]
+il richiedente abbia il diritto di presentare un altro ricorso o di richiedere un altro riesame presso l’autorità amministrativa o l’autorità giudiziaria, o di adire in altro modo l’autorità giudiziaria.[^206]
 
 <sup>5.</sup> Ogni Paese membro garantisce che la persona di cui al paragrafo 1 sia informata sui motivi della decisione amministrativa affinché possa avviare le procedure di ricorso o di riesame nel caso in cui ciò sia necessario.
 
@@ -5767,7 +5747,7 @@ Ogni Paese membro adotta o mantiene, per quanto possibile, procedure che consent
 
 **6**Determinazione e pubblicazione dei tempi medi necessari allo svincolo
 
-6.1 I Paesi membri sono invitati a misurare e a pubblicare il tempo medio di cui necessitano per lo svincolo delle merci, periodicamente e in modo sistematico, per mezzo di strumenti quali, tra gli altri, lo studio sui tempi necessari allo svincolo dell’Organizzazione mondiale delle dogane (denominata nel presente Accordo «OMD»).[^206]
+6.1 I Paesi membri sono invitati a misurare e a pubblicare il tempo medio di cui necessitano per lo svincolo delle merci, periodicamente e in modo sistematico, per mezzo di strumenti quali, tra gli altri, lo studio sui tempi necessari allo svincolo dell’Organizzazione mondiale delle dogane (denominata nel presente Accordo «OMD»).[^207]
 
 6.2 I Paesi membri sono invitati a condividere con il Comitato le loro esperienze nella misurazione dei tempi medi necessari allo svincolo, compresi i metodi utilizzati, le strozzature individuate e qualsiasi ripercussione sull’efficienza.
 
@@ -5788,7 +5768,7 @@ Ogni Paese membro adotta o mantiene, per quanto possibile, procedure che consent
   - (i) non sono concepiti né applicati in modo da consentire o da creare una discriminazione arbitraria o ingiustificata tra gli operatori per i quali vigono le stesse condizioni; e
   - (ii) per quanto possibile, non limitano la partecipazione delle piccole e medie imprese.
 
-7.3 Le misure di agevolazione degli scambi previste conformemente al sottoparagrafo 7.1 includono almeno tre delle misure seguenti:[^207]
+7.3 Le misure di agevolazione degli scambi previste conformemente al sottoparagrafo 7.1 includono almeno tre delle misure seguenti:[^208]
 
 - (a) ridotti requisiti in materia di documenti e di dati, se del caso;
 - (b) un basso tasso di ispezioni materiali e di esami, se del caso;
@@ -5806,7 +5786,7 @@ Ogni Paese membro adotta o mantiene, per quanto possibile, procedure che consent
 
 **8** Spedizioni accelerate
 
-8.1 Ogni Paese membro adotta o mantiene procedure che consentano lo svincolo accelerato almeno per le merci entranti attraverso impianti aeroportuali alle persone che richiedono un tale trattamento, mantenendo tuttavia il controllo doganale.[^208] Se un Paese membro utilizza criteri[^209] limitativi per quanto riguarda le persone che possono richiedere un tale trattamento, esso potrà esigere nei criteri pubblicati che, come condizioni di autorizzazione per l’applicazione del trattamento descritto al sottoparagrafo 8.2 alle sue spedizioni accelerate, il richiedente:
+8.1 Ogni Paese membro adotta o mantiene procedure che consentano lo svincolo accelerato almeno per le merci entranti attraverso impianti aeroportuali alle persone che richiedono un tale trattamento, mantenendo tuttavia il controllo doganale.[^209] Se un Paese membro utilizza criteri[^210] limitativi per quanto riguarda le persone che possono richiedere un tale trattamento, esso potrà esigere nei criteri pubblicati che, come condizioni di autorizzazione per l’applicazione del trattamento descritto al sottoparagrafo 8.2 alle sue spedizioni accelerate, il richiedente:
 
 - (a) fornisca l’infrastruttura adeguata e garantisca il pagamento delle spese doganali legate al trattamento delle spedizioni accelerate nel caso in cui il richiedente adempia le prescrizioni del Paese membro per l’esecuzione di questo trattamento in un apposito impianto;
 - (b) presenti prima dell’arrivo di una spedizione accelerata le informazioni necessarie allo svincolo;
@@ -5826,7 +5806,7 @@ Ogni Paese membro adotta o mantiene, per quanto possibile, procedure che consent
 
 8.3 Nessuna disposizione dei sottoparagrafi 8.1 e 8.2 influisce sul diritto di un Paese membro di esaminare, trattenere, sequestrare o confiscare merci o di rifiutarne l’entrata, o di effettuare controlli dopo lo sdoganamento, anche in relazione all’utilizzo di sistemi di gestione dei rischi. Inoltre, nessuna disposizione dei sottoparagrafi 8.1 e 8.2 impedisce a un Paese membro di esigere, come condizione dello svincolo, la presentazione di informazioni supplementari e il rispetto delle prescrizioni in materia di licenze non automatiche.
 
-**9**Merci deperibili[^210]
+**9**Merci deperibili[^211]
 
 9.1 Al fine di impedire qualsiasi perdita o deterioramento evitabili di merci deperibili e a condizione che siano adempiute tutte le prescrizioni regolamentari, ogni Paese membro prevede di accordare lo svincolo delle merci deperibili:
 
@@ -5876,7 +5856,7 @@ Ogni Paese membro autorizza, per quanto possibile e a condizione che siano ademp
 
 2.2 Se un organismo governativo di un Paese membro detiene già l’originale di un tale documento, qualsiasi altro organismo di questo Paese membro accetta, ove applicabile, invece dell’originale, una copia in forma cartacea o elettronica rilasciata dall’organismo che detiene l’originale.
 
-2.3 Un Paese membro non esige come condizione dell’importazione l’originale o la copia delle dichiarazioni di esportazione presentate alle autorità doganali del Paese membro esportatore.[^211]
+2.3 Un Paese membro non esige come condizione dell’importazione l’originale o la copia delle dichiarazioni di esportazione presentate alle autorità doganali del Paese membro esportatore.[^212]
 
 **3** Uso delle norme internazionali
 
@@ -5900,7 +5880,7 @@ Ogni Paese membro autorizza, per quanto possibile e a condizione che siano ademp
 
 5.1 I Paesi membri non esigono che si ricorra a ispezioni prima della spedizione in relazione alla classificazione tariffaria e alla valutazione doganale.
 
-5.2 Fatto salvo il diritto dei Paesi membri di utilizzare altri tipi di ispezione prima della spedizione non contemplati dal sottoparagrafo 5.1, i Paesi membri sono invitati a non introdurre né applicare nuove prescrizioni concernenti il loro utilizzo.[^212]
+5.2 Fatto salvo il diritto dei Paesi membri di utilizzare altri tipi di ispezione prima della spedizione non contemplati dal sottoparagrafo 5.1, i Paesi membri sono invitati a non introdurre né applicare nuove prescrizioni concernenti il loro utilizzo.[^213]
 
 **6** Ricorso agli spedizionieri doganali
 
@@ -5972,7 +5952,7 @@ Le formalità, le prescrizioni in materia di documentazione richiesta e i contro
 
 <sup>10.</sup> Dopo che il traffico in transito è arrivato all’ufficio doganale attraverso il quale lascia il territorio di un Paese membro, questo ufficio termina tempestivamente l’operazione di transito se le prescrizioni in materia di transito sono adempiute.
 
-<sup>11.</sup> Se un Paese membro richiede una garanzia sotto forma di cauzione, deposito o altro strumento monetario o non monetario[^213] adeguato al traffico in transito, tale garanzia si limita unicamente ad assicurarsi che le prescrizioni derivanti da questo traffico in transito siano adempiute.
+<sup>11.</sup> Se un Paese membro richiede una garanzia sotto forma di cauzione, deposito o altro strumento monetario o non monetario[^214] adeguato al traffico in transito, tale garanzia si limita unicamente ad assicurarsi che le prescrizioni derivanti da questo traffico in transito siano adempiute.
 
 <sup>12.</sup> Dopo che il Paese membro ha determinato che le sue prescrizioni in materia di transito sono state adempiute, la garanzia è liberata senza indugio.
 
@@ -5996,7 +5976,7 @@ I Paesi membri si sforzano di cooperare e di coordinare le loro attività al fin
 
 **1** Misure che promuovono il rispetto delle prescrizioni e la cooperazione
 
-1.1 I Paesi membri convengono che è importante fare in modo che i commercianti conoscano i loro obblighi in materia di rispetto delle prescrizioni, incoraggiare il rispetto volontario delle medesime per consentire agli importatori, in circostanze adeguate, di effettuare rettifiche senza sanzioni, e applicare misure volte a garantire il rispetto delle prescrizioni al fine di adottare misure più severe nei confronti dei commercianti inadempienti.[^214]
+1.1 I Paesi membri convengono che è importante fare in modo che i commercianti conoscano i loro obblighi in materia di rispetto delle prescrizioni, incoraggiare il rispetto volontario delle medesime per consentire agli importatori, in circostanze adeguate, di effettuare rettifiche senza sanzioni, e applicare misure volte a garantire il rispetto delle prescrizioni al fine di adottare misure più severe nei confronti dei commercianti inadempienti.[^215]
 
 1.2 I Paesi membri sono invitati a scambiarsi informazioni sulle migliori pratiche relative alla gestione del rispetto delle prescrizioni in materia doganale, anche tramite il Comitato. Essi sono invitati a cooperare per quanto riguarda gli orientamenti tecnici o l’assistenza e il sostegno per il rafforzamento delle capacità ai fini dell’amministrazione delle misure volte a garantire il rispetto delle prescrizioni e per migliorare l’efficacia di queste misure.
 
@@ -6016,7 +5996,7 @@ Un Paese membro presenta una richiesta di informazioni soltanto dopo aver effett
 
 - (a) la questione di cui si tratta, compreso, se opportuno e disponibile, il numero che identifica la dichiarazione di esportazione corrispondente alla dichiarazione d’importazione in questione;
 - (b) lo scopo per il quale il Paese membro richiedente desidera ottenere le informazioni o i documenti, nonché i nomi e le coordinate delle persone alle quali si riferisce la richiesta, se tali informazioni sono note;
-- (c) se il Paese membro al quale è indirizzata la richiesta lo richiede, e se opportuno, la conferma[^215] della verifica;
+- (c) se il Paese membro al quale è indirizzata la richiesta lo richiede, e se opportuno, la conferma[^216] della verifica;
 - (d) le informazioni o i documenti specifici richiesti;
 - (e) l’identità dell’ufficio all’origine della richiesta;
 - (f) un rinvio alle disposizioni di diritto nazionale e del sistema giuridico del Paese membro richiedente che reggono l’acquisizione, la protezione, l’utilizzo, la divulgazione, la conservazione e la distruzione delle informazioni confidenziali e dei dati personali.
@@ -6114,7 +6094,7 @@ Periodo coperto dalla notifica:
 
 Campo d’applicazione l’8 marzo 2017
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore[^216] |  |
+| Stati partecipanti | Ratifica |  | Entrata in vigore[^217] |  |
 |---|---|---|---|---|
 | Afghanistan | 29 luglio | 2016 |  |  |
 | Albania | 10 maggio | 2016 |  |  |
@@ -6230,7 +6210,7 @@ Campo d’applicazione l’8 marzo 2017
 | Vietnam | 15 dicembre | 2015 |  |  |
 | Zambia | 16 dicembre | 2015 |  |  |
 
-Allegato 1.B
+Allegato 1B
 
 # Accordo generale<br>sugli scambi di servizi
 
@@ -6326,7 +6306,7 @@ Allegato sulle telecomunicazioni
 
 Allegato concernente i negoziati sulle telecomunicazioni di base
 
-## Accordo generale sugli scambi di servizi[^217]
+## Accordo generale sugli scambi di servizi[^218]
 
 I Membri,
 
@@ -6369,7 +6349,7 @@ hanno concordato quanto segue:
 
 #### Elenco delle esenzioni a norma dell’articolo II
 
-[Gli elenchi concordati di esenzioni a norma dell’articolo II, paragrafo 2 saranno allegati in questo punto della copia di negoziato dell’Accordo OMC[^218].]
+[Gli elenchi concordati di esenzioni a norma dell’articolo II, paragrafo 2 saranno allegati in questo punto della copia di negoziato dell’Accordo OMC[^219].]
 
 ### Allegato sulla circolazione delle persone fisiche che forniscono servizi ai sensi dell’Accordo
 
@@ -6379,17 +6359,17 @@ hanno concordato quanto segue:
 
 3. Conformemente alle Parti III e IV dell’Accordo, i Membri possono negoziare impegni specifici relativamente alla circolazione di tutte le categorie di persone fisiche che forniscono servizi ai sensi dell’Accordo. Alle persone fisiche che sono oggetto di un impegno specifico sarà consentito di fornire il servizio in conformità delle condizioni e modalità di tale impegno.
 
-4. L’Accordo non impedisce ai Membri di applicare misure per regolamentare l’ingresso, o il soggiorno temporaneo, di persone fisiche nei rispettivi territori, ivi comprese le misure che fossero necessarie per tutelare l’integrità dei confini e garantirne il regolare attraversamento da parte di persone fisiche, purché tali misure non siano applicate in maniera tale da annullare o compromettere i vantaggi derivanti ai Membri dalle condizioni e modalità di un impegno specifico[^219].
+4. L’Accordo non impedisce ai Membri di applicare misure per regolamentare l’ingresso, o il soggiorno temporaneo, di persone fisiche nei rispettivi territori, ivi comprese le misure che fossero necessarie per tutelare l’integrità dei confini e garantirne il regolare attraversamento da parte di persone fisiche, purché tali misure non siano applicate in maniera tale da annullare o compromettere i vantaggi derivanti ai Membri dalle condizioni e modalità di un impegno specifico[^220].
 
-#### Terzo Protocollo<br>relativo all’Allegato sulla circolazione delle persone fisiche che forniscono servizi finanziari ai sensi dell’Accordo generale sugli scambi di servizi[^220]
+#### Terzo Protocollo<br>relativo all’Allegato sulla circolazione delle persone fisiche che forniscono servizi finanziari ai sensi dell’Accordo generale sugli scambi di servizi[^221]
 
 Concluso a Ginevra il 6 ottobre 1995
 
 Entrato in vigore per la Svizzera il 29 dicembre 1996
 
-Traduzione[^221]
+Traduzione[^222]
 
-I Membri dell’Organizzazione mondiale del commercio i cui Elenchi degli impegni specifici allegati all’Accordo generale sugli scambi di servizi in materia di circolazione delle persone fisiche sono allegati al presente Protocollo[^222],
+I Membri dell’Organizzazione mondiale del commercio i cui Elenchi degli impegni specifici allegati all’Accordo generale sugli scambi di servizi in materia di circolazione delle persone fisiche sono allegati al presente Protocollo[^223],
 
 avendo svolto negoziati, in conformità della Decisione ministeriale sui negoziati concernenti la circolazione delle persone fisiche adottata a Marrakech il 15 aprile 1994,
 
@@ -6507,15 +6487,15 @@ Ai fini del presente allegato:
 
 3. Il Consiglio per gli scambi di servizi definisce le procedure necessarie per l’applicazione dei paragrafi 1 e 2.
 
-#### Secondo Protocollo<br>relativo al Secondo Allegato sui servizi finanziari dell’Accordo generale sugli scambi di servizi[^223]
+#### Secondo Protocollo<br>relativo al Secondo Allegato sui servizi finanziari dell’Accordo generale sugli scambi di servizi[^224]
 
 Concluso a Ginevra il 6 ottobre 1995
 
 Entrato in vigore per la Svizzera il 1° settembre 1996
 
-Traduzione[^224]
+Traduzione[^225]
 
-*I Membri dell’Organizzazione mondiale del commercio* (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di servizi finanziari sono allegati al presente Protocollo[^225] (qui di seguito denominati «Membri interessati»),
+*I Membri dell’Organizzazione mondiale del commercio* (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di servizi finanziari sono allegati al presente Protocollo[^226] (qui di seguito denominati «Membri interessati»),
 
 avendo svolto negoziati, in conformità della Decisione ministeriale sui servizi finanziari adottata a Marrakech il 15 aprile 1994,
 
@@ -6550,7 +6530,7 @@ Riconoscendo la specificità del settore delle telecomunicazioni e, in particola
 
 #### 2. Ambito di applicazione
 
-- a) Il presente allegato si applica a tutte le misure adottate da un Membro che riguardano l’accesso a reti e servizi pubblici di telecomunicazione e il loro utilizzo[^226].
+- a) Il presente allegato si applica a tutte le misure adottate da un Membro che riguardano l’accesso a reti e servizi pubblici di telecomunicazione e il loro utilizzo[^227].
 - b) Il presente allegato non si applica a misure riguardanti la diffusione via cavo o via etere di programmi radiofonici o televisivi.
 - c)
   Nulla di quanto contenuto nel presente allegato è da interpretarsi nel senso di:
@@ -6573,7 +6553,7 @@ Nell’applicazione dell’articolo III dell’Accordo, ciascun Membro garantisc
 
 #### 5. Accesso a reti e servizi pubblici di trasporto di telecomunicazioni e relativo utilizzo
 
-- a) Ciascun Membro garantisce che a qualsiasi fornitore di servizi di un altro Membro sia consentito l’accesso e l’utilizzo di reti e servizi pubblici di trasporto di telecomunicazioni a termini e condizioni ragionevoli e non discriminatorie, ai fini della fornitura di un servizio incluso nell’Elenco di tale Membro. Il presente obbligo si applica, tra l’altro, a quanto espresso alle lettere da b) a f)[^227].
+- a) Ciascun Membro garantisce che a qualsiasi fornitore di servizi di un altro Membro sia consentito l’accesso e l’utilizzo di reti e servizi pubblici di trasporto di telecomunicazioni a termini e condizioni ragionevoli e non discriminatorie, ai fini della fornitura di un servizio incluso nell’Elenco di tale Membro. Il presente obbligo si applica, tra l’altro, a quanto espresso alle lettere da b) a f)[^228].
 - b)
   Ciascun Membro garantisce che i fornitori di servizi di qualsiasi altro Membro abbiano accesso e possano utilizzare le reti o i servizi pubblici di trasporto di telecomunicazioni offerti nel suo territorio o attraverso i suoi confini, ivi compresi circuiti privati affittati, e garantisce a tal fine, fermo restando quanto disposto alle lettere e) e f) che a tali fornitori sia consentito:
   - i) di acquistare o affittare e collegare terminali e altre apparecchiature che fungano da interfaccia con la rete e che siano necessarie per la fornitura dei servizi;
@@ -6617,15 +6597,15 @@ Nell’applicazione dell’articolo III dell’Accordo, ciascun Membro garantisc
 
 2. Il paragrafo 1 non si applica ad eventuali impegni specifici in materia di telecomunicazioni di base inseriti nell’Elenco di un Membro.
 
-#### Quarto Protocollo<br>relativo all’Allegato concernente i negoziati<br>sulle telecomunicazioni di base dell’Accordo generale<br>sugli scambi di servizi[^228]
+#### Quarto Protocollo<br>relativo all’Allegato concernente i negoziati<br>sulle telecomunicazioni di base dell’Accordo generale<br>sugli scambi di servizi[^229]
 
 Concluso a Ginevra il 15 aprile 1997
 
 Entrato in vigore per la Svizzera il 5 febbraio 1998
 
-Traduzione[^229]
+Traduzione[^230]
 
-I Membri dell’Organizzazione mondiale del commercio (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di telecomunicazioni di base sono allegati al presente Protocollo[^230] (qui di seguito denominati «Membri interessati»),
+I Membri dell’Organizzazione mondiale del commercio (qui di seguito denominata «OMC»), i cui Elenchi degli impegni specifici e i cui Elenchi delle esenzioni di cui all’articolo II dell’Accordo generale sugli scambi di servizi in materia di telecomunicazioni di base sono allegati al presente Protocollo[^231] (qui di seguito denominati «Membri interessati»),
 
 avendo svolto negoziati, in conformità della Decisione ministeriale concernente i negoziati sulle telecomunicazioni di base adottata a Marrakech il 15 aprile 1994,
 
@@ -6641,7 +6621,7 @@ concordano quanto segue:
 
 Fatto a Ginevra il 15 aprile 1997 in un’unica copia nelle lingue inglese, francese e spagnola, ogni testo facente egualmente fede, salvo disposizioni contrarie relative agli Elenchi allegati al presente Protocollo.
 
-Allegato 1.C
+Allegato 1C
 
 # Accordo<br>sugli aspetti dei diritti di proprietà intellettuale <br>attinenti al commercio (TRIPS)
 
@@ -6710,7 +6690,7 @@ hanno convenuto quanto segue:
 
 <sup>2.</sup> Ai fini del presente Accordo, l’espressione «proprietà intellettuale» comprende tutte le categorie di proprietà intellettuale di cui alla parte II, sezioni da 1 a 7.
 
-<sup>3.</sup> Ciascun Membro accorda il trattamento previsto dal presente Accordo ai cittadini degli altri Membri[^231]. Per quanto riguarda il relativo diritto di proprietà intellettuale, si considerano cittadini degli altri Membri le persone fisiche o giuridiche che soddisfano i criteri di ammissibilità alla protezione di cui alla Convenzione di Parigi (1967), alla Convenzione di Berna (1971), alla Convenzione di Roma e al Trattato sulla proprietà intellettuale in materia di semiconduttori, sempreché tutti i Membri dell’OMC fossero membri di tali convenzioni[^232]. I Membri che si avvalgono delle possibilità di cui all’articolo 5, paragrafo 3 o all’articolo 6, paragrafo 2 della Convenzione di Roma ne danno notifica conformemente a dette disposizioni al Consiglio per gli aspetti dei diritti di proprietà intellettuale attinenti al commercio («Consiglio TRIPS»).
+<sup>3.</sup> Ciascun Membro accorda il trattamento previsto dal presente Accordo ai cittadini degli altri Membri[^232]. Per quanto riguarda il relativo diritto di proprietà intellettuale, si considerano cittadini degli altri Membri le persone fisiche o giuridiche che soddisfano i criteri di ammissibilità alla protezione di cui alla Convenzione di Parigi (1967), alla Convenzione di Berna (1971), alla Convenzione di Roma e al Trattato sulla proprietà intellettuale in materia di semiconduttori, sempreché tutti i Membri dell’OMC fossero membri di tali convenzioni[^233]. I Membri che si avvalgono delle possibilità di cui all’articolo 5, paragrafo 3 o all’articolo 6, paragrafo 2 della Convenzione di Roma ne danno notifica conformemente a dette disposizioni al Consiglio per gli aspetti dei diritti di proprietà intellettuale attinenti al commercio («Consiglio TRIPS»).
 
 ###### Art. 2 Convenzioni in materia di proprietà intellettuale
 
@@ -6720,7 +6700,7 @@ hanno convenuto quanto segue:
 
 ###### Art. 3 Trattamento nazionale
 
-<sup>1.</sup> Ciascun Membro accorda ai cittadini degli altri Membri un trattamento non meno favorevole di quello da esso accordato ai propri cittadini in materia di protezione[^233] della proprietà intellettuale, fatte salve le deroghe già previste, rispettivamente, nella Convenzione di Parigi (1967), nella Convenzione di Berna (1971), nella Convenzione di Roma o nel Trattato sulla proprietà intellettuale in materia di semiconduttori. Per quanto riguarda gli artisti interpreti o esecutori, i produttori di fonogrammi e gli organismi di radiodiffusione, l’obbligo in questione si applica soltanto in relazione ai diritti contemplati dal presente Accordo. I Membri che facciano uso delle facoltà di cui all’articolo 6 della Convenzione di Berna (1971) o all’articolo 16, paragrafo 1, lettera b) della Convenzione di Roma ne informano conformemente a dette disposizioni il Consiglio TRIPS.
+<sup>1.</sup> Ciascun Membro accorda ai cittadini degli altri Membri un trattamento non meno favorevole di quello da esso accordato ai propri cittadini in materia di protezione[^234] della proprietà intellettuale, fatte salve le deroghe già previste, rispettivamente, nella Convenzione di Parigi (1967), nella Convenzione di Berna (1971), nella Convenzione di Roma o nel Trattato sulla proprietà intellettuale in materia di semiconduttori. Per quanto riguarda gli artisti interpreti o esecutori, i produttori di fonogrammi e gli organismi di radiodiffusione, l’obbligo in questione si applica soltanto in relazione ai diritti contemplati dal presente Accordo. I Membri che facciano uso delle facoltà di cui all’articolo 6 della Convenzione di Berna (1971) o all’articolo 16, paragrafo 1, lettera b) della Convenzione di Roma ne informano conformemente a dette disposizioni il Consiglio TRIPS.
 
 <sup>2.</sup> I Membri possono avvalersi delle deroghe di cui al paragrafo 1 in relazione a procedure giudiziarie e amministrative, ivi comprese l’elezione del domicilio o la nomina di un rappresentante nell’ambito di un Membro, soltanto se tali deroghe sono necessarie per garantire il rispetto di leggi e regolamenti non incompatibili con le disposizioni del presente Accordo e se le procedure in questione non sono applicate in modo tale da costituire una restrizione dissimulata del commercio.
 
@@ -6856,7 +6836,7 @@ In relazione alle indicazioni geografiche, i Membri prevedono i mezzi legali att
 
 ###### Art. 23 Protezione aggiuntiva delle indicazioni geografiche per i vini e gli alcolici
 
-<sup>1.</sup> Ciascun Membro prevede i mezzi legali atti a consentire alle parti interessate di impedire l’uso di un’indicazione geografica che identifichi dei vini per vini non originari del luogo indicato dall’indicazione geografica in questione, o di un’indicazione geografica che identifichi degli alcolici per alcolici non originari del luogo indicato dall’indicazione geografica in questione, anche se la vera origine dei prodotti è indicata o se l’indicazione geografica è tradotta o è accompagnata da espressioni quali «genere», «tipo», «stile», «imitazione» o simili[^234].
+<sup>1.</sup> Ciascun Membro prevede i mezzi legali atti a consentire alle parti interessate di impedire l’uso di un’indicazione geografica che identifichi dei vini per vini non originari del luogo indicato dall’indicazione geografica in questione, o di un’indicazione geografica che identifichi degli alcolici per alcolici non originari del luogo indicato dall’indicazione geografica in questione, anche se la vera origine dei prodotti è indicata o se l’indicazione geografica è tradotta o è accompagnata da espressioni quali «genere», «tipo», «stile», «imitazione» o simili[^235].
 
 <sup>2.</sup> La registrazione di un marchio per vini che contenga o consista in un’indicazione geografica che identifichi dei vini o di un marchio per alcolici che contenga o consista in un’indicazione geografica che identifichi degli alcolici è rifiutata o dichiarata nulla, ex officio se la legislazione di un Membro lo consente o su richiesta di una parte interessata, per i vini o gli alcolici la cui origine non corrisponda alle indicazioni.
 
@@ -6911,7 +6891,7 @@ le misure adottate per attuare la presente sezione non compromettono il diritto 
 
 ###### Art. 27 Oggetto del brevetto
 
-<sup>1.</sup> Fatte salve le disposizioni dei paragrafi 2 e 3, possono costituire oggetto di brevetto le invenzioni, di prodotto o di procedimento, in tutti i campi della tecnologia, che siano nuove, implichino un’attività inventiva e siano atte ad avere un’applicazione industriale[^235]. Fatti salvi l’articolo 65, paragrafo 4, l’articolo 70, paragrafo 8 e il paragrafo 3 del presente articolo, il conseguimento dei brevetti e il godimento dei relativi diritti non sono soggetti a discriminazioni in base al luogo d’invenzione, al settore tecnologico e al fatto che i prodotti siano d’importazione o di fabbricazione locale.
+<sup>1.</sup> Fatte salve le disposizioni dei paragrafi 2 e 3, possono costituire oggetto di brevetto le invenzioni, di prodotto o di procedimento, in tutti i campi della tecnologia, che siano nuove, implichino un’attività inventiva e siano atte ad avere un’applicazione industriale[^236]. Fatti salvi l’articolo 65, paragrafo 4, l’articolo 70, paragrafo 8 e il paragrafo 3 del presente articolo, il conseguimento dei brevetti e il godimento dei relativi diritti non sono soggetti a discriminazioni in base al luogo d’invenzione, al settore tecnologico e al fatto che i prodotti siano d’importazione o di fabbricazione locale.
 
 <sup>2.</sup> I Membri possono escludere dalla brevettabilità le invenzioni il cui sfruttamento commerciale nel loro territorio deve essere impedito per motivi di ordine pubblico o di moralità pubblica, nonché per proteggere la vita o la salute dell’uomo, degli animali o dei vegetali o per evitare gravi danni ambientali, purché l’esclusione non sia dettata unicamente dal fatto che lo sfruttamento è vietato dalle loro legislazioni.
 
@@ -6930,7 +6910,7 @@ biologici e microbiologici. Tuttavia, i Membri prevedono la protezione delle var
 
 Il brevetto conferisce al titolare i seguenti diritti esclusivi:
 
-- a) se oggetto del brevetto è un prodotto, il diritto di vietare ai terzi, salvo suo consenso, di produrre, utilizzare, mettere in commercio, vendere o importare[^236] a tali fini il prodotto in questione;
+- a) se oggetto del brevetto è un prodotto, il diritto di vietare ai terzi, salvo suo consenso, di produrre, utilizzare, mettere in commercio, vendere o importare[^237] a tali fini il prodotto in questione;
 - b) se oggetto del brevetto è un procedimento, il diritto di vietare ai terzi, salvo suo consenso, di usare il procedimento, nonché di usare, mettere in commercio, vendere o importare a tali fini almeno il prodotto direttamente ottenuto con il processo in questione.
 
 <sup>2.</sup> Il titolare ha inoltre il diritto di cedere, o di trasmettere agli eredi, il brevetto e di concedere licenze.
@@ -6947,7 +6927,7 @@ I Membri possono prevedere limitate eccezioni ai diritti esclusivi conferiti da 
 
 ###### Art. 31 Altri usi senza il consenso del titolare
 
-Qualora la legislazione di un Membro consenta altri usi[^237] dell’oggetto di un brevetto senza il consenso del titolare, ivi compreso l’uso da parte della pubblica amministrazione o di terzi da questa autorizzati si applicano le seguenti disposizioni:
+Qualora la legislazione di un Membro consenta altri usi[^238] dell’oggetto di un brevetto senza il consenso del titolare, ivi compreso l’uso da parte della pubblica amministrazione o di terzi da questa autorizzati si applicano le seguenti disposizioni:
 
 - a) l’autorizzazione dell’uso in questione si considera nei suoi aspetti peculiari;
 - b) l’uso in questione può essere consentito soltanto se precedentemente l’aspirante utilizzatore ha cercato di ottenere l’autorizzazione del titolare secondo eque condizioni e modalità commerciali e se le sue iniziative non hanno avuto esito positivo entro un ragionevole periodo di tempo. Un Membro può derogare a questo requisito nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza oppure in caso di uso pubblico non commerciale. In situazioni d’emergenza nazionale o in altre circostanze d’estrema urgenza il titolare viene tuttavia informato quanto prima possibile. Nel caso di uso pubblico non commerciale, quando la pubblica amministrazione o l’impresa, senza fare una ricerca di brevetto, sanno o hanno evidenti motivi per sapere che un brevetto valido è o sarà utilizzato da o per la pubblica amministrazione, il titolare ne viene informato immediatamente;
@@ -6984,7 +6964,7 @@ Qualsiasi decisione di revoca o decadenza di un brevetto può essere sottoposta 
 
 ###### Art. 33 Durata della protezione
 
-La durata della protezione concessa non può terminare prima della scadenza di un periodo di 20 anni computati dalla data del deposito[^238].
+La durata della protezione concessa non può terminare prima della scadenza di un periodo di 20 anni computati dalla data del deposito[^239].
 
 ###### Art. 34 Brevetti di procedimento: obbligo della prova
 
@@ -7007,7 +6987,7 @@ I Membri convengono di accordare protezione alle topografie di prodotti a semico
 
 ###### Art. 36 Ambito della protezione
 
-Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri considerano illegali, se eseguite senza il consenso del titolare[^239], le seguenti operazioni: importazione, vendita o altra forma di distribuzione a fini commerciali di una topografia protetta, di un prodotto a semiconduttori in cui sia incorporata una topografia protetta o di un articolo che incorpori un siffatto prodotto soltanto nella misura in cui continui a contenere una topografia riprodotta illegalmente.
+Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri considerano illegali, se eseguite senza il consenso del titolare[^240], le seguenti operazioni: importazione, vendita o altra forma di distribuzione a fini commerciali di una topografia protetta, di un prodotto a semiconduttori in cui sia incorporata una topografia protetta o di un articolo che incorpori un siffatto prodotto soltanto nella misura in cui continui a contenere una topografia riprodotta illegalmente.
 
 ###### Art. 37 Atti che non richiedono il consenso del titolare
 
@@ -7031,7 +7011,7 @@ Fatte salve le disposizioni dell’articolo 37, paragrafo 1, i Membri consideran
 
 <sup>2.</sup>
 
-Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio consenso, le informazioni sottoposte al loro legittimo controllo siano rivelate a terzi oppure acquisite o utilizzate da parte di terzi in un modo contrario a leali pratiche commerciali[^240] nella misura in cui tali informazioni:
+Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio consenso, le informazioni sottoposte al loro legittimo controllo siano rivelate a terzi oppure acquisite o utilizzate da parte di terzi in un modo contrario a leali pratiche commerciali[^241] nella misura in cui tali informazioni:
 
 - a) siano segrete nel senso che non sono, nel loro insieme o nella precisa configurazione e combinazione dei loro elementi, generalmente note o facilmente accessibili a persone che normalmente si occupano del tipo di informazioni in questione;
 - b) abbiano valore commerciale in quanto segrete; e
@@ -7071,7 +7051,7 @@ Le persone fisiche e giuridiche hanno la facoltà di vietare che, salvo proprio 
 
 ###### Art. 42 Procedure leali ed eque
 
-I Membri assicurano ai titolari di diritti[^241] la possibilità di ricorrere a procedimenti giudiziari civili per la tutela dei diritti di proprietà intellettuale contemplati dal presente Accordo. I convenuti hanno diritto ad un avviso scritto tempestivo e contenente sufficienti dati, ivi compreso il fondamento delle affermazioni. Le parti possono essere rappresentate da avvocati indipendenti e le procedure non impongono condizioni eccessivamente gravose riguardo a comparizioni personali obbligatorie. Tutte le parti dei procedimenti in questione sono debitamente autorizzate a provare la validità delle loro affermazioni e a presentare tutti gli elementi di prova pertinenti. La procedura prevede un modo per identificare e proteggere le informazioni riservate, a meno che ciò non sia contrario ai vigenti obblighi costituzionali.
+I Membri assicurano ai titolari di diritti[^242] la possibilità di ricorrere a procedimenti giudiziari civili per la tutela dei diritti di proprietà intellettuale contemplati dal presente Accordo. I convenuti hanno diritto ad un avviso scritto tempestivo e contenente sufficienti dati, ivi compreso il fondamento delle affermazioni. Le parti possono essere rappresentate da avvocati indipendenti e le procedure non impongono condizioni eccessivamente gravose riguardo a comparizioni personali obbligatorie. Tutte le parti dei procedimenti in questione sono debitamente autorizzate a provare la validità delle loro affermazioni e a presentare tutti gli elementi di prova pertinenti. La procedura prevede un modo per identificare e proteggere le informazioni riservate, a meno che ciò non sia contrario ai vigenti obblighi costituzionali.
 
 ###### Art. 43 Elementi di prova
 
@@ -7134,11 +7114,11 @@ L’autorità giudiziaria ha la facoltà di ordinare misure provvisorie immediat
 
 <sup>8.</sup> Nella misura in cui una misura provvisoria può essere ordinata in seguito a procedure amministrative, tali procedure sono conformi a principi sostanzialmente equivalenti a quelli enunciati nella presente sezione.
 
-#### Sezione 4 Disposizioni speciali in materia di misure alla frontiera[^242]
+#### Sezione 4 Disposizioni speciali in materia di misure alla frontiera[^243]
 
 ###### Art. 51 Sospensione dello svincolo da parte delle autorità doganali
 
-I Membri adottano, conformemente alle disposizioni che seguono, procedure[^243] intese a consentire al titolare di un diritto, che abbia valide ragioni per sospettare che possa verificarsi l’importazione di merci contraffatte o di merci usurpative[^244] di presentare alle autorità competenti, amministrative o giudiziarie, una richiesta scritta di sospensione da parte delle autorità doganali dell’immissione in libera pratica delle merci interessate. I Membri possono consentire che una tale richiesta sia avanzata per merci nelle quali si ravvisino altre violazioni dei diritti di proprietà intellettuale, fatta salva l’osservanza dei requisiti enunciati nella presente sezione. I Membri possono altresì prevedere corrispondenti procedure per la sospensione da parte delle autorità doganali dell’immissione di merci costituenti violazione destinate all’esportazione dai loro territori.
+I Membri adottano, conformemente alle disposizioni che seguono, procedure[^244] intese a consentire al titolare di un diritto, che abbia valide ragioni per sospettare che possa verificarsi l’importazione di merci contraffatte o di merci usurpative[^245] di presentare alle autorità competenti, amministrative o giudiziarie, una richiesta scritta di sospensione da parte delle autorità doganali dell’immissione in libera pratica delle merci interessate. I Membri possono consentire che una tale richiesta sia avanzata per merci nelle quali si ravvisino altre violazioni dei diritti di proprietà intellettuale, fatta salva l’osservanza dei requisiti enunciati nella presente sezione. I Membri possono altresì prevedere corrispondenti procedure per la sospensione da parte delle autorità doganali dell’immissione di merci costituenti violazione destinate all’esportazione dai loro territori.
 
 ###### Art. 52 Domanda
 
@@ -7308,26 +7288,26 @@ Nessuna disposizione del presente Accordo può essere interpretata nel senso di:
 
 1. Ai fini dell’articolo 31<sup>bis</sup> e del presente allegato, si intende per:
 
-- a) «prodotto farmaceutico», qualsiasi prodotto brevettato o qualsiasi prodotto fabbricato attraverso un procedimento brevettato del settore farmaceutico, necessario ad affrontare i problemi di sanità pubblica indicati al paragrafo 1 della dichiarazione sull’accordo TRIPS e sulla sanità pubblica [WT/MIN(01)/DEC/2]. Resta inteso che saranno inclusi gli ingredienti attivi necessari alla sua fabbricazione come pure gli strumenti diagnostici necessari alla sua utilizzazione[^245];
-- b) «membro importatore ammissibile», qualsiasi paese membro meno avanzato e qualsiasi altro membro che abbia notificato[^246] al consiglio TRIPS la sua intenzione di utilizzare il sistema stabilito nell’articolo 31<sup>bis</sup> e nel presente allegato («sistema») come importatore, essendo inteso che un membro possa notificare in qualunque momento la sua intenzione di utilizzare il sistema nella sua totalità o in parte, ad esempio soltanto nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza o nei casi di utilizzazione pubblica non commerciale. Va notato che alcuni membri non utilizzeranno il sistema come membri importatori[^247] e che altri membri hanno dichiarato che utilizzerebbero il sistema soltanto in situazioni di emergenza nazionale o in altre circostanze di urgenza estrema;
+- a) «prodotto farmaceutico», qualsiasi prodotto brevettato o qualsiasi prodotto fabbricato attraverso un procedimento brevettato del settore farmaceutico, necessario ad affrontare i problemi di sanità pubblica indicati al paragrafo 1 della dichiarazione sull’accordo TRIPS e sulla sanità pubblica [WT/MIN(01)/DEC/2]. Resta inteso che saranno inclusi gli ingredienti attivi necessari alla sua fabbricazione come pure gli strumenti diagnostici necessari alla sua utilizzazione[^246];
+- b) «membro importatore ammissibile», qualsiasi paese membro meno avanzato e qualsiasi altro membro che abbia notificato[^247] al consiglio TRIPS la sua intenzione di utilizzare il sistema stabilito nell’articolo 31<sup>bis</sup> e nel presente allegato («sistema») come importatore, essendo inteso che un membro possa notificare in qualunque momento la sua intenzione di utilizzare il sistema nella sua totalità o in parte, ad esempio soltanto nel caso di un’emergenza nazionale o di altre circostanze di estrema urgenza o nei casi di utilizzazione pubblica non commerciale. Va notato che alcuni membri non utilizzeranno il sistema come membri importatori[^248] e che altri membri hanno dichiarato che utilizzerebbero il sistema soltanto in situazioni di emergenza nazionale o in altre circostanze di urgenza estrema;
 - c) «membro esportatore», un membro che utilizza il sistema per produrre prodotti farmaceutici per un membro importatore ammissibile ed esportarveli.
 
 2. Le condizioni di cui al paragrafo 1 dell’articolo 31<sup>bis</sup> stabiliscono quanto segue:
 
 - a)
-  lo Stato membro importatore ammissibile[^248] ha reso al consiglio TRIPS una notifica nella quale:
-  - i) specifica i nomi e le quantità previste del prodotto o dei prodotti necessari[^249],
+  lo Stato membro importatore ammissibile[^249] ha reso al consiglio TRIPS una notifica nella quale:
+  - i) specifica i nomi e le quantità previste del prodotto o dei prodotti necessari[^250],
   - ii) conferma che il membro importatore ammissibile in questione, diverso da un paese membro meno avanzato, ha stabilito di avere capacità di produzione nel settore farmaceutico insufficienti o inesistenti per il prodotto o i prodotti in questione, secondo una delle modalità indicate nell’appendice del presente allegato, e
-  - iii) conferma che, ove un prodotto farmaceutico sia brevettato sul suo territorio, ha rilasciato o intende rilasciare una licenza obbligatoria conformemente agli articoli 31 e 31<sup>bis</sup> del presente accordo e alle disposizioni del presente allegato[^250];
+  - iii) conferma che, ove un prodotto farmaceutico sia brevettato sul suo territorio, ha rilasciato o intende rilasciare una licenza obbligatoria conformemente agli articoli 31 e 31<sup>bis</sup> del presente accordo e alle disposizioni del presente allegato[^251];
 - b)
   la licenza obbligatoria rilasciata dal membro esportatore nel quadro del sistema deve prevedere le seguenti condizioni:
   - i) può essere fabbricato in virtù della licenza soltanto il quantitativo necessario per soddisfare le esigenze di uno o più membri importatori ammissibili e la totalità di questa produzione viene esportata nel membro o nei membri che hanno notificato le proprie necessità al consiglio TRIPS,
   - ii) i prodotti fabbricati in virtù della licenza sono chiaramente identificati come fabbricati nel quadro del sistema attraverso un’apposita etichettatura o marcatura. I fornitori devono distinguere tali prodotti mediante un imballaggio speciale e/o il colore o la forma speciale dei prodotti stessi, purché tale distinzione sia fattibile e non incida in maniera significativa sul prezzo, e
   - iii)
-    prima che incominci la spedizione, il titolare della licenza pubblica su un sito web[^251] le seguenti informazioni:
+    prima che incominci la spedizione, il titolare della licenza pubblica su un sito web[^252] le seguenti informazioni:
     - – i quantitativi che vengono forniti ad ogni destinazione indicata al punto i), e
     - – le caratteristiche particolari del prodotto o dei prodotti di cui al punto ii);
-- c) il membro esportatore notifica[^252] al consiglio TRIPS la concessione della licenza, comprese le condizioni ad essa accluse[^253]. Le informazioni fornite comprendono il nome e l’indirizzo del titolare della licenza, il prodotto o i prodotti per i quali la licenza è stata rilasciata, il quantitativo o i quantitativi per i quali è stata rilasciata, il paese o i paesi per i quali il prodotto o i prodotti devono essere forniti nonché la durata della licenza. La notifica specifica inoltre l’indirizzo del sito web di cui alla lettera b), punto iii).
+- c) il membro esportatore notifica[^253] al consiglio TRIPS la concessione della licenza, comprese le condizioni ad essa accluse[^254]. Le informazioni fornite comprendono il nome e l’indirizzo del titolare della licenza, il prodotto o i prodotti per i quali la licenza è stata rilasciata, il quantitativo o i quantitativi per i quali è stata rilasciata, il paese o i paesi per i quali il prodotto o i prodotti devono essere forniti nonché la durata della licenza. La notifica specifica inoltre l’indirizzo del sito web di cui alla lettera b), punto iii).
 
 3. Per garantire che i prodotti importati nel quadro del sistema siano utilizzati per gli scopi di sanità pubblica che giustificano la loro importazione, i membri importatori ammissibili adottano congrue misure nell’ambito delle loro possibilità, proporzionate alle loro capacità amministrative e al rischio di deviazione commerciale, per impedire la riesportazione dei prodotti che sono stati effettivamente importati nei loro territori nel quadro del sistema. Qualora un membro importatore ammissibile che è un paese membro in via di sviluppo o meno avanzato incontri difficoltà nel rispettare questa disposizione, i paesi membri sviluppati offrono, su richiesta e a condizioni e modalità reciprocamente concordate, cooperazione tecnica e finanziaria per facilitare la sua attuazione.
 
@@ -7366,9 +7346,9 @@ I Membri concordano quanto segue:
 - Allegato 2: Intesa sulle norme e sulle procedure che disciplinano la risoluzione delle controversie
 - C) Accordi commerciali plurilaterali
 - Allegato 4: Accordo sul commercio di aeromobili civili
-- Accordo sugli appalti pubblici[^254]
-- Accordo internazionale sui prodotti lattiero-caseari[^255]
-- Accordo internazionale sulle carni bovine[^256]
+- Accordo sugli appalti pubblici[^255]
+- Accordo internazionale sui prodotti lattiero-caseari[^256]
+- Accordo internazionale sulle carni bovine[^257]
 
 L’applicabilità della presente Intesa agli Accordi commerciali plurilaterali è soggetta all’adozione di una decisione delle Parti di ciascun Accordo che specifichi le condizioni di applicabilità dell’Intesa a quello specifico Accordo, compresa qualsiasi norma o procedura aggiuntiva o speciale da inserire nell’Appendice 2, nella forma notificata al DSB.
 
@@ -7502,19 +7482,19 @@ Allegato 4.a
 
 # Accordo<br>relativo agli scambi di aeromobili civili
 
-L’Accordo relativo agli scambi di aeromobili civili stipulato a Ginevra il 12 aprile 1979[^257], come successivamente modificato, rettificato o emendato.
+L’Accordo relativo agli scambi di aeromobili civili stipulato a Ginevra il 12 aprile 1979[^258], come successivamente modificato, rettificato o emendato.
 
 Allegato 4.b
 
-# Accordo<br>sugli appalti pubblici[^258]
+# Accordo<br>sugli appalti pubblici[^259]
 
 Allegato 4.c
 
-# Accordo internazionale<br>sui prodotti lattiero-caseari[^259]
+# Accordo internazionale<br>sui prodotti lattiero-caseari[^260]
 
 Allegato 4.d
 
-# Accordo<br>internazionale sulle carni bovine[^260]
+# Accordo<br>internazionale sulle carni bovine[^261]
 
 Campo d’applicazione il 2 luglio 2019
 
@@ -7687,7 +7667,7 @@ Campo d’applicazione il 2 luglio 2019
 | Yemen |  |  | 26 giugno | 2014 |
 | Zambia |  |  | 1° gennaio | 1995 |
 | Zimbabwe |  |  | 3 marzo | 1995 |
-| <sup>a</sup> Dal 1° gen. 1995 al 30 giu. 1997, Hong Kong era un membro fondatore dell’Organizzazione mondiale del commercio (OMC) come Colonia della Corona del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese e ha ritenuta lo statuto di Territorio doganale a sé stante. Hong Kong rimane membro dell'OMC colla denominazione Hong Kong, Cina.<sup>b</sup> Dal 1 gen. 1995 al 19 dic. 1999, Macao era un membro fondatore dell’Organizzazione mondiale del commercio nella sua qualità de colonia del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. Però Macao rimane membro dell'OMC colla denominazione Macao, Cina.<sup>c</sup>Dal 1° gen. 2002 il Territorio doganale a sé stante Taiwan, Penghu, Kinmen e Matsu è membro dell’Organizzazione mondiale del commercio (OMC) colla denominazione Taipei cinese. |  |  |  |  |
+| <sup>a</sup> Dal 1° gen. 1995 al 30 giu. 1997, Hong Kong era un membro fondatore dell’Organizzazione mondiale del commercio (OMC) come Colonia della Corona del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese e ha ritenuta lo statuto di Territorio doganale a sé stante. Hong Kong rimane membro dell'OMC colla denominazione Hong Kong, Cina.<sup>b</sup> Dal 1 gen. 1995 al 19 dic. 1999, Macao era un membro fondatore dell’Organizzazione mondiale del commercio nella sua qualità de colonia del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. Però Macao rimane membro dell'OMC colla denominazione Macao, Cina.<sup>c</sup> Dal 1° gen. 2002 il Territorio doganale a sé stante Taiwan, Penghu, Kinmen e Matsu è membro dell’Organizzazione mondiale del commercio (OMC) colla denominazione Taipei cinese. |  |  |  |  |
 
 [^1]: RU 1995 2113
 [^2]: RS 0.632.21
@@ -7713,239 +7693,240 @@ Campo d’applicazione il 2 luglio 2019
 [^22]: RS 0.632.21
 [^23]: A nome dell’Unione doganale tra la Svizzera e il Liechtenstein.
 [^24]: RS 0.632.20, allegato 1A.1
-[^25]: La Lista LIX-Svizzera-Liechtenstein non è pubblicata nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Le mod. in questione sono state pubblicate in FF 2017 3795. La Lista può essere richiesta in forma di estratto o consultata presso la Direzione generale delle dogane, Sezione Tariffa doganale, 3003 Berna (RU 2018 3387).
+[^25]: La Lista LIX-Svizzera-Liechtenstein non è pubblicata nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Le mod. in questione sono state pubblicate in FF 2017 3795. Le informazioni sono disponibili separatamente presso l’Ufficio federale della dogana e della sicurezza dei confini, 3003 Berna. (RU 2018 3387).
 [^26]: Da calcolare a cura del segretariato dell’OMC e comunicare alle Parti in base ai dati disponibili più recenti.
-[^27]: RS 0.632.20 Allegato 1A.1
-[^28]: La Lista LIX-Svizzera-Liechtenstein non è pubblicata nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Le modifiche in questione sono state pubblicate nella RS 0.632.290.17; RU 2021 247. La Lista può essere richiesta in forma di estratto o consultata presso la Direzione generale delle dogane, Sezione Tariffa doganale, 3003 Berna.
-[^29]: FF 2021 679
-[^30]: RS 0.632.21
-[^31]: L’elenco svizzero non è pubblicato nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Può essere richiesto in forma di estratto o consultato presso la Direzione generale delle dogane, Sezione Tariffa doganale, 3003 Berna.
-[^32]: L’elenco svizzero non è pubblicato nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Può essere richiesto in forma di estratto o consultato presso la Direzione generale delle dogane, Sezione Tariffa doganale, 3003 Berna.
-[^33]: Le misure in questione comprendono restrizioni quantitative all’importazione, prelievi variabili all’importazione, prezzi minimi all’importazione, licenze di importazione discrezionali, misure non tariffarie mantenute tramite imprese commerciali di Stato, autolimitazione delle esportazioni e misure analoghe alla frontiera eccetto i dazi doganali ordinari, mantenute o meno in virtù di deroghe per singolo paese alle disposizioni del GATT 1947 (RS 0.632.21), ma non le misure mantenute in virtù di disposizioni adottate ai fini della bilancia dei pagamenti o di altre disposizioni generali, non specificamente relative all’agricoltura, del GATT 1994 o degli altri Acc. commerciali multilaterali di cui all’all. 1A dell’Acc. OMC.
-[^34]: Il prezzo di riferimento utilizzato per invocare il presente comma è in generale il valore unitario medio CIF del prodotto in questione oppure un prezzo appropriato in relazione alla qualità del prodotto e al suo stadio di lavorazione. Dopo l’uso iniziale, esso viene specificato pubblicamente e reso disponibile nella misura necessaria per consentire agli altri Membri di valutare il dazio addizionale che può essere imposto.
-[^35]: Qualora il consumo interno non venga considerato, si applica il livello limite di base di cui al par. 4, lett. a).
-[^36]: [RU 1986 2049, 1987 1815, 1989 1541, 1991 800 801, 1994 356 357. RU 1996 2642] Vedi ora l’Acc. internazionale sui cereali del 1995 (RS 0.916.111.311).
-[^37]: Ai fini del presente art., per «dazi compensativi» si intendono quelli di cui all’art. VI del GATT 1994 e alla Parte V dell’Acc. sulle sovvenzioni e sulle misure compensative.
-[^38]: La designazione dei prodotti tra parentesi non è necessariamente esauriente.
-[^39]: Ai fini del par. 3 del presente all., si considerano conformi alle disposizioni in esso contenute i programmi statali di stoccaggio a fini di sicurezza alimentare nei paesi in via di sviluppo attuati in modo trasparente e gestiti secondo orientamenti e criteri oggettivi pubblicati ufficialmente, compresi i programmi nell’ambito dei quali le scorte di derrate a fini di sicurezza alimentare sono acquistate e fornite a prezzi amministrati, purché la differenza tra il prezzo d’acquisto e il prezzo di riferimento esterno sia conteggiata nella MAS.
-[^40]: Ai fini dei par. 3 e 4 del presente all., la fornitura di prodotti alimentari a prezzi sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e rurali bisognose dei paesi in via di sviluppo su base regolare a prezzi equi si ritiene conforme alle disposizioni del presente paragrafo.
+[^27]: RS 0.632.20, Allegato 1A.1
+[^28]: La Lista LIX-Svizzera-Liechtenstein è pubblicata nella Raccolta ufficiale mediante rimando; essa è disponibile soltanto in francese in quanto unica versione vincolante (art. 5 e 14 cpv. 2 lett. b della legge del 18 giugno 2004 sulle pubblicazioni ufficiali, RS 170.512). Le mod. in questione sono state pubblicate nella RS 0.632.290.17; RU 2021 247. Le informazioni sono disponibili separatamente presso l’Ufficio federale della dogana e della sicurezza dei confini, 3003 Berna.
+[^29]: Art. 1 cpv. 1 lett. a del DF del 19 mar. 2021 (RU 2026 622; FF 2021 348).
+[^30]: RU 2022 326
+[^31]: RS 0.632.21
+[^32]: L’elenco svizzero non è pubblicato nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Le informazioni sono disponibili separatamente presso l’Ufficio federale della dogana e della sicurezza dei confini, 3003 Berna.
+[^33]: L’elenco svizzero non è pubblicato nella RU. È disponibile unicamente in francese e solo tale versione è vincolante. Le informazioni sono disponibili separatamente presso l’Ufficio federale della dogana e della sicurezza dei confini, 3003 Berna.
+[^34]: Le misure in questione comprendono restrizioni quantitative all’importazione, prelievi variabili all’importazione, prezzi minimi all’importazione, licenze di importazione discrezionali, misure non tariffarie mantenute tramite imprese commerciali di Stato, autolimitazione delle esportazioni e misure analoghe alla frontiera eccetto i dazi doganali ordinari, mantenute o meno in virtù di deroghe per singolo paese alle disposizioni del GATT 1947 (RS 0.632.21), ma non le misure mantenute in virtù di disposizioni adottate ai fini della bilancia dei pagamenti o di altre disposizioni generali, non specificamente relative all’agricoltura, del GATT 1994 o degli altri Acc. commerciali multilaterali di cui all’all. 1A dell’Acc. OMC.
+[^35]: Il prezzo di riferimento utilizzato per invocare il presente comma è in generale il valore unitario medio CIF del prodotto in questione oppure un prezzo appropriato in relazione alla qualità del prodotto e al suo stadio di lavorazione. Dopo l’uso iniziale, esso viene specificato pubblicamente e reso disponibile nella misura necessaria per consentire agli altri Membri di valutare il dazio addizionale che può essere imposto.
+[^36]: Qualora il consumo interno non venga considerato, si applica il livello limite di base di cui al par. 4, lett. a).
+[^37]: [RU 1986 2049; 1987 1815; 1989 1541; 1991 800, 801; 1994 356, 357. RU 1996 2642] Vedi ora l’Acc. internazionale sui cereali del 1995 (RS 0.916.111.311).
+[^38]: Ai fini del presente art., per «dazi compensativi» si intendono quelli di cui all’art. VI del GATT 1994 e alla Parte V dell’Acc. sulle sovvenzioni e sulle misure compensative.
+[^39]: La designazione dei prodotti tra parentesi non è necessariamente esauriente.
+[^40]: Ai fini del par. 3 del presente all., si considerano conformi alle disposizioni in esso contenute i programmi statali di stoccaggio a fini di sicurezza alimentare nei paesi in via di sviluppo attuati in modo trasparente e gestiti secondo orientamenti e criteri oggettivi pubblicati ufficialmente, compresi i programmi nell’ambito dei quali le scorte di derrate a fini di sicurezza alimentare sono acquistate e fornite a prezzi amministrati, purché la differenza tra il prezzo d’acquisto e il prezzo di riferimento esterno sia conteggiata nella MAS.
 [^41]: Ai fini dei par. 3 e 4 del presente all., la fornitura di prodotti alimentari a prezzi sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e rurali bisognose dei paesi in via di sviluppo su base regolare a prezzi equi si ritiene conforme alle disposizioni del presente paragrafo.
-[^42]: RU 2015 1603
-[^43]: Par. 13 della Dichiarazione ministeriale di Doha (documento WT/MIN(01)/DEC/1).
-[^44]: Se la dodicesima Conferenza ministeriale non dovesse svolgersi il 31 dic. 2019, il Consiglio generale deciderà in merito alle raccomandazioni risultanti dall’esame al più tardi il 31 dic. 2019, salvo che i Membri dispongano altrimenti.
-[^45]: La situazione di mercato presa in considerazione può comprendere, tra l’altro, l’aspetto dei prezzi, la produzione e altri fattori che influiscono su domanda e offerta sul mercato interno e sui mercati internazionali, nonché altri elementi che incidono sugli scambi, tra cui l’esistenza di misure SPS adottate da un Membro importatore conformemente all’Acc. sulle misure sanitarie e fitosanitarie.
-[^46]: Questi documenti possono contenere informazioni sull’amministrazione dei contingenti tariffari nonché dati che avvalorano la spiegazione fornita dal Membro sulla situazione di mercato relativa al contingente tariffario in questione e/o sull’esistenza di misure SPS per il prodotto in questione.
-[^47]: Le iniziative e misure correttive adottate dal Membro importatore nell’ambito del meccanismo previsto per i casi di sottoutilizzo non modificano né pregiudicano i diritti di un Membro che detiene per tale contingente un’allocazione specifica per Paese.
-[^48]: Se in un anno il tasso di utilizzo sale al di sopra del livello specificato al punto 3 b) ii), l’anno seguente l’incremento annuo sarà quello di cui al punto 3 b) i).
-[^49]: Le iniziative e misure correttive adottate dal Membro importatore non modificano i diritti di un Membro che detiene un’allocazione per Paese per il contingente in questione.
-[^50]: RU 2015 1611
-[^51]: La soluzione permanente dovrà essere applicabile a tutti i paesi in via di sviluppo Membri.
-[^52]: RS 0.632.20 all. 1A.3
-[^53]: Questo termine si riferisce ai prodotti agricoli primari che sono derrate di base predominanti nel regime alimentare tradizionale del paese in via di sviluppo Membro.
-[^54]: La presente decisione non vieta ai paesi in via di sviluppo Membri di adottare programmi di stoccaggio pubblico ai fini della sicurezza alimentare in conformità alle disposizioni pertinenti dell’Acc. sull’agricoltura.
-[^55]: RU 2019 587
-[^56]: RU 2018 3939
-[^57]: Documenti WT/MIN(13)/40 e WT/L/915.
-[^58]: Documento WT/MIN(01)/17.
-[^59]: Il presente paragrafo non si applica alle quantità che contravvengono agli impegni di riduzione delle sovvenzioni all’esportazione individuate dall’Organo di composizione delle controversie nelle sue raccomandazioni e decisioni adottate nelle controversie DS265, DS266, e DS283, relativamente al programma vigente che scade il 30 settembre 2017, per i prodotti interessati da tali controversie.
-[^60]: Il presente paragrafo non si applica ai prodotti trasformati, ai latticini e alla carne di maiale di un Paese membro sviluppato che conviene di eliminare, a partire dal 1° gennaio 2016, qualsiasi sovvenzione all’esportazione per i prodotti destinati ai Paesi meno avanzati e che ha notificato le sovvenzioni all’esportazione per tali prodotti o categorie di prodotti in una delle sue tre ultime notifiche concernenti le sovvenzioni all’esportazione esaminate dal Comitato per l’agricoltura prima dell’adozione della presente Decisione. Per questi prodotti le sovvenzioni all’esportazione iscritte negli elenchi saranno eliminate entro la fine del 2020 e il livello degli impegni in materia di quantità saranno applicati a titolo di status quo fino alla fine del 2020 agli attuali livelli di quantità medi del periodo di riferimento 2003-2005. Inoltre, non saranno applicate ulteriori sovvenzioni all’esportazione a nuovi mercati o prodotti.
-[^61]: Nonostante il presente paragrafo, un Paese membro in via di sviluppo eliminerà le sue possibilità di concedere sovvenzioni all’esportazione entro la fine del 2022 per i prodotti o i gruppi di prodotti per i quali ha notificato le sovvenzioni all’esportazione in una delle sue tre ultime notifiche concernenti le sovvenzioni all’esportazione esaminate dal Comitato per l’agricoltura prima dell’adozione della presente Decisione.
-[^62]: Tuttavia, il secondo paragrafo della lettera (k) dell’allegato I dell’Accordo sulle sovvenzioni e sulle misure compensative (di seguito «elenco illustrativo») non è applicato ai prodotti agricoli.
-[^63]: I crediti all’esportazione definiti nel presente paragrafo non comprendono il finanziamento del capitale circolante per i fornitori.
-[^64]: Il «punto di partenza del credito» è, al più tardi, la data media ponderata o la data di arrivo effettiva della merce nel Paese destinatario nel caso in cui il contratto preveda che essa sia fornita in qualsiasi periodo ininterrotto di sei mesi.
-[^65]: Ai fini del presente paragrafo, il periodo di attuazione è definito come il periodo che inizia nel 2016 e termina il 31 dic. 2020.
-[^66]: Questa disposizione si applica anche a Belize, Ecuador, Guatemala, Guyana, Isole Figi, Nicaragua, Papuasia Nuova Guinea, Stato Plurinazionale della Bolivia e Suriname.
-[^67]: Se Cuba divenisse membro beneficiario di questa situazione, il termine potrebbe superare i 54 mesi. In tal caso non si effettuerebbe nessun monitoraggio né sorveglianza senza il previo ed esplicito consenso di questo Paese.
-[^68]: «Imprese governative e non governative, ivi compresi gli organismi per la commercializzazione, cui sono stati concessi privilegi o diritti speciali o esclusivi, ivi compresi poteri statutari o costituzionali, nell’esercizio dei quali esse influenzano tramite i loro acquisti o le loro vendite il livello o la direzione delle importazioni o delle esportazioni». Resta inteso che quando viene fatto riferimento ai «privilegi o diritti» che «influenzano … il livello o la direzione delle importazioni», queste importazioni non rientrano di per sé nel campo d’applicazione della presente Decisione, che si riferisce, di fatto, alle sole esportazioni come definite nella frase precedente.
-[^69]: Il termine «locale» può riferirsi al livello sia nazionale sia subnazionale.
-[^70]: La FAO definisce le crisi prolungate nel modo seguente: «Situazioni in cui una parte importante della popolazione è esposta a un elevato rischio di morte, malattia e deterioramento dei suoi mezzi di sussistenza».
-[^71]: Questa disposizione si applica anche a Belize, Ecuador, Guatemala, Guyana, Isole Figi, Nicaragua, Papuasia Nuova Guinea, Stato Plurinazionale della Bolivia e Suriname.
-[^72]: Se la vendita non può essere effettuata mediante gara d’appalto pubblica, è possibile ricorrere a una vendita negoziata.
-[^73]: In deroga al par. 4 della presente Dec., I Paesi membri in via di sviluppo mettono in atto questo all. entro cinque anni dalla data di adozione della presente Dec., salvo che siano nelle condizioni di farlo prima.
-[^74]: Decisioni WT/MIN(13)/40 e WT/L/915.
-[^75]: Ai fini del presente Acc., il riferimento all’art. XX, lett. b) comprende anche il relativo cappello.
-[^76]: All. 1A.6
-[^77]: Ai fini dell’art. 3, par. 3, esiste una giustificazione scientifica se, sulla base di un esame e di una valutazione delle informazioni scientifiche disponibili conformemente alle pertinenti disposizioni del presente Acc., un Membro stabilisce che le pertinenti norme, direttive o raccomandazioni internazionali non sono sufficienti per raggiungere il livello di protezione sanitaria o fitosanitaria che esso ritiene appropriato
-[^78]: Ai fini dell’art. 5, par. 6, una misura è più restrittiva degli scambi di quanto sia necessario soltanto se esiste un’altra misura ragionevolmente attuabile tenuto conto della fattibilità tecnica ed economica, che consenta di raggiungere il livello di protezione sanitaria o fitosanitaria adeguato e sia notevolmente meno restrittiva degli scambi.
-[^79]: Misure sanitarie e fitosanitarie quali leggi, decreti o ordinanze di applicazione generale.
-[^80]: Ai fini del presente Acc., per «cittadini» si intendono, nel caso di un distinto territorio doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o hanno uno stabilimento industriale commerciale effettivo e serio nel medesimo territorio doganale.
-[^81]: All. 1A.14
-[^82]: Per «cittadino» s’intende, nel caso di un Membro rientrante in un territorio doganale distinto dell’OMC, qualsiasi persona, fisica o giuridica, domiciliata o avente una reale ed effettiva azienda industriale o commerciale in quel territorio doganale.
-[^83]: All. 2
-[^84]: Così come impiegato nel presente Acc., il termine «aperta» si riferisce all’azione procedurale con la quale un Membro avvia formalmente un’inchiesta a norma dell’art. 5.
-[^85]: Le vendite del prodotto simile destinato al consumo sul mercato interno del paese esportatore sono di norma considerate un quantitativo sufficiente per la determinazione del valore normale se rappresentano almeno il 5 per cento delle vendite del prodotto interessato al Membro importatore, fermo restando che è accettabile anche una percentuale inferiore se i fatti dimostrano che questa rappresenta comunque un volume di vendite interne di entità sufficiente per un adeguato confronto.
-[^86]: Nel presente Acc., il termine «autorità» indica le autorità di livello specifico superiore.
-[^87]: Per periodo prolungato s’intende di norma un anno, e comunque un periodo non inferiore ai sei mesi.
-[^88]: I quantitativi delle vendite effettuate a prezzi inferiori ai costi unitari s’intendono consistenti se le autorità accertano che la media ponderata dei prezzi di vendita delle operazioni in esame ai fini della determinazione del valore normale è inferiore alla media ponderata dei costi unitari, o che il volume delle vendite effettuate a prezzi inferiori ai costi unitari rappresenta almeno il 20 per cento del volume venduto nell’ambito delle operazioni in esame ai fini della determinazione del valore normale.
-[^89]: La rettifica effettuata per tener conto delle operazioni di avviamento deve rispecchiare i costi al termine del periodo di avviamento ovvero, se tale periodo si estende oltre la durata dell’inchiesta, i costi più recenti di cui le autorità possano ragionevolmente tener conto nel corso dell’inchiesta.
-[^90]: Poiché alcuni di questi fattori possono sovrapporsi, le autorità dovranno fare attenzione a non duplicare rettifiche già effettuate ai sensi di questa disposizione.
-[^91]: Di solito la data di vendita coincide con la data del contratto, dell’ordine d’acquisto, della conferma d’ordine, della fattura o comunque del documento che contiene le effettive condizioni di vendita.
-[^92]: Nel presente Acc., il termine «pregiudizio» indica, salvo indicazione contraria, un pregiudizio grave causato ad un’industria nazionale, o il rischio di un pregiudizio grave a danno di un’industria nazionale, o un sensibile ritardo nella creazione di tale industria; il termine è da interpretarsi in conformità con le disposizione del presente articolo.
-[^93]: A titolo esemplificativo, ma non esclusivo, vi potrebbe essere fondato motivo per ritenere che nell’immediato futuro si verifichi un sensibile incremento delle importazioni del prodotto in questione a prezzi di dumping.
-[^94]: Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure (b) entrambi siano controllati in forma diretta o indiretta da un terzo; oppure (c) assieme controllino in forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o sospettare che a seguito di tale rapporto il produttore in questione sia indotto a comportarsi in modo diverso rispetto ai produttori non collegati. Ai fini del presente par., s’intende sussistere un rapporto di controllo fra due soggetti quando il primo è in grado, giuridicamente oppure operativamente, di imporre limitazioni od orientamenti al secondo.
-[^95]: Il termine «riscuotere» è usato nel presente Acc. per indicare l’imposizione o la riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile.
-[^96]: Nel caso di industrie frammentate, composte di un numero estremamente elevato di produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
-[^97]: I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la domanda di apertura di un’inchiesta a norma del par. 1 può essere presentata o sostenuta dai dipendenti dei produttori nazionali del prodotto simile o dai rappresentanti di tali dipendenti.
-[^98]: Di norma, per gli esportatori il termine decorre dalla data di ricevimento del questionario, che a tal fine s’intende ricevuto a una settimana dalla data di spedizione all’intervistato o di trasmissione alla competente rappresentanza diplomatica dell’esportatore Membro oppure, nel caso di un paese membro dell’OMC con un territorio doganale separato, alla rappresentanza ufficiale del territorio di esportazione.
-[^99]: Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità dell’esportatore Membro o alla relativa associazione di categoria.
-[^100]: I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la domanda di apertura di un’inchiesta a norma del par. 1 può essere presentata o sostenuta dai dipendenti dei produttori nazionali del prodotto simile o dai rappresentanti di tali dipendenti.
-[^101]: I Membri convengono che le richieste di trattamento riservato non debbano essere respinte in modo arbitrario.
-[^102]: La parola «può» non deve essere interpretata nel senso di autorizzare contemporaneamente la prosecuzione della procedura e l’applicazione di impegni relativi ai prezzi, salvo quanto disposto dal par. 4.
-[^103]: Resta inteso che l’osservanza del termine indicato in questo comma e nel par. 3, comma 2 può risultare impossibile se il prodotto in questione è sottoposto a procedimento di revisione giudiziaria.
-[^104]: La determinazione dell’obbligo tassativo di pagamento di dazi antidumping, secondo il disposto dell’art. 9, par. 3, non costituisce di per sé una revisione ai sensi del presente articolo.
-[^105]: Nei casi in cui l’importo del dazio antidumping è applicato retroattivamente, qualora risulti dal più recente accertamento ai sensi dell’art. 9, par. 3, comma 1 che non è applicabile alcun dazio, tale constatazione non obbliga di per sé le autorità a revocare il dazio definitivo.
-[^106]: Ove le informazioni e le spiegazioni previste dal presente art. siano fornite con un rapporto separato, le autorità devono fare in modo che il rapporto sia di facile accesso al pubblico.
-[^107]: All. 2
-[^108]: RS 0.632.231.3
-[^109]: Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
-[^110]: Con «norma internazionale» s’intende una norma adottata da un organismo governativo o non governativo al quale possono aderire tutti i Membri, e la cui attività nel campo della normalizzazione è riconosciuta.
-[^111]: Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
-[^112]: Gli obblighi dei Membri utilizzatori rispetto ai servizi forniti dagli enti per le ispezioni pre-imbarco in relazione alla valutazione in dogana saranno gli obblighi che gli stessi hanno accettato nel GATT 1994 e negli altri Acc. commerciali multilaterali inclusi nell’all. 1A dell’Acc. OMC.
-[^113]: Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
-[^114]: All. 2
+[^42]: Ai fini dei par. 3 e 4 del presente all., la fornitura di prodotti alimentari a prezzi sovvenzionati al fine di soddisfare il fabbisogno alimentare delle popolazioni urbane e rurali bisognose dei paesi in via di sviluppo su base regolare a prezzi equi si ritiene conforme alle disposizioni del presente paragrafo.
+[^43]: RU 2015 1603
+[^44]: Par. 13 della Dichiarazione ministeriale di Doha (documento WT/MIN(01)/DEC/1).
+[^45]: Se la dodicesima Conferenza ministeriale non dovesse svolgersi il 31 dic. 2019, il Consiglio generale deciderà in merito alle raccomandazioni risultanti dall’esame al più tardi il 31 dic. 2019, salvo che i Membri dispongano altrimenti.
+[^46]: La situazione di mercato presa in considerazione può comprendere, tra l’altro, l’aspetto dei prezzi, la produzione e altri fattori che influiscono su domanda e offerta sul mercato interno e sui mercati internazionali, nonché altri elementi che incidono sugli scambi, tra cui l’esistenza di misure SPS adottate da un Membro importatore conformemente all’Acc. sulle misure sanitarie e fitosanitarie.
+[^47]: Questi documenti possono contenere informazioni sull’amministrazione dei contingenti tariffari nonché dati che avvalorano la spiegazione fornita dal Membro sulla situazione di mercato relativa al contingente tariffario in questione e/o sull’esistenza di misure SPS per il prodotto in questione.
+[^48]: Le iniziative e misure correttive adottate dal Membro importatore nell’ambito del meccanismo previsto per i casi di sottoutilizzo non modificano né pregiudicano i diritti di un Membro che detiene per tale contingente un’allocazione specifica per Paese.
+[^49]: Se in un anno il tasso di utilizzo sale al di sopra del livello specificato al punto 3 b) ii), l’anno seguente l’incremento annuo sarà quello di cui al punto 3 b) i).
+[^50]: Le iniziative e misure correttive adottate dal Membro importatore non modificano i diritti di un Membro che detiene un’allocazione per Paese per il contingente in questione.
+[^51]: RU 2015 1611
+[^52]: La soluzione permanente dovrà essere applicabile a tutti i paesi in via di sviluppo Membri.
+[^53]: RS 0.632.20 all. 1A.3
+[^54]: Questo termine si riferisce ai prodotti agricoli primari che sono derrate di base predominanti nel regime alimentare tradizionale del paese in via di sviluppo Membro.
+[^55]: La presente decisione non vieta ai paesi in via di sviluppo Membri di adottare programmi di stoccaggio pubblico ai fini della sicurezza alimentare in conformità alle disposizioni pertinenti dell’Acc. sull’agricoltura.
+[^56]: RU 2019 587
+[^57]: RU 2018 3939
+[^58]: Documenti WT/MIN(13)/40 e WT/L/915.
+[^59]: Documento WT/MIN(01)/17.
+[^60]: Il presente paragrafo non si applica alle quantità che contravvengono agli impegni di riduzione delle sovvenzioni all’esportazione individuate dall’Organo di composizione delle controversie nelle sue raccomandazioni e decisioni adottate nelle controversie DS265, DS266, e DS283, relativamente al programma vigente che scade il 30 settembre 2017, per i prodotti interessati da tali controversie.
+[^61]: Il presente paragrafo non si applica ai prodotti trasformati, ai latticini e alla carne di maiale di un Paese membro sviluppato che conviene di eliminare, a partire dal 1° gennaio 2016, qualsiasi sovvenzione all’esportazione per i prodotti destinati ai Paesi meno avanzati e che ha notificato le sovvenzioni all’esportazione per tali prodotti o categorie di prodotti in una delle sue tre ultime notifiche concernenti le sovvenzioni all’esportazione esaminate dal Comitato per l’agricoltura prima dell’adozione della presente Decisione. Per questi prodotti le sovvenzioni all’esportazione iscritte negli elenchi saranno eliminate entro la fine del 2020 e il livello degli impegni in materia di quantità saranno applicati a titolo di status quo fino alla fine del 2020 agli attuali livelli di quantità medi del periodo di riferimento 2003-2005. Inoltre, non saranno applicate ulteriori sovvenzioni all’esportazione a nuovi mercati o prodotti.
+[^62]: Nonostante il presente paragrafo, un Paese membro in via di sviluppo eliminerà le sue possibilità di concedere sovvenzioni all’esportazione entro la fine del 2022 per i prodotti o i gruppi di prodotti per i quali ha notificato le sovvenzioni all’esportazione in una delle sue tre ultime notifiche concernenti le sovvenzioni all’esportazione esaminate dal Comitato per l’agricoltura prima dell’adozione della presente Decisione.
+[^63]: Tuttavia, il secondo paragrafo della lettera (k) dell’allegato I dell’Accordo sulle sovvenzioni e sulle misure compensative (di seguito «elenco illustrativo») non è applicato ai prodotti agricoli.
+[^64]: I crediti all’esportazione definiti nel presente paragrafo non comprendono il finanziamento del capitale circolante per i fornitori.
+[^65]: Il «punto di partenza del credito» è, al più tardi, la data media ponderata o la data di arrivo effettiva della merce nel Paese destinatario nel caso in cui il contratto preveda che essa sia fornita in qualsiasi periodo ininterrotto di sei mesi.
+[^66]: Ai fini del presente paragrafo, il periodo di attuazione è definito come il periodo che inizia nel 2016 e termina il 31 dic. 2020.
+[^67]: Questa disposizione si applica anche a Belize, Ecuador, Guatemala, Guyana, Isole Figi, Nicaragua, Papuasia Nuova Guinea, Stato Plurinazionale della Bolivia e Suriname.
+[^68]: Se Cuba divenisse membro beneficiario di questa situazione, il termine potrebbe superare i 54 mesi. In tal caso non si effettuerebbe nessun monitoraggio né sorveglianza senza il previo ed esplicito consenso di questo Paese.
+[^69]: «Imprese governative e non governative, ivi compresi gli organismi per la commercializzazione, cui sono stati concessi privilegi o diritti speciali o esclusivi, ivi compresi poteri statutari o costituzionali, nell’esercizio dei quali esse influenzano tramite i loro acquisti o le loro vendite il livello o la direzione delle importazioni o delle esportazioni». Resta inteso che quando viene fatto riferimento ai «privilegi o diritti» che «influenzano … il livello o la direzione delle importazioni», queste importazioni non rientrano di per sé nel campo d’applicazione della presente Decisione, che si riferisce, di fatto, alle sole esportazioni come definite nella frase precedente.
+[^70]: Il termine «locale» può riferirsi al livello sia nazionale sia subnazionale.
+[^71]: La FAO definisce le crisi prolungate nel modo seguente: «Situazioni in cui una parte importante della popolazione è esposta a un elevato rischio di morte, malattia e deterioramento dei suoi mezzi di sussistenza».
+[^72]: Questa disposizione si applica anche a Belize, Ecuador, Guatemala, Guyana, Isole Figi, Nicaragua, Papuasia Nuova Guinea, Stato Plurinazionale della Bolivia e Suriname.
+[^73]: Se la vendita non può essere effettuata mediante gara d’appalto pubblica, è possibile ricorrere a una vendita negoziata.
+[^74]: In deroga al par. 4 della presente Dec., I Paesi membri in via di sviluppo mettono in atto questo all. entro cinque anni dalla data di adozione della presente Dec., salvo che siano nelle condizioni di farlo prima.
+[^75]: Decisioni WT/MIN(13)/40 e WT/L/915.
+[^76]: Ai fini del presente Acc., il riferimento all’art. XX, lett. b) comprende anche il relativo cappello.
+[^77]: All. 1A.6
+[^78]: Ai fini dell’art. 3, par. 3, esiste una giustificazione scientifica se, sulla base di un esame e di una valutazione delle informazioni scientifiche disponibili conformemente alle pertinenti disposizioni del presente Acc., un Membro stabilisce che le pertinenti norme, direttive o raccomandazioni internazionali non sono sufficienti per raggiungere il livello di protezione sanitaria o fitosanitaria che esso ritiene appropriato
+[^79]: Ai fini dell’art. 5, par. 6, una misura è più restrittiva degli scambi di quanto sia necessario soltanto se esiste un’altra misura ragionevolmente attuabile tenuto conto della fattibilità tecnica ed economica, che consenta di raggiungere il livello di protezione sanitaria o fitosanitaria adeguato e sia notevolmente meno restrittiva degli scambi.
+[^80]: Misure sanitarie e fitosanitarie quali leggi, decreti o ordinanze di applicazione generale.
+[^81]: Ai fini del presente Acc., per «cittadini» si intendono, nel caso di un distinto territorio doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o hanno uno stabilimento industriale commerciale effettivo e serio nel medesimo territorio doganale.
+[^82]: All. 1A.14
+[^83]: Per «cittadino» s’intende, nel caso di un Membro rientrante in un territorio doganale distinto dell’OMC, qualsiasi persona, fisica o giuridica, domiciliata o avente una reale ed effettiva azienda industriale o commerciale in quel territorio doganale.
+[^84]: All. 2
+[^85]: Così come impiegato nel presente Acc., il termine «aperta» si riferisce all’azione procedurale con la quale un Membro avvia formalmente un’inchiesta a norma dell’art. 5.
+[^86]: Le vendite del prodotto simile destinato al consumo sul mercato interno del paese esportatore sono di norma considerate un quantitativo sufficiente per la determinazione del valore normale se rappresentano almeno il 5 per cento delle vendite del prodotto interessato al Membro importatore, fermo restando che è accettabile anche una percentuale inferiore se i fatti dimostrano che questa rappresenta comunque un volume di vendite interne di entità sufficiente per un adeguato confronto.
+[^87]: Nel presente Acc., il termine «autorità» indica le autorità di livello specifico superiore.
+[^88]: Per periodo prolungato s’intende di norma un anno, e comunque un periodo non inferiore ai sei mesi.
+[^89]: I quantitativi delle vendite effettuate a prezzi inferiori ai costi unitari s’intendono consistenti se le autorità accertano che la media ponderata dei prezzi di vendita delle operazioni in esame ai fini della determinazione del valore normale è inferiore alla media ponderata dei costi unitari, o che il volume delle vendite effettuate a prezzi inferiori ai costi unitari rappresenta almeno il 20 per cento del volume venduto nell’ambito delle operazioni in esame ai fini della determinazione del valore normale.
+[^90]: La rettifica effettuata per tener conto delle operazioni di avviamento deve rispecchiare i costi al termine del periodo di avviamento ovvero, se tale periodo si estende oltre la durata dell’inchiesta, i costi più recenti di cui le autorità possano ragionevolmente tener conto nel corso dell’inchiesta.
+[^91]: Poiché alcuni di questi fattori possono sovrapporsi, le autorità dovranno fare attenzione a non duplicare rettifiche già effettuate ai sensi di questa disposizione.
+[^92]: Di solito la data di vendita coincide con la data del contratto, dell’ordine d’acquisto, della conferma d’ordine, della fattura o comunque del documento che contiene le effettive condizioni di vendita.
+[^93]: Nel presente Acc., il termine «pregiudizio» indica, salvo indicazione contraria, un pregiudizio grave causato ad un’industria nazionale, o il rischio di un pregiudizio grave a danno di un’industria nazionale, o un sensibile ritardo nella creazione di tale industria; il termine è da interpretarsi in conformità con le disposizioni del presente articolo.
+[^94]: A titolo esemplificativo, ma non esclusivo, vi potrebbe essere fondato motivo per ritenere che nell’immediato futuro si verifichi un sensibile incremento delle importazioni del prodotto in questione a prezzi di dumping.
+[^95]: Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure (b) entrambi siano controllati in forma diretta o indiretta da un terzo; oppure (c) assieme controllino in forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o sospettare che a seguito di tale rapporto il produttore in questione sia indotto a comportarsi in modo diverso rispetto ai produttori non collegati. Ai fini del presente par., s’intende sussistere un rapporto di controllo fra due soggetti quando il primo è in grado, giuridicamente oppure operativamente, di imporre limitazioni od orientamenti al secondo.
+[^96]: Il termine «riscuotere» è usato nel presente Acc. per indicare l’imposizione o la riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile.
+[^97]: Nel caso di industrie frammentate, composte di un numero estremamente elevato di produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
+[^98]: I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la domanda di apertura di un’inchiesta a norma del par. 1 può essere presentata o sostenuta dai dipendenti dei produttori nazionali del prodotto simile o dai rappresentanti di tali dipendenti.
+[^99]: Di norma, per gli esportatori il termine decorre dalla data di ricevimento del questionario, che a tal fine s’intende ricevuto a una settimana dalla data di spedizione all’intervistato o di trasmissione alla competente rappresentanza diplomatica dell’esportatore Membro oppure, nel caso di un paese membro dell’OMC con un territorio doganale separato, alla rappresentanza ufficiale del territorio di esportazione.
+[^100]: Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità dell’esportatore Membro o alla relativa associazione di categoria.
+[^101]: I Membri sono a conoscenza del fatto che nel territorio di determinati altri Membri la domanda di apertura di un’inchiesta a norma del par. 1 può essere presentata o sostenuta dai dipendenti dei produttori nazionali del prodotto simile o dai rappresentanti di tali dipendenti.
+[^102]: I Membri convengono che le richieste di trattamento riservato non debbano essere respinte in modo arbitrario.
+[^103]: La parola «può» non deve essere interpretata nel senso di autorizzare contemporaneamente la prosecuzione della procedura e l’applicazione di impegni relativi ai prezzi, salvo quanto disposto dal par. 4.
+[^104]: Resta inteso che l’osservanza del termine indicato in questo comma e nel par. 3, comma 2 può risultare impossibile se il prodotto in questione è sottoposto a procedimento di revisione giudiziaria.
+[^105]: La determinazione dell’obbligo tassativo di pagamento di dazi antidumping, secondo il disposto dell’art. 9, par. 3, non costituisce di per sé una revisione ai sensi del presente articolo.
+[^106]: Nei casi in cui l’importo del dazio antidumping è applicato retroattivamente, qualora risulti dal più recente accertamento ai sensi dell’art. 9, par. 3, comma 1 che non è applicabile alcun dazio, tale constatazione non obbliga di per sé le autorità a revocare il dazio definitivo.
+[^107]: Ove le informazioni e le spiegazioni previste dal presente art. siano fornite con un rapporto separato, le autorità devono fare in modo che il rapporto sia di facile accesso al pubblico.
+[^108]: All. 2
+[^109]: RS 0.632.231.3
+[^110]: Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
+[^111]: Con «norma internazionale» s’intende una norma adottata da un organismo governativo o non governativo al quale possono aderire tutti i Membri, e la cui attività nel campo della normalizzazione è riconosciuta.
+[^112]: Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
+[^113]: Gli obblighi dei Membri utilizzatori rispetto ai servizi forniti dagli enti per le ispezioni pre-imbarco in relazione alla valutazione in dogana saranno gli obblighi che gli stessi hanno accettato nel GATT 1994 e negli altri Acc. commerciali multilaterali inclusi nell’all. 1A dell’Acc. OMC.
+[^114]: Resta inteso che questa clausola non obbliga i Membri a consentire ad organismi governativi di altri Membri di effettuare ispezioni pre-imbarco sul loro territorio.
 [^115]: All. 2
-[^116]: Resta inteso che questa clausola non pregiudica le determinazioni effettuate ai fini della definizione di «industria nazionale» o «prodotti analoghi dell’industria nazionale» o termini simili, ogniqualvolta si applichino.
-[^117]: Per quanto concerne le regole in materia d’origine applicate ai fini dei mercati pubblici, questa disposizione non implica obblighi supplementari rispetto a quelli già assunti dai Membri in conformità del GATT 1994.
-[^118]: Per quanto concerne le richieste presentate durante il primo anno dall’entrata in vigore dell’Acc. OMC, i Membri saranno tenuti esclusivamente ad emettere al più presto tali accertamenti.
-[^119]: All. 2
+[^116]: All. 2
+[^117]: Resta inteso che questa clausola non pregiudica le determinazioni effettuate ai fini della definizione di «industria nazionale» o «prodotti analoghi dell’industria nazionale» o termini simili, ogniqualvolta si applichino.
+[^118]: Per quanto concerne le regole in materia d’origine applicate ai fini dei mercati pubblici, questa disposizione non implica obblighi supplementari rispetto a quelli già assunti dai Membri in conformità del GATT 1994.
+[^119]: Per quanto concerne le richieste presentate durante il primo anno dall’entrata in vigore dell’Acc. OMC, i Membri saranno tenuti esclusivamente ad emettere al più presto tali accertamenti.
 [^120]: All. 2
-[^121]: Ove sia previsto il criterio ad valorem, le regole in materia di origine devono indicare il metodo per il calcolo della percentuale.
-[^122]: Ove sia previsto il criterio dei processi di fabbricazione o lavorazione, l’operazione che conferisce l’origine al prodotto dev’essere specificata con precisione.
-[^123]: Nel contempo, saranno presi in considerazione Acc. concernenti la risoluzione di controversie relative alla classificazione doganale.
-[^124]: Per quanto attiene alle richieste presentate nel corso del primo anno dall’entrata in vigore dell’Acc. OMC, i Membri avranno esclusivamente l’obbligo di emettere gli accertamenti al più presto.
-[^125]: Quelle designate con il termine «licenze», nonché altre analoghe procedure amministrative.
-[^126]: Nulla di quanto contenuto nel presente Acc. deve ritenersi implicare che la base, la portata o la durata di una misura attuata mediante una procedura di licenza siano soggette a contestazione ai sensi del presente Accordo.
-[^127]: Ai fini del presente Acc. con il termine «governo» si comprendono le autorità competenti delle Comunità europee.
-[^128]: Le procedure relative a licenze di importazione soggette a cauzione che non producono effetti restrittivi sulle importazioni devono essere considerate come rientranti nell’ambito dei par. 1 e 2.
-[^129]: I paesi in via di sviluppo Membri, diversi dai paesi in via di sviluppo Membri già parti contraenti dell’Acc. sulle procedure in materia di licenze di importazione (RS 0.632.231.43) stipulato il 12 apr. 1979, ai quali le disposizioni dei commi a) (ii) e (iii) causino particolari difficoltà possono, previa notifica al Comitato, differire l’applicazione di tali commi per un periodo non superiore a due anni dalla data di entrata in vigore dell’Acc. OMC per quanto li concerne.
-[^130]: A volte denominati «detentori di contingenti».
-[^131]: Distribuito per la prima volta in quanto documento del GATT 1947; il 23 mar. 1971, nel listino L/3515.
-[^132]: Conformemente alle disposizioni dell’art. XVI del GATT 1994 (Nota all’art. XVI) e alle disposizioni degli all. da I a III del presente Acc., l’esenzione di un prodotto esportato da dazi o imposte che gravano sul medesimo prodotto se destinato al consumo interno, ovvero l’esonero da dazi o imposte per importi non superiori a quelli maturati non sono da ritenersi sovvenzioni.
-[^133]: Ai fini del presente Acc., per «criteri o condizioni oggettivi» s’intendono criteri o condizioni neutri, che non favoriscano determinate imprese rispetto ad altre, e che siano di natura economica e di applicazione orizzontale, quali il numero di dipendenti o la dimensione dell’impresa.
-[^134]: A questo proposito, in particolare, saranno prese in considerazione informazioni sulla frequenza con la quale vengono rifiutate o approvate richieste di sovvenzione e i motivi di tali decisioni.
-[^135]: Questa norma viene soddisfatta qualora i fatti dimostrino che la concessione di una sovvenzione, che non sia legalmente condizionata ai risultati di esportazione, in realtà sia legata alle esportazioni o ai proventi derivanti dalle esportazioni, effettivi o previsti. Una sovvenzione non sarà considerata una sovvenzione all’esportazione nel senso della presente disposizione per il semplice fatto di essere accordata ad imprese esportatrici.
-[^136]: Le misure che nell’all. I non vengono indicate come sovvenzioni all’esportazione non saranno vietate ai sensi di questa o di altre disposizioni del presente Accordo.
-[^137]: I periodi di tempo citati nel presente art. possono essere prorogati di comune accordo.
-[^138]: Come definito nell’art. 24.
-[^139]: Anche se per questo periodo non è prevista una riunione dell’Organo di conciliazione, una riunione sarà comunque tenuta a questo proposito.
-[^140]: Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
-[^141]: All. 2
-[^142]: Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
-[^143]: L’espressione «danno all’industria nazionale» è qui utilizzata con lo stesso significato con cui è utilizzata nella Parte V.
-[^144]: Nel presente Acc. l’espressione «annullamento o compromissione» è utilizzata con lo stesso significato con cui è utilizzata nelle disposizioni pertinenti del GATT 1994, e l’esistenza di un simile effetto di annullamento o compromissione sarà accertata in conformità con la prassi di applicazione delle presenti disposizioni.
-[^145]: Nel presente Acc. l’espressione «grave pregiudizio agli interessi di un altro Membro» è utilizzata con lo stesso significato con cui ricorre nel par. 1 dell’art. XVI del GATT 1994, e comprende il rischio di grave pregiudizio.
-[^146]: All. 1A.3
-[^147]: Il sovvenzionamento totale ad valorem sarà calcolato conformemente alle disposizioni dell’all. IV._
-[^148]: Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
-[^149]: I Membri riconoscono che, qualora un finanziamento di un programma relativo ad aeromobili civili, basato sul meccanismo delle royalties, non venga rimborsato completamente poiché il livello delle vendite effettive risulta inferiore a quello delle vendite previste, ciò non costituisce di per sé un grave pregiudizio ai fini del presente comma.
-[^150]: Salvo che al commercio del prodotto o della materia prima in questione non si applichino altre norme specifiche concordate su base multilaterale.
-[^151]: Il fatto che determinate circostanze vengano citate nel presente par. non conferisce di per sé alle stesse uno status legale ai sensi del GATT 1994 o del presente Acc. Tali circostanze non debbono essere isolate, sporadiche o comunque poco significative.
-[^152]: All. 1A.3
-[^153]: Qualora la richiesta si riferisca ad una sovvenzione che si ritiene debba sfociare in un grave pregiudizio ai sensi del par. 1 dell’art. 6, gli elementi di prova a dimostrazione di tale grave pregiudizio si possono limitare alle prove disponibili in merito al fatto che siano state o meno soddisfatte le condizioni del par. 1 dell’art. 6.
-[^154]: I periodi di tempo citati nel presente art. possono essere prorogati di comune accordo.
-[^155]: Anche se per questo periodo non è prevista una riunione del DSB ne sarà comunque tenuta una a tale proposito.
-[^156]: Anche se in questo periodo non è prevista una riunione del DSB ne sarà comunque tenuta una a tale proposito.
-[^157]: All. 2
-[^158]: Si dà atto che l’assistenza governativa per diversi scopi è ampiamente fornita dai Membri e che il semplice fatto che tale assistenza non si possa qualificare come trattamento non suscettibile di azione legale ai sensi del presente art. non limita di per sé la facoltà dei Membri di fornirla.
-[^159]: Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
-[^160]: Al più tardi 18 mesi dopo l’entrata in vigore dell’Acc. OMC, il Comitato per le sovvenzioni e le misure compensative, previsto all’art. 24 (denominato nel presente Acc. il «Comitato») verificherà il funzionamento delle disposizioni del comma 2 a) nell’intento di apportare tutte le modifiche necessarie per migliorarlo. Nel considerare possibili modifiche, il Comitato esaminerà con attenzione le definizioni delle categorie elencate nel presente comma, alla luce dell’esperienza acquisita dai Membri nel quadro di programmi di ricerca e dell’attività di altre istituzioni internazionali pertinenti.
-[^161]: Le disposizioni del presente Acc. non si applicano ad attività di ricerca di base condotte autonomamente da istituti di istruzione superiore o di ricerca. Con il termine «ricerca di base» s’intende un ampliamento delle conoscenze generali scientifiche e tecniche non connesso ad obiettivi industriali o commerciali.
-[^162]: I livelli consentiti di assistenza non passibile di azione legale di cui al presente par. saranno definiti con riferimento ai costi totali riconosciuti, sostenuti nell’arco della durata di un singolo progetto.
-[^163]: Con il termine «ricerca industriale» s’intende una ricerca pianificata o un’indagine critica mirata alla scoperta di nuove conoscenze, allo scopo di utilizzarle per lo sviluppo di nuovi prodotti, processi o servizi, o per introdurre miglioramenti significativi in prodotti, processi o servizi già esistenti.
-[^164]: Con l’espressione «attività di sviluppo precompetitiva» s’intende la trasposizione dei risultati della ricerca industriale in un piano o un programma tecnico dettagliato o nella progettazione di prodotti, processi o servizi nuovi, modificati o migliorati, destinati alla vendita o all’utilizzo, ivi compresa la creazione di un prototipo non idoneo all’uso commerciale. Può inoltre comprendere la formulazione teorica e la progettazione di prodotti, processi o servizi alternativi, nonché progetti pilota e dimostrazioni iniziali, purché i medesimi progetti non possano essere convertiti o utilizzati per applicazioni industriali o sfruttamento commerciale. L’espressione non si riferisce a modifiche periodiche o di routine introdotte in prodotti, linee di produzione, processi di fabbricazione e servizi già esistenti e in altre operazioni correnti, anche se tali modifiche possono rappresentare dei miglioramenti.
-[^165]: Nel caso di programmi che abbracciano la ricerca industriale e l’attività di sviluppo precompetitiva, il livello consentito di assistenza non passibile di azione legale non supererà la media semplice dei livelli consentiti di assistenza non soggetta a sanzioni applicabili alle due categorie che precedono, calcolati sulla base di tutti i costi riconosciuti indicati alle voci da i) a v) del presente comma.
-[^166]: Con l’espressione «quadro generale di sviluppo regionale» s’intende che i programmi regionali di sovvenzione rientrano in una politica di sviluppo regionale organica e di applicazione generale e che le sovvenzioni per lo sviluppo regionale non vengono concesse in aree geografiche isolate che non hanno, neppure potenzialmente, alcuna influenza sullo sviluppo della regione.
-[^167]: Con l’espressione «criteri neutri e oggettivi» s’intendono criteri che non favoriscono determinate regioni al di là di quanto sia opportuno ai fini dell’eliminazione o della riduzione di disparità regionali nel quadro della politica di sviluppo regionale. A questo proposito, i programmi di sovvenzione regionali prevedono dei tetti all’ammontare dell’assistenza che può essere concessa a ciascun progetto sovvenzionato. I tetti devono essere differenziati in base ai diversi livelli di sviluppo delle regioni assistite e devono essere espressi in termini di costi di investimento o costo della creazione di posti di lavoro. Nell’ambito di tali tetti, la ripartizione dell’assistenza sarà sufficientemente ampia ed equa, in modo da evitare l’uso predominante di una sovvenzione da parte di certe imprese, o la concessione di importi eccessivamente elevati a favore di certe imprese, come previsto all’art. 2.
-[^168]: Con l’espressione «impianti esistenti » s’intendono gli impianti già operativi da almeno due anni al momento dell’imposizione di nuovi obblighi in materia ambientale.
-[^169]: Si dà atto del fatto che nulla di quanto contenuto in questa disposizione richiede la divulgazione di informazioni confidenziali, ivi comprese informazioni commerciali riservate.
-[^170]: All. 2
-[^171]: Le disposizioni delle Parti II o III possono essere invocate in parallelo con le disposizioni della Parte V; tuttavia, per quanto concerne gli effetti di una particolare sovvenzione sul mercato nazionale del Membro importatore, è ammessa solo una forma di compensazione (un dazio compensativo, ove siano soddisfatti i requisiti della Parte V, o una contromisura ai sensi degli art. 4 o 7). Le disposizioni delle Parti III e V non possono essere invocate in relazione a misure considerate non passibili di azione legale conformemente alle disposizioni della Parte IV. Tuttavia le misure citate all’art. 8, par. 1 lett. a), sono soggette a verifica al fine di determinare se si tratta di misure specifiche ai sensi dell’art. 2. Inoltre, nel caso di una sovvenzione di cui all’art. 8, par. 2, concessa nell’ambito di un programma che non sia stato notificato in conformità all’art. 8, par. 3, le disposizioni delle Parti III e V possono comunque essere invocate, ma tale sovvenzione sarà considerata non passibile di azione legale, ove risulti conforme alle norme indicate all’art. 8, par. 2.
-[^172]: Con l’espressione «dazio compensativo» si deve intendere un diritto speciale applicato al fine di neutralizzare una sovvenzione accordata, direttamente o indirettamente, alla fabbricazione, alla produzione o all’esportazione di qualsiasi merce, in conformità del par. 3 dell’art. VI del GATT 1994.
-[^173]: Il termine «aperta», usato in appresso, si riferisce all’atto procedurale con il quale un Membro apre formalmente un’inchiesta come previsto all’art. 11.
-[^174]: All. 1A.3
-[^175]: Nel caso di industrie frammentate, composte da un numero estremamente elevato di produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
-[^176]: I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei dipendenti, possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai sensi del par. 1.
-[^177]: Di norma, per gli esportatori il termine decorre dalla data di ricevimento del questionario, che a tal fine s’intende ricevuto a una settimana dalla data di spedizione all’intervistato o di trasmissione alla competente rappresentanza diplomatica dell’esportatore Membro oppure, nel caso di un Membro dell’OMC con un territorio doganale separato, alla rappresentanza ufficiale del territorio di esportazione.
-[^178]: Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità dell’esportatore Membro o alla relativa associazione di categoria che in seguito provvederà a inoltrarne copia agli esportatori interessati.
-[^179]: I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei dipendenti, possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai sensi del par. 1.
-[^180]: I Membri convengono che le richieste di trattamento riservato non debbano essere respinte in modo arbitrario. I Membri convengono inoltre che l’autorità inquirente può richiedere la rinuncia al trattamento riservato solo per quanto concerne informazioni di pertinenza per il procedimento.
-[^181]: È particolarmente importante, conformemente alle disposizioni del presente par., che non si pervenga a decisioni di segno positivo, in via preliminare o definitiva, senza aver concesso un’adeguata possibilità di procedere a consultazioni, nelle quali si possono definire le basi per il procedimento a norma delle disposizioni di cui alle Parti II, III o X.
-[^182]: Nel presente Acc., il termine «danno» indica, salvo indicazione contraria, un danno rilevante causato ad un’industria nazionale, o la minaccia di un danno rilevante per un’industria nazionale, o un sensibile ritardo nella creazione di tale industria; il termine è da interpretarsi in conformità delle disposizioni del presente art.
-[^183]: Nel presente Acc. il termine «prodotto simile» («produit similaire») è da intendersi nel senso di un prodotto identico, cioè simile sotto tutti gli aspetti al prodotto considerato oppure, in assenza di un siffatto prodotto, nel senso di un prodotto che, pur non essendo simile sotto tutti gli aspetti, presenta caratteristiche molto vicine a quelle del prodotto considerato.
-[^184]: Come indicato ai par. 2 e 4.
-[^185]: Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure (b) entrambi siano controllati in forma diretta o indiretta un terzo; oppure (c) assieme controllino in forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o sospettare che a seguito di tale rapporto il produttore in questione sia indotto a comportarsi in modo diverso rispetto ai produttori non collegati. Ai fini del presente par., s’intende sussistere un rapporto di controllo fra due soggetti quando il primo è in grado, giuridicamente o operativamente, di imporre limitazioni o orientamenti al secondo.
-[^186]: Il termine «potrà» non si deve intendere nel senso di autorizzare contemporaneamente la prosecuzione della procedura e l’applicazione di impegni, salvo quanto disposto dal par. 4.
-[^187]: Ai fini del presente par., l’espressione «parti nazionali interessate» comprende consumatori e utilizzatori industriali del prodotto importato oggetto di inchiesta.
-[^188]: Nel presente Acc. il termine «riscuotere» è usato per indicare l’imposizione o la riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile
-[^189]: Nei casi in cui l’importo del dazio compensativo sia applicato retroattivamente, qualora risulti dal più recente accertamento che non è applicabile alcun dazio, tale constatazione non obbliga di per sé le autorità a revocare il dazio definitivo.
-[^190]: Nei casi in cui, a norma del presente art., le autorità forniscano informazioni e spiegazioni in un rapporto separato, esse garantiranno che tale rapporto sia facilmente accessibile al pubblico.
-[^191]: Il Comitato costituirà un gruppo di lavoro per l’esame del contenuto e della forma del questionario presentato in BISD 9S/193-194.
-[^192]: Per quanto concerne i paesi in via di sviluppo Membri che non prevedono sovvenzioni all’esportazione alla data di entrata in vigore dell’Acc. OMC, il presente par. si applica sulla base del livello di sovvenzioni all’esportazione concesse nel 1986.
-[^193]: Il presente par. non osta ad alcuna azione intrapresa a titolo di altre disposizioni pertinenti del GATT 1994, ove opportuno.
-[^194]: Per azienda beneficiaria s’intende un’azienda nel territorio del Membro sovvenzionante.
-[^195]: Nel caso di sovvenzioni in relazione ad imposte, il valore del prodotto sarà calcolato come valore totale del fatturato dell’azienda beneficiaria nell’esercizio fiscale in cui è stata applicata la misura.
-[^196]: Le situazioni di avviamento comprendono casi in cui sono già stati assunti impegni finanziari per lo sviluppo del prodotto o la costruzione di impianti per la fabbricazione di prodotti che beneficiano della sovvenzione, anche se la produzione non è ancora cominciata.
-[^197]: Nei casi in cui si debba dimostrare l’esistenza di un grave danno.
-[^198]: Il processo di raccolta delle informazioni da parte dell’Organo di conciliazione terrà in debito conto l’esigenza di proteggere le informazioni di natura confidenziale o fornite a titolo riservato dai Membri interessati.
-[^199]: L’inserimento dei paesi in via di sviluppo Membri nell’elenco del par. b) si basa sui dati più recenti forniti dalla Banca mondiale sul PNL pro capite.
-[^200]: RU 2017 2103
-[^201]: Ogni Paese membro è libero di indicare sul suo sito Internet i limiti giuridici di questa descrizione.
-[^202]: Ai sensi del presente paragrafo: (a) un riesame può essere effettuato, prima o dopo che si è dato seguito alla decisione, dal funzionario, dal servizio o dall’autorità che ha pronunciato la decisione, da un’autorità amministrativa superiore o indipendente, da un’autorità giudiziaria; e (b) un Paese membro non è tenuto ad accordare al richiedente la possibilità di invocare l’articolo 4 paragrafo 1.
-[^203]: Resta inteso che una decisione anticipata sull’origine di una merce può essere una valutazione dell’origine ai fini dell’Accordo sulle regole d’origine se la decisione soddisfa le prescrizioni del presente Accordo e dell’Accordo sulle regole d’origine. Allo stesso modo, una valutazione dell’origine ai sensi dell’Accordo sulle regole d’origine può essere una decisione anticipata sull’origine di una merce ai fini del presente Accordo se la decisione soddisfa le prescrizioni dei due Accordi. I Paesi membri non sono tenuti a stabilire accordi distinti ai sensi della presente disposizione oltre a quelli stabiliti conformemente all’Accordo sulle regole d’origine per quanto riguarda la valutazione dell’origine, a condizione che siano adempiute le prescrizioni del presente articolo.
-[^204]: Ai fini del presente articolo, con l’espressione «decisione amministrativa» s’intende una decisione che produce un effetto giuridico che influisce sui diritti e sugli obblighi di una persona specifica in un determinato caso. Resta inteso che ai fini del presente articolo l’espressione «decisione amministrativa» copre una misura amministrativa ai sensi dell’articolo X del GATT 1994 o l’assenza di misure o di decisioni amministrative conformemente al diritto nazionale e al sistema giuridico di un Paese membro. Per far fronte a questa lacuna, i Paesi membri possono mantenere un altro meccanismo amministrativo o un ricorso giudiziario per ordinare alle autorità doganali di pronunciare tempestivamente una decisione amministrativa invece del diritto di ricorso o di riesame previsto al paragrafo 1 lettera (a).
-[^205]: Nessuna disposizione del presente paragrafo impedisce a un Paese membro di riconoscere un silenzio amministrativo in merito a un ricorso o un riesame come una decisione a favore del richiedente conformemente alle sue leggi e regolamenti.
-[^206]: Ogni Paese membro può determinare la portata e il metodo utilizzati per questa misurazione del tempo medio necessario allo svincolo in funzione delle sue esigenze e delle sue capacità.
-[^207]: Una misura indicata al paragrafo 7.3 lettere (a)–(g) è prevista per gli operatori autorizzati se è generalmente disponibile per tutti gli operatori.
-[^208]: Nel caso in cui un Paese membro applichi una procedura che prevede il trattamento di cui al paragrafo 8.2, la presente disposizione non obbliga tale Paese membro a introdurre procedure distinte di svincolo accelerato.
-[^209]: Questi eventuali criteri in materia di richiesta si aggiungono alle prescrizioni del Paese membro applicabili a tutte le merci o le spedizioni entranti attraverso impianti aeroportuali.
-[^210]: Ai fini di questa disposizione, le merci deperibili sono merci che si decompongono rapidamente a causa delle loro caratteristiche naturali, in particolare in assenza di condizioni di immagazzinamento adeguate.
-[^211]: Nessun punto della presente disposizione impedisce a un Paese membro di esigere documenti quali certificati, permessi o licenze come condizione per l’importazione di merci controllate o regolamentate.
-[^212]: Il presente paragrafo fa riferimento alle ispezioni prima della spedizione contemplate dall’Accordo sulle ispezioni prima della spedizione e non impedisce le ispezioni prima della spedizione a scopi sanitari e fitosanitari (all. 1A.10).
-[^213]: Nessun punto della presente disposizione impedisce a un Paese membro di mantenere procedure esistenti in base alle quali il mezzo di trasporto può essere utilizzato come garanzia per il traffico in transito.
-[^214]: L’obiettivo generale è di ridurre la frequenza dei casi di inosservanza e, quindi, la necessità di scambiarsi informazioni per far rispettare le esigenze.
-[^215]: Possono essere incluse le informazioni rilevanti relative alla verifica effettuata in base al paragrafo 3. Queste informazioni sono soggette al livello di protezione e confidenzialità specificato dal Paese membro che effettua la verifica.
-[^216]: L’Accordo sull’agevolazione degli scambi è entrato in vigore il 22 febbraio 2017 per gli Stati partecipanti menzionati nel campo d’applicazione.
-[^217]: L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000 Berna.
-[^218]: L’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera è ottenibile presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000, Berna.
-[^219]: Il solo fatto di richiedere un visto a persone fisiche di determinati Membri e non a quelle di altri non s’intenderà annullare né compromettere i vantaggi derivanti da un impegno specifico.
-[^220]: RU 1998 2047
-[^221]: Dal testo originale francese.
-[^222]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-[^223]: RU 1998 2045
-[^224]: Dal testo originale francese.
-[^225]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-[^226]: Il presente par. va inteso nel senso che ciascun Membro garantirà che gli obblighi derivanti dal presente all. siano eseguiti nei confronti di fornitori di reti e servizi pubblici di trasporto di telecomunicazioni, mediante l’adozione di qualsivoglia misura.
-[^227]: Il termine «non discriminatorio» è da intendersi con riferimento al trattamento della nazione più favorita e al trattamento nazionale, come definiti nell’Acc., nonché con riferimento all’uso specifico settoriale del termine, nel senso di «termini e condizioni che non siano meno favorevoli di quelli accordati a qualsiasi altro utente di analoghe reti o servizi pubblici di trasporto di telecomunicazioni in circostanze analoghe».
-[^228]: RU 1998 2049
-[^229]: Dal testo originale francese.
-[^230]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
-[^231]: Ai fini del presente Acc. per «cittadini» si intendono, nel caso di un distinto territorio doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o che hanno uno stabilimento industriale o commerciale effettivo e serio in tale territorio doganale.
-[^232]: Ai fini del presente Acc. per «Convenzione di Parigi» si intende la Conv. di Parigi per la protezione della proprietà industriale, per «Convenzione di Parigi (1967)» il suo atto di Stoccolma del 14 lug. 1967 (RS 0.232.04), per «Convenzione di Berna» la Conv. di Berna per la protezione delle opere letterarie e artistiche, per «Convenzione di Berna (1971)» il suo atto di Parigi del 24 lug. 1971 (RS 0.231.15), per «Convenzione di Roma» la Conv. internazionale per la protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione firmata a Roma il 26 ott. 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale in materia di semiconduttori firmato a Washington il 26 mag. 1989 e per «Accordo OMC» l’Acc. che istituisce l’OMC.
-[^233]: Ai fini degli art. 3 e 4, il termine «protezione» comprende questioni riguardanti l’esistenza, l’acquisto, l’ambito, il mantenimento e la tutela dei diritti di proprietà intellettuale nonché questioni riguardanti l’uso dei diritti di proprietà intellettuale specificamente contemplati nel presente Accordo.
-[^234]: In deroga all’art. 42, prima frase, i Membri possono prevedere, ai fini dell’osservanza di questi obblighi, misure amministrative.
-[^235]: Ai fini del presente art., le espressioni «che implichino un’attività inventiva» e «atte ad avere un’applicazione industriale» possono essere ritenute da un Membro sinonimi rispettivamente di «non ovvie» e «utili».
-[^236]: Questo diritto, come tutti gli altri diritti conferiti ai sensi del presente Acc. in relazione all’uso, alla vendita, all’importazione o ad altre forme di distribuzione di prodotti, è soggetto alle disposizioni dell’art. 6.
-[^237]: Per «altri usi» si intendono usi diversi da quelli di cui all’art. 30.
-[^238]: È inteso che i Membri i quali non hanno un sistema di concessione iniziale possono prevedere che la durata della protezione sia computata dalla data del deposito nel sistema di concessione iniziale.
-[^239]: The term «right holder» in this Section shale be understood as having the same meaning as the term «holder of the right» in the IPIC Treaty. (La presente nota non è tradotta in quanto la versione del Trattato in lingua italiana non è disponibile).
-[^240]: Ai fini della presente disposizione per «modo contrario a leali pratiche commerciali» si intendono almeno pratiche quali violazione di contratto, abuso di fiducia e istigazione alla violazione; l’espressione inoltre comprende l’acquisizione di informazioni segrete da parte di terzi che sapevano, o hanno commesso una grave negligenza nel non sapere, che l’acquisizione implicava tali pratiche.
-[^241]: Ai fini della presente parte, il termine «titolari» comprende federazioni e associazioni legalmente idonee a rivendicare tali diritti.
-[^242]: Un Membro che abbia sostanzialmente eliminato tutti i controlli sulla circolazione delle merci attraverso la sua frontiera con un altro Membro con cui forma parte di un’unione doganale non è tenuto ad applicare le disposizioni della presente sezione alla frontiera in questione.
-[^243]: È inteso che non vi è alcun obbligo di applicare queste procedure alle importazioni di merci immesse sul mercato in un altro paese dal titolare del diritto o con il suo consenso né alle merci in transito.
-[^244]: Ai fini del presente Acc. si intendono per: a) «merci contraffatte» le merci, compreso il loro imballaggio, su cui sia stato apposto senza autorizzazione un marchio che è identico al marchio validamente registrato per dette merci o che non ne può essere distinto nei suoi aspetti essenziali e che pertanto viola i diritti del titolare del marchio in questione ai sensi della legislazione del paese d’importazione; b) «merci usurpative» le merci costituite da riproduzioni realizzate senza il consenso del titolare del diritto o di una persona da questi validamente autorizzata nel paese di produzione e ottenute direttamente o indirettamente da un art. qualora la realizzazione di tale riproduzione avrebbe costituito una violazione del diritto d’autore o di un diritto connesso ai sensi della legislazione del paese d’importazione.
-[^245]: Il presente comma non pregiudica il comma 1b).
-[^246]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC perché si possa utilizzare il sistema.
-[^247]: Australia, Canada, le Comunità europee con, ai fini dell’articolo 31bis e del presente allegato, i loro Stati membri, l’Islanda, il Giappone, la Nuova Zelanda, la Norvegia, la Svizzera e gli Stati Uniti.
-[^248]: Le notifiche congiunte che forniscono le informazioni prescritte dal presente comma possono essere fatte dalle organizzazioni regionali di cui al paragrafo 3 dell’articolo 31bis a nome dei membri importatori ammissibili utilizzando il sistema che hanno sottoscritto, con l’accordo di quelle parti.
-[^249]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
-[^250]: Il presente comma non pregiudica l’articolo 66, paragrafo 1, del presente accordo.
-[^251]: Il titolare della licenza può utilizzare a tale scopo il proprio sito web o, con l’assistenza del segretariato dell’OMC, la pagina sul sito web dell’OMC riservata al sistema.
-[^252]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC per utilizzare il sistema.
-[^253]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
-[^254]: RS 0.632.231.422
-[^255]: RS 0.632.231.51
-[^256]: RS 0.632.231.52
-[^257]: RS 0.632.231.8
-[^258]: RS 0.632.231.422
-[^259]: [RU 1995 2555. RU 1998 2698]
-[^260]: [RU 1995 2597. RU 1998 2699]
+[^121]: All. 2
+[^122]: Ove sia previsto il criterio ad valorem, le regole in materia di origine devono indicare il metodo per il calcolo della percentuale.
+[^123]: Ove sia previsto il criterio dei processi di fabbricazione o lavorazione, l’operazione che conferisce l’origine al prodotto dev’essere specificata con precisione.
+[^124]: Nel contempo, saranno presi in considerazione Acc. concernenti la risoluzione di controversie relative alla classificazione doganale.
+[^125]: Per quanto attiene alle richieste presentate nel corso del primo anno dall’entrata in vigore dell’Acc. OMC, i Membri avranno esclusivamente l’obbligo di emettere gli accertamenti al più presto.
+[^126]: Quelle designate con il termine «licenze», nonché altre analoghe procedure amministrative.
+[^127]: Nulla di quanto contenuto nel presente Acc. deve ritenersi implicare che la base, la portata o la durata di una misura attuata mediante una procedura di licenza siano soggette a contestazione ai sensi del presente Accordo.
+[^128]: Ai fini del presente Acc. con il termine «governo» si comprendono le autorità competenti delle Comunità europee.
+[^129]: Le procedure relative a licenze di importazione soggette a cauzione che non producono effetti restrittivi sulle importazioni devono essere considerate come rientranti nell’ambito dei par. 1 e 2.
+[^130]: I paesi in via di sviluppo Membri, diversi dai paesi in via di sviluppo Membri già parti contraenti dell’Acc. sulle procedure in materia di licenze di importazione (RS 0.632.231.43) stipulato il 12 apr. 1979, ai quali le disposizioni dei commi a) (ii) e (iii) causino particolari difficoltà possono, previa notifica al Comitato, differire l’applicazione di tali commi per un periodo non superiore a due anni dalla data di entrata in vigore dell’Acc. OMC per quanto li concerne.
+[^131]: A volte denominati «detentori di contingenti».
+[^132]: Distribuito per la prima volta in quanto documento del GATT 1947; il 23 mar. 1971, nel listino L/3515.
+[^133]: Conformemente alle disposizioni dell’art. XVI del GATT 1994 (Nota all’art. XVI) e alle disposizioni degli all. da I a III del presente Acc., l’esenzione di un prodotto esportato da dazi o imposte che gravano sul medesimo prodotto se destinato al consumo interno, ovvero l’esonero da dazi o imposte per importi non superiori a quelli maturati non sono da ritenersi sovvenzioni.
+[^134]: Ai fini del presente Acc., per «criteri o condizioni oggettivi» s’intendono criteri o condizioni neutri, che non favoriscano determinate imprese rispetto ad altre, e che siano di natura economica e di applicazione orizzontale, quali il numero di dipendenti o la dimensione dell’impresa.
+[^135]: A questo proposito, in particolare, saranno prese in considerazione informazioni sulla frequenza con la quale vengono rifiutate o approvate richieste di sovvenzione e i motivi di tali decisioni.
+[^136]: Questa norma viene soddisfatta qualora i fatti dimostrino che la concessione di una sovvenzione, che non sia legalmente condizionata ai risultati di esportazione, in realtà sia legata alle esportazioni o ai proventi derivanti dalle esportazioni, effettivi o previsti. Una sovvenzione non sarà considerata una sovvenzione all’esportazione nel senso della presente disposizione per il semplice fatto di essere accordata ad imprese esportatrici.
+[^137]: Le misure che nell’all. I non vengono indicate come sovvenzioni all’esportazione non saranno vietate ai sensi di questa o di altre disposizioni del presente Accordo.
+[^138]: I periodi di tempo citati nel presente art. possono essere prorogati di comune accordo.
+[^139]: Come definito nell’art. 24.
+[^140]: Anche se per questo periodo non è prevista una riunione dell’Organo di conciliazione, una riunione sarà comunque tenuta a questo proposito.
+[^141]: Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
+[^142]: All. 2
+[^143]: Con questa espressione non s’intende consentire l’applicazione di contromisure eccessive alla luce del fatto che le sovvenzioni considerate nelle presenti disposizioni sono vietate.
+[^144]: L’espressione «danno all’industria nazionale» è qui utilizzata con lo stesso significato con cui è utilizzata nella Parte V.
+[^145]: Nel presente Acc. l’espressione «annullamento o compromissione» è utilizzata con lo stesso significato con cui è utilizzata nelle disposizioni pertinenti del GATT 1994, e l’esistenza di un simile effetto di annullamento o compromissione sarà accertata in conformità con la prassi di applicazione delle presenti disposizioni.
+[^146]: Nel presente Acc. l’espressione «grave pregiudizio agli interessi di un altro Membro» è utilizzata con lo stesso significato con cui ricorre nel par. 1 dell’art. XVI del GATT 1994, e comprende il rischio di grave pregiudizio.
+[^147]: All. 1A.3
+[^148]: Il sovvenzionamento totale ad valorem sarà calcolato conformemente alle disposizioni dell’all. IV._
+[^149]: Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
+[^150]: I Membri riconoscono che, qualora un finanziamento di un programma relativo ad aeromobili civili, basato sul meccanismo delle royalties, non venga rimborsato completamente poiché il livello delle vendite effettive risulta inferiore a quello delle vendite previste, ciò non costituisce di per sé un grave pregiudizio ai fini del presente comma.
+[^151]: Salvo che al commercio del prodotto o della materia prima in questione non si applichino altre norme specifiche concordate su base multilaterale.
+[^152]: Il fatto che determinate circostanze vengano citate nel presente par. non conferisce di per sé alle stesse uno status legale ai sensi del GATT 1994 o del presente Acc. Tali circostanze non debbono essere isolate, sporadiche o comunque poco significative.
+[^153]: All. 1A.3
+[^154]: Qualora la richiesta si riferisca ad una sovvenzione che si ritiene debba sfociare in un grave pregiudizio ai sensi del par. 1 dell’art. 6, gli elementi di prova a dimostrazione di tale grave pregiudizio si possono limitare alle prove disponibili in merito al fatto che siano state o meno soddisfatte le condizioni del par. 1 dell’art. 6.
+[^155]: I periodi di tempo citati nel presente art. possono essere prorogati di comune accordo.
+[^156]: Anche se per questo periodo non è prevista una riunione del DSB ne sarà comunque tenuta una a tale proposito.
+[^157]: Anche se in questo periodo non è prevista una riunione del DSB ne sarà comunque tenuta una a tale proposito.
+[^158]: All. 2
+[^159]: Si dà atto che l’assistenza governativa per diversi scopi è ampiamente fornita dai Membri e che il semplice fatto che tale assistenza non si possa qualificare come trattamento non suscettibile di azione legale ai sensi del presente art. non limita di per sé la facoltà dei Membri di fornirla.
+[^160]: Poiché si prevede che il settore degli aeromobili civili sarà soggetto a regole specifiche multilaterali, la soglia indicata nel presente comma non si applica agli aeromobili civili.
+[^161]: Al più tardi 18 mesi dopo l’entrata in vigore dell’Acc. OMC, il Comitato per le sovvenzioni e le misure compensative, previsto all’art. 24 (denominato nel presente Acc. il «Comitato») verificherà il funzionamento delle disposizioni del comma 2 a) nell’intento di apportare tutte le modifiche necessarie per migliorarlo. Nel considerare possibili modifiche, il Comitato esaminerà con attenzione le definizioni delle categorie elencate nel presente comma, alla luce dell’esperienza acquisita dai Membri nel quadro di programmi di ricerca e dell’attività di altre istituzioni internazionali pertinenti.
+[^162]: Le disposizioni del presente Acc. non si applicano ad attività di ricerca di base condotte autonomamente da istituti di istruzione superiore o di ricerca. Con il termine «ricerca di base» s’intende un ampliamento delle conoscenze generali scientifiche e tecniche non connesso ad obiettivi industriali o commerciali.
+[^163]: I livelli consentiti di assistenza non passibile di azione legale di cui al presente par. saranno definiti con riferimento ai costi totali riconosciuti, sostenuti nell’arco della durata di un singolo progetto.
+[^164]: Con il termine «ricerca industriale» s’intende una ricerca pianificata o un’indagine critica mirata alla scoperta di nuove conoscenze, allo scopo di utilizzarle per lo sviluppo di nuovi prodotti, processi o servizi, o per introdurre miglioramenti significativi in prodotti, processi o servizi già esistenti.
+[^165]: Con l’espressione «attività di sviluppo precompetitiva» s’intende la trasposizione dei risultati della ricerca industriale in un piano o un programma tecnico dettagliato o nella progettazione di prodotti, processi o servizi nuovi, modificati o migliorati, destinati alla vendita o all’utilizzo, ivi compresa la creazione di un prototipo non idoneo all’uso commerciale. Può inoltre comprendere la formulazione teorica e la progettazione di prodotti, processi o servizi alternativi, nonché progetti pilota e dimostrazioni iniziali, purché i medesimi progetti non possano essere convertiti o utilizzati per applicazioni industriali o sfruttamento commerciale. L’espressione non si riferisce a modifiche periodiche o di routine introdotte in prodotti, linee di produzione, processi di fabbricazione e servizi già esistenti e in altre operazioni correnti, anche se tali modifiche possono rappresentare dei miglioramenti.
+[^166]: Nel caso di programmi che abbracciano la ricerca industriale e l’attività di sviluppo precompetitiva, il livello consentito di assistenza non passibile di azione legale non supererà la media semplice dei livelli consentiti di assistenza non soggetta a sanzioni applicabili alle due categorie che precedono, calcolati sulla base di tutti i costi riconosciuti indicati alle voci da i) a v) del presente comma.
+[^167]: Con l’espressione «quadro generale di sviluppo regionale» s’intende che i programmi regionali di sovvenzione rientrano in una politica di sviluppo regionale organica e di applicazione generale e che le sovvenzioni per lo sviluppo regionale non vengono concesse in aree geografiche isolate che non hanno, neppure potenzialmente, alcuna influenza sullo sviluppo della regione.
+[^168]: Con l’espressione «criteri neutri e oggettivi» s’intendono criteri che non favoriscono determinate regioni al di là di quanto sia opportuno ai fini dell’eliminazione o della riduzione di disparità regionali nel quadro della politica di sviluppo regionale. A questo proposito, i programmi di sovvenzione regionali prevedono dei tetti all’ammontare dell’assistenza che può essere concessa a ciascun progetto sovvenzionato. I tetti devono essere differenziati in base ai diversi livelli di sviluppo delle regioni assistite e devono essere espressi in termini di costi di investimento o costo della creazione di posti di lavoro. Nell’ambito di tali tetti, la ripartizione dell’assistenza sarà sufficientemente ampia ed equa, in modo da evitare l’uso predominante di una sovvenzione da parte di certe imprese, o la concessione di importi eccessivamente elevati a favore di certe imprese, come previsto all’art. 2.
+[^169]: Con l’espressione «impianti esistenti » s’intendono gli impianti già operativi da almeno due anni al momento dell’imposizione di nuovi obblighi in materia ambientale.
+[^170]: Si dà atto del fatto che nulla di quanto contenuto in questa disposizione richiede la divulgazione di informazioni confidenziali, ivi comprese informazioni commerciali riservate.
+[^171]: All. 2
+[^172]: Le disposizioni delle Parti II o III possono essere invocate in parallelo con le disposizioni della Parte V; tuttavia, per quanto concerne gli effetti di una particolare sovvenzione sul mercato nazionale del Membro importatore, è ammessa solo una forma di compensazione (un dazio compensativo, ove siano soddisfatti i requisiti della Parte V, o una contromisura ai sensi degli art. 4 o 7). Le disposizioni delle Parti III e V non possono essere invocate in relazione a misure considerate non passibili di azione legale conformemente alle disposizioni della Parte IV. Tuttavia le misure citate all’art. 8, par. 1 lett. a), sono soggette a verifica al fine di determinare se si tratta di misure specifiche ai sensi dell’art. 2. Inoltre, nel caso di una sovvenzione di cui all’art. 8, par. 2, concessa nell’ambito di un programma che non sia stato notificato in conformità all’art. 8, par. 3, le disposizioni delle Parti III e V possono comunque essere invocate, ma tale sovvenzione sarà considerata non passibile di azione legale, ove risulti conforme alle norme indicate all’art. 8, par. 2.
+[^173]: Con l’espressione «dazio compensativo» si deve intendere un diritto speciale applicato al fine di neutralizzare una sovvenzione accordata, direttamente o indirettamente, alla fabbricazione, alla produzione o all’esportazione di qualsiasi merce, in conformità del par. 3 dell’art. VI del GATT 1994.
+[^174]: Il termine «aperta», usato in appresso, si riferisce all’atto procedurale con il quale un Membro apre formalmente un’inchiesta come previsto all’art. 11.
+[^175]: All. 1A.3
+[^176]: Nel caso di industrie frammentate, composte da un numero estremamente elevato di produttori, le autorità possono basarsi, per accertare il sostegno o l’opposizione alla domanda, su tecniche di campionatura statisticamente valide.
+[^177]: I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei dipendenti, possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai sensi del par. 1.
+[^178]: Di norma, per gli esportatori il termine decorre dalla data di ricevimento del questionario, che a tal fine s’intende ricevuto a una settimana dalla data di spedizione all’intervistato o di trasmissione alla competente rappresentanza diplomatica dell’esportatore Membro oppure, nel caso di un Membro dell’OMC con un territorio doganale separato, alla rappresentanza ufficiale del territorio di esportazione.
+[^179]: Fermo restando che, qualora il numero degli esportatori interessati sia particolarmente elevato, il testo integrale della domanda scritta dovrà essere trasmesso solo alle autorità dell’esportatore Membro o alla relativa associazione di categoria che in seguito provvederà a inoltrarne copia agli esportatori interessati.
+[^180]: I Membri sono a conoscenza del fatto che nel territorio di determinati Membri i dipendenti di produttori nazionali del prodotto simile, ovvero rappresentanti dei dipendenti, possono presentare o sostenere una domanda per l’apertura di un’inchiesta ai sensi del par. 1.
+[^181]: I Membri convengono che le richieste di trattamento riservato non debbano essere respinte in modo arbitrario. I Membri convengono inoltre che l’autorità inquirente può richiedere la rinuncia al trattamento riservato solo per quanto concerne informazioni di pertinenza per il procedimento.
+[^182]: È particolarmente importante, conformemente alle disposizioni del presente par., che non si pervenga a decisioni di segno positivo, in via preliminare o definitiva, senza aver concesso un’adeguata possibilità di procedere a consultazioni, nelle quali si possono definire le basi per il procedimento a norma delle disposizioni di cui alle Parti II, III o X.
+[^183]: Nel presente Acc., il termine «danno» indica, salvo indicazione contraria, un danno rilevante causato ad un’industria nazionale, o la minaccia di un danno rilevante per un’industria nazionale, o un sensibile ritardo nella creazione di tale industria; il termine è da interpretarsi in conformità delle disposizioni del presente art.
+[^184]: Nel presente Acc. il termine «prodotto simile» («produit similaire») è da intendersi nel senso di un prodotto identico, cioè simile sotto tutti gli aspetti al prodotto considerato oppure, in assenza di un siffatto prodotto, nel senso di un prodotto che, pur non essendo simile sotto tutti gli aspetti, presenta caratteristiche molto vicine a quelle del prodotto considerato.
+[^185]: Come indicato ai par. 2 e 4.
+[^186]: Ai fini del presente par., i produttori s’intendono collegati a esportatori o importatori solo qualora: (a) uno di essi controlli l’altro in forma diretta o indiretta; oppure (b) entrambi siano controllati in forma diretta o indiretta un terzo; oppure (c) assieme controllino in forma diretta o indiretta un terzo, sempreché vi siano motivi per ritenere o sospettare che a seguito di tale rapporto il produttore in questione sia indotto a comportarsi in modo diverso rispetto ai produttori non collegati. Ai fini del presente par., s’intende sussistere un rapporto di controllo fra due soggetti quando il primo è in grado, giuridicamente o operativamente, di imporre limitazioni o orientamenti al secondo.
+[^187]: Il termine «potrà» non si deve intendere nel senso di autorizzare contemporaneamente la prosecuzione della procedura e l’applicazione di impegni, salvo quanto disposto dal par. 4.
+[^188]: Ai fini del presente par., l’espressione «parti nazionali interessate» comprende consumatori e utilizzatori industriali del prodotto importato oggetto di inchiesta.
+[^189]: Nel presente Acc. il termine «riscuotere» è usato per indicare l’imposizione o la riscossione di un diritto o di un’imposta a titolo definitivo e inappellabile
+[^190]: Nei casi in cui l’importo del dazio compensativo sia applicato retroattivamente, qualora risulti dal più recente accertamento che non è applicabile alcun dazio, tale constatazione non obbliga di per sé le autorità a revocare il dazio definitivo.
+[^191]: Nei casi in cui, a norma del presente art., le autorità forniscano informazioni e spiegazioni in un rapporto separato, esse garantiranno che tale rapporto sia facilmente accessibile al pubblico.
+[^192]: Il Comitato costituirà un gruppo di lavoro per l’esame del contenuto e della forma del questionario presentato in BISD 9S/193-194.
+[^193]: Per quanto concerne i paesi in via di sviluppo Membri che non prevedono sovvenzioni all’esportazione alla data di entrata in vigore dell’Acc. OMC, il presente par. si applica sulla base del livello di sovvenzioni all’esportazione concesse nel 1986.
+[^194]: Il presente par. non osta ad alcuna azione intrapresa a titolo di altre disposizioni pertinenti del GATT 1994, ove opportuno.
+[^195]: Per azienda beneficiaria s’intende un’azienda nel territorio del Membro sovvenzionante.
+[^196]: Nel caso di sovvenzioni in relazione ad imposte, il valore del prodotto sarà calcolato come valore totale del fatturato dell’azienda beneficiaria nell’esercizio fiscale in cui è stata applicata la misura.
+[^197]: Le situazioni di avviamento comprendono casi in cui sono già stati assunti impegni finanziari per lo sviluppo del prodotto o la costruzione di impianti per la fabbricazione di prodotti che beneficiano della sovvenzione, anche se la produzione non è ancora cominciata.
+[^198]: Nei casi in cui si debba dimostrare l’esistenza di un grave danno.
+[^199]: Il processo di raccolta delle informazioni da parte dell’Organo di conciliazione terrà in debito conto l’esigenza di proteggere le informazioni di natura confidenziale o fornite a titolo riservato dai Membri interessati.
+[^200]: L’inserimento dei paesi in via di sviluppo Membri nell’elenco del par. b) si basa sui dati più recenti forniti dalla Banca mondiale sul PNL pro capite.
+[^201]: RU 2017 2103
+[^202]: Ogni Paese membro è libero di indicare sul suo sito Internet i limiti giuridici di questa descrizione.
+[^203]: Ai sensi del presente paragrafo: (a) un riesame può essere effettuato, prima o dopo che si è dato seguito alla decisione, dal funzionario, dal servizio o dall’autorità che ha pronunciato la decisione, da un’autorità amministrativa superiore o indipendente, da un’autorità giudiziaria; e (b) un Paese membro non è tenuto ad accordare al richiedente la possibilità di invocare l’articolo 4 paragrafo 1.
+[^204]: Resta inteso che una decisione anticipata sull’origine di una merce può essere una valutazione dell’origine ai fini dell’Accordo sulle regole d’origine se la decisione soddisfa le prescrizioni del presente Accordo e dell’Accordo sulle regole d’origine. Allo stesso modo, una valutazione dell’origine ai sensi dell’Accordo sulle regole d’origine può essere una decisione anticipata sull’origine di una merce ai fini del presente Accordo se la decisione soddisfa le prescrizioni dei due Accordi. I Paesi membri non sono tenuti a stabilire accordi distinti ai sensi della presente disposizione oltre a quelli stabiliti conformemente all’Accordo sulle regole d’origine per quanto riguarda la valutazione dell’origine, a condizione che siano adempiute le prescrizioni del presente articolo.
+[^205]: Ai fini del presente articolo, con l’espressione «decisione amministrativa» s’intende una decisione che produce un effetto giuridico che influisce sui diritti e sugli obblighi di una persona specifica in un determinato caso. Resta inteso che ai fini del presente articolo l’espressione «decisione amministrativa» copre una misura amministrativa ai sensi dell’articolo X del GATT 1994 o l’assenza di misure o di decisioni amministrative conformemente al diritto nazionale e al sistema giuridico di un Paese membro. Per far fronte a questa lacuna, i Paesi membri possono mantenere un altro meccanismo amministrativo o un ricorso giudiziario per ordinare alle autorità doganali di pronunciare tempestivamente una decisione amministrativa invece del diritto di ricorso o di riesame previsto al paragrafo 1 lettera (a).
+[^206]: Nessuna disposizione del presente paragrafo impedisce a un Paese membro di riconoscere un silenzio amministrativo in merito a un ricorso o un riesame come una decisione a favore del richiedente conformemente alle sue leggi e regolamenti.
+[^207]: Ogni Paese membro può determinare la portata e il metodo utilizzati per questa misurazione del tempo medio necessario allo svincolo in funzione delle sue esigenze e delle sue capacità.
+[^208]: Una misura indicata al paragrafo 7.3 lettere (a)–(g) è prevista per gli operatori autorizzati se è generalmente disponibile per tutti gli operatori.
+[^209]: Nel caso in cui un Paese membro applichi una procedura che prevede il trattamento di cui al paragrafo 8.2, la presente disposizione non obbliga tale Paese membro a introdurre procedure distinte di svincolo accelerato.
+[^210]: Questi eventuali criteri in materia di richiesta si aggiungono alle prescrizioni del Paese membro applicabili a tutte le merci o le spedizioni entranti attraverso impianti aeroportuali.
+[^211]: Ai fini di questa disposizione, le merci deperibili sono merci che si decompongono rapidamente a causa delle loro caratteristiche naturali, in particolare in assenza di condizioni di immagazzinamento adeguate.
+[^212]: Nessun punto della presente disposizione impedisce a un Paese membro di esigere documenti quali certificati, permessi o licenze come condizione per l’importazione di merci controllate o regolamentate.
+[^213]: Il presente paragrafo fa riferimento alle ispezioni prima della spedizione contemplate dall’Accordo sulle ispezioni prima della spedizione e non impedisce le ispezioni prima della spedizione a scopi sanitari e fitosanitari (all. 1A.10).
+[^214]: Nessun punto della presente disposizione impedisce a un Paese membro di mantenere procedure esistenti in base alle quali il mezzo di trasporto può essere utilizzato come garanzia per il traffico in transito.
+[^215]: L’obiettivo generale è di ridurre la frequenza dei casi di inosservanza e, quindi, la necessità di scambiarsi informazioni per far rispettare le esigenze.
+[^216]: Possono essere incluse le informazioni rilevanti relative alla verifica effettuata in base al paragrafo 3. Queste informazioni sono soggette al livello di protezione e confidenzialità specificato dal Paese membro che effettua la verifica.
+[^217]: L’Accordo sull’agevolazione degli scambi è entrato in vigore il 22 febbraio 2017 per gli Stati partecipanti menzionati nel campo d’applicazione.
+[^218]: L’elenco degli impegni specifici e l’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera sono ottenibili presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000 Berna.
+[^219]: L’elenco finale delle esenzioni dell’art. II (NPF) della Svizzera è ottenibile presso l’Ufficio centrale federale degli stampati e del materiale, sezione gestione, 3000, Berna.
+[^220]: Il solo fatto di richiedere un visto a persone fisiche di determinati Membri e non a quelle di altri non s’intenderà annullare né compromettere i vantaggi derivanti da un impegno specifico.
+[^221]: RU 1998 2047
+[^222]: Dal testo originale francese.
+[^223]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
+[^224]: RU 1998 2045
+[^225]: Dal testo originale francese.
+[^226]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
+[^227]: Il presente par. va inteso nel senso che ciascun Membro garantirà che gli obblighi derivanti dal presente all. siano eseguiti nei confronti di fornitori di reti e servizi pubblici di trasporto di telecomunicazioni, mediante l’adozione di qualsivoglia misura.
+[^228]: Il termine «non discriminatorio» è da intendersi con riferimento al trattamento della nazione più favorita e al trattamento nazionale, come definiti nell’Acc., nonché con riferimento all’uso specifico settoriale del termine, nel senso di «termini e condizioni che non siano meno favorevoli di quelli accordati a qualsiasi altro utente di analoghe reti o servizi pubblici di trasporto di telecomunicazioni in circostanze analoghe».
+[^229]: RU 1998 2049
+[^230]: Dal testo originale francese.
+[^231]: Questi Elenchi non sono pubblicati nella Raccolta ufficiale delle leggi federali. Saranno riuniti in una sola pubblicazione speciale dal titolo «Suisse – Liste d’engagements spécifiques». La pubblicazione si può ottenere in lingua francese presso l’Ufficio centrale federale degli stampati e del materiale, Sezione Gestione, 3000 Berna.
+[^232]: Ai fini del presente Acc. per «cittadini» si intendono, nel caso di un distinto territorio doganale Membro dell’OMC, le persone, fisiche o giuridiche, che sono domiciliate o che hanno uno stabilimento industriale o commerciale effettivo e serio in tale territorio doganale.
+[^233]: Ai fini del presente Acc. per «Convenzione di Parigi» si intende la Conv. di Parigi per la protezione della proprietà industriale, per «Convenzione di Parigi (1967)» il suo atto di Stoccolma del 14 lug. 1967 (RS 0.232.04), per «Convenzione di Berna» la Conv. di Berna per la protezione delle opere letterarie e artistiche, per «Convenzione di Berna (1971)» il suo atto di Parigi del 24 lug. 1971 (RS 0.231.15), per «Convenzione di Roma» la Conv. internazionale per la protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione firmata a Roma il 26 ott. 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale in materia di semiconduttori firmato a Washington il 26 mag. 1989 e per «Accordo OMC» l’Acc. che istituisce l’OMC.
+[^234]: Ai fini degli art. 3 e 4, il termine «protezione» comprende questioni riguardanti l’esistenza, l’acquisto, l’ambito, il mantenimento e la tutela dei diritti di proprietà intellettuale nonché questioni riguardanti l’uso dei diritti di proprietà intellettuale specificamente contemplati nel presente Accordo.
+[^235]: In deroga all’art. 42, prima frase, i Membri possono prevedere, ai fini dell’osservanza di questi obblighi, misure amministrative.
+[^236]: Ai fini del presente art., le espressioni «che implichino un’attività inventiva» e «atte ad avere un’applicazione industriale» possono essere ritenute da un Membro sinonimi rispettivamente di «non ovvie» e «utili».
+[^237]: Questo diritto, come tutti gli altri diritti conferiti ai sensi del presente Acc. in relazione all’uso, alla vendita, all’importazione o ad altre forme di distribuzione di prodotti, è soggetto alle disposizioni dell’art. 6.
+[^238]: Per «altri usi» si intendono usi diversi da quelli di cui all’art. 30.
+[^239]: È inteso che i Membri i quali non hanno un sistema di concessione iniziale possono prevedere che la durata della protezione sia computata dalla data del deposito nel sistema di concessione iniziale.
+[^240]: The term «right holder» in this Section shale be understood as having the same meaning as the term «holder of the right» in the IPIC Treaty. (La presente nota non è tradotta in quanto la versione del Trattato in lingua italiana non è disponibile).
+[^241]: Ai fini della presente disposizione per «modo contrario a leali pratiche commerciali» si intendono almeno pratiche quali violazione di contratto, abuso di fiducia e istigazione alla violazione; l’espressione inoltre comprende l’acquisizione di informazioni segrete da parte di terzi che sapevano, o hanno commesso una grave negligenza nel non sapere, che l’acquisizione implicava tali pratiche.
+[^242]: Ai fini della presente parte, il termine «titolari» comprende federazioni e associazioni legalmente idonee a rivendicare tali diritti.
+[^243]: Un Membro che abbia sostanzialmente eliminato tutti i controlli sulla circolazione delle merci attraverso la sua frontiera con un altro Membro con cui forma parte di un’unione doganale non è tenuto ad applicare le disposizioni della presente sezione alla frontiera in questione.
+[^244]: È inteso che non vi è alcun obbligo di applicare queste procedure alle importazioni di merci immesse sul mercato in un altro paese dal titolare del diritto o con il suo consenso né alle merci in transito.
+[^245]: Ai fini del presente Acc. si intendono per: a) «merci contraffatte» le merci, compreso il loro imballaggio, su cui sia stato apposto senza autorizzazione un marchio che è identico al marchio validamente registrato per dette merci o che non ne può essere distinto nei suoi aspetti essenziali e che pertanto viola i diritti del titolare del marchio in questione ai sensi della legislazione del paese d’importazione; b) «merci usurpative» le merci costituite da riproduzioni realizzate senza il consenso del titolare del diritto o di una persona da questi validamente autorizzata nel paese di produzione e ottenute direttamente o indirettamente da un art. qualora la realizzazione di tale riproduzione avrebbe costituito una violazione del diritto d’autore o di un diritto connesso ai sensi della legislazione del paese d’importazione.
+[^246]: Il presente comma non pregiudica il comma 1b).
+[^247]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC perché si possa utilizzare il sistema.
+[^248]: Australia, Canada, le Comunità europee con, ai fini dell’articolo 31bis e del presente allegato, i loro Stati membri, l’Islanda, il Giappone, la Nuova Zelanda, la Norvegia, la Svizzera e gli Stati Uniti.
+[^249]: Le notifiche congiunte che forniscono le informazioni prescritte dal presente comma possono essere fatte dalle organizzazioni regionali di cui al paragrafo 3 dell’articolo 31bis a nome dei membri importatori ammissibili utilizzando il sistema che hanno sottoscritto, con l’accordo di quelle parti.
+[^250]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
+[^251]: Il presente comma non pregiudica l’articolo 66, paragrafo 1, del presente accordo.
+[^252]: Il titolare della licenza può utilizzare a tale scopo il proprio sito web o, con l’assistenza del segretariato dell’OMC, la pagina sul sito web dell’OMC riservata al sistema.
+[^253]: Resta inteso che questa notifica non deve essere approvata da un organismo OMC per utilizzare il sistema.
+[^254]: La notifica sarà diffusa pubblicamente dal segretariato dell’OMC attraverso una pagina sul sito web dell’OMC riservata al sistema.
+[^255]: RS 0.632.231.422
+[^256]: RS 0.632.231.51
+[^257]: RS 0.632.231.52
+[^258]: RS 0.632.231.8
+[^259]: RS 0.632.231.422
+[^260]: [RU 1995 2555. RU 1998 2698]
+[^261]: [RU 1995 2597. RU 1998 2699]
