@@ -4,14 +4,14 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20210101-de-xml-1.xml"
+version: "2022-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20220324/de/xml/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20220324-de-xml-11.xml"
 format: "akn"
 ---
 
 0.632.20
 
-AS **1995** 2117; BBl **1994** IV 1
+<sup></sup>AS **1995** 2117; BBl **1994** IV 1
 
 Übersetzung
 
@@ -19,7 +19,7 @@ Abkommen<br>zur Errichtung der Welthandelsorganisation
 
 Abgeschlossen in Marrakesch am 15. April 1994 <br>Von der Bundesversammlung genehmigt am 16. Dezember 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1995 <br>Inkrafttreten für die Schweiz am 1. Juli 1995
 
-(Stand am 1. Januar 2021)
+(Stand am 24. März 2022)
 
 Die Vertragsparteien dieses Abkommens –
 
@@ -200,7 +200,7 @@ Die Finanzregelung beruht so weit wie möglich auf den Regeln und Verfahren des 
 
 <sup>2.</sup> Ein Mitglied, das das Abkommen nach dessen Inkrafttreten annimmt, setzt die in den Multilateralen Handelsübereinkünften vorgesehenen Zugeständnisse und Verpflichtungen, die während eines Zeitraums, der mit dem Inkrafttreten dieses Abkommens beginnt, umgesetzt werden müssen, so um, als habe es dieses Abkommen zum Zeitpunkt seines Inkrafttretens angenommen.
 
-<sup>3.</sup> Bis zum Inkrafttreten dieses Abkommens wird der Wortlaut dieses Abkommens und der Multilateralen Handelsübereinkünfte beim Generaldirektor der *Vertragspa**r**teien*des GATT 1947 hinterlegt. Der Generaldirektor übermittelt jeder Regierung und den Europäischen Gemeinschaften, die dieses Abkommen angenommen haben, unverzüglich eine beglaubigte Ausfertigung dieses Abkommens sowie der Multilateralen Handelsübereinkünfte und notifiziert ihnen jede Annahme. Dieses Abkommen und die Multilateralen Handelsübereinkünfte sowie alle darin vorgenommenen Änderungen werden zum Zeitpunkt des Inkrafttretens dieses Abkommens beim Generaldirektor der WTO hinterlegt.
+<sup>3.</sup> Bis zum Inkrafttreten dieses Abkommens wird der Wortlaut dieses Abkommens und der Multilateralen Handelsübereinkünfte beim Generaldirektor der *Vertragsparteien*des GATT 1947 hinterlegt. Der Generaldirektor übermittelt jeder Regierung und den Europäischen Gemeinschaften, die dieses Abkommen angenommen haben, unverzüglich eine beglaubigte Ausfertigung dieses Abkommens sowie der Multilateralen Handelsübereinkünfte und notifiziert ihnen jede Annahme. Dieses Abkommen und die Multilateralen Handelsübereinkünfte sowie alle darin vorgenommenen Änderungen werden zum Zeitpunkt des Inkrafttretens dieses Abkommens beim Generaldirektor der WTO hinterlegt.
 
 <sup>4.</sup> Für die Annahme und das Inkrafttreten einer Plurilateralen Handelsübereinkunft gelten die Bestimmungen der betreffenden Übereinkunft. Zum Zeitpunkt des Inkrafttretens dieses Abkommens werden diese Übereinkünfte beim Generaldirektor der WTO hinterlegt.
 
@@ -298,7 +298,7 @@ Internationale Übereinkunft über Milcherzeugnisse[^15]
 
 Internationale Übereinkunft über Rindfleisch[^16]
 
-Anhang 1.A
+Anhang 1A
 
 # Multilaterale Handelsübereinkünfte
 
@@ -840,17 +840,19 @@ Von der Bundesversammlung genehmigt am 19. März 2021[^29]
 
 Von der Schweiz vorläufig angewendet seit dem 1. Januar 2021
 
+In Kraft getreten für die Schweiz am 24. März 2022[^30]
+
 Anhang 1A.2
 
 # Protokoll <br>von Marrakesch zum Allgemeinen <br>Zoll- und Handelsabkommen 1994
 
 Die Mitglieder,
 
-nach Abschluss der Verhandlungen im Rahmen des GATT 1947[^30] gemäss der Ministererklärung zur Uruguay-Runde,
+nach Abschluss der Verhandlungen im Rahmen des GATT 1947[^31] gemäss der Ministererklärung zur Uruguay-Runde,
 
 kommen wie folgt überein:
 
-1. Die diesem Protokoll als Anhang beigefügte Liste[^31] eines Mitglieds wird an dem Tag, an dem das WTO-Abkommen für dieses Mitglied in Kraft tritt, eine Liste des GATT 1994 für dieses Mitglied. Jede Liste, die gemäss dem Ministerbeschluss zu Massnahmen zugunsten der am wenigsten entwickelten Länder vorgelegt wird, gilt als Anhang zu diesem Protokoll.
+1. Die diesem Protokoll als Anhang beigefügte Liste[^32] eines Mitglieds wird an dem Tag, an dem das WTO-Abkommen für dieses Mitglied in Kraft tritt, eine Liste des GATT 1994 für dieses Mitglied. Jede Liste, die gemäss dem Ministerbeschluss zu Massnahmen zugunsten der am wenigsten entwickelten Länder vorgelegt wird, gilt als Anhang zu diesem Protokoll.
 
 2. Die Zollsenkungen, denen jedes Mitglied zugestimmt hat, werden, sofern in der Liste des Mitglieds nichts anderes bestimmt ist, in fünf gleichen Raten vorgenommen. Die erste Senkung wird am Tag des Inkrafttretens des WTO-Abkommens wirksam, alle weiteren Senkungen jeweils am 1. Januar der folgenden Jahre und die letzte spätestens vier Jahre nach dem Zeitpunkt des Inkrafttretens des WTO-Abkommens, sofern in der Liste des betreffenden Mitglieds nichts anderes bestimmt ist. Ein Mitglied, das dem WTO-Abkommen nach dessen Inkrafttreten beitritt, nimmt, sofern in seiner Liste nichts anderes bestimmt ist, an dem Tag, an dem das Abkommen für dieses Mitglied in Kraft tritt, alle bereits erfolgten Zollsenkungen sowie die Senkungen vor, die es gemäss dem vorstehenden Satz am 1. Januar des folgenden Jahres hätte vornehmen müssen; alle verbleibenden Zollsenkungen werden gemäss dem im vorstehenden Satz genannten Zeitplan vorgenommen. Der gesenkte Zollsatz ist jeweils auf die erste Dezimalstelle zu runden. Bei landwirtschaftlichen Erzeugnissen im Sinne von Artikel 2 des Übereinkommens über die Landwirtschaft richtet sich die Staffelung der Zollsenkungen nach der in den entsprechenden Teilen der Listen festgelegten Regelung.
 
@@ -896,7 +898,7 @@ kommen wie folgt überein:
 In diesem Übereinkommen, sofern nicht der Zusammenhang eine andere Auslegung erfordert,
 
 - a) bedeutet «aggregiertes Stützungsmass» oder «AMS» das in Geldwert ausgedrückte jährliche Ausmass der für ein landwirtschaftliches Erzeugnis gewährten Stützung zugunsten der Produzenten des landwirtschaftlichen Grunderzeugnisses oder eine nicht produktspezifische Stützung zugunsten landwirtschaftlicher Produzenten im allgemeinen, mit Ausnahme der Stützungsmassnahmen im Rahmen von Programmen, die nach Anhang 2 von der Senkung ausgenommen sind; das AMS wird
-  - i) in bezug auf die im Bezugszeitraum gewährte Stützung in den diesbezüglichen Tabellen des in Teil IV der Liste[^32] eines Mitglieds angeführten Quellenmaterials angegeben und
+  - i) in bezug auf die im Bezugszeitraum gewährte Stützung in den diesbezüglichen Tabellen des in Teil IV der Liste[^33] eines Mitglieds angeführten Quellenmaterials angegeben und
   - ii) in bezug auf die in einem beliebigen Jahr des Durchführungszeitraums und danach gewährte Stützung gemäss Anhang 3 berechnet, wobei die Ausgangsdaten und Methoden berücksichtigt werden, die in den Tabellen des in Teil IV der Liste des Mitglieds angeführten Quellenmaterials verwendet worden sind;
 - b) ist ein «landwirtschaftliches Grunderzeugnis» in bezug auf die Verpflichtungen hinsichtlich der internen Stützung ein so nah wie möglich an dem ersten Verkaufszeitpunkt erfasstes Erzeugnis, das in der Liste des Mitglieds und dem diesbezüglichen Quellenmaterial angegeben ist;
 - c) schliessen «Haushaltsausgaben» oder «Ausgaben» auch Einnahmenverzicht ein;
@@ -931,14 +933,14 @@ Dieses Übereinkommen gilt für die in Anhang 1 aufgeführten Erzeugnisse, im fo
 
 <sup>1.</sup> Marktzugangszugeständnisse, die in den Listen enthalten sind, betreffen Bindungen und Senkungen von Zöllen sowie andere in den Listen angegebene Marktzugangsverpflichtungen.
 
-<sup>2.</sup> Kein Mitglied behält Massnahmen bei oder führt solche ein oder wieder ein, die in Zölle[^33] im eigentlichen Sinn umgewandelt werden müssen, sofern nicht in Artikel 5 und Anhang 5 etwas Gegenteiliges bestimmt ist.
+<sup>2.</sup> Kein Mitglied behält Massnahmen bei oder führt solche ein oder wieder ein, die in Zölle[^34] im eigentlichen Sinn umgewandelt werden müssen, sofern nicht in Artikel 5 und Anhang 5 etwas Gegenteiliges bestimmt ist.
 
 ###### Art. 5 Besondere Schutzklausel
 
 <sup>1.</sup> Unbeschadet des Artikels II Absatz 1 Buchstabe b des GATT 1994 kann sich jedes Mitglied im Zusammenhang mit der Einfuhr von landwirtschaftlichen Erzeugnissen, für die Massnahmen gemäss Artikel 4 Absatz 2 in Zölle im eigentlichen Sinn umgewandelt wurden und die in seiner Liste mit dem Symbol «SSG» als Erzeugnisse gekennzeichnet sind, die einem Zugeständnis unterliegen, für das sich ein Mitglied auf diesen Artikel berufen kann, auf die Absätze 4 und 5 berufen, wenn
 
 - a) der Umfang der Einfuhren dieses Erzeugnisses in das Zollgebiet des Mitglieds, welches das Zugeständnis gewährt, in einem beliebigen Jahr eine Auslösungsschwelle überschreitet, die gemäss Absatz 4 in bezug auf die vorhandenen Marktzugangsmöglichkeiten festgelegt wird, oder
-- b) der Preis, zu dem Einfuhren eines solchen Erzeugnisses in das Zollgebiet des das Zugeständnis gewährenden Mitglieds gelangen, auf der Grundlage des cif-Einfuhrpreises der betreffenden Lieferung in Landeswährung unter einen Schwellenpreis fällt, welcher dem durchschnittlichen Referenzpreis[^34] des betreffenden Erzeugnisses in den Jahren 1986–1988 entspricht.
+- b) der Preis, zu dem Einfuhren eines solchen Erzeugnisses in das Zollgebiet des das Zugeständnis gewährenden Mitglieds gelangen, auf der Grundlage des cif-Einfuhrpreises der betreffenden Lieferung in Landeswährung unter einen Schwellenpreis fällt, welcher dem durchschnittlichen Referenzpreis[^35] des betreffenden Erzeugnisses in den Jahren 1986–1988 entspricht.
 
 <sup>2.</sup> Einfuhren im Rahmen von Verpflichtungen in bezug auf den laufenden oder den Mindestmarktzugang, die als Teil eines in Absatz 1 genannten Zugeständnisses festgelegt worden sind, werden bei der Bestimmung des für die Berufung auf Absatz 1 Buchstabe a und Absatz 4 erforderlichen Einfuhrvolumens angerechnet; jedoch unterliegen die Einfuhren im Rahmen solcher Verpflichtungen keinem Zusatzzoll gemäss Absatz 1 Buchstabe a und Absatz 4 oder Absatz 1 Buchstabe b und Absatz 5.
 
@@ -946,7 +948,7 @@ Dieses Übereinkommen gilt für die in Anhang 1 aufgeführten Erzeugnisse, im fo
 
 <sup>4.</sup>
 
-Ein gemäss Absatz 1 Buchstabe a erhobener Zusatzzoll wird nur bis zum Ende des Jahres, in dem er eingeführt wurde, aufrechterhalten und nur bis zu einer Höhe erhoben, die ein Drittel der Höhe des in dem betreffenden Jahr erhobenen Zolls im eigentlichen Sinn nicht überschreitet. Die Auslösungsschwelle wird unter Zugrundlegung der Marktzugangsmöglichkeiten, ausgedrückt als Prozentsatz der Einfuhren am jeweiligen internen Verbrauch[^35] in den drei vorangegangenen Jahren, für die Daten vorhanden sind, nach folgendem Schema festgesetzt:
+Ein gemäss Absatz 1 Buchstabe a erhobener Zusatzzoll wird nur bis zum Ende des Jahres, in dem er eingeführt wurde, aufrechterhalten und nur bis zu einer Höhe erhoben, die ein Drittel der Höhe des in dem betreffenden Jahr erhobenen Zolls im eigentlichen Sinn nicht überschreitet. Die Auslösungsschwelle wird unter Zugrundlegung der Marktzugangsmöglichkeiten, ausgedrückt als Prozentsatz der Einfuhren am jeweiligen internen Verbrauch[^36] in den drei vorangegangenen Jahren, für die Daten vorhanden sind, nach folgendem Schema festgesetzt:
 
 - a) wenn der Marktzugang für ein Erzeugnis 10 Prozent oder weniger beträgt, beträgt die Grund-Auslösungsschwelle 125 Prozent;
 - b) wenn der Marktzugang für ein Erzeugnis mehr als 10 Prozent, aber nicht mehr als 30 Prozent beträgt, beträgt die Grund-Auslösungsschwelle 110 Prozent;
@@ -1043,7 +1045,7 @@ Die nachstehenden Ausfuhrsubventionen unterliegen den Senkungsverpflichtungen im
 
 - a) die Gewährung von internationaler Nahrungsmittelhilfe nicht mittelbar oder unmittelbar an kommerzielle Ausfuhren von landwirtschaftlichen Erzeugnissen in die Empfängerländer gebunden ist;
 - b) internationale Nahrungsmittelhilfe einschliesslich bilateraler finanzieller Nahrungsmittelhilfe gemäss den «Grundsätzen für die Überschussverwertung und Konsultationsverpflichtungen» der FAO sowie, falls erforderlich, gemäss dem System der Üblichen Markterfordernisse (UMR) durchgeführt wird;
-- c) eine solche Hilfe im grösstmöglichen Ausmass als nichtrückzahlbarer Zuschuss oder zumindest zu den in Artikel IV des Nahrungsmittelhilfeübereinkommens 1986[^36] vorgesehenen Bedingungen erfolgt.
+- c) eine solche Hilfe im grösstmöglichen Ausmass als nichtrückzahlbarer Zuschuss oder zumindest zu den in Artikel IV des Nahrungsmittelhilfeübereinkommens 1986[^37] vorgesehenen Bedingungen erfolgt.
 
 ###### Art. 11 Verarbeitungserzeugnisse
 
@@ -1069,7 +1071,7 @@ Ein Mitglied, das ein neues Ausfuhrverbot oder eine neue Ausfuhrbeschränkung f�
 Während des Durchführungszeitraums gilt unbeschadet des GATT 1994 und des Übereinkommens über Subventionen und Ausgleichsmassnahmen (in diesem Artikel «SCM-Übereinkommen» genannt) folgendes:
 
 - a) interne Stützungsmassnahmen, die dem Anhang 2 dieses Übereinkommens voll entsprechen, sind
-  - i) Subventionen, auf die sich ein Mitglied nicht für die Zwecke von Ausgleichszöllen[^37] berufen kann;
+  - i) Subventionen, auf die sich ein Mitglied nicht für die Zwecke von Ausgleichszöllen[^38] berufen kann;
   - ii) ausgenommen von Verfahren aufgrund von Artikel XVI des GATT 1994 und von Teil III des SCM-Übereinkommens;
   - iii) ausgenommen von Verfahren gegen Massnahmen, durch die Vorteile von Zollzugeständnissen, die sich für ein anderes Mitglied aus Artikel II des GATT 1994 ergeben, zunichte gemacht oder geschmälert werden, ohne dass eine Verletzung von GATT-Bestimmungen im Sinne von Artikel XXIII Absatz 1 Buchstabe b des GATT 1994 vorliegt;
 - b) in der Liste eines Mitglieds aufgeführte interne Stützungsmassnahmen, die Artikel 6 dieses Übereinkommens voll entsprechen, einschliesslich Direktzahlungen, die die Voraussetzungen von Artikel 6 Absatz 5 erfüllen, sowie interner Stützungsmassnahmen von geringem Ausmass gemäss Artikel 6 Absatz 2 sind
@@ -1153,7 +1155,7 @@ Geltungsbereich
 
 1. Dieses Übereinkommen erfasst die folgenden Erzeugnisse:
 
-- i) die Kapitel 1–24 des HS, ausgenommen Fische und Erzeugnisse daraus, sowie[^38]
+- i) die Kapitel 1–24 des HS, ausgenommen Fische und Erzeugnisse daraus, sowie[^39]
 - [tab] ii)
 
 | HS-Nr. | 2905.43 | (Mannitol) |
@@ -1200,13 +1202,13 @@ Stützungsmassnahmen in dieser Kategorie schliessen Ausgaben (oder Einnahmenverz
 - f) Marktforschungs- und Marktförderungsmassnahmen einschliesslich Marktinformation, -beratung und -förderung in bezug auf bestimmte Erzeugnisse; ausgenommen sind jedoch Ausgaben für nicht näher bestimmte Zwecke, die von den Verkäufern dazu verwendet werden können, ihren Verkaufspreis zu senken oder den Käufern einen direkten wirtschaftlichen Vorteil zu verschaffen;
 - g) Infrastrukturdienstleistungen einschliesslich Stromversorgungsnetze, Strassen und anderer Verkehrssysteme, Vermarktungs- und Hafenanlagen, Wasserversorgungsanlagen, Dämme und Entwässerungsprojekte sowie Infrastrukturarbeiten im Zusammenhang mit Umweltprogrammen. In jedem Fall betreffen die Ausgaben nur die Bereitstellung oder den Bau von Grossanlagen, nicht dagegen die Unterstützung von Baumassnahmen einzelner landwirtschaftlicher Betriebe mit Ausnahme des Anschlusses an öffentliche Versorgungsnetze. Sie dürfen keine Beihilfen für Betriebsmittel oder Betriebskosten oder Vorzugsgebühren für die Benutzer einschliessen.
 
-3. Öffentliche Lagerhaltung aus Gründen der Ernährungssicherung[^39] [^40]
+3. Öffentliche Lagerhaltung aus Gründen der Ernährungssicherung[^40] [^41]
 
 Ausgaben (oder Einnahmenverzicht) im Zusammenhang mit dem Anlegen von Vorräten oder der Lagerhaltung als Bestandteil eines Ernährungssicherungsprogramms gemäss internen Rechtsvorschriften. Dies kann staatliche Hilfe für private Lagerhaltung als Bestandteil eines solchen Programms einschliessen.
 
 Umfang und Anlegen solcher Vorratslager richten sich ausschliesslich nach den für die Ernährungssicherheit vorgegebenen Zielen. Das Anlegen solcher Vorräte und die Verfügung darüber müssen finanziell transparent sein. Lebensmittelkäufe durch die öffentliche Hand erfolgen zu den üblichen Marktpreisen und Verkäufe aus dem Lagerbestand nicht unter den üblichen Binnenmarktpreisen für das betreffende Produkt und die betreffende Qualität.
 
-4. Interne Nahrungsmittelhilfe[^41]
+4. Interne Nahrungsmittelhilfe[^42]
 
 Ausgaben (oder Einnahmenverzicht) im Zusammenhang mit der Nahrungsmittelversorgung von bedürftigen Gruppen der einheimischen Bevölkerung.
 
@@ -1378,7 +1380,7 @@ Besondere Behandlung gemäss Artikel 4 Absatz 2
 
 7. Wenn die Höhe eines nach diesen Richtlinien berechneten Zolläquivalents berichtigt wird, räumt das betreffende Mitglied auf Ersuchen jede Gelegenheit zu Konsultationen im Hinblick auf die Aushandlung geeigneter Lösungen ein.
 
-# Ministerratsbeschluss:<br>Vereinbarung über die Regeln zur Verwaltung der Zollkontingente für Agrarprodukte gemäss Artikel 2 des Agrarabkommens[^42]
+# Ministerratsbeschluss:<br>Vereinbarung über die Regeln zur Verwaltung der Zollkontingente für Agrarprodukte gemäss Artikel 2 des Agrarabkommens[^43]
 
 Angenommen am 7. Dezember 2013
 
@@ -1390,7 +1392,7 @@ gestützt auf Artikel IX Absatz 1 des Abkommens von Marrakesch zur Errichtung de
 
 beschliesst Folgendes:
 
-Unbeschadet des allgemeinen Abschlusses der Verhandlungen der Doha-Runde gestützt auf das Prinzip des «Single Undertaking» und der in Artikel 20 des Agrarabkommens verankerten und in der Doha-Entwicklungsagenda über Verhandlungen im Agrarbereich vereinbarten[^43] Fortsetzung des Reformprozesses kommen die Mitglieder wie folgt überein:
+Unbeschadet des allgemeinen Abschlusses der Verhandlungen der Doha-Runde gestützt auf das Prinzip des «Single Undertaking» und der in Artikel 20 des Agrarabkommens verankerten und in der Doha-Entwicklungsagenda über Verhandlungen im Agrarbereich vereinbarten[^44] Fortsetzung des Reformprozesses kommen die Mitglieder wie folgt überein:
 
 1. Die Zollkontingent-Verwaltung von in den Listen aufgeführten Zollkontingenten wird als «Einfuhrlizenzverfahren» im Sinne des Übereinkommens über Einfuhrlizenzverfahren der Uruguay-Runde betrachtet, weshalb dieses Abkommen vollumfänglich zur Anwendung kommt, vorbehaltlich des Agrarabkommens und der nachfolgenden spezifischeren zusätzlichen Verpflichtungen.
 
@@ -1416,7 +1418,7 @@ Unbeschadet des allgemeinen Abschlusses der Verhandlungen der Doha-Runde gestüt
 
 12. Die Mitglieder sehen im Einklang mit den in Anhang A dargelegten Verfahren einen wirksamen Mechanismus für die Neuzuteilung vor.
 
-13. Spätestens vier Jahre nach Annahme dieses Beschlusses wird unter Berücksichtigung der bis dahin gesammelten Erfahrungen die Umsetzung dieses Beschlusses überprüft. Ziel dieser Überprüfung ist es, die Ausschöpfung der Zollkontingente kontinuierlich zu verbessern. Im Zuge dieser Überprüfung richtet der Generalrat Empfehlungen an die 12. Ministerkonferenz[^44], unter anderem dazu, ob, und falls ja wie, Absatz 4 in Anhang 1 für die künftige Umsetzung zu bestätigen oder abzuändern ist.
+13. Spätestens vier Jahre nach Annahme dieses Beschlusses wird unter Berücksichtigung der bis dahin gesammelten Erfahrungen die Umsetzung dieses Beschlusses überprüft. Ziel dieser Überprüfung ist es, die Ausschöpfung der Zollkontingente kontinuierlich zu verbessern. Im Zuge dieser Überprüfung richtet der Generalrat Empfehlungen an die 12. Ministerkonferenz[^45], unter anderem dazu, ob, und falls ja wie, Absatz 4 in Anhang 1 für die künftige Umsetzung zu bestätigen oder abzuändern ist.
 
 14. Die Empfehlungen des Generalrats im Zusammenhang mit Absatz 4 sehen Bestimmungen zur besonderen und differenzierten Behandlung vor. Sofern die 12. Ministerkonferenz keine Verlängerung von Absatz 4 Anhang A in seiner aktuellen oder in abgeänderter Form beschliesst, wird er, vorbehaltlich Absatz 15, nicht mehr angewendet.
 
@@ -1424,9 +1426,9 @@ Unbeschadet des allgemeinen Abschlusses der Verhandlungen der Doha-Runde gestüt
 
 Anhang A
 
-1. Im ersten Überprüfungsjahr kann ein Mitglied, sofern ein einführendes Mitglied die Ausschöpfungsrate nicht notifiziert oder die Ausschöpfungsrate unter 65 Prozent liegt, beim Ausschuss für Landwirtschaft Bedenken bezüglich einer Zollkontingent-Verpflichtung anmelden und diese Bedenken in ein vom Sekretariat geführtes Nachverfolgungs-Register eintragen lassen. Das einführende Mitglied erörtert die Zollkontingent-Verwaltung mit allen interessierten Mitgliedern, um die geäusserten Bedenken zu verstehen und den Mitgliedern zu ermöglichen, die Marktgegebenheiten[^45] und die Art und Weise der Zollkontingent-Verwaltung besser zu verstehen sowie der Frage nachzugehen, ob administrative Faktoren zur Nichtausschöpfung beitragen. Dazu stellt das Mitglied objektive und relevante Daten zu dieser Angelegenheit zur Verfügung, insbesondere zu den Marktgegebenheiten. Die interessierten Mitglieder berücksichtigen die vom einführenden Mitglied vorgelegten Unterlagen vollumfänglich.[^46] Das einführende Mitglied unterbreitet dem Ausschuss für Landwirtschaft eine Übersicht über die den interessierten Mitgliedern vorgelegten Unterlagen. Die beteiligten Mitglieder informieren den Ausschuss für Landwirtschaft darüber, ob die Angelegenheit geregelt wurde. Konnte die Angelegenheit nicht geregelt werden, legen die interessierten Mitglieder dem Ausschuss für Landwirtschaft gestützt auf die Gespräche und vorgelegten Unterlagen eine klare Begründung vor, weshalb die Angelegenheit weiterer Klärung bedarf. Diese Unterlagen und Informationen können auf die gleiche Art auch in der zweiten und dritten Stufe des Nichtausschöpfungsmechanismus unterbreitet und berücksichtigt werden, um den Bedenken der Mitglieder Rechnung zu tragen und diese auszuräumen.
+1. Im ersten Überprüfungsjahr kann ein Mitglied, sofern ein einführendes Mitglied die Ausschöpfungsrate nicht notifiziert oder die Ausschöpfungsrate unter 65 Prozent liegt, beim Ausschuss für Landwirtschaft Bedenken bezüglich einer Zollkontingent-Verpflichtung anmelden und diese Bedenken in ein vom Sekretariat geführtes Nachverfolgungs-Register eintragen lassen. Das einführende Mitglied erörtert die Zollkontingent-Verwaltung mit allen interessierten Mitgliedern, um die geäusserten Bedenken zu verstehen und den Mitgliedern zu ermöglichen, die Marktgegebenheiten[^46] und die Art und Weise der Zollkontingent-Verwaltung besser zu verstehen sowie der Frage nachzugehen, ob administrative Faktoren zur Nichtausschöpfung beitragen. Dazu stellt das Mitglied objektive und relevante Daten zu dieser Angelegenheit zur Verfügung, insbesondere zu den Marktgegebenheiten. Die interessierten Mitglieder berücksichtigen die vom einführenden Mitglied vorgelegten Unterlagen vollumfänglich.[^47] Das einführende Mitglied unterbreitet dem Ausschuss für Landwirtschaft eine Übersicht über die den interessierten Mitgliedern vorgelegten Unterlagen. Die beteiligten Mitglieder informieren den Ausschuss für Landwirtschaft darüber, ob die Angelegenheit geregelt wurde. Konnte die Angelegenheit nicht geregelt werden, legen die interessierten Mitglieder dem Ausschuss für Landwirtschaft gestützt auf die Gespräche und vorgelegten Unterlagen eine klare Begründung vor, weshalb die Angelegenheit weiterer Klärung bedarf. Diese Unterlagen und Informationen können auf die gleiche Art auch in der zweiten und dritten Stufe des Nichtausschöpfungsmechanismus unterbreitet und berücksichtigt werden, um den Bedenken der Mitglieder Rechnung zu tragen und diese auszuräumen.
 
-2. Wurde der Nichtausschöpfungsmechanismus in Gang gesetzt und bleibt die Ausschöpfungsrate während zwei aufeinander folgenden Jahre bei unter 65 Prozent oder wurde für diesen Zeitraum keine Notifikation gemacht, so kann ein Mitglied über den Ausschuss für Landwirtschaft verlangen, dass das einführende Mitglied (eine) spezifische Massnahme(n)[^47] zur Umgestaltung der Verwaltung des betreffenden Zollkontingents trifft. Das einführende Mitglied trifft entweder die verlangte(n) spezifische(n) Massnahme(n) oder (eine) andere entsprechende Massnahme(n), die es gestützt auf die vorgängig mit den interessierten Mitgliedern geführten Gespräche beschliesst und die die Ausschöpfungsrate des Zollkontingents nach seinem Erachten wirksam verbessern wird/werden. Erhöht sich die Ausschöpfungsrate infolge der vom einführenden Mitglied getroffenen Massnahme(n) auf über 65 Prozent oder haben sich die interessierten Mitglieder während der erfolgten datengestützten Gespräche anderweitig vergewissert, dass die Nichtausschöpfung des Zollkontingents auf Marktgegebenheiten zurückzuführen ist, wird dies notiert und die Angelegenheit wird im Nachverfolgungs-Register des Sekretariats mit dem Vermerk «resolved» versehen und keiner weiteren Überprüfung unterzogen (ausser das Verfahren wird in der Zukunft erneut in Gang gesetzt, in diesem Fall beginnt aber wieder ein neuer Dreijahreszyklus). Bleibt die Ausschöpfungsrate unter 65 Prozent, kann ein Mitglied weiterhin zusätzliche Änderungen der Zollkontingent-Verwaltung verlangen.
+2. Wurde der Nichtausschöpfungsmechanismus in Gang gesetzt und bleibt die Ausschöpfungsrate während zwei aufeinander folgenden Jahre bei unter 65 Prozent oder wurde für diesen Zeitraum keine Notifikation gemacht, so kann ein Mitglied über den Ausschuss für Landwirtschaft verlangen, dass das einführende Mitglied (eine) spezifische Massnahme(n)[^48] zur Umgestaltung der Verwaltung des betreffenden Zollkontingents trifft. Das einführende Mitglied trifft entweder die verlangte(n) spezifische(n) Massnahme(n) oder (eine) andere entsprechende Massnahme(n), die es gestützt auf die vorgängig mit den interessierten Mitgliedern geführten Gespräche beschliesst und die die Ausschöpfungsrate des Zollkontingents nach seinem Erachten wirksam verbessern wird/werden. Erhöht sich die Ausschöpfungsrate infolge der vom einführenden Mitglied getroffenen Massnahme(n) auf über 65 Prozent oder haben sich die interessierten Mitglieder während der erfolgten datengestützten Gespräche anderweitig vergewissert, dass die Nichtausschöpfung des Zollkontingents auf Marktgegebenheiten zurückzuführen ist, wird dies notiert und die Angelegenheit wird im Nachverfolgungs-Register des Sekretariats mit dem Vermerk «resolved» versehen und keiner weiteren Überprüfung unterzogen (ausser das Verfahren wird in der Zukunft erneut in Gang gesetzt, in diesem Fall beginnt aber wieder ein neuer Dreijahreszyklus). Bleibt die Ausschöpfungsrate unter 65 Prozent, kann ein Mitglied weiterhin zusätzliche Änderungen der Zollkontingent-Verwaltung verlangen.
 
 3. Falls im dritten und den darauffolgenden Überprüfungsjahren:
 
@@ -1434,12 +1436,12 @@ Anhang A
 - b.
   die Ausschöpfungsrate für jedes der vorangehenden drei Jahre nicht um eine jährliche Zuwachsrate von:
   - i. mindestens 8 Prozentpunkten, sofern die Ausschöpfungsrate über 40 Prozent liegt,
-  - ii. mindestens 12 Prozentpunkten, sofern die Ausschöpfungsrate bei 40 Prozent oder darunter liegt[^48],
+  - ii. mindestens 12 Prozentpunkten, sofern die Ausschöpfungsrate bei 40 Prozent oder darunter liegt[^49],
   - [tab] gestiegen ist; und
 - c. nicht alle interessierten Parteien durch die datengestützten Gespräche über die Marktgegebenheiten zum Schluss gekommen sind, dass diese Gegebenheiten der Grund für die Nichtausschöpfung sind; und
 - d. ein interessiertes Mitglied gegenüber dem Ausschuss für Landwirtschaft erklärt, dass es die letzte Stufe des Nichtausschöpfungsmechanismus in Gang setzen möchte.
 
-4. In diesem Fall erlaubt das einführende Mitglied unverzüglich den ungehinderten Zugang mittels einer der folgenden Methoden für die Zollkontingent-Verwaltung[^49]: System der Genehmigung nach dem «First come, first served»-Prinzip (an der Grenze) oder automatische, bedingungslose Lizenzerteilung auf Anfrage innerhalb des Zollkontingents. Bei der Entscheidung für eines dieser beiden Systeme konsultiert das einführende Mitglied interessierte ausführende Mitglieder. Das einführende Mitglied behält die gewählte Methode während mindestens zwei Jahren bei; danach – und vorausgesetzt, die Notifikationen für diese zwei Jahre sind rechtzeitig erfolgt – wird dies im Nachverfolgungs-Register notiert und die Angelegenheit wird mit dem Vermerk «closed» versehen. Entwicklungsland-Mitglieder dürfen eine alternative Methode für die Zollkontingent-Verwaltung wählen oder ihre bestehende Methode beibehalten. Wird eine alternative Methode für die Zollkontingent-Verwaltung gewählt, wird dies dem Ausschuss für Landwirtschaft gemäss den Bestimmungen dieses Mechanismus mitgeteilt. Das einführende Mitglied behält die gewählte Methode während mindestens zwei Jahren bei; danach und sofern die Ausschöpfungsrate um zwei Drittel der unter Absatz 3(b) angegebenen jährlichen Zuwachsrate erhöht wurde, wird dies im Nachverfolgungs-Register notiert und die Angelegenheit wird mit dem Vermerk «closed» versehen.
+4. In diesem Fall erlaubt das einführende Mitglied unverzüglich den ungehinderten Zugang mittels einer der folgenden Methoden für die Zollkontingent-Verwaltung[^50]: System der Genehmigung nach dem «First come, first served»-Prinzip (an der Grenze) oder automatische, bedingungslose Lizenzerteilung auf Anfrage innerhalb des Zollkontingents. Bei der Entscheidung für eines dieser beiden Systeme konsultiert das einführende Mitglied interessierte ausführende Mitglieder. Das einführende Mitglied behält die gewählte Methode während mindestens zwei Jahren bei; danach – und vorausgesetzt, die Notifikationen für diese zwei Jahre sind rechtzeitig erfolgt – wird dies im Nachverfolgungs-Register notiert und die Angelegenheit wird mit dem Vermerk «closed» versehen. Entwicklungsland-Mitglieder dürfen eine alternative Methode für die Zollkontingent-Verwaltung wählen oder ihre bestehende Methode beibehalten. Wird eine alternative Methode für die Zollkontingent-Verwaltung gewählt, wird dies dem Ausschuss für Landwirtschaft gemäss den Bestimmungen dieses Mechanismus mitgeteilt. Das einführende Mitglied behält die gewählte Methode während mindestens zwei Jahren bei; danach und sofern die Ausschöpfungsrate um zwei Drittel der unter Absatz 3(b) angegebenen jährlichen Zuwachsrate erhöht wurde, wird dies im Nachverfolgungs-Register notiert und die Angelegenheit wird mit dem Vermerk «closed» versehen.
 
 5. Die Verfügbarkeit dieses Mechanismus sowie die Inanspruchnahme durch ein Mitglied tangieren nicht die gemäss den erwähnten Übereinkommen geltenden Rechte und Pflichten der Mitglieder in Bezug auf allfällige mittels dieses Mechanismus geregelte Angelegenheiten; im Falle eines Konfliktes gehen die Bestimmungen der erwähnten Übereinkommen vor.
 
@@ -1469,9 +1471,9 @@ gestützt auf Artikel IX Absatz 1 des Abkommens von Marrakesch<br>zur Errichtung
 
 beschliesst Folgendes:
 
-1. Die Mitglieder vereinbaren, einen Übergangsmechanismus wie unten beschrieben einzuführen und im Hinblick auf eine dauerhafte Lösung[^50] in Bezug auf die öffentliche Lagerhaltung zu Zwecken der Ernährungssicherheit eine Vereinbarung auszuhandeln, die von der 11. Ministerkonferenz zu verabschieden ist.
+1. Die Mitglieder vereinbaren, einen Übergangsmechanismus wie unten beschrieben einzuführen und im Hinblick auf eine dauerhafte Lösung[^51] in Bezug auf die öffentliche Lagerhaltung zu Zwecken der Ernährungssicherheit eine Vereinbarung auszuhandeln, die von der 11. Ministerkonferenz zu verabschieden ist.
 
-2. In der Zwischenzeit, bis eine dauerhafte Lösung gefunden ist und vorausgesetzt, die unten aufgeführten Bedingungen sind erfüllt, sehen die Mitglieder davon ab, über den Streitbeilegungsmechanismus der WTO dagegen vorzugehen, wenn ein Entwicklungsland-Mitglied seinen Verpflichtungen gemäss den Artikeln 6.3 und 7.2(b) des Agrarabkommens[^51] im Zusammenhang mit der Stützung, die es für traditionelle Grundnahrungsmittel[^52] im Einklang mit am Datum dieses Beschlusses bereits bestehenden Programmen zur öffentlichen Lagerhaltung zu Zwecken der Ernährungssicherheit gewährt, nicht nachkommt, sofern diese Programme mit den Kriterien von Absatz 3 Fussnote 5 sowie Fussnote 5 und 6 von Anhang 2 des Agrarabkommens vereinbar sind und das Entwicklungsland-Mitglied die Bedingungen dieses Beschlusses erfüllt.[^53]
+2. In der Zwischenzeit, bis eine dauerhafte Lösung gefunden ist und vorausgesetzt, die unten aufgeführten Bedingungen sind erfüllt, sehen die Mitglieder davon ab, über den Streitbeilegungsmechanismus der WTO dagegen vorzugehen, wenn ein Entwicklungsland-Mitglied seinen Verpflichtungen gemäss den Artikeln 6.3 und 7.2(b) des Agrarabkommens[^52] im Zusammenhang mit der Stützung, die es für traditionelle Grundnahrungsmittel[^53] im Einklang mit am Datum dieses Beschlusses bereits bestehenden Programmen zur öffentlichen Lagerhaltung zu Zwecken der Ernährungssicherheit gewährt, nicht nachkommt, sofern diese Programme mit den Kriterien von Absatz 3 Fussnote 5 sowie Fussnote 5 und 6 von Anhang 2 des Agrarabkommens vereinbar sind und das Entwicklungsland-Mitglied die Bedingungen dieses Beschlusses erfüllt.[^54]
 
 # Notifikation und Transparenz
 
@@ -1530,7 +1532,7 @@ beschliesst Folgendes:
 - 5. Statistische Informationen (gemäss der statistischen Anlage unten).
 - 6. Weitere Informationen, die als relevant betrachtet werden, einschliesslich Angabe von Websites.
 
-**Statistische Anlage (*****pro Nahrungsmittel*****)<br>(Angaben zu den letzten drei Jahren)**
+**Statistische Anlage (*****pro Nahrungsmittel*****)****<br>(Angaben zu den letzten drei Jahren)**
 
 |  | Einheit | [Jahr 1] | [Jahr 2] | [Jahr 3] |
 |---|---|---|---|---|
@@ -1555,11 +1557,11 @@ beschliesst Folgendes:
 | o. Total Ausfuhren (Wert) |  |  |  |  |
 | p. Total Ausfuhren (Menge) |  |  |  |  |
 
-# Ministerbeschluss vom 19. Dezember 2015: <br>Ausfuhrwettbewerb[^54]
+# Ministerbeschluss vom 19. Dezember 2015: <br>Ausfuhrwettbewerb[^55]
 
 Angenommen am 19. Dezember 2015
 
-Von der Bundesversammlung genehmigt am 15. Dezember 2017[^55]
+Von der Bundesversammlung genehmigt am 15. Dezember 2017[^56]
 
 In Kraft getreten für die Schweiz rückwirkend ab dem 19. Dezember 2015
 
@@ -1571,11 +1573,11 @@ beschliesst Folgendes:
 
 ## Allgemein
 
-1. Die Mitglieder bekräftigen ihre Verpflichtung gemäss der Bali-Ministererklärung von 2013 über den Ausfuhrwettbewerb[^56], alle Arten von Ausfuhrsubventionen und alle Ausfuhrmassnahmen mit gleicher Wirkung mit äusserster Zurückhaltung einzusetzen.
+1. Die Mitglieder bekräftigen ihre Verpflichtung gemäss der Bali-Ministererklärung von 2013 über den Ausfuhrwettbewerb[^57], alle Arten von Ausfuhrsubventionen und alle Ausfuhrmassnahmen mit gleicher Wirkung mit äusserster Zurückhaltung einzusetzen.
 
-2. Keine Bestimmung in diesem Beschluss ist so auszulegen, dass irgendein Mitglied das Recht hätte, direkt oder indirekt Ausfuhrsubventionen zu gewähren, die über die Verpflichtungen in den Länderlisten[^57] hinausgehen, oder die Verpflichtungen von Artikel 8 des Übereinkommens über die Landwirtschaft anderweitig zu umgehen. Ausserdem ist keine Bestimmung so auszulegen, dass sich daraus Änderungen der Verpflichtungen und Rechte nach Artikel 10.1 des Übereinkommens über die Landwirtschaft ergeben oder bestehende Verpflichtungen aus anderen Bestimmungen des Übereinkommens über die Landwirtschaft oder anderer WTO-Abkommen abgeschwächt werden.
+2. Keine Bestimmung in diesem Beschluss ist so auszulegen, dass irgendein Mitglied das Recht hätte, direkt oder indirekt Ausfuhrsubventionen zu gewähren, die über die Verpflichtungen in den Länderlisten[^58] hinausgehen, oder die Verpflichtungen von Artikel 8 des Übereinkommens über die Landwirtschaft anderweitig zu umgehen. Ausserdem ist keine Bestimmung so auszulegen, dass sich daraus Änderungen der Verpflichtungen und Rechte nach Artikel 10.1 des Übereinkommens über die Landwirtschaft ergeben oder bestehende Verpflichtungen aus anderen Bestimmungen des Übereinkommens über die Landwirtschaft oder anderer WTO-Abkommen abgeschwächt werden.
 
-3. Des Weiteren ist keine Bestimmung in diesem Beschluss so auszulegen, dass die bestehenden Verpflichtungen des Ministerratsbeschlusses von Marrakesch vom April 1994 über Massnahmen bezüglich möglicher negativer Auswirkungen des Reformprogramms auf die am wenigsten entwickelten Länder und die Nettoimporteure von Nahrungsmitteln unter den Entwicklungsländern und des Ministerratsbeschlusses vom 14. November 2001[^58] über Fragen und Anliegen im Zusammenhang mit der Umsetzung in irgendeiner Weise abgeschwächt werden, unter anderem betreffend die Verpflichtungsniveaus für Nahrungsmittelhilfe, die Gewährung von Nahrungsmittelhilfe durch Geber, die technische und finanzielle Hilfe im Rahmen von Hilfsprogrammen zur Verbesserung der landwirtschaftlichen Produktivität und Infrastruktur sowie die Finanzierung normaler Niveaus von kommerziellen Einfuhren von Grundnahrungsmitteln. Zudem ist nichts in diesem Beschluss so zu verstehen, dass sich etwas an der regelmässigen Überprüfung dieser Beschlüsse durch die Ministerkonferenz und am Monitoring durch den Ausschuss für Landwirtschaft ändern würde.
+3. Des Weiteren ist keine Bestimmung in diesem Beschluss so auszulegen, dass die bestehenden Verpflichtungen des Ministerratsbeschlusses von Marrakesch vom April 1994 über Massnahmen bezüglich möglicher negativer Auswirkungen des Reformprogramms auf die am wenigsten entwickelten Länder und die Nettoimporteure von Nahrungsmitteln unter den Entwicklungsländern und des Ministerratsbeschlusses vom 14. November 2001[^59] über Fragen und Anliegen im Zusammenhang mit der Umsetzung in irgendeiner Weise abgeschwächt werden, unter anderem betreffend die Verpflichtungsniveaus für Nahrungsmittelhilfe, die Gewährung von Nahrungsmittelhilfe durch Geber, die technische und finanzielle Hilfe im Rahmen von Hilfsprogrammen zur Verbesserung der landwirtschaftlichen Produktivität und Infrastruktur sowie die Finanzierung normaler Niveaus von kommerziellen Einfuhren von Grundnahrungsmitteln. Zudem ist nichts in diesem Beschluss so zu verstehen, dass sich etwas an der regelmässigen Überprüfung dieser Beschlüsse durch die Ministerkonferenz und am Monitoring durch den Ausschuss für Landwirtschaft ändern würde.
 
 4. Der Ausschuss für Landwirtschaft überprüft die Umsetzung dieses Beschlusses durch die Mitglieder im Einklang mit den bestehenden Notifikationsverpflichtungen gemäss dem Übereinkommen über die Landwirtschaft und den ergänzenden Be-stimmungen im Anhang zu diesem Beschluss.
 
@@ -1583,9 +1585,9 @@ beschliesst Folgendes:
 
 ## Ausfuhrsubventionen
 
-6. Entwickelte Mitglieder beseitigen zum Zeitpunkt der Annahme dieses Beschlusses unverzüglich ihre noch verbleibenden in ihren Listen gebundenen Verpflichtungslimiten zur Gewährung von Ausfuhrsubventionen.[^59] [^60]
+6. Entwickelte Mitglieder beseitigen zum Zeitpunkt der Annahme dieses Beschlusses unverzüglich ihre noch verbleibenden in ihren Listen gebundenen Verpflichtungslimiten zur Gewährung von Ausfuhrsubventionen.[^60] [^61]
 
-7. Entwicklungsland-Mitglieder beseitigen ihre Verpflichtungslimiten zur Gewährung von Ausfuhrsubventionen bis Ende 2018.[^61]
+7. Entwicklungsland-Mitglieder beseitigen ihre Verpflichtungslimiten zur Gewährung von Ausfuhrsubventionen bis Ende 2018.[^62]
 
 8. Für Entwicklungsland-Mitglieder gelten weiterhin und bis Ende 2023 die Be-stimmungen von Artikel 9.4 des Übereinkommens über die Landwirtschaft, d.h. noch fünf Jahre nach der Frist für die Beseitigung aller Arten von Ausfuhrsubventionen. Für die im Dokument G/AG/5/Rev.10 aufgeführten am wenigsten entwickelten Länder und die Nettoimporteure von Nahrungsmitteln unter den Entwicklungsländern gelten weiterhin und bis Ende 2030 die Bestimmungen von Artikel 9.4 des Übereinkommens über die Landwirtschaft.
 
@@ -1603,7 +1605,7 @@ beschliesst Folgendes:
 
 ## Begriffsbestimmung
 
-13. Zusätzlich zur Einhaltung aller anderen aus dem Übereinkommen über die Landwirtschaft und jeglichen anderen einschlägigen Abkommen[^62] entstehenden Verpflichtungen bezüglich Ausfuhrsubventionen verpflichten sich die Mitglieder, keine Ausfuhrkredite[^63], Ausfuhrkreditgarantien oder Versicherungsprogramme für Ausfuhren der in Anhang 1 des Übereinkommens über die Landwirtschaft genannten Produkte (im Folgenden «landwirtschaftliche Erzeugnisse») zu gewähren, es sei denn, diese stehen im Einklang mit diesem Beschluss. Diese Ausfuhrkredite, Ausfuhrkreditgarantien und Versicherungsprogramme (im Folgenden «Ausfuhrfinanzierungshilfen») umfassen:
+13. Zusätzlich zur Einhaltung aller anderen aus dem Übereinkommen über die Landwirtschaft und jeglichen anderen einschlägigen Abkommen[^63] entstehenden Verpflichtungen bezüglich Ausfuhrsubventionen verpflichten sich die Mitglieder, keine Ausfuhrkredite[^64], Ausfuhrkreditgarantien oder Versicherungsprogramme für Ausfuhren der in Anhang 1 des Übereinkommens über die Landwirtschaft genannten Produkte (im Folgenden «landwirtschaftliche Erzeugnisse») zu gewähren, es sei denn, diese stehen im Einklang mit diesem Beschluss. Diese Ausfuhrkredite, Ausfuhrkreditgarantien und Versicherungsprogramme (im Folgenden «Ausfuhrfinanzierungshilfen») umfassen:
 
 - a) direkte Finanzierungshilfen, einschliesslich Direktkredite/-finanzierungen, Refinanzierungen und Zinszuschüsse;
 - b) Risikoabsicherung, einschliesslich Versicherungen oder Rückversicherungen für Ausfuhrkredite und Ausfuhrkreditgarantien;
@@ -1616,14 +1618,14 @@ beschliesst Folgendes:
 
 15. Ausfuhrfinanzierungshilfen werden unter Einhaltung folgender Modalitäten und Bedingungen gewährt:
 
-- a) *Maximale Rückzahlungsfrist:* Die maximale Rückzahlungsfrist für Ausfuhrfinanzierungshilfen gemäss diesem Beschluss, d.h. die Zeitspanne vom Beginn der Kreditlaufzeit[^64] bis zum vertraglich vereinbarten Datum der Schlusszahlung, darf 18 Monate nicht überschreiten. Für entwickelte Mitglieder gilt dies ab dem letzten Tag des Jahres 2017. Bestehende Verträge, die vor der Annahme dieses Beschlusses abgeschlossen wurden, noch immer gelten und eine längere Rückzahlungsfrist als im obigen Satz vorsehen, laufen bis zu ihrem vertraglichen Ende so weiter, sofern sie dem Ausschuss für Landwirtschaft gemeldet und nicht geändert werden.
+- a) *Maximale Rückzahlungsfrist:* Die maximale Rückzahlungsfrist für Ausfuhrfinanzierungshilfen gemäss diesem Beschluss, d.h. die Zeitspanne vom Beginn der Kreditlaufzeit[^65] bis zum vertraglich vereinbarten Datum der Schlusszahlung, darf 18 Monate nicht überschreiten. Für entwickelte Mitglieder gilt dies ab dem letzten Tag des Jahres 2017. Bestehende Verträge, die vor der Annahme dieses Beschlusses abgeschlossen wurden, noch immer gelten und eine längere Rückzahlungsfrist als im obigen Satz vorsehen, laufen bis zu ihrem vertraglichen Ende so weiter, sofern sie dem Ausschuss für Landwirtschaft gemeldet und nicht geändert werden.
 - b) *Selbstfinanzierung:* Garantie-, Versicherungs- und Rückversicherungsprogramme für Ausfuhrkredite sowie andere Programme zur Risikoabsicherung wie sie in den Unterabsätzen 13 b), c) und d) oben erwähnt sind, müssen selbstfinanziert sein und die langfristigen Betriebskosten und Verluste eines Programmes im Sinne von Punkt j) der Liste von Beispielen in Anhang I des Übereinkommens über Subventionen und Ausgleichsmassnahmen decken. Für die im vorherigen Satz genannten Tätigkeiten sind risikobasierte Prämien zu verlangen.
 
 ## Besondere und differenzierte Behandlung
 
 16. Für Entwicklungsland-Mitglieder, die Ausfuhrfinanzierungshilfen gewähren, gelten folgende Bestimmungen:
 
-*Maximale Rückzahlungsfristen:* Den betroffenen Entwicklungsland-Mitgliedern wird nach dem ersten Tag der Umsetzungsfrist[^65] eine Übergangszeit von vier Jahren gewährt, an deren Ende sie die maximale Rückzahlungsfrist von 18 Monaten vollständig umsetzen müssen. Dies geschieht wie folgt:
+*Maximale Rückzahlungsfristen:* Den betroffenen Entwicklungsland-Mitgliedern wird nach dem ersten Tag der Umsetzungsfrist[^66] eine Übergangszeit von vier Jahren gewährt, an deren Ende sie die maximale Rückzahlungsfrist von 18 Monaten vollständig umsetzen müssen. Dies geschieht wie folgt:
 
 - a) Mit dem ersten Tag der Umsetzung gilt als maximale Rückzahlungsfrist für jede neu gewährte Hilfe eine Dauer von 36 Monaten.
 - b) Zwei Jahre nach Umsetzungsbeginn gilt als maximale Rückzahlungsfrist für jede neu gewährte Hilfe eine Dauer von 27 Monaten.
@@ -1631,13 +1633,13 @@ beschliesst Folgendes:
 
 Es versteht sich, dass nach diesen Daten für bereits bestehende Vereinbarungen, die gemäss den oben genannten Absätzen a)–c) getroffen wurden, die ursprünglichen Rückzahlungsfristen gelten.
 
-17. Ungeachtet der Bestimmungen der Absätze 15 a) und 16 oben wird den am wenigsten entwickelten Ländern und den im Dokument G/AG/5/Rev.10 aufgeführten Nettoimporteuren von Nahrungsmitteln unter den Entwicklungsländern eine differenzierte und günstigere Behandlung gewährt, die unter anderem vorsieht, ihnen für den Kauf von Grundnahrungsmitteln Rückzahlungsfristen von 36 bis 54 Monaten einzuräumen.[^66] Sollte sich eines dieser Mitgliedsländer mit ausserordentlichen Umständen konfrontiert sehen, die es weiterhin daran hindern, innerhalb dieser Fristen normale Mengen von kommerziell eingeführten Grundnahrungsmitteln zu finanzieren und/oder Zugang zu Darlehen von multilateralen und/oder regionalen Finanzinstitutionen zu erhalten, so wird die entsprechende Frist verlängert. In diesen Fällen gelten die üblichen Bestimmungen bezüglich Monitoring und Kontrolle gemäss diesem Beschluss.[^67]
+17. Ungeachtet der Bestimmungen der Absätze 15 a) und 16 oben wird den am wenigsten entwickelten Ländern und den im Dokument G/AG/5/Rev.10 aufgeführten Nettoimporteuren von Nahrungsmitteln unter den Entwicklungsländern eine differenzierte und günstigere Behandlung gewährt, die unter anderem vorsieht, ihnen für den Kauf von Grundnahrungsmitteln Rückzahlungsfristen von 36 bis 54 Monaten einzuräumen.[^67] Sollte sich eines dieser Mitgliedsländer mit ausserordentlichen Umständen konfrontiert sehen, die es weiterhin daran hindern, innerhalb dieser Fristen normale Mengen von kommerziell eingeführten Grundnahrungsmitteln zu finanzieren und/oder Zugang zu Darlehen von multilateralen und/oder regionalen Finanzinstitutionen zu erhalten, so wird die entsprechende Frist verlängert. In diesen Fällen gelten die üblichen Bestimmungen bezüglich Monitoring und Kontrolle gemäss diesem Beschluss.[^68]
 
 ## Landwirtschaftliche Erzeugnisse ausführende staatliche Handelsunternehmen
 
 18. Die Mitglieder stellen sicher, dass landwirtschaftliche Erzeugnisse ausführende staatliche Handelsunternehmen im Einklang mit den Bestimmungen der Absätze 20 und 21 und in Übereinstimmung mit Artikel XVII, der Vereinbarung zur Auslegung des Artikels XVII und anderer einschlägiger Bestimmungen des GATT 1994, dem Übereinkommen über die Landwirtschaft und anderen WTO-Abkommen betrieben werden.
 
-19. Für die in diesem Beschluss im Folgenden genannten Disziplinen gilt als landwirtschaftliche Erzeugnisse ausführendes staatliches Handelsunternehmen jedes Unternehmen, das der in der Vereinbarung zur Auslegung des Artikels XVII des GATT 1994 enthaltenen Arbeitsdefinition entspricht und Waren exportiert, die in Anhang 1 des Übereinkommens über die Landwirtschaft aufgeführt sind.[^68]
+19. Für die in diesem Beschluss im Folgenden genannten Disziplinen gilt als landwirtschaftliche Erzeugnisse ausführendes staatliches Handelsunternehmen jedes Unternehmen, das der in der Vereinbarung zur Auslegung des Artikels XVII des GATT 1994 enthaltenen Arbeitsdefinition entspricht und Waren exportiert, die in Anhang 1 des Übereinkommens über die Landwirtschaft aufgeführt sind.[^69]
 
 20. Die Mitglieder stellen sicher, dass landwirtschaftliche Erzeugnisse ausführende staatliche Handelsunternehmen ihre Tätigkeit nicht so ausüben, dass andere in diesem Beschluss enthaltene Disziplinen umgangen werden.
 
@@ -1656,17 +1658,17 @@ Es versteht sich, dass nach diesen Daten für bereits bestehende Vereinbarungen,
 - und dass
 - e) als Nahrungsmittelhilfe bereitgestellte landwirtschaftliche Erzeugnisse in keiner Form wieder ausgeführt werden, ausser die landwirtschaftlichen Erzeugnisse wurden nicht zur Einfuhr in das Empfängerland zugelassen, als unangemessen beurteilt oder sie werden nicht mehr gebraucht für den Zweck, für den das Empfängerland sie erhalten hat, oder die Wiederausfuhr ist aus logistischen Gründen notwendig, um die Nahrungsmittelbereitstellung für ein anderes Land in einer Notsituation zu beschleunigen. Jegliche Wiederausfuhr gemäss diesem Unterabsatz muss so erfolgen, dass sie in den Ländern, in die die Nahrungsmittel wieder ausgeführt werden, keine unangemessene Auswirkung auf bestehende, funktionierende Handelsmärkte für landwirtschaftliche Erzeugnisse hat.
 
-24. Bei der Gewährung von Nahrungsmittelhilfe sind die lokalen Marktbedingungen für dieselben oder gleichwertige Produkte zu berücksichtigen. Die Mitglieder unterlassen jegliche internationale Nahrungsmittelhilfe in Form von Naturalien in Situationen, in denen klar absehbar ist, dass diese eine nachteilige Wirkung auf gleiche oder gleichwertige lokale[^69] oder regionale Produkte hätte. Ausserdem stellen die Mitglieder sicher, dass die internationale Nahrungsmittelhilfe keine unangemessene Auswirkung auf bestehende, funktionierende Handelsmärkte für landwirtschaftliche Erzeugnisse hat.
+24. Bei der Gewährung von Nahrungsmittelhilfe sind die lokalen Marktbedingungen für dieselben oder gleichwertige Produkte zu berücksichtigen. Die Mitglieder unterlassen jegliche internationale Nahrungsmittelhilfe in Form von Naturalien in Situationen, in denen klar absehbar ist, dass diese eine nachteilige Wirkung auf gleiche oder gleichwertige lokale[^70] oder regionale Produkte hätte. Ausserdem stellen die Mitglieder sicher, dass die internationale Nahrungsmittelhilfe keine unangemessene Auswirkung auf bestehende, funktionierende Handelsmärkte für landwirtschaftliche Erzeugnisse hat.
 
-25. Mitglieder, die ausschliesslich Nahrungsmittelhilfe in Form von Bargeld leisten, sind aufgefordert, dies weiterhin zu tun. Die anderen Mitglieder werden zur Gewährung von Nahrungsmittelhilfe in Form von Bargeld oder Naturalien in Notsituationen und bei anhaltenden Krisen (gemäss der FAO-Definition[^70]) oder auch in nicht dringenden Situationen ermutigt, in denen die Nahrungsmittelhilfe zur Entwicklung/zum Aufbau von Kapazitäten erfolgt und die Empfängerländer oder anerkannte internationale humanitäre Einrichtungen/Ernährungsorganisationen, wie etwa die Vereinten Nationen, Nahrungsmittelhilfe beantragt haben.
+25. Mitglieder, die ausschliesslich Nahrungsmittelhilfe in Form von Bargeld leisten, sind aufgefordert, dies weiterhin zu tun. Die anderen Mitglieder werden zur Gewährung von Nahrungsmittelhilfe in Form von Bargeld oder Naturalien in Notsituationen und bei anhaltenden Krisen (gemäss der FAO-Definition[^71]) oder auch in nicht dringenden Situationen ermutigt, in denen die Nahrungsmittelhilfe zur Entwicklung/zum Aufbau von Kapazitäten erfolgt und die Empfängerländer oder anerkannte internationale humanitäre Einrichtungen/Ernährungsorganisationen, wie etwa die Vereinten Nationen, Nahrungsmittelhilfe beantragt haben.
 
 26. Die Mitglieder werden zudem ermutigt, internationale Nahrungsmittelhilfe soweit möglich vermehrt aus lokalen oder regionalen Quellen zu beziehen, vorausgesetzt, die Verfügbarkeit und die Preise für Grundnahrungsmittel auf diesen Märkten werden dadurch nicht in unangemessener Weise beeinträchtigt.
 
-27. Die Mitglieder dürfen internationale Nahrungsmittelhilfe nur dort monetarisieren, wo dies zu Transport- und Lieferzwecken der Nahrungsmittelhilfe erwiesenermassen notwendig ist oder wenn die Monetarisierung von internationaler Nahrungsmittelhilfe zur Behebung kurz- und/oder langfristiger Nahrungsmittelengpässe oder einer ungenügenden landwirtschaftlichen Produktion dient, die zu chronischem Hunger und Unterernährung in den am wenigsten entwickelten Ländern und den Nettoimporteuren von Nahrungsmitteln unter den Entwicklungsländern führen.[^71]
+27. Die Mitglieder dürfen internationale Nahrungsmittelhilfe nur dort monetarisieren, wo dies zu Transport- und Lieferzwecken der Nahrungsmittelhilfe erwiesenermassen notwendig ist oder wenn die Monetarisierung von internationaler Nahrungsmittelhilfe zur Behebung kurz- und/oder langfristiger Nahrungsmittelengpässe oder einer ungenügenden landwirtschaftlichen Produktion dient, die zu chronischem Hunger und Unterernährung in den am wenigsten entwickelten Ländern und den Nettoimporteuren von Nahrungsmitteln unter den Entwicklungsländern führen.[^72]
 
 28. Vor der Monetarisierung internationaler Nahrungsmittelhilfe ist eine Analyse des lokalen oder regionalen Marktes durchzuführen. Dabei sind auch die Ernährungsbedürfnisse des Empfängerlandes, Marktdaten lokaler Organisationen der Vereinten Nationen und die normale Einfuhr- und Verbrauchsmenge der zu monetarisierenden Ware sowie die im Rahmen des Ernährungshilfe-Übereinkommens erfolgte Berichterstattung zu beachten. Kommerzielle oder nichtgewinnorientierte Stellen, die als unabhängige Drittpartei agieren, werden zur Monetarisierung von in Naturalien erfolgter internationaler Nahrungsmittelhilfe eingesetzt, sodass für den Verkauf dieser in Naturalien erfolgten internationalen Nahrungsmittelhilfe ein offener Wettbewerb gewährleistet ist.
 
-29. Beim Beizug dieser als unabhängige Drittpartei agierenden kommerziellen oder nichtgewinnorientierten Stellen zum im vorherigen Absatz genannten Zweck stellen die Mitglieder sicher, dass diese Stellen Störungen der lokalen oder regionalen Märkte auf das Minimum reduzieren oder unterbinden, einschliesslich der Auswirkungen auf die Produktion, wenn die internationale Nahrungsmittelhilfe monetarisiert wird. Die Mitglieder gewährleisten, dass der Verkauf von Waren zum Zweck der Nahrungsmittelhilfe in einem transparenten, offenen Verfahren nach den Regeln des freien Wettbewerbs und über eine öffentliche Ausschreibung erfolgt.[^72]
+29. Beim Beizug dieser als unabhängige Drittpartei agierenden kommerziellen oder nichtgewinnorientierten Stellen zum im vorherigen Absatz genannten Zweck stellen die Mitglieder sicher, dass diese Stellen Störungen der lokalen oder regionalen Märkte auf das Minimum reduzieren oder unterbinden, einschliesslich der Auswirkungen auf die Produktion, wenn die internationale Nahrungsmittelhilfe monetarisiert wird. Die Mitglieder gewährleisten, dass der Verkauf von Waren zum Zweck der Nahrungsmittelhilfe in einem transparenten, offenen Verfahren nach den Regeln des freien Wettbewerbs und über eine öffentliche Ausschreibung erfolgt.[^73]
 
 30. Die Mitglieder verpflichten sich, sich für die Gewährung aller Formen von internationaler Nahrungsmittelhilfe so flexibel wie möglich zu zeigen, damit die notwendigen Niveaus aufrechterhalten werden. Gleichzeitig sind sie bemüht, vermehrt eine ungebundene internationale Nahrungsmittelhilfe in Form von Bargeld im Einklang mit dem Ernährungshilfe-Übereinkommen zu leisten.
 
@@ -1674,11 +1676,11 @@ Es versteht sich, dass nach diesen Daten für bereits bestehende Vereinbarungen,
 
 32. Die Mitglieder kommen überein, die Bestimmungen zur internationalen Nahrungsmittelhilfe in den vorherigen Absätzen im Rahmen des regelmässigen Monitorings des Ausschusses für Landwirtschaft zur Umsetzung des Ministerratsbeschlusses von Marrakesch vom April 1994 über Massnahmen bezüglich möglicher negativer Auswirkungen des Reformprogramms auf die am wenigsten entwickelten Länder und die Nettoimporteure von Nahrungsmitteln unter den Entwicklungsländern zu überprüfen.
 
-## Anhang[^73]
+## Anhang[^74]
 
 ### Ausfuhrsubventionen
 
-Im Einklang mit der Bali-Ministererklärung über den Ausfuhrwettbewerb[^74] und zusätzlich zu den jährlichen Notifikationsverpflichtungen gemäss den einschlägigen Bestimmungen des Übereinkommens über die Landwirtschaft und den damit zusammenhängenden Beschlüssen stellen die Mitlieder im Rahmen eines jährlichen Überprüfungsverfahrens weiterhin Informationen über die Ausfuhrsubventionen zur Verfügung und zwar nach folgender Struktur:
+Im Einklang mit der Bali-Ministererklärung über den Ausfuhrwettbewerb[^75] und zusätzlich zu den jährlichen Notifikationsverpflichtungen gemäss den einschlägigen Bestimmungen des Übereinkommens über die Landwirtschaft und den damit zusammenhängenden Beschlüssen stellen die Mitlieder im Rahmen eines jährlichen Überprüfungsverfahrens weiterhin Informationen über die Ausfuhrsubventionen zur Verfügung und zwar nach folgender Struktur:
 
 - 1. Informationen über operative Änderungen bei den Massnahmen.
 
@@ -1746,7 +1748,7 @@ in dem Wunsch, die Anwendung von gesundheitspolizeilichen und pflanzenschutzrech
 
 in Anerkennung dessen, dass für Entwicklungsland-Mitglieder bei der Einhaltung der gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen der Einfuhrmitglieder und folglich beim Marktzugang sowie bei der Abfassung und Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen in ihrem Hoheitsgebiet besondere Schwierigkeiten auftreten können, und in dem Wunsch, sie bei ihren Bemühungen auf diesem Gebiet zu unterstützen;
 
-in dem Wunsch, dementsprechend Durchführungsbestimmungen zu den Artikeln des GATT 1994 auszuarbeiten, die die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen betreffen, insbesondere zu Artikel XX Buchstabe b)[^75],
+in dem Wunsch, dementsprechend Durchführungsbestimmungen zu den Artikeln des GATT 1994 auszuarbeiten, die die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen betreffen, insbesondere zu Artikel XX Buchstabe b)[^76],
 
 kommen wie folgt überein:
 
@@ -1758,7 +1760,7 @@ kommen wie folgt überein:
 
 <sup>3.</sup> Die Anhänge sind Bestandteil dieses Übereinkommens.
 
-<sup>4.</sup> Dieses Übereinkommen lässt die Rechte der Mitglieder nach dem Übereinkommen über technische Handelshemmnisse[^76] in bezug auf nicht in den Geltungsbereich dieses Übereinkommens fallende Massnahmen unberührt.
+<sup>4.</sup> Dieses Übereinkommen lässt die Rechte der Mitglieder nach dem Übereinkommen über technische Handelshemmnisse[^77] in bezug auf nicht in den Geltungsbereich dieses Übereinkommens fallende Massnahmen unberührt.
 
 ###### Art. 2 Grundlegende Rechte und Pflichten
 
@@ -1776,7 +1778,7 @@ kommen wie folgt überein:
 
 <sup>2.</sup> Gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen, die internationalen Normen, Richtlinien oder Empfehlungen entsprechen, gelten als notwendig zum Schutz des Lebens oder der Gesundheit von Menschen, Tieren oder Pflanzen und als im Einklang mit den einschlägigen Bestimmungen dieses Übereinkommens und des GATT 1994.
 
-<sup>3.</sup> Die Mitglieder können gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen einführen oder beibehalten, die ein höheres gesundheitspolizeiliches oder pflanzenschutzrechtliches Schutzniveau bewirken als das, welches durch Massnahmen auf der Grundlage der einschlägigen internationalen Normen, Richtlinien oder Empfehlungen erreicht würde, wenn eine wissenschaftliche Begründung vorliegt oder sich dieses höhere Niveau als Folge des von einem Mitglied gemäss den einschlägigen Bestimmungen von Artikel 5 Absätze 1–8 als angemessen festgelegten gesundheitspolizeilichen oder pflanzenschutzrechtlichen Schutzes ergibt.[^77] Unbeschadet der vorstehenden Bestimmung dürfen Massnahmen, die ein gesundheitspolizeiliches oder pflanzenschutzrechtliches Schutzniveau erreichen, das sich von dem unterscheidet, das durch auf internationalen Normen, Richtlinien oder Empfehlungen beruhenden Massnahmen erreicht würde, nicht im Widerspruch zu den übrigen Bestimmungen dieses Übereinkommens stehen.
+<sup>3.</sup> Die Mitglieder können gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen einführen oder beibehalten, die ein höheres gesundheitspolizeiliches oder pflanzenschutzrechtliches Schutzniveau bewirken als das, welches durch Massnahmen auf der Grundlage der einschlägigen internationalen Normen, Richtlinien oder Empfehlungen erreicht würde, wenn eine wissenschaftliche Begründung vorliegt oder sich dieses höhere Niveau als Folge des von einem Mitglied gemäss den einschlägigen Bestimmungen von Artikel 5 Absätze 1–8 als angemessen festgelegten gesundheitspolizeilichen oder pflanzenschutzrechtlichen Schutzes ergibt.[^78] Unbeschadet der vorstehenden Bestimmung dürfen Massnahmen, die ein gesundheitspolizeiliches oder pflanzenschutzrechtliches Schutzniveau erreichen, das sich von dem unterscheidet, das durch auf internationalen Normen, Richtlinien oder Empfehlungen beruhenden Massnahmen erreicht würde, nicht im Widerspruch zu den übrigen Bestimmungen dieses Übereinkommens stehen.
 
 <sup>4.</sup> Die Mitglieder beteiligen sich im Rahmen ihrer Möglichkeiten voll und ganz an den Arbeiten der zuständigen internationalen Organisationen und ihrer Unterorganisationen, insbesondere der Kommission des Codex Alimentarius, des Internationalen Tierseuchenamts und der im Rahmen der Internationalen Pflanzenschutzkonvention tätigen internationalen und regionalen Organisationen, um in deren Rahmen die Entwicklung und regelmässige Überprüfung von Normen, Richtlinien oder Empfehlungen in bezug auf alle Aspekte gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen zu fördern.
 
@@ -1800,7 +1802,7 @@ kommen wie folgt überein:
 
 <sup>5.</sup> Mit dem Ziel einer konsequenten Anwendung des Konzepts eines angemessenen Niveaus des gesundheitspolizeilichen und pflanzenschutzrechtlichen Schutzes vor Risiken für das Leben oder die Gesundheit von Menschen, Tieren oder Pflanzen vermeidet jedes Mitglied willkürliche oder ungerechtfertigte Unterschiede des Schutzniveaus, das es unter unterschiedlichen Umständen als angemessen erachtet, wenn solche Unterschiede zu Diskriminierung oder versteckten Beschränkungen des internationalen Handels führen. Die Mitglieder arbeiten gemäss Artikel 12 Absätze 1, 2 und 3 im Ausschuss zusammen, um Richtlinien zur Förderung der praktischen Umsetzung dieser Bestimmung zu entwickeln. Bei der Entwicklung von Richtlinien berücksichtigt der Ausschuss alle einschlägigen Faktoren einschliesslich der aussergewöhnlichen Natur von Gesundheitsrisiken für den Menschen, denen sich Personen freiwillig aussetzen.
 
-<sup>6.</sup> Unbeschadet des Artikels 3 Absatz 2 stellen die Mitglieder bei der Einführung oder Beibehaltung von gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen zur Erreichung des angemessenen gesundheitspolizeilichen oder pflanzenschutzrechtlichen Schutzniveaus sicher, dass solche Massnahmen den Handel nicht mehr als nötig beschränken, um unter Berücksichtigung der technischen und wirtschaftlichen Machbarkeit[^78] das angemessene gesundheitspolizeiliche oder pflanzenschutzrechtliche Schutzniveau zu erreichen.
+<sup>6.</sup> Unbeschadet des Artikels 3 Absatz 2 stellen die Mitglieder bei der Einführung oder Beibehaltung von gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen zur Erreichung des angemessenen gesundheitspolizeilichen oder pflanzenschutzrechtlichen Schutzniveaus sicher, dass solche Massnahmen den Handel nicht mehr als nötig beschränken, um unter Berücksichtigung der technischen und wirtschaftlichen Machbarkeit[^79] das angemessene gesundheitspolizeiliche oder pflanzenschutzrechtliche Schutzniveau zu erreichen.
 
 <sup>7.</sup> In Fällen, in denen das einschlägige wissenschaftliche Beweismaterial nicht ausreicht, kann ein Mitglied gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen vorübergehend auf der Grundlage der verfügbaren einschlägigen Angaben einschliesslich Angaben zuständiger internationaler Organisationen sowie auf der Grundlage der von anderen Mitgliedern angewendeten gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen einführen. In solchen Fällen bemühen sich die Mitglieder, die notwendigen zusätzlichen Informationen für eine objektivere Risikobewertung einzuholen, und nehmen innerhalb einer angemessenen Frist eine entsprechende Überprüfung der gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahme vor.
 
@@ -1870,7 +1872,7 @@ Die Mitglieder sind nach diesem Übereinkommen voll verantwortlich für die Erf�
 
 Die am wenigsten entwickelten Mitgliedsländer können die Anwendung der Bestimmungen dieses Übereinkommens in bezug auf gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen, die sich auf die Einfuhr oder auf Einfuhrwaren auswirken, um fünf Jahre nach dem Inkrafttreten des WTO-Abkommens aufschieben. Andere Entwicklungsland-Mitglieder können die Durchführung dieses Übereinkommens mit Ausnahme von Artikel 5 Absatz 8 und von Artikel 7 in bezug auf bestehende gesundheitspolizeiliche oder pflanzenschutzrechtliche Massnahmen, die sich auf die Einfuhr oder auf Einfuhrwaren auswirken, um zwei Jahre nach dem Inkrafttreten des WTO-Abkommens aufschieben, wenn die Durchführung des Übereinkommens durch Mangel an technischem Sachverstand, technischer Infrastruktur oder Ressourcen verhindert wird.
 
-# Anhang A Definitionen[^79]
+# Anhang A Definitionen[^80]
 
 Für die Zwecke dieses Übereinkommens gelten die folgenden Definitionen:
 
@@ -1908,7 +1910,7 @@ Zu den gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen gehör
 
 ## Veröffentlichung
 
-1. Die Mitglieder stellen sicher, dass alle gesundheitspolizeilichen und pflanzenschutzrechtlichen Vorschriften[^80], die erlassen worden sind, unverzüglich so veröffentlicht werden, dass interessierte Mitglieder davon Kenntnis nehmen können.
+1. Die Mitglieder stellen sicher, dass alle gesundheitspolizeilichen und pflanzenschutzrechtlichen Vorschriften[^81], die erlassen worden sind, unverzüglich so veröffentlicht werden, dass interessierte Mitglieder davon Kenntnis nehmen können.
 
 2. Ausser in dringenden Fällen räumen die Mitglieder zwischen der Veröffentlichung und dem Inkrafttreten einer gesundheitspolizeilichen oder pflanzenschutzrechtlichen Vorschrift eine ausreichende Frist ein, damit die Produzenten in den Ausfuhrmitgliedern und vor allem in den Entwicklungsland-Mitgliedern Zeit haben, ihre Erzeugnisse oder Produktionsmethoden den Anforderungen des Einfuhrmitglieds anzupassen.
 
@@ -1921,7 +1923,7 @@ Zu den gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen gehör
 - c) Risikobewertungsverfahren, in Betracht gezogene Faktoren sowie die Festlegung des angemessenen gesundheitspolizeilichen oder pflanzenschutzrechtlichen Schutzniveaus;
 - d) die Mitgliedschaft oder Teilnahme des Mitglieds oder der zuständigen Stellen in seinem Gebiet in internationalen und regionalen Organisationen und Systemen im Bereich gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen und bei bilateralen und multilateralen Übereinkünften und Vereinbarungen im Rahmen dieses Übereinkommens sowie den Wortlaut dieser Übereinkünfte und Vereinbarungen.
 
-4. Die Mitglieder stellen sicher, dass Kopien von Dokumenten, die von interessierten Mitgliedern beantragt werden, abgesehen von den Zustellungskosten zum selben Preis (sofern nicht unentgeltlich) zur Verfügung gestellt werden wie den Staatsangehörigen[^81] des betreffenden Mitglieds.
+4. Die Mitglieder stellen sicher, dass Kopien von Dokumenten, die von interessierten Mitgliedern beantragt werden, abgesehen von den Zustellungskosten zum selben Preis (sofern nicht unentgeltlich) zur Verfügung gestellt werden wie den Staatsangehörigen[^82] des betreffenden Mitglieds.
 
 ## Notifikationsverfahren
 
@@ -1953,7 +1955,7 @@ Zu den gesundheitspolizeilichen oder pflanzenschutzrechtlichen Massnahmen gehör
 - a) Einzelheiten oder Kopien von Entwürfen in anderen Sprachen als derjenigen des Mitglieds zur Verfügung zu stellen oder Dokumente in anderen Sprachen als derjenigen des Mitglieds zu veröffentlichen; ausgenommen sind die Bestimmungen von Absatz 8 dieses Anhangs;
 - b) vertrauliche Angaben preiszugeben, welche die Durchsetzung von gesundheitspolizeilichen oder pflanzenschutzrechtlichen Vorschriften behindern oder den berechtigten Geschäftsinteressen einzelner Unternehmen zuwiderlaufen würden.
 
-# Anhang C Kontroll-, Inspektions- und Genehmigungsverfahren[^82]
+# Anhang C Kontroll-, Inspektions- und Genehmigungsverfahren[^83]
 
 1. Die Mitglieder stellen in bezug auf Verfahren zur Kontrolle und Sicherstellung der Einhaltung gesundheitspolizeilicher oder pflanzenschutzrechtlicher Massnahmen sicher, dass:
 
@@ -1999,7 +2001,7 @@ kommen wie folgt überein:
 - b) traditionell gehandelte Textilwaren, die vor 1982 in kommerziell bedeutenden Mengen international gehandelt wurden, wie Taschen, Säcke und Beutel, Teppichunterlagen, Bindfäden, Seile und Taue, Gepäckwaren, Matten, Teppiche und andere Fussbodenbeläge, die traditionell aus Fasern wie Jute, Kokos, Sisal, Abaca, Maguey und Henequen hergestellt werden;
 - c) Waren aus reiner Seide.
 
-Für die vorgenannten Waren gilt Artikel XIX des GATT 1994 in der Auslegung des Übereinkommens über Schutzmassnahmen[^83].
+Für die vorgenannten Waren gilt Artikel XIX des GATT 1994 in der Auslegung des Übereinkommens über Schutzmassnahmen[^84].
 
 ### Waren des Abschnitts XI (Spinnstoffe und Waren daraus) <br>der Nomenklatur des Harmonisierten Systems zur Bezeichnung <br>und Codierung der Waren (HS)
 
@@ -3007,7 +3009,7 @@ In bezug auf die Stellen einer lokalen Regierung oder Verwaltung im Gebiet der M
 - 10.3.2 alle bestehenden oder entworfenen Konformitätsbewertungsverfahren, die in seinem Gebiet von nichtstaatlichen Stellen oder regionalen Stellen, denen diese Stellen als Mitglieder oder Teilnehmer angehören, durchgeführt werden;
 - 10.3.3 die Mitgliedschaft oder Teilnahme einschlägiger nichtstaatlicher Stellen in seinem Gebiet in internationalen und regionalen Normenorganisationen und Konformitätsbewertungssystemen sowie in bilateralen und multilateralen Übereinkünften im Rahmen dieses Übereinkommens; die Auskunftsstelle muss ebenfalls in der Lage sein, angemessene Angaben über die Einzelheiten solcher Systeme und Übereinkünfte zu machen.
 
-10.4 Die Mitglieder treffen die ihnen zur Verfügung stehenden geeigneten Massnahmen, um sicherzustellen, dass Kopien von Dokumenten, die von anderen Mitgliedern oder interessierten Parteien im Gebiet anderer Mitglieder gemäss diesem Übereinkommen beantragt werden, zum selben Preis (sofern nicht unentgeltlich) zur Verfügung gestellt werden wie den Staatsangehörigen[^84] des betreffenden Mitglieds und jedes anderen Mitglieds.
+10.4 Die Mitglieder treffen die ihnen zur Verfügung stehenden geeigneten Massnahmen, um sicherzustellen, dass Kopien von Dokumenten, die von anderen Mitgliedern oder interessierten Parteien im Gebiet anderer Mitglieder gemäss diesem Übereinkommen beantragt werden, zum selben Preis (sofern nicht unentgeltlich) zur Verfügung gestellt werden wie den Staatsangehörigen[^85] des betreffenden Mitglieds und jedes anderen Mitglieds.
 
 10.5 Die Industrieland-Mitglieder stellen auf Ersuchen anderer Mitglieder Übersetzungen der von einer bestimmten Notifikation erfassten Dokumente oder, im Falle umfangreicher Dokumente, von Zusammenfassungen davon in englischer, französischer oder spanischer Sprache zur Verfügung.
 
@@ -3082,7 +3084,7 @@ In bezug auf die Stellen einer lokalen Regierung oder Verwaltung im Gebiet der M
 
 ###### Art. 14 Konsultationen und Streitbeilegung
 
-14.1 Konsultationen und Streitbeilegung im Zusammenhang mit allen die Durchführung dieses Übereinkommens berührenden Angelegenheiten finden unter der Schirmherrschaft des Streitbeilegungsorgans statt und unterliegen mutatis mutandis den Artikeln XXII und XXIII des GATT 1994, ergänzt und ausgelegt durch die Streitbeilegungsvereinbarung[^85].
+14.1 Konsultationen und Streitbeilegung im Zusammenhang mit allen die Durchführung dieses Übereinkommens berührenden Angelegenheiten finden unter der Schirmherrschaft des Streitbeilegungsorgans statt und unterliegen mutatis mutandis den Artikeln XXII und XXIII des GATT 1994, ergänzt und ausgelegt durch die Streitbeilegungsvereinbarung[^86].
 
 14.2 Eine Sondergruppe (Panel) kann auf Ersuchen einer Streitpartei oder von sich aus eine technische Sachverständigengruppe einsetzen, um in Fragen technischer Natur, die eine eingehende Prüfung durch Sachverständige erfordern, Unterstützung zu gewähren.
 
@@ -3240,7 +3242,7 @@ Anhang 1A.7
 
 Die Mitglieder,
 
-in der Erwägung, dass die Minister in der Erklärung von Punta del Este darin übereinstimmten, dass «nach einer Untersuchung des Funktionierens der GATT-Artikel betreffend die Handelsbeschränkungen und handelsverzerrenden Auswirkungen von Investitionsmassnahmen (...) in den Verhandlungen gegebenenfalls weitere Bestimmungen ausgearbeitet [werden], die erforderlich sein können, um derartige nachteilige Auswirkungen auf den Handel zu verhüten»;
+in der Erwägung, dass die Minister in der Erklärung von Punta del Este darin übereinstimmten, dass «nach einer Untersuchung des Funktionierens der GATT-Artikel betreffend die Handelsbeschränkungen und handelsverzerrenden Auswirkungen von Investitionsmassnahmen (…) in den Verhandlungen gegebenenfalls weitere Bestimmungen ausgearbeitet [werden], die erforderlich sein können, um derartige nachteilige Auswirkungen auf den Handel zu verhüten»;
 
 in dem Wunsch, die Ausweitung und allmähliche Liberalisierung des Welthandels zu fördern und Investitionen über die internationalen Grenzen hinweg zu erleichtern, um so das Wirtschaftswachstum aller Handelspartner, insbesondere der Entwicklungsland-Mitglieder, zu steigern und gleichzeitig den freien Wettbewerb zu gewährleisten;
 
@@ -3273,17 +3275,17 @@ Die Mitglieder kommen wie folgt überein:
 
 ###### Art. 1 Grundsätze
 
-Eine Antidumpingmassnahme darf nur unter den in Artikel VI des GATT 1994 vorgesehenen Umständen und aufgrund von Untersuchungen angewendet werden, die gemäss diesem Übereinkommen eingeleitet[^86] und durchgeführt werden. Die folgenden Bestimmungen regeln die Anwendung von Artikel VI des GATT 1994 in den Fällen, in denen Massnahmen aufgrund von Antidumpinggesetzen oder -verordnungen getroffen werden.
+Eine Antidumpingmassnahme darf nur unter den in Artikel VI des GATT 1994 vorgesehenen Umständen und aufgrund von Untersuchungen angewendet werden, die gemäss diesem Übereinkommen eingeleitet[^87] und durchgeführt werden. Die folgenden Bestimmungen regeln die Anwendung von Artikel VI des GATT 1994 in den Fällen, in denen Massnahmen aufgrund von Antidumpinggesetzen oder -verordnungen getroffen werden.
 
 ###### Art. 2 Feststellung des Dumpings
 
 2.1 Im Sinne dieses Übereinkommens gilt eine Ware als gedumpt, das heisst als unter ihrem Normalwert auf den Markt eines anderen Landes gebracht, wenn ihr Preis bei Ausfuhr von einem Land in ein anderes niedriger ist als der vergleichbare Preis der zum Verbrauch im Ausfuhrland bestimmten gleichartigen Ware im normalen Handelsverkehr.
 
-2.2 Wird die gleichartige Ware auf dem Inlandsmarkt des Ausfuhrlandes nicht im normalen Handelsverkehr verkauft oder lassen die Verkäufe auf dem Inlandsmarkt des Ausfuhrlandes wegen der besonderen Marktlage oder der geringen Verkaufsmenge[^87] keinen angemessenen Vergleich zu, so wird die Dumpingspanne entweder durch Vergleich mit einem vergleichbaren Preis der in ein geeignetes Drittland ausgeführten gleichartigen Ware bestimmt, sofern dieser Preis repräsentativ ist, oder durch Vergleich mit den Herstellungskosten im Ursprungsland zuzüglich eines angemessenen Betrags für Verwaltungs‑, Vertriebs- und Gemeinkosten sowie für Gewinne.
+2.2 Wird die gleichartige Ware auf dem Inlandsmarkt des Ausfuhrlandes nicht im normalen Handelsverkehr verkauft oder lassen die Verkäufe auf dem Inlandsmarkt des Ausfuhrlandes wegen der besonderen Marktlage oder der geringen Verkaufsmenge[^88] keinen angemessenen Vergleich zu, so wird die Dumpingspanne entweder durch Vergleich mit einem vergleichbaren Preis der in ein geeignetes Drittland ausgeführten gleichartigen Ware bestimmt, sofern dieser Preis repräsentativ ist, oder durch Vergleich mit den Herstellungskosten im Ursprungsland zuzüglich eines angemessenen Betrags für Verwaltungs‑, Vertriebs- und Gemeinkosten sowie für Gewinne.
 
-2.2.1 Verkäufe der gleichartigen Ware auf dem Inlandsmarkt des Ausfuhrlandes oder Verkäufe in ein Drittland zu Preisen, die unter den (fixen und variablen) Stückkosten zuzüglich der Verwaltungs‑, Vertriebs- und Gemeinkosten liegen, können nur dann aus preislichen Gründen als nicht im normalen Handelsverkehr getätigt angesehen und bei der Bestimmung des Normalwertes unberücksichtigt gelassen werden, wenn die Behörden[^88] feststellen, dass solche Verkäufe während eines längeren Zeitraums[^89] in erheblichen Mengen[^90] und zu Preisen getätigt werden, die während eines angemessenen Zeitraums nicht die Deckung aller Kosten ermöglichen. Wenn die Preise, die zum Zeitpunkt des Verkaufs unter den Stückkosten liegen, die gewogenen durchschnittlichen Stückkosten im Untersuchungszeitraum übersteigen, gelten sie als Preise, die während eines angemessenen Zeitraums die Deckung der Kosten ermöglichen.
+2.2.1 Verkäufe der gleichartigen Ware auf dem Inlandsmarkt des Ausfuhrlandes oder Verkäufe in ein Drittland zu Preisen, die unter den (fixen und variablen) Stückkosten zuzüglich der Verwaltungs‑, Vertriebs- und Gemeinkosten liegen, können nur dann aus preislichen Gründen als nicht im normalen Handelsverkehr getätigt angesehen und bei der Bestimmung des Normalwertes unberücksichtigt gelassen werden, wenn die Behörden[^89] feststellen, dass solche Verkäufe während eines längeren Zeitraums[^90] in erheblichen Mengen[^91] und zu Preisen getätigt werden, die während eines angemessenen Zeitraums nicht die Deckung aller Kosten ermöglichen. Wenn die Preise, die zum Zeitpunkt des Verkaufs unter den Stückkosten liegen, die gewogenen durchschnittlichen Stückkosten im Untersuchungszeitraum übersteigen, gelten sie als Preise, die während eines angemessenen Zeitraums die Deckung der Kosten ermöglichen.
 
-2.2.1.1 Für die Zwecke von Absatz 2 werden die Kosten normalerweise anhand der Aufzeichnungen des untersuchten Exporteurs oder Herstellers berechnet, sofern diese Aufzeichnungen den allgemein anerkannten Buchführungsgrundsätzen des Ausfuhrlandes entsprechen und die mit der Produktion und dem Verkauf der fraglichen Ware zusammenhängenden Kosten angemessen darstellen. Die Behörden berücksichtigen alle verfügbaren Nachweise für die ordnungsgemässe Kostenverteilung – einschliesslich der Nachweise, die der Exporteur oder Hersteller während der Untersuchung vorlegt –, sofern solche Kostenverteilungen traditionell von dem Exporteur oder Hersteller vorgenommen wurden, und dies insbesondere im Hinblick auf die Festsetzung angemessener Tilgungs- und Abschreibungszeiträume sowie angemessener Berichtigungen für Investitionsausgaben und sonstige Entwicklungskosten. Sofern dies nicht bereits bei den Kostenverteilungen gemäss diesem Unterabsatz erfolgt ist, werden angemessene Berichtigungen vorgenommen für die nichtwiederkehrenden Kostenfaktoren, die der künftigen und/oder derzeitigen Produktion zugute kommen, sowie in den Fällen, in denen die Kosten im Untersuchungszeitraum durch die Produktionsaufnahme beeinflusst werden[^91].
+2.2.1.1 Für die Zwecke von Absatz 2 werden die Kosten normalerweise anhand der Aufzeichnungen des untersuchten Exporteurs oder Herstellers berechnet, sofern diese Aufzeichnungen den allgemein anerkannten Buchführungsgrundsätzen des Ausfuhrlandes entsprechen und die mit der Produktion und dem Verkauf der fraglichen Ware zusammenhängenden Kosten angemessen darstellen. Die Behörden berücksichtigen alle verfügbaren Nachweise für die ordnungsgemässe Kostenverteilung – einschliesslich der Nachweise, die der Exporteur oder Hersteller während der Untersuchung vorlegt –, sofern solche Kostenverteilungen traditionell von dem Exporteur oder Hersteller vorgenommen wurden, und dies insbesondere im Hinblick auf die Festsetzung angemessener Tilgungs- und Abschreibungszeiträume sowie angemessener Berichtigungen für Investitionsausgaben und sonstige Entwicklungskosten. Sofern dies nicht bereits bei den Kostenverteilungen gemäss diesem Unterabsatz erfolgt ist, werden angemessene Berichtigungen vorgenommen für die nichtwiederkehrenden Kostenfaktoren, die der künftigen und/oder derzeitigen Produktion zugute kommen, sowie in den Fällen, in denen die Kosten im Untersuchungszeitraum durch die Produktionsaufnahme beeinflusst werden[^92].
 
 2.2.2 Für die Zwecke von Absatz 2 werden die Beträge für Verwaltungs‑, Vertriebs-und Gemeinkosten sowie für Gewinne anhand von Zahlen festgesetzt, die der untersuchte Hersteller oder Exporteur bei der Produktion und dem Verkauf der gleichartigen Ware im normalen Handelsverkehr tatsächlich verzeichnet. Ist dies nicht möglich, so können die Beträge festgesetzt werden:
 
@@ -3293,9 +3295,9 @@ Eine Antidumpingmassnahme darf nur unter den in Artikel VI des GATT 1994 vorgese
 
 2.3 Gibt es keinen Ausfuhrpreis oder sind die zuständigen Behörden der Auffassung, dass der Ausfuhrpreis wegen einer geschäftlichen Verbindung oder einer Ausgleichsvereinbarung zwischen dem Exporteur und dem Importeur oder einem Dritten nicht zuverlässig ist, so kann der Ausfuhrpreis auf der Grundlage des Preises errechnet werden, zu dem die eingeführten Waren erstmals an einen unabhängigen Käufer weiterverkauft werden, oder, wenn die Waren nicht an einen unabhängigen Käufer oder nicht in dem Zustand weiterverkauft werden, in dem sie eingeführt wurden, auf einer von den Behörden festzusetzenden angemessenen Grundlage.
 
-2.4 Zwischen dem Ausfuhrpreis und dem Normalwert wird ein fairer Vergleich durchgeführt. Dieser Vergleich erfolgt auf derselben Handelsstufe, und zwar normalerweise auf der Stufe ab Werk, und unter Zugrundelegung von Verkäufen, die zu möglichst nahe beieinanderliegenden Zeitpunkten getätigt werden. Dabei werden jedesmal gebührende Berichtigungen für Unterschiede vorgenommen, die die Vergleichbarkeit der Preise beeinflussen, einschliesslich Unterschieden in den Verkaufsbedingungen, der Besteuerung, den Handelsstufen, den Mengen und den materiellen Eigenschaften sowie sonstigen Faktoren, die nachweislich die Vergleichbarkeit der Preise beeinflussen[^92]. In den in Absatz 3 genannten Fällen sollten ferner Berichtigungen für die zwischen der Einfuhr und dem Weiterverkauf entstandenen Kosten, einschliesslich Zöllen und Steuern, sowie für erzielte Gewinne vorgenommen werden. Ist in diesen Fällen die Vergleichbarkeit der Preise nicht gegeben, so bestimmen die Behörden den Normalwert auf der gleichen Handelsstufe wie den rechnerisch ermittelten Ausfuhrpreis, oder nehmen gemäss diesem Absatz gebührende Berichtigungen vor. Die Behörden setzen die betroffenen Parteien davon in Kenntnis, welche Informationen für einen fairen Vergleich erforderlich sind, und legen diesen Parteien keine unangemessene Beweislast auf.
+2.4 Zwischen dem Ausfuhrpreis und dem Normalwert wird ein fairer Vergleich durchgeführt. Dieser Vergleich erfolgt auf derselben Handelsstufe, und zwar normalerweise auf der Stufe ab Werk, und unter Zugrundelegung von Verkäufen, die zu möglichst nahe beieinanderliegenden Zeitpunkten getätigt werden. Dabei werden jedesmal gebührende Berichtigungen für Unterschiede vorgenommen, die die Vergleichbarkeit der Preise beeinflussen, einschliesslich Unterschieden in den Verkaufsbedingungen, der Besteuerung, den Handelsstufen, den Mengen und den materiellen Eigenschaften sowie sonstigen Faktoren, die nachweislich die Vergleichbarkeit der Preise beeinflussen[^93]. In den in Absatz 3 genannten Fällen sollten ferner Berichtigungen für die zwischen der Einfuhr und dem Weiterverkauf entstandenen Kosten, einschliesslich Zöllen und Steuern, sowie für erzielte Gewinne vorgenommen werden. Ist in diesen Fällen die Vergleichbarkeit der Preise nicht gegeben, so bestimmen die Behörden den Normalwert auf der gleichen Handelsstufe wie den rechnerisch ermittelten Ausfuhrpreis, oder nehmen gemäss diesem Absatz gebührende Berichtigungen vor. Die Behörden setzen die betroffenen Parteien davon in Kenntnis, welche Informationen für einen fairen Vergleich erforderlich sind, und legen diesen Parteien keine unangemessene Beweislast auf.
 
-2.4.1 Erfordert der Vergleich nach Absatz 4 eine Währungsumrechnung, so soll dafür der Wechselkurs vom Verkaufstag[^93] herangezogen werden; steht ein Devisenverkauf auf Terminmärkten unmittelbar mit dem fraglichen Ausfuhrgeschäft in Zusammenhang, so wird jedoch der beim Terminverkauf angewandte Wechselkurs herangezogen. Wechselkursschwankungen werden nicht berücksichtigt; bei einer Untersuchung räumen die Behörden den Exporteuren eine Mindestfrist von 60 Tagen ein, damit diese ihre Ausfuhrpreise zur Berücksichtigung anhaltender Wechselkursschwankungen im Untersuchungszeitraum anpassen können.
+2.4.1 Erfordert der Vergleich nach Absatz 4 eine Währungsumrechnung, so soll dafür der Wechselkurs vom Verkaufstag[^94] herangezogen werden; steht ein Devisenverkauf auf Terminmärkten unmittelbar mit dem fraglichen Ausfuhrgeschäft in Zusammenhang, so wird jedoch der beim Terminverkauf angewandte Wechselkurs herangezogen. Wechselkursschwankungen werden nicht berücksichtigt; bei einer Untersuchung räumen die Behörden den Exporteuren eine Mindestfrist von 60 Tagen ein, damit diese ihre Ausfuhrpreise zur Berücksichtigung anhaltender Wechselkursschwankungen im Untersuchungszeitraum anpassen können.
 
 2.4.2 Vorbehaltlich der Bestimmungen in Absatz 4 über einen fairen Vergleich werden Dumpingspannen während der Untersuchung normalerweise durch einen Vergleich des gewogenen durchschnittlichen Normalwertes mit dem gewogenen durchschnittlichen Preis aller vergleichbaren Ausfuhrgeschäfte oder durch einen Vergleich des Normalwertes mit den Ausfuhrpreisen je Geschäftsvorgang ermittelt. Ein gewogener durchschnittlicher Normalwert kann mit den Preisen einzelner Ausfuhrgeschäfte verglichen werden, wenn die Behörden feststellen, dass die Ausfuhrpreise je nach Käufer, Region oder Verkaufszeitraum erheblich von einander abweichen, und wenn begründet wird, warum solche Unterschiede bei einem Vergleich der gewogenen Durchschnitte oder bei einem Vergleich je Geschäftsvorgang nicht angemessen berücksichtigt werden können.
 
@@ -3305,7 +3307,7 @@ Eine Antidumpingmassnahme darf nur unter den in Artikel VI des GATT 1994 vorgese
 
 2.7 Dieser Artikel gilt unbeschadet der zweiten ergänzenden Bestimmung zu Artikel VI Absatz 1 in Anlage I des GATT 1994.
 
-###### Art. 3 Feststellung der Schädigung[^94]
+###### Art. 3 Feststellung der Schädigung[^95]
 
 3.1 Die Feststellung, dass eine Schädigung im Sinne von Artikel VI des GATT 1994 vorliegt, stützt sich auf eindeutige Beweise und erfordert eine objektive Prüfung a) des Umfangs der gedumpten Einfuhren und ihrer Auswirkungen auf die Preise gleichartiger Waren auf dem Inlandsmarkt und b) der Folgen dieser Einfuhren für die inländischen Hersteller dieser Waren.
 
@@ -3319,7 +3321,7 @@ Eine Antidumpingmassnahme darf nur unter den in Artikel VI des GATT 1994 vorgese
 
 3.6 Die Auswirkungen der gedumpten Einfuhren werden an der inländischen Produktion der gleichartigen Ware gemessen, sofern die verfügbaren Informationen eine Abgrenzung dieser Produktion anhand von Kriterien wie Produktionsverfahren, Verkäufe und Gewinne der Hersteller erlauben. Lässt sich diese Produktion nicht abgrenzen, so werden die Auswirkungen der gedumpten Einfuhren an der Produktion der kleinsten, die gleichartige Ware miteinschliessenden Gruppe oder Palette von Waren gemessen, für die die erforderlichen Informationen erhältlich sind.
 
-3.7 Die Feststellung, dass eine bedeutende Schädigung droht, muss auf Tatsachen beruhen und darf sich nicht lediglich auf Behauptungen, Vermutungen oder entfernte Möglichkeiten stützen. Das Eintreten von Umständen, unter denen das Dumping eine Schädigung verursachen würde, muss klar vorauszusehen sein und unmittelbar bevorstehen[^95]. Bei der Feststellung, dass eine bedeutende Schädigung droht, sollten die Behörden unter anderem folgende Faktoren berücksichtigen:
+3.7 Die Feststellung, dass eine bedeutende Schädigung droht, muss auf Tatsachen beruhen und darf sich nicht lediglich auf Behauptungen, Vermutungen oder entfernte Möglichkeiten stützen. Das Eintreten von Umständen, unter denen das Dumping eine Schädigung verursachen würde, muss klar vorauszusehen sein und unmittelbar bevorstehen[^96]. Bei der Feststellung, dass eine bedeutende Schädigung droht, sollten die Behörden unter anderem folgende Faktoren berücksichtigen:
 
 - i) eine erhebliche Steigerungsrate bei den gedumpten Einfuhren auf dem Inlandsmarkt als Indiz für einen voraussichtlichen erheblichen Einfuhranstieg;
 - ii) genügend frei verfügbare Kapazitäten beim Exporteur oder eine unmittelbar bevorstehende, erhebliche Ausweitung seiner Kapazitäten als Indiz für einen voraussichtlichen erheblichen Anstieg der gedumpten Ausfuhren auf den Markt des Einfuhrmitglieds, wobei zu berücksichtigen ist, in welchem Masse andere Ausfuhrmärkte zusätzliche Ausfuhren aufnehmen können;
@@ -3334,10 +3336,10 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 4.1 Für die Zwecke dieses Übereinkommens bezeichnet der Begriff «inländischer Wirtschaftszweig» alle inländischen Hersteller der gleichartigen Waren oder diejenigen unter ihnen, deren Produktion insgesamt einen erheblichen Teil der gesamten Inlandsproduktion dieser Waren ausmacht; dabei gilt jedoch folgendes:
 
-- i) Sind Hersteller mit den Exporteuren oder Importeuren geschäftlich verbunden[^96] oder selbst Importeure der angeblich gedumpten Ware, so ist es zulässig, unter dem Begriff «inländischer Wirtschaftszweig» nur die übrigen Hersteller zu verstehen;
+- i) Sind Hersteller mit den Exporteuren oder Importeuren geschäftlich verbunden[^97] oder selbst Importeure der angeblich gedumpten Ware, so ist es zulässig, unter dem Begriff «inländischer Wirtschaftszweig» nur die übrigen Hersteller zu verstehen;
 - ii) unter aussergewöhnlichen Umständen besteht die Möglichkeit, das Gebiet eines Mitglieds in bezug auf die fragliche Produktion in zwei oder mehr Wettbewerbsmärkte aufzuteilen und die Hersteller auf jedem einzelnen Markt als eigenen Wirtschaftszweig anzusehen, wenn a) die Hersteller auf einem solchen Markt ihre gesamte oder nahezu ihre gesamte Produktion der fraglichen Ware auf diesem Markt verkaufen und b) die Nachfrage auf diesem Markt nicht in erheblichem Masse von Herstellern der fraglichen Ware gedeckt wird, die ihren Standort in einem anderen Teil des Gebietes haben. Unter solchen Umständen kann eine Schädigung selbst dann festgestellt werden, wenn ein grösserer Teil des gesamten inländischen Wirtschaftszweiges nicht geschädigt wird, sofern sich die gedumpten Einfuhren auf einen solchen isolierten Markt konzentrieren und die Hersteller der gesamten oder nahezu der gesamten Produktion auf diesem Markt schädigen.
 
-4.2 Werden die Hersteller in einer bestimmten Region, d. h. auf einem Markt im Sinne von Absatz 1 Ziffer ii), als eigener Wirtschaftszweig angesehen, so werden Antidumpingzölle nur auf den zum Endverbrauch in dieser Region bestimmten Waren erhoben[^97]. Ist nach den verfassungsrechtlichen Bestimmungen des Einfuhrmitglieds die Erhebung von Antidumpingzöllen auf dieser Grundlage nicht zulässig, so darf das Einfuhrmitglied Antidumpingzölle ohne Beschränkung nur dann erheben, wenn a) den Exporteuren Gelegenheit gegeben wurde, die gedumpten Ausfuhren in die betreffende Region einzustellen oder andere Zusicherungen nach Artikel 8 zu geben, und derartige Zusicherungen nicht umgehend und in angemessener Form gegeben wurden und b) wenn diese Zölle nicht allein auf Waren bestimmter Hersteller erhoben werden können, die die betreffende Region beliefern.
+4.2 Werden die Hersteller in einer bestimmten Region, d. h. auf einem Markt im Sinne von Absatz 1 Ziffer ii), als eigener Wirtschaftszweig angesehen, so werden Antidumpingzölle nur auf den zum Endverbrauch in dieser Region bestimmten Waren erhoben[^98]. Ist nach den verfassungsrechtlichen Bestimmungen des Einfuhrmitglieds die Erhebung von Antidumpingzöllen auf dieser Grundlage nicht zulässig, so darf das Einfuhrmitglied Antidumpingzölle ohne Beschränkung nur dann erheben, wenn a) den Exporteuren Gelegenheit gegeben wurde, die gedumpten Ausfuhren in die betreffende Region einzustellen oder andere Zusicherungen nach Artikel 8 zu geben, und derartige Zusicherungen nicht umgehend und in angemessener Form gegeben wurden und b) wenn diese Zölle nicht allein auf Waren bestimmter Hersteller erhoben werden können, die die betreffende Region beliefern.
 
 4.3 Haben zwei oder mehr Länder gemäss Artikel XXIV Absatz 8 Buchstabe a des GATT 1994 einen solchen Integrationsgrad erreicht, dass sie die Merkmale eines einzigen einheitlichen Marktes aufweisen, so gelten die Hersteller im gesamten Integrationsgebiet als inländischer Wirtschaftszweig im Sinne von Absatz 1.
 
@@ -3356,7 +3358,7 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 5.3 Die Behörden prüfen die Richtigkeit und die Stichhaltigkeit der dem Antrag beigefügten Beweise, um festzustellen, ob genügend Beweise vorliegen, um die Einleitung einer Untersuchung zu rechtfertigen.
 
-5.4 Eine Untersuchung nach Absatz 1 wird nur dann eingeleitet, wenn die Behörden geprüft haben, in welchem Masse der Antrag von den inländischen Herstellern der gleichartigen Ware unterstützt oder abgelehnt wird[^98], und daraufhin festgestellt haben, dass der Antrag vom oder im Namen des inländischen Wirtschaftszweiges gestellt wurde[^99]. Der Antrag gilt als «vom oder im Namen des inländischen Wirtschaftszweiges» gestellt, wenn er von inländischen Herstellern unterstützt wird, deren Produktion insgesamt mehr als 50 Prozent der Gesamtproduktion der gleichartigen Ware darstellt, die auf den Teil des inländischen Wirtschaftszweiges entfällt, der den Antrag entweder unterstützt oder ablehnt. Eine Untersuchung wird jedoch nicht eingeleitet, wenn auf die inländischen Hersteller, die den Antrag ausdrücklich unterstützen, weniger als 25 Prozent der Gesamtproduktion der vom inländischen Wirtschaftszweig hergestellten gleichartigen Ware entfallen.
+5.4 Eine Untersuchung nach Absatz 1 wird nur dann eingeleitet, wenn die Behörden geprüft haben, in welchem Masse der Antrag von den inländischen Herstellern der gleichartigen Ware unterstützt oder abgelehnt wird[^99], und daraufhin festgestellt haben, dass der Antrag vom oder im Namen des inländischen Wirtschaftszweiges gestellt wurde[^100]. Der Antrag gilt als «vom oder im Namen des inländischen Wirtschaftszweiges» gestellt, wenn er von inländischen Herstellern unterstützt wird, deren Produktion insgesamt mehr als 50 Prozent der Gesamtproduktion der gleichartigen Ware darstellt, die auf den Teil des inländischen Wirtschaftszweiges entfällt, der den Antrag entweder unterstützt oder ablehnt. Eine Untersuchung wird jedoch nicht eingeleitet, wenn auf die inländischen Hersteller, die den Antrag ausdrücklich unterstützen, weniger als 25 Prozent der Gesamtproduktion der vom inländischen Wirtschaftszweig hergestellten gleichartigen Ware entfallen.
 
 5.5 Die Behörden geben den Antrag auf Einleitung einer Untersuchung nicht öffentlich bekannt, bevor ein Beschluss über die Einleitung einer solchen Untersuchung ergangen ist. Nach Erhalt eines mit den erforderlichen Unterlagen versehenen Antrags unterrichten die Behörden jedoch vor der Einleitung einer Untersuchung die Regierung des betroffenen Ausfuhrmitglieds.
 
@@ -3374,11 +3376,11 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 6.1 Alle interessierten Parteien werden im Rahmen einer Antidumpinguntersuchung davon unterrichtet, welche Informationen die Behörden benötigen, und erhalten ausreichend Gelegenheit, schriftlich sämtliche Beweise vorzulegen, die sie für die fragliche Antidumpinguntersuchung für sachdienlich halten.
 
-6.1.1 Exporteuren oder ausländischen Herstellern wird zur Beantwortung von Fragebogen im Rahmen einer Antidumpinguntersuchung eine Mindestfrist von 30 Tagen eingeräumt[^100]. Anträge auf Verlängerung der Frist sollen gebührend geprüft werden, und bei entsprechender Begründung soll, soweit möglich, eine solche Verlängerung gewährt werden.
+6.1.1 Exporteuren oder ausländischen Herstellern wird zur Beantwortung von Fragebogen im Rahmen einer Antidumpinguntersuchung eine Mindestfrist von 30 Tagen eingeräumt[^101]. Anträge auf Verlängerung der Frist sollen gebührend geprüft werden, und bei entsprechender Begründung soll, soweit möglich, eine solche Verlängerung gewährt werden.
 
 6.1.2 Vorbehaltlich der erforderlichen Wahrung der Vertraulichkeit werden Beweise, die eine interessierte Partei schriftlich vorlegt, den anderen interessierten Parteien, die an der Untersuchung beteiligt sind, umgehend zur Verfügung gestellt.
 
-6.1.3 Unmittelbar nach der Einleitung einer Untersuchung übermitteln die Behörden den bekanntermassen betroffenen Exporteuren sowie den Behörden des Ausfuhrmitglieds den vollen Wortlaut des schriftlichen Antrags nach Artikel 5 Absatz 1[^101] und stellen ihn auf Antrag auch den anderen interessierten Parteien zur Verfügung. Vertrauliche Informationen sind gemäss Absatz 5 gebührend zu schützen.
+6.1.3 Unmittelbar nach der Einleitung einer Untersuchung übermitteln die Behörden den bekanntermassen betroffenen Exporteuren sowie den Behörden des Ausfuhrmitglieds den vollen Wortlaut des schriftlichen Antrags nach Artikel 5 Absatz 1[^102] und stellen ihn auf Antrag auch den anderen interessierten Parteien zur Verfügung. Vertrauliche Informationen sind gemäss Absatz 5 gebührend zu schützen.
 
 6.2 Während der Antidumpinguntersuchung haben alle interessierten Parteien uneingeschränkt Gelegenheit, ihre Interessen zu verteidigen. Zu diesem Zweck geben die Behörden allen interessierten Parteien auf Antrag Gelegenheit, mit den Parteien zusammenzutreffen, die entgegengesetzte Interessen vertreten, damit gegenteilige Ansichten geäussert und Gegenargumente vorgebracht werden können. Dabei ist der notwendigen Vertraulichkeit und den praktischen Bedürfnissen der Parteien Rechnung zu tragen. Die Parteien sind nicht verpflichtet, an solchen Zusammenkünften teilzunehmen, und ihre Abwesenheit ist ihrer Sache nicht abträglich. Die interessierten Parteien haben bei entsprechender Begründung auch das Recht, weitere Informationen mündlich vorzubringen.
 
@@ -3386,11 +3388,11 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 6.4 Die Behörden geben allen interessierten Parteien, soweit möglich, rechtzeitig Gelegenheit, alle von ihnen in einer Antidumpinguntersuchung verwendeten Unterlagen einzusehen, die für die Darlegung des Standpunktes der Parteien relevant und nicht im Sinne von Absatz 5 vertraulich sind, und Stellungnahmen anhand dieser Unterlagen vorzubereiten.
 
-6.5 Alle Informationen, die ihrer Natur nach vertraulich sind (beispielsweise, weil ihre Preisgabe einem Konkurrenten erhebliche Wettbewerbsvorteile verschaffen würde oder für den Auskunftgeber oder die Person, von der er die Informationen erhalten hat, von erheblichem Nachteil wäre) oder von den Parteien auf vertraulicher Grundlage für eine Antidumpinguntersuchung zur Verfügung gestellt werden, sind bei entsprechender Begründung von den Behörden vertraulich zu behandeln. Solche Informationen dürfen nicht ohne die ausdrückliche Zustimmung der Partei, die sie übermittelt hat, preisgegeben werden[^102].
+6.5 Alle Informationen, die ihrer Natur nach vertraulich sind (beispielsweise, weil ihre Preisgabe einem Konkurrenten erhebliche Wettbewerbsvorteile verschaffen würde oder für den Auskunftgeber oder die Person, von der er die Informationen erhalten hat, von erheblichem Nachteil wäre) oder von den Parteien auf vertraulicher Grundlage für eine Antidumpinguntersuchung zur Verfügung gestellt werden, sind bei entsprechender Begründung von den Behörden vertraulich zu behandeln. Solche Informationen dürfen nicht ohne die ausdrückliche Zustimmung der Partei, die sie übermittelt hat, preisgegeben werden[^103].
 
 6.5.1 Die interessierten Parteien, die vertrauliche Informationen übermitteln, werden von den Behörden aufgefordert, eine nichtvertrauliche Zusammenfassung dieser Informationen vorzulegen. Diese Zusammenfassungen sollen so ausführlich sein, dass sie ein angemessenes Verständnis des wesentlichen Inhalts der vertraulichen Informationen ermöglichen. In Ausnahmefällen können die Parteien erklären, dass sich diese Informationen nicht für eine Zusammenfassung eignen. In diesem Fall müssen die Gründe angegeben werden, aus denen eine Zusammenfassung nicht möglich ist.
 
-6.5.2 Ist nach Auffassung der Behörden ein Antrag auf vertrauliche Behandlung nicht gerechtfertigt und ist der Auskunftgeber weder bereit, die Informationen bekanntzugeben noch ihrer Bekanntgabe in grossen Zügen oder in gekürzter Form zuzustimmen, so können die Behörden diese Informationen unberücksichtigt lassen, sofern ihnen nicht aus geeigneten Quellen überzeugend nachgewiesen wird, dass die Informationen zutreffen[^103].
+6.5.2 Ist nach Auffassung der Behörden ein Antrag auf vertrauliche Behandlung nicht gerechtfertigt und ist der Auskunftgeber weder bereit, die Informationen bekanntzugeben noch ihrer Bekanntgabe in grossen Zügen oder in gekürzter Form zuzustimmen, so können die Behörden diese Informationen unberücksichtigt lassen, sofern ihnen nicht aus geeigneten Quellen überzeugend nachgewiesen wird, dass die Informationen zutreffen[^104].
 
 6.6 Vorbehaltlich des Absatzes 8 überzeugen sich die Behörden während einer Untersuchung von der Richtigkeit der von den interessierten Parteien übermittelten Informationen, auf die sie ihre Feststellungen stützen.
 
@@ -3438,7 +3440,7 @@ Diese Liste hindert die Mitglieder nicht daran, andere als die vorgenannten inl�
 
 ###### Art. 8 Preisverpflichtungen
 
-8.1 Ein Verfahren kann[^104] ohne Anwendung von vorläufigen Massnahmen oder Antidumpingzöllen ausgesetzt oder eingestellt werden, wenn sich der Exporteur freiwillig und in zufriedenstellender Form verpflichtet, seine Preise zu ändern oder die Ausfuhr zu Dumpingpreisen in das betreffende Gebiet zu unterlassen, so dass die Behörden davon überzeugt sind, dass die schädigenden Auswirkungen des Dumpings beseitigt werden. Preiserhöhungen aufgrund solcher Verpflichtungen dürfen nur so hoch sein, wie dies zum Ausgleich der Dumpingspanne erforderlich ist. Es ist wünschenswert, dass die Preiserhöhungen niedriger sind als die Dumpingspanne, wenn solche Erhöhungen ausreichen, um die Schädigung des inländischen Wirtschaftszweiges zu beseitigen.
+8.1 Ein Verfahren kann[^105] ohne Anwendung von vorläufigen Massnahmen oder Antidumpingzöllen ausgesetzt oder eingestellt werden, wenn sich der Exporteur freiwillig und in zufriedenstellender Form verpflichtet, seine Preise zu ändern oder die Ausfuhr zu Dumpingpreisen in das betreffende Gebiet zu unterlassen, so dass die Behörden davon überzeugt sind, dass die schädigenden Auswirkungen des Dumpings beseitigt werden. Preiserhöhungen aufgrund solcher Verpflichtungen dürfen nur so hoch sein, wie dies zum Ausgleich der Dumpingspanne erforderlich ist. Es ist wünschenswert, dass die Preiserhöhungen niedriger sind als die Dumpingspanne, wenn solche Erhöhungen ausreichen, um die Schädigung des inländischen Wirtschaftszweiges zu beseitigen.
 
 8.2 Preisverpflichtungen dürfen von den Exporteuren nur dann verlangt oder angenommen werden, wenn die Behörden des Einfuhrmitglieds vorläufig festgestellt haben, dass Dumping vorliegt und dadurch eine Schädigung verursacht wird.
 
@@ -3458,7 +3460,7 @@ Diese Liste hindert die Mitglieder nicht daran, andere als die vorgenannten inl�
 
 9.3 Der Betrag des Antidumpingzolls darf die nach Artikel 2 ermittelte Dumpingspanne nicht übersteigen.
 
-9.3.1 Wird der Betrag des Antidumpingzolls rückwirkend festgesetzt, so erfolgt die endgültige Feststellung der Zollschuld für den Antidumpingzoll umgehend, und zwar normalerweise innerhalb von 12 Monaten, aber keinesfalls später als 18 Monate nach dem Datum eines Antrags auf endgültige Festsetzung des Betrags des Antidumpingzolls[^105]. Rückerstattungen werden umgehend vorgenommen, und zwar normalerweise innerhalb von 90 Tagen nach der endgültigen Feststellung der Zollschuld gemäss diesem Unterabsatz. Erfolgt die Rückerstattung nicht innerhalb von 90 Tagen, so legen die Behörden auf Antrag die Gründe dafür vor.
+9.3.1 Wird der Betrag des Antidumpingzolls rückwirkend festgesetzt, so erfolgt die endgültige Feststellung der Zollschuld für den Antidumpingzoll umgehend, und zwar normalerweise innerhalb von 12 Monaten, aber keinesfalls später als 18 Monate nach dem Datum eines Antrags auf endgültige Festsetzung des Betrags des Antidumpingzolls[^106]. Rückerstattungen werden umgehend vorgenommen, und zwar normalerweise innerhalb von 90 Tagen nach der endgültigen Feststellung der Zollschuld gemäss diesem Unterabsatz. Erfolgt die Rückerstattung nicht innerhalb von 90 Tagen, so legen die Behörden auf Antrag die Gründe dafür vor.
 
 9.3.2 Wird der Betrag des Antidumpingzolls im voraus festgesetzt, so wird dafür Sorge getragen, dass der die Dumpingspanne übersteigende Zollbetrag auf Antrag unverzüglich erstattet wird. Über die Rückerstattung des die tatsächliche Dumpingspanne übersteigenden Zollbetrags wird normalerweise innerhalb von 12 Monaten entschieden, spätestens aber 18 Monate nach dem Tag, an dem ein Importeur der Ware, die dem Antidumpingzoll unterliegt, einen auf ausreichende Beweise gestützten Erstattungsantrag gestellt hat. Die Rückerstattung soll normalerweise innerhalb von 90 Tagen nach der vorgenannten Entscheidung erfolgen.
 
@@ -3498,9 +3500,9 @@ vorausgesetzt, dass die Behörden für die Zwecke dieses Absatzes Dumpingspannen
 
 11.1 Ein Antidumpingzoll bleibt nur so lange und in dem Umfang in Kraft, wie dies notwendig ist, um das schädigende Dumping unwirksam zu machen.
 
-11.2 Die Behörden überprüfen bei Bedarf die Notwendigkeit der weiteren Erhebung des Zolls von sich aus oder – sofern seit der Einführung des endgültigen Antidumpingzolls eine angemessene Zeitspanne vergangen ist – auf Antrag der interessierten Parteien, wenn diese den Nachweis für die Notwendigkeit einer Überprüfung erbringen[^106]. Die interessierten Parteien können die Behörden auffordern zu prüfen, ob die Erhebung des Zolls weiterhin zum Ausgleich des Dumpings erforderlich ist und/oder ob die Schädigung im Falle der Aufhebung oder der Änderung des Zolls wahrscheinlich anhalten oder erneut auftreten würde. Sollten die Behörden nach der Überprüfung gemäss diesem Absatz feststellen, dass der Antidumpingzoll nicht mehr gerechtfertigt ist, so wird er sofort aufgehoben.
+11.2 Die Behörden überprüfen bei Bedarf die Notwendigkeit der weiteren Erhebung des Zolls von sich aus oder – sofern seit der Einführung des endgültigen Antidumpingzolls eine angemessene Zeitspanne vergangen ist – auf Antrag der interessierten Parteien, wenn diese den Nachweis für die Notwendigkeit einer Überprüfung erbringen[^107]. Die interessierten Parteien können die Behörden auffordern zu prüfen, ob die Erhebung des Zolls weiterhin zum Ausgleich des Dumpings erforderlich ist und/oder ob die Schädigung im Falle der Aufhebung oder der Änderung des Zolls wahrscheinlich anhalten oder erneut auftreten würde. Sollten die Behörden nach der Überprüfung gemäss diesem Absatz feststellen, dass der Antidumpingzoll nicht mehr gerechtfertigt ist, so wird er sofort aufgehoben.
 
-11.3 Unbeschadet der Absätze 1 und 2 werden endgültige Antidumpingzölle spätestens fünf Jahre nach ihrer Einführung (oder dem Datum der letzten Überprüfung gemäss Absatz 2, sofern sich diese Überprüfung sowohl auf das Dumping als auch auf die Schädigung bezog, oder der letzten Überprüfung gemäss diesem Absatz) aufgehoben, ausser wenn die Behörden vor diesem Zeitpunkt von sich aus oder auf einen ordnungsgemäss begründeten Antrag hin, der innerhalb einer angemessenen Frist vor diesem Zeitpunkt vom inländischen Wirtschaftszweig oder in seinem Namen gestellt wird, eine Untersuchung einleiten und dabei feststellen, dass das Dumping und die Schädigung bei einem Auslaufen des Zolls wahrscheinlich anhalten oder erneut auftreten würden[^107]. Der Zoll kann bis zum Abschluss einer solchen Überprüfung in Kraft bleiben.
+11.3 Unbeschadet der Absätze 1 und 2 werden endgültige Antidumpingzölle spätestens fünf Jahre nach ihrer Einführung (oder dem Datum der letzten Überprüfung gemäss Absatz 2, sofern sich diese Überprüfung sowohl auf das Dumping als auch auf die Schädigung bezog, oder der letzten Überprüfung gemäss diesem Absatz) aufgehoben, ausser wenn die Behörden vor diesem Zeitpunkt von sich aus oder auf einen ordnungsgemäss begründeten Antrag hin, der innerhalb einer angemessenen Frist vor diesem Zeitpunkt vom inländischen Wirtschaftszweig oder in seinem Namen gestellt wird, eine Untersuchung einleiten und dabei feststellen, dass das Dumping und die Schädigung bei einem Auslaufen des Zolls wahrscheinlich anhalten oder erneut auftreten würden[^108]. Der Zoll kann bis zum Abschluss einer solchen Überprüfung in Kraft bleiben.
 
 11.4 Die Bestimmungen von Artikel 6 über die Beweise und das Verfahren gelten für alle Überprüfungen gemäss diesem Artikel. Solche Überprüfungen werden unverzüglich durchgeführt und normalerweise innerhalb von 12 Monaten nach Einleitung der Überprüfung abgeschlossen.
 
@@ -3510,7 +3512,7 @@ vorausgesetzt, dass die Behörden für die Zwecke dieses Absatzes Dumpingspannen
 
 12.1 Stellen die Behörden fest, dass genügend Beweise vorliegen, um die Einleitung einer Antidumpinguntersuchung gemäss Artikel 5 zu rechtfertigen, so werden das Mitglied oder die Mitglieder, dessen beziehungsweise deren Waren Gegenstand einer solchen Untersuchung sind, sowie andere den untersuchenden Behörden bekannte interessierte Parteien davon in Kenntnis gesetzt, und es ergeht eine öffentliche Bekanntmachung.
 
-12.1.1 Eine öffentliche Bekanntmachung über die Einleitung einer Untersuchung oder ein gesonderter Bericht[^108] enthält angemessene Informationen zu folgenden Punkten:
+12.1.1 Eine öffentliche Bekanntmachung über die Einleitung einer Untersuchung oder ein gesonderter Bericht[^109] enthält angemessene Informationen zu folgenden Punkten:
 
 - i) Name des Ausfuhrlandes oder der Ausfuhrländer und Bezeichnung der fraglichen Ware;
 - ii) Zeitpunkt der Einleitung der Untersuchung;
@@ -3569,7 +3571,7 @@ Es wird anerkannt, dass Industrieland-Mitglieder, wenn sie Antidumpingmassnahmen
 
 ###### Art. 17 Konsultationen und Streitbeilegung
 
-17.1 Die Streitbeilegungsvereinbarung[^109] gilt für die Konsultationen und die Beilegung von Streitigkeiten im Rahmen dieses Übereinkommens, sofern darin nichts anderes bestimmt ist.
+17.1 Die Streitbeilegungsvereinbarung[^110] gilt für die Konsultationen und die Beilegung von Streitigkeiten im Rahmen dieses Übereinkommens, sofern darin nichts anderes bestimmt ist.
 
 17.2 Jedes Mitglied prüft wohlwollend die Vorstellungen anderer Mitglieder zu allen das Funktionieren dieses Übereinkommens betreffenden Fragen und bietet ausreichend Gelegenheit zu Konsultationen.
 
@@ -3593,7 +3595,7 @@ Es wird anerkannt, dass Industrieland-Mitglieder, wenn sie Antidumpingmassnahmen
 
 ###### Art. 18 Schlussbestimmungen
 
-18.1 Spezifische Massnahmen gegen gedumpte Ausfuhren eines anderen Mitglieds dürfen nur gemäss den Bestimmungen des GATT 1994 in der Auslegung durch dieses Übereinkommen getroffen werden[^110].
+18.1 Spezifische Massnahmen gegen gedumpte Ausfuhren eines anderen Mitglieds dürfen nur gemäss den Bestimmungen des GATT 1994 in der Auslegung durch dieses Übereinkommen getroffen werden[^111].
 
 18.2 Vorbehalte zu den Bestimmungen dieses Übereinkommens dürfen nicht ohne die Zustimmung der anderen Mitglieder gemacht werden.
 
@@ -3882,7 +3884,7 @@ Dieses Übereinkommen schränkt in keiner Weise das Recht der Zollverwaltungen e
 
 ###### Art. 19 Konsultationen und Streitbeilegung
 
-<sup>1.</sup> Sofern in diesem Übereinkommen nichts anderes bestimmt ist, gilt die Streitbeilegungsvereinbarung[^111] für Konsultationen und die Beilegung von Streitfällen im Rahmen dieses Übereinkommens.
+<sup>1.</sup> Sofern in diesem Übereinkommen nichts anderes bestimmt ist, gilt die Streitbeilegungsvereinbarung[^112] für Konsultationen und die Beilegung von Streitfällen im Rahmen dieses Übereinkommens.
 
 <sup>2.</sup> Ist ein Mitglied der Auffassung, dass Zugeständnisse oder sonstige Vorteile, die ihm unmittelbar oder mittelbar aufgrund dieses Übereinkommens zustehen, zunichte gemacht oder geschmälert werden, oder dass die Erreichung eines der Ziele dieses Übereinkommens durch Handlungen eines anderen Mitglieds oder anderer Mitglieder behindert wird, so kann es zur Erzielung einer allseits zufriedenstellenden Lösung Konsultationen mit dem betreffenden Mitglied oder den betreffenden Mitgliedern verlangen. Jedes Mitglied muss das Konsultationsersuchen eines anderen Mitglieds wohlwollend prüfen.
 
@@ -3896,7 +3898,7 @@ Dieses Übereinkommen schränkt in keiner Weise das Recht der Zollverwaltungen e
 
 ###### Art. 20
 
-<sup>1.</sup> Entwicklungsland-Mitglieder, die nicht Vertragspartei des Übereinkommens zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens vom 12. April 1979[^112] sind, können die Anwendung dieses Übereinkommens für einen Zeitraum von längstens fünf Jahren ab dem Zeitpunkt des Inkrafttretens des WTO-Übereinkommens für diese Mitglieder aufschieben. Entwicklungsland-Mitglieder, die sich für einen Aufschub der Anwendung dieses Übereinkommens entscheiden, notifizieren dies dem Generaldirektor der WTO.
+<sup>1.</sup> Entwicklungsland-Mitglieder, die nicht Vertragspartei des Übereinkommens zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens vom 12. April 1979[^113] sind, können die Anwendung dieses Übereinkommens für einen Zeitraum von längstens fünf Jahren ab dem Zeitpunkt des Inkrafttretens des WTO-Übereinkommens für diese Mitglieder aufschieben. Entwicklungsland-Mitglieder, die sich für einen Aufschub der Anwendung dieses Übereinkommens entscheiden, notifizieren dies dem Generaldirektor der WTO.
 
 <sup>2.</sup> Zusätzlich zu Absatz 1 können Entwicklungsland-Mitglieder, die nicht Vertragspartei des Übereinkommens zur Durchführung des Artikels VII des Allgemeinen Zoll- und Handelsabkommens vom 12. April 1979 sind, die Anwendung von Artikel 1 Absatz 2 Buchstabe b Ziffer iii und von Artikel 6 für einen Zeitraum von längstens drei Jahren im Anschluss an die Anwendung aller anderen Bestimmungen dieses Übereinkommens aufschieben. Entwicklungsland-Mitglieder, die sich für einen solchen Aufschub der Bestimmungen dieses Absatzes entscheiden, notifizieren dies dem Generaldirektor der WTO.
 
@@ -4032,7 +4034,7 @@ Ist ein solches Kaufgeschäft nicht ausfindig zu machen, so kann ein Kaufgeschä
 
 # Anmerkungen zu Artikel 5
 
-1. Der Begriff «Preis je Einheit, zu dem ... Waren in der grössten Menge insgesamt» verkauft werden, bedeutet den Preis, zu dem die grösste Anzahl von Einheiten bei Verkäufen an Personen verkauft wird, die mit den Personen nicht verbunden sind, von denen sie diese Waren auf der ersten Handelsstufe nach der Einfuhr, auf der diese Verkäufe stattfinden, kaufen.
+1. Der Begriff «Preis je Einheit, zu dem … Waren in der grössten Menge insgesamt» verkauft werden, bedeutet den Preis, zu dem die grösste Anzahl von Einheiten bei Verkäufen an Personen verkauft wird, die mit den Personen nicht verbunden sind, von denen sie diese Waren auf der ersten Handelsstufe nach der Einfuhr, auf der diese Verkäufe stattfinden, kaufen.
 
 2. Hierfür ein Beispiel: Waren werden nach einer Preisliste verkauft, die günstigere Preise je Einheit für Käufe in grösseren Mengen vorsieht.
 
@@ -4265,13 +4267,13 @@ Anhang III
 
 3. Entwicklungsländer, die der Meinung sind, dass die Umkehrung der Reihenfolge der Anwendung auf Antrag des Importeurs gemäss Artikel 4 ihnen echte Schwierigkeiten bereiten kann, können folgenden Vorbehalt zu Artikel 4 einlegen:
 
-«Die Regierung von .......... behält sich vor vorzuschreiben, dass die einschlägige Bestimmung von Artikel 4 des Übereinkommens nur Anwendung findet, wenn die Zollbehörden dem Antrag auf Anwendung der Artikel 5 und 6 in umgekehrter Reihenfolge stattgeben.»
+«Die Regierung von ………. behält sich vor vorzuschreiben, dass die einschlägige Bestimmung von Artikel 4 des Übereinkommens nur Anwendung findet, wenn die Zollbehörden dem Antrag auf Anwendung der Artikel 5 und 6 in umgekehrter Reihenfolge stattgeben.»
 
 Legen Entwicklungsländer einen solchen Vorbehalt ein, so stimmen die Mitglieder diesem Vorbehalt gemäss Artikel 21 des Übereinkommens zu.
 
 4. Entwicklungsländer können folgenden Vorbehalt zu Artikel 5 Absatz 2 des Übereinkommens einlegen:
 
-«Die Regierung von .......... behält sich vor vorzuschreiben, dass Artikel 5 Absatz 2 des Übereinkommens in Übereinstimmung mit der einschlägigen Anmerkung angewendet wird, ob der Importeur einen entsprechenden Antrag gestellt hat oder nicht.»
+«Die Regierung von ………. behält sich vor vorzuschreiben, dass Artikel 5 Absatz 2 des Übereinkommens in Übereinstimmung mit der einschlägigen Anmerkung angewendet wird, ob der Importeur einen entsprechenden Antrag gestellt hat oder nicht.»
 
 Legen Entwicklungsländer einen solchen Vorbehalt ein, so stimmen die Mitglieder diesem Vorbehalt gemäss Artikel 21 des Übereinkommens zu.
 
@@ -4315,7 +4317,7 @@ kommen wie folgt überein:
 
 <sup>3.</sup> Vorversandkontrollen sind alle Tätigkeiten, die sich auf die Überprüfung der Qualität, der Menge, des Preises, einschliesslich der Wechselkurse und finanziellen Bedingungen, und/oder der zolltariflichen Einreihung der in das Gebiet des Benutzermitglieds auszuführenden Waren beziehen.
 
-<sup>4.</sup> Der Begriff «Vorversandkontrollstelle» bezeichnet jede Stelle, die von einem Mitglied vertraglich verpflichtet oder beauftragt wird, Vorversandkontrollen durchzuführen.[^113]
+<sup>4.</sup> Der Begriff «Vorversandkontrollstelle» bezeichnet jede Stelle, die von einem Mitglied vertraglich verpflichtet oder beauftragt wird, Vorversandkontrollen durchzuführen.[^114]
 
 ###### Art. 2 Verpflichtungen der Benutzermitglieder
 
@@ -4333,7 +4335,7 @@ Ort der Kontrolle
 
 Normen
 
-<sup>4.</sup> Die Benutzermitglieder stellen sicher, dass Mengen- und Qualitätskontrollen in Übereinstimmung mit den vom Verkäufer und vom Käufer im Kaufvertrag vereinbarten Normen durchgeführt werden und dass in Ermangelung solcher Normen die einschlägigen internationalen Normen[^114] angewandt werden.
+<sup>4.</sup> Die Benutzermitglieder stellen sicher, dass Mengen- und Qualitätskontrollen in Übereinstimmung mit den vom Verkäufer und vom Käufer im Kaufvertrag vereinbarten Normen durchgeführt werden und dass in Ermangelung solcher Normen die einschlägigen internationalen Normen[^115] angewandt werden.
 
 Transparenz
 
@@ -4377,7 +4379,7 @@ Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen unter 
 
 Verzögerungen
 
-<sup>15.</sup> Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen unangemessene Verzögerungen bei der Kontrolle der Sendungen vermeiden. Sie stellen ausserdem sicher, dass, sobald eine Kontrollstelle und ein Exporteur einen Kontrolltermin vereinbart haben, die Vorversandkontrollstelle die Kontrolle zu diesem Termin durchführt, es sei denn, dass der Termin zwischen dem Exporteur und der Vorversandkontrollstelle einvernehmlich geändert oder die Vorversandkontrollstelle durch den Exporteur oder durch höhere Gewalt an der Durchführung der Kontrolle gehindert wird[^115].
+<sup>15.</sup> Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen unangemessene Verzögerungen bei der Kontrolle der Sendungen vermeiden. Sie stellen ausserdem sicher, dass, sobald eine Kontrollstelle und ein Exporteur einen Kontrolltermin vereinbart haben, die Vorversandkontrollstelle die Kontrolle zu diesem Termin durchführt, es sei denn, dass der Termin zwischen dem Exporteur und der Vorversandkontrollstelle einvernehmlich geändert oder die Vorversandkontrollstelle durch den Exporteur oder durch höhere Gewalt an der Durchführung der Kontrolle gehindert wird[^116].
 
 <sup>16.</sup> Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen nach Erhalt der letzten Unterlagen und dem Abschluss der Kontrollen binnen fünf Arbeitstagen entweder einen Schlussbericht über die Feststellungen erstellen oder eine ausführliche schriftliche Erläuterung der Gründe für die Nichterstellung dieses Berichts abgeben. Die Benutzermitglieder stellen sicher, dass im letzteren Fall die Vorversandkontrollstellen den Exporteuren Gelegenheit geben, ihren Standpunkt schriftlich darzulegen, und auf Ersuchen der Exporteure eine neue Kontrolle zum beiderseits frühestmöglichen Termin vereinbaren.
 
@@ -4391,7 +4393,7 @@ Preisprüfung
 
 <sup>20.</sup>
 
-Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen zwecks Vermeidung von Überfakturierung oder Unterfakturierung und Betrug Preisprüfungen[^116] nach folgenden Leitlinien durchführen:
+Die Benutzermitglieder stellen sicher, dass die Vorversandkontrollstellen zwecks Vermeidung von Überfakturierung oder Unterfakturierung und Betrug Preisprüfungen[^117] nach folgenden Leitlinien durchführen:
 
 - a) Die Vorversandkontrollstelle weist einen zwischen Exporteur und Importeur vereinbarten Vertragspreis nur dann zurück, wenn sie nachweisen kann, dass ihre Feststellung eines nicht zufriedenstellenden Preises auf einem Prüfungsverfahren beruht, das den Kriterien gemäss den Buchstaben b–e genügt.
 - b)
@@ -4435,7 +4437,7 @@ Transparenz
 
 Technische Hilfe
 
-<sup>3.</sup> Die Ausfuhrmitglieder leisten den Benutzermitgliedern auf deren Ersuchen zu einvernehmlich vereinbarten Bedingungen technische Hilfe zur Erfüllung der Ziele dieses Übereinkommens[^117].
+<sup>3.</sup> Die Ausfuhrmitglieder leisten den Benutzermitgliedern auf deren Ersuchen zu einvernehmlich vereinbarten Bedingungen technische Hilfe zur Erfüllung der Ziele dieses Übereinkommens[^118].
 
 ###### Art. 4 Verfahren für die unabhängige Prüfung
 
@@ -4465,11 +4467,11 @@ Am Ende des zweiten Jahres nach Inkrafttreten des WTO-Abkommens und danach alle 
 
 ###### Art. 7 Konsultation
 
-Die Mitglieder führen auf Ersuchen Konsultationen mit anderen Mitgliedern über jede das Funktionieren des Übereinkommens betreffende Angelegenheit. In diesen Fällen finden die Bestimmungen von Artikel XXII des GATT 1994, wie sie in der Streitbeilegungsvereinbarung[^118] festgelegt und angewandt werden, auf dieses Übereinkommen Anwendung.
+Die Mitglieder führen auf Ersuchen Konsultationen mit anderen Mitgliedern über jede das Funktionieren des Übereinkommens betreffende Angelegenheit. In diesen Fällen finden die Bestimmungen von Artikel XXII des GATT 1994, wie sie in der Streitbeilegungsvereinbarung[^119] festgelegt und angewandt werden, auf dieses Übereinkommen Anwendung.
 
 ###### Art. 8 Streitbeilegung
 
-Streitigkeiten zwischen den Mitgliedern betreffend das Funktionieren dieses Übereinkommens fallen unter die Bestimmungen von Artikel XXIII des GATT 1994, wie sie in der Streitbeilegungsvereinbarung[^119] festgelegt und angewandt werden.
+Streitigkeiten zwischen den Mitgliedern betreffend das Funktionieren dieses Übereinkommens fallen unter die Bestimmungen von Artikel XXIII des GATT 1994, wie sie in der Streitbeilegungsvereinbarung[^120] festgelegt und angewandt werden.
 
 ###### Art. 9 Schlussbestimmungen
 
@@ -4509,7 +4511,7 @@ kommen wie folgt überein:
 
 <sup>1.</sup> Für die Zwecke der Teile I–IV dieses Übereinkommens sind Ursprungsregeln die Rechts- und Verwaltungsvorschriften mit allgemeiner Geltung, die von einem Mitglied zur Bestimmung des Ursprungslandes von Waren angewendet werden, sofern diese Ursprungsregeln nicht vertragliche oder autonome Handelsregelungen betreffen, die zur Gewährung von über die Anwendung von Artikel I Absatz 1 des GATT 1994 hinausgehenden Zollpräferenzen führen.
 
-<sup>2.</sup> Ursprungsregeln im Sinne von Absatz 1 schliessen alle Ursprungsregeln ein, die bei nichtpräferentiellen handelspolitischen Instrumenten verwendet werden, beispielsweise bei der Gewährung der Meistbegünstigungsbehandlung nach den Artikeln I, II, III, XI und XIII des GATT 1994, der Erhebung von Antidumping- und Ausgleichszöllen nach Artikel VI des GATT 1994, der Anwendung von Schutzmassnahmen nach Artikel XIX des GATT 1994, der Anwendung von Ursprungskennzeichnungserfordernissen nach Artikel IX des GATT 1994 und der Anwendung von diskriminierenden mengenmässigen Beschränkungen oder Zollkontingenten. Sie schliessen auch Ursprungsregeln ein, die für das öffentliche Beschaffungswesen und für die Handelsstatistik herangezogen werden.[^120]
+<sup>2.</sup> Ursprungsregeln im Sinne von Absatz 1 schliessen alle Ursprungsregeln ein, die bei nichtpräferentiellen handelspolitischen Instrumenten verwendet werden, beispielsweise bei der Gewährung der Meistbegünstigungsbehandlung nach den Artikeln I, II, III, XI und XIII des GATT 1994, der Erhebung von Antidumping- und Ausgleichszöllen nach Artikel VI des GATT 1994, der Anwendung von Schutzmassnahmen nach Artikel XIX des GATT 1994, der Anwendung von Ursprungskennzeichnungserfordernissen nach Artikel IX des GATT 1994 und der Anwendung von diskriminierenden mengenmässigen Beschränkungen oder Zollkontingenten. Sie schliessen auch Ursprungsregeln ein, die für das öffentliche Beschaffungswesen und für die Handelsstatistik herangezogen werden.[^121]
 
 ## Teil II Disziplinen für die Anwendung der Ursprungsregeln
 
@@ -4524,11 +4526,11 @@ Bis zur Erfüllung des Arbeitsprogramms für die Harmonisierung der Ursprungsreg
   - iii) in Fällen, in denen das Kriterium des Be- oder Verarbeitungsvorgangs vorgeschrieben ist, genau der ursprungsbegründende Vorgang angegeben werden;
 - b) unbeschadet der handelspolitischen Massnahmen oder Instrumente, mit denen die Ursprungsregeln verbunden sind, letztere weder mittelbar noch unmittelbar zur Erreichung von Handelszielen eingesetzt werden;
 - c) Ursprungsregeln nicht selbst eine beschränkende, verzerrende oder zerrüttende Wirkung auf den Handel ausüben. Sie sollen keine übermässig strengen Erfordernisse auferlegen und die Feststellung des Ursprungslandes nicht von der Erfüllung einer nicht mit der Be- oder Verarbeitung zusammenhängenden Voraussetzung abhängig machen. Jedoch können nicht unmittelbar mit der Be- oder Verarbeitung zusammenhängende Kosten für die Zwecke der Anwendung eines Wertprozentsatzkriteriums gemäss Buchstabe a berücksichtigt werden;
-- d) die Ursprungsregeln, die sie auf Ein- und Ausfuhren anwenden, nicht strenger sind als die Ursprungsregeln, die sie für die Feststellung zugrunde legen, ob es sich um eine inländische Ware handelt oder nicht, und unabhängig von der Verbundenheit der Hersteller der betreffenden Ware[^121] keine Diskriminierung zwischen anderen Mitgliedern bewirken;
+- d) die Ursprungsregeln, die sie auf Ein- und Ausfuhren anwenden, nicht strenger sind als die Ursprungsregeln, die sie für die Feststellung zugrunde legen, ob es sich um eine inländische Ware handelt oder nicht, und unabhängig von der Verbundenheit der Hersteller der betreffenden Ware[^122] keine Diskriminierung zwischen anderen Mitgliedern bewirken;
 - e) bestehende Ursprungsregeln in folgerichtiger, einheitlicher, unvoreingenommener und angemessener Weise verwaltet werden;
 - f) die Ursprungsregeln auf einem positiven Kriterium beruhen. Ursprungsregeln, die angeben, was nicht ursprungsbegründend ist (negatives Kriterium), sind als Teil der Erläuterung eines positiven Kriteriums oder in Einzelfällen zulässig, in denen eine positive Ursprungsfeststellung nicht notwendig ist;
 - g) ihre Rechtsvorschriften sowie ihre Gerichts- und Verwaltungsentscheidungen mit allgemeiner Geltung im Zusammenhang mit den Ursprungsregeln nach Massgabe von Artikel X Absatz 1 des GATT 1994 veröffentlicht werden, als ob sie diesem Artikel unterlägen;
-- h) auf Antrag eines Exporteurs, eines Importeurs oder einer anderen Person, die ein begründetes Bedürfnis nachweist, eine Feststellung des Ursprungs, den sie einer Ware verleihen würden, so bald wie möglich, spätestens jedoch 150 Tage[^122] nach einem solchen Antrag erteilt wird, sofern alle erforderlichen Angaben vorgelegt worden sind. Anträge auf eine solche Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern die Tatsachen und Umstände einschliesslich der Ursprungsregeln, aufgrund deren sie erteilt wurde, vergleichbar bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Prüfung gemäss Buchstabe j eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die Feststellungen werden vorbehaltlich des Buchstabens k öffentlich bekanntgemacht;
+- h) auf Antrag eines Exporteurs, eines Importeurs oder einer anderen Person, die ein begründetes Bedürfnis nachweist, eine Feststellung des Ursprungs, den sie einer Ware verleihen würden, so bald wie möglich, spätestens jedoch 150 Tage[^123] nach einem solchen Antrag erteilt wird, sofern alle erforderlichen Angaben vorgelegt worden sind. Anträge auf eine solche Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern die Tatsachen und Umstände einschliesslich der Ursprungsregeln, aufgrund deren sie erteilt wurde, vergleichbar bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Prüfung gemäss Buchstabe j eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die Feststellungen werden vorbehaltlich des Buchstabens k öffentlich bekanntgemacht;
 - i) bei der Einführung von Änderungen bestehender Ursprungsregeln oder von neuen Ursprungsregeln solche Änderungen nach Massgabe und unbeschadet ihrer Rechtsvorschriften nicht rückwirkend angewendet werden;
 - j) Verwaltungsmassnahmen, die sie im Zusammenhang mit der Ursprungsfeststellung treffen, unverzüglich durch gerichtliche, schiedsrichterliche oder administrative Instanzen oder Verfahren geprüft werden können, die von der für die Ursprungsfeststellung zuständigen Behörde unabhängig sind und die Feststellung ändern oder aufheben können;
 - k) alle Informationen, die ihrer Natur nach vertraulich sind oder die auf vertraulicher Grundlage für die Zwecke der Anwendung der Ursprungsregeln zur Verfügung gestellt werden, von den betreffenden Behörden streng vertraulich behandelt werden, und dass diese sie ohne ausdrückliche Erlaubnis der Person oder Regierung, die solche Informationen zur Verfügung stellt, nicht weitergeben, ausgenommen – soweit notwendig – im Rahmen von Gerichtsverfahren.
@@ -4571,11 +4573,11 @@ Unter Berücksichtigung des von allen Mitgliedern angestrebten Ziels, als Ergebn
 
 ###### Art. 7 Konsultation
 
-Artikel XXII des GATT 1994, ergänzt und ausgelegt durch die Streitbeilegungsvereinbarung[^123], gilt für dieses Übereinkommen.
+Artikel XXII des GATT 1994, ergänzt und ausgelegt durch die Streitbeilegungsvereinbarung[^124], gilt für dieses Übereinkommen.
 
 ###### Art. 8 Streitbeilegung
 
-Artikel XXIII des GATT 1994, ergänzt und ausgelegt durch die Streitbeilegungsvereinbarung[^124], gilt für dieses Übereinkommen.
+Artikel XXIII des GATT 1994, ergänzt und ausgelegt durch die Streitbeilegungsvereinbarung[^125], gilt für dieses Übereinkommen.
 
 ## Teil IV Harmonisierung der Ursprungsregeln
 
@@ -4598,7 +4600,7 @@ Arbeitsprogramm
 - 2. a) Das Arbeitsprogramm wird nach dem Inkrafttreten des WTO-Abkommens so bald wie möglich in Angriff genommen und innerhalb von drei Jahren nach Arbeitsbeginn abgeschlossen.
 - b) Der Ausschuss und der Technische Ausschuss nach Artikel 4 sind die geeigneten Organe für die Durchführung dieser Arbeiten.
 - c) Damit der RZZ in Einzelheiten gehende Vorleistungen erbringen kann, ersucht der Ausschuss den Technischen Ausschuss, seine Auslegungen und Stellungnahmen mitzuteilen, die sich aus den nachstehend beschriebenen Arbeiten unter Zugrundelegung der Grundsätze in Absatz 1 ergeben. Um einen zeitgerechten Abschluss des Arbeitsprogramms für die Harmonisierung zu gewährleisten, werden die Arbeiten nach Warengruppen entsprechend den verschiedenen Kapiteln oder Abschnitten der Nomenklatur des Harmonisierten Systems (HS) durchgeführt.
-  - i) *Vollständig gewonnene oder hergestellte Waren* *und minimale Be- oder Verarbeitungsvorgänge <br>*
+  - i) *Vollständig gewonnene oder hergestellte Waren* *und minimale Be- oder Verarbeitungsvorgänge**<br>*
     Der Technische Ausschuss erarbeitet harmonisierte Begriffsbestimmungen für:
     - – Waren, die als vollständig in einem Land gewonnen oder hergestellt gelten. Diese Arbeiten sollen so detailliert wie möglich sein;
     - – minimale Be- oder Verarbeitungsvorgänge, die für sich gesehen nicht ursprungsbegründend sind.
@@ -4620,7 +4622,7 @@ Unter Zugrundelegung der in Absatz 1 enthaltenen Grundsätze:
 
 Ergebnisse des Arbeitsprogramms für die Harmonisierung und weitere Arbeiten
 
-<sup>4.</sup> Die Ministerkonferenz legt die Ergebnisse des Harmonisierungsarbeitsprogramms in einem Anhang fest, der Bestandteil dieses Übereinkommens[^125] ist. Die Ministerkonferenz legt einen Zeitrahmen für das Inkrafttreten dieses Anhangs fest.
+<sup>4.</sup> Die Ministerkonferenz legt die Ergebnisse des Harmonisierungsarbeitsprogramms in einem Anhang fest, der Bestandteil dieses Übereinkommens[^126] ist. Die Ministerkonferenz legt einen Zeitrahmen für das Inkrafttreten dieses Anhangs fest.
 
 Anhang I
 
@@ -4674,7 +4676,7 @@ Gemeinsame Erklärung über Präferenzursprungsregeln
   - iii) in Fällen, in denen das Kriterium des Be- oder Verarbeitungsvorgangs vorgeschrieben ist, genau der präferenzursprungsbegründende Vorgang angegeben werden;
 - b) die Präferenzursprungsregeln auf einem positiven Kriterium beruhen. Präferenzursprungsregeln, die angeben, was nicht ursprungsbegründend ist (negatives Kriterium), sind als Teil der Erläuterung eines positiven Kriteriums oder in Einzelfällen zulässig, in denen eine positive Präferenzursprungsfeststellung nicht notwendig ist;
 - c) ihre Rechtsvorschriften sowie ihre Gerichts- und Verwaltungsentscheidungen mit allgemeiner Geltung im Zusammenhang mit den Präferenzursprungsregeln nach Massgabe von Artikel X Absatz 1 des GATT 1994 veröffentlicht werden, als ob sie diesem Artikel unterlägen;
-- d) auf Antrag eines Exporteurs, eines Importeurs oder einer anderen Person, die ein begründetes Bedürfnis nachweist, eine Feststellung des Präferenzursprungs, den sie einer Ware verleihen würden, so bald wie möglich, spätestens jedoch 150 Tage[^126] nach einem solchen Antrag erteilt wird, sofern alle erforderlichen Angaben vorgelegt worden sind. Anträge auf eine solche Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern die Tatsachen und Umstände einschliesslich der Präferenzursprungsregeln, aufgrund deren sie erteilt wurde, vergleichbar bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Prüfung gemäss Buchstabe f eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die Feststellungen werden vorbehaltlich des Buchstabens g öffentlich bekanntgemacht;
+- d) auf Antrag eines Exporteurs, eines Importeurs oder einer anderen Person, die ein begründetes Bedürfnis nachweist, eine Feststellung des Präferenzursprungs, den sie einer Ware verleihen würden, so bald wie möglich, spätestens jedoch 150 Tage[^127] nach einem solchen Antrag erteilt wird, sofern alle erforderlichen Angaben vorgelegt worden sind. Anträge auf eine solche Feststellung werden vor dem Beginn der Handelsgeschäfte mit der betreffenden Ware angenommen und können zu einem späteren Zeitpunkt angenommen werden. Eine solche Feststellung bleibt drei Jahre lang gültig, sofern die Tatsachen und Umstände einschliesslich der Präferenzursprungsregeln, aufgrund deren sie erteilt wurde, vergleichbar bleiben. Sofern die beteiligten Parteien im voraus unterrichtet werden, wird eine solche Feststellung ungültig, wenn in einer Prüfung gemäss Buchstabe f eine der Feststellung zuwiderlaufende Entscheidung getroffen wird. Die Feststellungen werden vorbehaltlich des Buchstabens g öffentlich bekanntgemacht;
 - e) bei der Einführung von Änderungen bestehender Präferenzursprungsregeln oder von neuen Präferenzursprungsregeln solche Änderungen nach Massgabe und unbeschadet ihrer Rechtsvorschriften nicht rückwirkend angewendet werden;
 - f) Verwaltungsmassnahmen, die sie im Zusammenhang mit der Präferenzursprungsfeststellung treffen, unverzüglich durch gerichtliche, schiedsrichterliche oder administrative Instanzen oder Verfahren geprüft werden können, die von der für die Präferenzursprungsfeststellung zuständigen Behörde unabhängig sind und die Feststellung ändern oder aufheben können;
 - g) alle Informationen, die ihrer Natur nach vertraulich sind oder die auf vertraulicher Grundlage für die Zwecke der Anwendung der Präferenzursprungsregeln zur Verfügung gestellt werden, von den betreffenden Behörden streng vertraulich behandelt werden, und dass diese sie ohne ausdrückliche Erlaubnis der Person oder Regierung, die solche Informationen zur Verfügung stellt, nicht weitergeben, ausgenommen – soweit notwendig – im Rahmen von Gerichtsverfahren.
@@ -4715,13 +4717,13 @@ kommen wie folgt überein:
 
 ###### Art. 1 Allgemeine Bestimmungen
 
-<sup>1.</sup> Im Sinne dieses Übereinkommens sind Einfuhrlizenzverfahren die Verwaltungsverfahren[^127] zur Durchführung von Einfuhrlizenzregelungen, bei denen die Vorlage eines Antrags oder anderer Unterlagen (ausser den für Zollzwecke verlangten Unterlagen) bei der zuständigen Behörde als Vorbedingung für die Einfuhr in das Zollgebiet des einführenden Mitglieds vorgeschrieben ist.
+<sup>1.</sup> Im Sinne dieses Übereinkommens sind Einfuhrlizenzverfahren die Verwaltungsverfahren[^128] zur Durchführung von Einfuhrlizenzregelungen, bei denen die Vorlage eines Antrags oder anderer Unterlagen (ausser den für Zollzwecke verlangten Unterlagen) bei der zuständigen Behörde als Vorbedingung für die Einfuhr in das Zollgebiet des einführenden Mitglieds vorgeschrieben ist.
 
-<sup>2.</sup> Die Mitglieder stellen sicher, dass die Verwaltungsverfahren zur Durchführung von Einfuhrlizenzregelungen mit den einschlägigen Bestimmungen des GATT 1994 einschliesslich seiner Anhänge und Protokolle in der Auslegung durch dieses Übereinkommen übereinstimmen, damit Handelsverzerrungen vermieden werden, die sich aus einer unangemessenen Anwendung dieser Verfahren ergeben können, wobei die Ziele der wirtschaftlichen Entwicklung und die Finanz- und Handelsbedürfnisse der Entwicklungsland-Mitglieder[^128] zu berücksichtigen sind.
+<sup>2.</sup> Die Mitglieder stellen sicher, dass die Verwaltungsverfahren zur Durchführung von Einfuhrlizenzregelungen mit den einschlägigen Bestimmungen des GATT 1994 einschliesslich seiner Anhänge und Protokolle in der Auslegung durch dieses Übereinkommen übereinstimmen, damit Handelsverzerrungen vermieden werden, die sich aus einer unangemessenen Anwendung dieser Verfahren ergeben können, wobei die Ziele der wirtschaftlichen Entwicklung und die Finanz- und Handelsbedürfnisse der Entwicklungsland-Mitglieder[^129] zu berücksichtigen sind.
 
 <sup>3.</sup> Die Regeln für Einfuhrlizenzverfahren müssen in ihrer Anwendung neutral sein und in angemessener und gerechter Weise gehandhabt werden.
 
-- 4. a) Die Regeln und alle Angaben über die Verfahren der Antragstellung einschliesslich der Personen, Firmen und Institutionen, die Anträge stellen können, der betreffenden Verwaltungsstelle(n) sowie der Listen lizenzpflichtiger Waren werden in den Quellen, die dem in Artikel 4 vorgesehenen Ausschuss für Einfuhrlizenzverfahren (in diesem Übereinkommen «Ausschuss» genannt) notifiziert werden, in einer Art und Weise veröffentlicht, die den Regierungen[^129] und dem Handel die Möglichkeit gibt, davon Kenntnis zu nehmen. Die Veröffentlichung erfolgt, soweit möglich, 21 Tage vor dem Zeitpunkt des Inkrafttretens des Einfuhrlizenzverfahrens, in keinem Fall jedoch nach dem Zeitpunkt seines Inkrafttretens. Alle Ausnahmen, Abweichungen oder Änderungen in bezug auf die Regeln für Lizenzverfahren oder die Liste der einfuhrlizenzpflichtigen Waren werden ebenfalls innerhalb der vorgenannten Frist in der gleichen Art und Weise veröffentlicht. Eine Kopie dieser Veröffentlichungen wird auch dem Sekretariat zur Verfügung gestellt.
+- 4. a) Die Regeln und alle Angaben über die Verfahren der Antragstellung einschliesslich der Personen, Firmen und Institutionen, die Anträge stellen können, der betreffenden Verwaltungsstelle(n) sowie der Listen lizenzpflichtiger Waren werden in den Quellen, die dem in Artikel 4 vorgesehenen Ausschuss für Einfuhrlizenzverfahren (in diesem Übereinkommen «Ausschuss» genannt) notifiziert werden, in einer Art und Weise veröffentlicht, die den Regierungen[^130] und dem Handel die Möglichkeit gibt, davon Kenntnis zu nehmen. Die Veröffentlichung erfolgt, soweit möglich, 21 Tage vor dem Zeitpunkt des Inkrafttretens des Einfuhrlizenzverfahrens, in keinem Fall jedoch nach dem Zeitpunkt seines Inkrafttretens. Alle Ausnahmen, Abweichungen oder Änderungen in bezug auf die Regeln für Lizenzverfahren oder die Liste der einfuhrlizenzpflichtigen Waren werden ebenfalls innerhalb der vorgenannten Frist in der gleichen Art und Weise veröffentlicht. Eine Kopie dieser Veröffentlichungen wird auch dem Sekretariat zur Verfügung gestellt.
 - b) Mitgliedern, die schriftliche Stellungnahmen abgeben wollen, wird auf Antrag die Möglichkeit gegeben, diese Stellungnahmen zu erörtern. Das betroffene Mitglied hat diese Stellungnahmen und die Ergebnisse der Erörterung gebührend zu berücksichtigen.
 
 <sup>5.</sup> Die Antragsformulare und gegebenenfalls die Verlängerungsformulare werden so einfach wie möglich gestaltet. Unterlagen und Angaben, die für die ordnungsgemässe Durchführung der Lizenzregelung für unbedingt notwendig gehalten werden, können bei der Antragstellung angefordert werden.
@@ -4738,13 +4740,13 @@ kommen wie folgt überein:
 
 <sup>11.</sup> Dieses Übereinkommen verpflichtet ein Mitglied nicht zur Preisgabe vertraulicher Auskünfte, deren Veröffentlichung die Durchführung der Rechtsvorschriften behindern oder sonst dem öffentlichen Interesse zuwiderlaufen oder die legitimen wirtschaftlichen Interessen bestimmter öffentlicher oder privater Unternehmen schädigen würde.
 
-###### Art. 2 Automatische Einfuhrlizenzverfahren[^130]
+###### Art. 2 Automatische Einfuhrlizenzverfahren[^131]
 
 <sup>1.</sup> Automatische Einfuhrlizenzverfahren sind Einfuhrlizenzverfahren, bei denen die Anträge in allen Fällen genehmigt werden und die mit Absatz 2 Buchstabe a in Einklang stehen.
 
 <sup>2.</sup>
 
-Die folgenden Bestimmungen[^131] gelten zusätzlich zu Artikel 1 Absätze 1–11 und Absatz 1 dieses Artikels für automatische Einfuhrlizenzverfahren:
+Die folgenden Bestimmungen[^132] gelten zusätzlich zu Artikel 1 Absätze 1–11 und Absatz 1 dieses Artikels für automatische Einfuhrlizenzverfahren:
 
 - a)
   Automatische Lizenzverfahren dürfen nicht so gehandhabt werden, dass sie beschränkende Auswirkungen auf die unter automatische Lizenzverfahren fallenden Einfuhren haben. Automatische Lizenzverfahren gelten als handelsbeschränkend, es sei denn, dass unter anderem:
@@ -4778,7 +4780,7 @@ Die folgenden Bestimmungen[^131] gelten zusätzlich zu Artikel 1 Absätze 1–11
 - h) Die Mitglieder dürfen bei der Verwaltung von Kontingenten nicht verhindern, dass Einfuhren entsprechend den erteilten Lizenzen getätigt werden, und die volle Ausnutzung der Kontingente nicht erschweren.
 - i) Bei der Lizenzerteilung berücksichtigen die Mitglieder, dass es wünschenswert ist, Lizenzen für die betreffenden Waren in wirtschaftlich sinnvollen Mengen zu erteilen.
 - j) Bei der Zuteilung von Lizenzen sollten die Mitglieder die früheren Einfuhren des Antragstellers in Betracht ziehen. In diesem Zusammenhang ist zu berücksichtigen, ob die den Antragstellern erteilten Lizenzen in einem nicht weit zurückliegenden repräsentativen Zeitraum voll ausgenutzt worden sind. Sind Lizenzen nicht voll ausgenutzt worden, so prüfen die Mitglieder die Gründe hierfür und berücksichtigen diese bei der Zuteilung von neuen Lizenzen. Es ist auch auf eine angemessene Zuteilung von Lizenzen an neue Importeure zu achten, wobei zu berücksichtigen ist, dass es wünschenswert ist, Lizenzen für Waren in wirtschaftlich sinnvollen Mengen zu erteilen. In dieser Hinsicht sollen Importeure, die Waren mit Ursprung in Entwicklungsland-Mitgliedern, insbesondere den am wenigsten entwickelten, einführen, besondere Beachtung finden.
-- k) Sind durch Lizenzverfahren verwaltete Kontingente nicht auf die Lieferländer aufgeteilt, so können die Lizenzinhaber[^132] die Einfuhrquellen frei wählen. Sind die Kontingente auf die Lieferländer aufgeteilt, so ist in der Lizenz eindeutig anzugeben, für welches Land oder welche Länder sie gilt.
+- k) Sind durch Lizenzverfahren verwaltete Kontingente nicht auf die Lieferländer aufgeteilt, so können die Lizenzinhaber[^133] die Einfuhrquellen frei wählen. Sind die Kontingente auf die Lieferländer aufgeteilt, so ist in der Lizenz eindeutig anzugeben, für welches Land oder welche Länder sie gilt.
 - l) Gemäss Artikel 1 Absatz 8 können bei späteren Lizenzzuteilungen ausgleichende Anpassungen vorgenommen werden, wenn die Einfuhren eine frühere Lizenzmenge überschreiten.
 
 ###### Art. 4 Institutionen
@@ -4816,7 +4818,7 @@ Für Konsultationen und für die Streitbeilegung in allen mit dem Funktionieren 
 
 <sup>1.</sup> Der Ausschuss überprüft so oft wie notwendig, mindestens aber alle zwei Jahre, die Durchführung und das Funktionieren dieses Übereinkommens unter Berücksichtigung seiner Ziele und der darin enthaltenen Rechte und Pflichten.
 
-<sup>2.</sup> Als Grundlage für die Überprüfung durch den Ausschuss bereitet das Sekretariat einen Tatsachenbericht aufgrund der gemäss Artikel 5 erteilten Auskünfte, der Antworten auf die jährlichen Fragebogen über Einfuhrlizenzverfahren[^133] und anderer ihm verfügbarer einschlägiger zuverlässiger Auskünfte vor. Dieser Bericht enthält eine übersichtliche Darstellung der vorgenannten Angaben, aus der insbesondere alle Änderungen oder Entwicklungen während des Überprüfungszeitraums hervorgehen, sowie weitere vom Ausschuss vereinbarte Auskünfte.
+<sup>2.</sup> Als Grundlage für die Überprüfung durch den Ausschuss bereitet das Sekretariat einen Tatsachenbericht aufgrund der gemäss Artikel 5 erteilten Auskünfte, der Antworten auf die jährlichen Fragebogen über Einfuhrlizenzverfahren[^134] und anderer ihm verfügbarer einschlägiger zuverlässiger Auskünfte vor. Dieser Bericht enthält eine übersichtliche Darstellung der vorgenannten Angaben, aus der insbesondere alle Änderungen oder Entwicklungen während des Überprüfungszeitraums hervorgehen, sowie weitere vom Ausschuss vereinbarte Auskünfte.
 
 <sup>3.</sup> Die Mitglieder verpflichten sich, den jährlichen Fragebogen über Einfuhrlizenzverfahren umgehend und vollständig auszufüllen.
 
@@ -4848,7 +4850,7 @@ Die Mitglieder kommen wie folgt überein:
 - a)
   1. eine Regierung oder öffentliche Körperschaft im Gebiet eines Mitglieds (in diesem Übereinkommen «Regierung» genannt) eine finanzielle Beihilfe leistet, d. h. wenn:
   - i) diese Praktik der Regierung einen direkten Transfer von Geldern (z. B. Zuschüsse, Kredite und Kapitalbeteiligungen) oder potentielle direkte Transfers von Geldern oder Verbindlichkeiten (z. B. Kreditbürgschaften) beinhaltet;
-  - ii) die Regierung auf normalerweise zu entrichtende Abgaben verzichtet oder diese nicht erhebt (z. B. Steueranreize wie Steuergutschriften)[^134];
+  - ii) die Regierung auf normalerweise zu entrichtende Abgaben verzichtet oder diese nicht erhebt (z. B. Steueranreize wie Steuergutschriften)[^135];
   - iii) die Regierung Waren oder Dienstleistungen, die nicht zur allgemeinen Infrastruktur gehören, zur Verfügung stellt oder Waren aufkauft;
   - iv) die Regierung Zahlungen an einen Fördermechanismus leistet oder eine private Einrichtung mit der Wahrnehmung einer oder mehrerer der in i–iii genannten Aufgaben, die normalerweise der Regierung obliegen, betraut oder dazu anweist und sich diese Praktik in keiner Weise von den Praktiken unterscheidet, die normalerweise von den Regierungen ausgeübt werden;
 
@@ -4867,8 +4869,8 @@ und
 2.1 Ob es sich bei einer Subvention nach Artikel 1 Absatz 1 um eine spezifische Subvention für ein Unternehmen oder einen Wirtschaftszweig oder eine Gruppe von Unternehmen oder Wirtschaftszweigen (in diesem Übereinkommen als «bestimmte Unternehmen» bezeichnet) im Zuständigkeitsbereich der gewährenden Behörde handelt, wird nach folgenden Grundsätzen bestimmt:
 
 - a) Beschränkt die gewährende Behörde oder die Gesetzgebung, nach der sich die gewährende Behörde richtet, den Zugang zu einer Subvention ausdrücklich auf bestimmte Unternehmen, so handelt es sich um eine spezifische Subvention.
-- b) Stellt die gewährende Behörde oder die Gesetzgebung, nach der sich die gewährende Behörde richtet, objektive Kriterien oder Bedingungen[^135] für den Anspruch auf die Subvention und deren Höhe auf, so ist die Spezifizität nicht gegeben, sofern der Anspruch automatisch besteht und die Kriterien und Bedingungen genau eingehalten werden. Diese müssen durch Gesetz, Verordnung oder andere amtliche Texte klar festgelegt sein, damit eine Nachprüfung möglich ist.
-- c) Bestehen ungeachtet des Anscheins der Nichtspezifizität, der sich aufgrund der Anwendung der Grundsätze nach den Buchstaben a und b ergibt, Gründe zu der Annahme, dass es sich in Wirklichkeit um eine spezifische Subvention handeln könnte, so können andere Faktoren in Betracht gezogen <br> werden. Diese Faktoren umfassen die Inanspruchnahme eines Subventionsprogramms durch eine begrenzte Anzahl bestimmter Unternehmen, die vorwiegende Inanspruchnahme durch bestimmte Unternehmen, die Gewährung unverhältnismässig hoher Subventionsbeträge an bestimmte Unternehmen und die Art und Weise, in der die gewährende Behörde bei der Entscheidung über die Gewährung einer Subvention[^136] von ihrem Ermessen Gebrauch gemacht hat. Bei der Anwendung dieses Buchstabens muss berücksichtigt werden, bis zu welchem Grade die Wirtschaftstätigkeit im Zuständigkeitsbereich der gewährenden Behörde diversifiziert ist und wie lange das Subventionsprogramm bereits angewandt wird.
+- b) Stellt die gewährende Behörde oder die Gesetzgebung, nach der sich die gewährende Behörde richtet, objektive Kriterien oder Bedingungen[^136] für den Anspruch auf die Subvention und deren Höhe auf, so ist die Spezifizität nicht gegeben, sofern der Anspruch automatisch besteht und die Kriterien und Bedingungen genau eingehalten werden. Diese müssen durch Gesetz, Verordnung oder andere amtliche Texte klar festgelegt sein, damit eine Nachprüfung möglich ist.
+- c) Bestehen ungeachtet des Anscheins der Nichtspezifizität, der sich aufgrund der Anwendung der Grundsätze nach den Buchstaben a und b ergibt, Gründe zu der Annahme, dass es sich in Wirklichkeit um eine spezifische Subvention handeln könnte, so können andere Faktoren in Betracht gezogen <br> werden. Diese Faktoren umfassen die Inanspruchnahme eines Subventionsprogramms durch eine begrenzte Anzahl bestimmter Unternehmen, die vorwiegende Inanspruchnahme durch bestimmte Unternehmen, die Gewährung unverhältnismässig hoher Subventionsbeträge an bestimmte Unternehmen und die Art und Weise, in der die gewährende Behörde bei der Entscheidung über die Gewährung einer Subvention[^137] von ihrem Ermessen Gebrauch gemacht hat. Bei der Anwendung dieses Buchstabens muss berücksichtigt werden, bis zu welchem Grade die Wirtschaftstätigkeit im Zuständigkeitsbereich der gewährenden Behörde diversifiziert ist und wie lange das Subventionsprogramm bereits angewandt wird.
 
 2.2 Eine Subvention, die auf bestimmte Unternehmen innerhalb eines genau bezeichneten geographischen Gebiets im Zuständigkeitsbereich der gewährenden Behörde beschränkt ist, ist eine spezifische Subvention. Es besteht Einigkeit darüber, dass die Festsetzung oder Änderung allgemein geltender Steuersätze durch alle dazu befugten Regierungsebenen nicht als spezifische Subvention im Sinne dieses Übereinkommens angesehen wird.
 
@@ -4882,7 +4884,7 @@ und
 
 3.1 Unter Vorbehalt der Bestimmungen des Übereinkommens über die Landwirtschaft sind folgende Subventionen im Sinne von Artikel 1 verboten:
 
-- a) Subventionen, die gesetzlich oder tatsächlich[^137] entweder für sich allein oder als eine von mehreren anderen Bedingungen einschliesslich der in Anhang I[^138] genannten Bedingungen von der Ausfuhrleistung abhängig sind;
+- a) Subventionen, die gesetzlich oder tatsächlich[^138] entweder für sich allein oder als eine von mehreren anderen Bedingungen einschliesslich der in Anhang I[^139] genannten Bedingungen von der Ausfuhrleistung abhängig sind;
 - b) Subventionen, die entweder für sich allein oder als eine von mehreren anderen Bedingungen davon abhängig sind, dass einheimische Waren Vorrang vor eingeführten Waren erhalten.
 
 3.2 Ein Mitglied darf Subventionen nach Absatz 1 weder gewähren noch beibehalten.
@@ -4895,9 +4897,9 @@ und
 
 4.3 Nach dem Ersuchen um Konsultationen nach Absatz 1 wird das Mitglied, von dem angenommen wird, dass es die betreffende Subvention gewährt oder beibehält, so bald wie möglich die Konsultationen aufnehmen. Zweck der Konsultationen ist es, den Sachverhalt zu klären und zu einer einvernehmlichen Lösung zu gelangen.
 
-4.4 Wird innerhalb von 30 Tagen[^139] nach dem Ersuchen um Konsultationen keine einvernehmliche Lösung erzielt, so kann jedes Mitglied, das Partei bei diesen Konsultationen ist, die Angelegenheit zwecks unverzüglicher Einsetzung einer Sondergruppe vor das Streitbeilegungsorgan (in diesem Übereinkommen «DSB» genannt) bringen, es sei denn, das DSB beschliesst durch Konsens, keine Sondergruppe einzusetzen.
+4.4 Wird innerhalb von 30 Tagen[^140] nach dem Ersuchen um Konsultationen keine einvernehmliche Lösung erzielt, so kann jedes Mitglied, das Partei bei diesen Konsultationen ist, die Angelegenheit zwecks unverzüglicher Einsetzung einer Sondergruppe vor das Streitbeilegungsorgan (in diesem Übereinkommen «DSB» genannt) bringen, es sei denn, das DSB beschliesst durch Konsens, keine Sondergruppe einzusetzen.
 
-4.5 Nach ihrer Einsetzung kann die Sondergruppe die Ständige Sachverständigengruppe[^140] (in diesem Übereinkommen «PGE» genannt) um Hilfe bei der Klärung der Frage bitten, ob die betreffende Massnahme eine verbotene Subvention darstellt. Auf entsprechenden Antrag prüft die PGE unverzüglich die Beweise für das Bestehen und die Art der betreffenden Massnahme und gibt dem Mitglied, das diese Massnahme anwendet oder beibehält, Gelegenheit, nachzuweisen, dass die betreffende Massnahme keine verbotene Subvention darstellt. Die PGE legt ihre Schlussfolgerungen der Sondergruppe innerhalb einer von dieser festgelegten Frist vor. Die Schlussfolgerungen der PGE zu der Frage, ob die betreffende Massnahme eine verbotene Subvention darstellt oder nicht, werden von der Sondergruppe ohne Änderung angenommen.
+4.5 Nach ihrer Einsetzung kann die Sondergruppe die Ständige Sachverständigengruppe[^141] (in diesem Übereinkommen «PGE» genannt) um Hilfe bei der Klärung der Frage bitten, ob die betreffende Massnahme eine verbotene Subvention darstellt. Auf entsprechenden Antrag prüft die PGE unverzüglich die Beweise für das Bestehen und die Art der betreffenden Massnahme und gibt dem Mitglied, das diese Massnahme anwendet oder beibehält, Gelegenheit, nachzuweisen, dass die betreffende Massnahme keine verbotene Subvention darstellt. Die PGE legt ihre Schlussfolgerungen der Sondergruppe innerhalb einer von dieser festgelegten Frist vor. Die Schlussfolgerungen der PGE zu der Frage, ob die betreffende Massnahme eine verbotene Subvention darstellt oder nicht, werden von der Sondergruppe ohne Änderung angenommen.
 
 4.6 Die Sondergruppe legt ihren Schlussbericht den Streitparteien vor. Der Bericht wird innerhalb von 90 Tagen nach der Einsetzung und der Festlegung des Mandats der Sondergruppe an alle Mitglieder verteilt.
 
@@ -4905,11 +4907,11 @@ und
 
 4.8 Der Bericht der Sondergruppe wird innerhalb von 30 Tagen nach seiner Verteilung an alle Mitglieder vom DSB angenommen, es sei denn, eine der Streitparteien notifiziert dem DSB förmlich ihren Entschluss, Einspruch zu erheben, oder das DSB beschliesst durch Konsens, den Bericht nicht anzunehmen.
 
-4.9 Wird gegen den Bericht der Sondergruppe Einspruch erhoben, so entscheidet das Einspruchsgremium innerhalb von 30 Tagen nach dem Tag, an dem die Streitpartei ihre Absicht, Einspruch zu erheben, förmlich notifiziert. Ist das Einspruchsgremium der Auffassung, dass es seinen Bericht nicht innerhalb von 30 Tagen vorlegen kann, so unterrichtet es das DSB schriftlich über die Gründe für die Verzögerung unter Angabe der voraussichtlichen Frist, innerhalb deren es den Bericht vorlegen wird. In keinem Fall darf das Verfahren 60 Tage überschreiten. Der Bericht des Einspruchsgremiums wird vom DSB angenommen und von den Streitparteien vorbehaltlos akzeptiert, es sei denn, das DSB beschliesst innerhalb von 20 Tagen nach dessen Verteilung an die Mitglieder[^141] durch Konsens, den Bericht des Einspruchsgremiums nicht anzunehmen.
+4.9 Wird gegen den Bericht der Sondergruppe Einspruch erhoben, so entscheidet das Einspruchsgremium innerhalb von 30 Tagen nach dem Tag, an dem die Streitpartei ihre Absicht, Einspruch zu erheben, förmlich notifiziert. Ist das Einspruchsgremium der Auffassung, dass es seinen Bericht nicht innerhalb von 30 Tagen vorlegen kann, so unterrichtet es das DSB schriftlich über die Gründe für die Verzögerung unter Angabe der voraussichtlichen Frist, innerhalb deren es den Bericht vorlegen wird. In keinem Fall darf das Verfahren 60 Tage überschreiten. Der Bericht des Einspruchsgremiums wird vom DSB angenommen und von den Streitparteien vorbehaltlos akzeptiert, es sei denn, das DSB beschliesst innerhalb von 20 Tagen nach dessen Verteilung an die Mitglieder[^142] durch Konsens, den Bericht des Einspruchsgremiums nicht anzunehmen.
 
-4.10 Wird die Empfehlung des DSB innerhalb der von der Sondergruppe festgesetzten Frist, die mit dem Tag der Annahme des Berichts der Sondergruppe bzw. des Berichts des Einspruchsgremiums beginnt, nicht befolgt, so ermächtigt das DSB das beschwerdeführende Mitglied, angemessene[^142] Gegenmassnahmen zu treffen, es sei denn, das DSB beschliesst durch Konsens, den Antrag zurückzuweisen.
+4.10 Wird die Empfehlung des DSB innerhalb der von der Sondergruppe festgesetzten Frist, die mit dem Tag der Annahme des Berichts der Sondergruppe bzw. des Berichts des Einspruchsgremiums beginnt, nicht befolgt, so ermächtigt das DSB das beschwerdeführende Mitglied, angemessene[^143] Gegenmassnahmen zu treffen, es sei denn, das DSB beschliesst durch Konsens, den Antrag zurückzuweisen.
 
-4.11 Beantragt eine Streitpartei ein Schiedsverfahren gemäss Artikel 22 Absatz 6 der Streitbeilegungsvereinbarung («DSU»)[^143], so bestimmt der Schiedsrichter, ob die Gegenmassnahmen angemessen sind[^144].
+4.11 Beantragt eine Streitpartei ein Schiedsverfahren gemäss Artikel 22 Absatz 6 der Streitbeilegungsvereinbarung («DSU»)[^144], so bestimmt der Schiedsrichter, ob die Gegenmassnahmen angemessen sind[^145].
 
 4.12 Für Streitfälle, die nach diesem Artikel behandelt werden, betragen die Fristen, ausser wenn in diesem Artikel besondere Fristen vorgeschrieben sind, die Hälfte der nach der DSU für die Behandlung solcher Streitfälle vorgeschriebenen Fristen.
 
@@ -4919,20 +4921,20 @@ und
 
 Kein Mitglied soll durch die Verwendung von Subventionen gemäss Artikel 1 Absätze 1 und 2 nachteilige Auswirkungen auf die Interessen anderer Mitglieder verursachen, d. h.:
 
-- a) die Schädigung eines inländischen Wirtschaftszweigs eines anderen Mitglieds[^145];
-- b) eine Zunichtemachung oder Schmälerung der einem anderen Mitglied mittelbar oder unmittelbar aus dem GATT 1994 erwachsenden Vorteile, insbesondere der Vorteile aus den gemäss Artikel II des GATT 1994 gebundenen Zugeständnissen[^146];
-- c) eine ernsthafte Schädigung der Interessen eines anderen Mitglieds[^147].
+- a) die Schädigung eines inländischen Wirtschaftszweigs eines anderen Mitglieds[^146];
+- b) eine Zunichtemachung oder Schmälerung der einem anderen Mitglied mittelbar oder unmittelbar aus dem GATT 1994 erwachsenden Vorteile, insbesondere der Vorteile aus den gemäss Artikel II des GATT 1994 gebundenen Zugeständnissen[^147];
+- c) eine ernsthafte Schädigung der Interessen eines anderen Mitglieds[^148].
 
-Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnissen, die nach Artikel 13 des Übereinkommens über die Landwirtschaft[^148] beibehalten werden.
+Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnissen, die nach Artikel 13 des Übereinkommens über die Landwirtschaft[^149] beibehalten werden.
 
 ###### Art. 6 Ernsthafte Schädigung
 
 6.1 Eine ernsthafte Schädigung im Sinne von Artikel 5 Buchstabe c liegt vor, wenn
 
-- a) die wertmässige Subventionierung[^149] einer Ware insgesamt 5 Prozent[^150] überschreitet;
+- a) die wertmässige Subventionierung[^150] einer Ware insgesamt 5 Prozent[^151] überschreitet;
 - b) Subventionen zur Deckung von Betriebsverlusten eines Wirtschaftszweigs gewährt werden;
 - c) Subventionen zur Deckung von Betriebsverlusten eines Unternehmens gewährt werden, ausgenommen einmalige, nicht wiederkehrende Massnahmen, die für dieses Unternehmen nicht wiederholt werden können und nur getroffen werden, um Zeit für die Entwicklung langfristiger Lösungen zu gewinnen und akute soziale Probleme zu vermeiden;
-- d) ein direkter Schuldenerlass gewährt wird, d. h. Erlass von Schulden gegenüber der Regierung und Zuschüsse zur Schuldenrückzahlung[^151].
+- d) ein direkter Schuldenerlass gewährt wird, d. h. Erlass von Schulden gegenüber der Regierung und Zuschüsse zur Schuldenrückzahlung[^152].
 
 6.2 Ungeachtet der Bestimmungen von Absatz 1 besteht keine ernsthafte Schädigung, wenn das subventionierende Mitglied nachweist, dass die betreffende Subvention keine der in Absatz 3 aufgezählten Auswirkungen zur Folge hatte.
 
@@ -4941,7 +4943,7 @@ Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnisse
 - a) Die Subvention wirkt sich in einer Verdrängung oder Verhinderung von Einfuhren einer gleichartigen Ware eines anderen Mitglieds auf den Markt des subventionierenden Mitglieds aus;
 - b) die Subvention wirkt sich in einer Verdrängung oder Verhinderung von Ausfuhren einer gleichartigen Ware eines anderen Mitglieds nach einem Drittlandmarkt aus;
 - c) die Subvention wirkt sich in einer bedeutenden Preisunterbietung durch die subventionierte Ware im Vergleich zum Preis einer gleichartigen Ware eines anderen Mitglieds auf demselben Markt oder in erheblichem Preisdruck, Preisrückgang oder Absatzverlust auf demselben Markt aus;
-- d) die Subvention wirkt sich in einer Zunahme des Weltmarktanteils des subventionierenden Mitglieds bei einem bestimmten subventionierten Grunderzeugnis oder einer subventionierten Ware[^152] im Vergleich zu ihrem durchschnittlichen Anteil während des vorangegangenen Dreijahreszeitraums aus, wobei diese Zunahme einer Tendenz entspricht, die über den Zeitraum, in dem Subventionen gewährt wurden, angehalten hat.
+- d) die Subvention wirkt sich in einer Zunahme des Weltmarktanteils des subventionierenden Mitglieds bei einem bestimmten subventionierten Grunderzeugnis oder einer subventionierten Ware[^153] im Vergleich zu ihrem durchschnittlichen Anteil während des vorangegangenen Dreijahreszeitraums aus, wobei diese Zunahme einer Tendenz entspricht, die über den Zeitraum, in dem Subventionen gewährt wurden, angehalten hat.
 
 6.4 Im Sinne von Absatz 3 Buchstabe b umfasst die Verdrängung oder Verhinderung von Ausfuhren alle Fälle, in denen vorbehaltlich der Bestimmungen von Absatz 7 nachgewiesen wurde, dass (über einen angemessenen repräsentativen Zeitraum, der ausreicht, um eine eindeutige Tendenz in der Marktentwicklung bei der betreffenden Ware nachzuweisen, und unter normalen Umständen mindestens ein Jahr beträgt) eine Änderung der relativen Marktanteile zum Nachteil nichtsubventionierter gleichartiger Waren eingetreten ist. Die «Änderung der relativen Marktanteile» umfasst folgende Situationen: a) der Marktanteil der subventionierten Ware nimmt zu; b) der Marktanteil der subventionierten Ware bleibt unverändert unter Umständen, unter denen er ohne Subvention zurückgegangen wäre; c) der Marktanteil der subventionierten Ware geht zurück, jedoch langsamer, als dies ohne Subvention der Fall gewesen wäre.
 
@@ -4949,7 +4951,7 @@ Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnisse
 
 6.6 Jedes Mitglied, das eine auf seinem Markt eingetretene ernsthafte Schädigung geltend macht, stellt vorbehaltlich des Absatzes 3 von Anhang V den Streitparteien gemäss Artikel 7 und der nach Artikel 7 Absatz 4 eingesetzten Sondergruppe alle einschlägigen Informationen zur Verfügung, die es über die Änderung der Marktanteile der Streitparteien sowie über die Preise der betreffenden Waren erhalten kann.
 
-6.7 Eine Verdrängung oder Verhinderung nach Absatz 3, die zu einer ernsthaften Schädigung führt, entsteht nicht, wenn während des betreffenden Zeitraums einer der folgenden Umstände vorliegt[^153]:
+6.7 Eine Verdrängung oder Verhinderung nach Absatz 3, die zu einer ernsthaften Schädigung führt, entsteht nicht, wenn während des betreffenden Zeitraums einer der folgenden Umstände vorliegt[^154]:
 
 - a) Verbot oder Beschränkung der Ausfuhr der gleichartigen Ware aus dem beschwerdeführenden Mitgliedstaat oder der Einfuhr aus dem beschwerdeführenden Mitgliedstaat auf den betreffenden Drittlandmarkt;
 - b) Entscheidung einer einführenden Regierung, die bei der betreffenden Ware ein Handelsmonopol besitzt oder staatlichen Handel betreibt, Einfuhren aus dem beschwerdeführenden Mitgliedstaat aus nichtkommerziellen Gründen in ein anderes Land oder andere Länder zu verlagern;
@@ -4960,43 +4962,43 @@ Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnisse
 
 6.8 Falls die in Absatz 7 genannten Umstände nicht vorliegen, sollte aufgrund der der Sondergruppe vorgelegten oder der von ihr eingeholten Informationen, einschliesslich der gemäss Anhang V vorgelegten Information, festgestellt werden, ob eine ernsthafte Schädigung besteht.
 
-6.9 Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnissen, die nach Artikel 13 des Übereinkommens über die Landwirtschaft[^154] beibehalten werden.
+6.9 Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnissen, die nach Artikel 13 des Übereinkommens über die Landwirtschaft[^155] beibehalten werden.
 
 ###### Art. 7 Abhilfemassnahmen
 
-7.1 Hat ein Mitglied unter Vorbehalt von Artikel 13 des Übereinkommens über die Landwirtschaft[^155] Grund zu der Annahme, dass eine Subvention gemäss Artikel 1, die von einem anderen Mitglied gewährt oder beibehalten wird, zu einer Schädigung seines inländischen Wirtschaftszweigs, zur Zunichtemachung oder Schmälerung oder zu einer ernsthaften Schädigung seiner Interessen führt, so kann dieses Mitglied um Konsultationen mit dem anderen Mitglied ersuchen.
+7.1 Hat ein Mitglied unter Vorbehalt von Artikel 13 des Übereinkommens über die Landwirtschaft[^156] Grund zu der Annahme, dass eine Subvention gemäss Artikel 1, die von einem anderen Mitglied gewährt oder beibehalten wird, zu einer Schädigung seines inländischen Wirtschaftszweigs, zur Zunichtemachung oder Schmälerung oder zu einer ernsthaften Schädigung seiner Interessen führt, so kann dieses Mitglied um Konsultationen mit dem anderen Mitglied ersuchen.
 
-7.2 Jedes Ersuchen um Konsultationen gemäss Absatz 1 muss Angaben zu den verfügbaren Beweisen in bezug auf a) das Bestehen und die Art der betreffenden Subvention und b) die Schädigung des inländischen Wirtschaftszweigs oder die Zunichtemachung bzw. Schmälerung oder die ernsthafte Schädigung[^156] der Interessen des Mitglieds, das um Konsultationen ersucht, enthalten.
+7.2 Jedes Ersuchen um Konsultationen gemäss Absatz 1 muss Angaben zu den verfügbaren Beweisen in bezug auf a) das Bestehen und die Art der betreffenden Subvention und b) die Schädigung des inländischen Wirtschaftszweigs oder die Zunichtemachung bzw. Schmälerung oder die ernsthafte Schädigung[^157] der Interessen des Mitglieds, das um Konsultationen ersucht, enthalten.
 
 7.3 Nach dem Ersuchen um Konsultationen nach Absatz 1 wird das Mitglied, von dem angenommen wird, dass es die betreffende Subvention gewährt oder beibehält, so bald wie möglich die Konsultationen aufnehmen. Zweck der Konsultationen ist es, den Sachverhalt zu klären und zu einer einvernehmlichen Lösung zu gelangen.
 
-7.4 Führen die Konsultationen nicht innerhalb von 60 Tagen[^157] zu einer einvernehmlichen Lösung, so kann jedes Mitglied, das Partei bei diesen Konsultationen ist, die Angelegenheit zwecks Einsetzung einer Sondergruppe vor das DSB bringen, es sei denn, das DSB beschliesst durch Konsens, keine Sondergruppe einzusetzen. Die Zusammensetzung der Sondergruppe und ihr Mandat werden innerhalb von 15 Tagen nach dem Zeitpunkt ihrer Einsetzung festgelegt.
+7.4 Führen die Konsultationen nicht innerhalb von 60 Tagen[^158] zu einer einvernehmlichen Lösung, so kann jedes Mitglied, das Partei bei diesen Konsultationen ist, die Angelegenheit zwecks Einsetzung einer Sondergruppe vor das DSB bringen, es sei denn, das DSB beschliesst durch Konsens, keine Sondergruppe einzusetzen. Die Zusammensetzung der Sondergruppe und ihr Mandat werden innerhalb von 15 Tagen nach dem Zeitpunkt ihrer Einsetzung festgelegt.
 
 7.5 Die Sondergruppe prüft die Angelegenheit und legt ihren Schlussbericht den Streitparteien vor. Der Bericht wird innerhalb von 120 Tagen nach der Einsetzung und der Festlegung des Mandats der Sondergruppe an alle Mitglieder verteilt.
 
-7.6 Der Bericht der Sondergruppe wird innerhalb von 30 Tagen nach der Verteilung an alle Mitglieder vom DSB[^158] angenommen, es sei denn, eine der Streitparteien notifiziert dem DSB förmlich ihren Entschluss, Einspruch zu erheben, oder das DSB beschliesst durch Konsens, den Bericht nicht anzunehmen.
+7.6 Der Bericht der Sondergruppe wird innerhalb von 30 Tagen nach der Verteilung an alle Mitglieder vom DSB[^159] angenommen, es sei denn, eine der Streitparteien notifiziert dem DSB förmlich ihren Entschluss, Einspruch zu erheben, oder das DSB beschliesst durch Konsens, den Bericht nicht anzunehmen.
 
-7.7 Wird gegen den Bericht der Sondergruppe Einspruch erhoben, so entscheidet das Einspruchsgremium innerhalb von 60 Tagen nach dem Tag, an dem die Streitpartei ihre Absicht, Einspruch zu erheben, förmlich notifiziert. Ist das Einspruchsgremium der Auffassung, dass es seinen Bericht nicht innerhalb von 60 Tagen vorlegen kann, so unterrichtet es das DSB schriftlich über die Gründe für die Verzögerung unter Angabe der voraussichtlichen Frist, innerhalb deren es den Bericht vorlegen wird. In keinem Fall darf das Verfahren 90 Tage überschreiten. Der Bericht des Einspruchsgremiums wird vom DSB angenommen und von den Streitparteien vorbehaltlos akzeptiert, es sei denn, das DSB beschliesst innerhalb von 20 Tagen nach dessen Verteilung an die Mitglieder[^159] durch Konsens, den Bericht des Einspruchsgremiums nicht anzunehmen.
+7.7 Wird gegen den Bericht der Sondergruppe Einspruch erhoben, so entscheidet das Einspruchsgremium innerhalb von 60 Tagen nach dem Tag, an dem die Streitpartei ihre Absicht, Einspruch zu erheben, förmlich notifiziert. Ist das Einspruchsgremium der Auffassung, dass es seinen Bericht nicht innerhalb von 60 Tagen vorlegen kann, so unterrichtet es das DSB schriftlich über die Gründe für die Verzögerung unter Angabe der voraussichtlichen Frist, innerhalb deren es den Bericht vorlegen wird. In keinem Fall darf das Verfahren 90 Tage überschreiten. Der Bericht des Einspruchsgremiums wird vom DSB angenommen und von den Streitparteien vorbehaltlos akzeptiert, es sei denn, das DSB beschliesst innerhalb von 20 Tagen nach dessen Verteilung an die Mitglieder[^160] durch Konsens, den Bericht des Einspruchsgremiums nicht anzunehmen.
 
 7.8 Wird ein Bericht der Sondergruppe oder des Einspruchsgremiums angenommen, in dem festgestellt wird, dass eine Subvention zu nachteiligen Auswirkungen auf die Interessen eines anderen Mitglieds im Sinne von Artikel 5 geführt hat, so trifft das Mitglied, das die Subvention gewährt oder beibehält, geeignete Massnahmen, um die nachteiligen Auswirkungen zu beseitigen, oder nimmt die Subvention zurück.
 
 7.9 Trifft das Mitglied innerhalb von sechs Monaten nach dem Zeitpunkt, zu dem das DSB den Bericht der Sondergruppe oder des Einspruchsgremiums annimmt, keine geeigneten Massnahmen, um die nachteiligen Auswirkungen der Subvention zu beseitigen oder die Subvention zurückzunehmen, und wurde keine Vereinbarung über Ausgleichsmassnahmen getroffen, so ermächtigt das DSB das beschwerdeführende Mitglied, Gegenmassnahmen zu treffen, die dem Ausmass und der Art der festgestellten nachteiligen Auswirkungen angemessen sind, es sei denn, das DSB beschliesst durch Konsens, den Antrag zurückzuweisen.
 
-7.10 Beantragt eine Streitpartei ein Schiedsverfahren gemäss Artikel 22 Absatz 6 der DSU[^160], so bestimmt der Schiedsrichter, ob die Gegenmassnahmen dem Ausmass und der Art der festgestellten nachteiligen Auswirkungen angemessen sind.
+7.10 Beantragt eine Streitpartei ein Schiedsverfahren gemäss Artikel 22 Absatz 6 der DSU[^161], so bestimmt der Schiedsrichter, ob die Gegenmassnahmen dem Ausmass und der Art der festgestellten nachteiligen Auswirkungen angemessen sind.
 
 ## Teil IV: Nichtanfechtbare Subventionen
 
 ###### Art. 8 Feststellung nichtanfechtbarer Subventionen
 
-8.1 Folgende Subventionen gelten als nichtanfechtbar[^161]:
+8.1 Folgende Subventionen gelten als nichtanfechtbar[^162]:
 
 - a) Subventionen, die im Sinne von Artikel 2 nicht spezifisch sind;
 - b) Subventionen, die im Sinne von Artikel 2 spezifisch sind, aber alle in Absatz 2 Buchstaben a, b und c genannten Bedingungen erfüllen.
 
 8.2 Ungeachtet der Bestimmungen der Teile III und V sind folgende Subventionen nicht anfechtbar:
 
-- a) Beihilfen für Forschungstätigkeiten, die von Unternehmen oder Hochschul- sowie Forschungseinrichtungen auf der Grundlage von Verträgen mit Unternehmen durchgeführt werden, sofern[^162] [^163] [^164]:
-- die Beihilfe[^165] nicht mehr als 75 Prozent der Kosten für industrielle Forschung[^166] oder 50 Prozent der Kosten für vorwettbewerbliche Entwicklung[^167] [^168] deckt;
+- a) Beihilfen für Forschungstätigkeiten, die von Unternehmen oder Hochschul- sowie Forschungseinrichtungen auf der Grundlage von Verträgen mit Unternehmen durchgeführt werden, sofern[^163] [^164] [^165]:
+- die Beihilfe[^166] nicht mehr als 75 Prozent der Kosten für industrielle Forschung[^167] oder 50 Prozent der Kosten für vorwettbewerbliche Entwicklung[^168] [^169] deckt;
   und sich diese Beihilfe ausschliesslich beschränkt auf:
   - i) Personalkosten (Forscher, Techniker und anderes ausschliesslich für die Forschungstätigkeit beschäftigtes Hilfspersonal);
   - ii) Kosten für Instrumente, Ausrüstung, Grundstücke und Gebäude, die ausschliesslich und ständig (ausser wenn sie auf kommerzieller Grundlage bereitgestellt werden) für die Forschungstätigkeit benutzt werden;
@@ -5004,27 +5006,27 @@ Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnisse
   - iv) zusätzliche Gemeinkosten, die unmittelbar durch die Forschungstätigkeit entstehen;
   - v) andere Betriebskosten (wie für Material, Lieferungen und dergleichen), die unmittelbar durch die Forschungstätigkeit entstehen;
 - b)
-  Beihilfen für benachteiligte Regionen innerhalb des Gebiets eines Mitglieds, die gemäss einem allgemeinen Rahmen für die regionale Entwicklung[^169] gewährt werden und innerhalb der Fördergebiete (im Sinne von Artikel 2) nicht spezifisch sind, vorausgesetzt, dass:
+  Beihilfen für benachteiligte Regionen innerhalb des Gebiets eines Mitglieds, die gemäss einem allgemeinen Rahmen für die regionale Entwicklung[^170] gewährt werden und innerhalb der Fördergebiete (im Sinne von Artikel 2) nicht spezifisch sind, vorausgesetzt, dass:
   - i) jede benachteiligte Region ein genau bezeichnetes, geographisch zusammenhängendes Gebiet mit einer definierbaren wirtschaftlichen und administrativen Identität darstellt;
-  - ii) die Region auf der Grundlage neutraler und objektiver Kriterien[^170] als benachteiligt angesehen wird, aus denen hervorgeht, dass sich ihre Schwierigkeiten aus mehr als nur vorübergehenden Umständen ergeben. Die Kriterien müssen durch Gesetz, Verordnung oder andere amtliche Texte klar festgelegt sein, damit eine Nachprüfung möglich ist;
+  - ii) die Region auf der Grundlage neutraler und objektiver Kriterien[^171] als benachteiligt angesehen wird, aus denen hervorgeht, dass sich ihre Schwierigkeiten aus mehr als nur vorübergehenden Umständen ergeben. Die Kriterien müssen durch Gesetz, Verordnung oder andere amtliche Texte klar festgelegt sein, damit eine Nachprüfung möglich ist;
   - iii)
     die Kriterien einen Massstab zur Messung der wirtschaftlichen Entwicklung umfassen, der zumindest auf einem der folgenden Faktoren basiert:
     - – entweder das Pro-Kopf-Einkommen oder das Haushaltseinkommen pro Kopf oder das Pro-Kopf-BIP, das 85 Prozent des Durchschnitts des betreffenden Gebiets nicht überschreiten darf;
     - – die Arbeitslosenrate, die mindestens 110 Prozent des Durchschnitts des betreffenden Gebiets betragen muss;
 - gemessen über einen Zeitraum von drei Jahren; die Messung kann jedoch ein Mischwert sein und andere Faktoren einschliessen;
 - c)
-  Beihilfen zur Förderung der Anpassung bestehender Einrichtungen[^171] an neue Umweltvorschriften, die durch Gesetz und/oder Verordnungen erlassen werden und grössere Auflagen und finanzielle Belastungen für die Unternehmen zur Folge haben, vorausgesetzt, dass die Beihilfe:
+  Beihilfen zur Förderung der Anpassung bestehender Einrichtungen[^172] an neue Umweltvorschriften, die durch Gesetz und/oder Verordnungen erlassen werden und grössere Auflagen und finanzielle Belastungen für die Unternehmen zur Folge haben, vorausgesetzt, dass die Beihilfe:
   - i) eine einmalige, nicht wiederkehrende Massnahme darstellt;
   - ii) auf 20 Prozent der Kosten für die Anpassung begrenzt ist;
   - iii) die Kosten für Ersatz und Betrieb der geförderten Investition nicht deckt, die in vollem Umfang vom Unternehmen getragen werden müssen;
   - iv) unmittelbar an die vom Unternehmen geplante Verringerung der Umweltbeeinträchtigungen und -belastung geknüpft ist und im Verhältnis dazu steht und keine Einsparungen an Fabrikationskosten deckt, die erzielt werden können;
   - v) allen Unternehmen zur Verfügung steht, die die neuen Ausrüstungen und/oder Herstellungsverfahren einsetzen können.
 
-8.3 Ein Subventionsprogramm, für das die Bestimmungen von Absatz 2 geltend gemacht werden, wird vor seiner Durchführung dem Ausschuss gemäss Teil VII notifiziert. Jede Notifikation muss ausreichend genau sein, damit andere Mitglieder die Übereinstimmung des Programms mit den Bedingungen und Kriterien in den einschlägigen Bestimmungen von Absatz 2 beurteilen können. Die Mitglieder übermitteln dem Ausschuss ausserdem eine jährliche Fortschreibung dieser Notifikationen, wobei insbesondere Angaben über die Gesamtaufwendungen für jedes Programm und über Änderungen des Programms gemacht werden. Die anderen Mitglieder haben das Recht, Auskünfte über einzelne, im Rahmen des notifizierten Programms[^172] gewährte Subventionen zu verlangen.
+8.3 Ein Subventionsprogramm, für das die Bestimmungen von Absatz 2 geltend gemacht werden, wird vor seiner Durchführung dem Ausschuss gemäss Teil VII notifiziert. Jede Notifikation muss ausreichend genau sein, damit andere Mitglieder die Übereinstimmung des Programms mit den Bedingungen und Kriterien in den einschlägigen Bestimmungen von Absatz 2 beurteilen können. Die Mitglieder übermitteln dem Ausschuss ausserdem eine jährliche Fortschreibung dieser Notifikationen, wobei insbesondere Angaben über die Gesamtaufwendungen für jedes Programm und über Änderungen des Programms gemacht werden. Die anderen Mitglieder haben das Recht, Auskünfte über einzelne, im Rahmen des notifizierten Programms[^173] gewährte Subventionen zu verlangen.
 
 8.4 Auf Antrag eines Mitglieds überprüft das Sekretariat eine nach Absatz 3 vorgenommene Notifikation und verlangt von dem subventionierenden Mitglied gegebenenfalls zusätzliche Auskünfte über das notifizierte Programm, das überprüft wird. Das Sekretariat berichtet dem Ausschuss seine Feststellungen. Der Ausschuss überpüft auf Antrag unverzüglich die Feststellungen des Sekretariats (oder, falls keine Überprüfung durch das Sekretariat beantragt wurde, die Notifikation selbst), um zu ermitteln, ob die Bedingungen und Kriterien nach Absatz 2 nicht erfüllt wurden. Das Verfahren nach diesem Absatz wird spätestens bei der ersten planmässigen Sitzung des Ausschusses nach der Notifikation des Subventionsprogramms abgeschlossen, sofern zwischen der Notifikation und der planmässigen Sitzung des Ausschusses mindestens zwei Monate liegen. Das Überprüfungsverfahren nach diesem Absatz findet auf Antrag auch Anwendung auf erhebliche Änderungen eines Programms, die mit der jährlichen Fortschreibung nach Absatz 3 notifiziert werden.
 
-8.5 Auf Antrag eines Mitglieds wird die vom Ausschuss durchgeführte Ermittlung gemäss Absatz 4 oder die Nichtermittlung sowie die Nichteinhaltung der Bedingungen des notifizierten Programms in Einzelfällen einem bindenden Schiedsverfahren unterzogen. Das Schiedsorgan legt den Mitgliedern seine Schlussfolgerungen innerhalb von 120 Tagen nach dem Zeitpunkt, zu dem die Angelegenheit ihm unterbreitet wurde, vor. Sofern in diesem Absatz nichts anderes bestimmt ist, gilt die DSU[^173] für die Schiedsverfahren, die nach diesem Absatz durchgeführt werden.
+8.5 Auf Antrag eines Mitglieds wird die vom Ausschuss durchgeführte Ermittlung gemäss Absatz 4 oder die Nichtermittlung sowie die Nichteinhaltung der Bedingungen des notifizierten Programms in Einzelfällen einem bindenden Schiedsverfahren unterzogen. Das Schiedsorgan legt den Mitgliedern seine Schlussfolgerungen innerhalb von 120 Tagen nach dem Zeitpunkt, zu dem die Angelegenheit ihm unterbreitet wurde, vor. Sofern in diesem Absatz nichts anderes bestimmt ist, gilt die DSU[^174] für die Schiedsverfahren, die nach diesem Absatz durchgeführt werden.
 
 ###### Art. 9 Konsultationen und zulässige Abhilfemassnahmen
 
@@ -5038,9 +5040,9 @@ Dieser Artikel gilt nicht für Subventionen auf landwirtschaftlichen Erzeugnisse
 
 ## Teil V: Ausgleichsmassnahmen
 
-###### Art. 10 Anwendung von Art. VI des GATT 1994[^174]
+###### Art. 10 Anwendung von Art. VI des GATT 1994[^175]
 
-Die Mitglieder unternehmen alle erforderlichen Schritte um sicherzustellen, dass die Erhebung eines Ausgleichszolls[^175] auf einer Ware, die aus dem Gebiet eines Mitglieds in das Gebiet eines anderen Mitglieds eingeführt wird, mit Artikel VI des GATT 1994 und mit diesem Übereinkommen im Einklang steht. Ausgleichszölle dürfen nur aufgrund von nach diesem Übereinkommen oder dem Übereinkommen über die Landwirtschaft[^176] eingeleiteten[^177] und durchgeführten Untersuchungen erhoben werden.
+Die Mitglieder unternehmen alle erforderlichen Schritte um sicherzustellen, dass die Erhebung eines Ausgleichszolls[^176] auf einer Ware, die aus dem Gebiet eines Mitglieds in das Gebiet eines anderen Mitglieds eingeführt wird, mit Artikel VI des GATT 1994 und mit diesem Übereinkommen im Einklang steht. Ausgleichszölle dürfen nur aufgrund von nach diesem Übereinkommen oder dem Übereinkommen über die Landwirtschaft[^177] eingeleiteten[^178] und durchgeführten Untersuchungen erhoben werden.
 
 ###### Art. 11 Einleitung des Verfahrens und anschliessende Untersuchung
 
@@ -5055,7 +5057,7 @@ Die Mitglieder unternehmen alle erforderlichen Schritte um sicherzustellen, dass
 
 11.3 Die Behörden prüfen die Richtigkeit und die Stichhaltigkeit der dem Antrag beigefügten Beweise, um festzustellen, ob ausreichende Beweise vorliegen, um die Einleitung einer Untersuchung zu rechtfertigen.
 
-11.4 Eine Untersuchung nach Absatz 1 wird nur dann eingeleitet, wenn die Behörden geprüft haben, in welchem Masse der Antrag von den inländischen Herstellern der gleichartigen Ware unterstützt oder abgelehnt wird[^178], und daraufhin festgestellt haben, dass der Antrag vom inländischen Wirtschaftszweig oder in seinem Namen gestellt wurde[^179]. Der Antrag gilt als «vom inländischen Wirtschaftszweig oder in seinem Namen» gestellt, wenn er von inländischen Herstellern unterstützt wird, deren Produktion insgesamt mehr als 50 Prozent der Gesamtproduktion der gleichartigen Ware darstellt, die auf den Teil des inländischen Wirtschaftszweiges entfällt, der den Antrag entweder unterstützt oder ablehnt. Eine Untersuchung wird jedoch nicht eingeleitet, wenn auf die inländischen Hersteller, die den Antrag ausdrücklich unterstützen, weniger als 25 Prozent der Gesamtproduktion der vom inländischen Wirtschaftszweig hergestellten gleichartigen Ware entfallen.
+11.4 Eine Untersuchung nach Absatz 1 wird nur dann eingeleitet, wenn die Behörden geprüft haben, in welchem Masse der Antrag von den inländischen Herstellern der gleichartigen Ware unterstützt oder abgelehnt wird[^179], und daraufhin festgestellt haben, dass der Antrag vom inländischen Wirtschaftszweig oder in seinem Namen gestellt wurde[^180]. Der Antrag gilt als «vom inländischen Wirtschaftszweig oder in seinem Namen» gestellt, wenn er von inländischen Herstellern unterstützt wird, deren Produktion insgesamt mehr als 50 Prozent der Gesamtproduktion der gleichartigen Ware darstellt, die auf den Teil des inländischen Wirtschaftszweiges entfällt, der den Antrag entweder unterstützt oder ablehnt. Eine Untersuchung wird jedoch nicht eingeleitet, wenn auf die inländischen Hersteller, die den Antrag ausdrücklich unterstützen, weniger als 25 Prozent der Gesamtproduktion der vom inländischen Wirtschaftszweig hergestellten gleichartigen Ware entfallen.
 
 11.5 Die Behörden geben den Antrag auf Einleitung einer Untersuchung nicht öffentlich bekannt, bevor ein Beschluss über die Einleitung einer solchen Untersuchung ergangen ist.
 
@@ -5075,21 +5077,21 @@ Die Mitglieder unternehmen alle erforderlichen Schritte um sicherzustellen, dass
 
 12.1 Interessierte Mitglieder und alle interessierten Parteien werden im Rahmen einer Ausgleichszolluntersuchung davon unterrichtet, welche Informationen die Behörden benötigen, und erhalten ausreichend Gelegenheit, schriftlich sämtliche Beweise vorzulegen, die sie für die betreffende Ausgleichszolluntersuchung für sachdienlich halten.
 
-12.1.1 Exporteuren, ausländischen Herstellern oder interessierten Mitgliedern wird zur Beantwortung von Fragebogen im Rahmen einer Ausgleichszolluntersuchung eine Mindestfrist von 30 Tagen eingeräumt[^180]. Anträge auf Verlängerung der Frist sollen gebührend geprüft werden, und bei entsprechender Begründung soll, soweit möglich, eine solche Verlängerung gewährt werden.
+12.1.1 Exporteuren, ausländischen Herstellern oder interessierten Mitgliedern wird zur Beantwortung von Fragebogen im Rahmen einer Ausgleichszolluntersuchung eine Mindestfrist von 30 Tagen eingeräumt[^181]. Anträge auf Verlängerung der Frist sollen gebührend geprüft werden, und bei entsprechender Begründung soll, soweit möglich, eine solche Verlängerung gewährt werden.
 
 12.1.2 Vorbehaltlich der erforderlichen Wahrung der Vertraulichkeit werden Beweise, die ein interessiertes Mitglied oder eine interessierte Partei schriftlich vorlegt, den anderen interessierten Mitgliedern oder interessierten Parteien, die an der Untersuchung beteiligt sind, umgehend zur Verfügung gestellt.
 
-12.1.3 Unmittelbar nach der Einleitung einer Untersuchung übermitteln die Behörden den bekanntermassen betroffenen Exporteuren sowie den Behörden des Ausfuhrmitglieds den vollen Wortlaut des schriftlichen Antrags nach Artikel 11 Absatz 1[^181] und stellen ihn auf Antrag auch den anderen interessierten Parteien zur Verfügung. Vertrauliche Informationen sind gemäss Absatz 4 gebührend zu schützen.
+12.1.3 Unmittelbar nach der Einleitung einer Untersuchung übermitteln die Behörden den bekanntermassen betroffenen Exporteuren sowie den Behörden des Ausfuhrmitglieds den vollen Wortlaut des schriftlichen Antrags nach Artikel 11 Absatz 1[^182] und stellen ihn auf Antrag auch den anderen interessierten Parteien zur Verfügung. Vertrauliche Informationen sind gemäss Absatz 4 gebührend zu schützen.
 
 12.2 Interessierte Mitglieder und interessierte Parteien haben bei entsprechender Begründung auch das Recht, Informationen mündlich vorzutragen. In diesem Fall müssen die interessierten Mitglieder und interessierten Parteien die betreffenden Informationen in schriftlicher Form nachreichen. Beschlüsse der untersuchenden Behörden können nur auf Informationen und Begründungen gestützt werden, die den Behörden in schriftlicher Form vorliegen und den an der Untersuchung beteiligten interessierten Mitgliedern und interessierten Parteien zur Verfügung standen, wobei die Notwendigkeit eines gebührenden Schutzes vertraulicher Informationen zu berücksichtigen ist.
 
 12.3 Die Behörden geben allen interessierten Mitgliedern und interessierten Parteien, soweit möglich, rechtzeitig Gelegenheit, alle von ihnen in einer Ausgleichszolluntersuchung verwendeten Unterlagen einzusehen, die für die Darlegung des Standpunktes der Parteien relevant und nicht im Sinne von Absatz 4 vertraulich sind, und Stellungnahmen anhand dieser Unterlagen vorzubereiten.
 
-12.4 Alle Informationen, die ihrer Natur nach vertraulich sind (beispielsweise, weil ihre Preisgabe einem Konkurrenten erhebliche Wettbewerbsvorteile verschaffen würde oder für den Auskunftgeber oder die Person, von der er die Informationen erhalten hat, von erheblichem Nachteil wäre) oder von den Parteien auf vertraulicher Grundlage für eine Ausgleichszolluntersuchung zur Verfügung gestellt werden, sind bei entsprechender Begründung von den Behörden vertraulich zu behandeln. Solche Informationen dürfen nicht ohne die ausdrückliche Zustimmung der Partei, die sie übermittelt hat, preisgegeben werden[^182].
+12.4 Alle Informationen, die ihrer Natur nach vertraulich sind (beispielsweise, weil ihre Preisgabe einem Konkurrenten erhebliche Wettbewerbsvorteile verschaffen würde oder für den Auskunftgeber oder die Person, von der er die Informationen erhalten hat, von erheblichem Nachteil wäre) oder von den Parteien auf vertraulicher Grundlage für eine Ausgleichszolluntersuchung zur Verfügung gestellt werden, sind bei entsprechender Begründung von den Behörden vertraulich zu behandeln. Solche Informationen dürfen nicht ohne die ausdrückliche Zustimmung der Partei, die sie übermittelt hat, preisgegeben werden[^183].
 
 12.4.1 Die interessierten Mitglieder oder interessierten Parteien, die vertrauliche Informationen übermitteln, werden von den Behörden aufgefordert, eine nichtvertrauliche Zusammenfassung dieser Informationen vorzulegen. Diese Zusammenfassungen sollen so ausführlich sein, dass sie ein angemessenes Verständnis des wesentlichen Inhalts der vertraulichen Informationen ermöglichen. In Ausnahmefällen können diese Mitglieder oder Parteien erklären, dass sich diese Informationen nicht für eine Zusammenfassung eignen. In diesem Fall müssen die Gründe angegeben werden, aus denen eine Zusammenfassung nicht möglich ist.
 
-12.4.2 Ist nach Auffassung der Behörden ein Antrag auf vertrauliche Behandlung nicht gerechtfertigt und ist der Auskunftgeber weder bereit, die Informationen bekanntzugeben noch ihrer Bekanntgabe in grossen Zügen oder in gekürzter Form zuzustimmen, so können die Behörden diese Informationen unberücksichtigt lassen, sofern ihnen nicht aus geeigneten Quellen überzeugend nachgewiesen wird, dass die Informationen zutreffen[^183].
+12.4.2 Ist nach Auffassung der Behörden ein Antrag auf vertrauliche Behandlung nicht gerechtfertigt und ist der Auskunftgeber weder bereit, die Informationen bekanntzugeben noch ihrer Bekanntgabe in grossen Zügen oder in gekürzter Form zuzustimmen, so können die Behörden diese Informationen unberücksichtigt lassen, sofern ihnen nicht aus geeigneten Quellen überzeugend nachgewiesen wird, dass die Informationen zutreffen[^184].
 
 12.5 Vorbehaltlich des Absatzes 7 überzeugen sich die Behörden während einer Untersuchung von der Richtigkeit der von den interessierten Mitgliedern oder interessierten Parteien übermittelten Informationen, auf die sie ihre Feststellungen stützen.
 
@@ -5116,7 +5118,7 @@ Diese Liste hindert die Mitglieder nicht daran, andere als die vorgenannten inl�
 
 13.1 Wird einem Antrag auf Einleitung einer Untersuchung nach Artikel 11 stattgegeben, so ist den Mitgliedern, deren Waren Gegenstand dieser Untersuchung sein können, so bald wie möglich, in jedem Fall aber vor der Einleitung einer Untersuchung, Gelegenheit zu Konsultationen zu geben, um die in Artikel 11 Absatz 2 genannten Fragen zu klären und eine einvernehmliche Lösung zu erzielen.
 
-13.2 Ferner wird den Mitgliedern, deren Waren Gegenstand der Untersuchung sind, während der Untersuchung ausreichend Gelegenheit gegeben, die Konsultationen fortzusetzen, um den Sachverhalt zu klären und eine einvernehmliche Lösung zu erzielen.[^184]
+13.2 Ferner wird den Mitgliedern, deren Waren Gegenstand der Untersuchung sind, während der Untersuchung ausreichend Gelegenheit gegeben, die Konsultationen fortzusetzen, um den Sachverhalt zu klären und eine einvernehmliche Lösung zu erzielen.[^185]
 
 13.3 Unbeschadet der Verpflichtung, ausreichend Gelegenheit zu Konsultationen zu geben, sollen diese Bestimmungen über Konsultationen die Behörden eines Mitglieds nicht daran hindern, gemäss diesem Übereinkommen unverzüglich Untersuchungen einzuleiten, vorläufige oder endgültige Feststellungen, gleich ob positiver oder negativer Art, zu treffen oder vorläufige oder endgültige Massnahmen anzuwenden.
 
@@ -5131,9 +5133,9 @@ Im Sinne von Teil V muss eine von den untersuchenden Behörden angewendete Metho
 - (c) eine von einer Regierung gewährte Kreditbürgschaft gilt nur dann als ein Vorteil, wenn zwischen dem Betrag, den das begünstigte Unternehmen für das von der Regierung verbürgte Darlehen zu zahlen hat, und dem Betrag, den das Unternehmen für ein vergleichbares Darlehen ohne Bürgschaftsleistung der Regierung zu zahlen hätte, ein Unterschied besteht. In diesem Fall entspricht der Vorteil der Differenz zwischen den beiden Beträgen, wobei Gebührenunterschieden Rechnung getragen wird;
 - (d) die Erbringung von Waren oder Dienstleistungen oder der Ankauf von Waren durch eine Regierung gilt nur dann als ein Vorteil, wenn die Erbringung zu einem geringeren als dem angemessenen Entgelt beziehungsweise der Ankauf zu einem höheren als dem angemessenen Entgelt erfolgt. Das angemessene Entgelt wird in bezug auf die herrschenden Marktbedingungen für die Ware oder Dienstleistung im Land des Ankaufs oder der Erbringung (einschliesslich Preis, Qualität, Verfügbarkeit, Marktgängigkeit, Beförderung und sonstiger Bedingungen des Geschäfts) bestimmt.
 
-###### Art. 15 Feststellung der Schädigung[^185]
+###### Art. 15 Feststellung der Schädigung[^186]
 
-15.1 Die Feststellung, dass eine Schädigung im Sinne von Artikel VI des GATT 1994 vorliegt, stützt sich auf eindeutige Beweise und erfordert eine objektive Prüfung a) des Umfangs der subventionierten Einfuhren und ihrer Auswirkungen auf die Preise gleichartiger Waren[^186] auf dem Inlandsmarkt und b) der Folgen dieser Einfuhren für die inländischen Hersteller dieser Waren.
+15.1 Die Feststellung, dass eine Schädigung im Sinne von Artikel VI des GATT 1994 vorliegt, stützt sich auf eindeutige Beweise und erfordert eine objektive Prüfung a) des Umfangs der subventionierten Einfuhren und ihrer Auswirkungen auf die Preise gleichartiger Waren[^187] auf dem Inlandsmarkt und b) der Folgen dieser Einfuhren für die inländischen Hersteller dieser Waren.
 
 15.2 Zum Umfang der subventionierten Einfuhren prüfen die untersuchenden Behörden, ob sich diese Einfuhren entweder absolut oder im Verhältnis zu Produktion oder Verbrauch des Einfuhrmitglieds erheblich erhöht haben. Zu den Auswirkungen der subventionierten Einfuhren auf die Preise prüfen die untersuchenden Behörden, ob im Vergleich zum Preis einer gleichartigen Ware des Einfuhrmitglieds eine erhebliche Preisunterbietung durch die subventionierten Einfuhren stattgefunden hat oder ob diese Einfuhren auf andere Weise einen erheblichen Preisdruck bewirkt oder wesentlich zur Verhinderung von Preiserhöhungen beigetragen haben, die andernfalls eingetreten wären. Weder eines noch mehrere dieser Kriterien sind notwendigerweise ausschlaggebend.
 
@@ -5141,7 +5143,7 @@ Im Sinne von Teil V muss eine von den untersuchenden Behörden angewendete Metho
 
 15.4 Die Prüfung der Auswirkungen der subventionierten Einfuhren auf den betroffenen inländischen Wirtschaftszweig umfasst eine Beurteilung aller relevanten Wirtschaftsfaktoren und -indizes, die die Lage dieses Wirtschaftszweiges beeinflussen, so zum Beispiel tatsächliche und potentielle Verringerung des Absatzes, der Gewinne, der Produktion, des Marktanteils, der Produktivität, der Investitionserträge oder der Kapazitätsauslastung; Faktoren, die die Inlandspreise beeinflussen; tatsächliche und potentielle negative Auswirkungen auf Cash-flow, Lagerbestände, Beschäftigung, Löhne, Wachstum, Kapitalbeschaffungs- oder Investitionsmöglichkeiten sowie im Falle der Landwirtschaft die Frage, ob es zu einer erhöhten Belastung der staatlichen Stützungsprogramme gekommen ist. Diese Liste ist nicht erschöpfend, und weder eines noch mehrere dieser Kriterien sind notwendigerweise ausschlaggebend.
 
-15.5 Es muss nachgewiesen werden, dass die subventionierten Einfuhren durch die Auswirkungen der Subventionen[^187] eine Schädigung im Sinne dieses Übereinkommens verursachen. Der Nachweis eines ursächlichen Zusammenhangs zwischen den subventionierten Einfuhren und der Schädigung des inländischen Wirtschaftszweiges stützt sich auf die Prüfung aller sachdienlichen Beweise, die den Behörden vorliegen. Die Behörden prüfen neben den subventionierten Einfuhren auch alle anderen bekannten Faktoren, die den inländischen Wirtschaftszweig zur gleichen Zeit schädigen; die von diesen anderen Faktoren verursachte Schädigung darf nicht den subventionierten Einfuhren angelastet werden. In diesem Zusammenhang können unter anderem folgende Faktoren von Bedeutung sein: Umfang und Preise der nichtsubventionierten Einfuhren, Nachfragerückgang oder Änderung der Verbrauchsgewohnheiten, handelsbeschränkende Praktiken der inländischen und ausländischen Hersteller und Wettbewerb zwischen diesen Herstellern, Entwicklungen in der Technologie und Ausfuhrleistung und Produktivität des inländischen Wirtschaftszweiges.
+15.5 Es muss nachgewiesen werden, dass die subventionierten Einfuhren durch die Auswirkungen der Subventionen[^188] eine Schädigung im Sinne dieses Übereinkommens verursachen. Der Nachweis eines ursächlichen Zusammenhangs zwischen den subventionierten Einfuhren und der Schädigung des inländischen Wirtschaftszweiges stützt sich auf die Prüfung aller sachdienlichen Beweise, die den Behörden vorliegen. Die Behörden prüfen neben den subventionierten Einfuhren auch alle anderen bekannten Faktoren, die den inländischen Wirtschaftszweig zur gleichen Zeit schädigen; die von diesen anderen Faktoren verursachte Schädigung darf nicht den subventionierten Einfuhren angelastet werden. In diesem Zusammenhang können unter anderem folgende Faktoren von Bedeutung sein: Umfang und Preise der nichtsubventionierten Einfuhren, Nachfragerückgang oder Änderung der Verbrauchsgewohnheiten, handelsbeschränkende Praktiken der inländischen und ausländischen Hersteller und Wettbewerb zwischen diesen Herstellern, Entwicklungen in der Technologie und Ausfuhrleistung und Produktivität des inländischen Wirtschaftszweiges.
 
 15.6 Die Auswirkungen der subventionierten Einfuhren werden an der inländischen Produktion der gleichartigen Ware gemessen, sofern die verfügbaren Informationen eine Abgrenzung dieser Produktion anhand von Kriterien wie Produktionsverfahren, Verkäufe und Gewinne der Hersteller erlauben. Lässt sich diese Produktion nicht abgrenzen, so werden die Auswirkungen der subventionierten Einfuhren an der Produktion der kleinsten, die gleichartige Ware miteinschliessenden Gruppe oder Palette von Waren gemessen, für die die erforderlichen Informationen erhältlich sind.
 
@@ -5159,7 +5161,7 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 ###### Art. 16 Bestimmung des Begriffs «Inländischer Wirtschaftszweig»
 
-16.1 Für die Zwecke dieses Übereinkommens bezeichnet der Begriff «inländischer Wirtschaftszweig» ausser in den Fällen nach Absatz 2 alle inländischen Hersteller der gleichartigen Waren oder diejenigen unter ihnen, deren Produktion insgesamt einen erheblichen Teil der gesamten Inlandsproduktion dieser Waren ausmacht; sind Hersteller mit den Exporteuren oder Importeuren geschäftlich verbunden[^188] oder selbst Importeure der angeblich subventionierten Ware oder einer gleichartigen Ware aus anderen Ländern, so ist es zulässig, unter dem Begriff «inländischer Wirtschaftszweig» nur die übrigen Hersteller zu verstehen.
+16.1 Für die Zwecke dieses Übereinkommens bezeichnet der Begriff «inländischer Wirtschaftszweig» ausser in den Fällen nach Absatz 2 alle inländischen Hersteller der gleichartigen Waren oder diejenigen unter ihnen, deren Produktion insgesamt einen erheblichen Teil der gesamten Inlandsproduktion dieser Waren ausmacht; sind Hersteller mit den Exporteuren oder Importeuren geschäftlich verbunden[^189] oder selbst Importeure der angeblich subventionierten Ware oder einer gleichartigen Ware aus anderen Ländern, so ist es zulässig, unter dem Begriff «inländischer Wirtschaftszweig» nur die übrigen Hersteller zu verstehen.
 
 16.2 Unter aussergewöhnlichen Umständen besteht die Möglichkeit, das Gebiet eines Mitglieds in bezug auf die betreffende Produktion in zwei oder mehr Wettbewerbsmärkte aufzuteilen und die Hersteller auf jedem einzelnen Markt als eigenen Wirtschaftszweig anzusehen, wenn a) die Hersteller auf einem solchen Markt ihre gesamte oder nahezu ihre gesamte Produktion der betreffenden Ware auf diesem Markt verkaufen und b) die Nachfrage auf diesem Markt nicht in erheblichem Masse von Herstellern der betreffenden Ware gedeckt wird, die ihren Standort in einem anderen Teil des Gebietes haben. Unter solchen Umständen kann eine Schädigung selbst dann festgestellt werden, wenn ein grösserer Teil des gesamten inländischen Wirtschaftszweiges nicht geschädigt wird, sofern sich die subventionierten Einfuhren auf einen solchen isolierten Markt konzentrieren und die Hersteller der gesamten oder nahezu der gesamten Produktion auf diesem Markt schädigen.
 
@@ -5187,7 +5189,7 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 ###### Art. 18 Verpflichtungen
 
-18.1 Ein Verfahren kann[^189] ohne Erhebung von vorläufigen Massnahmen oder Ausgleichszöllen ausgesetzt oder eingestellt werden, wenn freiwillig und in zufriedenstellender Form:
+18.1 Ein Verfahren kann[^190] ohne Erhebung von vorläufigen Massnahmen oder Ausgleichszöllen ausgesetzt oder eingestellt werden, wenn freiwillig und in zufriedenstellender Form:
 
 - a) die Regierung des Ausfuhrmitglieds sich verpflichtet, die Subvention zu beseitigen oder zu begrenzen oder sonstige Massnahmen in bezug auf ihre Auswirkungen zu treffen; oder
 - b) der Exporteur sich verpflichtet, seine Preise zu ändern, so dass die untersuchenden Behörden davon überzeugt sind, dass die schädigenden Auswirkungen der Subvention beseitigt werden. Preiserhöhungen aufgrund solcher Verpflichtungen dürfen nur so hoch sein, wie dies zum Ausgleich der Subvention erforderlich ist. Es ist wünschenswert, dass die Preiserhöhungen niedriger sind als die Subvention, wenn solche Erhöhungen ausreichen, um die Schädigung des inländischen Wirtschaftszweiges zu beseitigen.
@@ -5206,11 +5208,11 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 19.1 Trifft ein Mitglied nach angemessenen Bemühungen um den Abschluss der Konsultationen eine endgültige Feststellung in bezug auf das Vorliegen einer Subvention und deren Höhe sowie in bezug auf die Tatsache, dass die subventionierten Einfuhren durch die Auswirkung der Subvention eine Schädigung verursachen, so kann es gemäss diesem Artikel einen Ausgleichszoll erheben, sofern die Subvention nicht aufgehoben wird.
 
-19.2 Der Beschluss darüber, ob bei Vorliegen aller Voraussetzungen ein Ausgleichszoll erhoben werden soll und ob ein solcher Zoll in voller Höhe der Subvention oder niedriger festzusetzen ist, obliegt den Behörden des Einfuhrmitglieds. Es ist wünschenswert, dass im Gebiet aller Mitglieder die Erhebung fakultativ und der Zoll niedriger ist als die Subvention, wenn dieser niedrigere Zoll ausreicht, um die Schädigung des inländischen Wirtschaftszweigs zu beseitigen, und dass Verfahren festgelegt werden, die es den betreffenden Behörden erlauben, Stellungnahmen inländischer interessierter Parteien[^190], deren Interessen durch die Erhebung des Ausgleichszolls verletzt werden könnten, gebührend zu berücksichtigen.
+19.2 Der Beschluss darüber, ob bei Vorliegen aller Voraussetzungen ein Ausgleichszoll erhoben werden soll und ob ein solcher Zoll in voller Höhe der Subvention oder niedriger festzusetzen ist, obliegt den Behörden des Einfuhrmitglieds. Es ist wünschenswert, dass im Gebiet aller Mitglieder die Erhebung fakultativ und der Zoll niedriger ist als die Subvention, wenn dieser niedrigere Zoll ausreicht, um die Schädigung des inländischen Wirtschaftszweigs zu beseitigen, und dass Verfahren festgelegt werden, die es den betreffenden Behörden erlauben, Stellungnahmen inländischer interessierter Parteien[^191], deren Interessen durch die Erhebung des Ausgleichszolls verletzt werden könnten, gebührend zu berücksichtigen.
 
 19.3 Der für eine Ware festgesetzte Ausgleichszoll wird jeweils in der angemessenen Höhe ohne Diskriminierung auf allen Einfuhren dieser Ware gleich welcher Herkunft erhoben, sofern festgestellt wurde, dass sie subventioniert werden und eine Schädigung verursachen; ausgenommen sind Einfuhren aus Quellen, die die betreffende Subvention aufgehoben oder gemäss diesem Übereinkommen Verpflichtungen angenommen haben. Ein Exporteur, dessen Ausfuhren einem Ausgleichszoll unterliegen, der aber aus anderen Gründen als der Verweigerung der Mitarbeit nicht in die Untersuchung einbezogen wurde, hat Anspruch auf eine unverzügliche Überprüfung, damit die untersuchenden Behörden so bald wie möglich einen besonderen Ausgleichszollansatz für diesen Exporteur festsetzen können.
 
-19.4 Der auf einer eingeführten Ware erhobene Ausgleichszoll[^191] darf nicht höher sein als der Betrag der festgestellten Subvention, wobei der Berechnung die Subvention je Einheit der subventionierten und ausgeführten Ware zugrunde gelegt wird.
+19.4 Der auf einer eingeführten Ware erhobene Ausgleichszoll[^192] darf nicht höher sein als der Betrag der festgestellten Subvention, wobei der Berechnung die Subvention je Einheit der subventionierten und ausgeführten Ware zugrunde gelegt wird.
 
 ###### Art. 20 Rückwirkung
 
@@ -5232,7 +5234,7 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 21.2 Die Behörden überprüfen bei Bedarf die Notwendigkeit der weiteren Erhebung des Zolls von sich aus oder – sofern seit der Einführung des endgültigen Ausgleichszolls eine angemessene Zeitspanne vergangen ist – auf Antrag der interessierten Parteien, wenn diese den Nachweis für die Notwendigkeit einer Überprüfung erbringen. Die interessierten Parteien können die Behörden auffordern zu prüfen, ob die Erhebung des Zolls weiterhin zum Ausgleich der Subventionierung erforderlich ist und/oder ob die Schädigung im Falle der Aufhebung oder der Änderung des Zolls wahrscheinlich anhalten oder erneut auftreten würde. Sollten die Behörden nach der Überprüfung gemäss diesem Absatz feststellen, dass der Ausgleichszoll nicht mehr gerechtfertigt ist, so wird er sofort aufgehoben.
 
-21.3 Unbeschadet der Absätze 1 und 2 werden endgültige Ausgleichszölle spätestens fünf Jahre nach ihrer Einführung (oder dem Datum der letzten Überprüfung gemäss Absatz 2, sofern sich diese Überprüfung sowohl auf die Subventionierung als auch auf die Schädigung bezog, oder der letzten Überprüfung gemäss diesem Absatz) aufgehoben, ausser wenn die Behörden vor diesem Zeitpunkt von sich aus oder auf einen ordnungsgemäss begründeten Antrag hin, der innerhalb einer angemessenen Frist vor diesem Zeitpunkt vom inländischen Wirtschaftszweig oder in seinem Namen gestellt wird, eine Untersuchung einleiten und dabei feststellen, dass die Subventionierung und die Schädigung bei einem Auslaufen des Zolls wahrscheinlich anhalten oder erneut auftreten würden[^192]. Der Zoll kann bis zum Abschluss einer solchen Überprüfung in Kraft bleiben.
+21.3 Unbeschadet der Absätze 1 und 2 werden endgültige Ausgleichszölle spätestens fünf Jahre nach ihrer Einführung (oder dem Datum der letzten Überprüfung gemäss Absatz 2, sofern sich diese Überprüfung sowohl auf die Subventionierung als auch auf die Schädigung bezog, oder der letzten Überprüfung gemäss diesem Absatz) aufgehoben, ausser wenn die Behörden vor diesem Zeitpunkt von sich aus oder auf einen ordnungsgemäss begründeten Antrag hin, der innerhalb einer angemessenen Frist vor diesem Zeitpunkt vom inländischen Wirtschaftszweig oder in seinem Namen gestellt wird, eine Untersuchung einleiten und dabei feststellen, dass die Subventionierung und die Schädigung bei einem Auslaufen des Zolls wahrscheinlich anhalten oder erneut auftreten würden[^193]. Der Zoll kann bis zum Abschluss einer solchen Überprüfung in Kraft bleiben.
 
 21.4 Die Bestimmungen von Artikel 12 über die Beweise und das Verfahren gelten für alle Überprüfungen gemäss diesem Artikel. Solche Überprüfungen werden unverzüglich durchgeführt und normalerweise innerhalb von 12 Monaten nach Einleitung der Überprüfung abgeschlossen.
 
@@ -5242,7 +5244,7 @@ Keiner dieser Faktoren ist für sich genommen notwendigerweise ausschlaggebend, 
 
 22.1 Stellen die Behörden fest, dass genügend Beweise vorliegen, um die Einleitung einer Untersuchung gemäss Artikel 11 zu rechtfertigen, so werden die Mitglieder, deren Waren Gegenstand einer solchen Untersuchung sind, sowie andere den untersuchenden Behörden bekannte interessierte Parteien davon in Kenntnis gesetzt, und es ergeht eine öffentliche Bekanntmachung.
 
-22.2 Eine öffentliche Bekanntmachung über die Einleitung einer Untersuchung oder ein gesonderter Bericht[^193] enthält angemessene Informationen zu folgenden Punkten:
+22.2 Eine öffentliche Bekanntmachung über die Einleitung einer Untersuchung oder ein gesonderter Bericht[^194] enthält angemessene Informationen zu folgenden Punkten:
 
 - (i) Name des Ausfuhrlandes oder der Ausfuhrländer und Bezeichnung der betreffenden Ware;
 - (ii) Zeitpunkt der Einleitung der Untersuchung;
@@ -5293,7 +5295,7 @@ Jedes Mitglied, dessen innerstaatliche Rechtsvorschriften Bestimmungen über Aus
 
 25.2 Die Mitglieder notifizieren die in ihrem Gebiet gewährten oder aufrechterhaltenen Subventionen im Sinne von Artikel 1 Absatz 1, die im Sinne von Artikel 2 spezifisch sind.
 
-25.3 Der Inhalt der Notifikationen soll hinreichend bestimmt sein, damit die anderen Mitglieder die Auswirkungen auf den Handel abschätzen und das Funktionieren der notifizierten Subventionsprogramme verstehen können. Unbeschadet des Inhalts und der Form des Fragebogens über Subventionen[^194] stellen die Mitglieder in diesem Zusammenhang sicher, dass ihre Notifikationen die folgenden Angaben enthalten:
+25.3 Der Inhalt der Notifikationen soll hinreichend bestimmt sein, damit die anderen Mitglieder die Auswirkungen auf den Handel abschätzen und das Funktionieren der notifizierten Subventionsprogramme verstehen können. Unbeschadet des Inhalts und der Form des Fragebogens über Subventionen[^195] stellen die Mitglieder in diesem Zusammenhang sicher, dass ihre Notifikationen die folgenden Angaben enthalten:
 
 - i) Art der Subvention (d. h. Zuschuss, Darlehen, Steuervergünstigung usw.);
 - ii) Subvention je Einheit oder, falls diese Angabe nicht möglich ist, für die Subvention im Haushaltsplan veranschlagter Gesamtbetrag oder Jahresbetrag (wenn möglich, durchschnittliche Subvention je Einheit im Vorjahr);
@@ -5338,7 +5340,7 @@ Jedes Mitglied, dessen innerstaatliche Rechtsvorschriften Bestimmungen über Aus
 
 27.3 Das Verbot von Artikel 3 Absatz 1 Buchstabe b findet auf die Entwicklungsland-Mitglieder in den fünf Jahren und auf die am wenigsten entwickelten Mitgliedsländer in den acht Jahren nach Inkrafttreten des WTO-Abkommens keine Anwendung.
 
-27.4 Die in Absatz 2 Buchstabe b genannten Entwicklungsland-Mitglieder bauen ihre Ausfuhrsubventionen innerhalb der Achtjahresfrist, vorzugsweise schrittweise, ab. Jedoch erhöhen die Entwicklungsland-Mitglieder das Niveau ihrer Ausfuhrsubventionen[^195] nicht und beseitigen sie innerhalb einer kürzeren als der in diesem Absatz vorgesehenen Frist, wenn die Verwendung der Ausfuhrsubventionen mit ihren Entwicklungserfordernissen unvereinbar ist. Hält es ein Entwicklungsland-Mitglied für notwendig, die Subventionen über die Achtjahresfrist hinaus anzuwenden, so tritt es spätestens ein Jahr vor Ablauf dieser Frist in Konsultationen mit dem Ausschuss ein; dieser stellt nach Prüfung aller relevanten Wirtschafts-, Finanz- und Entwicklungserfordernisse des betreffenden Entwicklungsland-Mitglieds fest, ob eine Verlängerung der Frist gerechtfertigt ist. Stellt der Ausschuss fest, dass die Verlängerung gerechtfertigt ist, so hält das betreffende Entwicklungsland-Mitglied jährliche Konsultationen mit dem Ausschuss ab, um festzustellen, ob es notwendig ist, die Subventionen aufrechtzuerhalten. Trifft der Ausschuss diese Feststellung nicht, so baut das Entwicklungsland-Mitglied die noch verbleibenden Ausfuhrsubventionen innerhalb von zwei Jahren nach Ablauf der letzten bewilligten Frist schrittweise ab.
+27.4 Die in Absatz 2 Buchstabe b genannten Entwicklungsland-Mitglieder bauen ihre Ausfuhrsubventionen innerhalb der Achtjahresfrist, vorzugsweise schrittweise, ab. Jedoch erhöhen die Entwicklungsland-Mitglieder das Niveau ihrer Ausfuhrsubventionen[^196] nicht und beseitigen sie innerhalb einer kürzeren als der in diesem Absatz vorgesehenen Frist, wenn die Verwendung der Ausfuhrsubventionen mit ihren Entwicklungserfordernissen unvereinbar ist. Hält es ein Entwicklungsland-Mitglied für notwendig, die Subventionen über die Achtjahresfrist hinaus anzuwenden, so tritt es spätestens ein Jahr vor Ablauf dieser Frist in Konsultationen mit dem Ausschuss ein; dieser stellt nach Prüfung aller relevanten Wirtschafts-, Finanz- und Entwicklungserfordernisse des betreffenden Entwicklungsland-Mitglieds fest, ob eine Verlängerung der Frist gerechtfertigt ist. Stellt der Ausschuss fest, dass die Verlängerung gerechtfertigt ist, so hält das betreffende Entwicklungsland-Mitglied jährliche Konsultationen mit dem Ausschuss ab, um festzustellen, ob es notwendig ist, die Subventionen aufrechtzuerhalten. Trifft der Ausschuss diese Feststellung nicht, so baut das Entwicklungsland-Mitglied die noch verbleibenden Ausfuhrsubventionen innerhalb von zwei Jahren nach Ablauf der letzten bewilligten Frist schrittweise ab.
 
 27.5 Ein Entwicklungsland-Mitglied, das für eine bestimmte Ware die Ausfuhrwettbewerbsfähigkeit erreicht hat, baut seine Ausfuhrsubventionen für diese Ware innerhalb von zwei Jahren schrittweise ab. Jedoch baut ein in Anhang VII genanntes Entwicklungsland-Mitglied, das für eine oder mehrere Waren die Ausfuhrwettbewerbsfähigkeit erreicht hat, seine Ausfuhrsubventionen für diese Waren innerhalb von acht Jahren schrittweise ab.
 
@@ -5403,7 +5405,7 @@ Artikel 6 Absatz 1 sowie die Artikel 8 und 9 gelten fünf Jahre nach Inkrafttret
 
 ###### Art. 32 Sonstige Schlussbestimmungen
 
-32.1 Spezifische Massnahmen gegen eine Subvention eines anderen Mitglieds dürfen nur gemäss den Bestimmungen des GATT 1994 in der Auslegung durch dieses Übereinkommen getroffen werden.[^196]
+32.1 Spezifische Massnahmen gegen eine Subvention eines anderen Mitglieds dürfen nur gemäss den Bestimmungen des GATT 1994 in der Auslegung durch dieses Übereinkommen getroffen werden.[^197]
 
 32.2 Vorbehalte zu den Bestimmungen dieses Übereinkommens dürfen nicht ohne die Zustimmung der anderen Mitglieder gemacht werden.
 
@@ -5426,7 +5428,7 @@ Liste von Beispielen für Ausfuhrsubventionen
 - a) Gewährung direkter staatlicher Subventionen an Unternehmen oder Wirtschaftszweige nach Massgabe von deren Ausfuhrleistung;
 - b) Devisenbelassungsverfahren oder ähnliche Praktiken, die der Gewährung einer Ausfuhrprämie gleichkommen;
 - c) inländische Transport- und Frachtgebühren auf dem Auslandsversand, die vom Staat zu Bedingungen festgesetzt oder vorgeschrieben werden, die günstiger sind als für den Inlandsversand;
-- d) Bereitstellung eingeführter oder inländischer Waren oder Dienstleistungen durch den Staat oder staatliche Stellen, entweder unmittelbar oder mittelbar im Rahmen staatlicher Programme, zur Verwendung bei der Produktion von Waren für die Ausfuhr zu Bedingungen, die günstiger sind als für die Bereitstellung gleichartiger oder direkt konkurrierender Waren oder Dienstleistungen zur Verwendung bei der Produktion von Waren für den inländischen Verbrauch, wenn (bei Waren) diese Bedingungen günstiger sind als die Bedingungen, die ihre Exporteure auf den Weltmärkten kommerziell erlangen können<sup>a</sup> [^197];
+- d) Bereitstellung eingeführter oder inländischer Waren oder Dienstleistungen durch den Staat oder staatliche Stellen, entweder unmittelbar oder mittelbar im Rahmen staatlicher Programme, zur Verwendung bei der Produktion von Waren für die Ausfuhr zu Bedingungen, die günstiger sind als für die Bereitstellung gleichartiger oder direkt konkurrierender Waren oder Dienstleistungen zur Verwendung bei der Produktion von Waren für den inländischen Verbrauch, wenn (bei Waren) diese Bedingungen günstiger sind als die Bedingungen, die ihre Exporteure auf den Weltmärkten kommerziell erlangen können<sup>a</sup> [^198];
 - e) vollständige oder teilweise Freistellung und vollständiger oder teilweiser Erlass oder Stundung, von direkten Steuern<sup>b</sup> oder Sozialabgaben, die von gewerblichen Unternehmen gezahlt werden oder zu zahlen sind<sup>c</sup>, soweit die Freistellung, der Erlass oder die Stundung spezifisch ausfuhrbezogen sind;
 - f) besondere Freibeträge in unmittelbarem Zusammenhang mit der Ausfuhr oder der Ausfuhrleistung bei der Berechnung der Bemessungsgrundlage für direkte Steuern, soweit diese Freibeträge zusätzlich zu den Freibeträgen für die für den inländischen Verbrauch bestimmte Produktion gewährt werden;
 - g) Freistellung oder Erlass von indirekten Steuern<sup>b</sup> auf der Produktion und dem Vertrieb von Waren für die Ausfuhr in einem Umfang, der über das hinausgeht, was an indirekten Steuern auf der Produktion und dem Vertrieb gleichartiger, für den inländischen Verbrauch bestimmter Waren erhoben wird;
@@ -5499,11 +5501,11 @@ Berechnung der wertmässigen Gesamtsubventionierung
 
 1. Die Höhe einer Subvention im Sinne von Artikel 6 Absatz 1 Buchstabe a wird als Höhe der Kosten berechnet, welche der die Subvention gewährenden Regierung entstehen.
 
-2. Sofern in den Absätzen 3–5 nichts anderes bestimmt ist, wird bei der Feststellung, ob die wertmässige Gesamtsubventionierung 5 Prozent des Wertes der Ware überschreitet, der Wert der Ware als der Gesamtwert des Umsatzes des Empfängerunternehmens[^198] in den dem Subventionszeitraum vorangehenden letzten zwölf Monaten berechnet, für die Umsatzangaben vorliegen.[^199]
+2. Sofern in den Absätzen 3–5 nichts anderes bestimmt ist, wird bei der Feststellung, ob die wertmässige Gesamtsubventionierung 5 Prozent des Wertes der Ware überschreitet, der Wert der Ware als der Gesamtwert des Umsatzes des Empfängerunternehmens[^199] in den dem Subventionszeitraum vorangehenden letzten zwölf Monaten berechnet, für die Umsatzangaben vorliegen.[^200]
 
 3. Ist die Subvention an die Produktion oder den Verkauf einer bestimmten Ware gebunden, so wird der Wert der Ware als der Gesamtwert des Umsatzes des Empfängerunternehmens mit dieser Ware in den dem Subventionszeitraum vorangehenden letzten zwölf Monaten berechnet, für die Umsatzangaben vorliegen.
 
-4. Befindet sich das Empfängerunternehmen in der Gründungsphase, so liegt eine ernsthafte Schädigung vor, wenn der Gesamtanteil der Subventionierung 15 Prozent der investierten Gesamtmittel übersteigt. Im Sinne dieses Absatzes dauert die Gründungsphase nicht länger als das erste Produktionsjahr.[^200]
+4. Befindet sich das Empfängerunternehmen in der Gründungsphase, so liegt eine ernsthafte Schädigung vor, wenn der Gesamtanteil der Subventionierung 15 Prozent der investierten Gesamtmittel übersteigt. Im Sinne dieses Absatzes dauert die Gründungsphase nicht länger als das erste Produktionsjahr.[^201]
 
 5. Liegt das Empfängerunternehmen in einem Land mit inflationärer Wirtschaft, so wird der Wert der Ware als der Gesamtumsatz des Empfängerunternehmens (oder als der Umsatz mit der betreffenden Ware, falls die Subvention daran gebunden ist) im vorangehenden Kalenderjahr unter Einrechnung der Inflationsrate für die zwölf Monate vor dem Monat berechnet, in dem die Subvention gewährt werden soll.
 
@@ -5521,7 +5523,7 @@ Verfahren für die Sammlung von Informationen
 
 1. Jedes Mitglied wirkt an der Sammlung der Beweismittel mit, die von einer Sondergruppe in den Verfahren nach Artikel 7 Absätze 4–6 zu prüfen sind. Die Streitparteien und die betroffenen Drittland-Mitglieder notifizieren dem DSB, sobald Artikel 7 Absatz 4 in Anspruch genommen worden ist, die in seinem Gebiet für die Anwendung dieser Bestimmung zuständige Stelle und die Verfahren, nach denen den Ersuchen um Informationen nachzukommen ist.
 
-2. Wird die Angelegenheit nach Artikel 7 Absatz 4 dem DSB unterbreitet, so leitet das DSB auf Antrag das Verfahren ein, um bei der Regierung des subventionierenden Mitglieds die Informationen einzuholen, die für die Feststellung des Vorliegens und der Höhe einer Subventionierung sowie des Wertes des Gesamtumsatzes der subventionierten Unternehmen erforderlich sind, und um die Informationen einzuholen, die für die Analyse der durch die subventionierte Ware verursachten nachteiligen Auswirkungen erforderlich sind.[^201] Dieses Verfahren kann gegebenenfalls die Vorlage von Fragen an die Regierung des subventionierenden Mitglieds und des beschwerdeführenden Mitglieds umfassen, um Informationen einzuholen und um die Informationen zu klären und eingehender zu behandeln, die den Streitparteien aufgrund der Notifikationsverfahren nach Teil VII zur Verfügung stehen.[^202]
+2. Wird die Angelegenheit nach Artikel 7 Absatz 4 dem DSB unterbreitet, so leitet das DSB auf Antrag das Verfahren ein, um bei der Regierung des subventionierenden Mitglieds die Informationen einzuholen, die für die Feststellung des Vorliegens und der Höhe einer Subventionierung sowie des Wertes des Gesamtumsatzes der subventionierten Unternehmen erforderlich sind, und um die Informationen einzuholen, die für die Analyse der durch die subventionierte Ware verursachten nachteiligen Auswirkungen erforderlich sind.[^202] Dieses Verfahren kann gegebenenfalls die Vorlage von Fragen an die Regierung des subventionierenden Mitglieds und des beschwerdeführenden Mitglieds umfassen, um Informationen einzuholen und um die Informationen zu klären und eingehender zu behandeln, die den Streitparteien aufgrund der Notifikationsverfahren nach Teil VII zur Verfügung stehen.[^203]
 
 3. Bei Auswirkungen auf Drittlandmärkte kann eine Streitpartei, unter anderem durch Fragen an die Regierung des Drittland-Mitglieds, die für die Analyse der nachteiligen Auswirkungen erforderlichen Informationen einholen, die vernünftigerweise nicht von dem beschwerdeführenden Mitglied oder dem subventionierenden Mitglied zu erhalten sind. Dieses Erfordernis soll so gehandhabt werden, dass dem Drittland-Mitglied keine unangemessene Last auferlegt wird. Insbesondere wird von einem solchen Mitglied nicht erwartet, Markt- oder Preisanalysen speziell für diesen Zweck vorzunehmen. Es sind die Informationen zu liefern, die diesem Mitglied bereits vorliegen oder die es ohne weiteres beschaffen kann (z. B. die neuesten Statistiken, die von den zuständigen statistischen Diensten bereits zusammengestellt, aber noch nicht veröffentlicht worden sind, Zollangaben über die Einfuhren und den angemeldeten Wert der betreffenden Waren usw.). Nimmt jedoch eine Streitpartei eine ausführliche Marktanalyse auf eigene Kosten vor, so erleichtern die Behörden des Drittland-Mitglieds der Person oder der Firma, welche die Analyse durchführt, die Arbeit und machen ihr alle Informationen zugänglich, die von der Regierung in der Regel nicht als vertraulich behandelt werden.
 
@@ -5568,7 +5570,7 @@ nach Artikel 27 Absatz 2 Buchstabe a
 Die Entwicklungsland-Mitglieder, die nach Artikel 27 Absatz 2 Buchstabe a nicht den Bestimmungen von Artikel 3 Absatz 1 Buchstabe a unterliegen, sind:
 
 - a) die am wenigsten entwickelten Länder, die von den Vereinten Nationen als solche bezeichnet werden und die Mitglieder der WTO sind;
-- b) die folgenden Entwicklungsländer, die Mitglieder der WTO sind, unterliegen den Bestimmungen, die nach Artikel 27 Absatz 2 Buchstabe b für die übrigen Entwicklungsland-Mitglieder gelten, wenn das Pro-Kopf-BSP 1000 US-Dollar pro Jahr erreicht hat[^203]: Ägypten, Bolivien, Côte d’Ivoire, die Dominikanische Republik, Ghana, Guatemala, Guyana, Indien, Indonesien, Kamerun, Kenia, Kongo, Marokko, Nicaragua, Nigeria, Pakistan, die Philippinen, Senegal, Sri Lanka und Zimbabwe.
+- b) die folgenden Entwicklungsländer, die Mitglieder der WTO sind, unterliegen den Bestimmungen, die nach Artikel 27 Absatz 2 Buchstabe b für die übrigen Entwicklungsland-Mitglieder gelten, wenn das Pro-Kopf-BSP 1000 US-Dollar pro Jahr erreicht hat[^204]: Ägypten, Bolivien, Côte d’Ivoire, die Dominikanische Republik, Ghana, Guatemala, Guyana, Indien, Indonesien, Kamerun, Kenia, Kongo, Marokko, Nicaragua, Nigeria, Pakistan, die Philippinen, Senegal, Sri Lanka und Zimbabwe.
 
 Anhang 1A.14
 
@@ -5598,7 +5600,7 @@ Anhang 1A.15
 
 Abgeschlossen in Genf am 27. November 2014
 
-Von der Bundesversammlung genehmigt am 20. März 2015[^204]
+Von der Bundesversammlung genehmigt am 20. März 2015[^205]
 
 Ratifikationsurkunde von der Schweiz hinterlegt am 2. September 2015
 
@@ -5633,7 +5635,7 @@ Von der Notifikation erfasster Zeitraum:
 
 Geltungsbereich am 8. März 2017
 
-| Vertragsstaaten | Ratifikation |  | Inkrafttreten[^205] |  |
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten[^206] |  |
 |---|---|---|---|---|
 | Afghanistan | 29. Juli | 2016 |  |  |
 | Albanien | 10. Mai | 2016 |  |  |
@@ -5749,7 +5751,7 @@ Geltungsbereich am 8. März 2017
 | Vietnam | 15. Dezember | 2015 |  |  |
 | Zypern | 5. Oktober | 2015 |  |  |
 
-Anhang 1.B
+Anhang 1B
 
 # Allgemeines Abkommen <br>über den Handel mit Dienstleistungen
 
@@ -5890,7 +5892,7 @@ kommen hiermit wie folgt überein:
 
 #### Listen der Befreiungen nach Artikel II
 
-[Die vereinbarten Listen der Befreiungen nach Artikel II Absatz 2 werden der Vertragsausfertigung des WTO-Abkommens an dieser Stelle beigefügt[^206].]
+[Die vereinbarten Listen der Befreiungen nach Artikel II Absatz 2 werden der Vertragsausfertigung des WTO-Abkommens an dieser Stelle beigefügt[^207].]
 
 ### Anhang über die Grenzüberschreitung natürlicher Personen <br>zur Erbringung von Dienstleistungen im Rahmen dieses <br>Abkommens
 
@@ -5900,9 +5902,9 @@ kommen hiermit wie folgt überein:
 
 3. Nach den Teilen III und IV dieses Abkommens können Mitglieder über besondere Verpflichtungen verhandeln, die die Grenzüberschreitung aller Kategorien von natürlichen Personen betreffen, die Dienstleistungen nach diesem Abkommen erbringen. Natürliche Personen, für die eine spezifische Verpflichtung gilt, erhalten die Erlaubnis, die Dienstleistung gemäss den Bedingungen der betreffenden Verpflichtung zu erbringen.
 
-4. Dieses Abkommen hindert ein Mitglied nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen in seinem Hoheitsgebiet einschliesslich solcher Massnahmen zu treffen, die zum Schutz der Unversehrtheit seiner Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind; jedoch dürfen solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Handelsvorteile, die einem Mitglied aufgrund der Bedingungen einer spezifischen Verpflichtung zustehen, zunichte machen oder schmälern.[^207]
+4. Dieses Abkommen hindert ein Mitglied nicht daran, Massnahmen zur Regelung der Einreise oder des vorübergehenden Aufenthalts natürlicher Personen in seinem Hoheitsgebiet einschliesslich solcher Massnahmen zu treffen, die zum Schutz der Unversehrtheit seiner Grenzen und zur Gewährleistung der ordnungsgemässen Grenzüberschreitung natürlicher Personen erforderlich sind; jedoch dürfen solche Massnahmen nicht auf eine Weise angewendet werden, dass sie die Handelsvorteile, die einem Mitglied aufgrund der Bedingungen einer spezifischen Verpflichtung zustehen, zunichte machen oder schmälern.[^208]
 
-#### Drittes Protokoll <br>betreffend den Anhang über die Grenzüberschreitung <br>natürlicher Personen zur Erbringung von Dienstleistungen <br>im Rahmen des Abkommens über den Handel <br>mit Dienstleistungen[^208]
+#### Drittes Protokoll <br>betreffend den Anhang über die Grenzüberschreitung <br>natürlicher Personen zur Erbringung von Dienstleistungen <br>im Rahmen des Abkommens über den Handel <br>mit Dienstleistungen[^209]
 
 Abgeschlossen in Genf am 6. Oktober 1995
 
@@ -5910,7 +5912,7 @@ In Kraft getreten für die Schweiz am 29. Dezember 1996
 
 Übersetzung
 
-Die Mitglieder der Welthandelsorganisation, deren Listen[^209] über spezifische Verpflichtungen dem Allgemeinen Abkommen über den Handel mit Dienstleistungen betreffend Personenverkehr diesem Protokoll beigefügt sind,
+Die Mitglieder der Welthandelsorganisation, deren Listen[^210] über spezifische Verpflichtungen dem Allgemeinen Abkommen über den Handel mit Dienstleistungen betreffend Personenverkehr diesem Protokoll beigefügt sind,
 
 Nach Führen von Verhandlungen gemäss der Bestimmungen der ministeriellen Entscheidung über die Verhandlungen im Bereich Personenverkehr, die am 15. April 1994 in Marrakesch angenommen wurde,
 
@@ -6030,7 +6032,7 @@ Für die Zwecke dieses Anhangs gelten folgende Begriffsbestimmungen:
 
 3. Der Rat für Dienstleistungshandel legt die zur Anwendung der Absätze 1 und 2 erforderlichen Verfahren fest.
 
-#### Zweites Protokoll <br>betreffend den zweiten Anhang über <br>Finanzdienstleistungen des Allgemeinen Abkommens <br>über den Handel mit Dienstleistungen[^210]
+#### Zweites Protokoll <br>betreffend den zweiten Anhang über <br>Finanzdienstleistungen des Allgemeinen Abkommens <br>über den Handel mit Dienstleistungen[^211]
 
 Abgeschlossen in Genf am 6. Oktober 1995
 
@@ -6038,7 +6040,7 @@ In Kraft getreten für die Schweiz am 1. September 1996
 
 Übersetzung
 
-Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen diesem Protokoll beigefügt sind[^211] (im folgenden «betroffene Mitglieder» genannt),
+Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen diesem Protokoll beigefügt sind[^212] (im folgenden «betroffene Mitglieder» genannt),
 
 Nach Führen von Verhandlungen gemäss der ministeriellen Entscheidung über Finanzdienstleistungen, die am 15. April 1994 in Marrakesch angenommen wurde,
 
@@ -6073,7 +6075,7 @@ In Anerkennung der spezifischen Merkmale des Sektors Telekommunikationsdienstlei
 
 #### 2. Geltungsbereich
 
-- a) Dieser Anhang gilt für alle Massnahmen eines Mitglieds, die den Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen und deren Nutzung betreffen.[^212]
+- a) Dieser Anhang gilt für alle Massnahmen eines Mitglieds, die den Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen und deren Nutzung betreffen.[^213]
 - b) Dieser Anhang gilt nicht für Massnahmen, welche die kabelgebundene oder drahtlose Übertragung von Radio- oder Fernsehprogrammen betreffen.
 - c) Der Anhang ist nicht dahingehend auszulegen, dass er
   - i) ein Mitglied verpflichtet, einen Dienstleistungserbringer eines anderen Mitglieds zu ermächtigen, Telekommunikationsnetze oder -dienstleistungen einzurichten, aufzubauen, zu erwerben, zu mieten, zu betreiben oder bereitzustellen, die nicht in seiner Liste vorgesehen sind, oder
@@ -6095,7 +6097,7 @@ Bei der Anwendung von Artikel III dieses Abkommens stellt jedes Mitglied sicher,
 
 #### 5. Zugang zu öffentlichen Telekommunikationsnetzen und -dienstleistungen und deren Nutzung
 
-- a) Jedes Mitglied stellt sicher, dass jedem Dienstleistungserbringer eines anderen Mitglieds zu angemessenen und nichtdiskriminierenden Bedingungen das Recht auf Zugang zu öffentlichen Telekommunikationsnetzen und ‑dienstleistungen und auf deren Nutzung für die Erbringung einer in der Liste des betreffenden Mitglieds aufgeführten Dienstleistung eingeräumt wird. Diese Pflicht gilt unter anderem für die Buchstaben b–f[^213].
+- a) Jedes Mitglied stellt sicher, dass jedem Dienstleistungserbringer eines anderen Mitglieds zu angemessenen und nichtdiskriminierenden Bedingungen das Recht auf Zugang zu öffentlichen Telekommunikationsnetzen und ‑dienstleistungen und auf deren Nutzung für die Erbringung einer in der Liste des betreffenden Mitglieds aufgeführten Dienstleistung eingeräumt wird. Diese Pflicht gilt unter anderem für die Buchstaben b–f[^214].
 - b) Jedes Mitglied stellt sicher, dass Dienstleistungserbringern eines anderen Mitglieds das Recht auf Zugang zu allen öffentlichen Telekommunikationsnetzen oder -dienstleistungen, die innerhalb der Grenzen des Mitglieds oder grenzüberschreitend angeboten werden, einschliesslich privater Mietleitungen, sowie auf deren Nutzung eingeräumt wird, und sorgt zu diesem Zweck vorbehaltlich der Buchstaben e und f dafür, dass diese Dienstleistungserbringer die Bewilligung erhalten für
   - i) den Kauf oder die Miete und den Anschluss von End- oder sonstigen Geräten, die an das Netz angeschlossen werden und die der Dienstleistungserbringer zur Bereitstellung seiner Dienstleistungen benötigt;
   - ii) den Anschluss von privaten Mietleitungen oder Privatleitungen an öffentliche Telekommunikationsnetze und -dienstleistungen oder an Leitungen, die ein anderer Dienstleistungserbringer mietet oder besitzt und
@@ -6136,7 +6138,7 @@ Bei der Anwendung von Artikel III dieses Abkommens stellt jedes Mitglied sicher,
 
 2. Absatz 1 gilt nicht für eine spezifische Verpflichtung in bezug auf Basis-Telekommunikationsdienstleistungen, die in der Liste eines Mitglieds aufgeführt sind.
 
-#### Viertes Protokoll <br>betreffend den Anhang zu Verhandlungen <br>über Basis-Telekommunikationsdienstleistungen <br>des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^214]
+#### Viertes Protokoll <br>betreffend den Anhang zu Verhandlungen <br>über Basis-Telekommunikationsdienstleistungen <br>des Allgemeinen Abkommens über den Handel mit Dienstleistungen[^215]
 
 Abgeschlossen in Genf am 15. April 1997
 
@@ -6144,7 +6146,7 @@ In Kraft getreten für die Schweiz am 5. Februar 1998
 
 Übersetzung
 
-Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen betreffend Basistelekommunikationsdienste diesem Protokoll beigefügt sind[^215] (im folgenden «betroffene Mitglieder» genannt),
+Die Mitglieder der Welthandelsorganisation (im folgenden «WTO» genannt), deren Listen über spezifische Verpflichtungen und Listen der Befreiungen von Artikel II des Allgemeinen Abkommens über den Handel mit Dienstleistungen betreffend Basistelekommunikationsdienste diesem Protokoll beigefügt sind[^216] (im folgenden «betroffene Mitglieder» genannt),
 
 Nach Führen von Verhandlungen gemäss der Bestimmungen der ministeriellen Entscheidung über die Verhandlungen im Bereich der Telekommunikation, die am 15. April 1994 in Marrakesch angenommen wurde,
 
@@ -6164,9 +6166,9 @@ Anhang 1C
 
 # Abkommen <br>über handelsbezogene Aspekte <br>der Rechte an geistigem Eigentum (TRIPS)
 
-**Teil I Allgemeine Bestimmungen und Grundsätze**
+**Teil I****Allgemeine Bestimmungen und Grundsätze**
 
-**Teil II Normen über die Verfügbarkeit, den Umfang und die Ausübung der <br>Rechte an geistigem Eigentum**
+**Teil II****Normen über die Verfügbarkeit, den Umfang und die Ausübung der****<br>****Rechte****an geistigem Eigentum**
 
 - 1. Urheberrecht und verwandte Schutzrechte
 - 2. Marken
@@ -6177,7 +6179,7 @@ Anhang 1C
 - 7. Schutz vertraulicher Informationen
 - 8. Kontrolle wettbewerbswidriger Praktiken in vertraglichen Lizen<br> zen
 
-**Teil III Durchsetzung der Rechte an geistigem Eigentum**
+**Teil III****Durchsetzung der Rechte an geistigem Eigentum**
 
 - 1. Allgemeine Pflichten
 - 2. Zivil- und verwaltungsrechtliche Verfahren und Abhilfemass<br> nahmen
@@ -6185,13 +6187,13 @@ Anhang 1C
 - 4. Besondere Voraussetzungen für Massnahmen an der Grenze
 - 5. Strafverfahren
 
-**Teil IV Erwerb und Aufrechterhaltung der Rechte an geistigem Eigentum <br>und damit zusammenhängende Verfahren inter partes**
+**Teil IV****Erwerb und Aufrechterhaltung der Rechte an geistigem Eigentum****<br>****und damit zusammenhängende Verfahren inter partes**
 
-**Teil V Vermeidung und Beilegung von Streitigkeiten**
+**Teil V****Vermeidung und Beilegung von Streitigkeiten**
 
-**Teil VI Übergangsbestimmungen**
+**Teil VI****Übergangsbestimmungen**
 
-**Teil VII Institutionelle Bestimmungen; Schlussbestimmungen**
+**Teil VII****Institutionelle Bestimmungen; Schlussbestimmungen**
 
 ## Abkommen über handelsbezogene Aspekte der Rechte <br>an geistigem Eigentum
 
@@ -6229,7 +6231,7 @@ sind wie folgt übereingekommen:
 
 <sup>2.</sup> Der Begriff «geistiges Eigentum» im Sinne dieses Abkommens umfasst alle Arten des geistigen Eigentums, die Gegenstand der Abschnitte 1–7 von Teil II sind.
 
-<sup>3.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder die in diesem Abkommen vorgesehene Behandlung.[^216] In bezug auf das betreffende Recht an geistigem Eigentum sind unter den Staatsangehörigen der anderen Mitglieder diejenigen natürlichen oder juristischen Personen zu verstehen, welche die Voraussetzungen für die Schutzfähigkeit der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), des Rom-Abkommens und des Vertrags über den Schutz des geistigen Eigentums an integrierten Schaltkreisen erfüllen würden, wenn alle Mitglieder der WTO Mitglieder dieser Übereinkünfte wären.[^217] Ein Mitglied, das von den in Artikel 5 Absatz 3 oder in Artikel 6 Absatz 2 des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation gemäss diesen Bestimmungen an den Rat für handelsbezogene Aspekte der Rechte an geistigem Eigentum («Rat für TRIPS») vor.
+<sup>3.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder die in diesem Abkommen vorgesehene Behandlung.[^217] In bezug auf das betreffende Recht an geistigem Eigentum sind unter den Staatsangehörigen der anderen Mitglieder diejenigen natürlichen oder juristischen Personen zu verstehen, welche die Voraussetzungen für die Schutzfähigkeit der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), des Rom-Abkommens und des Vertrags über den Schutz des geistigen Eigentums an integrierten Schaltkreisen erfüllen würden, wenn alle Mitglieder der WTO Mitglieder dieser Übereinkünfte wären.[^218] Ein Mitglied, das von den in Artikel 5 Absatz 3 oder in Artikel 6 Absatz 2 des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation gemäss diesen Bestimmungen an den Rat für handelsbezogene Aspekte der Rechte an geistigem Eigentum («Rat für TRIPS») vor.
 
 ###### Art. 2 Übereinkünfte über geistiges Eigentum
 
@@ -6239,7 +6241,7 @@ sind wie folgt übereingekommen:
 
 ###### Art. 3 Inländerbehandlung
 
-<sup>1.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder eine Behandlung, die diese gegenüber ihren eigenen Staatsangehörigen in bezug auf den Schutz[^218] des geistigen Eigentums nicht benachteiligt, vorbehaltlich der bereits in der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), dem Rom-Abkommen oder dem Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen vorgesehenen Ausnahmen. In bezug auf die ausübenden Künstler, die Hersteller von Tonträgern und die Sendeunternehmen gilt diese Verpflichtung nur für die in diesem Abkommen vorgesehenen Rechte. Ein Mitglied, dass von den in Artikel 6 der Berner Übereinkunft (1971) oder in Artikel 16 Absatz 1 Buchstabe b des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation nach diesen Bestimmungen an den Rat für TRIPS vor.
+<sup>1.</sup> Die Mitglieder gewähren den Staatsangehörigen der anderen Mitglieder eine Behandlung, die diese gegenüber ihren eigenen Staatsangehörigen in bezug auf den Schutz[^219] des geistigen Eigentums nicht benachteiligt, vorbehaltlich der bereits in der Pariser Verbandsübereinkunft (1967), der Berner Übereinkunft (1971), dem Rom-Abkommen oder dem Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen vorgesehenen Ausnahmen. In bezug auf die ausübenden Künstler, die Hersteller von Tonträgern und die Sendeunternehmen gilt diese Verpflichtung nur für die in diesem Abkommen vorgesehenen Rechte. Ein Mitglied, dass von den in Artikel 6 der Berner Übereinkunft (1971) oder in Artikel 16 Absatz 1 Buchstabe b des Rom-Abkommens vorgesehenen Möglichkeiten Gebrauch macht, nimmt eine Notifikation nach diesen Bestimmungen an den Rat für TRIPS vor.
 
 <sup>2.</sup> Die Mitglieder dürfen in bezug auf Gerichts- und Verwaltungsverfahren, einschliesslich der Bestimmung einer Zustellungsanschrift und der Bestellung eines Vertreters im Hoheitsbereich eines Mitglieds, von den nach Absatz 1 zulässigen Ausnahmen nur Gebrauch machen, wenn diese notwendig sind, um die Einhaltung von Gesetzen und sonstigen Vorschriften sicherzustellen, die mit den Bestimmungen dieses Abkommens nicht unvereinbar sind, und wenn diese Praktiken nicht so angewandt werden, dass sie versteckte Handelsbeschränkungen darstellen.
 
@@ -6375,7 +6377,7 @@ In bezug auf geographische Angaben sehen die Mitglieder die rechtlichen Mittel v
 
 ###### Art. 23 Zusätzlicher Schutz für geographische Angaben für Weine und <br>Spirituosen
 
-<sup>1.</sup> Die Mitglieder sehen die rechtlichen Mittel vor, mit denen die beteiligten Parteien untersagen können, dass geographische Angaben zur Kennzeichnung von Weinen für Weine verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, oder dass geographische Angaben zur Kennzeichnung von Spirituosen für Spirituosen verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, selbst wenn der wahre Ursprung der Waren angegeben oder die geographische Angabe in der Übersetzung verwendet oder von Ausdrücken wie «Art», «Typ», «Stil», «Imitation» oder ähnlichem begleitet wird.[^219]
+<sup>1.</sup> Die Mitglieder sehen die rechtlichen Mittel vor, mit denen die beteiligten Parteien untersagen können, dass geographische Angaben zur Kennzeichnung von Weinen für Weine verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, oder dass geographische Angaben zur Kennzeichnung von Spirituosen für Spirituosen verwendet werden, die ihren Ursprung nicht in dem durch die betreffende geographische Angabe bezeichneten Ort haben, selbst wenn der wahre Ursprung der Waren angegeben oder die geographische Angabe in der Übersetzung verwendet oder von Ausdrücken wie «Art», «Typ», «Stil», «Imitation» oder ähnlichem begleitet wird.[^220]
 
 <sup>2.</sup> Die Eintragung einer Marke für Weine, die eine geographische Angabe enthält oder aus ihr besteht, durch die Weine gekennzeichnet werden, oder einer Marke für Spirituosen, die eine geographische Angabe enthält oder aus ihr besteht, durch die Spirituosen gekennzeichnet werden, wird in bezug auf Weine oder Spirituosen, die diesen Ursprung nicht haben, von Amtes wegen, sofern die Rechtsvorschriften des Mitglieds dies zulassen, oder auf Antrag einer beteiligten Partei abgelehnt oder für ungültig erklärt.
 
@@ -6428,7 +6430,7 @@ so dürfen die zur Umsetzung dieses Abschnitts getroffenen Massnahmen die Eintra
 
 ###### Art. 27 Patentfähiger Gegenstand
 
-<sup>1.</sup> Vorbehaltlich der Absätze 2 und 3 werden Patente für Erfindungen, ob es sich um Erzeugnisse oder Verfahren handelt, auf allen Gebieten der Technik erteilt, sofern sie neu sind, auf einer erfinderischen Tätigkeit beruhen und gewerblich anwendbar sind.[^220] Vorbehaltlich des Artikels 65 Absatz 4, des Artikels 70 Absatz 8 und des Absatzes 3 erfolgt die Erteilung von Patenten und die Ausübung von Patentrechten unabhängig vom Ort der Erfindung, vom Gebiet der Technik oder davon, ob die Erzeugnisse eingeführt oder im Land selber hergestellt werden.
+<sup>1.</sup> Vorbehaltlich der Absätze 2 und 3 werden Patente für Erfindungen, ob es sich um Erzeugnisse oder Verfahren handelt, auf allen Gebieten der Technik erteilt, sofern sie neu sind, auf einer erfinderischen Tätigkeit beruhen und gewerblich anwendbar sind.[^221] Vorbehaltlich des Artikels 65 Absatz 4, des Artikels 70 Absatz 8 und des Absatzes 3 erfolgt die Erteilung von Patenten und die Ausübung von Patentrechten unabhängig vom Ort der Erfindung, vom Gebiet der Technik oder davon, ob die Erzeugnisse eingeführt oder im Land selber hergestellt werden.
 
 <sup>2.</sup> Die Mitglieder können Erfindungen von der Patentierbarkeit ausschliessen, wenn die Verhinderung ihrer gewerblichen Verwertung in ihrem Hoheitsgebiet zum Schutz der öffentlichen Ordnung oder der guten Sitten einschliesslich des Schutzes des Lebens oder der Gesundheit von Menschen, Tieren oder Pflanzen oder zur Vermeidung einer schweren Schädigung der Umwelt notwendig ist, sofern der Ausschluss nicht allein deshalb vorgenommen wird, weil das Landesrecht die Verwertung verbietet.
 
@@ -6445,7 +6447,7 @@ Die Mitglieder können von der Patentierbarkeit auch ausschliessen:
 
 Ein Patent verleiht seinem Inhaber die folgenden ausschliesslichen Rechte:
 
-- a) wenn der Gegenstand des Patents ein Erzeugnis ist, Dritten zu untersagen, ohne Zustimmung des Inhabers folgende Handlungen vorzunehmen: das Herstellen, das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr[^221] des Erzeugnisses;
+- a) wenn der Gegenstand des Patents ein Erzeugnis ist, Dritten zu untersagen, ohne Zustimmung des Inhabers folgende Handlungen vorzunehmen: das Herstellen, das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr[^222] des Erzeugnisses;
 - b) wenn der Gegenstand des Patents ein Verfahren ist, Dritten zu untersagen, ohne Zustimmung des Inhabers das Verfahren anzuwenden und folgende Handlungen vorzunehmen: das Benutzen, das Anbieten, das Verkaufen und die diesen Zwecken dienende Einfuhr zumindest des durch das Verfahren unmittelbar hergestellten Erzeugnisses.
 
 <sup>2.</sup> Der Patentinhaber ist auch berechtigt, das Patent rechtsgeschäftlich oder auf dem Wege der Rechtsnachfolge zu übertragen und Lizenzverträge zu schliessen.
@@ -6462,7 +6464,7 @@ Die Mitglieder können begrenzte Ausnahmen von den ausschliesslichen Rechten aus
 
 ###### Art. 31 Sonstige Benutzung ohne Erlaubnis des Rechtsinhabers
 
-Lässt das Recht eines Mitglieds die sonstige Benutzung[^222] des Gegenstands eines Patents ohne Erlaubnis des Rechtsinhabers zu, einschliesslich der Benutzung durch die Regierung oder durch von der Regierung ermächtigte Dritte, so sind die folgenden Bestimmungen zu beachten:
+Lässt das Recht eines Mitglieds die sonstige Benutzung[^223] des Gegenstands eines Patents ohne Erlaubnis des Rechtsinhabers zu, einschliesslich der Benutzung durch die Regierung oder durch von der Regierung ermächtigte Dritte, so sind die folgenden Bestimmungen zu beachten:
 
 - a) Die Erlaubnis zu einer solchen Benutzung ist nach den Umständen des Einzelfalls zu prüfen;
 - b) eine solche Benutzung darf nur erlaubt werden, wenn derjenige, der die Benutzung beabsichtigt, sich vor der Benutzung darum bemüht hat, die Erlaubnis des Rechtsinhabers zu angemessenen, geschäftsüblichen Bedingungen zu erhalten, und wenn diese Bemühungen innerhalb einer angemessenen Frist ohne Erfolg geblieben sind. Ein Mitglied kann im Fall des nationalen Notstands oder sonstiger Umstände von äusserster Dringlichkeit oder in Fällen der öffentlichen, nichtgewerblichen Benutzung auf dieses Erfordernis verzichten. Im Fall des nationalen Notstands oder sonstiger Umstände von äusserster Dringlichkeit ist jedoch der Rechtsinhaber zu benachrichtigen, sobald dies durchführbar ist. Wenn im Fall der öffentlichen, nichtgewerblichen Benutzung die Regierung oder der Unternehmer, ohne eine Patentnachforschung vorgenommen zu haben, weiss oder aufgrund der Umstände wissen muss, dass ein gültiges Patent von der oder für die Regierung benutzt wird oder benutzt werden wird, ist der Rechtsinhaber umgehend zu benachrichtigen;
@@ -6499,7 +6501,7 @@ Es ist die Möglichkeit vorzusehen, den Entscheid, mit dem ein Patent widerrufen
 
 ###### Art. 33 Schutzdauer
 
-Die Schutzdauer muss mindestens zwanzig Jahre vom Tag der Anmeldung an betragen.[^223]
+Die Schutzdauer muss mindestens zwanzig Jahre vom Tag der Anmeldung an betragen.[^224]
 
 ###### Art. 34 Verfahrenspatente: Beweislast
 
@@ -6522,7 +6524,7 @@ Die Mitglieder vereinbaren, den Schutz der Layout-Designs (Topographien) integri
 
 ###### Art. 36 Schutzumfang
 
-Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden Handlungen als rechtswidrig, wenn sie ohne Erlaubnis des Rechtsinhabers[^224] vorgenommen werden: die Einfuhr, das Verkaufen oder das sonstige Verbreiten eines geschützten Layout-Designs, eines integrierten Schaltkreises, in dem ein geschütztes Layout-Design enthalten ist, oder einer Ware, in der ein solcher integrierter Schaltkreis enthalten ist, zu gewerblichen Zwecken, allerdings nur soweit sie weiterhin ein rechtswidrig nachgebildetes Layout-Design enthält.
+Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden Handlungen als rechtswidrig, wenn sie ohne Erlaubnis des Rechtsinhabers[^225] vorgenommen werden: die Einfuhr, das Verkaufen oder das sonstige Verbreiten eines geschützten Layout-Designs, eines integrierten Schaltkreises, in dem ein geschütztes Layout-Design enthalten ist, oder einer Ware, in der ein solcher integrierter Schaltkreis enthalten ist, zu gewerblichen Zwecken, allerdings nur soweit sie weiterhin ein rechtswidrig nachgebildetes Layout-Design enthält.
 
 ###### Art. 37 Handlungen, die nicht der Erlaubnis des Rechtsinhabers bedürfen
 
@@ -6544,7 +6546,7 @@ Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden H
 
 1**.** Zur Gewährleistung eines wirksamen Schutzes gegen unlauteren Wettbewerb entsprechend Artikel 10<sup>bis</sup> der Pariser Verbandsübereinkunft (1967) schützen die Mitglieder vertrauliche Informationen nach Massgabe von Absatz 2 und dem Staat oder den staatlichen Stellen vorgelegte Angaben nach Massgabe von Absatz 3.
 
-<sup>2.</sup> Natürliche und juristische Personen haben die Möglichkeit zu untersagen, dass Informationen, die sich rechtmässig in ihrer Verfügungsgewalt befinden, ohne ihre Zustimmung in einer gegen die redliche Geschäftspraxis verstossenden Weise[^225] Dritten preisgegeben oder von diesen erworben oder verwendet werden, solange diese Informationen
+<sup>2.</sup> Natürliche und juristische Personen haben die Möglichkeit zu untersagen, dass Informationen, die sich rechtmässig in ihrer Verfügungsgewalt befinden, ohne ihre Zustimmung in einer gegen die redliche Geschäftspraxis verstossenden Weise[^226] Dritten preisgegeben oder von diesen erworben oder verwendet werden, solange diese Informationen
 
 - a) in dem Sinne geheim sind, dass sie weder in ihrer Gesamtheit noch in der genauen Anordnung und Zusammenstellung ihrer Bestandteile den Angehörigen der Kreise, die sich normalerweise mit den betreffenden Informationen befassen, allgemein bekannt oder leicht zugänglich sind;
 - b) einen Marktwert haben, weil sie geheim sind; und
@@ -6584,7 +6586,7 @@ Vorbehaltlich des Artikels 37 Absatz 1 betrachten die Mitglieder die folgenden H
 
 ###### Art. 42 Gerechte und billige Verfahren
 
-Die Mitglieder machen den Rechtsinhabern[^226] Zivilverfahren für die Durchsetzung der unter dieses Abkommen fallenden Rechte an geistigem Eigentum zugänglich. Die beklagte Partei hat Anspruch auf rechtzeitige schriftliche Benachrichtigung, die genügend Einzelheiten einschliesslich der Anspruchsgrundlage enthalten muss. Den Parteien ist zu gestatten, sich durch einen unabhängigen Prozessbevollmächtigten vertreten zu lassen, und es darf ihnen in den Verfahren keine unzumutbare Pflicht zum persönlichen Erscheinen auferlegt werden. Die Parteien dieser Verfahren sind berechtigt, ihre Behauptungen zu substantiieren und alle zweckdienlichen Beweismittel beizubringen. In den Verfahren sind Mittel vorzusehen, mit denen vertrauliche Informationen gekennzeichnet und geschützt werden, sofern dies nicht den verfassungsrechtlichen Vorschriften widerspricht.
+Die Mitglieder machen den Rechtsinhabern[^227] Zivilverfahren für die Durchsetzung der unter dieses Abkommen fallenden Rechte an geistigem Eigentum zugänglich. Die beklagte Partei hat Anspruch auf rechtzeitige schriftliche Benachrichtigung, die genügend Einzelheiten einschliesslich der Anspruchsgrundlage enthalten muss. Den Parteien ist zu gestatten, sich durch einen unabhängigen Prozessbevollmächtigten vertreten zu lassen, und es darf ihnen in den Verfahren keine unzumutbare Pflicht zum persönlichen Erscheinen auferlegt werden. Die Parteien dieser Verfahren sind berechtigt, ihre Behauptungen zu substantiieren und alle zweckdienlichen Beweismittel beizubringen. In den Verfahren sind Mittel vorzusehen, mit denen vertrauliche Informationen gekennzeichnet und geschützt werden, sofern dies nicht den verfassungsrechtlichen Vorschriften widerspricht.
 
 ###### Art. 43 Beweismittel
 
@@ -6645,11 +6647,11 @@ Soweit in verwaltungsrechtlichen Verfahren als Folge von Sachentscheiden zivilre
 
 <sup>8.</sup> Soweit in verwaltungsrechtlichen Verfahren vorsorgliche Massnahmen angeordnet werden können, müssen diese Verfahren Grundsätzen entsprechen, die im wesentlichen den in diesem Abschnitt dargelegten Grundsätzen gleichwertig sind.
 
-#### Abschnitt 4: Besondere Voraussetzungen für Massnahmen an der Grenze[^227]
+#### Abschnitt 4: Besondere Voraussetzungen für Massnahmen an der Grenze[^228]
 
 ###### Art. 51 Aussetzung der Freigabe durch die Zollbehörden
 
-Die Mitglieder sehen nach den nachstehenden Bestimmungen Verfahren[^228] vor, in denen ein Rechtsinhaber, der triftige Gründe zu der Annahme hat, dass es zur Einfuhr von nachgeahmten Markenwaren oder unerlaubt hergestellten urheberrechtlich geschützten Waren[^229] kommen kann, bei den zuständigen Verwaltungs- oder Justizbehörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe dieser Waren aussetzen. Die Mitglieder können vorsehen, dass ein solcher Antrag auch in bezug auf Waren gestellt werden kann, bei denen es um andere Verletzungen von Rechten an geistigem Eigentum geht, sofern die Voraussetzungen dieses Abschnitts erfüllt sind. Die Mitglieder können ferner entsprechende Verfahren für die Aussetzung der Freigabe von Waren, die für die Ausfuhr aus ihrem Hoheitsgebiet bestimmt sind, durch die Zollbehörden vorsehen.
+Die Mitglieder sehen nach den nachstehenden Bestimmungen Verfahren[^229] vor, in denen ein Rechtsinhaber, der triftige Gründe zu der Annahme hat, dass es zur Einfuhr von nachgeahmten Markenwaren oder unerlaubt hergestellten urheberrechtlich geschützten Waren[^230] kommen kann, bei den zuständigen Verwaltungs- oder Justizbehörden schriftlich beantragen kann, dass die Zollbehörden die Freigabe dieser Waren aussetzen. Die Mitglieder können vorsehen, dass ein solcher Antrag auch in bezug auf Waren gestellt werden kann, bei denen es um andere Verletzungen von Rechten an geistigem Eigentum geht, sofern die Voraussetzungen dieses Abschnitts erfüllt sind. Die Mitglieder können ferner entsprechende Verfahren für die Aussetzung der Freigabe von Waren, die für die Ausfuhr aus ihrem Hoheitsgebiet bestimmt sind, durch die Zollbehörden vorsehen.
 
 ###### Art. 52 Antrag
 
@@ -6816,26 +6818,26 @@ Das Abkommen ist nicht so auszulegen,
 
 1. Im Sinne von Artikel 31<sup>bis</sup> und dieses Anhangs:
 
-- a) bedeutet «pharmazeutisches Produkt» patentierte oder durch ein patentiertes Verfahren hergestellte Produkte des pharmazeutischen Sektors, die notwendig sind, um den öffentlichen Gesundheitsproblemen nach Absatz 1 der Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit (WT/MIN(01)/DEC/2) zu begegnen. Dabei soll der Begriff die zur Herstellung des Produkts notwendigen Wirkstoffe und die zu dessen Nutzung notwendigen Diagnosemittel einschliessen[^230];
-- b) bedeutet «anspruchsberechtigtes importierendes Mitglied» die am wenigsten entwickelten Mitglieder und alle anderen Mitglieder, die dem Rat für TRIPS gemeldet haben[^231], dass sie das System nach Artikel 31<sup>bis</sup> und nach diesem Anhang («System») als Importeur zu nutzen beabsichtigen, wobei ein Mitglied jederzeit soll melden können, dass es das System entweder uneingeschränkt oder eingeschränkt nutzen wird, zum Beispiel nur in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit oder im Falle der nicht kommerziellen Verwendung zum Wohle der Allgemeinheit. Es wird zur Kenntnis genommen, dass manche Mitglieder das System nicht in der Eigenschaft als importierende Mitglieder[^232] nutzen werden und dass manche andere Mitglieder erklärt haben, dass sie das System ausschliesslich in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit nutzen würden;
+- a) bedeutet «pharmazeutisches Produkt» patentierte oder durch ein patentiertes Verfahren hergestellte Produkte des pharmazeutischen Sektors, die notwendig sind, um den öffentlichen Gesundheitsproblemen nach Absatz 1 der Erklärung zum TRIPS-Abkommen und zur öffentlichen Gesundheit (WT/MIN(01)/DEC/2) zu begegnen. Dabei soll der Begriff die zur Herstellung des Produkts notwendigen Wirkstoffe und die zu dessen Nutzung notwendigen Diagnosemittel einschliessen[^231];
+- b) bedeutet «anspruchsberechtigtes importierendes Mitglied» die am wenigsten entwickelten Mitglieder und alle anderen Mitglieder, die dem Rat für TRIPS gemeldet haben[^232], dass sie das System nach Artikel 31<sup>bis</sup> und nach diesem Anhang («System») als Importeur zu nutzen beabsichtigen, wobei ein Mitglied jederzeit soll melden können, dass es das System entweder uneingeschränkt oder eingeschränkt nutzen wird, zum Beispiel nur in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit oder im Falle der nicht kommerziellen Verwendung zum Wohle der Allgemeinheit. Es wird zur Kenntnis genommen, dass manche Mitglieder das System nicht in der Eigenschaft als importierende Mitglieder[^233] nutzen werden und dass manche andere Mitglieder erklärt haben, dass sie das System ausschliesslich in Situationen eines nationalen Notstands oder unter anderen Umständen von äusserster Dringlichkeit nutzen würden;
 - c) bedeutet «exportierendes Mitglied» ein Mitglied, welches das System zur Produktion pharmazeutischer Produkte für ein anspruchsberechtigtes importierendes Mitglied nutzt und sie in dieses exportiert.
 
 2. Die in Artikel 31<sup>bis</sup> Absatz 1 erwähnten Modalitäten sehen vor, dass:
 
 - a)
-  das anspruchsberechtigte importierende Mitglied oder die anspruchsberechtigten importierenden Mitglieder[^233] dem Rat für TRIPS eine Notifikation unterbreitet hat bzw. haben, die:
-  - i) Namen und voraussichtlich benötigte Mengen des benötigten pharmazeutischen Produkts bzw. der benötigten pharmazeutischen Produkte[^234] spezifiziert,
+  das anspruchsberechtigte importierende Mitglied oder die anspruchsberechtigten importierenden Mitglieder[^234] dem Rat für TRIPS eine Notifikation unterbreitet hat bzw. haben, die:
+  - i) Namen und voraussichtlich benötigte Mengen des benötigten pharmazeutischen Produkts bzw. der benötigten pharmazeutischen Produkte[^235] spezifiziert,
   - ii) sofern es sich beim importierenden Mitglied nicht um eines der am wenigsten entwickelten Mitglieder handelt, bestätigt, dass das betreffende importierende Mitglied dargelegt hat, dass es entweder über ungenügende oder über keine eigenen Herstellungskapazitäten im pharmazeutischen Sektor verfügt, um den Bedarf am betreffenden Produkt bzw. an den betreffenden Produkten nach dem Appendix zu diesem Anhang zu decken, und
-  - iii) sofern ein pharmazeutisches Produkt in seinem Hoheitsgebiet patentiert ist, bestätigt, dass es eine Zwangslizenz nach den Artikeln 31 und 31<sup>bis</sup> und den Bestimmungen dieses Anhangs erteilt hat oder zu erteilen gedenkt[^235];
+  - iii) sofern ein pharmazeutisches Produkt in seinem Hoheitsgebiet patentiert ist, bestätigt, dass es eine Zwangslizenz nach den Artikeln 31 und 31<sup>bis</sup> und den Bestimmungen dieses Anhangs erteilt hat oder zu erteilen gedenkt[^236];
 - b)
   die vom exportierenden Mitglied im Rahmen dieses Systems erteilte Zwangslizenz folgende Bedingungen enthalten muss:
   - i) die unter Zwangslizenz hergestellte Menge darf die zur Deckung des Bedarfs des anspruchsberechtigten importierenden Mitglieds bzw. der anspruchsberechtigten importierenden Mitglieder benötigte Menge nicht übersteigen, und die Gesamtheit dieser Produktion muss in das Mitglied bzw. die Mitglieder exportiert werden, das bzw. die dem Rat für TRIPS seinen bzw. ihren Bedarf gemeldet haben,
   - ii) die unter Zwangslizenz produzierten Produkte sind durch eine besondere Etikettierung oder Markierung klar als Produkte zu kennzeichnen, die nach diesem System produziert wurden. Die Lieferanten müssen die Produkte durch eine spezielle Verpackung und/oder eine spezielle Farbe/Form der Produkte selbst unterscheiden, sofern eine solche Unterscheidung möglich ist und sich nicht erheblich auf den Preis auswirkt, und
   - iii)
-    vor dem Versand veröffentlicht der Lizenznehmer die folgenden Angaben auf einer Website[^236]:
+    vor dem Versand veröffentlicht der Lizenznehmer die folgenden Angaben auf einer Website[^237]:
     - – die zu liefernden Mengen für jedes Zielland nach Ziffer i und
     - – die Unterscheidungsmerkmale des betreffenden Produkts bzw. der betreffenden Produkte nach Ziffer ii;
-- c) das exportierende Mitglied dem Rat für TRIPS die Erteilung der Lizenz einschliesslich der daran geknüpften Bedingungen[^237] notifiziert[^238]. Die Notifikation enthält den Namen und die Adresse des Lizenznehmers, das Produkt bzw. die Produkte, für das bzw. die die Lizenz erteilt wurde, die Mengen, für die sie erteilt wurde, das Land bzw. die Länder, in das bzw. die das Produkt bzw. die Produkte geliefert werden sollen, sowie die Dauer der Lizenz. Die Notifikation enthält auch die Adresse der in Buchstabe b Ziffer iii erwähnten Website.
+- c) das exportierende Mitglied dem Rat für TRIPS die Erteilung der Lizenz einschliesslich der daran geknüpften Bedingungen[^238] notifiziert[^239]. Die Notifikation enthält den Namen und die Adresse des Lizenznehmers, das Produkt bzw. die Produkte, für das bzw. die die Lizenz erteilt wurde, die Mengen, für die sie erteilt wurde, das Land bzw. die Länder, in das bzw. die das Produkt bzw. die Produkte geliefert werden sollen, sowie die Dauer der Lizenz. Die Notifikation enthält auch die Adresse der in Buchstabe b Ziffer iii erwähnten Website.
 
 3. Um sicherzustellen, dass die nach diesem System importierten Produkte für die Zwecke der öffentlichen Gesundheit genutzt werden, für die sie importiert werden, ergreifen die anspruchsberechtigten importierenden Mitglieder im Rahmen ihrer Möglichkeiten angemessene Massnahmen, die im Verhältnis stehen zu ihren administrativen Möglichkeiten und dem Risiko einer Zweckentfremdung, um die Wiederausfuhr der nach diesem System tatsächlich in ihr Hoheitsgebiet importierten Produkte zu verhindern. Hat ein anspruchsberechtigtes importierendes Mitglied, das ein Entwicklungsland oder ein am wenigsten entwickeltes Land ist, Schwierigkeiten bei der Umsetzung dieser Bestimmung, so bieten die Industrieland-Mitglieder auf Antrag und zu gegenseitig vereinbarten Modalitäten und Bedingungen eine technische und finanzielle Zusammenarbeit an, um die Umsetzung zu erleichtern.
 
@@ -6869,15 +6871,15 @@ Die Mitglieder kommen wie folgt überein:
 
 - A) Abkommen zur Errichtung der Welthandelsorganisation
 - B) Multilaterale Handelsübereinkünfte
-- Anhang 1A: Multilaterale Handelsübereinkünfte
+- Anhang 1A: <br> Multilaterale Handelsübereinkünfte
 - Anhang 1B: Allgemeines Abkommen über den Handel mit Dienstleistungen
 - Anhang 1C: Abkommen über handelsbezogene Aspekte der Rechte an geistigem Eigentum
 - Anhang 2: Vereinbarung über Regeln und Verfahren für die Streitbeilegung
 - C) Plurilaterale Handelsübereinkünfte
 - Anhang 4: Übereinkommen über den Handel mit Zivilluftfahrzeugen
-- Übereinkommen über das öffentliche Beschaffungswesen[^239]
-- Internationale Übereinkunft über Milcherzeugnisse[^240]
-- Internationale Übereinkunft über Rindfleisch[^241]
+- Übereinkommen über das öffentliche Beschaffungswesen[^240]
+- Internationale Übereinkunft über Milcherzeugnisse[^241]
+- Internationale Übereinkunft über Rindfleisch[^242]
 
 Die Anwendbarkeit dieser Vereinbarung auf Plurilaterale Handelsübereinkünfte unterliegt einem Beschluss der Vertragsparteien der jeweiligen Übereinkunft, der die Bedingungen für die Anwendung der Vereinbarung auf die jeweilige Übereinkunft festlegt, einschliesslich etwaiger dem DSB notifizierter besonderer oder zusätzlicher Regeln oder Verfahren zur Aufnahme in Anlage 2.
 
@@ -7011,19 +7013,19 @@ Anhang 4.a
 
 # Übereinkommen <br>über den Handel mit Zivilluftfahrzeugen
 
-Das Übereinkommen über den Handel mit Zivilluftfahrzeugen, abgeschlossen am 12. April 1979[^242] in Genf, wurde im Nachhinein geändert, berichtigt und verbessert.
+Das Übereinkommen über den Handel mit Zivilluftfahrzeugen, abgeschlossen am 12. April 1979[^243] in Genf, wurde im Nachhinein geändert, berichtigt und verbessert.
 
 Anhang 4.b
 
-# Übereinkommen <br>über das öffentliche Beschaffungswesen[^243]
+# Übereinkommen <br>über das öffentliche Beschaffungswesen[^244]
 
 Anhang 4.c
 
-# Internationale Übereinkunft <br>über Milcherzeugnisse[^244]
+# Internationale Übereinkunft <br>über Milcherzeugnisse[^245]
 
 Anhang 4.d
 
-# Internationale Übereinkunft <br>über Rindfleisch[^245]
+# Internationale Übereinkunft <br>über Rindfleisch[^246]
 
 Geltungsbereich am 2. Juli 2019
 
@@ -7196,7 +7198,7 @@ Geltungsbereich am 2. Juli 2019
 | Vietnam |  |  | 11. Januar | 2007 |
 | Zentralafrikanische Republik |  |  | 31. Mai | 1995 |
 | Zypern |  |  | 30. Juli | 1995 |
-| <sup>a</sup> Vom 1. Jan. 1995 bis zum 30. Juni 1997 war Hong Kong ein Gründungsmitglied der WTO in seiner Eigenschaft als Kronkolonie des Vereinigten Königreichs. Seit dem 1. Juli 1997 bildet Hong Kong eine Besondere Verwaltungsregion (RAS) der Volksrepublik China und behält den Status eines gesonderten Zollgebiets. Hong Kong bleibt Mitglied der WTO unter der Bezeichnung Hong Kong, China.<sup>b</sup> Vom 1. Jan. 1995 bis zum 19. Dez. 1999 war Macao ein Gründungsmitglied der WTO als Kolonie Portugals. Am 20. Dez. 1999 wurde Macau eine RAS der Volksrepublik China. Macau bleibt Mitglied der WTO unter dem Namen Macau, China.<sup>c</sup>Seit dem 1. Jan. 2002 ist das gesonderte Zollgebiet Taiwan, Penghu, Kinmen, und Matsu (Chinesisches Taipei) Mitglied der Welthandelsorganisation (WTO) unter dem Namen Chinesisches Taipei. |  |  |  |  |
+| <sup>a</sup> Vom 1. Jan. 1995 bis zum 30. Juni 1997 war Hong Kong ein Gründungsmitglied der WTO in seiner Eigenschaft als Kronkolonie des Vereinigten Königreichs. Seit dem 1. Juli 1997 bildet Hong Kong eine Besondere Verwaltungsregion (RAS) der Volksrepublik China und behält den Status eines gesonderten Zollgebiets. Hong Kong bleibt Mitglied der WTO unter der Bezeichnung Hong Kong, China.<sup>b</sup> Vom 1. Jan. 1995 bis zum 19. Dez. 1999 war Macao ein Gründungsmitglied der WTO als Kolonie Portugals. Am 20. Dez. 1999 wurde Macau eine RAS der Volksrepublik China. Macau bleibt Mitglied der WTO unter dem Namen Macau, China.<sup>c</sup> Seit dem 1. Jan. 2002 ist das gesonderte Zollgebiet Taiwan, Penghu, Kinmen, und Matsu (Chinesisches Taipei) Mitglied der Welthandelsorganisation (WTO) unter dem Namen Chinesisches Taipei. |  |  |  |  |
 
 [^1]: AS 1995 2113
 [^2]: SR 0.632.21
@@ -7222,224 +7224,225 @@ Geltungsbereich am 2. Juli 2019
 [^22]: SR 0.632.21
 [^23]: Im Auftrag der Zollunion zwischen der Schweiz und Liechtenstein.
 [^24]: SR 0.632.20, Anhang 1A.1
-[^25]: Die Liste LIX-Schweiz-Liechtenstein im Bereich Informations-Technologiegüter wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden im BBl 2017 1083 publiziert. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern bezogen oder eingesehen werden (AS 2018 3387).
+[^25]: Die Liste LIX-Schweiz-Liechtenstein im Bereich Informations-Technologiegüter wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden im BBl 2017 1083 publiziert. Die Informationen sind als Separatdruck beim Bundesamt für Zoll und Grenzsicherheit, 3003 Bern erhältlich. (AS 2018 3387).
 [^26]: Dieser Wert ist vom Sekretariat der Welthandelsorganisation zu berechnen und den Vertragsparteien auf Grundlage der neuesten verfügbaren Daten mitzuteilen.
 [^27]: SR 0.632.20 Anhang 1A.1
-[^28]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden in SR 0.632.290.17; AS 2021 247 publiziert. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
-[^29]: BBl 2021 679
-[^30]: SR 0.632.21
-[^31]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
-[^32]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
-[^33]: Diese Massnahmen schliessen mengenmässige Einfuhrbeschränkungen, bewegliche Einfuhrabschöpfungen, Mindesteinfuhrpreise, nichtautomatische Einfuhrlizenzerteilung, nichttarifäre Massnahmen staatlicher Handelsunternehmen, freiwillige Ausfuhrbeschränkungen und ähnliche Grenzmassnahmen ein, die keine Zölle im eigentlichen Sinne darstellen, auch wenn solche Massnahmen aufgrund von länderspezifischen Abweichungen von den Bestimmungen des GATT 1947 beibehalten werden, nicht dagegen Massnahmen, die aufgrund von Zahlungsbilanzbestimmungen und anderen allgemeinen, nicht landwirtschaftsspezifischen Bestimmungen des GATT 1994 oder der anderen Multilateralen Handelsübereinkünfte in Anhang 1A des WTO-Abkommens beibehalten werden.
-[^34]: Der Referenzpreis, der bei der Berufung auf diesen Buchstaben zugrunde gelegt wird, ist in der Regel der durchschnittliche cif-Wert je Einheit des betreffenden Erzeugnisses oder ein hinsichtlich Qualität und Verarbeitungsstufe des Erzeugnisses angemessener Preis. Er ist nach seiner ersten Anwendung zu veröffentlichen und insoweit zur Verfügung zu stellen, als dies erforderlich ist, damit andere Mitglieder den gegebenenfalls erhobenen Zusatzzoll beurteilen können.
-[^35]: Wird der interne Verbrauch nicht berücksichtigt, so wird die Grund-Auslösungsschwelle gemäss Absatz 4 Buchstabe a zugrunde gelegt.
-[^36]: [AS 1986 2049, 1987 1815, 1989 1541, 1991 800 801, 1994 356 357. AS 1996 2642] Siehe heute: Internationales Getreideabkommen von 1995 (SR 0.916.111.311).
-[^37]: «Ausgleichszölle» im Sinne dieses Artikels sind die in Artikel VI des GATT 1994 und Teil V des Übereinkommens über Subventionen und Ausgleichsmassnahmen erfassten Abgaben.
-[^38]: Die zwischen runden Klammern stehenden Warenbezeichnungen sind nicht notwendigerweise erschöpfend.
-[^39]: Für die Zwecke von Abs. 3 gelten staatliche Vorratsprogramme in Entwicklungsländern, die transparent und nach amtlich bekanntgemachten Kriterien oder Richtlinien durchgeführt werden, als mit diesem Absatz vereinbar; dies gilt auch für Programme, in deren Rahmen Nahrungsmittelvorräte für die Ernährungssicherung zu amtlich geregelten Preisen gekauft und verkauft werden, sofern die Differenz zwischen dem Kaufpreis und dem externen Referenzpreis in dem AMS berücksichtigt wird.
-[^40]: Für die Zwecke der Abs. 3 und 4 gilt die Bereitstellung von Nahrungsmitteln zu subventionierten Preisen mit dem Ziel, den Ernährungsbedarf der bedürftigsten Bevölkerungsgruppen in städtischen und ländlichen Gebieten der Entwicklungsländer regelmässig zu vertretbaren Preisen zu decken, als mit diesem Absatz vereinbar.
+[^28]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden in SR 0.632.290.17; AS 2021 247 publiziert. Die Informationen sind als Separatdruck beim Bundesamt für Zoll und Grenzsicherheit, 3003 Bern erhältlich.
+[^29]: Art. 1 Abs. 1 Bst. a des BB vom 19. März 2021 (AS 2026 622; BBl 2021 348)
+[^30]: AS 2022 326
+[^31]: SR 0.632.21
+[^32]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die Informationen sind als Separatdruck beim Bundesamt für Zoll und Grenzsicherheit, 3003 Bern erhältlich.
+[^33]: Die Liste LIX-Schweiz-Liechtenstein wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern, bezogen oder eingesehen werden.
+[^34]: Diese Massnahmen schliessen mengenmässige Einfuhrbeschränkungen, bewegliche Einfuhrabschöpfungen, Mindesteinfuhrpreise, nichtautomatische Einfuhrlizenzerteilung, nichttarifäre Massnahmen staatlicher Handelsunternehmen, freiwillige Ausfuhrbeschränkungen und ähnliche Grenzmassnahmen ein, die keine Zölle im eigentlichen Sinne darstellen, auch wenn solche Massnahmen aufgrund von länderspezifischen Abweichungen von den Bestimmungen des GATT 1947 beibehalten werden, nicht dagegen Massnahmen, die aufgrund von Zahlungsbilanzbestimmungen und anderen allgemeinen, nicht landwirtschaftsspezifischen Bestimmungen des GATT 1994 oder der anderen Multilateralen Handelsübereinkünfte in Anhang 1A des WTO-Abkommens beibehalten werden.
+[^35]: Der Referenzpreis, der bei der Berufung auf diesen Buchstaben zugrunde gelegt wird, ist in der Regel der durchschnittliche cif-Wert je Einheit des betreffenden Erzeugnisses oder ein hinsichtlich Qualität und Verarbeitungsstufe des Erzeugnisses angemessener Preis. Er ist nach seiner ersten Anwendung zu veröffentlichen und insoweit zur Verfügung zu stellen, als dies erforderlich ist, damit andere Mitglieder den gegebenenfalls erhobenen Zusatzzoll beurteilen können.
+[^36]: Wird der interne Verbrauch nicht berücksichtigt, so wird die Grund-Auslösungsschwelle gemäss Absatz 4 Buchstabe a zugrunde gelegt.
+[^37]: [AS 1986 2049, 1987 1815, 1989 1541, 1991 800 801, 1994 356 357. AS 1996 2642] Siehe heute: Internationales Getreideabkommen von 1995 (SR 0.916.111.311).
+[^38]: «Ausgleichszölle» im Sinne dieses Artikels sind die in Artikel VI des GATT 1994 und Teil V des Übereinkommens über Subventionen und Ausgleichsmassnahmen erfassten Abgaben.
+[^39]: Die zwischen runden Klammern stehenden Warenbezeichnungen sind nicht notwendigerweise erschöpfend.
+[^40]: Für die Zwecke von Abs. 3 gelten staatliche Vorratsprogramme in Entwicklungsländern, die transparent und nach amtlich bekanntgemachten Kriterien oder Richtlinien durchgeführt werden, als mit diesem Absatz vereinbar; dies gilt auch für Programme, in deren Rahmen Nahrungsmittelvorräte für die Ernährungssicherung zu amtlich geregelten Preisen gekauft und verkauft werden, sofern die Differenz zwischen dem Kaufpreis und dem externen Referenzpreis in dem AMS berücksichtigt wird.
 [^41]: Für die Zwecke der Abs. 3 und 4 gilt die Bereitstellung von Nahrungsmitteln zu subventionierten Preisen mit dem Ziel, den Ernährungsbedarf der bedürftigsten Bevölkerungsgruppen in städtischen und ländlichen Gebieten der Entwicklungsländer regelmässig zu vertretbaren Preisen zu decken, als mit diesem Absatz vereinbar.
-[^42]: AS 2015 1603
-[^43]: Absatz 13 der Doha-Ministererklärung (Dokument WT/MIN(01)/DEC/1).
-[^44]: Sollte die 12. Ministerkonferenz nicht bis zum 31. Dez. 2019 stattfinden, entscheidet der Generalrat spätestens am 31. Dez. 2019 über die aus der Überprüfung resultierenden Empfehlungen, sofern die Mitglieder nichts anderes vereinbaren.
-[^45]: Die berücksichtigten Marktgegebenheiten können unter anderem umfassen: Preisfaktoren, die Produktion und andere für Angebot und Nachfrage auf dem in- und ausländischen Markt ausschlaggebende Faktoren sowie weitere für den Handel relevante Faktoren, wie das Bestehen von gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen, die ein einführendes Mitglied im Einklang mit dem Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen getroffen hat.
-[^46]: Diese Unterlagen können Informationen zur Zollkontingent-Verwaltung enthalten oder andere Angaben, die die Erläuterungen des Mitglieds zu den für das betreffende Zollkontingent vorherrschenden Marktgegebenheiten und/oder das Bestehen von für das betreffende Produkt geltenden gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen belegen.
-[^47]: Die gemäss dem Nichtausschöpfungsmechanismus vom einführenden Mitglied getroffenen Massnahmen und vorgenommenen Handlungen dürfen die Rechte eines Mitglieds, dem ein entsprechendes länderspezifisches Zollkontingent zugeteilt wurde, hinsichtlich der länderspezifischen Zuteilung nicht verändern oder verletzen.
-[^48]: Erhöht sich die Ausschöpfungsrate in einem Jahr um mehr als das unter 3(b)(ii) angegebene Niveau, muss im darauffolgenden Jahr die unter 3(b)(i) angegebene jährliche Zuwachsrate erreicht werden.
-[^49]: Die gemäss dem Nichtausschöpfungsmechanismus vom einführenden Mitglied getroffenen Massnahmen und vorgenommenen Handlungen dürfen die Rechte eines Mitglieds, dem ein entsprechendes länderspezifisches Zollkontingent zugeteilt wurde, hinsichtlich der länderspezifischen Zuteilung nicht verändern oder verletzen.
-[^50]: Die dauerhafte Lösung wird für alle Entwicklungsland-Mitglieder gelten.
-[^51]: SR 0.632.20 Anhang 1A.3
-[^52]: Dieser Begriff bezeichnet landwirtschaftliche Primärerzeugnisse, die für die traditionelle Ernährung der Bevölkerung eines Entwicklungsland-Mitglieds zu den wichtigsten Grundnahrungsmitteln gehören.
-[^53]: Dieser Beschluss hindert Entwicklungsland-Mitglieder nicht daran, Programme zur öffentlichen Lagerhaltung zu Zwecken der Ernährungssicherheit im Einklang mit den einschlägigen Bestimmungen des Agrarabkommens einzuführen.
-[^54]: AS 2019 587
-[^55]: AS 2018 3939
-[^56]: Dokument WT/MIN(13)/40 und WT/L/915.
-[^57]: Die Liste LIX-Schweiz-Liechtenstein im Bereich Ausfuhrsubventionen wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden im BBl 2017 4411 publiziert. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern bezogen oder eingesehen werden (AS 2019 599).
-[^58]: Dokument WT/MIN(01)/17.
-[^59]: Dieser Absatz gilt nicht für Mengen, die gemäss den für die Streitfälle DS265, DS266 und DS283 angenommenen Empfehlungen und Entscheiden des Streitbeilegungsorgans für das bestehende, per 30. September 2017 auslaufende Programm für das vom jeweiligen Streitfall betroffene Produkt als Verpflichtung zur Reduktion von Ausfuhrsubventionen angerechnet wurden.
-[^60]: Dieser Absatz gilt nicht für verarbeitete Produkte, Milchprodukte und Schweinefleisch eines entwickelten Mitglieds, das zustimmt, per 1. Januar 2016 alle Ausfuhrsubventionen für Produkte zu beseitigen, die in am wenigsten entwickelte Mitgliedsländer ausgeführt werden, und das Ausfuhrsubventionen für solche Produkte oder Produktkategorien in einer seiner drei letzten Ausfuhrsubventionen angegeben hat, die vom Ausschuss für Landwirtschaft vor dem Zeitpunkt der Annahme dieses Beschlusses geprüft wurden. Für diese Produkte müssen in den Listen gebundene Ausfuhrsubventionen bis Ende 2020 beseitigt werden und mengenmässige Verpflichtungsniveaus gelten im Status quo bis Ende 2020 in der Höhe der tatsächlichen durchschnittlichen Mengenniveaus der Vergleichsperiode 2003–2005. Zudem dürfen keine weiteren Ausfuhrsubventionen weder für neue Märkte noch für neue Produkte eingeführt werden.
-[^61]: Ungeachtet dieses Absatzes müssen Entwicklungsland-Mitglieder ihre Verpflichtungslimiten zur Gewährung von Ausfuhrsubventionen bis Ende 2022 für Produkte oder Produktgruppen beseitigen, für die sie Ausfuhrsubventionen in einer ihrer drei letzten Ausfuhrsubventionen angegeben haben, die vom Ausschuss für Landwirtschaft vor dem Zeitpunkt der Annahme dieses Beschlusses geprüft wurden.
-[^62]: Der zweite Absatz von Buchstabe k des Anhangs I zum Übereinkommen über Subventionen und Ausgleichsmassnahmen (im Folgenden «Liste von Beispielen») kommt bei landwirtschaftlichen Erzeugnissen nicht zur Anwendung.
-[^63]: Bei den in diesem Absatz definierten Ausfuhrkrediten ist die Finanzierung von Betriebskapital für die Zulieferer nicht inbegriffen.
-[^64]: Bei einem Vertrag, bei dem die Lieferungen innerhalb eines zusammenhängenden Sechs-Monats-Zeitraums erfolgen, gilt als «Beginn der Kreditlaufzeit» spätestens das gewichtete durchschnittliche oder das effektive Datum der Ankunft der Waren im Empfängerland.
-[^65]: Für die Zwecke dieses Absatzes wird die Umsetzungsfrist definiert als die Frist, die im Jahr 2016 beginnt und am 31. Dezember 2020 endet.
-[^66]: Diese Bestimmung gilt auch für Belize, Ecuador, Fidschi, Guatemala, Guyana, Nicaragua, Papua-Neuguinea, den Plurinationalen Staat Bolivien und Suriname.
-[^67]: Falls Kuba als Empfänger-Mitgliedsland mit einer solchen Situation konfrontiert sein sollte, kann die Frist auch länger sein als 54 Monate und jegliches Monitoring bzw. jegliche Kontrolle wird nur mit der ausdrücklichen Einwilligung Kubas durchgeführt.
-[^68]: «Staatliche und nichtstaatliche Unternehmen einschliesslich Vertriebsorganisationen, denen ausschliessliche oder besondere Vorrechte einschliesslich gesetzlicher oder verfassungsrechtlicher Befugnisse gewährt worden sind, in deren Ausübung sie durch ihre Käufe oder Verkäufe den Umfang oder die Bestimmung von Ein- oder Ausfuhren beeinflussen.» Dabei versteht sich, dass bei dem Verweis auf «Vorrechte», die «den Umfang oder die Bestimmung von Ein- oder Ausfuhren beeinflussen» im vorherigen Satz der Aspekt der Einfuhren an sich nicht unter die Disziplinen dieses Beschlusses fällt, da es hier ausschliesslich um den Aspekt der Ausfuhren gemäss dieser Arbeitsdefinition geht.
-[^69]: Mit dem Begriff «lokal» kann hier auf nationaler oder subnationaler Ebene gemeint sein.
-[^70]: Die FAO definiert eine «anhaltende Krise» wie folgt: «Anhaltende Krisen sind Situationen, in denen ein bedeutender Anteil einer Bevölkerung mit einem erhöhten Risiko von Tod und Krankheit sowie mit der Verschlechterung der Existenzgrundlage konfrontiert ist.»
-[^71]: Diese Bestimmung gilt auch für Belize, Ecuador, Fidschi, Guatemala, Guyana, Nicaragua, Papua-Neuguinea, den Plurinationalen Staat Bolivien und Suriname.
-[^72]: Ist der Verkauf über eine öffentliche Ausschreibung nicht möglich, kann der Verkauf auch als frei verhandelter Verkauf erfolgen.
-[^73]: Ungeachtet von Absatz 4 dieses Beschlusses setzen Entwicklungsland-Mitglieder diesen Anhang spätestens fünf Jahre nach der Annahme dieses Beschlusses um, ausser sie sind in der Lage, ihn bereits früher umzusetzen.
-[^74]: Beschluss WT/MIN(13)/40 und WT/L/915.
-[^75]: In diesem Übereinkommen gilt die Bezugnahme auf Artikel XX Buchstabe b) auch für die einführenden Bestimmungen zu diesem Artikel.
-[^76]: Anhang 1A.6
-[^77]: Für die Zwecke von Artikel 3 Absatz 3 liegt eine wissenschaftliche Begründung vor, wenn ein Mitglied auf der Grundlage einer Prüfung und Bewertung verfügbarer wissenschaftlicher Angaben gemäss den einschlägigen Bestimmungen dieses Übereinkommens festlegt, dass die einschlägigen internationalen Normen, Richtlinien oder Empfehlungen nicht ausreichen, um das für angemessen erachtete Schutzniveau zu erreichen.
-[^78]: Für die Zwecke von Artikel 5 Absatz 6 beschränkt eine Massnahme den Handel nicht mehr als nötig, wenn keine andere Massnahme unter vertretbaren technischen und wirtschaftlichen Bedingungen zur Verfügung steht, die das angemessene Schutzniveau erreicht und den Handel wesentlich weniger beschränkt.
-[^79]: Für die Zwecke dieser Definitionen schliesst der Begriff «Tiere» Fische und wildlebende Tiere, der Begriff «Pflanzen» Wälder und wildlebende Pflanzen, der Begriff «Schädlinge» Unkraut und der Begriff «Verunreinigungen» Rückstände von Pestiziden und Tierarzneimitteln sowie Fremdstoffe ein.
-[^80]: Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen wie Gesetze, Erlasse oder Verordnungen mit allgemeiner Geltung.
-[^81]: «Staatsangehörige» sind in diesem Zusammenhang im Falle eines besonderen Zollgebiets, das Mitglied der WTO ist, natürliche oder juristische Personen mit Wohnsitz oder Sitz oder mit einer tatsächlichen und effektiven Gewerbe- oder Handelsniederlassung in diesem Zollgebiet.
-[^82]: Kontroll-, Inspektions- und Genehmigungsverfahren schliessen unter anderem Probenahme- und Zertifizierungsverfahren ein.
-[^83]: Anhang 1A.14
-[^84]: «Staatsangehörige» sind in diesem Zusammenhang im Falle eines besonderen Zollgebiets, das Mitglied der WTO ist, natürliche oder juristische Personen mit Wohnsitz oder Sitz oder mit einer tatsächlichen und effektiven Gewerbe- oder Handelsniederlassung in diesem Zollgebiet.
-[^85]: Anhang 2
-[^86]: Der Ausdruck «eingeleitet» bezeichnet in diesem Übereinkommen die verfahrensmässigen Schritte, durch die ein Mitglied eine Untersuchung nach Artikel 5 formell beginnt.
-[^87]: Verkäufe der gleichartigen Ware zum Verbrauch auf dem Inlandsmarkt des Ausfuhrlandes gelten normalerweise als für die Bestimmung des Normalwertes ausreichend, wenn sie 5 Prozent oder mehr der Verkäufe der fraglichen Ware an das Einfuhrmitglied ausmachen; ein niedrigerer Prozentsatz sollte zulässig sein, sofern nachgewiesen ist, dass die Inlandsverkäufe trotz dieses niedrigeren Prozentsatzes für einen angemessenen Vergleich ausreichen.
-[^88]: In diesem Übereinkommen sind unter «Behörden» solche auf angemessen höherer Ebene zu verstehen.
-[^89]: Der längere Zeitraum sollte normalerweise ein Jahr umfassen und darf in keinem Fall kürzer sein als sechs Monate.
-[^90]: Verkäufe unter Stückkosten werden in erheblichen Mengen getätigt, wenn die Behörden feststellen, dass der gewogene durchschnittliche Verkaufspreis der zur Bestimmung des Normalwertes berücksichtigten Geschäfte niedriger ist als die gewogenen durchschnittlichen Stückkosten oder dass die Verkäufe unter Stückkosten mindestens 20 Prozent der zur Bestimmung des Normalwertes berücksichtigten Geschäfte ausmachen.
-[^91]: Die Berichtigung für die Produktionsaufnahme spiegelt die Kosten am Ende der Anlaufphase wider oder aber, sofern sich diese Phase über den Untersuchungszeitraum hinaus erstreckt, die neuesten Kosten, die die Behörden angemessenerweise während der Untersuchung berücksichtigen können.
-[^92]: Es wird davon ausgegangen, dass sich einige der oben genannten Faktoren überschneiden können; die Behörden stellen sicher, dass sie Anpassungen gemäss dieser Bestimmung nicht doppelt vornehmen.
-[^93]: Normalerweise entspricht der Verkaufstag dem Datum des Vertrages, der Bestellung, der Bestellungsbestätigung oder der Rechnung, je nachdem, was in den Verkaufsbedingungen festgelegt ist.
-[^94]: Soweit nichts anderes bestimmt ist, bedeutet der Ausdruck «Schädigung» im Sinne dieses Übereinkommens, dass ein inländischer Wirtschaftszweig bedeutend geschädigt wird oder geschädigt zu werden droht oder dass die Errichtung eines inländischen Wirtschaftzweigs erheblich verzögert wird, und ist gemäss den Bestimmungen dieses Artikels auszulegen.
-[^95]: Dies ist beispielsweise – jedoch nicht ausschliesslich – der Fall, wenn überzeugende Gründe zu der Annahme bestehen, dass die Einfuhren der Ware zu Dumpingpreisen in naher Zukunft erheblich zunehmen werden.
-[^96]: Im Sinne dieses Absatzes gilt ein Hersteller nur dann als mit einem Exporteur oder Importeur geschäftlich verbunden, wenn a) einer von ihnen direkt oder indirekt den anderen kontrolliert oder b) beide von ihnen direkt oder indirekt von einem Dritten kontrolliert werden oder c) sie gemeinsam, direkt oder indirekt, einen Drittenkontrollieren, sofern Gründe zu der Annahme oder dem Verdacht bestehen, dass der betreffende Hersteller aufgrund dieser geschäftlichen Verbindung anders handelt als ein unabhängiger Hersteller. Im Sinne dieses Absatzes gilt, dass einer einen anderen kontrolliert, wenn er rechtlich oder geschäftlich in der Lage ist, auf den anderen Zwang auszuüben oder ihm Weisungen zu erteilen.
-[^97]: Für die Zwecke dieses Übereinkommens bedeutet «erheben» die endgültige oder abschliessende Festsetzung oder Erhebung eines Zolls oder einer Abgabe.
-[^98]: Im Falle fragmentierter Wirtschaftszweige mit einer ungewöhnlich hohen Zahl von Herstellern können die Behörden das Ausmass der Unterstützung und der Ablehnung durch normale statistische Stichprobenverfahren ermitteln.
-[^99]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder Beschäftigte von inländischen Herstellern der gleichartigen Ware oder Vertreter dieser Beschäftigten einen Antrag auf Einleitung einer Untersuchung nach Absatz 1 stellen oder unterstützen können.
-[^100]: Als allgemeine Regel gilt, dass die Frist für die Exporteure am Tag des Eingangs des Fragebogens beginnt; zu diesem Zweck wird davon ausgegangen, dass der Fragebogen eine Woche nach dem Tag eingeht, an dem er an den Empfänger abgesandt wurde oder dem zuständigen diplomatischen Vertreter des Ausfuhrmitglieds oder – im Falle eines gesonderten Zollgebietes, das Mitglied der WTO ist – einem offiziellen Vertreter des Ausfuhrgebietes übermittelt wurde.
-[^101]: Es wird davon ausgegangen, dass der volle Wortlaut des schriftlichen Antrags lediglich den Behörden des Ausfuhrmitglieds oder dem zuständigen Wirtschaftsverband übermittelt werden soll, wenn besonders viele Exporteure betroffen sind.
-[^102]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder die Preisgabe aufgrund einer eng gefassten Schutzanordnung verlangt werden kann.
-[^103]: Die Mitglieder sind sich darüber einig, dass Ersuchen um vertrauliche Behandlung nicht willkürlich abgelehnt werden sollen.
-[^104]: Das Wort «kann» ist nicht so auszulegen, dass eine Fortsetzung des Verfahrens bei gleichzeitiger Erfüllung von Preisverpflichtungen gestattet ist, ausser in Fällen nach Absatz 4.
-[^105]: Es wird davon ausgegangen, dass die Einhaltung der in diesem Unterabsatz und in Unterabsatz 2 genannten Fristen nicht möglich sein kann, wenn die fragliche Ware Gegenstand einer gerichtlichen Überprüfung ist.
-[^106]: Eine endgültige Feststellung der Zollschuld für Antidumpingzölle gemäss Artikel 9 Absatz 3 ist für sich genommen keine Überprüfung im Sinne dieses Artikels.
-[^107]: Wird der Betrag des Antidumpingzolls rückwirkend festgesetzt und ergibt das letzte Feststellungsverfahren gemäss Artikel 9 Absatz 3 Unterabsatz 1, dass kein Zoll zu erheben ist, so veranlasst diese Tatsache an sich die Behörden nicht, den endgültigen Zoll aufzuheben.
-[^108]: Legen die Behörden Informationen und Erläuterungen gemäss diesem Artikel in einem gesonderten Bericht vor, so stellen sie sicher, dass dieser Bericht der Öffentlichkeit frei zugänglich ist.
-[^109]: Anhang 2
-[^110]: Dies schliesst jedoch bei Bedarf Massnahmen aufgrund anderer einschlägiger Bestimmungen des GATT 1994 nicht aus.
-[^111]: Anhang 2
-[^112]: SR 0.632.231.3
-[^113]: Es gilt als vereinbart, dass diese Bestimmung die Mitglieder nicht verpflichtet, Regierungsstellen anderer Mitglieder die Durchführung von Vorversandkontrollen in ihrem Gebiet zu erlauben.
-[^114]: Eine internationale Norm ist eine von einer staatlichen Stelle oder einer nichtstaatlichen Stelle, deren Mitgliedschaft allen Mitgliedstaaten offensteht und die eine auf dem Gebiet der Normung anerkannte Tätigkeit ausübt, angenommene Norm.
-[^115]: Es gilt als vereinbart, dass «höhere Gewalt» für die Zwecke dieses Übereinkommens «unausweichlichen Zwang oder unausweichliche Gewalt infolge von unvorhersehbaren Ereignissen, die die Nichterfüllung des Vertrags entschuldigen», bedeutet.
-[^116]: Die Verpflichtungen von Benutzermitgliedern in bezug auf Dienstleistungen der Vorversandkontrollstellen im Zusammenhang mit der Festsetzung des Zollwertes sind die Verpflichtungen, die sie nach dem GATT 1994 und den anderen in Anhang 1A des WTOAbkommens angeführten multilateralen Handelsübereinkünften eingangen sind.
-[^117]: Es gilt als vereinbart, dass die technische Hilfe auf bilateraler, plurilateraler oder multilateraler Grundlage gewährt werden kann.
-[^118]: Anhang 2
+[^42]: Für die Zwecke der Abs. 3 und 4 gilt die Bereitstellung von Nahrungsmitteln zu subventionierten Preisen mit dem Ziel, den Ernährungsbedarf der bedürftigsten Bevölkerungsgruppen in städtischen und ländlichen Gebieten der Entwicklungsländer regelmässig zu vertretbaren Preisen zu decken, als mit diesem Absatz vereinbar.
+[^43]: AS 2015 1603
+[^44]: Absatz 13 der Doha-Ministererklärung (Dokument WT/MIN(01)/DEC/1).
+[^45]: Sollte die 12. Ministerkonferenz nicht bis zum 31. Dez. 2019 stattfinden, entscheidet der Generalrat spätestens am 31. Dez. 2019 über die aus der Überprüfung resultierenden Empfehlungen, sofern die Mitglieder nichts anderes vereinbaren.
+[^46]: Die berücksichtigten Marktgegebenheiten können unter anderem umfassen: Preisfaktoren, die Produktion und andere für Angebot und Nachfrage auf dem in- und ausländischen Markt ausschlaggebende Faktoren sowie weitere für den Handel relevante Faktoren, wie das Bestehen von gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen, die ein einführendes Mitglied im Einklang mit dem Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen getroffen hat.
+[^47]: Diese Unterlagen können Informationen zur Zollkontingent-Verwaltung enthalten oder andere Angaben, die die Erläuterungen des Mitglieds zu den für das betreffende Zollkontingent vorherrschenden Marktgegebenheiten und/oder das Bestehen von für das betreffende Produkt geltenden gesundheitspolizeilichen und pflanzenschutzrechtlichen Massnahmen belegen.
+[^48]: Die gemäss dem Nichtausschöpfungsmechanismus vom einführenden Mitglied getroffenen Massnahmen und vorgenommenen Handlungen dürfen die Rechte eines Mitglieds, dem ein entsprechendes länderspezifisches Zollkontingent zugeteilt wurde, hinsichtlich der länderspezifischen Zuteilung nicht verändern oder verletzen.
+[^49]: Erhöht sich die Ausschöpfungsrate in einem Jahr um mehr als das unter 3(b)(ii) angegebene Niveau, muss im darauffolgenden Jahr die unter 3(b)(i) angegebene jährliche Zuwachsrate erreicht werden.
+[^50]: Die gemäss dem Nichtausschöpfungsmechanismus vom einführenden Mitglied getroffenen Massnahmen und vorgenommenen Handlungen dürfen die Rechte eines Mitglieds, dem ein entsprechendes länderspezifisches Zollkontingent zugeteilt wurde, hinsichtlich der länderspezifischen Zuteilung nicht verändern oder verletzen.
+[^51]: Die dauerhafte Lösung wird für alle Entwicklungsland-Mitglieder gelten.
+[^52]: SR 0.632.20 Anhang 1A.3
+[^53]: Dieser Begriff bezeichnet landwirtschaftliche Primärerzeugnisse, die für die traditionelle Ernährung der Bevölkerung eines Entwicklungsland-Mitglieds zu den wichtigsten Grundnahrungsmitteln gehören.
+[^54]: Dieser Beschluss hindert Entwicklungsland-Mitglieder nicht daran, Programme zur öffentlichen Lagerhaltung zu Zwecken der Ernährungssicherheit im Einklang mit den einschlägigen Bestimmungen des Agrarabkommens einzuführen.
+[^55]: AS 2019 587
+[^56]: AS 2018 3939
+[^57]: Dokument WT/MIN(13)/40 und WT/L/915.
+[^58]: Die Liste LIX-Schweiz-Liechtenstein im Bereich Ausfuhrsubventionen wird in der AS nicht veröffentlicht. Sie ist nur in französischer Sprache verfügbar und nur in dieser Fassung rechtsverbindlich. Die genannten Änderungen wurden im BBl 2017 4411 publiziert. Ein Separatdruck der Liste kann bei der Oberzolldirektion, Sektion Zolltarif, 3003 Bern bezogen oder eingesehen werden (AS 2019 599).
+[^59]: Dokument WT/MIN(01)/17.
+[^60]: Dieser Absatz gilt nicht für Mengen, die gemäss den für die Streitfälle DS265, DS266 und DS283 angenommenen Empfehlungen und Entscheiden des Streitbeilegungsorgans für das bestehende, per 30. September 2017 auslaufende Programm für das vom jeweiligen Streitfall betroffene Produkt als Verpflichtung zur Reduktion von Ausfuhrsubventionen angerechnet wurden.
+[^61]: Dieser Absatz gilt nicht für verarbeitete Produkte, Milchprodukte und Schweinefleisch eines entwickelten Mitglieds, das zustimmt, per 1. Januar 2016 alle Ausfuhrsubventionen für Produkte zu beseitigen, die in am wenigsten entwickelte Mitgliedsländer ausgeführt werden, und das Ausfuhrsubventionen für solche Produkte oder Produktkategorien in einer seiner drei letzten Ausfuhrsubventionen angegeben hat, die vom Ausschuss für Landwirtschaft vor dem Zeitpunkt der Annahme dieses Beschlusses geprüft wurden. Für diese Produkte müssen in den Listen gebundene Ausfuhrsubventionen bis Ende 2020 beseitigt werden und mengenmässige Verpflichtungsniveaus gelten im Status quo bis Ende 2020 in der Höhe der tatsächlichen durchschnittlichen Mengenniveaus der Vergleichsperiode 2003–2005. Zudem dürfen keine weiteren Ausfuhrsubventionen weder für neue Märkte noch für neue Produkte eingeführt werden.
+[^62]: Ungeachtet dieses Absatzes müssen Entwicklungsland-Mitglieder ihre Verpflichtungslimiten zur Gewährung von Ausfuhrsubventionen bis Ende 2022 für Produkte oder Produktgruppen beseitigen, für die sie Ausfuhrsubventionen in einer ihrer drei letzten Ausfuhrsubventionen angegeben haben, die vom Ausschuss für Landwirtschaft vor dem Zeitpunkt der Annahme dieses Beschlusses geprüft wurden.
+[^63]: Der zweite Absatz von Buchstabe k des Anhangs I zum Übereinkommen über Subventionen und Ausgleichsmassnahmen (im Folgenden «Liste von Beispielen») kommt bei landwirtschaftlichen Erzeugnissen nicht zur Anwendung.
+[^64]: Bei den in diesem Absatz definierten Ausfuhrkrediten ist die Finanzierung von Betriebskapital für die Zulieferer nicht inbegriffen.
+[^65]: Bei einem Vertrag, bei dem die Lieferungen innerhalb eines zusammenhängenden Sechs-Monats-Zeitraums erfolgen, gilt als «Beginn der Kreditlaufzeit» spätestens das gewichtete durchschnittliche oder das effektive Datum der Ankunft der Waren im Empfängerland.
+[^66]: Für die Zwecke dieses Absatzes wird die Umsetzungsfrist definiert als die Frist, die im Jahr 2016 beginnt und am 31. Dezember 2020 endet.
+[^67]: Diese Bestimmung gilt auch für Belize, Ecuador, Fidschi, Guatemala, Guyana, Nicaragua, Papua-Neuguinea, den Plurinationalen Staat Bolivien und Suriname.
+[^68]: Falls Kuba als Empfänger-Mitgliedsland mit einer solchen Situation konfrontiert sein sollte, kann die Frist auch länger sein als 54 Monate und jegliches Monitoring bzw. jegliche Kontrolle wird nur mit der ausdrücklichen Einwilligung Kubas durchgeführt.
+[^69]: «Staatliche und nichtstaatliche Unternehmen einschliesslich Vertriebsorganisationen, denen ausschliessliche oder besondere Vorrechte einschliesslich gesetzlicher oder verfassungsrechtlicher Befugnisse gewährt worden sind, in deren Ausübung sie durch ihre Käufe oder Verkäufe den Umfang oder die Bestimmung von Ein- oder Ausfuhren beeinflussen.» Dabei versteht sich, dass bei dem Verweis auf «Vorrechte», die «den Umfang oder die Bestimmung von Ein- oder Ausfuhren beeinflussen» im vorherigen Satz der Aspekt der Einfuhren an sich nicht unter die Disziplinen dieses Beschlusses fällt, da es hier ausschliesslich um den Aspekt der Ausfuhren gemäss dieser Arbeitsdefinition geht.
+[^70]: Mit dem Begriff «lokal» kann hier auf nationaler oder subnationaler Ebene gemeint sein.
+[^71]: Die FAO definiert eine «anhaltende Krise» wie folgt: «Anhaltende Krisen sind Situationen, in denen ein bedeutender Anteil einer Bevölkerung mit einem erhöhten Risiko von Tod und Krankheit sowie mit der Verschlechterung der Existenzgrundlage konfrontiert ist.»
+[^72]: Diese Bestimmung gilt auch für Belize, Ecuador, Fidschi, Guatemala, Guyana, Nicaragua, Papua-Neuguinea, den Plurinationalen Staat Bolivien und Suriname.
+[^73]: Ist der Verkauf über eine öffentliche Ausschreibung nicht möglich, kann der Verkauf auch als frei verhandelter Verkauf erfolgen.
+[^74]: Ungeachtet von Absatz 4 dieses Beschlusses setzen Entwicklungsland-Mitglieder diesen Anhang spätestens fünf Jahre nach der Annahme dieses Beschlusses um, ausser sie sind in der Lage, ihn bereits früher umzusetzen.
+[^75]: Beschluss WT/MIN(13)/40 und WT/L/915.
+[^76]: In diesem Übereinkommen gilt die Bezugnahme auf Artikel XX Buchstabe b) auch für die einführenden Bestimmungen zu diesem Artikel.
+[^77]: Anhang 1A.6
+[^78]: Für die Zwecke von Artikel 3 Absatz 3 liegt eine wissenschaftliche Begründung vor, wenn ein Mitglied auf der Grundlage einer Prüfung und Bewertung verfügbarer wissenschaftlicher Angaben gemäss den einschlägigen Bestimmungen dieses Übereinkommens festlegt, dass die einschlägigen internationalen Normen, Richtlinien oder Empfehlungen nicht ausreichen, um das für angemessen erachtete Schutzniveau zu erreichen.
+[^79]: Für die Zwecke von Artikel 5 Absatz 6 beschränkt eine Massnahme den Handel nicht mehr als nötig, wenn keine andere Massnahme unter vertretbaren technischen und wirtschaftlichen Bedingungen zur Verfügung steht, die das angemessene Schutzniveau erreicht und den Handel wesentlich weniger beschränkt.
+[^80]: Für die Zwecke dieser Definitionen schliesst der Begriff «Tiere» Fische und wildlebende Tiere, der Begriff «Pflanzen» Wälder und wildlebende Pflanzen, der Begriff «Schädlinge» Unkraut und der Begriff «Verunreinigungen» Rückstände von Pestiziden und Tierarzneimitteln sowie Fremdstoffe ein.
+[^81]: Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen wie Gesetze, Erlasse oder Verordnungen mit allgemeiner Geltung.
+[^82]: «Staatsangehörige» sind in diesem Zusammenhang im Falle eines besonderen Zollgebiets, das Mitglied der WTO ist, natürliche oder juristische Personen mit Wohnsitz oder Sitz oder mit einer tatsächlichen und effektiven Gewerbe- oder Handelsniederlassung in diesem Zollgebiet.
+[^83]: Kontroll-, Inspektions- und Genehmigungsverfahren schliessen unter anderem Probenahme- und Zertifizierungsverfahren ein.
+[^84]: Anhang 1A.14
+[^85]: «Staatsangehörige» sind in diesem Zusammenhang im Falle eines besonderen Zollgebiets, das Mitglied der WTO ist, natürliche oder juristische Personen mit Wohnsitz oder Sitz oder mit einer tatsächlichen und effektiven Gewerbe- oder Handelsniederlassung in diesem Zollgebiet.
+[^86]: Anhang 2
+[^87]: Der Ausdruck «eingeleitet» bezeichnet in diesem Übereinkommen die verfahrensmässigen Schritte, durch die ein Mitglied eine Untersuchung nach Artikel 5 formell beginnt.
+[^88]: Verkäufe der gleichartigen Ware zum Verbrauch auf dem Inlandsmarkt des Ausfuhrlandes gelten normalerweise als für die Bestimmung des Normalwertes ausreichend, wenn sie 5 Prozent oder mehr der Verkäufe der fraglichen Ware an das Einfuhrmitglied ausmachen; ein niedrigerer Prozentsatz sollte zulässig sein, sofern nachgewiesen ist, dass die Inlandsverkäufe trotz dieses niedrigeren Prozentsatzes für einen angemessenen Vergleich ausreichen.
+[^89]: In diesem Übereinkommen sind unter «Behörden» solche auf angemessen höherer Ebene zu verstehen.
+[^90]: Der längere Zeitraum sollte normalerweise ein Jahr umfassen und darf in keinem Fall kürzer sein als sechs Monate.
+[^91]: Verkäufe unter Stückkosten werden in erheblichen Mengen getätigt, wenn die Behörden feststellen, dass der gewogene durchschnittliche Verkaufspreis der zur Bestimmung des Normalwertes berücksichtigten Geschäfte niedriger ist als die gewogenen durchschnittlichen Stückkosten oder dass die Verkäufe unter Stückkosten mindestens 20 Prozent der zur Bestimmung des Normalwertes berücksichtigten Geschäfte ausmachen.
+[^92]: Die Berichtigung für die Produktionsaufnahme spiegelt die Kosten am Ende der Anlaufphase wider oder aber, sofern sich diese Phase über den Untersuchungszeitraum hinaus erstreckt, die neuesten Kosten, die die Behörden angemessenerweise während der Untersuchung berücksichtigen können.
+[^93]: Es wird davon ausgegangen, dass sich einige der oben genannten Faktoren überschneiden können; die Behörden stellen sicher, dass sie Anpassungen gemäss dieser Bestimmung nicht doppelt vornehmen.
+[^94]: Normalerweise entspricht der Verkaufstag dem Datum des Vertrages, der Bestellung, der Bestellungsbestätigung oder der Rechnung, je nachdem, was in den Verkaufsbedingungen festgelegt ist.
+[^95]: Soweit nichts anderes bestimmt ist, bedeutet der Ausdruck «Schädigung» im Sinne dieses Übereinkommens, dass ein inländischer Wirtschaftszweig bedeutend geschädigt wird oder geschädigt zu werden droht oder dass die Errichtung eines inländischen Wirtschaftzweigs erheblich verzögert wird, und ist gemäss den Bestimmungen dieses Artikels auszulegen.
+[^96]: Dies ist beispielsweise – jedoch nicht ausschliesslich – der Fall, wenn überzeugende Gründe zu der Annahme bestehen, dass die Einfuhren der Ware zu Dumpingpreisen in naher Zukunft erheblich zunehmen werden.
+[^97]: Im Sinne dieses Absatzes gilt ein Hersteller nur dann als mit einem Exporteur oder Importeur geschäftlich verbunden, wenn a) einer von ihnen direkt oder indirekt den anderen kontrolliert oder b) beide von ihnen direkt oder indirekt von einem Dritten kontrolliert werden oder c) sie gemeinsam, direkt oder indirekt, einen Drittenkontrollieren, sofern Gründe zu der Annahme oder dem Verdacht bestehen, dass der betreffende Hersteller aufgrund dieser geschäftlichen Verbindung anders handelt als ein unabhängiger Hersteller. Im Sinne dieses Absatzes gilt, dass einer einen anderen kontrolliert, wenn er rechtlich oder geschäftlich in der Lage ist, auf den anderen Zwang auszuüben oder ihm Weisungen zu erteilen.
+[^98]: Für die Zwecke dieses Übereinkommens bedeutet «erheben» die endgültige oder abschliessende Festsetzung oder Erhebung eines Zolls oder einer Abgabe.
+[^99]: Im Falle fragmentierter Wirtschaftszweige mit einer ungewöhnlich hohen Zahl von Herstellern können die Behörden das Ausmass der Unterstützung und der Ablehnung durch normale statistische Stichprobenverfahren ermitteln.
+[^100]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder Beschäftigte von inländischen Herstellern der gleichartigen Ware oder Vertreter dieser Beschäftigten einen Antrag auf Einleitung einer Untersuchung nach Absatz 1 stellen oder unterstützen können.
+[^101]: Als allgemeine Regel gilt, dass die Frist für die Exporteure am Tag des Eingangs des Fragebogens beginnt; zu diesem Zweck wird davon ausgegangen, dass der Fragebogen eine Woche nach dem Tag eingeht, an dem er an den Empfänger abgesandt wurde oder dem zuständigen diplomatischen Vertreter des Ausfuhrmitglieds oder – im Falle eines gesonderten Zollgebietes, das Mitglied der WTO ist – einem offiziellen Vertreter des Ausfuhrgebietes übermittelt wurde.
+[^102]: Es wird davon ausgegangen, dass der volle Wortlaut des schriftlichen Antrags lediglich den Behörden des Ausfuhrmitglieds oder dem zuständigen Wirtschaftsverband übermittelt werden soll, wenn besonders viele Exporteure betroffen sind.
+[^103]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder die Preisgabe aufgrund einer eng gefassten Schutzanordnung verlangt werden kann.
+[^104]: Die Mitglieder sind sich darüber einig, dass Ersuchen um vertrauliche Behandlung nicht willkürlich abgelehnt werden sollen.
+[^105]: Das Wort «kann» ist nicht so auszulegen, dass eine Fortsetzung des Verfahrens bei gleichzeitiger Erfüllung von Preisverpflichtungen gestattet ist, ausser in Fällen nach Absatz 4.
+[^106]: Es wird davon ausgegangen, dass die Einhaltung der in diesem Unterabsatz und in Unterabsatz 2 genannten Fristen nicht möglich sein kann, wenn die fragliche Ware Gegenstand einer gerichtlichen Überprüfung ist.
+[^107]: Eine endgültige Feststellung der Zollschuld für Antidumpingzölle gemäss Artikel 9 Absatz 3 ist für sich genommen keine Überprüfung im Sinne dieses Artikels.
+[^108]: Wird der Betrag des Antidumpingzolls rückwirkend festgesetzt und ergibt das letzte Feststellungsverfahren gemäss Artikel 9 Absatz 3 Unterabsatz 1, dass kein Zoll zu erheben ist, so veranlasst diese Tatsache an sich die Behörden nicht, den endgültigen Zoll aufzuheben.
+[^109]: Legen die Behörden Informationen und Erläuterungen gemäss diesem Artikel in einem gesonderten Bericht vor, so stellen sie sicher, dass dieser Bericht der Öffentlichkeit frei zugänglich ist.
+[^110]: Anhang 2
+[^111]: Dies schliesst jedoch bei Bedarf Massnahmen aufgrund anderer einschlägiger Bestimmungen des GATT 1994 nicht aus.
+[^112]: Anhang 2
+[^113]: SR 0.632.231.3
+[^114]: Es gilt als vereinbart, dass diese Bestimmung die Mitglieder nicht verpflichtet, Regierungsstellen anderer Mitglieder die Durchführung von Vorversandkontrollen in ihrem Gebiet zu erlauben.
+[^115]: Eine internationale Norm ist eine von einer staatlichen Stelle oder einer nichtstaatlichen Stelle, deren Mitgliedschaft allen Mitgliedstaaten offensteht und die eine auf dem Gebiet der Normung anerkannte Tätigkeit ausübt, angenommene Norm.
+[^116]: Es gilt als vereinbart, dass «höhere Gewalt» für die Zwecke dieses Übereinkommens «unausweichlichen Zwang oder unausweichliche Gewalt infolge von unvorhersehbaren Ereignissen, die die Nichterfüllung des Vertrags entschuldigen», bedeutet.
+[^117]: Die Verpflichtungen von Benutzermitgliedern in bezug auf Dienstleistungen der Vorversandkontrollstellen im Zusammenhang mit der Festsetzung des Zollwertes sind die Verpflichtungen, die sie nach dem GATT 1994 und den anderen in Anhang 1A des WTOAbkommens angeführten multilateralen Handelsübereinkünften eingangen sind.
+[^118]: Es gilt als vereinbart, dass die technische Hilfe auf bilateraler, plurilateraler oder multilateraler Grundlage gewährt werden kann.
 [^119]: Anhang 2
-[^120]: Es besteht Einvernehmen darüber, dass diese Bestimmung die Begriffsbestimmungen für «inländischer Wirtschaftszweig» oder «gleichartige Waren eines inländischen Wirtschaftszweigs» oder ähnliche Begriffe, wo immer sie Verwendung finden, unberührt lässt.
-[^121]: In bezug auf Ursprungsregeln, die für die Zwecke des öffentlichen Beschaffungswesens angewendet werden, begründet diese Bestimmung keine Verpflichtungen über diejenigen hinaus, die die Mitglieder aufgrund des GATT 1994 eingegangen sind.
-[^122]: Im Falle von Anträgen, die im ersten Jahr nach dem Inkrafttreten des WTO-Abkommens gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie möglich zu erteilen.
-[^123]: Anhang 2
+[^120]: Anhang 2
+[^121]: Es besteht Einvernehmen darüber, dass diese Bestimmung die Begriffsbestimmungen für «inländischer Wirtschaftszweig» oder «gleichartige Waren eines inländischen Wirtschaftszweigs» oder ähnliche Begriffe, wo immer sie Verwendung finden, unberührt lässt.
+[^122]: In bezug auf Ursprungsregeln, die für die Zwecke des öffentlichen Beschaffungswesens angewendet werden, begründet diese Bestimmung keine Verpflichtungen über diejenigen hinaus, die die Mitglieder aufgrund des GATT 1994 eingegangen sind.
+[^123]: Im Falle von Anträgen, die im ersten Jahr nach dem Inkrafttreten des WTO-Abkommens gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie möglich zu erteilen.
 [^124]: Anhang 2
-[^125]: Gleichzeitig werden Vereinbarungen über die Beilegung von Streitigkeiten im Zusammenhang mit der zolltariflichen Einreihung in Betracht gezogen.
-[^126]: Im Falle von Anträgen, die im ersten Jahr nach dem Inkrafttreten des WTO-Abkommens gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie möglich zu erteilen.
-[^127]: Diese Verfahren umfassen «Lizenzverfahren» sowie andere ähnliche Verwaltungsverfahren.
-[^128]: Die Grundlage, der Geltungsbereich oder die Dauer einer Massnahme, zu deren Durchführung ein Lizenzverfahren eingeführt wird, werden durch dieses Übereinkommen nicht in Frage gestellt.
-[^129]: Im Sinne dieses Übereinkommens umfasst der Ausdruck «Regierungen» auch die zuständigen Behörden der Europäischen Gemeinschaften.
-[^130]: Einfuhrlizenzverfahren, bei denen eine Sicherheit verlangt wird, fallen unter die Absätze 1 und 2 dieses Artikels, sofern sie keine einfuhrbeschränkende Wirkung haben.
-[^131]: Ein Entwicklungsland-Mitglied, das nicht Vertragspartei des am 12. April 1979 unterzeichneten Übereinkommens über Einfuhrlizenzverfahren (SR 0.632.231.43) ist und bestimmte Schwierigkeiten mit den Anforderungen gemäss Buchstabe a) Ziffern ii) und iii) hat, kann nach Notifikation an den Ausschuss die Anwendung dieser Buchstaben um höchstens zwei Jahre nach dem Inkrafttreten des WTO-Abkommens für das betreffende Mitglied aufschieben.
-[^132]: Manchmal als «Kontingentsinhaber» bezeichnet.
-[^133]: Ursprünglich als GATT 1947 Dokument L/3515 vom 23. März 1971 in Umlauf gesetzt.
-[^134]: Gemäss den Bestimmungen von Artikel XVI des GATT 1994 (Anmerkung zu Artikel XVI) und den Bestimmungen der Anhänge I–III dieses Übereinkommens gilt die Befreiung einer ausgeführten Ware von Zöllen oder Steuern, die auf gleichen, für den inländischen Verbrauch bestimmten Waren liegen, oder die Rückerstattung solcher Zölle und Steuern bis zu einem Betrag, der den tatsächlich erhobenen Betrag nicht übersteigt, nicht als Subvention.
-[^135]: Objektive Kriterien oder Bedingungen bedeuten hier horizontal anwendbare Kriterien oder Bedingungen wirtschaftlicher Art, die neutral sind und bestimmte Unternehmen gegenüber anderen nicht bevorzugen, wie z. B. die Zahl der Beschäftigten oder die Grösse der Unternehmen.
-[^136]: In dieser Hinsicht werden insbesondere Auskünfte über die Häufigkeit der Ablehnung oder der Genehmigung von Subventionsanträgen und die Gründe für solche Entscheidungen berücksichtigt.
-[^137]: Dieser Tatbestand ist erfüllt, wenn die Tatsachen belegen, dass die Gewährung einer Subvention, ohne rechtlich von der Ausfuhrleistung abhängig zu sein, tatsächlich an die gegenwärtige(n) oder erwartete(n) Ausfuhr oder Ausfuhrerlöse gebunden ist. Die blosse Tatsache, dass eine Subvention Ausfuhrunternehmen gewährt wird, gilt für sich allein nicht als Ausfuhrsubvention im Sinne von Artikel 1.
-[^138]: Massnahmen, die nach Anhang I keine Ausfuhrsubventionen darstellen, sind weder durch diese noch durch eine andere Bestimmung dieses Übereinkommens verboten.
-[^139]: Jede in diesem Artikel genannte Frist kann einvernehmlich verlängert werden.
-[^140]: Nach Artikel 24 eingesetzt.
-[^141]: Ist während dieses Zeitraums keine Sitzung des DSB geplant, so wird eigens hierfür eine Sitzung abgehalten.
-[^142]: Dieser Ausdruck bedeutet nicht, dass aufgrund der Tatsache, dass die in diesen Bestimmungen behandelten Subventionen verboten sind, unangemessene Gegenmassnahmen zulässig sind.
-[^143]: Anhang 2
-[^144]: Dieser Ausdruck bedeutet nicht, dass aufgrund der Tatsache, dass die in diesen Bestimmungen behandelten Subventionen verboten sind, unangemessene Gegenmassnahmen zulässig sind.
-[^145]: Der Ausdruck «Schädigung eines inländischen Wirtschaftszweigs» wird hier in demselben Sinne verwendet wie in Teil V dieses Übereinkommens.
-[^146]: Der Ausdruck «Zunichtemachung oder Schmälerung» wird in diesem Übereinkommen in demselben Sinne verwendet wie in den einschlägigen Bestimmungen des GATT 1994, und das Bestehen einer solchen Zunichtemachung oder Schmälerung wird nach der üblichen Praxis der Anwendung dieser Bestimmungen festgestellt.
-[^147]: Der Ausdruck «ernsthafte Schädigung der Interessen eines anderen Mitglieds» wird in diesem Übereinkommen in demselben Sinne verwendet wie in Artikel XVI Absatz 1 des GATT 1994 und umfasst auch eine drohende ernsthafte Schädigung.
-[^148]: Anhang 1A.3
-[^149]: Die wertmässige Gesamtsubventionierung wird gemäss Anhang IV berechnet.
-[^150]: Da für Zivilluftfahrzeuge voraussichtlich besondere multilaterale Regeln gelten werden, findet der Schwellenwert unter diesem Buchstaben auf Zivilluftfahrzeuge keine Anwendung.
-[^151]: Die Mitglieder erkennen an, dass eine unvollständige Rückzahlung der Finanzierung von Zivilluftfahrtprogrammen durch Lizenzgebühren infolge eines geringeren tatsächlichen Verkaufs als geplant an sich keine ernsthafte Schädigung im Sinne dieses Buchstabens bedeutet.
-[^152]: Sofern keine anderen multilateral vereinbarten spezifischen Regeln auf den Handel mit dem betreffenden Grunderzeugnis oder der betreffenden Ware Anwendung finden.
-[^153]: Die Tatsache, dass in diesem Absatz auf bestimmte Umstände Bezug genommen wird, verleiht ihnen an sich noch keinen rechtlichen Status im Sinne des GATT 1994 oder dieses Übereinkommens. Diese Umstände dürfen nicht vereinzelt oder sporadisch vorllegen oder aus anderen Gründen unbedeutend sein.
-[^154]: Anhang 1A.3
+[^125]: Anhang 2
+[^126]: Gleichzeitig werden Vereinbarungen über die Beilegung von Streitigkeiten im Zusammenhang mit der zolltariflichen Einreihung in Betracht gezogen.
+[^127]: Im Falle von Anträgen, die im ersten Jahr nach dem Inkrafttreten des WTO-Abkommens gestellt werden, sind die Mitglieder lediglich verpflichtet, diese Feststellungen so bald wie möglich zu erteilen.
+[^128]: Diese Verfahren umfassen «Lizenzverfahren» sowie andere ähnliche Verwaltungsverfahren.
+[^129]: Die Grundlage, der Geltungsbereich oder die Dauer einer Massnahme, zu deren Durchführung ein Lizenzverfahren eingeführt wird, werden durch dieses Übereinkommen nicht in Frage gestellt.
+[^130]: Im Sinne dieses Übereinkommens umfasst der Ausdruck «Regierungen» auch die zuständigen Behörden der Europäischen Gemeinschaften.
+[^131]: Einfuhrlizenzverfahren, bei denen eine Sicherheit verlangt wird, fallen unter die Absätze 1 und 2 dieses Artikels, sofern sie keine einfuhrbeschränkende Wirkung haben.
+[^132]: Ein Entwicklungsland-Mitglied, das nicht Vertragspartei des am 12. April 1979 unterzeichneten Übereinkommens über Einfuhrlizenzverfahren (SR 0.632.231.43) ist und bestimmte Schwierigkeiten mit den Anforderungen gemäss Buchstabe a) Ziffern ii) und iii) hat, kann nach Notifikation an den Ausschuss die Anwendung dieser Buchstaben um höchstens zwei Jahre nach dem Inkrafttreten des WTO-Abkommens für das betreffende Mitglied aufschieben.
+[^133]: Manchmal als «Kontingentsinhaber» bezeichnet.
+[^134]: Ursprünglich als GATT 1947 Dokument L/3515 vom 23. März 1971 in Umlauf gesetzt.
+[^135]: Gemäss den Bestimmungen von Artikel XVI des GATT 1994 (Anmerkung zu Artikel XVI) und den Bestimmungen der Anhänge I–III dieses Übereinkommens gilt die Befreiung einer ausgeführten Ware von Zöllen oder Steuern, die auf gleichen, für den inländischen Verbrauch bestimmten Waren liegen, oder die Rückerstattung solcher Zölle und Steuern bis zu einem Betrag, der den tatsächlich erhobenen Betrag nicht übersteigt, nicht als Subvention.
+[^136]: Objektive Kriterien oder Bedingungen bedeuten hier horizontal anwendbare Kriterien oder Bedingungen wirtschaftlicher Art, die neutral sind und bestimmte Unternehmen gegenüber anderen nicht bevorzugen, wie z. B. die Zahl der Beschäftigten oder die Grösse der Unternehmen.
+[^137]: In dieser Hinsicht werden insbesondere Auskünfte über die Häufigkeit der Ablehnung oder der Genehmigung von Subventionsanträgen und die Gründe für solche Entscheidungen berücksichtigt.
+[^138]: Dieser Tatbestand ist erfüllt, wenn die Tatsachen belegen, dass die Gewährung einer Subvention, ohne rechtlich von der Ausfuhrleistung abhängig zu sein, tatsächlich an die gegenwärtige(n) oder erwartete(n) Ausfuhr oder Ausfuhrerlöse gebunden ist. Die blosse Tatsache, dass eine Subvention Ausfuhrunternehmen gewährt wird, gilt für sich allein nicht als Ausfuhrsubvention im Sinne von Artikel 1.
+[^139]: Massnahmen, die nach Anhang I keine Ausfuhrsubventionen darstellen, sind weder durch diese noch durch eine andere Bestimmung dieses Übereinkommens verboten.
+[^140]: Jede in diesem Artikel genannte Frist kann einvernehmlich verlängert werden.
+[^141]: Nach Artikel 24 eingesetzt.
+[^142]: Ist während dieses Zeitraums keine Sitzung des DSB geplant, so wird eigens hierfür eine Sitzung abgehalten.
+[^143]: Dieser Ausdruck bedeutet nicht, dass aufgrund der Tatsache, dass die in diesen Bestimmungen behandelten Subventionen verboten sind, unangemessene Gegenmassnahmen zulässig sind.
+[^144]: Anhang 2
+[^145]: Dieser Ausdruck bedeutet nicht, dass aufgrund der Tatsache, dass die in diesen Bestimmungen behandelten Subventionen verboten sind, unangemessene Gegenmassnahmen zulässig sind.
+[^146]: Der Ausdruck «Schädigung eines inländischen Wirtschaftszweigs» wird hier in demselben Sinne verwendet wie in Teil V dieses Übereinkommens.
+[^147]: Der Ausdruck «Zunichtemachung oder Schmälerung» wird in diesem Übereinkommen in demselben Sinne verwendet wie in den einschlägigen Bestimmungen des GATT 1994, und das Bestehen einer solchen Zunichtemachung oder Schmälerung wird nach der üblichen Praxis der Anwendung dieser Bestimmungen festgestellt.
+[^148]: Der Ausdruck «ernsthafte Schädigung der Interessen eines anderen Mitglieds» wird in diesem Übereinkommen in demselben Sinne verwendet wie in Artikel XVI Absatz 1 des GATT 1994 und umfasst auch eine drohende ernsthafte Schädigung.
+[^149]: Anhang 1A.3
+[^150]: Die wertmässige Gesamtsubventionierung wird gemäss Anhang IV berechnet.
+[^151]: Da für Zivilluftfahrzeuge voraussichtlich besondere multilaterale Regeln gelten werden, findet der Schwellenwert unter diesem Buchstaben auf Zivilluftfahrzeuge keine Anwendung.
+[^152]: Die Mitglieder erkennen an, dass eine unvollständige Rückzahlung der Finanzierung von Zivilluftfahrtprogrammen durch Lizenzgebühren infolge eines geringeren tatsächlichen Verkaufs als geplant an sich keine ernsthafte Schädigung im Sinne dieses Buchstabens bedeutet.
+[^153]: Sofern keine anderen multilateral vereinbarten spezifischen Regeln auf den Handel mit dem betreffenden Grunderzeugnis oder der betreffenden Ware Anwendung finden.
+[^154]: Die Tatsache, dass in diesem Absatz auf bestimmte Umstände Bezug genommen wird, verleiht ihnen an sich noch keinen rechtlichen Status im Sinne des GATT 1994 oder dieses Übereinkommens. Diese Umstände dürfen nicht vereinzelt oder sporadisch vorllegen oder aus anderen Gründen unbedeutend sein.
 [^155]: Anhang 1A.3
-[^156]: Bezieht sich der Antrag auf eine Subvention, von der angenommen wird, dass sie zu einer ernsthaften Schädigung im Sinne von Artikel 6 Absatz 1 führt, so können die verfügbaren Beweise für eine ernsthafte Schädigung auf den Beweis der Einhaltung bzw. der Nichteinhaltung der Bedingungen von Artikel 6 Absatz 1 beschränkt werden.
-[^157]: Jede in diesem Artikel genannte Frist kann einvernehmlich verlängert werden.
-[^158]: Ist während dieses Zeitraums keine Sitzung des DSB geplant, so wird eigens hierfür eine Sitzung abgehalten.
+[^156]: Anhang 1A.3
+[^157]: Bezieht sich der Antrag auf eine Subvention, von der angenommen wird, dass sie zu einer ernsthaften Schädigung im Sinne von Artikel 6 Absatz 1 führt, so können die verfügbaren Beweise für eine ernsthafte Schädigung auf den Beweis der Einhaltung bzw. der Nichteinhaltung der Bedingungen von Artikel 6 Absatz 1 beschränkt werden.
+[^158]: Jede in diesem Artikel genannte Frist kann einvernehmlich verlängert werden.
 [^159]: Ist während dieses Zeitraums keine Sitzung des DSB geplant, so wird eigens hierfür eine Sitzung abgehalten.
-[^160]: Anhang 2
-[^161]: Es wird anerkannt, dass staatliche Beihilfen für verschiedene Zwecke von den Mitgliedern allgemein zur Verfügung gestellt werden und dass die blosse Tatsache, dass diese Beihilfen nach diesem Artikel nicht als nichtanfechtbar in Betracht kommen, nicht an sich die Möglichkeit der Mitglieder einschränkt, derartige Beihilfen zu gewähren.
-[^162]: Da für Zivilluftfahrzeuge voraussichtlich besondere multilaterale Regeln gelten werden, gilt dieser Buchstabe nicht für diese Ware.
-[^163]: Spätestens 18 Monate nach dem Inkrafttreten des WTO-Abkommens überprüft der in Artikel 24 vorgesehene Ausschuss für Subventionen und Ausgleichsmassnahmen (in diesem Übereinkommen «der Ausschuss» genannt) das Funktionieren der Bestimmungen von Absatz 2 Buchstabe a mit dem Ziel, alle erforderlichen Änderungen vorzunehmen, um das Funktionieren dieser Bestimmungen zu verbessern. Bei der Prüfung der möglichen Änderungen überprüft der Ausschuss sorgfältig die Begriffsbestimmungen der in diesem Buchstaben genannten Kategorien im Lichte der von den Mitgliedern bei der Durchführung von Forschungsprogrammen gesammelten Erfahrungen und der Arbeiten anderer einschlägiger internationaler Institutionen.
-[^164]: Dieses Übereinkommen gilt nicht für die Grundlagenforschung, die von Hochschul- oder Forschungseinrichtungen selbständig betrieben wird. Der Begriff «Grundlagenforschung» bedeutet eine Erweiterung der allgemeinen wissenschaftlichen und technischen Kenntnisse, die nicht mit industriellen oder kommerziellen Zielen verbunden ist.
-[^165]: Die in diesem Buchstaben genannte zulässige Höhe der nichtanfechtbaren Beihilfen wird im Verhältnis zu den während der Dauer eines einzelnen Projekts entstehenden beihilfefähigen Gesamtkosten festgelegt.
-[^166]: Der Begriff «industrielle Forschung» bedeutet planmässiges Forschen oder kritisches Erforschen zur Gewinnung neuer Kenntnisse mit dem Ziel, diese Kenntnisse zur Entwicklung neuer Produkte, Verfahren oder Dienstleistungen sowie zur Verwirklichung erheblicher Verbesserungen bei bestehenden Produkten, Verfahren oder Dienstleistungen zu nutzen.
-[^167]: Der Begriff «vorwettbewerbliche Entwicklung» bedeutet die Umsetzung von Erkenntnissen der industriellen Forschung in einen Plan, eine Blaupause oder einen Entwurf für neue, veränderte oder verbesserte Produkte, Verfahren oder Dienstleistungen, unabhängig davon, ob sie zum Verkauf oder zur Verwendung bestimmt sind, einschliesslich der Schaffung eines ersten, nicht zur kommerziellen Verwendung geeigneten Prototyps. Ausserdem kann dieser Begriff die konzeptuelle Planung und den Entwurf von alternativen Produkten, Verfahren oder Dienstleistungen und erste Demonstrations- oder Pilotprojekte umfassen, sofern diese Projekte nicht zur industriellen Anwendung oder kommerziellen Nutzung umgewandelt oder verwendet werden können. Er umfasst keine routinemässigen oder regelmässigen Änderungen an bestehenden Produkten, Produktionslinien, Fabrikationsverfahren, Dienstleistungen und anderen laufenden betrieblichen Prozessen, selbst wenn diese Änderungen Verbesserungen darstellen können.
-[^168]: Bei Programmen, die sowohl industrielle Forschung als auch vorwettbewerbliche Entwicklung umfassen, darf die zulässige Höhe der nichtanfechtbaren Beihilfen den einfachen Durchschnitt der für die beiden vorgenannten Kategorien geltenden zulässigen Höhe der nichtanfechtbaren Beihilfen, berechnet auf der Grundlage aller beihilfefähigen Kosten gemäss den Ziffern i–v dieses Buchstabens, nicht überschreiten.
-[^169]: Ein «allgemeiner Rahmen für die regionale Entwicklung» bedeutet, dass die regionalen Subventionsprogramme Teil einer kohärenten und allgemein anwendbaren regionalen Entwicklungspolitik sind und dass Subventionen zur regionalen Entwicklung nicht geographisch abgelegenen Orten gewährt werden, die keinen oder praktisch keinen Einfluss auf die Entwicklung einer Region haben.
-[^170]: «Neutrale und objektive Kriterien» bedeuten Kriterien, die bestimmte Regionen nicht über das Mass hinaus begünstigen, das angemessen ist, um Ungleichheiten zwischen Regionen im Rahmen der regionalen Entwicklungspolitik zu beseitigen oder zu verringern. Zu diesem Zweck enthalten die regionalen Subventionsprogramme Obergrenzen für die Beihilfen, die für jedes subventionierte Projekt gewährt werden können. Diese Obergrenzen müssen entsprechend den unterschiedlichen Entwicklungsniveaus der unterstützten Regionen differenziert und als Investitionskosten oder Kosten für die Schaffung von Arbeitsplätzen ausgedrückt werden. Innerhalb dieser Obergrenzen werden die Beihilfen breit und gleichmässig genug gestreut, um eine überwiegende Nutzung der Subventionen durch oder die Gewährung unverhältnismässig hoher Subventionen an bestimmte Unternehmen im Sinne von Artikel 2 zu vermeiden.
-[^171]: Der Begriff «bestehende Einrichtungen» bedeutet Einrichtungen, die zu dem Zeitpunkt, zu dem neue Umweltvorschriften erlassen werden, mindestens zwei Jahre in Betrieb waren.
-[^172]: Es wird anerkannt, dass diese Notifikationsbestimmungen nicht dazu verpflichten, vertrauliche Informationen einschliesslich vertraulicher Geschäftsinformationen mitzuteilen.
-[^173]: Anhang 2
-[^174]: Die Berufung auf Teil II oder III kann parallel zu der Berufung auf Teil V erfolgen; den Auswirkungen einer bestimmten Subvention auf dem Binnenmarkt des Einfuhrmitglieds darf jedoch nur durch eine der beiden Formen des Ausgleichs (Ausgleichszoll, wenn die Voraussetzungen von Teil V erfüllt sind, oder Ausgleichsmassnahmen nach Artikel 4 oder Artikel 7) begegnet werden. Im Falle von Massnahmen, die gemäss Teil IV nichtanfechtbar sind, ist eine Berufung auf die Teile III und V nicht zulässig. Massnahmen im Sinne von Artikel 8 Absatz 1 Buchstabe a können jedoch Gegenstand einer Untersuchung sein um festzustellen, ob es sich um spezifische Massnahmen im Sinne von Artikel 2 handelt oder nicht. Ausserdem ist im Falle einer Subvention gemäss Artikel 8 Absatz 2, die im Rahmen eines nicht nach Artikel 8 Absatz 3 notifizierten Programms gewährt wird, eine Berufung auf Teil III oder V zulässig, jedoch gilt diese Subvention als nichtanfechtbar, wenn festgestellt wird, dass sie den Bedingungen nach Artikel 8 Absatz 2 entspricht.
-[^175]: Der Begriff «Ausgleichszoll» bedeutet im Sinne von Artikel VI Absatz 3 des GATT 1994 einen Sonderzoll, der erhoben wird, um jede mittelbar oder unmittelbar für die Fabrikation, Herstellung oder Ausfuhr einer Ware gewährte Subvention unwirksam zu machen.
-[^176]: Anhang 1 A.3
-[^177]: Der Begriff «eingeleitet» bezeichnet nachstehend die Verfahrensschritte, durch die ein Mitglied eine Untersuchung nach Artikel 11 formell beginnt.
-[^178]: Im Falle fragmentierter Wirtschaftszweige mit einer ungewöhnlich hohen Zahl von Herstellern können die Behörden das Ausmass der Unterstützung und der Ablehnung durch normale statistische Stichprobenverfahren ermitteln.
-[^179]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder Beschäftigte von inländischen Herstellern der gleichartigen Ware oder Vertreter dieser Beschäftigten einen Antrag auf Einleitung einer Untersuchung nach Absatz 1 stellen oder unterstützen können.
-[^180]: Als allgemeine Regel gilt, dass die Frist für die Exporteure am Tag des Eingangs des Fragebogens beginnt; zu diesem Zweck wird davon ausgegangen, dass der Fragebogen eine Woche nach dem Tag eingeht, an dem er an den Empfänger abgesandt wurde oder dem zuständigen diplomatischen Vertreter des Ausfuhrmitglieds oder – im Falle eines gesonderten Zollgebietes, das Mitglied der WTO ist – einem offiziellen Vertreter des Ausfuhrgebietes übermittelt wurde.
-[^181]: Es wird davon ausgegangen, dass der volle Wortlaut des schriftlichen Antrags lediglich den Behörden des Ausfuhrmitglieds oder dem zuständigen Wirtschaftsverband übermittelt werden soll, wenn besonders viele Exporteure betroffen sind; die Behörden oder der Wirtschaftsverband sorgen für die Weiterleitung von Kopien an die betroffenen Exporteure.
-[^182]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder die Preisgabe aufgrund einer eng gefassten Schutzanordnung verlangt werden kann.
-[^183]: Die Mitglieder sind sich darüber einig, dass Ersuchen um vertrauliche Behandlung nicht willkürlich abgelehnt werden sollen. Die Mitglieder sind sich ferner darüber einig, dass die untersuchende Behörde eine Aufhebung der Vertraulichkeit nur im Falle von für das Verfahren relevanten Informationen verlangen darf.
-[^184]: Gemäss diesem Absatz ist es besonders wichtig, dass keine vorläufige oder endgültige Feststellung positiver Art ergeht, ohne dass ausreichende Gelegenheit zu Konsultationen gegeben worden ist. Solche Konsultationen können die Grundlage für das Vorgehen nach Teil II, III oder X bilden.
-[^185]: Soweit nichts anderes bestimmt ist, bedeutet der Begriff «Schädigung» im Sinne dieses Übereinkommens, dass ein inländischer Wirtschaftszweig bedeutend geschädigt wird oder geschädigt zu werden droht oder dass die Errichtung eines inländischen Wirtschaftszweigs erheblich verzögert wird, und ist gemäss diesem Artikel auszulegen.
-[^186]: Im vorliegenden Abkommen ist unter dem Begriff «gleichartige Ware» («like produkt», «produit similaire») eine Ware zu verstehen, die mit der betreffenden Ware identisch ist, d.h. ihr in jeder Hinsicht gleicht, oder in Ermangelung einer solchen Ware, eine andere Ware, die zwar der betreffenden Ware nicht in jeder Hinsicht gleicht, aber charakteristische Merkmale aufweist, die denen der betreffenden Ware sehr ähnlich sind.
-[^187]: Wie in den Absätzen 2 und 4 beschrieben.
-[^188]: Im Sinne dieses Absatzes gilt ein Hersteller nur dann als mit einem Exporteur oder einem Importeur geschäftlich verbunden, wenn a) einer von ihnen direkt oder indirekt den anderen kontrolliert oder b) beide von ihnen direkt oder indirekt von einem Dritten kontrolliert werden oder c) sie gemeinsam, direkt oder indirekt, einen Dritten kontrollieren, sofern Gründe zu der Annahme oder dem Verdacht bestehen, dass der betreffende Hersteller aufgrund dieser geschäftlichen Verbindung anders handelt als ein unabhängiger Hersteller. Im Sinne dieses Absatzes gilt, dass einer einen anderen kontrolliert, wenn er rechtlich oder geschäftlich in der Lage ist, auf den anderen Zwang auszuüben oder ihm Weisungen zu erteilen.
-[^189]: Das Wort «kann» ist nicht so auszulegen, dass eine Fortsetzung des Verfahrens bei gleichzeitiger Erfüllung von Verpflichtungen gestattet ist, ausser in Fällen nach Absatz 4.
-[^190]: Im Sinne dieses Absatzes umfasst der Begriff «inländische interessierte Parteien» Verbraucher und gewerbliche Abnehmer der eingeführten Ware, die Gegenstand der Untersuchung ist.
-[^191]: Im Sinne dieses Übereinkommens bedeutet «erheben» die endgültige oder abschliessende Festsetzung oder Erhebung eines Zolls oder einer Abgabe.
-[^192]: Wird der Betrag des Ausgleichszolls rückwirkend festgesetzt und ergibt das letzte Feststellungsverfahren, dass kein Zoll zu erheben ist, so sind die Behörden allein durch diese Tatsache nicht verpflichtet, den endgültigen Zoll aufzuheben.
-[^193]: Legen die Behörden Informationen und Erläuterungen gemäss diesem Artikel in einem gesonderten Bericht vor, so stellen sie sicher, dass dieser Bericht der Öffentlichkeit frei zugänglich ist.
-[^194]: Der Ausschuss setzt eine Arbeitsgruppe ein, die Inhalt und Form des in BISD 9S/193-194 enthaltenen Fragebogens überprüft.
-[^195]: Für Entwicklungsland-Mitglieder, die bei Inkrafttreten des WTO-Abkommens keine Ausfuhrsubventionen gewähren, findet dieser Absatz auf der Grundlage des Niveaus der 1986 gewährten Ausfuhrsubventionen Anwendung.
-[^196]: Dies schliesst jedoch gegebenenfalls Massnahmen aufgrund anderer einschlägiger Bestimmungen des GATT 1994 nicht aus.
-[^197]: Fussnoten siehe am Schluss von Anhang I.
-[^198]: Das Empfängerunternehmen ist ein Unternehmen im Gebiet des subventionierenden Mitglieds.
-[^199]: Im Fall steuerbezogener Subventionen wird der Wert der Ware als der Gesamtwert des Umsatzes des Empfängerunternehmens in dem Steuerjahr berechnet, in dem die steuerbezogene Massnahme erlangt wurde.
-[^200]: Die Gründungsphase umfasst auch den Fall, dass finanzielle Verpflichtungen für die Entwicklung von Waren oder für die Errichtung von Fertigungsanlagen für Waren eingegangen werden, denen die Subvention zugute kommt, auch wenn die Produktion noch nicht begonnen hat.
-[^201]: In den Fällen, in denen das Vorliegen einer ernsthaften Schädigung nachgewiesen werden muss.
-[^202]: Beim Verfahren der Informationssammlung durch das DSB wird die Notwendigkeit berücksichtigt, Informationen zu schützen, die ihrer Natur nach vertraulich sind oder die von einem an diesem Verfahren beteiligten Mitglied auf der Grundlage der Vertraulichkeit geliefert werden.
-[^203]: Die Aufnahme der Entwicklungsland-Mitglieder in die Liste von Buchstabe b beruht auf den jüngsten Angaben der Weltbank über das Pro-Kopf-BSP.
-[^204]: AS 2017 2103
-[^205]: Das Abkommen über Handelserleichterungen ist für die im Geltungsbereich aufgeführten Vertragsstaaten am 22. Februar 2017 in Kraft getreten.
-[^206]: Die endgültige Liste der Befreiungen von Artikel II (Meistbegünstigung) der Schweiz ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^207]: Allein die Tatsache, dass für natürliche Personen bestimmter Mitglieder im Gegensatz zu natürlichen Personen anderer Mitglieder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Handelsvorteilen aufgrund einer spezifischen Verpflichtung betrachtet.
-[^208]: AS 1998 2047
-[^209]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^210]: AS 1998 2045
-[^211]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^212]: Diesem Absatz entsprechend muss jedes Mitglied durch alle erforderlichen Massnahmen sicherstellen, dass die Verpflichtungen aufgrund dieses Anhangs in bezug auf Anbieter öffentlicher Telekommunikationsnetze und -dienstleistungen eingehalten werden.
-[^213]: Es gilt als vereinbart, dass sich der Begriff «nichtdiskriminierend» auf Meistbegünstigung und Inländerbehandlung im Sinne dieses Abkommens bezieht und in der für diesen Sektor üblichen Auslegungsform verwendet wird als «Bedingungen, die nicht weniger günstig sind als diejenigen, die einem anderen Nutzer von gleichen öffentlichen Telekommunikationsnetzen oder -dienstleistungen unter gleichen Umständen eingeräumt werden».
-[^214]: AS 1998 2049
-[^215]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
-[^216]: «Staatsangehöriger» im Sinne dieser Abkommens ist im Fall eines eigenen Zollgebiets, das Mitglied der WTO ist, eine natürliche oder juristische Person, die ihren Wohnsitz oder eine tatsächliche und effektive gewerbliche oder geschäftliche Niederlassung in diesem Zollgebiet hat.
-[^217]: In diesem Abkommen bedeutet «Pariser Verbandsübereinkunft» die Pariser Verbandübereinkunft zum Schutz des gewerblichen Eigentums; «Pariser Verbandsübereinkunft (1967)» bedeutet die Stockholmer Fassung dieser Übereinkunft vom 14. Juli 1967 (SR 0.232.04). «Berner Übereinkunft» bedeutet die Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst; «Berner Übereinkunft (1971)» bedeutet die Pariser Fassung dieser Übereinkunft vom 24. Juli 1971 (SR 0.231.15). «Rom-Abkommen» bedeutet das am 26. Oktober 1961 (SR 0.231.171) in Rom angenommene Internationale Abkommen über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen. «Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen» (IPIC-Vertrag) bedeutet den am 26. Mai 1989 in Washington angenommenen Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen. «WTO-Abkommen» bedeutet das Abkommen zur Errichtung der Welthandelsorganisation.
-[^218]: Im Sinne der Artikel 3 und 4 schliesst «Schutz» die Angelegenheiten ein, welche die Verfügbarkeit, den Erwerb, den Umfang, die Aufrechterhaltung und die Durchsetzung der Rechte an geistigem Eigentum betreffen, sowie diejenigen Angelegenheiten, welche die Ausübung der in diesem Abkommen ausdrücklich behandelten Rechte an geistigem Eigentum betreffen.
-[^219]: Abweichend von Artikel 42 Satz 1 können die Mitglieder in bezug auf diese Verpflichtungen statt dessen die Durchsetzung durch Verwaltungsmassnahmen vorsehen.
-[^220]: Für die Zwecke dieses Artikels können die Mitglieder die Ausdrücke «erfinderische Tätigkeit» und «gewerblich anwendbar» als Synonyme der Ausdrücke «nicht naheliegend» beziehungsweise «nützlich» betrachten.
-[^221]: Dieses Recht unterliegt wie alle anderen nach diesem Abkommen gewährten Rechte in Bezug auf Benutzung, Verkauf, Einfuhr oder sonstiges Verbreiten von Waren den Bestimmungen von Artikel 6.
-[^222]: «Sonstige Benutzung» ist eine andere als die nach Artikel 30 erlaubte Benutzung.
-[^223]: Es herrscht Einigkeit darüber, dass diejenigen Mitglieder, deren System kein Hauptpatent kennt, vorsehen können, dass die Schutzdauer ab dem Tag der Anmeldung im Hauptpatentsystem gerechnet wird.
-[^224]: Der Begriff «Rechtsinhaber» in diesem Abschnitt ist gleichbedeutend mit dem Begriff «Inhaber des Rechts» im IPIC-Vertrag.
-[^225]: Im Sinne dieser Bestimmung wird unter «eine gegen die redliche Geschäftspraxis verstossende Weise» zumindest eine Verhaltensweise wie Vertragsverletzung, Verletzung der Geheimhaltungspflicht und Verleitung hierzu verstanden, die den Erwerb vertraulicher Informationen durch Dritte einschliesst, die wussten oder grob fahrlässig nicht wussten, dass eine solche Verhaltensweise beim Erwerb eine Rolle spielte.
-[^226]: In diesem Teil gelten als «Rechtsinhaber» auch Verbände und Vereinigungen, die rechtlich befugt sind, solche Rechte geltend zu machen.
-[^227]: Hat ein Mitglied die Überwachung des Verkehrs mit Waren über seine Grenze mit einem anderen Mitglied, mit dem es Teil einer Zollunion ist, im wesentlichen abgebaut, so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nicht anzuwenden.
-[^228]: Es herrscht Einigkeit darüber, dass keine Verpflichtung besteht, diese Verfahren auf die Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
-[^229]: Im Sinne des Abkommens sind: a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die Rechte des Inhabers der betreffenden Marke verletzen; b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
-[^230]: Dieser Absatz hat keine Auswirkungen auf Abs. 1 Bst. b.
-[^231]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
-[^232]: Australien, Kanada, die Europäischen Gemeinschaften mit, im Sinne von Art. 31bis und dieses Anhangs, ihren Mitgliedstaaten, Island, Japan, Norwegen, Neuseeland, die USA und die Schweiz.
-[^233]: Gemeinsame Notifikationen mit den Angaben nach diesem Unterabsatz können von den regionalen Organisationen nach Art. 31bis Abs. 3 im Namen der anspruchsberechtigten importierenden Mitglieder, die von diesem System Gebrauch machen und diesen Organisationen angehören, unterbreitet werden, sofern diese Parteien dem zugestimmt haben.
-[^234]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
-[^235]: Dieser Unterabsatz hat keine Auswirkungen auf Art. 66 Abs. 1.
-[^236]: Der Lizenznehmer kann zu diesem Zweck seine eigene Website oder, mit Unterstützung des WTO-Sekretariats, die Website der WTO zu diesem System benutzen.
-[^237]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
-[^238]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
-[^239]: SR 0.632.231.422
-[^240]: [AS 1995 2555, 1998 2698]
-[^241]: [AS 1995 2597, 1998 2699]
-[^242]: SR 0.632.231.8
-[^243]: SR 0.632.231.422
-[^244]: [AS 1995 2555. AS 1998 2698]
-[^245]: [AS 1995 2597. AS 1998 2699]
+[^160]: Ist während dieses Zeitraums keine Sitzung des DSB geplant, so wird eigens hierfür eine Sitzung abgehalten.
+[^161]: Anhang 2
+[^162]: Es wird anerkannt, dass staatliche Beihilfen für verschiedene Zwecke von den Mitgliedern allgemein zur Verfügung gestellt werden und dass die blosse Tatsache, dass diese Beihilfen nach diesem Artikel nicht als nichtanfechtbar in Betracht kommen, nicht an sich die Möglichkeit der Mitglieder einschränkt, derartige Beihilfen zu gewähren.
+[^163]: Da für Zivilluftfahrzeuge voraussichtlich besondere multilaterale Regeln gelten werden, gilt dieser Buchstabe nicht für diese Ware.
+[^164]: Spätestens 18 Monate nach dem Inkrafttreten des WTO-Abkommens überprüft der in Artikel 24 vorgesehene Ausschuss für Subventionen und Ausgleichsmassnahmen (in diesem Übereinkommen «der Ausschuss» genannt) das Funktionieren der Bestimmungen von Absatz 2 Buchstabe a mit dem Ziel, alle erforderlichen Änderungen vorzunehmen, um das Funktionieren dieser Bestimmungen zu verbessern. Bei der Prüfung der möglichen Änderungen überprüft der Ausschuss sorgfältig die Begriffsbestimmungen der in diesem Buchstaben genannten Kategorien im Lichte der von den Mitgliedern bei der Durchführung von Forschungsprogrammen gesammelten Erfahrungen und der Arbeiten anderer einschlägiger internationaler Institutionen.
+[^165]: Dieses Übereinkommen gilt nicht für die Grundlagenforschung, die von Hochschul- oder Forschungseinrichtungen selbständig betrieben wird. Der Begriff «Grundlagenforschung» bedeutet eine Erweiterung der allgemeinen wissenschaftlichen und technischen Kenntnisse, die nicht mit industriellen oder kommerziellen Zielen verbunden ist.
+[^166]: Die in diesem Buchstaben genannte zulässige Höhe der nichtanfechtbaren Beihilfen wird im Verhältnis zu den während der Dauer eines einzelnen Projekts entstehenden beihilfefähigen Gesamtkosten festgelegt.
+[^167]: Der Begriff «industrielle Forschung» bedeutet planmässiges Forschen oder kritisches Erforschen zur Gewinnung neuer Kenntnisse mit dem Ziel, diese Kenntnisse zur Entwicklung neuer Produkte, Verfahren oder Dienstleistungen sowie zur Verwirklichung erheblicher Verbesserungen bei bestehenden Produkten, Verfahren oder Dienstleistungen zu nutzen.
+[^168]: Der Begriff «vorwettbewerbliche Entwicklung» bedeutet die Umsetzung von Erkenntnissen der industriellen Forschung in einen Plan, eine Blaupause oder einen Entwurf für neue, veränderte oder verbesserte Produkte, Verfahren oder Dienstleistungen, unabhängig davon, ob sie zum Verkauf oder zur Verwendung bestimmt sind, einschliesslich der Schaffung eines ersten, nicht zur kommerziellen Verwendung geeigneten Prototyps. Ausserdem kann dieser Begriff die konzeptuelle Planung und den Entwurf von alternativen Produkten, Verfahren oder Dienstleistungen und erste Demonstrations- oder Pilotprojekte umfassen, sofern diese Projekte nicht zur industriellen Anwendung oder kommerziellen Nutzung umgewandelt oder verwendet werden können. Er umfasst keine routinemässigen oder regelmässigen Änderungen an bestehenden Produkten, Produktionslinien, Fabrikationsverfahren, Dienstleistungen und anderen laufenden betrieblichen Prozessen, selbst wenn diese Änderungen Verbesserungen darstellen können.
+[^169]: Bei Programmen, die sowohl industrielle Forschung als auch vorwettbewerbliche Entwicklung umfassen, darf die zulässige Höhe der nichtanfechtbaren Beihilfen den einfachen Durchschnitt der für die beiden vorgenannten Kategorien geltenden zulässigen Höhe der nichtanfechtbaren Beihilfen, berechnet auf der Grundlage aller beihilfefähigen Kosten gemäss den Ziffern i–v dieses Buchstabens, nicht überschreiten.
+[^170]: Ein «allgemeiner Rahmen für die regionale Entwicklung» bedeutet, dass die regionalen Subventionsprogramme Teil einer kohärenten und allgemein anwendbaren regionalen Entwicklungspolitik sind und dass Subventionen zur regionalen Entwicklung nicht geographisch abgelegenen Orten gewährt werden, die keinen oder praktisch keinen Einfluss auf die Entwicklung einer Region haben.
+[^171]: «Neutrale und objektive Kriterien» bedeuten Kriterien, die bestimmte Regionen nicht über das Mass hinaus begünstigen, das angemessen ist, um Ungleichheiten zwischen Regionen im Rahmen der regionalen Entwicklungspolitik zu beseitigen oder zu verringern. Zu diesem Zweck enthalten die regionalen Subventionsprogramme Obergrenzen für die Beihilfen, die für jedes subventionierte Projekt gewährt werden können. Diese Obergrenzen müssen entsprechend den unterschiedlichen Entwicklungsniveaus der unterstützten Regionen differenziert und als Investitionskosten oder Kosten für die Schaffung von Arbeitsplätzen ausgedrückt werden. Innerhalb dieser Obergrenzen werden die Beihilfen breit und gleichmässig genug gestreut, um eine überwiegende Nutzung der Subventionen durch oder die Gewährung unverhältnismässig hoher Subventionen an bestimmte Unternehmen im Sinne von Artikel 2 zu vermeiden.
+[^172]: Der Begriff «bestehende Einrichtungen» bedeutet Einrichtungen, die zu dem Zeitpunkt, zu dem neue Umweltvorschriften erlassen werden, mindestens zwei Jahre in Betrieb waren.
+[^173]: Es wird anerkannt, dass diese Notifikationsbestimmungen nicht dazu verpflichten, vertrauliche Informationen einschliesslich vertraulicher Geschäftsinformationen mitzuteilen.
+[^174]: Anhang 2
+[^175]: Die Berufung auf Teil II oder III kann parallel zu der Berufung auf Teil V erfolgen; den Auswirkungen einer bestimmten Subvention auf dem Binnenmarkt des Einfuhrmitglieds darf jedoch nur durch eine der beiden Formen des Ausgleichs (Ausgleichszoll, wenn die Voraussetzungen von Teil V erfüllt sind, oder Ausgleichsmassnahmen nach Artikel 4 oder Artikel 7) begegnet werden. Im Falle von Massnahmen, die gemäss Teil IV nichtanfechtbar sind, ist eine Berufung auf die Teile III und V nicht zulässig. Massnahmen im Sinne von Artikel 8 Absatz 1 Buchstabe a können jedoch Gegenstand einer Untersuchung sein um festzustellen, ob es sich um spezifische Massnahmen im Sinne von Artikel 2 handelt oder nicht. Ausserdem ist im Falle einer Subvention gemäss Artikel 8 Absatz 2, die im Rahmen eines nicht nach Artikel 8 Absatz 3 notifizierten Programms gewährt wird, eine Berufung auf Teil III oder V zulässig, jedoch gilt diese Subvention als nichtanfechtbar, wenn festgestellt wird, dass sie den Bedingungen nach Artikel 8 Absatz 2 entspricht.
+[^176]: Der Begriff «Ausgleichszoll» bedeutet im Sinne von Artikel VI Absatz 3 des GATT 1994 einen Sonderzoll, der erhoben wird, um jede mittelbar oder unmittelbar für die Fabrikation, Herstellung oder Ausfuhr einer Ware gewährte Subvention unwirksam zu machen.
+[^177]: Anhang 1 A.3
+[^178]: Der Begriff «eingeleitet» bezeichnet nachstehend die Verfahrensschritte, durch die ein Mitglied eine Untersuchung nach Artikel 11 formell beginnt.
+[^179]: Im Falle fragmentierter Wirtschaftszweige mit einer ungewöhnlich hohen Zahl von Herstellern können die Behörden das Ausmass der Unterstützung und der Ablehnung durch normale statistische Stichprobenverfahren ermitteln.
+[^180]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder Beschäftigte von inländischen Herstellern der gleichartigen Ware oder Vertreter dieser Beschäftigten einen Antrag auf Einleitung einer Untersuchung nach Absatz 1 stellen oder unterstützen können.
+[^181]: Als allgemeine Regel gilt, dass die Frist für die Exporteure am Tag des Eingangs des Fragebogens beginnt; zu diesem Zweck wird davon ausgegangen, dass der Fragebogen eine Woche nach dem Tag eingeht, an dem er an den Empfänger abgesandt wurde oder dem zuständigen diplomatischen Vertreter des Ausfuhrmitglieds oder – im Falle eines gesonderten Zollgebietes, das Mitglied der WTO ist – einem offiziellen Vertreter des Ausfuhrgebietes übermittelt wurde.
+[^182]: Es wird davon ausgegangen, dass der volle Wortlaut des schriftlichen Antrags lediglich den Behörden des Ausfuhrmitglieds oder dem zuständigen Wirtschaftsverband übermittelt werden soll, wenn besonders viele Exporteure betroffen sind; die Behörden oder der Wirtschaftsverband sorgen für die Weiterleitung von Kopien an die betroffenen Exporteure.
+[^183]: Den Mitgliedern ist bekannt, dass im Gebiet bestimmter Mitglieder die Preisgabe aufgrund einer eng gefassten Schutzanordnung verlangt werden kann.
+[^184]: Die Mitglieder sind sich darüber einig, dass Ersuchen um vertrauliche Behandlung nicht willkürlich abgelehnt werden sollen. Die Mitglieder sind sich ferner darüber einig, dass die untersuchende Behörde eine Aufhebung der Vertraulichkeit nur im Falle von für das Verfahren relevanten Informationen verlangen darf.
+[^185]: Gemäss diesem Absatz ist es besonders wichtig, dass keine vorläufige oder endgültige Feststellung positiver Art ergeht, ohne dass ausreichende Gelegenheit zu Konsultationen gegeben worden ist. Solche Konsultationen können die Grundlage für das Vorgehen nach Teil II, III oder X bilden.
+[^186]: Soweit nichts anderes bestimmt ist, bedeutet der Begriff «Schädigung» im Sinne dieses Übereinkommens, dass ein inländischer Wirtschaftszweig bedeutend geschädigt wird oder geschädigt zu werden droht oder dass die Errichtung eines inländischen Wirtschaftszweigs erheblich verzögert wird, und ist gemäss diesem Artikel auszulegen.
+[^187]: Im vorliegenden Abkommen ist unter dem Begriff «gleichartige Ware» («like produkt», «produit similaire») eine Ware zu verstehen, die mit der betreffenden Ware identisch ist, d.h. ihr in jeder Hinsicht gleicht, oder in Ermangelung einer solchen Ware, eine andere Ware, die zwar der betreffenden Ware nicht in jeder Hinsicht gleicht, aber charakteristische Merkmale aufweist, die denen der betreffenden Ware sehr ähnlich sind.
+[^188]: Wie in den Absätzen 2 und 4 beschrieben.
+[^189]: Im Sinne dieses Absatzes gilt ein Hersteller nur dann als mit einem Exporteur oder einem Importeur geschäftlich verbunden, wenn a) einer von ihnen direkt oder indirekt den anderen kontrolliert oder b) beide von ihnen direkt oder indirekt von einem Dritten kontrolliert werden oder c) sie gemeinsam, direkt oder indirekt, einen Dritten kontrollieren, sofern Gründe zu der Annahme oder dem Verdacht bestehen, dass der betreffende Hersteller aufgrund dieser geschäftlichen Verbindung anders handelt als ein unabhängiger Hersteller. Im Sinne dieses Absatzes gilt, dass einer einen anderen kontrolliert, wenn er rechtlich oder geschäftlich in der Lage ist, auf den anderen Zwang auszuüben oder ihm Weisungen zu erteilen.
+[^190]: Das Wort «kann» ist nicht so auszulegen, dass eine Fortsetzung des Verfahrens bei gleichzeitiger Erfüllung von Verpflichtungen gestattet ist, ausser in Fällen nach Absatz 4.
+[^191]: Im Sinne dieses Absatzes umfasst der Begriff «inländische interessierte Parteien» Verbraucher und gewerbliche Abnehmer der eingeführten Ware, die Gegenstand der Untersuchung ist.
+[^192]: Im Sinne dieses Übereinkommens bedeutet «erheben» die endgültige oder abschliessende Festsetzung oder Erhebung eines Zolls oder einer Abgabe.
+[^193]: Wird der Betrag des Ausgleichszolls rückwirkend festgesetzt und ergibt das letzte Feststellungsverfahren, dass kein Zoll zu erheben ist, so sind die Behörden allein durch diese Tatsache nicht verpflichtet, den endgültigen Zoll aufzuheben.
+[^194]: Legen die Behörden Informationen und Erläuterungen gemäss diesem Artikel in einem gesonderten Bericht vor, so stellen sie sicher, dass dieser Bericht der Öffentlichkeit frei zugänglich ist.
+[^195]: Der Ausschuss setzt eine Arbeitsgruppe ein, die Inhalt und Form des in BISD 9S/193-194 enthaltenen Fragebogens überprüft.
+[^196]: Für Entwicklungsland-Mitglieder, die bei Inkrafttreten des WTO-Abkommens keine Ausfuhrsubventionen gewähren, findet dieser Absatz auf der Grundlage des Niveaus der 1986 gewährten Ausfuhrsubventionen Anwendung.
+[^197]: Dies schliesst jedoch gegebenenfalls Massnahmen aufgrund anderer einschlägiger Bestimmungen des GATT 1994 nicht aus.
+[^198]: Fussnoten siehe am Schluss von Anhang I.
+[^199]: Das Empfängerunternehmen ist ein Unternehmen im Gebiet des subventionierenden Mitglieds.
+[^200]: Im Fall steuerbezogener Subventionen wird der Wert der Ware als der Gesamtwert des Umsatzes des Empfängerunternehmens in dem Steuerjahr berechnet, in dem die steuerbezogene Massnahme erlangt wurde.
+[^201]: Die Gründungsphase umfasst auch den Fall, dass finanzielle Verpflichtungen für die Entwicklung von Waren oder für die Errichtung von Fertigungsanlagen für Waren eingegangen werden, denen die Subvention zugute kommt, auch wenn die Produktion noch nicht begonnen hat.
+[^202]: In den Fällen, in denen das Vorliegen einer ernsthaften Schädigung nachgewiesen werden muss.
+[^203]: Beim Verfahren der Informationssammlung durch das DSB wird die Notwendigkeit berücksichtigt, Informationen zu schützen, die ihrer Natur nach vertraulich sind oder die von einem an diesem Verfahren beteiligten Mitglied auf der Grundlage der Vertraulichkeit geliefert werden.
+[^204]: Die Aufnahme der Entwicklungsland-Mitglieder in die Liste von Buchstabe b beruht auf den jüngsten Angaben der Weltbank über das Pro-Kopf-BSP.
+[^205]: AS 2017 2103
+[^206]: Das Abkommen über Handelserleichterungen ist für die im Geltungsbereich aufgeführten Vertragsstaaten am 22. Februar 2017 in Kraft getreten.
+[^207]: Die endgültige Liste der Befreiungen von Artikel II (Meistbegünstigung) der Schweiz ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^208]: Allein die Tatsache, dass für natürliche Personen bestimmter Mitglieder im Gegensatz zu natürlichen Personen anderer Mitglieder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Handelsvorteilen aufgrund einer spezifischen Verpflichtung betrachtet.
+[^209]: AS 1998 2047
+[^210]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^211]: AS 1998 2045
+[^212]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^213]: Diesem Absatz entsprechend muss jedes Mitglied durch alle erforderlichen Massnahmen sicherstellen, dass die Verpflichtungen aufgrund dieses Anhangs in bezug auf Anbieter öffentlicher Telekommunikationsnetze und -dienstleistungen eingehalten werden.
+[^214]: Es gilt als vereinbart, dass sich der Begriff «nichtdiskriminierend» auf Meistbegünstigung und Inländerbehandlung im Sinne dieses Abkommens bezieht und in der für diesen Sektor üblichen Auslegungsform verwendet wird als «Bedingungen, die nicht weniger günstig sind als diejenigen, die einem anderen Nutzer von gleichen öffentlichen Telekommunikationsnetzen oder -dienstleistungen unter gleichen Umständen eingeräumt werden».
+[^215]: AS 1998 2049
+[^216]: Diese Listen werden in der Amtlichen Sammlung des Bundesrechts nicht veröffentlicht. Sie sind in einem Sonderdruck in französischer Sprache mit dem Titel «Suisse – Liste d’engagements spécifiques» zusammengefasst. Dieser ist bei der Eidgenössischen Drucksachen- und Materialzentrale, Sektion Bewirtschaftung, 3000 Bern, erhältlich.
+[^217]: «Staatsangehöriger» im Sinne dieser Abkommens ist im Fall eines eigenen Zollgebiets, das Mitglied der WTO ist, eine natürliche oder juristische Person, die ihren Wohnsitz oder eine tatsächliche und effektive gewerbliche oder geschäftliche Niederlassung in diesem Zollgebiet hat.
+[^218]: In diesem Abkommen bedeutet «Pariser Verbandsübereinkunft» die Pariser Verbandübereinkunft zum Schutz des gewerblichen Eigentums; «Pariser Verbandsübereinkunft (1967)» bedeutet die Stockholmer Fassung dieser Übereinkunft vom 14. Juli 1967 (SR 0.232.04). «Berner Übereinkunft» bedeutet die Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst; «Berner Übereinkunft (1971)» bedeutet die Pariser Fassung dieser Übereinkunft vom 24. Juli 1971 (SR 0.231.15). «Rom-Abkommen» bedeutet das am 26. Oktober 1961 (SR 0.231.171) in Rom angenommene Internationale Abkommen über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen. «Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen» (IPIC-Vertrag) bedeutet den am 26. Mai 1989 in Washington angenommenen Vertrag über den Schutz des geistigen Eigentums an integrierten Schaltkreisen. «WTO-Abkommen» bedeutet das Abkommen zur Errichtung der Welthandelsorganisation.
+[^219]: Im Sinne der Artikel 3 und 4 schliesst «Schutz» die Angelegenheiten ein, welche die Verfügbarkeit, den Erwerb, den Umfang, die Aufrechterhaltung und die Durchsetzung der Rechte an geistigem Eigentum betreffen, sowie diejenigen Angelegenheiten, welche die Ausübung der in diesem Abkommen ausdrücklich behandelten Rechte an geistigem Eigentum betreffen.
+[^220]: Abweichend von Artikel 42 Satz 1 können die Mitglieder in bezug auf diese Verpflichtungen statt dessen die Durchsetzung durch Verwaltungsmassnahmen vorsehen.
+[^221]: Für die Zwecke dieses Artikels können die Mitglieder die Ausdrücke «erfinderische Tätigkeit» und «gewerblich anwendbar» als Synonyme der Ausdrücke «nicht naheliegend» beziehungsweise «nützlich» betrachten.
+[^222]: Dieses Recht unterliegt wie alle anderen nach diesem Abkommen gewährten Rechte in Bezug auf Benutzung, Verkauf, Einfuhr oder sonstiges Verbreiten von Waren den Bestimmungen von Artikel 6.
+[^223]: «Sonstige Benutzung» ist eine andere als die nach Artikel 30 erlaubte Benutzung.
+[^224]: Es herrscht Einigkeit darüber, dass diejenigen Mitglieder, deren System kein Hauptpatent kennt, vorsehen können, dass die Schutzdauer ab dem Tag der Anmeldung im Hauptpatentsystem gerechnet wird.
+[^225]: Der Begriff «Rechtsinhaber» in diesem Abschnitt ist gleichbedeutend mit dem Begriff «Inhaber des Rechts» im IPIC-Vertrag.
+[^226]: Im Sinne dieser Bestimmung wird unter «eine gegen die redliche Geschäftspraxis verstossende Weise» zumindest eine Verhaltensweise wie Vertragsverletzung, Verletzung der Geheimhaltungspflicht und Verleitung hierzu verstanden, die den Erwerb vertraulicher Informationen durch Dritte einschliesst, die wussten oder grob fahrlässig nicht wussten, dass eine solche Verhaltensweise beim Erwerb eine Rolle spielte.
+[^227]: In diesem Teil gelten als «Rechtsinhaber» auch Verbände und Vereinigungen, die rechtlich befugt sind, solche Rechte geltend zu machen.
+[^228]: Hat ein Mitglied die Überwachung des Verkehrs mit Waren über seine Grenze mit einem anderen Mitglied, mit dem es Teil einer Zollunion ist, im wesentlichen abgebaut, so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nicht anzuwenden.
+[^229]: Es herrscht Einigkeit darüber, dass keine Verpflichtung besteht, diese Verfahren auf die Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
+[^230]: Im Sinne des Abkommens sind: a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die Rechte des Inhabers der betreffenden Marke verletzen; b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
+[^231]: Dieser Absatz hat keine Auswirkungen auf Abs. 1 Bst. b.
+[^232]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
+[^233]: Australien, Kanada, die Europäischen Gemeinschaften mit, im Sinne von Art. 31bis und dieses Anhangs, ihren Mitgliedstaaten, Island, Japan, Norwegen, Neuseeland, die USA und die Schweiz.
+[^234]: Gemeinsame Notifikationen mit den Angaben nach diesem Unterabsatz können von den regionalen Organisationen nach Art. 31bis Abs. 3 im Namen der anspruchsberechtigten importierenden Mitglieder, die von diesem System Gebrauch machen und diesen Organisationen angehören, unterbreitet werden, sofern diese Parteien dem zugestimmt haben.
+[^235]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
+[^236]: Dieser Unterabsatz hat keine Auswirkungen auf Art. 66 Abs. 1.
+[^237]: Der Lizenznehmer kann zu diesem Zweck seine eigene Website oder, mit Unterstützung des WTO-Sekretariats, die Website der WTO zu diesem System benutzen.
+[^238]: Es besteht Einvernehmen darüber, dass die Notifikation nicht von einem WTO-Gremium genehmigt werden muss, damit das System genutzt werden darf.
+[^239]: Die Notifikation wird vom WTO-Sekretariat auf einer eigens für dieses System eingerichteten Webseite veröffentlicht.
+[^240]: SR 0.632.231.422
+[^241]: [AS 1995 2555, 1998 2698]
+[^242]: [AS 1995 2597, 1998 2699]
+[^243]: SR 0.632.231.8
+[^244]: SR 0.632.231.422
+[^245]: [AS 1995 2555. AS 1998 2698]
+[^246]: [AS 1995 2597. AS 1998 2699]
