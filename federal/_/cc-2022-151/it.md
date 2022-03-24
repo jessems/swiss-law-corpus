@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2022-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220318/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220318-it-xml-1.xml"
+version: "2022-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220325/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220325-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 18 marzo 2022)
+del 4 marzo 2022 (Stato 25 marzo 2022)
 
 Il Consiglio federale svizzero,
 
@@ -32,11 +32,11 @@ Nella presente ordinanza si intende per:
 - d. *blocco delle risorse economiche:*l’impedimento a impiegare risorse economiche per acquisire averi, merci o servizi, comprese la vendita, la locazione o la costituzione in pegno delle risorse medesime;
 - e. *dispositivi di comunicazione di uso quotidiano:* dispositivi usati da privati, come personal computer e periferiche (inclusi hard disk e stampanti), telefoni cellulari, dispositivi smart TV, dispositivi di archiviazione (incluse le unità USB) e software di consumo per tutti questi dispositivi;
 - f. *partner:* Paesi o organizzazioni che applicano misure sostanzialmente equivalenti a quelle stabilite nella presente ordinanza;
-- g.
-  *valori mobiliari:* le seguenti categorie di valori, esclusi gli strumenti di pagamento, che possono essere negoziati sul mercato dei capitali:
-  - 1. azioni di società e altri titoli equivalenti ad azioni di società, di partnership o di altri soggetti e certificati di deposito azionario,
+- g.[^3]
+  *valori mobiliari:* le seguenti categorie di titoli di credito, diritti valori (in particolare diritti valori semplici e diritti valori registrati), derivati e titoli contabili che possono essere negoziati sul mercato dei capitali, ad eccezione degli strumenti di pagamento:
+  - 1. azioni e altri titoli di credito, diritti valori, derivati e titoli contabili equivalenti ad azioni di società, di partnership o di altre personalità giuridiche e certificati azionari,
   - 2. obbligazioni o altri titoli di debito, compresi i certificati azionari relativi a tali titoli,
-  - 3. qualsiasi altro valore mobiliare che permetta di acquisire o di vendere tali valori mobiliari o che comporti un regolamento a pronti determinato con riferimento a valori mobiliari;
+  - 3. gli altri titoli di credito, diritti valori, derivati e titoli contabili che permettono di acquisire o di vendere tali valori mobiliari o che comportano un regolamento a pronti determinato con riferimento a valori mobiliari;
 - h. *strumenti del mercato monetario:* categorie di strumenti normalmente negoziati sul mercato monetario, ad esempio i buoni del tesoro, i certificati di deposito e le carte commerciali, a esclusione degli strumenti di pagamento;
 - i.
   *servizi di investimento:* i servizi e le attività seguenti:
@@ -48,24 +48,31 @@ Nella presente ordinanza si intende per:
   - 6. assunzione a fermo di strumenti finanziari e/o collocamento di strumenti finanziari sulla base di un impegno irrevocabile,
   - 7. collocamento di strumenti finanziari senza impegno irrevocabile,
   - 8. qualsiasi servizio connesso all’ammissione alla negoziazione in un mercato regolamentato o alla negoziazione in un sistema multilaterale di negoziazione;
-- j. *sede di negoziazione:* qualsiasi borsa, sistema multilaterale di negoziazione e sistema organizzato di negoziazione.
+- j. *sede di negoziazione:* qualsiasi borsa, sistema multilaterale di negoziazione e sistema organizzato di negoziazione;
+- k.[^4] *rating del credito*: un parere relativo al merito creditizio di un’entità, di un’obbligazione di debito o finanziaria, di titoli di debito, di azioni privilegiate o di altri strumenti finanziari, o di un emittente di un debito, di un’obbligazione di debito o finanziaria, di titoli di debito, di azioni privilegiate o altri strumenti finanziari, emessi utilizzando un sistema di classificazione in categorie di rating stabilito e consolidato;
+- l.[^5] *attività di rating del credito*: analisi dei dati e delle informazioni e valutazione, approvazione, emissione e revisione di rating del credito;
+- m.[^6]
+  *settore dell’energia*: un settore che, ad eccezione delle attività connesse al nucleare civile, comprende le attività seguenti:
+  - 1. la prospezione, la produzione, la distribuzione all’interno della Federazione Russa o l’estrazione di petrolio greggio, gas naturale o combustibili fossili solidi, la raffinazione di combustibili, la liquefazione del gas naturale o la rigassificazione,
+  - 2. la produzione o la distribuzione all’interno della Federazione Russa di prodotti a base di combustibili fossili solidi, prodotti derivanti dalla raffinazione del petrolio o gas, oppure
+  - 3. la costruzione di strutture o l’installazione di apparecchiature per la generazione di energia o la produzione di elettricità, o la prestazione di servizi e la fornitura di apparecchiature o tecnologie per attività connesse alla generazione di energia o alla produzione di elettricità.
 
 # Sezione 2: Restrizioni commerciali
 
-###### Art. 2 Armi da fuoco, munizioni, esplosivi, pezzi pirotecnici e polvere da fuoco
+###### Art. 2[^7] Armi da fuoco, munizioni, esplosivi, pezzi pirotecnici e polvere da fuoco
 
 <sup>1</sup>
 
 È vietato importare dalla Federazione Russa e dall’Ucraina i beni seguenti:
 
-- a. armi da fuoco secondo l’articolo 4 capoverso 1 lettera a della legge del 20 giugno 1997[^3] sulle armi, relative parti e accessori, munizioni o elementi di munizioni;
-- b. esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7*a* della legge federale del 25 marzo 1977[^4] sugli esplosivi.
+- a. armi da fuoco secondo l’articolo 4 capoverso 1 lettera a della legge del 20 giugno 1997[^8] sulle armi, relative parti e accessori, munizioni o elementi di munizioni;
+- b. esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7*a* della legge federale del 25 marzo 1977[^9] sugli esplosivi.
 
 <sup>2</sup> Sono escluse dal divieto di cui al capoverso 1 lettera a le armi da caccia e le armi da sport secondo l’articolo 10 capoverso 1 lettere a e b della legge sulle armi che sono indubbiamente riconoscibili come tali e che nella stessa esecuzione non possono essere usate come armi da combattimento.
 
-###### Art. 3 Beni militari speciali
+###### Art. 3[^10] Beni militari speciali
 
-<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto di beni militari speciali di cui all’allegato 3 dell’ordinanza del 3 giugno 2016[^5] sul controllo dei beni a duplice impiego (OBDI) a destinazione della Federazione Russa o dell’Ucraina o per un uso nella Federazione Russa o in Ucraina.
+<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto di beni militari speciali di cui all’allegato 3 dell’ordinanza del 3 giugno 2016[^11] sul controllo dei beni a duplice impiego (OBDI) a destinazione della Federazione Russa o dell’Ucraina o per un uso nella Federazione Russa o in Ucraina.
 
 <sup>2</sup> Sono vietate la fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e la consulenza tecnica, nonché la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni militari speciali di cui all’allegato 3 OBDI a destinazione della Federazione Russa o dell’Ucraina o per un uso nella Federazione Russa o in Ucraina.
 
@@ -73,19 +80,19 @@ Nella presente ordinanza si intende per:
 
 <sup>1</sup>
 
-La vendita, la fornitura, l’esportazione, il transito e il trasporto di beni di cui all’allegato 2 OBDI[^6]:
+La vendita, la fornitura, l’esportazione, il transito e il trasporto di beni di cui all’allegato 2 OBDI[^12]:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b. a destinazione dell’Ucraina o per un uso in Ucraina sono vietati se i beni sono in parte o interamente destinati a fini militari o a destinatari finali militari.
+- b.[^13] a destinazione dell’Ucraina o per un uso in Ucraina sono vietati se i beni sono in parte o interamente destinati a fini militari o a destinatari finali militari.
 
 <sup>2</sup>
 
 La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e la consulenza tecnica, così come la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni di cui all’allegato 2 OBDI:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b. a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^14] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
 
-<sup>3</sup> La Segreteria di Stato dell’economia (SECO) nega l’autorizzazione per i servizi di cui al capoverso 2 lettera b se i servizi sono in parte o interamente destinati a fini militari o a destinatari finali militari.
+<sup>3</sup> La Segreteria di Stato dell’economia (SECO) nega l’autorizzazione per i servizi di cui al capoverso 2 lettera b se i servizi sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^15]
 
 ###### Art. 5 Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza
 
@@ -94,18 +101,18 @@ La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’inter
 La vendita, la fornitura, l’esportazione, il transito e il trasporto di beni di cui all’allegato 1:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b. a destinazione dell’Ucraina o per un uso in Ucraina sono vietati se i beni sono in parte o interamente destinati a fini militari o a destinatari finali militari.
+- b.[^16] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
 
 <sup>2</sup>
 
 La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e la consulenza tecnica, così come la concessione di mezzi finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di beni di cui all’allegato 1:
 
 - a. a destinazione della Federazione Russa o per un uso nella Federazione Russa sono vietati;
-- b. a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
+- b.[^17] a destinazione dell’Ucraina o per un uso in Ucraina sottostanno all’obbligo di autorizzazione.
 
-<sup>3</sup> La SECO nega l’autorizzazione per i servizi di cui al capoverso 2 lettera b se sono in parte o interamente destinati a fini militari o a destinatari finali militari.
+<sup>3</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b e 2 lettera b se sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^18]
 
-###### Art. 6 Deroghe ai divieti di cui agli articoli 4 e 5
+###### Art. 6[^19] Deroghe ai divieti di cui agli articoli 4 e 5
 
 <sup>1</sup>
 
@@ -135,11 +142,18 @@ La SECO può autorizzare deroghe ai divieti di cui agli articoli 4 capoversi 1 e
 - f. all’uso da parte di organizzazioni che siano di proprietà o sotto il controllo, esclusivo o congiunto, di una persona giuridica, un’organizzazione o un organismo costituiti o registrati secondo il diritto svizzero o il diritto di un Paese partner; oppure
 - g. alle rappresentanze diplomatiche della Svizzera o dei suoi Paesi partner.
 
-<sup>3</sup> La SECO nega le autorizzazioni di deroghe secondo il capoverso 2 se vi è motivo di ritenere che un’attività venga svolta a beneficio di un destinatario finale militare, sia destinata a un uso finale militare, all’aviazione o all’industria spaziale.
+<sup>3</sup>
+
+La SECO nega l’autorizzazione di deroghe secondo il capoverso 2 se vi è motivo di ritenere che:
+
+- a. un’attività venga svolta a beneficio di un destinatario finale militare, sia destinata a un uso finale militare, all’aviazione o all’industria spaziale; oppure
+- b. un’attività sia destinata al settore energetico, salvo se è consentita conformemente all’articolo 11 capoversi 3–5.[^20]
+
+<sup>4</sup> L’obbligo di autorizzazione per i beni utilizzabili a fini civili e militari di cui all’articolo 3 OBDI[^21] si applica anche in caso di deroghe secondo i capoversi 1 e 2.[^22]
 
 ###### Art. 7 Procedura di autorizzazione
 
-Salvo disposizioni contrarie, la procedura di autorizzazione secondo gli articoli 4–6 è retta dalle disposizioni dell’OBDI[^7].
+Salvo disposizioni contrarie, la procedura di autorizzazione secondo gli articoli 4–6 è retta dalle disposizioni dell’OBDI[^23].
 
 ###### Art. 8 Sospensione e revoca delle autorizzazioni
 
@@ -157,6 +171,28 @@ Le autorizzazioni secondo gli articoli 4–6 sono sospese o revocate se dopo la 
 
 <sup>5</sup> È vietato fornire mezzi finanziari o assistenza finanziaria in relazione ai beni e di cui al capoverso 1 per la vendita, la fornitura, l’esportazione o il transito di tali beni, o per i servizi connessi, a persone o organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
 
+###### Art. 9a[^24] Beni e tecnologie per la navigazione marittima
+
+<sup>1</sup>
+
+La vendita, la messa a disposizione, la fornitura, l’esportazione, il transito e il trasporto di beni e tecnologie per la navigazione marittima di cui all’allegato 16:
+
+- a. a destinazione della Federazione Russa o per un uso nella Federazione Russa o a bordo di una nave battente bandiera russa sono vietati;
+- b.[^25] a destinazione dell’Ucraina o per un uso in Ucraina o a bordo di una nave battente bandiera ucraina sottostanno all’obbligo di autorizzazione.
+
+<sup>2</sup>
+
+La fornitura di servizi di ogni genere, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come la concessione di mezzi finanziari in relazione con i beni e le tecnologie di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, il trasporto, la messa a disposizione, la fabbricazione, la manutenzione o l’impiego di tali beni e tecnologie:
+
+- a. a destinazione della Federazione Russa o per un uso nella Federazione Russa o a bordo di una nave battente bandiera russa sono vietati;
+- b. [^26] a destinazione dell’Ucraina o per un uso in Ucraina o a bordo di una nave battente bandiera ucraina sottostanno all’obbligo di autorizzazione.
+
+<sup>3</sup> I divieti di cui ai capoversi 1 lettera a e 2 lettera a nonché gli obblighi di autorizzazione di cui ai capoversi 1 lettera b e 2 lettera b non si applicano alla vendita, alla fornitura, al trasferimento, all’esportazione, al trasporto e al transito dei beni e delle tecnologie di cui al capoverso 1 e alla relativa prestazione di assistenza tecnica o finanziaria, per un uso non militare e per utenti finali non militari, destinati a scopi umanitari, emergenze sanitarie, prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente, o in risposta a catastrofi naturali.[^27]
+
+<sup>4</sup> La SECO può, in via eccezionale, autorizzare deroghe al divieto di cui al capoverso 1 lettera a o al divieto di fornire la relativa assistenza tecnica o finanziaria, per un uso non militare e per utenti finali non militari, se i beni o le tecnologie di cui al capoverso 1 o la relativa assistenza tecnica o finanziaria sono destinati alla sicurezza marittima.
+
+<sup>5</sup> La SECO nega l’autorizzazione per i beni e i servizi di cui ai capoversi 1 lettera b e 2 lettera b se essi sono in parte o interamente destinati a fini militari o a destinatari finali militari.[^28]
+
 ###### Art. 10 Beni per la raffinazione del petrolio
 
 <sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 4 utilizzati per la raffinazione del petrolio a persone o organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
@@ -167,24 +203,29 @@ Le autorizzazioni secondo gli articoli 4–6 sono sospese o revocate se dopo la 
 
 <sup>4</sup> In casi urgenti debitamente motivati, la vendita, la fornitura, l’esportazione o il transito di beni e tecnologie di cui all’allegato 4 possono avvenire senza autorizzazione preventiva, a condizione che l’esportatore informi la SECO entro cinque giorni lavorativi dalla vendita, dalla fornitura, dall’esportazione o dal transito e ne spieghi i motivi.
 
-###### Art. 11 Beni dell’industria petrolifera
+###### Art. 11[^29] Beni per il settore energetico
 
-<sup>1</sup> La vendita, la fornitura, l’esportazione e il transito di beni di cui all’allegato 5 a persone o organizzazioni nella Federazione Russa, compresa la sua zona economica esclusiva e la sua piattaforma continentale, sono soggetti ad autorizzazione.
+<sup>1</sup> È vietato vendere, mettere a disposizione, fornire, esportare, far transitare o trasportare beni di cui all’allegato 5 per il settore energetico a destinazione della Federazione Russa o per un uso nella Federazione Russa, compresa la sua zona economica esclusiva e la sua piattaforma continentale.
 
-<sup>2</sup> D’intesa con i servizi competenti del DFAE, la SECO nega l’autorizzazione per le attività di cui al capoverso 1 se vi è motivo di ritenere che i beni di cui all’allegato 5 siano utilizzati per l’esplorazione o l’estrazione petrolifera in acque di profondità superiore a 150 metri, nelle zone in mare aperto a nord del circolo polare artico oppure nell’ambito di progetti relativi al petrolio di scisto ottenuto mediante fratturazione idraulica nella Federazione Russa.
+<sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come concedere mezzi finanziari in relazione con i beni di cui al capoverso 1 o con la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la fabbricazione, la manutenzione, il trasporto o l’impiego di tali beni.
 
-###### Art. 12 Servizi in relazione a progetti di esplorazione ed estrazione
+<sup>3</sup>
 
-<sup>1</sup>
+I divieti di cui ai capoversi 1 e 2 non si applicano alla vendita, alla fornitura, all’esportazione, al transito e al trasporto di beni o alla fornitura di assistenza tecnica o alla concessione di mezzi finanziari in relazione con beni necessari:
 
-È vietato fornire i seguenti servizi nella Federazione Russa, compresa la sua zona economica esclusiva e la sua piattaforma continentale, se sono forniti per l’esplorazione o l’estrazione petrolifera in acque di profondità superiore a 150 metri, nelle zone in mare aperto a nord del circolo polare artico oppure nell’ambito di progetti relativi al petrolio di scisto ottenuto mediante fratturazione idraulica nella Federazione Russa:
+- a. per il trasporto di combustibili fossili, in particolare di carbone, petrolio e gas naturale, dalla Federazione Russa o, attraverso la Federazione Russa, in Svizzera o nello Spazio economico europeo (SEE); o
+- b. per la prevenzione o mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente.
 
-- a. trivellazioni;
-- b. prove pozzi;
-- c. carotaggio e completamento;
-- d. fornitura di piattaforme galleggianti specializzate.
+<sup>4</sup> I divieti di cui al capoverso 2 non si applicano alle assicurazioni e riassicurazioni a favore di un’impresa costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE per quanto riguarda le sue attività al di fuori del settore energetico russo.
 
-<sup>2</sup> Il divieto di cui al capoverso 1 non si applica se i servizi in questione sono necessari per la prevenzione o la mitigazione urgente di un evento che potrebbe avere conseguenze gravi e rilevanti sulla salute e sulla sicurezza delle persone o sull’ambiente. Il prestatore di servizi informa la SECO entro cinque giorni lavorativi di ogni attività di cui al presente capoverso e ne spiega i motivi.
+<sup>5</sup>
+
+D’intesa con i servizi competenti del DFAE e, nel caso di servizi finanziari o di approvvigionamento energetico, del Dipartimento federale delle finanze (DFF) o del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 se:
+
+- a. ciò è necessario per garantire l’approvvigionamento della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente; o
+- b. i beni o i servizi sono destinati all’uso esclusivo di organizzazioni possedute o controllate, in tutto o in parte, da un’organizzazione costituita o registrata secondo il diritto svizzero o secondo il diritto di uno Stato membro dello SEE.
+
+###### Art. 12[^30]
 
 ###### Art. 13 Importazione di beni dai territori designati
 
@@ -204,6 +245,23 @@ Le autorizzazioni secondo gli articoli 4–6 sono sospese o revocate se dopo la 
 
 <sup>5</sup> In casi urgenti debitamente motivati, la vendita, la fornitura, il trasferimento o l’esportazione possono essere effettuati senza autorizzazione preventiva, a condizione che l’esportatore informi la SECO entro cinque giorni lavorativi dalla vendita, dalla fornitura, dal trasferimento o dall’esportazione senza autorizzazione preventiva e ne spieghi dettagliatamente i motivi.
 
+###### Art. 14a[^31] Prodotti siderurgici
+
+<sup>1</sup> Sono vietati l’importazione, il trasporto e l’acquisto dei prodotti siderurgici di cui all’allegato 17 qualora si trovino nella Federazione Russa o siano originari della Federazione Russa.
+
+<sup>2</sup> È vietato fornire, direttamente o indirettamente, assistenza tecnica, servizi di intermediazione, mezzi finanziari o sostegno finanziario, compresi derivati, assicurazioni o riassicurazioni, in relazione con le attività di cui al capoverso 1.
+
+###### Art. 14b[^32] Beni di lusso
+
+<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione, il trasporto e il transito dei beni di lusso di cui all’allegato 18 a persone, imprese o organizzazioni nella Federazione Russa o per un uso nella Federazione Russa.
+
+<sup>2</sup>
+
+Il divieto di cui al capoverso 1 non si applica ai beni:
+
+- a. necessari per l’esercizio delle funzioni di rappresentanze diplomatiche o consolari della Svizzera o dei suoi partner nella Federazione Russa o di organizzazioni internazionali che godono di immunità conformemente al diritto internazionale; o
+- b. destinati a uso personale da parte di collaboratori delle rappresentanze e organizzazioni di cui alla lettera a.
+
 # Sezione 3: Restrizioni finanziarie
 
 ###### Art. 15 Blocco degli averi e delle risorse economiche
@@ -214,17 +272,27 @@ Le autorizzazioni secondo gli articoli 4–6 sono sospese o revocate se dopo la 
 
 <sup>3</sup>
 
+Il divieto di cui al capoverso 2 non si applica quando la fornitura di averi o la messa a disposizione di averi o risorse economiche è necessaria:
+
+- a. per lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina da parte di organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie o fornire aiuto alla popolazione civile; oppure
+- b. per lo svolgimento delle attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e l’adempimento di missioni ufficiali della Confederazione.[^33]
+
+<sup>4</sup> La SECO può, in via eccezionale, autorizzare deroghe ai divieti di cui al capoverso 2 per permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina.[^34]
+
+<sup>5</sup>
+
 La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
 
 - a. prevenire casi di rigore;
 - b. rispettare contratti esistenti;
 - c. soddisfare crediti in applicazione di una decisione giudiziaria, amministrativa o arbitrale;
-- d. adempiere gli scopi ufficiali di rappresentanze diplomatiche o consolari russe;
-- e. tutelare interessi svizzeri.
+- d. permettere lo svolgimento delle attività ufficiali delle rappresentanze diplomatiche o consolari russe;
+- e. tutelare interessi svizzeri; oppure
+- f. permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina.[^35]
 
-<sup>4</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-48057, SSID 175-48067 e SSID 175-48076, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 24 agosto 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 23 febbraio 2022.
+<sup>6</sup> La SECO può, in via eccezionale, autorizzare la liberazione di determinati averi o risorse economiche bloccate di proprietà delle organizzazioni menzionate nell’allegato 8 ai numeri SSID 175-48057, SSID 175-48067 e SSID 175-48076, oppure mettere a loro disposizione determinati averi e risorse economiche, dopo aver stabilito che tali averi e risorse economiche sono necessari per porre fine, al più tardi entro il 24 agosto 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste organizzazioni prima del 23 febbraio 2022.[^36]
 
-<sup>5</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 3 e 4.
+<sup>7</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe ai divieti di cui ai capoversi da 4‒6.[^37]
 
 ###### Art. 16 Obbligo di notifica relativo al blocco degli averi e delle risorse economiche
 
@@ -241,7 +309,7 @@ La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasfe
 Il divieto di cui al capoverso 1 non si applica:
 
 - a. agli impegni finanziari o di assistenza finanziaria vincolanti stabiliti prima del 5 marzo 2022;
-- b. alla fornitura di finanziamenti pubblici o di assistenza finanziaria pubblica fino a un valore totale di 10 000 000 franchi per progetto a piccole e medie imprese stabilite in Svizzera;
+- b.[^38] alla fornitura di finanziamenti pubblici o di assistenza finanziaria pubblica fino a un valore totale di 10 000 000 franchi per ogni progetto a favore di piccole e medie imprese stabilite in Svizzera;
 - c. alla fornitura di finanziamenti pubblici o di assistenza finanziaria pubblica per gli scambi di prodotti alimentari, e per scopi agricoli, medici o umanitari.
 
 ###### Art. 18 Divieto concernente i valori mobiliari e gli strumenti del mercato monetario
@@ -324,14 +392,14 @@ I divieti di cui ai capoversi 1 e 2 non si applicano all’utilizzo di fondi o a
 
 ###### Art. 20 Divieto di accettare depositi
 
-<sup>1</sup> A banche o persone autorizzate secondo l’articolo 1*b* della legge dell’8 novembre 1934[^8] sulle banche (LBCR) è vietato accettare depositi di cittadini russi o di persone fisiche residenti nella Federazione Russa o di imprese o organizzazioni stabilite nella Federazione Russa se il valore totale dei depositi della persona fisica o giuridica, dell’impresa o delle organizzazioni è superiore a 100 000 franchi.[^9]
+<sup>1</sup> A banche o persone autorizzate secondo l’articolo 1*b* della legge dell’8 novembre 1934[^39] sulle banche (LBCR) è vietato accettare depositi di cittadini russi o di persone fisiche residenti nella Federazione Russa o di banche, imprese e organizzazioni stabilite nella Federazione Russa se il valore totale dei depositi della persona fisica o giuridica, dell’impresa o dell’organizzazione è superiore a 100 000 franchi per ogni banca o persona autorizzata.[^40]
 
 <sup>2</sup>
 
 Il divieto non si applica:
 
-- a. ai cittadini svizzeri, ai cittadini di uno Stato membro dell’Unione europea o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dell’Unione europea;
-- b. ai depositi necessari per gli scambi transfrontalieri non vietati di beni e servizi tra la Svizzera e la Federazione Russa, tra la Svizzera e l’Unione europea, e tra l’Unione europea e la Federazione Russa.
+- a. ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dello SEE;
+- b. ai depositi necessari per gli scambi transfrontalieri non vietati di beni e servizi tra la Svizzera e la Federazione Russa, tra la Svizzera e lo SEE e tra lo SEE e la Federazione Russa.[^41]
 
 <sup>3</sup>
 
@@ -345,25 +413,53 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 ###### Art. 21 Dichiarazione obbligatoria relativa ai depositi esistenti
 
-Le banche o le persone autorizzate secondo l’articolo 1*b* LBCR[^10] forniscono alla SECO, entro il 3 giugno 2022, un elenco dei depositi superiori a 100 000 franchi detenuti da cittadini russi o persone fisiche residenti nella Federazione Russa o da banche, imprese o organizzazioni stabilite nella Federazione Russa. Essi forniscono aggiornamenti sugli importi di tali depositi ogni 12 mesi.[^11]
+Le banche o le persone autorizzate secondo l’articolo 1*b* LBCR[^42] forniscono alla SECO, entro il 3 giugno 2022, un elenco dei depositi superiori a 100 000 franchi detenuti da cittadini russi o persone fisiche residenti nella Federazione Russa o da banche, imprese o organizzazioni stabilite nella Federazione Russa. Essi forniscono aggiornamenti sugli importi di tali depositi ogni 12 mesi.[^43]
 
 ###### Art. 22 Divieto ai depositari centrali di prestare determinati servizi
 
 <sup>1</sup> Ai depositari centrali di titoli della Svizzera è vietato prestare qualsiasi servizio per i valori mobiliari emessi dopo il 12 aprile 2022 a qualsiasi cittadino russo o persona fisica residente nella Federazione Russa o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.
 
-<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dell’Unione europea o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dell’Unione europea.
+<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dello SEE.[^44]
 
 ###### Art. 23 Divieto di vendere valori mobiliari
 
-<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o in euro emessi dopo il 12 aprile 2022, o quote di organismi di investimento collettivo che offrono esposizioni verso tali valori, a qualsiasi cittadino russo o persona fisica residente nella Federazione Russa, o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.[^12]
+<sup>1</sup> È vietato vendere valori mobiliari denominati in franchi svizzeri o in euro emessi dopo il 12 aprile 2022, o quote di organismi di investimento collettivo che offrono esposizioni verso tali valori, a qualsiasi cittadino russo o persona fisica residente nella Federazione Russa, o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.[^45]
 
-<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dell’Unione europea o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dell’Unione europea.
+<sup>2</sup> Questo divieto non si applica ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dello SEE.[^46]
 
-###### Art. 24 Divieto legato alle transazioni con la Banca centrale della Federazione Russa
+###### Art. 24[^47] Divieto di transazioni con la Banca centrale della Federazione Russa
 
-<sup>1</sup> Sono vietate le transazioni legate alla gestione delle riserve e degli attivi della Banca centrale russa, comprese le transazioni con qualsiasi banca, impresa o organizzazione che agisce per conto o sotto la direzione della Banca centrale della Federazione Russa.
+<sup>1</sup> Sono vietate le transazioni legate alla gestione delle riserve e degli averi della Banca centrale della Federazione Russa, comprese le transazioni con qualsiasi banca, impresa o organizzazione che agisce per conto o sotto la direzione della Banca centrale della Federazione Russa, come il *National Wealth Fund*russo (fondo sovrano russo).
 
-<sup>2</sup> D’intesa con il DFAE e il DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 se ciò è strettamente necessario per assicurare la stabilità finanziaria della Svizzera.
+<sup>2</sup>
+
+D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 se:
+
+- a. le transazioni sono necessarie per porre fine, al più tardi entro il 4 maggio 2022, alle operazioni, contratti o altri accordi, comprese le corrispondenti relazioni bancarie concluse con queste banche, imprese o organizzazioni prima del 4 marzo 2022 alle ore 18.00; oppure
+- b. ciò è strettamente necessario per assicurare la stabilità finanziaria della Svizzera.
+
+###### Art. 24a[^48] Divieto di transazioni con imprese statali
+
+<sup>1</sup>
+
+È vietato partecipare direttamente o indirettamente a qualsiasi transazione con:
+
+- a. una banca, un’impresa o un’organizzazione situata nella Federazione Russa elencata nell’allegato 15;
+- b. una banca, un’impresa o un’organizzazione situata al di fuori della Svizzera e controllata per oltre il 50 per cento da banche o imprese di cui alla lettera a;
+- c. un’impresa o un’organizzazione che agisce per conto o sotto la direzione di una banca, di un’impresa o di un’organizzazione di cui alle lettere a o b.
+
+<sup>2</sup>
+
+Il divieto di cui al capoverso 1 non si applica:
+
+- a. alle transazioni strettamente necessarie per l’acquisto, l’importazione o il trasporto di combustibili fossili, in particolare carbone, petrolio e gas naturale, nonché titanio, alluminio, rame, nichel, palladio e minerali di ferro dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera o in uno Stato membro dello SEE;
+- b. alle transazioni relative a progetti energetici al di fuori della Federazione Russa in cui una banca, un’impresa o un’organizzazione elencata nell’allegato 15 è un azionista di minoranza;
+- c.
+  alle transazioni effettuate per:
+  - 1. permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina da parte di organismi pubblici o di imprese e organizzazioni che ricevono un finanziamento dalla Confederazione per svolgere attività umanitarie o fornire aiuto alla popolazione civile, oppure
+  - 2. permettere lo svolgimento delle attività ufficiali delle rappresentanze diplomatiche o consolari della Svizzera e l’adempimento di missioni ufficiali della Confederazione.
+
+<sup>3</sup> D’intesa con i servizi competenti del DFAE e del DFF, la SECO può, in via eccezionale, autorizzare deroghe al divieto di cui al capoverso 1 per permettere lo svolgimento di attività umanitarie o di aiuto alla popolazione civile in relazione alla situazione in Ucraina.
 
 ###### Art. 25 Divieto di finanziamenti, partecipazioni e servizi nei territori designati
 
@@ -398,6 +494,30 @@ Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, al
 - a. uso personale da parte di persone fisiche che si recano nella Federazione Russa o dei loro familiari stretti che li accompagnano; o
 - b. permettere l’esercizio di attività ufficiali di rappresentanze diplomatiche o consolari o di un’organizzazione internazionale nella Federazione Russa.
 
+###### Art. 28a[^49] Divieto di servizi di rating del credito
+
+<sup>1</sup> È vietato prestare servizi di rating del credito o fornire accesso a servizi in abbonamento in relazione ad attività di rating del credito a qualsiasi cittadino russo o persona fisica residente nella Federazione Russa o a qualsiasi banca, impresa o organizzazione stabilita nella Federazione Russa.
+
+<sup>2</sup> I divieti di cui al capoverso 1 non si applicano ai cittadini svizzeri, ai cittadini di uno Stato membro dello SEE o alle persone fisiche titolari di un permesso di soggiorno temporaneo o permanente in Svizzera o in uno Stato membro dello SEE
+
+###### Art. 28b[^50] Divieti relativi a partecipazioni in imprese operanti nel settore dell’energia nella Federazione Russa
+
+<sup>1</sup>
+
+Le seguenti attività relative a partecipazioni in imprese nel settore dell’energia nella Federazione Russa sono vietate:
+
+- a. acquisire nuove partecipazioni o aumentare la partecipazione in qualsiasi persona giuridica, impresa o organizzazione costituita o registrata secondo il diritto di uno Stato esterno alla Svizzera o allo SEE e operante nel settore dell’energia nella Federazione Russa;
+- b. concedere o partecipare ad accordi destinati a concedere nuovi prestiti o crediti o fornire in altro modo finanziamenti, incluso capitale proprio, a qualsiasi persona giuridica, impresa o organizzazione costituita o registrata secondo il diritto di uno Stato esterno alla Svizzera o allo SEE e operante nel settore dell’energia nella Federazione Russa o per il finanziamento di tale persona giuridica, impresa o organizzazione;
+- c. costituire nuove imprese in partecipazione con persone giuridiche, imprese o organizzazioni costituite o registrate secondo il diritto di uno Stato esterno alla Svizzera o allo SEE e operanti nel settore dell’energia nella Federazione Russa;
+- d. prestare servizi d’investimento direttamente o indirettamente connessi alle attività di cui alle lettere a, b e c.
+
+<sup>2</sup>
+
+D’intesa con i servizi competenti del DFAE, dell’Ufficio federale dell’energia e del DFF, la SECO può autorizzare deroghe ai divieti di cui al capoverso 1 se le attività:
+
+- a. sono necessarie per garantire l’approvvigionamento energetico della Svizzera o di uno Stato membro dello SEE in caso di grave penuria imminente o esistente o per trasportare combustibili fossili, in particolare carbone, petrolio e gas naturale, dalla Federazione Russa, o attraverso la Federazione Russa, in Svizzera o negli Stati membri dello SEE; oppure
+- b. riguardano una persona giuridica, un’impresa o un’organizzazione operante nel settore dell’energia nella Federazione Russa posseduta da un’impresa o un’organizzazione costituita o registrata secondo il diritto svizzero o di uno Stato membro dello SEE.
+
 # Sezione 4: Ulteriori restrizioni
 
 ###### Art. 29 Divieto di entrata e di transito
@@ -406,7 +526,7 @@ Il divieto di cui al capoverso 1 non si applica alla vendita, alla fornitura, al
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua competenza di cui all’articolo 38 dell’ordinanza del 15 agosto 2018[^13] concernente l’entrata e il rilascio del visto, può concedere deroghe:
+La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua competenza di cui all’articolo 38 dell’ordinanza del 15 agosto 2018[^51] concernente l’entrata e il rilascio del visto, può concedere deroghe:
 
 - a. per motivi umanitari comprovati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la situazione in Ucraina; oppure
@@ -414,9 +534,9 @@ La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua co
 
 ###### Art. 30 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare i crediti su un contratto o un affare la cui esecuzione è stata impedita da o sulla quale hanno inciso, direttamente o indirettamente, misure imposte dalla presente ordinanza, dall’ordinanza del 27 agosto 2014[^14] che istituisce provvedimenti in relazione alla situazione in Ucraina o dall’ordinanza del 2 aprile 2014[^15] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina; questo divieto si applica ai crediti detenuti da:
+È vietato soddisfare i crediti su un contratto o un affare la cui esecuzione è stata impedita da o sulla quale hanno inciso, direttamente o indirettamente, misure imposte dalla presente ordinanza, dall’ordinanza del 27 agosto 2014[^52] che istituisce provvedimenti in relazione alla situazione in Ucraina o dall’ordinanza del 2 aprile 2014[^53] che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina; questo divieto si applica ai crediti detenuti da:
 
-- a. una persona fisica, impresa o organizzazione elencata negli allegati 2 e 8–14;
+- a.[^54] una persona fisica, impresa o organizzazione elencata negli allegati 2 e 8–15;
 - b. qualsiasi altra persona fisica, impresa o organizzazione russa;
 - c. una persona fisica, impresa o organizzazione che agisce per conto o sotto la direzione di una persona fisica, impresa o organizzazione di cui alle lettere a e b.
 
@@ -424,7 +544,7 @@ La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua co
 
 ###### Art. 31 Esecuzione e controllo
 
-<sup>1</sup> La SECO sorveglia l’esecuzione degli articoli 2–6, 9–28 e 30.
+<sup>1</sup> La SECO sorveglia l’esecuzione degli articoli 2–6, 9–28*b* e 30.[^55]
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 29.
 
@@ -440,13 +560,13 @@ La Segreteria di Stato della migrazione (SEM), o il DFAE nel quadro della sua co
 
 # Sezione 6: Pubblicazione e disposizioni finali
 
-###### Art. 33 Pubblicazione
+###### Art. 33[^56] Pubblicazione
 
-I contenuti degli allegati 1 e 2 nonché 8–14 non sono pubblicati né nella Raccolta ufficiale delle leggi federali né nella Raccolta sistematica del diritto federale.
+I contenuti degli allegati 1, 2 e 8–15 non sono pubblicati né nella Raccolta ufficiale delle leggi federali né nella Raccolta sistematica del diritto federale; possono essere richiesti alla SECO[^57].
 
 ###### Art. 34 Abrogazione di un altro atto normativo
 
-L’ordinanza del 27 agosto 2014[^16] che istituisce provvedimenti in relazione alla situazione in Ucraina è abrogata.
+L’ordinanza del 27 agosto 2014[^58] che istituisce provvedimenti in relazione alla situazione in Ucraina è abrogata.
 
 ###### Art. 35 Disposizioni transitorie
 
@@ -458,6 +578,14 @@ L’ordinanza del 27 agosto 2014[^16] che istituisce provvedimenti in relazione 
 
 <sup>4</sup> In deroga ai divieti di cui agli articoli 4 capoversi 1 e 2 e 5 capoversi 1 e 2, la SECO autorizza le domande presentate entro l’8 maggio 2022 per attività destinate a fini civili e a destinatari finali civili basate su contratti conclusi prima del 5 marzo 2022. I destinatari finali di cui all’allegato 2 rientrano in questa disposizione se le attività per cui fanno domanda sono di natura esclusivamente civile.
 
+<sup>5</sup> L’articolo 9 non si applica agli affari concordati in via contrattuale prima del 5 marzo 2022 ed eseguiti entro il 28 marzo 2022.[^59]
+
+<sup>6</sup> Il divieto di cui all’articolo 24*a* capoverso 1 non si applica agli affari concordati in via contrattuale prima del 26 marzo 2022 ed eseguiti entro il 15 maggio 2022.[^60]
+
+<sup>7</sup> L’articolo 11 capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 26 marzo 2022 ed eseguiti entro il 17 settembre 2022.[^61]
+
+<sup>8</sup> L’articolo 14*a*capoversi 1 e 2 non si applica agli affari concordati in via contrattuale prima del 26 marzo 2022 ed eseguiti entro il 17 giugno 2022.[^62]
+
 ###### Art. 36 Entrata in vigore
 
 La presente ordinanza entra in vigore il 4 marzo 2022 alle ore 18.00.
@@ -466,13 +594,13 @@ Allegato 1
 
 (art. 5 cpv. 1 e 2)
 
-# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^17]
+# Beni per il rafforzamento militare e tecnologico o per lo sviluppo del settore della difesa e della sicurezza[^63]
 
 Allegato 2
 
 (art. 35 cpv. 4)
 
-# Destinatari finali secondo l’articolo 35 capoverso 4[^18]
+# Destinatari finali secondo l’articolo 35 capoverso 4[^64]
 
 Allegato 3
 
@@ -537,7 +665,7 @@ Allegato 5
 
 (art. 11 cpv. 1)
 
-# Beni dell’industria petrolifera
+# Beni per il settore dell’energia
 
 | **Codice CN** | **Designazione della merce** |
 |---|---|
@@ -762,66 +890,610 @@ Allegato 8
 
 (art. 15 cpv. 1 e 4, 29 cpv. 1)
 
-# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^19]
+# Persone fisiche soggette alle misure finanziarie e al divieto di entrata e di transito, nonché imprese e organizzazioni soggette alle misure finanziarie[^65]
 
 Allegato 9
 
 (art. 18 cpv. 1 lett. a e b, 19 cpv. 3 lett. c)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^20]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^66]
 
 Allegato 10
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^21]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^67]
 
 Allegato 11
 
 (art. 18 cpv. 2 lett. a e b)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^22]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^68]
 
 Allegato 12
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^23]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^69]
 
 Allegato 13
 
 (art. 18 cpv. 3 lett. a)
 
-# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^24]
+# Banche e altre imprese soggette a restrizioni sui mercati monetari e finanziari[^70]
 
 Allegato 14
 
 (art. 27)
 
-# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^25]
+# Banche e altre organizzazioni soggette al divieto di fornire servizi specializzati di messaggistica finanziaria[^71]
+
+Allegato 15
+
+(art. 24*a* cpv. 1 lett. a)
+
+# Banche e altre organizzazioni soggette al divieto di transazioni[^72]
+
+Allegato 16
+
+(art. 9*a*cpv. 1)
+
+# Beni e tecnologie per la navigazione marittima
+
+Categoria VI –Materiale navale
+
+- X.A.VI.01 Navi, sistemi o apparecchiature marini, e loro componenti appositamente progettati; componenti e accessori:
+- a) Apparecchiature di navigazione:
+
+| Voce di tariffa <br>doganale | Designazione |
+|---|---|
+| ex 8526 | Apparecchi di radiorilevamento e di radiolocalizzazione (radar), apparecchi di radionavigazione e apparecchi di radiotelecomando |
+| ex 8529 | Parti riconoscibili come destinate esclusivamente <br>o principalmente agli apparecchi delle voci da 8524 <br>a 8528 |
+| ex 9014 | Bussole, comprese quelle di navigazione; altri strumenti e apparecchi di navigazione (parti e accessori compresi) |
+
+- b) Apparecchiature di radiocomunicazione:
+
+| Voce di tariffa <br>doganale | Designazione |
+|---|---|
+| ex 8517 | Apparecchi telefonici, compresi i telefoni intelligenti (smartphones) e gli altri telefoni per reti cellulari e per altre reti senza filo; altri apparecchi per l’emissione, per la trasmissione o la ricezione della voce, di immagini o di altri dati, compresi gli apparecchi per la comunicazione in una rete su filo o senza filo (come una rete locale o estesa), diversi da quelli delle voci 8443, 8525, 8527 o 8528 (parti comprese) |
+
+Allegato 17
+
+(art. 14*a*cpv. 1)
+
+# Prodotti siderurgici
+
+| Voce di tariffa <br>doganale | Designazione |
+|---|---|
+| 7208 | Prodotti laminati piatti, di ferro o di acciai non legati, di larghezza di 600 mm o più, laminati a caldo, non placcati né rivestiti |
+| 7209 | Prodotti laminati piatti, di ferro o di acciai non legati, di larghezza di 600 mm o più, laminati a freddo, non placcati né rivestiti |
+| 7210 | Prodotti laminati piatti, di ferro o di acciai non legati, di larghezza di 600 mm o più, placcati o rivestiti |
+| 7211 | Prodotti laminati piatti, di ferro o di acciai non legati, di larghezza inferiore a 600 mm, non placcati né rivestiti |
+| 7212 | Prodotti laminati piatti, di ferro o di acciai non legati, di larghezza inferiore a 600 mm, placcati o rivestiti |
+| 7213 | Vergella o bordione, di ferro o di acciai non legati: |
+| 7214 | Barre di ferro o di acciai non legati, semplicemente fucinate, laminate o estruse a caldo, nonché quelle aventi subito una torsione dopo la laminazione |
+| 7215 | Altre barre di ferro o di acciai non legati |
+| 7216 10 | Profilati di ferro o di acciai non legati |
+| 7216 21 | Profilati di ferro o di acciai non legati |
+| 7216 22 | Profilati di ferro o di acciai non legati |
+| 7216 31 | Profilati di ferro o di acciai non legati |
+| 7216 32 | Profilati di ferro o di acciai non legati |
+| 7216 33 | Profilati di ferro o di acciai non legati |
+| 7216 40 | Profilati di ferro o di acciai non legati |
+| 7216 50 | Profilati di ferro o di acciai non legati |
+| 7216 99 | Profilati di ferro o di acciai non legati |
+| 7217 | Fili di ferro o di acciai non legati |
+| 7219 | Prodotti laminati piatti, di acciai inossidabili, di larghezza di 600 mm o più |
+| 7220 | Prodotti laminati piatti di acciai inossidabili, di larghezza inferiore a 600 mm |
+| 7221 | Vergella o bordione di acciai inossidabili |
+| 7222 | Barre e profilati di acciai inossidabili |
+| 7225 19 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7225 30 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7225 40 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7225 50 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7225 91 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7225 92 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7225 99 | Prodotti laminati piatti di altri acciai legati, di larghezza di 600 mm <br>o più |
+| 7226 19 | Prodotti laminati piatti di altri acciai legati, di larghezza inferiore a 600 mm |
+| 7226 20 | Prodotti laminati piatti di altri acciai legati, di larghezza inferiore a 600 mm |
+| 7226 92 | Prodotti laminati piatti di altri acciai legati, di larghezza inferiore a 600 mm |
+| 7226 99 | Prodotti laminati piatti di altri acciai legati, di larghezza inferiore a 600 mm |
+| 7227 | Vergella o bordione di altri acciai legati |
+| 7228 10 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7228 20 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7228 30 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7228 50 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7228 60 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7228 70 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7228 80 | Barre e profilati di altri acciai legati; barre forate per la perforazione, di acciai legati o non legati |
+| 7301 10 | Palancole |
+| 7302 10 | Rotaie |
+| 7302 40 | Stecche (ganasce) e piastre di appoggio |
+| 7304 | Tubi e profilati cavi, senza saldatura, di ferro o di acciaio |
+| 7305 | Altri tubi (per esempio, saldati o ribaditi) di sezione circolare, <br>di diametro esterno eccedente 406,4 mm, di ferro o di acciaio |
+| 7306 | Altri tubi e profilati cavi (per esempio, saldati, ribaditi, aggraffati <br>o a lembi semplicemente avvicinati), di ferro o di acciaio |
+
+Allegato 18
+
+(art. 14*b* cpv. 1)
+
+# Beni di lusso
+
+Il divieto di cui all’articolo 14*b* si applica ai beni di lusso di valore superiore a 300 franchi per articolo, salvo diversamente specificato in questo allegato.
+
+## 1. Cavalli
+
+|  | Voce di tariffa doganale | Designazione |
+|---|---|---|
+|  | 0101 21 | Riproduttori di razza pura |
+|  | 0101 29 | Altri |
+
+## 2. Caviale e suoi succedanei
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 1604 31 | Caviale |
+|  | 1604 32 | Succedanei di caviale |
+
+## 3. Tartufi e relative preparazioni
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 0709 56 00 | Tartufi |
+| ex | 0710 80 90 | Altri |
+| ex | 0711 59 00 | Altri |
+| ex | 0712 39 00 | Altri |
+| ex | 2001 90 98 | Altri |
+|  | 2003 90 10 | Tartufi |
+| ex | 2103 90 90 | Altri |
+| ex | 2104 10 00 | Preparazioni per zuppe, minestre o brodi; zuppe, minestre o brodi, preparati |
+| ex | 2106 90 | Preparazioni alimentari non nominate né comprese altrove |
+
+## 4. Vini (compresi i vini spumanti), birre, acquaviti e altre bevande contenenti alcole di distillazione
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 2203 00 | Birra di malto |
+|  | 2204 10 | Vini spumanti |
+|  | 2204 21 | Altri vini; in recipienti di capacità non eccedente 2 litri |
+|  | 2204 29 | Altri |
+|  | 2205 | Vermut e altri vini di uve fresche aromatizzati con piante o con sostanze aromatiche |
+|  | 2206 00 | Altre bevande fermentate (per esempio, sidro, sidro di pere, idromele, saké); miscugli di bevande fermentate e miscugli di bevande fermentate e di bevande non alcoliche, non nominati né compresi altrove |
+|  | 2207 10 | Alcole etilico non denaturato con titolo alcolometrico volumico di 80% vol o più |
+| ex | 2208 | Alcole etilico, non denaturato con titolo alcolometrico volumico inferiore a 80% vol; acquaviti, liquori e altre bevande contenenti alcole di distillazione: |
+
+## 5. Sigari e cigarillos
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 2402 10 | Sigari (compresi i sigari spuntati), cigarillos, di tabacco |
+| ex | 2402 90 | Altri |
+
+## 6. Profumi di lusso, acque da toletta e cosmetici, compresi prodotti di bellezza e per il trucco
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 3303 | Profumi e acque da toeletta |
+|  | 3304 | Prodotti di bellezza o per il trucco preparati e preparazioni per la conservazione o la cura della pelle, diversi dai medicamenti, comprese le preparazioni antisolari e le preparazioni per abbronzature; preparazioni per manicure o pedicure |
+|  | 3305 | Preparazioni per capelli |
+|  | 3307 | Preparazioni prebarba, da barba o dopobarba, deodoranti per la persona, preparazioni per il bagno, prodotti depilatori, altri prodotti per profumeria o per toeletta preparati e altre preparazioni cosmetiche, non nominati né compresi altrove; deodoranti per locali, preparati, anche non profumati, aventi o no proprietà disinfettanti |
+|  | 6704 | Parrucche, barbe, sopracciglia, ciglia, ciocche e oggetti simili, di capelli, di peli o di materie tessili; lavori di capelli, non nominati né compresi altrove |
+
+## 7. Pelletteria, selleria, articoli da viaggio, borsette e articoli simili di alta qualità
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 4201 | Oggetti di selleria e finimenti per qualunque animale (compresi tirelle, guinzagli, ginocchielli, museruole, sottoselle, bisacce o fonde, mantelline per cani e articoli simili), di qualsiasi materia |
+|  | 4202 | Bauli, valigie e valigette, compresi i bauletti per oggetti da toeletta e le valigette portadocumenti, borse portacarte, cartelle, astucci o custodie per occhiali, binocoli, apparecchi fotografici, cineprese, strumenti musicali o armi e contenitori simili; borse da viaggio, borse isolanti per prodotti alimentari e bevande, borse per oggetti da toeletta, sacchi da montagna, borsette, borse per la spesa, portafogli, portamonete, portacarte, portasigarette, borse da tabacco, borse per utensili, borse per articoli sportivi, astucci per boccette o gioielli, scatole per cipria, scrigni per oggetti di oreficeria e contenitori simili, di cuoio o di pelli naturali o ricostituiti, di fogli di materie plastiche, di materie tessili, di fibra vulcanizzata o di cartone, oppure ricoperti totalmente o prevalentemente di dette materie o di carta |
+|  | 4205 00 | Altri lavori di cuoio o di pelli naturali o ricostituiti |
+|  | 9605 | Assortimenti da viaggio per la toeletta personale, per il cucito o la pulizia delle calzature o degli indumenti |
+
+## 8. Cappotti, giacche o altri indumenti, accessori di abbigliamento e calzature (indipendentemente dal materiale)
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 4203 | Indumenti e accessori di abbigliamento di cuoio o di pelli naturali o ricostituiti |
+|  | 4303 | Indumenti, accessori di abbigliamento e altri oggetti di pelli da pellicceria |
+|  | 6101 | Cappotti, giacconi, mantelli, giacche a vento (anoraks), giubbotti e simili, a maglia, per uomo o ragazzo, esclusi i manufatti della voce 6103 |
+|  | 6102 | Cappotti, giacconi, mantelli, giacche a vento (anorak), giubbotti e simili, a maglia, per donna o ragazza, esclusi i manufatti della voce 6104 |
+|  | 6103 | Abiti o completi, insiemi (ensembles), giacche, pantaloni, tute con bretelle (salopettes), pantaloni a mezza gamba (al ginocchio) e «shorts» (diversi da quelli da bagno), a maglia, per uomo o ragazzo |
+|  | 6104 | Abiti a giacca (tailleurs), insiemi (ensembles), giacche, abiti interi, gonne, gonne-pantalone, pantaloni, tute con bretelle (salopettes), pantaloni a mezza gamba (al ginocchio) e «shorts» (diversi da quelli da bagno), a maglia, per donna o ragazza |
+|  | 6105 | Camicie, a maglia, per uomo o ragazzo |
+|  | 6106 | Camicette, bluse e bluse-camicette, a maglia, per donna o ragazza |
+|  | 6107 | Slips, mutande, camicie da notte, pigiami, accappatoi da bagno, vesti da camera e manufatti simili, a maglia, per uomo o ragazzo |
+|  | 6108 | Sottovesti o sottabiti, sottogonne, slips, camicie da notte, pigiami, vestaglie, accappatoi da bagno, vesti da camera e manufatti simili, a maglia, per donna o ragazza |
+|  | 6109 | T-shirts e canottiere (magliette), a maglia |
+|  | 6110 | Maglioni (golf), pullover, cardigan, gilé e manufatti simili, comprese le magliette a collo alto, a maglia |
+|  | 6111 | Indumenti e accessori di abbigliamento, a maglia, per bambini piccoli |
+|  | 6112 | Tute sportive («trainings»), tute e completi (insiemi) da sci, costumi, mutandine e slips da bagno, a maglia |
+|  | 6113 | Indumenti confezionati con stoffe a maglia delle voci 5903, 5906 o 5907 |
+|  | 6114 | Altri indumenti, a maglia |
+|  | 6115 | Calzemaglie (collants), calze, calzettoni, calzini e manufatti simili, compresi le calzemaglie (collants), calze e calzettoni a compressione degressiva (per esempio le calze per varici), a maglia |
+|  | 6116 | Guanti, mezzoguanti e muffole, a maglia |
+|  | 6117 | Altri accessori di abbigliamento confezionati, a maglia; parti di indumenti o di accessori di abbigliamento, a maglia |
+|  | 6201 | Cappotti, giacconi, mantelli, giacche a vento (anoraks), giubbotti e simili, per uomo o ragazzo, esclusi i manufatti della voce 6203 |
+|  | 6202 | Cappotti, giacconi, mantelli, giacche a vento (anoraks), giubbotti e simili, per donna o ragazza, esclusi i manufatti della voce 6204 |
+|  | 6203 | Abiti o completi, insiemi (ensembles), giacche, pantaloni, tute con bretelle (salopettes), pantaloni a mezza gamba (al ginocchio) e «shorts» (diversi da quelli da bagno), per uomo o ragazzo |
+|  | 6204 | Abiti a giacca (tailleurs), insiemi (ensembles), giacche, abiti interi, gonne, gonne-pantalone, pantaloni, tute con bretelle (salopettes), pantaloni a mezza gamba (al ginocchio) e «shorts» (diversi da quelli da bagno), per donna o ragazza |
+|  | 6205 | Camicie per uomo o ragazzo |
+|  | 6206 | Camicette, bluse e bluse-camicette, per donna o ragazza |
+|  | 6207 | Camiciole, slips, mutande, camicie da notte, pigiami, accappatoi da bagno, vesti da camera e manufatti simili, per uomo o ragazzo |
+|  | 6208 | Camiciole, sottovesti o sottabiti, sottogonne, slips, camicie da notte, pigiami, vestaglie, accappatoi da bagno, vesti da camera e manufatti simili, per donna o ragazza |
+|  | 6209 | Indumenti e accessori di abbigliamento per bambini piccoli |
+|  | 6210 | Indumenti confezionati con prodotti delle voci 5602, 5603, 5903, 5906 o 5907 |
+|  | 6211 | Tute sportive (trainings), tute e completi (insiemi) da sci, costumi, mutandine e slips da bagno; altri indumenti |
+|  | 6212 | Reggiseno, guaine, busti, bretelle, giarrettiere, reggicalze e manufatti simili, e loro parti, anche a maglia |
+|  | 6213 | Fazzoletti da naso e da taschino |
+|  | 6214 | Scialli, sciarpe, fazzoletti da collo o da testa (foulard), mantiglie, veli e velette, e manufatti simili |
+|  | 6215 | Cravatte, cravatte a farfalla e cravatte-foulard |
+|  | 6216 | Guanti, mezzoguanti e muffole |
+|  | 6217 | Altri accessori di abbigliamento, confezionati; parti di indumenti o di accessori di abbigliamento, diverse da quelle della voce 6212 |
+|  | 6401 | Calzature impermeabili con suole esterne e tomaie di gomma o di materia plastica, la cui tomaia non è stata né unita alla suola esterna mediante cucitura o ribadini, chiodi, viti, naselli o simili, né formata da differenti pezzi uniti con questi stessi procedimenti |
+|  | 6402 20 | Calzature con tomaie a strisce o cinturini fissati alla suola con naselli |
+|  | 6402 91 | che ricoprono la caviglia |
+|  | 6402 99 | Altri |
+|  | 6403 19 | Altri |
+|  | 6403 20 | Calzature con suole esterne di cuoio naturale e con tomaie a strisce di cuoio naturale passanti sopra il collo del piede e intorno all’alluce |
+|  | 6403 40 | Altre calzature, con puntale protettivo di metallo |
+|  | 6403 51 | che ricoprono la caviglia |
+|  | 6403 59 | Altri |
+|  | 6403 91 | che ricoprono la caviglia |
+|  | 6403 99 | Altri |
+| ex | 6404 19 | Pantofole e altre calzature da camera |
+|  | 6404 20 | Calzature con suole esterne di cuoio naturale o ricostituito |
+|  | 6405 | Altre calzature |
+|  | 6504 | Cappelli, copricapo e altre acconciature, ottenuti per intreccio o fabbricati unendo fra loro strisce di qualsiasi materia, anche guarniti |
+|  | 6505 | Cappelli, copricapo e altre acconciature, a maglia o confezionati con pizzi, feltro o altri prodotti tessili, in pezzi (ma non in strisce), anche guarniti; retine per capelli di qualsiasi materia, anche guarnite |
+|  | 6506 99 | Altri cappelli, copricapo e acconciature, anche guarniti; di altre materie |
+|  | 6601 91 | con fusto o manico telescopico |
+|  | 6601 99 | Altri |
+|  | 6602 | Bastoni, bastoni-sedile, fruste, frustini e simili |
+| ex | 9619 | Pannolini per bambini piccoli (bebè) |
+
+## 9. Tappeti di materie tessili, a punti annodati o arrotolati, anche confezionati
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 5701 | Tappeti di materie tessili, a punti annodati o arrotolati, anche confezionati: |
+|  | 5702 10 | Tappeti detti «Kelim» o «Kilim», «Schumacks» o «Soumak», «Karamanie» e tappeti simili tessuti a mano |
+|  | 5702 20 | Rivestimenti del suolo, di cocco |
+|  | 5702 31 | Altri, con superficie vellutata, non confezionati, di lana o di peli fini |
+|  | 5702 32 | Altri, con superficie vellutata, non confezionati, di materie tessili sintetiche o artificiali |
+|  | 5702 39 | di altre materie tessili |
+|  | 5702 41 | Altri, con superficie vellutata, confezionati, di lana o di peli fini |
+|  | 5702 42 | Altri, con superficie vellutata, confezionati, di materie tessili sintetiche o artificiali |
+|  | 5702 50 | Altri, con superficie non vellutata, non confezionati |
+|  | 5702 91 | Altri, con superficie non vellutata, confezionati, di lana o di peli fini |
+|  | 5702 92 | Altri, con superficie non vellutata, confezionati di materie tessili sintetiche o artificiali |
+|  | 5702 99 | Altri, con superficie non vellutata, confezionati di altre materie tessili |
+|  | 5703 00 00 | Tappeti e altri rivestimenti del suolo, di materie tessili (compreso il prato) «tufted», anche confezionati: |
+|  | 5704 | Tappeti e altri rivestimenti del suolo, di feltro, non «tufted» né floccati, anche confezionati: |
+|  | 5705 | Altri tappeti e rivestimenti del suolo di materie tessili, anche confezionati |
+|  | 5805 | Arazzi tessuti a mano (tipo Gobelins, Fiandra, Aubusson, Beauvais e simili) e arazzi fatti all’ago (per esempio, a punto piccolo, a punto a croce), anche confezionati |
+
+## 10. Perle, pietre preziose e semipreziose, articoli di perle, di gioielleria o di oreficeria
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 7101 | Perle fini o coltivate, anche lavorate o assortite ma non infilate, né montate né incastonate; perle fini o coltivate, infilate temporaneamente per comodità di trasporto |
+| ex | 7102 | Diamanti, anche lavorati, ma non montati né incastonati, escluso per impiego industriale |
+|  | 7103 | Pietre preziose (gemme) e pietre semipreziose (fini) diverse dai diamanti, anche lavorate o assortite ma non infilate, né montate né incastonate; pietre preziose (gemme) e pietre semipreziose (fini) diverse dai diamanti, non assortite, infilate temporaneamente per comodità di trasporto |
+| ex | 7104 91 00 | Diamanti, escluso per impiego industriale |
+|  | 7105 | Residui e polveri di pietre preziose (gemme), di pietre semipreziose (fini) o di pietre sintetiche |
+|  | 7106 | Argento (compreso l’argento dorato e l’argento platinato), greggio o semilavorato, o in polvere |
+|  | 7107 | Metalli comuni placcati o doppiati di argento, greggi o semilavorati |
+|  | 7108 | Oro (compreso l’oro platinato), greggio o semilavorato, o in polvere |
+|  | 7109 | Metalli comuni o argento, placcati o doppiati di oro, greggi o semilavorati |
+|  | 7110 | Platino, greggio o semilavorato, o in polvere |
+|  | 7111 | Metalli comuni, argento o oro, placcati o doppiati di platino, greggi o semilavorati |
+|  | 7113 | Minuterie e oggetti di gioielleria e loro parti, di metalli preziosi o di placcati o doppiati di metalli preziosi |
+|  | 7114 | Oggetti di oreficeria e loro parti, di metalli preziosi o di placcati o doppiati di metalli preziosi |
+|  | 7115 | Altri lavori di metalli preziosi o di metalli placcati o doppiati di metalli preziosi |
+|  | 7116 | Lavori di perle fini o coltivate, di pietre preziose (gemme), di pietre semipreziose (fini) o di pietre sintetiche o ricostituite |
+
+## 11. Monete e banconote non aventi corso legale
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 4907 | Biglietti di banca |
+|  | 7118 10 | Monete non aventi corso legale, diverse dalle monete di oro |
+|  | 7118 90 | Altre |
+
+## 12. Articoli di coltelleria di metalli preziosi o placcati/ricoperti di metalli preziosi
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 8214 | Altri oggetti di coltelleria (per esempio, tosatrici, fenditoi, coltellacci, mezzelune da macellaio o da cucina e tagliacarte); utensili e assortimenti di utensili per manicure o pedicure (comprese le lime da unghie) |
+| ex | 8215 | Cucchiai, forchette, mestoli, schiumarole, palette da torta, coltelli speciali da pesce o da burro, pinze da zucchero e oggetti simili |
+| ex | 9307 | Sciabole, spade, baionette, lance e altre armi bianche, loro parti e foderi |
+
+## 13. Vasellame di porcellana, di gres, di maiolica o di terraglia
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+|  | 6911 | Vasellame, altri oggetti per uso domestico e oggetti di igiene o da toeletta, di porcellana |
+|  | 6912 | Vasellame, altri oggetti per uso domestico e oggetti di igiene o da toeletta, di ceramica, esclusa la porcellana |
+|  | 6914 | Altri lavori di ceramica |
+
+## 14. Articoli di cristallo al piombo
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 7009 91 | Specchi di vetro, non incorniciati |
+| ex | 7009 92 | Specchi di vetro, incorniciati |
+| ex | 7010 | Damigiane, bottiglie, boccette, barattoli, vasi, imballaggi tubolari, ampolle e altri recipienti per il trasporto o l’imballaggio, di vetro; barattoli per conserve, di vetro; tappi, coperchi e altri dispositivi di chiusura, di vetro |
+|  | 7013 22 | di cristallo al piombo |
+|  | 7013 33 | di cristallo al piombo |
+|  | 7013 41 | di cristallo al piombo |
+|  | 7013 91 | di cristallo al piombo |
+| ex | 7018 10 | Perle di vetro, imitazioni di perle fini o coltivate, imitazioni di pietre preziose e semipreziose e conterie simili, di vetro |
+| ex | 7018 90 | Altri |
+| ex | 7020 00 80 | Altri lavori di vetro, altri |
+| ex | 9405 50 | Lampade e apparecchi per l’illuminazione non elettrici |
+| ex | 9405 91 | di vetro |
+
+## 15. Dispositivi elettronici per uso domestico di valore superiore a 750 franchi
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 8414 51 | Ventilatori da tavolo, da pavimento, da muro o da parete, da soffitto, da tetto o da finestra, con motore elettrico incorporato, di una potenza non eccedente 125 W |
+| ex | 8414 59 | Altri |
+| ex | 8414 60 | Cappe, il cui maggior lato orizzontale non eccede 120 cm |
+| ex | 8415 10 | Del tipo per finestre, muro, soffitto o pavimento, formanti un corpo unico o del tipo «split system» (sistemi ad elementi separati) |
+| ex | 8418 10 | Combinazioni di frigoriferi e congelatori-conservatori, con sportelli o cassetti esterni separati, o una combinazione di tali elementi |
+| ex | 8418 21 | Frigoriferi a compressione |
+| ex | 8418 29 | Altri |
+| ex | 8418 30 | mobili congelatori-conservatori, tipo baule, di capacità non eccedente 800 l |
+| ex | 8418 40 | mobili congelatori-conservatori, tipo armadio, di capacità non eccedente 900 l |
+| ex | 8419 81 | per la preparazione di bevande calde o per la cottura o per il riscaldamento delle vivande |
+| ex | 8422 11 | Lavastoviglie di tipo familiare |
+| ex | 8423 10 | Pesapersone, comprese le bilance pesabambini; bilance per uso casalingo |
+| ex | 8443 12 | Macchine e apparecchi per la stampa in offset per ufficio, alimentati a fogli di cui una faccia non eccede 22 cm e l’altra non eccede 36 cm, a foglio spiegato |
+| ex | 8443 31 | Macchine aventi almeno due delle seguenti funzioni: stampa, copia o fax, atte ad essere collegate ad una macchina automatica per l’elaborazione dell’informazione o ad una rete |
+| ex | 8443 32 | Altre, atte ad essere collegate ad una macchina automatica per l’elaborazione dell’informazione o ad una rete |
+| ex | 8443 39 | Altri |
+| ex | 8450 11 | Macchine completamente automatiche |
+| ex | 8450 12 | Altre macchine, con idroestrattore centrifugo incorporato |
+| ex | 8450 19 | Altre |
+| ex | 8451 21 | Macchine per asciugare, di capacità unitaria, espressa in peso di biancheria secca, non eccedente 10 kg |
+| ex | 8452 10 | Macchine per cucire di tipo domestico |
+| ex | 8470 10 | calcolatrici elettroniche che possono funzionare senza una fonte di energia elettrica esterna e macchine tascabili aventi funzioni di calcolo che permettono di registrare, di riprodurre, di visualizzare delle informazioni |
+| ex | 8470 21 | Altre macchine calcolatrici elettroniche, con dispositivo stampante |
+| ex | 8470 29 | Altre |
+| ex | 8470 30 | Altre macchine calcolatrici |
+| ex | 8471 | Macchine automatiche per l’elaborazione dell’informazione e loro unità; lettori magnetici e ottici, macchine per l’inserimento di informazioni su supporto in forma codificata e macchine per l’elaborazione di queste informazioni, non nominate né comprese altrove |
+| ex | 8472 90 | Altri |
+| ex | 8479 60 | apparecchi a evaporazione per il raffreddamento dell’aria |
+| ex | 8508 11 00 | Aspirapolvere di potenza non eccedente 1500 W e di una capacità del raccoglipolvere non eccedente 20 l |
+| ex | 8508 19 | Altri |
+| ex | 8508 60 | Altri aspirapolvere |
+| ex | 8509 80 | Altri apparecchi |
+| ex | 8516 31 | Asciugacapelli |
+| ex | 8516 50 00 | Forni a microonde |
+| ex | 8516 60 | Cucine |
+| ex | 8516 71 | Apparecchi per la preparazione del caffè o del tè |
+| ex | 8516 72 | Tostapane |
+| ex | 8516 79 | Altri |
+| ex | 8517 11 | Apparecchi telefonici per abbonati su filo con apparecchio «cordless» |
+| ex | 8517 13 | Telefoni intelligenti (smartphones) |
+| ex | 8517 18 | Altri |
+| ex | 8517 61 | Stazioni di base |
+| ex | 8517 62 | Apparecchi per la ricezione, la conversione e l’emissione e la trasmissione o la rigenerazione della voce, delle immagini o di altri dati, compresi gli apparecchi di commutazione o d’instradamento |
+| ex | 8517 69 | Altri |
+| ex | 8526 91 | Apparecchi di radionavigazione |
+| ex | 8529 10 | Antenne per interni, di apparecchi riceventi di radiodiffusione e di televisione, comprese quelle incorporate |
+| ex | 8529 10 | Antenne e riflettori di antenne di ogni tipo; parti riconoscibili come destinate a essere utilizzate insieme a tali oggetti |
+| ex | 8531 10 | Apparecchi elettrici di avvertimento contro il furto e l’incendio e apparecchi simili |
+| ex | 8543 70 | Macchine elettriche con funzioni di traduzione o dizionario |
+| ex | 8543 70 | Amplificatori d’antenne |
+| ex | 8543 70 | Lettini e lampade solari e simili apparecchi per abbronzatura |
+| ex | 8543 70 | Altri |
+| ex | 9504 50 00 | Mensole e macchine a videogiuochi, diverse da quelle della voce 9504.30 |
+| ex | 9504 90 | Altri |
+
+## 16. Apparecchi elettrici/elettronici od ottici per la registrazione e la riproduzione di suoni e immagini di valore superiore a 1000 franchi
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 8519 | Apparecchi per la registrazione del suono; apparecchi per la riproduzione del suono; apparecchi per la registrazione e la riproduzione del suono |
+| ex | 8521 | Apparecchi per la videoregistrazione o la videoriproduzione, anche con incorporato un ricevitore di segnali videofonici |
+| ex | 8527 | Apparecchi riceventi per la radiodiffusione anche combinati, in uno stesso involucro, con un apparecchio per la registrazione o la riproduzione del suono o con un apparecchio di orologeria |
+| ex | 8528 71 | non concepiti per incorporarvi un dispositivo di visualizzazione o un videomonitor |
+| ex | 8528 72 | altri, a colori |
+| ex | 9006 | Apparecchi fotografici; apparecchi e dispositivi, comprese le lampade e i tubi, per la produzione di lampi di luce in fotografia, escluse le lampade e i tubi a scarica della voce 8539 |
+| ex | 9007 | Cineprese e proiettori cinematografici, anche muniti di dispositivi, per la registrazione o la riproduzione del suono |
+
+## 17. Veicoli, escluse le ambulanze, per il trasporto terrestre, aereo o marittimo di persone, di valore unitario superiore a 50 000 franchi, comprese teleferiche, seggiovie, sciovie, meccanismi di trazione per funicolari, motociclette, di valore unitario superiore a 5000 franchi, loro accessori e pezzi di ricambio
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 4011 10 | Pneumatici nuovi, di gomma, dei tipi utilizzati per autoveicoli da turismo (compresi gli autoveicoli del tipo «break» e le auto da corsa) |
+| ex | 4011 20 | Pneumatici nuovi, di gomma, dei tipi utilizzati per autobus o autocarri |
+| ex | 4011 30 | Pneumatici nuovi, di gomma, dei tipi utilizzati per veicoli aerei |
+| ex | 4011 40 | Pneumatici nuovi, di gomma, dei tipi utilizzati per motocicli |
+| ex | 4011 90 | Pneumatici nuovi, di gomma, altri |
+| ex | 7009 10 | Specchi retrovisivi per veicoli |
+| ex | 8407 | Motori a pistone alternativo o rotativo, con accensione a scintilla (motori a scoppio) |
+| ex | 8408 | Motori a pistone, con accensione per compressione (motori diesel o semi-diesel) |
+| ex | 8409 | Parti riconoscibili come destinate, esclusivamente o principalmente, ai motori delle voci 8407 o 8408 |
+| ex | 8411 | Turboreattori, turbopropulsori e altre turbine a gas |
+| ex | 8428 60 | Teleferiche (comprese le seggiovie e sciovie); meccanismi di trazione per funicolari |
+| ex | 8431 39 | Parti e accessori di teleferiche (comprese le seggiovie e sciovie); meccanismi di trazione per funicolari |
+| ex | 8483 | Motori a pistone, con accensione per compressione (motori diesel o semi-diesel) |
+| ex | 8511 | Apparecchi e dispositivi elettrici di accensione o di avviamento per motori con accensione a scintilla o per compressione (per esempio, magneti, dinamo-magneti, bobine di accensione, candele di accensione o di riscaldamento, avviatori); generatori (per esempio, dinamo, alternatori) e congiuntori-disgiuntori per detti motori |
+| ex | 8512 20 | altri apparecchi di illuminazione o di segnalazione visiva |
+| ex | 8512 30 | Apparecchi elettrici di avvertimento per la protezione contro il furto del tipo utilizzato per autoveicoli |
+| ex | 8512 30 | Altri |
+| ex | 8512 40 | Tergicristalli, sbrinatori e dispositivi antiappannanti |
+| ex | 8544 30 | Serie di fili per candele di accensione e altre serie di fili dei tipi utilizzati nei mezzi di trasporto |
+| ex | 8603 | Automotrici e elettromotrici, diverse da quelle della voce 8604 |
+| ex | 8605 | Vetture per viaggiatori, bagagliai, carri postali e altre vetture speciali, per strade ferrate o simili (escluse le vetture della voce 8604) |
+| ex | 8607 | Parti di veicoli per strade ferrate o simili |
+| ex | 8702 | Autoveicoli per il trasporto di 10 persone o più, compreso l’autista |
+| ex | 8703 | Autoveicoli da turismo e altri autoveicoli costruiti principalmente per il trasporto di persone (diversi da quelli della voce 8702), compresi gli autoveicoli del tipo «break» e le auto da corsa |
+| ex | 8706 | Telai di autoveicoli delle voci da 8701 a 8705, con motore |
+| ex | 8707 | Carrozzerie di autoveicoli delle voci da 8701 a 8705, comprese le cabine |
+| ex | 8708 | Carrozzerie di autoveicoli delle voci da 8701 a 8705, comprese le cabine |
+| ex | 8711 | Parti e accessori di autoveicoli delle voci da 8701 a 8705 |
+| ex | 8712 | Motocicli (compresi i ciclomotori) e velocipedi con motore ausiliario, anche con carrozzini laterali; carrozzini laterali («side-car») |
+| ex | 8714 | Biciclette e altri velocipedi (compresi i furgoncini a triciclo), senza motore |
+| ex | 8716 10 | Parti e accessori di veicoli compresi nelle voci da 8711 a 8713 |
+| ex | 8716 40 | Rimorchi e semirimorchi a uso abitazione o per campeggio, del tipo roulotte |
+| ex | 8716 90 | Altri rimorchi e semirimorchi |
+| ex | 8901 10 | Piroscafi, navi da crociera e imbarcazioni simili principalmente costruite per il trasporto di persone; navi traghetto |
+| ex | 8901 90 | Altre imbarcazioni per il trasporto di merci e altre imbarcazioni costruite contemporaneamente per il trasporto di persone e di merci |
+| ex | 8903 00 00 | Panfili e altre navi e imbarcazioni da diporto o sportive; barche a remi e canoe |
+
+## 18. Orologi e loro parti
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 9101 | Orologi da polso, da tasca e simili (compresi i contatori di tempo degli stessi tipi), con cassa di metalli preziosi o di placcati o doppiati di metalli preziosi |
+| ex | 9102 | Orologi da polso, da tasca e simili (compresi i contatori di tempo degli stessi tipi), diversi da quelli della voce 9101 |
+| ex | 9103 | Sveglie e pendolette, con movimento di piccola orologeria |
+| ex | 9104 00 00 | Orologi da cruscotto e simili, per automobili, veicoli aerei, imbarcazioni o altri veicoli |
+| ex | 9105 | Sveglie, pendole, orologi e simili apparecchi di orologeria, con movimento diverso da quello di piccola orologeria |
+| ex | 9108 | Movimenti di piccola orologeria, completi e montati |
+| ex | 9109 | Movimenti di orologeria, completi e montati, diversi da quelli di piccola orologeria |
+| ex | 9110 | Movimenti di orologeria completi, non montati oppure parzialmente montati («chablons»); movimenti di orologeria incompleti, montati; sbozzi di movimenti di orologeria |
+| ex | 9111 | Casse per orologi delle voci 9101 o 9102 e loro parti |
+| ex | 9112 | Casse, gabbie e simili, per apparecchi di orologeria e loro parti |
+| ex | 9113 | Cinturini e braccialetti per orologi e loro parti |
+| ex | 9114 | Altre forniture di orologeria |
+
+## 19. Strumenti musicali di valore superiore a 1500 franchi
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 9201 | Pianoforti, anche automatici; clavicembali e altri strumenti a corde con tastiera |
+| ex | 9202 | Altri strumenti musicali a corde (per esempio, chitarre, violini, arpe) |
+| ex | 9205 | Strumenti musicali ad aria (per esempio, organi a canne e a tastiera, fisarmoniche, clarinetti, trombe, cornamuse), diversi dagli orchestrion e gli organi di Barberia |
+| ex | 9206 00 00 | Strumenti musicali a percussione (per esempio, tamburi, grancasse, xilofoni, piatti, nacchere (castagnette), maracas) |
+| ex | 9207 | Strumenti musicali il cui suono è prodotto o deve essere amplificato elettricamente (per esempio, organi, chitarre, fisarmoniche) |
+
+## 20. Oggetti d’arte, da collezione o di antichità
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 97 | Oggetti d’arte, da collezione o di antichità |
+
+## 21. Articoli e attrezzature per sport ricreativi, tra cui sci, golf, immersione e sport acquatici
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 4015 19 00 | Altri |
+| ex | 4015 90 00 | Altri |
+| ex | 6210 40 00 | Altri indumenti per uomo o ragazzo |
+| ex | 6210 50 | Altri indumenti, per donna o ragazza |
+| ex | 6211 11 | per uomo o ragazzo |
+| ex | 6211 12 | per donna o ragazza |
+| ex | 6211 20 | Tute e completi (insiemi) da sci |
+| ex | 6216 | Guanti, mezzoguanti e muffole |
+| ex | 6402 12 00 | Calzature da sci e calzature per il surf da neve |
+| ex | 6402 19 00 | Altre |
+| ex | 6403 12 00 | Calzature da sci e calzature per il surf da neve |
+| ex | 6403 19 00 | Altre |
+| ex | 6404 11 00 | Calzature per lo sport; calzature dette da tennis, da pallacanestro, da ginnastica, da allenamento e calzature simili |
+| ex | 6404 19 90 | Altre |
+| ex | 9004 90 00 | Altri |
+| ex | 9020 00 00 | Altri apparecchi respiratori e maschere antigas, escluse le maschere di protezione prive del meccanismo o dell’elemento filtrante amovibile |
+| ex | 9506 11 00 | Sci |
+| ex | 9506 12 00 | Attacchi per sci |
+| ex | 9506 19 00 | Altri |
+| ex | 9506 21 00 | Tavole a vela |
+| ex | 9506 29 00 | Altri |
+| ex | 9506 31 00 | Bastoni, completi |
+| ex | 9506 32 00 | Palle |
+| ex | 9506 39 00 | Altri |
+| ex | 9506 40 00 | Oggetti e attrezzi per il tennis da tavolo |
+| ex | 9506 51 00 | Racchette da tennis, anche senza corde |
+| ex | 9506 59 00 | Altre |
+| ex | 9506 61 00 | Palle da tennis |
+| ex | 9506 69 00 | Altri |
+| ex | 9506 70 | Pattini da ghiaccio e pattini a rotelle, comprese le calzature alle quali sono fissati dei pattini |
+| ex | 9506 91 00 | Oggetti e attrezzi per il culturismo, la ginnastica o l’atletica |
+| ex | 9506 99 00 | Altri |
+| ex | 9507 | Canne da pesca, ami e altri oggetti per la pesca con la lenza; reticelle a mano per qualsiasi uso; richiami (diversi da quelli delle voci 9208 o 9705) e oggetti simili per la caccia |
+
+## 22. Articoli e attrezzature per il biliardo, il bowling automatico, i giochi per casinò e i giochi azionati da monete o banconote
+
+|  | Voce di tariffa <br>doganale | Designazione |
+|---|---|---|
+| ex | 9504 20 00 | Bigliardi di qualsiasi genere e loro accessori |
+| ex | 9504 30 | Altri giuochi a monete, banconote, carte bancarie, gettoni o qualsiasi altro mezzo di pagamento, esclusi i giuochi di birilli automatici (bowling) |
+| ex | 9504 40 00 | Carte da giuoco |
+| ex | 9504 50 00 | Mensole e macchine a videogiuochi, diverse da quelle della voce 9504.30 |
+| ex | 9504 90 00 | Altri |
 
 [^1]: RS 101
 [^2]: RS 946.231
-[^3]: RS 514.54
-[^4]: RS 941.41
-[^5]: RS 946.202.1
-[^6]: RS 946.202.1
-[^7]: RS 946.202.1
-[^8]: RS 952.0
-[^9]: La correzzione del 18 mar. 2022 concerne soltanto il testo tedesco (RU 2022 183).
-[^10]: RS 952.0
-[^11]: La correzzione del 18 mar. 2022 concerne soltanto il testo tedesco (RU 2022 183).
-[^12]: Correzione del 18 mar. 2022 (RU 2022 183).
-[^13]: RS 142.204
-[^14]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^15]: RU 2014 877, 1003, 1213, 2479
-[^16]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^17]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^18]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^19]: L’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
-[^20]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^21]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^22]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^23]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^24]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
-[^25]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^3]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^4]: Introdotta dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^5]: Introdotta dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^6]: Introdotta dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^7]: In vigore fino al 30 giu. 2023 (RU 2022 198).
+[^8]: RS 514.54
+[^9]: RS 941.41
+[^10]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^11]: RS 946.202.1
+[^12]: RS 946.202.1
+[^13]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^14]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^15]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^16]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^17]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^18]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^19]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^20]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^21]: RS 946.202.1
+[^22]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^23]: RS 946.202.1
+[^24]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^25]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^26]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^27]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^28]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^29]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^30]: Abrogato dal n. I dell’O del 25 mar. 2022, con effetto dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^31]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^32]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^33]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^34]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^35]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^36]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^37]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^38]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^39]: RS 952.0
+[^40]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^41]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^42]: RS 952.0
+[^43]: La correzzione del 18 mar. 2022 concerne soltanto il testo tedesco (RU 2022 183).
+[^44]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^45]: Correzione del 18 mar. 2022 (RU 2022 183).
+[^46]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^47]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^48]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^49]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 15 apr. 2022 (RU 2022 198).
+[^50]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^51]: RS 142.204
+[^52]: RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^53]: RU 2014 877, 1003, 1213, 2479
+[^54]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^55]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^56]: Nuovo testo giusta il n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^57]: Pubblicazione mediante rimando ai sensi dell’art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^58]: [RU 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
+[^59]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^60]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^61]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^62]: Introdotto dal n. I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
+[^63]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^64]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^65]: L’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi > Sanzioni della Svizzera.
+[^66]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^67]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^68]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^69]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^70]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^71]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/ Embarghi.
+[^72]: L’allegato non è pubblicato né nella RU né nella RS. È possibile ordinarne il contenuto presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Politica esterna e cooperazione economica > Relazioni economiche > Controlli all’esportazione e sanzioni > Sanzioni/Embarghi.
