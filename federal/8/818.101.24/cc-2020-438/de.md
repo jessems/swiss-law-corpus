@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2022-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220321/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220321-de-xml-1.xml"
+version: "2022-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220325/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220325-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 21. März 2022)
+vom 19. Juni 2020 (Stand am 25. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -685,10 +685,11 @@ Anhang 4
 - 43. Impfstoff gegen bakterielle Pneumonie (Prevenar 13)
 - 44. Medizinalgase
 - 45. Casirivimab/Imdevimab
-- 46. Nirmatrelvir/Ritonavir
+- 46. Nirmatrelvir (PF-07321332)/Ritonavir
 - 47. Medizinischer Sauerstoff
 - 48. Infusionslösungen
 - 49. Sotrovimab
+- 50. Tixagevimab/Cilgavimab
 
 ## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^118]
 
@@ -727,7 +728,8 @@ Anhang 5
 
 # Liste der Wirkstoffe für die Behandlung von Covid-19
 
-- 1. Nirmatrelvir/Ritonavir
+- 1. Nirmatrelvir (PF-07321332)/Ritonavir
+- 2. Tixagevimab/Cilgavimab
 - [tab]
 
 Anhang 5a
