@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2022-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220321/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220321-en-xml-1.xml"
+version: "2022-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20220325/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20220325-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 21 March 2022)
+of 19 June 2020 (Status as of 25 March 2022)
 
 The Swiss Federal Council,
 
@@ -730,13 +730,15 @@ Annex 4
 
 - 45. Casirivimab/imdevimab
 
-46. Nirmatrelvir/Ritonavir
+46. Nirmatrelvir (PF-07321332)/Ritonavir
 
 47. Medical oxygen
 
 48. Infusion solutions
 
 49. Sotrovimab
+
+50. Tixagevimab/Cilgavimab
 
 ## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^118]
 
@@ -790,7 +792,8 @@ Annex 5
 
 # List of active substances for the treatment of COVID-19
 
-- [tab] 1. Nirmatrelvir/Ritonavir
+- 1. Nirmatrelvir PF-07321332)/Ritonavir
+- 2. Tixagevimab/Cilgavimab
 
 Annex 5a
 
