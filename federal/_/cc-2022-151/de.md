@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2022-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220318/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220318-de-xml-1.xml"
+version: "2022-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20220325/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20220325-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 18. März 2022)
+vom 4. März 2022 (Stand am 25. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -32,11 +32,11 @@ In dieser Verordnung bedeuten:
 - d. *Sperrung wirtschaftlicher Ressourcen:* Verhinderung der Verwendung wirtschaftlicher Ressourcen zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen;
 - e. *Kommunikationsgeräte des täglichen Gebrauchs:* Geräte, die von Privatpersonen genutzt werden, wie persönliche Rechner und Peripheriegeräte (einschliesslich Festplatten und Drucker), Mobiltelefone, Smart-TV-Geräte, Speichergeräte (einschliesslich USB-Laufwerke) sowie Verbrauchersoftware für alle diese Geräte;
 - f. *Partner:* Länder oder Organisationen, die Massnahmen anwenden, die den in dieser Verordnung festgelegten im Wesentlichen gleichwertig sind;
-- g.
-  *übertragbare Wertpapiere:* folgende Gattungen von Wertpapieren, die auf dem Kapitalmarkt gehandelt werden können, mit Ausnahme von Zahlungsinstrumenten:
-  - 1. Aktien und andere Wertpapiere, die Aktien oder Anteilen an Gesellschaften, Personengesellschaften oder anderen Rechtspersönlichkeiten gleichzustellen sind, sowie Aktienzertifikate,
-  - 2. Schuldverschreibungen oder andere verbriefte Schuldtitel, einschliesslich Aktienzertifikate für solche Wertpapiere,
-  - 3. alle sonstigen Wertpapiere, die zum Kauf oder Verkauf solcher übertragbarer Wertpapiere berechtigen oder zu einer Barzahlung führen, die anhand von übertragbaren Wertpapieren bestimmt wird;
+- g.[^3]
+  *Effekten:* folgende Gattungen von Wertpapieren, Wertrechten (insbesondere einfache Wertrechte und Registerwertrechte), Derivaten und Bucheffekten, die auf dem Kapitalmarkt gehandelt werden können, mit Ausnahme von Zahlungsinstrumenten:
+  - 1. Aktien und andere Wertpapiere, Wertrechte, Derivate und Bucheffekten, die Aktien oder Anteilen an Gesellschaften, Personengesellschaften oder anderen Rechtspersönlichkeiten gleichzustellen sind, sowie Aktienzertifikate,
+  - 2. Schuldverschreibungen oder andere verbriefte Schuldtitel, einschliesslich Aktienzertifikate, für solche Wertpapiere,
+- 3. sonstige Wertpapiere, Wertrechte, Derivate und Bucheffekten, die zum Kauf oder Verkauf solcher Effekten berechtigen oder zu einer Barzahlung führen, die anhand von Effekten bestimmt wird;
 - h. *Geldmarktinstrumente:* üblicherweise auf dem Geldmarkt gehandelte Gattungen von Instrumenten, wie Schatzanweisungen, Einlagenzertifikate und Commercial Papers, mit Ausnahme von Zahlungsinstrumenten;
 - i.
   *Wertpapierdienstleistungen:* folgende Dienstleistungen und Tätigkeiten:
@@ -48,24 +48,31 @@ In dieser Verordnung bedeuten:
   - 6. die Übernahme der Emission von Finanzinstrumenten oder die Platzierung von Finanzinstrumenten mit fester Übernahmeverpflichtung,
   - 7. die Platzierung von Finanzinstrumenten ohne feste Übernahmeverpflichtung,
   - 8. alle Dienstleistungen im Zusammenhang mit der Zulassung zum Handel auf einem geregelten Markt oder zum Handel in einem multilateralen Handelssystem;
-- j. *Handelsplatz:*Börsen, multilaterale Handelssysteme und organisierte Handelssysteme.
+- j. *Handelsplatz:*Börsen, multilaterale Handelssysteme und organisierte Handelssysteme;
+- k.[^4] *Rating:* ein Bonitätsurteil in Bezug auf ein Unternehmen, einen Schuldtitel oder eine finanzielle Verbindlichkeit, eine Schuldverschreibung, eine Vorzugsaktie oder ein anderes Finanzinstrument oder einen Emittenten derartiger Schuldtitel, finanzieller Verbindlichkeiten, Schuldverschreibungen, Vorzugsaktien oder anderer Finanzinstrumente, das anhand eines festgelegten und etablierten Einstufungsverfahrens für Ratingkategorien abgegeben wird;
+- l.[^5] *Ratingtätigkeiten:* die Analyse von Daten und Informationen und die Bewertung, Genehmigung, Abgabe und Überprüfung von Ratings;
+- m.[^6]
+  *Energiesektor:* ein Sektor, der die folgenden Tätigkeiten umfasst, mit Ausnahme ziviler Tätigkeiten im Nuklearbereich:
+  - 1. die Exploration, die Förderung, die Verteilung innerhalb der Russischen Föderation oder die Gewinnung von Rohöl, Erdgas oder festen fossilen Brennstoffen, die Raffination von Brennstoffen, die Verflüssigung von Erdgas oder die Rückvergasung,
+  - 2. die Herstellung oder die Verteilung innerhalb der Russischen Föderation von festen fossilen Brennstoffen, raffinierten Erdölerzeugnissen oder Gas, oder
+  - 3. den Bau von Anlagen oder die Installation von Ausrüstung für die Energie- und Stromerzeugung oder die Bereitstellung von Dienstleistungen, Ausrüstungen oder Technologien für Tätigkeiten im Zusammenhang damit.
 
 # 2. Abschnitt: Beschränkungen des Handels
 
-###### Art. 2 Feuerwaffen, Munition, Sprengmittel, pyrotechnische Gegenstände und Schiesspulver
+###### Art. 2[^7] Feuerwaffen, Munition, Sprengmittel, pyrotechnische Gegenstände und Schiesspulver
 
 <sup>1</sup>
 
 Die Einfuhr folgender Güter aus der Russischen Föderation und der Ukraine ist verboten:
 
-- a. Feuerwaffen nach Artikel 4 Absatz 1 Buchstabe a des Waffengesetzes vom 20. Juni 1997[^3], Bestandteile und Zubehör davon sowie Munition und Munitionsbestandteile;
-- b. Sprengmittel, pyrotechnische Gegenstände und Schiesspulver zu militärischen Zwecken nach den Artikeln 5–7*a* des Sprengstoffgesetzes vom 25. März 1977[^4].
+- a. Feuerwaffen nach Artikel 4 Absatz 1 Buchstabe a des Waffengesetzes vom 20. Juni 1997[^8], Bestandteile und Zubehör davon sowie Munition und Munitionsbestandteile;
+- b. Sprengmittel, pyrotechnische Gegenstände und Schiesspulver zu militärischen Zwecken nach den Artikeln 5–7*a* des Sprengstoffgesetzes vom 25. März 1977[^9].
 
 <sup>2</sup> Ausgenommen vom Verbot nach Absatz 1 Buchstabe a sind Jagd- und Sportwaffen nach Artikel 10 Absatz 1 Buchstaben a und b des Waffengesetzes, die als solche eindeutig erkennbar und in derselben Ausführung nicht auch Kampfwaffen sind.
 
-###### Art. 3 Besondere militärische Güter
+###### Art. 3[^10] Besondere militärische Güter
 
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von besonderen militärischen Gütern gemäss Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^5] (GKV) nach oder zur Verwendung in der Russischen Föderation oder der Ukraine sind verboten.
+<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von besonderen militärischen Gütern gemäss Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^11] (GKV) nach oder zur Verwendung in der Russischen Föderation oder der Ukraine sind verboten.
 
 <sup>2</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Beratung, sowie die Gewährung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, des Transports, der Bereitstellung, der Herstellung, der Wartung oder der Verwendung von besonderen militärischen Gütern gemäss Anhang 3 GKV nach oder zur Verwendung in der Russischen Föderation oder der Ukraine sind verboten.
 
@@ -73,19 +80,19 @@ Die Einfuhr folgender Güter aus der Russischen Föderation und der Ukraine ist 
 
 <sup>1</sup>
 
-Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern gemäss Anhang 2 GKV[^6]:
+Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern gemäss Anhang 2 GKV[^12]:
 
 - a. nach oder zur Verwendung in der Russischen Föderation sind verboten;
-- b. nach oder zur Verwendung in der Ukraine sind verboten, wenn die Güter ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.
+- b.[^13] nach oder zur Verwendung in der Ukraine sind verboten, wenn die Güter ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.
 
 <sup>2</sup>
 
 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Beratung, sowie die Gewährung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, des Transports, der Bereitstellung, der Herstellung, der Wartung oder der Verwendung von Gütern gemäss Anhang 2 GKV:
 
 - a. nach oder zur Verwendung in der Russischen Föderation sind verboten;
-- b. nach oder zur Verwendung in der Ukraine unterliegen einer Bewilligungspflicht.
+- b.[^14] nach oder zur Verwendung in der Ukraine unterliegen einer Bewilligungspflicht.
 
-<sup>3</sup> Das Staatssekretariat für Wirtschaft (SECO) verweigert Bewilligungen für Dienstleistungen nach Absatz 2 Buchstabe b, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.
+<sup>3</sup> Das Staatssekretariat für Wirtschaft (SECO) verweigert Bewilligungen für Dienstleistungen nach Absatz 2 Buchstabe b, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.[^15]
 
 ###### Art. 5 Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors
 
@@ -94,18 +101,18 @@ Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleist
 Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern nach Anhang 1:
 
 - a. nach der oder zur Verwendung in der Russischen Föderation sind verboten;
-- b. nach oder zur Verwendung in der Ukraine sind verboten, wenn die Güter ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.
+- b.[^16] nach oder zur Verwendung in der Ukraine unterliegen der Bewilligungspflicht.
 
 <sup>2</sup>
 
 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Beratung, sowie die Gewährung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, des Transports, der Bereitstellung, der Herstellung, der Wartung oder der Verwendung von Gütern nach Anhang 1:
 
 - a. nach oder zur Verwendung in der Russischen Föderation sind verboten;
-- b. nach oder zur Verwendung in der Ukraine unterliegen der Bewilligungspflicht.
+- b.[^17] nach oder zur Verwendung in der Ukraine unterliegen der Bewilligungspflicht.
 
-<sup>3</sup> Das SECO verweigert Bewilligungen für Dienstleistungen nach Absatz 2 Buchstabe b, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.
+<sup>3</sup> Das SECO verweigert Bewilligungen für Güter und Dienstleistungen nach den Absätzen 1 Buchstabe b und 2 Buchstabe b, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.[^18]
 
-###### Art. 6 Ausnahmen von den Artikeln 4 und 5
+###### Art. 6[^19] Ausnahmen von den Artikeln 4 und 5
 
 <sup>1</sup>
 
@@ -135,11 +142,18 @@ Das SECO kann Ausnahmen von den Verboten nach Artikel 4 Absätze 1 und 2 Buchsta
 - f. die Verwendung durch Organisationen, die sich im Eigentum oder unter der alleinigen oder gemeinsamen Kontrolle einer nach Schweizer Recht oder dem Recht eines Partners gegründeten oder eingetragenen juristischen Person, Organisation oder Einrichtung befinden; oder
 - g. diplomatische Vertretungen der Schweiz oder ihrer Partner.
 
-<sup>3</sup> Das SECO verweigert die Bewilligung von Ausnahmen nach Absatz 2, wenn Grund zur Annahme besteht, dass eine Tätigkeit zugunsten eines militärischen Endempfängers, einer militärischen Endverwendung oder für die Luft- oder Raumfahrtindustrie erfolgen soll.
+<sup>3</sup>
+
+Das SECO verweigert die Bewilligung von Ausnahmen nach Absatz 2, wenn Grund zur Annahme besteht, dass:
+
+- a. eine Tätigkeit zugunsten eines militärischen Endempfängers, einer militärischen Endverwendung oder für die Luft- oder Raumfahrtindustrie erfolgen soll; oder
+- b. eine Tätigkeit für den Energiesektor bestimmt ist, es sei denn, die Tätigkeit ist gemäss Artikel 11 Absätze 3–5 erlaubt.[^20]
+
+<sup>4</sup> Die Bewilligungspflicht für zivil und militärisch verwendbare Güter nach Artikel 3 GKV[^21] gilt auch bei Ausnahmen nach den Absätzen 1 und 2.[^22]
 
 ###### Art. 7 Bewilligungsverfahren
 
-Das Verfahren für Bewilligungen nach den Artikeln 4–6 richtet sich nach den Bestimmungen der GKV[^7], sofern nicht anders vorgesehen.
+Das Verfahren für Bewilligungen nach den Artikeln 4–6 richtet sich nach den Bestimmungen der GKV[^23], sofern nicht anders vorgesehen.
 
 ###### Art. 8 Sistierung und Widerruf von Bewilligungen
 
@@ -157,6 +171,28 @@ Bewilligungen nach den Artikeln 4–6 werden sistiert oder widerrufen, wenn sich
 
 <sup>5</sup> Die Bereitstellung von Finanzmitteln oder Finanzhilfen im Zusammenhang mit Gütern nach Absatz 1 für den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr dieser Güter oder für damit verbundene Dienstleistungen für Personen oder Organisationen in der Russischen Föderation oder zur Verwendung in der Russischen Föderation ist verboten.
 
+###### Art. 9a[^24] Güter und Technologien der Seeschifffahrt
+
+<sup>1</sup>
+
+Der Verkauf, die Bereitstellung, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern und Technologien für der Seeschifffahrt gemäss Anhang 16:
+
+- a. nach oder zur Verwendung in der Russischen Föderation oder auf einem Schiff unter der Flagge der Russischen Föderation sind verboten;
+- b.[^25] nach oder zur Verwendung in der Ukraine oder auf einem Schiff unter der Flagge der Ukraine unterliegen der Bewilligungspflicht.
+
+<sup>2</sup>
+
+Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Hilfe, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Gütern und Technologien nach Absatz 1 oder mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, dem Transport, der Bereitstellung, der Herstellung, der Wartung oder der Verwendung dieser Güter und Technologien:
+
+- a. nach oder zur Verwendung in der Russischen Föderation oder auf einem Schiff unter der Flagge der Russischen Föderation sind verboten;
+- b.[^26] nach oder zur Verwendung in der Ukraine oder auf einem Schiff unter der Flagge der Ukraine unterliegen der Bewilligungspflicht.
+
+<sup>3</sup> Die Verbote nach den Absätzen 1 Buchstabe a und 2 Buchstabe a und die Bewilligungspflichten nach den Absätzen 1 Buchstabe b und 2 Buchstabe b gelten nicht für den Verkauf, die Bereitstellung, die Lieferung, die Ausfuhr, den Transport und die Durchfuhr der Güter und Technologien nach Absatz 1 und die Bereitstellung von damit verbundener technischer Hilfe oder Finanzhilfe für nichtmilitärische Zwecke und für nichtmilitärische Endnutzer, wenn die Güter und Technologien für humanitäre Zwecke, gesundheitliche Notlagen, die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder auf die Umwelt haben wird, oder für die Bewältigung von Naturkatastrophen bestimmt sind.[^27]
+
+<sup>4</sup> Das SECO kann Ausnahmen vom Verbot nach Absatz 1 Buchstabe a und dem Verbot der Bereitstellung von damit verbundener technischer Hilfe und Finanzhilfe für nichtmilitärische Zwecke und für nichtmilitärische Endnutzer bewilligen, wenn die Güter und Technologien nach Absatz 1 oder die damit verbundene technische Hilfe oder Finanzhilfe für die maritime Sicherheit bestimmt sind.
+
+<sup>5</sup> Es verweigert Bewilligungen für Güter und Dienstleistungen nach den Absätzen 1 Buchstabe b und 2 Buchstabe b, wenn diese ganz oder teilweise für militärische Zwecke oder für militärische Endempfänger bestimmt sind.[^28]
+
 ###### Art. 10 Güter für die Ölraffination
 
 <sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 4, die zur Ölraffination verwendet werden, an Personen oder Organisationen in der Russischen Föderation oder zur Verwendung in der Russischen Föderation sind verboten.
@@ -167,24 +203,29 @@ Bewilligungen nach den Artikeln 4–6 werden sistiert oder widerrufen, wenn sich
 
 <sup>4</sup> In hinreichend begründeten dringenden Fällen kann der Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr von Gütern nach Anhang 4 ohne vorherige Bewilligung erfolgen, sofern der Ausführer das SECO innerhalb von fünf Arbeitstagen über den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr unterrichtet und die einschlägigen Gründe darlegt.
 
-###### Art. 11 Güter der Ölindustrie
+###### Art. 11[^29] Güter für den Energiesektor
 
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 5 an Personen oder Organisationen in der Russischen Föderation, einschliesslich ihrer ausschliesslichen Wirtschaftszone und ihres Festlandsockels, unterliegen der Bewilligungspflicht.
+<sup>1</sup> Der Verkauf, die Bereitstellung, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern für den Energiesektor nach Anhang 5 nach oder zur Verwendung in der Russischen Föderation, einschliesslich ihrer ausschliesslichen Wirtschaftszone und ihres Festlandsockels, ist verboten.
 
-<sup>2</sup> Das SECO verweigert nach Rücksprache mit den zuständigen Stellen des EDA die Bewilligung von Tätigkeiten nach Absatz 1, wenn Grund zur Annahme besteht, dass die Güter nach Anhang 5 für die Erdölexploration und -förderung unter Wasser in Tiefen von mehr als 150 Metern, in Offshore-Gebieten nördlich des Polarkreises oder im Rahmen von Ton- und Schieferölprojekten durch Hydrofracking in der Russischen Föderation bestimmt sind.
+<sup>2</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Hilfe, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Gütern nach Absatz 1 oder mit dem Verkauf, der Lieferung, der Ausfuhr, der Durchfuhr, der Bereitstellung, der Herstellung, der Wartung, dem Transport oder der Verwendung dieser Güter sind verboten.
 
-###### Art. 12 Dienstleistungen im Zusammenhang mit Explorations- und Förderprojekten
+<sup>3</sup>
 
-<sup>1</sup>
+Die Verbote nach den Absätzen 1 und 2 gelten nicht für den Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und den Transport von Gütern oder die Erbringung von technischer Hilfe oder die Gewährung von Finanzmitteln im Zusammenhang mit Gütern, die erforderlich sind für:
 
-Die Erbringung folgender Dienstleistungen in der Russischen Föderation, einschliesslich ihrer ausschliesslichen Wirtschaftszone und ihres Festlandsockels, ist verboten, wenn sie für die Erdölexploration und -förderung unter Wasser in Tiefen von mehr als 150 Metern, in Offshore-Gebieten nördlich des Polarkreises oder im Rahmen von Ton- und Schieferölprojekten durch Hydrofracking in der Russischen Föderation erbracht werden:
+- a. die Beförderung von fossilen Brennstoffen, insbesondere Kohle, Erdöl und Erdgas, aus oder durch die Russische Föderation in die Schweiz oder in den Europäischen Wirtschaftsraum (EWR); oder
+- b. die dringende Abwendung oder Eindämmung eines Ereignisses, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Mensch und Umwelt haben wird.
 
-- a. Bohrungen;
-- b. Bohrlochprüfungen;
-- c. Bohrlochmessungen und Komplettierungsdienste;
-- d. Lieferung spezialisierter schwimmender Plattformen.
+<sup>4</sup> Die Verbote nach Absatz 2 gelten nicht für Versicherungen und Rückversicherungen zugunsten eines nach Schweizer Recht oder dem Recht eines EWR-Mitgliedsstaates gegründeten oder eingetragenen Unternehmens in Bezug auf dessen Tätigkeiten ausserhalb des russischen Energiesektors.
 
-<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht, wenn die betreffenden Dienstleistungen zur dringenden Abwendung oder Eindämmung eines Ereignisses erforderlich sind, das voraussichtlich schwerwiegende und wesentliche Auswirkungen auf die Gesundheit und Sicherheit von Menschen oder die Umwelt haben wird. Der Dienstleister unterrichtet das SECO innerhalb von fünf Arbeitstagen über jegliche Tätigkeit nach diesem Absatz und legt die einschlägigen Gründe für die Erbringung der Dienstleistung dar.
+<sup>5</sup>
+
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und, wo Finanzdienstleistungen oder Energieversorgung betroffen sind, des Eidgenössischen Finanzdepartements (EFD) oder des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen, falls:
+
+- a. dies notwendig ist, um bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage die Energieversorgung der Schweiz oder eines EWR-Mitgliedsstaates sicherzustellen; oder
+- b. die Güter oder Dienstleistungen für die ausschliessliche Nutzung durch Organisationen bestimmt sind, die sich im Eigentum oder unter der vollständigen oder teilweisen Kontrolle einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedsstaates gegründeten oder eingetragenen Organisation befinden.
+
+###### Art. 12[^30]
 
 ###### Art. 13 Einfuhr von Gütern aus den bezeichneten Gebieten
 
@@ -204,6 +245,23 @@ Die Erbringung folgender Dienstleistungen in der Russischen Föderation, einschl
 
 <sup>5</sup> In hinreichend begründeten dringenden Fällen kann der Verkauf, die Lieferung, die Weitergabe oder die Ausfuhr ohne vorherige Genehmigung erfolgen, sofern der Ausführer das SECO innerhalb von fünf Arbeitstagen nach dem Verkauf, der Lieferung, der Weitergabe oder der Ausfuhr darüber unterrichtet und die einschlägigen Gründe für den Verkauf, die Lieferung, die Weitergabe oder die Ausfuhr ohne vorherige Genehmigung ausführlich darlegt.
 
+###### Art. 14a[^31] Eisen- und Stahlerzeugnisse
+
+<sup>1</sup> Die Einfuhr, der Transport und der Kauf von Eisen- und Stahlerzeugnissen gemäss Anhang 17 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation sind verboten.
+
+<sup>2</sup> Die direkte oder indirekte Bereitstellung von technischer Hilfe, Vermittlungsdiensten, Finanzmitteln oder finanzieller Unterstützung, einschliesslich Finanzderivaten, sowie Versicherungen und Rückversicherungen im Zusammenhang mit den Tätigkeiten nach Absatz 1 ist verboten.
+
+###### Art. 14b[^32] Luxusgüter
+
+<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, der Transport und die Durchfuhr von Luxusgütern gemäss Anhang 18 an Personen, Unternehmen oder Organisationen in der Russischen Föderation oder zur Verwendung in der Russischen Föderation sind verboten.
+
+<sup>2</sup>
+
+Das Verbot nach Absatz 1 gilt nicht für Güter, die:
+
+- a. für die amtliche Tätigkeit diplomatischer oder konsularischer Vertretungen der Schweiz oder ihrer Partner in der Russischen Föderation oder internationaler Organisationen, die nach dem Völkerrecht Immunität geniessen, erforderlich sind; oder
+- b. für den persönlichen Gebrauch durch Mitarbeitende der in Buchstabe a genannten Vertretungen und Organisationen bestimmt sind.
+
 # 3. Abschnitt: Finanzielle Beschränkungen
 
 ###### Art. 15 Sperrung von Geldern und wirtschaftlichen Ressourcen
@@ -214,17 +272,27 @@ Die Erbringung folgender Dienstleistungen in der Russischen Föderation, einschl
 
 <sup>3</sup>
 
-In Ausnahmefällen kann das SECO Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht, wenn die Überweisung von Geldern oder das Zurverfügungstellen von Geldern oder wirtschaftlichen Ressourcen erforderlich ist:
+
+- a. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine durch öffentliche Stellen oder Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten; oder
+- b. zur Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.[^33]
+
+<sup>4</sup> Das SECO kann ausnahmsweise Ausnahmen von den Verboten nach Absatz 2 bewilligen, um die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine zu ermöglichen.[^34]
+
+<sup>5</sup>
+
+Das SECO kann ausnahmsweise Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind;
-- d. Erfüllung amtlicher Zwecke von russischen diplomatischen oder konsularischen Vertretungen; oder
-- e. Wahrung schweizerischer Interessen.
+- d. Erfüllung amtlicher Tätigkeiten von russischen diplomatischen oder konsularischen Vertretungen;
+- e. Wahrung schweizerischer Interessen; oder
+- f. Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine.[^35]
 
-<sup>4</sup> Das SECO kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum der in Anhang 8 unter den SSID-Nummern 175-48057, 175-48067 und 175-48076 genannten Organisationen befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für diese Organisationen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder wirtschaftlichen Ressourcen erforderlich sind, um mit diesen Organisationen vor dem 23. Februar 2022 abgeschlossene Geschäfte, Verträge oder sonstige Vereinbarungen einschliesslich der entsprechenden Bankbeziehungen spätestens am 24. August 2022 zu beenden.
+<sup>6</sup> Das SECO kann die Freigabe bestimmter gesperrter Gelder oder wirtschaftlicher Ressourcen, die sich im Eigentum der in Anhang 8 unter den SSID-Nummern 175‑48057, 175‑48067 und 175‑48076 genannten Organisationen befinden, oder die Bereitstellung bestimmter Gelder oder wirtschaftlicher Ressourcen für diese Organisationen ausnahmsweise bewilligen, wenn es festgestellt hat, dass diese Gelder oder wirtschaftlichen Ressourcen erforderlich sind, um Geschäfte, Verträge oder sonstige Vereinbarungen, einschliesslich der entsprechenden Bankbeziehungen, spätestens am 24. August 2022 zu beenden, die mit diesen Organisationen vor dem 23. Februar 2022 abgeschlossen wurden.[^36]
 
-<sup>5</sup> Das SECO bewilligt Ausnahmen nach den Absätzen 3 und 4 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD.
+<sup>7</sup> Es bewilligt Ausnahmen nach den Absätzen 4‒6 nach Rücksprache mit den zuständigen Stellen des EDA und des EFD.[^37]
 
 ###### Art. 16 Meldepflichten betreffend die Sperrung von Geldern und wirtschaftlichen Ressourcen
 
@@ -241,7 +309,7 @@ In Ausnahmefällen kann das SECO Zahlungen aus gesperrten Konten, Übertragungen
 Das Verbot nach Absatz 1 gilt nicht für:
 
 - a. verbindliche Verpflichtungen betreffend die Bereitstellung von Finanzmitteln oder Finanzhilfen, die vor dem 5. März 2022 eingegangen wurden;
-- b. die Bereitstellung öffentlicher Finanzmittel oder Finanzhilfen bis zu einem Gesamtwert von 10 000 000 Franken pro Projekt für in der Schweiz niedergelassene kleine und mittlere Unternehmen;
+- b.[^38] die Bereitstellung öffentlicher Finanzmittel oder Finanzhilfen bis zu einem Gesamtwert von 10 000 000 Franken pro Projekt, das in der Schweiz niedergelassenen kleinen und mittleren Unternehmen zugutekommt;
 - c. die Bereitstellung öffentlicher Finanzmittel oder Finanzhilfen für den Handel mit Lebensmitteln sowie für landwirtschaftliche, medizinische oder humanitäre Zwecke.
 
 ###### Art. 18 Verbot der Begebung und des Handels von übertragbaren Wertpapieren und Geldmarktinstrumenten
@@ -324,14 +392,14 @@ Die Verbote nach den Absätzen 1 und 2 gelten nicht für Bezüge und Auszahlunge
 
 ###### Art. 20 Verbot der Entgegennahme von Einlagen
 
-<sup>1</sup> Es ist verboten, Einlagen von russischen Staatsangehörigen oder in der Russischen Föderation ansässigen natürlichen Personen oder von in der Russischen Föderation niedergelassenen Unternehmen oder Organisationen entgegenzunehmen, wenn der Gesamtwert der Einlagen der natürlichen oder juristischen Person, des Unternehmens oder der Organisation pro Bank oder nach Artikel 1*b* des Bankengesetzes vom 8. November 1934[^8] (BankG) bewilligte Person 100 000 Franken übersteigt.[^9]
+<sup>1</sup> Die Entgegennahme von Einlagen von russischen Staatsangehörigen oder in der Russischen Föderation ansässigen natürlichen Personen oder von in der Russischen Föderation niedergelassenen Banken, Unternehmen oder Organisationen ist verboten, wenn der Gesamtwert der Einlagen der natürlichen oder juristischen Person, des Unternehmens oder der Organisation pro Bank oder nach Artikel 1*b* des Bankengesetzes vom 8. November 1934[^39] (BankG) bewilligte Person 100 000 Franken übersteigt.[^40]
 
 <sup>2</sup>
 
 Das Verbot gilt nicht für:
 
-- a. Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaats der Europäischen Union und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines Mitgliedstaats der Europäischen Union verfügen;
-- b. Einlagen, die für den nicht verbotenen grenzüberschreitenden Handel mit Waren und Dienstleistungen zwischen der Schweiz und der Russischen Föderation, zwischen der Schweiz und der Europäischen Union sowie zwischen der Europäischen Union und der Russischen Föderation erforderlich sind.
+- a. Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines EWR-Mitgliedstaats verfügen;
+- b. Einlagen, die für den nicht verbotenen grenzüberschreitenden Handel mit Waren und Dienstleistungen zwischen der Schweiz und der Russischen Föderation, zwischen der Schweiz und dem EWR sowie zwischen dem EWR und der Russischen Föderation erforderlich sind.[^41]
 
 <sup>3</sup>
 
@@ -345,25 +413,53 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 ###### Art. 21 Meldepflicht für bestehende Einlagen
 
-Banken oder nach Artikel 1*b* BankG[^10] bewilligte Personen sind verpflichtet, dem SECO bis zum 3. Juni 2022 eine Liste der 100 000 Franken übersteigenden Einlagen von russischen Staatsangehörigen oder in der Russischen Föderation ansässigen natürlichen Personen oder von in der Russischen Föderation niedergelassenen Banken, Unternehmen oder Organisationen zu übermitteln. Sie legen alle zwölf Monate aktuelle Informationen über die Höhe dieser Einlagen vor.[^11]
+Banken oder nach Artikel 1*b* BankG[^42] bewilligte Personen sind verpflichtet, dem SECO bis zum 3. Juni 2022 eine Liste der 100 000 Franken übersteigenden Einlagen von russischen Staatsangehörigen oder in der Russischen Föderation ansässigen natürlichen Personen oder von in der Russischen Föderation niedergelassenen Banken, Unternehmen oder Organisationen zu übermitteln. Sie legen alle zwölf Monate aktuelle Informationen über die Höhe dieser Einlagen vor.[^43]
 
 ###### Art. 22 Verbot der Erbringung von gewissen Dienstleistungen für Zentralverwahrer
 
 <sup>1</sup> Zentralverwahrern der Schweiz ist es verboten, ihre Dienstleistungen für übertragbare Wertpapiere zu erbringen, die nach dem 12. April 2022 an russische Staatsangehörige oder in der Russischen Föderation ansässige natürliche Personen oder an in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen ausgegeben werden.
 
-<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaats der Europäischen Union und für natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines Mitgliedstaats der Europäischen Union verfügen.
+<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines EWR-Mitgliedstaats verfügen.[^44]
 
 ###### Art. 23 Verbot des Verkaufs von übertragbaren Wertpapieren
 
-<sup>1</sup> Es ist verboten, auf Schweizerfranken oder auf Euro lautende übertragbare Wertpapiere, die nach dem 12. April 2022 begeben werden, oder Anteile an Organismen für gemeinsame Anlagen, die in diesen Wertpapieren investiert sind, an russische Staatsangehörige oder in der Russischen Föderation ansässige natürliche Personen oder an in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen zu verkaufen.[^12]
+<sup>1</sup> Es ist verboten, auf Schweizerfranken oder auf Euro lautende übertragbare Wertpapiere, die nach dem 12. April 2022 begeben werden, oder Anteile an Organismen für gemeinsame Anlagen, die in diesen Wertpapieren investiert sind, an russische Staatsangehörige oder in der Russischen Föderation ansässige natürliche Personen oder an in der Russischen Föderation niedergelassene Banken, Unternehmen oder Organisationen zu verkaufen.[^45]
 
-<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines Mitgliedstaats der Europäischen Union und für natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines Mitgliedstaats der Europäischen Union verfügen.
+<sup>2</sup> Dieses Verbot gilt nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines EWR-Mitgliedstaats verfügen.[^46]
 
-###### Art. 24 Verbot von Transaktionen mit der Zentralbank der Russischen Föderation
+###### Art. 24[^47] Verbot von Transaktionen mit der Zentralbank der Russischen Föderation
 
-<sup>1</sup> Transaktionen im Zusammenhang mit der Verwaltung von Reserven sowie von Vermögenswerten der Zentralbank der Russischen Föderation einschliesslich Transaktionen mit Banken, Unternehmen oder Organisationen, die im Namen oder auf Anweisung der Zentralbank der Russischen Föderation handeln, sind verboten.
+<sup>1</sup> Transaktionen im Zusammenhang mit der Verwaltung von Reserven und Geldern der Zentralbank der Russischen Föderation sind verboten; dies schliesst Transaktionen mit Banken, Unternehmen und Organisationen ein, die im Namen oder auf Anweisung der Zentralbank der Russischen Föderation handeln, wie der russische *National Wealth Fund* (russischer Staatsfonds).
 
-<sup>2</sup> Das SECO kann nach Rücksprache mit dem EDA und dem EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen, soweit dies zur Gewährleistung der Finanzstabilität der Schweiz unbedingt erforderlich ist.
+<sup>2</sup>
+
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen, soweit:
+
+- a. die Transaktionen erforderlich sind, um Geschäfte, Verträge oder sonstige Vereinbarungen, einschliesslich der entsprechenden Bankbeziehungen, spätestens am 4. Mai 2022 zu beenden, die mit den entsprechenden Banken, Unternehmen oder Organisationen vor dem 4. März 2022 um 18.00 Uhr abgeschlossen wurden; oder
+- b. dies zur Gewährleistung der Finanzstabilität der Schweiz unbedingt erforderlich ist.
+
+###### Art. 24a[^48] Verbot von Transaktionen mit staatseigenen Unternehmen
+
+<sup>1</sup>
+
+Es ist verboten, unmittelbar oder mittelbar Geschäfte zu tätigen mit:
+
+- a. Banken, Unternehmen oder Organisationen mit Sitz in der Russischen Föderation gemäss Anhang 15;
+- b. Banken, Unternehmen oder Organisationen mit Sitz ausserhalb der Schweiz, die von Banken oder Unternehmen nach Buchstabe a zu über 50 Prozent beherrscht werden;
+- c. Unternehmen und Organisationen, die im Namen oder auf Anweisung von Banken, Unternehmen oder Organisationen nach Buchstabe a oder b handeln.
+
+<sup>2</sup>
+
+Das Verbot nach Absatz 1 gilt nicht für:
+
+- a. Transkationen, die unbedingt erforderlich sind für den Kauf, die Einfuhr oder den Transport von fossilen Brennstoffen, insbesondere Kohle, Erdöl und Erdgas, sowie von Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus der Russischen Föderation oder durch die Russische Föderation in die Schweiz oder in einen EWR-Mitgliedstaat;
+- b. Transaktionen im Zusammenhang mit Energieprojekten ausserhalb der Russischen Föderation, in denen Banken, Unternehmen oder Organisationen gemäss Anhang 15 Minderheitsgesellschafter sind;
+- c.
+  Transaktionen, die getätigt werden:
+  - 1. zur Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine durch öffentliche Stellen oder Unternehmen und Organisationen, die für die Durchführung humanitärer Aktivitäten oder zur Unterstützung der Zivilbevölkerung Beiträge des Bundes erhalten, oder
+  - 2. zur Erfüllung amtlicher Tätigkeiten diplomatischer oder konsularischer Vertretungen der Schweiz und zur Erfüllung offizieller Missionen des Bundes.
+
+<sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD ausnahmsweise Ausnahmen vom Verbot nach Absatz 1 bewilligen, um die Durchführung humanitärer Aktivitäten oder die Unterstützung der Zivilbevölkerung im Zusammenhang mit der Situation in der Ukraine zu ermöglichen.
 
 ###### Art. 25 Verbot von Finanzierungen, Beteiligungen und Dienstleistungen in den bezeichneten Gebieten
 
@@ -398,6 +494,30 @@ Das Verbot nach Absatz 1 gilt nicht für den Verkauf, die Lieferung, Verbringung
 - a. für die persönliche Verwendung durch in die Russische Föderation reisende natürliche Personen oder ihre mit ihnen reisenden nahen Verwandten; oder
 - b. zur Erfüllung amtlicher Zwecke von diplomatischen oder konsularischen Vertretungen oder einer internationalen Organisation in der Russischen Föderation.
 
+###### Art. 28a[^49] Verbote im Zusammenhang mit Ratingdiensten
+
+<sup>1</sup> Die Erbringung von Ratingdiensten und die Gewährung des Zugangs zu Abonnementsdiensten im Zusammenhang mit Ratingdiensten für russische Staatsangehörige oder in der Russischen Föderation ansässige natürliche Personen, Banken, Unternehmen oder Organisationen ist verboten.
+
+<sup>2</sup> Die Verbote nach Absatz 1 gelten nicht für Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats und natürliche Personen, die über einen befristeten oder unbefristeten Aufenthaltstitel der Schweiz oder eines EWR-Mitgliedstaats verfügen.
+
+###### Art. 28b[^50] Verbote im Zusammenhang mit Beteiligungen an Unternehmen im Energiesektor der Russischen Föderation
+
+<sup>1</sup>
+
+Die folgenden Tätigkeiten im Zusammenhang mit Beteiligungen an Unternehmen im Energiesektor der Russischen Föderation sind verboten:
+
+- a. der Erwerb neuer oder die Ausweitung bestehender Beteiligungen an juristischen Personen, Unternehmen oder Organisation, die nach dem Recht eines Staates ausserhalb der Schweiz oder des EWR gegründet oder eingetragen wurden und im Energiesektor in der Russischen Föderation tätig sind;
+- b. die Bereitstellung von oder die Beteiligung an Darlehen, Krediten oder sonstigen Finanzmitteln, einschliesslich Eigenkapital, für oder für die Finanzierung von juristischen Personen, Unternehmen oder Organisationen, die nach dem Recht eines Staates ausserhalb der Schweiz oder des EWR gegründet oder eingetragen wurden und im Energiesektor in Russland tätig sind;
+- c. die Gründung von Joint-Ventures mit juristischen Personen, Unternehmen oder Organisationen, die dem Recht eines Staates ausserhalb der Schweiz oder des EWR gegründet oder eingetragen wurden und im Energiesektor in der Russischen Föderation tätig sind;
+- d. die Erbringung von Wertpapierdienstleistungen, die unmittelbar oder mittelbar mit den in den Buchstaben a, b und c genannten Tätigkeiten in Zusammenhang stehen.
+
+<sup>2</sup>
+
+Das SECO kann, nach Rücksprache mit den zuständigen Stellen des EDA, des Bundesamtes für Energie und des EFD, Ausnahmen von den Verboten nach Absatz 1 bewilligen, falls die Tätigkeiten:
+
+- a. notwendig sind, um bei einer unmittelbar drohenden oder bereits bestehenden schweren Mangellage die Energieversorgung der Schweiz oder eines EWR-Mitgliedsstaates sicherzustellen oder fossile Brennstoffe, insbesondere Kohle, Erdöl und Erdgas, aus oder durch die Russische Föderation in die Schweiz oder in die EWR- Mitgliedsstaaten zu befördern; oder
+- b. ausschliesslich zugunsten einer juristischen Person, eines Unternehmens oder einer Organisation erfolgen, die im Energiesektor in der Russischen Föderation tätig ist und die sich im Eigentum einer nach Schweizer Recht oder dem Recht eines EWR-Mitgliedsstaates gegründeten oder eingetragenen Unternehmens oder Organisation befindet.
+
 # 4. Abschnitt: Weitere Beschränkungen
 
 ###### Art. 29 Ein- und Durchreiseverbot
@@ -406,7 +526,7 @@ Das Verbot nach Absatz 1 gilt nicht für den Verkauf, die Lieferung, Verbringung
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^13] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^51] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. für die Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend die Situation in der Ukraine; oder
@@ -414,9 +534,9 @@ Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zustä
 
 ###### Art. 30 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^14] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^15] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
+Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^52] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^53] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
 
-- a. natürlichen Personen, Unternehmen oder Organisationen nach den Anhängen 2 und 8‒14;
+- a.[^54] natürlichen Personen, Unternehmen oder Organisationen nach den Anhängen 2 und 8‒15;
 - b. allen anderen russischen natürlichen Personen, Unternehmen oder Organisationen;
 - c. natürlichen Personen, Unternehmen oder Organisationen, die im Namen <br> oder auf Anweisung von natürlichen Personen, Unternehmen oder Organisationen nach den Buchstaben a und b handeln.
 
@@ -424,7 +544,7 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 ###### Art. 31 Vollzug und Kontrolle
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2–6, 9–28 und 30.
+<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2–6, 9–28*b* und 30.[^55]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 29.
 
@@ -440,13 +560,13 @@ Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein G
 
 # 6. Abschnitt: Veröffentlichung und Schlussbestimmungen
 
-###### Art. 33 Veröffentlichung
+###### Art. 33[^56] Veröffentlichung
 
-Die Inhalte der Anhänge 1 und 2 sowie 8–14 werden weder in der Amtlichen Sammlung noch in der Systematischen Sammlung des Bundesrechts veröffentlicht.
+Die Inhalte der Anhänge 1, 2 und 8‒15 werden weder in der Amtlichen Sammlung noch in der Systematischen Sammlung des Bundesrechts veröffentlicht[^57]; sie können beim SECO bezogen werden.
 
 ###### Art. 34 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 27. August 2014[^16] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
+Die Verordnung vom 27. August 2014[^58] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
 
 ###### Art. 35 Übergangsbestimmungen
 
@@ -458,6 +578,14 @@ Die Verordnung vom 27. August 2014[^16] über Massnahmen im Zusammenhang mit der
 
 <sup>4</sup> Das SECO bewilligt in Abweichung von den Verboten nach den Artikeln 4 Absätze 1 und 2 sowie 5 Absätze 1 und 2 bis zum 8. Mai 2022 gestellte Gesuche für Tätigkeiten, die für zivile Zwecke und zivile Endempfänger bestimmt sind und auf Verträgen beruhen, die vor dem 5. März 2022 abgeschlossen wurden. Endempfänger nach Anhang 2 sind von dieser Bestimmung erfasst, sofern die beantragten Tätigkeiten ausschliesslich ziviler Natur sind.
 
+<sup>5</sup> Artikel 9 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 28. März 2022 erfüllt sind.[^59]
+
+<sup>6</sup> Artikel 24*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 15. Mai 2022 erfüllt sind.[^60]
+
+<sup>7</sup> Artikel 11 Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. September 2022 erfüllt sind.[^61]
+
+<sup>8</sup> Artikel 14*a*Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^62]
+
 ###### Art. 36 Inkrafttreten
 
 Diese Verordnung tritt am 4. März 2022 um 18.00 Uhr in Kraft.
@@ -466,13 +594,13 @@ Anhang 1
 
 (Art. 5 Abs. 1 und 2)
 
-# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^17]
+# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^63]
 
 Anhang 2
 
 (Art. 35 Abs. 4)
 
-# Endempfänger nach Art. 35 Abs. 4[^18]
+# Endempfänger nach Art. 35 Abs. 4[^64]
 
 Anhang 3
 
@@ -537,7 +665,7 @@ Anhang 5
 
 (Art. 11 Abs. 1)
 
-# Güter der Ölindustrie
+# Güter für den Energiesektor
 
 | **KN-Code** | **Warenbezeichnung** |
 |---|---|
@@ -762,66 +890,609 @@ Anhang 8
 
 (Art. 15 Abs. 1 und 4 sowie 29 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^19]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^65]
 
 Anhang 9
 
 (Art. 18 Abs. 1 Bst. a und b sowie 19 Abs. 3 Bst. c)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^20]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^66]
 
 Anhang 10
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^21]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^67]
 
 Anhang 11
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^22]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^68]
 
 Anhang 12
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen<br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^23]
+# Banken und andere Unternehmen<br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^69]
 
 Anhang 13
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^24]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^70]
 
 Anhang 14
 
 (Art. 27)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^25]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^71]
+
+Anhang 15
+
+(Art. 24*a* Abs. 1 Bst. a)
+
+# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^72]
+
+Anhang 16
+
+(Art. 9*a* Abs. 1)
+
+# Güter und Technologien der Seeschifffahrt
+
+Kategorie VI – Meeres- und Schiffstechnik
+
+- X.A.VI.01 Schiffe, Systeme oder Ausrüstung der Meeres- und Schiffstechnik und besonders konstruierte Bestandteile hierfür, sowie Bestandteile und Zubehör:
+- a) Navigationsausrüstung:
+
+| Zolltarifnummer | Bezeichnung |
+|---|---|
+| ex 8526 | Geräte für Funkmessung und -ortung (Radar), Geräte für Funknavigation und Geräte für Funkfernsteuerung: |
+| ex 8529 | Teile, als ausschliesslich oder hauptsächlich für Geräte der Nrn. 8524 bis 8528 bestimmt erkennbar |
+| ex 9014 | Kompasse, einschliesslich Navigationskompasse; andere Navigationsinstrumente, ‑apparate und ‑geräte: (einschliesslich Teile und Zubehör) |
+
+- b) Funkausrüstung:
+
+| Zolltarifnummer | Bezeichnung |
+|---|---|
+| ex 8517 | Telefonapparate, einschliesslich Smartphones und andere Telefone für zellulare Netze und für andere drahtlose Netze; andere Sende-, Übermittlungs- oder Empfangsgeräte für Sprache, Bilder oder andere Daten, einschliesslich Apparate für den Informationsaustausch in einem drahtgebundenen oder drahtlosen Netz (wie ein lokales Netz (LAN) oder ein Weitverkehrsnetz (WAN)), andere als solche der Nrn. 8443, 8525, 8527 oder 8528 (einschliesslich Teile) |
+
+Anhang 17
+
+(Art. 14*a*Abs. 1)
+
+# Eisen- und Stahlerzeugnisse
+
+| Zolltarifnummer | Bezeichnung |
+|---|---|
+| 7208 | Flachgewallte Erzeugnisse aus Eisen oder nicht legiertem Stahl, mit einer Breite von 600 mm oder mehr, warm gewalzt, weder plattiert noch überzogen. |
+| 7209 | Flachgewalzte Erzeugnisse aus Eisen oder nicht legiertem Stahl, mit einer Breite von 600 mm oder mehr, kalt gewalzt, weder plattiert noch überzogen |
+| 7210 | Flachgewalzte Erzeugnisse aus Eisen oder nicht legiertem Stahl, mit einer Breite von 600 mm oder mehr, plattiert oder überzogen Bleche mit metallischem Überzug |
+| 7211 | Flachgewalzte Erzeugnisse aus Eisen oder nicht legiertem Stahl, mit einer Breite von weniger als 600 mm, weder plattiert noch überzogen |
+| 7212 | Flachgewalzte Erzeugnisse aus Eisen oder nicht legiertem Stahl, mit einer Breite von weniger als 600 mm, plattiert oder überzogen |
+| 7213 | Walzdraht aus Eisen oder nicht legiertem Stahl |
+| 7214 | Stabeisen und Stabstahl, nicht legiert, nur geschmiedet, warm gewalzt, warm stranggepresst oder warm gezogen, auch nach dem Walzen verwunden |
+| 7215 | Anderes Stabeisen und anderer Stabstahl, nicht legiert |
+| 7216 10 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 21 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 22 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 31 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 32 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 33 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 40 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 50 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7216 99 | Profile aus Eisen oder nicht legiertem Stahl |
+| 7217 | Draht aus Eisen oder nicht legiertem Stahl |
+| 7219 | Flachgewalzte Erzeugnisse aus rostfreiem Stahl, mit einer Breite von 600 mm oder mehr |
+| 7220 | Flachgewalzte Erzeugnisse aus rostfreiem Stahl, mit einer Breite von weniger als 600 mm |
+| 7221<br>7222 | Walzdraht aus rostfreiem Stahl<br>Stäbe, Stangen und Profile, aus rostfreiem Stahl |
+| 7225 19 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7225 30 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7225 40 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7225 50 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7225 91 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7225 92 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7225 99 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von 600 mm oder mehr |
+| 7226 19 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von weniger als 600 mm |
+| 7226 20 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von weniger als 600 mm |
+| 7226 92 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von weniger als 600 mm |
+| 7226 99 | Flachgewalzte Erzeugnisse aus anderem legierten Stahl, mit einer Breite von weniger als 600 mm |
+| 7227 | Walzdraht aus anderem legierten Stahl |
+| 7228 10 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7228 20 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7228 30 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7228 50 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7228 60 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7228 70 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7228 80 | Stäbe, Stangen und Profile, aus anderem legierten Stahl; Hohlbohrerstäbe aus legiertem oder nicht legiertem Stahl |
+| 7301 10 | Spundwandeisen |
+| 7302 10 | Schienen |
+| 7302 40 | Laschen und Unterlagsplatten |
+| 7304 | Rohre und Hohlprofile, nahtlos, aus Eisen oder Stahl |
+| 7305 | Andere Rohre (z. B. geschweisst oder genietet), mit kreisförmigem Querschnitt, mit einem äusseren Durchmesser von mehr als 406,4 mm, aus Eisen oder Stahl |
+| 7306 | Andere Rohre und Hohlprofile (z. B. geschweisst, genietet, gefalzt oder mit einfach aneinandergefügten Rändern), aus Eisen oder Stahl |
+
+Anhang 18
+
+(Art. 14*b*Abs. 1)
+
+# Luxusgüter
+
+Sofern in diesem Anhang nichts andres angegeben ist, gilt das Verbot nach Artikel 14*b*für Luxusgüter mit einem Stückpreis von über 300 Franken.
+
+## 1. Pferde
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 0101 21 | reinrassige Zuchttiere |
+|  | 0101 29 | andere |
+
+## 2. Kaviar und Kaviarersatz
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 1604 31 | Kaviar |
+|  | 1604 32 | Kaviarersatz |
+
+## 3. Trüffel und Zubereitungen daraus
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 0709 56 00 | Trüffel |
+| ex | 0710 80 90 | andere |
+| ex | 0711 59 00 | andere |
+| ex | 0712 39 00 | andere |
+| ex | 2001 90 98 | andere |
+|  | 2003 90 10 | Trüffel |
+| ex | 2103 90 90 | andere |
+| ex | 2104 10 00 | Zubereitungen zum Herstellen von Suppen oder Brühen; Suppen und Brühen, zubereitet |
+| ex | 2106 90 | Lebensmittelzubereitungen, anderweit weder genannt noch inbegriffen |
+
+## 4. Weine (einschliesslich Schaumweine), Biere, Branntweine und andere alkoholhaltige Getränke
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 2203 00 | Bier aus Malz |
+|  | 2204 10 | Schaumwein |
+|  | 2204 21 | anderer Wein, in Behältnissen mit einem Fassungsvermögen von nicht mehr als 2 l |
+|  | 2204 29 | Anderer Wein |
+|  | 2205 | Wermutwein und andere Weine aus frischen Weintrauben, mit Pflanzen oder anderen Stoffen aromatisiert |
+|  | 2206 00 | Andere gegorene Getränke (z. B. Apfelwein, Birnenwein, Met, Sake); Mischungen von gegorenen Getränken sowie Mischungen von gegorenen Getränken und nichtalkoholischen Getränken, anderweit weder genannt noch inbegriffen |
+|  | 2207 10 | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von 80 % Vol. oder mehr |
+| ex | 2208 | Ethylalkohol, nicht denaturiert, mit einem Alkoholgehalt von weniger als 80 % Vol.; Branntwein, Likör und andere Spirituosen |
+
+## 5. Zigarren und Zigarillos
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 2402 10 | Zigarren (einschliesslich Stumpen) und Zigarillos, Tabak enthaltend |
+| ex | 2402 90 | andere |
+
+## 6. Parfüms, Toilettenwasser und Kosmetikartikel, einschliesslich Schönheits- und Schminkprodukten
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 3303 | Parfüm und Toilettenwasser |
+|  | 3304 | Schönheitsmittel Schminken und Hautpflegemittel, zubereitet ausgenommen Arzneiwaren, einschliesslich Sonnenschutz- oder Bräunungsmittel; Zubereitungen für die Hand- oder Fusspflege |
+|  | 3305 | Zubereitungen für die Haarpflege |
+|  | 3307 | Zubereitungen zur Verwendung vor, beim oder nach dem Rasieren, Körperdesodorierungsmittel, zubereitete Badezusätze, Enthaarungsmittel, andere zubereitete Riechstoffe oder Körperpflegemittel und andere kosmetische Zubereitungen, anderweit weder genannt noch inbegriffen; zubereitete Raumdesodorierungsmittel, auch nicht parfümiert, auch mit desinfizierenden Eigenschaften |
+|  | 6704 | Perücken, Bärte, Augenbrauen, Augenwimpern, Locken und ähnliche Waren, aus Menschenhaaren, Tierhaaren oder Spinnstoffen; Waren aus Menschenhaaren, anderweit weder genannt noch inbegriffen |
+
+## 7. Leder-, Sattler- und Reiseartikel, Handtaschen und ähnliche Artikel
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 4201 | Sattlerwaren für alle Tiere (einschliesslich Zugtaue, Leinen, Kniekappen, Maulkörbe, Satteldecken, Satteltaschen, Hundedecken und ähnliche Waren), aus Stoffen aller Art |
+|  | 4202 | Reisekoffer, Handkoffer aller Art, einschliesslich Toiletten- und Dokumentenkoffer, Aktenmappen, Schulsäcke, Brillenetuis, Etuis für Ferngläser, Fotoapparate, Filmkameras, Musikinstrumente oder Waffen und ähnliche Behältnisse; Reisetaschen, Isoliertaschen für Lebensmittel und Getränke, Toilette-Necessaires, Rucksäcke, Handtaschen, Einkaufstaschen, Brieftaschen, Geldbeutel, Kartentaschen, Zigarettenetuis, Tabakbeutel, Werkzeugtaschen, Taschen für Sportgeräte, Schachteln für Flakons oder Schmuck, Puderdosen, Etuis für Gold- und Silberschmiedewaren und ähnliche Behältnisse aus Leder, rekonstituiertem Leder, Kunststofffolien, Spinnstoffen, Vulkanfiber oder Pappe, oder ganz oder vorwiegend mit diesen Stoffen oder Papier überzogen |
+|  | 4205 00 | andere Waren aus Leder oder rekonstituiertem Leder |
+|  | 9605 | Reisezusammenstellungen (Necessaires) von Waren zur Körperpflege, zum Nähen oder zum Reinigen von Schuhen oder Bekleidungen |
+
+## 8. Mäntel oder andere Kleidung, Bekleidungszubehör und Schuhe (unabhängig von dem verwendeten Material)
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 4203 | Bekleidung und Bekleidungszubehör, aus Leder oder rekonstituiertem Leder |
+|  | 4303 | Bekleidung, Bekleidungszubehör und andere Waren aus Pelzfellen |
+|  | 6101 | Mäntel, Cabans, ärmellose Umhänge (Capes), Anoraks, Blousons (Windjacken) und ähnliche Waren, gewirkt oder gestrickt, für Männer oder Knaben, ausgenommen Waren der Nr. 6103 |
+|  | 6102 | Mäntel, Cabans, ärmellose Umhänge (Capes), Anoraks, Blousons (Windjacken) und ähnliche Waren, gewirkt oder gestrickt, für Frauen oder Mädchen, ausgenommen Waren der Nr. 6104 |
+|  | 6103 | Anzüge, Ensembles, Vestons (Jacken, Kittel), lange Hosen, Latzhosen, Kniebundhosen und kurze Hosen (andere als Badehosen), gewirkt oder gestrickt, für Männer oder Knaben |
+|  | 6104 | Kostüme (Tailleurs), Ensembles, Jacken, Kleider (Röcke), Jupes, Hosenjupes, lange Hosen, Latzhosen, Kniebundhosen und kurze Hosen (andere als Badehosen), gewirkt oder gestrickt, für Frauen oder Mädchen |
+|  | 6105 | Hemden, gewirkt oder gestrickt, für Männer oder Knaben |
+|  | 6106 | Blusen und Hemdblusen, gewirkt oder gestrickt, für Frauen oder Mädchen |
+|  | 6107 | Slips und andere Unterhosen, Nachthemden, Schlafanzüge (Pyjamas), Bademäntel, Hauskleider und ähnliche Waren, gewirkt oder gestrickt, für Männer oder Knaben |
+|  | 6108 | Unterröcke, Halbunterröcke, Slips und andere Unterhosen, Nachthemden, Schlafanzüge (Pyjamas), Negligés, Bademäntel, Hauskleider und ähnliche Waren, gewirkt oder gestrickt, für Frauen oder Mädchen |
+|  | 6109 | T-Shirts und Unterleibchen (Unterhemden), gewirkt oder gestrickt |
+|  | 6110 | Pullover, Westen (Cardigans), Gilets und ähnliche Waren, einschliesslich Unterziehpullis, gewirkt oder gestrickt |
+|  | 6111 | Bekleidung und Bekleidungszubehör, gewirkt oder gestrickt, für Kleinkinder |
+|  | 6112 | Trainingsanzüge, Skianzüge und Skiensembles, Badeanzüge und -hosen, gewirkt oder gestrickt |
+|  | 6113 | Bekleidung aus gewirkten oder gestrickten Stoffen der Nrn. 5903, 5906 oder 5907 |
+|  | 6114 | Andere Bekleidung, gewirkt oder gestrickt |
+|  | 6115 | Strumpfhosen, Strümpfe, Kniestrümpfe, Socken und andere Strumpfwaren, einschliesslich Strumpfhosen, Strümpfe und Kniestrümpfe mit degressiver Kompression (z.B. Krampfadernstrümpfe), gewirkt oder gestrickt |
+|  | 6116 | Handschuhe, Halbhandschuhe (Handschuhe ohne Fingerspitzen) und Fausthandschuhe, gewirkt oder gestrickt |
+|  | 6117 | Anderes konfektioniertes Bekleidungszubehör, gewirkt oder gestrickt; Teile von Bekleidung oder von Bekleidungszubehör, gewirkt oder gestrickt |
+|  | 6201 | Mäntel, Cabans, ärmellose Umhänge (Capes), Anoraks, Blousons (Windjacken) und ähnliche Waren, für Männer oder Knaben, ausgenommen Waren der Nr. 6203 |
+|  | 6202 | Mäntel, Cabans, ärmellose Umhänge (Capes), Anoraks, Blousons (Windjacken) und ähnliche Waren, für Frauen oder Mädchen, ausgenommen Waren der Nr. 6204 |
+|  | 6203 | Anzüge, Ensembles, Vestons (Jacken, Kittel), lange Hosen, Latzhosen, Kniebundhosen und kurze Hosen (andere als Badehosen), für Männer oder Knaben |
+|  | 6204 | Kostüme (Tailleurs), Ensembles, Jacken, Kleider (Röcke), Jupes, Hosenjupes, lange Hosen, Latzhosen, Kniebundhosen und kurze Hosen (andere als Badehosen), für Frauen oder |
+|  | 6205 | Hemden für Männer oder Knaben |
+|  | 6206 | Blusen und Hemdblusen, für Frauen oder Mädchen |
+|  | 6207 | Unterleibchen, Slips und andere Unterhosen, Nachthemden, Schlafanzüge (Pyjamas), Bademäntel, Hauskleider und ähnliche Waren, für Männer oder Knaben |
+|  | 6208 | Unterleibchen und Unterhemden, Unterröcke, Halbunterröcke, Slips und andere Unterhosen, Nachthemden, Schlafanzüge (Pyjamas), Negligés, Bademäntel, Hauskleider und ähnliche Waren, für Frauen oder Mädchen |
+|  | 6209 | Bekleidung und Bekleidungszubehör, für Kleinkinder |
+|  | 6210 | Bekleidung aus Erzeugnissen der Nrn. 5602, 5603, 5903, 5906 oder 5907 |
+|  | 6211 | Trainingsanzüge, Skianzüge und Skiensembles, Badeanzüge und -hosen; andere Bekleidung |
+|  | 6212 | Büstenhalter, Hüftgürtel, Korsette, Hosenträger, Strumpfhalter, Strumpfbänder und ähnliche Waren, und Teile davon, auch gewirkt oder gestrickt |
+|  | 6213 | Taschentücher und Ziertaschentücher |
+|  | 6214 | Schals, Umschlagtücher, Halstücher, Kragenschoner, Kopftücher, Schleier und ähnliche Waren |
+|  | 6215 | Krawatten, Papillons (Fliegen) und Halstuchkrawatten |
+|  | 6216 | Handschuhe, Halbhandschuhe (Handschuhe ohne Fingerspitzen) und Fausthandschuhe |
+|  | 6217 | Anderes konfektioniertes Bekleidungszubehör; Teile von Bekleidung oder von Bekleidungszubehör, andere als solche der Nr. 6212 |
+|  | 6401 | Wasserdichte Schuhe mit Laufsohlen und Oberteil aus Kautschuk oder Kunststoff, bei denen der Oberteil weder mit der Laufsohle durch Nähen, Nieten, Nageln, Schrauben, Stecken oder ähnliche Verfahren zusammengefügt ist noch aus verschiedenen, durch die gleichen Verfahren zusammengesetzten Teilen besteht |
+|  | 6402 20 | Schuhe mit Oberteil aus Riemen oder Bändern, die mit Zapfen an der Sohle befestigt sind |
+|  | 6402 91 | den Knöchel bedeckend |
+|  | 6402 99 | andere |
+|  | 6403 19 | andere |
+|  | 6403 20 | Schuhe mit Laufsohlen aus Leder und Oberteil aus Lederriemen, die über den Spann und um die große Zehe führen |
+|  | 6403 40 | Andere Schuhe, mit einem Metallschutz in der Vorderkappe |
+|  | 6403 51 | den Knöchel bedeckend |
+|  | 6403 59 | andere |
+|  | 6403 91 | den Knöchel bedeckend |
+|  | 6403 99 | andere |
+| ex | 6404 19 | Pantoffeln und andere Hausschuhe |
+|  | 6404 20 | Schuhe mit Laufsohlen aus Leder oder rekonstituiertem Leder |
+|  | 6405 | Andere Schuhe |
+|  | 6504 | Hüte und andere Kopfbedeckungen, geflochten oder durch Verbindung von Streifen hergestellt, aus Stoffen aller Art, auch ausgestattet |
+|  | 6505 | Hüte und andere Kopfbedeckungen, gewirkt oder gestrickt oder aus Stücken (ausgenommen Streifen) von Spitzen, Filz oder anderen Spinnstofferzeugnissen hergestellt, auch ausgestattet; Haarnetze aus Stoffen aller Art, auch ausgestattet |
+|  | 6506 99 | Andere Hüte und Kopfbedeckungen, auch ausgestattet, aus anderen Stoffen |
+|  | 6601 91 | Schirme mit teleskopischem Unter- oder Griffstock |
+|  | 6601 99 | andere |
+|  | 6602 | Spazierstöcke, Sitzstöcke, Peitschen, Reitpeitschen und ähnliche Waren |
+| ex | 9619 | Windeln und Windeleinlagen für Säuglinge und Kleinkinder |
+
+## 9. Teppiche, Läufer und Tapisserien, handgefertigt oder nicht
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 5701 | Teppiche aus Spinnstoffen, geknüpft, auch konfektioniert |
+|  | 5702 10 | Kelim, Sumak, Karamanie und ähnliche handgewebte Teppiche |
+|  | 5702 20 | Bodenbeläge aus Kokos |
+|  | 5702 31 | andere, mit Flor, nicht konfektioniert, aus Wolle oder feinen Tierhaaren |
+|  | 5702 32 | andere, mit Flor, nicht konfektioniert, aus synthetischen oder künstlichen Spinnstoffen |
+|  | 5702 39 | andere, aus anderen Spinnstoffen |
+|  | 5702 41 | andere, mit Flor, konfektioniert, aus Wolle oder feinen Tierhaaren |
+|  | 5702 42 | andere, mit Flor, konfektioniert, aus synthetischen oder künstlichen Spinnstoffen |
+|  | 5702 50 | andere, ohne Flor, nicht konfektioniert |
+|  | 5702 91 | andere, ohne Flor, konfektioniert, aus Wolle oder feinen Tierhaaren |
+|  | 5702 92 | andere, ohne Flor, konfektioniert, aus synthetischen oder künstlichen Spinnstoffen |
+|  | 5702 99 | andere, ohne Flor, konfektioniert, aus anderen Spinnstoffen |
+|  | 5703 00 00 | Teppiche und andere Bodenbeläge aus Spinnstoffen (einschliesslich Rasen), getuftet, auch konfektioniert |
+|  | 5704 | Teppiche und andere Bodenbeläge, aus Filz, weder getuftet noch beflockt, auch konfektioniert |
+|  | 5705 | Andere Teppiche und Bodenbeläge aus Spinnstoffen, auch konfektioniert |
+|  | 5805 | Tapisserien, handgewebt (Gobelins, Flandres, Aubusson, Beauvais und ähnliche) und Tapisserien als Nadelarbeit (z. B. Petit-Point, Kreuzstich), auch konfektioniert |
+
+## 10. Perlen, Edelsteine und Schmucksteine, Artikel aus Perlen, Schmuck, Gold- und Silberschmiedewaren
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 7101 | Echte Perlen oder Zuchtperlen, auch bearbeitet oder assortiert, jedoch weder aufgereiht noch montiert oder gefasst; echte Perlen oder Zuchtperlen, zur Erleichterung des Transportes vorübergehend aufgereiht |
+| ex | 7102 | Diamanten, auch bearbeitet, jedoch weder montiert noch gefasst, ausgenommen für industrielle Zwecke |
+|  | 7103 | Edelsteine und Schmucksteine, andere als Diamante, auch bearbeitet oder assortiert, jedoch weder aufgereiht noch montiert oder gefasst; Edelsteine und Schmucksteine, andere als Diamante, nicht assortiert, zur Erleichterung des Transportes vorübergehend aufgereiht |
+| ex | 7104 91 00 | Diamanten, ausgenommen zu industriellen Zwecken |
+|  | 7105 | Staub und Pulver von Edelsteinen, Schmucksteinen oder synthetischen Steinen |
+|  | 7106 | Silber (einschließlich vergoldetes oder platiniertes Silber), in Rohform oder in Form von Halbzeug oder Pulver |
+|  | 7107 | Silberplattierungen auf unedlen Metallen, in Rohform oder in Form von Halbzeug |
+|  | 7108 | Gold (einschließlich platiniertes Gold), in Rohform oder in Form von Halbzeug oder Pulver |
+|  | 7109 | Goldplattierungen auf unedlen Metallen oder auf Silber, in Rohform oder in Form von Halbzeug |
+|  | 7110 | Platin (inkl. Iridium, Osmium, Palladium, Rhodium und Ruthenium), in Rohform oder in Form von Halbzeug oder Pulver |
+|  | 7111 | Platinplattierungen auf unedlen Metallen, auf Silber oder auf Gold, in Rohform oder in Form von Halbzeug |
+|  | 7113 | Bijouterie und Juwelierwaren und Teile davon, aus Edelmetallen oder Edelmetallplattierungen |
+|  | 7114 | Gold- und Silberschmiedewaren und Teile davon, aus Edelmetallen oder Edelmetallplattierungen |
+|  | 7115 | Andere Waren aus Edelmetallen oder Edelmetallplattierungen |
+|  | 7116 | Waren aus echten Perlen oder Zuchtperlen, aus Edelsteinen, Schmucksteinen, synthetischen oder rekonstituierten Steinen |
+
+## 11. Münzen und Banknoten, ausgenommen gesetzliche Zahlungsmittel
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 4907 | Banknoten |
+|  | 7118 10 | Münzen (ausgenommen Goldmünzen), andere als gesetzliche Zahlungsmittel |
+|  | 7118 90 | andere |
+
+## 12. Bestecke aus Edelmetallen und mit Edelmetallen überzogene oder plattierte Bestecke
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 8214 | Andere Messerschmiedewaren (z. B. Haarschneide- und Schermaschinen, Spaltmesser, Hackmesser und Wiegemesser für Metzger und zum Küchengebrauch und Papiermesser); Messerschmiedewaren und Zusammenstellungen, zur Hand- oder Fusspflege (einschliesslich Nagelfeilen) |
+| ex | 8215 | Löffel, Gabeln, Schöpfkellen, Schaumlöffel, Tortenschaufeln, Fischmesser, Buttermesser, Zuckerzangen und ähnliche Waren |
+| ex | 9307 | Säbel, Degen, Bajonette, Lanzen und andere blanke Waffen, Teile davon sowie Scheiden |
+
+## 13. Geschirr aus Porzellan, Steingut oder feinen Erden
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+|  | 6911 | Geschirr, andere Haushalts- oder Hauswirtschaftsartikel und Hygiene- oder Toilettenartikel, aus Porzellan |
+|  | 6912 | Geschirr, andere Haushalt- oder Hauswirtschaftsartikel und Hygiene- oder Toilettenartikel, aus anderem Keramik als Porzellan |
+|  | 6914 | Andere Waren aus Keramik |
+
+## 14. Artikel aus Bleikristall
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 7009 91 | Spiegel aus Glas, nicht gerahmt |
+| ex | 7009 92 | Spiegel aus Glas, gerahmt |
+| ex | 7010 | Ballons, Korbflaschen, Flaschen, Flakons, Einmachgläser, Töpfe, Verpackungsröhrchen, Ampullen und andere Behältnisse zu Transport- oder Verpackungszwecken, aus Glas; Konservengläser; Stöpsel, Deckel und andere Verschlüsse, aus Glas |
+|  | 7013 22 | aus Bleikristallglas |
+|  | 7013 33 | aus Bleikristallglas |
+|  | 7013 41 | aus Bleikristallglas |
+|  | 7013 91 | aus Bleikristallglas |
+| ex | 7018 10 | Glasperlen, Nachahmungen von echten Perlen oder Zuchtperlen, Nachahmungen von Edelsteinen und Schmucksteinen und ähnliche Glaskurzwaren |
+| ex | 7018 90 | andere |
+| ex | 7020 00 80 | andere Glaswaren, andere |
+| ex | 9405 50 | nicht elektrische Leuchten und Beleuchtungskörper |
+| ex | 9405 91 | Teile, aus Glas |
+
+## 15. Elektronische Artikel für den häuslichen Gebrauch im Wert von mehr als 750 CHF
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 8414 51 | Tisch-, Boden-, Wand-, Decken-, Dach- oder Fensterventilatoren, mit eingebautem Elektromotor mit einer Leistung von nicht mehr als 125 W |
+| ex | 8414 59 | andere |
+| ex | 8414 60 | Abzugshauben mit einer größten waagrechten Seitenlänge von nicht mehr als 120 cm |
+| ex | 8415 10 | der zum Befestigen an Fenstern, Wänden, Decken oder Böden hergerichteten Art, in Form von Kompaktgeräten oder «Split-Systemen» (bestehend aus getrennt voneinander platzierten Elementen) |
+| ex | 8418 10 | kombinierte Kühl- und Gefrierschränke mit separaten Aussentüren oder Aussenschubladen oder einer Kombination dieser Elemente |
+| ex | 8418 21 | Kompressionskühlschränke |
+| ex | 8418 29 | andere |
+| ex | 8418 30 | Gefriertruhen mit einem Fassungsvermögen von nicht mehr als 800 l |
+| ex | 8418 40 | Gefrierschränke mit einem Fassungsvermögen von nicht mehr als 900 l |
+| ex | 8419 81 | zum Zubereiten heisser Getränke oder zum Kochen oder Aufwärmen von Speisen |
+| ex | 8422 11 | Geschirrspülmaschinen von der im Haushalt verwendeten Art |
+| ex | 8423 10 | Personenwaagen, einschließlich Säuglingswaagen; Haushaltswaagen |
+| ex | 8443 12 | Büro-Offsetdruckmaschinen und -apparate, für Bogen, die ungefaltet auf einer Seite nicht mehr als 22 cm und auf der anderen Seite nicht mehr als 36 cm messen |
+| ex | 8443 31 | Maschinen, die mindestens zwei der Funktionen Drucken, Kopieren oder Übertragen von Fernkopien verrichten und an eine automatische Datenverarbeitungsmaschine oder ein Netzwerk angeschlossen werden können |
+| ex | 8443 32 | andere Geräte, die an eine automatische Datenverarbeitungsmaschine oder ein Netzwerk angeschlossen werden können |
+| ex | 8443 39 | andere |
+| ex | 8450 11 | Waschvollautomaten |
+| ex | 8450 12 | andere Waschmaschinen, mit eingebauter Wäscheschleuder |
+| ex | 8450 19 | andere |
+| ex | 8451 21 | Maschinen zum Trocknen, mit einem Fassungsvermögen an Trockenwäsche von nicht mehr als 10 kg |
+| ex | 8452 10 | Haushaltsnähmaschinen |
+| ex | 8470 10 | elektronische Rechenmaschinen, die unabhängig von einer externen Stromquelle betrieben werden können und Taschengeräte mit Rechenfunktion, zum Aufzeichnen, Wiedergeben und Anzeigen von Daten |
+| ex | 8470 21 | andere elektronische Rechenmaschinen, druckende |
+| ex | 8470 29 | andere |
+| ex | 8470 30 | andere Rechenmaschinen |
+| ex | 8471 | Automatische Datenverarbeitungsmaschinen und ihre Einheiten; magnetische oder optische Schriftleser, Maschinen zum Aufzeichnen von Daten auf Datenträger in Form eines Codes und Maschinen zum Verarbeiten dieser Daten, anderweit weder genannt noch inbegriffen |
+| ex | 8472 90 | andere Büromaschinen und -apparate, andere |
+| ex | 8479 60 | Luftkühlgeräte, nach dem Verdunstungsprinzip arbeitend |
+| ex | 8508 11 00 | Staubsauger mit einer Leistung von nicht mehr als 1 500 W und einem Fassungsvermögen des Staubbehälters von nicht mehr als 20 l |
+| ex | 8508 19 | andere |
+| ex | 8508 60 | andere Staubsauger |
+| ex | 8509 80 | andere Geräte |
+| ex | 8516 31 | Haartrockner |
+| ex | 8516 50 00 | Mikrowellenöfen |
+| ex | 8516 60 | Vollherde |
+| ex | 8516 71 | Kaffee- oder Teemaschinen |
+| ex | 8516 72 | Brotröster (Toaster) |
+| ex | 8516 79 | andere |
+| ex | 8517 11 | drahtgebundene Telefonapparate mit drahtlosem Handapparat |
+| ex | 8517 13 | Smartphones |
+| ex | 8517 18 | andere |
+| ex | 8517 61 | Basisstationen |
+| ex | 8517 62 | Apparate zum Empfangen, Konvertieren, Senden und Übermitteln oder Wiederherstellen von Sprache, Bildern oder anderen Daten, einschliesslich Vermittlungs- und Wegewahlapparate |
+| ex | 8517 69 | andere |
+| ex | 8526 91 | Geräte für Funknavigation |
+| ex | 8529 10 | Innenantennen für Rundfunk- und Fernsehempfang, einschließlich Geräteeinbauantennen |
+| ex | 8529 10 | Antennen und Antennenreflektoren aller Art; Teile, die erkennbar gemeinsam mit diesen Waren verwendet werden |
+| ex | 8531 10 | elektrische Diebstahlalarmgeräte oder Feuermelder und ähnliche Geräte |
+| ex | 8543 70 | Geräte mit Übersetzungs- oder Wörterbuchfunktionen |
+| ex | 8543 70 | Antennenverstärker |
+| ex | 8543 70 | Sonnenbänke, Sonnenlampen und ähnliche Bräunungsgeräte |
+| ex | 8543 70 | andere |
+| ex | 9504 50 00 | Video-Spielkonsolen und -geräte, andere als solche der Nr. 9504.30 |
+| ex | 9504 90 | andere |
+
+## 16. Elektrische/elektronische oder optische Aufzeichnungs- und Wiedergabegeräte für Ton und Bild im Wert von mehr als 1 000 CHF
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 8519 | Tonaufnahmegeräte; Tonwiedergabegeräte; Tonaufnahme- und -wiedergabegeräte |
+| ex | 8521 | Videogeräte zur Bild- und Tonaufzeichnung oder -wiedergabe, auch mit eingebautem Videosignalempfänger |
+| ex | 8527 | Empfangsgeräte für den Rundfunk, auch in einem gemeinsamen Gehäuse mit einem Tonaufnahme- oder Tonwiedergabegerät oder einer Uhr kombiniert |
+| ex | 8528 71 | nicht für den Einbau eines Videobildschirms hergerichtet |
+| ex | 8528 72 | andere, für mehrfarbiges Bild |
+| ex | 9006 | Fotografische Aufnahmeapparate; Blitzlichtgeräte und -vorrichtungen, einschliesslich Blitzlichtlampen, für fotografische Zwecke, ausgenommen Entladungslampen der Nr. 8539 |
+| ex | 9007 | Kinematografische Kameras und Projektoren, auch mit eingebauten Tonaufnahme- oder Tonwiedergabegeräten |
+
+## 17. Fahrzeuge, mit der Ausnahme von Krankenwagen, für die Beförderung von Personen auf dem Land-, Luft- oder Seeweg im Wert von mehr als 50 000 CHF/Stück, einschliesslich Seilschwebebahnen, Sesselliften und Schleppliften, Zugmechanismen für Standseilbahnen, oder Motorräder im Wert von mehr als 5 000 CHF/Stück sowie Zubehör und Ersatzteile dafür
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 4011 10 | neue Luftreifen, aus Kautschuk, der für Personenautomobile (einschliesslich «Breaks» und Rennwagen) verwendeten Art |
+| ex | 4011 20 | neue Luftreifen, aus Kautschuk, der für Gesellschaftswagen oder Lastwagen verwendeten Art |
+| ex | 4011 30 | neue Luftreifen, aus Kautschuk, von der für Luftfahrzeuge verwendeten Art |
+| ex | 4011 40 | neue Luftreifen, aus Kautschuk, der für Motorräder verwendeten Art |
+| ex | 4011 90 | neue Luftreifen, aus Kautschuk, andere |
+| ex | 7009 10 | Rückspiegel für Fahrzeuge |
+| ex | 8407 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
+| ex | 8408 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
+| ex | 8409 | Teile, erkennbar als ausschließlich oder hauptsächlich für Motoren der Nrn. 8407 oder 8408 bestimmt |
+| ex | 8411 | Turbostrahltriebwerke, Turbopropellertriebwerke und andere Gasturbinen |
+| ex | 8428 60 | Seilschwebebahnen (einschliesslich Sessellifte und Schlepplifte); Zugmechanismen für Standseilbahnen |
+| ex | 8431 39 | Zubehör und Ersatzteile für Seilschwebebahnen, Sessellifte und Schlepplifte; Zugmechanismen für Standseilbahnen |
+| ex | 8483 | Hubkolben- oder Kreiskolbenmotoren mit Funkenzündung (Verbrennungsmotoren) |
+| ex | 8511 | Elektrische Zündapparate, Zündvorrichtungen und Anlasser für Motoren mit Funken- oder Kompressionszündung (z. B. Magnetzünder, Lichtmagnetzünder, Zündspulen, Zünd- oder Glühkerzen); mit diesen Motoren verwendete Generatoren (z. B. Gleich- und Wechselstromerzeuger) und Lade- oder Rückstromschalter |
+| ex | 8512 20 | andere Beleuchtungsgeräte oder Geräte zum Geben von sichtbaren Signalen |
+| ex | 8512 30 | Diebstahlalarmanlagen von der für Kraftfahrzeuge verwendeten Art |
+| ex | 8512 30 | andere |
+| ex | 8512 40 | Scheibenwischer, Scheibenentfroster und Vorrichtungen gegen das Beschlagen der Fensterscheiben |
+| ex | 8544 30 | Zündkabelsätze und andere Kabelsätze der für Beförderungsmittel verwendeten Art |
+| ex | 8603 | Triebwagen und Schienenbusse, ausgenommen solche der Nr. 8604 |
+| ex | 8605 | Personenwagen, Gepäckwagen, Postwagen und andere schienengebundene Spezialwagen (ausgenommen Wagen der Nr. 8604 ) |
+| ex | 8607 | Teile von Schienenfahrzeugen |
+| ex | 8702 | Automobile zum Befördern von 10 Personen oder mehr, einschließlich Fahrer |
+| ex | 8703 | Personenautomobile und andere hauptsächlich zum Befördern von Personen gebaute Automobile (andere als solche der Nr. 8702), einschliesslich «Breaks» und Rennwagen |
+| ex | 8706 | Chassis für Motorfahrzeuge der Nrn. 8701 bis 8705, mit Motor |
+| ex | 8707 | Karosserien für Motorfahrzeuge der Nrn. 8701 bis 8705, einschliesslich Führerkabinen |
+| ex | 8708 | Teile und Zubehör für Motorfahrzeuge der Nrn. 8701 bis 8705 |
+| ex | 8711 | Motorräder (einschliesslich Motorfahrräder) und Fahrräder mit Hilfsmotor, auch mit Seitenwagen; Seitenwagen |
+| ex | 8712 | Zweiräder und andere Fahrräder (einschließlich Lastendreiräder), ohne Motor |
+| ex | 8714 | Teile und Zubehör für Fahrzeuge der Nrn. 8711 bis 8713 |
+| ex | 8716 10 | Anhänger, einschliesslich Sattelanhänger, in der Art von Caravans, zu Wohn- oder Campingzwecken |
+| ex | 8716 40 | andere Anhänger, einschliesslich Sattelanhänger |
+| ex | 8716 90 | Teile |
+| ex | 8901 10 | Passagierschiffe, Schiffe für Kreuzfahrten und ähnliche Schiffe, hauptsächlich zum Befördern von Personen geeignet; Fährschiffe |
+| ex | 8901 90 | andere Schiffe zum Befördern von Waren und andere Schiffe zum gleichzeitigen Befördern von Personen und Waren geeignet |
+| ex | 8903 00 00 | Jachten und andere Vergnügungs- oder Sportboote; Ruderboote, Kanus |
+
+## 18. Uhren und Armbanduhren sowie Teile davon
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 9101 | Armbanduhren, Taschenuhren und ähnliche Uhren (einschließlich Stoppuhren vom gleichen Typ), mit Gehäuse aus Edelmetallen oder Edelmetallplattierungen |
+| ex | 9102 | Armbanduhren, Taschenuhren und ähnliche Uhren (einschließlich Stoppuhren vom gleichen Typ), andere als solche der Nr. 9101 |
+| ex | 9103 | Wecker und Standührchen (Pendulettes), mit Kleinuhrwerk |
+| ex | 9104 00 00 | Armaturenbrettuhren und ähnliche Uhren, für Automobile, Luftfahrzeuge, Schiffe oder andere Fahrzeuge |
+| ex | 9105 | Wecker, Pendulen, Uhren und ähnliche Apparate der Uhrenindustrie, mit anderem als Kleinuhrwerk |
+| ex | 9108 | Kleinuhrwerke, vollständig und zusammengesetzt |
+| ex | 9109 | Uhrwerke, vollständig und zusammengesetzt, andere als Kleinuhrwerke |
+| ex | 9110 | Uhrwerke, vollständig, nicht zusammengesetzt oder teilweise zusammengesetzt (Schablonen); Uhrwerke, unvollständig, zusammengesetzt; Rohwerke von Uhren |
+| ex | 9111 | Gehäuse für Uhren der Nrn. 9101 oder 9102, und Teile davon |
+| ex | 9112 | Gehäuse für andere Uhren oder Apparate der Uhrenindustrie, und Teile davon |
+| ex | 9113 | Uhrenarmbänder und Teile davon |
+| ex | 9114 | Andere Uhrenbestandteile |
+
+## 19. Musikinstrumente im Wert von mehr als 1 500 CHF
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 9201 | Klaviere, auch selbsttätige; Cembalos und andere Saiteninstrumente mit Klaviatur |
+| ex | 9202 | Andere Saiteninstrumente (z. B. Gitarren, Geigen und Harfen) |
+| ex | 9205 | Blasinstrumente (z. B. Pfeifenorgeln mit Klaviatur, Akkordeons, Klarinetten, Trompeten, Dudelsäcke), andere als Orchestrien und Drehorgeln |
+| ex | 9206 00 00 | Schlaginstrumente (z. B. Trommeln, Pauken, Xylophone, Becken, Kastagnetten, Maracas) |
+| ex | 9207 | Musikinstrumente, bei denen der Ton elektrisch erzeugt wird oder elektrisch verstärkt werden muss (z. B. Orgeln, Gitarren und Akkordeons): |
+
+## 20. Kunstgegenstände, Sammlungsstücke und Antiquitäten
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 97 | Kunstgegenstände, Sammlungsstücke und Antiquitäten |
+
+## 21. Artikel und Ausrüstung für Freizeitsport, einschliesslich Skifahren, Golf, Tauchen und Wassersport
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 4015 19 00 | andere |
+| ex | 4015 90 00 | andere |
+| ex | 6210 40 00 | andere Bekleidung für Männer oder Knaben |
+| ex | 6210 50 | andere Bekleidung für Frauen oder Mädchen |
+| ex | 6211 11 | für Männer oder Knaben |
+| ex | 6211 12 | für Frauen oder Mädchen |
+| ex | 6211 20 | Skianzüge und Skiensembles |
+| ex | 6216 | Handschuhe, Halbhandschuhe (Handschuhe ohne Fingerspitzen) und Fausthandschuhe |
+| ex | 6402 12 00 | Skischuhe und Snowboard-Schuhe |
+| ex | 6402 19 00 | andere |
+| ex | 6403 12 00 | Skischuhe und Snowboard-Schuhe |
+| ex | 6403 19 00 | andere |
+| ex | 6404 11 00 | Sportschuhe; Tennisschuhe, Basketballschuhe, Turnschuhe, Trainingsschuhe und ähnliche Schuhe |
+| ex | 6404 19 90 | andere |
+| ex | 9004 90 00 | andere |
+| ex | 9020 00 00 | Andere Atmungsapparate und -geräte und Gasmasken, ausgenommen Schutzmasken ohne mechanische Teile und ohne auswechselbares Filterelement |
+| ex | 9506 11 00 | Ski |
+| ex | 9506 12 00 | Skibindungen |
+| ex | 9506 19 00 | andere |
+| ex | 9506 21 00 | Segelbretter |
+| ex | 9506 29 00 | andere |
+| ex | 9506 31 00 | Golfschläger, vollständige |
+| ex | 9506 32 00 | Bälle |
+| ex | 9506 39 00 | andere |
+| ex | 9506 40 00 | Geräte und Ausrüstungsgegenstände für Tischtennis |
+| ex | 9506 51 00 | Tennisschläger, auch ohne Bespannung |
+| ex | 9506 59 00 | andere |
+| ex | 9506 61 00 | Tennisbälle |
+| ex | 9506 69 00 | andere |
+| ex | 9506 70 | Schlittschuhe und Rollschuhe, einschliesslich Schuhe mit fest angebrachten Schlittschuhen oder Rollschuhen |
+| ex | 9506 91 00 | Geräte und Ausrüstungsgegenstände für Leibesübungen, Gymnastik oder Athletik |
+| ex | 9506 99 00 | andere |
+| ex | 9507 | Angelruten, Angelhaken und andere Angelgeräte; Handnetze zu Zwecken aller Art; Lockgeräte (andere als solche der Nrn. 9208 oder 9705) und ähnliche Jagdartikel |
+
+## 22. Artikel und Ausrüstung für Billardspiele, automatische Kegelanlagen (z. B. Bowlingbahnen), Glücksspiele und mit Münzen oder Banknoten betriebene Spiele
+
+|  | Zolltarifnummer | Bezeichnung |
+|---|---|---|
+| ex | 9504 20 00 | Billards aller Art und Zubehör dazu |
+| ex | 9504 30 | andere Spiele, die durch Einwurf eines Geldstücks, einer Banknote, einer Bankkarte, einer Spielmarke oder jedes anderen Zahlungsmittels in Gang gesetzt werden, ausgenommen automatische Kegelspiele (Bowlings) |
+| ex | 9504 40 00 | Spielkarten |
+| ex | 9504 50 00 | Videospielkonsolen und -geräte, andere als solche der Nr. 9504.30 |
+| ex | 9504 90 00 | andere |
 
 [^1]: SR 101
 [^2]: SR 946.231
-[^3]: SR 514.54
-[^4]: SR 941.41
-[^5]: SR 946.202.1
-[^6]: SR 946.202.1
-[^7]: SR 946.202.1
-[^8]: SR 952.0
-[^9]: Berichtigung vom 18. März 2022 (AS 2022 183).
-[^10]: SR 952.0
-[^11]: Berichtigung vom 18. März 2022 (AS 2022 183).
-[^12]: Die Berichtigung vom 18. März 2022 betrifft nur den italienischen Text (AS 2022 183).
-[^13]: SR 142.204
-[^14]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^15]: AS 2014 877, 1003, 1213, 2479
-[^16]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^17]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^18]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^19]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
-[^20]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^21]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^22]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^23]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^24]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
-[^25]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^3]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^4]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^5]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^6]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^7]: In Kraft bis 30. Juni 2023 (AS 2022 198).
+[^8]: SR 514.54
+[^9]: SR 941.41
+[^10]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^11]: SR 946.202.1
+[^12]: SR 946.202.1
+[^13]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^14]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^15]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^16]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft vom 25. März 2022 um 23.00 Uhr bis zum 28. Febr. 2026 (AS 2022 198).
+[^17]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^18]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft vom 25. März 2022 um 23.00 Uhr bis zum 28. Febr. 2026 (AS 2022 198).
+[^19]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^20]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^21]: SR 946.202.1
+[^22]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^23]: SR 946.202.1
+[^24]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^25]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^26]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^27]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^28]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^29]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^30]: Aufgehoben durch Ziff. I der V vom 25. März 2022, mit Wirkung seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^31]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^32]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^33]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^34]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^35]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^36]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^37]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^38]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^39]: SR 952.0
+[^40]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^41]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^42]: SR 952.0
+[^43]: Berichtigung vom 18. März 2022 (AS 2022 183).
+[^44]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^45]: Die Berichtigung vom 18. März 2022 betrifft nur den italienischen Text (AS 2022 183).
+[^46]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^47]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^48]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^49]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 15. April 2022 (AS 2022 198).
+[^50]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^51]: SR 142.204
+[^52]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^53]: AS 2014 877, 1003, 1213, 2479
+[^54]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^55]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^56]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^57]: Veröffentlichung durch Verweis im Sinne von Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512).
+[^58]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
+[^59]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^60]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^61]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^62]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^63]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^64]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^65]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Wirtschaftsbeziehungen > Exportkontrollen und Sanktionen > Sanktionen/Embargos > Sanktionsmassnahmen eingesehen werden.
+[^66]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^67]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^68]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^69]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^70]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^71]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
+[^72]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Text kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos eingesehen werden.
