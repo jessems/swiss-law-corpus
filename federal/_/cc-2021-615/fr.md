@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordonnance de l’OSAV du 15 octobre 2021 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord"
 lang: "fr"
-version: "2022-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220312/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220312-fr-xml-1.xml"
+version: "2022-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20220325/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20220325-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction<br>de l’influenza aviaire présente dans certains États membres<br>de l’Union européenne et en Irlande du Nord**[^1]**
 
-du 15 octobre 2021 (Etat le 12 mars 2022)
+du 15 octobre 2021 (Etat le 25 mars 2022)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -66,7 +66,7 @@ Les États membres de l’UE concernés ainsi que leurs zones réglementées et 
 
 | Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication <br>des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20 avril 2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2022/349, JO L 64 du 2.3.2022, p. 60 |
+| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2022/454, JO L 92 du 21.3.2022, p. 12 |
 
 ## 2 États membres de l’UE et Irlande du Nord
 
@@ -74,15 +74,11 @@ Des zones réglementées ont été délimitées en Irlande du Nord et dans les �
 
 Allemagne
 
-Bulgarie
-
 Danemark
 
 Espagne
 
 France
-
-Hongrie
 
 Italie
 
@@ -91,8 +87,6 @@ Pays-Bas
 Pologne
 
 Portugal
-
-Roumanie
 
 Tchéquie
 
