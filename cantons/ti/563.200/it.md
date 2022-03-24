@@ -3,14 +3,13 @@ jurisdiction: "TI"
 number: "563.200"
 title: "Regolamento della legge sulla collaborazione fra la polizia cantonale e le polizie comunali"
 lang: "it"
-version: "2021-10-15"
-source: "https://www.lexfind.ch/tolv/209624/it"
+version: "2022-03-25"
+source: "https://www.lexfind.ch/tolv/214913/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23243"
 format: "pdf"
 ---
 
 563.200
-
 Regolamento
 della legge sulla collaborazione fra la polizia cantonale e le polizie comunali
 (RLCPol)1
@@ -64,6 +63,8 @@ Convenzione
 1I comuni sprovvisti di un corpo di polizia strutturato sono tenuti alla conclusione di una
 Art. 3
 convenzione (contratto di prestazione) con il comune polo, o con una polizia strutturata della propria
+regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati (parità di
+trattamento; art. 2 cpv. 5).
 1
 2
 
@@ -72,9 +73,8 @@ Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 1
 
 563.200
-regione, ritenuto il criterio di uniformità per tipologia, quantità e qualità dei servizi erogati (parità di
-trattamento; art. 2 cpv. 5).
 2I comuni sprovvisti di un corpo di polizia finanziano l’esecuzione dei compiti di sicurezza che
+
 concernono la loro giurisdizione territoriale, nel contesto regionale, con controprestazioni
 patrimoniali. Entità e natura delle controprestazioni patrimoniali vengono liberamente definite tra le
 parti, ritenuto il criterio fondamentale per cui l’entità del contributo deve poggiarsi su di una base
@@ -130,6 +130,9 @@ Art. 6
 deve essere sottoposta ad un tentativo di conciliazione d’innanzi alla Sezione degli enti locali.
 2In assenza di conciliazione, decide il Consiglio di Stato in prima istanza (art. 15 LCPol).
 Norma transitoria
+1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
+Art. 7
+sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
 3
 4
 
@@ -139,15 +142,11 @@ Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 Cpv. modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191.
 
 563.200
-1I comuni privi di un corpo di polizia comunale strutturato, sono tenuti a dotarsene o a
-Art. 7
-sottoscrivere un’apposita convenzione con un comune dotato di un corpo di polizia comunale
 strutturato della medesima regione (art. 7 LCPol) o direttamente con il comune polo entro tre anni
 dall’entrata in vigore del presente regolamento.
 2In caso di mancato adempimento a questo obbligo il Consiglio di Stato impone l’affiliazione del
 comune interessato ad un corpo di polizia comunale strutturato (art. 4 cpv. 4 LCPol), definendo
 contestualmente i costi per le prestazioni fornite.
-
 Entrata in vigore
 Art. 8
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
@@ -183,16 +182,16 @@ Biasca, Acquarossa, Airolo, Bedretto, Blenio, Bodio, Dalpe, Faido, Giornico, Per
 Prato Leventina, Quinto, Riviera, Serravalle.
 Allegato 26
 (art. 3 cpv. 2 LCPol)
+Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
 Allegato modificato dal R 5.7.2017; in vigore dal 1.9.2017 - BU 2017, 191; precedente modifica: BU
 2014, 199.
-6 Allegato modificato dal R 13.10.2021; in vigore dal 15.10.2021 - BU 2021, 289; precedenti modifiche:
-BU 2019, 145 e 197; BU 2020, 217.
+6 Allegato modificato dal R 23.3.2022; in vigore dal 25.3.2022 - BU 2022, 71; precedenti modifiche: BU
+2019, 145 e 197; BU 2020, 217; BU 2021, 289.
 5
 
 3
 
 563.200
-Elenco dei compiti conferibili alle polizie comunali (inclusi gli agenti dei posti misti)
 A) Compiti di base (conferiti automaticamente con l’entrata in vigore della LCPol e del
 RLCPol)
 1.
@@ -371,7 +370,11 @@ commercio ambulante (art. 3)
 5.11 Controlli, inchieste e sequestri in materia di
 legge concernente la raccolta di funghi (art.
 5)
-5.12 …
+5.12 Controlli e inchieste in materia di legge sulle Verifica rispetto normative LPPS e
+prestazioni private di sicurezza e
+RLPPS e in particolare lotta al lavoro
+investigazione
+senza autorizzazione.
 5.13 Fumare in locali chiusi accessibili al
 pubblico
 5.14 Esercizio del commercio ambulante senza
@@ -389,34 +392,30 @@ Consiglio di Stato, d’intesa con la competente autorità di perseguimento pena
 6.
 6.1
 6.2
-6.3
 
 Reati del CP perseguiti a querela di parte
-Condizioni
 Lesioni semplici (art. 123 cifra 1 CP)
-Quelle fissate nella decisione di delega.
 Vie di fatto (art. 126 cpv. 1 CP)
+
+Condizioni
 Quelle fissate nella decisione di delega.
-Furto di lieve entità (art. 139 cifra 1 e 172ter Quelle fissate nella decisione di delega.
-CP)
+Quelle fissate nella decisione di delega.
 5
 
 563.200
-6.4
-6.5
-6.6
-6.7
-6.8
+6.3
 
-Danneggiamento (art. 144 cpv. 1 CP)
+Furto di lieve entità (art. 139 cifra 1 e 172ter Quelle fissate nella decisione di delega.
+CP)
+6.4 Danneggiamento (art. 144 cpv. 1 CP)
 Quelle fissate nella decisione di delega.
-Diffamazione (art. 173 CP)
+6.5 Diffamazione (art. 173 CP)
 Quelle fissate nella decisione di delega.
-Calunnia (art. 174 CP)
+6.6 Calunnia (art. 174 CP)
 Quelle fissate nella decisione di delega.
-Ingiuria (art. 177 CP)
+6.7 Ingiuria (art. 177 CP)
 Quelle fissate nella decisione di delega.
-Abuso di impianti di telecomunicazioni (art. Quelle fissate nella decisione di delega.
+6.8 Abuso di impianti di telecomunicazioni (art. Quelle fissate nella decisione di delega.
 179septies CP)
 6.9 Minaccia (art. 180 cpv. 1 CP)
 Quelle fissate nella decisione di delega.
