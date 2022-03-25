@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2022-02-09"
-source: "https://www.lexfind.ch/tolv/213743/de"
+version: "2022-03-26"
+source: "https://www.lexfind.ch/tolv/229434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 zur Bekämpfung der Verbreitung des Coronavirus
 (Kantonale Covid-19-Verordnung)
-vom 3. November 2020 (Stand 9. Februar 2022)
+vom 3. November 2020 (Stand 26. März 2022)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 40
@@ -34,35 +34,7 @@ Covid-19-Epidemie.
 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu bekämpfen und Übertragungsketten zu unterbrechen.
 2
 
-§ 2*
-
-Angebot der Schulen für repetitive Covid-19-Tests
-
-Alle Schulen im Kanton haben ein Angebot für die repetitive Covid-19Testung von Schülerinnen und Schülern, Lehrpersonen und weitere im
-Schulhaus tätigen Personen anzubieten.
-1
-
-2
-
-Die Teilnahme an den Tests ist freiwillig.
-
-Die Gesundheits- und Sozialdirektion kann gegenüber den Schulen bei
-Bedarf Weisungen zu den Covid-19-Tests erteilen.
-3
-
-SR 818.101
-SR 818.101.26
-3)
-NG 711.1
-1)
-2)
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-711.13
-§ 2a–4 *
+§ 2–4 *
 
 …
 
@@ -76,6 +48,20 @@ lit. b der Verordnung über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemienverordnung, EpV)4) zuständig.
 1
 
+SR 818.101
+SR 818.101.26
+3)
+NG 711.1
+4)
+SR 818.101.1
+1)
+2)
+
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+711.13
 Das Amt führt eine Liste der beauftragten Apothekerinnen und Apotheker und stellt diese der Gemeinsamen Einrichtung KVG (GEKVG) zu.
 2
 
@@ -104,17 +90,13 @@ Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publika
 
 Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
-4)
-
-SR 818.101.1
-NG 141.1
-
 5)
+
+NG 141.1
 
 2
 
 711.13
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -316,10 +298,19 @@ aufgehoben
 
 2022-008
 
+15.03.2022
+
+26.03.2022
+
+§2
+
+aufgehoben
+
+2022-011
+
 3
 
 711.13
-
 Änderungstabelle - Nach Artikel
 Element
 
@@ -360,6 +351,16 @@ A 2021, 1268
 totalrevidiert
 
 A 2021, 1572
+
+§2
+
+15.03.2022
+
+26.03.2022
+
+aufgehoben
+
+2022-011
 
 § 2a
 
