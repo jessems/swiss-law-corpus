@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2019-02-06"
-source: "https://www.lexfind.ch/tolv/201821/fr"
+version: "2022-03-26"
+source: "https://www.lexfind.ch/tolv/218908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
 
 rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 
-Texte en vigueur
-Dernières modifications au 6 février 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 26 mars 2022
 
 Règlement sur la passation des
 marchés publics
@@ -68,16 +69,16 @@ l'ensemble des prestations;
 m) entreprise exécutante : toute entreprise ou personne indépendante participant à l’exécution du marché,
 notamment en qualité d’adjudicataire, de sous-traitant ou d'entreprise pratiquant une forme de location de
 services au sens de l'article 27 de l'ordonnance fédérale sur le service de l'emploi et la location de services,
-du 16 janvier 1991.(13)
-Art. 3
-
-Champ d'application
-
-silgeneve, 1
+du 16 janvier 1991;(13)
+n) employées et employés fixes : employées et employés de l'entreprise dûment déclarés aux assurances
+sociales.(19)
+Source SILGENEVE PUBLIC, 1
 
 rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-1 Le présent règlement régit la passation de tous les marchés soumis ou non soumis aux traités internationaux.
 
+Art. 3
+Champ d'application
+1 Le présent règlement régit la passation de tous les marchés soumis ou non soumis aux traités internationaux.
 Le titre IV institue des dispositions complémentaires applicables aux seuls marchés soumis aux traités
 internationaux.
 2 Sont soumis aux traités internationaux, les marchés :
@@ -136,15 +137,16 @@ entend adjuger en utilisant des critères ou indices tels que le périmètre, la
 l'adjudication ou les motifs organisationnels qui justifient son choix.
 2 Elle ne peut diviser le marché pour contourner les valeurs-seuils.
 Art. 8
+
 Seuils
-1 Un marché est soumis aux traités internationaux si sa valeur estimée dépasse les seuils de l'annexe 1, lettres
-a et b. En deçà, le marché n'est pas soumis aux traités internationaux.
-silgeneve, 2
+
+Source SILGENEVE PUBLIC, 2
 
 rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-2 L'estimation
+1 Un marché est soumis aux traités internationaux si sa valeur estimée dépasse les seuils de l'annexe 1, lettres
 
-de la valeur du marché sert également à déterminer quelle est la procédure d'adjudication
+a et b. En deçà, le marché n'est pas soumis aux traités internationaux.
+2 L'estimation de la valeur du marché sert également à déterminer quelle est la procédure d'adjudication
 applicable, et cela conformément à l'annexe 2.
 Art. 9
 Méthodes de calcul
@@ -204,13 +206,12 @@ Procédure sélective
 La procédure sélective est une procédure publique en 2 tours :
 a) à l'issue du premier tour, l'autorité adjudicatrice détermine, en fonction de critères d'aptitude, les candidats
 admis à présenter une offre. Elle rend une décision de sélection, sommairement motivée, notifiée soit par
-publication sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch
-(www.simap.ch), soit par courrier aux candidats, avec mention des voies de recours; (12)
-b) au deuxième tour, les offres sont évaluées en fonction des critères d'adjudication.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-
+publication sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch
+(www.simap.ch), soit par courrier aux candidats, avec mention des voies de recours;(12)
+b) au deuxième tour, les offres sont évaluées en fonction des critères d'adjudication.
 Art. 14
 Procédure sur invitation
 La procédure sur invitation consiste à inviter directement et sans publication les candidats à présenter une offre.
@@ -272,15 +273,15 @@ services.
 2 L'autorité adjudicatrice veille, par des mesures adéquates, notamment celles prévues aux articles 42, 47 et
 48, à ce que des discussions entre les candidats ne faussent pas une concurrence efficace.
 Art. 18
+
 Renonciation à des rounds de négociation
+Source SILGENEVE PUBLIC, 4
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 Les rounds de négociation entre l'autorité adjudicatrice et les soumissionnaires sur les prix, les remises de prix
 et les modifications des prestations comprises dans l'offre sont interdits, sauf dans la procédure de gré à gré.
 Art. 19
-
 Récusation
-silgeneve, 4
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 Les personnes appelées à préparer ou à rendre une décision en matière de marchés publics doivent se récuser
 aux conditions de l'article 15 de la loi sur la procédure administrative, du 12 septembre 1985.
 Art. 20(14) Respect des conditions de travail
@@ -333,15 +334,13 @@ considération l'engagement des entreprises en faveur de l'emploi au sens de l'a
 Chapitre II
 
 Appel d'offres
+Source SILGENEVE PUBLIC, 5
 
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 Art. 25(12) Publication
 1 L'avis d'appel d'offres est publié sur la plateforme électronique sur les marchés publics gérée par l’association
 simap.ch (www.simap.ch) pour les procédures ouvertes et sélectives.
-silgeneve, 5
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 2 Un lien électronique vers cette plateforme électronique figure sur la plateforme en ligne de la Feuille d'avis
-
 officielle.
 Art. 26
 Contenu de l'avis d'appel d'offres
@@ -399,14 +398,14 @@ Délais
 1 Tout délai est uniforme et défini de manière à ce que personne ne soit discriminé. Il est fixé notamment en
 fonction de la complexité du marché, de la nécessité de solliciter des offres auprès de sous-traitants, ainsi que
 du temps nécessaire pour transmettre les demandes ou les offres.
-2 Les délais courent, soit à partir de la date de publication de l'avis d'appel d'offres sur la plateforme électronique
-sur les marchés publics gérée par l’association simap.ch (www.simap.ch), soit à partir de la date à laquelle les
-documents d'appel d'offres sont disponibles.(12)
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-3 Le délai pour la remise des offres est fixé au minimum à 25 jours. Pour les marchés publics soumis aux traités
+2 Les délais courent, soit à partir de la date de publication de l'avis d'appel d'offres sur la plateforme électronique
 
+sur les marchés publics gérée par l’association simap.ch (www.simap.ch), soit à partir de la date à laquelle les
+documents d'appel d'offres sont disponibles.(12)
+3 Le délai pour la remise des offres est fixé au minimum à 25 jours. Pour les marchés publics soumis aux traités
 internationaux, l'article 49 est réservé.
 4 Ce délai peut être réduit pour de justes motifs, mais en aucun cas être inférieur à 10 jours, quelle que soit la
 procédure.
@@ -461,19 +460,21 @@ soumissionnaires des justificatifs attestant leur capacité sur les plans financ
 organisationnel et du respect des composantes du développement durable, tels que :
 a) preuve que le candidat exerce une activité en rapport avec celle dont relève la soumission, par exemple
 sous forme d'un extrait du registre du commerce ou d'un registre professionnel;
-b) déclaration indiquant l'effectif de la main-d'œuvre permanente et le nombre d'apprentis;
+b) déclaration indiquant l'effectif d'employées et employés fixes et le nombre d'apprenties et apprentis; (19)
 c) extrait du registre des poursuites et faillites;
 d) pièces comptables;
 e) certificat de qualité.
 2 (17)
 3 Pour les marchés de construction, les entreprises doivent être actives depuis plus de 3 ans. (14)
 
+Source SILGENEVE PUBLIC, 7
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
+
 Chapitre IV
 
 Offres
-silgeneve, 7
 
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 Art. 34
 Offre commune
 1 Plusieurs soumissionnaires peuvent adresser une offre commune, à moins que l'autorité adjudicatrice ne l'ait
@@ -509,7 +510,41 @@ de nature à compromettre un intérêt public prépondérant.
 9 La suspension des travaux dure jusqu’à ce que l’adjudicataire ait fait l’annonce du sous-traitant prévu à l’alinéa
 1 et que les organes de contrôle des conditions de travail aient pu établir que le sous-traitant respecte les
 prescriptions en la matière.
-Art. 35A(17)
+Art. 35A(19) Main-d'œuvre temporaire
+Principes
+1 Pour les marchés de construction, le recours à la main-d'œuvre temporaire est limité conformément à la loi
+autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997, et au
+présent règlement.
+2 En cas d'intervention de plusieurs entreprises pour la même prestation, en consortium ou en sous-traitance,
+le nombre d'employées et employés se calcule sur l'effectif total affecté à l'exécution de ladite prestation.
+3 Le nombre d’employées et employés affectés à l'exécution du marché s'exprime en équivalent temps plein.
+Situations particulières
+4 Exceptionnellement, les valeurs limites fixées à l'article 4, alinéa 6, de la loi autorisant le Conseil d'Etat à
+adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997, peuvent être dépassées pendant la
+durée nécessaire à la réalisation des travaux pour les motifs ci-après :
+a) poste de spécialiste ne faisant pas partie de l'effectif standard de l'entreprise;
+b) travaux devant être exécutés impérativement pendant les vacances scolaires;
+c) circonstances imprévues non imputables à l'entreprise; dans ce cas, le dépassement du nombre de
+travailleuses et travailleurs temporaires ne peut excéder 100% du plafond autorisé.
+Procédure
+Source SILGENEVE PUBLIC, 8
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
+5 Les situations particulières visées à l'alinéa 4 du présent article doivent faire l'objet d'une annonce formelle
+
+auprès de l'autorité adjudicatrice. Il est interdit de faire intervenir les travailleuses et travailleurs temporaires
+supplémentaires sur le chantier avant l'accomplissement de cette démarche.
+6 L'autorité adjudicatrice peut en tout temps vérifier le respect des valeurs limites, respectivement si le
+dépassement des valeurs limites est justifié, conformément à l'alinéa 4 du présent article. Elle est tenue de
+procéder à cet examen sur demande des organes de contrôle des conditions de travail et de communiquer sa
+détermination auxdits organes.
+7 Lorsque l’autorité adjudicatrice constate une infraction ou lorsque l'entreprise refuse de collaborer à
+l'établissement des faits, l’autorité adjudicatrice ordonne de retirer immédiatement du chantier les travailleuses
+et travailleurs temporaires excédentaires, en application de l'article 2, alinéa 1, lettre d, de la loi autorisant le
+Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997, et prononce l’amende
+visée à l’article 2, alinéa 1, lettre c, de ladite loi.
+8 Le montant de l’amende tient compte de l’importance du dépassement des valeurs limites ainsi que des autres
+circonstances. Le défaut de l’annonce prévue à l’alinéa 5 du présent article constitue un facteur aggravant.
 Art. 35B(13) Mise à disposition occasionnelle de travailleurs
 1 La mise à disposition occasionnelle de travailleurs au sens de l'article 27, alinéa 4, de l'ordonnance fédérale
 sur le service de l'emploi et la location de services, du 16 janvier 1991, est admise à condition que le personnel
@@ -526,12 +561,7 @@ Art. 36(17) Entreprise générale
 1 Dans le cadre des marchés de construction adjugés à une entreprise générale, l’entrepreneur général se
 conforme aux exigences des articles 35 et 35B et s’engage par écrit à exiger de ses prestataires qu’ils
 remplissent les conditions des articles 31 à 33.
-
-silgeneve, 8
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 2 L’entrepreneur général doit s’assurer, au moment de la soumission et pendant toute la durée des travaux, que
-
 ses prestataires respectent les règles instituées aux articles 35 et 35B, notamment au moyen de contrôles
 réguliers.
 3 En cas de violation des articles 35 ou 35B par un de ses prestataires, l’autorité adjudicatrice prononce à
@@ -557,8 +587,13 @@ Examen des offres
 2 Les erreurs évidentes, telles que les erreurs de calcul et d'écriture, sont corrigées. Lorsqu'un soumissionnaire
 omet un poste, c'est le plus haut prix fixé par les concurrents qui est appliqué.
 Art. 40
+
 Explications
+Source SILGENEVE PUBLIC, 9
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 1 L'autorité adjudicatrice peut demander aux soumissionnaires des explications relatives à leur aptitude et à leur
+
 offre.
 2 Les explications sont en principe fournies par écrit; si elles sont recueillies au cours d'une audition, un procèsverbal sera établi et signé par les personnes présentes.
 Art. 41
@@ -590,9 +625,6 @@ e) a commis des infractions graves dans le cadre de son activité professionnell
 f) ne respecte pas la liberté d'association ou le droit de grève.(14)
 3 Les offres écartées ne sont pas évaluées. L'autorité adjudicatrice rend une décision d'exclusion motivée,
 notifiée par courrier à l'intéressé, avec mention des voies de recours.
-silgeneve, 9
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 
 Chapitre V
 
@@ -613,14 +645,19 @@ b) une collaboration active avec un office régional de placement, dont l'annonc
 office;
 c) l'emploi de personnes handicapées pouvant exercer une activité lucrative;
 d) la stabilité du personnel de l'entreprise.(14)
-5 L'adjudication de biens largement standardisés peut intervenir selon le critère du prix le plus bas. (14)
+5 L'adjudication de biens largement standardisés peut intervenir selon le critère du prix le plus bas.(14)
 Art. 44
 Partage du marché
 L'autorité adjudicatrice peut partager le marché entre plusieurs soumissionnaires. Si cette dernière possibilité
 n'a pas été prévue dans les documents d'appel d'offres, le soumissionnaire peut refuser l'adjudication de sa
 part du marché.
 Art. 45(12) Décision d'adjudication
+
+Source SILGENEVE PUBLIC, 10
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 1 L'autorité adjudicatrice rend une décision d'adjudication sommairement motivée, notifiée soit par publication
+
 sur la plateforme électronique sur les marchés publics gérée par l’association simap.ch (www.simap.ch), soit
 par courrier à chacun des soumissionnaires, avec mention des voies de recours.
 2 Pour les procédures ouvertes et sélectives, si la décision est notifiée par courrier, elle doit également être
@@ -655,16 +692,13 @@ adjudicatrice rend une décision de révocation motivée, notifiée par courrier
 de recours.
 
 Titre IV
-Art. 49
 
 Dispositions spécifiques aux marchés soumis aux traités
 internationaux
+
+Art. 49
 Délais
-silgeneve, 10
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 1 Dans le cadre d'une procédure sélective, le délai de remise des dossiers de candidature est fixé au minimum
-
 à 25 jours.
 2 Dans le cadre d'une procédure sélective ou ouverte, le délai de remise des offres est fixé au minimum à 40
 jours.
@@ -688,6 +722,9 @@ après la notification de l'adjudication, un avis d'adjudication indiquant :(12)
 a) le nom et l'adresse de l'autorité adjudicatrice;
 b) le type de procédure;
 c) l'objet et l'importance du marché;
+Source SILGENEVE PUBLIC, 11
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 d) le nom et l'adresse de l'adjudicataire;
 e) le montant de l'adjudication ou le montant de l'offre la plus élevée et la plus basse dont il a été tenu compte
 dans la procédure d'adjudication;
@@ -725,13 +762,8 @@ e) l'adjudication;
 f) la révocation de l'adjudication;
 g) la sanction.
 Art. 56
-
 Délais de recours
-silgeneve, 11
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 1 Le recours est adressé à la chambre administrative de la Cour de justice (4) dans les 10 jours dès la notification
-
 de la décision.
 2 Pour les décisions prononçant une sanction prévue à l'article 2, alinéas 1, lettre c, 2 et 3, de la loi autorisant
 le Conseil d'Etat à adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997, le délai de recours
@@ -756,7 +788,9 @@ adhérer à l'accord intercantonal sur les marchés publics, du 12 juin 1997.(14
 Titre VI
 
 Dispositions finales et transitoires
+Source SILGENEVE PUBLIC, 12
 
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 Art. 59(10) Commission consultative
 1 Il est institué une commission consultative chargée de traiter des thématiques liées à l'application du droit des
 marchés publics dans les domaines des fournitures, des services et de la construction. Elle constitue une
@@ -791,9 +825,6 @@ Art. 60
 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur la passation des marchés publics en matière de construction, du 19 novembre 1997;
-silgeneve, 12
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
 b) le règlement sur la passation des marchés publics en matière de fournitures et de services, du 23 août
 1999.
 Art. 61
@@ -807,16 +838,11 @@ soumissionner.
 
 ANNEXE 1a(3)
 Seuils en francs (DTS) selon les dispositions de l’Accord OMC sur les marchés publics (AMP)
+
 Autorités
 adjudicatrices
 
 Cantons
-Autorités et entreprises
-publiques dans les
-secteurs de l’eau, de
-l’énergie, des transports
-et des
-télécommunications
 
 Marchés de
 construction
@@ -841,6 +867,17 @@ services
 
 (200 000 DTS)
 
+Source SILGENEVE PUBLIC, 13
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
+
+Autorités et entreprises
+publiques dans les
+secteurs de l’eau, de
+l’énergie, des transports
+et des
+télécommunications
+
 8 700 000 fr.
 
 700 000 fr.
@@ -856,6 +893,7 @@ services
 ANNEXE 1b(3)
 Seuils en francs (euros) selon les dispositions de l'Accord bilatéral entre la Communauté européenne et la
 Confédération sur certains aspects relatifs aux marchés publics
+
 Autorités
 adjudicatrices
 
@@ -944,10 +982,6 @@ services
 
 Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
 
-silgeneve, 13
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-
 ANNEXE 2
 Seuils en francs pour des procédures applicables aux marchés non soumis aux traités internationaux
 Marchés de construction
@@ -1015,6 +1049,10 @@ dès
 250 000 fr. 500 000 fr.
 
 ANNEXE 3
+Source SILGENEVE PUBLIC, 14
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
+
 Liste des marchés de construction soumis aux traités internationaux
 Classification
 centrale des produits
@@ -1061,24 +1099,6 @@ transport ferroviaire
 3. Transport aérien : transport de voyageurs et
 de marchandises, à l'exclusion des
 transports de courrier
-
-6112, 6122,
-633, 886
-712 (sauf
-71235), 7512,
-87304
-
-73 (sauf 7321)
-silgeneve, 14
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-
-Liste des marchés de services soumis aux traités internationaux
-Classification
-centrale des produits
-(CPC)
-n° de référence
-
 4. Transport de courrier par voie terrestre ou
 par avion (à l'exclusion du transport
 ferroviaire)
@@ -1101,6 +1121,36 @@ livres
 Architecture, aménagement urbain et
 11.
 architecture paysagère
+
+6112, 6122,
+633, 886
+712 (sauf
+71235), 7512,
+87304
+
+73 (sauf 7321)
+
+71235, 7321
+
+752 (sauf 7524,
+7525, 7526)
+
+811, 812, 814
+84
+862
+864
+865, 866*
+867
+Source SILGENEVE PUBLIC, 15
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
+
+Liste des marchés de services soumis aux traités internationaux
+Classification
+centrale des produits
+(CPC)
+n° de référence
+
 12. Conseils et études techniques, services
 techniques intégrés, conseils afférents à
 caractère scientifique et technique, essais
@@ -1133,18 +1183,25 @@ L 6 05.01 R sur la passation des marchés
 publics
 Modifications :
 1. n. : 42/1f
-
-71235, 7321
-
-752 (sauf 7524,
-7525, 7526)
-
-811, 812, 814
-84
-862
-864
-865, 866*
-867
+2. n.t. : 42/1f
+3. n.t. : annexe 1a, annexe 1b
+4. n.t. : rectification selon 7C/1, B 2 05 (46,
+56/1, 56/2, 58/2)
+5. n.t. : 20
+6. n.t. : rectification selon 7C/1, B 2 05
+(59/2)
+7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. :
+9/9
+8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7)
+35/2, 35/3, 35/4;
+n.t. : 20/1, 20/3, 35/1
+9. n.t. : rectification selon 7C/1, B 2 05
+(42/1f 2°, 59/2)
+10. n.t. : 59
+11. n.t. : 42/1f 3°
+12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2
+phr. 1;
+a. : 51
 
 867
 
@@ -1169,53 +1226,11 @@ vigueur
 01.01.2008
 
 02.04.2008
-
-10.04.2008
-silgeneve, 15
-
-rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
-2. n.t. : 42/1f
-3. n.t. : annexe 1a, annexe 1b
-4. n.t. : rectification selon 7C/1, B 2 05 (46,
-56/1, 56/2, 58/2)
-5. n.t. : 20
-6. n.t. : rectification selon 7C/1, B 2 05
-(59/2)
-7. n. : cons., 7A; n.t. : 51, 52/1, 52/2; a. :
-9/9
-8. n. : 20/6, 20/7, (d. : 35/2-4 >> 35/5-7)
-35/2, 35/3, 35/4;
-n.t. : 20/1, 20/3, 35/1
-9. n.t. : rectification selon 7C/1, B 2 05
-(42/1f 2°, 59/2)
-10. n.t. : 59
-11. n.t. : 42/1f 3°
-12. n.t. : 13/a, 25, 30/2, 45, 47/2, 52/1, 52/2
-phr. 1;
-a. : 51
-13. n. : 2/m, 35B;
-[Décision de la chambre constitutionnelle
-de la Cour de justice du 2 octobre 2017
-sur effet suspensif (ad 33/2, 35A, 36)
-ACST/19/2017]
-14. n. : 3°cons., 4°cons., 20A, 24A, 33/3,
-42/2f, (d. : 43/4 >> 43/5) 43/4, 58/3, 59A;
-n.t. : 7/1a, 7/3, 20, 21, 32/1b 2°, 35,
-42/1f 2°, 43/1, 54, 56/2, 58/1, 59/5;
-a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
-15. n. : (d. : 59/2f-g >> 59/2g-h) 59/2f;
-n.t. : 59/3, 59/5
-16. n.t. : rectification selon 7C/1, B 2 05
-(59/2a 1°, 59/2a 3°, 59/2a 4°)
-17. n.t. : 36; a. : 33/2, 35A;
-[Arrêt de la chambre constitutionnelle de
-la Cour de justice ACST/28/2018]
-18. n. : (d. : 27/k >> 27/l) 27/k; n.t. : 24, 27/f
-
 03.03.2010
 11.06.2010
 01.01.2011
 
+10.04.2008
 11.03.2010
 01.07.2010
 01.01.2011
@@ -1246,6 +1261,29 @@ la Cour de justice ACST/28/2018]
 01.07.2015
 01.01.2017
 
+Source SILGENEVE PUBLIC, 16
+
+rsGE L 6 05.01: Règlement sur la passation des marchés publics (RMP)
+13. n. : 2/m, 35B;
+[Décision de la chambre constitutionnelle
+de la Cour de justice du 2 octobre 2017
+sur effet suspensif (ad 33/2, 35A, 36)
+ACST/19/2017]
+14. n. : 3°cons., 4°cons., 20A, 24A, 33/3,
+42/2f, (d. : 43/4 >> 43/5) 43/4, 58/3, 59A;
+n.t. : 7/1a, 7/3, 20, 21, 32/1b 2°, 35,
+42/1f 2°, 43/1, 54, 56/2, 58/1, 59/5;
+a. : 59/2e (d. : 59/2f-h >> 59/2e-g)
+15. n. : (d. : 59/2f-g >> 59/2g-h) 59/2f;
+n.t. : 59/3, 59/5
+16. n.t. : rectification selon 7C/1, B 2 05
+(59/2a 1°, 59/2a 3°, 59/2a 4°)
+17. n.t. : 36; a. : 33/2, 35A;
+[Arrêt de la chambre constitutionnelle de
+la Cour de justice ACST/28/2018]
+18. n. : (d. : 27/k >> 27/l) 27/k; n.t. : 24, 27/f
+19. n. : 2/n, 35A; n.t. : 33/1b
+
 28.06.2017
 
 05.07.2017
@@ -1267,7 +1305,9 @@ la Cour de justice ACST/28/2018]
 12.12.2018
 
 30.01.2019
+23.03.2022
 
 06.02.2019
+26.03.2022
 
-silgeneve, 16
+Source SILGENEVE PUBLIC, 17
