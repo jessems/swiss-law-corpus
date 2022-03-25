@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2022-02-09"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/999/show_as_json"
+version: "2022-03-26"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.13/versions/1010/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Bekämpfung der Verbreitung des Coronavirus
 
 (Kantonale Covid-19-Verordnung)
 
-vom 03.11.2020 (Stand 09.02.2022)
+vom 03.11.2020 (Stand 26.03.2022)
 
 Der Regierungsrat von Nidwalden,
 
@@ -29,15 +29,7 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu bekämpfen und Übertragungsketten zu unterbrechen.
 
-###### § 2 \* Angebot der Schulen für repetitive Covid-19-Tests
-
-<sup>1</sup> Alle Schulen im Kanton haben ein Angebot für die repetitive Covid-19- Testung von Schülerinnen und Schülern, Lehrpersonen und weitere im Schulhaus tätigen Personen anzubieten.
-
-<sup>2</sup> Die Teilnahme an den Tests ist freiwillig.
-
-<sup>3</sup> Die Gesundheits- und Sozialdirektion kann gegenüber den Schulen bei Bedarf Weisungen zu den Covid-19-Tests erteilen.
-
-###### § 2a–4 \* …
+###### § 2–4 \* …
 
 ###### § 4a \* Covid-19-Impfungen durch Apothekerinnen und Apotheker
 
@@ -84,6 +76,7 @@ A 2020, 2224
 | 08.02.2022 | 09.02.2022 | § 4c | aufgehoben | 2022-008 |
 | 08.02.2022 | 09.02.2022 | § 4d | aufgehoben | 2022-008 |
 | 08.02.2022 | 09.02.2022 | § 4e | aufgehoben | 2022-008 |
+| 15.03.2022 | 26.03.2022 | § 2 | aufgehoben | 2022-011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -92,6 +85,7 @@ A 2020, 2224
 | Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | A 2020, 2224 |
 | § 2 | 25.06.2021 | 28.06.2021 | aufgehoben | A 2021, 1268 |
 | § 2 | 20.08.2021 | 23.08.2021 | totalrevidiert | A 2021, 1572 |
+| § 2 | 15.03.2022 | 26.03.2022 | aufgehoben | 2022-011 |
 | § 2a | 15.12.2020 | 01.01.2021 | eingefügt | A 2021, 6 |
 | § 2a | 25.06.2021 | 28.06.2021 | aufgehoben | A 2021, 1268 |
 | § 2b | 18.11.2021 | 22.11.2021 | eingefügt | A 2021, 2109 |
