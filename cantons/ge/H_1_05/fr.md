@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2021-11-06"
-source: "https://www.lexfind.ch/tolv/210163/fr"
+version: "2022-03-26"
+source: "https://www.lexfind.ch/tolv/220728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31285"
 format: "pdf"
 ---
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 novembre 2021
+Dernières modifications au 26 mars 2022
 
 Loi d’application de la législation
 fédérale sur la circulation
@@ -81,7 +81,7 @@ a) pour les voies publiques communales, sous réserve de la lettre b, par les co
 sur demande de celles-ci ou de son propre chef;
 Source SILGENEVE PUBLIC, 1
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 b) pour les voies publiques communales appartenant au réseau de quartier non structurant au sens de l’article
 2A, par les communes;
 c) pour les voies publiques cantonales, par le département.
@@ -141,7 +141,7 @@ l’article 7B.(34)
 Art. 7A(21) Plan d’actions du stationnement(34)
 Source SILGENEVE PUBLIC, 2
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 1 Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public
 
 pour une meilleure qualité de vie dans les espaces publics, le respect de l’environnement et la promotion de
@@ -205,7 +205,7 @@ Art. 8A(41) Transport professionnel de personnes en situation de handicap
 personnes souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale, au bénéfice
 Source SILGENEVE PUBLIC, 3
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du
 marquage TAXI, lorsqu’ils transportent effectivement une ou plusieurs personnes en situation de handicap ou
 souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale.
@@ -230,6 +230,9 @@ d’intervention.
 Art. 8G(42) Accessibilité aux voies de tramway
 Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés par des avertisseurs spéciaux,
 peuvent emprunter les voies de tramway.
+Art. 8H(43) Convoyage et transport de détenus
+Les véhicules convoyant ou transportant des détenus sont autorisés à utiliser les voies réservées aux bus, à
+condition qu’ils transportent effectivement une ou plusieurs personnes détenues.
 
 Chapitre III
 
@@ -255,13 +258,14 @@ des urines, l’examen médical et le recours à l’avis d’experts, sont ordo
 a) le Ministère public;
 b) tout policier(37).
 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver
-la compétence pour ordonner les mesures précitées à des policiers(37) titulaires d’un grade ou d’une fonction
+la compétence pour ordonner les mesures précitées à des policiers (37) titulaires d’un grade ou d’une fonction
 déterminés.
-Art. 11(36) Enlèvement, saisie et mise en fourrière
-Sont enlevés, saisis ou mis en fourrière :
 Source SILGENEVE PUBLIC, 4
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+
+Art. 11(36) Enlèvement, saisie et mise en fourrière
+Sont enlevés, saisis ou mis en fourrière :
 a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés
 sur la voie publique;
 b) les véhicules automobiles dépourvus de plaques de contrôle ou sans immatriculation valable, identifiés sur
@@ -308,9 +312,9 @@ Fondation des parkings
 entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en
 matière de stationnement.(10)
 Coordination
-5 Une commission présidée par un représentant du département chargé de la sécurité(39) et composée d’un
+5 Une commission présidée par un représentant du département chargé de la sécurité (39) et composée d’un
 responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de
-stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+stationnement, est chargée de coordonner les interventions des agents concernés. (10)
 
 Chapitre V
 
@@ -324,12 +328,12 @@ Art. 13(41) Composition
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière
 équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en désigne le président.
 Art. 14(41) Rôle
+Source SILGENEVE PUBLIC, 5
+
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un
 avis à la demande du département ou formule des propositions sur les questions importantes intéressant le
 domaine de la circulation.
-Source SILGENEVE PUBLIC, 5
-
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
 
 Section 2(41)
 
@@ -362,7 +366,7 @@ Tribunal administratif de première instance
 
 Art. 17(16) Compétence
 Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours
-portant sur les décisions prises par l’office cantonal des véhicules (39) en application de la loi fédérale sur la
+portant sur les décisions prises par l’office cantonal des véhicules(39) en application de la loi fédérale sur la
 circulation routière, du 19 décembre 1958.
 
 Chapitre VII
@@ -370,7 +374,7 @@ Chapitre VII
 Disposition pénale
 
 Art. 18(41) Disposition pénale
-1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende.(14)
+1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14)
 2 La complicité est punissable.
 
 Chapitre VIII
@@ -394,12 +398,11 @@ ayant déjà fait l’objet d’une enquête publique avant le 1 er janvier 2019
 publiques cantonales.(38)
 3 Pendant une période de 3 ans à compter de l’entrée en vigueur de la loi 12268, du 21 septembre 2018, le
 préavis du département tel que prévu à l’article 5, alinéa 3, revêt un caractère liant. A l’échéance de ces 3 ans,
-le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le
-caractère liant du préavis pour une durée de 3 ans.(38)
-
 Source SILGENEVE PUBLIC, 6
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le
+caractère liant du préavis pour une durée de 3 ans.(38)
 
 RSG
 H 1 05
@@ -456,9 +459,6 @@ du chap. II) section 3 du chap. II,
 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3
 35. n.t. : rectification selon 216A/3a, B 1 01
 (7B/2, 7B/3)
-36. n. : 11A; n.t. : 11
-37. n.t. : rectification selon 7C/1, B 2 05
-(10/1b, 10/2, 12/1)
 
 Date
 d'adoption
@@ -559,15 +559,12 @@ vigueur
 02.07.2016
 19.11.2016
 13.10.2016
-
-24.02.2017
-15.04.2017
-
-29.04.2017
-15.04.2017
 Source SILGENEVE PUBLIC, 7
 
-rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière ...
+rsGE H 1 05: Loi d’application de la législation fédérale sur la circulation routière (LaLCR)
+36. n. : 11A; n.t. : 11
+37. n.t. : rectification selon 7C/1, B 2 05
+(10/1b, 10/2, 12/1)
 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3;
 n.t. : 2/1, 3/1, 4/1, 6;
 a. : 2/3
@@ -580,7 +577,14 @@ a. : section 1 du chap. V (d. : sections 2-3
 du chap. V >> sections 1-2 du chap. V),
 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24
 >> 18-22)
-42. n. : 8G; n.t. : 8D, 8F;
+42. n. : 8G; n.t. : 8D, 8F
+43. n. : 8H
+
+24.02.2017
+15.04.2017
+
+29.04.2017
+15.04.2017
 
 21.09.2018
 
@@ -597,7 +601,9 @@ du chap. V >> sections 1-2 du chap. V),
 14.03.2020
 
 03.09.2021
+28.01.2022
 
 06.11.2021
+26.03.2022
 
 Source SILGENEVE PUBLIC, 8
