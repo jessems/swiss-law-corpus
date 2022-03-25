@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201116/fr"
+version: "2022-03-26"
+source: "https://www.lexfind.ch/tolv/214951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
 
 rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 
-Texte en vigueur
-Dernières modifications au 27 mars 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 26 mars 2022
 
 Loi générale relative au
 personnel de l’administration
@@ -65,15 +66,15 @@ assujettis.
 judiciaire.(12)
 4 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de
 l'Hospice général relèvent de l'autorité du conseil d'administration. (12)
-5 Sont réservées les exceptions résultant de la présente loi.(12)
+5 Sont réservées les exceptions résultant de la présente loi. (12)
 Art. 2A(3) Principes généraux
 1 Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les
 greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :(12)
-a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de
-respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
+a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de
+respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique
 personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques,
 les convictions religieuses ou politiques;
 b) veiller à réaliser l’égalité entre femmes et hommes dans les faits;
@@ -84,17 +85,28 @@ confiées aux services, les obligations familiales des collaboratrices et des co
 des moyens permettant de mieux concilier vie familiale et vie professionnelle.
 2 Les agents de l’Etat, soit ceux du canton, des communes et des personnes morales de droit public, observent
 une neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils sont en contact avec le public, ils
-s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs.(30)
+s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs. (30)
 Art. 2B(9) Protection de la personnalité
 1 Il est veillé à la protection de la personnalité des membres du personnel, notamment en matière de
 harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
-Art. 2C(20)
+Art. 2C(32) Groupe de confiance
+1 Le Conseil d’Etat instaure un groupe de confiance. Après consultation des organisations représentatives du
+personnel, le Conseil d’Etat désigne son responsable.
+2 Le groupe de confiance s’acquitte de ses tâches en toute indépendance. Il est rattaché administrativement à
+la chancellerie d’Etat.
+3 Le groupe de confiance est chargé de la mise sur pied et de l’application d’un dispositif de protection de la
+personnalité en application de l’article 2B. Il l’applique d’office pour le personnel visé à l’article 1, alinéa 1, lettres
+a à c, f et g, et alinéa 2, lettre a, et peut également le faire pour le personnel d’autres autorités ou institutions
+qui ont adhéré conventionnellement à son dispositif.
+4 Le groupe de confiance est également chargé de recevoir des signalements de lanceurs d’alerte, d’instruire
+les faits et de protéger les lanceurs d’alerte et les témoins, conformément à la loi sur la protection des lanceurs
+d’alerte au sein de l’Etat, du 29 janvier 2021.
 Art. 3
 Fonctions permanentes et non permanentes – Rapports de service
 1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général
-des fonctions permanentes et des fonctions non permanentes.(6)
+des fonctions permanentes et des fonctions non permanentes. (6)
 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer
 l’accomplissement des tâches dévolues de façon durable à l’administration ou aux établissements.
 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre
@@ -118,7 +130,11 @@ Art. 6
 Employé
 1 Est un employé le membre du personnel régulier qui accomplit une période probatoire.
 2 Le Conseil d'Etat, la commission de gestion du pouvoir judicaire, le conseil d’administration ou la commission
-administrative arrête la durée et les modalités de la période probatoire.(12)
+administrative arrête la durée et les modalités de la période probatoire. (12)
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
+
 Art. 7
 Auxiliaire
 1 Est un auxiliaire le membre du personnel engagé en cette qualité pour une durée déterminée ou indéterminée
@@ -131,13 +147,8 @@ Agent spécialisé
 Est un agent spécialisé le membre du personnel engagé en cette qualité, en raison de ses connaissances
 particulières et de son expérience, pour accomplir une mission déterminée de durée limitée.
 Art. 9
-
 Personnel en formation
-silgeneve, 2
-
-rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 1 Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle
-
 définie dans un règlement fédéral ou cantonal d’apprentissage.
 2 Est un stagiaire le membre du personnel engagé en cette qualité pour, notamment, acquérir ou compléter une
 formation professionnelle.
@@ -182,8 +193,12 @@ de membres du personnel n’ayant pas la qualité de fonctionnaire et de fixer l
 normes énoncées dans la loi sur les traitements.
 3 La commission de gestion du pouvoir judiciaire peut déléguer au secrétaire général du pouvoir judiciaire la
 compétence de procéder à l'engagement et à la nomination de membres du personnel et de fixer leur rétribution
-compte tenu des normes énoncées dans la loi sur les traitements.(12)
+compte tenu des normes énoncées dans la loi sur les traitements. (12)
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 4 Le conseil d’administration peut déléguer à la direction générale de l’établissement la compétence de procéder
+
 à l’engagement et à la nomination de membres du personnel et de fixer leur rétribution compte tenu des normes
 énoncées dans la loi sur les traitements.(12)
 5 Le conseil d’administration peut autoriser la sous-délégation, en faveur des services de l’établissement, de la
@@ -196,9 +211,6 @@ Affectation
 2 Un changement d’affectation ne peut entraîner de diminution de salaire.
 3 Sont réservés les cas individuels de changements d’affectation intervenant comme alternative à la résiliation
 des rapports de service au sens de l’article 21, alinéa 3.(9)
-silgeneve, 3
-
-rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 Art. 13
 Appréciation
 Chaque membre du personnel n’ayant pas le statut de fonctionnaire fait l’objet d’une appréciation qui porte
@@ -214,7 +226,7 @@ Art. 15(9) Domicile
 1 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut exiger des
 membres du personnel occupant une fonction permanente et qui sont au bénéfice d’un engagement de durée
 indéterminée l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment
-quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.(12)
+quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service. (12)
 2 Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant
 d’entente avec l’office du personnel de l’Etat.
 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du
@@ -248,6 +260,9 @@ judiciaire; au sein de l'établissement par le conseil d'administration :
 2 En cas de révocation, le Conseil d'Etat, respectivement la commission de gestion du pouvoir judiciaire ou le
 conseil d'administration de l'établissement, peut stipuler que celle-ci déploie un effet immédiat si l'intérêt public
 le commande.
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 
 Chapitre II
 
@@ -266,17 +281,11 @@ d’entente avec l’office du personnel de l’Etat.(9)
 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du
 pouvoir judiciaire.(12)
 4 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement. (12)
-
-silgeneve, 4
-
-rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
-5 Le
-
-Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des
+5 Le Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des
 départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat pour les
-membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
+membres du personnel n’ayant pas la qualité de fonctionnaire. (12)
 6 Le conseil d’administration peut autoriser la sous-délégation de cette compétence en faveur des services de
-l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire.(12)
+l’établissement pour les membres du personnel n’ayant pas la qualité de fonctionnaire. (12)
 Art. 18
 Non-licenciement d’une femme enceinte
 1 Une femme enceinte ne peut pas être licenciée pendant la grossesse et au cours des 16 semaines qui suivent
@@ -319,8 +328,12 @@ c) la disparition durable d'un motif d'engagement.
 Art. 23(9) Suppression d’un poste
 1 Lorsque, pour des motifs de réorganisation ou de restructuration du service, un poste occupé par un membre
 du personnel régulier est supprimé, le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le
-conseil d'administration peut résilier les rapports de travail.(12)
+conseil d'administration peut résilier les rapports de travail. (12)
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 2 Une telle résiliation ne peut intervenir que s'il se révèle impossible de confier au membre du personnel régulier
+
 un autre poste correspondant à ses capacités.
 3 Le membre du personnel régulier est entendu.
 4 En cas de résiliation, seul le fonctionnaire reçoit une indemnité égale à 6 fois son dernier traitement mensuel
@@ -331,9 +344,6 @@ versées ne peut excéder le nombre de mois restant à courir jusqu'à l'âge l�
 centraux et greffes du pouvoir judiciaire, une corporation publique genevoise, un établissement public genevois,
 une fondation de droit public genevois ou toute autre entité qui se réfère, pour son personnel, à la présente
 loi.(12)
-silgeneve, 5
-
-rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 
 Section 3
 
@@ -392,9 +402,13 @@ dont elles requièrent l'administration.(9)
 du rapport.(9)
 6 Le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration statue à bref
 délai.(12)
+Source SILGENEVE PUBLIC, 6
+
+rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 7 La responsabilité disciplinaire des membres du personnel se prescrit par un an après la découverte de la
+
 violation des devoirs de service et en tout cas par 5 ans après la dernière violation. La prescription est
-suspendue, le cas échéant, pendant la durée de l'enquête administrative. (9)
+suspendue, le cas échéant, pendant la durée de l'enquête administrative.(9)
 Art. 28
 Suspension provisoire pour enquête
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat, la
@@ -404,16 +418,11 @@ de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de 
 l'établissement, le président du conseil d'administration peut procéder, à titre provisionnel et sans délai, à la
 suspension de l'intéressé.(12)
 2 Cette décision est notifiée par lettre motivée.
-silgeneve, 6
-
-rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
-3 La
-
-suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de
+3 La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de
 l’établissement.
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre
 que celui qui découle de la décision finale. Une décision de révocation avec effet immédiat peut cependant agir
-rétroactivement au jour de l'ouverture de l'enquête administrative.(9)
+rétroactivement au jour de l'ouverture de l'enquête administrative. (9)
 Art. 29
 Coordination avec d’autres procédures administrative, civile et pénale
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire
@@ -433,10 +442,10 @@ conseillère ou le conseiller d’Etat chargé du département ou la direction g
 de la Cour de justice(21).
 Art. 31
 Recours contre une décision de résiliation des rapports de service
-1 Peut recourir à la chambre administrative de la Cour de justice(21) pour violation de la loi tout membre du
+1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du
 personnel dont les rapports de service ont été résiliés.
 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose
-pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration. (27)
+pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration.(27)
 3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire
 au droit, elle peut proposer à l’autorité compétente la réintégration.(27)
 4 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre
@@ -451,14 +460,18 @@ Procédure
 1 Le recours à la chambre administrative de la Cour de justice (21) contre une sanction disciplinaire doit être exercé
 par une requête écrite, motivée sommairement et accompagnée des pièces justificatives pertinentes.
 2 Un échange d’écriture n’est autorisé qu’exceptionnellement.
-3 La chambre administrative de la Cour de justice(21) ordonne d’entrée de cause et à bref délai la comparution
+3 La chambre administrative de la Cour de justice (21) ordonne d’entrée de cause et à bref délai la comparution
 personnelle des parties. Elle peut ordonner préalablement la production de pièces.
-4 Les parties font citer leurs témoins par la chambre administrative de la Cour de justice(21). Les enquêtes suivent
+4 Les parties font citer leurs témoins par la chambre administrative de la Cour de justice (21). Les enquêtes suivent
 immédiatement la comparution personnelle.
 5 La chambre administrative de la Cour de justice(21) statue à bref délai.
 6 Le recours à la chambre administrative de la Cour de justice (21) contre une décision de licenciement s’instruit
 dans les formes prévues par la loi sur la procédure administrative, du 12 septembre 1985.
+Source SILGENEVE PUBLIC, 7
+
+rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 7 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables pour le
+
 surplus.
 
 Titre IV
@@ -470,11 +483,7 @@ Dispositions d’exécution
 1 Le Conseil d’Etat prend, par voie de règlements, les dispositions d’exécution de la présente loi.
 2 La délégation des articles 11, alinéa 1 et alinéa 2, 15, alinéa 2, 17, alinéa 2 et alinéa 4, est fixée par règlement. (9)
 Art. 34
-
 Clause abrogatoire
-silgeneve, 7
-
-rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
 La loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du
 15 octobre 1987, est abrogée.
 Art. 35
@@ -526,14 +535,6 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21,
 n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10,
 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6,
 28/1
-13. n.t. : 9A/4
-14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d
-15. n.t. : 1
-16. n. : (d. : 25/2 >> 25/3) 25/2
-17. n.t. : rectification selon 216A/3a, B 1 01
-(1)
-18. n.t. : rectification selon 7C/1, B 2 05
-(9A/1, 11/1)
 
 Date
 d'adoption
@@ -573,25 +574,17 @@ vigueur
 25.08.2009
 01.06.2010
 
-27.08.2009
-17.12.2009
-18.03.2010
-07.05.2010
-27.05.2010
-
-01.01.2011
-16.02.2010
-01.06.2010
-06.07.2010
-01.06.2010
-
-31.08.2010
-
-31.08.2010
-
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE B 5 05: Loi générale relative au personnel de l’administration cantonale, du ...
+13. n.t. : 9A/4
+14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d
+15. n.t. : 1
+16. n. : (d. : 25/2 >> 25/3) 25/2
+17. n.t. : rectification selon 216A/3a, B 1 01
+(1)
+18. n.t. : rectification selon 7C/1, B 2 05
+(9A/1, 11/1)
 19. n.t. : rectification selon 216A/3a, B 1 01
 (27/2)
 20. a. : 2C
@@ -608,6 +601,23 @@ rsGE B 5 05: Loi générale relative au personnel de l’administration cantonal
 29. n.t. : 1/1e
 30. n. : 2A/2
 31. n.t. : 1/1g
+32. n. : 2C
+
+27.08.2009
+17.12.2009
+18.03.2010
+07.05.2010
+27.05.2010
+
+01.01.2011
+16.02.2010
+01.06.2010
+06.07.2010
+01.06.2010
+
+31.08.2010
+
+31.08.2010
 
 02.09.2010
 
@@ -629,6 +639,7 @@ rsGE B 5 05: Loi générale relative au personnel de l’administration cantonal
 22.09.2017
 26.04.2018
 28.01.2021
+29.01.2021
 
 01.01.2012
 01.04.2014
@@ -640,5 +651,6 @@ rsGE B 5 05: Loi générale relative au personnel de l’administration cantonal
 01.05.2018
 09.03.2019
 27.03.2021
+26.03.2022
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
