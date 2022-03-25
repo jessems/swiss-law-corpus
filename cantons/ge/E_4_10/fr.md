@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2021-05-22"
-source: "https://www.lexfind.ch/tolv/206577/fr"
+version: "2022-03-26"
+source: "https://www.lexfind.ch/tolv/220716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
 
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 
-Texte en vigueur
-Dernières modifications au 22 mai 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 26 mars 2022
 
 Loi d’application du code pénal
 suisse et d’autres lois fédérales
@@ -43,7 +44,7 @@ f) la loi fédérale sur l’entraide internationale en matière pénale, du 20 
 g) la loi fédérale relative au traité conclu avec les Etats-Unis d’Amérique sur l’entraide judiciaire en matière
 pénale, du 3 octobre 1975 (ci-après : LTEJUS);
 h) la loi fédérale sur la surveillance de la correspondance par poste et télécommunication, du 18 mars 2016
-(ci-après : LSCPT);(16)
+(ci-après : LSCPT);(17)
 i) la loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de
 personnes inconnues ou disparues, du 20 juin 2003 (ci-après : LPADN).
 2 Elle complète les dispositions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010 (ci-après :
@@ -75,11 +76,13 @@ g) requérir la réintégration de la personne libérée conditionnellement de l
 al. 3, et 64c, al. 4, phr. 2, CP);
 h) requérir la prolongation de l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP);(11)
 i) requérir la prolongation de l’interdiction de contact et de l’interdiction géographique (art. 67b, al. 5, CP); (11)
-j) requérir l’extension, l’ajout ou le prononcé subséquent d’une interdiction d’exercer une activité, d’une
-interdiction de contact ou d’une interdiction géographique (art. 67d CP); (11)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
+j)
+
+requérir l’extension, l’ajout ou le prononcé subséquent d’une interdiction d’exercer une activité, d’une
+interdiction de contact ou d’une interdiction géographique (art. 67d CP); (11)
 k) requérir la prolongation de l’assistance de probation, la prolongation des règles de conduite et le prononcé
 de nouvelles règles de conduite (art. 87, al. 3, CP).(11)
 2 Le Ministère public est compétent pour présenter le rapport constatant :
@@ -91,7 +94,7 @@ l'absence de nécessité de maintenir l’assistance de probation ou les règles
 CP).(11)
 3 Le Ministère public assume les tâches du service de coordination pour le traitement des données enregistrées
 dans le casier judiciaire (art. 367, al. 5 CP). Il enregistre notamment les jugements et décisions ultérieures de
-toutes les juridictions.(16)
+toutes les juridictions.(17)
 Art. 3
 Tribunal d’application des peines et des mesures
 Le Tribunal d’application des peines et des mesures est compétent pour statuer dans toutes les procédures
@@ -139,12 +142,12 @@ t) examiner si de nouvelles connaissances scientifiques pourraient permettre de 
 lui proposer un traitement, lever l’internement à vie et ordonner une mesure thérapeutique institutionnelle
 (art. 64c, al. 1 à 3 et 5, CP);
 u) ordonner la libération conditionnelle de l’exécution de l’internement à vie (art. 64c, al. 4 et 5, CP);
+Source SILGENEVE PUBLIC, 2
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 v) ordonner une mesure thérapeutique institutionnelle dont les conditions se réalisent avant ou pendant
 l’exécution de la peine privative de liberté ou de l’internement et prononcer la suspension de l’exécution
 du solde de la peine (art. 64b, al. 1, lettre b, et al. 2, et 65, al. 1, CP);
-silgeneve, 2
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 w) prolonger l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP);(11)
 wa) prolonger l’interdiction de contact et l’interdiction géographique (art. 67b, al. 5, CP);(11)
 wb) lever l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, ainsi qu’en
@@ -206,13 +209,13 @@ au recueil systématique de la législation genevoise.(1)
 Art. 5
 Département compétent(11)
 1 Le département compétent (ci-après : département) est l’autorité d’exécution compétente pour :(11)
+Source SILGENEVE PUBLIC, 3
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement
 par acomptes, prolonger les délais octroyés, exiger le paiement immédiat, demander des sûretés et
 intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
 b) (11)
-silgeneve, 3
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 c) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle
 de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a, al. 1, CP);
 d) s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution,
@@ -224,12 +227,12 @@ d'une peine ou d'une mesure (art. 92a CP).(11)
 2 Le département est compétent pour :(11)
 a) ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
 b) (11)
-c) statuer sur le report de l'exécution de l'expulsion (art. 66D CP);(16)
+c) statuer sur le report de l'exécution de l'expulsion (art. 66D CP);(17)
 d) ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou
 l’interdiction géographique (art. 67b, al. 3, CP);(11)
 da)
 ordonner une assistance de probation pour toute la durée de l'interdiction d'exercer une activité, de
-l'interdiction de contact ou de l'interdiction géographique (art. 67c, al. 7bis CP);(16)
+l'interdiction de contact ou de l'interdiction géographique (art. 67c, al. 7bis CP);(17)
 e) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures
 entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des décisions visées aux articles 75,
 alinéa 6, et 86 à 89 CP;(11)
@@ -241,8 +244,8 @@ h) contrôler l’exécution de l’interdiction d’exercer une activité, de l
 géographique, ainsi que rédiger les rapports y relatifs (art. 95, al. 1, phr. 1, CP), sous réserve de la
 désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale; (11)
 i) faire exécuter les peines et les mesures (art. 372 CP);(11)
-ia) déterminer la nature et la forme du travail d'intérêt général à exécuter (art. 375, al. 2 CP);(16)
-j) surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP);(11)
+ia) déterminer la nature et la forme du travail d'intérêt général à exécuter (art. 375, al. 2 CP);(17)
+j) surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP); (11)
 k) exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP); (11)
 l) surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);(11)
 m) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al.
@@ -271,13 +274,13 @@ d) désigner les associations privées susceptibles d’être chargées de l’a
 1, phr. 2, CP);
 e) créer ou désigner les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 à 3,
 CP);
+Source SILGENEVE PUBLIC, 4
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 f) édicter les règlements des établissements publics d’exécution des peines et des mesures (art. 377, al. 4,
 CP);
 g) adhérer aux accords intercantonaux sur la création et l’exploitation conjointe d’établissements d’exécution
 des peines et des mesures (art. 378, al. 1, CP);
-silgeneve, 4
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 h) désigner les établissements privés d’exécution des peines et des mesures (art. 379, al. 1, CP);
 i) édicter par voie de règlement les dispositions précisant les modalités de participation des condamnés aux
 frais d’exécution des peines et des mesures (art. 380, al. 3, CP).
@@ -339,15 +342,16 @@ Autorités administratives compétentes en matière de contraventions
 à poursuivre et juger les contraventions spécialement placées dans sa compétence.
 3 Pour garantir l'exercice uniforme de l'action publique (art. 16, al. 1, CPP), le Ministère public peut édicter des
 directives générales et abstraites à l'attention du service des contraventions.
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 4 Aux fins d'application de la procédure ordinaire, le Ministère public peut dessaisir le service des contraventions
+
 tant que celui-ci n'a pas rendu d'ordonnance pénale (art. 357, al. 2, CPP) ou d'ordonnance de classement
 (art. 357, al. 3, CPP).
 Art. 12
-
 Jonction de procédures
-silgeneve, 5
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en
 faveur de la juridiction de jugement habilitée à prononcer la sanction la plus grave.
 Art. 12A(11) Peine d’ensemble
@@ -405,19 +409,18 @@ Etablissement de la situation financière
 du prévenu (art. 132, al. 1, lettre b, CPP), de la partie plaignante (art. 136, al. 1, lettre a, CPP) ou d’un autre
 participant à la procédure (art. 136, al. 1, lettre a, CPP, en relation avec l’art. 19) qui a demandé à bénéficier
 d’un défenseur d’office ou de l’assistance judiciaire.
+Source SILGENEVE PUBLIC, 6
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 2 Il administre les preuves nécessaires à cet effet.
 
 Chapitre IV
-Art. 21
 
 Moyens de preuve
 
+Art. 21
 Auditions par le Ministère public
-silgeneve, 6
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 1 Les collaborateurs scientifiques du Ministère public peuvent procéder à des auditions (art. 142, al. 1, phr. 2,
-
 CPP).(11)
 2 Les collaborateurs scientifiques du Ministère public peuvent assister et participer aux auditions exécutées par
 les magistrats du Ministère public.(11)
@@ -475,18 +478,16 @@ Récompense
 déterminante aux recherches (art. 211, al. 2, CPP).
 2 Le montant maximal de la récompense et les modalités de son versement font l'objet d'un règlement du
 Conseil d'Etat.
+Source SILGENEVE PUBLIC, 7
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 Art. 28
 Etablissement de détention
 La direction de la procédure est compétente pour ordonner le placement du prévenu en détention dans un
 hôpital ou une clinique psychiatrique lorsque des raisons médicales l’exigent (art. 234, al. 2, CPP).
 Art. 29
-
 Exécution de la détention
-silgeneve, 7
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 1 Le Conseil d'Etat énonce, par voie de règlement, les droits et les obligations des personnes détenues à titre
-
 provisoire ou pour des motifs de sûreté (art. 235, al. 5, CPP).
 2 Il définit les mesures disciplinaires auxquelles ces personnes sont soumises et désigne l’autorité compétente
 pour les prononcer (art. 235, al. 5, CPP).
@@ -512,7 +513,7 @@ articles 170 à 173 CPP, le tri des informations qui n’ont pas de rapport avec
 pour lequel la personne concernée est soumise à surveillance est exécuté sous la direction du Tribunal des
 mesures de contrainte (art. 271, al. 1, phr. 1, et 281, al. 4, CPP).
 2 Il en va de même en cas de surveillance d'autres personnes, dès qu'il est établi que celles-ci communiquent
-avec l'une des personnes mentionnées aux articles 170 à 173 CPP (art. 271, al. 3, phr. 1 et 281, al. 4 CPP).(16)
+avec l'une des personnes mentionnées aux articles 170 à 173 CPP (art. 271, al. 3, phr. 1 et 281, al. 4 CPP). (17)
 
 Chapitre VI
 
@@ -520,11 +521,14 @@ Procédure préliminaire
 
 Art. 33
 Obligation de dénoncer
-1 Toute autorité, tout membre d’une autorité, tout fonctionnaire au sens de l’article 110, alinéa 3, du code pénal,
-et tout officier public acquérant, dans l’exercice de ses fonctions, connaissance d’un crime ou d’un délit poursuivi
+1 Toute autorité, tout membre d’une autorité, tout fonctionnaire au sens de l’article 110, alinéa 3, CP, et tout
+officier public acquérant, dans l’exercice de ses fonctions, connaissance d’un crime ou d’un délit poursuivi
 d’office est tenu d’en aviser sur-le-champ la police ou le Ministère public (art. 302, al. 2, CPP).
 2 Sont exceptées les personnes visées aux articles 168, 169 et 171 CPP, dans les limites définies par ces
 dispositions. L’article 31 est réservé.(11)
+3 Un fonctionnaire est réputé avoir respecté l’obligation de l’alinéa 1 du présent article lorsqu’il a signalé les faits
+à sa hiérarchie ou à l’entité prévue à cet effet en application de la loi sur la protection des lanceurs d’alerte au
+sein de l’Etat, du 29 janvier 2021.(16)
 Art. 34
 Administration des preuves par le Ministère public
 1 Les collaborateurs scientifiques du Ministère public peuvent procéder à des actes d’instruction (art. 311, al. 1,
@@ -542,6 +546,9 @@ punir selon l’article 52 CP entre en ligne de compte.
 Chapitre VIA Procédure de première instance
 (11)
 
+Source SILGENEVE PUBLIC, 8
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 Art. 34B(11) Médiation
 1 En lieu et place d’une conciliation (art. 332, al. 2, CPP), la direction de la procédure peut inviter le prévenu et
 la partie plaignante à engager une médiation au sens des articles 66 et suivants de la loi sur l’organisation
@@ -552,9 +559,7 @@ punir selon l’article 52 CP entre en ligne de compte.
 Chapitre VII
 
 Procédures spéciales
-silgeneve, 8
 
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 Art. 35
 Procédure pénale en matière de contraventions
 Dans la procédure pénale en matière de contraventions, le Ministère public a qualité pour :
@@ -614,7 +619,11 @@ a) prendre les mesures d’exécution qui n’incombent à aucune autre autorit�
 b) demander l’extradition du condamné (art. 439, al. 4, CPP);
 c) ordonner la détention pour des motifs de sûreté et déférer le cas au tribunal compétent (art. 440, al. 1 et 2,
 CPP).
+Source SILGENEVE PUBLIC, 9
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 3 Le code de procédure pénale suisse, du 5 octobre 2007, s’applique à titre de droit cantonal supplétif (art. 439,
+
 al. 1, CPP).(11)
 Art. 40
 Département(11)
@@ -623,9 +632,6 @@ Département(11)
 a) édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP) :
 1° d’office s’agissant de l’exécution d’une peine privative de liberté de substitution (art. 5, al. 2, lettre a),
 2° sur injonction du Ministère public dans les autres cas;
-silgeneve, 9
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 b) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
 c) examiner si la peine est prescrite (art. 441, al. 2, CPP);
 d) recouvrer les prestations financières (art. 442, al. 3, CPP).(11)
@@ -677,6 +683,9 @@ Art. 44
 Juge du Tribunal des mineurs
 1 Le juge du Tribunal des mineurs exerce les attributions de :
 a) l'autorité compétente (art. 4, 5, 9 et 16a, al. 4, DPMin);(11)
+Source SILGENEVE PUBLIC, 10
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 b) l’autorité pénale des mineurs (art. 20 DPMin);
 c) l’autorité de jugement (art. 10 à 14, 16a, al. 1 et 2, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1, 4 et
 5, 25, 26, 31, al. 1 à 3 et 5, 32, al. 4, 34 et 35 DPMin) dans le cadre de la procédure de l’ordonnance pénale
@@ -684,10 +693,6 @@ c) l’autorité de jugement (art. 10 à 14, 16a, al. 1 et 2, 18, al. 1, phr. 2,
 d) l’autorité d’exécution (art. 16, 16a, al. 3, 17, 18, al. 1, phr. 1, 19, 23, al. 4 et 5, 24, al. 2 et 3, 28, 29 et 31,
 al. 1 et 3, DPMin, en relation avec l’art. 42, al. 1, PPMin).(11)
 2 Le juge du Tribunal des mineurs est compétent pour :
-
-silgeneve, 10
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 a) restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures
 n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 70,
 al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
@@ -746,16 +751,17 @@ Le Tribunal d’application des peines et des mesures est compétent pour fixer 
 substitution lorsque la peine pécuniaire ou l’amende ont été prononcées par l’administration (art. 10 DPA en
 relation avec les art. 36, al. 2, 106, al. 5, et 333, al. 2 à 5, CP).
 Art. 51
+
 Jonction des causes
+Source SILGENEVE PUBLIC, 11
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 Le Ministère public est compétent pour consentir à une jonction des causes par-devant l’autorité de poursuite
 pénale (art. 20, al. 3, DPA).
 Art. 52
 Jugement
 La loi sur l’organisation judiciaire, du 26 septembre 2010, détermine la juridiction de jugement compétente pour
 statuer :
-silgeneve, 11
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 a) lorsque le département fédéral compétent envisage le prononcé d’une peine ou d’une mesure privative de
 liberté (art. 21, al. 1, phr. 2, DPA);
 b) lorsque la personne touchée par un prononcé pénal de l’administration demande à être jugée par un
@@ -814,6 +820,9 @@ c) décerner le mandat d’arrêt (art. 53, al. 2, DPA);
 d) se faire amener l’inculpé placé sous mandat d’arrêt (art. 54, al. 2, DPA);
 e) interroger l’inculpé placé sous mandat d’arrêt (art. 55, al. 1, DPA);
 f) prolonger la détention préventive (art. 57, al. 2, DPA);
+Source SILGENEVE PUBLIC, 12
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 g) veiller à ce que la détention préventive soit exécutée régulièrement (art. 58, al. 1, DPA);
 h) statuer sur une demande de mise en liberté provisoire, tant que le dossier n’a pas été transmis au tribunal
 pour jugement (art. 59, al. 3, DPA).
@@ -822,9 +831,6 @@ Titre VII
 
 Application de la loi fédérale sur l'entraide internationale en matière
 pénale (EIMP)
-silgeneve, 12
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 
 Chapitre I
 
@@ -891,6 +897,10 @@ sont compétents pour :
 a) ordonner l’arrestation, la fouille, la perquisition et la saisie (art. 44 et 45 EIMP);
 b) aviser l’office fédéral de l’arrestation et de la saisie (art. 46, al. 1, EIMP);
 c) lever l’arrestation et la saisie (art. 46, al. 2, EIMP).
+Source SILGENEVE PUBLIC, 13
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
+
 Art. 67
 Mandat d’arrêt
 Le Ministère public est compétent (art. 52, al. 1 et 2, EIMP) pour :
@@ -898,9 +908,6 @@ a) notifier à la personne poursuivie le mandat d’arrêt aux fins d’extradit
 b) vérifier si l’identité de la personne poursuivie correspond à celle qui est désignée dans la demande
 d’extradition;
 c) informer la personne poursuivie des conditions de l’extradition et de l’extradition simplifiée;
-silgeneve, 13
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 d) informer la personne poursuivie de ses droits de recourir, d’obtenir l’assistance judiciaire et de se faire
 assister d’un mandataire;
 e) entendre brièvement la personne poursuivie sur sa situation personnelle, notamment sur sa nationalité et
@@ -962,6 +969,9 @@ i) statuer sur la faculté des ayants droit de participer à la procédure d’e
 j) recevoir le consentement des ayants droit à l’exécution simplifiée de l’entraide et clore la procédure (art.
 80c EIMP);
 k) statuer sur l’octroi et l’étendue de l’entraide aux termes d’une décision motivée de clôture (art. 80d EIMP).
+Source SILGENEVE PUBLIC, 14
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 
 Chapitre IV
 
@@ -975,9 +985,6 @@ Art. 75
 Requête à l’office fédéral
 La présentation à un Etat étranger d’une demande l’invitant à poursuivre une infraction relevant de la juridiction
 suisse est requise auprès de l’office fédéral (art. 30, al. 2, EIMP) par :
-silgeneve, 14
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin;
 art. 1 PPMin).
@@ -1044,16 +1051,17 @@ EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 104, al. 1, phr. 2, EIMP).
 2 Le Tribunal des mineurs est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105
 et 106, al. 1, 2 et 3, phr. 1, EIMP).(11)
+Source SILGENEVE PUBLIC, 15
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 3 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les
+
 décisions et les actes de procédure du Tribunal des mineurs statuant conformément à l’alinéa 2 (art. 106, al. 3,
 phr. 2, EIMP).(11)
 4 Le code de procédure pénale suisse, du 5 octobre 2007, s'applique à titre de droit cantonal supplétif. La
 procédure devant le Tribunal des mineurs est régie notamment par les articles 363 à 365 CPP et leurs
 dispositions cantonales d'application, celle devant la chambre pénale de recours de la Cour de justice,
 notamment par les articles 379 à 397 CPP.(11)
-silgeneve, 15
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 
 Titre VIII
 
@@ -1096,19 +1104,22 @@ Titre IX
 Application de la loi fédérale sur la surveillance de la correspondance
 par poste et télécommunication (LSCPT)
 
-Art. 83(16) Recherche en cas d’urgence
+Art. 83(17) Recherche en cas d’urgence
 1 Le Ministère public est compétent pour ordonner une surveillance de la correspondance par poste et
 télécommunication en dehors d’une procédure pénale, pour retrouver une personne disparue (art. 35 LSCPT).
 2 Le Tribunal des mesures de contrainte est compétent pour autoriser la surveillance.
 3 La chambre pénale de recours de la Cour de justice connaît des recours. Les articles 379 à 397 CPP
 s’appliquent à titre de droit cantonal supplétif.
-Art. 83A(16) Recherche de personnes condamnées
+Art. 83A(17) Recherche de personnes condamnées
 1 Le Ministère public est compétent pour ordonner une surveillance de la correspondance par poste et
 télécommunication en dehors d’une procédure pénale, pour retrouver une personne condamnée à une peine
 privative de liberté ou qui fait l’objet d’une mesure entraînant une privation de liberté (art. 36 LSCPT).
 2 Le Tribunal des mesures de contrainte est compétent pour autoriser la surveillance.
 3 La chambre pénale de recours de la Cour de justice connaît des recours. Les articles 379 à 397 CPP
 s’appliquent à titre de droit cantonal supplétif.
+Source SILGENEVE PUBLIC, 16
+
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
 
 Titre X
 
@@ -1119,9 +1130,6 @@ disparues (LPADN)
 Art. 84
 Approbation de l’effacement de profils d’ADN
 L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1, LPADN) par :
-silgeneve, 16
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
 a) le Tribunal des mesures de contrainte;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin;
 art. 1 PPMin).
@@ -1136,8 +1144,8 @@ c) l’analyse du matériel biologique des personnes mentionnées aux lettres a 
 d) l’analyse du matériel biologique de personnes disparues (art. 6, al. 3, LPADN);
 e) l’établissement du profil d’ADN de parents présumés de la personne à identifier (art. 6, al. 4, LPADN).
 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver
-la compétence pour ordonner ces mesures à des policiers (12) titulaires d’un grade ou d’une fonction déterminés.
-3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le policier(12) en réfère par écrit au Ministère
+la compétence pour ordonner ces mesures à des policiers(12) titulaires d’un grade ou d’une fonction déterminés.
+3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le policier (12) en réfère par écrit au Ministère
 public pour décision (art. 7, al. 2 en relation avec al. 5, LPADN).
 4 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des
 personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1, lettre b, LPADN) sont ordonnés
@@ -1173,17 +1181,9 @@ RSG
 E 4 10
 
 Intitulé
-
 L d’application du code pénal
 suisse et d’autres lois fédérales
 en matière pénale
-Modifications :
-1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
-n.t. : 42, 79/3, 80/3, 83, 85;
-a. : 3/ze, 11/5
-2. n.t. : rectification selon 7C/1, B 2 05
-(5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5,
-40 (note), 40/1, 40/3, 42/1a, 69)
 
 Date
 d'adoption
@@ -1195,17 +1195,16 @@ vigueur
 
 01.01.2011
 
-27.05.2011
+Source SILGENEVE PUBLIC, 17
 
-27.09.2011
-
-03.09.2012
-
-03.09.2012
-
-silgeneve, 17
-
-rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en ...
+rsGE E 4 10: Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale ...
+Modifications :
+1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
+n.t. : 42, 79/3, 80/3, 83, 85;
+a. : 3/ze, 11/5
+2. n.t. : rectification selon 7C/1, B 2 05
+(5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5,
+40 (note), 40/1, 40/3, 42/1a, 69)
 3. n.t. : 3/j
 4. n. : 10A
 5. n.t. : rectification selon 7C/1, B 2 05
@@ -1242,8 +1241,17 @@ a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 (5A/1, 5A/2)
 15. n.t. : rectification selon 7C/1, B 2 05
 (63 phr. 1)
-16. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A;
+16. n. : 33/3
+17. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A;
 n.t. : 1/1h, 83
+
+27.05.2011
+
+27.09.2011
+
+03.09.2012
+
+03.09.2012
 
 11.10.2012
 21.02.2013
@@ -1286,8 +1294,10 @@ n.t. : 1/1h, 83
 
 03.09.2019
 
+29.01.2021
 26.03.2021
 
+26.03.2022
 22.05.2021
 
-silgeneve, 18
+Source SILGENEVE PUBLIC, 18
