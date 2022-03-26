@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Verordnung vom 16. März 2022 über Massnahmen gegenüber Belarus"
 lang: "de"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220316-de-xml-1.xml"
+version: "2022-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220327/de/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220327-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Belarus
 
-vom 16. März 2022 (Stand am 16. März 2022)
+vom 16. März 2022 (Stand am 27. März 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -312,7 +312,9 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 <sup>2</sup> Das SECO kann nach Rücksprache mit dem EDA und dem EFD Ausnahmen vom Verbot nach Absatz 1 bewilligen, soweit dies zur Gewährleistung der Finanzstabilität der Schweiz unbedingt erforderlich ist.
 
-###### Art. 23[^8]
+###### Art. 23[^8] Spezialisierte Nachrichtenübermittlungsdienste für den Zahlungsverkehr
+
+Die Bereitstellung von spezialisierten Nachrichtenübermittlungsdiensten für den Zahlungsverkehr, die für den Austausch von Finanzdaten verwendet werden, zuhanden von Banken, Unternehmen oder Organisationen nach Anhang 15 oder Banken, Unternehmen oder Organisationen mit Sitz in Belarus, die zu über 50 Prozent von Banken, Unternehmen oder Organisationen nach Anhang 15 beherrscht werden ist verboten.
 
 ###### Art. 24 Banknoten
 
@@ -696,7 +698,7 @@ Anhang 15
 [^5]: Tritt am 12. April 2022 in Kraft (Art. 33 Abs. 2 Bst. a)
 [^6]: SR 952.0
 [^7]: SR 952.0
-[^8]: Tritt am 27. März 2022 in Kraft (Art. 33 Abs. 2 Bst. b)
+[^8]: In Kraft seit 27. März 2022 (Art. 33 Abs. 2 Bst. b)
 [^9]: [AS 2021 481, 585, 888]
 [^10]: Veröffentlichung durch Verweis im Sinne von Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512).
 [^11]: SR 514.511
