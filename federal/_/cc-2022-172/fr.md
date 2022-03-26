@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordonnance du 16 mars 2022 instituant des mesures à l’encontre du Bélarus"
 lang: "fr"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220316-fr-xml-1.xml"
+version: "2022-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220327/fr/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220327-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Bélarus
 
-du 16 mars 2022 (Etat le 16 mars 2022)
+du 16 mars 2022 (Etat le 27 mars 2022)
 
 Le Conseil fédéral suisse,
 
@@ -312,7 +312,9 @@ Le SECO peut, après avoir consulté les services compétents du DFAE et du DFF,
 
 <sup>2</sup> Le SECO peut, après avoir consulté le DFAE et le DFF, autoriser des dérogations à l’interdiction prévue à l’al. 1 dans la mesure où cela est strictement nécessaire pour assurer la stabilité financière de la Suisse.
 
-###### Art. 23[^8]
+###### Art. 23[^8] Interdiction de fournir des services spécialisés de messagerie financière
+
+La fourniture de services spécialisés de messagerie financière, utilisés pour échanger des données financières, aux banques, entreprises ou entités visées à l’annexe 15 ou à toute banque, entreprise ou entité sise au Bélarus et contrôlée à plus de 50 % par des banques, des entreprises ou des entités visées à l’annexe 15 est interdite.
 
 ###### Art. 24 Billets de banque
 
@@ -696,7 +698,7 @@ Annexe 15
 [^5]: Entre en vigueur le 12 avr. 2022 (art. 33, al. 2, let. a)
 [^6]: RS 952.0
 [^7]: RS 952.0
-[^8]: Entre en vigueur le 27 mars 2022 (art. 33, al. 2, let. b)
+[^8]: En vigueur depuis le 27 mars 2022 (art. 33, al. 2, let. b)
 [^9]: [RO 2021 481, 585, 888]
 [^10]: Publication sous forme de renvoi conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512)
 [^11]: RS 514.511
