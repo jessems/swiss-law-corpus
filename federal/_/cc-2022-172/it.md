@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/172"
 title: "Ordinanza del 16 marzo 2022 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220316/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220316-it-xml-1.xml"
+version: "2022-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/172/20220327/it/xml/fedlex-data-admin-ch-eli-cc-2022-172-20220327-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti della Bielorussia
 
-del 16 marzo 2022 (Stato 16 marzo 2022)
+del 16 marzo 2022 (Stato 27 marzo 2022))
 
 Il Consiglio federale svizzero,
 
@@ -312,7 +312,9 @@ D’intesa con i servizi competenti del DFAE e del DFF, la SECO può autorizzare
 
 <sup>2</sup> D’intesa con il DFAE e il DFF, la SECO può autorizzare deroghe al divieto di cui al capoverso 1 se ciò è strettamente necessario per assicurare la stabilità finanziaria della Svizzera.
 
-###### Art. 23[^8]
+###### Art. 23[^8] Divieto di fornire servizi specializzati di messaggistica finanziaria
+
+È vietato fornire servizi specializzati di messaggistica finanziaria, utilizzati per scambiare dati finanziari, alle banche, imprese o organizzazioni di cui all’allegato 15 o a qualsiasi banca, impresa o organizzazione con sede in Bielorussia e controllata per oltre il 50 per cento da banche, imprese o organizzazioni di cui all’allegato 15.
 
 ###### Art. 24 Banconote
 
