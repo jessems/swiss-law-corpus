@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/208400/fr"
+version: "2022-03-30"
+source: "https://www.lexfind.ch/tolv/220707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
 
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 
-Texte en vigueur
-Dernières modifications au 31 août 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 mars 2022
 
 Règlement relatif aux
 établissements ouverts ou
@@ -26,14 +27,15 @@ du 25 juillet 2007
 (Entrée en vigueur : 31 juillet 2007)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 74 à 86, 91, 92, 372, 377, 378, 380 et 388, alinéa 3, du code pénal suisse, du 21 décembre 1937;
+vu les articles 74 à 86, 91, 92, 372, 377, 378, 380 et 388, alinéa 3, du code pénal suisse, du 21 décembre 1937
+(ci-après : code pénal suisse);
 vu les articles 3, 34b, 60a, 190 à 192 et 215, alinéa 3, du code pénal militaire, du 13 juin 1927;
 vu les articles 1, 4, 15, 19 et 20 de l'ordonnance fédérale relative au code pénal et au code pénal militaire, du
 19 septembre 2006;
 vu l'article 212, alinéa 1, de la procédure pénale militaire, du 23 mars 1979;
 vu l'article 68 de l'ordonnance fédérale concernant la justice pénale militaire, du 24 octobre 1979;
 vu le Concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les
-jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes), du 10 avril 2006;(2)
+jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes), du 10 avril 2006; (2)
 vu les décisions de la Conférence romande des autorités cantonales compétente en matière pénitentiaire;
 vu les articles 5, alinéa 2, lettres d, g, i et k, 5, alinéas 3 à 6, 6, alinéa 1, lettres a, e, f, g et i, 6, alinéa 2, 40 et
 42 de la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009, (2)
@@ -67,16 +69,15 @@ logement externes.
 a) les personnes condamnées à des peines privatives de liberté de 3 ans au maximum;
 b) les personnes condamnées qui doivent subir un solde de peine, après imputation de la détention subie
 avant jugement, de moins de 3 ans;
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 c) les personnes détenues au bénéfice d'une décision d'exécution anticipée et passibles d'une peine privative
 de liberté de moins de 3 ans.
-3 En règle générale, la durée du séjour à l'établissement de Villars ne dépasse pas une année. (6)
-silgeneve, 1
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
+3 En règle générale, la durée du séjour à l'établissement de Villars ne dépasse pas une année.(6)
 Formes d'exécution
 4 L’établissement de Villars peut pratiquer :(6)
-
-a) l'exécution ordinaire, la semi-détention, le travail externe ainsi que le travail et le logement externes; (9)
+a) l'exécution ordinaire, la semi-détention, le travail externe ainsi que le travail et le logement externes;(9)
 b) les arrêts en tant que sanction disciplinaire en ce qui concerne les personnes détenues des établissements
 et les personnes soumises au droit pénal militaire, si l'exécution a lieu en dehors du service.
 Art. 3
@@ -129,12 +130,14 @@ Autorité de placement et gestion des entrées
 la décision. Le service de l'application des peines et mesures (ci-après : service placeur) est l'autorité de
 placement du canton de Genève.
 2 Les autorités de placement décident de la forme d'exécution.
-3 Le service placeur gère les entrées des personnes détenues sous l'égide des autorités genevoises. La
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
+3 Le
+
+service placeur gère les entrées des personnes détenues sous l'égide des autorités genevoises. La
 direction de l'établissement en fait de même pour les personnes détenues sous l'égide des autorités d'autres
 cantons.(8)
-silgeneve, 2
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
 Art. 10
 Informations à l'autorité de placement
 1 Le directeur de l'établissement porte à la connaissance du service placeur les informations et pièces
@@ -193,12 +196,14 @@ Compétences
 1 Le directeur de l'établissement est l'autorité de décision ordinaire en matière de gestion des établissements.
 2 Le directeur du service placeur est l'autorité de décision ordinaire en matière d'exécution des peines et des
 mesures. Les autorités de placement des autres cantons informent le directeur général de l'office cantonal de
-la détention au sujet des autorités compétentes pour l'exécution des peines et des mesures.(4)
-3 Les compétences de la commission visée aux articles 62d, alinéa 2, et 75a du code pénal suisse sont
-réservées.
-silgeneve, 3
+la détention au sujet des autorités compétentes pour l'exécution des peines et des mesures. (4)
+Source SILGENEVE PUBLIC, 3
 
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
+3 Les
+
+compétences de la commission visée aux articles 62d, alinéa 2, et 75a du code pénal suisse sont
+réservées.
 
 Chapitre II
 
@@ -265,14 +270,13 @@ l'Hôpital cantonal. Est réservé l'article 92 du code pénal suisse.
 4 Lorsqu'elles consomment des médicaments, les personnes détenues en informent le personnel. En règle
 générale, les médicaments ne peuvent être conservés en chambre ou en cellule et sont distribués par le
 personnel.
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 Art. 25
 Frais médicaux
 1 La prise en charge des frais médicaux est assurée conformément aux dispositions concordataires.
-silgeneve, 4
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
 2 Lorsque la personne détenue en vertu d'une décision prise par les autorités compétentes genevoises n'est
-
 pas en mesure de payer les frais liés au traitement non couverts par le droit fédéral, ceux-ci sont pris en charge
 par le service placeur.
 
@@ -324,10 +328,21 @@ Téléphone
 1 Les appels téléphoniques sont autorisés pendant les heures fixées par le directeur de l'établissement.
 L'utilisation du téléphone portable est interdite pour les personnes détenues placées en exécution ordinaire,
 séjournant dans un établissement fermé.(8)
-2 En cas de nécessité ou d'abus, l'usage du téléphone peut être surveillé ou restreint par le directeur de
-l'établissement. L'écoute des conversations avec les avocats est interdite.
+2 Les conversations téléphoniques peuvent être enregistrées et conservées pendant une durée maximale de
+100 jours. Elles sont :
+a) transmises à l'autorité pénale compétente à sa demande;
+b) exploitées par la direction de l'établissement, lorsqu'une mise en danger de la sécurité ou de l'ordre est à
+craindre, conformément à l'article 84, alinéa 2, du code pénal suisse.(14)
+3 En cas d'abus ou si les conversations téléphoniques vont à l'encontre du but de l'exécution de la sanction
+pénale, l'usage du téléphone peut être restreint par la direction de l'établissement. (14)
+4 Dans les cas prévus par l'alinéa 2, lettre b, et par l'alinéa 3, l'autorité dont dépend la personne détenue est
+informée.(14)
 Art. 33
+
 Journaux
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 Les personnes détenues peuvent s'abonner aux journaux et périodiques de leur choix. Dans un but éducatif,
 certaines publications peuvent être prohibées.
 Art. 34
@@ -338,9 +353,6 @@ a) les appareils électroniques d'écoute et de vision;
 b) un instrument de musique, sous réserve de l'accord du directeur;
 c) un ordinateur personnel.
 2 L'utilisation de ces appareils et instruments doit être conforme à l'article 44, lettre i, du présent règlement.
-silgeneve, 5
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
 
 Chapitre VII
 
@@ -401,6 +413,9 @@ Art. 42(8) Devoir général
 Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du
 directeur général de l'office cantonal de la détention, ainsi que les ordres du directeur de l'établissement et du
 personnel pénitentiaire.
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 Art. 43
 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard du personnel, des autres personnes détenues
@@ -411,9 +426,6 @@ Il est interdit notamment :
 a) d'introduire dans l'établissement, de détenir ou de consommer de l'alcool, des stupéfiants et des
 médicaments, sous quelque forme que ce soit; l'article 24, alinéa 4, est réservé; (8)
 b) d'introduire dans l'établissement ou de détenir des armes ou autres objets dangereux;
-silgeneve, 6
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
 c) d'introduire dans l'établissement ou de détenir d'autres objets ou animaux que ceux autorisés par le
 directeur;
 d) de faire des inscriptions ou de fixer des images ailleurs qu'à l'emplacement prévu à cet effet, sans
@@ -462,7 +474,11 @@ le délai d'épreuve.
 6 Lorsqu'il existe un cas de récusation du directeur de l'établissement au sens de l'article 15 de la loi sur la
 procédure administrative, du 12 septembre 1985, le directeur général de l'office cantonal de la détention ou son
 suppléant est compétent.
+Source SILGENEVE PUBLIC, 7
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 7 Le directeur de l’établissement peut déléguer la compétence de prononcer les sanctions prévues à l'alinéa 3
+
 à d'autres membres du personnel gradé de l’établissement. Les modalités de la délégation sont prévues dans
 un ordre de service. Le placement d'une personne détenue en cellule forte pour une durée supérieure à 5 jours
 est impérativement prononcé par le directeur de l’établissement ou, en son absence, par son suppléant ou un
@@ -472,10 +488,6 @@ membre du conseil de direction chargé de la permanence.
 10 Le directeur de l'établissement, sous sa responsabilité, fait tenir à jour un registre des sanctions infligées,
 lequel doit être consultable en tout temps par la direction générale de l'office cantonal de la détention.
 11 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention.
-silgeneve, 7
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
-
 Art. 46A(8) Régime de sécurité renforcée
 1 Le directeur de l'établissement ou le directeur général de l'office cantonal de la détention sont compétents
 pour ordonner le placement de la personne détenue en régime de sécurité renforcée lorsque le régime normal
@@ -527,6 +539,9 @@ Art. 49(8) Recours
 Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute décision
 prise par le directeur de l'établissement, le directeur général de l'office cantonal de la détention ou leur suppléant
 délégué.
+Source SILGENEVE PUBLIC, 8
+
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
 
 Titre IV
 
@@ -538,14 +553,8 @@ Grâce
 l'obligation de lui donner tous renseignements utiles.
 2 Le directeur transmet sans retard les recours en grâce à l'autorité compétente.
 Art. 51
-
 Libération conditionnelle
-silgeneve, 8
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
-1 Si
-
-la personne détenue veut solliciter sa libération conditionnelle, elle en informe le directeur de
+1 Si la personne détenue veut solliciter sa libération conditionnelle, elle en informe le directeur de
 l'établissement.
 2 Le directeur veille à ce que toute personne détenue qui remplit les conditions légales soit en mesure de
 présenter sa demande à l'autorité compétente. A cet effet, un fonctionnaire du service placeur s'entretient, en
@@ -598,15 +607,6 @@ a. : 9°cons.
 a. : 46/6 (d. : 46/7-9 >> 46/6-8)
 5. n.t. : rectification selon 7C/1, B 2 05
 (26/1)
-6. n.t. : 2 (note), 2/1 phr. 1, 2/2 phr. 1, 2/3,
-2/4 phr. 1, 21/1, 30/1;
-a. : 1/a
-7. n.t. : 46/3d, 46/4, 46/5, 46/6, 46/7, 46/8
-8. n. : 45A, 46A;
-n.t. : 1, 2/1 phr. 1, 3 (note), 3/1 phr. 1,
-5/1, 5/3b, 9/3, 11, 12, 16/1, 21/1, 22/2,
-30/1 phr. 1, 31/1, 32/1 phr. 2, 42, 46, 48,
-49;
 
 Date
 d'adoption
@@ -637,20 +637,18 @@ vigueur
 15.05.2014
 
 15.05.2014
+Source SILGENEVE PUBLIC, 9
 
-25.06.2014
-
-18.06.2014
-
-23.07.2014
-29.03.2017
-
-30.07.2014
-08.05.2017
-
-silgeneve, 9
-
-rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution ...
+rsGE F 1 50.08: Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et ...
+6. n.t. : 2 (note), 2/1 phr. 1, 2/2 phr. 1, 2/3,
+2/4 phr. 1, 21/1, 30/1;
+a. : 1/a
+7. n.t. : 46/3d, 46/4, 46/5, 46/6, 46/7, 46/8
+8. n. : 45A, 46A;
+n.t. : 1, 2/1 phr. 1, 3 (note), 3/1 phr. 1,
+5/1, 5/3b, 9/3, 11, 12, 16/1, 21/1, 22/2,
+30/1 phr. 1, 31/1, 32/1 phr. 2, 42, 46, 48,
+49;
 a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53
 (d. : 54-56 >> 53-55)
 9. n.t. : 2/4a
@@ -661,6 +659,18 @@ a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53
 (26/1)
 13. n.t. : rectification selon 7C/1, B 2 05
 (26/1)
+14. n. : (d. : 32/2 >> 32/3) 32/2, 32/4;
+n.t. : 32/3
+
+25.06.2014
+
+18.06.2014
+
+23.07.2014
+29.03.2017
+
+30.07.2014
+08.05.2017
 
 13.12.2017
 04.09.2018
@@ -678,4 +688,8 @@ a. : 2/2d, 4, 6, 16/3, 44/a phr. 2, 53
 
 31.08.2021
 
-silgeneve, 10
+23.03.2022
+
+30.03.2022
+
+Source SILGENEVE PUBLIC, 10
