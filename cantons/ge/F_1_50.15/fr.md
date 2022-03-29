@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50.15"
 title: "Règlement de l'établissement de Curabilis"
 lang: "fr"
-version: "2017-04-05"
-source: "https://www.lexfind.ch/tolv/201419/fr"
+version: "2022-03-30"
+source: "https://www.lexfind.ch/tolv/218526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31950"
 format: "pdf"
 ---
 
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 
-Texte en vigueur
-Dernières modifications au 5 avril 2017
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 mars 2022
 
 Règlement de l'établissement de
 Curabilis
@@ -67,11 +68,12 @@ qu’elles reçoivent des traitements, des soins psychiatriques ou de sociothér
 être des hommes ou des femmes. L'unité de sociothérapie en revanche n'accueille que des détenus de sexe
 masculin.
 Art. 2
+
 Champ d'application
-1 Le présent règlement définit le fonctionnement de Curabilis.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
+1 Le présent règlement définit le fonctionnement de Curabilis.
 2 Il fixe l'affectation, les formes d'exécution, les règles et les régimes applicables dans les unités de mesures,
 
 l'unité hospitalière de psychiatrie pénitentiaire et l’unité de sociothérapie.
@@ -89,7 +91,7 @@ Organisation
 1 Pour atteindre les objectifs fixés par l'exécution de la sanction pénale, Curabilis dispose de personnel
 pénitentiaire, composé du directeur de l'établissement et de son suppléant, ainsi que des agents de détention.
 Il dispose également de personnel administratif, au sens de l'article 2, alinéas 2 et 3, de la loi sur l'organisation
-des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016. (3)
+des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016.(3)
 2 Curabilis bénéficie également de personnel médical, soignant, sociothérapeutique, social et administratif
 externe.
 3 La gestion pénitentiaire, dont font partie les aspects sécuritaires et le plan d'exécution de la sanction pénale,
@@ -139,14 +141,13 @@ Affectation
 a) une mesure thérapeutique institutionnelle pour traitement des troubles mentaux dans un établissement
 fermé au sens de l’article 59, alinéa 3, du code pénal suisse, et exceptionnellement de l'article 59, alinéa
 2;
-b) une mesure thérapeutique institutionnelle pour traitement des addictions au sens de l’article 60 du code
-pénal suisse;
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
+b) une mesure thérapeutique institutionnelle pour traitement des addictions au sens de l’article 60 du code
+pénal suisse;
 c) un internement au sens de l’article 64 du code pénal suisse.
 2 Les unités de mesures peuvent également recevoir des personnes faisant l’objet de l’exécution anticipée d’une
-
 mesure telle que prévue à l'alinéa 1.
 Art. 10
 But
@@ -163,8 +164,8 @@ Autorité de placement et conditions d'admission
 la décision.
 2 Le service de l'application des peines et mesures est l'autorité de placement du canton de Genève.
 3 Dans la mesure des places disponibles et sur proposition de l'autorité de placement, le directeur de Curabilis
-décide des admissions.(3) Il peut notamment s'appuyer sur l'appréciation interdisciplinaire des professionnels
-de l'établissement.
+décide des admissions.(3) Il peut notamment s'appuyer sur l'appréciation interdisciplinaire des professionnels de
+l'établissement.
 4 Les possibilités d'adhésion de la personne détenue au programme thérapeutique sont prises en considération
 lors de la décision d'admission, tout comme les progrès réalisés en lien avec cette adhésion pour le maintien
 du placement.(2)
@@ -202,11 +203,11 @@ pénitentiaire (ci-après : médecin responsable) en reçoit une copie.
 le développement de la mesure ordonnée à l'attention de l'autorité de placement. Il l'informe sans délai si la
 personne détenue ne suit pas ou plus régulièrement le traitement, ou s'il n'est plus en mesure d'assurer le suivi
 du traitement. Ces rapports ne portent pas sur l’évaluation de la dangerosité à long terme ou sur le risque de
-récidive de la personne détenue lesquels relèvent d'une expertise externe. Le directeur de Curabilis en reçoit
-une copie.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
+récidive de la personne détenue lesquels relèvent d'une expertise externe. Le directeur de Curabilis en reçoit
+une copie.
 Art. 17
 Garde d'enfant
 Si l'intérêt supérieur de l'enfant l'exige, un parent détenu peut exceptionnellement être autorisé à garder son
@@ -265,19 +266,19 @@ s'avèrent encore nécessaires.
 ou l’autorité judiciaire civile compétente doit être informé du transfert.
 
 Chapitre IV
+Art. 23
 
 Unité de sociothérapie
 
-Art. 23
 Affectation
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 1 L’unité de sociothérapie accueille des personnes condamnées à une sanction pénale, majeures et de sexe
+
 masculin, atteintes de désordres graves de la personnalité et qui demandent à y être traitées.
 2 L’unité de sociothérapie peut exceptionnellement recevoir des personnes faisant l’objet d’une mesure pénale
 ou d’une exécution anticipée d’une peine ou d'une mesure.
-silgeneve, 4
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
-
 Art. 24
 But
 1 L'unité de sociothérapie a pour but d’améliorer le comportement social des personnes détenues, en particulier
@@ -337,15 +338,15 @@ Autorités compétentes
 Art. 30
 Compétences
 1 Le directeur de Curabilis est l'autorité de décision en matière de gestion pénitentiaire.
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 2 Le médecin responsable désigné par les Hôpitaux universitaires de Genève répond des décisions de nature
+
 médicale et des soins dispensés dans les différentes unités.
 3 Pour le canton de Genève, le directeur du service de l’application des peines et mesures est l'autorité de
 décision ordinaire en matière d'exécution des peines et des mesures.
-silgeneve, 5
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 4 Pour les autres cantons, les autorités de placement respectives informent le directeur de Curabilis au sujet
-
 des autorités compétentes pour l'exécution des peines et des mesures.
 5 Les compétences de la commission visée aux articles 62d, alinéa 2, 75a et 90, alinéa 4bis, du code pénal
 suisse sont réservées.
@@ -403,14 +404,14 @@ Art. 38
 Régime alimentaire
 1 Dans la mesure du possible, la personne détenue bénéficie d'un régime alimentaire compatible avec ses
 convictions religieuses ou philosophiques.
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 2 Le médecin responsable prescrit, s'il y a lieu, le régime alimentaire des patients.
+
 Art. 39
 Consommation de tabac
 La consommation de tabac fait l'objet d'une directive interne.
-silgeneve, 6
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
-
 Art. 40
 Prise en charge thérapeutique
 1 Le programme de la prise en charge thérapeutique dispensée dans les unités de mesures est élaboré par le
@@ -464,21 +465,18 @@ d'organisation d'activités professionnelles, culturelles, religieuses ou sporti
 externes.
 
 Chapitre III
+Art. 48
 
 Contacts avec l'extérieur
 
-Art. 48
 Autorisations de sortie
-Les autorisations de sortie sont octroyées conformément aux normes concordataires et aux directives édictées.
-Art. 49
-
-Conditions générales
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
-1 Toute
-
-sortie accompagnée ou non hors de Curabilis doit répondre aux exigences du but thérapeutique
+Les autorisations de sortie sont octroyées conformément aux normes concordataires et aux directives édictées.
+Art. 49
+Conditions générales
+1 Toute sortie accompagnée ou non hors de Curabilis doit répondre aux exigences du but thérapeutique
 poursuivi, s’inscrire dans le cadre du régime progressif prévu par le plan d'exécution de la sanction pénale et
 répondre au besoin de protection de la collectivité, du personnel et des personnes codétenues.
 2 Le directeur de Curabilis préavise la demande de sorties, formulée par la personne détenue, et la soumet,
@@ -535,11 +533,11 @@ Visites personnelles
 familial ou intime. Les visites en cellule ou chambre sont interdites.
 3 Les visiteurs doivent être agréés auparavant par le directeur de Curabilis et, cas échéant, par l'autorité
 compétente.
-4 La durée de la visite est, en principe, d'une heure.
-5 Pour le surplus, les modalités des visites sont fixées par le directeur de Curabilis.
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
+4 La durée de la visite est, en principe, d'une heure.
+5 Pour le surplus, les modalités des visites sont fixées par le directeur de Curabilis.
 6 Le directeur de Curabilis, sous sa responsabilité, fait tenir à jour un registre des visites.
 
 Art. 55
@@ -560,11 +558,15 @@ Art. 56
 Téléphone
 1 La personne détenue peut téléphoner à ses frais au moyen des installations mises à disposition par Curabilis
 dans les limites fixées par le directeur de Curabilis. L'utilisation du téléphone portable est interdite.
-2 Toutes les conversations téléphoniques peuvent être enregistrées dans le respect de la législation applicable.
-3 En cas d'abus, lorsqu'une mise en danger de la sécurité ou de l'ordre est à craindre ou lorsqu'elles vont à
-l'encontre du but de l'exécution de la sanction pénale, les conversations téléphoniques peuvent être écoutées
-et l'usage du téléphone restreint par le directeur de Curabilis, dans le respect de la législation applicable. Dans
-ce cas, l'autorité dont dépend la personne détenue en est informée.
+2 Les conversations téléphoniques peuvent être enregistrées et conservées pendant une durée maximale de
+100 jours. Elles sont :
+a) transmises à l'autorité pénale compétente à sa demande;
+b) exploitées par la direction de l'établissement, lorsqu'une mise en danger de la sécurité ou de l'ordre est à
+craindre, conformément à l'article 84, alinéa 2, du code pénal suisse. (4)
+3 En cas d'abus ou si les conversations téléphoniques vont à l'encontre du but de l'exécution de la sanction
+pénale, l'usage du téléphone peut être restreint par la direction de l'établissement. (4)
+4 Dans les cas prévus par l'alinéa 2, lettre b, et par l'alinéa 3, l'autorité dont dépend la personne détenue est
+informée.(4)
 Art. 57
 Journaux
 1 La personne détenue peut s'abonner, à ses frais, aux journaux et périodiques de son choix qui sont
@@ -597,17 +599,18 @@ Travail interne
 La personne détenue effectue les travaux indiqués par le directeur de Curabilis selon les modalités propres à
 chaque unité.
 Art. 61
+
 Rémunération et indemnité
+Source SILGENEVE PUBLIC, 9
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 1 La personne détenue qui travaille reçoit une rémunération conformément aux normes concordataires. Il est
+
 tenu compte de la capacité de travail réelle et du programme de prise en charge.
 2 La personne détenue qui suit une formation ou se perfectionne reçoit une indemnité conformément aux
 normes concordataires.
 Art. 62
-
 Horaires
-silgeneve, 9
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 Les horaires de travail sont fixés par le directeur de Curabilis.
 
 Chapitre V
@@ -670,14 +673,15 @@ Art. 68
 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard des différents personnels, des autres
 personnes détenues et des tiers.
+Source SILGENEVE PUBLIC, 10
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
+
 Art. 69
 Infractions disciplinaires
 1 Sont interdits :
 a) l’évasion et tout acte visant manifestement à préparer l’évasion;
 b) l’insubordination et les incivilités à l’encontre des personnels de Curabilis;
-silgeneve, 10
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 c) les menaces dirigées contre les différents personnels de Curabilis, les intervenants extérieurs ou des
 personnes codétenues et les atteintes portées à leur intégrité corporelle ou à leur honneur;
 d) les actes contraires aux mœurs;
@@ -731,20 +735,20 @@ du conseil de direction chargé de la permanence.(3)
 septembre 1985, le directeur général de l'office cantonal de la détention ou son suppléant est compétent. (3)
 
 Chapitre VIII
+Art. 72
 
 Droit de plainte et recours
 
-Art. 72
 Observations
+Source SILGENEVE PUBLIC, 11
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 1 Lorsqu'une personne détenue a une requête ou une remarque à présenter, elle s'adresse au directeur de
+
 Curabilis, verbalement ou par écrit.
 2 Si la demande porte sur les aspects médicaux ou sociothérapeuthiques, elle doit être adressée au médecin
 responsable de Curabilis.
-silgeneve, 11
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 3 Si un différend subsiste, le directeur de Curabilis transmet les requêtes et remarques au directeur général de
-
 l'office cantonal de la détention ou à l'autorité compétente.
 Art. 73(3)
 
@@ -805,13 +809,14 @@ Art. 76
 Directives
 1 Le directeur général de l'office cantonal de la détention, le directeur de Curabilis et les médecins responsables
 édictent, sur la base du présent règlement, les directives nécessaires.
+Source SILGENEVE PUBLIC, 12
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 2 Les directives du directeur de Curabilis sont adoptées conformément aux modalités de validation et d’émission
+
 fixées par la direction générale de l’office cantonal de la détention. (3)
 3 Les directives de l'office cantonal de la détention sont communiquées aux Hôpitaux universitaires de Genève
 et réciproquement.
-silgeneve, 12
-
-rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
 Art. 77
 Clause d'évaluation
 Une évaluation de Curabilis ainsi qu'une évaluation des programmes de prise en charge est présentée au
@@ -859,16 +864,14 @@ RSG
 
 Intitulé
 
-F 1 50.15 R de l’établissement de Curabilis
+F 1 50.15 R de l’établissement de
+Curabilis
 Modifications:
 1. n. : 80
-2. n.t. : 11/4, 21/3, 42/2, 58/1, 66/1, 66/3, 71/1
-3. n. : (d. : 66/4-5 >> 66/7-8) 66/4, 66/5, 66/6, (d.
-: 71/2 >> 71/3) 71/2;
-n.t. : 3/1, 4, 6, 8, 11/3 phr. 1, 35 phr. 1, 64/2,
-64/3, 64/4, 66/2, 66/3, 71/3, 73, 74/1, 74/2,
-76/2;
-a. : 3/3 (d. : 3/4 >> 3/3), 65
+2. n.t. : 11/4, 21/3, 42/2, 58/1, 66/1, 66/3,
+71/1
+3. n. : (d. : 66/4-5 >> 66/7-8) 66/4, 66/5,
+66/6, (d. : 71/2 >> 71/3) 71/2;
 
 Date
 d'adoption
@@ -882,10 +885,24 @@ vigueur
 
 25.06.2014
 24.06.2015
-29.03.2017
 
 18.06.2014
 01.07.2015
-05.04.2017
 
-silgeneve, 13
+29.03.2017
+
+05.04.2017
+Source SILGENEVE PUBLIC, 13
+
+rsGE F 1 50.15: Règlement de l'établissement de Curabilis (RCurabilis)
+n.t. : 3/1, 4, 6, 8, 11/3 phr. 1, 35 phr. 1,
+64/2, 64/3, 64/4, 66/2, 66/3, 71/3, 73,
+74/1, 74/2, 76/2;
+a. : 3/3 (d. : 3/4 >> 3/3), 65
+4. n. : 56/4; n.t. : 56/2, 56/3
+
+23.03.2022
+
+30.03.2022
+
+Source SILGENEVE PUBLIC, 14
