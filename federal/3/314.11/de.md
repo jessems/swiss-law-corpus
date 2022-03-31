@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220217/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220217-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 17. Februar 2022)
+vom 16. Januar 2019 (Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat,
 
@@ -401,8 +401,6 @@ Anhang 1
 | 340. Stehenbleiben mit einem Motorfahrzeug auf Autobahnen und Autostrassen, wenn das Motorfahrzeug auf dem Pannenstreifen oder auf einem Abstellplatz für Pannenfahrzeuge wegen Mangel an Treibstoff oder elektrischer Energie zum Stillstand gekommen ist (Art. 29 SVG) | 120 |
 | 341. Überfahren oder Überqueren einer Sicherheitslinie innerorts (Art. 34 Abs. 2 SVG und Art. 73 Abs. 6 Bst. a SSV) | 140 |
 | 342. Überfahren oder Überqueren einer Sperrfläche innerorts (Art. 27 Abs. 1 SVG und Art. 78 SSV) | 140 |
-| [tab] |  |
-| [tab] |  |
 | 4. Motorfahrzeugführerinnen und ‑führer, Bau- und Ausrüstungsvorschriften |  |
 | 400. Nichtmitführen |  |
 | 1. des Pannendreiecks (Art. 90 Abs. 2 VTS[^13]) | 40 |
@@ -444,10 +442,11 @@ Anhang 1
 | 601. Nichttragen des Schutzhelmes durch Personen auf Motorfahrrädern (Art. 3*b* Abs. 1 VRV) | 30 |
 | 602. Halten auf dem Fussgängerstreifen, wenn der Verkehr stockt (Art. 12 Abs. 3 VRV) | 20 |
 | 603. Unnötiges Laufenlassen des Motors eines stillstehenden Motorfahrrades (Art. 22 Abs. 1 und Art. 33 Bst. a VRV) | 20 |
-| 604. Fahren ohne Licht (Art. 41 Abs. 1 SVG, Art. 30 Abs. 1 und 39 Abs. 2 VRV) |  |
+| 604. Fahren ohne Licht (Art. 41 Abs. 1 SVG, Art. 30 Abs. 1 und 2 sowie 39 Abs. 2 VRV) |  |
 | 1. bei beleuchteter Strasse nachts | 40 |
 | 2. bei unbeleuchteter Strasse nachts | 60 |
 | 3. in einem beleuchteten Tunnel | 20 |
+| 4. tagsüber | 20 |
 | 605. 1. Unerlaubtes Befahren des Trottoirs (Art. 43 Abs. 2 SVG und 41 Abs. 2 VRV) | 40 |
 | 2. Behinderndes Befahren von Längsstreifen für Fussgänger (Art. 41 Abs. 3 VRV) | 40 |
 | 606. 1. Mitführen von Gegenständen, welche die Zeichengebung verunmöglichen (Art. 42 Abs. 2 VRV) | 20 |
@@ -509,6 +508,7 @@ Anhang 1
 | 3. von Markierungen (Art. 18 Abs. 3, 19 Abs. 2 Bst. a und d sowie 41 Abs. 3 VRV; Art. 34 Abs. 1, 78, 79 Abs. 3–5 und <br>79*a* SSV) | 20 |
 | 623. Nichtgewähren des Vortritts bei Fussgängerstreifen (Art. 33 SVG, Art. 6 Abs. 1 und 2 VRV) | 40 |
 | 624. Verwenden eines Telefons ohne Freisprecheinrichtung während der Fahrt (Art. 3 Abs. 1 VRV) | 40 |
+| 625. Überschreiten der allgemeinen oder signalisierten Höchstgeschwindigkeit durch Personen auf Motorfahrrädern nach Abzug der vom ASTRA festgelegten Geräte- und Messunsicherheit (Art. 27 Abs. 1 SVG, Art. 4*a* Abs. 1 und 42 Abs. 4 VRV, Art. 22 Abs. 1, 22*a*, 22*b* Abs. 2 und 22*c* Abs. 1 SSV) | 30 |
 | 7. Radfahrerinnen und Radfahrer sowie Führerinnen und Führer von Motorfahrrädern und Elektro-Rikschas, Bau- und Ausrüstungsvorschriften und administrative Bestimmungen |  |
 | 700. 1. … |  |
 | 2. Benützen eines Motorfahrrades oder einer Elektro-Rikscha ohne Kontrollschild oder ohne gültige Vignette bei bestehender Versicherung (Art. 90 und 94 Abs. 6 VZV; Art. 176 Abs. 4 VTS) | 60 |
@@ -524,6 +524,9 @@ Anhang 1
 | 2. fest angebrachte Rückstrahler (Art. 178*a* Abs. 2 und 217 Abs. 1 VTS) | 40 |
 | 3. den erforderlichen Rückspiegel bei Motorfahrrädern (Art. 179*b* Abs. 1 VTS) | 20 |
 | 704. Mangelhafter Zustand des Reifens (Art. 175 Abs. 1, 178 Abs. 2 und 214 Abs. 1 VTS) pro Rad | 20 |
+| [tab] |  |
+| [tab] |  |
+| [tab] |  |
 | 8. Mitfahrerinnen und Mitfahrer |  |
 | 800. Nichttragen |  |
 | 1. der Sicherheitsgurten durch die Mitfahrerin oder den Mitfahrer (Art. 3*a* Abs. 1 VRV) | 60 |
@@ -554,7 +557,6 @@ Anhang 1
 | 2. Behinderndes Benützen der für die Fussgänger bestimmten Verkehrsflächen (Art. 50 Abs. 2 VRV) | 20 |
 | 3. Behinderndes Benützen der Fahrbahn verkehrsarmer Nebenstrassen (Art. 50 Abs. 2 VRV) | 20 |
 | 4. Nichtbeachten des Signals «Verbot für fahrzeugähnliche Geräte» (2.15.3; Art. 19 Abs. 5 SSV) | 20 |
-| [tab] |  |
 | 5. Verwendung von fahrzeugähnlichen Geräten auf nicht zugelassenen Verkehrsflächen (Art. 50 Abs. 1 und 2 VRV) | 20 |
 | 6. Missachten des Vortritts der Fussgänger (Art. 50*a* Abs. 2 VRV) | 30 |
 
@@ -691,10 +693,8 @@ Anhang 2
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. … |  |
-| XVI. Covid-19-Verordnung besondere Lage vom 16. Februar 2022**<sup>[^39]</sup>** |  |
-| 16001. … | [tab] |
-| 16002.[^40] Missachtung der Pflicht zum Tragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs oder in öffentlich zugänglichen Innenräumen von Spitälern, Kliniken, Alters- und Pflegeheimen (Art. 9 i.V.m. Art. 3 Abs. 1 oder Art. 4 Abs. 1 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| **XVII.****Epidemiengesetz vom 28. September 2012**[^41]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^42] | [tab] |
+| XVI. … |  |
+| **XVII.**[^39]**Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^41] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
 | 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 
@@ -706,7 +706,7 @@ Anhang 3
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^43]
+…[^42]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -746,8 +746,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^36]: SR 923.0
 [^37]: V vom 24. Nov. 1993 zum Bundesgesetz über die Fischerei (SR 923.01)
 [^38]: SR 943.1
-[^39]: SR 818.101.26
-[^40]: In Kraft bis 31. März 2022 (AS 2022 97).
-[^41]: SR 818.101
-[^42]: SR 818.101.27
-[^43]: Die Änderungen können unter AS 2019 529 konsultiert werden.
+[^39]: Die beiden Einträge verfügen seit dem 1. Jan. 2023 über keine rechtliche Grundlage mehr. Siehe Art. 1 Abs. 1 Bst. a Ziff. 12a des Ordnungsbussengesetzes vom 18. März 2016 (SR 314.1; AS 2020 5821; 2021 878 Ziff. III 2).
+[^40]: SR 818.101
+[^41]: SR 818.101.27
+[^42]: Die Änderungen können unter AS 2019 529 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2022-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220217/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220217-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220401-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 17 febbraio 2022)
+del 16 gennaio 2019 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
@@ -397,7 +397,7 @@ Allegato 1
 | 336. Fermata, in caso di arresto della circolazione, all’intersezione sulla carreggiata usata dai veicoli che circolano in senso trasversale (art. 12 cpv. 3 ONC) | 60 |
 | 337. Inosservanza dell’obbligo di dare la precedenza sui passaggi pedonali (art. 33 LCStr, art. 6 cpv. 1 e 2 ONC) | 140 |
 | 338. Trasporto non ammesso di una persona su veicoli adibiti al trasporto di cose e su veicoli agricoli e forestali (art. 61 ONC) | 60 |
-| 339. Per una persona non disabile, circolare su un’area di traffico destinata ai pedoni con sedia a rotelle motorizzata o monopattino elettrico (art. 43*a* cpv. 1 ONC) | 40 |
+| 339. Per una persona non disabile, circolare su un’area di traffico destinata ai pedoni con sedia a rotelle motorizzata o monopattino autobilanciato (art. 43*a* cpv. 1 ONC) | 40 |
 | 340. Arrestarsi con un veicolo a motore su un’autostrada o semiautostrada, se il veicolo a motore si è fermato sulla corsia di emergenza o su un posto di fermata per veicoli di panna a causa della mancanza di carburante o di energia elettrica (art. 29 LCStr) | 120 |
 | 341. Oltrepassare o passare sopra una linea di sicurezza nelle località (art. 34 cpv. 2 LCStr e art. 73 cpv. 6 lett. a OSStr) | 140 |
 | 342. Oltrepassare o passare sopra una superficie vietata al traffico nelle località (art. 27 cpv. 1 LCStr e art. 78 OSStr) | 140 |
@@ -442,10 +442,11 @@ Allegato 1
 | 601. Omissione di portare il casco di protezione da parte di persone su ciclomotori (art. 3*b* cpv. 1 ONC) | 30 |
 | 602. Fermarsi su un passaggio pedonale in caso di arresto della circolazione (art. 12 cpv. 3 ONC) | 20 |
 | 603. Fare funzionare inutilmente il motore di un ciclomotore fermo (art. 22 cpv. 1 e art. 33 lett. a ONC) | 20 |
-| 604. Circolare a luci spente (art. 41 cpv. 1 LCStr, art. 30 cpv. 1 e 39 cpv. 2 ONC) |  |
+| 604. Circolare a luci spente (art. 41 cpv. 1 LCStr, art. 30 cpv. 1 e 2 e 39 cpv. 2 ONC) |  |
 | 1. di notte, su strada illuminata | 40 |
 | 2. di notte, su strada non illuminata | 60 |
 | 3. in galleria illuminata | 20 |
+| 4. di giorno | 20 |
 | 605. 1. Circolazione non autorizzata sul marciapiede (art. 43 cpv. 2 LCStr e art 41 cpv. 2 ONC) | 40 |
 | 2. Circolare sulle corsie pedonali longitudinali ostacolando il traffico pedonale (art. 41 cpv. 3 ONC) | 40 |
 | 606. 1. Trasporto di oggetti che impediscono di fare segnalazioni (art. 42 cpv. 2 ONC) | 20 |
@@ -507,6 +508,7 @@ Allegato 1
 | 3. la demarcazione (art. 18 cpv. 3, 19 cpv. 2 lett. a e d nonché 41 cpv. 3 ONC; art. 34 cpv. 1, 78, 79 cpv. 3-5 e 79*a* OSStr) | 20 |
 | 623. Inosservanza dell’obbligo di dare la precedenza sui passaggi pedonali (art. 33 LCStr, art. 6 cpv. 1 e 2 ONC) | 40 |
 | 624. Impiego, durante la guida, di un telefono senza dispositivo «mani libere» (art. 3 cpv. 1 ONC) | 40 |
+| 625. Superamento della velocità massima consentita o segnalata da parte di persone su ciclomotori, dopo la detrazione del margine di incertezza dovuto alla misura e agli apparecchi definito dall’USTRA (art. 27 cpv. 1 LCStr, art. 4*a*cpv. 1 e 42 cpv. 4 ONC, art. 22 cpv. 1, 22*a*, 22*b* cpv. 2 e 22*c* cpv. 1 OSStr) | 30 |
 | 7. Ciclisti, ciclomotoristi e conducenti di risciò elettrici; prescrizioni concernenti la costruzione e l’equipaggiamento e disposizioni amministrative |  |
 | 700. 1. ... |  |
 | 2. Uso di un ciclomotore o di un risciò elettrico senza targa o senza contrassegno valido benché sia stata stipulata l’assicurazione (art. 90 e 94 cpv. 6 OAC; art. 176 cpv. 4 OETV) | 60 |
@@ -688,10 +690,8 @@ Allegato 2
 | 14002. Offerta di merci o servizi la cui vendita nell’ambito del commercio ambulante infrange limitazioni o divieti (art. 14 cpv. 1 lett. e e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |
 | XV. ... |  |
-| XVI. Ordinanza COVID-19 situazione particolare del <br>16 febbraio 2022**[^39]** | [tab] |
-| 16001. *...* | [tab] |
-| 16002.[^40] Violazione dell’obbligo di portare una mascherina facciale in settori chiusi di veicoli del trasporto pubblico, in luoghi chiusi accessibili al pubblico di ospedali e cliniche nonché di case di cura e case per anziani (art. 9 in combinato disposto con l’art. 3 cpv. 1 o art. 4 cpv. 1 dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
-| **XVII.****Legge del 28 settembre 2012**[^41]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 traffico internazionale viaggiatori del 23 giugno 2021**[^42] | [tab] |
+| XVI. ... | [tab] |
+| [tab]**XVII.**[^39]**Legge del 28 settembre 2012**[^40]**sulle epidemie (LEp) in combinato disposto con l’ordinanza COVID-19 traffico internazionale viaggiatori del 23 giugno 2021**[^41] | [tab] |
 | 17001. Mancata attestazione di un’analisi di biologia molecolare per il <br>SARS-CoV-2 o di un test rapido SARS-CoV-2 per uso professionale con risultato negativo all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp in combinato disposto con l’art. 8 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 200 |
 | 17002. Dati di contatto errati o mancanti all’entrata in Svizzera (art. 83 cpv. 1 lett. k LEp e art. 3 cpv. 1 dell’ordinanza COVID-19 traffico internazionale viaggiatori) | 100 |
 
@@ -703,7 +703,7 @@ Allegato 3
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^43]
+...[^42]
 
 [^1]: RS 314.1
 [^2]: RS 741.01
@@ -743,8 +743,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^36]: RS 923.0
 [^37]: O del 24 nov. 1993 concernente la legge federale sulla pesca (RS 923.01).
 [^38]: RS 943.1
-[^39]: RS 818.101.26
-[^40]: In vigore fino al 31 mar. 2022 (RU 2022 97).
-[^41]: RS 818.101
-[^42]: RS 818.101.27
-[^43]: Le mod. possono essere consultate alla RU 2019 529.
+[^39]: Le due voci sono prive di base giuridica dal 1° gennaio 2023. Cfr. art. 1 cpv. 1 let. a n. 12a della legge sulle multe disciplinari del 18 marzo 2016 (RS 314.1; RU 2020 5821; 2021 878 n. III 2).
+[^40]: RS 818.101
+[^41]: RS 818.101.27
+[^42]: Le mod. possono essere consultate alla RU 2019 529.
