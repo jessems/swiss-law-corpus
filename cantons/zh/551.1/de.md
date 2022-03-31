@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211945/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215037/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ schaffen, sich dafür zusammenschliessen oder mit anderen Gemeinden Polizeien25
 zusammenarbeiten, die über eine eigene Polizei verfügen.
 2 Der Gemeindevorstand ist für die Ortspolizei zuständig. Die Gemeinde regelt ihr Polizeirecht in einem Gemeindeerlass.20
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 1
 
@@ -133,7 +133,7 @@ B. Kantonspolizei
 Aufgaben
 Zürich und Winterthur.
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 3
 
@@ -155,7 +155,7 @@ Aufgaben
 
 § 14. 1 Ausserhalb der Städte Zürich und Winterthur nimmt allein
 die Kantonspolizei polizeiliche Notrufe entgegen und ordnet die erforderlichen Massnahmen an.
-2 Die Kantonspolizei betreibt die Polizeigefängnisse.
+2 Die Kantonspolizei betreibt die Polizeigefängnisse. Der Regierungsrat kann den Betrieb einer anderen Verwaltungseinheit übertragen.27
 3 Sie ist erste Ansprechpartnerin der Sicherheitsorgane der Bundesverwaltung.
 4 Sie nimmt ausserhalb der Städte Zürich und Winterthur folgende
 sicherheitspolizeiliche Aufgaben wahr:
@@ -179,7 +179,6 @@ a. der Autobahnen und Autostrassen,
 b. des Eisenbahnverkehrs,
 c. der Gewässer. Auf dem Gebiet der Stadt Zürich kann auch die
 Stadtpolizei Zürich ohne Abgeltung durch den Kanton seepolizeiliche Aufgaben wahrnehmen.
-
 4
 
 Polizeiorganisationsgesetz (POG)
@@ -223,7 +222,7 @@ Aufgaben
 a. kriminalpolizeiliche Aufgaben im Rahmen der Grundversorgung,
 b. weitere verkehrspolizeiliche Aufgaben, vorbehältlich jener gemäss
 § 15 Abs. 1.
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 5
 
@@ -317,7 +316,7 @@ tonspolizei und der kommunalen Polizei.
 2 Bei Einsätzen in den Städten Zürich und Winterthur wird das
 Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 7
 
@@ -410,7 +409,7 @@ geltenden
 sung vom 27. Januar 2003, wird wie folgt geändert: . . .10
 Rechts
 
-1. 1. 22 - 115
+1. 4. 22 - 116
 
 9
 
@@ -477,6 +476,8 @@ seit 1. Januar 2022.
 seit 1. Januar 2022.
 26 Aufgehoben durch G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft
 seit 1. Januar 2022.
-1. 1. 22 - 115
+27 Fassung gemäss G vom 4. Oktober 2021 (OS 77, 165; ABl 2021-05-14). In Kraft
+seit 1. April 2022.
+1. 4. 22 - 116
 
 11
