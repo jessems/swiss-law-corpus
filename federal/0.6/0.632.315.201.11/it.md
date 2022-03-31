@@ -4,8 +4,8 @@ sr: "0.632.315.201.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/25-2"
 title: "Accordo in forma di scambio di lettere del 19 giugno 2000 tra la Confederazione Svizzera e la Repubblica di Macedonia relativo al commercio dei prodotti agricoli (con all.)"
 lang: "it"
-version: "2002-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25-2/20020501/it/xml/fedlex-data-admin-ch-eli-cc-2004-25-2-20020501-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/25-2/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2004-25-2-20220401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,28 +13,28 @@ format: "akn"
 
 RU **2004** 400; FF **2001** 852
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo
 
 in forma di scambio di lettere <br>tra la Confederazione Svizzera e la Repubblica <br>di Macedonia relativo al commercio dei prodotti agricoli
 
-Concluso a Zurigo il 19 giugno 2000 <br>Approvato dall’Assemblea federale il 14 marzo 2001[^2] <br>Entrato in vigore il 1° maggio 2002
+Concluso a Zurigo il 19 giugno 2000 <br>Approvato dall’Assemblea federale il 14 marzo 2001[^1] <br>Entrato in vigore il 1° maggio 2002
 
-(Stato 1° maggio 2002)
+(Stato 1° aprile 2022)
 
 | Milijana B. Danevska <br>Capo della Delegazione macedone |  |
 |---|---|
 |  | Signor Pascal Couchepin <br>Capo della Delegazione svizzera |
 |  | Zurigo, 19 giugno 2000 |
 
-Pregiato signor Couchepin,
+Pregiato Signor Couchepin,
 
 In data odierna accuso ricevuta della Sua lettera dal seguente tenore:
 
 «Stimata signora Danevska,
 
-Mi pregio riferirmi alle trattative sull’Accordo applicabile al commercio di prodotti agricoli tra la Confederazione Svizzera (di seguito: Svizzera) e la Repubblica di Macedonia (di seguito: Macedonia) svoltesi nel quadro dei negoziati per la conclusione di un Accordo di libero scambio tra gli Stati dell’AELS e la Macedonia[^3] e aventi per oggetto segnatamente l’applicazione dell’articolo 12 di questo Accordo.
+Mi pregio riferirmi alle trattative sull’Accordo applicabile al commercio di prodotti agricoli tra la Confederazione Svizzera (di seguito: Svizzera) e la Repubblica di Macedonia (di seguito: Macedonia) svoltesi nel quadro dei negoziati per la conclusione di un Accordo di libero scambio tra gli Stati dell’AELS e la Macedonia[^2] e aventi per oggetto segnatamente l’applicazione dell’articolo 12 di questo Accordo.
 
 Con la presente, Le comunico i risultati delle trattative:
 
@@ -45,7 +45,7 @@ Con la presente, Le comunico i risultati delle trattative:
 
 La Svizzera e la Macedonia esamineranno inoltre le difficoltà che potranno insorgere nel reciproco scambio di prodotti agricoli, impegnandosi a trovare soluzioni adeguate. Entrambi gli Stati si adoperano altresì per promuovere una progressiva liberalizzazione dello scambio di prodotti agricoli nell’ambito delle rispettive politiche agricole e degli impegni internazionali da essi sottoscritti.
 
-Il presente Accordo si applica parimenti al Principato del Liechtenstein fintanto che questo Paese sarà legato alla Confederazione Svizzera dal Trattato di unione doganale del 29 marzo 1923[^4].
+Il presente Accordo si applica parimenti al Principato del Liechtenstein fintanto che questo Paese sarà legato alla Confederazione Svizzera dal Trattato di unione doganale del 29 marzo 1923[^3].
 
 Il presente Accordo sarà approvato dalle Parti contraenti secondo le rispettive procedure. Entrerà in vigore o sarà applicato provvisoriamente alla stessa data dell’Accordo tra gli Stati dell’AELS e la Macedonia.
 
@@ -63,7 +63,6 @@ Gradisca, pregiato signor Couchepin, l’espressione della mia alta considerazio
 |---|---|
 |  | Milijana B. Danevska |
 
-[^1]: Traduzione dal testo originale inglese.
-[^2]: Art. 1 cpv. 1 lett. b del DF del 14 mar. 2001 (RU 2004 363)
-[^3]: RS 0.632.315.201.1
-[^4]: RS 0.631.112.514
+[^1]: Art. 1 cpv. 1 lett. b del DF del 14 mar. 2001 (RU 2004 363).
+[^2]: RS 0.632.315.201.1
+[^3]: RS 0.631.112.514
