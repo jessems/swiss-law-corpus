@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/212968/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/227359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über die Zuständigkeit für die Genehmigung von
 Gemeindenormen
-Vom 24. Oktober 2017 (Stand 1. Januar 2018)
-
+Vom 24. Oktober 2017 (Stand 1. April 2022)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 168 Absatz 2 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz), *
 beschliesst:
@@ -161,8 +160,10 @@ e.
 Reklamen,
 f.
 Parkieren,
+*
 g.
-Einbürgerung.
+Einbürgerung,
+h. * Stiftungsaufsicht.
 § 7
 Bildungs-, Kultur- und Sportdirektion
 1
@@ -230,6 +231,26 @@ geändert
 
 GS 2017.086
 
+13.04.2021
+
+01.04.2022
+
+§ 6 Abs. 1, lit. g.
+
+geändert
+
+GS 2021.039
+
+13.04.2021
+
+01.04.2022
+
+§ 6 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2021.039
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.055
@@ -268,6 +289,26 @@ Ingress
 geändert
 
 GS 2017.086
+
+§ 6 Abs. 1, lit. g.
+
+13.04.2021
+
+01.04.2022
+
+geändert
+
+GS 2021.039
+
+§ 6 Abs. 1, lit. h.
+
+13.04.2021
+
+01.04.2022
+
+eingefügt
+
+GS 2021.039
 
 * Änderungstabellen am Schluss des Erlasses
 
