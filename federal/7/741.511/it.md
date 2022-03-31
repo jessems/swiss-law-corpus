@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220101-it-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20220401/it/xml/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20220401-it-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente l’approvazione del tipo <br>di veicoli stradali
 
 (OATV)
 
-del 19 giugno 1995 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 19 giugno 1995 (Stato 1° aprile 2022)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 12, 103, 104*d*capoverso 5 e 106 della legge federale del<br>19 dicembre 1958[^1] sulla circolazione stradale (LCSTr),[^2]
+visti gli articoli 12, 103, 104*d*capoverso 5 e 106 della legge federale <br>del 19 dicembre 1958[^1] sulla circolazione stradale (LCSTr),[^2]
 
 ordina:
 
@@ -444,7 +444,7 @@ Sottostanno all’approvazione del tipo i veicoli e oggetti seguenti, fabbricati
   - – ciclomotori leggeri;
   - – sedie a rotelle con dispositivo di propulsione elettrica e una velocità massima di 10 km/h.
 
-## 2 Sistemi di veicoli, parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione per gli utenti dei veicoli<br>(art. 4 cpv. 7)
+## 2 Sistemi di veicoli, parti staccate di veicoli, accessori d’equipaggiamento e dispositivi di protezione per gli utenti dei veicoli (art. 4 cpv. 7)
 
 - Per l’uso internazionale, il richiedente può chiedere in qualsiasi momento un’approvazione del tipo UNECE, se l’oggetto è stato esaminato secondo la regolamentazione UNECE e la Svizzera ha ratificato il corrispondente regolamento.
 - 2.1
@@ -520,28 +520,29 @@ Allegato 3
 |---|---|---|
 |  | L’emolumento ammonta a: |  |
 |  |  | Fr. |
-| 1.1 | trattamento amministrativo | 200.– |
-| 1.2 | rilascio dell’approvazione del tipo o della scheda tecnica | 100.– |
-| 1.3 | carta supplementare, complementi, aggiunte e correzioni | 200.– |
-| 2 | ... |  |
+| 1.1 | trattamento amministrativo | 200.— |
+| 1.2 | rilascio dell’approvazione del tipo o della scheda tecnica | 100.— |
+| 1.3 | carta supplementare, complementi, aggiunte e correzioni | 200.— |
+| 2 | … |  |
 | 3 | Emolumenti suppletivi per l’approvazione del tipo di veicoli e telai |  |
 |  | L’emolumento suppletivo ammonta per ogni veicolo immatricolato: |  |
 | 3.1 | Autoveicoli | 5.50 |
-| 3.2 | Rimorchi, motoveicoli e altri veicoli a motore | 4.– |
+| 3.2 | Rimorchi, motoveicoli e altri veicoli a motore | 4.— |
 | 3.3 | Ciclomotori e veicoli equiparati ai ciclomotori | 1.50 |
 |  | Come prova dell’avvenuto pagamento dell’emolumento suppletivo per veicoli a motore e rimorchi serve una marca di controllo che il titolare dell’approvazione del tipo (secondo l’allegato 1 n. 1.1) deve incollare sul rapporto d’esame per veicoli. Rapporti d’esame senza marca di controllo sono respinti. Per approvazioni del tipo eseguite volontariamente, non è necessario incollare la marca di controllo sul rapporto d’esame. L’emolumento suppletivo per ciclomotori e per i veicoli equiparati ai ciclomotori è riscosso dal servizio di omologazione presso il titolare dell’approvazione del tipo sulla base di apposite liste (art. 92 cpv. 4 OAC[^94]). L’Ufficio federale può consultare la dichiarazione doganale. |  |
-|  |  | Fr. |
 | 4 | Emolumenti per le approvazioni del tipo di parti staccate di veicoli, sistemi di veicoli, accessori d’equipaggiamento e dispositivi di protezione |  |
 |  | L’emolumento ammonta a: |  |
-| 4.1 | Approvazioni del tipo con validità nazionale | 100.– |
-| 4.2 | Approvazioni del tipo con validità internazionale | 300.– |
+|  |  | Fr. |
+| 4.1 | Approvazioni del tipo con validità nazionale | 100.— |
+| 4.2 | Approvazioni del tipo con validità internazionale | 300.— |
 | 4.3 | Elaborazione di un set dati di silenziatori di sostituzione e catalizzatori di sostituzione con una valutazione della conformità o una certificazione della conformità oppure con un’approvazione equivalente secondo la legislazione svizzera al fine di registrarlo sull’approvazione del tipo |  |
-|  | Per approvazione del tipo elaborata | 50.– |
+|  | Per approvazione del tipo elaborata | 50.— |
 | 5 | Emolumenti in funzione del tempo impiegato |  |
 |  | Per l’esame amministrativo di giustificativi e documenti l’emolumento varia tra 70 e 120 franchi per ora di lavoro impiegata. Esso dipende dal volume e dalla difficoltà del lavoro e si applica alle prestazioni che non corrispondono al volume ordinario dell’esame. |  |
 | 6 | Emolumenti per l’esame della conformità |  |
 |  | L’emolumento ammonta a: |  |
-| 6.1 | Forfait per esami della conformità della durata fino a 4 ore | 500.– |
+| 6.1 | Forfait per esami della conformità della durata fino a 4 ore | 500.— |
+| 6.2 | Per ogni ulteriore ora iniziata | 100.— |
 
 Allegato 4
 
@@ -576,9 +577,9 @@ Allegato 5
 [^27]: Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 [^28]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° gen. 2003 (RU 2002 3310).
 [^29]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-[^30]: Abrogato dal n. II 9 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, con effetto dal 1° gen. 2019 (RU 2018 4997).
+[^30]: Abrogato dall’all. 4 n. II 9 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, con effetto dal 1° gen. 2019 (RU 2018 4997).
 [^31]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
-[^32]: Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
+[^32]: Nuovo testo giusta l’all. 4 n. II 9 dell’O del 30 nov. 2018 concernente il sistema d’informazione sull’ammissione alla circolazione, in vigore dal 1° gen. 2019 (RU 2018 4997).
 [^33]: Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000 (RU 2000 2291).
 [^34]: Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 [^35]: Nuovo testo giusta il n. I dell’O del 6 set. 2000, in vigore dal 1° ott. 2000 (RU 2000 2291).
