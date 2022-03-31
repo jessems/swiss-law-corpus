@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "161"
 title: "Verordnung zum Gesetz über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/185740/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/215025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10721"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über den Finanzhaushalt der
 Gemeinden
 (FHGV)
-vom 10. Januar 2017 (Stand 1. Januar 2018)
+vom 10. Januar 2017 (Stand 1. April 2022)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 7, 23 Absatz 2, 24 Absatz 2, 54 Absatz 2 und 70 des Gesetzes über
@@ -88,22 +88,19 @@ Bandbreiten der Finanzkennzahlen
 Für die Finanzkennzahlen gelten die folgenden Bandbreiten:
 a.
 Der Nettoverschuldungsquotient soll 150 Prozent nicht übersteigen.
-b.
-Der Selbstfinanzierungsgrad soll im Durchschnitt von fünf Jahren mindestens
-80 Prozent erreichen, wenn die Nettoschuld pro Einwohner und Einwohnerin
-mehr als das kantonale Mittel beträgt.
+b. * Der Selbstfinanzierungsgrad in der Jahresrechnung soll im Durchschnitt von fünf
+Jahren (Rechnungsjahr und vier Vorjahre) mindestens 80 Prozent erreichen, wenn
+die Nettoschuld pro Einwohner und Einwohnerin mehr als 1500 Franken beträgt.
+Im Aufgaben- und Finanzplan soll der Selbstfinanzierungsgrad im Durchschnitt
+des Budgetjahres und der drei Planjahre mindestens 80 Prozent erreichen, wenn
+die Nettoschuld pro Einwohner und Einwohnerin mehr als 1500 Franken beträgt.
 c.
 Der Zinsbelastungsanteil soll 4 Prozent nicht übersteigen.
-d.
-Die Nettoschuld in Franken pro Einwohner und Einwohnerin soll das Zweifache
-des kantonalen Mittels nicht übersteigen.
-e.
-Die Nettoschuld ohne Spezialfinanzierungen in Franken pro Einwohner und
-Einwohnerin soll das Zweifache des kantonalen Mittels nicht übersteigen.
-f.
-Der Selbstfinanzierungsanteil soll sich auf mindestens 10 Prozent belaufen, wenn
-die Nettoschuld pro Einwohner und Einwohnerin mehr als das kantonale Mittel
-beträgt.
+d. * Die Nettoschuld pro Einwohner und Einwohnerin soll 2500 Franken nicht übersteigen.
+e. * Die Nettoschuld ohne Spezialfinanzierungen pro Einwohner und Einwohnerin soll
+3000 Franken nicht übersteigen.
+f. * Der Selbstfinanzierungsanteil soll sich auf mindestens 10 Prozent belaufen, wenn
+die Nettoschuld pro Einwohner und Einwohnerin mehr als 1500 Franken beträgt.
 g.
 Der Kapitaldienstanteil soll 15 Prozent nicht übersteigen.
 h.
@@ -116,14 +113,14 @@ Nachweis der gesunden Entwicklung des Finanzhaushaltes
 Im Aufgaben- und Finanzplan hat der Gemeinderat die gesunde Entwicklung des Finanzhaushaltes insbesondere mit den Finanzkennzahlen gemäss § 2 nachzuweisen.
 1
 
+Nr. 161
+
+3
+
 2
 
 Wenn die Bandbreiten der Finanzkennzahlen gemäss § 3 nicht eingehalten werden, hat
 der Gemeinderat die Abweichungen zu begründen und nötigenfalls Korrekturmassnahmen umzusetzen beziehungsweise aufzuzeigen.
-
-Nr. 161
-
-3
 
 2.2 Aufgaben- und Finanzplan
 § 5
@@ -171,13 +168,15 @@ Personalausgaben für die bestehenden Anstellungen und für die Wiederbesetzung
 vakanter Stellen,
 b.
 Ausgaben, für die aufgrund von § 15 Absatz 1 des Gesetzes eine Kreditüberschreitung bewilligt werden könnte,
-c.
-weitere Ausgaben, wenn ohne ihre Tätigung der Gemeinde wirtschaftliche Nachteile erwachsen oder gegen den Grundsatz von Treu und Glauben verstossen würde.
 1
 
 4
 
 Nr. 161
+
+c.
+
+weitere Ausgaben, wenn ohne ihre Tätigung der Gemeinde wirtschaftliche Nachteile erwachsen oder gegen den Grundsatz von Treu und Glauben verstossen würde.
 
 2.3.2 Nachtragskredit, Kreditüberschreitung und
 Kreditübertragung
@@ -225,16 +224,17 @@ Für die Übertragung nicht beanspruchter Mittel auf die neue Rechnung ist der G
 2.4 Berichterstattung
 § 12
 1
-2
 
 Verfahren
 Der Gemeinderat legt den Jahresbericht spätestens im Juni zur Genehmigung vor.
 
-Die Jahresrechnung stellt die Rechnungswerte pro Aufgabenbereich den Budgetkrediten, ergänzt um Nachtragskredite und Kreditübertragungen, gegenüber.
-
 Nr. 161
 
 5
+
+2
+
+Die Jahresrechnung stellt die Rechnungswerte pro Aufgabenbereich den Budgetkrediten, ergänzt um Nachtragskredite und Kreditübertragungen, gegenüber.
 
 § 13
 
@@ -280,15 +280,15 @@ Unter Risiken werden Ereignisse und Entwicklungen verstanden, die mit einer gewi
 Die Gemeinden identifizieren und überprüfen periodisch ihre Risiken, bewerten sie
 hinsichtlich ihrer Eintretenswahrscheinlichkeit sowie ihres Schadensausmasses und ergreifen geeignete Massnahmen zu ihrer Bewältigung.
 
+6
+
+Nr. 161
+
 § 17
 
 Internes Kontrollsystem
 Die Gemeinden sind verpflichtet, ihr internes Kontrollsystem (IKS) angemessen zu dokumentieren.
 1
-
-6
-
-Nr. 161
 
 2.7 Steuerung von Organisationen mit kommunaler
 Beteiligung
@@ -333,9 +333,13 @@ Nicht als Ausgabe gelten Anlagen. Anlagen sind Finanzvorfälle, denen ein frei r
 § 20
 
 Grundsatz der Einheit der Materie
-Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnung, ist
-eine einzige Ausgabenbewilligung einzuholen.
+Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnung,
+ist eine einzige Ausgabenbewilligung einzuholen.
 1
+
+Nr. 161
+
+7
 
 § 21
 
@@ -343,18 +347,12 @@ Bestimmung der Ausgabenhöhe
 In die Ausgabe werden eingerechnet:
 a.
 alle nach der Beschlussfassung zum geplanten Vorhaben anfallenden Aufwendungen, wie Landerwerb, Baukosten einschliesslich Kosten für Provisorien, Rückbauten von Mietobjekten, die für den sachgemässen Gebrauch erforderlichen Ausstattungen sowie Steuern, Abgaben und Reserven für Unvorhergesehenes,
-1
-
-Nr. 161
-
-7
-
 b.
-
 vor der Beschlussfassung angefallene Aufwendungen, wenn sie aufgrund dieser
 Verordnung aktiviert werden müssen.
 2
 Der interne Aufwand für ein Vorhaben wird nicht in die Ausgabe eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von kommunalen Angestellten.
+1
 
 § 22
 
@@ -367,8 +365,9 @@ Eine Ausgabe ist gebunden, wenn sie durch einen Rechtssatz prinzipiell und dem U
 Eine Ausgabe ist ferner gebunden, wenn anzunehmen ist, dass die Stimmberechtigten
 oder das Gemeindeparlament mit einem vorausgehenden Grunderlass auch die aus ihm
 folgenden Aufwendungen gebilligt hätten, falls ein entsprechendes Bedürfnis voraussehbar war oder falls es gleichgültig ist, welche Sachmittel zur Erfüllung der mit dem
-Grunderlass übernommenen Ausgaben gewählt werden. Besteht jedoch in Bezug auf den
-Umfang der Ausgabe, den Zeitpunkt ihrer Vornahme oder anderer Modalitäten eine verhältnismässig grosse Handlungsfreiheit, so ist auch beim Vorliegen eines solchen
+Grunderlass übernommenen Ausgaben gewählt werden. Besteht jedoch in Bezug auf
+den Umfang der Ausgabe, den Zeitpunkt ihrer Vornahme oder anderer Modalitäten eine
+verhältnismässig grosse Handlungsfreiheit, so ist auch beim Vorliegen eines solchen
 Grunderlasses von einer freibestimmbaren Ausgabe auszugehen.
 
 3.2 Ausgabenbewilligung
@@ -392,15 +391,16 @@ und den Verzicht auf Verjährungseinreden von den Ausgabenbefugnissen abweichend
 spezielle Zuständigkeiten vorsehen.
 1
 
-§ 25
-
-Umsetzung von Ausgabenbewilligungen
-Die Gemeinde kann für den Abschluss von Verträgen zur Umsetzung von erteilten Ausgabenbewilligungen von den Ausgabenbefugnissen abweichende spezielle Zuständigkeiten vorsehen.
-1
-
 8
 
 Nr. 161
+
+§ 25
+
+Umsetzung von Ausgabenbewilligungen
+Die Gemeinde kann für den Abschluss von Verträgen zur Umsetzung von erteilten
+Ausgabenbewilligungen von den Ausgabenbefugnissen abweichende spezielle Zuständigkeiten vorsehen.
+1
 
 3.3 Sonder- und Zusatzkredit
 § 26
@@ -426,8 +426,7 @@ Statistik berechnet.
 
 2
 
-Für die Zeitspanne zwischen Vertragsabschluss und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren Übernahme sich die Gemeinde vertraglich
-verpflichtet hat.
+Für die Zeitspanne zwischen Vertragsabschluss und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren Übernahme sich die Gemeinde vertraglich verpflichtet hat.
 
 4 Rechnungslegung
 4.1 Jahresrechnung
@@ -442,6 +441,10 @@ Vorräte sind zu Herstellkosten oder Anschaffungskosten zu bewerten. Wenn der Ve
 
 Angefangene Arbeiten sind zu Herstellkosten zu bewerten.
 
+Nr. 161
+
+9
+
 § 29
 
 Verkehrswertanpassungen im Finanzvermögen
@@ -452,10 +455,6 @@ Verkehrswertanpassungen von Anlagen im Finanzvermögen sind in der Erfolgsrechnu
 
 Sachanlagen des Finanzvermögens werden mindestens alle vier Jahre neu bewertet.
 Gleichartige Immobilien sind gleichzeitig neu zu bewerten.
-
-Nr. 161
-
-9
 
 § 30
 
@@ -508,6 +507,10 @@ Werden mit Aktivdarlehen öffentliche Aufgaben erfüllt und erzielt der Empfäng
 die Empfängerin dabei Zinsersparnisse, wird der Zinsausfall als Transferaufwand verbucht.
 1
 
+10
+
+Nr. 161
+
 § 34
 
 Investitionsbeiträge
@@ -521,10 +524,6 @@ eine Rückforderung rechtlich durchsetzbar ist.
 Ist eine Zweckentfremdung des Investitionsgutes ausgeschlossen, wird der Beitrag aktiviert, wenn die Voraussetzungen von § 56 Absatz 1 des Gesetzes erfüllt sind.
 1
 
-10
-
-Nr. 161
-
 3
 
 Aktivierte Investitionsbeiträge werden über die Nutzungsdauer des finanzierten Investitionsgutes abgeschrieben.
@@ -536,8 +535,8 @@ Investitionsbeiträge von Dritten werden bei den entsprechenden Aktiven in Abzug
 
 Übertragung von Anlagen in das Verwaltungsvermögen
 Die Übertragung von Anlagen in das Verwaltungsvermögen erfolgt grundsätzlich zum
-Buchwert. Wenn seit dem letzten Abschlussstichtag offensichtliche erhebliche Wertänderungen stattgefunden haben, ist eine Neubewertung durchzuführen. Der Entscheid über
-die Neubewertung liegt beim Gemeinderat oder einer Stelle der kommunalen Verwaltung, sofern diese in einem rechtsetzenden Erlass als zuständig erklärt wurde.
+Buchwert. Wenn seit dem letzten Abschlussstichtag offensichtliche erhebliche Wertänderungen stattgefunden haben, ist eine Neubewertung durchzuführen. Der Entscheid
+über die Neubewertung liegt beim Gemeinderat oder einer Stelle der kommunalen Verwaltung, sofern diese in einem rechtsetzenden Erlass als zuständig erklärt wurde.
 1
 
 § 36
@@ -575,13 +574,14 @@ Anlagekategorien gemäss Anhang 1 dieser Verordnung.
 2
 
 Eine abweichende Nutzungsdauer ist zulässig, wenn übergeordnetes Recht dies verlangt oder die effektive Lebensdauer einer Anlage kürzer ist als im Anhang 1 vorgesehen. Solche Abweichungen sind im Anhang zur Jahresrechnung zu kommentieren.
-3
-
-Abschreibungen sind erstmals im Jahr nach der Inbetriebnahme einer Anlage vorzunehmen.
 
 Nr. 161
 
 11
+
+3
+
+Abschreibungen sind erstmals im Jahr nach der Inbetriebnahme einer Anlage vorzunehmen.
 
 § 39
 
@@ -635,13 +635,12 @@ Erträge der Steuern des laufenden Jahres, der Sondersteuern auf Kapitalauszahlu
 der Nachträge aus früheren Jahren, der Quellensteuern sowie der Nachsteuern und Steuerstrafen.
 1
 
+12
 2
 
-Alle Steuererträge sind nach dem Soll-Prinzip zu verbuchen.
-
-12
-
 Nr. 161
+
+Alle Steuererträge sind nach dem Soll-Prinzip zu verbuchen.
 
 § 43
 
@@ -688,7 +687,6 @@ Kostenträgerrechnung.
 4
 Die Leistungen sind in Kostenträgern abzubilden und weisen die Vollkosten aus. Das
 Endergebnis der Kostenrechnung entspricht jenem der Finanzbuchhaltung.
-
 3
 
 SRL Nr. 610
@@ -738,7 +736,8 @@ den vorgegebenen Kostenstellen und Kostenträgern für die statistische Erhebung
 1
 
 Die Gemeinden stellen der Lustat Statistik Luzern die notwendigen Daten gemäss den
-Vorgaben der Verordnung über die Gemeindefinanzstatistik vom 3. März 20095 zur Verfügung.
+Vorgaben der Verordnung über die Gemeindefinanzstatistik vom 3. März 20095 zur
+Verfügung.
 
 4
 5
@@ -790,18 +789,38 @@ Nr. 161
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 3 Abs. 1, b.
+§ 3 Abs. 1, d.
+§ 3 Abs. 1, e.
+§ 3 Abs. 1, f.
 
 Beschlussdatum
 10.01.2017
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
 
 Inkrafttreten
 01.01.2018
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2017-006
+G 2022-013
+G 2022-013
+G 2022-013
+G 2022-013
 
 16
 
@@ -810,18 +829,38 @@ Nr. 161
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 10.01.2017
+08.03.2022
+08.03.2022
+08.03.2022
+08.03.2022
 
 Inkrafttreten
 01.01.2018
+01.04.2022
+01.04.2022
+01.04.2022
+01.04.2022
 
 Element
 Erlass
+§ 3 Abs. 1, b.
+§ 3 Abs. 1, d.
+§ 3 Abs. 1, e.
+§ 3 Abs. 1, f.
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2017-006
+G 2022-013
+G 2022-013
+G 2022-013
+G 2022-013
 
 Nr. 161-A1
 
