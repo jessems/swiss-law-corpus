@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Vertrag vom 11. April 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein (mit Vereinb.)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220101-de-xml-1.xml"
+version: "2022-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Bereinigt durch Notenaustausch vom 28. September 2006
 
 Rückwirkend in Kraft getreten am 1. Januar 2006
 
-(Stand am 1. Januar 2022)
+(Stand am 1. April 2022)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
@@ -238,7 +238,7 @@ Anlage IV
 
 | Schweiz *(gemäss statistischem Lexikon)* | 71 555 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Bau und Infrastruktur)* | 401 |  |
+| Liechtenstein *(gemäss Amt für Tiefbau und Geoinformation)* | 401 |  |
 | Total beider Länder | 71 956 |  |
 | Anteil FL | 401 : 71 956 × 100 | 0,558 % |
 
