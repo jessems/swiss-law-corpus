@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250.1"
 title: "Dekret zum Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188865/de"
+version: "2022-04-01"
+source: "https://www.lexfind.ch/tolv/222221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3842"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Dekret
 zum Einführungsgesetz zur Schweizerischen
 Strafprozessordnung (Dekret EG StPO)
-Vom 15. April 2010 (Stand 1. Juli 2020)
-
+Vom 15. April 2010 (Stand 1. April 2022)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 3 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) sowie § 10 Abs. 2 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung vom 12. März 20092), *
@@ -28,9 +27,8 @@ Anzahl Staatsanwältinnen und Staatsanwälte (= Sollstellen)
 Die Staatsanwaltschaft besteht aus:
 a.
 der Ersten Staatsanwältin oder dem Ersten Staatsanwalt;
-b.
-6 Leitenden Staatsanwältinnen oder Leitenden Staatsanwälten;
-c. * 34,5 Sollstellen für weitere ordentliche Staatsanwältinnen und ordentliche
+b. * 4 Leitenden Staatsanwältinnen oder Leitenden Staatsanwälten;
+c. * 36,5 Sollstellen für weitere ordentliche Staatsanwältinnen und ordentliche
 Staatsanwälte.
 § 2*
 
@@ -56,8 +54,8 @@ GS 37.0114
 
 2
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -136,6 +134,36 @@ Anhang 1
 Inhalt geändert
 
 GS 2020.051
+
+24.02.2022
+
+01.04.2022
+
+§ 1 Abs. 1, lit. b.
+
+geändert
+
+GS 2022.035
+
+24.02.2022
+
+01.04.2022
+
+§ 1 Abs. 1, lit. c.
+
+geändert
+
+GS 2022.035
+
+24.02.2022
+
+01.04.2022
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2022.035
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -148,7 +176,7 @@ GS 37.0114
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -176,6 +204,16 @@ geändert
 
 GS 2014.048
 
+§ 1 Abs. 1, lit. b.
+
+24.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.035
+
 § 1 Abs. 1, lit. c.
 
 28.11.2019
@@ -185,6 +223,16 @@ GS 2014.048
 geändert
 
 GS 2020.051
+
+§ 1 Abs. 1, lit. c.
+
+24.02.2022
+
+01.04.2022
+
+geändert
+
+GS 2022.035
 
 §2
 
@@ -226,14 +274,25 @@ Inhalt geändert
 
 GS 2020.051
 
+Anhang 1
+
+24.02.2022
+
+01.04.2022
+
+Inhalt geändert
+
+GS 2022.035
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0114
 
+Vademecum SGS 250.1
+
 Erlasstitel:
 
-Dekret zum Einführungsgesetz zur Schweizerischen
-Strafprozessordnung (Dekret EG StPO)
+Dekret zum Einführungsgesetz zur Schweizerischen Strafprozessordnung (Dekret EG StPO)
 
 SGS-Nr.
 
@@ -243,17 +302,19 @@ GS-Nr.
 
 37.0114
 
-Erlassdatum 15. April 2010 (LRV 2010/060)
+Erlassdatum
+
+15.04.2010 (2010/060, Bestimmung der Anzahl der weiteren ordentlichen Staatsanwälte und Staatsanwältinnen)
+
 In Kraft seit
 
-1. Januar 2011
+01.01.2011
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
-Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu
-finden sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
@@ -261,15 +322,16 @@ GS-Nr.
 
 In Kraft seit Bemerkungen
 
-28.11.2019
+24.02.2022 2022.035
 
-2020.051
+01.04.2022 2022/21, Anpassung Stellen Stawa
 
-01.07.2020 LRV 2017/186, Projekt Cybercrime
+28.11.2019 2020.051
 
-16.01.2014
+01.07.2020 2017/186, Projekt Cybercrime
 
-2014.048
+16.01.2014 2014.048
 
-01.01.2015 LRV 2012/227,Revision
-Polizeigesetz
+01.01.2015 2012/227, Revision Polizeigesetz
+
+1/1
