@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/551.1-115.html"
+version: "2022-04-01"
+source: "https://zh.odat.ch/cc/551.1-116.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -122,7 +122,7 @@ Die verkehrspolizeilichen Aufgaben umfassen:
 
 <sup>1</sup> Ausserhalb der Städte Zürich und Winterthur nimmt allein die Kantonspolizei polizeiliche Notrufe entgegen und ordnet die erforderlichen Massnahmen an.
 
-<sup>2</sup> Die Kantonspolizei betreibt die Polizeigefängnisse.
+<sup>2</sup> Die Kantonspolizei betreibt die Polizeigefängnisse. Der Regierungsrat kann den Betrieb einer anderen Verwaltungseinheit übertragen.[^11]
 
 <sup>3</sup> Sie ist erste Ansprechpartnerin der Sicherheitsorgane der Bundesverwaltung.
 
@@ -132,9 +132,9 @@ Die verkehrspolizeilichen Aufgaben umfassen:
 - b. Schutz besonders gefährdeter eidgenössischer und kantonaler Magistratspersonen,
 - c. Schutz eidgenössischer sowie kantonaler Behörden und Einrichtungen,
 - d. Schutz gefährdeter Personen im Auftrag des Bundes,
-- e. [^11] Anordnung der Überwachung des Post- und Fernmeldeverkehrs bei der Notsuche gemäss Art. 35 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^12].
+- e. [^12] Anordnung der Überwachung des Post- und Fernmeldeverkehrs bei der Notsuche gemäss Art. 35 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^13].
 
-<sup>5</sup> Sie ist zuständig für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs bei der Fahndung nach verurteilten Personen gemäss Art. 36 BÜPF[^12].[^13]
+<sup>5</sup> Sie ist zuständig für die Anordnung der Überwachung des Post- und Fernmeldeverkehrs bei der Fahndung nach verurteilten Personen gemäss Art. 36 BÜPF[^13].[^14]
 
 ###### § 15 Verkehrspolizeiliche Aufgaben
 
@@ -166,9 +166,9 @@ Die Gemeindepolizei nimmt die sicherheitspolizeilichen Aufgaben wahr, soweit sie
 - d. Verkehrsregelung bei Veranstaltungen,
 - e. Verkehrsunterricht an der Volksschule und am Kindergarten.
 
-<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^14].[^15]
+<sup>2</sup> Vorbehalten bleiben §§ 170 und 172 GOG[^15].[^16]
 
-###### § 18a[^16] b. Verkehrsunterricht
+###### § 18a[^17] b. Verkehrsunterricht
 
 <sup>1</sup> Die gemäss § 2 zuständige Direktion legt die Grundsätze für die Aus- und Weiterbildung der Instruktorinnen und Instruktoren des Verkehrsunterrichts fest.
 
@@ -213,7 +213,7 @@ Die Stadtpolizeien Zürich und Winterthur nehmen neben den Aufgaben nach § 17 f
 
 <sup>1</sup> Die Stadtpolizeien Zürich und Winterthur nehmen die verkehrspolizeilichen Aufgaben wahr, ausgenommen die Aufgaben gemäss § 15 Abs. 1.
 
-<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^17].
+<sup>2</sup> Vorbehalten bleiben die kantonalen Signalisationsvorschriften[^18].
 
 # IV. Zusammenarbeit
 
@@ -235,7 +235,7 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>3</sup> Die Kantonspolizei öffnet Stellen in Aufgabenbereichen, die in die ausschliessliche Kompetenz der Kantonspolizei fallen, auch geeigneten Mitarbeiterinnen und Mitarbeitern aus kommunalen Polizeikorps.
 
-###### § 26a[^18] Zürcher Polizeischule
+###### § 26a[^19] Zürcher Polizeischule
 
 <sup>1</sup> Der Kanton betreibt in partnerschaftlicher Zusammenarbeit mit der Stadt Zürich die Zürcher Polizeischule. Die Schule vermittelt die Grundausbildung zur Erlangung des eidgenössischen Fachausweises für Polizistinnen und Polizisten.
 
@@ -255,7 +255,7 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>2</sup> Bei Einsätzen in den Städten Zürich und Winterthur wird das Kommando über die städtischen Kräfte in der Regel bei der Stadtpolizei belassen.
 
-<sup>3</sup> Über Polizeieinsätze, an denen Kantonspolizei und kommunale Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende Absprachen bleiben vorbehalten.[^19]
+<sup>3</sup> Über Polizeieinsätze, an denen Kantonspolizei und kommunale Polizeien beteiligt sind, informiert die Kantonspolizei. Abweichende Absprachen bleiben vorbehalten.[^20]
 
 ###### § 28 Grossereignisse
 
@@ -283,19 +283,19 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>2</sup> Der Regierungsrat legt die Entschädigungsgrundsätze und den Entschädigungsumfang fest. Er berücksichtigt dabei namentlich die Aufwendungen der Kantonspolizei und die Kosten der Gemeinden, die ihre Aufgaben selber wahrnehmen.
 
-<sup>3</sup> Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 4.[^20]
+<sup>3</sup> Vorbehalten bleibt die Entschädigung aufgrund einer Leistungsvereinbarung gemäss § 3 Abs. 4.[^21]
 
 ###### § 32 Kosten bei ausserkantonalen Einsätzen
 
 Der Regierungsrat regelt die Kostentragung bei ausserkantonalen Einsätzen. Er berücksichtigt dabei namentlich Art und Ausmass des Einsatzes sowie die Aufwendungen der Beteiligten.
 
-§§ 33–34 a.[^21]
+§§ 33–34 a.[^22]
 
 # VI. Schluss- und Übergangsbestimmungen[^9]
 
 ###### § 34b[^4] Vereinbarung über das Forensische Institut Zürich
 
-<sup>1</sup> Der Kanton und die Stadt Zürich schliessen eine Vereinbarung ab über Errichtung und Betrieb des Forensischen Instituts Zürich[^22].
+<sup>1</sup> Der Kanton und die Stadt Zürich schliessen eine Vereinbarung ab über Errichtung und Betrieb des Forensischen Instituts Zürich[^23].
 
 <sup>2</sup> Der Kantonsrat genehmigt die Vereinbarung. Der Beschluss unterliegt dem fakultativen Referendum.
 
@@ -316,7 +316,7 @@ Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni 1897 wird aufgehoben.
 
 ###### § 37 Änderung geltenden Rechts
 
-Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^23]
+Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^24]
 
 ###### § 38 Übergangsbestimmung
 
@@ -332,19 +332,20 @@ An Stelle der Übernahme der ärztlichen Behandlungskosten durch den Staat wird 
 [^8]: SR 312.0.
 [^9]: Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
 [^10]: Aufgehoben durch G vom 12. April 2021 (OS 76, 387; ABl 2020-05-15). In Kraft seit 1. Januar 2022.
-[^11]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft seit 1. März 2018.
-[^12]: SR 780.1.
-[^13]: Eingefügt durch G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft seit 1. März 2018.
-[^14]: LS 211.1.
-[^15]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
-[^16]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
-[^17]: LS 741.2.
-[^18]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
-[^19]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^20]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^21]: Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^22]: LS 551.60.
-[^23]: Text siehe OS 60, 471 (heute aufgehoben).
-[^24]: Obsolet.
-[^25]: LS 552.1.
-[^26]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^11]: Fassung gemäss G vom 4. Oktober 2021 (OS 77, 165; ABl 2021-05-14). In Kraft seit 1. April 2022.
+[^12]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft seit 1. März 2018.
+[^13]: SR 780.1.
+[^14]: Eingefügt durch G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft seit 1. März 2018.
+[^15]: LS 211.1.
+[^16]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
+[^17]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
+[^18]: LS 741.2.
+[^19]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
+[^20]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^21]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^22]: Aufgehoben durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^23]: LS 551.60.
+[^24]: Text siehe OS 60, 471 (heute aufgehoben).
+[^25]: Obsolet.
+[^26]: LS 552.1.
+[^27]: Eingefügt durch G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 584; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
